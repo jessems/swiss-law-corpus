@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Codice penale militare del 13 giugno 1927 (CPM)"
 short: "CPM"
 lang: "it"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20090301-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Codice penale militare
 
 321.0
 
-del 13 giugno 1927 (Stato 1° marzo 2009)
+del 13 giugno 1927 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 20 e 64bis della Costituzione federale1;2
+visti gli articoli 20 e 64bis della Costituzione federale1 (Cost.);2
 visto il messaggio del Consiglio federale del 26 novembre 19183,
 decreta:
 
@@ -53,23 +53,23 @@ personali
 
 CS 3 371
 1
-[CS 1 3]. Queste disposizioni corrispondono ora agli art. 60 e 123 della Cost. federale del
-18 apr. 1999 (RS 101).
+[CS 1 3]. Queste disp. corrispondono ora agli art. 60 e 123 della Cost. del 18 apr. 1999
+(RS 101).
 2
 Nuovo testo giusta il n. I 4 della LF dell’8 ott. 1999 concernente la soppressione delle
-Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
+Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505; FF 1999 6784).
 3
 FF 1918 II 241
 4
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
+(RU 2006 3389; FF 1999 1669).
 5
 Nuovo testo giusta il n. IV lett. a della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921 943; FF 2002 6989).
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
 6
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della
-parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701
-708; FF 2007 7545).
+parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
+FF 2007 7545).
 
 1
 
@@ -92,20 +92,17 @@ le persone obbligate al servizio militare che portano l’uniforme fuori del ser
 
 4.7 le persone obbligate al servizio militare, anche fuori del servizio, per quanto concerne la loro posizione militare e i loro
 doveri di servizio, nonché le persone che erano obbligate al
-servizio militare, fintanto che non hanno adempiuto i loro
-doveri di servizio;
-5.
-
-le persone obbligate al reclutamento per quanto concerne l’obbligo di presentarsi, nonché durante la giornata informativa e
-le giornate di reclutamento;
-
+servizio militare, fintanto che non hanno adempiuto i loro doveri di servizio;
+5.8 le persone soggette all’obbligo di leva per quanto concerne
+l’obbligo di presentarsi, nonché durante la giornata informativa e le giornate di reclutamento;
 6.
 
 i militari di professione, i militari a contratto temporaneo, i
 membri del Corpo delle guardie di confine, nonché le persone
-che prestano servizio di promovimento della pace ai sensi dell’articolo 66 della legge militare del 3 febbraio 19958, durante
-il servizio o fuori ma in relazione con i loro doveri di servizio
-o la loro posizione militare, oppure quando portano l’uniforme;
+che prestano servizio di promovimento della pace ai sensi
+dell’articolo 66 della legge militare del 3 febbraio 19959, durante il servizio o fuori ma in relazione con i loro doveri di
+servizio o la loro posizione militare, oppure quando portano
+l’uniforme;
 
 7.
 
@@ -115,35 +112,33 @@ militari (art. 106) o di disobbedienza a misure prese dalle autorità militari e
 mobilitazione dell’esercito o di tutelare il segreto militare
 (art. 107);
 
-8.9 le persone di condizione civile o i militari stranieri, per i reati
-di cui agli articoli 115–179 da essi commessi in qualità di
-impiegati o incaricati dell’esercito o dell’amministrazione
-militare congiuntamente con la truppa;
-
+8.10 le persone di condizione civile o i militari stranieri, per i reati
+di cui agli articoli 115–179 da essi commessi in qualità di impiegati o incaricati dell’esercito o dell’amministrazione militare congiuntamente con la truppa;
 7
 
 8
 9
+10
 
 2
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della
-parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701 708; FF 2007 7545).
+parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
+FF 2007 7545).
+Nuovo testo giusta il n. 3 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
 RS 510.10
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della
-parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701 708; FF 2007 7545).
-
-Codice penale militare
+parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
+FF 2007 7545).
 
 321.0
 
-9.
+Codice penale militare
 
-le persone di condizione civile o i militari stranieri che si rendono colpevoli di violazione del diritto delle genti in caso di
-conflitto armato (art. 108–114).
-
+9.11 le persone di condizione civile e i militari stranieri che commettono all’estero contro un militare svizzero un reato previsto
+dal capo sesto (art. 108 e 109) o sestobis (art. 110–114) della
+parte seconda o dall’articolo 114a.
 2 Le persone di cui al capoverso 1 numeri 1, 2, 6, e 8 sono assoggettate
 
 al diritto penale militare per tutta la durata del loro impiego all’estero
@@ -170,10 +165,11 @@ corruzione attiva (art. 141);
 gestione infedele (art. 144);
 liberazione di detenuti (art. 177);
 
+11
+
 2.
 
-le persone di condizione civile che si rendono colpevoli
-degli atti previsti negli articoli 73, 78, 115–118, 121–123, 128,
+le persone di condizione civile che si rendono colpevoli degli atti previsti negli articoli 73, 78, 115–118, 121–123, 128,
 129–131, 134–136, 149–151c, 160, 161–165 e 167–169 se
 questi atti sono diretti contro militari e autorità militari o concernono cose che servono all’esercito;
 
@@ -185,41 +181,41 @@ le persone di condizione civile che commettono intenzionalmente gli atti previst
 
 gli internati militari di Stati belligeranti che appartengono alle
 forze armate di questi ultimi, alle loro milizie e ai loro corpi di
-volontari, compresi i movimenti di resistenza organizzati, i
-civili internati e i rifugiati assistiti dall’esercito;
+volontari, compresi i movimenti di resistenza organizzati, i civili internati e i rifugiati assistiti dall’esercito;
 
 5.
 
-i funzionari, impiegati od operai:
-dell’amministrazione militare della Confederazione e dei Cantoni, compresi quelli degli stabilimenti e delle officine militari,
-degli impianti e servizi d’interesse vitale come le forniture di
-acqua, le officine idrauliche, elettriche o di gas nonché gli
-ospedali.
+i funzionari, impiegati od operai dell’amministrazione militare
+della Confederazione e dei Cantoni, compresi quelli degli sta-
+
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+
 3
 
 321.0
 
 Codice penale militare
 
+bilimenti e delle officine militari, degli impianti e servizi
+d’interesse vitale come le forniture di acqua, le officine idrauliche, elettriche o di gas nonché gli ospedali.
 Art. 5
 Estensione in
 tempo di guerra
 
-In tempo di guerra sono sottoposte al diritto penale militare, oltre alle
+1 In tempo di guerra sono sottoposte al diritto penale militare, oltre alle
+
 persone contemplate negli articoli 3 e 4:
-1.
-
-le persone di condizione civile che si rendono colpevoli di uno
+1.12 le persone di condizione civile che si rendono colpevoli di uno
 dei reati seguenti:
-tradimento nei casi previsti dagli articoli 88, 90 e 91;
-spionaggio contro uno Stato estero (art. 93);
-saccheggio o rapina di guerra (art. 139 e 140);
-incendio, esplosione, uso di materie esplosive, inondazione o
-scoscendimento, in quanto l’autore commettendo detti reati
-distrugga cose che servono all’esercito (art. 160 n. 2 cpv. 3 e
-n. 4, art. 161 n. 1 cpv. 3 e n. 2, art. 162 cpv. 3, art. 165 n. 1
-cpv. 3 e n. 2);
-
+a. tradimento nei casi previsti dagli articoli 88, 90 e 91,
+b. spionaggio contro uno Stato estero (art. 93),
+c. incendio, esplosione, uso di materie esplosive, inondazione o scoscendimento, in quanto il colpevole commettendo
+detti reati distrugga cose che servono all’esercito (art. 160
+cpv. 2, 160a, 161 n. 1 cpv. 3 e n. 2, 162 cpv. 3, 165 n. 1
+cpv. 3 e n. 2),
+d. genocidio o crimini contro l’umanità (capo sesto della parte seconda), crimini di guerra (capo sestobis della parte seconda e art. 139);
 2.
 
 i prigionieri di guerra, per i reati previsti nel presente Codice,
@@ -234,7 +230,36 @@ i parlamentari nemici e coloro che li accompagnano, se abusano della loro posizi
 
 4.
 
-i civili internati su territori in guerra o occupati.
+i civili internati su territori in guerra o occupati;
+
+5.13 militari stranieri che si rendono colpevoli di genocidio, crimini
+contro l’umanità (capo sesto della parte seconda) o crimini di
+guerra (capo sestobis della parte seconda e art. 139).
+2 Alle disposizioni di cui al capoverso 1 numeri 1 lettera d e 5 si
+
+applicano le disposizioni sulla punibilità dei superiori (art. 114a).14
+
+12
+
+13
+
+14
+
+4
+
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+Introdotto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+Introdtto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+
+Codice penale militare
+
+321.0
 
 Art. 6
 Tempo di guerra
@@ -246,25 +271,20 @@ in vigore dal Consiglio federale anche quando si verifichi un imminente pericolo
 
 sottoposto il più presto possibile all’Assemblea federale; essa decide
 se debba essere mantenuto.
-Art. 7
-Partecipazione di 1 Se ad un crimine o delitto puramente militare (art. 61–85) o ad un
+Art. 715
+Partecipazione di 1 Se a un reato puramente militare (art. 61–85) o a un reato contro la
 civili
 
-crimine o delitto contro la difesa nazionale o contro la forza difensiva
-del Paese (art. 86–107) o contro il diritto delle genti in caso di conflitto armato (art. 108–114) hanno partecipato, insieme con persone
-sottoposte al diritto penale militare, anche altre persone, queste sono
-pure punibili secondo il presente Codice.
+difesa nazionale o contro la forza difensiva del Paese (art. 86–107)
+hanno partecipato, insieme a persone sottoposte al diritto penale
+militare, anche altre persone, queste sono pure punibili secondo il
+presente Codice.
 
-4
+2 Se a un reato comune (art. 115–179), a un genocidio, a un crimine
 
-321.0
-
-Codice penale militare
-
-2 Le persone che hanno partecipato a un reato comune (art. 115–179)
-
-insieme con persone sottoposte al diritto penale militare rimangono
-soggette alla legge penale ordinaria.10
+contro l’umanità (art. 108, 109 e 114a) o a un crimine di guerra
+(art. 110–114a e 139) hanno partecipato, insieme a persone sottoposte
+al diritto penale militare, anche altre persone, queste rimangono soggette al diritto penale ordinario. È fatto salvo l’articolo 221a.
 Art. 8
 Applicazione del
 diritto penale
@@ -272,14 +292,14 @@ ordinario
 
 Le persone soggette al diritto penale militare rimangono sottoposte
 alla legge penale ordinaria per i reati non previsti nel presente Codice.
-Art. 911
+Art. 916
 
 4.
 a. Diritto
 penale minorile
 
 Per le persone che, al momento del fatto, non avevano ancora compiuto i diciott’anni rimangono salve le disposizioni del diritto penale
-minorile del 20 giugno 200312 (DPMin). Se vanno giudicati nel contempo un atto commesso prima del compimento dei diciott’anni e un
+minorile del 20 giugno 200317 (DPMin). Se vanno giudicati nel contempo un atto commesso prima del compimento dei diciott’anni e un
 atto commesso dopo, si applica l’articolo 3 capoverso 2 DPMin. Sono
 competenti le autorità civili.
 
@@ -290,7 +310,26 @@ b. Giovani adulti
 Art. 9a
 ma non ancora i venticinque, si applicano le disposizioni generali del
 presente Codice.
-2 È parimenti applicabile l’articolo 61 del Codice penale svizzero13.
+
+15
+
+16
+17
+
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+Nuovo testo giusta l’art. 44 n. 3 del diritto penale minorile del 20 giu. 2003, in vigore
+dal 1° gen. 2007 (RU 2006 3545: FF 1999 1669).
+RS 311.1
+
+5
+
+321.0
+
+Codice penale militare
+
+2 È parimenti applicabile l’articolo 61 del Codice penale svizzero18.
 
 L’autorità competente è quella del Cantone d’esecuzione.
 Art. 10
@@ -301,51 +340,73 @@ luogo
 
 limiti delle condizioni d’applicazione personali, il presente
 Codice si applica sia ai fatti commessi in Svizzera sia a quelli commessi all’estero.
-1bis Le persone di cui all’articolo 2 numero 9 che non hanno la cittadinanza svizzera e commettono all’estero un reato contro il diritto delle
-genti in caso di conflitto armato (art. 108–114) sono giudicate secondo
-il presente codice se:
+1bis Le persone di cui all’articolo 5 numeri 1 lettera d e 5 che hanno
 
-10
+commesso all’estero un reato previsto dal capo sesto o sestobis della
+parte seconda o dall’articolo 114a sono pure giudicate secondo il
+presente Codice se si trovano in Svizzera e non sono estradate a un
+altro Stato né consegnate a un tribunale penale internazionale di cui la
+Svizzera riconosce la competenza.19
+1ter Se l’autore del reato non ha la cittadinanza svizzera e il reato non è
 
-11
-12
-13
-
+stato commesso contro un cittadino svizzero, il giudice può prescindere dal perseguimento penale o abbandonarlo, fatte salve le misure atte
+ad assicurare le prove, se:
 a.
 
-si trovano in Svizzera;
+un’autorità estera o un tribunale penale internazionale di cui la
+Svizzera riconosce la competenza persegue il reato e l’autore
+del reato viene estradato o consegnato a tale tribunale;
 
 b.
 
-hanno uno stretto legame con la Svizzera; e
+l’autore del reato non si trova più in Svizzera e un suo ritorno
+in Svizzera appare improbabile; o
 
-Introdotto dal n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
-generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701 708;
-FF 2007 7545).
-Nuovo testo giusta l’art. 44 n. 3 del diritto penale minorile del 20 giu. 2003, in vigore
-dal 1° gen. 2007 (RS 311.1).
-RS 311.1
+c.
+
+non è possibile assumere i mezzi di prova necessari.20
+
+1quater Le persone che hanno commesso all’estero un reato contro un
+militare svizzero previsto dal capo sesto o sestobis della parte seconda
+o dall’articolo 114a sono giudicate secondo il presente Codice se si
+trovano in Svizzera o sono state estradate alla Svizzera per tale reato e
+se non possono essere estradate a un altro Stato né essere consegnate a
+un tribunale penale internazionale di cui la Svizzera riconosce la
+competenza. 21
+2 Se, per il medesimo fatto, l’autore è stato condannato all’estero e vi
+
+ha scontato totalmente o parzialmente la pena, il giudice computa la
+pena scontata all’estero in quella da pronunciare.
+
+18
+19
+
+20
+
+21
+
+6
+
 RS 311.0
-
-5
+Introdotto dal n. II della LF del 19 dic. 2003 (RU 2004 2691; FF 2003 671). Nuovo testo
+giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per l’attuazione
+dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen. 2011
+(RU 2010 4963; FF 2008 3293).
+Introdotto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+Introdotto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
 
 321.0
 
 Codice penale militare
 
-c.
-
-non possono essere estradate all’estero né essere deferite a un
-tribunale penale internazionale.14
-
-2 Se, per il medesimo fatto, l’autore è stato condannato all’estero e vi
-
-ha scontato totalmente o parzialmente la pena, il giudice computa la
-pena scontata all’estero in quella da pronunciare.
 3 Fatta
 
 salva una crassa violazione dei principi della Costituzione
-federale e della Convenzione del 4 novembre 195015 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU), l’autore
+federale e della Convenzione del 4 novembre 195022 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU), l’autore
 perseguito all’estero a richiesta dell’autorità svizzera non è più perseguito in Svizzera per il medesimo fatto se:
 a.
 
@@ -388,29 +449,18 @@ Art. 12a
 Commissione
 per omissione
 
-14
-15
-
-6
-
 1 Un crimine o un delitto può altresì essere commesso per omissione
 
 contraria a un obbligo di agire.
-
-Introdotto dal n. II della LF del 19 dic. 2003, in vigore dal 1° giu. 2004
-(RU 2004 2691 2692; FF 2003 671).
-RS 0.101
-
-321.0
-
-Codice penale militare
-
 2 Commette
 
 un crimine o un delitto per omissione contraria a un
 obbligo di agire chiunque non impedisce l’esposizione a pericolo o la
 lesione di un bene giuridico protetto dalla legislazione penale benché
 vi sia tenuto in ragione del suo status giuridico, in particolare in virtù:
+
+22
+
 a.
 
 della legge;
@@ -418,6 +468,14 @@ della legge;
 b.
 
 di un contratto;
+
+RS 0.101
+
+7
+
+321.0
+
+Codice penale militare
 
 c.
 
@@ -473,28 +531,30 @@ dalla legge
 Chiunque agisce come lo impone o lo consente la legge si comporta
 lecitamente anche se l’atto in sé sarebbe punibile secondo il presente
 Codice o un’altra legge.
-
-7
-
-321.0
-
-Codice penale militare
-
 Art. 16
+
 Legittima difesa
 esimente
 
 Ognuno ha il diritto di respingere in modo adeguato alle circostanze
 un’aggressione ingiusta o la minaccia ingiusta di un’aggressione
 imminente fatta a sé o ad altri.
-Art. 16a
 
 Legittima difesa
 discolpante
 
 1 Se chi respinge un’aggressione eccede i limiti della legittima difesa
 
+Art. 16a
+
+8
+
 secondo l’articolo 16, il giudice attenua la pena.
+
+Codice penale militare
+
+321.0
+
 2 Chi eccede i limiti della legittima difesa per scusabile eccitazione o
 
 sbigottimento non agisce in modo colpevole.
@@ -536,17 +596,7 @@ giudice attenua la pena.
 
 essere ordinate tuttavia le misure previste nel presente
 Codice e quelle di cui agli articoli 59–61, 63 e 64 del Codice penale
-svizzero16.
-
-16
-
-8
-
-RS 311.0
-
-Codice penale militare
-
-321.0
+svizzero23.
 
 4 I capoversi 1–3 non sono applicabili se l’autore poteva evitare l’inca-
 
@@ -556,33 +606,49 @@ Art. 18a
 Dubbio
 sull’imputabilità
 
+23
+
 Qualora vi sia serio motivo di dubitare dell’imputabilità dell’autore,
 l’autorità istruttoria o il giudice ordina una perizia.
-Art. 19
 
+RS 311.0
+
+9
+
+321.0
+
+Codice penale militare
+
+Art. 19
 Errore
 sull’illiceità
 
 Chiunque commette un reato non sapendo né potendo sapere di agire
 illecitamente non agisce in modo colpevole. Se l’errore era evitabile, il
 giudice attenua la pena.
+Art. 20
 
-Ordine di un
-superiore
+Punibilità del
+superiore e
+commissione
+di un reato in
+esecuzione di
+un ordine24
 
 1 Se l’esecuzione di un ordine di servizio costituisce reato, è punito
 
-Art. 20
-come autore il capo od il superiore che ha dato l’ordine.
-2 Anche il subalterno è punibile quando si sia reso conto che eseguen-
-
-do l’ordine cooperava ad un reato. Il giudice attenua la pena o prescinde da ogni pena.
-Art. 21
 4. Tentativo.
 Punibilità
 
 1 Chiunque, avendo cominciato l’esecuzione di un crimine o di un
 
+come autore il capo od il superiore che ha dato l’ordine.
+2 È pure punibile il subalterno che commette un reato su ordine di un
+
+superiore o eseguendo un altro ordine di carattere vincolante, se al
+momento del reato era consapevole della punibilità dell’atto. Il giudice
+può attenuare la pena.25
+Art. 21
 delitto, non compie o compie senza risultato o senza possibilità di
 risultato tutti gli atti necessari alla consumazione del reato può essere
 punito con pena attenuata.
@@ -609,17 +675,27 @@ contribuito ad impedire la consumazione del reato.
 
 la desistenza dell’autore o del compartecipe non ha, per altri motivi,
 potuto impedire la consumazione del reato.
-
-9
-
-321.0
-
-Codice penale militare
-
 4 Il giudice può attenuare la pena o prescindere da ogni pena nei
 
 confronti del coautore o compartecipe che si è adoperato seriamente e
 spontaneamente per impedire la consumazione del reato, sempreché il
+24
+
+25
+
+10
+
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+
+Codice penale militare
+
+321.0
+
 reato medesimo sia stato commesso indipendentemente dal suo contributo.
 Art. 23
 5. Partecipazione.
@@ -641,8 +717,9 @@ Art. 25
 Partecipazione a
 un reato speciale
 
-Se la punibilità è giustificata o aggravata da uno speciale obbligo dell’autore, il compartecipe che non sia vincolato a tale obbligo è punito
-con pena attenuata.
+Se la punibilità è giustificata o aggravata da uno speciale obbligo
+dell’autore, il compartecipe che non sia vincolato a tale obbligo è
+punito con pena attenuata.
 Art. 26
 
 Circostanze
@@ -655,36 +732,34 @@ il compartecipe a cui si riferiscono.
 6. Punibilità dei
 mass media
 
-1 Se
+1 Se un reato è commesso mediante pubblicazione in un mezzo di co-
 
 Art. 27
-un reato è commesso mediante pubblicazione in un mezzo di
-comunicazione sociale e consumato per effetto della pubblicazione, solo
+municazione sociale e consumato per effetto della pubblicazione, solo
 l’autore dell’opera è punito, fatte salve le disposizioni che seguono.
-
 2 Qualora l’autore dell’opera non possa essere individuato o non possa
 
 essere tradotto davanti a un tribunale svizzero, è punito il redattore
-responsabile giusta l’articolo 322bis del Codice penale svizzero17. In
+responsabile giusta l’articolo 322bis del Codice penale svizzero26. In
 sua mancanza, è punita giusta il medesimo articolo la persona responsabile della pubblicazione.
 3 Qualora la pubblicazione sia avvenuta all’insaputa o contro la volon-
 
 tà dell’autore dell’opera, è punito come autore del reato il redattore o,
 in sua mancanza, la persona responsabile della pubblicazione.
+4 Non soggiace a pena il resoconto veritiero di deliberazioni pubbliche
 
-17
+e di comunicazioni ufficiali di un’autorità.
 
-10
+26
 
 RS 311.0
+
+11
 
 321.0
 
 Codice penale militare
 
-4 Non soggiace a pena il resoconto veritiero di deliberazioni pubbliche
-
-e di comunicazioni ufficiali di un’autorità.
 Art. 27a
 Tutela delle fonti 1 Non possono essere inflitte pene né presi provvedimenti processuali
 
@@ -704,12 +779,9 @@ b.
 senza testimonianza non è possibile far luce su un omicidio ai
 sensi degli articoli 115–117 o su un altro crimine punito con
 una pena detentiva non inferiore a tre anni oppure su un reato
-ai sensi degli articoli 141–143a e 153–156 del presente
-Codice, degli articoli 197 numero 3, 260ter, 305bis, 305ter e
-322septies del Codice penale svizzero18, come pure ai sensi
-dell’articolo 19 numero 2 della legge del 3 ottobre 195119
-sugli stupefacenti, o non è possibile catturare il colpevole di
-un simile reato.
+ai sensi degli articoli 141–143a e 153–156 del presente Codice, degli articoli 197 numero 3, 260ter, 305bis, 305ter e 322septies
+del Codice penale svizzero27, come pure ai sensi dell’articolo
+19 numero 2 della legge del 3 ottobre 195128 sugli stupefacenti, o non è possibile catturare il colpevole di un simile reato.
 
 Capo terzo: Delle pene e delle misure
 I.
@@ -733,21 +805,25 @@ di vita, dei suoi obblighi familiari e assistenziali e del minimo vitale.
 3 Le autorità federali, cantonali e comunali forniscono le informazioni
 
 necessarie per la determinazione dell’aliquota giornaliera.
-18
-19
+4 Il numero e l’importo delle aliquote giornaliere sono fissati nella
+
+sentenza.29
+27
+28
+29
+
+12
 
 RS 311.0
 RS 812.121
-
-11
+Introdotto dal n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
+generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
+FF 2007 7545).
 
 321.0
 
 Codice penale militare
 
-4 Il numero e l’importo delle aliquote giornaliere sono fissati nella
-
-sentenza.20
 Art. 29
 Esazione
 
@@ -783,7 +859,8 @@ sentenza, egli può chiedere al giudice la sospensione dell’esecuzione
 della pena detentiva sostitutiva e proporre in sua vece:
 a.
 
-la proroga del termine di pagamento per 24 mesi al massimo;
+la proroga del termine di pagamento per ventiquattro mesi al
+massimo;
 
 b.
 
@@ -801,19 +878,6 @@ articoli 31, 32 e 33 capoverso 2.
 pena pecuniaria nonostante la proroga del termine di pagamento o la
 riduzione dell’aliquota giornaliera oppure se, nonostante diffida, non
 presta il lavoro di pubblica utilità.
-
-20
-
-12
-
-Introdotto dal n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
-generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701 708;
-FF 2007 7545).
-
-Codice penale militare
-
-321.0
-
 Art. 31
 2. Lavoro di
 pubblica utilità.
@@ -821,9 +885,16 @@ Contenuto
 
 1 Con il consenso dell’autore, il giudice, invece di infliggere una pena
 
-detentiva inferiore a 6 mesi o una pena pecuniaria fino a 180 aliquote
+detentiva inferiore a sei mesi o una pena pecuniaria fino a 180 aliquote
 giornaliere, può ordinare un lavoro di pubblica utilità di 720 ore al
 massimo.
+
+13
+
+321.0
+
+Codice penale militare
+
 2 Il lavoro di pubblica utilità dev’essere prestato a favore di istituzioni
 
 sociali, opere d’interesse pubblico o persone bisognose d’aiuto. È
@@ -868,43 +939,45 @@ scontare, soltanto se non sono adempiute le condizioni per la sospensione condiz
 2 Il giudice deve motivare in modo circostanziato questa forma di
 
 pena.
-3 Sono salvi gli articoli 30, 33 e 81 capoverso 1bis.21
-
-21
-
-Rettificato dalla Commissione di redazione dell’Assemblea (art. 58 cpv. 2 LParl –
-RS 171.10). Vedi anche RU 2007 3629.
-
-13
-
-321.0
-
-Codice penale militare
+3 Sono salvi gli articoli 30, 33 e 81 capoverso 1bis.30
 
 Art. 34b
 Esecuzione
 
-1 Le pene detentive sono eseguite giusta il Codice penale svizzero22.
+1 Le pene detentive sono eseguite giusta il Codice penale svizzero31.
 2 In caso di servizio attivo, il Consiglio federale può introdurre l’ese-
 
 cuzione militare della pena detentiva. Esso disciplina i particolari.
-Art. 35
-4. Pena accesso- 1 Il giudice pronuncia la degradazione dell’ufficiale, sottufficiale od
-ria: degradazione
 
-appuntato che, per un crimine o un delitto, si sia reso indegno del suo
-grado.
+30
+31
 
-2 L’ufficiale, il sottufficiale o l’appuntato degradato può essere escluso
+14
 
-dal servizio personale.
-3 In caso di servizio attivo, può essere riammesso a prestare servizio
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 2 LParl – RS 171.10).
+Vedi anche RU 2007 3629.
+RS 311.0
 
-per disposizione del comandante in capo dell’esercito; la degradazione
-rimane definitiva.
-4 Gli effetti della degradazione cominciano dal giorno in cui la senten-
+Codice penale militare
 
-za acquista forza di cosa giudicata.
+321.0
+
+Art. 3532
+4. Pena
+accessoria:
+degradazione
+
+1 Il giudice pronuncia la degradazione del militare che, per un crimine
+
+o un delitto, si sia reso indegno del suo grado.
+2 Lo
+
+Stato maggiore di condotta dell’esercito decide se il militare
+degradato sarà ancora chiamato a prestare servizio militare.
+
+3 Gli effetti della degradazione cominciano dal giorno in cui la sen-
+
+tenza passa in giudicato.
 
 II. Della condizionale
 Art. 36
@@ -927,22 +1000,7 @@ quanto si poteva ragionevolmente pretendere da lui.
 4 Oltre alla pena condizionalmente sospesa il giudice può infliggere
 
 una pena pecuniaria senza condizionale oppure una multa ai sensi
-dell’articolo 60c.23
-
-22
-23
-
-14
-
-RS 311.0
-Nuovo testo giusta il n. II della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e di
-casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539 3544; FF 2005 4197,
-2006 3301).
-
-Codice penale militare
-
-321.0
-
+dell’articolo 60c.33
 Art. 37
 2. Pene con
 condizionale
@@ -958,7 +1016,22 @@ della colpa dell’autore.
 
 la parte sospesa e la parte da eseguire devono essere di almeno sei
 mesi. Le norme sulla concessione della liberazione condizionale
-(art. 86 del Codice penale svizzero24) non sono applicabili alla parte di
+32
+33
+
+Nuovo testo giusta il n. 3 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Nuovo testo giusta il n. II della LF del 24 mar. 2006 (Correttivi in materia di sanzioni
+e di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197,
+2006 3301).
+
+15
+
+321.0
+
+Codice penale militare
+
+(art. 86 del Codice penale svizzero34) non sono applicabili alla parte di
 pena da eseguire.
 Art. 38
 3. Disposizioni
@@ -1000,17 +1073,6 @@ il periodo di prova al massimo della metà della durata stabilita nella
 sentenza. Per la durata del periodo di prova prorogato, può ordinare
 un’assistenza riabilitativa e impartire norme di condotta. Se posteriore
 al periodo di prova, la proroga decorre dal giorno in cui è stata ordinata.
-
-24
-
-RS 311.0
-
-15
-
-321.0
-
-Codice penale militare
-
 3 Il giudice competente per giudicare il nuovo crimine o delitto decide
 
 anche sulla revoca.
@@ -1018,13 +1080,24 @@ anche sulla revoca.
 
 del periodo di prova.
 
+34
+
+16
+
+RS 311.0
+
+321.0
+
+Codice penale militare
+
 III. Della commisurazione della pena
 Art. 41
 1. Principio
 
 1 Il giudice commisura la pena alla colpa dell’autore. Tiene conto della
 
-vita anteriore, delle condizioni personali e della condotta militare dell’autore, nonché dell’effetto che la pena avrà sulla sua vita.
+vita anteriore, delle condizioni personali e della condotta militare
+dell’autore, nonché dell’effetto che la pena avrà sulla sua vita.
 2 La colpa è determinata secondo il grado di lesione o esposizione a
 
 pericolo del bene giuridico offeso, secondo la riprensibilità dell’offesa,
@@ -1035,8 +1108,6 @@ Art. 42
 della pena.
 Circostanze
 attenuanti
-
-16
 
 Il giudice attenua la pena se:
 a.
@@ -1065,10 +1136,6 @@ e.
 
 la pena ha manifestamente perso di senso visto il tempo trascorso dal reato e da allora l’autore ha tenuto buona condotta.
 
-Codice penale militare
-
-321.0
-
 Art. 42a
 Effetti
 
@@ -1086,6 +1153,12 @@ di reati
 1 Quando per uno o più reati risultano adempiute le condizioni per
 
 l’inflizione di più pene dello stesso genere, il giudice condanna
+17
+
+321.0
+
+Codice penale militare
+
 l’autore alla pena prevista per il reato più grave aumentandola in
 misura adeguata. Non può tuttavia aumentare di oltre la metà il massimo della pena comminata. È in ogni modo vincolato al massimo
 legale del genere di pena.
@@ -1093,7 +1166,7 @@ legale del genere di pena.
 
 o più mancanze di disciplina ai sensi dell’articolo 180, il giudice
 aumenta in misura adeguata la pena che pronuncerebbe secondo il
-capoverso 1.25
+capoverso 1.35
 2 Se deve giudicare un reato che l’autore ha commesso prima di essere
 
 stato condannato per un altro fatto, il giudice determina la pena complementare in modo che l’autore non sia punito più gravemente di
@@ -1101,35 +1174,29 @@ quanto sarebbe stato se i diversi reati fossero stati compresi in un
 unico giudizio.
 3 Nella commisurazione della pena unica secondo i capoversi 1 e 2, i
 
-reati che l’autore avesse commesso prima di aver compiuto i
-diciott’anni non devono incidere più di quanto sarebbe stato se fossero
+reati che l’autore avesse commesso prima di aver compiuto i diciott’anni non devono incidere più di quanto sarebbe stato se fossero
 stati giudicati singolarmente.
 Art. 44
 4. Computo
 del carcere
 preventivo
 
-25
-
 Il giudice computa nella pena il carcere preventivo scontato nell’ambito del procedimento in atto o di un altro procedimento. Un giorno di
 carcere corrisponde a un’aliquota giornaliera di pena pecuniaria o a
 quattro ore di lavoro di pubblica utilità.
 
-Introdotto dal n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
-generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701 708;
-FF 2007 7545).
-
-17
-
-321.0
-
-Codice penale militare
-
-IV. Dell’impunità e della sospensione del procedimento26
+IV. Dell’impunità e della sospensione del procedimento36
 Art. 45
 1. Motivi
 dell’impunità.
-Riparazione.27
+Riparazione.37
+
+35
+
+36
+37
+
+18
 
 Se l’autore ha risarcito il danno o ha intrapreso tutto quanto si poteva
 ragionevolmente pretendere da lui per riparare al torto da lui causato,
@@ -1145,6 +1212,18 @@ b.
 l’interesse del pubblico e del danneggiato all’attuazione del
 procedimento penale sia di scarsa importanza.
 
+Introdotto dal n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
+generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
+FF 2007 7545).
+Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+
+321.0
+
+Codice penale militare
+
 Art. 46
 Autore duramente colpito
 
@@ -1159,55 +1238,33 @@ comune
 Se le condizioni dell’impunità sono adempiute, il giudice prescinde
 dalla revoca della sospensione condizionale o, in caso di liberazione
 condizionale, dal ripristino dell’esecuzione.
-Art. 46b28
+Art. 46b38
 
 1 In caso di lesioni semplici o vie di fatto (art. 122), minaccia
 3. Sospensione
 del procedimen(art. 149) e coazione (art. 150), l’uditore o il tribunale militare può
-to. Coniuge o
+to. Coniuge,
 partner registrato sospendere provvisoriamente il procedimento se:
-quale vittima29
-a.30 la vittima è:
+o partner
+convivente quale
+a.40 la vittima è:
+vittima39
 
 1.
-
-26
-27
-28
-29
-30
-
-18
-
-il coniuge o il coniuge divorziato dell’autore e il fatto è
-stato commesso durante il matrimonio o nell’anno successivo al divorzio, o
-
-Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RS 211.231).
-Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RS 211.231).
-Introdotto dal n. II della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi
-o tra partner), in vigore dal 1° apr. 2004 (RU 2004 1403 1406; FF 2003 1732 1761).
-Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RS 211.231).
-Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RS 211.231).
-
-321.0
-
-Codice penale militare
-
 2.
+
 3.
 
 b.
 
+il coniuge o il coniuge divorziato dell’autore e il fatto è
+stato commesso durante il matrimonio o nell’anno successivo al divorzio, o
 il partner registrato o l’ex partner registrato dell’autore e
-il fatto è stato commesso durante l’unione domestica
-registrata o nell’anno successivo al suo scioglimento, o
-il partner convivente, eterosessuale o omosessuale, o l’ex
-partner convivente dell’autore e il fatto è stato commesso
-durante la convivenza o nell’anno successivo alla separazione; e
+il fatto è stato commesso durante l’unione domestica registrata o nell’anno successivo al suo scioglimento, o
+il partner convivente, eterosessuale o omosessuale, o
+l’ex partner convivente dell’autore e il fatto è stato
+commesso durante la convivenza o nell’anno successivo
+alla separazione; e
 
 la vittima o, nel caso in cui essa non abbia l’esercizio dei diritti civili, il suo rappresentante legale lo richiede o acconsente
 alla domanda del giudice istruttore, dell’uditore o del tribunale
@@ -1219,10 +1276,28 @@ abbia l’esercizio dei diritti civili, il suo rappresentante legale revoca il
 suo consenso, per scritto o verbalmente, entro sei mesi dalla sospensione provvisoria del procedimento.
 3 Qualora il consenso non sia revocato, l’uditore o il tribunale militare
 emana la decisione definitiva di non luogo a procedere.
+
+38
+39
+40
+
+Introdotto dal n. II della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi
+o tra partner), in vigore dal 1° apr. 2004 (RU 2004 1403; FF 2003 1732 1761).
+Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+
+19
+
+321.0
+
+Codice penale militare
+
 4 Contro la decisione definitiva di non luogo a procedere può essere
 
 interposto ricorso secondo l’articolo 118 o secondo l’articolo 195 della
-procedura penale militare del 23 marzo 197931. La vittima è in ogni
+procedura penale militare del 23 marzo 197941. La vittima è in ogni
 caso legittimata a ricorrere.
 5 Un procedimento disciplinare non entra in considerazione.
 
@@ -1232,7 +1307,7 @@ Misure
 terapeutiche e
 internamento
 
-1 Sono applicabili le disposizioni del Codice penale svizzero32 sulle
+1 Sono applicabili le disposizioni del Codice penale svizzero42 sulle
 
 misure terapeutiche e sull’internamento (art. 56–65).
 2 L’autorità competente è quella del Cantone d’esecuzione.
@@ -1253,17 +1328,6 @@ l’esclusione dall’esercito.
 
 zione e dello sport (DDPS) può revocare l’esclusione se i presupposti
 non esistono più.
-31
-32
-
-RS 322.1
-RS 311.0
-
-19
-
-321.0
-
-Codice penale militare
 
 VI. Delle altre misure
 Art. 49
@@ -1273,7 +1337,7 @@ dall’esercito
 1 Il giudice esclude dall’esercito il condannato a una pena detentiva di
 
 oltre tre anni o internato secondo l’articolo 64 del Codice penale
-svizzero33.
+svizzero43.
 2 Il giudice può escludere dall’esercito il condannato a un’altra pena.
 
 Art. 50
@@ -1281,12 +1345,27 @@ Art. 50
 dell’esercizio di
 una professione
 
+41
+42
+43
+
+20
+
+RS 322.1
+RS 311.0
+RS 311.0
+
 1 Se alcuno, nell’esercizio di una professione, di un’industria o di un
 
 commercio, ha commesso un crimine o un delitto per il quale è stato
 condannato a una pena detentiva superiore a sei mesi o a una pena
 pecuniaria di oltre 180 aliquote giornaliere, e sussiste il rischio di un
 ulteriore abuso, il giudice può interdirgli in tutto o in parte l’esercizio
+
+Codice penale militare
+
+321.0
+
 di tale attività o di altre analoghe per un tempo da sei mesi a cinque
 anni.
 2 L’interdizione vieta all’autore di esercitare tali attività a titolo indi-
@@ -1302,7 +1381,7 @@ Esecuzione
 
 cui la sentenza passa in giudicato. La durata dell’esecuzione di una pena
 detentiva o di una misura privativa della libertà (art. 59–61 e 64 del
-Codice penale svizzero34) non è computata nella durata dell’interdizione.
+Codice penale svizzero44) non è computata nella durata dell’interdizione.
 2 Se l’autore non ha superato il periodo di prova, con conseguente
 
 revoca della sospensione condizionale della pena detentiva ovvero
@@ -1317,18 +1396,6 @@ durata e contenuto oppure soppressa.
 
 chiedere all’autorità competente di attenuarne la durata o il contenuto
 oppure di sopprimerla.
-33
-34
-
-20
-
-RS 311.0
-RS 311.0
-
-Codice penale militare
-
-321.0
-
 5 Nei casi di cui ai capoversi 3 e 4, se non vi è da temere un ulteriore
 
 abuso e, per quanto si potesse ragionevolmente pretendere, l’autore ha
@@ -1338,12 +1405,24 @@ Art. 50abis
 3. Divieto di
 condurre
 
+44
+45
+
 Se l’autore ha utilizzato un veicolo a motore per commettere un crimine o un delitto e sussiste il rischio di un ulteriore abuso, il giudice può
-ordinare congiuntamente a una pena o a una misura secondo gli articoli 59–64 del Codice penale svizzero35 il ritiro della licenza di allievo
+ordinare congiuntamente a una pena o a una misura secondo gli articoli 59–64 del Codice penale svizzero45 il ritiro della licenza di allievo
 conducente o della licenza di condurre per una durata da un mese a
 cinque anni.
-Art. 50b
 
+RS 311.0
+RS 311.0
+
+21
+
+321.0
+
+Codice penale militare
+
+Art. 50b
 4. Pubblicazione
 della sentenza
 
@@ -1380,22 +1459,11 @@ di valori
 patrimoniali.
 Principi
 
-35
-
 1 Il giudice ordina la confisca dei valori patrimoniali che costituiscono
 
 il prodotto di un reato o erano destinati a determinare o a ricompensare
 l’autore di un reato, a meno che debbano essere restituiti alla persona
 lesa allo scopo di ripristinare la situazione legale.
-
-RS 311.0
-
-21
-
-321.0
-
-Codice penale militare
-
 2 La confisca non può essere ordinata se un terzo ha acquisito i valori
 
 patrimoniali ignorando i fatti che l’avrebbero giustificata, nella misura
@@ -1412,6 +1480,13 @@ della confisca.
 
 essere determinato o può esserlo soltanto con spese sproporzionate, il
 giudice può procedere a una stima.
+
+22
+
+321.0
+
+Codice penale militare
+
 Art. 51b
 Risarcimenti
 
@@ -1435,7 +1510,7 @@ criminale
 Il giudice ordina la confisca di tutti i valori patrimoniali di cui
 un’organizzazione criminale ha facoltà di disporre. I valori appartenenti
 a una persona che abbia partecipato a un’organizzazione criminale o
-l’abbia sostenuta (art. 260ter del Codice penale svizzero36) sono presunti sottoposti, fino a prova del contrario, alla facoltà di disporre
+l’abbia sostenuta (art. 260ter del Codice penale svizzero46) sono presunti sottoposti, fino a prova del contrario, alla facoltà di disporre
 dell’organizzazione.
 
 6. Assegnamenti
@@ -1444,21 +1519,9 @@ al danneggiato
 1 Se, in seguito a un crimine o a un delitto, alcuno patisce un danno
 
 Art. 53
-
-36
-
-22
-
-RS 311.0
-
 non coperto da un’assicurazione e si deve presumere che il danno o il
 torto morale non saranno risarciti dall’autore, il giudice assegna al
 danneggiato, a sua richiesta, fino all’importo del risarcimento o
-
-321.0
-
-Codice penale militare
-
 dell’indennità per torto morale stabiliti giudizialmente o mediante
 transazione:
 a.
@@ -1480,6 +1543,16 @@ danneggiato cede allo Stato la relativa quota del suo credito.
 
 cui gli assegnamenti non fossero possibili già nella sentenza penale.
 
+46
+
+RS 311.0
+
+23
+
+321.0
+
+Codice penale militare
+
 Capo quarto:
 Dell’assistenza riabilitativa, delle norme di condotta
 e dell’assistenza sociale volontaria
@@ -1488,7 +1561,7 @@ Applicabilità del
 Codice penale
 svizzero
 
-Sono applicabili gli articoli 93–96 del Codice penale svizzero37.
+Sono applicabili gli articoli 93–96 del Codice penale svizzero47.
 
 Capo quinto: Della prescrizione
 Art. 55
@@ -1516,7 +1589,7 @@ in sette anni, se per il reato è comminata un’altra pena.
 
 articoli 115, 117, 121 e 153–155 commessi su fanciulli minori di
 sedici anni, la prescrizione dell’azione penale decorre in tutti i casi
-fino al giorno in cui la vittima compie 25 anni.
+fino al giorno in cui la vittima compie venticinque anni.
 3 Se prima della scadenza del termine di prescrizione è stata pronun-
 
 ciata una sentenza di prima istanza, la prescrizione si estingue.
@@ -1524,20 +1597,15 @@ ciata una sentenza di prima istanza, la prescrizione si estingue.
 
 li (art. 156) e di reati secondo gli articoli 115–117, 121 e 153–155,
 commessi su fanciulli minori di sedici anni, è retta dai capoversi 1–3
-37
-
-RS 311.0
-
-23
-
-321.0
-
-Codice penale militare
-
-se il reato è stato commesso prima dell’entrata in vigore della modifica del presente Codice del 5 ottobre 200138 e il relativo termine di
+se il reato è stato commesso prima dell’entrata in vigore della modifica del presente Codice del 5 ottobre 200148 e il relativo termine di
 prescrizione non è ancora scaduto a tale data.
 Art. 56
 Decorrenza
+
+47
+48
+
+24
 
 La prescrizione decorre:
 a.
@@ -1553,6 +1621,13 @@ c.
 
 se il reato è continuato per un certo tempo, dal giorno in cui è
 cessata la continuazione.
+
+RS 311.0
+RU 2002 2993 3146
+
+321.0
+
+Codice penale militare
 
 Art. 57
 2. Prescrizione
@@ -1572,8 +1647,7 @@ più anni;
 
 c.
 
-in venti anni, se si tratta di una pena detentiva da cinque a
-meno di dieci anni;
+in venti anni, se si tratta di una pena detentiva da cinque a meno di dieci anni;
 
 d.
 
@@ -1583,7 +1657,6 @@ anno ma inferiore a cinque anni;
 e.
 
 in cinque anni, se si tratta di un’altra pena.
-
 2 Il termine di prescrizione di una pena detentiva è sospeso:
 
 a.
@@ -1600,25 +1673,18 @@ nel caso di liberazione condizionale, durante il tempo di prova.
 Art. 58
 Decorrenza
 
-38
-
-24
-
 La prescrizione decorre dal giorno in cui la sentenza acquista forza di
 cosa giudicata. In caso di sospensione condizionale della pena o di
 previa esecuzione di una misura, decorre dal giorno in cui è ordinata
 l’esecuzione della pena.
 
-RU 2002 2993 3146
-
-321.0
-
-Codice penale militare
-
-Art. 59
 3. Imprescrittibilità
 
 1 Sono imprescrittibili i crimini:
+
+Art. 59
+
+49
 
 a.
 
@@ -1629,7 +1695,7 @@ etnica, sociale o politica;
 b.
 
 ritenuti gravi dalle convenzioni di Ginevra del 12 agosto
-194939 e dagli altri accordi internazionali, ratificati dalla Svizzera, sulla protezione delle vittime della guerra, in quanto il
+194949 e dagli altri accordi internazionali, ratificati dalla Svizzera, sulla protezione delle vittime della guerra, in quanto il
 reato risulti particolarmente grave a causa del modo in cui è
 stato commesso; o
 
@@ -1639,6 +1705,14 @@ che, come mezzi d’estorsione o coazione, mettono o minacciano di mettere in pe
 persone, segnatamente con l’impiego di mezzi di distruzione
 di massa, lo scatenamento di una catastrofe o in connessione
 con una presa d’ostaggi.
+
+RS 0.518.12; 0.518.23; 0.518.42; 0.518.51
+
+25
+
+321.0
+
+Codice penale militare
 
 2 Il giudice può attenuare la pena nel caso in cui l’azione penale fosse
 
@@ -1652,33 +1726,47 @@ Capo sesto: Della responsabilità dell’impresa
 Art. 59a
 Punibilità
 
-1 Se in un’impresa, nell’esercizio di attività commerciali conformi allo
+1 Sono imprescrittibili:
 
-scopo imprenditoriale, è commesso un crimine o un delitto che, per
-carente organizzazione interna, non può essere ascritto a una persona
-fisica determinata, il crimine o il delitto è ascritto all’impresa. In
-questo caso l’impresa è punita con la multa fino a cinque milioni di
-franchi.
+a.
+
+il genocidio (art. 108);
+
+b.
+
+i crimini contro l’umanità (art. 109 cpv. 1 e 2);
+
+c.
+
+i crimini di guerra (art. 111 cpv. 1–3, 112 cpv. 1 e 2, 112a
+cpv. 1 e 2, 112b, 112c cpv. 1 e 2 e 112d);
+
+d.
+
+i crimini che, come mezzi d’estorsione o coazione, mettono o
+minacciano di mettere in pericolo la vita e l’integrità fisica
+di molte persone, segnatamente con l’impiego di mezzi di distruzione di massa, lo scatenamento di una catastrofe o una
+presa d’ostaggio.50
+
 2 Se si tratta di un reato ai sensi degli articoli 141 o 141a, l’impresa è
 
 punita a prescindere dalla punibilità delle persone fisiche qualora le si
 possa rimproverare di non avere preso tutte le misure organizzative
 ragionevoli e indispensabili per impedire un simile reato.
-3 Il giudice determina la multa in particolare in funzione della gravità
+3 I capoversi 1 lettere a, c e d nonché 2 si applicano se il 1° gennaio
 
-del reato, della gravità delle lacune organizzative e del danno provocato, nonché della capacità economica dell’impresa.
-
-39
-
-RS 0.518.12; 0.518.23; 0.518.42; 0.518.51
-
-25
-
-321.0
-
-Codice penale militare
-
+1983 l’azione penale o la pena non era ancora caduta in prescrizione
+secondo il diritto sino allora vigente. Il capoverso 1 lettera b si applica
+se al momento dell’entrata in vigore della modifica del 18 giugno
+2010 della presente legge l’azione penale o la pena non era ancora
+caduta in prescrizione secondo il diritto sino allora vigente.51
 4 Sono considerate imprese ai sensi del presente articolo:
+
+50
+
+51
+
+26
 
 a.
 
@@ -1695,6 +1783,17 @@ le società;
 d.
 
 le ditte individuali.
+
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+
+Codice penale militare
+
+321.0
 
 Art. 59b
 Procedura penale 1 In caso di procedimento penale l’impresa è rappresentata da una sola
@@ -1740,18 +1839,22 @@ dell’impresa (art. 59a e 59b) non sono applicabili alle contravvenzioni.
 2 Il tentativo e la complicità sono puniti soltanto nei casi espressamen-
 
 te previsti dalla legge.
+3 Le misure privative della libertà (art. 59–61 e 64 del Codice penale
 
-26
+svizzero52), l’interdizione dell’esercizio di una professione (art. 50) e
+la pubblicazione della sentenza (art. 50b) sono ammesse soltanto nei
+casi espressamente previsti dalla legge.
 
-Codice penale militare
+52
+
+RS 311.0
+
+27
 
 321.0
 
-3 Le misure privative della libertà (art. 59–61 e 64 del Codice penale
+Codice penale militare
 
-svizzero40), l’interdizione dell’esercizio di una professione (art. 50) e
-la pubblicazione della sentenza (art. 50b) sono ammesse soltanto nei
-casi espressamente previsti dalla legge.
 Art. 60c
 1 Se la legge non dispone altrimenti, il massimo della multa è di die-
 
@@ -1791,21 +1894,11 @@ utilità, il giudice ordina l’esazione della multa.
 Art. 60e
 Prescrizione
 
-40
-
 L’azione penale e la pena si prescrivono in tre anni.
-
-RS 311.0
-
-27
-
-321.0
-
-Codice penale militare
 
 Parte seconda: Dei singoli reati
 Capo primo: Dell’insubordinazione
-Art. 6141
+Art. 6153
 Disobbedienza
 
 1 Chiunque intenzionalmente disobbedisce a un ordine concernente il
@@ -1816,6 +1909,17 @@ punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
 multa.
 3 Nei casi poco gravi si applica una pena disciplinare.
+53
+
+28
+
+Nuovo testo giusta il n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+
+Codice penale militare
+
+321.0
+
 4 In tempo di guerra può essere pronunciata una pena detentiva. Se la
 
 disobbedienza avviene di fronte al nemico, può essere pronunciata la
@@ -1826,56 +1930,24 @@ minacce
 
 1 Chiunque offende con minacce o vie di fatto un capo od un superiore
 
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria42.43
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria54.55
 2 Nei casi poco gravi si applica una pena disciplinare.
-3 In tempo di guerra può essere pronunciata una pena detentiva44 fino
-a cinque anni.45
+3 In tempo di guerra può essere pronunciata una pena detentiva56 fino
 
+a cinque anni.57
 Art. 63
 Sedizione
 
 1. Se più persone, operando di concerto in un assembramento o in
 altro modo, partecipano al rifiuto d’obbedienza, a minacce o a vie di
 fatto verso un capo o un superiore, ogni compartecipe è punito con
-una pena detentiva o pecuniaria46.
+una pena detentiva o pecuniaria58.
 Nei casi poco gravi si applica una pena disciplinare.
-
-41
-42
-
-43
-44
-
-45
-
-46
-
-28
-
-Nuovo testo giusta il n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921 943; FF 2002 6968).
-Nuova esp. giusta il n. II 1 cpv. 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1037 1058; FF 1977 II 1).
-Nuova espr. giusta il n. II 1 cpv. 1 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Introdotto dal n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1037 1058; FF 1977 II 1).
-Nuova espr. giusta il n. II 1 cpv. 15 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-
-Codice penale militare
-
-321.0
-
 Gli agenti principali sono puniti più severamente; lo stesso avviene
 degli ufficiali e dei sottufficiali che abbiano partecipato alla sedizione.
-2.47 Se la sedizione avviene in faccia al nemico, può essere pronunciata la pena detentiva a vita.
+2.59 Se la sedizione avviene in faccia al nemico, può essere pronunciata la pena detentiva a vita.
 Art. 64
+
 Concerto
 per la sedizione
 
@@ -1884,8 +1956,34 @@ sedizione, ciascuna di esse è punita con una pena detentiva sino a tre
 anni o con una pena pecuniaria.
 Nei casi poco gravi si applica una pena disciplinare.
 2. In tempo di guerra può essere pronunciata una pena detentiva.
-Art. 65
 
+54
+55
+56
+57
+58
+59
+
+Nuova espr. giusta il n. II 1 cpv. 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980
+(RU 1979 1037; FF 1977 II 1).
+Nuova espr. giusta il n. II 1 cpv. 1 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Introdotto dal n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980 (RU 1979 1037;
+FF 1977 II 1).
+Nuova espr. giusta il n. II 1 cpv. 15 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
+(RU 1992 1679; FF 1991 II 1216, IV 173).
+
+29
+
+321.0
+
+Codice penale militare
+
+Art. 65
 Reati contro
 una guardia
 
@@ -1922,21 +2020,10 @@ di un reclamo
 denuncia penale,
 chiunque fa scientemente un rapporto inveritiero sopra un reclamo o
 una denuncia penale,
-
-47
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
-(RU 1992 1679 1683; FF 1991 II 1216, IV 173).
-
-29
-
-321.0
-
-Codice penale militare
-
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 2. Nei casi poco gravi si applica una pena disciplinare.
 Art. 69
+
 Usurpazione
 di comando
 
@@ -1951,11 +2038,17 @@ Messa in
 pericolo di un
 subalterno
 
+30
+
 1 Chiunque,
 
 senza un sufficiente motivo di servizio, mette in serio
 pericolo la vita o la salute d’un subalterno o d’un inferiore è punito
 con una pena detentiva sino a tre anni o con una pena pecuniaria.
+
+Codice penale militare
+
+321.0
 
 2 Nei casi poco gravi si applica una pena disciplinare.
 
@@ -1970,7 +2063,7 @@ pena pecuniaria.
 2 Nei casi poco gravi si applica una pena disciplinare.
 
 Capo terzo: Della violazione dei doveri di servizio
-Art. 7248
+Art. 7260
 Inosservanza di
 prescrizioni di
 servizio
@@ -1986,18 +2079,6 @@ multa.
 4 In tempo di guerra può essere pronunciata la pena detentiva o pecu-
 
 niaria.
-
-48
-
-30
-
-Nuovo testo giusta il n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921 943; FF 2002 6968).
-
-Codice penale militare
-
-321.0
-
 Art. 73
 Abuso e
 sperpero di
@@ -2010,14 +2091,25 @@ chiunque adopera abusivamente tali cose a lui accessibili,
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria, ove non sia applicabile un’altra disposizione penale.
 2. Nei casi poco gravi si applica una pena disciplinare.
 3. In tempo di guerra può essere pronunciata una pena detentiva.
-Art. 7449
 
+60
+
+Nuovo testo giusta il n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+
+31
+
+321.0
+
+Codice penale militare
+
+Art. 7461
 Vigliaccheria
 
 Chiunque, in faccia al nemico, per vigliaccheria si tiene nascosto,
 fugge od abbandona arbitrariamente il suo posto, è punito con la pena
-detentiva a vita o con una pena detentiva50.
-Art. 7551
+detentiva a vita o con una pena detentiva62.
+Art. 7563
 
 Capitolazione
 
@@ -2038,30 +2130,11 @@ non poter adempiere i suoi doveri di servizio come guardia,
 chiunque arbitrariamente abbandona il proprio posto di guardia o trasgredisce in altro modo le disposizioni sul servizio di guardia,
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 2. Nei casi poco gravi si applica una pena disciplinare.
-
-49
-50
-
-51
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
-(RU 1992 1679 1683; FF 1991 II 1216, IV 173).
-Nuova espr. giusta il n. II 1 cpv. 16 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
-(RU 1992 1679 1683; FF 1991 II 1216, IV 173).
-
-31
-
-321.0
-
-Codice penale militare
-
-3.52 In tempo di guerra può essere pronunciata una pena detentiva.
+3.64 In tempo di guerra può essere pronunciata una pena detentiva.
 Se il reato avviene intenzionalmente in faccia al nemico, può essere
 pronunciata la pena detentiva a vita.
-Art. 7753
+Art. 7765
+
 Violazione
 del segreto
 di servizio
@@ -2070,10 +2143,33 @@ di servizio
 militare o di funzionario o di cui ha avuto notizia in tale qualità, è
 punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 Nei casi poco gravi si applica una pena disciplinare.
+
+61
+62
+63
+64
+65
+
+32
+
+Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
+(RU 1992 1679; FF 1991 II 1216, IV 173).
+Nuova espr. giusta il n. II 1 cpv. 16 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
+(RU 1992 1679; FF 1991 II 1216, IV 173).
+Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
+(RU 1992 1679; FF 1991 II 1216, IV 173).
+Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+
+Codice penale militare
+
+321.0
+
 2. La rivelazione del segreto è punibile anche dopo la cessazione della
 qualità di militare o della funzione.
-Art. 7854
-
+Art. 7866
 Falsità in
 documenti di
 servizio
@@ -2093,7 +2189,7 @@ Omessa
 denuncia di reato
 
 essendo a notizia che si sta ordendo una sedizione
-(art. 63), una diserzione (art. 8355) o un tradimento (art. 86 a 91),
+(art. 63), una diserzione (art. 8367) o un tradimento (art. 86 a 91),
 omette di farne denuncia, è punito con una pena detentiva sino a tre
 anni o con una pena pecuniaria, qualora il reato sia stato commesso o
 tentato.
@@ -2102,45 +2198,46 @@ tentato.
 3 Il colpevole va esente da pena, se le sue strette relazioni con la per-
 
 sona non denunciata rendono scusabile la sua condotta.
-52
-53
-54
-55
+Art. 80
+Ebbrezza
 
-32
+1. Chiunque, essendo in istato di ebbrezza, suscita pubblico scandalo
+è punito con una pena pecuniaria sino a 90 aliquote giornaliere68.
+2. Chiunque, essendo in istato di irresponsabilità a cagione di ebbrezza colposa, prodotta da alcool o da altra intossicazione, commette un
+fatto represso come crimine o delitto, è punito con una pena pecuniaria
+sino a 180 aliquote giornaliere69.
 
-Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
-(RU 1992 1679 1683; FF 1991 II 1216, IV 173).
+66
+67
+68
+69
+
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
+(RU 57 1337; FF 1940 513).
 Ora: art. 81
+Nuova espr. giusta il n. II 1 cpv. 11 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. II 1 cpv. 12 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+
+33
 
 321.0
 
 Codice penale militare
 
-Art. 80
-Ebbrezza
-
-1. Chiunque, essendo in istato di ebbrezza, suscita pubblico scandalo
-è punito con una pena pecuniaria sino a 90 aliquote giornaliere56.
-2. Chiunque, essendo in istato di irresponsabilità a cagione di ebbrezza colposa, prodotta da alcool o da altra intossicazione, commette un
-fatto represso come crimine o delitto, è punito con una pena pecuniaria
-sino a 180 aliquote giornaliere57.
 La pena è una pena detentiva sino a tre anni o una pena pecuniaria se
 il colpevole, agendo in tale stato di irresponsabilità, ha commesso un
-reato punibile con la sola pena della pena detentiva.58
+reato punibile con la sola pena della pena detentiva.70
 3. Nei casi poco gravi si applica una pena disciplinare.
 
 Capo quarto: Dei reati contro i doveri del servizio
-Art. 8159
+Art. 8171
 Rifiuto del
 servizio e
 diserzione
 
-1 È punito con una pena detentiva fino a 18 mesi o con una pena
+1 È punito con una pena detentiva fino a diciotto mesi o con una pena
 
 pecuniaria chiunque, nell’intenzione di rifiutare il servizio militare:
 a.
@@ -2162,54 +2259,46 @@ non vi ritorna dopo un’assenza giustificata;
 e.
 
 disobbedisce, dopo l’entrata in servizio militare, a un ordine a
-lui diretto concernente il servizio.60
+lui diretto concernente il servizio.72
 
 1bis In caso di reati ai sensi del capoverso 1 non possono essere pronunciate pene pecuniarie o lavori di pubblica utilità se contemporaneamente viene decisa l’esclusione dall’esercito ai sensi dell’articolo
-49.61
-
-56
-
-57
-
-58
-59
-60
-61
-
-Nuova espr. giusta il n. II 1 cpv. 11 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuova espr. giusta il n. II 1 cpv. 12 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuovo testo del per. 2 giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
-(RU 1992 1679 1683; FF 1991 II 1216, IV 173).
-Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo,
-in vigore dal 1° ott. 1996 (RS 824.0).
-Nuovo testo giusta il n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921 943; FF 2002 6968).
-Introdotto dal n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare (RU 2004 921 943; FF 2002 6968). Nuovo testo giusta il n. I della LF del
-3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri
-adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701 708; FF 2007 7545).
-
-33
-
-321.0
-
-Codice penale militare
-
+49.73
 2 In servizio attivo la pena è una pena detentiva o pecuniaria.
 3 Chiunque, quale membro di una comunità religiosa, rifiuta per moti-
 
 vi religiosi di prestare servizio militare e non presenta una domanda
 d’ammissione al servizio civile è dichiarato colpevole e viene obbligato a prestare un lavoro di pubblico interesse, la cui durata è stabilita
-conformemente all’articolo 8 della legge del 6 ottobre 199562 sul servizio civile. La prestazione di lavoro si svolge nell’ambito e giusta le
+conformemente all’articolo 8 della legge del 6 ottobre 199574 sul servizio civile. La prestazione di lavoro si svolge nell’ambito e giusta le
 prescrizioni del servizio civile. Il giudice può pronunciare l’esclusione
 dall’esercito.
 4 Chiunque rende verosimile di non poter conciliare con la propria
 
 coscienza il servizio d’istruzione per conseguire un grado superiore,
+70
+71
+72
+73
+
+74
+
+34
+
+Nuovo testo del per. 2 giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
+(RU 1992 1679; FF 1991 II 1216, IV 173).
+Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo,
+in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
+Nuovo testo giusta il n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+Introdotto dal n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
+disciplinare (RU 2004 921; FF 2002 6968). Nuovo testo giusta il n. I della LF del
+3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri
+adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+RS 824.0
+
+321.0
+
+Codice penale militare
+
 ma è disposto a prestare servizio militare con il suo grado attuale,
 viene obbligato a prestare un lavoro di pubblico interesse. Quest’ultimo dura di regola 1,1 volte la durata del servizio d’istruzione rifiutato e si svolge nell’ambito e secondo le prescrizioni del servizio
 civile.
@@ -2231,7 +2320,7 @@ c.
 viene dichiarato inabile al servizio e questa inabilità sussisteva
 già al momento del rifiuto del servizio.
 
-Art. 8263
+Art. 8275
 Omissione del
 servizio e
 assenza
@@ -2254,42 +2343,47 @@ abbandona senza permesso la sua truppa o il posto di servizio;
 
 d.
 
-non vi ritorna dopo un’assenza giustificata.64
+non vi ritorna dopo un’assenza giustificata.76
 
 2 Nei casi poco gravi si applica una pena disciplinare.
 3 In servizio attivo la pena è una pena detentiva sino a tre anni o una
 
 pena pecuniaria.
-
-62
-63
-64
-
-34
-
-RS 824.0
-Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo,
-in vigore dal 1° ott. 1996 (RS 824.0).
-Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921 943; FF 2002 6968).
-
-321.0
-
-Codice penale militare
-
 4 Se più tardi l’autore si presenta spontaneamente in servizio, il giudi-
 
-ce può attenuare la pena (art. 42a).65
+ce può attenuare la pena (art. 42a).77
 5 Fatto salvo l’articolo 84, l’autore è esente da pena se è dichiarato
 
 inabile al servizio e questa inabilità sussisteva già al momento
 dell’omissione del servizio.
-Art. 8366
+Art. 8378
 Omissione del
 servizio per
 negligenza
+75
+76
+77
+78
+79
 
-1 È punito con la multa67 chiunque, per negligenza:
+1 È punito con la multa79 chiunque, per negligenza:
+
+Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo,
+in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
+Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Revisione dell’ordinamento
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+Nuovo testo giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo,
+in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
+Nuova espr. giusta il n. II 1 cpv. 5 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+
+35
+
+321.0
+
+Codice penale militare
 
 a.
 
@@ -2305,7 +2399,7 @@ abbandona senza permesso la sua truppa o il posto di servizio;
 
 d.
 
-non vi ritorna dopo un’assenza giustificata.68
+non vi ritorna dopo un’assenza giustificata.80
 
 2 Nei casi poco gravi si applica una pena disciplinare.
 3 In servizio attivo il giudice può pronunciare una pena pecuniaria sino
@@ -2315,7 +2409,7 @@ a 90 aliquote giornaliere.
 
 inabile al servizio e questa inabilità sussisteva già al momento
 dell’omissione del servizio.
-Art. 8469
+Art. 8481
 Inosservanza di
 una chiamata in
 servizio militare
@@ -2325,36 +2419,8 @@ servizio militare
 servizio o omissione del servizio per negligenza, non ottempera a una
 chiamata in servizio per la giornata informativa, per il reclutamento o
 per il servizio militare, pur essendo in grado di entrare in servizio, è
-punito con la multa.70
+punito con la multa.82
 2 Nei casi poco gravi si applica una pena disciplinare.
-
-65
-66
-67
-
-68
-69
-70
-
-Nuovo testo giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo,
-in vigore dal 1° ott. 1996 (RS 824.0).
-Nuova espr. giusta il n. II 1 cpv. 5 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921 943; FF 2002 6968).
-Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo,
-in vigore dal 1° ott. 1996 (RS 824.0).
-Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921 943; FF 2002 6968).
-
-35
-
-321.0
-
-Codice penale militare
 
 Art. 85
 Omissione
@@ -2368,6 +2434,23 @@ chiunque, durante il tempo di guerra, essendo stato fatto prigioniero di
 guerra, omette, alla fine della sua prigionia, di annunciarsi immediatamente a qualche truppa od autorità militare,
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
+80
+81
+82
+
+36
+
+Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Revisione dell’ordinamento
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo,
+in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
+Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Revisione dell’ordinamento
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+
+Codice penale militare
+
+321.0
+
 Capo quinto:
 Dei reati contro la difesa nazionale e contro la forza
 difensiva del Paese
@@ -2376,9 +2459,9 @@ Art. 86
 Spionaggio e
 violazione
 proditoria di
-segreti militari71
+segreti militari83
 
-1.72 Chiunque scruta fatti, disposizioni, procedimenti o oggetti che
+1.84 Chiunque scruta fatti, disposizioni, procedimenti o oggetti che
 devono essere tenuti segreti nell’interesse della difesa nazionale, poiché la loro rivelazione minaccerebbe l’adempimento del mandato di
 parti essenziali dell’esercito, allo scopo di rivelarli o renderli accessibili a uno Stato estero o ai suoi agenti,
 chiunque intenzionalmente rivela o rende accessibili a uno Stato estero
@@ -2386,30 +2469,13 @@ o ai suoi agenti, fatti, disposizioni, procedimenti o oggetti che devono
 essere tenuti segreti nell’interesse della difesa nazionale, poiché la loro
 rivelazione minaccerebbe l’adempimento del mandato di parti essenziali dell’esercito,
 è punito con una pena detentiva.
-2.73 Se questi atti vengono commessi mentre delle truppe si trovano in
+2.85 Se questi atti vengono commessi mentre delle truppe si trovano in
 servizio attivo, la pena è una pena detentiva non inferiore a tre anni.
 Se con questi atti il colpevole turba o mette in pericolo le operazioni
 dell’esercito svizzero, può essere pronunciata la pena detentiva a vita.
 3. Se il colpevole ha agito per negligenza, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.
+Art. 86a86
 
-71
-72
-73
-
-36
-
-Nuovo testo giusta il n. II della LF del 10 ott. 1997, in vigore dal 1° apr. 1998
-(RU 1998 1852 856; FF 1996 IV 449).
-Nuovo testo giusta il n. II della LF del 10 ott. 1997, in vigore dal 1° apr. 1998
-(RU 1998 1852 856; FF 1996 IV 449).
-Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
-(RU 1992 1679 1683; FF 1991 II 1216, IV 173).
-
-Codice penale militare
-
-321.0
-
-Art. 86a74
 Sabotaggio
 
 Chiunque distrugge o danneggia impianti o cose che servono all’armata ovvero ne mette in pericolo l’uso,
@@ -2419,43 +2485,21 @@ chiunque impedisce, turba o mette in pericolo l’attività di un’autorità o
 di un funzionario;
 chiunque fabbrica, si procura, conserva, trasmette ad altri o usa oggetti
 di vestiario o d’equipaggiamento o segni distintivi dell’esercito svizzero o delle sue organizzazioni ausiliarie,
-e scientemente nuoce con ciò alla difesa nazionale o la mette in pericolo,
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria, nei casi gravi con una pena detentiva non inferiore ad un
-anno75.
-Art. 87
 
-Tradimento
-militare
+83
+84
+85
+86
 
-1. Chiunque, mentre delle truppe si trovano in servizio attivo, intenzionalmente turba o mette direttamente in pericolo operazioni dell’esercito svizzero; chiunque in particolare danneggia o distrugge
-mezzi di comunicazione o d’informazione, impianti o cose che servono all’esercito, od impedisce o turba l’esercizio di stabilimenti
-aventi lo stesso scopo, è punito con una pena detentiva non inferiore a
-tre anni.
-2. Chiunque, mentre delle truppe si trovano in servizio attivo, intenzionalmente turba o mette indirettamente in pericolo operazioni dell’esercito svizzero; chiunque in particolare turba l’ordine pubblico od
-impedisce o turba esercizi importanti per la popolazione o per l’amministrazione dell’esercito, è punito con una pena detentiva o con una
-pena pecuniaria non inferiore a 180 aliquote giornaliere76.
-3.77 Nei casi gravi può essere pronunciata la pena detentiva a vita.
-4. Se il colpevole ha agito per negligenza, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.
-
-74
-
-75
-
-76
-
-77
-
-Introdotto dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513). Nuovo testo
-giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951 (RU 1951 435 452;
-FF 1949 685).
-Nuova espr. giusta il n. II 1 cpv. 17 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuova espr. giusta il n. II 1 cpv. 18 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
+Nuovo testo giusta il n. II della LF del 10 ott. 1997, in vigore dal 1° apr. 1998
+(RU 1998 1852 856; FF 1996 IV 449).
+Nuovo testo giusta il n. II della LF del 10 ott. 1997, in vigore dal 1° apr. 1998
+(RU 1998 1852 856; FF 1996 IV 449).
 Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
-(RU 1992 1679 1683; FF 1991 II 1216, IV 173).
+(RU 1992 1679; FF 1991 II 1216, IV 173).
+Introdotto dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513). Nuovo testo
+giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951 (RU 1951 435;
+FF 1949 685).
 
 37
 
@@ -2463,7 +2507,26 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 199
 
 Codice penale militare
 
-Art. 8878
+e scientemente nuoce con ciò alla difesa nazionale o la mette in pericolo,
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria, nei casi gravi con una pena detentiva non inferiore ad un anno87.
+Art. 87
+Tradimento
+militare
+
+1. Chiunque, mentre delle truppe si trovano in servizio attivo, intenzionalmente turba o mette direttamente in pericolo operazioni
+dell’esercito svizzero; chiunque in particolare danneggia o distrugge
+mezzi di comunicazione o d’informazione, impianti o cose che servono all’esercito, od impedisce o turba l’esercizio di stabilimenti
+aventi lo stesso scopo, è punito con una pena detentiva non inferiore a
+tre anni.
+2. Chiunque, mentre delle truppe si trovano in servizio attivo, intenzionalmente turba o mette indirettamente in pericolo operazioni
+dell’esercito svizzero; chiunque in particolare turba l’ordine pubblico
+od impedisce o turba esercizi importanti per la popolazione o per
+l’amministrazione dell’esercito, è punito con una pena detentiva o con
+una pena pecuniaria non inferiore a 180 aliquote giornaliere88.
+3.89 Nei casi gravi può essere pronunciata la pena detentiva a vita.
+4. Se il colpevole ha agito per negligenza, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.
+Art. 8890
+
 Franchi tiratori
 
 Chiunque, in tempo di guerra, intraprende atti di ostilità contro l’esercito svizzero, senza appartenere alla forza armata nemica riconosciuta
@@ -2474,15 +2537,36 @@ Art. 89
 Diffusione di
 notizie false
 
+87
+88
+89
+90
+
+38
+
 1 Chiunque, mentre delle truppe si trovano in servizio attivo, intenzio-
 
 nalmente turba o mette in pericolo le operazioni dell’esercito svizzero
+
+Nuova espr. giusta il n. II 1 cpv. 17 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. II 1 cpv. 18 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
+(RU 1992 1679; FF 1991 II 1216, IV 173).
+Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
+(RU 1992 1679; FF 1991 II 1216, IV 173).
+
+Codice penale militare
+
+321.0
+
 diffondendo false notizie, è punito con una pena detentiva o con una
-pena pecuniaria non inferiore a 60 aliquote giornaliere79.
+pena pecuniaria non inferiore a 60 aliquote giornaliere91.
 2 Se il colpevole ha agito per negligenza, la pena è una pena detentiva
 
 sino a tre anni o una pena pecuniaria.
-Art. 9080
+Art. 9092
 Uso d’armi
 contro la
 Confederazione
@@ -2503,31 +2587,9 @@ chiunque favorisce il nemico con prestazioni di servizio o somministrazioni,
 chiunque coopera o sottoscrive ad un prestito di uno Stato in guerra
 con la Svizzera,
 è punito con una pena detentiva o con una pena pecuniaria non inferiore a 180 aliquote giornaliere.
-2.81 Nei casi gravi può essere pronunciata la pena detentiva a vita.
-
-78
-79
-
-80
-81
-
-38
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
-(RU 1992 1679 1683; FF 1991 II 1216, IV 173).
-Nuova espr. giusta il n. II 1 cpv. 19 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
-(RU 1992 1679 1683; FF 1991 II 1216, IV 173).
-
-Codice penale militare
-
-321.0
-
+2.93 Nei casi gravi può essere pronunciata la pena detentiva a vita.
 Art. 92
+
 2. Violazione
 della neutralità.
 Atti di ostilità
@@ -2542,15 +2604,35 @@ Spionaggio a
 danno di Stati
 esteri
 
-1.82 Chiunque, nel territorio della Svizzera, raccoglie informazioni
+91
+92
+93
+94
+
+1.94 Chiunque, nel territorio della Svizzera, raccoglie informazioni
 militari per conto di uno Stato estero in danno di un altro Stato estero,
 ovvero organizza un servizio siffatto,
+
+Nuova espr. giusta il n. II 1 cpv. 19 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
+(RU 1992 1679; FF 1991 II 1216, IV 173).
+Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+
+39
+
+321.0
+
+Codice penale militare
+
 chiunque arruola persone per servizi siffatti o li favorisce,
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 2. Nei casi gravi può essere pronunciata una pena detentiva.
 3. La corrispondenza ed il materiale sono confiscati.
-Art. 9483
-
+Art. 9495
 3. Indebolimento
 della forza
 difensiva del
@@ -2570,37 +2652,20 @@ non sono punibili.
 
 favorisce l’arruolamento è punito con una pena detentiva sino a tre
 anni o con una pena pecuniaria non inferiore a 30 aliquote giornaliere.
-Con la pena detentiva dev’essere cumulata la pena pecuniaria84.
+Con la pena detentiva dev’essere cumulata la pena pecuniaria96.
 4 In tempo di guerra può essere pronunciata una pena detentiva.
 
 Art. 95
 Mutilazione
 
-82
-83
-84
-
 1. Chiunque, per mezzo di mutilazione od in altro modo, ad opera
 propria o di terzi, si rende inetto, del tutto o in parte, a prestare il servizio militare permanentemente o temporaneamente,
-
-Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951
-(RU 1951 435 452; FF 1949 685).
-Nuova espr. giusta il n. II 1 cpv. 20 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-
-39
-
-321.0
-
-Codice penale militare
-
 chiunque mutila od in altro modo rende taluno, con suo consenso,
 inetto, del tutto od in parte, a prestare il servizio militare permanentemente o temporaneamente,
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 2. In tempo di guerra può essere pronunciata una pena detentiva.
 Art. 96
+
 Frode per liberarsi del servizio
 
 1 Chiunque, allo scopo di sottrarre permanentemente o temporanea-
@@ -2610,14 +2675,28 @@ civili competenti, è punito con una pena detentiva sino a tre anni o con
 una pena pecuniaria.
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-Art. 9785
+95
+96
+
+40
+
+Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951
+(RU 1951 435; FF 1949 685).
+Nuova espr. giusta il n. II 1 cpv. 20 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+
+Codice penale militare
+
+321.0
+
+Art. 9797
 Violazione di
 obblighi
 contrattuali
 
 1. Chiunque, mentre delle truppe si trovano in servizio attivo, intenzionalmente non eseguisce prestazioni contrattuali per l’esercito o non
 le eseguisce conformemente al contratto, è punito con la una pena
-detentiva sino a cinque anni o con una pena pecuniaria86.
+detentiva sino a cinque anni o con una pena pecuniaria98.
 Se l’inadempimento dipende da negligenza, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.
 2. Nelle stesse pene incorrono i sottofornitori, mediatori od impiegati
 che sono stati cagione dell’inadempimento del contratto.
@@ -2632,36 +2711,17 @@ incitamento alla
 violazione degli
 obblighi militari
 
-1.87 Chiunque pubblicamente provoca alla disobbedienza agli ordini
+1.99 Chiunque pubblicamente provoca alla disobbedienza agli ordini
 militari, alla violazione dei doveri di servizio, al rifiuto del servizio od
 alla diserzione,
 chiunque incita una persona obbligata al servizio militare a commettere un reato siffatto,
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
-
-85
-86
-
-87
-
-40
-
-Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951
-(RU 1951 435 452; FF 1949 685).
-Nuova espr. giusta il n. II 1 cpv. 3 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-
-Codice penale militare
-
-321.0
-
 2. La pena é una pena detentiva o pecuniaria se il colpevole ha provocato o incitato alla diserzione dal servizio attivo, alla sedizione o al
 concerto per la sedizione.
 3. Se la provocazione o l’incitamento avviene in faccia al nemico, il
 colpevole è punito con una pena detentiva.
-Art. 9988
+Art. 99100
+
 Mene contro
 la disciplina
 militare
@@ -2673,9 +2733,28 @@ alla diserzione,
 chiunque aderisce a un gruppo siffatto o partecipa alle sue mene,
 chiunque si adopera alla formazione di gruppi siffatti o ne segue le
 istruzioni,
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
-Art. 10089
 
+97
+
+Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951
+(RU 1951 435; FF 1949 685).
+98
+Nuova espr. giusta il n. II 1 cpv. 3 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+99
+Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+100 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+
+41
+
+321.0
+
+Codice penale militare
+
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+Art. 100101
 Turbamento del
 servizio militare
 
@@ -2700,21 +2779,6 @@ pecuniaria.
 3 Il colpevole può andare impunito qualora l’ingiuriato abbia dato egli
 
 stesso immediato motivo all’offesa col suo contegno sconveniente.
-
-88
-89
-
-Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-Nuovo testo giusta il n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1037 1058; FF 1977 II 1).
-
-41
-
-321.0
-
-Codice penale militare
-
 Art. 102
 Diffusione di
 false notizie
@@ -2724,7 +2788,7 @@ notizie che sa essere false, nell’intento di turbare o di intralciare le
 misure ordinate da autorità o da comandanti di truppe, d’incitare le
 truppe all’insubordinazione o di suscitare nel pubblico il timore o lo
 spavento, è punito con una pena detentiva o pecuniaria.
-Art. 10390
+Art. 103102
 
 Falsificazione
 d’ordini o di
@@ -2737,8 +2801,21 @@ militare,
 chiunque fa uso di tali ordini od istruzioni contraffatti o alterati,
 è punito con una pena detentiva o pecuniaria.
 2. La pena è una pena detentiva sino a tre anni o con una pena pecuniaria
-Art. 104
 
+101
+
+Nuovo testo giusta il n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980
+(RU 1979 1037; FF 1977 II 1).
+102 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+
+42
+
+Codice penale militare
+
+321.0
+
+Art. 104
 1 Chiunque incita un internato od un prigioniero di guerra alla disobIncitamento di
 internati o di
 prigionieri all’in- bedienza ad ordini militari o alla violazione dei doveri di servizio è
@@ -2762,24 +2839,9 @@ con una pena detentiva sino a tre anni o con una pena pecuniaria.
 pecuniaria.
 I compartecipi, che hanno commesso atti di violenza contro le persone
 o le cose, sono puniti con una pena detentiva sino a tre anni o con una
-pena pecuniaria non inferiore a 30 aliquote giornaliere91.
+pena pecuniaria non inferiore a 30 aliquote giornaliere103.
+Art. 106104
 
-90
-91
-
-42
-
-Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-Nuova espr. giusta il n. II 1 cpv. 21 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-
-Codice penale militare
-
-321.0
-
-Art. 10692
 Violazione di
 segreti militari
 
@@ -2790,42 +2852,23 @@ procedimenti o fatti, che devono essere tenuti segreti nell’interesse
 della difesa nazionale o in virtù di obblighi contrattuali, poiché la loro
 rivelazione minaccerebbe l’adempimento del mandato di parti essenziali dell’esercito, o indebitamente s’impossessa di tali atti o oggetti, li
 copia o riproduce, è punito con una pena detentiva sino a cinque anni
-o con una pena pecuniaria.93
+o con una pena pecuniaria.105
 2 In caso di servizio attivo la pena è una pena detentiva.
 3 Se il colpevole ha agito per negligenza, la pena è una pena detentiva
 
 sino a tre anni o una pena pecuniaria.
-4 Nei casi poco gravi si applica una pena disciplinare.94
+4 Nei casi poco gravi si applica una pena disciplinare.106
 
-Art. 10795
-Disobbedienza a
-misure prese
-dalle autorità
-militari e civili
+103
 
-Chiunque, intenzionalmente o per negligenza, contravviene alle ordinanze pubblicate o agli ordini generali che il Consiglio federale, un
-Governo cantonale od altra autorità competente civile o militare ha
-emanato per la tutela degli interessi militari o della neutralità o nell’esercizio delle proprie attribuzioni di polizia,
-chiunque intenzionalmente contravviene agli ordini speciali od avvisi
-emanati per la tutela degli interessi militari da un’autorità militare, da
-un militare o da un’autorità civile,
-è punito, ove non sia applicabile un’altra disposizione penale, con una
-pena detentiva sino a tre anni o con una pena pecuniaria oppure, nei
-casi poco gravi, con una pena disciplinare.
-
-92
-93
-94
-95
-
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968
-(RU 1968 228 238; FF 1967 I 421).
-Nuovo testo giusta il n. II della LF del 10 ott. 1997, in vigore dal 1° apr. 1998
+Nuova espr. giusta il n. II 1 cpv. 21 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+104 Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968
+(RU 1968 228; FF 1967 I 421).
+105 Nuovo testo giusta il n. II della LF del 10 ott. 1997, in vigore dal 1° apr. 1998
 (RU 1998 1852 856; FF 1996 IV 449).
-Introdotto dal n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1037 1058; FF 1977 II 1).
-Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951
-(RU 1951 435 452; FF 1949 685).
+106 Introdotto dal n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980
+(RU 1979 1037; FF 1977 II 1).
 
 43
 
@@ -2833,119 +2876,159 @@ Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 195
 
 Codice penale militare
 
-Capo sesto:
-Dei reati contro il diritto delle genti in caso di
-conflitto armato96
-Art. 10897
-Campo di
-applicazione
+Art. 107107
+Disobbedienza a
+misure prese
+dalle autorità
+militari e civili
 
-1 Le disposizioni del presente capo sono applicabili in caso di guerra
+Chiunque, intenzionalmente o per negligenza, contravviene alle ordinanze pubblicate o agli ordini generali che il Consiglio federale, un
+Governo cantonale od altra autorità competente civile o militare ha
+emanato per la tutela degli interessi militari o della neutralità o
+nell’esercizio delle proprie attribuzioni di polizia,
+chiunque intenzionalmente contravviene agli ordini speciali od avvisi
+emanati per la tutela degli interessi militari da un’autorità militare, da
+un militare o da un’autorità civile,
+è punito, ove non sia applicabile un’altra disposizione penale, con una
+pena detentiva sino a tre anni o con una pena pecuniaria oppure, nei
+casi poco gravi, con una pena disciplinare.
 
-dichiarata e di altri conflitti armati fra due o più Stati; le violazioni
-della neutralità e le opposizioni con la forza a tali violazioni sono
-parificate ai conflitti armati.
-2 La violazione di convenzioni internazionali è parimente punibile, se
-le convenzioni prevedono un campo di applicazione più esteso.
+Capo sesto:108 Genocidio e crimini contro l’umanità
+Art. 108
+Genocidio
 
-Art. 10998
-Violazione
-delle leggi
-della guerra
+Chiunque, nell’intento di distruggere, del tutto o in parte, un gruppo
+nazionale, razziale, religioso, etnico, sociale o politico in quanto tale:
+a.
 
-1 Chiunque contravviene alle prescrizioni di convenzioni internazio-
+uccide membri di un siffatto gruppo o ne lede gravemente
+l’integrità fisica o mentale;
 
-nali sulla condotta della guerra e sulla protezione delle persone e dei
-beni,
-chiunque viola altre leggi e usi riconosciuti della guerra,
-è punito, in quanto non siano applicabili disposizioni più severe, con
-una pena detentiva sino a tre anni o con una pena pecuniaria, nei casi
-gravi con una pena detentiva non inferiore ad un anno.
-2 Nei casi poco gravi si applica una pena disciplinare.
+b.
 
-Art. 11099
-Abuso
-di emblemi
-internazionali
+sottopone membri del gruppo a condizioni di vita atte a provocare la distruzione totale o parziale del gruppo;
 
-96
-97
-98
-99
+c.
+
+ordina o prende misure volte a impedire le nascite all’interno
+del gruppo;
+
+d.
+
+trasferisce o fa trasferire con la forza fanciulli del gruppo a un
+altro gruppo,
+
+è punito con una pena detentiva a vita o con una pena detentiva non
+inferiore a dieci anni.
+Art. 109
+Crimini contro
+l’umanità
+a. Omicidio
+intenzionale
+
+107
+
+1 Chiunque, nell’ambito di un attacco esteso o sistematico contro
+
+popolazioni civili:
+a.
+
+uccide intenzionalmente una persona;
+
+Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951
+(RU 1951 435; FF 1949 685).
+108 Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
 
 44
-
-Chiunque abusa dell’emblema o della protezione della Croce Rossa,
-della Mezzaluna Rossa, del Leone e del Sole Rossi, dell’emblema del
-terzo Protocollo aggiuntivo alle Convenzioni di Ginevra o dello scudo
-dei beni culturali per preparare o commettere atti di ostilità, è punito
-con una pena detentiva sino a tre anni o con una pena pecuniaria, nei
-casi gravi con una pena detentiva non inferiore ad un anno.
-
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968
-(RU 1968 228 238; FF 1967 I 421).
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968
-(RU 1968 228 238; FF 1967 I 421).
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968
-(RU 1968 228 238; FF 1967 I 421).
-Nuovo testo giusta il l’art. 2 n. 1 del DF del 24 mar. 2006 che approva e traspone nel
-diritto svizzero il terzo Prot. aggiuntivo dell’8 dic. 2005 alle Conv. di Ginevra del 1949
-relativo all’adozione di un segno distintivo addizionale, in vigore dal 1° feb. 2007
-(RU 2007 185 188; FF 2006 1795).
 
 Codice penale militare
 
 321.0
 
-Art. 111100
-Atti di ostilità
-contro persone e
-cose protette da
-un’organizzazione internazionale
+b. Sterminio
 
-1 Chiunque commette atti di ostilità contro le persone che sono sotto la
+b.
 
-protezione della Croce Rossa, della Mezzaluna Rossa, del Leone e del
-Sole Rossi, dell’emblema del terzo Protocollo aggiuntivo alle Convenzioni di Ginevra o dello scudo dei beni culturali o le ostacola
-nell’esercizio delle loro funzioni,
-chiunque distrugge o danneggia materiale che è sotto la protezione
-della Croce Rossa, della Mezzaluna Rossa, del Leone e del Sole Rossi
-o dell’emblema del terzo Protocollo aggiuntivo alle Convenzioni di
-Ginevra,
-chiunque, senza diritto, distrugge o danneggia beni culturali o materiale che sono sotto la protezione dello scudo dei beni culturali,
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria, nei casi gravi con una pena detentiva non inferiore ad un
-anno.101
-2 Nei casi poco gravi si applica una pena disciplinare.
+uccide intenzionalmente molte persone o sottopone la popolazione, nell’intento di distruggerla del tutto o in parte, a condizioni di vita atte a provocarne la distruzione;
 
-Art. 112
-Violazione dei
-doveri verso
-nemici
+c. Riduzione in
+schiavitù
 
-Chiunque uccide o ferisce un nemico che cede le armi o che cessa in
-altro modo di difendersi,
-chiunque mutila il cadavere di un nemico,
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria, nei casi gravi con una pena detentiva non inferiore ad un anno.
-Art. 113
+c.
 
-Rottura
-di un armistizio
-o della pace
+si arroga un diritto di proprietà su una persona ed esercita su
+questa un potere di disposizione, segnatamente nel contesto
+della tratta di esseri umani, dello sfruttamento sessuale o del
+lavoro forzato;
 
-Chiunque continua le ostilità dopo aver avuto ufficialmente notizia
-della conclusione di un armistizio o della pace,
-chiunque viola in altro modo le condizioni di un armistizio che gli
-sono state ufficialmente fatte note,
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria, nei casi gravi con una pena detentiva non inferiore ad un anno.
+d. Sequestro di
+persona
 
-100
+d.
 
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968
-(RU 1968 228 238; FF 1967 I 421).
-101 Nuovo testo giusta il l’art. 2 n. 1 del DF del 24 mar. 2006 che approva e traspone nel
-diritto svizzero il terzo Prot. aggiuntivo dell’8 dic. 2005 alle Conv. di Ginevra del 1949
-relativo all’adozione di un segno distintivo addizionale, in vigore dal 1° feb. 2007
-(RU 2007 185 188; FF 2006 1795).
+priva una persona della libertà contravvenendo in modo grave
+alle regole fondamentali del diritto internazionale;
+
+e. Sparizione
+forzata di
+persone
+
+e.
+
+nell’intento di sottrarre una persona per un prolungato periodo
+di tempo alla protezione della legge:
+1. priva una persona della libertà su mandato o con
+l’approvazione di uno Stato o di un’organizzazione politica, negando in seguito la fornitura di informazioni sulla
+sorte di tale persona o sul luogo in cui questa si trova, o
+2. si rifiuta di fornire informazioni sulla sorte di tale persona o sul luogo in cui questa si trova, su mandato di uno
+Stato o di un’organizzazione politica oppure in violazione
+di un obbligo legale;
+
+f. Tortura
+
+f.
+
+infligge a una persona di cui ha la custodia o il controllo grandi sofferenze o un grave danno al corpo o alla salute fisica o
+psichica;
+
+g. Lesione
+dell’autodeterminazione sessuale
+
+g.
+
+stupra una persona di sesso femminile o, dopo che questa è
+stata resa gravida contro la sua volontà, la tiene sequestrata
+nell’intento di modificare la composizione etnica di una popolazione, costringe una persona a subire un atto sessuale di gravità analoga allo stupro o a prostituirsi, oppure la sottopone a
+sterilizzazione forzata;
+
+h. Deportazione
+o trasferimento
+forzato
+
+h.
+
+deporta persone dalla regione nella quale si trovano legittimamente o le trasferisce con la forza in un altro luogo;
+
+i. Persecuzione e
+apartheid
+
+i.
+
+lede in modo grave i diritti fondamentali di un gruppo di persone non riconoscendo loro tali diritti, o privandole degli stessi, per motivi politici, razziali, etnici, religiosi, sociali o per altri motivi non ammessi dal diritto internazionale, in relazione a
+un reato previsto dal capo sesto o sestobis o ai fini
+dell’oppressione e dominazione sistematica di un gruppo razziale;
+
+j. Altri atti
+inumani
+
+j.
+
+commette un altro atto inumano di gravità paragonabile ai
+crimini indicati nel presente capoverso, che provoca a una persona grandi sofferenze o gravi danni al corpo o alla salute fisica o psichica,
+
+è punito con una pena detentiva non inferiore a cinque anni.
 
 45
 
@@ -2953,17 +3036,467 @@ relativo all’adozione di un segno distintivo addizionale, in vigore dal 1° fe
 
 Codice penale militare
 
-Art. 114
-Reati contro un
-parlamentario
+2 In casi particolarmente gravi, segnatamente se il reato è commesso
 
-Chiunque maltratta, ingiuria o trattiene senza motivo un parlamentario
-nemico od una persona che l’accompagna è punito con una pena
-detentiva sino a tre anni o con una pena pecuniaria.
+nei confronti di molte persone o se l’autore agisce in modo crudele, il
+giudice può pronunciare la pena detentiva a vita.
+3 Nei casi meno gravi rientranti nel campo d’applicazione del capo-
+
+verso 1 lettere c–j il giudice non può pronunciare una pena detentiva
+inferiore a un anno.
+
+Capo sestobis: Crimini di guerra109
+Art. 110110
+1. Campo
+d’applicazione
+
+Gli articoli 112–114 si applicano nel contesto di conflitti armati internazionali, inclusi i casi di occupazione, come pure nel contesto di
+conflitti armati non internazionali, sempreché non risulti diversamente
+dalla natura dei reati.
+Art. 111111
+
+2. Gravi
+violazioni delle
+Convenzioni
+di Ginevra
+
+109
+
+1 Chiunque, nel contesto di un conflitto armato internazionale, viola in
+
+modo grave le Convenzioni di Ginevra del 12 agosto 1949112, commettendo uno dei seguenti atti contro persone o beni protetti da queste
+Convenzioni:
+a.
+
+omicidio intenzionale;
+
+b.
+
+presa d’ostaggio;
+
+c.
+
+inflizione di grandi sofferenze o gravi danni al corpo o alla salute fisica o psichica, segnatamente mediante tortura, trattamento inumano o esperimenti biologici;
+
+d.
+
+distruzione o appropriazione di beni, non giustificate da necessità militari e compiute su larga scala;
+
+e.
+
+costrizione a prestare servizio nelle forze armate di una potenza nemica;
+
+Introdotto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+110 Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+111 Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+112 Conv. di Ginevra del 12 ago. 1949 per migliorare la sorte dei feriti e dei malati delle forze
+armate in campagna (CG I), RS 0.518.12; Conv. di Ginevra del 12 ago. 1949 per
+migliorare la sorte dei feriti, dei malati e dei naufraghi delle forze armate di mare (CG II),
+RS 0.518.23; Conv. di Ginevra del 12 ago. 1949 relativa al trattamento dei prigionieri di
+guerra (CG III), RS 0.518.42; Conv. di Ginevra del 12 ago. 1949 per la protezione delle
+persone civili in tempo di guerra (CG IV), RS 0.518.51.
+
+46
+
+321.0
+
+Codice penale militare
+
+f.
+
+deportazione, trasferimento o detenzione illegali;
+
+g.
+
+privazione del diritto a un equo e regolare processo prima
+dell’inflizione o dell’esecuzione di una pena severa,
+
+è punito con una pena detentiva non inferiore a cinque anni.
+2 Gli atti elencati al capoverso 1 commessi nel contesto di un conflitto
+armato non internazionale sono equiparati alle gravi violazioni del
+diritto internazionale umanitario, se sono diretti contro una persona o
+un bene protetti dal diritto internazionale umanitario.
+3 In casi particolarmente gravi, segnatamente se il reato è commesso
+
+nei confronti di molte persone o se l’autore agisce in modo crudele, il
+giudice può pronunciare la pena detentiva a vita.
+4 Nei casi meno gravi rientranti nel campo d’applicazione del capo-
+
+verso 1 lettere c–g il giudice non può pronunciare una pena detentiva
+inferiore a un anno.
+Art. 112113
+3. Altri crimini
+di guerra
+a. Attacchi
+contro persone e
+beni di carattere
+civile
+
+1 Chiunque, nel contesto di un conflitto armato, dirige attacchi contro:
+
+a.
+
+la popolazione civile in quanto tale o contro persone che non
+partecipano direttamente alle ostilità;
+
+b.
+
+persone, installazioni, materiale o veicoli utilizzati nell’ambito
+di una missione di soccorso umanitario o di mantenimento della pace in conformità della Carta delle Nazioni Unite del
+26 giugno 1945114, nella misura in cui gli stessi siano protetti
+dal diritto internazionale umanitario;
+
+c.
+
+beni di carattere civile, luoghi o edifici non difesi oppure contro zone smilitarizzate che non costituiscono un obiettivo militare;
+
+d.
+
+unità sanitarie, edifici, materiale o veicoli che portano un emblema distintivo del diritto internazionale umanitario, o il cui
+carattere protetto è riconoscibile anche senza emblemi distintivi, ospedali o luoghi dove sono riuniti malati e feriti;
+
+e.
+
+beni culturali, persone cui è affidata la loro protezione o veicoli adibiti al trasporto di tali beni, edifici dedicati al culto religioso, all’arte, all’educazione, alla scienza o a scopi umanitari, nella misura in cui siano protetti dal diritto internazionale
+umanitario,
+
+è punito con una pena detentiva non inferiore a tre anni.
+
+113
+
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+114 RS 0.120
+
+47
+
+321.0
+
+Codice penale militare
+
+2 Nei casi particolarmente gravi concernenti attacchi contro persone, il
+
+giudice può pronunciare la pena detentiva a vita.
+3 Nei casi meno gravi il giudice non può pronunciare una pena deten-
+
+tiva inferiore a un anno.
+Art. 112a115
+1 Chiunque, nel contesto di un conflitto armato:
+b. Trattamento
+medico ingiustificato, lesione
+a. cagiona gravi danni al corpo oppure viola o mette gravemente
+dell’autodetermiin pericolo la salute fisica o psichica di una persona protetta
+nazione sessuale
+e della dignità
+dal diritto internazionale, sottoponendola a un trattamento meumana
+
+dico che il suo stato di salute non rende necessario e che non è
+conforme ai principi medici generalmente riconosciuti;
+
+b.
+
+stupra una persona di sesso femminile protetta dal diritto internazionale o, dopo che questa è stata resa gravida contro la
+sua volontà, la tiene sequestrata nell’intento di modificare la
+composizione etnica di una popolazione, la costringe a subire
+un atto sessuale di gravità analoga allo stupro o a prostituirsi
+oppure la sottopone a sterilizzazione forzata;
+
+c.
+
+sottopone una persona protetta dal diritto internazionale a un
+trattamento gravemente umiliante o degradante,
+
+è punito con una pena detentiva non inferiore a tre anni.
+2 In casi particolarmente gravi, segnatamente se il reato è commesso
+
+nei confronti di molte persone o se l’autore agisce in modo crudele, il
+giudice può pronunciare la pena detentiva a vita.
+3 Nei casi meno gravi il giudice non può pronunciare una pena deten-
+
+tiva inferiore a un anno.
+Art. 112b116
+c. Reclutamento
+e impiego di
+bambini-soldato
+
+1 Chiunque arruola o recluta fanciulli di età inferiore a quindici anni
+
+nelle forze armate o in gruppi armati o li fa partecipare a conflitti
+armati, è punito con una pena detentiva non inferiore a tre anni.
+2 In casi particolarmente gravi, segnatamente se il reato è commesso
+
+nei confronti di molti fanciulli o se l’autore agisce in modo crudele, il
+giudice può pronunciare la pena detentiva a vita.
+3 Nei casi meno gravi il giudice non può pronunciare una pena deten-
+
+tiva inferiore a un anno.
+115
+
+Introdotto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+116 Introdotto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+
+48
+
+321.0
+
+Codice penale militare
+
+Art. 112c117
+d. Metodi di
+guerra vietati
+
+1 Chiunque, nel contesto di un conflitto armato:
+
+a.
+
+dirige attacchi, malgrado sappia o debba supporre che gli stessi avranno come conseguenza l’uccisione o il ferimento di civili, danni a oggetti di carattere civile oppure danni diffusi, duraturi e gravi all’ambiente naturale, se tali attacchi sono
+eccessivi rispetto ai vantaggi militari concreti e diretti previsti;
+
+b.
+
+utilizza come scudo una persona protetta dal diritto internazionale umanitario per influire sulle operazioni militari;
+
+c.
+
+come metodo di guerra saccheggia o si appropria in altro indebito modo di beni altrui, distrugge o confisca beni del nemico
+senza che la distruzione o la confisca siano imperativamente
+richieste dalle necessità del conflitto, priva persone civili di
+beni indispensabili alla loro sopravvivenza o impedisce l’invio
+di soccorsi;
+
+d.
+
+uccide o ferisce un combattente nemico in modo perfido o
+quando questi si trova fuori combattimento;
+
+e.
+
+mutila il cadavere di un combattente nemico;
+
+f.
+
+come comandante militare, impartisce l’ordine di non lasciare
+in vita nessuno o minaccia il nemico di impartire tale ordine;
+
+g.
+
+fa uso improprio della bandiera bianca, della bandiera,
+dell’uniforme o delle insegne militari del nemico o delle Nazioni Unite, nonché degli emblemi distintivi del diritto internazionale umanitario;
+
+h.
+
+come appartenente a una forza di occupazione, trasferisce una
+parte della propria popolazione civile nel territorio occupato,
+oppure trasferisce tutta o parte della popolazione del territorio
+occupato all’interno o all’esterno di tale territorio,
+
+è punito con una pena detentiva non inferiore a tre anni.
+2 In casi particolarmente gravi, segnatamente se il reato è commesso
+
+nei confronti di molte persone o se l’autore agisce in modo crudele, il
+giudice può pronunciare la pena detentiva a vita.
+3 Nei casi meno gravi il giudice non può pronunciare una pena deten-
+
+tiva inferiore a un anno.
+
+117
+
+Introdotto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+
+49
+
+321.0
+
+Codice penale militare
+
+Art. 112d118
+e. Impiego
+di armi vietate
+
+1 Chiunque, nel contesto di un conflitto armato:
+
+a.
+
+utilizza veleno o armi velenose;
+
+b.
+
+utilizza armi biologiche o chimiche, inclusi gas, sostanze e liquidi tossici o asfissianti;
+
+c.
+
+utilizza proiettili che all’interno del corpo umano si espandono
+o si appiattiscono facilmente oppure vi esplodono;
+
+d.
+
+utilizza armi il cui effetto principale è quello di ferire con
+schegge che non possono essere localizzate nel corpo umano
+mediante raggi X;
+
+e.
+
+utilizza armi laser il cui effetto principale è procurare la cecità
+permanente,
+
+è punito con una pena detentiva non inferiore a tre anni.
+2 In
+
+casi particolarmente gravi il giudice può pronunciare la pena
+detentiva a vita.
+Art. 113119
+
+4. Rottura di un
+armistizio o della
+pace. Reati
+contro un
+parlamentario.
+Ritardo nel
+rimpatrio di
+prigionieri di
+guerra
+
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque:
+a.
+
+continua le ostilità dopo aver avuto ufficialmente notizia della
+conclusione di un armistizio o della pace, o viola in altro modo
+le condizioni dell’armistizio;
+
+b.
+
+maltratta, ingiuria o trattiene senza motivo un parlamentario
+nemico o una persona che l’accompagna;
+
+c.
+
+ritarda in modo ingiustificato il rimpatrio di prigionieri di
+guerra dopo la fine delle operazioni militari.
+
+Art. 114120
+5. Altre violazioni del diritto
+internazionale
+umanitario
+
+118
+
+1 È punito con una pena detentiva sino a tre anni o con una pena
+
+pecuniaria chiunque, nel contesto di un conflitto armato e in modo
+diverso da quanto previsto dagli articoli 111–113, viola una disposizione del diritto internazionale umanitario, se tale violazione è dichia-
+
+Introdotto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+119 Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+120 Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+
+50
+
+321.0
+
+Codice penale militare
+
+rata punibile dal diritto internazionale consuetudinario o da una convenzione riconosciuta come vincolante dalla Svizzera.
+2 Nei casi poco gravi si applica una pena disciplinare.
+
+Capo sestoter:121 Disposizioni comuni ai capi sesto e sestobis
+Art. 114a
+Punibilità dei
+superiori
+
+1 Il superiore che sa che una persona a lui subordinata commette o si
+
+accinge a commettere un reato previsto dal capo sesto o sestobis, e che
+non adotta misure adeguate per impedirne l’esecuzione, è punito con
+la stessa pena applicabile all’autore. Se il superiore ha agito per negligenza, è punito con una pena detentiva sino a tre anni o con una pena
+pecuniaria.
+2 Il superiore che sa che una persona a lui subordinata ha commesso
+
+un reato previsto dal capo sesto o sestobis e che non adotta misure
+adeguate per garantire che il reato venga sanzionato, è punito con una
+pena detentiva sino a tre anni o con una pena pecuniaria.
+Art. 114b
+Esclusione
+dell’immunità
+relativa
+
+121
+
+122
+123
+124
+125
+126
+
+Il perseguimento dei reati previsti dai capi sesto e sestobis e dall’articolo 114a non è subordinato a nessuna delle autorizzazioni di cui agli
+articoli seguenti:
+a.
+
+articoli 14 e 15 della legge del 14 marzo 1958122 sulla responsabilità;
+
+b.
+
+articolo 17 della legge federale del 13 dicembre 2002123
+sull’Assemblea federale;
+
+c.
+
+articolo 61a della legge federale del 21 marzo 1997124
+sull’organizzazione del Governo e dell’Amministrazione;
+
+d.
+
+articolo 11 della legge federale del 17 giugno 2005125 sul Tribunale federale;
+
+e.
+
+articolo 12 della legge del 17 giugno 2005126 sul Tribunale
+amministrativo federale;
+
+Introdotto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal
+1° gen. 2011 (RU 2010 4963; FF 2008 3293).
+RS 170.32
+RS 171.10
+RS 172.010
+RS 173.110
+RS 173.32
+
+51
+
+321.0
+
+Codice penale militare
+
+f.
+
+articolo 16 della legge del 20 marzo 2009127 sul Tribunale federale dei brevetti;
+
+g.
+
+articolo 50 della legge del 19 marzo 2010128 sull’organizzazione delle autorità penali.
 
 Capo settimo:
 Dei reati contro la vita e l’integrità della persona
-Art. 115102
+Art. 115129
 1. Omicidio.
 Omicidio
 intenzionale
@@ -2978,44 +3511,49 @@ Assassinio
 
 tamente con movente, scopo o modalità particolarmente perversi, la
 pena è una pena detentiva perpetua o una pena detentiva non inferiore
-a dieci anni.103
-2 …104
+a dieci anni.130
+2 …131
 
-Art. 117105
+Art. 117132
 Omicidio
 passionale
 
-Se il colpevole ha agito cedendo ad una violenta commozione dell’animo scusabile per le circostanze o in stato di profonda prostrazione, la pena è una pena detentiva da uno a dieci anni106.
-Art. 118107
+Se il colpevole ha agito cedendo ad una violenta commozione
+dell’animo scusabile per le circostanze o in stato di profonda prostrazione, la pena è una pena detentiva da uno a dieci anni133.
+Art. 118134
 
 Omicidio
 su richiesta
 della vittima
 
-102
-103
-104
-105
-106
-107
+127
+128
+129
+130
+131
+132
+133
+134
 
-46
+52
 
 Chiunque, per motivi onorevoli, segnatamente per pietà, cagiona la
 morte di una persona a sua seria e insistente richiesta, è punito con una
 pena detentiva sino a tre anni o con una pena pecuniaria.
 
+RS 173.41
+RS 173.71
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
+(RU 57 1337; FF 1940 513).
 Nuovo testo giusta il n. II della LF del 23 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2449 2456; FF 1985 II 901).
+(RU 1989 2449; FF 1985 II 901).
 Abrogato dal n. I della LF del 20 mar. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
 Nuovo testo giusta il n. II della LF del 23 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2449 2456; FF 1985 II 901).
+(RU 1989 2449; FF 1985 II 901).
 Nuova espr. giusta il n. II 1 cpv. 22 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
+(RU 2006 3389; FF 1999 1669).
 Nuovo testo giusta il n. II della LF del 23 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2449 2456; FF 1985 II 901).
+(RU 1989 2449; FF 1985 II 901).
 
 Codice penale militare
 
@@ -3028,14 +3566,14 @@ aiuto al suicidio
 Chiunque per motivi egoistici incita alcuno al suicidio o gli presta
 aiuto è punito, ove il suicidio sia stato consumato o tentato, con una
 pena detentiva sino a cinque anni o con una pena pecuniaria.
-Art. 120108
+Art. 120135
 
 Omicidio
 colposo
 
 Chiunque per negligenza cagiona la morte di alcuno è punito con una
 pena detentiva sino a tre anni o con una pena pecuniaria.
-Art. 121109
+Art. 121136
 
 2. Lesioni
 personali.
@@ -3048,7 +3586,7 @@ malattia mentale, o le sfregia in modo grave e permanente il viso,
 chiunque intenzionalmente cagiona un altro grave danno al corpo od
 alla salute fisica o mentale di una persona,
 è punito con una pena detentiva sino a dieci anni o con una pena
-pecuniaria non inferiore a 180 aliquote giornaliere110.
+pecuniaria non inferiore a 180 aliquote giornaliere137.
 Art. 122
 
 Lesioni semplici.
@@ -3058,25 +3596,25 @@ Vie di fatto
 alla salute d’una persona o commette vie di fatto contro di essa, è
 punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 Nei casi poco gravi si applica una pena disciplinare.
-2. e 3. …111
-Art. 123112
+2. e 3. …138
+Art. 123139
 
-108
-109
-110
-111
-112
+135
+136
+137
+138
+139
 
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
+(RU 57 1337; FF 1940 513).
 Nuovo testo giusta il n. II della LF del 23 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2449 2456; FF 1985 II 901).
-Nuova espr. giusta il n. II 1cpv. 23 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
+(RU 1989 2449; FF 1985 II 901).
+Nuova espr. giusta il n. II 1 cpv. 23 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
 Abrogati dal n. II della LF del 23 giu. 1989 (RU 1989 2449; FF 1985 II 901).
 Abrogato dal n. II della LF del 23 giu. 1989 (RU 1989 2449; FF 1985 II 901).
 
-47
+53
 
 321.0
 
@@ -3089,14 +3627,14 @@ Lesioni colpose
 d’una persona è punito con una pena detentiva sino a tre anni o con
 una pena pecuniaria.
 Nei casi poco gravi si applica una pena disciplinare.
-2. …113
-Art. 125 a 127114
+2. …140
+Art. 125 a 127141
 
 3. Messa in pericolo della vita
 o dell’integrità
 personale
 
-Art. 128115
+Art. 128142
 Rissa
 
 1 Chiunque prende parte ad una rissa che ha per conseguenza la morte
@@ -3108,38 +3646,37 @@ anni o con una pena pecuniaria.
 contendenti.
 3 Nei casi poco gravi si applica una pena disciplinare.
 
-Art. 128a116
+Art. 128a143
 Aggressione
 
 1 Chiunque prende parte ad un’aggressione, a danno di una o più per-
 
 sone, che ha per conseguenza la morte o la lesione di un aggredito o di
 un terzo, è punito con una pena detentiva sino a cinque anni o con una
-pena pecuniaria117.
+pena pecuniaria144.
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-113
-114
-115
+140
+141
+142
 
 Abrogato dal n. I della LF del 5 ott. 1967 (RU 1968 228; FF 1967 I 421).
 Abrogati dal n. II della LF del 23 giu. 1989 (RU 1989 2449; FF 1985 II 901).
 Nuovo testo giusta il n. II della LF del 23 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2449 2456; FF 1985 II 901).
-116 Introdotto dal n. II della LF del 23 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2449 2456; FF 1985 II 901).
-117 Nuova espr. giusta il n. II 1 cpv. 6 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
+(RU 1989 2449; FF 1985 II 901).
+143 Introdotto dal n. II della LF del 23 giu. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2449; FF 1985 II 901).
+144 Nuova espr. giusta il n. II 1 cpv. 6 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
 
-48
+54
 
 Codice penale militare
 
 321.0
 
-Capo ottavo:118 Dei reati contro la proprietà
-Art. 129119
+Capo ottavo:145 Dei reati contro la proprietà
+Art. 129146
 Appropriazione
 semplice
 
@@ -3152,7 +3689,7 @@ modo indipendente dalla sua volontà o
 ha agito senza fine di lucro,
 la pena è la stessa.
 Nei casi poco gravi si applica una pena disciplinare.
-Art. 130120
+Art. 130147
 
 Appropriazione
 indebita
@@ -3164,47 +3701,52 @@ patrimoniali affidatigli,
 è punito con una pena detentiva sino a cinque anni o con una pena
 pecuniaria.
 2. Il colpevole può essere punito con una pena detentiva sino a dieci
-anni o con una pena pecuniaria121,
+anni o con una pena pecuniaria148,
 se ha commesso il fatto a danno di un capo, di un subalterno o di un
 camerata, della persona presso la quale alloggia o di un membro di
 quell’economia domestica,
 se si è appropriata una cosa affidatagli per ragioni di servizio.
 3. Nei casi poco gravi si applica una pena disciplinare.
+Art. 131149
 
-118
+Furto
+
+145
+146
+147
+148
+149
+
+1. Chiunque, per procacciare a sé o ad altri un indebito profitto, sottrae al fine di appropriarsene una cosa mobile altrui, è punito con una
+pena detentiva sino a cinque anni o con una pena pecuniaria.
 
 La composizione degli originari art. 129 a 137 è stata modificata dal n. II della LF del
-17 giu. 1994 (RU 1994 2290).
-119 Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-120 Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-121 Nuova espr. giusta il n. II 1 cpv. 7 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
+17 giu. 1994 (RU 1994 2290; FF 1991 II 797).
+Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2290; FF 1991 II 797).
+Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2290; FF 1991 II 797).
+Nuova espr. giusta il n. II 1 cpv. 7 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2290; FF 1991 II 797).
 
-49
+55
 
 321.0
 
 Codice penale militare
 
-Art. 131122
-1. Chiunque, per procacciare a sé o ad altri un indebito profitto, sottrae al fine di appropriarsene una cosa mobile altrui, è punito con una
-pena detentiva sino a cinque anni o con una pena pecuniaria.
-
-Furto
-
 2. Il colpevole è punito con una pena detentiva sino a cinque anni o
-con una pena pecuniaria non inferiore a 30 aliquote giornaliere123,
+con una pena pecuniaria non inferiore a 30 aliquote giornaliere150,
 se ha rubato ad un capo, ad un subalterno o ad un camerata,
 se ha commesso il furto in un luogo al quale aveva facilità d’accesso
 per ragione di accantonamento o di alloggio.
 3. Il colpevole è punito con una pena detentiva sino a dieci anni o con
-una pena pecuniaria non inferiore a 90 aliquote giornaliere124 se fa
+una pena pecuniaria non inferiore a 90 aliquote giornaliere151 se fa
 mestiere del furto.
 4. Il colpevole è punito con una pena detentiva sino a dieci anni o con
-una pena pecuniaria non inferiore a 180 aliquote giornaliere125 se
+una pena pecuniaria non inferiore a 180 aliquote giornaliere152 se
 ha perpetrato il furto come associato ad una banda intesa a commettere
 furti o rapine,
 per commettere il furto si è munito di un’arma da fuoco o di un’altra
@@ -3212,7 +3754,7 @@ arma pericolosa o,
 per il modo in cui ha perpetrato il furto, si dimostra particolarmente
 pericoloso.
 5. Nei casi poco gravi si applica una pena disciplinare.
-Art. 132126
+Art. 132153
 Rapina
 
 1. Chiunque commette un furto usando violenza contro una persona,
@@ -3222,47 +3764,41 @@ detentiva sino a dieci anni o con una pena pecuniaria non inferiore a
 È punito con la stessa pena chiunque, sorpreso in flagrante reato di
 furto, commette uno degli atti di coazione menzionati nel comma 1
 nell’intento di conservare la cosa rubata.
-
-122
-123
-
-124
-
-125
-
-126
-
-50
-
-Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-Nuova espr. giusta il n. II 1 cpv. 14 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuova espr. giusta il n. II 1 cpv. 8 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuova espr. giusta il n. II 1 cpv. 9 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-
-Codice penale militare
-
-321.0
-
 2. Il colpevole è punito con una pena detentiva non inferiore a un
-anno127 se, per commettere la rapina, si è munito di un’arma da fuoco
+anno154 se, per commettere la rapina, si è munito di un’arma da fuoco
 o di un’altra arma pericolosa.
 3. Il colpevole è punito con una pena detentiva non inferiore a due
 anni se
 ha eseguito la rapina come associato ad una banda intesa a commettere
 furti o rapine o,
+
+150
+151
+152
+153
+154
+
+56
+
+Nuova espr. giusta il n. II 1 cpv. 14 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. II 1 cpv. 8 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. II 1 cpv. 9 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2290; FF 1991 II 797).
+Nuova espr. giusta il n. II 1 cpv. 10 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+
+Codice penale militare
+
+321.0
+
 per il modo in cui ha perpetrato la rapina, si dimostra comunque particolarmente pericoloso.
 4. La pena è una pena detentiva non inferiore a cinque anni se il colpevole ha esposto la vittima a pericolo di morte, le ha cagionato una
 lesione personale grave o l’ha trattata con crudeltà.
-Art. 133128
+Art. 133155
 Sottrazione di
 una cosa mobile
 
@@ -3274,7 +3810,7 @@ pecuniaria.
 
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-Art. 133a129
+Art. 133a156
 Impiego illecito
 di valori
 patrimoniali
@@ -3286,7 +3822,7 @@ volontà è punito con una pena detentiva sino a tre anni o con una pena
 pecuniaria.
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-Art. 134130
+Art. 134157
 Danneggiamento
 
 1 Chiunque deteriora, distrugge o rende inservibile una cosa altrui, o
@@ -3294,30 +3830,11 @@ Danneggiamento
 su cui grava un diritto d’uso o d’usufrutto a favore di altri, è punito
 con una pena detentiva sino a tre anni o con una pena pecuniaria
 2 Nei casi poco gravi si applica una pena disciplinare.
-
-127
-
-Nuova espr. giusta il n. II 1 cpv. 10 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-128 Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-129 Introdotto dal n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-130 Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-
-51
-
-321.0
-
-Codice penale militare
-
 3 Il giudice pronuncia una pena detentiva non inferiore a un anno se il
 
 colpevole ha causato un danno considerevole o se, in tempo di guerra,
 ha per cattiveria o capriccio devastato la proprietà altrui.
-Art. 135131
+Art. 135158
 Truffa
 
 1 Chiunque, per procacciare a sé o ad altri un indebito profitto, ingan-
@@ -3326,6 +3843,23 @@ na con astuzia una persona affermando cose false o dissimulando cose
 vere, oppure ne conferma subdolamente l’errore inducendola in tal
 modo ad atti pregiudizievoli al patrimonio proprio o altrui, è punito
 con una pena detentiva sino a cinque anni o con una pena pecuniaria.
+155
+
+Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2290; FF 1991 II 797).
+156 Introdotto dal n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290;
+FF 1991 II 797).
+157 Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2290; FF 1991 II 797).
+158 Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2290; FF 1991 II 797).
+
+57
+
+321.0
+
+Codice penale militare
+
 2 Il colpevole è punito con una pena detentiva sino a cinque anni o con
 
 una pena pecuniaria non inferiore a 30 aliquote giornaliere, se ha
@@ -3335,8 +3869,8 @@ quell’economia domestica.
 4 La pena è una pena detentiva sino a dieci anni o una pena pecuniaria
 
 non inferiore a 90 aliquote giornaliere se il colpevole fa mestiere della
-truffa. …132
-Art. 136133
+truffa. …159
+Art. 136160
 Frode
 dello scotto
 
@@ -3344,7 +3878,7 @@ dello scotto
 l’esercente della somma dovuta, è punito una pena detentiva sino a tre
 anni o con una pena pecuniaria.
 2. Nei casi poco gravi si applica una pena disciplinare.
-Art. 137134
+Art. 137161
 
 Danno
 patrimoniale
@@ -3358,32 +3892,40 @@ patrimonio proprio o altrui, è punito con una pena detentiva sino a tre
 anni o con una pena pecuniaria.
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-131
+Art. 137a162
+Estorsione
 
-Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-132 Per. abrogato dal il n. II 1 cpv. 25 della LF del 21 mar. 2003, con effetto dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-133 Introdotto dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513). Nuovo testo
-giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290 2308;
+159
+160
+
+161
+162
+163
+
+58
+
+1. Chiunque, per procacciare a sé o ad altri un indebito profitto, usando violenza contro una persona o minacciandola di un grave danno, la
+induce ad atti pregiudizievoli al patrimonio proprio o altrui, è punito
+con una pena detentiva sino a cinque anni o con una pena pecuniaria.
+…163
+
+Per. abrogato dal il n. II 1 cpv. 25 della LF del 21 mar. 2003, con effetto dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Introdotto dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513). Nuovo testo
+giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290;
 FF 1991 II 797).
-134 Introdotto dal n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-
-52
+Introdotto dal n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290;
+FF 1991 II 797).
+Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2290; FF 1991 II 797).
+Per. abrogato dal n. II 1 cpv. 25 della LF del 21 mar. 2003, con effetto dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
 
 Codice penale militare
 
 321.0
 
-Art. 137a135
-Estorsione
-
-1. Chiunque, per procacciare a sé o ad altri un indebito profitto, usando violenza contro una persona o minacciandola di un grave danno, la
-induce ad atti pregiudizievoli al patrimonio proprio o altrui, è punito
-con una pena detentiva sino a cinque anni o con una pena pecuniaria.
-…136
-2.137 Il colpevole è punito con una pena detentiva da uno a dieci anni
+2.164 Il colpevole è punito con una pena detentiva da uno a dieci anni
 se fa mestiere dell’estorsione o commette ripetutamente l’estorsione in
 danno della medesima persona.
 3. Se il colpevole commette l’estorsione usando violenza contro una
@@ -3392,46 +3934,21 @@ persona o minacciandola di un pericolo imminente alla vita o all’integrità co
 corporale di molte persone o di cagionare gravi danni a cose di grande
 interesse pubblico, la pena è una pena detentiva non inferiore a un
 anno.
-Art. 137b138
-
+Art. 137b165
 Ricettazione
 
 1. Chiunque acquista, riceve in dono o in pegno, occulta o aiuta ad
-alienare una cosa che sa o deve presumere ottenuta da un terzo
-mediante un reato contro il patrimonio, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
+alienare una cosa che sa o deve presumere ottenuta da un terzo mediante un reato contro il patrimonio, è punito con una pena detentiva
+sino a cinque anni o con una pena pecuniaria.
 Il ricettatore è punito con la pena comminata al reato preliminare, se
 questa è più mite.
 Ove il reato preliminare sia perseguibile solo a querela di parte, la
 ricettazione è punibile solo se la querela è stata sporta.
 Nei casi poco gravi si applica una pena disciplinare.
 2. Il colpevole è punito con una pena detentiva sino a dieci anni o con
-una pena pecuniaria non inferiore a 90 aliquote giornaliere se fa
-mestiere della ricettazione. …139
-
-135
-136
-137
-138
-139
-
-Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-Per. abrogato dal n. II 1 cpv. 25 della LF del 21 mar. 2003, con effetto dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-Per. abrogato dal n. II 1 cpv. 25 della LF del 21 mar. 2003, con effetto dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-
-53
-
-321.0
-
-Codice penale militare
-
+una pena pecuniaria non inferiore a 90 aliquote giornaliere se fa mestiere della ricettazione. …166
 Art. 138
+
 Preda
 
 1 Chiunque, in tempo di guerra o in servizio attivo, arbitrariamente e
@@ -3441,47 +3958,38 @@ vestimenta o di altri oggetti, nell’intento di adoperarli per proprio uso,
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-Art. 139
-Saccheggio
+164
 
-1. Chiunque, in tempo di guerra o in servizio attivo, commette saccheggio e, profittando in particolare del terrore della guerra, si appropria beni altrui o costringe alcuno a consegnargli i detti beni od esercita atti di violenza contro la proprietà altrui, è punito con una pena
-detentiva o con una pena pecuniaria non inferiore a 60 aliquote giornaliere.
-Nella stessa pena incorre il capo che permette il saccheggio a’ suoi
-subalterni o che non interviene per impedirlo.
-2. Se il colpevole ha esercitato violenza contro una persona, le ha
-minacciato un pericolo imminente alla vita od alla salute o l’ha resa in
-altro modo incapace ad opporre resistenza, è punito con una pena
-detentiva non inferiore a cinque anni.
-Può essere pronunciata la pena detentiva a vita in tempo di guerra, se
-il colpevole ha agito con speciale crudeltà contro una persona.140
-Art. 140
+Nuovo testo giusta il n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+165 Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
+(RU 1994 2290; FF 1991 II 797).
+166 Per. abrogato dal n. II 1 cpv. 25 della LF del 21 mar. 2003, con effetto dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
 
-Rapina di guerra
-
-1 Chiunque, nell’intenzione di rubare, manomette, sul campo di bat-
-
-taglia, un ucciso, un ferito o un malato è punito con una pena detentiva
-non inferiore a un anno.
-2 Può essere pronunciata la pena detentiva a vita, se il colpevole ha
-
-esercitato violenza contro un ferito o un malato o abbia mutilato un
-cadavere.141
-
-140
-
-Nuovo testo del per. 2 giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
-(RU 1992 1679 1683; FF 1991 II 1216, IV 173).
-141 Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992
-(RU 1992 1679 1683; FF 1991 II 1216, IV 173).
-
-54
-
-Codice penale militare
+59
 
 321.0
 
+Codice penale militare
+
+Art. 139167
+Saccheggio
+
+1 Chiunque, in tempo di guerra o in servizio attivo, commette sac-
+
+cheggio, si appropria in altro indebito modo di beni altrui o esercita
+atti di violenza contro la proprietà altrui, è punito con una pena detentiva o con una pena pecuniaria non inferiore a 60 aliquote giornaliere.
+2 Se
+
+il colpevole ha esercitato violenza contro una persona, le ha
+minacciato un pericolo imminente alla vita o alla salute o l’ha resa in
+altro modo incapace a opporre resistenza, è punito con una pena
+detentiva non inferiore a cinque anni.
+Art. 140168
+
 Capo nono: Della corruzione e della gestione infedele
-Art. 141142
+Art. 141169
 Corruzione
 attiva
 
@@ -3490,7 +3998,7 @@ un’omissione in relazione con la sua attività di servizio e contrastante
 coi doveri d’ufficio o sottostante al suo potere d’apprezzamento, è
 punito con una pena detentiva sino a cinque anni o con una pena
 pecuniaria.
-Art. 141a143
+Art. 141a170
 
 Concessione
 di vantaggi
@@ -3503,7 +4011,26 @@ pecuniaria.
 
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-Art. 142144
+167
+
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen.
+2011 (RU 2010 4963; FF 2008 3293).
+168 Abrogato dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, con effetto dal 1°
+gen. 2011 (RU 2010 4963; FF 2008 3293).
+169 Nuovo testo giusta il n. I 2 della LF del 22 dic. 1999 (Revisione delle disposizioni penali
+in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121; FF 1999 4721).
+170 Introdotto dal n. I 2 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in
+materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121; FF 1999 4721).
+
+60
+
+Codice penale militare
+
+321.0
+
+Art. 142171
 Corruzione
 passiva
 
@@ -3512,7 +4039,7 @@ per sé o per terzi, per commettere un atto o un’omissione in relazione
 con la sua attività di servizio e contrastante coi doveri d’ufficio o
 sottostante al suo potere d’apprezzamento, è punito con una pena
 detentiva sino a cinque anni o con una pena pecuniaria.
-Art. 143145
+Art. 143172
 
 Accettazione
 di vantaggi
@@ -3523,27 +4050,7 @@ in considerazione dell’espletamento della sua attività di servizio, è
 punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-142
-
-Nuovo testo giusta il n. I 2 della LF del 22 dic. 1999 (Revisione delle disposizioni penali
-in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125;
-FF 1999 4721).
-143 Introdotto dal n. I 2 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in
-materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125; FF 1999 4721).
-144 Nuovo testo giusta il n. I 2 della LF del 22 dic. 1999 (Revisione delle disposizioni penali
-in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125;
-FF 1999 4721).
-145 Nuovo testo giusta il n. I 2 della LF del 22 dic. 1999 (Revisione delle disposizioni penali
-in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125;
-FF 1999 4721).
-
-55
-
-321.0
-
-Codice penale militare
-
-Art. 143a146
+Art. 143a173
 Disposizioni
 comuni agli
 articoli 141–143
@@ -3557,18 +4064,33 @@ Art. 144
 Gestione
 infedele
 
-1 Chiunque, in atti dell’amministrazione militare, in specie nelle ope-
-
-razioni concernenti il conteggio, la distribuzione od altro uso del
+1 Chiunque, in atti dell’amministrazione militare, in specie nelle operazioni concernenti il conteggio, la distribuzione od altro uso del
 soldo, delle derrate alimentari, dei foraggi, delle munizioni o d’altre
 cose che servono all’armata, lede gli interessi che egli deve tutelare, è
 punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 2 Se il colpevole ha agito per fine di lucro, la pena è una pena detenti-
 
-va sino a cinque anni o una pena pecuniaria. …147
+va sino a cinque anni o una pena pecuniaria. …174
 3 Nei casi poco gravi si applica una pena disciplinare.
 
-Art. 144a148
+171
+
+Nuovo testo giusta il n. I 2 della LF del 22 dic. 1999 (Revisione delle disposizioni penali
+in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121; FF 1999 4721).
+172 Nuovo testo giusta il n. I 2 della LF del 22 dic. 1999 (Revisione delle disposizioni penali
+in materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121; FF 1999 4721).
+173 Introdotto dal n. I 2 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in
+materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121; FF 1999 4721).
+174 Per. abrogato dal il n. II 1 cpv. 25 della LF del 21 mar. 2003, con effetto dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+
+61
+
+321.0
+
+Codice penale militare
+
+Art. 144a175
 Cumulo di pena
 detentiva e pena
 pecuniaria
@@ -3576,33 +4098,16 @@ pecuniaria
 Laddove, nei capi ottavo e nono, si commina esclusivamente una pena
 detentiva o l’alternativa fra pena detentiva e pena pecuniaria, le due
 pene possono in ogni caso essere cumulate.
-Art. 144b149
+Art. 144b176
 
 Caso poco grave
-
-146
 
 Vi è caso poco grave ai sensi delle disposizioni dei capi ottavo e nono
 segnatamente qualora l’atto sia diretto esclusivamente a un valore
 patrimoniale o danno di lieve entità.
 
-Introdotto dal n. I 2 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in
-materia di corruzione), in vigore dal 1° mag. 2000 (RU 2000 1121 1125; FF 1999 4721).
-147 Per. abrogato dal il n. II 1 cpv. 25 della LF del 21 mar. 2003, con effetto dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-148 Introdotto dal n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-149 Introdotto dal n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-
-56
-
-Codice penale militare
-
-321.0
-
 Capo decimo: Dei reati contro l’onore
-Art. 145150
+Art. 145177
 Diffamazione
 
 1. Chiunque, comunicando con un terzo, incolpa o rende sospetta una
@@ -3610,7 +4115,7 @@ persona di condotta disonorevole o di altri fatti che possano nuocere
 alla reputazione di lei,
 chiunque divulga una tale incolpazione o un tale sospetto,
 è punito, a querela della parte lesa o dell’autorità competente a dare
-l’ordine di procedere all’istruzione preparatoria, con una pena pecuniaria sino a 180 aliquote giornaliere151.
+l’ordine di procedere all’istruzione preparatoria, con una pena pecuniaria sino a 180 aliquote giornaliere178.
 2. Nei casi poco gravi si applica una pena disciplinare.
 3. Il colpevole non incorre in alcuna pena se prova di avere detto o
 divulgato cose vere oppure prova di avere avuto seri motivi di considerarle vere in buona fede.
@@ -3622,62 +4127,86 @@ quando si riferiscono alla vita privata o alla vita di famiglia.
 punito con pena attenuata od andare esente da ogni pena.
 6. Se il colpevole non ha fatto la prova della verità delle sue imputazioni o se le stesse erano contrarie alla verità o se il colpevole le ha
 ritrattate, il giudice ne dà atto nella sentenza o in altro documento.
-7. …152
-Art. 146153
 
+175
+
+Introdotto dal n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+176 Introdotto dal n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+177 Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951
+(RU 1951 435; FF 1949 685).
+178 Nuova espr. giusta il n. II 1 cpv. 13 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+
+62
+
+Codice penale militare
+
+321.0
+
+7. …179
+Art. 146180
 Calunnia
 
-1.154 Chiunque, comunicando con un terzo e sapendo di dire cosa non
+1.181 Chiunque, comunicando con un terzo e sapendo di dire cosa non
 vera, incolpa o rende sospetta una persona di condotta disonorevole o
 di altri fatti che possano nuocere alla reputazione di lei,
 chiunque, sapendo di dire cosa non vera, divulga una tale incolpazione
 o un tale sospetto,
+è punito, a querela della parte lesa o dell’autorità competente a dare
+l’ordine di procedere all’istruzione preparatoria, con una pena detentiva sino a tre anni o con una pena pecuniaria.
+Nei casi poco gravi si applica una pena disciplinare.
+2. Se il colpevole ha agito col proposito deliberato di rovinare la reputazione di una persona, la pena è una pena detentiva sino a tre anni o
+una pena pecuniaria182.
+3. Se il colpevole ritratta davanti al giudice come non vero quando
+egli ha detto, può essere punito con pena attenuata. Il giudice dà
+all’offeso atto della ritrattazione.
+4. …183
+Art. 147184
 
-150
-151
+Disposizione
+comune
 
-152
-153
-154
+Alla diffamazione e alla calunnia verbali sono parificate la diffamazione e la calunnia commesse mediante scritti, immagini, gesti o qualunque altro mezzo.
+Art. 148185
 
-Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951
-(RU 1951 435 452; FF 1949 685).
-Nuova espr. giusta il n. II 1 cpv. 13 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
+Ingiuria
+
+179
+180
+181
+182
+183
+184
+185
+186
+
+1.186 Chiunque offende in altro modo con parole, scritti, immagini,
+gesti o vie di fatto l’onore di una persona è punito, a querela della
+parte lesa o dell’autorità competente a dare l’ordine di procedere
+
 Abrogato dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1).
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
+(RU 57 1337; FF 1940 513).
 Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° luglio 1951
-(RU 1951 435 452; FF 1949 685).
+(RU 1951 435; FF 1949 685).
+Nuova espr. giusta il n. II 1 cpv. 24 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+Abrogato dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1).
+Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° luglio 1951
+(RU 1951 435; FF 1949 685).
 
-57
+63
 
 321.0
 
 Codice penale militare
 
-è punito, a querela della parte lesa o dell’autorità competente a dare
-l’ordine di procedere all’istruzione preparatoria, con una pena detentiva sino a tre anni o con una pena pecuniaria.
-Nei casi poco gravi si applica una pena disciplinare.
-2. Se il colpevole ha agito col proposito deliberato di rovinare la reputazione di una persona, la pena è una pena detentiva sino a tre anni o
-una pena pecuniaria155.
-3. Se il colpevole ritratta davanti al giudice come non vero quando
-egli ha detto, può essere punito con pena attenuata. Il giudice dà
-all’offeso atto della ritrattazione.
-4. …156
-Art. 147157
-Disposizione
-comune
-
-Alla diffamazione e alla calunnia verbali sono parificate la diffamazione e la calunnia commesse mediante scritti, immagini, gesti o qualunque altro mezzo.
-Art. 148158
-
-Ingiuria
-
-1.159 Chiunque offende in altro modo con parole, scritti, immagini,
-gesti o vie di fatto l’onore di una persona è punito, a querela della
-parte lesa o dell’autorità competente a dare l’ordine di procedere
 all’istruzione preparatoria, una pena pecuniaria sino a 90 aliquote
 giornaliere.
 Se l’ingiuria è diretta contro un capo o un superiore, contro una guardia militare, contro un subalterno od inferiore, la pena è una pena
@@ -3685,35 +4214,10 @@ detentiva sino a tre anni o una pena pecuniaria.
 Nei casi poco gravi si applica una pena disciplinare.
 2. Se l’ingiuria è stata provocata direttamente dall’ingiuriato con un
 contegno sconveniente, il giudice può mandar esente da pena il colpevole.
-
-155
-
-156
-157
-158
-159
-
-58
-
-Nuova espr. giusta il n. II 1 cpv. 24 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Abrogato dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1).
-Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° luglio 1951
-(RU 1951 435 452; FF 1949 685).
-
-Codice penale militare
-
-321.0
-
 Se all’ingiuria si è immediatamente risposto con ingiuria o con vie di
 fatto, il giudice può mandar esenti da pena le parti o una di esse.
-3. …160
-Art. 148a161
+3. …187
+Art. 148a188
 Diritto di querela 1 Il diritto di querela si estingue decorsi tre mesi dal giorno in cui
 
 l’avente diritto ha conosciuto l’autore del reato.
@@ -3722,12 +4226,12 @@ l’avente diritto ha conosciuto l’autore del reato.
 tecipi al reato, tutti i compartecipi dovranno essere perseguiti.
 3 Si può desistere dalla querela finché non sia pronunciata la sentenza
 
-di seconda istanza.162
+di seconda istanza.189
 4 Chi ha desistito dalla querela non può più riproporla.
 5 La desistenza dalla querela contro uno degli imputati vale per tutti.
 
 Essa non vale per un imputato che faccia opposizione.
-Art. 148b163
+Art. 148b190
 Prescrizione
 dell’azione
 penale
@@ -3735,8 +4239,27 @@ penale
 L’azione penale per i reati contro l’onore si prescrive in quattro anni.
 
 Capo undecimo: Dei reati contro la libertà
-Art. 149164
+Art. 149191
 Minaccia
+187
+188
+
+Abrogato dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1).
+Introdotto dal n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951 (RU 1951 435;
+FF 1949 685).
+189 Nuovo testo giusta il n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+190 Introdotto dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1).
+Nuovo testo del comma giusta il n. II del 22 mar. 2002 (Prescrizione dell’azione penale),
+in vigore dal 1° ott. 2002 (RU 2002 2986; FF 2000 2416 1513).
+191 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+
+64
+
+Codice penale militare
+
+321.0
 
 1 Chiunque, usando grave minaccia, incute spavento o timore a una
 
@@ -3744,38 +4267,17 @@ persona, è punito con una pena detentiva sino a tre anni o con una
 pena pecuniaria.
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-160
-161
-
-Abrogato dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1).
-Introdotto dal n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951
-(RU 1951 435 452; FF 1949 685).
-162 Nuovo testo giusta il n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-163 Introdotto dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1).
-Nuovo testo del comma giusta il n. II del 22 mar. 2002 (Prescrizione dell’azione penale),
-in vigore dal 1° ott. 2002 (RU 2002 2986 2988; FF 2000 2416 1513).
-164 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-
-59
-
-321.0
-
-Codice penale militare
-
 Art. 150
 Coazione
 
 1 Chiunque, usando violenza o minaccia di grave danno contro una
 
-persona, o intralciando in altro modo la libertà d’agire di lei, la
-costringe a fare, omettere o tollerare un atto, è punito con una pena
-detentiva sino a tre anni o con una pena pecuniaria.165
+persona, o intralciando in altro modo la libertà d’agire di lei, la costringe a fare, omettere o tollerare un atto, è punito con una pena
+detentiva sino a tre anni o con una pena pecuniaria.192
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-Art. 151166
-Art. 151a167
+Art. 151193
+Art. 151a194
 Sequestro
 di persona
 e rapimento
@@ -3784,7 +4286,7 @@ e rapimento
 priva in altro modo della libertà personale, chiunque rapisce una persona con violenza, inganno o minaccia, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 2. Parimente è punito chiunque rapisce una persona incapace di
 discernimento, inetta a resistere o minore di sedici anni.
-Art. 151b168
+Art. 151b195
 
 Circostanze
 aggravanti
@@ -3794,44 +4296,44 @@ il colpevole ha cercato di ottenere un riscatto,
 ha trattato la vittima con crudeltà,
 la privazione della libertà è durata più di dieci giorni o
 la salute della vittima è stata seriamente esposta a pericolo.
-Art. 151c169
+Art. 151c196
 
 Presa d’ostaggio
 
+192
+193
+194
+195
+196
+
 1. Chiunque sequestra o rapisce una persona o comunque se ne impadronisce per costringere un terzo a fare, omettere o tollerare un atto,
-chiunque, per costringere un terzo, sfrutta una tal situazione creata da
-altri,
-è punito con una pena detentiva non inferiore a un anno.
-
-165
-166
-167
-168
-169
-
-60
 
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
+(RU 57 1337; FF 1940 513).
 Abrogato dal n. I della LF del 9 ott. 1981 (RU 1982 1535; FF 1980 I 1032).
-Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982
-(RU 1982 1535 1538; FF 1980 I 1032).
-Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982
-(RU 1982 1535 1538; FF 1980 I 1032).
-Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982
-(RU 1982 1535 1538; FF 1980 I 1032).
+Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982 (RU 1982 1535;
+FF 1980 I 1032).
+Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982 (RU 1982 1535;
+FF 1980 I 1032).
+Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982 (RU 1982 1535;
+FF 1980 I 1032).
 
-Codice penale militare
+65
 
 321.0
 
+Codice penale militare
+
+chiunque, per costringere un terzo, sfrutta una tal situazione creata da
+altri,
+è punito con una pena detentiva non inferiore a un anno.
 2. La pena è una pena detentiva non inferiore a tre anni se il colpevole
 ha minacciato di uccidere la vittima, di cagionarle una lesione personale grave o di trattarla con crudeltà.
 3. In casi particolarmente gravi, segnatamente quando l’atto è diretto
 contro molte persone, il colpevole può essere punito con la pena
 detentiva a vita.
 4. Se il colpevole desiste dalla coazione e lascia libera la vittima, la
-pena può essere attenuata (art. 42a).170
+pena può essere attenuata (art. 42a).197
 Art. 152
 Violazione
 di domicilio
@@ -3842,38 +4344,37 @@ troduce in una casa, in un’abitazione, in un locale chiuso di una casa,
 od in uno spiazzo, corte o giardino cintati e attigui ad una casa, od in
 un cantiere, oppure vi si trattiene contro l’ingiunzione d’uscirne fatta
 da chi ne ha diritto, è punito una pena detentiva sino a tre anni o con
-una pena pecuniaria.171
+una pena pecuniaria.198
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-Capo dodicesimo:172 Dei reati contro il buon costume
+Capo dodicesimo:199 Dei reati contro il buon costume
 Art. 153
 Coazione
 sessuale
 
 1 Chiunque costringe una persona a subire un atto analogo alla con-
 
-giunzione carnale o un altro atto sessuale, segnatamente usando
-minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è punito con una pena detentiva sino a dieci
+giunzione carnale o un altro atto sessuale, segnatamente usando minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è punito con una pena detentiva sino a dieci
 anni o con una pena pecuniaria.
 2 Se il colpevole ha agito con crudeltà, segnatamente se ha fatto uso di
 
 un’arma pericolosa o di un altro oggetto pericoloso, la pena è una pena
 detentiva non inferiore a tre anni.
 
-170
+197
 
 Nuovo testo giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-171 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-172 Nuovo testo giusta il n. II del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992
-(RU 1992 1670 1677; FF 1985 II 901).
+(RU 2006 3389; FF 1999 1669).
+198 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+199 Nuovo testo giusta il n. II del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992
+(RU 1992 1670; FF 1985 II 901).
 
-61
-
-321.0
+66
 
 Codice penale militare
+
+321.0
 
 Art. 154
 Violenza carnale
@@ -3881,7 +4382,7 @@ Violenza carnale
 1 Chiunque costringe una persona di sesso femminile a subire la con-
 
 giunzione carnale, segnatamente usando minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è
-punito con la pena detentiva da uno173 a dieci anni.
+punito con la pena detentiva da uno200 a dieci anni.
 2 Se il colpevole ha agito con crudeltà, segnatamente se ha fatto uso di
 
 un’arma pericolosa o di un altro oggetto pericoloso, la pena è una pena
@@ -3897,7 +4398,7 @@ Chiunque, conoscendone e sfruttandone lo stato, si congiunge carnalmente o compi
 atto sessuale con una persona incapace di discernimento od inetta a
 resistere, è punito con una pena detentiva sino a dieci anni o con una
 pena pecuniaria.
-Art. 155a174
+Art. 155a201
 Art. 156
 
 Atti sessuali
@@ -3911,32 +4412,33 @@ coinvolge una tale persona in un atto sessuale,
 pecuniaria.
 2. L’atto non è punibile se la differenza di età tra le persone coinvolte
 non eccede i tre anni.
-3.175 Se il colpevole, al momento dell’atto, non aveva ancora compiuto
-gli anni 20 e sussistono circostanze particolari o se la vittima ha contratto con lui matrimonio o un’unione domestica registrata, l’autorità
-competente può prescindere dal rinvio a giudizio o dalla punizione.
+3.202 Se il colpevole, al momento dell’atto, non aveva ancora compiuto
+gli anni venti e sussistono circostanze particolari o se la vittima ha
+contratto con lui matrimonio o un’unione domestica registrata,
+l’autorità competente può prescindere dal rinvio a giudizio o dalla
+punizione.
 4. La pena è una pena detentiva sino a tre anni o una pena pecuniaria
 se il colpevole ha agito ritenendo erroneamente che la vittima avesse
 almeno sedici anni, benché usando la dovuta cautela gli fosse possibile
 evitare l’errore.
 
-173
+200
 
 Nuova espr. giusta il n. II 1 cpv. 4 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-174 Abrogato dal n. II della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi
-o tra partner), con effetto dal 1° apr. 2004 (RU 2004 1403 1406; FF 2003 1732 1761).
-175 Nuovo testo giusta il n. 22 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+(RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+201 Abrogato dal n. II della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi
+o tra partner), con effetto dal 1° apr. 2004 (RU 2004 1403; FF 2003 1732 1761).
+202 Nuovo testo giusta il n. 22 dell’all. alla L del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
-62
-
-Codice penale militare
+67
 
 321.0
 
-5. …176
-6. …177
+Codice penale militare
+
+5. …203
+6. …204
 Art. 157
 Abuso
 della posizione
@@ -3973,8 +4475,10 @@ molesta sessualmente una persona,
 Art. 159b
 Reato collettivo
 
-176
-177
+203
+204
+
+68
 
 Se un reato previsto nel presente capo è stato commesso insieme da
 più persone, il giudice può aumentare la pena sino a una volta e mezzo
@@ -3986,14 +4490,12 @@ Introdotto dal n. II della LF del 21 mar. 1997 (RU 1997 1626; FF 1996 IV 1135 11
 Abrogato dal n. II della LF del 5 ott. 2001 (Prescrizione dell’azione penale in generale e in
 caso di reati sessuali commessi su fanciulli) (RU 2002 2993; FF 2000 2609).
 
-63
+Codice penale militare
 
 321.0
 
-Codice penale militare
-
 Capo tredicesimo: Dei reati di pericolo generale
-Art. 160178
+Art. 160205
 Incendio
 intenzionale
 
@@ -4009,7 +4511,7 @@ in tempo di guerra, egli distrugge cose che servono all’esercito.
 
 può essere pronunciata la pena detentiva sino a tre anni o una pena
 pecuniaria.
-Art. 160a179
+Art. 160a206
 Incendio colposo 1 Chiunque per negligenza cagiona un incendio, se dal fatto deriva
 
 danno alla cosa altrui o pericolo per l’incolumità pubblica, è punito
@@ -4019,7 +4521,7 @@ casi poco gravi si applica una pena disciplinare.
 
 il colpevole mette per negligenza in pericolo la vita o l’integrità delle
 persone.
-Art. 161180
+Art. 161207
 Esplosione
 
 1. Chiunque intenzionalmente cagiona esplosione di gas, benzina,
@@ -4033,23 +4535,23 @@ all’esercito, la pena è una pena detentiva non inferiore a tre anni.
 2. Se il colpevole ha agito per negligenza, la pena è una pena detentiva sino a tre anni o una pena pecuniaria. Nei casi poco gravi si applica
 una pena disciplinare.
 
-178
+205
 
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-179 Introdotto dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513).
+(RU 57 1337; FF 1940 513).
+206 Introdotto dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513).
 Nuovo testo giusta il n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-180 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
+(RU 2006 3389; FF 1999 1669).
+207 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
 
-64
-
-Codice penale militare
+69
 
 321.0
 
-Art. 162181
+Codice penale militare
+
+Art. 162208
 Uso delittuoso di 1 Chiunque, intenzionalmente e per fine delittuoso, mette in pericolo la
 materie esplosive
 vita o l’integrità delle persone o la proprietà altrui con materie esploo gas velenosi
@@ -4064,7 +4566,7 @@ pecuniaria.
 3 Se il colpevole ha distrutto in tempo di guerra cose che servono
 
 all’esercito, la pena è una pena detentiva non inferiore a tre anni.
-Art. 163182
+Art. 163209
 1 Chiunque, intenzionalmente ma senza fine delittuoso ovvero per
 Uso colposo di
 materie esplosive
@@ -4074,9 +4576,9 @@ velenosi
 vita o l’integrità delle persone o la proprietà altrui è punito una pena
 
 detentiva sino a cinque anni o con una pena pecuniaria.
-2 Nei casi poco gravi si applica una pena disciplinare.183
+2 Nei casi poco gravi si applica una pena disciplinare.210
 
-Art. 164184
+Art. 164211
 1 Chiunque fabbrica materie esplosive o gas velenosi, sapendo o
 Fabbricazione,
 occultamento e
@@ -4098,24 +4600,24 @@ fare uso delittuoso di materie esplosive o di gas velenosi, gli dà istruzioni p
 cinque anni o con una pena pecuniaria non inferiore a 30 aliquote
 giornaliere.
 
-181
+208
 
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-182 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-183 Nuovo testo giusta il n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-184 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
+(RU 57 1337; FF 1940 513).
+209 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+210 Nuovo testo giusta il n. II 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+211 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
 
-65
-
-321.0
+70
 
 Codice penale militare
 
-Art. 165185
+321.0
+
+Art. 165212
 Inondazione.
 Franamento
 
@@ -4128,7 +4630,7 @@ all’esercito, la pena è una pena detentiva non inferiore a tre anni.
 2. La pena è una pena detentiva sino a tre anni o una pena pecuniaria
 se il colpevole ha agito per negligenza. Nei casi poco gravi si applica
 una pena disciplinare.
-Art. 166186
+Art. 166213
 
 Danneggiamento
 d’impianti
@@ -4147,7 +4649,7 @@ pronunciata una pena detentiva sino a tre anni o una pena pecuniaria.
 2. La pena è una pena detentiva sino a tre anni o una pena pecuniaria
 se il colpevole ha agito per negligenza. Nei casi poco gravi si applica
 una pena disciplinare.
-Art. 167187
+Art. 167214
 
 Propagazione
 di malattie
@@ -4157,25 +4659,25 @@ dell’uomo
 o una pena pecuniaria non inferiore a 30 aliquote giornaliere,
 Se il colpevole ha agito con animo abietto, la pena è una pena detentiva da uno sino a cinque anni.
 
-185
+212
 
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-186 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-187 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU571337 1367; FF 1940 513).
+(RU 57 1337; FF 1940 513).
+213 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+214 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
 
-66
-
-Codice penale militare
+71
 
 321.0
+
+Codice penale militare
 
 2. La pena è una pena detentiva sino a tre anni o una pena pecuniaria
 se il colpevole ha agito per negligenza. Nei casi poco gravi si applica
 una pena disciplinare.
-Art. 168188
+Art. 168215
 Propagazione
 di epizoozie
 
@@ -4200,7 +4702,7 @@ pena pecuniaria non inferiore a 30 aliquote giornaliere.
 
 sino a tre anni o una pena pecuniaria. Nei casi poco gravi si applica
 una pena disciplinare.
-Art. 169a189
+Art. 169a216
 Perturbamento
 della
 circolazione
@@ -4216,21 +4718,21 @@ molte persone, può essere pronunciata una pena detentiva da uno a
 dieci anni.
 3. Il numero 1 non è applicabile quando il perturbamento della circolazione pubblica è cagionato dalla violazione di norme della circolazione stradale.
 
-188
+215
 
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU571337 1367; FF 1940 513).
-189 Introdotto dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513). Nuovo testo
-giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968 (RU 1968 228 238;
+(RU 57 1337; FF 1940 513).
+216 Introdotto dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513). Nuovo testo
+giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968 (RU 1968 228;
 FF 1967 I 421).
 
-67
-
-321.0
+72
 
 Codice penale militare
 
-Art. 170190
+321.0
+
+Art. 170217
 Perturbamento
 del servizio
 ferroviario
@@ -4246,7 +4748,7 @@ treni, è punito con una pena detentiva o pecuniaria.
 il colpevole ha agito per negligenza e messo in grave pericolo la vita o
 l’integrità delle persone o la proprietà altrui. Nei casi poco gravi si
 applica una pena disciplinare.
-Art. 171191
+Art. 171218
 Perturbamento di
 pubblici servizi
 
@@ -4259,7 +4761,7 @@ pecuniaria.
 2. La pena è una pena detentiva sino a tre anni o una pena pecuniaria
 se il colpevole ha agito per negligenza. Nei casi poco gravi si applica
 una pena disciplinare.
-Art. 171a192
+Art. 171a219
 
 Pubblica
 istigazione a un
@@ -4269,50 +4771,89 @@ violenza
 1 Chiunque pubblicamente istiga a commettere un crimine, è punito
 
 con una pena detentiva sino a tre anni o con una pena pecuniaria.
+1bis La pubblica istigazione al genocidio (art. 108), da commettere in
+
+tutto o in parte in Svizzera, è punibile anche se l’istigazione avviene
+all’estero.220
 2 Chiunque pubblicamente istiga a commettere un delitto implicante
 
 atti di violenza contro persone o cose, è punito con una pena detentiva
 sino a tre anni o con una pena pecuniaria.
-
-190
+217
 
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-191 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-192 Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982
-(RU 1982 1535 1538; FF 1980 I 1032).
+(RU 57 1337; FF 1940 513).
+218 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+219 Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982 (RU 1982 1535;
+FF 1980 I 1032).
+220 Introdotto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal
+1° gen. 2011 (RU 2010 4963; FF 2008 3293).
 
-68
-
-Codice penale militare
+73
 
 321.0
 
-Art. 171b193
+Codice penale militare
+
+Art. 171b221
 Atti preparatori
 punibili
 
 1 È punito con una pena detentiva sino a cinque anni o con una pena
 
-pecuniaria chiunque prende, conformemente ad un piano, concrete
-disposizioni tecniche o organizzative la cui natura ed estensione
-mostrano ch’egli si accinge a commettere uno dei seguenti reati:
-Art. 115 Omicidio intenzionale
-Art. 116 Assassinio
-Art. 121 Lesioni gravi
-Art. 130 Rapina194
-Art. 151a Sequestro di persona e rapimento
-Art. 151c Presa d’ostaggio
-Art. 160 Incendio intenzionale
+pecuniaria chiunque prende, conformemente a un piano, concrete
+disposizioni tecniche od organizzative la cui natura ed estensione
+mostrano che egli si accinge a commettere uno dei seguenti reati:
+a.
+
+Genocidio (art. 108);
+
+b.
+
+Crimini contro l’umanità (art. 109);
+
+c.
+
+Crimini di guerra (art. 111–112d);
+
+d.
+
+Omicidio intenzionale (art. 115);
+
+e.
+
+Assassinio (art. 116);
+
+f.
+
+Lesioni gravi (art. 121);
+
+g.
+
+Rapina (art. 132);
+
+h.
+
+Sequestro di persona e rapimento (art. 151a);
+
+i.
+
+Presa d’ostaggio (art. 151c);
+
+j.
+
+Incendio intenzionale (art. 160).222
+
 2 Chi spontaneamente desista dal consumare un atto preparatorio ini-
 
 ziato è esente da pena.
 3 È parimente punibile chi commette gli atti preparatori all’estero, se i
 
 reati così preparati dovessero essere commessi in Svizzera. L’articolo
-10 capoverso 2 è applicabile.195
-Art. 171c196
+10 capoverso 2 è applicabile.223
+Art. 171c224
 Discriminazione
 razziale
 
@@ -4325,37 +4866,35 @@ chiunque, nel medesimo intento, organizza o incoraggia azioni di propaganda o vi
 chiunque, pubblicamente, mediante parole, scritti, immagini, gesti, vie
 di fatto o in modo comunque lesivo della dignità umana, discredita o
 discrimina una persona o un gruppo di persone per la loro razza, etnia
-o religione o, per le medesime ragioni, disconosce, minimizza grossolanamente o cerca di giustificare il genocidio o altri crimini contro
-l’umanità;197
+o religione o, per le medesime ragioni, disconosce, minimizza gros-
 
-193
-194
-195
-196
-197
+221
 
-Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982
-(RU 1982 1535 1538; FF 1980 I 1032).
-All’art. 130 corrisponde ora l’art. 132.
-Nuovo testo del per. giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Introdotto dall’art. 2 della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 2887 2889; FF 1992 II 217).
-RU 2005 1165
+Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982 (RU 1982 1535;
+FF 1980 I 1032).
+222 Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal
+1° gen. 2011 (RU 2010 4963; FF 2008 3293).
+223 Nuovo testo del per. giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+224 Introdotto dall’art. 2 della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 2887;
+FF 1992 II 217).
 
-69
-
-321.0
+74
 
 Codice penale militare
 
+321.0
+
+solanamente o cerca di giustificare il genocidio o altri crimini contro
+l’umanità;225
 chiunque rifiuta ad una persona o a un gruppo di persone, per la loro
 razza, etnia o religione, un servizio da lui offerto e destinato al pubblico,
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 2 Nei casi poco gravi si applica una pena disciplinare.
 
 Capo quattordicesimo: Della falsità in atti
-Art. 172198
+Art. 172226
 Falsità in
 documenti
 
@@ -4368,7 +4907,7 @@ fa uso, a scopo d’inganno, di un tale documento,
 è punito con una pena detentiva sino a cinque anni o con una pena
 pecuniaria
 2. Nei casi di esigua gravità, può essere pronunciata una pena detentiva sino a tre anni o una pena pecuniaria o una pena disciplinare.
-Art. 173199
+Art. 173227
 
 Conseguimento
 fraudolento di
@@ -4383,20 +4922,22 @@ altri sul fatto in esso attestato,
 è punito con una pena detentiva sino a cinque anni o con una pena
 pecuniaria.
 
-198
+225
+226
 
+RU 2005 1165
 Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
-199 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
+(RU 1994 2290; FF 1991 II 797).
+227 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
 
-70
-
-Codice penale militare
+75
 
 321.0
 
-Art. 174200
+Codice penale militare
+
+Art. 174228
 Soppressione
 di documenti
 
@@ -4404,7 +4945,7 @@ Chiunque, al fine di nuocere al patrimonio o ad altri diritti di una persona o d
 distrugge, sopprime o sottrae un documento del quale non ha il diritto
 di disporre da solo, è punito con una pena detentiva sino a cinque anni
 o con una pena pecuniaria.
-Art. 175201
+Art. 175229
 
 Disposizioni
 comuni
@@ -4413,7 +4954,7 @@ comuni
 
 portata giuridica ovvero tutti i segni destinati a provare un tale fatto.
 La registrazione su supporti di dati e d’immagini è equiparata a scritti,
-se servono allo stesso scopo.202
+se servono allo stesso scopo.230
 2 Documenti pubblici sono quelli emanati da un’autorità, da un fun-
 
 zionario nell’esercizio delle sue funzioni o da un pubblico ufficiale
@@ -4427,52 +4968,52 @@ documenti stranieri.
 
 Capo quindicesimo:
 Dei reati contro l’amministrazione della giustizia
-Art. 176203
+Art. 176231
 Favoreggiamento
 
 1 Chiunque
 
 sottrae una persona ad atti di procedimento penale o
 all’esecuzione di una pena o di una delle misure previste negli articoli
-59–61, 63 e 64 del Codice penale svizzero204 è punito con una pena
-detentiva sino a tre anni o con una pena pecuniaria.205
+59–61, 63 e 64 del Codice penale svizzero232 è punito con una pena
+detentiva sino a tre anni o con una pena pecuniaria.233
 1bis È parimenti punibile chi sottrae ad atti di procedimento penale
 esteri od all’esecuzione all’estero di una pena detentiva o di una
 misura ai sensi degli articoli 59–61, 63 o 64 del Codice penale svizze-
 
-200
-201
-202
-203
-204
-205
+228
+229
+230
+231
+232
+233
+
+76
 
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
+(RU 57 1337; FF 1940 513).
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
+(RU 57 1337; FF 1940 513).
 Nuovo testo giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
+(RU 1994 2290; FF 1991 II 797).
 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
+(RU 57 1337; FF 1940 513).
 RS 311.0
 Nuovo testo giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-
-71
-
-321.0
+(RU 2006 3389; FF 1999 1669).
 
 Codice penale militare
 
+321.0
+
 ro una persona perseguita o condannata all’estero per un crimine
-menzionato nell’articolo 59 del presente Codice.206
+menzionato nell’articolo 59 del presente Codice.234
 2 Nei casi poco gravi si applica una pena disciplinare.
 3 Se fra il colpevole e la persona favoreggiata esistono relazioni così
 
 strette da rendere scusabile la sua condotta, il giudice può prescindere
 da ogni pena.
-Art. 177207
+Art. 177235
 Liberazione
 di detenuti
 
@@ -4486,7 +5027,7 @@ pena pecuniaria.
 I compartecipi, che hanno commesso atti di violenza contro le persone
 o le cose, sono puniti con una pena detentiva sino a tre anni o con una
 pena pecuniaria non inferiore a 30 aliquote giornaliere.
-Art. 178208
+Art. 178236
 
 Denuncia
 mendace
@@ -4496,24 +5037,8 @@ chiunque in altro modo ordisce mene subdole per provocare un procedimento penale
 è punito con una pena detentiva o pecuniaria.
 2. Se la denuncia mendace concerne una contravvenzione o una mancanza di disciplina, la pena è una pena detentiva sino a tre anni o una
 pena pecuniaria. Nei casi poco gravi si applica una pena disciplinare.
+Art. 179237
 
-206
-
-Introdotto dal n. I della LF del 9 ott. 1981 (RU 1982 1535; FF 1980 I 1032).
-Nuovo testo giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-207 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-208 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-
-72
-
-321.0
-
-Codice penale militare
-
-Art. 179209
 Falsa testimonianza, falsa
 perizia, falsa
 traduzione od
@@ -4522,12 +5047,32 @@ interpretazione
 1 Chiunque come testimonio, perito, traduttore od interprete in un pro-
 
 cedimento giudiziario, fa sui fatti della causa una falsa deposizione,
-una falsa constatazione o fornisce una falsa perizia o traduce falsamente, è punito con una pena detentiva sino a cinque anni o con una
+una falsa constatazione o fornisce una falsa perizia o traduce falsa-
+
+234
+
+Introdotto dal n. I della LF del 9 ott. 1981 (RU 1982 1535; FF 1980 I 1032).
+Nuovo testo giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+235 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+236 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+237 Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
+(RU 57 1337; FF 1940 513).
+
+77
+
+321.0
+
+Codice penale militare
+
+mente, è punito con una pena detentiva sino a cinque anni o con una
 pena pecuniaria.
 2 Se la falsità concerne fatti non influenti sulla decisione del giudice,
 la pena è una pena pecuniaria sino a 180 aliquote giornaliere.
 
-Art. 179a210
+Art. 179a238
 Attenuazione di
 pene
 
@@ -4542,7 +5087,7 @@ la pena (art. 42a) o prescindere da ogni pena.
 
 dichiarazione perché, manifestando il vero, avrebbe esposto a procedimento penale sé medesimo o un prossimo congiunto, il giudice può
 attenuare la pena (art. 42a).
-Art. 179b211
+Art. 179b239
 Procedura
 davanti a
 tribunali
@@ -4551,7 +5096,7 @@ internazionali
 Gli articoli 179 e 179a si applicano anche alla procedura davanti ai
 tribunali internazionali la cui competenza è riconosciuta come vincolante dalla Svizzera.
 
-Libro secondo:212 Ordinamento disciplinare
+Libro secondo:240 Ordinamento disciplinare
 Capo primo: Disposizioni generali
 Art. 180
 Mancanze
@@ -4565,25 +5110,6 @@ a.
 
 contravviene ai suoi doveri di servizio oppure disturba l’andamento del servizio;
 
-209
-
-Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942
-(RU 57 1337 1367; FF 1940 513).
-210 Introdotto dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513).
-Nuovo testo giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-211 Introdotto dal n. I 2 della LF del 22 giu. 2001 (Reati contro l’amministrazione della
-giustizia commessi davanti a tribunali internazionali), in vigore dal 1° lug. 2002
-(RU 2002 1491 1492; FF 2002 311).
-212 Nuovo testo giusta il n.I I della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921 943; FF 2002 6968).
-
-73
-
-321.0
-
-Codice penale militare
-
 b.
 
 suscita pubblico scandalo;
@@ -4594,6 +5120,23 @@ viola le regole fondamentali di comportamento o agisce in
 modo gravemente sconveniente.
 
 2 Sono equiparati alla mancanza di disciplina:
+
+238
+
+Introdotto dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513).
+Nuovo testo giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+239 Introdotto dal n. I 2 della LF del 22 giu. 2001 (Reati contro l’amministrazione della
+giustizia commessi davanti a tribunali internazionali), in vigore dal 1° lug. 2002
+(RU 2002 1491; FF 2002 311).
+240 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Revisione dell’ordinamento
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+
+78
+
+Codice penale militare
+
+321.0
 
 a.
 
@@ -4607,7 +5150,7 @@ federale sulla circolazione stradale conformemente alle disposizioni dell’arti
 
 c.
 
-le infrazioni alla legge federale del 3 ottobre 1951213 sugli stupefacenti e sulle sostanze psicotrope (LStup) conformemente
+le infrazioni alla legge federale del 3 ottobre 1951241 sugli stupefacenti e sulle sostanze psicotrope (LStup) conformemente
 alle disposizioni dell’articolo 218 capoverso 4.
 
 Art. 181
@@ -4647,20 +5190,20 @@ tata nella pena degli arresti.
 4 Chi ha commesso più mancanze di disciplina è punito con un’unica
 
 pena complessiva.
-
-213
-
-74
-
-RS 812.121
-
-Codice penale militare
-
-321.0
-
 5 Non è ammissibile punire in modo unitario coloro che sono coinvolti
 
 nella stessa mancanza di disciplina (punizione collettiva) senza considerare i fattori individuali utili alla misura della pena; è pure inammissibile punire disciplinarmente più volte per una medesima infrazione.
+
+241
+
+RS 812.121
+
+79
+
+321.0
+
+Codice penale militare
+
 6 Se in una mancanza di disciplina sono coinvolti militari di diversi
 
 reparti, i rispettivi comandanti si consultano prima di decidere o
@@ -4676,8 +5219,8 @@ penale militare.
 
 2 La responsabilità disciplinare dei membri del Corpo delle guardie di
 
-confine si fonda sulle disposizioni della legge del 24 marzo 2000214
-sul personale federale e dell’ordinanza del 3 luglio 2001215 sul personale federale nonché sulle prescrizioni del pertinente regolamento
+confine si fonda sulle disposizioni della legge del 24 marzo 2000242
+sul personale federale e dell’ordinanza del 3 luglio 2001243 sul personale federale nonché sulle prescrizioni del pertinente regolamento
 della Direzione generale delle dogane.
 Art. 184
 Prescrizione
@@ -4704,27 +5247,27 @@ fine della procedura d’impugnazione la multa è commutata in arresti,
 l’esecuzione della pena cade in prescrizione dodici mesi dopo che la
 decisione di commutazione è passata in giudicato.
 
-214
-215
+Capo secondo: Delle pene disciplinari
+Art. 186
+Riprensione
+
+242
+243
+
+80
+
+Con la riprensione si ammonisce formalmente la persona che ha
+mancato. La riprensione dev’essere esplicitamente designata come
+pena.
 
 RS 172.220.1
 RS 172.220.111.3
-
-75
 
 321.0
 
 Codice penale militare
 
-Capo secondo: Delle pene disciplinari
-Art. 186
-Riprensione
-
-Con la riprensione si ammonisce formalmente la persona che ha
-mancato. La riprensione dev’essere esplicitamente designata come
-pena.
 Art. 187
-
 Divieto d’uscita
 
 1 Il divieto d’uscita comporta il divieto di uscire dal settore designato
@@ -4774,13 +5317,6 @@ devolute al Cantone interessato.
 4 Il termine di pagamento è di due mesi dal momento in cui la multa è
 
 passata in giudicato.
-
-76
-
-Codice penale militare
-
-321.0
-
 5 In caso di mancato pagamento, le multe disciplinari sono commutate
 
 in arresti. Un giorno di arresti è equiparato a 100 franchi di multa.
@@ -4789,6 +5325,13 @@ in arresti. Un giorno di arresti è equiparato a 100 franchi di multa.
 rità militare che ha inflitto la multa disciplinare. Le multe disciplinari
 inflitte dal comandante di truppa vengono commutate dall’autorità
 militare del Cantone d’esecuzione.
+
+81
+
+321.0
+
+Codice penale militare
+
 Art. 190
 Arresti
 
@@ -4818,19 +5361,19 @@ degli arresti
 durante il
 servizio
 
-1 Durante
+1 Durante il servizio, gli arresti devono essere di regola eseguiti im-
 
-il servizio, gli arresti devono essere di regola eseguiti
-immediatamente e senza interruzioni, non appena la decisione che
-infligge la pena disciplinare è passata in giudicato.
-
+mediatamente e senza interruzioni, non appena la decisione che infligge la pena disciplinare è passata in giudicato.
 2 In casi particolarmente rigorosi o quando lo giudica necessario per
 
 motivi di servizio, il comandante superiore diretto può in via eccezionale interrompere o differire l’esecuzione degli arresti. Non è lecito
 rimandare l’esecuzione degli arresti a un congedo o a dopo il servizio.
-3 Il comandante superiore diretto provvede all’assistenza medica del-
+3 Il
 
-l’arrestato. Designa un ufficiale o un sottufficiale responsabile dell’esecuzione della pena.
+comandante superiore diretto provvede all’assistenza medica
+dell’arrestato. Designa un ufficiale o un sottufficiale responsabile
+dell’esecuzione della pena.
+
 4 Se possibile, i quadri scontano la pena in locali separati da quelli per
 
 gli arresti della truppa.
@@ -4838,28 +5381,25 @@ gli arresti della truppa.
 
 fine del servizio, l’autorità militare del Cantone di domicilio ne fa
 eseguire la parte residua conformemente all’articolo 192.
-
-77
-
-321.0
-
-Codice penale militare
-
 Art. 192
 Esecuzione degli
 arresti fuori del
 servizio
 
-1 Il
+1 Il Cantone di domicilio esegue gli arresti da scontare fuori del servi-
 
-Cantone di domicilio esegue gli arresti da scontare fuori del
-servizio.
-
+zio.
 2 Gli arresti possono essere scontati nella forma della semiprigionia. In
 
 questo caso l’arrestato continua il suo lavoro o la sua formazione e
 trascorre il tempo di riposo e il tempo libero nel luogo d’esecuzione
 degli arresti.
+82
+
+321.0
+
+Codice penale militare
+
 3 L’esecuzione degli arresti in stabilimenti penitenziari o per il carcere
 
 preventivo è ammissibile soltanto se è garantita una netta separazione
@@ -4914,19 +5454,19 @@ licenziamento.
 una mutazione, la competenza disciplinare per le mancanze di disciplina commesse prima della nuova incorporazione o della mutazione
 spetta al comandante precedente. Se la funzione di comando competente non esiste più o il suo titolare è impedito, il potere disciplinare è
 devoluto all’istanza immediatamente superiore.
-
-78
-
-321.0
-
-Codice penale militare
-
 4 In tutti gli altri casi, la competenza disciplinare è devoluta al DDPS e
 
 alle autorità militari cantonali competenti.
 5 Il Consiglio federale designa i casi nei quali il potere disciplinare
 
 può essere delegato.
+
+83
+
+321.0
+
+Codice penale militare
+
 Art. 196
 Conflitti di
 competenza
@@ -5002,6 +5542,8 @@ Art. 199
 Attribuzioni
 penali particolari
 
+84
+
 Il Consiglio federale disciplina le attribuzioni penali:
 a.
 
@@ -5023,16 +5565,15 @@ nella riserva;
 e.
 
 nelle scuole reclute, nelle scuole per i quadri e nei corsi di formazione;
-79
-
-321.0
-
-Codice penale militare
 
 f.
 
 nelle formazioni d’addestramento, nel servizio di promovimento della pace, nelle formazioni di professionisti, nonché
 per i militari di professione e per i militari a contratto temporaneo.
+
+Codice penale militare
+
+321.0
 
 Capo quarto: Del procedimento disciplinare
 Art. 200
@@ -5079,14 +5620,8 @@ proposta di pena
 disciplina costatate nella propria formazione.
 2 Superiori e organi di polizia e di controllo militari che costatano
 
-mancanze di disciplina le annunciano per scritto al comandante dell’incolpato.
-
-80
-
-321.0
-
-Codice penale militare
-
+mancanze di disciplina le annunciano per scritto al comandante
+dell’incolpato.
 3 Il comandante dell’incolpato informa chi ha annunciato la mancanza
 
 su come il caso è stato risolto.
@@ -5095,6 +5630,12 @@ su come il caso è stato risolto.
 trasmette gli atti per la via di servizio all’autorità competente, con la
 proposta di pena. L’autorità competente sente personalmente l’incolpato se lo ritiene necessario o se questi lo richiede; se del caso, ordina
 ulteriori indagini. L’autorità competente può conformarsi alla proposta
+85
+
+321.0
+
+Codice penale militare
+
 ovvero, consultato il proponente, pronunciare un’altra pena nell’ambito delle sue attribuzioni o prescindere dalla punizione.
 Art. 202
 Fermo e arresto
@@ -5107,7 +5648,7 @@ militare di polizia o di controllo per l’accertamento dell’identità e dei
 fatti.
 2 Sono fatti salvi il fermo e l’arresto provvisorio a tenore degli artico-
 
-li 54–55a della procedura penale militare del 23 marzo 1979216
+li 54–55a della procedura penale militare del 23 marzo 1979244
 (PPM).
 Art. 203
 Notificazione
@@ -5143,8 +5684,7 @@ discolpa;
 
 e.
 
-le considerazioni sulle circostanze essenziali per la misura
-della pena;
+le considerazioni sulle circostanze essenziali per la misura della pena;
 
 f.
 
@@ -5163,15 +5703,6 @@ i.
 la data e l’ora della notificazione.
 
 5 Il procedimento disciplinare è gratuito.
-216
-
-RS 322.1
-
-81
-
-321.0
-
-Codice penale militare
 
 Art. 204
 Indipendenza
@@ -5180,6 +5711,17 @@ Indipendenza
 2 Nessuna autorità può fissare in anticipo le pene applicabili a deter-
 
 minati generi di mancanze di disciplina.
+
+244
+
+86
+
+RS 322.1
+
+321.0
+
+Codice penale militare
+
 3 Ogni comandante superiore è autorizzato a ordinare ai suoi coman-
 
 danti subordinati l’esecuzione di un procedimento disciplinare; non è
@@ -5229,19 +5771,15 @@ pene disciplinari inflitte a ufficiali devono essere comunicate
 all’organo di comando direttamente superiore del comandante che le
 ha inflitte.
 
-82
-
-321.0
-
-Codice penale militare
-
-Capo quinto: Dei rimedi giuridici217
+Capo quinto: Dei rimedi giuridici245
 Art. 206
 1. Reclamo
 in materia
 disciplinare.
 Autorità di
 reclamo
+
+245
 
 1 La persona punita può interporre reclamo contro:
 
@@ -5251,8 +5789,16 @@ l’inflizione di una pena disciplinare;
 
 b.
 
-la decisione di commutazione di una multa disciplinare in
-arresti;
+la decisione di commutazione di una multa disciplinare in arresti;
+
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl –
+RS 171.10).
+
+87
+
+321.0
+
+Codice penale militare
 
 c.
 
@@ -5290,26 +5836,14 @@ ed effetto
 sospensivo
 
 1 Il reclamo in materia disciplinare dev’essere presentato per scritto.
-2 Durante il servizio il termine di reclamo è di ventiquattro ore. Il
+2 Durante il servizio il termine di reclamo è di 24 ore. Il termine è di
 
-termine è di cinque giorni se la decisione disciplinare è notificata alla
-persona punita fuori del servizio oppure meno di ventiquattro ore
-prima del suo licenziamento dal servizio.
+cinque giorni se la decisione disciplinare è notificata alla persona
+punita fuori del servizio oppure meno di 24 ore prima del suo licenziamento dal servizio.
 3 Il reclamo in materia disciplinare ha effetto sospensivo. Se è stato
 presentato contro l’inflizione di un arresto provvisorio o di un divieto
 d’uscita, ha effetto sospensivo soltanto se l’autorità di reclamo lo
 ordina.
-
-217
-
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl –
-RS 171.10).
-
-83
-
-321.0
-
-Codice penale militare
 
 Art. 208
 Procedura,
@@ -5327,6 +5861,9 @@ se non ne risulta ritardata la procedura.
 3 La decisione sul reclamo non può aggravare la pena pronunciata. È
 
 possibile infliggere:
+
+88
+
 a.
 
 un divieto d’uscita, una riprensione oppure una multa disciplinare invece di arresti;
@@ -5338,6 +5875,10 @@ un divieto d’uscita o una riprensione invece di una multa;
 c.
 
 una riprensione invece di un divieto d’uscita.
+
+Codice penale militare
+
+321.0
 
 4 La decisione in merito a un reclamo presentato durante il servizio è
 
@@ -5373,12 +5914,6 @@ del servizio oppure meno di tre giorni prima del licenziamento dal
 servizio.
 3 Il ricorso disciplinare ha effetto sospensivo.
 
-84
-
-Codice penale militare
-
-321.0
-
 Art. 210
 Procedura e
 decisione
@@ -5386,10 +5921,10 @@ decisione
 1 Alla procedura dinanzi alla sezione del tribunale militare d’appello e
 
 dinanzi al Tribunale militare di cassazione si applicano per analogia le
-disposizioni della PPM218 sulla pubblicità e sulla polizia delle sedute
+disposizioni della PPM246 sulla pubblicità e sulla polizia delle sedute
 (art. 48–50), sugli atti preparatori per il dibattimento, sul dibattimento
 e sulla sentenza (art. 124–154). Gli articoli 127, 131, 148 capoverso 3,
-149 capoverso 1 e 150 PPM219 non sono applicabili. Le conseguenze
+149 capoverso 1 e 150 PPM247 non sono applicabili. Le conseguenze
 della contumacia sono rette per analogia dall’articolo 179 PPM.
 2 Il ricorrente può avvalersi di un consulente. L’obbligo di comparire è
 
@@ -5401,6 +5936,21 @@ l’atto di accusa.
 
 punizione e l’autorità di reclamo possono essere sentite verbalmente o
 per scritto.
+
+246
+247
+
+RS 322.1
+Nuova espr. giusta il n. I della la LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545). Di detta mod. é tenuto conto in tutto il presente testo.
+
+89
+
+321.0
+
+Codice penale militare
+
 5 La sezione del tribunale militare d’appello decide essa stessa nel
 
 merito. Se i vizi di procedura non possono essere sanati, essa rinvia la
@@ -5433,22 +5983,8 @@ ricorso è stato consegnato al comandante superiore diretto della persona punita
 ricorrente sia stato impedito, senza sua colpa, d’agire entro il termine
 stabilito. La domanda motivata di restituzione dev’essere presentata
 per scritto all’autorità di reclamo o di ricorso, durante il servizio entro
-218
-219
-
-RS 322.1
-Nuova espr. giusta il n. I della la LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701 708; FF 2007 7545). Di detta modifica é stato tenuto conto in tutto il
-presente testo.
-
-85
-
-321.0
-
-Codice penale militare
-
-ventiquattro ore e fuori del servizio entro cinque giorni dalla cessazione dell’impedimento, con indicazione dei mezzi di prova. Simultaneamente dev’essere presentato il reclamo o il ricorso omesso.
+24 ore e fuori del servizio entro cinque giorni dalla cessazione
+dell’impedimento, con indicazione dei mezzi di prova. Simultaneamente dev’essere presentato il reclamo o il ricorso omesso.
 6 Sulla
 
 domanda di restituzione di un termine decide l’autorità di
@@ -5471,10 +6007,15 @@ reclamato o ricorso.
 Capo sesto: Disposizioni esecutive
 Art. 214
 Il Consiglio federale emana le disposizioni esecutive.
+90
+
+Codice penale militare
+
+321.0
 
 Libro terzo:
 Entrata in vigore ed applicazione del Codice
-Capo primo:220
+Capo primo:248
 Relazione fra il presente Codice e la legislazione anteriore
 Art. 215
 Esecuzione
@@ -5489,22 +6030,11 @@ capoversi 2 e 3.
 
 stata pronunciata la condanna secondo il diritto anteriore, la pena o
 misura inflitta non è più eseguita.
-3 Le disposizioni del Codice penale svizzero221 concernenti l’esecuzione di pene e misure nonché i diritti e doveri del detenuto sono
+3 Le disposizioni del Codice penale svizzero249 concernenti l’esecu-
+
+zione di pene e misure nonché i diritti e doveri del detenuto sono
 applicabili anche a chi è stato condannato prima della loro entrata in
 vigore.
-
-220
-
-Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-221 RS 311.0
-
-86
-
-Codice penale militare
-
-321.0
-
 Art. 216
 Prescrizione
 
@@ -5520,14 +6050,26 @@ diritto è computato.
 Art. 217
 Abrogato
 
-Capo secondo: Giurisdizione222
-Art. 218223
+248
+
+Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+249 RS 311.0
+
+91
+
+321.0
+
+Codice penale militare
+
+Capo secondo: Giurisdizione250
+Art. 218251
 Giurisdizione
 militare
 
 1 Fatti salvi gli articoli 9 e 9a, ogni persona sottoposta al diritto penale
 
-militare soggiace alla giurisdizione dei tribunali militari.224
+militare soggiace alla giurisdizione dei tribunali militari.252
 2 Questa norma vale anche se il reato è stato commesso all’estero.
 3 Le persone sottoposte al diritto penale militare soggiacciono, inoltre,
 
@@ -5537,63 +6079,71 @@ sulla circolazione stradale. Valgono le disposizioni penali del diritto
 ordinario. Nei casi poco gravi si applica una pena disciplinare.
 4 Soggiace alla giurisdizione militare anche chi, durante il servizio,
 
-consuma o possiede intenzionalmente e senza esserne autorizzato esigue quantità di stupefacenti a tenore dell’articolo 1 della LStup225 o,
+consuma o possiede intenzionalmente e senza esserne autorizzato esigue quantità di stupefacenti a tenore dell’articolo 1 della LStup253 o,
 per assicurare il proprio consumo, commette un’infrazione di cui
-all’articolo 19 della medesima legge. L’autore è punito in via disciplinare.226
-
-222
-223
-224
-225
-226
-
-Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968
-(RU 1968 228 238; FF 1967 I 421).
-Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-RS 812.121
-Introdotto dal n. II della LF del 21 giu. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2512 2513; FF 1985 II 901).
-
-87
-
-321.0
-
-Codice penale militare
-
-Art. 219227
+all’articolo 19 della medesima legge. L’autore è punito in via disciplinare.254
+Art. 219255
 Giurisdizione
 ordinaria
 
 1 Fatto salvo l’articolo 218 capoversi 3 e 4, le persone sottoposte al
 
 diritto penale militare rimangono soggette alla giurisdizione ordinaria
-per i reati che non sono previsti dal presente Codice.228
+per i reati che non sono previsti dal presente Codice.256
 2 Se il reato è in connessione con la posizione militare dell’incolpato,
 
 il procedimento può aver luogo soltanto coll’autorizzazione del
 DDPS. Eletto il comandante in capo dell’esercito, egli è competente
 per l’autorizzazione, qualora l’incolpato sia subordinato al comando
 dell’esercito.
-Art. 220
+
+250
+251
+252
+253
+254
+255
+256
+
+92
+
+Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968
+(RU 1968 228; FF 1967 I 421).
+Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+RS 812.121
+Introdotto dal n. II della LF del 21 giu. 1991, in vigore dal 1° gen. 1992 (RU 1991 2512;
+FF 1985 II 901).
+Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968
+(RU 1968 228; FF 1967 I 421).
+Nuovo testo giusta il n. II della LF del 21 giu. 1991, in vigore dal 1° gen. 1992
+(RU 1991 2512; FF 1985 II 901).
+
+321.0
+
+Codice penale militare
+
+Art. 220257
 Giurisdizione in
 caso di partecipazione di civili
 
-1.229 Se ad un reato puramente militare (art. 61 a 85), ad un reato contro la difesa nazionale e contro la forza difensiva del Paese (art. 86 a
-107) o ad un reato contro il diritto delle genti in caso di conflitto
-armato (art. 109 a 114) hanno, insieme con persone sottoposte al
-diritto penale militare, partecipato anche altre persone, la giurisdizione
-militare è competente per tutti i compartecipi.
-2 Se ad un reato comune (art. 115 a 179) hanno, insieme con persone
+1 Se ad un reato puramente militare (art. 61–85), ad un reato contro la
+
+difesa nazionale e contro la forza difensiva del Paese (art. 86–107)
+hanno, insieme a persone sottoposte al diritto penale militare, partecipato anche altre persone, la giurisdizione militare è competente per
+tutti i compartecipi.
+2 Se ad un reato comune (art. 115–179) hanno, insieme a persone
+
 sottoposte al diritto penale militare, partecipato altre persone, queste
 rimangono soggette alla giurisdizione ordinaria.
-In questo caso, il Consiglio federale può risolvere di deferire al tribunale penale ordinario anche le persone soggette alla giurisdizione
-militare. Il giudice civile deve applicare a queste persone il diritto
-penale militare.
-Art. 221
+3 Nei casi di cui al capoverso 2, il Consiglio federale può deferire al
+tribunale penale ordinario anche le persone soggette alla giurisdizione
+militare. Il giudice civile applica a queste persone il diritto penale
+militare.
 
+Art. 221
 Giurisdizione in
 caso di concorso
 di reati o di
@@ -5603,8 +6153,53 @@ penali
 Se alcuno è accusato di più reati spettanti gli uni alla giurisdizione
 militare e gli altri a quella ordinaria, il Consiglio federale può deferirli
 tutti al giudizio o del tribunale militare o del tribunale ordinario.
-Art. 222
+Art. 221a258
 
+Giurisdizione in
+caso di genocidio, crimini
+contro l’umanità
+e crimini di
+guerra
+
+1 Se a un genocidio, a un crimine contro l’umanità (capo sesto della
+
+parte seconda e art. 114a) o a un crimine di guerra (capo sestobis della
+parte seconda e art. 114a) hanno partecipato più persone, sottoposte in
+parte alla giurisdizione ordinaria e in parte a quella militare, il Consiglio federale può, su richiesta dell’uditore in capo o del procuratore
+generale della Confederazione, sottoporre tutte le persone alla giurisdizione ordinaria o a quella militare. In questo caso ogni persona è
+soggetta alla stessa giurisdizione.
+2 Il capoverso 1 è applicabile anche se è già pendente un processo
+
+penale ordinario o militare e i fatti in questione sono correlati.
+3 Se una persona è accusata di più reati spettanti gli uni alla giurisdi-
+
+zione militare e gli altri a quella ordinaria, e se uno dei reati è il genocidio o un crimine contro l’umanità (capo sesto della parte seconda e
+art. 114a) o un crimine di guerra (capo sestobis della parte seconda e
+art. 114a), il giudizio va esclusivamente deferito:
+a.
+
+al tribunale militare, se l’accusato è sottoposto alla giurisdizione militare;
+
+257
+
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal
+1° gen. 2011 (RU 2010 4963; FF 2008 3293).
+258 Introdotto dal n. I 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per
+l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal
+1° gen. 2011 (RU 2010 4963; FF 2008 3293).
+
+93
+
+321.0
+
+Codice penale militare
+
+b.
+
+al tribunale ordinario, se l’accusato non è sottoposto alla giurisdizione militare.
+
+Art. 222
 Processo penale
 ordinario contro
 un militare in
@@ -5617,21 +6212,6 @@ non coll’autorizzazione del DDPS.
 2 Nominato che sia un comandante in capo dell’esercito, l’autorizza-
 
 zione a promuovere o a proseguire il processo è data da esso, se l’incolpato è sottoposto al suo comando.
-227
-
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968
-(RU 1968 228 238; FF 1967 I 421).
-228 Nuovo testo giusta il n. II della LF del 21 giu. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2512 2513; FF 1985 II 901).
-229 Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° mar. 1968
-(RU 1968 228 238; FF 1967 I 421).
-
-88
-
-Codice penale militare
-
-321.0
-
 3 Se il processo è stato promosso prima dell’entrata in servizio e se
 
 l’autorizzazione a proseguirlo è negata, esso resta in sospeso fino a
@@ -5643,121 +6223,112 @@ competenza
 1 I conflitti di competenza fra la giurisdizione militare e la giurisdizio-
 
 ne ordinaria sono decisi in modo definitivo dal Tribunale penale
-federale.230
+federale.259
 2 Il Tribunale penale federale annulla le sentenze e i processi che
 
 costituiscono un’usurpazione della competenza militare verso quella
-ordinaria e viceversa. Esso ordina le misure precauzionali necessarie.231
+ordinaria e viceversa. Esso ordina le misure precauzionali necessarie.260
 3 La pena scontata in forza della sentenza annullata è computata nella
 
 pena da subirsi in forza dell’altra sentenza.
 
-Capo terzo: Procedura232
-Art. 224233
+Capo terzo: Procedura261
+Art. 224262
 
-Capo quarto: Esecuzione della sentenza234
-Art. 225235
-
-230
-231
-232
-233
-234
-235
+259
 
 Nuovo testo giusta il n. 11 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-Nuovo testo giusta il n. 11 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Abrogato dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1).
-Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Abrogato dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1).
+in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
+260 Nuovo testo giusta il n. 11 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
+261 Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+262 Abrogato dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1).
 
-89
-
-321.0
+94
 
 Codice penale militare
 
-Capo quinto: Casellario giudiziale236
-Art. 226237
+321.0
+
+Capo quarto: Esecuzione della sentenza263
+Art. 225264
+
+Capo quinto: Casellario giudiziale265
+Art. 226266
 Casellario
 giudiziale
 
 1 L’obbligo di prestare lavori di pubblica utilità secondo l’articolo 81
 
 capoversi 3 o 4 nonché le pene disciplinari non sono iscritti nel casellario giudiziale.
-2 Per il resto, si applicano gli articoli 365–371 del CP238.
+2 Per il resto, si applicano gli articoli 365–371 del CP267.
 
-Art. 227239
+Art. 227268
 
-Capo sesto: 240 Procedura di riabilitazione
-Art. 228 a 232241
+Capo sesto: 269 Procedura di riabilitazione
+Art. 228 a 232270
 
-Capo settimo:242 Grazia e amnistia243
-Art. 232a244
+Capo settimo:271 Grazia e amnistia272
+Art. 232a273
 1. Grazia.
 Ammissibilità
 
+263
+264
+265
+266
+
+267
+268
+269
+270
+271
+272
+273
+
 La grazia può essere accordata per tutte le pene pronunciate mediante
 sentenza passata in giudicato, salvo per le pene disciplinari.
-Art. 232b245
 
+Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Abrogato dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1).
+Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della
+parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
+FF 2007 7545).
+RS 311.0
+Abrogato dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513).
+Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Abrogati dal n. III della LF del 21 mar. 2003, con effetto dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Introdotto dal n. II della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513).
+Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+
+95
+
+321.0
+
+Codice penale militare
+
+Art. 232b274
 Competenza
 
 Per le sentenze pronunciate in applicazione del Codice penale militare,
 il diritto di grazia spetta:
 a.
 
-236
-237
+al Consiglio federale nelle cause giudicate da un tribunale militare; se è stato nominato il generale, a quest’ultimo;
 
-238
-239
-240
-241
-242
-243
-244
-245
-
-90
-
-al Consiglio federale nelle cause giudicate da un tribunale
-militare; se è stato nominato il generale, a quest’ultimo;
-
-Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della
-parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701 708; FF 2007 7545).
-RS 311.0
-Abrogato dal n. I della LF del 13 giu. 1941 (RU 57 1337; FF 1940 513).
-Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Abrogati dal n. III della LF del 21 mar. 2003, con effetto dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Introdotto dal n. II della LF del 13 giu. 1941 (RU 57 1337 1367; FF 1940 513).
-Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1037 1058; FF 1977 II 1).
-
-321.0
-
-Codice penale militare
-
-b.246 all’Assemblea federale nelle cause giudicate dal Tribunale
-penale federale;
+b.275 all’Assemblea federale nelle cause giudicate dal Tribunale penale federale;
 c.
 
-all’autorità competente del Cantone, nelle cause giudicate
-dalle autorità cantonali.
+all’autorità competente del Cantone, nelle cause giudicate dalle autorità cantonali.
 
 Art. 232c
 Domanda
@@ -5766,14 +6337,14 @@ di grazia
 1 La domanda di grazia può essere presentata dal condannato, dal suo
 
 rappresentante legale e, col consenso del condannato, dal difensore,
-dal coniuge o dal partner registrato.247
+dal coniuge o dal partner registrato.276
 2 Per crimini o delitti politici e per reati connessi con un crimine o un
 
 delitto politico, il Consiglio federale o il Governo cantonale può promuovere d’ufficio la procedura per la grazia.
 3 L’autorità che pronuncia sulla grazia può decidere che una domanda
 
 respinta non deve essere ripresentata prima che sia trascorso un termine determinato.
-4 …248
+4 …277
 
 Art. 232d
 Effetti
@@ -5786,35 +6357,41 @@ commutate in pene meno gravi.
 3 La grazia lascia intatti gli effetti civili della condanna penale e l’ob-
 
 bligo di pagare le spese.
-Art. 232e249
+Art. 232e278
 2. Amnistia
 
 1 Nelle cause penali in cui si applica il presente Codice, l’Assemblea
 
 federale può concedere un’amnistia.
-2 Con l’amnistia si esclude il perseguimento penale di determinati fatti
+274
+275
+276
+277
+278
 
-o categorie di autori e si dispone il condono delle relative pene.
+96
 
-246
-
+Nuovo testo giusta il n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980
+(RU 1979 1037; FF 1977 II 1).
 Nuovo testo giusta il n. 11 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-247 Nuovo testo giusta il n. 22 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
-248 Abrogato dal n. I della LF del 20 mar. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
-249 Introdotto dal n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-
-91
+in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
+Nuovo testo giusta il n. 22 dell’all. alla L del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+Abrogato dal n. I della LF del 20 mar. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
+Introdotto dal n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389;
+FF 1999 1669).
 
 321.0
 
 Codice penale militare
 
-Capo ottavo: Disposizioni completive e finali250
-Art. 233251
-Art. 234252
+2 Con l’amnistia si esclude il perseguimento penale di determinati fatti
+
+o categorie di autori e si dispone il condono delle relative pene.
+
+Capo ottavo: Disposizioni completive e finali279
+Art. 233280
+Art. 234281
 Rimandi a
 disposizioni
 modificate o
@@ -5832,13 +6409,12 @@ legge in vigore
 Sono riservate:
 1.
 
-le disposizioni penali dell’ordinanza del 7 dicembre 1925253
+le disposizioni penali dell’ordinanza del 7 dicembre 1925282
 sui controlli militari, le disposizioni penali della legge federale
-del 28 giugno 1878254 sulla tassa d’esenzione del servizio
-militare e le altre disposizioni concernenti le contravvenzioni
-di polizia militare;
+del 28 giugno 1878283 sulla tassa d’esenzione del servizio militare e le altre disposizioni concernenti le contravvenzioni di
+polizia militare;
 
-2.255 le disposizioni disciplinari applicabili ai membri del Corpo
+2.284 le disposizioni disciplinari applicabili ai membri del Corpo
 delle guardie di confine.
 Art. 236
 Ordinamento del
@@ -5854,100 +6430,98 @@ penale militare, salvo che il Consiglio federale non risolva altrimenti.
 si applicano per analogia le disposizioni dei capi primo a quarto della
 parte seconda del libro primo del presente Codice.
 
-250
-251
-252
-
-253
-254
-255
-
-92
+279
+280
+281
+282
+283
+284
 
 Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
+(RU 2006 3389; FF 1999 1669).
 Abrogato dal n. III della LF del 21 mar. 2003, con effetto dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Abrogato dal n. I 2 della LF del 23 mar. 1979 (RU 1979 1037; FF 1977 II 1). Nuovo testo
-giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389 3424;
-FF 1999 1669).
-[RU 41 769, 51 189. CS 5 385 art. 92 cpv. 1]. Ora: le disposizioni penali dell’O del
-10 dic. 2004 sui controlli militari (RS 511.22).
-[CS 5 151. RU 1959 2125 art. 48 cpv. 2 lett. a]. Ora: le disposizioni penali della LF del
-12 giu. 1959 sulla tassa d’esenzione dall’obbligo militare (RS 661).
+(RU 2006 3389; FF 1999 1669).
+Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+[RU 41 769, 51 189. CS 5 385 art. 92 cpv. 1]. Ora: le disp. penali dell’O del 10 dic. 2004
+sui controlli militari (RS 511.22).
+[CS 5 151. RU 1959 2125 art. 48 cpv. 2 lett. a]. Ora: le disp. penali della LF del 12 giu.
+1959 sulla tassa d’esenzione dall’obbligo militare (RS 661).
 Nuovo testo giusta il n. II della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921 943; FF 2002 6968).
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
 
-Codice penale militare
+97
 
 321.0
 
-Art. 236a256
+Codice penale militare
+
+Art. 236a285
 Art. 237
 Entrata in vigore
 del Codice
 
 Il presente Codice entra in vigore il 1° gennaio 1928.
 
-Disposizione finale della modifica del 23 marzo 1979257
+Disposizione finale della modifica del 23 marzo 1979286
 1 La relazione tra le nuove disposizioni e il diritto previgente è deter-
 
-minata dagli articoli 215, 216 numero 2 e 217 capoverso 2258.
+minata dagli articoli 215, 216 numero 2 e 217 capoverso 2287.
 2 I militari contro cui è stata aperta un’istruzione preparatoria militare
 
 prima dell’entrata in vigore della presente legge rimangono, per il
 reato commesso, soggetti al diritto penale militare anche se secondo il
 nuovo diritto fosse applicabile il diritto penale ordinario.
 
-Disposizioni finali della modifica del 21 marzo 2003259
+Disposizioni finali della modifica del 21 marzo 2003288
 1. Esecuzione delle pene
 1 L’articolo
 
 40 è applicabile alla revoca della sospensione condizionale della pena ordinata secondo il diritto anteriore. Il giudice
 può, invece della pena detentiva, pronunciare una pena pecuniaria
-(art. 28–30) o ordinare un lavoro di pubblica utilità (art. 31–33).260
+(art. 28–30) o ordinare un lavoro di pubblica utilità (art. 31–33).289
 
 2 Le
 
 pene accessorie dell’incapacità ad esercitare una carica o un
-ufficio (ex art. 38261) e dell’espulsione (ex art. 40262) sono soppresse
+ufficio (ex art. 38290) e dell’espulsione (ex art. 40291) sono soppresse
 con l’entrata in vigore della presente legge.
 
-3 Le disposizioni del Codice penale svizzero263 concernenti
+3 Le disposizioni del Codice penale svizzero292 concernenti
 l’esecuzione delle pene detentive (art. 74–85, 91 e 92) nonché
 l’assistenza riabilitativa, le norme di condotta e l’assistenza sociale
 volontaria (art. 93–96) sono applicabili anche a chi è stato condannato
 secondo il diritto anteriore.
 
-256
+285
 
-257
-258
-259
-260
+286
+287
+288
+289
 
-261
-262
-263
+290
+291
+292
 
-Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 15 lug. 1991
-(RU 1991 1352; FF 1987 II 1100). Abrogato dal n. III della LF del 21 mar. 2003,
-con effetto dal 1° gen. 2007 (RU 2006 3389 3424; FF 1999 1669).
+98
+
+Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 15 lug. 1991 (RU 1991 1352;
+FF 1987 II 1100). Abrogato dal n. III della LF del 21 mar. 2003, con effetto dal 1° gen.
+2007 (RU 2006 3389; FF 1999 1669).
 RU 1979 1037; FF 1977 II 1
 Questi art. hanno ora un nuovo testo.
 RU 2006 3389 3424; FF 1999 1669
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della
-parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701 708; FF 2007 7545).
+parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
+FF 2007 7545).
 RU 1975 55, 1979 1037
 RU 1951 435 452
 RS 311.0
 
-93
+Codice penale militare
 
 321.0
-
-Codice penale militare
 
 2. Casellario giudiziale
 1 Le disposizioni del Codice penale svizzero concernenti il casellario
@@ -5955,18 +6529,18 @@ Codice penale militare
 giudiziale (art. 365–371) sono applicabili anche alle sentenze pronunciate in base al diritto anteriore.
 2 Le iscrizioni cancellate secondo il diritto anteriore non figurano più
 
-su estratti del casellario giudiziale rilasciati a privati.264
+su estratti del casellario giudiziale rilasciati a privati.293
 
-264
-
-94
+293
 
 Nuovo testo giusta il n. II della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e di
-casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539 3544; FF 2005 4197).
+casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
 
-Codice penale militare
+99
 
 321.0
+
+Codice penale militare
 
 Indice
 Libro primo: Diritto penale militare
@@ -6029,7 +6603,8 @@ Stato di necessità discolpante
 Incapacità e scemata imputabilità
 Dubbio sull’imputabilità
 Errore sull’illiceità
-Ordine di un superiore
+
+100
 
 Art. 15
 Art. 16
@@ -6039,13 +6614,15 @@ Art. 17a
 Art. 18
 Art. 18a
 Art. 19
-Art. 20
 
-95
+Codice penale militare
+
+Punibilità del superiore e commissione di un reato in
+esecuzione di un ordine
 
 321.0
 
-Codice penale militare
+Art. 20
 
 4. Tentativo
 Punibilità
@@ -6097,8 +6674,6 @@ In generale
 Pena detentiva di breve durata senza condizionale
 Esecuzione
 
-96
-
 Art. 34
 Art. 34a
 Art. 34b
@@ -6123,6 +6698,10 @@ Art. 38
 Art. 39
 Art. 40
 
+101
+
+321.0
+
 Codice penale militare
 
 III. Della commisurazione della pena
@@ -6133,8 +6712,6 @@ Effetti
 
 3. Concorso di reati
 4. Computo del carcere preventivo
-
-321.0
 
 Art. 41
 Art. 42
@@ -6149,8 +6726,8 @@ Riparazione
 Autore duramente colpito
 
 2. Disposizione comune
-3. Sospensione del procedimento. Coniuge o partner
-registrato quale vittima
+3. Sospensione del procedimento. Coniuge, partner
+registrato o partner convivente quale vittima
 
 Art. 45
 Art. 46
@@ -6178,14 +6755,13 @@ Esecuzione
 4. Pubblicazione della sentenza
 5. Confisca
 a. Confisca di oggetti pericolosi
-b. Confisca di valori patrimoniali. Principi
+b. Confisca di valori patrimoniali
+Principi
 Risarcimenti
-Confisca di valori patrimoniali di un’organizzazione criminale
+Confisca di valori patrimoniali di un’organizzazione
+criminale
 
 6. Assegnamenti al danneggiato
-Capo quarto: Dell’assistenza riabilitativa, delle norme di
-condotta e dell’assistenza sociale volontaria
-Applicabilità del Codice penale svizzero
 
 Art. 50a
 
@@ -6198,13 +6774,17 @@ Art. 52
 
 Art. 53
 
+Capo quarto: Dell’assistenza riabilitativa, delle norme di
+condotta e dell’assistenza sociale volontaria
+Applicabilità del Codice penale svizzero
+
+102
+
 Art. 54
 
-97
+Codice penale militare
 
 321.0
-
-Codice penale militare
 
 Capo quinto: Della prescrizione
 1. Prescrizione dell’azione penale
@@ -6214,7 +6794,7 @@ Decorrenza
 Art. 55
 Art. 56
 
-2. Prescrizione della pena.
+2. Prescrizione della pena
 Termini
 Decorrenza
 
@@ -6248,9 +6828,6 @@ Art. 60d
 Art. 60e
 
 Parte seconda: Dei singoli reati
-
-98
-
 Capo primo: Dell’insubordinazione
 Disobbedienza
 Vie di fatto, minacce
@@ -6279,14 +6856,20 @@ Art. 69
 Art. 70
 Art. 71
 
-Codice penale militare
-
-321.0
-
 Capo terzo: Della violazione dei doveri di servizio
 Inosservanza di prescrizioni di servizio
 Abuso e sperpero di materiali
 Vigliaccheria
+
+Art. 72
+Art. 73
+Art. 74
+103
+
+321.0
+
+Codice penale militare
+
 Capitolazione
 Reati nel servizio di guardia
 Violazione del segreto di servizio
@@ -6294,9 +6877,6 @@ Falsità in documenti di servizio
 Omessa denuncia di reato
 Ebbrezza
 
-Art. 72
-Art. 73
-Art. 74
 Art. 75
 Art. 76
 Art. 77
@@ -6354,12 +6934,6 @@ Art. 95
 Art. 96
 Art. 97
 
-99
-
-321.0
-
-Codice penale militare
-
 4. Attentati contro la sicurezza militare
 Provocazione ed incitamento alla violazione degli obblighi
 militari
@@ -6367,41 +6941,88 @@ Mene contro la disciplina militare
 Turbamento del servizio militare
 Ingiurie ad un militare
 Diffusione di false notizie
-Falsificazione d’ordini o di istruzioni
-Incitamento di internati o di prigionieri all’insubordinazione
-Liberazione d’internati o di prigionieri
-Violazione di segreti militari
-Disobbedienza a misure prese dalle autorità militari e civili
 
-Capo sesto: Dei reati contro il diritto delle genti in caso di
-conflitto armato
-Campo di applicazione
-Violazione delle leggi della guerra
-Abuso di emblemi internazionali
-Atti di ostilità contro persone e cose protette da
-un’organizzazione internazionale
-Violazione dei doveri verso nemici
-Rottura di un armistizio o della pace
-Reati contro un parlamentario
+104
 
 Art. 98
 Art. 99
 Art. 100
 Art. 101
 Art. 102
+
+Codice penale militare
+
+Falsificazione d’ordini o di istruzioni
+Incitamento di internati o di prigionieri all’insubordinazione
+Liberazione d’internati o di prigionieri
+Violazione di segreti militari
+Disobbedienza a misure prese dalle autorità militari e civili
+
+321.0
 Art. 103
 Art. 104
 Art. 105
 Art. 106
 Art. 107
 
+Capo sesto: Genocidio e crimini contro l’umanità
+Genocidio
+Crimini contro l’umanità
+a. Omicidio intenzionale
+b. Sterminio
+c. Riduzione in schiavitù
+d. Sequestro di persona
+e. Sparizione forzata di persone
+f. Tortura
+g. Lesione dell’autodetermi- nazione sessuale
+h. Deportazione o trasferimento forzato
+i. Persecuzione e apartheid
+j. Altri atti inumani
+
+Capo sestobis: Crimini di guerra
+1. Campo d’applicazione
+2. Gravi violazioni delle Convenzioni di Ginevra
+3. Altri crimini di guerra
+
 Art. 108
 Art. 109
+
 Art. 110
 Art. 111
 Art. 112
+
+a. Attacchi contro persone e beni di carattere civile
+b. Trattamento medico ingiustificato, lesione
+dell’autodetermi nazione sessuale e della dignità umana
+c. Reclutamento e impiego di bambini-soldato
+d. Metodi di guerra vietati
+e. Impiego di armi vietate
+
+Art. 112a
+Art. 112b
+Art. 112c
+Art. 112d
+
+4. Rottura di un armistizio o della pace. Reati contro un
+parlamentario. Ritardo nel rimpatrio di prigionieri di
+guerra
+5. Altre violazioni del diritto internazionale umanitario
+
 Art. 113
 Art. 114
+
+Capo sestoter: Disposizioni comuni ai capi sesto e sestobis
+Punibilità dei superiori
+Esclusione dell’immunità relativa
+
+Art. 114a
+Art. 114b
+
+105
+
+321.0
+
+Codice penale militare
 
 Capo settimo: Dei reati contro la vita e l’integrità della
 persona
@@ -6423,23 +7044,18 @@ Art. 120
 2. Lesioni personali
 Lesioni gravi
 Lesioni semplici. Vie di fatto
+Abrogato
 Lesioni colpose
-
-100
 
 Art. 121
 Art. 122
 Art. 123
 Art. 124
 
-Codice penale militare
-
-3. Messa in pericolo della vita o dell’integrità
-personale
+3. Messa in pericolo della vita o dell’integrità personale
+Abrogati
 Rissa
 Aggressione
-
-321.0
 
 Art. 125 a 127
 Art. 128
@@ -6460,7 +7076,7 @@ Estorsione
 Ricettazione
 Preda
 Saccheggio
-Rapina di guerra
+Abrogato
 
 Art. 129
 Art. 130
@@ -6481,6 +7097,14 @@ Art. 140
 Capo nono: Della corruzione e della gestione infedele
 Corruzione attiva
 Concessione di vantaggi
+
+106
+
+Art. 141
+Art. 141a
+
+Codice penale militare
+
 Corruzione passiva
 Accettazione di vantaggi
 Disposizioni comuni agli articoli 141–143
@@ -6488,8 +7112,7 @@ Gestione infedele
 Cumulo di pena detentiva e pena pecuniaria
 Caso poco grave
 
-Art. 141
-Art. 141a
+321.0
 Art. 142
 Art. 143
 Art. 143a
@@ -6501,89 +7124,80 @@ Capo decimo: Dei reati contro l’onore
 Diffamazione
 Calunnia
 Disposizione comune
+Ingiuria
+Diritto di querela
+Prescrizione dell’azione penale
 
 Art. 145
 Art. 146
 Art. 147
-101
-
-321.0
-
-Codice penale militare
-
-Ingiuria
-Diritto di querela
-Prescrizione dell’azione penale
-Capo undecimo: Dei reati contro la libertà
-Minaccia
-Coazione
-
 Art. 148
 Art. 148a
 Art. 148b
-Art. 149
-Art. 150
-Art. 151
 
+Capo undecimo: Dei reati contro la libertà
+Minaccia
+Coazione
+Abrogato
 Sequestro di persona e rapimento
 Circostanze aggravanti
 Presa d’ostaggio
 Violazione di domicilio
-Capo dodicesimo: Dei reati contro il buon costume
-Coazione sessuale
-Violenza carnale
-Atti sessuali con persone incapaci di discernimento o
-inette a resistere
 
+Art. 149
+Art. 150
+Art. 151
 Art. 151a
 Art. 151b
 Art. 151c
 Art. 152
-Art. 153
-Art. 154
-Art. 155
-Art. 155a
 
+Capo dodicesimo: Dei reati contro il buon costume
+Coazione sessuale
+Violenza carnale
+Atti sessuali con persone incapaci di discernimento o inette a
+resistere
+Abrogato
 Atti sessuali con fanciulli
 Abuso della posizione militare
-
-Art. 156
-Art. 157
-
+Abrogato
 Esibizionismo
 Molestie sessuali
 Reato collettivo
 
+Art. 153
+Art. 154
+Art. 155
+Art. 155a
+Art. 156
+Art. 157
+Art. 158
 Art. 159
 Art. 159a
 Art. 159b
-
-Art. 158
 
 Capo tredicesimo: Dei reati di pericolo generale
 Incendio intenzionale
 Incendio colposo
 Esplosione
-Uso delittuoso di materie esplosive o gas velenosi
-Uso colposo di materie esplosive o gas velenosi
-Fabbricazione, occultamento e trasporto di materie
-esplosive o gas velenosi
-Inondazione. Franamento
-
-102
 
 Art. 160
 Art. 160a
 Art. 161
-Art. 162
-Art. 163
-Art. 164
-Art. 165
+
+107
+
+321.0
 
 Codice penale militare
 
-Danneggiamento d’impianti elettrici, di opere idrauliche e
-di opere di premunizione
+Uso delittuoso di materie esplosive o gas velenosi
+Uso colposo di materie esplosive o gas velenosi
+Fabbricazione, occultamento e trasporto di materie esplosive o
+gas velenosi
+Inondazione. Franamento
+Danneggiamento d’impianti elettrici, di opere idrauliche e di
+opere di premunizione
 Propagazione di malattie dell’uomo
 Propagazione di epizoozie
 Inquinamento di acque potabili
@@ -6593,23 +7207,11 @@ Perturbamento di pubblici servizi
 Pubblica istigazione a un crimine o alla violenza
 Atti preparatori punibili
 Discriminazione razziale
-Capo quattordicesimo: Della falsità in atti
-Falsità in documenti
-Conseguimento fraudolento di una falsa attestazione
-Soppressione di documenti
-Disposizioni comuni
-Capo quindicesimo: Dei reati contro l’amministrazione
-della giustizia
-Favoreggiamento
-Liberazione di detenuti
-Denuncia mendace
-Falsa testimonianza, falsa perizia, falsa traduzione od
-interpretazione
-Attenuazione di pene
-Procedura davanti a tribunali internazionali
 
-321.0
-
+Art. 162
+Art. 163
+Art. 164
+Art. 165
 Art. 166
 Art. 167
 Art. 168
@@ -6620,10 +7222,27 @@ Art. 171
 Art. 171a
 Art. 171b
 Art. 171c
+
+Capo quattordicesimo: Della falsità in atti
+Falsità in documenti
+Conseguimento fraudolento di una falsa attestazione
+Soppressione di documenti
+Disposizioni comuni
+
 Art. 172
 Art. 173
 Art. 174
 Art. 175
+
+Capo quindicesimo: Dei reati contro l’amministrazione
+della giustizia
+Favoreggiamento
+Liberazione di detenuti
+Denuncia mendace
+Falsa testimonianza, falsa perizia, falsa traduzione od
+interpretazione
+Attenuazione di pene
+Procedura davanti a tribunali internazionali
 
 Art. 176
 Art. 177
@@ -6639,19 +7258,21 @@ Punibilità
 Misura della pena
 Condizioni personali
 Prescrizione della facoltà di perseguire
-Prescrizione dell’esecuzione
+
+108
 
 Art. 180
 Art. 181
 Art. 182
 Art. 183
 Art. 184
-Art. 185
-103
-
-321.0
 
 Codice penale militare
+
+Prescrizione dell’esecuzione
+
+321.0
+Art. 185
 
 Capo secondo: Delle pene disciplinari
 Riprensione
@@ -6663,21 +7284,6 @@ Esecuzione degli arresti durante il servizio
 Esecuzione degli arresti fuori del servizio
 Confisca
 Esclusione di altre pene
-Capo terzo: Della competenza e delle attribuzioni penali
-Competenza in generale
-Conflitti di competenza
-Attribuzioni penali del comandante di unità
-Attribuzioni penali degli organi di comando superiori e
-delle autorità militari
-Attribuzioni penali particolari
-Capo quarto: Del procedimento disciplinare
-Accertamento dei fatti, diritto di difesa dell’incolpato
-Annuncio della mancanza di disciplina, proposta di pena
-Fermo e arresto provvisorio
-Notificazione e contenuto della decisione disciplinare
-Indipendenza
-Comunicazione della decisione disciplinare e registro
-delle punizioni
 
 Art. 186
 Art. 187
@@ -6688,11 +7294,30 @@ Art. 191
 Art. 192
 Art. 193
 Art. 194
+
+Capo terzo: Della competenza e delle attribuzioni penali
+Competenza in generale
+Conflitti di competenza
+Attribuzioni penali del comandante di unità
+Attribuzioni penali degli organi di comando superiori e delle
+autorità militari
+Attribuzioni penali particolari
+
 Art. 195
 Art. 196
 Art. 197
 Art. 198
 Art. 199
+
+Capo quarto: Del procedimento disciplinare
+Accertamento dei fatti, diritto di difesa dell’incolpato
+Annuncio della mancanza di disciplina, proposta di pena
+Fermo e arresto provvisorio
+Notificazione e contenuto della decisione disciplinare
+Indipendenza
+Comunicazione della decisione disciplinare e registro delle
+punizioni
+
 Art. 200
 Art. 201
 Art. 202
@@ -6714,22 +7339,24 @@ Art. 208
 Autorità di ricorso
 Forma, termine ed effetto sospensivo
 Procedura e decisione
-104
 
 Art. 209
 Art. 209a
 Art. 210
 
+3. Disposizioni comuni
+Termini, restituzione
+
+Art. 211
+109
+
 321.0
 
 Codice penale militare
 
-3. Disposizioni comuni
-Termini, restituzione
 Rinuncia all’impugnazione
 Tutela del diritto di reclamo e di ricorso
 
-Art. 211
 Art. 212
 Art. 213
 
@@ -6742,6 +7369,7 @@ Capo primo: Relazione fra il presente Codice e la
 legislazione anteriore
 Esecuzione di sentenze anteriori
 Prescrizione
+Abrogato
 
 Art. 215
 Art. 216
@@ -6753,6 +7381,8 @@ Giurisdizione ordinaria
 Giurisdizione in caso di partecipazione di civili
 Giurisdizione in caso di concorso di reati o di disposizioni
 penali
+Giurisdizione in caso di genocidio, crimini contro l’umanità e
+crimini di guerra
 Processo penale ordinario contro un militare in servizio
 Conflitti di competenza
 
@@ -6760,63 +7390,78 @@ Art. 218
 Art. 219
 Art. 220
 Art. 221
+Art. 221a
 Art. 222
 Art. 223
 
 Capo terzo: Procedura
+Abrogato
+
 Art. 224
 
 Capo quarto: Esecuzione della sentenza
+Abrogato
+
 Art. 225
 
 Capo quinto: Casellario giudiziale
 Casellario giudiziale
+Abrogato
 
 Art. 226
 Art. 227
 
 Capo sesto: Procedura di riabilitazione
+Abrogati
+
 Art. 228 a 232
-
-105
-
-321.0
-
-Codice penale militare
 
 Capo settimo: Grazia e amnistia
 1. Grazia
 Ammissibilità
 Competenza
 Domanda di grazia
-Effetti
 
-2. Amnistia
+110
 
 Art. 232a
 Art. 232b
 Art. 232c
+
+Codice penale militare
+
+321.0
+
+Effetti
+
 Art. 232d
+
+2. Amnistia
 
 Art. 232e
 
 Capo ottavo: Disposizioni completive e finali
-Art. 233
-
+Abrogato
 Rimandi a disposizioni modificate o abrogate
 Riserva di disposizioni di legge in vigore
-Ordinamento del personale sottoposto al diritto penale
-militare
+Ordinamento del personale sottoposto al diritto penale militare
+Abrogato
+Entrata in vigore del Codice
 
+Art. 233
 Art. 234
 Art. 235
 Art. 236
 Art. 236a
+Art. 237
 
-Entrata in vigore del Codice
 Disposizione finale della modifica del 23 marzo 1979
 Disposizioni finali della modifica del 21 marzo 2003
 
-106
+111
 
-Art. 237
+321.0
+
+112
+
+Codice penale militare
