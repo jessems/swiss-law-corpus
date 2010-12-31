@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/565"
 title: "Verordnung des VBS vom 25. August 2009 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH-VBS)"
 short: "PVFMH-VBS"
 lang: "de"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/565/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-565-20091001-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/565/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-565-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des VBS
 über das Personal für die Friedensförderung, die Stärkung
 der Menschenrechte und die humanitäre Hilfe
 (PVFMH-VBS)
-vom 25. August 2009 (Stand am 1. Oktober 2009)
+vom 25. August 2009 (Stand am 1. Januar 2011)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz
 und Sport (VBS),
@@ -31,7 +31,7 @@ Gegenstand und Geltungsbereich
 
 1 Diese Verordnung regelt für militärische Einsätze und den militärischen Teil von
 
-zivil-militärischen Einsätzen in der Friedensförderung, der Stärkung der Menschenrechte und der humanitären Hilfe:
+zivil-militärischen Einsätzen in der Friedensförderung, der Stärkung der Menschenrechte, der humanitären Hilfe und der Ausbildung ausländischer Truppen im Ausland:2
 a.
 
 das Arbeitsverhältnis des auszubildenden und des eingesetzten Personals;
@@ -47,31 +47,32 @@ leistet.
 3 Sie gilt nicht für Angehörige der Armee, die die Ausbildung oder den Einsatz als
 
 Militärdienst mit Anrechnung an die Ausbildungsdienstpflicht nach den Artikeln 9
-und 10 der Verordnung vom 19. November 20032 über die Militärdienstpflicht
+und 10 der Verordnung vom 19. November 20033 über die Militärdienstpflicht
 (MDV) oder als freiwilligen Militärdienst nach Artikel 35 MDV leisten.
-Art. 2
-
-Zuständigkeiten
-
-1 Für die Arbeitgeberentscheide sind die Stellen nach Artikel 2 der Bundespersonal-
-
-verordnung vom 3. Juli 20013 und nach den gestützt darauf erlassenen Regelungen
-zuständig.
-2 Für die Betreuung des Personals ist der Führungsstab der Armee zuständig.
 
 AS 2009 4773
 1
 SR 172.220.111.9
 2
-SR 512.21
+Fassung gemäss Ziff. I 1 der V des VBS vom 14. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6099).
 3
-SR 172.220.111.3
+SR 512.21
 
 1
 
 172.220.111.91
+Art. 2
 
 Bundespersonal
+
+Zuständigkeiten
+
+1 Für die Arbeitgeberentscheide sind die Stellen nach Artikel 2 der Bundespersonal-
+
+verordnung vom 3. Juli 20014 und nach den gestützt darauf erlassenen Regelungen
+zuständig.
+2 Für die Betreuung des Personals ist der Führungsstab der Armee zuständig.
 
 2. Abschnitt: Arbeitsverhältnis und Personalpolitik
 Art. 3
@@ -86,9 +87,9 @@ gelt.
 Einsatz abgeleitet werden.
 3 Während der Dauer des Arbeitsverhältnisses gilt das Personal, mit Ausnahme der
 
-Berufsmilitärs nach Artikel 47 Absatz 1 des Militärgesetzes vom 3. Februar 19954
+Berufsmilitärs nach Artikel 47 Absatz 1 des Militärgesetzes vom 3. Februar 19955
 (MG), als Zeitmilitär nach Artikel 47 Absatz 3 MG. Es ist nicht der Verordnung des
-VBS vom 9. Dezember 20035 über das militärische Personal unterstellt.
+VBS vom 9. Dezember 20036 über das militärische Personal unterstellt.
 Art. 4
 
 Befristung des Arbeitsvertrags
@@ -118,8 +119,18 @@ lich:
 
 4
 5
+6
 
 2
+
+SR 172.220.111.3
+SR 510.10
+SR 172.220.111.310.2
+
+Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe.
+V des VBS
+
+172.220.111.91
 
 a.
 
@@ -133,24 +144,16 @@ c.
 
 den Grad Soldat, wenn es zuvor nicht der Armee angehörte.
 
-SR 510.10
-SR 172.220.111.310.2
-
-Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe.
-V des VBS
-
-172.220.111.91
-
 2 Vorbehalten bleiben:
 
 a.
 
-die Ernennung zum Fachoffizier nach Artikel 104 MG6;
+die Ernennung zum Fachoffizier nach Artikel 104 MG7;
 
 b.
 
 die befristete Verleihung eines anderen Grades nach Artikel 63 Absatz 1
-MDV7.
+MDV8.
 
 3. Abschnitt: Leistungen des Arbeitgebers
 Art. 6
@@ -181,6 +184,9 @@ Verhältnis zur Einsatzdauer anteilsmässig gekürzt.
 der Monat mit 30 Tagen gerechnet.
 4 Nicht als Ferientage gelten:
 
+7
+8
+
 a.
 
 Ruhetage nach Artikel 6 Absatz 1;
@@ -198,25 +204,20 @@ d.
 
 die Tage der Hin- und Rückreise zwischen dem Urlaubsort und dem Einsatzort.
 
-Art. 8
-
-Urlaub für das Ein- und Auspacken
-
-Das Personal hat für das Ein- und Auspacken vor Beginn und am Ende des Einsatzes
-Anspruch auf Packtage. Diese umfassen je:
-
-6
-7
-
 SR 510.10
 SR 512.21
 
 3
 
 172.220.111.91
+Art. 8
 
 Bundespersonal
 
+Urlaub für das Ein- und Auspacken
+
+Das Personal hat für das Ein- und Auspacken vor Beginn und am Ende des Einsatzes
+Anspruch auf Packtage. Diese umfassen je:
 a.
 
 einen halben Arbeitstag: für Einsätze, die bis zu 14 Kalendertage dauern;
@@ -238,14 +239,14 @@ Art. 9
 
 Ausbildungsdienste nach der MDV
 
-Fällt ein Ausbildungsdienst nach Anhang 3 MDV8 zeitlich ganz oder teilweise mit
+Fällt ein Ausbildungsdienst nach Anhang 3 MDV9 zeitlich ganz oder teilweise mit
 einem Einsatz zusammen, so ordnet die zuständige Behörde eine Dienstverschiebung aus militärischen Gründen nach Artikel 29 MDV an.
 Art. 10
 
 Qualifikation und Vorschlag
 
 Für die Qualifikation und den Vorschlag von Personal in der Ausbildung und im
-Einsatz sind die Artikel 41, 43 und 44 MDV9 sinngemäss anwendbar.
+Einsatz sind die Artikel 41, 43 und 44 MDV10 sinngemäss anwendbar.
 Art. 11
 
 Wehrpflichtersatz
@@ -259,40 +260,36 @@ Art. 12
 
 Änderung bisherigen Rechts
 
-Die Schiessverordnung-VBS vom 11. Dezember 200310 wird wie folgt geändert:
-Art. 6 Bst. abis
-…
+…11
+Art. 13
 
-8
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 26. Februar 199712 über den Friedensförderungsdienst wird
+aufgehoben.
+
 9
 10
+11
+12
 
 4
 
 SR 512.21
 SR 512.21
-SR 512.311. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderung kann unter AS 2009 4773 konsultiert werden.
+[AS 1997 860]
 
 Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe.
 V des VBS
 
-Art. 13
+Art. 14
 
 172.220.111.91
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 26. Februar 199711 über den Friedensförderungsdienst wird
-aufgehoben.
-Art. 14
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2009 in Kraft.
-
-11
-
-[AS 1997 860]
 
 5
 
