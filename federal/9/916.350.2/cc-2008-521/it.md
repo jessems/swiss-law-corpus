@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordinanza del 25 giugno 2008 concernente i supplementi e la registrazione dei dati nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090701-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente i supplementi e la registrazione dei dati
 nel settore lattiero
 (Ordinanza sul sostegno del prezzo del latte, OSL)
-del 25 giugno 2008 (Stato 1° luglio 2009)
+del 25 giugno 2008 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 28 capoverso 2, 38 capoverso 2, 39 capoverso 2, 43 capoverso 1 e
@@ -29,11 +29,11 @@ Supplemento per il latte trasformato in formaggio
 
 1 Il supplemento per il latte trasformato in formaggio è di 15 centesimi per ogni
 
-chilogrammo di latte ed è versato ai produttori se il latte è trasformato in:
+chilogrammo di latte ed è versato ai produttori se il latte è trasformato in:2
 a.
 
 formaggio secondo l’articolo 36 dell’ordinanza del DFI del 23 novembre
-20052 sulle derrate alimentari di origine animale; o
+20053 sulle derrate alimentari di origine animale; o
 
 b.
 
@@ -59,11 +59,13 @@ Supplemento per il foraggiamento senza insilati
 
 ai produttori un ulteriore supplemento di 3 centesimi per ogni chilogrammo di latte
 trasformato in formaggio qualora il latte sia trasformato in formaggio dei seguenti
-
 RU 2008 3839
 1
 RS 910.1
 2
+Nuovo testo giusta il n. I dell'O del 19 gen. 2011, in vigore dal 1° gen. 2011
+(RU 2011 497).
+3
 RS 817.022.108
 
 1
@@ -73,7 +75,7 @@ RS 817.022.108
 Agricoltura
 
 gradi di consistenza, secondo l’articolo 38 capoverso 2 dell’ordinanza del DFI del
-23 novembre 20053 sulle derrate alimentari di origine animale:
+23 novembre 20054 sulle derrate alimentari di origine animale:
 a.
 
 a pasta extra dura;
@@ -119,33 +121,37 @@ successivo.
 2 L’Ufficio federale dell’agricoltura (UFAG) decide sulle domande e versa i sup-
 
 plementi.
-Art. 5
+Art. 55
 
 Perenzione del diritto ai supplementi
 
 Il diritto ai supplementi si estingue qualora non sia presentata una domanda entro il
-15 dicembre.
+15 dicembre. Il commerciante diretto giusta l’articolo 10 capoverso 2 deve presentare la domanda entro il 15 febbraio dell’anno successivo.
+
+4
+5
+
+2
+
+RS 817.022.108
+Nuovo testo giusta il n. I dell'O del 19 gen. 2011, in vigore dal 1° gen. 2011
+(RU 2011 497).
+
+Ordinanza sul sostegno del prezzo del latte
+
 Art. 6
+
+916.350.2
 
 Obbligo di pagamento e di tenere la contabilità
 
 Il valorizzatore è tenuto in virtù degli articoli 1 e 2:
 a.
 
-3
-
-2
-
-a trasmettere i supplementi entro il termine di une mese ai produttori dai
-quali ha acquistato il latte trasformato in formaggio;
-
-RS 817.022.108
-
-Ordinanza sul sostegno del prezzo del latte
+a trasmettere i supplementi entro il termine di un mese ai produttori dai quali
+ha acquistato il latte trasformato in formaggio;
 
 b.
-
-916.350.2
 
 a registrare separatamente i supplementi nel conteggio concernente l’acquisto di latte e a tenere la contabilità in modo che risulti visibile quali contributi per i supplementi egli ha ricevuto e pagato.
 
@@ -172,12 +178,14 @@ Art. 8
 
 Registrazione e notifica dei dati relativi alla produzione
 
-1 Il valorizzatore deve registrare giornalmente in chilogrammi le quantità di latte
+1 Il
 
-fornitegli dai produttori.
-2 Deve notificare al servizio d’amministrazione entro il 10° giorno del mese succes-
+valorizzatore deve registrare giornalmente le quantità di latte fornitegli dai
+produttori, facendo la distinzione tra quanto è fornito dall’azienda e quanto è fornito
+dall’azienda d’estivazione.6
 
-sivo la quantità mensile fornita da ogni produttore.
+2 Deve notificare al servizio d’amministrazione entro il 10° giorno del mese successivo la quantità mensile fornita da ogni produttore, separatamente per ogni azienda e
+azienda d’estivazione.7
 3 I dati relativi alla produzione forniti dalle aziende d’estivazione devono essere
 
 notificati al servizio d’amministrazione al termine del periodo di estivazione, ma al
@@ -190,6 +198,20 @@ Registrazione e notifica dei dati relativi alla valorizzazione
 
 presentarlo, su richiesta, agli organi di ispezione dell’UFAG. Da tale controllo
 devono risultare chiaramente le quantità di materie prime:
+6
+7
+
+Nuovo testo giusta il n. I dell'O del 19 gen. 2011, in vigore dal 1° gen. 2011
+(RU 2011 497).
+Nuovo testo giusta il n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5883).
+
+3
+
+916.350.2
+
+Agricoltura
+
 a.
 
 acquistate;
@@ -216,16 +238,10 @@ c.
 
 la quantità di prodotti fabbricati.
 
-3
-
-916.350.2
-
-Agricoltura
-
 3 Il valorizzatore deve notificare mensilmente al servizio d’amministrazione entro il
 
-10° giorno del mese successivo in quale modo ha valorizzato il latte. La notifica
-deve essere conforme alla struttura prescritta dal servizio d’amministrazione.
+10° giorno del mese successivo in quale modo ha valorizzato le materie prime. La
+notifica deve essere conforme alla struttura prescritta dal servizio d’amministrazione.8
 4 I dati relativi alla valorizzazione forniti dalle aziende d’estivazione devono essere
 
 notificati al servizio d’amministrazione al termine del periodo di estivazione, ma al
@@ -239,18 +255,35 @@ Registrazione e notifica della commercializzazione diretta
 latte che impiega per la commercializzazione diretta e notificare al servizio
 d’amministrazione entro il 10° giorno del mese successivo la quantità mensile e la
 relativa valorizzazione.
-2 Può notificare semestralmente la quantità mensile di latte e la relativa valorizza-
+2 Può notificare la quantità di latte e la relativa valorizzazione semestralmente, entro
 
-zione se ha commercializzato meno di 600 kg di latte al mese.
+il 10 luglio ed entro il 10 gennaio, se ha commercializzato meno di 600 kg di latte al
+mese.9
 3 Le aziende di estivazione che praticano la commercializzazione diretta devono
-
 notificare i dati relativi alla valorizzazione menzionati all’articolo 9 e il latte venduto
-direttamente come latte intero.4
+direttamente come latte intero.10
+
 Art. 11
 
 Conservazione dei dati
 
 Il valorizzatore e il commerciante diretto conservano per almeno tre anni le registrazioni, i rapporti e le ricevute inerenti ai supplementi che sono necessari all’ispezione.
+
+8
+9
+10
+
+4
+
+Nuovo testo giusta il n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5883).
+Nuovo testo giusta il n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5883).
+Introdotto dal n. I dell'O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
+
+Ordinanza sul sostegno del prezzo del latte
+
+916.350.2
 
 Sezione 4: Servizio d’amministrazione
 Art. 12
@@ -260,10 +293,6 @@ gestione dei supplementi e della notifica dei dati concernenti il latte. Il serv
 d’amministrazione è indipendente dal profilo giuridico, organizzativo e finanziario
 nei confronti delle singole organizzazioni e imprese dell’industria lattiera.
 2 Il servizio d’amministrazione ha, in particolare, i compiti seguenti:
-
-4
-
-4
 
 a.
 
@@ -285,19 +314,12 @@ gestione di una banca dati concernente i supplementi;
 e.
 
 rilevazione di ulteriori dati concernenti la produzione e la valorizzazione;
-Introdotto dal n. I dell'O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
-
-Ordinanza sul sostegno del prezzo del latte
 
 f.
 
-916.350.2
-
 messa a disposizione dell’UFAG dei dati concernenti il contratto, la produzione e la valorizzazione;
 
-g.5 adozione delle misure amministrative di cui all’articolo 169 capoverso 1
-lettere a oppure h LAgr nei casi in cui le persone sottoposte all’obbligo di
-notifica secondo gli articoli 7–10 non notificano i dati nonostante diffida.
+g.11 adozione delle misure amministrative di cui all’articolo 169 capoverso 1 lettere a oppure h LAgr nei casi in cui le persone sottoposte all’obbligo di notifica secondo gli articoli 7–10 non notificano i dati nonostante diffida.
 3 Il servizio d’amministrazione sottostà alla sorveglianza dell’UFAG.
 
 Art. 13
@@ -312,7 +334,7 @@ richieste devono essere disciplinate in tale accordo.
 
 2 L’accordo di prestazione è assegnato ai sensi della legge federale del 16 dicembre
 
-19946 sugli acquisti pubblici.
+199412 sugli acquisti pubblici.
 
 Sezione 5: Disposizioni finali
 Art. 14
@@ -324,19 +346,31 @@ Esecuzione
 non se sia stato incaricato.
 2 L’UFAG esegue ispezioni a campione, apre un’inchiesta se vi è sospetto di infra-
 
-zione e adotta le misure amministrative del caso.7
+zione e adotta le misure amministrative del caso.13
+11
+12
+
+Introdotta dal n. I dell'O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
+RS 172.056.1
+
+5
+
+916.350.2
 Art. 15
+
+Agricoltura
 
 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 7 dicembre 19988 concernente i supplementi e gli aiuti nel settore lattiero;
+ordinanza del 7 dicembre 199814 concernente i supplementi e gli aiuti nel
+settore lattiero;
 
 2.
 
-ordinanza del DFE del 7 dicembre 19989 concernente l’importo degli aiuti
+ordinanza del DFE del 7 dicembre 199815 concernente l’importo degli aiuti
 per i latticini e le prescrizioni relative all’importazione di latte intero in polvere.
 
 Art. 16
@@ -346,26 +380,21 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2009.
 2 Gli articoli 7, 8 e 10 entrano in vigore il 1° maggio 2009.
 
-5
-6
-7
-8
-9
+13
+14
+15
 
-Introdotta dal n. I dell'O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
-RS 172.056.1
+6
+
 Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2603).
 [RU 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
 2007 1469 all. 4 n. 57]
 [RU 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
 
-5
+Ordinanza sul sostegno del prezzo del latte
 
 916.350.2
-
-Agricoltura
-
 Allegato
 (art. 1 cpv. 3 e 2 cpv. 2)
 
@@ -411,4 +440,10 @@ Coefficiente
 1.003
 1.000
 
-6
+7
+
+916.350.2
+
+8
+
+Agricoltura

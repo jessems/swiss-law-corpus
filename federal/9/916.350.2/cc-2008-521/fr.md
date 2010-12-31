@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordonnance du 25 juin 2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090701-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les suppléments et l’enregistrement des données
 dans le domaine du lait
 (Ordonnance sur le soutien du prix du lait, OSL)
-du 25 juin 2008 (Etat le 1er juillet 2009)
+du 25 juin 2008 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 28, al. 2, 38, al. 2, 39, al. 2, 43, al. 1, et 177 de la loi du 29 avril 1998
@@ -33,11 +33,11 @@ Supplément versé pour le lait transformé en fromage
 1 Le supplément pour le lait transformé en fromage est de 15 centimes par kilo-
 
 gramme de lait transformé en fromage et est versé aux producteurs lorsque le lait est
-transformé:
+transformé:2
 a.
 
 en fromage au sens de l’art 36 de l’ordonnance du DFI du 23 novembre
-2005 sur les denrées alimentaires d’origine animale2;
+2005 sur les denrées alimentaires d’origine animale3;
 
 b.
 
@@ -56,7 +56,22 @@ grasse de la crème transformée.
 5 Le supplément est aussi versé pour le lait de brebis ou le lait de chèvre transformé
 
 en fromage.
+
+RO 2008 3839
+1
+RS 910.1
+2
+Nouvelle teneur selon le ch. I de l'O du 19 janv. 2011, en vigueur depuis le
+1er janv. 2011 (RO 2011 497).
+3
+RS 817.022.108
+
+1
+
+916.350.2
 Art. 2
+
+Agriculture
 
 Supplément de non-ensilage
 
@@ -64,20 +79,8 @@ Supplément de non-ensilage
 
 kilogramme de lait de vaches nourries sans ensilage, si ce lait est transformé en
 fromage d’un des degrés de consistance suivants mentionnés à l’art. 38, al. 2, de
-RO 2008 3839
-1
-RS 910.1
-2
-RS 817.022.108
-
-1
-
-916.350.2
-
-Agriculture
-
 l’ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires d’origine
-animale3:
+animale4:
 a.
 
 extra-dur;
@@ -125,13 +128,28 @@ de l’année suivante.
 2 L’Office fédéral de l’agriculture (OFAG) statue sur les demandes et verse les
 
 suppléments.
-Art. 5
+Art. 55
 
 Péremption du droit aux suppléments
 
-Le droit aux suppléments s’éteint si la demande n’est pas déposée le 15 décembre au
-plus tard.
+Le droit aux suppléments s’éteint si la demande n’a pas été déposée le 15 décembre.
+Les vendeurs sans intermédiaire visés à l’art. 10, al. 2, ont jusqu’au 15 février de
+l’année suivante pour déposer la demande.
+
+4
+5
+
+2
+
+RS 817.022.108
+Nouvelle teneur selon le ch. I de l'O du 19 janv. 2011, en vigueur depuis le
+1er janv. 2011 (RO 2011 497).
+
+Ordonnance sur le soutien du prix du lait
+
 Art. 6
+
+916.350.2
 
 Obligation faite à l’utilisateur de lait de verser les suppléments et
 de tenir une comptabilité
@@ -139,20 +157,10 @@ de tenir une comptabilité
 Les utilisateurs de lait sont tenus:
 a.
 
-3
-
-2
-
 de verser les suppléments visés aux art. 1 et 2 aux producteurs auxquels ils
 ont acheté le lait transformé en fromage, dans le délai d’un mois; et
 
-RS 817.022.108
-
-Ordonnance sur le soutien du prix du lait
-
 b.
-
-916.350.2
 
 de les présenter séparément dans les comptes portant sur l’achat du lait et de
 tenir une comptabilité permettant de vérifier les contributions qu’ils ont
@@ -184,16 +192,32 @@ Art. 8
 Enregistrement et communication des données relatives
 à la production
 
-1 Les utilisateurs de lait enregistrent chaque jour, en kilogrammes, les quantités de
-lait livrées par les producteurs.
+1 Les utilisateurs de lait enregistrent chaque jour les quantités de lait livrées par les
+producteurs, en distinguant entre ce qui provient de l’exploitation et ce qui provient
+de l’exploitation d’estivage.6
 2 Ils communiquent tous les mois au service administratif les quantités livrées par
 
-producteur, le 10 du mois suivant au plus tard.4
+producteur, le 10 du mois suivant au plus tard, séparément selon l’exploitation et
+l’exploitation d’estivage. 7
 3 Les données relatives à la production provenant d’exploitations d’estivage sont
 
 communiquées au service administratif au terme de la période d’estivage, au plus
 tard cependant le 15 décembre.
+
+6
+7
+
+Nouvelle teneur selon le ch. I de l'O du 19 janv. 2011, en vigueur depuis le
+1er janv. 2011 (RO 2011 497).
+Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5883).
+
+3
+
+916.350.2
 Art. 9
+
+Agriculture
 
 Enregistrement et communication des données de mise en valeur
 
@@ -201,9 +225,6 @@ Enregistrement et communication des données de mise en valeur
 
 tent sur demande les résultats aux organes de contrôle de l’OFAG. Il doit ressortir du
 contrôle d’utilisation quelles quantités de matière première ont été:
-
-4
-
 a.
 
 achetées;
@@ -215,15 +236,6 @@ vendues non transformées;
 c.
 
 transformées dans l’entreprise.
-
-Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
-(RO 2009 2603).
-
-3
-
-916.350.2
-
-Agriculture
 
 2 Pour la matière première transformée dans l’entreprise, il faut indiquer:
 
@@ -241,8 +253,9 @@ la quantité de produits fabriqués.
 
 3 Les utilisateurs de lait communiquent au service administratif chaque mois, le 10
 
-du mois suivant au plus tard, comment ils ont mis en valeur le lait. Les données sont
-communiquées conformément à la structure de saisie prédéfinie par le service administratif.
+du mois suivant au plus tard, comment ils ont mis en valeur les matières premières.
+Les données sont communiquées conformément à la structure de saisie prédéfinie
+par le service administratif. 8
 4 Les données relatives à la mise en valeur du lait dans les exploitations d’estivage
 
 sont communiquées au service administratif au terme de la période d’estivage, au
@@ -259,11 +272,12 @@ quantité et l’utilisation au service administratif, le 10 du mois suivant au 
 
 2 Ils peuvent communiquer la quantité mensuelle de lait et sa mise en valeur tous les
 
-six mois lorsque moins de 600 kg de lait sont commercialisés par mois.
+six mois, respectivement le 10 juillet et le 10 janvier au plus tard, lorsque moins de
+600 kg de lait sont commercialisés par mois. 9
 3 Les exploitations d’estivage pratiquant la vente directe doivent communiquer les
 
 données relatives à la mise en valeur visées à l’art. 9 et le lait vendu directement en
-tant que lait entier.5
+tant que lait entier.10
 Art. 11
 
 Conservation des données
@@ -271,7 +285,24 @@ Conservation des données
 Les utilisateurs et les personnes pratiquant la vente directe conservent pendant au
 moins trois ans les enregistrements, rapports et justificatifs concernant les suppléments qui sont nécessaires aux contrôles.
 
+8
+9
+10
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5883).
+Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5883).
+Introduit par le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2603).
+
+Ordonnance sur le soutien du prix du lait
+
 Section 4
+
+916.350.2
 
 Service administratif
 
@@ -281,18 +312,6 @@ Art. 12
 suppléments et de la notification des donnés laitières (service administratif). Le
 service administratif conserve son indépendance juridique, organisationnelle et
 financière vis-à-vis de toute organisation et entreprise laitière.
-
-5
-
-4
-
-Introduit par le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
-(RO 2009 2603).
-
-Ordonnance sur le soutien du prix du lait
-
-916.350.2
-
 2 Le service a notamment les tâches suivantes:
 
 a.
@@ -322,7 +341,7 @@ f.
 mettre à la disposition de l’OFAG les données relatives aux contrats, à la
 production et à la mise en valeur;
 
-g.6 arrêter la mesure administrative visée à l’art. 169, al. 1, let. a ou h, LAgr si
+g.11 arrêter la mesure administrative visée à l’art. 169, al. 1, let. a ou h, LAgr si
 des personnes soumises à l’obligation d’annoncer conformément aux art. 7 à
 10 ne communiquent pas les données en dépit d’une mise en demeure.
 3 Il est soumis à la surveillance de l’OFAG.
@@ -337,7 +356,7 @@ tions. Le montant, la procédure, les conditions et la rétribution des prestati
 2 La
 
 convention de prestations est adjugée conformément à la loi fédérale du
-16 décembre 1994 sur les marchés publics7.
+16 décembre 1994 sur les marchés publics12.
 
 Section 5
 
@@ -350,39 +369,37 @@ Exécution
 1 L’OFAG est chargé de l’exécution de la présente ordonnance dans la mesure où
 
 cette tâche n’incombe pas au service administratif.
-2 Il effectue des inspections par sondage, ouvre une enquête s’il soupçonne des
 
-infractions et arrête les mesures administratives qui s'imposent. 8
-
-6
-7
-8
+11
+12
 
 Introduite par le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
 (RO 2009 2603).
 RS 172.056.1
-Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
-(RO 2009 2603).
 
 5
 
 916.350.2
-Art. 15
 
 Agriculture
+
+2 Il effectue des inspections par sondage, ouvre une enquête s’il soupçonne des
+
+infractions et arrête les mesures administratives qui s'imposent. 13
+Art. 15
 
 Abrogation du droit en vigueur
 
 Sont abrogées:
 1.
 
-l’ordonnance du 7 décembre 1998 sur le soutien du prix du lait9,
+l’ordonnance du 7 décembre 1998 sur le soutien du prix du lait14,
 
 2.
 
 l’ordonnance du DFE du 7 décembre 1998 concernant le montant des aides
 pour les produits laitiers et les dispositions relatives à l’importation de
-poudre de lait entier10.
+poudre de lait entier15.
 
 Art. 16
 
@@ -391,11 +408,14 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2009, sous réserve de l’al. 2.
 2 Les art. 7, 8 et 10 entrent en vigueur le 1er mai 2009.
 
-9
-10
+13
+14
+15
 
 6
 
+Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2603).
 [RO 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
 2007 1469 annexe 4 ch. 57]
 [RO 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
