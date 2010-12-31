@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "511.761"
 title: "Kantonale Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/511.761/versions/732/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/511.761/versions/1004/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1047"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Verordnung über die Wehrpflichtersatzabgabe
 
 (WPEV-AG)
 
-Vom 05.05.2004 (Stand 01.01.2010)
+Vom 05.05.2004 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -56,7 +56,7 @@ beschliesst:
 
 ###### § 8 Strafverfolgung
 
-<sup>1</sup> Ordentliche Strafverfolgungsbehörde im Sinne von Art. 44 Abs. 2 WPEG ist das Bezirksamt.
+<sup>1</sup> Ordentliche Strafverfolgungsbehörde im Sinne von Art. 44 Abs. 2 WPEG ist die Staatsanwaltschaft. \*
 
 <sup>2</sup> Die gerichtliche Beurteilung einer Strafverfügung im Sinne von Art. 44 Abs. 4 WPEG erfolgt erstinstanzlich durch das Bezirksgericht.
 
@@ -90,6 +90,7 @@ i.V. Meier
 | 21.10.2009 | 01.01.2010 | § 3 Abs. 2 | geändert | 2009 S. 347 |
 | 21.10.2009 | 01.01.2010 | § 6 | aufgehoben | 2009 S. 347 |
 | 21.10.2009 | 01.01.2010 | § 7 | totalrevidiert | 2009 S. 347 |
+| 23.06.2010 | 01.01.2011 | § 8 Abs. 1 | geändert | 2010/5-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -101,6 +102,7 @@ i.V. Meier
 | § 3 Abs. 2 | 21.10.2009 | 01.01.2010 | geändert | 2009 S. 347 |
 | § 6 | 21.10.2009 | 01.01.2010 | aufgehoben | 2009 S. 347 |
 | § 7 | 21.10.2009 | 01.01.2010 | totalrevidiert | 2009 S. 347 |
+| § 8 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 
 [^1]: SR 661
 [^2]: SR 661.1
