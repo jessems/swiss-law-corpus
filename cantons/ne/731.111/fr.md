@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.111"
 title: "Décret concernant les dépenses d'entretien et de correction des cours d'eau"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/56422/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10618"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les dépenses d'entretien
 et de correction des cours d'eau
 
 Etat au
-31 mai 2005
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -42,8 +43,9 @@ buissons, le fauchage des herbes, sont à la charge de l'Etat.
 
 Les dispositions de la loi sur les eaux3), concernant l'entretien des ouvrages
 des concessionnaires, sont réservées.
-Art. 34)
+4)
 
+Art. 3
 Art. 4
 
 1
@@ -70,7 +72,9 @@ Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
 1
 
 731.111
-Art. 65) Les communes sont tenues de signaler immédiatement au
+5)
+
+Art. 6 Les communes sont tenues de signaler immédiatement au
 Département de la gestion du territoire (ci-après: le département) les
 dégradations des cours d'eau et de leurs berges.
 
@@ -102,8 +106,8 @@ intéressé, ainsi que la participation pour le domaine public cantonal, sont
 fixées par le département.
 Art. 13 1Lorsque des travaux intéressent un cours d'eau formant limite entre
 deux communes, chacune d'elles supporte la moitié de la part communale des
-frais inhérents au tronçon commun, que la limite passe au milieu du lit ou sur la
-rive.
+frais inhérents au tronçon commun, que la limite passe au milieu du lit ou sur
+la rive.
 2
 
 Toutefois, la commune riveraine participe seule aux frais de travaux effectués
@@ -126,7 +130,12 @@ Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 2
 
 731.111
-Art. 1411) 1Si le cours d'eau faisant l'objet de la correction passe sur le
+11)
+
+1
+
+Art. 14
+Si le cours d'eau faisant l'objet de la correction passe sur le
 territoire de deux ou plusieurs communes, chacune d'elles participe
 uniquement aux frais engagés sur son territoire.
 2
@@ -147,7 +156,10 @@ III. Egouts
 Art. 1613)
 
 IV. Cours d'eau utilisés comme collecteurs de drainage
-Art. 1714) L'Etat entretient les cours d'eau secondaires cantonaux utilisés
+14)
+
+Art. 17
+L'Etat entretient les cours d'eau secondaires cantonaux utilisés
 comme collecteurs de drainage.
 Art. 1815) 1Les projets de correction d'un cours d'eau secondaire de l'Etat
 établis par le génie rural, dans le cadre d'une amélioration foncière ou de
@@ -162,10 +174,13 @@ des ouvrages uniquement destinés à l'évacuation des eaux de drainage.
 V. Cours d'eau communaux et privés
 Art. 20 Conformément à la loi sur les eaux, l'Etat ne participe pas aux frais
 d'entretien des cours d'eau communaux et privés.
-Art. 2117)
-Art. 22 Le décret concernant les travaux et le paiement des dépenses de
-correction et d'endiguement des cours d'eau, du 26 avril 1898, est abrogé.
 
+VI. Procédure - Voies de droit17)
+Procédure et
+recours
+
+Art. 20a18) 1La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197919).
 11)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
@@ -179,15 +194,37 @@ Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 16)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 17)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+18)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+19)
+RSN 152.130
 12)
 
 3
 
 731.111
+2
+
+Les décisions du département et du Conseil d'Etat peuvent faire l'objet d'un
+recours auprès du Tribunal cantonal.
+Art. 2120)
+
+VII. Dispositions finales21)
+Art. 22 Le décret concernant les travaux et le paiement des dépenses de
+correction et d'endiguement des cours d'eau, du 26 avril 1898, est abrogé.
 Art. 23 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
 formalités du référendum, à la promulgation et à l'exécution du présent décret.
 
 Décret promulgué par le Conseil d'Etat le 6 janvier 1959, avec effet immédiat.
 
+20)
+21)
+
 4
+
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
