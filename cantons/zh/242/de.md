@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/242-065.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/242-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22438"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -245,17 +245,17 @@ Der Kantonsrat regelt durch Verordnung[^8] das Verfahren der Gebührenerhebung, 
 
 Die Notariatsverwaltung obliegt dem Obergericht.
 
-###### § 33 Aufsicht – a. Bezirksgericht
+###### § 33[^10] Aufsicht – a. Bezirksgericht
 
-<sup>1</sup> Untere Aufsichtsbehörde ist das Bezirksgericht. Vorbehalten bleibt § 218 Abs. 1 ZPO[^10].
+<sup>1</sup> Untere Aufsichtsbehörde ist das Bezirksgericht. Vorbehalten bleibt § 139 GOG[^11].
 
-<sup>2</sup> Gegen Verfügungen der Notariate, die sich nicht auf die Notariats- und Grundbuchgebühren beziehen, sowie wegen Verweigerung oder Verzögerung einer Amtshandlung oder wegen anderen Verletzungen von Amtspflichten kann beim Bezirksgericht Beschwerde erhoben werden. §§ 108 und 109 GVG[^11] sind sinngemäss anwendbar.
+<sup>2</sup> Gegen Verfügungen der Notariate, die sich nicht auf die Notariats- und Grundbuchgebühren beziehen, sowie wegen Verweigerung oder Verzögerung einer Amtshandlung oder wegen anderen Verletzungen von Amtspflichten kann beim Bezirksgericht Aufsichtsbeschwerde erhoben werden. §§ 82 und 83 GOG[^11] sind sinngemäss anwendbar.
 
 ###### § 34 b. Obergericht
 
 <sup>1</sup> Obere Aufsichtsbehörde ist das Obergericht.
 
-<sup>2</sup> Gegen Beschwerdeentscheide gemäss § 33 Abs. 2 kann beim Obergericht Rekurs erhoben werden. § 110 GVG[^11] ist anwendbar.
+<sup>2</sup> Gegen Beschwerdeentscheide gemäss § 33 Abs. 2 kann beim Obergericht Beschwerde erhoben werden. § 84 GOG[^11] ist anwendbar.[^10]
 
 ###### § 35 Notariatsinspektorat
 
@@ -309,12 +309,12 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^2]: OS 49, 423.
 [^3]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 [^4]: SR 281.1.
-[^5]: SR 210.0.
+[^5]: SR 210.
 [^6]: Aufgehoben durch Haftungsgesetz (Änderung vom 2. Dezember 1990; OS 51, 355). In Kraft seit 1. Juli 1991 (OS 51, 358).
 [^7]: Fassung gemäss G vom 9. März 2009 (OS 64, 278; ABl 2008, 1188). In Kraft seit 1. Juli 2009.
 [^8]: LS 243.
 [^9]: LS 175.2.
-[^10]: LS 271.
+[^10]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^11]: LS 211.1.
 [^12]: LS 242.5.
 [^13]: Text siehe OS 49, 430.
