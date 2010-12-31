@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/22662/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "pdf"
 ---
@@ -43,6 +43,7 @@ familiales (LAFam).
 Art. 3
 b) Exceptions
 Ne sont pas soumis à la présente loi :
+a) la Confédération et ses institutions ;
 
 1
 
@@ -50,7 +51,6 @@ Allocations familiales – L
 
 836.1
 
-a) la Confédération et ses institutions ;
 b) les employeurs des personnes mentionnées à l’article 1 al. 2 let. a et b
 de la loi fédérale du 20 juin 1952 sur les allocations familiales dans
 l’agriculture ;
@@ -74,18 +74,22 @@ a) l’allocation pour enfant ;
 b) l’allocation de formation professionnelle ;
 c) l’allocation de naissance ou d’accueil en vue d’adoption.
 Art. 6
+
 c) Cercle des ayants droit
+
 Ont droit aux allocations familiales :
 a) les personnes salariées ;
-b) les personnes sans activité lucrative de condition modeste, à
-l’exception des personnes bénéficiant des subsides de l’assistance
-publique fédérale.
+b) les personnes sans activité lucrative de condition modeste, à l’exception
+des personnes bénéficiant des subsides de l’assistance publique
+fédérale.
 Art. 7
 d) Enfants donnant droit aux allocations familiales
 Sont considérés comme enfants donnant droit aux allocations familiales :
 a) les enfants de parents mariés ou non mariés ;
 b) les enfants reconnus ou ayant fait l’objet d’un jugement déclaratif de
 paternité ;
+c) les enfants du conjoint ou du partenaire enregistré de l’ayant droit ;
+d) les enfants adoptés et les enfants recueillis ;
 
 2
 
@@ -93,8 +97,6 @@ Allocations familiales – L
 
 836.1
 
-c) les enfants du conjoint ou du partenaire enregistré de l’ayant droit ;
-d) les enfants adoptés et les enfants recueillis ;
 e) les frères, sœurs et petits-enfants de l’ayant droit, s’il en assume
 l’entretien d’une façon prépondérante et durable.
 2 Pour les enfants résidant à l’étranger, les dispositions fédérales sont
@@ -110,8 +112,8 @@ même genre.
 pour enfants en vertu de la loi fédérale du 20 juin 1952 sur les allocations
 familiales dans l’agriculture donnent droit, en plus des prestations de droit
 fédéral, à un complément correspondant à la différence entre le montant de
-l’allocation cantonale et celui de l’allocation fédérale, lorsque ce dernier
-est moins élevé, ainsi qu’à l’allocation de naissance ou d’accueil.
+l’allocation cantonale et celui de l’allocation fédérale, lorsque ce dernier est
+moins élevé, ainsi qu’à l’allocation de naissance ou d’accueil.
 2 Le concours de droit est réglé par les dispositions de la LAFam et son
 ordonnance.
 3…
@@ -139,32 +141,36 @@ h) Versement des allocations
 
 versées, en général, à l’ayant droit, sous réserve de l’article 12 de la
 présente loi.
+2 A la demande de l’enfant âgé de 18 ans révolus, elles peuvent lui être
+payées en main propre pour de justes motifs.
+
 3
 
 Allocations familiales – L
 
+Art. 12
+
 836.1
 
-2 A la demande de l’enfant âgé de 18 ans révolus, elles peuvent lui être
-
-payées en main propre pour de justes motifs.
-Art. 12
 i) Garantie d’un emploi des allocations conforme à leur but
-Les allocations familiales peuvent être versées, sur demande motivée, à
-une autre personne ou à une autorité, si l’ayant droit ne les utilise pas ou
-risque de ne pas les utiliser pour l’entretien de l’enfant.
+
+Les allocations familiales peuvent être versées, sur demande motivée, à une
+autre personne ou à une autorité, si l’ayant droit ne les utilise pas ou risque
+de ne pas les utiliser pour l’entretien de l’enfant.
 Art. 13
+
 j) Paiement d’allocations arriérées
+
+1
+
 Le droit de réclamer le paiement des allocations familiales arriérées
 s’éteint cinq ans après la fin du mois pour lequel elles étaient dues.
 2 Si l’ayant droit présente sa demande plus de vingt-quatre mois après la
 naissance du droit, les allocations familiales ne sont allouées que pour les
 vingt-quatre mois précédant le dépôt de la demande. Elles sont allouées
 pour une période antérieure si l’ayant droit ne pouvait pas connaître les
-faits ouvrant droit à prestations et qu’il présente sa demande dans les
-douze mois dès le moment où il en a eu connaissance.
-1
-
+faits ouvrant droit à prestations et qu’il présente sa demande dans les douze
+mois dès le moment où il en a eu connaissance.
 Art. 14
 
 k) Restitution des allocations indûment perçues
@@ -191,33 +197,33 @@ a) L’allocation pour enfant
 1 L’allocation pour enfant est une allocation mensuelle, octroyée dès et y
 compris le mois de la naissance de celui-ci jusqu’à la fin du mois au cours
 duquel il a atteint l’âge de 16 ans révolus.
+2 Si l’enfant est incapable d’exercer une activité lucrative (art. 7 LPGA),
+l’allocation est versée jusqu’à la fin du mois au cours duquel il a atteint
+l’âge de 20 ans révolus.
 
 4
 
 Allocations familiales – L
 
+Art. 17
+
 836.1
 
-2 Si l’enfant est incapable d’exercer une activité lucrative (art. 7 LPGA),
-
-l’allocation est versée jusqu’à la fin du mois au cours duquel il a atteint
-l’âge de 20 ans révolus.
-Art. 17
 b) L’allocation de formation professionnelle
+
 L’allocation de formation professionnelle est une allocation mensuelle,
-octroyée à partir du mois qui suit celui au cours duquel l’enfant atteint
-l’âge de 16 ans jusqu’à la fin de sa formation, mais au plus tard jusqu’à la
-fin du mois au cours duquel il a atteint l’âge de 25 ans révolus.
+octroyée à partir du mois qui suit celui au cours duquel l’enfant atteint l’âge
+de 16 ans jusqu’à la fin de sa formation, mais au plus tard jusqu’à la fin du
+mois au cours duquel il a atteint l’âge de 25 ans révolus.
 Art. 18
 
 c) L’allocation de naissance ou d’accueil
 en vue d’adoption
 1 L’allocation de naissance ou d’accueil en vue d’adoption est une
 prestation unique versée, dans le premier cas, pour tout enfant né au
-minimum après vingt-trois semaines de grossesse, dans le second, pour
-tout enfant mineur placé en vue d’adoption au sens du code civil suisse
-(CCS). L’adoption de l’enfant du conjoint ne donne pas droit à
-l’allocation.
+minimum après vingt-trois semaines de grossesse, dans le second, pour tout
+enfant mineur placé en vue d’adoption au sens du code civil suisse (CCS).
+L’adoption de l’enfant du conjoint ne donne pas droit à l’allocation.
 2 Les conditions de versement sont réglées par la LAFam et son
 ordonnance.
 Art. 19 1)
@@ -247,24 +253,24 @@ montants fixés dans la présente loi.
 montants fixés dans cet article ont été, conformément à l'alinéa 4,
 augmentés par le Conseil d'Etat dans l'arrêté publié au RSF 836.14.
 
+Art. 20
+…
+
+e) Fractionnement
+
 5
 
 Allocations familiales – L
 
-Art. 20
-…
-
 836.1
-
-e) Fractionnement
 
 Art. 21
 
 3. Le cercle des ayants droit
 a) Les personnes salariées
 1 A droit aux allocations familiales toute personne salariée.
-2 Le droit à celles-là prend naissance avec le droit au salaire et s’éteint
-avec lui.
+2 Le droit à celles-là prend naissance avec le droit au salaire et s’éteint avec
+lui.
 3 La durée du droit aux allocations après expiration du droit au salaire est
 réglée par la LAFam et son ordonnance.
 Art. 22
@@ -296,21 +302,20 @@ modeste
 1 Le financement des allocations familiales en faveur des personnes sans
 activité lucrative de condition modeste est pris en charge à raison de 50 %
 par l’Etat et de 50 % par les communes.
-2 Les montants à la charge des communes sont répartis entre elles, pour la
-moitié, au prorata de leur population dite légale et, pour l’autre moitié, en
-proportion inverse de leur classification, sur la base des derniers chiffres
-arrêtés par le Conseil d’Etat.
+2 Les montants à la charge des communes sont répartis entre elles au prorata
+de leur population dite légale, sur la base des derniers chiffres arrêtés par le
+Conseil d’Etat.
+Art. 25
+2. Affectation des contributions
+Les contributions doivent servir exclusivement au paiement des allocations
+familiales, à la couverture des frais administratifs et à la constitution d’un
+fonds de réserve.
 6
 
 Allocations familiales – L
 
 836.1
 
-Art. 25
-2. Affectation des contributions
-Les contributions doivent servir exclusivement au paiement des allocations
-familiales, à la couverture des frais administratifs et à la constitution d’un
-fonds de réserve.
 IV. Organisation
 Art. 26
 
@@ -320,13 +325,21 @@ L’application du régime des allocations familiales en faveur des personnes
 salariées est confiée aux caisses de compensation au sens de l’article 14
 LAFam.
 Art. 27
+
 b) Compétences
-1 Les organes d’application ont pour tâches principales d’encaisser les
+
+1
+
+Les organes d’application ont pour tâches principales d’encaisser les
 contributions et de verser les allocations familiales.
-2 Ils peuvent confier la charge de ce versement aux employeurs, pour
-autant que ceux-ci se conforment aux dispositions de la présente loi.
+2 Ils peuvent confier la charge de ce versement aux employeurs, pour autant
+que ceux-ci se conforment aux dispositions de la présente loi.
 Art. 28
+
 c) Surcompensation entre les caisses
+
+1
+
 Afin d’équilibrer les charges résultant du paiement des allocations
 familiales, il est institué une compensation équitable entre les caisses
 actives dans le canton.
@@ -335,8 +348,6 @@ droit privé groupant toutes les caisses de compensation fribourgeoises.
 3 A défaut de cet organisme, il édictera les prescriptions nécessaires à
 l’organisation et l’administration d’un fonds cantonal poursuivant le même
 but.
-1
-
 Art. 29
 
 d) Les caisses professionnelles et interprofessionnelles –
@@ -348,30 +359,35 @@ interprofessionnelles organisées corporativement selon les règles
 établies par le code civil suisse et le code des obligations ;
 b) si elle groupe au moins 100 employeurs fribourgeois occupant 400
 salariés avec 200 enfants donnant droit aux allocations familiales ;
+c) si elle verse les allocations minimales fixées par la loi ou le Conseil
+d’Etat ;
+d) si elle offre les garanties d’une saine gestion.
+
 7
 
 Allocations familiales – L
 
+Art. 30
+
 836.1
 
-c) si elle verse les allocations minimales fixées par la loi ou le Conseil
-d’Etat ;
-d) si elle offre les garanties d’une saine gestion.
-Art. 30
 Procédure de reconnaissance
+
 Les associations qui veulent faire reconnaître une caisse de compensation
-doivent présenter une demande écrite au Conseil d’Etat et joindre les
-statuts de cette caisse.
+doivent présenter une demande écrite au Conseil d’Etat et joindre les statuts
+de cette caisse.
 Art. 31
+
 Dissolution et retrait de la reconnaissance
+
 1 Toute décision de dissolution doit être prise par l’organe compétent de la
+
 caisse et portée sans délai à la connaissance du Conseil d’Etat qui fixe la
 date de la dissolution.
 2 Lorsque l’une des conditions énumérées à l’article 29 n’est plus remplie
 de façon permanente ou que les organes d’une caisse de compensation se
 sont rendus coupables de manquements graves et réitérés à leurs devoirs,
-celle-ci est dissoute par le Conseil d’Etat et la reconnaissance lui est
-retirée.
+celle-ci est dissoute par le Conseil d’Etat et la reconnaissance lui est retirée.
 3 Dans tous les cas, le solde est versé à un fonds géré par la Caisse
 cantonale de compensation pour allocations familiales pour servir les frais
 éventuels de surcompensation, sous réserve d’une reprise de ce solde par
@@ -382,8 +398,8 @@ Contrôle et révision
 
 1 Chaque année, les caisses fournissent à la Direction en charge de l’aide
 
-sociale 1) (ci-après : la Direction) leur rapport de gestion, leurs comptes et
-le rapport des vérificateurs.
+sociale 1) (ci-après : la Direction) leur rapport de gestion, leurs comptes et le
+rapport des vérificateurs.
 2 Les caisses doivent être contrôlées chaque année par un organe de
 révision neutre.
 3 La Direction peut donner aux organes de révision toutes les instructions
@@ -391,11 +407,22 @@ qu’elle juge nécessaires.
 1) Actuellement : Direction de la santé et des affaires sociales.
 
 Art. 33
+
 e) La Caisse cantonale – Statut juridique
+
 1 La Caisse cantonale de compensation pour allocations familiales est une
+
 personne morale autonome de droit public, rattachée administrativement à
 l’Etablissement cantonal des assurances sociales.
 2 Elle est organisée par voie de règlement édicté par le Conseil d’Etat.
+Art. 34
+
+Affiliation obligatoire
+
+Sont obligatoirement affiliés à la Caisse cantonale de compensation pour
+allocations familiales :
+a) les employeurs des travailleurs agricoles soumis à la loi fédérale du 20
+juin 1952 sur les allocations familiales dans l’agriculture (LFA) ;
 
 8
 
@@ -403,12 +430,6 @@ Allocations familiales – L
 
 836.1
 
-Art. 34
-Affiliation obligatoire
-Sont obligatoirement affiliés à la Caisse cantonale de compensation pour
-allocations familiales :
-a) les employeurs des travailleurs agricoles soumis à la loi fédérale du 20
-juin 1952 sur les allocations familiales dans l’agriculture (LFA) ;
 b) les corporations de droit public (canton, communes, paroisses) et les
 institutions qui en dépendent, pour autant qu’elles ne restent pas
 affiliées à une autre caisse ;
@@ -422,13 +443,15 @@ contrôle de l’affiliation des employeurs assujettis à la présente loi.
 fournissent la liste de leurs affiliés et lui annoncent régulièrement les
 mutations intervenues dans leur fichier.
 Art. 36
-g) Libre passage
-Le libre passage entre les caisses est garanti, sous réserve des
-dispositions de l’article 34.
-2 Le règlement d’exécution fixe le délai et les modalités applicables en cas
-de passage d’une caisse à une autre.
-1
 
+g) Libre passage
+
+1 Le libre passage entre les caisses est garanti, sous réserve des dispositions
+
+de l’article 34.
+2 Le règlement d’exécution fixe le délai et les modalités applicables en cas
+
+de passage d’une caisse à une autre.
 Art. 37
 h) Exonération fiscale
 Les caisses de compensation professionnelles et interprofessionnelles
@@ -445,6 +468,17 @@ modeste
 L’application du régime des allocations familiales en faveur des personnes
 sans activité lucrative de condition modeste est confiée à la Caisse
 cantonale de compensation pour allocations familiales.
+V. Contentieux
+Art. 39
+
+1. Voies de droit
+
+1 Les décisions des caisses sont sujettes à réclamation auprès de celles-ci,
+
+dans les trente jours dès leur communication. La réclamation est écrite; elle
+est brièvement motivée et contient les conclusions du réclamant. La
+réclamation peut aussi être consignée dans un procès-verbal que le
+réclamant doit signer, lors d’un entretien personnel.
 
 9
 
@@ -452,15 +486,9 @@ Allocations familiales – L
 
 836.1
 
-V. Contentieux
-Art. 39
-1. Voies de droit
-1 Les décisions des caisses sont sujettes à réclamation auprès de celles-ci,
-dans les trente jours dès leur communication. La réclamation est écrite; elle
-est brièvement motivée et contient les conclusions du réclamant. La
-réclamation peut aussi être consignée dans un procès-verbal que le
-réclamant doit signer, lors d’un entretien personnel.
-1bis Les décisions sur réclamation sont sujettes à recours au Tribunal
+1bis
+
+Les décisions sur réclamation sont sujettes à recours au Tribunal
 cantonal.
 2 Tout différend, portant sur l’application de la présente loi et ne pouvant
 pas faire l’objet d’une décision, peut être directement porté devant le
@@ -468,8 +496,8 @@ Tribunal cantonal par voie d’action.
 Art. 40
 2. Qualité pour agir
 1 A qualité pour former réclamation, pour recourir ou pour intenter action
-quiconque est touché par la décision ou par le différend et a un intérêt
-digne de protection à ce qu’elle soit annulée ou modifiée ou à ce qu’il soit
+quiconque est touché par la décision ou par le différend et a un intérêt digne
+de protection à ce qu’elle soit annulée ou modifiée ou à ce qu’il soit
 tranché.
 2 Le même droit appartient aux mêmes conditions aux personnes
 mentionnées à l’article 9 al. 2.
@@ -492,6 +520,21 @@ impossible de toute autre manière ;
 c) ne remplit pas les formules prescrites ou ne les remplit pas de façon
 véridique.
 2 Pour les infractions de droit fédéral, l’article 23 LAFam est applicable.
+Art. 43
+
+2. Poursuite et jugement
+
+La poursuite et le jugement des infractions ont lieu conformément à la loi
+sur la justice.
+VII. Dispositions transitoires et finales
+Art. 44
+
+1. Droit supplétif
+
+1 Pour tout ce qui n’est pas expressément réglé par la présente loi, il est fait
+
+renvoi aux dispositions de la législation fédérale sur les allocations
+familiales.
 
 10
 
@@ -499,18 +542,9 @@ Allocations familiales – L
 
 836.1
 
-Art. 43
-2. Poursuite et jugement
-La poursuite et le jugement des infractions à la présente loi ont lieu
-conformément aux règles de la loi d’organisation judiciaire et à celles du
-code de procédure pénale.
-VII. Dispositions transitoires et finales
-Art. 44
-1. Droit supplétif
-1 Pour tout ce qui n’est pas expressément réglé par la présente loi, il est fait
-renvoi aux dispositions de la législation fédérale sur les allocations
-familiales.
-2 Sont réservées les règles spéciales ou les conventions que le Conseil
+2
+
+Sont réservées les règles spéciales ou les conventions que le Conseil
 d’Etat est autorisé à édicter ou à passer avec les autres cantons en cas de
 conflit de compétence.
 Art. 45
@@ -520,7 +554,9 @@ a) Moratoire d’un an
 
 ...
 Art. 46
+
 b) Litiges pendants
+
 L’ancien droit reste applicable aux litiges pendants lors de l’entrée en
 vigueur de la présente loi.
 Art. 47
@@ -533,27 +569,32 @@ de l’entrée en vigueur de la présente loi sont mises au bénéfice des droit
 acquis et peuvent continuer à pratiquer la compensation alors même
 qu’elles ne remplissent plus les conditions de la reconnaissance sous
 l’empire du nouveau droit.
-2 Les enfants de moins de 16 ans donnant droit aux allocations de
-formation professionnelle selon le droit en vigueur avant le 1er janvier
-2009 bénéficient d’un droit acquis.
+2 Les enfants de moins de 16 ans donnant droit aux allocations de formation
+professionnelle selon le droit en vigueur avant le 1er janvier 2009
+bénéficient d’un droit acquis.
 Art. 48
+
 3. Abrogation
-La loi du 14 février 1945 créant en faveur des salariés une Caisse
-cantonale de compensation pour allocations familiales est abrogée.
+
+La loi du 14 février 1945 créant en faveur des salariés une Caisse cantonale
+de compensation pour allocations familiales est abrogée.
+Art. 49
+
+4. Exécution
+
+Le Conseil d’Etat est chargé de l’exécution de la présente loi et de
+l’élaboration des dispositions d’application nécessaires à cet effet.
+Art. 50
+
+5. Entrée en vigueur
+
+Le Conseil d’Etat fixe la date de l’entrée en vigueur de cette loi. 1)
+1) Date d'entrée en vigueur : 1er mars 1991 (ACE 29.1.1991).
 
 11
 
 Allocations familiales – L
 
 836.1
-
-Art. 49
-4. Exécution
-Le Conseil d’Etat est chargé de l’exécution de la présente loi et de
-l’élaboration des dispositions d’application nécessaires à cet effet.
-Art. 50
-5. Entrée en vigueur
-Le Conseil d’Etat fixe la date de l’entrée en vigueur de cette loi. 1)
-1) Date d'entrée en vigueur : 1er mars 1991 (ACE 29.1.1991).
 
 12
