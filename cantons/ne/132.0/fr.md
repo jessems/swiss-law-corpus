@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.0"
 title: "Loi concernant l'harmonisation des registres officiels de personnes et le contrôle des habitants"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/53991/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53992/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10153"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ novembre
 Loi
 concernant l'harmonisation des registres officiels de
 personnes et le contrôle des habitants (LHRCH)
+
+Etat au
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 11, alinéa 3, 15, 33 et 55 de la Constitution de la République et
@@ -41,30 +45,30 @@ b) de fixer les règles nécessaires à la tenue du registre des habitants, c’
 commune du canton, conformément à la législation fédérale, et de fournir
 aux administrations publiques les renseignements dont elles ont besoin sur
 ces personnes.
+1
+
+La loi s’applique aux ressortissants suisses et étrangers.
 
 Champ
 d’application
 
 Art. 2
 
-1
-
-La loi s’applique aux ressortissants suisses et étrangers.
-
-2
-
-Les dispositions spéciales concernant le séjour et l’établissement des
-ressortissants étrangers demeurent réservées.
 Domicile
 
 Art. 3 1Une personne a son domicile dans la commune où elle réside de
 façon reconnaissable pour les tiers, avec l’intention d’y vivre durablement et
 d’y avoir le centre de ses intérêts personnels.
+
+2
+
+Les dispositions spéciales concernant le séjour et l’établissement des
+ressortissants étrangers demeurent réservées.
+
 2
 
 Une personne ne peut avoir qu’un domicile, par conséquent qu’une commune
 d’établissement.
-
 o
 
 FO 2009 N 45
@@ -182,9 +186,10 @@ service en vue de l'harmonisation des registres au niveau communal.
 
 Voie de recours
 
-Art. 10 Les décisions rendues par le service peuvent faire l'objet d'un recours
-au département, celles de ce dernier au Tribunal administratif, conformément à
-la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796).
+Art. 106) Les décisions rendues par le service peuvent faire l'objet d'un
+recours au département, celles de ce dernier au Tribunal cantonal,
+conformément à la loi sur la procédure et la juridiction administratives (LPJA),
+du 27 juin 19797).
 
 Section 2: Numéro AVS
 Conseil d'Etat
@@ -203,15 +208,19 @@ AVS, à la Centrale de compensation;
 b) s'assure que ces services demandent la première attribution globale et la
 communication du numéro d'assuré AVS, conformément à la procédure
 prévue à cet effet;
-c) est habilité à utiliser, à titre systématique, le numéro d'assuré AVS pour
-l'accomplissement de ses tâches statistiques;
 6)
+7)
 
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 RSN 152.130
 
 3
 
 132.0
+c) est habilité à utiliser, à titre systématique, le numéro d'assuré AVS pour
+l'accomplissement de ses tâches statistiques;
 d) n'est autorisé à diffuser le numéro d'assuré AVS à d'autres services
 cantonaux que dans la mesure où l'accomplissement de leurs tâches
 l'exige.
@@ -227,12 +236,10 @@ compétente, à chaque personne inscrite dans le registre des habitants.
 
 Ces numéros sont tirés du Registre fédéral des bâtiments et des logements
 (RegBL).
-
 3
 
 Une fois attribués aux bâtiments et aux logements, les numéros ne peuvent
 pas être modifiés.
-
 Accès
 
 Art. 14 Les propriétaires et les locataires doivent donner aux personnes
@@ -263,7 +270,6 @@ doivent figurer sur les nouveaux contrats de baux à loyer.
 Les propriétaires informent leurs locataires sur la présence et l'utilité du
 numéro de leur logement, de sorte qu'ils soient en mesure de le communiquer
 au contrôle des habitants lors des annonces obligatoires.
-
 3. Données
 fournies au
 contrôle des
@@ -290,14 +296,13 @@ tenus de les fournir gratuitement au service.
 Il en est de même de l'Etablissement cantonal d'assurance et de prévention
 (ECAP), ainsi que des fournisseurs d'énergie et d'eau potable.
 
+4
+
+132.0
 3
 
 En cas de besoin, le Conseil d'Etat peut étendre cette obligation à d'autres
 détenteurs de sources de données.
-
-4
-
-132.0
 Forme de
 transmission des
 données
@@ -308,7 +313,6 @@ traitement informatique.
 
 Le service définit le format, le jour de référence et les modalités de la
 transmission de données.
-
 Prestataire
 
 Art. 20 Pour la détermination et l'introduction du numéro de logement, les
@@ -331,12 +335,10 @@ e) sexe.
 Le cas échéant, il peut également obtenir des données sur les arrivées dans
 la commune ou les départs de la commune, ainsi que sur les déménagements
 dans la même commune.
-
 3
 
 Les données fournies au prestataire ne peuvent être utilisées que dans le
 cadre de son mandat.
-
 Echanges de
 données
 
@@ -358,7 +360,6 @@ les quatorze jours.
 
 Elles peuvent être poursuivies pénalement si elles refusent d'obtempérer dans
 le délai précité.
-
 Contrôle
 
 Art. 24 Le service communal du contrôle des habitants doit s'assurer que le
@@ -375,14 +376,14 @@ construction ou de transformation de bâtiments.
 
 Les communes ont la faculté d'introduire une numérotation physique.
 
+5
+
+132.0
 Frais
 
 Art. 26 Les frais d'introduction du numéro de logement et, le cas échéant
 l'apposition d'un numéro physique, sont supportés par les communes.
 
-5
-
-132.0
 Section 4: Mise à disposition et utilisation des données
 Mise à disposition:
 a) de l’Etat
@@ -420,13 +421,11 @@ scientifiques ou
 d’intérêt général d’une part, l'OFS, d’autre part, interviennent conformément aux dispositions de
 
 droit fédéral et cantonal en la matière.
-
 2
 
 Les données contenues dans la base de données des personnes (BDP)
 peuvent être utilisées dans un but statistique par l’autorité cantonale
 compétente.
-
 3
 
 Conformément aux dispositions de la législation fédérale et cantonale en
@@ -448,6 +447,9 @@ Droit réservé
 Art. 32 Pour le surplus, la législation sur la protection des données est
 applicable.
 
+6
+
+132.0
 CHAPITRE 3
 Contrôle des habitants
 Section 1: Organisation
@@ -459,9 +461,6 @@ habitants.
 
 Il arrête les dispositions d'exécution.
 
-6
-
-132.0
 3
 
 Il désigne:
@@ -474,7 +473,6 @@ habitants (désigné dans le présent chapitre: le service).
 
 Il ratifie la nomination au niveau communal de la personne préposée au
 contrôle des habitants et de son suppléant ou de sa suppléante.
-
 Département
 
 Art. 34 1Le département compétent en matière de contrôle des habitants
@@ -501,7 +499,6 @@ habitants (ci-après: le registre).
 
 Elle nomme la personne préposée au contrôle des habitants qui lui est
 administrativement rattaché, sous réserve de ratification par le Conseil d’Etat.
-
 3
 
 Elle engage le personnel nécessaire, placé sous la responsabilité de la
@@ -525,6 +522,10 @@ a) il reçoit les annonces d’arrivée et de départ, ainsi que les avis de
 changement de situation des personnes concernées;
 b) il tient le registre dans lequel sont inscrites, pour chaque personne établie
 ou en séjour dans la commune, les données relatives aux identificateurs et
+
+7
+
+132.0
 aux caractères exigés par la législation fédérale ou celles prescrites par le
 Conseil d’Etat;
 c) il veille à ce que toutes les personnes concernées remplissent les
@@ -533,10 +534,6 @@ enquêtes nécessaires; au besoin, il peut requérir le concours de la police;
 d) il pourvoit aux communications prévues par la législation;
 e) il établit et délivre les attestations de domicile ou de séjour et les
 déclarations de domicile;
-
-7
-
-132.0
 f) il conserve les actes d’origine, ainsi que les déclarations de domicile, et, en
 cas de départ, les restitue ou, le cas échéant, les détruit;
 g) il veille à ce que les documents en matière de registre des habitants soient
@@ -559,10 +556,10 @@ possèdent au sujet d’une personne déterminée et qui lui sont nécessaires �
 tenue du registre (art. 43 et 53).
 Voie de recours
 
-Art. 38 Les décisions de la personne préposée au contrôle des habitants et
+Art. 388) Les décisions de la personne préposée au contrôle des habitants et
 du service cantonal compétent sont susceptibles d’un recours au département
-compétent, celles de ce dernier au Tribunal administratif, conformément à la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979.
+compétent, celles de ce dernier au Tribunal cantonal, conformément à la loi sur
+la procédure et la juridiction administratives (LPJA), du 27 juin 1979.
 
 Section 2: Déclarations obligatoires
 Déclaration
@@ -576,7 +573,6 @@ au service communal.
 
 Si elle séjourne dans plusieurs communes, la déclaration doit être faite dans
 chacune d’elles.
-
 b) Délai
 
 Art. 40 La déclaration doit avoir lieu dans les quatorze jours qui suivent le
@@ -587,17 +583,25 @@ c) Lieu et forme
 
 Art. 41
 
+8)
+
+8
+
 1
 
 La déclaration est faite au service communal.
 
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+132.0
 2
 
 Sous réserve des prestations offertes aux utilisateurs du guichet sécurisé
 unique et de l’article 42, les personnes majeures sont tenues de se présenter
 personnellement pour déclarer leur arrivée, à moins d’en avoir été dispensées
 pour de justes motifs par la personne préposée au contrôle des habitants.
-
 d) Représentants
 
 Art. 42 1Aussi longtemps que celles-ci font ménage commun avec lui, la
@@ -608,9 +612,6 @@ enfants mineurs, ou pour toutes autres personnes aussi longtemps que cellesci fo
 
 La déclaration d’arrivée incombe:
 
-8
-
-132.0
 a) au représentant légal, pour les mineurs vivant hors du ménage de leurs
 parents et les interdits ou, s’ils séjournent dans un établissement, à la
 direction de ce dernier;
@@ -626,12 +627,10 @@ aux caractères exigées par la législation fédérale ou prescrites par le Con
 d’Etat.
 
 f) Données, dépôt Art. 44 1Chaque personne tenue de s’annoncer doit communiquer et fournir
-et présentation
-des données véridiques et au besoin documentées; elle doit indiquer le
+et présentation des données véridiques et au besoin documentées; elle doit indiquer le
 de documents
 
 numéro de son logement.
-
 2
 
 En déclarant son arrivée dans une commune, tout Suisse est tenu de
@@ -652,21 +651,22 @@ Au besoin, la présentation du certificat de famille, d’un acte de famille ou
 d’une attestation d’inscription au registre des partenariats peut être requise,
 notamment lorsque la déclaration est faite par un représentant, conformément
 à l’article 42, alinéa 1.
-
 5
 
 Le service communal conserve les documents qui y sont déposés et qu'il doit
 conserver.
-
 g) Enregistrement
 
 Art. 45 Sur la base des données fournies par la personne à enregistrer et, si
 son précédent domicile était en Suisse, après avoir vérifié que celles-ci
 concordent avec les données transmises par voie électronique par la
 commune de provenance, la personne préposée au contrôle des habitants
+
+9
+
+132.0
 enregistre le nouvel arrivant, en mentionnant s’il établit son domicile dans la
 commune ou s’il ne fait qu’y séjourner.
-
 h) Attestation de
 domicile ou de
 séjour
@@ -679,10 +679,6 @@ attestation, mentionnant les personnes qui font ménage commun, peut être
 
 La personne qui déclare un séjour dans une commune reçoit une attestation
 de séjour qui est délivrée pour la durée d’une année; elle peut être renouvelée.
-
-9
-
-132.0
 i) Déclaration de
 domicile
 
@@ -694,7 +690,6 @@ domicile.
 
 Cette déclaration atteste que la personne est domiciliée dans la commune
 d’établissement et mentionne la commune de séjour.
-
 Obligations de
 renseigner
 incombant à un
@@ -713,7 +708,6 @@ dernières ne s’acquittent pas de leurs obligations.
 La même obligation incombe aux établissements publics au bénéfice d’une
 autorisation permettant de loger des hôtes; le contrôle de ces derniers,
 conformément à la législation en la matière, est réservé.
-
 3
 
 La Poste a la même obligation concernant l’adresse postale.
@@ -735,7 +729,6 @@ d’état civil.
 Les personnes qui deviennent majeures sont informées par le service
 communal qu’elles sont astreintes aux mêmes formalités qu’un nouvel arrivant,
 même si elles demeurent dans le ménage de leurs parents.
-
 Déclaration de
 départ
 
@@ -750,6 +743,9 @@ Si le nouveau domicile est situé en Suisse, la personne préposée au contrôle
 des habitants informe la commune de destination et lui communique les
 données en sa possession.
 
+10
+
+132.0
 Restitution de
 documents
 
@@ -764,10 +760,6 @@ exécutoire, la personne préposée au contrôle des habitants peut, en lieu et
 place de la personne concernée et aux frais de cette dernière, procéder:
 a) à l'inscription s'il est en possession des éléments nécessaires par avis de
 départ de l'ancienne commune de domicile;
-
-10
-
-132.0
 b) à la radiation et, s'il connaît la nouvelle commune de domicile, envoyer à
 cette dernière les documents qu'il détenait.
 
@@ -811,18 +803,18 @@ La tentative et la complicité sont punissables.
 
 L’application des dispositions pénales particulières de la législation fédérale et
 cantonale demeure réservée.
-
-Infraction commise Art. 57
-dans la gestion
-morale,
-d’une entreprise
-
 1
 
 Lorsqu’une infraction est commise dans la gestion d’une personne
 d’une société commerciale ou d’une entreprise individuelle, les
 dispositions pénales s’appliquent à la personne physique qui a ou aurait dû
 agir pour elle.
+
+Infraction commise Art. 57
+dans la gestion
+morale,
+d’une entreprise
+
 2
 
 La personne morale, la société ou le propriétaire de l’entreprise est
@@ -833,6 +825,9 @@ prescriptions légales et réglementaires en vigueur.
 
 Le jugement pénal fixe l’étendue de cette responsabilité.
 
+11
+
+132.0
 Communication
 des décisions
 
@@ -846,9 +841,6 @@ Si le service cantonal compétent ou la personne préposée au contrôle des
 habitants de la commune concernée en fait la demande, le dossier doit lui être
 soumis.
 
-11
-
-132.0
 CHAPITRE 5
 Dispositions transitoires et finales
 Dispositions
@@ -859,7 +851,7 @@ contrôle des habitants, du 3 février 1998, est réputé avoir satisfait aux
 obligations de la présente loi jusqu’à ce que se produise un fait qui, aux termes
 de cette dernière, l’oblige à une nouvelle annonce.
 
-Abrogation du droit Art. 60 La loi sur le contrôle des habitants (LCdH), du 3 février 19987), est
+Abrogation du droit Art. 60 La loi sur le contrôle des habitants (LCdH), du 3 février 19989), est
 antérieur
 abrogée.
 Promulgation
@@ -881,7 +873,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 9 décembre 2009.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2010.
 
-7)
+9)
 
 12
 
