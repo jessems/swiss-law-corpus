@@ -3,119 +3,19 @@ jurisdiction: "LU"
 number: "721"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/60494/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11447"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-721
-
-Titel
-
+Nr. 721
 Fischereiverordnung
-
-Abkürzung
-
-FiV
-
-Datum
-
-21. November 1997
-
-Inkrafttreten
-
-1. Januar 1998
-
-Fundstelle
-
-G 1997 423
-
-Änderungen
-
-Tabelle (19KB)
-
-Rechtstext
-
-HTML
-
-PDF (161KB)
-
-Tabelle der Änderungen der Fischereiverordnung vom 21. November 1997 (G 1997 423)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-23. 3. 04
-
-—
-
-G 2004 202
-
-Ingress, §§ 1–10, 12–14,
-17, 18, 20, 24, 25, 27–30,
-32–34
-§ 1a
-§ 35
-§7
-Titel vor § 6, §§ 6, 9, 12,
-13, 18, 20, 23, 24, 26, 32
-§ 13a
-
-geändert
-
-2.
-3.
-
-Änderung
-Änderung
-
-12. 12. 06
-9. 12. 08
-
-—
-—
-
-G 2006 451
-G 2008 442
-
-1
-
-eingefügt
-geändert
-aufgehoben
-geändert
-eingefügt
-
-SRL Nr. 721
-Fischereiverordnung
-vom 21. November 1997*
+vom 21. November 1997* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5a Absätze 1 und 2, 5b Absatz 4, 10 Absatz 5, 12 Absatz 4, 17 Absatz 3, 20 Absatz 1, 22, 29, 31 und 38 Absatz 1 des Fischereigesetzes vom
-30. Juni 19971,2
+30. Juni 19971, 2
 auf Antrag des Volkswirtschaftsdepartementes,
 beschliesst:
 
@@ -123,25 +23,24 @@ I. Allgemeine Bestimmungen
 §1
 
 Geltungsbereich
+Diese Verordnung gilt für den im Fischereigesetz vom 30. Juni 1997 3 umschriebenen
+Geltungsbereich. 4
 
 1
 
-Diese Verordnung gilt für den im Fischereigesetz vom 30. Juni 19973 umschriebenen
-Geltungsbereich.4
 2
-
 Vorbehalten bleiben die ergänzenden und abweichenden Bestimmungen in den interkantonalen Vereinbarungen über die Fischerei im Vierwaldstättersee, im Zugersee und
-im Hallwilersee5.
+im Hallwilersee 5.
 
 § 1a6
 
 Zuständige Behörden
+Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach
+dem Fischereigesetz.
 
 1
 
-Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach
-dem Fischereigesetz.
-* G 1997 423
+* G 1997 423; Abkürzung FiV
 1
 SRL Nr. 720
 2
@@ -174,10 +73,13 @@ II. Verpachtung der Fischereireviere
 Ausschreibungsverfahren
 Die Dienststelle Landwirtschaft und Wald schreibt die Fischereireviere unter Angabe
 der Steigerungs- und Pachtbedingungen vor jeder Neuverpachtung im Luzerner Kantonsblatt aus.
+
 1
 
 2
+
 Mit der Ausschreibung legt sie fest, bis zu welchem Termin die Pachtangebote einzureichen sind.
+
 3
 
 Die Pachtangebote müssen mindestens den Schatzungswert erreichen.
@@ -191,7 +93,7 @@ Versteigerung mit.
 
 Versteigerungsverfahren
 Für Versteigerungen sind die Steigerungsbedingungen der Dienststelle Landwirtschaft
-und Wald massgebend. Sie sind an der Versteigerungsverhandlung vorzulesen.9
+und Wald massgebend. Sie sind an der Versteigerungsverhandlung vorzulesen. 9
 1
 
 2
@@ -203,7 +105,8 @@ Mit dem Zuschlag ist der öffentlich-rechtliche Pachtvertrag abgeschlossen.
 
 4
 
-Wird kein oder kein genügendes Angebot eingereicht, kann die Dienststelle Landwirtschaft und Wald weitere Ausschreibungen und Versteigerungen anordnen. Für die bisherigen Pächterinnen und Pächter gilt das Vorrecht im Sinn von § 10 Absatz 2 des Fischereigesetzes in diesem Fall nicht mehr.10
+Wird kein oder kein genügendes Angebot eingereicht, kann die Dienststelle Landwirtschaft und Wald weitere Ausschreibungen und Versteigerungen anordnen. Für die bisherigen Pächterinnen und Pächter gilt das Vorrecht im Sinn von § 10 Absatz 2 des Fischereigesetzes in diesem Fall nicht mehr. 10
+
 5
 
 7
@@ -220,11 +123,11 @@ Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G
 
 Nr. 721
 
+3
+
 § 511
 
-3
 Freihändige Verpachtung
-
 Bewirbt sich nur eine Bewerbergruppe um die Pacht eines Fischereireviers, schliesst die
 Dienststelle Landwirtschaft und Wald mit ihr ohne Versteigerung einen schriftlichen
 Pachtvertrag über das betreffende Fischereirevier ab.
@@ -234,16 +137,16 @@ mit Fischen und Krebsen12
 § 613
 
 Sachkundenachweis
-
-1
-
 Die Anforderungen an Personen im Umgang mit Fischen und Krebsen richten sich
 nach Artikel 97 der Tierschutzverordnung vom 23. April 200814.
+1
+
 2
 
 Als Sachkundenachweis im Sinn von Artikel 5a der Verordnung zum Bundesgesetz
 über die Fischerei vom 24. November 199315 gilt das Schweizer Sportfischerbrevet.
 3
+
 Die Dienststelle Landwirtschaft und Wald entscheidet über die Gleichwertigkeit anderer Ausweise von Sportfischerinnen und -fischern sowie der Ausweise von anerkannten
 Fischereischulen für die Berufsfischerei.
 
@@ -254,15 +157,15 @@ IV. Ausübung der Fischerei
 §8
 
 Gemeinsame Bestimmungen
-
-1
-
 Ausweise enthalten die Personalien der Inhaberin oder des Inhabers sowie den Ort und
 die Dauer der Gültigkeit.
+1
+
 2
 
 Jahrespatente, Pachtkarten und Jahresgastkarten sind mit einer Fotografie der Inhaberin
 oder des Inhabers zu versehen.
+
 11
 
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
@@ -271,7 +174,7 @@ Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009
 14
 SR 455.1
 15
-SR 923.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+SR 923.01. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 16
 Aufgehoben durch Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009
 (G 2008 442).
@@ -289,12 +192,11 @@ Ausweise sind nicht übertragbar.
 Für die Ausstellung von Ausweisen über die Fischereiberechtigung werden folgende
 Bearbeitungsgebühren erhoben:
 a. 25 Franken bei der erstmaligen Abgabe,
-b. 15 Franken für die jährliche Erneuerung.17
+b. 15 Franken für die jährliche Erneuerung. 17
 
 § 918
 
 Ausweise für Pachtgewässer
-
 Es werden folgende Ausweise ausgestellt:
 a. Pachtkarte: wird an Pächterinnen und Pächter abgegeben,
 b. Gastkarte: wird an Gäste abgegeben und berechtigt diese während eines Jahres zur
@@ -350,11 +252,10 @@ Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G
 
 Nr. 721
 
-§ 11
-
 5
-Erhöhte Gebühr
 
+§ 11
+Erhöhte Gebühr
 Personen mit Wohnsitz ausserhalb des Kantons Luzern haben eine um 50 Prozent erhöhte Gebühr zu zahlen.
 
 2. Schutz und Nutzung der Fische und Krebse
@@ -380,7 +281,8 @@ f. Zander
 g. Nasen
 1. Januar bis 31. Dezember
 h. Krebse
-1. Oktober bis 15. Juli22
+1. Oktober bis 15. Juli 22
+
 1
 
 2
@@ -431,6 +333,7 @@ Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009
 2
 
 Nr. 721
+
 Für alle in Absatz 1 nicht genannten Fischarten besteht kein Fangmindestmass.
 
 3
@@ -451,7 +354,6 @@ Wald. Diese legt die Auflagen und Bedingungen fest.
 1
 
 Zeitliche Einschränkungen der Fischerei
-
 Das Fischen ist, ausgenommen die Berufsfischerei auf Seen, nachts nicht gestattet.
 
 2
@@ -468,16 +370,15 @@ Die Schleppangelfischerei ist nur bei Tageslicht gestattet.
 
 4
 
-Die Dienststelle Landwirtschaft und Wald kann in begründeten Fällen Ausnahmen bewilligen.25
+Die Dienststelle Landwirtschaft und Wald kann in begründeten Fällen Ausnahmen bewilligen. 25
 
 § 15
 
 Örtliche Einschränkungen der Fischerei
-
-1
-
 Während des Badebetriebs ist das Fischen im Radius von 100 Metern vor öffentlichen
 Badeanlagen verboten.
+1
+
 2
 
 Weitere örtliche Einschränkungen im Interesse des Natur- und Landschaftsschutzes
@@ -486,11 +387,10 @@ sowie des Schutzes von Lebensräumen bleiben vorbehalten.
 § 16
 
 Sempachersee
-
-1
-
 Sportfischerinnen und -fischer dürfen im Sempachersee pro Tag höchstens 15 Balchen
 fangen.
+1
+
 2
 Über dem «Balchenberg» im Sempachersee ist Sportfischerinnen und -fischern das Fischen in der Zeit vom 15. November bis 15. Januar verboten.
 
@@ -536,7 +436,6 @@ von Inhaberinnen und Inhabern mit einem Sachkundenachweis nach Artikel 5a der Ve
 § 19
 
 Erlaubte Hilfsgeräte
-
 Als Hilfsgeräte dürfen eingesetzt werden:
 a. der Feumer zur Anlandung von Fischen,
 b. elektronische Geräte zur Ortung von Fischen.
@@ -544,14 +443,9 @@ b. elektronische Geräte zur Ortung von Fischen.
 § 20
 
 Verbotene Fang- und Hilfsgeräte und Fangmethoden
-
-1
-
 In den §§ 17–19 nicht genannte Fang- und Hilfsgeräte und Fangmethoden dürfen nicht
 eingesetzt beziehungsweise angewendet werden.
-2
-
-…28
+1
 
 26
 27
@@ -560,17 +454,19 @@ Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G
 Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442).
 
 8
+2
 
 Nr. 721
+
+… 28
 
 § 21
 
 Vierwaldstätter-, Zuger- und Hallwilersee
-
+Für die Berufs- und die Sportfischerei im Vierwaldstätter-, im Zuger- und im Hallwilersee gelten für den Einsatz von Fang- und Hilfsgeräten sowie für die Anwendung von
+Fangmethoden die Bestimmungen der betreffenden interkantonalen Vereinbarungen 29.
 1
 
-Für die Berufs- und die Sportfischerei im Vierwaldstätter-, im Zuger- und im Hallwilersee gelten für den Einsatz von Fang- und Hilfsgeräten sowie für die Anwendung von
-Fangmethoden die Bestimmungen der betreffenden interkantonalen Vereinbarungen29.
 2
 
 In der Horwerbucht des Vierwaldstättersees ist die Schleppfischerei verboten.
@@ -579,7 +475,6 @@ In der Horwerbucht des Vierwaldstättersees ist die Schleppfischerei verboten.
 1
 
 Kontrolle der Fanggeräte
-
 Die Fischerinnen und Fischer haben ihre Fanggeräte zu überwachen.
 
 2
@@ -611,12 +506,12 @@ Fischen mit Köderfischen
 Es ist verboten, lebende Köderfische zu verwenden.
 
 2
+
 Die Verwendung toter Köderfische ist erlaubt. Diese müssen aus dem Gewässer stammen, in dem sie als Köder verwendet werden.
 
 § 2532
 
 Fang von Fischnährtieren
-
 Der gewerbsmässige Fang von Fischnährtieren bedarf einer Bewilligung der Dienststelle
 Landwirtschaft und Wald. Die Bewilligung kann erteilt werden, wenn die natürliche Lebensgemeinschaft im betroffenen Gewässer nicht beeinträchtigt wird.
 
@@ -634,11 +529,11 @@ Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G
 
 Nr. 721
 
+9
+
 § 2633
 
-9
 Zurückversetzen geschonter Fische
-
 Generell geschützte und während der Schonzeit gefangene Fische sowie Fische, die das
 Fangmindestmass nicht erreichen, sind mit aller Sorgfalt an Ort und Stelle in das Gewässer zurückzuversetzen, wenn sie als überlebensfähig beurteilt werden.
 
@@ -665,12 +560,13 @@ melden.
 Beiträge an Fisch- und Krebseinsätze
 Die Bewirtschaftungsbeiträge der Inhaberinnen und Inhaber von Sonderrechten richten
 sich nach der Fläche des Sonderrechts und dem Marktwert des durchschnittlichen Fischund Krebseinsatzes in das entsprechende Gewässer. Bewirtschaftungsbeiträge sind soweit als möglich in der Form von Fisch- und Krebseinsätzen zu leisten.
+
 1
 
 2
 
 Die Höhe der Bewirtschaftungsbeiträge wird bei jeder Verpachtung, mindestens aber
-alle acht Jahre, durch die Dienststelle Landwirtschaft und Wald festgelegt.36
+alle acht Jahre, durch die Dienststelle Landwirtschaft und Wald festgelegt. 36
 
 33
 
@@ -684,16 +580,16 @@ Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G
 
 10
 
+Nr. 721
+
 § 3037
 
-Nr. 721
 Sonderfänge
-
-1
-
 Mit der Bewilligung für Sonderfänge gemäss § 33 des Fischereigesetzes kann die
 Dienststelle Landwirtschaft und Wald die Verwendung von besonderen Fang- und
 Hilfsgeräten, wie namentlich engmaschigen Netzen, Garnen, Reusen und Elektrofanggeräten, erlauben. Die Bewilligung kann mit Auflagen und Bedingungen verbunden werden.
+1
+
 2
 
 Die Dienststelle kann für die Bestandeserhebungen Sonderfänge selber durchführen
@@ -703,14 +599,14 @@ VII. Fischereiaufsicht
 § 31
 
 Kantonale Fischereiaufseherinnen und -aufseher
-
-1
-
 Die kantonalen Fischereiaufseherinnen und -aufseher überwachen die Einhaltung der
 eidgenössischen und der kantonalen Vorschriften über die Fischerei.
+1
+
 2
 Bei begründetem Verdacht der Widerhandlung gegen fischereirechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen
-und alle ihnen bekannten Vergehen und Übertretungen dem Amtsstatthalteramt anzuzeigen.
+und alle ihnen bekannten Vergehen und Übertretungen den Strafverfolgungsbehörden
+anzuzeigen. 38
 3
 
 Sie weisen sich über ihre Berechtigung aus.
@@ -723,79 +619,85 @@ Die weiteren Befugnisse und Pflichten sind in den Stellenbeschreibungen festgeha
 
 Private Fischereiaufseherinnen und -aufseher
 Die Dienststelle Landwirtschaft und Wald genehmigt den Einsatz der privaten Fischereiaufseherinnen und -aufseher mit der Abgabe eines Ausweises. Pro Fischereirevier
-oder Sonderecht wird in der Regel der Einsatz von höchstens zwei Fischereiaufseherinnen oder -aufsehern genehmigt.38
+oder Sonderecht wird in der Regel der Einsatz von höchstens zwei Fischereiaufseherinnen oder -aufsehern genehmigt. 39
 1
 
 2
-Die privaten Fischereiaufseherinnen und -aufseher überwachen im betreffenden Fischereirevier oder in bezug auf das betreffende Sonderrecht die Einhaltung der eidgenössischen und der kantonalen Vorschriften über die Fischerei.
-3
-Bei begründetem Verdacht der Widerhandlung gegen fischereirechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen
-und alle ihnen bekannten Vergehen und Übertretungen dem Amtsstatthalteramt anzuzeigen.
-4
 
-Sie weisen sich über ihre Berechtigung aus.
+Die privaten Fischereiaufseherinnen und -aufseher überwachen im betreffenden Fischereirevier oder in bezug auf das betreffende Sonderrecht die Einhaltung der eidgenössischen und der kantonalen Vorschriften über die Fischerei.
 
 37
 38
+39
 
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 442).
 
 Nr. 721
 
-§ 3339
-
 11
-Aus- und Weiterbildung der Fischereiaufseherinnen und -aufseher
 
+3
+Bei begründetem Verdacht der Widerhandlung gegen fischereirechtliche Bestimmungen sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen
+und alle ihnen bekannten Vergehen und Übertretungen den Strafverfolgungsbehörden
+anzuzeigen. 40
+4
+
+Sie weisen sich über ihre Berechtigung aus.
+
+§ 3341
+
+Aus- und Weiterbildung der Fischereiaufseherinnen und -aufseher
 Die Aus- und Weiterbildung der kantonalen und der privaten Fischereiaufseherinnen
 und -aufseher richtet sich nach dem Aus- und Weiterbildungsprogramm der Dienststelle
 Landwirtschaft und Wald.
 
 VIII. Information und Beratung
-§ 3440
+§ 3442
 Die Dienststelle Landwirtschaft und Wald sorgt für die Information und Beratung der
 Behörden und der Öffentlichkeit über die Bedeutung und den Zustand der Fischgewässer.
 
 IX. Strafbestimmung
 § 35
-
 Übertretungen
-
 Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1,
 14, 15 Absatz 1, 16, 20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit
-Busse41 bestraft.
+Busse43 bestraft.
 
 X. Schlussbestimmungen
 § 36
 
 Aufhebung eines Erlasses
-Die Fischereiverordnung vom 10. Dezember 197942 wird aufgehoben.
+Die Fischereiverordnung vom 10. Dezember 197944 wird aufgehoben.
 
-§ 37
+40
 
-Inkrafttreten
-
-Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes43 am 1. Januar 1998
-in Kraft. Sie ist zu veröffentlichen.
-
-39
-
+Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+43
 Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451), wurde
 der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-42
+44
 G 1980 2 (SRL Nr. 721)
-43
-Vom Bund am 22. Januar 1998 genehmigt.
-40
 41
+42
 
 12
+
+Nr. 721
+
+§ 37
+Inkrafttreten
+Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes 45 am 1. Januar 1998
+in Kraft. Sie ist zu veröffentlichen.
+
 Luzern, 21. November 1997
 Im Namen des Regierungsrates
 Schultheiss: Brigitte Mürner
 Staatsschreiber: Viktor Baumeler
 
-Nr. 721
+45
+
+Vom Bund am 22. Januar 1998 genehmigt.
