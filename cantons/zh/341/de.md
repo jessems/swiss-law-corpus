@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "341"
 title: "Einführungsgesetz zum Opferhilfegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/126104/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/126107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22570"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zum Opferhilfegesetz (EG OHG)
 341
 
 Einführungsgesetz
-zum Opferhilfegesetz (EG OHG)5
+zum Opferhilfegesetz (EG OHG)6
 (vom 25. Juni 1995)1
 A. Beratung der Opfer von Straftaten
 § 1. 1 Private Organisationen oder Einrichtungen von Gemeinden Beratungsstellen
@@ -29,13 +29,12 @@ einem Bedürfnis entsprechen.
 messene Kostenanteile an die für die Erfüllung ihrer Aufgaben gemäss
 Opferhilfegesetz notwendigen Aufwendungen jeweils nach Genehmigung der Jahresrechnung und des Tätigkeitsberichts.
 2 Die zuständige Direktion setzt die Höhe der Kostenanteile im
-einzelnen fest. Sie kann Kostenvorschüsse gewähren, erstmals nach
+Einzelnen fest. Sie kann Kostenvorschüsse gewähren, erstmals nach
 Genehmigung der ersten Jahresrechnung.
 § 4. 1 Die anerkannten Beratungsstellen unterstehen der Aufsicht Aufsicht
 der zuständigen Direktion. Sie erteilen ihr die für eine sachgerechte
 Aufsicht erforderlichen Auskünfte.
-2 Sind die Voraussetzungen für eine Anerkennung nicht mehr
-gegeben, wird diese entzogen.
+2 Sind die Voraussetzungen für eine Anerkennung nicht mehr gegeben, wird diese entzogen.
 § 5. 1 Die vom Opfer einer Straftat angesprochene Beratungs- Zuständigkeit
 stelle ist zur Beratung und Hilfeleistung verpflichtet und bleibt dafür für die
 Hilfeleistung
@@ -45,11 +44,9 @@ nehmen will, an eine andere anerkannte Beratungsstelle verweisen,
 wenn dadurch bessere Hilfe geleistet werden kann. Sie bleibt jedoch
 für die Beratung und Hilfeleistung verantwortlich, bis die neue Stelle
 den Fall übernimmt.
-3 Die Beratungsstellen führen ein Register der Personen, die
-materielle Hilfe in Anspruch nehmen. Sie geben anderen anerkannten
-Beratungsstellen auf Anfrage darüber Auskunft, ob eine Person
-materielle Hilfe erhalten hat.
-1. 1. 08 - 59
+3 Die Beratungsstellen führen ein Register der Personen, die materielle Hilfe in Anspruch nehmen. Sie geben anderen anerkannten
+Beratungsstellen auf Anfrage darüber Auskunft, ob eine Person materielle Hilfe erhalten hat.
+1. 1. 11 - 71
 
 1
 
@@ -65,7 +62,7 @@ Beratungsstellen
 den anerkannten Beratungsstellen Einsicht in die Akten des Verfahrens,
 in dem das Opfer einer Straftat, das ihre Hilfe in Anspruch nimmt, als
 geschädigte Person auftritt. Das Akteneinsichtsrecht darf nur insoweit
-verweigert werden, als dies gemäss Strafprozessordnung auch gegenüber der geschädigten Person selbst zulässig wäre.
+verweigert werden, als dies gemäss Strafprozessordnung3 auch gegenüber der geschädigten Person selbst zulässig wäre.
 
 Ausbildung des
 Personals der
@@ -82,7 +79,7 @@ Opferhilfestelle
 Höhe von Entschädigung und Genugtuung im Sinne des Opferhilfegesetzes fest und richtet diese aus. Sie richtet sich dabei nach der
 Gerichtspraxis.
 3 Das Personal der kantonalen Opferhilfestelle unterliegt nicht der
-Anzeigepflicht gemäss § 21 StPO2.
+Anzeigepflicht gemäss § 167 GOG2.7
 4 Der Regierungsrat erlässt eine Verordnung über Unterstellung
 und Verfahren der Opferhilfestelle.
 
@@ -106,7 +103,7 @@ wirtschaftliche Lage bringen würde.
 Berechnung der
 Entschädigung
 
-§ 11.5 1 Die Entschädigung richtet sich nach dem Schaden und
+§ 11.6 1 Die Entschädigung richtet sich nach dem Schaden und
 den wirtschaftlichen Verhältnissen des Opfers.
 2 Bei der Bestimmung der anrechenbaren Einnahmen des Opfers
 werden Einkommen und Vermögen der Person, welche die Straftat
@@ -152,7 +149,7 @@ Opferhilfestelle über Entschädigung und Genugtuung sowie über die
 Soforthilfe und die Übernahme weiterer Kosten innert 30 Tagen ab
 Zustellung des begründeten Entscheids Beschwerde an das Sozialversicherungsgericht erheben.
 
-1. 1. 08 - 59
+1. 1. 11 - 71
 
 3
 
@@ -161,7 +158,7 @@ Zustellung des begründeten Entscheids Beschwerde an das Sozialversicherungsgeri
 Einführungsgesetz zum Opferhilfegesetz (EG OHG)
 
 D. Änderung bisherigen Rechts
-§ 17. Die nachstehenden Gesetze werden wie folgt geändert: . . .3
+§ 17. Die nachstehenden Gesetze werden wie folgt geändert: . . .4
 
 E. Schlussbestimmungen
 Vorläufige
@@ -172,21 +169,25 @@ Anpassung
 Übergangsbestimmungen
 
 § 19. Die Bestimmungen über die Beschwerde an das Sozialversicherungsgericht (§ 16) sowie über den Rekurs an eine gerichtliche
-Instanz bei Einstellung oder Nichtanhandnahme von Strafuntersuchungen (§ 402 StPO)2 finden auch auf Rechtsmittelverfahren Anwendung,
+Instanz bei Einstellung oder Nichtanhandnahme von Strafuntersuchungen (§ 402 StPO) finden auch auf Rechtsmittelverfahren Anwendung,
 die bei Inkrafttreten bereits hängig sind.
 
 Inkrafttreten
 
-§ 20. Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.4
+§ 20. Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.5
 
 1
 
 OS 53, 225.
-LS 321.
-3 Text siehe OS 53, 225.
-4 In Kraft seit 1. Januar 1996 (OS 53, 251).
-5 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+LS 211.1.
+3 SR 312.0.
+4 Text siehe OS 53, 225.
+5 In Kraft seit 1. Januar 1996 (OS 53, 251).
+6 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
+7 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
 2
 
 4
