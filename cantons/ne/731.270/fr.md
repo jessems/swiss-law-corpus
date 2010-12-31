@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270"
 title: "Loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/59920/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11344"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'approvisionnement en énergie électrique (LAEE)
 
 Etat au
 er
-1 décembre 2009
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition la commission "Approvisionnement électrique", du 25 mai
@@ -67,7 +67,6 @@ d'approvisionnement pour la mise en oeuvre de la présente loi.
 
 Sur requête, les entreprises d'approvisionnement fournissent notamment les
 renseignements et les documents nécessaires.
-
 3
 
 Les entreprises d'approvisionnement planifient le développement de leurs
@@ -77,7 +76,7 @@ o
 
 FO 2004 N 70
 1)
-Teneur selon L du 29 septembre 2009 (FO 2009 N° 41 )
+Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
 
 1
 
@@ -92,7 +91,6 @@ ses dispositions d'exécution. Il est l'autorité de surveillance.
 
 Le service désigné par le Conseil d'Etat (ci-après: le service) est l'organe
 d'exécution du département; il statue en cas de litiges.
-
 3
 
 Le service peut percevoir des émoluments pour ses activités.
@@ -125,17 +123,14 @@ Les réseaux de distribution ainsi que l'approvisionnement doivent être sûrs,
 fiables, performants et économiques. Les entreprises d'approvisionnement
 doivent en particulier disposer de réserves de production ou d’acquisition leur
 permettant de garantir la sécurité de l'approvisionnement.
-
 3
 
 Les différences de tarifs entre les entreprises d'approvisionnement ne doivent
 pas être excessives.
-
 4
 
 Les tarifs des entreprises d'approvisionnement doivent évoluer dans le sens
 d'un rapprochement avec la moyenne suisse.
-
 Attribution des
 aires de desserte
 
@@ -148,12 +143,10 @@ Les limites des aires de desserte coïncident en principe avec des limites
 politiques communales et tiennent compte des réseaux de distribution
 existants. Elles sont répertoriées dans un document régulièrement mis à jour
 par le service.
-
 3
 
 L’attribution d’une aire de desserte est assortie d’un mandat de prestations et
 confère le droit exclusif de l'approvisionnement au consommateur final.
-
 Obligation
 d’approvisionnement et
 contribution
@@ -166,18 +159,15 @@ obligations réglementaires et contractuelles.
 
 Les entreprises d'approvisionnement peuvent percevoir une contribution
 d’équipement pour les nouveaux systèmes d'approvisionnement.
-
 3
 
 Une entreprise d'approvisionnement peut convenir avec une autre entreprise
 d'approvisionnement de l'approvisionnement de consommateurs finaux situés
 sur sa propre aire de desserte.
-
 4
 
 Les situations particulières existant à l’entrée en vigueur de la présente loi et
 qui ont fait l’objet d’une convention sont maintenues.
-
 Energies
 renouvelables
 
@@ -207,7 +197,6 @@ d’entreprises d’approvisionnement en énergie électrique, sont tenues de
 prendre toutes les dispositions nécessaires pour faire respecter cette
 restriction de transfert en cas de vente par la personne morale elle-même des
 actions en cause.
-
 3
 
 Il en est de même si la somme des actions d’entreprises d’approvisionnement
@@ -219,10 +208,10 @@ CHAPITRE 44)
 Voies de recours et dispositions finales
 Voie de recours
 
-Art. 10 Les décisions du service sont susceptibles d'un recours auprès du
-département, celles du département auprès du Tribunal administratif,
+Art. 105) Les décisions du service sont susceptibles d'un recours auprès du
+département, celles du département auprès du Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19795).
+du 27 juin 19796).
 
 Référendum
 facultatif
@@ -249,10 +238,13 @@ est immédiate.
 3)
 4)
 5)
+6)
 
-Teneur selon L du 29 septembre 2009 (FO 2009 N° 41 )
-Introduit par L du 29 septembre 2009 (FO 2009 N° 4 1)
-Teneur selon L du 29 septembre 2009 (FO 2009 N° 41 )
+Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
+Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
+Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 RSN 152.130
 
 3
