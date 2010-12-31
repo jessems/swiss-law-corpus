@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.410"
 title: "Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches"
 lang: "de"
-version: "1978-09-14"
-source: "https://www.lexfind.ch/tolv/85636/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85638/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17411"
 format: "pdf-layout"
 ---
@@ -191,11 +191,11 @@ Grundbuchliche Verfügungen, welche im Zusammenhang mit der Bereinigung getroffe
 - a) dem Grundeigentümer, der den Bestand eines im kantonalen Grundbuch eingetragenen Rechtes bestreitet oder den Bestand eines bisher nicht eingetragenen oder von der bisherigen Eintragung abweichenden Rechtes behauptet;
 - b) in allen andern Fällen dem Berechtigten. Ist der Berechtigte nicht bekannt, so wird er durch Veröffentlichung im Amtsblatt unter Androhung des Rechtsverlustes zur Klage aufgefordert.
 
-###### § 23 d) Zuständigkeit
+###### § 23[^6] d) Zuständigkeit
 
-<sup>1</sup> Die Klage ist unter Umgehung des Vermittlers bei dem nach der Zivilprozessordnung zuständigen Gericht anhängig zu machen.
+<sup>1</sup> Die Klage ist bei dem nach der Schweizerischen Zivilprozessordnung zuständigen Gericht anhängig zu machen.
 
-<sup>2</sup> Klagen nach Art. 976 Abs. 2 und 3 sowie Art. 977 Abs. 1 ZGB sind vom Einzelrichter im summarischen Verfahren zu beurteilen.
+<sup>2</sup> …
 
 <sup>3</sup> Die richterlichen Behörden teilen dem Grundbuchverwalter die Klageeinreichung und deren Erledigung von Amtes wegen mit.
 
@@ -313,13 +313,15 @@ Gehören die primär und subsidiär haftenden Grundstücke dem gleichen Eigentü
 
 <sup>3</sup> Die Überlangungen sind in jedem Falle zu löschen.
 
-###### § 44 3. Aufhebung von Pfandrechten mit verschiedenem Pfandhaftumfang
+###### § 44 3. Aufhebung von Pfandrechten mit verschiedenem
+
+Pfandhaftumfang
 
 <sup>1</sup> Gesamtpfandrechte mit unterschiedlichem Pfandhaftumfang sind nach Möglichkeit auf alle mitverpfändeten Grundstücke auszudehnen oder es ist die Pfandsumme aufzuteilen und bei landwirtschaftlichen Grundstücken nach Massgabe des Schätzungswertes, bei andern Grundstücken nach Massgabe des Steuerwertes auf die einzelnen Grundstücke zu verlegen, unter tunlicher Wahrung des Ranges.
 
 <sup>2</sup> Der Schuldner ist befugt, bei Weigerung des Gläubigers das Pfandrecht mit einer Kündigungsfrist von drei Monaten abzulösen.
 
-###### § 45[^6] 4. Umwandlung altrechtlicher Pfandrechte
+###### § 45[^7] 4. Umwandlung altrechtlicher Pfandrechte
 
 Der Grundbuchverwalter hat bei den Beteiligten dahin zu wirken, dass altrechtliche Pfandtitel in Titel des neuen Rechtes umgewandelt werden.
 
@@ -343,7 +345,7 @@ Der Antrag auf Kraftloserklärung von Pfandtiteln im Sinne der Art. 870 und 871 
 
 ## 1. Bestandteile des Grundbuches
 
-###### § 49[^7] 1. Anlage des Hauptbuches – a) Grundsatz
+###### § 49[^8] 1. Anlage des Hauptbuches – a) Grundsatz
 
 <sup>1</sup> Die bestehenden Hauptbücher werden in Buchform geführt.
 
@@ -371,7 +373,7 @@ Mit eigener Numerierung und in separaten Bänden werden für den ganzen Grundbuc
 
 In der Rubrik «alte Nummern» des Hauptbuchblattes wird die bisherige Nummer des kantonalen Grundbuches oder Bereinigungsblattes eingetragen.
 
-###### § 54[^8] f) Schatzungen
+###### § 54[^9] f) Schatzungen
 
 Die Schatzungskolonnen des Hauptbuchblattes werden wie folgt verwendet:
 
@@ -410,13 +412,13 @@ Grundstücke von Bund, Kanton, Bezirken und Gemeinden werden in das Grundbuch au
 
 <sup>2</sup> Die für diese Grundstücke anzulegenden Hauptbuchblätter sind mit der Bezeichnung «Eisenbahngrundstück» zu versehen.
 
-<sup>3</sup> Die Eintragung von Pfandrechten auf den Blättern von Eisenbahngrundstükken, für welche das Bundesrecht ein besonderes Pfandbuch vorsieht, ist unzulässig. Die Pfandrechtskolonne des Hauptbuchblattes ist mit einem entsprechenden Vermerk zu sperren.
+<sup>3</sup> Die Eintragung von Pfandrechten auf den Blättern von Eisenbahngrundstücken, für welche das Bundesrecht ein besonderes Pfandbuch vorsieht, ist unzulässig. Die Pfandrechtskolonne des Hauptbuchblattes ist mit einem entsprechenden Vermerk zu sperren.
 
 ###### § 60 3. Korporationsgrundstücke
 
 Das Grundbuchrecht des Zivilgesetzbuches findet auf Grundstücke von Korporationen, welche dem kantonalen Recht unterstehen, Anwendung.
 
-###### § 61[^9]
+###### § 61[^10]
 
 ## 3. Anmerkungen
 
@@ -444,7 +446,7 @@ Anmerkungsfähig sind öffentlichrechtliche Sondernutzungsrechte und dgl. an öf
 
 <sup>3</sup> Innert 4 Wochen von der Publikation an kann jedermann, der ein Interesse glaubhaft macht, Einsprache erheben. Mit der Einsprache kann nur geltend gemacht werden, dass Übertragungen aus dem kantonalen Grundbuch oder den Bereinigungsblättern in das eidgenössische Grundbuch unrichtig oder lückenhaft vorgenommen wurden. Die Anmeldung neuer Rechte oder Lasten ist ausgeschlossen.
 
-###### § 66[^10] 2. Verfügung des Kantonsgerichtes
+###### § 66[^11] 2. Verfügung des Kantonsgerichtes
 
 <sup>1</sup> Nach Abschluss des Einspracheverfahrens überprüft der Grundbuchinspektor Hauptbuch und Hilfsregister und beantragt dem Kantonsgericht die Inkraftsetzung des Grundbuches. Er unterzeichnet neben dem Grundbuchverwalter die im Zusammenhang mit der Einführung des eidgenössischen Grundbuches ausgefertigten Schuldbriefe und Gülten.
 
@@ -460,11 +462,11 @@ Anmerkungsfähig sind öffentlichrechtliche Sondernutzungsrechte und dgl. an öf
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 68[^11]
+###### § 68[^12]
 
-###### § 69[^12]
+###### § 69[^13]
 
-###### § 70[^13]
+###### § 70[^14]
 
 ###### § 71 3. Gebührentarif
 
@@ -472,18 +474,20 @@ Der Regierungsrat setzt die Gebühren fest, welche der Grundbuchverwalter für d
 
 ###### § 72 4. Vollzug
 
-Der Regierungsrat ist mit dem Vollzug beauftragt.
+Der Regierungsrat ist mit dem Vollzug beauftragt.[^15]
 
-[^1]: GS 14-82 mit Abänderungen vom 13. April 1967 (GS 15-386), vom 4, Dezember 1970 (GS 15-822), vom 13. Januar 1972 (GS 16-112) und vom 14. September 1978 (EG zum ZGB, GS 17-96).
+[^1]: GS 14-82 mit Änderungen vom 13. April 1967 (GS 15-386), vom 4. Dezember 1970 (GS 15-822), vom 13. Januar 1972 (GS 16-112), vom 14. September 1978 (EG zum ZGB, GS 17-96) und vom 18. November 2009 (Justizverordnung, GS 22-82s).
 [^2]: Vom Bundesrat genehmigt am 11. Juli 1958.
 [^3]: GS 13-626.
 [^4]: Fassung vom 4. Dezember 1970.
 [^5]: Abs. 2 in der Fassung vom 14. September 1978.
-[^6]: Abs. 3 in der Fassung vom 14. September 1978.
-[^7]: Fassung vom 13. Januar 1972.
-[^8]: Buchstabe b in der Fassung vom 14. September 1978.
-[^9]: Aufgehoben am 14. September 1978.
-[^10]: Abs. 1 in der Fassung vom 13. April 1967.
-[^11]: Aufgehoben am 14. September 1978.
+[^6]: Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 18. November 2009.
+[^7]: Abs. 3 in der Fassung vom 14. September 1978.
+[^8]: Fassung vom 13. Januar 1972.
+[^9]: Buchstabe b in der Fassung vom 14. September 1978.
+[^10]: Aufgehoben am 14. September 1978.
+[^11]: Abs. 1 in der Fassung vom 13. April 1967.
 [^12]: Aufgehoben am 14. September 1978.
 [^13]: Aufgehoben am 14. September 1978.
+[^14]: Aufgehoben am 14. September 1978.
+[^15]: Änderung vom 18. November 2009 ist am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
