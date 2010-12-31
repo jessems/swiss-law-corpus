@@ -1,753 +1,777 @@
 ---
 jurisdiction: "BE"
 number: "162.621"
-title: "Geschäftsreglement des Verwaltungsgerichts des Kantons Bern"
+title: "Organisationsreglement des Verwaltungsgerichts"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123701/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22255"
 format: "pdf"
 ---
 
 162.621
-6. November 2003
+22. September 2010
 
-Geschäftsreglement
-des Verwaltungsgerichts des Kantons Bern
-Das Verwaltungsgericht,
-in Ausführung von Artikel 129 Absatz 2 Buchstabe f des Gesetzes über die Verwaltungsrechtspflege vom
-23. Mai 1989 [BSG 155.21] (VRPG) sowie Artikel 33 und 36 Absatz 3 des Gesetzes vom 2. November
-1993 über die Information der Bevölkerung [BSG 107.1] (IG),
+Organisationsreglement des Verwaltungsgerichts (OrR VG)
+Das Verwaltungsgericht des Kantons Bern,
+in Ausführung von Artikel 12 und Artikel 51 Absatz 2 Buchstabe b des Gesetzes vom 11. Juni 2009 über
+die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG) [BSG 161.1] und von Artikel
+36 Absatz 3 des Gesetzes vom 2. November 1993 über die Information der Bevölkerung
+(Informationsgesetz, IG) [BSG 107.1],
 beschliesst:
-I. Allgemeines
+1. Stellung und Führung
 Art. 1
-Plenum
-1 Das Plenum des Verwaltungsgerichts urteilt als Spruchbehörde (Art. 124 VRPG) und erledigt die ihm
+1 Das Verwaltungsgericht ist in der Rechtsprechung unabhängig und nur dem Recht verpflichtet.
+2 Im Rahmen der gesetzlichen Vorgaben und unter Vorbehalt der Aufgaben und Befugnisse der
 
-durch Art. 120 Abs. 4 und Art. 129 VRPG [BSG 155.21] übertragenen Geschäfte der Gerichtsverwaltung.
-2 Es ist ferner zuständig für
+Justizleitung verwaltet es sich selbst. Dabei beachten seine Leitungsorgane sinngemäss die Grundsätze
+der Führungs-, Leistungs- und Kostenorientierung gemäss Artikel 3 Absatz 2, 4 und 5 des Gesetzes vom
+26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG) [BSG 620.0].
+3 Wo es sinnvoll erscheint, arbeiten die Leitungsorgane des Verwaltungsgerichts mit denjenigen des
 
-a
+Obergerichts und der Generalstaatsanwaltschaft zusammen.
+4 Das Verwaltungsgericht bekennt sich gegen innen und aussen zum Grundsatz der Transparenz und
 
-die Wahl der Präsidentin oder des Präsidenten der Bibliotheks- und der Informatikkommission
-sowie allfälliger weiterer von ihm geschaffener ständiger Kommissionen; die Wahl erfolgt für die
-Dauer von drei Jahren, eine anschliessende Wiederwahl ist möglich;
-
-b
-
-den Beschluss betreffend die über den Einzelfall hinausgehende Aushilfe von Gerichtsmitgliedern
-an anderen Abteilungen;
-
-c
-
-Stellungnahmen zuhanden der Justizkommission betreffend Wahlen und Wiederwahlen.
-
-3 Die Präsidentin oder der Präsident des Verwaltungsgerichts beruft das Plenum nach Bedarf ein oder
-
-wenn es eine Abteilung oder ein Drittel aller Mitglieder verlangt. Die von der Justizkommission ernannten
-ausserordentlichen Ersatzmitglieder im Sinne von Art. 120 Abs. 6 Satz 1 VRPG gehören dem Plenum an.
+zum Recht auf Information, unter Beachtung des Amtsgeheimnisses und des Datenschutzes.
+2. Organe der Gerichtsleitung
+2.1 Präsidium
 Art. 2
-Präsidentin/Präsident des Verwaltungsgerichts
-1 Die Präsidentin oder der Präsident des Verwaltungsgerichts steht dem Plenum und der
-
-Verwaltungskommission vor und vertritt das Gericht nach aussen.
-2 Sie oder er erledigt die ihr oder ihm durch Gesetz oder Reglement übertragenen Aufgaben.
-3 Sie oder er ist insbesondere zuständig für
+Präsidentin oder Präsident
+1 Die Präsidentin oder der Präsident des Verwaltungsgerichts
 
 a
 
-das Bezeichnen eines ausserordentlichen Ersatzmitglieds in Einzelfällen (Art. 120 Abs. 6 Satz 2
-VRPG [BSG 155.21]);
+nimmt die Aufgaben gemäss Artikel 50 GSOG [BSG 161.1] wahr,
 
 b
 
-die Entgegennahme der schriftlichen Beendigungserklärung betreffend das Anstellungsverhältnis
-der Gerichtsschreiberin oder des Gerichtsschreibers, der Kammerschreiberinnen und
-Kammerschreiber sowie des Kanzleipersonals;
+vertritt das Verwaltungsgericht und die Verwaltungsgerichtsbarkeit nach aussen,
 
 c
 
-das Verfassen des Geschäftsberichts;
+vertritt die Verwaltungsgerichtsbarkeit in der Justizleitung,
 
 d
 
-das Erstatten von Vernehmlassungen zu gesetzgeberischen Vorlagen, gestützt auf einen Antrag
-der von der Sache her interessierten Abteilungen.
-
-4 Sie oder er entscheidet über Ausgaben bis zu einer Höhe von Fr. 10'000.-- in eigener Kompetenz.
-5 Sie oder er ist mit Rücksicht auf die Präsidialaufgaben von den Abteilungsgeschäften angemessen zu
-
-entlasten.
-Art. 3
-Vizepräsidentin/Vizepräsident
-1 Das Plenum wählt aus der Mitte der Richterinnen oder Richter eine Vizepräsidentin oder einen
-
-Vizepräsidenten für eine Amtsdauer von drei Jahren.
-
-2 Die Vizepräsidentin oder der Vizepräsident vertritt die Präsidentin oder den Präsidenten des
-
-Verwaltungsgerichts.
-3 Die Wiederwahl als Vizepräsidentin oder Vizepräsident unmittelbar nach Ablauf einer vollen Amtsdauer
-
-von drei Jahren ist in der Regel unzulässig.
-Art. 4
-Verwaltungskommission
-1 Die Verwaltungskommission hält ihre Sitzungen auf Einladung der Verwaltungsgerichtspräsidentin oder
-
-des Verwaltungsgerichtspräsidenten ab; jedes Mitglied der Kommission kann die Einberufung einer
-Sitzung verlangen.
-2 Bei Abwesenheit einzelner Mitglieder nehmen deren ordentliche Stellvertreterinnen oder Stellvertreter
-
-die entsprechenden Aufgaben wahr.
-3 Die Verwaltungskommission kann die Vorbereitung von Geschäften in ihrem Zuständigkeitsbereich an
-
-Spezialkommissionen übertragen.
-4 Die Verwaltungskommission ist insbesondere zuständig für
-
-a
-
-die Wahl der Stellvertreterin oder des Stellvertreters der Gerichtsschreiberin oder des
-Gerichtsschreibers;
-
-b
-
-die Ernennung des Kanzleipersonals;
-
-c
-
-die Wahl der Mitglieder der Bibliotheks- und der Informatikkommission sowie allfälliger weiterer
-vom Plenum eingesetzter Kommissionen;
-
-d
-
-die Zuteilung der Anzahl Kammerschreiber- und Kanzleipersonalstellen an die Abteilungen;
+führt die Generalsekretärin oder den Generalsekretär sowie die Leiterin oder den Leiter des
+Controllings,
 
 e
 
-die Budgetierung und Kreditverwendung; vorbehalten bleiben Artikel 2 Absatz 4, Artikel 5 Absatz
-2; Artikel 6 Absatz 2 und Artikel 7 Absatz 3; [Fassung vom 9. 11. 2006]
+beruft die Sitzungen des Plenums und der Geschäftsleitung ein und leitet sie.
+
+2 Sie oder er kann von den Abteilungspräsidentinnen und Abteilungspräsidenten Berichte einfordern und
+
+ihnen in betrieblichen Belangen Weisungen erteilen.
+3 Sie oder er erstattet dem Plenum jährlich Bericht über ihre oder seine Tätigkeit.
+4 Sie oder er wird im Umfang ihrer oder seiner Leitungsfunktionen von den Aufgaben in der
+
+Rechtsprechung entlastet.
+Art. 3
+Vizepräsidentin oder Vizepräsident
+1 Die Vizepräsidentin oder der Vizepräsident des Verwaltungsgerichts vertritt und unterstützt die
+
+Präsidentin oder den Präsidenten bei der Aufgabenerfüllung.
+2 Sie oder er wird im Umfang ihrer oder seiner Leitungsfunktionen von den Aufgaben in der
+
+Rechtsprechung entlastet.
+2.2 Plenum
+
+Art. 4
+Aufgaben
+1 Das Plenum nimmt die Aufgaben gemäss Artikel 51 Absatz 2 GSOG [BSG 161.1] wahr.
+2 Es legt für die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten des
+
+Verwaltungsgerichts die Entlastung von den Aufgaben in der Rechtsprechung fest.
+3 Es stellt der Justizkommission des Grossen Rates Antrag auf Einleitung des Abberufungsverfahrens für
+
+Mitglieder des Verwaltungsgerichts.
+Art. 5
+Einberufung
+1 Das Plenum wird von der Präsidentin oder vom Präsidenten einberufen.
+2 Die Einberufung können ausserdem verlangen
+
+a
+
+die Geschäftsleitung,
+
+b
+
+eine Abteilung,
+
+c
+
+mindestens sechs Gerichtsmitglieder.
+
+3 Die Gerichtsmitglieder werden schriftlich zu den Sitzungen eingeladen.
+4 Die Einladung mit der Traktandenliste ist in der Regel mindestens fünf Kalendertage vor dem
+
+Sitzungstag zuzustellen. Allfällige Unterlagen sind der Einladung beizufügen oder zur Einsicht aufzulegen.
+Art. 6
+Wahlvorschläge
+1 Der Vorschlag an den Grossen Rat betreffend die Wahl der Präsidentin oder des Präsidenten des
+
+Verwaltungsgerichts setzt in der Regel voraus, dass die betreffende Person die Funktion der
+Abteilungspräsidentin oder des Abteilungspräsidenten ausgeübt hat.
+2 Das Verfahren richtet sich nach Artikel 7 dieses Reglements.
+
+Art. 7
+Wahlverfahren
+1 Das Plenum nimmt seine Wahlen nach Massgabe von Artikel 58 GSOG [BSG 161.1] vor.
+2 Werden mehrere Wahlvorschläge eingereicht, erfolgt die Wahl geheim.
+3 Stimmenthaltungen, leere oder ungültige Stimmen werden zur Bestimmung des absoluten Mehrs nicht
+
+gezählt.
+4 Erreicht niemand das absolute Mehr, so scheidet nach jedem Wahlgang die Kandidatin oder der
+
+Kandidat mit der geringsten Stimmenzahl aus.
+5 Bei Stimmengleichheit im letzten Wahlgang entscheidet das Los.
+
+Art. 8
+Beschlussfassung
+1 Das Plenum fasst seine Beschlüsse nach Massgabe von Artikel 58 GSOG.
+2 Stimmenthaltungen, leere oder ungültige Stimmen werden zur Bestimmung des absoluten Mehrs nicht
+
+gezählt.
+3 Über die Anwendung des Zirkulationsverfahrens entscheidet die Präsidentin oder der Präsident. Die
+
+Beschlussfassung auf dem Zirkulationsweg ist ausgeschlossen, wenn eine Abteilung oder mindestens
+sechs Mitglieder des Gesamtgerichts die Diskussion eines Geschäftes verlangen.
+4 Für die Anstellung der Generalsekretärin oder des Generalsekretärs erarbeitet die Geschäftsleitung
+
+einen Vorschlag zuhanden des Plenums. Dieses entscheidet über Annahme oder Ablehnung des
+Vorschlags.
+2.3 Geschäftsleitung
+Art. 9
+
+Aufgaben
+1 Die Geschäftsleitung ist verantwortlich für die Gerichtsverwaltung und zuständig für alle
+
+Angelegenheiten, die nicht einem andern Organ zugewiesen sind, insbesondere für die Geschäfte gemäss
+Artikel 52 Absatz 2 GSOG. Weiter obliegen ihr:
+a
+
+die Bewilligung von Nebenbeschäftigungen und öffentlichen Ämtern des Personals des
+Verwaltungsgerichts sowie der Mitglieder der beaufsichtigten Gerichtsbehörden,
+
+b
+
+die Antragstellung an die Justizleitung zur Bewilligung der Ausübung von Nebenbeschäftigungen
+und öffentlichen Ämtern der Mitglieder des Verwaltungsgerichts,
+
+c
+
+der Entscheid oder Antrag im Verfahren betreffend abteilungsübergreifende Unterstützung,
+
+d
+
+der Erlass von Weisungen und Kreisschreiben und die Kontrolle der Umsetzung,
+
+e
+
+die Verabschiedung der Strategie des Verwaltungsgerichts und des Konzepts über die Aufsicht
+und das Controlling zuhanden des Plenums,
 
 f
 
-die Zuweisung der Sitzungszimmer, der Kanzleien und der Büros;
+die Festlegung der Grundsätze betreffend Registratur, Dossierführung und Archivierung,
 
 g
 
-die Ausstattung der Räume;
+die Gewährleistung einer den Bedürfnissen angepassten Weiterbildung,
 
 h
 
-die Organisation der Parkplatzbenützung;
+die Antragstellung an die Justizkommission des Grossen Rates auf Einleitung des
+Abberufungsverfahrens für Mitglieder der beaufsichtigten Gerichtsbehörden,
 
 i
 
-die Festlegung der Entschädigung für die Benützung von Sitzungszimmern durch Dritte;
-
-j
-
-den Antrag zur Wahl eines ausserordentlichen Ersatzmitglieds im Sinne von Artikel 120 Absatz 6
-Satz 1 VRPG [BSG 155.21] zuhanden der Justizkommission auf Vorschlag der Abteilung;
+die Verabschiedung eines Sicherheitskonzepts und der Hausordnung,
 
 k
 
-Entscheide über wesentliche Änderungen des Internetauftritts des Gerichts;
+die Erteilung, Aufhebung und Entziehung der Akkreditierung von Medienschaffenden.
+
+2 Sie kann die Vorbereitung von Geschäften und den Vollzug von Beschlüssen an das Generalsekretariat
+
+oder an besondere Kommissionen übertragen.
+Art. 10
+Einberufung und Abstimmung
+1 Die Präsidentin oder der Präsident des Verwaltungsgerichts beruft die Sitzungen der Geschäftsleitung
+
+ein und leitet sie.
+2 Jedes Mitglied der Geschäftsleitung kann beim Präsidium die Einberufung einer Sitzung oder die
+
+Traktandierung eines Geschäfts verlangen.
+3 Die Mitglieder werden zu den Sitzungen schriftlich und unter Angabe der Traktanden eingeladen.
+
+Allfällige Unterlagen werden der Einladung beigelegt oder zur Einsicht aufgelegt.
+4 Zu den Sitzungen der Geschäftsleitung können bei Bedarf weitere interne oder externe Personen mit
+
+beratender Stimme beigezogen werden.
+5 Die Geschäftsleitung trifft ihre Entscheide, Beschlüsse und Wahlen nach Massgabe von Artikel 58
+
+GSOG. Die Artikel 7 und 8 dieses Reglements sind sinngemäss anwendbar.
+2.4 Generalsekretariat
+Art. 11
+Aufgaben
+1 Die Generalsekretärin oder der Generalsekretär organisiert und leitet das Generalsekretariat.
+2 Sie oder er unterstützt mit ihren oder seinen Mitarbeiterinnen und Mitarbeitern die übrigen Organe der
+
+Gerichtsleitung bei der Aufgabenerfüllung. Sie oder er bereitet die Geschäfte des Präsidiums, des
+Plenums und der Geschäftsleitung vor und setzt deren Beschlüsse um.
+3 Sie oder er ist im Rahmen der Vorgaben der Stabsstelle für Ressourcen der Justizleitung verantwortlich
+
+für das Personal, die Personalentwicklung, das Finanz- und Rechnungswesen, die Infrastruktur sowie die
+Sicherheit in der Verwaltungsgerichtsbarkeit.
+4 Sie oder er
+
+a
+
+erledigt das administrative Tagesgeschäft der übrigen Organe der Gerichtsleitung und führt deren
+Sekretariat,
+
+b
+
+ist verantwortlich für das Protokoll der Sitzungen des Plenums und der Geschäftsleitung,
+
+c
+
+koordiniert die Berichterstattung der Verwaltungsgerichtsbarkeit,
+
+d
+
+erstellt den Geschäftsbericht des Verwaltungsgerichts,
+
+e
+
+erarbeitet die Vernehmlassungen, Mitberichte und Stellungnahmen des Verwaltungsgerichts,
+soweit gerichtsbetriebliche Belange betroffen sind,
+
+f
+
+führt und überwacht Projekte der Verwaltungsgerichtsbarkeit,
+
+g
+
+redigiert Kreisschreiben und Weisungen und verantwortet deren Übersetzung und
+Bekanntmachung,
+
+h
+
+koordiniert und besorgt die Kommunikation des Verwaltungsgerichts gegen innen und aussen
+(Erscheinungsbild, Website, Publikationen usw.),
+
+i
+
+unterstützt die Mitglieder des Verwaltungsgerichts bei der fallspezifischen Kommunikation,
+
+k
+
+wirkt mit bei der Umsetzung von Massnahmen der administrativen Aufsicht und des Controllings,
 
 l
 
-die Genehmigung von Nebenbeschäftigungen der Kammerschreiberinnen und Kammerschreiber
-sowie des Kanzleipersonals;
+berät die beaufsichtigten Gerichtsbehörden in administrativen Belangen und sorgt für die
+Koordination und den Informationsfluss,
 
-m die Behandlung aller übrigen ihr von der Präsidentin oder vom Präsidenten des
-Verwaltungsgerichts zugewiesenen Geschäfte.
-5 Sie entscheidet auf Antrag der Abteilungen über Lohnerhöhungen für das Personal des
+m führt ein Register über bewilligte Nebenbeschäftigungen und öffentliche Ämter von Richterinnen
+und Richtern der Verwaltungsgerichtsbarkeit sowie von den Mitarbeiterinnen und Mitarbeitern
+des Verwaltungsgerichts,
+n
 
-Verwaltungsgerichts.
-6 Sie ist zuständig für den Antrag an die Justiz-, Gemeinde- und Kirchendirektion sowie die
+ist zuständig für die Informatik und das Bibliothekswesen, unter Beizug und nach Bedarf der
+Abteilungen,
 
-Finanzdirektion betreffend die Besoldungseinreihung neuer Richter.
-Art. 5
-Bibliothekskommission
-1 Die Bibliothekskommission besteht aus einer Richterin (Präsidentin) oder einem Richter (Präsident) und
+o
 
-je einer Kammerschreiberin oder einem Kammerschreiber der Abteilungen (Mitglieder).
-2 Die Bibliothekskommission verwaltet den Bücher- und Zeitschriftenkredit, regelt und überwacht die
+ist verantwortlich für die Dokumentation der Rechtsprechung der Verwaltungsgerichtsbarkeit,
 
-Benützung der Bibliothek und sorgt für das Einbinden der Fachzeitschriften. Über Ausgaben entscheidet
-sie im Rahmen des Budgets in eigener Kompetenz.
-3 Zur Erfüllung ihrer Aufgaben kann sie von der Gerichtsschreiberin oder vom Gerichtsschreiber
+p
 
-bezeichnete Personen des Kanzleipersonals beiziehen.
-Art. 6
+ist verantwortlich für die Aufsicht über das Personal, soweit die Aufsicht nicht von den
+Abteilungsleitungen wahrgenommen wird,
 
-Informatikkommission
-1 Die Informatikkommission besteht aus einer Richterin (Präsidentin) oder einem Richter (Präsident), der
+q
 
-Gerichtsschreiberin oder dem Gerichtsschreiber und je einer Kammerschreiberin oder einem
-Kammerschreiber der Abteilungen (Mitglieder).
-2 Die Informatikkommission verwaltet den EDV-Kredit, bereitet in Zusammenarbeit mit der
+erfüllt Sonderaufgaben im Auftrag des Präsidiums, des Plenums und der Geschäftsleitung.
 
-systembetreuenden Person die Anschaffung von Hard- und Software vor, regelt und überwacht die
-Benützung der EDV-Anlagen und sorgt für die Aktualisierung des Internetauftritts des Verwaltungsgerichts.
-Über Ausgaben bis zu einer Höhe von Fr. 5000.-- entscheidet die Informatikkommission in eigener
-Kompetenz.
-3 Zur Erfüllung ihrer Aufgaben kann sie von der Gerichtsschreiberin oder vom Gerichtsschreiber
+5 Sie oder er kann das Verwaltungsgericht und die Verwaltungsgerichtsbarkeit in gesamtstaatlichen
 
-bezeichnete Personen des Kanzleipersonals beiziehen.
-Art. 7
-Gerichtsschreiberin/Gerichtsschreiber
-1 Die Gerichtsschreiberin oder der Gerichtsschreiber führt an den Plenarsitzungen ein Beschlussprotokoll
-
-und ist Mitglied der Verwaltungskommission.
-2 Sie oder er ist, soweit dieses Reglement nichts anderes bestimmt, insbesondere zuständig für das
-
-Personal, das Finanzwesen sowie die Infrastruktur des Verwaltungsgerichts und pflegt die in diesem
-Zusammenhang notwendigen Kontakte mit der Zentral- und der Bezirksverwaltung.
-3 Sie oder er entscheidet über gebundene Ausgaben bis 10 000 Franken, soweit dafür gemäss Artikel 49
-
-Absatz 4 der Verordnung über den Finanzhaushalt vom 24. August 1994 (FHV [Aufgehoben durch V vom 3.
-12. 2003 über die Steuerung von Finanzen und Leistungen, BSG 621.1]) eine Ausgabenbewilligung erforderlich
-ist. [Fassung vom 16. 9. 2004]
-4 Sie oder er sorgt für einen geordneten Gang des gesamten Kanzleibetriebs. [Die Absätze 4 bis 6
-
-entsprechen den bisherigen Absätzen 3 bis 5]
-5 Sie oder er kann von der Präsidentin oder vom Präsidenten des Verwaltungsgerichts zur Vorbereitung
-
-und Ausführung von Geschäften aus der Gerichtsverwaltung beigezogen werden. [Die Absätze 4 bis 6
-entsprechen den bisherigen Absätzen 3 bis 5]
-6 Die Gerichtsschreiberin oder der Gerichtsschreiber regelt das Verhältnis zu seiner Stellvertreterin oder
-
-seinem Stellvertreter. Die ständige Delegation von Aufgaben bedarf der Zustimmung der
-Verwaltungskommission. [Die Absätze 4 bis 6 entsprechen den bisherigen Absätzen 3 bis 5]
-Art. 8
-Abteilungen
-1 Soweit die Aufgaben und die Organisation nicht durch das VRPG [BSG 155.21] oder das
-
-Geschäftsreglement festgelegt sind, organisieren sich die Abteilungen selbst.
-2 Wo nach der Personalgesetzgebung die Zuständigkeit der Amtsvorsteherinnen und Amtsvorsteher
-
-gegeben ist, sind die Präsidentinnen oder Präsidenten der Abteilungen zuständig.
-3 Die Präsidentinnen und Präsidenten der Abteilungen können ständige abteilungsinterne Aufgaben den
-
-Kammerschreiberinnen oder Kammerschreibern übertragen, namentlich eine Kammerschreiberin oder
-einen Kammerschreiber als Präsidialsekretärin oder Präsidialsekretär bestimmen.
-4 Die Übertragung der ständigen Aufgaben und Kompetenzen erfolgt in einem Pflichtenheft. Die
-
-Amtsdauer der Präsidialsekretärin oder des Präsidialsekretärs endet spätestens mit derjenigen der
-Präsidentin oder des Präsidenten der Abteilung.
-Art. 9
-Vorbereitung der Wahl von Richterinnen und Richtern
-Zur Beurteilung der Kandidierenden bei Neuwahlen im Hinblick auf den Antrag an das Plenum (Art. 1 Abs.
-2 Bst. c) zieht die betroffene Abteilung mit beratender Stimme bei:
-–
-
-die Präsidentin oder den Präsidenten des Gesamtgerichts,
-
-–
-
-die Präsidentinnnen oder Präsidenten der andern Abteilungen, soweit eine Abteilung nicht schon
-durch das Gesamtpräsidium vertreten ist.
-
-Art. 10
-Abstimmungen und Wahlen; gemeinsame Bestimmungen
-
-1 Die Richterinnen und Richter sowie die Mitglieder von Kommissionen und Geschäftsleitungen verfügen
-
-unabhängig von ihrem Beschäftigungsgrad über je eine Stimme.
-2 Ein Beschluss bedarf der Zustimmung der Mehrheit aller Mitglieder. Vorbehalten bleiben Artikel 129
-
-Absatz 3 und 4 VRPG [BSG 155.21] sowie Artikel 11 dieses Reglements.
-3 Soweit dieses Reglement nichts anderes vorsieht, gibt bei Stimmengleichheit die Stimme der
-
-Präsidentin oder des Präsidenten den Ausschlag.
-4 Zirkulationsbeschlüsse sind zulässig.
-
-Art. 11
-Wahlen
-1 Werden in den vom Plenum, von den Abteilungen oder der Verwaltungskommission vorzunehmenden
-
-Wahlen mehrere Wahlvorschläge eingereicht, so muss geheim abgestimmt werden.
-2 Die oder der Vorsitzende stimmt mit.
-3 Gewählt ist, wer das absolute Mehr der gültigen Stimmen auf sich vereinigt hat.
-4 Leere oder ungültige Stimmen werden zur Feststellung des absoluten Mehrs nicht mitgezählt.
-5 Erreicht keine der kandidierenden Personen das absolute Mehr, so scheidet für den nächsten Wahlgang
-
-jeweils die Kandidatin oder der Kandidat mit der tiefsten Stimmenzahl aus.
-6 Bei Stimmengleichheit entscheidet das Los.
-
+Gremien und gegenüber Institutionen und Behörden vertreten.
 Art. 12
-Beschäftigungsgrad der Richterinnenund Richter
-1 Der Beschäftigungsgrad der Richterinnen und Richter wird bei der Wahl durch den Grossen Rat, bei
+Stellvertretung
+1 Die stellvertretende Generalsekretärin oder der stellvertretende Generalsekretär vertritt und unterstützt
 
-Änderung während der Amtsdauer durch das Plenum des Verwaltungsgerichts festgesetzt.
-2 Ein Gesuch um Änderung des Beschäftigungsgrads während der Amtsdauer ist bei der Abteilung
+die Generalsekretärin oder den Generalsekretär bei der Aufgabenerfüllung.
+2 Die ständige Delegation von Aufgaben der Generalsekretärin oder des Generalsekretärs bedarf der
 
-einzureichen. Diese leitet das Gesuch mit ihrer Stellungnahme an die Verwaltungskommission zuhanden
-des Plenums weiter.
-3 Es besteht kein Anspruch auf Änderung des Beschäftigungsgrads.
-
+Zustimmung der Geschäftsleitung.
+2.5 Unterschrift und Protokolle
 Art. 13
-Kammerschreiberinnen/Kammerschreiber
-1 Die Kammerschreiberinnen und Kammerschreiber führen an Sitzungen und Verhandlungen das
+Unterschrift
+1 Bei Geschäften, die in die Zuständigkeit des Gesamtgerichts oder der Geschäftsleitung fallen,
 
-Protokoll.
-2 Sie verfassen Urteilsentwürfe und können für die Mitwirkung bei Instruktionen eingesetzt sowie mit
+unterzeichnen die Präsidentin oder der Präsident des Verwaltungsgerichts und die Generalsekretärin oder
+der Generalsekretär gemeinsam.
+2 Im Übrigen richtet sich die Zeichnungsberechtigung nach den zugewiesenen Aufgaben. Eine Delegation
 
-weiteren Aufgaben betraut werden. Sie besorgen die Schlussredaktion der Urteile.
-3 Sie können von der oder dem Vorsitzenden der Kammer bzw. des Schiedsgerichts in der
+ist möglich.
+3 Vorbehalten bleiben andere anwendbare Bestimmungen.
 
-Urteilsberatung zur Diskussion beigezogen werden.
-4 Im Übrigen richten sich die Obliegenheiten der Kammerschreiberinnen und Kammerschreiber nach dem
-
-Pflichtenheft.
 Art. 14
-Gerichtsberichterstattung; Akkreditierung von Medienschaffenden
-1 Medienschaffende, die regelmässig am Verwaltungsgericht die Aufgabe der Gerichtsberichterstattung
-
-für bernische Presseorgane oder -agenturen sowie für elektronische Medien mit bernischen
-Sendegefässen ausüben wollen und von denen eine sachgerechte Berichterstattung erwartet werden
-kann, werden jeweils für die Dauer einer Präsidialperiode (Art. 120 Abs. 3 VRPG) bzw. bis zu deren Ablauf
-akkreditiert. [Fassung vom 9. 11. 2006]
-2 Das Nähere zur Gerichtsberichterstattung und Akkreditierung ist im Anhang geregelt.
-
-Medienschaffenden, welche in schwerwiegender Weise gegen diese Regeln verstossen, kann die
-Akkreditierung entzogen werden. [Fassung vom 9. 11. 2006]
-3 Die Verwaltungskommission ist für die Akkreditierung und deren Entzug zuständig.
-4 Die Gerichtsberichterstattung mittels Bild- oder Tonaufnahmen aus der Gerichtsverhandlung ist nicht
-
-gestattet.
-
+Protokolle
+Über die Sitzungen des Plenums und der Geschäftsleitung wird ein Protokoll geführt.
+2.6 Ausgabenbefugnisse
 Art. 15
-Öffentlichkeit von Urteilen
-1 Die Abteilungen sorgen für einen zweckmässigen Zugang der Öffentlichkeit zu ihren Urteilen (Art. 6
+1 Die Generalsekretärin oder der Generalsekretär bewilligt Ausgaben bis zu einem Betrag von 5000
 
-Ziffer 1 EMRK [SR 0.101] ).
-2 Sie veröffentlichen ihre wichtigsten Urteile (Art. 24 IG [BSG 107.1] ).
-3 Sie regeln die Modalitäten.
+Franken.
 
+2 Die Präsidentin oder der Präsident des Verwaltungsgerichts bewilligt Ausgaben bis zu einem Betrag von
+
+10 000 Franken.
+3 Alle anderen Ausgaben bewilligt die Geschäftsleitung.
+
+2.7 Information
 Art. 16
-Information und Akteneinsicht; Anfragen Dritter
-1 Auskünfte über hängige oder abgeschlossene Fälle erteilen im Rahmen der gesetzlichen Vorschriften
+Grundsätze
+1 Die Organe der Gerichtsleitung informieren die Gerichtsmitglieder und das Personal in geeigneter Form
 
-die Abteilungspräsidentin bzw. der Abteilungspräsident oder die Instruktionsrichterin bzw. der
-Instruktionsrichter.
-2 Über Gesuche um Akteneinsicht entscheidet
+über ihre Tätigkeit.
+2 Die Protokolle der Sitzungen des Plenums und der Geschäftsleitung werden den Mitgliedern des
 
-a
+Verwaltungsgerichts zur Kenntnis gebracht. Zur Wahrung des Schutzes der Persönlichkeit oder aus
+wichtigen betrieblichen Gründen kann in Einzelfällen davon abgewichen werden.
+3 Das Personal kann mit Protokollauszügen bedient werden.
 
-in hängigen Fällen die Instruktionsrichterin bzw. der Instruktionsrichter;
-
-b
-
-in abgeschlossenen Fällen die Abteilungspräsidentin bzw. der Abteilungspräsident.
-
-Diese Entscheide sind endgültig.
 Art. 17
-Herausgabe von Urteilen
-Urteile des Verwaltungsgerichts werden auf Gesuch hin in der Regel in anonymisierter Fassung an
-interessierte Dritte gegen Gebühr herausgegeben, sobald sie rechtskräftig sind, es sei denn,
-überwiegende Interessen stünden einer Herausgabe entgegen.
-II. Verwaltungsrechtliche Abteilung
+Einsicht in Akten
+1 Die Mitglieder der Geschäftsleitung haben Zugang zu allen Akten des Plenums und der
+
+Geschäftsleitung.
+2 Die übrigen Mitglieder des Verwaltungsgerichts und das Personal haben Akteneinsicht, soweit sie
+
+persönlich betroffen sind oder wenn sie diese zur Ausübung ihrer Aufgaben benötigen.
+3. Abteilungen
 Art. 18
-Abteilungskonferenz
-1 Die Mitglieder der verwaltungsrechtlichen Abteilung bilden unter dem Vorsitz der Abteilungspräsidentin
+Aufgaben und Organisation
+1 Die sozialversicherungsrechtliche und die verwaltungsrechtliche Abteilung sowie die Abteilung für
 
-oder des Abteilungspräsidenten die Abteilungskonferenz.
-2 Die Abteilungskonferenz ist zuständig für die Wahl der Abteilungspräsidentin oder des
+französischsprachige Geschäfte des Verwaltungsgerichts beurteilen die ihnen zugewiesenen Streitigkeiten
+und erfüllen weitere Aufgaben.
+2 Die Abteilungen organisieren sich selbst, soweit die Organisation nicht durch das GSOG und durch
 
-Abteilungspräsidenten und der Stellvertretung, des ständig mitwirkenden Mitglieds in der
-französischsprachigen Abteilung sowie für Wahl- und Wiederwahlanträge zuhanden der
-Verwaltungskommission und des Plenums. Sie kann eine geschäftsleitende Kammerschreiberin oder
-einen geschäftsleitenden Kammerschreiber bestimmen.
-3 Die Wiederwahl als Abteilungspräsidentin oder Abteilungspräsident unmittelbar nach Ablauf einer vollen
+dieses Reglement vorgegeben ist.
+3 Organe der Abteilungen sind deren Präsidentin oder Präsident, die Abteilungskonferenz und die
 
-Amtsdauer von drei Jahren ist in der Regel unzulässig.
-4 Die Abteilungskonferenz beschliesst über organisatorische Belange der Abteilung sowie
+Spruchbehörde. Die Abteilungen können sich in Kammern gliedern.
+4 Die Abteilungen sorgen für die sachgerechte Zuteilung der Eingänge auf die Instruktionsrichterinnen und
 
-Vernehmlassungsentwürfe zu gesetzgeberischen Vorlagen und regelt Stellvertretungen.
-5 Für Entscheide, welche auch die Abteilung für französischsprachige Geschäfte betreffen, werden die
+Instruktionsrichter und Zusammensetzung des Spruchkörpers.
+5 Zur Bildung des Spruchkörpers können Richterinnen und Richter aus anderen Abteilungen eingesetzt
 
-Richterinnen und Richter dieser Abteilung beigezogen (erweiterte Abteilungskonferenz).
+werden.
 Art. 19
-Geschäftsleitung durch die Abteilungspräsidentin/denAbteilungspräsidenten
-1 Die Abteilungspräsidentin oder der Abteilungspräsident sorgt für die ordnungsgemässe Erfassung der
+Abteilungspräsidium
+1 Die Abteilungspräsidentin oder der Abteilungspräsident führt die Abteilung, sorgt für die
 
-eingehenden Geschäfte.
-2 Sie oder er leitet den Schriftenwechsel ein und teilt den Fall einer Richterin oder einem Richter zur
+ordnungsgemässe Erledigung der Geschäfte und wacht über die einheitliche Rechtsprechung in der
+Abteilung.
+2 Die Präsidentin oder der Präsident der sozialversicherungsrechtlichen Abteilung koordiniert die Tätigkeit
 
-Prozessinstruktion und zum Referat bzw. zur einzelrichterlichen Erledigung zu.
-3 Sie oder er bestimmt auf Antrag der Instruktionsrichterin oder des Instruktionsrichters und unter
+und Rechtsprechung des Schiedsgerichts in sozialversicherungsrechtlichen Streitigkeiten.
+3 Die Abteilungspräsidentin oder der Abteilungspräsident bezeichnet die Richterinnen und Richter, die für
 
-Vorbehalt eines abweichenden Kammerbeschlusses, ob ein Fall in Fünferbesetzung beurteilt wird.
-4 Sie oder er bezeichnet bei den verwaltungsrechtlichen Kammerurteilen der Abteilung für
+einzelne Geschäfte in einer anderen Abteilung mitwirken.
+4 Sie oder er stellt der Geschäftsleitung zusammen mit der Generalsekretärin oder dem Generalsekretär
 
-französischsprachige Geschäfte die in Einzelfällen mitwirkenden Richterinnen oder Richter.
-5 Sie oder er unterzeichnet die Kammerurteile und die in diesen Fällen zu erstattenden
+Antrag auf Anstellung und Zuteilung des administrativen Personals.
+5 Sie oder er wird durch die stellvertretende Abteilungspräsidentin oder den stellvertretenden
 
-Vernehmlassungen in einem bundesrechtlichen Rechtsmittelverfahren.
-
-6 Sie oder er sorgt für eine ordnungsgemässe Archivierung der Gerichtsakten.
-
+Abteilungspräsidenten oder durch ein anderes Mitglied der Abteilung vertreten.
 Art. 20
-Geschäftsverteilung
-1 Die Abteilungspräsidentin oder der Abteilungspräsident verteilt die Geschäfte unter Berücksichtigung
-
-des Beschäftigungsgrads auf die Mitglieder der Abteilung und bezeichnet die Mitwirkenden.
-2 Der Abteilungspräsidentin oder dem Abteilungspräsidenten steht mit Rücksicht auf ihre bzw. seine
-
-geschäftsleitenden Aufgaben eine angemessene Entlastung zu; im Übrigen achtet sie bzw. er auf eine
-möglichst gleiche Arbeitsbelastung der Mitglieder der Abteilung.
-Art. 21
-Kammersitzungen
-1 Soweit ein Fall nicht auf dem Zirkulationsweg (Art. 126 Abs. 4 VRPG [BSG 155.21]) entschieden wird,
-
-bestimmt die Abteilungspräsidentin oder der Abteilungspräsident den Urteilstermin.
-2 Die Abteilungspräsidentin oder der Abteilungspräsident führt in der Kammer den Vorsitz.
-3 Sie oder er bezeichnet die mitwirkenden Richterinnen und Richter sowie die Protokollführerin oder den
-
-Protokollführer; in der Regel wirkt eine Richterin oder ein Richter der Abteilung für französischsprachige
-Geschäfte in der Fünferkammer mit.
-4 Sie oder er lädt zu den Kammersitzungen rechtzeitig mit Traktandenliste ein.
-5 Akten und Referat sollen in der Regel mindestens zehn Tage vor der Kammersitzung zur Einsicht
-
-aufgelegt bzw. den Mitwirkenden verteilt werden.
-Art. 22
-Urteilsbegründung
-1 Vor der Ausfertigung wird die Urteilsbegründung bei der Abteilungspräsidentin oder beim
-
-Abteilungspräsidenten, bei der Referentin oder beim Referenten und anschliessend bei den übrigen
-mitwirkenden Richterinnen und Richtern zur Genehmigung in Zirkulation gesetzt.
-2 Ausnahmsweise kann die Abteilungspräsidentin oder der Abteilungspräsident bezüglich der
-
-Urteilsbegründung eine weitere Beratung anordnen.
-III. Sozialversicherungsrechtliche Abteilung
-Art. 23
 Abteilungskonferenz
-1 Die Richterinnen und Richter der sozialversicherungsrechtlichen Abteilung bilden unter dem Vorsitz der
 
-Abteilungspräsidentin oder des Abteilungspräsidenten die Abteilungskonferenz. Die Vertreterinnen oder
-Vertreter der Versicherer und Leistungserbringer sind nicht Mitglieder der Abteilungskonferenz.
-2 Die Abteilungskonferenz ist insbesondere zuständig für
+1 Die Mitglieder der Abteilung und die von der Justizkommission des Grossen Rates ernannten
 
+ausserordentlichen Richterinnen und Richter bilden unter dem Vorsitz der Abteilungspräsidentin oder des
+Abteilungspräsidenten je die Abteilungskonferenz. Die Ersatzrichterinnen und Ersatzrichter sowie die
+Vertreterinnen oder Vertreter der Versicherer und Leistungserbringer sind nicht Mitglieder der
+Abteilungskonferenz.
+2 Die Abteilungskonferenz beschliesst über gerichtsorganisatorische Belange der Abteilung und des
+
+Schiedsgerichts in Sozialversicherungsstreitigkeiten. Sie ist zuständig für
 a
 
-die Wahl der Abteilungspräsidentin oder des Abteilungspräsidenten; die Wiederwahl unmittelbar
-nach Ablauf einer vollen Amtsdauer von drei Jahren ist in der Regel unzulässig;
+den Erlass eines Reglements betreffend die Organisation der Rechtsprechung
+(Geschäftsverteilung und -abwicklung, Bestimmung des Spruchkörpers, abteilungsinterner
+Belastungsausgleich),
 
 b
 
-die Bestellung der Geschäftsleitung;
+die Wahl der stellvertretenden Abteilungspräsidentin oder des stellvertretenden
+Abteilungspräsidenten,
 
 c
 
-Wahl- und Wiederwahlanträge zuhanden der Verwaltungskommission und des Plenums;
+die Bezeichnung der geschäftsleitenden Gerichtsschreiberin oder des geschäftsleitenden
+Gerichtsschreibers auf Antrag der Abteilungspräsidentin oder des Abteilungspräsidenten,
 
 d
 
-die Bestimmung der geschäftsleitenden Kammerschreiberin oder des geschäftsleitenden
-Kammerschreibers und den Erlass eines Pflichtenhefts;
+die Übertragung weiterer dauernder Aufgaben auf die Gerichtsschreiberinnen und
+Gerichtsschreiber,
 
 e
-
-die Bestimmung der Vertreterinnen und Vertreter der Abteilung in der Bibliotheks- und
-Informatikkommission;
-
-f
-
-die Übertragung dauernder Aufgaben auf die Kammerschreiberinnen und Kammerschreiber;
-
-g
 
 die Bestimmung der Entlastung der Abteilungspräsidentin oder des Abteilungspräsidenten sowie
-der Richterinnen und Richter und der Kammerschreiberinnen und Kammerschreiber, denen
-Aufgaben dauernd übertragen werden;
+der Richterinnen und Richter und der Gerichtsschreiberinnen und Gerichtsschreiber, denen
+Aufgaben dauernd übertragen werden.
 
-3 Die geschäftsleitende Kammerschreiberin oder der geschäftsleitende Kammerschreiber führt ein
+3 Sie stellt ferner der Geschäftsleitung in folgenden Fällen Antrag:
 
-Beschlussprotokoll.
+a
 
-4 Die Abteilungskonferenz beschliesst über organisatorische Belange der Abteilung und des
+Genehmigung ihres Organisationsreglements,
 
-Schiedsgerichts in sozialversicherungsrechtlichen Streitigkeiten sowie Vernehmlassungsentwürfe zu
-gesetzgeberischen Vorlagen. Sie kann diese Aufgaben an die Geschäftsleitung übertragen.
-Art. 24
-Geschäftsleitung
-1 Die Geschäftsleitung besteht aus der Abteilungspräsidentin oder dem Abteilungspräsidenten, zwei
+b
 
-weiteren Richterinnen oder Richtern und der geschäftsleitenden Kammerschreiberin oder dem
-geschäftsleitenden Kammerschreiber.
-2 Die Geschäftsleitung beschliesst über die ihr von der Abteilungskonferenz übertragenen
+Wahl der Abteilungspräsidentin oder des Abteilungspräsidenten zuhanden des Plenums,
 
-organisatorischen Belange der Abteilung und des Schiedsgerichts in sozialversicherungsrechtlichen
-Streitigkeiten sowie über die ihr von der Abteilungspräsidentin oder dem Abteilungspräsidenten
-zugewiesenen Geschäfte.
-Art. 25
-Präsidium der Abteilung und des Schiedsgerichts in sozialversicherungsrechtlichen Streitigkeiten
-1 Die Präsidentin oder der Präsident nimmt die Aufgaben wahr, die ihr bzw. ihm durch Gesetz und
+c
 
-Reglement übertragen werden. Sie oder er sorgt für eine zeitgerechte Information der Richterinnen und
-Richter sowie des Personals der Abteilung.
-2 Sie oder er bezeichnet bei Kammerurteilen der Abteilung für französischsprachige Geschäfte die
+Bezeichnung der neutralen Vorsitzenden des Schiedsgerichts in
+Sozialversicherungsstreitigkeiten und der Vertretung des Verwaltungsgerichts in weiteren
+richterlichen Behörden zuhanden des Plenums,
 
-mitwirkenden Richterinnen und Richter.
-3 Sie oder er bestimmt unter Beachtung von Artikel 28 Absatz 3 und Absatz 4 die Zusammensetzung der
+d
 
-Fünferkammer und führt den Vorsitz.
-4 Sie oder er überwacht insbesondere die einheitliche Rechtsprechung der Einzelrichterinnen und
+Bezeichnung der Richterinnen und Richter, die in anderen Abteilungen oder in Arbeitsgruppen
+mitwirken,
 
-Einzelrichter sowie der Kammern.
-5 Sie oder er koordiniert die Tätigkeit und die Rechtsprechung des Schiedsgerichts in
+e
 
-sozialversicherungsrechtlichen Streitigkeiten.
-6 Der Präsidentin oder dem Präsidenten steht mit Rücksicht auf ihre bzw. seine geschäftsleitenden
+Anstellung und Zuteilung der Gerichtsschreiberinnen und Gerichtsschreiber.
 
-Aufgaben eine angemessene Entlastung zu.
-Art. 26
-Geschäftsverteilung
-1 Die Geschäfte werden nach dem Zeitpunkt ihres Eingangs gleichmässig auf die Richterinnen und
+4 Die Abteilungskonferenz kann einzelfallweise oder ständige Ausschüsse bilden und diesen Aufgaben in
 
-Richter in Berücksichtigung ihres Beschäftigungsgrads verteilt.
-2 Anstände über die Geschäftsverteilung entscheidet die Abteilungspräsidentin oder der
+ihrem Zuständigkeitsbereich übertragen.
+5 Über die Sitzungen der Abteilungskonferenz wird ein Protokoll geführt.
 
-Abteilungspräsident.
-Art. 27
+Art. 21
+Abgrenzung der Zuständigkeiten
+1 Die Zuständigkeiten der Abteilungen richten sich nach Artikel 54 Absatz 1 GSOG.
+2 Bei Meinungsverschiedenheiten zwischen den Abteilungen entscheidet die Präsidentin oder der
+
+Präsident des Verwaltungsgerichts.
+Art. 22
 Erweiterte Abteilungskonferenz
-1 Die durch die Richterinnen und Richter der Abteilung für französischsprachige Geschäfte ergänzte
+1 Für Geschäfte, die mehrere Abteilungen betreffen, bilden die Richterinnen und Richter dieser
 
-Abteilungskonferenz bildet die erweiterte Abteilungskonferenz. Sie behandelt und entscheidet
-grundsätzliche Rechtsfragen.
-2 Stimmen auf dem Zirkulationsweg nicht alle Mitglieder einem Antrag zu, so beruft die
+Abteilungen die erweiterte Abteilungskonferenz.
+2 Die erweiterte Abteilungskonferenz
 
-Abteilungspräsidentin oder der Abteilungspräsident eine Sitzung ein.
-3 Die Entscheide der erweiterten Abteilungskonferenz sind für alle Mitglieder verbindlich; die Befugnisse
+a
 
-des Schiedsgerichts in sozialversicherungsrechtlichen Streitigkeiten bleiben vorbehalten.
-4 Die Abteilungspräsidentin oder der Abteilungspräsident regelt die Protokollführung.
+kann für die einheitliche Rechtsprechung Praxisfestlegungen treffen,
 
+b
+
+beschliesst über Vernehmlassungsentwürfe zu gesetzgeberischen Vorlagen in ihrem
+Fachbereich.
+
+Art. 23
+Richteraushilfe
+Lässt sich die Geschäftslast einer Abteilung nach Ausschöpfung aller abteilungsinternen Massnahmen
+nicht mehr innert angemessener Frist bewältigen, sind die Richterinnen und Richter der anderen
+
+Abteilungen zur Aushilfe verpflichtet. Sie sind bei der Geschäftsverteilung angemessen zu entlasten.
+Art. 24
+Abteilungssekretariat
+1 Jede Abteilung verfügt über ein Abteilungssekretariat. Es erledigt die auf der Abteilung anfallenden
+
+Sekretariatsarbeiten.
+2 Jedem Abteilungssekretariat steht eine Leiterin oder ein Leiter vor. Sie oder er ist verantwortlich für die
+
+Organisation des Sekretariats, die Führung des Personals und die ordnungsgemässe Erledigung der
+anfallenden Arbeiten.
+3 Die Abteilungssekretariate unterstehen in administrativer Hinsicht dem Generalsekretariat. In fachlicher
+
+Hinsicht unterstehen sie dem Abteilungspräsidium.
+4 Die Abteilungssekretariate sind zur gegenseitigen Aushilfe verpflichtet.
+
+Art. 25
+Einsicht in Akten
+1 Die Mitglieder der Abteilung haben Zugang zu allen Akten der Abteilungskonferenz.
+2 Die übrigen Mitglieder des Verwaltungsgerichts und das Personal haben Akteneinsicht, soweit sie
+
+persönlich betroffen sind oder wenn sie diese zur Ausübung ihrer Aufgaben benötigen.
+4. Richterinnen und Richter
+Art. 26
+Tätigkeit am Verwaltungsgericht
+Am Verwaltungsgericht sind tätig
+a
+
+die an die Abteilungen gewählten ordentlichen Richterinnen und Richter,
+
+b
+
+die Mitglieder des Schiedsgerichts in Sozialversicherungsstreitigkeiten,
+
+c
+
+die an die Abteilung für französischsprachige Geschäfte gewählten Ersatzrichterinnen und
+Ersatzrichter,
+
+d
+
+die von der Justizkommission des Grossen Rates ernannten ausserordentlichen Richterinnen
+und Richter,
+
+e
+
+die von der Präsidentin oder vom Präsidenten des Verwaltungsgerichts ernannten
+ausserordentlichen Richterinnen und Richter.
+
+Art. 27
+Aufgaben
+1 Die Richterinnen und Richter sorgen für eine qualitativ hochwertige und effiziente Rechtsprechung.
+2 Sie erfüllen die ihnen durch die Gesetzgebung übertragenen weiteren Aufgaben, namentlich auf dem
+
+Gebiet der Gerichtsverwaltung und der Aufsicht.
 Art. 28
-Spruchbehörden
-1 Alle Richterinnen und Richter der sozialversicherungsrechtlichen Abteilung sind als Einzelrichterinnen
+Beschäftigungsgrad
+1 Den Beschäftigungsgrad der Richterinnen und Richter setzt bei der Wahl der Grosse Rat, bei Änderung
 
-oder Einzelrichter tätig.
-2 Soweit die Instruktionsrichterin oder der Instruktionsrichter nicht als Einzelrichterin oder Einzelrichter
+während der Amtsdauer das Plenum des Verwaltungsgerichts fest.
+2 Ein Gesuch um Änderung des Beschäftigungsgrads während der Amtsdauer ist bei der Geschäftsleitung
 
-entscheidet, ist sie oder er im betreffenden Geschäft Kammerpräsidentin oder Kammerpräsident. Wenn sie
+zuhanden des Plenums einzureichen.
+3 Es besteht kein Anspruch auf Änderung des Beschäftigungsgrads.
 
-oder er einen Urteilsentwurf in Zirkulation setzt, stellt sie oder er in Fällen nach Artikel 126 Absatz 3 VRPG
-[BSG 155.21] Antrag auf Beurteilung in Zweierbesetzung.
-3 In Fällen, welche von einer Kammer zu beurteilen sind, wird die Spruchbehörde unter Beachtung von
-
-Absatz 2 aus den für die Abteilung tätigen Richterinnen und Richtern zusammengesetzt. Artikel 26 Absatz
-1 findet sinngemäss Anwendung.
-4 Eine Richterin oder ein Richter der französischsprachigen Abteilung wirkt in der Regel mit, wenn die
-
-Abteilung in Fünferbesetzung urteilt.
-5 Die Richterinnen und Richter regeln ihre Stellvertretung.
-6 Die Einzelrichterin oder der Einzelrichter bzw. die Kammerpräsidentin oder der Kammerpräsident
-
-unterzeichnen die Urteile und die zu erstattende Vernehmlassung in einem bundesrechtlichen
-Rechtsmittelverfahren.
 Art. 29
-Kammerfälle
-1 Soweit ein Fall nicht auf dem Zirkulationsweg (Art. 126 Abs. 4 VRPG [BSG 155.21]) entschieden wird,
+Nebenbeschäftigungen und öffentliche Ämter
+1 Das Bewilligungsgesuch zur Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes ist bei
 
-lädt die Kammerpräsidentin oder der Kammerpräsident zum Sitzungstermin mit Traktandenliste ein.
-2 Akten und Referat sollen in der Regel mindestens zehn Tage vor der Kammersitzung zur Einsicht
+der Geschäftsleitung einzureichen.
+2 Das Gesuch enthält die notwendigen Angaben über Art und Gegenstand der Nebenbeschäftigung oder
 
-aufgelegt bzw. den Mitwirkenden verteilt werden.
+des öffentlichen Amtes sowie über den Zeitaufwand, der voraussichtlich damit verbunden sein wird.
+5. Gerichtsschreiberinnen und Gerichtsschreiber
 Art. 30
-Die Abteilung als Schiedsgericht in sozialversicherungsrechtlichen Fällen
-1 Die in die Zuständigkeit des Schiedsgerichts in sozialversicherungsrechtlichen Streitigkeiten fallenden
-
-Geschäfte werden entsprechend Artikel 26 Absatz 1 auf die neutralen Vorsitzenden verteilt.
-2 Die neutralen Vorsitzenden führen das Vermittlungsverfahren durch, leiten das Klageverfahren und die
-
-Instruktion, wirken als Einzelrichterin oder Einzelrichter in den vom Gesetz vorgesehenen Fällen,
-bezeichnen die Vertreterinnen oder Vertreter der betroffenen Versicherer und Leistungserbringer und
-präsidieren das Schiedsgericht in sozialversicherungsrechtlichen Streitigkeiten in der Dreierbesetzung.
-3 Auf Urteile, die in Dreierbesetzung gefällt werden, ist Artikel 29 sinngemäss anwendbar.
-
-IV. Abteilung für französischsprachige Geschäfte
-Art. 31
-Abteilungskonferenz
-1 Die voll- und teilzeitlichen Richterinnen oder Richter der französischsprachigen Abteilung bilden die
-
-Abteilungskonferenz. Die Ersatzrichterinnen oder Ersatzrichter sowie die Vertreterinnen oder Vertreter der
-Versicherer und Leistungserbringer sind nicht Mitglieder der Abteilungskonferenz.
-2 Die Abteilungskonferenz behandelt die organisatorischen Belange der Abteilung und ist insbesondere
-
-zuständig für
-a
-
-die Wahl der Abteilungspräsidentin oder des Abteilungspräsidenten und der Stellvertretung;
-
-b
-
-Wahl- und Wiederwahlanträge zuhanden der Verwaltungskommission und des Plenums;
-
-c
-
-die Übertragung dauernder Aufgaben auf die Kammerschreiberinnen und Kammerschreiber;
-
-d
-
-die Ausarbeitung eines Konzepts für die Kammerzusammensetzung, welches eine angemessene
-Beteiligung der Ersatzrichterinnen und Ersatzrichter sowie eine mehrheitliche Beteiligung
-französischsprachiger Richterinnen und Richter gewährleistet;
-
-e
-
-das Bezeichnen der Richterinnen oder Richter, die in den andern Abteilungen mitwirken (Art. 35).
-
-f
-
-die Regelung der Stellvertretung(en) in der Abteilung.
-
-Art. 32
-Abteilungspräsidentin/Abteilungspräsident
-1 Die Präsidentin oder der Präsident nimmt die ihr oder ihm durch das Gesetz und das Reglement
-
-übertragenen Aufgaben wahr.
-2 Sie oder er ist insbesondere zuständig für
+Aufgaben und Stellung
+1 Die Gerichtsschreiberinnen und Gerichtsschreiber
 
 a
 
-die Bezeichnung derjenigen Geschäfte - auf Vorschlag der Instruktionsrichterin oder des
-Instruktionsrichters -, die in die Zuständigkeit der Fünferkammer fallen, die Überwachung der
-Zusammensetzung dieser Kammer und den Vorsitz in dieser Kammer;
+erarbeiten Urteilsentwürfe unter der Verantwortung einer Richterin oder eines Richters,
 
 b
 
-die Koordination der Tätigkeit und der Rechtsprechung innerhalb der Abteilung, mit den anderen
-Abteilungen und mit dem Schiedsgericht in sozialversicherungsrechtlichen Streitigkeiten;
+führen das Protokoll an Verhandlungen und Beratungen,
 
 c
 
-die gleichmässige Verteilung der Geschäfte auf die Richterinnen und Richter sowie auf die
-Kammerschreiberinnen und Kammerschreiber unter Berücksichtigung der Beschäftigungsgrade;
+teilen das Urteilsdispositiv im Fall einer öffentlichen Beratung schriftlich mit,
 
 d
 
-den Vorsitz in der Abteilungskonferenz;
+stellen auf Verlangen die Rechtskraftbescheinigung aus,
 
 e
 
-die ordnungsgemässe Erfassung und Archivierung der Akten;
+wirken nach Bedarf bei der Instruktion der Fälle mit,
 
 f
 
-die Mitteilung an die andern Abteilungspräsidentinnen oder Abteilungspräsidenten, wenn
-deutschsprachige Richterinnen oder Richter bei der Behandlung französischsprachiger
-Geschäfte mitzuwirken haben (Art. 19 Abs. 4 und Art. 28 Abs. 4);
+besorgen die Schlussredaktion der Urteile,
 
 g
 
-die Bezeichnung einer Ersatzrichterin oder eines Ersatzrichters als Referentin oder Referent in
-einem Geschäft.
+vertreten sich gegenseitig und helfen einander aus,
 
-3 Sie oder er kann die Meinung der Ersatzrichterinnen und Ersatzrichter einholen zu wichtigen Fragen der
+h
 
-Abteilung für französischsprachige Geschäfte, insbesondere zu gerichtsorganisatorischen Problemen, zu
-Kammerschreiberwahlen oder zu Vernehmlassungen bei gesetzgeberischen Vorlagen.
-4 Der Abteilungspräsidentin oder dem Abteilungspräsidenten steht mit Rücksicht auf ihre bzw. seine
+erfüllen weitere Aufgaben.
 
-geschäftsleitenden Aufgaben eine angemessene Entlastung zu.
+2 Die Instruktionsrichterin oder der Instruktionsrichter kann eine Gerichtsschreiberin oder einen
+
+Gerichtsschreiber ermächtigen, eine Instruktionsverfügung in ihrem oder seinem Namen zu unterzeichnen.
+3 Die Abteilungen regeln den Einsatz und die fachliche Unterstellung der Gerichtsschreiberinnen und
+
+Gerichtsschreiber. Diese unterstehen administrativ der Generalsekretärin oder dem Generalsekretär.
+Art. 31
+Geschäftsleitende Gerichtsschreiberin oder geschäftsleitender Gerichtsschreiber
+1 Die geschäftsleitende Gerichtsschreiberin oder der geschäftsleitende Gerichtsschreiber unterstützt die
+
+Abteilungspräsidentin oder den Abteilungspräsidenten und führt an der Abteilungskonferenz sowie an der
+erweiterten Abteilungskonferenz das Protokoll.
+2 Ihre oder seine Amtsdauer endet spätestens mit derjenigen der Abteilungspräsidentin oder des
+
+Abteilungspräsidenten.
+Art. 32
+Beratende Stimme
+Die Gerichtsschreiberinnen und Gerichtsschreiber haben in der Spruchbehörde beratende Stimme.
+6. Personalangelegenheiten
 Art. 33
-Geschäftsverteilung und Urteilszuständigkeit
-1 Bei deren Eingang werden die Geschäfte gleichmässig auf die Richterinnen und Richter in
+1 Das Verwaltungsgericht regelt die Zuständigkeiten für Personalentscheide, die Weiterbildung der
 
-Berücksichtigung ihres Beschäftigungsgrads verteilt; diese sind für die Instruktion der ihnen zugeteilten
-Geschäfte besorgt.
-2 Soweit die Instruktionsrichterin oder der Instruktionsrichter im Bereich des Sozialversicherungsrechts
+Mitarbeiterinnen und Mitarbeiter sowie weitere Personalangelegenheiten in einem Personalreglement.
+2 Für die Behandlung betrieblicher Personalangelegenheiten kann die Geschäftsleitung durch Reglement
 
-nicht als Einzelrichterin oder Einzelrichter entscheidet, ist sie oder er im betreffenden Geschäft
-Kammerpräsidentin oder Kammerpräsident.
-3 Bei Kammerentscheiden aus dem Bereich des Verwaltungsrechts sowie in Fällen, in denen in
-
-Fünferbesetzung entschieden wird, führt die Abteilungspräsidentin oder der Abteilungspräsident den
-Vorsitz.
-4 Soweit ein Fall nicht auf dem Zirkulationsweg (Art. 126 Abs. 4 VRPG [BSG 155.21]) entschieden wird,
-
-lädt die Kammerpräsidentin oder der Kammerpräsident zum Sitzungstermin mit Traktandenliste ein.
-5 Akten und Referat sollen in der Regel mindestens zehn Tage vor der Kammersitzung zur Einsicht
-
-aufgelegt bzw. den Mitwirkenden verteilt werden.
-6 Die Einzelrichterin oder der Einzelrichter, bzw. die Kammerpräsidentin oder der Kammerpräsident
-
-unterzeichnen die Urteile und die zu erstattende Vernehmlassung in einem bundesrechtlichen
-Rechtsmittelverfahren.
+eine Betriebskommission einsetzen. Sie wird auch eingesetzt, wenn es mindestens die Hälfte aller
+Mitarbeiterinnen und Mitarbeiter verlangt.
+7. Gerichtsbetrieb
 Art. 34
-Schiedsgericht in sozialversicherungsrechtlichen Streitigkeiten
-Ein Mitglied der Abteilung führt den Vorsitz im Schiedsgericht in sozialversicherungsrechtlichen
-Streitigkeiten in den französischsprachigen Fällen. Diese Funktion können auch mehrere Mitglieder der
-Abteilung ausüben.
+Sicherheit und Datenschutz
+1 Die Geschäftsleitung ist befugt, Anordnungen zum Schutz von Personen und Sachwerten zu erlassen,
+
+insbesondere generelle Eingangskontrollen zum Gebäude und zu den Gerichtssälen anzuordnen,
+Personen- und Gepäckkontrollen zu veranlassen sowie Personen aus dem Gebäude zu weisen.
+2 Im Einzelfall können Sicherheitsmassnahmen auch durch die jeweilige Vorsitzende oder den jeweiligen
+
+Vorsitzenden angeordnet werden, soweit möglich in Absprache mit dem Generalsekretariat.
+3 Die Geschäftsleitung sorgt für die Umsetzung der Vorschriften der Datenschutzgesetzgebung, soweit
+
+diese anwendbar ist. Sie ist befugt, zur Sicherung der elektronischen Daten Zugangsberechtigungen zu
+erteilen und Weisungen zu erlassen.
+
 Art. 35
-Verhältnis zu den anderen Abteilungen
-1 Eine Richterin oder ein Richter wirkt in der Regel mit, wenn eine andere Abteilung in Fünferbesetzung
+Amtsgeheimnis
+1 Alle Mitarbeiterinnen und Mitarbeiter des Verwaltungsgerichts sind zur Verschwiegenheit verpflichtet
 
-urteilt (Art 21 Abs. 3 und Art. 28 Abs. 4).
-2 Die Richterinnen und Richter nehmen an den erweiterten Abteilungskonferenzen der anderen
+bezüglich Tatsachen, von denen sie in der Ausübung ihrer dienstlichen Tätigkeit am Verwaltungsgericht
+Kenntnis erhalten.
+2 Das Amtsgeheimnis gilt auch für Sachverständige, Dolmetscherinnen und Dolmetscher sowie weitere
 
-Abteilungen teil (Art. 18 Abs. 5 und Art. 27 Abs. 1).
-V. Schlussbestimmungen
+Mitwirkende. Diese sind durch die Vorsitzende oder den Vorsitzenden auf die Schweigepflicht und die
+strafrechtlichen Folgen bei deren Verletzung aufmerksam zu machen.
+3 Die Geschäftsleitung entscheidet über die Entbindung vom Amtsgeheimnis für das Zeugnis vor Gericht.
 
 Art. 36
-1 Dieses Reglement tritt unter Vorbehalt von Artikel 28 Absatz 2 letzter Satz am 1. Januar 2004 in Kraft
+Kleidung
+1 Zu den öffentlichen Sitzungen des Gerichts erscheinen die Richterinnen und Richter, die
 
-und wird in die Gesetzessammlung aufgenommen. Artikel 28 Absatz 2 letzter Satz tritt mit dem
-Inkrafttreten der Änderung vom 17. September 2003 des Gesetzes über die Verwaltungsrechtspflege
-[BSG 155.21] in Kraft.
-2 Das Geschäftsreglement des Verwaltungsgerichts des Kantons Bern vom 28. November 2000 wird auf
+Gerichtsschreiberinnen und Gerichtsschreiber sowie bei Verhandlungen die Parteivertreterinnen und
+Parteivertreter in dunkler und dezenter Kleidung.
+2 Vorbehalten bleiben abweichende Verfügungen der Verfahrensleitung.
 
-den gleichen Zeitpunkt aufgehoben.
-Bern, 6. November 2003
+8. Konfliktregelung
+Art. 37
+1 Konflikte zwischen Richterinnen und Richtern werden nach Möglichkeit gerichtsintern beigelegt.
+2 Die Beteiligten sind verpflichtet, zunächst das Gespräch unter sich und falls erforderlich innerhalb der
+
+betroffenen Abteilung zu suchen.
+3 Führen diese Gespräche zu keiner Einigung, wird die Angelegenheit der Präsidentin oder dem
+
+Präsidenten des Verwaltungsgerichts unterbreitet, im Verhinderungsfall oder bei Befangenheit deren oder
+dessen Stellvertretung. Sie oder er zieht bei Bedarf die Geschäftsleitung bei. Diese trifft geeignete
+Massnahmen. Sie kann die Justizleitung einbeziehen.
+4 Scheitern sämtliche internen Versuche zur Beilegung des Konflikts und handelt es sich um eine
+
+wesentliche Angelegenheit, die im Rahmen der Oberaufsicht von Bedeutung sein kann, so informiert die
+Geschäftsleitung die Justizleitung zuhanden der Justizkommission des Grossen Rates.
+9. Information und Gerichtsberichterstattung
+Art. 38
+Information der Öffentlichkeit
+1 Urteile von besonderem Interesse werden veröffentlicht. Die Abteilungen regeln das Verfahren über die
+
+Auswahl der Urteile.
+2 Die Information der Öffentlichkeit über hängige und erledigte Fälle liegt in der Verantwortung der
+
+Abteilungspräsidentin oder des Abteilungspräsidenten.
+3 Die Generalsekretärin oder der Generalsekretär informiert die Öffentlichkeit über weitere Geschäfte und
+
+Tätigkeiten des Verwaltungsgerichts.
+Art. 39
+Gerichtsberichterstattung
+1 Wer über die Rechtsprechung des Verwaltungsgerichts Bericht erstattet, hat auf die schutzwürdigen
+
+Interessen der am Verfahren Beteiligten, insbesondere auf deren Privatsphäre, Rücksicht zu nehmen.
+2 Bei der Berichterstattung über Urteile, die nicht in einer öffentlichen Beratung oder Verhandlung
+
+ergangen sind, dürfen ohne Zustimmung der betroffenen Person keine Personennamen genannt werden.
+Die Abteilungspräsidentin oder der Abteilungspräsident kann Ausnahmen gestatten, insbesondere wenn
+die betroffene Person und das konkrete Verfahren in der Öffentlichkeit bereits bekannt sind.
+Art. 40
+Akkreditierung
+1 Medienschaffende, die regelmässig für in der Schweiz erscheinende oder niedergelassene Medien über
+
+die Rechtsprechung des Verwaltungsgerichts Bericht erstatten wollen, können ein schriftliches Gesuch um
+
+Akkreditierung einreichen.
+2 Die Geschäftsleitung erteilt die Akkreditierung, wenn
+
+a
+
+die Gesuchstellerin oder der Gesuchsteller die Voraussetzungen für die Eintragung in das
+Berufsregister erfüllt; dem Gesuch sind nebst Lebenslauf und Fotografie entsprechende
+Unterlagen wie Presseausweis und Bestätigung der Arbeitgeberin oder des Arbeitgebers oder
+dergleichen beizulegen; oder
+
+b
+
+die Gesuchstellerin oder der Gesuchsteller bereits beim Obergericht akkreditiert ist; dem Gesuch
+sind eine Bestätigung der entsprechenden Akkreditierung und ein Lebenslauf mit Fotografie
+beizulegen.
+
+3 Die Akkreditierung wird verweigert, wenn begründete Zweifel an der Vertrauenswürdigkeit der
+
+Gesuchstellerin oder des Gesuchstellers bestehen.
+Art. 41
+Dienstleistungen des Verwaltungsgerichts
+1 Die akkreditierten Medienschaffenden werden vom Verwaltungsgericht über angesetzte öffentliche
+
+Urteilsberatungen und Verhandlungen orientiert. Bei Urteilsberatungen wird in der Regel eine
+Sachverhaltsdarstellung abgegeben.
+2 Alle ergangenen Urteile stehen den akkreditierten Medienschaffenden vom ersten und fünfzehnten Tag
+
+eines jeden Monats an während dreier Arbeitstage auf dem Gerichtssekretariat zur Einsichtnahme offen,
+wenn nicht überwiegende Interessen entgegenstehen. Sie können anonymisiert werden.
+3 Den akkreditierten Medienschaffenden kann eine von der Abteilungspräsidentin oder dem
+
+Abteilungspräsidenten getroffene Auswahl von gefällten Urteilen zugestellt werden.
+4 Das Verwaltungsgericht kann für die Berichterstattung eine Sperrfrist vorsehen.
+
+Art. 42
+Dauer und Aufhebung der Akkreditierung, Sanktionen
+1 Die Akkreditierung erfolgt für die Dauer einer Präsidialperiode oder während einer laufenden Periode für
+
+deren Rest. Die Medienschaffenden haben rechtzeitig um Erneuerung der Akkreditierung nachzusuchen.
+2 Die Geschäftsleitung hebt die Akkreditierung auf, wenn die Voraussetzungen für deren Erteilung nicht
+
+mehr gegeben sind.
+3 Akkreditierte Medienschaffende, die gegen die Vorschriften dieses Reglements verstossen, können
+
+verwarnt werden. In schweren Fällen wird die Akkreditierung vorübergehend oder dauerhaft entzogen.
+4 Akkreditierte Medienschaffende sind für die Einhaltung der Vorschriften dieses Reglements auch dann
+
+verantwortlich, wenn an ihrer Stelle nicht akkreditierte Drittpersonen die Urteile bearbeiten.
+Art. 43
+Bild- und Tonaufnahmen
+Bild- und Tonaufnahmen im Gerichtsgebäude und bei dessen Zugängen sowie von Prozesshandlungen
+ausserhalb des Gebäudes sind nicht gestattet.
+10. Übergangs- und Schlussbestimmungen
+Art. 44
+Übergangsbestimmungen
+Medienschaffende, die für die einjährige Präsidialperiode 2010 akkreditiert worden sind, gelten auch für
+die nachfolgende Präsidialperiode 2011–2013 als akkreditiert.
+Art. 45
+Aufhebung eines Erlasses
+Das Geschäftsreglement des Verwaltungsgerichts des Kantons Bern vom 6. November 2003 wird
+aufgehoben (BSG 162.621).
+Art. 46
+Inkrafttreten und Veröffentlichung
+
+1 Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+2 Es wird in der Bernischen Gesetzessammlung publiziert.
+
+Bern, 22. September 2010
 Im Namen des Verwaltungsgerichts
-Der Präsident: Ludwig
-Der Gerichtsschreiber: Gruner
-Anhang I [Eingefügt am 9. 11. 2006]
-Gerichtsberichterstattung und Akkreditierung von Medienschaffenden (Art. 14 Abs. 2)
-1. Medienschaffende, welche die Voraussetzungen nach Artikel 14 Absatz 1 dieses Reglements
-erfüllen, werden auf schriftliches Gesuch hin akkreditiert.
-Der Nachweis für eine sachgerechte Gerichtsberichterstattung gilt als erbracht, wenn sich die
-Medienschaffenden über genügende juristische Kenntnisse aufgrund ihrer Studien oder ihrer
-bisherigen Tätigkeit ausweisen können.
-2. Das Gesuch hat die Angaben zu enthalten, welche für eine Nachprüfung der
-Akkreditierungsvoraussetzungen nötig sind. Dem Gesuch ist in jedem Fall ein ausführlicher
-Lebenslauf mit Foto beizulegen. Das Gesuch ist durch das auftraggebende Medium, bei
-Freischaffenden durch diese selber zu stellen.
-3. Die Medienschaffenden haben rechtzeitig vor Ablauf der Präsidialperiode (Art. 14 Abs. 1) um
-Erneuerung der Akkreditierung nachzusuchen.
-4. Die akkreditierten Medienschaffenden, welche die Akkreditierungsvoraussetzungen nicht mehr
-erfüllen, haben dies dem Verwaltungsgericht mitzuteilen.
-Die Verwaltungskommission hebt die Akkreditierung auf, wenn Medienschaffende die
-Zulassungsvoraussetzungen nicht mehr erfüllen.
-5. Die akkreditierten Medienschaffenden werden durch die Abteilungskanzleien über die Daten der
-öffentlichen Urteilsberatungen bzw. -verhandlungen und die Traktanden orientiert. Sie erhalten
-eine Sachverhaltsdarstellung der traktandierten Fälle.
-Auf schriftliche Anfrage kann die Abteilungspräsidentin oder der Abteilungspräsident
-ausnahmsweise diese Unterlagen auch nicht akkreditierten Medienschaffenden herausgeben.
-6. Den akkreditierten Medienschaffenden kann eine von der Abteilungspräsidentin oder vom
-Abteilungspräsidenten getroffene Auswahl von nicht an einer öffentlichen Beratung oder
-Verhandlung gefällten Urteilen zugestellt werden.
-7. Überdies stehen die nicht an einer öffentlichen Beratung oder Verhandlung ergangenen Urteile
-den akkreditierten Medienschaffenden vom zehnten Tag eines jeden Monats an während drei
-Arbeitstagen auf der Gerichtskanzlei zur Einsichtnahme offen, wenn nicht überwiegende
-Interessen entgegenstehen. Sie können anonymisiert werden.
-8. Bei der Gerichtsberichterstattung ist auf die das Privatleben berührenden schutzwürdigen
-Interessen der Parteien Rücksicht zu nehmen. Insbesondere dürfen bei der Berichterstattung
-über Urteile, die nicht in einer öffentlichen Beratung oder Verhandlung ergangen sind, keine
-Personennamen genannt werden.
-Die Abteilungspräsidentin oder der Abteilungspräsident kann Ausnahmen gestatten,
-insbesondere wenn die betroffene Person und das konkrete Verfahren in der Öffentlichkeit
-bereits bekannt sind.
-Die beim Verwaltungsgericht akkreditierten Medienschaffenden bleiben auch dann für die
-Einhaltung dieser Bestimmung verantwortlich, wenn an ihrer Stelle Dritte, die selber nicht
-akkreditiert sind, die Urteile bearbeiten.
-Anhang II
-6.11.2003 R
-BAG 03–109, in Kraft am 1.1.2004
-
-Änderungen
-16.9.2004 R
-BAG 04–65, in Kraft am 1. 11. 2004
-9.11.2006 R
-BAG 07–9, in Kraft am 1. 1. 2007
+Der Präsident: Scheidegger
+Der Generalsekretär: Bloesch
+Anhang
+22.9.2010 R
+BAG 10-79, in Kraft am 1. 1. 2011
