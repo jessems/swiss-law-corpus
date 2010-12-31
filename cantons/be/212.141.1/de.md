@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.141.1"
 title: "Einführungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/121989/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22029"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Art. 3
 Gerichtliche Beurteilung
 1 Verfügungen der Regierungsstatthalterin oder des Regierungsstatthalters sowie der Oberwaisenkammer
 
-der Stadt Bern können innert dreissig Tagen an den Appellationshof des Obergerichts weitergezogen
+der Stadt Bern können innert dreissig Tagen an das Obergericht [Fassung vom 27. 10. 2010] weitergezogen
 werden.
 2 Für das Verfahren gilt Artikel 23a des Gesetzes vom 28. Mai 1911 betreffend die Einführung des
 
@@ -66,3 +66,5 @@ BAG 05–119, in Kraft am 1. 7. 2005
 Änderungen
 25.3.2009 EV
 BAG 09–39, in Kraft am 1. 7. 2009
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011

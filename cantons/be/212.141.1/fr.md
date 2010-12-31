@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.141.1"
 title: "Einführungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/121989/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22029"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les conditions et la
 procédure régissant la stérilisation de personnes (Ordonnance
-d’introduction de la loi sur la stérilisation)
+d'introduction de la loi sur la stérilisation)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 88, alinéa 3 de la Constitution cantonale [RSB 101.1] et la loi fédérale du 17 décembre 2004 sur
+vu l'article 88, alinéa 3 de la Constitution cantonale [RSB 101.1] et la loi fédérale du 17 décembre 2004 sur
 les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation) [RS 211.111.1],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
@@ -36,13 +36,13 @@ stérilisation.
 Chambre des orphelins de la ville de Berne qui est compétente pour assumer la fonction d’autorité tutélaire
 de surveillance.
 Art. 3
-Jugement d’un tribunal
+Jugement d'un tribunal
 1 Les décisions rendues par le préfet ou la préfète ainsi que par la Chambre des orphelins de la ville de
 
-Berne peuvent être attaquées dans les 30 jours devant la Cour d’appel de la Cour suprême.
-2 L’article 23a de la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS) [RSB 211.1]
+Berne peuvent être attaquées dans les 30 jours devant la Cour suprême [Teneur du 27. 10. 2010] .
+2 L'article 23a de la loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1]
 
-s’applique par analogie à la procédure.
+s'applique par analogie à la procédure.
 Art. 4
 Annonces
 1 Les annonces au sens de l’article 10, alinéa 1 de la loi sur la stérilisation [RS 211.111.1] doivent être
@@ -65,6 +65,9 @@ le chancelier: Nuspliger
 Appendice
 19.10.2005 Oi
 ROB 05–119; en vigueur dès le 1. 7. 2005
-Modification
+Modifications
 25.3.2009 Oi
 ROB 09–39; en vigueur dès le 1. 7. 2009
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
