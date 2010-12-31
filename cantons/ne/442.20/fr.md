@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "442.20"
-title: "Loi sur les archives de l'Etat"
+title: "Loi sur l'archivage"
 lang: "fr"
-version: "1990-05-02"
-source: "https://www.lexfind.ch/tolv/61582/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11635"
 format: "pdf"
 ---
@@ -15,7 +15,11 @@ octobre
 1989
 
 Loi
-sur les archives de l'Etat
+sur les archives de l'Etat (LArch)1)
+
+Etat au
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 30 août 1989,
@@ -46,7 +50,9 @@ Le Conseil d'Etat fixe la durée et les modalités du préarchivage.
 Elimination de
 documents
 
-Art. 3 1Il ne peut être procédé à aucune élimination de documents sans tri
+1
+
+Art. 3 Il ne peut être procédé à aucune élimination de documents sans tri
 préalable.
 2
 
@@ -76,15 +82,20 @@ Application
 
 Art. 7 1Le Conseil d'Etat désigne le département chargé de l'application de la
 présente loi et règle l'organisation et les attributions du service des archives.
-2
+1)
 
-Il fixe notamment:
+er
 
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RLN XV 24
 
 1
 
 442.20
+2
+
+Il fixe notamment:
+
 a) la liste des documents destinés aux archives de l'Etat;
 b) la durée et les conditions du préarchivage;
 c) les conditions de consultation des archives;
@@ -92,8 +103,8 @@ d) les émoluments à percevoir.
 Modification du
 droit antérieur
 
-Art. 8 1L'article 39, alinéa 2, de la loi sur les communes, du 21 décembre
-19641), est abrogé et remplacé par la disposition suivante:
+Art. 82) 1L'article 39, alinéa 2, de la loi sur les communes, du 21 décembre
+19643), est abrogé et remplacé par la disposition suivante:
 Art. 39 ...
 2
 
@@ -102,12 +113,8 @@ la surveillance du département chargé de l'application de la loi sur les
 archives de l'Etat, du 9 octobre 1989.
 2
 
-L'article 66, alinéa 1, du code de procédure pénale neuchâteloise, du 19 avril
-19452), est abrogé et remplacé par la disposition suivante:
-Art. 66 1Quiconque désire consulter le dossier d'une affaire pénale
-définitivement terminée doit, si le dossier n'a pas encore été versé aux
-archives de l'Etat, en faire la demande écrite et motivée au ministère
-public.
+Abrogé
+
 Promulgation
 
 Art. 9
@@ -124,10 +131,12 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 2 mai 1990.
 L'entrée en vigueur est immédiate.
 
-1)
 2)
+3)
 
 2
 
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RSN 171.1
-RSN 322.0
