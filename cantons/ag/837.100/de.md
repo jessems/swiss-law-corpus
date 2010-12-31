@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.100/versions/754/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.100/versions/1390/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/726"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
 (EG KVG)
 
-Vom 05.09.1995 (Stand 01.01.2009)
+Vom 05.09.1995 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -252,7 +252,7 @@ bei der SVA Aargau die Drittauszahlung des Anspruchs beantragen.
 
 <sup>1</sup> Das Kantonale Versicherungsgericht ist im Rahmen des KVG für die Entscheidung von Streitigkeiten der Versicherer unter sich, mit Versicherten oder mit Dritten zuständig.
 
-<sup>2</sup> Es ist auch für die Entscheidung von Streitigkeiten aus Zusatzversicherungen zur obligatorischen Krankenpflegeversicherung zuständig.
+<sup>2</sup> Die Zuständigkeit des Versicherungsgerichts für Streitigkeiten aus Zusatzversicherungen zur obligatorischen Krankenpflegeversicherung richtet sich nach dem Einführungsgesetz zur Schweizerischen Zivilprozessordnung (EG ZPO) vom 23. März 2010[^5]. \*
 
 <sup>3</sup> … \*
 
@@ -281,7 +281,7 @@ bei der SVA Aargau die Drittauszahlung des Anspruchs beantragen.
 
 <sup>2</sup> Gehilfenschaft und Versuch sind strafbar.
 
-<sup>3</sup> Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches[^5] betreffend Übertretungen.
+<sup>3</sup> Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches[^6] betreffend Übertretungen.
 
 # 10. Übergangs- und Schlussbestimmungen
 
@@ -293,11 +293,11 @@ bei der SVA Aargau die Drittauszahlung des Anspruchs beantragen.
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 
-- a) § 11 des Gesetzes über den Bau, Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971[^6];
-- b) die Verordnung des Grossen Rates über den Vollzug des Bundesgesetzes über die Kranken- und Unfallversicherung vom 10. März 1947[^7];
-- c) § 4a des Spitalgesetzes[^8] und § 56 Abs. 1 des Gesundheitsgesetzes vom 10. November 1987[^9], soweit sie den Anspruch der «Heilbäder» auf Betriebsbeiträge betreffen und Art. 49 Abs. 1 und 2 KVG auch auf Rheumakliniken Anwendung finden.
+- a) § 11 des Gesetzes über den Bau, Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971[^7];
+- b) die Verordnung des Grossen Rates über den Vollzug des Bundesgesetzes über die Kranken- und Unfallversicherung vom 10. März 1947[^8];
+- c) § 4a des Spitalgesetzes[^9] und § 56 Abs. 1 des Gesundheitsgesetzes vom 10. November 1987[^10], soweit sie den Anspruch der «Heilbäder» auf Betriebsbeiträge betreffen und Art. 49 Abs. 1 und 2 KVG auch auf Rheumakliniken Anwendung finden.
 
-<sup>2</sup> Das Gesundheitsgesetz vom 10. November 1987[^10] wird wie folgt geändert:
+<sup>2</sup> Das Gesundheitsgesetz vom 10. November 1987[^11] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -317,7 +317,7 @@ Gut
 
 *Angenommen in der Volksabstimmung vom 26. November 1995, 28. November 1999.*
 
-*Inkrafttreten: 1. Februar 1996*[^11]
+*Inkrafttreten: 1. Februar 1996*[^12]
 
 1996 S. 36
 
@@ -367,6 +367,9 @@ Gut
 | 04.12.2007 | 01.01.2009 | § 32a | eingefügt | 2008 S. 372 |
 | 04.12.2007 | 01.01.2009 | § 32b | eingefügt | 2008 S. 372 |
 | 18.03.2008 | 01.01.2009 | § 33 Abs. 1 | geändert | 2008 S. 419 |
+| 23.03.2010 | 01.01.2011 | § 23 Abs. 1 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 23 Abs. 2 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 32 Abs. 2 | geändert | 2010/5-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -398,7 +401,9 @@ Gut
 | § 21 Abs. 4 | 31.08.1999 | 01.01.2000 | eingefügt | 1999 S. 391 |
 | § 22 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 30 |
 | § 23 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 30 |
+| § 23 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 23 Abs. 2 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 30 |
+| § 23 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 24 | 30.10.2007 | 01.01.2008 | totalrevidiert | 2008 S. 30 |
 | § 25 | 30.10.2007 | 01.01.2008 | totalrevidiert | 2008 S. 30 |
 | § 27 Abs. 2 | 30.10.2007 | 01.01.2008 | aufgehoben | 2008 S. 30 |
@@ -409,6 +414,7 @@ Gut
 | § 31 Abs. 2 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 30 |
 | § 31 Abs. 3 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 30 |
 | § 31 Abs. 4 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 372 |
+| § 32 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 32 Abs. 3 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 372 |
 | Titel 8<sup>bis</sup>. | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 372 |
 | § 32a | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 372 |
@@ -419,10 +425,11 @@ Gut
 [^2]: SR 961.01
 [^3]: SR 832.10
 [^4]: SAR 271.200
-[^5]: SR 311.0
-[^6]: AGS Bd. 7 S. 719; Bd. 12 S. 575; 1995 S. 143
-[^7]: AGS Bd. 3 S. 531; Bd. 6 S. 265
-[^8]: AGS Bd. 7 S. 719; Bd. 12 S. 575; 1995 S. 143
-[^9]: AGS Bd. 12 S. 553; 1995 S. 146
+[^5]: SAR 221.200
+[^6]: SR 311.0
+[^7]: AGS Bd. 7 S. 719; Bd. 12 S. 575; 1995 S. 143
+[^8]: AGS Bd. 3 S. 531; Bd. 6 S. 265
+[^9]: AGS Bd. 7 S. 719; Bd. 12 S. 575; 1995 S. 143
 [^10]: AGS Bd. 12 S. 553; 1995 S. 146
-[^11]: RRB vom 15. Januar 1996 (AGS 1996 S. 45).
+[^11]: AGS Bd. 12 S. 553; 1995 S. 146
+[^12]: RRB vom 15. Januar 1996 (AGS 1996 S. 45).
