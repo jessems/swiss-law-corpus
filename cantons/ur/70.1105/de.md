@@ -1,388 +1,235 @@
 ---
 jurisdiction: "UR"
 number: "70.1105"
-title: "REGLEMENT über die Berufs- und Weiterbildung"
+title: "Reglement über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/90473/de"
+version: "2011-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1105/versions/827/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18216"
-format: "pdf"
+format: "lexwork"
 ---
 
 70.1105
-REGLEMENT
-über die Berufs- und Weiterbildung (BWR)
-(vom 18. Dezember 2007 1 ; Stand am 1. Mai 2010)
+
+Reglement<br>über die Berufs- und Weiterbildung
+
+(BWR)
+
+Vom 18.12.2007 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 38 Absatz 2 der Verordnung vom 20. Dezember 2006
-über die Berufs- und Weiterbildung (BWV) 2 ,
+
+gestützt auf Artikel 38 Absatz 2 der Verordnung vom 20. Dezember 2006 über die Berufs- und Weiterbildung (BWV, RB 70.1103),
+
 beschliesst:
-1. Kapitel:
 
-BERUFLICHE GRUNDBILDUNG
+# 1 Berufliche Grundbildung
 
-Artikel 1
-
-Lehrvertrag
-
-1 Der
-
-Lehrvertrag ist mit dem vom Kanton zur Verfügung gestellten Vertragsformular abzuschliessen und dem Amt für Berufsbildung und Mittelschulen in der Regel bis Ende Mai, spätestens jedoch vor Beginn des
-Schuljahrs an der zu besuchenden Berufsfachschule zur Genehmigung einzureichen.
-2 Das Amt für Berufsbildung und Mittelschulen genehmigt den Lehrvertrag,
-wenn die bundesrechtlichen Voraussetzungen erfüllt sind.
-Artikel 2
+###### Artikel 1 Lehrvertrag
 
-Beginn der Berufslehre
+<sup>1</sup> Der Lehrvertrag ist mit dem vom Kanton zur Verfügung gestellten Vertragsformular abzuschliessen und dem Amt für Berufsbildung und Mittelschulen in der Regel bis Ende Mai, spätestens jedoch vor Beginn des Schuljahrs an der zu besuchenden Berufsfachschule zur Genehmigung einzureichen.
 
-Die Lehre beginnt frühestens am 1. Juli und spätestens bei Beginn des
-Schuljahrs an der zu besuchenden Berufsfachschule. Über Ausnahmen
-entscheidet das Amt für Berufsbildung und Mittelschulen auf Antrag der Vertragsparteien und nach Anhörung der zugewiesenen Berufsfachschule.
-Artikel 3
+<sup>2</sup> Das Amt für Berufsbildung und Mittelschulen genehmigt den Lehrvertrag, wenn die bundesrechtlichen Voraussetzungen erfüllt sind.
 
-Erteilen der Bildungsbewilligung
-a) Grundsatz
+###### Artikel 2 Beginn der Berufslehre
 
-1 Lehrbetriebe
+<sup>1</sup> Die Lehre beginnt frühestens am 1. Juli und spätestens bei Beginn des Schuljahrs an der zu besuchenden Berufsfachschule. Über Ausnahmen entscheidet das Amt für Berufsbildung und Mittelschulen auf Antrag der Vertragsparteien und nach Anhörung der zugewiesenen Berufsfachschule.
 
-dürfen Lehrverträge nur abschliessen, wenn sie über eine
-Bildungsbewilligung im entsprechenden Beruf verfügen.
-2 Das Amt für Berufsbildung und Mittelschulen erteilt die Bildungsbewilligung auf Gesuch hin, wenn die gesetzlichen Voraussetzungen erfüllt sind.
-Die Bildungsbewilligung kann befristet oder mit Auflagen verbunden werden,
-um den Bildungserfolg sicherzustellen.
-___________
-1
-2
+###### Artikel 3 Erteilen der Bildungsbewilligung: Grundsatz
 
-AB vom 4. Januar 2008
-RB 70.1103
+<sup>1</sup> Lehrbetriebe dürfen Lehrverträge nur abschliessen, wenn sie über eine Bildungsbewilligung im entsprechenden Beruf verfügen.
 
-1
+<sup>2</sup> Das Amt für Berufsbildung und Mittelschulen erteilt die Bildungsbewilligung auf Gesuch hin, wenn die gesetzlichen Voraussetzungen erfüllt sind. Die Bildungsbewilligung kann befristet oder mit Auflagen verbunden werden, um den Bildungserfolg sicherzustellen.
 
-70.1105
-3 Das
+<sup>3</sup> Das Amt für Berufsbildung und Mittelschulen prüft, ob die gesetzlichen Voraussetzungen für das Erteilen der Bildungsbewilligung erfüllt sind. Es zieht dazu Fachberaterinnen und Fachberater der Organisationen der Arbeitswelt bei. Die Entschädigung erfolgt gemäss den Ansätzen nach Artikel 11.
 
-Amt für Berufsbildung und Mittelschulen prüft, ob die gesetzlichen
-Voraussetzungen für das Erteilen der Bildungsbewilligung erfüllt sind. Es
-zieht dazu Fachberaterinnen und Fachberater der Organisationen der Arbeitswelt bei. Die Entschädigung erfolgt gemäss den Ansätzen nach Artikel
-11.
+###### Artikel 4 Erteilen der Bildungsbewilligung: Ausnahmen
 
-Artikel 4
+<sup>1</sup> Eine Bildungsbewilligung kann ausnahmsweise nach Anhörung der für den entsprechenden Beruf zuständigen Organisation der Arbeitswelt auch dann erteilt werden, wenn nicht alle Voraussetzungen der Verordnung über die berufliche Grundbildung des entsprechenden Berufes erfüllt sind. Voraussetzungen dafür sind:
 
-b) Ausnahmen
+- a) ein Mangel an Ausbildungsplätzen in beruflicher Praxis in der entsprechenden beruflichen Grundbildung
+- b) dass die Voraussetzungen beim Lehrbetrieb einen möglichen Bildungserfolg zulassen
 
-1 Eine
+<sup>2</sup> In begründeten Einzelfällen kann das Amt für Berufsbildung und Mittelschulen nach Anhörung der für den entsprechenden Beruf zuständigen Organisation der Arbeitswelt einem Lehrbetrieb erlauben, mehr Lehr- oder Praktikumsverträge abzuschliessen, als die Verordnung über die berufliche Grundbildung des entsprechenden Berufes erlaubt. Dies ist namentlich dann der Fall, wenn:
 
-Bildungsbewilligung kann ausnahmsweise nach Anhörung der für
-den entsprechenden Beruf zuständigen Organisation der Arbeitswelt auch
-dann erteilt werden, wenn nicht alle Voraussetzungen der Verordnung über
-die berufliche Grundbildung des entsprechenden Berufes erfüllt sind. Voraussetzungen dafür sind:
-a) ein Mangel an Ausbildungsplätzen in beruflicher Praxis in der entsprechenden beruflichen Grundbildung;
-b) dass die Voraussetzungen beim Lehrbetrieb einen möglichen Bildungserfolg zulassen.
-2 In begründeten Einzelfällen kann das Amt für Berufsbildung und Mittelschulen nach Anhörung der für den entsprechenden Beruf zuständigen Organisation der Arbeitswelt einem Lehrbetrieb erlauben, mehr Lehr- oder
-Praktikumsverträge abzuschliessen, als die Verordnung über die berufliche
-Grundbildung des entsprechenden Berufes erlaubt. Dies ist namentlich
-dann der Fall, wenn:
-a) ein Lehrjahr infolge Nichtbestehens des Qualifikationsverfahren wiederholt werden muss;
-b) der Lehrbetrieb sich bereit erklärt, ein in einem anderen Betrieb aufgelöstes Lehrverhältnis weiterzuführen;
-c) ein Mangel an verfügbaren Lehrstellen im entsprechenden Beruf besteht.
-Artikel 5
+- a) ein Lehrjahr lge Nichtbestehens des Qualifikationsverfahren wiederholt werden muss
+- b) der Lehrbetrieb sich bereit erklärt, ein in einem anderen Betrieb aufgelöstes Lehrverhältnis weiterzuführen
+- c) ein Mangel an verfügbaren Lehrstellen im entsprechenden Beruf besteht
 
-Verweigerung und Entzug der Bildungsbewilligung
+###### Artikel 5 Verweigerung und Entzug der Bildungsbewilligung
 
-1 Das Amt für Berufsbildung und Mittelschulen kann die Bildungsbewilligung
+<sup>1</sup> Das Amt für Berufsbildung und Mittelschulen kann die Bildungsbewilligung verweigern oder entziehen, wenn:
 
-verweigern oder entziehen, wenn:
-a) die Bildung in beruflicher Praxis ungenügend ist;
-b) die Berufsbildnerinnen und Berufsbildner nicht über die notwendigen
-fachlichen oder persönlichen Voraussetzungen verfügen;
-c) betriebliche oder andere gesetzliche Voraussetzungen nicht erfüllt sind;
-d) gesetzliche Pflichten oder mit der Bildungsbewilligung verbundene Auflagen verletzt werden.
-2 Wird die Bildungsbewilligung entzogen, ist der Lehrvertrag unverzüglich
-aufzulösen. Will die oder der Lernende die Berufslehre weiterführen, ist das
-Amt für Berufsbildung und Mittelschulen bei der Suche nach einem neuen
-Lernort behilflich.
-2
+- a) die Bildung in beruflicher Praxis ungenügend ist
+- b) die Berufsbildnerinnen und Berufsbildner nicht über die notwendigen fachlichen oder persönlichen Voraussetzungen verfügen
+- c) betriebliche oder andere gesetzliche Voraussetzungen nicht erfüllt sind
+- d) gesetzliche Pflichten oder mit der Bildungsbewilligung verbundene Auflagen verletzt werden
 
-70.1105
-3 Bei Lehrbetriebsverbünden kann sich der Entzug der Bildungsbewilligung
+<sup>2</sup> Wird die Bildungsbewilligung entzogen, ist der Lehrvertrag unverzüglich aufzulösen. Will die oder der Lernende die Berufslehre weiterführen, ist das Amt für Berufsbildung und Mittelschulen bei der Suche nach einem neuen Lernort behilflich.
 
-auf den fehlbaren Lehrbetrieb beschränken, sofern die übrigen Lehrbetriebe
-die gesetzlichen Voraussetzungen erfüllen. Das Amt für Berufsbildung und
-Mittelschulen unterstützt diese Lehrbetriebe bei der Weiterführung der Bildung in beruflicher Praxis.
-Artikel 6
+<sup>3</sup> Bei Lehrbetriebsverbünden kann sich der Entzug der Bildungsbewilligung auf den fehlbaren Lehrbetrieb beschränken, sofern die übrigen Lehrbetriebe die gesetzlichen Voraussetzungen erfüllen. Das Amt für Berufsbildung und Mittelschulen unterstützt diese Lehrbetriebe bei der Weiterführung der Bildung in beruflicher Praxis.
 
-Fachkundige individuelle Begleitung
+###### Artikel 6 Fachkundige individuelle Begleitung
 
-1 Ist bei der zweijährigen Grundbildung (Attest) der Bildungserfolg trotz zu-
+<sup>1</sup> Ist bei der zweijährigen Grundbildung (Attest) der Bildungserfolg trotz zumutbarer Anstrengungen der oder des Lernenden in Frage gestellt, entscheidet das Amt für Berufsbildung und Mittelschulen über eine fachkundige individuelle Begleitung. Die oder der Lernende, die Berufsfachschule und der Lehrbetrieb sind vorgängig anzuhören.
 
-mutbarer Anstrengungen der oder des Lernenden in Frage gestellt, entscheidet das Amt für Berufsbildung und Mittelschulen über eine fachkundige
-individuelle Begleitung. Die oder der Lernende, die Berufsfachschule und
-der Lehrbetrieb sind vorgängig anzuhören.
-2 Das Amt für Berufsbildung und Mittelschulen sorgt dafür, dass genügend
-Fachleute für die fachkundige individuelle Begleitung zur Verfügung stehen.
-3 Bei entsprechendem Bedarf umfasst die fachkundige individuelle Begleitung alle Lernorte und das Umfeld der oder des Lernenden, soweit es mit
-der Ausbildung zusammenhängt.
-Artikel 7
+<sup>2</sup> Das Amt für Berufsbildung und Mittelschulen sorgt dafür, dass genügend Fachleute für die fachkundige individuelle Begleitung zur Verfügung stehen.
 
-Koordination
+<sup>3</sup> Bei entsprechendem Bedarf umfasst die fachkundige individuelle Begleitung alle Lernorte und das Umfeld der oder des Lernenden, soweit es mit der Ausbildung zusammenhängt.
 
-Das Amt für Berufsbildung und Mittelschulen sorgt in enger Zusammenarbeit mit den Berufsfachschulen für die Koordination zwischen den an der
-beruflichen Grundbildung beteiligten Personen und Organisationen.
-Artikel 8
+###### Artikel 7 Koordination
 
-Berufsfachschulunterricht
+<sup>1</sup> Das Amt für Berufsbildung und Mittelschulen sorgt in enger Zusammenarbeit mit den Berufsfachschulen für die Koordination zwischen den an der beruflichen Grundbildung beteiligten Personen und Organisationen.
 
-1 Das Amt für Berufsbildung und Mittelschulen weist die Lernenden einer
+###### Artikel 8 Berufsfachschulunterricht
 
-Berufsfachschule zu.
-2 Das Amt für Berufsbildung und Mittelschulen entscheidet über den Besuch
+<sup>1</sup> Das Amt für Berufsbildung und Mittelschulen weist die Lernenden einer Berufsfachschule zu.
 
-von Freikursen und Stützkursen, wenn sich die Lehrvertragsparteien und die
-Berufsfachschule nicht einigen können.
-2. Kapitel:
+<sup>2</sup> Das Amt für Berufsbildung und Mittelschulen entscheidet über den Besuch von Freikursen und Stützkursen, wenn sich die Lehrvertragsparteien und die Berufsfachschule nicht einigen können.
 
-QUALIFIKATIONSVERFAHREN
+# 2 Qualifikationsverfahren
 
-1. Abschnitt:
+## 2.1 Organisation und Zuständigkeiten
 
-Organisation und Zuständigkeiten
+###### Artikel 9 Zuständigkeiten
 
-Artikel 9
+<sup>1</sup> Das Amt für Berufsbildung und Mittelschulen organisiert und koordiniert die Qualifikationsverfahren in Zusammenarbeit mit den Berufs- und Berufsfachschulen, Organisationen der Arbeitswelt, Lehrbetrieben und dritten Lernorten. Es:
 
-Zuständigkeiten
+- a) ordnet Zwischenqualifizierungen nach Artikel 3 BWV (RB 70.1103) an
+- b) entscheidet über die Anrechnung von Lernleistungen und über Gleichwertigkeitserklärungen
+- c) entscheidet über die Befreiung von einzelnen Qualifikationsbereichen und nach Anhörung der Berufsfachschule über die Befreiung vom Besuch des Berufsfachschulunterrichts
+- d) entscheidet nach Anhörung der schulischen Prüfungsleitung oder der Chefexpertinnen oder ‑experten über die Gewährung von Erleichterungen beim Qualifikationsverfahren
+- e) überwacht die Validierung von Prüfungsaufgaben
+- f) ernennt mit Ausnahme jener an der Kantonalen Berufsfachschule die Chef- und Prüfungsexpertinnen und ‑experten
+- g) überwacht den ordnungsgemässen Prüfungsablauf
+- h) \* verfügt das Resultat des Qualifikationsverfahrens und erlässt die notwendigen Prüfungsvorschriften und Weisungen
+- i) stellt die Ausweise und Titel aus
+- j) erstattet der Berufsbildungskommission jährlich Bericht über Ablauf und Ergebnis der Qualifikationsverfahren
 
-1 Das Amt für Berufsbildung und Mittelschulen organisiert und koordiniert
+<sup>2</sup> Die Schulkommission der Kantonalen Berufsfachschule ernennt die schulischen Prüfungsleitungen und die schulischen Expertinnen und Experten und reicht sie dem Amt für Berufsbildung und Mittelschulen zur Bestätigung ein.
 
-die Qualifikationsverfahren in Zusammenarbeit mit den Berufs- und Berufsfachschulen, Organisationen der Arbeitswelt, Lehrbetrieben und dritten
-Lernorten. Es:
+<sup>3</sup> Die schulischen Prüfungsleitungen und die Chefexpertinnen und ‑experten sind gegenüber den Expertinnen und Experten weisungsbefugt.
 
-3
+###### Artikel 10 Benutzung von Infrastrukturen
 
-70.1105
-a) ordnet Zwischenqualifizierungen nach Artikel 3 BWV 3 an;
-b) entscheidet über die Anrechnung von Lernleistungen und über Gleichwertigkeitserklärungen;
-c) entscheidet über die Befreiung von einzelnen Qualifikationsbereichen
-und nach Anhörung der Berufsfachschule über die Befreiung vom Besuch des Berufsfachschulunterrichts;
-d) entscheidet nach Anhörung der schulischen Prüfungsleitung oder der
-Chefexpertinnen oder -experten über die Gewährung von Erleichterungen beim Qualifikationsverfahren;
-e) überwacht die Validierung von Prüfungsaufgaben;
-f) ernennt mit Ausnahme jener an der Kantonalen Berufsfachschule die
-Chef- und Prüfungsexpertinnen und -experten;
-g) überwacht den ordnungsgemässen Prüfungsablauf;
-h) verfügt das Resultat des Qualifikationsverfahrens und erlässt die notwendigen Prüfungsvorschriften und Weisungen; 4
-i) stellt die Ausweise und Titel aus;
-j) erstattet der Berufsbildungskommission jährlich Bericht über Ablauf und
-Ergebnis der Qualifikationsverfahren.
-2 Die Schulkommission der Kantonalen Berufsfachschule ernennt die schulischen Prüfungsleitungen und die schulischen Expertinnen und Experten
-und reicht sie dem Amt für Berufsbildung und Mittelschulen zur Bestätigung
-ein.
-3 Die schulischen Prüfungsleitungen und die Chefexpertinnen und -experten
-sind gegenüber den Expertinnen und Experten weisungsbefugt.
-Artikel 10
+<sup>1</sup> Bei Bedarf und wenn die Kapazitäten dies zulassen, sind die Räume und Einrichtungen von überbetrieblichen Kursen und Berufsfachschulen gebührenfrei für Qualifikationsverfahren zur Verfügung zu stellen.
 
-Benutzung von Infrastrukturen
+###### Artikel 11 Entschädigungen
 
-Bei Bedarf und wenn die Kapazitäten dies zulassen, sind die Räume und
-Einrichtungen von überbetrieblichen Kursen und Berufsfachschulen gebührenfrei für Qualifikationsverfahren zur Verfügung zu stellen.
-Artikel 11
+<sup>1</sup> Die Entschädigung der Prüfungsexpertinnen und Prüfungsexperten beträgt 40 Franken pro Arbeitsstunde. Die Spesenentschädigung richtet sich nach den Bestimmungen der Personalverordnung{ (RB 2.4211). \*
 
-Entschädigungen
+<sup>2</sup> Das Amt für Berufsbildung und Mittelschulen legt Grundsätze für das Festlegen der entschädigungsberechtigten Arbeitsstunden fest. In diesem Rahmen bestimmen die schulischen Prüfungsleitungen und die Chefexpertinnen und ‑experten den entschädigungsberechtigten Umfang im Einzelfall.
 
-1 Die
+## 2.2 Rechte und Pflichten der Lernenden
 
-Entschädigung der Prüfungsexpertinnen und Prüfungsexperten beträgt 30 Franken pro Arbeitsstunde. Die Spesenentschädigung richtet sich
-nach den Bestimmungen der Personalverordnung 5 .
-2 Das Amt für Berufsbildung und Mittelschulen legt Grundsätze für das Festlegen der entschädigungsberechtigten Arbeitsstunden fest. In diesem Rahmen bestimmen die schulischen Prüfungsleitungen und die Chefexpertinnen
-und -experten den entschädigungsberechtigten Umfang im Einzelfall.
-___________
-3
+###### Artikel 12 Verhinderung
 
-RB 70.1103
-Fassung gemäss RRB vom 23. März 2010, in Kraft gesetzt auf den 1. Mai 2010
-(AB vom 1. April 2010).
-5
-RB 2.4211
-4
+<sup>1</sup> Wer ein Qualifikationsverfahren oder Teile davon aus wichtigen Gründen wie Krankheit oder Unfall nicht antreten oder zu Ende führen kann, hat die Prüfungsleitung umgehend zu informieren und die Absenz beispielsweise mittels eines Arztzeugnisses zu begründen. Liegen wichtige Gründe vor, kann das Amt für Berufsbildung und Mittelschulen nach Anhörung der schulischen Prüfungsleitungen und der Chefexpertinnen und ‑experten besondere Nachprüfungen anordnen.
 
-4
+<sup>2</sup> Fehlen wichtige Gründe oder wird die Verhinderung nicht begründet, hat die angemeldete Person die verursachten Kosten zu tragen. Die verpassten Teile des Qualifikationsverfahrens gelten als nicht bestanden.
 
-70.1105
-2. Abschnitt:
+###### Artikel 13 Unregelmässigkeiten
 
-Rechte und Pflichten der Lernenden
+<sup>1</sup> Bei Verstoss gegen Prüfungsvorschriften oder Weisungen der Prüfungsorgane und bei Unregelmässigkeiten im Qualifikationsverfahren, wie Gebrauch unerlaubter Hilfsmittel, unerlaubte Kommunikation mit Dritten, nicht selbstständige Erarbeitung von schriftlichen Arbeiten oder Erstellung von Plagiaten, kann das Qualifikationsverfahren vom Amt für Berufsbildung und Mittelschulen auf Antrag der Prüfungsleitung oder der Chefexpertinnen und ‑experten ganz oder teilweise für nicht bestanden erklärt werden.
 
-Artikel 12
+###### Artikel 14 Verwendung der Prüfungsstücke
 
-Verhinderung
+<sup>1</sup> Über die Verwendung der Prüfungsstücke nach Abschluss der Qualifikationsverfahren in der beruflichen Grundbildung entscheidet das Amt für Berufsbildung und Mittelschulen. Die Lernenden können die Prüfungsstücke in der Regel gegen Vergütung des Materialwerts für sich beanspruchen.
 
-1 Wer ein Qualifikationsverfahren oder Teile davon aus wichtigen Gründen
+## 2.3 Übertragung von Qualifikationsverfahren
 
-wie Krankheit oder Unfall nicht antreten oder zu Ende führen kann, hat die
-Prüfungsleitung umgehend zu informieren und die Absenz beispielsweise
-mittels eines Arztzeugnisses zu begründen. Liegen wichtige Gründe vor,
-kann das Amt für Berufsbildung und Mittelschulen nach Anhörung der schulischen Prüfungsleitungen und der Chefexpertinnen und -experten besondere Nachprüfungen anordnen.
-2 Fehlen wichtige Gründe oder wird die Verhinderung nicht begründet, hat
-die angemeldete Person die verursachten Kosten zu tragen. Die verpassten
-Teile des Qualifikationsverfahrens gelten als nicht bestanden.
-Artikel 13
+###### Artikel 15
 
-Unregelmässigkeiten
+<sup>1</sup> Der Regierungsrat kann Organisationen der Arbeitswelt mit einem Leistungsauftrag die Durchführung der Qualifikationsverfahren in einem oder mehreren Berufen übertragen.
 
-Bei Verstoss gegen Prüfungsvorschriften oder Weisungen der Prüfungsorgane und bei Unregelmässigkeiten im Qualifikationsverfahren, wie
-Gebrauch unerlaubter Hilfsmittel, unerlaubte Kommunikation mit Dritten,
-nicht selbstständige Erarbeitung von schriftlichen Arbeiten oder Erstellung
-von Plagiaten, kann das Qualifikationsverfahren vom Amt für Berufsbildung
-und Mittelschulen auf Antrag der Prüfungsleitung oder der Chefexpertinnen
-und -experten ganz oder teilweise für nicht bestanden erklärt werden.
-Artikel 14
+<sup>2</sup> Das Amt für Berufsbildung und Mittelschulen nimmt in dem für das Qualifikationsverfahren zuständigen Organ der beauftragten Organisationen der Arbeitswelt Einsitz.
 
-Verwendung der Prüfungsstücke
+<sup>3</sup> Die Bestimmungen nach Artikel 9 bis 14 gelten sinngemäss.
 
-Über die Verwendung der Prüfungsstücke nach Abschluss der Qualifikationsverfahren in der beruflichen Grundbildung entscheidet das Amt für Berufsbildung und Mittelschulen. Die Lernenden können die Prüfungsstücke in
-der Regel gegen Vergütung des Materialwerts für sich beanspruchen.
-3. Abschnitt:
+## 2.4 Anrechnung von Lernleistungen und Nachholbildung
 
-Übertragung von Qualifikationsverfahren
+###### Artikel 16 Anrechnung von Lernleistungen
 
-Artikel 15
-1 Der Regierungsrat kann Organisationen der Arbeitswelt mit einem Leis-
+<sup>1</sup> Das Amt für Berufsbildung und Mittelschulen entscheidet in Zusammenarbeit mit den entsprechenden Organisationen der Arbeitswelt über die Anerkennung nicht formal erworbener Bildung und die Zulassung zum Qualifikationsverfahren.
 
-tungsauftrag die Durchführung der Qualifikationsverfahren in einem oder
-mehreren Berufen übertragen.
-2 Das Amt für Berufsbildung und Mittelschulen nimmt in dem für das Qualifikationsverfahren zuständigen Organ der beauftragten Organisationen der
-Arbeitswelt Einsitz.
-3 Die Bestimmungen nach Artikel 9 bis 14 gelten sinngemäss.
+<sup>2</sup> Es stellt nach Anhörung der Chefexpertin oder des ‑experten im entsprechenden Beruf einen Ausweis für die nicht formal erworbene Bildung (Validierung) aus, wenn:
 
-5
+- a) die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche praktische Erfahrungen erworben worden sind, zusammengestellt und dokumentiert sind (Selbstevaluation) und
+- b) diese Kompetenzen durch die Anbieter von Berufsbildung institutionell überprüft und anerkannt worden sind (Fremdevaluation)
 
-70.1105
-4. Abschnitt:
+###### Artikel 17 Nachholbildung
 
-Anrechnung von Lernleistungen und Nachholbildung
+<sup>1</sup> Das Amt für Berufsbildung und Mittelschulen prüft unter Beizug entsprechender Expertinnen und Experten die Voraussetzungen, welche die Lernenden für eine Nachholbildung mitbringen müssen und legt die noch zu erbringenden Lernleistungen fest.
 
-Artikel 16
+<sup>2</sup> Für Lernende ohne Abschluss auf der Sekundarstufe II übernimmt der Kanton im Rahmen von interkantonalen Vereinbarungen die entsprechenden Schulgelder. Alle übrigen haben sich gemäss «Reglement über die Gebühren (noch zu erstellen)» an den Schulgeldkosten zu beteiligen.
 
-Anrechnung von Lernleistungen
+# 3 Überbetriebliche Kurse
 
-1 Das Amt für Berufsbildung und Mittelschulen entscheidet in Zusammenar-
+###### Artikel 18 Voraussetzungen
 
-beit mit den entsprechenden Organisationen der Arbeitswelt über die Anerkennung nicht formal erworbener Bildung und die Zulassung zum Qualifikationsverfahren.
-2 Es stellt nach Anhörung der Chefexpertin oder des -experten im entsprechenden Beruf einen Ausweis für die nicht formal erworbene Bildung (Validierung) aus, wenn:
-a) die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche praktische Erfahrungen erworben worden
-sind, zusammengestellt und dokumentiert sind (Selbstevaluation), und
-b) diese Kompetenzen durch die Anbieter von Berufsbildung institutionell
-überprüft und anerkannt worden sind (Fremdevaluation).
-Artikel 17
+<sup>1</sup> Beiträge an überbetriebliche Kurse werden ausgerichtet, wenn:
 
-Nachholbildung
+- a) die Qualitätsentwicklung nach Artikel 8 des Berufsbildungsgesetzes (SR 412.10) sichergestellt ist
+- b) die Anbieter von überbetrieblichen Kursen mit den Berufsfachschulen und den Lehrbetrieben zusammenarbeiten
+- c) allfällige Vorgaben des Amts für Berufsbildung und Mittelschulen eingehalten werden
+- d) die Inhalte der Kurse den gesetzlichen Voraussetzungen der massgebenden Verordnungen über die berufliche Grundbildung des Bundesamts und den entsprechenden Bildungsplänen genügen
 
-1 Das Amt für Berufsbildung und Mittelschulen prüft unter Beizug entspre-
+###### Artikel 19 Höhe der Beiträge
 
-chender Expertinnen und Experten die Voraussetzungen, welche die Lernenden für eine Nachholbildung mitbringen müssen und legt die noch zu
-erbringenden Lernleistungen fest.
-2 Für Lernende ohne Abschluss auf der Sekundarstufe II übernimmt der
-Kanton im Rahmen von interkantonalen Vereinbarungen die entsprechenden Schulgelder. Alle übrigen haben sich gemäss «Reglement über die Gebühren (noch zu erstellen)» an den Schulgeldkosten zu beteiligen.
-3. Kapitel:
+<sup>1</sup> Die Höhe der Beiträge richtet sich nach den interkantonal vereinbarten Pauschalen.
 
-ÜBERBETRIEBLICHE KURSE
+<sup>2</sup> Der Regierungsrat kann ausnahmsweise auch höhere Beiträge gewähren, namentlich wenn der entsprechende überbetriebliche Kurs nur mit höheren Beiträgen gesichert werden kann.
 
-Artikel 18
+# 4 Höhere Berufsbildung
 
-Voraussetzungen
+###### Artikel 20 Beiträge
 
-Beiträge an überbetriebliche Kurse werden ausgerichtet, wenn:
-a) die Qualitätsentwicklung nach Artikel 8 des Berufsbildungsgesetzes 6
-sichergestellt ist;
-b) die Anbieter von überbetrieblichen Kursen mit den Berufsfachschulen
-und den Lehrbetrieben zusammenarbeiten;
-c) allfällige Vorgaben des Amts für Berufsbildung und Mittelschulen eingehalten werden;
-d) die Inhalte der Kurse den gesetzlichen Voraussetzungen der massgebenden Verordnungen über die berufliche Grundbildung des Bundesamts und den entsprechenden Bildungsplänen genügen.
-___________
-6
+<sup>1</sup> Beiträge an den Besuch von ausserkantonalen Angeboten richten sich nach der Interkantonalen Fachschulvereinbarung.
 
-SR 412.10
+# 5 Allgemeine Und Berufsorientierte Weiterbildung
 
-6
+###### Artikel 21 Beiträge an die allgemeine Weiterbildung
 
-70.1105
-Artikel 19
+<sup>1</sup> Das Amt für Berufsbildung und Mittelschulen kann im Rahmen des Budgets Beiträge an Angebote gewähren, welche die Voraussetzungen nach Artikel 26 BWV (RB 70.1103) erfüllen.
 
-Höhe der Beiträge
+<sup>2</sup> Der gewährte Beitrag darf 50 Prozent der ausgewiesenen Kurskosten und 10'000 Franken nicht übersteigen.
 
-1 Die
+<sup>3</sup> Von einer Beitragsgewährung ausgeschlossen sind Angebote, die mit anderweitigen kantonalen Beiträgen unterstützt werden.
 
-Höhe der Beiträge richtet sich nach den interkantonal vereinbarten
-Pauschalen.
-2 Der Regierungsrat kann ausnahmsweise auch höhere Beiträge gewähren,
-namentlich wenn der entsprechende überbetriebliche Kurs nur mit höheren
-Beiträgen gesichert werden kann.
-4. Kapitel:
+###### Artikel 22 Beiträge an die berufsorientierte Weiterbildung
 
-HÖHERE BERUFSBILDUNG
+<sup>1</sup> An die berufsorientierte Weiterbildung werden keine Beiträge ausgerichtet.
 
-Artikel 20
+<sup>2</sup> Die Kantonale Berufsfachschule Uri hat, soweit sie solche Kurse anbietet, die anfallenden Kosten durch Kursbeiträge zu finanzieren.
 
-Beiträge
+# 6 Schlussbestimmungen
 
-Beiträge an den Besuch von ausserkantonalen Angeboten richten sich nach
-der Interkantonalen Fachschulvereinbarung.
-5. Kapitel:
+###### Artikel 23 Rechtsschutz
 
-ALLGEMEINE UND BERUFSORIENTIERTE WEITERBILDUNG
+<sup>1</sup> Der Rechtsschutz richtet sich nach der Verordnung über die Berufs- und Weiterbildung.
 
-Artikel 21
+###### Artikel 24 Aufhebung bisherigen Rechts
 
-Beiträge an die allgemeine Weiterbildung
+<sup>1</sup> Die Vorschriften vom 2. Oktober 1961 für das Haushaltlehrwesen werden aufgehoben.
 
-1 Das Amt für Berufsbildung und Mittelschulen kann im Rahmen des Bud-
+###### Artikel 25 Inkrafttreten
 
-gets Beiträge an Angebote gewähren, welche die Voraussetzungen nach
-Artikel 26 BWV 7 erfüllen.
-2 Der gewährte Beitrag darf 50 Prozent der ausgewiesenen Kurskosten und
-10 000 Franken nicht übersteigen.
-3 Von einer Beitragsgewährung ausgeschlossen sind Angebote, die mit anderweitigen kantonalen Beiträgen unterstützt werden.
-Artikel 22
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2008 in Kraft.
 
-Beiträge an die berufsorientierte Weiterbildung
+AB 04.01.2008
 
-1 An die berufsorientierte Weiterbildung werden keine Beiträge ausgerichtet.
-2 Die Kantonale Berufsfachschule Uri hat, soweit sie solche Kurse anbietet,
+# Änderungstabelle - Nach Beschluss
 
-die anfallenden Kosten durch Kursbeiträge zu finanzieren.
-6. Kapitel:
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 18.12.2007 | 01.01.2008 | Erlass | Erstfassung | AB 04.01.2008 |
+| 23.03.2010 | 01.05.2010 | Artikel 9 Abs. 1, h) | geändert | AB 01.04.2010 |
+| 23.03.2010 | 01.01.2011 | Artikel 11 Abs. 1 | geändert | AB 01.04.2010 |
 
-SCHLUSSBESTIMMUNGEN
+# Änderungstabelle - Nach Artikel
 
-Artikel 23
-
-Rechtsschutz
-
-Der Rechtsschutz richtet sich nach der Verordnung über die Berufs- und
-Weiterbildung.
-
-___________
-7
-
-RB 70.1103
-
-7
-
-70.1105
-Artikel 24
-
-Aufhebung bisherigen Rechts
-
-Die Vorschriften vom 2. Oktober 1961 für das Haushaltlehrwesen werden
-aufgehoben.
-Artikel 25
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. Januar 2008 in Kraft.
-Im Namen des Regierungsrats
-Der Landammann: Dr. Markus Stadler
-Der Kanzleidirektor: Dr. Peter Huber
-
-8
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.12.2007 | 01.01.2008 | Erstfassung | AB 04.01.2008 |
+| Artikel 9 Abs. 1, h) | 23.03.2010 | 01.05.2010 | geändert | AB 01.04.2010 |
+| Artikel 11 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | AB 01.04.2010 |
