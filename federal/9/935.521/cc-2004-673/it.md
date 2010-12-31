@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/673"
 title: "Ordinanza del 24 settembre 2004 sul gioco d'azzardo e le case da gioco (Ordinanza sulle case da gioco, OCG)"
 short: "OCG"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul gioco d’azzardo e le case da gioco
 935.521
 
 (Ordinanza sulle case da gioco, OCG)
-del 24 settembre 2004 (Stato 1° gennaio 2010)
+del 24 settembre 2004 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 58 e 59 della legge del 18 dicembre 19981 sulle case da gioco
@@ -100,17 +100,119 @@ cento e le persone o i gruppi di persone legati a un diritto di voto la cui part
 alla Commissione una dichiarazione attestante se detengono la partecipazione a
 titolo personale o a titolo fiduciario per conto di terzi e se hanno concesso, per tale
 partecipazione, opzioni o altri diritti analoghi.
-Art. 5
+Art. 53
 
-Prova della buona reputazione
+Prova della buona reputazione e dell’attività irreprensibile
 (art. 12 cpv. 1 LCG)
 
-1 Come prova della buona reputazione di sé stesso, dei membri dei suoi organi, degli
+1 Come prova della buona reputazione e dell’attività irreprensibile il richiedente
 
-impiegati dirigenti, dei soci in affari più importanti e dei loro aventi diritto economici o dei membri dei loro organi rispettivi, il richiedente deve presentare i seguenti
-documenti:
+deve presentare alla Commissione gli incartamenti concernenti:
+a.
+
+sé stesso;
+
+b.
+
+i membri della direzione;
+
+c.
+
+i membri del consiglio d’amministrazione;
+
+d.
+
+l’ufficio di revisione e ai capi revisori;
+
+e.
+
+gli aventi diritto economico;
+
+f.
+
+i soci in affari più importanti.
+
+2 Su richiesta della Commissione, il richiedente deve inoltre presentare gli incarta-
+
+menti concernenti:
+
+3
 
 2
+
+a.
+
+gli impiegati;
+
+b.
+
+i membri degli organi degli aventi diritto economico;
+
+c.
+
+i membri degli organi dei soci in affari più importanti;
+
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5545).
+
+Ordinanza sulle case da gioco
+
+935.521
+
+d.
+
+gli aventi diritto economico dei soci in affari più importanti e i membri dei
+loro organi; nonché
+
+e.
+
+gli aventi diritto economico non soggetti all’articolo 4 capoverso 1.
+
+Art. 5a4
+
+Contenuto degli incartamenti
+
+1 Gli incartamenti sulle persone giuridiche devono almeno contenere:
+
+a.
+
+l’estratto del registro di commercio;
+
+b.
+
+l’estratto del registro delle azioni oppure l’elenco dei soci;
+
+c.
+
+l’estratto del registro esecuzioni e fallimenti;
+
+d.
+
+l’attuale rapporto di revisione, completo di conto annuale verificato;
+
+e.
+
+l’attuale rapporto di gestione;
+
+f.
+
+il conto e l’organigramma del gruppo;
+
+g.
+
+una ricapitolazione delle partecipazioni finanziarie;
+
+h.
+
+l’elenco di tutte le istruzioni penali e di tutti i procedimenti penali e civili
+degli ultimi cinque anni;
+
+i.
+
+l’elenco di tutte le procedure e di tutte le decisioni degli ultimi dieci anni
+correlate ad autorizzazioni di gestione e di esercizio della professione.
+
+2 Gli incartamenti sulle persone fisiche devono almeno contenere:
 
 a.
 
@@ -118,70 +220,77 @@ l’estratto del casellario giudiziale centrale;
 
 b.
 
-l’estratto del registro di commercio;
+l’estratto del registro esecuzioni e fallimenti;
 
 c.
 
-gli estratti degli ultimi dieci anni del registro esecuzioni e fallimenti;
+le copie delle dichiarazioni delle imposte degli ultimi due anni, complete di
+notifiche della tassazione;
 
 d.
 
-le copie delle dichiarazioni delle imposte degli ultimi dieci anni, insieme alle
-relative imposizioni finali;
+il curriculum vitae, comprese tutte le indicazioni riguardo alle attività più
+importanti e le relazioni d’affari;
 
 e.
 
-il curriculum vitae, compresi tutti gli impegni d’affari;
+una ricapitolazione del reddito e della situazione patrimoniale;
 
 f.
 
-una ricapitolazione del reddito e della situazione patrimoniale degli ultimi
-dieci anni;
+una ricapitolazione delle partecipazioni finanziarie;
 
 g.
 
-una ricapitolazione delle partecipazioni finanziarie degli ultimi dieci anni,
-comprese tutte le transazioni immobiliari;
+l’elenco di tutte le istruzioni penali e di tutti i procedimenti penali e civili
+degli ultimi cinque anni;
 
 h.
 
-l’elenco di tutte le indagini penali e di tutti i procedimenti penali e civili
-degli ultimi dieci anni;
+l’elenco di tutte le procedure e di tutte le decisioni degli ultimi dieci anni
+correlate ad autorizzazioni di gestione e d’esercizio della professione.
 
-i.
+3 Per le persone con sede o domicilio all’estero vanno presentati documenti esteri di
 
-l’elenco di tutte le procedure e di tutte le decisioni degli ultimi dieci anni in
-relazione con autorizzazioni di gestione e d’esercizio della professione.
+pari valore probatorio.
+4 Per i soci più importanti la buona reputazione e l’attività irreprensibile possono
 
-Ordinanza sulle case da gioco
+essere comprovate presentando altri documenti.
+
+4
+
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5545).
+
+3
 
 935.521
 
-2 Se lo ritiene necessario, la Commissione può richiedere tali documenti alle persone
+Servizi
 
-la cui partecipazione diretta o indiretta al capitale azionario o i cui diritti di voto
-nella società richiedente sono inferiori al 5 per cento.
-3 Per il personale, essa definisce le categorie di persone tenute a presentare docu-
+5 La Commissione può esigere ulteriori documenti se li ritiene necessari per provare
 
-menti, precisando i documenti che esse devono produrre.
-4 Se una delle persone menzionate ai capoversi 1 - 3 ha il domicilio all’estero o l’ha
+la buona reputazione e l’attività irreprensibile.
+6 Come prova della loro buona reputazione, i titolari di un’autorizzazione federale a
 
-avuto negli ultimi dieci anni, vanno presentati documenti esteri di pari valore probatorio.
-5 Come prova della loro buona reputazione, i titolari di un’autorizzazione federale a
+esercitare un’attività bancaria devono semplicemente esibire la relativa autorizzazione dell’Autorità federale di sorveglianza sui mercati finanziari.
+Art. 5b5
 
-esercitare un’attività bancaria devono semplicemente esibire la relativa autorizzazione dell'Autorità federale di sorveglianza sui mercati finanziari3.
-Art. 6
+Aggiornamento degli incartamenti
 
-Obbligo di presentazione
+1 Qualsiasi cambiamento importante relativo all’incartamento va comunicato senza
 
-1 Le
+indugio alla Commissione.
+2 Inoltre gli incartamenti sui membri della direzione e del consiglio d’amministra-
 
-società anonime devono presentare l’iscrizione nel registro di commercio
-(art. 641 del Codice delle obbligazioni4; CO) e il libro delle azioni (art. 686 CO).
+zione vanno aggiornati almeno ogni tre anni.
+Art. 5c6
 
-2 Le società cooperative devono presentare l’iscrizione nel registro di commercio
+Avvicendamento di impiegati dirigenti e direttori
 
-(art. 835 CO) e l’elenco dei soci giusta l’articolo 836 CO.
+Il richiedente deve comunicare alla Commissione ogni avvicendamento di membri
+della direzione e impiegati dirigenti e dimostrare l’idoneità dei nuovi titolari secondo
+l’articolo 12 capoverso 1 lettera a.
+Art. 67
 
 Sezione 2: Concessione di sito
 Art. 7
@@ -209,8 +318,17 @@ Rapporto sull’interesse economico
 Nel rapporto sull’interesse economico della casa da gioco per la regione
 d’ubicazione il richiedente considera segnatamente le ripercussioni:
 
-3
+5
+6
+7
+
 4
+
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5545).
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5545).
+Abrogato dal n. I dell’O del 24 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5545).
+
+Ordinanza sulle case da gioco
 
 a.
 
@@ -220,16 +338,6 @@ b.
 
 sul turismo;
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-RS 220
-
-3
-
-935.521
-
-Servizi
-
 c.
 
 sui poteri pubblici, segnatamente sul gettito fiscale;
@@ -237,6 +345,8 @@ sui poteri pubblici, segnatamente sul gettito fiscale;
 d.
 
 sulle aziende già impiantate in loco.
+
+935.521
 
 Sezione 3: Concessione di gestione
 Art. 9
@@ -279,16 +389,21 @@ Condizioni
 
 1 Il richiedente deve dimostrare in particolare che:
 
-4
-
-a.
-
-la direzione e il personale dirigente della casa da gioco dispongono delle necessarie conoscenze specifiche e di sufficiente esperienza nel dirigere una
-casa da gioco;
-
+a.8 i membri della direzione e il personale dirigente della casa da gioco dispongono delle necessarie conoscenze specifiche e di sufficiente esperienza nel
+dirigere una casa da gioco;
 b.
+8
 
 esercita un efficace sistema di gestione della qualità (art. 22);
+
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5545).
+
+5
+
+935.521
+
+Servizi
 
 c.
 
@@ -299,10 +414,6 @@ d.
 
 dispone di una concezione di sicurezza e di una concezione sociale adeguate
 (art. 27–36 e 37–45).
-
-Ordinanza sulle case da gioco
-
-935.521
 
 2 Deve inoltre presentare i seguenti documenti:
 
@@ -360,24 +471,22 @@ Art. 15
 Richiesta
 (art. 15 LCG)
 
-1 Chi
+1 Chi intende ottenere una concessione deve presentare alla Commissione una ri-
 
-intende ottenere una concessione deve presentare alla Commissione una
-richiesta scritta di concessione A o B. Le richieste di concessione di sito e di concessione di gestione sono presentate insieme.
-
+chiesta scritta di concessione A o B. Le richieste di concessione di sito e di concessione di gestione sono presentate insieme.
 2 Insieme alla richiesta di concessione A può essere presentata, a titolo alternativo,
 una richiesta di concessione B.
 3 Il richiedente è tenuto a comunicare immediatamente alla Commissione qualsiasi
 
 cambiamento importante relativo alle indicazioni e ai documenti presentati nel corso
 della procedura di concessione.
+6
 
-5
+Ordinanza sulle case da gioco
 
-935.521
 Art. 16
 
-Servizi
+935.521
 
 Esame della richiesta
 
@@ -449,11 +558,11 @@ Inizio dell’esercizio
 rale alcune condizioni per l’ottenimento della concessione, a causa di motivi oggettivi, non possono ancora essere dimostrate o potranno esserlo soltanto in base a piani
 o documenti, la casa da gioco può iniziare il suo esercizio soltanto quando tutte le
 
-6
-
-Ordinanza sulle case da gioco
+7
 
 935.521
+
+Servizi
 
 condizioni per l’ottenimento della concessione sono adempite e la Commissione le
 ha rilasciato l’autorizzazione a iniziare l’esercizio.
@@ -490,19 +599,21 @@ Revoca
 La Commissione può segnatamente revocare la concessione, se da parte della casa
 da gioco o con la sua tolleranza, in modo grave o ripetutamente:
 
-5
-6
+9
+10
+
+8
 
 a.
 
-è stato riciclato denaro ai sensi della legge federale del 10 ottobre 19975 sul
+è stato riciclato denaro ai sensi della legge federale del 10 ottobre 19979 sul
 riciclaggio di denaro (LRD);
 
 b.
 
 non è stato osservato l’obbligo di diligenza ai sensi della LRD e
-dell’ordinanza del 28 febbraio 20006 sugli obblighi di diligenza delle case da
-gioco relativi alla lotta contro il riciclaggio di denaro;
+dell’ordinanza del 28 febbraio 200010 sugli obblighi di diligenza delle case
+da gioco relativi alla lotta contro il riciclaggio di denaro;
 
 c.
 
@@ -522,11 +633,9 @@ RS 955.0
 [RU 2000 808. RU 2007 2955 art. 30 cpv. 1]. Vedi ora l’O del 12 giu. 2007
 (RS 955.021).
 
-7
+Ordinanza sulle case da gioco
 
 935.521
-
-Servizi
 
 f.
 
@@ -564,6 +673,11 @@ e al volume della sua attività.
 interno, le sue procedure, i suoi procedimenti e le sue risorse; stabilisce e descrive i
 compiti e le responsabilità degli impiegati dirigenti, inclusi i responsabili della lotta
 al riciclaggio di denaro e i responsabili della concezione sociale.
+3 Dimostra
+
+di voler rispettare le condizioni per l’ottenimento della concessione
+riguardo alla buona reputazione ed all’attività irreprensibile conformemente all’articolo 12 capoverso 1 lettera a LCG.11
+
 Art. 23
 
 Sistema elettronico di conteggio e di controllo
@@ -574,9 +688,21 @@ Sistema elettronico di conteggio e di controllo
 sono collegati al SECC. Se per i giochi da tavolo il conteggio avviene elettronicamente, anche detti giochi sono collegati al SECC.
 3 Il SECC registra tutti i dati degli apparecchi automatici per i giochi d’azzardo e dei
 
-sistemi di jackpot, secondo le disposizioni dell’ordinanza del 24 settembre 20047 sui
-sistemi di sorveglianza e sul gioco d’azzardo (OGAz).
+sistemi di jackpot, secondo le disposizioni dell’ordinanza del 24 settembre 200412
+sui sistemi di sorveglianza e sul gioco d’azzardo (OGAz).
+
+11
+12
+
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5545).
+RS 935.521.21
+
+9
+
+935.521
 Art. 24
+
+Servizi
 
 Analisi e conservazione dei dati del SECC
 
@@ -589,16 +715,6 @@ sulle case da gioco, conservati in un luogo sicuro per almeno cinque anni.
 3 Ogni fatto insolito a uno dei giochi collegati nonché l’arresto del funzionamento o
 
 una disfunzione significativa del SECC sono comunicati immediatamente alla
-7
-
-8
-
-RS 935.521.21
-
-Ordinanza sulle case da gioco
-
-935.521
-
 Commissione. Essa decide sul da farsi e sull’ulteriore utilizzazione dei dati. Prima di
 tale decisione, non è permesso né cancellare né distruggere alcun dato.
 Art. 25
@@ -628,8 +744,7 @@ Concezione di sicurezza
 
 La casa da gioco dispone di una concezione di sicurezza in grado di garantire che:
 
-8
-9
+10
 
 a.
 
@@ -654,26 +769,20 @@ e.
 
 il flusso di denaro sia regolato, segnatamente per impedire reati patrimoniali;
 
+Ordinanza sulle case da gioco
+
+935.521
+
 f.
 
-gli obblighi di diligenza previsti nel capitolo 2 LRD8 e nell’ordinanza del
-28 febbraio 20009 sugli obblighi di diligenza delle case da gioco relativi alla
-lotta contro il riciclaggio di denaro siano rispettati;
+gli obblighi di diligenza previsti nel capitolo 2 LRD13 e nell’ordinanza del
+28 febbraio 200014 sugli obblighi di diligenza delle case da gioco relativi alla lotta contro il riciclaggio di denaro siano rispettati;
 
 g.
 
 danni a persone, cose e dati siano, per quanto possibile, impediti.
 
-RS 955.0
-[RU 2000 808. RU 2007 2955 art. 30 cpv. 1]. Vedi ora l’O del 12 giu. 2007
-(RS 955.021).
-
-9
-
-935.521
 Art. 28
-
-Servizi
 
 Controllo dell’identità e registrazione di dati all’entrata
 della casa da gioco
@@ -737,6 +846,19 @@ sicuro per almeno quattro settimane.
 4 Se è constatata una disfunzione del sistema di videosorveglianza, la Commissione
 
 va informata immediatamente.
+13
+14
+
+RS 955.0
+[RU 2000 808. RU 2007 2955 art. 30 cpv. 1]. Vedi ora l’O del 12 giu. 2007
+(RS 955.021).
+
+11
+
+935.521
+
+Servizi
+
 5 Le infrazioni o le irregolarità di gioco osservate e registrate sono iscritte in un
 
 verbale. La Commissione determina i casi in cui deve essere informata.
@@ -746,13 +868,16 @@ capoversi 4 e 5. Prima di tale decisione, non è permesso né cancellare né dis
 alcuna registrazione.
 7 Il Dipartimento emana altre disposizioni sulle esigenze relative al sistema di videosorveglianza e al suo esercizio.
 
-10
+Art. 30a15
 
-Ordinanza sulle case da gioco
+Ulteriore sorveglianza tecnica dei giochi da tavolo
+
+1 La casa da gioco deve sorvegliare ulteriormente i giochi da tavolo con un sistema
+
+tecnico, se sono a rischio la sicurezza o la trasparenza dell’esercizio del gioco.
+2 La Commissione può ordinare l'impiego di un tale sistema.
 
 Art. 31
-
-935.521
 
 Obbligo di documentare
 
@@ -778,8 +903,7 @@ giochi d’azzardo;
 d.
 
 i lavori di manutenzione rilevanti effettuati sui software e sugli hardware dei
-tavoli da gioco, degli apparecchi automatici per i giochi d’azzardo, dei
-sistemi di jackpot, dei sistemi di videosorveglianza e dei SECC. Sono considerati rilevanti i lavori che servono al mantenimento della qualità o che possono modificare le caratteristiche del dispositivo.
+tavoli da gioco, degli apparecchi automatici per i giochi d’azzardo, dei sistemi di jackpot, dei sistemi di videosorveglianza e dei SECC. Sono considerati rilevanti i lavori che servono al mantenimento della qualità o che possono modificare le caratteristiche del dispositivo.
 
 Art. 32
 
@@ -791,8 +915,7 @@ Registrazione delle vincite per giochi da tavolo
 tavolo se:
 a.
 
-prima dell’inizio del gioco il visitatore ha fatto registrare la totalità degli
-importi che intendeva mettere in gioco;
+prima dell’inizio del gioco il visitatore ha fatto registrare la totalità degli importi che intendeva mettere in gioco;
 
 b.
 
@@ -801,7 +924,18 @@ la casa da gioco ha potuto verificare il fatto della vincita.
 2 La casa da gioco registra come vincita soltanto la differenza tra il denaro versato e
 
 le poste registrate di un visitatore (vincita netta).
+
+15
+
+12
+
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5545).
+
+Ordinanza sulle case da gioco
+
 Art. 33
+
+935.521
 
 Registrazione delle vincite per apparecchi automatici da gioco
 
@@ -811,9 +945,9 @@ del visitatore, registrare le vincite qualora si tratti di una vincita del jackp
 2 La casa da gioco registra soltanto il fatto della vincita del jackpot e il suo ammon-
 
 tare.
-3 Se si gioca con carte di cliente o altri mezzi senza denaro contante (cashless
+3 Se si gioca con carte di cliente o altri mezzi senza denaro contante (cashless ga-
 
-gaming), la casa da gioco può, a richiesta del visitatore, registrare la vincita netta se
+ming), la casa da gioco può, a richiesta del visitatore, registrare la vincita netta se
 quest’ultimo, prima dell’inizio del gioco, ha fatto accreditare su una carta di cliente
 gli importi che intendeva mettere in gioco.
 Art. 34
@@ -825,11 +959,6 @@ Prescrizioni speciali in materia di documentazione
 a.
 
 il cognome, il nome, la data di nascita e l’indirizzo del traente o della persona in favore della quale ha emesso un assegno nominativo;
-11
-
-935.521
-
-Servizi
 
 b.
 
@@ -891,7 +1020,13 @@ cui agli articoli 31 e 34.
 2 I dati di cui all’articolo 34 possono essere comunicati alla Commissione e ad altre
 
 autorità soltanto qualora siano necessari all’adempimento dei loro compiti legali.
+
+13
+
+935.521
 Art. 36
+
+Servizi
 
 Durata della conservazione
 
@@ -903,12 +1038,6 @@ sulle case da gioco. Gli altri documenti vanno conservati per almeno dodici mesi
 2 I verbali di cui all’articolo 34 vanno conservati in un luogo sicuro per dieci anni.
 3 Per certi verbali la Commissione può fissare un’altra durata.
 4 Se altre leggi federali prevedono una durata maggiore, si applica quest’ultima.
-
-12
-
-Ordinanza sulle case da gioco
-
-935.521
 
 Sezione 3: Protezione sociale
 Art. 37
@@ -968,7 +1097,14 @@ questionari che permettono a ciascuno di valutare il proprio rischio di dipenden
 osservazione (check-list) in base ai quali possono essere identificati i giocatori a
 rischio di dipendenza e prende i provvedimenti necessari sulla base di tali criteri.
 Essa documenta le sue osservazioni e i provvedimenti presi.
+
+14
+
+Ordinanza sulle case da gioco
+
 Art. 39
+
+935.521
 
 Formazione e aggiornamento
 
@@ -985,13 +1121,6 @@ sociale.
 
 entrata in funzione. Al termine della formazione ricevono un attestato.
 4 La formazione di base deve essere affidata a persone o istituti qualificati.
-
-13
-
-935.521
-
-Servizi
-
 5 L’aggiornamento del personale responsabile della concezione sociale va affidato a
 
 persone o istituti qualificati; l’aggiornamento comprende in particolare:
@@ -1055,6 +1184,12 @@ a.
 
 il cognome, il nome, la data di nascita e l’indirizzo della persona esclusa;
 
+15
+
+935.521
+
+Servizi
+
 b.
 
 il tipo di esclusione;
@@ -1070,9 +1205,6 @@ il motivo dell’esclusione.
 4 In caso di esclusione dal gioco, la casa da gioco registra inoltre nel limite del
 
 possibile:
-
-14
-
 a.
 
 la situazione professionale e familiare del giocatore;
@@ -1083,11 +1215,7 @@ i fatti che hanno condotto all’esclusione dal gioco, segnatamente il numero
 delle visite, le constatazioni sulle poste effettuate, le comunicazioni e informazioni di terzi nonché i provvedimenti che la casa da gioco ha preso prima
 dell’esclusione;
 
-Ordinanza sulle case da gioco
-
 c.
-
-935.521
 
 i provvedimenti che la casa da gioco ha preso dopo l’esclusione, come colloqui, raccomandazioni, sostegno finanziario, indicazione di programmi
 d’informazione e di assistenza nonché l’esito di tali provvedimenti.
@@ -1116,8 +1244,7 @@ quale l’estratto del registro delle esecuzioni o un foglio paga;
 
 c.
 
-registri il colloquio in un verbale che deve essere firmato dalla persona
-implicata.
+registri il colloquio in un verbale che deve essere firmato dalla persona implicata.
 
 3 Non appena l’esclusione è revocata, i dati concernenti tale persona cessano di
 
@@ -1136,7 +1263,14 @@ accessibili ad altre case da gioco.
 3 A scopo di studio e di aggiornamento e ai fini della statistica possono essere utiliz-
 
 zati soltanto dati resi anonimi.
+
+16
+
+Ordinanza sulle case da gioco
+
 Art. 44
+
+935.521
 
 Durata della conservazione
 
@@ -1152,13 +1286,6 @@ Mezzi di pagamento
 2 Gli apparecchi automatici per il ritiro di contanti possono essere installati unica-
 
 mente in locali separati dalle sale riservate ai tavoli da gioco e agli apparecchi automatici da gioco.
-
-15
-
-935.521
-
-Servizi
-
 3 Nella casa da gioco è autorizzato l’utilizzo di carte di credito e carte di addebito.
 
 Se accetta una carta di credito o una carta di addebito, la casa da gioco documenta la
@@ -1174,7 +1301,6 @@ Offerta autorizzata
 (art. 4 cpv. 2 LCG)
 
 1 Il Dipartimento designa i tipi di giochi da tavolo che le case da gioco possono
-
 offrire.
 2 Le case da gioco con una concessione B possono offrire tre tipi di giochi da tavolo
 
@@ -1186,33 +1312,42 @@ Art. 47
 Case da gioco con una concessione A
 
 Fatto salvo l’articolo 11 capoverso 2, le case da gioco con una concessione A possono gestire un numero illimitato di apparecchi automatici per i giochi d’azzardo.
-Art. 48
+Art. 4816
 
 Case da gioco con una concessione B
 
-Fatto salvo l’articolo 11 capoverso 2, le case da gioco con una concessione B possono gestire al massimo 150 apparecchi automatici per i giochi d’azzardo.
+1 Fatto salvo l’articolo 11 capoverso 2, le case da gioco con una concessione B
 
-Sezione 3: Sistemi di jackpot sugli apparecchi automatici da gioco
-Art. 49
+possono gestire al massimo 250 apparecchi automatici per il gioco d’azzardo.
+
+16
+
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5545).
+
+17
+
+935.521
+
+Servizi
+
+2 In singoli casi motivati la Commissione può rilasciare deroghe per ulteriori appa-
+
+recchi automatici per il gioco d’azzardo.
+
+Sezione 3: Sistemi di jackpot17
+Art. 4918
 
 Numero
 (art. 8 LCG)
 
-1 Le case da gioco con una concessione A possono gestire più sistemi di jackpot.
-2 Le case da gioco con una concessione B possono gestire un solo sistema di jackpot.
-
+Le case da gioco possono gestire più sistemi di jackpot.
 Art. 50
 
 Collegamento in rete
 (art. 8 cpv. 1 LCG)
 
 Il collegamento in rete di giochi per la costituzione di jackpot è consentito unicamente tra case da gioco con una concessione A.
-
-16
-
-Ordinanza sulle case da gioco
-
-935.521
 
 Sezione 4: Tornei
 Art. 51
@@ -1232,7 +1367,22 @@ Case da gioco con una concessione A
 Per i giochi da tavolo nelle case da gioco con una concessione A, la posta non è
 limitata. Le case da gioco possono tuttavia fissare poste massime nelle loro regole di
 gioco.
+
+17
+18
+
+18
+
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5545).
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5545).
+
+Ordinanza sulle case da gioco
+
 Art. 53
+
+935.521
 
 Case da gioco con una concessione B
 (art. 8 cpv. 2 e art. 26 LCG)
@@ -1261,12 +1411,7 @@ Case da gioco con una concessione A
 gioco con una concessione A non è limitata.
 2 Nemmeno la vincita per ogni giocata è limitata.
 
-17
-
-935.521
 Art. 56
-
-Servizi
 
 Case da gioco con una concessione B
 (art. 8 cpv. 2 e art. 26 LCG)
@@ -1283,9 +1428,20 @@ Art. 57
 1 Nelle case da gioco con una concessione A non vi sono limiti all’ammontare del
 
 jackpot.
-2 Nelle case da gioco con una concessione B l’ammontare del jackpot non può
+2 Nelle case da gioco con una concessione B l’ammontare complessivo di tutti i
 
-superare 100 000 franchi.
+jackpot non può superare i 200 000 franchi.19
+
+19
+
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5545).
+
+19
+
+935.521
+
+Servizi
 
 Sezione 4: Regole di gioco
 Art. 58
@@ -1321,12 +1477,6 @@ La casa da gioco sottopone alla Commissione, per approvazione, un manuale che
 indichi, per ogni gioco da tavolo, il modo di giocare, lo svolgimento del gioco e le
 responsabilità inerenti al gioco.
 
-18
-
-Ordinanza sulle case da gioco
-
-935.521
-
 Capitolo 5: Distinzione fra gioco di destrezza e gioco d’azzardo
 Sezione 1: Giochi non automatizzati
 Art. 60
@@ -1350,6 +1500,13 @@ per i giochi di destrezza o d’azzardo
 
 1 Chi intende mettere in circolazione un apparecchio automatico per i giochi di
 destrezza o d’azzardo (apparecchio automatico da gioco) deve presentarlo alla Commissione prima della messa in servizio.
+
+20
+
+Ordinanza sulle case da gioco
+
+935.521
+
 2 Il Dipartimento stabilisce quali documenti devono essere forniti per la presenta-
 
 zione.
@@ -1379,12 +1536,7 @@ b.
 un medesimo apparecchio automatico per i giochi d’azzardo è già stato presentato e il gestore può provare che il tipo e il software sono identici a quelli
 dell’apparecchio già presentato.
 
-19
-
-935.521
 Art. 63
-
-Servizi
 
 Criteri di distinzione
 
@@ -1406,6 +1558,12 @@ d’azzardo o se può essere facilmente usato come tale.
 3 La Commissione comunica la decisione ai Cantoni e la pubblica nel Foglio fede-
 
 rale.
+
+21
+
+935.521
+
+Servizi
 
 Capitolo 6:
 Giochi da tavolo, apparecchi automatici per i giochi d’azzardo,
@@ -1433,14 +1591,7 @@ Dichiarazione di conformità
 La casa da gioco che mette in servizio giochi da tavolo, apparecchi automatici per i
 giochi d’azzardo, sistemi di jackpot o SECC presenta alla Commissione una dichiarazione di conformità nella quale conferma che i giochi da tavolo, gli apparecchi
 automatici per i giochi d’azzardo, i sistemi di jackpot o i SECC soddisfano le esigenze tecniche relative ai giochi.
-
-20
-
-Ordinanza sulle case da gioco
-
 Art. 67
-
-935.521
 
 Obbligo di allestire una documentazione
 
@@ -1462,7 +1613,14 @@ Obbligo d’informazione
 La casa da gioco fornisce alla Commissione una lista di tutti i giochi da tavolo, i
 giochi offerti dagli apparecchi automatici per i giochi d’azzardo, i sistemi di jackpot
 e i SECC messi in servizio. La lista è regolarmente aggiornata.
+
+22
+
+Ordinanza sulle case da gioco
+
 Art. 69
+
+935.521
 
 Giochi da tavolo
 
@@ -1472,7 +1630,7 @@ del periodo d’apertura giornaliera della casa da gioco.
 1bis La Commissione può autorizzare deroghe per 60 giorni all’anno alle case da
 
 gioco con una concessione B la cui regione d’ubicazione dipende economicamente
-da un turismo stagionale e che, nonostante una gestione aziendale oculata, non raggiungono una redditività adeguata.10
+da un turismo stagionale e che, nonostante una gestione aziendale oculata, non raggiungono una redditività adeguata.20
 2 Durante l’intero periodo d’apertura giornaliera del settore riservato ai giochi da
 
 tavolo, la casa da gioco mette a disposizione almeno i due terzi dei tipi di gioco da
@@ -1495,16 +1653,6 @@ Apparecchi automatici per i giochi d’azzardo
 
 software determinanti per il gioco di ogni tipo di apparecchio automatico per i giochi
 d’azzardo messo in servizio oppure prova di aver già depositato tali copie.
-10
-
-Introdotto dal n. I dell’O del 5 set. 2007 (RU 2007 4387).
-
-21
-
-935.521
-
-Servizi
-
 2 Quando un apparecchio automatico per i giochi d’azzardo è sostituito o modificato,
 
 la casa da gioco deposita una copia dei nuovi hardware e software presso la Commissione.
@@ -1528,6 +1676,15 @@ Prescrizioni d’esecuzione
 Il Dipartimento emana prescrizioni sulla gestione di giochi da tavolo e di apparecchi
 automatici per i giochi d’azzardo nonché sulla gestione e sul collegamento di sistemi
 di jackpot e SECC.
+20
+
+Introdotto dal n. I dell’O del 5 set. 2007 (RU 2007 4387).
+
+23
+
+935.521
+
+Servizi
 
 Capitolo 7:
 Conto annuale, prescrizioni in materia di bilancio e contabilità
@@ -1561,15 +1718,9 @@ case da gioco e gli esercizi annessi applicano le seguenti norme per
 l’allestimento del rendiconto:
 a.
 
-22
-
 i Generally Accepted Accounting Principles degli Stati Uniti (US GAAP); o
 
-Ordinanza sulle case da gioco
-
 b.
-
-935.521
 
 gli International Financial Reporting Standards (IFRS).
 
@@ -1590,11 +1741,19 @@ Esame
 1 Le case da gioco sottopongono ogni anno i loro conti annuali a un ufficio di revi-
 
 sione indipendente dal profilo economico e giuridico, nell’ambito di una revisione
-ordinaria. Possono esercitare la funzione di ufficio di revisione le imprese di revisione che dispongono di un’abilitazione di perito revisore ai sensi della legge del
-16 dicembre 200511 sui revisori.12
+ordinaria. Possono esercitare la funzione di ufficio di revisione le imprese di revi-
+
+24
+
+Ordinanza sulle case da gioco
+
+935.521
+
+sione che dispongono di un’abilitazione di perito revisore ai sensi della legge del
+16 dicembre 200521 sui revisori.22
 1bis Gli onorari annui derivanti da servizi di revisione e da altri servizi prestati a
 singole case da gioco e a società a esse collegate tramite direzione unica (gruppo)
-non devono superare il 10 per cento del totale degli onorari delle imprese di revisione.13
+non devono superare il 10 per cento del totale degli onorari delle imprese di revisione.23
 1ter Sono abilitate in quanto capi revisori le persone fisiche:
 
 a.
@@ -1606,7 +1765,7 @@ b.
 
 che dispongono di conoscenze approfondite in ambito di case da gioco e di
 esperienza in materia di revisione di case da gioco o di imprese attinenti a un
-altro ambito regolamentato.14
+altro ambito regolamentato.24
 
 2 La Commissione definisce quali criteri supplementari gli organi di revisione e i
 
@@ -1616,26 +1775,6 @@ revisori responsabili devono adempiere.
 revisione, l’ufficio di revisione tiene conto del suo rapporto e coordina la propria
 attività con quella di detta divisione. L’ufficio di revisione esterno all’azienda resta
 responsabile.
-
-11
-12
-13
-14
-
-RS 221.302
-Nuovo testo giusta il n. II 9 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
-1° gen. 2008 (RS 221.302.3).
-Introdotto dal n. II 9 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
-1° gen. 2008 (RS 221.302.3).
-Introdotto dal n. II 9 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
-1° gen. 2008 (RS 221.302.3).
-
-23
-
-935.521
-
-Servizi
-
 4 La casa da gioco mette a disposizione dell’ufficio di revisione tutti i documenti
 
 necessari.
@@ -1655,10 +1794,31 @@ allestito regolarmente siano coperti dagli attivi esistenti e che i mezzi propri
 3 L’ufficio di revisione deve valutare da sé gli attivi e i passivi.
 4 Nel rapporto di revisione, l’ufficio di revisione, oltre che sulle esigenze legali del
 
-CO, deve pronunciarsi sui seguenti punti:
+codice delle obbligazioni25, deve pronunciarsi sui seguenti punti:
 a.
 
+21
+22
+23
+24
+25
+
 rispetto delle condizioni finanziarie richieste per la concessione;
+
+RS 221.302
+Nuovo testo giusta il n. II 9 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
+1° gen. 2008 (RU 2007 3989).
+Introdotto dal n. II 9 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
+1° gen. 2008 (RU 2007 3989).
+Introdotto dal n. II 9 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
+1° gen. 2008 (RU 2007 3989).
+RS 220
+
+25
+
+935.521
+
+Servizi
 
 b.
 
@@ -1697,16 +1857,9 @@ giochi.
 4 Le mance (tronc) non fanno parte del prodotto lordo dei giochi. Vanno registrate e
 
 documentate con un conteggio separato.
-24
+5 Le case da gioco definiscono la ripartizione delle mance in un regolamento. Co-
 
-Ordinanza sulle case da gioco
-
-935.521
-
-5 Le
-
-case da gioco definiscono la ripartizione delle mance in un regolamento.
-Comunicano questo regolamento ai collaboratori e alla Commissione.
+municano questo regolamento ai collaboratori e alla Commissione.
 Art. 79
 
 Conteggi e obbligo di documentare trattandosi di giochi da tavolo
@@ -1721,6 +1874,13 @@ Commissione.
 4 La Commissione definisce il contenuto e le modalità di trasmissione del conteggio
 
 globale. Se lo ritiene necessario, può modificare la frequenza con cui viene trasmesso il conteggio globale.
+
+26
+
+Ordinanza sulle case da gioco
+
+935.521
+
 5 Le case da gioco conservano i conteggi globali per cinque anni a contare dal ver-
 
 samento della tassa sulle case da gioco, salvo che altre leggi federali prevedano una
@@ -1736,7 +1896,7 @@ bile agli apparecchi automatici per i giochi d’azzardo. Sottopongono il regola
 alla Commissione per approvazione.
 2 Per consentire la verifica del prodotto lordo degli apparecchi automatici per i
 giochi d’azzardo, le case da gioco iscrivono giornalmente nel verbale, mediante il
-SECC, i dati che vanno registrati secondo le disposizioni dell’OGAz15. La conservazione dei dati è retta dall’articolo 24.
+SECC, i dati che vanno registrati secondo le disposizioni dell’OGAz26. La conservazione dei dati è retta dall’articolo 24.
 3 Almeno una volta al mese iscrivono nel verbale il rilevamento dei contatori elet-
 
 tronici, elettromeccanici e dei SECC. Registrano le differenze rispetto ai dati prescritti dalle disposizioni dell’OGAz e le comunicano alla Commissione. Determinano inoltre l’origine delle differenze e i dati corretti.
@@ -1755,21 +1915,11 @@ possibile con altri mezzi la partecipazione gratuita a giochi d’azzardo, la ca
 gioco sottopone alla Commissione, per approvazione, una procedura atta a separare
 tali poste dal prodotto lordo dei giochi.
 
-15
-
-RS 935.521.21
-
-25
-
-935.521
-
-Servizi
-
 2 La Commissione stabilisce le condizioni della distribuzione di gettoni gratuiti.
 3 La partecipazione gratuita a giochi d’azzardo non può essere vincolata all’acquisto
 
 di un biglietto d’ingresso.
-Art. 8216
+Art. 8227
 
 Aliquota della tassa per le case da gioco
 (art. 41 cpv. 2 e 3 LCG)
@@ -1781,7 +1931,21 @@ prodotti lordi dei giochi che arrivano fino a 10 milioni di franchi.
 
 tassa aumenta dello 0,5 per cento fino a raggiungere l’aliquota massima dell’80 per
 cento.
-Art. 8317
+
+26
+27
+
+RS 935.521.21
+Nuovo testo giusta il n. I dell’O dell’11 set. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5037).
+
+27
+
+935.521
+
+Servizi
+
+Art. 8328
 Art. 84
 
 Riduzione nei primi quattro anni d’esercizio
@@ -1818,20 +1982,8 @@ investito in progetti d’interesse pubblico della regione o per scopi di pubbli
 pubblica utilità il sostegno:
 a.
 
-16
-17
-
-26
-
 della cultura in senso lato come il sostegno della creazione artistica nonché
 di manifestazioni;
-Nuovo testo giusta il n. I dell'O dell’11 set. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5037).
-Abrogato dal n. I dell'O dell'11 set. 2009, con effetto dal 1° gen. 2010 (RU 2009 5037).
-
-Ordinanza sulle case da gioco
-
-935.521
 
 b.
 
@@ -1859,6 +2011,16 @@ stagionale
 le case da gioco con una concessione B ubicate in una regione nella quale il turismo
 svolge un ruolo capitale, presenta un carattere marcatamente stagionale e la casa da
 gioco dipende direttamente dal turismo stagionale.
+28
+
+28
+
+Abrogato dal n. I dell’O dell’11 set. 2009, con effetto dal 1° gen. 2010 (RU 2009 5037).
+
+Ordinanza sulle case da gioco
+
+935.521
+
 2 Il Consiglio federale definisce nella concessione l’agevolazione fiscale; tiene conto
 
 dell’importanza e della durata della stagione turistica.
@@ -1898,12 +2060,6 @@ nel periodo fiscale in questione.
 
 completa ed esatta della tassa. Definisce la forma e il contenuto della dichiarazione
 d’imposta nonché il termine entro il quale deve essere inviata.
-27
-
-935.521
-
-Servizi
-
 4 Se, nonostante sollecitazione, la casa da gioco non invia una dichiarazione
 d’imposta oppure se, per mancanza di documenti affidabili, il prodotto lordo dei
 giochi non può essere determinato in modo sicuro, la Commissione determina il
@@ -1917,7 +2073,13 @@ pagare in tutto o in parte le relative spese.
 7 Il Dipartimento può disciplinare in modo più particolareggiato la procedura di
 
 tassazione e di riscossione.
+
+29
+
+935.521
 Art. 89
+
+Servizi
 
 Prescrizione
 
@@ -1929,7 +2091,7 @@ salva l’apertura di un procedimento di ricupero d’imposta giusta l’articol
 passata in giudicato.
 3 Per quanto concerne la sospensione e l’interruzione della prescrizione, gli articoli
 
-120 e 121 della legge federale del 14 dicembre 199018 sull’imposta federale diretta
+120 e 121 della legge federale del 14 dicembre 199029 sull’imposta federale diretta
 sono applicabili per analogia.
 Art. 90
 
@@ -1955,17 +2117,6 @@ fiscale in corso.
 3 Gli acconti sono riscossi dalla Commissione e devono essere consegnati diretta-
 
 mente alla Confederazione.
-
-18
-
-28
-
-RS 642.11
-
-Ordinanza sulle case da gioco
-
-935.521
-
 4 Gli acconti versati sono dedotti dalla tassa definitiva dovuta. Quando gli acconti
 
 versati superano la tassa dovuta, l’eccedenza è rimborsata alla casa da gioco.
@@ -1982,9 +2133,22 @@ eccesso è concesso un interesse sulle eccedenze d’imposta da restituire.
 3 Le aliquote degli interessi di mora e sulle eccedenze d’imposta da restituire corri-
 
 spondono alle aliquote stabilite dal Dipartimento federale delle finanze
-nell’ordinanza del 10 dicembre 199219 sulla scadenza e gli interessi nell’imposta
+nell’ordinanza del 10 dicembre 199230 sulla scadenza e gli interessi nell’imposta
 federale diretta.
+
+29
+30
+
+30
+
+RS 642.11
+RS 642.123
+
+Ordinanza sulle case da gioco
+
 Art. 93
+
+935.521
 
 Tassazione e riscossione della tassa cantonale
 (art. 44 cpv. 2 LCG)
@@ -2014,16 +2178,7 @@ Membri della Commissione
 
 La durata del mandato dei membri della Commissione è limitata a dodici anni in
 totale; il mandato termina alla fine del corrispondente anno civile.
-19
-
-RS 642.123
-
-29
-
-935.521
 Art. 96
-
-Servizi
 
 Compiti della Commissione
 (art. 15 e 48 LCG)
@@ -2037,9 +2192,18 @@ sioni al posto della Commissione.
 to di emanare decisioni al suo posto e di adottare le misure provvisionali necessarie
 nei casi urgenti (art. 50 cpv. 3 LCG).
 4 La Commissione è considerata autorità di vigilanza designata da leggi specifiche ai
-sensi dell’articolo 16 LRD20.
+sensi dell’articolo 16 LRD31.
 
+31
+
+RS 955.0
+
+31
+
+935.521
 Art. 97
+
+Servizi
 
 Organizzazione della Commissione
 (art. 47 cpv. 1 LCG)
@@ -2084,20 +2248,22 @@ Contabilità
 1 Per la contabilità della Commissione e del suo segretariato valgono gli atti legisla-
 
 tivi sulle finanze della Confederazione.
-20
+2 La Segreteria generale del Dipartimento può, nel suo preventivo, aprire un credito
 
-30
+globale giusta l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 199032 sulle
+finanze della Confederazione. Le spese per il materiale e il personale della Commissione e del suo segretariato possono essere messe a carico di tale credito.
 
-RS 955.0
+32
+
+32
+
+[RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
+2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295
+art. 76]. Vedi ora l’O del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
 
 Ordinanza sulle case da gioco
 
 935.521
-
-2 La Segreteria generale del Dipartimento può, nel suo preventivo, aprire un credito
-
-globale giusta l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 199021 sulle
-finanze della Confederazione. Le spese per il materiale e il personale della Commissione e del suo segretariato possono essere messe a carico di tale credito.
 
 Sezione 2: Assistenza amministrativa
 Art. 101
@@ -2121,7 +2287,7 @@ autorità estere competenti per l’esecuzione della legislazione sui giochi d�
 2 La Commissione e il segretariato possono trasmettere ad autorità estere competenti
 
 per l’esecuzione della legislazione sui giochi d’azzardo, nel rispetto dell’articolo 6
-della legge federale del 19 giugno 199222 sulla protezione dei dati, informazioni e
+della legge federale del 19 giugno 199233 sulla protezione dei dati, informazioni e
 documenti non accessibili pubblicamente, a condizione che sia garantito che:
 a.
 
@@ -2143,21 +2309,6 @@ non è divulgato alcun segreto di fabbricazione o d’affari.
 
 3 Sono fatte salve le disposizioni sull’assistenza giudiziaria in materia penale.
 
-21
-
-22
-
-[RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
-2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295
-art. 76]. Vedi ora l’O del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
-RS 235.1
-
-31
-
-935.521
-
-Servizi
-
 Sezione 3: Registro
 Art. 103
 
@@ -2172,10 +2323,19 @@ Contenuto del registro
 
 a.
 
+33
+
 le indicazioni sulle case da gioco, sui suoi organi dirigenti, sulle persone cui
 è affidata la direzione e la revisione di una casa da gioco nonché sul personale dirigente;
 
+RS 235.1
+
+33
+
+935.521
 b.
+
+Servizi
 
 liste contenenti dati personali sul resto del personale impiegato nella casa da
 gioco;
@@ -2202,14 +2362,11 @@ g.
 le indicazioni sui provvedimenti organizzativi con i quali le case da gioco
 assicurano l’osservanza della LCG e delle relative prescrizioni d’esecuzione;
 
-h.
-
-le indicazioni sulla formazione professionale e sulle qualifiche personali delle persone cui è affidata la direzione di una casa da gioco, del personale dirigente come anche del personale impiegato nell’esercizio dei giochi;
-
+h.34 i dati sulla formazione professionale e le qualifiche personali delle persone
+cui è affidata la direzione di una casa da gioco;
 i
 
-le dichiarazioni, le richieste e i documenti che la casa da gioco ha inviato
-alla Commissione;
+le dichiarazioni, le richieste e i documenti che la casa da gioco ha inviato alla Commissione;
 
 j.
 
@@ -2244,13 +2401,6 @@ dei suoi compiti.
 
 Commissione può registrare dati su terzi unicamente se lo scopo di cui
 all’articolo 103 lo esige. Sono considerate terzi le unità che non sono una casa da
-
-32
-
-Ordinanza sulle case da gioco
-
-935.521
-
 gioco e le persone che non sono né proprietario, né socio, né membro, né impiegato,
 né ausiliario di una casa da gioco.
 Art. 105
@@ -2265,10 +2415,21 @@ cancellati.
 2 I dati che non sono più attuali in seguito a un cambiamento o che riguardano una
 
 casa da gioco che non ha più la concessione sono conservati per dieci anni a decorrere dal cambiamento o dalla fine o revoca della concessione.
+34
+
+34
+
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5545).
+
+Ordinanza sulle case da gioco
+
+935.521
+
 3 Qualora sia avviato un procedimento prima della scadenza dei termini di cui ai
 
 capoversi 1 e 2, i dati vanno cancellati soltanto dopo la conclusione del procedimento.
-4 Le disposizioni della legge federale del 26 giugno 199823 sull’archiviazione si
+4 Le disposizioni della legge federale del 26 giugno 199835 sull’archiviazione si
 
 applicano alla conservazione dei dati raccolti nel corso della procedura di rilascio
 della concessione.
@@ -2300,16 +2461,6 @@ Sezione 2: Costi di vigilanza
 Art. 107
 I costi di vigilanza sono coperti dalle tasse di vigilanza delle case da gioco concessionarie e dagli emolumenti.
 
-23
-
-RS 152.1
-
-33
-
-935.521
-
-Servizi
-
 Sezione 3: Tassa di vigilanza
 Art. 108
 
@@ -2323,6 +2474,17 @@ Calcolo
 1 La tassa di vigilanza copre tutti i costi di vigilanza che non sono coperti dagli
 
 emolumenti.
+
+35
+
+RS 152.1
+
+35
+
+935.521
+
+Servizi
+
 2 È riscossa in proporzione al prodotto lordo dei giochi conseguito dalle case da
 
 gioco nel corso del periodo fiscale precedente.
@@ -2368,13 +2530,6 @@ Calcolo
 1 Gli emolumenti sono calcolati in funzione del tempo impiegato e delle necessarie
 
 conoscenze specifiche. L’emolumento è di 100 - 350 franchi l’ora, in base alla
-
-34
-
-Ordinanza sulle case da gioco
-
-935.521
-
 funzione rivestita dal personale incaricato del disbrigo e al fatto che l’affare venga
 trattato dalla Commissione o dal segretariato.
 2 La Commissione stabilisce gli emolumenti in un regolamento.
@@ -2386,6 +2541,13 @@ Esborsi
 1 Gli esborsi sono calcolati separatamente, ma sono riscossi insieme agli emolu-
 
 menti.
+
+36
+
+Ordinanza sulle case da gioco
+
+935.521
+
 2 Sono considerate esborsi le spese supplementari derivanti dalla singola prestazione
 
 di servizio, segnatamente:
@@ -2440,21 +2602,24 @@ Esigibilità e interessi
 della decisione.
 2 Il termine di pagamento è di dieci giorni dall’inizio dell’esigibilità.
 3 Dopo la scadenza del termine di pagamento è dovuto un interesse di mora.
-
-35
-
-935.521
-
-Servizi
-
 4 Sulle tasse o emolumenti riscossi in eccesso è concesso un interesse sulle ecceden-
 
 ze d’imposta da restituire.
 5 Le aliquote degli interessi di mora e sulle eccedenze d’imposta da restituire corri-
 
-spondono alle aliquote stabilite dal Dipartimento federale delle finanze nell’ordinanza del 10 dicembre 199224 sulla scadenza e gli interessi nell’imposta federale
+spondono alle aliquote stabilite dal Dipartimento federale delle finanze nell’ordinanza del 10 dicembre 199236 sulla scadenza e gli interessi nell’imposta federale
 diretta.
+
+36
+
+RS 642.124
+
+37
+
+935.521
 Art. 119
+
+Servizi
 
 Prescrizione
 
@@ -2518,24 +2683,23 @@ Mandati a periti
 
 1 La Commissione può conferire mandati a periti.
 2 I mandati ai periti sono conferiti in base alle prescrizioni sui mercati pubblici.
-
-24
-
-36
-
-RS 642.124
-
-Ordinanza sulle case da gioco
-
-935.521
-
-3 Per mandati di natura tecnica la Commissione fa capo a organismi che sono accreditati in Svizzera conformemente all’ordinanza del 17 giugno 199625 sull’accreditamento e sulla designazione o che dispongono di una qualifica equivalente.
+3 Per mandati di natura tecnica la Commissione fa capo a organismi che sono accreditati in Svizzera conformemente all’ordinanza del 17 giugno 199637 sull’accreditamento e sulla designazione o che dispongono di una qualifica equivalente.
 4 Prende misure per garantire un’esecuzione uniforme dei mandati. In particolare
 
 può istituire corsi d’istruzione o di aggiornamento per i periti.
 5 Il Dipartimento può stabilire le condizioni di riconoscimento degli istituti esteri.
 
+37
+
+38
+
+RS 946.512
+
+Ordinanza sulle case da gioco
+
 Art. 122
+
+935.521
 
 Collaborazione con i Cantoni
 
@@ -2547,7 +2711,7 @@ Obbligo dei periti di annunciare
 
 Se constatano violazioni delle prescrizioni legali o altre irregolarità, i periti o i funzionari cantonali incaricati della vigilanza sulle case da gioco informano immediatamente la Commissione.
 
-Capitolo 13:26 …
+Capitolo 13:38 …
 Art. 124
 
 Capitolo 14: Disposizioni finali
@@ -2555,7 +2719,7 @@ Art. 125
 
 Diritto previgente: abrogazione
 
-L’ordinanza sulle case da gioco dal 23 febbraio 200027 è abrogata.
+L’ordinanza sulle case da gioco dal 23 febbraio 200039 è abrogata.
 Art. 126
 
 Disposizioni transitorie sul proseguimento dell’esercizio degli
@@ -2569,25 +2733,22 @@ LCG, può avvenire soltanto nel luogo attuale e non oltre il 31 marzo 2005.
 2 La riparazione nonché lo scambio o la sostituzione di apparecchi automatici per i
 
 giochi d’azzardo attualmente in esercizio con apparecchi dello stesso tipo sono
+consentiti nella misura in cui il provvedimento serva al ripristino della situazione
+iniziale.
 
-25
-26
-27
+38
+39
 
-RS 946.512
 Abrogato dal n. IV 80 dell’O del 22 ago. 2007 concernente l’aggiornamento formale
 del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [RU 2000 766, 2002 3954]
 
-37
+39
 
 935.521
+Art. 127
 
 Servizi
-
-consentiti nella misura in cui il provvedimento serva al ripristino della situazione
-iniziale.
-Art. 127
 
 Entrata in vigore
 
@@ -2596,11 +2757,11 @@ Entrata in vigore
 verso 2.
 2 Gli articoli 83, 88 capoverso 5 e capitolo 11, sezioni 1–3 (articoli 106–111) entrano
 
-retroattivamente in vigore il 1° gennaio 2004.28
+retroattivamente in vigore il 1° gennaio 2004.40
 
-28
+40
 
-38
+40
 
-A queste disposizioni corrispondono gli art. 80, 103a, 107 dell’O del 23 feb. 2000
+A queste disp. corrispondono gli art. 80, 103a, 107 dell’O del 23 feb. 2000
 (RU 2000 766).
