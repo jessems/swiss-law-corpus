@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.130"
 title: "Loi sur la procédure et la juridiction administratives"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/58443/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/58448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11050"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la procédure et la juridiction administratives (LPJA)
 
 Etat au
 er
-1 janvier 2009
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -29,24 +29,23 @@ CHAPITRE PREMIER
 Champ d'application
 A. Principe
 
-Article premier 1La présente loi fixe les règles générales de procédure que
+Article premier1) 1La présente loi fixe les règles générales de procédure que
 les autorités doivent suivre lorsqu'elles sont appelées à prendre des décisions
 administratives.
 2
 
 Elle régit la procédure des recours qui peuvent être interjetés contre des
 décisions administratives.
-
 3
 
-Elle détermine l'organisation judiciaire administrative.
+Abrogé
 
 B. Autorités
 
 Art. 2 La loi s'applique aux décisions prises par:
 a) le Conseil d'Etat;
 b) les départements du Conseil d'Etat;
-c) 1)
+c) 2)
 d) la chancellerie d'Etat;
 e) les services de l'administration cantonale;
 f) les corporations et les établissements de droit public;
@@ -59,31 +58,16 @@ La décision et les parties
 A. La décision
 I. Notion
 
-1
-
-Art. 3 Est considérée comme une décision au sens de la présente loi toute
-mesure prise par les autorités dans des cas d'espèce, fondée sur le droit
-public fédéral, cantonal ou communal, ayant pour objet:
+Art. 3 1Est considérée comme une décision au sens de la présente loi toute
+mesure prise par les autorités dans des cas d'espèce, fondée sur le droit public
+fédéral, cantonal ou communal, ayant pour objet:
 a) de créer, de modifier ou d'annuler des droits ou des obligations;
-b) de constater
-d'obligations;
-
-l'existence,
-
-l'inexistence
-
-ou
-
-l'étendue
-
-de
-
-droits
-
-ou
-
+b) de constater l'existence, l'inexistence ou l'étendue de droits ou d'obligations;
 RLN VII 328
 1)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+2)
 er
 Abrogé par L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991
 
@@ -105,7 +89,7 @@ d'action, sa déclaration n'est pas considérée comme une décision.
 II. Forme
 a) principe
 
-Art. 42) 1La décision n'acquiert force exécutoire qu'aux conditions cumulatives
+Art. 43) 1La décision n'acquiert force exécutoire qu'aux conditions cumulatives
 suivantes:
 a) elle doit être rendue en la forme écrite et comporter le mot "décision" ou le
 verbe "décider". L'article 5 est réservé;
@@ -117,13 +101,11 @@ elle doit être motivée.
 2
 
 La notification peut avoir lieu par voie édictale, aux conditions et suivant les
-formes prévues par le code de procédure civile.
-
+formes prévues par le code de procédure civile (CPC) du 19 décembre 20084).
 3
 
 En cas d'urgence, la décision peut être communiquée oralement. Elle doit
 alors être confirmée par écrit dans les cinq jours.
-
 b) exceptions
 
 Art. 5 La décision est valable dans une autre forme que celle prescrite à
@@ -131,10 +113,12 @@ l'article 4, lorsque, par nature, elle ne peut être rendue par écrit, ou lorsq
 circonstances imposent une forme particulière.
 
 III. Reconsidération,
-révision
 
 Art. 6 1L'autorité qui a pris la décision peut la reconsidérer ou la réviser,
 d'office ou sur requête, lorsque:
+
+révision
+
 a) des faits nouveaux se sont produits ou ont été découverts;
 b) des connaissances scientifiques ont été modifiées;
 c) la loi a été changée;
@@ -151,13 +135,18 @@ pourraient être touchés par la décision à prendre, ainsi que les autres
 personnes, organisations ou autorités, qui disposent d'un moyen de droit
 contre cette décision.
 
-2)
+3)
+
+4)
 
 2
 
 er
 
-Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992
+Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992 et L du 27
+er
+janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+RS 272
 
 152.130
 CHAPITRE 3
@@ -175,38 +164,36 @@ L'autorité examine d'office sa compétence.
 
 La compétence ne peut pas être créée par accord entre l'autorité et les
 parties.
-
 II. Transmission
 de l'affaire et
 échange de
 vues
 
+Art. 9 1L'autorité qui se tient pour incompétente doit transmettre l'affaire à
+l'autorité compétente.
+
 III. Contestations
 
-1
+Art. 105) 1L'autorité qui se tient pour compétente le constate dans une
+décision si une partie conteste sa compétence.
 
-Art. 9 L'autorité qui se tient pour incompétente doit transmettre l'affaire à
-l'autorité compétente.
 2
 
-L'autorité qui tient sa compétence pour douteuse ouvre sans délai un
-échange de vues avec l'autorité qu'elle considère comme compétente.
+L'autorité qui tient sa compétence pour douteuse ouvre sans délai un échange
+de vues avec l'autorité qu'elle considère comme compétente.
 
-Art. 10 1L'autorité qui se tient pour compétente le constate dans une décision
-si une partie conteste sa compétence.
 2
 
 L'autorité qui se tient pour incompétente prend une décision d'irrecevabilité si
 une partie prétend qu'elle est compétente.
-
 3
 
 Les conflits de compétence entre autorités sont tranchés par le Tribunal
-administratif.
+cantonal.
 B. Récusation
-a) d'office
+I. D'office
 
-Art. 113) Les personnes appelées à rendre ou à préparer la décision doivent
+Art. 116) Les personnes appelées à rendre ou à préparer la décision doivent
 se récuser:
 a) si elles ont un intérêt personnel dans l'affaire;
 b) si elles sont parentes ou alliées d’une partie en ligne directe, ou jusqu’au
@@ -220,9 +207,10 @@ partie;
 g) si, pour d'autres raisons, elles peuvent avoir une opinion préconçue sur
 l'affaire.
 
-b) sur requête
+II. Sur requête
+1. En général
 
-Art. 124) 1Les parties peuvent demander la récusation des personnes
+Art. 127) 1Les parties peuvent demander la récusation des personnes
 appelées à rendre ou à préparer une décision si les conditions de l'article 11
 sont réalisées.
 2
@@ -231,38 +219,61 @@ La demande de récusation doit être présentée sans délai à l'autorité de
 décision.
 3
 
-Le Tribunal administratif connaît de la récusation de ses membres. La
-récusation est instruite et jugée selon les règles du code de procédure civile.
+Les personnes appelées à rendre ou à préparer la décision se prononcent sur
+la demande de récusation.
+4
 
-3)
-4)
+Si elles admettent le bien-fondé de la demande, elles se récusent.
 
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+5)
+6)
+7)
+
 er
-Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 27 janvier 2010 (FO 2010 N° 5)
+er
+avec effet au 1 janvier 2011
+er
+Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992 et L du 27
+er
+janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 
 3
 
 152.130
-C. Représentation
-et assistance
-des parties
+2. Tribunal
+cantonal
 
-Art. 135) 1Dans toutes les phases de la procédure, les parties peuvent se
-faire représenter, à moins qu'elles ne doivent agir personnellement.
+Art. 12a8) 1Si la juge ou le juge conteste la demande de récusation, celle-ci
+est tranchée par la cour concernée du Tribunal cantonal, qui désigne le cas
+échéant la juge ou le juge qui le remplace.
 2
 
-Elles peuvent se faire assister dans la mesure où l'urgence ne l'exclut pas.
+Si la demande de récusation vise la cour concernée dans son ensemble,
+celle-ci statue.
+3
+
+Si la cour admet la demande, elle désigne ou constitue l'autorité judiciaire
+chargée de statuer.
+C. Représentation
+des parties
+
+Art. 139) 1Dans toutes les phases de la procédure, les parties peuvent se faire
+représenter, à moins qu'elles ne doivent agir personnellement.
+2
+
+Elles peuvent se faire représenter dans la mesure où l'urgence ne l'exclut pas.
 
 3
 
 L'autorité peut exiger du mandataire qu'il justifie de ses pouvoirs par une
 procuration écrite.
-
 4
 
-La législation fédérale et cantonale en matière d'assistance administrative est
-applicable.
+Abrogé
+
 D. Constatation
 des faits,
 preuves
@@ -280,12 +291,7 @@ témoigner
 a) en général
 
 Art. 15 Chacun est tenu de témoigner.
-6)
-
-Art. 16
-
-Peuvent refuser de témoigner:
-
+Art. 1610) Peuvent refuser de témoigner:
 a) les personnes interrogées sur des faits dont la révélation les exposerait à
 des poursuites pénales, à un grave déshonneur ou à un dommage
 pécuniaire certain, ou y exposerait leur conjoint, parents ou alliés en ligne
@@ -308,13 +314,31 @@ a) les rédacteurs, collaborateurs, éditeurs et imprimeurs de périodiques, ain
 que leurs auxiliaires;
 b) les rédacteurs, les collaborateurs et les responsables de programmes de la
 radio et de la télévision, ainsi que leurs auxiliaires.
+
+8)
+
+er
+
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
+Teneur selon L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1 janvier 2007 et L du 27
+er
+janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+10)
+Teneur selon L du 19 juin 2002 (FO 2002 N° 47), L du 27 janvier 2004 (FO 2004 N° 10) avec
+er
+effet au 1 juillet 2004 et L du 31 octobre 2006 (FO 2006 N° 85)
+9)
+
+4
+
+152.130
 2
 
 Les agents des collectivités publiques ne peuvent témoigner, sur les faits dont
 ils ont eu connaissance dans l'exercice de leurs fonctions, qu'avec
 l'autorisation écrite de l'autorité qui les a nommés. L'autorisation ne peut être
 refusée que si l'un des cas visés à l'article 23, alinéa 1, est réalisé.
-
 III. Production de
 documents
 
@@ -323,26 +347,14 @@ le témoignage.
 
 IV. Sanctions
 
-Art. 197) Le refus de témoigner ou de produire des documents est passible
+Art. 1911) Le refus de témoigner ou de produire des documents est passible
 de l'amende.
-5)
-6)
 
-4
+E. Délais et
+restitution
 
-er
-
-Teneur selon L du 27 juin 2006 (FO 2006 N° 50) ave c effet au 1 janvier 2007
-Teneur selon L du 19 juin 2002 (FO 2002 N° 47), L du 27 janvier 2004 (FO 2004 N° 10) avec
-er
-effet au 1 juillet 2004 et L du 31 octobre 2006 (FO 2006 N° 8 5)
-
-152.130
-E. Délais et relief
-
-Art. 208) Les dispositions du code de procédure civile concernant les délais et
-leur restitution, ainsi que les vacances judiciaires, sont applicables par
-analogie.
+Art. 2012) Les dispositions du CPC relatives aux délais et à la restitution sont
+applicables par analogie.
 
 F. Droit d'être
 entendu
@@ -371,17 +383,18 @@ des pièces
 I. Droit de
 consulter
 
+Art. 22 1Les parties ou leur représentant ont le droit de consulter les pièces
+du dossier au siège de l'autorité appelée à statuer.
+
 II. Refus de la
 consultation
 
-Art. 22 1Les parties ou leur représentant ont le droit de consulter les pièces
-du dossier au siège de l'autorité appelée à statuer.
+Art. 23
+
 2
 
 L'autorité délivre aux parties copie des pièces qu'elles requièrent contre
 émolument.
-Art. 23
-
 1
 
 L'autorité ne peut refuser la consultation des pièces que si:
@@ -399,10 +412,22 @@ qu'il y a lieu de garder secrètes. Il doit être motivé.
 3
 
 La consultation par les parties de leurs propres mémoires, des documents
-qu'elles ont produits comme moyen de preuves, des décisions qui leur
-auraient été notifiées et des procès-verbaux relatifs aux déclarations qu'elles
-ont faites ne peut pas leur être refusée.
+qu'elles ont produits comme moyen de preuves, des décisions qui leur auraient
 
+11)
+12)
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+er
+Teneur selon L du 2 octobre 2000 (FO 2000 N° 77) avec effet au 1 février 2001 et L du 27
+er
+janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+
+5
+
+152.130
+été notifiées et des procès-verbaux relatifs aux déclarations qu'elles ont faites
+ne peut pas leur être refusée.
 III. Prise en
 Art. 24 Une pièce dont la consultation a été refusée à une partie ne peut être
 considération
@@ -411,23 +436,13 @@ des pièces
 tenues secrètes par écrit, le contenu essentiel se rapportant à l'affaire et lui a donné, en outre,
 
 l'occasion de s'exprimer et de fournir des contre-preuves.
+
 H. Exécution
 
 Art. 25 1Les décisions des autorités administratives ordonnant le paiement
 d'une somme d'argent ou la constitution de sûretés sont assimilées, une fois
-
-7)
-8)
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-er
-Teneur selon L du 2 octobre 2000 (FO 2000 N° 77) a vec effet au 1 février 2001
-
-5
-
-152.130
 passées en force, à des jugements exécutoires au sens de l'article 80 de la loi
-fédérale, du 11 avril 1889, sur la poursuite pour dettes et la faillite9).
+fédérale, du 11 avril 1889, sur la poursuite pour dettes et la faillite13).
 2
 
 Pour l'exécution des autres décisions, l'autorité peut:
@@ -437,7 +452,7 @@ b) faire exécuter par un tiers aux frais de l'administré;
 c) prononcer les peines prévues par la loi ou déférer la cause à l'autorité
 compétente;
 d) ordonner l'exécution en menaçant des peines prévues à l'article 292 du
-Code pénal suisse10);
+Code pénal suisse14);
 e) exécuter directement la décision aux frais de l'administré.
 3
 
@@ -454,7 +469,7 @@ les décisions
 incidentes
 
 Art. 26 La décision peut faire l'objet d'un recours.
-Art. 2711) 1Les décisions incidentes rendues avant la décision finale peuvent
+Art. 2715) 1Les décisions incidentes rendues avant la décision finale peuvent
 faire l'objet d'un recours si elles sont de nature à causer un grave préjudice.
 2
 
@@ -467,53 +482,36 @@ d) l'administration des preuves;
 e) le droit d'être entendu;
 f) les mesures provisionnelles;
 g) l'effet suspensif du recours;
-h) le droit d'assistance pénale, civile et administrative.
+h) le droit d'assistance en matière administrative.
 III. Exception
 
-Art. 2812) 1Les décisions du Conseil d'Etat ne peuvent pas faire l'objet d'un
-recours auprès d'une instance cantonale.
-2
+Art. 2816) 1Les décisions du Conseil d'Etat ne peuvent faire l'objet d'un
+recours auprès d'une instance cantonale que dans les cas prévus par la loi.
 
-Toutefois, le recours au Tribunal administratif est recevable contre les
-décisions du Conseil d'Etat concernant la retraite anticipée décidée par
-l'autorité de nomination, la fin des rapports de service suite à une suppression
-de poste, le renvoi pour justes motifs ou pour raisons graves, le blâme, le
-déplacement dans un autre poste ou une autre fonction et la suspension
-provisoire.
-3
-
-Il en est de même des décisions du Conseil d’Etat:
-
-a) en matière d’expropriation au sens de l’article 110 de la loi sur
-l’expropriation pour cause d’utilité publique (LEXUP), du 26 janvier 1987;
-9)
+13)
 
 RS 281.1
 RS 311.0
+15)
 er
-Teneur selon L du 2 février 1999 (RSN 161.3) avec effet au 1 janvier 2000 et L du 27 juin
+Teneur selon L du 2 février 1999 (RSN 161.3) avec effet au 1 janvier 2000, L du 27 juin
 er
-2006 (RSN 161.3) avec effet au 1 janvier 2007
-12)
-o
+2006 (RSN 161.3) avec effet au 1 janvier 2007 et L du 27 janvier 2010 (FO 2010 N° 5) avec
 er
-Teneur selon L du 28 juin 1995 (FO 1995 N 51) avec effet au 1 janvier 1996, L du 30 août
-er
-2005 (FO 2005 N° 70) avec effet au 1 janvier 2006 et L du 5 novembre 2008 (FO 2008
-N° 52)
-10)
-11)
+effet au 1 janvier 2011
+14)
 
 6
 
 152.130
-b) en matière d’aménagement du territoire relatives à des plans d’affectation,
-à des contributions et des taxes d’équipement au sens de l’article 125 de la
-loi cantonale sur l’aménagement du territoire (LCAT), du 2 octobre 1991;
-c) en matière de droit des constructions au sens de l’article 52 de la loi sur les
-constructions (LConstr.), du 25 mars 1996;
-d) en matière de droit de cité neuchâtelois au sens de l'article 64a de la loi sur
-le droit de cité neuchâtelois, du 7 novembre 195513).
+2
+
+Abrogé
+
+3
+
+Abrogé
+
 IV. Irrecevabilité
 
 Art. 29 Le recours n'est pas recevable contre:
@@ -527,36 +525,41 @@ B. Autorités de
 recours
 I. En général
 
-Art. 30 1Le Tribunal administratif est l'autorité supérieure ordinaire de
-recours.
+Art. 3017)
+
+1
+
+Le Tribunal cantonal est l'autorité supérieure ordinaire de recours.
+
 2
 
 Le Conseil d'Etat n'est autorité de recours que dans les cas prévus par la
 présente loi.
 3
 
-Les autorités cantonales inférieures ou les autorités communales peuvent
-être autorités de recours si le droit fédéral ou cantonal le prévoit.
-
+Les autorités cantonales inférieures ou les autorités communales peuvent être
+autorités de recours si le droit fédéral ou cantonal le prévoit.
 II. Compétences
 du Conseil
 d'Etat
 
+Art. 3118) Le Conseil d'Etat est l'autorité de recours en ce qui concerne:
+
 C. Qualité pour
 recourir
 
-Art. 3114) Le Conseil d'Etat est l'autorité de recours en ce qui concerne:
-a)15)
-b) les décisions approuvant les tarifs;
-c)16)
-d)17)
 Art. 32 A qualité pour recourir:
+
+a)19)
+b) les décisions approuvant les tarifs;
+c)20)
+d)21)
+
 a) toute personne, corporation et établissement de droit public ou commune
 touchés par la décision et ayant un intérêt digne de protection à ce qu'elle
 soit annulée ou modifiée;
 b) toute autre personne, groupement ou autorité qu'une disposition légale
 autorise à recourir.
-
 D. Motifs du
 recours
 
@@ -565,32 +568,11 @@ a) la violation du droit, y compris l'excès ou l'abus de pouvoir d'appréciatio
 b) la constatation inexacte ou incomplète de faits pertinents;
 c) l'inégalité de traitement;
 d) l'inopportunité si une loi spéciale le prévoit;
-13)
-
-RSN 131.0
-er
-Teneur selon L du 2 octobre 1991 (RSN 701.0) avec effet au 1 avril 1992, L du 28 juin
-o
-er
-1995 (FO 1995 N 51) avec effet au 1 janvier 1996 et L du 5 novembre 2008 (FO 2008 N°
-52)
-15)
-o
-Abrogé par L du 25 mars 1996 (FO 1996 N 26)
-16)
-er
-Abrogé par L du 25 mai 2004 (FO 2004 N° 42) avec ef fet au 1 septembre 2004
-17)
-Abrogé par L du 5 novembre 2008 (FO 2008 N° 52)
-14)
-
-7
-
-152.130
 e) le refus de statuer ou le retard important pris par une autorité.
+
 E. Délais
 
-Art. 3418)
+Art. 3422)
 
 1
 
@@ -600,6 +582,37 @@ Le délai de recours est de trente jours.
 
 Sont réservés les délais différents du droit fédéral et du droit concordataire.
 
+16)
+
+er
+
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006, L du 5
+er
+novembre 2008 (FO 2008 N° 52) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1
+janvier 2011
+17)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+18)
+er
+Teneur selon L du 2 octobre 1991 (RSN 701.0) avec effet au 1 avril 1992, L du 28 juin 1995
+o
+er
+(FO 1995 N 51) avec effet au 1 janvier 1996 et L du 5 novembre 2008 (FO 2008 N° 52)
+19)
+o
+Abrogé par L du 25 mars 1996 (FO 1996 N 26)
+20)
+er
+Abrogé par L du 25 mai 2004 (FO 2004 N° 42) avec effet au 1 septembre 2004
+21)
+Abrogé par L du 5 novembre 2008 (FO 2008 N° 52)
+22)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+
+7
+
+152.130
 3
 
 Le délai de recours contre une décision incidente est de dix jours.
@@ -608,8 +621,8 @@ F. Procédure
 I. Mémoire de
 recours
 
-Art. 3519) 1Le mémoire de recours est adressé en deux exemplaires à
-l'autorité compétente. Il porte la signature du recourant ou de son mandataire.
+Art. 3523) 1Le mémoire de recours est adressé en deux exemplaires à
+l'autorité compétente. Il porte la signature du recourant ou de son représentant.
 2
 
 Il indique:
@@ -632,17 +645,16 @@ l'autorité compétente.
 
 Dès que le recourant a pu prendre connaissance du dossier, il dispose d'un
 délai de dix jours pour motiver son recours.
-
-III. Communication Art. 37
+III. Communication
 du recours
 
-L'autorité saisie du recours le communique à l'autorité dont la
-décision est attaquée et, le cas échéant, aux autres parties et intéressés.
+Art. 37 L'autorité saisie du recours le communique à l'autorité dont la décision
+est attaquée et, le cas échéant, aux autres parties et intéressés.
 
 IV. Observations
 sur recours
 
-Art. 3820) 1Les observations sur le recours doivent être communiquées dans
+Art. 3824) 1Les observations sur le recours doivent être communiquées dans
 le délai fixé par l'autorité. Passé ce délai, l'autorité dont la décision est
 attaquée, les autres parties et intéressés, sont réputés avoir renoncé à faire
 des observations.
@@ -650,9 +662,8 @@ des observations.
 
 L'autorité de recours peut, en tout temps, ordonner un nouvel échange
 d'écritures, si des éléments nouveaux ou la complexité de l'affaire le justifient.
-G. Effet du recours Art. 39 1Le dépôt du recours a pour effet de transmettre l'affaire à l'autorité
-I. Transmission à
-de recours.
+G. Effet du recours Art. 39 1Le dépôt du recours a pour effet de transmettre l'affaire à l'autorité de
+I. Transmission à recours.
 l'autorité de
 2
 recours
@@ -675,17 +686,6 @@ Le recours a un effet suspensif.
 
 Il en est toutefois dépourvu:
 
-18)
-
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-20)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-19)
-
-8
-
-152.130
 a) si la décision attaquée le prévoit en raison d'un intérêt public important;
 b) si l'autorité de recours le décide, d'office ou sur requête, en raison de
 l'intérêt public.
@@ -693,24 +693,32 @@ l'intérêt public.
 
 La décision supprimant ou retirant l'effet suspensif doit être motivée.
 
+23)
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
+er
+5) avec effet au 1 janvier 2011
+24)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+
+8
+
+152.130
 4
 
 L'effet suspensif ne peut pas être retiré aux recours dirigés contre une
 décision portant sur une prestation en argent.
-
 III. Mesures
 provisionnelles
 
 Art. 41 Après le dépôt du recours, l'autorité saisie peut prendre toute mesure
-provisionnelle, d'office ou sur requête d'une partie, pour maintenir intact un
-état de fait ou de droit.
+provisionnelle, d'office ou sur requête d'une partie, pour maintenir intact un état
+de fait ou de droit.
 
 IV. Responsabilité
 
-1
-Art. 42 La collectivité au nom de laquelle l'autorité statue est responsable
+Art. 42 1La collectivité au nom de laquelle l'autorité statue est responsable
 pour les dommages résultants:
-
 a) d'un refus arbitraire de donner suite à une demande de mesures
 provisionnelles ou de retard à statuer sur cette demande;
 b) du retrait arbitraire de l'effet suspensif;
@@ -721,11 +729,10 @@ suspensif, ou de retard à statuer sur cette demande.
 L'usage manifestement abusif du droit de recours aux fins d'obtenir l'effet
 suspensif ouvre au lésé un droit à réparation du dommage subi contre l'auteur
 de celui-ci.
-
 H. Pouvoir
 d'examen
 
-Art. 4321) 1L'autorité de recours n'est pas liée par les motifs invoqués à l'appui
+Art. 4325) 1L'autorité de recours n'est pas liée par les motifs invoqués à l'appui
 du recours.
 2
 
@@ -748,18 +755,10 @@ annule la décision.
 
 L'autorité inférieure doit statuer à nouveau, dans le sens prévu par l'autorité
 de recours.
-
-21)
-
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-
-9
-
-152.130
 J. Demande en
 interprétation
 
-Art. 4522) 1A la demande d'une partie, l'autorité de recours interprète sa
+Art. 4526) 1A la demande d'une partie, l'autorité de recours interprète sa
 décision lorsqu'elle contient des obscurités ou des contradictions dans le
 dispositif ou entre le dispositif et les motifs.
 2
@@ -771,34 +770,34 @@ Un nouveau délai de recours commence à courir dès l'interprétation.
 L'autorité de recours peut rectifier en tout temps les erreurs de rédaction,
 fautes de calculs ou autres inadvertances qui n'ont pas d'influence sur le
 dispositif ni sur le contenu essentiel des considérants.
+Art. 4627)
 
-K. Assistance
+25)
 
-Art. 4623) Les administrés ont droit à l'assistance administrative aux
-conditions prévues par la législation cantonale.
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+27)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+26)
 
+9
+
+152.130
 L. Frais et dépens
 I. Frais
 
-En principe et sous réserve des dispositions contraires du droit
-Art. 47
+Art. 4728) 1En principe et sous réserve des dispositions contraires du droit
 fédéral, la partie qui succombe est condamnée au paiement des frais de
 procédure.
-
-24)
-
-1
-
 2
 
 Les autorités cantonales et communales ne paient pas les frais.
 
 3
 
-Le Conseil d'Etat, sur proposition du Tribunal administratif, établit par arrêté
-un tarif des frais. Il le fera de telle manière que le montant des frais ne
-constitue jamais un obstacle disproportionné pour l'administré.
-
+Le Grand Conseil fixe par décret le tarif des frais, sur proposition du Conseil
+d'Etat.
 4
 
 L'autorité de recours peut remettre la totalité des frais.
@@ -811,96 +810,116 @@ avance un délai raisonnable en l'avertissant qu'à défaut, elle déclarera le
 recours irrecevable. En cas de motifs particuliers, elle peut renoncer à
 percevoir la totalité ou une partie de l'avance de frais, ou autoriser son
 versement par acomptes.
-
 II. Dépens
 
-Art. 48 1L'autorité de recours peut allouer d'office ou sur requête une
+Art. 4829) 1L'autorité de recours peut allouer d'office ou sur requête une
 indemnité de dépens à l'administré qui a engagé des frais, à condition que les
 mesures qu'il a prises lui paraissent justifiées.
+1bis
+
+L'annulation d'une décision pour des faits survenus postérieurement au
+prononcé de la décision attaquée ne donne pas lieu à l'allocation de dépens.
 2
 
-Elle s'inspire du tarif des frais entre plaideurs.
+Le Grand Conseil fixe par décret le tarif des dépens, sur proposition du
+Conseil d'Etat.
 
 CHAPITRE 5
-La procédure devant le Tribunal administratif
+La procédure devant le Tribunal cantonal30)
 A. Recevabilité du
 recours
 I. Principe
 
-Art. 49 Le Tribunal administratif connaît en dernière instance cantonale de
-tous les recours contre des décisions, sous réserve des cas visés à l'article 31.
+Art. 4931) Le Tribunal cantonal connaît en dernière instance cantonale de tous
+les recours contre des décisions, sous réserve des cas visés à l'article 31.
 
-II. Epuisement
-des voies de
-recours
-
-Art. 50 Le recours auprès du Tribunal administratif n'est recevable qu'après
+II. Epuisement des Art. 5032) Le recours auprès du Tribunal cantonal n'est recevable qu'après
+voies de
 l'épuisement de toutes les voies inférieures de recours.
-
+recours
 B. Représentation
-et assistance
 
-Art. 5125) 1Lorsqu'une partie se fait assister ou représenter devant le Tribunal
-administratif, le mandataire doit être choisi parmi les avocats autorisés à
-plaider dans le canton.
-22)
+Art. 5133) 1Lorsqu'une partie est représentée devant le Tribunal cantonal, le
+mandataire doit être choisi parmi les avocats inscrits à un registre cantonal ou
+au tableau public des avocats prévu à l'article 28, alinéa 1, lettre c, de la loi sur
+la profession d'avocat ou d'avocate (LAv), du 19 juin 200234).
+2
 
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+Les dispositions du CPC concernant l'obligation de se faire représenter sont
+applicables par analogie.
+
+28)
+
 er
-Teneur selon L du 27 juin 2006 (FO 2006 N° 50) ave c effet au 1 janvier 2007
-24)
+
+Teneur selon L du 2 février 1999 (RSN 161.3) avec effet au 1 janvier 2000, L du 2
 er
-Teneur selon L du 2 février 1999 (RSN 161.3) avec effet au 1 janvier 2000 et L du 2
-décembre 2003 (FO 2003 N° 95)
-23)
+décembre 2003 (FO 2003 N° 95) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1
+janvier 2011
+29)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011 et L du 2
+er
+novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+30)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+31)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+32)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+33)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+34)
+RSN 165.10
 
 10
 
 152.130
-2
-
-Les dispositions du code de procédure civile concernant l'obligation de le faire
-assister sont applicables par analogie.
-
 C. Entrée en
 matière
 
-Art. 52 1Le président du Tribunal administratif peut écarter, sans échange
-d'écritures ni débats, un recours manifestement irrecevable.
+Art. 5235) 1Le président de la cour concernée du Tribunal cantonal peut
+écarter, sans échange d'écritures ni débat:
+a) un recours manifestement irrecevable;
+b) un recours dont la motivation est manifestement insuffisante;
+c) un recours procédurier ou abusif.
 2
 
 Il peut en faire de même si le recourant, dûment averti, ne verse pas dans le
 délai imparti l'avance de frais qui lui est demandée.
-
 D. Admininistration des
 preuves
 
-26)
-
-1
-
-Art. 53
-Les règles générales de la présente loi sont applicables à
-l'administration des preuves devant le Tribunal administratif. Les dispositions
-du code de procédure civile sont en outre applicables à titre supplétif.
+Art. 5336) 1Les règles générales de la présente loi sont applicables à
+l'administration des preuves devant la cour concernée du Tribunal cantonal.
+Les dispositions du CPC sont en outre applicables à titre supplétif.
 2
 
-Le Tribunal administratif peut déléguer l'administration des preuves à l'un de
-ses membres.
+La cour concernée du Tribunal cantonal peut déléguer l'administration des
+preuves à l'un de ses membres.
+3
 
+Le juge chargé de l'administration des preuves statue comme juge unique en
+cas:
+a) d'irrecevabilité pour non-paiement de l'avance de frais;
+b) de classement d'une procédure devenue sans objet ou achevée par un
+retrait ou une transaction judiciaire.
 E. Débats
 I. Conclusions en
 cause
 
-Art. 54 Le Tribunal administratif peut autoriser, pour autant que les
-circonstances le justifient, le dépôt, dans le délai qu'il fixe, de conclusions en
-cause.
+Art. 5437) La cour concernée du Tribunal cantonal ou le juge chargé de
+l'administration des preuves peut autoriser, pour autant que les circonstances
+le justifient, le dépôt, dans le délai qu'il fixe, de conclusions en cause.
 
 II. Plaidoiries
 
-1
-Art. 55 Le Tribunal administratif peut ordonner, d'office ou sur demande des
-parties, des débats avec plaidoiries.
+Art. 5538) 1La cour concernée du Tribunal cantonal peut ordonner, d'office ou
+sur demande des parties, des débats avec plaidoiries.
 2
 
 Les audiences sont publiques.
@@ -909,52 +928,60 @@ Les audiences sont publiques.
 
 Le huis clos peut être prononcé si des intérêts privés ou publics importants
 l'exigent.
-
 F. Jugement
 
-Art. 5627) ¹Le Tribunal administratif statue sur la cause sans délibérations ni
-prononcé publics. Il rend un jugement motivé et le notifie aux parties.
+Art. 5639) 1La cour concernée du Tribunal cantonal statue sur la cause sans
+délibérations ni prononcé publics. Elle rend un jugement motivé et le notifie
+aux parties.
 2
 
-S'il annule la décision attaquée, il peut, soit statuer au fond, soit renvoyer la
-cause devant l'autorité dont la décision est attaquée; si celle-ci a tranché sur
-recours, il peut renvoyer l'affaire à l'autorité qui a tranché en premier lieu.
-
+Si elle annule la décision attaquée, elle peut, soit statuer au fond, soit
+renvoyer la cause devant l'autorité dont la décision est attaquée; si celle-ci a
+tranché sur recours, elle peut renvoyer l'affaire à l'autorité qui a tranché en
+premier lieu.
 3
 
 Les autorités inférieures sont liées par les considérants et le dispositif du
 jugement.
-
 G. Révision
 
-Art. 57 1Le Tribunal administratif procède, d'office ou à la demande d'une
-partie, à la révision de sa décision lorsqu'un crime ou un délit l'a influencé.
-2
-
-Il procède en outre à la révision, à la demande d'une partie, lorsque celle-ci:
-
-a) allègue des faits nouveaux importants ou produit de nouveaux moyens de
-preuve, ou
-b) prouve que le Tribunal administratif n'a pas tenu compte de faits importants
-établis par pièces, ou
-c) prouve que le Tribunal administratif a violé les articles 11 et 12 sur la
-récusation, l'article 21 sur le droit d'être entendu et les articles 22 à 24 sur
-le droit de consulter les pièces.
-
-25)
+Art. 5740) 1La cour concernée du Tribunal cantonal procède, d'office ou à la
+demande d'une partie, à la révision de sa décision lorsqu'un crime ou un délit
+l'a influencé.
+35)
 
 er
 
-Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 er
-Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992
-27)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-26)
+Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992 et L du 27
+er
+janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+37)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+38)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+39)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
+er
+5) avec effet au 1 janvier 2011
+36)
 
 11
 
 152.130
+2
+
+Elle procède en outre à la révision, à la demande d'une partie, lorsque celleci:
+a) allègue des faits nouveaux importants ou produit de nouveaux moyens de
+preuve, ou
+b) prouve que la cour concernée n'a pas tenu compte de faits importants
+établis par pièces, ou
+c) prouve que la cour concernée a violé les articles 11 et 12 sur la récusation,
+l'article 21 sur le droit d'être entendu et les articles 22 à 24 sur le droit de
+consulter les pièces.
 3
 
 Les moyens mentionnés à l'alinéa 2 n'ouvrent pas la révision, lorsqu'ils
@@ -966,11 +993,8 @@ L'action de droit administratif
 A. Principe
 I. Recevabilité
 
-28)
-
-Art. 58
-Le Tribunal administratif connaît en instance unique des actions
-fondées sur le droit administratif et portant sur:
+Art. 5841) La cour concernée du Tribunal cantonal connaît en instance unique
+des actions fondées sur le droit administratif et portant sur:
 a) des prestations pécuniaires découlant des rapports de service des agents
 de l'Etat et des communes, y compris les prestations d'assurances;
 b) des prestations découlant de contrats de droit public;
@@ -989,119 +1013,154 @@ lorsque le demandeur peut faire valoir ses droits par la voie du recours.
 
 B. Procédure
 
-Art. 6029) 1L'action est introduite par une requête indiquant les motifs, les
+Art. 6042) 1L'action est introduite par une requête indiquant les motifs, les
 conclusions et les moyens de preuve éventuels.
 2
 
 Pour le surplus, les dispositions des articles 51 à 56 sont applicables.
 
-CHAPITRE 7
-Le Tribunal administratif
-A. Composition
-
-Art. 6130) ¹Le Tribunal administratif est composé de 4,5 postes de juge et
-comporte la Cour de droit public et la Cour des assurances sociales.
-²La Cour de droit public et la Cour des assurances sociales du Tribunal
-administratif statuent chacune dans la composition de 3 juges.
-
-B. Organisation
-
-Art. 6231) 1Le Tribunal administratif s'organise lui-même dans le cadre du
-Tribunal cantonal, conformément à la loi d'organisation judiciaire
-neuchâteloise.
-²Il édicte un règlement d’organisation qui fixe notamment la répartition des
-attributions entre la Cour de droit public et la Cour des assurances sociales.
-
-28)
+40)
 
 er
 
-Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1 janvier 1991
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
+Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1 janvier 1991 et L du 27
+er
+janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+42)
 er
 Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1 janvier 1991
-30)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-31)
-er
-o
-Teneur selon L du 20 juin 1994 avec effet au 1 janvier 1995 (FO 1994 N 50) et L du 7
-novembre 2007 (FO 2007 N° 86)
-29)
+41)
 
 12
 
 152.130
-CHAPITRE 8
-Dispositions finales et transitoires
-A. Substitution du
-Tribunal
-administratif au
-Conseil d'Etat
+CHAPITRE 6A43)
+Assistance en matière administrative
+Subsidiarité
 
-1
+Art. 60a44) L'assistance en matière administrative est subsidiaire aux
+obligations découlant du droit civil.
 
-Art. 63 Les compétences du Conseil d'Etat prévues par le droit antérieur en
-matière de recours administratif passent au Tribunal administratif au jour de
-l'entrée en vigueur de la présente loi. Subsistent celles qui lui sont réservées
-par la présente loi.
+Abus de procédure Art. 60b45)
+
+L'assistance est refusée si
+procédurière ou à tout autre égard abusive.
+
+Compétence
+
+la
+
+cause
+
+apparaît
+
+d'emblée
+
+Art. 60c46) Lorsqu'elles sont adressées à la cour concernée du Tribunal
+cantonal, les requêtes d'assistance sont instruites et tranchées par la
+présidente ou le président, ou le juge chargé de l'administration des preuves.
 2
 
-Le Tribunal administratif est autorité supérieure ordinaire de recours dès ce
-moment.
+La présidente ou le président, ou le juge chargé de l'administration des
+preuves, est également compétent en matière de retrait de l'assistance.
+Mandat
+d'assistance
 
-B. Substitution du
-Tribunal
-administratif
-aux autres
+Art. 60d47) Le mandat d'assistance est confié à une avocate ou à un avocat
+inscrit à un registre cantonal des avocats.
+
+Soin et diligence
+
+Art. 60e48) 1L'avocate ou l'avocat chargé du mandat d'assistance exerce son
+activité avec soin et diligence.
+2
+
+Son activité se limite à ce qui est nécessaire à la défense des intérêts qui lui
+sont confiés, en tenant compte de la nature, de l'importance et de la difficulté
+de la cause ainsi que de la responsabilité qu'il est appelé à assumer.
+Dépens à charge
+de l'Etat
+
+Art. 60f49) Lorsque la partie au bénéfice de l'assistance obtient gain de cause,
+aucuns dépens ne peuvent lui être alloués à la charge de l'Etat.
+
+Recours
+
+Art. 60g50) 1Les décisions en matière d'assistance ainsi que les décisions en
+matière de remboursement sont susceptibles de recours auprès de la cour
+concernée du Tribunal cantonal.
+2
+
+Le département a qualité pour recourir contre les décisions fixant la
+rémunération de l'avocate ou de l'avocat.
+Causes instruites
+devant d'autres
 autorités
 
-Art. 64 Les compétences des tribunaux, des commissions cantonales de
-recours et de toutes les commissions spéciales statuant en dernière instance
-cantonale sur recours de droit administratif passent au Tribunal administratif
-au jour de l'entrée en vigueur de la présente loi.
-
-C. Compétences
-des autorités
-inférieures
-
-Art. 65 Les compétences des autorités inférieures en matière de recours
-administratif subsistent dans la mesure où elles ne tranchent pas comme
-dernière instance cantonale.
-
-D. Désaisissement Art. 66 1Les autorités anciennement compétentes ont un délai de six mois à
-des autorités
-compter de l'entrée en vigueur de la présente loi pour statuer sur les affaires
-devenues
-incompétentes en cours. Passé ce délai, elles doivent les transmettre en l'état au Tribunal
-
-administratif.
+Art. 60h51) 1Lorsque l'assistance est accordée pour une cause instruite par
+une autorité autre qu'une autorité judiciaire ou administrative cantonale, la
+désignation de l'avocate ou de l'avocat chargé du mandat d'assistance est de
+la compétence de l'autorité saisie de la cause.
 2
 
-Si l'administration des preuves n'a pas encore commencé, les affaires en
-cours seront transmises en l'état au Tribunal administratif au jour de son
-entrée en fonction.
+La rémunération de l'avocate ou de l'avocat est prise en charge par la
+collectivité dont relève l'autorité saisie de la cause.
 
-E. Suppression
-des autorités
-devenues
-incompétentes
+43)
 
-Art. 67 Le Tribunal cantonal des assurances et les commissions spéciales
-statuant en dernière instance sont dissous de plein droit dès qu'ils n'ont plus
-compétence au sens de l'article 64 de la présente loi. L'article 66, alinéa 2, est
-réservé.
+er
 
-F. Abrogation du
-droit antérieur
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+45)
+er
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+46)
+er
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+47)
+er
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+48)
+er
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+49)
+er
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+50)
+er
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+51)
+er
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+44)
 
-Art. 68 Toute disposition contraire à la présente loi est abrogée.
+13
 
-G. Référendum,
-exécution et
-entrée en
-vigueur
+152.130
+Renvoi
 
-Art. 69
+Art. 60i52) Les dispositions du code de procédure civile (CPC), du 19
+décembre 2008, et de la loi d'introduction du code de procédure civile (LICPC), du 27 janvier 201053), sont applicables pour le surplus.
+
+CHAPITRE 754)
+Art. 6155)
+Art. 6256)
+
+CHAPITRE 857)
+Dispositions finales
+Art. 63 à 6858)
+Abrogation du droit Art. 68a59) La loi sur l'assistance pénale, civile et administrative (LAPCA), du
+en vigueur
+27 juin 200660), est abrogée.
+Référendum,
+promulgation et
+entrée en vigueur
+
+Art. 6961)
 
 1
 
@@ -1111,40 +1170,56 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
 présente loi et fixe la date de son entrée en vigueur.
-Celle-ci n'interviendra que si la loi d'organisation judiciaire neuchâteloise et la
-loi adaptant la législation neuchâteloise à la loi sur la procédure et la juridiction
-administratives entrent simultanément en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 16 novembre 1979, avec effet au 1er
 juillet 1980. L'article 67 de cette loi a été approuvé par le Conseil fédéral le 6
 juin 1980.
-Disposition transitoire à la modification du 2 décembre 200332)
-32)
+Disposition transitoire à la modification du 2 décembre 200362)
 
-FO 2003 N° 95
+Disposition transitoire à la modification du 30 août 200563)
+Disposition transitoire à la modification du 7 novembre 200764)
 
-13
+52)
 
-152.130
-Le nouveau droit s'applique à tous les recours adressés à l'autorité de recours
-après l'entrée en vigueur de la modification du 2 décembre 2003.
+er
 
-Disposition transitoire à la modification du 30 août 200533)
-Les recours pendants devant le Tribunal administratif au moment de l'entrée
-en vigueur de la nouvelle loi sont traités selon l'ancien droit.
-
-Disposition transitoire à la modification du 7 novembre 200734)
-Le nouveau délai de recours de trente jours est applicable aux recours dirigés
-contre des décisions rendues avant l'entrée en vigueur du nouveau droit si le
-délai de recours selon l'ancien droit n'est pas encore échu à cette date.
-
-33)
-34)
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+RSN 251.1
+54)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+55)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+56)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+57)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+58)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+59)
+er
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+60)
+RSN 161.3 (FO 2006 N° 50)
+61)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+62)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+63)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+64)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+53)
 
 14
-
-FO 2005 N° 70
-FO 2007 N° 86
 
 152.130
 TABLE DES MATIERES
@@ -1162,8 +1237,8 @@ Article
 CHAPITRE 2
 La décision et les parties
 A. La décision .........................................................................................
-I. Notion ................................................................................................
-II. Forme..................................................................................................
+I. Notion .................................................................................................
+II. Forme ..................................................................................................
 a) principe ...............................................................................................
 b) exceptions ..........................................................................................
 III. Reconsidération, révision ...................................................................
@@ -1184,10 +1259,12 @@ I. Examen ......................................................................
 II. Transmission de l'affaire et échange de vues .....................................
 III. Contestations .....................................................................................
 B. Récusation .........................................................................................
-a) d'office ................................................................................................
-b) sur requête .........................................................................................
-C. Représentation et assistance des parties ...........................................
-D. Constatation des faits, preuves ..........................................................
+I. D'office ...............................................................................................
+II. Sur requête ........................................................................................
+1. En général ..........................................................................................
+2. Tribunal cantonal .................................................................................
+C. Représentation des parties .................................................................
+D. Constatation des faits, preuves ...........................................................
 I. Principe ..............................................................................................
 II. Témoins .............................................................................................
 1. Obligation de témoigner .....................................................................
@@ -1196,7 +1273,7 @@ a) en général ................................................................
 b) cas spéciaux .......................................................................................
 III. Production de documents ...................................................................
 IV. Sanctions ...........................................................................................
-E. Délais et relief .....................................................................................
+E. Délais et restitution .............................................................................
 F. Droit d'être entendu ............................................................................
 G. Consultation des pièces .....................................................................
 I. Droit de consulter ...............................................................................
@@ -1211,6 +1288,8 @@ H. Exécution ..................................................................
 11
 11
 12
+12
+12a
 13
 14
 14
@@ -1234,28 +1313,26 @@ La procédure de recours en général
 A. Objet du recours .................................................................................
 I. Principe ..............................................................................................
 II. Recours contre les décisions incidentes .............................................
-III. Exception ...........................................................................................
 
 26
 26
 27
-28
-
 15
 
 152.130
+III. Exception ...........................................................................................
 IV. Irrecevabilité .......................................................................................
 B. Autorités de recours ...........................................................................
 I. En général ..........................................................................................
 II. Compétences du Conseil d'Etat ..........................................................
 C. Qualité pour recourir ...........................................................................
 D. Motifs du recours ................................................................................
-E. Délais ................................................................................................
+E. Délais .................................................................................................
 F. Procédure ...........................................................................................
 I. Mémoire de recours ............................................................................
 II. Déclaration de recours .......................................................................
-III. Communication du recours ................................................................
-IV. Observations sur recours ...................................................................
+III. Communication du recours .................................................................
+IV. Observations sur recours ....................................................................
 G. Effet du recours ..................................................................................
 I. Transmission à l'autorité de recours ...................................................
 II. Effet suspensif ....................................................................................
@@ -1263,12 +1340,13 @@ III. Mesures provisionnelles ...................................................
 IV. Responsabilité ....................................................................................
 H. Pouvoir d'examen ...............................................................................
 I. Décision sur le recours .......................................................................
-J. Demande en interprétation ................................................................
-K. Assistance ..........................................................................................
+J. Demande en interprétation .................................................................
+K. Abrogé.................................................................................................
 L. Frais et dépens ...................................................................................
 I. Frais ...................................................................................................
 II. Dépens ...............................................................................................
 
+28
 29
 30
 30
@@ -1295,11 +1373,11 @@ II. Dépens ....................................................................
 48
 
 CHAPITRE 5
-La procédure devant le Tribunal administratif
+La procédure devant le Tribunal cantonal
 A. Recevabilité du recours ......................................................................
 I. Principe ..............................................................................................
 II. Epuisement des voies de recours .......................................................
-B. Représentation et assistance .............................................................
+B. Représentation ...................................................................................
 C. Entrée en matière ...............................................................................
 D. Admininistration des preuves ..............................................................
 E. Débats ................................................................................................
@@ -1332,34 +1410,41 @@ B. Procédure ..................................................................
 59
 60
 
-CHAPITRE 7
-Le Tribunal administratif
-A. Composition .......................................................................................
-B. Organisation .......................................................................................
-
-61
-62
-
-CHAPITRE 8
-Dispositions finales et transitoires
-A. Substitution du Tribunal administratif au Conseil d'Etat ......................
+CHAPITRE 6A
+Assistance en matière administrative
+Subsidiarité ..............................................................................................
+Abus de procédure...................................................................................
+Compétence ............................................................................................
+Mandat d'assistance ................................................................................
+Soin et diligence.......................................................................................
+Dépens à charge de l'Etat ........................................................................
 16
 
-63
+60a
+60b
+60c
+60d
+60e
+60f
 
 152.130
-B. Substitution du Tribunal administratif aux autres autorités ..................
-C. Compétences des autorités inférieures ..............................................
-D. Désaisissement des autorités devenues incompétentes ....................
-E. Suppression des autorités devenues incompétentes ..........................
-F. Abrogation du droit antérieur ..............................................................
-G. Référendum, exécution et entrée en vigueur ......................................
+Recours ...................................................................................................
+Causes instruites devant d'autres autorités ..............................................
+Renvoi .....................................................................................................
 
-64
-65
-66
-67
-68
+60g
+60h
+60i
+
+CHAPITRE 7
+Le Tribunal administratif
+Abrogés ................................................................................................... 61-62
+
+CHAPITRE 8
+Dispositions finales
+Abrogés ................................................................................................... 63-68
+Abrogation du droit en vigueur ................................................................. 68a
+Référendum, promulgation et entrée en vigueur .....................................
 69
 
 17
