@@ -1,64 +1,54 @@
 ---
 jurisdiction: "TG"
 number: "188.212"
-title: "Verordnung der Katholischen Synode betreffend die Errichtung des Pfarreibildungshauses in Fischingen"
+title: "Verordnung der Katholischen Synode betreffend Kloster Fischingen"
 lang: "de"
-version: "1979-06-25"
-source: "https://www.lexfind.ch/tolv/91497/de"
+version: "2011-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/188.212/versions/657/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18381"
-format: "pdf"
+format: "lexwork"
 ---
 
 188.212
 
-Verordnung der Katholischen Synode betreffend die
-Errichtung des Pfarreibildungshauses in Fischingen
-vom 25. Juni 1979
+Verordnung der Katholischen Synode betreffend Kloster Fischingen
 
-Die Katholische Synode des Kantons Thurgau, gestützt auf § 58 litera c
-des Kirchenorganisationsgesetzes vom 1. Juli 1968/3. Juli 1972 1)
+vom 28.06.2010 (Stand 01.01.2011)
 
-beschliesst:
-§ 1
-Zur Förderung der Mitarbeit der Laien in der Kirche und als Hilfeleistung
-an die Erhaltung der Klostergebäulichkeiten unterstützt die Katholische
-Landeskirche die Errichtung des vom Verein St. Iddazell und der Benediktinergemeinschaft im Kloster Fischingen geplanten regionalen Pfarreibildungshauses mit einem à fonds perdu-Baubeitrag in der Höhe von
-maximal Fr. 1 500 000.–, zahlbar in jährlichen Raten.
-§ 2
-1 Voraussetzung für den Beginn der Bauarbeiten und die Aufnahme der
-Zahlungen ist die gesicherte Restfinanzierung durch bezahlte oder fest
-zugesicherte Beiträge.
-2 Bei der Berechnung der Restfinanzierung ist eine genügende Reserve für
-allfällige, nicht voraussehbare Mehrkosten sowie für die Bauteuerung zu
-berücksichtigen.
-§ 3
-1 Für die Bildungsarbeit wird im Einvernehmen mit dem Verein St. Iddazell und der Benediktinergemeinschaft eine Bildungskommission bestellt.
-Deren Amtsdauer beträgt vier Jahre.
+Die Katholische Synode des Kantons Thurgau, gestützt auf § 58 lit. c des Kirchenorganisationsgesetzes vom 1. Juli 1968/3. Juli 1972, beschliesst:
 
-1) 188.21
+###### § 1 Zweck
 
-1/2000
+<sup>1</sup> Um das Benediktinerkloster Fischingen (Priorat) zusammen mit dem Bildungshaus (Verein St. Iddazell) als religiöses Zentrum für die katholischen Gläubigen und andere Menschen im Kanton Thurgau und darüber hinaus zu erhalten und zu fördern, unterstützt die Katholische Landeskirche des Kantons Thurgau die Benediktinergemeinschaft Fischingen und den Verein St. Iddazell mit jährlich wiederkehrenden und mit einmaligen Beiträgen.
 
-1
+###### § 2 Förderung der Bildungs- und Seelsorgetätigkeit
 
-188.212
+<sup>1</sup> Die Landeskirche unterstützt spezifische Bildungs- und Seelsorgetätigkeiten, welche die Benediktinergemeinschaft in Absprache mit der Landeskirche im Kloster Fischingen anbietet.
 
-Pfarreibildungshaus Fischingen – V der Kath. Synode
+###### § 3 Baubeiträge
 
-Die Bildungskommission plant und koordiniert in Zusammenarbeit mit
-den beteiligten Pastoralkonferenzen und andern kirchlichen Organisationen die Bildungsarbeit. Sie sorgt für eine möglichst vollständige und
-gleichmässige Belegung des Pfarreibildungshauses. Sie kann hiezu ein
-eigenes Bildungsangebot unterbreiten.
-2
+<sup>1</sup> Fallen grössere Investitionen oder Renovationsarbeiten an den Klostergebäulichkeiten Fischingen an, so kann die Landeskirche die Vorhaben mit Baubeiträgen unterstützen.
 
-§ 4
-Die Katholische Landeskirche übernimmt, wenn möglich mit den benachbarten landeskirchlichen Organisationen, die Kosten für die Bildungskommission und den Bildungsbeauftragten. Im übrigen ist der Betrieb des
-Pfarreibildungshauses selbsttragend zu gestalten.
-§ 5
-Dem Kirchenrat obliegt die Durchführung dieser Verordnung. Er wird
-ermächtigt, mit dem Verein St. Iddazell und der Benediktinergemeinschaft
-Fischingen einen Vertrag abzuschliessen, in welchem die näheren Einzelheiten geregelt werden.
+Die Höhe der jeweiligen oder einmaligen Baubeiträge wird in separaten Beschlüssen durch die Synode festgelegt.
 
-2
+###### § 4 Nutzung
 
-1/2000
+<sup>1</sup> Die Landeskirche ist im Rahmen ihrer Möglichkeiten bestrebt, Kurse, welche von ihren Fachstellen angeboten werden, im Bildungshaus Kloster Fischingen durchzuführen.
+
+###### § 5 Umsetzung
+
+<sup>1</sup> Dem Kirchenrat obliegt die Durchführung dieser Verordnung. Er wird ermächtigt, mit dem Verein St. Iddazell und der Benediktinergemeinschaft Fischingen eine Vereinbarung abzuschliessen, in welcher die näheren Einzelheiten geregelt werden.
+
+###### § 6
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
+
+Mit dem Inkrafttreten wird die Verordnung der Katholischen Synode betreffend die Errichtung des Pfarreibildungshauses vom 25. Juni 1979 aufgehoben.
+
+32/2010
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 28.06.2010 | 01.01.2011 | Erstfassung | 32/2010 |
