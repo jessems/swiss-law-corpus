@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.112"
 title: "Ausführungsbestimmungen über Kosten für Polizeidienste"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/67603/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/67606/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13178"
 format: "pdf"
 ---
@@ -15,8 +15,10 @@ Ausführungsbestimmungen
 vom 11. Januar 20051
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung der Gebührenordnung für die Staatsverwaltung vom
-26. Januar 19792 und Artikel 16 Absatz 2 Buchstabe a der Gebührenordnung für die Rechtspflege vom 28. September 19733,
+in Ausführung des Allgemeinen Gebührengesetzes vom 21. April 20052 und
+von Artikel 16 Absatz 3 Buchstabe a der Gebührenordnung für die
+Rechtspflege vom 28. September 19733,
+gestützt auf Artikel 53 Absatz 3 des Polizeigesetzes vom 11. März 20104,5
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -28,10 +30,11 @@ Geltungsbereich
 
 Die Ausführungsbestimmungen regeln die Erhebung von Kosten für die
 Einsätze und Dienstleistungen der Polizei.
+
 2
 
 Sie werden im Rahmen und nach den Grundsätzen der Allgemeinen
-Gebührengesetzgebung4 in Rechnung gestellt.5
+Gebührengesetzgebung in Rechnung gestellt.6
 Art. 2
 
 Verzicht
@@ -42,11 +45,12 @@ Auf die Erhebung von Kosten wird verzichtet bei Einsätzen und
 Dienstleistungen für kirchliche, patriotische und gemeinnützige Anlässe,
 Veranstaltungen an den ordentlichen Fasnachtstagen sowie Anlässe,
 welche der Kanton veranstaltet oder mitträgt.
-2
 
-Im Übrigen kann das Sicherheits- und Justizdepartement6 von sich aus
+2
+Im Übrigen kann das Sicherheits- und Justizdepartement7 von sich aus
 oder auf Gesuch auf die Erhebung von Kosten ganz oder teilweise
 verzichten.
+
 Art. 3
 1
 
@@ -59,6 +63,33 @@ Die Kosten werden durch das Polizeikommando in Rechnung gestellt.
 Gebühren und Kosten für Material und Fahrzeugeinsatz fallen in die
 Staatskasse.
 
+1
+
+2
+3
+4
+5
+6
+7
+
+ABl 2005, 67; geändert durch Nachtrag vom 20. Dezember 2005, in Kraft seit 1. Januar
+2006 (ABl 2006, 2), die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
+(ABl 2007, 810 und 1003), und Nachtrag vom 23. August 2010, in Kraft seit 1. Januar
+2011 (ABl 2010, 1709)
+GDB 643.1
+GDB 134.15
+GDB 501.1
+Ingress geändert durch Nachtrag vom 23. August 2010
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 8.)
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
+
+AB über Kosten für Polizeidienste
+
+510.112
+
 II. Allgemeine Gebühren
 Art. 4
 
@@ -70,6 +101,7 @@ Ausserordentliche Mannschaftseinsätze im Dienstleistungs-, Bergungsund Rettungs
 Vereinen und Anlässen werden je Polizeiangestellte/Polizeiangestellten und
 Stunde wie folgt in Rechnung gestellt:
 Fr.
+
 a.
 
 Polizeibegleitung von Ausnahmetransporten
@@ -96,19 +128,16 @@ e.
 
 Such-, Rettungs- und Bergungseinsätze
 
-nach Aufwand
 120.–
 
-Ausführungsbestimmungen über Kosten für Polizeidienste
-
 f.
-
-510.112
 
 Einsätze Polizeihundeführer (Such-, Rettungs- und
 Drogenhund)
 
 120.–
+
+nach Aufwand
 
 g.
 
@@ -143,14 +172,15 @@ Fahrzeugeinsätze
 Für den Einsatz von Fahrzeugen wird eine Grundgebühr und die
 Kilometerleistung verrechnet. Für Spezialfahrzeuge (Motorboot usw.) gilt ein
 Kostenansatz pro Einsatzstunde.
+
 2
+
 Pro Einsatzfahrzeug wird folgende Grund- und Kilometergebühr in
 Rechnung gestellt:
 Grund- Kilometergebühr
 gebühr
 Fr.
 Fr.
-
 a.
 
 Motorrad
@@ -216,6 +246,7 @@ Signalisations-, Absperr- und Beleuchtungsmaterial
 Der Einsatz und die leihweise Abgabe von Signalisations-, Absperr- und
 Beleuchtungsmaterial wird je Stück und Tag verrechnet. Muss das Material
 transportiert werden, so wird der Transport zusätzlich in Rechnung gestellt.
+
 2
 
 Pro Stück und Tag wird folgende Gebühr in Rechnung gestellt:
@@ -252,6 +283,10 @@ Scherengitter
 
 11.–
 
+AB über Kosten für Polizeidienste
+
+510.112
+
 e.
 
 Blinklampen
@@ -281,18 +316,15 @@ nach Aufwand
 Für verlorenes oder beschädigtes Material werden der Ersatzwert oder die
 Reparaturkosten in Rechnung gestellt.
 Art. 7
-1
 
 Verbrauchsmaterial
+
+1
 
 Verbrauchsmaterial wird grundsätzlich nach Aufwand (Ersatz) in Rechnung
 gestellt. Die damit verbundenen Umtriebe sind in den Gebühren enthalten.
 
-Ausführungsbestimmungen über Kosten für Polizeidienste
-
 2
-
-510.112
 
 Es werden folgende Gebühren in Rechnung gestellt:
 
@@ -342,6 +374,7 @@ Foto, Pläne und Skizzen
 
 Foto, Pläne und Skizzen werden grundsätzlich nach Aufwand in Rechnung
 gestellt.
+
 2
 
 Es gelten folgende Grundgebühren:
@@ -403,6 +436,7 @@ Erkennungsdienst und Kriminaltechnik
 1
 
 Erkennungsdienstliche und kriminaltechnische Arbeiten werden grundsätzlich nach Aufwand in Rechnung gestellt.
+
 2
 
 Es gelten folgende Gebühren:
@@ -427,6 +461,10 @@ c.
 
 35.– bis 220.–
 
+AB über Kosten für Polizeidienste
+
+510.112
+
 d.
 
 Identitätskontrolle bei Einsargung
@@ -449,19 +487,16 @@ f.
 
 III. Verwaltungsgebühren
 Art. 10
-1
 
 Alarmanlagen und Diebesfallen
+
+1
 
 Die Aufschaltbedingungen für Alarm- und Überwachungsanlagen werden
 besonders geregelt. Der Verwaltungsaufwand für Aufschaltung und Überwachung sowie die Installation von Diebesfallen werden in Rechnung
 gestellt.
 
-Ausführungsbestimmungen über Kosten für Polizeidienste
-
 2
-
-510.112
 
 Es werden folgende Gebühren belastet:
 
@@ -477,7 +512,7 @@ b.
 
 Abonnementsgebühr monatlich
 
-30.–7
+30.–8
 
 c.
 
@@ -494,7 +529,6 @@ Fehlalarme für Anlagen, die nicht direkt auf die
 Polizeizentrale aufgeschaltet sind, je
 
 160.– bis 530.–
-320.– bis 530.–
 
 e.
 
@@ -513,6 +547,8 @@ g.
 Überwachungssysteme (exkl. Arbeitsaufwand)
 
 Art. 11
+
+320.– bis 530.–
 
 150.– bis 1 200.–
 
@@ -551,6 +587,10 @@ Einholen Strafregisterauszug
 – Boot
 d.
 
+Stückgut, je Tag
+pro m3 bis 1 000 kg
+je weitere Tonne
+
 in Halle
 Fr.
 35.–
@@ -570,11 +610,6 @@ Fr.
 5.–
 20.–
 10.–
-
-Stückgut, je Tag
-pro m3 bis 1 000 kg
-je weitere Tonne
-
 15.–
 15.–
 
@@ -591,7 +626,15 @@ Zustellungen und Verfügungen
 
 nach Aufwand
 
+8
+
+Geändert durch Nachtrag vom 20. Dezember 2005
+
+AB über Kosten für Polizeidienste
+
 g.
+
+510.112
 
 Fahrzeug-Blockierung mit Hemmschuh,
 ohne Zeit und Fahrzeugeinsatz
@@ -619,6 +662,7 @@ Art. 12
 Die Aufwendungen für Telefon, Fax, Telex und Funk sind nach Tarif bzw.
 Grundgebühr in Rechnung zu stellen. Die Kosten sind in der Rechnung
 detailliert aufzuführen.
+
 2
 
 Es werden folgende Gebühren belastet:
@@ -641,13 +685,9 @@ c.
 
 Funk, Pauschale
 
-15.– bis 210.–
-
-Ausführungsbestimmungen über Kosten für Polizeidienste
-
 Art. 13
 
-510.112
+15.– bis 210.–
 
 Rapporte, Berichte und Bewilligungen
 
@@ -655,6 +695,7 @@ Rapporte, Berichte und Bewilligungen
 
 Rapporte und Berichte für berechtigte Drittpersonen (Versicherungen usw.)
 sind pro angefangene Seite in Rechnung zu stellen.
+
 2
 
 Es werden folgende Gebühren verrechnet:
@@ -692,33 +733,13 @@ Art. 14
 Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über Kosten für Polizeidienste vom 29. Juni
-19938 werden aufgehoben.
+19939 werden aufgehoben.
 Art. 15
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten am 1. März 2005 in Kraft.
+Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
 
-1
+9
 
-2
-3
-4
-5
-6
-7
-8
-
-ABl 2005, 67; geändert durch Nachtrag vom 20. Dezember 2005, in Kraft seit 1. Januar
-2006 (ABl 2006, 2), und die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
-(ABl 2007, 810 und 1003)
-LB XVII, 8; heute Allgemeines Gebührengesetz vom 21. April 2005 (GDB 643.1)
-GDB 134.15
-GDB 643
-Geändert durch die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 8.)
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
-Geändert durch Nachtrag vom 20. Dezember 2005
 LB XXII, 286, und ABl 2000, 286
