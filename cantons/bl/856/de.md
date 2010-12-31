@@ -3,119 +3,84 @@ jurisdiction: "BL"
 number: "856"
 title: "Gesetz über Beiträge an Frauenhäuser und ähnliche Institutionen"
 lang: "de"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/14108/de"
+version: "2011-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/856/versions/586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3401"
-format: "pdf"
+format: "lexwork"
 ---
 
-Erlasstitel
-
-Gesetz über Beiträge an Frauenhäuser und ähnliche Institutionen (Frauenhausgesetz)
-
-1
-
-SGS-Nr.
-
 856
 
-GS-Nr.
+Gesetz<br>über Beiträge an Frauenhäuser und ähnliche Institutionen
 
-29.629
-
-Gesetz
-über Beiträge an Frauenhäuser und ähnliche Institutionen
 (Frauenhausgesetz)
 
-Erlassdatum 21. März 1988 (LRV 1987-217)
-In Kraft seit
+Vom 21.03.1988 (Stand 01.01.2011)
 
-856
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 103 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], beschliesst:[^2]
 
-1. Januar 1989
+###### § 1 \* Grundsatz
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+<sup>1</sup> Der Kanton beteiligt sich an der Finanzierung von anerkannten Frauenhäusern in den Kantonen Basel-Landschaft und Basel-Stadt.
 
-Vom 21. März 1988 1
+###### § 2 Anerkennung
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+<sup>1</sup> Ein Frauenhaus wird anerkannt:
+
+- a. wenn es einem offensichtlichen Bedürfnis entspricht und eine vertretbare Grösse hat;
+- b. wenn es allen Frauen des Kantons offen steht;
+- c. wenn seine Trägerschaft konfessionell und politisch neutral ist;
+- d. \* wenn der Kanton in der Trägerschaft vertreten ist;
+- e. \* wenn von den Nutzerinnen eine Kostgeldbeteiligung verlangt wird.
+
+###### § 3 \* Leistungsvertrag und Beitragshöhe
+
+<sup>1</sup> Der Regierungsrat regelt die Höhe der Beiträge zusammen mit der Trägerschaft von anerkannten Frauenhäusern in Leistungsverträgen für eine längstens vierjährige Laufzeit.
+
+<sup>2</sup> Die Höhe der Beiträge richtet sich nach dem prozentualen Anteil der durchschnittlichen Belegung der Frauenhäuser durch Kantonseinwohnerinnen und ihre Kinder sowie nach dem konsolidierten Budget der Trägerschaft. Sie werden jeweils für eine Leistungsperiode festgelegt.
+
+###### § 4 \* Vollzug
+
+<sup>1</sup> Die zuständige Direktion verfügt die Anerkennung, gegebenenfalls deren Widerruf, ernennt die Vertretung des Kantons, stellt Antrag an den Regierungsrat und vollzieht die Beitragsleistung.
+
+###### § 5 Andere gemeinnützige Institutionen
+
+<sup>1</sup> Der Kanton kann Beiträge an gemeinnützige Institutionen ausrichten, die Männer mit Kindern betreuen, welche von der Ehefrau beziehungsweise der Mutter verlassen worden sind.
+
+<sup>2</sup> Der Kanton kann Beiträge an gemeinnützige Institutionen ausrichten, die sich notfallmässig vergewaltigter Frauen annehmen.
+
+###### § 6 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten[^3] dieses Gesetzes.
 
 GS 29.629
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 103 der Verfassung
-des Kantons Basel-Landschaft vom 17. Mai 1984 2 , beschliesst:
+# Anhänge
 
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/240)
 
-GS-Nr.
+# Änderungstabelle - Nach Beschlussdatum
 
-In Kraft seit
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 21.03.1988 | 01.01.1989 | Erlass | Erstfassung | GS 29.629 |
+| 11.11.2010 | 01.01.2011 | § 1 | totalrevidiert | GS 37.375 |
+| 11.11.2010 | 01.01.2011 | § 2 Abs. 1, Bst. d. | geändert | GS 37.375 |
+| 11.11.2010 | 01.01.2011 | § 2 Abs. 1, Bst. e. | geändert | GS 37.375 |
+| 11.11.2010 | 01.01.2011 | § 3 | totalrevidiert | GS 37.375 |
+| 11.11.2010 | 01.01.2011 | § 4 | totalrevidiert | GS 37.375 |
 
-Bemerkungen
+# Änderungstabelle - Nach Paragraf
 
-§1
-Grundsatz
-Der Kanton gewährt anerkannten Frauenhäusern in den Kantonen Basel-Landschaft und Basel-Stadt Beiträge an das Betriebsdefizit nach Massgabe der Belegung durch Kantonseinwohnerinnen und deren Kinder.
-§2
-Anerkennung
-Ein Frauenhaus wird anerkannt:
-a. wenn es einem offensichtlichen Bedürfnis entspricht und eine vertretbare
-Grösse hat;
-b. wenn es allen Frauen des Kantons offen steht;
-c. wenn seine Trägerschaft konfessionell und politisch neutral ist;
-d. wenn der Kanton im entscheidenden Organ der Trägerschaft vertreten ist;
-e. wenn eine Kostgeldbeteiligung verlangt wird.
-§3
-Beitragshöhe
-1
-Die Höhe des Beitrages beträgt 90% des auf die Kantonseinwohnerinnen und
-deren Kinder entfallenden Betriebsdefizites.
-2
-Der Regierungsrat erlässt Vorschriften über die Ermittlung des massgebenden
-Betriebsdefizites und des zu erhebenden Kostgeldes.
-3
-Der Kanton leistet Akontozahlungen.
-§4
-Vollzug
-Die zuständige Direktion 3 verfügt die Anerkennung, gegebenenfalls deren Widerruf, ernennt die Vertreterin des Kantons und vollzieht die Beitragsleistung.
-1
-2
-3
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 21.03.1988 | 01.01.1989 | Erstfassung | GS 29.629 |
+| § 1 | 11.11.2010 | 01.01.2011 | totalrevidiert | GS 37.375 |
+| § 2 Abs. 1, Bst. d. | 11.11.2010 | 01.01.2011 | geändert | GS 37.375 |
+| § 2 Abs. 1, Bst. e. | 11.11.2010 | 01.01.2011 | geändert | GS 37.375 |
+| § 3 | 11.11.2010 | 01.01.2011 | totalrevidiert | GS 37.375 |
+| § 4 | 11.11.2010 | 01.01.2011 | totalrevidiert | GS 37.375 |
 
-In der Volksabstimmung vom 12. Juni 1988 angenommen.
-GS 29.276, SGS 100
-Volkswirtschafts- und Sanitätsdirektion sowie Finanz- und Kirchendirektion; vgl. § 1 der Verordnung vom 12. Juli 1988 zum
-Frauenhausgesetz, GS 29.651, SGS 856.11.
-
-39 - 1.9.1988
-
-2
-
-856
-
-§5
-Andere gemeinnützige Institutionen
-1
-Der Kanton kann Beiträge an gemeinnützige Institutionen ausrichten, die Männer mit Kindern betreuen, welche von der Ehefrau beziehungsweise der Mutter
-verlassen worden sind.
-2
-Der Kanton kann Beiträge an gemeinnützige Institutionen ausrichten, die sich
-notfallmässig vergewaltigter Frauen annehmen.
-
-3
-www.bl.ch/lex
-
-§6
-Inkrafttreten
-Der Regierungsrat beschliesst das Inkrafttreten 1 dieses Gesetzes.
-
-1
-
-Durch RRB vom 21. Juni 1988 auf den 1. Januar 1989 in Kraft gesetzt.
-
-39 - 1.9.1988
-
-856
+[^1]: GS 29.276, SGS 100
+[^2]: In der Volksabstimmung vom 12. Juni 1988 angenommen.
+[^3]: Durch RRB vom 21. Juni 1988 auf den 1. Januar 1989 in Kraft gesetzt.
