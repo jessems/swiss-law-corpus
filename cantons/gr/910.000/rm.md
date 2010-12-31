@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "910.000"
 title: "Gesetz über die Erhaltung und Förderung der Landwirtschaft"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40575/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40579/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7829"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ december 1999, 413; PCG 1999/2000, 939
 3) formulaziun tenor la decisiun dal pievel dals 26 da november 2000; vesair A tar
 
 l’art. 1
-1-1-2008
+1-1-2011
 
 1
 
@@ -124,7 +124,7 @@ annotaziun tar l’art. 1
 
 2
 
-1-1-2008
+1-1-2011
 
 Lescha d'agricultura
 
@@ -190,7 +190,7 @@ situaziun economica e sociala da l’agricultura. Ella sveglia ina
 chapientscha intensiva per ina producziun confurma al martgà ed als
 animals e ch’è favuraivla per l’ambient.
 
-1-1-2008
+1-1-2011
 
 3
 
@@ -263,7 +263,7 @@ Il chantun prenda mesiras adattadas per promover la cultivaziun d’ers,
 puma e verdura, per promover la producziun da pavel e la viticultura sco
 er per proteger las plantas. La preferenza han mesiras da protecziun
 biologicas.
-1-1-2008
+1-1-2011
 
 Lescha d'agricultura
 
@@ -310,7 +310,7 @@ realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 1630, entrà en vigur il 1. da schaner 2008
 3) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 1
-1-1-2008
+1-1-2011
 
 5
 
@@ -324,42 +324,30 @@ Lescha d'agricultura
 
 Art.
 
-18 1)
-
-Art.
-
-19 2)
-
-Art.
-
-20 3)
-
-Art.
-
-21 4)
-
-Art.
-
-22 5)
+18 – 22 1)
 
 4.
 
-... 6)
+... 2)
 
 Art.
 
-23 7)
+23 3)
 
 5.
 
-ECONOMIA DA LATG ED ECONOMIA D’ALP 8)
+ECONOMIA DA LATG ED ECONOMIA D’ALP 4)
 
-Art. 24 9)
+Art. 24 5)
 Il chantun sustegna mesiras per promover l’economia da latg e l’economia
 d’alp.
 
 V.
 1. Finanziaziun
+
+2. Prestaziuns dal
+stadi
+a) contribuziuns
 
 Finanziaziun, contribuziuns e taxas
 
@@ -368,38 +356,7 @@ Art. 25
 En tut ils cas, en ils quals las contribuziuns chantunalas èn premessas per
 las contribuziuns federalas, vala la regulaziun, ch’il chantun concedia las
 contribuziuns ch’ins po pretender tenor la legislaziun federal.
-1) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; vesair A tar
-
-l’art. 1
-2) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; vesair A tar
-
-l’art. 1
-3) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; vesair A tar
-
-l’art. 1
-4) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; vesair A tar
-
-l’art. 1
-5) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; vesair A tar
-
-l’art. 1
-6) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; vesair A tar
-
-l’art. 1
-7) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; vesair A tar
-
-l’art. 1
-8) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 1
-9) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 1
-
-6
-
-1-1-2008
-
-Lescha d'agricultura
-
-910.000
-
+2
 Il cussegl grond po fixar en il preventiv en atgna cumpetenza
 definitivamain mintg’onn ils credits per las contribuziuns dal chantun sin
 fundament da questa lescha sco er da las ordinaziuns executivas dal
@@ -409,17 +366,33 @@ lescha u en las ordinaziuns.
 Per mesiras chantunalas independentas en il senn da questa lescha vegn
 fixà in import da maximalmain tschintg milliuns francs. Il cussegl grond
 po adattar quest import a las relaziuns economicas midadas.
-2
-
 Art. 26
 1
-La regenza decida davart prestaziuns ed autras mesiras da promoziun en 2. Prestaziuns dal
-il senn da questa lescha sco er da las ordinaziuns executivas dal cussegl stadi
-a) contribuziuns
+La regenza decida davart prestaziuns ed autras mesiras da promoziun en
+il senn da questa lescha sco er da las ordinaziuns executivas dal cussegl
 grond ed en il rom dals credits fixads dal cussegl grond.
 2
 Ella po colliar las mesiras chantunalas da promoziun e las contribuziuns
 cun cundiziuns ed imposiziuns.
+
+1) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+2) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; vesair A tar
+
+l’art. 1
+3) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; vesair A tar
+
+l’art. 1
+4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 1
+5) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 1
+
+6
+
+1-1-2011
+
+Lescha d'agricultura
+
+910.000
+
 Art. 27
 1
 Contribuziuns retratgas nungiustifitgadamain ston vegnir restituidas, b) restituziun
@@ -433,7 +406,7 @@ contribuziun.
 La pretensiun da restituziun surannescha tenor las prescripziuns dal dretg
 federal.
 1 1)
-L'incassament da custs sa drizza tenor las disposiziuns da la lescha dadavart la giurisdicziun administrativa 2) e tenor l'ordinaziun che vegn
+L'incassament da custs sa drizza tenor las disposiziuns da la lescha davart la giurisdicziun administrativa 2) e tenor l'ordinaziun che vegn
 relaschada sin basa da quella lescha.
 2
 Il cussegl grond è autorisà da fixar disposiziuns spezialas davart las taxas
@@ -444,24 +417,6 @@ sch’i na ston betg vegnir applitgadas las disposiziuns d’indemnisaziun
 generalas. El po surdar a la regenza il relasch da tariffas da taxas
 inditgadas spezialmain e la regulaziun da las singulas indemnisaziuns.
 
-1) versiun
-
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3327; entrà en vigur il 1. da schaner 2007
-2) DG 370.100
-1-1-2008
-
-7
-
-910.000
-
-Meds legals
-
-Fatgs da
-contribuziun
-
-Lescha d'agricultura
-
 VI.
 
 Protecziun giuridica e disposiziuns penalas
@@ -470,9 +425,9 @@ Protecziun giuridica e disposiziuns penalas
 
 PROTECZIUN GIURIDICA
 
-Art. 29 1)
+Art. 29 3)
 1
-Sche la cumpetenza è tar in uffizi subordinà, tar ina persuna giuridica dal
+Sche la cumpetenza è tar in uffizi subordinà, tar ina persuna giuridica dal Meds legals
 dretg public u tar in'organisaziun privata cun cumpetenzas suveranas, po
 vegnir fatg recurs administrativ tar il departament cumpetent.
 2
@@ -480,7 +435,26 @@ Cunter decisiuns e cunter disposiziuns dal departament po vegnir fatg recurs tar
 3
 Resalvadas restan disposiziuns dal dretg federal e chantunal davart meds
 legals spezials e davart proceduras.
-Art. 29a 2)
+
+1) versiun
+
+tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3327; entrà en vigur il 1. da schaner 2007
+2) DG 370.100
+3) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3327; entrà en vigur il 1. da schaner 2007
+1-1-2011
+
+7
+
+910.000
+
+Lescha d'agricultura
+
+Fatgs da
+contribuziun
+
+Art. 29a 1)
 Cunter decisiuns dal departament davart contribuziuns, per las qualas i
 n'exista nagin dretg legal, po vegnir fatg recurs tar la regenza. Quella decida definitivamain.
 
@@ -496,12 +470,16 @@ c) persunas
 giuridicas e
 societads
 
+d) Surannaziun
+
+2. Cumpetenza e
+procedura
+
 DISPOSIZIUNS PENALAS
 
-Art. 30
-Tgi che violescha sapientivamain u per negligientscha questa lescha u
-relaschs che sa basan sin quella e disposiziuns dal chantun u da las
-vischnancas, vegn chastià cun arrest u cun multa 3).
+Art. 30 2)
+Tgi che violescha sapientivamain u per negligientscha questa lescha u relas e disposiziuns dal chantun u da la vischnanca che sa basan sin quella,
+vegn chastià cun ina multa.
 Art. 31
 Ils causals penals dal dretg federal e chantunal restan resalvads.
 Art. 32
@@ -513,36 +491,35 @@ applitgadas las disposiziuns penalas per las persunas, en il num da las
 qualas igl è vegnì agì u avess stuì vegnir agì. Per multas e custs è
 responsabla solidarmain la persuna giuridica, la societad u la totalitad da
 persunas.
-1) versiun
-
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3327; entrà en vigur il 1. da schaner 2007
-2) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3327; entrà en vigur il 1. da schaner 2007
-3) il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000, (mo pli multa)
-
-8
-
-1-1-2008
-
-Lescha d'agricultura
-
-910.000
-
 Art. 33
-Cuntravenziuns cunter questa lescha u cunter decrets e disposiziuns che sa d) Surannaziun
+Cuntravenziuns cunter questa lescha u cunter decrets e disposiziuns che sa
 basan sin quella, suranneschan entaifer dus onns a partir da la finiziun da
 l’act chastiabel. La surannaziun absoluta entra en vigur suenter diesch
 onns. Il chasti per ina cuntravenziun surannescha suenter tschintg onns.
 Art. 34
 1
-Cuntravenziuns cunter decrets e disposiziuns dal chantun vegnan 2. Cumpetenza e
-giuditgadas da l’autoritad cumpetenta dal chantun, cuntravenziuns cunter procedura
+Cuntravenziuns cunter decrets e disposiziuns dal chantun vegnan
+giuditgadas da l’autoritad cumpetenta dal chantun, cuntravenziuns cunter
 tals da las vischnancas vegnan giuditgadas da las vischnancas.
-2
-La cumpetenza e la procedura en detagl sa drizzan tenor las disposiziuns
-da la lescha davart la procedura penala 1) concernent la procedura penala
-avant las autoritads administrativas.
+
+1) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+
+(LGA); CUL 2006, FUC 3327; entrà en vigur il 1. da schaner 2007
+2) versiun tenor la cifra 28 da l'agiunta tar la LItCPP, FUC 2010, 2442; entrà en
+
+vigur il 1. da schaner 2011
+
+8
+
+1-1-2011
+
+Lescha d'agricultura
+
+910.000
+
+2 1)
+La cumpetenza e la procedura en detagl sa drizzan tenor las
+disposiziuns davart la procedura penala davant autoritads administrativas.
 
 VII.
 
@@ -574,37 +551,40 @@ cumpetenzas ad organisaziuns privatas.
 2
 Uschenavant ch’organisaziuns privatas vegnan incumbensadas cun
 duairs uffizials, è la cumpetenza tar quellas. En quest connex è applitgabla
+confurma al senn la lescha da responsabladad 2) per questas organisaziuns
+e per las persunas che ageschan en num da quellas.
+Art. 39
+Il chantun po sa participar ad instituziuns interchantunalas per la 5. Concordats
+scolaziun e per il perfecziunament agricul sco er ad ulteriuras cunvegnas
+interchantunalas.
+2
+El paja las contribuziuns ed ils custs da scolaziun ch’èn cumpigliads cun
+la commembranza.
+1
 
-1) DG 350.000
+1) versiun tenor la cifra 28 da l'agiunta tar la LItCPP, FUC 2010, 2442; entrà en
 
-1-1-2008
+vigur il 1. da schaner 2011
+2) DG 170.050
+
+1-1-2011
 
 9
 
 910.000
 
 Lescha d'agricultura
-confurma al senn la lescha da responsabladad 1) per questas organisaziuns
-e per las persunas che ageschan en num da quellas.
-
-5. Concordats
-
-Art. 39
-Il chantun po sa participar ad instituziuns interchantunalas per la
-scolaziun e per il perfecziunament agricul sco er ad ulteriuras cunvegnas
-interchantunalas.
-2
-El paja las contribuziuns ed ils custs da scolaziun ch’èn cumpigliads cun
-la commembranza.
-3
 Davart la participaziun decidan las autoritads tenor l’artitgel 33 da la
-constituziun chantunala 2). Sche la participaziun è vegnida decidida dal
+constituziun chantunala 1). Sche la participaziun è vegnida decidida dal
 pievel, decida il cussegl grond davart midadas posteriuras.
-1
+3
 
 VIII. Disposiziuns finalas e disposiziuns transitorias
 Aboliziun dal
 dretg vertent
+
+Disposiziun
+transitoria
 
 Art. 40
 Cun l’entrada en vigur da questa lescha vegnan abolids tut ils decrets
@@ -612,54 +592,48 @@ chantunals e tut las prescripziuns che stattan en cuntradicziun cun questa
 lescha, spezialmain:
 a) la lescha introductiva tar la lescha federala dals 12 da zercladur 1951
 davart il mantegniment dal terren agricul dals 27 da settember
-1953 3);
+1953 2);
 b) la lescha davart il servetsch da cussegliaziun agricula dals 2 da mars
-1958 4);
+1958 3);
 c) la lescha davart la subvenziun da maschinas agriculas ed utensils per
-l’agricultura dals 24 d’avrigl 1966 5);
+l’agricultura dals 24 d’avrigl 1966 4);
 d) la lescha davart l’introducziun e la finanziaziun da la lescha federala
 davart ils supplements da famiglia per lavurants agriculs e per purs da
-muntogna dals 27 da settember 1953 6);
+muntogna dals 27 da settember 1953 5);
+e) la lescha introductiva tar la lescha federala davart la fittanza agricula
+dals 5 d’avrigl 1987 6);
+f) la lescha davart la promoziun da l’allevament d’animals e da la
+vendita da muvel dals 9 d’october 1960 7);
+g) la lescha davart l’assicuranza da muvel en il chantun Grischun dals 4
+da mars 1962 8).
+Art. 41
+Las prescripziuns abolidas restan applitgablas per tut ils fatgs succedids
+durant lur temp da validitad.
 
-1) DG 170.050
-2) DG 110.100
-3) vDG 1457
-4) CUL 1958, 68
-5) CUL 1966, 160
-6) vDG 1492
+1) DG 110.100
+2) vDG 1457
+3) CUL 1958, 68
+4) CUL 1966, 160
+5) vDG 1492
+6) CUL 1987, 1785
+7) CUL 1961, 203 e CUL1983,1195
+8) CUL 1962, 59 e CUL 1967, 357
 
 10
 
-1-1-2008
+1-1-2011
 
 Lescha d'agricultura
-e)
-f)
-g)
 
 910.000
 
-la lescha introductiva tar la lescha federala davart la fittanza agricula
-dals 5 d’avrigl 1987 1);
-la lescha davart la promoziun da l’allevament d’animals e da la
-vendita da muvel dals 9 d’october 1960 2);
-la lescha davart l’assicuranza da muvel en il chantun Grischun dals 4
-da mars 1962 3).
-
-Art. 41
-Las prescripziuns abolidas restan applitgablas per tut ils fatgs succedids Disposiziun
-transitoria
-durant lur temp da validitad.
 Art. 42
-Questa lescha vegn messa en vigur 4) da la regenza suenter ch'ella è Entrada en vigur
+Questa lescha vegn messa en vigur 1) da la regenza suenter ch'ella è Entrada en vigur
 vegnida acceptada dal pievel.
 
-1) CUL 1987, 1785
-2) CUL 1961, 203 e CUL1983,1195
-3) CUL 1962, 59 e CUL 1967, 357
-4) messa en vigur cun il CR dals 6 da december 1994 per il 1. da schaner 1995;
+1) messa en vigur cun il CR dals 6 da december 1994 per il 1. da schaner 1995;
 
 publitgada en il FUC dals 23 da december 1994
-1-1-2008
+1-1-2011
 
 11

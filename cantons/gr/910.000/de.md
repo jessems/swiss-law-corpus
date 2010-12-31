@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "910.000"
 title: "Gesetz über die Erhaltung und Förderung der Landwirtschaft"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40575/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7829"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ mit Sitz in dieser Gemeinde, welche die Alpen für die Sömmerung des in der Gem
 1999, 413; GRP 1999/2000, 939
 3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 
-1.01.2008
+1.01.2011
 
 1
 
@@ -111,7 +111,7 @@ Das Vorpachtrecht entfällt, wenn
 
 2
 
-1.01.2008
+1.01.2011
 
 Landwirtschaftsgesetz
 
@@ -168,7 +168,7 @@ Art. 8
 Die landwirtschaftliche Betriebsberatung bezweckt die Verbesserung der Beratung
 wirtschaftlichen und sozialen Lage der Landwirtschaft. Sie weckt ein ver-
 
-1.01.2008
+1.01.2011
 
 3
 
@@ -223,7 +223,7 @@ Art. 12
 Der Kanton unterstützt die Massnahmen nach der Bundesgesetzgebung
 über Investitionskredite und Betriebshilfe in der Landwirtschaft.
 
-1.01.2008
+1.01.2011
 
 Landwirtschaftsgesetz
 
@@ -255,7 +255,6 @@ Art.
 16 3)
 
 Art. 17 4)
-1
 Der Kanton fördert den Absatz von Nutztieren, indem er Werbe- sowie 2. Viehabsatz
 marktentlastende Massnahmen unterstützt und sich an den Massnahmen
 des Bundes zur Marktentlastung beteiligt.
@@ -265,13 +264,15 @@ unterhalten.
 3
 Der Fonds wird durch jährliche Beiträge der Rindviehbesitzer und durch
 einen maximal gleich hohen Beitrag des Kantons geäufnet.
-Art.
-
-18 5)
+1
 
 Art.
 
-19 6)
+18 – 22 5)
+
+4.
+
+... 6)
 
 1) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Um-
 
@@ -284,7 +285,7 @@ Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
 4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-1.01.2008
+1.01.2011
 
 5
 
@@ -297,29 +298,13 @@ Landwirtschaftsgesetz
 
 Art.
 
-20 1)
-
-Art.
-
-21 2)
-
-Art.
-
-22 3)
-
-4.
-
-... 4)
-
-Art.
-
-23 5)
+23 1)
 
 5.
 
-MILCH- UND ALPWIRTSCHAFT 6)
+MILCH- UND ALPWIRTSCHAFT 2)
 
-Art. 24 7)
+Art. 24 3)
 Der Kanton unterstützt Massnahmen zur Förderung der Milch- und Alpwirtschaft.
 
 V.
@@ -328,6 +313,8 @@ V.
 2.
 Staatsleistungen
 a) Beiträge
+
+b) Rückerstattung
 
 Finanzierung, Beiträge und Gebühren
 
@@ -343,36 +330,33 @@ ein Betrag von höchstens fünf Millionen Franken festgelegt. Der Grosse
 Rat kann diesen Betrag veränderten wirtschaftlichen Verhältnissen anpassen.
 Art. 26
 1
-Die Regierung beschliesst Beitragsleistungen und andere Förderungsmassnahmen im Sinne dieses Gesetzes sowie der Vollziehungsverordnun1) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-4) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-6) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-7) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
+Die Regierung beschliesst Beitragsleistungen und andere Förderungsmassnahmen im Sinne dieses Gesetzes sowie der Vollziehungsverordnungen des Grossen Rates und im Rahmen der durch den Grossen Rat festgesetzten Kredite.
+2
+Sie kann kantonale Förderungsmassnahmen und Beitragsleistungen an
+Bedingungen und Auflagen knüpfen.
+Art. 27
+Zu Unrecht bezogene Staatsleistungen sind zurückzuerstatten, insbesondere auch, wenn die mit der Ausrichtung verbundenen Bedingungen und
+Auflagen nicht eingehalten werden. Weitergehende Massnahmen können
+in den Vollziehungsverordnungen festgelegt werden.
+2
+Die Rückforderung fällt in die Zuständigkeit der Amtsstelle, deren Geschäftsbereich der Beitrag beschlägt.
+1
+
+1) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
+2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
+3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 
 6
 
-1.01.2008
+1.01.2011
 
 Landwirtschaftsgesetz
 
 910.000
 
-gen des Grossen Rates und im Rahmen der durch den Grossen Rat festgesetzten Kredite.
-2
-Sie kann kantonale Förderungsmassnahmen und Beitragsleistungen an
-Bedingungen und Auflagen knüpfen.
-Art. 27
-1
-Zu Unrecht bezogene Staatsleistungen sind zurückzuerstatten, insbeson- b) Rückerstattung
-dere auch, wenn die mit der Ausrichtung verbundenen Bedingungen und
-Auflagen nicht eingehalten werden. Weitergehende Massnahmen können
-in den Vollziehungsverordnungen festgelegt werden.
-2
-Die Rückforderung fällt in die Zuständigkeit der Amtsstelle, deren Geschäftsbereich der Beitrag beschlägt.
 3
 Der Rückerstattungsanspruch verjährt nach den Vorschriften des Bundesrechts.
+
 Art. 28
 1 1)
 Die Erhebung von Kosten richtet sich nach den Bestimmungen des 3. Gebühren und
@@ -397,6 +381,14 @@ Ist eine nachgeordnete Amtsstelle, eine juristische Person des öffentli- Rechts
 chen Rechts oder eine private, mit hoheitlichen Befugnissen ausgestattete
 Organisation zuständig, ist die Verwaltungsbeschwerde an das zuständige
 Departement zulässig.
+2
+Gegen Entscheide und Verfügungen des Departements ist die Beschwerde an das Verwaltungsgericht zulässig.
+3
+Bestimmungen des Bundes- und des kantonalen Rechts über besondere
+Rechtsmittel und Verfahren bleiben vorbehalten.
+Art. 29a 4)
+Entscheide des Departements über Beiträge, auf die kein gesetzlicher An- Beitragswesen
+spruch besteht, können mittels Beschwerde an die Regierung weitergezogen werden. Diese entscheidet endgültig.
 
 1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 
@@ -405,23 +397,15 @@ AGS 2006, KA 3327, am 1. Januar 2007 in Kraft getreten.
 2) BR 370.100
 3) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
 AGS 2006, KA 3327, am 1. Januar 2007 in Kraft getreten.
-1.01.2008
+4) Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+(VRG), AGS 2006, KA 3327, am 1. Januar 2007 in Kraft getreten.
+1.01.2011
 
 7
 
 910.000
 
 Landwirtschaftsgesetz
-Gegen Entscheide und Verfügungen des Departements ist die Beschwerde an das Verwaltungsgericht zulässig.
-3
-Bestimmungen des Bundes- und des kantonalen Rechts über besondere
-Rechtsmittel und Verfahren bleiben vorbehalten.
-2
-
-Beitragswesen
-
-Art. 29a 1)
-Entscheide des Departements über Beiträge, auf die kein gesetzlicher Anspruch besteht, können mittels Beschwerde an die Regierung weitergezogen werden. Diese entscheidet endgültig.
 
 2.
 1. Strafbarkeit
@@ -437,11 +421,14 @@ Gesellschaften
 
 d) Verjährung
 
+2. Zuständigkeit
+und Verfahren
+
 STRAFBESTIMMUNGEN
 
-Art. 30
+Art. 30 1)
 Wer vorsätzlich oder fahrlässig dieses Gesetz oder darauf beruhende Erlasse und Verfügungen des Kantons oder der Gemeinde verletzt, wird mit
-Haft oder Busse bestraft. 2)
+Busse bestraft.
 Art. 31
 Die Straftatbestände des eidgenössischen und kantonalen Rechts bleiben
 vorbehalten.
@@ -456,33 +443,30 @@ Widerhandlungen gegen dieses Gesetz oder darauf beruhende Erlasse und
 Verfügungen verjähren innerhalb von zwei Jahren seit Beendigung der
 strafbaren Handlung. Die absolute Verjährung tritt nach fünf Jahren ein.
 Die Strafe einer Widerhandlung verjährt in fünf Jahren.
+Art. 34
+Widerhandlungen gegen Erlasse und Verfügungen des Kantons werden
+von der zuständigen Behörde des Kantons, Widerhandlungen gegen solche der Gemeinde von dieser beurteilt.
+2 2)
+Die Zuständigkeit und das Verfahren im Einzelnen richten sich nach
+den Bestimmungen über das Strafverfahren vor Verwaltungsbehörden.
+1
 
-1) Einfügung
+1) Fassung gemäss Anhang Ziffer 28 EGzStPO, KA 2010, 2414; am 1. Januar
 
-gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-(VRG), AGS 2006, KA 3327, am 1. Januar 2007 in Kraft getreten.
-2) Zulässige Strafe richtet sich nach Art. 4 Abs. 1 StPO, BR 350.000, (nur noch
-Busse)
+2011 in Kraft getreten
+2) Fassung gemäss Anhang Ziffer 28 EGzStPO, KA 2010, 2414; am 1. Januar
+
+2011 in Kraft getreten
 
 8
 
-1.01.2008
+1.01.2011
 
 Landwirtschaftsgesetz
 
-910.000
-
-Art. 34
-Widerhandlungen gegen Erlasse und Verfügungen des Kantons werden 2. Zuständigkeit
-von der zuständigen Behörde des Kantons, Widerhandlungen gegen sol- und Verfahren
-che der Gemeinde von dieser beurteilt.
-2
-Die Zuständigkeit und das Verfahren im einzelnen richten sich nach den
-Bestimmungen des Gesetzes über die Strafrechtspflege 1) betreffend das
-Strafverfahren vor Verwaltungsbehörden.
-1
-
 VII.
+
+910.000
 
 Zuständigkeit und Vollzug
 
@@ -508,79 +492,69 @@ Der Grosse Rat und die Regierung können bestimmte Aufgaben und Be- 4. Private O
 fugnisse privaten Organisationen übertragen.
 2
 Soweit private Organisationen mit amtlichen Aufgaben betraut werden,
-liegt die Zuständigkeit bei diesen. Diesbezüglich ist das Verantwortlichkeitsgesetz 2) auf sie und auf die für sie handelnden Personen sinngemäss
+liegt die Zuständigkeit bei diesen. Diesbezüglich ist das Verantwortlichkeitsgesetz 1) auf sie und auf die für sie handelnden Personen sinngemäss
 anwendbar.
+Art. 39
+1
+Der Kanton kann interkantonalen Einrichtungen für die landwirtschaftli- 5. Konkordate
+che Aus- und Weiterbildung sowie anderweitigen interkantonalen Übereinkommen beitreten.
+2
+Er leistet die mit der Mitgliedschaft verbundenen Beiträge und Ausbildungskosten.
+3
+Über den Beitritt befinden die Behörden gemäss Artikel 33 der Kantonsverfassung 2). Ist der Beitritt vom Volk beschlossen worden, entscheidet
+der Grosse Rat über spätere Änderungen.
 
-1) BR 350.000
-2) BR 170.050
+1) BR 170.050
+2) BR 110.100
 
-1.01.2008
+1.01.2011
 
 9
 
 910.000
 
-5. Konkordate
-
 Landwirtschaftsgesetz
-
-Art. 39
-1
-Der Kanton kann interkantonalen Einrichtungen für die landwirtschaftliche Aus- und Weiterbildung sowie anderweitigen interkantonalen Übereinkommen beitreten.
-2
-Er leistet die mit der Mitgliedschaft verbundenen Beiträge und Ausbildungskosten.
-3
-Über den Beitritt befinden die Behörden gemäss Artikel 33 der Kantonsverfassung 1). Ist der Beitritt vom Volk beschlossen worden, entscheidet
-der Grosse Rat über spätere Änderungen.
 
 VIII. Schluss- und Übergangsbestimmungen
 Aufhebung
 bisherigen Rechts
 
+Übergangsbestimmung
+
+Inkraftsetzung
+
 Art. 40
 Mit dem Inkrafttreten dieses Gesetzes werden alle diesem Gesetz widersprechenden kantonalen Erlasse und Vorschriften aufgehoben, insbesondere;
-a) Einführungsgesetz zum Bundesgesetz vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes vom 27. September 1953 2);
+a) Einführungsgesetz zum Bundesgesetz vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes vom 27. September 1953 1);
 b) Gesetz über den landwirtschaftlichen Beratungsdienst vom 2. März
-1958 3);
+1958 2);
 c) Gesetz über die Subventionierung landwirtschaftlicher Maschinen
-und Geräte vom 24. April 1966 4);
+und Geräte vom 24. April 1966 3);
 d) Gesetz über die Einführung und Finanzierung des Bundesgesetzes
 über die Familienzulagen für landwirtschaftliche Arbeitnehmer und
-Bergbauern vom 27. September 1953 5);
+Bergbauern vom 27. September 1953 4);
 e) Einführungsgesetz zum Bundesgesetz über die landwirtschaftliche
-Pacht vom 5. April 1987 6);
+Pacht vom 5. April 1987 5);
 f) Gesetz über die Förderung der Tierzucht und des Viehabsatzes vom
-9. Oktober 1960 7);
+9. Oktober 1960 6);
 g) Gesetz über die Viehversicherung im Kanton Graubünden vom 4.
-März 1962 8).
+März 1962 7).
+Art. 41
+Die aufgehobenen Vorschriften bleiben auf alle während ihrer Geltungsdauer eingetretenen Tatsachen anwendbar.
+Art. 42
+Dieses Gesetz wird nach seiner Annahme durch das Volk von der Regierung in Kraft 8) gesetzt.
 
-1) BR 110.100
-2) aRB 1457
-3) AGS 1958, 68
-4) AGS 1966, 160
-5) aRB 1492
-6) AGS 1987, 1785
-7) AGS 1961, 203 und AGS 1983, 1195
-8) AGS 1962, 59 und AGS 1967, 357
+1) aRB 1457
+2) AGS 1958, 68
+3) AGS 1966, 160
+4) aRB 1492
+5) AGS 1987, 1785
+6) AGS 1961, 203 und AGS 1983, 1195
+7) AGS 1962, 59 und AGS 1967, 357
+8) Mit RB vom 6. Dezember 1994 auf den 1. Januar 1995 in Kraft gesetzt; im KA
+
+vom 23. Dezember 1994 publiziert
 
 10
 
-1.01.2008
-
-Landwirtschaftsgesetz
-
-910.000
-
-Art. 41
-Die aufgehobenen Vorschriften bleiben auf alle während ihrer Geltungs- Übergangsbestimmung
-dauer eingetretenen Tatsachen anwendbar.
-Art. 42
-Dieses Gesetz wird nach seiner Annahme durch das Volk von der Regie- Inkraftsetzung
-rung in Kraft 1) gesetzt.
-
-1) Mit RB vom 6. Dezember 1994 auf den 1. Januar 1995 in Kraft gesetzt; im KA
-
-vom 23. Dezember 1994 publiziert
-1.01.2008
-
-11
+1.01.2011
