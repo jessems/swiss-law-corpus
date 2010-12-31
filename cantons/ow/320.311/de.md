@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "320.311"
 title: "Vereinbarung über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten"
 lang: "de"
-version: "1996-02-06"
-source: "https://www.lexfind.ch/tolv/67293/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/67296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13114"
 format: "pdf"
 ---
@@ -13,220 +13,260 @@ format: "pdf"
 Vereinbarung
 über die Zusammenarbeit bei der Verfolgung von
 Wirtschaftsdelikten
-vom 21. August 19951
-
-Die Kantone Nidwalden, Obwalden und Uri
+vom 12. Oktober 2010 1
+Die Kantone Obwalden, Nidwalden und Uri
 vereinbaren:
+I. Allgemeines
 Art. 1
 
-Geltungsbereich
+Zweck und Gegenstand
 
-Diese Vereinbarung regelt die Zusammenarbeit der Kantone Nidwalden,
-Obwalden und Uri im Bereich der strafrechtlichen Verfolgung von
-Wirtschaftsdelikten.
+Der Kanton Nidwalden gewährleistet die Strafverfolgung bei
+Wirtschafts-delikten für die Vereinbarungskantone durch die Anstellung
+hierzu befähigter Staatsanwältinnen oder Staatsanwälte. Diese
+Staatsanwaltschaft für Wirtschaftsdelikte ist der Staatsanwaltschaft
+Nidwalden angeschlossen.
+
+1
+
+Die Behörden der Kantone Obwalden und Uri beauftragen im Sinne
+eines Leistungskaufs und im Rahmen der nachstehenden Bestimmungen
+die Staatsanwaltschaft für Wirtschaftsdelikte mit der Verfolgung von
+Wirtschaftsdelikten. Die Staatsanwaltschaft für Wirtschaftsdelikte amtet in
+den
+Kantonen
+Obwalden
+und
+Uri
+als
+ausserordentliche
+Staatsanwaltschaft, sie bedarf hiefür einer Ernennung durch die
+zuständige Behörde im Einzelfall.
+
+2
+
 Art. 2
 
-Wirtschaftsdelikte; Begriff
+Staatsanwaltschaft für Wirtschaftsdelikte
+a. Pensum
+
+Die Staatsanwaltschaft für Wirtschaftsdelikte besteht aus:
+– Staatsanwältinnen oder Staatsanwälte: 180-200 Stellenprozent
+– Sekretariat: 100 Stellenprozent
+Art. 3
+
+b. Begriff der Wirtschaftsdelikte
 
 Als Wirtschaftsdelikte im Sinne dieser Vereinbarung gelten insbesondere
 Verbrechen und Vergehen, die auf dem Gebiete des kaufmännischen und
+1
+
+OGS 2010, 60
+
+OGS 2010, 60
+
+320.311
 wirtschaftlichen Verkehrs begangen werden, denen umfangreiche oder
 rechtliche bzw. tatbeständlich komplizierte Vorgänge zugrunde liegen, die
-sich in der Regel durch eine Vielzahl von Tatbeständen und Geschädigten
-sowie hohe Deliktsbeträge auszeichnen und deren Untersuchung
-wirtschaftliche Kenntnisse erfordert.
-Art. 3
-
-Errichtung
-
-Der Kanton Nidwalden schafft die Stelle eines Verhörrichters für
-Wirtschaftsdelikte, welche dem Verhöramt Nidwalden angeschlossen ist.
+sich in der Regel durch eine Vielzahl von Tatbeständen und
+Geschädigten sowie hohe Deliktsbeträge auszeichnen und deren
+Untersuchung insbesondere wirtschaftliche Kenntnisse erfordert.
 Art. 4
 
-Auftrag
+c. Mitwirkung der Vereinbarungskantone bei der
+Wahl/Anstellung
 
-1
-
-Die für die Einsetzung eines ausserordentlichen Verhörrichters
-zuständigen Instanzen der Kantone Obwalden und Uri beauftragen den
-Verhörrichter für Wirtschaftsdelikte des Kantons Nidwalden mit der
-Untersuchung, sofern die Voraussetzungen von Art. 2 dieser Vereinbarung
-erfüllt sind und im Rahmen des Vorverfahrens gemäss Art. 5 dieser
-Vereinbarung die Zustimmung erteilt wurde.
-2
-
-Über eine allfällige Zuweisung von Strafuntersuchungen, die nicht unter
-Art. 2 dieser Vereinbarung fallen, entscheiden die zuständigen Instanzen der
-Kantone nach Rücksprache mit der Staatsanwaltschaft Nidwalden als
-Aufsichtsinstanz über das Verhöramt.
-3
-
-Der Verhörrichter für Wirtschaftsdelikte steht den zuständigen
-Untersuchungsorganen der Vertragskantone auch beratend zur Verfügung.
+Die Wahl- bzw. Anstellungsbehörde des Kantons Nidwalden hat die für
+die Einsetzung bzw. Wahl einer ausserordentlichen Staatsanwaltschaft
+zu-ständigen Behörden der Kantone Obwalden und Uri vor einer Wahl
+oder Anstellung der Staatsanwältinnen oder Staatsanwälte der
+Staatsanwaltschaft für Wirtschaftsdelikte anzuhören; sie kann eine
+interkantonale Findungskommission einsetzen.
+II. Tätigkeit und Aufsicht
 Art. 5
 
-Vorverfahren
+Einsetzung/Wahl der ausserordentlichen Staatsanwaltschaft
+im Einzelfall
+
+Die für die Einsetzung bzw. Wahl einer ausserordentlichen Staatsanwaltschaft zuständigen Behörden der Kantone Obwalden und Uri
+beauftragen aufgrund eines schriftlich begründeten Antrags der jeweiligen
+Oberstaatsanwaltschaft die Staatsanwaltschaft für Wirtschaftsdelikte mit
+der Strafuntersuchung, sofern es sich um ein Wirtschaftsdelikt gemäss
+Art. 3 dieser Vereinbarung handelt.
 
 1
-Sofern ein Fall dem Verhörrichter für Wirtschaftsdelikte zugewiesen
-werden soll, hat der kantonal zuständige Verhörrichter einen schriftlich
-begründeten Antrag an den ordentlichen Staatsanwalt seines Kantons zu
-stellen.
+
 2
 
-Vor der Zustimmung sind die ordentlichen Staatsanwälte der anderen
-Vertragskantone zu informieren.
-3
-
-Anschliessend wird der Antrag an die gemäss Art. 4 Abs. 1 dieser
-Vereinbarung zuständige Instanz weitergeleitet.
-
-Vereinbarung über die Zusammenarbeit bei der Verfolgung
-von Wirtschaftsdelikten
+Die Oberstaatsanwaltschaften der Vereinbarungskantone sind jeweils
+über die erfolgten Einsetzungen zu informieren.
 
 Art. 6
 
-320.311
+Übrige Aufgaben der Staatsanwaltschaft für
+Wirtschaftsdelikte
 
-Stellung
+Über eine allfällige Zuweisung von Strafuntersuchungen, die nicht unter
+Art. 3 dieser Vereinbarung fallen, entscheiden die zuständigen Behörden
+im Sinne von Art. 4 dieser Vereinbarung nach Rücksprache mit der
+Verwaltungskommission des Obergerichts Nidwalden als Aufsichtsinstanz
+über die Staatsanwaltschaft.
 
 1
 
-Der Verhörrichter für Wirtschaftsdelikte des Kantons Nidwalden amtet in
-den Kantonen Obwalden und Uri als ausserordentlicher Verhörrichter.
 2
 
-Er wendet dessen Verfahrensrecht an und untersteht der dortigen
-Aufsicht.
+320.311
+Die Staatsanwaltschaft für Wirtschaftsdelikte steht den Strafuntersuchungsorganen der Vereinbarungskantone auch beratend zur
+Verfügung.
+
+2
+
 Art. 7
+
+Aufsicht
+
+Die Aufsicht über die Staatsanwaltschaft für Wirtschaftsdelikte richtet
+sich nach den gesetzlichen Bestimmungen des Kantons, für den sie
+amtet.
+
+1
+
+2
+
+Die Aufsichtsbehörden koordinieren ihre Tätigkeit selbstständig.
+
+Die Verwaltungskommission des Obergerichts Nidwalden orientiert
+mindestens jährlich die administrativen Aufsichtsbehörden des Kantons
+Obwalden und des Kantons Uri über ihre Tätigkeit, das Ergebnis ihrer
+Aufsicht
+und
+die
+Geschäftslast
+der
+Staatsanwaltschaft
+für
+Wirtschaftsdelikte. Bei besonderen Vorkommnissen, insbesondere bei
+starkem Anwachsen der Geschäftslast, erfolgt eine umgehende
+Information.
+
+3
+
+Art. 8
 
 Polizeiliche Ermittlung
 
-Es ist Sache der einzelnen Kantone, die notwendige polizeiliche Infrastruktur
-dem Verhörrichter für Wirtschaftsdelikte zur Verfügung zu stellen und die mit
-der Ermittlung beauftragten Personen entsprechend auszubilden.
-Art. 8
-
-Kosten
-
-1
-
-Die jährlichen Kosten werden wie folgt ermittelt:
-1. Besoldungen (inkl. Arbeitgeberbeiträge) abzüglich allfällige Rückvergütungen:
-a. Verhörrichter
-100 %-Stelle
-b. Sekretariat
-25 %-Stelle
-2. Zuschlag für Miete, Büroausrüstung von Fr. 8 000.– pro Jahr.
-3. Zuschlag für Telefon, Fax, zentrale Dienste inklusive Reinigung von 5 %
-der Besoldung gemäss Punkt 1.
-2
-
-Damit sind sämtliche Kosten für die Einrichtung und den Betrieb der Stelle
-des Verhörrichters für Wirtschaftsdelikte abgegolten. Die Kosten der
-Strafuntersuchungen gehen zu Lasten der einzelnen Kantone.
-Berechnungsbeispiel der Kosten (variabel je nach Gehaltsklasse):
-Besoldung Verhörrichter
-Besoldung Sekretariat
-Zwischentotal
-
-Fr. 150 000.–
-Fr. 15 000.–
-Fr. 165 000.–
-
-Arbeitgeberbeiträge rund 16 bis 18 %
-Miete, Büroausrüstung
-Zuschlag für Telefon, Fax, zentrale Dienste, usw. 5 %
-Total
-
-Fr. 28 000.–
-Fr. 8 000.–
-Fr. 8 250.–
-Fr. 209 250.–
-
+Es ist Sache der einzelnen Kantone, die notwendige polizeiliche
+Infrastruktur der Staatsanwaltschaft für Wirtschaftsdelikte zur Verfügung
+zu stellen und die mit der Ermittlung beauftragten Personen entsprechend
+auszubilden.
+III. Finanzierung
 Art. 9
 
-Kostenteiler
+Kostentragung
+a. Grundsatz
+
+Der Kanton Nidwalden trägt die Kosten der Staatsanwaltschaft für
+Wirtschaftsdelikte; die Kantone Obwalden und Uri entrichten dem Kanton
+Nidwalden Beiträge, die sich im Grundsatz nach dem durch den
+Leistungs-kauf entstandenen Aufwand richten.
 
 1
-Die Hälfte der jährlichen Kosten gemäss Art. 8 wird als Grundbeitrag, der
-in jedem Fall zu entrichten ist, wie folgt aufgeteilt:
-Kanton Nidwalden
-50 %
-Kanton Obwalden
-25 %
-Kanton Uri
-25 %
+
+Die Kosten der Strafuntersuchungen gehen zulasten der einzelnen
+Kantone.
+
 2
 
-Dieser Kostenteiler beruht auf der Annahme nachfolgender jährlicher
-Inanspruchnahme:
-Kanton Nidwalden
-2 Fälle
-Kanton Obwalden
-1 Fall
-Kanton Uri
-1 Fall
 3
-
-Die restlichen 50 Prozent der Kosten gehen anteilsmässig zulasten
-derjenigen Kantone, in deren Auftrag der Verhörrichter für Wirtschaftsdelikte
-tätig war. Einfache, kurze Beratungen werden den Vertragskantonen nicht in
-Rechnung gestellt.
-4
-
-Der Kostenteiler gemäss Absatz 1 wird jeweils nach drei Jahren, erstmals
-per 1. Januar 1999 auf Grund des effektiven Aufwandes überprüft und durch
-die Vertragsparteien neu festgelegt.
-
-Vereinbarung über die Zusammenarbeit bei der Verfolgung
-von Wirtschaftsdelikten
-Art. 10
 
 320.311
+Art. 10
 
-Beginn der Beitragspflicht, Fälligkeit; Rechnungsprüfung,
-Einsichtsrecht
+b. Kostenermittlung
 
-1
-Die Beitragspflicht beginnt mit der Anstellung des Verhörrichters für
-Wirtschaftsdelikte, frühestens am 1. Januar 1996.
-2
-Die Beiträge sind nach Vorliegen der Jahresrechnung innert 30 Tagen
-zahlbar. Die Kantone leisten jeweils auf Ende Juni eine Akontozahlung von
-drei Vierteln der jährlichen Kosten.
-3
-
-Die Rechnungsführung wird durch die Finanzkontrolle des Kantons
-Nidwalden geprüft.
-4
-
-Die zuständigen Instanzen der Vertragskantone haben jederzeit das
-Recht, in die Rechnung Einsicht zu nehmen.
+Die jährlichen Kosten ergeben sich aus dem Personalaufwand sowie den
+Kosten für Büroräumlichkeiten und -infrastruktur.
 Art. 11
 
-Dauer der Vereinbarung
+c. Kostenteiler
+
+Ein Anteil von 40 Prozent der jährlichen Kosten gemäss Art. 9 dieser
+Vereinbarung wird als Grundbeitrag, der in jedem Fall zu entrichten ist,
+wie folgt aufgeteilt:
+Kanton Nidwalden
+52 %
+Kanton Obwalden
+35 %
+Kanton Uri
+13 %
 
 1
 
-Diese Vereinbarung gilt für die Dauer von 6 Jahren, das heisst bis Ende
-2001.
+Dieser Kostenteiler beruht auf der durchschnittlichen Beanspruchung
+der Jahre 2005 bis 2009. Er wird jeweils nach drei Jahren, erstmals
+wieder auf 1. Januar 2014, aufgrund der durchschnittlichen
+Beanspruchung der letzten fünf Jahre überprüft und durch die
+Vertragsparteien neu festgelegt.
+
 2
 
-Wird sie nicht zwei Jahre vor Ablauf der Geltungsdauer durch eine der
-Parteien gekündigt, gilt sie jeweils stillschweigend für weitere drei Jahre.
+Die restlichen 60 Prozent der Kosten gehen anteilmässig zulasten derjenigen Kantone, in deren Auftrag die Staatsanwaltschaft für Wirtschaftsdelikte tätig war. Einfache, kurze Beratungen werden den Vereinbarungskantonen nicht in Rechnung gestellt.
+
+3
+
 Art. 12
 
-Inkrafttreten
+Fälligkeit, Einsichtsrecht der Finanzkontrollen
 
-Diese Vereinbarung tritt in Kraft, sobald sie in den drei Kantonen durch die
-zuständige Behörde genehmigt worden ist und der Landrat des Kantons
-Nidwalden die notwendige Stelle bewilligt hat.2
+Die Beiträge der Vereinbarungskantone sind nach Vorliegen der
+Jahresrechnung innert 30 Tagen zahlbar. Die Kantone leisten jeweils auf
+Ende Juni eine Akontozahlung von drei Vierteln der jährlichen Kosten.
 
 1
+
+Die Finanzkontrolle Nidwalden prüft die Rechnungsführung und
+erstattet jährlich einen Bericht.
+
 2
 
-LB XXIV, 6
-Der Regierungsrat des Kantons Nidwalden hat der Vereinbarung am 21. August 1995,
-der Regierungsrat des Kantons Obwalden am 30. Januar 1996 und der Regierungsrat
-des Kantons Uri am 6. Februar 1996 zugestimmt
+Die Finanzkontrollen der Kantone Obwalden und Uri haben das Recht,
+in die Abrechnung und den Revisionsbericht der Finanzkontrolle
+Nidwalden Einsicht zu nehmen.
+
+3
+
+4
+
+320.311
+IV. Schlussbestimmungen
+Art. 13
+
+Aufhebung bisherigen Rechts
+
+Die Vereinbarung über die Zusammenarbeit bei der Verfolgung von
+Wirtschaftsdelikten vom 21. August 1995 2 wird aufgehoben.
+Art. 14
+
+Inkrafttreten und Kündigung
+
+Die Vereinbarung tritt nach Unterzeichnung durch die Vertragsparteien
+und unter dem Vorbehalt, dass der Landrat Nidwalden dieser
+Vereinbarung zustimmt sowie die erforderliche Stellenaufstockung
+bewilligt, am 1. Januar 2011 in Kraft. 3
+
+1
+
+Sie kann unter Beobachtung einer Kündigungsfrist von sechs Monaten
+auf das Ende eines Kalenderjahres gekündigt werden.
+
+2
+
+2
+3
+
+OGS 1997, 2
+Die Vereinbarung ist am 1. Januar 2011 in Kraft getreten, nachdem die
+Regierungsräte der Kantone Uri, Obwalden und Nidwalden der Vereinbarung
+rechtskräftig zugestimmt haben (OGS 2011, 16)
+5
