@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "133.11"
 title: "LOI sur la police cantonale"
 lang: "fr"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/118875/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/118883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21548"
 format: "pdf"
 ---
 
-Adopté le 17.11.1975, entrée en vigueur le 01.07.1976 - Etat au 01.05.2010 (en vigueur)
+Adopté le 17.11.1975, entrée en vigueur le 01.07.1976 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur la police cantonale
@@ -102,8 +102,6 @@ Art. 1c
 
 Subventions
 
-10
-
 La police cantonale peut octroyer une subvention, à titre d'aide financière, sous forme de prestation pécuniaire, aux
 associations et fondations, faîtières et à but non lucratif, afin de contribuer au sauvetage de personnes en détresse dans le
 canton.
@@ -171,9 +169,11 @@ Personnel et effectif
 Le personnel de la police cantonale est composé de fonctionnaires de police et, pour les activités n'exigeant pas le statut de
 fonctionnaire de police, d'autres fonctionnaires ainsi que d'employés engagés par contrat de droit privé.
 2
+
+Le Conseil d'Etat dresse l'état des fonctions dont les titulaires ont qualité de fonctionnaire de police. Après consultation du
+procureur général, il détermine également les policiers habilités à procéder à des auditions de témoins.
 3
 
-Le Conseil d'Etat dresse l'état des fonctions dont les titulaires ont qualité de fonctionnaire de police.
 Il fixe l'effectif du personnel de la police cantonale.
 
 Art. 5
@@ -210,21 +210,20 @@ police cantonale quand celle-ci le requiert. Si l'aide est demandée en dehors d
 Lorsque, dans les cas précités, il y a coopération des deux polices dans une même action, la police cantonale assume en
 règle générale le commandement des opérations.
 Art. 7
+1
 
 Assistance prêtée par des tiers
 
-1
-
 Si un tiers prête assistance, spontanément ou sur demande, à un membre du personnel de la police cantonale agissant dans
 l'exercice de ses fonctions et qu'il subisse de ce fait un dommage, l'Etat en répond.
-2
-
-Le Conseil d'Etat peut allouer une récompense au tiers qui a contribué de manière déterminante à prévenir une grave
-infraction ou à en découvrir l'auteur.
 
 133.11
 
 Police
+2
+
+Le Conseil d'Etat peut allouer une récompense au tiers qui a contribué de manière déterminante à prévenir une grave
+infraction ou à en découvrir l'auteur.
 
 Chapitre II
 Art. 8
@@ -234,10 +233,8 @@ Principe
 
 1
 
-A
-
-Les fonctionnaires de police sont soumis à la loi sur le statut général des fonctions publiques cantonales , sous réserve
-des dispositions complémentaires ou dérogatoires de la présente loi.
+Les fonctionnaires de police sont soumis à la loi sur le statut général des fonctions publiques cantonales, sous réserve des
+dispositions complémentaires ou dérogatoires de la présente loi.
 Art. 9
 
 Autorité d'engagement et de désignation; période probatoire
@@ -307,10 +304,9 @@ Le département fixe par dispositions générales, en tenant compte de la durée
 Le Conseil d'Etat fixe pour le surplus le statut des aspirants. Il peut décider de les affilier à la Caisse de pensions de l'Etat
 de Vaud.
 Art. 13
+1
 
 Promesse solennelle
-
-1
 
 Avant d'entrer en fonctions, les fonctionnaires de police font, devant le chef du département, une promesse solennelle
 selon la formule suivante:
@@ -324,21 +320,22 @@ qui pourrait lui porter perte ou dommage».
 fidélité les devoirs qui vous sont imposés, de vous conformer strictement aux lois, de maintenir et d'observer
 une discipline sévère, d'obéir scrupuleusement et ponctuellement aux ordres de vos chefs; enfin d'observer le
 secret le plus absolu sur les choses et affaires qui ne se doivent pas révéler».
+
+133.11
 Art. 14
-1
+
+L. police cantonale
 
 Promotions
 
 5
 
+1
+
 Les promotions des fonctionnaires de police sont gérées selon le système spécifique mis en place au sein de la police
 cantonale, qui tient compte notamment de l'évaluation, de la formation et de la sélection des candidats. Elles s'effectuent sur
 la base de critères relatifs à l'expérience, à la compétence, aux prestations et aux responsabilités.
-
-133.11
 2
-
-L. police cantonale
 
 Les promotions sont de la compétence de l'autorité d'engagement et de désignation.
 
@@ -447,6 +444,11 @@ maintien ou la suppression totale ou partielle du salaire.
 La décision de suspension préventive peut être contestée devant le tribunal et dans le délai prévu par la loi sur le
 personnel. S'il estime la suspension injustifiée, il se prononce sur les éventuelles compensations financières à verser aux
 collaborateurs.
+
+133.11
+
+Police
+
 Art. 18b
 1
 
@@ -459,10 +461,6 @@ Les rapports de service prennent fin en cas de :
  retraite;
  invalidité totale et définitive ou décès;
  résiliation.
-
-133.11
-
-Police
 
 Art. 18c
 
@@ -567,7 +565,11 @@ dans l'intérêt de leur service.
 
 Si la personne n'est pas en mesure de justifier de son identité ou qu'un contrôle supplémentaire se révèle nécessaire à cet
 égard, elle peut être conduite dans un poste ou bureau de police pour y être identifiée.
+
+133.11
 Art. 21
+
+L. police cantonale
 
 Mesures sur la personne
 
@@ -575,23 +577,20 @@ Mesures sur la personne
 
 1
 
-Les personnes prévenues ou suspectes d'avoir commis un crime ou un délit, ou détenues de ce chef dans le canton,
-peuvent être soumises aux mesures, telles que prises de photographies ou d'empreintes, propres à établir leur identité ou
-leur culpabilité.
+…
+
 2
+
+Les personnes dont l'identité est douteuse peuvent être soumises aux mesures, telles que prises de photographies ou
+d'empreintes, propres à établir leur identité.
 3
 
-Les mêmes mesures peuvent être prises à l'égard des personnes dont l'identité est douteuse.
 En cas de refus de la personne, la décision d'un officier de police est nécessaire.
-
-133.11
-
-L. police cantonale
 
 4
 
-Sur demande d'une personne mise hors de cause, le chef du département peut ordonner la destruction du matériel
-photographique, dactyloscopique ou autre recueilli.
+…
+
 Art. 22
 
 Droit d'intervenir d'urgence dans un domicile
@@ -619,8 +618,8 @@ Les fonctionnaires de police ont accès en tout temps, pour les besoins du servi
 établissements ouverts au public.
 2
 
-Ils ne peuvent pénétrer dans les appartements et locaux privés attenants que dans les formes prévues par le Code de
-procédure pénale et la loi sur les contraventions.
+…
+
 Art. 24
 
 Contrainte physique
@@ -632,20 +631,26 @@ pour l'accomplissement de son service, utiliser la force, dans une mesure propor
 pas d'autre moyen d'agir.
 Art. 25
 1
-2
-3
-4
+
+Recours aux armes
+a) Principes
 
 La police est en principe armée pour son service.
+
+2
+
 Le recours aux armes est l'ultime moyen de contrainte dont elle dispose.
+
+3
+
 Il n'est autorisé qu'en cas de nécessité et doit être proportionné aux circonstances.
+
+4
+
 Les blessures mettant la vie en danger doivent être évitées dans toute la mesure du possible.
 
 Art. 26
 1
-
-Recours aux armes
-a) Principes
 
 b) Devoirs après l'usage des armes
 
@@ -664,17 +669,14 @@ Protection de la personnalité
 1
 
 Lorsqu'un fonctionnaire de police encourt des risques personnels ou pour sa famille du fait de sa mission, le commandant
-de la police cantonale, en accord avec les autorités de poursuite ou de jugement, prend les dispositions utiles pour protéger
-la personnalité de l'intéressé. Il peut notamment ordonner les mesures nécessaires pour empêcher que son identité soit
-révélée aux parties, à l'exception du procureur général.
+de la police cantonale prend les dispositions utiles pour protéger la personnalité de l'intéressé.
 2
 
-Si le fonctionnaire de police concerné par des mesures prévues à l'alinéa premier est impliqué en qualité de prévenu pour
-des faits relevant de la même affaire, l'anonymat dont il aura pu bénéficier durant l'enquête pourra prendre fin sur décision
-de l'autorité de jugement devant laquelle il sera, le cas échéant, renvoyé.
+…
+
 3
 
-La loi fédérale sur l'investigation secrète est réservée.
+…
 
 Chapitre IV
 Art. 27
@@ -949,7 +951,7 @@ Tableau des modifications ( LPol )
 133.11
 
 en vigueur
-Etat au 01.05.2010
+Etat au 01.01.2011
 
 Loi sur la police cantonale (LPol)
 du 17.11.1975
@@ -1393,12 +1395,6 @@ lien vers article
 
 Comm. A : Loi du 03.12.1940 sur la police judiciaire ( RSV 133.15)
 
-Art. 8
-
-lien vers article
-
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-
 Art. 13 lien vers article
 Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
 Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
@@ -1415,7 +1411,7 @@ Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
 Comm. B : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
 
 Art. 22 lien vers article
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
 
 Art. 28 lien vers article
 Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
@@ -1424,6 +1420,5 @@ Art. 30 lien vers article
 Comm. A : Loi du 28.10.2003 sur la prévention et le règlement des conflits collectifs ( RSV 821.01)
 
 Art. 43 lien vers article
-
 Comm. A : Règlement du 30.06.1976 d'application de la loi du 17.11.1975 sur la police cantonale ( RSV
 133.11.1)
