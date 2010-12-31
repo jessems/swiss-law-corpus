@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 10"
 title: "Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175128/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175129/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31390"
 format: "pdf"
 ---
@@ -26,17 +26,12 @@ vu la loi fédérale concernant la surveillance des prix, du 20 décembre 1985; 
 vu l’ordonnance fédérale sur l’indication des prix, du 11 décembre 1978, (2)
 décrète ce qui suit :
 
-Chapitre I Concurrence déloyale
-Art. 1 (2) Autorité compétente
-La Cour de justice est l'autorité compétente pour connaître des litiges civils résultant de l'application de la loi fédérale contre la concurrence déloyale.
-Art. 2 Mesures provisionnelles
-La Cour de justice est compétente pour ordonner les mesures provisionnelles prévues par la loi fédérale.
-Art. 3 Procédure accélérée
-Les litiges dont le montant n’excède pas 8 000 F, de même que les contestations sans valeur litigieuse, sont instruits et jugés selon les règles de la procédure accélérée.
+Chapitre I(5)
+[Art. 1, 2, 3] (5)
 
 Chapitre II(2) Indication et surveillance des prix
 Art. 4 Autorité compétente
-Le département des affaires régionales, de l'économie et de la santé (3) est l'autorité cantonale compétente pour :
+Le département des affaires régionales, de l'économie et de la santé (4) est l'autorité cantonale compétente pour :
 a) appliquer le droit fédéral régissant l'indication et la surveillance des prix;
 b) collaborer avec les autorités fédérales prévues par ce droit. (2)
 [Art. 5, 6, 7, 8, 9, 10, 11, 12] (2)
@@ -49,11 +44,11 @@ sont interdites.
 
 Chapitre IV Poursuite pénale
 Art. 14(2) Autorité compétente
-1 Le département des affaires régionales, de l'économie et de la santé (3) prononce l'amende prévue par :
+1 Le département des affaires régionales, de l'économie et de la santé (4) prononce l'amende prévue par :
 a) l'article 24 de la loi fédérale contre la concurrence déloyale;
 b) l'article 13 de la présente loi.
 2 Il peut déléguer ces compétences à l'un de ses services.
-3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (3)
 
 Chapitre V Dispositions finales et transitoires
 Art. 15 Exécution
@@ -84,12 +79,18 @@ Entrée en vigueur
 01.01.2000
 27.01.2007
 
+27.08.2009
 18.05.2010
+28.11.2010
 
+01.01.2011
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 4 (note); a. : 4/2
 2. n.t. : intitulé de la loi, 1°-3°cons., 1, chap. II, 4/1, 13/2, 14;
 a. : 5, 6, 7, 8, 9, 10, 11, 12
-3. n.t. : rectification selon 7C/1, B 2 05 (4, 14/1)
+3. n.t. : 14/3
+4. n.t. : rectification selon 7C/1, B 2 05 (4, 14/1)
+5. a. : chap. I, 1, 2, 3
