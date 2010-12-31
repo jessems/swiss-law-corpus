@@ -3,134 +3,104 @@ jurisdiction: "OW"
 number: "843.11"
 title: "Vollziehungsverordnung zum Arbeitsvermittlungsgesetz"
 lang: "de"
-version: "1997-02-15"
-source: "https://www.lexfind.ch/tolv/67011/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/843.11/versions/1695/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13032"
-format: "pdf"
+format: "lexwork"
 ---
 
 843.11
-Vollziehungsverordnung
-zum Arbeitsvermittlungsgesetz
-vom 29. November 19911
 
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-in Ausführung des Bundesgesetzes über die Arbeitsvermittlung und den
-Personalverleih (Arbeitsvermittlungsgesetz) vom 6. Oktober 19892,
-gestützt auf Artikel 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 19683,
+Vollziehungsverordnung<br>zum Arbeitsvermittlungsgesetz
+
+(VV AVG)
+
+vom 29.11.1991 (Stand 01.01.2011)
+
+Der Kantonsrat des Kantons Obwalden erlässt,
+
+in Ausführung des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz) vom 6. Oktober 1989[^1],
+
+gestützt auf Artikel 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^2],
+
 als Verordnung:
 
-I. Private Arbeitsvermittlung und Personalverleih
-Art. 1
+# 1. Private Arbeitsvermittlung und Personalverleih
 
-Zuständigkeit
+###### Art. 1 Zuständigkeit
 
-Das kantonale Arbeitsamt vollzieht die Vorschriften über die private
-Arbeitsvermittlung und den Personalverleih.
-Art. 2
+<sup>1</sup> Das kantonale Arbeitsamt vollzieht die Vorschriften über die private Arbeitsvermittlung und den Personalverleih.
 
-Kaution
+###### Art. 2 Kaution
 
-Die nach bundesrechtlichen Vorschriften zu leistende Kaution
-Personalverleiher ist beim kantonalen Arbeitsamt zu hinterlegen.
+<sup>1</sup> Die nach bundesrechtlichen Vorschriften zu leistende Kaution für Personalverleiher ist beim kantonalen Arbeitsamt zu hinterlegen.
 
-für
+# 2. Öffentliche Arbeitsvermittlung
 
-II. Öffentliche Arbeitsvermittlung
-Art. 3
+###### Art. 3 Zuständigkeit
 
-Zuständigkeit
+<sup>1</sup> Das kantonale Arbeitsamt vollzieht die Vorschriften über die öffentliche Arbeitsvermittlung, soweit durch diese Vollziehungsverordnung keine andere Vollzugsbehörde bestimmt ist.
 
-1
+<sup>2</sup> Das kantonale Arbeitsamt übt in fachlicher Hinsicht die Aufsicht über die Gemeindearbeitsämter aus und erlässt die notwendigen Weisungen.
 
-Das kantonale Arbeitsamt vollzieht die Vorschriften über die öffentliche
-Arbeitsvermittlung, soweit durch diese Vollziehungsverordnung keine andere
-Vollzugsbehörde bestimmt ist.
+<sup>3</sup> Das kantonale Arbeitsamt sorgt für eine wirksame Zusammenarbeit zwischen den für die Arbeitsvermittlung, die Arbeitslosenversicherung und die Berufsberatung zuständigen Stellen.
 
-2
+###### Art. 4 Gemeindearbeitsämter
 
-Das kantonale Arbeitsamt übt in fachlicher Hinsicht die Aufsicht über die
-Gemeindearbeitsämter aus und erlässt die notwendigen Weisungen.
+<sup>1</sup> Die Einwohnergemeinden führen für die öffentliche Arbeitsvermittlung Gemeindearbeitsämter.
 
-3
+<sup>2</sup> Die Einwohnergemeinden tragen die Kosten für die Einrichtung und den Betrieb der Gemeindearbeitsämter.
 
-Das kantonale Arbeitsamt sorgt für eine wirksame Zusammenarbeit
-zwischen den für die Arbeitsvermittlung, die Arbeitslosenversicherung und
-die Berufsberatung zuständigen Stellen.
-Art. 4
+###### Art. 5 Meldepflicht der Arbeitgeber
 
-Gemeindearbeitsämter
+<sup>1</sup> Der Arbeitgeber ist meldepflichtig, wenn Entlassungen oder Betriebsschliessungen mindestens sechs Arbeitskräfte betreffen.[^3]
 
-1
+<sup>2</sup> Der Regierungsrat kann in Zeiten erheblicher Arbeitslosigkeit die Meldepflicht für alle offenen Stellen einführen.
 
-Die Einwohnergemeinden führen für die öffentliche Arbeitsvermittlung
-Gemeindearbeitsämter.
+# 3. Rechtsschutz
 
-2
+###### Art. 6 Rechtsschutz
 
-Die Einwohnergemeinden tragen die Kosten für die Einrichtung und den
-Betrieb der Gemeindearbeitsämter.
-Art. 5
+<sup>1</sup> Gegen Verfügungen des kantonalen Arbeitsamtes kann innert 20 Tagen seit der Zustellung schriftlich und begründet beim zuständigen Departement Beschwerde erhoben werden.
 
-Meldepflicht der Arbeitgeber
+<sup>2</sup> Gegen Verfügungen und Entscheide des zuständigen Departementes kann innert 20 Tagen seit Zustellung schriftlich und begründet beim Regierungsrat Beschwerde erhoben werden.
 
-1
+<sup>3</sup> … \*
 
-Der Arbeitgeber ist meldepflichtig, wenn Entlassungen oder Betriebsschliessungen mindestens sechs Arbeitskräfte betreffen.4
+# 4. Schlussbestimmungen
 
-2
+###### Art. 7 Inkrafttreten
 
-Der Regierungsrat kann in Zeiten erheblicher Arbeitslosigkeit die
-Meldepflicht für alle offenen Stellen einführen.
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Vollziehungsverordnung in Kraft tritt.[^4]
 
-Vollziehungsverordnung zum Arbeitsvermittlungsgesetz
+**Informationen zum Erlass**
 
-843.11
+Ursprüngliche Fundstelle: OGS 1991, 91
 
-III. Rechtsschutz
-Art. 6
+geändert durch
 
-Rechtsschutz
+- den Nachtrag zur Zivilprozessordnung vom 22. November 1996, in Kraft seit 15. Februar 1997 (OGS 1997, 42),
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33)
 
-1
+OGS 1991, 91
 
-Gegen Verfügungen des kantonalen Arbeitsamtes kann innert 20 Tagen
-seit der Zustellung schriftlich und begründet beim zuständigen Departement
-Beschwerde erhoben werden.
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.11.1991 | 01.06.1992 | Erlass | Erstfassung | OGS 1991, 91 |
+| 22.11.1996 | 15.02.1997 | Art. 6 Abs. 3 | geändert | OGS 1997, 42 |
+| 21.05.2010 | 01.01.2011 | Art. 6 Abs. 3 | aufgehoben | OGS 2010, 33 |
 
-Gegen Verfügungen und Entscheide des zuständigen Departementes kann
-innert 20 Tagen seit Zustellung schriftlich und begründet beim Regierungsrat
-Beschwerde erhoben werden.
+# Änderungstabelle - Nach Artikel
 
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.11.1991 | 01.06.1992 | Erstfassung | OGS 1991, 91 |
+| Art. 6 Abs. 3 | 22.11.1996 | 15.02.1997 | geändert | OGS 1997, 42 |
+| Art. 6 Abs. 3 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
 
-Das Verfahren für die Beurteilung von Streitigkeiten nach Art. 10 und
-Art. 23 des Bundesgesetzes richtet sich nach Art. 210 ff. der Zivilprozessordnung5.6
-
-IV. Schlussbestimmungen
-Art. 7
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Vollziehungsverordnung in Kraft
-tritt.7
-
-1
-2
-3
-4
-5
-6
-7
-
-LB XXI, 343; geändert durch den Nachtrag zur Zivilprozessordnung vom 22. November
-1996, in Kraft seit 15. Februar 1997 (LB XXIV, 150)
-SR 823.11
-LB XIII, 1
-Vom Eidgenössischen Volkswirtschaftsdepartement am 19. Dezember 1991 genehmigt
-LB XIII, 88, XVIII, 302, XXIV, 150, XXV, 339
-Geändert durch Ziff. III Bst. a des Nachtrags zur ZPO vom 22. November 1996
-Vom Regierungsrat auf 1. Juni 1992 in Kraft gesetzt
+[^1]: SR 823.11
+[^2]: GDB 101.0
+[^3]: Vom Eidgenössischen Volkswirtschaftsdepartement am 19. Dezember 1991 genehmigt
+[^4]: Vom Regierungsrat auf 1. Juni 1992 in Kraft gesetzt
