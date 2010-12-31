@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/28848/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "pdf"
 ---
@@ -34,16 +34,21 @@ Geltungsbereich
 a) Grundsatz
 1 Dieses Gesetz gilt für diejenigen Personen, die im Dienste des Staates
 tätig sind und dafür ein Gehalt beziehen.
-2 Als im Dienst des Staates tätig gelten die Mitarbeiterinnen und
-Mitarbeiter der kantonalen Verwaltung, einschliesslich der Anstalten des
-Staates mit eigener Rechtspersönlichkeit (die Anstalten), des Sekretariats
-des Grossen Rates und der Gerichtsbehörden.
+2 Als im Dienst des Staates tätig gelten die Mitarbeiterinnen und Mitarbeiter
+der kantonalen Verwaltung, einschliesslich der Anstalten des Staates mit
+eigener Rechtspersönlichkeit (die Anstalten), des Sekretariats des Grossen
+Rates und der Gerichtsbehörden.
 Art. 3
+
 b) Ausnahmen
-1 Die Mitglieder des Staatsrates und des Kantonsgerichts sind diesem
+
+1
+
+Die Mitglieder des Staatsrates und des Kantonsgerichts sind diesem
 Gesetz nicht unterstellt. Für die Oberamtmänner und Oberamtfrauen gilt
 dieses Gesetz sinngemäss im Rahmen der für sie massgebenden
 Gesetzgebung.
+
 1
 
 Staatspersonal – G
@@ -52,10 +57,10 @@ Staatspersonal – G
 
 2 Personen, die ein Nebenamt im Sinne des Gesetzes betreffend die Dauer
 
-der öffentlichen Nebenämter oder des Gesetzes über die
-Gerichtsorganisation ausüben, sind diesem Gesetz nicht unterstellt.
-3 Auszubildende sowie Praktikantinnen und Praktikanten werden auf
-Grund des Obligationenrechts und ergänzender Bestimmungen angestellt.
+der öffentlichen Nebenämter oder des Justizgesetzes ausüben, sind diesem
+Gesetz nicht unterstellt.
+3 Auszubildende sowie Praktikantinnen und Praktikanten werden auf Grund
+des Obligationenrechts und ergänzender Bestimmungen angestellt.
 4 Personen, die auf Grund ihrer Tätigkeit im Stundenlohn bezahlt oder nur
 für kurze Zeit angestellt werden, können falls nötig abweichenden
 Vorschriften unterstellt werden.
@@ -88,17 +93,18 @@ Ausbildung absolvieren;
 h) Eingliederung behinderter Personen;
 i) Eingliederung von Arbeitslosen;
 j) Förderung der Zweisprachigkeit.
-
+Konzept
+Art. 5
+1 Der Staatsrat erstellt ein Konzept für die Personalpolitik.
 2
 
 Staatspersonal – G
 
 122.70.1
 
-Art. 5
-Konzept
-1 Der Staatsrat erstellt ein Konzept für die Personalpolitik.
-2 Das Konzept berücksichtigt die Bedürfnisse des Arbeitgebers, der
+2
+
+Das Konzept berücksichtigt die Bedürfnisse des Arbeitgebers, der
 Mitarbeiterinnen und Mitarbeiter sowie der Empfängerinnen und
 Empfänger der staatlichen Leistungen.
 Art. 6
@@ -113,7 +119,9 @@ Staatsrat zur Genehmigung unterbreitet.
 2 Diese Kompetenzen können den Dienstchefinnen und Dienstchefs
 übertragen werden.
 Art. 7
+
 Grundsätze der Gehaltspolitik
+
 Die Gehaltspolitik berücksichtigt die folgenden Grundsätze:
 a) Erhaltung der Wettbewerbsfähigkeit des Staates gegenüber anderen
 Arbeitgebern;
@@ -124,7 +132,9 @@ Erfahrung und der Leistungen der Mitarbeiterin oder des Mitarbeiters.
 3. KAPITEL
 Organisation
 Art. 8
+
 Staatsrat
+
 Der Staatsrat hat folgende Aufgaben:
 a) Er erlässt die Ausführungsbestimmungen zu diesem Gesetz und
 genehmigt diejenigen der Direktionen und Anstalten.
@@ -135,12 +145,6 @@ Chefinnen und Chefs der zentralen Dienste an und fällt alle sie in
 Anwendung dieses Gesetzes betreffenden Entscheide.
 d) Er genehmigt die Anstellung der übrigen höheren Kader, die den
 Direktionen unterstellt sind.
-3
-
-Staatspersonal – G
-
-122.70.1
-
 e) Er genehmigt die in Anwendung dieses Gesetzes von den Direktionen
 und
 Anstalten
@@ -148,6 +152,13 @@ beschlossenen
 Kompetenzdelegationen
 an
 Dienstchefinnen und -chefs.
+
+3
+
+Staatspersonal – G
+
+122.70.1
+
 f) Er vertritt den Arbeitgeber Staat gegenüber dem Dachverband des
 Personals öffentlicher Dienste des Kantons Freiburg, der Vereinigung
 der Magistraten und höheren Beamten der Kantonsverwaltung Freiburg
@@ -158,8 +169,12 @@ g) Er nimmt alle übrigen Aufgaben wahr, die ihm dieses Gesetz und seine
 Ausführungsbestimmungen oder die Spezialgesetze ausdrücklich
 zuweisen.
 Art. 9
+
 Direktionen und Anstalten
-1 Die Direktionen und Anstalten nehmen alle Aufgaben wahr, die aus
+
+1 Die
+
+Direktionen und Anstalten nehmen alle Aufgaben wahr, die aus
 diesem Gesetz hervorgehen und nicht ausdrücklich in einer besonderen
 Bestimmung anderen Behörden übertragen werden.
 2 Das Sekretariat des Grossen Rates und die Staatskanzlei nehmen für das
@@ -182,10 +197,12 @@ planen und organisieren kann.
 b) Sie fördern die Eigenverantwortung der Mitarbeiterinnen und
 Mitarbeiter der Dienststelle bei der Organisation, der Planung und der
 Ausführung ihrer Aufgaben.
-c) Sie gewährleisten die Kontrolle der Arbeitsergebnisse des Personals
-der Dienststelle.
+c) Sie gewährleisten die Kontrolle der Arbeitsergebnisse des Personals der
+Dienststelle.
 d) Sie stellen bei der Personalbewirtschaftung die nötige Koordination mit
 den andern Dienststellen des Staates und seinen Anstalten sicher.
+e) Sie üben die Kompetenzen aus, die ihnen in Anwendung von Artikel 9
+Abs. 3 übertragen werden.
 
 4
 
@@ -193,8 +210,6 @@ Staatspersonal – G
 
 122.70.1
 
-e) Sie üben die Kompetenzen aus, die ihnen in Anwendung von Artikel 9
-Abs. 3 übertragen werden.
 f) Sie nehmen im Voraus Stellung zu allen Entscheiden, die von einer
 anderen Behörde in Anwendung dieses Gesetzes über Mitarbeiterinnen
 und Mitarbeiter ihrer Dienststelle gefällt werden.
@@ -202,8 +217,8 @@ g) Sie nehmen alle übrigen Aufgaben wahr, die ihnen dieses Gesetz und
 seine Ausführungsbestimmungen oder die Spezialgesetze ausdrücklich
 zuweisen.
 2 Die Dienstchefinnen oder -chefs wenden ausserdem die Führungsregeln
-an, die im Gesetz über die Organisation des Staatsrates und der
-Verwaltung festgelegt sind.
+an, die im Gesetz über die Organisation des Staatsrates und der Verwaltung
+festgelegt sind.
 Art. 11
 
 Amt für Personal und Organisation
@@ -211,7 +226,9 @@ a) Stellung
 Das Amt für Personal und Organisation ist ein zentraler Dienst. Der
 Staatsrat legt seine Zuordnung zu einer Direktion fest.
 Art. 12
+
 b) Aufgaben
+
 Das Amt für Personal und Organisation hat folgende Aufgaben:
 a) Es sorgt für die einheitliche Anwendung dieses Gesetzes und der
 Spezialgesetze über das Personal des Staates und seiner Anstalten und
@@ -222,31 +239,27 @@ Gehaltszahlungen.
 d) Es verwaltet die Gehälter des Staatspersonals, sofern diese Verwaltung
 nicht aus Gründen der Rationalisierung, insbesondere zu Gunsten der
 Anstalten, dezentralisiert werden muss.
-e) Gegenüber dem Staatsrat, den Direktionen und Anstalten übt es in
-allen Bereichen, die das Personal betreffen, die Funktion eines
-Beratungs- und Kontrollorgans aus und verfasst Berichte und
-Stellungnahmen.
+e) Gegenüber dem Staatsrat, den Direktionen und Anstalten übt es in allen
+Bereichen, die das Personal betreffen, die Funktion eines Beratungsund Kontrollorgans aus und verfasst Berichte und Stellungnahmen.
 f) Es nimmt alle übrigen Aufgaben wahr, die ihm dieses Gesetz und seine
-Ausführungsbestimmungen
-oder
-Spezialgesetze
-ausdrücklich
-zuweisen.
+Ausführungsbestimmungen oder Spezialgesetze ausdrücklich zuweisen.
+Art. 13
 
+Fachstellen bei den Direktionen und Anstalten
+
+1 Jede Direktion oder Anstalt schafft und organisiert eine eigene Fachstelle
+
+für die Personalbewirtschaftung.
+2 Diese Fachstelle ist bei den Direktionen oder Anstalten die fachliche
+Ansprechpartnerin für das Amt für Personal und Organisation.
+3 Das Amt für Personal und Organisation hilft bei der Organisation dieser
+Einheit mit.
 5
 
 Staatspersonal – G
 
 122.70.1
 
-Art. 13
-Fachstellen bei den Direktionen und Anstalten
-1 Jede Direktion oder Anstalt schafft und organisiert eine eigene Fachstelle
-für die Personalbewirtschaftung.
-2 Diese Fachstelle ist bei den Direktionen oder Anstalten die fachliche
-Ansprechpartnerin für das Amt für Personal und Organisation.
-3 Das Amt für Personal und Organisation hilft bei der Organisation dieser
-Einheit mit.
 Art. 14
 
 Beratende Kommission
@@ -258,7 +271,9 @@ Vertretung des Arbeitgebers Staat und des Personals.
 3 Der Staatsrat ernennt die Kommissionsmitglieder und bestimmt die
 Arbeitsweise der Kommission.
 Art. 15
+
 b) Aufgaben
+
 Die Kommission hat folgende Aufgaben:
 a) Sie wirkt bei der Ausarbeitung der Entwürfe für die
 Ausführungsbestimmungen zu diesem Gesetz und der entsprechenden
@@ -279,15 +294,7 @@ bestehenden Stellen erstellt. Der Stellenplan enthält Informationen über die
 Funktion, die Budgetposition, den Kredit, die Anzahl in Vollzeitstellen
 umgerechnete Stelleneinheiten und den Beschäftigungsgrad der
 Stelleninhaberinnen und -inhaber sowie über die entsprechenden Kosten.
-
-6
-
-Staatspersonal – G
-
-122.70.1
-
 2 Das Amt für Personal und Organisation verwaltet die Software, die für
-
 den Stellenplan benutzt wird. Es bewirtschaftet ausserdem den Stellenplan,
 sofern dies aus Rationalisierungsgründen, namentlich bei den Anstalten,
 nicht dezentral erfolgen muss.
@@ -297,8 +304,16 @@ Beschrieb, Bewertung und Einreihung der Funktionen
 a) Grundsatz
 1 Die für den Staat oder seine Anstalten ausgeübten Funktionen werden
 beschrieben, bewertet und in Gehaltsklassen eingereiht.
-2 Die
-Bewertungskriterien werden aus den Anforderungen im
+
+6
+
+Staatspersonal – G
+
+122.70.1
+
+2
+
+Die Bewertungskriterien werden aus den Anforderungen im
 intellektuellen, psychosozialen und physischen Bereich und aus der
 Verantwortung der Funktion abgeleitet.
 3 Der Staatsrat erlässt mit Weisungen den Funktionsbeschrieb und das
@@ -310,8 +325,9 @@ b) Kommission für die Bewertung und Einreihung der
 Funktionen
 1 Der Staatsrat verfügt über eine paritätische Kommission für die
 Bewertung und Einreihung der Funktionen.
-2 Die Kommission unterbreitet dem Staatsrat Anträge für den Beschrieb,
-die Bewertung und Einreihung der Funktionen.
+2 Die Kommission unterbreitet dem Staatsrat Anträge für den Beschrieb, die
+Bewertung und Einreihung der Funktionen. Diese Anträge und die
+Begleitberichte sind nicht öffentlich zugänglich.
 3 Der Staatsrat ernennt die Kommissionsmitglieder und bestimmt die
 Arbeitsweise der Kommission. Das Amt für Personal und Organisation
 führt das Kommissionssekretariat.
@@ -321,15 +337,32 @@ Der Staatsrat wählt ein Personalförderungssystem, das die Erfassung der
 von der Funktion geforderten und bei den Stelleninhaberinnen und
 -inhabern ausgewiesenen Kompetenzen erlaubt.
 Art. 20
+
 Aus- und Weiterbildung
-Staatsrat erstellt ein allgemeines Konzept für die Weiterbildung
-sowie für die Ausbildung des Kaders, insbesondere im Bereich der
+
+1 Der Staatsrat erstellt ein allgemeines Konzept für die Weiterbildung sowie
+
+für die Ausbildung des Kaders, insbesondere im Bereich der
 Personalführung.
-2 Die Direktionen und Anstalten erstellen soweit nötig spezifische
-Konzepte für die ihnen unterstellten Personalkategorien. Die Konzepte
-werden nach Stellungnahme des Amtes für Personal und Organisation dem
-Staatsrat zur Genehmigung unterbreitet.
-1 Der
+2 Die Direktionen und Anstalten erstellen soweit nötig spezifische Konzepte
+für die ihnen unterstellten Personalkategorien. Die Konzepte werden nach
+Stellungnahme des Amtes für Personal und Organisation dem Staatsrat zur
+Genehmigung unterbreitet.
+Art. 21
+
+Nachwuchsplanung
+
+Der Staatsrat beschliesst ein System für die Nachwuchsplanung,
+insbesondere für Kaderpositionen.
+Art. 22
+
+Periodische Personalbeurteilung
+
+1
+
+Der Staatsrat beschliesst ein allgemeines System zur periodischen
+Personalbeurteilung. Die Beurteilung umfasst eine Analyse der erbrachten
+Leistungen, des Verhaltens und der Fähigkeiten sowie des
 
 7
 
@@ -337,28 +370,17 @@ Staatspersonal – G
 
 122.70.1
 
-Art. 21
-Nachwuchsplanung
-Der Staatsrat beschliesst ein System für die Nachwuchsplanung,
-insbesondere für Kaderpositionen.
-Art. 22
-Periodische Personalbeurteilung
-1 Der Staatsrat beschliesst ein allgemeines System zur periodischen
-Personalbeurteilung. Die Beurteilung umfasst eine Analyse der erbrachten
-Leistungen, des Verhaltens und der Fähigkeiten sowie des
-Entwicklungspotenzials
-der
-Mitarbeiterinnen
-und
-Mitarbeiter
-(nachfolgend: Personalbeurteilung).
+Entwicklungspotenzials der Mitarbeiterinnen und Mitarbeiter (nachfolgend:
+Personalbeurteilung).
 2 Jedes Jahr muss ein persönliches Gespräch stattfinden.
-3 Die Direktionen und Anstalten erstellen so weit nötig spezifische
-Systeme für die ihnen unterstellten Personalkategorien. Diese werden nach
+3 Die Direktionen und Anstalten erstellen so weit nötig spezifische Systeme
+für die ihnen unterstellten Personalkategorien. Diese werden nach
 Stellungnahme des Amtes für Personal und Organisation dem Staatsrat zur
 Genehmigung unterbreitet.
 Art. 23
+
 Erfindungen und Vorschläge
+
 Der Staatsrat beschliesst ein System zur Förderung von Erfindungen und
 Vorschlägen des Personals.
 5. KAPITEL
@@ -375,19 +397,12 @@ Art. 25
 Ausschreibung
 
 1 Offene Stellen werden intern oder extern ausgeschrieben.
-
-8
-
-Staatspersonal – G
-
-122.70.1
-
-2 Führt die Ausschreibung nicht zum erwarteten Ergebnis, so wiederholt
-
-die Anstellungsbehörde die Ausschreibung oder besetzt die Stelle durch
+2 Führt die Ausschreibung nicht zum erwarteten Ergebnis, so wiederholt die
+Anstellungsbehörde die Ausschreibung oder besetzt die Stelle durch
 Berufung.
 3 Der Staatsrat regelt Form und Umfang der Stellenausschreibung für
 Teilzeitstellen und befristete Stellen.
+
 Art. 26
 
 Anstellungsbedingungen
@@ -395,13 +410,21 @@ Anstellungsbedingungen
 1 Voraussetzung für die Anstellung ist die für die Ausübung der Funktion
 
 erforderliche fachliche und persönliche Eignung.
+
+8
+
+Staatspersonal – G
+
+122.70.1
+
 2 Ist es im Interesse des Staates notwendig, so kann die Anstellungsbehörde
+
 mit dem Einverständnis der Bewerberin oder des Bewerbers
 Persönlichkeitstests durchführen.
 3 Je nach Art der zu besetzenden Stelle nimmt die Anstellungsbehörde die
 erforderlichen Sicherheitskontrollen vor. Die Bewerberin oder der
-Bewerber erklärt sich schriftlich damit einverstanden. Sie oder er wird
-über das Ergebnis der Kontrolle informiert.
+Bewerber erklärt sich schriftlich damit einverstanden. Sie oder er wird über
+das Ergebnis der Kontrolle informiert.
 4 Die verfassungsmässigen und gesetzlichen Unvereinbarkeiten bleiben
 vorbehalten.
 Art. 27
@@ -425,32 +448,38 @@ Art. 28
 Ärztliche Untersuchung
 1 Mitarbeiterinnen und Mitarbeiter, die längerfristig angestellt werden,
 müssen sich vor dem Dienstantritt ärztlich untersuchen lassen.
-2 Die Vertrauensärztin oder der Vertrauensarzt des Staates bestimmt, ob
-der Gesundheitszustand der Bewerberin oder des Bewerbers die Ausübung
-der vorgesehenen Tätigkeit gestattet. Ist dies nicht der Fall, so wird die
+2 Die Vertrauensärztin oder der Vertrauensarzt des Staates bestimmt, ob der
+Gesundheitszustand der Bewerberin oder des Bewerbers die Ausübung der
+vorgesehenen Tätigkeit gestattet. Ist dies nicht der Fall, so wird die
 Anstellung hinfällig.
 3 Die Anstellungsbehörde kann von der ärztlichen Untersuchung absehen,
 wenn die Mitarbeiterin oder der Mitarbeiter zu einem niedrigen
 Beschäftigungsgrad angestellt wird.
-4 Das Gesetz über die Pensionskasse des Staatspersonals bleibt
+4 Das Gesetz über die Pensionskasse des Staatspersonals bleibt vorbehalten.
+Art. 29
+
+Eidesleistung und feierliches Versprechen
+
+1 Der Staatsrat bestimmt, welche Personalkategorien einen Eid leisten oder
+
+ein feierliches Versprechen abgeben müssen. Die Spezialgesetze bleiben
 vorbehalten.
+2 Die Anstellung wird hinfällig, wenn die Mitarbeiterin oder der Mitarbeiter
+den verlangten Eid nicht leisten oder das feierliche Versprechen nicht
+abgeben will.
+
 9
 
 Staatspersonal – G
 
+Art. 30
+
 122.70.1
 
-Art. 29
-Eidesleistung und feierliches Versprechen
-1 Der Staatsrat bestimmt, welche Personalkategorien einen Eid leisten oder
-ein feierliches Versprechen abgeben müssen. Die Spezialgesetze bleiben
-vorbehalten.
-2 Die Anstellung wird hinfällig, wenn die Mitarbeiterin oder der
-Mitarbeiter den verlangten Eid nicht leisten oder das feierliche
-Versprechen nicht abgeben will.
-Art. 30
 Anstellungsvertrag
+
 1 Die Anstellung der Mitarbeiterinnen und Mitarbeiter erfolgt durch einen
+
 Vertrag.
 2 Der Vertrag wird für eine befristete oder unbefristete Dauer
 abgeschlossen.
@@ -481,21 +510,23 @@ b) Ablauf der Probezeit und offizielle Anerkennung
 1 Wurde das Dienstverhältnis nicht vorher gekündigt, so wird am Ende der
 Probezeit angenommen, dass die Mitarbeiterin oder der Mitarbeiter den
 Anforderungen der Stelle entspricht. In diesem Falle wird sie oder er
+offiziell in der besonderen Eigenschaft als Mitarbeiterin oder Mitarbeiter
+des öffentlichen Dienstes anerkannt.
+2 Bestehen jedoch nach einer Personalbeurteilung Zweifel über die Eignung
+der Mitarbeiterin oder des Mitarbeiters für diese Stelle, so wird die
+Probezeit um höchstens ein Jahr verlängert und die offizielle Anerkennung
+auf deren Ende aufgeschoben. Die Verlängerung der Probezeit und die
+Aufschiebung der offiziellen Anerkennung werden spätestens am Ende der
+Probezeit mitgeteilt.
+
 10
 
 Staatspersonal – G
 
 122.70.1
 
-offiziell in der besonderen Eigenschaft als Mitarbeiterin oder Mitarbeiter
-des öffentlichen Dienstes anerkannt.
-2 Bestehen jedoch nach einer Personalbeurteilung Zweifel über die
-Eignung der Mitarbeiterin oder des Mitarbeiters für diese Stelle, so wird
-die Probezeit um höchstens ein Jahr verlängert und die offizielle
-Anerkennung auf deren Ende aufgeschoben. Die Verlängerung der
-Probezeit und die Aufschiebung der offiziellen Anerkennung werden
-spätestens am Ende der Probezeit mitgeteilt.
 3 Während der Verlängerung der Probezeit kann das Dienstverhältnis von
+
 jeder Partei jederzeit mit einer Kündigungsfrist von 2 Monaten auf das
 Ende eines Monats gekündigt werden. Eine weitere Verlängerung ist nicht
 möglich.
@@ -504,8 +535,11 @@ Mitarbeitern vorsehen, bleiben vorbehalten.
 3. ABSCHNITT
 Änderung des Dienstverhältnisses
 Art. 33
+
 Vorläufige Dienstenthebung und vorläufige Versetzung
+
 1 Wenn dienstliche Gründe es rechtfertigen, kann die Anstellungsbehörde
+
 als vorsorgliche Massnahme die sofortige Dienstenthebung verfügen. Aus
 gleichen Gründen kann sie auch die vorläufige Versetzung von
 Mitarbeiterinnen und Mitarbeitern an eine Stelle, die ihren Fähigkeiten
@@ -515,8 +549,8 @@ von der Anstellungsbehörde angehört werden.
 Dienstenthebung auf Grund einer Verfehlung der Mitarbeiterin oder des
 Mitarbeiters nicht fortgesetzt werden kann, so kann die Dienstenthebung
 mit einer Einstellung der Gehaltszahlungen verbunden werden.
-3 Erweist sich die Dienstenthebung oder die Versetzung als unbegründet,
-so hat die Mitarbeiterin oder der Mitarbeiter Anrecht auf eine angemessene
+3 Erweist sich die Dienstenthebung oder die Versetzung als unbegründet, so
+hat die Mitarbeiterin oder der Mitarbeiter Anrecht auf eine angemessene
 Genugtuung. Wenn sich die Einstellung der Gehaltszahlungen als
 unbegründet erweist, so hat die Mitarbeiterin oder der Mitarbeiter zudem
 Anrecht auf Gehaltsnachzahlung.
@@ -526,12 +560,6 @@ Versetzung
 a) Grundsatz
 1 Mitarbeiterinnen und Mitarbeiter können versetzt oder mit anderen
 Aufgaben betraut werden, die ihren Fähigkeiten entsprechen, wenn:
-11
-
-Staatspersonal – G
-
-122.70.1
-
 a) die Laufbahn- oder Nachwuchsplanung, die Erfordernisse einer
 polyvalenten Ausbildung oder der beruflichen Weiterbildung dies
 rechtfertigen. In diesem Fall erfolgt die Versetzung in gegenseitigem
@@ -540,26 +568,37 @@ b) eine administrative Reorganisation, die Umwandlung der Stelle der
 betroffenen Person oder der Bedarf an Personalaustausch dies
 rechtfertigt;
 c) es die Mitarbeiterin oder der Mitarbeiter verlangt;
-d) sie oder er den Anforderungen der Stelle wegen mangelnder
-Leistungen oder Fähigkeiten oder auf Grund des Verhaltens nicht oder
-nicht mehr entspricht.
+
+11
+
+Staatspersonal – G
+
+122.70.1
+
+d) sie oder er den Anforderungen der Stelle wegen mangelnder Leistungen
+oder Fähigkeiten oder auf Grund des Verhaltens nicht oder nicht mehr
+entspricht.
 2 Der Artikel 33 bleibt vorbehalten.
 Art. 35
+
 b) Voraussetzungen
-1 Aus den in Artikel 34 aufgeführten Gründen kann das Pflichtenheft
+
+1 Aus
+
+den in Artikel 34 aufgeführten Gründen kann das Pflichtenheft
 jederzeit und ohne Frist vorübergehend oder geringfügig geändert werden.
-2 Wird das Pflichtenheft in Anwendung von Artikel 34 Bst. b dauerhaft
-und erheblich geändert, entspricht die Versetzung der Stellenabschaffung
-nach Artikel 47, der sinngemäss anwendbar ist. Es erfolgt eine
-Wiederanstellung ohne Probezeit.
-3 Wird das Pflichtenheft in Anwendung von Artikel 34 Bst. d dauerhaft
-und erheblich geändert, entspricht die Versetzung der Kündigung nach den
+2 Wird das Pflichtenheft in Anwendung von Artikel 34 Bst. b dauerhaft und
+erheblich geändert, entspricht die Versetzung der Stellenabschaffung nach
+Artikel 47, der sinngemäss anwendbar ist. Es erfolgt eine Wiederanstellung
+ohne Probezeit.
+3 Wird das Pflichtenheft in Anwendung von Artikel 34 Bst. d dauerhaft und
+erheblich geändert, entspricht die Versetzung der Kündigung nach den
 Artikeln 38-40, die sinngemäss anwendbar sind. Es erfolgt eine
 Wiederanstellung.
 4 Wird das Pflichtenheft in Anwendung von Artikel 34 Bst. a und c
-dauerhaft und erheblich geändert, entspricht die Versetzung der
-Kündigung in gegenseitigem Einvernehmen oder dem Rücktritt. Es erfolgt
-eine Wiederanstellung.
+dauerhaft und erheblich geändert, entspricht die Versetzung der Kündigung
+in gegenseitigem Einvernehmen oder dem Rücktritt. Es erfolgt eine
+Wiederanstellung.
 5 In den Fällen nach den Absätzen 2, 3 und 4 wird das Gehalt der
 Einreihung der neuen Funktion angepasst.
 4. ABSCHNITT
@@ -568,6 +607,13 @@ Art. 36
 Befristeter Vertrag
 Der befristete Vertrag endet von Rechts wegen zum vertraglich
 vereinbarten Zeitpunkt.
+2 Das Vertragsende kann als Datum oder Erreichen eines Ziels festgelegt
+werden. Die Erneuerung des Vertrags erfordert die ausdrückliche
+Zustimmung beider Parteien.
+3 Unter Vorbehalt der Artikel 44 und 45 können beide Parteien das
+Dienstverhältnis vor Vertragsablauf nur während der Probezeit kündigen.
+Wurde keine Probezeit vereinbart oder ist diese abgelaufen, ist eine
+Kündigung nur möglich, wenn der Vertrag dies ausdrücklich vorsieht.
 1
 
 12
@@ -576,22 +622,13 @@ Staatspersonal – G
 
 122.70.1
 
-2 Das Vertragsende kann als Datum oder Erreichen eines Ziels festgelegt
-
-werden. Die Erneuerung des Vertrags erfordert die ausdrückliche
-Zustimmung beider Parteien.
-3 Unter Vorbehalt der Artikel 44 und 45 können beide Parteien das
-Dienstverhältnis vor Vertragsablauf nur während der Probezeit kündigen.
-Wurde keine Probezeit vereinbart oder ist diese abgelaufen, ist eine
-Kündigung nur möglich, wenn der Vertrag dies ausdrücklich vorsieht.
 Art. 37
 
 Unbefristeter Vertrag
 a) Grundsatz
-Der unbefristete Vertrag kann mit einer Kündigungsfrist von 3 Monaten
-auf das Ende eines Monats gekündigt werden. Artikel 42 Abs. 2 bleibt
+Der unbefristete Vertrag kann mit einer Kündigungsfrist von 3 Monaten auf
+das Ende eines Monats gekündigt werden. Artikel 42 Abs. 2 bleibt
 vorbehalten.
-
 Art. 38
 b) Kündigungsgründe
 Die Anstellungsbehörde spricht die Kündigung aus, wenn die
@@ -609,8 +646,11 @@ Verwarnung vorangehen, die es der Mitarbeiterin oder dem Mitarbeiter
 erlaubt, innert nützlicher Frist den Anforderungen der Stelle gerecht zu
 werden.
 Art. 40
+
 d) Kündigungsverfahren
+
 1 Im Kündigungsverfahren muss der Anspruch der Mitarbeiterin oder des
+
 Mitarbeiters auf rechtliches Gehör garantiert sein.
 2 Die Anstellungsbehörde ist für die Durchführung des Verfahrens
 zuständig. Sie kann die Leitung des Verfahrens einer anderen Person
@@ -619,13 +659,6 @@ innerhalb oder ausserhalb der Verwaltung übertragen.
 4 Das Kündigungsverfahren richtet sich ausserdem nach dem Gesetz über
 die Verwaltungsrechtspflege und den Ausführungsbestimmungen zum
 vorliegenden Gesetz.
-
-13
-
-Staatspersonal – G
-
-122.70.1
-
 Art. 41
 e) Folgen bei ungerechtfertigter Kündigung
 Erweisen sich die Kündigungsgründe als ungerechtfertigt, behält die
@@ -634,9 +667,19 @@ Beendigung des Dienstverhältnisses oder wenn eine Wiedereingliederung
 der Mitarbeiterin oder des Mitarbeiters nicht mehr möglich ist, besteht
 Anspruch auf eine Entschädigung. Deren Höhe beträgt maximal ein
 Jahresgehalt.
+
+13
+
+Staatspersonal – G
+
 Art. 42
+
+122.70.1
+
 Rücktritt
+
 1 Die Mitarbeiterinnen und Mitarbeiter können mit einer Kündigungsfrist
+
 von 3 Monaten auf Ende eines Monats kündigen.
 2 Erfordert es die Funktion, insbesondere beim Lehrpersonal, so kann der
 Staatsrat für die Kündigung durch Rücktritt eine andere Frist und einen
@@ -652,7 +695,9 @@ verlangen, dass sie die Funktion bis zum Stellenantritt einer qualifizierten
 Nachfolgerin oder eines qualifizierten Nachfolgers, längstens jedoch
 während 6 Monaten, weiter ausübt.
 Art. 43
+
 Kündigung in gegenseitigem Einvernehmen
+
 Nach Stellungnahme des Amtes für Personal und Organisation kann das
 Dienstverhältnis in gegenseitigem Einvernehmen auf einen gewählten
 Zeitpunkt nach vertraglich vereinbarten Bestimmungen aufgelöst werden.
@@ -666,21 +711,25 @@ a) Grundsatz
 der Dienstpflichten oder wegen anderen Umständen, unter denen die
 Fortführung des Arbeitsverhältnisses für sie nach Treu und Glauben nicht
 mehr zumutbar ist, die Entlassung aus wichtigen Gründen aussprechen.
+2 Die Entlassung aus wichtigen Gründen erfolgt mit sofortiger Wirkung.
+Art. 45
+
+b) Verfahren
+
+1 Das Verfahren richtet sich nach Artikel 40. In schwer wiegenden Fällen
+
+und wenn die Mitarbeiterin oder der Mitarbeiter die erhobenen Tatbestände
+eingesteht, kann die Entlassung nach einem vereinfachten dringlichen
+Verfahren verfügt werden. Der Staatsrat regelt dieses Verfahren.
+
 14
 
 Staatspersonal – G
 
 122.70.1
 
-2 Die Entlassung aus wichtigen Gründen erfolgt mit sofortiger Wirkung.
-
-Art. 45
-b) Verfahren
-1 Das Verfahren richtet sich nach Artikel 40. In schwer wiegenden Fällen
-und wenn die Mitarbeiterin oder der Mitarbeiter die erhobenen Tatbestände
-eingesteht, kann die Entlassung nach einem vereinfachten dringlichen
-Verfahren verfügt werden. Der Staatsrat regelt dieses Verfahren.
 2 Wenn es die Umstände erlauben, ergeht eine schriftliche Verwarnung,
+
 bevor die Entlassung verfügt wird.
 3 Die Mitarbeiterin oder der Mitarbeiter kann verpflichtet werden, die
 Verfahrenskosten zu tragen. Führt das Verfahren nicht zur Entlassung und
@@ -711,13 +760,6 @@ e) weil die Mitarbeiterin oder der Mitarbeiter eine nicht freiwillig
 f) wegen Schwangerschaft, Mutterschaft oder Arbeitsunfähigkeit in Folge
 von Krankheit, Unfall, Schwangerschaft oder Mutterschaft, unter
 Vorbehalt von Artikel 48;
-
-15
-
-Staatspersonal – G
-
-122.70.1
-
 g) während der Schwangerschaft, ausser während der Probezeit und unter
 Vorbehalt von Artikel 44;
 h) weil
@@ -731,7 +773,15 @@ Arbeitnehmerorganisation angehört;
 i) weil die Mitarbeiterin oder der Mitarbeiter eine gewerkschaftliche
 Tätigkeit ausübt, es sei denn, das diesbezügliche Verhalten
 beeinträchtige stark den dienstlichen Betrieb.
+
+15
+
+Staatspersonal – G
+
+122.70.1
+
 2 Die Folgen bei missbräuchlicher Entlassung richten sich nach Artikel 41.
+
 Art. 47
 Abschaffung einer Stelle
 1 Bei der Abschaffung einer Stelle wird die Mitarbeiterin oder der
@@ -746,18 +796,12 @@ Monats gekündigt werden.
 bei Entlassung oder Versetzung nach Artikel 35 Abs. 2 in eine tiefer
 eingereihte Stelle Anspruch auf eine Entschädigung nach Alter und
 Dienstjahren.
-5 Es besteht kein Anspruch auf diese Entschädigung, wenn die
-Mitarbeiterin oder der Mitarbeiter ein Angebot für eine gehaltsmässig
-gleichwertige
-Stelle
-ausschlägt.
-Es
-besteht
-ebenfalls
-kein
-Entschädigungsanspruch, wenn der Staat der Mitarbeiterin oder dem
-Mitarbeiter eine Stelle zu vergleichbaren Bedingungen bei einem anderen
-öffentlichen oder privaten Arbeitgeber verschafft.
+5 Es besteht kein Anspruch auf diese Entschädigung, wenn die Mitarbeiterin
+oder der Mitarbeiter ein Angebot für eine gehaltsmässig gleichwertige
+Stelle ausschlägt. Es besteht ebenfalls kein Entschädigungsanspruch, wenn
+der Staat der Mitarbeiterin oder dem Mitarbeiter eine Stelle zu
+vergleichbaren Bedingungen bei einem anderen öffentlichen oder privaten
+Arbeitgeber verschafft.
 6 Die Artikel 50-55 über die Pensionierung bleiben vorbehalten.
 Art. 48
 Dauernde Arbeitsunfähigkeit
@@ -769,25 +813,29 @@ oder den Mitarbeiter entweder unmittelbar nach Beendigung des
 Dienstverhältnisses oder später wieder anstellen.
 2 Artikel 110 über den Gehaltsanspruch bei Arbeitsunfähigkeit wegen
 Krankheit oder Unfall bleibt vorbehalten.
+Art. 49
+
+Tod und Verschollenheit
+
+1 Mit dem Tod endet das Dienstverhältnis von Rechts wegen.
+2 Bleibt eine Mitarbeiterin oder ein Mitarbeiter in Todesgefahr verschollen
+
+oder nachrichtenlos abwesend, endet das Dienstverhältnis von Rechts
+wegen drei Monate nach dem Tag des Verschwindens.
+
 16
 
 Staatspersonal – G
 
 122.70.1
 
-Art. 49
-Tod und Verschollenheit
-1 Mit dem Tod endet das Dienstverhältnis von Rechts wegen.
-2 Bleibt eine Mitarbeiterin oder ein Mitarbeiter in Todesgefahr verschollen
-oder nachrichtenlos abwesend, endet das Dienstverhältnis von Rechts
-wegen drei Monate nach dem Tag des Verschwindens.
 6. ABSCHNITT
 Pensionierung
 Art. 50
 Freiwillige Pensionierung
 1 Die Mitarbeiterinnen und Mitarbeiter können am Ende des Monats, in
-dem sie das Mindestalter für die Pensionierung erreichen, in den
-Ruhestand treten.
+dem sie das Mindestalter für die Pensionierung erreichen, in den Ruhestand
+treten.
 2 Der Staatsrat setzt das Mindestalter für die Pensionierung in den
 Ausführungsbestimmungen fest. Es kann für gewisse Personalkategorien
 unterschiedlich sein. Liegt es unter 60 Jahren, so führt dies zu einer
@@ -826,6 +874,9 @@ dem die Mitarbeiterin oder der Mitarbeiter das Höchstalter erreicht hat.
 Wenn es die Besonderheit der Funktion erfordert, insbesondere beim
 Lehrpersonal, können die Ausführungsbestimmungen einen anderen
 Termin vorsehen.
+5 In besonderen Fällen kann der Staatsrat im Einvernehmen mit der
+Mitarbeiterin oder dem Mitarbeiter die Beendigung des Dienstverhältnisses
+über das Höchstalter hinaus bis spätestens zum 70. Altersjahr verschieben.
 1
 
 17
@@ -834,11 +885,6 @@ Staatspersonal – G
 
 122.70.1
 
-5
-
-In besonderen Fällen kann der Staatsrat im Einvernehmen mit der
-Mitarbeiterin oder dem Mitarbeiter die Beendigung des Dienstverhältnisses
-über das Höchstalter hinaus bis spätestens zum 70. Altersjahr verschieben.
 Art. 52
 
 Versetzung in den Ruhestand
@@ -849,8 +895,8 @@ erfüllt sind:
 a) Die Mitarbeiterin oder der Mitarbeiter erfüllt die Anforderungen der
 Funktion wegen mangelnder Leistungen oder Fähigkeiten oder auf
 Grund des Verhaltens nicht mehr.
-b) Sie oder er hat ein in den Ausführungsbestimmungen festgesetztes
-Alter oder eine dort festgesetzte Anzahl Dienstjahre erreicht.
+b) Sie oder er hat ein in den Ausführungsbestimmungen festgesetztes Alter
+oder eine dort festgesetzte Anzahl Dienstjahre erreicht.
 2 Die Vorschriften über die ordentliche Kündigung sind anwendbar.
 Art. 53
 b) Bei Abschaffung einer Stelle
@@ -860,8 +906,12 @@ nach Artikel 52 Abs. 1 Bst. b erfüllt sind.
 2 Die Verfügung wird 6 Monate später wirksam. Artikel 47 Abs. 4 und 5 ist
 nicht anwendbar.
 Art. 54
+
 c) Leistungen des Staates
-1 Der Staat richtet den Mitarbeiterinnen und Mitarbeitern, die in den
+
+1
+
+Der Staat richtet den Mitarbeiterinnen und Mitarbeitern, die in den
 Ruhestand versetzt wurden, bis zur Entstehung des Anspruchs auf eine
 AHV- oder IV-Rente oder gegebenenfalls bis zur Entstehung des
 Anspruchs auf eine Altersrente der Pensionskasse des Staatspersonals
@@ -871,10 +921,15 @@ wird.
 Verhalten der Mitarbeiterin oder des Mitarbeiters zurückzuführen, so
 werden die Leistungen des Staates gekürzt oder gestrichen.
 Art. 55
+
 Förderung der freiwilligen Pensionierung
-1 Der Staatsrat kann befristete oder unbefristete Massnahmen zur
-Förderung der freiwilligen Pensionierung vor Erreichen des Höchstalters
-treffen.
+
+1 Der Staatsrat kann befristete oder unbefristete Massnahmen zur Förderung
+
+der freiwilligen Pensionierung vor Erreichen des Höchstalters treffen.
+2 Bestehen diese Massnahmen in einem finanziellen Beitrag an das Personal
+oder an die Pensionskasse des Staatspersonals, so muss dieser durch
+mindestens gleichwertige Gesamteinsparungen kompensiert werden.
 
 18
 
@@ -882,17 +937,11 @@ Staatspersonal – G
 
 122.70.1
 
-2
-
-Bestehen diese Massnahmen in einem finanziellen Beitrag an das
-Personal oder an die Pensionskasse des Staatspersonals, so muss dieser
-durch mindestens gleichwertige Gesamteinsparungen kompensiert werden.
 6. KAPITEL
 Pflichten des Personals
-
 Art. 56
 Allgemeine Pflichten
-Die Mitarbeiterinnen und Mitarbeiter führen ihre Arbeit sorgfältig,
+1 Die Mitarbeiterinnen und Mitarbeiter führen ihre Arbeit sorgfältig,
 beruflich kompetent und loyal zu ihrem Arbeitgeber aus. Sie verpflichten
 sich, durch die Qualität ihrer Leistungen den Interessen des Staates und des
 öffentlichen Dienstes zu dienen.
@@ -900,15 +949,16 @@ sich, durch die Qualität ihrer Leistungen den Interessen des Staates und des
 festgelegten Ziele zu erreichen.
 3 Sie erweisen sich mit ihrem Verhalten des Ansehens und Vertrauens
 würdig, die mit ihrer Funktion im öffentlichen Dienst verbunden sind.
-1
-
 Art. 57
+
 Besondere Pflichten der direkten Vorgesetzten
+
 1 Die direkten Vorgesetzten haben die folgenden besonderen Pflichten:
+
 a) Sie definieren klar ihre Erwartungen bezüglich der Aufträge, Aufgaben
 und Ziele.
-b) Sie geben den ihnen unterstellten Mitarbeiterinnen und Mitarbeitern
-die notwendigen Anweisungen, damit diese ihre Arbeit planen und
+b) Sie geben den ihnen unterstellten Mitarbeiterinnen und Mitarbeitern die
+notwendigen Anweisungen, damit diese ihre Arbeit planen und
 organisieren können.
 c) Sie gewährleisten die ständige Betreuung des ihnen unterstellten
 Personals, sie sorgen dafür, dass das Personal die Pflichten wahrnimmt,
@@ -922,23 +972,25 @@ Arbeitsdauer und Arbeitszeit
 1 Die Mitarbeiterinnen und Mitarbeiter widmen ihrer Arbeit die ganze Zeit,
 die in den Vorschriften über die Arbeitsdauer und Arbeitszeit in den
 Reglementen und im Anstellungsvertrag dafür vorgesehen ist.
-
-19
-
-Staatspersonal – G
-
-122.70.1
-
 2 Die Arbeitsdauer des Personals wird in den Ausführungsbestimmungen
-
 festgelegt. Je nach Personalkategorien kann eine unterschiedliche
 Arbeitsdauer vorgesehen werden.
 3 Im Rahmen der in den Ausführungsbestimmungen festgelegten
 Arbeitsdauer können die Direktionen und Anstalten je nach Bedürfnis der
 Dienststellen und der Personalkategorien verschiedene Arbeitszeitmodelle
 vorsehen.
+19
+
+Staatspersonal – G
+
 Art. 59
+
+122.70.1
+
 Überstunden und besondere Dienstzeiten
+
+1
+
 Die Mitarbeiterinnen und Mitarbeiter können verpflichtet werden,
 Überstunden zu leisten. Diese Überstunden müssen noch im laufenden Jahr
 durch Freizeit ausgeglichen werden. Ist dies nicht möglich, haben die
@@ -949,10 +1001,12 @@ Mitarbeiter verpflichtet werden, besondere Dienstzeiten wie Nachtdienst,
 Pikettdienst oder Präsenzdienst zu leisten. Die Grenzen dieser Dienstzeiten
 sowie der Ausgleich und die Vergütung, zu denen sie berechtigen, werden
 in den Ausführungsbestimmungen geregelt.
+Art. 60
+
+Amtsgeheimnis
+
 1
 
-Art. 60
-Amtsgeheimnis
 Es ist den Mitarbeiterinnen und Mitarbeitern untersagt, dienstliche
 Angelegenheiten zu verbreiten, von denen sie in Ausübung ihrer Funktion
 Kenntnis erhalten und die ihrer Natur und den Umständen nach oder
@@ -962,8 +1016,6 @@ Dokumente Dritten im Original oder in Kopie zugänglich zu machen oder
 diese über den dienstlichen Bedarf hinaus im Besitz zu behalten.
 3 Diese Geheimhaltungspflicht bleibt auch nach der Auflösung des
 Dienstverhältnisses bestehen.
-1
-
 Art. 61
 
 Informationspflicht
@@ -973,13 +1025,6 @@ Mitarbeiterinnen und Mitarbeiter, die strafrechtlich verfolgt werden, sind
 verpflichtet, die Anstellungsbehörde davon in Kenntnis zu setzen, es sei
 denn, die Straftat sei nicht schwer wiegend und stehe in keinem
 Zusammenhang mit der ausgeübten Funktion.
-
-20
-
-Staatspersonal – G
-
-122.70.1
-
 Art. 62
 
 b) Von Mitarbeiterinnen und Mitarbeitern festgestellte
@@ -992,56 +1037,69 @@ unverzüglich der Anstellungsbehörde zu melden.
 Anstellungsbehörde sie der zuständigen Strafbehörde an. In nicht schwer
 wiegenden Fällen kann sie darauf verzichten. Erstattet sie Anzeige, so setzt
 sie den Staatsrat davon in Kenntnis.
+20
+
+Staatspersonal – G
+
+122.70.1
+
 3 Die Ausführungsbestimmungen können für gewisse Personalkategorien
+
 die Pflicht einführen, von Dritten begangene Straftaten, von denen
 Mitarbeiterinnen und Mitarbeiter in der Ausübung ihrer Funktion Kenntnis
 erhalten haben, der zuständigen Strafbehörde anzuzeigen.
-4 Artikel 147 der Strafprozessordnung über die Anzeigepflicht der
+4 Artikel 302 Abs. 1 der Strafprozessordnung über die Anzeigepflicht der
 Beamtinnen und Beamten der Kantonspolizei bleibt vorbehalten.
 Art. 63
+
 Zusammenarbeit zwischen Dienststellen
-Im öffentlichen Interesse oder um den guten Geschäftsgang der
-Verwaltung sicherzustellen, tauschen die Dienststellen die erforderlichen
-Informationen untereinander aus. Die Spezialgesetze sowie Artikel 64
-bleiben vorbehalten.
+
+Im öffentlichen Interesse oder um den guten Geschäftsgang der Verwaltung
+sicherzustellen, tauschen die Dienststellen die erforderlichen Informationen
+untereinander aus. Die Spezialgesetze sowie Artikel 64 bleiben
+vorbehalten.
 Art. 64
 Datenschutz durch das Personal
 Mitarbeiterinnen und Mitarbeiter, die Personendaten bearbeiten, sind
 verpflichtet, die Gesetzgebung über den Datenschutz zu befolgen.
 Art. 65
 Zeugnis vor Gericht
-1 Unter Vorbehalt von Artikel 77 der Strafprozessordnung vom
-14. November 1996 dürfen Mitarbeiterinnen und Mitarbeiter vor Gericht
-als Zeugen oder Experten über Tatbestände, von denen sie in Ausübung
-ihrer Funktion Kenntnis erhalten haben, nur mit schriftlicher Ermächtigung
-der Direktion oder der betroffenen Anstalt Aussagen machen. Diese
-Ermächtigung muss auch nach Auflösung des Dienstverhältnisses
-eingeholt werden.
+1 Mitarbeiterinnen und Mitarbeiter dürfen vor Gericht als Zeugen oder
+Experten über Tatbestände, von denen sie in Ausübung ihrer Funktion
+Kenntnis erhalten haben, nur mit schriftlicher Ermächtigung der Direktion
+oder der betroffenen Anstalt Aussagen machen. Diese Ermächtigung muss
+auch nach Auflösung des Dienstverhältnisses eingeholt werden.
 2 Die Ermächtigung kann nur dann verweigert werden, wenn ein
 erhebliches öffentliches Interesse dies erfordert.
 3 Die gleichen Vorschriften gelten für das Vorlegen offizieller Akten vor
 Gericht und für das Aushändigen von Bestätigungen.
-
-21
-
-Staatspersonal – G
-
-122.70.1
-
 Art. 66
+
 Ungerechtfertigte Vorteile
+
 Es ist den Mitarbeiterinnen und Mitarbeitern untersagt, in Zusammenhang
 mit ihrer Tätigkeit für sich oder andere Vorteile zu beanspruchen,
 anzunehmen oder sich versprechen zu lassen. Die Bestimmungen der
 Strafprozessordnung bleiben vorbehalten.
 Art. 67
+
 Nebenbeschäftigung
+
 Die Mitarbeiterinnen und Mitarbeiter dürfen keiner Gewinn bringenden
 oder die Tätigkeit beim Staat beeinträchtigenden Nebenbeschäftigung
 nachgehen ohne besondere schriftliche Ermächtigung der Direktion oder
 der Anstalt, der sie unterstehen.
+
+21
+
+Staatspersonal – G
+
 Art. 68
+
+122.70.1
+
 Streik
+
 Die Mitarbeiterinnen und Mitarbeiter dürfen nicht in Streik treten oder
 andere Mitarbeiterinnen und Mitarbeiter dazu veranlassen.
 Art. 69
@@ -1055,7 +1113,9 @@ Die Mitarbeiterinnen und Mitarbeiter haben sich bei der
 Aufgabenerfüllung im Rahmen ihrer Möglichkeiten und ohne besondere
 Aufforderung gegenseitig zu unterstützen und zu vertreten.
 Art. 70
+
 Ausstand
+
 Für den Ausstand der Mitarbeiterinnen und Mitarbeiter gelten die Artikel
 21-25 VRG.
 Art. 71
@@ -1064,52 +1124,61 @@ Wohnsitz und Dienstwohnung
 
 1 In den Ausführungsbestimmungen kann für gewisse Personalkategorien
 
-auf Grund der Besonderheit ihrer Funktion eine Wohnsitzpflicht im
-Kanton festgelegt werden.
+auf Grund der Besonderheit ihrer Funktion eine Wohnsitzpflicht im Kanton
+festgelegt werden.
 2 Wenn es der Dienst erfordert, kann die Anstellungsbehörde die
 Mitarbeiterinnen und Mitarbeiter verpflichten, an einem bestimmten Ort
 Wohnsitz zu nehmen oder eine Dienstwohnung zu beziehen.
 Art. 72
+
 Personalbeurteilung
+
 Die Mitarbeiterinnen und Mitarbeiter haben sich periodisch in Bezug auf
 ihre Leistungen, ihr Verhalten und ihre Fähigkeiten beurteilen zu lassen.
-22
-
-Staatspersonal – G
-
 Art. 73
+
 Berufliche Aus- und Weiterbildung
+
 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet,
 obligatorischen Ausbildungsprogrammen teilzunehmen.
-
-122.70.1
+Art. 74
 
 an
 
 den
 
-Art. 74
 Erfindungen
-1 Erfindungen, die von den Mitarbeiterinnen und Mitarbeitern in der
-Ausübung ihrer dienstlichen Tätigkeit beim Staat gemacht werden,
-gehören dem Staat.
+
+1
+
+Erfindungen, die von den Mitarbeiterinnen und Mitarbeitern in der
+Ausübung ihrer dienstlichen Tätigkeit beim Staat gemacht werden, gehören
+dem Staat.
 2 In den Anstellungsverträgen wird in Übereinstimmung mit Absatz 1
 festgehalten, dass die Mitarbeiterinnen und Mitarbeiter alle ihre Rechte an
 Erfindungen an den Staat abtreten. Artikel 95 bleibt vorbehalten.
 3 Die Spezialgesetze, insbesondere das Gesetz über die Universität bleiben
 vorbehalten.
+22
+
+Staatspersonal – G
+
+122.70.1
+
 7. KAPITEL
 Verletzung der Pflichten des Personals
 Art. 75
 Folgen für das Dienstverhältnis
-1 Die Verletzung der Dienstpflichten kann je nachdem, wie schwer
-wiegend sie ist, zu einer Änderung oder zur Beendigung des
-Dienstverhältnisses gemäss den Artikeln 32, 33, 34, 38, 44 und 52 führen.
-Das Verfahren richtet sich nach den geltenden speziellen Bestimmungen.
+1 Die Verletzung der Dienstpflichten kann je nachdem, wie schwer wiegend
+sie ist, zu einer Änderung oder zur Beendigung des Dienstverhältnisses
+gemäss den Artikeln 32, 33, 34, 38, 44 und 52 führen. Das Verfahren
+richtet sich nach den geltenden speziellen Bestimmungen.
 2 Die Spezialgesetze, die ausserdem Disziplinarstrafen für gewisse
 Personalkategorien vorsehen, bleiben vorbehalten.
 Art. 76
+
 Zivilrechtliche Verantwortlichkeit
+
 Die zivilrechtliche Verantwortlichkeit der Mitarbeiterinnen und Mitarbeiter
 ist im Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger
 geregelt.
@@ -1122,12 +1191,6 @@ zur Last gelegte Straftat in Zusammenhang mit ihrer Funktion steht oder
 das Vertrauensverhältnis zwischen dem Staat und dieser Mitarbeiterin oder
 diesem Mitarbeiter beeinträchtigen kann.
 2 Die Direktion informiert den Staatsrat.
-23
-
-Staatspersonal – G
-
-122.70.1
-
 8. KAPITEL
 Gehaltsanspruch des Personals
 1. ABSCHNITT
@@ -1139,6 +1202,12 @@ b) die Zulagen und Gratifikationen ;
 c) die Prämien und Belohnungen ;
 d) die besonderen Entschädigungen ;
 e) die Sozialversicherungsbeiträge.
+23
+
+Staatspersonal – G
+
+122.70.1
+
 2. ABSCHNITT
 Gehaltsskalen
 Art. 79
@@ -1154,25 +1223,18 @@ Franken.
 3 Das jährliche Höchstgehalt in der Sondergehaltsskala beträgt maximal
 230 000 Franken.
 4 Die in den Absätzen 2 und 3 angegebenen Beträge werden in 12
-Monatsgehälter aufgeteilt. Diese Beträge entsprechen dem Landesindex
-der Konsumentenpreise von 104 Punkten (Mai 1993 = 100 Punkte). Sie
-werden bei Inkrafttreten des Gesetzes dem gewährten Index angepasst.
+Monatsgehälter aufgeteilt. Diese Beträge entsprechen dem Landesindex der
+Konsumentenpreise von 104 Punkten (Mai 1993 = 100 Punkte). Sie werden
+bei Inkrafttreten des Gesetzes dem gewährten Index angepasst.
 Art. 80
+
 Struktur
-Jede Gehaltsskala ist in Gehaltsklassen unterteilt, deren Zahl vom
-Staatsrat festgesetzt wird.
 
 1
 
-24
-
-Staatspersonal – G
-
-122.70.1
-
-2
-
-Jede Gehaltsklasse hat einen Mindest- und einen Höchstbetrag. Die
+Jede Gehaltsskala ist in Gehaltsklassen unterteilt, deren Zahl vom
+Staatsrat festgesetzt wird.
+2 Jede Gehaltsklasse hat einen Mindest- und einen Höchstbetrag. Die
 Differenz zwischen diesen Beträgen ist in Stufen unterteilt.
 Art. 81
 
@@ -1181,7 +1243,7 @@ Anpassung
 1 Der Staatsrat prüft jedes Jahr, ob die Gehaltsskalen angepasst werden
 
 müssen.
-2 Diese Prüfung erfolgt nach Anhören des Personals und unter
+Diese Prüfung erfolgt nach Anhören des Personals und unter
 Berücksichtigung der folgenden Faktoren :
 a) Entwicklung des Indexes der Konsumentenpreise ;
 b) Reallohnentwicklung ;
@@ -1190,14 +1252,24 @@ d) wirtschaftliche und soziale Verhältnisse.
 3 Der Staatsrat passt die Gehaltsskalen mindestens alle 3 Jahre dem Index
 der Konsumentenpreise an ; wenn die finanzielle Lage des Staates dies
 rechtfertigt, kann auch nur eine Teilanpassung erfolgen.
-4 Im selben zeitlichen Rahmen wie in Absatz 3 passt der Staatsrat die
+2
+
+24
+
+Staatspersonal – G
+
+122.70.1
+
+4 Im
+
+selben zeitlichen Rahmen wie in Absatz 3 passt der Staatsrat die
 Gehaltsskalen der Reallohnentwicklung an. Bei einer negativen
 Entwicklung kann jedoch die Anpassung den sozialen Aspekten Rechnung
 tragen. Bei einer positiven Entwicklung kann auch nur eine Teilanpassung
 erfolgen, wenn die finanzielle Lage des Staates dies rechtfertigt.
-5 Subventioniert der Staat die Lohnkosten gewisser Sektoren, so werden
-die entsprechenden Subventionen im selben Verhältnis wie die Gehälter
-des Staatspersonals angepasst.
+5 Subventioniert der Staat die Lohnkosten gewisser Sektoren, so werden die
+entsprechenden Subventionen im selben Verhältnis wie die Gehälter des
+Staatspersonals angepasst.
 Art. 82
 Naturalleistungen
 Naturalleistungen sind Teil des Funktionsgehalts. Ihr Wert wird vom
@@ -1209,16 +1281,14 @@ haben die Mitarbeiterinnen und Mitarbeiter Anspruch auf ein 13.
 Monatsgehalt.
 2 Das dreizehnte Monatsgehalt entspricht einem Zwölftel des Jahresgehalts.
 Art. 84
+
 Arbeitsmarktzulage
-1 Erlaubt es das Funktionsgehalt von Mitarbeiterinnen und Mitarbeitern
+
+1 Erlaubt
+
+es das Funktionsgehalt von Mitarbeiterinnen und Mitarbeitern
 oder gewisser Personalkategorien auf Grund der Arbeitsmarktlage nicht,
 qualifiziertes Personal zu halten oder anzustellen, so kann der Staatsrat
-25
-
-Staatspersonal – G
-
-122.70.1
-
 vorübergehend eine Zulage von höchstens 20 % des Gehaltsmaximums der
 massgebenden Klasse gewähren.
 2 Sobald die Arbeitsmarktlage die nach Absatz 1 ergriffene Massnahme
@@ -1230,6 +1300,13 @@ Für spezifische, insbesondere an der Universität ausgeübte
 wissenschaftliche Funktionen können ausserordentliche Gehaltsskalen
 festgelegt werden. Die Mindest- und Höchstbeträge dieser Skalen bewegen
 sich in einer Bandbreite innerhalb der allgemeinen Gehaltsskala.
+
+25
+
+Staatspersonal – G
+
+122.70.1
+
 4. ABSCHNITT
 Festsetzung des Funktionsgehalts
 Art. 86
@@ -1255,12 +1332,6 @@ Jährliche Gehaltserhöhung
 a) Grundsatz
 1 Ist das Gehalt in der allgemeinen Gehaltsskala festgesetzt, so hat die
 Mitarbeiterin oder der Mitarbeiter jeweils zu Beginn eines Kalenderjahres
-26
-
-Staatspersonal – G
-
-122.70.1
-
 Anspruch auf eine Gehaltserhöhung, die einer oder mehreren Gehaltsstufen
 entspricht, bis das Maximum der jeweiligen Klasse erreicht ist. Dazu
 müssen folgende Bedingungen erfüllt sein :
@@ -1277,15 +1348,23 @@ Arbeitsmarktlage oder bei vorübergehender Anstellung.
 Sondergehaltsskala festgesetzt, so bestimmt der Anstellungsvertrag den
 Anspruchauf Gehaltserhöhung, deren zeitliche Abfolge und die
 Einzelheiten für die Gewährung.
-4 Ist das Gehalt einer Mitarbeiterin oder eines Mitarbeiters in einer
+26
+
+Staatspersonal – G
+
+122.70.1
+
+4
+
+Ist das Gehalt einer Mitarbeiterin oder eines Mitarbeiters in einer
 ausserordentlichen Gehaltsskala festgesetzt, so bestimmt der Staatsrat in
 einem Reglement den Anspruch auf Gehaltserhöhung, deren zeitliche
 Abfolge und die Einzelheiten für die Gewährung. Die Spezialgesetze
 bleiben im Übrigen vorbehalten.
 Art. 89
 
-b) Verweigerung der Gehaltserhöhung oder Aufschub
-innerhalb des Jahres
+b) Verweigerung der Gehaltserhöhung oder Aufschub innerhalb
+des Jahres
 1 Genügt eine Mitarbeiterin oder ein Mitarbeiter den Anforderungen der
 Funktion wegen mangelnder Leistungen oder Fähigkeiten oder auf Grund
 des Verhaltens nicht oder nur zum Teil, so wird die Gehaltserhöhung nicht
@@ -1296,17 +1375,11 @@ Personalbeurteilung.
 Die Ausführungsbestimmungen regeln die Gewährung der
 Gehaltserhöhung bei langdauernder Abwesenheit einer Mitarbeiterin oder
 eines Mitarbeiters.
-
-27
-
-Staatspersonal – G
-
-122.70.1
-
 5. ABSCHNITT
 Entstehen und Erlöschen des Gehaltsanspruchs
 Art. 90
 1 Der Gehaltsanspruch entsteht mit dem Tag, an dem die Mitarbeiterin oder
+
 der Mitarbeiter in den Staatsdienst eintritt.
 2 Er erlischt mit der Beendigung des Dienstverhältnisses. Im Falle des
 Todes einer Mitarbeiterin oder eines Mitarbeiters erlischt der
@@ -1323,6 +1396,12 @@ geleistete Überstunden berechtigen ebenfalls zu einer zusätzlichen
 Entschädigung, selbst wenn sie ausgeglichen worden sind.
 2 Die Überstunden des höheren Kaders werden nur dann vergütet, wenn sie
 sich innerhalb einer im Ausführungsreglement festgelegten Unter- und
+27
+
+Staatspersonal – G
+
+122.70.1
+
 Obergrenze bewegen. Die Entschädigung entspricht dem Stundenansatz.
 Nach Auszahlung der Überstunden werden restliche Überstunden
 gestrichen.
@@ -1335,15 +1414,7 @@ und Mitarbeitern ausgeübten Funktion trage dem bereits Rechnung.
 Prämien und Belohnungen
 Art. 92 bis 94 1)
 [...]
-1) Diese Bestimmungen sind noch nicht in Kraft, siehe Anmerkung zu Artikel
-
-143.
-
-28
-
-Staatspersonal – G
-
-122.70.1
+1) Diese Bestimmungen sind noch nicht in Kraft, siehe Anmerkung zu Artikel 143.
 
 Art. 95
 Belohnung für Erfindungen und Vorschläge
@@ -1366,6 +1437,13 @@ ausgerichtet; für Kinder in Ausbildung oder invalide Kinder wird der
 Anspruch auf die Zulage bis zum vollendeten 25. Altersjahr verlängert.
 4 Die Ausführungsbestimmungen legen ausserdem fest :
 a) die Höhe der Zulage sowie die Einzelheiten für die Gewährung ;
+
+28
+
+Staatspersonal – G
+
+122.70.1
+
 b) die Aufteilung des Anspruchs, wenn die Eltern eines zur Zulage
 berechtigenden Kindes beide für den Staat oder für eine Einrichtung
 arbeiten, deren Gehälter vom Staat subventioniert werden ;
@@ -1378,21 +1456,15 @@ ihr oder ihm beziehungsweise den Hinterbliebenen unter Berücksichtigung
 ihrer finanziellen Lage eine Zulage zugesprochen werden, die höchstens
 einem Jahresgehalt entspricht.
 Art. 98
+
 Dienstaltersgeschenk
+
 1 Die Mitarbeiterinnen und Mitarbeiter erhalten nach 25 und 35 geleisteten
+
 Dienstjahren ein Dienstaltersgeschenk.
-
-29
-
-Staatspersonal – G
-
-122.70.1
-
 2 Das Geschenk besteht wahlweise in einem Geldbetrag, einem bezahlten
-
 Urlaub oder einer Kombination dieser beiden.
 3 Die Mitarbeiterinnen und Mitarbeiter können den bezahlten Urlaub in
-
 einem Mal beziehen oder ihn im Rahmen der Arbeitszeitgestaltung
 verwenden, sofern die Bedürfnisse der Dienststelle dies erlauben.
 4 Der Betrag des Dienstaltersgeschenks und die Umrechnung in bezahlten
@@ -1412,21 +1484,27 @@ Mitarbeiterinnen und Mitarbeiter, die an einer Sitzung einer Kommission
 der Staatsverwaltung als Mitglied teilnehmen, können dafür entschädigt
 werden. Besondere Arbeiten ausserhalb von Sitzungen können ebenfalls
 entschädigt werden.
-Art. 101 Spesenentschädigung
-Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine
-angemessene Entschädigung für notwendige Auslagen in Zusammenhang
-mit der Ausübung ihrer Funktion, namentlich für Dienstfahrten.
-Art. 102 Umzugsentschädigung
-Mitarbeiterinnen und Mitarbeiter, die aus dienstlichen Gründen auf
-Weisung der Vorgesetzten den Wohnsitz wechseln müssen, haben
-Anspruch auf eine Umzugsentschädigung.
 
-30
+29
 
 Staatspersonal – G
 
+Art. 101
+
 122.70.1
 
+Spesenentschädigung
+
+Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine
+angemessene Entschädigung für notwendige Auslagen in Zusammenhang
+mit der Ausübung ihrer Funktion, namentlich für Dienstfahrten.
+Art. 102
+
+Umzugsentschädigung
+
+Mitarbeiterinnen und Mitarbeiter, die aus dienstlichen Gründen auf
+Weisung der Vorgesetzten den Wohnsitz wechseln müssen, haben
+Anspruch auf eine Umzugsentschädigung.
 10. ABSCHNITT
 Arbeitgeberbeiträge an die Sozialversicherungen
 Art. 103
@@ -1444,13 +1522,23 @@ h) die Alters-, Invaliden- und Hinterlassenenrenten des Staatspersonals.
 2 Die Arbeitgeberbeiträge werden durch die entsprechende eidgenössische
 und kantonale Gesetzgebung geregelt.
 11. ABSCHNITT
-Verrechnung, Abtretung, Verjährung und Rückforderung nicht
-geschuldeter Beträge
+Verrechnung, Abtretung, Verjährung und Rückforderung nicht geschuldeter
+Beträge
 Art. 104 Verrechnung
 Das Gehalt, die Zulagen und die Prämien können mit den Beträgen
 verrechnet werden, die die Mitarbeiterinnen und Mitarbeiter dem Staat im
 Rahmen des Dienstverhältnisses schulden.
-Art. 105 Abtretung
+
+30
+
+Staatspersonal – G
+
+Art. 105
+
+122.70.1
+
+Abtretung
+
 Der Anspruch auf Gehalt und auf Zulagen kann nur soweit abgetreten oder
 verpfändet werden, als er eine familienrechtliche Unterhalts- oder
 Unterstützungspflicht sichert und nach dem Bundesgesetz über
@@ -1458,12 +1546,6 @@ Schuldbetreibung und Konkurs pfändbar ist.
 Art. 106 Verjährung
 Die Forderung auf Auszahlung von Gehalt, Zulagen und Entschädigungen
 verjährt 5 Jahre nach ihrer Fälligkeit.
-31
-
-Staatspersonal – G
-
-122.70.1
-
 Art. 107 Rückforderung nicht geschuldeter Beträge
 1 Hat eine Mitarbeiterin oder ein Mitarbeiter ein Gehalt, eine Zulage oder
 eine Entschädigung erhalten, die ihr oder ihm nicht oder nur teilweise
@@ -1482,10 +1564,20 @@ Gesetzgebung über die Unfallversicherung.
 2 Der Anteil der Prämien für Berufsrisiken geht zu Lasten des Staates.
 3 Der Staat kann den Prämienanteil für Nichtberufsunfälle ganz oder
 teilweise übernehmen.
-Art. 109 Krankenversicherung
+Art. 109
+
+Krankenversicherung
+
 Die Mitarbeiterinnen und Mitarbeiter müssen sich gemäss der
 Gesetzgebung über die Krankenversicherung für die Krankenpflege bei
 Nichtberufskrankheiten versichern.
+
+31
+
+Staatspersonal – G
+
+122.70.1
+
 Art. 110
 
 Erwerbsausfallversicherung
@@ -1497,19 +1589,15 @@ Versicherung ; der Beitrag verringert sich mit zunehmender Anzahl
 Dienstjahre.
 3 Mitarbeiterinnen und Mitarbeiter, die für eine befristete Dauer angestellt
 sind, haben einen geringeren Gehaltsanspruch als in Absatz 1 vorgesehen.
-
-32
-
-Staatspersonal – G
-
-122.70.1
-
 4 Die Versicherungsbedingungen sowie die Höhe der Deckung der für eine
-
 befristete Dauer angestellten Mitarbeiterinnen und Mitarbeiter werden in
 den Ausführungsbestimmungen geregelt.
-Art. 111 b) Militär- oder Zivildienst
+Art. 111
+
+b) Militär- oder Zivildienst
+
 1 Bei Abwesenheit wegen Militärdienst, Zivil- oder Zivilschutzdienst haben
+
 die Mitarbeiterinnen und Mitarbeiter Anspruch auf die Auszahlung des
 vollen Gehalts während einem Monat.
 2 Die Mitarbeiterinnen und Mitarbeiter, die länger als in Absatz 1
@@ -1517,20 +1605,37 @@ vorgesehen obligatorischen Dienst leisten, haben Anspruch auf 90 % des
 Gehalts, wenn sie verheiratet sind, in einer eingetragenen Partnerschaft
 leben oder Familienunterhaltspflichten haben, und auf 70 % des Gehalts,
 wenn sie ledig sind und keine Familienunterhaltspflichten haben.
-3 Die Entschädigungen der Erwerbsersatzordnung fallen bis zum Betrag
-des geschuldeten Gehalts dem Staat zu.
+3 Die Entschädigungen der Erwerbsersatzordnung fallen bis zum Betrag des
+geschuldeten Gehalts dem Staat zu.
 4 Der Aktivdienst bleibt vorbehalten.
-Art. 112 Schwangerschaft
+Art. 112
+
+Schwangerschaft
+
 1 Die schwangere Mitarbeiterin kann auf blosse Mitteilung hin der Arbeit
+
 fernbleiben.
 2 Das Fernbleiben aus Gründen der Schwangerschaft ist dem Fernbleiben
-wegen Krankheit gleichgesetzt, wenn es auf medizinischen Gründen
-beruht, die von einem Arzt bestätigt werden. Ansonsten gilt es als
-unbezahlter Urlaub.
-Art. 113 Mutterschaft
-1 Bei Mutterschaft hat die Mitarbeiterin Anspruch auf 16 Wochen
-bezahlten Urlaub.
-2 Für eine Mitarbeiterin im ersten Dienstjahr, die am Ende ihres
+wegen Krankheit gleichgesetzt, wenn es auf medizinischen Gründen beruht,
+die von einem Arzt bestätigt werden. Ansonsten gilt es als unbezahlter
+Urlaub.
+Art. 113
+
+Mutterschaft
+
+1 Bei Mutterschaft hat die Mitarbeiterin Anspruch auf 16 Wochen bezahlten
+
+Urlaub.
+
+32
+
+Staatspersonal – G
+
+122.70.1
+
+2
+
+Für eine Mitarbeiterin im ersten Dienstjahr, die am Ende ihres
 Mutterschaftsurlaubs ihre Arbeitstätigkeit nicht wieder aufnimmt, beträgt
 der bezahlte Mutterschaftsurlaub jedoch 12 Wochen.
 3
@@ -1541,16 +1646,12 @@ Art. 114 Adoption
 bezahlten Urlaub.
 2 Der Mitarbeiter hat Anspruch auf einen bezahlten Urlaub von bis zu 4
 Wochen, wenn es die zur Aufnahme des Kindes nötigen Schritte erfordern.
-33
-
-Staatspersonal – G
-
-122.70.1
-
 Art. 114a Vaterschaft
 1 Bei der Geburt seines Kindes hat der Mitarbeiter Anspruch auf bezahlten
+
 Vaterschaftsurlaub von fünf Arbeitstagen.
 2 Der Staatsrat regelt die Einzelheiten für die Gewährung dieses bezahlten
+
 Urlaubs.
 Art. 115
 
@@ -1567,42 +1668,45 @@ die Spezialgesetzgebung, insbesondere das Gesetz über die Pensionskasse
 des Staatspersonals geregelt.
 10. KAPITEL
 Ferien und Urlaub
-Art. 117 Ferien
+Art. 117
+
+Ferien
+
+1
+
 Die Feriendauer beträgt mindestens 4 Wochen. Sie kann je nach
 Personalkategorie und Alter der Mitarbeiterin oder des Mitarbeiters
 unterschiedlich sein.
 2 Die Feriendauer sowie die Regeln für eine Kürzung der Feriendauer bei
 Abwesenheit der Mitarbeiterinnen und Mitarbeiter werden in den
 Ausführungsbestimmungen geregelt.
-1
 
-Art. 118
-
-Bezahlter Urlaub
-a) Im Allgemeinen
-1 Die Mitarbeiterinnen und Mitarbeiter haben für die Ausübung
-gesetzlicher Verpflichtungen oder für besondere Ereignisse Anspruch auf
-bezahlten Kurzurlaub.
-2 Den Mitarbeiterinnen und Mitarbeitern kann auch längerer bezahlter
-Urlaub gewährt werden, und zwar für eine Ausbildung, eine Aufgabe von
-allgemeinem Interesse oder aus anderen triftigen Gründen.
-
-34
+33
 
 Staatspersonal – G
 
 122.70.1
 
-Art. 119 b) Öffentliche Ämter
-1 Die Mitarbeiterinnen und Mitarbeiter haben für die Ausübung eines
-gemäss
-eidgenössischer
-und
-kantonaler
-Gesetzgebung
-nicht
-obligatorischen öffentlichen Amtes Anspruch auf höchstens 15 Arbeitstage
-bezahlten Urlaub pro Jahr.
+Art. 118
+
+Bezahlter Urlaub
+a) Im Allgemeinen
+1 Die Mitarbeiterinnen und Mitarbeiter haben für die Ausübung gesetzlicher
+Verpflichtungen oder für besondere Ereignisse Anspruch auf bezahlten
+Kurzurlaub.
+2 Den Mitarbeiterinnen und Mitarbeitern kann auch längerer bezahlter
+Urlaub gewährt werden, und zwar für eine Ausbildung, eine Aufgabe von
+allgemeinem Interesse oder aus anderen triftigen Gründen.
+Art. 119
+
+b) Öffentliche Ämter
+
+1
+
+Die Mitarbeiterinnen und Mitarbeiter haben für die Ausübung eines
+gemäss eidgenössischer und kantonaler Gesetzgebung nicht obligatorischen
+öffentlichen Amtes Anspruch auf höchstens 15 Arbeitstage bezahlten
+Urlaub pro Jahr.
 2 Die Ausübung eines öffentlichen Amtes bedarf der Bewilligung. Diese
 kann nur dann verweigert werden, wenn das Amt mit der beim Staat
 ausgeübten Funktion nicht vereinbar ist. Um die Bewilligung muss
@@ -1615,7 +1719,10 @@ oder als unbezahlter Urlaub behandelt. Ist mit einer regelmässig über die
 Dauer des bezahlten Urlaubs hinausgehenden Abwesenheit zu rechnen, so
 kann eine Verringerung des Beschäftigungsgrads oder die Versetzung
 angeordnet werden.
-Art. 120 Unbezahlter Urlaub
+Art. 120
+
+Unbezahlter Urlaub
+
 Den Mitarbeiterinnen und Mitarbeitern kann aus den in den Artikeln 118
 und 119 aufgeführten Gründen auch unbezahlter Urlaub gewährt werden.
 11. KAPITEL
@@ -1624,21 +1731,30 @@ Art. 121 Recht auf berufliche Weiterbildung
 1 Soweit es der Dienstbetrieb erlaubt, haben die Mitarbeiterinnen und
 Mitarbeiter zusätzlich zu den obligatorischen Ausbildungsprogrammen
 nach Artikel 73 das Recht auf berufliche Weiterbildung.
-2 Die Modalitäten der freiwilligen beruflichen Weiterbildung sind
-Gegenstand einer Vereinbarung zwischen dem Staat und den betroffenen
-Mitarbeiterinnen und Mitarbeitern.
-Art. 122 Vereinsrecht
-Das Vereinsrecht ist den Mitarbeiterinnen und Mitarbeitern im Rahmen der
-Bundesverfassung gewährleistet.
 
-35
+34
 
 Staatspersonal – G
 
 122.70.1
 
-Art. 123 Recht auf Konsultation und Information
+2
+
+Die Modalitäten der freiwilligen beruflichen Weiterbildung sind
+Gegenstand einer Vereinbarung zwischen dem Staat und den betroffenen
+Mitarbeiterinnen und Mitarbeitern.
+Art. 122
+
+Vereinsrecht
+
+Das Vereinsrecht ist den Mitarbeiterinnen und Mitarbeitern im Rahmen der
+Bundesverfassung gewährleistet.
+Art. 123
+
+Recht auf Konsultation und Information
+
 1 Das Personal hat das Recht, zu Entwürfen von Gesetzesbestimmungen
+
 und von allgemein verbindlichen Entscheiden, die das Personal betreffen,
 im Voraus konsultiert und darüber informiert zu werden.
 2 Das Personal wird über die Direktionen, die Anstalten und die
@@ -1648,24 +1764,39 @@ beträgt mindestens 2 Monate. Für periodische Massnahmen, die sich zum
 Beispiel aus der Anwendung von Artikel 81 ergeben, kann die
 Vernehmlassung jedoch auch mündlich und in einer kürzeren Frist
 erfolgen.
-Art. 124 Schutz der Personaldaten
-1 Die staatlichen Organe dürfen die Personendaten von Mitarbeiterinnen
-und Mitarbeitern nur insofern bearbeiten, als dies für die Begründung oder
-die Verwaltung des Dienstverhältnisses nötig ist.
+Art. 124
+
+Schutz der Personaldaten
+
+1 Die staatlichen Organe dürfen die Personendaten, die zur Verwaltung der
+
+Personaldossiers und zur Verwaltung der Gehälter erforderlich sind, nur für
+die Begründung und die Verwaltung des Dienstverhältnisses bearbeiten.
 2 Die Gesetzgebung über den Datenschutz ist anwendbar.
 Art. 125 Beurteilungsgespräch
-Unabhängig von der Periodizität der Personalbeurteilung gemäss Artikel
-22 können die Mitarbeiterin oder der Mitarbeiter mindestens einmal
-jährlich ein Beurteilungsgespräch verlangen, das ihre Leistungen, ihr
-Verhalten und ihre Fähigkeiten zum Inhalt hat.
-Art. 126 Dienstzeugnis
+Unabhängig von der Periodizität der Personalbeurteilung gemäss Artikel 22
+können die Mitarbeiterin oder der Mitarbeiter mindestens einmal jährlich
+ein Beurteilungsgespräch verlangen, das ihre Leistungen, ihr Verhalten und
+ihre Fähigkeiten zum Inhalt hat.
+Art. 126
+
+Dienstzeugnis
+
 1 Die Mitarbeiterinnen und Mitarbeiter können von der Anstellungsbehörde
+
 jederzeit ein Dienstzeugnis verlangen, das über Art und Dauer des
 Dienstverhältnisses sowie über die Qualität ihrer Leistungen, ihr Verhalten
 und ihre Fähigkeiten Auskunft gibt.
 2 Auf ausdrückliches Verlangen der Mitarbeiterin oder des Mitarbeiters
 enthält das Dienstzeugnis nur Angaben über Art und Dauer des
 Dienstverhältnisses.
+
+35
+
+Staatspersonal – G
+
+122.70.1
+
 Art. 127
 
 Schutz gegen ungerechtfertigte Drohungen und Angriffe sowie
@@ -1678,15 +1809,7 @@ ihrer
 Funktion
 vermutlich
 ungerechtfertigten Drohungen und Angriffen ausgesetzt sind.
-36
-
-Staatspersonal – G
-
-122.70.1
-
-2 Wird
-
-gegen Mitarbeiterinnen und Mitarbeiter wegen einer strafbaren
+2 Wird gegen Mitarbeiterinnen und Mitarbeiter wegen einer strafbaren
 Handlung, die sie in Ausübung ihrer Funktion Dritten gegenüber begangen
 haben sollen, Strafklage oder Anzeige erhoben, so gewährt ihnen der Staat
 auf Verlangen Rechtsschutz. Dasselbe gilt, wenn eine Mitarbeiterin oder
@@ -1698,8 +1821,12 @@ werden ihnen die Kosten dieses Rechtsschutzes auferlegt, sofern sie ihre
 Dienstpflichten vorsätzlich oder grobfahrlässig verletzt haben.
 12. KAPITEL
 Berufsverbände und Gewerkschaften
-Art. 128 Anerkannte Sozialpartner
+Art. 128
+
+Anerkannte Sozialpartner
+
 1 Im Rahmen des in Artikel 123 vorgesehenen Rechts auf Konsultation und
+
 Information über die Personalverbände anerkennt der Staatsrat den
 Dachverband des Personals öffentlicher Dienste des Kantons Freiburg, die
 Vereinigung der Magistraten und höheren Beamten der Kantonsverwaltung
@@ -1708,29 +1835,33 @@ Freiburg sowie die Berufsverbände und Gewerkschaften als Partner.
 allgemein verbindliche Geschäfte zu unterbreiten, die einer Verhandlung
 mit dem Personal bedürfen.
 Art. 128a Freiwilliger Unterstützungsbeitrag
-1 Die mit unbefristetem Vertrag angestellten Mitarbeiterinnen und
+1
+
+Die mit unbefristetem Vertrag angestellten Mitarbeiterinnen und
 Mitarbeiter entrichten einen freiwilligen jährlichen Unterstützungsbeitrag
 zugunsten des Dachverbands des Personals öffentlicher Dienste des
 Kantons Freiburg.
-2 Mit diesem Beitrag wird ein Teil der Verwaltungskosten des im Sinne
-von Artikel 128 als Sozialpartner anerkannten Dachverbands finanziert.
+2 Mit diesem Beitrag wird ein Teil der Verwaltungskosten des im Sinne von
+Artikel 128 als Sozialpartner anerkannten Dachverbands finanziert.
 3 Der Beitrag wird automatisch vom Gehalt abgezogen. Das Einverständnis
 der Mitarbeiterin oder des Mitarbeiters wird vorausgesetzt, sofern diese
 oder dieser die Beitragszahlung nicht ausdrücklich ablehnt.
-4 Die Beitragshöhe und die Zahlungsart sowie die Form der
-Ablehnungserklärung und die Frist für die Einreichung werden in den
-Ausführungsbestimmungen geregelt.
-
-37
+36
 
 Staatspersonal – G
 
 122.70.1
 
+4
+
+Die Beitragshöhe und die Zahlungsart sowie die Form der
+Ablehnungserklärung und die Frist für die Einreichung werden in den
+Ausführungsbestimmungen geregelt.
 13. KAPITEL
 Administrativuntersuchung
+
 Art. 129
-1 Im Falle einer Administrativuntersuchung über den Betrieb einer
+Im Falle einer Administrativuntersuchung über den Betrieb einer
 Verwaltungseinheit sind die Mitarbeiterinnen und Mitarbeiter verpflichtet,
 die Untersuchung durch Zeugenaussagen und Beibringen aller nötigen
 Beweismittel zu unterstützen.
@@ -1746,10 +1877,17 @@ verwendet werden. Falls nötig, werden sie im Rahmen des gegen die
 Mitarbeiterinnen und Mitarbeiter eingeleiteten Verfahrens, das den
 Bestimmungen des Gesetzes über die Verwaltungsrechtspflege untersteht,
 nochmals eingeholt.
+1
+
 14. KAPITEL
 Verfahren und Rechtsmittel
-Art. 130 Verfahren bei Persönlichkeitsverletzung
-1 Der Staatsrat ergreift die nötigen Massnahmen zur Vorbeugung,
+Art. 130
+
+Verfahren bei Persönlichkeitsverletzung
+
+1
+
+Der Staatsrat ergreift die nötigen Massnahmen zur Vorbeugung,
 Feststellung
 und
 Beendigung
@@ -1760,17 +1898,19 @@ der anderen Mitarbeiterinnen und Mitarbeiter bei der Arbeit oder am
 Arbeitsplatz.
 2 In den Ausführungsbestimmungen wird ein informelles Beschwerde- und
 Schlichtungsverfahren eingeführt.
-Art. 131 Verfahren zur Wiedererwägung der Personalbeurteilung
+Art. 131
+
+Verfahren zur Wiedererwägung der Personalbeurteilung
+
 Der Staatsrat erlässt Vorschriften über die Wiedererwägung der
 Personalbeurteilung einer Mitarbeiterin oder eines Mitarbeiters durch die
-vorgesetzte Behörde. Er kann die Dienstchefinnen oder -chefs und die
-
-38
+37
 
 Staatspersonal – G
 
 122.70.1
 
+vorgesetzte Behörde. Er kann die Dienstchefinnen oder -chefs und die
 Direktorinnen oder Direktoren der Anstalten als letzte Stufe zur
 Behandlung von Wiedererwägungsgesuchen bezeichnen.
 Art. 132
@@ -1779,16 +1919,20 @@ Beschwerde
 a) Gegenstand
 1 Jeder Entscheid im Sinne von Artikel 4 VRG, den eine Behörde in
 Anwendung dieses Gesetzes über eine Mitarbeiterin oder einen Mitarbeiter
-fällt, kann mit einer Beschwerde an die jeweils vorgesetzte Behörde, bis
-hin zum Staatsrat, angefochten werden.
-2 Die erstinstanzlichen Entscheide und Beschwerdeentscheide des
-Staatsrats können mit einer Beschwerde an das Kantonsgericht
-angefochten werden.
+fällt, kann mit einer Beschwerde an die jeweils vorgesetzte Behörde, bis hin
+zum Staatsrat, angefochten werden.
+2 Die erstinstanzlichen Entscheide und Beschwerdeentscheide des Staatsrats
+können mit einer Beschwerde an das Kantonsgericht angefochten werden.
 3 Entscheide, die eine Personalbeurteilung betreffen, können jedoch nicht
 selbständig Gegenstand einer Beschwerde sein.
 4 Die Spezialgesetze bleiben vorbehalten.
-Art. 133 b) Verfahren
-1 Das Beschwerdeverfahren richtet sich nach dem Gesetz über die
+Art. 133
+
+b) Verfahren
+
+1
+
+Das Beschwerdeverfahren richtet sich nach dem Gesetz über die
 Verwaltungsrechtspflege; vorbehalten bleiben die folgenden Absätze.
 2
 Die Beschwerde hat keine aufschiebende Wirkung. Die
@@ -1801,30 +1945,43 @@ wenn sie mutwillig, missbräuchlich oder leichtfertig ein Verfahren
 eingeleitet haben.
 15. KAPITEL
 Schluss- und Übergangsbestimmungen
-Art. 134 Übergang vom alten zum neuen Dienstverhältnis
-1 Bis
-zum Ablauf der in der Anstellungsverfügung oder im
+Art. 134
+
+Übergang vom alten zum neuen Dienstverhältnis
+
+1
+
+Bis zum Ablauf der in der Anstellungsverfügung oder im
 Anstellungsvertrag festgesetzten Probezeit bleibt das alte Gesetz auf die
 Mitarbeiterinnen und Mitarbeiter anwendbar.
 2 Nach Ablauf der Probezeit nach altem Recht unterstehen die
 Mitarbeiterinnen und Mitarbeiter der in Artikel 31 vorgesehenen
+einjährigen Probezeit. Die bereits nach altem Recht geleistete Probezeit
+wird dabei angerechnet.
 
-39
+38
 
 Staatspersonal – G
 
 122.70.1
 
-einjährigen Probezeit. Die bereits nach altem Recht geleistete Probezeit
-wird dabei angerechnet.
 3 Ernennung und Bestätigung werden nach dem Inkrafttreten des Gesetzes
+
 hinfällig.
-Art. 135 Administrativ- und Disziplinarverfahren
-1 Administrativ- und Disziplinarverfahren, die beim Inkrafttreten des
+Art. 135
+
+Administrativ- und Disziplinarverfahren
+
+1
+
+Administrativ- und Disziplinarverfahren, die beim Inkrafttreten des
 Gesetzes hängig sind, werden nach dem alten Gesetz weitergeführt.
 2 Entscheide, die im Rahmen dieser Verfahren gefällt werden, behalten ihre
 Wirkung nach dem alten Gesetz.
-Art. 136 Besitzstand des Funktionsgehalts
+Art. 136
+
+Besitzstand des Funktionsgehalts
+
 Beim Übergang vom alten zum neuen Gesetz muss beim Funktionsgehalt
 der Besitzstand zum Zeitpunkt des Inkrafttretens des neuen Gesetzes
 gewahrt werden.
@@ -1837,8 +1994,12 @@ Gehälter an die Reallohnentwicklung, die gemäss Artikel 81 beschlossen
 werden, in die Gehaltsskalen integriert werden. Die erste Anpassung, bei
 der ein Teil der Treueprämie integriert wird, erfolgt bei Inkrafttreten des
 Gesetzes.
-Art. 138 Gehaltsanspruch
+Art. 138
+
+Gehaltsanspruch
+
 1 Der Staatsrat erlässt die nötigen Übergangsbestimmungen für diejenigen
+
 Mitarbeiterinnen und Mitarbeiter, die bei Inkrafttreten dieses Gesetzes
 einen Gehaltsanspruch wegen Krankheit, Unfall, Schwangerschaft,
 Mutterschaft oder Militärdienst haben.
@@ -1855,13 +2016,6 @@ wird
 aufgehoben,
 die
 Übergangsbestimmungen dieses Gesetzes bleiben vorbehalten.
-
-40
-
-Staatspersonal – G
-
-122.70.1
-
 Art. 140 b) Gesetz über die Besoldung des Staatspersonals
 Das Gesetz vom 26. Februar 1987 über die Besoldungen des
 Staatspersonals
@@ -1871,16 +2025,33 @@ wird
 aufgehoben,
 die
 Übergangsbestimmungen dieses Gesetzes bleiben vorbehalten.
-Art. 141 c) Gesetz über die Pensionskasse des Staatspersonals
+39
+
+Staatspersonal – G
+
+Art. 141
+
+122.70.1
+
+c) Gesetz über die Pensionskasse des Staatspersonals
+
 Das Gesetz vom 29. September 1993 über die Pensionskasse des
 Staatspersonals (PKG, SGF 122.73.1) wird wie folgt geändert:
 ...
-Art. 142 d) Andere Gesetze
+Art. 142
+
+d) Andere Gesetze
+
 Die mit Inkrafttreten dieses Gesetzes erforderlichen Änderungen anderer
 Gesetze und Reglemente erfolgen in einem Gesetz und in einem
 Anpassungsbeschluss.
-Art. 143 Inkrafttreten
-1 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
+Art. 143
+
+Inkrafttreten
+
+1
+
+Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 2 Er kann gewisse Bestimmungen auch später in Kraft setzen.
 1) Datum
@@ -1890,4 +2061,4 @@ Artikel 48 Abs. 2, 78–90, 96–107, 110, 136–138 und 140, die am 1. Januar
 2004 in Kraft getreten sind (V 3.11.2003). Das Datum des Inkrafttretens der
 Artikel 92–94 wird zu einem späteren Zeitpunkt festgelegt.
 
-41
+40
