@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.211"
 title: "Pflegeverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/4782/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/4785/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1322"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 301.211
 
 Pflegeverordnung (PflV)
-Vom 14. November 2007 (Stand 1. Januar 2008)
+Vom 14. November 2007 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 Abs. 3, 19 Abs. 3 und 24 des Pflegegesetzes (PflG) vom
@@ -21,6 +21,8 @@ Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im
 Kanton Aargau (Ergänzungsleistungsgesetz Aargau, ELG-AG) vom 26. Juni
 2007 2),
 beschliesst:
+§ 1
+
 Bewilligungspflicht für stationäre
 Pflegeeinrichtungen; Bewilligungsvoraussetzungen
 1
@@ -28,9 +30,10 @@ Die Heimleitung muss über eine abgeschlossene Ausbildung als Heimleiterin
 beziehungsweise Heimleiter oder eine vergleichbare Ausbildung sowie über
 Führungserfahrung und einen guten Leumund verfügen.
 2
-Die Pflegedienstleitung muss über eine abgeschlossene und durch das
-Schweizerische Rote Kreuz anerkannte Ausbildung in Gesundheits- und
-Krankenpflege sowie über Führungserfahrung und einen guten Leumund verfügen.
+Die Pflegedienstleitung muss über eine abgeschlossene und vom Bundesamt für
+Berufsbildung und Technologie (BBT) beziehungsweise vom Schweizerischen
+Roten Kreuz anerkannte Diplom-Ausbildung in Pflege sowie über
+Führungserfahrung und einen guten Leumund verfügen. 3)
 3
 Die Stellvertretung der Pflegedienstleitung muss über die in Absatz 2 genannte
 Ausbildung verfügen.
@@ -44,13 +47,13 @@ Das Gebäude und die Ausstattung müssen derart sein, dass eine einwandfreie
 Pflege und Betreuung jederzeit gewährleistet ist.
 6
 Die bau-, feuer- und lebensmittelpolizeilichen Anforderungen müssen erfüllt sein.
-§ 1
-
 1)
 2)
+3)
 
 SAR 301.200
 SAR 831.300
+Fassung vom 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-32)
 
 AGS 2007 S. 504
 
@@ -149,17 +152,34 @@ Pflegeheimliste
 Das Gesuch um Aufnahme auf die Pflegeheimliste ist, soweit möglich zusammen
 mit dem Gesuch gemäss § 3, schriftlich dem Departement Gesundheit und Soziales
 einzureichen und muss folgende Angaben und Unterlagen enthalten:
-a)
-Angaben zur Bedarfssituation im Einzugsgebiet der stationären
-Pflegeeinrichtung,
-b)
-Bezeichnung der Gemeinden, welche nach Auffassung der stationären
-Pflegeeinrichtung zu deren Einzugsgebiet gehören.
-
+a) 1) Stellungnahmen
+der
+Standortgemeinde
+und
+der
+zuständigen
+Regionalplanungsgruppe hinsichtlich der Bedarfssituation,
+b) 1) bei Neubau- oder Erweiterungsbauprojekten Angaben über den Zeitpunkt der
+voraussichtlichen Inbetriebnahme.
+2
+Das Departement Gesundheit und Soziales beurteilt den Bedarf auf einen
+Planungshorizont von in der Regel 10 Jahren. 2)
+3
+Bei geplanten Erweiterungs- oder Neubauprojekten kann das Departement
+Gesundheit und Soziales einer Trägerschaft die Aufnahme auf der Pflegeheimliste
+mit einer gewissen Bettenzahl provisorisch zusichern. Die Trägerschaft hat das
+Departement Gesundheit und Soziales gemäss Vereinbarung über Projektstand und
+Projektverlauf schriftlich zu informieren. 2)
+4
+Bestehen Anzeichen, dass das Projekt nicht oder nur mit erheblicher Verzögerung
+realisiert wird, oder unterbleibt die Information gemäss Absatz 3, trifft das
+Departement Gesundheit und Soziales die geeigneten Massnahmen. Insbesondere
+kann es auch die provisorische Zusicherung widerrufen. 2)
 1
 
 § 6
 Qualitätssicherung
+1
 Das Departement Gesundheit und Soziales setzt für die Sicherstellung der
 Qualitäts- und Leistungsfähigkeit im ambulanten und im stationären Bereich je eine
 aus Vertretungen des Kantons und der Leistungserbringer paritätisch
@@ -171,15 +191,24 @@ Vorgaben der Steuerungsgruppe erstelltes Qualitäts-Reporting einzureichen.
 3
 Die Leistungserbringer sind verpflichtet, sich auf ihre Kosten und gemäss den
 Vorgaben der Steuerungsgruppe extern auditieren zu lassen.
+
+1)
+2)
+
+Fassung vom 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-32)
+Eingefügt am 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-32)
+
+3
+
+301.211
 4
+
 Das Departement Gesundheit und Soziales sorgt für eine standardisierte
 Auswertung des Qualitäts-Reportings und der Audits. Es kann damit Dritte
 beauftragen.
 5
 Den Leistungserbringern wird in geeigneter Form Kenntnis von der Auswertung
 gegeben.
-1
-
 § 7
 Forum für Altersfragen
 Das Forum für Altersfragen umfasst maximal 20 Mitglieder.
@@ -188,12 +217,8 @@ Bei der Zusammensetzung ist eine ausgewogene Vertretung der Regionen zu
 gewährleisten.
 1
 
-3
-
-301.211
 § 8
 Hilfe und Pflege zu Hause; Grundsätze
-1
 Die Gemeinden richten das Angebot im Bereich Hilfe und Pflege zu Hause darauf
 aus, Personen aller Altersgruppen, die Hilfe und/oder Pflege benötigen, das
 Verbleiben zu Hause zu ermöglichen, solange es für sie und ihr persönliches Umfeld
@@ -204,6 +229,8 @@ Akutsituationen.
 3
 Das Angebot muss im Weiteren die spezialisierten Pflegeangebote der
 Kinderspitex und der ambulanten Onkologiepflege umfassen.
+1
+
 § 9
 Inhaltliches Mindestangebot
 1
@@ -237,9 +264,14 @@ erforderlich ist.
 Leistungen der Pflege zu Hause sind anzubieten
 a)
 tagsüber an allen Wochentagen,
-b)
-abends und nachts ausschliesslich bei bestehenden Betreuungsverhältnissen.
 1
+
+4
+
+301.211
+b)
+
+abends und nachts ausschliesslich bei bestehenden Betreuungsverhältnissen.
 
 § 11
 Anerkannte Tagestaxen gemäss § 2 Abs. 1 lit. a Ziff. 1 ELG-AG
@@ -249,12 +281,8 @@ ELG–AG als Ausgabe eine Tagestaxe von maximal Fr. 150.– anerkannt.
 
 1
 
-4
-
-301.211
 § 12
 Auskunftspflicht
-1
 Die ambulanten und stationären Leistungserbringer reichen dem Departement
 Gesundheit und Soziales bis Ende März die Somed-Statistik beziehungsweise die
 Spitex-Statistik ein, soweit diese nicht direkt von den eidgenössischen oder
@@ -266,6 +294,8 @@ Das Departement Gesundheit und Soziales stellt den Gemeinden die für deren
 Aufgabenerfüllung erforderlichen Daten in geeigneter Form zur Verfügung.
 Vorbehalten bleibt die in Leistungsvereinbarungen getroffenen Abmachungen über
 die Auskunftspflicht der Leistungserbringer gegenüber den Gemeinden.
+1
+
 § 13
 Übergangsrecht
 Die Gemeinden sorgen für die Erstellung der Planung gemäss § 11 Abs. 1 PflG bis
@@ -286,11 +316,31 @@ die Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom 20. März
 1972 1).
 1
 
+§ 13a 2) Übergangsrecht zur Änderung vom 17. November 2010
+1
+Für die im Zeitpunkt des Inkrafttretens der Änderung vom 17. November 2010
+bewilligten Pflegedienstleitungen ist § 1 Abs. 2 nicht anwendbar. Bei einem
+späteren Wechsel der Pflegedienstleitung muss § 1 Abs. 2 jedoch vollständig erfüllt
+sein.
+1)
+2)
+
+AGS Bd. 8 S. 93; aufgehoben (AGS 2007 S. 510)
+Eingefügt am 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-32)
+
+5
+
+301.211
+2
+
+§ 5 gilt für alle Gesuche, die nach dem Inkrafttreten der Änderung vom
+17. November 2010 eingereicht werden.
 § 14
 Publikation und Inkrafttreten
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. Januar 2008 in Kraft.
+
+1
 
 Aarau, 14. November 2007
 
@@ -300,8 +350,4 @@ HASLER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
-
-AGS Bd. 8 S. 93; aufgehoben (AGS 2007 S. 510)
-
-5
+6
