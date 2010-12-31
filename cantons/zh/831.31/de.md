@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.31"
 title: "Zusatzleistungsverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/831.31-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/831.31-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22508"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -193,7 +193,9 @@ Bei Mehrpersonenhaushalten wird der rechnerische Anspruch auf Beihilfe um denjen
 
 <sup>2</sup> Das Kantonale Sozialamt kann Weisungen über Ausnahmen und zur Anrechenbarkeit von Kosten erlassen.
 
-<sup>3</sup> Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^13] sind die Karenzfristen von Art. 5 ELG[^9] und § 13 ZLG[^2] betreffend die Wohnsitzdauer in der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
+<sup>3</sup> Bei Zuschüssen an in anerkannten Heimen oder Spitälern lebende Personen gemäss Art. 10 Abs. 2 ELG[^9] sind die Karenzfrist von § 13 ZLG[^2] betreffend die Wohnsitzdauer im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.[^13]
+
+<sup>4</sup> Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^14] sind die Karenzfristen von Art. 5 ELG[^9] und § 13 ZLG[^2] betreffend die Wohnsitzdauer in der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
 
 ###### § 21 Verzicht auf Einkommen und Vermögen
 
@@ -209,7 +211,7 @@ Die Rückerstattung von Zuschüssen richtet sich nach den Bestimmungen für die 
 
 <sup>1</sup> Die Gemeinden melden dem Kantonalen Sozialamt auf den von ihm festgesetzten Zeitpunkt die zur Beitragsberechnung erforderlichen Angaben.
 
-<sup>2</sup> Das Kantonale Sozialamt setzt die Kostenanteile gemäss §§ 33 Abs. 2 und 34 Abs. 2 ZLG[^2] fest und richtet sie aus.[^14]
+<sup>2</sup> Das Kantonale Sozialamt setzt die Kostenanteile gemäss §§ 33 Abs. 2 und 34 Abs. 2 ZLG[^2] fest und richtet sie aus.[^15]
 
 # F. Schlussbestimmung
 
@@ -229,5 +231,6 @@ Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 [^10]: SR 832.10.
 [^11]: SR 832.102.
 [^12]: SR 831.135.1.
-[^13]: SR 831.26.
-[^14]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^13]: Eingefügt durch RRB vom 18. August 2010 (OS 65, 698; ABl 2010, 1783). In Kraft seit 1. Januar 2011.
+[^14]: SR 831.26.
+[^15]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
