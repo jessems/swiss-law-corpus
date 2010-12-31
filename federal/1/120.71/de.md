@@ -4,8 +4,8 @@ sr: "120.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/738"
 title: "Verordnung vom 24. Oktober 2007 über die Organisation der sicherheitspolitischen Führung des Bundesrats"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sicherheitspolitischen Führung des Bundesrats
 
 120.71
 
-vom 24. Oktober 2007 (Stand am 1. Januar 2010)
+vom 24. Oktober 2007 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 des Bundesgesetzes vom 21. März 19971 über Massnahmen
@@ -120,7 +120,8 @@ d.
 Er koordiniert departementsübergreifende sicherheitspolitische Geschäfte.
 Insbesondere bespricht er departementsübergreifende Anträge von EDA,
 EJPD oder VBS an den Bundesrat zu sicherheitspolitisch relevanten Fragen.
-Der Antrag an den Bundesrat wird von den jeweils primär betroffenen Departementen gestellt.
+Der Antrag an den Bundesrat wird von den jeweils primär betroffenen
+Departementen gestellt.
 
 4 Der oder die Vorsitzende des SiA veranlasst, im Einvernehmen mit den anderen
 
@@ -135,7 +136,7 @@ oder der zuständigen Departementsvorsteherin.
 2
 
 Fassung gemäss Anhang 4 Ziff. II 4 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 
 Organisation der sicherheitspolitischen Führung des Bundesrats
 
@@ -176,7 +177,8 @@ der sicherheitspolitischen Führungsorgane.
 
 d.
 
-Er dient den Bundesbehörden, Kantonen und Dritten als Auskunfts- und Ansprechstelle des Bundes für das Krisenmanagement und stellt die Verbindung mit Partnern im In- und Ausland sicher.
+Er dient den Bundesbehörden, Kantonen und Dritten als Auskunfts- und
+Ansprechstelle des Bundes für das Krisenmanagement und stellt die Verbindung mit Partnern im In- und Ausland sicher.
 
 e.
 
@@ -216,7 +218,7 @@ sicherheitspolitischer Bedeutung und der Beratung des SiA.
 
 6
 
-Aufgehoben gemäss Anhang 4 Ziff. II 4 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, mit Wirkung seit 1. Jan. 2010 (SR 121.1).
+Aufgehoben gemäss Anhang 4 Ziff. II 4 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, mit Wirkung seit 1. Jan. 2010 (AS 2009 6937).
 
 3
 
@@ -319,7 +321,7 @@ auf Teilnahme stellen.
 4
 
 Fassung gemäss Anhang 4 Ziff. II 4 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 
 Organisation der sicherheitspolitischen Führung des Bundesrats
 
@@ -371,7 +373,8 @@ Massnahmen zur Bewältigung der Situation.
 
 a.
 
-Übernahme der Koordination und Führung im Einsatz der Mittel des Bevölkerungsschutzes, wenn mehrere Kantone, das ganze Land oder das benachbarte Ausland in einer Art betroffen sind, die eine übergeordnete Führung erfordert;
+Übernahme der Koordination und Führung im Einsatz der Mittel des Bevölkerungsschutzes, wenn mehrere Kantone, das ganze Land oder das benachbarte Ausland in einer Art betroffen sind, die eine übergeordnete Führung
+erfordert;
 
 b.
 
@@ -382,7 +385,8 @@ c.
 Aufgebot und Einsatz von maximal 2000 Angehörigen der Armee bis maximal 3 Wochen für den Assistenzdienst, beispielsweise für die Kontrolle und
 den Schutz des Luftraums, die Unterstützung des Grenzwachtkorps, den
 Schutz von Schlüsselräumen und Einrichtungen, das Offenhalten von Transversalen (Strasse, Schiene, Energieträger, Übermittlungsstränge), den Schutz
-eigener Truppen, Personen und besonders schutzwürdiger Sachen, die Unterstützung der Polizei bei Sicherungseinsätzen;
+eigener Truppen, Personen und besonders schutzwürdiger Sachen, die
+Unterstützung der Polizei bei Sicherungseinsätzen;
 
 5
 
@@ -390,11 +394,8 @@ eigener Truppen, Personen und besonders schutzwürdiger Sachen, die Unterstützu
 
 Sicherheit der Eidgenossenschaft
 
-d.
-
-Einsatz der Mittel des Bundes bei erhöhter Radioaktivität gemäss der Verordnung vom 17. Oktober 20078 über die Einsatzorganisation bei erhöhter
-Radioaktivität;
-
+d.8 Einsatz der Mittel des Bundes bei erhöhter Radioaktivität gemäss der Verordnung vom 20. Oktober 20109 über die Organisation von Einsätzen bei
+ABC- und Naturereignissen.
 e.
 
 Anordnungen für die Einschränkung oder das Verbot der Benützung des
@@ -430,9 +431,10 @@ lichkeit, wenn möglich in Absprache mit dem Chef oder der Chefin des VBS.
 wie möglich über die Lage und die getroffenen Entscheide. Über Massnahmen nach
 Artikel 8 Absatz 3 wird im Einvernehmen mit dem Chef oder der Chefin des VBS
 informiert.
-5 Die getroffenen Entscheide werden dem Bundesrat so bald wie möglich zur Ge-
+5 Die
 
-nehmigung unterbreitet.
+getroffenen Entscheide werden dem Bundesrat so bald wie möglich zur
+Genehmigung unterbreitet.
 
 4. Abschnitt: Geschäftsverkehr
 Art. 10
@@ -445,11 +447,13 @@ Sache der zuständigen Verwaltungseinheiten.
 2 Der Stab SiA arbeitet mit den Nachrichtendiensten des Bundes und den übrigen
 
 Nachrichtenlieferanten des Bundes zusammen.
-
 8
+9
 
 6
 
+Fassung gemäss Anhang 2 Ziff. II 1 der ABCN-Einsatzverordnung vom 20. Okt. 2010, in
+Kraft seit 1. Jan. 2011 (AS 2010 5395).
 SR 520.17
 
 Organisation der sicherheitspolitischen Führung des Bundesrats
@@ -462,7 +466,7 @@ Melde- und Auskunftspflicht
 
 Dem Chef oder der Chefin Stab SiA werden alle von ihm oder von ihr verlangten
 Informationen im Bereich der inneren und äusseren Sicherheit mitgeteilt. Vorbehalten bleiben die Bestimmungen über den Quellenschutz von Artikel 99 Absatz 4 des
-Militärgesetzes vom 3. Februar 19959 und Artikel 17 des Bundesgesetzes vom
+Militärgesetzes vom 3. Februar 199510 und Artikel 17 des Bundesgesetzes vom
 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit.
 Art. 12
 
@@ -475,28 +479,26 @@ Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Weisungen vom 5. Juli 200610 über die Organisation der sicherheitspolitischen
+Die Weisungen vom 5. Juli 200611 über die Organisation der sicherheitspolitischen
 Führung des Bundesrats werden aufgehoben.
 Art. 14
 
 Änderung bisherigen Rechts
 
-Die Organisationsverordnung vom 7. März 200311 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport wird wie folgt geändert:
-Art. 6
-…
+…12
 Art. 15
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 2007 in Kraft.
 
-9
 10
 11
+12
 
 SR 510.10
 BBl 2006 6641
-SR 172.214.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Die Änderung kann unter AS 2007 5217 konsultiert werden.
 
 7
 

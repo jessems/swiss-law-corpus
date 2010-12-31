@@ -4,8 +4,8 @@ sr: "120.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/738"
 title: "Ordinanza del 24 ottobre 2007 sull'organizzazione della condotta in materia di politica di sicurezza del Consiglio federale"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di politica di sicurezza del Consiglio federale
 
 120.71
 
-del 24 ottobre 2007 (Stato 1° gennaio 2010)
+del 24 ottobre 2007 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 30 della legge federale del 21 marzo 19971 sulle misure
@@ -82,8 +82,7 @@ Giunta del Consiglio federale in materia di sicurezza
 
 1 La Giunta del Consiglio federale in materia di sicurezza (GSic) è una delegazione
 
-del Consiglio federale giusta l’articolo 23 della legge del 21 marzo 1997
-sull’organizzazione del Governo e dell’Amministrazione.
+del Consiglio federale giusta l’articolo 23 della legge del 21 marzo 1997 sull’organizzazione del Governo e dell’Amministrazione.
 2 Si compone dei capi del Dipartimento federale degli affari esteri (DFAE), del
 
 Dipartimento federale di giustizia e polizia (DFGP) e del Dipartimento federale della
@@ -134,8 +133,8 @@ della GSic. Richiedono l’approvazione del capo del Dipartimento competente.
 
 2
 
-Nuovo testo giusta il n. II 4 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 4 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 
 Organizzazione della condotta in materia
 di politica di sicurezza del Consiglio federale
@@ -144,8 +143,8 @@ Art. 4
 
 120.71
 
-Stato maggiore della Giunta del Consiglio federale in materia di
-sicurezza
+Stato maggiore della Giunta del Consiglio federale in materia
+di sicurezza
 
 1 La GSic dispone di uno stato maggiore (Stato maggiore della GSic) subordinato al
 
@@ -199,7 +198,7 @@ gestisce i segretariati della GSic e dell’ODSic;
 
 h.
 
-...6
+…6
 
 i.
 
@@ -220,8 +219,8 @@ politica di sicurezza e alla consulenza a favore della GSic.
 
 6
 
-Abrogata dal n. II 4 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative
-della Confederazione, con effetto dal 1° gen. 2010 (RS 121.1).
+Abrogata dal n. II 4 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative
+della Confederazione, con effetto dal 1° gen. 2010 (RU 2009 6937).
 
 3
 
@@ -321,8 +320,8 @@ DFAE o dal direttore dell’Ufficio federale di polizia.
 
 4
 
-Nuovo testo giusta il n. II 4 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 4 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 
 Organizzazione della condotta in materia
 di politica di sicurezza del Consiglio federale
@@ -366,10 +365,12 @@ di mezzi della protezione della popolazione o dell’esercito, il capo del DDPS 
 2 Le misure sono discusse preliminarmente in seno alla GSic se il tempo disponibile
 lo consente.
 3 Le misure sono segnatamente:
+
 a.
 
-l’assunzione del coordinamento e della condotta nell’impiego dei mezzi della protezione della popolazione, quando differenti Cantoni, l’intero Paese o
-regioni estere limitrofe sono interessati in misura tale da rendere necessaria
+l’assunzione del coordinamento e della condotta nell’impiego dei mezzi
+della protezione della popolazione, quando differenti Cantoni, l’intero Paese
+o regioni estere limitrofe sono interessati in misura tale da rendere necessaria
 una condotta superiore;
 
 b.
@@ -379,11 +380,10 @@ il coordinamento degli impieghi dell’esercito con gli impieghi di polizia cant
 c.
 
 la chiamata in servizio e l’impiego in servizio d’appoggio di un effettivo
-massimo di 2000 militari per un periodo massimo di 3 settimane, ad esempio
-per controllare e proteggere lo spazio aereo, per appoggiare il Corpo delle
-guardie di confine, per proteggere settori chiave e installazioni, per mantenere aperte le trasversali (strada, ferrovia, vettori energetici, nodi delle comunicazioni), per proteggere le proprie truppe, singole persone e beni degni di
-particolare protezione e per appoggiare la polizia nell’ambito di impieghi di
-sicurezza;
+massimo di 2000 militari per un periodo massimo di tre settimane, ad esempio per controllare e proteggere lo spazio aereo, per appoggiare il Corpo delle guardie di confine, per proteggere settori chiave e installazioni, per mantenere aperte le trasversali (strada, ferrovia, vettori energetici, nodi delle
+comunicazioni), per proteggere le proprie truppe, singole persone e beni
+degni di particolare protezione e per appoggiare la polizia nell’ambito di
+impieghi di sicurezza;
 
 5
 
@@ -391,10 +391,8 @@ sicurezza;
 
 Sicurezza della Confederazione
 
-d.
-
-l’impiego dei mezzi della Confederazione in caso di aumento della radioattività conformemente all’ordinanza del 17 ottobre 20078 concernente l’organizzazione d’intervento in caso di aumento della radioattività;
-
+d.8 l’impiego dei mezzi della Confederazione in caso di aumento della radioattività conformemente all’ordinanza del 20 ottobre 20109 sull’organizzazione
+di interventi in caso di eventi NBC e di catastrofi naturali;
 e.
 
 le disposizioni per limitare o vietare l’utilizzazione dello spazio aereo svizzero;
@@ -447,9 +445,12 @@ rale incombono alle unità amministrative competenti.
 derazione e con gli altri fornitori d’informazioni della Confederazione.
 
 8
+9
 
 6
 
+Nuovo testo giusta il n. II 1 dell’all. 2 all’O del 20 ott. 2010 sugli interventi NBCN,
+in vigore dal 1° gen. 2011 (RU 2010 5395).
 RS 520.17
 
 Organizzazione della condotta in materia
@@ -463,8 +464,7 @@ Obbligo d’annuncio e obbligo di dare informazioni
 
 Al capo dello Stato maggiore della GSic sono comunicate tutte le informazioni che
 questi richiede negli ambiti della sicurezza interna e della sicurezza esterna. Sono
-fatte salve le disposizioni sulla protezione delle fonti di cui all’articolo 99 capoverso 4 della legge militare del 3 febbraio 19959 e all’articolo 17 della legge federale
-del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna.
+fatte salve le disposizioni sulla protezione delle fonti di cui all’articolo 99 capoverso 4 della legge militare del 3 febbraio 199510 e all’articolo 17 della legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna.
 Art. 12
 
 Protezione, sicurezza e tutela del segreto
@@ -477,29 +477,26 @@ Art. 13
 
 Diritto previgente: abrogazione
 
-Le istruzioni del 5 luglio 200610 sull’organizzazione della condotta in materia di
+Le istruzioni del 5 luglio 200611 sull’organizzazione della condotta in materia di
 politica di sicurezza del Consiglio federale sono abrogate.
 Art. 14
 
 Modifica del diritto vigente
 
-L’ordinanza del 7 marzo 200311 sull’organizzazione del Dipartimento federale della
-difesa, della protezione della popolazione e dello sport è modificata come segue:
-Art. 6
-...
+…12
 Art. 15
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° dicembre 2007.
 
-9
 10
 11
+12
 
 RS 510.10
 FF 2006 6123
-RS 172.214.1. La modifica qui appresso é inserita nell’O menzionata.
+La modifica può essere consultata alla RU 2007 5217.
 
 7
 

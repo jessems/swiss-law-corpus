@@ -4,8 +4,8 @@ sr: "120.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/738"
 title: "Ordonnance du 24 octobre 2007 sur l'organisation de la conduite de la politique de sécurité du Conseil fédéral"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de sécurité du Conseil fédéral
 
 120.71
 
-du 24 octobre 2007 (Etat le 1er janvier 2010)
+du 24 octobre 2007 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 30 de la loi fédérale du 21 mars 1997 instituant des mesures visant
@@ -145,8 +145,8 @@ membres de la Délséc. Elles requièrent l’accord du chef du département com
 
 2
 
-Nouvelle teneur selon le ch. II 4 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+Nouvelle teneur selon le ch. II 4 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 
 Organisation de la conduite de la politique de sécurité du Conseil fédéral
 
@@ -189,8 +189,7 @@ décisions des organes de conduite de la politique de sécurité;
 
 d.
 
-il est l’interlocuteur et l’organe d’information de la Confédération, au service des autorités fédérales, des cantons et des tiers, pour la gestion des crises
-et assure la communication avec les partenaires en Suisse et à l’étranger;
+il est l’interlocuteur et l’organe d’information de la Confédération, au service des autorités fédérales, des cantons et des tiers, pour la gestion des crises et assure la communication avec les partenaires en Suisse et à l’étranger;
 
 e.
 
@@ -225,20 +224,23 @@ Ordiséc
 
 politique de sécurité et de conseiller la Délséc.
 2 Il est composé de membres permanents et de membres non permanents.
-3 Les membres permanents sont:
 
-a.
 6
 
-le porte-parole du Conseil fédéral;
-Abrogée par le ch. II 4 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement
-de la Confédération, avec efet au 1er janv. 2010 (RS 121.1).
+Abrogée par le ch. II 4 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement
+de la Confédération, avec efet au 1er janv. 2010 (RO 2009 6937).
 
 3
 
 120.71
 
 Sécurité de la Confédération
+
+3 Les membres permanents sont:
+
+a.
+
+le porte-parole du Conseil fédéral;
 
 b.
 
@@ -322,16 +324,23 @@ président de l’Ordiséc; ils peuvent demander eux-mêmes à y participer.
 7 La présidence alterne en principe chaque année entre le secrétaire d’Etat du DFAE
 
 et le directeur de l’Office fédéral de la police.
-Art. 7
-
-Tâches de l’Ordiséc
-
-L’Ordisec assume les tâches suivantes:
 
 7
 
 4
 
+Nouvelle teneur selon le ch. II 4 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+
+Organisation de la conduite de la politique de sécurité du Conseil fédéral
+
+Art. 7
+
+120.71
+
+Tâches de l’Ordiséc
+
+L’Ordisec assume les tâches suivantes:
 a.
 
 il suit en permanence la situation dans les domaines relevant de la sécurité;
@@ -340,13 +349,6 @@ b.
 
 il analyse et évalue l’éventail de la violence, ainsi que ses évolutions possibles à l’intérieur de la Suisse et dans son environnement stratégique;
 
-Nouvelle teneur selon le ch. II 4 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
-
-Organisation de la conduite de la politique de sécurité du Conseil fédéral
-
-120.71
-
 c.
 
 il assure la détection précoce des nouvelles formes de menace possibles, des
@@ -354,7 +356,9 @@ risques et des dangers, ainsi que l’alerte précoce;
 
 d.
 
-il coordonne et prépare les affaires interdépartementales relevant de la politique de sécurité, élabore des stratégies et des options d’intervention à l’intention de la Délséc et conseille cette dernière.
+il coordonne et prépare les affaires interdépartementales relevant de la
+politique de sécurité, élabore des stratégies et des options d’intervention à
+l’intention de la Délséc et conseille cette dernière.
 
 Section 3
 Maîtrise des situations de crise en cas de menaces et
@@ -373,13 +377,12 @@ du DDPS soumet au Conseil fédéral les mesures propres à maîtriser la situati
 permet.
 3 Les mesures sont notamment les suivantes:
 
-8
-
 a.
 
 prise en charge de la coordination et de la conduite de l’engagement des
 moyens de la protection de la population si plusieurs cantons, la Suisse
-entière ou un territoire étranger limitrophe sont concernés d’une manière telle qu’une conduite à l’échelon supérieur soit nécessaire;
+entière ou un territoire étranger limitrophe sont concernés d’une manière
+telle qu’une conduite à l’échelon supérieur soit nécessaire;
 
 b.
 
@@ -396,12 +399,14 @@ l’énergie, moyens de transmission), la protection des troupes, des personnes
 et des objets particulièrement dignes de protection de même que l’assistance
 à la police lors des engagements de sûreté;
 
-d.
+5
 
-engagement des moyens de la Confédération en cas d’augmentation de la
-radioactivité conformément à l’ordonnance du 17 octobre 2007 relative à
-l’organisation d’intervention en cas d’augmentation de la radioactivité8;
+120.71
 
+Sécurité de la Confédération
+
+d.8 engagement des moyens de la Confédération en cas d’augmentation de la
+radioactivité conformément à l’ordonnance du 20 octobre 2010 sur l’organisation des interventions en cas d’événement ABC et d’événement naturel9;
 e.
 
 ordres concernant les restrictions ou l’interdiction de l’utilisation de l’espace
@@ -410,14 +415,6 @@ aérien suisse;
 f.
 
 information du public.
-
-RS 520.17
-
-5
-
-120.71
-
-Sécurité de la Confédération
 
 4 L’EM Délséc coordonne et intègre les connaissances spécifiques à l’intérieur et à
 
@@ -467,26 +464,29 @@ Conseil fédéral incombent aux unités administratives compétentes.
 2 L’EM Délséc collabore avec les services de renseignements et les autres fournis-
 
 seurs de renseignements de la Confédération.
+
+8
+9
+
+6
+
+Nouvelle teneur selon le ch. II 1 de l'annexe 2 à l'O du 20 oct. 2010 sur les interventions
+ABCN, en vigueur depuis le 1er janv. 2011 (RO 2010 5395).
+RS 520.17
+
+Organisation de la conduite de la politique de sécurité du Conseil fédéral
+
 Art. 11
+
+120.71
 
 Devoir d’annoncer et de renseigner
 
 Le chef de l’EM Délséc doit obtenir toutes les informations qu’il demande dans le
 domaine de la sûreté intérieure et de la sécurité extérieure. Sont réservées les dispositions sur la protection des sources prévues à l’art. 99, al. 4, de la loi du 3 février
-1995 sur l’armée et l’administration militaire9 et à l’art. 17 de la loi fédérale du
+1995 sur l’armée et l’administration militaire10 et à l’art. 17 de la loi fédérale du
 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure.
-
-9
-
-6
-
-RS 510.10
-
-Organisation de la conduite de la politique de sécurité du Conseil fédéral
-
 Art. 12
-
-120.71
 
 Protection, sécurité et sauvegarde du secret
 
@@ -502,15 +502,12 @@ Art. 13
 Abrogation du droit en vigueur
 
 Les directives du 5 juillet 2006 sur l’organisation de la conduite de la politique de
-sécurité du Conseil fédéral10 sont abrogées.
+sécurité du Conseil fédéral11 sont abrogées.
 Art. 14
 
 Modification du droit en vigueur
 
-L’ordonnance du 7 mars 2003 sur l’organisation du Département fédéral de la
-défense, de la protection de la population et des sports11 est modifiée comme suit:
-Art. 6
-...
+...12
 Art. 15
 
 Entrée en vigueur
@@ -519,9 +516,11 @@ La présente ordonnance entre en vigueur le 1er décembre 2007.
 
 10
 11
+12
 
+RS 510.10
 FF 2006 6333
-RS 172.214.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+La modification peut être consultée au RO 2007 5217.
 
 7
 
