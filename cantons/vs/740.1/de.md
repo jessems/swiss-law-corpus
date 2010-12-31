@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "740.1"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/94775/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/94778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18779"
 format: "pdf"
 ---
@@ -184,7 +184,7 @@ Grossen Rat aufgrund der Entwicklung der vom Bund festgelegten kantonalen
 Beteiligungen sowie anderer gesetzlicher oder struktureller Änderungen des
 Bundes oder des Kantons.2
 1bis
-Für die vom Bund nicht subventionierten, aber vom Kanton anerkannten
+Für die vom Bund nicht subventionierten aber vom Kanton anerkannten
 Linien kann gestützt auf Artikel 8 eine grundsätzlich auf höchstens 60 Prozent
 begrenzte kantonale Beteiligung gewährt werden.3
 2
@@ -197,13 +197,13 @@ erschliesst.4
 
 2
 
-Fassung gemäss Ziff. VIII des Dekrets über die Änderung von Erlassen im Rahmen
-der Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen vom 13. Sept. 2007, in Kraft seit dem 1. Jan. 2008 und gültig
-bis zum 31. Dez. 2010 (GS/VS 1999, 176)
+Fassung gemäss Ziff II/9 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
 3
-Eingefügt durch Ziff. VIII des Dekrets über die Änderung von Erlassen im Rahmen
-der Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen vom 13. Sept. 2007, in Kraft seit dem 1. Jan. 2008 und gültig
-bis zum 31. Dez. 2010 (GS/VS 1999 176)
+Eingefügt durch Ziff II/9 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
 4
 Fassung gemäss Art. 29 des Gesetzes über die Regionalpolitik vom 12. Dez. 2008, in
 Kraft seit dem 1. Jan. 2010 (Abl. Nrn. 3/2009; 51/2009)
@@ -387,7 +387,7 @@ bediente Gemeinden 70%
 7
 
 Inkrafttreten am 1. Juni 1999 gemäss Beschluss vom 19. Mai 1999 (GS/VS 1999, 355)
-Eingefügt durch Ziff. VIII des Dekrets über die Änderung von Erlassen im Rahmen
-der Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit dem 1. Jan. 2008 und gültig bis zum 31. Dez.
-2010 (GS/VS 1999, 176)
+Eingefügt durch Ziff II/9 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
 8
