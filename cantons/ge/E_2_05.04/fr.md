@@ -1,221 +1,171 @@
 ---
 jurisdiction: "GE"
 number: "E 2 05.04"
-title: "Règlement sur l'assistance juridique"
+title: "Règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale"
 lang: "fr"
-version: "2007-01-23"
-source: "https://www.lexfind.ch/tolv/174338/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174340/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31322"
 format: "pdf"
 ---
 
-Règlement sur l'assistance juridique
+Règlement sur l'assistance juridique et
+l'indemnisation des conseils juridiques et
+défenseurs d'office en matière civile,
+administrative et pénale
 (RAJ)
 
 E 2 05.04
 
 Tableau historique
-du 18 mars 1996
-(Entrée en vigueur : 28 mars 1996)
+du 28 juillet 2010
+(Entrée en vigueur : 1 er janvier 2011)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 143A de la loi sur l'organisation judiciaire, du 22 novembre 1941,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les articles 117 à 123 du code de procédure civile, du 19 décembre 2008 (ci-après : code de procédure civile);
+vu les articles 132 à 138 du code de procédure pénale, du 5 octobre 2007;
+vu les articles 63 à 65 de la loi sur l’organisation judiciaire, du 26 septembre 2010;
+vu l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985,
 arrête :
-Art. 1 Autorité compétente
-1 Le président du Tribunal de première instance (ci-après : président) est l'autorité compétente pour rendre les décisions prévues par le présent règlement, sauf exceptions prévues par
-la loi.
-2 Il est secondé par le service de l'assistance juridique (ci-après : service).
-Art. 2 Assistance juridique
-Requérant
-
-1 Toute personne physique dont les ressources sont insuffisantes pour assurer la défense de ses intérêts a droit à une assistance juridique aux conditions du présent règlement.
-2 Seul un justiciable domicilié dans le canton a droit, sauf circonstances particulières, à une assistance en matière extrajudiciaire.
-Art. 3 (2) Objet
-1 L'assistance juridique est réservée aux procédures relevant des juridictions étatiques du canton. Elle peut inclure le recours à un médiateur civil au sens des articles 71A à 71J de la
-loi de procédure civile, du 10 avril 1987, et à un médiateur pénal au sens des articles 115B et 197A du code de procédure pénale, du 29 septembre 1977.
-2 Elle est refusée :
-a) si les prétentions ou les moyens du requérant sont manifestement mal fondés ou procéduralement inadmissibles;
-b) pour une procédure ou des démarches qu'un justiciable raisonnable n'entreprendrait ni ne soutiendrait à ses propres frais.
-Art. 4 Etendue
-1 Une assistance juridique peut être limitée à une seule instance ou à certains actes de procédure. A défaut, elle inclut la dernière instance cantonale. Toute procédure ou démarche
-connexe doit faire l'objet d'une nouvelle requête.
-2 La gratuité de l'assistance peut n'être que partielle ou être remplacée par l'octroi d'avances ou de facilités de paiement, dans la mesure où le requérant peut, immédiatement ou sur la
-durée, et sans porter atteinte à ses besoins fondamentaux et à ceux de sa famille, prendre en charge une partie de ses frais de justice ou honoraires d'avocat.(2)
-3 L'assistance juridique ne couvre que les démarches ou les actes de procédures utiles à la défense des intérêts du bénéficiaire. Le juge saisi de la cause le lui rappelle en cas d'abus
-et en informe le service.(2)
-4 Elle ne s'étend pas aux activités relevant de l'assistance sociale, ou dont d'autres organismes peuvent se charger à moindres frais.
-5 En règle générale et le cas échéant, l'octroi ou le maintien de l'assistance est subordonné au remboursement ou au paiement par le bénéficiaire, sous forme de mensualités, des
-montants avancés ou des facilités de paiement accordées par l'Etat. La dette envers l'Etat est réputée éteinte après le versement de 60 mensualités. (2)
-6 En matière de défense pénale, l'assistance juridique est garantie en tous les cas. (2)
+Art. 1 Autorités compétentes
+1 Le président du Tribunal civil (ci-après : président) est l'autorité compétente pour rendre les décisions prévues par le présent règlement, sauf exception prévue expressément.
+2 Il est secondé par le greffe de l'assistance juridique (ci-après : greffe).
+3 Le président de la Cour de justice est compétent pour connaître des recours.
+Art. 2 Objet
+L'assistance juridique est réservée aux procédures relevant des juridictions étatiques du canton. Elle peut inclure le recours à un médiateur assermenté au sens des articles 66 et
+suivants de la loi sur l'organisation judiciaire, du 26 septembre 2010.
+Art. 3 Etendue
+1 L'assistance juridique peut être limitée à certains actes de procédure ou démarches déterminées ainsi que dans la quotité des heures nécessaires à l'activité couverte. Toute
+procédure ou démarche connexe doit faire l'objet d'une nouvelle requête.
+2 L'assistance juridique ne couvre que les démarches ou les actes de procédure utiles à la défense de la personne bénéficiaire. Le juge saisi de la cause le lui rappelle en cas d'abus
+et, au besoin, en informe le greffe.
+3 Elle ne s'étend pas aux activités relevant de l'assistance sociale ou dont d'autres organismes subventionnés directement ou indirectement peuvent se charger à moindre frais.
+Art. 4 Remboursement anticipé
+1 En règle générale et pour autant que cela ne porte pas atteinte aux besoins fondamentaux de la personne requérante et de sa famille, l'assistance juridique est assortie du versement
+d'une participation mensuelle valant remboursement anticipé des prestations de l'Etat au sens de l'article 123, alinéa 1, du code de procédure civile.
+2 A l'issue de la procédure, le remboursement des prestations de l'Etat est réputé exigible à concurrence du versement de 60 mensualités, sous réserve de l'article 123 du code de
+procédure civile.
+3 La décision fixant le montant de cette participation mensuelle est assimilée à un jugement exécutoire et vaut titre de mainlevée définitive au sens de l'article 80 de la loi fédérale sur la
+poursuite pour dettes et la faillite, du 11 avril 1889.
+4 Elle peut fait l'objet d'un recours auprès du président de la Cour de justice dans les 10 jours dès sa notification. Le recours n'a pas d'effet suspensif.
+5 Les services financiers du pouvoir judiciaire se chargent de recouvrer les montants dus.
 Art. 5 Prise d'effet et caducité
 1 L'assistance juridique est en règle générale octroyée avec effet au jour du dépôt de la requête.
-2 Elle devient caduque si le bénéficiaire n'agit pas dans l'année suivant la décision d'octroi.
-Art. 6 (2) Prestations en matière civile et administrative
-En matière civile et administrative, l'assistance juridique comporte :
-a) la dispense d'avancer ou de payer les frais indispensables à la conduite de la procédure et les émoluments dus à l'Etat, notamment les droits du fisc, les indemnités de
-témoins et d'interprètes, les expertises et les frais d'exécution forcée d'un jugement, à l'exclusion des dépens dus à la partie adverse et des amendes de procédure;
-b) la dispense de fournir des sûretés;
-c) la nomination d'un avocat, si elle s'avère nécessaire, et l'avance de sa rémunération par l'Etat ou la dispense de cette rémunération ;
-d) la dispense d'avancer ou de payer les frais relatifs au recours à un médiateur civil.
-Art. 7 (2) Prestations en matière pénale
-En matière pénale, l'assistance juridique comporte :
-a) la dispense d'avancer ou de payer les frais dus à l'Etat et les frais d'expertise;
-b) la dispense d'avancer ou de payer les frais d'interprète et les copies des pièces versées au dossier;
-c) la nomination d'un avocat et l'avance de sa rémunération par l'Etat ou la dispense de cette rémunération.
-d) la dispense d'avancer ou de payer les frais relatifs au recours à un médiateur pénal.
-Art. 8 Requête
-Forme
-
-1 L'assistance juridique est requise au moyen d'une formule ad hoc délivrée par l'autorité judiciaire.
-2 Toute autorité qui reçoit une requête la transmet sans délai au service.
-Art. 9 Obligations du requérant
-1 Le requérant doit fournir les renseignements et les pièces nécessaires à l'appréciation des mérites de sa cause et de sa situation personnelle.
-2 Il doit, de même, justifier de sa situation financière. Il délie à cet effet tout établissement financier du secret bancaire et accepte que l'administration soit déliée du secret de fonction.
-3 Le requérant qui ne respecte pas ces obligations, ou qui ne fournit pas dans les délais impartis des renseignements ou des pièces qui lui sont réclamés, peut voir sa requête déclarée
-irrecevable.
-4 Durant les deux ans suivant la clôture de son dossier d'assistance juridique, le bénéficiaire est tenu d'informer sans retard le service de toute amélioration sensible de sa situation
-économique. Demeurent réservées les dispositions de l'article 14.
-5 Le requérant qui, intentionnellement, fournit des renseignements incomplets ou inexacts, ou omet d'avertir le service d'une amélioration sensible de sa situation économique, est
-passible des peines de police. Les dispositions du code pénal demeurent réservées.
-Provision ad litem
-
-6 Lorsque la loi et la situation de sa partie adverse le permettent, notamment en matière de droit de la famille ou des assurances, le bénéficiaire d'une assistance juridique provisoire
-doit, sous peine d'irrecevabilité de sa requête, solliciter des provisions ad litem ou des contributions à ses frais de justice. Il informe sans délai le service de l'issue de cette démarche.
-Art. 10 Instruction
-1 Le service instruit les requêtes d'assistance juridique.
-2 Il peut ordonner l'audition du requérant, de même qu'une enquête sur sa situation. Les renseignements obtenus ne peuvent être communiqués à des tiers. Le requérant peut en
-prendre connaissance.
-3 En matière pénale, le magistrat chargé de la procédure préavise la requête.
-4 Le président peut, en tout état de cause, solliciter l'avis de l'autorité saisie ou consulter le dossier de la procédure.
-Art. 11 Décision
-Motivation
-
-1 Toute décision est succinctement motivée. (2)
-Octroi provisoire
-
-2 En cas d'urgence ou pour des motifs d'opportunité, une assistance juridique peut être octroyée à titre provisoire, avant instruction de la requête.
-Art. 12 Notification
-La décision est notifiée au requérant et à son avocat.
-Art. 13 Révocation
-Cas
-
-L'assistance juridique est révoquée, en tout ou partie, en cours ou à l'issue de la procédure, avec ou sans effet rétroactif, notamment à l'égard d'un bénéficiaire :
-a) qui fait valoir des prétentions ou des moyens manifestement mal fondés ou procéduralement inadmissibles;
-b) dont la situation s'améliore et lui permet de prendre en charge tout ou partie de ses frais de justice ou honoraires d'avocat, par exemple suite à l'issue favorable de la
-procédure ou des démarches entreprises;
-c) auquel l'assistance juridique a été octroyée sur la base de renseignements inexacts ou incomplets qui auraient justifié une décision de refus;
-d) qui ne s'acquitte pas, sans motif légitime, de la contribution fixée en vertu de l'article 4, alinéa 2;
-e) qui ne se conforme pas aux exigences de l'enquête prévue à l'article 14, alinéa 4.
-Art. 14 Procédure
-1 Chaque autorité est tenue de communiquer au service tout élément susceptible de fonder une révocation.
-2 Le bénéficiaire est entendu, sauf si l'urgence ou les circonstances s'y opposent. L'avocat nommé peut également être entendu.
-3 La décision de révocation est succinctement motivée. Elle est notifiée à l'intéressé et à l'avocat nommé.
-4 L'ouverture d'une procédure de révocation se prescrit par 5 ans dès la clôture du dossier d'assistance juridique. Durant ce délai, le service peut procéder à l'enquête prévue à l'article
-9.
-Art. 15 Avocat
-Définition
-
-Dans le présent règlement, avocat signifie avocat breveté ou avocat-stagiaire.
-Art. 16 Nomination
-1 L'avocat choisi par le requérant lui est en règle générale nommé. Le requérant doit produire l'accord écrit de l'avocat.
-2 Un autre avocat peut être nommé d'office, notamment pour assurer un tournus entre avocats, lorsque l'assistance d'un avocat breveté ne se justifie pas, ou lorsque l'avocat choisi par
-le requérant n'a, précédemment, pas respecté le présent règlement.
-3 L'Etat n'encourt aucune responsabilité pour l'activité de l'avocat nommé.
-Art. 17 Changement
-1 Le relief d'une nomination, avec ou sans nomination d'un nouvel avocat, n'est accordé ou ordonné d'office que pour de justes motifs, tels :
-a) la fin du stage ou l'absence prolongée de l'avocat;
-b) une cause nécessitant de l'avocat des compétences ou une expérience particulières;
+2 Elle devient caduque si la personne bénéficiaire n'agit pas dans l'année suivant la décision d'octroi.
+Art. 6 Requête
+1 L'assistance juridique est requise au moyen d'un formulaire délivré par l'autorité judiciaire.
+2 Toute autorité qui reçoit une requête la transmet sans délai au greffe.
+Art. 7 Obligations de la personne requérante ou bénéficiaire de l'assistance juridique
+1 La personne requérante doit fournir les renseignements et pièces nécessaires à l'appréciation des mérites de sa cause et de sa situation personnelle.
+2 Elle doit justifier de sa situation financière et délie au besoin tout établissement financier du secret bancaire. Elle accepte que l'administration soit déliée du secret de fonction.
+3 Si la personne requérante ne respecte pas ces obligations ou ne fournit pas dans les délais impartis les renseignements ou pièces qui lui sont réclamés, sa requête sera déclarée
+infondée.
+4 La personne bénéficiaire est tenue d'informer sans retard le greffe de toute modification de sa situation économique. Une fois la procédure terminée, cette obligation perdure à l'égard
+du service chargé du recouvrement durant le délai de l'article 123, alinéa 2, du code de procédure civile. Dans le même délai, un réexamen d'office de la situation financière de la
+personne bénéficiaire peut également avoir lieu.
+5 La personne requérante ou bénéficiaire qui fournit intentionnellement des renseignements incomplets ou inexacts, ou omet d'avertir le greffe de l'amélioration de sa situation
+financière, peut faire l'objet d'une dénonciation pénale.
+Art. 8 Instruction
+1 Le greffe est chargé d'instruire les requêtes d'assistance juridique.
+2 Il peut solliciter l'apport de la procédure pour laquelle l'assistance judiciaire est requise.
+3 Les dispositions du code de procédure civile sont applicables à toute requête d'assistance juridique.
+Art. 9 Retrait
+L'assistance juridique est retirée lorsque les conditions d'octroi ne sont plus remplies ou qu'il s'avère qu'elles ne l'ont jamais été.
+Art. 10 Procédure
+1 Chaque juridiction ou autorité est tenue de communiquer au greffe tout élément susceptible de fonder un retrait de l'assistance juridique.
+2 La personne bénéficiaire est entendue sauf si l'urgence ou les circonstances s'y opposent. Le conseil juridique nommé peut également être entendu.
+Art. 11 Recours
+Le délai pour recourir contre une décision de refus ou de retrait de l'assistance juridique est de 10 jours. Il court dès le lendemain de la notification de la décision. Le recours n'a pas
+d'effet suspensif.
+Art. 12 Conseil juridique
+Dans le présent règlement, le conseil juridique peut être un avocat ou un mandataire professionnellement qualifié au sens de l'article 10 de la loi d’application du code civil et du code
+des obligations, du 7 mai 1981.
+Art. 13 Nomination
+1 Le conseil juridique choisi par la personne requérante est en règle générale nommé. La personne requérante doit produire l'accord écrit du conseil juridique.
+2 Un autre conseil juridique peut être nommé d'office, notamment pour assurer un tournus entre conseils juridiques, lorsque la nomination d'un avocat breveté ne se justifie pas ou
+lorsque le conseil juridique choisi par la personne requérante n'a, précédemment, pas respecté le présent règlement.
+3 L'Etat n'encourt aucune responsabilité pour l'activité du conseil juridique nommé.
+Art. 14 Changement
+1 Le relief d'une nomination, avec ou sans nomination d'un nouveau conseil juridique, n'est accordé ou ordonné d'office que pour de justes motifs, tels que :
+a) la fin du stage de l'avocat ou l'absence prolongée du conseil juridique;
+b) une cause nécessitant du conseil juridique des compétences ou une expérience particulières;
 c) la rupture de la relation de confiance.
-2 Une décision de refus peut, dans les 10 jours dès sa notification, faire l'objet d'un recours auprès du président de la Cour.
-Art. 18 Indemnisation
-De l'avocat
+2 Une décision de refus peut faire l'objet d'un recours dans un délai de 10 jours dès sa notification.
 
-1 L'avocat nommé ne peut facturer au bénéficiaire ni provisions ni honoraires pour les prestations couvertes par l'assistance juridique.
-2 L'Etat lui rembourse ses débours et l'indemnise pour son activité.
-3 Si la loi le permet, l'avocat doit solliciter la distraction des dépens mis à charge de la partie adverse. A défaut, son indemnisation peut être réduite à due concurrence.
-4 En cas de rejet, d'irrecevabilité ou de révocation avec effet rétroactif d'une assistance juridique, la rémunération de l'avocat incombe au requérant. L'avocat nommé, même à titre
-provisoire, est indemnisé conformément à l'article 19 s'il rend vraisemblable l'impossibilité, sans faute de sa part, d'obtenir cette rémunération.
-Art. 19 Indemnité
-1 L'indemnité due à l'avocat est calculée selon le tarif horaire suivant :
-a)
+Art. 15 Indemnisation
+En général
 
-avocat-stagiaire
+1 Le conseil juridique nommé ne peut facturer à la personne bénéficiaire ni provisions ni honoraires.
+2 L'Etat l'indemnise pour son activité.
+3 En cas de rejet ou de retrait avec effet rétroactif de l'assistance juridique, la rémunération du conseil juridique incombe à la personne requérante. Le conseil juridique nommé est
+indemnisé par l'Etat s'il rend vraisemblable l'impossibilité, sans faute de sa part, d'obtenir cette rémunération.
+Art. 16 Indemnité
+De l'avocat en général et du défenseur d'office
+en matière pénale
+
+1 L'indemnité due à l'avocat et au défenseur d'office en matière pénale est calculée selon le tarif horaire suivant, débours de l'étude inclus :
+a) avocat stagiaire
 
 65 F
 
-b)
-
-collaborateur
+b) collaborateur
 
 125 F
 
-c)
+c) chef d'étude
 
-chef d'étude
+200 F
 
-200 F (1)
-
-Si l'avocat est assujetti à la TVA, la taxe correspondante est versée en sus.
-2 Au-delà de 5 000 F, l'indemnité est calculée selon un tarif horaire réduit.
-3 Seules les heures nécessaires sont retenues. Elles sont appréciées en fonction notamment de la nature, de l'importance et des difficultés de la cause, de la valeur litigieuse, de la
+La TVA est versée en sus.
+2 Seules les heures nécessaires sont retenues. Elles sont appréciées en fonction notamment de la nature, de l'importance, et des difficultés de la cause, de la valeur litigieuse, de la
 qualité du travail fourni et du résultat obtenu.
-Art. 20 Etat de frais
-1 L'avocat dépose son état de frais dans les 6 mois suivant la fin de la procédure ou des démarches pour lesquelles il a été nommé, sous peine de déchéance de son droit à taxation.
-2 L'état de frais détaille, par rubriques, les activités donnant lieu à indemnisation, avec indication du temps consacré. Les justificatifs des débours sont joints.
-Art. 21 Taxation
-1 La décision de taxation est rendue par le président. Il peut solliciter le préavis des juridictions concernées.
-2 La décision indique le nombre d'heures, les critères d'appréciation et le barème retenus. Elle peut faire l'objet d'une réclamation dans les 10 jours dès sa notification.
-3 L'avocat qui a déployé une activité importante dans le cadre d'une procédure appelée à se prolonger peut solliciter une avance sur taxation.
-4 Les dépens auxquels la partie adverse a été condamnée ou qu'elle s'est engagée à supporter sont imputés sur l'état de frais de l'avocat, sauf s'il rend vraisemblable l'impossibilité,
-sans faute de sa part, de les recouvrer dans un délai raisonnable.
+3 Au-delà de 5 000 F, l'indemnité est calculée selon un tarif horaire réduit de 15%.
+Du mandataire professionnellement qualifié
+
+4 L'indemnité due au mandataire professionnellement qualifié est calculée selon un tarif horaire de 125 F. Les alinéas 2 et 3 de l'article 16 sont applicables.
+Art. 17 Etat de frais
+L'état de frais détaille par rubriques les activités donnant lieu à indemnisation, avec indication du temps consacré. Les justificatifs des frais sont joints. Les directives du greffe sont
+applicables pour le surplus.
+Art. 18 Taxation des conseils juridiques en matière d'assistance juridique civile et administrative
+1 La décision de taxation est rendue par le greffe.
+2 La décision indique le nombre d'heures et le barème retenus. Elle peut faire l'objet d'une demande de reconsidération auprès du président dans les 10 jours dès sa notification.
+3 Le conseil juridique qui a déployé une activité importante dans le cadre d'une procédure appelée à se prolonger peut solliciter une avance sur taxation.
+4 Les dépens auxquels la partie adverse a été condamnée ou qu'elle s'est engagée à supporter sont imputés sur l'état de frais du conseil juridique, sauf s'ils ne peuvent être obtenus
+de la partie adverse ou qu'ils ne le seront vraisemblablement pas.
 Subrogation
 
-5 L'Etat, à concurrence de ses prestations, est subrogé à l'avocat ou au bénéficiaire dans leurs droits aux dépens auxquels la partie adverse a été condamnée ou qu'elle s'est engagée
-à supporter.
-Art. 22(2) Remboursement
-1 En cas de révocation avec effet rétroactif, ou lorsque l'Etat a indemnisé l'avocat en vertu d'une révocation, en vertu de l'article 18, alinéa 4, du présent règlement ou de l'article 41,
-alinéa 2, de la loi sur la profession d'avocat, du 26 avril 2002, le bénéficiaire est condamné au paiement des montants qu'il a été dispensé de verser et au remboursement de ceux
-versés par l'Etat.
-2 Lorsque l'assistance juridique prend la forme d'avances ou de facilités de paiement, l'Etat fixe les modalités du remboursement de celles-ci et du paiement et tient compte, par la
-suite, des changements importants intervenus dans la situation patrimoniale du bénéficiaire. A l'issue de la procédure ou des démarches pour lesquelles l'assistance juridique a été
-octroyée, le bénéficiaire est condamné, le cas échéant, au paiement des montants dus, sous déduction des remboursements et paiements effectués. Les éventuels montants versés en
-trop par le bénéficiaire lui sont restitués.
-3 Ces décisions peuvent faire l'objet du recours prévu à l'article 143A, alinéa 3, de la loi sur l'organisation judiciaire, du 22 novembre 1941.
-Art. 23 Recours
-1 Le recours formé en application de l'article 143A, alinéa 3, de la loi sur l'organisation judiciaire n'a pas d'effet suspensif, sauf décision contraire de l'autorité de recours.
-2 La décision rendue sur le recours est notifiée à l'intéressé et à l'avocat nommé.
-Art. 24 Emoluments
-1 En cas d'irrecevabilité d'une requête d'assistance juridique, de refus d'octroi ou de révocation, un émolument maximum de 300 F peut être mis à charge du requérant en cas d'abus
-manifeste.
-2 Cet émolument est de 500 F maximum en cas d'irrecevabilité ou de rejet du recours prévu à l'article 143A, alinéa 3, de la loi sur l'organisation judiciaire.
-Art. 25 Loi sur la procédure administrative
-Dans la mesure où le présent règlement n'y déroge pas, les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables par analogie.
-Art. 26 Clause abrogatoire
-Le règlement sur l'assistance juridique, du 24 août 1988, est abrogé.
+5 L'Etat est subrogé à concurrence de ses prestations à compter du jour du paiement.
+Art. 19 Remboursement
+1 Lorsque l'assistance juridique était assortie du versement d'une participation mensuelle valant remboursement anticipé des prestations de l'Etat, la personne bénéficiaire est
+condamnée, à l'issue de la procédure, au paiement des frais dont elle a été exonérée et au remboursement des montants versés par l'Etat, sous déduction des mensualités déjà
+payées.
+2 La somme due à ce titre ne peut excéder l'équivalent de 60 mensualités si la situation de la personne bénéficiaire ne s'est pas améliorée.
+3 Si la situation de la personne bénéficiaire s'est améliorée ou si elle est de toute manière en mesure d'effectuer un paiement, le paiement de l'intégralité des prestations de l'Etat peut
+être exigé.
+4 La créance de l'Etat se prescrit par 10 ans à compter de la fin des démarches ou de la procédure pour laquelle l'assistance juridique a été octroyée. Les services financiers du pouvoir
+judiciaire se chargent de recouvrer les montants dus.
+5 La décision de remboursement peut faire l'objet du recours prévu à l'article 11.
+Art. 20 Emoluments
+En cas de refus d'octroi ou de retrait de l'assistance juridique, un émolument de 300 à 500 F au maximum peut être mis à la charge de la personne requérante ou bénéficiaire en cas de
+mauvaise foi ou de comportement téméraire.
+Art. 21 Clause abrogatoire
+Le règlement sur l'assistance juridique, du 18 mars 1996, est abrogé.
+Art. 22 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er janvier 2011.
 
 RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 E 2 05.04
 
-R sur l’assistance juridique
+R sur l’assistance juridique et l’indemnisation des conseils juridiques et défenseurs d’office en matière
+civile, administrative et pénale
 
-Date d'adoption
+28.07.2010
 
-Entrée en vigueur
+Modification : néant
 
-18.03.1996
-
-28.03.1996
-
-05.02.2003
-10.01.2007
-
-01.03.2003
-23.01.2007
-
-Modifications :
-1. n.t. : 19/1c
-2. n. : 4/5-6;
-n.t. : 3, 4/2-3, 6, 7, 11/1, 22
+01.01.2011
