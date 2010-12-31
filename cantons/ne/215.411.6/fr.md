@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.6"
 title: "Loi concernant le tarif des émoluments du registre foncier"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/57012/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10793"
 format: "pdf"
 ---
@@ -16,12 +16,14 @@ janvier
 
 Loi
 concernant le tarif des émoluments du registre foncier
+(LERF)1)
 
 Etat au
-31 mai 2005
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu l'article 954 du code civil suisse1);
+vu l'article 954 du code civil suisse2);
 sur la proposition du Conseil d'Etat, du 7 décembre 1987,
 décrète:
 
@@ -34,9 +36,12 @@ proportionnels perçus par les bureaux du registre foncier.
 
 Principe
 
-Art. 2 1Les opérations et les services requis des autorités du registre foncier
+Art. 2 Les opérations et les services requis des autorités du registre foncier
 donnent lieu à la perception des émoluments fixés par la présente loi et par
 arrêté du Conseil d'Etat.
+
+1
+
 2
 
 Les émoluments et les débours sont dus par le requérant.
@@ -56,49 +61,55 @@ Compétences du
 Conseil d'Etat
 
 Art. 4 Le Conseil d'Etat est compétent pour arrêter les émoluments fixes.
-Art. 52)
+Art. 53)
 
 Art. 80 LP
 
 Art. 6 Les émoluments prévus par la présente loi et ceux arrêtés par le
 Conseil d'Etat valent titre exécutoire au sens de l'article 80, alinéa 2, de la loi
-fédérale sur la poursuite pour dettes et la faillite, du 11 avril 18893).
+fédérale sur la poursuite pour dettes et la faillite, du 11 avril 18894).
 
-Exonération
-
-Art. 7 Aucun émolument n'est perçu:
-
-RLN XIII 280
 1)
-RS 210
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
+RLN XIII 280
 2)
-Abrogé par L du 3 décembre 2002 (FO 2002 N° 96)
+RS 210
 3)
+Abrogé par L du 3 décembre 2002 (FO 2002 N° 96)
+4)
 RS 281.1
 
 1
 
 215.411.6
+Exonération
+
+Art. 7 Aucun émolument n'est perçu:
 a) pour les inscriptions, radiations, ou reports déterminés par les améliorations
 du sol ou par des échanges de terrains en vue d'arrondir une exploitation
 agricole (art. 954, al. 2, CCS);
 b) pour les extraits délivrés pour de telles opérations;
 c) pour les attestations relatives à des réquisitions faites conformément à
-l'article 56 de la loi sur les améliorations foncières, du 17 décembre 19804);
+5)
+l'article 56 de la loi sur les améliorations foncières, du 17 décembre 1980 ;
 d) lorsque les frais sont à la charge de l'Etat.
+
 Contestation
 
-Art. 85) Toute décision prise en application de la présente loi peut faire l'objet
+Art. 86) Toute décision prise en application de la présente loi peut faire l'objet
 d'un recours au Département de la gestion du territoire, puis au Tribunal
-administratif, conformément à la loi sur l'organisation du Conseil d'Etat et de
-l'administration cantonale, du 22 mars 19836), et à la loi sur la procédure et la
-juridiction administratives, du 27 juin 19797).
+cantonal, conformément à la loi sur l'organisation du Conseil d'Etat et de
+l'administration cantonale (LCE), du 22 mars 19837), et à la loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 19798).
 
 CHAPITRE 2
 Emoluments ad valorem
 Droit de propriété
 
-Art. 98) 1Les inscriptions relatives au droit de propriété sont soumises aux
+Art. 99) 1Les inscriptions relatives au droit de propriété sont soumises aux
 émoluments suivants:
 2
 
@@ -133,27 +144,30 @@ dû un émolument calculé sur le montant de la somme garantie dont
 l'inscription est requise, soit:
 – 2‰ jusqu'à 2 millions de francs et
 – 1,5‰ sur l'excédent;
-– minimum 50 francs.
-
-4)
 5)
 6)
 7)
 8)
+9)
 
 2
 
 RLN VII 983; actuellement L du 10 novembre 1999 (RSN 913.1)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 27
+er
+janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RSN 152.100
 RSN 152.130
-Teneur selon L du 3 décembre 2002 (FO 2002 N° 96) et L du 7 décembre 2004 (FO 2004 N°
-96)
+Teneur selon L du 3 décembre 2002 (FO 2002 N° 96) et L du 7 décembre 2004 (FO 2004
+N° 96)
 
 215.411.6
+– minimum 50 francs.
 b) Augmentation
 
-Art. 11 1En cas d'augmentation du capital d'un gage immobilier, l'émolument
+1
+
+Art. 11 En cas d'augmentation du capital d'un gage immobilier, l'émolument
 dû est égal à la différence entre l'émolument calculé sur le montant après
 l'augmentation et celui payé antérieurement.
 2
@@ -188,6 +202,8 @@ présente loi dont il fixe la date d'entrée en vigueur.
 Loi approuvée par le Conseil fédéral le 2 mars 1988.
 
 Loi promulguée par le Conseil d'Etat le 21 mars 1988.
-L'entrée en vigueur est fixée avec effet au 1er avril 1988.
+er
+
+L'entrée en vigueur est fixée avec effet au 1 avril 1988.
 
 3
