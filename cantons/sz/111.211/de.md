@@ -3,13 +3,13 @@ jurisdiction: "SZ"
 number: "111.211"
 title: "Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/82436/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16720"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (MigG-VV)[^1]
+# Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (MigV)[^1]
 
 (Vom 2. Dezember 2008)
 
@@ -132,9 +132,9 @@ Der Regierungsrat ist zuständig für:
 
 Die Kantonspolizei ist die zuständige kantonale Behörde nach Art. 16 AuG.
 
-###### § 11 Richterliche Behörde
+###### § 11[^5] Richterliche Behörde
 
-Die Einzelrichterin oder der Einzelrichter am Verwaltungsgericht ist zuständig für:
+Die Einzelrichterin oder der Einzelrichter am Zwangsmassnahmengericht ist zuständig für:
 
 - a) die nachträgliche Beurteilung der kurzfristigen Festhaltung auf Gesuch hin (Art. 73 Abs. 5 AuG);
 - b) die Beurteilung einer angeordneten Ein- oder Ausgrenzung auf Beschwerde hin (Art. 74 Abs. 3 AuG);
@@ -183,7 +183,7 @@ Die Einzelrichterin oder der Einzelrichter am Verwaltungsgericht ist zuständig 
 
 Muss der Kanton anstelle einer säumigen Gemeinde Asylsuchende unterbringen, erhebt er eine Ersatzabgabe (§ 13 MigG) wie folgt:
 
-(AS = Asylsuchender; T = Tag)
+(AS = Asylsuchende; T = Tag)
 
 | Anzahl Asylsuchende | Ersatzabgabe je AS/T im 1. Mt. | Ersatzabgabe je AS/T im 2. Mt. | Ersatzabgabe je AS/T im 3. Mt. | Ersatzabgabe je AS/T ab 4. Mt. |
 |---|---|---|---|---|
@@ -234,7 +234,7 @@ Muss der Kanton anstelle einer säumigen Gemeinde Asylsuchende unterbringen, erh
 
 <sup>1</sup> Diese Verordnung regelt die Sozialhilfe für Asylsuchende, vorläufig aufgenommene Asylsuchende sowie Schutzbedürftige ohne Aufenthaltsbewilligung.
 
-<sup>2</sup> Für alle anderen Personen richtet sich die Sozialhilfe nach dem Gesetz über die Sozialhilfe (ShG) vom 18. Mai 1983[^5] und der Vollziehungsverordnung zum Gesetz über die Sozialhilfe (ShV) vom 30. Oktober 1984.[^6]
+<sup>2</sup> Für alle anderen Personen richtet sich die Sozialhilfe nach dem Gesetz über die Sozialhilfe (ShG) vom 18. Mai 1983[^6] und der Vollziehungsverordnung zum Gesetz über die Sozialhilfe (ShV) vom 30. Oktober 1984.[^7]
 
 ###### § 21 b) Gemeinden
 
@@ -277,7 +277,7 @@ Einzelpersonenhaushalte: Fr. 14.--;
 
 ###### § 25 d) AHV-Minimalbeiträge
 
-Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum der Einreise der betroffenen Person (Art. 14 Abs. 2<sup>bis</sup> AHVG[^7]).
+Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum der Einreise der betroffenen Person (Art. 14 Abs. 2<sup>bis</sup> AHVG[^8]).
 
 ###### § 26 e) Einschränkungen der Sozialhilfe
 
@@ -307,7 +307,7 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 <sup>2</sup> Für erwerbstätige Personen werden keine Beiträge entrichtet.
 
-<sup>3</sup> Die Beitragsdauer entspricht der Dauer der Kostenerstattungspflicht des Bundes gemäss Art. 20 der Asylverordnung 2 über Finanzierungsfragen (AsylV 2[^8]).
+<sup>3</sup> Die Beitragsdauer entspricht der Dauer der Kostenerstattungspflicht des Bundes gemäss Art. 20 der Asylverordnung 2 über Finanzierungsfragen (AsylV 2[^9]).
 
 ###### § 29 Pauschale für Asylsuchende
 
@@ -345,7 +345,7 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 ###### § 32 Grundsatz
 
-<sup>1</sup> Durch die Nothilfe ist das Recht auf Existenzsicherung (Art. 12 BV[^9]) zu wahren.
+<sup>1</sup> Durch die Nothilfe ist das Recht auf Existenzsicherung (Art. 12 BV[^10]) zu wahren.
 
 <sup>2</sup> Nothilfe erhalten bei Bedarf:
 
@@ -483,9 +483,9 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 ###### § 45 Höhe
 
-<sup>1</sup> Für die in Art. 8 Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AuG[^10]) bezeichneten ausländerrechtlichen Verfügungen und Dienstleistungen werden die bundesrechtlichen Höchstansätze erhoben.
+<sup>1</sup> Für die in Art. 8 Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AuG[^11]) bezeichneten ausländerrechtlichen Verfügungen und Dienstleistungen werden die bundesrechtlichen Höchstansätze erhoben.
 
-<sup>2</sup> Die Gebühren für andere ausländerrechtliche Verfügungen und Dienstleistungen sowie für arbeitsmarktliche Verfügungen (Art. 9 GebV-AuG) richten sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^11]
+<sup>2</sup> Die Gebühren für andere ausländerrechtliche Verfügungen und Dienstleistungen sowie für arbeitsmarktliche Verfügungen (Art. 9 GebV-AuG) richten sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^12]
 
 ###### § 46 Gebühreneinzug und -anteil
 
@@ -497,24 +497,25 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 ###### § 47 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. Dezember 1989 zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz[^12] wird auf den Zeitpunkt des Inkrafttretens dieser Vollzugsverordnung aufgehoben.
+Die Verordnung vom 19. Dezember 1989 zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz[^13] wird auf den Zeitpunkt des Inkrafttretens dieser Vollzugsverordnung aufgehoben.
 
 ###### § 48 Inkraftsetzung
 
-<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 2009 in Kraft.[^13]
+<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 2009 in Kraft.[^14]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-47.
+[^1]: GS 22-47 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131e).
 [^2]: SRSZ 111.210.
 [^3]: SR 142.20.
 [^4]: SR 142.31.
-[^5]: SRSZ 380.100.
-[^6]: SRSZ 380.111.
-[^7]: SR 831.10.
-[^8]: SR 142.312.
-[^9]: SR 101.
-[^10]: SR 142.209.
-[^11]: SRSZ 173.111.
-[^12]: GS 18-70.
-[^13]: Abl 2008 2517.
+[^5]: Fassung vom 7. Dezember 2010.
+[^6]: SRSZ 380.100.
+[^7]: SRSZ 380.111.
+[^8]: SR 831.10.
+[^9]: SR 142.312.
+[^10]: SR 101.
+[^11]: SR 142.209.
+[^12]: SRSZ 173.111.
+[^13]: GS 18-70.
+[^14]: Abl 2008 2517. Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
