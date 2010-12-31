@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "773.100"
 title: "Energiegesetz des Kantons Aargau"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/773.100/versions/720/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/773.100/versions/1021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/493"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz des Kantons Aargau
 
 (EnergieG)
 
-Vom 09.03.1993 (Stand 01.01.2009)
+Vom 09.03.1993 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -290,7 +290,9 @@ beschliesst:
 
 <sup>1</sup> Für Untersuchung und Beurteilung der Übertretung dieses Gesetzes sind die strafrichterlichen Behörden zuständig.
 
-<sup>2</sup> Der Gemeinderat kann Bussen bis Fr. 2'000.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung[^5]. Kommt eine Busse von über Fr. 2'000.– in Frage, so erstattet der Gemeinderat beim Bezirksamt Strafanzeige. \*
+<sup>2</sup> Der Gemeinderat kann Bussen bis Fr. 2'000.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung. Kommt eine Busse von über Fr. 2'000.– in Frage, erstattet der Gemeinderat bei der Staatsanwaltschaft für die Bezirke Strafanzeige. \*
+
+<sup>3</sup> Kanton und Gemeinden haben im Strafverfahren die Rechte einer Partei und können sich durch ihre Organe vertreten lassen.
 
 ###### § 32 Inkraftsetzung
 
@@ -300,8 +302,8 @@ beschliesst:
 
 <sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-- a) das Gesetz über die kantonale Elektrizitätsversorgung vom 30. Oktober 1913[^6];
-- b) das Dekret über die Organisation und Verwaltung des Aargauischen Elektrizitätswerkes vom 25. Februar 1975[^7].
+- a) das Gesetz über die kantonale Elektrizitätsversorgung vom 30. Oktober 1913[^5];
+- b) das Dekret über die Organisation und Verwaltung des Aargauischen Elektrizitätswerkes vom 25. Februar 1975[^6].
 
 Aarau, den 9. März 1993
 
@@ -313,7 +315,7 @@ Staatsschreiber
 
 i.V. Meier
 
-*Inkrafttreten: 1. September 1995*[^8]
+*Inkrafttreten: 1. September 1995*[^7]
 
 1995 S. 96
 
@@ -334,6 +336,7 @@ i.V. Meier
 | 18.12.2001 | 01.01.2003 | § 20b Abs. 2 | geändert | 2002 S. 340 |
 | 18.03.2008 | 01.01.2009 | § 29 Abs. 1 | geändert | 2008 S. 418 |
 | 18.03.2008 | 01.01.2009 | § 31 Abs. 2 | geändert | 2008 S. 418 |
+| 16.03.2010 | 01.01.2011 | § 31 Abs. 2 | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -352,12 +355,12 @@ i.V. Meier
 | § 20d | 23.06.1998 | 01.09.1999 | eingefügt | 1999 S. 167 |
 | § 29 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 418 |
 | § 31 Abs. 2 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 418 |
+| § 31 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 
 [^1]: Vertrag vom 22. April 1914 zwischen den Kantonen Aargau, Glarus, Zürich, St. Gallen, Thurgau, Schaffhausen, Schwyz, Appenzell-Ausserrhoden und Zug betreffend Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG
 [^2]: Heute: Energiegesetz (EnG) vom 26. Juni 1998 (SR 730.0)
 [^3]: Heute: Energieverordnung (EnV) vom 7. Dezember 1998 (SR 730.01)
 [^4]: SR 311.0
-[^5]: SAR 171.100
-[^6]: AGS Bd. 2 S. 59
-[^7]: AGS Bd. 9 S. 41
-[^8]: RRB vom 21. Juni 1995 (AGS 1995 S. 106).
+[^5]: AGS Bd. 2 S. 59
+[^6]: AGS Bd. 9 S. 41
+[^7]: RRB vom 21. Juni 1995 (AGS 1995 S. 106).
