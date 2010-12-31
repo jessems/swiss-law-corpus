@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/245"
 title: "Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM)"
 short: "OStrM"
 lang: "it"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20061030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20061030-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli strumenti di misurazione
 
 941.210
 
-del 15 febbraio 2006 (Stato 2 maggio 2006)
+del 15 febbraio 2006 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9, 10, 15, 16 capoverso 2 e 20 della legge federale del
@@ -105,9 +105,9 @@ b.
 il servizio federale competente, previa consultazione con l’organo di coordinamento, ha emanato le prescrizioni necessarie atte a definire i requisiti
 metrologici specifici dello strumento.
 
-2 L’Ufficio federale di metrologia (Ufficio federale) tiene un elenco di tali strumenti
+2 L’Ufficio federale di metrologia (METAS) tiene un elenco di tali strumenti di
 
-di misurazione.
+misurazione.
 Art. 4
 
 Definizioni
@@ -129,8 +129,7 @@ metodo di misurazione: la totalità delle attività specifiche, descritte precis
 c.
 
 tipo: la versione di uno strumento di misurazione caratterizzato da proprietà
-essenziali dipendenti dal modo di costruzione, di funzionamento e
-d’impiego;
+essenziali dipendenti dal modo di costruzione, di funzionamento e d’impiego;
 
 d.
 
@@ -258,9 +257,8 @@ Informazioni sullo strumento di misurazione
 Le informazioni sullo strumento di misurazione secondo l’allegato 1 numero 9.3,
 destinate all’utilizzatore, devono essere redatte nelle lingue ufficiali delle regioni
 della Svizzera nelle quali lo strumento di misurazione è presumibilmente impiegato.
-In casi particolari, l’Ufficio federale può accordare deroghe, se tale esigenza è
-sproporzionata e l’utilizzazione corretta dello strumento di misurazione è evidente e
-può essere garantita anche senza traduzione nelle lingue ufficiali.
+In casi particolari, il METAS può accordare deroghe, se tale esigenza è sproporzionata e l’utilizzazione corretta dello strumento di misurazione è evidente e può essere
+garantita anche senza traduzione nelle lingue ufficiali.
 
 Sezione 3: Valutazione della conformità
 Art. 11
@@ -345,13 +343,6 @@ dalla fabbricazione dell’ultimo esemplare.
 inglese. Può essere redatta in un’altra lingua, a condizione che le informazioni
 necessarie alla sua valutazione siano fornite in una lingua ufficiale svizzera o in
 inglese.
-
-5
-
-941.210
-
-Commercio
-
 3 La documentazione tecnica deve comprendere almeno quanto segue:
 
 a.
@@ -362,8 +353,12 @@ b.
 
 un’esposizione dei provvedimenti adottati al fine di garantire la conformità
 dello strumento di misurazione ai requisiti essenziali;
+5
 
+941.210
 c.
+
+Commercio
 
 la documentazione necessaria alla rispettiva procedura di valutazione della
 conformità.
@@ -402,8 +397,7 @@ l’ammissione individuale.
 procedure di cui al capoverso 1 sono applicabili.
 3 Per provare l’idoneità di uno strumento di misurazione o se condizioni d’esercizio
 
-particolari lo esigono, l’Ufficio federale può rilasciare un’ammissione limitata nel
-tempo.
+particolari lo esigono, il METAS può rilasciare un’ammissione limitata nel tempo.
 Art. 17
 
 Verificazione iniziale
@@ -421,6 +415,11 @@ Marcature d’ammissione e di verificazione
 1 L’ammissione e la verificazione iniziale di uno strumento di misurazione sono
 
 attestate mediante l’apposizione di una marcatura secondo l’allegato 6.
+2 Invece delle marcature secondo il capoverso 1, anche in Svizzera possono essere
+
+apposte marcature d’ammissione e di verificazione estere, riconosciute nel quadro di
+un trattato internazionale sul reciproco riconoscimento in materia di valutazione
+della conformità.
 
 6
 
@@ -428,23 +427,18 @@ Strumenti di misurazione
 
 941.210
 
-2 Invece delle marcature secondo il capoverso 1, anche in Svizzera possono essere
-
-apposte marcature d’ammissione e di verificazione estere, riconosciute nel quadro di
-un trattato internazionale sul reciproco riconoscimento in materia di valutazione
-della conformità.
-
 Sezione 5:
 Riconoscimento di valutazioni della conformità, di ammissioni
 e di verificazioni iniziali estere
 Art. 19
-1 L’Ufficio federale può riconoscere valutazioni della conformità, ammissioni e
-verificazioni iniziali estere, a condizione che soddisfino i requisiti svizzeri. In linea
-di principio deve essere garantita la reciprocità del riconoscimento.
+1 Il METAS può riconoscere valutazioni della conformità, ammissioni e verificazio-
+
+ni iniziali estere, a condizione che soddisfino i requisiti svizzeri. In linea di principio
+deve essere garantita la reciprocità del riconoscimento.
 2 Chi immette sul mercato strumenti di misurazione conformemente al capoverso 1 o
 
-sulla base di trattati internazionali deve poter presentare all’Ufficio federale, su
-richiesta, la documentazione tecnica secondo l’allegato 2 cifra II.
+sulla base di trattati internazionali deve poter presentare al METAS, su richiesta, la
+documentazione tecnica secondo l’allegato 2 cifra II.
 
 Capitolo 3:
 Controllo degli strumenti di misurazione dopo l’immissione sul mercato
@@ -472,27 +466,28 @@ Obbligo di annuncio e di informazione
 Chi immette sul mercato, a titolo professionale, strumenti di misurazione deve:
 a.
 
-annunciare all’Ufficio federale il proprio nome e indirizzo e la categoria
-degli strumenti di misurazione, al più tardi al momento della loro immissione sul mercato;
+annunciare al METAS il proprio nome e indirizzo e la categoria degli strumenti di misurazione, al più tardi al momento della loro immissione sul mercato;
 
 b.
 
 informare l’utilizzatore sui suoi obblighi secondo l’articolo 21.
 
-7
-
-941.210
 Art. 23
-
-Commercio
 
 Controlli successivi (sorveglianza del mercato)
 
-1 Nell’ambito dei controlli successivi (sorveglianza del mercato), gli organi d’esecu-
+1 Nell’ambito
 
-zione controllano che gli strumenti di misurazione immessi sul mercato e messi in
-servizio conformemente alle procedure di cui al capitolo 2 sezione 3 soddisfino le
-disposizioni della presente ordinanza.
+dei controlli successivi (sorveglianza del mercato), gli organi
+d’esecuzione controllano che gli strumenti di misurazione immessi sul mercato e
+messi in servizio conformemente alle procedure di cui al capitolo 2 sezione 3 soddisfino le disposizioni della presente ordinanza.
+
+7
+
+941.210
+
+Commercio
+
 2 La sorveglianza del mercato avviene mediante campioni scelti a caso o sulla scorta
 di indizi motivati secondo i quali uno strumento di misurazione non corrisponde alle
 prescrizioni.
@@ -513,9 +508,9 @@ nell’allegato 7.
 3 Le ordinanze specifiche concernenti gli strumenti di misurazione stabiliscono le
 
 procedure applicabili a ogni strumento e determinano la frequenza con cui la stabilità di misurazione va esaminata.
-4 L’Ufficio federale può riconoscere esami esteri per il mantenimento della stabilità
+4 Il METAS può riconoscere esami esteri per il mantenimento della stabilità di
 
-di misurazione.
+misurazione.
 Art. 25
 
 Ispezione generale
@@ -546,38 +541,39 @@ misurazione e dell’ispezione generale.
 2 I Cantoni eseguono i controlli degli strumenti di misurazione immessi sul mercato,
 
 sempreché il diritto federale deleghi loro tale competenza.
+3 Il servizio federale competente esegue i controlli degli strumenti di misurazione
+
+immessi sul mercato, sempreché tali controlli non siano eseguiti dai Cantoni. Per
+l’esecuzione di singoli controlli può far capo, sotto la propria responsabilità, a servizi terzi.
+
 8
 
 Strumenti di misurazione
 
 941.210
 
-3 Il servizio federale competente esegue i controlli degli strumenti di misurazione
-
-immessi sul mercato, sempreché tali controlli non siano eseguiti dai Cantoni. Per
-l’esecuzione di singoli controlli può far capo, sotto la propria responsabilità, a servizi terzi.
-
 Capitolo 4: Emolumenti e provvedimenti
 Art. 27
 
 Emolumenti
 
-1 L’Ufficio federale riscuote gli emolumenti secondo l’ordinanza del 6 novembre
+1 Il METAS riscuote gli emolumenti secondo l’ordinanza del 6 novembre 20024
 
-20024 sugli emolumenti dell’Ufficio federale di metrologia e di accreditamento.
+sugli emolumenti dell’Ufficio federale di metrologia.
 2 Gli
 
 uffici e laboratori di verificazione riscuotono gli emolumenti secondo
 l’ordinanza del 23 novembre 20055 sugli emolumenti di verificazione.
 
-3 Le spese relative all’assistenza ordinaria dell’Ufficio federale agli uffici di verifi-
+3 Le spese relative all’assistenza ordinaria del METAS agli uffici di verificazione
 
-cazione sono a carico della Confederazione, nella misura in cui non sono addebitate
-ai clienti degli uffici di verificazione nell’ambito degli emolumenti secondo
-l’ordinanza sugli emolumenti di verificazione.
-4 I laboratori di verificazione devolvono all’Ufficio federale, per la sua assistenza
+sono a carico della Confederazione, nella misura in cui non sono addebitate ai clienti
+degli uffici di verificazione nell’ambito degli emolumenti secondo l’ordinanza sugli
+emolumenti di verificazione.
+4 I laboratori di verificazione devolvono al METAS, per la sua assistenza ordinaria,
+le parti degli emolumenti secondo l’ordinanza sugli emolumenti di verificazione di
+tutte le verificazioni da loro eseguite, comprese quelle dei propri strumenti di misurazione.
 
-ordinaria, le parti degli emolumenti secondo l’ordinanza sugli emolumenti di verificazione di tutte le verificazioni da loro eseguite, comprese quelle dei propri strumenti di misurazione.
 Art. 28
 
 Provvedimenti
@@ -605,10 +601,17 @@ in servizio o il ritiro di strumenti di misurazione immessi sul mercato o messi 
 3 Se in occasione dell’ispezione generale uno strumento di misurazione o la sua
 utilizzazione non sono conformi alle prescrizioni, l’organo d’esecuzione competente
 ordina i provvedimenti atti a ristabilire la conformità alla legge.
+4 Se da controlli eseguiti nell’ambito della sorveglianza del mercato o dell’ispezione
+
+generale risulta che uno strumento di misurazione non è conforme alle prescrizioni,
+l’infrazione è punita secondo le disposizioni penali previste agli articoli 21–24 della
+legge federale del 9 giugno 1977 sulla metrologia, agli articoli 23–30 LOTC e
+
 4
 5
 
-RS 941.298.2
+[RU 2002 4342, 2006 1089 n. III 5. RU 2006 3439 art. 8]. Vedi ora l’O del 5 lug. 2006
+sugli emolumenti dell’Ufficio federale di metrologia (RS 941.298.2).
 RS 941.298.1
 
 9
@@ -617,11 +620,6 @@ RS 941.298.1
 
 Commercio
 
-4 Se da controlli eseguiti nell’ambito della sorveglianza del mercato o dell’ispezione
-
-generale risulta che uno strumento di misurazione non è conforme alle prescrizioni,
-l’infrazione è punita secondo le disposizioni penali previste agli articoli 21–24 della
-legge federale del 9 giugno 1977 sulla metrologia, agli articoli 23–30 LOTC e
 all’articolo 248 del Codice penale6. L’autorità di controllo riscuote un emolumento
 calcolato secondo il tempo impiegato.
 Art. 29
@@ -660,8 +658,7 @@ immessi sul mercato;
 
 d.
 
-i controlli cui gli strumenti di misurazione vanno sottoposti dopo
-l’immissione sul mercato.
+i controlli cui gli strumenti di misurazione vanno sottoposti dopo l’immissione sul mercato.
 
 2 L’organo di coordinamento elabora progetti d’esecuzione all’attenzione dei servizi
 
@@ -670,14 +667,19 @@ competenti.
 
 zione delle autorità cantonali di sorveglianza che svolgono compiti d’esecuzione e di
 sorveglianza in materia di strumenti di misurazione.
-4 L’Ufficio federale assume la presidenza dell’organo di coordinamento.
+4 Il METAS assume la presidenza dell’organo di coordinamento.
 
 Art. 31
 
-Informazioni da parte dell’Ufficio federale
+Informazioni da parte del METAS
 
-L’Ufficio federale raccoglie informazioni sulle categorie e sui tipi di strumenti di
-misurazione e le trasmette ai servizi competenti.
+Il METAS raccoglie informazioni sulle categorie e sui tipi di strumenti di misurazione e le trasmette ai servizi competenti.
+Art. 32
+
+Rapporto degli organi d’esecuzione
+
+Gli organi d’esecuzione informano, almeno una volta l’anno, i servizi federali competenti sulla propria attività e sui relativi risultati, nonché su avvenimenti particolari
+nell’ambito dei controlli degli strumenti di misurazione.
 
 6
 
@@ -687,14 +689,7 @@ RS 311.0
 
 Strumenti di misurazione
 
-Art. 32
-
 941.210
-
-Rapporto degli organi d’esecuzione
-
-Gli organi d’esecuzione informano, almeno una volta l’anno, i servizi federali competenti sulla propria attività e sui relativi risultati, nonché su avvenimenti particolari
-nell’ambito dei controlli degli strumenti di misurazione.
 
 Capitolo 6: Disposizioni esecutive e finali
 Art. 33
@@ -706,9 +701,9 @@ coordinamento, stabilisce i requisiti specifici relativi all’immissione sul me
 all’utilizzazione di strumenti di misurazione.
 Art. 34
 
-Ufficio federale
+METAS
 
-L’Ufficio federale svolge in particolare i compiti seguenti:
+Il METAS svolge in particolare i compiti seguenti:
 a.
 
 è l’autorità designatrice dei servizi svizzeri che eseguono procedure di valutazione della conformità secondo il capitolo 2 sezione 3;
@@ -737,11 +732,10 @@ f.
 
 decide le modalità d’esecuzione della verificazione;
 
-g.
+g.7
 
-verifica gli strumenti di misurazione delle categorie per le quali gli uffici di
-verificazione non sono competenti o per le quali mancano i laboratori di
-verificazione;
+è competente per verificare gli strumenti di misurazione delle categorie per
+le quali gli uffici di verificazione non sono competenti.
 
 h.
 
@@ -759,22 +753,31 @@ Assistenza amministrativa
 Il servizio federale competente può esigere che l’Amministrazione delle dogane gli
 comunichi, per un periodo determinato, l’importazione di determinati strumenti di
 misurazione.
+Art. 36
+
+Diritto previgente: abrogazione
+
+L’ordinanza del 17 dicembre 19848 sulle verificazioni è abrogata.
+
+7
+
+8
+
+Nuovo testo giusta il n. I 3 dell'O dell'8 set. 2010 concernente la modifica di determinate
+disposizioni riguardanti gli strumenti di misurazione delle immissioni sonore, in vigore
+dal 1° gen. 2011 (RU 2010 4489).
+[RU 1985 56, 1996 987 art. 20 cpv. 2, 1997 2761 n. II lett. b, 1999 133 n. III 1]
 
 11
 
 941.210
-Art. 36
+Art. 37
 
 Commercio
 
-Diritto previgente: abrogazione
-
-L’ordinanza del 17 dicembre 19847 sulle verificazioni è abrogata.
-Art. 37
-
 Disposizioni transitorie
 
-Le ammissioni rilasciate in base all’ordinanza del 17 dicembre 19848 sulle verificazioni rimangono in vigore. Sulla base di tali ammissioni, nuovi strumenti di misurazione possono essere immessi sul mercato e sottoposti a verificazione iniziale ancora
+Le ammissioni rilasciate in base all’ordinanza del 17 dicembre 19849 sulle verificazioni rimangono in vigore. Sulla base di tali ammissioni, nuovi strumenti di misurazione possono essere immessi sul mercato e sottoposti a verificazione iniziale ancora
 per 10 anni.
 Art. 38
 
@@ -782,12 +785,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 30 ottobre 2006.
 
-7
-8
+9
 
 12
 
-[RU 1985 56, 1996 987 art. 20 cpv. 2, 1997 2761 n. II lett. b, 1999 133 n. III 1]
 [RU 1985 56, 1996 987 art. 20 cpv. 2, 1997 2761 n. II lett. b, 1999 133 n. III 1]
 
 Strumenti di misurazione
@@ -1199,7 +1200,7 @@ Commercio
 
 Salvo indicazione contraria riportata nell’ordinanza specifica concernente lo
 strumento in questione, l’intervallo compreso fra due segni di riferimento
-successivi di un valore misurato deve essere di 1×10n, 2×10n oppure 5×10n,
+successivi di un valore misurato deve essere di 110n, 210n oppure 510n,
 dove n indica un numero intero (zero compreso). Unitamente al valore
 numerico deve figurare l’unità di misura o il simbolo ad essa relativo.
 
@@ -1211,7 +1212,7 @@ da una scala, accompagnati dall’unità di misura.
 9.7
 
 Le unità di misura impiegate e i rispettivi simboli devono essere conformi
-alle disposizioni dell’ordinanza del 23 novembre 19949 sulle unità.
+alle disposizioni dell’ordinanza del 23 novembre 199410 sulle unità.
 
 9.8
 
@@ -1254,7 +1255,7 @@ servizi di pubblica utilità, esso deve essere munito di un visualizzatore
 metrologicamente controllato facilmente accessibile al consumatore senza
 alcun ausilio. Il valore indicato dal visualizzatore è il risultato della misurazione che costituisce la base su cui è calcolato l’importo da corrispondere.
 
-9
+10
 
 20
 
@@ -1918,6 +1919,12 @@ Mandatario del fabbricante
 Gli obblighi spettanti al fabbricante, previsti ai numeri 3.1, 3.5, 6 e 7, possono essere adempiuti, a nome del fabbricante e sotto la sua responsabilità, dal
 suo mandatario domiciliato in Svizzera.
 
+33
+
+941.210
+
+Commercio
+
 MODULO D1
 Dichiarazione di conformità basata sulla garanzia di qualità del processo di
 produzione
@@ -1926,13 +1933,8 @@ produzione
 La dichiarazione di conformità basata sulla garanzia di qualità del processo
 di produzione è la procedura di valutazione della conformità mediante la
 quale il fabbricante adempie gli obblighi definiti nel presente modulo, e
-33
-
-941.210
-
-Commercio
-
 garantisce e dichiara che gli strumenti di misurazione in questione soddisfano i pertinenti requisiti della presente ordinanza.
+
 Documentazione tecnica
 2
 
@@ -1973,9 +1975,6 @@ essere documentati in modo sistematico e ordinato sotto forma di disposizioni, p
 sistema di gestione della qualità deve consentire un’interpretazione coerente
 dei programmi, degli schemi, dei manuali e dei rapporti riguardanti la garanzia della qualità.
 Detta documentazione include, in particolare, un’adeguata descrizione:
-– degli obiettivi di qualità, della struttura organizzativa, delle responsabilità e competenze della direzione in materia di qualità dei prodotti;
-– delle tecniche di fabbricazione, di controllo della qualità e di garanzia
-della qualità, dei processi e degli interventi sistematici che sono utilizzati;
 
 34
 
@@ -1984,10 +1983,15 @@ Strumenti di misurazione
 –
 –
 –
+–
+–
 5.3
 
 941.210
 
+degli obiettivi di qualità, della struttura organizzativa, delle responsabilità e competenze della direzione in materia di qualità dei prodotti;
+delle tecniche di fabbricazione, di controllo della qualità e di garanzia
+della qualità, dei processi e degli interventi sistematici che sono utilizzati;
 degli esami e delle prove che sono eseguiti prima, durante e dopo la
 fabbricazione, con indicazione della frequenza con cui s’intende eseguirli;
 della documentazione in materia di garanzia della qualità, come i rapporti ispettivi e i dati relativi alle prove, alle tarature, alla qualificazione
@@ -2025,6 +2029,12 @@ L’organismo notifica la sua decisione al fabbricante. La notificazione deve
 contenere le conclusioni dell’esame e la motivazione circostanziata della
 decisione.
 
+35
+
+941.210
+
+Commercio
+
 Sorveglianza sotto la responsabilità dell’organismo di valutazione
 della conformità
 6.1
@@ -2036,20 +2046,9 @@ La sorveglianza è intesa a garantire che il fabbricante soddisfi tutti gli obbl
 Il fabbricante consente all’organismo di valutazione della conformità di
 accedere a fini ispettivi ai locali di fabbricazione, d’ispezione, di prove e di
 deposito e gli fornisce tutte le necessarie informazioni, in particolare:
-
-35
-
-941.210
-
-Commercio
-
-–
-–
-–
-
-la documentazione relativa al sistema di gestione della qualità;
-la documentazione tecnica di cui al numero 2;
-i documenti relativi alla garanzia della qualità, come i rapporti ispettivi
+– la documentazione relativa al sistema di gestione della qualità;
+– la documentazione tecnica di cui al numero 2;
+– i documenti relativi alla garanzia della qualità, come i rapporti ispettivi
 e i dati relativi alle prove, alle tarature, alla qualificazione del personale
 impiegato, ecc.
 
@@ -2094,15 +2093,18 @@ interpretato come applicabile a un lotto o a un invio, anziché ai singoli strum
 Per un periodo di dieci anni a decorrere dalla fabbricazione dell’ultimo
 strumento, il fabbricante tiene a disposizione delle autorità competenti:
 – la documentazione di cui al numero 5.1 secondo capoverso;
-– le modifiche di cui al numero 5.5;
-– le decisioni e i rapporti trasmessi dall’organismo di valutazione della
-conformità, di cui ai numeri 5.5, 6.3 e 6.4.
 
 Strumenti di misurazione
 
+–
+–
 10
 
 941.210
+
+le modifiche di cui al numero 5.5;
+le decisioni e i rapporti trasmessi dall’organismo di valutazione della
+conformità, di cui ai numeri 5.5, 6.3 e 6.4.
 
 Ogni organismo di valutazione della conformità comunica periodicamente
 allo Stato contraente che lo ha designato l’elenco delle ammissioni di sistemi
@@ -2146,17 +2148,15 @@ La domanda contiene:
 – la documentazione relativa al sistema di gestione della qualità;
 – la documentazione tecnica relativa al tipo ammesso e una copia del certificato di esame del tipo.
 
-3.2
-
-Il sistema di gestione della qualità deve garantire la conformità degli strumenti di misurazione al tipo descritto nel certificato di esame del tipo e ai
-pertinenti requisiti della presente ordinanza.
-
 37
 
 941.210
+3.2
 
 Commercio
 
+Il sistema di gestione della qualità deve garantire la conformità degli strumenti di misurazione al tipo descritto nel certificato di esame del tipo e ai
+pertinenti requisiti della presente ordinanza.
 Tutti i criteri, i requisiti e le disposizioni adottati dal fabbricante devono
 essere documentati in modo sistematico e ordinato sotto forma di disposizioni, procedure e istruzioni scritte. Questa documentazione relativa al
 sistema di gestione della qualità deve consentire un’interpretazione coerente
@@ -2168,6 +2168,7 @@ Detta documentazione deve includere, in particolare, un’adeguata descrizione:
 del personale impiegato, ecc.;
 – dei mezzi che consentono il controllo dell’efficacia del sistema di
 gestione della qualità.
+
 3.3
 
 L’organismo di valutazione della conformità valuta il sistema di gestione
@@ -2196,9 +2197,6 @@ prevista del sistema di gestione della qualità.
 L’organismo di valutazione della conformità valuta le modifiche proposte e
 decide se il sistema di gestione della qualità modificato continua a soddisfare
 i requisiti di cui al numero 3.2 o se è necessaria una seconda valutazione.
-L’organismo notifica la sua decisione al fabbricante. La notificazione deve
-contenere le conclusioni dell’esame e la motivazione circostanziata della
-decisione.
 
 38
 
@@ -2206,6 +2204,9 @@ Strumenti di misurazione
 
 941.210
 
+L’organismo notifica la sua decisione al fabbricante. La notificazione deve
+contenere le conclusioni dell’esame e la motivazione circostanziata della
+decisione.
 Sorveglianza sotto la responsabilità dell’organismo di valutazione
 della conformità
 4.1
@@ -2252,25 +2253,19 @@ redatta.
 Una copia della dichiarazione è fornita unitamente a ciascuno strumento di
 misurazione immesso sul mercato. Tuttavia questo requisito può essere
 interpretato come applicabile a un lotto o a un invio, anziché ai singoli strumenti, nei casi in cui un gran numero di strumenti sia fornito a un unico utilizzatore.
-
-7
-
-Per un periodo di dieci anni a decorrere dalla fabbricazione dell’ultimo
-strumento, il fabbricante tiene a disposizione delle autorità competenti:
-
 39
 
 941.210
 
 Commercio
 
-–
-–
-–
+7
 
-la documentazione di cui al numero 3.1 secondo capoverso;
-le modifiche di cui al numero 3.5 secondo capoverso;
-le decisioni e i rapporti trasmessi dall’organismo di valutazione della
+Per un periodo di dieci anni a decorrere dalla fabbricazione dell’ultimo
+strumento, il fabbricante tiene a disposizione delle autorità competenti:
+– la documentazione di cui al numero 3.1 secondo capoverso;
+– le modifiche di cui al numero 3.5 secondo capoverso;
+– le decisioni e i rapporti trasmessi dall’organismo di valutazione della
 conformità, di cui al numero 3.5 ultimo capoverso e ai numeri 4.3 e 4.4.
 
 8
@@ -2385,7 +2380,8 @@ L’organismo di valutazione della conformità valuta le modifiche proposte e
 decide se il sistema di gestione della qualità modificato continua a soddisfare
 i requisiti di cui al numero 5.2 o se è necessaria una seconda valutazione.
 L’organismo notifica la sua decisione al fabbricante. La notificazione deve
-contenere le conclusioni dell’esame e la motivazione circostanziata della decisione.
+contenere le conclusioni dell’esame e la motivazione circostanziata della
+decisione.
 
 Sorveglianza sotto la responsabilità dell’organismo di valutazione
 della conformità
@@ -2888,8 +2884,9 @@ dei programmi, degli schemi, dei manuali e dei rapporti riguardanti la garanzia 
 Detta documentazione include, in particolare, un’adeguata descrizione:
 – degli obiettivi di qualità, della struttura organizzativa, delle responsabilità e competenze della direzione in materia di qualità dei prodotti;
 – delle specifiche tecniche di progetto, comprese le norme che devono
-essere applicate, e qualora non siano applicate in modo completo le norme di cui all’articolo 7, dei mezzi che sono impiegati per garantire la
-conformità ai requisiti essenziali della presente ordinanza applicabili
+essere applicate, e qualora non siano applicate in modo completo le
+norme di cui all’articolo 7, dei mezzi che sono impiegati per garantire
+la conformità ai requisiti essenziali della presente ordinanza applicabili
 allo strumento di misurazione in questione;
 – delle tecniche, dei processi e degli interventi sistematici di controllo e
 di verifica di progetto che s’intende applicare nella progettazione degli
@@ -2938,7 +2935,8 @@ L’organismo di valutazione della conformità valuta le modifiche proposte e
 decide se il sistema di gestione della qualità modificato continua a soddisfare
 i requisiti di cui al numero 3.2 o se è necessaria una seconda valutazione.
 L’organismo notifica la sua decisione al fabbricante. La notificazione deve
-contenere le conclusioni dell’esame e la motivazione circostanziata della decisione.
+contenere le conclusioni dell’esame e la motivazione circostanziata della
+decisione.
 Sorveglianza sotto la responsabilità dell’organismo di valutazione
 della conformità
 4.1
@@ -3563,12 +3561,10 @@ Ammissione ordinaria
 
 1.1.1
 
-La domanda d’ammissione va presentata all’Ufficio federale. Di norma,
-prima di ammettere uno strumento di misurazione si procede a un esame del
-tipo conformemente all’allegato 2 modulo B. L’esame del tipo è svolto in un
-laboratorio di prova dell’Ufficio federale, competente per la categoria di
-strumenti di misurazione, o in un laboratorio di prova incaricato dall’Ufficio
-federale.
+La domanda d’ammissione va presentata al METAS. Di norma, prima di
+ammettere uno strumento di misurazione si procede a un esame del tipo conformemente all’allegato 2 modulo B. L’esame del tipo è svolto in un
+laboratorio di prova del METAS, competente per la categoria di strumenti di
+misurazione, o in un laboratorio di prova incaricato dal METAS.
 
 1.1.2
 
@@ -3578,37 +3574,32 @@ richiesta, i mezzi d’esame e il personale qualificato occorrenti.
 
 1.1.3
 
-La documentazione tecnica resta depositata presso l’Ufficio federale.
-Quest’ultimo può inoltre richiedere un esemplare del tipo o parti di esso.
+La documentazione tecnica resta depositata presso il METAS. Quest’ultimo
+può inoltre richiedere un esemplare del tipo o parti di esso.
 
 1.1.4
 
 Il laboratorio di prova redige un rapporto sulle prove e le valutazioni svolte.
-L’Ufficio federale decide dell’ammissione in base al rapporto di prova.
+Il METAS decide dell’ammissione in base al rapporto di prova.
 
 1.1.5
 
-Per provare l’idoneità dello strumento di misurazione, l’Ufficio federale può
-subordinare l’ammissione a esperienze risultanti da normali condizioni
-d’esercizio e rilasciare un’ammissione limitata.
+Per provare l’idoneità dello strumento di misurazione, il METAS può subordinare l’ammissione a esperienze risultanti da normali condizioni d’esercizio
+e rilasciare un’ammissione limitata.
 
 1.1.5.1 L’ammissione limitata è rilasciata per un numero ristretto di strumenti di
 misurazione e, di norma, per un determinato periodo di prova.
-1.1.5.2 Il richiedente deve comunicare all’Ufficio federale e alle competenti autorità
-cantonali l’ubicazione degli strumenti di misurazione che beneficiano di
-un’ammissione limitata. L’Ufficio federale può ordinare l’esecuzione di
-esami complementari a spese del richiedente.
-1.1.5.3 L’ammissione limitata non dà diritto all’ammissione ordinaria. Se quest’ultima è rifiutata, gli strumenti di misurazione devono essere ritirati dal
-mercato. Il richiedente deve avvertire l’utilizzatore di tale restrizione.
+1.1.5.2 Il richiedente deve comunicare al METAS e alle competenti autorità cantonali l’ubicazione degli strumenti di misurazione che beneficiano di
+un’ammissione limitata. Il METAS può ordinare l’esecuzione di esami complementari a spese del richiedente.
+1.1.5.3 L’ammissione limitata non dà diritto all’ammissione ordinaria. Se
+quest’ultima è rifiutata, gli strumenti di misurazione devono essere ritirati
+dal mercato. Il richiedente deve avvertire l’utilizzatore di tale restrizione.
 1.1.6
 
 Se il progetto tecnico corrisponde alle disposizioni legali applicabili alla
-categoria di strumenti di misurazione in questione, l’Ufficio federale rilascia
-al richiedente un certificato d’ammissione. In tale certificato sono definite le
-eventuali condizioni o limitazioni relative alla validità del certificato o, se
-necessario, i requisiti per l’impiego dello strumento di misurazione. Tutti gli
+categoria di strumenti di misurazione in questione, il METAS rilascia al richiedente un certificato d’ammissione. In tale certificato sono definite le eventuali condizioni o limitazioni relative alla validità del certificato o, se necessario, i requisiti per l’impiego dello strumento di misurazione. Tutti gli
 elementi pertinenti della documentazione tecnica sono allegati al certificato
-d’ammissione e una copia è conservata all’Ufficio federale.
+d’ammissione e una copia è conservata al METAS.
 
 1.1.7
 
@@ -3629,22 +3620,19 @@ può in seguito essere rinnovato per periodi della durata di dieci anni ciascuno
 
 1.1.9
 
-Per determinati tipi di strumenti di misurazione, l’Ufficio federale può
-subordinare l’ammissione alla possibilità di manutenzione e, se del caso, di
-riparazione in tempo utile.
+Per determinati tipi di strumenti di misurazione, il METAS può subordinare
+l’ammissione alla possibilità di manutenzione e, se del caso, di riparazione
+in tempo utile.
 
-1.1.10 Il richiedente informa l’Ufficio federale di ogni modifica dello strumento di
-misurazione suscettibile di pregiudicare la conformità ai requisiti essenziali
-o alle condizioni di validità del certificato. L’Ufficio federale decide se la
-modifica richiede un esame complementare. Rilascia una nuova ammissione
-sotto forma di complemento del certificato d’ammissione originale.
-1.1.11 L’ammissione è revocata se il titolare, nonostante diffida scritta da parte
-dell’Ufficio federale, disattende le prescrizioni legali o le decisioni, oppure
-immette sul mercato strumenti di misurazione che non sono conformi
-all’ammissione o che non sono soddisfacenti dal profilo metrologico. Di norma la revoca dell’ammissione non ha alcun effetto sugli strumenti già
-immessi sul mercato.
-1.1.12 L’Ufficio federale rende pubblici il rilascio, la revoca o la scadenza delle
-ammissioni.
+1.1.10 Il richiedente informa il METAS di ogni modifica dello strumento di misurazione suscettibile di pregiudicare la conformità ai requisiti essenziali o alle
+condizioni di validità del certificato. Il METAS decide se la modifica richiede un esame complementare. Rilascia una nuova ammissione sotto forma di
+complemento del certificato d’ammissione originale.
+1.1.11 L’ammissione è revocata se il titolare, nonostante diffida scritta da parte del
+METAS, disattende le prescrizioni legali o le decisioni, oppure immette sul
+mercato strumenti di misurazione che non sono conformi all’ammissione o
+che non sono soddisfacenti dal profilo metrologico. Di norma la revoca
+dell’ammissione non ha alcun effetto sugli strumenti già immessi sul mercato.
+1.1.12 Il METAS rende pubblici il rilascio, la revoca o la scadenza delle ammissioni.
 1.2
 
 Ammissione generale
@@ -3660,8 +3648,8 @@ devono essere muniti di una marcatura.
 
 1.2.3
 
-Tale marcatura deve essere approvata dall’Ufficio federale, che accerta in
-particolare che non vi sia possibilità di confusione con marcature già approvate.
+Tale marcatura deve essere approvata dal METAS, che accerta in particolare
+che non vi sia possibilità di confusione con marcature già approvate.
 
 1.2.4
 
@@ -3674,8 +3662,9 @@ e. la marcatura apposta sullo strumento di misurazione.
 
 1.2.5
 
-L’Ufficio federale decide che uno strumento di misurazione di un determinato tipo non beneficia o non può più beneficiare dell’ammissione generale, se
-le condizioni d’ammissione non sono rispettivamente non sono più adempite.
+Il METAS decide che uno strumento di misurazione di un determinato tipo
+non beneficia o non può più beneficiare dell’ammissione generale, se le
+condizioni d’ammissione non sono rispettivamente non sono più adempite.
 
 1.2.6
 
@@ -3683,7 +3672,7 @@ L’ammissione generale ha una durata di validità illimitata.
 
 1.2.7
 
-L’Ufficio federale pubblica l’elenco delle marcature approvate.
+Il METAS pubblica l’elenco delle marcature approvate.
 
 1.2.8
 
@@ -3704,7 +3693,7 @@ Ammissione individuale
 
 Se particolari condizioni d’esercizio nel luogo d’impiego di uno strumento
 di misurazione esigono un disciplinamento derogante alle prescrizioni in
-vigore, l’utilizzatore o l’istallatore, o se del caso il fabbricante, deve chiedere all’Ufficio federale un’ammissione individuale.
+vigore, l’utilizzatore o l’istallatore, o se del caso il fabbricante, deve chiedere al METAS un’ammissione individuale.
 
 1.3.2
 
@@ -3743,7 +3732,8 @@ certificato e lo strumento di misurazione esaminato deve essere garantita.
 
 2.4
 
-L’Ufficio federale può riconoscere le verificazioni iniziali estere, a condizione che soddisfino i requisiti svizzeri.
+Il METAS può riconoscere le verificazioni iniziali estere, a condizione che
+soddisfino i requisiti svizzeri.
 
 65
 
@@ -3778,7 +3768,7 @@ La marcatura di rifiuto, che dichiara nulla una verificazione,
 1.4
 
 Sigilli privati
-L’Ufficio federale tiene un elenco dei sigilli privati.
+Il METAS tiene un elenco dei sigilli privati.
 
 2
 
@@ -3787,20 +3777,20 @@ Segni distintivi dell’organismo competente
 2.1
 
 Ufficio federale di metrologia
-− METAS; oppure
-− MET.
+ METAS; oppure
+ MET.
 
 2.2
 
 Uffici cantonali di verificazione
-− la sigla del Cantone e il numero d’ordine;
-− per il Principato del Liechtenstein: la sigla FL e il numero d’ordine.
+ la sigla del Cantone e il numero d’ordine;
+ per il Principato del Liechtenstein: la sigla FL e il numero d’ordine.
 
 2.3
 
 Laboratori di verificazione
-− il numero di una o due cifre;
-− la combinazione di due segni alfanumerici, eccettuati quelli menzionati
+ il numero di una o due cifre;
+ la combinazione di due segni alfanumerici, eccettuati quelli menzionati
 ai numeri 2.1 e 2.2.
 
 2.4
@@ -3808,8 +3798,8 @@ ai numeri 2.1 e 2.2.
 Privati
 Il segno distintivo di un privato, rappresentato da un numero d’ordine, può
 essere combinato con il sigillo privato. Il segno deve essere scelto in modo
-da escludere qualsiasi possibilità di scambio di persone. L’Ufficio federale
-tiene un apposito elenco.
+da escludere qualsiasi possibilità di scambio di persone. Il METAS tiene un
+apposito elenco.
 
 66
 
@@ -3825,12 +3815,11 @@ Ufficio federale di metrologia (METAS)
 
 941.210
 
-Il sigillo dell’Ufficio federale apposto su
+Il sigillo del METAS apposto su
 documenti è rappresentato dallo stemma della
 Confederazione al centro di un cerchio.
-All’interno del cerchio è impresso il nome
-dell’Ufficio federale e la sigla nelle tre lingue
-ufficiali.
+All’interno del cerchio è impresso il nome del
+METAS e la sigla nelle tre lingue ufficiali.
 
 67
 
