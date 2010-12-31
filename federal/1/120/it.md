@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
 title: "Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI)"
 short: "LMSI"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della sicurezza interna
 120
 
 (LMSI)
-del 21 marzo 1997 (Stato 1° gennaio 2010)
+del 21 marzo 1997 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 54 capoverso 1 e 57 capoverso 2 della Costituzione federale1,
@@ -55,10 +55,10 @@ RS 101
 FF 1994 II 1004
 3
 Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3703 3709; FF 2005 5009).
+(RU 2006 3703; FF 2005 5009).
 4
 Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3703 3709; FF 2005 5009).
+(RU 2006 3703; FF 2005 5009).
 
 1
 
@@ -71,7 +71,8 @@ Sicurezza della Confederazione
 a.
 
 la valutazione periodica della situazione di minaccia da parte delle autorità
-politiche e il conferimento di mandati agli organi preposti alla sicurezza interna (organi di sicurezza);
+politiche e il conferimento di mandati agli organi preposti alla sicurezza
+interna (organi di sicurezza);
 
 b.
 
@@ -127,11 +128,11 @@ singolo Cantone.
 
 2
 
-Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3703 3709; FF 2005 5009).
+Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703;
+FF 2005 5009).
 Introdotta dal n. I della LF del 24 mar. 2006 (RU 2006 3703; FF 2005 5009).
 Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5091 5092; FF 2007 5875).
+(RU 2009 5091; FF 2007 5875).
 
 Misure per la salvaguardia della sicurezza interna
 
@@ -190,18 +191,21 @@ Cantone.
 12
 
 Nuovo testo giusta il n. II 1 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore
-dal 1° gen. 2008 (RS 192.12).
+dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 RS 192.12
 Nuova espr. giusta il n. I 1 dell'O del 4 dic. 2009 sull’adeguamento di disposizioni legali
 in seguito all’istituzione del Servizio delle attività informative della Confederazione, in
-vigore dal 1° gen. 2010 (RU 2009 6921). Di detta modifica é stato tenuto conto in tutto
-il presente testo.
+vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente
+testo.
 Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
 3
 
@@ -209,9 +213,9 @@ legali in seguito al trasferimento delle unità di informazioni del Servizio di 
 
 Sicurezza della Confederazione
 
-3 Le persone incaricate dai Cantoni dell’adempimento dei compiti secondo la presen-
+3 Le persone incaricate dai Cantoni dell’adempimento dei compiti secondo la pre-
 
-te legge sottostanno al diritto cantonale che regge la funzione di servizio e
+sente legge sottostanno al diritto cantonale che regge la funzione di servizio e
 all’autorità cantonale di sorveglianza.
 Art. 7
 
@@ -262,11 +266,13 @@ nell’ambito dei loro compiti.
 4
 
 Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 Abrogato dal n. II 1 dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
-extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
+extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
 Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
 Misure per la salvaguardia della sicurezza interna
 
@@ -298,9 +304,9 @@ Art. 12
 
 Obbligo d’informazione dei Cantoni
 
-I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di minacce concrete per la sicurezza interna o esterna. Forniscono inoltre le informazioni
-che essi sono tenuti a comunicare in virtù dei mandati generali di informazione (art.
-11) o di mandati del SIC.
+I Cantoni informano spontaneamente il SIC quando vengono a conoscenza di
+minacce concrete per la sicurezza interna o esterna. Forniscono inoltre le informazioni che essi sono tenuti a comunicare in virtù dei mandati generali di informazione
+(art. 11) o di mandati del SIC.
 Art. 13
 
 Comunicazioni e informazioni di altri servizi
@@ -319,7 +325,8 @@ confine e delle dogane;
 
 b.
 
-organi della sicurezza militare, dell’informazione militare e dei controlli militari;
+organi della sicurezza militare, dell’informazione militare e dei controlli
+militari;
 
 c.
 
@@ -345,8 +352,9 @@ g.
 autorità competenti per il rilascio dei permessi di trasporto di determinati
 beni.
 
-Nuova espressione giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). Di detta modifica è
+Nuova espr. giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). Di detta mod. è
 tenuto conto in tutto il presente testo.
 
 5
@@ -408,9 +416,9 @@ raccomandare il blocco ai provider svizzeri, se il materiale di propaganda
 non si trova su un server svizzero.22
 
 Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3703 3709; FF 2005 5009).
+in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
+Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703;
+FF 2005 5009).
 RS 172.021
 Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
 legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
@@ -455,7 +463,8 @@ ricerca dell’identità o del soggiorno delle persone;
 
 f.
 
-osservazione dei fatti in luoghi pubblici e liberamente accessibili, anche ricorrendo a registrazioni di immagini e suoni;
+osservazione dei fatti in luoghi pubblici e liberamente accessibili, anche
+ricorrendo a registrazioni di immagini e suoni;
 
 g.
 
@@ -486,9 +495,10 @@ dati mediante una procedura di richiamo. Il Consiglio federale fissa in dettagli
 premesse per il collegamento degli organi cantonali di sicurezza. Il DDPS disciplina
 i diritti d’accesso.23
 
-4 Il sistema d’informazione è gestito separatamente dagli altri sistemi d’informa-
+4 Il
 
-zione della polizia o dell’amministrazione.24
+sistema d’informazione è gestito separatamente dagli altri sistemi d’informazione della polizia o dell’amministrazione.24
+
 5 Il Consiglio federale definisce le diverse categorie di dati, fissa le durate massime
 
 di conservazione dei dati e veglia segnatamente affinché i dati poco affidabili siano
@@ -497,9 +507,10 @@ di conservazione dei dati e veglia segnatamente affinché i dati poco affidabili
 24
 
 Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-Nuovo testo giusta il n. 1 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di
-polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361).
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+Nuovo testo giusta il n. II 1 dell'all. 1 del codice di diritto processuale penale svizzero
+del 5 ott. 2007, in vigore dal 1°gen. 2011 (RU 2010 1881; FF 2006 989).
 
 7
 
@@ -511,14 +522,16 @@ verificati periodicamente al fine di determinare se essi siano ancora necessari
 all’adempimento dei compiti definiti nella presente legge. In caso contrario essi
 devono essere cancellati nel sistema d’informazione. Un controllo interno della
 protezione dei dati garantisce la qualità e la rilevanza dei dati.
-6 Nei singoli casi, la Polizia giudiziaria federale comunica al SIC, informandone
+6 Nei singoli casi, la Polizia giudiziaria federale comunica al Servizio di analisi e
 
-simultaneamente l’autorità penale competente, i seguenti dati risultanti da procedure
-delle indagini preliminari che possono essere trattati nel sistema d’informazione:
+prevenzione, dandone simultanea informazione all’autorità penale competente, i
+seguenti dati risultanti da procedure delle indagini preliminari che possono essere
+trattati nel sistema d’informazione:
 a.
 
-i dati relativi a persone incolpate, se esistono indizi che esse possano fornire
-informazioni concernenti una messa in pericolo della sicurezza interna o esterna;
+i dati relativi a persone incolpate, se esistono indizi ch’esse possano fornire
+informazioni concernenti una messa in pericolo della sicurezza interna o
+esterna;
 
 b.
 
@@ -529,7 +542,7 @@ dell’articolo 260ter del Codice penale25;
 
 c.
 
-i dati raccolti in modo riconoscibile per le persone interessate.26
+i dati raccolti in modo riconoscibile da parte delle persone interessate.26
 
 Art. 16
 
@@ -556,7 +569,8 @@ Comunicazione di dati personali
 
 residenti in Svizzera, ai quali il SIC è autorizzato nel singolo caso a comunicare dati
 personali, nella misura necessaria per la salvaguardia della sicurezza interna ed
-esterna o il controllo dell’adempimento dei compiti. Le informazioni ottenute, ugualmente utili per il perseguimento penale o la lotta contro la criminalità organizzata, sono messe tempestivamente a disposizione delle autorità competenti.
+esterna o il controllo dell’adempimento dei compiti. Le informazioni ottenute,
+ugualmente utili per il perseguimento penale o la lotta contro la criminalità organizzata, sono messe tempestivamente a disposizione delle autorità competenti.
 
 25
 26
@@ -564,8 +578,8 @@ esterna o il controllo dell’adempimento dei compiti. Le informazioni ottenute,
 8
 
 RS 311.0
-Nuovo testo giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+Nuovo testo giusta il n. II 1 dell'all. 1 del codice di diritto processuale penale svizzero
+del 5 ott. 2007, in vigore dal 1°gen. 2011 (RU 2010 1881; FF 2006 989).
 
 Misure per la salvaguardia della sicurezza interna
 
@@ -638,9 +652,9 @@ raccomandazione volta a correggerli.29
 
 RS 0.101
 Abrogato dal n. 1 dell’all. alla LF del 3 ott. 2008 sul servizio informazioni civile, con
-effetto dal 1° gen. 2010 (RS 121).
-Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.3).
+effetto dal 1° gen. 2010 (RU 2009 6565; FF 2008 3439 3457).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore
+dal 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
 
 9
 
@@ -676,6 +690,7 @@ razione, militari e terzi che collaborano a progetti classificati nell’ambito 
 
 30
 31
+
 32
 33
 34
@@ -685,36 +700,39 @@ razione, militari e terzi che collaborano a progetti classificati nell’ambito 
 a.
 
 hanno conoscenza, in modo regolare e approfondito, dell’attività governativa
-o di importanti affari di politica della sicurezza e possono avere influsso sugli stessi;
+o di importanti affari di politica della sicurezza e possono avere influsso
+sugli stessi;
 
 b.
 
-hanno regolarmente accesso a segreti concernenti la sicurezza interna o esterna o ad informazioni che, se svelate, potrebbero minacciare l’adempimento di compiti importanti della Confederazione;
+hanno regolarmente accesso a segreti concernenti la sicurezza interna o
+esterna o ad informazioni che, se svelate, potrebbero minacciare l’adempimento di compiti importanti della Confederazione;
 
 c.
 
 hanno, in quanto militari, accesso a informazioni, materiali o impianti classificati;
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Nuovo testo del secondo e del terzo per. giusta il n. 1 dell’all. alla legge del 17 giu. 2005
+sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197;
+FF 2001 3764).
+RS 235.1
+Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore
+dal 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore
+dal 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
+
+Misure per la salvaguardia della sicurezza interna
+
+120
 
 d.
 
 collaborano, in quanto partner contrattuali o impiegati di questi ultimi, a
 progetti classificati della Confederazione o devono essere oggetto di controllo in virtù di convenzioni sulla protezione di segreti;
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Nuovo testo del secondo e del terzo per. giusta il n. 1 dell’all. alla legge del 17 giu. 2005
-sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-RS 235.1
-Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.3).
-Nuovo testo giusta il n. 1 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.3).
-
-Misure per la salvaguardia della sicurezza interna
-
 e.
-
-120
 
 hanno regolarmente accesso a dati personali degni di particolare protezione,
 la cui divulgazione potrebbe gravemente pregiudicare i diritti individuali
@@ -726,8 +744,9 @@ che cooperano direttamente a compiti della Confederazione secondo la presente
 legge. Essi possono richiedere la collaborazione del SIC.
 3 Il controllo di sicurezza è effettuato prima dell’elezione alla carica o funzione o
 
-dell’attribuzione del mandato. La persona sottoposta al controllo deve essere consenziente. In casi speciali il Consiglio federale può prevedere la ripetizione periodica
-del controllo.
+dell’attribuzione del mandato. La persona sottoposta al controllo deve essere consenziente; rimane salvo l’articolo 113 capoverso 1 lettera d della legge militare del
+3 febbraio 199535. In casi speciali il Consiglio federale può prevedere la ripetizione
+periodica del controllo.36
 4 Il Consiglio federale emana una lista degli uffici dell’Amministrazione federale e
 
 delle funzioni dell’esercito per i quali è necessario il controllo di sicurezza. I capi dei
@@ -744,6 +763,9 @@ nenti il modo di vita della persona interessata, segnatamente le relazioni perso
 strette e quelle familiari, la situazione finanziaria, i rapporti con l’estero e le attività
 atte a minacciare in maniera illegale la sicurezza interna ed esterna. Non sono raccolti dati sull’esercizio dei diritti costituzionali.
 2 I dati possono essere rilevati:
+
+35
+36
 
 a.
 
@@ -770,6 +792,16 @@ f.
 
 mediante interrogazione personale dell’interessato.
 
+RS 510.10
+Nuovo testo giusta il n. 1 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+
+11
+
+120
+
+Sicurezza della Confederazione
+
 Art. 21
 
 Esecuzione del controllo di sicurezza
@@ -781,20 +813,13 @@ sicurezza in collaborazione con il SIC.
 
 e della valutazione del rischio per la sicurezza. La persona controllata può, entro
 dieci giorni, consultare i documenti del controllo e chiedere la rettificazione dei dati
-
-11
-
-120
-
-Sicurezza della Confederazione
-
 errati nonché, se si tratta di documenti della Confederazione, esigere la distruzione
 dei dati superati o l’apposizione di una nota di contestazione. Alla limitazione
-dell’informazione si applica l’articolo 9 della legge federale del 19 giugno 199235
+dell’informazione si applica l’articolo 9 della legge federale del 19 giugno 199237
 sulla protezione dei dati.
 3 Se la dichiarazione di sicurezza non viene rilasciata o è vincolata a riserve, la
 
-persona interessata può ricorrere al Tribunale amministrativo federale.36
+persona interessata può ricorrere al Tribunale amministrativo federale.38
 4 Il servizio specializzato sottopone per scritto la valutazione del rischio per la sicu-
 
 rezza all’autorità competente in merito alla nomina o al conferimento della funzione.
@@ -804,14 +829,14 @@ capoverso 1 lettera d.
 5 Il Consiglio federale disciplina i dettagli del controllo di sicurezza, segnatamente i
 
 diritti di consultazione delle persone interessate e dell’autorità di nomina nonché la
-conservazione, l’ulteriore utilizzazione e la distruzione dei dati. …37
+conservazione, l’ulteriore utilizzazione e la distruzione dei dati. …39
 
 Sezione 5: Compiti relativi alla protezione di persone ed edifici
 Art. 22
 
 Principi
 
-1 Il fedpol38 assicura, in collaborazione con le autorità cantonali, la protezione delle
+1 Il fedpol40 assicura, in collaborazione con le autorità cantonali, la protezione delle
 
 autorità e degli edifici della Confederazione nonché delle persone e degli edifici di
 cui la Confederazione deve garantire la sicurezza in virtù di obblighi di diritto internazionale pubblico.
@@ -820,17 +845,9 @@ cui la Confederazione deve garantire la sicurezza in virtù di obblighi di dirit
 
 caso di bisogno speciale o di minaccia accresciuta, metterli a disposizione delle
 competenti autorità cantonali dopo aver sentito i governi cantonali.
-4 Il personale incaricato della protezione delle persone, delle autorità e degli edifici
-
-secondo la presente legge può applicare la coercizione di polizia e misure di polizia
-se il suo mandato lo richiede e per quanto i beni giuridici da proteggere lo giustifichino. La legge del 20 marzo 200839 sulla coercizione è applicabile.40
-
-35
-36
 
 37
 38
-
 39
 40
 
@@ -838,22 +855,23 @@ se il suo mandato lo richiede e per quanto i beni giuridici da proteggere lo giu
 
 RS 235.1
 Nuovo testo giusta il n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
-FF 2007 5575).
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Per. abrogato dal n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale
-del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-Nuova espressione giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). Di detta modifica è
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+Nuova espr. giusta il n. I 1 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261). Di detta mod. è
 tenuto conto in tutto il presente testo.
-RS 364
-Introdotto dal n. 1 dell’all. alla L del 20 marzo 2008 sulla coercizione, in vigore dal
-1° gen. 2009 (RS 364).
 
 Misure per la salvaguardia della sicurezza interna
 
-Art. 23
-
 120
+
+4 Il personale incaricato della protezione delle persone, delle autorità e degli edifici
+
+secondo la presente legge può applicare la coercizione di polizia e misure di polizia
+se il suo mandato lo richiede e per quanto i beni giuridici da proteggere lo giustifichino. La legge del 20 marzo 200841 sulla coercizione è applicabile.42
+Art. 23
 
 Protezione delle autorità federali
 
@@ -874,7 +892,7 @@ gli edifici e le manifestazioni per la cui protezione vengono impiegati altri
 servizi.
 
 2 Per tutti gli edifici in cui sono sistemate autorità federali, l’immediata polizia
-(art. 14 della LF del 26 mar. 193441 sulle garanzie politiche e di polizia in favore
+(art. 14 della LF del 26 mar. 193443 sulle garanzie politiche e di polizia in favore
 della Confederazione) è esercitata dai capi dei Dipartimenti, gruppi, uffici o altre
 autorità federali che vi sono sistemati. Essi prendono le misure di protezione adeguate, d’intesa con il fedpol.
 3I
@@ -890,7 +908,7 @@ autorità federali che sono sistemati negli edifici interessati.
 5 Il Dipartimento federale di giustizia e polizia istituisce un comitato di coordina-
 
 zione che progetta lo schema secondo l’articolo 5 capoverso 1 lettera b, coordina le
-misure importanti e sostiene fedpol nei suoi compiti.42
+misure importanti e sostiene fedpol nei suoi compiti.44
 Art. 24
 
 Esecuzione degli obblighi risultanti dal diritto
@@ -901,11 +919,15 @@ all’adempimento degli obblighi di protezione che incombono alla Svizzera in vi
 del diritto internazionale pubblico; se necessario, collaborano con i servizi di sicurezza delle organizzazioni internazionali o delle missioni diplomatiche stabilite sul
 loro territorio nonché con le autorità di polizia estere competenti per le questioni di
 sicurezza nelle regioni di frontiera.
-
 41
-
 42
+43
 
+44
+
+RS 364
+Introdotto dal n. 1 dell’all. alla L del 20 marzo 2008 sulla coercizione, in vigore dal
+1° gen. 2009 (RU 2008 5463; FF 2006 2327).
 [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I
 414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1]. Vedi ora la L del 13 dic. 2002 sul
 Parlamento (RS 171.10).
@@ -918,7 +940,7 @@ legali in seguito al trasferimento delle unità di informazioni del Servizio di 
 
 Sicurezza della Confederazione
 
-Sezione 5a:43
+Sezione 5a:45
 Misure contro la violenza in occasione di manifestazioni sportive
 Art. 24a
 
@@ -930,7 +952,7 @@ di manifestazioni sportive
 dati su persone che hanno avuto un comportamento violento in occasione di manifestazioni sportive in Svizzera e all’estero.
 2 Nel sistema d’informazione possono essere registrate informazioni su persone
 contro cui sono stati pronunciati divieti di recarsi in un Paese determinato, misure
-secondo il diritto cantonale volte a prevenire gli atti violenti in occasione di manifestazioni sportive o altre misure quali divieti di accedere agli stadi, se la misura:44
+secondo il diritto cantonale volte a prevenire gli atti violenti in occasione di manifestazioni sportive o altre misure quali divieti di accedere agli stadi, se la misura:46
 
 a.
 
@@ -969,16 +991,15 @@ le condizioni per il collegamento degli organi cantonali di sicurezza e discipli
 diritti d’accesso.
 8 Le autorità preposte all’esecuzione possono comunicare i dati personali di cui al
 capoverso 1 agli organizzatori di manifestazioni sportive in Svizzera, se i dati sono
-
-43
-44
+45
+46
 
 14
 
-Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007
-RU 2006 3703 3709; FF 2005 5009).
+Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 3703;
+FF 2005 5009).
 Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5091 5092; FF 2007 5875).
+(RU 2009 5091; FF 2007 5875).
 
 Misure per la salvaguardia della sicurezza interna
 
@@ -996,10 +1017,10 @@ di violenza in occasione di manifestazioni sportive. La protezione della fonte v
 garantita.
 10 Il diritto di ottenere informazioni relative ai dati che figurano nel sistema d’infor-
 
-mazione e il diritto di farli rettificare sono retti dagli articoli 5 e 8 della legge federale del 19 giugno 199245 sulla protezione dei dati. Il fedpol comunica alla persona
+mazione e il diritto di farli rettificare sono retti dagli articoli 5 e 8 della legge federale del 19 giugno 199247 sulla protezione dei dati. Il fedpol comunica alla persona
 interessata la registrazione e la cancellazione dei dati che la riguardano nel sistema
 d’informazione.
-Art. 24b46
+Art. 24b48
 Art. 24c
 
 Divieto di recarsi in un Paese determinato
@@ -1007,7 +1028,7 @@ Divieto di recarsi in un Paese determinato
 1 Il fedpol può vietare a una persona, per un periodo determinato, di lasciare la
 
 Svizzera per recarsi in un Paese determinato se:
-a.47 essa è colpita da un divieto di accedere a un’area determinata, poiché è comprovato che ha partecipato ad atti violenti contro persone o oggetti in occasione di manifestazioni sportive; e
+a.49 essa è colpita da un divieto di accedere a un’area determinata, poiché è comprovato che ha partecipato ad atti violenti contro persone o oggetti in occasione di manifestazioni sportive; e
 b.
 
 in base al suo comportamento si deve presumere che essa parteciperà ad atti
@@ -1027,15 +1048,15 @@ motivi gravi per recarsi nel Paese di destinazione.
 5 Il fedpol pronuncia il divieto mediante decisione formale. I Cantoni e il Servizio
 
 centrale possono presentare la relativa richiesta.
-45
-46
 47
+48
+49
 
 RS 235.1
-Abrogato n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010
-(RU 2009 5091 5092; FF 2007 5875).
+Abrogato n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 5091;
+FF 2007 5875).
 Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5091 5092; FF 2007 5875).
+(RU 2009 5091; FF 2007 5875).
 
 15
 
@@ -1045,20 +1066,20 @@ Sicurezza della Confederazione
 
 6 Il divieto è segnalato nel Sistema di ricerca informatizzato di polizia (RIPOL;
 
-art. 15 della LF del 13 giu. 200848 sui sistemi d’informazione di polizia della Confederazione).49
-Art. 24d e 24e 50
-Art. 24f51
+art. 15 della LF del 13 giu. 200850 sui sistemi d’informazione di polizia della Confederazione).51
+Art. 24d e 24e 52
+Art. 24f53
 
 Età minima
 
 Le misure secondo l’articolo 24c sono pronunciate solo contro persone che hanno
 compiuto i dodici anni.
-Art. 24g52
+Art. 24g54
 
 Effetto sospensivo
 
 Il ricorso contro una decisione sulle misure secondo l’articolo 24c ha effetto sospensivo solo se non ne risulta pregiudicato lo scopo della misura e se l’autorità di ricorso o il giudice lo accorda espressamente in una decisione incidentale.
-Art. 24h53
+Art. 24h55
 
 Sezione 6: Disposizioni organizzative
 Art. 25
@@ -1066,7 +1087,7 @@ Art. 25
 Controllo parlamentare
 
 Il controllo parlamentare è assicurato dalla Delegazione delle Commissioni della
-gestione conformemente alla legge 23 marzo 196254 sui rapporti fra i Consigli.
+gestione conformemente alla legge 23 marzo 196256 sui rapporti fra i Consigli.
 Art. 26
 
 Controllo amministrativo
@@ -1076,27 +1097,27 @@ Controllo amministrativo
 SIC siano controllate. Il DDPS stabilisce ogni anno un piano di controllo che è
 coordinato con i controlli parlamentari.
 
-48
-49
 50
 51
 52
 53
 54
+55
+56
 
 16
 
 RS 361
 Nuovo testo giusta il n. 1 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di
-polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361).
-Abrogati dal n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010
-(RU 2009 5091 5092; FF 2007 5875).
+polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+Abrogati dal n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 5091;
+FF 2007 5875).
 Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5091 5092; FF 2007 5875).
+(RU 2009 5091; FF 2007 5875).
 Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° gen. 2010
-(RU 2009 5091 5092; FF 2007 5875).
-Abrogato n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010
-(RU 2009 5091 5092; FF 2007 5875).
+(RU 2009 5091; FF 2007 5875).
+Abrogato n. I della LF del 3 ott. 2008, con effetto dal 1° gen. 2010 (RU 2009 5091;
+FF 2007 5875).
 [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I
 414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1]. Vedi ora la L del 13 dic. 2002 sul
 Parlamento (RS 171.10).
@@ -1149,6 +1170,15 @@ Esecuzione
 
 Il Consiglio federale è incaricato dell’esecuzione della presente legge. Esso emana le
 disposizioni d’esecuzione.
+Art. 31
+
+Modifica del diritto vigente
+
+…57
+
+57
+
+La modifica può essere consultata alla RU 1998 1546.
 
 17
 
@@ -1156,14 +1186,6 @@ disposizioni d’esecuzione.
 
 Sicurezza della Confederazione
 
-Art. 31
-
-Modifica del diritto vigente
-
-La legge federale del 19 giugno 199255 sulla protezione dei dati è modificata come
-segue:
-Art. 24
-Abrogato
 Art. 32
 
 Referendum ed entrata in vigore
@@ -1171,14 +1193,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:56
+Data dell’entrata in vigore:58
 Sezione 4: 1o gennaio 1999
 Rimanenti disposizioni: 1o luglio 1998
 
-55
-56
+58
 
 18
 
-RS 235.1
-DCF del 15 giu. 1998 (RU 1998 1558)
+DCF del 15 giu. 1998.
