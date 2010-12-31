@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "551.1"
 title: "Loi sur la police cantonale"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/50501/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9547"
 format: "pdf"
 ---
@@ -64,10 +64,13 @@ c) aux autorités judiciaires.
 
 Les autres départements peuvent requérir la police cantonale par
 l'intermédiaire du Département.
+
 3
 
-Une autorité ne peut user du droit de réquisition que pour appliquer les lois
-et autres textes légaux qui déterminent son organisation et ses attributions.
+Une autorité ne peut user du droit de réquisition que pour appliquer les
+lois et autres textes légaux qui déterminent son organisation et ses
+attributions.
+
 Coopération
 policière
 intracantonale
@@ -88,6 +91,7 @@ compétences et devoirs que celle-ci sur l'ensemble du territoire cantonal.
 Le Département peut, d'entente avec les conseils communaux concernés,
 passer des conventions portant sur la coopération entre la police cantonale
 et les polices communales.
+
 Coopération
 policière
 extracantonale
@@ -203,8 +207,8 @@ chef de la Section de la protection de la population et de la sécurité sont, d
 par leur fonction, officiers de la police cantonale.8)
 4
 
-Le Code de procédure pénale de la République et Canton du Jura2) fixe
-les conditions pour acquérir le titre d'officier de police judiciaire (OPJ).
+La loi d'introduction du Code de procédure pénale suisse2) fixe les
+conditions pour acquérir le titre d'officier de police judiciaire (OPJ).9)
 Matériel
 
 Art. 14 La police cantonale est dotée de l'armement, de l'équipement et de
@@ -249,8 +253,8 @@ ayant le grade de premier lieutenant ou de lieutenant.
 2
 
 Elle est en outre composée de sous-officiers supérieurs (adjudants et
-sergents-majors), de sous-officiers (sergents et caporaux), d'appointés et de
-gendarmes, dont le nombre est arrêté par le Gouvernement.
+sergents-majors), de sous-officiers (sergents et caporaux), d'appointés et
+de gendarmes, dont le nombre est arrêté par le Gouvernement.
 Uniforme
 
 Art. 18 1 Les agents de la gendarmerie territoriale portent l'uniforme, sauf
@@ -261,8 +265,8 @@ Il est interdit à toute personne étrangère à la police cantonale de porter
 l'uniforme ou des vêtements pouvant être confondus avec celui-ci, sous
 peine de l'amende; les objets constitutifs du corps du délit peuvent être
 saisis.6)
-E. Police judiciaire
 
+E. Police judiciaire
 Mission
 
 Art. 19 La police judiciaire est spécialement chargée de la prévention et de
@@ -301,8 +305,9 @@ est assisté d'un ou de plusieurs sous-officiers supérieurs.
 2
 
 Elle est en outre composée de sous-officiers supérieurs (adjudants et
-sergents-majors), de sous-officiers (sergents et caporaux), d'appointés et de
-gendarmes, dont le nombre est arrêté par le Gouvernement.
+sergents-majors), de sous-officiers (sergents et caporaux), d'appointés et
+de gendarmes, dont le nombre est arrêté par le Gouvernement.
+
 Uniforme
 
 Art. 23 1 Les agents de la section des opérations et de la circulation portent
@@ -326,6 +331,7 @@ et de sa vie privée.
 
 Les droits et les devoirs des agents de la police cantonale peuvent faire
 l'objet d'un code de déontologie soumis à l'approbation du Gouvernement.
+
 Conditions
 d'admission
 
@@ -414,6 +420,7 @@ cessation des fonctions.
 
 Cette autorisation n'est pas requise en cas de citation comme agent
 dénonciateur.
+
 3
 
 L'autorisation ne peut être refusée que si un intérêt public majeur l'exige.
@@ -434,6 +441,7 @@ République et Canton du Jura4).
 Les autorités judiciaires peuvent signaler au Gouvernement les
 manquements d'un organe de police judiciaire propres à entraîner une
 sanction disciplinaire.
+
 IV. Principes régissant l'intervention de la police
 En général
 
@@ -543,6 +551,8 @@ Le vice-chancelier : Jean-Claude Montavon
 7)
 8)
 
+9)
+
 RSJU 101
 RSJU 321.1
 RSJU 173.111.3
@@ -553,5 +563,7 @@ législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1e
 Introduite par le ch. I de la loi du 19 décembre 2008, en vigueur depuis le 1er avril 2009
 Nouvelle teneur selon le ch. I de la loi du 19 décembre 2008, en vigueur depuis le
 1er avril 2009
+Nouvelle teneur selon l'article 58, alinéa 5, de la loi d'introduction du Code de procédure
+pénale suisse du 16 juin 2010 (RSJU 321.1), en vigueur depuis le 1er janvier 2011
 
 10
