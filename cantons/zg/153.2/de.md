@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/108333/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/108336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Aufgehoben durch die Zusammenlegung von Grundbuch- und Vermessungsamt (GS 28, 77
 2)
 
 1
-2. A. – 1. 8. 2009 – 8
+2. A. – 1. 1. 2011 – 12
 
 153.2
 § 31)
@@ -103,30 +103,30 @@ Die Sicherheitsdirektion gliedert sich in folgende Ämter:
 1. Direktionssekretariat
 2. Polizei1)
 3. Amt für Migration1)
-4. Amt für Straf- und Massnahmenvollzug
-5. Strafanstalt2)
+4. Vollzugs- und Bewährungsdienst2)
+5. Strafanstalt3)
 6. Amt für Feuerschutz
 7. Strassenverkehrsamt
-8. Amt für Zivilschutz und Militär3)
+8. Amt für Zivilschutz und Militär4)
 9. … 4)
 2
 Administrativ zugeteilt ist der Sicherheitsdirektion die kantonale Gebäudeversicherung.
 3
-… 4)
+…5)
 §7
 Gesundheitsdirektion
 1
 Die Gesundheitsdirektion gliedert sich in folgende Ämter:
 1. Direktionssekretariat
 2. Medizinalamt
-3. Ambulante Psychiatrische Dienste5)
+3. Ambulante Psychiatrische Dienste6)
 4. Gesundheitsamt
-5. … 5)
-6. Amt für Verbraucherschutz6)
+5. …6)
+6. Amt für Verbraucherschutz7)
 7. Rettungsdienst
-8. … 7)
+8. …8)
 2
-… 5)
+…6)
 §8
 Finanzdirektion
 1
@@ -135,23 +135,25 @@ Die Finanzdirektion gliedert sich in folgende Ämter:
 2. Finanzverwaltung
 3. Steuerverwaltung
 Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
+Fassung gemäss § 11 V Justizvollzug vom 7. Dez. 2010 (GS 30, 795); in Kraft am 1. Jan. 2011.
 Fassung gemäss Änderung vom 17. Dez. 2002 (GS 27, 611); in Kraft am 1. Jan. 2003.
-Fassung gemäss Änderung vom 26. Sept. 2006 (GS 28, 793); in Kraft am 1. Jan. 2007.
 4)
-Aufgehoben durch Änderung vom 26. Sept. 2006.
+Fassung gemäss Änderung vom 26. Sept. 2006 (GS 28, 793); in Kraft am 1. Jan. 2007.
 5)
+Aufgehoben durch Änderung vom 26. Sept. 2006.
+6)
 Fassung resp. Aufhebung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am
 1. Jan. 2004.
-6)
-Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
 7)
+Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
+8)
 Aufgehoben durch Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
 1)
 2)
 3)
 
 3
-2. A. – 1. 8. 2009 – 8
+2. A. – 1. 1. 2011 – 12
 
 153.2
 4. Personalamt
