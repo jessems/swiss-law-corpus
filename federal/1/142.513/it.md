@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordinanza del 12 aprile 2006 concernente il sistema d'informazione centrale sulla migrazione (Ordinanza SIMIC)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla migrazione
 142.513
 
 (Ordinanza SIMIC)
-del 12 aprile 2006 (Stato 1° gennaio 2010)
+del 12 aprile 2006 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 20 giugno 20031 sul sistema d’informazione per il settore
@@ -241,7 +241,7 @@ f.
 
 i rilasci di nuovi permessi di domicilio;
 Introdotta dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RS 431.021).
+in vigore dal 1° gen. 2008 (RU 2007 6719).
 RS 831.10
 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5615).
@@ -526,18 +526,18 @@ le Commissioni tripartite previste quali organi di controllo nell’articolo 7
 capoverso 1 lettera b della legge dell’8 ottobre 199936 sui lavoratori distaccati in Svizzera: per lo svolgimento dei loro compiti giusta l’articolo 11
 dell’ordinanza del 21 maggio 200337 sui lavoratori distaccati in Svizzera;
 
-k.38 le autorità cantonali e comunali dello stato civile: esclusivamente per l’identificazione delle persone in relazione con eventi di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione
-domestica, nonché per evitare l’elusione del diritto in materia di stranieri
-giusta gli articoli 97a capoverso 1 del Codice civile39 e 6 capoverso 2 della
-legge federale del 18 giugno 200440 sull’unione domestica registrata;
+k.38 gli uffici dello stato civile, le autorità cantonali di vigilanza sullo stato civile
+e l’Ufficio federale dello stato civile: per l’identificazione delle persone in
+relazione con fatti di stato civile, per la preparazione della celebrazione del
+matrimonio o della registrazione dell’unione domestica, nonché per evitare
+l’elusione del diritto in materia di stranieri secondo gli articoli 97a capo-
+
 33
 34
 35
 36
 37
 38
-39
-40
 
 RS 955.0
 RS 351.1
@@ -545,17 +545,18 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 (RU 2007 5615).
 RS 823.20
 RS 823.201
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-RS 210
-RS 211.231
+Nuovo testo giusta il n. I dell'all. all'O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
 
 7
 
 142.513
-l.
 
 Cittadinanza. Domicilio. Dimora
+
+verso 1 del Codice civile39 e 6 capoverso 2 della legge del 18 giugno 200440
+sull’unione domestica registrata;
+l.
 
 gli uffici cantonali di coordinamento nel settore dell’asilo e dei rifugiati:
 esclusivamente per garantire l’aiuto sociale giusta la LAsi41;
@@ -573,6 +574,8 @@ Dati del settore dell’asilo
 L’UFM può permettere alle autorità seguenti di accedere con procedura di richiamo
 ai dati del settore dell’asilo:
 
+39
+40
 41
 42
 43
@@ -604,17 +607,15 @@ l’identificazione delle persone nell’ambito del controllo delle segnalazioni
 3. i servizi competenti in materia di corrispondenza Interpol nonché la
 centrale d’intervento: esclusivamente per l’identificazione delle persone
 in relazione con compiti nel settore dello scambio intercantonale e
-internazionale delle informazioni di polizia, segnatamente nell’ambito
-della cooperazione con l’Ufficio europeo di polizia (Europol),
-4. i servizi competenti della Polizia giudiziaria federale: esclusivamente
-per l’identificazione delle persone in relazione con l’assistenza ammi-
 
+RS 210
+RS 211.231
 RS 142.31
 Introdotta dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RS 431.021).
+in vigore dal 1° gen. 2008 (RU 2007 6719).
 RS 431.02
 Introdotta dal n. 9 dell’all. all’O del 12 dic. 2008 (RU 2008 6305). Nuovo testo giusta il
-n. II 7 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+n. II 7 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 Nuovo testo giusta il n. 9 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6305).
 Nuovo testo giusta il n. I 6 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
@@ -624,6 +625,8 @@ RS 361.0
 
 Ordinanza SIMIC
 
+4.
+
 5.
 6.
 7.
@@ -632,7 +635,10 @@ c.
 
 142.513
 
-nistrativa e in occasione di inchieste della polizia di sicurezza e della
+internazionale delle informazioni di polizia, segnatamente nell’ambito
+della cooperazione con l’Ufficio europeo di polizia (Europol),
+i servizi competenti della Polizia giudiziaria federale: esclusivamente
+per l’identificazione delle persone in relazione con l’assistenza amministrativa e in occasione di inchieste della polizia di sicurezza e della
 polizia giudiziaria nonché nell’ambito dello scambio intercantonale e
 internazionale delle informazioni di polizia,
 il servizio competente in materia di documenti e di ricerche di persone
@@ -669,19 +675,16 @@ h.
 le autorità fiscali cantonali: per i loro compiti in materia di riscossione
 dell’imposta alla fonte;
 
-i.52 le autorità cantonali e comunali dello stato civile: esclusivamente per l’identificazione delle persone in relazione con eventi di stato civile e per la preparazione della celebrazione del matrimonio o della registrazione dell’unione
-domestica, nonché per evitare l’elusione del diritto in materia di stranieri
-giusta gli articoli 97a capoverso 1 del Codice civile53 e 6 capoverso 2 della
-legge federale del 18 giugno 200454 sull’unione domestica registrata;
-
+i.52 gli uffici dello stato civile, le autorità cantonali di vigilanza sullo stato civile
+e l’Ufficio federale dello stato civile per l’identificazione delle persone in
+relazione con fatti di stato civile, per la preparazione della celebrazione del
+matrimonio o della registrazione dell’unione domestica, nonché per evitare
 48
 49
 50
 51
 
 52
-53
-54
 
 RS 142.31
 RS 955.0
@@ -689,10 +692,8 @@ RS 351.1
 Nuovo testo giusta il n. II 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-RS 210
-RS 211.231
+Nuovo testo giusta il n. I dell'all. all'O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
 
 9
 
@@ -700,6 +701,8 @@ RS 211.231
 
 Cittadinanza. Domicilio. Dimora
 
+l’elusione del diritto in materia di stranieri secondo gli articoli 97a capoverso 1 del Codice civile53 e 6 capoverso 2 della legge federale del
+18 giugno 200454 sull’unione domestica registrata;
 j.55 i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge
 del 23 giugno 200656 sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero d’assicurato AVS;
 k.57 il Servizio delle attività informative della Confederazione: esclusivamente
@@ -749,6 +752,26 @@ Concessione dell’accesso
 
 Il DFGP disciplina la procedura di conferimento dei diritti d’accesso al SIMIC.
 
+53
+54
+55
+56
+57
+
+10
+
+RS 210
+RS 211.231
+Introdotta dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RU 2007 6719).
+RS 431.02
+Introdotta dal n. 9 dell’all. all’O del 12 dic. 2008 (RU 2008 6305). Nuovo testo giusta il
+n. II 7 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+
+Ordinanza SIMIC
+
+142.513
+
 Sezione 5: Comunicazione dei dati da parte dell’UFM
 Art. 13
 
@@ -758,22 +781,6 @@ Ad autorità od organizzazioni per l’adempimento dei compiti legali
 1 L’UFM può, in un caso specifico o periodicamente, comunicare alle seguenti
 
 autorità od organizzazioni, per l’adempimento dei loro compiti legali, i dati personali trattati nel SIMIC, sotto forma di serie di dati o elenchi elettronici:
-55
-56
-57
-
-10
-
-Introdotta dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RS 431.021).
-RS 431.02
-Introdotta dal n. 9 dell’all. all’O del 12 dic. 2008 (RU 2008 6305). Nuovo testo giusta il
-n. II 7 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
-
-Ordinanza SIMIC
-
-142.513
-
 a.
 
 le autorità di cui agli articoli 9 e 10;
@@ -822,6 +829,12 @@ a organizzazioni private, per scopi pianificatori e scientifici.
 
 resi anonimi se l’UFM impone limitazioni per la protezione della personalità e
 stabilisce in particolare:
+
+58
+59
+60
+61
+
 a.
 
 il modo di utilizzare i dati personali;
@@ -838,7 +851,18 @@ d.
 
 l’obbligo o meno di restituire i dati personali o di distruggerli dopo l’uso.
 
+RS 142.31
+RS 431.012.1
+RS 431.021
+Introdotto dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RU 2007 6719).
+
+11
+
+142.513
 Art. 15
+
+Cittadinanza. Domicilio. Dimora
 
 Ad autorità estere e a privati
 (art. 14 e 15 LSISA)
@@ -847,24 +871,6 @@ Ad autorità estere e a privati
 
 d’informazione concernenti casi specifici emananti da autorità estere o da persone e
 organizzazioni private. L’UFM segnala all’interessato che non vi è obbligo di
-
-58
-59
-60
-61
-
-RS 142.31
-RS 431.012.1
-RS 431.021
-Introdotto dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RS 431.021).
-
-11
-
-142.513
-
-Cittadinanza. Domicilio. Dimora
-
 rispondere alla domanda d’informazione e che l’UFM non comunicherà di sua
 iniziativa l’informazione richiesta.
 2 L’UFM
@@ -908,8 +914,6 @@ Confederazione.
 l’Organizzazione svizzera d’aiuto ai rifugiati, i terzi incaricati della tenuta dei conti
 di garanzia secondo la LAsi64, la Cassa di compensazione svizzera e le casse di
 compensazione cantonali adottano, ciascuno nel proprio ambito specifico, le misure
-d’organizzazione e d’ordine tecnico atte a salvaguardare la sicurezza dei dati personali.
-
 62
 63
 64
@@ -922,9 +926,10 @@ RS 142.31
 
 Ordinanza SIMIC
 
-Art. 18
-
 142.513
+
+d’organizzazione e d’ordine tecnico atte a salvaguardare la sicurezza dei dati personali.
+Art. 18
 
 Archiviazione, cancellazione e limitazione dell’accesso
 (art. 17 lett. c e d LSISA)
@@ -978,19 +983,15 @@ Diritti degli interessati
 
 1 I diritti degli interessati, segnatamente il diritto d’accesso, il diritto di essere infor-
 
-mati in merito alla raccolta dei dati personali e il diritto alla rettifica e alla cancellazione dei dati, sono retti dalle disposizioni della legge federale del 19 giugno 199268
-
-65
+mati in merito alla raccolta dei dati personali e il diritto alla rettifica e alla cancella65
 66
 67
-68
 
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5615).
 RS 142.201
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5615).
-RS 235.1
 
 13
 
@@ -998,6 +999,7 @@ RS 235.1
 
 Cittadinanza. Domicilio. Dimora
 
+zione dei dati, sono retti dalle disposizioni della legge federale del 19 giugno 199268
 sulla protezione dei dati (LPD) e della legge federale del 20 dicembre 196869 sulla
 procedura amministrativa, nonché dagli articoli 111e–111g LStr70.71
 2 L’interessato che intende far valere i propri diritti deve comprovare la propria
@@ -1030,10 +1032,8 @@ di quelle sulla migrazione e sull’attività lucrativa. L’UFM fornisce regola
 singoli su effettivi e movimento degli stranieri registrati nel SIMIC all’Ufficio
 federale di statistica per l’adempimento dei suoi compiti conformemente
 all’ordinanza del 30 giugno 199380 sull’esecuzione di rilevazioni statistiche federali.
-6 Può autorizzare i servizi con diritto d’accesso al SIMIC ad allestire statistiche in
 
-base ai loro propri dati.
-
+68
 69
 70
 71
@@ -1049,6 +1049,7 @@ base ai loro propri dati.
 
 14
 
+RS 235.1
 RS 172.021
 RS 142.20
 Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
@@ -1066,9 +1067,12 @@ RS 431.012.1
 
 Ordinanza SIMIC
 
-Art. 21
-
 142.513
+
+6 Può autorizzare i servizi con diritto d’accesso al SIMIC ad allestire statistiche in
+
+base ai loro propri dati.
+Art. 21
 
 Controlli
 
@@ -1112,11 +1116,6 @@ Art. 23
 Diritto previgente: abrogazione
 
 L’ordinanza del 23 novembre 199483 sul Registro centrale degli stranieri è abrogata.
-Art. 24
-
-Modifica del diritto vigente
-
-La modifica del diritto vigente è disciplinata nell’allegato 3.
 
 81
 82
@@ -1131,9 +1130,14 @@ art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321]
 15
 
 142.513
-Art. 25
+Art. 24
 
 Cittadinanza. Domicilio. Dimora
+
+Modifica del diritto vigente
+
+La modifica del diritto vigente è disciplinata nell’allegato 3.
+Art. 25
 
 Disciplinamento transitorio in caso di guasti seri nella fase
 introduttiva
@@ -1175,6 +1179,17 @@ del 23 giugno 200690 sull’armonizzazione dei registri.
 
 prima attribuzione e comunicazione completa del numero d’assicurato AVS viene
 registrato se si tratta di:
+
+84
+85
+86
+87
+88
+89
+90
+
+16
+
 a.
 
 persone del settore degli stranieri titolari di un permesso di soggiorno valido
@@ -1185,22 +1200,6 @@ b.
 persone del settore dell’asilo la cui procedura di entrata in Svizzera non è
 ancora completata.
 
-3 La procedura della prima comunicazione completa del numero d’assicurato AVS a
-
-SIMIC è disciplinata dagli articoli 133bis e 134quater dell’ordinanza del 31 ottobre
-194791 sull’assicurazione per la vecchiaia e per i superstiti.
-
-84
-85
-86
-87
-88
-89
-90
-91
-
-16
-
 [RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380
 art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321]
 RU 1999 2351, 2001 1752, 2004 4813 all. n. 5
@@ -1210,20 +1209,25 @@ RS 235.1
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5615).
 Introdotto dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RS 431.021).
+in vigore dal 1° gen. 2008 (RU 2007 6719).
 RS 431.02
-RS 831.101
 
 Ordinanza SIMIC
 
-Art. 26
-
 142.513
+
+3 La procedura della prima comunicazione completa del numero d’assicurato AVS a
+
+SIMIC è disciplinata dagli articoli 133bis e 134quater dell’ordinanza del 31 ottobre
+194791 sull’assicurazione per la vecchiaia e per i superstiti.
+Art. 26
 
 Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 29 maggio 2006.
 2 I seguenti campi di dati dell’allegato 1 entrano in vigore il 1° gennaio 2007:
+
+91
 
 –
 
@@ -1244,6 +1248,8 @@ Entrata in vigore
 –
 
 «Il partner registrato è svizzero» (n. IV., 2., i);
+
+RS 831.101
 
 17
 
@@ -1327,7 +1333,7 @@ Quarta e quinta corte del Tribunale amministrativo federale
 Uffici cantonali e comunali del lavoro
 
 Nuovo testo giusta il n. II 7 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 
 Ordinanza SIMIC
 
@@ -4429,8 +4435,8 @@ Partner dell’UFM
 
 32
 
-B A B A A
 Comune di
+B A B A A
 naturalizzazione
 Data decisione
 B A B A A
@@ -6074,7 +6080,7 @@ CD
 CD
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RS 431.021).
+in vigore dal 1° gen. 2008 (RU 2007 6719).
 
 39
 
@@ -6086,234 +6092,71 @@ Allegato 3
 (art. 24)
 
 Modifica del diritto vigente
-Le ordinanze qui appresso sono modificate come segue:
-
-1. Ordinanza del 20 aprile 198394 concernente la procedura di
-approvazione nel diritto in materia di stranieri
-Art. 2
-…
-
-2. Ordinanza del 22 maggio 200295 sull’introduzione della libera
-circolazione delle persone
-Art. 9 cpv. 2
-…
-
-3. Ordinanza del 20 maggio 198796 sulle tasse da riscuotere in
-applicazione della LDDS
-Art. 13 cpv. 2 frase introduttiva, primo periodo e lett. b
-…
-
-4. Ordinanza 2 dell’11 agosto 199997 sull’asilo relativa alle questioni
-finanziarie
-Art. 18 cpv. 2
-…
+…94
 
 94
-95
-96
-97
 
 40
 
-[RU 1983 535, 1986 1482, 1996 2243 I 32, 1998 846, 2002 1769 III 2. RU 2007 5497
-art. 91 n. 2]
-RS 142.203. La modifica qui appresso è inserita nell’O menzionata.
-[RU 1987 784, 1995 5266, 1998 194 art. 30 847, 2002 3985, 2003 1380 art. 18 n. 2 4331,
-2004 1569 II 4, 2006 3363 4869 I 1. RU 2007 5561 art. 14]
-RS 142.312. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-Sistema d’informazione centrale sulla migrazione
-
-142.513
-
-Art. 29 cpv. 1
-…
-Art. 30 cpv. 2
-…
-Art. 31 cpv. 1
-…
-
-5. Ordinanza 3 dell’11 agosto 199998 sull’asilo relativa al trattamento
-di dati personali
-Art. 1 cpv. 1 lett. a e b; 6–8; 11 e 12 cpv. 2, 4 e 5; 14 cpv. 1 nonché gli allegati 1 e 2
-Abrogati
-
-6. Ordinanza del 18 novembre 199299 concernente il sistema AUPER
-automatizzato di registrazione delle persone
-Ingresso
-…
-Art. 2 cpv. 2
-…
-Art. 3 lett. c
-Abrogata
-Art. 4
-…
-Art. 6 cpv. 1 lett. k, l, n, o, p, q, r, s e t
-Abrogate
-
-98
-99
-
-RS 142.314
-[RU 1992 2425, 1994 2880, 1999 2351 allegato 3, 2000 1227 allegato n. II 2 2937,
-2003 4333, 2004 4813 allegato n. 6]
-
-41
-
-142.513
-
-Cittadinanza. Domicilio. Dimora
-
-Art. 7 lett. c e f
-Abrogate
-Art. 8 cpv. 3, 4 e 5
-Abrogati
-Art. 18 cpv. 4
-…
-Allegato 1
-…
-
-7. Ordinanza del 21 novembre 2001100 sul trattamento dei dati
-segnaletici di natura biometrica
-Art. 12
-…
-Art. 13 cpv. 1 lett. b e c
-b. ...
-c. abrogata
-
-8. Ordinanza del 30 giugno 1993101 sull’esecuzione di rilevazioni
-statistiche federali
-Allegato
-…
-
-9. Ordinanza del 13 gennaio 1999102 sul censimento federale della
-popolazione del 2000
-Art. 26 cpv. 1 primo periodo, cpv. 2 periodo introduttivo e lett. c
-…
-
-100
-101
-102
-
-42
-
-RS 361.3. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 431.012.1. La modifica qui appresso è inserita nell’O menzionata.
-[RU 1999 921, 2003 3686, 2006 1945. RU 2009 241 art. 28]
-
-Sistema d’informazione centrale sulla migrazione
-
-142.513
-
-10. Ordinanza del 30 giugno 1993103 sul Registro delle imprese e
-degli stabilimenti
-Allegato
-…
-
-11. Ordinanza del 21 maggio 2003104 sui lavoratori distaccati in
-Svizzera
-Art. 6 cpv. 8
-…
-Allegato
-abrogato
-
-12. Ordinanza del 6 ottobre 1986105 che limita l’effettivo degli stranieri
-Art. 47 cpv. 1 e 3
-…
-
-13. Ordinanza del 12 aprile 1995106 concernente i sussidi della
-Confederazione per la riduzione dei premi nell’assicurazione malattie
-Art. 10a lett. a
-…
-
-103
-104
-105
-
-RS 431.903. La modifica qui appresso è inserita nell’O menzionata.
-RS 823.201. La modifica qui appresso è inserita nell’O menzionata.
-[RU 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040, 1993 1460
-2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726, 2002 1769 1778 3571
-4167, 2004 4389 5397, 2005 4841, 2006 4705 II 87 4739 I 4 4869 I 6, 2007 4967.
-RU 2007 5497 art. 91 n. 2]
-106 [RU 1995 1377, 1996 1978, 2001 141 214 927 3913. RU 2007 6071 art. 9 cpv. 1]
-
-43
-
-142.513
-
-Cittadinanza. Domicilio. Dimora
-
-14. L’ordinanza del 25 agosto 2004107 sull’Ufficio di comunicazione
-in materia di riciclaggio di denaro
-Art. 5 cpv. 1 lett. b
-…
-
-107
-
-44
-
-RS 955.23. La modifica qui appresso è inserita nell’O menzionata.
+Le modifiche possono essere consultate alla RU 2006 1945.
 
 142.513
 
 Sistema d’informazione centrale sulla migrazione
 
-Allegato 4108
+Allegato 495
 (art. 2 lett. a n. 5)
 
 Accordi di associazione alla normativa di Schengen e di Dublino
 1. Accordi di associazione alla normativa di Schengen
 Gli Accordi di associazione alla normativa di Schengen comprendono gli accordi
 seguenti:
-
-108
-109
-110
-111
-112
-113
-
 a.
 
-Accordo del 26 ottobre 2004109 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 200496 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-Accordo del 26 ottobre 2004110 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200497 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-Accordo del 17 dicembre 2004111 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200498 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-Accordo del 28 aprile 2005112 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 200599 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 e.
 
-Protocollo del 28 febbraio 2008113 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein
+Protocollo del 28 febbraio 2008100 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein
 sull’adesione del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione Svizzera riguardante
 l’associazione della Confederazione Svizzera all’attuazione, all’applicazione
 e allo sviluppo dell’acquis di Schengen.
 
+95
+
 Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
+96
 RS 0.362.31
+97
 RS 0.362.1
+98
 RS 0.362.32
+99
 RS 0.362.33
-RS 0.362.311. Non ancora pubblicato.
+100 RS 0.362.311. Non ancora pubblicato.
 
-45
+41
 
 142.513
 
@@ -6323,35 +6166,35 @@ Cittadinanza. Domicilio. Dimora
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi
 seguenti:
 
-114
-115
-116
-117
+101
+102
+103
+104
 
-46
+42
 
 a.
 
-Accordo del 26 ottobre 2004114 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
+Accordo del 26 ottobre 2004101 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
 lo Stato competente per l’esame di una domanda di asilo introdotta in uno
 degli Stati membri o in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 2004115 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004102 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 2008116 tra la Confederazione Svizzera, Comunità
+Protocollo del 28 febbraio 2008103 tra la Confederazione Svizzera, Comunità
 europea e il Principato del Liechtenstein dell’accordo tra la Confederazione
 Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di
 asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 2008117 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 2008104 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
