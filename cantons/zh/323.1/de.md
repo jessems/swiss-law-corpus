@@ -1,124 +1,174 @@
 ---
 jurisdiction: "ZH"
 number: "323.1"
-title: "Verordnung über die Gebühren- und Entschädigungsansätze der Strafverfolgungsbehörden"
+title: "Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgungsbehörden"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/323.1-059.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/323.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21918"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Gebühren- und Entschädigungsansätze der Strafverfolgungsbehörden[^1]
+Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgungsbehörden (GebV StrV)
 
-(vom 18. Januar 1978)[^2]
+(vom 24. November 2010)[^1][^2]
 
-Der Regierungsrat beschliesst:
+Der Regierungsrat,
 
-# I. Staatsgebühren
+gestützt auf § 199 Abs. 2 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010 (GOG)[^3] und Art. 424 der Strafprozessordnung vom 5. Oktober 2007 (StPO)[^4],
 
-###### § 1[^1]
+beschliesst:
 
-<sup>1</sup> Die Strafverfolgungsbehörden setzen die Staatsgebühr im Sinne von § 201 GVG[^3] innerhalb der in den nachfolgenden Bestimmungen festgesetzten Ansätze fest nach
+# A. Allgemeines
 
-- a. dem Zeitaufwand,
-- b. der Bedeutung und der Schwierigkeit des Falls.
+###### § 1 Geltungsbereich
 
-<sup>2</sup> Sie berücksichtigen dabei den Aufwand der Polizei angemessen.
+Diese Verordnung gilt für folgende Strafverfolgungsbehörden:
 
-<sup>3</sup> In der Staatsgebühr sind die Schreib- und Zustellgebühren, die Gebühren für die Vorladungen und die Kosten für Telekommunikation enthalten.
+- a. Staatsanwaltschaften und Oberstaatsanwaltschaft,
+- b. Jugendanwaltschaften und Oberjugendanwaltschaft,
+- c. Statthalterämter.
 
-###### § 2[^4]
+# B. Gebühren
 
-Die im folgenden festgesetzten Ansätze können bei besonders umfangreichen Verfahren oder mehreren Angeschuldigten bis auf das Doppelte, in Ausnahmefällen auch um mehr, erhöht werden.
+###### § 2 Bemessungsgrundlagen
 
-###### § 3[^1]
+<sup>1</sup> Grundlagen für die Festsetzung der Gebühren sind
 
-Bei Strafbefehlen wird die Staatsgebühr nach den Ansätzen der Gerichtsgebühren für Urteile der Einzelrichter gemäss § 12 Abs. 1 Ziff. 1 und 2 der Verordnung des Obergerichts über die Gerichtsgebühren[^5] festgelegt.
+- a. der Zeitaufwand der Strafverfolgungsbehörde, einschliesslich der Polizei,
+- b. die Bedeutung und Schwierigkeit des Falls.
 
-###### § 4[^1]
+<sup>2</sup> In besonders aufwendigen Verfahren können die Höchstansätze der Gebühren gemäss §§ 3–8 bis zum Doppelten, in Ausnahmefällen bis zum Vierfachen überschritten werden.
 
-Bei Einstellungsverfügungen beträgt die Staatsgebühr:
+<sup>3</sup> Bei Verfahren mit geringem Aufwand, namentlich bei formellen Erledigungen, können die Mindestansätze der Gebühren gemäss §§ 3–8 unterschritten werden oder es kann von der Erhebung einer Gebühr abgesehen werden.
 
-- a. bei Übertretungen Fr. 100 bis Fr. 1500,
-- b. bei Verbrechen und Vergehen Fr. 150 bis Fr. 20 000.
+###### § 3 Allgemeine Gebühr
 
-###### § 5[^6]
+Sieht diese Verordnung nichts Abweichendes vor, beträgt die Gebühr für Entscheide
 
-###### § 6[^1]
+- a. der Jugendanwaltschaften Fr. 50 bis 1 000
+- b. der übrigen Strafverfolgungsbehörden Fr. 100 bis 4 000
 
-Für Rekurse und Verfügungen sowie für Entscheide in Straf- oder Massnahmevollzugssachen beträgt die von den Staatsanwaltschaften, der Oberstaatsanwaltschaft oder der Direktion der Justiz und des Innern zu erhebende Staatsgebühr Fr. 100 bis Fr. 4000.
+###### § 4 Gebühren der Staatsanwaltschaften
 
-§§ 7–10.[^7]
+<sup>1</sup> Die Gebühren der Staatsanwaltschaften betragen für:
 
-###### § 11
+- a. mit einem Strafbefehl abgeschlossene Untersuchungen Fr. 150 bis 15 000
+- b. mit einer Einstellungsverfügung abgeschlossene Untersuchungen betreffend
+  - 1. Übertretungen Fr. 80 bis 1 500
+  - 2. Verbrechen und Vergehen Fr. 150 bis 20 000
+- c. die Nichtanhandnahme einer Untersuchung Fr. 50 bis 5 000
+- d. mit einer Anklageerhebung oder einem Antrag gemäss Art. 374 StPO[^4] abgeschlossene Untersuchungen Fr. 300 bis 30 000
+- e. selbstständige Einziehungsverfahren nach Art. 376–378 StPO[^4] Fr. 50 bis 15 000
 
-<sup>1</sup> Für die Einsichtnahme in Akten durch Dritte, wie z. B. Versicherungsgesellschaften, wird, entsprechend der Bedeutung der Sache und dem Aufwand an Bemühungen, eine Gebühr bis zu Fr. 1000 erhoben. Diese kann angemessen erhöht werden, wenn es sich um eine besonders aufwendige Untersuchung, insbesondere hinsichtlich Gutachten und Expertisen, handelt und wenn dem interessierten Dritten dadurch entsprechende eigene Auslagen grösseren Umfanges erspart werden.[^4]
+<sup>2</sup> Die Staatsanwaltschaften setzen die Gebühr nach Abs. 1 lit. d zuhanden des Gerichts fest.
 
-<sup>2</sup> Die Einsichtnahme in Akten zu wissenschaftlichen Zwecken erfolgt gebührenfrei.
+###### § 5 Gebühren der Jugendanwaltschaften
 
-# II. Entschädigung von Zeugen, Auskunftspersonen, Geschädigten, Sachverständigen und Dolmetschern[^1]
+<sup>1</sup> Die Gebühren der Jugendanwaltschaften betragen für:
 
-###### § 12[^1]
+- a. mit einem Strafbefehl abgeschlossene Untersuchungen gegen Jugendliche wegen Straftaten, die sie
+  - 1. vor dem vollendeten 15. Altersjahr begangen haben Fr. 50 bis 800
+- 2. nach dem vollendeten 15. Altersjahr begangen haben Fr. 100 bis 1 500
+  - b. mit einer Einstellungsverfügung abgeschlossene Untersuchungen gegen Jugendliche wegen Straftaten, die sie
+- 1. vor dem vollendeten 15. Altersjahr begangen haben Fr. 40 bis 600
+- 2. nach dem vollendeten 15. Altersjahr begangen haben Fr. 80 bis 1 200
+  - c. die Nichtanhandnahme einer Untersuchung Fr. 30 bis 300
+- d. mit einer Anklageerhebung abgeschlossene Untersuchungen gegen Jugendliche wegen Straftaten, die sie
+  - 1. vor dem vollendeten 15. Altersjahr begangen haben Fr. 50 bis 1 600
+  - 2. nach dem vollendeten 15. Altersjahr begangen haben Fr. 100 bis 3 000
 
-Für die Entschädigung von Zeugen, Auskunftspersonen und Sachverständigen findet die Entschädigungsverordnung der obersten Gerichte[^8], für die Entschädigung von Dolmetschern die Dolmetscherverordnung[^9] entsprechende Anwendung.
+<sup>2</sup> Wird die beschuldigte Person auch wegen Straftaten verfolgt, die sie nach Vollendung des 18. Altersjahrs verübt haben soll, richtet sich die Gebühr nach § 4.
 
-###### § 13
+<sup>3</sup> Die Jugendanwaltschaften setzen die Gebühr nach Abs. 1 lit. d und Abs. 2 in Verbindung mit § 4 Abs. 1 lit. d zuhanden des Gerichts fest.
 
-Geschädigte, die durch Verzeigung eine Strafuntersuchung veranlassen, haben in der Regel bei ihrer ersten Einvernahme durch die Strafuntersuchungsbehörden nur Anspruch auf Ersatz der Barauslagen. Für weitere Einvernahmen werden sie wie die übrigen Zeugen entschädigt.
+###### § 6 Gebühren der Statthalterämter
 
-###### § 14
+<sup>1</sup> Die Gebühren der Statthalterämter betragen für:
 
-<sup>1</sup> Wo es geboten erscheint, sollen Sachverständige vor der Erteilung des Auftrages dazu angehalten werden, die ungefähren Kosten ihrer Tätigkeit bekannt zu geben.
+- a. mit einem Strafbefehl abgeschlossene Untersuchungen Fr. 80 bis 2 000
+- b. mit einer Einstellungsverfügung abgeschlossene Untersuchungen Fr. 80 bis 1 500
+- c. die Nichtanhandnahme einer Untersuchung Fr. 50 bis 1 000
+- d. die Führung der Strafuntersuchung nach einer Einsprache gegen einen Strafbefehl Fr. 100 bis 5 000
 
-<sup>2</sup> Bevor der Staatsanwalt den Auftrag zu einem nicht ärztlichen Gutachten erteilt, das voraussichtlich auf mehr als Fr. 20 000 zu stehen kommt, holt er die schriftliche Genehmigung der Oberstaatsanwaltschaft ein.[^10]
+<sup>2</sup> Die Statthalterämter setzen die Gebühr nach Abs. 1 lit. d zuhanden des Gerichts fest.
 
-###### § 15
+###### § 7 Pauschalgebühren
 
-<sup>1</sup> Übersetzte Rechnungen der Sachverständigen sind, falls eine Einigung mit ihnen nicht möglich ist, durch die auftragerteilende Instanz von Amtes wegen herabzusetzen. Gegen solche Entscheide steht dem Rechnungssteller innert 10 Tagen der Rekurs an die vorgesetzte Behörde zu.
+<sup>1</sup> In einfachen Fällen können Pauschalgebühren festgesetzt werden, die auch die Auslagen abgelten.
 
-<sup>2</sup> Der Sachverständige wird bei der Auftragserteilung auf dieses Überprüfungsverfahren hingewiesen.[^4]
+<sup>2</sup> Bei der Festsetzung der Pauschalgebühren werden die nach §§ 2–6 bestimmten Gebühren um mindestens 10% und höchstens 25% erhöht.
 
-# III. Bezug der Gebühren, Kosten und Ordnungsbussen[^1]
+<sup>3</sup> Deckt eine erhöhte Gebühr die Auslagen offensichtlich nicht, ist eine Pauschalgebühr unzulässig.
 
-###### § 16
+###### § 8 Kanzleigebühren
 
-Die Anhandnahme eines Rekursverfahrens und die Durchführung von Amtshandlungen, die nicht von Amtes wegen oder auf Grund eines Strafantrages vorzunehmen sind, kann von der Leistung eines angemessenen Barvorschusses abhängig gemacht werden, wenn die interessierte Partei
+<sup>1</sup> Für folgende Amtshandlungen können Gebühren erhoben werden:
 
-- 1. keinen Wohnsitz im Kanton Zürich hat, oder
-- 2. [^10] aus einem erledigten und nicht mehr weiterziehbaren Verfahren vor einer zürcherischen Gerichts- oder Verwaltungsbehörde Kosten schuldet. ...[^11]
+- a. Rechtskraftbescheinigungen Fr. 20
+- b. andere Bescheinigungen und Beurkundungen Fr. 20 bis 50
+- c. Mahnschreiben Fr. 20 bis 50
 
-###### § 17
+<sup>2</sup> Für die Erstellung von Kopien oder die Zustellung von Akten an Verfahrensbeteiligte oder Dritte gelten die Tarife gemäss § 35 der Verordnung über die Information und den Datenschutz vom 28. Mai 2008[^5] sinngemäss. Abweichend von Abs. 3 Satz 2 dieser Bestimmung, werden auch Kosten unter Fr. 50 in Rechnung gestellt.
 
-<sup>1</sup> Bei Bemessung, Auflage und Bezug von Gebühren und Kosten sowie bei der Bemessung von Barvorschüssen ist den Verhältnissen des Betroffenen Rechnung zu tragen.
+<sup>3</sup> Für die übrigen Verrichtungen der Kanzlei kann eine Gebühr von Fr. 10 bis 500 erhoben werden.
 
-<sup>2</sup> Betroffenen, denen die nötigen Mittel fehlen, können die Barvorschüsse und die Gebühren erlassen werden, sofern die Sache nicht als aussichtslos erscheint. Die Behörde kann den Gesuchsteller über seine finanziellen Verhältnisse befragen, Belege verlangen und weitere Verfahrensbeteiligte anhören. Juristischen Personen und Handelsgesellschaften, Sondervermögen, Konkurs- und Nachlassmassen wird die Leistung von Barvorschüssen nicht erlassen.[^1]
+<sup>4</sup> Von kantonalen Amtsstellen werden keine Gebühren erhoben.
 
-###### § 18[^10]
+# C. Auslagen und Entschädigungen
 
-Die von den Staatsanwaltschaften und der Oberstaatsanwaltschaft auferlegten Kosten und Ordnungsbussen werden von der Kasse des zuständigen Bezirksgerichtes bezogen.
+###### § 9 Auslagen
 
-# IV. Inkrafttreten[^1]
+<sup>1</sup> Die Auslagen für Vorladungen, die Telekommunikation sowie die Ausfertigung und Zustellung von Entscheiden sind in den Gebühren enthalten.
 
-###### § 19
+<sup>2</sup> Andere Auslagen gemäss Art. 422 Abs. 2 StPO[^4], auch diejenigen der Polizei, werden unter Vorbehalt von § 7 gesondert verrechnet. Die Strafverfolgungsbehörden reichen dem Gericht mit der Anklageerhebung eine Aufstellung ihrer Auslagen ein.
 
-Diese Verordnung tritt am 1. März 1978 in Kraft. Auf diesen Zeitpunkt wird die Verordnung über die Entschädigungen und die Kosten bei Strafuntersuchungen vom 10. September 1975 aufgehoben.
+###### § 10 Zeugen und Auskunftspersonen
 
-# Übergangsbestimmung zur Änderung vom 28. November 2007
+<sup>1</sup> Die Entschädigung von Zeuginnen und Zeugen sowie Auskunftspersonen richtet sich nach der Entschädigungsverordnung der obersten Gerichte vom 11. Juni 2002[^6].
 
-(OS 62, 520)
+<sup>2</sup> Geschädigte Personen, die Straftaten bei einer Strafverfolgungsbehörde anzeigen oder als Privatklägerschaft gelten, haben in der Regel bei ihrer ersten Einvernahme durch die Strafverfolgungsbehörden nur Anspruch auf Ersatz der Spesen.
 
-Das neue Recht findet auch auf Verfahren Anwendung, die im Zeitpunkt des Inkrafttretens rechtshängig sind.
+###### § 11 Sachverständige
 
-[^1]: Fassung gemäss RRB vom 28. November 2007 (OS 62, 520; ABl 2007, 2226). In Kraft seit 1. Januar 2008.
-[^2]: OS 46, 714 und GS II, 675.
+<sup>1</sup> Sachverständige werden in der Regel nach Aufwand entschädigt. Der Ansatz richtet sich nach den erforderlichen Fachkenntnissen und der Schwierigkeit der Leistung, bei freiberuflich tätigen Sachverständigen in der Regel nach den Ansätzen des jeweiligen Berufsverbandes.
+
+<sup>2</sup> Für Barauslagen der Sachverständigen gelten die Ansätze gemäss § 4 der Entschädigungsverordnung der obersten Gerichte vom 11. Juni 2002[^6].
+
+<sup>3</sup> Können die Kosten für ein Gutachten nicht abgeschätzt werden, ist ein Kostenvoranschlag einzuholen und ein Kostendach zu vereinbaren.
+
+<sup>4</sup> Ist für ein Gutachten mit Kosten von mehr als Fr. 30 000 zu rechnen, ist die schriftliche Genehmigung der Aufsichtsbehörde einzuholen.
+
+# D. Kostenbezug
+
+###### § 12
+
+<sup>1</sup> Die von den Strafverfolgungsbehörden gemäss § 1 lit. a und b auferlegten Gebühren und Auslagen sowie die von ihnen verfügten Ordnungsbussen nach der Strafprozessordnung[^4] und der Jugendstrafprozessordnung[^7] vom 20. März 2009 werden von der zentralen Inkassostelle am Obergericht bezogen.
+
+<sup>2</sup> Die Verordnung des Obergerichts über das Rechnungswesen der Bezirksgerichte und des Obergerichts sowie über das zentrale Inkasso vom 9. April 2003[^8] gilt analog. Die gemäss § 5 der Verordnung zuständige Stelle entscheidet auch über Gesuche um nachträglichen Erlass der durch die Strafverfolgungsbehörden auferlegten Kosten.
+
+# E. Schlussbestimmungen
+
+###### § 13 Ausführungsbestimmungen
+
+Zur einheitlichen Bemessung der Gebühren werden Richtlinien erlassen durch
+
+- a. die Oberstaatsanwaltschaft für die Staatsanwaltschaften,
+- b. die Oberjugendanwaltschaft für die Jugendanwaltschaften,
+- c. die Sicherheitsdirektion für die Statthalterämter.
+
+###### § 14 Übergangsbestimmung
+
+<sup>1</sup> Die Verordnung findet auf die im Zeitpunkt ihres Inkrafttretens hängigen Verfahren Anwendung. Gebühren nach §§ 4 Abs. 1 lit. d, 5 Abs. 1 lit. d und 6 Abs. 1 lit. d werden nur erhoben, wenn nach Inkrafttreten dieser Verordnung Anklage erhoben wird.
+
+<sup>2</sup> Finden auf ein Verfahren weiterhin die Bestimmungen des kantonalen Strafprozessrechts Anwendung, gelten die bisherigen Bestimmungen der jeweiligen Strafverfolgungsbehörden.
+
+[^1]: OS 65, 906; Begründung siehe ABl 2010, 2630.
+[^2]: Inkrafttreten: 1. Januar 2011.
 [^3]: LS 211.1.
-[^4]: Fassung gemäss RRB vom 1. September 1993 (OS 52, 541). In Kraft seit 1. November 1993.
-[^5]: LS 211.11.
-[^6]: Aufgehoben durch RRB vom 8. Mai 1996 (OS 53, 367). In Kraft seit 1. Juni 1996.
-[^7]: Aufgehoben durch RRB vom 28. November 2007 (OS 62, 520; ABl 2007, 2226). In Kraft seit 1. Januar 2008.
-[^8]: LS 211.12.
-[^9]: LS 211.17.
-[^10]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 463). In Kraft seit 1. Januar 2005.
-[^11]: Aufgehoben durch RRB vom 1. September 1993 (OS 52, 541). In Kraft seit 1. November 1993.
+[^4]: SR 312.0.
+[^5]: LS 170.41.
+[^6]: LS 211.12.
+[^7]: SR 312.1.
+[^8]: LS 211.14.
