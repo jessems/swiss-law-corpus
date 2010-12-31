@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.100"
 title: "Enteignungsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/42080/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42084/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7970"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ il chantun Grischun dals 6 da december 2004, DG 801.100; entrà en vigur il
 il chantun Grischun dals 6 da december 2004, DG 801.100; entrà en vigur il
 1. da november 2005
 4) versiun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da december 1999, 413; PCG 1999/2000, 939
-1-1-2009
+1-1-2011
 
 1
 
@@ -84,10 +84,8 @@ dretgs da vischinanza che derivan da la proprietad funsila, plinavant ils
 dretgs da locataris e da fittadins dal bain immobigliar ch'è pertutgà da
 l'expropriaziun.
 2 3)
-Dretgs da bains immobigliars che servan a l'intent public pon
-medemamain vegnir expropriads, sche la lescha na prescriva betg insatge
-auter. Il departament impona a l'expropriant las cundiziuns necessarias per
-mantegnair las colliaziuns u las cundiziuns necessarias en l'interess da la
+Dretgs da bains immobigliars che servan a l'intent public pon medemamain vegnir expropriads, sche la lescha na prescriva betg insatge auter. Il
+departament impona a l'expropriant las cundiziuns necessarias per mantegnair las colliaziuns u las cundiziuns necessarias en l'interess da la
 segirezza publica e dals bains immobigliars vischins.
 3
 Nua ch'i tanscha in dretg real limità, na dastga la proprietad betg vegnir
@@ -116,7 +114,7 @@ CUL 2006, FUC 3323; entrà en vigur il 1. da schaner 2007
 
 2
 
-1-1-2009
+1-1-2011
 
 Lescha d'expropriaziun dal chantun Grischun
 d)
@@ -164,32 +162,21 @@ declerada.
 Ina restricziun dal dretg prenotada en il register funsil po l'exproprià
 laschar stritgar mussond la decleraziun da renunzia.
 
-III.
-
-L'indemnisaziun
-
-Art. 9
-1
-L'expropriaziun sto adina vegnir indemnisada cumplainamain. Princip,
-per
-L'indemnisaziun sto per regla vegnir pajada en daners. Cun il cumpetenza
-fixar geners
 1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
 2a
-1-1-2009
+1-1-2011
 
 3
 
 803.100
 
 Lescha d'expropriaziun dal chantun Grischun
-consentiment da l'exproprià po ina prestaziun reala remplazzar per part u
-dal tuttafatg ina prestaziun en daners.
-2
-Sche l'expropriaziun tutga ina persuna cun dretgs reals che dovra il bain
-immobigliar exproprià absolutamain per pratitgar sia professiun, duai sche
-pussaivel vegnir pajà ina cumpensaziun reala.
+
+III.
+Princip,
+cumpetenza per
+fixar geners
 
 Part integrala da
 l'indemnisaziun
@@ -198,6 +185,18 @@ Calculaziun da la
 valur
 commerziala
 
+L'indemnisaziun
+
+Art. 9
+1
+L'expropriaziun sto adina vegnir indemnisada cumplainamain.
+L'indemnisaziun sto per regla vegnir pajada en daners. Cun il
+consentiment da l'exproprià po ina prestaziun reala remplazzar per part u
+dal tuttafatg ina prestaziun en daners.
+2
+Sche l'expropriaziun tutga ina persuna cun dretgs reals che dovra il bain
+immobigliar exproprià absolutamain per pratitgar sia professiun, duai sche
+pussaivel vegnir pajà ina cumpensaziun reala.
 Art. 10
 L'indemnisaziun sto vegnir fixada resguardond tut ils dischavantatgs che
 l'exproprià ha senza atgna culpa pervia da la privaziun u pervia da la
@@ -228,12 +227,6 @@ speculaziun u d'amaturs.
 2
 Servituts existentas sin il bain immobigliar, cun excepziun da la giudida,
 sco er ils dretgs persunals prenotads en il register funsil ston vegnir
-resguardads tar la stimaziun, medemamain la valur da grevezzas spezialas
-che scrodan tras l'expropriaziun.
-3
-Ils augments e las reducziuns da la valur che resultan da l'ovra da
-l'expropriant na vegnan betg resguardads.
-
 1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
 2a
@@ -243,12 +236,17 @@ A tar l'art. 2a
 
 4
 
-1-1-2009
+1-1-2011
 
 Lescha d'expropriaziun dal chantun Grischun
 
 803.100
 
+resguardads tar la stimaziun, medemamain la valur da grevezzas spezialas
+che scrodan tras l'expropriaziun.
+3
+Ils augments e las reducziuns da la valur che resultan da l'ovra da
+l'expropriant na vegnan betg resguardads.
 Art. 12
 1
 Per servituts expropriadas, cun excepziun da la giudida, e per ils dretgs Indemnisaziun
@@ -301,7 +299,7 @@ ordinarias.
 2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
 2a
-1-1-2009
+1-1-2011
 
 5
 
@@ -333,7 +331,7 @@ po tar ils bains immobigliars pertutgads da l'expropriaziun er vegnir
 prenotada en il register funsil ina restricziun dal dretg da disponer.
 2 4)
 Cuntravenziuns vegnan chastiadas dal departament cun ina multa da
-fin 1000 francs.
+fin 1 000 francs. La procedura sa drizza tenor la lescha davart la giurisdicziun administrativa 5).
 3
 Per il donn che deriva cumprovadamain dal scumond d'expropriaziun sto
 l'expropriant pajar cumplettamain l'indemnisaziun. L'effectiv e la
@@ -348,13 +346,14 @@ per l'expropriaziun.
 
 807.700; entrà en vigur il 1. da schaner 2009
 3) cf. latiers l'art. 3 OECG tar la lescha d'expropriaziun, DG 803.110
-4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+4) versiun tenor la cifra 19 da l'agiunta tar la LItCPP, FUC 2010, 2441; entrà en
 
-2a
+vigur il 1. da schaner 2011
+5) DG 370.100
 
 6
 
-1-1-2009
+1-1-2011
 
 Lescha d'expropriaziun dal chantun Grischun
 
@@ -414,7 +413,7 @@ Versomi/Valendau, la via da la Stussavgia da Versomi fin Safien-Talkirch e la vi
 la Tumleastga da Giuvaulta fin Seglias sco er las vias da colliaziun e las vias da la
 staziun da la VR, ch'èn suttamessas a l'urden chantunal da la polizia stradala.
 
-1-1-2009
+1-1-2011
 
 7
 
@@ -435,8 +434,8 @@ cumissiun d'expropriaziun da trais commembers e da dus suppleants. Il
 president vegn designà da la regenza. La cumissiun decida tgi che maina il
 protocol.
 2 2)
-Per la recusaziun èn decisivas las disposiziuns da la lescha davart
-l'organisaziun giudiziala.
+Per la recusaziun èn decisivas las disposiziuns da la lescha davart la
+giurisdicziun administrativa 3).
 3
 Sche l'ovra cumpiglia plirs circuls d'expropriaziun, fixescha la regenza
 in'unica cumissiun d'expropriaziun.
@@ -448,35 +447,36 @@ b) la dumonda d'extensiun da l'exproprià e da l'expropriant;
 c) ils dretgs contestads;
 d) il gener e la dimensiun da l'indemnisaziun d'expropriaziun;
 e) l'enviament anticipà en il possess e las mesiras colliadas cun quai;
-f) ... 3)
+f) ... 4)
 g) las pretensiuns posteriuras;
 h) la dimensiun da l'indemnisaziun tar la renunzia da l'expropriaziun;
 i) la pussaivladad dal dretg da restituziun e la dimensiun d'ina eventuala
 recumpensa;
-k) 4)las pretensiuns d'indemnisaziun pervia da causals sumegliants a
+k) 5)las pretensiuns d'indemnisaziun pervia da causals sumegliants a
 l'expropriaziun (expropriaziun materiala);
-5)las pretensiuns d'indemnisaziun posteriuras, sche la procedura
+6)las pretensiuns d'indemnisaziun posteriuras, sche la procedura
 l)
 d'expropriaziun n'è betg vegnida fatga u sch'ella n'è betg vegnida
 fatga cunter il donnegià;
-m) 6)l'existenza d'ina expropriaziun materiala.
+m) 7)l'existenza d'ina expropriaziun materiala.
 
 1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
 2a
-2) versiun
+2) versiun tenor la cifra 8 da l'agiunta tar la LOG, FUC 2010, 2579; entrà en vigur
 
-tenor la cifra 12 da l'agiunta tar la lescha davart l'organisaziun
-giudiziala, CUL 2006, FUC 4584; entrà en vigur il 1. da schaner 2008
-3) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
-4) integrà tenor il conclus dal pievel dals 24 da settember 1978; vesair A tar l'art. 1
+il 1. da schaner 2011
+3) DG 370.100
+4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 5) integrà tenor il conclus dal pievel dals 24 da settember 1978; vesair A tar l'art. 1
-6) integrà tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+6) integrà tenor il conclus dal pievel dals 24 da settember 1978; vesair A tar l'art. 1
+7) integrà tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
+
 2a
 
 8
 
-1-1-2009
+1-1-2011
 
 Lescha d'expropriaziun dal chantun Grischun
 
@@ -538,7 +538,7 @@ l'art. 1
 6) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 7) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 8) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
-1-1-2009
+1-1-2011
 
 9
 
@@ -606,7 +606,7 @@ vegnir imponidas al chantun naginas taglias sin midada da maun.
 
 10
 
-1-1-2009
+1-1-2011
 
 Lescha d'expropriaziun dal chantun Grischun
 
@@ -664,7 +664,7 @@ l'artitgel 30.
 2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
 2a
-1-1-2009
+1-1-2011
 
 11
 
@@ -687,9 +687,6 @@ Entrada en vigur,
 aboliziun dal
 dretg vertent
 
-Disposiziuns
-transitoricas
-
 Art. 33
 1 1)
 Il cussegl grond regla la procedura per l'execuziun dal dretg
@@ -710,13 +707,6 @@ proprietad privata giaschonta per intents publics dals 13 da fanadur
 artitgels 2 fin 6 da la lescha da construcziun dals 6 da matg 1894 7).
 1
 
-Art. 35
-1
-Cas, per ils quals l'expropriaziun è gia introducida il mument che questa
-lescha entra en vigur, vegnan tractads tenor il dretg vertent.
-2
-Percunter vegnan applitgadas las disposiziuns da questa lescha davart il
-recurs, l'execuziun da l'expropriaziun ed il dretg da restituziun per tut las
 1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art.
 
 2a
@@ -736,15 +726,23 @@ la lescha davart la planisaziun dal territori dals 20 da matg 1973, DG 801.100
 
 12
 
-1-1-2009
+1-1-2011
 
 Lescha d'expropriaziun dal chantun Grischun
 
 803.100
 
+Art. 35
+1
+Cas, per ils quals l'expropriaziun è gia introducida il mument che questa Disposiziuns
+transitoricas
+lescha entra en vigur, vegnan tractads tenor il dretg vertent.
+2
+Percunter vegnan applitgadas las disposiziuns da questa lescha davart il
+recurs, l'execuziun da l'expropriaziun ed il dretg da restituziun per tut las
 decisiuns che vegnan communitgadas suenter l'entrada en vigur da questa
 lescha.
 
-1-1-2009
+1-1-2011
 
 13

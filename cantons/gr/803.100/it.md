@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.100"
 title: "Enteignungsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/42080/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42084/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7970"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Cantone dei Grigioni del 6 dic. 2004; CSC 801.100; entrata in vigore il 1° nov.
 2005
 4) Testo giusta decreto popolare del 26 nov. 2000; M 14 dic. 1999, 413, PGC
 1999/2000, 939
-1.1.2009
+1.1.2011
 
 1
 
@@ -107,14 +107,14 @@ c) per il trasporto e il deposito del materiale da costruzione;
 1999/2000, 939
 2) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
-AGS 2006, FUC 3415; entrata in vigore il 1° gen. 2007
+AGS 2006, FUC 3415; entrata in vigore il 1° gen. 2007.
 3) Testo giusta decreto popolare del 26 nov. 2000; M 14 dic. 1999, 413, PGC
 
 1999/2000, 939
 
 2
 
-1.1.2009
+1.1.2011
 
 Legge sulle espropriazioni
 d)
@@ -160,7 +160,7 @@ stata annotata.
 
 1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 
-1.1.2009
+1.1.2011
 
 3
 
@@ -228,7 +228,7 @@ Non fanno invece stato per la stima gli aumenti o le diminuzioni di valore deriv
 
 4
 
-1.1.2009
+1.1.2011
 
 Legge sulle espropriazioni
 
@@ -288,7 +288,7 @@ del progetto. Per i progetti che interessano soltanto un numero ristretto di
 giusta art. 31 della legge sulla sistemazione dei corsi d'acqua,
 CSC 807.700; entrato in vigore il 1° gennaio 2009
 
-1.1.2009
+1.1.2011
 
 5
 
@@ -307,15 +307,15 @@ espropriazione
 
 Art. 17
 Dal giorno in cui è stato reso noto al pubblico il deposito dei piani e,
-nella procedura abbreviata , dal giorno in cui si è ricevuta la citazione, non
-è più lecito senza il consenso dell'espropriante prendere provvedimenti di
-diritto o di fatto che rendano l'espropriazione più gravosa. Se necessario,
-l'espropriante può far annotare nel registro fondiario anche una
+nella procedura abbreviata 1), dal giorno in cui si è ricevuta la citazione,
+non è più lecito senza il consenso dell'espropriante prendere provvedimenti di diritto o di fatto che rendano l'espropriazione più gravosa. Se
+necessario, l'espropriante può far annotare nel registro fondiario anche una
 limitazione del diritto di disporre concernente i fondi colpiti
 dall'espropriazione.
-2 1)
+2 2)
 Le contravvenzioni a questo riguardo sono punite dal Dipartimento
-con multa fino a 1000 franchi.
+con multa fino a 1 000 franchi. La procedura si conforma alla legge sulla
+giustizia amministrativa 3).
 3
 L'espropriazione deve risarcire integralmente il danno derivante dal
 bando d'espropriazione. L'effettiva esistenza e l'entità del danno vengono
@@ -326,19 +326,17 @@ V.
 Circondari di
 espropriazione
 
-Commissioni di
-espropriazione
-
 Gli organi di espropriazione
 
 Art. 18
-I circondari d'espropriazione sono stabiliti dal Governo. 2)
-Art. 19
-1 3)
-Per tutti i casi di espropriazione che hanno luogo in un circondario
-d'espropriazione, il Governo nomina una commissione di espropriazione
-1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
-2) Con DG 30 dic. 1958 e 19 mar. 1962 l'intero territorio cantonale è stato ripartito
+I circondari d'espropriazione sono stabiliti dal Governo. 4)
+
+1) cfr. al riguardo l'art. 3 OE della legge sulle espropriazioni, CSC 803.110
+2) Testo giusta numero 19 dell'appendice alla LACPP, FUC 2010, 2470; entrato in
+
+vigore il 1° gennaio 2011
+3) CSC 370.100
+4) Con DG 30 dic. 1958 e 19 mar. 1962 l'intero territorio cantonale è stato ripartito
 
 in circondari d'espropriazione, che corrispondono ai circondari tecnici, fatta
 eccezione della Città di Coira formante un circondario proprio. I circondari
@@ -351,22 +349,25 @@ Samedan e Celerina/Schlarigna attraverso Pontresina - Poschiavo fino a
 Campocologno; inoltre la strada dell'Albula da Preda a La Punt-Chamues-ch e
 le strade d'allacciamento nonché le strade delle stazioni della FR, che
 sottostanno all'ordinanza cantonale sulla polizia della strada
-3) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 
 6
 
-1.1.2009
+1.1.2011
 
 Legge sulle espropriazioni
 
 803.100
 
+Art. 19
+1 1)
+Per tutti i casi di espropriazione che hanno luogo in un circondario Commissioni di
+d'espropriazione, il Governo nomina una commissione di espropriazione espropriazione
 composta di tre membri e due supplenti in carica per 4 anni. Il presidente
 è designato dal Governo. Circa la tenuta del verbale decide la
 commissione stessa.
-2 1)
-Per la ricusa fanno stato le disposizioni della legge sull'organizzazione
-giudiziaria.
+2 2)
+Per la ricusazione fanno stato le disposizioni della legge sulla giustizia
+amministrativa 3).
 3
 Se l'opera da eseguire si estende a più circondari d'espropriazione, il
 Governo designa una commissione d'espropriazione unica.
@@ -378,65 +379,66 @@ b) le domande di ampliamento dell'espropriato e dell'espropriante,
 c) i diritti controversi,
 d) la natura e l'importo dell'indennità dell'espropriazione,
 e) l'immissione anticipata in possesso e i provvedimenti relativi,
-f) ... 2)
+f) ... 4)
 g) le pretese posteriori,
 h) l'ammontare dell'indennità in caso di rinuncia all'espropriazione,
 i) la possibilità della retrocessione e l'ammontare dell'eventuale controprestazione,
-k) 3)le pretese d'indennità per fatti simili a espropriazioni
+k) 5)le pretese d'indennità per fatti simili a espropriazioni
 (espropriazione materiale),
-4)le pretese susseguenti d'indennità se non venne effettuata una
+6)le pretese susseguenti d'indennità se non venne effettuata una
 l)
 procedura d'espropriazione oppure se essa non venne effettuata
 contro il danneggiato.
-m) 5)l'esistenza di un'espropriazione materiale.
-Art. 21 6)
-1
-Il Tribunale amministrativo esercita la vigilanza sulle commissioni Vigilanza
-d'espropriazione.
+m) 7)l'esistenza di un'espropriazione materiale.
 
-1) Testo giusta l'appendice alla legge sull'organizzazione giudiziaria n. 12, AGS
+1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
+2) Testo giusta numero 8 dell'appendice alla LOG, FUC 2010, 2602; entrato in
 
-2006, FUC 4647; entrato in vigore il 1° gen. 2008
-2) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
-3) Introduzione giusta decreto popolare 24 set. 1978. Per la documentazione vedi
-
-nota all'art. 1
-4) Introduzione giusta decreto popolare 24 set. 1978. Per la documentazione vedi
-
-nota all'art. 1
+vigore il 1° gennaio 2011
+3) CSC 370.100
+4) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 5) Introduzione giusta decreto popolare 24 set. 1978. Per la documentazione vedi
 
 nota all'art. 1
-6) Testo giusta l'appendice alla legge sull'organizzazione giudiziaria n. 12, AGS
+6) Introduzione giusta decreto popolare 24 set. 1978. Per la documentazione vedi
 
-2006, FUC 4647; entrato in vigore il 1° gen. 2008
-1.1.2009
+nota all'art. 1
+7) Introduzione giusta decreto popolare 24 set. 1978. Per la documentazione vedi
+
+nota all'art. 1
+1.1.2011
 
 7
 
 803.100
 
+Vigilanza
+
+Tribunale
+amministrativo
+
 Legge sulle espropriazioni
+
+Art. 21 1)
+1
+Il Tribunale amministrativo esercita la vigilanza sulle commissioni
+d'espropriazione.
+2
 Esso esercita in maniera opportuna la vigilanza sul loro funzionamento e
 può impartire loro istruzioni generali.
 3
 Le disposizioni della legge sull'organizzazione giudiziaria relative alla
 vigilanza sulla giustizia si applicano per analogia.
-2
-
-Tribunale
-amministrativo
-
-Art. 22 1)
+Art. 22 2)
 L'espropriante e l'espropriato possono presentare ricorso quando non sia
 esplicitamente disposto in altro modo, al Tribunale amministrativo contro
-tutte le decisioni della commissione d'espropriazione su oggetti. 2)
+tutte le decisioni della commissione d'espropriazione su oggetti. 3)
 2
 Se una parte presenta ricorso, l'altra parte ha diritto di aderivi.
 3
-... 3)
-4
 ... 4)
+4
+... 5)
 1
 
 VI.
@@ -445,8 +447,6 @@ dell'indennità
 
 Pagamento
 dell'indennità
-
-Ripartizione
 
 Esecuzione dell'espropriazione
 
@@ -457,37 +457,39 @@ l'espropriato sia d'accordo di restare più a lungo nel godimento del diritto
 toltogli.
 Art. 24
 1
-... 5)
+... 6)
 2
 Se l'importo esatto dell'indennità non può essere stabilito prima della
 fine dei lavori di costruzione, va pagato dapprima l'80 percento della
 somma presunta e il resto subito dopo la posa dei termini e la
 misurazione.
 3
-... 6)
-Art. 25
-7)L'espropriante può versare al proprietario le indennità pagate per
-l'espropriazione di un fondo e per il deprezzamento di una frazione non
-1
+... 7)
 
-1) Testo giusta decreto popolare 24 set. 1978. Per la documentazione vedi nota
+1) Testo giusta l'appendice alla legge sull'organizzazione giudiziaria n. 12, AGS
+
+2006, FUC 4647; entrato in vigore il 1° gen. 2008.
+2) Testo giusta decreto popolare 24 set. 1978. Per la documentazione vedi nota
 
 all'art. 1
-2) Vedi gli art. 52 sgg. LTA, CSC 370.100
-3) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
+3) Vedi gli art. 52 sgg. LTA, CSC 370.100
 4) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 5) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
-7) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
+7) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 
 8
 
-1.1.2009
+1.1.2011
 
 Legge sulle espropriazioni
 
 803.100
 
+Art. 25
+1 1)
+L'espropriante può versare al proprietario le indennità pagate per Ripartizione
+l'espropriazione di un fondo e per il deprezzamento di una frazione non
 espropriata solo col consenso di eventuali titolari di diritti reali limitati o
 di diritti personali annotati.
 2
@@ -528,31 +530,31 @@ nel registro fondiario sono a carico dell'espropriante.
 3
 Al Cantone non possono essere richieste imposte per il trapasso di proprietà in seguito a espropriazione.
 Art. 28
-1 1)
+1 2)
 Dopo l'introduzione della procedura di stima ad opera del presidente Immissione
 in
 della commissione, eseguito il sopralluogo e udite le persone tenute alla anticipata
 possesso
 cessione, l'espropriante può essere autorizzato a prendere possesso del
-fondo già prima del pagamento dell'indennità, se a causa di un ritardo
-all'espropriante deriverebbero notevoli pregiudizi.
-
 1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
+2) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 
-1.1.2009
+1.1.2011
 
 9
 
 803.100
 
 Legge sulle espropriazioni
-1)Se il presidente della commissione accoglie una tale domanda, deve
+fondo già prima del pagamento dell'indennità, se a causa di un ritardo
+all'espropriante deriverebbero notevoli pregiudizi.
+2 1)
+Se il presidente della commissione accoglie una tale domanda, deve
 contemporaneamente ordinare le misure volte a garantire la futura
 determinazione dell'indennità. Su richiesta dell'espropriato può inoltre
 esigere la prestazione di una garanzia.
 3
 In ogni caso si addebita all'espropriante un interesse del 5 percento dell'indennità definitiva calcolata dal giorno dell'immissione in possesso.
-2
 
 VII.
 Condizioni
@@ -600,7 +602,7 @@ espropriazione.
 
 10
 
-1.1.2009
+1.1.2011
 
 Legge sulle espropriazioni
 
@@ -646,6 +648,6 @@ in vigore il 1o gen. 1979 giusta DG 30 ott. 1978
 costruzioni e la pianificazione, RC 1964, 430, abrogata a sua volta dalla legge
 20 mag. 1973 sulla pianificazione territoriale del Canton Grigione, CSC
 801.100
-1.1.2009
+1.1.2011
 
 11
