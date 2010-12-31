@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/3755/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/3757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Delegation von Kompetenzen des Regierungsrates
-Vom 8. November 1982 (Stand 1. Juli 2010)
+Vom 8. November 1982 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau
 beschliesst:
@@ -46,58 +46,71 @@ Genehmigung und Inkraftsetzung der Grundbücher,
 Herabsetzung und Erlass von Grundbuchabgaben,
 7.
 Namensänderung,
-8.
-Festlegung des Wahltages für Ersatzwahlen für Behörden und Beamte
-der Bezirke,
+8. 4) Festlegung des Wahltages für Ersatzwahlen für Behörden und
+Beamtinnen beziehungsweise Beamte der Bezirke,
 9.
 Genehmigung von Reglementen und Vorschriften der Gemeinden
 betreffend Energieversorgung,
 10. Aufsicht über die Grundbuchämter,
-11. Inpflichtnahme und Entlassung von Bezirksamtmännern und deren
-Stellvertreterinnen oder Stellvertretern,
+
 1)
 2)
 
 3)
+
+4)
 
 SAR 153.100
 Fassung gemäss Verordnung vom 27. September 2000, in Kraft seit 1. November 2000
 (AGS 2000 S. 273).
 Fassung gemäss Verordnung vom 4. März 2009, in Kraft seit 1. Mai 2009 (AGS 2009
 S. 75).
+Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
 
 AGS Bd. 10 S. 734
 
 1
 
 153.111
-12.
+11.
 
-b) 1)
-c) 3)
+b) 3)
+c) 5)
 
 1)
-
 2)
-
 3)
+
+4)
+
+5)
 
 2
 
-Entlassung von Staatsanwältinnen und Staatsanwälten, von
-Jugendanwältinnen und Jugendanwälten sowie von Untersuchungsrichterinnen und Untersuchungsrichtern,
-13. Bezeichnung von Untersuchungsbeamtinnen und Untersuchungsbeamten mit selbstständigen Stellvertretungsfunktionen im Strafuntersuchungswesen,
-14. Wahl von Vertreterinnen und Vertretern der Arbeitgeber- und
+Inpflichtnahme und Entlassung von Bezirksamtmännern und deren
+Stellvertreterinnen oder Stellvertretern,
+12. 1) Anstellung und Entlassung von Staatsanwältinnen und Staatsanwälten
+sowie von Jugendanwältinnen und Jugendanwälten,
+13. 1) Erlass administrativer Weisungen betreffend die Amtsführung der
+Staatsanwaltschaften und der Jugendanwaltschaft,
+14. 1) Kontrolle des Geschäftsgangs der Staatsanwaltschaften und der
+Jugendanwaltschaft,
+15. 1) Behandeln von Aufsichtsbeschwerden betreffend die Amtsführung der
+Staatsanwaltschaften und der Jugendanwaltschaft,
+16. 1) Disziplinierung der vom Regierungsrat angestellten Staatsanwältinnen
+und Staatsanwälte beziehungsweise der Jugendanwältinnen und
+Jugendanwälte,
+17. 1) Wahl von Vertreterinnen und Vertretern der Arbeitgeber- und
 Arbeitnehmerverbände in den Arbeitsgerichten,
-15. Wahl von Kreisgeometern,
-16. Patentierung und Inpflichtnahme von Notarinnen und Notaren,
-17. Regulierung von Gemeindegrenzen,
-18. Vertretung des Kantons in der Konkordatsbehörde der Interkantonalen
+18. 1) Wahl von Kreisgeometerinnen und Kreisgeometern,
+19. 2) Patentierung und Inpflichtnahme von Notarinnen und Notaren,
+20. 2) Regulierung von Gemeindegrenzen,
+21. 2) Vertretung des Kantons in der Konkordatsbehörde der interkantonalen
 Polizeischule Hitzkirch (IPH), bezüglich der Abnahme der
 Jahresrechnung der IPH im Einvernehmen mit dem Departement
 Finanzen und Ressourcen;
 an das Amt für Wirtschaft und Arbeit (AWA):
-1. 2) ...
+1. 4) …
 2.
 Bewilligungen nach Ladenschlussgesetz;
 an das Departement Bildung, Kultur und Sport:
@@ -114,15 +127,9 @@ Vertretung des Kantons im Hochschulrat der Interkantonalen
 Hochschule für Heilpädagogik Zürich (HfH), bezüglich der Abnahme
 der Jahresrechnung der HfH im Einvernehmen mit dem Departement
 Finanzen und Ressourcen,
-4.
-Vertretung des Kantons im Konkordatsrat der Schweizerischen
-Hochschule für Landwirtschaft (SHL), bezüglich der Abnahme der
-Jahresrechnung der SHL im Einvernehmen mit dem Departement
-Finanzen und Ressourcen,
-5.
-Vertretung von 50 % der Stimmen des Kantons an der
-Generalversammlung der Schulverlag Plus AG;
 
+Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
+Eingefügt am 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
 Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 1. April 2003 (AGS 2003
 S. 69).
 Aufgehoben durch Verordnung vom 26. September 2007, in Kraft seit 1. Januar 2008
@@ -131,13 +138,37 @@ Fassung gemäss Ziff. II./1. der Verordnung zum Kulturgesetz (VKG) vom 4. Novemb
 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 378).
 
 153.111
-d) 1) an das Departement Finanzen und Ressourcen:
+4.
+
+d) 1)
+
+e) 3)
+
+f) 4)
+
+1)
+
+2)
+
+3)
+
+4)
+
+5)
+6)
+
+Vertretung des Kantons im Konkordatsrat der Schweizerischen
+Hochschule für Landwirtschaft (SHL), bezüglich der Abnahme der
+Jahresrechnung der SHL im Einvernehmen mit dem Departement
+Finanzen und Ressourcen,
+5.
+Vertretung von 50 % der Stimmen des Kantons an der
+Generalversammlung der Schulverlag Plus AG;
+an das Departement Finanzen und Ressourcen:
 1.
 Genehmigung der Jahresrechnung von Vereinen, Stiftungen und andern
 Institutionen,
 2. 2) Vertretung des Kantons an Eigentümerversammlungen;
-3)
-e)
 an das Departement Gesundheit und Soziales:
 1.
 Ernennung von Zivilkommissären,
@@ -160,38 +191,25 @@ und
 Auflösung
 von
 Familienausgleichskassen,
-8. 4) Vertretung von 50 % der Stimmen des Kantons an den
+8. 2) Vertretung von 50 % der Stimmen des Kantons an den
 Generalversammlungen der Kantonsspital Aarau AG, der Kantonsspital
 Baden AG und der Psychiatrischen Dienste Aargau AG;
-f) 5) an das Departement Bau, Verkehr und Umwelt:
+an das Departement Bau, Verkehr und Umwelt:
 1.
-Erwerb und Veräusserung von Liegenschaften bis zum Preise von
-Fr. 20'000.–,
+Erwerb und Veräusserung von Liegenschaften bis zum Preise von Fr.
+20'000.–,
 2.
 Genehmigung von Abrechnungen über Strassenbauten,
 3.
 Genehmigung der kommunalen Abwasserpläne,
 4.
-Entscheide gemäss § 8 des Reusstalgesetzes vom 15. Oktober 1969 6),
+Entscheide gemäss § 8 des Reusstalgesetzes vom 15. Oktober 1969 5),
 5.
 Entscheid über Einsprachen und bereinigte Bauprojekte für
 Kantonsstrassen mit Baukosten bis zu Fr. 100'000.–,
 6.
 Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den
-Natur- und Landschaftsschutz vom 26. Februar 1985 7),
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-7)
+Natur- und Landschaftsschutz vom 26. Februar 1985 6),
 
 Fassung gemäss Ziff. 1 der Verordnung 2 über die Umsetzung der Regierungsreform vom
 23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 742).
@@ -199,8 +217,6 @@ Eingefügt durch Verordnung vom 7. März 2007, in Kraft seit 1. Mai 2007 (AGS 20
 S. 22).
 Fassung gemäss Ziff. 10 der Verordnung 1 über die Umsetzung der Regierungsreform vom
 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 353).
-Eingefügt durch Verordnung vom 7. März 2007, in Kraft seit 1. Mai 2007 (AGS 2007
-S. 22).
 Fassung gemäss Ziff. 2. der Verordnung über die Anpassung der kantonalen Verordnungen
 an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit 1. Januar 2009
 (AGS 2008 S. 448).
@@ -216,19 +232,27 @@ Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum
 Schutze des Landschaftsbildes der Lägern und des Geissberges
 (Lägernschutzdekret) vom 13. Dezember 1977 1), § 10 des Dekrets über
 den Schutz der Reuss und ihrer Ufer vom 17. März 1966 2), § 11 des
-Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986 3) und § 13 des Dekrets über den
-Schutz des Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD) vom 28. Februar 1989 4) bis zu einer Höhe von
-Fr. 10'000.–,
+Dekrets
+zum
+Schutze
+der
+Hallwilerseelandschaft
+(Hallwilerseeschutzdekret) vom 13. Mai 1986 3) und § 13 des Dekrets
+über den Schutz des Mündungsgebietes Aare–Reuss–Limmat
+(Wasserschlossdekret, WSD) vom 28. Februar 1989 4) bis zu einer
+Höhe von Fr. 10'000.–,
 8.
 Beschluss über Ausgaben für Einzelmassnahmen technischer Natur zu
 Gunsten des öffentlichen Verkehrs bis zum Betrag von Fr. 500'000.–,
 9.
 Bestimmung der Präsidentin oder des Präsidenten der Kommission für
 Landschafts- und Ortsbildschutz,
-10. Bewilligung von Globalkrediten bis 3 Mio. Franken für Strassenbauvorhaben (Projektierung und Vorbereitung, Realisierung) und
-Unterhaltsmassnahmen im Sinne der Strassengesetzgebung; vorbehalten
-bleibt die Zuständigkeit des Grossen Rats gemäss § 2 des Gesetzes für
-die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 5),
+10. Bewilligung von Globalkrediten bis 3 Mio. Franken für
+Strassenbauvorhaben (Projektierung und Vorbereitung, Realisierung)
+und Unterhaltsmassnahmen im Sinne der Strassengesetzgebung;
+vorbehalten bleibt die Zuständigkeit des Grossen Rats gemäss § 2 des
+Gesetzes für die National- und Kantonsstrassen und ihre Finanzierung
+(Strassengesetz, StrG) vom 17. März 1969 5),
 11. Rodungsbewilligungen,
 12. Bewilligung zu zweckentfremdenden Entnahmen aus der Forstreserve,
 13. Entscheid über Einlagen und Entnahmen betreffend den kantonalen
@@ -241,9 +265,10 @@ und der BDWM Transport AG,
 16. 6) Vertretung des Kantons im A-Welle-Rat des Tarifverbunds A-Welle,
 bezüglich der Abnahme der Jahresrechnung des Tarifverbunds A-Welle
 im Einvernehmen mit dem Departement Finanzen und Ressourcen,
-17. 7) Vertretung des Kantons in der Konsortialversammlung der
-Sondermülldeponie Kölliken, bezüglich der Abnahme der Jahresrechnung der Sondermülldeponie Kölliken im Einvernehmen mit dem
-Departement Finanzen und Ressourcen;
+17.6) Vertretung des Kantons in der Konsortialversammlung der
+Sondermülldeponie Kölliken, bezüglich der Abnahme der
+Jahresrechnung der Sondermülldeponie Kölliken im Einvernehmen mit
+dem Departement Finanzen und Ressourcen;
 
 1)
 2)
@@ -251,8 +276,6 @@ Departement Finanzen und Ressourcen;
 4)
 5)
 6)
-
-7)
 
 4
 
@@ -263,19 +286,18 @@ SAR 761.530
 SAR 751.100
 Fassung gemäss Verordnung vom 3. März 2010, in Kraft seit 1. Juli 2010 (AGS 2010
 S. 75).
-Fassung gemäss Verordnung vom 3. März 2010, in Kraft seit 1. Juli 2010 (AGS 2010
-S. 75).
 
 153.111
 g)
 
-an das zuständige Departement, unter Vorbehalt der Zustimmung der Finanzverwaltung:
+an das zuständige Departement, unter Vorbehalt der Zustimmung der
+Finanzverwaltung:
 1.
 Bewilligung von unbezahltem Urlaub an Beamte und Lehrer,
 Gewährung einer Entschädigung an Beamte für Überzeitarbeit,
 2.
 Besoldungsbezug während Krankheit und Unfall;
-3. 1) ...
+3. 1) …
 h) 2) an das zuständige Departement:
 1.
 Wahl von Mitgliedern in bestehende regierungsrätliche Kommissionen
@@ -313,7 +335,7 @@ einigen, entscheidet der Regierungsrat. 7)
 
 7)
 
-Aufgehoben durch § 17 Abs. 1 der Verordnung über Spesen, Sitzungsgelder und übrige
+Aufgehoben durch § 17 AbS. 1 der Verordnung über Spesen, Sitzungsgelder und übrige
 Entschädigungen vom 31. Januar 2001, in Kraft seit 1. April 2001 (AGS 2001 S. 20).
 Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
 (AGS 2008 S. 523).
@@ -333,10 +355,11 @@ S. 161).
 153.111
 § 2
 1
-Gemäss § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) und § 13 Abs. 2 des
-Organisationsgesetzes delegiert der Regierungsrat seine Kompetenz zur Beurteilung
-von Beschwerden in den nachfolgenden Fällen an die Departemente; wo die
-angefochtenen Verfügungen und Entscheide auf verbindlichen Weisungen oder
+Gemäss § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) und § 13 Abs. 2
+des Organisationsgesetzes delegiert der Regierungsrat seine Kompetenz zur
+Beurteilung von Beschwerden in den nachfolgenden Fällen an die Departemente; wo
+die angefochtenen Verfügungen und Entscheide auf verbindlichen Weisungen oder
 Teilverfügungen von Organen des betreffenden Departements beruhen, bleibt es bei
 der Zuständigkeit des Regierungsrats. Soweit die Departemente erstinstanzlich
 zuständig sind, verzichtet der Regierungsrat auf seine Entscheidkompetenz als
@@ -417,7 +440,8 @@ Verfügungen
 und
 Entscheide
 der
-Gemeindebehörden, der Amtsärztinnen und Amtsärzte und Amtstierärztinnen und Amtstierärzte im Vollzugsbereich der kantonalen
+Gemeindebehörden, der Amtsärztinnen und Amtsärzte und
+Amtstierärztinnen und Amtstierärzte im Vollzugsbereich der kantonalen
 Gesundheitsgesetzgebung
 Departement Bau, Verkehr und Umwelt:
 1.
@@ -436,7 +460,7 @@ Beschwerden gegen forstpolizeiliche Verfügungen der Kreisforstämter
 einer Bewilligung; Erteilung, Verweigerung, Entzug oder Änderung
 einer Bewilligung.
 
-... 4)
+… 4)
 
 § 2a 5)
 1
