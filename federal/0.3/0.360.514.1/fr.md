@@ -4,12 +4,12 @@ sr: "0.360.514.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/322"
 title: "Accord du 15 décembre 2004 entre la Confédération suisse et la Principauté du Liechtenstein concernant la coopération dans le cadre des systèmes d'information suisses sur les empreintes digitales et les profils d'ADN (avec appendice)"
 lang: "fr"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20060501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-322-20060501-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-322-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.363.514.1
+0.360.514.1
 
 Traduction1
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 16 décembre 20052
 Instruments de ratification échangés le 30 avril 2006
 Entré en vigueur le 1er mai 2006
 
-(Etat le 30 mai 2006)
+(Etat le 1er janvier 2011)
 
 La Confédération suisse
 et
@@ -63,7 +63,7 @@ RS 0.360.163.1
 
 1
 
-0.363.514.1
+0.360.514.1
 
 Coopération entre les autorités de police
 
@@ -76,8 +76,9 @@ Principe de l’Accord
 
 (1) La Principauté du Liechtenstein reprend dans son droit national les dispositions
 matérielles de la législation fédérale suisse mentionnées dans l’appendice du présent
-Accord, selon les dispositions ci-après. De plus, les autorités compétentes de la Principauté du Liechtenstein respectent les directives et les règlements édictés à ce sujet
-par les autorités fédérales suisses. L’appendice est modifié ou complété conformément aux al. 2 et 3.
+Accord, selon les dispositions ci-après. De plus, les autorités compétentes de la
+Principauté du Liechtenstein respectent les directives et les règlements édictés à ce
+sujet par les autorités fédérales suisses. L’appendice est modifié ou complété conformément aux al. 2 et 3.
 (2) L’appendice fait partie intégrante du présent Accord. Il peut être modifié par la
 voie diplomatique.
 (3) La Confédération suisse informe en temps utile la Principauté du Liechtenstein
@@ -109,8 +110,8 @@ Art. 6
 
 Protection des données
 
-La coopération prévue dans le cadre du présent Accord applique les dispositions nationales respectives relatives à la protection des données, à condition que le présent
-Accord n’en dispose pas autrement.
+La coopération prévue dans le cadre du présent Accord applique les dispositions
+nationales respectives relatives à la protection des données, à condition que le présent Accord n’en dispose pas autrement.
 
 2
 
@@ -119,7 +120,7 @@ et les profils d'ADN - Ac. avec le Liechtenstein
 
 Art. 7
 
-0.363.514.1
+0.360.514.1
 
 Remise à des Etats tiers
 
@@ -130,7 +131,8 @@ Art. 8
 
 Droit d’accès
 
-(1) Toute personne a le droit de demander si un profil d’ADN ou une empreinte digitale ou palmaire la concernant est enregistré dans les systèmes d’information.
+(1) Toute personne a le droit de demander si un profil d’ADN ou une empreinte
+digitale ou palmaire la concernant est enregistré dans les systèmes d’information.
 (2) Les autorités liechtensteinoises transmettent directement à l’Office fédéral de la
 police les requêtes qui leur sont adressées.
 (3) L’Office fédéral de la police répond en général par écrit et gratuitement,
@@ -156,24 +158,29 @@ d)
 
 la communication des renseignements risque de compromettre une instruction pénale ou une autre procédure d’instruction.
 
-Art. 9
+Art. 94
 
 Traitement des données dans d’autres systèmes
 
 Les données transmises par les autorités liechtensteinoises dans le cadre du présent
-Accord, à savoir le numéro de contrôle du processus ainsi que les données personnelles correspondantes ou les informations sur les lieux de délits, peuvent être traitées dans le système informatisé de gestion et d’indexation de dossiers et de personnes (IPAS), dans le système d’enregistrement automatisé des personnes (AUPER)
-ou dans le registre central des étrangers (RCE).
+Accord, à savoir le numéro de contrôle du processus ainsi que les données personnelles correspondantes ou les informations sur les lieux de délits, peuvent être traitées dans le système informatisé de gestion et d’indexation de dossiers et de personnes (IPAS) ou dans le système d’information central sur la migration (SYMIC).
 Art. 10
 
 Archivage de données
 
-Les autorités suisses ne peuvent proposer ni fournir aux Archives fédérales des données qui ont été récoltées par les autorités liechtensteinoises et transmises dans le
+Les autorités suisses ne peuvent proposer ni fournir aux Archives fédérales des
+données qui ont été récoltées par les autorités liechtensteinoises et transmises dans le
 cadre du présent Accord sans avoir obtenu l’accord préalable du Gouvernement de
 la Principauté du Liechtenstein.
 
+4
+
+Nouvelle teneur selon l'échange de notes du 10 mars 2011, en vigueur depuis le
+1er janv. 2011 (RO 2011 2293).
+
 3
 
-0.363.514.1
+0.360.514.1
 Art. 11
 
 Coopération entre les autorités de police
@@ -190,9 +197,11 @@ Art. 12
 
 Coûts
 
-(1) La Principauté du Liechtenstein verse à la Confédération suisse un montant forfaitaire annuel de 30 000 francs à titre de participation aux frais liés à l’infrastructure, au personnel, à la transmission des données, à l’organisation de la formation et du perfectionnement, à l’entretien du matériel et à la gestion du système
+(1) La Principauté du Liechtenstein verse à la Confédération suisse un montant
+forfaitaire annuel de 30 000 francs à titre de participation aux frais liés à l’infrastructure, au personnel, à la transmission des données, à l’organisation de la formation et du perfectionnement, à l’entretien du matériel et à la gestion du système
 AFIS et du système d’information fondé sur les profils d’ADN, ainsi qu’aux tâches
-administratives inhérentes à la correspondance. Ce montant forfaitaire peut être modifié par la voie diplomatique.
+administratives inhérentes à la correspondance. Ce montant forfaitaire peut être
+modifié par la voie diplomatique.
 (2) Les autres frais relatifs aux prestations fournies par d’autres prestataires ne font
 pas l’objet du présent Accord.
 
@@ -211,12 +220,13 @@ Art. 14
 
 Prélèvement, transmission et traitement dans le domaine de l’asile
 
-Les prélèvements d’empreintes digitales de requérants d’asile et de personnes à protéger réalisés par les autorités liechtensteinoises et transmis pour traitement dans les
-systèmes d’information suisses doivent être effectués conformément aux dispositions de la législation fédérale suisse en la matière.
+Les prélèvements d’empreintes digitales de requérants d’asile et de personnes à
+protéger réalisés par les autorités liechtensteinoises et transmis pour traitement dans
+les systèmes d’information suisses doivent être effectués conformément aux dispositions de la législation fédérale suisse en la matière.
 
 4
 
-0.363.514.1
+0.360.514.1
 
 Systèmes d'information suisses sur les empreintes digitales
 et les profils d'ADN - Ac. avec le Liechtenstein
@@ -230,7 +240,9 @@ Entrée en vigueur et dénonciation
 l’échange des instruments de ratification.
 (2) Le présent Accord est conclu pour une durée indéterminée. Chaque Etat contractant peut le dénoncer par la voie diplomatique, moyennant notification écrite.
 L’Accord sera abrogé six mois après réception de la dénonciation.
-(3) La Partie suisse se chargera de faire enregistrer le présent Accord auprès du Secrétariat général des Nations Unies, conformément à l’art. 102 de la Charte des Nations Unies4.
+(3) La Partie suisse se chargera de faire enregistrer le présent Accord auprès du
+Secrétariat général des Nations Unies, conformément à l’art. 102 de la Charte des
+Nations Unies5.
 En foi de quoi, les plénipotentiaires ont signé le présent Accord.
 Fait à Vaduz, en deux exemplaires en langue allemande, le 15 décembre 2004.
 
@@ -244,17 +256,17 @@ Jean-Luc Vez
 
 Adrian Hasler
 
-4
+5
 
 RS 0.120
 
 5
 
-0.363.514.1
+0.360.514.1
 
 Coopération entre les autorités de police
 
-Appendice
+Appendice6
 
 Liste des dispositions du droit suisse applicables
 par la Principauté du Liechtenstein en vertu de l’art. 2
@@ -265,39 +277,55 @@ Acte
 
 RO
 
+312.0
+
+Code de procédure pénale suisse du 5 octobre 2007
+(code de procédure pénale, CPP)
+
+2010 1881
+
+Sont applicables les art. 255 à 259 relatifs à l’analyse d’ADN
+concernant le prélèvement d’échantillons et l’établissement
+de profils dans le cadre d’une procédure pénale, en vue d’une
+transmission aux autorités suisses pour traitement.
+Loi fédérale du 20 juin 2003 sur l’utilisation de profils d’ADN 2004 5269
+dans les procédures pénales et sur l’identification de personnes 2010 1573
+inconnues ou disparues (loi sur les profils d’ADN)
+
 363
 
-Loi fédérale du 20 juin 2003 sur l’utilisation de profils
-d’ADN dans les procédures pénales et sur l’identification
-de personnes inconnues ou disparues (Loi sur les profils
-d’ADN)
-
-2004 5269
-
-Sont applicables les art. 2, 8, 9, 11, al. 1, 2 et 4, 13, al. 2,
-14, 15, al. 1, 16, 17, al. 1, 18, 19, 20, al. 2, et 23, al. 1.
-S’agissant des échantillons d’ADN transmis aux autorités
-suisses pour traitement, les art. 3 à 7 et 23, al. 3, sont
-applicables.
+Sont applicables les art. 1a, 2, 6, 8, 9, 11, al. 1, 2 et 4, art. 13,
+al. 2, art. 14, 15, al. 1, art. 16, al. 1, let. a à f et al. 2 à 4, al. 17,
+al. 1, art. 18, 19, 20, al. 2 et art. 23, al. 1.
 363.1
 
 Ordonnance du 3 décembre 2004 sur l’utilisation de profils
 d’ADN dans les procédures pénales et sur l’identification
-de personnes inconnues ou disparues (Ordonnance sur les
+de personnes inconnues ou disparues (ordonnance sur les
 profils d’ADN)
 
 2004 5279
+2005 3337
+2008 4943
 
-Sont applicables les art. 1, 2, al. 1, 6, 8 à 11, 12,
-al. 1 et 2, 14, 15, 19 et 22.
+Sont applicables les art. 1, 2, al. 1, art. 6, 8 à 11, 12, al. 1 et 2,
+art. 14, 15 et 19.
 361.3
 
-Ordonnance du 21 novembre 2001 sur le traitement
-des données signalétiques
-Sont applicables les art. 2, 8, let. a à c et e, 13, al. 1, 14 à 16
-et 17, al. 2.
+Ordonnance du 21 novembre 2001 sur le traitement des
+données signalétiques biométriques
+Sont applicables les art. 2, 8, let. a à c et e, art. 8a, art. 13,
+al. 1, art. 14 à 16 et 17, al. 2.
+
+6
 
 6
 
 2002 171
 2004 2577
+2006 957
+2006 1945
+2008 4943
+
+Nouvelle teneur selon l'échange de notes du 10 mars 2011, en vigueur depuis le
+1er janv. 2011 (RO 2011 2293).
