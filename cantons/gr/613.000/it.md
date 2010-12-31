@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/43986/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/43990/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -30,9 +30,9 @@ cantonale.
 2
 I compiti di polizia dei Comuni non ne sono interessati, nella misura in
 cui la legge non contenga disposizioni diverse.
-3
+3 3)
 Per le attività della polizia giudiziaria nella giustizia penale valgono le
-prescrizioni della legge sulla giustizia penale 3).
+prescrizioni del Codice di procedura penale e della legislazione d'applicazione cantonale.
 Art. 2
 Compiti della
 La Polizia cantonale adempie ai seguenti compiti:
@@ -47,12 +47,12 @@ d) provvede ad un’adeguata sorveglianza e gestione del traffico stradale
 e adotta misure atte a prevenire gli incidenti, nonché a moderare il
 traffico.
 e) aiuta persone la cui integrità fisica o la cui vita è direttamente minacciata o che si trovano altrimenti in situazioni d’emergenza.
-
 1) CSC 110.100
 2) pagina 859
-3) CSC 350.000
+3) Testo giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2466; entrato in
 
-1.7.2010
+vigore il 1° gennaio 2011
+1.1.2011
 
 1
 
@@ -124,7 +124,7 @@ comunale, nella misura in cui ciò appaia sensato nel caso concreto e siano
 adempiuti i presupposti organizzativi e personali.
 1
 
-1.7.2010
+1.1.2011
 
 Legge sulla polizia del Cantone dei Grigioni
 
@@ -187,7 +187,7 @@ La Polizia cantonale può condurre la persona fermata in centrale se la
 sua identità non può essere accertata con sicurezza sul posto oppure solo
 con notevoli difficoltà, oppure se sospetta che questa persona fornisca
 indicazioni errate, nonché porti con sé illegalmente oggetti o veicoli.
-1.7.2010
+1.1.2011
 
 3
 
@@ -195,6 +195,19 @@ indicazioni errate, nonché porti con sé illegalmente oggetti o veicoli.
 
 Legge sulla polizia del Cantone dei Grigioni
 Nei casi indicati al capoverso 3 la Polizia cantonale può fermare la persona interessata per al massimo 12 ore.
+
+4
+
+Interrogatorio,
+convocazione e
+mandato di
+accompagnamento
+
+Misure di
+identificazione
+
+Allontanamento e
+tenuta a distanza
 
 4
 
@@ -208,23 +221,7 @@ degli stessi. L’oggetto dell’interrogatorio va indicato sulla convocazione.
 Se una persona non dà seguito ad una convocazione senza avere un
 motivo sufficiente per farlo, la Polizia cantonale la può andare a prendere
 previo avvertimento scritto.
-
-Interrogatorio,
-convocazione e
-mandato di
-accompagnamento
-
 1
-
-Misure di
-identificazione
-
-1
-
-Allontanamento e
-tenuta a distanza
-
-4
 
 Art. 11
 La Polizia cantonale può procedere a misure di identificazione su una
@@ -243,6 +240,8 @@ Misure di identificazione includono in particolare la presa delle impronte
 digitali e dei palmi delle mani, la determinazione di segni di riconoscimento anatomici esterni, misurazioni, riprese fotografiche, prove
 calligrafiche e della voce, nonché prove del DNA secondo le prescrizioni
 della Confederazione.
+1
+
 Art. 12
 1
 Per preservare la sicurezza e l’ordine, nonché per limitare i pericoli, la
@@ -257,7 +256,7 @@ c) vietare la permanenza in oggetti, su fondi o aree.
 In caso di inosservanza dell'ordine, lo può imporre con i mezzi necessari
 e adeguati.
 
-1.7.2010
+1.1.2011
 
 Legge sulla polizia del Cantone dei Grigioni
 
@@ -283,7 +282,6 @@ La Polizia cantonale può ricondurre minorenni a chi detiene la custodia Consegn
 minori
 parentale o all’autorità tutoria competente.
 Art. 15
-1
 La Polizia cantonale può porre provvisoriamente una persona sotto la Custodia di
 polizia
 custodia di polizia se
@@ -304,8 +302,9 @@ di informare una persona di sua fiducia.
 3
 La persona non può essere trattenuta in custodia di polizia oltre lo stretto
 necessario, tuttavia al massimo 24 ore.
+1
 
-1.7.2010
+1.1.2011
 
 5
 
@@ -317,9 +316,6 @@ domestica
 
 Perquisizione di
 persone
-
-Perquisizione di
-oggetti
 
 Legge sulla polizia del Cantone dei Grigioni
 
@@ -335,9 +331,11 @@ entrino in considerazione provvedimenti tutori, all'autorità tutoria,
 entro 24 ore;
 c) va trasmessa all'ufficio di consulenza per le persone che esercitano
 violenza insieme all'eventuale ulteriore documentazione necessaria.
-2
-L'impugnazione della decisione della Polizia cantonale durante
-l'allontanamento si conforma alla legge d'introduzione al Codice civile.
+2 2)
+Durante l'espulsione, la decisione della Polizia cantonale può essere
+impugnata per iscritto con ricorso al presidente del tribunale distrettuale.
+Nel ricorso si deve indicare con una breve motivazione quali sono i punti
+impugnati e quali le modifiche richieste.
 3
 La Polizia cantonale informa:
 a) la vittima sugli ulteriori passi procedurali possibili;
@@ -350,7 +348,6 @@ l'articolo 28b capoverso 4 CC. Se una persona non desidera una
 consulenza, i dati e la documentazione trasmessi dalla polizia vengono
 immediatamente distrutti dall'Ufficio di consulenza.
 Art. 17
-1
 La Polizia cantonale può perquisire una persona se
 a) ciò appare necessario a seconda delle circostanze a protezione della
 Polizia cantonale o di terzi;
@@ -361,29 +358,33 @@ essere sequestrati;
 d) essa si trova evidentemente in uno stato che escluda la libera volontà
 e se la perquisizione è necessaria a protezione di questa persona o per
 stabilirne l’identità.
-2
-La perquisizione va eseguita da una persona dello stesso sesso, a meno
-che la misura debba essere eseguita immediatamente.
-Art. 18
-La Polizia cantonale può perquisire veicoli e altri oggetti se
-
 1
 
 1) Testo giusta art. 49 n 3 della legge sull'esecuzione giudiziaria, CSC 350.500;
 
 entrata in vigore il 1° gennaio 2010
+2) Testo giusta numero 6 dell'appendice alla LACPC, FUC 2010, 2525; entrato in
+
+vigore il 1° gennaio 2011
 
 6
 
-1.7.2010
+1.1.2011
 
 Legge sulla polizia del Cantone dei Grigioni
 
 613.000
 
-a)
+La perquisizione va eseguita da una persona dello stesso sesso, a meno
+che la misura debba essere eseguita immediatamente.
+2
 
-si trovano in custodia di una persona che può essere perquisita giusta
+Art. 18
+1
+Perquisizione di
+La Polizia cantonale può perquisire veicoli e altri oggetti se
+oggetti
+a) si trovano in custodia di una persona che può essere perquisita giusta
 l’art. 17;
 b) vi è il sospetto che in essi si trovi una persona trattenuta illegalmente
 o che deve essere presa in custodia;
@@ -426,27 +427,31 @@ Se questi oggetti non vengono ritirati malgrado invito con imposizione di
 un termine, se nessuno fa valere diritti sugli oggetti o se sono soggetti a
 rapida perdita di valore, possono essere utilizzati o, qualora
 un’utilizzazione non sia possibile, distrutti.
-Art. 22
-1
-A difesa da pericoli notevoli e secondo il principio della proporzionalità Impiego di mezzi
-la Polizia cantonale può impiegare mezzi tecnici e coinvolgere la sfera tecnici
-segreta per adempiere ai propri compiti.
 
-1.7.2010
+1.1.2011
 
 7
 
 613.000
 
+Impiego di mezzi
+tecnici
+
 Legge sulla polizia del Cantone dei Grigioni
-Qualora non sussistano prescrizioni derivanti da leggi speciali, la Polizia
-cantonale inoltra alla presidenza del Tribunale cantonale una domanda
-d’approvazione dell’intervento nella sfera segreta.
+
+Art. 22
+1
+A difesa da pericoli notevoli e secondo il principio della proporzionalità
+la Polizia cantonale può impiegare mezzi tecnici e coinvolgere la sfera
+segreta per adempiere ai propri compiti.
+2 1)
+Qualora non sussistano prescrizioni derivanti da leggi speciali, la
+Polizia cantonale inoltra al giudice cantonale dei provvedimenti coercitivi
+una domanda d'approvazione dell'intervento nella sfera segreta.
 3
 La Polizia cantonale può riprendere immagini a scopo di identificazione
 di partecipanti a manifestazioni pubbliche e nella circolazione stradale,
 nella misura in cui vi sia il pericolo concreto che vengano commessi reati.
-2
 
 IV.
 Coercizione
@@ -456,8 +461,6 @@ Ammanettamento
 
 Utilizzo di armi
 da fuoco
-
-8
 
 Coercizione di polizia
 
@@ -476,7 +479,6 @@ a) aggrediranno persone, opporranno resistenza o danneggeranno cose;
 b) scapperanno o saranno liberate;
 c) si suicideranno o si feriranno.
 Art. 25
-1
 L’impiego di armi da fuoco è ammissibile
 a) in caso di un attacco che comporti un pericolo immediato o in caso di
 relative minacce contro membri della Polizia cantonale o contro terzi;
@@ -488,20 +490,30 @@ sospetto che persone costituiscano un pericolo per l’integrità fisica e
 la vita altrui e che tentano di sottrarsi al fermo o alla privazione della
 libertà;
 d) per la liberazione di ostaggi;
-e) per impedire un grave crimine o delitto immediatamente incombente
+1
+
+1) Testo giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2466; entrato in
+
+vigore il 1° gennaio 2011
+
+8
+
+1.1.2011
+
+Legge sulla polizia del Cantone dei Grigioni
+
+613.000
+
+e)
+
+per impedire un grave crimine o delitto immediatamente incombente
 ad installazioni che a causa del loro danno potenziale costituiscono
 un pericolo particolare per la collettività.
 2
 L’impiego di un’arma da fuoco deve essere preceduto da un chiaro
 avvertimento, se le circostanze lo consentono.
 
-1.7.2010
-
-Legge sulla polizia del Cantone dei Grigioni
-
 V.
-
-613.000
 
 Informazione del pubblico
 
@@ -509,9 +521,9 @@ Art. 26
 1
 La Polizia cantonale informa il pubblico riguardo ad avvenimenti di inte- Informazione
 resse pubblico, qualora non vi si oppongano interessi superiori.
-2
-L’informazione riguardo a procedure penali si conforma alla legge sulla
-giustizia penale 1) e alla legislazione federale.
+2 1)
+L'informazione riguardo a procedure penali si conforma al Codice di
+procedura penale.
 
 VI.
 
@@ -528,6 +540,7 @@ Su riserva di disposizioni speciali, i dati personali possono essere conservati 
 Dati che sono in relazione con compiti di polizia giudiziaria devono
 essere elaborati separatamente dagli altri dati.
 Art. 28
+1
 La Polizia cantonale è autorizzata ad elaborare dati riguardo a persone Dati riguardo a
 persone pronte
 violente e a trasmetterli ad uffici e persone minacciate.
@@ -535,8 +548,6 @@ all’uso della
 2
 Autorità, uffici e persone singole sono autorizzate a dare comunicazione violenza
 e fornire informazioni alla Polizia cantonale in merito a persone violente.
-1
-
 Art. 29
 La Polizia cantonale può trasmettere dati personali a terzi, qualora ciò sia Trasmissione dei
 dati
@@ -546,17 +557,17 @@ b) respingere un pericolo per la sicurezza e l’ordine pubblici.
 Art. 30
 Il Governo disciplina i dettagli dell’elaborazione dei dati, segnatamente Dettagli
 per quanto concerne il tipo, l’estensione, il diritto d’accesso, la durata
-della conservazione e la trasmissione dei dati registrati, la loro cancellazione, nonché la procedura di informazione e di correzione.
+1) Testo giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2466; entrato in
 
-1) CSC 350.000
-
-1.7.2010
+vigore il 1° gennaio 2011
+1.1.2011
 
 9
 
 613.000
 
 Legge sulla polizia del Cantone dei Grigioni
+della conservazione e la trasmissione dei dati registrati, la loro cancellazione, nonché la procedura di informazione e di correzione.
 
 VII.
 Organizzazione
@@ -609,33 +620,30 @@ in un contratto di diritto pubblico.
 3
 I comuni notificano alla Polizia cantonale la trasmissione a terzi di compiti di polizia.
 
+1) CSC 613.100
+
+10
+
+1.1.2011
+
+Legge sulla polizia del Cantone dei Grigioni
+
 IX.
-Rimborso spese
+
+613.000
 
 Rimborso spese e risarcimento danni
 
 Art. 35
 1
-Chi causa misure di polizia, può essere obbligato a rimborsarne le spese.
-
-1) CSC 613.100
-
-10
-
-1.7.2010
-
-Legge sulla polizia del Cantone dei Grigioni
-
-613.000
-
+Chi causa misure di polizia, può essere obbligato a rimborsarne le spese. Rimborso spese
+2
 Il Governo stabilisce le tasse per gli atti d’ufficio ed i servizi della Polizia cantonale. Disciplina i presupposti per l’esonero parziale o totale dalle
 spese, in particolare per manifestazioni che servono scopi ideali, culturali,
 turistici o sportivi.
 3
 L’organizzatrice o l’organizzatore è tenuta/o a predisporre un adeguato
 servizio d’ordine e di sicurezza.
-2
-
 Art. 36
 1
 Il Cantone ed i comuni rispondono per danni provocati dagli organi di Risarcimento
@@ -649,15 +657,171 @@ Il Cantone ed i comuni si rivalgono su terzi che rispondono del danno.
 
 X.
 
-Disposizioni finali
+Legislazione sulle contravvenzioni di polizia 1)
+
+Art. 36a 2)
+Maneggio
+È punito con la multa chi:
+imprudente di
+a) maneggia in modo imprudente o temerario armi, esplosivi o muni- armi, esplosivi o
+munizioni
+zioni;
+b) mette questi oggetti a disposizione di persone non completamente
+imputabili o di minori sotto i diciotto anni senza la debita sorveglianza;
+c) consegna armi, esplosivi o munizioni a ubriachi.
+Art. 36b 3)
+1
+Se per l'atto non è comminata una pena più grave secondo altre dispo- Possesso punibile
+di arnesi da
+sizioni, è punito con la multa chi:
+scasso
+a) custodisce arnesi da scasso o li fa custodire a un'altra persona;
+
+1) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2466;
+
+entrata in vigore il 1° gennaio 2011
+2) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2466;
+
+entrata in vigore il 1° gennaio 2011
+3) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2467;
+
+entrata in vigore il 1° gennaio 2011
+1.1.2011
+
+11
+
+613.000
+
+Legge sulla polizia del Cantone dei Grigioni
+b)
+
+mette a disposizione arnesi da scasso a un'altra persona, benché
+sappia o debba aspettarsi che questi arnesi sono destinati a essere
+utilizzati per un furto, una rapina o un omicidio.
+2
+Gli oggetti vengono sequestrati.
+
+Esposizione a
+pericolo con
+fuochi d'artificio
+
+Disobbedienza
+nei confronti
+della polizia
+
+Rifiuto di
+rilasciare
+informazioni
+
+Eccessi
+
+Art. 36c 1)
+È punito con la multa chi:
+a) senza il permesso della polizia del fuoco fabbrica, offre o consegna
+fuochi d'artificio a detonazione o giocattoli pirici atti a provocare
+lesioni;
+b) accende fuochi d'artificio, o li lascia accendere da persone che deve
+sorvegliare, vicino a persone oppure vicino a oggetti facilmente
+infiammabili in modo da metterli in pericolo.
+Art. 36d 2)
+Chiunque intenzionalmente non ottempera a un ordine o un'esortazione
+pronunciati da un agente di polizia nei limiti delle sue competenze è
+punito con la multa.
+Art. 36e 3)
+È punito con la multa chi:
+a) su invito di un'autorità o di un funzionario che si legittima debitamente, rifiuta di indicare il suo nome o il suo domicilio o di dare altre
+indicazioni sulla sua persona o intenzionalmente le dà false;
+b) nel modulo ufficiale di notifica per il controllo degli alloggiati da
+parte della polizia dà informazioni false su se stesso o sui suoi
+accompagnatori oppure rifiuta di dare tali informazioni.
+Art. 36f 4)
+Chiunque per cattiveria o di proposito importuna o disturba gravemente
+una terza persona, senza che con ciò sia compiuto un atto passibile di pena
+più severa, è punito con la multa.
+
+1) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2467;
+
+entrata in vigore il 1° gennaio 2011
+2) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2467;
+
+entrata in vigore il 1° gennaio 2011
+3) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2467;
+
+entrata in vigore il 1° gennaio 2011
+4) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2467;
+
+entrata in vigore il 1° gennaio 2011
+
+12
+
+1.1.2011
+
+Legge sulla polizia del Cantone dei Grigioni
+
+613.000
+
+Art. 36g 1)
+Chiunque offende gravemente in pubblico la moralità o il buon costume o Comportamento
+sconveniente,
+provoca rumore inutile, è punito con la multa.
+disturbi
+Art. 36h 2)
+1
+Chiunque intenzionalmente insudicia cose pubbliche o proprietà privata Insudiciamento di
+altrui è punito con la multa, se non si tratta di danneggiamento ai sensi proprietà altrui
+dell'articolo 144 CP 3).
+2
+L'insudiciamento di proprietà privata è perseguito solo a querela di parte.
+Art. 36i 4)
+Chiunque, eludendo l'aiuto ufficiale, procede di propria autorità ad atti Usurpazione di
+illeciti per far valere un diritto effettivo o presunto è punito, a querela di diritti
+parte, con la multa.
+Art. 36j 5)
+Chiunque mendica per avversione al lavoro o per dissolutezza, chiunque Accattonaggio
+obbliga all'accattonaggio fanciulli o altre persone da lui dipendenti, è punito con la multa.
+Art. 36k 6)
+Infrazioni agli articoli 36c, 36g, 36h e 36j possono essere sanzionate dai Procedura di multa
+disciplinare
+comuni nella procedura di multa disciplinare.
+
+XI.
+
+Disposizioni finali 7)
 
 Art. 37
 Le seguenti leggi vengono modificate come segue:
 
-1.
-
 Modifica del
 diritto previgente
+
+1) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2467;
+
+entrata in vigore il 1° gennaio 2011
+2) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2468;
+
+entrata in vigore il 1° gennaio 2011
+3) RS 311
+4) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2468;
+
+entrata in vigore il 1° gennaio 2011
+5) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2468;
+
+entrata in vigore il 1° gennaio 2011
+6) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2468;
+
+entrata in vigore il 1° gennaio 2011
+7) Introduzione giusta numero 13 dell'appendice alla LACPP, FUC 2010, 2468;
+
+entrata in vigore il 1° gennaio 2011
+1.1.2011
+
+13
+
+613.000
+
+Legge sulla polizia del Cantone dei Grigioni
+
+1.
 
 Legge sui comuni del Cantone dei Grigioni del 28 aprile
 1974 1)
@@ -666,6 +830,11 @@ la polizia comunale, come ad esempio il mantenimento della quiete,
 dell'ordine e della sicurezza pubblici, la polizia sanitaria; la polizia
 stradale locale, delle costruzioni e del fuoco, la polizia dell'industria,
 del commercio e degli esercizi pubblici;
+
+Utilizzo del
+suolo
+pubblico
+
 Art. 4a
 1
 Manifestazioni su suolo pubblico necessitano di un’autorizzazione
@@ -676,21 +845,6 @@ tenuti a conferire con la Polizia cantonale prima del rilascio di
 un'autorizzazione.
 3
 L'autorizzazione può essere vincolata a condizioni.
-
-Utilizzo del
-suolo
-pubblico
-
-1) CSC 175.050
-
-1.7.2010
-
-11
-
-613.000
-
-Legge sulla polizia del Cantone dei Grigioni
-
 Art. 101 cpv. 2
 2
 In particolare possono essere messi a disposizione dei comuni gli
@@ -698,7 +852,7 @@ organi cantonali di polizia.
 
 2.
 
-Legge sulla giustizia penale (LGP) dell'8 giugno 1958 1)
+Legge sulla giustizia penale (LGP) dell'8 giugno 1958
 Art. 69 cpv. 1
 1
 Per le persone attive nell’ambito della giustizia penale vi è un
@@ -714,8 +868,27 @@ della Polizia cantonale nella giustizia penale.
 3
 Attuale capoverso 2.
 
-Disposizione
-transitoria
+1) CSC 175.050
+
+14
+
+1.1.2011
+
+Legge sulla polizia del Cantone dei Grigioni
+
+613.000
+
+Art. 38
+I comuni devono adeguare entro due anni dall’entrata in vigore della pre- Disposizione
+sente legge le proprie disposizioni sui compiti della polizia comunale, transitoria
+sulla sua formazione e sul suo equipaggiamento.
+Art. 39
+Il Governo emana le necessarie disposizioni esecutive 1).
+Art. 40
+La presente legge è soggetta a referendum facoltativo.
+2
+Il Governo stabilisce l'entrata in vigore della presente legge 2).
+1
 
 Disposizioni
 esecutive
@@ -723,23 +896,10 @@ esecutive
 Referendum ed
 entrata in vigore
 
-Art. 38
-I comuni devono adeguare entro due anni dall’entrata in vigore della presente legge le proprie disposizioni sui compiti della polizia comunale,
-sulla sua formazione e sul suo equipaggiamento.
-Art. 39
-Il Governo emana le necessarie disposizioni esecutive 2).
-Art. 40
-1
-La presente legge è soggetta a referendum facoltativo.
-2
-Il Governo stabilisce l'entrata in vigore della presente legge 3).
-
-1) CSC 350.000
-2) CSC 613.100
-3) Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore il
+1) CSC 613.100
+2) Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore il
 
 1° lug. 2005 con DG del 21 giu. 2005.
+1.1.2011
 
-12
-
-1.7.2010
+15
