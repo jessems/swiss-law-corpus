@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.5"
 title: "Gesetz über die Zahl und den Umfang der Verwaltungsbezirke"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/28321/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28324/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6032"
 format: "pdf"
 ---
@@ -33,73 +33,87 @@ Le canton de Fribourg est divisé en sept districts administratifs qui sont :
 6. le district de la Broye ; chef-lieu : Estavayer-le-Lac ;
 7. le district de la Veveyse ; chef-lieu : Châtel-Saint-Denis.
 Art. 2
+
 District de la Sarine
+
 Le district de la Sarine est composé des trente-six communes suivantes :
 Arconciel, Autafond, Autigny, Avry, Belfaux, La Brillaz, Chénens,
 Chésopelloz, Corminbœuf, Corpataux-Magnedens, Corserey, Cottens,
 Ependes, Farvagny, Ferpicloz, Fribourg, Givisiez, Le Glèbe, GrangesPaccot, Grolley, Hauterive (FR), Marly, Matran, Le Mouret, Neyruz,
 Noréaz, Pierrafortscha, Ponthaux, Prez-vers-Noréaz, Rossens, Senèdes, La
 Sonnaz, Treyvaux, Villars-sur-Glâne, Villarsel-sur-Marly, Vuisternens-enOgoz.
+
 1
 
 Nombre et circonscription des districts administratifs – L
 
+Art. 3
+
 112.5
 
-Art. 3
 District de la Singine
+
 Le district de la Singine est composé des dix-neuf communes suivantes :
-Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried,
-Oberschrot, Plaffeien, Plasselb, Rechthalten, St. Antoni, St. Silvester, St.
-Ursen, Schmitten, Tafers, Tentlingen, Überstorf, Wünnewil-Flamatt,
-Zumholz.
+Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot,
+Plaffeien, Plasselb, Rechthalten, St. Antoni, St. Silvester, St. Ursen,
+Schmitten, Tafers, Tentlingen, Überstorf, Wünnewil-Flamatt, Zumholz.
 Art. 4
+
 District de la Gruyère
-Le district de la Gruyère est composé des vingt-sept communes suivantes :
+
+Le district de la Gruyère est composé des vingt-six communes suivantes :
 Bas-Intyamon, Botterens, Broc, Bulle, Cerniat, Charmey, Châtel-surMontsalvens, Corbières, Crésuz, Echarlens, Grandvillard, Gruyères,
-Hauteville, Haut-Intyamon, Jaun, Marsens, Morlon, Le Pâquier, Pont-enOgoz, Pont-la-Ville, Riaz, La Roche, Sâles, Sorens, Vaulruz, Villarvolard,
-Vuadens.
+Hauteville, Haut-Intyamon, Jaun, Marsens, Morlon, Le Pâquier, Pont-enOgoz, Pont-la-Ville, Riaz, La Roche, Sâles, Sorens, Vaulruz, Vuadens.
 Art. 5
+
 District du Lac
+
 Le district du Lac est composé des vingt-six communes suivantes :
 Barberêche, Bas-Vully, Büchslen, Courgevaux, Courlevon, Courtepin,
 Cressier, Fräschels, Galmiz, Gempenach, Greng, Gurmels, Haut-Vully,
-Jeuss, Kerzers, Kleinbösingen, Lurtigen, Meyriez, Misery-Courtion,
-Morat, Muntelier, Ried bei Kerzers, Salvenach, Ulmiz, Villarepos,
-Wallenried.
+Jeuss, Kerzers, Kleinbösingen, Lurtigen, Meyriez, Misery-Courtion, Morat,
+Muntelier, Ried bei Kerzers, Salvenach, Ulmiz, Villarepos, Wallenried.
 Art. 6
 District de la Glâne
 Le district de la Glâne est composé des vingt communes suivantes :
 Auboranges, Billens-Hennens, Chapelle, Le Châtelard, Châtonnaye,
 Ecublens, La Folliaz, Grangettes, Massonnens, Mézières, Montet, Romont,
-Rue, Siviriez, Torny, Ursy, Villaz-Saint-Pierre, Villorsonnens,
-Vuarmarens, Vuisternens-devant-Romont.
+Rue, Siviriez, Torny, Ursy, Villaz-Saint-Pierre, Villorsonnens, Vuarmarens,
+Vuisternens-devant-Romont.
 Art. 7
+
 District de la Broye
+
 Le district de la Broye est composé des trente et une communes suivantes :
 Bussy, Châbles, Châtillon, Cheiry, Cheyres, Cugy, Delley-Portalban,
 Domdidier, Dompierre, Estavayer-le-Lac, Fétigny, Font, Gletterens,
 Léchelles, Lully, Ménières, Montagny, Les Montets, Morens, Murist,
 Nuvilly, Prévondavaux, Rueyres-les-Prés, Russy, Saint-Aubin, Sévaz,
 Surpierre, Vallon, Vernay, Villeneuve, Vuissens.
+Art. 8
+
+District de la Veveyse
+
+Le district de la Veveyse est composé des neuf communes suivantes :
+Attalens, Bossonnens, Châtel-Saint-Denis, Le Flon, Granges, Remaufens,
+Saint-Martin, Semsales, La Verrerie.
 
 2
 
 Nombre et circonscription des districts administratifs – L
 
+Art. 9
+
 112.5
 
-Art. 8
-District de la Veveyse
-Le district de la Veveyse est composé des neuf communes suivantes :
-Attalens, Bossonnens, Châtel-Saint-Denis, Le Flon, Granges, Remaufens,
-Saint-Martin, Semsales, La Verrerie.
-Art. 9
 Abrogation
+
 La loi du 12 mai 1858 déterminant le nombre et la circonscription des
 districts administratifs est abrogée.
 Art. 10
+
 Entrée en vigueur
+
 Le Conseil d’Etat est chargé de l’exécution de cette loi dont il fixe la date
 d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er juillet 1988 (ACE 31.5.1988).
@@ -182,28 +196,17 @@ Farvagny
 
 14.11.1995
 
+Cormérod,
+Cournillens,
+Courtion, Misery
+
 Misery-Courtion
 
 1.1.1997
 
 24.09.1996
 
-Cormérod,
-Cournillens,
-
-3
-
-Nombre et circonscription des districts administratifs – L
-
-Ancien nom
-
-112.5
-
-Nouveau nom
-
-Depuis le
-
-Décret de fusion
+Billens, Hennens
 
 Billens-Hennens
 
@@ -221,13 +224,25 @@ CorpatauxMagnedens
 02.02.1999
 
 Montagny-la-Ville,
-Montagny-les-Monts
 
 Montagny
 
 1.1.2000
 
 11.02.2000
+3
+
+Nombre et circonscription des districts administratifs – L
+
+Ancien nom
+
+112.5
+
+Nouveau nom
+
+Depuis le
+
+Décret de fusion
 
 Gurmels,
 Kleingurmels
@@ -313,8 +328,19 @@ Haut-Intyamon
 
 18.09.2001
 
-Courtion, Misery
-Billens, Hennens
+Le Mouret
+
+1.1.2003
+
+17.09.2002
+
+Pont-en-Ogoz
+
+1.1.2003
+
+17.09.2002
+
+Montagny-les-Monts
 
 Chavannes-sousOrsonnens,
 Orsonnens,
@@ -327,42 +353,29 @@ Sâles
 Gillarens,
 Promasens, Rue
 Albeuve, Lessoc,
-Montbovon,
-Neirivue
+Montbovon, Neirivue
 Bonnefontaine,
 Essert, Montévraz,
+Oberried, Praroman,
+Zénauva
+Avry-devant-Pont,
+Le Bry, Gumefens
+Gurmels,
+Guschelmuth,
 
 4
 
 Nombre et circonscription des districts administratifs – L
 
-112.5
-
 Ancien nom
+
+112.5
 
 Nouveau nom
 
 Depuis le
 
 Décret de fusion
-
-Oberried, Praroman,
-Zénauva
-
-Le Mouret
-
-1.1.2003
-
-17.09.2002
-
-Avry-devant-Pont,
-Le Bry, Gumefens
-
-Pont-en-Ogoz
-
-1.1.2003
-
-17.09.2002
 
 Gurmels
 
@@ -432,8 +445,18 @@ Bas-Intyamon
 
 06.11.2003
 
-Gurmels,
-Guschelmuth,
+Siviriez
+
+1.1.2004
+
+06.11.2003
+
+Vuisternensdevant-Romont
+
+1.1.2004
+
+06.11.2003
+
 Liebistorf,
 Wallenbuch
 Les Ecasseys,
@@ -446,6 +469,12 @@ Estavayer-leGibloux, RueyresSaint-Laurent,
 Villarlod, Villarselle-Gibloux
 Courtaman,
 Courtepin
+
+Chavannes-les-Forts,
+Prez-vers-Siviriez,
+Siviriez, Villaraboud
+La Neirigue,
+Vuisternens-devantRomont
 
 5
 
@@ -461,27 +490,8 @@ Depuis le
 
 Décret de fusion
 
-Chavannes-les-Forts,
-Prez-vers-Siviriez,
-Siviriez, Villaraboud
-
-Siviriez
-
-1.1.2004
-
-06.11.2003
-
-La Neirigue,
-Vuisternens-devantRomont
-
-Vuisternensdevant-Romont
-
-1.1.2004
-
-06.11.2003
-
-Le Crêt,
-Grattavache, Progens
+Le Crêt, Grattavache,
+Progens
 
 La Verrerie
 
@@ -597,6 +607,14 @@ Ried bei Kerzers
 
 21.06.2005
 
+Bollion, Lully, Seiry
+
+Lully
+
+1.1.2006
+
+21.06.2005
+
 Aumont, Frasses,
 Granges-de-Vesin,
 Montet
@@ -607,25 +625,3 @@ Esmonts,
 Vuarmarens
 
 6
-
-Nombre et circonscription des districts administratifs – L
-
-112.5
-
-Ancien nom
-
-Nouveau nom
-
-Depuis le
-
-Décret de fusion
-
-Bollion, Lully, Seiry
-
-Lully
-
-1.1.2006
-
-21.06.2005
-
-7
