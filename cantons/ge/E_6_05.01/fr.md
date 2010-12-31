@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/170306/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -80,8 +80,8 @@ Art. 10 Epreuve de droit notarial (7)
 4 En cas de note égale ou supérieure à 5, l’épreuve est définitivement acquise.
 5 Le candidat peut demander à passer l’épreuve dès qu’il a accompli 2 ans de stage.
 6 Si le candidat échoue à 3 reprises, il ne peut se présenter à nouveau.
-7 En cas d’échec, le candidat peut recourir contre le résultat de l’épreuve auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté,
-l’établissement arbitraire d’un fait étant assimilé à une violation du droit. (5)
+7 En cas d’échec, le candidat peut recourir contre le résultat de l’épreuve auprès de la chambre administrative de la Cour de justice (14). Cette dernière ne peut contrôler que la légalité
+du résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.(5)
 Art. 11(4) Epreuves orales
 1 Les épreuves orales sont au nombre de 4.
 2 Elles portent sur les branches suivantes :
@@ -106,8 +106,8 @@ Art. 13(4) Modalités et notation
 6 En cas d’échec, le candidat ne peut se représenter au plus tôt qu’une année après. (8)
 7 Si le candidat échoue à trois reprises, il ne peut se présenter à nouveau. (8)
 Art. 13A(5) Recours
-En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté, l’établissement
-arbitraire d’un fait étant assimilé à une violation du droit.
+En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès de la chambre administrative de la Cour de justice (14). Cette dernière ne peut contrôler que la légalité du
+résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.
 
 Chapitre IV Nomination des notaires
 Art. 14(9) Choix des notaires et délivrance du brevet
@@ -206,11 +206,13 @@ Entrée en vigueur
 10.03.2010
 18.05.2010
 03.11.2010
+01.01.2011
 
 01.08.2009
 01.06.2010
 18.05.2010
 11.11.2010
+01.01.2011
 
 Modifications :
 1. n.t. : dénomination du département (5)
@@ -233,3 +235,4 @@ n.t. : 14
 11. n.t. : 8, 9/1
 12. n.t. : rectification selon 7C/1, B 2 05 (1, 5)
 13. n.t. : 1
+14. n.t. : rectification selon 7C/1, B 2 05 (10/7, 13A)
