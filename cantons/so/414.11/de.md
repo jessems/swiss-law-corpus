@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.11"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.11/versions/3285/show_as_json"
+version: "2011-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.11/versions/3314/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16370"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Mittelschulgesetz
 
-Vom 29.06.2005 (Stand 01.01.2009)
+Vom 29.06.2005 (Stand 01.01.2011)
 
 Der Kantonsrat von Solothurn
 
@@ -78,6 +78,16 @@ beschliesst:
 <sup>1</sup> Die Schulen entwickeln und sichern die Qualität ihrer Leistungen.
 
 <sup>2</sup> Das Departement erlässt dazu Vorgaben und veranlasst periodisch eine externe Beurteilung der Schulen.
+
+###### § 8<sup>bis</sup>\* Bildungsstatistik
+
+<sup>1</sup> Das Departement führt zur Steuerung und Entwicklung des Bildungswesens eine Bildungsstatistik.
+
+<sup>2</sup> Es bestimmt die zu erhebenden Informationen und Daten in den Bereichen Schüler und Schülerinnen, Bildungsabschlüsse, Schulpersonal und Bildungsausgaben sowie die zuständige Stelle für die Datenbearbeitung.
+
+<sup>3</sup> Die öffentlichen und privaten Schulträger liefern die notwendigen Informationen und Daten, insbesondere auch jene, die der Kanton dem Bund im Rahmen der Bildungsstatistik weiterzuleiten hat.
+
+<sup>4</sup> Der Datenschutz richtet sich nach der Informations- und Datenschutzgesetzgebung.
 
 # 2. Schüler und Schülerinnen
 
@@ -272,12 +282,14 @@ GS 100, 180
 | 29.06.2005 | 01.01.2007 | Erlass | Erstfassung | GS 100, 180 |
 | 29.10.2008 | 01.01.2009 | § 24 | totalrevidiert | - |
 | 29.10.2008 | 01.01.2009 | § 25 | totalrevidiert | - |
+| 03.11.2010 | 01.01.2011 | § 8<sup>bis</sup> | eingefügt | GS 105 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2005 | 01.01.2007 | Erstfassung | GS 100, 180 |
+| § 8<sup>bis</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
 | § 24 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
 | § 25 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
 
