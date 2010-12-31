@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 05.02"
 title: "Règlement d'application de la loi fédérale sur la procréation médicalement assistée"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177050/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31563"
 format: "pdf"
 ---
@@ -62,9 +62,9 @@ Art. 9 Sanctions
 1 En cas d’infractions à la loi fédérale ou à son ordonnance, ainsi qu’au présent règlement, il est procédé conformément à la loi sur la santé, du 7 avril 2006, et en particulier à son
 chapitre relatif aux sanctions administratives. (2)
 2 En cas de violation grave, le département retire la ou les autorisations accordées.
-Art. 10 Recours auprès du Tribunal administratif
-Toutes les décisions rendues en la matière par les autorités compétentes sont susceptibles d’un recours au Tribunal administratif. La loi sur l’organisation judiciaire, du 22 novembre
-1941, et la loi sur la procédure administrative, du 12 septembre 1985, sont applicables.
+Art. 10 Recours auprès de la chambre administrative de la Cour de justice (4)
+Toutes les décisions rendues en la matière par les autorités compétentes sont susceptibles d’un recours à la chambre administrative de la Cour de justice (4). La loi sur l’organisation
+judiciaire, du 26 septembre 2010(4), et la loi sur la procédure administrative, du 12 septembre 1985, sont applicables.
 Art. 11 Clause abrogatoire
 Le règlement concernant les conditions relatives à la pratique des fertilisations in vitro et des transferts d’embryons dans les établissements médicaux privés, du 28 mai 1986, est
 abrogé.
@@ -90,12 +90,15 @@ Entrée en vigueur
 28.02.2006
 22.08.2006
 18.05.2010
+01.01.2011
 
 28.02.2006
 01.09.2006
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : 4/2b, 9/1
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+4. n.t. : rectification selon 7C/1, B 2 05 (10 (note), 10)
