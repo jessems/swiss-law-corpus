@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2010-08-30"
-source: "https://www.lexfind.ch/tolv/179808/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179809/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -623,8 +623,8 @@ a) d'une orientation scolaire;
 b) d'une promotion au degré suivant;
 c) de l'obtention du certificat.
 6 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
-Art. 77(1) Recours au Tribunal administratif
-1 Les décisions de la direction générale du cycle d’orientation et celles du conseil de discipline peuvent faire l'objet d'un recours au Tribunal administratif.
+Art. 77(1) Recours à la chambre administrative de la Cour de justice (2)
+1 Les décisions de la direction générale du cycle d’orientation et celles du conseil de discipline peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (2).
 2 Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
 3 L'article 76, alinéas 4 et 5, est applicable.
 
@@ -658,7 +658,12 @@ Entrée en vigueur
 
 30.08.2010
 
+01.01.2011
+
+01.01.2011
+
 Modifications :
 1. n. : (d. : 62-66 >> 63-67) 62, (d. : 70-74 >> 76-80) 70, 71, 72, 73, 74, 75;
 n.t. : 36/4, 61, 63/2, 65, 66/2, 67/2, 68, 69, 76, 77;
 a. : 67
+2. n.t. : rectification selon 7C/1, B 2 05 (77 (note), 77/1)
