@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "142.01"
 title: "LOI sur le contrôle des habitants"
 lang: "fr"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/117385/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/117392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21348"
 format: "pdf"
 ---
 
-Adopté le 09.05.1983, entrée en vigueur le 01.07.1984 - Etat au 01.05.2010 (en vigueur)
+Adopté le 09.05.1983, entrée en vigueur le 01.07.1984 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur le contrôle des habitants
@@ -25,145 +25,102 @@ vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Chapitre I
-Art. 1
 
 Dispositions générales
-But et dénominations
 
-3
-
+Art. 1
+But et dénominations 3
 1
-
 Le contrôle des habitants des communes est destiné à fournir aux administrations publiques les renseignements dont elles
 ont besoin sur l'identité, l'état civil et le lieu d'établissement ou de séjour des personnes résidant plus de trois mois sur le
 territoire communal.
 2
-3
 
 Les règlements communaux peuvent instituer un contrôle plus étendu.
+
+3
+
 Dans cette loi, le masculin générique est utilisé pour désigner les deux sexes.
 
 Art. 2
+Champ d'application
 1
+La loi s'applique aux Suisses et aux étrangers.
 2
 
-Champ d'application
-
-La loi s'applique aux Suisses et aux étrangers.
-A
-
-Elle complète pour ces derniers la législation spéciale qui les concerne .
+Elle complète pour ces derniers la législation spéciale qui les concerne A.
 
 Art. 2a
-
 Droit applicable
-
-6
-
 1
-
 Le registre communal des habitants contient l'ensemble des caractères prévus par la législation fédérale relative à
 l'harmonisation des registres ainsi que par la présente loi.
 
 Chapitre II
-Art. 3
 
 Déclarations obligatoires
+
+Art. 3
 Déclaration d'arrivée
-
 1
-
 Quiconque réside plus de trois mois consécutifs ou plus de trois mois par an dans une commune du canton, est tenu d'y
 annoncer son arrivée.
 2
-3
 
 Si cette condition est remplie dans plusieurs communes, l'annonce s'effectuera dans chacune d'elles.
+
+3
+
 Lorsqu'un séjour de plus de trois mois est d'emblée prévisible, l'annonce aura lieu dans les huit jours qui suivent l'arrivée.
 
 Art. 4
+Contenu 2, 3
 1
-
-Contenu
-
-2, 3, 6
-
 La déclaration renseigne sur :
-
-
-
-
-
-
-
-
+a.
 
 le numéro d'assuré au sens de l'article 50c de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et
-A
-survivants (LAVS) ;
-l'identité (nom officiel de la personne et autres noms enregistrés à l'état civil, totalité des prénoms dans l'ordre
+survivants (LAVS) A ;
+b. l'identité (nom officiel de la personne et autres noms enregistrés à l'état civil, totalité des prénoms dans l'ordre
 exact, date et lieu de naissance, filiation, lieu(x) d'origine, sexe) de l'intéressé ;
-l'adresse et adresse postale, y compris le numéro postal d'acheminement et le lieu, l'identificateur de logement
+c. l'adresse et adresse postale, y compris le numéro postal d'acheminement et le lieu, l'identificateur de logement
 EWID, ainsi que le numéro de logement (art. 10 LVLHR) s'il existe ;
-l'état civil ;
-l'appartenance à une communauté religieuse reconnue de droit public ou reconnue d'une autre manière par le
+d. l'état civil ;
+e. l'appartenance à une communauté religieuse reconnue de droit public ou reconnue d'une autre manière par le
 canton ;
-la nationalité ;
-le type d'autorisation, si la personne est de nationalité étrangère ;
-l'identité du conjoint ou du partenaire enregistré et des enfants mineurs faisant ménage commun avec lui ;
+f. la nationalité ;
+g. le type d'autorisation, si la personne est de nationalité étrangère ;
+h. l'identité du conjoint ou du partenaire enregistré et des enfants mineurs faisant ménage commun avec lui ;
+i. la date d'arrivée dans la commune ;
+j. le précédent et les éventuels autres lieux de résidence ;
+k. l'établissement ou le séjour dans la commune ;
+l. la commune d'établissement ou de séjour .
+2
+Les renseignements doivent obligatoirement être fournis, à l'exception des indications relatives à l'appartenance religieuse,
+qui sont facultatives. Elles peuvent être corrigées gratuitement et en tout temps sur demande de l'intéressé.
 
 142.01
-
-
-
-
 
 L. contrôle des habitants
 
-la date d'arrivée dans la commune ;
-le précédent et les éventuels autres lieux de résidence ;
-l'établissement ou le séjour dans la commune ;
-la commune d'établissement ou de séjour .
-
-2
-
-Les renseignements doivent obligatoirement être fournis, à l'exception des indications relatives à l'appartenance religieuse,
-qui sont facultatives. Elles peuvent être corrigées gratuitement et en tout temps sur demande de l'intéressé.
 Art. 4a
 1
-
-6
 
 Les fonctionnaires internationaux qui s'annoncent au contrôle des habitants doivent être enregistrés.
 
 Art. 5
-
 Changement de situation
-
-6
-
 1
-
 Tout déménagement, y compris au sein d'un même bâtiment, tout changement d'état civil, d'adresse ou d'adresse postale y
 compris le numéro d'acheminement doit être signalé dans les huit jours.
 Art. 6
-
 Déclaration de départ
-
-6
-
 1
-
 Celui qui cesse de résider dans la commune ou dont la durée du séjour n'atteint plus trois mois par an, est tenu d'annoncer
 sans délai son départ, la date et sa destination.
 Art. 7
-
-Déclaration familiale
-
-2
-
+Déclaration familiale 2
 1
-
 La déclaration du conjoint ou du partenaire enregistré et du titulaire de l'autorité parentale vaut pour l'autre conjoint ou
 partenaire et pour les enfants mineurs, aussi longtemps que ces personnes font ménage commun.
 2
@@ -171,13 +128,8 @@ partenaire et pour les enfants mineurs, aussi longtemps que ces personnes font m
 Les personnes qui atteignent l'âge de la majorité sont astreintes aux mêmes formalités qu'un nouvel arrivant, même si elles
 demeurent dans le ménage de leurs parents.
 Art. 8
-
-Moyens de légitimation
-
-2
-
+Moyens de légitimation 2
 1
-
 En déclarant son arrivée dans une commune, le citoyen suisse est tenu de présenter soit un acte d'origine, un certificat
 individuel d'état civil ou un certificat de famille. La personne en séjour doit fournir une attestation d'établissement.
 2
@@ -189,35 +141,22 @@ de courte durée, de séjour ou d'établissement, il la présentera.
 La production du certificat de famille ou d'un certificat de partenariat est toujours requise lorsque le conjoint, le partenaire
 enregistré ou les enfants mineurs sont inclus dans la déclaration d'arrivée.
 Art. 9
+Enregistrement 3
 1
-
-Enregistrement
-
-A
-
-Le bureau compétent enregistre les données suivantes dans le registre des habitants au sens de la LHR :
-
-
-
-
-
-
-
-2
-
-3, 6
+Le bureau compétent enregistre les données suivantes dans le registre des habitants au sens de la LHR A :
+a.
+b.
 
 les données fournies au sens de la présente loi ;
 le numéro attribué par l'Office fédéral de la statistique (ci-après : OFS) à la commune et le nom officiel de la
 commune ;
-l'identificateur de bâtiment (EGID) selon le Registre fédéral des bâtiments et des logements de l'OFS ;
-l'identificateur de logement (EWID) selon le Registre fédéral des bâtiments et des logements de l'OFS, le
+c. l'identificateur de bâtiment (EGID) selon le Registre fédéral des bâtiments et des logements de l'OFS ;
+d. l'identificateur de logement (EWID) selon le Registre fédéral des bâtiments et des logements de l'OFS, le
 ménage dont la personne est membre et la catégorie de ménage ;
-le droit de vote et d'éligibilité de la personne aux niveaux fédéral, cantonal et communal ;
-la date du décès de la personne.
-
+e. le droit de vote et d'éligibilité de la personne aux niveaux fédéral, cantonal et communal ;
+f. la date du décès de la personne.
+2
 Le bureau indique en particulier si la personne est établie dans la commune ou si elle ne fait qu'y séjourner.
-
 3
 
 Une personne est réputée établie à l'endroit où le contrôle des habitants a procédé à son inscription en résidence
@@ -232,56 +171,41 @@ fédérale sur l'harmonisation des registres sont inscrites au registre des habi
 Le bureau transmet les données enregistrées selon les règles prescrites par la loi vaudoise du 2 février 2010 d'application
 de la LHR.
 Art. 10
+Dépôt de l'acte d'origine 3
 1
-
-Dépôt de l'acte d'origine
-
-3
-
 La commune peut conserver les actes d'origine qui lui sont présentés.
-
-142.01
-
-Établissement et séjour des Suisses
 2
 
 Si la commune les a conservés, elle restitue les actes d'origine à leurs titulaires lorsqu'ils annoncent leur départ
 
-Art. 11
-
-3
-
-Art. 12
+Art. 11 3
 
 …
+
+Art. 12
 Mineurs et interdits
-
 1
-
 Les déclarations concernant les mineurs vivant hors du ménage de leurs parents et les interdits incombent au représentant
 légal.
 Art. 13
-
 Détenus
-
 1
-
 Les détenus demeurent inscrits au contrôle des habitants du lieu où ils étaient établis avant d'être incarcérés, à moins qu'ils
 ne soient interdits. Dans ce cas, leurs tuteurs pourvoient à leur inscription au for tutélaire.
+
+Établissement et séjour des Suisses
+
+142.01
+
 Art. 14
-
 Annonces incombant au logeur
-
-6
-
 1
-
 Celui qui loge des tiers contre rémunération est tenu d'annoncer immédiatement leurs arrivées et leurs départs au moyen
 des formules mises à sa disposition.
 2
 
-Les propriétaires d'immeubles ou leurs mandataires sont tenus d'annoncer sans délai mais au plus tard dans les 15 jours, au
-bureau communal de contrôle des habitants chaque entrée et chaque sortie des locataires, y compris dans le
+Les propriétaires d'immeubles ou leurs mandataires sont tenus d'annoncer sans délai mais au plus tard dans les 15 jours,
+au bureau communal de contrôle des habitants chaque entrée et chaque sortie des locataires, y compris dans le
 même immeuble.
 3
 
@@ -291,38 +215,30 @@ trois mois
 4
 
 Dans les hôtels, les pensions et autres établissements similaires, le contrôle s'effectue conformément à la loi sur la police
-A
-des établissements publics .
+des établissements publics A.
 
 Chapitre III
-Art. 15
 
 Organisation
 
+Art. 15
 Bureau communal de contrôle des habitants
-
 1
-
 Chaque commune est tenue d'avoir un bureau de contrôle des habitants, dont elle engage le personnel et supporte les frais
 de fonctionnement.
-Art. 16
+Art. 16 3
 
-3
+…
 
 Art. 17
+Rôle du bureau 3
 1
-
-
-
-
-
-
-Art. 18
-2
-3
-4
-
-3
+Le bureau de contrôle des habitants a notamment pour tâche :
+1.
+2.
+3.
+4.
+5.
 
 de gérer les déclarations d'arrivée et de départ, les communications d'état civil, les avis de changement de
 situation et les annonces des logeurs ;
@@ -331,45 +247,31 @@ de pourvoir aux communications prévues par la loi ;
 de tenir à jour le registre de la population résidente ;
 de collaborer, conformément aux directives émises par le Département des finances, à l'établissement de
 recensements et de statistiques.
-Service de la population
+
+Art. 18
+Service de la population 3
+1
+Le Service de la population (ci-après : le service) surveille l'activité des bureaux communaux.
+2
+
+Il agit par voie de directives et d'instructions particulières.
 
 3
 
-Le Service de la population (ci-après : le service) surveille l'activité des bureaux communaux.
-Il agit par voie de directives et d'instructions particulières.
 Il fournit, au prix coûtant, les formules dont il prescrit l'usage.
+
+4
+
 Il procède ou fait procéder périodiquement par le préfet à l'inspection des bureaux communaux.
 
 Art. 19
+Directives 3
 1
-
-Rôle du bureau
-
-Le bureau de contrôle des habitants a notamment pour tâche :
-
-
-1
-
-…
-
-Directives
-
-3
-
 Le service établit notamment des directives sur les tâches des bureaux communaux, la délivrance des attestations, la
 communication de renseignements et la tenue des registres.
-
-142.01
 Art. 20
-
-L. contrôle des habitants
-
-Collaboration des autorités et devoir de renseigner
-
-3, 6
-
+Collaboration des autorités et devoir de renseigner 3
 1
-
 La police cantonale et les polices locales collaborent aux enquêtes et aux recherches du service et des bureaux
 communaux.
 2
@@ -382,9 +284,9 @@ habitants.
 Les personnes suivantes communiquent gratuitement aux services du contrôle des habitants qui en font la demande les
 renseignements relatifs aux personnes tenues de s'annoncer, si ces dernières ne s'acquittent pas de leurs obligations au sens
 des articles 3 à 7 :
-
-
-
+a.
+b.
+c.
 
 les employeurs pour leurs employés ;
 les propriétaires d'immeubles ou leurs mandataires, pour les locataires qui habitent leurs immeubles, qui y
@@ -392,31 +294,26 @@ emménagent ou qui les quittent ;
 les logeurs, pour les personnes habitant dans leur ménage.
 
 Chapitre IV
-Art. 21
 
 Transmission de données
 
-Communications aux autorités
-
-3, 6
-
+Art. 21
+Communications aux autorités 3
 1
-
 Le bureau de contrôle des habitants communique d'office à la commune annoncée comme lieu de provenance ou
 comme lieu de destination les données mentionnées à l'article 4.
+
+142.01
+
+L. contrôle des habitants
+
 2
 
 L'échange de données entre bureaux de contrôle des habitants ainsi qu'avec d'autres autorités se fait selon les règles
-A
-prescrites par la loi vaudoise d'application de la LHR .
+prescrites par la loi vaudoise d'application de la LHR A.
 Art. 22
-
-Communications aux particuliers
-
-3, 4, 6
-
+Communications aux particuliers 3, 4
 1
-
 Le bureau de contrôle des habitants est autorisé à renseigner les particuliers sur l'état civil, la date de naissance, l'adresse
 et l'adresse postale complète, les dates d'arrivée et de départ, le précédent lieu de séjour et la destination d'une personne
 nommément désignée.
@@ -426,9 +323,7 @@ La communication systématique de données à des fins commerciales ou publicita
 
 3
 
-A
-
-Le département en charge de la population et, sous réserve de dispositions réglementaires, la municipalité peuvent
+Le département en charge de la population Aet, sous réserve de dispositions réglementaires, la municipalité peuvent
 toutefois autoriser la transmission de renseignements à des organismes privés pour permettre la réalisation de travaux
 d'intérêt général.
 4
@@ -436,13 +331,8 @@ d'intérêt général.
 Les renseignements sont fournis d'après les registres, sans garantie, et leur inexactitude éventuelle n'entraîne aucune
 responsabilité de la part de l'Etat ou des communes.
 Art. 22a
-
 Communications aux communautés religieuses
-
-6
-
 1
-
 Le contrôle des habitants communique aux paroisses de l'Eglise évangélique réformée du Canton de Vaud, à celles de la
 Fédération ecclésiastique catholique romaine du Canton de Vaud ainsi qu'à la Communauté israélite de Lausanne et du
 Canton de Vaud l'arrivée ou le départ de toute personne ayant déclaré appartenir à la confession réformée, catholique
@@ -450,42 +340,31 @@ romaine ou israélite et autorisant la communication de ces données.
 2
 
 Cette communication est limitée aux informations suivantes :
-
-
-
-
-
-3
-4
+a.
+b.
+c.
 
 nom, prénom, date de naissance, état civil et adresse des adultes, filiation ;
 nationalité et origine ;
 l'appartenance à la communauté religieuse demanderesse reconnue de droit public ou reconnue d'une autre
 manière par le canton ;
-nom, prénom, sexe, date de naissance des enfants.
-
+d. nom, prénom, sexe, date de naissance des enfants.
+3
 Ces données sont destinées uniquement aux fichiers des Eglises et ne sauraient être utilisées à d'autres fins.
+4
 
 Le présent article s'applique également à toute autre communauté religieuse reconnue d'intérêt public qui en fait la
 demande.
 
-142.01
-
-Établissement et séjour des Suisses
-
 Chapitre V
-Art. 23
 
 Emoluments et sanction pénale
-Emoluments
 
-1, 3
-
+Art. 23
+Emoluments 1, 3
 1
-
 Les actes administratifs accomplis par les bureaux de contrôle des habitants donnent lieu à la perception d'émoluments,
-A
-selon un tarif arrêté par le Conseil d'Etat .
+selon un tarif arrêté par le Conseil d'Etat A.
 2
 
 …
@@ -497,63 +376,53 @@ recensement ou d'une statistique (art. 17, ch. 5) exige d'elles un important sur
 4
 
 Les règlements et tarifs communaux en matière de contrôle des habitants doivent être approuvés par le chef du
-B
-département auquel est rattaché le service .
+département auquel est rattaché le service B.
 Art. 24
-
-Contraventions
-
-5
-
+Contraventions 5
 1
-
 Celui qui omet de faire les déclarations qui lui sont imposées, fait une déclaration inexacte ou incomplète, ou contrevient
 de toute autre manière aux prescriptions de la présente loi, est passible d'une amende de vingt à deux mille francs.
 2
 
-Dans les limites de sa compétence, l'autorité municipale prononce l'amende conformément à la loi sur les sentences
-municipales.
+Dans les limites de sa compétence, l'autorité municipale prononce l'amende conformément à la loi sur les contraventions.
+
 3
 
 Si elle estime que l'infraction doit entraîner une amende qui excède sa compétence, elle transmet la cause au préfet, qui
-B
-statue conformément à la loi sur les contraventions .
+statue conformément à la loi sur les contraventions.
 
 Chapitre VI
-Art. 25
 
 Dispositions finales
 
+Art. 25
 Disposition transitoire
-
 1
-
 Celui qui a accompli les obligations que lui imposait la loi du 22 novembre 1939 sur le contrôle des habitants est réputé
 avoir satisfait aux obligations de la présente loi jusqu'à ce que se produise un fait qui, aux termes de cette dernière, l'oblige
 à une nouvelle annonce.
 Art. 26
-1
-
 Abrogation du droit antérieur
-
-La loi du 22 novembre 1939 sur le contrôle des habitants est abrogée.
-
-Art. 27
-
-Exécution et entrée en vigueur
-
 1
-
+La loi du 22 novembre 1939 sur le contrôle des habitants est abrogée.
+Art. 27
+Exécution et entrée en vigueur
+1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+
+Établissement et séjour des Suisses
+
 Entrée en vigueur : 01.07.1984
+
+142.01
 
 Tableau des modifications ( LCH )
 
 142.01
 
 en vigueur
-Etat au 01.05.2010
+Etat au 01.01.2011
 
 Loi sur le contrôle des habitants (LCH)
 du 09.05.1983
@@ -896,7 +765,7 @@ officiels de personnes (RS 431.02)
 
 Art. 14 lien vers article
 Comm. A : Loi du 30.01.2001 d'application de la loi fédérale du 18.12.1998 sur les jeux de hasard et les
-maisons de jeu ( RSV 935.51)
+maisons de jeu (RSV 935.51)
 
 Art. 21 lien vers article
 Comm. A : Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des registres
@@ -906,9 +775,8 @@ Art. 22 lien vers article
 Comm. A : Actuellement Département de l'intérieur
 
 Art. 23 lien vers article
-Comm. A : Arrêté du 12.03.1993 fixant les émoluments administratifs des communes ( RSV 175.34.1)
+Comm. A : Arrêté du 12.03.1993 fixant les émoluments administratifs des communes (RSV 175.34.1)
 Comm. B : Actuellement Département de l'intérieur
 
 Art. 24 lien vers article
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
-Comm. B : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Actuellement loi du 19.05.2009 sur les contraventions (RSV 312.11)
