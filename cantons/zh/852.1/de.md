@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.1"
 title: "Gesetz über die Jugendhilfe"
 lang: "de"
-version: "2009-08-17"
-source: "https://zh.odat.ch/cc/852.1-066.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/852.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22899"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -46,12 +46,12 @@ Behörden und Institutionen des Staates, der Bezirke und der Gemeinden im Dienst
 
 <sup>2</sup> Das Jugendamt
 
-- a. unterstützt und koordiniert die Bestrebungen in der Hilfe an Kinder und Jugendliche sowie an ihre Familien;
-- b. übt in Verbindung mit den Bezirksjugendkommissionen die Aufsicht über die Bezirksjugendsekretariate aus;
-- c. fördert die Fortbildung des in den Bezirksjugendsekretariaten tätigen Personals;
-- d. berät Behörden sowie öffentliche und private Organisationen der Jugend- und Familienhilfe in fachlicher Hinsicht und erlässt Richtlinien für die Erfüllung der Aufgaben der Jugend- und Familienhilfe;
-- e. sichert im Sinne von Art. 317 ZGB[^4] die Zusammenarbeit auf dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts sowie der übrigen Jugendhilfe;
-- f. erfüllt die Aufgaben nach besondern Bestimmungen im Bereich der Berufsbildung, der ausserfamiliären Unterbringung von Kindern und Jugendlichen sowie der Jugendstrafrechtspflege;
+- a. unterstützt und koordiniert die Bestrebungen in der Hilfe an Kinder und Jugendliche sowie an ihre Familien,
+- b. übt in Verbindung mit den Bezirksjugendkommissionen die Aufsicht über die Bezirksjugendsekretariate aus,
+- c. fördert die Fortbildung des in den Bezirksjugendsekretariaten tätigen Personals,
+- d. berät Behörden sowie öffentliche und private Organisationen der Jugend- und Familienhilfe in fachlicher Hinsicht und erlässt Richtlinien für die Erfüllung der Aufgaben der Jugend- und Familienhilfe,
+- e. sichert im Sinne von Art. 317 ZGB[^4] die Zusammenarbeit auf dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts sowie der übrigen Jugendhilfe,
+- f. erfüllt die Aufgaben nach besondern Bestimmungen im Bereich der Berufsbildung, der ausserfamiliären Unterbringung von Kindern und Jugendlichen sowie der Jugendstrafrechtspflege,
 - g. erfüllt weitere Aufgaben im Bereich der Jugendhilfe.
 
 ## II. Bezirksjugendkommissionen
@@ -72,10 +72,10 @@ In jedem Bezirk besteht eine Bezirksjugendkommission mit sieben bis elf Mitglied
 
 <sup>2</sup> Die Bezirksjugendkommission
 
-- a. legt die Aufgaben des Bezirksjugendsekretariats fest;
-- b. übt die Aufsicht über das Bezirksjugendsekretariat aus;
-- c. kann im Einverständnis mit der zuständigen Direktion[^5] Zweigstellen eröffnen;
-- d. gewährleistet die Zusammenarbeit zwischen dem Bezirksjugendsekretariat und Organisationen sowie Behörden in den Gemeinden und im Bezirk und führt periodisch Zusammenkünfte mit Vertretern der Gemeinden über Fach- und Finanzfragen durch;
+- a. legt die Aufgaben des Bezirksjugendsekretariats fest,
+- b. übt die Aufsicht über das Bezirksjugendsekretariat aus,
+- c. kann im Einverständnis mit der zuständigen Direktion[^5] Zweigstellen eröffnen,
+- d. gewährleistet die Zusammenarbeit zwischen dem Bezirksjugendsekretariat und Organisationen sowie Behörden in den Gemeinden und im Bezirk und führt periodisch Zusammenkünfte mit Vertretern der Gemeinden über Fach- und Finanzfragen durch,
 - e. kann weitere Aufgaben im Bereich der Jugendhilfe erfüllen.
 
 ###### § 8 Finanzierung
@@ -104,10 +104,10 @@ Die Aufteilung der Kosten der Bezirksjugendkommissionen richtet sich nach § 14.
 
 <sup>2</sup> Das Bezirksjugendsekretariat
 
-- a. leistet auf Ersuchen Beratung und Hilfe im Einzelfall;
-- b. übernimmt im Auftrag von Behörden die Betreuung von Kindern und Jugendlichen;
-- c. unterstützt vorbeugende Massnahmen und fördert Selbsthilfe und private Initiative;
-- d. informiert und berät Behörden und Privatpersonen in allen Fragen der Jugend- und Familienhilfe;
+- a. leistet auf Ersuchen Beratung und Hilfe im Einzelfall,
+- b. übernimmt im Auftrag von Behörden die Betreuung von Kindern und Jugendlichen,
+- c. unterstützt vorbeugende Massnahmen und fördert Selbsthilfe und private Initiative,
+- d. informiert und berät Behörden und Privatpersonen in allen Fragen der Jugend- und Familienhilfe,
 - e. erfüllt weitere ihm übertragene Aufgaben.
 
 ###### § 12 Zusätzliche Aufgaben
@@ -132,6 +132,14 @@ Der Regierungsrat kann dem Bezirksjugendsekretariat schulische, ärztliche und w
 
 Die Gemeinden ergänzen bei gemeindespezifischen Anliegen das Hilfeangebot des Bezirksjugendsekretariats.
 
+###### § 15a[^9] Familienergänzende Betreuung
+
+<sup>1</sup> Die Gemeinden sorgen für ein bedarfsgerechtes Angebot an familienergänzender Betreuung von Kindern im Vorschulalter.
+
+<sup>2</sup> Die Finanzierung der Betreuungsangebote erfolgt durch Elternbeiträge und Beiträge der Gemeinden.
+
+<sup>3</sup> Die Gemeinden können bei der Festlegung der Gebühren die wirtschaftliche Leistungsfähigkeit der Eltern berücksichtigen. Die Gebühren dürfen höchstens kostendeckend sein.
+
 ###### § 16 Jugendschutz
 
 Die Gemeinden können Einrichtungen und Veranstaltungen für Kinder und Jugendliche, welche die Jugend ernsthaft gefährden, verbieten, bei Einrichtungen und Veranstaltungen für Erwachsene den Zutritt für Kinder und Jugendliche untersagen oder den Trägern und Veranstaltern Auflagen erteilen.
@@ -140,21 +148,21 @@ Die Gemeinden können Einrichtungen und Veranstaltungen für Kinder und Jugendli
 
 Eine Gemeinde kann die Aufgaben eines Bezirksjugendsekretariats mit Bewilligung des Regierungsrates selbst besorgen, wenn sie in der Lage ist, einen umfassenden Dienst zur Erfüllung der Aufgaben der Jugendhilfe zu führen, und wenn dadurch die Gesamtinteressen der Jugendhilfe im Bezirk nicht beeinträchtigt werden.
 
-###### § 18[^9]
+###### § 18[^10]
 
 # C. Finanzielle Beiträge
 
 ## I. Unterhaltsansprüche von Kindern
 
-### 1. Hilfe bei der Vollstreckung von Unterhaltsansprüchen von Kindern und Erwachsenen[^10]
+### 1. Hilfe bei der Vollstreckung von Unterhaltsansprüchen von Kindern und Erwachsenen[^11]
 
 ###### § 19 Zuständigkeit
 
 <sup>1</sup> Zur Leistung von Hilfe bei der Vollstreckung von Unterhaltsansprüchen sind in der Regel die Bezirksjugendsekretariate zuständig.
 
-<sup>2</sup> Gemeinden, welche die Bevorschussung von Unterhaltsbeiträgen für Kinder im Sinne von § 23 Abs. 2 selber durchführen, bezeichnen die zur Leistung von Hilfe bei der Vollstreckung von Unterhaltsansprüchen zuständigen Stellen.[^10]
+<sup>2</sup> Gemeinden, welche die Bevorschussung von Unterhaltsbeiträgen für Kinder im Sinne von § 23 Abs. 2 selber durchführen, bezeichnen die zur Leistung von Hilfe bei der Vollstreckung von Unterhaltsansprüchen zuständigen Stellen.[^11]
 
-### 2. Bevorschussung von Unterhaltsbeiträgen für Kinder[^10]
+### 2. Bevorschussung von Unterhaltsbeiträgen für Kinder[^11]
 
 ###### § 20 Anspruch
 
@@ -168,7 +176,7 @@ Eine Gemeinde kann die Aufgaben eines Bezirksjugendsekretariats mit Bewilligung 
 
 ###### § 21 Umfang
 
-<sup>1</sup> Die Bevorschussung erfolgt bis zu einem durch Verordnung[^11] festgelegten Höchstbetrag unter Berücksichtigung von Einkommen und Vermögen des Kindes sowie des nicht verpflichteten Elternteils.
+<sup>1</sup> Die Bevorschussung erfolgt bis zu einem durch Verordnung[^12] festgelegten Höchstbetrag unter Berücksichtigung von Einkommen und Vermögen des Kindes sowie des nicht verpflichteten Elternteils.
 
 <sup>2</sup> Die Gemeinden können höhere als die durch die Verordnung vorgesehenen Beiträge ausrichten.
 
@@ -188,7 +196,7 @@ Eine Gemeinde kann die Aufgaben eines Bezirksjugendsekretariats mit Bewilligung 
 
 <sup>2</sup> Vorbehalten bleibt die Pflicht zur Rückerstattung unrechtmässig bezogener Leistungen; diese sind verzinslich.
 
-###### § 25[^9]
+###### § 25[^10]
 
 ### 3. Überbrückungshilfen während der Dauer der Vaterschaftsregelung
 
@@ -196,24 +204,24 @@ Eine Gemeinde kann die Aufgaben eines Bezirksjugendsekretariats mit Bewilligung 
 
 <sup>1</sup> Für Kinder, deren Eltern nicht miteinander verheiratet sind, können während der Dauer der Vaterschaftsregelung Überbrückungshilfen für Unterhaltsbeiträge ausgerichtet werden. Die §§ 22 und 25 gelten sinngemäss.
 
-<sup>2</sup> Die Verordnung[^11] regelt Voraussetzungen, Verfahren, Höhe des Betrags und dessen Rückzahlung.
+<sup>2</sup> Die Verordnung[^12] regelt Voraussetzungen, Verfahren, Höhe des Betrags und dessen Rückzahlung.
 
-## II. Beiträge für die Betreuung von Kleinkindern[^12]
+## II. Beiträge für die Betreuung von Kleinkindern[^13]
 
-###### § 26a[^12] Zweck
+###### § 26a[^13] Zweck
 
 Die Gemeinden gewähren Eltern, die sich persönlich der Pflege und Erziehung ihrer Kinder widmen wollen, dazu aber aus wirtschaftlichen Gründen nicht in der Lage sind, Beiträge für die Betreuung von Kleinkindern.
 
-###### § 26b[^12] Voraussetzungen
+###### § 26b[^13] Voraussetzungen
 
 Anspruch auf Beiträge besteht, wenn
 
-- a. die Erwerbstätigkeit beim allein erziehenden Elternteil ein halbes Arbeitspensum nicht übersteigt oder bei zusammenlebenden Eltern mindestens ein volles Arbeitspensum und höchstens eineinhalb Arbeitspensen beträgt;
-- b. die Betreuung durch Dritte gesamthaft 2 <sup>1</sup>⁄<sub>2</sub> Tage in der Woche nicht übersteigt;
-- c. der antragstellende Elternteil seit mindestens einem Jahr in einer zürcherischen Gemeinde Wohnsitz hat;
+- a. die Erwerbstätigkeit beim allein erziehenden Elternteil ein halbes Arbeitspensum nicht übersteigt oder bei zusammenlebenden Eltern mindestens ein volles Arbeitspensum und höchstens eineinhalb Arbeitspensen beträgt,
+- b. die Betreuung durch Dritte gesamthaft 2 <sup>1</sup>⁄<sub>2</sub> Tage in der Woche nicht übersteigt,
+- c. der antragstellende Elternteil seit mindestens einem Jahr in einer zürcherischen Gemeinde Wohnsitz hat,
 - d. durch Verordnung bestimmte Einkommens- und Vermögensgrenzen nicht überschritten werden.
 
-###### § 26c[^12] Umfang und Dauer
+###### § 26c[^13] Umfang und Dauer
 
 <sup>1</sup> Die Beiträge entsprechen der Differenz zwischen Lebensbedarf und anrechenbarem Einkommen. Sie betragen pro Monat maximal Fr. 2000. Der Regierungsrat kann diese Beiträge bei einem Teuerungsanstieg von jeweils 10%, berechnet nach dem Landesindex der Konsumentenpreise des Bundesamtes für Statistik, anpassen.
 
@@ -221,37 +229,41 @@ Anspruch auf Beiträge besteht, wenn
 
 <sup>3</sup> Die Beiträge werden für längstens zwei Jahre ab Geburt des Kindes gewährt.
 
-###### § 26d[^12] Zuständigkeit
+###### § 26d[^13] Zuständigkeit
 
 Über die Zusprechung der Beiträge entscheidet die Vormundschaftsbehörde oder eines ihrer Mitglieder, sofern die Gemeinde nicht eine andere Behörde als zuständig bezeichnet.
 
-###### § 26e[^12] Durchführung
+###### § 26e[^13] Durchführung
 
 <sup>1</sup> Für Abklärung und Vollzug sind in der Regel die Bezirksjugendsekretariate zuständig. Führen die Gemeinden diese Aufgabe selber durch, bezeichnen sie die zuständige Stelle.
 
 <sup>2</sup> Gemeinden mit eigenem Jugendsekretariat sind zur Übernahme dieser Aufgabe verpflichtet.
 
-###### § 26f[^12] Rückerstattung
+###### § 26f[^13] Rückerstattung
 
 <sup>1</sup> Beiträge, die zu Unrecht ausbezahlt worden sind, werden zurückgefordert.
 
 <sup>2</sup> Beruht die unrechtmässige Auszahlung auf einem schuldhaften Verhalten des Empfängers, werden die Beiträge samt Zins von jährlich 5% seit der Auszahlung zurückgefordert.
 
-###### § 26g[^12] Strafbestimmung
+###### § 26g[^13] Strafbestimmung
 
 Wer vorsätzlich durch unwahre oder unvollständige Angaben für sich eine Leistung aufgrund dieses Gesetzes erwirkt, wird mit Busse bis zu Fr. 3000 bestraft.
 
-###### § 26h[^9]
+###### § 26h[^10]
 
 ## III. Weitere Bereiche der Jugend- und Familienhilfe
 
-###### § 27[^13] Ausserschulische Jugendtätigkeit
+###### § 27[^14] Ausserschulische Jugendtätigkeit
 
 Der Staat kann an den Betrieb von Jugendhäusern und Freizeitanlagen sowie zentraler Dienstleistungen für Jugendorganisationen Subventionen bis zur Hälfte der beitragsberechtigten Ausgaben nach der finanziellen Leistungsfähigkeit der Gesuchsteller gewähren.
 
-###### § 28[^13] Ergänzende Jugend- und Familienhilfe
+###### § 28[^14] Ergänzende Jugend- und Familienhilfe
 
 Der Staat kann gemeinnützigen privaten und öffentlichen Organisationen, welche einen wesentlichen Beitrag zur Erfüllung der Aufgaben der Jugend- und Familienhilfe leisten, nach ihrer finanziellen Leistungsfähigkeit Subventionen an den Betrieb bis zur Hälfte der beitragsberechtigten Ausgaben gewähren.
+
+###### § 28a[^9] Finanzielle Unterstützung der familienergänzenden Betreuung
+
+Der Staat kann an Angebote zur gezielten Förderung von Kindern sowie die Erprobung besonderer Angebots- und Betreuungsformen Subventionen ausrichten.
 
 ###### § 29 Voraussetzungen für Beiträge
 
@@ -259,21 +271,23 @@ Der Staat kann gemeinnützigen privaten und öffentlichen Organisationen, welche
 
 <sup>2</sup> Die Ausrichtung setzt ferner voraus, dass sich die Gemeinde, in deren Gebiet ein Jugendhaus oder eine Freizeitanlage liegt, an der Finanzierung der Betriebskosten beteiligt.
 
-<sup>3</sup> ...[^14]
+<sup>3</sup> ...[^15]
 
 # D. Schlussbestimmungen
 
 ###### § 30 Vollzug
 
-Der Regierungsrat erlässt eine Verordnung[^11]. Soweit sie sich auf die §§ 21 und 26 des Gesetzes bezieht, bedarf sie der Genehmigung durch den Kantonsrat.
+Der Regierungsrat erlässt eine Verordnung[^12]. Soweit sie sich auf die
+
+§§ 21 und 26 des Gesetzes bezieht, bedarf sie der Genehmigung durch den Kantonsrat.
 
 ###### § 31 Änderung bisherigen Rechts
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. das Gesetz über die Jugendheime und die Pflegekinderfürsorge vom 1. April 1962: . . .[^15]
-- b. das Gesetz betreffend den Strafprozess (Strafprozessordnung) vom 4. Mai 1919: . . .[^15]
-- c. das Gesetz über das Gesundheitswesen vom 4. November 1962: . . .[^16]
+- a. das Gesetz über die Jugendheime und die Pflegekinderfürsorge vom 1. April 1962: . . .[^16]
+- b. das Gesetz betreffend den Strafprozess (Strafprozessordnung) vom 4. Mai 1919: . . .[^16]
+- c. das Gesetz über das Gesundheitswesen vom 4. November 1962: . . .[^17]
 
 ###### § 32 Aufhebung bisherigen Rechts
 
@@ -283,7 +297,13 @@ Das Gesetz über die Organisation der Jugendhilfe vom 24. November 1957 wird auf
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^17].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^18].
+
+# Übergangsordnung zur Änderung vom 7. Dezember 2009
+
+(OS 65, 823)
+
+Bedarfsgerechte Angebote an familienergänzender Betreuung gemäss § 15 a des Jugendhilfegesetzes stehen spätestens bis 31. Dezember 2013 zur Verfügung.
 
 [^1]: OS 48, 210.
 [^2]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
@@ -293,13 +313,14 @@ Das Gesetz über die Organisation der Jugendhilfe vom 24. November 1957 wird auf
 [^6]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 [^7]: LS 851.1.
 [^8]: Fassung gemäss G vom 1. Dezember 1996 (OS 54, 33). In Kraft seit 1. Januar 1997 (OS 54, 65).
-[^9]: Aufgehoben durch G vom 15. März 2004 (OS 59, 499). In Kraft seit 1. Januar 2005 (OS 59, 500).
-[^10]: Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
-[^11]: LS 852.11.
-[^12]: Eingefügt durch G vom 3. März 1991 (OS 51, 463). In Kraft seit 1. Februar 1991 (OS 52, 43).
-[^13]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^14]: Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^15]: Text siehe OS 48, 215 f.
-[^16]: Text siehe OS 48, 216.
-[^17]: In Kraft seit 1. Januar 1982 (OS 48, 384).
-[^18]: LS 132.1.
+[^9]: Eingefügt durch G vom 7. Dezember 2009 (OS 65, 823; ABl 2008, 1900). In Kraft seit 1. Januar 2011.
+[^10]: Aufgehoben durch G vom 15. März 2004 (OS 59, 499). In Kraft seit 1. Januar 2005 (OS 59, 500).
+[^11]: Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
+[^12]: LS 852.11.
+[^13]: Eingefügt durch G vom 3. März 1991 (OS 51, 463). In Kraft seit 1. Februar 1991 (OS 52, 43).
+[^14]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^15]: Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^16]: Text siehe OS 48, 215 f.
+[^17]: Text siehe OS 48, 216.
+[^18]: In Kraft seit 1. Januar 1982 (OS 48, 384).
+[^19]: LS 132.1.
