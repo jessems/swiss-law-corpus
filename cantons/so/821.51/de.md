@@ -3,163 +3,116 @@ jurisdiction: "SO"
 number: "821.51"
 title: "Verordnung zur Einführung des Gleichstellungsgesetzes"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/77597/de"
+version: "2011-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/821.51/versions/3587/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15576"
-format: "pdf"
+format: "lexwork"
 ---
 
 821.51
-Verordnung zur Einführung des
-Gleichstellungsgesetzes
-KRB vom 3. April 1996
+
+Verordnung zur Einführung des Gleichstellungsgesetzes
+
+Vom 03.04.1996 (Stand 01.01.2011)
 
 Der Kantonsrat von Solothurn
-1
-gestützt auf Artikel 71 Absatz 2 der Kantonsverfassung vom 8. Juni 1986, )
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-19. Dezember 1995
+
+gestützt auf Artikel 71 Absatz 2 der Kantonsverfassung vom 8. Juni 1986[^1]
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 19. Dezember 1995
+
 beschliesst:
 
-I. Einleitung
-§ 1. Diese Verordnung bezeichnet die Behörden und regelt das Verfahren
-zur Durchführung des Bundesgesetzes vom 24. März 1995 über die Gleich2
-stellung von Frau und Mann (Gleichstellungsgesetz, GIG). )
+# 1. Einleitung
 
-II. Arbeitsverhältnisse nach Obligationenrecht
-1. Schlichtung
-§ 2.
-Schlichtungsstellen
-1
-In jeder Amtei besteht eine Schlichtungsstelle (Schlichtungsstelle für
-Gleichstellung von Frau und Mann). Sie wird vom Vorsteher oder von der
-Vorsteherin des Oberamtes geleitet; der Regierungsrat wählt eine Frau
-oder einen Mann als weiteres Mitglied (Geschlechterparität). Das weitere
-Mitglied soll in der Regel nicht der kantonalen Verwaltung angehören.
-Das Oberamt besorgt das Sekretariat.
-2
-Die Schlichtungsstelle berät die Parteien und versucht, eine Einigung
-herbeizuführen.
-§ 3.
-Schlichtungsverfahren
-1
-Das Begehren um Durchführung eines Schlichtungsverfahrens kann
-mündlich oder schriftlich gestellt werden.
-2
-Zuständig ist wahlweise die Schlichtungsstelle des Wohnsitzes der beklagten Partei oder des Ortes des Betriebs oder Haushalts, für den der
-Arbeitnehmer oder die Arbeitnehmerin Arbeit leistet.
-3
-Die Parteien müssen zur Schlichtungsverhandlung persönlich erscheinen.
-Sie können einen Rechtsbeistand beiziehen.
-________________
-1
+###### § 1
 
-)
-)
+<sup>1</sup> Diese Verordnung bezeichnet die Behörden und regelt das Verfahren zur Durchführung des Bundesgesetzes vom 24. März 1995 über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) im Bereich der öffentlich-rechtlichen Arbeitsverhältnisse.\*
 
-2
+# 2. Arbeitsverhältnisse nach Obligationenrecht
 
-BGS 111.1
-Bundesblatt 1995 II 382.
+## 2.1. Schlichtung
 
-1
+###### § 2\* …
 
-821.51
-4
+###### § 3\* …
 
-Das Schlichtungsverfahren ist kostenlos. Es werden keine Parteientschädigungen zugesprochen.
+## 2.2. Zivilrechtspflege
 
-2. Zivilrechtspflege
-§ 4.
-Zuständiges Gericht
-1
-Streitigkeiten über Rechtsansprüche aus dem Gleichstellungsgesetz beurteilen die Arbeitsgerichte. Bis zu einem Streitwert von 8000 Franken ist der
-Präsident oder die Präsidentin des Arbeitsgerichtes zuständig.
-2
-Eine Vermittlungsverhandlung vor Arbeitsgericht kann unterbleiben,
-wenn eine Schlichtungsverhandlung vor der Schlichtungsstelle stattgefunden hat.
-3
-Das Arbeitsgericht muss mit Mitgliedern beiderlei Geschlechts besetzt
-werden.
-§ 5.
-Gerichtliches Verfahren
-1
-Jede Partei kann einen Rechtsbeistand beiziehen oder sich von einer
-bevollmächtigten Person vertreten lassen. Zur Vermittlungsverhandlung
-müssen die Parteien persönlich erscheinen.
-2
-1
-Im übrigen gilt das Gesetz über die Arbeitsgerichte vom 20. Mai 1973. )
+###### § 4\* …
 
-III. Öffentlich-rechtliche Arbeitsverhältnisse
-§ 6.
-Vermittlungskommission
-1
-Der Regierungsrat wählt eine Vermittlungskommission aus der Mitte der
-Kommission für Besoldungs- und Personalfragen. Die Vermittlungskommission besteht aus vier Mitgliedern beiderlei Geschlechts.
-2
-Die Vermittlungskommission wird nach §§ 7 und 9 dieser Verordnung
-tätig. Das Verfahren ist für die Arbeitnehmerinnen und Arbeitnehmer
-kostenlos.
-§ 7.
-Diskriminierung durch Verfügung
-1
-Wer von einer Diskriminierung durch eine Verfügung betroffen ist, kann
-die Rechtsansprüche nach dem Gleichstellungsgesetz mit Beschwerde
-geltend machen.
-2
-Die Departemente können im Beschwerdeverfahren auf Antrag oder von
-Amtes wegen ein Gutachten der Vermittlungskommission einholen.
-3
-Die Beschwerdeverfahren sind für die Arbeitnehmerinnen und Arbeitnehmer kostenlos; ausgenommen sind Fälle von mutwilliger Prozessführung.
-4
-Im übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechts2
-3
-pflegegesetz ) und nach dem Gesetz über die Gerichtsorganisation ).
-_______________
-1
+###### § 5\* …
 
-)
-)
-)
+# 3. Öffentlich-rechtliche Arbeitsverhältnisse
 
-2
-3
+###### § 6 Vermittlungskommission
 
-2
+<sup>1</sup> Der Regierungsrat wählt eine Vermittlungskommission aus der Mitte der Kommission für Besoldungs- und Personalfragen. Die Vermittlungskommission besteht aus vier Mitgliedern beiderlei Geschlechts.
 
-BGS 125.61.
-BGS 124.11.
-BGS 125.12.
+<sup>2</sup> Die Vermittlungskommission wird nach §§ 7 und 9 dieser Verordnung tätig. Das Verfahren ist für die Arbeitnehmerinnen und Arbeitnehmer kostenlos.
 
-821.51
-§ 8.
-Andere Diskriminierung
-1
-Wer von einer anderen Diskriminierung betroffen ist, kann den Erlass
-einer Verfügung verlangen.
-2
-Für den Rechtsschutz gilt § 7.
-§ 9.
-Verfahren der Gemeinden
-1
-Arbeitnehmerinnen und Arbeitnehmer von Gemeinden können, bevor sie
-nach § 8 den Erlass einer Verfügung verlangen, die Vermittlungskommission anrufen. Diese berät die Parteien und versucht, eine Einigung herbeizuführen.
-2
-Die Gemeinden können eigene Vermittlungskommissionen einsetzen.
-3
-Wird die kantonale Vermittlungskommission für eine Gemeinde tätig, so
-trägt die Gemeinde die Kosten.
-4
-Den Gemeinden sind die kommunalen Anstalten und die Organisationen
-der interkommunalen Zusammenarbeit gleichgestellt.
+###### § 7 Diskriminierung durch Verfügung
 
-IV. Schlussbestimmungen
-1
+<sup>1</sup> Wer von einer Diskriminierung durch eine Verfügung betroffen ist, kann die Rechtsansprüche nach dem Gleichstellungsgesetz mit Beschwerde geltend machen.
 
-§ 10. Diese Verordnung unterliegt dem fakultativen Referendum.
-2
-Sie tritt zusammen mit dem Gleichstellungsgesetz in Kraft.
+<sup>2</sup> Die Departemente können im Beschwerdeverfahren auf Antrag oder von Amtes wegen ein Gutachten der Vermittlungskommission einholen.
+
+<sup>3</sup> Die Beschwerdeverfahren sind für die Arbeitnehmerinnen und Arbeitnehmer kostenlos; ausgenommen sind Fälle von mutwilliger Prozessführung.
+
+<sup>4</sup> Im übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz[^2] und nach dem Gesetz über die Gerichtsorganisation[^3].
+
+###### § 8 Andere Diskriminierung
+
+<sup>1</sup> Wer von einer anderen Diskriminierung betroffen ist, kann den Erlass einer Verfügung verlangen.
+
+<sup>2</sup> Für den Rechtsschutz gilt § 7.
+
+###### § 9 Verfahren der Gemeinden
+
+<sup>1</sup> Arbeitnehmerinnen und Arbeitnehmer von Gemeinden können, bevor sie nach § 8 den Erlass einer Verfügung verlangen, die Vermittlungskommission anrufen. Diese berät die Parteien und versucht, eine Einigung herbeizuführen.
+
+<sup>2</sup> Die Gemeinden können eigene Vermittlungskommissionen einsetzen.
+
+<sup>3</sup> Wird die kantonale Vermittlungskommission für eine Gemeinde tätig, so trägt die Gemeinde die Kosten.
+
+<sup>4</sup> Den Gemeinden sind die kommunalen Anstalten und die Organisationen der interkommunalen Zusammenarbeit gleichgestellt.
+
+# 4. Schlussbestimmungen
+
+###### § 10
+
+<sup>1</sup> Diese Verordnung unterliegt dem fakultativen Referendum.
+
+<sup>2</sup> Sie tritt zusammen mit dem Gleichstellungsgesetz in Kraft.
+
 Die Referendumsfrist ist am 25. Juli 1996 unbenutzt abgelaufen.
 
-3
+Inkrafttreten am 1. Juli 1996.
+
+GS 93, 921
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 03.04.1996 | 01.07.1996 | Erlass | Erstfassung | GS 93, 921 |
+| 10.03.2010 | 01.01.2011 | § 1 Abs. 1 | geändert | - |
+| 10.03.2010 | 01.01.2011 | § 2 | aufgehoben | - |
+| 10.03.2010 | 01.01.2011 | § 3 | aufgehoben | - |
+| 10.03.2010 | 01.01.2011 | § 4 | aufgehoben | - |
+| 10.03.2010 | 01.01.2011 | § 5 | aufgehoben | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.04.1996 | 01.07.1996 | Erstfassung | GS 93, 921 |
+| § 1 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 2 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
+| § 3 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
+| § 4 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
+| § 5 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
+
+[^1]: BGS 111.1.
+[^2]: BGS 124.11.
+[^3]: BGS 125.12.
