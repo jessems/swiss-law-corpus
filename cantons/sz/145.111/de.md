@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83024/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16814"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ Anstellungsbehörde
 Anstellungsbehörde sind:
 a) der Regierungsrat bei Führungskräften I und II gemäss Einreihungsplan;
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 1
 
@@ -181,7 +181,7 @@ b) Begründung, Änderung und Beendigung von Arbeitsverhältnissen;
 c) Erst- und Neueinreihung in den Lohnklassen und Beförderung in den Lohnstufen und Bandbreitenbereichen;
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 3
 
@@ -302,7 +302,7 @@ Mitarbeiterinnen und Mitarbeiter, die in den Kaderlohnklassen oder in den Lohnkl
 Arbeitszeitkontrolle
 
 Der Regierungsrat erteilt Weisung über die Arbeitszeitkontrolle.
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 5
 
@@ -433,7 +433,7 @@ b) nicht bezogene Ferien
 Ein Ferienanspruch bis zu fünf Arbeitstagen darf auf das folgende Kalenderjahr
 übertragen werden. Weiter gehende Übertragungen sind nur aus wichtigen Gründen und mit Bewilligung der Departementsvorsteherin oder des Departementsvorstehers zulässig. Bei den Gerichten entscheidet darüber die Gerichtspräsidentin oder der Gerichtspräsident.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 7
 
@@ -566,7 +566,7 @@ Die Mitarbeiterin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlau
 80 % der Besoldung.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 9
 
@@ -694,7 +694,7 @@ Besteht die Nebenbeschäftigung in der Ausübung eines öffentlichen Amtes,
 kann die Mitarbeiterin oder der Mitarbeiter pro Kalenderjahr höchstens 15 Arbeitstage als besoldeten Urlaub beanspruchen.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 11
 
@@ -834,7 +834,7 @@ Gesetz über die Familienzulagen4 überein. Der Anspruch, der Unterhaltsbeiträg
 voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.-- pro
 Kalenderjahr betragen.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 13
 
@@ -958,7 +958,7 @@ Die Vergütung für den Pikettdienst wird für die Personalgruppen mit unregelm�
 Verbesserungsvorschläge
 
 Trägt der Vorschlag eines Mitarbeiters oder einer Mitarbeiterin zu einer wesentlichen Verbesserung der Organisation oder des Arbeitsablaufs bei, kann der Regierungsrat ihm oder ihr eine angemessene Vergütung zusprechen.
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 15
 
@@ -1073,7 +1073,7 @@ Bei der Festsetzung der Höhe der Büroentschädigung sind die zeitliche Dauer
 und Häufigkeit der Benützung des privaten Arbeitsraumes und die Nachteile zu
 berücksichtigen, die durch den Publikumsverkehr in der eigenen Wohnung entstehen.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 17
 
@@ -1140,7 +1140,7 @@ Sie wird zusammen mit dem Einreihungsplan im Anhang im Amtsblatt veröffentlicht
 Anhang:
 Einreihung der Funktionen zu den Lohnklassen und Funktionskategorien
 
-Kaderlohnsystem
+Kaderlohnsystem12
 Kader- Allgemeine Verwaltung
 lohnklasse
 
@@ -1260,13 +1260,13 @@ Führungskraft III
 
 Führungskraft III
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 19
 
 145.111
 
-Allgemeines Lohnsystem12
+Allgemeines Lohnsystem13
 Lohnklasse
 
 Allgemeine Verwaltung
@@ -1292,6 +1292,7 @@ Wiss. Fachspezialist
 Techn. Fachspezialist
 
 Richter
+Leitender Staatsanwalt
 
 26
 
@@ -1300,7 +1301,7 @@ Wiss. Fachspezialist
 Techn. Fachspezialist
 
 Richter
-Staatsanwalt
+Leitender Staatsanwalt
 
 25
 
@@ -1309,6 +1310,8 @@ Sachbearbeiter
 Chefrevisor
 
 Techn. Fachspezialist
+
+Staatsanwalt
 
 24
 
@@ -1320,7 +1323,7 @@ Techn. Spezialist
 Wissenschaftlicher
 Sachbearbeiter
 
-Untersuchungsrichter
+Staatsanwalt
 Gerichtsschreiber
 
 23
@@ -1333,7 +1336,7 @@ Techn. Spezialist
 Wissenschaftlicher
 Sachbearbeiter
 
-Untersuchungsrichter
+Staatsanwalt
 Gerichtsschreiber
 
 22
@@ -1397,6 +1400,7 @@ Rechnungsführer I
 Techn. Sachbearbeiter I
 
 Mittelschullehrer
+Sachbearbeiter I
 Berufsschullehrer/Berater
 Schulinspektor
 Berufsberater
@@ -1425,7 +1429,7 @@ Erziehung und Soziales
 Gerichte, Justiz und
 Polizei
 
-Untersuchungsrichter
+Staatsanwalt
 Gerichtsschreiber
 
 145.111
@@ -1564,12 +1568,14 @@ Haus-/Anlagewart
 Gruppenleiter
 Polizei-Sachbearbeiter II
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 21
 
 145.111
 10
+
+22
 
 Gruppenleiter
 Verwaltungsangestellter
@@ -1625,7 +1631,7 @@ Betriebsangestellter
 StrassenunterhaltsAngestellter
 Forst-/Landwirtschaftl.
 Angestellter
-Hausw
+Hauswirtschaftl. Angestellter
 
 6
 
@@ -1648,8 +1654,6 @@ Baugehilfe
 Forst-/Landwirtschaftl.
 Gehilfe
 Hauswirtschaftl. Angestellter
-
-22
 
 Polizei-Anwärter
 
@@ -1700,7 +1704,7 @@ Hauswirtschaftl. Gehilfe
 
 1
 
-GS 21-155 mit Änderung vom 19. Februar 2008 (GS 22-1).
+GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1) und 26. Mai 2010 (GS 22-104).
 SRSZ 145.110.
 3
 SR 832.20.
@@ -1719,11 +1723,14 @@ SRSZ 614.211; GS 21-76.
 10
 SRSZ 582.312; GS 19-270.
 11
-Abl 2007 2387. Änderung vom 19. Februar 2008 ist am 1. Januar 2008 in Kraft getreten.
+Abl 2007 2387. Änderungen vom 19. Februar 2008 sind am 1. Januar 2008 und vom 26.
+Mai 2010 am 1. Januar 2011 (Abl 2010 1222) in Kraft getreten.
 12
-Lohnstufe 20 in der Fassung vom 19. Februar 2008
+Fassung vom 26. Mai 2010.
+13
+Fassung vom 26. Mai 2010.
 2
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 23
