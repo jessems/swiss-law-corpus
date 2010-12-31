@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/176001/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176002/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -344,7 +344,7 @@ séance.
 4 Après approbation, le procès-verbal est signé par le président et le secrétaire du conseil municipal. Si ce dernier ne fait pas partie du conseil, le procès-verbal doit être également
 signé par un conseiller municipal.
 5 Seuls des procès-verbaux approuvés sont le cas échéant communiqués au public en application de la loi sur l'information du public, l'accès aux documents et la protection des
-données personnelles (33), du 5 octobre 2001. (24)
+données personnelles (34), du 5 octobre 2001. (24)
 Art. 26 Enregistrement
 L’enregistrement des débats sur bande magnétique ou selon un autre procédé peut être effectué par le secrétaire du conseil ou le mémorialiste, sauf si le conseil siège à huis clos.
 Art. 27(23)
@@ -588,9 +588,8 @@ d’extraction, des règlements spéciaux, en particulier lorsque le conseil mun
 y) de se prononcer sur les demandes de levée du secret de fonction des conseillers administratifs ou du maire et de ses adjoints, ainsi que des membres du personnel de
 l’administration municipale.(23)
 Art. 49 Compétences de police
-1 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures
-de police administratives prises par le Conseil d’Etat ou le département de la sécurité, de la police et de l’environnement(31).
-2 Le maire exerce les fonctions qui lui sont dévolues par le code de procédure pénale, du 29 septembre 1977.
+Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de
+police administratives prises par le Conseil d’Etat ou le département de la sécurité, de la police et de l’environnement(32).
 Art. 50 Représentation
 1 Le conseil administratif ou le maire représente la commune envers les tiers.
 2 Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les
@@ -648,8 +647,8 @@ Art. 62 Droit d’assister aux séances du conseil municipal
 Le Conseil d’Etat peut se faire représenter aux séances du conseil municipal, avec voix consultative.
 Art. 63 Information aux communes
 1 Les départements doivent informer les communes des problèmes de portée générale concernant ces dernières, notamment avant de prendre toute décision d’exécution.
-
 2 A leur demande, les autorités communales doivent être entendues.
+
 Art. 64 Préavis
 Lorsque le préavis qu’une commune est appelée à donner conformément à la législation en vigueur ne peut pas être suivi, le département concerné est tenu de l’en informer par écrit,
 avec motifs à l’appui.
@@ -666,7 +665,7 @@ Art. 67 Annulation de délibération
 Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 a) en dehors des séances légalement convoquées;
 b) en violation des lois et règlements en vigueur.
-Art. 68(32) Approbation du département
+Art. 68(33) Approbation du département
 1 Ne sont exécutoires qu’après avoir été approuvées par le département les délibérations du conseil municipal concernant :
 a) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel, à l'exception de la Ville de Genève;
 b) les emprunts communaux;
@@ -686,8 +685,8 @@ l) les donations ou legs faits à la commune avec ou sans destination, mais avec
 2 Le département doit statuer dans le plus bref délai.
 3 Lorsqu'une délibération du conseil municipal visée ci-dessus ne reçoit pas l'approbation du département, ce dernier la communique au Conseil d'Etat qui statue par voie d'arrêté.
 4 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
-Art. 69(32)
-Art. 70(32) Approbation du Conseil d’Etat
+Art. 69(33)
+Art. 70(33) Approbation du Conseil d’Etat
 1 Ne sont exécutoires qu’après avoir été approuvées par le Conseil d’Etat les délibérations du conseil municipal concernant :
 a) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel de la Ville de Genève;
 b) les plans d’utilisation du sol et leurs règlements de quartier;
@@ -700,7 +699,7 @@ g) la création d’un groupement intercommunal, ses statuts, ainsi que l’adh�
 3 Le Conseil d’Etat peut statuer sur toute autre délibération, soit en se saisissant du dossier, soit sur renvoi du département.
 4 Le Conseil d’Etat doit statuer dans le plus bref délai. Il peut, dans tous les cas précités, accorder une autorisation partielle lorsqu’il le juge opportun.
 5 Lorsqu'une délibération du conseil municipal est annulée totalement ou partiellement par le Conseil d'Etat, ce dernier communique sa décision au conseil administratif ou au maire de
-la commune, qui peut recourir au Tribunal administratif dans un délai de 30 jours.
+la commune, qui peut recourir à la chambre administrative de la Cour de justice (35) dans un délai de 30 jours.
 6 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
 Art. 71(4) Naturalisations
 Les délibérations relatives aux naturalisations sont approuvées par le Conseil d’Etat.
@@ -720,10 +719,10 @@ b) que le rapport de la fiduciaire sera transmis au département par les soins d
 commune.
 Art. 74 Budget
 1 Le budget de fonctionnement doit être approuvé par le conseil municipal le 15 novembre au plus tard. Il est transmis au département. (9)
-2 Il est approuvé par décision du département avant le 31 décembre. (32)
+2 Il est approuvé par décision du département avant le 31 décembre. (33)
 3 Le budget de fonctionnement de la Ville de Genève doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est approuvé par arrêté du Conseil d’Etat le 20 février
 au plus tard.(9)
-4 Si le budget de fonctionnement ne peut être approuvé par le département avant le 31 décembre, le conseil municipal doit voter un ou plusieurs douzièmes provisionnels. (32)
+4 Si le budget de fonctionnement ne peut être approuvé par le département avant le 31 décembre, le conseil municipal doit voter un ou plusieurs douzièmes provisionnels. (33)
 5 Le Conseil d’Etat approuve par un arrêté le nombre des centimes additionnels communaux à percevoir pour l’exercice budgétisé.
 6 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par le maire ou le conseil administratif, sans prévoir concurremment la
 couverture financière de ce dépassement. L’emprunt ne peut être considéré comme une couverture financière. (11)
@@ -789,11 +788,13 @@ Art. 85(15) En général
 Les recours contre les décisions administratives des autorités communales sont régis par les articles 56A et suivants de la loi d’organisation judiciaire, du 22 novembre 1941, et la loi
 sur la procédure administrative, du 12 septembre 1985.
 Art. 86(15) Délibérations
-1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours au Tribunal administratif, ce recours est communiqué au Conseil d’Etat, qui a accès au dossier de la cause.
-2 Le Tribunal administratif peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de l’article 67 de la présente loi.
+1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (35), ce recours est communiqué au Conseil d’Etat, qui a accès
+au dossier de la cause.
+2 La chambre administrative de la Cour de justice (35) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de
+l’article 67 de la présente loi.
 Art. 86A(15)(a) Personnel communal
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
-personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (33), du 4 décembre 1997. (29)
+personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(34), du 4 décembre 1997. (29)
 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges relatifs à son application. (29)
 
 Titre VII Dispositions finales et transitoires
@@ -888,15 +889,19 @@ Entrée en vigueur
 
 03.04.2009
 —
+27.08.2009
 18.05.2010
 02.07.2010
 31.08.2010
+01.01.2011
 
 09.06.2009
 —
+01.01.2011
 18.05.2010
 31.08.2010
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 86/2
@@ -934,6 +939,8 @@ a. : 27
 a. : 86A/1, 86A/3, 86A/4
 30. n.t. : 30A/2
 a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008)
-31. n.t. : rectification selon 7C/1, B 2 05 (49/1)
-32. n.t. : 68, 70, 74/2, 74/4; a. : 69
-33. n.t. : rectification selon 7C/1, B 2 05 (25/5, 86A/1)
+31. a. : 49/2
+32. n.t. : rectification selon 7C/1, B 2 05 (49/1)
+33. n.t. : 68, 70, 74/2, 74/4; a. : 69
+34. n.t. : rectification selon 7C/1, B 2 05 (25/5, 86A/1)
+35. n.t. : rectification selon 7C/1, B 2 05 (70/5, 86/1, 86/2)
