@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "942.100"
 title: "Legge sugli esercizi pubblici"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/122543/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122547/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22103"
 format: "pdf"
 ---
@@ -493,10 +493,10 @@ Multa
 
 Art. 66
 Le infrazioni alla legge e al regolamento di applicazione, sono punite con una multa da un
-minimo di fr. 50.-- ad un massimo di fr. 10'000.--, giusta le norme della legge di procedura per le
-contravvenzioni. Il minimo per le contravvenzioni relative alla vendita di bevande alcoliche ai sensi dell’art.
+minimo di fr. 50.-- ad un massimo di fr. 10'000.--, giusta le norme della legge del 20 aprile 2010 di
+procedura per le contravvenzioni. Il minimo per le contravvenzioni relative alla vendita di bevande alcoliche
 [26]
-50 è fissato a fr. 200.--.
+ai sensi dell’art. 50 è fissato a fr. 200.--.
 2Sono punibili:
 [27]
 a) il gestore, il gerente, il titolare della patente o i loro rappresentanti;
@@ -676,7 +676,7 @@ patente di adeguare i locali alla possibibità prevista dall’art. 57 cpv. 2.
 [25]
 Art. abrogato dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
 [26]
-Cpv. modificato dalla L 28.1.2002; in vigore dal 15.4.2002 - BU 2002, 85.
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU 2002, 85.
 
 [27]
 [28]
