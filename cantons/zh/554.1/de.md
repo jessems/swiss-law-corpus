@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "554.1"
 title: "Kantonales Tierschutzgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/554.1-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/554.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22765"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -137,13 +137,13 @@ Der Staat unterstützt und fördert die Erforschung von Methoden zur Verminderun
 
 <sup>4</sup> Die Untersuchung und Beurteilung der Übertretungen steht den Statthalterämtern zu.
 
-###### § 17 Strafprozess
+###### § 17[^5] Strafprozess
 
-In Strafverfahren wegen Verletzung von Bestimmungen der Tierschutzgesetzgebung nehmen die zuständige Direktion[^3] sowie ein vom Regierungsrat auf Vorschlag der Tierschutzorganisationen ernannter Rechtsanwalt die Rechte eines Geschädigten wahr.
+In Strafverfahren wegen Verletzung von Bestimmungen der Tierschutzgesetzgebung hat die zuständige Direktion volle Parteirechte im Sinne von Art. 104 Abs. 2 StPO[^6].
 
 ###### § 18 Änderung bisherigen Rechts
 
-Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 wird wie folgt geändert: . . .[^5]
+Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 wird wie folgt geändert: . . .[^7]
 
 ###### § 19 Aufhebung bisherigen Rechts
 
@@ -151,12 +151,13 @@ Das Gesetz über den Tierschutz vom 30. November 1969 wird aufgehoben.
 
 ###### § 20 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^6].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^8].
 
 [^1]: OS 51, 728.
 [^2]: SR 455.
 [^3]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
 [^4]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^5]: Text siehe OS 51, 731.
-[^6]: In Kraft gesetzt auf 1. April 1992 (OS 52, 79).
-[^7]: SR 312.
+[^5]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^6]: SR 312.0.
+[^7]: Text siehe OS 51, 731.
+[^8]: In Kraft gesetzt auf 1. April 1992 (OS 52, 79).
