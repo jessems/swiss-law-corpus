@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "631.48"
-title: "Verordnung über die abziehbaren Prämien der Kranken- und Unfallversicherung für die Steuerperiode 2010"
+title: "Verordnung über die abziehbaren Prämien der Kranken- und Unfallversicherung für die Steuerperiode 2011"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/24640/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/24642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5511"
 format: "pdf"
 ---
 
 631.48
 Ordonnance
-du 27 octobre 2009
+du 26 octobre 2010
 
 concernant les primes d’assurance-maladie et accidents
-déductibles pour la période fiscale 2010
+déductibles pour la période fiscale 2011
 
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 34 al. 1 let. g de la loi du 6 juin 2000 sur les impôts cantonaux
@@ -31,9 +31,9 @@ Sur la proposition de la Direction des finances,
 
 Arrête :
 Art. 1
-Pour la période fiscale 2010, les primes déductibles d’assurance-maladie et
-accidents sont fixées forfaitairement, pour chaque catégorie d’assurés, de
-la manière suivante :
+Pour la période fiscale 2011, les primes déductibles d’assurance-maladie et
+accidents sont fixées forfaitairement, pour chaque catégorie d’assurés, de la
+manière suivante :
 Fr. par année
 
 a) pour les adultes
@@ -41,17 +41,17 @@ b) pour les jeunes adultes en formation à charge
 (de 18 ans révolus à 25 ans)
 c) pour les enfants à charge (jusqu’à 18 ans révolus)
 
-3 900.–
-3 290.–
-940.–
+4 130.–
+3 640.–
+1 000.–
 
+Art. 2
+Le droit à la déduction pour chaque catégorie d’assurés est déterminé en
+fonction de l’âge au 31 décembre 2011 ou à la fin de l’assujettissement.
 1
 
 631.48
-Art. 2
-Le droit à la déduction pour chaque catégorie d’assurés est déterminé en
-fonction de l’âge au 31 décembre 2010 ou à la fin de l’assujettissement.
 Art. 3
-Cette ordonnance entre en vigueur le 1er janvier 2010.
+Cette ordonnance entre en vigueur le 1er janvier 2011.
 
 2
