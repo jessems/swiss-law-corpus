@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.711"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/180568/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/180569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32076"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Quellensteuer (QStV)
-Vom 22. November 2000 (Stand 1. Januar 2009)
+Vom 22. November 2000 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 114 Abs. 1, 119 Abs. 2, 122 Abs. 4, 125 Abs. 3, 136 Abs. 1, 137
@@ -229,7 +229,7 @@ Fassung gemäss Verordnung vom 16. Oktober 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 430).
 
 651.711
-b) 1) ...
+b) 1) …
 c)
 für zu Unrecht abgezogenen Feuerwehrpflichtersatz;
 d)
@@ -478,15 +478,9 @@ Anhang 2
 
 651.711
 
-Anhang 2 1)
-Der geänderte Anhang wird durch Verweisung publiziert. Er kann beim Kantonalen
-Steueramt, Sektion Spezialsteuern, Quellensteuern, und bei der Staatskanzlei
-eingesehen und bezogen werden.
-
-1)
-
-Fassung gemäss Verordnung vom 5. November 2008, in Kraft seit 1. Januar 2009 (AGS
-2008 S. 506).
+Anhang 2 (Stand 1. Januar 2011)
+Der Anhang wird durch Verweisung publiziert. Er kann beim Kantonalen Steueramt,
+Sektion Quellensteuern, und bei der Staatskanzlei eingesehen und bezogen werden.
 
 1
 
@@ -500,15 +494,9 @@ Anhang 3
 
 651.711
 
-Anhang 3 1)
-Der geänderte Anhang wird durch Verweisung publiziert. Er kann beim Kantonalen
-Steueramt, Sektion Spezialsteuern, Quellensteuern, und bei der Staatskanzlei
-eingesehen und bezogen werden.
-
-1)
-
-Fassung gemäss Verordnung vom 5. November 2008, in Kraft seit 1. Januar 2009 (AGS
-2008 S. 506).
+Anhang 3 (Stand 1. Januar 2011)
+Der Anhang wird durch Verweisung publiziert. Er kann beim Kantonalen Steueramt,
+Sektion Quellensteuern, und bei der Staatskanzlei eingesehen und bezogen werden.
 
 1
 
