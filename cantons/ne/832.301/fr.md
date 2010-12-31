@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.301"
 title: "Règlement d'exécution de la loi sur les établissements spécialisés pour personnes âgées"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57688/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10919"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ août
 2002
 
 Règlement d'exécution
-de la loi sur les établissements spécialisés
-pour personnes âgées
+de la loi sur les établissements spécialisés pour
+personnes âgées
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé (LS), du 6 février 19951);
@@ -46,7 +47,7 @@ Organisation
 Autorités
 compétentes
 
-Art. 25) 1Le Département de la santé et des affaires sociales (ci-après: le
+Art. 25) 1Le Département des finances et de la santé (ci-après: le
 département) est chargé de l'application de la loi sur les établissements
 spécialisés pour personnes âgées (LESPA), du 21 mars 1972, et de ses
 dispositions d'exécution.
@@ -61,8 +62,9 @@ Le service accomplit les tâches que lui confient la LESPA et le présent
 règlement. En outre, il applique les dispositions de la loi de santé et du
 règlement sur l'autorisation et la surveillance des institutions en relation avec
 ce domaine.
+o
 
-FO 2002 No 63
+FO 2002 N 63
 1)
 RSN 800.1
 2)
@@ -72,7 +74,10 @@ RSN 601.8
 4)
 RSN 800.100.01
 5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -317,7 +322,7 @@ Charges non
 prises en
 considération
 
-Art. 20 Ne sont notamment pas pris en considération:
+Art. 207) Ne sont notamment pas pris en considération:
 a) les dépenses occasionnées par la participation de la direction et du
 personnel à des congrès professionnels à l'étranger;
 b) les sommes versées aux résidant-e-s à titre d'argent de poche;
@@ -330,8 +335,9 @@ f) les sommes dont est débité le compte d'exploitation pour la constitution de
 fonds de réserve en dehors des cas prévus aux articles 34 et 38, alinéas 4,
 5 et 7, du présent règlement;
 g) les intérêts des comptes de construction avant consolidation.
+h) les frais médicaux et thérapeutiques facturables aux assureurs-maladie;
 
-Recettes prises en Art. 21
+Recettes prises en Art. 218)
 considération
 
 1
@@ -339,17 +345,14 @@ considération
 En principe et conformément à la LESPA, toutes les recettes sont
 prises en considération qu'elles soient réalisées par l'établissement lui-même
 ou par un fonds qui en dépend.
-
 2
 
 Sont notamment pris en considération:
 
-a) les contributions aux frais de pension versées par les personnes hébergées,
-subsidiairement par les services de l'action sociale ou par d'autres
-répondants;
-b) la participation des assureurs-maladie aux coûts des soins;
-c) les allocations pour impotents AVS/AI attribuées à des personnes
-hébergées;
+a) les pensions versées par les personnes hébergées;
+b) les participations des assureurs-maladie, des personnes hébergées et du
+canton aux coûts des soins;
+c) abrogé;
 d) le rendement de la fortune;
 e) le produit de la vente commerciale d'objets fabriqués dans l'établissement;
 f) les remboursements effectués par ou pour le personnel en contrepartie de
@@ -372,15 +375,24 @@ par le département selon l'importance de la somme et son affectation:
 a) le capital et le revenu des fonds spéciaux constitués par les libéralités de
 tiers et affectés à des buts déterminés;
 b) les dons et legs non attribués à un but spécial.
+
+7)
+8)
+
+er
+
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+er
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+
+5
+
+832.301
 Exploitations
 annexes
 
 Art. 23 Les charges et les recettes liées à l’exploitation d’une cafétéria ou de
 toute autre exploitation annexe reconnue, telle qu'ateliers ou exploitation
-
-5
-
-832.301
 agricole, sont comptabilisées de manière séparée et prises en compte dans le
 cadre des charges et recettes reconnues.
 
@@ -452,11 +464,12 @@ Art. 27 1Les recettes de pensions et les montants versés par les assureursmalad
 
 Concernant les autres postes de recettes, les écarts de ±10% entre les
 comptes présentés et ceux de l’année précédente doivent faire l'objet
-d'explications écrites, pour autant que cet écart représente un montant
-supérieur à 5000 francs.
 6
 
 832.301
+d'explications écrites, pour autant que cet écart représente un montant
+supérieur à 5.000 francs.
+
 Section 3: Prévisions budgétaires
 Présentation des
 budgets
@@ -476,9 +489,7 @@ dotation requise.
 
 Prix de pension
 
-1
-
-Art. 30 Les prix de pension portés au budget sont avalisés par le
+Art. 30 1Les prix de pension portés au budget sont avalisés par le
 département, respectivement le service, le cas échéant après une procédure
 de négociation entre l'établissement et le service.
 2
@@ -528,14 +539,14 @@ d’exploitation
 Art. 34 1Un éventuel bénéfice d'exploitation réalisé par l'établissement est
 provisionné au fonds de fluctuation de recettes; le montant du fonds ne doit
 pas excéder 10% de l’équivalent d’une année de facturation aux assureursmaladie.
-2
-
-Le service se réserve le droit de demander un remboursement partiel ou total
-des contributions à la réduction des prix de pension.
 
 7
 
 832.301
+2
+
+Le service se réserve le droit de demander un remboursement partiel ou total
+des contributions à la réduction des prix de pension.
 3
 
 Pour le solde, le bénéfice est réinvesti dans l'établissement, sous forme
@@ -571,9 +582,7 @@ présent règlement.
 Salaires de
 direction
 
-1
-
-Art. 37 Le salaire du directeur ou de la directrice de l'établissement privé est
+Art. 37 1Le salaire du directeur ou de la directrice de l'établissement privé est
 reconnu à hauteur du salaire maximum que recevrait le directeur ou la
 directrice d'un établissement LESPA de même taille, le cas échéant après
 adaptation liée à l’horaire hebdomadaire de travail (42,5 heures au maximum).
@@ -622,11 +631,10 @@ preuve de l'investissement devant être fournie.
 
 Les amortissements sont reconnus pour autant qu’ils respectent les taux
 admis par le service cantonal des contributions; l'amortissement sur immeuble
-est reconnu à hauteur de 4% au maximum sur la valeur de l'estimation
-
 8
 
 832.301
+est reconnu à hauteur de 4% au maximum sur la valeur de l'estimation
 cadastrale dès que celle-ci est atteinte au bilan, ou à hauteur de
 l'amortissement hypothécaire demandé par la banque.
 8
@@ -642,9 +650,7 @@ Les dépenses liées à la consommation personnelle de la direction doivent êtr
 Prix de pension
 reconnus
 
-1
-
-Art. 39 Les prix de pension sont reconnus dans la mesure où le bénéfice
+Art. 39 1Les prix de pension sont reconnus dans la mesure où le bénéfice
 d’exploitation ne dépasse pas le 50% du salaire de direction, déterminé selon
 l’article 37, alinéa 1, du présent règlement.
 2
@@ -656,16 +662,13 @@ Prix de pension
 reconnus
 maximum
 
-Art. 39a7) Les prix de pension reconnus peuvent être plafonnés par voie
+Art. 39a9) Les prix de pension reconnus peuvent être plafonnés par voie
 d'arrêté.
 
 Taux d’occupation
 
-Art. 40 Au-dessous d'un taux d’occupation de 85%, les prix de pension ne
+Art. 40 1Au-dessous d'un taux d’occupation de 85%, les prix de pension ne
 sont pas reconnus et aucun subside spécial ne peut être versé.
-
-1
-
 2
 
 Lorsque l’inoccupation est due à des travaux effectués dans l'établissement,
@@ -712,17 +715,18 @@ Les homes sont ouverts aux médecins de leur région.
 
 Une convention peut être conclue entre le home et des médecins de la région
 pour assurer un service médical adapté.
-Directeur
 
-Art. 43 1La nomination en qualité de directeur ou de directrice d'un
-établissement doit être ratifiée par le département.
-7)
+9)
 
 Introduit par A du 21 décembre 2005 (FO 2005 N° 100)
 
 9
 
 832.301
+Directeur
+
+Art. 43 1La nomination en qualité de directeur ou de directrice d'un
+établissement doit être ratifiée par le département.
 2
 
 L'établissement doit aviser le service du départ du directeur ou de la directrice
@@ -733,12 +737,12 @@ Voies de droit et restitution
 Procédure
 
 Art. 44 La procédure de recours est régie par la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19798).
+juridiction administratives (LPJA), du 27 juin 197910).
 
 Recours
 
-Art. 45 Les décisions du service peuvent faire l'objet d'un recours au
-département, puis au Tribunal administratif.
+Art. 4511) Les décisions du service peuvent faire l'objet d'un recours au
+département, puis au Tribunal cantonal.
 
 Restitution
 
@@ -757,7 +761,7 @@ Dispositions finales
 Abrogation
 
 Art. 47 Le règlement d'exécution de la loi sur les établissements spécialisés
-pour personnes âgées (RELESPA), du 28 mai 19749), est abrogé.
+pour personnes âgées (RELESPA), du 28 mai 197412), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -773,10 +777,13 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
-9)
-
-10
+10)
 
 RSN 152.130
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+12)
 RLN V 672
+11)
+
+10
