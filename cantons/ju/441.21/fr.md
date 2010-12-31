@@ -1,314 +1,265 @@
 ---
 jurisdiction: "JU"
 number: "441.21"
-title: "Loi sur les archives publiques de la République et Canton du Jura"
+title: "Loi sur l'archivage"
 lang: "fr"
-version: "1985-01-01"
-source: "https://www.lexfind.ch/tolv/45875/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8568"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-441.21
+Loi sur l'archivage
 
-Loi
-sur les archives publiques de la République et Canton du
-Jura
-du 11 octobre 1984
+du 20 octobre 2010
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 42, alinéa 2, de la Constitution cantonale1),
+
+vu les articles 42, alinéa 2, et 68 de la Constitution cantonale[^1],
+
 arrête :
 
-SECTION 1 : Généralités
-Objet
+# SECTION 1 : Dispositions générales
 
-Article premier Par archives publiques de la République et Canton du
-Jura (dénommées ci-après : "archives"), il faut entendre :
-a) les archives relatives à la période passée sous souveraineté
-bernoise, remises à la République et Canton du Jura par l'Etat de
-Berne;
-b) les archives des autorités législatives, exécutives et judiciaires de la
-République et Canton du Jura et des services qui en dépendent
-(ARCJ), y compris les archives de l'Assemblée constituante (AAC);
-c) les archives des communes et des bourgeoisies;
-d) les fonds d'archives réunis aux archives:
-e) les archives des fondations cantonales de droit public et des
-établissements autonomes.
+###### Article premier But
 
-Droits réservés
+La présente loi règle la collecte, le classement, la conservation de documents et leur mise à disposition du public, afin :
 
-Art. 2 La Convention du 19 avril 1984 relative au partage des biens
-culturels et ses annexes (Acte de fondation des AAEB et Accord relatif
-aux AEB) sont réservées en ce qui concerne les Archives de l'Ancien
-Evêché de Bâle (AAEB) et les Archives de l'Etat de Berne (AEB).
+- a) d’assurer la traçabilité des activités de l'Etat;
+- b) de permettre la constitution régulière et organisée du patrimoine archivistique jurassien et de favoriser son étude;
+- c) d’assurer au public l’accès aux sources d’informations de l'Etat.
 
-Nature
+###### Art. 2 Champ d'application
 
-Art. 3 1 Les archives sont des biens du domaine public dont la propriété
-est inaliénable.
-2
+La présente loi s’applique aux autorités et personnes suivantes ainsi qu'aux unités administratives qui en dépendent (ci-après : "les autorités") :
 
-Elles ne peuvent être acquises par prescription.
+- a) le Parlement;
+- b) le Gouvernement;
+- c) les autorités judiciaires;
+- d) les communes et bourgeoisies;
+- e) les personnes physiques et les personnes morales de droit public ou privé auxquelles l’une des autorités citées aux lettres a à d confie des tâches publiques.
 
-SECTION 2 : Autorités compétentes
-Gouvernement
+###### Art. 3 Terminologie
 
-Art. 4 Le Gouvernement exerce la haute surveillance sur l'administration
-des archives.
+Les termes utilisés dans la présente loi pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-1
+###### Art. 4 Définitions
 
-441.21
+Dans la présente loi, on entend par :
 
-Office du
-patrimoine
-historique
+- a) "archives" : l’ensemble des documents, quelle que soit leur date ou leur nature, produits ou reçus par une personne ou un organisme pour ses besoins ou l’exercice de ses activités et conservés pour leur valeur d’information;
+- b) "document" : toute information portée par un support, quel qu’il soit, y compris informatique, ainsi que tous les outils et toutes les données complémentaires nécessaires à la compréhension et à l’utilisation de cette information;
+- c) "document actif" : document couramment utilisé à des fins administratives ou pour des motifs légaux;
+- d) "document semi-actif" : document occasionnellement utilisé à des fins administratives ou pour des motifs légaux;
+- e) "document inactif" : document qui n’est plus utilisé à des fins administratives ou pour des motifs légaux; il est destiné à être définitivement conservé ou éliminé;
+- f) "fonds" : ensemble des documents d’archives reçus et produits par une autorité, une personne physique ou une personne morale, de droit public ou de droit privé;
+- g) "plan de classement" : ordre dans lequel les documents d’un fonds sont classés et ordonnés;
+- h) "calendrier de conservation" : instrument de gestion qui, sous la forme d’un guide manuel ou électronique, regroupe toutes les règles de conservation et d’élimination d’un document;
+- i) "bordereau de versement" : relevé détaillé énumérant des documents remis au service d’archives par une autorité;
+- j) "bordereau d’élimination" : relevé détaillé énumérant des documents éliminés par une autorité en accord avec le service d’archives.
 
-Service des
-archives et de la
-documentation
+###### Art. 5 Propriété
 
-Art. 5 1 L'Office du patrimoine historique est responsable de la
-conservation, de la mise en valeur et de l'administration des archives
-historiques, à savoir des archives mentionnées à l'article premier,
-alinéa 1, lettre a, et des archives qui lui sont transférées conformément à
-l'article 7 de la présente loi.
-2
-
-Il peut accepter en dépôt des fonds d'archives privés.
-
-3
+<sup>1</sup> Les archives sont des biens du domaine public dont la propriété est inaliénable.
 
-Il exerce la surveillance des archives communales et bourgeoisiales.
+<sup>2</sup> Elles ne peuvent être acquises par prescription.
 
-Art. 6 1 Le Service des archives et de la documentation est responsable
-de la conservation, de la mise en valeur et de l'administration des
-archives administratives des autorités législatives, exécutives et
-judiciaires de la République et Canton du Jura et des services qui en
-dépendent, y compris les archives de l'Assemblée constituante.
-2
+# SECTION 2 : Archives de la République et Canton du Jura
 
-Il peut accepter en dépôt des fonds d'archives privés.
+###### Art. 6 Office de la culture
 
-3
+<sup>1</sup> L’Office de la culture assure la gestion, la conservation et la mise en valeur des archives des autorités cantonales.
 
-Il exerce la surveillance des archives des fondations cantonales de droit
-public et des établissements autonomes.
-Transfert
+<sup>2</sup> Il comporte une section des archives dénommée Archives cantonales.
 
-Art. 7 1 En règle générale, les archives accessibles au public au sens de
-l'article 17 de la présente loi sont transférées du Service des archives et
-de la documentation à l'Office du patrimoine historique.
-2
-
-Ces transferts sont effectués après décision du Gouvernement et sur
-proposition du chancelier d'Etat.
-Destruction
+###### Art. 7 Tâches des Archives cantonales
 
-Art. 8 1 Le Service des archives et de la documentation, d'entente avec
-le service intéressé, décide de la destruction des documents dépourvus
-de valeur historique.
-2
+Les Archives cantonales assument notamment les tâches suivantes :
 
-En cas de doute, il consulte la commission des archives.
+- a) elles définissent les principes d’établissement des plans de classement des fonds;
+- b) elles évaluent, avec le concours des autorités, les documents que celles-ci produisent pour en déterminer la durée de conservation en fonction de leur importance et de leur valeur d’information;
+- c) elles conseillent les autorités en matière d’archivage;
+- d) elles veillent à ce que les fonds soient conservés en sûreté, qu’ils soient complets et en état d’être consultés;
+- e) elles établissent et publient des inventaires et d’autres instruments de recherche;
+- f) elles assurent l’accès des archives au public dans une salle de lecture;
+- g) elles procèdent aux inspections nécessaires auprès des autorités;
+- h) elles peuvent prendre en charge, conserver et mettre à la disposition du public des archives provenant de personnes physiques ou morales privées et ayant une valeur significative pour l’histoire jurassienne;
+- i) elles organisent une documentation historique et professionnelle.
 
-SECTION 3 : Commission des archives
-Composition
-
-Art. 9 1 Le Gouvernement nomme une commission permanente des
-archives, composée de sept membres.
-2
-
-Le chancelier et les chefs de l'Office du patrimoine historique, du
-Service des archives et de la documentation et du Service des
-communes en font partie d'office.
-
-2
-
-441.21
-
-3
-
-Tâches
-
-La commission se constitue elle-même.
-
-Art. 10 1 La commission des archives propose au Gouvernement les
-mesures d'application de la présente loi.
-2
-
-Elle émet des préavis sur les problèmes qui lui sont soumis et qui se
-rapportent à la conservation et à la mise en valeur des archives.
-SECTION 4 : Versement
-Versement
-obligatoire
-
-Art. 11 1 Tous les documents et actes utiles à la bonne marche de l'Etat
-ou qui ont une valeur permanente ou historique sont versés au Service
-des archives et de la documentation.
-2
-
-Il est interdit aux personnes qui travaillent au service de l'Etat jurassien
-de constituer des archives parallèles au moyen de documents originaux
-ou reproduits.
-Documents et
-actes versés
-
-Art. 12 1 Sont notamment versés au Service des archives et de la
-documentation les documents et actes :
-a) du Parlement et des commissions parlementaires;
-b) du Gouvernement et des délégations gouvernementales;
-c) des tribunaux;
-d) de l'administration cantonale;
-e) des administrations de district;
-f) des commissions administratives;
-g) des commissions et groupes d'experts ainsi que de toutes les
-commissions extraparlementaires dans lesquels l'Etat est représenté
-ou dont le secrétariat est assumé par l'administration cantonale;
-h) des fonds d'archives donnés ou légués à l'Etat ou acquis de toute
-autre manière.
-2
-
-Les fondations cantonales de droit public et les établissements
-autonomes peuvent verser leurs archives au Service des archives et de
-la documentation.
-Mode de
-versement
-
-Art. 13 Le Service des archives et de la documentation définit le mode
-de versement des fonds, en collaboration avec les services concernés.
-
-3
-
-441.21
-
-SECTION 5 : Administration des archives
-Généralités
-
-Art. 14 L'Office du patrimoine historique et le Service des archives et de
-la documentation :
-a) procèdent au classement des fonds et en établissent des inventaires;
-b) veillent à ce que les fonds soient conservés en sûreté, qu'ils soient
-complets et en état d'être consultés;
-c) complètent les fonds versés en rassemblant une documentation
-adéquate;
-d) publient des guides et des inventaires d'archives.
-
-Information
-
-Art. 15 Lors de la constitution des dossiers et de leur versement aux
-archives, l'Office du patrimoine historique et le Service des archives et de
-la documentation informent les autorités législatives, exécutives et
-judiciaires de l'administration du Canton, des districts et des communes.
-
-Surveillance
-
-Art. 16 1 L'Office du patrimoine historique et le Service des archives et
-de la documentation peuvent procéder à des inspections de tous les
-secteurs compris dans leur activité.
-2
-
-Le Service des archives et de la documentation veille notamment à la
-conservation rationnelle, à la sauvegarde des documents et actes
-administratifs, ainsi qu'à la bonne application des prescriptions en
-matière d'archivage et cela avant même le versement aux archives.
-SECTION 6 : Ouverture au public
-Délais
-
-Art. 17 1 Les documents des archives sont accessibles au public à
-l'expiration d'un délai de trente ans, s'il n'en résulte aucun préjudice pour
-des intérêts privés ou publics dignes de protection.
-2
-
-En cas de doute, le Service des archives et de la documentation
-consulte le département ou le service compétent quant à une
-prolongation de ce délai.
-3
-
-Sont accessibles au public à l'expiration d'un délai de cent ans :
-
-a) les documents de nature fiscale;
-b) les documents de nature judiciaire;
-c) les documents non inventoriés.
-4
-
-Les documents et actes déposés, donnés ou légués à l'Etat ont leurs
-délais propres; à défaut d'instructions précises, les règles générales sont
-applicables.
-
-4
-
-441.21
-
-Dérogations
-
-Art. 18 Le département compétent peut, avant l'expiration des délais
-fixés à l'article 17, accorder des dérogations pour faciliter des recherches
-de caractère scientifique ou personnel sur des périodes formant une
-unité historique.
-SECTION 7 : Dispositions finales
-
-Exécution
-
-Art. 19 1 Le Gouvernement édicte les dispositions d'exécution de la
-présente loi.
-2
-
-Il peut déléguer à l'Office du patrimoine historique et au Service des
-archives et de la documentation le droit d'édicter des directives dans leur
-secteur d'activité.
-Abrogations et
-modifications
-
-Art. 20 1 L'entrée en vigueur de la présente loi abroge toutes
-dispositions contraires.
-2
-
-La loi d'organisation du Gouvernement et de l'administration cantonale
-du 26 octobre 19782) est modifiée comme il suit :
-Article 26, alinéa 1, lettre b
-…3)
-3
-
-Le décret d'organisation du Gouvernement et de l'administration
-cantonale du 6 décembre 19784) est modifié comme il suit :
-Article 88, lettre a
-…5)
-Article 156, lettre a
-…5)
-Référendum
-
-Art. 21 La présente loi est soumise au référendum facultatif.
-
-Entrée en
-vigueur
-
-Art. 22 Le Gouvernement fixe l'entrée en vigueur6) de la présente loi.
-Delémont, le 11 octobre 1984
-
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Jean-Louis Wernli
-Le secrétaire : Jean-Claude Montavon
-
-5
-
-441.21
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-RSJU 101
-RSJU 172.11
-Texte inséré dans ladite loi
-RSJU 172.111
-Texte inséré dans ledit décret
-er
-1 janvier 1985
-
-6
+###### Art. 8 Commission des archives
+
+<sup>1</sup> Une commission des archives est instituée.
+
+<sup>2</sup> Elle émet des préavis sur les objets qui lui sont soumis et qui se rapportent à la conservation et à la mise en valeur des archives. Elle fait des propositions au Gouvernement relatives à l’organisation, à la gestion et au rayonnement des Archives cantonales.
+
+<sup>3</sup> Le Gouvernement règle par voie d’ordonnance la composition et l’organisation de la commission.
+
+# SECTION 3 : Organisation de l'archivage
+
+###### Art. 9 Politique de gestion
+
+<sup>1</sup> Les Archives cantonales établissent, avec le concours des autorités, une politique de gestion de leurs documents actifs et semi-actifs.
+
+<sup>2</sup> Elles soumettent cette politique à l’approbation du Gouvernement.
+
+###### Art. 10 Obligations des autorités
+
+<sup>1</sup> Les autorités ont la garde de leurs documents actifs et semi-actifs. Elles les gèrent conformément aux principes définis dans la présente loi et ses dispositions d’application.
+
+<sup>2</sup> Elles mettent en œuvre des procédures de gestion, des systèmes de classement et des modes de conservation des documents qui garantissent l’intégrité, l’authenticité, l’accessibilité et la sécurité de ceux-ci.
+
+<sup>3</sup> Les autorités cantonales sont tenues de proposer aux Archives cantonales le versement des documents inactifs destinés à être conservés.
+
+###### Art. 11 Plan de classement
+
+Les autorités établissent, avec le concours des Archives cantonales, un plan de classement leur permettant de gérer leurs documents actifs et semi-actifs.
+
+###### Art. 12 Calendrier de conservation
+
+Les autorités établissent, avec le concours des Archives cantonales, un calendrier de conservation qui détermine les périodes d’utilisation et les supports de conservation des documents actifs et semi-actifs et qui précise quels documents inactifs sont conservés et lesquels sont éliminés. Elles tiennent ce calendrier à jour.
+
+###### Art. 13 Bordereaux
+
+Tout versement est accompagné d’un bordereau de versement et d’un bordereau d’élimination des documents inactifs. Ces bordereaux sont remis aux Archives cantonales.
+
+###### Art. 14 Elimination, aliénation a) des documents actifs ou semi-actifs
+
+Sous réserve de ce que prévoit le calendrier de conservation, nul ne peut éliminer ou aliéner un document actif ou semi-actif.
+
+###### Art. 15 b) des documents inactifs
+
+<sup>1</sup> Nul ne peut éliminer, aliéner ou modifier des documents inactifs destinés à être conservés.
+
+<sup>2</sup> Toutefois, les Archives cantonales peuvent autoriser l’élimination de tels documents s’ils ont été reproduits sur un autre support ou si elles estiment qu’ils sont irrémédiablement détériorés ou qu’il n’est plus utile de les conserver.
+
+###### Art. 16 Documents informatiques
+
+<sup>1</sup> Les autorités doivent assurer l’intégrité, l’authenticité et la traçabilité de leurs documents informatiques. Les formats de création et de conservation doivent être conformes aux prescriptions édictées par les Archives cantonales.
+
+<sup>2</sup> Les autorités doivent tenir compte des exigences de l’archivage lors du choix de leurs systèmes de gestion électronique des données.
+
+###### Art. 17 Responsabilité de la conservation
+
+Les documents inactifs des autorités cantonales destinés à être conservés sont placés sous la responsabilité des Archives cantonales.
+
+# SECTION 4 : Communes, bourgeoisies et autres autorités
+
+###### Art. 18 Archives communales et bourgeoisiales
+
+<sup>1</sup> Les Archives cantonales exercent la surveillance des archives communales et bourgeoisiales.
+
+<sup>2</sup> Les communes et les bourgeoisies se conforment au plan de classement et au calendrier de conservation élaborés par les Archives cantonales.
+
+###### Art. 19 Autres autorités
+
+<sup>1</sup> Les Archives cantonales exercent la surveillance des archives des personnes visées à l’article 2, lettre e.
+
+<sup>2</sup> Ces personnes peuvent verser leurs archives aux Archives cantonales.
+
+# SECTION 5 : Archives privées
+
+###### Art. 20 Archives privées
+
+<sup>1</sup> Les Archives cantonales peuvent accepter en donation des archives privées. Dans des cas exceptionnels, elles peuvent recevoir de telles archives en dépôt pour un temps déterminé.
+
+<sup>2</sup> Un fonds d’archives privées donné aux Archives cantonales est inaliénable, sauf convention expresse contraire passée entre celles-ci et le donateur.
+
+<sup>3</sup> La consultation d'un fonds d’archives privées est réglée par la convention passée avec le donateur ou le déposant. A défaut, les dispositions de la présente loi s’appliquent.
+
+# SECTION 6 : Accès aux archives
+
+###### Art. 21 Principe d’ouverture
+
+Les documents qui, lors de leur production ou au cours de leur utilisation, étaient destinés à être publiés ou étaient accessibles au public conformément à la loi sur l’information et l’accès aux documents officiels[^2] demeurent consultables.
+
+###### Art. 22 Délai de protection a) En général
+
+<sup>1</sup> Les documents autres que ceux visés par l’article 21, qui ne sont pas classés selon des noms de personnes et dans la mesure où ils ne contiennent pas de données personnelles sensibles, sont accessibles au public à l’expiration d’un délai de quinze ans à compter de la fermeture du dossier, la date du document le plus récent faisant foi.
+
+*b) Documents classés selon des noms de personnes*
+
+<sup>2</sup> Les documents classés selon des noms de personnes et qui contiennent des données personnelles sensibles ne peuvent être consultés qu'après trente ans à compter de la fermeture du dossier, la date du document le plus récent faisant foi, et dix ans après le décès de la personne concernée, pour autant qu'aucun intérêt public ou privé ne s'y oppose. Si la date du décès est inconnue, le délai de protection expire cent ans après la date de naissance. Si ces deux dates sont inconnues, le délai de protection expire après cent ans à compter de l’ouverture du dossier.
+
+###### Art. 23 Accès des autorités
+
+Les autorités qui ont versé des documents peuvent les consulter pendant le délai de protection, après en avoir fait la demande à l'archiviste cantonal.
+
+###### Art. 24 Accès anticipé
+
+<sup>1</sup> L'accès anticipé aux documents peut être exceptionnellement autorisé lorsqu'un intérêt public ou privé prépondérant le justifie, notamment pour faciliter des recherches à caractère scientifique ou personnel.
+
+<sup>2</sup> Sont compétents pour autoriser l'accès anticipé, chacun dans son domaine :
+
+- a) le Bureau du Parlement;
+- b) le Gouvernement;
+- c) le Tribunal cantonal;
+- d) le Bureau du Conseil général;
+- e) le Conseil communal;
+- f) le Conseil de Bourgeoisie;
+- g) les autorités citées ci-dessus pour les personnes physiques et les personnes morales de droit public ou privé auxquelles elles ont confié des tâches publiques.
+
+<sup>3</sup> Avant de rendre sa décision, l'autorité compétente consulte l'autorité ou l'unité administrative détentrice du document concerné.
+
+<sup>4</sup> La consultation peut être assortie de charges et de conditions; il peut en particulier être exigé que les données personnelles soient rendues anonymes.
+
+###### Art. 25 Restriction d’accès
+
+L'accès aux documents peut être restreint si des motifs liés à leur conservation l'exigent.
+
+###### Art 26 Renvoi
+
+La loi sur l'information et l'accès aux documents officiels[^2] ainsi que la loi sur la protection des données à caractère personnel[^3] sont pour le surplus applicables.
+
+# SECTION 7 : Rectification de données personnelles
+
+###### Art. 27 Rectification
+
+<sup>1</sup> En dérogation à l’article 37 de la loi sur la protection des données à caractère personnel[^3], le droit de rectification des documents inactifs ne s’exerce que par l’addition d’une annexe contenant les renseignements personnels modifiés, ajoutés ou à retrancher, sans modifier l’accessibilité du dossier.
+
+<sup>2</sup> Les personnes concernées ne peuvent exiger ni la destruction ni la rectification de données; elles ne peuvent qu’en faire mentionner le caractère litigieux ou inexact par l’addition d’une annexe, sans modifier l’accessibilité du dossier.
+
+# SECTION 8 : Dispositions pénales
+
+###### Art. 28 Contravention
+
+<sup>1</sup> Toute personne qui divulgue intentionnellement des données personnelles contenues dans des archives qui ne sont pas accessibles au public en vertu de l'article 22 est punissable d'une amende, à moins que les éléments constitutifs d'une infraction plus grave ne soient réalisés.
+
+<sup>2</sup> Toute personne qui, intentionnellement, endommage, dissimule, aliène, détruit ou soustrait à l’archivage un document ayant une valeur archivistique est punissable conformément aux dispositions du Code pénal suisse[^4].
+
+# SECTION 9 : Dispositions finales
+
+###### Art. 29 Exécution
+
+<sup>1</sup> Le Gouvernement peut édicter des dispositions d’exécution de la présente loi.
+
+<sup>2</sup> Il peut déléguer à l’Office de la culture et aux Archives cantonales le droit d’édicter des directives.
+
+###### Art. 30 Abrogation
+
+La loi du 11 octobre 1984 sur les archives publiques de la République et Canton du Jura est abrogée.
+
+###### Art. 31 Modification du droit
+
+Le décret d'organisation du Gouvernement et de l'administration cantonale du 25 octobre 1990[^5] est modifié comme il suit :
+
+Article 76, lettre h …[^6]
+
+###### Art. 32 Référendum
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 33 Entrée en vigueur
+
+Le Gouvernement fixe l'entrée en vigueur[^7] de la présente loi.
+
+Delémont, le 20 octobre 2010
+
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Michel Juillard Le secrétaire : Jean-Baptiste Maître
+
+[^1]: RSJU 101
+[^2]: RSJU 170.801
+[^3]: RSJU 170.41
+[^4]: RS 311.0
+[^5]: RSJU 172.111
+[^6]: Texte inséré dans ledit décret
+[^7]: 1er janvier 2011
