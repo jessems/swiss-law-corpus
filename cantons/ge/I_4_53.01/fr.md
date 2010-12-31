@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 53.01"
 title: "Règlement d’application de la loi sur l’aide à la propriété individuelle"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/176863/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31548"
 format: "pdf"
 ---
@@ -164,7 +164,8 @@ Art. 28 Réclamation
 Le propriétaire qui conteste une décision de l’autorité compétente doit, dans un délai de 30 jours dès réception de la décision, adresser à cette autorité une réclamation écrite avec
 indication des motifs et, s’il y a lieu, déposer des pièces justificatives.
 Art. 29 Recours
-Les décisions sur réclamation prises par l’autorité compétente peuvent faire l’objet d’un recours au Tribunal administratif dans les 30 jours suivant leur notification.
+Les décisions sur réclamation prises par l’autorité compétente peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (3) dans les 30 jours suivant leur
+notification.
 Art. 30 Emoluments et frais
 1 Lors du dépôt de la demande préliminaire, il doit être versé à l’Etat un émolument de 1 pour mille du prix de revient admis si seul le cautionnement est demandé et de 5 pour mille du
 prix de revient lorsque la demande porte sur des avances remboursables ou un prêt de l’Etat.
@@ -190,10 +191,13 @@ Entrée en vigueur
 
 28.02.2006
 28.07.2010
+01.01.2011
 
 28.02.2006
 01.09.2010
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (21, 25)
 2. n.t. : 25/2g
+3. n.t. : rectification selon 7C/1, B 2 05 (29)
