@@ -3,591 +3,369 @@ jurisdiction: "OW"
 number: "780.31"
 title: "Chemiewehr- und Strahlenschutzverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/65199/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/780.31/versions/1267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12614"
-format: "pdf"
+format: "lexwork"
 ---
 
 780.31
+
 Chemiewehr- und Strahlenschutzverordnung
-vom 10. Juni 19881
 
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-in Ausführung von Artikel 10 und 37 des Bundesgesetzes über den
-Umweltschutz (USG) vom 7. Oktober 19832,
-gestützt
-auf
-Artikel 31
-Absatz 3
-Kantonsverfassung vom 19. Mai 19683, 4
+vom 10.06.1988 (Stand 01.01.2011)
 
-und
+Der Kantonsrat des Kantons Obwalden erlässt,
 
-Artikel 72
+in Ausführung von Artikel 10 und 37 des Bundesgesetzes über den Umweltschutz (USG) vom 7. Oktober 1983[^1],
 
-Ziffer 2
-
-der
+gestützt auf Artikel 31 Absatz 3 und Artikel 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^2], \*
 
 als Verordnung:
 
-I. Grundsätze
-Art. 1
+# 1. Grundsätze
 
-Zweck
+###### Art. 1 Zweck
 
-Diese Verordnung bezweckt zum Schutz des Menschen und seiner
-natürlichen Umwelt:
-a. die Sicherstellung der vorsorglichen Massnahmen sowie die Schaffung
-der Schadenwehrorganisation bei Störfällen mit chemischen Stoffen;
-b. die Sicherstellung der Sofortmassnahmen zum Schutz bei Störfällen mit
-radioaktiven Stoffen und ionisierenden Strahlen bis zum Einsatz der
-Schadenwehrorganisation gemäss der Strahlenschutzverordnung5.
-Art. 2
+<sup>1</sup> Diese Verordnung bezweckt zum Schutz des Menschen und seiner natürlichen Umwelt:
 
-Aufgabenteilung
+- a. die Sicherstellung der vorsorglichen Massnahmen sowie die Schaffung der Schadenwehrorganisation bei Störfällen mit chemischen Stoffen;
+- b. die Sicherstellung der Sofortmassnahmen zum Schutz bei Störfällen mit radioaktiven Stoffen und ionisierenden Strahlen bis zum Einsatz der Schadenwehrorganisation gemäss der Strahlenschutzverordnung[^3].
 
-1
-Die Betriebe sind grundsätzlich für die notwendigen Massnahmen nach
-Art. 10 Abs. 1 und 3 USG verantwortlich.
-2
+###### Art. 2 Aufgabenteilung
 
-Kanton und Einwohnergemeinden sorgen nach Massgabe dieser Verordnung für:
-a. die Durchsetzung der betrieblichen Massnahmen;
-b. die Warnung, Alarmierung, Schadenwehr und die Koordination der
-Entsorgung bei Störfällen;
-c. die Information.
+<sup>1</sup> Die Betriebe sind grundsätzlich für die notwendigen Massnahmen nach Art. 10 Abs. 1 und 3 USG verantwortlich.
 
-II. Vorsorgliche Massnahmen
-1. Betriebliche Vorkehren
-Art. 3
-1
+<sup>2</sup> Kanton und Einwohnergemeinden sorgen nach Massgabe dieser Verordnung für:
 
-Risikobeurteilung
+- a. die Durchsetzung der betrieblichen Massnahmen;
+- b. die Warnung, Alarmierung, Schadenwehr und die Koordination der Entsorgung bei Störfällen;
+- c. die Information.
 
-...6
+# 2. Vorsorgliche Massnahmen
 
-2
+## 2.1. Betriebliche Vorkehren
 
-Das für den Umweltschutz zuständige Departement legt aufgrund der
-vorgelegten Risikobeurteilung im Einvernehmen mit den zuständigen
-kantonalen Fachstellen die Betriebe mit erheblichen Gefahrenpotentialen
-fest.7
-3
+###### Art. 3 Risikobeurteilung
 
-Das für den Umweltschutz zuständige Departement kann Richtlinien zur
-allfälligen Koordination der Lagerung giftiger Stoffe unter den Betrieben
-erlassen.8
+<sup>1</sup> … \*
 
-Chemiewehr- und Strahlenschutzverordnung
+<sup>2</sup> Das für den Umweltschutz zuständige Departement legt aufgrund der vorgelegten Risikobeurteilung im Einvernehmen mit den zuständigen kantonalen Fachstellen die Betriebe mit erheblichen Gefahrenpotentialen fest. \*
 
-Art. 4
+<sup>3</sup> Das für den Umweltschutz zuständige Departement kann Richtlinien zur allfälligen Koordination der Lagerung giftiger Stoffe unter den Betrieben erlassen. \*
 
-780.31
+###### Art. 4 Betriebsschutz
 
-Betriebsschutz
+<sup>1</sup> Die Betriebe nach Art. 3 Abs. 2 dieser Verordnung haben vollständige Stofflisten zu führen und dem Gefahrenpotential angepasste Einsatzpläne auszuarbeiten.
 
-1
+<sup>2</sup> Das für die Feuerwehr zuständige Departement bezeichnet im Einvernehmen mit den zuständigen kantonalen Fachstellen die Betriebe, welche eine besondere, betriebseigene Schadenwehr für Störfälle zu organisieren, auszubilden und auszurüsten haben. \*
 
-Die Betriebe nach Art. 3 Abs. 2 dieser Verordnung haben vollständige
-Stofflisten zu führen und dem Gefahrenpotential angepasste Einsatzpläne
-auszuarbeiten.
-2
-Das für die Feuerwehr zuständige Departement bezeichnet im Einvernehmen mit den zuständigen kantonalen Fachstellen die Betriebe, welche
-eine besondere, betriebseigene Schadenwehr für Störfälle zu organisieren,
-auszubilden und auszurüsten haben.9
-3
+<sup>3</sup> Die zuständigen kantonalen Fachstellen überprüfen die betrieblichen Vorsorgemassnahmen nach Absatz 1 und 2.
 
-Die zuständigen kantonalen Fachstellen überprüfen die betrieblichen
-Vorsorgemassnahmen nach Absatz 1 und 2.
-Art. 5
+###### Art. 5 Meldepflicht
 
-Meldepflicht
+<sup>1</sup> Betriebe mit erheblichem Gefahrenpotential sind verpflichtet, Unregelmässigkeiten im Betrieb oder bei Transporten, die Auswirkungen auf die Umgebung des Betriebes oder die Umwelt haben können, unverzüglich der Alarmzentrale der Kantonspolizei zu melden.
 
-Betriebe mit erheblichem Gefahrenpotential sind verpflichtet, Unregelmässigkeiten im Betrieb oder bei Transporten, die Auswirkungen auf die
-Umgebung des Betriebes oder die Umwelt haben können, unverzüglich der
-Alarmzentrale der Kantonspolizei zu melden.
-2. Warnung
-Art. 6
+## 2.2. Warnung
 
-Massnahmen
+###### Art. 6 Massnahmen
 
-Bei einer Warnmeldung veranlasst die Alarmzentrale der Kantonspolizei die
-Erkundung durch die Kommandogruppe der Gemeindefeuerwehr und die
-Pikettstellung des kantonalen Stützpunktes und sorgt dafür, dass durch eine
-Polizeipatrouille die Bewohner der möglichen Schadenzone rechtzeitig
-vorsorglich gewarnt und, sofern notwendig, zum Verlassen des Gefahrengebietes aufgefordert werden.
-3. Organisation
-Art. 7
+<sup>1</sup> Bei einer Warnmeldung veranlasst die Alarmzentrale der Kantonspolizei die Erkundung durch die Kommandogruppe der Gemeindefeuerwehr und die Pikettstellung des kantonalen Stützpunktes und sorgt dafür, dass durch eine Polizeipatrouille die Bewohner der möglichen Schadenzone rechtzeitig vorsorglich gewarnt und, sofern notwendig, zum Verlassen des Gefahrengebietes aufgefordert werden.
 
-Amt für Landwirtschaft und Umwelt 10
+## 2.3. Organisation
 
-1
-Das Amt für Landwirtschaft und Umwelt koordiniert die vorsorglichen
-Massnahmen der Betriebe und der kantonalen Fachstellen.
-2
+###### Art. 7 Amt für Landwirtschaft und Umwelt[^4]
 
-Es sorgt für die periodische Information der zuständigen Behörden und der
-Öffentlichkeit über das Verhalten bei Störfällen, über neue Erkenntnisse in
-der Störfallvorsorge und über die sich daraus ergebenden Massnahmen.
-Art. 8
+<sup>1</sup> Das Amt für Landwirtschaft und Umwelt koordiniert die vorsorglichen Massnahmen der Betriebe und der kantonalen Fachstellen.
 
-Kantonale Amtsstellen
+<sup>2</sup> Es sorgt für die periodische Information der zuständigen Behörden und der Öffentlichkeit über das Verhalten bei Störfällen, über neue Erkenntnisse in der Störfallvorsorge und über die sich daraus ergebenden Massnahmen.
 
-Die kantonalen Amtsstellen und das Kantonsspital bearbeiten in ihrem
-Zuständigkeitsbereich in enger Zusammenarbeit mit dem Amt für
-Landwirtschaft und Umwelt die Fragen der Chemiewehr und des
-Strahlenschutzes.
-Art. 911
+###### Art. 8 Kantonale Amtsstellen
 
-Chemiewehr- und Strahlenschutz-Stützpunkt
+<sup>1</sup> Die kantonalen Amtsstellen und das Kantonsspital bearbeiten in ihrem Zuständigkeitsbereich in enger Zusammenarbeit mit dem Amt für Landwirtschaft und Umwelt die Fragen der Chemiewehr und des Strahlenschutzes.
 
-1
+###### Art. 9 \* Chemiewehr- und Strahlenschutz-Stützpunkt
 
-Der Kanton errichtet einen Chemiewehr- und Strahlenschutz-Stützpunkt,
-nachfolgend kantonaler Stützpunkt genannt.
-2
+<sup>1</sup> Der Kanton errichtet einen Chemiewehr- und Strahlenschutz-Stützpunkt, nachfolgend kantonaler Stützpunkt genannt.
 
-Der Regierungsrat kann den Betrieb dieses Stützpunktes einer oder
-mehreren Feuerwehren sowie geeigneten Dritten übertragen. Er regelt die
-Einzelheiten, insbesondere die Unterstellungsverhältnisse, durch Vertrag.
+<sup>2</sup> Der Regierungsrat kann den Betrieb dieses Stützpunktes einer oder mehreren Feuerwehren sowie geeigneten Dritten übertragen. Er regelt die Einzelheiten, insbesondere die Unterstellungsverhältnisse, durch Vertrag.
 
-Chemiewehr- und Strahlenschutzverordnung
+###### Art. 10 Zusammenarbeit und Hilfeleistung \*
 
-Art. 10
+<sup>1</sup> Der Regierungsrat kann mit Nachbarkantonen und geeigneten Organisationen Vereinbarungen über eine Zusammenarbeit und die gegenseitige Hilfeleistung abschliessen. \*
 
-780.31
+<sup>2</sup> Der kantonale Stützpunkt ist im Rahmen der Verwaltungsvereinbarungen und gegen Ersatz der Auslagen zur gegenseitigen Hilfeleistung verpflichtet.
 
-Zusammenarbeit und Hilfeleistung12
+###### Art. 11 \* Alarmzentrale und Sonderstab
 
-1
+<sup>1</sup> Die Kantonspolizei betreibt eine Alarmzentrale.
 
-Der Regierungsrat kann mit Nachbarkantonen und geeigneten
-Organisationen Vereinbarungen über eine Zusammenarbeit und die
-gegenseitige Hilfeleistung abschliessen.13
-2
-Der kantonale Stützpunkt ist im Rahmen der Verwaltungsvereinbarungen
-und gegen Ersatz der Auslagen zur gegenseitigen Hilfeleistung verpflichtet.
+<sup>2</sup> Der Regierungsrat kann zur Unterstützung der zuständigen Behörden und der Einsatzleitung einen Sonderstab für Chemiewehr und Strahlenschutz bestimmen.
 
-Art. 1114
-1
+###### Art. 12 Kantonsexperte
 
-Alarmzentrale und Sonderstab
+<sup>1</sup> Der Regierungsrat bezeichnet einen Kantonsexperten für Chemiewehr und Strahlenschutz.
 
-Die Kantonspolizei betreibt eine Alarmzentrale.
+<sup>2</sup> Der Kantonsexperte: \*
 
-2
+- a. erlässt Weisungen für die Aus- und Weiterbildung;
+- b. überwacht die technisch-taktische Einsatzplanung und die entsprechenden Übungen;
+- c. beantragt die Rekrutierung von Chemiefachberatern;
+- d. beurteilt das Genügen des kantonalen Stützpunktes und stellt allenfalls Ergänzungsanträge;
+- e. berät die Feuerwehr-Offiziere für Chemiewehr des kantonalen Stützpunktes;
+- f. arbeitet mit dem AC-Schutzdienst des kantonalen Führungsstabes zusammen.
 
-Der Regierungsrat kann zur Unterstützung der zuständigen Behörden und
-der Einsatzleitung einen Sonderstab für Chemiewehr und Strahlenschutz
-bestimmen.
-Art. 12
+###### Art. 13 Fachberater
 
-Kantonsexperte
+<sup>1</sup> Dem kantonalen Stützpunkt werden von dem für den Umweltschutz zuständigen Departement Chemiefachberater zugewiesen. \*
 
-1
+<sup>2</sup> Der Regierungsrat legt die Entschädigung sowie die Haftpflicht- und Unfallversicherung der Fachberater fest. Die Fachberater können im Feuerwehrdienst des kantonalen Stützpunktes eingeteilt werden.
 
-Der Regierungsrat bezeichnet einen Kantonsexperten für Chemiewehr und
-Strahlenschutz.
-2
+###### Art. 14 \* Gemeindefeuerwehren
 
-Der Kantonsexperte:
-a. erlässt Weisungen für die Aus- und Weiterbildung;
-b. überwacht die technisch-taktische Einsatzplanung und die entsprechenden Übungen;
-c. beantragt die Rekrutierung von Chemiefachberatern;
-d. beurteilt das Genügen des kantonalen Stützpunktes und stellt allenfalls
-Ergänzungsanträge;
-e. berät die Feuerwehr-Offiziere für Chemiewehr des kantonalen Stützpunktes;
-f. arbeitet mit dem AC-Schutzdienst des kantonalen Führungsstabes
-zusammen.15
-Art. 13
+<sup>1</sup> Die Gemeindefeuerwehr erstellt in Zusammenarbeit mit dem kantonalen Stützpunkt gestützt auf die Risikobeurteilung die Einsatzakten. Sie überprüft und ergänzt die Einsatzakten periodisch und sofern erforderlich.
 
-Fachberater
+## 2.4. Ausrüstung und Ausbildung
 
-1
+###### Art. 15 \* Ausrüstung a. kantonaler Stützpunkt
 
-Dem kantonalen Stützpunkt werden von dem für den Umweltschutz
-zuständigen Departement Chemiefachberater zugewiesen.16
-2
-Der Regierungsrat legt die Entschädigung sowie die Haftpflicht- und
-Unfallversicherung der Fachberater fest. Die Fachberater können im
-Feuerwehrdienst des kantonalen Stützpunktes eingeteilt werden.
+<sup>1</sup> Der Kantonsexperte beantragt in Zusammenarbeit mit dem Amt für Landwirtschaft und Umwelt die besondere Ausrüstung für den kantonalen Stützpunkt.
 
-Art. 1417
+<sup>2</sup> Über die Anschaffungen für den kantonalen Stützpunkt entscheidet im Rahmen des Staatsvoranschlags der Regierungsrat.
 
-Gemeindefeuerwehren
+###### Art. 16 b. Kantonspolizei und Kantonsspital
 
-Die Gemeindefeuerwehr erstellt in Zusammenarbeit mit dem kantonalen
-Stützpunkt gestützt auf die Risikobeurteilung die Einsatzakten. Sie überprüft
-und ergänzt die Einsatzakten periodisch und sofern erforderlich.
-4. Ausrüstung und Ausbildung
-Art. 1518
+<sup>1</sup> Das für die Feuerwehr zuständige Departement beantragt dem Regierungsrat im Einvernehmen mit dem Polizeikommando und dem Kantonsexperten die besondere Ausrüstung der Polizeiorgane für Chemiewehr und Strahlenschutz. \*
 
-Ausrüstung
-a. kantonaler Stützpunkt
+<sup>2</sup> Der Kantonsexperte sorgt dafür, dass das Kantonsspital eine angemessene besondere Ausrüstung für Chemiewehr und Strahlenschutz der Ambulanzfahrzeuge und das betreffende Personal beschafft.
 
-1
+###### Art. 17 Aus- und Weiterbildung
 
-Der Kantonsexperte beantragt in Zusammenarbeit mit dem Amt für
-Landwirtschaft und Umwelt die besondere Ausrüstung für den kantonalen
-Stützpunkt.
-2
-Über die Anschaffungen für den kantonalen Stützpunkt entscheidet im
-Rahmen des Staatsvoranschlags der Regierungsrat.
+<sup>1</sup> Der Kantonsexperte legt in Zusammenarbeit mit dem Feuerwehrinspektorat und dem Amt für Landwirtschaft und Umwelt die Aus- und Weiterbildung des kantonalen Stützpunktes, der Fachberater sowie der Betriebs- und Gemeindefeuerwehren fest.
 
-Chemiewehr- und Strahlenschutzverordnung
+<sup>2</sup> Das Polizeikommando und das Kantonsspital sorgen in Zusammenarbeit mit dem Kantonsexperten für die entsprechende Aus- und Weiterbildung ihrer Einsatzkräfte.
 
-Art. 16
+# 3. Störfälle
 
-780.31
+## 3.1. Alarmierung
 
-b. Kantonspolizei und Kantonsspital
+###### Art. 18 Meldepflicht
 
-1
+<sup>1</sup> Anlagebetreiber, Transporteure und Lagerhalter sind verpflichtet, Störfälle mit chemischen Stoffen ohne Verzug der kantonalen Alarmzentrale zu melden.
 
-Das für die Feuerwehr zuständige Departement beantragt dem
-Regierungsrat im Einvernehmen mit dem Polizeikommando und dem
-Kantonsexperten die besondere Ausrüstung der Polizeiorgane für
-Chemiewehr und Strahlenschutz.19
-2
+<sup>2</sup> Strahlenunfälle gemäss Art. 49 Abs. 2 der Strahlenschutzverordnung[^5] sind dem Bundesamt für Gesundheitswesen und der kantonalen Alarmzentrale zu melden.
 
-Der Kantonsexperte sorgt dafür, dass das Kantonsspital eine
-angemessene besondere Ausrüstung für Chemiewehr und Strahlenschutz
-der Ambulanzfahrzeuge und das betreffende Personal beschafft.
-Art. 17
+###### Art. 19 \* Aufgebot
 
-Aus- und Weiterbildung
+<sup>1</sup> Die Alarmzentrale bietet bei einem Störfall unverzüglich die Polizei, die zuständige Gemeindefeuerwehr, die allfällige Betriebsfeuerwehr, den kantonalen Stützpunkt und die Chemiefachberater auf.
 
-1
+<sup>2</sup> Je nach Ereignis obliegt der Alarmzentrale:
 
-Der Kantonsexperte legt in Zusammenarbeit mit dem Feuerwehrinspektorat
-und dem Amt für Landwirtschaft und Umwelt die Aus- und Weiterbildung des
-kantonalen Stützpunktes, der Fachberater sowie der Betriebs- und
-Gemeindefeuerwehren fest.
-2
-Das Polizeikommando und das Kantonsspital sorgen in Zusammenarbeit
-mit dem Kantonsexperten für die entsprechende Aus- und Weiterbildung
-ihrer Einsatzkräfte.
+- a. auf Antrag des Chemiewehreinsatzleiters weitere Einsatzinformationen, Rettungsdienste und Fachstellen gemäss Alarmplan aufzubieten;
+- b. auf Antrag des Chemiewehreinsatzleiters die Notstandsorganisationen zu alarmieren;
+- c. unverzüglich die nationale Alarmzentrale (NAZ) zu orientieren.
 
-III. Störfälle
-1. Alarmierung
-Art. 18
+###### Art. 20 \* Information a. der Behörden
 
-Meldepflicht
+<sup>1</sup> Die Alarmzentrale informiert die betroffenen Gemeinde- und Kantons- sowie die Bundesbehörden aufgrund der vom Chemiewehreinsatzleiter in Zusammenarbeit mit den Chemiefachberatern erstatteten Meldungen.
 
-1
-Anlagebetreiber, Transporteure und Lagerhalter sind verpflichtet, Störfälle
-mit chemischen Stoffen ohne Verzug der kantonalen Alarmzentrale zu
-melden.
-2
+###### Art. 21 b. der Bevölkerung und der Medien
 
-Strahlenunfälle gemäss Art. 49 Abs. 2 der Strahlenschutzverordnung20 sind
-dem Bundesamt für Gesundheitswesen und der kantonalen Alarmzentrale
-zu melden.
-Art. 1921
+<sup>1</sup> Die Alarmierung der direkt betroffenen Bevölkerung ist Sache des Chemiewehreinsatzleiters. Die Information der Bevölkerung ist Sache des Einwohnergemeinderates bzw. der Gemeindeführungsorganisation. \*
 
-Aufgebot
+<sup>2</sup> Wenn ausserordentliche Umstände es angezeigt erscheinen lassen, können Aufrufe und Verhaltensanweisungen zur Ausstrahlung über das Radio an die kantonale Alarmstelle weitergeleitet werden.
 
-1
+<sup>3</sup> Die Information der Medien erfolgt je nach Grösse des Ereignisses und in gegenseitiger Absprache durch den Gemeinderat oder die zuständige kantonale Informationsstelle.
 
-Die Alarmzentrale bietet bei einem Störfall unverzüglich die Polizei, die
-zuständige Gemeindefeuerwehr, die allfällige Betriebsfeuerwehr, den kantonalen Stützpunkt und die Chemiefachberater auf.
-2
+## 3.2. Führung und Einsatz
 
-Je nach Ereignis obliegt der Alarmzentrale:
-a. auf Antrag des Chemiewehreinsatzleiters weitere Einsatzinformationen,
-Rettungsdienste und Fachstellen gemäss Alarmplan aufzubieten;
-b. auf Antrag des Chemiewehreinsatzleiters die Notstandsorganisationen
-zu alarmieren;
-c. unverzüglich die nationale Alarmzentrale (NAZ) zu orientieren.
-Art. 2022
+###### Art. 22 Pflichten des Verursachers
 
-Information
-a. der Behörden
+<sup>1</sup> Der Betriebsinhaber und der Verursacher haben alle zur Eindämmung und Behebung des Schadens erforderlichen Massnahmen zu treffen.
 
-Die Alarmzentrale informiert die betroffenen Gemeinde- und Kantons- sowie
-die Bundesbehörden aufgrund der vom Chemiewehreinsatzleiter in Zusammenarbeit mit den Chemiefachberatern erstatteten Meldungen.
+###### Art. 23 Einsatz der Gemeindefeuerwehr
 
-Chemiewehr- und Strahlenschutzverordnung
+<sup>1</sup> Bei allen Störfällen leistet die Gemeindefeuerwehr in der Regel den Ersteinsatz.
 
-Art. 21
+###### Art. 24 Einsatz des kantonalen Stützpunktes
 
-780.31
+<sup>1</sup> Der kantonale Stützpunkt ist bei allen Störfällen mit chemischen Stoffen oder Strahlen aufzubieten.
 
-b. der Bevölkerung und der Medien
+###### Art. 25 Schadenplatzkommando
 
-1
+<sup>1</sup> Die Führung obliegt dem Schadenplatzkommandanten. In der Regel obliegt diese Aufgabe für den Ersteinsatz dem Kommandanten der Gemeindefeuerwehr.
 
-Die Alarmierung der direkt betroffenen Bevölkerung ist Sache des
-Chemiewehreinsatzleiters. Die Information der Bevölkerung ist Sache des
-Einwohnergemeinderates bzw. der Gemeindeführungsorganisation.23
-2
-Wenn ausserordentliche Umstände es angezeigt erscheinen lassen,
-können Aufrufe und Verhaltensanweisungen zur Ausstrahlung über das
-Radio an die kantonale Alarmstelle weitergeleitet werden.
-3
+<sup>2</sup> Bei Einsatz des kantonalen Stützpunktes geht das Schadenplatzkommando an den Chemiewehreinsatzleiter über. \*
 
-Die Information der Medien erfolgt je nach Grösse des Ereignisses und in
-gegenseitiger Absprache durch den Gemeinderat oder die zuständige
-kantonale Informationsstelle.
-2. Führung und Einsatz
-Art. 22
+<sup>3</sup> Bei einem Notstandsereignis setzt der Regierungsrat eine kantonale Einsatzleitung ein.
 
-Pflichten des Verursachers
+###### Art. 26 \* Einsatz der Chemiefachberater
 
-Der Betriebsinhaber und der Verursacher haben alle zur Eindämmung und
-Behebung des Schadens erforderlichen Massnahmen zu treffen.
-Art. 23
+<sup>1</sup> Die Chemiefachberater beraten den Chemiewehreinsatzleiter aufgrund ihrer fachlichen Ausbildung und nach bestem Wissen und Können. Über die von ihnen beantragten Massnahmen entscheidet der Chemiewehreinsatzleiter.
 
-Einsatz der Gemeindefeuerwehr
+###### Art. 27 \* Einsatz von Polizei und Staatsanwaltschaft
 
-Bei allen Störfällen leistet die Gemeindefeuerwehr in der Regel den
-Ersteinsatz.
-Art. 24
+<sup>1</sup> Die Polizei und die Staatsanwaltschaft ermitteln selbstständig. Die Feuerwehr bzw. Chemie- und Strahlenwehr sind zur Unterstützung verpflichtet.
 
-Einsatz des kantonalen Stützpunktes
+###### Art. 28 \* Einsatz der Notstandsorganisation
 
-Der kantonale Stützpunkt ist bei allen Störfällen mit chemischen Stoffen oder
-Strahlen aufzubieten.
-Art. 25
+<sup>1</sup> Zur Unterstützung der Einsatzformationen und zur Bewältigung der direkten und indirekten Folgen können, soweit notwendig, die Notstandsorganisationen der Gemeinden und des Kantons eingesetzt werden.
 
-Schadenplatzkommando
+###### Art. 29 \* Evakuierung
 
-1
+<sup>1</sup> Die sofort notwendige Evakuierung der betroffenen Bevölkerung ist Sache des Chemiewehreinsatzleiters.
 
-Die Führung obliegt dem Schadenplatzkommandanten. In der Regel obliegt
-diese Aufgabe für den Ersteinsatz dem Kommandanten der Gemeindefeuerwehr.
-2
+<sup>2</sup> Weitergehende vorsorgliche Evakuierungen sind durch den Einwohnergemeinderat bzw. die Gemeindenotstandsorganisation anzuordnen und durchzuführen.
 
-Bei Einsatz des kantonalen Stützpunktes geht das Schadenplatzkommando an den Chemiewehreinsatzleiter über.24
-3
+###### Art. 30 Eingriff in fremdes Eigentum
 
-Bei einem Notstandsereignis setzt der Regierungsrat eine kantonale
-Einsatzleitung ein.
-Art. 2625
+<sup>1</sup> Die Schadenwehren sind berechtigt, zur Durchführung der erforderlichen Massnahmen in fremdes Eigentum einzugreifen.
 
-Einsatz der Chemiefachberater
+## 3.3. Entsorgung
 
-Die Chemiefachberater beraten den Chemiewehreinsatzleiter aufgrund ihrer
-fachlichen Ausbildung und nach bestem Wissen und Können. Über die von
-ihnen beantragten Massnahmen entscheidet der Chemiewehreinsatzleiter.
-Art. 27
+###### Art. 31 Koordination
 
-Einsatz von Polizei und Verhöramt
+<sup>1</sup> Das Amt für Landwirtschaft und Umwelt koordiniert, gegebenenfalls unter Beizug des Lieferanten oder Verbrauchers der gefährlichen Güter, die sichere Entsorgung der Abfälle. Vorbehalten bleibt die Bundeszuständigkeit für die sichere Entsorgung radioaktiver Abfälle.
 
-Die Polizei und das Verhöramt ermitteln selbständig. Die Feuerwehr bzw.
-Chemie- und Strahlenwehr sind zur Unterstützung verpflichtet.
-Art. 2826
+<sup>2</sup> Das zuständige Departement bestimmt im Einvernehmen mit den zuständigen kantonalen Fachstellen über: \*
 
-Einsatz der Notstandsorganisation
+- a. die Entsorgungsart (Deponie, Verbrennung, Wiederaufbereitung usw.);
+- b. die Vorbehandlung der Schadstoffe (Neutralisation, Entgiftung usw.);
+- c. die Überwachung der sachgemässen Reinigung von Anlagen und Einrichtungen sowie des betroffenen Geländes;
+- d. den Abschluss der Entsorgungsarbeiten.
 
-Zur Unterstützung der Einsatzformationen und zur Bewältigung der direkten
-und indirekten Folgen können, soweit notwendig, die Notstandsorganisationen der Gemeinden und des Kantons eingesetzt werden.
+###### Art. 32 Sicherheit
 
-Chemiewehr- und Strahlenschutzverordnung
-Art. 2927
+<sup>1</sup> Das für Entsorgungsarbeiten eingesetzte Personal ist vor Beginn der Arbeiten über die Sicherheitsbestimmungen durch die Verantwortlichen der eingesetzten Organisationen bzw. Unternehmen zu informieren und in der Handhabung der erforderlichen Sicherheitsausrüstung sowie in der Entgiftung zu instruieren.
 
-780.31
+###### Art. 33 \* Berichterstattung
 
-Evakuierung
+<sup>1</sup> Das zuständige Departement erstattet dem Regierungsrat zuhanden des Kantonsrates und der Öffentlichkeit periodisch Bericht über die Entsorgung.
 
-1
+# 4. Kosten
 
-Die sofort notwendige Evakuierung der betroffenen Bevölkerung ist Sache
-des Chemiewehreinsatzleiters.
-2
+###### Art. 34 Ausrüstung, Unterhalt sowie Aus- und Weiterbildung
 
-Weitergehende vorsorgliche Evakuierungen sind durch den Einwohnergemeinderat bzw. die Gemeindenotstandsorganisation anzuordnen und
-durchzuführen.
-Art. 30
+<sup>1</sup> Die Kosten der Ausrüstung, des Unterhalts sowie der Aus- und Weiterbildung tragen:
 
-Eingriff in fremdes Eigentum
+- a. für den Betriebsschutz der Betriebsinhaber;
+- b. für die Gemeindefeuerwehren die Einwohnergemeinde;
+- c. für den kantonalen Stützpunkt, den Kantonsexperten und die Fachberater der Kanton.
 
-Die Schadenwehren sind berechtigt, zur Durchführung der erforderlichen
-Massnahmen in fremdes Eigentum einzugreifen.
-3. Entsorgung
-Art. 31
+<sup>2</sup> Die erforderlichen Kredite werden im Rahmen des Voranschlages durch den Regierungsrat bzw. in der Gemeinde durch den Einwohnergemeinderat bewilligt.
 
-Koordination
+###### Art. 35 Einsatzkosten bei Störfällen[^6] a. Pflicht zum Kostenersatz
 
-1
-Das Amt für Landwirtschaft und Umwelt koordiniert, gegebenenfalls unter
-Beizug des Lieferanten oder Verbrauchers der gefährlichen Güter, die
-sichere Entsorgung der Abfälle. Vorbehalten bleibt die Bundeszuständigkeit
-für die sichere Entsorgung radioaktiver Abfälle.
-2
+<sup>1</sup> Die Einsatzkosten bei Störfällen werden nach Massgabe der Umweltschutzgesetzgebung bzw. Gewässerschutzgesetzgebung dem Verursacher belastet, soweit die Hilfeleistungen die nach Art. 13 des Feuerschutzgesetzes[^7] vorgesehene Unentgeltlichkeit übersteigen.
 
-Das zuständige Departement bestimmt im Einvernehmen mit den
-zuständigen kantonalen Fachstellen über:28
-a. die Entsorgungsart (Deponie, Verbrennung, Wiederaufbereitung usw.);
-b. die Vorbehandlung der Schadstoffe (Neutralisation, Entgiftung usw.);
-c. die Überwachung der sachgemässen Reinigung von Anlagen und
-Einrichtungen sowie des betroffenen Geländes;
-d. den Abschluss der Entsorgungsarbeiten.
-Art. 32
+###### Art. 36 b. Anrechenbare Kosten
 
-Sicherheit
+<sup>1</sup> Die Kostenersatzpflicht bezieht sich auf sämtliche Einsatzkosten, nämlich insbesondere für:
 
-Das für Entsorgungsarbeiten eingesetzte Personal ist vor Beginn der
-Arbeiten über die Sicherheitsbestimmungen durch die Verantwortlichen der
-eingesetzten Organisationen bzw. Unternehmen zu informieren und in der
-Handhabung der erforderlichen Sicherheitsausrüstung sowie in der
-Entgiftung zu instruieren.
-Art. 33
+- a. Pikettstellung, Einsatz und Aufwendungen von Einsatzkräften, Fachleuten, Einsatzleitung, Behörden und Amtsstellen;
+- b. Entsorgung und Instandstellung;
+- c. Anteile an Ausrüstungs-, Unterhalts- und Ausbildungskosten;
+- d. Entschädigungsansprüche Dritter bei notwendigen Eingriffen in fremdes Eigentum.
 
-Berichterstattung
+###### Art. 37 c. Kostentragung durch Kanton und Einwohnergemeinde
 
-Das zuständige Departement erstattet dem Regierungsrat zuhanden des
-Kantonsrates und der Öffentlichkeit periodisch Bericht über die
-Entsorgung.29
+<sup>1</sup> Kann der Kostenersatzpflichtige nicht ermittelt werden oder ist er zahlungsunfähig, so fallen die Einsatzkosten je zur Hälfte zu Lasten des Kantons und der Einwohnergemeinde.
 
-IV. Kosten
-Art. 34
+###### Art. 38 d. Rechnungsstellung
 
-Ausrüstung, Unterhalt sowie Aus- und Weiterbildung
+<sup>1</sup> Das Amt für Landwirtschaft und Umwelt koordiniert die Rechnungsstellung an den Ersatzpflichtigen.
 
-1
+# 5. Schlussbestimmungen
 
-Die Kosten der Ausrüstung, des Unterhalts sowie der Aus- und
-Weiterbildung tragen:
-a. für den Betriebsschutz der Betriebsinhaber;
-b. für die Gemeindefeuerwehren die Einwohnergemeinde;
-c. für den kantonalen Stützpunkt, den Kantonsexperten und die Fachberater der Kanton.
-2
+###### Art. 39 \* …
 
-Die erforderlichen Kredite werden im Rahmen des Voranschlages durch
-den Regierungsrat bzw. in der Gemeinde durch den Einwohnergemeinderat
-bewilligt.
+###### Art. 40 Inkrafttreten und Vollzug
 
-Chemiewehr- und Strahlenschutzverordnung
+<sup>1</sup> Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat[^8], wann diese Verordnung in Kraft tritt[^9].
 
-Art. 35
+<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-780.31
+**Informationen zum Erlass**
 
-Einsatzkosten bei Störfällen
-a. Pflicht zum Kostenersatz
+Ursprüngliche Fundstelle: OGS 1989, 77
 
-Die Einsatzkosten bei Störfällen werden nach Massgabe der Umweltschutzgesetzgebung bzw. Gewässerschutzgesetzgebung dem Verursacher
-belastet, soweit die Hilfeleistungen die nach Art. 13 des Feuerschutzgesetzes30 vorgesehene Unentgeltlichkeit übersteigen.
-Art. 36
+geändert durch:
 
-b. Anrechenbare Kosten
+- Nachtrag vom 30. Januar 1997, vom Eidgenössischen Departement des Innern genehmigt am 23. April 1997, in Kraft rückwirkend seit1. Januar 1997 (OGS 1997, 63),
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
+- das Gesetz über den vorbeugenden Brandschutz und die Feuerwehr (Feuerwehrgesetz) vom 23. Oktober 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 80),
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit1. Januar 2011 (OGS 2010, 33 Ziff. III. 20. und OGS 2010, 41)
 
-Die Kostenersatzpflicht bezieht sich auf sämtliche Einsatzkosten, nämlich
-insbesondere für:
-a. Pikettstellung, Einsatz und Aufwendungen von Einsatzkräften, Fachleuten, Einsatzleitung, Behörden und Amtsstellen;
-b. Entsorgung und Instandstellung;
-c. Anteile an Ausrüstungs-, Unterhalts- und Ausbildungskosten;
-d. Entschädigungsansprüche Dritter bei notwendigen Eingriffen in fremdes
-Eigentum.
-Art. 37
+OGS 1989, 77
 
-c. Kostentragung durch Kanton und Einwohnergemeinde
+# Änderungstabelle - Nach Beschluss
 
-Kann der Kostenersatzpflichtige nicht ermittelt werden oder ist er zahlungsunfähig, so fallen die Einsatzkosten je zur Hälfte zu Lasten des Kantons und
-der Einwohnergemeinde.
-Art. 38
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.06.1988 | 01.08.1988 | Erlass | Erstfassung | OGS 1989, 77 |
+| 30.01.1997 | 01.01.1997 | Art. 3 Abs. 1 | aufgehoben | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 3 Abs. 2 | geändert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 3 Abs. 3 | geändert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 4 Abs. 2 | geändert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 9 | totalrevidiert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 10 | Titel geändert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 10 Abs. 1 | geändert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 11 | totalrevidiert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 12 Abs. 2 | geändert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 13 Abs. 1 | geändert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 14 | totalrevidiert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 15 | totalrevidiert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 16 Abs. 1 | geändert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 19 | totalrevidiert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 20 | totalrevidiert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 21 Abs. 1 | geändert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 25 Abs. 2 | geändert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 26 | totalrevidiert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 28 | totalrevidiert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 29 | totalrevidiert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 31 Abs. 2 | geändert | OGS 1997, 63 |
+| 30.01.1997 | 01.01.1997 | Art. 33 | totalrevidiert | OGS 1997, 63 |
+| 15.03.2007 | 01.08.2007 | Art. 39 | aufgehoben | OGS 2007, 13 |
+| 23.10.2008 | 01.01.2009 | Ingress | geändert | OGS 2008, 80 |
+| 21.05.2010 | 01.01.2011 | Art. 27 | totalrevidiert | OGS 2010, 33 |
 
-d. Rechnungsstellung
+# Änderungstabelle - Nach Artikel
 
-Das Amt für Landwirtschaft und Umwelt koordiniert die Rechnungsstellung
-an den Ersatzpflichtigen.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.06.1988 | 01.08.1988 | Erstfassung | OGS 1989, 77 |
+| Ingress | 23.10.2008 | 01.01.2009 | geändert | OGS 2008, 80 |
+| Art. 3 Abs. 1 | 30.01.1997 | 01.01.1997 | aufgehoben | OGS 1997, 63 |
+| Art. 3 Abs. 2 | 30.01.1997 | 01.01.1997 | geändert | OGS 1997, 63 |
+| Art. 3 Abs. 3 | 30.01.1997 | 01.01.1997 | geändert | OGS 1997, 63 |
+| Art. 4 Abs. 2 | 30.01.1997 | 01.01.1997 | geändert | OGS 1997, 63 |
+| Art. 9 | 30.01.1997 | 01.01.1997 | totalrevidiert | OGS 1997, 63 |
+| Art. 10 | 30.01.1997 | 01.01.1997 | Titel geändert | OGS 1997, 63 |
+| Art. 10 Abs. 1 | 30.01.1997 | 01.01.1997 | geändert | OGS 1997, 63 |
+| Art. 11 | 30.01.1997 | 01.01.1997 | totalrevidiert | OGS 1997, 63 |
+| Art. 12 Abs. 2 | 30.01.1997 | 01.01.1997 | geändert | OGS 1997, 63 |
+| Art. 13 Abs. 1 | 30.01.1997 | 01.01.1997 | geändert | OGS 1997, 63 |
+| Art. 14 | 30.01.1997 | 01.01.1997 | totalrevidiert | OGS 1997, 63 |
+| Art. 15 | 30.01.1997 | 01.01.1997 | totalrevidiert | OGS 1997, 63 |
+| Art. 16 Abs. 1 | 30.01.1997 | 01.01.1997 | geändert | OGS 1997, 63 |
+| Art. 19 | 30.01.1997 | 01.01.1997 | totalrevidiert | OGS 1997, 63 |
+| Art. 20 | 30.01.1997 | 01.01.1997 | totalrevidiert | OGS 1997, 63 |
+| Art. 21 Abs. 1 | 30.01.1997 | 01.01.1997 | geändert | OGS 1997, 63 |
+| Art. 25 Abs. 2 | 30.01.1997 | 01.01.1997 | geändert | OGS 1997, 63 |
+| Art. 26 | 30.01.1997 | 01.01.1997 | totalrevidiert | OGS 1997, 63 |
+| Art. 27 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 28 | 30.01.1997 | 01.01.1997 | totalrevidiert | OGS 1997, 63 |
+| Art. 29 | 30.01.1997 | 01.01.1997 | totalrevidiert | OGS 1997, 63 |
+| Art. 31 Abs. 2 | 30.01.1997 | 01.01.1997 | geändert | OGS 1997, 63 |
+| Art. 33 | 30.01.1997 | 01.01.1997 | totalrevidiert | OGS 1997, 63 |
+| Art. 39 | 15.03.2007 | 01.08.2007 | aufgehoben | OGS 2007, 13 |
 
-V. Schlussbestimmungen
-Art. 3931
-
-Art. 40
-
-Inkrafttreten und Vollzug
-
-1
-
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat32, wann diese Verordnung in Kraft tritt.33
-2
-
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-
-1
-
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-
-LB XX, 208; geändert durch Nachtrag vom 30. Januar 1997, vom Eidgenössischen
-Departement des Innern genehmigt am 23. April 1997, in Kraft rückwirkend seit
-1. Januar 1997 (LB XXIV, 250), das Gesetz über die Bereinigung der amtlichen
-Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420), und das Gesetz über den vorbeugenden Brandschutz und die
-Feuerwehr (Feuerwehrgesetz) vom 23. Oktober 2008, in Kraft seit 1. Januar 2009
-(ABl 2008, 1726)
-SR 814.01
-GDB 101
-Ingress geändert durch Art. 39 Abs. 1 des Feuerwehrgesetzes
-SR 814.501
-Aufgehoben durch Nachtrag vom 30. Januar 1997
-Geändert durch Nachtrag vom 30. Januar 1997
-Geändert durch Nachtrag vom 30. Januar 1997
-Geändert durch Nachtrag vom 30. Januar 1997
-Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 33.);
-diese Änderung ist im ganzen Erlass berücksichtigt
-Fassung gemäss Nachtrag vom 30. Januar 1997
-Geändert durch Nachtrag vom 30. Januar 1997
-
-Chemiewehr- und Strahlenschutzverordnung
-
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-
-780.31
-
-Geändert durch Nachtrag vom 30. Januar 1997
-Fassung gemäss Nachtrag vom 30. Januar 1997
-Fassung von Abs. 2 gemäss Nachtrag vom 30. Januar 1997
-Geändert durch Nachtrag vom 30. Januar 1997
-Fassung gemäss Nachtrag vom 30. Januar 1997
-Fassung gemäss Nachtrag vom 30. Januar 1997
-Geändert durch Nachtrag vom 30. Januar 1997
-AS 1976, 1573 (heute: SR 814.501, Art. 98)
-Fassung gemäss Nachtrag vom 30. Januar 1997
-Fassung gemäss Nachtrag vom 30. Januar 1997
-Geändert durch Nachtrag vom 30. Januar 1997
-Geändert durch Nachtrag vom 30. Januar 1997
-Fassung gemäss Nachtrag vom 30. Januar 1997
-Fassung gemäss Nachtrag vom 30. Januar 1997
-Fassung gemäss Nachtrag vom 30. Januar 1997
-Geändert durch Nachtrag vom 30. Januar 1997
-Geändert durch Nachtrag vom 30. Januar 1997
-GDB 546.1
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 33.)
-Vom Bundesrat am 30. November 1988 genehmigt
-Vom Regierungsrat auf 1. August 1988 in Kraft gesetzt
+[^1]: SR 814.01
+[^2]: GDB 101.0
+[^3]: SR 814.501
+[^4]: Neuer Ausdruck gemäss OGS 2007, 13 Anhang Ziff. II., Verordnungen, 33.; diese Änderung ist im ganzen Erlass berücksichtigt
+[^5]: AS 1976, 1573 (heute: SR 814.501, Art. 98)
+[^6]: GDB 546.116
+[^7]: GDB 546.1
+[^8]: Vom Bundesrat am 30. November 1988 genehmigt
+[^9]: Vom Regierungsrat auf 1. August 1988 in Kraft gesetzt
