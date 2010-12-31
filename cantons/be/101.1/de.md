@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/130249/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -1212,9 +1212,8 @@ Allgemeines
 
 bezeichnet die Ausnahmen.
 
-3 Die Amtsbezirke sind die Gerichtskreise des Kantons. Durch Gesetz können mehrere Amtsbezirke zu
+3 Das Gesetz regelt die Zuständigkeit der Gerichte. [Fassung vom 24. 9. 2006]
 
-einem Gerichtskreis zusammengelegt werden.
 Art. 98
 Zivilgerichte
 1 Die Zivilgerichtsbarkeit wird ausgeübt durch
@@ -1240,7 +1239,7 @@ die Gerichtspräsidentinnen und Gerichtspräsidenten,
 
 b
 
-die Amts- oder die Kreisgerichte,
+die Kreisgerichte oder die regionalen Kollegialgerichte, [Fassung vom 24. 9. 2006]
 
 c
 
@@ -1707,6 +1706,9 @@ Die eidgenössischen Räte haben der Verfassungsänderung am 1. Dezember 2008 (S
 Dezember 2008 (Nationalrat) die Gewährleistung erteilt. [BAG 09–14]
 24.9.2006 V
 BAG 09–83, in Kraft am 1. 1. 2010
+24.9.2006 V
+BAG 10–58, in Kraft am 1. 1. 2011
+Die Gewährleistung des Bundes erfolgte am 12. Juni 2008.
 30.11.2008 V
 BAG 09–84, in Kraft am 1. 1. 2010
 Die eidgenössischen Räte haben der Verfassungsänderung am 23. November 2009 (Ständerat) und am
