@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.311"
 title: "Verordnung zum EG BBG"
 lang: "de"
-version: "2009-08-17"
-source: "https://www.lexfind.ch/tolv/120644/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/120647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21838"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Versorgung des Arbeitsmarktes gefährdet, kann der Regierungsrat Nachwuchses
 unter Einbezug der Organisationen der Arbeitswelt in Ergänzung zur
 Lehrstellenförderung gemäss § 8 EG BBG weitere Fördermassnahmen ergreifen.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 1
 
@@ -75,7 +75,6 @@ a.
 
 b.
 c.
-
 a.
 
 b.
@@ -110,9 +109,9 @@ und Schulabgänger.
 2 Sie können Berufsvorbereitungsjahre gemäss § 6 Abs. 1 EG BBG
 selbst anbieten oder durch Dritte mit Leistungsvereinbarung anbieten
 lassen.
-§ 8. 1 Anbietende von Berufsvorbereitungsjahren gemäss § 6 Bewilligung für
-Abs. 1 EG BBG oder einer damit in Zusammenhang stehenden be- die berufsprakrufspraktischen Bildung benötigen eine Bewilligung des Amtes, sofern tische Bildung
-sie nicht schon über eine Bildungsbewilligung gemäss § 11 verfügen.
+§ 8. 1 Anbietende von Berufsvorbereitungsjahren gemäss § 6 Abs. 1 Bewilligung für
+EG BBG oder einer damit in Zusammenhang stehenden berufsprakti- die berufsprakschen Bildung benötigen eine Bewilligung des Amtes, sofern sie nicht tische Bildung
+schon über eine Bildungsbewilligung gemäss § 11 verfügen.
 2 Die Bewilligung wird erteilt, wenn die betrieblichen und personellen Voraussetzungen Gewähr für eine zweckmässige Ausbildung
 bieten. Im Übrigen gelten §§ 11–16 sinngemäss.
 § 9. Die anbietende Organisation entscheidet über die Aufnahme Aufnahmeentscheide
@@ -131,14 +130,13 @@ d. Anbietende von schulisch organisierten Grundbildungen als Verantwortliche fü
 2 Das Amt erteilt die Bildungsbewilligung, wenn die betrieblichen
 und personellen Voraussetzungen für die betriebliche Bildung von
 Lernenden erfüllt sind.
-§ 12. Das Amt kann die Lehrbetriebe, die über offene Lehrstel- Offene
+§ 12. Das Amt kann die Lehrbetriebe, die über offene Lehrstellen Offene
 Lehrstellen
-len verfügen, öffentlich bekannt geben.
-§ 13. Das Amt berät und begleitet die Lehrbetriebe und die Beratung und
-Lernenden sowie die übrigen Anbietenden der Bildung in beruflicher Begleitung
-Praxis.
+verfügen, öffentlich bekannt geben.
+§ 13. Das Amt berät und begleitet die Lehrbetriebe und die Ler- Beratung und
+nenden sowie die übrigen Anbietenden der Bildung in beruflicher Praxis. Begleitung
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 3
 
@@ -151,14 +149,14 @@ Lehrvertrag
 § 14. 1 Der Lehrvertrag ist mit dem vom Amt bezeichneten Vertragsformular abzuschliessen und dem Amt zur Genehmigung einzureichen.
 2 Das Amt genehmigt den Lehrvertrag, wenn eine Bildungsbewilligung vorliegt und die übrigen gesetzlichen Voraussetzungen erfüllt sind.
 3 Verträge über die schulisch organisierte Grundbildung gemäss
-§ 39, mit denen die Bildung in beruflicher Praxis gegen Schulgeld vereinbart wird, werden nicht als Lehrverträge genehmigt. Nicht als
-Schulgeld gelten angemessene Kostenbeiträge für die obligatorischen
-Lehrmittel und für das Material.
+§ 39, mit denen die Bildung in beruflicher Praxis gegen Schulgeld vereinbart wird, werden nicht als Lehrverträge genehmigt. Nicht als Schulgeld gelten angemessene Kostenbeiträge für die obligatorischen Lehrmittel und für das Material.
 
 Lehrbeginn
 
 § 15. Die Lehre beginnt spätestens bei Unterrichtsaufnahme der
-Berufsfach- und Berufsmaturitätsschulen im Kanton. Über Ausnahmen entscheidet das Amt nach Rücksprache mit den Lehrvertragsparteien und der Berufsfachschule.
+Berufsfach- und Berufsmaturitätsschulen im Kanton. Über Ausnahmen
+entscheidet das Amt nach Rücksprache mit den Lehrvertragsparteien
+und der Berufsfachschule.
 
 Verkürzung
 oder
@@ -213,8 +211,9 @@ Mitglieder anwesend ist. Sie fasst ihre Beschlüsse mit dem einfachen
 Mehr der Stimmen. Bei Stimmengleichheit hat die Präsidentin oder
 der Präsident den Stichentscheid.
 3 Die Präsidentin oder der Präsident kann über weniger wichtige
-oder dringliche Geschäfte selbst entscheiden oder die Beschlussfassung auf dem Zirkularweg anordnen. Für einen Zirkularbeschluss
-ist die Zustimmung der Mehrheit der Mitglieder erforderlich.
+oder dringliche Geschäfte selbst entscheiden oder die Beschlussfassung
+auf dem Zirkularweg anordnen. Für einen Zirkularbeschluss ist die
+Zustimmung der Mehrheit der Mitglieder erforderlich.
 4 Die Schulkommission legt fest, in welcher Form über Beschlüsse
 und Präsidialverfügungen informiert wird.
 5 Das Amt ist berechtigt, mit beratender Stimme an den Sitzungen
@@ -225,7 +224,7 @@ sondere die Beschlüsse enthält. Das Protokoll wird den Teilnehmenden und dem A
 sionen bilden die Präsidialkonferenz.
 2 Diese wählt aus ihrem Kreis eine Vorsitzende oder einen Vorsitzenden sowie eine Stellvertretung.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 5
 
@@ -255,8 +254,8 @@ oder Rektor
 
 § 24. 1 Die Rektorin oder der Rektor steht der Schulleitung vor
 und trägt die Gesamtverantwortung für die Schule.
-2 Sie oder er bestimmt ihre oder seine Stellvertretung aus dem
-Kreis der Prorektorinnen oder Prorektoren.
+2 Sie oder er bestimmt ihre oder seine Stellvertretung aus dem Kreis
+der Prorektorinnen oder Prorektoren.
 
 Konferenz der
 Rektorinnen
@@ -308,7 +307,7 @@ Stütz- und
 2 Das Amt entscheidet bei Uneinigkeiten hinsichtlich des Besuchs Freikurse
 von Stütz- und Freikursen gemäss Art. 20 Abs. 3 BBV.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 7
 
@@ -399,7 +398,7 @@ a. die Bildungsinstitution die schulischen, betrieblichen und personellen Voraus
 b. die erforderlichen Praktikumsplätze nachgewiesen sind,
 c. die Berufsbildungsverantwortlichen über die notwendigen fachlichen und persönlichen Eigenschaften verfügen,
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 9
 
@@ -447,9 +446,7 @@ VEG BBG
 413.311
 
 4 In besonderen Fällen kann der Kanton überbetriebliche Kurse
-selbst anbieten, insbesondere wenn ein Angebot weder von einer
-Organisation der Arbeitswelt noch von einem anderen Kanton geführt
-wird.
+selbst anbieten, insbesondere wenn ein Angebot weder von einer Organisation der Arbeitswelt noch von einem anderen Kanton geführt wird.
 
 § 42. Zum Besuch der überbetrieblichen Kurse sind Lernende Lernende ohne
 Lehrvertrag
@@ -469,8 +466,10 @@ b. das Kursangebot sachlich und zeitlich gegenüber der vorgeschriebenen berufli
 c. die personellen Voraussetzungen für die Ausbildung und die Mitwirkung im Qualifikationsverfahren erfüllt sind.
 2 Eine Befreiung gemäss Abs. 1 begründet keinen Anspruch auf
 Ausrichtung von Staatsbeiträgen. Der Kanton kann nach Absprache
-mit der Organisation der Arbeitswelt gemäss § 41 Abs. 1 Staatsbeiträge leisten, wenn mit der Befreiung nicht auf ein Kursangebot verzichtet wird, für dessen Bereitstellung der Kanton bereits Beiträge
-zugesichert oder geleistet hat.
+mit der Organisation der Arbeitswelt gemäss § 41 Abs. 1 Staatsbeiträge
+leisten, wenn mit der Befreiung nicht auf ein Kursangebot verzichtet
+wird, für dessen Bereitstellung der Kanton bereits Beiträge zugesichert
+oder geleistet hat.
 
 E. Berufsmaturitätsunterricht
 § 44. 1 Die kantonale Berufsmaturitätskommission überwacht die Kantonale
@@ -481,7 +480,7 @@ Vertretungen der Berufsmaturitätsschulen, der Fachhochschulen, der
 Arbeitgeber- und der Arbeitnehmerschaft sowie des Amtes an. Für die
 Amtsdauer gilt § 11 Abs. 2 EG BBG.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 11
 
@@ -492,10 +491,10 @@ Lernenden
 
 VEG BBG
 
-§ 45. Der Besuch des Berufsmaturitätsunterrichts setzt genügende Leistungen im Betrieb und in der Berufsfachschule voraus.
-Besteht zwischen den Lehrvertragsparteien und der Schule keine
-Einigkeit über die weitere Zulassung der lernenden Person zum
-Berufsmaturitätsunterricht, entscheidet das Amt.
+§ 45. Der Besuch des Berufsmaturitätsunterrichts setzt genügende
+Leistungen im Betrieb und in der Berufsfachschule voraus. Besteht
+zwischen den Lehrvertragsparteien und der Schule keine Einigkeit
+über die weitere Zulassung der lernenden Person zum Berufsmaturitätsunterricht, entscheidet das Amt.
 
 7. Abschnitt: Qualifikationsverfahren
 Prüfungskommissionen
@@ -559,7 +558,7 @@ anderen Unregelmässigkeiten.
 Studien- und Laufbahnberatung durch.
 2 Die Bildungsdirektion legt die Standorte der Berufs-, Studienund Laufbahnberatung fest.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 13
 
@@ -602,14 +601,18 @@ Amtszeitbeschränkung
 die für die Amtszeitbeschränkung massgebliche Amtszeit gemäss § 12
 Abs. 3 EG BBG mit der Inkraftsetzung dieser Verordnung zu laufen.
 
+Inkrafttreten
+
+§ 56. Diese Verordnung tritt auf Beginn des Schuljahres 2009/
+2010 (17. August 2009) in Kraft.
+
 14
 
 VEG BBG
 
 413.311
 
-§ 56. Diese Verordnung tritt auf Beginn des Schuljahres 2009/ Inkrafttreten
-2010 (17. August 2009) in Kraft.
+Anhang5
 
 1
 
@@ -617,56 +620,10 @@ OS 64, 390; Begründung siehe ABl 2009, 1263.
 LS 413.21.
 3 LS 413.31.
 4 SR 412.101.
+5 Aufgehoben durch RRB vom 24. November 2010 (OS 65, 913; ABl 2010, 2650).
+In Kraft seit 1. Januar 2011.
 2
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 15
-
-413.311
-
-Berufsbildungsverordnung
-VEG BBG
-
-Anhang
-
-Berufsbildungsverordnung
-(vom 16. Dezember 1987)1
-Der Regierungsrat,
-gestützt auf das Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG zum Berufsbildungsgesetz) vom 21. Juni 19872,
-beschliesst:
-§§ 1–39.3
-
-VI. Gebühren, Kostenbeiträge und Entschädigungen
-Gebühren,
-Schul- und
-Kursgelder
-
-§ 40. Die Volkswirtschaftsdirektion legt die Gebühren des Amtes
-und der Prüfungskommissionen, die Schulgelder für ausserkantonale
-Lehrlinge, die Kursgelder an staatlichen Berufsschulen2 und das Kursgeld für kantonale Lehrmeisterkurse fest.
-
-Erlass von
-Gebühren und
-Kursgeldern
-
-§ 41. Gebühren und Kursgelder können im Einzelfall auf Gesuch
-hin ermässigt oder erlassen werden.
-
-Entschädigung
-für Nebenämter
-
-§ 42. Die Volkswirtschaftsdirektion regelt die Entschädigungen
-für nebenamtliche Tätigkeit beim Vollzug des Gesetzes, insbesondere
-für die Durchführung der Lehrabschlussprüfungen.
-§§ 43–47.3
-
-1
-
-OS 50, 277.
-LS 413.312.
-3 Aufgehoben durch RRB vom 8. Juli 2009 (OS 64, 405; ABl 2009, 1263). In
-Kraft seit 16. August 2009.
-2
-
-16
