@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.42"
 title: "LOI d'application de la loi fédérale du 4 octobre 1991 sur le droit foncier rural"
 lang: "fr"
-version: "2010-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/70441fba-306d-49fe-91ef-8f7dd26ab433/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/211.42?id=a32a5b5d-9b1a-4d21-a2ad-46908e243750"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24195"
 format: "portal-html"
 ---
@@ -21,7 +21,7 @@ LE GRAND CONSEIL DU CANTON DE VAUD
 
 vu la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)[^1]
 
-vu l'article 702 du Code civil suisse
+vu l'article 702 du Code civil suisse[^2]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -39,7 +39,7 @@ décrète
 
 <sup>1</sup> Les droits de jouissance et de participation aux alpages, forêts et pâturages qui appartiennent aux corporations d'alpage, de forêts et autres collectivités semblables sont exclus du champ d'application de la présente loi (art. 5, litt. b, LDFR[^1] ).
 
-###### Art. 2a Droit de préemption des communes[^2]
+###### Art. 2a Droit de préemption des communes[^3]
 
 <sup>1</sup> Les communes ont un droit de préemption sur les biens-fonds comprenant un alpage ou un pâturage d'estivage sis dans la région d'estivage de leur territoire, conformément à l'article 56, alinéa 1, lettre b) LDFR[^1] .
 
@@ -49,13 +49,13 @@ décrète
 
 # Chapitre III Morcellement d'immeubles (art. 58 LDFR)
 
-###### Art. 3 Morcellement[^3]
+###### Art. 3 Morcellement[^4]
 
 <sup>1</sup> Sous réserve des articles 59 et 60 LDFR[^1] les immeubles agricoles ne peuvent être partagés en parcelles de moins de 25 ares. Cette surface minimale est de 15 ares pour les vignes.
 
-<sup>2</sup> L'application de la loi cantonale du 29 novembre 1961 sur les améliorations foncières[^4] est réservée.
+<sup>2</sup> L'application de la loi cantonale du 29 novembre 1961 sur les améliorations foncières[^5] est réservée.
 
-###### Art. 4 …[^5]
+###### Art. 4 …[^6]
 
 # Chapitre IV Autorités compétentes (art. 90 LDFR)
 
@@ -67,7 +67,7 @@ décrète
 
 - a. partage d'une entreprise et aliénation d'immeubles ou de parties d'immeubles (art. 4 al. 3, 16 al. 1, 24 al. 4 litt. d, 54 al. 2 litt. c et 55 al. 5 litt. d, LDFR);
 - b. exceptions aux interdictions de partage matériel et de morcellement (art. 60 LDFR);
-- c. fixation du prix licite lors de réalisation forcée (art. 68 LDFR[^6] );
+- c. fixation du prix licite lors de réalisation forcée (art. 68 LDFR );
 - d. révocation d'une autorisation (art. 71 LDFR);
 - e. rectification du registre foncier (art. 72 LDFR);
 - f. décision en constatation (art. 84 LDFR);
@@ -88,25 +88,25 @@ décrète
 
 ###### Art. 8 Département en charge de l'agriculture[^8]
 
-<sup>1</sup> Le département en charge de l'agriculture est l'autorité de surveillance selon l'article 90, lettre b) de la LDFR[^1] ; il peut interjeter recours auprès de l'autorité cantonale de recours contre l'octroi d'autorisation par la commission relevant de la procédure d'autorisation (art. 83, al. 3, LDFR) et en vertu des articles 5 et 6, lettre a) de la présente loi.
+<sup>1</sup> Le département en charge de l'agriculture[^9] est l'autorité de surveillance selon l'article 90, lettre b) de la LDFR[^1] ; il peut interjeter recours auprès de l'autorité cantonale de recours contre l'octroi d'autorisation par la commission relevant de la procédure d'autorisation (art. 83, al. 3, LDFR) et en vertu des articles 5 et 6, lettre a) de la présente loi.
 
-###### Art. 9 Autorités de recours[^9]
+###### Art. 9 Autorités de recours[^10]
 
-<sup>1</sup> Le recours contre les décisions prises par le conservateur du registre foncier est régi par la loi cantonale du 23 mai 1972 sur le registre foncier , le cadastre et le système d'information sur le territoire.
+<sup>1</sup> Le recours contre les décisions prises par le conservateur du registre foncier est régi par la loi cantonale du 23 mai 1972 sur le registre foncier[^11] , le cadastre et le système d'information sur le territoire.
 
 ###### Art. 10 Registre foncier
 
-<sup>1</sup> Le Conseil d'Etat, par voie de règlement[^10] , désigne l'autorité compétente pour requérir les mentions prévues à l'article 86 LDFR et définit la procédure de réquisition.
+<sup>1</sup> Le Conseil d'Etat, par voie de règlement[^12] , désigne l'autorité compétente pour requérir les mentions prévues à l'article 86 LDFR[^1] et définit la procédure de réquisition.
 
 ###### Art. 11 Président du tribunal
 
-<sup>1</sup> Les litiges relevant de l'autorité judiciaire sont tranchés par le président du tribunal d'arrondissement[^11] , quelle que soit la valeur litigieuse.
+<sup>1</sup> Les litiges relevant de l'autorité judiciaire sont tranchés par le président du tribunal d'arrondissement , quelle que soit la valeur litigieuse.
 
 # Chapitre V Procédure (art. 80 ss LDFR)
 
 ###### Art. 12 Devant la Commission foncière rurale
 
-<sup>1</sup> Pour saisir la commission, la partie requérante adresse à son président une requête écrite et motivée. Celle-ci doit indiquer les éventuels fermiers et les titulaires du droit d'emption, du droit de préemption et du droit à l'attribution pour les cas visés à l'article 83 LDFR .
+<sup>1</sup> Pour saisir la commission, la partie requérante adresse à son président une requête écrite et motivée. Celle-ci doit indiquer les éventuels fermiers et les titulaires du droit d'emption, du droit de préemption et du droit à l'attribution pour les cas visés à l'article 83 LDFR[^1] .
 
 <sup>2</sup> Chacune des parties peut se faire assister d'un conseil ou représenter par un mandataire. Les mandataires des parties doivent justifier de leurs pouvoirs par la production d'une procuration; en sont cependant dispensés, sauf réquisition expresse, les avocats inscrits au tableau des avocats pratiquant dans le canton, ainsi que les notaires et agents d'affaires brevetés établis dans le canton.
 
@@ -116,21 +116,21 @@ décrète
 
 <sup>5</sup> Les titulaires du droits d'emption, du droit de préemption et du droit à l'attribution qui sont domiciliés à l'étranger et ne se sont pas annoncés auprès du conservateur du registre foncier ne reçoivent aucune notification.
 
-###### Art. 13 Notification de la décision sur recours[^12]
+###### Art. 13 Notification de la décision sur recours[^13]
 
 <sup>1</sup> …
 
 <sup>2</sup> …
 
-<sup>3</sup> L'autorité de recours notifie sa décision aux parties contractantes, au fermier et aux titulaires du droit d'emption, du droit de préemption et du droit à l'attribution, pour les cas visés à l'article 83 LDFR . Elle la communique d'office au conservateur du registre foncier, à l'autorité inférieure, à l'autorité de surveillance et au Département fédéral de justice et police. L'article 12, alinéa 5, de la présente loi est applicable.
+<sup>3</sup> L'autorité de recours notifie sa décision aux parties contractantes, au fermier et aux titulaires du droit d'emption, du droit de préemption et du droit à l'attribution, pour les cas visés à l'article 83 LDFR[^1] . Elle la communique d'office au conservateur du registre foncier, à l'autorité inférieure, à l'autorité de surveillance et au Département fédéral de justice et police. L'article 12, alinéa 5, de la présente loi est applicable.
 
-<sup>4</sup> La loi sur la procédure administrative[^13] est applicable.
+<sup>4</sup> La loi sur la procédure administrative[^14] est applicable.
 
-###### Art. 14 Devant l'autorité judiciaire[^14]
+###### Art. 14 Devant l'autorité judiciaire[^15]
 
-<sup>1</sup> Le président du tribunal d'arrondissement instruit en la forme de la procédure accélérée prévue aux articles 336 ss. CPC. Il a la faculté, par une décision prise à l'audience préliminaire, de s'adjoindre des experts faisant office d'arbitres.
+<sup>1</sup> Le président du tribunal d'arrondissement statue sur les litiges civils résultant de l'application de la loi fédérale[^1] .
 
-<sup>2</sup> Si le propriétaire ne peut obtenir le consentement du conjoint ou du partenaire enregistré (art. 40, al. 2, LDFR[^1] ) ou si ce consentement lui est refusé, il saisit le président selon la procédure sommaire prévue aux articles 346 ss. CPC.
+<sup>2</sup> Sauf en matière de consentement du conjoint ou partenaire à l'aliénation de l'entreprise agricole, il peut s'adjoindre des experts faisant office d'arbitres pour le jugement.
 
 <sup>3</sup> Les règles sur le partage successoral et sur le partage des biens non successoraux sont réservées.
 
@@ -157,19 +157,19 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
-[^2]: Historique: Modif. 5 du 02.03.2010 (Introduction Art. 2a; entrée en vigueur au 01.05.2010)
-[^3]: Historique: Modif. 5 du 02.03.2010 (Modification Al. 1; entrée en vigueur au 01.05.2010)
-[^4]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^5]: Historique: Modif. 5 du 02.03.2010 (Abrogation Art. 4; entrée en vigueur au 01.05.2010)
-[^6]: Art. 68 de la loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11) abrogé par loi fédérale du 26.06.1998 (ROLF 1998, 3009)
+[^2]: Code civil suisse du 10 décembre 1907, RS 210
+[^3]: Historique: Modif. 5 du 02.03.2010 (Introduction Art. 2a; entrée en vigueur au 01.05.2010)
+[^4]: Historique: Modif. 5 du 02.03.2010 (Modification Al. 1; entrée en vigueur au 01.05.2010)
+[^5]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+[^6]: Historique: Modif. 5 du 02.03.2010 (Abrogation Art. 4; entrée en vigueur au 01.05.2010)
 [^7]: Historique: Modif. 5 du 02.03.2010 (Modification Al. 1; entrée en vigueur au 01.05.2010)
 [^8]: Historique: Modif. 5 du 02.03.2010 (Modification Art. 8; entrée en vigueur au 01.05.2010)
-[^9]: Historique: Modif. 2 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 3 du 28.10.2008 (Modification Art. 9; entrée en vigueur au 01.01.2009)
-[^10]: Règlement du 10.12.1993 concernant l'exécution de la loi du 13.09.1993 d'application de la loi fédérale du 04.10.1991 sur le droit foncier rural ( BLV 211.42.1)
-[^11]: Modifié par loi du 17.05.1999 sur l'adaptation terminologique de la législation vaudoise ensuite de la réforme de l'organisation judiciaire (R 1999, p.159)
-[^12]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 4; entrée en vigueur au 01.01.2009; Abrogation Al. 1-2; entrée en vigueur au 01.01.2009)
-[^13]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^14]: Historique: Modif. 1 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 4 du 16.12.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011)
-[^15]: Voir l'organigramme de l'Etat de Vaud
-[^16]: Code civil suisse du 10 décembre 1907, RS 210
-[^17]: Loi du 09.10.2012 sur le registre foncier ( BLV 211.61)
+[^9]: Voir l'organigramme de l'Etat de Vaud
+[^10]: Historique: Modif. 2 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 3 du 28.10.2008 (Modification Art. 9; entrée en vigueur au 01.01.2009)
+[^11]: Loi du 09.10.2012 sur le registre foncier ( BLV 211.61)
+[^12]: Règlement du 10.12.1993 concernant l'exécution de la loi du 13.09.1993 d'application de la loi fédérale du 04.10.1991 sur le droit foncier rural ( BLV 211.42.1)
+[^13]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 4; entrée en vigueur au 01.01.2009; Abrogation Al. 1-2; entrée en vigueur au 01.01.2009)
+[^14]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^15]: Historique: Modif. 1 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 4 du 16.12.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011)
+[^16]: Modifié par loi du 17.05.1999 sur l'adaptation terminologique de la législation vaudoise ensuite de la réforme de l'organisation judiciaire (R 1999, p.159)
+[^17]: Art. 68 de la loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11) abrogé par loi fédérale du 26.06.1998 (ROLF 1998, 3009)
