@@ -1,217 +1,233 @@
 ---
 jurisdiction: "BL"
 number: "350.112"
-title: "Reglement über den Prämienzuschlags-Tarif"
+title: "Reglement über den Tarif für Zuschläge zu Prämien und Brandschutzabgaben"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/9698/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/9704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2717"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Reglement
-über den Prämienzuschlags-Tarif
-
 1
 
-SGS-Nr.
-
 350.112
 
-GS-Nr.
-
-30.369
-
-Reglement
-über den Prämienzuschlags-Tarif
-
-Erlass-Datum
-
-13. September 1990
-
-In Kraft seit
-
-1. Januar 1991
-
-Inkrafttreten der
-letzten Änderung
-
-1. Januar 2010
-
-350.112
-
-Vom 13. September 1990
-
-GS 30.369
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+Reglement über den Tarif für Zuschläge zu Prämien und
+Brandschutzabgaben
+Vom 8. Februar 2011 (Stand 1. Januar 2011)
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung
-(BGV), gestützt auf die §§ 6 Absatz 3 Buchstabe g und 34 des Sachversicherungsgesetzes vom 12. Januar 1981 1 und § 10 des Reglementes vom 26. Oktober 1988 2 zum Sachversicherungsgesetz beschliesst:
-A.
+(BGV),
+gestützt auf die § 6 Absatz 3 Buchstabe g und gbis und §§ 34 sowie 34a des
+Sachversicherungsgesetzes vom 12. Januar 19811) und § 10 des Reglementes
+vom 26. Oktober 19882) zum Sachversicherungsgesetz,
+beschliesst:
 
-Allgem eines
-
-§1
+1 Allgemeines
+§ 1
 Grundsätze
 1
-Ist ein Gebäude einer erhöhten Schadengefahr ausgesetzt oder ist mit erhöhter
-Schadenvergütung zu rechnen, so wird zusätzlich zur Grundprämie ein Prämienzuschlag erhoben.
+Ist ein Gebäude einer erhöhten Schadengefahr ausgesetzt oder ist mit erhöhter Schadenvergütung zu rechnen, so wird zusätzlich zur Grundprämie und der
+Brandschutzabgabe jeweils ein Zuschlag erhoben.
 2
-Der Prämienzuschlag setzt sich aus einem Betriebszuschlag, einem allfälligen
-Sonderzuschlag sowie einer zweckgebundenen Abgabe zur Finanzierung der
-staatlichen Brandschutzmassnahmen zusammen. Für wirksame schadenverhütende Massnahmen werden auf dem Betriebszuschlag Rabatte gewährt.3
+Die Zuschläge setzen sich aus einem Betriebszuschlag und einem allfälligen
+Sonderzuschlag zusammen. Für wirksame schadenverhütende Massnahmen
+werden auf dem Betriebszuschlag Rabatte gewährt.
 3
-Für die Festlegung des Prämienzuschlages sind dieses Reglement sowie die
-Anhänge dazu, die zum integrierenden Bestandteil erklärt werden, verbindlich.
+Für die Festlegung der Zuschläge sind dieses Reglement sowie die Anhänge
+dazu, die zum integrierenden Bestandteil erklärt werden, verbindlich.
 4
 Die Einzelrisikobewertung nach § 4 des Reglementes bleibt vorbehalten.
-§2
+§ 2
 Tarifierung
-Die BGV setzt den Prämienzuschlag für das versicherte Gebäude aufgrund
-dieses Reglementes fest und gibt davon den Gebäudeeigentümern Kenntnis.
+1
+Die BGV setzt die Zuschläge zu den Prämien und Brandschutzabgaben für
+das versicherte Gebäude aufgrund dieses Reglementes fest und gibt davon
+den Gebäudeeigentümern Kenntnis.
 2
-Der Prämienzuschlag wird rückwirkend ab Bezug des Gebäudes sowie nach
-jeder wesentlichen Änderung des Risikos erhoben.
+Die Zuschläge zu den Prämien und Brandschutzabgaben werden rückwirkend
+ab Bezug des Gebäudes sowie nach jeder wesentlichen Änderung des Risikos
+erhoben.
 3
 Der Eigentümer hat der BGV jede Gefahrenerhöhung und Gefahrenverminderung mitzuteilen.
-4
-Für angebrochene Monate werden die Prämien voll berechnet.
-1
+1) GS 27.690, SGS 350
+2) GS 29.723, SGS 350.111
 
-1
-2
-3
+* Änderungstabellen am Schluss des Erlasses
 
-GS 27.690, SGS 350
-GS 29.723, SGS 350.111
-Fassung vom 21. April 2010 (GS 37.168), rückwirkend in Kraft seit 1. Januar 2010.
-
-85 - 1.9.2010
+GS 37.0458
 
 2
 
 350.112
 
-3
+§ 3
 
-§3
-Grundsätze für die Festlegung des Prämienzuschlages
-Der Prämienzuschlag wird grundsätzlich für jedes Gebäude als Ganzes festgesetzt.
-2
-Besteht ein Gebäude aus verschiedenen Teilen mit unterschiedlicher Nutzung,
-wird in der Regel ein mittlerer Prämienzuschlags-Satz für das gesamte Gebäude
-festgelegt.
-3
-Fehlt eine Unterteilung in F 90-Brandabschnitte (F 90 = tragende und raumabschliessende Bauteile mit einem Feuerwiderstand von mindestens 90 Minuten),
-sind für die Tarifierung des ganzen Gebäudes die Zuschläge massgebend, die für
-den Teil mit dem höchsten Risiko gelten.
-4
-Ist ein Gebäude mit einem andern Gebäude zusammengebaut und nicht durch
-eine F 180-Brandmauer getrennt, wird der Prämienzuschlag unabhängig von den
-Eigentumsverhältnissen aufgrund der vorhandenen Risiken für beide Gebäude
-gleich festgelegt.
-
-3
-
+Grundsätze für die Festlegung der Zuschläge zu Prämien und
+Brandschutzabgaben
 1
-
-§4
+Die Zuschläge zu den Prämien und Brandschutzabgaben werden grundsätzlich für jedes Gebäude als Ganzes festgesetzt.
+2
+Besteht ein Gebäude aus verschiedenen Teilen mit unterschiedlicher Nutzung, wird in der Regel jeweils ein mittlerer Satz für Zuschläge zu den Prämien
+und Brandschutzabgaben für das gesamte Gebäude festgelegt.
+3
+Fehlt eine Unterteilung in F 90-Brandabschnitte (F 90 = tragende und raumabschliessende Bauteile mit einem Feuerwiderstand von mindestens 90 Minuten), sind für die Tarifierung des ganzen Gebäudes die Zuschläge massgebend, die für den Teil mit dem höchsten Risiko gelten.
+4
+Ist ein Gebäude mit einem andern Gebäude zusammengebaut und nicht
+durch eine F 180-Brandmauer getrennt, werden die Zuschläge unabhängig von
+den Eigentumsverhältnissen aufgrund der vorhandenen Risiken für beide Gebäude gleich festgelegt.
+§ 4
 Einzelrisikobewertung
 1
-Für Gebäude mit Brandabschnitten von über 800 m 2 wird der Prämienzuschlag
-in der Regel mit Hilfe der Einzelrisikobewertungsmethode berechnet.
+Für Gebäude mit Brandabschnitten von über 800 m² werden die Zuschläge zu
+den Prämien und Brandschutzabgaben in der Regel mit Hilfe der Einzelrisikobewertungsmethode berechnet.
 2
 Basis für die Einzelrisikobewertung bildet das Brandrisiko-Berechnungsverfahren nach der Dokumentation 81 des Schweizerischen Ingenieur- und Architektenvereins (SIA-Dokumentation 81).
 3
-In besonderen Fällen kann die Einzelrisikobewertung auch für andere Gebäude
-angewendet werden.
+In besonderen Fällen kann die Einzelrisikobewertung auch für andere Gebäude angewendet werden.
 
-B.
-
-Festsetzung des Prämienzuschlages
-
-§5
+2 Festsetzung der Zuschläge zu Prämien und Brandschutzabgaben
+§ 5
 Betriebsklassen und Zuordnung
 1
-Die Gebäude werden aufgrund ihrer Zweckbestimmung anhand der Tabelle im
-Anhang 1 dieses Reglementes einer bestimmten Betriebsklasse zugeordnet.
+Die Gebäude werden aufgrund ihrer Zweckbestimmung anhand der Tabelle
+im Anhang 1 dieses Reglementes einer bestimmten Betriebsklasse zugeordnet.
 2
-Der Betriebszuschlag wird aufgrund der Betriebsklasse gemäss Anhang 2
-festgelegt.
+Die Betriebszuschläge werden aufgrund der Betriebsklasse gemäss Anhang
+2 festgelegt.
 3
 Die Einzelrisikobewertung nach § 4 und die Tarifierung in besonderen Fällen
 bleiben vorbehalten.
+§ 6
+Betriebszuschlags-Sätze
+1
+Die Betriebszuschlags-Sätze werden je CHF 1'000 des Versicherungswertes
+festgelegt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0458
+
+3
 
 350.112
 
-Nach Abzug allfälliger Rabatte darf der Prämienzuschlag 0.27 Franken pro tausend Franken Versicherungswert nicht unterschreiten.1
-§7
+Die Betriebszuschlags-Sätze für die Betriebsklassen 1 bis 8 werden im Anhang 2 dieses Reglementes verbindlich festgelegt.
+3
+Nach Abzug allfälliger Rabatte darf der Zuschlag zur Prämie CHF --.19 und
+der Zuschlag zur Brandschutzabgabe CHF --.08 je CHF 1'000 Versicherungswert nicht unterschreiten.
+2
+
+§ 7
 Rabatte
-Für zweckmässige schadenverhütende Massnahmen werden auf den Betriebszuschlag Rabatte gemäss Anhang 3 bis maximal 70% gewährt.
+1
+Für zweckmässige schadenverhütende Massnahmen werden auf die
+Betriebszuschläge Rabatte gemäss Anhang 3 bis maximal 70% gewährt.
 2
 Die Einzelrisikobewertung nach § 4 bleibt vorbehalten.
-
-1
-
-§8
+§ 8
 Sonderzuschläge
-Bei ungenügenden schadenverhütenden Massnahmen wird zum Betriebszuschlag ein Sonderzuschlag erhoben.
-2
-Der Sonderzuschlag wird aufgrund der vorhandenen Risiken im konkreten Einzelfall von der Verwaltung festgelegt.
-3
-Der Sonderzuschlag kann bis zu 7 Franken pro 1000 Franken Versicherungswert betragen.
-4
-W ird ein Sonderzuschlag erhoben, kann kein Prämienrabatt gewährt werden.
 1
+Bei ungenügenden schadenverhütenden Massnahmen werden zu den
+Betriebszuschlägen Sonderzuschläge erhoben.
+2
+Die Sonderzuschläge werden aufgrund der vorhandenen Risiken im konkreten Einzelfall von der Verwaltung festgelegt.
+3
+Die Sonderzuschläge können für Prämien bis zu CHF 5.04 und für Brandschutzabgaben bis zu CHF 1.96 je CHF 1'000 Versicherungswert betragen.
+4
+Werden Sonderzuschläge erhoben, können keine Rabatte gewährt werden.
 
-C.
-
-Schlussbestimmungen
-
-§9
+3 Schlussbestimmungen
+§ 9
 Inkrafttreten und Übergangsbestimmungen
 1
-Dieses Reglement tritt am 1. Januar 1991 in Kraft.
+Dieses Reglement tritt rückwirkend per 1. Januar 2011 in Kraft.
 2
 Für bestehende Gebäude erfolgt die Inkraftsetzung sukzessive mit der Neutarifierung.
 3
 Das Reglement wird bei allen End-, Nach- und Revisionsschätzungen angewandt.
-4
-Bis zum 31. Dezember 1995 ist der Prämienzuschlag für sämtliche Gebäude im
-Kanton Basel-Landschaft nach diesem Reglement festzulegen.
 § 10
 Aufhebung des bisherigen Rechts
-Der Tarif vom 15. Januar 1964 2 über Risikozuschläge zur Grundprämie für feuerund explosionsgefährliche Gewerbe- und Industriebetriebe wird per 31. Dezember 1995 aufgehoben.
-
-§6
-Betriebszuschlags-Sätze
-Die Betriebszuschlags-Sätze werden in Promillen des Versicherungswertes
-festgelegt.
-2
-Die Betriebszuschlags-Sätze für die Betriebsklassen 1 bis 8 werden im Anhang
-2 dieses Reglementes verbindlich festgelegt.
-
 1
+Das Reglement vom 13. September 1990 1) über den Prämienzuschlags-Tarif
+wird aufgehoben.
 
-1
-2
+1) GS 30.369, SGS 350.112
 
-Fassung vom 23. November 1998 (GS 33.446), in Kraft seit 1. Januar 1999.
-GS 22.602, SGS 350.112
+* Änderungstabellen am Schluss des Erlasses
 
-85 - 1.9.2010
-
-4
+GS 37.0458
 
 350.112
 
-Anhang 1 zum Prämienzuschlags-Tarif:
+4
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+08.02.2011
+
+01.01.2011
+
+Erlass
+
+Erstfassung
+
+GS 37.0458
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0458
+
+350.112
+
+5
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+08.02.2011
+
+01.01.2011
+
+Erstfassung
+
+GS 37.0458
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0458
+
+1
+
+Anhang zu SGS 350.112, Stand 01.09.2011
+
+Anhang 1 zum Tarif für Zuschläge zu Prämien und Brandschutzabgaben:
+
 Betriebsklassen und Zuordnung
-Gemäss § 5 des Reglementes über den Prämienzuschlags-Tarif vom 28. Juni
-1990 werden die Gebäude folgenden Betriebsklassen zugeordnet:
+Gemäss § 5 des Reglementes über den Tarif für Zuschläge zu Prämien und
+Brandschutzabgaben vom 09. Februar 2011 werden die Gebäude folgenden
+Betriebsklassen zugeordnet:
 Betriebsklasse 1
-Die nicht in den Betriebsklassen 2–8 aufgeführten Gebäude werden in der Betriebsklasse 1 eingestuft und erhalten in der Regel keinen Zuschlag.
+Die nicht in den Betriebsklassen 2 - 8 aufgeführten Gebäude werden in der
+Betriebsklasse 1 eingestuft und erhalten in der Regel keine Zuschläge.
 Betriebsklasse 2
 Autoeinstellhallen und Parkhäuser, öffentliche
 Autoeinstellhallen, private (über 20 Autos)
@@ -243,12 +259,12 @@ Restaurants, Gasthöfe, ohne Gästebetten
 Scheunen, Ställe
 Schwimmbäder, Hallenbäder, Badeanstalten, Saunas
 Spenglereien, Sanitärbetriebe
+
+2
+
+Anhang zu SGS 350.112, Stand 01.09.2011
+
 Sporthallen, Mehrzweckgebäude, Tennishallen
-
-5
-
-350.112
-
 Stellwerke
 Tagesheime, Tierheime, Tierfarmen, Kleintierställe, Bienenhäuser, Ställe, Gewächshäuser
 Tribünen
@@ -275,9 +291,9 @@ Heizungs-, Lüftungs-, Klimainstallationen
 Kasernen
 Kleider, Herstellung
 Läden, mit Verkaufsfläche über 200 m2
-Landwirtschaftliche Gebäude mit Gastgewerbe, mit Brandmauer; Aussenhöfe, mit
-Brandmauer und Löschposten; mit Büros, Handelsteil, W erkstätten, ohne Brandmauer; Aussenhöfe, mit Brandmauer ohne Löschposten oder ohne Brandmauer
-mit Löschposten
+Landwirtschaftliche Gebäude mit Gastgewerbe, mit Brandmauer; Aussenhöfe,
+mit Brandmauer und Löschposten; mit Büros, Handelsteil, W erkstätten, ohne
+Brandmauer; Aussenhöfe, mit Brandmauer ohne Löschposten oder ohne Brandmauer mit Löschposten
 Lederherstellung, Gerbereien, Färbereien, ohne Verwendung feuergefährlicher
 Stoffe
 Malereibetriebe, ohne Spritzanlage
@@ -290,13 +306,12 @@ Schützenhäuser
 Telefonzentrale
 Trafostationen
 Uhren-, Bijouterieartikel, Herstellung
+
+3
+
+Anhang zu SGS 350.112, Stand 01.09.2011
+
 W äsche, Herstellung
-85 - 1.9.2010
-
-6
-
-350.112
-
 W erbezentralen
 W ohngebäude mit landwirtschaftlichem Betriebsteil, ohne Brandmauer; Nebenhöfe, mit Brandmauer ohne Löschposten oder ohne Brandmauer mit Löschposten.
 Zeughäuser, ohne W erkstattgebäude
@@ -332,12 +347,14 @@ Textilgewebe, Herstellung
 W ohngebäude mit landwirtschaftlichem Betriebsteil, Nebenhöfe ohne Brandmauer und ohne Löschposten
 Zement, Kalk, Gips, Herstellung
 Ziegelei, Grobkeramik
+Betriebsklasse 5
+Asphaltverarbeitung, Dachpappe, Herstellung
 
-7
+4
 
-350.112
+Anhang zu SGS 350.112, Stand 01.09.2011
 
-toreparatur-W erkstätten)
+Bau und Reparatur von Fahrzeugen (Karossiers, Spenglereien, Spritzereien, Autoreparatur-W erkstätten)
 Chemische Fabriken, mit Verwendung oder Herstellung von Produkten der Gefährlichkeitsklasse F 3
 Fournier- und Spanplattenfabrikation
 Gras-, Obst-, Getreide-Trocknungsanlagen
@@ -369,28 +386,23 @@ Spreng- und Feuerwerkskörper, Herstellung
 Sprengstoff, Herstellung
 Vorbehalten bleibt die Tarifierung, die bei einer Mischnutzung, bei der Einzelrisikobewertung nach SIA-Dokumentation 81 sowie bei Sonderrisiken zur Anwendung gelangt (vgl. §§ 3, 4, 5 und 8 des Reglementes über den Prämienzuschlags-Tarif).
 
-Betriebsklasse 5
-Asphaltverarbeitung, Dachpappe, Herstellung
-Bau und Reparatur von Fahrzeugen (Karossiers, Spenglereien, Spritzereien, Au85 - 1.9.2010
+5
 
-8
+Anhang zu SGS 350.112, Stand 01.09.2011
 
-350.112
+Anhang 2 zum Tarif für Zuschläge zu Prämien und Brandschutzabgaben
 
-9
+Betriebszuschlags-Sätze
 
-350.112
+6
 
-Anhang 2 zum Prämienzuschlags-Tarif:
+Anhang zu SGS 350.112, Stand 01.09.2011
 
-Anhang 3 zum Prämienzuschlags-Tarif:
-
-Betriebszuschlags-Sätze 1
-Betriebs-Klasse
+Anhang 3 zum Tarif für Zuschläge zu Prämien und Brandschutzabgaben
 
 Rabatte für schadenverhütende Massnahmen
-1
-Für wirksame schadenverhütende Massnahmen werden auf die Betriebszuschlagsprämien folgende Rabatte gewährt:
+Für wirksame schadenverhütende Massnahmen werden für die Zuschläge zu
+Prämien und Brandschutzabgaben folgende Rabatte gewährt:
 Massnahmen:
 Rabatt
 a. Sprinkleranlagen
@@ -411,10 +423,15 @@ d. Betriebsfeuerwehr
 bis 20%
 e. Brandabschnittbildung
 bis 20%
-f. Andere wirksame Massnahmen
+f.
+Andere wirksame Massnahmen
 Rabatt je nach Nutzen
 bis 20%
 
+1
+
+Zuschläge zu Prämie
+Betriebs-Klasse
 1
 2
 3
@@ -424,23 +441,39 @@ bis 20%
 7
 8
 
-Betriebszuschlagssätze in o /oo
+Betriebszuschlagssätze je 1000 Franken
 des Versicherungswertes
 0,00
-0,27
-0,54
-0,90
-1,35
-2,70
-4,50
-6,30
+0,19
+0,39
+0,65
+0,97
+1,94
+3,24
+4,54
+
+Zuschläge zu Brandschutzabgabe
+Betriebs-Klasse
+Betriebszuschlagssätze je 1000 Franken
+des Versicherungswertes
+1
+0,00
+2
+0,08
+3
+0,15
+4
+0,25
+5
+0,38
+6
+0,76
+7
+1,26
+8
+1,76
 
 2
 
-Die Rabatte sind kumulierbar. Maximal kann ein Rabatt von 70% gewährt werden.
-
-1
-
-Fassung vom 23. November 1998 (GS 33.446), in Kraft seit 1. Januar 1999.
-
-85 - 1.9.2010
+Die Rabatte sind kumulierbar. Maximal kann ein Rabatt von 70% gewährt
+werden.
