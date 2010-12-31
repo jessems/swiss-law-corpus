@@ -3,19 +3,19 @@ jurisdiction: "AI"
 number: "172.600"
 title: "Verwaltungsverfahrensgesetz"
 lang: "de"
-version: "2008-04-27"
-source: "https://www.lexfind.ch/tolv/5165/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/5166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1394"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 172.600
 
 Verwaltungsverfahrensgesetz (VerwVG)
-vom 30. April 2000 1
+vom 30. April 20001
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
@@ -23,7 +23,7 @@ beschliesst:
 
 l. Geltungsbereich und Begriffe
 
-Art. 1 2
+Art. 12
 1
 
 Dieses Gesetz findet Anwendung auf Verfahren vor den Verwaltungsbehörden des
@@ -34,8 +34,8 @@ Geltungsbereich
 
 2
 
-Dieses Gesetz findet keine Anwendung, soweit eidgenössische Erlasse, Konkordate, das Gesetz über die Strafprozessordnung sowie das Gesetz über das öffentliche
-Beschaffungswesen abweichende Vorschriften enthalten.
+Dieses Gesetz findet keine Anwendung, soweit eidgenössische Erlasse, Konkordate, das Einführungsgesetz zur Schweizerischen Strafprozessordnung sowie das
+Gesetz über das öffentliche Beschaffungswesen abweichende Vorschriften enthalten.
 3
 
 Bestimmungen des kantonalen Rechts, die Verfahren eingehender regeln, finden
@@ -49,51 +49,42 @@ a) Begründung, Änderung oder Aufhebung von Rechten oder Pflichten;
 b) Feststellung des Bestehens, Nichtbestehens oder Umfanges von Rechten oder
 Pflichten;
 c) Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder Feststellung von Rechten oder Pflichten, oder Nichteintreten auf solche Begehren.
-
-Verfügungen
-a. Begriff
-
 2
 
 Als Verfügungen gelten auch Vollstreckungsverfügungen, Zwischenverfügungen,
 Einspracheentscheide, Rekursentscheide, Entscheide im Rahmen einer Revision
 und die Erläuterung.
-Art. 3
-1
 
-Die Verfügung soll enthalten:
+1 Mit Revisionen vom 29. April 2001, 27. April 2003, 30. April 2006, 29. April 2007, 27. April 2008 und
+26. April 2009.
+2 Abgeändert (Abs. 2) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002). Abgeändert
+(Abs. 2) durch EG StPO vom 26. April 2009 (Inkrafttreten: 1. Januar 2011).
 
-1 Mit Revisionen vom 29. April 2001, 27. April 2003, 30. April 2006, 29. April 2007 und 27. April 2008.
-2 Abgeändert (Abs. 2) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002).
+Verfügungen
+a. Begriff
 
-b. Inhalt
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 172.600
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-
 2
 
-die Bezeichnung der verfügenden Verwaltungsbehörde und allenfalls die Namen der Mitglieder, die sich gemäss Art. 9 im Ausstand befinden;
-den Sachverhalt, die Rechtssätze und die Begründung, auf die sie sich stützt;
-den Rechtsspruch der Verwaltungsbehörde;
-die Festsetzung der Kosten und der Kostentragungspflicht;
-die Belehrung über das zulässige ordentliche Rechtsmittel unter Angabe der
-Rechtsmittelfrist und der Rechtsmittelinstanz;
-die Unterschrift des Vorsitzenden * der Verwaltungsbehörde und des allfälligen
-Aktuars;
-die Adressaten;
-das Verfügungs- sowie das Versanddatum.
+Art. 3
+b. Inhalt
 
+1
+
+Die Verfügung soll enthalten:
+a) die Bezeichnung der verfügenden Verwaltungsbehörde und allenfalls die Namen der Mitglieder, die sich gemäss Art. 9 im Ausstand befinden;
+b) den Sachverhalt, die Rechtssätze und die Begründung, auf die sie sich stützt;
+c) den Rechtsspruch der Verwaltungsbehörde;
+d) die Festsetzung der Kosten und der Kostentragungspflicht;
+e) die Belehrung über das zulässige ordentliche Rechtsmittel unter Angabe der
+Rechtsmittelfrist und der Rechtsmittelinstanz;
+f) die Unterschrift des Vorsitzenden* der Verwaltungsbehörde und des allfälligen
+Aktuars;
+g) die Adressaten;
+h) das Verfügungs- sowie das Versanddatum.
 2
 
 Vorbehalten bleiben Abweichungen im nichtschriftlichen Verfahren und, wenn ein
@@ -135,7 +126,7 @@ Rechtsmittel gegen die Verfügung zusteht.
 
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 172.600
@@ -173,7 +164,7 @@ auf die Sache nicht ein, wenn eine Partei die Zuständigkeit behauptet.
 3
 
 Kompetenzkonflikte zwischen Verwaltungsbehörden beurteilt die Standeskommission.
-Art. 9 1
+Art. 91
 1
 
 Personen, die eine Verfügung zu treffen oder diese vorzubereiten haben, treten in
@@ -196,7 +187,7 @@ b) bei Bezirksräten aus dem gemäss der Aufzählung von Art. 15 Abs. 1 KV nachf
 
 Ausstand
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 172.600
 
@@ -212,6 +203,7 @@ Verwaltungsbehörde.
 Ist der Ausstand streitig, so entscheidet darüber die Standeskommission; bei strittigen Ausstandsbegehren gegen Standeskommissionsmitglieder ist in Abwesenheit
 der Betroffenen zu entscheiden.
 Art. 10
+
 Vertretung
 
 1
@@ -271,7 +263,7 @@ a) in einem Verfahren, das sie durch ihr Begehren eingeleitet haben;
 b) in einem anderen Verfahren, soweit sie darin selbständige Begehren stellen;
 c) soweit ihnen nach einem anderen kantonalen Gesetz eine weitergehende Auskunfts- oder Offenbarungspflicht obliegt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
 172.600
@@ -336,7 +328,7 @@ Sie wendet das Recht von Amtes wegen an.
 Beschlussfassung
 a. im Allgemeinen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 172.600
 
@@ -397,7 +389,7 @@ Ist eine Verfügung widerrufen oder ist ihre Rechtswirkung aus einem anderen
 Grunde nicht oder nicht mehr gegeben, so kann die Verwaltungsbehörde die Urkunden und andere Sachen, die zum Nachweis von Rechten aus der Verfügung
 oder zu deren Ausübung bestimmt waren, ohne Entschädigung zurückfordern.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 7
 
 172.600
@@ -474,7 +466,7 @@ Die Bussen fallen dem Gemeinwesen zu, dessen Behörde sie auferlegt hat.
 
 Ordnungsbussen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 172.600
 
@@ -536,7 +528,7 @@ Berechtigung
 Zur Ergreifung eines Rechtsmittels ist berechtigt:
 a) wer in der Sache besonders betroffen ist;
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 9
 
 b)
@@ -564,7 +556,7 @@ Rügegründe
 2
 
 Neue Begehren und Beweismittel sind zulässig.
-Art. 39 1
+Art. 391
 
 1
 
@@ -598,7 +590,7 @@ auf das Rechtsmittel nicht eingetreten werde.
 
 Mängel
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 172.600
 
@@ -671,7 +663,7 @@ Kosten, die ein Beteiligter durch Trölerei oder anderes ungehöriges Verhalten 
 durch Verletzung wesentlicher Verfahrensvorschriften veranlasst, gehen zu seinen
 Lasten. Ferner hat jeder Beteiligte die Kosten zu übernehmen, die durch nachträgli-
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 11
 
 172.600
@@ -699,7 +691,7 @@ Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich das Rechtsmittelve
 Ergänzende Vorschriften
 
 B. Rechtsmittel
-Art. 50 1
+Art. 501
 1
 
 Mit Einsprache können innert der Auflagefrist bei der auflegenden Behörde Einwendungen gemacht werden, insbesondere:
@@ -725,7 +717,7 @@ bei der auflegenden Behörde gegen Strassenprojekte sowie Perimeterpläne.
 
 Einsprache
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 172.600
 
@@ -746,7 +738,7 @@ beim Land- und Forstwirtschaftsdepartement gegen Rodungsbegehren und gegen Erlas
 2
 
 Mit Einsprache kann eine Überprüfung einer Verfügung bei der verfügenden Behörde verlangt werden, sofern dies in einem kantonalen Gesetz vorgesehen ist.
-Art. 51 1
+Art. 511
 Rekurs
 
 1
@@ -783,7 +775,7 @@ Rechtsverletzungen und Verfahrensverletzungen im Sinne von Abs. 2 müssen unverz
 1 Eingefügt (Abs. 1bis) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002). Neue Fassung
 durch LdsgB vom 27. April 2008.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 13
 
 172.600
@@ -838,7 +830,7 @@ bei zumutbarer Sorgfalt unmöglich war.
 Das Wiedererwägungsbegehren ist der Verwaltungsbehörde innert 30 Tagen seit
 Entdeckung des Wiedererwägungsgrundes schriftlich einzureichen. Ein Wiedererwägungsbegehren gemäss Abs. 1 lit. b ist aber spätestens innert zehn Jahren seit
 Eröffnung der Verfügung zu erheben.
-Art. 55 1
+Art. 551
 1
 
 Mit der Rechtsverweigerungsbeschwerde kann bei der Aufsichtsbehörde geltend
@@ -851,7 +843,7 @@ c) bei Ausübung der Befugnisse sonst willkürlich gehandelt habe.
 
 Rechtsverweigerungsbeschwerde
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 172.600
 
@@ -919,7 +911,7 @@ ihr beauftragten Dritten oder durch unmittelbaren Zwang auf Kosten des Pflichtig
 Sofern nicht Gefahr im Verzug liegt, muss das Zwangsmittel unter Ansetzung einer
 angemessenen Frist angedroht werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 15
 
 172.600
@@ -940,9 +932,9 @@ des Schweizerischen Strafgesetzbuches vorgesehene Strafe angedroht werden.
 Androhung der
 Ungehorsamsstrafe
 
-V. Schlussbestimmung 1
+V. Schlussbestimmung1
 
-Art. 62 - 64 2
+Art. 62 - 642
 Art. 65
 Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
 
