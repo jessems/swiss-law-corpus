@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 36.01"
 title: "Règlement d’application de la loi instituant le dépôt légal"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/169959/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/169960/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30895"
 format: "pdf"
 ---
@@ -116,8 +116,8 @@ dépôt, mais pour lequel les fiches prescrites n’ont pas été déposées, el
 2008.(4)
 Art. 14 Dispositions pénales
 1 Les auteurs des infractions à la loi et au règlement, notamment ceux qui ne déposent pas un imprimé dans le délai prévu, sont passibles des peines de police.
-2 Les contraventions sont prononcées par le chef du département de la sécurité, de la police et de l’environnement (5), sauf recours au Tribunal de police.
-3 Dans les cas graves, le chef du département de la sécurité, de la police et de l’environnement (5) transmet les rapports au procureur général aux fins de poursuite.
+2 Les contraventions sont prononcées par le chef du département de la sécurité, de la police et de l’environnement (5), sauf recours au Tribunal pénal (6).
+3 Dans les cas graves, le chef du département de la sécurité, de la police et de l’environnement (5) transmet les rapports au Ministère public (6) aux fins de poursuite.
 Art. 15 Entrée en vigueur
 La loi du 19 mai 1967 instituant le dépôt légal et le présent règlement entrent en vigueur le 1 er avril 1969.
 
@@ -142,12 +142,14 @@ Entrée en vigueur
 30.05.2006
 01.12.2008
 18.05.2010
+01.01.2011
 
 30.12.1989
 01.01.1994
 30.05.2006
 01.01.2009
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : dénomination du département (12/2)
@@ -155,3 +157,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (12, 14)
 4. n.t. : 13/3
 5. n.t. : rectification selon 7C/1, B 2 05 (12/2, 14/2, 14/3)
+6. n.t. : rectification selon 7C/1, B 2 05 (14/2, 14/3)
