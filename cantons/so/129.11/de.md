@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/77812/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/77813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "pdf"
 ---
 
 129.11
 Notariatsverordnung
-RRB vom 21. August 1959 (Stand 1. Januar 2007)
+RRB vom 21. August 1959 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 11, 33 und 371 des Einführungsgesetzes zum Schweizeri1
@@ -81,7 +81,8 @@ Hierauf wird ihm die Bewilligung zur Berufsausübung durch den Regierungsrat aus
 VI. Stempel
 1
 Jeder berufsausübende Notar erhält auf seine Kosten in den von ihm
-gewünschten Sprachen vom Justiz-Departement einen Notariatsstempel.
+2
+gewünschten Sprachen von der Staatskanzlei ) einen Notariatsstempel.
 2
 Der Notariatsstempel soll nur im Beurkundungsverfahren und nicht zu
 andern Zwecken verwendet werden.
@@ -109,40 +110,43 @@ IX. Entzug der Bewilligung zur Berufsausübung
 1
 Der Entzug der Bewilligung zur Berufsausübung kann erfolgen:
 a) als gerichtliche Strafe nach Massgabe des Strafgesetzbuches (Art. 54
-2
+3
 StGB) vom 21. Dezember 1937; )
 b) als Disziplinarmittel nach § 60 dieser Verordnung;
-c) als administrative Massnahme, die immer dann einzutreten hat, wenn
-eine der in § 4 dieser Verordnung vorgesehenen Voraussetzungen für
-die Ausübung des Notariatsberufes wegfällt. Überdies hat der Regierungsrat einem Notar die erteilte Bewilligung zur Berufsausübung zu
-entziehen, wenn der Notar eine mit der Ausübung des Notariates nach
-§ 3 unvereinbare Beamtung oder Anstellung bekleidet.
+
 ________________
 1
 
 )
 )
+)
 
 2
+3
 
 2
 
 § 4 Absatz 3 Fassung vom 27. November 1979; GS 88, 258.
+Neue Zuständigkeit vom 28. September 2010.
 SR 311.0.
 
 129.11
+c) als administrative Massnahme, die immer dann einzutreten hat, wenn
+eine der in § 4 dieser Verordnung vorgesehenen Voraussetzungen für
+die Ausübung des Notariatsberufes wegfällt. Überdies hat der Regierungsrat einem Notar die erteilte Bewilligung zur Berufsausübung zu
+entziehen, wenn der Notar eine mit der Ausübung des Notariates nach
+§ 3 unvereinbare Beamtung oder Anstellung bekleidet.
 2
-
-Die Betreibungs- und Konkursämter haben dem Justiz-Departement
-Meldung zu erstatten, wenn Verlustscheine gegen Notare ausgestellt
-werden.
+1
+Die Betreibungs- und Konkursämter haben der Staatskanzlei ) Meldung
+zu erstatten, wenn Verlustscheine gegen Notare ausgestellt werden.
 3
 Fällt der Grund des Entzuges nachträglich weg, so kann der Notar beim
 Regierungsrat um Aufhebung der getroffenen Massnahme nachsuchen.
 § 10. X. Ende der Berufsausübung, Aufbewahrung der Akten
 1
-Die Urkunden, Protokolle und Register sind dem Justiz-Departement
-auszuhändigen (§ 19 EG ZGB):
+2
+Die Urkunden, Protokolle und Register sind der Staatskanzlei ) auszuhändigen (§ 19 EG ZGB):
 a) wenn der Notar die Bedingungen zur Ausübung des Notariates nicht
 mehr erfüllt;
 b) wenn er auf die Ausübung des Berufes verzichtet hat;
@@ -150,10 +154,10 @@ c) während der Dauer des Entzuges der Bewilligung zur Berufsausübung;
 d) wenn er verstorben ist; in diesem Falle sind die Erben zur Einsendung
 verpflichtet.
 2
-Sofern die Praxis von einem andern Notar übernommen wird, kann das
-Justiz-Departement die Urkunden, Protokolle und Register dem die Praxis
-übernehmenden Notar gegen Empfangsbestätigung überlassen. Dieser
-haftet für die Aufbewahrung.
+Sofern die Praxis von einem andern Notar übernommen wird, kann die
+3
+Staatskanzlei ) die Urkunden, Protokolle und Register dem die Praxis übernehmenden Notar gegen Empfangsbestätigung überlassen. Dieser haftet
+für die Aufbewahrung.
 
 B. Allgemeine Berufspflichten des Notars
 § 11. I. Urkundspflicht
@@ -167,6 +171,24 @@ Der Notar hat die Mitwirkung zu verweigern bei allen Rechtshandlungen,
 die gegen das Gesetz, die öffentliche Ordnung oder die guten Sitten verstossen.
 2
 Er hat nach Kräften dafür zu sorgen, dass im Rechtsleben Treu und Glauben gewahrt werden.
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+Neue Zuständigkeit vom 28. September 2010.
+Neue Zuständigkeit vom 28. September 2010.
+Neue Zuständigkeit vom 28. September 2010.
+
+3
+
+129.11
 1
 
 § 13. ) III. Ausstandsbestimmungen für Notar und Zeugen
@@ -179,20 +201,6 @@ Person, der Verwandten und Verschwägerten in auf- und absteigender
 Linie ohne Beschränkung sowie der Verwandten und Verschwägerten
 2
 in der Seitenlinie bis zum dritten Grad römischer Berechnung; )
-________________
-1
-
-)
-)
-
-2
-
-§ 13 Fassung vom 27. November 1979; GS 88, 258.
-§ 13 Absatz 1 Buchstabe b Fassung vom 23. Oktober 2006.
-
-3
-
-129.11
 c) in Sachen von Kollektiv- und Kommanditgesellschaften, an denen er
 beteiligt ist;
 d) in Sachen einer natürlichen oder juristischen Person, deren gesetzlicher
@@ -224,6 +232,21 @@ Der Notar hat sich über die Fähigkeit und über die Berechtigung der Parteien 
 Kenntnis zu verschaffen, ebenso über das Vorhandensein der an etwaige
 Mitwirkende durch die Gesetze gestellten Anforderungen. Er hat ferner
 die Bevollmächtigung der Parteivertreter zu prüfen.
+
+________________
+1
+
+)
+)
+
+2
+
+4
+
+§ 13 Fassung vom 27. November 1979; GS 88, 258.
+§ 13 Absatz 1 Buchstabe b Fassung vom 23. Oktober 2006.
+
+129.11
 § 17. 2. Willenserforschung
 Bei der Beurkundung rechtsgeschäftlicher Erklärungen hat der Notar den
 Willen der Parteien sorgfältig zu ermitteln, ihn in Schrift zu fassen, die
@@ -237,10 +260,6 @@ Mitwirkender ist zu prüfen.
 § 19. 4. Güterrechtsverhältnis
 Die Güterrechtsverhältnisse sind, sofern sie für eine rechtliche Erklärung
 von Belang sind, zu beachten.
-
-4
-
-129.11
 § 20. 5. Genehmigungspflichtige Rechtsgeschäfte
 Bei jedem Geschäft ist zu prüfen, ob es zur Gültigkeit der Zustimmung
 einer Behörde bedarf.
@@ -267,6 +286,10 @@ C. Beurkundungsverfahren
 § 23. I. Sprache der Urkunde
 Die öffentliche Urkunde muss in einer der 3 Amtssprachen des Bundes
 verfasst sein (§ 12 EG ZGB).
+
+5
+
+129.11
 1
 
 § 24. ) II. Übersetzung
@@ -285,17 +308,7 @@ In der Urkunde sind die Namen der Parteien sowie allfälliger Vertreter,
 Beistände, Bevollmächtigter, Übersetzer und Sachverständiger zu bezeichnen.
 2
 Die Personenbezeichnung der Parteien und Zeugen soll enthalten: Familienname, Vorname, Jahrgang, Vorname des Vaters, eventuell der Mutter,
-Heimatort, Beruf, Wohnort. Bei verheirateten Frauen sind ferner der Mädchenname und der Vorname des Ehemannes anzugeben. Bei Aussereheli________________
-1
-
-)
-
-§ 24 Fassung vom 27. November 1979; GS 88, 258.
-
-5
-
-129.11
-chen ist der Name der Mutter anzugeben, ohne Hinweis auf die aussereheliche Geburt.
+Heimatort, Beruf, Wohnort. Bei verheirateten Frauen sind ferner der Mädchenname und der Vorname des Ehemannes anzugeben. Bei Ausserehelichen ist der Name der Mutter anzugeben, ohne Hinweis auf die aussereheliche Geburt.
 § 26.
 
 IV. Beschaffenheit der Urkunde
@@ -321,10 +334,20 @@ Die öffentliche Urkunde wird von der Urkundsperson oder in deren Auftrag von ih
 § 29. 2. Mehrere Urkunden
 Errichtet der Notar mehrere Exemplare einer notariellen Urkunde, so ist in
 jeder die Zahl der gleichzeitig errichteten Exemplare anzugeben.
+
+________________
+1
+
+)
+
+6
+
+§ 24 Fassung vom 27. November 1979; GS 88, 258.
+
+129.11
 1
 
 § 30. ) 3. Unterschrift der Parteien
-1
 Die öffentliche Urkunde hat, wo nach Bundesrecht die Unterschrift des
 Notars nicht genügt, die Unterschrift aller mitwirkenden Personen zu
 tragen (§ 13 EG ZGB).
@@ -335,6 +358,8 @@ und zu erklären, dass der Inhalt ihrem Willen entspreche (§ 13 EG ZGB).
 3
 Haben mehrere Personen eine Urkunde zu unterzeichnen, so muss die
 Unterzeichnung nicht gleichzeitig erfolgen. Solange nicht alle unterschrieben haben, ist jede Unterschrift widerruflich (§ 15 EG ZGB).
+1
+
 2
 
 § 31. ) 4. Ersatz der Unterschrift
@@ -342,24 +367,10 @@ Unterzeichnung nicht gleichzeitig erfolgen. Solange nicht alle unterschrieben ha
 Kann ein Beteiligter nicht unterzeichnen, so hat er sein Handzeichen
 beizusetzen.
 2
-Ist er auch dazu nicht imstande, so ist dies vom Notar festzuhalten (§ 13
-EG ZGB).
-
-________________
-1
-
-)
-)
-
-2
-
-6
-
-§ 30 Fassung vom 27. November 1979; GS 88, 258.
-§ 31 Fassung vom 27. November 1979.
-
-129.11
+Ist er auch dazu nicht imstande, so ist dies vom Notar festzuhalten
+(§ 13 EG ZGB).
 § 32. 5. Mitwirkung Tauber
+1
 Ist eine der mitwirkenden Personen taub, so dass sie die Verlesung der
 Urkunde nicht vernehmen kann, so hat sie die Urkunde selbst durchzulesen und auf derselben sowohl diesen Umstand als auch die Zustimmung
 zum Inhalt der Urkunde durch ihre Unterschrift zu bezeugen.
@@ -371,8 +382,6 @@ durch ihre Unterschrift zu bezeugen hat.
 Der Sachverständige hat durch seine Unterschrift zu bezeugen, dass er
 den Inhalt der Urkunde der betreffenden Partei gewissenhaft zur Kenntnis
 gebracht habe und dass er von ihr verstanden worden sei.
-1
-
 § 33. 6. Mitwirkung Stummer
 Eine Person, die zwar die Verlesung vernehmen kann, aber infolge
 Stummheit oder aus andern Gründen nicht imstande ist, ihre Zustimmung
@@ -388,6 +397,21 @@ handlungsfähige Dritte vertreten lassen.
 2
 Der Vertreter hat eine schriftliche, auf Verlangen des Notars beglaubigte
 Vollmacht beizubringen (§ 14 EG ZGB).
+
+________________
+1
+
+)
+)
+
+2
+
+§ 30 Fassung vom 27. November 1979; GS 88, 258.
+§ 31 Fassung vom 27. November 1979.
+
+7
+
+129.11
 § 36. VI. Abschluss der Beurkundung
 1
 Wenn die Urkunde von allen Beteiligten unterzeichnet ist, setzt die Urkundsperson nebst Ort und Datum ihre Unterschrift bei (§ 17 EG ZGB). Der
@@ -408,10 +432,6 @@ sie persönlich als die seine bezeichnet oder wenn sonstwie die Echtheit
 ausser Zweifel steht (§ 29 EG ZGB).
 2
 Dies gilt auch für die Beglaubigung eines Handzeichens.
-
-7
-
-129.11
 bis 1
 
 § 37 . ) 2. Eidesstattliche Erklärungen
@@ -437,21 +457,6 @@ den Person, der Kinder und der Eltern (§ 27 EG ZGB). )
 Die Sicherung des Datums auf einer Privaturkunde geschieht durch eine
 vom Notar auf die Urkunde zu setzende Bescheinigung, wann und durch
 wen sie ihm vorgelegt worden sei.
-§ 41. III. Feststellung von Zuständen und Vorgängen
-1
-Zustände und Vorgänge darf der Notar nur aufgrund der von ihm gemachten Wahrnehmungen beurkunden.
-2
-Er hat eine genaue Beschreibung des Zustandes oder Vorganges, wie er
-ihn wahrgenommen hat, abzufassen und dabei zu erwähnen, durch wen
-er zur Feststellung aufgefordert wurde.
-§ 42. IV. Beurkundung von Vereinsbeschlüssen
-Zur Beurkundung von Vereinsbeschlüssen hat der Notar an der Versammlung persönlich anwesend zu sein und ein Protokoll über die gefassten
-Beschlüsse zu führen. Dieses hat sich zu beziehen auf Ort und Zeit der
-Versammlung sowie auf das Zustandekommen jedes einzelnen Beschlusses.
-Auf Verlangen der Antragsteller müssen auch gefallene Anträge ausdrücklich im Protokoll erwähnt werden. Das Protokoll ist durch den Vorsitzenden und den Schriftführer der Versammlung sowie durch den Notar zu
-unterzeichnen.
-§ 43. V. Beurkundung von Bürgschaften
-Für die Beurkundung von Bürgschaften gelten die besonderen Vorschriften des Einführungsgesetzes zum Zivilgesetzbuch.
 
 ________________
 1
@@ -469,6 +474,23 @@ bis
 § 39 Buchstabe b Fassung vom 23. Oktober 2006.
 
 129.11
+§ 41. III. Feststellung von Zuständen und Vorgängen
+Zustände und Vorgänge darf der Notar nur aufgrund der von ihm gemachten Wahrnehmungen beurkunden.
+2
+Er hat eine genaue Beschreibung des Zustandes oder Vorganges, wie er
+ihn wahrgenommen hat, abzufassen und dabei zu erwähnen, durch wen
+er zur Feststellung aufgefordert wurde.
+1
+
+§ 42. IV. Beurkundung von Vereinsbeschlüssen
+Zur Beurkundung von Vereinsbeschlüssen hat der Notar an der Versammlung persönlich anwesend zu sein und ein Protokoll über die gefassten
+Beschlüsse zu führen. Dieses hat sich zu beziehen auf Ort und Zeit der
+Versammlung sowie auf das Zustandekommen jedes einzelnen Beschlusses.
+Auf Verlangen der Antragsteller müssen auch gefallene Anträge ausdrücklich im Protokoll erwähnt werden. Das Protokoll ist durch den Vorsitzenden und den Schriftführer der Versammlung sowie durch den Notar zu
+unterzeichnen.
+§ 43. V. Beurkundung von Bürgschaften
+Für die Beurkundung von Bürgschaften gelten die besonderen Vorschriften des Einführungsgesetzes zum Zivilgesetzbuch.
+
 E. Aufbewahrung und Registrierung der
 Urkunden
 § 44.
@@ -489,6 +511,10 @@ angemessenen Zeiträumen einbinden zu lassen (§ 18 EG ZGB).
 3
 Beglaubigungen von Unterschriften und Handzeichen sowie von Abschriften und die Beurkundungen nach §§ 37, 38 und 40 dieser Verordnung muss der Notar nicht in das Originalurkunden-Protokoll aufnehmen.
 Er muss sie auch nicht in ein Register eintragen.
+
+9
+
+129.11
 § 45. 2. Verfügungen von Todes wegen
 1
 Die Originale der Verfügungen von Todes wegen sind gesondert aufzubewahren. Hierüber ist eine besondere Kontrolle zu führen. Dem zuständigen Amtschreiber am Wohnsitz des Erblassers ist eine Mitteilung des
@@ -510,23 +536,12 @@ Die Abschrift kann in einem Schreibmaschinen-Durchschlag bestehen.
 3
 Solange die Abschriften nicht gebunden sind, hat der Notar dafür zu
 sorgen, dass sie nummernweise aufbewahrt werden.
-
-________________
-1
-
-)
-
-SR 220.
-
-9
-
-129.11
 § 47. II. Einsichtnahme
 1
 Wer ein berechtigtes Interesse glaubhaft macht, kann beim Notar die
 Originalurkunde einsehen, soweit sie nicht ihrer Natur und Zweckbestimmung nach geheimzuhalten ist.
 2
-Bei Verweigerung der Einsichtnahme ist die Beschwerde an das Oberge1
+Bei Verweigerung der Einsichtnahme ist die Beschwerde an das Oberge2
 richt ) zulässig (§ 21 EG ZGB).
 § 48. III. Herausgabe
 1
@@ -542,11 +557,25 @@ Auf der Originalurkunde ist nebst dem Zeitpunkt der Ablieferung zu
 vermerken, für wen die Ausfertigung errichtet wurde.
 3
 Bei Verweigerung der Herausgabe ist die Beschwerde an das JustizDepartement zulässig (§ 21 EG ZGB).
+________________
+1
+
+)
+)
+
+2
+
+10
+
+SR 220.
+Bei Verweigerung durch das Justiz-Departement ist es das Verwaltungsgericht,
+vgl. § 49 GO. – Verweigert ein privater Notar die Einsichtnahme, so ist die Beschwerde an die Aufsichtsbehörde, das Justiz-Departement, zu richten. Die Verfügung des Justiz-Departementes kann an das Verwaltungsgericht weitergezogen werden.
+
+129.11
 § 50.
 
 V. Registrierung
 1. Allgemeines Register
-1
 Der Notar hat alle Originalurkunden, die von ihm nach dieser Verordnung geordnet aufbewahrt werden müssen, sofort nach der Errichtung in
 ein Register einzutragen.
 2
@@ -556,6 +585,8 @@ b) Name, Wohnort und Heimat der an der Beurkundung beteiligten Parteien;
 c) Bezeichnung des Beurkundungsgegenstandes;
 d) Datum der Beurkundung;
 e) Datum der Herausgabe der Ausfertigung.
+1
+
 § 51.
 
 2. Spezielle Register
@@ -570,17 +601,6 @@ b) Name, Wohnort und Heimat des Testators;
 c) Datum und Urkunde;
 d) Datum der Mitteilung an den zuständigen Amtschreiber;
 e) Datum der Aushändigung der Abschrift an den Testator;
-________________
-1
-
-)
-
-10
-
-Bei Verweigerung durch das Justiz-Departement ist es das Verwaltungsgericht,
-vgl. § 49 GO. – Verweigert ein privater Notar die Einsichtnahme, so ist die Beschwerde an die Aufsichtsbehörde, das Justiz-Departement, zu richten. Die Verfügung des Justiz-Departementes kann an das Verwaltungsgericht weitergezogen werden.
-
-129.11
 f) Datum der Zustellung der Abschrift an den zuständigen Amtschreiber
 oder der Aushändigung des Originals an den Testator;
 g) Vermerk über Einband des Originals nach dem Tode des Testators.
@@ -599,6 +619,17 @@ e) Schuld- oder Kreditsumme und Höchsthaftung;
 f) Zustimmung des Ehegatten oder des eingetragenen Partners. )
 3
 Jede Eintragung ist für sich abzuschliessen und vom Notar zu unterzeichnen (§§ 349 und 350 EG ZGB).
+
+________________
+1
+
+)
+
+§ 52 Absatz 2 Buchstabe f Fassung vom 23. Oktober 2006.
+
+11
+
+129.11
 § 53. c) Register der Wechselproteste
 1
 Die beurkundeten Wechselproteste sind in einem besonderen Register zu
@@ -619,28 +650,13 @@ Der Notar ist berechtigt, für seine Bemühungen eine Entschädigung und
 den vollen Ersatz der gehabten Auslagen zu verlangen. Er kann vor Ausübung des Auftrages einen angemessenen Kostenvorschuss verlangen.
 2
 Die Höhe der vom Notar zu beziehenden Gebühren wird durch einen
-2
+1
 vom Regierungsrat zu genehmigenden Gebührentarif bestimmt. )
 3
 Für Bemühungen, die im Gebührentarif nicht vorgesehen sind, berechnet
 der Notar eine Entschädigung, wobei der Arbeitsaufwand, die Bedeutung
 der Urkunde und die ökonomische Lage des Klienten berücksichtigt werden können.
-________________
-1
-
-)
-)
-
 2
-
-§ 52 Absatz 2 Buchstabe f Fassung vom 23. Oktober 2006.
-Der Notariatsgebührentarif ist heute vom Kantonsrat zu erlassen, vgl. § 371 EG
-ZGB.
-
-11
-
-129.11
-1
 
 §§ 56. - 58. ... )
 
@@ -652,6 +668,23 @@ für die Beobachtung der gesetzlichen Formen unter der gleichen zivilrechtlichen
 Staates.
 2
 Für den Schaden, den ein nicht im Staatsdienst stehender Notar verursacht, haftet der Staat nicht (§ 9 EG ZGB).
+
+________________
+1
+
+)
+
+2
+
+)
+
+12
+
+Der Notariatsgebührentarif ist heute vom Kantonsrat zu erlassen, vgl. § 371 EG
+ZGB.
+§§ 56-58 aufgehoben durch § 337 Absatz 2 Buchstabe a ZPO. Für die Beurteilung von Moderationsbegehren ist die Anwaltskammer zuständig.
+
+129.11
 § 60. II. Disziplinarische Verantwortlichkeit
 1
 Verletzt ein Notar die ihm obliegenden Pflichten oder verstösst er gegen
@@ -663,7 +696,7 @@ a) Verweis;
 b) Busse bis 1000 Franken;
 c) Einstellung im Beruf bis zu einem Jahr;
 d) Entzug der Berufsbewilligung.
-2
+1
 
 § 61. ) III. Sicherheit
 1
@@ -680,33 +713,38 @@ d) der Versicherungsschutz besteht für Schäden, die während der Dauer
 der Berufsausübung verursacht werden, auch wenn sie erst nach deren
 Beendigung bekannt und angemeldet werden;
 e) der Versicherer verpflichtet sich, das Aussetzen oder Aufhören des
-Versicherungsschutzes dem Justiz-Departement mitzuteilen.
+2
+Versicherungsschutzes der Staatskanzlei ) mitzuteilen.
 3
 
 § 62. ... )
+
+H. Aufsicht
+§ 63. I. Aufsichtsbehörden
+Aufsichtsbehörde über sämtliche im Kanton Solothurn praktizierenden
+4
+Notare ist der Regierungsrat. Er übt die Aufsicht durch die Staatskanzlei )
+aus.
+
 ________________
 1
 
 )
-
+)
+)
+4
+)
 2
-
-)
-)
-
 3
 
-12
-
-§§ 56-58 aufgehoben durch § 337 Absatz 2 Buchstabe a ZPO. Für die Beurteilung von Moderationsbegehren ist die Anwaltskammer zuständig.
 § 61 Fassung vom 12. Februar 1991; GS 92, 38.
+Neue Zuständigkeit vom 28. September 2010.
 § 62 aufgehoben am 12. Februar 1991.
+Neue Zuständigkeit vom 28. September 2010.
+
+13
 
 129.11
-H. Aufsicht
-§ 63. I. Aufsichtsbehörden
-Aufsichtsbehörde über sämtliche im Kanton Solothurn praktizierenden
-Notare ist der Regierungsrat. Er übt die Aufsicht durch das JustizDepartement aus.
 § 64. II. Kompetenzen des Regierungsrates
 Dem Regierungsrat obliegt:
 a) der Entzug der Bewilligung zur Berufsausübung als administrative
@@ -718,31 +756,63 @@ c) Beschlussfassung über Beschwerden.
 Jeder Beteiligte oder Dritte, der sich über die Art und Weise der Berufsausübung durch einen Notar zu beklagen hat, kann gegen ihn beim Regierungsrat Beschwerde führen.
 2
 Die Beschwerde ist schriftlich und unter Beifügung der in Händen des
-Beschwerdeführers befindlichen Belege beim Justiz-Departement einzureichen.
+1
+Beschwerdeführers befindlichen Belege bei der Staatskanzlei ) einzureichen.
+2
+
 § 66.
 
-IV. Kompetenzen des Justiz-Departementes
+IV. Kompetenzen der Staatskanzlei )
 1. Allgemeines
-Dem Justiz-Departement obliegt die Vorbereitung aller das Notariat betreffenden Geschäfte. Das Justiz-Departement stellt an den Regierungsrat
-die erforderlichen Anträge.
-§ 67. 2. Aufsichtsführung
-Das Justiz-Departement hat in allen ihm zur Kenntnis gelangenden Fällen,
-in denen gegen einen Notar administrativ oder disziplinarisch vorgegangen werden muss, im Auftrag des Regierungsrates einzuschreiten, indem
-es für die Untersuchung der Sache, Beseitigung der vorhandenen Übelstände und gegebenenfalls für disziplinarische Massnahmen sorgt.
+3
+Der Staatskanzlei ) obliegt die Vorbereitung aller das Notariat betreffen4
+den Geschäfte. Die Staatskanzlei ) stellt an den Regierungsrat die erforderlichen Anträge.
+5
+
+§ 67. ) 2. Aufsichtsführung
+Die Staatskanzlei hat in allen ihr zur Kenntnis gelangenden Fällen, in denen gegen einen Notar administrativ oder disziplinarisch vorgegangen
+werden muss, im Auftrag des Regierungsrates einzuschreiten, indem sie
+für die Untersuchung der Sache, Beseitigung der vorhandenen Übelstände
+und gegebenenfalls für disziplinarische Massnahmen sorgt.
 § 68. 3. Inspektionen
-1
 Die durch den Regierungsrat angeordneten Inspektionen sollen periodisch alle 6 Jahre erfolgen. Sie haben sich nicht auf die Buchführung zu
 erstrecken.
 2
 Der Notar ist über den Zeitpunkt der Inspektion zu orientieren.
 3
 Die Inspektionskosten gehen zulasten des Staates.
+1
+
 § 69. 4. Inspektionsbericht
-Über die Inspektion ist dem Justiz-Departement zuhanden des Regierungsrates ein vollständiger Bericht im Doppel auszuhändigen.
+6
+Über die Inspektion ist der Staatskanzlei ) zuhanden des Regierungsrates
+ein vollständiger Bericht im Doppel auszuhändigen.
 § 70. 5. Geheimhaltungspflicht
 Die Inspektionsorgane sind verpflichtet, über ihre Wahrnehmungen
 strengste Verschwiegenheit zu wahren.
-13
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+14
+
+Neue Zuständigkeit vom 28. September 2010.
+Neue Zuständigkeit vom 28. September 2010.
+Neue Zuständigkeit vom 28. September 2010.
+Neue Zuständigkeit vom 28. September 2010.
+§ 67 Fassung vom 28. September 2010.
+Neue Zuständigkeit vom 28. September 2010.
 
 129.11
 I. Übergangs- und Schlussbestimmungen
@@ -778,11 +848,12 @@ ________________
 
 2
 
-14
-
 § 71 Fassung vom 12. Februar 1991; GS 92, 38.
 Inkrafttreten am 6. November 1959.
 Inkrafttreten der Änderungen vom:
 - 27. November 1979 am 1. Januar 1980;
 - 12. Februar 1991 am 1. Mai 1991;
-- 23. Oktober 2006 am 1. Januar 2007.
+- 23. Oktober 2006 am 1. Januar 2007;
+- 28. September 2010 am 1. Januar 2011.
+
+15
