@@ -1,177 +1,114 @@
 ---
 jurisdiction: "SG"
 number: "962.13"
-title: "Haftrichterordnung"
+title: "Verordnung über das Zwangsmassnahmengericht"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/79056/de"
+version: "2011-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/962.13/versions/884/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15900"
-format: "pdf"
+format: "lexwork"
 ---
 
 962.13
 
-Haftrichterordnung
-vom 16. Juni 20001
+Verordnung<br>über das Zwangsmassnahmengericht
+
+vom 18.11.2010 (Stand 01.01.2011)
+
 Das Kantonsgericht des Kantons St.Gallen
+
 erlässt
-gestützt auf Art. 15 Abs. 2 des Strafprozessgesetzes vom 1. Juli 1999 2
-als Ordnung:
 
-I. Allgemeines
-Geltungsbereich
-Art. 1.
-1
-Diese Ordnung regelt den Einsatz der Haftrichter.
-2
-Die Bestimmungen der Gerichtsordnung 3 gelten, soweit diese Ordnung
-keine besondere Regelung trifft.
+gestützt auf Art. 15 Abs. 3 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 2010[^1]
 
-II. Organisation
-Zuständigkeit
-Art. 2.4
-1 Haftrichter ist ein vom Kantonsgericht bezeichnetes Mitglied eines
-Kreisgerichtes im örtlichen Zuständigkeitsbereich des regionalen
-Untersuchungsamtes.
-2 Er bleibt örtlich zuständig, wenn die Untersuchung vom Kantonalen
-Untersuchungsamt geführt wird.
-Stellvertretung
-Art. 3.
-1 Die Haftrichter vertreten sich gegenseitig.
-2 Sie ordnen die Stellvertretung untereinander derart, dass jeder Haftrichter
-einen anderen vertritt und von einem dritten vertreten wird.
-Bereitschaftsdienst
-Art. 4.
-1 Die Haftrichter leisten in einem festen Turnus Bereitschaftsdienst.
-2 Dieser beginnt am Freitag oder an dem einem Ruhetag vorangehenden Tag
-um 8 Uhr und endet am letzten arbeitsfreien Tag um 18 Uhr.
-3 Der Haftrichter mit Bereitschaftsdienst entscheidet über Anträge auf
-Anordnung der Untersuchungshaft, die in dieser Zeit von den
-Untersuchungsrichtern im Kanton gestellt werden.
-Geschäftskontrolle
-Art. 5.
-1 Der Haftrichter erfasst die bei ihm eingehenden Fälle in seiner
-Geschäftskontrolle, auch wenn er als Stellvertreter handelt.
-Information
-Art. 6.
-1 Die Strafverfolgungsbehörden werden informiert über:
-a) die Regelung der Stellvertretung und des Bereitschaftsdienstes;
-b) die Verhinderung des ordentlich zuständigen Haftrichters.
+als Verordnung:[^2]
 
-III. Verfahren
-Grundsatz
-Art. 7.
-1 Das Verfahren vor dem Haftrichter richtet sich nach den Bestimmungen des
-Strafprozessgesetzes5.
-2 Für die Verhandlung vor dem Haftrichter und die Verfügung über die
-Untersuchungshaft werden die Bestimmungen des Strafprozessgesetzes über
-die Gerichtsverhandlung6 und das Urteil 7 sachgemäss angewendet.
-Voranzeige
-Art. 8.
+# (1.) I. Allgemeine Bestimmung
 
-1 Der Untersuchungsrichter orientiert den Haftrichter über die Einbringung
+###### Art. 1 Geltungsbereich
 
-des Angeschuldigten mit einer Ausfertigung des Festnahmebefehls.
+<sup>1</sup> Dieser Erlass regelt:
 
-Einvernahme
-Art. 9.
-1 Der Untersuchungsrichter gibt dem Angeschuldigten soweit möglich
-während einer Einvernahme Gelegenheit, sich zu einem voraussichtlichen
-Antrag auf Anordnung der Untersuchungshaft zu äussern, und fragt ihn, ob er
-eine Verhandlung verlangt.
-Antrag
-Art. 10.
-1 Der Antrag auf Anordnung der Untersuchungshaft enthält:
-a) die Angaben zur Person des Angeschuldigten und zum Unterbringungsort;
-b) den Hinweis auf den Beizug eines Verteidigers oder eines Übersetzers;
-c) die entscheidenden Verdachtsmomente und die Haftgründe.
-2
-Der Untersuchungsrichter erklärt, ob eine Verhandlung verlangt wird und
-ob er daran teilnimmt.
-Akten
-Art. 11.
-1 Der Untersuchungsrichter reicht mit dem Antrag die Protokolle über die
-Einvernahmen des Angeschuldigten und jene Akten ein, auf die er sich zur
-Begründung stützt oder die für die Beurteilung wesentlich sind.
-Stellungnahme des Angeschuldigten
-Art. 12.
-1 Der Haftrichter gibt dem Angeschuldigten Gelegenheit, zum Antrag des
-Untersuchungsrichters schriftlich Stellung zu nehmen, wenn keine
-Verhandlung vorgesehen ist und das rechtliche Gehör nicht schon in einer
-Einvernahme vor dem Untersuchungsrichter hinreichend gewährt wurde.
-Verhandlungstermin
-Art. 13.
-1
-Der Haftrichter legt Zeitpunkt und Ort der Verhandlung fest und lädt die
-Beteiligten in geeigneter Weise vor.
-Zuführung des Angeschuldigten
-Art. 14.
-1
-Der Haftrichter lässt den Angeschuldigten in der Regel zur Verhandlung
-zuführen.
-Videokonferenz
-Art. 15.
-1
-Die Verhandlung kann in der Form einer Videokonferenz durchgeführt
-werden.
-2 Der Haftrichter bestimmt, welche Beteiligten in welchen Räumen an der
-Verhandlung teilnehmen.
-Verhandlungsordnung
-Art. 16.
-1
-Der Haftrichter gibt dem Untersuchungsrichter und dem Angeschuldigten
-oder seinem Verteidiger Gelegenheit zu je einem Vortrag.
-2
-Er kann den Angeschuldigten zu den Haftgründen und den persönlichen
-Verhältnissen befragen. Der Untersuchungsrichter und der Verteidiger können
-Ergänzungsfragen stellen.
-Protokoll
-Art. 17.
-1
-Das Verhandlungsprotokoll ist Teil der Entscheidbegründung.
-Mitteilung des Rechtsspruchs
-Art. 18.
-1 Der Rechtsspruch wird in der Regel mündlich eröffnet, wenn eine
-Verhandlung stattgefunden hat.
-2
-Im Übrigen wird der Rechtsspruch in geeigneter Form mitgeteilt.
-Zustellung der Verfügung
-Art. 19.
-1
-Die schriftlich begründete Verfügung wird in der Regel innert einer Woche
-zugestellt.
-2
-Sie enthält:
+- a) Organisation und Zuständigkeit des Zwangsmassnahmengerichtes;
+- b) den Einsatz der Zwangsmassnahmenrichterinnen und -richter.
 
-a) den Namen des Haftrichters und den Tag des Entscheids;
-b) die Bezeichnung der Beteiligten und ihre Anträge;
-c) eine kurze Begründung mit den angewendeten Gesetzesbestimmungen;
-d) den Rechtsspruch;
-e) die Unterschrift des Richters.
+# (2.) II. Organisation und Zuständigkeit
 
-Kosten
-Art. 20.
-1 Die Gerichts- und Verteidigungskosten können festgesetzt und bei der
-Hauptsache gelassen werden, wenn die Verlegung vom Ausgang des
-Strafverfahrens abhängt.
+###### Art. 2 Zwangsmassnahmengerichte a) Bestand
 
-IV. Schlussbestimmug
-Vollzugsbeginn
-Art. 21.
-1 Diese Ordnung wird ab 1. Juli 2000 angewendet.
-Im Namen des Kantonsgerichtes,
-Der Präsident:
-lic. iur. Rolf Vetterli
-Der Generalsekretär:
-Fürsprecher Michael Balmelli
+<sup>1</sup> Der Bestand der regionalen Zwangsmassnahmengerichte richtet sich nach dem Bestand und der örtlichen Zuständigkeit der regionalen Untersuchungsämter.[^3]
 
-1 Art. 8 bis 11 erlassen im Einvernehmen mit der Konferenz der
-Staatsanwälte; im Amtsblatt veröffentlicht am 26. Juni 2000, ABl 2000,
-1652; in Vollzug ab 1. Juli 2000. Geändert durch Nachtrag vom 4. April
-2003, nGS 38-80.
-2 sGS 962.1.
-3 sGS 941.21.
-4 Fassung gemäss Nachtrag.
-5 Art. 123 ff. StP, sGS 962.1.
-6 Art. 204 ff. StP, sGS 962.1.
-7 Art. 217 ff. StP, sGS 962.1.
+<sup>2</sup> Das kantonale Zwangsmassnahmengericht besteht am Kreisgericht Toggenburg.
+
+###### Art. 3 b) Aufgaben
+
+<sup>1</sup> Die regionalen Zwangsmassnahmengerichte sind für die Anordnung und die Verlängerung von Untersuchungs- und Sicherheitshaft sowie die damit zusammenhängenden Anordnungen zuständig.
+
+<sup>2</sup> Das kantonale Zwangsmassnahmengericht nimmt die übrigen Aufgaben wahr, die dem Zwangsmassnahmengericht übertragen sind.
+
+###### Art. 4 Zwangsmassnahmenrichterinnen und -richter
+
+<sup>1</sup> Zwangsmassnahmenrichterinnen und -richter sind die vom Kantonsgericht bezeichneten hauptamtlichen oder festangestellten Mitglieder des Kreisgerichtes.
+
+<sup>2</sup> Sie können Amtshandlungen im gesamten Kantonsgebiet vornehmen.
+
+<sup>3</sup> Die Richterinnen und Richter der regionalen Zwangsmassnahmengerichte vertreten sich gegenseitig, ebenso die Richterinnen und Richter des kantonalen Zwangsmassnahmengerichtes.
+
+###### Art. 5 Bereitschaftsdienst
+
+<sup>1</sup> Die regionalen Zwangsmassnahmengerichte ordnen den Bereitschaftsdienst.
+
+<sup>2</sup> Der Bereitschaftsdienst an den regionalen Zwangsmassnahmengerichten beginnt am Freitag oder an dem einem Ruhetag vorangehenden Tag um 8 Uhr und endet am letzten arbeitsfreien Tag um 18 Uhr.
+
+<sup>3</sup> Die Zwangsmassnahmenrichterinnen und -richter mit Bereitschaftsdienst entscheiden über die Anträge auf Anordnung der Untersuchungs- und Sicherheitshaft, die während des Bereitschaftsdienstes gestellt werden.
+
+###### Art. 6 Information der Staatsanwaltschaft
+
+<sup>1</sup> Die Zwangsmassnahmengerichte informieren die Staatsanwaltschaft über die Regelung der Stellvertretung und des Bereitschaftsdienstes.
+
+# (3.) III. Verfahren
+
+###### Art. 7 Grundsatz
+
+<sup>1</sup> Das Verfahren vor dem Zwangsmassnahmengericht richtet sich nach den massgebenden Bestimmungen des Bundes- und des kantonalen Rechts.[^4]
+
+###### Art. 8 Voranzeige und zusätzliche Abklärungen
+
+<sup>1</sup> Die Staatsanwaltschaft leitet die ihr zugegangene Information über eine erfolgte Festnahme unverzüglich an das zuständige Zwangsmassnahmengericht weiter, wenn ein Antrag auf Untersuchungshaft in Frage kommt.
+
+<sup>2</sup> Sie klärt bei der Befragung der beschuldigten Person ab[^5], ob diese ausdrücklich auf eine Verhandlung verzichtet.
+
+###### Art. 9 Kosten
+
+<sup>1</sup> Die Gerichts- und Verteidigungskosten können festgesetzt und bei der Hauptsache belassen werden, wenn die Verlegung vom Ausgang des Strafverfahrens abhängt.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 10 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Haftrichterordnung vom 16. Juni 2000[^6] wird aufgehoben.
+
+###### Art. 11 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2011 angewendet.
+
+nGS 46–47
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 46–47 | 18.11.2010 | 01.01.2011 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 18.11.2010 | 01.01.2011 | Erlass | Grunderlass | 46–47 |
+
+[^1]: sGS 962.1.
+[^2]: Im Amtsblatt veröffentlicht am 27. Dezember 2010, ABl 2010, 4071 ff.; in Vollzug ab 1. Januar 2011.
+[^3]: Art. 1 Abs. 2 StPV, sGS 962.11.
+[^4]: Vgl. Schweizerische Strafprozessordnung, SR 312.0; Schweizerische Jugendstrafprozessordnung, SR 312.1; Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung, sGS 962.1; Gerichtsgesetz vom 2. April 1987, sGS 941.1; Gerichtsordnung vom 9. Dezember 2010, sGS 941.21.
+[^5]: Art. 224 Abs. 1 der Schweizerischen Strafprozessordnung, SR 312.0.
+[^6]: nGS 35–45 (sGS 962.13).
