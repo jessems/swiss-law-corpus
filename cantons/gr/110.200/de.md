@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/50597/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ B vom 27. Mai 2008, 67; GRP 2008/2009, 69; am 1. Januar 2009 in Kraft getreten.
 am 1. Januar 2009 in Kraft getreten.
 5) Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 49; GRP 2008/2009, 76;
 am 1. Januar 2009 in Kraft getreten.
-1.01.2010
+1.07.2011
 
 1
 
@@ -71,7 +71,7 @@ Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 Sils i.D., Trans 1) und Tumegl/Tomils 2);
 Kreis Rheinwald mit den Gemeinden Hinterrhein, Medels i.Rh. 3),
 Nufenen, Splügen 4) und Sufers;
-Kreis Schams mit den Gemeinden Andeer 5), Ausserferrera 6), CastiWergenstein, Clugin 7), Donath 8), Innerferrera 9), Lohn, Mathon, Patzen-Fardün 10), Pignia 11), Rongellen und Zillis-Reischen;
+Kreis Schams mit den Gemeinden Andeer 5), Ausserferrera 6), CastiWergenstein, Clugin 7), Donath 8), Innerferrera 9), Lohn, Mathon, PatPatzen-Fardün 10), Pignia 11), Rongellen und Zillis-Reischen;
 
 1) Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils verei-
 
@@ -104,7 +104,7 @@ Dezember 2008; B vom 19. August 2008, 533; GRP 2008/2009, 424; am 1. Januar 2009
 
 2
 
-1.01.2010
+1.07.2011
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
@@ -127,6 +127,7 @@ VI.
 
 Kreis Thusis mit den Gemeinden Cazis 1), Flerden, Masein,
 Portein 2), Präz 3), Sarn 4), Tartar 5), Thusis, Tschappina und Urmein.
+Urmein.
 
 Bezirk Imboden umfassend:
 Kreis Rhäzüns mit den Gemeinden Bonaduz, Domat/Ems und Rhäzüns;
@@ -169,7 +170,7 @@ Kraft getreten.
 8) Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember
 2007; B vom 14. August 2007, 383; GRP 2007/2008, 344; am 1. Januar 2008 in
 Kraft getreten.
-1.01.2010
+1.07.2011
 
 3
 
@@ -229,7 +230,7 @@ vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
 
 4
 
-1.01.2010
+1.07.2011
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
@@ -243,7 +244,6 @@ X.
 4.
 5.
 6.
-7.
 
 110.200
 
@@ -258,8 +258,7 @@ Kreis Klosters mit der Gemeinde Klosters-Serneus;
 Kreis Küblis mit den Gemeinden Conters i.P., Küblis und Saas i.P.;
 Kreis Luzein mit den Gemeinden Luzein, St. Antönien 9) und St.
 Antönien-Ascharina 10);
-Kreis Schiers mit den Gemeinden Grüsch und Schiers;
-Kreis Seewis mit den Gemeinden Fanas, Seewis 11) und Valzeina.
+Kreis Schiers mit den Gemeinden Grüsch 11) und Schiers;
 
 1) Churwalden, Malix und Parpan zur Gemeinde Churwalden vereinigt; GRB vom
 
@@ -268,7 +267,8 @@ Kreis Seewis mit den Gemeinden Fanas, Seewis 11) und Valzeina.
 8. Dezember 2008; B vom 23. Juni 2009, 165; GRP 2009/2010, 269; am 1. Januar 2010 in Kraft getreten.
 3) Churwalden, Malix und Parpan zur Gemeinde Churwalden vereinigt; GRB vom
 8. Dezember 2008; B vom 23. Juni 2009, 165; GRP 2009/2010, 269; am 1. Januar 2010 in Kraft getreten.
-4) Praden und Tschiertschen zur Gemeinde Tschiertschen-Praden vereinigt; GRB
+4)
+Praden und Tschiertschen zur Gemeinde Tschiertschen-Praden vereinigt; GRB
 vom 9. Dezember 2008; B vom 9. September 2008, 681; GRP 2008/2009, 430;
 am 1. Januar 2009 in Kraft getreten.
 5) Praden und Tschiertschen zur Gemeinde Tschiertschen-Praden vereinigt; GRB
@@ -284,14 +284,18 @@ B vom 27. Mai 2008, 67; GRP 2008/2009, 69; am 1. Januar 2009 in Kraft getreten.
 GRB vom 1. September 2006; B vom 30. Mai 2006, 331; GRP 2006/2007, 272
 10) St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt;
 GRB vom 1. September 2006; B vom 30. Mai 2006, 331; GRP 2006/2007, 272
-11) Seewis im Prättigau
-1.01.2010
+11) Grüsch, Fanas und Valzeina zur Gemeinde Grüsch vereinigt; GRB vom 7.
+Dezember 2011; B vom 24. August 2010, 401; GRP 2010/2011, 372; am 1.
+Januar 2011 in Kraft getreten
+1.07.2011
 
 5
 
 110.200
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
+
+7.
 
 XI.
 1.
@@ -303,62 +307,71 @@ XI.
 
 Änderungen
 
-Bezirkshauptort
+Kreis Seewis mit den Gemeinden Fanas 1), Seewis 2) und Valzeina 3).
+Valzeina 3).
 
 Bezirk Surselva umfassend:
 Kreis Disentis mit den Gemeinden Breil/Brigels, Disentis/Mustér,
 Medel (Lucmagn), Schlans, Sumvitg, Tujetsch und Trun;
-Kreis Ilanz mit den Gemeinden Castrisch, Falera, Flond 1), Ilanz,
+Kreis Ilanz mit den Gemeinden Castrisch, Falera, Flond 4), Ilanz,
 Laax, Ladir, Luven, Pitasch, Riein, Ruschein, Sagogn, Schluein,
 Schnaus, Sevgein, Valendas und Versam;
-Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 2), Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin, Surcasti 3), Surcuolm 4),
-Tersnaus 5), Uors-Peiden 6), Vals, Vignogn, Vella und Vrin;
+Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 5), Cumbel, DuDuvin, Degen, Lumbrein, Morissen, St. Martin, Surcasti 6),
+Surcuolm 7), Tersnaus 8), Uors-Peiden 9), Vals, Vignogn, Vella und
+Vrin;
 Kreis Ruis mit den Gemeinden Andiast, Obersaxen, Pigniu, Rueun,
 Siat und Waltensburg/Vuorz;
 Kreis Safien mit den Gemeinden Safien und Tenna.
 
 Art. 2
-Die Vorschriften des kantonalen Gemeindegesetzes 7) über die Eingemeindung und über die Festsetzung und Änderung von Gemeindegrenzen
+1
+Die Vorschriften des kantonalen Gemeindegesetzes 10) über die Eingemeindung und über die Festsetzung und Änderung von Gemeindegrenzen
 finden sinngemäss auf die zum gleichen Bezirk gehörenden Kreise Anwendung.
-2
-Die Festsetzung und Änderung von Gemeinde- und Kreisgrenzen gilt
-ohne weiteres auch für den Bezirk.
-3
-Änderungen im Bestand der Bezirke können nur durch Revision dieses
-Gesetzes erfolgen.
-1
+1) Grüsch, Fanas und Valzeina zur Gemeinde Grüsch vereinigt; GRB vom 7.
 
-Art. 3
-1
-Die Bezirke sind befugt, ihren Hauptort mittels Volksabstimmung zu bezeichnen. Wenn mindestens 10 Prozent aller Bezirksgemeinden es verlangen, muss eine Volksabstimmung durchgeführt werden.
-1) Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
-
-2008; B vom 19. August 2008, 547; GRP 2008/2009, 426; am 1. Januar 2009 in
-Kraft getreten.
-2) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
-GRB vom 27. November 2001; B vom 11. September 2001, 407; GRP
-2001/2002, 434
-3) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
-siehe FN zu Camuns
+Dezember 2011; B vom 24. August 2010, 401; GRP 2010/2011, 372; am 1.
+Januar 2011 in Kraft getreten
+2) Seewis im Prättigau
+3) Grüsch, Fanas und Valzeina zur Gemeinde Grüsch vereinigt; GRB vom 7.
+Dezember 2011; B vom 24. August 2010, 401; GRP 2010/2011, 372; am 1.
+Januar 2011 in Kraft getreten
 4) Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
 2008; B vom 19. August 2008, 547; GRP 2008/2009, 426; am 1. Januar 2009 in
 Kraft getreten.
 5) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
-siehe FN zu Camuns
+GRB vom 27. November 2001; B vom 11. September 2001, 407; GRP
+2001/2002, 434
 6) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
 siehe FN zu Camuns
-7) BR 175.050
+7) Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
+2008; B vom 19. August 2008, 547; GRP 2008/2009, 426; am 1. Januar 2009 in
+Kraft getreten.
+8) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
+siehe FN zu Camuns
+9) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
+siehe FN zu Camuns
+10) BR 175.050
 
 6
 
-1.01.2010
+1.07.2011
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
 110.200
 
+Die Festsetzung und Änderung von Gemeinde- und Kreisgrenzen gilt
+ohne weiteres auch für den Bezirk.
+3
+Änderungen im Bestand der Bezirke können nur durch Revision dieses
+Gesetzes erfolgen.
 2
 
+Art. 3
+1
+Die Bezirke sind befugt, ihren Hauptort mittels Volksabstimmung zu be- Bezirkshauptort
+zeichnen. Wenn mindestens 10 Prozent aller Bezirksgemeinden es verlangen, muss eine Volksabstimmung durchgeführt werden.
+2
 Das Gesamtgericht legt fest, in welcher Gemeinde die Verwaltung des
 Bezirksgerichtes geführt wird.
 3
@@ -372,6 +385,6 @@ vom 1. April 1851 1) aufgehoben.
 
 1) aRB 17 und Änderungen gemäss Sachwortregister BR
 
-1.01.2010
+1.07.2011
 
 7
