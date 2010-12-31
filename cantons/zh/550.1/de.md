@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2009-09-30"
-source: "https://zh.odat.ch/cc/550.1-067.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/550.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,7 +30,7 @@ Dieses Gesetz umschreibt die Aufgaben der Polizei und die Art und Weise ihrer Er
 
 <sup>1</sup> Dieses Gesetz gilt für die Kantonspolizei und die kommunalen Polizeien (Stadt- und Gemeindepolizeien).
 
-<sup>2</sup> Für die polizeiliche Tätigkeit im Rahmen der Strafverfolgung gelten nur die Bestimmungen des 3., 5. und 8. Abschnitts. Im Übrigen richtet sich diese polizeiliche Tätigkeit namentlich nach den Bestimmungen des Gerichtsverfassungsgesetzes[^4] und der Strafprozessordnung[^5].
+<sup>2</sup> Für die polizeiliche Tätgkeit im Rahmen der Strafverfolgung gelten nur die Bestimmungen des 3., 5. und 8. Abschnitts. Im Übrigen richtet sich diese polizeiliche Tätigkeit namentlich nach den Bestimmungen der Strafprozessordnung[^4] und des GOG[^5].[^6]
 
 <sup>3</sup> Für Private, die Sicherheitsaufgaben wahrnehmen, gelten nur die Bestimmungen des 6. Abschnitts dieses Gesetzes.
 
@@ -72,7 +72,7 @@ Die Polizei kann ausnahmsweise vorsorgliche Massnahmen zum Schutz privater Recht
 
 <sup>2</sup> Sie achtet die verfassungsmässigen Rechte und die Menschenwürde der Einzelnen.
 
-<sup>3</sup> Erfüllt die Polizei ihre Amts- und Berufspflicht, wie es das Gesetz gebietet oder erlaubt, verhält sie sich rechtmässig, auch wenn die Tat nach dem Strafgesetzbuch[^6] oder einem andern Gesetz mit Strafe bedroht ist.
+<sup>3</sup> Erfüllt die Polizei ihre Amts- und Berufspflicht, wie es das Gesetz gebietet oder erlaubt, verhält sie sich rechtmässig, auch wenn die Tat nach dem Strafgesetzbuch[^7] oder einem andern Gesetz mit Strafe bedroht ist.
 
 ###### § 9 Polizeiliche Generalklausel
 
@@ -181,7 +181,7 @@ Wenn es zur Erfüllung polizeilicher Aufgaben notwendig ist, darf die Polizei pr
 
 ###### § 22 Erkennungsdienstliche Massnahmen
 
-<sup>1</sup> Die Polizei darf erkennungsdienstliche Massnahmen im Sinne der Strafprozessordnung vornehmen, wenn die Feststellung der Identität einer Person
+<sup>1</sup> Die Polizei darf erkennungsdienstliche Massnahmen im Sinne der Strafprozessordnung[^4] vornehmen, wenn die Feststellung der Identität einer Person
 
 - a. zur Erfüllung polizeilicher Aufgaben notwendig ist und
 - b. mit anderen auf Polizeidienststellen vorhandenen Mitteln nicht oder nur mit erheblichen Schwierigkeiten erfolgen kann.
@@ -198,7 +198,7 @@ Die Polizei darf eine Person ohne Beachtung besonderer Formen und Fristen, jedoc
 
 <sup>1</sup> Die Polizei darf eine Person ohne die Beachtung besonderer Formvorschriften zu Sachverhalten befragen, wenn dies für die Erfüllung polizeilicher Aufgaben notwendig ist.
 
-<sup>2</sup> Sobald ein Verdacht auf eine strafbare Handlung besteht, gelten für die Befragung die Regeln der Strafprozessordnung[^5].
+<sup>2</sup> Sobald ein Verdacht auf eine strafbare Handlung besteht, gelten für die Befragung die Regeln der Strafprozessordnung[^4].
 
 ## D. Polizeilicher Gewahrsam
 
@@ -221,11 +221,11 @@ Die Polizei darf eine Person in Gewahrsam nehmen, wenn
 
 <sup>4</sup> Die Person muss mit den sie bewachenden Personen Kontakt aufnehmen können, wenn sie Hilfe benötigt.
 
-###### § 27 Dauer
+###### § 27[^6] Dauer, gerichtliche Überprüfung
 
-<sup>1</sup> Der Gewahrsam dauert bis zum Wegfall seines Grundes, längstens jedoch 24 Stunden.
+<sup>1</sup> Der Gewahrsam dauert bis zum Wegfall seines Grundes, längstens jedoch 24 Stunden. Die Rechtmässigkeit des Gewahrsams wird auf Gesuch der betroffenen Person durch die Haftrichterin oder den Haftrichter überprüft. Dem Begehren kommt keine aufschiebende Wirkung zu.
 
-<sup>2</sup> Ist im Hinblick auf die Zuführung an eine für weitere Massnahmen zuständige Stelle ein Gewahrsam von mehr als 24 Stunden notwendig, so stellt die Polizei innert 24 Stunden ab Beginn des Gewahrsams der Haftrichterin oder dem Haftrichter einen begründeten Antrag auf Verlängerung. Für das Verfahren sind die Bestimmungen des Gerichtsverfassungsgesetzes[^4] und der Strafprozessordnung[^5] über die Haftanordnung sinngemäss anwendbar.
+<sup>2</sup> Ist im Hinblick auf die Zuführung an eine für weitere Massnahmen zuständige Stelle ein Gewahrsam von mehr als 24 Stunden notwendig, so stellt die Polizei innert 24 Stunden ab Beginn des Gewahrsams der Haftrichterin oder dem Haftrichter einen begründeten Antrag auf Verlängerung. Für das Verfahren sind die Bestimmungen der Strafprozessordnung[^4] sinngemäss anwendbar.
 
 ## E. Vor-, Zu- und Rückführung
 
@@ -246,7 +246,7 @@ Auf Ersuchen der zuständigen Stelle führt die Polizei eine Person dieser Stell
 
 ###### § 30 Transporte
 
-Der Transport von in Gewahrsam genommenen, festgenommenen oder gefangenen Personen erfolgt durch die Polizei. Vorbehalten bleibt § 5 Abs. 2 des Polizeiorganisationsgesetzes (POG) vom 29. November 2004[^7].
+Der Transport von in Gewahrsam genommenen, festgenommenen oder gefangenen Personen erfolgt durch die Polizei. Vorbehalten bleibt § 5 Abs. 2 des Polizeiorganisationsgesetzes (POG) vom 29. November 2004[^8].
 
 ###### § 31 Rückführung von ausreisepflichtigen Personen
 
@@ -274,11 +274,11 @@ Die Polizei darf eine Person von einem Ort wegweisen oder für längstens 24 Stu
 
 <sup>1</sup> Widersetzt sich eine Person der angeordneten Wegweisung oder Fernhaltung, darf die Polizei sie zu einer Polizeidienststelle bringen und ihr dort mittels Verfügung verbieten, den betreffenden Ort zu betreten.
 
-<sup>2</sup> In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, darf die Polizei das Verbot unter Androhung der Straffolgen von Art. 292 StGB[^6] für höchstens 14 Tage verfügen.
+<sup>2</sup> In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, darf die Polizei das Verbot unter Androhung der Straffolgen von Art. 292 StGB[^7] für höchstens 14 Tage verfügen.
 
 <sup>3</sup> Die Verfügung legt die Dauer und den räumlichen Geltungsbereich der Massnahme fest.
 
-<sup>4</sup> In Fällen von Abs. 2 kann die Verfügung innert fünf Tagen nach ihrer Mitteilung beim Haftrichter angefochten werden. Dem Lauf der Rechtsmittelfrist und der Einreichung des Rechtsmittels kommen keine aufschiebende Wirkung zu. Im Übrigen gelten für das Verfahren sinngemäss die Bestimmungen des Gewaltschutzgesetzes vom 19. Juni 2006[^8]. \* Aufgehoben durch Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009.
+<sup>4</sup> In Fällen von Abs. 2 kann die Verfügung innert fünf Tagen nach ihrer Mitteilung beim Haftrichter angefochten werden. Dem Lauf der Rechtsmittelfrist und der Einreichung des Rechtsmittels kommen keine aufschiebende Wirkung zu. Im Übrigen gelten für das Verfahren sinngemäss die Bestimmungen des Gewaltschutzgesetzes vom 19. Juni 2006[^9]. \* Aufgehoben durch Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009.
 
 ## G. Durchsuchung
 
@@ -426,11 +426,11 @@ Die Polizei darf Tiere sowie Fahrzeuge und andere Gegenstände von einem Ort fer
 
 ###### § 48 Rechtsschutz und Schadenersatz
 
-<sup>1</sup> Die Gemeinden schützen die Angehörigen und Hilfskräfte ihrer Polizeien im Sinne von § 32 des Personalgesetzes vom 27. September 1998[^9].
+<sup>1</sup> Die Gemeinden schützen die Angehörigen und Hilfskräfte ihrer Polizeien im Sinne von § 32 des Personalgesetzes vom 27. September 1998[^10].
 
-<sup>2</sup> Erleiden Angehörige oder Hilfskräfte einer kommunalen Polizei im Zusammenhang mit der Dienstausübung einen Schaden, so stehen ihnen wenigstens jene Rechtsansprüche zu, über welche die Angehörigen und Hilfskräfte der Kantonspolizei gemäss § 42 lit. b des Personalgesetzes[^9] verfügen.
+<sup>2</sup> Erleiden Angehörige oder Hilfskräfte einer kommunalen Polizei im Zusammenhang mit der Dienstausübung einen Schaden, so stehen ihnen wenigstens jene Rechtsansprüche zu, über welche die Angehörigen und Hilfskräfte der Kantonspolizei gemäss § 42 lit. b des Personalgesetzes[^10] verfügen.
 
-<sup>3</sup> Hat die amtliche Tätigkeit zu ausserkantonalen Einsätzen entsandter kantonaler oder kommunaler Angehöriger der Polizei oder Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss § 28 des Haftungsgesetzes vom 14. September 1969[^10] wie bei Einsätzen im Kanton Zürich schadlos gehalten.
+<sup>3</sup> Hat die amtliche Tätigkeit zu ausserkantonalen Einsätzen entsandter kantonaler oder kommunaler Angehöriger der Polizei oder Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss § 28 des Haftungsgesetzes vom 14. September 1969[^11] wie bei Einsätzen im Kanton Zürich schadlos gehalten.
 
 # 6. Abschnitt: Gefahrenabwehr durch Private
 
@@ -462,11 +462,11 @@ Private Alarmanlagen, mit denen die Polizei direkt alarmiert werden kann, bedür
 
 ###### § 51 Grundsatz
 
-Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^11].
+Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^12].
 
 ###### § 52 Datenbearbeitung
 
-<sup>1</sup> Die Datenbearbeitung und der Betrieb von Datenbearbeitungssystemen erfolgen gemäss § 34 POG[^7].
+<sup>1</sup> Die Datenbearbeitung und der Betrieb von Datenbearbeitungssystemen erfolgen gemäss § 34 POG[^8].
 
 <sup>2</sup> Die Polizei kann besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeiten, soweit es zur Erfüllung ihrer Aufgaben unentbehrlich ist.
 
@@ -495,7 +495,7 @@ Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes
 
 ###### § 55 Grundsatz
 
-Die Haftung richtet sich nach den Bestimmungen des Haftungsgesetzes[^10].
+Die Haftung richtet sich nach den Bestimmungen des Haftungsgesetzes[^11].
 
 ###### § 56 Schädigung aus rechtmässiger Tätigkeit
 
@@ -540,23 +540,25 @@ Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten vom 14. September 1969[^10]: . . .<sup>12</sup>
-- b. Das Polizeiorganisationsgesetz vom 29. November 2004[^7]: . . .<sup>12</sup>
+- a. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten vom 14. September 1969[^11]: . . .[^13]
+- b. Das Polizeiorganisationsgesetz vom 29. November 2004[^8]: . . .[^13]
 - c. Die
 
 # Strafprozessordnung
 
-vom 4. Mai 1919[^5]: . . .<sup>12</sup>
+vom 4. Mai 1919[^14]: . . .[^13]
 
 [^1]: OS 64, 324.
 [^2]: Inkrafttreten: 1. Juli 2009.
 [^3]: ABl 2006, 856.
-[^4]: LS 211.1.
-[^5]: LS 321.
-[^6]: SR 311.0.
-[^7]: LS 551.1.
-[^8]: LS 351.
-[^9]: LS 177.10.
-[^10]: LS 170.1; heute: Haftungsgesetz.
-[^11]: LS 170.4.
-[^12]: Text siehe OS 64, 324.
+[^4]: SR 312.0.
+[^5]: LS 211.1.
+[^6]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^7]: SR 311.0.
+[^8]: LS 551.1.
+[^9]: LS 351.
+[^10]: LS 177.10.
+[^11]: LS 170.1; heute: Haftungsgesetz.
+[^12]: LS 170.4.
+[^13]: Text siehe OS 64, 324.
+[^14]: Aufgehoben.
