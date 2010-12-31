@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/112098/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/112104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ GS 412.11
 2)
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2011 – 13
 
 412.111
 2
@@ -150,7 +150,7 @@ Fassung gemäss Änderung vom 23. Nov. 1999 (GS 26, 483); in Kraft am 1. Aug. 20
 2)
 
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2011 – 13
 
 412.111
 2
@@ -239,7 +239,7 @@ g) die operative Führung der Schule.
 Fassung gemäss Änderung vom 8. Juli 2008 (GS 29, 849); in Kraft am 1. Aug. 2008.
 
 5
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2011 – 13
 
 412.111
 2
@@ -297,8 +297,8 @@ Sonderschulung 1)
 § 111)
 Verfahren
 1
-Die Zuweisung zu einer Sonderschulung richtet sich nach Anhang I, die
-Zuweisung von Kindern zu Massnahmen der Frühförderung nach Anhang II.
+Die Zuweisung zu einer Sonderschulung richtet sich nach Anhang I,
+die Zuweisung von Kindern zu Massnahmen der Frühförderung nach Anhang II.
 2
 Bei einer Sonderschulung im Zusammenhang mit medizinischen, sozialfürsorgerischen oder jugendstrafrechtlichen Massnahmen beantragt die abklärende Stelle bei der Direktion für Bildung und Kultur den Kantonsbeitrag
 an das Schulgeld.
@@ -312,22 +312,24 @@ Die Kantons- und Gemeindebeiträge werden in Form von Pauschalen
 gewährt. Die Höhe der Pauschalen und der Zahlungsmodus werden in den
 Leistungsvereinbarungen geregelt. Die Pauschale wird erstmalig vom Regierungsrat festgelegt. Die Direktion für Bildung und Kultur stellt den Gemeinden deren Anteil in Rechnung.
 2
-Die Eltern haben pro Kalenderjahr an das Kostgeld einen Beitrag von
-Fr. 2700. – bei internem bzw. Fr. 1000. – bei externem Schulbesuch sowie
-anfällige Nebenkosten zu zahlen. Dieser wird von den Schulen in der Regel
-quartalsweise direkt den Eltern in Rechnung gestellt. Bei Ein- oder Austritten
-während des Schuljahres reduziert sich der Kostgeldbeitrag anteilsmässig.
-3
-Erfolgt die Zuweisung in eine Sonderschule direkt durch die Erziehungsberechtigten, jedoch ohne Entscheid durch die Gemeinde und ohne
-kantonalen Finanzierungsentscheid, entfällt der Kantonsbeitrag.
+Die Eltern haben pro Kalenderjahr an das Kostgeld einen Beitrag
+von Fr. 2700. – bei internem bzw. Fr. 1000. – bei externem Schulbesuch
+sowie anfällige Nebenkosten zu zahlen. Dieser wird von den Schulen in der
+Regel quartalsweise direkt den Eltern in Rechnung gestellt. Bei Ein- oder
+Austritten während des Schuljahres reduziert sich der Kostgeldbeitrag anteilsmässig.
+
 1)
 
 Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
 
 7
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2011 – 13
 
 412.111
+3
+Erfolgt die Zuweisung in eine Sonderschule direkt durch die Erziehungsberechtigten, jedoch ohne Entscheid durch die Gemeinde und ohne
+kantonalen Finanzierungsentscheid, entfällt der Kantonsbeitrag.
+
 § 11ter 1)
 Zuständige Instanzen
 1
@@ -337,15 +339,7 @@ Einrichtungen IVSE2) Kostenübernahmegarantien beantragt und Vergütungen
 beansprucht werden können. Die Aufnahme einer Schule in eine entsprechende Liste setzt voraus, dass die Schulen einen pädagogisch, therapeutisch
 und wirtschaftlich einwandfreien Betrieb gewährleisten.
 2
-Die kantonale Verbindungsstelle hat im Sinne von Art. 11 der IVSE
-folgende Aufgaben. Sie
-a) holt die Kostenübernahmegarantien ein;
-b) bearbeitet Gesuche um Kostenübernahmegarantien;
-c) koordiniert die Informationen und die Geschäftsbearbeitung mit den Verwaltungen sowie den Einrichtungen und deren Vertretungen innerhalb des
-Kantons;
-d) koordiniert die Information und die Geschäftsbearbeitung mit den Verbindungsstellen anderer Vereinbarungskantone;
-e) führt ein Register über die erteilten Kostenübernahmegarantien;
-f) nimmt an den Sitzungen der Regionalkonferenz teil.
+…3)
 3
 Die Finanzkontrolle hat folgende Aufgaben. Sie
 a) prüft, ob die zugerischen Schulen im Sinne von Art. 33 der IVSE über eine
@@ -361,19 +355,21 @@ A. Schularzt-Dienst
 § 12
 Organisation
 1
-Für jede Gemeinde ist vom Gemeinderat ein Schularzt zu bezeichnen,
-der die gemeindlichen Kindergärten und Schulen ärztlich zu betreuen hat.
+Für jede Gemeinde ist vom Gemeinderat ein Schularzt zu bezeichnen, der die gemeindlichen Kindergärten und Schulen ärztlich zu betreuen
+hat.
+2
+Der Schularzt koordiniert seine Tätigkeit mit dem Rektorat. Fachtechnischer Vorgesetzter ist der Kantonsarzt.
+
+Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
+BGS 861.52
+3)
+Aufgehoben durch § 32 SEV vom 16. Nov. 2010 (GS 30, 691); in Kraft am 1. Jan. 2011.
 1)
 2)
 
 8
 
-Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
-BGS 861.52
-
 412.111
-2
-Der Schularzt koordiniert seine Tätigkeit mit dem Rektorat. Fachtechnischer Vorgesetzter ist der Kantonsarzt.
 3
 Er untersteht der amtlichen Schweigepflicht. Die Wahrung des ärztlichen Berufsgeheimnisses bleibt in jedem Fall vorbehalten.
 4
@@ -407,12 +403,13 @@ Diese Schulen bezeichnen ihren Schularzt unter Mitteilung an die Gesundheitsdire
 3
 Der Schularzt erstattet jährlich dem Kantonsarzt zuhanden der Direktion
 für Bildung und Kultur einen Tätigkeitsbericht.1)
+
 1)
 
 Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
 
 9
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2011 – 13
 
 412.111
 B. Schulzahnarzt-Dienst
@@ -436,7 +433,7 @@ Die Gemeinden leisten Beiträge, unter Berücksichtigung der finanziellen
 Verhältnisse der Erziehungsberechtigten, für konservierende Behandlungen
 bis zum Abschluss des 9. Schuljahres und für kieferorthopädische Fälle bis
 längstens zwei Jahre nach Abschluss der obligatorischen Schulzeit.
-§ 17 …3)
+§ 173)
 5. Abschnitt
 
 Kantonale Schuldienste
@@ -495,7 +492,7 @@ Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 20
 Aufgehoben durch Änderung vom 21. Aug. 2007.
 
 11
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2011 – 13
 
 412.111
 § 21
@@ -582,7 +579,7 @@ Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 20
 BGS 411.2
 
 13
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2011 – 13
 
 412.111
 2
@@ -666,7 +663,7 @@ BGS 171.1
 Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
 
 15
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2011 – 13
 
 412.111
 8. Abschnitt
@@ -749,7 +746,7 @@ Fassung gemäss Änderung vom 15. Mai 2007 (GS 29, 199); in Kraft am 26. Mai 200
 BGS 412.117
 
 17
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2011 – 13
 
 412.111
 3
@@ -841,7 +838,7 @@ GS 21, 151
 2)
 
 19
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2011 – 13
 
 412.111
 § 40
@@ -857,175 +854,143 @@ Diese Verordnung tritt auf den 1. August 1992 in Kraft.
 
 412.111
 Anhang I
-4
-Verfahren
-bei der Zuweisung von Kindern und Jugendlichen
+
+Gemeindliche Schule
+
+Verfahren bei der Zuweisung von Kindern und Jugendlichen
 zu einer Sonderschulung
-Beobachtungen im Unterricht,
-Gespräche - Lehrperson stellt
-Antrag an Rektorin/Rektor
 
-Rektorin / Rektor
+Verfahren bei der Zuweisung
+von Kindern und Jugendlichen
+zu einer Sonderschulung
 
-ja
-
-Unterricht in
-gemeindl. Schule
-ist möglich?
-
-Rektorin/Rektor entscheidet über
-Weiterleitung an SPD
+Förderung im Rahmen
+der gemeindl. Schule
 
 nein
 
-Schulpsychologischer Dienst
-(SPD)
+Lehrperson stellt Antrag
+auf Abklärung an
+Rektorin / Rektor
 
+Die Möglichkeiten der gemeindl.
+Schule scheinen ausgeschöpft zu sein
+
+Rektorin/Rektor entscheidet über die Weiterleitung
+
+Abklärung nötig?
+
+Rektorin / Rektor
+fällt einen
+Zuweisungsentscheid
+
+nein
+ja
+
+Beschwerdefähiger
+Entscheid an Erziehungsberechtigte, Kopie an SfS,
+SPD und Sonderschule
+Bei negativem Mitfinanzierungsentscheid
+übernimmt die Gemeinde
+100 % der Kosten
+
+ja
 Abklärung: Beurteilung des
-besonderen Bildungsbedarf
+besonderen Bildungsbedarfs
+
+SPD
+
 Gesamtbeurteilung unter
 Einbezug der Beteiligten
 
-nein
-bei medizinischer
-Indikation
-(z.B. APD-KJ)
-bei sozialer Indikation
-(Sozialdienst)
-
-Antrag auf
-Mitfinanzierung via
-Rektorin/Rektor
-
 Sonderschulung
-ist notwendig?
-
-Mitteilung an Rektorin/Rektor
-
-ja
-
-Stelle für Sonderpädagogik (SfS)
-
-bei jugendstrafrechtlicher
-Indikation (Jugendanwaltschaft)
-nein
-
-Kanton
-finanziert die
-Sonderschulung
-mit?
-
-SPD stellt Antrag zuhanden der
-Stelle für Sonderpädagogik:
-
-Schulungsform
-
-Durchführungsstelle
-
-Beginn und Dauer
-
-Stellungnahme
-Erziehungsberechtigte,
-Rektorin/Rektor
-Finanzierungsentscheid gemäss
-Leistungsvereinbarung
-Mitteilung an Rektorin/Rektor
-Kopie an Erziehungsberechtigte,
-SPD und Durchführungsstelle
-
-ja
-Die Rektorin/der Rektor entscheidet über die definitive
-Zuweisung. Bei positivem Finanzierungsentscheid
-übernimmt der Kanton 50% der anfallenden Kosten
-Bei negativem Finanzierungsentscheid übernimmt die
-Gemeinde 100% der anfallenden Kosten.
+notwendig?
 
 nein
 
-Zuweisung
-in Sonderschule?
-
-Mitteilung an die Erziehungsberechtigten
-Beschwerdemöglichkeit
-Kopie an SfS, SPD und IVSE
-
 ja
+
+SfS
+
+Antrag SPD
+Schulungsform, Durchführungsstelle,
+Beginn & Dauer, Stellungnahme Erziehungsberechtigte und Rektorin / Rektor
 
 Sonderschule
 
+Beschwerdefähiger
+Entscheid an Rektorin /
+Rektor, Kopie an SPD
+
+Mitfinanzierungsentscheid
+
 nein
-
-Verlängerung
-aus Sicht Soschu
-notwendig?
-
-Sonderschulung gemäss Antrag
-und Finanzierungsmodalität
-
-bei 'ja': Prozess startet erneut bei
-Rektorin/ Rektor
-bei 'nein': Mitteilung an Rektorin /
-Rektor
 
 ja
 
+Sonderschulung
+
 21
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2011 – 13
 
 412.111
 Anhang II
+
+Umfeld des Kindes
+
 Verfahren bei der Zuweisung zu einer Massnahme
 im Frühbereich
+
+Verfahren bei der Zuweisung
+von Kindern zu einer verstärkten
+Massnahme im Frühbereich
+
 Beobachtungen im Alltag durch die
 Erziehungsberechtigten, Kinderarzt,
 Spielgruppenleiterin, usw.
 
-Anmeldung beim HPD Zug durch
-die Erziehungsberechtigten
+Anmeldung
+beim HPD durch die
+Erziehungsberechtigten
 
-Abklärung durch den HPD Zug
+nein
 
-Abklärung: Beurteilung des besonderen Förderbedarfs
-bei Bedarf logopädische Abklärung
-Gesamtbeurteilung unter Einbezug
-der Erziehungsberechtigten
+ja
 
-Massnahme
-ist notwendig?
+HPD
 
-Kurze HFE (bis 6 Monate) ohne Antrag
+Gesamtbeurteilung
+unter Einbezug der
+Erziehungsberechtigten
 
-längerfristige
-Massnahme
-
-Stelle für Sonderpädagogik (SfS)
-
-Entscheid
-
-HPD stellt Antrag zuhanden der
-Stelle für Sonderpädagogik:
-
-Art der Förderung:
-Früherziehung
-Logopädie
-
-Beginn und Dauer
-
-Stellungnahme Erziehungsberechtigte
-
-Mitteilung an die Erziehungsberechtigten
-Kopie an HPD Zug
+Abklärung: Beurteilung des besonderen
+Förderbedarfs
+Bei Bedarf logopäd. Abklärung
 
 Durchführung der Massnahme
-
-Verlängerung
-aus Sicht HPD
+Verstärkte
+Massnahme ist
 notwendig?
+
+nein
+
+ja
+
+SfS
+
+Antrag HPD
+• Art der Förderung: heilpädagogische
+• Früherziehung oder Logopädie
+• Beginn & Dauer
+• Stellungnahme Erziehungsberechtigte
+
+Beschwerdefähiger
+Entscheid an Erziehungsberechtigte; Kopie an HPD
+
+Finanzierungsentscheid
 
 ja
 
 22
 
-bei 'ja' Antrag auf Verlängerung
-an Stelle für Sonderpädagogik
-bei 'nein': Abschluss der Massnahme
+nein
