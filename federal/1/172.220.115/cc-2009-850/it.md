@@ -4,8 +4,8 @@ sr: "172.220.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/850"
 title: "Regolamento della Commissione della Cassa PUBLICA del 6 novembre 2009 sul personale della Cassa pensioni della Confederazione PUBLICA (Regolamento del personale di PUBLICA)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione PUBLICA
 172.220.115
 
 (Regolamento del personale di PUBLICA)
-del 6 novembre 2009 (Stato 1° gennaio 2010)
+del 6 novembre 2009 (Stato 1° gennaio 2011)
 Approvato dal Consiglio federale il 16 dicembre 2009
 
 La Commissione della Cassa PUBLICA,
@@ -147,7 +147,7 @@ persona svolge un colloquio con le due parti e decide entro 14 giorni.
 
 2
 
-Regolamento del personale di PUBLICA
+R del personale di PUBLICA
 
 Art. 6
 
@@ -280,12 +280,12 @@ impiego.
 
 4
 
-Non pubblicato nella RU (vedi FF 2009 7995). Il regolamento di previdenza è ottenibile
-presso PUBLICA; il testo è disponibile su Internet all’indirizzo www.publica.ch.
+Non pubblicato nella RU (vedi FF 2009 7995). Il R di previdenza è ottenibile presso
+PUBLICA; il testo è disponibile su Internet all’indirizzo www.publica.ch.
 
 172.220.115
 
-Regolamento del personale di PUBLICA
+R del personale di PUBLICA
 
 6 Non è versata alcuna indennità a persone che:
 
@@ -426,7 +426,7 @@ nuovamente stabilita.
 
 6
 
-Regolamento del personale di PUBLICA
+R del personale di PUBLICA
 
 Art. 15
 
@@ -566,7 +566,7 @@ pagamento dello stipendio.
 
 8
 
-Regolamento del personale di PUBLICA
+R del personale di PUBLICA
 
 Art. 21
 
@@ -699,10 +699,10 @@ PUBLICA11.
 10
 
 RS 172.222.1
-Non pubblicato nella RU (vedi FF 2009 7995). Il regolamento di previdenza è ottenibile
-presso PUBLICA; il testo è disponibile su Internet all’indirizzo www.publica.ch.
+Non pubblicato nella RU (vedi FF 2009 7995). Il R di previdenza è ottenibile presso
+PUBLICA; il testo è disponibile su Internet all’indirizzo www.publica.ch.
 
-Regolamento del personale di PUBLICA
+R del personale di PUBLICA
 
 Art. 26
 
@@ -832,7 +832,7 @@ degli interessi aziendali.
 
 12
 
-Regolamento del personale di PUBLICA
+R del personale di PUBLICA
 
 Art. 35
 
@@ -967,7 +967,7 @@ all’articolo 21 della legge del 19 giugno 199212 sulla protezione dei dati (LP
 
 RS 235.1
 
-Regolamento del personale di PUBLICA
+R del personale di PUBLICA
 
 172.220.115
 
@@ -1114,7 +1114,7 @@ qualora non possano essere evitati.
 
 16
 
-Regolamento del personale di PUBLICA
+R del personale di PUBLICA
 
 172.220.115
 
@@ -1223,13 +1223,40 @@ Segreto professionale, d’affari e di ufficio
 
 I collaboratori sono tenuti al segreto professionale, al segreto d’affari e al segreto di
 ufficio. Essi hanno l’obbligo di tacere in merito a tutto ciò di cui vengono a conoscenza nell’esercizio della loro attività. Tale obbligo sussiste anche dopo la cessazione del rapporto di lavoro.
+Art. 50a16
+
+Indipendenza
+
+I collaboratori devono ricusarsi quando adottano una decisione o quando partecipano
+a un processo decisionale che riguarda:
+a.
+
+lo statuto giuridico di un datore di lavoro da cui hanno ricevuto o accettato
+un’offerta di lavoro attuale; oppure
+
+b.
+
+una parte rappresentata da una persona che negli ultimi due anni ha operato
+presso PUBLICA.
+
 Art. 51
 
 Sicurezza informatica
 
 I collaboratori sono obbligati a rispettare le disposizioni sulla sicurezza informatica
 emanate dalla Direzione.
+16
+
+18
+
+Introdotto dal n. I del R della Commissione della Cassa PUBLICA del 26 ago. 2010,
+approvato dal CF il 24 nov. 2010 ed in vigore dal 1° gen. 2011 (RU 2010 5987).
+
+R del personale di PUBLICA
+
 Art. 52
+
+172.220.115
 
 Testimonianze nell’ambito di procedure
 
@@ -1239,8 +1266,6 @@ intorno a constatazioni attinenti ai loro compiti, fatte in virtù di questi ult
 nell’esercizio delle loro funzioni, solo con un’autorizzazione scritta.
 2 La competenza per l’autorizzazione spetta:
 
-18
-
 a.
 
 alla Commissione della Cassa per i membri della Direzione;
@@ -1248,10 +1273,6 @@ alla Commissione della Cassa per i membri della Direzione;
 b.
 
 alla Direzione per gli altri collaboratori.
-
-Regolamento del personale di PUBLICA
-
-172.220.115
 
 Sezione 11: Responsabilità dei collaboratori
 Art. 53
@@ -1296,8 +1317,19 @@ Art. 54
 Responsabilità patrimoniale
 
 La responsabilità patrimoniale per danni di PUBLICA e dei suoi collaboratori è
-disciplinata dalla legge sulla responsabilità del 14 marzo 195816 e dall’articolo 52
-della legge federale del 25 giugno 198217 sulla previdenza professionale per la
+disciplinata dalla legge sulla responsabilità del 14 marzo 195817 e dall’articolo 52
+
+17
+
+RS 170.32
+
+19
+
+172.220.115
+
+Personale federale
+
+della legge federale del 25 giugno 198218 sulla previdenza professionale per la
 vecchiaia, i superstiti e l’invalidità.
 Art. 55
 
@@ -1306,18 +1338,6 @@ Responsabilità penale
 Se una violazione degli obblighi in materia di diritto del lavoro adempie in pari
 tempo la fattispecie di un reato secondo il diritto penale federale o cantonale,
 l’autorità competente di cui all’articolo 7 trasmette gli atti con i verbali degli interrogatori al Ministero pubblico della Confederazione.
-
-16
-17
-
-RS 170.32
-RS 831.40
-
-19
-
-172.220.115
-
-Personale federale
 
 Sezione 12: Partecipazione e collaborazione con le parti sociali
 Art. 56
@@ -1364,6 +1384,16 @@ confronti di PUBLICA. Esse sono consultate prima di modificare il presente regol
 
 con i rappresentanti delle associazioni del personale federale.
 
+18
+
+20
+
+RS 831.40
+
+R del personale di PUBLICA
+
+172.220.115
+
 Sezione 13: Amministrazione della giustizia
 Art. 58
 
@@ -1373,22 +1403,11 @@ Tutela giurisdizionale e procedura
 
 interne di ricorso designate dalla Commissione della Cassa conformemente
 all’articolo 11 capoverso 2 lettera h della legge su PUBLICA del 20 dicembre
-200618.
+200619.
 2 Le decisioni di ricorso dell’autorità interna di ricorso possono essere impugnate
 
 mediante ricorso al Tribunale amministrativo federale.
-
-18
-
-20
-
-RS 172.222.1
-
-Regolamento del personale di PUBLICA
-
 Art. 59
-
-172.220.115
 
 Prescrizione
 
@@ -1435,6 +1454,10 @@ Art. 61
 Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° gennaio 2010.
+
+19
+
+RS 172.222.1
 
 21
 
@@ -1560,7 +1583,7 @@ superiore
 
 172.220.115
 
-Regolamento del personale di PUBLICA
+R del personale di PUBLICA
 
 Allegato 2
 (art. 18 cpv. 2)
