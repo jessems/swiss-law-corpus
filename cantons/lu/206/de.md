@@ -3,85 +3,19 @@ jurisdiction: "LU"
 number: "206"
 title: "Verordnung über das Vormundschaftswesen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/56061/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10561"
 format: "pdf"
 ---
 
-SRLNummer
-Titel
-
-206
-Verordnung über das Vormundschaftswesen
-
-Abkürzung
-Datum
-
-25. September 2001
-
-Inkrafttreten
-
-1. Januar 2002
-
-Fundstelle
-
-G 2001 451
-
-Änderungen
-Rechtstext
-
-Tabelle (22KB)
-
-HTML PDF (136KB)
-
-Tabelle der Änderungen der Verordnung über das Vormundschaftswesen vom 25. September 2001
-(G 2001 451)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-11. 11. 03
-
-—
-
-G 2003 352
-
-§§ 27, 28
-§ 28a
-
-geändert
-eingefügt
-
-1
-
-SRL Nr. 206
+Nr. 206
 Verordnung
 über das Vormundschaftswesen
-vom 25. September 2001*
+vom 25. September 2001 * (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 8 Absatz 3 und 98 Absatz 2f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 20001,
+gestützt auf die §§ 8 Absatz 3 und 98 Absatz 2f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 1,
 auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 beschliesst:
 
@@ -89,12 +23,12 @@ I. Allgemeine Bestimmungen
 §1
 
 Begriffe
-Betroffene Personen sind Personen, für die Massnahmen nach § 7 Absatz 2 angeordnet
-werden.
+
 1
 
+Betroffene Personen sind Personen, für die Massnahmen nach § 7 Absatz 2 angeordnet
+werden.
 2
-
 Betreuungspersonen sind Personen, die bei Massnahmen nach § 7 Absatz 2 ein vormundschaftliches Amt ausüben.
 
 §2
@@ -103,10 +37,10 @@ Betreuungspersonen sind Personen, die bei Massnahmen nach § 7 Absatz 2 ein vorm
 
 1
 
-Für die Aufnahme eines öffentlichen Inventars nach Artikel 398 Absatz 3 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)2 gelten die Vorschriften
+Für die Aufnahme eines öffentlichen Inventars nach Artikel 398 Absatz 3 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) 2 gelten die Vorschriften
 über das öffentliche Inventar im Erbrecht sinngemäss (Art. 581 ff. ZGB und §§ 74 ff.
 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November
-2000, EGZGB3).
+2000, EGZGB 3).
 
 * G 2001 451
 1
@@ -121,6 +55,7 @@ SRL Nr. 200. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Nr. 206
 
 2
+
 Anstelle der Teilungsbehörde oder der Erbschaftsverwalterin oder des Erbschaftsverwalters erstellt die Betreuungsperson zusammen mit einer Vertreterin oder einem Vertreter der Vormundschaftsbehörde das öffentliche Inventar.
 
 §3
@@ -138,6 +73,7 @@ Abs. 2 ZGB),
 d. die Führung eines Verzeichnisses der vormundschaftlichen Massnahmen (§ 7),
 e. die Zustimmung betreffend die Umwandlung bestehender Anlagen (§ 22 Abs. 3).
 2
+
 Entscheide der Dienststelle der Gemeindeverwaltung gelten bezüglich des Rechtsschutzes als Entscheide der Vormundschaftsbehörde (§ 42 EGZGB).
 
 II. Aufgaben der Aufsichtsbehörde
@@ -176,7 +112,7 @@ Die Vormundschaftsbehörde nimmt die Rechnung und den Bericht zu ihren Akten.
 
 2
 Die Aufbewahrung der Akten durch die Vormundschaftsbehörde richtet sich nach den
-Bestimmungen über die Gemeindearchive4.
+Bestimmungen über die Gemeindearchive 4.
 
 §7
 
@@ -187,6 +123,7 @@ Führung eines Verzeichnisses
 Die Vormundschaftsbehörde führt ein Verzeichnis über die vormundschaftlichen
 Massnahmen.
 2
+
 In das Verzeichnis sind aufzunehmen:
 a. Massnahmen für Unmündige:
 – Unmündigkeitsvormundschaft (Art. 368 ZGB),
@@ -263,7 +200,9 @@ Die Betreuungsperson hat alle für die Betroffenen wichtigen Unterlagen aufzubew
 2
 
 Sie führt Rechnung nach den §§ 15 ff. über die für die Betroffenen getätigten Einnahmen und Ausgaben sowie über das verwaltete Vermögen.
+
 3
+
 Sie bewahrt wichtige Unterlagen bis zur Beendigung ihres Amtes sicher auf. Nach Beendigung des Amtes werden sie der Vormundschaftsbehörde übergeben.
 
 § 12
@@ -299,6 +238,7 @@ Mitwirkung der Betroffenen
 1
 
 Sind die Betroffenen urteilsfähig, sind sie von den Betreuungspersonen zur Rechnungsablage beizuziehen.
+
 2
 
 In diesem Fall unterzeichnen sie die Rechnung ebenfalls, und ihre allfälligen Bemerkungen dazu werden schriftlich festgehalten.
@@ -359,7 +299,7 @@ festgelegt.
 Geschäftsbetriebe
 Die Buchführung für Geschäftsbetriebe ist Sache der Betroffenen und richtet sich nach
 den Vorschriften der Artikel 957 ff. des Schweizerischen Obligationenrechts vom
-30. März 1911 (OR)5. Eigenkapital oder Bilanzfehlbeträge sind in die vormundschaftliche Bilanz aufzunehmen.
+30. März 1911 (OR) 5. Eigenkapital oder Bilanzfehlbeträge sind in die vormundschaftliche Bilanz aufzunehmen.
 
 VI. Anlage und Aufbewahrung
 von Vermögenswerten
@@ -427,7 +367,7 @@ Sicherstellung des gewöhnlichen Lebensunterhalts
 Für Vermögenswerte, die der Sicherstellung des gewöhnlichen Lebensunterhalts dienen, sind folgende Anlagen zulässig:
 a. Kontokorrent- oder Sparguthaben bei Kantonalbanken oder bis zum Betrag von
 30 000 Franken bei anderen Banken, die dem Bundesgesetz über die Banken und
-Sparkassen (Bankengesetz) vom 8. November 19346 unterstehen,
+Sparkassen (Bankengesetz) vom 8. November 1934 6 unterstehen,
 b. Kassenobligationen von Kantonalbanken mit umfassender Staatsgarantie,
 c. Obligationen von Bund und Kantonen sowie Pfandbriefe,
 d. Grundstücke oder grundpfandlich sichergestellte Darlehen bis höchstens 75 Prozent
@@ -460,9 +400,7 @@ d. Anteile gemischter offener Anlagefonds in Schweizer Franken, deren Vermögen 
 höchstens 25 Prozent aus Aktien und zu höchstens 50 Prozent aus Titeln ausländischer Unternehmen besteht, ausgegeben von Fondsgesellschaften unter der Leitung
 von Kantonalbanken oder schweizerischen Grossbanken.
 2
-
-Das Justiz- und Sicherheitsdepartement7 kann die Anlagen in Fonds von Fondsgesellschaften, die unter der Leitung anderer Schweizer Banken stehen und die Voraussetzungen nach Absatz 1d erfüllen, für zulässig erklären.
-
+Das Justiz- und Sicherheitsdepartement 7 kann die Anlagen in Fonds von Fondsgesellschaften, die unter der Leitung anderer Schweizer Banken stehen und die Voraussetzungen nach Absatz 1d erfüllen, für zulässig erklären.
 3
 Sofern es die Verhältnisse erlauben, können mit Zustimmung der Vormundschaftsbehörde auch Anlagen gemäss § 25 vorgenommen werden.
 
@@ -489,6 +427,7 @@ dem Bankengesetz unterstehenden Bank aufzubewahren.
 
 Bei Aufbewahrung in einem offenen Bankdepot ist die Bank zu beauftragen, die Vormundschaftsbehörde über jede Veränderung oder Aufhebung des Depots zu informieren.
 3
+
 Wertsachen sind in der Depositenstelle der Gemeinde oder im geschlossenen Depot einer dem Bankengesetz unterstehenden Bank aufzubewahren.
 
 7
@@ -500,35 +439,34 @@ Nr. 206
 9
 
 VII. Kosten
-§ 278
+§ 27 8
 
 Gebühren
 
 1
 
-Für ihre Verrichtungen erhebt die Vormundschaftsbehörde Gebühren nach den §§ 3
-und 6 der Verordnung über den Gebührenbezug der Gemeinden vom 17. Juni 19949.
+Für ihre Verrichtungen erhebt die Vormundschaftsbehörde Gebühren nach den §§ 4
+und 7 der Verordnung über den Gebührenbezug der Gemeinden vom 23. November
+2010 9. 10
 2
+
 Für die Zustimmungen, Genehmigungen und Entscheide erhebt die Regierungsstatthalterin oder der Regierungsstatthalter als vormundschaftliche Aufsichtsbehörde Gebühren
 nach § 4 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom
-28. Mai 198210.
+28. Mai 1982 11.
 
-§ 2811
+§ 28 12
 
 Entschädigung der Betreuungspersonen
-
-1
-
 Die Entschädigung der Betreuungspersonen (Art. 416 und 417 Abs. 2 ZGB), die das
 vormundschaftliche Amt nicht berufsmässig ausüben, bemisst sich in der Regel nach
-dem zeitlichen Aufwand. Der Stundenansatz beträgt zwischen 25 und 50 Franken. Fahrspesen und Auslagen werden separat nach der Besoldungsverordnung für das Staatspersonal vom 24. September 200212 entschädigt.
-2
+dem zeitlichen Aufwand. Der Stundenansatz beträgt zwischen 25 und 50 Franken. Fahrspesen und Auslagen werden separat nach der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 13 entschädigt.
+1
 
+2
 Die Vermögensverwaltung, einschliesslich Rechnungsführung und Buchhaltung, wird
 mit 2 Promille des Bruttovermögens entschädigt. Die Entschädigung beträgt mindestens
 200 und höchstens 2000 Franken pro Jahr.
 3
-
 Für ausserordentlich aufwändige Betreuungsarbeit oder Vermögensverwaltung kann
 die Vormundschaftsbehörde eine besondere Entschädigung zusprechen.
 4
@@ -539,10 +477,13 @@ Verlangt die Massnahme den Einsatz einer privaten Fachperson, kann dieser eine E
 
 Fassung gemäss Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 352).
 SRL Nr. 687
-SRL Nr. 681
+Fassung gemäss Verordnung über den Gebührenbezug der Gemeinden vom 23. November 2010, in
+Kraft seit dem 1. Januar 2011 (G 2010 296).
 11
-Fassung gemäss Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 352).
+SRL Nr. 681
 12
+Fassung gemäss Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 352).
+13
 SRL Nr. 73a
 9
 
@@ -550,7 +491,7 @@ SRL Nr. 73a
 
 10
 
-§ 28a13
+§ 28a 14
 
 Nr. 206
 Kostentragung
@@ -564,6 +505,7 @@ Die betroffene Person trägt die Kosten der Entschädigung gemäss den Ansätzen
 Ist die betroffene Person bedürftig, trägt das unterstützungspflichtige Gemeinwesen die
 Kosten der Entschädigung.
 3
+
 Betroffenen Personen in günstigen wirtschaftlichen Verhältnissen kann die Vormundschaftsbehörde abweichend von § 28 die vollen Kosten der Entschädigung auferlegen.
 Dies gilt namentlich, wenn die Betreuung durch berufsmässige Betreuungs- oder Fachpersonen notwendig ist.
 
@@ -573,12 +515,11 @@ VIII. Schlussbestimmungen
 Aufhebung eines Erlasses
 Die Verordnung über die Geschäftsführung sowie über die Anlage und Aufbewahrung
 von Vermögenswerten im Vormundschaftswesen (Vormundschaftsverordnung) vom 18.
-Oktober 199414 wird aufgehoben.
+Oktober 1994 15 wird aufgehoben.
 
 § 30
-
 Inkrafttreten
-Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund15 am 1. Januar
+Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund 16 am 1. Januar
 2002 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 25. September 2001
@@ -586,9 +527,9 @@ Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
 
-13
 14
 15
+16
 
 Eingefügt durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 352).
 G 1994 510 (SRL Nr. 207)
