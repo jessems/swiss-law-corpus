@@ -1,63 +1,54 @@
 ---
 jurisdiction: "NE"
 number: "916.421.34"
-title: "Arrêté fixant les indemnités versées aux taxateurs requis pour l'estimation officielle des animaux éliminés pour cause d'épizooties"
+title: "Arrêté fixant les indemnités versées aux taxateurs requis pour l'estimation officielle des animaux éliminés pour cause d'épizootie"
 lang: "fr"
-version: "1993-04-15"
-source: "https://www.lexfind.ch/tolv/56945/fr"
+version: "2011-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/916.421.34.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10781"
-format: "pdf"
+format: "portal-html"
 ---
 
-916.421.34
-15
-avril
-1993
+2 décembre 2010
 
 Arrêté
-fixant les indemnités versées
-aux taxateurs requis pour l'estimation officielle
-des animaux éliminés pour cause d'épizooties
 
-Le département de l'Agriculture de la République et Canton de Neuchâtel,
-vu l'article 4 de l'arrêté fixant le tarif des indemnités versées aux inspecteurs
-du bétail et aux autres agents de la police sanitaire, le prix des laissez-passer,
-ainsi que les taxes et émoluments, perçus par la caisse cantonale des
-épizooties, du 30 mai 19841);
+fixant les indemnités versées aux taxateurs requis pour l'estimation officielle des animaux éliminés pour cause d'épizootie
+
+Etat au<br>1<sup>er</sup> janvier 2011
+
+Le Conseiller d'Etat, chef suppléant du Département de l'économie
+
+vu la loi fédérale sur les épizooties (LFE), du 1er juillet 1966, et son ordonnance d'exécution (OFE), du 27 juin 1995;
+
+vu le règlement concernant la police sanitaire des animaux, du 31 mars 1999;
+
 vu le préavis du vétérinaire cantonal,
+
 arrête:
 
-Article premier Les indemnités, vacations et frais de déplacements versés
-aux taxateurs, requis pour l'estimation officielle des animaux éliminés pour
-cause d'épizootie, sont les suivants:
-Vacations
+###### Article premier
 
-Fr.
+Les indemnités, vacations et frais de déplacements versés aux taxateurs, requis pour l'estimation officielle des animaux éliminés pour cause d'épizootie, sont les suivants:
 
-Par heure ..........................................................................................
+Vacations Fr.
 
-30.–
+par heure................................................................................................... 35.–
 
-Par demi-journée ..............................................................................
+par demi-journée..................................................................................... 120.–
 
-100.–
+par journée.............................................................................................. 240.–
 
-Par journée .......................................................................................
+Indemnités de déplacement
 
-200.–
+Indemnité kilométrique et de subsistance selon les articles 1 et 5 du règlement concernant les indemnités versées aux titulaires de fonctions publiques, du 20 décembre 2002, et l'arrêté fixant le montant de l'indemnité kilométrique versée aux titulaires de fonctions publiques, du 16 mai 2007.
 
-Indemnité de déplacement
-Indemnité kilométrique et de subsistance selon article 56, alinéa 1, et 59,
-alinéa 1, du règlement d'application, pour le personnel de l'Etat, de la loi
-concernant le statut général du personnel relevant du budget de l'Etat, du 14
-juillet 19822).
-Art. 2 Le présent arrêté entre immédiatement en vigueur et sera publié dans
-la Feuille officielle.
+###### Art. 2
 
-FO 1993 No 30
-1)
-RLN X 233; actuellement R du 31 mars 1999 (RSN 916.421)
-2)
-RSN 152.511; actuellement R du 15 janvier 1996
+L'arrêté fixant les indemnités versées aux taxateurs requis pour l'estimation officielle des animaux éliminés pour cause d'épizooties, du 15 avril 1993, est abrogé.
 
-1
+###### Art. 3
+
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2011.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
