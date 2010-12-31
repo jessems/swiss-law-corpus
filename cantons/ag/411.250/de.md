@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.250"
 title: "Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/294/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/900/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Beteiligung der Gemeinden am Personalaufwand der Volksschule
 
 (Gemeindebeteiligungsdekret, GbD)
 
-Vom 22.02.2005 (Stand 01.01.2010)
+Vom 22.02.2005 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -30,7 +30,7 @@ beschliesst:
 - a) \* die Bruttolohnsumme der Lehr- und Schulleitungspersonen einschliesslich Stellvertretungen an Kindergärten und an der Volksschule;
 - b) die Weiterbildungskosten;
 - c) die Kosten für das Inspektorat und Mentorat;
-- d) die Sozialversicherungsbeiträge der Arbeitgeberin beziehungsweise des Arbeitgebers einschliesslich der Teuerungszulagen auf Renten und Leistungen auf Grund von Versetzungen in den vorzeitigen Ruhestand.
+- d) \* die Sozialversicherungsbeiträge der Arbeitgeberin beziehungsweise des Arbeitgebers einschliesslich der Teuerungszulagen auf Renten und Leistungen auf Grund vorzeitiger Pensionierungen.
 
 <sup>2</sup> Massgebend sind nur diejenigen Löhne, die auf Grund der vom Kanton auf der Basis tatsächlicher Verhältnisse bewilligten Pensen anfallen. Weitergehender Personalaufwand wird den Gemeinden und Gemeindeverbänden vollumfänglich in Rechnung gestellt.
 
@@ -106,6 +106,7 @@ i.V. Meier
 | 12.01.2010 | 01.01.2010 | § 2 Abs. 1, lit. g) | eingefügt | 2010 S.26 |
 | 12.01.2010 | 01.01.2010 | § 4 Abs. 1 | geändert | 2010 S.26 |
 | 12.01.2010 | 01.01.2010 | § 7 | aufgehoben | 2010 S.26 |
+| 01.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. d) | geändert | 2010/5-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -114,6 +115,7 @@ i.V. Meier
 | Erlass | 22.02.2005 | 01.01.2006 | Erstfassung | 2005 S. 584 |
 | Erlasstitel | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
 | § 1 Abs. 1, lit. a) | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
+| § 1 Abs. 1, lit. d) | 01.06.2010 | 01.01.2011 | geändert | 2010/5-10 |
 | § 2 Abs. 1 | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
 | § 2 Abs. 1, lit. f) | 12.01.2010 | 01.01.2010 | eingefügt | 2010 S.26 |
 | § 2 Abs. 1, lit. g) | 12.01.2010 | 01.01.2010 | eingefügt | 2010 S.26 |
