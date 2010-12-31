@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Beamten und Angestellten des Staates Wallis"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/182001/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/182002/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
@@ -408,22 +408,36 @@ dans son intégralité.
 5
 Les indemnités pour services extraordinaires sont fixées dans chaque cas par
 le Conseil d’Etat.
-Art. 293,6 Indemnité de nuit, du dimanche et des jours fériés
+Art. 293,6,15 Indemnité de nuit, du dimanche et des jours fériés
 1
-Les indemnités spéciales servies au personnel infirmier et au personnel de
-maison des établissements hospitaliers cantonaux, des établissements pénitentiaires, des téléphériques, et des autres unités d'organisation désignées par le
-Conseil d'Etat, dont la fonction comporte l'obligation de travailler la nuit, le
-dimanche et les jours fériés, sont réglées de la manière suivante:
-– service de nuit six francs par heure
-– service du dimanche et des jours fériés six francs par heure
-Ces indemnités ne peuvent en aucun cas être cumulées et ne sont pas indexées.
+Les indemnités spéciales servies au personnel des téléphériques, de la section
+de l’inspection de l’emploi, du secteur de l’asile et des autres unités
+d’organisation désignées par le Conseil d’Etat, dont la fonction comporte
+l’obligation de travailler la nuit, le dimanche et les jours fériés, sont réglées de
+la manière suivante:
+– service de nuit sept francs par heure et octroi d’une compensation en temps
+de 25 pour cent
+– service du dimanche et des jours fériés, six francs par heure
 2
-Le travail de nuit est celui qui se fait entre 20 heures et 6 heures. Le travail
-du dimanche et des jours fériés est celui qui s'effectue entre le samedi ou
-veille de fête à 18 heures et le lundi ou lendemain de fête à 6 heures.
+Les indemnités spéciales servies au personnel des établissements pénitentiaires ainsi qu’au personnel LMC dont la fonction comporte l’obligation de travailler la nuit, le dimanche et les jours fériés sont réglées de la manière suivante:
+- service de nuit, douze francs par heure
+- service du dimanche et des jours fériés, six francs par heure.
 3
-Les indemnités pour le personnel d'entretien du service des routes et des
-cours d'eau sont fixées par un règlement spécial du Conseil d'Etat.
+Les indemnités spéciales servies au personnel infirmier et au personnel de
+maison du centre médico-éducatif de La Castalie dont la fonction comporte
+l’obligation de travailler la nuit, le dimanche et les jours fériés sont réglées de
+la manière suivante:
+- service de nuit, sept francs par heure
+- service du dimanche et des jours fériés, six francs par heure.
+4
+Le travail de nuit est celui qui se fait entre 20 heures et 6 heures, dès 18 heures le samedi, dimanche et jour férié. Le travail du dimanche et des jours fériés est celui qui s’effectue entre le samedi ou veille de fête à 18 heures et le
+lundi ou lendemain de fête à 6 heures.
+Le cumul des indemnités pour travail de nuit et du dimanche est autorisé. Ces
+indemnités ne sont pas indexées.
+5
+Les indemnités pour le personnel de la police cantonale et pour le personnel
+ouvrier et cantonniers du service des routes et des cours d’eau sont fixées par
+des règlements spéciaux du Conseil d’Etat.
 Art. 29bis3 Service de piquet - Définition
 1
 Le service de piquet oblige le personnel à se tenir à disposition de son employeur en dehors de l'horaire ordinaire de travail, de manière à ce qu'il soit
@@ -433,13 +447,16 @@ Le service de piquet consiste en un service d'attente ou un service de présence
 3
 En cas de service d'attente, le personnel doit se tenir à son domicile ou aux
 environs de celui-ci et être atteignable.
-4
+
+172.410
+- 10 4
+
 En cas de service de présence, le personnel doit se tenir dans un lieu de travail ou de repos déterminé.
 5
 Le service de piquet est autorisé dans les unités d'organisation mentionnées à
 l'article 29, ainsi que dans les autres unités d'organisation désignées par le
 Conseil d'Etat.
-Art. 29ter3,14 Service de piquet - Indemnités et compensation
+Art. 29ter3,14,15 Service de piquet - Indemnités et compensation
 1
 L'indemnité forfaitaire pour le service d'attente est de 30 francs par jour de
 travail ordinaire (semaine) et de 48 francs par jour entier (24 heures) durant le
@@ -450,9 +467,7 @@ francs par heure.
 Le temps d'intervention, y compris le temps de déplacement, est compensé
 en congé à raison de 125 pour cent dans la mesure où les besoins du service le
 permettent. Si tel n'est pas le cas, ce temps est indemnisé à 125 pour cent du
-
-172.410
-- 10 traitement.
+traitement.
 3
 Les diverses indemnités concernant le service de piquet sont comptabilisées
 également en cas d’intervention pendant le service de piquet.
@@ -460,8 +475,8 @@ Les diverses indemnités concernant le service de piquet sont comptabilisées
 Les modalités de paiement des indemnités sont arrêtées par le Département
 en charge des finances cantonales.
 5
-Les indemnités pour le personnel d'entretien du service des routes et des
-cours d'eau sont fixées par un règlement spécial du Conseil d'Etat.
+Les indemnités pour le personnel de la police cantonale et le personnel ouvrier et cantonniers du service des routes et des cours d’eau sont fixées par des
+règlements spéciaux du Conseil d’Etat.
 Art. 30
 Facturation des repas
 1
@@ -489,7 +504,9 @@ La gratuité pour l'ensemble des repas est également accordée au personnel
 Cette manière de faire est applicable à tous les établissements hospitaliers
 cantonaux et sert de référence pour les institutions privées subventionnées par
 l'Etat.
-Art. 31
+
+172.410
+- 11Art. 31
 Indemnités pour activités en dehors du temps normal de travail
 1
 L'horaire journalier est le suivant:
@@ -507,10 +524,7 @@ cours d'enseignement peut se faire au bureau pendant l'horaire normal de travail
 est rémunéré sur la base du tarif prévu à l'alinéa 2. Les services concernés
 fixeront dès lors de cas en cas, sur préavis de la direction de l'école, la durée
 en heures relative à la préparation et aux corrections.
-
-172.410
-- 114
-
+4
 Les fonctionnaires donnant des conférences découlant de leur fonction en
 dehors de l'horaire normal de travail, ne touchent pas d'honoraires. En revanche, ils pourront compenser le temps consacré à ces conférences, dans une
 mesure compatible avec la bonne marche du service.
@@ -540,7 +554,9 @@ département.
 4
 Pour tous les services soumis à l'horaire variable, avec ou sans dispositif de
 contrôle, le règlement du 1er mai 1974 relatif à l'horaire variable est applicable.
-Art. 34
+
+172.410
+- 12 Art. 34
 Service extérieur
 Le fonctionnaire qui est appelé à faire du service extérieur est tenu de requérir
 l'autorisation écrite du chef de service, le chef de service celle du chef du département sur la base, le cas échéant, d'un plan de travail.
@@ -556,9 +572,7 @@ titulaire, voire répondre à un intérêt de l'Etat;
 b) le temps d'absence du titulaire ne doit en aucun cas perturber la bonne
 marche du travail; il est à compenser par du temps pris sur les vacances,
 voire sur les heures supplémentaires;
-
-172.410
-- 12 c) les honoraires perçus ne dépassant pas 3000 francs par an demeurent acquis au titulaire;
+c) les honoraires perçus ne dépassant pas 3000 francs par an demeurent acquis au titulaire;
 d) toute autorisation est valable pour une période administrative et renouvelable d'année en année.
 
 Chapitre 7: Vacances, congés spéciaux, reconnaissance de la
@@ -590,7 +604,9 @@ Lors du décès d’un fonctionnaire le solde des vacances n’est pas indemnis�
 mais compensé par les prestations aux survivants selon la loi sur le traitement.
 7
 En cas de service militaire, il n'y a aucune réduction si l'absence en service
-ne dépasse pas un mois; dans les autres cas la réduction sera proportionnelle à
+
+172.410
+- 13ne dépasse pas un mois; dans les autres cas la réduction sera proportionnelle à
 l'absence.
 8
 En cas de maladie et d'accident, une réduction proportionnelle du droit aux
@@ -612,9 +628,7 @@ deux jours ouvrables
 beau-père ou belle-mère
 deux jours ouvrables
 b) En cas de décès, si l'ensevelissement a lieu un jour ouvrable
-
-172.410
-- 13petits-enfants
+petits-enfants
 un jour
 grand-père ou grand-mère
 un jour
@@ -656,7 +670,9 @@ Les concubins sont bénéficiaires des congés spéciaux susmentionnés au
 même titre que les personnes mariées et les partenaires enregistrés. Sont
 considérées comme « concubins », les personnes vivant en couple pour une
 durée indéterminée, sans être mariées.
-Art. 37bis12 Enterrement d’un collègue de service ou d’un membre de la
+
+172.410
+- 14 Art. 37bis12 Enterrement d’un collègue de service ou d’un membre de la
 famille proche d’un collègue de service
 1
 Pour l’enterrement d’un collègue de service ou d’un membre de la famille
@@ -677,10 +693,7 @@ de dite charge en dehors des heures ordinaires de travail.
 2
 Est considérée comme charge publique celle faisant l'objet d'une élection, et
 non d'une nomination.
-
-172.410
-- 14 3
-
+3
 Le congé est subordonné à l'autorisation du chef de service, respectivement
 du chef de département.
 4
@@ -710,8 +723,12 @@ performance, comme chefs de cours des catégories 1 à 3.
 2
 En cas de désaccord, la demande de congé J&S peut être transmise au Chef
 de Département pour décision finale.
-3
+
+172.410
+- 153
+
 L'allocation pour perte de gain revient à l'employeur.
+
 Art. 40
 Cours de sapeurs-pompiers.
 1
@@ -729,9 +746,7 @@ d'une commission de feu locale.
 Art. 419
 Congés non payés
 Le chef de service, sur demande motivée, et préavis du service du personnel et
-
-172.410
-- 15de l'organisation, peut accorder à un fonctionnaire un congé non payé pour
+de l'organisation, peut accorder à un fonctionnaire un congé non payé pour
 une durée maximale de trois mois, pour autant que l'activité du service ne soit
 pas perturbée de façon considérable. Au-delà de cette durée la compétence de
 décision appartient au chef de département.
@@ -759,7 +774,10 @@ Les bénéficiaires d'une prime de performance avant l'entrée en vigueur de la
 présente ordonnance demeurent soumis aux anciennes dispositions régissant
 les parts d'expérience et la prime de performance jusqu'au moment où ils atteignent le traitement maximum. La procédure d'appréciation et les bases de
 calcul de la prime de performance sont régies par les nouvelles dispositions.
-Le Conseil d'Etat conserve la possibilité d'appliquer à ces éléments un coefficient de 0,6 à 1,4.
+Le Conseil d'Etat conserve la possibilité d'appliquer à ces éléments un coeffi-
+
+172.410
+- 16 cient de 0,6 à 1,4.
 4
 Abrogé
 5
@@ -773,9 +791,7 @@ Art. 44
 Dispositions particulières
 Le Conseil d'Etat peut prévoir, pour certains services spécifiques, des dispositions particulières concernant la procédure d'appréciation des prestations et du
 comportement.
-
-172.410
-- 16 Art. 45 Entrée en vigueur
+Art. 45 Entrée en vigueur
 1
 La présente ordonnance sera publiée au Bulletin officiel.
 2
@@ -786,7 +802,9 @@ est fixée au 1er janvier 1999.
 Ainsi arrêté en du Conseil d'Etat à Sion, le 10 juillet 1997.
 Le président du Conseil d'Etat: Wilhelm Schnyder
 Le chancelier d'Etat: Henri v. Roten
-Intitulé et modifications
+
+172.410
+- 17Intitulé et modifi cations
 O concernant le traitement des fonctionnaires
 et employés de l'Etat du Valais du 10 juillet
 1997
@@ -815,7 +833,7 @@ modification du 29 juin 2005: n.t.: art. 41
 10
 modification du 24 août 2005: n.t.: art. 42
 11
-modification du 6 septembre 2006: n.: art. 5bis,
+modificat ion du 6 septembre 2006: n.: art. 5bis,
 15bis; n.t.: art. 5, 8, 9, 11-16, 17, 19, 20, 22, 23,
 24, 43
 12
@@ -825,6 +843,9 @@ n.t.: art. 28, 36, 37, 38bis, 39
 modification du 29 janvier 2008: n.t.: art. 25
 14
 modification du 23 avril 2008 : n.t.: art. 29ter
+15
+modification du 22 décembre 2010: n.t.: art. 29,
+29ter
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -864,7 +885,6 @@ RO/VS 2004, 182
 1.8.2005
 1.1.2005
 
-BO No 49/2006
 BO No 6/2007
 BO No 17/2008
 BO No 26/2008
@@ -875,3 +895,9 @@ BO No 26/2008
 1.1.2008
 1.5.2008
 1.7.2008
+
+BO No 52/2010
+
+1.1.2011
+
+BO No 49/2006

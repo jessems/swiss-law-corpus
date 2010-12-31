@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Beamten und Angestellten des Staates Wallis"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/182001/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/182002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
@@ -412,23 +412,33 @@ Beim Tod eines Beamten ist der Saldo der Überzeit vollumfänglich geschuldet.
 5
 Vergütungen für ausserordentliche Dienstleistungen werden von Fall zu Fall
 vom Staatsrat festgesetzt.
-Art. 293,6 Zulagen für Nachtdienst, Dienst an Sonn- und Feiertagen
+Art. 293,6,15 Zulagen für Nachtdienst, Dienst an Sonn- und Feiertagen
 1
-Die Sonderzulagen für das Pflege- und Hauspersonal der kantonalen Krankenanstalten sowie für das Personal der Strafanstalten, der Luftseilbahnen und
-anderer vom Staatsrat bezeichneten Organisationseinheiten, deren Funktion
-einen obligatorischen Nachtdienst oder Dienst an Sonn- und Feiertagen verlangt, sind wie folgt geregelt:
-– Nachtdienst sechs Franken pro Stunde
+Die Sonderzulagen für das Personal der Luftseibahnen, der Sektion der Beschäftigungsinspektion, des Asylbereichs und anderer vom Staatsrat bezeichneten Organisationseinheiten, dessen Funktion einen obligatorischen Nachtdienst oder Dienst an Sonn- und Feiertagen verlangt, sind wie folgt geregelt:
+– Nachtdienst sieben Franken pro Stunde und Ausrichtung einer Zeitzulage
+von 25 Prozent
 – Dienst an Sonn- und Feiertagen sechs Franken pro Stunde
-Diese Zulagen dürfen auf keinen Fall kumuliert werden und werden nicht
-indexiert.
 2
-Als Nachtdienst gelten die Arbeitsstunden zwischen 20 Uhr und 6 Uhr. Als
-Dienst an Sonn- und Feiertagen gilt jene Arbeit, die vom Samstag oder Vortag
-des Feiertages um 18 Uhr bis am Montag oder auf den Feiertag folgenden Tag
-um 6 Uhr verrichtet wird.
+Sonderzulagen für das Personal der Strafanstalten und für das Personal der
+BGZ, deren Funktion die Verpflichtung zu Nacht-, Sonn- und Feiertagsdienst
+beinhaltet, werden wie folgt geregelt:
+- Nachtdienst, zwölf Franken pro Stunde
+- Sonn- und Feiertagsdienst, sechs Franken pro Stunde.
 3
-Die Zulagen für das Unterhaltspersonal der Dienststelle für Strassen- und
-Flussbau werden in einem speziellen Reglement des Staatsrates festgelegt.
+Sonderzulagen für Pflegepersonal und das Personal des medizinischerzieherischen Zentrums La Castalie, dessen Funktion die Verpflichtung zu
+Nacht-, Sonn- und Feiertagsdienst beinhaltet, werden wie folgt geregelt:
+- Nachtdienst, sieben Franken pro Stunde
+- Sonn- und Feiertagsdienst, sechs Franken pro Stunde.
+4
+Nachtdienst ist jener Dienst, der zwischen 20 Uhr und 6 Uhr, am Samstag,
+Sonntag und Feiertagen ab 18 Uhr, geleistet wird. Sonn- und Feiertagsdienst
+ist jener Dienst, der zwischen einem Samstag oder Vorabend eines Feiertages
+um 18 Uhr und Montag oder den auf einen Feiertag folgenden Tag um 6 Uhr
+geleistet wird.
+Das Kumulieren der Zulagen für Nachtdienst und Sonntagsdienst ist zulässig.
+Diese Zulagen werden nicht indexiert.
+5
+Die Zulagen für das Personal der Kantonspolizei und für das Werk- und Unterhaltspersonal der Dienststelle für Strassen- und Flussbau werden in speziellen Reglementen des Staatsrates festgelegt.
 Art. 29bis3 Pikettdienst - Definition
 1
 Der Pikettdienst verpflichtet das Personal, sich ausserhalb der ordentlichen
@@ -444,8 +454,10 @@ Bei Präsenzzeit hat sich das Personal an einem bestimmten Arbeitsplatz oder
 Ruheort aufzuhalten.
 5
 Pikettdienst ist nur in den in Artikel 29 erwähnten oder in anderen vom
-Staatsrat bezeichneten Organisationseinheiten erlaubt.
-Art. 29ter3,14 Pikettdienst – Entschädigung und Zeitausgleich
+
+172.410
+- 10 Staatsrat bezeichneten Organisationseinheiten erlaubt.
+Art. 29ter3,14,15 Pikettdienst – Entschädigung und Zeitausgleich
 1
 Die pauschale Vergütung für Bereitschaftsdienst beträgt 30 Franken pro ordentlichen Arbeitstag (während der Woche) und 48 Franken für einen ganzen
 Tag (24 Stunden) am Wochenende, an Feiertagen oder arbeitsfreien Tagen.
@@ -457,14 +469,12 @@ Freizeit ausgeglichen, soweit die Bedürfnisse der Dienststelle es erlauben.
 Andernfalls wird diese Zeit zu 125 Prozent der Besoldung vergütet.
 3
 Die verschiedenen Entschädigungen für den Pikettdienst werden im Falle
-
-172.410
-- 10 eines Einsatzes während des Pikettdienstes ebenfalls ausgerichtet.
+eines Einsatzes während des Pikettdienstes ebenfalls ausgerichtet.
 4
 Die Zahlungsmodalitäten werden durch das für die Kantonsfinanzen zuständige Departement festgelegt.
 5
-Die Vergütungen für das Unterhaltspersonal der Dienststelle für Strassen und
-Flussbau werden in einem speziellen Reglement des Staatsrates festgelegt.
+Die Vergütungen für das Personal der Kantonspolizei und das Werk- und
+Unterhaltspersonal der Dienststelle für Strassen und Flussbau werden in speziellen Reglementen des Staatsrates festgelegt .
 Art. 30
 Rechnungstellung für Mahlzeiten
 1
@@ -499,7 +509,10 @@ ausgeführte Tätigkeiten
 Es gilt folgender Stundenplan:
 – Beamte: von 7.30 bis 17.45 Uhr
 Sämtliche offiziellen freien Tage gelten als ausserhalb der üblichen Arbeitszeit.
-2
+
+172.410
+- 11 2
+
 Jede Entschädigung des Beamten, der beauftragt ist, während der üblichen
 Arbeitszeiten Arbeiten zu leisten, die nicht in sein Pflichtenheft fallen, ist
 aufgehoben. Die Entschädigung, die an den Beamten zu entrichten ist, der
@@ -510,10 +523,7 @@ Vorbereitung und Korrekturen mit dem guten Lauf der Dienststelle nicht vereinbar
 Fall nach Einholung der Vormeinung der Schulleitung, die entsprechende
 Stundenzahl für die Vorbereitung und Korrekturen fest.
 4
-Der Beamte, der ausserhalb der üblichen Arbeitszeit Vorträge im Zusam-
-
-172.410
-- 11 menhang mit seiner Funktion gibt, erhält hierfür keine Entschädigung. Hingegen kann er die dem Vortrag gewidmete Zeit, soweit dies mit dem guten Lauf
+Der Beamte, der ausserhalb der üblichen Arbeitszeit Vorträge im Zusammenhang mit seiner Funktion gibt, erhält hierfür keine Entschädigung. Hingegen kann er die dem Vortrag gewidmete Zeit, soweit dies mit dem guten Lauf
 der Dienststelle vereinbar ist, durch Freizeit kompensieren.
 5
 Der Betroffene gelangt in den Genuss der Bestimmungen über die üblichen
@@ -545,7 +555,10 @@ Für alle Dienststellen mit gleitender Arbeitszeit, mit oder ohne Kontrolldispos
 Art. 34
 Aussendienst
 Der Beamte, der sich in den Aussendienst zu begeben hat, muss hierfür die
-schriftliche Erlaubnis des Dienstchefs, der Dienstchef jene des Departementsvorstehers einholen, was gegebenenfalls aufgrund eines Arbeitsprogramms
+schriftliche Erlaubnis des Dienstchefs, der Dienstchef jene des Departements-
+
+172.410
+- 12 vorstehers einholen, was gegebenenfalls aufgrund eines Arbeitsprogramms
 erfolgen kann.
 Art. 35
 Lehraufträge
@@ -559,9 +572,7 @@ a) der Kurs- oder Seminarstoff muss der Funktion des Inhabers vorteilhaft
 sein oder gegebenenfalls einem Interesse des Staates dienen;
 b) die Zeit der Abwesenheit des Stelleninhabers darf den guten Lauf der Arbeit nicht stören; sie ist durch Ferien oder gegebenenfalls durch Überzeit
 zu kompensieren;
-
-172.410
-- 12 c) wenn die bezogene Entschädigung Fr. 3000.-- pro Jahr nicht übersteigt,
+c) wenn die bezogene Entschädigung Fr. 3000.-- pro Jahr nicht übersteigt,
 verbleibt diese dem Stelleninhaber;
 d) jede Bewilligung ist für eine Verwaltungsperiode gültig und von Jahr zu
 Jahr zu erneuern.
@@ -592,7 +603,10 @@ Beim Tod eines Beamten wird der Saldo der Ferien nicht entschädigt, sondern dur
 7
 Bei Militärdienst erfolgt keine Herabsetzung, sofern der Dienst nicht einen
 Monat übersteigt; in den anderen Fällen erfolgt die Herabsetzung im Verhältnis zur Abwesenheit.
-8
+
+172.410
+- 13 8
+
 Bei Krankheit und Unfall erfolgt eine verhältnismässige Herabsetzung des
 Ferienanspruches vom 60. Tage an, Samstage, Sonntage und Feiertage inbegriffen.
 Art. 3712 Sonderurlaube
@@ -609,9 +623,7 @@ Bruder oder Schwester
 2 Arbeitstage
 Schwiegervater oder -mutter
 2 Arbeitstage
-
-172.410
-- 13 b) Im Todesfall, sofern die Beerdigung auf einen Arbeitstag fällt:
+b) Im Todesfall, sofern die Beerdigung auf einen Arbeitstag fällt:
 Grosskinder
 1 Tag
 Grossvater oder Grossmutter
@@ -640,7 +652,7 @@ Neffe oder Nichte
 (aufgehoben)
 d) Vaterschaftsurlaub
 5 Arbeitstage
-gegen Vorweisung der Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung, wobei der Sonderurlaub im Folge monat der Niederkunft zu
+gegen Vorweisung der Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung, wobei der Sonderurlaub im Folgemonat der Niederkunft zu
 beziehen ist
 e) Umzug der Hauptwohnung
 1 Arbeitstag
@@ -656,7 +668,9 @@ Konkubinatspartner erhalten dieselben vorerwähnten Sonderurlaube wie
 verheiratete Personen und eingetragene Partnerschaften gleichgeschlechtlicher
 Paare. Als "Konkubinatspartner" gelten unverheiratete Paare, in dauerhafter,
 eheähnlicher Gemeinschaft.
-Art. 37bis12 Beerdigung eines Arbeitskollegen oder eines nahen
+
+172.410
+- 14 Art. 37bis12 Beerdigung eines Arbeitskollegen oder eines nahen
 Familienangehörigen eines Arbeitskollegen
 1
 Bei der Beerdigung eines Arbeitskollegen oder eines nahen Familienangehörigen eines Arbeitskollegen ist der Dienstchef verantwortlich zur Bezeichnung
@@ -666,11 +680,7 @@ Zeitpunkt der Abdankungsfeier verbucht werden, höchstens jedoch bis zur
 normalen täglichen Arbeitszeit (8 Std. 24).
 2
 Nimmt ein Beamter aus eigenem Antrieb an der Beerdigung eines Arbeitskollegen teil, so wird die entsprechende Zeit vom Saldo der Gleitzeit abgebucht.
-
-172.410
-- 14 2
-
-Art. 38
+Art. 382
 Öffentliches Amt
 1
 Der Beamte, der ein öffentliches Amt bekleidet, hat Anspruch auf Sonderurlaub von höchstens zehn Tagen pro Jahr, sofern er diese Aufgabe nicht ausserhalb der ordentlichen Arbeitszeit erfüllen kann.
@@ -700,8 +710,12 @@ zu beziehen:
 Leistungsprüfungen als Kurschef in den Kategorien 1 bis 3.
 2
 Bei Uneinigkeit kann das Gesuch um Urlaub für Jugend und Sport dem Departementsvorsteher zum endgültigen Entscheid übermittelt werden.
-3
+
+172.410
+- 15 3
+
 Die Verdienstausfallentschädigung geht an den Arbeitgeber.
+
 Art. 40
 Feuerwehrkurse
 1
@@ -713,10 +727,7 @@ teilzunehmen;
 b) um eine vom Staat angeordnete Inspektion des Materials und der Einrichtungen für den Feuerschutz durchzuführen.
 c) um einen Gemeindefeuerwehrkurs, der durch die Wohnsitzgemeinde des
 Betroffenen organisiert wird, zu besuchen.
-
-172.410
-- 15 2
-
+2
 Hingegen muss der Beamte einen Urlaub auf Kosten der Ferien verlangen,
 wenn er in der Funktion als Mitglied der örtlichen Feuerwehrkommission vom
 Arbeitsplatz abwesend ist.
@@ -750,7 +761,10 @@ Die Empfänger einer Leistungsprämie vor Inkrafttreten der vorliegenden
 Verordnung bleiben den alten Bestimmungen über die Erfahrungsanteile und
 die Leistungsprämie unterstellt, bis sie die maximale Besoldung erreichen. Für
 das Beurteilungsverfahren und die Berechnungsgrundlagen gelten die neuen
-Bestimmungen. Der Staatsrat hat hingegen die Möglichkeit, auf diese Elemente einen Koeffizienten zwischen 0,6 und 1,4 anzuwenden.
+Bestimmungen. Der Staatsrat hat hingegen die Möglichkeit, auf diese Elemen-
+
+172.410
+- 16 te einen Koeffizienten zwischen 0,6 und 1,4 anzuwenden.
 4
 Aufgehoben
 5
@@ -763,9 +777,7 @@ Unter Vorbehalt der vorstehenden Übergangsbestimmungen werden alle
 dieser Verordnung zuwiderlaufenden Bestimmungen aufgehoben, insbesondere
 – Verordnung vom 22. Dezember 1982 über die Besoldung der Beamten und
 Angestellten des Staates Wallis
-
-172.410
-- 16 – und das Ausführungsreglement vom 26. Juni 1991 betreffend die Leistungsprämie.
+– und das Ausführungsreglement vom 26. Juni 1991 betreffend die Leistungsprämie.
 Art. 44
 Besondere Bestimmungen
 Der Staatsrat kann für bestimmte Dienststellen besondere Bestimmungen bezüglich des Mitarbeiterbeurteilungsverfahrens festlegen.
@@ -781,6 +793,10 @@ treten.
 So beschlossen im Staatsrat zu Sitten, den 10. Juli 1997.
 Der Präsident des Staatsrates: Wilhelm Schnyder
 Der Staatskanzler: Henri v. Roten
+
+172.410
+- 17 -
+
 Titel und Änderungen
 Publikation
 In Kraft
@@ -849,4 +865,9 @@ Abl. Nr. 17/2008
 Änderung vom 23. April 2008: n.W.: Art. 29ter
 Abl. Nr. 26/2008
 1.7.2008
+15
+Änderung vom 22. Dezember 2010: n.W.: Art.
+29, 29ter
+Abl. Nr. 52/2010
+1.1.2011
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
