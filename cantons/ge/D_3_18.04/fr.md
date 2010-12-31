@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 18.04"
 title: "Règlement d'application des articles 7 et 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179357/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31804"
 format: "pdf"
 ---
@@ -18,21 +18,21 @@ personnes morales
 D 3 18.04
 
 Tableau historique
-du 30 novembre 2009
-(Entrée en vigueur : 1 er janvier 2010)
+du 22 décembre 2010
+(Entrée en vigueur : 1 er janvier 2011)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 Taux de l'escompte
-Pour l'année civile 2010, le taux applicable à l'escompte bonifié sur la totalité des acomptes figurant sur la facture d'acomptes est de 1%.
+Pour l'année civile 2011, le taux applicable à l'escompte bonifié sur la totalité des acomptes figurant sur la facture d'acomptes est de 1%.
 Art. 2 Taux de l'intérêt
-Pour l'année civile 2010, le taux applicable aux intérêts compensatoires, rémunératoires, moratoires et lors de rappels d'impôt, de prononcés d'amendes et de décisions sur frais est de
+Pour l'année civile 2011, le taux applicable aux intérêts compensatoires, rémunératoires, moratoires et lors de rappels d'impôt, de prononcés d'amendes et de décisions sur frais est de
 1,5%.
 Art. 3 Clause abrogatoire
-Le règlement d’application des articles 7 et 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 18 décembre 2008,
+Le règlement d’application des articles 7 et 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 30 novembre 2009,
 est abrogé.
 Art. 4 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er janvier 2010.
+Le présent règlement entre en vigueur le 1 er janvier 2011.
 
 RSG
 
@@ -47,8 +47,8 @@ Modification : néant
 
 Date
 d'adoption
-30.11.2009
+22.12.2010
 
 Entrée en
 vigueur
-01.01.2010
+01.01.2011
