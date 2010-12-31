@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/127252/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/127253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -86,7 +86,7 @@ surveillance du registre foncier et du registre du commerce,
 
 p
 
-impôts sur les mutations et la constitution de gages.
+impôts sur les mutations. [Teneur du 27. 10. 2010]
 
 2 Elle est l'autorité compétente pour traiter les cas suivants prévus par le Code civil suisse (CCS) [RS 210]:
 
@@ -100,36 +100,7 @@ article 885 autorisation de constituer des droits de gage sur le bétail pour le
 coopératives.
 
 Art. 2
-Autorités judiciaires
-1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques collabore à l'administration des autorités
-
-judiciaires suivantes:
-a
-
-Cour suprême,
-
-b
-
-Tribunal administratif,
-
-c
-
-tribunaux de première instance,
-
-d
-
-Commission cantonale de recours en matière fiscale,
-
-e
-
-commissions d'estimation au sens de la loi sur l'expropriation,
-
-f
-
-Ministère public.
-
-2 La législation règle les modalités de détail.
-
+... [Abrogé le 27. 10. 2010]
 II. Structure
 Art. 3
 Secrétariat général et offices
@@ -242,6 +213,7 @@ commissions consultatives ou faire appel à des experts externes. L'institution 
 d'ordonnance.
 III. Conduite
 Art. 6
+
 Directeur ou directrice
 1 Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci pour autant que la
 
@@ -364,8 +336,8 @@ Art. 11
 
 a
 
-assume, par l’intermédiaire de son Service de surveillance, les tâches qui ne sont pas expressément attribuées à une autre
-unité administrative dans l’ordonnance du 9 septembre 2009 sur l’organisation et le pilotage de l’administration
+assume, par l'intermédiaire de son Service de surveillance, les tâches qui ne sont pas expressément attribuées à une autre
+unité administrative dans l'ordonnance du 9 septembre 2009 sur l'organisation et le pilotage de l'administration
 décentralisée de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (OOPAD) [RSB
 152.322.1]; [Teneur du 14. 10. 2009]
 
@@ -383,11 +355,11 @@ d
 
 e
 
-traite le domaine des impôts sur les mutations et la constitution de gages; [Anciennes lettre d]
+traite le domaine des impôts sur les mutations; [Teneur du 27. 10. 2010]
 
 f
 
-soutient l’Office juridique pour les questions législatives; [Teneur du 14. 10. 2009]
+soutient l'Office juridique pour les questions législatives; [Teneur du 14. 10. 2009]
 
 g
 
@@ -400,8 +372,7 @@ relatifs;
 
 i
 
-dirige le service cantonal de coordination chargé du casier judiciaire informatisé VOSTRA conformément à l'article 6 de
-l'ordonnance du Conseil fédéral du 1er décembre 1999 sur le casier judiciaire informatisé [RS 331]. [Teneur du 1. 12. 1999]
+... [Abrogée le 27. 10. 2010]
 
 2 Si le Service d'informatique accède à des données de l'administration des tribunaux, ses accès doivent être annoncés par écrit
 
@@ -463,7 +434,7 @@ prépare les propositions relatives aux procédures prioritaires au sens de l'ar
 
 Art. 13
 Office des mineurs du canton de Berne (OM)
-L’Office cantonal des mineurs [Teneur du 9. 4. 2008]
+L'Office cantonal des mineurs [Teneur du 9. 4. 2008]
 a
 
 promeut les institutions et coordonne les activités de l'aide à la jeunesse et à la famille, qu'elle soit publique ou privée,
@@ -480,14 +451,13 @@ ou dans des foyers conformément à l'article 316 CCS [RS 210]; [Teneur du 3. 12
 
 d
 
-est l’autorité cantonale unique au sens de l’article 316, alinéa 1bis CCS chargée de délivrer l’autorisation d’accueillir des
-enfants en vue de leur adoption, d’instruire les procédures d’adoption et de conduire la procédure de recherche de ses
-parents biologiques initiée par un enfant adopté au sens de l’article 268c CCS; [Teneur du 9. 4. 2008]
+est l'autorité cantonale unique au sens de l'article 316, alinéa 1bis CCS chargée de délivrer l'autorisation d'accueillir des
+enfants en vue de leur adoption, d'instruire les procédures d'adoption et de conduire la procédure de recherche de ses
+parents biologiques initiée par un enfant adopté au sens de l'article 268c CCS; [Teneur du 9. 4. 2008]
 
 e
 
-exerce la surveillance sur l’administration des tribunaux des mineurs et sur l’exécution des sanctions prononcées par ces
-derniers; [Teneur du 9. 4. 2008]
+... [Abrogée le 27. 10. 2010]
 
 f
 
@@ -507,8 +477,8 @@ transmet les requêtes relatives à la convention sur le recouvrement des alimen
 
 k
 
-assume le secrétariat de la Commission cantonale de la jeunesse, de la Commission cantonale de la protection de l’enfant
-et de l’Association cantonale de la formation des parents; [Teneur du 9. 4. 2008]
+assume le secrétariat de la Commission cantonale de la jeunesse, de la Commission cantonale de la protection de l'enfant
+et de l'Association cantonale de la formation des parents; [Teneur du 9. 4. 2008]
 
 l
 
@@ -528,15 +498,14 @@ liberté à des fins d'assistance et sur d'autres mesures de l'assistance person
 
 p
 
-est l’autorité centrale au sens de l’article 2, alinéa 1 de la loi fédérale sur l’enlèvement international d’enfants et les
-conventions de La Haye sur la protection des enfants et des adultes (LF-EEA); il est l’autorité cantonale unique au sens de
-l’article 12, alinéa 1 LF-EEA lors de retours d’enfants. [Introduite le 8. 4. 2009]
+est l'autorité centrale au sens de l'article 2, alinéa 1 de la loi fédérale sur l'enlèvement international d'enfants et les
+conventions de La Haye sur la protection des enfants et des adultes (LF-EEA); il est l'autorité cantonale unique au sens de
+l'article 12, alinéa 1 LF-EEA lors de retours d'enfants. [Introduite le 8. 4. 2009]
 
 Art. 14
 Office juridique (OJ JCE)
 1. Généralités
 L'Office juridique
-
 a
 
 instruit les recours à l'intention du Conseil-exécutif et de la Direction;
@@ -666,6 +635,7 @@ un directeur ou une directrice de la Station d'observation pour adolescents de B
 2 Le règlement de la Direction énumère les autres postes de cadre.
 
 VI. Dispositions finales
+
 Art. 18
 Abrogation d'un texte législatif
 L'ordonnance du 18 mars 1987 sur la Commission de surveillance de la station d'observation pour adolescents de Bolligen est
@@ -688,6 +658,7 @@ Modifications
 ROB 97–68; en vigueur dès le 1. 11. 1997
 29.10.1997 O
 ROB 97–96; en vigueur dès le 1. 1. 1998
+
 17.3.1999 O
 ROB 99–30; en vigueur dès le 1. 6. 1999
 1.12.1999 O
@@ -726,3 +697,7 @@ ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administratio
 ROB 09–127 (art. 21); O sur la surveillance des fondations et des institutions de prévoyance (OSFI; en vigueur dès le 1. 1. 2010
 25.8.2010 O
 ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
+27.10.2010 O
+
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des tribunaux; en vigueur dè
+1. 1. 2011
