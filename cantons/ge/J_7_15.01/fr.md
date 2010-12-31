@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 15.01"
 title: "Règlement d’application de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2010-10-01"
-source: "https://www.lexfind.ch/tolv/170025/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30902"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ Tableau historique
 du 25 juin 1999
 (Entrée en vigueur : 1 er janvier 1999)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 47 de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968; (8)
-vu l'ordonnance 09 sur les adaptations dans le régime des prestations complémentaires à l'AVS/AI, du 26 septembre 2008, (10)
+vu l'ordonnance 11 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI, du 24 septembre 2010, (13)
 arrête :
 
 Chapitre I Conditions pour bénéficier des prestations
@@ -46,21 +46,21 @@ départ. Dans le cas contraire, le délai de carence recommence à courir.
 
 Chapitre II Règles pour le calcul des prestations
 Art. 3 Montants
-1 Le revenu minimum cantonal d'aide sociale garanti, dès le 1 er janvier 2009, s'élève à :
-a) 24 906 F, s'il s'agit d'une personne célibataire, veuve, divorcée, dont le partenariat enregistré a été dissous, ou qui vit séparée de son conjoint ou de son partenaire enregistré;
-b) 37 359 F, s'il s'agit d'un couple, dont l'un des conjoints ou des partenaires enregistrés a atteint l'âge de la retraite;
-c) 12 453 F, s'il s'agit d'un orphelin;
-d) 24 906 F, s'il s'agit d'un invalide dont le taux d'invalidité est inférieur à 70%;
-e) 28 642 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus;
-f) 37 359 F, s'il s'agit d'un invalide dont le taux d'invalidité est inférieur à 70% et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne invalide
-dont le taux d'invalidité est inférieur à 70%;
-g) 41 095 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne
-invalide dont le taux d'invalidité est inférieur à 70%;
-h) 43 586 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est un invalide dont le taux d'invalidité est de 70% ou
+1 Le revenu minimum cantonal d'aide sociale garanti, dès le 1 er janvier 2011, s'élève à :
+a) 25 342 F, s’il s’agit d’une personne célibataire, veuve, divorcée, dont le partenariat enregistré a été dissous, ou qui vit séparée de son conjoint ou de son partenaire enregistré;
+b) 38 013 F, s’il s’agit d’un couple, dont l’un des conjoints ou des partenaires enregistrés a atteint l’âge de la retraite;
+c) 12 671 F, s’il s’agit d’un orphelin;
+d) 25 342 F, s’il s’agit d’un invalide dont le taux d’invalidité est inférieur à 70%;
+e) 29 143 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus;
+f) 38 013 F, s’il s’agit d’un invalide dont le taux d’invalidité est inférieur à 70% et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne invalide
+dont le taux d’invalidité est inférieur à 70%;
+g) 41 814 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne
+invalide dont le taux d’invalidité est inférieur à 70%;
+h) 44 349 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est un invalide dont le taux d’invalidité est de 70% ou
 plus;
-i) 12 453 F, pour le 1 er et 2 e enfant à charge;
-j) 8 219 F, pour le 3 e et 4 e enfant ou orphelin;
-k) 4 109 F, à partir du 5 e enfant ou orphelin et pour les suivants. (10)
+i) 12 671 F, pour le 1 er et 2 e enfant à charge;
+j) 8 363 F, pour le 3 e et 4 e enfant ou orphelin;
+k) 4 181 F, à partir du 5 e enfant ou orphelin et pour les suivants. (13)
 2 Lorsque le bénéficiaire d'une prestation d'invalidité atteint l'âge de la retraite, son revenu minimum cantonal d'aide sociale est calculé avec les montants prévus pour la couverture
 des besoins vitaux des invalides. S'il est marié ou lié par un partenariat enregistré, le montant prévu pour la couverture des besoins vitaux du couple correspond aux montants prévus
 sous lettres g ou h, mentionnés ci-dessus.(5)
@@ -72,21 +72,8 @@ Art. 4 (8)
 Art. 5 Calcul de la fortune
 La vente d’une exploitation agricole est admise à sa valeur de rendement lorsque l’acheteur est un membre de la famille.
 
-Chapitre III Frais de maladie et d’invalidité
-Art. 6 (4) Définition des frais de maladie et d’invalidité
-1 Sont considérés comme frais de maladie et d'invalidité les frais reconnus au sens de la législation fédérale.
-2 Sont en outre reconnus :
-a) les frais de lunettes médicales, une fois par année, à concurrence de 150 F pour la monture et du coût effectif pour des verres simples et adéquats, sous déduction de la
-participation de la caisse-maladie;
-b) les frais de pédicure sur prescription médicale, une fois par mois au maximum, au tarif convenu entre le service des prestations complémentaires (9) (ci-après : service (9)) et
-l'association cantonale genevoise des pédicures-podologues.
-Art. 7 Lieu du traitement
-En règle générale, seuls sont admis les frais résultant d’achats effectués en Suisse et les frais de traitement administrés à Genève. Toutefois, des dérogations sont possibles :
-a) si les frais surviennent au lieu où l’intéressé est placé;
-b) si les mesures thérapeutiques appropriées ne peuvent être appliquées à Genève, les séjours de convalescence et les cures balnéaires à l’étranger n’étant cependant jamais
-pris en considération;
-c) en cas de séjour à l’étranger, s’il est patent que les frais de rapatriement auraient augmenté considérablement la dépense totale;
-d) en cas de force majeure, notamment si l’intéressé est intransportable.
+Chapitre III(14)
+[Art. 6, 7] (14)
 
 Chapitre IIIA(4) Autres avantages sociaux
 Art. 7A (4) Participation financière et modalités pour la remise des abonnements annuels UNIRESO des TPG
@@ -105,6 +92,7 @@ modifications légales et de tout fait nouveau.
 Art. 9 Demande
 1 La demande déposée au titre de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 14 octobre 1965, tient lieu de
 demande pour les prestations complémentaires cantonales.
+
 2 L'ayant droit, son représentant légal, son conjoint ou son partenaire enregistré, ses parents ou grands-parents, ses enfants ou petits-enfants, ses frères et sœurs, ainsi que le tiers ou
 l'autorité au sens de l'article 22 de la loi, sont compétents pour faire la demande. Ils doivent la signer.(5)
 3 L’intéressé qui déclare au service (9) un fait de nature à entraîner le versement de prestations de la loi qui est à la base du présent règlement est dispensé de présenter une nouvelle
@@ -166,13 +154,13 @@ et les PC, appliquées par analogie.
 a) la démarche ne paraît pas vouée à l'échec;
 b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
-3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès du Tribunal cantonal des assurances sociales.
+3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès de la chambre des assurances sociales de la Cour de
+justice(15).
 
 Chapitre VI(3) Dispositions finales et transitoires
 Art. 21(3) Clause abrogatoire
 1 Le règlement d’application de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 23 décembre 1998, est
 abrogé.
-
 Modification du 22 décembre 2004
 
 2 Le règlement relatif à la remise d'abonnements des transports publics, du 5 janvier 1972, est abrogé. (4)
@@ -214,6 +202,9 @@ survivants et à l’assurance-invalidité
 26.11.2008
 17.06.2009
 15.09.2010
+07.12.2010
+15.12.2010
+01.01.2011
 
 01.01.2005
 01.01.2007
@@ -224,6 +215,9 @@ survivants et à l’assurance-invalidité
 01.01.2009
 01.07.2009
 01.10.2010
+01.01.2011
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : 3/1, 4/1, 13
@@ -240,3 +234,6 @@ n.t. : 9/4, 14, chap. IV
 10. n.t. : 2°cons., 3/1
 11. n.t. : 3/3
 12. n. : 3/4
+13. n.t. : 2°cons., 3/1
+14. a. : chap. III, 6, 7
+15. n.t. : rectification selon 7C/1, B 2 05 (20/3)
