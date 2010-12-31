@@ -1,48 +1,41 @@
 ---
 jurisdiction: "SO"
 number: "618.112.23"
-title: "Anpassung der Gebäudeversicherungswerte an die Baukosten: Index für 2009"
+title: "Anpassung der Gebäudeversicherungswerte an die Baukosten: Index für 2011"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/78213/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/78215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15691"
 format: "pdf"
 ---
 
 618.112.23
-Anpassung der Gebäude-Versicherungswerte an die Baukosten: Index für 2009
-Beschluss der Verwaltungskommission SGV vom 30. Oktober 2008
+Anpassung der GebäudeVersicherungswerte an die Baukosten:
+Index für 2011
+Vom 29. Oktober 2010 (Stand 1. Januar 2011)
 
 Die Verwaltungskommission der Solothurnischen Gebäudeversicherung
 (SGV)
 gestützt auf § 26 Absatz 1 des Gesetzes über die Gebäudeversicherung,
-Brandverhütung, Feuerwehr und Elementarschadenhilfe (Gebäudeversi1
-cherungsgesetz) vom 24. September 1972 ) in Verbindung mit § 2 Buchstabe e) der Vollzugsverordnung zum Gebäudeversicherungsgesetz vom
-2
-13. Januar 1987 ) sowie auf den Stand des Zürcher Baukostenindexes von
-135,7 Punkten am 1. April 2008 als Basiswert
+Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 24. September 19721) in Verbindung mit § 2 Buchstabe e der Vollzugsverordnung zum
+Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und
+Elementarschadenhilfe vom 13. Januar 19872) sowie auf den Stand des Zürcher Baukostenindexes von 137,8 Punkten am 1. April 2010 als Basiswert
 beschliesst:
-1. Die Gesamtversicherungssummen aller Gebäude für das Jahr 2009
-werden wie bisher 130 % (Basis 1988 / 100 %) betragen.
-2. Die Direktion der SGV wird mit dem Vollzug dieses Beschlusses
-beauftragt.
-Verwaltungskommission der
-Solothurnischen Gebäudeversicherung
-Präsidentin:
-Direktor:
-Esther Gassler
-Hanspeter Isch
-Publiziert im Amtsblatt vom 28. November 2008.
-
-________________
+§ 1
 1
+Die Gesamtversicherungssummen aller Gebäude für das Jahr 2011 werden
+wie bisher 135 % (Basis 1988 / 100 %) betragen.
+§ 2
+1
+Die Direktion der SGV wird mit dem Vollzug dieses Beschlusses beauftragt.
+Publiziert im Amtsblatt vom 3. Dezember 2010.
 
-)
-)
-
-2
+1)
+2)
 
 BGS 618.111.
-BGS 618 112.
+BGS 618.112.
+
+GS 105
 
 1
