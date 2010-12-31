@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.05"
 title: "Arrêté concernant l'engagement des dépenses et les demandes de crédits supplémentaires et de crédits complémentaires"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/56850/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56852/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10763"
 format: "pdf"
 ---
@@ -18,10 +18,16 @@ Arrêté
 concernant l'engagement des dépenses et les demandes
 de crédits supplémentaires et de crédits complémentaires
 
+Etat au
+er
+1 janvier 2011
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
 22 mars 19832);
+vu la loi concernant l'affectation des crédits inscrits au budget des
+investissements, du 8 décembre 20103);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
 sécurité et des finances,
 arrête:
@@ -51,35 +57,62 @@ CHAPITRE 2
 Crédits supplémentaires
 Objet
 
-Art. 3 1Les départements responsables doivent solliciter des crédits
-supplémentaires pour les dépassements prévisibles des crédits du budget de
-fonctionnement, y compris ceux des fonds appartenant à l'Etat, ainsi que des
-tranches annuelles de crédits du budget des investissements.
+Art. 34) 1Les départements responsables doivent solliciter des crédits
+supplémentaires pour les dépassements prévisibles de dépenses des crédits
+du budget de fonctionnement, ainsi que des tranches annuelles de crédits du
+budget des investissements.
 2
 
-Le Département de la justice, de la sécurité et des finances peut prévoir des
-exceptions pour les dépassements de peu d'importance ou pour certains
-groupes de dépenses.
-3
+Il n'est pas nécessaire de requérir des crédits supplémentaires selon alinéa 1
+pour les fonds projets autofinancés des écoles professionnelles et des lycées,
+o
 
-Il précise les règles concernant la compensation des crédits supplémentaires.
-
-FO 2007 No 39
+FO 2007 N 39
 1)
 RSN 601
 2)
 RSN 152.100
+3)
+RSN 601.00
+4)
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 
 1
 
 601.05
+ainsi que du SIEN-Entité neuchâteloise. Les autres fonds sont en revanche
+soumis aux dispositions relatives aux demandes de crédits supplémentaires.
+3
+
+Le Département de la justice, de la sécurité et des finances peut prévoir
+d'autres exceptions pour les dépassements de peu d'importance ou pour
+certains groupes de dépenses.
+4
+
+Il précise les règles concernant la compensation des crédits supplémentaires.
+
 Compétence du
 Conseil d'Etat
 
-Art. 4 Pour les crédits supplémentaires relevant de la compétence financière
-du Conseil d'Etat, la limite de 400.000 francs s'entend en tenant compte de la
-somme de tous les dépassements autorisés ou sollicités pour le même compte
-de charges du budget.
+Art. 45) 1Pour les crédits supplémentaires relevant de la compétence
+financière du Conseil d'Etat, la limite de 400.000 francs s'entend en tenant
+compte de la somme de tous les dépassements autorisés ou sollicités pour le
+même compte de charges du budget.
+2
+
+Le Conseil d'Etat peut affecter sans limite de montant les tranches annuelles
+de paiement des crédits inscrits au budget des investissements à d'autres
+projets que ceux auxquels elles étaient initialement destinées, pour autant que
+le crédit d'engagement concerné ait été autorisé au préalable par l'autorité
+compétente.
+3
+
+Sous réserve du respect du principe de la spécialité, le Conseil d'Etat décide
+de manière autonome les corrections techniques financièrement neutres
+résultant de transferts de tout ou partie de crédits budgétaires d'un centre
+financier à un autre (p. ex. lorsque des activités sont transférées en cours
+d'exercice dans un nouveau centre financier).
 
 Délégation
 
@@ -94,7 +127,7 @@ de la justice, de la sécurité et des finances, le Conseil d'Etat décide.
 Compétence du
 Grand Conseil
 
-Art. 6 1Le Conseil d'Etat soumet au Grand Conseil les crédits
+Art. 66) 1Le Conseil d'Etat soumet au Grand Conseil les crédits
 supplémentaires de plus de 400.000 francs lors des sessions de juin et de
 décembre, dans un rapport accompagné d'un projet de décret.
 2
@@ -105,8 +138,23 @@ urgent conformément à l'article 26 de la loi sur les finances.
 
 Les dépassements budgétaires qui ne peuvent plus être soumis au Grand
 Conseil en décembre sont portés à sa connaissance dans le rapport à l'appui
-des comptes annuels.
+des comptes annuels. Les dépassements budgétaires qui n'ont encore donné
+lieu à aucune dépense et pour lesquels aucun engagement n'a été contracté
+sont soumis à la ratification formelle du Grand Conseil dans le cadre du décret
+à l'appui des comptes.
 
+5)
+6)
+
+2
+
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+
+601.05
 CHAPITRE 3
 Crédits complémentaires
 Objet
@@ -138,15 +186,12 @@ Si l'exécution ou l'achèvement du projet ne souffre aucun délai, les
 départements demandent un crédit urgent conformément à l'article 41 de la loi
 sur les finances, du 21 octobre 1980.
 
-2
-
-601.05
 CHAPITRE 4
 Dispositions finales
 Abrogation
 
 Art. 10 L'arrêté concernant l'engagement de dépenses et les demandes de
-crédits complémentaires des départements, du 18 décembre 19913), est
+crédits complémentaires des départements, du 18 décembre 19917), est
 abrogé.
 
 Entrée en vigueur
@@ -163,7 +208,7 @@ Le présent arrêté entre en vigueur le 1er juillet 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-3)
+7)
 
 RLN XVI 172
 
