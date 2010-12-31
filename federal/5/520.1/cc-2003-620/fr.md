@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi)"
 short: "LPPCi"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur la protection de la population et sur la protection civile
 (LPPCi)
-du 4 octobre 2002 (Etat le 1er janvier 2010)
+du 4 octobre 2002 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 61 de la Constitution1,
@@ -351,28 +351,38 @@ Recrutement
 L’armée et la protection civile procèdent à un recrutement commun.
 Art. 17
 
-Affectation des personnes astreintes
+Incorporation des personnes astreintes3
 
 1 Les personnes astreintes sont en principe à la disposition du canton où elles sont
 
 domiciliées.
-2 En accord avec les cantons concernés, les personnes astreintes peuvent être affec-
+2 Les personnes astreintes peuvent, en accord avec les cantons concernés, être incor-
 
-tées à un autre canton que leur canton de domicile.
-3 Le canton de domicile statue sur l’affectation des personnes astreintes.
+porées dans un autre canton que leur canton de domicile. 4
+3 Le canton de domicile statue sur l’incorporation des personnes astreintes. 5
 
-Art. 18
+Art. 186
 
 Personnel de réserve
 
 1 Les
 
-cantons peuvent incorporer des personnes astreintes dans le personnel de
+cantons peuvent incorporer les personnes astreintes dans le personnel de
 réserve.
 
-2 Les personnes incorporées dans le personnel de réserve ne doivent pas nécessaire-
+3
+4
+5
+6
 
-ment suivre une formation et ne peuvent se prévaloir du droit de servir dans la protection civile.
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 
 5
 
@@ -380,6 +390,10 @@ ment suivre une formation et ne peuvent se prévaloir du droit de servir dans la
 
 Protection de la population et protection civile
 
+2 Les personnes incorporées dans le personnel de réserve ne reçoivent pas néces-
+
+sairement une instruction et ne peuvent opposer un droit à effectuer un service de
+protection civile.
 Art. 19
 
 Exemption des membres de certaines autorités
@@ -464,7 +478,7 @@ Allocation pour perte de gain
 Les personnes qui effectuent un service de protection civile ont droit à une allocation
 pour perte de gain, conformément à la loi fédérale du 25 septembre 1952 sur le
 régime des allocations pour perte de gain en faveur des personnes servant dans
-l’armée, dans le service civil ou dans la protection civile3.
+l’armée, dans le service civil ou dans la protection civile7.
 Art. 24
 
 Taxe d’exemption de l’obligation de servir
@@ -473,12 +487,12 @@ La totalité des services d’instruction et des interventions donnant droit à 
 à une allocation pour perte de gain, qui sont effectués par les personnes servant dans
 la protection civile, est prise en compte dans le calcul du montant de la taxe
 d’exemption au sens de la loi fédérale du 12 juin 1959 sur la taxe d’exemption de
-l’obligation de servir4.
+l’obligation de servir8.
 Art. 25
 
 Assurance
 
-Les personnes qui effectuent un service de protection civile sont assurées conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)5.
+Les personnes qui effectuent un service de protection civile sont assurées conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)9.
 Art. 26
 
 Obligations
@@ -499,9 +513,9 @@ Convocation en vue d’interventions
 
 1 Les personnes astreintes peuvent être convoquées par le Conseil fédéral:
 
-3
-4
-5
+7
+8
+9
 
 a.
 
@@ -566,7 +580,7 @@ Particuliers
 crites.
 2 Quiconque fournit de l’aide lors d’une intervention de la protection civile est
 
-assuré conformément à la LAM6.
+assuré conformément à la LAM10.
 Art. 30
 
 Propriétaires d’immeubles et locataires
@@ -591,7 +605,7 @@ en situation d’urgence ou en cas de conflit armé
 En cas de catastrophe, en situation d’urgence ou en cas de conflit armé, la protection
 civile dispose, aux mêmes conditions que l’armée, d’un droit de réquisition.
 
-6
+10
 
 8
 
@@ -744,8 +758,8 @@ Art. 44
 Franchise douanière
 
 Le matériel de protection civile (produits finis et semi-finis) importé par la Confédération bénéficie des mêmes franchises douanières que le matériel de guerre visé à
-l’art. 14, ch. 17, de la loi fédérale du 1er octobre 1925 sur les douanes7 et à l’art. 22
-de l’ordonnance du 10 juillet 1926 relative à la loi sur les douanes8.
+l’art. 14, ch. 17, de la loi fédérale du 1er octobre 1925 sur les douanes11 et à l’art. 22
+de l’ordonnance du 10 juillet 1926 relative à la loi sur les douanes12.
 
 Chapitre 5
 Section 1
@@ -782,9 +796,9 @@ Gestion, contributions de remplacement
 
 Confédération afin d’assurer un nombre et une répartition adéquats de places protégées.
 
-7
+11
 
-8
+12
 
 [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
 1980 1793, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2,
@@ -970,7 +984,7 @@ de tâches de protection civile.
 civile.
 4 La forme du signe distinctif et de la carte d’identité est régie par le Protocole addi-
 
-tionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux9 (Protocole I).
+tionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux13 (Protocole I).
 
 Chapitre 7
 
@@ -1001,7 +1015,7 @@ présent chapitre relatives à la responsabilité en cas de dommages ne sont pas
 6 Lorsqu’un état de fait entraîne une responsabilité régie par d’autres dispositions
 
 légales, ces dernières priment la présente loi.
-9
+13
 
 14
 
@@ -1047,7 +1061,7 @@ Fixation des indemnités
 
 1 Les art. 42, 43, al. 1, 44, al. 1, 45 à 47, 49, 50, al. 1, et 51 à 53 du code des obliga-
 
-tions10 sont applicables par analogie lors de la fixation des indemnités.
+tions14 sont applicables par analogie lors de la fixation des indemnités.
 2 Lorsque la responsabilité d’un instructeur ou d’une personne astreinte est engagée,
 il est tenu compte équitablement du comportement de la personne impliquée durant
 le service, de sa situation financière et du genre de service.
@@ -1074,7 +1088,7 @@ Prescription
 cantons et les communes en vertu des art. 60 et 64 se prescrit par un an à compter du
 jour où la personne lésée a eu connaissance du dommage et, dans tous les cas, par
 cinq ans à compter du jour où le fait dommageable s’est produit.
-10
+14
 
 RS 220
 
@@ -1093,26 +1107,90 @@ fait dommageable s’est produit.
 
 auquel s’applique, en vertu du droit pénal, un délai de prescription plus long, celui-ci
 est applicable.
-4 Les art. 135 à 142 du code des obligations11 s’appliquent par analogie lorsqu’il
+4 Les art. 135 à 142 du code des obligations15 s’appliquent par analogie lorsqu’il
 
 s’agit d’interrompre ou d’invoquer la prescription. Une demande écrite en réparation
 d’un dommage adressée à la Confédération, aux cantons et aux communes est assimilée à une action.
 
 Chapitre 8
+Section 1
 
 Voies de recours et procédure
+Prétentions de nature non patrimoniale16
 
-Art. 6612
+Art. 6617
 
-Prétentions non pécuniaires
+Appréciation de l’aptitude au service de protection civile
 
-Dans les causes concernant des prétentions non pécuniaires, les décisions qui ont été
-rendues par l’autorité cantonale de dernière instance et qui ne sont pas déclarées
-définitives par la présente loi peuvent faire l’objet d’un recours devant le Tribunal
-administratif fédéral.
+1 Les décisions de la Commission de visite sanitaire pour le recrutement et des autres
+
+commissions de visite sanitaire concernant l’appréciation de l’aptitude au service de
+protection civile peuvent faire l’objet d’un recours auprès d’une autre commission
+de visite sanitaire. Cette dernière rend une décision définitive.
+2 Ont qualité pour recourir:
+
+a.
+
+la personne concernée par la décision ou son représentant légal;
+
+b.
+
+l’assurance militaire;
+
+c.
+
+la direction médicale des cliniques et des hôpitaux psychiatriques, des établissements destinés aux épileptiques, des foyers pour personnes alcoolodépendantes et des centres de traitement pour toxicomanes;
+
+d.
+
+les médecins du Service médico-militaire.
+
+3 La procédure de recours est régie par la loi fédérale du 20 décembre 1968 sur la
+
+procédure administrative18.
+
+15
+16
+17
+18
+
+16
+
+RS 220
+Introduit par le ch. 4 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+RS 172.021
+
+520.1
+
+Loi fédérale
+
+Art. 66a19
+
+Déplacement de périodes de service
+
+Les personnes astreintes peuvent déposer une demande de réexamen concernant les
+mises sur pied, ainsi que les décisions relatives au déplacement d’une période de
+service, auprès de l’organe chargé de la convocation. Ce dernier rend une décision
+définitive.
+Art. 66b20
+
+Autres cas
+
+Dans tous les autres litiges de nature non patrimoniale, un recours peut être déposé
+devant le Tribunal administratif fédéral contre les décisions prises par les autorités
+cantonales de dernière instance, pour autant que la présente loi ne les qualifie pas de
+définitives.
+
+Section 2
+
+Prétentions de nature patrimoniale21
+
 Art. 67
 
-Prétentions pécuniaires
+...22
 
 1 Les cantons désignent les autorités compétentes pour statuer, aux échelons canto-
 
@@ -1123,31 +1201,42 @@ relève la protection civile.
 2 L’organe fédéral dont relève la protection civile statue sur les demandes en dom-
 
 mages-intérêts et les actions récursoires liées à des prestations de service de protection civile organisées ou réalisées par la Confédération.
-3 L’organe fédéral dont relève la protection civile statue sur les prétentions pécuniai-
+3 L’organe fédéral dont relève la protection civile statue sur les prétentions de nature
 
-res de la Confédération ou sur celles qui sont dirigées contre cette dernière lorsqu’elles sont fondées sur la législation en matière de protection civile et qu’elles ne
-concernent pas la responsabilité en cas de dommages.
-4 ...13
+patrimoniale de la Confédération ou sur celles qui sont dirigées contre cette dernière
+lorsqu’elles sont fondées sur la législation en matière de protection civile et qu’elles
+ne concernent pas la responsabilité en cas de dommages.23
+4 ...24
 
-11
-12
-13
+19
+20
+21
+22
+23
+24
 
-16
-
-RS 220
-Nouvelle teneur selon le ch. 47 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Introduit par le ch. 4 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Introduit par le ch. 4 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Introduit par le ch. 4 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Abrogé par le ch. 4 de l'annexe à la LF du 19 mars 2010, avec effet au 1er janv. 2011
+(RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 Abrogé par le ch. 47 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+
+17
 
 520.1
 
-Loi fédérale
+Protection de la population et protection civile
 
 Chapitre 9
 
-Dispositions pénales14
+Dispositions pénales25
 
 Art. 68
 
@@ -1215,17 +1304,17 @@ Infractions aux prescriptions d’exécution
 tion de la présente loi est passible de l’amende et, dans les cas graves ou en cas de
 récidive, des arrêts.
 
-14
+25
+
+18
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-
-17
+de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 
 520.1
 
-Protection de la population et protection civile
+Loi fédérale
 
 2 Dans les cas de peu de gravité ou lorsque l’auteur a agi par négligence, l’autorité
 
@@ -1296,8 +1385,6 @@ tions protégées afin d’assurer leur fonctionnement en cas de conflit armé.
 œuvrant dans le domaine de la protection civile.
 5 Elle ne prend pas en charge:
 
-18
-
 a.
 
 les frais liés à l’acquisition de terrains et aux indemnités dues pour
@@ -1311,15 +1398,17 @@ c.
 
 les frais liés à l’entretien ordinaire des constructions protégées.
 
+19
+
 520.1
 
-Loi fédérale
+Protection de la population et protection civile
 
 Chapitre 2
 
 Traitement de données personnelles
 
-Art. 7215
+Art. 7226
 
 Traitement des données
 
@@ -1358,40 +1447,63 @@ Communication de données
 dont relève la protection civile les données concernant les personnes astreintes dans
 la mesure où elles lui sont nécessaires pour exécuter les tâches qui lui incombent en
 vertu de la présente loi.
-2 Ils communiquent à l’assurance militaire16 les données qui lui sont nécessaires
+2 Ils communiquent à l’assurance militaire27 les données qui lui sont nécessaires
 
-pour exécuter les tâches qui lui incombent en vertu de la LAM17.
+pour exécuter les tâches qui lui incombent en vertu de la LAM28.
 3 L’organe fédéral dont relève la protection civile peut communiquer les données du
 
 SICEP aux services fédéraux compétents ainsi qu’aux services et au personnel
 cantonaux chargés des tâches de protection civile, ou leur donner un accès en ligne à
-ces données.18
+ces données.29
 
-15
-16
+26
 
-17
-18
+27
+
+28
+29
+
+20
 
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les systèmes
-d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
+d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617;
+FF 2008 2841).
 Nouvelle expression selon le ch. II al. 1 let. c de la LF du 18 mars 2005 sur le transfert à
 la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
-(RO 2005 2881 2883; FF 2004 2659).
+(RO 2005 2881; FF 2004 2659).
 RS 833.1
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les systèmes
-d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
-
-19
+d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617;
+FF 2008 2841).
 
 520.1
 
-Protection de la population et protection civile
+Loi fédérale
 
-Chapitre 3
+Chapitre 330 Prestations commerciales
+Art. 73a
+1 Le service fédéral compétent en matière de protection civile ne peut fournir des
 
-Dispositions finales
+prestations commerciales à des tiers que si celles-ci remplissent les conditions suivantes:
+a.
 
+elles sont liées étroitement aux tâches principales;
+
+b.
+
+elles n’entravent pas l’exécution des tâches principales;
+
+c.
+
+elles n’exigent pas d’importantes ressources matérielles et humaines supplémentaires.
+
+2 Les prestations commerciales sont fournies à des prix permettant au moins de
+
+couvrir les coûts calculés sur la base d’une comptabilité analytique. Le Département
+fédéral de la défense, de la protection de la population et des sports peut autoriser
+des dérogations pour certaines prestations tant que ceci n’entraîne pas de concurrence avec le secteur privé.
+
+Chapitre 431 Dispositions finales
 Art. 74
 
 Surveillance
@@ -1412,29 +1524,42 @@ Art. 76
 Abrogation du droit en vigueur
 
 Sont abrogées:
+
+30
+31
+32
+33
+
 1.
 
-la loi fédérale du 17 juin 1994 sur la protection civile19;
+la loi fédérale du 17 juin 1994 sur la protection civile32;
 
 2.
 
-la loi fédérale du 4 octobre 1963 sur les constructions de protection civile20.
+la loi fédérale du 4 octobre 1963 sur les constructions de protection civile33.
 
+Introduit par le ch. 4 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+Anciennement chap. 3.
+[RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14]
+[RO 1964 483, 1978 50 ch. II, 1980 1786, 1985 1649 ch. II, 1994 2667]
+
+21
+
+520.1
 Art. 77
+
+Protection de la population et protection civile
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200421
+Date de l’entrée en vigueur: 1er janvier 200434
 
-19
-20
-21
+34
 
-20
+22
 
-[RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14]
-[RO 1964 483, 1978 50 ch. II, 1980 1786, 1985 1649 ch. II, 1994 2667]
-ACF du 30 oct. 2003 (RO 2003 4206).
+ACF du 30 oct. 2003

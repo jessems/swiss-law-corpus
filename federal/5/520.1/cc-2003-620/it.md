@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Legge federale del 4 ottobre 2002 sulla protezione della popolazione e sulla protezione civile (LPPC)"
 short: "LPPC"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sulla protezione civile
 520.1
 
 (LPPC)
-del 4 ottobre 2002 (Stato 1° gennaio 2010)
+del 4 ottobre 2002 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 61 della Costituzione federale1;
@@ -323,30 +323,35 @@ Reclutamento
 L’esercito e la protezione civile procedono al reclutamento comune dei militi.
 Art. 17
 
-Attribuzione dei militi
+Incorporazione dei militi3
 
 1 Di principio i militi della protezione civile sono a disposizione del loro Cantone di
 
 domicilio.
-2 D’intesa con i rispettivi Cantoni, i militi possono essere attribuiti a un Cantone
+2 D’intesa con i Cantoni interessati, i militi possono essere incorporati al di fuori del
+Cantone di domicilio.4
+3 Il Cantone di domicilio decide in merito all’incorporazione dei militi.5
 
-diverso da quello in cui sono domiciliati.
-3 Il Cantone di domicilio decide in merito all’attribuzione dei militi.
-
-Art. 18
+Art. 186
 
 Personale di riserva
 
-1 I Cantoni hanno la facoltà di attribuire militi al personale di riserva.
-2 I militi attribuiti al personale di riserva non devono essere formati e non hanno
+1 I Cantoni possono incorporare militi nel personale di riserva.
+2 I militi incorporati nel personale di riserva non devono essere formati e non hanno
 
-diritto di servire nella protezione civile.
+diritto di prestare servizio di protezione civile.
 Art. 19
 
 Proscioglimento di membri delle autorità
 
 Al momento dell’entrata in funzione, vengono prosciolti dall’obbligo di prestare
 servizio di protezione civile:
+
+3
+4
+5
+6
+
 a.
 
 i membri del Consiglio federale;
@@ -363,6 +368,21 @@ d.
 
 i membri del Tribunale federale;
 
+Nuovo testo giusta il n. 4 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Nuovo testo giusta il n. 4 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Nuovo testo giusta il n. 4 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Nuovo testo giusta il n. 4 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+
+5
+
+520.1
+
+Protezione della popolazione e protezione civile
+
 e.
 
 i membri degli esecutivi cantonali;
@@ -374,12 +394,6 @@ i membri permanenti dei tribunali cantonali;
 g.
 
 i membri permanenti degli esecutivi comunali.
-
-5
-
-520.1
-
-Protezione della popolazione e protezione civile
 
 Art. 20
 
@@ -420,37 +434,35 @@ Art. 23
 Indennità per perdita di guadagno
 
 Chi presta servizio di protezione civile ha diritto ad un’indennità per perdita di
-guadagno secondo le disposizioni della legge federale del 25 settembre 19523 sulle
+guadagno secondo le disposizioni della legge federale del 25 settembre 19527 sulle
 indennità di perdita di guadagno.
 Art. 24
 
 Tassa d’esenzione dall’obbligo militare
 
 Nel calcolo della tassa d’esenzione dall’obbligo militare secondo la legge federale
-del 12 giugno 19594 sulla tassa d’esenzione dall’obbligo militare vengono computati
+del 12 giugno 19598 sulla tassa d’esenzione dall’obbligo militare vengono computati
 tutti i servizi d’istruzione e gli interventi prestati per i quali è previsto il versamento
 del soldo e dell’indennità per perdita di guadagno.
-Art. 25
 
-Assicurazione
-
-Chi presta servizio di protezione civile è assicurato secondo la legge federale del
-19 giugno 19925 sull’assicurazione militare (LAM).
-
-3
-4
-5
+7
+8
 
 6
 
 RS 834.1
 RS 661
-RS 833.1
 
 520.1
 
 Legge federale
 
+Art. 25
+
+Assicurazione
+
+Chi presta servizio di protezione civile è assicurato secondo la legge federale del
+19 giugno 19929 sull’assicurazione militare (LAM).
 Art. 26
 
 Obblighi
@@ -517,20 +529,20 @@ Singoli
 1 Ognuno è tenuto a rispettare le misure prescritte e le istruzioni sul comportamento
 
 diramate in caso d’allarme.
-2 Chi presta aiuto nell’ambito di un intervento della protezione civile è assicurato
-
-secondo la LAM6.
-
-6
+9
 
 RS 833.1
 
 7
 
 520.1
-Art. 30
 
 Protezione della popolazione e protezione civile
+
+2 Chi presta aiuto nell’ambito di un intervento della protezione civile è assicurato
+
+secondo la LAM10.
+Art. 30
 
 Proprietari di edifici abitativi e locatari
 
@@ -576,6 +588,17 @@ Perfezionamento
 I militi con funzioni di quadro e di specialista possono essere chiamati a seguire
 corsi di perfezionamento della durata massima complessiva di due settimane su un
 periodo di quattro anni.
+
+10
+
+8
+
+RS 833.1
+
+520.1
+
+Legge federale
+
 Art. 36
 
 Corsi di ripetizione
@@ -584,13 +607,6 @@ Una volta conclusa la formazione di base, i militi sono convocati ogni anno a un
 corso di ripetizione di almeno due giorni e al massimo di una settimana. I quadri e
 gli specialisti possono inoltre essere chiamati ogni anno a prestare al massimo una
 settimana di corso supplementare.
-
-8
-
-520.1
-
-Legge federale
-
 Art. 37
 
 Servizio nell’amministrazione della protezione civile
@@ -645,7 +661,13 @@ Art. 41
 Infrastruttura per l’istruzione
 
 La Confederazione gestisce un’infrastruttura per l’istruzione.
+
+9
+
+520.1
 Art. 42
+
+Protezione della popolazione e protezione civile
 
 Soppressione di centri d’istruzione della protezione civile
 
@@ -653,13 +675,6 @@ Soppressione di centri d’istruzione della protezione civile
 
 seguente cambiamento d’utilizzazione o alienazione, i sussidi federali devono essere
 rimborsati.
-
-9
-
-520.1
-
-Protezione della popolazione e protezione civile
-
 2 Se un centro della protezione civile viene soppresso in seguito a riforme o all’in-
 
 troduzione di nuove strutture organizzative, i sussidi federali non devono essere
@@ -693,7 +708,7 @@ Art. 44
 Esenzione dai dazi
 
 Il materiale della protezione civile che la Confederazione importa dall’estero (prodotti semifabbricati e prodotti finiti) è equiparato per quanto riguarda i dazi al materiale bellico secondo l’articolo 14 numero 17 della legge federale del 1° ottobre
-19257 sulle dogane e l’articolo 22 dell’ordinanza del 10 luglio 19268 della legge
+192511 sulle dogane e l’articolo 22 dell’ordinanza del 10 luglio 192612 della legge
 sulle dogane.
 
 Capitolo 5: Costruzioni di protezione
@@ -704,10 +719,9 @@ Principio
 
 Ogni abitante deve disporre di un posto protetto raggiungibile in tempo utile dalla
 sua abitazione.
+11
 
-7
-
-8
+12
 
 10
 
@@ -895,7 +909,7 @@ nello svolgimento della loro attività amministrativa, persone di uffici federal
 protezione civile.
 4 Il distintivo e la carta d’identità sono conformi ai modelli che figurano nel Proto-
 
-collo aggiuntivo dell’8 giugno 19779 alle Convenzioni di Ginevra del 12 agosto
+collo aggiuntivo dell’8 giugno 197713 alle Convenzioni di Ginevra del 12 agosto
 1949 sulla protezione delle vittime di conflitti armati internazionali (Protocollo I).
 
 Capitolo 7: Responsabilità per danni
@@ -907,7 +921,8 @@ Principi
 
 causato illecitamente a terzi durante i servizi d’istruzione o altre prestazioni di
 servizio da parte del personale insegnante o dei militi della protezione civile, per
-9
+
+13
 
 RS 0.518.521
 
@@ -967,9 +982,9 @@ Determinazione del risarcimento
 1 L’ammontare del risarcimento è stabilito, per analogia, in base agli articoli 42, 43
 
 capoverso 1, 44 capoverso 1, 45 a 47, 49, 50 capoverso 1 e 51 a 53 del Codice delle
-obbligazioni10.
+obbligazioni14.
 
-10
+14
 
 14
 
@@ -1013,26 +1028,29 @@ dal giorno in cui si è verificato il danno.
 3 Se il diritto al risarcimento o il diritto di regresso risulta da un reato per il quale il
 
 diritto penale prevede un termine di prescrizione più lungo, è applicabile quest’ultimo.
-4 Gli articoli 135 a 142 del Codice delle obbligazioni11 sono applicabili per analogia
+4 Gli articoli 135 a 142 del Codice delle obbligazioni15 sono applicabili per analogia
 
 alla prescrizione e alla sua interruzione. È considerata azione anche la richiesta di
 risarcimento inviata per scritto alla Confederazione, ai Cantoni e ai Comuni.
 
 Capitolo 8: Protezione giuridica e procedimento
-Art. 6612
+Sezione 1: Pretese non pecuniarie16
+Art. 6617
 
-Pretese non pecuniarie
+Apprezzamento dell’idoneità al servizio di protezione civile
 
-In caso di controversie di natura non pecuniaria, contro le decisioni dell’autorità
-cantonale di ultima istanza non considerate definitive ai sensi della presente legge è
-ammissibile il ricorso al Tribunale amministrativo federale.
+1 Contro le decisioni della Commissione per la visita sanitaria di reclutamento e
 
-11
-12
+delle altre commissioni per la visita sanitaria in merito all’apprezzamento
+15
+16
+17
 
 RS 220
-Nuovo testo giusta il n. 47 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. 4 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Nuovo testo giusta il n. 4 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
 
 15
 
@@ -1040,27 +1058,87 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Protezione della popolazione e protezione civile
 
+dell’idoneità al servizio di protezione civile è ammesso il ricorso presso un’altra
+Commissione per la visita sanitaria. Quest’ultima decide definitivamente.
+2 Hanno il diritto di ricorrere:
+
+a.
+
+la persona oggetto della decisione o il suo rappresentante legale;
+
+b.
+
+l’assicurazione militare;
+
+c.
+
+la direzione medica delle cliniche e degli ospedali psichiatrici, degli istituti
+per epilettici, degli istituti di cura per alcolizzati, nonché delle istituzioni per
+la terapia dei tossicomani;
+
+d.
+
+i medici del Servizio medico militare.
+
+3 La procedura di ricorso è retta dalle disposizioni della legge federale del 20 dicem-
+
+bre 196818 sulla procedura amministrativa.
+Art. 66a19
+
+Domande di differimento del servizio
+
+Contro le chiamate e le decisioni relative al differimento del servizio i militi possono
+presentare una domanda di riesame all’organo che li ha convocati. Esso decide
+definitivamente.
+Art. 66b20
+
+Altri casi
+
+In tutte le altre controversie di natura non pecuniaria, contro le decisioni delle autorità cantonali di ultima istanza non considerate definitive ai sensi della presente
+legge è ammissibile il ricorso al Tribunale amministrativo federale.
+
+Sezione 2: Pretese pecuniarie21
 Art. 67
 
-Pretese pecuniarie
+...22
 
-1 I Cantoni designano le autorità chiamate a decidere, a livello cantonale e comuna-
-
-le, sulle pretese di risarcimento e sulle azioni di regresso per danni occorsi durante i
+1 I Cantoni designano le autorità chiamate a decidere, a livello cantonale e comunale, sulle pretese di risarcimento e sulle azioni di regresso per danni occorsi durante i
 servizi di protezione civile cantonali e comunali. Contro la decisione di queste
 ultime è ammissibile il ricorso all’organo federale responsabile della protezione
 civile.
 2 L’organo federale responsabile della protezione civile decide in merito alle pretese
 di risarcimento e alle azioni di regresso per i danni occorsi durante i servizi di protezione civile organizzati o svolti dalla Confederazione.
+18
+19
+20
+21
+22
+
+16
+
+RS 172.021
+Introdotto dal n. 4 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Introdotto dal n. 4 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Introdotto dal n. 4 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Abrogato dal n. 4 dell'all. alla LF del 19 mar. 2010, con effetto dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+
+520.1
+
+Legge federale
+
 3 L’organo
 
 federale responsabile della protezione civile decide sulle pretese di
 natura pecuniaria della Confederazione o nei confronti di essa quando sono fondate
 sulla presente legge e non concernono la responsabilità per danni.
 
-4 ...13
+4 ...23
 
-Capitolo 9:14 Disposizioni penali
+Capitolo 9:24 Disposizioni penali
 Art. 68
 
 Infrazioni alla legge
@@ -1089,11 +1167,6 @@ entità l’autorità cantonale o comunale competente può rinunciare, la prima 
 un’azione penale; può limitarsi ad ammonire il colpevole.
 3 È punito con l’arresto o con la multa chiunque:
 
-13
-14
-
-16
-
 a.
 
 in qualità di persona soggetta all’obbligo di servire nella protezione civile si
@@ -1107,16 +1180,6 @@ c.
 
 disattende ordini o regole di comportamento relativi all’allarme;
 
-Abrogato dal n. 47 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-
-520.1
-
-Legge federale
-
 d.
 
 abusa del distintivo internazionale della protezione civile oppure della carta
@@ -1125,6 +1188,21 @@ d’identità per il personale della protezione civile.
 4 Nei casi di lieve entità l’autorità cantonale o comunale competente può rinunciare
 a un’azione penale; può limitarsi ad ammonire il colpevole.
 5 Sono fatti salvi il perseguimento penale e l’azione civile in virtù di altre leggi.
+
+23
+24
+
+Abrogato dal n. 47 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
+
+17
+
+520.1
+
+Protezione della popolazione e protezione civile
 
 Art. 69
 
@@ -1189,12 +1267,6 @@ h.
 
 dagli interventi in caso di conflitto armato.
 
-17
-
-520.1
-
-Protezione della popolazione e protezione civile
-
 2 Essa
 
 si assume inoltre i costi supplementari riconosciuti per la realizzazione,
@@ -1206,6 +1278,13 @@ protezione al fine di garantirne l’efficienza operativa in caso di conflitto a
 4 Essa può sostenere finanziariamente le attività svolte da organizzazioni pubbliche
 
 o private nel campo della protezione civile.
+
+18
+
+520.1
+
+Legge federale
+
 5 La Confederazione non si assume:
 
 a.
@@ -1222,7 +1301,7 @@ c.
 i costi per la manutenzione ordinaria degli impianti di protezione.
 
 Capitolo 2: Trattamento di dati personali
-Art. 7215
+Art. 7225
 
 Trattamento di dati
 
@@ -1251,18 +1330,6 @@ prestare servizio di protezione civile.
 4 L’organo federale responsabile della protezione civile ha accesso mediante proce-
 
 dura di richiamo ai dati del Sistema di gestione del personale dell’esercito riguardanti i militi della protezione civile.
-
-15
-
-18
-
-Nuovo testo giusta il n. 3 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione
-militari, in vigore dal 1° gen. 2010 (RS 510.91).
-
-520.1
-
-Legge federale
-
 Art. 73
 
 Comunicazione di dati
@@ -1271,15 +1338,57 @@ Comunicazione di dati
 
 le della protezione civile i dati relativi ai militi della protezione civile, per quanto
 questi siano necessari all’adempimento dei compiti secondo la presente legge.
-2 Essi comunicano inoltre i dati all’assicurazione militare16, il quale li utilizza nello
-svolgimento dei suoi compiti secondo la LAM17.
+2 Essi comunicano inoltre i dati all’assicurazione militare26, il quale li utilizza nello
+svolgimento dei suoi compiti secondo la LAM27.
+
+25
+26
+
+27
+
+Nuovo testo giusta il n. 3 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione
+militari, in vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
+Nuova espr. giusta in n. II cpv. 1 lett. c della LF del 18 mar. 2005 sul trasferimento della
+gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881;
+FF 2004 2493).
+RS 833.1
+
+19
+
+520.1
+
+Protezione della popolazione e protezione civile
+
 3 L’organo federale responsabile della protezione civile può comunicare o rendere
 
 accessibili mediante procedura di richiamo i dati del ZEZIS agli organi federali
 competenti nonché agli organi e alle persone responsabili della protezione civile in
-seno ai Cantoni.18
+seno ai Cantoni.28
 
-Capitolo 3: Disposizioni finali
+Capitolo 3:29 Prestazioni commerciali
+Art. 73a
+1 L’organo
+
+federale responsabile della protezione civile può fornire prestazioni
+commerciali a terzi se tali prestazioni:
+a.
+
+sono in stretta relazione con i suoi compiti principali;
+
+b.
+
+non pregiudicano l’adempimento dei compiti principali; e
+
+c.
+
+non richiedono importanti mezzi materiali e risorse di personale supplementari.
+
+2 Le prestazioni commerciali devono essere fornite, sulla base di una contabilità
+
+analitica, a prezzi che coprano almeno i costi. Il Dipartimento federale della difesa,
+della protezione della popolazione e dello sport può prevedere eccezioni per determinate prestazioni, se non ne risulta alcuna concorrenza per l’economia privata.
+
+Capitolo 4:30 Disposizioni finali
 Art. 74
 
 Vigilanza
@@ -1300,47 +1409,48 @@ Art. 76
 Diritto previgente: abrogazione
 
 Le seguenti leggi federali sono abrogate:
+1.
+28
+29
+30
+31
 
-16
-
-17
-18
-19
 20
 
-1.
+Legge federale del 17 giugno 199431 sulla protezione civile;
 
-Legge federale del 17 giugno 199419 sulla protezione civile;
-
-2.
-
-Legge federale del 4 ottobre 196320 sull’edilizia di protezione civile.
-
-Nuova espr. giusta in n. II cpv. 1 lett. c della LF del 18 mar. 2005 sul trasferimento della
-gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005
-(RU 2005 2881 2883; FF 2004 2493).
-RS 833.1
 Nuovo testo giusta il n. 3 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione
-militari, in vigore dal 1° gen. 2010 (RS 510.91).
-[RU 1994 2626, 1995 1227 allegato n. 9, 1996 1445 allegato n. 14]
-[RU 1964 486, 1978 50 n. II, 1980 1786, 1985 1649 n. II, 1994 2667]
-
-19
+militari, in vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
+Introdotto dal n. 4 dell'all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Originario Cap. 3.
+[RU 1994 2626, 1995 1227 all. n. 9, 1996 1445 all. n. 14]
 
 520.1
+
+Legge federale
+
+2.
 Art. 77
 
-Protezione della popolazione e protezione civile
-
+Legge federale del 4 ottobre 196332 sull’edilizia di protezione civile.
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200421
+Data dell’entrata in vigore: 1° gennaio 200433
+
+32
+33
+
+[RU 1964 486, 1978 50 n. II, 1980 1786, 1985 1649 n. II, 1994 2667]
+DCF del 30 ott. 2003.
 
 21
 
-20
+520.1
 
-DCF del 30 ott. 2003 (RU 2003 4205).
+22
+
+Protezione della popolazione e protezione civile
