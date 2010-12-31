@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "921.111.1"
 title: "Ordonnance sur les forêts"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/47685/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/47687/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8977"
 format: "pdf"
 ---
@@ -89,17 +89,17 @@ financier du fonds. Ils présentent une requête auprès de l’arrondissement
 forestier, accompagnée d’un devis et de tous documents utiles (plans,
 relevés, etc.). Si la demande émane de l’Association cantonale des
 propriétaires de forêts (art. 4, lettre a), celle-ci adresse sa requête
-directement au Service des forêts.
+directement à l'Office de l'environnement.
 2
 
 L’arrondissement forestier examine le dossier de requête, le fait
-compléter au besoin, puis le transmet au Service des forêts avec un bref
-rapport.
+compléter au besoin, puis le transmet à l'Office de l'environnement10) avec
+un bref rapport.
 3
 
-Le Service des forêts gère le fonds. A ce titre, il évalue la recevabilité de
-la requête, notamment en tenant compte des ressources disponibles du
-fonds. Il préavise la requête à l’intention du Département de
+L'Office de l'environnement gère le fonds. A ce titre, il évalue la
+recevabilité de la requête, notamment en tenant compte des ressources
+disponibles du fonds. Il préavise la requête à l’intention du Département de
 l’Environnement et de l’Equipement.
 
 2
@@ -117,8 +117,8 @@ l’affectation conforme et durable des ressources du fonds. Il traite les
 demandes selon l’ordre défini à l’article 4 (ordre de priorité).
 5
 
-Sur la base de la décision du Département, un contrat est conclu entre le
-Service des forêts et le requérant.
+Sur la base de la décision du Département, un contrat est conclu entre
+l'Office de l'environnement et le requérant.
 Taux maximum
 
 Art. 6 La part du fonds aux frais de réalisation des mesures, y compris la
@@ -167,11 +167,11 @@ dispositions du décret concernant l’administration financière des
 communes3) s’appliquent intégralement au compte forestier, en ce qui
 concerne son contenu et sa structure.
 
-Compétences du
-Service des
-forêts
+Compétences de
+l'Office de
+l'environnement
 
-Art. 10 1 Le Service des forêts peut demander à se faire remettre un
+Art. 10 1 L'Office de l'environnement peut demander à se faire remettre un
 exemplaire du compte forestier ou un extrait de celui-ci, notamment dans
 le cadre de l’examen d’une demande de prélèvement aux fonds de réserve
 forestiers, d’une demande de subvention ou d’une demande de crédit
@@ -191,7 +191,7 @@ fonds d’exploitation et un fonds d’anticipation (art. 39, al. 1, LFOR).
 
 Dispense
 
-Art. 12 1 Le Service des forêts peut, sur demande, dispenser les
+Art. 12 1 L'Office de l'environnement peut, sur demande, dispenser les
 propriétaires de forêts publiques peu étendues de l’obligation de constituer
 des fonds de réserve (art. 39, al. 2, LFOR), notamment lorsque la forêt ne
 permet de réaliser qu’occasionnellement une recette.
@@ -244,9 +244,9 @@ la fortune (bourgeoisies, sections de commune);
 b) les intérêts du fonds.
 2
 
-En présence de circonstances particulières, le Service des forêts peut,
-sur demande, libérer entièrement ou partiellement un propriétaire de forêt
-de l’obligation d’effectuer un ou plusieurs versements annuels.
+En présence de circonstances particulières, l'Office de l'environnement
+peut, sur demande, libérer entièrement ou partiellement un propriétaire de
+forêt de l’obligation d’effectuer un ou plusieurs versements annuels.
 3
 
 Le fonds d’exploitation sera alimenté régulièrement jusqu’à ce qu’il
@@ -315,7 +315,7 @@ communes s’appliquent au placement des ressources provenant des fonds
 de réserve.
 3
 
-Si, en vertu d’une décision du Service des forêts, on a renoncé
+Si, en vertu d’une décision de l'Office de l'environnement, on a renoncé
 entièrement ou partiellement à un versement annuel dans le fonds
 d’exploitation, la décision sera jointe au compte annuel.
 Compétences
@@ -323,7 +323,7 @@ Compétences
 Art. 19 Les autorités exécutives des propriétaires de forêts publiques
 (conseil communal, conseil de bourgeoisie, etc.) sont compétentes pour
 disposer des ressources des fonds de réserve. Leurs décisions sont
-subordonnées à l’approbation du Service des forêts.
+subordonnées à l’approbation de l'Office de l'environnement.
 
 Communes
 mixtes et
@@ -344,116 +344,122 @@ But, champ
 d'application et
 définition
 
-Art. 21 1 Les exigences minimales relatives à la formation des ouvriers
+Art. 218) 1 Les exigences minimales relatives à la formation des ouvriers
 forestiers qui exécutent des coupes pour des tiers ont pour but d’assurer la
 sécurité et la qualité du travail, ainsi que de préserver le peuplement et le
 sol forestier (art. 40 LFOR).
 2
 
-Les personnes qui exécutent des coupes pour elles-mêmes ou à titre non
-lucratif ne sont pas astreintes à l’obligation d’une formation minimale.
+Pour toutes coupes exécutées pour des tiers et contre rémunération, les
+ouvriers forestiers sont astreints à une formation minimale validée par une
+attestation cantonale. La notion de coupe comprend :
+a) les travaux de bûcheronnage (abattage, ébranchage ou débitage à
+l'aide d'une tronçonneuse), sous réserve de l'alinéa 3;
+b) les travaux de débardage mécanisé des bois par traction au sol;
+c) les travaux de débardage par d'autres moyens (cheval, téléphérique,
+etc.)
 3
 
-La formation minimale est exigée pour tous les travaux nécessitant
-l’utilisation de la tronçonneuse à moteur.
+Aucune formation minimale n'est requise de la part des personnes
+façonnant du bois de feu sur la base de bois déjà abattu.
 4
 
-En cas de catastrophe forestière, le Service des forêts examinera avec
-les milieux concernés et avec la Caisse nationale suisse d’assurance en
-cas d’accidents (SUVA) les précautions à prendre dans l’engagement des
-renforts.
+Aucune formation minimale n'est requise de la part des personnes
+effectuant des coupes de bois dans leurs propres forêts, ni de celles
+disposant d'un certificat fédéral de capacité (CFC) de forestier-bûcheron
+ou d'une attestation fédérale de praticien forestier, ou qui effectuent un
+stage de formation dans une entreprise forestière.
+5
+
+En cas de catastrophe forestière, l'Office de l'Environnement examinera
+avec les milieux concernés et avec la Caisse nationale suisse d’assurance
+en cas d’accidents (SUVA) les précautions à prendre dans l’engagement
+des renforts.
+6
+
+En collaboration avec les associations et organisations professionnelles,
+l'Office de l'environnement veille à l'organisation de cours pour ouvriers
+forestiers. Il veille également à inciter toute personne façonnant du bois
+pour son propre usage à se former de manière volontaire.
 Formation
 minimale
 
-Art. 22 1 L’ouvrier forestier qui n’a pas acquis une formation attestée par
-le certificat fédéral de capacité de forestier-bûcheron doit fournir la preuve
-qu’il satisfait au minimum aux exigences suivantes :
-a) il connaît les règles de sécurité du travail propres à la branche;
-b) il comprend les instructions données par ses supérieurs ou par les
-gardes forestiers (buts sylvicoles, etc.) et comprend le plan de coupe;
-c) il reconnaît les cas d’abattage et est apte à appliquer la technique
-d’abattage adaptée à chaque cas sauf, dans les cas compliqués, à
-renoncer à procéder lui-même à l’abattage;
-d) il connaît et applique les méthodes et utilise les moyens permettant
-d’éviter, dans la mesure exigible, les dégâts d’exploitation (abattage,
-chablage, débardage, etc.) au peuplement, au sol, aux voies de
-desserte et aux places de dépôt.
+Art. 228) 1 La formation minimale dans le domaine du bûcheronnage dure
+au minimum 10 jours. Elle est constituée de deux modules. Le second
+module doit être effectué dans les 5 ans qui suivent le premier module.
 2
 
-L’ouvrier forestier qui ne participe qu’aux travaux de débardage ou de
-transport par d’autres moyens (téléphérique, hélicoptère, etc.) doit fournir
-la preuve qu’il satisfait au minimum aux exigences mentionnées à l’alinéa
-1, à l’exception de celles formulées à la lettre c.
-Types de
-formation
-
-Art. 23 1 Avant de se présenter à l’examen, le candidat suit un cours ou se
-forme auprès d’un formateur.
-
+Lorsque les abattages ne concernent que des arbres droits, sains, en
+terrain accessible et d'un diamètre inférieur à 30 cm (sarclage), la
+formation minimale est constituée d'un module de 5 jours.
 7
 
 921.111.1
-
-2
-
-La durée minimale du cours est de dix jours ouvrables. Son programme
-doit être reconnu par le Service des forêts.
 3
 
-Dans le cas d’une formation acquise auprès d’un formateur (entrepreneur
-forestier porteur du CFC de forestier-bûcheron, garde forestier), la durée
-de formation est d’au moins 100 jours ou 800 heures de travail. Le
-candidat doit requérir du Service des forêts une autorisation provisoire de
-travail dans les coupes de bois dont la durée de validité est de douze mois.
-L’autorisation peut être renouvelée deux fois au plus.
-Examen,
-attestation
-
-Art. 24 1 Le Département de l'Environnement et de l'Equipement édicte un
-règlement d’examen.
-2
-
-Dès qu’il remplit les conditions et qu’il se sent prêt à subir l’examen, le
-candidat s’annonce au Service des forêts en fournissant les attestations
-nécessaires.
-3
-
-Le Service des forêts organise l’examen permettant de constater si le
-niveau d’exigences est atteint ou non par un candidat. En cas de succès, il
-délivre une attestation.
+La formation minimale dans le domaine du débardage mécanisé par
+traction au sol dure au minimum 9 jours. Elle est constituée de deux
+modules. Le second module doit être effectué dans les 5 ans qui suivent le
+premier module.
 4
 
-L’examen se déroule sous la surveillance d’un expert désigné par le
-Service des forêts. Les sessions d’examen peuvent être individuelles ou
-collectives.
-5
+La formation minimale dans le domaine du débardage par d'autres
+moyens (cheval, téléphérique, etc.) est évaluée sur la base de l'expérience
+pratique de l'ouvrier forestier dans ces domaines.
+Art. 239)
+Autorisation,
+attestation
 
-Le candidat qui a échoué peut se présenter à un deuxième examen et,
-en cas de nouvel échec, à un troisième examen. Le temps minimum entre
-deux examens est de 6 mois. Après le troisième échec, il perd tout droit
-d’effectuer des coupes de bois pour des tiers contre rémunération.
-Obligation de
-présenter
-l'attestation
-
-Art. 25 Le titulaire de l’attestation est tenu de la présenter sur requête de
-l’employeur et du garde forestier de triage.
-
-Emoluments,
-finance
-d'examen
-
-Art. 26 1 La délivrance de l’autorisation provisoire de travail dans des
-coupes de bois, la prolongation de celle-ci, ainsi que la délivrance de
-l’attestation sont frappées d’émolument.
+Art. 248) 1 Pour les travaux entrant dans le champ d'application de l'article
+21, l'ouvrier forestier doit solliciter auprès de l'Office de l'environnement
+une autorisation provisoire ou une attestation cantonale.
 2
 
-La participation à une session d’examen est subordonnée au paiement
-d’une finance d’inscription.
+Une attestation cantonale d'ouvrier forestier ou d'ouvrier débardeur est
+délivrée à la personne ayant subi avec succès la formation minimale en
+bûcheronnage ou débardage.
+3
+
+Une autorisation provisoire de travail en forêt est délivrées à la personne
+ayant suivi avec succès le premier module de formation minimale. Elle
+permet à la personne titulaire d'effectuer des travaux pour des tiers sous la
+direction et la surveillance d'une personne titulaire d'un CFC de forestierbûcheron ou d'une personne titulaire d'une attestation cantonale depuis au
+moins 3 années. Elle est valable au maximum 5 ans à partir de la date du
+premier module. Elle comprend une attestation cantonale non limitée dans
+le temps pour les sarclages (art. 22, al. 2).
+4
+
+La délivrance d'une autorisation provisoire ou d'une attestation cantonale
+est subordonnée au fait que les cours ou modules aient été dispensés
+selon le programme fédéral de formation pour les ouvriers forestiers et par
+des prestataires contrôlés et accrédités.
+5
+
+En l'absence de formation spécifique existante (notamment pour le
+débardage par d'autres moyens) ou pour d'autres cours de formation
+pouvant être considérés comme équivalents, l'Office de l'environnement
+est compétent pour juger de l'équivalence et délivrer une autorisation
+provisoire ou une attestation cantonale. Dans le doute, l'Office de
+l'environnement peut exiger un contrôle des compétences réalisé par un
+prestataire accrédité.
 
 8
 
 921.111.1
+
+Obligation de
+présenter
+l'autorisation ou
+l'attestation
+
+Art. 258) Le titulaire de l'autorisation provisoire ou de l’attestation
+cantonale est tenu de la présenter sur requête de l’employeur, du garde
+forestier de triage ou d'un agent de l'Office de l'environnement.
+
+Emoluments
+
+Art. 268) La délivrance de l’autorisation provisoire, ainsi que la délivrance
+d'une attestation cantonale, sont frappées d’émolument.
 
 Responsabilité
 de l'employeur
@@ -462,92 +468,38 @@ Art. 27 L’employeur de l’ouvrier forestier répond du respect des exigences
 minimales de formation. Lorsque l’ouvrier forestier fait des coupes pour
 plusieurs employeurs (tâcheron), chaque employeur est tenu de veiller au
 respect de ces exigences.
+Art. 28 et 299)
+CHAPITRE V : Apprentissage de forestier-bûcheron8)
 
-Formation reçue
-en dehors du
-Canton
-
-Art. 28 Le Service des forêts est compétent pour juger de l’équivalence de
-formations reçues en dehors du Canton.
-
-Indemnisation
-des experts
-
-Art. 29 Le mode d’indemnisation de l’article 35 s’applique par analogie.
-CHAPITRE V : Commission d'apprentissage de forestier-bûcheron
-
-Nomination,
-composition
-
-1
-Art. 30
-Le Gouvernement, sur proposition du Département de
-l'Environnement et de l'Equipement, nomme une commission
-d’apprentissage chargée de conseiller le Service des forêts (art. 47, al. 3,
-LFOR).
-2
-
-En font partie d’office les chefs du Service des forêts et du Service de la
-formation professionnelle.
-3
-
-Les autres membres représentent équitablement les organisations
-d’employeurs et d’employés forestiers.
 Organisation
 
-Art. 31 1 Le chef du Service des forêts assume la présidence de la
-commission.
+Art. 308) 1 Les tâches dévolues au Département de l'Environnement et de
+l'Equipement, à l'Office de l'environnement et à la commission
+d'apprentissage de forestier-bûcheron sont attribuées au Département de
+la Formation, de la Culture et des Sports et au Service de la formation des
+niveaux secondaire II et tertiaire. Pour le surplus, la répartition des
+compétences se fait conformément à la législation en matière de formation
+professionnelle.
 2
 
-Le Service des forêts est chargé du secrétariat de la commission.
+L'Office de l'environnement soutient le Service de la formation des
+niveaux secondaire II et tertiaire, notamment pour l'organisation des cours
+et la mise sur pied des examens de fin d'apprentissage.
+3
 
-Tâches
-
-Art. 32 Les tâches de la commission correspondent, par analogie, à celles
-définies par le décret fixant le mandat et les compétences de la
-commission cantonale d’apprentissage et des surveillants5).
-
-Surveillants
-
-Art. 33 La fonction de surveillants de l’apprentissage de forestierbûcheron, au sens du décret précité, est confiée aux membres de la
-commission qui représentent les organisations d’employeurs et
-d’employés.
-
-Examens de fin
-d'apprentissage
-
-1
-Art. 34
-Le Service des forêts organise les examens de fin
-d’apprentissage. Il fait appel aux experts dont il a besoin.
+Une commission intercantonale d'examens et de cours pour apprentis
+forestiers-bûcherons peut être mise sur pied afin d'assurer la supervision
+de ces activités et de conseiller les services précités. Le Département de
+la Formation, de la Culture et des Sports est compétent pour prendre les
+décisions nécessaires à cette fin.
+Art. 31 à 369)
 
 9
 
 921.111.1
-2
 
-Il collabore avec les organisations homologues d’autres cantons, si cette
-mesure présente des avantages didactiques et financiers.
-Indemnisation
-des membres de
-la commission,
-des surveillants
-et des experts
-
-Art. 35 Les indemnités prévues par l’ordonnance du 15 mars 1994 sur les
-surveillants et l’indemnisation de la commission cantonale d’apprentissage
-et des surveillants6) sont applicables aux membres de la commission
-d’apprentissage de forestier-bûcheron et aux surveillants, de même qu’aux
-experts aux examens intermédiaires ou de fin d’apprentissage.
-
-Droit applicable
-
-Art. 36 Les dispositions de la législation fédérale et cantonale relative à la
-formation professionnelle s’appliquent par analogie à l’apprentissage de
-forestier-bûcheron.
 CHAPITRE VI : Le triage forestier
 SECTION 1 : Constitution et organisation
-
 Constitution
 
 Art. 37 1 L’initiative de former un triage avec d’autres collectivités
@@ -582,10 +534,6 @@ Art. 39 La constitution d’un triage, de même que sa modification, sont
 soumises à l’approbation du Département de l'Environnement et de
 l'Equipement.
 
-10
-
-921.111.1
-
 Statut juridique
 
 Art. 40 Le statut juridique du triage forestier est celui d’une corporation de
@@ -597,21 +545,18 @@ triage
 a) Mandat
 
 Art. 41 La commission de triage a les attributions suivantes :
-
-b) Composition
-
-Art. 42 1 La commission se compose des représentants des collectivités
-publiques, des propriétaires qui ont signé la convention et des propriétaires
-privés.
-
 a) coordonner et surveiller les activités du garde forestier et du personnel
 du triage;
 b) nommer le garde forestier de triage et fixer son traitement;
 c) engager du personnel, dans la limite des moyens financiers mis à sa
 disposition par les partenaires;
+
+10
+
+921.111.1
 d) établir le règlement de service du garde forestier de triage et le cahier
 des charges du personnel; le règlement de service du garde forestier
-est soumis au Service des forêts pour ratification;
+est soumis à l'Office de l'environnement pour ratification;
 e) acquérir les équipements nécessaires au fonctionnement du triage,
 dans la limite des moyens financiers mis à sa disposition par les
 partenaires;
@@ -620,7 +565,11 @@ celui-ci;
 g) traiter les différends qui opposent les propriétaires et le public au garde
 forestier ou à d’autres membres du personnel du triage;
 h) assumer les autres tâches qui lui sont déléguées par les partenaires.
+b) Composition
 
+Art. 42 1 La commission se compose des représentants des collectivités
+publiques, des propriétaires qui ont signé la convention et des propriétaires
+privés.
 2
 
 Le nombre de représentants est fixé dans la convention en tenant compte
@@ -644,9 +593,6 @@ de la commission
 
 Art. 44 1 La séance constitutive de la commission de triage est convoquée
 et présidée par l’ingénieur forestier d’arrondissement.
-11
-
-921.111.1
 2
 
 La commission nomme parmi ses membres le président, le viceprésident, le caissier et le secrétaire. Les fonctions de secrétaire et de
@@ -655,6 +601,11 @@ caissier peuvent être cumulées.
 
 La fonction de caissier peut être confiée à une personne ne faisant pas
 partie de la commission.
+
+11
+
+921.111.1
+
 e) Droit de vote,
 quorum
 
@@ -738,9 +689,9 @@ Art. 49 Les volumes déterminants pour fixer l’indemnité due par l’Etat
 pour les activités du garde forestier de triage dans les martelages et dans
 la vulgarisation sont :
 a) dans les forêts des propriétaires signataires de la convention de triage,
-la possibilité fixée dans le plan de gestion approuvé par le Service des
-forêts (forêts soumises à l’obligation du plan de gestion); les volumes
-indiqués sous lettre b pour les autres partenaires;
+la possibilité fixée dans le plan de gestion approuvé par l'Office de
+l'environnement (forêts soumises à l’obligation du plan de gestion); les
+volumes indiqués sous lettre b pour les autres partenaires;
 b) dans les autres forêts, le volume moyen des coupes martelées durant
 les cinq exercices précédents.
 
@@ -794,7 +745,7 @@ augmenté des charges sociales obligatoires des employeurs.
 3
 
 Le versement de la contribution de l’Etat est conditionné au respect des
-exigences formulées par le Service des forêts, dans le cadre de la
+exigences formulées par l'Office de l'environnement, dans le cadre de la
 surveillance des triages.
 CHAPITRE VII : Crédits d'investissement
 Ordre de priorité
@@ -815,7 +766,7 @@ dépôt des
 demandes
 
 Art. 53 Les demandes de crédits d’investissement doivent être déposées
-au Service des forêts au plus tard le 15 mars ou le 15 septembre de
+à l'Office de l'environnement au plus tard le 15 mars ou le 15 septembre de
 l’année souhaitée pour le versement. Ces délais ne sont pas déterminants
 si la demande concerne le remplacement d’un engin ayant déjà bénéficié
 d’un tel crédit.
@@ -826,38 +777,13 @@ consultative
 Art. 54 Une commission consultative de trois membres est désignée par
 le Département de l'Environnement et de l'Equipement pour préaviser les
 demandes de crédits d’investissement.
+CHAPITRE VIII : Dispositions transitoires et finales
+Art. 559)
 
 14
 
 921.111.1
 
-CHAPITRE VIII : Dispositions transitoires et finales
-Formation
-minimale, régime
-transitoire
-
-Art. 55 1 Les ouvriers forestiers qui ne sont pas titulaires du CFC de
-forestier-bûcheron et qui, au moment de l’entrée en vigueur de
-l’ordonnance, ont exercé des activités dans des coupes de bois pour des
-tiers pendant 250 jours ou 2 000 heures de travail au moins durant les cinq
-dernières années peuvent demander au Service des forêts que
-l’attestation mentionnée à l’article 24, alinéa 3, leur soit délivrée. La
-requête en ce sens doit être accompagnée des justificatifs prouvant la
-durée des activités.
-2
-
-Le Service des forêts recueille le préavis des gardes des triages dans
-lesquels le requérant a pratiqué durant les cinq dernières années.
-3
-
-En cas de doute, le Service des forêts peut demander au requérant de se
-soumettre à l’examen prévu à l’article 24, alinéa 3.
-4
-
-Les ouvriers forestiers qui ne sont pas titulaires du CFC de forestierbûcheron et qui ne peuvent prouver une expérience suffisante dans les
-coupes de bois durant les cinq dernières années doivent s’annoncer au
-Service des forêts dans les 9 mois suivant l’entrée en vigueur de
-l’ordonnance. Celui-ci les convoquera à l’examen.
 Abrogation
 
 Art. 56 Sont abrogées :
@@ -878,10 +804,6 @@ propriétaires de forêt et l’Etat;
 l’ordonnance du 5 février 1980 concernant l’apprentissage professionnel
 des forestiers-bûcherons.
 
-15
-
-921.111.1
-
 Entrée en
 vigueur
 
@@ -898,21 +820,36 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Pierre Kohler
 Le chancelier : Sigismond Jacquod
 
+15
+
+921.111.1
+
 1)
-2)
-3)
-4)
-5)
-6)
-7)
 
 RSJU 921.11
 RSJU 921.111
+3)
 RSJU 190.611
+4)
 RSJU 190.11
+5)
 RSJU 413.241
+6)
 RSJU 413.241.1
+7)
 Nouvelle teneur selon le ch. l de l’ordonnance du 20 juin 2006, en vigueur depuis le
 1er septembre 2006
+8)
+Nouvelle teneur selon le ch. l de l’ordonnance du 24 août 2010, en vigueur depuis le
+1er janvier 2011
+9)
+Abrogé(s) par le ch. l de l’ordonnance du 24 août 2010, en vigueur depuis le 1er janvier
+2011
+10)
+Nouvelle dénomination selon le ch. I de la modification du décret d'organisation du
+Gouvernement et de l'administration cantonale du 20 juin 2007, en vigueur depuis le
+1er janvier 2008 (RSJU 172.111). Il a été tenu compte de cette modification dans toute
+la présente ordonnance
+2)
 
 16
