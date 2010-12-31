@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/99480/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/99482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -109,8 +109,8 @@ Art. 8
 kantonalen Mass- und Gewichtsordnung obliegt den ordentlichen Strafverfolgungsbehörden.
 2 Die Eichmeisterinnen und Eichmeister sowie deren Assistenzpersonal haben Widerhandlungen dem
 
-beco [Fassung vom 26. 2. 2003] zu melden. Dieses reicht gegen Fehlbare beim zuständigen
-Untersuchungsrichteramt Strafanzeige ein.
+beco [Fassung vom 26. 2. 2003] zu melden. Dieses reicht gegen Fehlbare bei der zuständigen
+Staatsanwaltschaft [Fassung vom 27. 10. 2010] Strafanzeige ein.
 IV. Rechtspflege
 Art. 9
 1 Gegen Verfügungen der Eichmeisterinnen und Eichmeister sowie des beco [Fassung vom 26. 2. 2003]
@@ -137,11 +137,13 @@ Anhang 1 [Eingefügt am 16. 9. 2009]
 zu Artikel 3 Buchstabe bEichamt BE+2
 1.
 
-Albligen
+.. [Aufgehoben am 1. 12.
 
 32.
 
 Mühlethurnen
+
+2010]
 
 2.
 
@@ -283,111 +285,118 @@ Schlosswil
 
 Kaufdorf
 
-50.
+49a.
 
-Signau
+Schwarzenburg [Eingefügt
+am 1. 12. 2010]
 
 20.
 
 Kehrsatz
 
-51.
+50.
 
-Tägertschi
+Signau
 
 21.
 
 Kiesen
 
-52.
+51.
 
-Toffen
+Tägertschi
 
 22.
 
 Kirchdorf (BE)
 
-53.
+52.
 
-Trimstein
+Toffen
 
 23.
 
 Kirchenthurnen
 
-54.
+53.
 
-Trub
+Trimstein
 
 24.
 
 Konolfingen
 
-55.
+54.
 
-Trubschachen
+Trub
 
 25.
 
 Landiswil
 
-56.
+55.
 
-Wahlern
+Trubschachen
 
 26.
 
 Langnau im Emmental
 
-57.
+56.
 
-Wald (BE)
+... [Aufgehoben am 1. 12.
+2010]
 
 27.
 
 Lauperswil
 
-58.
+57.
 
-Walkringen
+Wald (BE)
 
 28.
 
 Linden
 
-59.
+58.
 
-Wichtrach
+Walkringen
 
 29.
 
 Lohnstorf
 
-60.
+59.
 
-Worb
+Wichtrach
 
 30.
 
 Mirchel
 
-61.
+60.
 
-Zäziwil
+Worb
 
 31.
 
 Mühledorf (BE)
 
-18.
+61.
 
-Lützelflüh
+Zäziwil
 
 Anhang 2 [Eingefügt am 16. 9. 2009]
+
 zu Artikel 3 Buchstabe cEichamt BE+3
 1.
 
 Affoltern i. E.
+
+18.
+
+Lützelflüh
 
 2.
 
@@ -691,13 +700,13 @@ Zielebach
 
 Limpach
 
-23.
-
-Lyssach
-
 45.
 
 Zuzwil (BE)
+
+23.
+
+Lyssach
 
 Anhang 4
 16.8.2000 V
@@ -708,3 +717,7 @@ BAG 00–65, in Kraft am 1. 1. 2001
 2003
 16.9.2009 V
 BAG 09–106, in Kraft am 1. 1. 2010
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011
+1.12.2010 V
+über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011

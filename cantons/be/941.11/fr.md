@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/99480/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/99482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur les poids et mesures (OPM)
 Le Conseil-exécutif du canton de Berne,
-vu les articles 13 et 14 de la loi fédérale du 9 juin 1977 sur la métrologie [RS 941.20] et l’ordonnance
+vu les articles 13 et 14 de la loi fédérale du 9 juin 1977 sur la métrologie [RS 941.20] et l'ordonnance
 fédérale du 15 février 2006 sur les tâches et les compétences des cantons en matière de métrologie [RS
 941.292], [Teneur du 16. 9. 2009]
 sur proposition de la Direction de l'économie publique,
@@ -111,7 +111,7 @@ mesures incombe aux autorités de poursuite pénale ordinaires.
 2 Les vérificateurs et vérificatrices ainsi que leur personnel assistant sont tenus de signaler toute
 
 infraction au beco [Teneur du 26. 2. 2003] . Ce dernier dépose une plainte pénale contre les personnes
-fautives auprès du Service des juges d'instruction compétent.
+fautives auprès du ministère public [Teneur du 27. 10. 2010] compétent.
 IV. Voies de droit
 Art. 9
 1 Les décisions prononcées par les vérificateurs et les vérificatrices ainsi que par le beco [Teneur du 26. 2.
@@ -135,10 +135,10 @@ la présidente: Andres
 le chancelier: Nuspliger
 Approuvée par le Département fédéral de justice et police le 11 septembre 2000
 Annexe 1 [Introduite le 16. 9. 2009]
-à l’article 3, lettre bOffice de vérification BE+2
+à l'article 3, lettre bOffice de vérification BE+2
 1.
 
-Albligen
+... [Abrogé le 1. 12. 2010]
 
 32.
 
@@ -280,6 +280,11 @@ Jaberg
 
 Schlosswil
 
+49a.
+
+Schwarzenburg [Introduit
+le 1. 12. 2010]
+
 19.
 
 Kaufdorf
@@ -334,7 +339,7 @@ Landiswil
 
 56.
 
-Wahlern
+... [Abrogé le 1. 12. 2010]
 
 26.
 
@@ -380,15 +385,16 @@ Zäziwil
 
 Mühledorf (BE)
 
-18.
-
-Lützelflüh
-
 Annexe 2 [Introduite le 16. 9. 2009]
-à l’article 3, lettre cOffice de vérification BE+3
+à l'article 3, lettre cOffice de vérification BE+3
+
 1.
 
 Affoltern i. E.
+
+18.
+
+Lützelflüh
 
 2.
 
@@ -519,7 +525,7 @@ Laupen
 Zollikofen
 
 Annexe 3 [Introduite le 16. 9. 2009]
-à l’article 3, lettre dOffice de vérification BE+4
+à l'article 3, lettre dOffice de vérification BE+4
 1.
 
 Aefligen
@@ -692,13 +698,13 @@ Zielebach
 
 Limpach
 
-45.
-
-Zuzwil (BE)
-
 23.
 
 Lyssach
+
+45.
+
+Zuzwil (BE)
 
 Appendice
 16.8.2000 O
@@ -709,3 +715,8 @@ ROB 03–31 (II.); O sur l'organisation et les tâches de la Direction de l'éco
 ECO, OO ECO); en vigueur dès le 1. 5. 2003
 16.9.2009 O
 ROB 09–106; en vigueur dès le 1. 1. 2010
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
+1.12.2010 O
+ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
