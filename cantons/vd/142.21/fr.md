@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "142.21"
 title: "LOI sur l'aide aux requérants d'asile et à certaines catégories d'étrangers"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cbdf4040-45e3-40d5-8515-e6a802f43313/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/103806fa-cc31-4b83-8dc3-69f3aab18aab/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23805"
 format: "portal-html"
 ---
@@ -496,7 +496,7 @@ décrète
 
 ###### Art. 63 Participation des communes[^24]
 
-<sup>1</sup> La répartition entre l'Etat et les communes des dépenses et revenus engagés en vertu du présent titre ainsi que des articles 7 et 34 à 37 de la présente loi s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^25] .
+<sup>1</sup> Les dépenses et revenus engagés pour l'hospitalisation des personnes qui bénéficient de l'aide d'urgence au titre de la présente loi sont répartis entre l'Etat et les communes selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^25] .
 
 # Titre VIII Contrôle
 
