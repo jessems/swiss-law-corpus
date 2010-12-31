@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/116"
 title: "Ordinanza del 25 novembre 1998 sugli emolumenti per i trasporti pubblici (OEm-TP)"
 short: "OEm-TP"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’Ufficio federale dei trasporti
 742.102
 
 (Ordinanza sugli emolumenti dell’UFT, OseUFT)1
-del 25 novembre 1998 (Stato 1° gennaio 2009)
+del 25 novembre 1998 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 94 della legge federale del 20 dicembre 19572 sulle ferrovie (LFerr);
@@ -105,7 +105,7 @@ chiedono prestazioni a proprio favore.
 
 stazioni a proprio favore. Gli emolumenti sono invece dovuti quando le stesse chiedono una concessione o un’autorizzazione federale oppure rendono necessaria una
 prestazione in qualità di titolari di una tale concessione o autorizzazione.
-3 ...15
+3 …15
 4 Le tasse di privativa non sono riscosse per offerte che beneficiano di indennità
 
 statali o che sono contenute nel progetto FERROVIA 2000.16
@@ -154,7 +154,7 @@ e il collaudo nonché il rilascio e la modifica dell’autorizzazione d’eserci
 impianti elettrici delle imprese di trasporto in concessione, come pure per
 l’autorizzazione di messa in servizio di veicoli trasformati o ripresi da
 altre imprese;
-3. ...19
+3. …19
 4.20 L’emolumento per controlli di veicoli: l’emolumento per i controlli
 periodici tecnici e d’esercizio, per i controlli supplementari nonché per
 le ispezioni dei veicoli delle imprese in concessione di automobili e di
@@ -538,7 +538,7 @@ franchi
 
 a.
 
-...48
+…48
 
 b.49
 
@@ -553,9 +553,8 @@ la modifica o il rinnovo del certificato
 100
 
 1bis Per l’ammissione di categorie speciali è riscosso un emolumento in funzione del
-
 tempo impiegato.50
-2 ...51
+2 …51
 3 È riscossa una parte adeguata delle spese per la formazione di periti esaminatori
 
 organizzata dall’Ufficio federale o su suo mandato.
@@ -622,7 +621,7 @@ di esercizio deroganti57
 nel caso di veicoli e impianti di sicurezza conformemente all’articolo 18w capoverso
 2 Lferr è calcolato in funzione del tempo impiegato, ma ammonta almeno a
 400 franchi.58
-2 ...59
+2 …59
 3
 
 L’emolumento per l’omologazione di tipo di cui all’articolo 7 dell’ordinanza del
@@ -652,14 +651,14 @@ per veicolo.
 
 RS 711
 Nuovo testo giusta l’art. 10 n. 2 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei
-piani di impianti ferroviari (RS 742.142.1).
+piani di impianti ferroviari (RU 2000 741).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5993).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Nuovo testo giusta l’art. 10 n. 2 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei
-piani di impianti ferroviari (RS 742.142.1).
+piani di impianti ferroviari (RU 2000 741).
 Abrogato dall’art. 10 n. 2 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei piani
-di impianti ferroviari (RS 742.142.1).
+di impianti ferroviari (RU 2000 741).
 RS 742.141.1
 Introdotto dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 617). Nuovo testo giusta il n. I dell’O
@@ -801,13 +800,13 @@ a.
 
 il rilascio dell’autorizzazione di ammissione
 
-800
+500
 
 b.
 
 la modifica o il rinnovo dell’autorizzazione di ammissione
 
-500
+300
 
 c.
 
@@ -820,6 +819,12 @@ d.
 l’iscrizione nel registro dei titolari di licenze di condurre
 
 25
+
+e.
+
+una copia autenticata
+
+20
 
 Sezione 5: Filobus
 Art. 28
@@ -886,13 +891,14 @@ rimorchio per il trasporto di persone
 
 100
 
-3 ...66
+3 …66
 
 64
 65
 66
 
-Introdotto dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Introdotto dal n. I dell’O del 16 mar. 2001 (RU 2001 1081). Nuovo testo giusta il n. I
+dell'O del 10 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6153).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Abrogato dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 
@@ -913,14 +919,13 @@ Emolumento per l’approvazione di piani per la navigazione
 per battelli di nuova costruzione o il collaudo di battelli è calcolato come segue:
 franchi
 
-a.68 emolumento di base per battelli di nuova costruzione
+a.68
+
+emolumento di base per battelli di nuova costruzione
+
+b.69 supplemento per passeggero ammesso
 
 8000
-
-b.69
-
-supplemento per passeggero ammesso
-
 14
 
 c.
@@ -1050,7 +1055,7 @@ Introdotto dal n. I dell’O del 16 mar. 2001 (RU 2001 1081). Nuovo testo giusta
 dell’O del 28 feb. 2007 (RU 2007 617).
 Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
 Nuovo testo giusta il n. 1 dell’art. 72 dell’O del 21 dic. 2006 sugli impianti a fune adibiti
-al trasporto di persone (RS 743.011).
+al trasporto di persone (RU 2007 39).
 Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
 RS 711
 
@@ -1132,7 +1137,7 @@ Art. 41
 
 Approvazioni
 
-1 ...84
+1 …84
 2 L’emolumento per l’approvazione di cui all’articolo 6 capoverso 2 dell’ordinanza
 
 del 26 giugno 199185 sulla procedura d’approvazione dei progetti d’impianti a
@@ -1276,71 +1281,13 @@ Allegato
 
 Abrogazione e modifica del diritto vigente:
 1. L’ordinanza del 1° luglio 198792 sugli emolumenti è abrogata.
-2. L’ordinanza del 26 giugno 199193 sulla procedura d’approvazione dei
-progetti d’impianti a corrente forte è modificata come segue:
-Art. 32 lett. a
-...
-
-3. Il regolamento dell’11 gennaio 191894 concernente l’impianto e
-la tenuta del registro dei pegni sulle imprese di strade ferrate e di
-navigazione è modificato come segue:
-Art. 18
-...
-
-4. L’ordinanza dell’8 novembre 197895 sul rilascio della concessione agli
-impianti di trasporto a fune è modificata come segue:
-Art. 14
-...
+2. a 7. …93
 
 92
 93
-94
-95
 
 18
 
 [RU 1987 1052, 1992 573 art. 25 cpv. 3, 1993 1375 art. 7 2599, 1996 146 n. I3 470
 art. 55 cpv. 3]
-[RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3,
-1999 704 II 19 754 all. n. 2. RU 2000 734 art. 18]
-RS 742.211.1. La modifica qui appresso è inserita nell’O menzionata.
-[RU 1978 1806, 1987 1052 art. 52 lett. e, 1989 342, 1996 146 n. I 7, 1997 2779 n. II 50,
-1999 704 n. II 25 754 all. n. 4. RU 2007 39 art. 70 lett. b]
-
-Ordinanza sugli emolumenti dell'UFT
-
-742.102
-
-5. L’ordinanza del 10 marzo 198696 sugli impianti di trasporto a fune è
-modificata come segue:
-Art. 5 cpv. 4
-...
-
-6. L’ordinanza del 6 luglio 195197 sulle filovie è modificata come segue:
-Dbis.
-...
-Art. 25a
-...
-
-7. L’ordinanza del 13 dicembre 199398 sulle prescrizioni in materia
-di gas di scarico dei motori di battelli nelle acque svizzere è modificata
-come segue:
-14.2
-...
-
-96
-97
-98
-
-[RU 1986 632, 1991 1476 art. 34 n. 4, 1994 1233 art. 145, 1997 1008 all. n. 6, 1999 754
-all. n. 5, 2000 2103 all. n. II 3 2538 2777, 2005 4957. RU 2007 39 art. 70 lett. a]
-RS 744.211. La modifica qui appresso è inserita nell’O menzionata.
-RS 747.201.3. La modifica qui appresso è inserita nell’O menzionata.
-
-19
-
-742.102
-
-20
-
-Ferrovie
+Le modifiche possono essere consultate alla RU 1999 754.

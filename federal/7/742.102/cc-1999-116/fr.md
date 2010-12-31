@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/116"
 title: "Ordonnance du 25 novembre 1998 sur les émoluments pour les transports publics (OEmol-TP)"
 short: "OEmol-TP"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20090101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-742.102
 Ordonnance
 sur les émoluments et les taxes
 de l’Office fédéral des transports
+
+742.102
+
 (Ordonnance sur les émoluments de l’OFT, OseOFT)1
-du 25 novembre 1998 (Etat le 1er janvier 2009)
+du 25 novembre 1998 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 94 de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)2,
@@ -106,7 +108,7 @@ lorsqu’elles sollicitent une prestation en leur faveur.
 qu’elles sollicitent une prestation en leur faveur. Elles sont néanmoins soumises à
 émolument lorsqu’elles requièrent une concession ou une autorisation fédérale ou
 lorsqu’elles donnent lieu à une prestation en qualité de titulaires d’une telle concession ou autorisation.
-3 ...15
+3 …15
 4 Les taxes de régale ne sont pas perçues sur les offres indemnisées par les pouvoirs
 
 publics, ni sur les offres comprises dans le projet de RAIL 2000.16
@@ -155,7 +157,7 @@ parties de ceux-ci,
 2. l’émolument d’autorisation d’exploiter: l’émolument pour l’essai, la
 réception, l’octroi et la modification de l’autorisation d’exploiter des
 constructions, des installations et des véhicules, y compris les équipements et dispositifs électriques, des entreprises de transport concessionnaires; de même que pour l’autorisation d’exploiter des véhicules transformés ou repris d’autres entreprises,
-3. ...19
+3. …19
 4.20 l’émolument pour les contrôles des véhicules: l’émolument pour les
 contrôles, contrôles subséquents et inspections, effectués régulièrement,
 de nature technique ou portant sur l’exploitation des véhicules des
@@ -414,7 +416,8 @@ L’émolument peut être calculé en fonction du temps consacré dans les cas n
 6
 
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007 (RO 2007 617).
-Abrogé par le ch. II 66 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+Abrogé par le ch. II 66 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007 (RO 2007 617).
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007 (RO 2007 617).
@@ -544,7 +547,7 @@ a.
 
 Francs
 
-...49
+…49
 
 b.50 première délivrance du permis
 
@@ -559,7 +562,7 @@ modification ou renouvellement du permis
 1bis Un émolument fixé en fonction du temps consacré est perçu pour l’admission
 
 d’une catégorie spéciale.51
-2 ...52
+2 …52
 3 Une participation équitable aux frais est demandée pour la formation d’experts
 
 d’examen organisée par l’office fédéral ou à sa demande.
@@ -632,7 +635,7 @@ et de dérogations aux prescriptions d’exploitation58
 
 véhicules ou des plans des installations de sécurité visés à l’art. 18w, al. 2, LCdF est
 calculé en fonction du temps investi, mais s’élève à 400 francs au moins.59
-2 ...60
+2 …60
 3 L’émolument
 
 pour l’homologation de série selon l’art. 7 de l’ordonnance du
@@ -661,14 +664,14 @@ véhicule.
 
 RS 711
 Nouvelle teneur selon l’art. 10 ch. 2 de l’O du 2 fév. 2000 sur la procédure d’approbation
-des plans des installations ferroviaires (RS 742.142.1).
+des plans des installations ferroviaires (RO 2000 741).
 Nouvelle teneur selon le ch. I de l'O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5993).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
 Nouvelle teneur selon l’art. 10 ch. 2 de l’O du 2 fév. 2000 sur la procédure d’approbation
-des plans des installations ferroviaires (RS 742.142.1).
+des plans des installations ferroviaires (RO 2000 741).
 Abrogé par l’art. 10 ch. 2 de l’O du 2 fév. 2000 sur la procédure d’approbation des plans
-des installations ferroviaires (RS 742.142.1).
+des installations ferroviaires (RO 2000 741).
 RS 742.141.1
 Introduit par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
 Introduit par le ch. I de l’O du 28 fév. 2007 (RO 2007 617). Nouvelle teneur selon le ch. I
@@ -813,13 +816,13 @@ a.
 
 octroi de la licence
 
-800
+500
 
 b.
 
 modification ou renouvellement de la licence
 
-500
+300
 
 c.
 
@@ -832,6 +835,12 @@ d.
 inscription au registre des titulaires d’un certificat de capacité
 
 25
+
+e.
+
+copie authentifiée
+
+20
 
 Section 5
 
@@ -898,13 +907,14 @@ une remorque pour le transport de personnes:
 
 100
 
-3 ...67
+3 …67
 
 65
 66
 67
 
-Introduit par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Introduit par le ch. I de l’O du 16 mars 2001 (RO 2001 1081). Nouvelle teneur selon le
+ch. I de l'O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6153).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
 Abrogé par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
 
@@ -1076,7 +1086,7 @@ Introduit par le ch. I de l’O du 16 mars 2001 (RO 2001 1081). Nouvelle teneur 
 ch. I de l’O du 28 fév. 2007 (RO 2007 617).
 Introduit par le ch. I de l’O du 28 fév. 2007 (RO 2007 617).
 Nouvelle teneur selon l’art. 71 ch. 1 de l’O du 21 déc. 2006 sur les installations à câbles
-(RS 743.011).
+(RO 2007 39).
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007 (RO 2007 617).
 RS 711
 
@@ -1160,7 +1170,7 @@ Art. 41
 
 Approbations
 
-1 ...85
+1 …85
 2 L’émolument pour l’approbation selon l’art. 6, al. 2, de l’ordonnance du 26 juin
 1991 sur la procédure d’approbation des projets d’installations à courant fort86 est
 compris entre 100 et 2000 francs.
@@ -1302,68 +1312,19 @@ Annexe
 Abrogation et modification du droit en vigueur
 1. L’ordonnance du 1er juillet 1987 sur les émoluments de l’OFT93
 est abrogée.
-2. L’ordonnance du 26 juin 1991 sur la procédure d’approbation des
-projets d’installations à courant fort94 est modifiée comme suit:
-Art. 32, let. a
-...
-
-3. Le règlement du 11 janvier 1918 concernant l’organisation et
-la tenue du registre des gages sur les entreprises de chemins de fer et
-de navigation95 est modifié comme suit:
-Art. 18
-...
-
-4. L’ordonnance du 8 novembre 1978 sur l’octroi de concessions aux
-téléphériques96 est modifiée comme suit:
-Art. 14
-...
+2. à 7.…94
 
 93
 94
-95
-96
 
 [RO 1987 1052, 1992 573 art. 25 al. 3, 1993 1375 art. 7 2599, 1996 146 ch. I 3 470
 art. 55 al. 3]
-[RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4,
-1998 54 annexe ch. 3, 1999 704 ch. II 19. RO 2000 734]
-RS 742.211.1. La modification mentionnée ci-dessous est insérée dans ledit règlement.
-[RO 1978 1806, 1987 1052 art. 52 let. e, 1989 342, 1996 146 ch. I 7, 1997 2779 ch. II 50,
-1999 704 ch. II 25 754 annexe ch. 4. RO 2007 39 art. 70 let. b]
+Les modifications peuvent être consultées au RO 1999 754.
 
 17
 
 742.102
 
-Chemins de fer
-
-5. L’ordonnance du 10 mars 1986 sur les installations de transport
-à câbles97:
-Art. 5, al. 4
-...
-
-6. L’ordonnance du 6 juillet 1951 sur les trolleybus98 est modifiée
-comme suit:
-Dbis.
-...
-Art. 25a
-...
-
-7. L’ordonnance du 13 décembre 1993 sur les prescriptions relatives
-aux gaz d’échappement des moteurs de bateaux dans les eaux suisses99
-est modifiée comme suit:
-14.2
-...
-
-97
-
-98
-99
-
 18
 
-[RO 1986 632, 1991 1476 art. 34 ch. 4, 1994 1233 art. 145, 1997 1008 annexe ch. 6, 1999
-754 annexe ch. 5, 2000 2103 annexe ch. II 3 2538 2777, 2005 4957. RO 2007 39 art. 70
-let. a]
-RS 744.211. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 747.201.3. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Chemins de fer
