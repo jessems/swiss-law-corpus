@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.151"
 title: "Règlement d'exécution de la loi d'introduction de la législation fédérale sur les routes nationales"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54878/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54879/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10322"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi d'introduction de la législation fédérale
 sur les routes nationales
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 61 de la loi fédérale sur les routes nationales, du 8 mars 19601);
@@ -31,7 +32,9 @@ arrête:
 
 1. Conseil d'Etat
 
-Article premier3) Outre les compétences qui lui sont attribuées, par la loi, le
+3)
+
+Article premier Outre les compétences qui lui sont attribuées, par la loi, le
 Conseil d'Etat exerce les attributions suivantes:
 a) il statue sur les oppositions consécutives à la mise à l'enquête publique des
 projets définitifs;
@@ -40,13 +43,15 @@ nationales et des mesures permettant l'utilisation rationnelle du sol;
 c) il adjuge les travaux de construction des routes nationales dès que le
 montant de l'adjonction atteint 500.000 francs.
 
-2. Département de Art. 1a4) 1Sous réserve des compétences des autorités fédérales et du
-la gestion du
-Conseil d'Etat, le Département de la gestion du territoire est chargé d'appliquer
+2. Département
+Art. 1a4) 1Sous
+de la gestion du
+Conseil d'Etat,
 territoire
 
-la législation sur les routes nationales.
-
+réserve des compétences des autorités fédérales et du
+le Département de la gestion du territoire est chargé
+d'appliquer la législation sur les routes nationales.
 2
 
 Il exerce notamment les attributions suivantes:
@@ -128,8 +133,8 @@ techniques et annexes.
 5. Recours
 
 Art. 47) Les décisions prises par le Département de la gestion du territoire
-peuvent faire l'objet d'un recours au Tribunal administratif, conformément à la
-loi sur la procédure et la juridiction administratives.
+peuvent faire l'objet d'un recours au Tribunal cantonal, conformément à la loi
+sur la procédure et la juridiction administratives.
 
 6. Entrée en
 vigueur et
@@ -152,4 +157,6 @@ Règlement approuvé par le Conseil fédéral le 30 avril 1969.
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 27 juin 1980 (RLN VII 699), A du 24 mai 2006 (FO 2006 N° 39) et A du
+er
+22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
