@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/87310/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/87311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ rechtzeitig an.
 
 Abwesenheiten
 
-1/2010
+1/2011
 
 1
 
@@ -113,7 +113,7 @@ oder Gegenstandslosigkeit, wird das Geschäft am Protokoll abgeschrieben.
 
 2
 
-1/2010
+1/2011
 
 Geschäftsreglement des Regierungsrates
 
@@ -174,7 +174,7 @@ zember 2003 (177.112), in Kraft gesetzt auf den 1. Juni 2004.
 
 3) Fassung gemäss R des Regierungsrates vom 21. Dezember 1993.
 
-1/2010
+1/2011
 
 3
 
@@ -238,7 +238,7 @@ Der Regierungsrat kann der Staatskanzlei weitere Aufgaben übertragen.
 
 4
 
-1/2010
+1/2011
 
 Geschäftsreglement des Regierungsrates
 
@@ -278,7 +278,7 @@ Inkrafttreten
 2) Jetzt Generalsekretäre.
 3) Aufhebung bisherigen Rechtes, ABl. 1990, Seite 6.
 
-1/2010
+1/2011
 
 5
 
@@ -330,7 +330,7 @@ Claudius Graf-Schelling, Dr. iur.
 
 6
 
-1/2010
+1/2011
 
 172.1
 
@@ -364,11 +364,12 @@ Kultur: Kantonsbibliothek; Kulturamt; Amt für Archäologie.
 Das Departement ist auch zuständig für Kinder-, Jugend- und Familienfragen sowie für die Verwaltung des Lotterie- und des Sport-Toto-Fonds.
 Es verkehrt mit der Pädagogischen Hochschule Thurgau.
 
-1) Fassung gemäss RRB vom 24. November 2009, in Kraft gesetzt auf den 1. Ja-
+1) Fassung
 
-nuar 2010.
+gemäss RRB vom 24. November 2009, in Kraft gesetzt auf den
+1. Januar 2010.
 
-1/2010
+1/2011
 
 7
 
@@ -377,11 +378,22 @@ nuar 2010.
 Geschäftsreglement des Regierungsrates
 
 Departement für Justiz und Sicherheit (DJS)
+
+1)
+
 Generalsekretariat;
 Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und
-Notariatsinspektorat; Konkursamt und Betreibungsinspektorat; Staatsanwaltschaft; Jugendanwaltschaft; Kantonales Untersuchungsrichteramt;
-Bezirksämter; Kalchrain Massnahmenzentrum für junge Erwachsene;
-Strassenverkehrsamt; Eichamt; Migrationsamt; Jagd- und Fischereiverwaltung;
+Notariatsinspektorat;
+Konkursamt
+und
+Betreibungsinspektorat;
+Staatsanwaltschaft;
+Kalchrain
+Massnahmenzentrum
+für
+junge
+Erwachsene; Strassenverkehrsamt; Eichamt; Migrationsamt; Jagd- und
+Fischereiverwaltung;
 Sicherheit: Kantonspolizei; Amt für Bevölkerungsschutz und Armee;
 Feuerschutzamt.
 Das Departement ist auch zuständig für die Justizverwaltung, das
@@ -404,6 +416,11 @@ Soziales: Fürsorgeamt; Gesundheitsamt; Kantonsärztlicher Dienst; Kantonsapothe
 Das Departement verkehrt mit der Thurgauer Kantonalbank und der Spital
 Thurgau AG. Es ist auch zuständig für das Salzregal.
 
+1) Fassung
+
+gemäss RRV vom 21. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
+
 8
 
-1/2010
+1/2011
