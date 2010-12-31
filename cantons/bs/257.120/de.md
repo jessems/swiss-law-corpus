@@ -1,69 +1,162 @@
 ---
 jurisdiction: "BS"
 number: "257.120"
-title: "Verordnung über die Befugnisse innerhalb der Staatsanwaltschaft"
+title: "Verordnung über die Befugnisse der Staatsanwaltschaft"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/13199/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/13201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3222"
 format: "pdf"
 ---
 
-Befugnisse innerhalb der Staatsanwaltschaft: V
+Befugnisse der Staatsanwaltschaft: V
 
 257.120
 
-Verordnung über die Befugnisse innerhalb
-der Staatsanwaltschaft
-Vom 16. Dezember 1997
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 10 Abs. 1
-und § 96 Abs. 3 der Strafprozessordnung des Kantons Basel-Stadt vom
-8. Januar 19971), beschliesst:
-Ermittlungs- und Verzeigungskompetenz
-§ 1. Bei der Staatsanwaltschaft gelten im Sinne von § 22 und § 134 der
-Strafprozessordnung als Behörden der Strafrechtspflege und als untersuchende Behörde:
-– Staatsanwältinnen und Staatsanwälte;
-– akademische Mitarbeiterinnen und akademische Mitarbeiter;
-– juristische Volontärinnen und juristische Volontäre;
-– Kriminalkommissärinnen und Kriminalkommissäre,
-Untersuchungsbeamtinnen und Untersuchungsbeamte,
-Revisorinnen und Revisoren,
+Verordnung über die Befugnisse der Staatsanwaltschaft
+Vom 21. Dezember 2010 (Stand 1. Januar 2011)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf die §§ 5 Abs. 2, 28 und 36 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom
+13. Oktober 2010 1),
+beschliesst:
+
+1. Befugnisse 2)
+§ 1.
+
+Grundsatz
+
+Zur Durchführung von Ermittlungen und Untersuchungen sind folgende Mitarbeitende der Staatsanwaltschaft befugt:
+a)
+Staatsanwältinnen und Staatsanwälte sowie Jugendanwältinnen und Jugendanwälte;
+b)
+Kriminalkommissärinnen und Kriminalkommissäre sowie Jugendkriminalkommissärinnen und Jugendkriminalkommissäre;
+c)
+Detektivpersonal;
+d)
+zugeteilte Polizistinnen und Polizisten;
+e)
+Untersuchungsbeamtinnen und Untersuchungsbeamte;
+f)
 Untersuchungsassistentinnen und Untersuchungsassistenten;
-– detachierte Beamtinnen und detachierte Beamte des Justiz- und Sicherheitsdepartementes.2)
+g)
+Revisorinnen und Revisoren;
+h)
+Sozialarbeiterinnen und Sozialarbeiter der Jugendanwaltschaft;
+i)
+Akademische Mitarbeiterinnen und Mitarbeiter;
+j)
+Volontärinnen und Volontäre.
+2
+Die Staatsanwältinnen und Staatsanwälte sowie Jugendanwältinnen
+und Jugendanwälte verfügen als Verfahrensleitende über sämtliche
+Befugnisse, welche ihnen die entsprechenden Verfahrensvorschriften
+einräumen und durch diese Verordnung nicht eingeschränkt werden.
+
+1
+
+§ 2.
+
 Delegation von Befugnissen
-§ 2. Zur Vornahme folgender Amtshandlungen sind neben den
-Staatsanwältinnen und Staatsanwälten auch die akademischen Mitarbeiterinnen und akademischen Mitarbeiter, die Kriminalkommissärinnen und Kriminalkommissäre und die Untersuchungsbeamtinnen und
-Untersuchungsbeamten befugt:
-– zur Befragung von Zeuginnen und Zeugen (§ 50 StPO);
-– zum Erlass von Vorführungsbefehlen (§ 66 Abs. 1 StPO);
-– zur Entlassung Festgenommener aus dem Polizeigewahrsam
-(§ 68 Abs. 2 StPO);
-– zum Entscheid über die Bewilligung von Besuchen (§ 73 Abs. 2
+
+Die Kriminalkommissärinnen, Kriminalkommissäre, Jugendkriminalkommissärinnen, Jugendkriminalkommissäre, Untersuchungsbeamtinnen, Untersuchungsbeamten sowie die akademischen Mitarbeiterinnen und Mitarbeiter sind zu folgenden Amtshandlungen befugt:
+a)
+Zeuginnen und Zeugen einvernehmen (Art. 142 Abs. 2
 StPO);
-– zur Anordnung erkennungsdienstlicher Behandlungen (§ 76 Abs. 1
-StPO);
-– zur Anordnung von Personen- und Sachdurchsuchungen (§ 78
-StPO).
+
+1
 
 1)
 2)
 
 SG 257.100.
-§ 1 alinea 5 geändert durch § 3 Ziff. 30 der ZuständigkeitsV vom 9. 12. 2008
-(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern.
+
+1.1.2011
+
+86
 
 1
-1. 1. 2009 81
+
+257.120
+b)
+
+Strafprozess / Rechtshilfe / Opferhilfe
+
+im Rahmen der Vollzugskompetenzen Sachverständige ernennen und beauftragen, ausgenommen zur psychiatrischen Begutachtung (Art. 184 StPO);
+c)
+Vorführungen anordnen (Art. 207 Abs. 2 StPO);
+d)
+aus der vorläufigen Festnahme entlassen (Art. 219 Abs. 3
+StPO);
+e)
+Besuchsbewilligungen erteilen (Art. 235 Abs. 2 StPO);
+f)
+Durchsuchungen von Personen und Gegenständen anordnen
+(Art. 249 StPO);
+g)
+erkennungsdienstliche Erfassung anordnen (Art. 260 Abs. 2
+bis 4 StPO);
+h)
+Eröffnungsverfügung erlassen (Art. 309 Abs. 3 StPO);
+i)
+Untersuchung auf weitere Personen oder weitere Straftaten
+ausdehnen (Art. 311 Abs. 2 StPO).
+2
+Alle zur Durchführung von Ermittlungen und Untersuchungen ermächtigte Mitarbeitende sind zu folgenden Amtshandlungen befugt:
+a)
+Übersetzerinnen und Übersetzer beiziehen (Art. 68 Abs. 1
+StPO);
+b)
+Richtigkeit von Protokollen bestätigen und Verantwortung
+für vollständige und richtige Protokollführung tragen (Art. 76
+Abs. 2 und 3 StPO);
+c)
+einvernommenen Personen gestatten, ihre Aussagen selbst zu
+diktieren (Art. 78 Abs. 4 StPO);
+d)
+Protokolle berichtigen (Art. 79 StPO);
+e)
+neue Termine bei Wiederherstellung von Fristen festsetzen
+(Art. 94 Abs. 5 StPO);
+f)
+für systematische Aktenablage und fortlaufende Erfassung in
+einem Verzeichnis sorgen (Art. 100 Abs. 2 StPO);
+g)
+darauf achten, dass unverzüglich Verteidigung bestellt wird,
+wenn ein Fall notwendiger Verteidigung vorliegt (Art. 131
+Abs. 1 StPO);
+h)
+beschuldigte Personen und Auskunftspersonen einvernehmen
+(Art. 142 Abs. 1 StPO);
+i)
+zur Verwendung schriftlicher Unterlagen während der Einvernahme zustimmen (Art. 143 Abs. 6 StPO);
+j)
+vorladen (Art. 201 Abs. 1, Art. 206 Abs. 1 StPO);
+k)
+Post kontrollieren (Art. 235 Abs. 2 und 3 StPO).
+3
+Die Mitglieder der Opferbefragungsgruppe der Jugendanwaltschaft
+sind ebenfalls befugt, Zeuginnen und Zeugen einzuvernehmen
+(Art. 142 Abs. 2 StPO). Dieselbe Kompetenz kommt allen übrigen
+zur Durchführung von Ermittlungen und Untersuchungen befugten
+Mitarbeitenden zu, sofern sie über eine Ermächtigung einer Staatsanwältin, eines Staatsanwalts, einer Jugendanwältin oder eines Jugendanwalts im Einzelfall verfügen.
+4
+Kriminalkommissärinnen, Kriminalkommissäre, Jugendkriminalkommissärinnen und Jugendkriminalkommissäre sind ausserdem befugt, vorläufig festgenommene Personen länger als drei Stunden festzuhalten (Art. 219 Abs. 5 StPO) und bei vorläufig festgenommenen
+Personen die Durchsuchung von Aufzeichnungen anzuordnen
+(Art. 246 StPO).
+
+2
+
+Befugnisse der Staatsanwaltschaft: V
 
 257.120
 
-Strafprozess · Rechtshilfe · Opferhilfe
+2. Schlussbestimmung
 
-2
+Die Verordnung über die Befugnisse der Staatsanwaltschaft ist zu publizieren. Sie wird am 1. Januar 2011 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über die Befugnisse innerhalb der Staatsanwaltschaft vom 16. Dezember 1997 aufgehoben.
 
-Zur Vorladung von Angeschuldigten, Zeuginnen und Zeugen, Auskunftspersonen, Sachverständigen und Übersetzerinnen und Übersetzern gemäss §§ 61 und 62 StPO und zum Entscheid über Anträge bezüglich Durchführung der Beweisaufnahme gemäss § 108 Abs. 3 StPO
-sind sämtliche in § 1 aufgeführten Personen befugt.
-Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit der
-Strafprozessordnung vom 8. Januar 1997 auf den 1. Januar 1998 wirksam.
+1.1.2011
 
-2
+86
+
+3
