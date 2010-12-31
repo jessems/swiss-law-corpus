@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "921.100"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/73981/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/73983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14642"
 format: "pdf"
 ---
@@ -27,12 +27,11 @@ Art. 1
 Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über Zweck
 den Wald.
 Art. 2
-Eine mit Waldbäumen und Waldsträuchern bestockte Fläche gilt als Begriff des
-Wald, wenn sie folgende quantitativen Minimalerfordernisse auf- Waldes;
+Eine mit Waldbäumen und Waldsträuchern bestockte Fläche gilt Begriff des
+als Wald, wenn sie folgende quantitativen Minimalerfordernisse Waldes;
 quantitative
-weist:
-Minimalerfordernisse
-a) 800 m2 Fläche mit Einschluss eines 2 m breiten Waldsaumes;
+aufweist:
+Minimalera) 800 m2 Fläche mit Einschluss eines 2 m breiten Waldsaumes; fordernisse
 b) 12 m Breite mit Einschluss eines je 2 m breiten Waldsaumes;
 c) auf Einwuchsflächen ein Alter der Bestockung von 20 Jahren.
 
@@ -72,21 +71,21 @@ Rodungen
 
 Kantonales Waldgesetz
 Art. 4
-1
 Die Einleitung und Durchführung des Rodungsverfahrens richtet
 sich nach den baurechtlichen Vorschriften über die Verfahrenskoordination.
 2
 Das Rodungsgesuch ist beim Gemeinderat einzureichen, durch
 die Gemeinde im Amtsblatt auszuschreiben und, wenn möglich mit
-den übrigen Gesuchsunterlagen des Werkes, für das gerodet werden soll, während 30 Tagen öffentlich aufzulegen. 3)
-Art. 5
+den übrigen Gesuchsunterlagen des Werkes, für das gerodet wer3)
+den soll, während 30 Tagen öffentlich aufzulegen.
 1
-Wer zum Rekurs gegen die Rodungsbewilligung berechtigt ist,
+
+Art. 5
+1 Wer zum Rekurs gegen die Rodungsbewilligung berechtigt ist,
 kann innert der Auflagefrist beim Gemeinderat schriftlich Einwendungen erheben oder die Zustellung des Rodungsentscheides und
 allfälliger weiterer Bewilligungen verlangen.
-2
-Die Einwendungen sind zur Stellungnahme innert 20 Tagen an die
-Gesuchstellerin oder den Gesuchsteller weiterzuleiten.
+2 Die Einwendungen sind zur Stellungnahme innert 20 Tagen an
+die Gesuchstellerin oder den Gesuchsteller weiterzuleiten.
 Art. 6
 Wer nicht innert der Auflagefrist den Rodungsentscheid verlangt
 oder Einwendungen erhebt, verwirkt das Rekursrecht.
@@ -96,42 +95,34 @@ das Departement weiterzuleiten. Dieses berücksichtigt im kurz zu
 begründenden Entscheid die wesentlichen Vorbringen der Verfahrensbeteiligten.
 Art. 8
 1
-Grundeigentümerinnen und Grundeigentümer, deren Grundstücke
-durch eine Rodungsbewilligung erhebliche Vorteile erfahren, haben
-eine Abgabe zu leisten. Die Abgabe entspricht zwei Dritteln des
-Vorteils. Diese wird zu vier Fünfteln auf den Kanton und zu einem
-Fünftel auf die Standortgemeinde aufgeteilt.
-2
-Der Vorteil errechnet sich wie folgt: Vom Wert der Nutzung sind
+Grundeigentümerinnen und Grundeigentümer, deren Grundstücke durch eine Rodungsbewilligung erhebliche Vorteile erfahren,
+haben eine Abgabe zu leisten. Die Abgabe entspricht zwei Dritteln
+des Vorteils. Diese wird zu vier Fünfteln auf den Kanton und zu einem Fünftel auf die Standortgemeinde aufgeteilt.
+2 Der Vorteil errechnet sich wie folgt: Vom Wert der Nutzung sind
 der Wert des Waldes vor der Rodungsbewilligung sowie der gesamte Aufwand im Zusammenhang mit der Rodungsbewilligung
 einschliesslich Rodungsersatz und der Nutzung abzuziehen.
-3
-Die Abgabe ist für Walderhaltungsmassnahmen zu verwenden.
+3 Die Abgabe ist für Walderhaltungsmassnahmen zu verwenden.
 
 Schaffhauser Rechtsbuch 1997
 
-921.100
-
 Kantonales Waldgesetz
 
+921.100
+
 Art. 9
+1 Das Departement entscheidet über den Vorteilsausgleich.
 Verfahren
-Das Departement entscheidet über den Vorteilsausgleich.
 2
 Gegen den Entscheid des Departementes kann innert 30 Tagen
-die kantonale Schätzungskommission für Enteignungen angerufen
-werden.
-3
-Das Verfahren richtet sich nach den Bestimmungen des kantonalen Enteignungsgesetzes.
-1
-
+die Kommission für Enteignungen, Gebäudeversicherung und
+6)
+Brandschutz angerufen werden.
+3 Das Verfahren richtet sich nach den Bestimmungen des kantonalen Enteignungsgesetzes.
 Art. 10
-1
-Der Vorteilsausgleich wird fällig auf den Beginn der neuen Nut- Fälligkeit und
+1 Der Vorteilsausgleich wird fällig auf den Beginn der neuen Nut- Fälligkeit und
 zung. Das Departement kann auf Begehren hin Abschlagszahlun- Sicherstellung
 gen entsprechend der Realisierungsphase der Nutzung einräumen.
-2
-Für Vorteilsausgleichsforderungen hat der Kanton ein gesetzliches Pfandrecht im Sinne von Art. 836 ZGB und Art. 119 EG zum
+2 Für Vorteilsausgleichsforderungen hat der Kanton ein gesetzliches Pfandrecht im Sinne von Art. 836 ZGB und Art. 119 EG zum
 ZGB.
 3
 Das Departement hat das Pfandrecht innert drei Monaten nach
@@ -140,69 +131,67 @@ eintragen zu lassen. Wird das Pfandrecht nicht innert dieser Frist
 eingetragen, so verfällt es.
 Art. 11
 1
-Das Waldfeststellungsgesuch ist mit dem Nachweis eines schutz- Waldfeststellungswürdigen Interesses dem Kantonsforstamt einzureichen.
+Das Waldfeststellungsgesuch ist mit dem Nachweis eines Waldfeststellungsschutzwürdigen Interesses dem Kantonsforstamt einzureichen.
 gesuch;
-2
-Das Kantonsforstamt legt das Waldfeststellungsgesuch während Einreichung und
-Auflage
+2 Das Kantonsforstamt legt das Waldfeststellungsgesuch während Einreichung und
 3)
+Auflage
 30 Tagen in den betroffenen Gemeinden öffentlich auf.
-3
-Die Gemeinde weist die betroffenen Grundeigentümerinnen und
+3 Die Gemeinde weist die betroffenen Grundeigentümerinnen und
 Grundeigentümer mit eingeschriebenem Brief auf die Auflage hin.
 Die Auflage ist im Amtsblatt auszuschreiben.
 Art. 12
-1
-Wer ein schutzwürdiges Interesse dartut, kann gegen das Wald- Einwendungen;
+1 Wer ein schutzwürdiges Interesse dartut, kann gegen das Wald- Einwendungen;
 des
 feststellungsgesuch innert der Auflagefrist mit schriftlicher Begrün- Verwirkung
 Rekursrechts
 dung beim Departement Einwendungen erheben oder den Waldfeststellungsentscheid verlangen.
-2
-Wer nicht innert der Auflagefrist den Entscheid verlangt oder Einwendungen erhebt, verwirkt das Rekursrecht.
-Art. 13
-Das Departement leitet Einwendungen an die Gesuchstellerin oder Entscheid
-den Gesuchsteller weiter und setzt eine Frist zur Stellungnahme
-an. Vor seinem Entscheid hört es die betroffene Gemeinde an.
+2 Wer nicht innert der Auflagefrist den Entscheid verlangt oder
+Einwendungen erhebt, verwirkt das Rekursrecht.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2011
 
 3
 
 921.100
+
+Kantonales Waldgesetz
+
+Entscheid
+
+Art. 13
+Das Departement leitet Einwendungen an die Gesuchstellerin oder
+den Gesuchsteller weiter und setzt eine Frist zur Stellungnahme
+an. Vor seinem Entscheid hört es die betroffene Gemeinde an.
 
 Rechtsmittel
 gegen
 Rodungsbewilligungen und
 Waldfeststellungsentscheide
 
-Kantonales Waldgesetz
 Art. 14
-1
 Gegen Rodungsbewilligungen und Waldfeststellungsentscheide
 des Departementes können die Berechtigten innert 20 Tagen ab
 Erhalt beim Regierungsrat Rekurs erheben. Das Verfahren richtet
 sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen.
-2
-Zum Rekurs ist berechtigt, wer durch die angefochtene Anordnung berührt ist und ein schutzwürdiges Interesse an ihrer Aufhebung oder Änderung hat.
+2 Zum Rekurs ist berechtigt, wer durch die angefochtene Anordnung berührt ist und ein schutzwürdiges Interesse an ihrer Aufhebung oder Änderung hat.
+1
 
 III.
 
 Zugänglichkeit
 
-Veranstaltunge
-n
+Veranstaltungen
 
 4
 
 Betreten und Befahren des Waldes
 
 Art. 15
-1
-Waldeigentümerinnen und Waldeigentümer haben alles zu unterlassen, was die Zugänglichkeit des Waldes einschränken könnte.
-2
-Einzäunungen und andere Zutrittsbeschränkungen sind gestattet:
+1 Waldeigentümerinnen und Waldeigentümer haben alles zu unterlassen, was die Zugänglichkeit des Waldes einschränken könnte.
+2 Einzäunungen und andere Zutrittsbeschränkungen sind gestattet:
 a) zum Schutz von Jungwuchsflächen;
 b) zum Schutz von Pflanzen und wildlebenden Tieren;
 c) zum Schutz von öffentlichen Bauten und Anlagen;
@@ -217,43 +206,37 @@ sich ans Wegnetz halten.
 Zuständig für die Erteilung der Bewilligung ist der Gemeinderat.
 Führt eine Veranstaltung über Hoheitsgebiet mehrerer Gemeinden,
 ist der Gemeinderat derjenigen Gemeinde zuständig, deren Waldgebiet am meisten betroffen ist. Der Gemeinderat trifft den Entscheid über das Gesuch im Einvernehmen mit den übrigen betroffenen Gemeinden.
-3
-Vor dem Entscheid über das Gesuch sind das Kantonsforstamt
+3 Vor dem Entscheid über das Gesuch sind das Kantonsforstamt
 und die kantonale Jagdbehörde anzuhören.
-4
-Die Bewilligung ist zu verweigern bei ungeeignetem Zeitpunkt, ungeeignetem Ort oder ungeeigneter Routenführung oder zu häufiger
-Abfolge von bewilligungspflichtigen Veranstaltungen in derselben
-Gegend.
 
 Schaffhauser Rechtsbuch 1997
 
-921.100
-
 Kantonales Waldgesetz
 
-Art. 17
-MotorfahrzeugWaldstrassen dürfen nur mit Motorfahrzeugen befahren werden:
-verkehr
-a) zu forstlichen Zwecken;
-b) für militärische und andere öffentliche Aufgaben (Art. 15 Abs. 1
-WaG);
-c) zu jagdlichen und landwirtschaftlichen Zwecken sowie zur Pflege der Naturschutzgebiete.
-2
-Die Gemeinden können zulassen, dass Waldstrassen zu weiteren
-Zwecken befahren werden dürfen, wenn nicht die Walderhaltung
-oder andere öffentliche Interessen dagegen sprechen.
-3
-Waldstrassen im Sinne dieses Gesetzes sind Strassen, die durch
-den Wald führen, eine Fahrbahnbreite von höchstens 3,5 m aufweisen und vornehmlich der Pflege und Nutzung des Waldes dienen.
-1
+921.100
 
+4
+Die Bewilligung ist zu verweigern bei ungeeignetem Zeitpunkt,
+ungeeignetem Ort oder ungeeigneter Routenführung oder zu häufiger Abfolge von bewilligungspflichtigen Veranstaltungen in derselben Gegend.
+
+Art. 17
+1 Waldstrassen dürfen nur mit Motorfahrzeugen befahren werden:
+Motorfahrzeugverkehr
+a) zu forstlichen Zwecken;
+b) für militärische und andere öffentliche Aufgaben (Art. 15 Abs.
+1 WaG);
+c) zu jagdlichen und landwirtschaftlichen Zwecken sowie zur
+Pflege der Naturschutzgebiete.
+2 Die Gemeinden können zulassen, dass Waldstrassen zu weiteren Zwecken befahren werden dürfen, wenn nicht die Walderhaltung oder andere öffentliche Interessen dagegen sprechen.
+3 Waldstrassen im Sinne dieses Gesetzes sind Strassen, die durch
+den Wald führen, eine Fahrbahnbreite von höchstens 3,5 m aufweisen und vornehmlich der Pflege und Nutzung des Waldes dienen.
 Art. 18
 Die Gemeinden sorgen für die entsprechende Signalisation oder Signalisation
-und
+und Ausnahmen
 bringen Einrichtungen an, die das Befahren verhindern.
-Ausnahmen
+vom Fahrverbot
 2
-Aus wichtigen Gründen können die Gemeinden Ausnahmen vom vom Fahrverbot
+Aus wichtigen Gründen können die Gemeinden Ausnahmen vom
 Fahrverbot bewilligen.
 1
 
@@ -266,19 +249,12 @@ Art. 19
 Nachteilige Nutzungen wie Waldweide und Niederhalten von Nachteilige
 Nutzungen
 Bäumen sind unzulässig.
-2
-Aus wichtigen Gründen kann das Departement solche Nutzungen
+2 Aus wichtigen Gründen kann das Departement solche Nutzungen
 unter Auflagen und Bedingungen bewilligen.
 Art. 20
-1
-Der Abstand von Bauten und Anlagen zum Wald beträgt mindes- Waldabstand
+1 Der Abstand von Bauten und Anlagen zum Wald beträgt mindes- Waldabstand
 tens 10 m innerhalb der Bauzone und 30 m in den übrigen Gebieten.
-2
-Der Besitzstand näher gelegener Bauten wird gewahrt.
-Art. 21
-Wo es der Schutz von Menschen oder erheblichen Sachwerten er- Schutz vor
-fordert, ordnet der Regierungsrat die Sicherung von Rutsch-, Erosi- Naturereignissen
-ons- und Steinschlaggebieten an.
+2 Der Besitzstand näher gelegener Bauten wird gewahrt.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -288,7 +264,12 @@ Schaffhauser Rechtsbuch 1997
 
 921.100
 
+Schutz vor
+Naturereignissen
+
 Kantonales Waldgesetz
+Art. 21
+Wo es der Schutz von Menschen oder erheblichen Sachwerten erfordert, ordnet der Regierungsrat die Sicherung von Rutsch-, Erosions- und Steinschlaggebieten an.
 
 V.
 
@@ -304,75 +285,55 @@ Aufgabe der
 Gemeinden;
 Waldfunktionsplan
 
-Information und
-Mitwirkung
-
 6
 
 Pflege und Nutzung des Waldes
 
 Art. 22
-1
-Die forstliche Planung stellt sicher, dass der Wald seine Funktionen nachhaltig erfüllen kann. Sie berücksichtigt die Interessen der
+1 Die forstliche Planung stellt sicher, dass der Wald seine Funktionen nachhaltig erfüllen kann. Sie berücksichtigt die Interessen der
 Bewirtschaftung des Waldes, des Natur- und Landschaftsschutzes
 sowie der Raumplanung.
-2
-Der Regierungsrat erlässt Vorschriften für die forstliche Planung
+2 Der Regierungsrat erlässt Vorschriften für die forstliche Planung
 und auf die Waldfunktionen abgestimmte Bewirtschaftungsvorschriften. Die Bewirtschaftungsvorschriften orientieren sich an den
 Grundsätzen des naturnahen Waldbaus.
 Art. 23
-1
-Der Regierungsrat erstellt periodisch ein kantonales Waldinventar
+1 Der Regierungsrat erstellt periodisch ein kantonales Waldinventar
 und einen kantonalen Waldplan. Er berücksichtigt dabei die Vorgaben der Richtplanung.
-2
-Das kantonale Waldinventar gibt Auskunft über den Zustand und
+2 Das kantonale Waldinventar gibt Auskunft über den Zustand und
 die Entwicklung des Waldes und umfasst die wichtigsten forstpolitischen Ziele.
-3
-Der kantonale Waldplan enthält die kantonalen Schutzzonen gemäss dem Bundesgesetz über die Raumplanung und der Naturund Heimatschutzgesetzgebung, die Waldreservate, die Wälder mit
-besonderer Schutzfunktion sowie weitere Wälder mit Funktionen
-von kantonaler Bedeutung.
+3 Der kantonale Waldplan enthält die kantonalen Schutzzonen gemäss dem Bundesgesetz über die Raumplanung und der Naturund Heimatschutzgesetzgebung, die Waldreservate, die Wälder
+mit besonderer Schutzfunktion sowie weitere Wälder mit Funktionen von kantonaler Bedeutung.
 Art. 24
+1
 Der Gemeinderat erlässt nach Massgabe des kantonalen Waldplanes für das Hoheitsgebiet der Gemeinde einen Waldfunktionsplan. Er kann mit der Ausarbeitung der Grundlagen das Kantonsforstamt oder Private beauftragen.
-2
-Die Waldfunktionspläne bedürfen der Genehmigung des Regierungsrates und sind für die Behörden verbindlich.
+2 Die Waldfunktionspläne bedürfen der Genehmigung des Regierungsrates und sind für die Behörden verbindlich.
 3
-Die Waldfunktionspläne sind in der Regel mindestens alle zwanzig
-Jahre zu überprüfen und nötigenfalls anzupassen.
-1
-
-Art. 25
-1
-Die zuständigen Behörden orientieren die Öffentlichkeit über
-Stand, Ablauf, Inhalt und Ziele der überbetrieblichen Waldplanung
-und ermöglichen in geeigneter Weise eine rechtzeitige Mitwirkung
-der Bevölkerung.
+Die Waldfunktionspläne sind in der Regel mindestens alle zwanzig Jahre zu überprüfen und nötigenfalls anzupassen.
 
 Schaffhauser Rechtsbuch 1997
 
+Kantonales Waldgesetz
+
 921.100
 
-Kantonales Waldgesetz
-Sie nehmen Anregungen und Einwände entgegen, prüfen diese
+Art. 25
+1 Die zuständigen Behörden orientieren die Öffentlichkeit über Information und
+Stand, Ablauf, Inhalt und Ziele der überbetrieblichen Waldplanung Mitwirkung
+und ermöglichen in geeigneter Weise eine rechtzeitige Mitwirkung
+der Bevölkerung.
+2 Sie nehmen Anregungen und Einwände entgegen, prüfen diese
 bei der weiteren Bearbeitung und beantworten sie in geeigneter
 Form.
-
-2
-
 Art. 26
-Die öffentlichen Waldeigentümer erstellen nach Massgabe des Aufgabe der
-kantonalen Waldinventars und der kommunalen Waldfunktionsplä- öffentlichen
-Waldeigenne Betriebspläne, welche für Pflege und Nutzung verbindlich sind. tümer; BetriebsDie Umsetzung der Betriebspläne erfolgt nach betriebswirtschaftli- plan
-chen Grundsätzen.
-2
-Zwei oder mehrere öffentliche Waldeigentümer können für Waldungen in derselben Gegend einen gemeinsamen Betriebsplan
+1 Die öffentlichen Waldeigentümer erstellen nach Massgabe des Aufgabe der
+kantonalen Waldinventars und der kommunalen Waldfunktions- öffentlichen
+Waldeigenpläne Betriebspläne, welche für Pflege und Nutzung verbindlich tümer; Betriebssind. Die Umsetzung der Betriebspläne erfolgt nach betriebswirt- plan
+schaftlichen Grundsätzen.
+2 Zwei oder mehrere öffentliche Waldeigentümer können für Waldungen in derselben Gegend einen gemeinsamen Betriebsplan
 erstellen.
-3
-Die Betriebspläne bedürfen der Genehmigung des Departementes.
-1
-
+3 Die Betriebspläne bedürfen der Genehmigung des Departementes.
 Art. 27
-1
-Zum langfristigen Schutz und zur Erhaltung von ökologisch be- Waldreservate
+1 Zum langfristigen Schutz und zur Erhaltung von ökologisch be- Waldreservate
 sonders wertvollen Waldgebieten, von bedrohten Pflanzen und
 Tierarten und von alten Bewirtschaftungsformen scheidet der Regierungsrat Waldreservate aus.
 2
@@ -382,16 +343,10 @@ Art. 28
 Wo die Erhaltung der Schutzfunktionen des Waldes Massnahmen Minimale Pflege
 erfordert, ordnet das Departement eine minimale Pflege an.
 Art. 29
-1
-Öffentliche Waldeigentümer erstellen jährlich ein Programm über Holznutzung
+1 Öffentliche Waldeigentümer erstellen jährlich ein Programm über Holznutzung
 die Holznutzung. Das Programm ist durch den kantonalen Forstdienst zu genehmigen.
-2
-Im öffentlichen Wald ist für das Anzeichnen der zur Nutzung vorgesehenen Bäume die zuständige Försterin oder der zuständige
+2 Im öffentlichen Wald ist für das Anzeichnen der zur Nutzung vorgesehenen Bäume die zuständige Försterin oder der zuständige
 Förster verantwortlich.
-3
-Im Privatwald erfordern Holznutzungen mit einem Holzanfall von
-jährlich mehr als 30 m3 eine Bewilligung der zuständigen Försterin
-oder des zuständigen Försters. Die Bewilligung kann an Bedingungen und Auflagen geknüpft werden.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -402,10 +357,12 @@ Schaffhauser Rechtsbuch 1997
 921.100
 
 Kantonales Waldgesetz
+3
+Im Privatwald erfordern Holznutzungen mit einem Holzanfall von
+jährlich mehr als 30 m3 eine Bewilligung der zuständigen Försterin
+oder des zuständigen Försters. Die Bewilligung kann an Bedingungen und Auflagen geknüpft werden.
 4
-Holznutzungen auf isolierten Waldflächen, die kleiner sind als eine
-Hektare, erfordern in jedem Fall eine Bewilligung der zuständigen
-Försterin oder des zuständigen Försters.
+Holznutzungen auf isolierten Waldflächen, die kleiner sind als eine Hektare, erfordern in jedem Fall eine Bewilligung der zuständigen Försterin oder des zuständigen Försters.
 
 Kahlschlagverbot
 
@@ -422,44 +379,35 @@ Waldschäden
 8
 
 Art. 30
-1
-Kahlschläge und Formen der Holznutzung, die in ihren Auswirkungen Kahlschlägen nahekommen, sind verboten.
-2
-Der Regierungsrat bezeichnet jene waldbaulichen Massnahmen,
+1 Kahlschläge und Formen der Holznutzung, die in ihren Auswirkungen Kahlschlägen nahekommen, sind verboten.
+2 Der Regierungsrat bezeichnet jene waldbaulichen Massnahmen,
 für die ausnahmsweise Kahlschläge zulässig sind.
-3
-Das Kantonsforstamt ist die zuständige Behörde für das Erteilen
+3 Das Kantonsforstamt ist die zuständige Behörde für das Erteilen
 der Ausnahmebewilligung.
-4
-Die Bewilligung kann an Auflagen und Bedingungen geknüpft
+4 Die Bewilligung kann an Auflagen und Bedingungen geknüpft
 werden.
 Art. 31
 1
 Zur Sicherstellung der Versorgung mit forstlichem Vermehrungsgut können öffentliche und private Klenganstalten, Forstbaumschulen und Forstgärten beigezogen werden.
-2
-Die Gewinnung von Saatgut zu gewerblichen Zwecken bedarf einer Bewilligung des Departementes. Die Bewilligung kann an Auflagen und Bedingungen geknüpft werden.
+2 Die Gewinnung von Saatgut zu gewerblichen Zwecken bedarf einer Bewilligung des Departementes. Die Bewilligung kann an Auflagen und Bedingungen geknüpft werden.
 Art. 32
-1
-Das Departement ist zuständig für die Bewilligung zur Veräusserung von Wald im öffentlichen Eigentum und für die Teilung von
+1 Das Departement ist zuständig für die Bewilligung zur Veräusserung von Wald im öffentlichen Eigentum und für die Teilung von
 Wald.
-2
-Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung
+2 Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung
 nach dem Bundesgesetz über das bäuerliche Bodenrecht, so entscheidet die für diese Bewilligung zuständige Behörde im Einvernehmen mit dem Departement.
 Art. 33
-1
-Der Regierungsrat ordnet die forstlichen Massnahmen gegen die
+1 Der Regierungsrat ordnet die forstlichen Massnahmen gegen die
 Ursachen und Folgen von Schäden an, welche die Erhaltung des
 Waldes gefährden können.
-2
-Die Regulierung des Wildbestandes erfolgt nach der Jagdgesetzgebung.
+2 Die Regulierung des Wildbestandes erfolgt nach der Jagdgesetzgebung.
 
 Schaffhauser Rechtsbuch 1997
-
-921.100
 
 Kantonales Waldgesetz
 
 VI.
+
+921.100
 
 Ausbildung, Beratung und Erhebungen
 
@@ -480,15 +428,13 @@ e) in Zusammenarbeit mit den Berufsverbänden sowie den forstlichen Organisation
 Forstpersonals;
 f) in Zusammenarbeit mit den forstlichen Organisationen für die
 Weiterbildung der Waldeigentümerinnen und Waldeigentümer.
-2
-Der Regierungsrat ist zum Abschluss von interkantonalen Vereinbarungen über die Aus- und Fortbildung des Forstpersonals ermächtigt.
+2 Der Regierungsrat ist zum Abschluss von interkantonalen Vereinbarungen über die Aus- und Fortbildung des Forstpersonals
+ermächtigt.
 Art. 35
-Die Beratung der Waldeigentümerinnen und Waldeigentümer durch Beratung
-den zuständigen Forstdienst zu Fragen der Pflege und Nutzung
-des Waldes ist in der Regel kostenlos.
+Die Beratung der Waldeigentümerinnen und Waldeigentümer Beratung
+durch den zuständigen Forstdienst zu Fragen der Pflege und Nutzung des Waldes ist in der Regel kostenlos.
 Art. 36
-1
-Der Kanton sorgt für die Erhebung von Informationen, die zur Er- Erhebungen
+1 Der Kanton sorgt für die Erhebung von Informationen, die zur Er- Erhebungen
 füllung der Aufgaben des Forstdienstes notwendig sind.
 2
 Die Vorschriften von Art. 33 des Bundesgesetzes über den Wald
@@ -515,24 +461,17 @@ Abgeltungen
 
 Finanzhilfen
 
-Programmbeziehungsweise
-Leistungsvereinbarungen
-mit dem Bund
-
-Beitragshöhe
-
-10
-
 Kantonales Waldgesetz
 Art. 38
-1
 Der Kanton leistet Abgeltungen an:
 a) Massnahmen, die kantonal angeordnet werden;
 b) die Aus- und Fortbildung des Forstpersonals.
-2
-Als Abgeltung für die gemeinwirtschaftlichen Leistungen des Waldes leistet der Kanton zusätzlich Beiträge an:
+2 Als Abgeltung für die gemeinwirtschaftlichen Leistungen des
+Waldes leistet der Kanton zusätzlich Beiträge an:
 a) Massnahmen der Jungwaldpflege;
 b) Massnahmen zur Förderung der weiteren Waldfunktionen.
+1
+
 Art. 39
 Der Kanton kann Finanzhilfen leisten an:
 a) Massnahmen gemäss Art. 38 Abs. 2 und 3 des Bundesgesetzes über den Wald;
@@ -542,47 +481,53 @@ c) Organisationen und Institutionen, die Massnahmen zur langfristigen Sicherstel
 d) den Bau von Anlagen zur Verwendung von einheimischem
 Waldholz mit einer thermischen Leistung von mindestens 250
 kW.
-Art. 39b 4)
-Der Kanton leistet überdies Abgeltungen und Finanzhilfen aufgrund
-von Programm- beziehungsweise Leistungsvereinbarungen mit
-dem Bund. Der Regierungsrat ist zuständig für den Abschluss von
-Programm- beziehungsweise Leistungsvereinbarungen im Sinne
-der Art. 36–38 des Bundesgesetzes über den Wald.
+4)
+
+Programmbeziehungsweise
+Leistungsvereinbarungen
+mit dem Bund
+
+Beitragshöhe
+
+10
+
+Art. 39b
+Der Kanton leistet überdies Abgeltungen und Finanzhilfen aufgrund von Programm- beziehungsweise Leistungsvereinbarungen
+mit dem Bund. Der Regierungsrat ist zuständig für den Abschluss
+von Programm- beziehungsweise Leistungsvereinbarungen im
+Sinne der Art. 36–38 des Bundesgesetzes über den Wald.
 Art. 40
+1
 An die anrechenbaren Kosten von Massnahmen gemäss Art. 38
-und 39 leistet der Kanton Abgeltungen bis zu 100 Prozent und Finanzhilfen bis zu 60 Prozent. 5)
+und 39 leistet der Kanton Abgeltungen bis zu 100 Prozent und Fi5)
+nanzhilfen bis zu 60 Prozent.
 2
 Die Beiträge werden abgestuft nach der wirtschaftlichen Leistungsfähigkeit der Empfängerin oder des Empfängers und dem
 Gewicht des öffentlichen Interesses an der Massnahme.
-3
-Der Regierungsrat legt den Rahmen für die Ausrichtung von Beiträgen fest und erlässt die erforderlichen Vorschriften.
-1
+3 Der Regierungsrat legt den Rahmen für die Ausrichtung von Beiträgen fest und erlässt die erforderlichen Vorschriften.
 
 Schaffhauser Rechtsbuch 1997
 
-921.100
-
 Kantonales Waldgesetz
+
+921.100
 
 VIII. Organisation und Vollzug
 Art. 41
 Das Departement vollzieht die Waldgesetzgebung, soweit durch Vollzug
 Gesetz oder Verordnung nichts anderes bestimmt ist.
 Art. 42
-Der Regierungsrat bestimmt die Forstkreise und regelt ihre Organi- Forstkreise
-sation und Aufgaben.
+Der Regierungsrat bestimmt die Forstkreise und regelt ihre Orga- Forstkreise
+nisation und Aufgaben.
 Art. 43
-1
-Ein Forstrevier besteht aus dem gemeindeeigenen Waldbesitz Forstreviere
+1 Ein Forstrevier besteht aus dem gemeindeeigenen Waldbesitz Forstreviere
 sowie dem Privatwald innerhalb der Gemeinde. Wälder im Eigentum des Kantons bilden eigene Reviere.
-2
-Die Gemeinden lassen den Gemeinde- und Privatwald und der
-Kanton den Kantonswald durch diplomierte Försterinnen oder Förster betreuen.
-3
-Eine Försterin oder ein Förster kann mehr als ein Revier betreuen.
+2 Die Gemeinden lassen den Gemeinde- und Privatwald und der
+Kanton den Kantonswald durch diplomierte Försterinnen oder
+Förster betreuen.
+3 Eine Försterin oder ein Förster kann mehr als ein Revier betreuen.
 Art. 44
-1
-Das Kantonsforstamt und die Kreisforstämter bilden den kantona- Kantonaler
+1 Das Kantonsforstamt und die Kreisforstämter bilden den kantona- Kantonaler
 Forstdienst;
 len Forstdienst.
 Aufgaben
@@ -592,16 +537,17 @@ a) Aufsicht über die Walderhaltung;
 b) Erfassung des Waldzustandes;
 c) Aufsicht über die Forstreviere;
 d) Beratung der öffentlichen Waldeigentümer;
-e) Aus- und Fortbildung des Forstpersonals und forstliche Weiterbildung der Waldeigentümerinnen und Waldeigentümer in Zusammenarbeit mit forstlichen Organisationen und den Berufsverbänden;
+e) Aus- und Fortbildung des Forstpersonals und forstliche Weiterbildung der Waldeigentümerinnen und Waldeigentümer in
+Zusammenarbeit mit forstlichen Organisationen und den Berufsverbänden;
 f) Öffentlichkeitsarbeit;
 g) Führung eines Forstbetriebes, der den Kantonswald umfasst.
 Art. 45
-Försterinnen und Förster erfüllen insbesondere folgende Aufgaben: Aufgabe der
+Försterinnen und Förster erfüllen insbesondere folgende Aufga- Aufgabe der
 Försterinnen
-a) Vollzug der forstlichen Planung;
+ben:
 und Förster
-b) Beratung der Privatwaldeigentümerinnen und Privatwaldeigentümer;
-c) Mitwirkung beim Vollzug waldgesetzlicher Vorschriften.
+a) Vollzug der forstlichen Planung;
+
 Schaffhauser Rechtsbuch 1997
 
 1/2008
@@ -611,12 +557,17 @@ Schaffhauser Rechtsbuch 1997
 921.100
 
 Kantonales Waldgesetz
+b)
+c)
 
 IX.
 
 Änderung
 bisherigen
 Rechts
+
+Beratung der Privatwaldeigentümerinnen und Privatwaldeigentümer;
+Mitwirkung beim Vollzug waldgesetzlicher Vorschriften.
 
 Schlussbestimmungen
 
@@ -639,31 +590,31 @@ Rechts
 Anpassung an
 das neue Recht
 
-Inkrafttreten
-
 12
 
 Art. 47
 Das Forstgesetz für den Kanton Schaffhausen vom 16. Dezember
 1904 wird aufgehoben.
 Art. 48
-1
 Die aufgrund bisherigen Rechts erlassenen kantonalen Verordnungen bleiben, soweit sie nicht Vorschriften dieses Gesetzes widersprechen, so lange in Kraft, bis sie durch neue Verordnungen
 ersetzt werden.
-2
-Die Gemeinden haben innert fünf Jahren nach Vorliegen des kantonalen Waldplanes Waldfunktionspläne zu erstellen. In begründeten Fällen kann diese Frist durch den Regierungsrat verlängert
+2 Die Gemeinden haben innert fünf Jahren nach Vorliegen des kantonalen Waldplanes Waldfunktionspläne zu erstellen. In begründeten Fällen kann diese Frist durch den Regierungsrat verlängert
 werden.
-Art. 49
 1
-Dieses Gesetz tritt nach der Annahme durch das Volk auf einen
-vom Regierungsrat festzusetzenden Zeitpunkt in Kraft 1).
-2
-Es ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
+
 Schaffhauser Rechtsbuch 1997
+
+Kantonales Waldgesetz
 
 921.100
 
-Kantonales Waldgesetz
+Art. 49
+1 Dieses Gesetz tritt nach der Annahme durch das Volk auf einen Inkrafttreten
+1)
+vom Regierungsrat festzusetzenden Zeitpunkt in Kraft .
+2)
+2
+Es ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
 
 Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am
 30. Dezember 1997.
@@ -677,10 +628,12 @@ Januar 2005 (Amtsblatt 2004, S. 1199, S. 1880).
 2008 (Amtsblatt 2007, S. 817, S. 1800).
 5) Fassung gemäss G vom 4. Juni 2007, in Kraft getreten am 1. Januar
 2008 (Amtsblatt 2007, S. 817, S. 1800).
+6) Fassung gemäss G vom 9. November 2009, in Kraft getreten am 1.
+Januar 2011 (Amtsblatt 2010, S. 546, S. 549).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011
 
 13
 
