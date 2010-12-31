@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/1/1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/37951/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/37953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7476"
 format: "pdf"
 ---
@@ -185,7 +185,7 @@ Landschaftsschutz
 
 Der Kanton leistet Beiträge an Projekte und Programme zur
 Erhaltung, Schaffung oder Pflege von schützenswerten Lebensräumen, Naturdenkmälern, Geotopen und Landschaften. Diese
-werden aufgrund der Bedeutung des Objektes unter Festsetzung eines Höchstbeitrages in Prozenten der beitragsberech1. 7. 2007– 32
+werden aufgrund der Bedeutung des Objektes unter Festsetzung eines Höchstbeitrages in Prozenten der beitragsberech1. 7. 2010 – 35
 
 3
 
@@ -213,16 +213,14 @@ und Denkmalpflege
 Kosten der Erhaltung und Pflege von schützenswerten Ortsbildern, Kultur- und Baudenkmälern. Diese werden aufgrund der
 Bedeutung des Objektes unter Festsetzung eines Höchstbeitrages in Prozenten der beitragsberechtigten Kosten festgelegt.
 2 Für Objekte, die in einem Inventar gemäss Artikel 9 enthalten
-sind, werden die Beiträge aufgrund der Finanzkraft sowie der
-Belastung der betreffenden Gemeinde durch Aufgaben auf dem
-Gebiete des Natur- und Heimatschutzes aufgeteilt.
+sind, werden die Beiträge aufgrund der Belastung der betreffenden Gemeinde durch Aufgaben auf dem Gebiete des Naturund Heimatschutzes aufgeteilt.
 3
 Für schutzwürdige Objekte, die nicht in einem Inventar, aber
 in einem Verzeichnis gemäss Artikel 9 enthalten sind, können
 Kantonsbeiträge zugesichert werden. Diese können von
 angemessenen Leistungen der Gemeinde oder Dritter abhängig
 gemacht werden.
-Art. 14
+Art. 14*
 
 1 Der Kanton und die Standortgemeinde leisten Beiträge an die
 Beiträge für
@@ -237,10 +235,9 @@ Höchstbeitrages in Prozenten der beitragsberechtigten Kosten
 festgelegt.
 2
 Für Objekte, die in einem Inventar gemäss Artikel 9 enthalten
-sind, werden die Beiträge aufgrund der Finanzkraft sowie der
-Belastung der betreffenden Gemeinde durch Aufgaben auf dem
-Gebiete des Natur- und Heimatschutzes aufgeteilt.
-3 Für schutzwürdige Objekte, die nicht in einem Inventar, aber
+sind, werden die Beiträge aufgrund der Belastung der betreffenden Gemeinde durch Aufgaben auf dem Gebiete des Naturund Heimatschutzes aufgeteilt.
+3
+Für schutzwürdige Objekte, die nicht in einem Inventar, aber
 in einem Verzeichnis gemäss Artikel 9 enthalten sind, können
 Kantonsbeiträge zugesichert werden.
 4
@@ -321,19 +318,20 @@ anmerken lassen.
 
 III. Strafbestimmungen
 Art. 20 *
-Widerhandlungen
-
 1 Widerhandlungen
 
-Weitere Strafbestimmungen
-
-Weitere Strafbestimmungen des eidgenössischen und kantonalen Rechtes bleiben vorbehalten.
+Widerhandlungen
 
 gegen dieses Gesetz sowie gegen die
 darauf gestützten Verordnungen und Verfügungen werden vom
 zuständigen Richter mit Haft oder Busse bis zu 20 000 Franken
 bestraft.
 2 Die Bussen werden den Fonds gemäss Artikel 16 zugeschieden.
+
+Weitere Strafbestimmungen
+
+Weitere Strafbestimmungen des eidgenössischen und kantonalen Rechtes bleiben vorbehalten.
+
 Art. 21
 
 Wiederherstellung; Vollstreckung
@@ -358,35 +356,27 @@ IV. Schlussbestimmungen
 Art. 23 **
 ......
 Art. 24 *
-1 Bewilligungen
-
 Verfahrenskoordination
 
-aufgrund dieses Gesetzes oder der Bundesgesetzgebung über den Natur- und Heimatschutz sollen soweit
-möglich mit anderen notwendigen Bewilligungen koordiniert
-werden.
-2
-Bedarf es im Zusammenhang mit einem Bauvorhaben einer
-Bewilligung aufgrund der Gesetzgebung über den Natur- und
-Heimatschutz, so übermittelt die zuständige Behörde ihren
-Entscheid samt Auflagen im Rahmen des Vorprüfungsverfahrens gemäss Artikel 37 Absatz 3 des Raumplanungs- und
-Baugesetzes1) der Bewilligungsbehörde. Diese eröffnet mit
-ihrem Baubewilligungsentscheid auch die natur- und heimatschutzrechtlichen Entscheide.
-3
-Der Regierungsrat ist befugt, weitere für die Koordination
-der Verfahren notwendige Bestimmungen zu erlassen.
+Die Verfahrenskoordination richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung1).
 
 Rechtsschutz
 
-1
+1 Der
 
-Art. 25
-Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Verwaltungsrechtspflegegesetz.
-2 Ist bei einem erstinstanzlichen Entscheid aufgrund der Naturund Heimatschutzgesetzgebung die direkte Information der
+Art. 25*
+Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen sowie der nachfolgenden Absätze
+nach dem Verwaltungsrechtspflegegesetz.
+2
+Ist bei einem erstinstanzlichen Entscheid aufgrund der Natur
+und Heimatschutzgesetzgebung die direkte Information der
 Betroffenen mit unverhältnismässigem Aufwand verbunden
 oder können die Betroffenen nicht abschliessend bezeichnet
-werden, so wird der Entscheid im Amtsblatt publiziert und mit
-einer Einsprachefrist von 30 Tagen öffentlich aufgelegt. Vorbehalten bleiben spezielle Verfahrensregelungen.
+werden, so wird der Entscheid im Amtsblatt ausgeschrieben
+und mit einer Einsprachefrist von 30 Tagen öffentlich aufgelegt.
+Vorbehalten bleiben spezielle Verfahrensregelungen.
+3 Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem
+Raumentwicklungs- und Baugesetz.
 Art. 25 a
 Sparmassnahme zu
 Artikel 13
@@ -394,19 +384,6 @@ Artikel 13
 Bis Ende des Jahres 2007 werden keine Gesuche für Beiträge
 an Ortsbildschutz und Denkmalpflege gemäss Artikel 13 behandelt, die nach dem 31. Dezember 2004 eingereicht worden sind.
 Bis am 31. Dezember 2004 eingereichte Gesuche werden behandelt, wenn sie die formellen Anforderungen erfüllen.
-
-** Aufgehoben LG 7. Mai 2006 per sofort
-1)
-GS VII B/1/1
-
-1. 7. 2008 – 33
-
-7
-
-IV G/1/1
-
-Natur- und Heimatschutz – G
-
 Art. 26
 Dieses Gesetz tritt auf den 1. Januar 1972 in Kraft.
 Änderungen des Gesetzes:
@@ -418,23 +395,45 @@ LG 6. Mai 1990
 Art. 1, 2, (8), (9 Abs. 1), 10 Abs. 2–4, (11), (12 Abs.1) in
 Kraft ab 1. Januar 1991; die Behandlung der im Zeitpunkt des Inkrafttretens dieser Änderung noch nicht
 erledigten Geschäfte erfolgt nach bisherigem Recht.
+** Aufgehoben LG 7. Mai 2006 per sofort
+1)
+GS VII B
+
+1. 7. 2010 – 35
+
+7
+
+IV G/1/1
 LG 5. Mai 2002
-(SBE 8. Bd. Heft 4 S. 214)
-Art. (3), (8), 9 Abs. 1, (3) und 4, 9 a (n), 11, 11 a (n), 11b (n),
-11c (n), 12, 14, (16 Abs. 2), 19, 19 a (n), 19 b (n) in Kraft ab
-1. Januar 2003. Die Artikel sind neu durchnummeriert: 9a –11 zu 10 –12, 11a zu 13, 11b zu 14, 11c zu 15,
-12 –19 zu 16 – 23, 19a zu 24, 19b zu 25, 20 zu 26.
+
 LG 1. Mai 2005
+LG 7. Mai 2006
+
+LG 6. Mai 2007
+
+LG 2. Mai 2010
+
+LG 2. Mai 2010
+
+8
+
+Natur- und Heimatschutz – G
+(SBE 8. Bd. Heft 4 S. 214)
+Art. (3), (8), 9 Abs. 1, (3) und 4, 9 a (n), 11, (11 a [n]), 11b (n),
+11c (n), 12, (14), (16 Abs. 2), 19, 19 a (n), 19 b (n) in Kraft
+ab 1. Januar 2003. Die Artikel sind neu durchnummeriert: 9a –11 zu 10 –12, 11a zu 13, 11b zu 14, 11c zu 15,
+12 –19 zu 16 – 23, 19a zu (24), 19b zu 25, 20 zu 26.
 (SBE 9. Bd. Heft 4 S. 227)
 Art. 25a (n) in Kraft ab 1. Januar 2005 (rückwirkend)
-LG 7. Mai 2006
 (SBE 10. Bd. Heft 1 S. 42)
 Art. 3, 8 Abs. 2, 9 Abs. 3, 15 Abs. 3, 16 Abs. 2, 17, 18,
 19 Abs. 2 (genehm. Bundeskanzlei 3. November
-2006), 22, 23 (+), 24 Abs. 2 in Kraft ab sofort (RVO)
-LG 6. Mai 2007
+2006), 22, 23 (+), (24 Abs. 2) in Kraft ab sofort (RVO)
 (SBE 10. Bd. Heft 5 S. 323)
 Art. 13 Abs. 1, 16 Abs. 1 Bst. c (n), Bst. c und d
 bisher zu d und e in Kraft ab 1. Januar 2008 (NFA)
-
-8
+(SBE 11. Bd. Heft 5 S. 340)
+Art. 13 Abs. 2, 14 Abs. 2 in Kraft ab 1. Januar 2011
+(Finanzausgleich)
+(SBE 11. Bd. Heft 5 S. 378)
+Art. 24, 25 in Kraft ab 1. Januar 2011 (Raumentwicklungs- und Baugesetz)
