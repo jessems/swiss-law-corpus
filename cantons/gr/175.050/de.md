@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/49563/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -39,8 +39,8 @@ Art. 3 4)
 Die Gemeinden besorgen die Aufgaben, die sich ihnen zum Wohle der III. Aufgaben
 Allgemeinheit stellen und die nicht ausschliesslich vom Bund oder vom
 Kanton erfüllt werden. Sie fördern die kulturelle, soziale sowie wirtschaftliche Entwicklung und erlassen die notwendigen gesetzlichen Bestimmungen.
-
-1) B vom 28. Juni 1973, 121; GRP 1973/74, 221, 237, 246 (erste Lesung), 489
+2
+Im Rahmen der grenzüberschreitenden interkommunalen Zusammenarbeit sind die Gemeinden befugt, in lokalen Angelegenheiten mit ausser1) B vom 28. Juni 1973, 121; GRP 1973/74, 221, 237, 246 (erste Lesung), 489
 
 (zweite Lesung); vgl. dazu Art. 40 Kantonsverfassung, BR 110.100
 2) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
@@ -53,16 +53,14 @@ gesetzt.
 4) Fassung und Einfügung von Absatz 2 gemäss GRB vom 7. Dezember 2005; B
 vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006
 auf den 1. Juli 2006 in Kraft gesetzt.
-1.07.2009
+1.01.2011
 
 1
 
 175.050
 
 Gemeindegesetz
-Im Rahmen der grenzüberschreitenden interkommunalen Zusammenarbeit sind die Gemeinden befugt, in lokalen Angelegenheiten mit ausserkantonalen und ausländischen Nachbargemeinden Verträge abzuschliessen. Diese sind der Regierung zur Kenntnis zu bringen.
-2
-
+kantonalen und ausländischen Nachbargemeinden Verträge abzuschliessen. Diese sind der Regierung zur Kenntnis zu bringen.
 Art.
 
 3)IV. Benützung
@@ -70,10 +68,13 @@ Art.
 des öffentlichen
 Grundes
 
+4)V. Strafbefug-
+
+nisse
+
 4 1)
 
 Art. 4a 2)
-1
 Kundgebungen auf öffentlichem Grund bedürfen einer Bewilligung der
 zuständigen Gemeinde.
 2
@@ -81,27 +82,21 @@ Die Gemeinden sind verpflichtet, vor Erteilung einer Bewilligung mit
 der Kantonspolizei Rücksprache zu nehmen, wenn ein polizeilicher Einsatz zu erwarten ist.
 3
 Die Bewilligung kann mit Bedingungen und Auflagen versehen werden.
+1
+
 Art. 5
 Die Gemeinden sind befugt, auf Widerhandlungen gegen ihre Gesetze,
 Verordnungen und Reglemente Busse anzudrohen. Vorbehalten bleiben
 die Strafbestimmungen des Kantons und des Bundes.
 2
 Bussen dürfen nur auf Grund ausdrücklicher gesetzlicher Strafandrohungen ausgefällt werden.
-3
-Das Verfahren richtet sich nach den Vorschriften der Strafprozessordnung für das Verwaltungsstrafrecht der Gemeinden. 5)
-
-4)V. Strafbefug-
-
+3 5)
+Die für das kantonale Strafrecht geltenden allgemeinen Bestimmungen
+finden auch auf die Strafbestimmungen der Gemeinden sinngemäss
+Anwendung.
+4 6)
+Das Verfahren richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung 7).
 1
-
-Gleichstellung
-der Geschlechter
-
-Art. 5a 6)
-Personen- und Funktionsbezeichnungen in diesem Gesetz beziehen sich
-auf beide Geschlechter, soweit sich aus dem Sinn des Gesetzes nicht etwas anderes ergibt.
-
-nisse
 
 1) Aufgehoben gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
 
@@ -114,22 +109,30 @@ Kraft gesetzt.
 4) Nummerierung gemäss GRB vom 7. Dezember 2005; B vom 6. September
 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli
 2006 in Kraft gesetzt.
-5) Siehe insbesondere Art. 177 ff. StPO, BR 350.000
-6) Einfügung gemäss Volksbeschluss vom 26. November 2000; B vom 14. Dezember 1999, 413; GRP 1999/2000, 939
+5) Fassung gemäss Anhang Ziffer 3 EGzStPO, KA 2010, S. 2402; am 1. Januar
+2011 in Kraft getreten
+6) Einfügung gemäss Anhang Ziffer 3 EGzStPO, KA 2010, S. 2402; am 1. Januar
+2011 in Kraft getreten
+7) BR 350.100
 
 2
 
-1.07.2009
+1.01.2011
 
 Gemeindegesetz
 
-II.
-
 175.050
+
+Art. 5a 1)
+Personen- und Funktionsbezeichnungen in diesem Gesetz beziehen sich Gleichstellung
+auf beide Geschlechter, soweit sich aus dem Sinn des Gesetzes nicht et- der Geschlechter
+was anderes ergibt.
+
+II.
 
 Gemeindeorgane
 
-Art. 6 1)
+Art. 6 2)
 1
 Die Stimmberechtigten bilden in ihrer Gesamtheit das oberste Gemein- I. Allgemeine
 deorgan. Sie üben ihre Rechte in der Gemeindeversammlung oder, soweit Bestimmungen
@@ -143,36 +146,40 @@ a) zu bestimmende Entscheidungsbefugnisse, die ordentlicherweise der
 Gemeindeversammlung zustehen, einem Gemeindeparlament übertragen werden;
 b) der Entscheid der Gemeindeversammlung durch die Urnenabstimmung ersetzt und die Beratung von der Gemeindeversammlung auf
 ein Gemeindeparlament übertragen werden.
-Art. 7 2)
+Art. 7 3)
 Für die Stimmberechtigung in Gemeindeangelegenheiten ist das kantonale II. Stimmrecht
 Gesetz über die politischen Rechte massgebend.
-Art. 8 3)
-1
+Art. 8 4)
 In der Gemeindeversammlung oder an der Urne wird über alle Angele- III. Gemeindeverund
 genheiten entschieden, die nach dem Recht der Gemeinde oder gemäss sammlung
 Urnenabstimkantonaler Gesetzgebung der Gesamtheit der Stimmberechtigten zu unter- mung
 1. Allgemeines
 breiten sind.
-2
-Jede ordnungsgemäss einberufene Gemeindeversammlung ist beschlussfähig.
+1
 
-1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+1) Einfügung gemäss Volksbeschluss vom 26. November 2000; B vom 14. Dezem-
 
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
+ber 1999, 413; GRP 1999/2000, 939
 2) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-3) Fassung und Einfügung von Absatz 2 gemäss GRB vom 7. Dezember 2005; B
+3) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+4) Fassung und Einfügung von Absatz 2 gemäss GRB vom 7. Dezember 2005; B
 vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006
 auf den 1. Juli 2006 in Kraft gesetzt.
-1.07.2009
+1.01.2011
 
 3
 
 175.050
 
 Gemeindegesetz
+Jede ordnungsgemäss einberufene Gemeindeversammlung ist beschlussfähig.
+
+2
 
 Art. 9 1)
 2. Unübertragbare In Gemeinden ohne Gemeindeparlament dürfen folgende Befugnisse der
@@ -210,7 +217,7 @@ Errichtung von Wasserkräften, BR 810.100, und GAV dazu, BR 810.110
 
 4
 
-1.07.2009
+1.01.2011
 
 Gemeindegesetz
 
@@ -257,16 +264,16 @@ Errichtung von Wasserkräften, BR 810.100, und GAV dazu, BR 810.110
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
 6) BR 150.100
-1.07.2009
+1.01.2011
 
 5
 
 175.050
 
 Gemeindegesetz
-1)Die Gemeinde informiert die Bevölkerung periodisch in angemessener
+3 1)
+Die Gemeinde informiert die Bevölkerung periodisch in angemessener
 Weise über ihre Tätigkeit.
-3
 
 4. Verfahren
 
@@ -324,7 +331,7 @@ Kraft gesetzt.
 
 6
 
-1.07.2009
+1.01.2011
 
 Gemeindegesetz
 
@@ -339,12 +346,13 @@ Durch Gemeindeverfassung oder Gemeindegesetz kann die Ausübung ein- V. Übertra
 zelner Befugnisse, welche ordentlicherweise dem Vorstand zustehen, be- von Befugnissen
 sonderen Behörden, Ausschüssen oder Kommissionen übertragen werden.
 Art. 18
-1 2)
-Die Geschäftsprüfungskommission prüft spätestens nach jedem Jahres- VI. Prüfungsabschluss die Rechnungs- und Geschäftsführung sämtlicher Gemeindeäm- organe
+2)Die Geschäftsprüfungskommission prüft spätestens nach jedem Jahres- VI. Prüfungsabschluss die Rechnungs- und Geschäftsführung sämtlicher Gemeindeäm- organe
 ter und allfälliger Sonderkassen. Sie hat der Gemeinde schriftlichen Bericht zu erstatten und Antrag zu stellen.
 2
 Mit der Rechnungs- und Geschäftsprüfung kann die Gemeinde überdies
 das kantonale Gemeindeinspektorat 3) oder private Sachverständige betrauen.
+1
+
 Art. 19
 Bei Abstimmungen und Wahlen, die vom Vorstand, von besonderen Be- VII. Abstimmunhörden, von einem Ausschuss oder einer Kommission vorgenommen wer- gen und Wahlen
 den, ist jedes Mitglied zur Abgabe der Stimme verpflichtet. Vorbehalten
@@ -354,10 +362,10 @@ Art.
 20 4)
 
 Art. 21 5)
-1
 Ein ständiger Gemeindeangestellter kann der ihm unmittelbar vorgesetz- IX. Unvereinbarvon Gemeinten Behörde nicht angehören. Er kann jedoch mit beratender Stimme zu keit
 deämtern
 den Verhandlungen zugezogen werden.
+1
 
 1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 
@@ -371,7 +379,7 @@ gesetzt.
 5) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-1.07.2009
+1.01.2011
 
 7
 
@@ -407,16 +415,16 @@ Mitglieder der Geschäftsprüfungskommission haben bei der Prüfung der
 Rechnungs- und Geschäftsführung einer Behörde, Kommission oder
 Amtsstelle, welcher sie selbst oder eine mit ihnen im Ausschlussverhältnis
 im Sinne von Artikel 22 stehenden Person angehören, in Ausstand zu treten.
+3 3)
+Im Bereich der Rechtspflege richtet sich der Ausstand nach den
+Bestimmungen des Verwaltungsrechtspflegegesetzes 4).
 Art. 24
 Die Verantwortlichkeit der Gemeindeorgane für Schaden, den sie in Ausübung ihrer Amtstätigkeit verursachen, richtet sich nach dem kantonalen
 Gesetz über die Verantwortlichkeit der Behörden und Beamten und die
-Haftung der öffentlich-rechtlichen Körperschaften. 3)
+Haftung der öffentlich-rechtlichen Körperschaften. 5)
 Art. 25
 Für die Gemeindeversammlung, den Gemeindevorstand und jede weitere
 Gemeindebehörde sind gesonderte Protokolle zu führen, die mindestens
-über die Beschlüsse und die Ergebnisse der Wahlen Auskunft geben. Sie
-sind vom Protokollführer und nach erfolgter Genehmigung vom Vorsitzenden zu unterzeichnen.
-
 1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
@@ -424,16 +432,21 @@ gesetzt.
 2) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-3) BR 170.050
+3) Einfügung gemäss Anhang Ziffer 3 GOG, KA 2010, S. 2550; am 1. Januar 2011
+in Kraft getreten
+4) BR 370.100
+5) BR 170.050
 
 8
 
-1.07.2009
+1.01.2011
 
 Gemeindegesetz
 
 175.050
 
+über die Beschlüsse und die Ergebnisse der Wahlen Auskunft geben. Sie
+sind vom Protokollführer und nach erfolgter Genehmigung vom Vorsitzenden zu unterzeichnen.
 Art. 26
 1)Die Protokolle der Gemeindeversammlung und der öffentlichen 2. Einsichtnahme
 Sitzungen des Gemeindeparlamentes stehen jedem Stimmberechtigten zur
@@ -461,20 +474,12 @@ Art. 28
 Das Eigentum am Gemeindevermögen steht unter Vorbehalt von Artikel II. Eigentum
 79 der politischen Gemeinde zu.
 Art. 29 3)
-1
 Die Gemeinde sorgt für eine gute Verwaltung ihres Vermögens nach den III. Verwaltung
 anerkannten Finanzhaushaltsgrundsätzen.
 2
 Die Bestandesrechnung ist durch planmässige Abschreibungen auf eine
 gesunde Grundlage zu stellen.
-Art. 30
 1
-Das Nutzungsvermögen der Gemeinde dient nach Massgabe der örtli- IV. Nutzungschen Verhältnisse der Sicherstellung der Holzversorgung der Einwohner vermögen
-1. Zweck und
-und der Weidebewirtschaftung durch die landwirtschaftlichen Betriebe.
-Nutzungs2
-Nutzungsberechtigt sind die in der Gemeinde wohnhaften Gemeindebür- berechtigung
-ger und niedergelassenen Schweizerbürger in gleicher Weise.
 
 1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 
@@ -482,16 +487,27 @@ GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
 2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-1.07.2009
+1.01.2011
 
 9
 
 175.050
 
+Gemeindegesetz
+
+IV. Nutzungsvermögen
+1. Zweck und
+Nutzungsberechtigung
+
+Art. 30
+1
+Das Nutzungsvermögen der Gemeinde dient nach Massgabe der örtlichen Verhältnisse der Sicherstellung der Holzversorgung der Einwohner
+und der Weidebewirtschaftung durch die landwirtschaftlichen Betriebe.
+2
+Nutzungsberechtigt sind die in der Gemeinde wohnhaften Gemeindebürger und niedergelassenen Schweizerbürger in gleicher Weise.
+
 2. Weidenutzung
 im besonderen
-
-Gemeindegesetz
 
 Art. 31
 1
@@ -505,11 +521,12 @@ Art.
 4. Nutzungstaxen
 und Kostenbeiträge
 
+5. Veräusserung
+
 32 2)
 
 Art. 33
-1 3)
-Für die Gewährung der Nutzungen erhebt die Gemeinde Nutzungstaxen oder Pachtzinse.
+3)Für die Gewährung der Nutzungen erhebt die Gemeinde Nutzungstaxen oder Pachtzinse.
 2 4)
 Bürger und Niedergelassene sind in Bezug auf die Höhe der Nutzungstaxen gleichgestellt.
 3
@@ -519,27 +536,14 @@ Bürger und Niedergelassene sind in Bezug auf die Höhe der Nutzungstaxen gleich
 5
 Die Gemeinde kann ausserdem von den Berechtigten für die von ihnen
 tatsächlich bezogenen Nutzungen angemessene Kostenbeiträge erheben.
+1
+
 Art. 34
 Grundstücke, welche zum Nutzungsvermögen der Gemeinde gehören,
 sollen nicht veräussert werden, wenn dadurch die Gesamtheit der öffentlichen Nutzungen gleicher Art erheblich eingeschränkt wird.
 2
 Ausgenommen von dieser Beschränkung sind Veräusserungen für die Erfüllung öffentlicher Aufgaben oder für die Ausführung von Werken, welche im öffentlichen Interesse liegen.
-3 7)
-Verfügungen, für welche gemäss Artikel 81 litera d die Zustimmung
-der Bürgergemeinde erforderlich ist, dürfen erst 30 Tage nach erfolgter
-Zustimmung in das Grundbuch eingetragen werden.
-
-5. Veräusserung
-
 1
-
-6. Dauernde
-Nutzungsrechte
-
-Art. 35
-Der Veräusserung ist die Begründung von Bau- und Quellenrechten sowie
-anderen dinglichen oder persönlichen Nutzungsrechten mit einer Dauer
-von 30 oder mehr Jahren gleichgestellt.
 
 1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
@@ -547,67 +551,56 @@ von 30 oder mehr Jahren gleichgestellt.
 4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-7) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 
 10
 
-1.07.2009
+1.01.2011
 
 Gemeindegesetz
 
 175.050
 
+3 1)
+Verfügungen, für welche gemäss Artikel 81 litera d die Zustimmung
+der Bürgergemeinde erforderlich ist, dürfen erst 30 Tage nach erfolgter
+Zustimmung in das Grundbuch eingetragen werden.
+
+Art. 35
+Der Veräusserung ist die Begründung von Bau- und Quellenrechten sowie 6. Dauernde
+anderen dinglichen oder persönlichen Nutzungsrechten mit einer Dauer Nutzungsrechte
+von 30 oder mehr Jahren gleichgestellt.
 Art. 36
-1)Zur Errichtung von Pfandrechten am Nutzungsvermögen der Ge- 7. Verpfändung
+1 2)
+Zur Errichtung von Pfandrechten am Nutzungsvermögen der Ge- 7. Verpfändung
 meinde und der Bürgergemeinde ist die Bewilligung der Regierung erforderlich. Der Entscheid der Regierung ist endgültig. Verpfändungen ohne
 Bewilligung sind nichtig.
 2
 Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über die
-Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts. 2)
-1
-
+Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts. 3)
 Art.
 
-37 3)
+37 4)
 
 Art. 38
-1
 Der Erlös aus der Veräusserung von Nutzungsvermögen fällt in ein Bo- 9. Bodenerlösdenerlöskonto, das in der Regel für die Beschaffung von Realersatz und konto
 für die Verbesserung von Alpen, Weiden und Heimbetrieben bestimmt ist.
-2 4)
+2 5)
 Dem Bodenerlöskonto dürfen Mittel, die aus Veräusserungen von Nutzungsvermögen der Bürgergemeinde stammen oder für welche gemäss
 Artikel 81 litera d die Zustimmung der Bürgergemeinde erforderlich ist,
 nur auf Grund eines übereinstimmenden Beschlusses der zuständigen Organe der politischen und der Bürgergemeinde entnommen werden.
 3
 Das Bodenerlöskonto wird von der politischen Gemeinde verwaltet.
+1
 
-IV.
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+2) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
 
-Gemeinwerk, Steuern und andere Abgaben
-
-Art. 39
-1 5)
-Die Gemeinde deckt ihren Finanzbedarf insbesondere aus Steuern, I. Grundsatz
-Vermögenserträgen sowie Beiträgen und Gebühren.
-2 6)
-Die Steuern sind so festzulegen, dass der Finanzhaushalt der Gemeinde auf die Dauer ausgeglichen bleibt. Besondere Leistungen sind
-soweit möglich und zumutbar verursachergerecht durch Kausalabgaben zu
-finanzieren. Ausgaben dürfen dabei nur soweit getätigt werden, wie sie
-nötig, wirtschaftlich und tragbar sind.
-3
-... 7)
-
-1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-
-(VRG),
 AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
-2) SR 282.11
-3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+3) SR 282.11
+4) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 5) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-6) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-7) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-1.07.2009
+
+1.01.2011
 
 11
 
@@ -615,142 +608,155 @@ AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
 
 Gemeindegesetz
 
+IV.
+I. Grundsatz
+
+Art. 39
+1 1)
+Die Gemeinde deckt ihren Finanzbedarf insbesondere aus Steuern,
+Vermögenserträgen sowie Beiträgen und Gebühren.
+2 2)
+Die Steuern sind so festzulegen, dass der Finanzhaushalt der Gemeinde auf die Dauer ausgeglichen bleibt. Besondere Leistungen sind
+soweit möglich und zumutbar verursachergerecht durch Kausalabgaben zu
+finanzieren. Ausgaben dürfen dabei nur soweit getätigt werden, wie sie
+nötig, wirtschaftlich und tragbar sind.
+3
+... 3)
 4
-
-... 1)
-
+... 4)
 Art.
 
 2. Regelung
 
-40 2)
+Gemeinwerk, Steuern und andere Abgaben
+
+40 5)
 
 Art. 41
-1
 Die Einführung und Ordnung des Gemeinwerkes ist Sache der Gemeinde.
 2
-... 3)Art. 42 4)
-Art.
-
-43 5)
+... 6)Art. 42 7)
+1
 
 Art.
 
-44 6)
+43 8)
 
 Art.
 
-44a 7)
+44 9)
 
 Art.
 
-45 8)
+44a 10)
 
 Art.
 
-46 9)
+45 11)
 
-Art.
-
-47 10)
-
-Art.
-
-48 11)
-
-1) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-4) Aufhebung gemäss Art. 32 Gesetz über die Gemeinde- und Kirchensteuern;
-
-BR 720.200; am 1. Januar 2009 in Kraft getreten.
-5) Aufhebung gemäss Art. 32 Gesetz über die Gemeinde- und Kirchensteuern;
-
-BR 720.200; am 1. Januar 2009 in Kraft getreten.
-6) Aufhebung gemäss Art. 32 Gesetz über die Gemeinde- und Kirchensteuern;
-
-BR 720.200; am 1. Januar 2009 in Kraft getreten.
+4) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 7) Aufhebung gemäss Art. 32 Gesetz über die Gemeinde- und Kirchensteuern;
 
 BR 720.200; am 1. Januar 2009 in Kraft getreten.
-8) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-9) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-10) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+8) Aufhebung gemäss Art. 32 Gesetz über die Gemeinde- und Kirchensteuern;
+
+BR 720.200; am 1. Januar 2009 in Kraft getreten.
+9) Aufhebung gemäss Art. 32 Gesetz über die Gemeinde- und Kirchensteuern;
+
+BR 720.200; am 1. Januar 2009 in Kraft getreten.
+10) Aufhebung gemäss Art. 32 Gesetz über die Gemeinde- und Kirchensteuern;
+
+BR 720.200; am 1. Januar 2009 in Kraft getreten.
 11) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 
 12
 
-1.07.2009
+1.01.2011
 
 Gemeindegesetz
 
-V.
+Art.
 
-175.050
+46 1)
+
+Art.
+
+47 2)
+
+Art.
+
+48 3)
+
+V.
 
 Rechnungswesen
 
+175.050
+
 Art. 49
-1 1)
+1 4)
 Die Gemeinden sind verpflichtet, über ihren gesamten Finanzhaushalt Buchführung und
 Jahresrechnung
 Buch zu führen und jährlich Rechnung abzulegen.
-2)
+5)
 2
 Das Rechnungswesen wird nach den anerkannten Normen für die öffentlichen Haushalte geführt.
-3 3)
+3 6)
 Innert Jahresfrist nach Beendigung des Rechnungsjahres sind dem Departement die von der Gemeindeversammlung oder vom Gemeindeparlament genehmigte Jahresrechnung und der Bericht der Geschäftsprüfungskommission zuzustellen.
 
 VI.
 
 Interkommunale Zusammenarbeit
 
-Art. 50 4)
+Art. 50 7)
 1
-Zur Besorgung bestimmter Aufgaben können sich Gemeinden wie folgt 5)I. Grundsatz,
+Zur Besorgung bestimmter Aufgaben können sich Gemeinden wie folgt 8)I. Grundsatz,
 Formen und
 verbinden:
 anwendbares
-6)als Regionalverband;
 Recht
-a)
-b) 7)als Gemeindeverband;
-c) als Gemeindeverbindung ohne Rechtspersönlichkeit;
-d) als gemeinsame Anstalt;
-e) als privatrechtliche Gemeindeverbindung.
-2
-Die Gemeinden können bestimmte Aufgaben dem Kreis übertragen.
+a) 9)als Regionalverband;
 
-1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-2) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-3) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
-997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
-Kraft gesetzt.
+1) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 5) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-6) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+6) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
+997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
+Kraft gesetzt.
+7) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+8) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-7) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+9) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-1.07.2009
+1.01.2011
 
 13
 
 175.050
 
 Gemeindegesetz
-3 1)
-
+b) 1)als Gemeindeverband;
+c) als Gemeindeverbindung ohne Rechtspersönlichkeit;
+d) als gemeinsame Anstalt;
+e) als privatrechtliche Gemeindeverbindung.
+2
+Die Gemeinden können bestimmte Aufgaben dem Kreis übertragen.
+3 2)
 Aufgaben von regionaler Bedeutung sind von einem Regionalverband
 zu erfüllen.
-4 2)
+4 3)
 Im Rahmen ihres eigenen Zuständigkeitsbereiches können sich ausserdem Bürgergemeinden unter sich oder mit Gemeinden verbinden.
 5
 Die Vorschriften dieses Gesetzes finden auf die Formen der Gemeindeverbindungen sinngemäss Anwendung.
@@ -764,22 +770,52 @@ Entstehung
 
 b) Statuten
 
-Art. 51 3)
+Art. 51 4)
 Regional- und Gemeindeverbände sind öffentlich-rechtliche Körperschaften.
-2 4)
+2 5)
 Sie erlangen die Rechtspersönlichkeit nach Annahme der Statuten
 durch die Mitgliedgemeinden mit der Genehmigung durch die Regierung,
 welcher auch jede nachträgliche Änderung bedarf. Der Entscheid der Regierung ist endgültig.
 1
 
-Art. 52 5)
+Art. 52 6)
 1
 Die Statuten enthalten Bestimmungen über:
 a) Name, Sitz und Zweck des Verbandes;
 b) die notwendigen Organe und deren Zuständigkeiten;
 c) die Art der Vertretung der Gemeinden in den Verbandsorganen;
 d) die Vertretung des Verbandes nach aussen;
-e) das Verfahren für Beschlüsse allgemeinverbindlicher, insbesondere
+
+1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+2) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
+997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
+Kraft gesetzt.
+3) Neue Nummerierung der Absätze 4 und 5 gemäss GRB vom 7. Dezember 2005;
+B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai
+2006 auf den 1. Juli 2006 in Kraft gesetzt.
+4) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+5) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
+6) Fassung und Einfügung von Absatz 2 gemäss GRB vom 7. Dezember 2005; B
+vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006
+auf den 1. Juli 2006 in Kraft gesetzt.
+
+14
+
+1.01.2011
+
+Gemeindegesetz
+
+175.050
+
+e)
+
+das Verfahren für Beschlüsse allgemeinverbindlicher, insbesondere
 finanzieller Natur, für die Aufstellung des Voranschlages und der
 Rechnung sowie für deren Prüfung;
 f) die Finanzierung der Aufgaben, insbesondere über die von den Gemeinden zu erbringenden Leistungen;
@@ -787,33 +823,7 @@ g) den Beitritt und Austritt von Gemeinden sowie das Verfahren zur
 Feststellung von Ansprüchen und Verpflichtungen einer austretenden
 Gemeinde gegenüber dem Verband;
 h) die Haftung für Verbindlichkeiten des Verbandes;
-1) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
-
-997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
-Kraft gesetzt.
-2) Neue Nummerierung der Absätze 4 und 5 gemäss GRB vom 7. Dezember 2005;
-B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai
-2006 auf den 1. Juli 2006 in Kraft gesetzt.
-3) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
-AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
-5) Fassung und Einfügung von Absatz 2 gemäss GRB vom 7. Dezember 2005; B
-vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006
-auf den 1. Juli 2006 in Kraft gesetzt.
-
-14
-
-1.07.2009
-
-Gemeindegesetz
-
-175.050
-
-i)
-
-die Auflösung des Verbandes, die Verwendung des Vermögens und
+i) die Auflösung des Verbandes, die Verwendung des Vermögens und
 die Tilgung von Schulden;
 k) das Initiativrecht der Gemeinden und der Stimmberechtigten;
 l) das Referendum der Gemeinden und der Stimmberechtigten gegen
@@ -835,39 +845,36 @@ Erlasse auf Gesetzesstufe sind wenigstens dem fakultativen Referendum
 zu unterstellen.
 3
 Für andere Erlasse und Beschlüsse können die Statuten ein anderes Verfahren vorsehen.
-Art. 54 2)
-1
-Die Regional- und Gemeindeverbände treten im Umfang ihrer Aufgaben d) Rechtliche
-an die Stelle des Kantons oder des Kreises beziehungsweise der ihnen Stellung
-angeschlossenen Gemeinden und haben in diesem Bereich deren Rechte
-und Pflichten mit Einschluss des Rechtes, Gebühren und Beiträge zu erheben und allfällige Subventionen zu beanspruchen.
-2
-Sie erlassen die für die Aufgabenerfüllung erforderlichen generell-abstrakten Erlasse und schliessen die notwendigen Verträge ab.
 
 1) Fassung und Einfügung von Absatz 3 gemäss GRB vom 7. Dezember 2005; B
 
 vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006
 auf den 1. Juli 2006 in Kraft gesetzt.
-2) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-1.07.2009
+
+1.01.2011
 
 15
 
 175.050
+
+d) Rechtliche
+Stellung
 
 e) Beitrittsverfügung
 
 f) Jahresrechnung
 und Rechenschaftsbericht
 
-2. Regionalverbände
-a) Mitgliedschaft,
-Abgrenzung
-
 Gemeindegesetz
-Art. 55 1)
+Art. 54 1)
+1
+Die Regional- und Gemeindeverbände treten im Umfang ihrer Aufgaben
+an die Stelle des Kantons oder des Kreises beziehungsweise der ihnen
+angeschlossenen Gemeinden und haben in diesem Bereich deren Rechte
+und Pflichten mit Einschluss des Rechtes, Gebühren und Beiträge zu erheben und allfällige Subventionen zu beanspruchen.
+2
+Sie erlassen die für die Aufgabenerfüllung erforderlichen generell-abstrakten Erlasse und schliessen die notwendigen Verträge ab.
+Art. 55 2)
 1
 Ist die Lösung der einem Regional- oder Gemeindeverband übertragenen
 öffentlichen Aufgaben nur möglich, wenn auch Gemeinden mitwirken, die
@@ -878,9 +885,9 @@ Ebenso kann die Regierung die Aufnahme einer Gemeinde anordnen,
 wenn diese vom Verband ohne zureichende Gründe abgelehnt wird.
 3
 Der Verband und die betroffenen Gemeinden sind vorher anzuhören.
-4 2)
+4 3)
 Die Beitrittsverfügung der Regierung ist endgültig.
-Art. 56 3)
+Art. 56 4)
 1
 Die Regional- und Gemeindeverbände haben jährlich über ihren gesamten Finanzhaushalt Rechnung abzulegen und einen Rechenschaftsbericht
 über ihre Tätigkeit zu erstatten.
@@ -888,9 +895,33 @@ Die Regional- und Gemeindeverbände haben jährlich über ihren gesamten Finanzh
 Voranschlag, Rechnung und Rechenschaftsbericht sind öffentlich aufzulegen.
 3
 Innert Jahresfrist nach Beendigung des Rechnungsjahres sind Jahresrechnung und Rechenschaftsbericht dem Departement zuzustellen.
-Art. 57 4)
-Jede Gemeinde hat einem Regionalverband anzugehören. Davon ausgenommen sind Gemeinden, welche die regionalen Aufgaben selbstständig
+
+1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+2) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+3) Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+(VRG), AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
+4) Fassung und Einfügung der Absätze 2 und 3 gemäss GRB vom 7. Dezember
+2005; B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23.
+Mai 2006 auf den 1. Juli 2006 in Kraft gesetzt.
+
+16
+
+1.01.2011
+
+Gemeindegesetz
+
+175.050
+
+Art. 57 1)
+Jede Gemeinde hat einem Regionalverband anzugehören. Davon ausge- 2. Regionalnommen sind Gemeinden, welche die regionalen Aufgaben selbstständig verbände
+a) Mitgliedschaft,
 erfüllen.
+Abgrenzung
 2
 Ein Regionalverband ist unter anderem nach Zahl der Gemeinden und
 ihrer Einwohner, nach der räumlichen Ausdehnung sowie unter Berücksichtigung der örtlichen und wirtschaftlichen Verhältnisse so abzugrenzen,
@@ -899,28 +930,8 @@ dass er seine Aufgaben zweckmässig und rationell erfüllen kann.
 In Ausnahmefällen kann sich eine Gemeinde für die Erfüllung bestimmter Aufgaben einem anderen Regionalverband anschliessen mit den Rechten und Pflichten, welche sich auf diesen Aufgabenbereich beschränken.
 1
 
-1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-2) Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-(VRG), AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
-3) Fassung und Einfügung der Absätze 2 und 3 gemäss GRB vom 7. Dezember
-2005; B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23.
-Mai 2006 auf den 1. Juli 2006 in Kraft gesetzt.
-4) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-
-16
-
-1.07.2009
-
-Gemeindegesetz
-
-175.050
-
-Art. 58 1)
+Art. 58 2)
+1
 Die Statuten regeln die Zusammenarbeit mit anderen Regionalverbänden b) Zusammenund
 sowie die Einzelheiten im Zusammenhang mit der Integration von Ge- arbeit
 Integration
@@ -929,9 +940,7 @@ bestehender
 2
 Die Statuten verschiedener Verbände sind gegebenenfalls aufeinander Organisationen
 abzustimmen.
-1
-
-Art. 59 2)
+Art. 59 3)
 1
 c) Organisation
 Die ordentlichen Organe des Verbandes sind:
@@ -948,36 +957,35 @@ stimmberechtigten Verbandseinwohnern gebildetes Regionalparlament
 treten. Die Statuten regeln den Wahlmodus.
 4
 Die Statuten können die Wahl des Regionalvorstandes durch die Gesamtheit der stimmberechtigten Verbandseinwohner vorsehen.
-5
-Bei der Wahl in die Verbandsorgane sind die verschiedenen Teilgebiete
-angemessen zu berücksichtigen.
-Art. 60 3)
-Für Gemeindeverbindungen ohne Rechtspersönlichkeit gelten die Bestim- III. Gemeindeverohne
-mungen über das entsprechende zivilrechtliche Verhältnis als subsidiäres bindungen
-Rechtspersönöffentliches Recht.
-lichkeit
-Art. 61 4)
-Die Kreisverfassung regelt die Zusammensetzung des Kreisrates.
-
-IV. Kreise
-
 1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-2) Fassung und Einfügung der Absätze 3, 4 und 5 gemäss GRB vom 7. Dezember
-2005; B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23.
-Mai 2006 auf den 1. Juli 2006 in Kraft gesetzt.
-3) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+2) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
-AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
-1.07.2009
+3) Fassung und Einfügung der Absätze 3, 4 und 5 gemäss GRB vom 7. Dezember
+2005; B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23.
+Mai 2006 auf den 1. Juli 2006 in Kraft gesetzt.
+1.01.2011
 
 17
 
 175.050
+
+Gemeindegesetz
+Bei der Wahl in die Verbandsorgane sind die verschiedenen Teilgebiete
+angemessen zu berücksichtigen.
+
+5
+
+Art. 60 1)
+III. Gemeindever- Für Gemeindeverbindungen ohne Rechtspersönlichkeit gelten die Bestimbindungen ohne
+mungen über das entsprechende zivilrechtliche Verhältnis als subsidiäres
+Rechtspersönöffentliches Recht.
+lichkeit
+
+IV. Kreise
 
 I. Ausgelagerte
 Trägerschaften
@@ -985,19 +993,17 @@ Trägerschaften
 
 2. Statuten
 
-3. Aufsicht
-
-Gemeindegesetz
-
+Art. 61 2)
+Die Kreisverfassung regelt die Zusammensetzung des Kreisrates.
 Art.
 
-62 1)
+62 3)
 
 VII.
 
-Auslagerung von Gemeindeaufgaben 2)
+Auslagerung von Gemeindeaufgaben 4)
 
-Art. 63 3)
+Art. 63 5)
 1
 Die Gemeinde kann die Erfüllung bestimmter Aufgaben auf öffentlichrechtliche oder privatrechtliche Körperschaften, Anstalten, Stiftungen oder
 Private übertragen.
@@ -1007,124 +1013,130 @@ oder privaten Rechts übertragen.
 3
 Die Aufgaben können durch Erlass, Verfügung oder Vertrag zugewiesen
 oder übertragen werden.
-Art. 64 4)
+Art. 64 6)
 Die Statuten der ausgelagerten Trägerschaft haben insbesondere zu regeln:
 a) Art und Umfang der zu erbringenden Leistung;
 b) die Grundzüge der Organisation;
 c) die Finanzierungsgrundsätze.
-Art. 65 5)
-Die ausgelagerten Trägerschaften bzw. deren Aufgabenerfüllung stehen
-unter der Aufsicht der Gemeinde.
-Art.
 
-66 6)
+1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 
-Art.
-
-67 7)
-
-Art.
-
-68 8)
-
-Art.
-
-69 9)
-
-1) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+2) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+AGS 2006, KA 3309, am 1. Januar 2007 in Kraft getreten.
+3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 5) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-7) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-8) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-9) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+6) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 
 18
 
-1.07.2009
-
-175.050
+1.01.2011
 
 Gemeindegesetz
 
+175.050
+
+Art. 65 1)
+Die ausgelagerten Trägerschaften bzw. deren Aufgabenerfüllung stehen 3. Aufsicht
+unter der Aufsicht der Gemeinde.
 Art.
 
-70 1)
+66 2)
+
+Art.
+
+67 3)
+
+Art.
+
+68 4)
+
+Art.
+
+69 5)
+
+Art.
+
+70 6)
 
 Art. 71
-1
 Die Fraktionen sind, wenn die Gemeindeverfassung nichts anderes be- 2. Arten und
 stimmt, Verwaltungsorganisationen der Gemeinde ohne Rechtspersönlich- Rechtsstellung
 keit.
-2 2)
+2 7)
 Sie können jedoch öffentlichrechtliche Körperschaften im Sinne dieses
 Gesetzes bilden.
-3 3)
+3 8)
 Ausnahmsweise können Fraktionen auch als Gebietskörperschaften
 konstituiert werden.
 4
 Das einer Fraktion nachgewiesenermassen zustehende Eigentum und die
 damit verbundene Rechtspersönlichkeit werden anerkannt.
-Art. 72 4)
+1
+
+Art. 72 9)
 1
 Die Fraktionsverwaltung unterliegt der Aufsicht und Kontrolle des Ge- 3. Aufsicht
 meindevorstandes. Dieser entscheidet in erster Instanz über Beschwerden
 gegen die Fraktionsversammlung und gegen den Fraktionsvorstand.
 2
 Alle Erlasse der Fraktionen bedürfen zu ihrer Gültigkeit der Genehmigung durch die Gemeinde.
-Art. 73
-1 5)
-Wenn in einer Gemeinde Fraktionen als Gebietskörperschaften beste- 4. Fraktionen als
-hen, hat die Gesetzgebung der Gemeinde insbesondere deren Aufgaben zu Gebietskörperschaften
-bestimmen sowie die Art der Finanzierung der Aufgabenerfüllung zu re- a) Pflicht der
-Gemeinde
-geln.
-2
-Die Vorschriften dieses Gesetzes über die Gemeinden finden auf die
-Fraktionen sinngemäss Anwendung.
-Art.
 
-74 6)
-
-Art. 75 7)
-Die Bildung neuer Fraktionen als Gebietskörperschaften ist nur bei einem c) Bildung neuer
-Zusammenschluss von Gemeinden zulässig. Sie bedarf der Genehmigung Fraktionen
-durch die Regierung. Der Entscheid der Regierung ist endgültig.
-1) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-5) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+4) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-7) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+7) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+8) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+9) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
 
-(VRG),
-
-AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
-1.07.2009
+1.01.2011
 
 19
 
 175.050
 
-d) Auflösung
+4. Fraktionen als
+Gebietskörperschaften
+a) Pflicht der
+Gemeinde
 
 Gemeindegesetz
 
+Art. 73
+1 1)
+Wenn in einer Gemeinde Fraktionen als Gebietskörperschaften bestehen, hat die Gesetzgebung der Gemeinde insbesondere deren Aufgaben zu
+bestimmen sowie die Art der Finanzierung der Aufgabenerfüllung zu regeln.
+2
+Die Vorschriften dieses Gesetzes über die Gemeinden finden auf die
+Fraktionen sinngemäss Anwendung.
+Art.
+
+c) Bildung neuer
+Fraktionen
+
+d) Auflösung
+
+74 2)
+
+Art. 75 3)
+Die Bildung neuer Fraktionen als Gebietskörperschaften ist nur bei einem
+Zusammenschluss von Gemeinden zulässig. Sie bedarf der Genehmigung
+durch die Regierung. Der Entscheid der Regierung ist endgültig.
 Art. 76
 Wenn keine genügenden Gründe für die Beibehaltung einer Fraktion vorliegen oder wenn eine Fraktion ihre Aufgaben nicht ordnungsgemäss erfüllt, kann sie aufgehoben werden:
 a) durch übereinstimmende Beschlüsse der Gemeinde und der Fraktion
 oder
-b) 1)auf Antrag des Vorstandes der Gemeinde oder der Fraktion durch
+b) 4)auf Antrag des Vorstandes der Gemeinde oder der Fraktion durch
 die Regierung; der Entscheid der Regierung ist endgültig.
 
-VIII. Bürgergemeinde und bürgerliche Korporationen 2)
+VIII. Bürgergemeinde und bürgerliche Korporationen 5)
 I. Bürgergemeinde
 1. Rechtsstellung
-
-2. Organisation
 
 Art. 77
 1
@@ -1132,48 +1144,47 @@ Die Bürgergemeinde ist eine Körperschaft des öffentlichen Rechts.
 2
 Auf die Bürgergemeinde sind, soweit dieser Abschnitt keine besonderen
 Vorschriften enthält, die Bestimmungen dieses Gesetzes über die Gemeinde sinngemäss anwendbar.
-3 3)
+
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+3) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+
+AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
+4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+
+AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
+5) Vgl. dazu Art. 40 Abs. 9 Kantonsverfassung, BR 110.100
+
+20
+
+1.01.2011
+
+Gemeindegesetz
+
+175.050
+
+3 1)
+
 In Gemeinden mit Gemeindeparlament sind die Bürgergemeinden befugt, von Artikel 9 litera e abweichende Bestimmungen zu erlassen.
-4 4)
+4 2)
 Die Statuten der Bürgergemeinde bedürfen der Genehmigung durch
-die Regierung. Der Entscheid der Regierung ist endgültig. 5)
+die Regierung. Der Entscheid der Regierung ist endgültig. 3)
 Art. 78
-Organe der Bürgergemeinde sind die Bürgerversammlung, der Bürgervorstand und die Rechnungsrevisoren.
+1
+Organe der Bürgergemeinde sind die Bürgerversammlung, der Bürger- 2. Organisation
+vorstand und die Rechnungsrevisoren.
 2
 Durch die Statuten können die Mitglieder des Gemeindevorstandes, welche Gemeindebürger sind, als Vorstandsmitglieder der Bürgergemeinde
 bezeichnet werden.
 3
 Fehlen die in Artikel 81 aufgeführten Voraussetzungen für die Ausübung
 der Befugnisse der Bürgergemeinde, so wird diese von Gesetzes wegen
-1
-
-1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-
-(VRG),
-AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
-2) Vgl. dazu Art. 40 Abs. 9 Kantonsverfassung, BR 110.100
-3) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
-AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
-5) Mit Art. 2 der Verordnung betreffend die Übertragung von Befugnissen der
-Regierung auf die Departemente und Dienststellen, BR 170.340 wird die Befugnis zur Genehmigung von Erlass und Änderung von Statuten der Bürgergemeinden an das Departement delegiert; am 1. Januar 2009 in Kraft getreten.
-
-20
-
-1.07.2009
-
-Gemeindegesetz
-
-175.050
-
 durch die Organe der politischen Gemeinde vertreten. Vorbehalten bleiben
-die besonderen Bestimmungen über die Erteilung des Bürgerrechtes. 1)
+die besonderen Bestimmungen über die Erteilung des Bürgerrechtes. 4)
 Art. 79
 3. Eigentum
 Der Bürgergemeinde steht das Eigentum zu:
-a) 2)an den der bürgerlichen Sozialhilfe dienenden Grundstücken und
+a) 5)an den der bürgerlichen Sozialhilfe dienenden Grundstücken und
 Anstalten, sofern die Bürgergemeinde die Aufgaben der bürgerlichen
 Sozialhilfe selbst wahrnimmt oder der politischen Gemeinde entsprechende Beiträge leistet;
 b) an den von ihr bereits am 1. September 1874 ausgeteilten Bürgerlösern;
@@ -1181,15 +1192,38 @@ c) an den Grundstücken, die sie seit 1. September 1874 aus eigenen Mitteln erwo
 d) am Nutzungsvermögen, als dessen Eigentümerin sie bereits im eidgenössischen Grundbuch eingetragen ist oder an dem ihr Eigentum seit
 30 Jahren in rechtsgenüglicher Weise anerkannt und unangefochten
 geblieben ist.
+
+1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+2) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
+3) Mit Art. 2 der Verordnung betreffend die Übertragung von Befugnissen der
+Regierung auf die Departemente und Dienststellen, BR 170.340 wird die Befugnis zur Genehmigung von Erlass und Änderung von Statuten der Bürgergemeinden an das Departement delegiert; am 1. Januar 2009 in Kraft getreten.
+4) Siehe Art. 19 des Bürgerrechtsgesetzes, BR 130.100
+5) Fassung gemäss Volksbeschluss vom 12. Juni 1994; siehe FN zu Art. 4
+1.01.2011
+
+21
+
+175.050
+
+4. Nutzung der
+Bürgerlöser
+
+5. Befugnisse
+
+Gemeindegesetz
+
 Art. 80
 1
-Soweit davon Gebrauch gemacht wird, ist die Nutzung der Bürgerlöser 4. Nutzung der
-Bürgerlöser
+Soweit davon Gebrauch gemacht wird, ist die Nutzung der Bürgerlöser
 den Bürgern vorbehalten.
 2
 Der Erlös aus dem Verkauf von Bürgerlösern ist in der Regel einem Reservefonds zuzuweisen und soll in erster Linie zur Beschaffung von Realersatz dienen.
 Art. 81
-Wohnen mindestens sieben stimmfähige Ortsbürger in der Gemeinde und 5. Befugnisse
+Wohnen mindestens sieben stimmfähige Ortsbürger in der Gemeinde und
 sind sie im Sinne von Artikel 78 als Bürgergemeinde organisiert, so entscheidet diese:
 a) über die Aufnahme ins Gemeindebürgerrecht;
 b) über die Verwaltung des bürgerlichen Armengutes und der Bürgerlöser;
@@ -1199,29 +1233,17 @@ d) über die Zustimmung zur Veräusserung, Verpfändung und dauernden
 Belastung von Grundstücken, welche schon am 1. September 1874
 zum Nutzungsvermögen der Gemeinde gehört haben oder als Realersatz für solche Grundstücke erworben worden sind;
 e) über die Festsetzung der Taxen für den Mitgenuss am Nutzungsvermögen der Gemeinde;
-
-1) Siehe Art. 19 des Bürgerrechtsgesetzes, BR 130.100
-2) Fassung gemäss Volksbeschluss vom 12. Juni 1994; siehe FN zu Art. 4
-
-1.07.2009
-
-21
-
-175.050
-
-Gemeindegesetz
-
-f)
-
-1)über den Zusammenschluss mit der politischen Gemeinde.
+f) 1)über den Zusammenschluss mit der politischen Gemeinde.
 
 Art. 81a 2)
-6. Jahresrechnung 1 Die Bürgergemeinden haben jährlich über ihren gesamten Finanzhausund Rechenhalt Rechnung abzulegen, sofern dies nicht durch die politische Gemeinde
+6. Jahresrechnung
+Die Bürgergemeinden haben jährlich über ihren gesamten Finanzhausund Rechenhalt Rechnung abzulegen, sofern dies nicht durch die politische Gemeinde
 schaftsbericht
 erfolgt.
 2
 Innert Jahresfrist nach Beendigung des Rechnungsjahres sind dem
 Departement die Jahresrechnung und der Bericht der Geschäftsprüfungskommission zuzustellen.
+1
 
 II. Bürgerliche
 Korporationen
@@ -1230,6 +1252,22 @@ Art. 82
 1
 Wo innerhalb der Bürgergemeinde bürgerliche Korporationen mit eigenem Vermögen bestehen, haben sie dieses ausschliesslich zur Erfüllung
 öffentlicher Aufgaben der Gemeinde oder der Bürgergemeinde zu verwenden.
+1) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
+
+997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
+Kraft gesetzt.
+2) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
+997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
+Kraft gesetzt.
+
+22
+
+1.01.2011
+
+Gemeindegesetz
+
+175.050
+
 2
 Sie sind zu dessen bestimmungsgemässer Verwaltung in gleicher Weise
 verpflichtet wie die Gemeinde und die Bürgergemeinde. Jede Verteilung
@@ -1238,99 +1276,81 @@ Erlöse aus dem Verkauf von Grundstücken oder anderen Vermögenswerten, ist ihn
 
 IX.
 
-I. Gemeindegrenzen
-1. Abgrenzungsund Vermarkungspflicht
-
-3)Gemeindegrenzen und Zusammenschluss von
+Gemeindegrenzen und Zusammenschluss von
 politischen Gemeinden
+1)
 
 Art. 83
 1
-Die Gemeinden haben ihr Gebiet gegeneinander abzugrenzen und zu
-vermarken. 4)
-2
-Jede Gemeinde ist verpflichtet, auf Begehren der Nachbargemeinde dazu
+Die Gemeinden haben ihr Gebiet gegeneinander abzugrenzen und zu I. Gemeindegrenzen
+vermarken. 2)
+1. Abgrenzungs2
+Jede Gemeinde ist verpflichtet, auf Begehren der Nachbargemeinde dazu und Vermarkungspflicht
 Hand zu bieten.
-
-1) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
-
-997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
-Kraft gesetzt.
-2) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
-997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
-Kraft gesetzt.
-3) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-4) Vgl. dazu Art. 26 ff. GrV über die Grundbuchvermessung und Vermarkung im
-Kanton Graubünden, BR 217.250
-
-22
-
-1.07.2009
-
-Gemeindegesetz
-
-175.050
-
-3 1)
+3 3)
 Kommt eine Gemeinde dieser Verpflichtung nicht nach, erfolgt die
 Festsetzung der Gemeindegrenzen, wenn sich eine solche aus wichtigen
 Gründen aufdrängt, durch die Regierung. Der Entscheid der Regierung ist
 endgültig.
-
 Art. 84
 Vereinbarungen der Gemeinden über die Festsetzung und Änderung ihrer 2. GrenzTerritorialgrenzen bedürfen zu ihrer Gültigkeit der Genehmigung durch vereinbarung
 die Regierung.
 Art.
 
-85 2)
+85 4)
 
 Art. 86
 Können sich die Gemeinden über den Verlauf ihrer Territorialgrenzen 4. Streitigkeiten
 nicht einigen, so entscheidet das Verwaltungsgericht.
-Art. 87 3)
-Durch übereinstimmende Beschlüsse der beteiligten Gemeinden können II. Zusammenschluss
-sich diese zusammenschliessen, aufheben oder ihr Gebiet verändern.
-1. Begriff
-Art. 88 4)
-Der Zusammenschluss tritt durch Beschluss des Grossen Rates in Kraft. 2. Inkraftsetzung
-Der Beschluss ist endgültig
-Art. 89 5)
-1 6)
-Schliessen sich zwei oder mehrere Gemeinden zusammen, gilt der Zu- 3. Bürgergemeinde und
-sammenschluss auch für die Bürgergemeinden.
-Bürgerrecht
-2
-Im Übrigen regeln die betroffenen Gemeinden das Bürgerrecht.
 
-1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 
-(VRG),
-AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
-2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-3) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+2) Vgl. dazu Art. 26 ff. GrV über die Grundbuchvermessung und Vermarkung im
+Kanton Graubünden, BR 217.250
+3) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
 AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
-5) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-6) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-1.07.2009
+4) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+
+1.01.2011
 
 23
 
 175.050
 
+Gemeindegesetz
+
+II. Zusammenschluss
+1. Begriff
+
+Art. 87 1)
+Durch übereinstimmende Beschlüsse der beteiligten Gemeinden können
+sich diese zusammenschliessen, aufheben oder ihr Gebiet verändern.
+
+2. Inkraftsetzung
+
+Art. 88 2)
+Der Zusammenschluss tritt durch Beschluss des Grossen Rates in Kraft.
+Der Beschluss ist endgültig
+
+3. Bürgergemeinde und
+Bürgerrecht
+
+Art. 89 3)
+4)Schliessen sich zwei oder mehrere Gemeinden zusammen, gilt der Zusammenschluss auch für die Bürgergemeinden.
+2
+Im Übrigen regeln die betroffenen Gemeinden das Bürgerrecht.
+
 4. Zugehörigkeit
 zu Kreisen und
 Regionalverbänden
 
-Gemeindegesetz
-Art. 90 1)
+5. Vereinbarung
+
 1
+
+Art. 90 5)
 Bei einem Zusammenschluss von Gemeinden, durch welche eine Änderung in der Gebietseinteilung der Kreise und Regionalverbände eintritt,
 sind die betroffenen Kreise beziehungsweise Regionalverbände vorgängig
 anzuhören.
@@ -1340,70 +1360,65 @@ die bisherige Kreis- beziehungsweise Regionszugehörigkeit der Gemeinde
 mit der grösseren Einwohnerzahl massgebend.
 3
 Findet keine Einigung statt, entscheidet die Regierung endgültig.
-Art. 91 2)
+1
+
+Art. 91 6)
+1 7)
 Die beteiligten Gemeinden regeln die neuen Rechtsverhältnisse in einer
 Vereinbarung.
-2 4)
+1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+2) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
+3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+4) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+5) Fassung und Einfügung von Absatz 3 gemäss GRB vom 7. Dezember 2005; B
+vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006
+auf den 1. Juli 2006 in Kraft gesetzt.
+6) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+7) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+
+24
+
+1.01.2011
+
+Gemeindegesetz
+
+175.050
+
+2 1)
 Diese bedarf der Genehmigung durch die Regierung. Der Entscheid
 der Regierung ist endgültig.
 3
 Können sich die Gemeinden nicht einigen, so entscheidet die Regierung
 endgültig.
 
-5. Vereinbarung
-
-1 3)
-
-6. Konsultativabstimmungen
-
-Art. 92 5)
-Im Rahmen von Projekten und Verhandlungen über einen Gemeindezusammenschluss können auch Konsultativabstimmungen vorgenommen
+Art. 92 2)
+Im Rahmen von Projekten und Verhandlungen über einen Gemeindezu- 6. Konsultativsammenschluss können auch Konsultativabstimmungen vorgenommen abstimmungen
 werden.
-
+Art. 93 3)
 7. Förderung
-durch den Kanton
-
-Art. 93 6)
 Der Kanton fördert den Zusammenschluss von Gemeinden.
+durch den Kanton
 2
 Er unterstützt den Zusammenschluss mit einem Förderbeitrag. Art und
 Umfang werden in der Finanzausgleichsgesetzgebung geregelt.
-1
-
-1) Fassung und Einfügung von Absatz 3 gemäss GRB vom 7. Dezember 2005; B
-
-vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006
-auf den 1. Juli 2006 in Kraft gesetzt.
-2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-3) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
-AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
-5) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-6) Fassung und Einfügung der Absätze 2 und 3 gemäss GRB vom 7. Dezember
-2005; B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23.
-Mai 2006 auf den 1. Juli 2006 in Kraft gesetzt.
-
-24
-
-1.07.2009
-
-Gemeindegesetz
-
-175.050
-
+3
 Wo die Verhältnisse es rechtfertigen, kann er Art und Umfang bisheriger
 Leistungen an einzelne der betroffenen Gemeinden für eine angemessene
 Übergangsfrist garantieren oder Leistungen an zusätzliche Investitionen
 erbringen.
-4 1)
+4 4)
 Der Entscheid über den Förderbeitrag ist endgültig.
-3
+1
 
-Art. 94 2)
+Art. 94 5)
 1
 Der Grosse Rat kann den Zusammenschluss einer Gemeinde mit einer 8. Verfügung
 durch den
@@ -1412,47 +1427,38 @@ Grossen Rat
 a) eine Gemeinde infolge ihrer geringen Einwohnerzahl und unzureichender personeller oder eigener finanzieller Kräfte (Ressourcen)
 dauernd ausserstande ist, den gesetzlichen Anforderungen zu genügen und ihre Aufgaben zu erfüllen;
 b) das Mitwirken ablehnender Gemeinden für die Abgrenzung und Aufgabenerfüllung einer neuen Gemeinde unentbehrlich ist, sofern eine
-Mehrheit der anderen betroffenen Gemeinden dem Zusammenschluss
-zugestimmt hat.
-2
-Die betroffenen Gemeinden sind vorgängig anzuhören.
-3 3)
-Der Beschluss des Grossen Rates ist endgültig.
 
-X.
+1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 
-Aufsicht
-
-4)
-
-Art. 95 5)
-Die Regierung übt im Sinne der Kantonsverfassung die Aufsicht über die I. Grundsatz
-Gemeinden und die Träger der interkommunalen Zusammenarbeit aus.
-2 6)
-Entscheide der Regierung gemäss diesem Abschnitt sind unter Vorbehalt der Entscheide gemäss Artikel 100 Absatz 1 endgültig.
-
-1) Einfügung
-
-gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-(VRG), AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
+(VRG),
+AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
 2) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-3) Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+3) Fassung und Einfügung der Absätze 2 und 3 gemäss GRB vom 7. Dezember
+2005; B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23.
+Mai 2006 auf den 1. Juli 2006 in Kraft gesetzt.
+4) Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 (VRG), AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
-4) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
 5) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-6) Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-(VRG), AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
-1.07.2009
+1.01.2011
 
 25
 
 175.050
+
+Gemeindegesetz
+Mehrheit der anderen betroffenen Gemeinden dem Zusammenschluss
+zugestimmt hat.
+2
+Die betroffenen Gemeinden sind vorgängig anzuhören.
+3 1)
+Der Beschluss des Grossen Rates ist endgültig.
+
+X.
+I. Grundsatz
 
 II. Besondere
 Aufsichtsbefugnisse
@@ -1461,70 +1467,80 @@ von Gemeindeerlassen
 
 2. Finanzaufsicht
 
-3. Kuratel,
-Voraussetzung,
-Wirkung
+Aufsicht
+
+2)
+
+Art. 95 3)
+Die Regierung übt im Sinne der Kantonsverfassung die Aufsicht über die
+Gemeinden und die Träger der interkommunalen Zusammenarbeit aus.
+2 4)
+Entscheide der Regierung gemäss diesem Abschnitt sind unter Vorbehalt der Entscheide gemäss Artikel 100 Absatz 1 endgültig.
+Art. 96
+1 5)
+Der Erlass und die Änderung von Gemeindeverfassungen sind der Regierung zur Genehmigung vorzulegen.
+2
+... 6)
+3
+Vorbehalten bleiben besondere Vorschriften der kantonalen Gesetzgebung über die Genehmigung von Erlassen der Gemeinde. 7)
+4
+Die Genehmigung schliesst die Anfechtung einer Vorschrift durch Beschwerde nicht aus.
+Art. 97 8)
+1
+Die Regierung überträgt dem Departement die Aufsicht über die Finanzverwaltung von Gemeinden.
+1) Einfügung
+
+gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+(VRG), AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
+2) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+3) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+4) Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+(VRG), AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
+5) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
+6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
+7) Vgl. dazu insbesondere Art. 42 und 77 dieses Gesetzes
+8) Fassung und Einfügung der Absätze 3 und 4 gemäss GRB vom 7. Dezember
+2005; B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23.
+Mai 2006 auf den 1. Juli 2006 in Kraft gesetzt.
+
+26
+
+1.01.2011
 
 Gemeindegesetz
 
-Art. 96
-1 1)
-Der Erlass und die Änderung von Gemeindeverfassungen sind der Regierung zur Genehmigung vorzulegen.
-2
-... 2)
-3
-Vorbehalten bleiben besondere Vorschriften der kantonalen Gesetzgebung über die Genehmigung von Erlassen der Gemeinde. 3)
-4
-Die Genehmigung schliesst die Anfechtung einer Vorschrift durch Beschwerde nicht aus.
-Art. 97 4)
-1
-Die Regierung überträgt dem Departement die Aufsicht über die Finanzverwaltung von Gemeinden.
-2
+175.050
+
 Im Rahmen der Finanzaufsicht wird insbesondere geprüft, ob die Grundsätze der Artikel 29, 39 ff. und 49 dieses Gesetzes eingehalten werden.
 3
 Werden die Grundsätze einer ordnungsgemässen Finanzverwaltung nicht
 beachtet, ordnet das zuständige Departement die erforderlichen Erhebungen an und beantragt der Regierung die notwendigen Massnahmen.
 4
 Für Gemeinden im Finanzausgleich kann die Regierung weitere Anforderungen stellen.
+2
+
 Art. 98
 1
-Wenn Anordnungen der Regierung oder Bedingungen und Auflagen auf
-Grund des Gesetzes über den interkommunalen Finanzausgleich 5) nicht
+Wenn Anordnungen der Regierung oder Bedingungen und Auflagen auf 3. Kuratel,
+Grund des Gesetzes über den interkommunalen Finanzausgleich 1) nicht Voraussetzung,
+Wirkung
 ausreichen oder nicht befolgt werden, kann die Regierung eine Gemeinde
 unter zeitweilige Kuratel stellen.
-2 6)
+2 2)
 Die Regierung kann die Kuratel auch auf bestimmte Gebiete der Gemeindeverwaltung oder auf die Ausübung der Befugnisse einzelner Gemeindebehörden beschränken.
-
-1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 5a
-3) Vgl. dazu insbesondere Art. 42 und 77 dieses Gesetzes
-4) Fassung und Einfügung der Absätze 3 und 4 gemäss GRB vom 7. Dezember
-2005; B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23.
-Mai 2006 auf den 1. Juli 2006 in Kraft gesetzt.
-5) BR 730.200
-6) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
-GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
-gesetzt.
-
-26
-
-1.07.2009
-
-Gemeindegesetz
-
-175.050
-
-3 1)
-
+3 3)
 Mit der Anordnung der Kuratel gehen die Befugnisse der Gemeindeorgane auf den von der Regierung eingesetzten Kurator oder auf die von
 ihr eingesetzte Kuratelkommission über.
-4 2)
+4 4)
 Der Kurator oder die Kuratelkommission unterstehen der Aufsicht der
 Regierung.
-5 3)
+5 5)
 Die Gemeinde hat die Kosten der Kuratel dem Kanton zu erstatten.
 Art. 99
 1
@@ -1532,56 +1548,53 @@ Die Regierung kann einen Regierungskommissär abordnen, um einzelne 4. Abordnung
 RegierungsKontrollmassnahmen auszuüben, Streitigkeiten gütlich beizulegen, ge- eines
 kommissärs
 störte Ordnung wieder herzustellen, einen umstrittenen Sachverhalt abzuklären sowie Gemeindebehörden bei der Ordnung schwieriger Angelegenheiten zu unterstützen und zu beraten.
-2 4)
-Ist eine Gemeindebehörde im Einzelfall nicht beschluss- oder handlungsfähig, kann der Regierungskommissär in eigener Kompetenz anstelle
-der Gemeindebehörde einen Entscheid fällen.
-3 5)
-Die Kosten können der Gemeinde auferlegt werden.
-Art. 100
-Die Regierung kann ihre Anordnungen an Gemeindebehörden unter Hin- 5. Sanktionen
-weis auf die Strafandrohung von Artikel 292 StGB 6) erlassen.
-2
-Bei schwerer Amtspflichtverletzung oder dauernder Weigerung, Anordnungen der kantonalen Aufsichtsinstanzen zu befolgen, steht der Regierung gegenüber Mitgliedern von Gemeindebehörden das Recht der Amtsentsetzung zu.
-1
 
-1) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+1) BR 730.200
+2) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
 
 GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
 gesetzt.
-2) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
-997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
-Kraft gesetzt.
-3) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
-997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
-Kraft gesetzt.
+3) Fassung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997;
+GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in Kraft
+gesetzt.
 4) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
 Kraft gesetzt.
-5) Neue Absatznummer gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli
-2006 in Kraft gesetzt.
-6) SR 311.0
-1.07.2009
+5) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
+997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
+Kraft gesetzt.
+1.01.2011
 
 27
 
 175.050
 
+Gemeindegesetz
+2 1)
+Ist eine Gemeindebehörde im Einzelfall nicht beschluss- oder handlungsfähig, kann der Regierungskommissär in eigener Kompetenz anstelle
+der Gemeindebehörde einen Entscheid fällen.
+3 2)
+Die Kosten können der Gemeinde auferlegt werden.
+
+5. Sanktionen
+
 III. Vollstreckungshilfe
 
-Gemeindegesetz
-
-Art. 101
+Art. 100
 1
+Die Regierung kann ihre Anordnungen an Gemeindebehörden unter Hinweis auf die Strafandrohung von Artikel 292 StGB 3) erlassen.
+2
+Bei schwerer Amtspflichtverletzung oder dauernder Weigerung, Anordnungen der kantonalen Aufsichtsinstanzen zu befolgen, steht der Regierung gegenüber Mitgliedern von Gemeindebehörden das Recht der Amtsentsetzung zu.
+Art. 101
 Der Kanton leistet wenn nötig den Gemeinden auf ihr Ersuchen hin Vollstreckungshilfe.
-2 1)
+2 4)
 Insbesondere können den Gemeinden die kantonalen Polizeiorgane zur
 Verfügung gestellt werden.
+1
 
 XI.
 I. Aufgehobenes
 Recht
-
-II. Eigentumsausscheidung
 
 Schlussbestimmungen
 
@@ -1589,55 +1602,63 @@ Art. 102
 Mit dem Inkrafttreten dieses Gesetzes sind alle mit ihm in Widerspruch
 stehenden Bestimmungen des kantonalen Rechts aufgehoben, insbesondere:
 a) Artikel 12, 13 und 14 des Gesetzes über die Niederlassung von
-Schweizerbürgern vom 12. Juni 1874 2) und die Ausführungsbestimmungen dazu vom 2. Oktober 1919 3) und vom 27. Mai l958 4);
-b) Artikel 160 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 5. März 1944 5);
-c) Artikel 5 des Gesetzes über die Ausübung der politischen Rechte im
-Kanton Graubünden vom 7. Oktober 1962 6).
-Art. 103
-Die rechtsgenügliche Ausscheidung des der Bürgergemeinde gemäss
-Artikel 79 zustehenden Eigentums ist innert zehn Jahren seit dem Inkrafttreten dieses Gesetzes vorzunehmen.
-2
-Innert dieser Frist nicht der Bürgergemeinde zuerkanntes Eigentum gehört der politischen Gemeinde.
-3 7)
-Die übrigen bürgerlichen Armenfonds sowie die der bürgerlichen Sozialhilfe dienenden Grundstücke und Anstalten gehen in das Eigentum der
-politischen Gemeinde über, sofern die Bürgergemeinde die Aufgaben der
-bürgerlichen Sozialhilfe nicht selbst wahrnimmt oder der politischen Gemeinde keine entsprechenden Beiträge leistet.
-1
+Schweizerbürgern vom 12. Juni 1874 5) und die Ausführungsbestimmungen dazu vom 2. Oktober 1919 6) und vom 27. Mai l958 7);
+b) Artikel 160 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 5. März 1944 8);
+1) Einfügung gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005,
 
-1) Fassung gemäss Art. 37 Polizeigesetz; BR 613.000
-2) BR 130.200
-3) aRB 32
-4) AGS 1958, 86 (§§ 2 und 3)
-5) aRB 260 (EG zum ZGB siehe BR 210.100)
-6) AGS 1962, 186 (Gesetz siehe BR 150.100)
-7) Eingefügt durch Volksbeschluss vom 12. Juni 1994; siehe FN zu Art. 4
+997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli 2006 in
+Kraft gesetzt.
+2) Neue Absatznummer gemäss GRB vom 7. Dezember 2005; B vom 6. September 2005, 997; GRP 2005/2006, 749; mit RB vom 23. Mai 2006 auf den 1. Juli
+2006 in Kraft gesetzt.
+3) SR 311.0
+4) Fassung gemäss Art. 37 Polizeigesetz; BR 613.000
+5) BR 130.200
+6) aRB 32
+7) AGS 1958, 86 (§§ 2 und 3)
+8) aRB 260 (EG zum ZGB siehe BR 210.100)
 
 28
 
-1.07.2009
+1.01.2011
 
 Gemeindegesetz
+c)
 
 175.050
 
-Art. 103a 1)
+Artikel 5 des Gesetzes über die Ausübung der politischen Rechte im
+Kanton Graubünden vom 7. Oktober 1962 1).
+
+Art. 103
+1
+Die rechtsgenügliche Ausscheidung des der Bürgergemeinde gemäss II. EigentumsArtikel 79 zustehenden Eigentums ist innert zehn Jahren seit dem In- ausscheidung
+krafttreten dieses Gesetzes vorzunehmen.
+2
+Innert dieser Frist nicht der Bürgergemeinde zuerkanntes Eigentum gehört der politischen Gemeinde.
+3 2)
+Die übrigen bürgerlichen Armenfonds sowie die der bürgerlichen Sozialhilfe dienenden Grundstücke und Anstalten gehen in das Eigentum der
+politischen Gemeinde über, sofern die Bürgergemeinde die Aufgaben der
+bürgerlichen Sozialhilfe nicht selbst wahrnimmt oder der politischen Gemeinde keine entsprechenden Beiträge leistet.
+Art. 103a 3)
 Die Kreise haben innert zwei Jahren ab In-Kraft-Treten dieses Gesetzes III. Übergangsbestimmungen
 die Zusammensetzung des Kreisrates in der Verfassung zu regeln.
 zur Teilrevision
 Art. 104
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens. 3)
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens. 5)
 
 vom 31. August
 2006
-IV. In-KraftTreten 2)
+IV. In-KraftTreten 4)
 
-1) Einfügung
+1) AGS 1962, 186 (Gesetz siehe BR 150.100)
+2) Eingefügt durch Volksbeschluss vom 12. Juni 1994; siehe FN zu Art. 4
+3) Einfügung
 
 gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 (VRG), AGS 2006, KA 3310, am 1. Januar 2007 in Kraft getreten.
-2) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
 AGS 2006, KA 3311, am 1. Januar 2007 in Kraft getreten
-3) Durch RB vom 10. Juni 1974 auf den 1. Juli 1974 in Kraft gesetzt
-1.07.2009
+5) Durch RB vom 10. Juni 1974 auf den 1. Juli 1974 in Kraft gesetzt
+1.01.2011
 
 29
