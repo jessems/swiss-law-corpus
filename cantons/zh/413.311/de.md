@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.311"
 title: "Verordnung zum EG BBG"
 lang: "de"
-version: "2009-08-17"
-source: "https://zh.odat.ch/cc/413.311-066.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/413.311-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21838"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -473,40 +473,10 @@ Für die im Amt stehenden Schulleitungsmitglieder beginnt die für die Amtszeitb
 
 Diese Verordnung tritt auf Beginn des Schuljahres 2009/ 2010 (17. August 2009) in Kraft.
 
-# Anhang
-
-# Berufsbildungsverordnung
-
-(vom 16. Dezember 1987)[^1]
-
-Der Regierungsrat,
-
-gestützt auf das Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG zum Berufsbildungsgesetz) vom 21. Juni 1987[^4],
-
-beschliesst:
-
-§§ 1–39.[^2]
-
-## VI. Gebühren, Kostenbeiträge und Entschädigungen
-
-###### § 40 Gebühren, Schul- und Kursgelder
-
-Die Volkswirtschaftsdirektion legt die Gebühren des Amtes und der Prüfungskommissionen, die Schulgelder für ausserkantonale Lehrlinge, die Kursgelder an staatlichen Berufsschulen[^4] und das Kursgeld für kantonale Lehrmeisterkurse fest.
-
-###### § 41 Erlass von Gebühren und Kursgeldern
-
-Gebühren und Kursgelder können im Einzelfall auf Gesuch hin ermässigt oder erlassen werden.
-
-###### § 42 Entschädigung für Nebenämter
-
-Die Volkswirtschaftsdirektion regelt die Entschädigungen für nebenamtliche Tätigkeit beim Vollzug des Gesetzes, insbesondere für die Durchführung der Lehrabschlussprüfungen.
-
-§§ 43–47.[^2]
+# Anhang[^5]
 
 [^1]: OS 64, 390; Begründung siehe ABl 2009, 1263.
 [^2]: LS 413.31.
 [^3]: SR 412.101.
 [^4]: LS 413.21.
-[^5]: OS 50, 277.
-[^6]: LS 413.312.
-[^7]: Aufgehoben durch RRB vom 8. Juli 2009 (OS 64, 405; ABl 2009, 1263). In Kraft seit 16. August 2009.
+[^5]: Aufgehoben durch RRB vom 24. November 2010 (OS 65, 913; ABl 2010, 2650). In Kraft seit 1. Januar 2011.
