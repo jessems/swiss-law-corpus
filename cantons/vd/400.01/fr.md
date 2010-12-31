@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "400.01"
 title: "LOI scolaire"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/110512/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/110541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20638"
 format: "pdf"
 ---
 
-Adopté le 12.06.1984, entrée en vigueur le 01.08.1986 - Etat au 01.01.2009 (en vigueur)
+Adopté le 12.06.1984, entrée en vigueur le 01.08.1986 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 scolaire
@@ -84,16 +84,16 @@ l'admission des enfants nés du 1er mai au 31 août peut être retardée ou avan
 
 Elle comprend en principe neuf années d'études, des dérogations pouvant être accordées par le Département de
 l'instruction publique et des cultes (ci-après : le département) A.
-3
-
-Ces années sont organisées en degrés ou en cycles. Un cycle est une période déterminée de la formation de l'élève. Sa
-durée correspond au temps nécessaire pour acquérir des compétences et atteindre des objectifs en relation avec le
-programme d'enseignement.
 
 400.01
 
 L. scolaire
 
+3
+
+Ces années sont organisées en degrés ou en cycles. Un cycle est une période déterminée de la formation de l'élève. Sa
+durée correspond au temps nécessaire pour acquérir des compétences et atteindre des objectifs en relation avec le
+programme d'enseignement.
 Art. 6
 Devoir des parents
 1
@@ -125,11 +125,14 @@ enfants dont les parents sont domiciliés dans le canton ou sont au bénéfice d
 
 Est réservée la fourniture des effets et des équipements personnels de l'élève, ainsi que la participation aux frais de
 certaines manifestations.
+Art. 8a
+
 Evaluation du travail 14, 15, 22
 a) Buts
+
 1
+
 Le travail de l'élève est évalué en référence aux objectifs d'apprentissage.
-Art. 8a
 
 2
 
@@ -139,10 +142,14 @@ b. guider l'élève dans ses apprentissages;
 c. dresser des bilans des connaissances et des compétences acquises en vue des décisions de promotion,
 d'orientation ou de certification.
 
-b) Communication 22
 Art. 8b
+
+b) Communication 22
+
 1
+
 Les élèves, les parents et l'école sont régulièrement informés des résultats de l'évaluation.
+
 2
 
 Durant toute la scolarité, des commentaires sont communiqués à l'élève sur la progression de ses apprentissages.
@@ -159,10 +166,13 @@ l'objet d'une moyenne par discipline établie au demi-point. En revanche, il n'e
 
 L'évaluation en éducation physique fait l'objet d'une communication spécifique.
 
-c) Appréciation du comportement 22
 Art. 8c
 1
+
+c) Appréciation du comportement 22
+
 Le comportement de l'élève fait l'objet d'une appréciation spécifique régulièrement communiquée aux parents.
+
 Art. 8d
 Dossier de l'élève 22
 1
@@ -180,6 +190,11 @@ Art. 9
 Conditions de promotion 14, 15, 22
 1
 Le passage du cycle initial au premier cycle primaire est automatique sous réserve des cas prévus à l'article 16a, alinéa 3.
+
+400.01
+
+Instruction publique
+
 2
 
 Le passage d'un cycle d'enseignement ou d'un degré scolaire à un autre dépend de conditions relatives à l'âge et aux
@@ -192,10 +207,6 @@ Art. 9a
 Epreuves cantonales de référence 22
 1
 Dès le début de la scolarité obligatoire, le département organise des épreuves cantonales de référence.
-
-400.01
-
-Instruction publique
 2
 
 Elles ont pour but :
@@ -237,16 +248,21 @@ classe correspondant mieux à ses capacités.
 
 Le cas échéant, un examen est organisé.
 
-Domicile 24
-a) Principe
-1
-Sous réserve de l'article 6, les enfants fréquentent les classes de la commune, de l'établissement ou de l'arrondissement
-scolaire (ci-après : arrondissement) de domicile ou de résidence des parents.
 Art. 13
 
-b) Dérogations 5, 24
-Art. 14
+Domicile 24
+a) Principe
+
 1
+
+Sous réserve de l'article 6, les enfants fréquentent les classes de la commune, de l'établissement ou de l'arrondissement
+scolaire (ci-après : arrondissement) de domicile ou de résidence des parents.
+Art. 14
+
+b) Dérogations 5, 24
+
+1
+
 Des dérogations peuvent être accordées par le département, notamment en cas de changement de domicile au cours de
 l'année scolaire, de manière à permettre à l'élève de terminer l'année scolaire dans la classe où il l'a commencée, ou en
 raison d'autres circonstances particulières appréciées par le département.
@@ -274,30 +290,37 @@ L'école publique se compose de:
 – classes de pédagogie compensatoire;
 – classes d'enseignement spécialisé;
 – classes de raccordement (types I et II).
+
+400.01
+
+L. scolaire
+
 2
 
 Pour des raisons d'organisation, le département peut autoriser, à titre exceptionnel, l'ouverture de classes regroupant des
 élèves du cycle initial et du premier cycle primaire.
-Classes enfantines 5, 14
-a) Définition
-1
-Les classes enfantines constituent le cycle initial. Sous réserve de l'article 5, elles reçoivent les enfants dès l'âge de 4 ans
-révolus au 30 juin.
 Art. 16
 
+Classes enfantines 5, 14
+a) Définition
+
+1
+
+Les classes enfantines constituent le cycle initial. Sous réserve de l'article 5, elles reçoivent les enfants dès l'âge de 4 ans
+révolus au 30 juin.
 2
 
 Le département fixe les conditions auxquelles peuvent être accordées des dérogations d'âge.
 
-b) Durée du cycle initial 14, 15
 Art. 16a
+
+b) Durée du cycle initial 14, 15
+
 1
+
 En principe, l'élève parcourt le cycle initial en deux ans.
 
-400.01
 2
-
-L. scolaire
 
 Sous réserve de l'article 10, cette durée peut être d'une année au minimum, de trois ans au maximum.
 
@@ -306,46 +329,66 @@ Sous réserve de l'article 10, cette durée peut être d'une année au minimum, 
 Si la durée est d'une année ou de trois ans, le préavis des parents et des enseignants est requis pour le passage au premier
 cycle primaire. En cas de désaccord, la conférence des maîtres tranche en se fondant notamment sur un avis
 psycho-pédagogique.
-c) Inscription et gratuité
 Art. 17
+
+c) Inscription et gratuité
+
 1
+
 L'inscription dans ces classes est facultative.
+
 2
 
 L'enseignement qui y est donné est gratuit, l'article 8 s'appliquant par analogie.
 
-d) Fréquentation
 Art. 18
 1
+
+d) Fréquentation
+
 Une fois admis dans une classe enfantine, l'élève est tenu d'en suivre régulièrement l'enseignement.
-e) Obligation des communes 24
+
 Art. 19
+
+e) Obligation des communes 24
+
 1
+
 Les communes sont tenues de mettre à disposition les locaux et installations nécessaires pour recevoir les enfants en âge
 de scolarité enfantine.
 Art. 20 14
 
 …
 
-Classes primaires 14
-a) Définition
-1
-Les classes primaires reçoivent les élèves des deux premiers cycles de la scolarité obligatoire.
 Art. 21
 
-b) Inscription
-Art. 22
+Classes primaires 14
+a) Définition
+
 1
+
+Les classes primaires reçoivent les élèves des deux premiers cycles de la scolarité obligatoire.
+
+Art. 22
+
+b) Inscription
+
+1
+
 Pour pouvoir suivre l'instruction publique, les enfants ayant six ans révolus au 30 juin doivent être inscrits à l'école
 primaire par leurs parents.
 2
 
 Le département fixe les conditions auxquelles peuvent être accordées des dérogations d'âge.
 
-c) Durée d'un cycle primaire 14
 Art. 22a
+
+c) Durée d'un cycle primaire 14
+
 1
+
 En principe, l'élève parcourt un cycle primaire en deux ans.
+
 2
 
 Sous réserve de l'article 10, cette durée peut être d'une année au minimum, de trois ans au maximum.
@@ -363,13 +406,15 @@ Art. 25
 Classes secondaires - Définition 14
 1
 Les classes secondaires reçoivent les élèves du cycle de transition et des trois derniers degrés de la scolarité obligatoire.
-Cycle de transition 14
-a) Définition
-1
-Le cycle de transition aboutit à l'orientation des élèves dans les voies secondaire de baccalauréat, secondaire générale et
-secondaire à options.
 Art. 26
 
+Cycle de transition 14
+a) Définition
+
+1
+
+Le cycle de transition aboutit à l'orientation des élèves dans les voies secondaire de baccalauréat, secondaire générale et
+secondaire à options.
 2
 
 Il se parcourt en deux ans, sauf cas exceptionnel défini par le règlement A.
@@ -378,9 +423,16 @@ Il se parcourt en deux ans, sauf cas exceptionnel défini par le règlement A.
 
 Les parents sont associés au processus d'orientation.
 
-b) Principes et structures 14
+Instruction publique
+
 Art. 26a
+
+400.01
+
+b) Principes et structures 14
+
 1
+
 En première année du cycle, l'enseignement est donné en classes hétérogènes en vue de l'observation des élèves. Des
 mesures de différenciation externe sont mises en place en seconde année sous la forme de deux niveaux en français,
 allemand et mathématiques. Aux conditions fixées par le règlement A, le département peut autoriser des exceptions pour
@@ -389,33 +441,38 @@ tout ou partie de ces enseignements à niveaux.
 
 L'effectif des classes est adapté aux objectifs d'observation et d'orientation, ainsi qu'à la différenciation de l'enseignement.
 
-c) Première année du cycle 14
 Art. 26b
 1
+
+c) Première année du cycle 14
+
 Au cours de la première année du cycle, tous les élèves suivent le même programme.
+
 2
 
 Des épreuves communes sont organisées à l'échelle de l'établissement ou de l'arrondissement. Elles donnent notamment
 des informations utiles à l'ajustement de l'enseignement et contribuent à la coordination entre enseignants.
-
-Instruction publique
-
-400.01
+Art. 26c
 
 d) Répartition dans les niveaux 14
-Art. 26c
+
 1
+
 A l'issue de la première année du cycle, les élèves sont répartis dans deux niveaux en français, mathématiques et
 allemand. Cette répartition s'opère sur la base du dossier d'évaluation.
 2
 
 Le règlement Afixe les modalités de prise en compte des éléments du dossier.
 
-e) Seconde année du cycle 14, 22
 Art. 26d
 1
+
+e) Seconde année du cycle 14, 22
+
 Au cours de la seconde année du cycle, des changements de niveaux sont possibles aux conditions fixées par le règlement
-A.
+.
+
+A
 2
 
 …
@@ -428,9 +485,12 @@ département fixe les conditions d'octroi de cette dispense.
 
 Au cours du second semestre, les établissements organisent l'information afin de faciliter le choix des options offertes
 dans les voies secondaire de baccalauréat et secondaire à options.
-f) Orientation 14
 Art. 26e
+
+f) Orientation 14
+
 1
+
 A l'issue du cycle, le conseil de classe communique aux parents une proposition motivée d'orientation sur la base du
 dossier d'évaluation. En cas de désaccord, la situation est réexaminée avec les parents. Le désaccord persistant, la
 conférence des maîtres tranche.
@@ -438,33 +498,55 @@ conférence des maîtres tranche.
 
 Le règlement Afixe les modalités de prise en compte des éléments du dossier et la procédure aboutissant à la décision
 d'orientation.
-g) Maîtres 14
 Art. 27
+
+g) Maîtres 14
+
 1
+
 L'enseignement est réparti de manière équilibrée entre maîtres licenciés et maîtres généralistes, sans compter, le cas
 échéant, les maîtres de dessin, d'éducation physique, de musique et de travaux manuels.
-Septième au neuvième degré 14
-a) Voies
-1
-Les classes du septième au neuvième degré sont réparties dans les voies secondaire de baccalauréat, secondaire générale
-et secondaire à options.
 Art. 28
 
-b) Promotion 14
+Septième au neuvième degré 14
+a) Voies
+
+1
+
+Les classes du septième au neuvième degré sont réparties dans les voies secondaire de baccalauréat, secondaire générale
+et secondaire à options.
 Art. 29
 1
+
 Les conditions de promotion d'un degré à l'autre sont définies par le règlement A.
-c) Echec 14
+
 Art. 29a
 1
+
+b) Promotion 14
+
+c) Echec 14
+
 Un élève en échec redouble. Toutefois, aux conditions fixées par le règlement A, des mesures d'appui ou des épreuves de
 rattrapage sont organisées pour éviter le redoublement.
+
+400.01
+
+L. scolaire
+
 Art. 30 14
+Art. 31
+
+10, 14
+
+Art. 31a
+
+10, 14
 
 …
+…
+…
 
-Art. 31 10, 14 …
-Art. 31a 10, 14 …
 Art. 32 10, 14 …
 Art. 32a 10, 14 …
 Art. 33
@@ -476,11 +558,7 @@ du septième degré.
 
 Sauf cas exceptionnels décidés par la conférence des maîtres, ces passages ne sont pas autorisés à la fin des huitième et
 neuvième degrés.
-
-400.01
 Art. 34 5, 14
-
-L. scolaire
 
 …
 
@@ -491,13 +569,15 @@ Art. 36
 Conformément à la législation sur l'orientation professionnelle Aet en étroite collaboration avec les responsables des
 établissements scolaires, les conseillers en orientation assument des tâches d'information et d'orientation scolaires et
 professionnelles.
-Organisation des voies 2, 14
-a) Voie secondaire de baccalauréat
-1
-La voie secondaire de baccalauréat prépare aux études gymnasiales conduisant au baccalauréat cantonal et à la maturité
-fédérale, ainsi qu'à l'entrée dans les formations professionnelles, notamment à celles préparant à la maturité professionnelle.
 Art. 37
 
+Organisation des voies 2, 14
+a) Voie secondaire de baccalauréat
+
+1
+
+La voie secondaire de baccalauréat prépare aux études gymnasiales conduisant au baccalauréat cantonal et à la maturité
+fédérale, ainsi qu'à l'entrée dans les formations professionnelles, notamment à celles préparant à la maturité professionnelle.
 2
 
 En plus des disciplines du tronc commun, la formation comprend une option spécifique choisie dans la liste suivante:
@@ -514,30 +594,42 @@ Au huitième degré, une sensibilisation à la langue et à la civilisation grec
 
 Au neuvième degré, des enseignements de grec et d'italien sont offerts dans la perspective des choix proposés en école de
 maturité.
-b) Ouverture des options spécifiques 14
 Art. 37a
+
+b) Ouverture des options spécifiques 14
+
 1
+
 Le département décide du nombre des options spécifiques ouvertes dans les établissements sur proposition des autorités
 scolaires locales.
-c) Choix de l'option spécifique 14
 Art. 37b
+
+c) Choix de l'option spécifique 14
+
 1
+
 Le choix de l'option spécifique est de la compétence des parents. Si l'option spécifique choisie n'est pas offerte dans
 l'établissement où l'élève est inscrit, les parents peuvent choisir une autre option spécifique ou demander le transfert dans
 un autre établissement.
-d) Voie secondaire générale 14
 Art. 38
+
+d) Voie secondaire générale 14
+
 1
+
 La voie secondaire générale prépare à l'entrée dans les formations professionnelles par apprentissage et à l'école de
 diplôme du gymnase.
 2
 
 En plus de l'enseignement de base, la formation comprend des périodes consacrées à un projet développé dans une
 perspective interdisciplinaire.
-e) Voie secondaire à options 14, 15
 Art. 39
 1
+
+e) Voie secondaire à options 14, 15
+
 La voie secondaire à options prépare principalement à l'entrée dans les formations professionnelles par apprentissage.
+
 2
 
 En plus des disciplines du tronc commun, la formation comprend des options qui permettent aux élèves de développer des
@@ -545,6 +637,10 @@ compétences particulières.
 3
 
 Le département fixe la liste des options offertes et les modalités d'application.
+
+400.01
+
+Instruction publique
 
 Art. 40
 Certificat d'études secondaires 14
@@ -556,34 +652,40 @@ examen.
 
 Dans les autres cas, l'élève reçoit une attestation mentionnant la durée de la scolarité ainsi que la voie et, le cas échéant,
 les options fréquentées.
-Classes de raccordement 14
-a) Définition
-1
-L'Etat crée des classes de raccordement qui dispensent, en une seule année, une formation prolongeant et approfondissant
-l'enseignement de la voie secondaire à options ou de la voie secondaire générale à l'issue du neuvième degré.
 Art. 40a
 
-400.01
+Classes de raccordement 14
+a) Définition
 
-Instruction publique
+1
 
-b) Types 14
+L'Etat crée des classes de raccordement qui dispensent, en une seule année, une formation prolongeant et approfondissant
+l'enseignement de la voie secondaire à options ou de la voie secondaire générale à l'issue du neuvième degré.
 Art. 40b
 1
+
 Il y a deux types de classes de raccordement:
 – les classes de raccordement de la voie secondaire à options à la voie secondaire générale (type I);
 – les classes de raccordement de la voie secondaire générale à la voie secondaire de baccalauréat (type II).
-c) Admissions 14
+
 Art. 40c
 1
+
+c) Admissions 14
+
 Aux conditions fixées par le règlement A:
 – les élèves porteurs du certificat d'études de la voie secondaire à options sont admissibles au raccordement de
 type I;
 – les élèves porteurs du certificat d'études de la voie secondaire générale sont admissibles au raccordement de
 type II.
-d) Titres 14
+
 Art. 40d
 1
+
+b) Types 14
+
+d) Titres 14
+
 Les classes de raccordement délivrent aux conditions fixées par le règlement A:
 – pour le type I, le certificat d'études de la voie secondaire générale;
 – pour le type II, le certificat d'études de la voie secondaire de baccalauréat.
@@ -617,31 +719,45 @@ Procédure 14, 15
 1
 Les mesures de pédagogie compensatoires pour un élève sont prises par le directeur, en principe d'entente avec les
 parents, au terme d'une procédure prévue par le règlement A. En cas de désaccord, la décision du directeur est déterminante.
+Art. 43
+1
+
 Buts 14, 15
 a) des mesures d'appui
-1
+
 Les mesures d'appui, individuelles ou collectives, sont destinées aux élèves éprouvant des difficultés momentanées à tirer
 profit d'une ou de plusieurs disciplines figurant au programme. Elles s'intègrent à la vie de la classe et visent à y maintenir
 les élèves concernés.
-Art. 43
+
+400.01
+Art. 43a
+
+L. scolaire
 
 b) des classes à effectif réduit 14
-Art. 43a
+
 1
+
 Les classes à effectif réduit sont destinées aux élèves susceptibles de tirer profit d'un programme normal, mais qui doivent
 bénéficier d'un enseignement plus individualisé et d'un encadrement plus soutenu. Elles visent le maintien de l'élève dans
 son degré d'enseignement.
-c) des classes d'accueil 14, 15
 Art. 43b
 1
+
+c) des classes d'accueil 14, 15
+
 Les classes d'accueil sont destinées aux élèves non-francophones.
+
 2
 
 Elles visent à l'acquisition par l'élève de bases linguistiques et culturelles indispensables à son intégration dans les classes
 régulières de la scolarité obligatoire ou de la formation professionnelle.
-d) des classes de développement 15
 Art. 43c
+
+d) des classes de développement 15
+
 1
+
 Les classes de développement sont destinées aux élèves qui ne peuvent tirer profit de l'enseignement d'une classe primaire
 ou secondaire:
 – pour lesquels un enseignement et un programme individualisés sont nécessaires et
@@ -650,10 +766,6 @@ requises.
 2
 
 Elles visent la meilleure intégration scolaire, sociale et professionnelle possible.
-
-400.01
-
-L. scolaire
 
 Art. 44
 Modalités 14
@@ -716,13 +828,17 @@ Région scolaire 10, 13, 14, 21
 1
 A des fins de gestion et de collaboration, les établissements sont groupés par région scolaire.
 2
+3
 
 Le Conseil d'Etat définit le nombre et les limites des régions scolaires.
 
-3
-
 Dans chaque région scolaire, les directeurs d'établissement constituent une conférence régionale sous la présidence de l'un
 d'entre eux.
+
+400.01
+
+Instruction publique
+
 4
 
 Un ou plusieurs établissements d'une même région scolaire peuvent former un groupement ou un arrondissement scolaire
@@ -758,29 +874,32 @@ Il l'exerce par l'intermédiaire du département qui édicte des instructions et
 Il rend compte régulièrement au Grand Conseil du fonctionnement du système scolaire.
 
 Art. 52
+1
 
 Département
 a) Compétences particulières
-1
+
 Tous les objets d'ordre pédagogique sont de la compétence du département.
-
-Instruction publique
-
-400.01
 
 2
 
 Celui-ci décide notamment des plans d'études, des grilles horaires ainsi que des programmes et des moyens
 d'enseignement. Il en contrôle l'application.
-b) Histoire biblique
 Art. 53
+
+b) Histoire biblique
+
 1
+
 L'enseignement de l'histoire biblique, conforme aux principes du christianisme, est donné aux élèves à titre facultatif par
 les membres du corps enseignant. Le département dispense de cet enseignement le maître qui en fait la demande pour des
 motifs de conscience.
-c) Ouverture et fermeture de classes; création et suppression de postes
 Art. 54
+
+c) Ouverture et fermeture de classes; création et suppression de postes
+
 1
+
 Sur proposition de la municipalité, du conseil exécutif ou d'office, le département décide de l'ouverture ou de la fermeture
 de classes, de la création ou de la suppression d'un poste de maître ou de directeur.
 2
@@ -791,24 +910,33 @@ Dès que l'effectif est inférieur à quinze élèves, des mesures, susceptibles
 
 Dans tous les cas, la municipalité ou le conseil exécutif est consulté.
 
-d) Coordination 15
 Art. 55
+
+d) Coordination 15
+
 1
+
 Le département assure la coordination avec les autres départements ayant des compétences en matière de formation
 professionnelle.
 2
 
 La coordination avec d'autres cantons, notamment par voie de convention, est de la compétence du Conseil d'Etat, qui
 peut la déléguer au département.
-e) Arbitrage 24
 Art. 56
+
+e) Arbitrage 24
+
 1
+
 Le département est saisi des difficultés qui peuvent s'élever entre les autorités communales, les conseils d'établissement,
 les directeurs ou les maîtres, en général de toutes celles que peut soulever l'application de la présente loi et les arbitre.
-f) Conférence générale 15
 Art. 57
 1
+
+f) Conférence générale 15
+
 Le département peut convoquer les maîtres en conférence générale.
+
 Art. 58
 Autorités d'engagement 15, 18, 21
 1
@@ -816,6 +944,11 @@ L'autorité d'engagement, au sens de la loi sur le personnel de l'Etat de Vaud A
 – pour les directeurs, le Conseil d'Etat;
 – pour les maîtres, le chef du service responsable de l'ordre d'enseignement dans lequel ils exercent leur activité,
 sur préavis du directeur de l'établissement d'affectation.
+
+400.01
+
+L. scolaire
+
 2
 
 Les responsabilités de doyen confiées à un maître font l'objet d'un avenant à son contrat. La durée de l'exercice d'une
@@ -854,41 +987,41 @@ Droits des associations et syndicats 21
 Dans chaque établissement scolaire, les associations et syndicats des professionnels engagés en milieu scolaire bénéficient
 d'un droit d'affichage et de diffusion, ainsi que de mise à disposition de lieux de réunion.
 
-400.01
-
-L. scolaire
-
 Chapitre VI
-Art. 63
-
-15, 24
 
 Autorités communales
 
-…
-
+Art. 63 15, 24 …
 Art. 64 10, 24 …
-Conseil d'établissement 24
-a) Création
-1
-Lorsqu'un établissement relève d'une seule commune ou de plusieurs communes organisées entre elles conformément à
-l'article 50, les autorités communales ou intercommunales créent un conseil d'établissement.
 Art. 65
 
+Conseil d'établissement 24
+a) Création
+
+1
+
+Lorsqu'un établissement relève d'une seule commune ou de plusieurs communes organisées entre elles conformément à
+l'article 50, les autorités communales ou intercommunales créent un conseil d'établissement.
 2
 
 Elles peuvent créer un seul conseil d'établissement pour plusieurs établissements.
 
-b) Règlement 24
 Art. 65a
+
+b) Règlement 24
+
 1
+
 Un règlement adopté par l'autorité délibérante communale ou intercommunale constitue le conseil d'établissement,
 l'organise, détermine les compétences qu'elle lui délègue et définit les modalités de désignation de ses membres
 conformément aux articles 66 et 67a; en outre, les communes garantissent son budget de fonctionnement.
-c) Rôle 10, 14, 24
 Art. 66
 1
+
+c) Rôle 10, 14, 24
+
 Le conseil d'établissement concourt à l'insertion de l'établissement dans la vie locale.
+
 2
 
 Il appuie l'ensemble des acteurs de l'établissement dans l'accomplissement de leur mission, notamment dans le domaine
@@ -897,43 +1030,55 @@ Il appuie l'ensemble des acteurs de l'établissement dans l'accomplissement de l
 
 Il permet l'échange d'informations et de propositions entre l'établissement et les autorités locales, la population et les
 parents d'élèves.
-d) Compétences 24
 Art. 66a
+
+d) Compétences 24
+
 1
+
 Le département peut déléguer des compétences au conseil d'établissement. Il peut le consulter sur les objets touchant à la
 vie de l'établissement.
 2
 
 Les autorités communales ou intercommunales peuvent consulter le conseil d'établissement ou le charger de tâches en
 rapport avec la vie de l'établissement.
+
+400.01
+
+Instruction publique
+
 e) Composition 23, 24
+
 Art. 67
 1
+
 Le conseil d'établissement se compose au minimum de 12 membres issus à parts égales de :
 a. représentants des autorités communales ou intercommunales; l'un d'entre eux assume la présidence;
 b. parents d'élèves fréquentant le ou les établissements;
 c. représentants des milieux et des organisations concernés par la vie du ou des établissements;
 d. représentants des professionnels actifs au sein du ou des établissements. Ceux-ci ne peuvent en faire partie aux
 titres énumérés aux lettres a) à c).
-f) Nomination 24
+
 Art. 67a
 1
+
+f) Nomination 24
+
 Les membres du conseil d'établissement tels que définis à l'article 67, sous lettres a) à d) sont désignés :
 a. par les autorités communales ou intercommunales concernées;
 b. par les parents d'élèves fréquentant le ou les établissements;
 c. en concertation par les représentants des autorités communales ou intercommunales et par la direction de
 l'établissement ou des établissements concernés;
 d. selon les modalités fixées par le département.
-g) Participation des élèves 24
+
 Art. 67b
+
+g) Participation des élèves 24
+
 1
+
 Le conseil d'établissement peut inviter les délégués d'un conseil des élèves pour les entendre sur des sujets spécifiques les
 concernant. Il examine les demandes d'un conseil des élèves.
-
-400.01
-
-Instruction publique
-
 Art. 68 24
 
 …
@@ -946,7 +1091,11 @@ Art. 70 24
 
 …
 
-Art. 71 15, 24 …
+Art. 71
+
+15, 24
+
+…
 
 Chapitre VII
 
@@ -997,6 +1146,10 @@ de droit privé. Ces personnes peuvent être pourvues d'autres titres que ceux p
 
 Les conditions d'engagement sont fixées par voie réglementaire.
 
+400.01
+
+L. scolaire
+
 Art. 75
 Statut horaire 3, 9
 1
@@ -1023,11 +1176,6 @@ conférences des maîtres, examens, réunions de parents, concertations, formati
 obligatoire, séances de travail);
 – le travail librement géré, individuellement ou collectivement (par exemple : préparations, corrections,
 entretiens avec les parents, formation continue individuelle).
-
-400.01
-
-L. scolaire
-
 Art. 75b
 Activités professionnelles des maîtres pendant les vacances scolaires 21
 1
@@ -1092,6 +1240,10 @@ nombre total de décharges par voie réglementaire.
 
 Le règlement Aprécise les modalités liées à la procédure.
 
+Instruction publique
+
+400.01
+
 Art. 77 16, 21 …
 Art. 78 8
 
@@ -1128,11 +1280,6 @@ contrat est établi.
 
 La durée maximale prévue au 1er alinéa ne s'applique pas aux diminutions de taux d'activité liées à l'exercice d'une charge
 publique.
-
-Instruction publique
-
-400.01
-
 Art. 80
 Premier engagement à titre provisoire 21
 1
@@ -1181,10 +1328,15 @@ faites, le chef de service résilie le contrat conformément à l'article 62, al
 est inapplicable.
 Art. 83a 14, 21 …
 Art. 83c
-Entretien de service A 21
+Entretien de service A21
 1
 L'entretien prévu par l'article 43 de la Lpers Bse déroule avec le directeur, qui en assure le suivi. Le maître et le directeur
 peuvent chacun être accompagnés par une personne de leur choix.
+
+400.01
+
+L. scolaire
+
 Art. 83d
 Congés 21
 1
@@ -1224,11 +1376,6 @@ Dans le cadre des dispositions prévues par le règlement d'application de la Lp
 congés de maternité des enseignantes ou des congés d'adoption tiennent compte des contraintes pédagogiques en relation
 avec les vacances scolaires et sont fixées d'un commun accord entre l'enseignant et le directeur. En cas de désaccord, le
 service compétent prend la décision.
-
-400.01
-
-L. scolaire
-
 Art. 84
 Démission 21
 1
@@ -1280,6 +1427,11 @@ Art. 88
 Maîtres remplaçants 21
 1
 Les personnes chargées de remplacer un maître titulaire sont engagées par contrat de durée déterminée.
+
+400.01
+
+Instruction publique
+
 2
 
 Les remplacements de durée égale ou supérieure à six mois, effectués de manière ininterrompue dans un même
@@ -1323,10 +1475,6 @@ un cahier des charges agréé par le service.
 
 Le règlement Afixe les conditions auxquelles des charges décanales peuvent être attribuées
 
-400.01
-
-Instruction publique
-
 Art. 92
 Chef de file 10, 15, 21
 1
@@ -1359,6 +1507,10 @@ procédure.
 3
 
 Une conférence peut être convoquée à la demande des maîtres.
+
+400.01
+
+L. scolaire
 
 4
 
@@ -1409,30 +1561,31 @@ L'effectif des classes est fixé par le règlement A.
 
 Il est adapté aux divers types d'enseignement.
 
+Art. 99
+1
+
 Année scolaire 20, 24
 a) Durée
-1
+
 L'année scolaire débute le 1er août et se termine le 31 juillet.
-Art. 99
 
 2
 
 L'enseignement est dispensé durant 38 semaines au moins, mais au minimum 186 jours d'activités d'enseignement, y
 compris le temps nécessaire aux examens, sous réserve de deux demi-journées de congé que peut accorder le conseil
 d'établissement.
-
-400.01
-
-L. scolaire
-
 3
 
 …
 
-b) Vacances et congés 20, 24
 Art. 100
+
+b) Vacances et congés 20, 24
+
 1
+
 Le département fixe les dates des vacances.
+
 2
 
 Les vacances de Pâques commencent en principe le lundi qui suit le dimanche des Rameaux.
@@ -1446,19 +1599,26 @@ département de leur décision.
 
 Le règlement Adéfinit la procédure et les conditions auxquelles les congés individuels peuvent être accordés aux maîtres et
 aux élèves.
-c) Organisation de l'enseignement 24
 Art. 101
+
+c) Organisation de l'enseignement 24
+
 1
+
 La répartition des périodes d'enseignement des élèves, fixées par règlement A, est proposée par le conseil d'établissement
 sur neuf demi-journées ouvrables, le mercredi après-midi et le samedi tout le jour étant exclus.
 2
+3
 
 Le département peut consentir à des dérogations pour les classes enfantines.
 
-3
-
 Il peut également accorder exceptionnellement d'autres dérogations lorsque des difficultés d'organisation les justifient de
 manière impérative.
+
+400.01
+
+Instruction publique
+
 Art. 102
 Cours facultatifs
 1
@@ -1527,11 +1687,6 @@ Les locaux et installations scolaires sont destinés en priorité à l'enseignem
 
 La municipalité peut autoriser hors des heures d'enseignement d'autres utilisations répondant à des fins d'utilité publique,
 à l'exclusion de toute activité susceptible de nuire à l'éducation de la jeunesse ou à l'hygiène scolaire.
-
-400.01
-
-Instruction publique
-
 Art. 110a
 Expropriation 1
 1
@@ -1556,6 +1711,11 @@ Principe
 1
 Les charges financières de l'école sont supportées par l'Etat et par les communes et réparties entre eux conformément aux
 dispositions des articles 114 à 117.
+
+400.01
+
+L. scolaire
+
 Art. 114
 Frais de fonctionnement 16
 1
@@ -1574,29 +1734,27 @@ scolaires A.
 Art. 114a 4, 10, …
 
 Art. 114b
-Dérogations 10
+Dérogations 10, 27
 1
 Les frais de fonctionnement à la charge des communes selon l'article 114 de la présente loi qui résultent de la scolarisation
-des enfants pour lesquels une demande d'asile en Suisse a été présentée sont supportés par l'Etat et par l'ensemble des
-communes, la part de ces dernières entrant dans la facture sociale.
+des enfants pour lesquels une demande d'asile en Suisse a été présentée sont supportés par l'Etat.
 2
 
-Les frais de fonctionnement sont calculés sur la base du coût moyen de l'élève incombant aux communes. Le département
-fixe les éléments qui entrent dans le calcul de ce coût moyen.
+…
 
-400.01
 Art. 115 10
-
-L. scolaire
 
 …
 
 Art. 116 5, 11, 12…
 Art. 117 24
+Art. 117a
 
 …
 
-Art. 117a 10, 16…
+10, 16
+
+…
 
 Chapitre XIIIbis Subventionnement des constructions 12
 Art. 117b 12, 16…
@@ -1646,32 +1804,41 @@ L'exclusion définitive est prononcée par le département.
 
 Les décisions portant sur les devoirs supplémentaires et sur les arrêts sont sans recours.
 
+400.01
+
+Instruction publique
+
+Art. 120
+1
+
 Exécution 15
 a) Devoirs supplémentaires
-1
+
 Les devoirs supplémentaires consistent en un travail scolaire à faire en classe ou à domicile. Ils sont corrigés.
-Art. 120
+
+Art. 121
 
 b) Arrêts
-Art. 121
+
 1
+
 Pour subir les arrêts, l'élève est convoqué dans un établissement scolaire.
+
 2
 
 La convocation est adressée aux parents de l'élève.
 
-c) Exclusion temporaire ou définitive 15
 Art. 122
+
+c) Exclusion temporaire ou définitive 15
+
 1
+
 En cas d'exclusion temporaire ou définitive, à défaut de prise en charge par la famille, l'élève est soumis à des mesures
 relevant du Service de protection de la jeunesse, le cas échéant jusqu'au terme de la scolarité obligatoire.
 2
 
 Les mesures d'exclusion temporaire peuvent être assorties de tâches ou de devoirs particuliers.
-
-400.01
-
-Instruction publique
 
 Chapitre XV
 
@@ -1742,7 +1909,11 @@ Continuité des études
 1
 Les élèves en cours de scolarité obligatoire à l'entrée en vigueur de la présente loi terminent leurs études selon le système
 auquel ils sont soumis, dans l'ensemble du canton y compris les zones pilotes.
+
+400.01
 2
+
+L. scolaire
 
 Le cas des élèves qui redoublent est réservé.
 
@@ -1766,13 +1937,12 @@ Le cas des élèves qui redoublent ou qui sont avancés est réservé.
 
 Entrée en vigueur : 01.08.1986
 
+en vigueur
+Etat au 01.01.2011
+
 Tableau des modifications ( LS )
 
 400.01
-
-en vigueur
-Etat au 01.01.2009
-
 Loi scolaire (LS)
 du 12.06.1984
 
@@ -1790,20 +1960,6 @@ EMPL :
 
 modif. en
 
-(RA/FAO 1985 454)
-
-ev le 01.08.1986
-
-(RA/FAO 1984 151)
-
-3ème débat :
-12.06.1984 am 1492, 1499, 1517
-
-ev le 01.08.1986
-
-(RA/FAO 1985 454)
-
-bloc le 13.11.1985
 EMPL :
 11.11.1985 pm 46
 
@@ -1820,6 +1976,21 @@ En vigueur le
 
 Etat
 Introduction
+
+(RA/FAO 1985 454)
+
+ev le 01.08.1986
+
+(RA/FAO 1984 151)
+
+3ème débat :
+12.06.1984 am 1492, 1499, 1517
+
+ev le 01.08.1986
+
+(RA/FAO 1985 454)
+
+bloc le 13.11.1985
 
 Alinéa(s)
 
@@ -1891,15 +2062,6 @@ Alinéa(s)
 
 modif. en
 
-(RA/FAO 1989 343)
-
-historique
-
-ev le 01.01.1990
-
-(RA/FAO 1989 343)
-
-bloc le 12.09.1989
 EMPL :
 06.09.1989 am 1367
 
@@ -1917,7 +2079,19 @@ En vigueur le
 Etat
 Introduction
 
+(RA/FAO 1989 343)
+
+historique
+
+ev le 01.01.1990
+
+(RA/FAO 1989 343)
+
+bloc le 12.09.1989
+
 Alinéa(s)
+
+historique
 
 400.01-05
 
@@ -1934,41 +2108,77 @@ EMPL :
 
 Art.
 14
-16
-33
-34
-90
-116
+
+Alinéa(s)
+1,2
 
 En vigueur le
-01.08.1990
-01.08.1990
-01.08.1990
-01.08.1990
 01.08.1990
 
 Etat
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
 
-modif. en
+historique
 
-(RA/FAO 1989 629)
-
-Alinéa(s)
-1,2
-2
-2
+16
 
 2
+
+01.08.1990
+
+Modification
+
+historique
+
+33
+
+2
+
+01.08.1990
+
+Modification
+
+historique
+
+34
+
+01.08.1990
+
+Modification
+
+historique
+
+90
+
+01.08.1990
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+116
 
 400.01-06
 
+2
+
+modif. en
 bloc le 18.12.1989
+
+(RA/FAO 1989 629)
+
+ev le 01.01.1990
+
+ev le 01.07.1991
+
+(RA/FAO 1989 357)
+
+(RA/FAO 1991 162)
+
 EMPL :
 21.11 1989 am 514
 
@@ -1979,37 +2189,18 @@ EMPL :
 12.12.1989 pm 1954,
 18.12.1989 pm 2042
 
-historique
-
-ev le 01.01.1990
-
-(RA/FAO 1989 357)
-
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.07.1991
-
-(RA/FAO 1991 162)
-
 Art.
-
-Alinéa(s)
-
 123
-
-1
-
-400.01-07
 
 En vigueur le
 
 Etat
 Abrogation
+
+Alinéa(s)
+1
+
+400.01-07
 
 modif. en
 
@@ -2033,34 +2224,46 @@ EMPL :
 
 Art.
 5
-47
-82
-82
+
+Alinéa(s)
+1
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+47
+
+3
+
 Modification
+
+historique
+
+82
+
+2
+
 Modification
+
+historique
+
+82
+
+1 bis
+
 Introduction
 
-Alinéa(s)
-1
-3
-2
-1 bis
+historique
 
 400.01-08
 
 modif. en
 
 (RA/FAO 1990 434)
-
-historique
-historique
-historique
-historique
 
 ev le 01.08.1990
 
@@ -2090,15 +2293,6 @@ Alinéa(s)
 
 modif. en
 
-(RA/FAO 1990 606)
-
-historique
-
-ev le 01.08.1991
-
-(RA/FAO 1990 606)
-
-bloc le 05.12.1990
 EMPL :
 14.11.1990 am 242
 
@@ -2116,13 +2310,35 @@ En vigueur le
 Etat
 Modification
 
+(RA/FAO 1990 606)
+
+historique
+
+ev le 01.08.1991
+
+(RA/FAO 1990 606)
+
+bloc le 05.12.1990
+
 Alinéa(s)
+
+400.01-10
+
+modif. en
 
 historique
 
 (RA/FAO 1991 188)
 
 ev le 01.08.1991
+3ème débat :
+29.05.1991 am 799
+
+(RA/FAO 1991 188)
+
+bloc le 29.05.1991
+EMPL :
+07.05.1991 pm 157
 
 1er débat :
 07.05.1991 pm 183, 201
@@ -2130,139 +2346,195 @@ ev le 01.08.1991
 2ème débat :
 21.05.1991 am 468, 477
 
-3ème débat :
-29.05.1991 am 799
+Art.
+12
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Introduction
 
-400.01-10
+historique
 
-modif. en
-
-EMPL :
-07.05.1991 pm 157
-Art.
-12
 31
+
+Modification
+
+historique
+
 31a
+
+Introduction
+
+historique
+
 32
+
+Modification
+
+historique
+
 32a
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
 33
-35
-48
-50
-59
-60
-64
-66
-83
-89
-91
-92
-96
-114a
-114b
-115
-117a
-
-(RA/FAO 1991 188)
-
-bloc le 29.05.1991
 
 Alinéa(s)
 1
 
 2
+
+35
+48
+
 3
+
+Modification
+
+historique
+
+50
+
 1
+
+Modification
+
+historique
+
+59
+
 3
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+60
+64
+
 1
+
+Modification
+
+historique
+
+66
+
 3
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+83
+89
+
 2
+
+Modification
+
+historique
+
+91
+
 1
+
+Modification
+
+historique
+
+92
+
 2
+
+Modification
+
+historique
+
+96
+
 1
+
+Modification
+
+historique
+
+114a
+
+Modification
+
+historique
+
+114b
+
+Introduction
+
+historique
+
+115
+
+Abrogation
+
+historique
+
+117a
+
+Introduction
 
 400.01-11
 
 modif. en
 
-EMPL :
-02.12.1991 pm 1087
-
-1er débat :
-02.12.1991 pm p.1126
-
 (RA/FAO 1991 686)
 
-bloc le 11.12.1991
-2ème débat :
-11.12.1991 am 1731, 1733
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 historique
 
 ev le 01.01.1992
 
 (RA/FAO 1991 686)
 
+bloc le 11.12.1991
+EMPL :
+02.12.1991 pm 1087
+
+1er débat :
+02.12.1991 pm p.1126
+
+2ème débat :
+11.12.1991 am 1731, 1733
+
 Art.
 116
+
+En vigueur le
+
+Etat
+Modification
 
 Alinéa(s)
 
 400.01-12
 
-En vigueur le
-
 modif. en
-
-Etat
-Modification
 
 (RA/FAO 1993 95)
 
@@ -2284,27 +2556,61 @@ EMPL :
 
 Art.
 C13BIS
-116
-117b
-117c
-117d
-117e
-117f
-117g
-117h
 
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
+116
+
 Abrogation
+
+historique
+
+117b
+
 Introduction
+
+historique
+
+117c
+
 Introduction
+
+historique
+
+117d
+
 Introduction
+
+historique
+
+117e
+
 Introduction
+
+historique
+
+117f
+
 Introduction
+
+historique
+
+117g
+
 Introduction
+
+historique
+
+117h
+
 Introduction
+
+historique
 
 Alinéa(s)
 
@@ -2313,16 +2619,6 @@ Alinéa(s)
 modif. en
 
 (RA/FAO 1994 160)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 15.07.1994
 
@@ -2340,30 +2636,26 @@ EMPL :
 
 Art.
 47
-48
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Modification
 
+historique
+
 Alinéa(s)
+
+48
 
 400.01-14
 
 modif. en
 
-(RA/FAO 1996 189)
-
-historique
-historique
-
-ev le 01.08.1997
-
-(RA/FAO 1996 189)
-
-bloc le 25.06.1996
 EMPL :
 11.06.1996 am 983
 
@@ -2374,191 +2666,426 @@ EMPL :
 
 Art.
 5
-8a
-9
-10
-11
-15
-16
-16a
-20
-21
-22a
-23
-24
-24
-25
-26
-26a
-26b
-26c
-26d
-26e
-27
-28
-29
-29a
-30
-31
-31a
-32
-32a
-33
 
 En vigueur le
 
-Alinéa(s)
+(RA/FAO 1996 189)
 
-1
-1
+ev le 01.08.1997
 
-1
-2
+(RA/FAO 1997 337)
+
+bloc le 25.06.1996
 
 Etat
 Modification
+
+historique
+
+8a
+
 Introduction
+
+historique
+
+9
+
 Modification
+
+historique
+
+10
+
 Modification
+
+historique
+
 Modification
+
+historique
+
 Modification
+
+historique
+
 Modification
+
+historique
+
+16a
+
 Introduction
+
+historique
+
+20
+
 Abrogation
+
+historique
+
+21
+
 Modification
+
+historique
+
+22a
+
 Introduction
+
+historique
+
+23
+
 Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
+
+historique
+
+11
+
+Alinéa(s)
 
 3ème débat :
 25.06.1996 am 1955, 1980,
 1981
 
+1
+
+15
+16
+
+1
+
+24
+
+1
+
+Modification
+
 historique
+
+24
+
+2
+
+Abrogation
+
 historique
+
+25
+
+Modification
+
 historique
+
+26
+
+Modification
+
 historique
+
+26a
+
+Introduction
+
 historique
+
+26b
+
+Introduction
+
 historique
+
+26c
+
+Introduction
+
 historique
+
+26d
+
+Introduction
+
 historique
+
+26e
+
+Introduction
+
 historique
+
+27
+
+Modification
+
 historique
+
+28
+
+Modification
+
 historique
+
+29
+
+Modification
+
 historique
+
+29a
+
+Introduction
+
 historique
+
+30
+
+Abrogation
+
 historique
+
+31
+
+Abrogation
+
 historique
+
+31a
+
+Abrogation
+
 historique
+
+32
+
+Abrogation
+
 historique
+
+32a
+
+Abrogation
+
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+33
+
+Modification
+
 historique
 
 34
-35
-37
-37a
-37b
-38
-39
-40
-40a
-40b
-40c
-40d
-40e
-41
-42
-43
-43a
-43b
-44
-45
-48
-60
-66
-81
-82
-82a
-83a
-83
-89
-93
-94
-95
-105
-123
 
 Abrogation
+
+historique
+
+35
+
 Abrogation
+
+historique
+
+37
+
 Modification
+
+historique
+
+37a
+
 Introduction
+
+historique
+
+37b
+
 Introduction
+
+historique
+
+38
+
 Modification
+
+historique
+
+39
+
 Modification
+
+historique
+
+40
+
 Modification
+
+historique
+
+40a
+
 Introduction
+
+historique
+
+40b
+
 Introduction
+
+historique
+
+40c
+
 Introduction
+
+historique
+
+40d
+
 Introduction
+
+historique
+
+40e
+
 Introduction
+
+historique
+
+41
+
 Modification
+
+historique
+
+42
+
 Modification
+
+historique
+
+43
+
 Modification
+
+historique
+
+43a
+
 Introduction
+
+historique
+
+43b
+
 Introduction
+
+historique
+
+44
+
 Modification
+
+historique
+
+45
+
 Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Introduction
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
+
+historique
+
+48
 
 1
-2
-3
+
+Modification
+
+historique
+
+60
 
 2
+
+Modification
+
+historique
+
+66
+
+3
+
+Abrogation
+
+historique
+
+81
+
+Abrogation
+
+historique
+
+82
+
+Modification
+
+historique
+
+82a
+
+Introduction
+
+historique
+
+83a
+
+Introduction
+
+historique
+
+83
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+95
+
+Modification
+
+historique
+
+105
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+89
+
+2
+
+93
+94
+
+123
+
 1
 
 1
@@ -2566,41 +3093,6 @@ Modification
 400.01-15
 
 modif. en
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 (RA/FAO 1999 542)
 
@@ -2622,190 +3114,309 @@ EMPL :
 
 Art.
 1
-7
-8a
-9
-9
-11
-15
-16a
-39
-42
+
+Alinéa(s)
+1
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+7
+
+2,3
+
 Modification
+
+historique
+
+8a
+
+1
+
 Modification
+
+historique
+
+9
+
+1
+
 Modification
+
+historique
+
+9
+
+2
+
 Introduction
+
+historique
+
+11
+
+1
+
 Modification
+
+historique
+
+15
+
+1
+
 Modification
+
+historique
+
+16a
+
+2,3
+
 Introduction
+
+historique
+
+39
+
+1
+
 Modification
-Modification
+
+historique
+
+42
 
 43
 43b
-43c
-43b
-45
-46
-55
-57
-58
-60
-61
-63
-71
-
-Alinéa(s)
-1
-2,3
-1
-1
-2
-1
-1
-2,3
-1
 
 1,3
-2
-1
-2
 
-3,4
-
-1
-1
+43c
 
 Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
 
-Cette modification a donné
+Cette modification a donné historique
 lieu à un examen de la
 Commission de rédaction du
 Grand Conseil en date du
 04.07.2000 (FAO 2000/7475, p. 3811)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+Modification
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+Modification
+
 historique
 
-76
-90
-92
-94
-95
-105
-109
-110
-120
-122
-123
-123a
-123b
-123c
-123d
-123e
-123
-128
+Modification
+
+historique
+
+43b
+
+2
+
+Abrogation
+
+historique
+
+45
+
+1
+
+Modification
+
+historique
+
+46
 
 2
 
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Abrogation
+
+historique
+
+55
+
 Modification
 
+historique
+
+57
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+60
+
+Modification
+
+historique
+
+61
+
+Modification
+
+historique
+
+58
+
+3,4
+
+63
+
 1
+
+Modification
+
+historique
+
+71
+
+1
+
+Modification
+
+historique
+
+76
+
+2
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+90
+92
+
+1
+
+Modification
+
+historique
+
+94
+
 1,4
+
+Modification
+
+historique
+
+95
+
 1
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+105
+109
+
 1
+
+Modification
+
+historique
+
+110
+
 1
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+120
+122
+
 1
+
+Modification
+
+historique
+
+123
+
 1
+
+Modification
+
+historique
+
+123a
+
+Introduction
+
+historique
+
+123b
+
+Introduction
+
+historique
+
+123c
+
+Introduction
+
+historique
+
+123d
+
+Introduction
+
+historique
+
+123e
+
+Introduction
+
+historique
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+123
 
 2,3
+
+128
 
 400.01-16
 
 modif. en
 
-(RA/FAO 1999 770)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.01.2001
-
-(RA/FAO 1999 770)
-
-bloc le 14.12.1999
 EMPL :
 29.11.1999 pm 5185
 
@@ -2818,73 +3429,124 @@ EMPL :
 
 Art.
 46
-46
-77
-109
-114
-114
-114a
-117a
-117b
-117c
-117d
-117e
-117f
-117g
-117h
+
+Alinéa(s)
+1,3
 
 En vigueur le
 
 Etat
 Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
+
+historique
+
+46
+
+2
+
 Abrogation
 
-Alinéa(s)
-1,3
-2
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+114a
+
+Abrogation
+
+historique
+
+117a
+
+Abrogation
+
+historique
+
+117b
+
+Abrogation
+
+historique
+
+117c
+
+Abrogation
+
+historique
+
+117d
+
+Abrogation
+
+historique
+
+117e
+
+Abrogation
+
+historique
+
+117f
+
+Abrogation
+
+historique
+
+117g
+
+Abrogation
+
+historique
+
+117h
+
+Abrogation
+
+historique
+
+(RA/FAO 1999 770)
+
+ev le 01.01.2001
+
+(RA/FAO 1999 770)
+
+bloc le 14.12.1999
+
+77
+109
+
 2,3
-1c
+
+114
+114
 
 400.01-17
 
+1c
+
 modif. en
+bloc le 08.03.2000
 
 (RA/FAO 2000 75)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.08.2001
 
 (RA/FAO 2000 75)
 
-bloc le 08.03.2000
 EMPL :
 29.02.2000 am 7902
 
@@ -2896,23 +3558,41 @@ EMPL :
 
 Art.
 49
-82
-85
+
+Alinéa(s)
 
 En vigueur le
 
 Etat
 Modification
-Modification
+
+historique
+
+82
+
+2
+
 Modification
 
-Alinéa(s)
-2
+historique
+
+Modification
+
+historique
+
+85
 
 400.01-18
 
 modif. en
 
+(RA/FAO 2001 637)
+
+ev le 01.01.2003
+
+(RA/FAO 2002 656)
+
+bloc le 12.11.2001
 EMPL :
 12.11.2001 pm 4754
 
@@ -2921,44 +3601,36 @@ EMPL :
 
 Art.
 58
-59
-
-En vigueur le
-
-(RA/FAO 2001 637)
-
-historique
-historique
-historique
-
-ev le 01.01.2003
-
-(RA/FAO 2002 656)
-
-bloc le 12.11.2001
-
-400.01-19
 
 Alinéa(s)
 2-4
+
+En vigueur le
+
+59
+
 1
 
+400.01-19
+
 modif. en
-bloc le 17.12.2002
 
 Etat
 Modification
+
+historique
+
 Modification
 
-(RA/FAO 2002 690)
+historique
 
-historique
-historique
+(RA/FAO 2002 690)
 
 ev le 01.01.2003
 
 (RA/FAO 2002 690)
 
+bloc le 17.12.2002
 EMPL :
 19.11.2002 pm 4537
 
@@ -2970,15 +3642,25 @@ EMPL :
 
 Art.
 76a
-87
-87a
 
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
+87
+
 Modification
+
+historique
+
+87a
+
 Introduction
+
+historique
 
 Alinéa(s)
 
@@ -2986,17 +3668,6 @@ Alinéa(s)
 
 modif. en
 
-(RA/FAO 2002 693)
-
-historique
-historique
-historique
-
-ev le 01.01.2003
-
-(RA/FAO 2002 693)
-
-bloc le 17.12.2002
 EMPL :
 19.11.2002 pm 4476
 
@@ -3008,28 +3679,48 @@ EMPL :
 
 Art.
 99
-99
-100
-100
+
+Alinéa(s)
+2
 
 En vigueur le
 
 Etat
 Modification
-Abrogation
-Modification
-Introduction
 
-Alinéa(s)
-2
+historique
+
+99
+
 3
+
+Abrogation
+
+historique
+
+100
+
 1,2
+
+Modification
+
+historique
+
+100
+
 2bis
 
+Introduction
+
 historique
-historique
-historique
-historique
+
+(RA/FAO 2002 693)
+
+ev le 01.01.2003
+
+(RA/FAO 2002 693)
+
+bloc le 17.12.2002
 
 400.01-21
 
@@ -3053,171 +3744,262 @@ EMPL :
 
 Art.
 2a
-47
-48
-58
-59
-62a
-62b
-72
-74a
-74b
-74a
 
 En vigueur le
 
-Alinéa(s)
-
-1tt2, 2
-
-30.11.0002
-
 Etat
 Introduction
+
+historique
+
+47
+
 Modification
+
+historique
+
+48
+
 Modification
+
+historique
+
+58
+
 Modification
+
+historique
+
+59
+
 Abrogation
-Introduction
-Introduction
-Modification
-Introduction
-Introduction
+
+historique
+
+62a
+
 Introduction
 
-Introduit par loi du
-01.07.2003 (FAO du
-18.07.2003), dont l¿entrée en
-vigueur s¿agissant de
-l¿alinéa 1, deuxième phrase
-et de l¿alinéa 2 sera fixée
-ultérieurement
+historique
+
+62b
+
+Introduction
+
+historique
+
+72
+
+Modification
+
+historique
+
+74a
+
+Introduction
+
+historique
+
+74b
+
+Introduction
+
+historique
+
+Introduction
+
+L'entrée en vigueur
+historique
+s'agissant de l'alinéa 1,
+deuxième phrase et de
+l'alinéa 2 sera fixée
+ultérieurement (R 2003 463).
+
+75a
+
+Introduction
+
+historique
+
+75b
+
+Introduction
+
+historique
+
+75c
+
+Introduction
+
+historique
+
+74a
+
+Alinéa(s)
 
 (RA/FAO 2003 463)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+1tt2, 2
+
+Inconnue
+
+76
+
+Modification
+
 historique
 
-75a
-75b
-75c
-76
 77
+
+Abrogation
+
+historique
+
 79
+
+Modification
+
+historique
+
 79a
+
+Introduction
+
+historique
+
 79b
+
+Introduction
+
+historique
+
 80
+
+Modification
+
+historique
+
 82
+
+Abrogation
+
+historique
+
 83
 
-Introduction
-Introduction
-Introduction
-Modification
-Abrogation
-Modification
-Introduction
-Introduction
-Modification
-Abrogation
 Modification
 
+historique
+
 83c
+
+Introduction
+
+historique
+
 83d
+
+Introduction
+
+historique
+
 83e
+
+Introduction
+
+historique
+
 83f
+
+Introduction
+
+historique
+
 83g
 
 Introduction
-Introduction
-Introduction
-Introduction
-Introduction
 
-historique
-historique
-historique
-historique
-historique
-
-Abrogation
-Introduction
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Abrogation
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 historique
 
 83a
-83b
+
+Abrogation
+
+historique
+
+Introduction
+
+L'entrée en vigueur de cette historique
+disposition sera fixée
+ultérieurement (R 2003 463).
+
 84
+
+Modification
+
+historique
+
 85
+
+Modification
+
+historique
+
 86
+
+Abrogation
+
+historique
+
 88
+
+Modification
+
+historique
+
 88a
+
+Introduction
+
+historique
+
 89
 
-30.11.0002
-
-L'entrée en vigueur de cette
-disposition sera fixée
-ultérieurement (R 2003 453).
+Abrogation
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-Modification
-Modification
-Modification
-Modification
 
 91
+
+Modification
+
+historique
+
 92
+
+Modification
+
+historique
+
 93
+
+Modification
+
+historique
+
 123
+
+Modification
+
+historique
+
+83b
+
+Inconnue
 
 400.01-22
 
 modif. en
-
-EMPL :
-08.06.2004 am 1169
-
-1er débat :
-08.06.2004 am 1222, 1231
-
-historique
-historique
-historique
-historique
 
 (RA/FAO 2004 401)
 
@@ -3232,45 +4014,83 @@ ev le 01.08.2005
 (RA/FAO 2004 401)
 
 bloc le 15.06.2004
+EMPL :
+08.06.2004 am 1169
+
+1er débat :
+08.06.2004 am 1222, 1231
 
 Voir le décret du 15.06.2004 ordonnant la convocation des assemblées de commune à l'eﬀet de se prononcer sur l'initiative populaire "Des notes pour
 une école transparente" et sur le contre-projet
 Art.
-Alinéa(s)
-En vigueur le
+3a
+
 Etat
 Introduction
+
 historique
-3a
-Modification
-historique
+
 8a
-Introduction
+
+Modification
+
 historique
+
 8b
+
 Introduction
+
 historique
+
 8c
+
 Introduction
+
 historique
+
 8d
-3
-Abrogation
+
+Introduction
+
 historique
+
+Abrogation
+
+historique
+
+Introduction
+
+historique
+
 9
-Introduction
-historique
-9a
-2
-Abrogation
-historique
-26d
+
+Alinéa(s)
+
+En vigueur le
+
 3
-Introduction
-historique
-51
+
+9a
+26d
+
+2
+
 Abrogation
+
 historique
+
+51
+
+3
+
+Introduction
+
+historique
+
+Abrogation
+
+historique
+
 105
 
 400.01-23
@@ -3335,113 +4155,227 @@ l¿organisation est conforme à l¿article 65 de la loi scolaire du 12 juin 1984
 d¿établissement.Les communes adopteront des modalités de collaboration conformes à l¿article 50 de la loi scolaire du 12 juin 1984 dans un délai
 au 30 juin 2011."
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-1
-Modification
-historique
 13
-2
-Modification
-historique
-14
-Modification
-historique
-19
+
+Alinéa(s)
 1
-Modification
-historique
-45
-Modification
-historique
-50
-Modification
-historique
-56
-Abrogation
-historique
-60
-Abrogation
-historique
-61
-Abrogation
-historique
-63
-Abrogation
-historique
-64
-t,1
-Modification
-historique
-65
+
+14
+
 2
-Introduction
+
+En vigueur le
+
+Etat
+Modification
+
 historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+50
+
+Modification
+
+historique
+
+56
+
+Modification
+
+historique
+
+60
+
+Abrogation
+
+historique
+
+61
+
+Abrogation
+
+historique
+
+63
+
+Abrogation
+
+historique
+
+64
+
+Abrogation
+
+historique
+
+19
+45
+
+1
+
 65
-Introduction
+
+t,1
+
+Modification
+
 historique
+
+65
+
+2
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
 65a
+66
+
 1,2
+
 Modification
+
 historique
+
 66
+
 3
+
 Introduction
+
 historique
-66
-Introduction
-historique
+
 66a
-Modification
+
+Introduction
+
 historique
+
 67
-Introduction
+
+Modification
+
 historique
+
 67a
+
 Introduction
+
 historique
+
 67b
-Abrogation
+
+Introduction
+
 historique
+
 68
+
 Abrogation
+
 historique
+
 69
+
 Abrogation
+
 historique
+
 70
 
+Abrogation
+
+historique
+
 71
+
+Abrogation
+
+historique
+
 90
+
+1
+
+Modification
+
+historique
+
 94
-99
-100
-101
-112
-117
-119
-119
 
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-
-1
 4
+
+Abrogation
+
+historique
+
+99
+
 2
+
+Modification
+
+historique
+
+100
+
 3
+
+Modification
+
+historique
+
+101
+
 1
+
+Modification
+
+historique
+
+112
+
+Modification
+
+historique
+
+117
+
+Abrogation
+
+historique
+
+119
 
 1-2
+
+Modification
+
+historique
+
+119
+
 3-5
+
+Introduction
+
+historique
 
 400.01-25
 
@@ -3449,18 +4383,7 @@ modif. en
 
 (RA/FAO 20.05.2008)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.01.2009
+ev le 31.12.2008
 
 (RA/FAO 12.09.2008)
 
@@ -3468,24 +4391,30 @@ bloc le 06.05.2008
 Actes liés
 Art.
 123d
-123e
 
 Alinéa(s)
 
-400.01-26
-
 En vigueur le
-
-modif. en
+01.01.2009
 
 Etat
 Abrogation
+
+historique
+
+123e
+
+01.01.2009
+
 Abrogation
 
-(RA/FAO 11.11.2008)
+historique
 
-historique
-historique
+400.01-26
+
+modif. en
+
+(RA/FAO 11.11.2008)
 
 ev le 01.01.2009
 
@@ -3493,37 +4422,50 @@ ev le 01.01.2009
 
 bloc le 28.10.2008
 Actes liés
+Les modiﬁcations 25 et 26 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 123
+
+Etat
+Modification
+
+historique
+
 123a
+
+Modification
+
+historique
+
 123b
+
+Abrogation
+
+historique
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
 123e
 123f
 
 Alinéa(s)
 
-En vigueur le
-
 2-3
+
+En vigueur le
 
 400.01-27
 
 modif. en
 
-Etat
-Modification
-Modification
-Abrogation
-Introduction
-Introduction
-
 (RA/FAO 22.06.2010)
-
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2011
 
@@ -3533,19 +4475,23 @@ bloc le 15.06.2010
 Actes liés
 Art.
 114b
-114b
 
 Alinéa(s)
 1
+
+114b
+
 2
 
 En vigueur le
 
 Etat
 Modification
-Abrogation
 
 historique
+
+Abrogation
+
 historique
 
 400.01
@@ -3558,23 +4504,24 @@ lien vers acte en vigueur
 
 Loi scolaire (LS)
 du 12.06.1984
+
 Art. 2
 
 lien vers article
 
-Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne (RSV 414.11)
 
 Art. 5
 
 lien vers article
 
-Comm. A : Actuellement Département de la formation, de la jeunesse et de la culture
+Comm. A : Actuellement Département de l'intérieur
 
 Art. 7
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
 
 Art. 8b lien vers article
 Comm. A : Règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 ( RSV 400.01.1)
@@ -3651,29 +4598,29 @@ Art. 50
 
 lien vers article
 
-Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
+Comm. A : Loi du 28.02.1956 sur les communes (RSV 175.11)
 
 Art. 58
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 Comm. B : Règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 ( RSV 400.01.1)
 
 Art. 62
 
 lien vers article
 
-Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
+Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (RSV 172.115)
 
 Art. 62a lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 72
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 74
 
@@ -3692,31 +4639,31 @@ Art. 79
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 83
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 83c lien vers article
 Comm. A : Un article 83b a été introduit par la loi du 01.07.2003 (R 2003 453), dont l’entrée en vigueur sera
 fixée ultérieurement
-Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 83d lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 83e lien vers article
 Comm. A : Règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 ( RSV 400.01.1)
 
 Art. 83f lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 83g lien vers article
 Comm. A : Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud
-( RSV 172.31.1)
+(RSV 172.31.1)
 
 Art. 87
 
@@ -3724,23 +4671,23 @@ lien vers article
 
 Comm. A : Loi du 08.03.2000 sur la Haute école pédagogique abrogée le 01.09.2005 par le décret du
 05.07.2005 instituant un régime transitoire pour la formation des enseignants à la Haute Ecole
-Pédagogique ( RSV 419.115)
+Pédagogique (RSV 419.115)
 
 Art. 87a lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 Comm. B : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud ( RSV 173.43)
 
 Art. 88
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 Comm. B : Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud
-( RSV 172.31.1)
+(RSV 172.31.1)
 Comm. C : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 88a lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 91
 
@@ -3771,8 +4718,9 @@ Comm. A : Voir art. 153 du règlement du 25.06.1997 d'application de la loi scol
 400.01.1)
 
 Art. 103 lien vers article
-Comm. A : Voir art. 45 ss de la loi du 29.05.1985 sur la santé publique ( RSV 800.01) et le règlement du
-05.11.2003 sur la promotion de la santé et la prévention en milieu scolaire ( RSV 400.01.2)
+Comm. A : Voir art. 45 ss de la loi du 29.05.1985 sur la santé publique ( RSV 800.01) et le
+règlement du 31.08.2011 sur la promotion de la santé et la prévention en milieu scolaire (
+RSV 400.01.2)
 
 Art. 109 lien vers article
 Comm. A : Règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 ( RSV 400.01.1)
@@ -3783,7 +4731,7 @@ Comm. A : Règlement du 14.08.2000 sur les constructions scolaires primaires et 
 
 Art. 114 lien vers article
 Comm. A : Règlement du 16.07.1986 concernant les indemnités pour frais de transport et de pension des
-élèves de la scolarité obligatoire ( RSV 400.01.1.3)
+élèves de la scolarité obligatoire (RSV 400.01.1.3)
 
 Art. 123f lien vers article
 Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
