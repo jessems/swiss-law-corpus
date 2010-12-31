@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "785.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über die Binnenschifffahrt"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/21713/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/21715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4954"
 format: "pdf"
 ---
@@ -28,14 +28,25 @@ beschliesst:
 Anwendungsbereich
 Art. 1
 1 Dieses Gesetz regelt die Anwendung der Bundesgesetzgebung über die
+
 Binnenschifffahrt auf den öffentlichen Gewässern des Kantons.
-2 Die rechtlichen Bestimmungen über die Benützung der öffentlichen
+Die rechtlichen Bestimmungen über die Benützung der öffentlichen
 Sachen, den Wasserbau, die Raumplanung und die Bauten, die Fischerei,
-die Jagd, den Natur- und Landschaftsschutz sowie den Schutz der
-Gewässer vor Verunreinigung bleiben vorbehalten.
+die Jagd, den Natur- und Landschaftsschutz sowie den Schutz der Gewässer
+vor Verunreinigung bleiben vorbehalten.
 3
 Die Besteuerung der Schiffe wird durch die entsprechende
 Spezialgesetzgebung geregelt.
+2
+
+2. KAPITEL
+Behörden und Organe
+Art. 2
+
+Staatsrat
+
+1 Der Staatsrat übt die Oberaufsicht auf dem Gebiet der Schifffahrt aus.
+2 Er hat ausserdem folgende Befugnisse:
 
 1
 
@@ -43,12 +54,6 @@ Binnenschifffahrt – G
 
 785.1
 
-2. KAPITEL
-Behörden und Organe
-Art. 2
-Staatsrat
-1 Der Staatsrat übt die Oberaufsicht auf dem Gebiet der Schifffahrt aus.
-2 Er hat ausserdem folgende Befugnisse:
 a) Er erlässt, soweit das öffentliche Interesse oder der Schutz wichtiger
 Rechtsgüter dies erfordert, die Vorschriften, die nötig sind, um die
 Schifffahrt zu verbieten oder einzuschränken oder die Zahl der auf
@@ -78,15 +83,10 @@ Behörde übertragen.
 1) Heute: Sicherheits- und Justizdirektion.
 
 Art. 4
+
 Amt
+
 Das Tiefbauamt hat folgende Befugnisse:
-
-2
-
-Binnenschifffahrt – G
-
-785.1
-
 a) Es sorgt dafür, dass die öffentlichen Gewässer schiffbar bleiben (Art. 5
 Abs. 1 BSG).
 b) Es
@@ -94,12 +94,22 @@ lässt
 die
 erforderlichen
 Signale,
-einschliesslich der
-Sturmwarnsignale, anbringen und unterhält sie (Art. 5 Abs. 1 BSG,
-Art. 36 Abs. 2 BSV).
+einschliesslich
+der
+Sturmwarnsignale, anbringen und unterhält sie (Art. 5 Abs. 1 BSG, Art.
+36 Abs. 2 BSV).
 c) Es erteilt die Bewilligungen für den Betrieb von Hafen-, Umschlagsund Landungsanlagen (Art. 8 Abs. 1 BSG).
+
+2
+
+Binnenschifffahrt – G
+
 Art. 5
+
+785.1
+
 Amt für Strassenverkehr und Schifffahrt
+
 Das Amt für Strassenverkehr und Schifffahrt hat folgende Befugnisse:
 a) Es erteilt und entzieht die Führerausweise und die Schiffsausweise.
 b) Es organisiert die Führerprüfungen und die amtlichen Prüfungen der
@@ -126,6 +136,17 @@ d) Ist sie zu Wasser, so hilft sie in Zusammenarbeit mit den
 Rettungsgesellschaften bei der Bergung von Personen und Gütern.
 e) Sie kann beauftragt werden, bei den Führerprüfungen und den
 amtlichen Schiffsprüfungen mitzuarbeiten.
+Art. 7
+
+Wildhüter-Fischereiaufseher
+
+1 Die Wildhüter-Fischereiaufseher arbeiten mit bei der Aufsicht über die
+
+Seen, Flüsse und Kanäle.
+Sie üben zudem die Befugnisse aus, die ihnen aufgrund der
+Spezialgesetzgebung zustehen.
+
+2
 
 3
 
@@ -133,37 +154,38 @@ Binnenschifffahrt – G
 
 785.1
 
-Art. 7
-Wildhüter-Fischereiaufseher
-1 Die Wildhüter-Fischereiaufseher arbeiten mit bei der Aufsicht über die
-Seen, Flüsse und Kanäle.
-2 Sie üben zudem die Befugnisse aus, die ihnen aufgrund der
-Spezialgesetzgebung zustehen.
 3. KAPITEL
 Besondere Bestimmungen
 Art. 8
 Schifffahrt auf den Flüssen und Kanälen
-1 Auf den Flüssen und Kanälen wird die Schifffahrt nur bewilligt, wenn
-der Durchfluss genügt und wenn weder die Tier- noch die Pflanzenwelt des
+1 Auf den Flüssen und Kanälen wird die Schifffahrt nur bewilligt, wenn der
+Durchfluss genügt und wenn weder die Tier- noch die Pflanzenwelt des
 Gewässers dadurch in Mitleidenschaft gezogen wird.
 2 Der Staatsrat bezeichnet die Flüsse und Kanäle, die der Schifffahrt
 offenstehen.
 Art. 9
+
 Geschwindigkeitsbeschränkung
+
 Ohne besondere Signalisation beträgt die zulässige Höchstgeschwindigkeit
 in den Häfen 5 km/Std. und auf Flüssen und Kanälen 15 km/Std.
 Art. 10
+
 Standort der Schiffe
+
 1 Ein Schiffsausweis für ein Schiff, das auf öffentlichem Grund stationiert
+
 ist, wird nur erteilt, wenn eine Anlegeplatzbestätigung vorgelegt wird.
-2 Diese Bestätigung weist nach, dass der Gesuchsteller über einen
-Anlegeplatz in einem konzessionierten Hafen verfügt oder von der
-Behörde ermächtigt ist, den öffentlichen Grund zu benützen, oder dass er
-für das Schiff über einen Standort an Land auf privatem Grund verfügt und
-sich verpflichtet, diesen nach jedem Verlassen des Wassers zu benützen.
+Diese Bestätigung weist nach, dass der Gesuchsteller über einen
+Anlegeplatz in einem konzessionierten Hafen verfügt oder von der Behörde
+ermächtigt ist, den öffentlichen Grund zu benützen, oder dass er für das
+Schiff über einen Standort an Land auf privatem Grund verfügt und sich
+verpflichtet, diesen nach jedem Verlassen des Wassers zu benützen.
 3 Befindet sich der Anlegeplatz nicht auf dem Wasser, so muss der
 Gesuchsteller der Behörde den Standort angeben und die nötigen
 Bestätigungen vorweisen.
+2
+
 Art. 11
 
 Sicherstellung
@@ -171,20 +193,20 @@ a) Fälle
 1 Die Kantonspolizei stellt auf Kosten und Gefahr des Halters sicher:
 a) jedes widerrechtlich oder ohne Kontrollschild auf öffentlichem Grund
 abgestellte Schiff;
-
-4
-
-Binnenschifffahrt – G
-
-785.1
-
 b) jedes festgefahrene, gesunkene oder betriebsuntaugliche Schiff sowie
 andere Gegenstände, die die Schifffahrt behindern oder gefährden und
 nach Artikel 6 BSG entfernt werden müssen, soweit sie nicht zerstört
 sind.
 2 Offensichtlich wertlose Schiffe und Gegenstände, die ein Eigentümer
 aufgegeben hat, werden vernichtet.
+
+4
+
+Binnenschifffahrt – G
+
 Art. 12
+
+785.1
 
 b) Verfahren
 
@@ -197,14 +219,16 @@ Amtsblatt erneut dazu aufgefordert.
 2 Frühestens dreissig Tage nach der öffentlichen Aufforderung kann das
 Schiff oder der Gegenstand freihändig verkauft oder versteigert werden.
 Der Aktivsaldo wird, nach Abzug der Kosten für die Sicherstellung,
-während 5 Jahren hinterlegt und fällt nach Ablauf dieser Frist dem Staat
-zu.
+während 5 Jahren hinterlegt und fällt nach Ablauf dieser Frist dem Staat zu.
 3 Schiffe oder Gegenstände, für die kein Käufer gefunden werden konnte,
 werden zerstört.
 4 Die Kosten für die Sicherstellung gehen zu Lasten des Halters.
 Art. 13
+
 Vermietung von Schiffen, Schifffahrschulen
+
 1 Wer Schiffe vermieten oder eine Schifffahrschule betreiben will, braucht
+
 eine Bewilligung, auch wenn er dies nebenamtlich tut.
 2 Die Bewilligung wird nur erteilt, wenn der Gesuchsteller:
 a) beweist, dass er über genügende Kenntnisse im Bereich der Schifffahrt
@@ -213,13 +237,6 @@ b) mit den Bedingungen der Schifffahrt in der Region vertraut ist, in der
 seine Schiffe der Öffentlichkeit zur Verfügung stehen.
 3 Die Bewilligung wird für ein Jahr erteilt. Sie wird auf Gesuch hin
 erneuert.
-
-5
-
-Binnenschifffahrt – G
-
-785.1
-
 4. KAPITEL
 Beschwerden
 Art. 14
@@ -229,22 +246,32 @@ anfechtbar.
 5. KAPITEL
 Strafbestimmungen
 Art. 15
-Zuständigkeit und Verfahren
-Die Verfolgung und die Beurteilung der Zuwiderhandlungen richten sich
-nach der Strafprozessordnung.
+Verfolgung und Beurteilung
+Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+5
+
+Binnenschifffahrt – G
+
 Art. 16
-Feststellung der Angetrunkenheit
-1 Die Blutprobe und die ärztliche Untersuchung nach Artikel 41 BSG
-werden vom Untersuchungsrichter angeordnet. Bei dringendem
-Tatverdacht kann auch ein Offizier der Gerichtspolizei die Blutprobe
-anordnen.
-2 Im übrigen sind die Artikel 138-142 der Verordnung vom 27. Oktober
-1976 über die Zulassung von Personen und Fahrzeugen zum
-Strassenverkehr sinngemäss anwendbar.
+
+785.1
+
+Beweismassnahmen
+
+1
+
+Die Beweismassnahmen und die Zuständigkeit für deren Anordnung
+richten sich nach der Strafprozessordnung und dem Justizgesetz.
+2 Im Übrigen gelten die Artikel 10–19 der Verordnung vom 28. März 2007
+über die Kontrolle des Strassenverkehrs und die Artikel 17–34 der
+Verordnung des Bundesamts für Strassen vom 22. Mai 2008 zur
+Strassenverkehrskontrollverordnung sinngemäss.
 6. KAPITEL
 Schlussbestimmungen
 Art. 17
+
 Aufhebungen
+
 Es werden aufgehoben:
 a) das Gesetz vom 18. November 1870 betreffend die zu ergreifenden
 Massregeln zur Ordnung der Schifffahrt auf den freiburgischen
@@ -252,15 +279,11 @@ Gewässern der Seen und Flüsse;
 b) der Beschluss vom 5. Juli 1963 betreffend die Polizeifunktionen der
 Fischereiaufseher in Sachen Schifffahrtspolizei.
 Art. 18
+
 Inkrafttreten
+
 1 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt.
-6
-
-Binnenschifffahrt – G
-
-785.1
-
 2 Er bestimmt das Inkrafttreten. 1)
 1) Datum des Inkrafttretens: 1. Januar 1992 (StRB 28.5.1991).
 
-7
+6
