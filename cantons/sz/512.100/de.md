@@ -3,36 +3,30 @@ jurisdiction: "SZ"
 number: "512.100"
 title: "Gesetz über den Bevölkerungsschutz und den Zivilschutz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/82091/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16658"
 format: "pdf"
 ---
 
 512.100
 Gesetz über den Bevölkerungsschutz und den Zivilschutz
-(Vom 16. März 2005)
 
 1
 
-2
+(Vom 16. März 2005) 2
 
 Der Kantonsrat des Kantons Schwyz,
-in Ausführung des Bundesgesetzes vom 4. Oktober 2002 über den Bevölke3
-rungsschutz und den Zivilschutz (BZG) sowie des Bundesgesetzes vom
+in Ausführung des Bundesgesetzes vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz (BZG)3 sowie des Bundesgesetzes vom
 6. Oktober 1966 über den Schutz der Kulturgüter bei bewaffneten Konflikten
-4
-(KGSG),
+(KGSG),4
 
 beschliesst:
 
 I. Allgemeine Bestimmungen
-
 §1
 
 1. Gegenstand
-
-1
 
 Dieses Gesetz regelt für den Bevölkerungsschutz sowie für den Zivilschutz im
 Besonderen:
@@ -42,6 +36,7 @@ c) die Rechte und Pflichten Betroffener.
 2
 Für die Partnerorganisationen bleiben besondere Regelungen in den Erlassen
 des Kantons vorbehalten.
+1
 
 §2
 
@@ -49,20 +44,19 @@ des Kantons vorbehalten.
 a) Kanton
 
 Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über die Zusammenarbeit im Bevölkerungsschutz und im Zivilschutz treffen.
-
 §3
 
 b) Gemeinden
 
 1
-
 Die Gemeinden können Aufgaben im Bevölkerungsschutz und im Zivilschutz
 gemeinsam erfüllen. Sie regeln die Zusammenarbeit durch Vereinbarung.
 2
 Der Regierungsrat fördert die regionale Zusammenarbeit unter den Gemeinden
 und kann sie verpflichten, Aufgaben im Bevölkerungsschutz und im Zivilschutz
 gemeinsam zu erfüllen, wenn eine wirksame Aufgabenerfüllung und ein wirtschaftlicher Mitteleinsatz es verlangen.
-SRSZ 1.2.2006
+
+SRSZ 1.2.2011
 
 1
 
@@ -72,8 +66,6 @@ II. Bevölkerungsschutz
 
 1. Aufgaben des Kantons
 a) Im Allgemeinen
-
-1
 
 Der Kanton stellt den Schutz der Bevölkerung und ihrer Lebensgrundlagen bei
 Katastrophen und in Notlagen sowie im Falle bewaffneter Konflikte sicher und
@@ -85,33 +77,32 @@ Er unterstützt die Gemeinden bei der Erfüllung ihrer Aufgaben.
 Er stellt für Katastrophen, Notlagen und bewaffnete Konflikte die notwendigen
 Sach- und Personenmittel für die medizinische und psychologische Versorgung
 der Betroffenen bereit.
+1
+
 §5
 
 b) Alarmierung
-
-1
 
 Der Kanton regelt die Warnung, die Alarmierung, die Sicherstellung der Information der Bevölkerung und die Erteilung von Verhaltensanweisungen an die
 Bevölkerung.
 2
 Er schafft nach den Vorgaben des Bundes ein einheitliches System für die
 Kommunikation innerhalb und zwischen den Führungsorganen und den Partnerorganisationen sowie gegenüber der Bevölkerung.
+1
+
 §6
 
 c) Ausbildung
 
-1
-
 Der Kanton ist für die Aus- und Weiterbildung der Führungsstäbe zuständig.
 Die Partnerorganisationen bilden ihre Angehörigen selbstständig aus. Der Kanton stimmt die gemeinsamen Ausbildungsbereiche sowie die für die Einsätze
 verlangten Leistungen der Partnerorganisationen aufeinander ab.
+1
 2
 
 §7
 
 2. Aufgaben der Gemeinden
-
-1
 
 Die Gemeinden schützen die Bevölkerung und ihre Lebensgrundlagen bei Katastrophen, Notlagen und in bewaffneten Konflikten mit den dafür aufgebauten
 Einsatzkräften. Sie stellen mit einem Führungsstab die Führung und Kommunikation sicher.
@@ -121,31 +112,33 @@ bereit.
 3
 Sie sind für die ortsgebundenen Aufgaben des Kulturgüterschutzes und für den
 Unterhalt der Schutzanlagen verantwortlich.
-§8
-
 1
+
+§8
 
 3. Führung
 a) Politische Führung im Allgemeinen
 
 Bei Katastrophen, Notlagen und in bewaffneten Konflikten nehmen der Regierungsrat und die Gemeinderäte die politische Führung zum Schutze der Bevölkerung wahr.
+
+1
+
 2
 
 512.100
-2
-
 Die Behörden stellen ihre Handlungsfähigkeit möglichst unter Ausnützung der
 vorhandenen Verwaltungsstrukturen sicher.
 3
 Mussten bei Katastrophen, Notlagen und bewaffneten Konflikten in Abweichung von den ordentlichen Zuständigkeits- und Verfahrensvorschriften Massnahmen zum Schutz wichtiger Rechtsgüter getroffen werden, sind die politischen Behörden dafür besorgt, dass die Aufgaben so bald wie möglich wieder
 von den zuständigen Instanzen in den dafür vorgesehenen Verfahren erfüllt
 werden.
+2
+
 §9
 
 b) Handlungsfähigkeit des Regierungsrates im Ausnahmefall
 
 1
-
 Sind infolge äusserer Umstände mehrere Mitglieder des Regierungsrates nicht
 einsatzfähig und ist dieser deshalb nicht mehr beschlussfähig, haben die übrigen Mitglieder die Aufgaben des Regierungsrates trotzdem zu erfüllen.
 2
@@ -159,25 +152,22 @@ dessen Ratsleitung die erforderliche Zahl interimistischer Mitglieder des Regier
 Die Amtszeit der vom Kantonsrat oder dessen Ratsleitung ernannten Mitglieder
 des Regierungsrates endet, sobald wieder genügend gewählte Mitglieder einsatzfähig sind oder die von den Stimmberechtigten in einer Ersatzwahl gewählten
 Mitglieder ihr Amt antreten.
-§ 10
+
+§ 10 5
 
 c) Handlungsfähigkeit der Justizbehörden im Ausnahmefall
 
-1
-
-5
-
-Genügt § 60 der Gerichtsordnung für ausserordentliche Besetzungen zur Aufrechterhaltung der Rechtspflege infolge äusserer Umstände nicht, kann die
+Genügt § 72 der Justizverordnung für ausserordentliche Besetzungen zur Aufrechterhaltung der Rechtspflege infolge äusserer Umstände nicht, kann die
 gerichtliche Aufsichtsbehörde ausserordentliche Ersatzrichter ernennen oder ein
 anderes Gericht vorübergehend mit dessen Aufgaben betrauen.
 2
 Kann das Kantonsgericht oder das Verwaltungsgericht seine Aufgaben nicht
 mehr erfüllen, ist der Kantonsrat oder dessen Ratsleitung ermächtigt, ausserordentliche Ersatzrichter zu ernennen und vorübergehend die weiteren Massnahmen zur Aufrechterhaltung der Rechtspflege zu treffen.
+1
+
 § 11
 
 d) Stäbe
-
-1
 
 Der Kanton bildet einen kantonalen Führungsstab und die Gemeinden bilden
 für ihre Bereiche regionale oder Gemeindeführungsstäbe. Sie werden von einem
@@ -188,13 +178,13 @@ die Gemeinderäte ernennen den Stabschef des regionalen oder Gemeindeführungsst
 3
 Die Führungsstäbe stellen die Führungstätigkeit der Behörden sicher. Sie übernehmen bei Katastrophen, Notlagen und in bewaffneten Konflikten die operative
 Führung.
-SRSZ 1.2.2006
+1
+
+SRSZ 1.2.2011
 
 3
 
 512.100
-4
-
 Sie erarbeiten die Entscheidungsgrundlagen für die Notlagen- und Katastrophenbewältigung sowie für Fälle bewaffneter Konflikte zuhanden der politischen
 Behörde und planen und koordinieren die erforderlichen Massnahmen.
 5
@@ -206,28 +196,30 @@ werden müssen.
 7
 Sofern die zuständige Behörde eine Anordnung oder Massnahme nicht rechtzeitig treffen kann, können die Stäbe selbstständig handeln. Der zuständigen Behörde sind die getroffenen Entscheide und deren Kostenfolge baldmöglichst zur
 Genehmigung zu unterbreiten.
+4
+
 § 12
 
 e) Aufgebote
-
-1
 
 Beim Eintritt von Katastrophen, Notlagen und bewaffneten Konflikten werden
 die Führungsstäbe durch die politische Führung oder den Stabschef aufgeboten.
 2
 Die regionalen oder Gemeindeführungsstäbe können auch durch den Regierungsrat oder den kantonalen Führungsstab sowie den Stabschef aufgeboten
 werden.
+1
+
 § 13
 
 4. Partnerorganisationen
 
 1
-
 Die Aufgaben und die Organisation der Partnerorganisationen richten sich nach
 der jeweiligen Spezialgesetzgebung.
 2
 Sie können durch die politische Behörde zur Hilfeleistung im ganzen Kanton
 sowie in anderen Kantonen verpflichtet werden.
+
 § 14
 
 5. Private
@@ -240,13 +232,13 @@ Verträge abschliessen.
 6. Betroffene
 a) Räumung gefährdeter Gebiete
 
-1
-
 Der Regierungsrat und die Gemeinderäte oder die von diesen bezeichneten
 Stellen können verfügen, dass gefährdete Gebiete für solange, als die Gefahr
 anhält, geräumt werden müssen und nicht betreten werden dürfen.
 2
 Die Gemeinden betreuen die davon betroffenen Personen.
+1
+
 § 16
 
 b) Einsatzpflicht
@@ -287,8 +279,6 @@ Der Kanton bildet Einsatzformationen, die er selbstständig aufbieten und einset
 
 3. Aufgaben der Gemeinden
 
-1
-
 Die Gemeinden erfüllen mit den vom Kanton zugeteilten Angehörigen des
 Zivilschutzes die ortsgebundenen Aufgaben des Zivilschutzes, indem sie insbesondere:
 a) die Führung und die Führungsunterstützung (Alarmierung, Nachrichten,
@@ -299,17 +289,20 @@ c) die Logistik für die ortsgebundenen Aufgaben bereitstellen;
 Sie überlassen dem Kanton das für seine Aufgaben erforderliche vorhandene
 Zivilschutzmaterial kostenlos und stellen für dessen Lagerung die benötigten
 Schutzanlagen kostenlos zur Verfügung.
+1
+
 § 21
 
 4. Schutzräume und Schutzanlagen
 a) Baubedarf
 
-1
-
 Der Kanton regelt nach Vorgaben des Bundes
 a) die Planung, die Erstellung, die Ausrüstung, den Unterhalt, die Kontrolle
 sowie die Aufhebung von Schutzräumen;
-SRSZ 1.2.2006
+
+1
+
+SRSZ 1.2.2011
 
 5
 
@@ -321,14 +314,14 @@ c) den Bedarf an baulichen Massnahmen zum Schutze der Kulturgüter.
 Bei gedecktem Schutzraumbedarf bestimmt er, inwieweit Schutzräume zu
 erstellen oder Ersatzbeiträge zu leisten sind.
 3
-Die Gemeinden sorgen dafür, dass in Gebieten, in denen zu wenig Schutzräume
-vorhanden sind, öffentliche Schutzräume erstellt werden.
+Die Gemeinden sorgen dafür, dass in Gebieten, in denen zu wenig Schutzräume vorhanden sind, öffentliche Schutzräume erstellt werden.
 § 22
 
 b) Ersatzbeiträge
 
 Die Gemeinden führen für die Ersatzbeiträge der Hauseigentümer eine Spezialfinanzierung in der Investitionsrechnung. Sie dürfen diese Beiträge nur nach
 Freigabe durch das zuständige Amt für die gemäss Art. 47 Abs. 2 BZG zulässigen Zwecke verwenden.
+
 IV. Finanzierung
 § 23
 
@@ -347,23 +340,23 @@ Partnerorganisationen bei Katastrophen und Notlagen, soweit eine anderweitige De
 h) den Betrieb und den Unterhalt der kantonalen Anlagen für die Alarmierung
 der Bevölkerung.
 § 24
-1
 
 Gemeinden
 
+1
 Die Gemeinden tragen die Kosten für die ihnen obliegenden Aufgaben, insbesondere für:
 a) die Einsätze der Angehörigen des Zivilschutzes für die ortsgebundenen Aufgaben;
 b) die Wiederholungskurse des regionalen oder Gemeindeführungsstabes;
 c) die Entschädigungen der Angehörigen des Führungsstabes und der Führungsunterstützung, soweit sie nicht unter die bundesrechtliche Erwerbsersatzordnung fallen;
 d) alle ortsgebundenen Aufgaben;
 e) den Bau von öffentlichen Schutzräumen in Gebieten mit Schutzplatzdefiziten;
-f) den Unterhalt und die Werterhaltung ihrer Schutzanlagen;
-g) den Ersatz und Unterhalt der Gerätschaften und Materialien für die ortsgebundenen Aufgaben.
+
 6
 
 512.100
+f) den Unterhalt und die Werterhaltung ihrer Schutzanlagen;
+g) den Ersatz und Unterhalt der Gerätschaften und Materialien für die ortsgebundenen Aufgaben.
 2
-
 An den Unterhalt und die Werterhaltung der anerkannten Schutzanlagen erhalten die Gemeinden vom Bund eine jährliche Kostenpauschale.
 § 25
 
@@ -376,8 +369,6 @@ V. Zuständigkeit und Rechtspflege
 § 26
 
 Ausführungsrecht
-
-1
 
 Der Regierungsrat vollzieht dieses Gesetz, soweit der Vollzug nicht Sache der
 Gemeinden ist.
@@ -402,23 +393,25 @@ i) die weiteren Zuständigkeiten und Kompetenzen.
 3
 Er bestimmt in einem Konzept die Organisation, das Aufgebot und den Einsatz
 der Mittel des Bevölkerungsschutzes des Kantons.
+1
+
 § 27
 
 Verfahren
 
 Das Verfahren für den Erlass von Verfügungen und Entscheiden nach diesem
-Gesetz sowie das Beschwerdeverfahren richten sich im Rahmen des Bundes6
-rechts nach der Verordnung über die Verwaltungsrechtspflege.
+Gesetz sowie das Beschwerdeverfahren richten sich im Rahmen des Bundesrechts nach der Verordnung über die Verwaltungsrechtspflege.6
+SRSZ 1.2.2011
+
+7
+
+512.100
 § 28
 
 Schadenersatzansprüche
 
 Schadenersatzansprüche und Rückforderungen für Schäden, die während kantonaler oder kommunaler Dienstleistungen entstanden sind, werden vom Verwaltungsgericht im verwaltungsgerichtlichen Klageverfahren beurteilt.
-SRSZ 1.2.2006
 
-7
-
-512.100
 VI. Schlussbestimmungen
 § 29
 
@@ -426,21 +419,16 @@ Aufhebung von Erlassen
 
 Mit dem Inkrafttreten dieses Gesetzes werden das Einführungsgesetz zu den
 Bundesgesetzen über den Zivilschutz, über die baulichen Massnahmen im Zivilschutz und über den Schutz von Kulturgütern bei bewaffneten Konflikten vom
-7
-26. Februar 1997 sowie die Verordnung über Massnahmen bei schweren Un8
-glücksfällen und Katastrophen vom 23. April 1971 aufgehoben.
+26. Februar 19977 sowie die Verordnung über Massnahmen bei schweren Unglücksfällen und Katastrophen vom 23. April 19718 aufgehoben.
 § 30
 
 Änderung bisherigen Rechts
-9
 
-Die Gerichtsordnung vom 10. Mai 1974 wird wie folgt geändert:
+Die Gerichtsordnung vom 10. Mai 19749 wird wie folgt geändert:
 
 § 5a
 
 Aufrechterhaltung der Rechtsprechung im Notfall
-
-1
 
 Kann ein Bezirksgericht seine Aufgaben infolge äusserer Umstände nicht mehr
 erfüllen, so sorgt das Kantonsgericht für die Wiederherstellung von dessen Funktionsfähigkeit, indem es interimistische Mitglieder des Gerichts ernennt oder ein
@@ -448,10 +436,11 @@ anderes Gericht vorübergehend mit der Wahrnehmung von dessen Obliegenheiten bet
 2
 Können das Kantonsgericht oder das Verwaltungsgericht infolge äusserer Umstände ihre Aufgaben nicht mehr erfüllen, ist der Kantonsrat ermächtigt, die zur
 Wiederherstellung der Funktionsfähigkeit notwendigen, vorübergehenden Anordnungen zu treffen.
+1
+
 § 60 Abs. 1, 3, 4 (neu) und 5 (neu)
 Ausserordentliche Stellvertretung und Besetzung
 1
-
 Braucht der Staatsanwalt, ein Einzelrichter oder Vermittler wegen des Ausstandes oder sonstiger Verhinderung einen ausserordentlichen Stellvertreter, so wird
 dieser von der Aufsichtsbehörde ernannt.
 ...
@@ -464,33 +453,29 @@ vorinstanzlich befassten Gerichten nicht.
 5
 Im Ausnahmefall kommt zusätzlich das Gesetz über den Bevölkerungsschutz
 und den Zivilschutz zur Anwendung.
+
+8
+
+512.100
 § 31
 
 Änderung dieses Gesetzes
 
 Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums abzuändern, sofern Änderungen des Bundesrechts dies erfordern.
 § 32
-1
 
 Veröffentlichung, Inkrafttreten
 
 Dieses Gesetz wird der Volksabstimmung unterstellt.
-
-8
-
-512.100
-2
-
 Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-10
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-Im Namen des Kantonsrates
-Der Präsident: Dr. Martin Michel
-Die Protokollführerin: Margrit Gschwend
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.10
+1
+2
+
 1
 
-GS 21-18.
+GS 21-18 mit Änderung vom 18. November 2009 (JV, GS 22-82af).
 Angenommen in der Volksabstimmung vom 5. Juni 2005 mit 38 566 Ja gegen 12 859 Nein
 (Abl 2005 916).
 3
@@ -498,7 +483,7 @@ SR 520.1.
 4
 SR 520.3.
 5
-SRSZ 231.110.
+Abs. 1 in der Fassung vom 18. November 2009.
 6
 SRSZ 234.110.
 7
@@ -508,9 +493,10 @@ GS 16-53.
 9
 SRSZ 231.110.
 10
-1. Januar 2006 (Abl 2005 2011).
+1. Januar 2006 (Abl 2005 2011). Änderung vom 18. November 2009 ist am 1. Januar 2011
+(Abl 2010 1508) in Kraft getreten.
 2
 
-SRSZ 1.2.2006
+SRSZ 1.2.2011
 
 9
