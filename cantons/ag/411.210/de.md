@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.210"
 title: "Dekret über die Löhne der Lehrpersonen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/4558/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/4560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1279"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 411.210
 
 Dekret
-über die Löhne der Lehrpersonen (Lohndekret
-Lehrpersonen, LDLP)
-Vom 24. August 2004 (Stand 1. Juli 2009)
+über die Löhne der Lehrpersonen
+(Lohndekret Lehrpersonen, LDLP)
+Vom 24. August 2004 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung, § 66 Abs. 2 des Schulgesetzes
@@ -28,12 +28,12 @@ beschliesst:
 Geltungsbereich
 1
 Dieses Dekret gilt für alle Lehrpersonen gemäss § 1 des Gesetzes über die
-Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002 3).
+Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002 2).
 2
 Als Lehrpersonen im Sinne dieses Dekrets gelten auch Dozierende der
 Fachhochschule sowie Schulleiterinnen und Schulleiter der Volksschule.
 3
-... 4)
+… 3)
 § 2
 Spezielle Lohnregelungen
 1
@@ -44,10 +44,8 @@ und die Rechtmässigkeit sicherzustellen.
 1)
 2)
 3)
-4)
 
 SAR 401.100
-SAR 411.200
 SAR 411.200
 Aufgehoben durch Dekret vom 22. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 719).
@@ -221,7 +219,7 @@ Er legt die zuständigen Stellen für die Festlegung der individuellen Löhne fe
 
 3. Steuerung der Lohnentwicklung
 § 11
-Generelle Lohnentwicklung
+Lohnentwicklung 2)
 1
 Die Lohnentwicklung beim Kanton hält langfristig mit der allgemeinen
 Lohnentwicklung in der Volkswirtschaft Schritt. Beim Entscheid über die
@@ -240,17 +238,22 @@ die Entwicklung des Indexes der Konsumentenpreise.
 § 12
 Veränderung der Löhne der Lehrpersonen
 1
-Die durch den Grossen Rat jährlich festzulegende durchschnittliche prozentuale
-Veränderung der Löhne der Lehrpersonen wird durch den Regierungsrat in einen
-generellen und individuellen Anteil aufgeteilt. Bemessungsstichtag ist der
-30. September.
-
+Die durch den Grossen Rat gemäss § 13 des Gesetzes über die wirkungsorientierte
+Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005 3) beschlossene
+durchschnittliche prozentuale Veränderung der Löhne der Lehrpersonen wird durch
+den Regierungsrat in einen generellen und individuellen Anteil aufgeteilt.
+Bemessungsstichtag ist der 30. September. 2)
 1)
+
+2)
+3)
 
 4
 
 Fassung gemäss Dekret vom 4. Dezember 2007, in Kraft seit 1. August 2008 (AGS 2008
 S. 95).
+Fassung vom 1. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-9)
+SAR 612.100
 
 411.210
 2
@@ -287,39 +290,42 @@ Vollziehungsverordnung zum Gesetz über Kinderzulagen für Arbeitnehmer vom
 23. Juli 1964 3).
 § 14
 Dienstaltersgeschenke
-Lehrpersonen erhalten bei genügenden Leistungen nach 15 und 30 Dienstjahren ein
-Dienstaltersgeschenk, welches wahlweise in Form von 4 Wochen bezahltem Urlaub
-oder in Form eines Monatslohns (ohne Sozial- und übrige Zulagen) gewährt wird.
-Vorbehalten bleibt die Übergangsregelung von § 41 Abs. 1 dieses Dekrets.
-
-1
-
-§ 15
-Arbeitsmarktzulage
-Lassen sich Anstellungsverträge bei bestimmten Funktionen von Lehrpersonen
-aufgrund der Arbeitsmarktlage nur durch entsprechende Erhöhung des Lohns neu
-abschliessen oder weiterführen, kann für diese Funktionen oder für einzelne
-Lehrpersonen eine zeitlich befristete Zulage zum Positionsanteil gewährt werden. Es
-ist eine periodische Neubeurteilung vorzunehmen.
-
+Lehrpersonen erhalten bei genügenden Leistungen nach 15 und jeweils 5 weiteren
+Dienstjahren ein Dienstaltersgeschenk. Dieses entspricht nach 15 und 30
+Dienstjahren 4 Wochen und in den übrigen Fällen 2 Wochen bezahlten Urlaub. 4)
+2
+Die Dienstaltersgeschenke können auf Wunsch der Lehrpersonen ganz oder
+teilweise in Form eines entsprechenden Anteils am Monatslohn bezogen werden. 4
+Wochen bezahlter Urlaub entsprechen einem ganzen Monatslohn (ohne Kinder- und
+Ausbildungszulagen). 5)
 1
 
 1)
 2)
 3)
+4)
+5)
 
 SAR 165.100
 AGS Bd. 6 S. 11; aufgehoben (AGS 2009 S. 287)
 AGS Bd. 6 S. 121; aufgehoben (AGS 2009 S. 483)
+Fassung vom 1. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-9)
+Eingefügt am 1. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-9)
 
 5
 
 411.210
+§ 15
+Arbeitsmarktzulage
+1
+Lassen sich Anstellungsverträge bei bestimmten Funktionen von Lehrpersonen
+aufgrund der Arbeitsmarktlage nur durch entsprechende Erhöhung des Lohns neu
+abschliessen oder weiterführen, kann für diese Funktionen oder für einzelne
+Lehrpersonen eine zeitlich befristete Zulage zum Positionsanteil gewährt werden. Es
+ist eine periodische Neubeurteilung vorzunehmen.
 2
-
 Der Regierungsrat legt die maximale Höhe und Zeitdauer fest und erlässt die
 Ausführungsbestimmungen.
-
 § 16
 Prämien
 Für ausserordentliche Leistungen, spezielle Arbeiten oder für besondere in der
@@ -334,6 +340,13 @@ Der Regierungsrat legt die Voraussetzungen und Kriterien für die Ausrichtung vo
 Prämien fest.
 1
 
+§ 16a 1) Mobilitätsbeitrag
+1
+Lehrpersonen an kantonalen Schulen, welche ihren Arbeitsweg ganz oder teilweise
+ohne privates Motorfahrzeug zurücklegen, können einen Mobilitätsbeitrag erhalten.
+2
+Der Regierungsrat regelt Voraussetzungen, Höhe und nähere Ausgestaltung dieses
+Beitrags.
 § 17
 Ortszulagen
 Die Ausrichtung von Ortszulagen oder anderer Zulagen der Gemeinden und
@@ -358,34 +371,28 @@ abgegolten sind.
 
 1
 
+1)
+
+6
+
+Eingefügt am 1. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-9)
+
+411.210
 5. Lohnzahlung unter besonderen Umständen
 § 19
 Lohnzahlung bei Krankheit und Unfall 1)
 1
 Bei nachgewiesener Arbeitsunfähigkeit zufolge Krankheit und Unfall wird der
-Lohn während 6 Monaten in vollem Umfang ausgerichtet. 2)
-
-1)
-
-2)
-
-6
-
-Fassung gemäss Ziff. II. des Dekrets über die Löhne des kantonalen Personals (Lohndekret)
-vom 23. September 2008, in Kraft seit 1. Juli 2009 (AGS 2008 S. 495).
-Fassung gemäss Ziff. II. des Dekrets über die Löhne des kantonalen Personals (Lohndekret)
-vom 23. September 2008, in Kraft seit 1. Juli 2009 (AGS 2008 S. 495).
-
-411.210
+Lohn während 6 Monaten in vollem Umfang ausgerichtet. 1)
 2
-
 Lohnersatzansprüche gegenüber Dritten, ausgenommen aus rein privaten
 Taggeldversicherungen, sind dem Kanton bis zum Umfang des ausgerichteten Lohns
 abzutreten.
 3
 Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann der
 Anspruch gekürzt werden.
-§ 19a 1) Kranken- und Unfalltaggeld
+§ 19a 2) Kranken- und Unfalltaggeld
+1
 Der Arbeitgeber stellt bei Krankheit und Unfall die Lohnersatzleistung für weitere
 18 Monate im Umfang des durchschnittlichen Nettolohns der letzten 12 Monate bei
 voller Arbeitsleistung sicher.
@@ -394,8 +401,6 @@ Die Lohnersatzleistung wird über eine obligatorische Taggeldversicherung
 ausgerichtet.
 3
 Die Mitarbeitenden bezahlen die Hälfte der dafür erforderlichen Prämien.
-1
-
 § 20
 
 Lohnzahlung bei Militär-, Zivilschutz-, Feuerwehrdienst und zivilem
@@ -418,26 +423,34 @@ Zeit oder in den Schulferien erbracht wird.
 Lohnzahlung bei Schwangerschaft und Mutterschaft
 Den Lehrerinnen wird während des Schwangerschafts- und Mutterschaftsurlaubs
 der bisherige Lohn während 13 Schulwochen bezahlt.
-2
-Erfolgt die Niederkunft in den ersten 6 Monaten nach Antritt des
-Anstellungsverhältnisses, wird der Lohn zur Hälfte ausbezahlt.
-3
-Lohnausfallentschädigungen aus einer staatlichen Mutterschaftsversicherung für
-die Zeit, während welcher der Lohn durch den Kanton bezahlt wurde, fallen bis zum
-Umfang des ausgerichteten Lohns an den Kanton.
+
 1
 
 1)
 
+2)
+
+Fassung gemäss Ziff. II. des Dekrets über die Löhne des kantonalen Personals (Lohndekret)
+vom 23. September 2008, in Kraft seit 1. Juli 2009 (AGS 2008 S. 495).
 Eingefügt durch Ziff. II. des Dekrets über die Löhne des kantonalen Personals (Lohndekret)
 vom 23. September 2008, in Kraft seit 1. Juli 2009 (AGS 2008 S. 495).
 
 7
 
 411.210
+2
+
+Erfolgt die Niederkunft in den ersten 6 Monaten nach Antritt des
+Anstellungsverhältnisses, erhält die Mitarbeiterin die Leistungen des
+Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft
+(Erwerbsersatzgesetz, EOG) vom 25. September 1952 1) ausbezahlt, im Minimum
+aber die Hälfte des Lohns. 2)
+3
+Lohnausfallentschädigungen aus einer staatlichen Mutterschaftsversicherung für
+die Zeit, während welcher der Lohn durch den Kanton bezahlt wurde, fallen bis zum
+Umfang des ausgerichteten Lohns an den Kanton.
 § 22
 Lohnzahlung nach Stellvertretungen von ungewisser Dauer
-1
 Durfte im Anstellungszeitpunkt einer Stellvertretung in guten Treuen von einer
 Dauer von mindestens 2 Schulwochen ausgegangen werden und war der vorzeitige
 Ablauf durch frühzeitige Rückkehr der vertretenen Lehrperson nicht voraussehbar,
@@ -447,6 +460,8 @@ zum Ablauf der ursprünglich geplanten Stellvertretungsdauer.
 Die Lohnfortzahlung entfällt oder wird entsprechend reduziert, wenn die
 Lehrperson während der Dauer des Lohnfortzahlungsanspruchs eine
 Erwerbstätigkeit aufnimmt.
+1
+
 § 23
 Urlaub
 Der Regierungsrat regelt die Gewährung von bezahltem und unbezahltem Urlaub.
@@ -469,9 +484,22 @@ oder der überlebende Ehepartner beziehungsweise die überlebende eingetragene
 Partnerin oder der überlebende eingetragene Partner, in zweiter Linie richtet sich die
 Anspruchsberechtigung der übrigen regelmässig unterstützten Hinterbliebenen nach
 den entsprechenden Bestimmungen der Personalvorsorgeeinrichtung, bei der die
-verstorbene Person vor ihrem Ableben versichert war. 1)
+verstorbene Person vor ihrem Ableben versichert war. 3)
 1
 
+1)
+2)
+3)
+
+8
+
+SR 834.1
+Fassung vom 1. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-9)
+Fassung gemäss Ziff. 7 des Dekrets über die Anpassungen der kantonalen Dekrete an das
+Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006
+S. 250).
+
+411.210
 § 25
 Lohnzahlung bei Freistellung
 1
@@ -481,18 +509,7 @@ das den Schulbetrieb aufgrund der Art oder Schwere des angezeigten Vergehens
 oder Verbrechens erheblich belastet, die Lohnzahlung längstens bis zum
 rechtskräftigen Abschluss des Strafverfahrens auf das Existenzminimum herabsetzen
 oder ganz einstellen.
-
-1)
-
-8
-
-Fassung gemäss Ziff. 7 des Dekrets über die Anpassungen der kantonalen Dekrete an das
-Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 250).
-
-411.210
 2
-
 Im Falle einer Einstellung des Strafverfahrens oder eines rechtskräftigen
 Freispruchs erfolgt eine entsprechende Nachzahlung, verzinst zu dem gemäss
 Verordnung über Skonto, Vergütungs- und Verzugszinsen (Zinsverordnung) vom
@@ -529,12 +546,6 @@ Abzüge; Lohnrückbehalt
 Die Arbeitnehmerbeiträge an die gesetzlich vorgeschriebenen Sozial- und
 Vorsorgeeinrichtungen sowie diejenigen an die obligatorische Kranken- und
 Unfalltaggeldversicherung werden vom Lohn abgezogen. 2)
-2
-Zur Verrechnung einer anerkannten Forderung oder als Sicherheit für eine
-bestrittene Forderung aus dem Anstellungsverhältnis kann vom Monatslohn
-höchstens ein Zehntel, insgesamt jedoch nicht mehr Lohn als für eine Arbeitswoche
-zurückbehalten werden. Vorbehalten bleiben Lohneinstellungen oder -kürzungen bei
-Freistellungen im Sinne von § 25 dieses Dekrets.
 
 1)
 2)
@@ -546,9 +557,16 @@ vom 23. September 2008, in Kraft seit 1. Juli 2009 (AGS 2008 S. 495).
 9
 
 411.210
+2
+
+Zur Verrechnung einer anerkannten Forderung oder als Sicherheit für eine
+bestrittene Forderung aus dem Anstellungsverhältnis kann vom Monatslohn
+höchstens ein Zehntel, insgesamt jedoch nicht mehr Lohn als für eine Arbeitswoche
+zurückbehalten werden. Vorbehalten bleiben Lohneinstellungen oder -kürzungen bei
+Freistellungen im Sinne von § 25 dieses Dekrets.
+
 § 29
 Versicherungen
-1
 Der Kanton versichert alle durch ihn entlöhnten Lehrpersonen gegen die
 wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der Aargauischen
 Pensionskasse APK, soweit deren Regelungen es zulassen. Der Regierungsrat kann
@@ -563,6 +581,7 @@ getragen.
 4
 Der Kanton versichert Pensionierte auf eigenen Antrag gegen Unfallfolgen, sofern
 sie die ganze Prämie bezahlen.
+1
 
 7. Arbeitszeit
 § 30
@@ -583,15 +602,6 @@ Personal- und Lohnverordnung (PLV) vom 25. September 2000 3) als sinngemäss
 anwendbar erklären.
 1
 
-8. Stellvertretungen
-§ 32
-Interne Stellvertretungen von kurzer Dauer
-1
-Jede Lehrperson ist verpflichtet, an ihrer Schule im Rahmen des Berufsauftrags
-und im Sinne einer Sofortmassnahme zur Aufrechterhaltung des Schulbetriebs
-vorübergehend eine weitere Abteilung zu übernehmen oder zusätzliche
-Unterrichtslektionen zu erteilen.
-
 1)
 2)
 3)
@@ -603,8 +613,15 @@ SAR 161.115
 SAR 165.111
 
 411.210
+8. Stellvertretungen
+§ 32
+Interne Stellvertretungen von kurzer Dauer
+1
+Jede Lehrperson ist verpflichtet, an ihrer Schule im Rahmen des Berufsauftrags
+und im Sinne einer Sofortmassnahme zur Aufrechterhaltung des Schulbetriebs
+vorübergehend eine weitere Abteilung zu übernehmen oder zusätzliche
+Unterrichtslektionen zu erteilen.
 2
-
 Die Schulleitung sorgt für den entsprechenden teaminternen Ausgleich. Fällt eine
 Lehrperson voraussichtlich länger als eine Woche aus, ist eine externe
 Stellvertretung einzusetzen.
@@ -638,8 +655,13 @@ Widerrechtliche Kündigung
 Verletzt eine Gemeinde oder ein Gemeindeverband die Bestimmungen über die
 Auflösung des Anstellungsverhältnisses, hat sie beziehungsweise er die richterlich
 festgelegte Entschädigung direkt zu bezahlen.
+
+11
+
+411.210
 § 36
 Ausserordentliche Personalkosten
+1
 Beschäftigen Gemeinden und Gemeindeverbände Lehrpersonen, deren Stelle oder
 Pensum nicht durch den gesetzlichen Rahmen und eine entsprechende kantonale
 Bewilligung gedeckt sind, haben sie die dem Kanton entstandenen
@@ -650,13 +672,9 @@ beziehungsweise der betreffende Gemeindeverband nachweisen kann, dass die
 Abweichung der tatsächlichen Stellenbewirtschaftung von der aufgrund wahrer
 Angaben erteilten Stellenbewilligung unvorhersehbar und unvermeidbar gewesen
 ist.
-1
 
-11
-
-411.210
 11. Kostenbeteiligung
-§ 37 1) ...
+§ 37 1) …
 
 12. Schluss- und Übergangsbestimmungen
 § 38
@@ -673,30 +691,12 @@ I) vom 24. November 1971 2) und das Dekret über das Dienstverhältnis und die
 Besoldung der Fachlehrer, Lehrbeauftragten und Stellvertreter, die Entschädigung
 für die Schulämter, den freiwilligen Schulsport und die Überstunden an öffentlichen
 Schulen (Lehrerbesoldungsdekret II) vom 5. November 1991 3) aufgehoben.
-§ 40
-Änderung bisherigen Rechts
-Das Dekret über die Löhne des kantonalen Personals (Lohndekret) vom
-30. November 1999 4) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-2
-Das Dekret über die psychologischen und ärztlichen Schuldienste vom 29. April
-1986 5) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-3
-Das Dekret über die Berufsbildung (Berufsbildungsdekret) vom 5. November
-1985 6) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-1
 
 1)
 
 2)
 
 3)
-
-4)
-5)
-6)
 
 12
 
@@ -708,45 +708,80 @@ S. 93, 273, 371, 637; Bd. 14 S. 14, 58, 155, 289, 459, 1995 S. 215; 1996 S. 398;
 179, 295; 1998 S. 121, 262; 1999 S. 151, 406; 2000 S. 11; 2001 S. 85, 191; 2002 S. 21, 327
 AGS Bd. 13 S. 625; Bd. 14 S. 63, 289, 652; 1997 S. 296; 1998 S. 267; 1999 S. 153; 2001
 S. 193, 195
-AGS 1999 S. 397; 2000 S. 189; 2001 S. 77 (SAR 165.130)
-AGS Bd. 12 S. 581; 1997 S. 385; 2002 S. 397 (SAR 405.110)
-AGS Bd. 11 S. 617; aufgehoben (AGS 2007 S. 287)
 
 411.210
+§ 40
+Änderung bisherigen Rechts
+1
+Das Dekret über die Löhne des kantonalen Personals (Lohndekret) vom
+30. November 1999 1) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+2
+Das Dekret über die psychologischen und ärztlichen Schuldienste vom 29. April
+1986 2) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+3
+Das Dekret über die Berufsbildung (Berufsbildungsdekret) vom 5. November
+1985 3) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
 4
-
 Das Dekret über die Organisation der Kantonalen Schule für Berufsbildung in
-Aarau vom 13. November 1979 1) wird wie folgt geändert:
+Aarau vom 13. November 1979 4) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 5
 Das Dekret über die Organisation der Schweizerischen Bauschule Aarau (SBA)
-vom 7. September 1999 2) wird wie folgt geändert:
+vom 7. September 1999 5) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 6
 Das Dekret über die Organisation der Mittelschulen (Mittelschuldekret) vom
-20. August 1991 3) wird wie folgt geändert:
+20. August 1991 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 7
 Das Dekret über die Errichtung und Organisation der Diplommittelschulen vom
-15. März 1988 4) wird wie folgt geändert:
+15. März 1988 7) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 8
 Das Dekret über die Errichtung und Organisation der Fachhochschule Aargau
-Nordwestschweiz (Fachhochschuldekret, AFHD) vom 18. Dezember 2001 5) wird
+Nordwestschweiz (Fachhochschuldekret, AFHD) vom 18. Dezember 2001 8) wird
 wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 9
 Das Dekret über die Verteilung der Kosten von Sonderschulung und
-Heimaufenthalt vom 19. März 1985 6) wird wie folgt geändert:
+Heimaufenthalt vom 19. März 1985 9) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+
+AGS 1999 S. 397; 2000 S. 189; 2001 S. 77 (SAR 165.130)
+AGS Bd. 12 S. 581; 1997 S. 385; 2002 S. 397 (SAR 405.110)
+AGS Bd. 11 S. 617; aufgehoben (AGS 2007 S. 287)
+AGS Bd. 10 S. 99; aufgehoben (AGS 2004 S. 180)
+AGS 2000 S. 45; aufgehoben (AGS 2007 S. 315)
+AGS Bd. 13 S. 581; aufgehoben (AGS 2010 S. 71)
+AGS Bd. 12 S. 725; aufgehoben (AGS 2010 S. 71)
+AGS 2002 S. 10; aufgehoben (AGS 2006 S. 27)
+AGS Bd. 11 S. 545; aufgehoben (AGS 2006 S. 144)
+
+13
+
+411.210
 10
+
 Das Dekret über die Errichtung und Organisation der Aargauischen
-Maturitätsschule für Erwachsene vom 20. August 1991 7) wird wie folgt geändert:
+Maturitätsschule für Erwachsene vom 20. August 1991 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 41
 
 Übergangsrecht
-a) Dienstaltersgeschenk 8)
+a) Dienstaltersgeschenk 2)
 1
 Der Anspruch auf das Dienstaltersgeschenk besteht in den Übergangsjahren wie
 folgt:
@@ -758,36 +793,11 @@ c)
 2007 nach 16, 15, 31 und 30 Dienstjahren;
 d)
 ab 2008 nach 15 und 30 Dienstjahren.
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-AGS Bd. 10 S. 99; aufgehoben (AGS 2004 S. 180)
-AGS 2000 S. 45; aufgehoben (AGS 2007 S. 315)
-AGS Bd. 13 S. 581; aufgehoben (AGS 2010 S. 71)
-AGS Bd. 12 S. 725; aufgehoben (AGS 2010 S. 71)
-AGS 2002 S. 10; aufgehoben (AGS 2006 S. 27)
-AGS Bd. 11 S. 545; aufgehoben (AGS 2006 S. 144)
-AGS Bd. 13 S. 593; aufgehoben (AGS 2010 S. 71)
-Fassung gemäss Dekret vom 22. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 719).
-
-13
-
-411.210
 2
-
 In den Überführungsbestimmungen in Anhang IV sind die Staffelung der
 Einführung des neuen Lohnsystems sowie die Höhe und maximale Dauer von
 allfälligen Übergangszahlungen (Differenzzahlungen) geregelt.
-
-§ 41a 1) b) Sonderzulagen für die Schulleitungen an der Volksschule und den
+§ 41a 3) b) Sonderzulagen für die Schulleitungen an der Volksschule und den
 Kindergärten
 1
 Übersteigt der von der Gemeinde oder vom Gemeindeverband festgelegte Lohn der
@@ -801,21 +811,33 @@ und den Maximallohn der jeweiligen Lohnstufe bei einem Beschäftigungsgrad von
 3
 Sie wird durch den Kanton ausbezahlt und der betreffenden Gemeinde
 beziehungsweise dem betreffenden Gemeindeverband vollumfänglich belastet.
-§ 41b 2) c) Überführung der Löhne für die kommunal besoldeten Lehrpersonen
+§ 41b 3) c) Überführung der Löhne für die kommunal besoldeten Lehrpersonen
+1
 Bei der Überführung der Löhne für die anhin von den Gemeinden besoldeten
 Lehrpersonen gelten sinngemäss die Überführungsregelungen gemäss Ziff. 1–5 von
 Anhang IV, bezogen auf den Überführungszeitpunkt 1. Januar 2006.
 
-1
+1)
+2)
 
+3)
+
+14
+
+AGS Bd. 13 S. 593; aufgehoben (AGS 2010 S. 71)
+Fassung gemäss Dekret vom 22. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 719).
+Eingefügt durch Dekret vom 22. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 719).
+
+411.210
 § 42
 Ausdehnung des Geltungsbereichs GAL
+1
 Der Geltungsbereich des Gesetzes über die Anstellung von Lehrpersonen (GAL)
-vom 17. Dezember 2002 3) wird auf alle Lehrpersonen ausgedehnt, die an den vom
+vom 17. Dezember 2002 1) wird auf alle Lehrpersonen ausgedehnt, die an den vom
 Kanton geführten Bildungseinrichtungen im Bereich Landwirtschaft und
 Gesundheitswesen unterrichten.
-1
-
 § 43
 Vollzug
 1
@@ -830,17 +852,9 @@ DR. GRÜNENFELDER
 
 1)
 
-2)
-
-3)
-
-14
-
-Eingefügt durch Dekret vom 22. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 719).
-Eingefügt durch Dekret vom 22. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 719).
 SAR 411.200
+
+15
 
 411.210
 
