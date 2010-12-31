@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2010-08-08"
-source: "https://www.lexfind.ch/tolv/10531/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/10533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -46,24 +46,25 @@ Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdep
 2)
 
 1
-1. 10. 2010 85
+1. 1. 2011 86
 
 834.420
 
 Kranken- und Unfallversicherung
 
 Anhang4)
-Liste der Pflegeheime für den Kanton Basel-Stadt
+Liste der Pflegeheime für den Kanton Basel-Stadt 2011
 Heim
+
+Adresse
+
 Adullam-Stiftung Basel
 Pflegeheim
 
-Adresse
 Mittlere Strasse 15
 4003 Basel
 
-Plätze
-230
+233
 
 Adullam Stiftung Basel
 Passerelle
@@ -151,7 +152,7 @@ Kannenfeld
 Burgfelderstrasse 188
 4055 Basel
 
-120
+114
 
 CasaVita
 Rosental
@@ -167,7 +168,7 @@ Vincentianum
 Nonnenweg 3
 4055 Basel
 
-47
+46
 
 CasaVita
 Wettstein
@@ -175,11 +176,11 @@ Wettstein
 Fischerweg 2
 4058 Basel
 
-45
+43
 
 City-Gate
 
-St. Jakobs-Str. 197
+St. Jakobs-Strasse 197
 56
 4052 Basel
 per 1. Januar 2013
@@ -190,7 +191,7 @@ Pflegezentrum
 Sperrstrasse 100
 4057 Basel
 
-58
+59
 
 Diakonissenhaus Riehen
 Pflegeheim
@@ -204,7 +205,9 @@ Schützengasse 60
 
 2
 
-Anhang in der Fassung des RRB vom 3. 8. 2010 (wirksam seit 8. 8. 2010).
+Plätze
+
+Anhang in der Fassung des RRB vom 21. 12. 2010 (wirksam seit 1. 1. 2011).
 
 834.420
 
@@ -314,7 +317,7 @@ APH Marienhaus
 Horburgstrasse 54
 4057 Basel
 
-92
+82
 
 APH Marienhaus
 PWG5) Markgräflerstrasse 47/49
@@ -323,7 +326,7 @@ c/o Marienhaus
 Horburgstrasse 54
 4057 Basel
 
-24
+34
 
 APH Marthastift
 
@@ -344,7 +347,37 @@ APH St. Christophorus
 Dorfstrasse 38
 4057 Basel
 
-71
+57
+
+Dorfstrasse 26
+4057 Basel
+
+14
+
+5)6)
+
+APH St. Christophorus
+PGA6)
+5)
+6)
+
+Plätze
+
+PWG: Pflegewohngruppe.
+PGA: Psychogeriatrische Abteilung.
+
+3
+1. 1. 2011 86
+
+834.420
+
+Kranken- und Unfallversicherung
+
+Heim
+
+Adresse
+
+Plätze
 
 APH St. Elisabethenheim
 
@@ -359,25 +392,6 @@ St. Johanns-Ring 122
 4056 Basel
 
 75
-
-5)
-
-Plätze
-
-PWG: Pflegewohngruppe.
-
-3
-1. 10. 2010 85
-
-834.420
-
-Kranken- und Unfallversicherung
-
-Heim
-
-Adresse
-
-Plätze
 
 Sternenhof
 Haus für Betagte
@@ -421,8 +435,8 @@ Bahnhofstrasse 26
 
 Südpark
 
-Meret Oppenheimer28
-Strasse 62
+Meret Oppenheim-Str. 62
+28
 4053 Basel
 per 1. Januar 2012
 
@@ -438,7 +452,15 @@ Alterszentrum Wesley-Haus
 Hammerstrasse 88
 4057 Basel
 
-67
+66
+
+Alterszentrum Wesley-Haus
+PWG5)
+
+Drahtzugstrasse 51
+4057 Basel
+
+10
 
 Alterszentrum Wesley-Haus
 PWG5) Bethesda
@@ -446,7 +468,7 @@ PWG5) Bethesda
 Gellertstrasse 144
 4020 Basel
 
-5
+6
 
 Alterszentrum Wiesendamm
 
@@ -461,8 +483,8 @@ Wasserturm
 Giornicostrasse 144
 4059 Basel
 
-60
+54
 
-im Jahr 2010: Total 2'848
+Jahr 2011: Total 2'837
 
 4
