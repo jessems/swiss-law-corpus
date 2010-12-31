@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "rm"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/49953/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49957/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ b) da las dretgiras.
 2) DG 110.100
 3) pagina 1989
 
-1-7-2009
+1-1-2011
 
 1
 
@@ -123,7 +123,7 @@ matg 2007
 
 2
 
-1-7-2009
+1-1-2011
 
 Lescha dal persunal
 
@@ -179,7 +179,7 @@ prestaziun da
 lavur
 1) CS 220
 
-1-7-2009
+1-1-2011
 
 3
 
@@ -236,7 +236,7 @@ inclusiv ils supplements da funcziun tenor l'artitgel 26. En cas da collavuratur
 salari dals ultims tschintg onns.
 1
 
-1-7-2009
+1-1-2011
 
 Lescha dal persunal
 
@@ -294,7 +294,7 @@ mess en vigur cun CR dals 24 da mars 2009 per il 1. d'avrigl 2009
 pagina A 95; PCG 2008/2009, 400; il termin da referendum è scadì ils 18 da
 mars 2009, entaifer quest termin n'èn vegnids inoltrads nagins referendums;
 mess en vigur cun CR dals 24 da mars 2009 per il 1. d'avrigl 2009
-1-7-2009
+1-1-2011
 
 5
 
@@ -350,15 +350,15 @@ Al salari fundamental da l'onn precedent vegn l'emprim quintà vitiers
 in'eventuala cumpensaziun da chareschia. Suenter po il salari vegnir augmentà per maximalmain 10 pertschient entaifer la dimensiun da la classa
 da salari resguardond ils criteris tenor l'alinea 1 literas b fin e.
 
-1-7-2009
+1-1-2011
 
 Lescha dal persunal
 
 170.400
 
 Art. 23
-Il post da servetsch po reducir il salari, sche las prestaziuns èn insuffizien- Reducziun dal
-salari
+Il post da servetsch po reducir il salari, sche las prestaziuns èn insuffizien- Reducziun
+dal salari
 tas u sch'il cumportament na cuntenta betg.
 Art. 24
 1
@@ -403,7 +403,7 @@ En cas extraordinaris po l'instanza d'engaschament surpassar il salari
 fundamental per survegnir u per mantegnair collavuraturas e collavuraturs
 spezialmain versads.
 
-1-7-2009
+1-1-2011
 
 7
 
@@ -472,7 +472,7 @@ Art. 32
 Per las incumbensas e per las obligaziuns spezialas sco er per ils custs
 spezials che resultan da l'adempliment da la lavur – sco la translocaziun
 en in auter lieu da lavur u en il lieu da lavur allontanà, custs da viver pli
-1-7-2009
+1-1-2011
 
 Lescha dal persunal
 
@@ -481,10 +481,10 @@ Lescha dal persunal
 auts al nov lieu da lavur ubain incunvegnientschas ed adempliment da las
 incumbensas durant il temp liber – vegnan pajads supplements.
 Art. 33
-Prestaziuns spezialas – sco lavur ils dis da festa generals, servetsch da du- Indemnisaziun da
-da
-mengia, da notg, da pichet, da preschientscha, da squadra sco er uras sup- prestaziuns
-lavur spezialas
+Prestaziuns spezialas – sco lavur ils dis da festa generals, servetsch da du- Indemnisaziun
+prestaziuns
+mengia, da notg, da pichet, da preschientscha, da squadra sco er uras sup- da
+da lavur spezialas
 plementaras – vegnan indemnisadas cun temp liber u en daners.
 Art. 34
 Spesas ed expensas da las collavuraturas e dals collavuraturs vegnan in- Spesas
@@ -528,7 +528,7 @@ mais da l'incapacitad da lavurar;
 b) decida davart la cuntinuaziun da l'assicuranza interna da diaria per
 persunas malsaunas u davart la conclusiun d'ina assicuranza externa
 
-1-7-2009
+1-1-2011
 
 9
 
@@ -584,7 +584,7 @@ L'indemnisaziun da partenza a collavuraturas ed a collavuraturs che n'èn –
 pervia da lur entrada pitschna – betg assicurads tar la cassa da pensiun
 chantunala importa almain dus e maximalmain otg salaris mensils.
 
-1-7-2009
+1-1-2011
 
 Lescha dal persunal
 
@@ -618,10 +618,12 @@ Il persunal en emprendissadi ha in dretg da tschintg emnas vacanzas per
 onn, fin ch'il temp da scolaziun è terminà.
 Art. 42
 1
-A partir dal 10avel onn da lavur vegn concedì mintga tschintg onns in Congedi per onns
-lavur, onuracongedi pajà. Quel importa duas emnas cun 10, 15 e 20 onns da lavur e da
-ziun, regal da cuquatter emnas a partir dal 25avel onn da lavur.
-mià
+A partir dal 10avel onn da lavur vegn concedì mintga tschintg onns in Congedi per
+da lavur,
+congedi pajà. Quel importa duas emnas cun 10, 15 e 20 onns da lavur e onns
+onuraziun,
+quatter emnas a partir dal 25avel onn da lavur.
+regal da cumià
 2
 Sch'i n'è betg pussaivel da retrair il congedi per motivs dal manaschi, po
 il congedi vegnir retratg cumplainamain u parzialmain en furma d'in supplement. In di da congedi che na vegn betg retratg correspunda en quest
@@ -644,7 +646,7 @@ Las collavuraturas ed ils collavuraturs pon pretender da tut temp in atte- Attes
 stat davart il gener e davart la durada da la relaziun da lavur sco er davart
 la prestaziun e davart il cumportament durant la lavur.
 
-1-7-2009
+1-1-2011
 
 11
 
@@ -712,7 +714,7 @@ clientella.
 Il temp da lavur per las collavuraturas e per ils collavuraturs che lavuran
 en l'agricultura vegn fixà da la regenza.
 
-1-7-2009
+1-1-2011
 
 Lescha dal persunal
 
@@ -751,33 +753,40 @@ han in interess privat direct vi d'ina chaussa.
 2
 En cas motivads po l'instanza d'engaschament extender l'obligaziun da
 prender recusaziun.
+3 1)
+Dal rest sa drizza la recusaziun en il sectur da la giurisdicziun tenor las
+disposiziuns da la lescha davart la giurisdicziun administrativa 2).
 Art. 52
-1
 Las collavuraturas ed ils collavuraturs na dastgan pretender, acceptar u Scumond d'acsa laschar empermetter nagins regals u auters avantatgs per sasezs u per ceptar regals
 autras persunas, sche quai succeda en connex cun lur activitad uffiziala.
 Exceptà da quai è l'acceptaziun da regals da pauca valur.
 2
 Cundiziuns da preferenza che vegnan fixadas d'organisaziuns professiunalas per lur commembras e per lur commembers na valan betg sco regals
 u sco auters avantatgs en il senn da l'alinea 1.
-Art. 53
 1
-Las collavuraturas ed ils collavuraturs pon tscherner libramain lur domi- Domicil, abitaziun da servetsch
-cil.
-2
-Sche las incumbensas uffizialas pretendan quai, po l'instanza d'engaschament obligar las collavuraturas ed ils collavuraturs da:
 
-1-7-2009
+1) integraziun tenor la cifra 2 da l'agiunta tar la LOG, FUC 2010, 2575; entrà en
+
+vigur il 1. da schaner 2011
+2) DG 370.100
+
+1-1-2011
 
 13
 
 170.400
 
-Lescha dal persunal
-a)
-b)
+Domicil, abitaziun da servetsch
 
-prender domicil en in tschert lieu u en in tschert territori;
-retrair in'abitaziun da servetsch.
+Lescha dal persunal
+
+Art. 53
+1
+Las collavuraturas ed ils collavuraturs pon tscherner libramain lur domicil.
+2
+Sche las incumbensas uffizialas pretendan quai, po l'instanza d'engaschament obligar las collavuraturas ed ils collavuraturs da:
+a) prender domicil en in tschert lieu u en in tschert territori;
+b) retrair in'abitaziun da servetsch.
 
 Vestgadira da
 lavur e da
@@ -834,15 +843,14 @@ Exceptads da quai èn collavuraturas e collavuraturs che han in grad d'occupaziu
 2
 Sch'ina collavuratura u sch'in collavuratur cun in grad d'occupaziun pli
 grond vegn elegì en ina da questas autoritads, sto il grad d'occupaziun vegnir reducì correspundentamain. Sche quai n'è betg pussaivel per motivs
-da manaschi, sto la relaziun da lavur vegnir terminada entaifer sis mais
-suenter l'elecziun.
-
-1-7-2009
+1-1-2011
 
 Lescha dal persunal
 
 170.400
 
+da manaschi, sto la relaziun da lavur vegnir terminada entaifer sis mais
+suenter l'elecziun.
 Art. 59
 1
 L'uffizi da persunal e d'organisaziun è il post spezialisà ed il post da cus- Post spezialisà e
@@ -857,15 +865,15 @@ natira dal dretg da persunal, uschenavant che la regenza na fixescha nagut
 auter. El examinescha, sche las decisiuns previsas correspundan als relaschs dal dretg da persunal ed a la pratica e po relaschar directivas specificas en ses champ d'incumbensas.
 Art. 60
 1
-Ils posts ch'èn incumbensads cun l'execuziun da la lescha èn autorisads Elavuraziun da
-datas
+Ils posts ch'èn incumbensads cun l'execuziun da la lescha èn autorisads Elavuraziun
+da datas
 d'elavurar datas da persunas ch'èn necessarias per la relaziun da lavur.
 2
 Ils posts cumpetents dastgan dar vinavant datas da persunas a terzas persunas mo, sch'igl exista ina basa legala correspundenta u sche las persunas
 pertutgadas han dà lur consentiment en scrit.
 Art. 61
-La cumissiun dal persunal è l'interlocutura e l'organ consultativ da la re- Cumissiun dal
-persunal
+La cumissiun dal persunal è l'interlocutura e l'organ consultativ da la re- Cumissiun
+dal persunal
 genza en chaussas dal persunal.
 1. incumbensas
 2
@@ -888,7 +896,7 @@ sezs, decida la regenza definitivamain.
 Las associaziuns dal persunal pon vegnir envidadas a las sesidas sco observaturas.
 1
 
-1-7-2009
+1-1-2011
 
 15
 
@@ -958,7 +966,7 @@ l'institut u tranter la dretgira e l'uffizi da persunal e d'organisaziun, decida
 definitivamain:
 a) la regenza tar ils instituts chantunals autonoms;
 
-1-7-2009
+1-1-2011
 
 Lescha dal persunal
 
@@ -1012,7 +1020,7 @@ decisiun imprendida ad interim. Suenter sto l'attenziun giuridica vegnir concedi
 mediata
 uschè svelt sco pussaivel.
 
-1-7-2009
+1-1-2011
 
 17
 
@@ -1025,8 +1033,8 @@ VII.
 Champ
 d'applicaziun
 
-Indemnisaziun da
-lavur
+Indemnisaziun
+da lavur
 
 Dretgs ed obligaziuns da las collavuraturas e dals collavuraturs en uffizi accessoric
 
@@ -1080,7 +1088,7 @@ vertent
 Art. 71
 Cun l'entrada en vigur da questa lescha vegnan midads ils relaschs qua
 sutvart sco suonda:
-1-7-2009
+1-1-2011
 
 Lescha dal persunal
 
@@ -1126,7 +1134,7 @@ Lescha davart l'incumpatibilitad d'uffizis en il chantun Grischun
 Art. 3
 abolì
 
-1-7-2009
+1-1-2011
 
 19
 
@@ -1169,7 +1177,7 @@ La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
 L'artitgel 65 alinea 5 entra mo en vigur, sche la revisiun parziala da l'artitgel 50 da la constituziun chantunala vegn acceptada 3).
 1
 
-1) il termin da referendum è scadì ils 27 da december 2006; entaifer quest termin
+1) il termin da referendum è scadì ils 27 da december 2006, entaifer quest termin
 
 n'èn vegnids inoltrads nagins referendums
 2) messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
@@ -1177,4 +1185,4 @@ n'èn vegnids inoltrads nagins referendums
 
 20
 
-1-7-2009
+1-1-2011

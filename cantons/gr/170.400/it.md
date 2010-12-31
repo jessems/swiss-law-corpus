@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "it"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/49953/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49957/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ d'applicazione della presente legge.
 2) CSC 110.100
 3) Pagina 1989
 
-1.7.2009
+1.1.2011
 
 1
 
@@ -132,7 +132,7 @@ disdetta stabiliti contrattualmente.
 
 2
 
-1.7.2009
+1.1.2011
 
 Legge sul personale
 
@@ -183,7 +183,7 @@ dello stipendio.
 
 1) RS 220
 
-1.7.2009
+1.1.2011
 
 3
 
@@ -242,7 +242,7 @@ con un volume di impiego variabile è determinante lo stipendio medio
 degli ultimi cinque anni.
 1
 
-1.7.2009
+1.1.2011
 
 Legge sul personale
 
@@ -296,7 +296,7 @@ pagina A 95; PGC 2008/2009, 400; il termine di referendum è scaduto inutilizzat
 2) Testo giusta DGC del 9 dicembre 2008; Rapporto relativo al preventivo 2009,
 pagina A 95; PGC 2008/2009, 400; il termine di referendum è scaduto inutilizzato il 18 marzo 2009; posto in vigore il 1° aprile 2009 con DG del 24 marzo
 2009
-1.7.2009
+1.1.2011
 
 5
 
@@ -362,7 +362,7 @@ Art. 23
 Il servizio può ridurre la retribuzione, se le prestazioni sono insufficienti o
 se il comportamento non soddisfa.
 
-1.7.2009
+1.1.2011
 
 Legge sul personale
 
@@ -418,7 +418,7 @@ indennità sociali.
 I superstiti sostenuti finanziariamente dalla persona deceduta ricevono
 queste prestazioni per ulteriori tre mesi.
 
-1.7.2009
+1.1.2011
 
 7
 
@@ -493,7 +493,7 @@ e a turni, nonché le ore supplementari vengono compensate con tempo libero o in
 
 8
 
-1.7.2009
+1.1.2011
 
 Legge sul personale
 
@@ -517,8 +517,8 @@ Art. 35
 Durante il servizio militare, civile e di protezione civile obbligatori viene Versamento dello
 durante
 corrisposto l'intero stipendio. Sono fatte salve le disposizioni speciali per stipendio
-il servizio militail servizio attivo e la scuola reclute.
-re, civile e di
+il servizio militare, civile e di
+il servizio attivo e la scuola reclute.
 protezione civile
 2
 In caso di disdetta del rapporto di lavoro può essere pretesa la parziale
@@ -558,7 +558,7 @@ professionale e
 
 non professionale
 
-1.7.2009
+1.1.2011
 
 9
 
@@ -632,7 +632,7 @@ diritto si conforma alla durata dell'anno scolastico e alle esigenze di lavoro.
 I giovani collaboratori hanno diritto a cinque settimane di vacanza
 all'anno fino all'anno civile compreso nel quale essi compiono 20 anni.
 
-1.7.2009
+1.1.2011
 
 Legge sul personale
 
@@ -648,8 +648,8 @@ A partire dal 10° anno di servizio viene concesso un congedo pagato Congedo per
 di
 ogni cinque anni. Questo ammonta per 10, 15 e 20 anni di servizio a due anzianità
 servizio,
-settimane e a partire dal 25° anno di servizio a quattro settimane.
 omaggio, regalo
+settimane e a partire dal 25° anno di servizio a quattro settimane.
 di commiato
 2
 Se per motivi aziendali non è possibile usufruire del congedo, esso può
@@ -690,7 +690,7 @@ muove la salute e la sicurezza dei collaboratori sul posto di lavoro.
 salute e della
 sicurezza
 
-1.7.2009
+1.1.2011
 
 11
 
@@ -766,12 +766,15 @@ Il Governo disciplina la competenza per la liberazione dall'obbligo di
 segretezza, per l'edizione di atti, per la testimonianza dinanzi ai tribunali e
 per l'informazione dei massmedia.
 
-1.7.2009
+1.1.2011
 
 Legge sul personale
 
+170.400
+
 Art. 51
 1
+Ricusa
 I collaboratori devono ricusarsi se
 a) essi stessi;
 b) il coniuge;
@@ -781,11 +784,9 @@ e) o un loro parente e affine fino al quarto grado
 hanno un interesse personale diretto alla pratica.
 2
 In casi motivati l'autorità di assunzione può estendere l'obbligo di ricusa.
-
-170.400
-
-Ricusa
-
+3 1)
+Per il resto, in ambito giudiziario la ricusa si conforma alle
+disposizioni della legge sulla giustizia amministrativa 2).
 Art. 52
 1
 I collaboratori non possono chiedere, accettare o farsi promettere per sé Divieto di
@@ -816,20 +817,22 @@ veicoli a motore privati per trasferte di servizio.
 trasferte di
 servizio
 
-V.
+1) Introduzione giusta numero 2 dell'appendice LOG, FUC 2010, 2598; entrata in
 
-Altre disposizioni
+vigore il 1° gennaio 2011
+2) CSC 370.100
 
-Art. 56
-Il Governo regola la compensazione delle prestazioni in natura, quali Prestazioni in
-natura
-spese di vitto, alloggio e di lavanderia.
-
-1.7.2009
+1.1.2011
 
 13
 
 170.400
+
+Legge sul personale
+
+V.
+Prestazioni in
+natura
 
 Altre cariche
 pubbliche e
@@ -845,14 +848,13 @@ consulenza
 Elaborazione dei
 dati
 
-Commissione del
-personale
-1. Compiti
-
 14
 
-Legge sul personale
+Altre disposizioni
 
+Art. 56
+Il Governo regola la compensazione delle prestazioni in natura, quali
+spese di vitto, alloggio e di lavanderia.
 Art. 57
 1
 I collaboratori possono ricoprire altre cariche pubbliche o esercitare attività accessorie, purché siano compatibili con la loro funzione di servizio e
@@ -889,23 +891,26 @@ Art. 60
 1
 I servizi incaricati dell'attuazione della legge sono autorizzati a elaborare
 i dati personali necessari per il rapporto di lavoro.
-2
-I servizi competenti possono trasmettere dati personali a terzi soltanto se
-esiste una relativa base legale o la persona interessata ha dato il suo consenso scritto alla trasmissione dei dati.
-Art. 61
-1
-La Commissione del personale funge da interlocutrice e organo consultivo del Governo in affari del personale.
-1.7.2009
+
+1.1.2011
 
 Legge sul personale
 
 170.400
 
+2
+I servizi competenti possono trasmettere dati personali a terzi soltanto se
+esiste una relativa base legale o la persona interessata ha dato il suo consenso scritto alla trasmissione dei dati.
+
+Art. 61
+1
+La Commissione del personale funge da interlocutrice e organo consul- Commissione del
+personale
+tivo del Governo in affari del personale.
+1. Compiti
+2
 Ad essa vengono sottoposti importanti affari del personale, quali modifiche della legge sul personale e dell'ordinanza sul personale, nonché la
 determinazione dell'indennità di rincaro.
-
-2
-
 Art. 62
 La Commissione del personale si compone di undici membri e di dieci 2. Composizione
 e nomina
@@ -946,25 +951,28 @@ Se la presente legge o i relativi atti normativi esecutivi non stabiliscono Altr
 Per l'Amminidiversamente, per le decisioni in materia di diritto del personale sono con- 1.
 strazione
 siderate autorità competenti i Dipartimenti o la Cancelleria dello Stato.
-2
-Se l'autorità competente e l'Ufficio del personale e dell'organizzazione
-non giungono ad un accordo, il Governo decide in via definitiva.
 1
 
-Art. 65
-1
-Gli istituti cantonali autonomi e i Tribunali cantonali hanno le stesse 2. Per gli istituti
-autonocompetenze del Governo. Fanno eccezione le disposizioni dell'articolo 4 cantonali
-mi e i Tribunali
-capoverso 2, dell'articolo 20, dell'articolo 29 capoverso 2, dell'articolo 35 cantonali
-
-1.7.2009
+1.1.2011
 
 15
 
 170.400
 
 Legge sul personale
+Se l'autorità competente e l'Ufficio del personale e dell'organizzazione
+non giungono ad un accordo, il Governo decide in via definitiva.
+
+2
+
+2. Per gli istituti
+cantonali autonomi e i Tribunali
+cantonali
+
+Art. 65
+Gli istituti cantonali autonomi e i Tribunali cantonali hanno le stesse
+competenze del Governo. Fanno eccezione le disposizioni dell'articolo 4
+capoverso 2, dell'articolo 20, dell'articolo 29 capoverso 2, dell'articolo 35
 capoverso 4, dell'articolo 36 capoverso 2, dell'articolo 37 capoverso 2 e
 dell'articolo 73 capoverso 2.
 2
@@ -986,6 +994,7 @@ b) la Commissione designata dal Gran Consiglio per i Tribunali cantonali.
 5
 Gli istituti cantonali autonomi possono emanare per i propri collaboratori
 le disposizioni esecutive della presente legge.
+1
 
 2.
 Impugnabilità di
@@ -1012,25 +1021,26 @@ Contro decisioni su ricorso dei Dipartimenti è ammesso il ricorso al Governo so
 Con ricorso al Tribunale amministrativo possono essere impugnate entro
 30 giorni dalla comunicazione scritta:
 a) disdette del rapporto di lavoro dopo il periodo di prova;
-b) riduzioni dello stipendio che superano una mensilità e altre pretese
+
+1.1.2011
+
+Legge sul personale
+
+170.400
+
+b)
+
+riduzioni dello stipendio che superano una mensilità e altre pretese
 pecuniarie;
 c) pretese in base alla legge federale sulla parità dei sessi.
 5
 Per gli istituti cantonali autonomi si applica per analogia la procedura
 concernente l'impugnabilità di decisioni in materia di diritto del personale,
 fatte salve disposizioni particolari contenute nelle leggi sull'organizzazione.
-
-1.7.2009
-
-Legge sul personale
-
-170.400
-
 6
 Le decisioni di un Tribunale cantonale in materia di diritto del personale
 possono essere impugnate entro 30 giorni dalla comunicazione scritta
 dinanzi all'altro Tribunale cantonale, qualora il diritto cantonale del personale preveda l'impugnabilità.
-
 Art. 67
 Se il Tribunale amministrativo giudica ingiustificata una decisione in Decisioni
 materia di diritto del personale secondo l'articolo 66 capoverso 4 lettere a giudiziarie
@@ -1066,6 +1076,18 @@ f) stabilisce i dettagli delle indennità forfettarie, delle indennità fisse e
 delle quote parte delle tasse;
 g) contiene altre disposizioni come sull'obbligo di segretezza, l'edizione
 di atti, la testimonianza dinanzi ai tribunali, l'informazione dei massmedia, l'assistenza giudiziaria, la protezione dei dati e la ricusa.
+
+1.1.2011
+
+17
+
+170.400
+
+Indennità di
+lavoro
+
+Legge sul personale
+
 Art. 70
 1
 Le indennità di lavoro giornaliere ammontano a:
@@ -1079,24 +1101,13 @@ Franchi
 190
 4
 175
-1.7.2009
-
-Indennità di
-lavoro
-
-17
-
-170.400
-
-Legge sul personale
 5
-
 160
+2
 In casi motivati il Governo può aumentare le indennità di cui al capoverso 1 fino al massimo al 50 percento oppure introdurre gradi intermedi.
 In particolari situazioni d'eccezione il Governo può derogare da questi importi.
 3
 Il Governo può adeguare periodicamente al rincaro questi importi.
-2
 
 VIII. Disposizioni finali
 Modifica del
@@ -1110,6 +1121,8 @@ di decisioni in
 materia di diritto
 del personale
 
+18
+
 Art. 71
 Con l'entrata in vigore della presente legge i seguenti atti normativi vengono modificati come segue:
 1. La legge sull'organizzazione dei servizi psichiatrici e dei pensionati
@@ -1122,7 +1135,6 @@ I rapporti di lavoro sono di diritto pubblico e si conformano alla legge
 sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni
 (Legge sul personale, LCPers).
 Art. 12a
-1
 Dinanzi alla Commissione amministrativa possono essere impugnate
 con ricorso amministrativo
 a) decisioni in materia di diritto del personale della presidenza
@@ -1135,20 +1147,19 @@ Direzione, che non sono impugnabili dinanzi alla Commissione
 amministrativa, devono essere impugnate dinanzi alla presidenza della
 Commissione amministrativa.
 3
-Le decisioni in materia di diritto del personale degli altri collaboratori, che non sono impugnabili dinanzi alla Commissione amministrativa, devono essere impugnate in prima istanza dinanzi al Presidente
-della Direzione e in seconda istanza dinanzi alla presidenza della
-Commissione amministrativa.
-2. La legge sulla gestione finanziaria del Cantone dei Grigioni del
-18 giugno 2004 (CSC 710.100)
+Le decisioni in materia di diritto del personale degli altri collaboratori, che non sono impugnabili dinanzi alla Commissione amministra1
 
-18
-
-1.7.2009
+1.1.2011
 
 Legge sul personale
 
 170.400
 
+tiva, devono essere impugnate in prima istanza dinanzi al Presidente
+della Direzione e in seconda istanza dinanzi alla presidenza della
+Commissione amministrativa.
+2. La legge sulla gestione finanziaria del Cantone dei Grigioni del
+18 giugno 2004 (CSC 710.100)
 Art. 20 cpv. 2 lett. h)
 per gli spostamenti di crediti nell'ambito delle spese per il personale
 dell'Amministrazione cantonale, nonché all'interno dei crediti per le
@@ -1183,21 +1194,30 @@ I collaboratori che sono stati nominati in un'autorità prima dell'entrata in
 vigore della presente legge, il cui mandato non è compatibile con l'assunzione presso il Cantone secondo l'articolo 58, possono esercitare il mandato fino allo scadere del periodo di carica.
 1
 
-Art. 73
+1.1.2011
+
+19
+
+170.400
+
 Referendum ed
-La presente legge è soggetta a referendum facoltativo 1).
 entrata in vigore
+
+Legge sul personale
+
+Art. 73
+1
+La presente legge è soggetta a referendum facoltativo 1).
 2
 Il Governo stabilisce l'entrata in vigore 2) della presente legge.
 3
 L'articolo 65 capoverso 5 entra in vigore soltanto se viene approvata la
 revisione parziale dell'articolo 50 della Costituzione cantonale 3).
-1
 
 1) Il termine di referendum è scaduto inutilizzato il 27 dic. 2006
 2) Posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006
 3) La revisione parziale è stata accettata dal Popolo il 24 sett. 2006
 
-1.7.2009
+20
 
-19
+1.1.2011
