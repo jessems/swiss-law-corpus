@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.251"
 title: "Verordnung über den Vollzug des Bundesgesetzes über die Revision der Titel 24-33 des Obligationenrechts"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.251/versions/500/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.251/versions/1295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/846"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Vollzug des Bundesgesetzes über die Revision der Titel 24–33 des Obligationenrechts
 
-Vom 23.07.1937 (Stand 01.01.2009)
+Vom 23.07.1937 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -21,9 +21,7 @@ gestützt auf Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vo
 
 beschliesst:
 
-###### § 1 \*
-
-<sup>1</sup> Wo das revidierte Obligationenrecht einen Entscheid des Richters vorsieht, sind für dessen Zuständigkeit die Bestimmungen des geltenden Zivilprozessrechtes massgebend, insbesondere die Vorschriften über das summarische Verfahren (§§ 289 ff. der Zivilprozessordnung[^3]).
+###### § 1 \* …
 
 ###### § 2
 
@@ -66,6 +64,7 @@ Bd. 2 S. 611
 | 23.07.1937 | 01.07.1937 | Erlass | Erstfassung | Bd. 2 S. 611 |
 | 14.12.1987 | 01.01.1988 | § 1 | totalrevidiert | Bd. 12 S. 511 |
 | 21.05.2008 | 01.01.2009 | § 4 | totalrevidiert | 2008 S. 452 |
+| 23.06.2010 | 01.01.2011 | § 1 | aufgehoben | 2010/5-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -73,8 +72,8 @@ Bd. 2 S. 611
 |---|---|---|---|---|
 | Erlass | 23.07.1937 | 01.07.1937 | Erstfassung | Bd. 2 S. 611 |
 | § 1 | 14.12.1987 | 01.01.1988 | totalrevidiert | Bd. 12 S. 511 |
+| § 1 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-11 |
 | § 4 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 452 |
 
 [^1]: SR 210
 [^2]: SR 220
-[^3]: SAR 221.100
