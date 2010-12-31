@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/111686/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/111693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -60,8 +60,8 @@ erschwert werden würde.
 Art. 2
 Gerichtliche Polizei
 Die gerichtliche Polizei umfasst die Massnahmen zur Verfolgung von Straftaten sowie vorsorgliche
-Massnahmen für eine zweckmässige Strafverfolgung nach den Vorschriften des Gesetzes über das
-Strafverfahren.
+Massnahmen für eine zweckmässige Strafverfolgung nach den Vorschriften der Schweizerischen
+Strafprozessordnung vom 5. Oktober 2007 (StPO [BBl 2007 6977] ) [Fassung vom 27. 10. 2010] .
 Art. 3 [Fassung vom 4. 9. 2008]
 Sicherheitspolizei
 1 Die Sicherheitspolizei umfasst die in Artikel 1 Absatz 1 Buchstaben a, b und c sowie Artikel 1 Absatz 2
@@ -71,8 +71,8 @@ die Fortsetzung von bereits begonnenen Straftaten zu verhindern.
 2 Die Kantonspolizei ist für die Anordnung einer Überwachung des Fernmeldeverkehrs
 
 (Teilnehmeridentifikation und Verkehrsdaten) ausserhalb des Strafverfahrens zuständig, um vermisste
-Personen zu finden. Die richterliche Genehmigung richtet sich nach den Vorschriften des Gesetzes vom
-15. März 1995 über das Strafverfahren (StrV [BSG 321.1]).
+Personen zu finden. Die richterliche Genehmigung richtet sich nach den Vorschriften der StPO [Fassung
+vom 27. 10. 2010].
 Art. 4
 Verkehrspolizei
 Die Verkehrspolizei umfasst Aufgaben im Rahmen der Überwachung, Regelung und kurzfristigen
@@ -441,8 +441,7 @@ polizeilichen Massnahmen und den polizeilichen Zwang, unter Vorbehalt der Regelu
 Gesetz.
 2 Für die Verfolgung von Straftaten sowie für die vorsorglichen Massnahmen einer zweckmässigen
 
-Strafverfolgung gilt das Gesetz über das Strafverfahren, unter Vorbehalt strafprozessualer Bestimmungen
-des Bundesrechts.
+Strafverfolgung gilt die StPO [Fassung vom 27. 10. 2010] .
 Art. 27
 Anhaltung, Identitätsfeststellung
 1 Zur Abwehr einer Gefahr für die öffentliche Sicherheit und Ordnung oder, unter den Voraussetzungen
@@ -458,8 +457,8 @@ Sachen in ihrem Gewahrsam vorzeigen und zu diesem Zweck Fahrzeuge und Behältnis
 werden, wenn ihre Identität an Ort und Stelle nicht sicher oder nur mit erheblichen Schwierigkeiten
 festgestellt werden kann, oder wenn Zweifel an der Richtigkeit ihrer Angaben, an der Echtheit ihrer
 Ausweispapiere oder am rechtmässigen Besitz von Fahrzeugen oder anderen Sachen besteht.
-
 Art. 28
+
 Erkennungsdienstliche Massnahmen
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] darf erkennungsdienstliche Massnahmen ausser in den
 
@@ -548,8 +547,8 @@ Wohnung ein Zivilgericht um Anordnung von Schutzmassnahmen ersucht, verlängert 
 automatisch bis zum Entscheid, längstens aber um 14 Tage. Das Zivilgericht setzt die weggewiesene oder
 fern gehaltene Person sowie die anordnende Polizeibehörde unverzüglich über den Eingang des Gesuchs
 und den anschliessenden Entscheid in Kenntnis.
-
 Art. 30
+
 Ausschreibung
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] schreibt eine Person aus, deren Aufenthaltsort nicht
 
@@ -606,7 +605,7 @@ d
 dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordneten
 Wegweisung, Ausweisung oder Auslieferung erforderlich ist. [Fassung vom 14. 12. 2004]
 
-2 Vorbehalten bleiben die Bestimmungen des Gesetzes über das Strafverfahren sowie
+2 Vorbehalten bleiben die Bestimmungen der StPO [Fassung vom 27. 10. 2010] sowie
 
 Freiheitsentziehungen im Rahmen der Vollzugshilfe (Art. 56).
 Art. 33
@@ -640,8 +639,8 @@ angeordnet worden ist.
 polizeiliche Gewahrsam während längstens sieben Tagen ab Anhaltung als Sicherheitsgewahrsam
 fortgesetzt werden. Die zuständigen Behörden haben unverzüglich alle zur Verfügung stehenden
 Massnahmen zu ergreifen, damit der Freiheitsentzug auf ein Minimum beschränkt werden kann. Das
-Haftgericht oder bei Unmündigen das Jugendgericht kann Ersatzmassnahmen anordnen. [Eingefügt am 14.
-9. 2004]
+Zwangsmassnahmengericht [Fassung vom 27. 10. 2010] kann Ersatzmassnahmen anordnen. [Eingefügt am
+14. 9. 2004]
 
 Art. 35
 4. Richterlicher Entscheid
@@ -652,9 +651,11 @@ Art. 35
 Freiheitsentziehung herbeizuführen.
 2 Vorbehältlich spezialgesetzlicher Regelung gelten für den polizeilichen Gewahrsam und den
 
-anschliessenden Sicherheitsgewahrsam die Verfahrens- und Zuständigkeitsvorschriften der Polizeihaft
-und der Untersuchungshaft nach dem Gesetz über das Strafverfahren. Bei Jugendlichen gilt das
-Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG [BSG 322.1]). [Fassung vom 14. 9 .2004]
+anschliessenden Sicherheitsgewahrsam die Verfahrens- und Zuständigkeitsvorschriften der vorläufigen
+Festnahme und der Untersuchungshaft nach der StPO. Bei Jugendlichen gilt die Schweizerische
+Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO [BBl 2009 1993] ).
+[Fassung vom 27. 10. 2010]
+
 Art. 36
 Durchsuchung von Personen
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann eine Person durchsuchen, wenn
@@ -690,7 +691,7 @@ Gefahr für Leib und Leben unerlässlich ist.
 3 Die Durchsuchung ist in der Regel von einer Person gleichen Geschlechts vorzunehmen.
 4 Vorbehalten bleiben die Bestimmungen über die Durchsuchung und Untersuchung von Personen nach
 
-dem Gesetz über das Strafverfahren.
+der StPO [Fassung vom 27. 10. 2010] .
 Art. 37
 Durchsuchung von Sachen
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann Fahrzeuge und andere Sachen durchsuchen, wenn
@@ -714,10 +715,10 @@ ausübt. Erfolgt die Massnahme in Abwesenheit dieser Person, wird ein Protokoll 
 Art. 38
 Betreten von Grundstücken
 Wenn es zur Erfüllung der polizeilichen Aufgaben notwendig ist, dürfen die Polizeiorgane des Kantons
-
 und der Gemeinden [Fassung vom 11. 3. 2007] private Grundstücke betreten.
 Art. 39
 Betreten und Durchsuchen von Räumlichkeiten
+
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] darf Häuser, Wohnungen und Räumlichkeiten ohne
 
 Einwilligung der berechtigten Person nur betreten und durchsuchen
@@ -799,12 +800,12 @@ Schwierigkeiten verbunden ist.
 
 die Sicherheit von Menschen gefährden. In der Verfügung kann angeordnet werden, dass diese Sachen
 unbrauchbar gemacht oder vernichtet werden.
-
 Art. 43
 4. Herausgabe sichergestellter Sachen oder des Erlöses
 1 Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, sind die Sachen an die Person
 
 herauszugeben, bei der sie sichergestellt worden sind, wenn nicht deren Berechtigung zweifelhaft ist.
+
 2 Im Falle von Artikel 42 Absatz 1 Buchstabe b erfolgt die Herausgabe an die berechtigte Person.
 
 Erheben mehrere Personen Anspruch auf eine herauszugebende Sache oder ist die Berechtigung sonst
@@ -896,10 +897,9 @@ Grundsatz
 1 Das Bearbeiten von Personendaten durch die Polizeiorgane des Kantons und der Gemeinden [Fassung
 
 vom 11. 3. 2007] richtet sich nach den Bestimmungen des Datenschutzgesetzes vom 19. Februar 1986
-(KDSG [BSG 152.04]) [Fassung vom 31. 3. 2008] , soweit das Bundesrecht oder ein Spezialgesetz,
-
-insbesondere das Gesetz über das Strafverfahren, nichts anderes bestimmen.
-2 Für das Verfahren und den Rechtsschutz gilt sinngemäss das Gesetz über das Strafverfahren.
+(KDSG [BSG 152.04]) [Fassung vom 31. 3. 2008] , soweit das Bundesrecht oder ein Spezialgesetz [Fassung
+vom 27. 10. 2010] nichts anderes bestimmen.
+2 Für das Verfahren und den Rechtsschutz gilt sinngemäss die StPO [Fassung vom 27. 10. 2010] .
 3 Sofern die Gesetzgebung nicht etwas anderes bestimmt und eine längere Aufbewahrungsdauer nicht im
 
 Interesse der Betroffenen liegt, sind Daten der Polizeiorgane des Kantons und der Gemeinden [Fassung
@@ -932,11 +932,10 @@ Absatz 3]
 
 Art. 51
 Einsatz von Bild- und Tonaufzeichnungsgeräten bei Massenveranstaltungen
+
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann bei oder im Zusammenhang mit öffentlichen
 
-Veranstaltungen und Kundgebungen Personen oder Personengruppen sowie deren Äusserungen auf Bild-
-
-und Tonträgern aufnehmen, wenn konkrete Anhaltspunkte die Annahme rechtfertigen, es könne zu
+Veranstaltungen und Kundgebungen Personen oder Personengruppen sowie deren Äusserungen auf Bildund Tonträgern aufnehmen, wenn konkrete Anhaltspunkte die Annahme rechtfertigen, es könne zu
 strafbaren Handlungen gegen Menschen oder Sachen kommen.
 2 Der Regierungsrat regelt das Nähere durch Verordnung.
 
@@ -956,7 +955,8 @@ Bildaufzeichnungsgeräte für die Videoüberwachung einsetzen, sofern ein erhöh
 besteht und soweit dies zum Schutz der Gebäude und ihrer Benutzerinnen und Benutzer erforderlich ist.
 2 Die Rechte der Inhaberinnen und Inhaber des Hausrechts werden von den Direktionen, der
 
-Staatskanzlei, den obersten Gerichtsbehörden und der Generalprokuratur wahrgenommen.
+Staatskanzlei, den obersten Gerichtsbehörden und der Generalstaatsanwaltschaft [Fassung vom 27. 10.
+2010] wahrgenommen.
 3 Unter den Voraussetzungen gemäss Absatz 1 können die Gemeinden ihre öffentlichen und allgemein
 
 zugänglichen Gebäude schützen. Sie regeln die Zuständigkeiten.
@@ -992,11 +992,12 @@ unbearbeitet zu vernichten.
 
 abzuklärenden Tat in keinem Zusammenhang stehen, werden die entsprechenden Bildaufzeichnungen
 ebenfalls ausgewertet.
-4 Nach der Auswertung unterliegen die Bildaufzeichnungen den Bestimmungen des StrV.
+4 Nach der Auswertung unterliegen die Bildaufzeichnungen den Bestimmungen der StPO [Fassung vom
+
+27. 10. 2010].
 
 Art. 51f [Eingefügt am 4. 9. 2008]
 6. Verordnung
-
 Der Regierungsrat regelt das Nähere durch Verordnung. Insbesondere regelt er
 a
 
@@ -1108,6 +1109,7 @@ die Kontrollverfahren.
 
 Art. 53
 Datenbearbeitungssysteme einer Polizeibehörde des Bundes
+
 1 Sieht der Bund den Anschluss kantonaler Stellen an ein Datenbearbeitungssystem einer Polizeibehörde
 
 des Bundes vor, so bezeichnet der Regierungsrat die zum Abruf und zur Eingabe berechtigten
@@ -1180,6 +1182,7 @@ Art. 56
 auf Gesuch Vollzugshilfe, wenn die Ausübung polizeilicher Massnahmen oder die Anwendung
 unmittelbaren Zwangs gesetzlich vorgesehen oder für die Erfüllung der Aufgaben der ersuchenden
 Behörde erforderlich sind.
+
 2 Die Rechtmässigkeit der Massnahme, die in Vollzugshilfe verwirklicht werden soll, richtet sich nach dem
 
 Recht der ersuchenden Behörde, die Durchführung der Massnahme nach dem für die Polizeibehörden
@@ -1187,7 +1190,6 @@ geltenden Recht.
 3 Gesuche um Vollzugshilfe sind schriftlich zu stellen. Sie haben den Zweck und die Rechtsgrundlage der
 
 Massnahme anzugeben.
-
 4 In dringenden Fällen kann das Gesuch formlos gestellt werden. Es ist jedoch auf Verlangen
 
 unverzüglich schriftlich zu bestätigen.
@@ -1245,11 +1247,11 @@ vorsieht.
 Sportveranstaltungen, welche einen aufwendigen Ordnungsdienst oder Polizeischutz erfordern, kann von
 den Veranstaltern eine Gebühr erhoben werden. Die Höhe der Abgabe richtet sich nach den zusätzlichen
 Kosten, nach dem Zweck der betreffenden Grossveranstaltung und dem Mass des öffentlichen Interesses
+
 an deren Durchführung. Das Nähere regeln die Gemeinden und, soweit die Kantonspolizei betreffend, der
 Regierungsrat durch Verordnung.
 10. Pflichten Privater
 Art. 62
-
 1 Privatdetektive und Private, die gewerbsmässig Personen schützen oder Grundstücke, Gebäude,
 
 gefährliche Güter und Werttransporte bewachen, sind verpflichtet,
@@ -1310,11 +1312,11 @@ Im Namen des Grossen Rates
 Der Präsident: Kaufmann
 Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 2032 vom 3. September 1997:
+
 Inkraftsetzung auf den 1. Januar 1998
 Anhang
 8.6.1997 G
 BAG 97–135, in Kraft am 1. 1. 1998
-
 Änderungen
 11.6.2001 G
 über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
@@ -1379,6 +1381,7 @@ vereinbarendes Datum, spätestens 1. Januar 2011.
 
 6. Der Regierungsrat kann in begründeten Fällen die Termine gemäss Ziffer 5 von den einzelnen
 Gemeinden auf den Kanton um maximal ein Jahr verschieben.
+
 7. Der Regierungsrat wird ermächtigt, den Gerichtspolizeivertrag zwischen dem Kanton und der
 Gemeinde Bern entsprechend zu verlängern, wenn der Übergang der Einsatzverantwortung von
 der Stadt Bern auf den Kanton gemäss Ziffer 6 verschoben werden muss.
@@ -1387,7 +1390,6 @@ gemäss Ziffer 5 erst ab dem jeweiligen Zeitpunkt des Übergangs der Einsatzvera
 dahin erfüllen diese Gemeinden die Aufgaben nach diesem Gesetz gemäss bestehender
 Kompetenzordnung.
 31.3.2008 G
-
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 4.9.2008 G
 BAG 09–24, in Kraft am 1. 7. 2009
@@ -1397,3 +1399,5 @@ dieser Änderung angebracht sind, müssen umgehend ausser Betrieb genommen werde
 2. Der Einsatz bereits angebrachter Bildübermittlungs- und Bildaufzeichnungsgeräte an Orten
 gemäss Artikel 51b ist innert drei Monaten nach Inkrafttreten dieser Änderung nachträglich zu
 verfügen und mit einer Rechtsmittelbelehrung zu veröffentlichen.
+27.10.2010 V
+BAG 10–109, in Kraft am 1. 1. 2011
