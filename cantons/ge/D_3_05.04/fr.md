@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/177264/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -291,43 +291,43 @@ verser à d’autres communes, où ils réalisent un revenu ou ont de la fortune
 total des impôts personnes physiques qu’elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(219) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2010 :
+Art. 11C(224) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2011 :
 1. Aire-la-Ville
 
 80% 24. Gy
 
-61%
+80%
 
 2. Anières
 
 20% 25. Hermance
 
-63%
+58%
 
 3. Avully
 
 80% 26. Jussy
 
-72%
+67%
 
 4. Avusy
 
 80% 27. Laconnex
 
-77%
+75%
 
 5. Bardonnex
 
-74% 28. Lancy
+73% 28. Lancy
 
-62%
+60%
 
 6. Bellevue
 
-65% 29. Meinier
+61% 29. Meinier
 
-60%
+57%
 
 7. Bernex
 
@@ -337,39 +337,39 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 8. Carouge
 
-27% 31. Onex
+26% 31. Onex
 
 80%
 
 9. Cartigny
 
-53% 32. Perly-Certoux
+56% 32. Perly-Certoux
 
-62%
+60%
 
 10. Céligny
 
 20% 33. Plan-les-Ouates
 
-29%
+28%
 
 11. Chancy
 
-80% 34. Pregny-Chambésy 21%
+80% 34. Pregny-Chambésy 20%
 
 12. Chêne-Bougeries 26% 35. Presinge
 
-28%
+42%
 
 13. Chêne-Bourg
 
 73% 36. Puplinge
 
-71%
+74%
 
 14. Choulex
 
-58% 37. Russin
+56% 37. Russin
 
 80%
 
@@ -387,23 +387,23 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 40. Thônex
 
-62%
+63%
 
 18. Confignon
 
-80% 41. Troinex
+79% 41. Troinex
 
-38%
+33%
 
 19. Corsier
 
-26% 42. Vandoeuvres
+27% 42. Vandœuvres
 
 20%
 
 20. Dardagny
 
-72% 43. Vernier
+69% 43. Vernier
 
 80%
 
@@ -417,12 +417,12 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 45. Veyrier
 
-49%
+44%
 
-23. Grand-Saconnex 42%
+23. Grand-Saconnex 43%
 
-Art. 12(219) Péréquation centimes additionnels 2010
-Le nombre de centimes additionnels à percevoir en 2010 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(224) Péréquation centimes additionnels 2011
+Le nombre de centimes additionnels à percevoir en 2011 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
@@ -460,19 +460,13 @@ b) s/chiffre d’affaires
 
 6. (213)
 7. Appareils et fournitures médicales
-
-0,7(213)
-
 8. Architectes et géomètres
-
-2,3(221)
-
 9. Armuriers, articles de chasse et de pêche
-
-0,4(221)
-
 10. Artistes, journalistes, écrivains
 
+0,7(213)
+2,3(221)
+0,4(221)
 0,7(221)
 
 11. Assurances
@@ -508,11 +502,9 @@ b) s/commissions et autres produits
 6,0(213)
 
 16. Bars, dancings et discothèques
-
-1,1(221)
-
 17. Bateaux, matériel lacustre et chantiers navals
 
+1,1(221)
 0,6(203)
 
 18. (221)
@@ -537,15 +529,11 @@ a) de personnel fixe et temporaire
 
 b) (207)
 c) gain sur transfert de personnes physiques
-
-5,5(197)
-
 28. Bureaux de change
-
-4,0(210)
-
 29. Cafés, restaurants
 
+5,5(197)
+4,0(210)
 0,6(221)
 
 30. (213)
@@ -575,62 +563,44 @@ c) ambulances
 35. (108)
 36. (108)
 37. Chauffage et climatisation
-
-0,5(221)
-
 38. Chaussures, maroquinerie, sellerie (réparation et vente)
 
+0,5(221)
 1,2(221)
 
 39. Chenils, pensions pour animaux, zoos
-
-1,2(221)
-
 40. Laboratoires d’analyses
 
+1,2(221)
 1,6(221)
 
 41. (124)
 42. Cinémas
-
-1,9(221)
-
 43. Cliniques
-
-1,8(221)
-
 44. Combustibles solides et liquides, esssence (détail)
 
+1,9(221)
+1,8(221)
 0,1(221)
 
 45. (213)
 46. Comptables et fiduciaires
-
-2,0(197)
-
 47. Commissaires-priseurs
 
+2,0(197)
 4,8(221)
 
 48. (108)
 49. Coutelleries, articles de ménage
-
-0,3(207)
-
 50. Couvreurs
-
-0,4(221)
-
 51. Cuirs et peaux (fabrication d’articles et vente en gros)
-
-0,4(221)
-
 52. Cycles et motos
-
-0,3(221)
-
 53. Dactylographie, multicopies, traductions et bureaux d’adresses
 
+0,3(207)
+0,4(221)
+0,4(221)
+0,3(221)
 1,2(221)
 
 54. (108)
@@ -647,16 +617,12 @@ c) ambulances
 
 60. (108)
 61. Ecoles privées
-
-0,8(221)
-
 62. Editions, livres, journaux (fabrication et vente)
-
-0,5(221)
-
 63. Electricité
 a) installation et détail, appareils électroménagers
 
+0,8(221)
+0,5(221)
 0,7(221)
 
 b) fabrication et gros
@@ -670,12 +636,10 @@ c) centrales de production
 64. Entrepreneurs
 a) génie civil, maçonnerie, carrelage, gypserie-peinture
 b) entreprise générale
+65. Entreprises de garde et de police
 
 0,5(221)
 0,2(221)
-
-65. Entreprises de garde et de police
-
 0,5(221)
 
 66. Produits alimentaires
@@ -691,20 +655,14 @@ b) vente en gros
 68. Ferblanterie et installations sanitaires
 a) détail et installation
 b) gros
+69. Films (producteurs et distributeurs)
+70. Fleuristes (fleurs naturelles et artificielles)
+71. Fourrures
 
 0,5(221)
 1,6(213)
-
-69. Films (producteurs et distributeurs)
-
 1,4(221)
-
-70. Fleuristes (fleurs naturelles et artificielles)
-
 0,4(221)
-
-71. Fourrures
-
 0,5(221)
 
 72. (213)
@@ -713,26 +671,19 @@ b) gros
 75. (108)
 76. Habillement
 a) détail
-
-2,1(221)
-
 b) fabrication et gros
 
+2,1(221)
 0,7(221)
 
+77. (221)
 78. Horlogerie, bijouterie, orfèvrerie (détail)
-
-1,2(221)
-
 79. Horlogerie, bijouterie, orfèvrerie (fabrication et gros)
-
-1,7(221)
-
 80. Horticulteurs, jardiniers-paysagistes, pépiniéristes
 
+1,2(221)
+1,7(221)
 0,3(221)
-
-77. (221)
 
 81. Hôtels
 
@@ -742,275 +693,183 @@ b) fabrication et gros
 83. (213)
 84. (133)
 85. Imprimerie, arts graphiques et divers
-
-0,6(221)
-
 86. Industries métallurgiques
-
-1,0(201)
-
 87. Ingénieurs, agents de brevets, bureaux techniques et géologues
 
-0,9(216)
+0,6(221)
+0,6(225)
+1,0(225)
 
 88. (114)
-89. Instituts d’éducation physique, saunas
-
-1,7(216)
-
+89. Instituts d’éducation physique, fitness
 90. Jeux automatiques, salons de jeux
-
-1,4(205)
-
 91. Jouets, articles de bazars
 
-0,8(186)
+2,7(225)
+0,7(225)
+1,0(225)
 
 92. (213)
-93. Location mobilière et de matériel de transport
-
-3,5(210)
-
-94. Machines de bureaux (vente et entretien)
-
-0,7(210)
-
+93. Location de matériels divers
+94. Matériels de bureau et informatique (vente, location et entretien)
 95. Magasins d’assortiments et grands magasins
-
-1,0(186)
-
 96. Marbriers, tailleurs de pierre
-
-1,2(210)
-
-97. Matériel informatique et prestation de services en matière informatique
-a) vente, location de matériel
-
-1,0(205)
-
-b) conseil, analyse et programmation
-
-1,0(205)
-
+97. Prestations de services en matière informatique (conseil, analyse et programmation)
 98. Matériaux de construction (fabriques et vente en gros)
-
-0,9(210)
-
 99. Techniciens-dentistes, prothèses dentaires
-
-3,0(186)
-
 100. Médecins et professions assimilées
-
-6,0(180)
-
 101. Meubles (fabrication et vente)
-
-1,1(210)
-
 102. Meubles et objets d’occasion, entreprises de récupération
-
-1,5(210)
-
 103. Minoteries
-
-0,8(205)
-
-104. Musique (instruments, partitions, accordage et studio d’enregistrement)
+104. Musique (magasins spécialisés et production)
 105. Nettoyage, imprégnation de sols et désinfection
 
-1,0(216)
-1,0(216)
+1,8(225)
+0,5(225)
+0,7(225)
+0,6(225)
+1,2(225)
+0,8(225)
+2,0(225)
+5,8(225)
+0,7(225)
+0,8(225)
+0,8(205)
+1,0(225)
+0,7(225)
 
 106. (108)
-107. (213)
+107. Casinos
 108. Antiquaires, galeries de tableaux et d’objets d’art
 
+6,0(225)
 0,5(216)
 
 109. (213)
 110. Vente d’animaux et produits y relatifs
-
-0,6(221)
-
 111. Opticiens, acousticiens
-
-1,7(210)
-
 112. Optique (fabriques et commerce de gros)
-
-1,7(180)
-
 113. Outillage, fournitures industrielles et peintures, quincailleries
-
-1,0(210)
-
 114. Papeteries
-
-0,6(186)
-
 115. Papiers et cartonnage (fabriques et commerce de gros)
 
-0,6(210)
+0,3(225)
+1,3(225)
+1,4(225)
+0,8(225)
+0,6(186)
+0,9(225)
 
 116. (114)
-117. Parfums, produits cosmétiques et d’hygiène corporelle
+117. Parfums, produits cosmétiques et d’hygiène corporelle (vente au détail)
 
-1,7(213)
+0,3(225)
 
 118. (108)
 119. Peintres en lettres et étalagistes
-
-1,2(210)
-
 120. Pensions et campings
 
-0,7(210)
+1,0(225)
+0,4(225)
 
 121. (114)
 122. Pharmacies
 
-1,0(216)
+0,5(225)
 
-123. Photographie
-a) appareils et fournitures (détail et gros)
+123. (225)
+124. Photographes et laboratoires de développement
+125. Pierres précieuses, pierres artificielles et industrielles (en gros)
+126. (225)
 
-0,2(210)
-
-b) laboratoires de développement
-
-3,0(210)
-
-c) (186)
-124. Photographie d’art et industrielle, reporters-photographes
-
-1,4(210)
-
-125. Pierres précieuses en gros
-
-0,5(210)
-
-126. Pierres artificielles et industrielles
-
-1,0(210)
+1,7(225)
+0,4(225)
 
 127. (213)
 128. Pompes funèbres
 
-1,8(205)
+0,9(225)
 
 129. (213)
 130. (213)
-131. Produits chimiques, médicaments, droguerie
-a) importation et grossistes
-b) fabriques
-132. Produits pétroliers
-a) importateurs et grossistes
-b) réseau de distribution, pipelines
+131. Parfums, produits chimiques et de droguerie, médicaments (fabrication et grossistes)
+132. Produits pétroliers : importateurs, grossistes et réseaux de distribution
 
-1,7(210)
-1,7(186)
-0,5(205)
-4,6(205)
+1,7(225)
+0,3(225)
 
 133. (133)
 134. Professions paramédicales
 a) physiothérapeutes
 
-3,8(186)
+3,4(225)
 
 b) autres
 
-3,5(186)
+2,1(225)
 
 135. Psychologues et professions assimilées
-
-4,7(210)
-
 136. Publicité
-a) entreprises de publicité et d’affichage s/honoraires
-
-2,0(205)
-
+a) agences de publicité, communication et conception
 b) entreprises de publicité et d’affichage s/chiffre d’affaires
 
+5,0(225)
+1,5(225)
 1,2(205)
 
-c) dessinateurs, graphistes, maquettistes
-
-1,6(205)
-
+c) (225)
 137. (114)
 138. Appareils et supports audio et visuels
-
-0,9(216)
-
 139. Ramoneurs
-
-5,6(216)
-
 140. Régies et agences immobilières (s/commissions de régie et honoraires)
 
-1,9(216)
+0,5(225)
+4,1(225)
+1,1(225)
 
 141. (108)
 142. (114)
 143. Renseignements, conseils commerciaux
 et autres services
-
-1,6(216)
-
 144. Achats et ventes à l’étranger
-
-0,3(216)
-
 145. Sables et graviers (en gros)
-
-1,7(216)
-
-146. Salons de coiffure et instituts de beauté
-
-1,0(216)
-
+146. Salons de coiffure, instituts de beauté et de bien-être
 147. Serrureries et constructions métalliques
-
-1,2(216)
-
 148. Sociétés d’exploitation de brevets ou de licences (s/royalties encaissées)
 
-1,3(205)
+1,6(216)
+0,2(225)
+1,5(225)
+0,5(225)
+0,6(225)
+2,6(225)
 
 149. (155)
 150.
 
 a) sociétés de service, bureaux de liaison
-
-3,0(216)
-
 b) société de base
-
-2,0(180)
 
 151. Sport (articles de sport)
 
-0,5(216)
+3,0(216)
+2,0(180)
+0,4(225)
 
 152. (114)
 153. Tabac (grossistes et manufactures)
 154. Kiosques, tabacs-journaux
 155. Tapissiers, décorateurs d’intérieur, pose de papiers peints, de moquettes et de revêtements de sols
-
-0,8(210)
-0,8(210)
-0,7(216)
-
 156. Tapis
 
-2,2(201)
+0,5(225)
+0,6(225)
+0,7(216)
+2,9(225)
 
-157. Téléphonie fixe et mobile
+157. Téléphonie : fixe, mobile et connexion Internet
 
-4,5(186)
+3,0(225)
 
 158. (124)
 159. Organisation de spectacles et manifestations
@@ -1018,42 +877,27 @@ a) s/chiffre d’affaires
 b) s/commissions et honoraires
 160. Timbres-poste et monnaies
 
-1,2(205)
-1,2(205)
-0,2(205)
+0,6(225)
+1,1(225)
+0,4(225)
 
 161. (108)
 162. Transports aériens
-
-0,1(205)
-
-163. Transports internationaux
-a) transitaires et déclarants en douane
-
-0,5(205)
-
-b) affrètement de navires
-
-0,6(205)
-
-c) transporteurs divers
-
-0,8(205)
-
+163. Transports internationaux, transitaires et déclarants en douane
 164. Travaux du bois (menuiserie, charpenterie, ébénisterie)
-
-0,8(216)
-
 165. Treillageurs, stores et clôtures
 
-1,0(216)
+0,2(225)
+0,9(225)
+0,6(225)
+0,7(225)
 
 166. (108)
 167. (114)
 168. (213)
 169. Vitrerie, miroiterie et encadrements
 
-1,4(216)
+0,7(225)
 
 2 Sur la part du chiffre des affaires constituée par des commissions, le coefficient est uniformément de 4,5‰ sous réserve d’un taux différent fixé pour un groupe professionnel
 particulier.(108)
@@ -1106,7 +950,7 @@ indigents, sont exemptées de la taxe personnelle conformément à l’article 3
 Art. 27 Chômeurs
 1 Les contribuables qui ont chômé plus de six mois dans une année et qui n’ont pas d’autres ressources que leur salaire et les allocations diverses de chômage ou de crise peuvent
 demander l’exonération de la taxe personnelle pour ladite année.
-2 Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances (166) dans les 30 jours qui suivent la fin de la période de six mois de
+2 Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances (166) dans les 30 jours qui suivent la fin de la période de 6 mois de
 chômage.
 3 La présente disposition ne dispense pas les contribuables, au bénéfice d’un permis de séjour, qui sont en cours de période de chômage inférieure à six mois, de l’obligation de payer
 la taxe personnelle lors du renouvellement du permis.
@@ -1121,7 +965,6 @@ Art. 28(211) Date de paiement de l'impôt
 2 La marque acquise pour l'année précédente est valable jusqu'à cette date.
 3 Dans le courant de décembre, les possesseurs de chiens sont informés, par un avis publié dans la Feuille d'avis officielle et un avis affiché dans tout le canton, de l'époque de
 paiement de l'impôt, du délai dans lequel il doit être effectué, et du lieu où doit s'opérer le retrait des marques numérotées.
-
 Art. 28A(211) Remboursement de l'impôt
 1 Le remboursement d'une marque rendue dans le courant de l'exercice peut être obtenu au lieu où la marque a été retirée.
 2 Le requérant doit produire une pièce de légitimation de la personne au nom de laquelle la marque a été établie.
@@ -1130,6 +973,7 @@ Art. 29(211) Remplacement des marques disparues
 1 Seul le département des finances remplace les marques disparues.
 2 Les frais d'annulation de la marque, dont la publication dans la Feuille d'avis officielle, sont fixés à 15 F.
 Art. 29A(211) Identification du chien
+
 Tout chien doit être porteur, pour être identifié, outre de la puce électronique prévue par la loi, d'une médaille avec le nom, l’adresse et le numéro de téléphone de son propriétaire.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
@@ -1194,9 +1038,8 @@ suivante : 1 kW = 1,36 CV. Lorsque la puissance en kW n’est pas connue, la pui
 contrôle.(136)
 2 L’imposition d’un bateau à moteur qui peut être muni de plusieurs moteurs de puissances différentes est calculée sur la base du moteur qui a le plus de puissance.
 3 L’imposition d’un bateau à moteur équipé de plusieurs moteurs fonctionnant simultanément est calculée en additionnant la puissance de chaque moteur.
-4 La surface vélique déterminante est calculée conformément à l’annexe 12 de l’ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978. (218)
+4 La surface vélique déterminante est calculée conformément à l’annexe 12 de l’ordonnance fédérale sur la navigation dans les eaux suisses, du 8 novembre 1978. (218)
 5 Le poids déterminant est celui du bateau entièrement équipé et prêt à naviguer, muni des accessoires usuels.
-
 6 Lorsqu’un bateau peut être imposé selon plusieurs barèmes différents, le barème applicable est celui qui, dans le cas particulier, permet la perception de l’impôt annuel le plus élevé.
 Art. 43(193) Non-paiement de l’impôt
 1 Le supplément pour frais de rappel d’impôt s’élève à 10 F par bordereau.
@@ -1254,19 +1097,16 @@ RSG
 Intitulé
 
 Date
-d'adoption
-
 Entrée en
-vigueur
+d'adoption vigueur
 
 D 3 05.04
 
 R d’application de diverses dispositions de la loi générale sur les contributions publiques
 
-30.12.1958
+30.12.1958 01.04.1959
 
-01.04.1959
-
+Modifications :
 1. n.t. : 12
 2. n.t. : chap. III de la quatrième partie
 (30-39)
@@ -1322,125 +1162,11 @@ a. : 12A/13
 47. n.t. : 11B-11C
 48. n.t. : 5
 49. n. : chap. IIA de la première partie, 5A
-50. n.t. : 12A/1 (n° : 3, 8, 12, 17, 34, 50, 53-54, 62, 73, 77, 91-94, 106, 113-115, 117, 120, 122-125, 129, 131, 137, 141-142, 147, 152-155, 158, 161, 163, 165-166,
-168-169)
+50. n.t. : 12A/1 (n° : 3, 8, 12, 17, 34, 50, 53-54, 62, 73, 77, 91-94, 106, 113-115, 117, 120, 122-125, 129, 131, 137, 141-142, 147, 152-155, 158, 161, 163, 165-166, 168-169)
 51. n. : 6A
 
-03.05.1960
-23.12.1960
-
-08.05.1960
-01.01.1961
-
-16.03.1962
-13.11.1962
-19.03.1963
-19.03.1963
-17.01.1964
-28.02.1964
-10.04.1964
-10.04.1964
-16.06.1964
-29.01.1965
-16.03.1965
-02.07.1965
-14.09.1965
-17.12.1965
-16.12.1966
-
-01.01.1962
-01.01.1963
-24.03.1963
-24.03.1963
-26.01.1964
-06.03.1964
-01.04.1959
-01.01.1964
-19.06.1964
-03.02.1965
-21.03.1965
-01.01.1965
-01.01.1966
-23.12.1965
-01.01.1967
-
-27.01.1967
-26.01.1968
-24.07.1968
-17.12.1968
-14.03.1969
-01.04.1969
-22.04.1969
-
-01.01.1967
-01.01.1968
-01.01.1968
-24.12.1968
-20.03.1969
-10.04.1969
-29.04.1969
-
-05.12.1969
-12.12.1969
-
-01.01.1970
-01.01.1970
-
-16.01.1970
-23.06.1970
-09.10.1970
-17.11.1970
-23.02.1971
-01.06.1971
-18.08.1971
-16.11.1971
-
-01.01.1970
-04.07.1970
-01.01.1971
-01.01.1971
-01.01.1971
-21.06.1971
-26.08.1971
-23.11.1971
-
-08.12.1971
-08.12.1971
-22.12.1971
-08.03.1972
-08.11.1972
-29.11.1972
-25.07.1973
-03.04.1974
-10.04.1974
-17.07.1974
-25.09.1974
-02.12.1974
-02.12.1974
-09.12.1974
-08.01.1975
-09.04.1975
-
-01.01.1972
-01.01.1972
-01.01.1972
-16.03.1972
-01.01.1973
-01.01.1973
-02.08.1973
-01.01.1972
-01.01.1974
-01.01.1974
-01.01.1975
-01.01.1975
-01.01.1975
-01.01.1975
-01.01.1975
-01.01.1975
-
-02.06.1975
-
-12.06.1975
+03.05.1960 08.05.1960
+23.12.1960 01.01.1961
 
 52. n.t. : 11B-11C
 53. n.t. : 12A/1 (n° : 74, 86, 89, 134)
@@ -1470,58 +1196,84 @@ a. : chap. IIA de la première partie
 70. n. : 25A/2-4; a. : 25C
 71. a. : chap. V de la première partie, 11
 72. n.t. : 11B-11C
-
-15.09.1975
-29.09.1975
-29.10.1975
-01.12.1975
-22.12.1975
-14.07.1976
-04.10.1976
-10.11.1976
-22.12.1976
-19.10.1977
-23.11.1977
-23.11.1977
-31.05.1978
-
-01.01.1976
-01.01.1976
-06.11.1975
-01.01.1976
-01.01.1976
-22.07.1976
-01.01.1977
-01.01.1977
-01.01.1977
-01.01.1978
-01.01.1978
-01.01.1978
-01.01.1979
-
-13.09.1978
-25.10.1978
-22.11.1978
-07.02.1979
-23.05.1979
-
-01.01.1979
-01.01.1979
-01.01.1979
-01.01.1979
-01.01.1979
-
-04.07.1979
-08.08.1979
-05.09.1979
-
-12.07.1979
-18.08.1979
-01.01.1980
-
-Modifications :
-
 73. n.t. : 5A
+
+15.09.1975 01.01.1976
+29.09.1975 01.01.1976
+29.10.1975 06.11.1975
+01.12.1975 01.01.1976
+22.12.1975 01.01.1976
+14.07.1976 22.07.1976
+04.10.1976 01.01.1977
+10.11.1976 01.01.1977
+22.12.1976 01.01.1977
+19.10.1977 01.01.1978
+23.11.1977 01.01.1978
+23.11.1977 01.01.1978
+31.05.1978 01.01.1979
+
+16.03.1962 01.01.1962
+13.11.1962 01.01.1963
+19.03.1963 24.03.1963
+19.03.1963 24.03.1963
+17.01.1964 26.01.1964
+28.02.1964 06.03.1964
+10.04.1964 01.04.1959
+10.04.1964 01.01.1964
+16.06.1964 19.06.1964
+29.01.1965 03.02.1965
+16.03.1965 21.03.1965
+02.07.1965 01.01.1965
+14.09.1965 01.01.1966
+17.12.1965 23.12.1965
+16.12.1966 01.01.1967
+27.01.1967 01.01.1967
+26.01.1968 01.01.1968
+24.07.1968 01.01.1968
+17.12.1968 24.12.1968
+14.03.1969 20.03.1969
+01.04.1969 10.04.1969
+22.04.1969 29.04.1969
+05.12.1969 01.01.1970
+12.12.1969 01.01.1970
+
+16.01.1970 01.01.1970
+23.06.1970 04.07.1970
+09.10.1970 01.01.1971
+17.11.1970 01.01.1971
+23.02.1971 01.01.1971
+01.06.1971 21.06.1971
+18.08.1971 26.08.1971
+16.11.1971 23.11.1971
+08.12.1971 01.01.1972
+08.12.1971 01.01.1972
+22.12.1971 01.01.1972
+08.03.1972 16.03.1972
+08.11.1972 01.01.1973
+29.11.1972 01.01.1973
+25.07.1973 02.08.1973
+03.04.1974 01.01.1972
+10.04.1974 01.01.1974
+17.07.1974 01.01.1974
+25.09.1974 01.01.1975
+02.12.1974 01.01.1975
+02.12.1974 01.01.1975
+09.12.1974 01.01.1975
+08.01.1975 01.01.1975
+09.04.1975 01.01.1975
+02.06.1975 12.06.1975
+
+13.09.1978 01.01.1979
+25.10.1978 01.01.1979
+22.11.1978 01.01.1979
+07.02.1979 01.01.1979
+23.05.1979 01.01.1979
+
+04.07.1979 12.07.1979
+08.08.1979 18.08.1979
+05.09.1979 01.01.1980
+21.11.1979 01.01.1980
+
 74. n.t. : 1/2
 75. n.t. : 11B-11C
 76. n.t. : 2/2-3
@@ -1569,100 +1321,28 @@ a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60, 63c, 74-75, 77, 97, 106, 118, 141, 1
 110. n. : 5C
 111. n.t. : 5A
 
-21.11.1979
-03.12.1979
-27.08.1980
-22.10.1980
-12.11.1980
-02.09.1981
-28.10.1981
-18.11.1981
-30.06.1982
-30.06.1982
-20.10.1982
-20.10.1982
-24.11.1982
-24.11.1982
-01.12.1982
-26.01.1983
-08.06.1983
-17.08.1983
-
-01.01.1980
-01.01.1980
-01.01.1981
-01.01.1981
-01.01.1981
-01.01.1982
-01.01.1982
-01.01.1982
-08.07.1982
-10.07.1982
-01.01.1983
-01.01.1983
-01.01.1983
-01.01.1983
-01.01.1983
-01.01.1983
-01.01.1984
-25.08.1983
-
-12.10.1983
-02.11.1983
-02.11.1983
-
-01.01.1984
-01.01.1984
-01.01.1984
-
-28.11.1983
-08.02.1984
-01.10.1984
-10.10.1984
-10.10.1984
-10.10.1984
-10.12.1984
-10.04.1985
-
-01.01.1984
-16.02.1984
-01.01.1985
-01.01.1985
-01.01.1985
-01.01.1985
-01.01.1985
-01.01.1985
-
-03.07.1985
-04.09.1985
-09.10.1985
-
-01.01.1985
-01.01.1986
-01.01.1986
-
-16.10.1985
-06.11.1985
-22.01.1986
-22.01.1986
-
-01.01.1986
-01.01.1986
-01.01.1985
-01.01.1986
-
-21.05.1986
-09.07.1986
-06.10.1986
-
-01.01.1986
-17.07.1986
-01.01.1987
+03.12.1979 01.01.1980
+27.08.1980 01.01.1981
+22.10.1980 01.01.1981
+12.11.1980 01.01.1981
+02.09.1981 01.01.1982
+28.10.1981 01.01.1982
+18.11.1981 01.01.1982
+30.06.1982 08.07.1982
+30.06.1982 10.07.1982
+20.10.1982 01.01.1983
+20.10.1982 01.01.1983
+24.11.1982 01.01.1983
+24.11.1982 01.01.1983
+01.12.1982 01.01.1983
+26.01.1983 01.01.1983
+08.06.1983 01.01.1984
+17.08.1983 25.08.1983
 
 112. n. : 9E; n.t. : 9D
 113. n.t. : 2/2
 114. n. : 12A/1 (n° : 49, 97);
-n.t. : 12A/1 (n° : 44, 63, 89-91, 93-94, 96, 98-100, 103-104, 109, 112-113, 115, 117, 119-120, 122-123, 126, 129-132, 135, 139, 145-147, 151, 153, 155-156, 165, 168169);
+n.t. : 12A/1 (n° : 44, 63, 89-91, 93-94, 96, 98-100, 103-104, 109, 112-113, 115, 117, 119-120, 122-123, 126, 129-132, 135, 139, 145-147, 151, 153, 155-156, 165, 168-169);
 a. : 12A/1 (n° : 57, 88, 116, 121, 137, 142, 152, 154, 167)
 115. n. : (d. : 9B/4-7 >> 9B/5-8) 9B/4
 116. n.t. : 1, 2/1, 2/3-4, 3, 4A-4B; a. : 2/5
@@ -1706,95 +1386,75 @@ a. : 12A/1 (n° : 19, 21)
 144. n.t. : 11
 145. n.t. : 2/2
 146. n.t. : 5A
-
-05.11.1986
-05.11.1986
-08.12.1986
-
-13.11.1986
-01.01.1987
-01.01.1987
-
-14.01.1987
-04.02.1987
-04.02.1987
-11.02.1987
-11.02.1987
-11.02.1987
-09.09.1987
-28.09.1987
-25.11.1987
-07.12.1987
-
-22.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-19.02.1987
-01.03.1987
-01.01.1988
-08.10.1987
-01.01.1988
-01.01.1988
-
-06.01.1988
-
-01.01.1988
-
-29.02.1988
-14.03.1988
-
-01.01.1988
-24.03.1988
-
-06.07.1988
-07.09.1988
-26.09.1988
-26.10.1988
-12.12.1988
-12.12.1988
-
-21.07.1988
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-
-21.12.1988
-22.03.1989
-05.04.1989
-12.07.1989
-08.11.1989
-08.11.1989
-27.11.1989
-27.11.1989
-
-01.01.1989
-04.04.1989
-13.04.1989
-01.01.1990
-01.01.1990
-01.01.1990
-01.01.1990
-01.01.1990
-
-27.11.1989
-
-01.01.1990
-
-05.09.1990
-31.10.1990
-31.10.1990
-21.11.1990
-
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-
 147. n.t. : 12A/1 (n° : 89-100, 102-104, 110-111, 114-115, 117, 119-120, 122-127, 129-131, 134, 138-140, 146-147, 151, 153, 163, 165, 168)
 148. n. : 41/4; n.t. : 36A
+
+05.11.1986 13.11.1986
+05.11.1986 01.01.1987
+08.12.1986 01.01.1987
+
+12.10.1983 01.01.1984
+02.11.1983 01.01.1984
+02.11.1983 01.01.1984
+28.11.1983 01.01.1984
+08.02.1984 16.02.1984
+01.10.1984 01.01.1985
+10.10.1984 01.01.1985
+10.10.1984 01.01.1985
+10.10.1984 01.01.1985
+10.12.1984 01.01.1985
+10.04.1985 01.01.1985
+
+03.07.1985 01.01.1985
+04.09.1985 01.01.1986
+09.10.1985 01.01.1986
+16.10.1985 01.01.1986
+06.11.1985 01.01.1986
+22.01.1986 01.01.1985
+22.01.1986 01.01.1986
+
+21.05.1986 01.01.1986
+09.07.1986 17.07.1986
+06.10.1986 01.01.1987
+
+14.01.1987 22.01.1987
+04.02.1987 01.01.1987
+04.02.1987 01.01.1987
+11.02.1987 01.01.1987
+11.02.1987 19.02.1987
+11.02.1987 01.03.1987
+09.09.1987 01.01.1988
+28.09.1987 08.10.1987
+25.11.1987 01.01.1988
+07.12.1987 01.01.1988
+
+06.01.1988 01.01.1988
+29.02.1988 01.01.1988
+14.03.1988 24.03.1988
+06.07.1988 21.07.1988
+07.09.1988 01.01.1989
+26.09.1988 01.01.1989
+26.10.1988 01.01.1989
+12.12.1988 01.01.1989
+12.12.1988 01.01.1989
+
+21.12.1988 01.01.1989
+22.03.1989 04.04.1989
+05.04.1989 13.04.1989
+12.07.1989 01.01.1990
+08.11.1989 01.01.1990
+08.11.1989 01.01.1990
+27.11.1989 01.01.1990
+27.11.1989 01.01.1990
+27.11.1989 01.01.1990
+
+05.09.1990 01.01.1991
+31.10.1990 01.01.1991
+31.10.1990 01.01.1991
+21.11.1990 01.01.1991
+03.12.1990 01.01.1991
+10.12.1990 01.01.1991
+
 149. n.t. : 11C, 12
 150. n.t. : 5A
 151. n.t. : 2/2
@@ -1810,39 +1470,11 @@ a. : 12A/1 (n° : 149)
 159. n.t. : 5C/2b
 160. n.t. : 2/2
 
-03.12.1990
-10.12.1990
-16.09.1991
-16.10.1991
-02.12.1991
-02.12.1991
-18.12.1991
-
-01.01.1991
-01.01.1991
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1992
-
-21.09.1992
-04.11.1992
-
-01.01.1993
-01.01.1993
-
-11.11.1992
-07.12.1992
-07.12.1992
-23.12.1992
-03.02.1993
-
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.1993
+16.09.1991 01.01.1992
+16.10.1991 01.01.1992
+02.12.1991 01.01.1992
+02.12.1991 01.01.1992
+18.12.1991 01.01.1992
 
 161. n.t. : chap. IIIA de la première partie, 9B/6
 162. n.t. : 11C, 12
@@ -1854,8 +1486,7 @@ n.t. : 12A/1 (n° : 3-9, 12, 14, 23-25, 27, 29-30, 37-38, 40, 44, 49, 51-52, 58,
 166. n.t. : dénomination du département (13/d, 19/1, 27/2, 27/4, 30/2, 40, 41/1, 44-45, 45A-45B)
 167. n.t. : 14
 168. n.t. : 11C, 12
-169. n.t. : 12A/1 (n° : 89-91, 92a, 93-96, 97b, 98-102, 111, 113-115, 117, 119-120, 122, 123a-c, 124-127, 129, 131a, 132, 134-136, 138-140, 151, 153b-c, 163b, 165,
-168)
+169. n.t. : 12A/1 (n° : 89-91, 92a, 93-96, 97b, 98-102, 111, 113-115, 117, 119-120, 122, 123a-c, 124-127, 129, 131a, 132, 134-136, 138-140, 151, 153b-c, 163b, 165, 168)
 170. n.t. : 5A
 171. a. : chap. I de la première partie (1-4,
 4A-4B)
@@ -1919,176 +1550,98 @@ a. : 12A/1 (n° : 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 12
 216. n.t. : 12A/1 (n° : 87, 89, 104, 105, 108, 122, 138, 139, 140, 143, 144, 145, 146, 147, 150a, 151, 155, 164, 165, 169), 12B/a
 217. n.t. : 3 e partie (note);
 
-07.04.1993
-15.09.1993
-04.10.1993
-20.10.1993
-
-15.04.1993
-01.01.1994
-01.01.1994
-01.01.1994
-
-29.11.1993
-22.12.1993
-22.12.1993
-12.10.1994
-02.11.1994
-
-01.01.1994
-01.01.1993
-01.01.1994
-01.01.1995
-01.01.1995
-
-16.11.1994
-12.12.1994
-
-01.01.1995
-01.01.1995
-
-12.12.1994
-12.04.1995
-
-01.01.1995
-22.04.1995
-
-18.09.1995
-25.09.1995
-08.11.1995
-
-01.01.1996
-01.01.1996
-01.01.1996
-
-14.02.1996
-30.10.1996
-18.12.1996
-18.12.1996
-
-01.01.1996
-01.01.1997
-01.01.1997
-01.01.1997
-
-22.10.1997
-12.11.1997
-08.12.1997
-
-01.01.1998
-01.01.1998
-01.01.1998
-
-21.10.1998
-10.03.1999
-26.05.1999
-
-01.01.1999
-01.01.1999
-01.01.1999
-
-03.11.1999
-01.03.2000
-28.06.2000
-25.10.2000
-20.12.2000
-14.11.2001
-14.11.2001
-
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2001
-01.01.2001
-22.11.2001
-01.01.2002
-
-28.11.2001
-19.12.2001
-19.12.2001
-19.12.2001
-16.01.2002
-20.08.2002
-30.10.2002
-18.12.2002
-19.11.2003
-17.12.2003
-
-06.12.2001
-29.12.2001
-29.12.2001
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2003
-01.01.2003
-01.01.2004
-01.01.2004
-
-24.11.2004
-22.12.2004
-28.11.2005
-21.12.2005
-
-01.01.2005
-01.01.2005
-01.01.2006
-01.01.2006
-
-28.02.2006
-29.11.2006
-20.12.2006
-05.09.2007
-
-28.02.2006
-01.01.2007
-01.01.2007
-01.01.2008
-
-21.11.2007
-17.12.2007
-
-01.01.2008
-01.01.2008
-
-11.11.2008
-08.12.2008
-15.12.2008
-15.12.2008
-
-11.11.2008
-01.01.2009
-01.01.2009
-01.01.2009
-
-01.04.2009
-
-01.04.2009
-
-11.11.2009
-30.11.2009
-
-01.01.2010
-01.01.2010
+07.04.1993 15.04.1993
+15.09.1993 01.01.1994
+04.10.1993 01.01.1994
+20.10.1993 01.01.1994
 
 a. : chap. I de la 3 e partie, chap. II de la 3 e partie, 15, 16, 17, 18, 19, 20, 21, 22, 23
 218. n.t. : 37 (note), 40, 42/4, 45;
 a. : 37/2 (d. : 37/3 >> 37/2), 41, 44, 45A
 219. n.t. : 11C, 12
 220. a. : 3 e partie (note), 14
-
-221. n.t. : 12A/1 (n° : 1a, 1c, 3, 5, 8, 9, 10, 11a, 11b, 12a, 15a, 16, 20, 22, 29, 31, 32, 34, 37, 38, 39, 40, 42, 43, 44, 47, 50, 51, 52, 53, 59, 61, 62, 63a, 64, 65, 66,
-68a, 69, 70, 71, 76, 78, 79, 80, 81, 85, 110);
+221. n.t. : 12A/1 (n° : 1a, 1c, 3, 5, 8, 9, 10, 11a, 11b, 12a, 15a, 16, 20, 22, 29, 31, 32, 34, 37, 38, 39, 40, 42, 43, 44, 47, 50, 51, 52, 53, 59, 61, 62, 63a, 64, 65, 66, 68a, 69,
+70, 71, 76, 78, 79, 80, 81, 85, 110);
 a. : 12A/1 (n° : 11c, 13, 18, 58, 67, 73, 77)
+
+21.09.1992 01.01.1993
+04.11.1992 01.01.1993
+11.11.1992 01.01.1993
+07.12.1992 01.01.1993
+07.12.1992 01.01.1993
+23.12.1992 01.01.1993
+03.02.1993 01.01.1993
+
+29.11.1993 01.01.1994
+22.12.1993 01.01.1993
+22.12.1993 01.01.1994
+12.10.1994 01.01.1995
+02.11.1994 01.01.1995
+16.11.1994 01.01.1995
+12.12.1994 01.01.1995
+12.12.1994 01.01.1995
+12.04.1995 22.04.1995
+18.09.1995 01.01.1996
+25.09.1995 01.01.1996
+08.11.1995 01.01.1996
+
+14.02.1996 01.01.1996
+30.10.1996 01.01.1997
+18.12.1996 01.01.1997
+18.12.1996 01.01.1997
+22.10.1997 01.01.1998
+12.11.1997 01.01.1998
+08.12.1997 01.01.1998
+
+21.10.1998 01.01.1999
+10.03.1999 01.01.1999
+26.05.1999 01.01.1999
+03.11.1999 01.01.2000
+01.03.2000 01.01.2000
+28.06.2000 01.01.2000
+25.10.2000 01.01.2001
+20.12.2000 01.01.2001
+14.11.2001 22.11.2001
+14.11.2001 01.01.2002
+28.11.2001 06.12.2001
+19.12.2001 29.12.2001
+19.12.2001 29.12.2001
+19.12.2001 01.01.2002
+16.01.2002 01.01.2002
+20.08.2002 01.01.2002
+30.10.2002 01.01.2003
+18.12.2002 01.01.2003
+19.11.2003 01.01.2004
+17.12.2003 01.01.2004
+24.11.2004 01.01.2005
+22.12.2004 01.01.2005
+28.11.2005 01.01.2006
+21.12.2005 01.01.2006
+28.02.2006 28.02.2006
+29.11.2006 01.01.2007
+20.12.2006 01.01.2007
+05.09.2007 01.01.2008
+21.11.2007 01.01.2008
+17.12.2007 01.01.2008
+
+11.11.2008 11.11.2008
+08.12.2008 01.01.2009
+15.12.2008 01.01.2009
+15.12.2008 01.01.2009
+01.04.2009 01.04.2009
+11.11.2009 01.01.2010
+30.11.2009 01.01.2010
+13.01.2010 01.01.2010
+
 222. n.t. : 13A
 223. n.t. : rectification selon 7C/1, B 2 05 (30, 32/1, 32/3, 32/7, 40)
+224. n.t. : 11C, 12
+225. n. : 12A/1 (n° : 107);
+n.t. : 12A/1 (n° : 86, 87, 89, 90, 91, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 104, 105, 107, 110, 111, 112, 113, 115, 117, 119, 120, 122, 124, 125, 128, 131, 132, 134, 135,
+136a, 138, 139, 140, 144, 145, 146, 147, 148, 151, 153, 154, 156, 157, 159, 160, 162, 163, 164, 165, 169);
+a. : 12A/1 (n° :123, 126, 136c)
 
-13.01.2010
-
-01.01.2010
-
-10.03.2010
-18.05.2010
-
-01.06.2010
-18.05.2010
+10.03.2010 01.06.2010
+18.05.2010 18.05.2010
+03.11.2010 01.01.2011
+22.12.2010 01.01.2011
