@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "831.100"
 title: "Legge cantonale di applicazione della legge federale sulla protezione dell’ambiente"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122860/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122864/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22129"
 format: "pdf"
 ---
@@ -419,7 +419,8 @@ Art. 27
 I delitti puniti dalla legge federale (art. 60 LPAmb) sono perseguiti dall’autorità giudiziaria.
 2
 Le contravvenzioni punite dalla legge federale (art. 61 LPAmb) sono perseguite dal Dipartimento, giusta la
-legge di procedura per le contravvenzioni del 19 dicembre 1994 (LPContr.).
+[3]
+legge del 20 aprile 2010 di procedura per le contravvenzioni.
 Capitolo VII
 Disposizioni transitorie e finali
 Regolamenti comunali
@@ -432,10 +433,10 @@ Art. 29
 1
 
 Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione della
-[3]
+[4]
 Confederazione, la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino uﬃciale delle
 leggi e degli atti esecutivi.
-[4]
+[5]
 2
 Il Consiglio di Stato ne fissa la data d’entrata in vigore.
 
@@ -449,6 +450,8 @@ Art. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 574.
 Integrazione del DL sul controllo delle tariﬀe di smaltimento nelle discariche d’inerti del 19 aprile 2004 (BU
 2004, 258).
 [3]
-Approvazione federale: 8 giugno 2004 - BU 2005, 341.
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
 [4]
+Approvazione federale: 8 giugno 2004 - BU 2005, 341.
+[5]
 Entrata in vigore: 1.1.2006 - BU 2005, 341.
