@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Besoldungsansätze für die Volksschul-Lehrpersonen im Jahr 2010"
+title: "Regierungsbeschluss über die Besoldungsansätze für die Volksschul-Lehrpersonen im Jahr 2011"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/75084/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/75085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Regierungsbeschluss
 über die Besoldungsansätze für die Volksschul-Lehrpersonen im
-Jahr 2010
-vom 8. Dezember 2009 1
+Jahr 2011
+vom 7. Dezember 2010 1
 Die Regierung
 erlässt
 in Ausführung von Art. 18 des Gesetzes über die Besoldung der
@@ -23,32 +23,31 @@ als Beschluss:
 
 Besoldungsansätze
 Art. 1.
-1 Für die Besoldung der Volksschul-Lehrpersonen im Jahr 2010 gelten die
+1 Für die Besoldung der Volksschul-Lehrpersonen im Jahr 2011 gelten die
 Ansätze gemäss Anhang zu diesem Beschluss.
 Aufhebung bisherigen Rechts
 Art. 2.
-1 Der Regierungsbeschluss über die Besoldungsansätze für die VolksschulLehrpersonen im Jahr 2009 vom 2. Dezember 20083 wird aufgehoben.
+1 Der Regierungsbeschluss über die Besoldungsansätze für die VolksschulLehrpersonen im Jahr 2010 vom 8. Dezember 20093 wird aufgehoben.
 Vollzug
 Art. 3.
-1 Dieser Beschluss wird im Jahr 2010 angewendet.
+1 Dieser Beschluss wird im Jahr 2011 angewendet.
 Der Präsident der Regierung:
-Josef Keller
-Der Staatssekreträr:
+Willi Haag
+Der Staatssekretär:
 Canisius Braun
 
 Anhang
-Besoldung der Volksschul-Lehrkräfte im Jahr 2010
+Besoldung der Volksschul-Lehrpersonen im Jahr 2011
 
 1.Gehälter
 Primar-Lehrpersonen sowie Arbeits- und
 Kindergarten-Lehrpersonen
 Hauswirtschafts-Lehrpersonen
-Jahresgehalt ohne
-Jahresgehalt mit
-Jahresgehalt ohne
+Jahresgehalt ohne Jahresgehalt mit 13. Jahresgehalt ohne
 Jahresgehalt mit
 13. Monatsgehalt
-13. Monatsgehalt 13. Monatsgehalt 13. Monatsgehalt
+Monatsgehalt
+13. Monatsgehalt 13. Monatsgehalt
 Klasse/Stufe
 Fr.
 Fr.
@@ -80,142 +79,137 @@ D1
 D2
 D3
 
-65 929.50
-69 120.15
-72 310.70
-72 310.70
-75 287.05
-78 264.65
-81 242.40
-84 220.10
-87 197.70
-87 197.70
-87 197.70
-87 197.70
-89 962.45
-92 727.35
-95 492.20
-98 257.00
-101 021.75
-101 021.75
-101 021.75
-101 021.75
-101 021.75
-102 084.85
-103 254.35
-104 317.45
+66 391.00
+69 604.00
+72 816.85
+72 816.85
+75 814.05
+78 812.50
+81 811.10
+84 809.65
+87 808.10
+87 808.10
+87 808.10
+87 808.10
+90 592.20
+93 376.45
+96 160.65
+98 944.80
+101 728.90
+101 728.90
+101 728.90
+101 728.90
+101 728.90
+102 799.45
+103 977.15
+105 047.65
 
-71 423.65
-74 880.15
-78 336.60
-78 336.60
-81 560.95
-84 786.70
-88 012.60
-91 238.45
-94 464.20
-94 464.20
-94 464.20
-94 464.20
-97 459.30
-100 454.65
-103 449.90
-106 445.10
-109 440.25
-109 440.25
-109 440.25
-109 440.25
-109 440.25
-110 591.90
-111 858.90
-113 010.55
+71 923.60
+75 404.35
+78 884.90
+78 884.90
+82 131.90
+85 380.20
+88 628.70
+91 877.10
+95 125.45
+95 125.45
+95 125.45
+95 125.45
+98 141.55
+101 157.80
+104 174.05
+107 190.20
+110 206.30
+110 206.30
+110 206.30
+110 206.30
+110 206.30
+111 366.05
+112 641.90
+113 801.60
 
-53 168.55
-55 296.05
-57 423.60
-57 423.60
-59 762.60
-62 101.70
-64 440.70
-66 781.10
-69 120.15
-69 120.15
-69 120.15
-69 120.15
-71 352.75
-73 586.65
-75 819.30
-78 051.75
-80 285.70
-80 285.70
-80 285.70
-80 285.70
-80 285.70
-81 348.80
-82 411.90
-83 476.30
+53 540.75
+55 683.10
+57 825.55
+57 825.55
+60 180.95
+62 536.40
+64 891.80
+67 248.55
+69 604.00
+69 604.00
+69 604.00
+69 604.00
+71 852.20
+74 101.75
+76 350.05
+78 598.10
+80 847.70
+80 847.70
+80 847.70
+80 847.70
+80 847.70
+81 918.25
+82 988.80
+84 060.65
 
-57 599.25
-59 904.05
-62 208.90
-62 208.90
-64 742.80
-67 276.85
-69 810.75
-72 346.20
-74 880.15
-74 880.15
-74 880.15
-74 880.15
-77 298.80
-79 718.85
-82 137.60
-84 556.05
-86 976.20
-86 976.20
-86 976.20
-86 976.20
-86 976.20
-88 127.85
-89 279.55
-90 432.65
+58 002.50
+60 323.35
+62 644.35
+62 644.35
+65 196.05
+67 747.75
+70 299.45
+72 852.60
+75 404.35
+75 404.35
+75 404.35
+75 404.35
+77 839.90
+80 276.90
+82 712.55
+85 147.95
+87 585.00
+87 585.00
+87 585.00
+87 585.00
+87 585.00
+88 744.75
+89 904.55
+91 065.70
 
 D4
 
-105 381.80
+106 119.45
 
-114 163.60
+114 962.75
 
-84 539.40
+85 131.20
 
-91 584.35
+92 225.45
 
 D5
 D6
 
-106 551.35
-107 614.45
+107 297.20
+108 367.75
 
-115 430.65
-116 582.30
+116 238.65
+117 398.40
 
-85 602.50
-86 665.55
+86 201.70
+87 272.20
 
-92 736.05
-93 887.70
+93 385.20
+94 544.90
 
 Schulische Heilpädagoginnen und
 Heilpädagogen ohne Lehrdiplom
-für Regelklassen oder Kindergarten
-Jahresgehalt
-Jahresgehalt mit
-ohne
-13. Monatsgehalt
-13. Monatsgehalt
+für Regelklassen oder
+Kindergarten
+
 Klasse/Stufe
-Fr.
-Fr.
 
 A1
 A2
@@ -244,127 +238,134 @@ D2
 D3
 D4
 
-73 373.75
-76 032.15
-78 690.55
-78 690.55
-82 944.15
-87 197.70
-91 451.45
-95 705.10
-99 958.75
-99 958.75
-99 958.75
-99 958.75
-102 617.10
-105 275.40
-107 933.75
-110 592.20
-113 250.60
-113 250.60
-113 250.60
-113 250.60
-113 250.60
-
-79 488.25
-82 368.15
-85 248.10
-85 248.10
-89 856.15
-94 464.20
-99 072.40
-103 680.55
-108 288.65
-108 288.65
-108 288.65
-108 288.65
-111 168.55
-114 048.35
-116 928.25
-119 808.20
-122 688.15
-122 688.15
-122 688.15
-122 688.15
-122 688.15
-
-114 313.60
-115 376.65
-116 441.10
-117 504.15
-
-123 839.75
-124 991.35
-126 144.55
-127 296.15
+Jahresgehalt
+ohne 13.
+Monatsgehalt
+Fr.
 
 Real- und Sekundar-Lehrpersonen sowie
 Schulische Heilpädagoginnen und
 Heilpädagogen mit Lehrdiplom für
 Regelklassen oder Kindergarten
-Jahresgehalt ohne
-13. Monatsgehalt
 
-Jahresgehalt mit
-13. Monatsgehalt
-
+Jahresgehalt mit Jahresgehalt ohne 13.
+13.
+Monatsgehalt
+Monatsgehalt
+Fr.
 Fr.
 
+73 887.35
+76 564.40
+79 241.40
+79 241.40
+83 524.75
+87 808.10
+92 091.60
+96 375.05
+100 658.45
+100 658.45
+100 658.45
+100 658.45
+103 335.40
+106 012.35
+108 689.30
+111 366.35
+114 043.35
+114 043.35
+114 043.35
+114 043.35
+114 043.35
+
+80 044.65
+82 944.75
+85 844.85
+85 844.85
+90 485.15
+95 125.45
+99 765.90
+104 406.30
+109 046.65
+109 046.65
+109 046.65
+109 046.65
+111 946.70
+114 846.70
+117 746.75
+120 646.90
+123 546.95
+123 546.95
+123 546.95
+123 546.95
+123 546.95
+
+115 113.80
+116 184.30
+117 256.20
+118 326.70
+
+124 706.60
+125 866.35
+127 027.55
+128 187.25
+
+Jahresgehalt mit 13.
+Monatsgehalt
 Fr.
 
-83 689.25
-87 304.20
-90 919.25
-90 919.25
-94 640.60
-98 363.40
-102 084.85
-105 807.75
-105 807.75
-105 807.75
-105 807.75
+84 275.05
+87 915.35
+91 555.70
+91 555.70
+95 303.10
+99 051.95
+102 799.45
+106 548.40
+106 548.40
+106 548.40
+106 548.40
 
-90 663.35
-94 579.55
-98 495.85
-98 495.85
-102 527.30
-106 560.35
-110 591.90
-114 625.05
-114 625.05
-114 625.05
-114 625.05
+91 297.95
+95 241.65
+99 185.35
+99 185.35
+103 245.05
+107 306.30
+111 366.05
+115 427.45
+115 427.45
+115 427.45
+115 427.45
 
-109 316.15
-112 824.70
-116 334.65
-119 843.20
-123 353.05
-123 353.05
-123 353.05
-123 353.05
-123 353.05
-123 353.05
-123 883.95
-124 416.20
-124 948.40
-125 479.30
+110 081.35
+113 614.45
+117 149.00
+120 682.10
+124 216.50
+124 216.50
+124 216.50
+124 216.50
+124 216.50
+124 216.50
+124 751.15
+125 287.10
+125 823.05
+126 357.65
 
-118 425.85
-122 226.75
-126 029.20
-129 830.15
-133 632.45
-133 632.45
-133 632.45
-133 632.45
-133 632.45
-133 632.45
-134 207.60
-134 784.20
-135 360.75
-135 935.90
+119 254.80
+123 082.30
+126 911.40
+130 738.95
+134 567.90
+134 567.90
+134 567.90
+134 567.90
+134 567.90
+134 567.90
+135 147.10
+135 727.70
+136 308.30
+136 887.45
 
 2.Gehaltszulagen
 Fr.
@@ -372,13 +373,13 @@ Fr.
 Lehrpersonen mit mehr als drei Klassen
 Primar-Lehrpersonen mit drei Klassen und wenigstens 16 Schülerinnen und
 Schülern
-Klassenlehrerzulage Kindergarten / Primarschule
-Klassenlehrerzulage Oberstufe / Kleinklassen
+Klassenlehrerzulage Kindergarten/Primarschule
+Klassenlehrerzulage Oberstufe/Kleinklassen
 
-6343.25
-4228.90
-2718.70
-3417.60
+6387.65
+4258.50
+2737.75
+3441.50
 
 3.Sozialzulagen
 Fr.
@@ -399,9 +400,9 @@ Geburtszulage
 Für besondere Leistungsprämien stehen 0,3 Prozent der Lohnsumme der
 Lehr-Personen der Volksschule und des Kindergartens sowie der FachLehrpersonen für Therapien und Stützunterricht, einschliesslich
 Arbeitgeberbeiträge an die Personalversicherungen, zur Verfügung.
-Massgebend ist die Rechnung des Jahres 2009.
+Massgebend ist die Rechnung des Jahres 2010.
 
-1 Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2010 (SchBl 2010,
-Nr. 1); in Vollzug ab 1. Januar2010.
+1 Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2011 (SchBl 2011,
+Nr. 1); in Vollzug ab 1. Januar2011.
 2 sGS 213.51.
-3 nGS 43-147 (sGS 213.513).
+3 nGS 44-103 (sGS 213.513).
