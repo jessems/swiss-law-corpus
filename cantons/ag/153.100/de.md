@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/313/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Organisationsgesetz)
 
-Vom 26.03.1985 (Stand 01.01.2009)
+Vom 26.03.1985 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -311,6 +311,10 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann die übrigen Bezirksverwaltungsstellen an andere Orte verlegen.
 
+###### § 40a \* Stellvertretung Bezirksämter
+
+<sup>1</sup> Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten.
+
 # 5. Zusammenarbeit in der Verwaltung
 
 ###### § 41 Kompetenzordnung
@@ -400,6 +404,7 @@ Bd. 11 S. 565
 | 24.10.2006 | 01.07.2008 | § 12 | totalrevidiert | 2008 S. 66 |
 | 24.10.2006 | 01.07.2008 | § 13 Abs. 4 | geändert | 2008 S. 66 |
 | 04.12.2007 | 01.01.2009 | § 23 Abs. 3 | eingefügt | 2008 S. 355 |
+| 16.03.2010 | 01.01.2011 | § 40a | eingefügt | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -427,6 +432,7 @@ Bd. 11 S. 565
 | § 30 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 227 |
 | § 31 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 227 |
 | § 38 Abs. 1 | 09.03.1999 | 01.08.1999 | geändert | 1999 S. 115 |
+| § 40a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-03 |
 | § 47 | 26.02.2002 | 01.01.2003 | aufgehoben | 2002 S. 351 |
 
 [^1]: Submissionsdekret (SubmD) vom 26. November 1996 (SAR 150.910)
