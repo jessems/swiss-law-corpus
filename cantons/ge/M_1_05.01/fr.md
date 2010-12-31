@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d’application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "2010-07-08"
-source: "https://www.lexfind.ch/tolv/178445/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
 format: "pdf"
 ---
@@ -205,7 +205,7 @@ Art. 38 Organisation
 3 Elle siège valablement lorsque la majorité des membres sont présents et prend ses décisions à la majorité simple.
 4 Elle est convoquée par son président qui fixe la date, l’heure et le lieu de la séance.
 Art. 39 Récusation
-1 Les articles 84 à 92 et 94 à 97 de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont applicables en matière de récusation.
+1 L’article 15A de la loi sur la procédure administrative, du 12 septembre 1985 (7), est applicable en matière de récusation.
 2 La récusation se fait, par écrit ou oralement, auprès du président de la commission, dans les huit jours dès la date où la partie a eu connaissance d’un cas de récusation.
 Art. 40
 Si, en raison des récusations, d’autres empêchements ou de vacance, le quorum ne peut être atteint et que l’assemblée générale n’a pas nommé de membres suppléants, le président
@@ -408,6 +408,8 @@ R d’application de la loi sur les améliorations foncières
 6. n.t. : 20/c, 41/f, chap. VIII;
 30.06.2010
 a. : section 1 du chap. VIII, section 2 du chap. VIII, 75, 76, 77, 78, 79
+7. n.t. : rectification selon 7C/1, B 2 05 (39/1)
+01.01.2011
 
 30.12.1989
 07.01.1995
@@ -418,3 +420,4 @@ Modifications :
 
 18.05.2010
 08.07.2010
+01.01.2011
