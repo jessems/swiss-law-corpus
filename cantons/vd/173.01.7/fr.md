@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.01.7"
 title: "RÈGLEMENT sur le port de la robe judiciaire"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/114486/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/114488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21057"
 format: "pdf"
 ---
 
-Adopté le 14.12.2004, entrée en vigueur le 01.02.2005 - Etat au 01.01.2009 (en vigueur)
+Adopté le 14.12.2004, entrée en vigueur le 01.02.2005 - Etat au 01.01.2011 (en vigueur)
 
 RÈGLEMENT
 sur le port de la robe judiciaire
@@ -25,7 +25,7 @@ vu l'article 122 de la loi d'organisation judiciaire du 12 décembre 1979 A
 vu l'article 107 du règlement d'administration de l'ordre judiciaire du 7 juillet 1992 B
 arrête
 
-Art. 1
+Art. 1 3
 1
 
 Les magistrats et collaborateurs de l'ordre judiciaire ci-après portent la robe lors des audiences publiques tenues dans les
@@ -36,7 +36,7 @@ salles d'audience :
 – les présidents du Tribunal des baux.
 2
 
-Les membres des tribunaux de prud'hommes (art. 12 LJT A) ne portent pas la robe.
+Les membres des tribunaux de prud'hommes (art. 6 LJT A) ne portent pas la robe.
 
 Art. 2 2
 1
@@ -114,7 +114,7 @@ Tableau des modifications ( RPR )
 173.01.7
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2011
 
 Règlement sur le port de la robe judiciaire (RPR)
 du 14.12.2004
@@ -216,5 +216,4 @@ Art. 1
 
 lien vers article
 
-Comm. A : Loi du 17.05.1999 sur la juridiction du travail ( RSV 173.61)
-Comm. A : Loi du 17.05.1999 sur la juridiction du travail ( RSV 173.61)
+Comm. A : Loi du 12.01.2010 sur la juridiction du travail ( RSV 173.61)
