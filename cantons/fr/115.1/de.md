@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/24763/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/24769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
@@ -32,24 +32,24 @@ a) die Volksabstimmungen und -wahlen auf Kantons- und
 Gemeindeebene;
 b) die Ausübung des Initiativ- und Referendumsrechts auf Kantons- und
 Gemeindeebene;
-bbis)die Ausübung des Volksmotionsrechts;
+bis
+b )die Ausübung des Volksmotionsrechts;
 c) die Organisation der eidgenössischen Abstimmungen und Wahlen,
 sofern sie nicht unter das Bundesrecht fällt.
 2 Dieses Gesetz gilt gemäss der Spezialgesetzgebung sinngemäss für die
 Gemeindeverbände und die Agglomerationen.
-
-1
-
-Politische Rechte – G
-
-115.1
-
 Art. 2
 
 Ausübung der politischen Rechte (Stimm- und Wahlrecht)
 a) In kantonalen Angelegenheiten
 1 Stimm- und wahlberechtigt in kantonalen Angelegenheiten sind, wenn sie
 das 18. Altersjahr zurückgelegt haben:
+1
+
+Politische Rechte – G
+
+115.1
+
 a) Schweizerinnen und Schweizer, die im Kanton Wohnsitz haben;
 b) Auslandschweizerinnen und Auslandschweizer, die über das
 freiburgische Bürgerrecht verfügen oder im Kanton Wohnsitz hatten.
@@ -83,13 +83,19 @@ Ausländer, die den Kanton verlassen, können sich bei ihrer Rückkehr
 erneut ins Stimmregister ihrer Wohnsitzgemeinde eintragen lassen, sofern
 sie über eine Niederlassungsbewilligung verfügen.
 Art. 2b
+
 c) Gründe für den Ausschluss
+
+1
+
 Wer in Anwendung von Artikel 369 des Schweizerischen
 Zivilgesetzbuchs wegen Geisteskrankheit oder Geistesschwäche
 entmündigt wurde, ist in kantonalen und kommunalen Angelegenheiten
 nicht stimmberechtigt.
-
-1
+2 Dasselbe gilt für Auslandschweizerinnen und Auslandschweizer, die aus
+denselben Gründen im Ausland entmündigt wurden, sofern die
+Entmündigung auch nach schweizerischem Recht hätte ausgesprochen
+werden können.
 
 2
 
@@ -97,15 +103,13 @@ Politische Rechte – G
 
 115.1
 
-2 Dasselbe gilt für Auslandschweizerinnen und Auslandschweizer, die aus
-
-denselben Gründen im Ausland entmündigt wurden, sofern die
-Entmündigung auch nach schweizerischem Recht hätte ausgesprochen
-werden können.
 3 Personen, die ihre politischen Rechte in einem anderen Kanton ausüben,
-können ihre politischen Rechte in kantonalen und kommunalen
+
+können ihre politischen Rechte in kantonalen und
 Angelegenheiten im Kanton Freiburg nicht wahrnehmen.
 Art. 3
+
+kommunalen
 
 Politischer Wohnsitz
 
@@ -126,11 +130,8 @@ Stimmregister und Wahlbüro der Gemeinde
 1. ABSCHNITT
 Stimmregister
 Art. 4
-
 Führung des Registers
-
 1 Jede Gemeinde führt ein Stimmregister, in dem alle stimmberechtigten
-
 Personen aufgeführt sind.
 1bis Das Stimmregister für Auslandschweizerinnen und Auslandschweizer
 wird im ganzen Kanton harmonisiert. Das Ausführungsreglement bestimmt
@@ -139,21 +140,24 @@ die Registerführung im Einzelnen.
 5. Tag vor dem Wahl- oder Abstimmungstag vorgenommen werden.
 3 Eintragungen und Streichungen werden von Amtes wegen vorgenommen.
 Personen, die am Wahl- oder Abstimmungstag stimmberechtigt werden,
-
-3
-
-Politische Rechte – G
-
-115.1
-
 werden berücksichtigt. Die Artikel 2 Abs. 2 und 2a Abs. 2 und 4 bleiben
 vorbehalten.
 4 Nach der Schliessung des Stimmregisters und bis zum Abschluss des
 Urnengangs darf keine Eintragung oder Streichung vorgenommen werden.
 Gerichtlich angeordnete Eintragungen und Streichungen bleiben
 vorbehalten.
+3
+
+Politische Rechte – G
+
 Art. 5
+
+115.1
+
 Öffentlichkeit
+
+1
+
 Jede in kantonalen Angelegenheiten stimmberechtigte Person kann
 jederzeit in das Stimmregister jeder Gemeinde Einsicht nehmen. Bei den
 nur in Gemeindeangelegenheiten Stimmberechtigten ist der Zugang auf das
@@ -168,17 +172,17 @@ die für die Identifizierung dieser Person unerlässlichen Daten beschränkt.
 verwendet werden. Wer einen Zugang beantragt, unterschreibt ein
 Formular, das auf diese Bedingung und die Strafandrohung für die
 Nichteinhaltung (Art. 158 Bst. d) hinweist.
+Art. 6
+
+Organisation
+
 1
 
-Art. 6
-Organisation
 Der Gemeinderat ernennt eine Stimmregisterführerin oder einen
-Stimmregisterführer. Andernfalls übernimmt die Gemeindeschreiberin
-oder der Gemeindeschreiber diese Aufgabe.
+Stimmregisterführer. Andernfalls übernimmt die Gemeindeschreiberin oder
+der Gemeindeschreiber diese Aufgabe.
 2 Der Gemeinderat ist für die Führung des Stimmregisters verantwortlich.
 Er kann die erforderlichen Richtlinien erlassen.
-1
-
 2. ABSCHNITT
 Wahlbüro der Gemeinde
 Art. 7
@@ -186,26 +190,27 @@ Bestellung
 1 Spätestens beim Versand des Stimm- oder Wahlmaterials bestellt der
 Gemeinderat ein Wahlbüro, das sich aus Personen zusammensetzt, die in
 der Gemeinde stimmberechtigt sind. Er kann Ersatzmitglieder bezeichnen.
+2 Der Gemeinderat trägt den in der Gemeinde vertretenen Parteien und
+Wählergruppen angemessen Rechnung. Diese können innerhalb der im
+Ausführungsreglement festgesetzten Fristen Vorschläge unterbreiten.
+3 Das Wahlbüro konstituiert sich so rasch wie möglich und bezeichnet seine
+Präsidentin oder seinen Präsidenten.
+4 Der Gemeinderat kann zudem Stimmenzählerinnen und -zähler
+bezeichnen, die unter der Verantwortung des Wahlbüros an den
+Abstimmungsvorgängen mitwirken.
 
 4
 
 Politische Rechte – G
 
+Art. 8
+
 115.1
 
-2 Der
-
-Gemeinderat trägt den in der Gemeinde vertretenen Parteien und
-Wählergruppen angemessen Rechnung. Diese können innerhalb der im
-Ausführungsreglement festgesetzten Fristen Vorschläge unterbreiten.
-3 Das Wahlbüro konstituiert sich so rasch wie möglich und bezeichnet
-seine Präsidentin oder seinen Präsidenten.
-4 Der Gemeinderat kann zudem Stimmenzählerinnen und -zähler
-bezeichnen, die unter der Verantwortung des Wahlbüros an den
-Abstimmungsvorgängen mitwirken.
-Art. 8
 Amtszwang und Dispens
+
 1 Jede zum Mitglied des Wahlbüros oder zur Stimmenzählerin oder zum
+
 Stimmenzähler ernannte Person ist verpflichtet, das Amt anzunehmen.
 2 Ausgenommen sind von Amtes wegen lediglich:
 a) die Mitglieder der eidgenössischen Räte;
@@ -224,14 +229,8 @@ der
 Gerichtsbehörden;
 g) das Personal der Staatskanzlei, der Oberämter und des für die
 politischen Rechte zuständigen Amts 1).
-3
-Der
-Gemeinderat
-kann
-Personen,
-die einen wichtigen
-Verhinderungsgrund nachweisen, auf ihr schriftliches Gesuch hin
-dispensieren.
+3 Der Gemeinderat kann Personen, die einen wichtigen Verhinderungsgrund
+nachweisen, auf ihr schriftliches Gesuch hin dispensieren.
 1) Heute: Generalsekretariat der Direktion der Institutionen und der Land- und
 
 Forstwirtschaft.
@@ -241,16 +240,9 @@ Unvereinbarkeit
 1 Bei kantonalen und kommunalen Wahlen darf eine Kandidatin oder ein
 Kandidat weder Mitglied des Wahlbüros noch Stimmenzählerin oder
 -zähler sein.
-2 Verwandte einer Kandidatin oder eines Kandidaten in gerader Linie,
-deren Ehegatten oder die Person, mit welcher sie in eingetragener
-Partnerschaft leben, dürfen ebenfalls nicht Mitglied des Wahlbüros sein.
-
-5
-
-Politische Rechte – G
-
-115.1
-
+2 Verwandte einer Kandidatin oder eines Kandidaten in gerader Linie, deren
+Ehegatten oder die Person, mit welcher sie in eingetragener Partnerschaft
+leben, dürfen ebenfalls nicht Mitglied des Wahlbüros sein.
 3. KAPITEL
 Urnengang
 Art. 10
@@ -259,7 +251,15 @@ Organisation
 a) die eidgenössischen Wahlen und Abstimmungen;
 b) die kantonalen Wahlen und Abstimmungen;
 c) die Gesamterneuerungswahlen der Gemeinden.
+
+5
+
+Politische Rechte – G
+
+115.1
+
 2 Der Gemeinderat organisiert:
+
 a) die Gemeindeabstimmungen;
 b) die Ergänzungswahlen der Gemeinde.
 3 Ist dieses Gesetz auf Abstimmungen der Gemeindeverbände oder der
@@ -267,12 +267,15 @@ Agglomerationen sinngemäss anwendbar, so hat der Vorstand des
 Gemeindeverbandes oder der Agglomerationsvorstand dieselben
 Befugnisse wie der Gemeinderat bei Gemeindeabstimmungen.
 Art. 11
+
 Aufsicht
+
 1 Der Oberamtmann gewährleistet in seinem Bezirk den ordnungsgemässen
-Ablauf aller eidgenössischen, kantonalen und kommunalen Urnengänge.
-Er sorgt für die einheitliche Anwendung der Gesetzesbestimmungen.
-2 Ist dieses Gesetz auf Abstimmungen in Gemeindeverbänden, die sich
-über mehrere Bezirke erstrecken, sinngemäss anwendbar, so ist der
+
+Ablauf aller eidgenössischen, kantonalen und kommunalen Urnengänge. Er
+sorgt für die einheitliche Anwendung der Gesetzesbestimmungen.
+2 Ist dieses Gesetz auf Abstimmungen in Gemeindeverbänden, die sich über
+mehrere Bezirke erstrecken, sinngemäss anwendbar, so ist der
 Oberamtmann des Sitzes des Verbandes zuständig.
 Art. 12
 Stimm- und Wahlmaterial
@@ -291,13 +294,6 @@ folgenden Fristen erhalten:
 a) bei eidgenössischen, kantonalen und kommunalen Abstimmungen
 frühestens 28 Tage, spätestens jedoch 21 Tage vor dem
 Abstimmungstag;
-
-6
-
-Politische Rechte – G
-
-115.1
-
 b) spätestens 10 Tage vor den eidgenössischen, kantonalen und
 kommunalen Wahlen, beim zweiten Wahlgang jedoch spätestens
 5 Tage vorher.
@@ -309,9 +305,20 @@ allgemein praktiziert wird, auch für kommunale Urnengänge.
 4
 Das Wahlbüro sorgt dafür, dass das Stimmmaterial den
 Stimmberechtigten beim Urnengang zur Verfügung steht.
+
+6
+
+Politische Rechte – G
+
 Art. 13
+
+115.1
+
 Zeitpunkt des Urnengangs
-1 Die Urnengänge finden an den im Beschluss zur Einberufung der
+
+1
+
+Die Urnengänge finden an den im Beschluss zur Einberufung der
 Stimmberechtigten festgesetzten Tagen und Zeiten statt.
 2 Der Urnengang wird am Sonntag mindestens von 11 bis 12 Uhr geöffnet.
 3 Der Gemeinderat kann den Urnengang auch am Freitag und am Samstag
@@ -322,9 +329,9 @@ Art. 14
 
 Schliessung und Sicherheit der Urnen
 
-1 Bei jedem Urnengang schliesst das Wahlbüro die Urnen am ersten Tag
+1 Bei jedem Urnengang schliesst das Wahlbüro die Urnen am ersten Tag ab,
 
-ab, der für die Zustellung des Stimmmaterials an die Stimmberechtigten
+der für die Zustellung des Stimmmaterials an die Stimmberechtigten
 vorgesehen ist.
 2 Bei der Schliessung der Urnen vergewissert sich die Präsidentin oder der
 Präsident des Wahlbüros, dass sie leer sind, überprüft ihre Schliessung und
@@ -332,43 +339,55 @@ versiegelt sie.
 3 Das Wahlbüro gewährleistet die Sicherheit der Urnen während jeglicher
 Unterbrechung des Urnengangs.
 Art. 15
+
 Einrichtung der Wahllokale
+
 1 Die Abstimmungslokale werden so eingerichtet, dass die freie, geheime,
+
 sichere und einfache Stimmabgabe gewährleistet ist.
 2 Falls notwendig werden Stimmkabinen eingerichtet.
 Art. 16
+
 Ordnung in den Wahllokalen
-1 Das Wahlbüro sorgt für die Aufrechterhaltung der Ordnung in den
+
+1
+
+Das Wahlbüro sorgt für die Aufrechterhaltung der Ordnung in den
 Wahllokalen und ihrer unmittelbaren Umgebung; falls notwendig kann es
 Polizei anfordern.
-7
-
-Politische Rechte – G
-
-115.1
-
-2
-
-Wahlpropaganda, das Verteilen von Flugblättern, Parteizetteln oder
-Listen von Parteien oder politischen Gruppierungen, das Abhaken der
+2 Wahlpropaganda, das Verteilen von Flugblättern, Parteizetteln oder Listen
+von Parteien oder politischen Gruppierungen, das Abhaken der
 Stimmenden und das Sammeln von Unterschriften ist in den Wahllokalen
 verboten.
 3 Das Wahlbüro untersagt den Personen, die den Urnengang stören oder die
 Stimmenden kontrollieren oder sie zu beeinflussen versuchen, den Zutritt
 zum Wahllokal.
 Art. 17
+
 Stimmabgabe im Wahllokal
+
 1 Wer sein Stimmrecht im Wahllokal ausüben will, sucht dieses persönlich
+
 mit seinem Stimmmaterial auf.
+7
+
+Politische Rechte – G
+
+115.1
+
 2 Die stimmende Person wird registriert, und auf dem Stimmmaterial wird
+
 der Gemeindestempel angebracht. Anschliessend übergibt sie ihren
 Stimmrechtsausweis einer Stimmenzählerin oder einem Stimmenzähler;
 diese oder dieser nennt ihren Namen.
 3 Die stimmberechtigte Person legt das Stimmcouvert, das den Stimmzettel
 oder die Wahlliste enthält, selbst in die Urne.
 Art. 18
+
 Vorzeitige Stimmabgabe
+
 1 Jede stimmberechtigte Person kann ihr Stimmrecht brieflich oder durch
+
 Abgabe bei der Gemeinde vorzeitig ausüben, sobald sie das Stimmmaterial
 erhalten hat.
 2 Sie muss auf dem Stimmrechtsausweis, der als Antwortcouvert dient,
@@ -377,8 +396,8 @@ unterschreiben, andernfalls ist die Stimme ungültig.
 den Stimmzettel oder die Wahlliste enthält, muss:
 a) entweder rechtzeitig der Post übergeben werden, so dass es vor der
 Schliessung des Urnengangs beim Wahlbüro eintrifft; die Portokosten
-gehen grundsätzlich zu Lasten der stimmberechtigten Person; nicht
-oder ungenügend frankierte Couverts werden zurückgewiesen;
+gehen grundsätzlich zu Lasten der stimmberechtigten Person; nicht oder
+ungenügend frankierte Couverts werden zurückgewiesen;
 b) oder bis spätestens eine Stunde vor der Öffnung des Stimmlokals am
 Sonntag bei der Gemeindeschreiberei oder an einem vom Gemeinderat
 bezeichneten Ort abgegeben werden.
@@ -386,15 +405,10 @@ bezeichneten Ort abgegeben werden.
 des Schweizerischen Strafgesetzbuchs).
 5 Die als Stimmrechtsausweis verwendeten Couverts müssen vom
 Wahlbüro erfasst und geöffnet werden.
-
-8
-
-Politische Rechte – G
-
-115.1
-
 Art. 19
+
 Stimmabgabe daheim
+
 Personen, die an den für die Ausübung des Stimmrechts notwendigen
 Handlungen verhindert sind, können in Anwesenheit einer Delegation des
 Wahlbüros daheim stimmen.
@@ -403,6 +417,13 @@ Schliessung des Urnengangs
 Die Präsidentin oder der Präsident des Wahlbüros erklärt den Urnengang
 am Sonntag um 12 Uhr für geschlossen und lässt das Wahllokal
 abschliessen.
+
+8
+
+Politische Rechte – G
+
+115.1
+
 4. KAPITEL
 Vorgehen nach dem Urnengang
 Art. 21
@@ -429,15 +450,8 @@ Abstimmungssonntags begonnen werden.
 Wahllisten.
 4 Die Zahl der Stimmenden entspricht der Zahl der eingegangenen
 Stimmzettel oder Wahllisten.
-
-9
-
-Politische Rechte – G
-
-115.1
-
 Art. 22a b) Sicherheitsmassnahmen bei vorzeitiger Auszählung
-1 Alle zweckdienlichen Massnahmen müssen getroffen werden, damit
+Alle zweckdienlichen Massnahmen müssen getroffen werden, damit
 gewährleistet ist, dass die Ergebnisse der vorzeitigen Auszählung geheim
 bleiben. Das Wahlbüro trifft geeignete Massnahmen, damit namentlich:
 a) keine Mitteilungen vom Lokal, in dem die Stimmen vorzeitig
@@ -449,6 +463,14 @@ oder der Präsident des Wahlbüros von Fall zu Fall unter Einhaltung der
 üblichen Vorsichtsmassnahmen entscheidet, bleiben vorbehalten.
 2 Jedes Verlassen des Lokals und jede Kontaktaufnahme mit Drittpersonen
 muss im Protokoll erwähnt werden.
+1
+
+9
+
+Politische Rechte – G
+
+115.1
+
 Art. 22b
 
 c) Verwendung optischer Lesegeräte
@@ -472,13 +494,13 @@ und
 eidgenössischen
 Abstimmungsvorlagen werden so weit möglich auf demselben Stimmzettel
 aufgeführt.
-3 Die Probeabzüge werden der Staatskanzlei zur Genehmigung
-unterbreitet. Dasselbe gilt für die endgültigen Stimmzettel, von denen
-einige Exemplare der Staatskanzlei vorgelegt werden müssen, bevor sie an
-die Stimmberechtigten verschickt werden.
-4 Die Herstellungs- und Druckkosten für diese Stimmzettel gehen zu
-Lasten der Gemeinden. Die Kosten für einen eventuellen Neudruck trägt
-das Gemeinwesen, das dafür verantwortlich ist.
+3 Die Probeabzüge werden der Staatskanzlei zur Genehmigung unterbreitet.
+Dasselbe gilt für die endgültigen Stimmzettel, von denen einige Exemplare
+der Staatskanzlei vorgelegt werden müssen, bevor sie an die
+Stimmberechtigten verschickt werden.
+4 Die Herstellungs- und Druckkosten für diese Stimmzettel gehen zu Lasten
+der Gemeinden. Die Kosten für einen eventuellen Neudruck trägt das
+Gemeinwesen, das dafür verantwortlich ist.
 Art. 23
 
 Leere und ungültige Stimmzettel
@@ -487,23 +509,11 @@ Leere und ungültige Stimmzettel
 
 Abstimmung unterbreitete Frage enthalten. Wenn ein Stimmzettel mehrere
 Fragen umfasst, gelten die unbeantworteten Fragen als leere Stimmen.
-10
-
-Politische Rechte – G
-
-115.1
-
 2 Stimmzettel sind ungültig, wenn sie:
-
-a)
-b)
-c)
-d)
-
-nicht amtlich sind;
-nicht in einem amtlichen Stimmcouvert abgegeben werden;
-nicht für die betreffende Abstimmung bestimmt sind;
-nicht mit Ja oder Nein auf die gestellte Frage antworten oder wenn bei
+a) nicht amtlich sind;
+b) nicht in einem amtlichen Stimmcouvert abgegeben werden;
+c) nicht für die betreffende Abstimmung bestimmt sind;
+d) nicht mit Ja oder Nein auf die gestellte Frage antworten oder wenn bei
 einer Abstimmung über zwei alternative Vorlagen beide Vorschläge
 angekreuzt sind;
 e) eine unleserliche oder zweideutige Antwort enthalten;
@@ -512,36 +522,54 @@ g) ein Zeichen enthalten, das bestimmt oder geeignet ist, die stimmende
 Person zu identifizieren;
 h) anders als handschriftlich ausgefüllt wurden;
 i) in mehreren Exemplaren im selben Couvert abgegeben werden.
-3
-Bei einem Stimmzettel mit mehreren Fragen betreffen die
-Ungültigkeitsgründe nach den Buchstaben d und e nur die entsprechenden
-Fragen.
-Art. 24
-Leere oder ungültige Wahllisten
-1 Als leer werden die Listen erklärt, die keinen Namen enthalten.
-2 Listen sind ungültig, wenn sie:
-a) nicht amtlich sind;
-b) nicht in einem amtlichen Stimmcouvert abgegeben werden;
-c) nicht für die betreffende Wahl bestimmt sind;
-d) keinen leserlichen Namen enthalten;
-e) nur ungültige Stimmen enthalten;
-f) bei Proporzwahlen die Bezeichnung der eingereichten Liste, aber keine
-offiziellen Kandidatinnen oder Kandidaten enthalten;
-g) ungeziemende und beleidigende Ausdrücke enthalten;
-h) anders als handschriftlich ausgefüllt oder geändert wurden;
-i) falls sie gedruckt sind, die Namen und Vornamen von Kandidatinnen
-und Kandidaten verschiedener eingereichter Listen enthalten oder nicht
-in der genauen Reihenfolge der Namen und Vornamen eine der
-offiziellen Listen wiedergeben;
-j) ein Zeichen enthalten, das bestimmt oder geeignet ist, die stimmende
-Person zu identifizieren;
-11
+10
 
 Politische Rechte – G
 
 115.1
 
-k) in mehreren Exemplaren im selben Couvert abgegeben werden.
+3
+
+Bei einem Stimmzettel mit mehreren Fragen betreffen die
+Ungültigkeitsgründe nach den Buchstaben d und e nur die entsprechenden
+Fragen.
+Art. 24
+
+Leere oder ungültige Wahllisten
+
+1 Als leer werden die Listen erklärt, die keinen Namen enthalten.
+2 Listen sind ungültig, wenn sie:
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+
+j)
+k)
+
+nicht amtlich sind;
+nicht in einem amtlichen Stimmcouvert abgegeben werden;
+nicht für die betreffende Wahl bestimmt sind;
+keinen leserlichen Namen enthalten;
+nur ungültige Stimmen enthalten;
+bei Proporzwahlen die Bezeichnung der eingereichten Liste, aber keine
+offiziellen Kandidatinnen oder Kandidaten enthalten;
+ungeziemende und beleidigende Ausdrücke enthalten;
+anders als handschriftlich ausgefüllt oder geändert wurden;
+falls sie gedruckt sind, die Namen und Vornamen von Kandidatinnen
+und Kandidaten verschiedener eingereichter Listen enthalten oder nicht
+in der genauen Reihenfolge der Namen und Vornamen eine der
+offiziellen Listen wiedergeben;
+ein Zeichen enthalten, das bestimmt oder geeignet ist, die stimmende
+Person zu identifizieren;
+in mehreren Exemplaren im selben Couvert abgegeben werden.
+
 Art. 25
 Ungültige Stimmen
 Stimmen sind ungültig:
@@ -554,24 +582,33 @@ Kandidaten erforderlich sind;
 d) wenn der Name gestrichen ist;
 e) wenn ein Name wiederholt wird, soweit das Kumulieren verboten ist;
 f) soweit ihre Zahl die Zahl der zu besetzenden Sitze übersteigt.
+
+11
+
+Politische Rechte – G
+
 Art. 26
+
+115.1
+
 Protokoll
+
+1
+
 Das Wahlbüro erstellt für jeden Urnengang ein Protokoll, das die
 detaillierten Ergebnisse der Stimmenauszählung und die vorgenommenen
 Handlungen enthält.
 2 Das Protokoll wird auf dem entsprechenden amtlichen Formular in zwei
 Exemplaren verfasst.
 3 Der Staatsrat kann ergänzende Vorschriften erlassen.
-1
-
 Art. 27
 
 Übermittlung der Ergebnisse
 a) Eidgenössische und kantonale Urnengänge
-1 Bei eidgenössischen und kantonalen Urnengängen werden die
-Stimmzettel oder Wahllisten in ein versiegeltes Paket zusammengefasst
-und vom Wahlbüro zusammen mit einem Exemplar des Protokolls
-unverzüglich dem Oberamtmann zugestellt.
+1 Bei eidgenössischen und kantonalen Urnengängen werden die Stimmzettel
+oder Wahllisten in ein versiegeltes Paket zusammengefasst und vom
+Wahlbüro zusammen mit einem Exemplar des Protokolls unverzüglich dem
+Oberamtmann zugestellt.
 2 Der Oberamtmann übermittelt dem Staatsrat unverzüglich die
 zusammenfassende Tabelle der Ergebnisse seines Bezirks und die
 Protokolle.
@@ -585,19 +622,16 @@ einschlägigen
 Bundesbestimmungen.
 4 Der Staatsrat übermittelt dem Grossen Rat die Ergebnisse der kantonalen
 Urnengänge und die entsprechenden Akten.
-
-12
-
-Politische Rechte – G
-
-115.1
-
 Art. 28
+
 b) Kommunale Urnengänge
+
 Bei kommunalen Urnengängen übermittelt das Wahlbüro unverzüglich ein
 Exemplar des Protokolls an den Oberamtmann.
 Art. 29
+
 Abstimmungsergebnis
+
 Die zur Abstimmung unterbreiteten Vorlagen von Kanton und Gemeinden
 gelten als angenommen, wenn sie von der Mehrheit der Stimmenden,
 berechnet auf der Grundlage der Zahl der gültigen Stimmzettel,
@@ -609,6 +643,13 @@ Aufbewahrung und Vernichtung der Akten
 Die Protokolle und Akten aller eidgenössischen, kantonalen und
 kommunalen Urnengänge werden gemäss den Vorschriften des Staatsrates
 aufbewahrt und vernichtet.
+
+12
+
+Politische Rechte – G
+
+115.1
+
 II. TITEL
 Abstimmungen
 1. KAPITEL
@@ -622,28 +663,27 @@ Art. 32
 Feststellung und Veröffentlichung der Ergebnisse
 1 Bei eidgenössischen Abstimmungen veröffentlicht der Staatsrat die
 kantonalen Ergebnisse des Urnengangs im Amtsblatt.
-2 Bei kantonalen Abstimmungen stellt der Staatsrat das endgültige
-Ergebnis des Urnengangs fest und veröffentlicht es im Amtsblatt.
-
-13
-
-Politische Rechte – G
-
-115.1
-
+2 Bei kantonalen Abstimmungen stellt der Staatsrat das endgültige Ergebnis
+des Urnengangs fest und veröffentlicht es im Amtsblatt.
 2. KAPITEL
 Abstimmungen der Gemeinden
 Art. 33
+
 Einberufung der Stimmberechtigten
+
 Der Gemeinderat beruft die Stimmberechtigten spätestens am Montag der
 sechsten Woche vor dem Urnengang mit einem im Amtsblatt
 veröffentlichten Beschluss ein.
 Art. 34
+
 Feststellung und Veröffentlichung der Ergebnisse
+
 Der Gemeinderat stellt das endgültige Ergebnis des Urnengangs fest und
 schlägt es öffentlich an.
 Art. 35
+
 Abstimmung an der Gemeindeversammlung
+
 Die
 Ausübung
 der
@@ -654,6 +694,13 @@ Rahmen
 der
 Gemeindeversammlungen richtet sich für die in diesem Gesetz nicht
 geregelten Fragen nach dem Gesetz über die Gemeinden.
+
+13
+
+Politische Rechte – G
+
+115.1
+
 III. TITEL
 Wahlen
 1. KAPITEL
@@ -661,8 +708,8 @@ Wahllisten
 Art. 36
 Bezeichnung und ausschliessliche Verwendung der Listen
 1 Jede Wahlliste muss eine Bezeichnung tragen, die sie von den übrigen
-Listen unterscheidet, die im Wahlkreis für die betreffende Wahl
-eingereicht wurden.
+Listen unterscheidet, die im Wahlkreis für die betreffende Wahl eingereicht
+wurden.
 2 Jede politische Partei oder Wählergruppe hat im Bereich des Wahlkreises
 für die betreffende Wahl ein Recht auf die ausschliessliche Verwendung
 der Bezeichnung ihrer Liste.
@@ -674,15 +721,13 @@ Zukunft sichern, solange sie diese nicht geändert haben.
 4 Zur Annahme dieser Erklärung ist befugt:
 a) die Staatskanzlei bei den eidgenössischen und kantonalen Wahlen;
 b) die Gemeindeschreiberei bei den Gemeindewahlen.
-14
-
-Politische Rechte – G
-
-115.1
-
 Art. 37
+
 Berichtigung der Wahllisten
-1 Führt die Bezeichnung einer Wahlliste zu Verwechslungen mit der
+
+1
+
+Führt die Bezeichnung einer Wahlliste zu Verwechslungen mit der
 Bezeichnung einer Wahlliste, die früher eingereicht wurde oder über das
 Recht auf ausschliessliche Verwendung verfügt, oder enthält sie
 Ausdrücke, die für eine Partei, eine Wählergruppe, eine Kandidatin oder
@@ -696,33 +741,34 @@ b) das Oberamt bei den Grossratswahlen und bei der Wahl des
 Oberamtmanns;
 c) die Gemeindeschreiberei bei den Gemeindewahlen.
 3 Ist die Bezeichnung einer Liste streitig, so entscheidet:
+
+14
+
+Politische Rechte – G
+
+115.1
+
 a) der Staatsrat bei den eidgenössischen und kantonalen Wahlen;
 b) der Oberamtmann bei den Gemeindewahlen.
 4 Bei kantonalen und Gemeindewahlen kann gegen den Entscheid gemäss
 den Artikeln 150 ff. Beschwerde geführt werden.
 Art. 38
+
 Druck der Wahllisten
-Bei den kantonalen Wahlen organisiert der Staat den Druck der
-Wahllisten und übernimmt die Druckkosten.
+
+1 Bei den kantonalen Wahlen organisiert der Staat den Druck der Wahllisten
+
+und übernimmt die Druckkosten.
 2 Die Unterzeichnerinnen und Unterzeichner der eingereichten Listen
 können bei der Staatskanzlei zum Selbstkostenpreis weitere Wahllisten
 anfordern.
 3 Bei den Gemeindewahlen entscheidet der Gemeinderat, ob die Gemeinde:
 a) für den Druck der Wahllisten sorgt;
 b) die Druckkosten vollständig oder teilweise übernimmt.
-1
-
 Art. 39
 Inhalt der Wahllisten
 Die den Stimmberechtigten ausgehändigten leeren und gedruckten Listen
 müssen die im Ausführungsreglement aufgeführten Angaben enthalten.
-
-15
-
-Politische Rechte – G
-
-115.1
-
 Art. 40
 Verteilung der Wahllisten
 1 Bei kantonalen Wahlen verteilen die Gemeinden die eingereichten
@@ -742,11 +788,22 @@ Art. 41
 
 Nationalrat
 a) Grundsatz
-Die Nationalratswahlen finden alle vier Jahre statt und richten sich nach
-der Bundesgesetzgebung und den folgenden Bestimmungen.
+Die Nationalratswahlen finden alle vier Jahre statt und richten sich nach der
+Bundesgesetzgebung und den folgenden Bestimmungen.
+
+15
+
+Politische Rechte – G
+
 Art. 42
+
+115.1
+
 b) Einberufung der Stimmberechtigten
-1 Der Staatsrat beruft die Stimmberechtigten spätestens am Montag der
+
+1 Der
+
+Staatsrat beruft die Stimmberechtigten spätestens am Montag der
 achten Woche vor dem Urnengang zur Wahl der Nationalrätinnen und
 Nationalräte ein.
 2 Der Einberufungsbeschluss wird im Amtsblatt veröffentlicht und in den
@@ -764,58 +821,60 @@ Ständerat
 a) Wahlsystem und Zeitpunkt der Wahl
 1 Die Ständeratswahlen erfolgen nach dem Majorzsystem gemäss den
 Bestimmungen dieses Gesetzes.
-16
-
-Politische Rechte – G
-
-115.1
-
-2
-
-Die Mitglieder des Ständerates werden zur gleichen Zeit wie die
+2 Die Mitglieder des Ständerates werden zur gleichen Zeit wie die
 Mitglieder des Nationalrates gewählt.
 Art. 45
 
 b) Übermittlung der Ergebnisse und Amtsantritt
 
 1 Der Staatsrat übermittelt dem Ständerat die Wahlergebnisse.
-2 Die bisherigen Mitglieder des Ständerates bleiben bis zur Vereidigung
+2 Die bisherigen Mitglieder des Ständerates bleiben bis zur Vereidigung der
 
-der gewählten Personen im Amt.
+gewählten Personen im Amt.
 3. KAPITEL
 Wahl in den Ständerat und der Kantons- und Gemeindebehörden
 1. ABSCHNITT
 Gemeinsame Bestimmungen
 Art. 46
+
 Einberufung der Stimmberechtigten
-1 Der Staatsrat beruft die Stimmberechtigten mit einem im Amtsblatt
+
+1
+
+Der Staatsrat beruft die Stimmberechtigten mit einem im Amtsblatt
 veröffentlichten Beschluss ein für:
 a) die Ständeratswahlen;
 b) die Grossrats- und die Staatsratswahlen sowie für die Wahl der
 Oberamtmänner;
-c) die Gesamterneuerungswahlen in den Gemeinden.
-2 Die Stimmberechtigten werden spätestens am Montag der achten Woche
-vor den Wahlen einberufen.
-Art. 47
-Zeitpunkt der Wahlen
-1 Die Gesamterneuerungswahlen des Grossen Rates, des Staatsrates und
-der Oberamtmänner finden alle fünf Jahre an dem vom Staatsrat
-festgesetzten Datum im vierten Quartal statt.
-2 Die Gesamterneuerungswahlen der Gemeinderäte und Generalräte finden
-alle fünf Jahre an dem vom Staatsrat festgesetzten Datum im ersten Quartal
-statt. Die besonderen gesetzlichen Bestimmungen im Bereich der
-Gemeindezusammenschlüsse bleiben vorbehalten.
-Art. 48
-Wählbarkeit
-1 Jede in kantonalen Angelegenheiten stimmberechtigte Person ist in den
-Ständerat, in den Staatsrat und zum Oberamtmann wählbar, sofern sie im
 
-17
+16
 
 Politische Rechte – G
 
 115.1
 
+c) die Gesamterneuerungswahlen in den Gemeinden.
+2 Die Stimmberechtigten werden spätestens am Montag der achten Woche
+vor den Wahlen einberufen.
+Art. 47
+
+Zeitpunkt der Wahlen
+
+1 Die Gesamterneuerungswahlen des Grossen Rates, des Staatsrates und der
+
+Oberamtmänner finden alle fünf Jahre an dem vom Staatsrat festgesetzten
+Datum im vierten Quartal statt.
+2 Die Gesamterneuerungswahlen der Gemeinderäte und Generalräte finden
+alle fünf Jahre an dem vom Staatsrat festgesetzten Datum im ersten Quartal
+statt. Die besonderen gesetzlichen Bestimmungen im Bereich der
+Gemeindezusammenschlüsse bleiben vorbehalten.
+Art. 48
+
+Wählbarkeit
+
+1 Jede in kantonalen Angelegenheiten stimmberechtigte Person ist in den
+
+Ständerat, in den Staatsrat und zum Oberamtmann wählbar, sofern sie im
 Kanton Wohnsitz hat. Wer während drei ganzen Legislaturperioden dem
 Staatsrat angehört hat, ist jedoch nicht wieder wählbar.
 2 Jede stimmberechtigte Person ist in dem Kreis, in dem sie ihren
@@ -824,11 +883,11 @@ und Ersatzpersonen, die während der Legislaturperiode ihren Wahlkreis
 wechseln, können für den Rest der Legislaturperiode ihren Sitz im Grossen
 Rat behalten bzw. für gewählt erklärt werden.
 3 Jede in Gemeindeangelegenheiten stimmberechtigte Person ist in den
-Gemeinderat oder den Generalrat der Gemeinde, in der sie ihren
-politischen Wohnsitz hat, wählbar. Gewählte Personen, die während der
-Legislaturperiode ihren politischen Wohnsitz wechseln, gelten ab dem
-Tag, an dem sie ihre Ausweispapiere in der neuen Wohnsitzgemeinde
-hinterlegt haben, als zurückgetreten.
+Gemeinderat oder den Generalrat der Gemeinde, in der sie ihren politischen
+Wohnsitz hat, wählbar. Gewählte Personen, die während der
+Legislaturperiode ihren politischen Wohnsitz wechseln, gelten ab dem Tag,
+an dem sie ihre Ausweispapiere in der neuen Wohnsitzgemeinde hinterlegt
+haben, als zurückgetreten.
 Art. 49
 
 Unvereinbarkeit
@@ -840,11 +899,18 @@ Mitglieder des Sekretariats des Grossen Rates;
 c) die Oberamtmänner;
 d) die Berufsrichterinnen und -richter sowie die Gerichtsschreiberinnen
 und -schreiber;
+
+17
+
+Politische Rechte – G
+
+115.1
+
 e) die vom Staatsrat oder einer seiner Direktionen angestellten
 Mitarbeiterinnen und Mitarbeiter des Staates, die an der Ausübung der
 vollziehenden Gewalt teilhaben oder in bedeutendem Ausmass an der
-Erarbeitung von Entscheidungsgrundlagen für den Grossen Rat
-beteiligt sind.
+Erarbeitung von Entscheidungsgrundlagen für den Grossen Rat beteiligt
+sind.
 2 Zu den Personen nach Absatz 1 Bst. e gehören insbesondere:
 a) die Staatskanzlerin oder der Staatskanzler, die Vizekanzlerin oder der
 Vizekanzler, die Generalsekretärinnen und -sekretäre und die
@@ -853,16 +919,7 @@ b) die Mitarbeiterinnen und Mitarbeiter der Staatskanzlei;
 c) die Mitglieder des Polizeikommandos;
 d) das Kader der kantonalen Anstalten und der Betriebe, an deren
 Gesellschaftskapital der Staat zu mindestens 50 % beteiligt ist.
-
-18
-
-Politische Rechte – G
-
-115.1
-
-3
-
-Der Grosse Rat entscheidet auf Antrag seiner für die Erwahrung
+3 Der Grosse Rat entscheidet auf Antrag seiner für die Erwahrung
 zuständigen Instanz über die Unvereinbarkeit der in den Grossen Rat
 gewählten Personen.
 4 Nimmt eine Person, die ein als unvereinbar erklärtes Amt innehat, ihre
@@ -870,12 +927,18 @@ Wahl in den Grossen Rat an, so scheidet sie aus dem Amt aus.
 5 Nimmt ein Mitglied des Grossen Rates ein als unvereinbar erklärtes Amt
 an, so scheidet es aus dem Grossen Rat aus.
 Art. 50
+
 b) Gemeindebehörden
+
 Die Unvereinbarkeiten mit dem Amt des Generalrats- oder
 Gemeinderatsmitglieds werden im Gesetz über die Gemeinden geregelt.
 Art. 51
+
 Bildung der Wahllisten
-1 Die Kandidatenlisten werden von den politischen Parteien und
+
+1
+
+Die Kandidatenlisten werden von den politischen Parteien und
 Wählergruppen gebildet.
 2 Jede Liste muss am Kopf eine klare Bezeichnung tragen.
 Art. 52
@@ -889,7 +952,15 @@ Unterzeichnung der Liste aus.
 Unterschrift auf sämtlichen unterzeichneten Listen ungültig.
 3 Die unterzeichnende Person kann ihre Unterschrift nach der Einreichung
 der Liste nicht mehr zurückziehen.
-4 Die Unterzeichnerinnen und Unterzeichner der Liste bestimmen eine
+18
+
+Politische Rechte – G
+
+115.1
+
+4
+
+Die Unterzeichnerinnen und Unterzeichner der Liste bestimmen eine
 bevollmächtigte Person, die mit dem Verkehr mit den Behörden beauftragt
 ist, sowie eine Stellvertreterin oder einen Stellvertreter. Andernfalls gelten
 diejenigen, deren Namen in der Reihenfolge der Unterschriften an erster
@@ -899,13 +970,6 @@ Stellvertreterin bzw. als Stellvertreter.
 oder ihr Stellvertreter, ist berechtigt und verpflichtet, im Namen der
 Unterzeichnerinnen und Unterzeichner die zur Beseitigung von Anständen
 erforderlichen Erklärungen rechtsverbindlich abzugeben.
-
-19
-
-Politische Rechte – G
-
-115.1
-
 Art. 52a
 
 b) Ausnahme
@@ -916,9 +980,8 @@ eine politische Partei, die am Ende des den Wahlen vorangegangenen
 Jahres ordnungsgemäss im Parteienregister registriert war.
 2 Erfüllt eine Partei die Bedingungen nach Absatz 1, so muss sie lediglich
 die rechtsgültigen Unterschriften aller Kandidatinnen und Kandidaten, der
-bevollmächtigten Person, die mit dem Verkehr mit den Behörden
-beauftragt ist, sowie ihrer Stellvertreterin oder ihres Stellvertreters
-einreichen.
+bevollmächtigten Person, die mit dem Verkehr mit den Behörden beauftragt
+ist, sowie ihrer Stellvertreterin oder ihres Stellvertreters einreichen.
 Art. 52b
 
 bb) Parteienregister
@@ -929,8 +992,8 @@ lassen, wenn sie:
 a) die Rechtsform eines Vereins im Sinne der Artikel 60–79 des
 Zivilgesetzbuches aufweist, der aufgrund seiner Statuten vornehmlich
 politische Zwecke verfolgt;
-b) unter dem gleichen Namen mit mindestens drei Mitgliedern im
-Grossen Rat vertreten ist.
+b) unter dem gleichen Namen mit mindestens drei Mitgliedern im Grossen
+Rat vertreten ist.
 2 Zur Eintragung ins Parteienregister reicht die Partei der Staatskanzlei
 folgende Unterlagen und Angaben ein:
 a) ein Exemplar der Statuten;
@@ -939,7 +1002,15 @@ c) Namen und Adressen der präsidierenden und der geschäftsführenden
 Personen der Partei.
 3 Die Staatskanzlei erstellt ein Register über die Angaben der Parteien.
 Dieses Register ist öffentlich.
+
+19
+
+Politische Rechte – G
+
+115.1
+
 4 Jede registrierte Partei meldet der Staatskanzlei umgehend alle Änderungen
+
 ihrer Statuten, ihres Namens und ihres Sitzes sowie der Namen und Adressen
 der präsidierenden und der geschäftsführenden Personen der Partei.
 Art. 53
@@ -951,16 +1022,7 @@ Kandidatur
 ihre Unterschrift auf die Liste setzen.
 2 Fehlt die Unterschrift, so wird der Name vom Organ gestrichen, das für
 die Registrierung der eingereichten Wahllisten zuständig ist.
-
-20
-
-Politische Rechte – G
-
-115.1
-
-3
-
-Die Kandidatin oder der Kandidat kann die Unterschrift nach der
+3 Die Kandidatin oder der Kandidat kann die Unterschrift nach der
 Einreichung der Liste nicht mehr zurückziehen.
 Art. 54
 
@@ -977,18 +1039,20 @@ Vornamen, Beruf, Geburtsjahr, Wohnsitz und gegebenenfalls andere
 geeignete Angaben enthalten, um sie zu identifizieren und von den übrigen
 Kandidatinnen und Kandidaten zu unterscheiden.
 Art. 55
+
 Mehrfachkandidatur
+
+1 Bei
+
 Wahlen nach dem Proporzsystem wird der auf mehreren Listen
 aufgeführte Name einer Person unverzüglich auf sämtlichen Listen
 gestrichen.
 2 Werden die Listen für die Grossratswahlen im gleichen Kreis eingereicht,
 so wird der Name vom Oberamtmann gestrichen; werden sie in
-verschiedenen Kreisen eingereicht, so wird der Name von der
-Staatskanzlei gestrichen.
+verschiedenen Kreisen eingereicht, so wird der Name von der Staatskanzlei
+gestrichen.
 3 Bei Gemeindewahlen wird der Name von der Gemeindeschreiberei
 gestrichen.
-1 Bei
-
 Art. 56
 
 Bereinigung der Wahllisten
@@ -997,28 +1061,20 @@ Bereinigung der Wahllisten
 
 gestrichen:
 a) von der Staatskanzlei bei den Staatsrats- und Ständeratswahlen;
-b) vom Oberamt bei den Grossratswahlen und der Wahl der
-Oberamtmänner;
-c) von der Gemeindeschreiberei bei den Gemeindewahlen.
-2
-Die gestrichenen Personen und die Bevollmächtigten der
-Unterzeichnerinnen
-und
-Unterzeichner
-werden
-unverzüglich
-benachrichtigt.
-
-21
+20
 
 Politische Rechte – G
 
 115.1
 
-3 Sämtliche
-
-Streitigkeiten werden bei kantonalen Wahlen unverzüglich
-dem Staatsrat, bei Gemeindewahlen unverzüglich dem Oberamtmann
+b) vom Oberamt bei den Grossratswahlen und der Wahl der
+Oberamtmänner;
+c) von der Gemeindeschreiberei bei den Gemeindewahlen.
+2
+Die gestrichenen Personen und die Bevollmächtigten der
+Unterzeichnerinnen und Unterzeichner werden unverzüglich benachrichtigt.
+3 Sämtliche Streitigkeiten werden bei kantonalen Wahlen unverzüglich dem
+Staatsrat, bei Gemeindewahlen unverzüglich dem Oberamtmann
 unterbreitet. Die Behörde eröffnet ihren Entscheid den betroffenen
 Personen und den Bevollmächtigten der Unterzeichnerinnen und
 Unterzeichner.
@@ -1038,31 +1094,33 @@ c) der Gemeindeschreiberei bei den Gemeindewahlen.
 2 Die Angaben zu den Personen, welche die gestrichenen Kandidatinnen
 und Kandidaten ersetzen, und die Angaben zur Bereinigung der Wahllisten
 werden dem zuständigen Organ bis spätestens am Montag der fünften
-Woche vor der Wahl um 12 Uhr mitgeteilt. Bei den Ständeratswahlen
-endet die Frist jedoch am Montag der siebten Woche vor der Wahl.
-3 Die Mitteilungen über den Ersatz der für nicht wählbar erklärten
-Personen müssen mit der Unterschrift der neuen Kandidatinnen und
-Kandidaten versehen sein, die bescheinigt, dass sie den Wahlvorschlag
-annehmen. Fehlt diese Unterschrift, stehen die neuen Kandidatinnen oder
-Kandidaten bereits auf einer anderen Wahlliste, sind sie nicht wählbar oder
-wurden nicht alle erforderlichen Angaben zu ihrer Person gemacht, so
-werden sie gestrichen.
-4 Ohne anders lautende Mitteilung der Unterzeichnerinnen und
+Woche vor der Wahl um 12 Uhr mitgeteilt. Bei den Ständeratswahlen endet
+die Frist jedoch am Montag der siebten Woche vor der Wahl.
+3 Die Mitteilungen über den Ersatz der für nicht wählbar erklärten Personen
+müssen mit der Unterschrift der neuen Kandidatinnen und Kandidaten
+versehen sein, die bescheinigt, dass sie den Wahlvorschlag annehmen. Fehlt
+diese Unterschrift, stehen die neuen Kandidatinnen oder Kandidaten bereits
+auf einer anderen Wahlliste, sind sie nicht wählbar oder wurden nicht alle
+erforderlichen Angaben zu ihrer Person gemacht, so werden sie gestrichen.
+4 Ohne
+anders lautende Mitteilung der Unterzeichnerinnen und
 Unterzeichner werden die neuen Kandidatinnen und Kandidaten an den
 Schluss der Liste gesetzt.
 5 Wird die Liste nicht innerhalb der Frist nach Absatz 2 ergänzt oder
 bereinigt, so wird sie auf die gültigen und den formellen Anforderungen
 entsprechenden Kandidaturen beschränkt.
-
-22
+21
 
 Politische Rechte – G
 
+Art. 58
+
 115.1
 
-Art. 58
 Endgültige Wahllisten, Ordnungsnummer
+
 1
+
 Nachdem die Streichungen, Ergänzungen und Bereinigungen
 vorgenommen wurden, erstellt das zuständige Organ die endgültigen
 Kandidatenlisten und versieht sie mit einer Nummer.
@@ -1080,10 +1138,13 @@ Sekretär.
 3 Im Übrigen gelten die Bestimmungen über das Wahlbüro der Gemeinde
 sinngemäss.
 Art. 60
+
 Erwahrung der Wahlen und Veröffentlichung der Ergebnisse
-1 Der Grosse Rat stellt das Ergebnis der Grossrats- und der
-Staatsratswahlen sowie der Wahl der Oberamtmänner gestützt auf die
-Botschaft des Staatsrates verbindlich fest (Erwahrung).
+
+1 Der Grosse Rat stellt das Ergebnis der Grossrats- und der Staatsratswahlen
+
+sowie der Wahl der Oberamtmänner gestützt auf die Botschaft des
+Staatsrates verbindlich fest (Erwahrung).
 2 Bei Gemeindewahlen erfolgt keine Erwahrung.
 3 Der Staatsrat veröffentlicht die Ergebnisse der kantonalen Wahlen im
 Amtsblatt.
@@ -1098,15 +1159,20 @@ Geltungsbereich
 a) Grosser Rat und Generalrat
 Die Grossrats- und Generalratswahlen erfolgen nach dem Proporzsystem
 gemäss den Bestimmungen dieses Gesetzes.
-23
+
+22
 
 Politische Rechte – G
 
+Art. 62
+
 115.1
 
-Art. 62
 b) Gemeinderat
-1 Die Gemeinderatswahlen erfolgen ebenfalls nach dem Proporzsystem,
+
+1 Die
+
+Gemeinderatswahlen erfolgen ebenfalls nach dem Proporzsystem,
 sofern spätestens bis Freitag der siebten Woche vor dem Wahltag um 12
 Uhr ein entsprechendes schriftliches Gesuch eingereicht wird.
 2 Das Gesuch muss auf der Gemeindeschreiberei eingereicht werden und
@@ -1122,11 +1188,14 @@ d) 20 in Gemeinden mit einer zivilrechtlichen Bevölkerung von mehr als
 600 Personen.
 3 Das Gesuch muss spätestens bis Freitag der siebten Woche vor dem
 Wahltag um 18 Uhr öffentlich angeschlagen werden.
-4 Wird innerhalb der Frist nach Artikel 64 Abs. 1 keine Liste eingereicht,
-so wird das Gesuch hinfällig.
+4 Wird innerhalb der Frist nach Artikel 64 Abs. 1 keine Liste eingereicht, so
+wird das Gesuch hinfällig.
 Art. 63
+
 Verteilung der Sitze des Grossen Rates auf die Wahlkreise
+
 1 Die Sitze des Grossen Rates werden wie folgt auf die Wahlkreise verteilt:
+
 a) die Zahl der zivilrechtlichen Bevölkerung wird durch die Zahl der Sitze
 des Grossen Rates dividiert;
 b) die auf das Ergebnis folgende nächsthöhere ganze Zahl stellt den
@@ -1141,7 +1210,7 @@ höchsten Einwohnerzahl zugeteilt.
 Verteilung der Sitze entsprechend der letzten amtlich veröffentlichten
 Statistik der zivilrechtlichen Bevölkerung vor.
 
-24
+23
 
 Politische Rechte – G
 
@@ -1163,8 +1232,12 @@ bei
 der
 Gemeindeschreiberei.
 Art. 65
+
 Unterschriftenzahl
-1 Für die Grossratswahlen muss jede Liste von 50 im entsprechenden
+
+1
+
+Für die Grossratswahlen muss jede Liste von 50 im entsprechenden
 Wahlkreis
 wohnhaften
 und
@@ -1188,18 +1261,18 @@ Art. 66
 Verbot der Listenverbindung
 Bei kantonalen und kommunalen Wahlen sind Listenverbindungen
 verboten.
-
-25
-
-Politische Rechte – G
-
-115.1
-
 3. Beschränkte Kandidatenzahl
 Art. 67
 1 Ist die Zahl der Kandidatinnen und Kandidaten aller Listen gleich gross
 oder kleiner als die Zahl der freien Sitze, so erfolgt keine stille Wahl,
 sondern eine Wahl:
+
+24
+
+Politische Rechte – G
+
+115.1
+
 a) nach den Bestimmungen der Artikel 81 und 82 bei den Grossrats- und
 Generalratswahlen;
 b) nach den Bestimmungen der Artikel 98 ff. bei den
@@ -1228,27 +1301,29 @@ Ordnungsnummer gilt die Listenbezeichnung.
 Art. 69
 
 Stimmenzahl
-von seinem Stimmrecht Gebrauch macht, verfügt über so viele
-Stimmen, als im betreffenden Wahlkreis oder in der betreffenden
-Gemeindebehörde Personen zu wählen sind.
 
 1 Wer
 
-26
-
-Politische Rechte – G
-
-115.1
-
+von seinem Stimmrecht Gebrauch macht, verfügt über so viele
+Stimmen, als im betreffenden Wahlkreis oder in der betreffenden
+Gemeindebehörde Personen zu wählen sind.
 2 Die Namen der überzähligen Personen werden vom Schluss der Liste
-
 ausgehend gestrichen.
 Art. 70
+
 Zuteilung der Stimmen
+
 Die den Kandidatinnen und Kandidaten gegebenen Stimmen
 (Kandidatenstimmen) zählen sowohl für diese selbst als auch für die
 veröffentlichte Wahlliste, auf der sie stehen.
+
+25
+
+Politische Rechte – G
+
 Art. 71
+
+115.1
 
 Zusatzstimmen
 
@@ -1257,14 +1332,14 @@ Zusatzstimmen
 die nicht namentlich abgegebenen Stimmen der Partei oder Wählergruppe
 zugewiesen, deren Bezeichnung oder Ordnungsnummer am Kopf der Liste
 steht.
-2 Fehlen Bezeichnung und Ordnungsnummer oder enthält die Liste
-mehrere Bezeichnungen oder Ordnungsnummern, so zählen die nicht
-abgegebenen Stimmen als leere Stimmen.
+2 Fehlen Bezeichnung und Ordnungsnummer oder enthält die Liste mehrere
+Bezeichnungen oder Ordnungsnummern, so zählen die nicht abgegebenen
+Stimmen als leere Stimmen.
 3 Namen, die auf keiner endgültigen Wahlliste stehen, gelten als nicht
 geschrieben.
 Art. 72
 Auszählung der Stimmen
-1 Nach der Schliessung des Urnengangs zählen die Wahlbüros der
+Nach der Schliessung des Urnengangs zählen die Wahlbüros der
 Gemeinden die Stimmen aus.
 2 Sie ermitteln:
 a) die Zahl der Stimmen, welche die einzelnen Kandidatinnen und
@@ -1280,21 +1355,18 @@ c) die Gesamtzahl der Kandidatenstimmen und der Zusatzstimmen
 (Listenstimmen).
 3 Bei den Grossratswahlen übermitteln die Wahlbüros der Gemeinden die
 Ergebnisse dem Kreiswahlbüro.
+1
+
 Art. 73
+
 Zusammenfassung und Verteilung
-1 Die Wahlbüros des Kreises bzw. der Gemeinden verteilen die Sitze
+
+1 Die
+
+Wahlbüros des Kreises bzw. der Gemeinden verteilen die Sitze
 anschliessend gemäss den folgenden Bestimmungen auf die einzelnen
 Listen.
-
-27
-
-Politische Rechte – G
-
-115.1
-
-2
-
-Bei den Grossratswahlen fasst das Kreiswahlbüro die abgegebenen
+2 Bei den Grossratswahlen fasst das Kreiswahlbüro die abgegebenen
 Stimmen aufgrund der Protokolle und Listen zusammen, die ihm von den
 Wahlbüros der Gemeinden zugestellt wurden.
 Art. 74
@@ -1305,10 +1377,21 @@ Erste Verteilung der Sitze auf die Listen
 
 vergrösserte Zahl der zu vergebenden Sitze geteilt. Die nächsthöhere ganze
 Zahl heisst Verteilungszahl (Wahlquotient).
-2 Jeder Liste werden so viele Sitze zugeteilt, als die Verteilungszahl in
-ihrer Stimmenzahl enthalten ist.
+2 Jeder Liste werden so viele Sitze zugeteilt, als die Verteilungszahl in ihrer
+Stimmenzahl enthalten ist.
+
+26
+
+Politische Rechte – G
+
 Art. 75
+
+115.1
+
 Weitere Verteilungen
+
+1
+
 Die verbliebenen Sitze werden einzeln und nacheinander nach den
 folgenden Regeln zugeteilt:
 a) die Stimmenzahl jeder Liste wird durch die um eins vergrösserte
@@ -1319,8 +1402,8 @@ c) haben mehrere Listen aufgrund des gleichen Quotienten den gleichen
 Anspruch auf den nächsten Sitz, so erhält jene unter diesen Listen den
 nächsten Sitz, die bei der Teilung nach Artikel 74 Abs. 2 den grössten
 Rest erzielte;
-d) falls noch immer mehrere Listen den gleichen Anspruch haben, geht
-der Sitz an jene dieser Listen, welche die grösste Parteistimmenzahl
+d) falls noch immer mehrere Listen den gleichen Anspruch haben, geht der
+Sitz an jene dieser Listen, welche die grösste Parteistimmenzahl
 aufweist;
 e) haben immer noch mehrere Listen den gleichen Anspruch, so erhält
 jene dieser Listen den nächsten Sitz, bei der die für die Wahl in
@@ -1328,24 +1411,17 @@ Betracht kommende Person die grösste Stimmenzahl aufweist;
 f) weisen mehrere solche Kandidatinnen oder Kandidaten die gleiche
 Stimmenzahl auf, so entscheidet das Los.
 2 Dieses Vorgehen wird so lange wiederholt, bis alle Sitze zugeteilt sind.
-1
-
 Art. 76
+
 Gewählte und Ersatzleute
+
 1 Sobald die Zahl der den einzelnen Listen zugeteilten Sitze bekannt ist,
+
 werden die Kandidatinnen und Kandidaten mit den meisten Stimmen für
 gewählt erklärt.
 2 Die nicht gewählten Personen jeder Liste (Ersatzleute) werden in der
 Reihenfolge ihrer Stimmenzahl in das Protokoll eingetragen.
-28
-
-Politische Rechte – G
-
-115.1
-
-3 Haben
-
-mehrere Kandidatinnen oder Kandidaten dieselbe Stimmenzahl
+3 Haben mehrere Kandidatinnen oder Kandidaten dieselbe Stimmenzahl
 erzielt und verzichtet niemand auf die Annahme der Wahl, so entscheidet
 das Los in Anwesenheit der Betroffenen. Wer durch das Los ausscheidet
 oder wer verzichtet, behält seinen Platz im Verzeichnis der Ersatzleute.
@@ -1355,6 +1431,13 @@ b) das Wahlbüro bei den Generalrats- und Gemeinderatswahlen.
 5 Erzielt eine Liste mehr Sitze, als sie Kandidatinnen und Kandidaten
 enthält, so wird für die verbleibenden Sitze eine Ergänzungswahl
 durchgeführt.
+
+27
+
+Politische Rechte – G
+
+115.1
+
 5. Vakanz und Ergänzungswahl
 Art. 77
 
@@ -1366,8 +1449,7 @@ a) vom Oberamtmann bei Grossratswahlen;
 b) vom Gemeinderat bei Generalrats- und Gemeinderatswahlen.
 2 Nach der Proklamation hat die erste Ersatzperson 3 Tage Zeit, um auf die
 Wahl zu verzichten. Verzichtet sie, so rückt die nachfolgende Person an
-ihre Stelle. Bei einer späteren Vakanz wird ihr Name wieder
-berücksichtigt.
+ihre Stelle. Bei einer späteren Vakanz wird ihr Name wieder berücksichtigt.
 3 Haben mehrere Ersatzleute dieselbe Stimmenzahl erzielt, so gilt
 Artikel 76 Abs. 3 und 4 sinngemäss.
 Art. 78
@@ -1383,27 +1465,29 @@ Artikels und von Artikel 80 gemäss den Bestimmungen über die
 Gesamterneuerungswahlen organisiert.
 2 Die Ergänzungswahl muss grundsätzlich spätestens acht Wochen nach
 Freiwerden eines Sitzes oder, falls noch Sitze zu vergeben sind, nach der
+Proklamation der gewählten Personen durchgeführt werden (Art. 76 Abs. 5,
+78 und 82 Abs. 5).
+3 Wird ein Sitz im letzten halben Jahr vor den Gesamterneuerungswahlen
+frei, so findet keine Ergänzungswahl statt.
+4 Wurde für die Gesamterneuerungswahl des Gemeinderates ein Gesuch um
+Durchführung nach dem Proporzsystem eingereicht, so muss die
+Ergänzungswahl nach demselben Verfahren erfolgen.
+5…
+Art. 80
 
-29
+b) Beschränkte Kandidatenzahl
+
+1 Ist die Zahl der Kandidatinnen und Kandidaten aller eingereichten Listen
+
+bei einer Ergänzungswahl gleich gross oder kleiner als die Zahl der zu
+besetzenden Sitze, so werden die Kandidatinnen und Kandidaten ohne
+Urnengang für gewählt erklärt:
+28
 
 Politische Rechte – G
 
 115.1
 
-Proklamation der gewählten Personen durchgeführt werden (Art. 76
-Abs. 5, 78 und 82 Abs. 5).
-3 Wird ein Sitz im letzten halben Jahr vor den Gesamterneuerungswahlen
-frei, so findet keine Ergänzungswahl statt.
-4 Wurde für die Gesamterneuerungswahl des Gemeinderates ein Gesuch
-um Durchführung nach dem Proporzsystem eingereicht, so muss die
-Ergänzungswahl nach demselben Verfahren erfolgen.
-5…
-Art. 80
-b) Beschränkte Kandidatenzahl
-1 Ist die Zahl der Kandidatinnen und Kandidaten aller eingereichten Listen
-bei einer Ergänzungswahl gleich gross oder kleiner als die Zahl der zu
-besetzenden Sitze, so werden die Kandidatinnen und Kandidaten ohne
-Urnengang für gewählt erklärt:
 a) vom Oberamtmann bei den Grossratswahlen;
 b) vom Gemeinderat bei den Generalrats- und Gemeinderatswahlen.
 2 Sind alle Sitze vergeben, so wird der Beschluss zur Einberufung der
@@ -1411,8 +1495,8 @@ Stimmberechtigten des betreffenden Kreises oder der betreffenden
 Gemeinde von der zuständigen Behörde aufgehoben.
 3 Verbleiben nach der Proklamation der in stiller Wahl gewählten Personen
 noch freie Sitze, so wird die Einberufung der Stimmberechtigten des
-betreffenden Kreises oder der betreffenden Gemeinde aufrechterhalten,
-und der Urnengang findet gemäss den Bestimmungen über die Wahl ohne
+betreffenden Kreises oder der betreffenden Gemeinde aufrechterhalten, und
+der Urnengang findet gemäss den Bestimmungen über die Wahl ohne
 Einreichung von Listen statt.
 6. Wahl ohne Einreichung von Listen
 Art. 81
@@ -1426,13 +1510,6 @@ annehmen. Bleibt die Erklärung aus, so gilt die Wahl als abgelehnt.
 3 Zuständig, um die Betroffenen über die erzielten Stimmen zu informieren
 und ihre Erklärungen entgegenzunehmen, ist:
 a) der Oberamtmann bei den Grossratswahlen;
-
-30
-
-Politische Rechte – G
-
-115.1
-
 b) die
 Gemeindeschreiberei
 bei
@@ -1442,8 +1519,11 @@ Gemeinderatswahlen.
 4 Die Personen, welche die Wahl ablehnen, und die nicht wählbaren
 Personen werden vom Wahlbüro gestrichen.
 Art. 82
+
 Gewählte und Ersatzleute
+
 1 Die Personen, die ihre Wahl angenommen haben, werden für gewählt
+
 erklärt.
 2 Die nicht gewählten Personen werden in der Reihenfolge ihrer
 Stimmenzahl in das Protokoll eingetragen (Ersatzleute).
@@ -1452,6 +1532,12 @@ niemand auf die Annahme der Wahl, so entscheidet das Los in
 Anwesenheit der Betroffenen. Wer durch das Los ausscheidet oder wer
 verzichtet, behält seinen Platz im Verzeichnis der Ersatzleute.
 4 Zuständig für die Proklamation der Gewählten und den Losentscheid ist:
+29
+
+Politische Rechte – G
+
+115.1
+
 a) der Oberamtmann bei den Grossratswahlen;
 b) das Wahlbüro bei den Generalrats- und Gemeinderatswahlen.
 5 Verbleiben noch freie Sitze, so wird eine Ergänzungswahl durchgeführt.
@@ -1466,24 +1552,25 @@ Gesetzes.
 2 Die Gemeinderatswahlen erfolgen nach dem Majorzsystem, sofern kein
 Gesuch um Durchführung nach dem Proporzsystem eingereicht wurde.
 Art. 84
+
 Einreichung der Wahllisten
-1 Die Kandidatenlisten müssen bis spätestens am Montag der sechsten
+
+1 Die
+
+Kandidatenlisten müssen bis spätestens am Montag der sechsten
 Woche vor dem Wahltag um 12 Uhr eingereicht werden. Bei den
 Ständeratswahlen endet die Frist jedoch am Montag der achten Woche vor
 der Wahl.
 2 Die Listen müssen eingereicht werden:
-31
-
-Politische Rechte – G
-
-115.1
-
 a) bei der Staatskanzlei für die Ständerats- und Staatsratswahlen;
 b) beim Oberamt für die Wahl des Oberamtmanns;
 c) bei der Gemeindeschreiberei für die Gemeinderatswahlen.
 Art. 85
+
 Unterschriftenzahl
+
 1 Für die Ständerats- und Staatsratswahlen muss jede Liste von mindestens
+
 50 im Kanton wohnhaften Stimmberechtigten eigenhändig unterzeichnet
 sein. Artikel 52a bleibt vorbehalten.
 2 Für die Wahl der Oberamtmänner muss jede Liste von mindestens 50 im
@@ -1494,6 +1581,12 @@ folgenden Zahl von Stimmberechtigten mit Wohnsitz in der betreffenden
 Gemeinde eigenhändig unterzeichnet sein:
 a) 5 in Gemeinden mit einer zivilrechtlichen Bevölkerung von weniger als
 100 Personen;
+30
+
+Politische Rechte – G
+
+115.1
+
 b) 10 in Gemeinden mit einer zivilrechtlichen Bevölkerung von 100 bis
 300 Personen;
 c) 15 in Gemeinden mit einer zivilrechtlichen Bevölkerung von 301 bis
@@ -1514,16 +1607,7 @@ Art. 87
 Stimmenzahl
 1 Wer von seinem Stimmrecht Gebrauch macht, verfügt über so viele
 Stimmen, als im betreffenden Wahlkreis Personen zu wählen sind.
-
-32
-
-Politische Rechte – G
-
-115.1
-
-2
-
-Die überzähligen Namen werden vom Schluss der Liste ausgehend
+2 Die überzähligen Namen werden vom Schluss der Liste ausgehend
 gestrichen.
 Art. 88
 
@@ -1537,17 +1621,24 @@ Kandidaten und stellen die Ergebnisse dem Oberamt zu.
 3 Bei den kantonalen Wahlen übermittelt das Oberamt die Ergebnisse
 anschliessend der Staatskanzlei zur Zusammenstellung.
 Art. 89
-
 Ermittlung der im ersten Wahlgang gewählten Personen
-
-1 Im ersten Wahlgang ist gewählt, wer das absolute Mehr der gültigen
-
+Im ersten Wahlgang ist gewählt, wer das absolute Mehr der gültigen
 Listen erreicht hat, wobei die Enthaltungen und die leeren Listen nicht
 gezählt werden.
 2 Haben im ersten Wahlgang mehr Kandidatinnen und Kandidaten das
 absolute Mehr erreicht, als Sitze zu besetzen sind, so sind nach Massgabe
 der zu besetzenden Sitze die Personen mit den meisten Stimmen gewählt.
-3 Bei Stimmengleichheit entscheidet das Los, das in Anwesenheit der
+1
+
+31
+
+Politische Rechte – G
+
+115.1
+
+3
+
+Bei Stimmengleichheit entscheidet das Los, das in Anwesenheit der
 Betroffenen von der Staatskanzlerin oder dem Staatskanzler, bei
 Gemeinderatswahlen vom Oberamtmann gezogen wird.
 Art. 90
@@ -1555,8 +1646,8 @@ Art. 90
 Zweiter Wahlgang
 a) Zeitpunkt des Urnengangs und zulässige Kandidaturen
 1 Verbleiben nach dem ersten Wahlgang noch freie Sitze, so wird ein
-zweiter Wahlgang durchgeführt, der grundsätzlich 21 Tage nach dem
-ersten stattfindet.
+zweiter Wahlgang durchgeführt, der grundsätzlich 21 Tage nach dem ersten
+stattfindet.
 2 Am zweiten Wahlgang können die im ersten Wahlgang nicht gewählten
 Personen teilnehmen, wobei ihre Zahl die doppelte Zahl der noch zu
 besetzenden Sitze nicht überschreiten darf. Übersteigt sie diese Zahl, so
@@ -1568,16 +1659,9 @@ dadurch überschritten wird.
 4 Am zweiten Wahlgang können nur die Personen teilnehmen, deren
 Stimmenzahl im ersten Wahlgang mehr als 5 % der Zahl der gültigen
 Wahllisten betragen hat.
-
-33
-
-Politische Rechte – G
-
-115.1
-
 Art. 91
 b) Rückzug von Kandidaturen und Ersatz
-1 Die zum zweiten Wahlgang zugelassenen Personen können ihre
+Die zum zweiten Wahlgang zugelassenen Personen können ihre
 Kandidatur zurückziehen. Sie müssen dies bis spätestens am Mittwoch der
 dritten Woche vor der Wahl um 12 Uhr mitteilen:
 a) der Staatskanzlei bei den Ständerats- und Staatsratswahlen;
@@ -1592,10 +1676,19 @@ können ersetzt werden.
 2bis Für die Personen, die im ersten Wahlgang nicht gewählt wurden und die
 Stimmenzahl nach Artikel 90 Abs. 4 nicht erreicht haben, können keine
 Ersatzvorschläge gemacht werden.
-3 Die Mitteilungen zur Bereinigung der Ersatzkandidaturen müssen bis
+1
+
+32
+
+Politische Rechte – G
+
+115.1
+
+3 Die
+
+Mitteilungen zur Bereinigung der Ersatzkandidaturen müssen bis
 spätestens am Freitag der dritten Woche vor dem Wahltag um 18 Uhr
-erfolgen. Andernfalls wird die als Ersatz vorgeschlagene Person
-gestrichen.
+erfolgen. Andernfalls wird die als Ersatz vorgeschlagene Person gestrichen.
 Art. 92
 
 c) Ermittlung der gewählten Personen
@@ -1607,7 +1700,11 @@ c) Ermittlung der gewählten Personen
 Betroffenen von der Staatskanzlerin oder dem Staatskanzler, bei
 Gemeinderatswahlen vom Oberamtmann gezogen wird.
 Art. 93
+
 Ergänzungswahl
+
+1
+
 Wird während der Legislaturperiode ein Sitz frei, so wird eine
 Ergänzungswahl gemäss den ordentlichen Bestimmungen durchgeführt.
 2 Der erste Wahlgang der Ergänzungswahl muss spätestens acht Wochen
@@ -1616,18 +1713,13 @@ nach dem Freiwerden des Sitzes stattfinden.
 frei, so findet keine Ergänzungswahl statt.
 4 Der Zeitpunkt der Wahl wird vom Staatsrat bzw. vom Gemeinderat
 festgesetzt.
-1
-
-34
-
-Politische Rechte – G
-
-115.1
-
 Art. 94
+
 Proklamation der Gewählten, Vereidigung und Amtsantritt
-1 Die in den Staatsrat gewählten Personen werden vom Staatsrat für
-gewählt erklärt und vom Grossen Rat vereidigt.
+
+1 Die in den Staatsrat gewählten Personen werden vom Staatsrat für gewählt
+
+erklärt und vom Grossen Rat vereidigt.
 2 Der Staatsrat erklärt die zum Oberamtmann gewählten Personen für
 gewählt und vereidigt sie.
 3 Die in den Gemeinderat gewählten Personen werden vom Wahlbüro für
@@ -1642,16 +1734,26 @@ Art. 95
 Gesamterneuerungswahlen
 a) Erster Wahlgang
 1 Im ersten Wahlgang findet keine stille Wahl statt.
+
+33
+
+Politische Rechte – G
+
+115.1
+
 2 Ist die Zahl der Kandidatinnen und Kandidaten aller eingereichten Listen
-gleich gross oder kleiner als die Zahl der zu besetzenden Sitze, so wird
-eine Wahl gemäss den Bestimmungen über die Wahl ohne Einreichung
-von Listen durchgeführt.
+
+gleich gross oder kleiner als die Zahl der zu besetzenden Sitze, so wird eine
+Wahl gemäss den Bestimmungen über die Wahl ohne Einreichung von
+Listen durchgeführt.
 3 Die eingereichten Listen bleiben gültig. Sie werden gemäss den
 ordentlichen Bestimmungen gedruckt und verteilt.
-
 Art. 96
+
 b) Zweiter Wahlgang
+
 1 Ist die Zahl der Kandidatinnen und Kandidaten im zweiten Wahlgang
+
 gleich gross oder kleiner als die Zahl der verbleibenden Sitze, so werden
 alle Kandidatinnen und Kandidaten ohne Urnengang für gewählt erklärt.
 2 Verbleiben
@@ -1668,41 +1770,46 @@ Ergänzungswahl
 bei einer Ergänzungswahl gleich gross oder kleiner als die Zahl der zu
 besetzenden Sitze, so werden die Kandidatinnen und Kandidaten ohne
 Urnengang für gewählt erklärt.
-35
+2 Sind alle Sitze vergeben, so wird der Beschluss zur Einberufung der
+Stimmberechtigten des betreffenden Kreises oder der betreffenden
+Gemeinde von der zuständigen Behörde aufgehoben.
+3 Verbleiben nach der Proklamation der in stiller Wahl gewählten Personen
+noch freie Sitze, so wird die Einberufung der Stimmberechtigten des
+betreffenden Kreises oder der betreffenden Gemeinde aufrechterhalten, und
+der Urnengang findet gemäss den Bestimmungen über die Wahl ohne
+Einreichung von Listen statt.
+3. Wahl ohne Einreichung von Listen
+Art. 98
+
+Grundsatz
+
+Wurde keine Liste eingereicht, so können die Stimmberechtigten für jede
+wählbare Person stimmen.
+Art. 99
+
+Erster Wahlgang
+
+1 Im ersten Wahlgang werden alle wählbaren Personen für gewählt erklärt,
+
+die das absolute Mehr der gültigen Listen erreicht haben, wobei die
+Enthaltungen und die leeren Listen nicht gezählt werden.
+
+34
 
 Politische Rechte – G
 
 115.1
 
-2 Sind
-
-alle Sitze vergeben, so wird der Beschluss zur Einberufung der
-Stimmberechtigten des betreffenden Kreises oder der betreffenden
-Gemeinde von der zuständigen Behörde aufgehoben.
-3 Verbleiben nach der Proklamation der in stiller Wahl gewählten Personen
-noch freie Sitze, so wird die Einberufung der Stimmberechtigten des
-betreffenden Kreises oder der betreffenden Gemeinde aufrechterhalten,
-und der Urnengang findet gemäss den Bestimmungen über die Wahl ohne
-Einreichung von Listen statt.
-3. Wahl ohne Einreichung von Listen
-Art. 98
-Grundsatz
-Wurde keine Liste eingereicht, so können die Stimmberechtigten für jede
-wählbare Person stimmen.
-Art. 99
-Erster Wahlgang
-1 Im ersten Wahlgang werden alle wählbaren Personen für gewählt erklärt,
-die das absolute Mehr der gültigen Listen erreicht haben, wobei die
-Enthaltungen und die leeren Listen nicht gezählt werden.
 2 Die Personen, die das absolute Mehr erreicht haben, werden unverzüglich
+
 informiert:
 a) von der Staatskanzlei bei den Ständerats- und Staatsratswahlen sowie
 der Wahl des Oberamtmanns;
 b) vom Wahlbüro bei den Gemeinderatswahlen.
-3 Die Personen, die das absolute Mehr erreicht haben, müssen bis
-spätestens an dem auf den Urnengang folgenden Mittwoch um 12 Uhr
-erklären, ob sie die Wahl annehmen. Bleibt die Erklärung aus, so gilt die
-Wahl als abgelehnt.
+3 Die Personen, die das absolute Mehr erreicht haben, müssen bis spätestens
+an dem auf den Urnengang folgenden Mittwoch um 12 Uhr erklären, ob sie
+die Wahl annehmen. Bleibt die Erklärung aus, so gilt die Wahl als
+abgelehnt.
 4 Das Wahlbüro streicht die Namen der Personen, die die Wahl ablehnen,
 und der nicht wählbaren Personen.
 5 Wenn mehr Personen das absolute Mehr erreicht haben und die Wahl
@@ -1710,33 +1817,36 @@ annehmen, als Personen zu wählen sind, so werden nach Massgabe der zu
 besetzenden Sitze diejenigen Personen mit den wenigsten Stimmen nicht
 berücksichtigt. Bei Stimmengleichheit entscheidet das Los, das in
 Anwesenheit der Betroffenen gezogen wird:
-a) von der Staatskanzlerin oder vom Staatskanzler bei den Ständeratsund Staatsratswahlen sowie bei der Wahl der Oberamtmänner;
+a) von der Staatskanzlerin oder vom Staatskanzler bei den Ständerats- und
+Staatsratswahlen sowie bei der Wahl der Oberamtmänner;
 b) vom Oberamtmann bei den Gemeinderatswahlen.
-36
-
-Politische Rechte – G
-
-115.1
-
 Art. 100
 
 Zweiter Wahlgang
 a) Zeitpunkt des Urnengangs und zulässige Kandidaturen
 1 Verbleiben nach dem ersten Wahlgang noch freie Sitze, so wird ein
-zweiter Wahlgang durchgeführt, der grundsätzlich 21 Tage nach dem
-ersten Wahlgang stattfindet.
+zweiter Wahlgang durchgeführt, der grundsätzlich 21 Tage nach dem ersten
+Wahlgang stattfindet.
 2 Am zweiten Wahlgang können die im ersten Wahlgang nicht gewählten
 Personen teilnehmen, wobei ihre Zahl die doppelte Zahl der noch zu
-besetzenden Sitze nicht überschreiten darf. Auf Antrag der Behörde
-müssen sie ihre Teilnahme am zweiten Wahlgang bis spätestens am Freitag
-der dritten Woche vor dem Wahltag um 12 Uhr bestätigen:
+besetzenden Sitze nicht überschreiten darf. Auf Antrag der Behörde müssen
+sie ihre Teilnahme am zweiten Wahlgang bis spätestens am Freitag der
+dritten Woche vor dem Wahltag um 12 Uhr bestätigen:
 a) bei der Staatskanzlei für die Ständerats- und Staatsratswahlen;
 b) beim Oberamt für die Wahl des Oberamtmanns;
 c) bei der Gemeindeschreiberei für die Gemeinderatswahlen.
 3 Ziehen sich die Personen, die zum zweiten Wahlgang zugelassen sind,
 zurück, so können die Personen, die weniger Stimmen erzielt haben, nach
 Massgabe der erreichten Stimmenzahl an ihre Stelle treten.
+
+35
+
+Politische Rechte – G
+
+115.1
+
 4 Ist die Zahl der Kandidatinnen und Kandidaten im zweiten Wahlgang
+
 gleich gross oder kleiner als die Zahl der verbleibenden Sitze, so werden
 alle Kandidatinnen und Kandidaten ohne Urnengang für gewählt erklärt.
 5 Verbleiben
@@ -1753,13 +1863,6 @@ erzielt hat (relatives Mehr).
 2 Bei Stimmengleichheit entscheidet das Los, das in Anwesenheit der
 Betroffenen von der Staatskanzlerin oder vom Staatskanzler, bei
 Gemeinderatswahlen vom Oberamtmann gezogen wird.
-
-37
-
-Politische Rechte – G
-
-115.1
-
 IV. TITEL
 Ausübung der Volksrechte
 1. KAPITEL
@@ -1782,27 +1885,32 @@ e) die Volksabstimmung über ein Gesetz oder Dekret, das eine neue
 Nettoausgabe zur Folge hat, die 1 % des Totals der Ausgaben der
 letzten vom Grossen Rat genehmigten Staatsrechnung übersteigt
 (obligatorisches Finanzreferendum);
-f) die von mindestens 6000 in kantonalen Angelegenheiten
-stimmberechtigten Personen oder einem Viertel der Mitglieder des
-Grossen Rates verlangte Volksabstimmung über ein Gesetz oder ein
-Dekret, das eine neue Nettoausgabe zur Folge hat, die ¼ % des Totals
-der Ausgaben der letzten vom Grossen Rat genehmigten
-Staatsrechnung übersteigt, oder das einen Studienkredit von regionaler
-oder kantonaler Bedeutung betrifft (fakultatives Finanzreferendum);
-g) die von mindestens 300 in kantonalen Angelegenheiten
-stimmberechtigten Personen unterzeichnete Volksmotion.
-Art. 103 Vom Grossen Rat beschlossene Verfassungsrevision
-1 Beschliesst der Grosse Rat die Totalrevision der Kantonsverfassung, so
-findet die Volksabstimmung innert einem Jahr seit der Verabschiedung des
-Dekrets über die Einleitung der Revision statt. Im Übrigen gelten die
-38
+
+36
 
 Politische Rechte – G
 
 115.1
 
-Bestimmungen über die Volksinitiative zur Einleitung der Totalrevision
-der Verfassung sinngemäss.
+f) die von mindestens 6000 in kantonalen Angelegenheiten
+stimmberechtigten Personen oder einem Viertel der Mitglieder des
+Grossen Rates verlangte Volksabstimmung über ein Gesetz oder ein
+Dekret, das eine neue Nettoausgabe zur Folge hat, die ¼ % des Totals
+der Ausgaben der letzten vom Grossen Rat genehmigten Staatsrechnung
+übersteigt, oder das einen Studienkredit von regionaler oder kantonaler
+Bedeutung betrifft (fakultatives Finanzreferendum);
+g) die von mindestens 300 in kantonalen Angelegenheiten
+stimmberechtigten Personen unterzeichnete Volksmotion.
+Art. 103
+
+Vom Grossen Rat beschlossene Verfassungsrevision
+
+1 Beschliesst der Grosse Rat die Totalrevision der Kantonsverfassung, so
+
+findet die Volksabstimmung innert einem Jahr seit der Verabschiedung des
+Dekrets über die Einleitung der Revision statt. Im Übrigen gelten die
+Bestimmungen über die Volksinitiative zur Einleitung der Totalrevision der
+Verfassung sinngemäss.
 2 Beschliesst der Grosse Rat die Teilrevision der Kantonsverfassung, so
 findet die Volksabstimmung innert 180 Tagen seit der Verabschiedung des
 Dekrets statt, mit dem der Grosse Rat die Vorlage dem Volk unterbreitet.
@@ -1815,18 +1923,35 @@ Bestimmungen über das Gesetzesreferendum.
 2. KAPITEL
 Unterschriftenbogen in kantonalen Angelegenheiten (Initiative und
 Referendum)
-Art. 105 Eigenhändige Unterschrift
+Art. 105
+
+Eigenhändige Unterschrift
+
 1 Wer eine Initiative oder ein Referendumsbegehren unterstützt, muss den
+
 Unterschriftenbogen eigenhändig unterzeichnen und handschriftlich
 ausfüllen.
 2 Schreibunfähige können die Eintragung ihres Namenszuges durch eine
 Person ihrer Wahl vornehmen lassen. Diese setzt ihre eigene Unterschrift
 zum Namenszug der schreibunfähigen Person und bewahrt über den Inhalt
 der empfangenen Anweisungen Stillschweigen.
+
+37
+
+Politische Rechte – G
+
+115.1
+
 3 Wer für eine Drittperson unterschreibt, macht sich strafbar (Art. 282 des
+
 Schweizerischen Strafgesetzbuchs).
-Art. 106 Inhalt der Bogen
-1 Die Unterschriften zur Unterstützung einer Initiative oder eines
+Art. 106
+
+Inhalt der Bogen
+
+1
+
+Die Unterschriften zur Unterstützung einer Initiative oder eines
 Referendumsbegehrens müssen auf Bogen gesetzt werden, welche die
 erforderlichen Angaben zur Person der Unterzeichnenden und zum
 Gegenstand der Unterschriftensammlung enthalten, sonst sind sie ungültig.
@@ -1834,12 +1959,6 @@ Gegenstand der Unterschriftensammlung enthalten, sonst sind sie ungültig.
 a) den Namen und Vornamen der unterzeichnenden Person;
 b) ihr Geburtsdatum (Tag, Monat, Jahr);
 c) ihre genaue Adresse;
-39
-
-Politische Rechte – G
-
-115.1
-
 d) ihre Unterschrift.
 3 Die Angaben zum Gegenstand der Unterschriftensammlung umfassen:
 a) den Namen der Gemeinde, in deren Stimmregister die
@@ -1853,20 +1972,31 @@ gesammelt werden, die im Stimmregister der auf dem Bogen angegebenen
 Gemeinde eingetragen sind.
 5 Werden diese Formvorschriften nicht eingehalten, so sind die
 Unterschriften ungültig.
-Art. 107 Einreichung der Bogen
+Art. 107
+
+Einreichung der Bogen
+
 1
+
 Die Unterschriftenbogen müssen vor Ablauf der für die
 Unterschriftensammlung vorgesehenen Frist bei der Staatskanzlei
 eintreffen.
 2 Ist dies nicht der Fall, so stellt die Staatskanzlei durch einen im Amtsblatt
 veröffentlichten Entscheid fest, dass die Initiative oder das
 Referendumsbegehren nicht zustande gekommen ist.
+
+38
+
+Politische Rechte – G
+
+115.1
+
 Art. 108
 
 Prüfung der Unterschriften
 a) Fristen
-1 Die Staatskanzlei übermittelt die Unterschriftenbogen innert 20 Tagen
-seit der Einreichung der Initiative oder des Referendumsbegehrens den
+1 Die Staatskanzlei übermittelt die Unterschriftenbogen innert 20 Tagen seit
+der Einreichung der Initiative oder des Referendumsbegehrens den
 Gemeinden zur Prüfung.
 2 Die Gemeinden haben 20 Tage Zeit, um die Unterschriftenbogen zu
 prüfen und sie der Staatskanzlei zur Auszählung zurückzuschicken.
@@ -1877,39 +2007,38 @@ Art. 109 b) Bestätigung
 1 Die für das Stimmregister verantwortliche Person bestätigt am Schluss
 jedes Unterschriftenbogens oder gesamthaft für mehrere Bogen, dass die
 Unterzeichnerinnen und Unterzeichner am Tag, an dem die Gemeinde die
-
-40
-
-Politische Rechte – G
-
-115.1
-
 Listen erhalten hat, im Stimmregister eingetragen und in kantonalen
 Angelegenheiten stimmberechtigt sind.
 2 Sie gibt die Personen an, die diese Bedingungen nicht erfüllen, und
 streicht die überzähligen Unterschriften einer stimmberechtigten Person für
 denselben Gegenstand.
-3 Die Bestätigung muss datiert sein, die Zahl der gültigen Unterschriften
-für den betreffenden Gegenstand enthalten und von der für das
-Stimmregister verantwortlichen Person unterzeichnet sein. Es darf keine
-Gebühr erhoben werden.
+3 Die Bestätigung muss datiert sein, die Zahl der gültigen Unterschriften für
+den betreffenden Gegenstand enthalten und von der für das Stimmregister
+verantwortlichen Person unterzeichnet sein. Es darf keine Gebühr erhoben
+werden.
 Art. 110
 
 Auszählung der Unterschriften
 
 1 Die Staatskanzlei stellt die Zahl der gültigen Unterschriften fest.
 2 Folgende Unterschriften sind ungültig und werden bei der Auszählung
-
 nicht berücksichtigt:
 a) die Unterschriften eines Bogens, der dem Artikel 106 nicht entspricht;
 b) die Unterschriften, die nicht von der für das Stimmregister
 verantwortlichen Person bestätigt wurden;
-c) die Unterschriften, die nicht innerhalb der gesetzlichen Frist
-eingereicht wurden;
-d) die Unterschriften, die von den Unterzeichnerinnen und
-Unterzeichnern nicht vollständig von Hand geschrieben wurden;
+c) die Unterschriften, die nicht innerhalb der gesetzlichen Frist eingereicht
+wurden;
+d) die Unterschriften, die von den Unterzeichnerinnen und Unterzeichnern
+nicht vollständig von Hand geschrieben wurden;
 e) die Unterschriften, die nicht von den erforderlichen Angaben zur
 Person der Unterzeichnerin oder des Unterzeichners begleitet sind;
+
+39
+
+Politische Rechte – G
+
+115.1
+
 f) die Unterschriften, die von derart unleserlichen Angaben begleitet sind,
 dass die Unterzeichnerin oder der Unterzeichner nicht identifiziert
 werden kann;
@@ -1917,24 +2046,18 @@ g) die Unterschriften verschiedener Namen, die offensichtlich von ein und
 derselben Hand stammen;
 h) die Unterschriften von Personen, die in kantonalen Angelegenheiten
 nicht stimmberechtigt sind oder die nicht im Stimmregister der
-Gemeinde, deren Name am Kopf des Bogens angegeben ist,
-eingetragen sind;
+Gemeinde, deren Name am Kopf des Bogens angegeben ist, eingetragen
+sind;
 i) die überzähligen Unterschriften derselben Person.
 Art. 111 Veröffentlichung des Auszählungsergebnisses
 1 Die Staatskanzlei veröffentlicht das Ergebnis der Auszählung der gültigen
 Unterschriften und die Feststellung über das Zustandekommen oder
 Scheitern der Initiative oder des Referendumsbegehrens innert 90 Tagen
-41
-
-Politische Rechte – G
-
-115.1
-
 nach der Einreichung der Bogen im Amtsblatt. Die Validierung der für
 ungültig erklärten Unterschriften infolge einer Beschwerde an das
 Kantonsgericht bleibt vorbehalten (Art. 156).
-2 Kommt eine Initiative oder ein Referendumsbegehren nicht zustande,
-weil eine oder mehrere Unterschriften ungültig sind, so erwähnt die
+2 Kommt eine Initiative oder ein Referendumsbegehren nicht zustande, weil
+eine oder mehrere Unterschriften ungültig sind, so erwähnt die
 Staatskanzlei dies im Amtsblatt.
 3 Die Staatskanzlei informiert zudem die Person oder die Personen, deren
 Unterschrift für ungültig erklärt wurde, und gibt die Rechtsmittel an.
@@ -1943,17 +2066,33 @@ Ausübung der Volksrechte in kantonalen Angelegenheiten
 1. ABSCHNITT
 Verfassungs- und Gesetzesinitiative
 1. Gemeinsame Bestimmungen
-Art. 112 Einreichung des Initiativbegehrens
+Art. 112
+
+Einreichung des Initiativbegehrens
+
 1 Das Initiativbegehren muss mit den Unterschriften von mindestens 100
+
 Stimmberechtigten bei der Staatskanzlei eingereicht werden.
 2 Es enthält den Titel und den Text der Initiative sowie die übrigen
 Angaben, die auf einem Unterschriftenbogen figurieren müssen, in
 französischer und deutscher Sprache.
+
+40
+
+Politische Rechte – G
+
+115.1
+
 3 Es enthält zudem die Namen, Vornamen und Adressen der zum Verkehr
+
 mit den Behörden und zum Rückzug der Initiative berechtigten Personen
 (Initiativkomitee), so dass sie identifiziert werden können.
-Art. 113 Rückzugsklausel
+Art. 113
+
+Rückzugsklausel
+
 1 Die Rückzugsklausel besteht darin, dass mindestens 3 und höchstens 15
+
 Unterzeichnerinnen oder Unterzeichner ermächtigt werden, die Initiative
 ersatzlos oder zugunsten eines Gegenvorschlags des Grossen Rates
 zurückzuziehen.
@@ -1961,58 +2100,60 @@ zurückzuziehen.
 zum Rückzug der Initiative berechtigten Unterzeichnerinnen und
 Unterzeichner gefasst werden.
 3 Die Rückzugsklausel muss auf jedem Unterschriftenbogen figurieren.
-
-42
-
-Politische Rechte – G
-
-115.1
-
 Art. 114 Vorprüfung der Initiative
 1 Nach dem Eingang des Initiativbegehrens nimmt die Staatskanzlei die
 Vorprüfung des Titels und des Texts der Initiative sowie der
 Unterschriftenbogen vor.
 2 Gegebenenfalls wird die Initiative in Zusammenarbeit mit dem
 Initiativkomitee berichtigt. Bei Uneinigkeit entscheidet der Staatsrat.
-Art. 115 Veröffentlichung und Frist für die Unterschriftensammlung
-1 Spätestens 21 Tage nach der Einreichung des Initiativbegehrens
+Art. 115
+
+Veröffentlichung und Frist für die Unterschriftensammlung
+
+1
+
+Spätestens 21 Tage nach der Einreichung des Initiativbegehrens
 veröffentlicht die Staatskanzlei im Amtsblatt:
 a) den Text der Initiative;
 b) den Beginn und das Ende der Frist für die Unterschriftensammlung.
 2 Die Unterschriften müssen innert 90 Tagen seit der Veröffentlichung des
 Initiativtexts im Amtsblatt gesammelt werden.
-Art. 116
-
-Übermittlung an den Grossen Rat
-so übermittelt der Staatsrat das
+Art. 116 Übermittlung an den Grossen Rat
+1 Ist die Initiative zustande gekommen, so übermittelt der Staatsrat das
 Auszählungsergebnis und den Initiativtext innert drei Monaten seit der
 Veröffentlichung des Beschlusses über das Zustandekommen der Initiative
 im Amtsblatt dem Grossen Rat in der ordentlichen Session.
 2 Kann die für die Übermittlung an den Grossen Rat vorgesehene Frist von
 drei Monaten nicht eingehalten werden, so wird die Initiative dem Grossen
 Rat in der nächsten ordentlichen Session unterbreitet.
-1 Ist die Initiative zustande gekommen,
 
-Art. 117 Entscheid über die Gültigkeit der Initiative und Abstimmung
+41
+
+Politische Rechte – G
+
+Art. 117
+
+115.1
+
+Entscheid über die Gültigkeit der Initiative und Abstimmung
+
 1 Der Grosse Rat befindet über die materielle und formelle Gültigkeit der
+
 Initiative.
 1bis Die Initiative darf nicht gegen übergeordnetes Recht verstossen, muss
-durchführbar sein und die Einheit der Form, der Materie und der
-Normstufe wahren.
+durchführbar sein und die Einheit der Form, der Materie und der Normstufe
+wahren.
 2 Der Grosse Rat kann die Frist, innert der die Volksabstimmung
 durchgeführt werden muss, auf den begründeten Bericht des Staatsrates um
 ein Jahr verlängern.
 3 Der Grosse Rat und der Staatsrat können Abstimmungsempfehlungen
 abgeben.
+Art. 118
 
-43
+Rückzug
 
-Politische Rechte – G
-
-115.1
-
-Art. 118 Rückzug
 1 Eine Initiative, der sich der Grosse Rat angeschlossen hat, kann nicht
+
 mehr zurückgezogen werden.
 2 Eine Initiative, der sich der Grosse Rat nicht angeschlossen hat, kann
 innert 30 Tagen, nachdem das Dekret, das die Initiative dem Volk zur
@@ -2028,13 +2169,25 @@ Volksabstimmung innert einem Jahr seit der Verabschiedung des Dekrets
 statt, mit dem der Grosse Rat die Gültigkeit der Initiative feststellte.
 2 Die Volksabstimmung betrifft folgende Punkte:
 a) den Grundsatz der Totalrevision der Verfassung;
-b) die Frage, ob die Revision von einem Verfassungsrat oder vom
-Grossen Rat durchgeführt werden soll; zur Beantwortung dieser Frage
-kreuzen die Stimmenden einen der beiden Vorschläge an.
+b) die Frage, ob die Revision von einem Verfassungsrat oder vom Grossen
+Rat durchgeführt werden soll; zur Beantwortung dieser Frage kreuzen
+die Stimmenden einen der beiden Vorschläge an.
 3 Der Grosse Rat nimmt an der nächsten ordentlichen Session vom
 Abstimmungsergebnis Kenntnis und beschliesst gegebenenfalls die Wahl
 eines Verfassungsrates.
-Art. 120 b) Verfassungsrat
+
+42
+
+Politische Rechte – G
+
+Art. 120
+
+115.1
+
+b) Verfassungsrat
+
+1
+
 Die Wahl des Verfassungsrates findet innert einem Jahr seit der
 Verabschiedung des Dekrets statt, mit dem der Grosse Rat vom
 Abstimmungsergebnis Kenntnis genommen hat.
@@ -2046,27 +2199,26 @@ Reglement.
 4 Die Abstimmung über den vom Verfassungsrat ausgearbeiteten Entwurf
 muss innert fünf Jahren seit seiner Wahl stattfinden.
 5 Lehnt das Volk den Entwurf des Verfassungsrates ab, so wird ein zweiter
-Entwurf ausgearbeitet, der dem Volk innert zwei Jahren seit der
-Ablehnung des ersten Entwurfs zur Abstimmung unterbreitet werden muss.
-1
-
-44
-
-Politische Rechte – G
-
-115.1
-
+Entwurf ausgearbeitet, der dem Volk innert zwei Jahren seit der Ablehnung
+des ersten Entwurfs zur Abstimmung unterbreitet werden muss.
 6…
+Art. 121
 
-Art. 121 c) Grosser Rat
+c) Grosser Rat
+
 1 Wurde der Grosse Rat mit der Verfassungsrevision beauftragt, so verfügt
+
 er dazu über eine Frist von fünf Jahren seit der Volksabstimmung, durch
 die ihm diese Aufgabe übertragen wurde.
 2 Lehnt das Volk den Entwurf des Grossen Rates ab, so wird ein neuer
 Entwurf ausgearbeitet, der dem Volk innert drei Jahren seit der Ablehnung
 des ersten Entwurfs zur Abstimmung unterbreitet werden muss.
-Art. 122 d) Variantenabstimmung
+Art. 122
+
+d) Variantenabstimmung
+
 1 Der Entwurf der neuen Verfassung darf mit Varianten zu höchstens drei
+
 Punkten zur Abstimmung unterbreitet werden.
 2 Zu jedem Punkt darf nur eine Alternative vorgeschlagen werden.
 3 Jede Variante wird gesondert zur Abstimmung unterbreitet.
@@ -2080,8 +2232,20 @@ a) Gegenstand der Initiative und Einheit der Materie
 haben.
 2 Die Einheit der Materie ist gewahrt, wenn zwischen den verschiedenen
 Punkten der Initiative ein sachlicher Zusammenhang besteht.
-Art. 124 b) Initiative in der Form einer allgemeinen Anregung
-1 Schliesst sich der Grosse Rat einer in der Form einer allgemeinen
+
+43
+
+Politische Rechte – G
+
+Art. 124
+
+115.1
+
+b) Initiative in der Form einer allgemeinen Anregung
+
+1
+
+Schliesst sich der Grosse Rat einer in der Form einer allgemeinen
 Anregung eingereichten Initiative an, so arbeitet er innert einem Jahr seit
 der Verabschiedung des Dekrets über die Gültigkeit der Initiative einen
 Entwurf aus. Dieser wird dem Volk innert 180 Tagen seit seiner
@@ -2094,14 +2258,12 @@ Abstimmung unterbreitet.
 Grosse Rat innert einem Jahr einen Entwurf aus. Dieser wird dem Volk
 innert 180 Tagen seit seiner Verabschiedung durch den Grossen Rat zur
 Abstimmung unterbreitet.
-45
+Art. 125
 
-Politische Rechte – G
+c) Initiative in der Form eines ausgearbeiteten Entwurfs
 
-115.1
-
-Art. 125 c) Initiative in der Form eines ausgearbeiteten Entwurfs
 1 Schliesst sich der Grosse Rat einer in der Form eines ausgearbeiteten
+
 Entwurfs eingereichten Initiative an, so wird diese dem Volk innert einem
 Jahr seit der Verabschiedung des Dekrets über ihre Gültigkeit zur
 Abstimmung unterbreitet.
@@ -2122,11 +2284,24 @@ Initiative als auch der Gegenvorschlag angenommen werden.
 6 Die Stimmenden müssen die ersten beiden Fragen mit Ja oder Nein
 beantworten. Zur Beantwortung der dritten Frage kreuzen sie einen der
 beiden Vorschläge an.
+
+44
+
+Politische Rechte – G
+
+115.1
+
 7 Werden sowohl die Initiative als auch der Gegenvorschlag angenommen,
+
 so ist das Ergebnis der dritten Frage massgebend.
 3. Gesetzesinitiative
-Art. 126 Initiative in der Form einer allgemeinen Anregung
-1 Schliesst sich der Grosse Rat einer in der Form einer allgemeinen
+Art. 126
+
+Initiative in der Form einer allgemeinen Anregung
+
+1
+
+Schliesst sich der Grosse Rat einer in der Form einer allgemeinen
 Anregung eingereichten Initiative an, so arbeitet er innert zwei Jahren ein
 entsprechendes Gesetz aus, das dem Referendum untersteht.
 2 Schliesst sich der Grosse Rat der Initiative nicht an, so wird diese innert
@@ -2134,27 +2309,24 @@ einem Jahr seit der Verabschiedung des Dekrets über ihre Gültigkeit dem
 Volk zur Abstimmung unterbreitet.
 3 Nimmt das Volk die Initiative an, so arbeitet der Grosse Rat innert zwei
 Jahren ein entsprechendes Gesetz aus.
+Art. 127
 
-46
+Initiative in der Form eines ausgearbeiteten Entwurf
 
-Politische Rechte – G
-
-115.1
-
-Art. 127 Initiative in der Form eines ausgearbeiteten Entwurf
 1 Schliesst sich der Grosse Rat einer in der Form eines ausgearbeiteten
+
 Entwurfs eingereichten Initiative an, so wird diese zu einem Gesetz, das
 dem Referendum unterstellt ist.
 2 Schliesst sich der Grosse Rat der Initiative nicht an und arbeitet er keinen
 Gegenvorschlag aus, so findet die Volksabstimmung innert einem Jahr seit
 der Verabschiedung des Dekrets über die Gültigkeit der Initiative statt.
-3 Schliesst sich der Grosse Rat der Initiative nicht an, so kann er innert
-zwei Jahren seit der Verabschiedung des Dekrets über die Gültigkeit der
+3 Schliesst sich der Grosse Rat der Initiative nicht an, so kann er innert zwei
+Jahren seit der Verabschiedung des Dekrets über die Gültigkeit der
 Initiative einen Gegenvorschlag ausarbeiten.
 4 Wurde ein Gegenvorschlag ausgearbeitet, so findet die Volksabstimmung
 innert 180 Tagen seit seiner Verabschiedung durch den Grossen Rat statt.
-5 Unterbreitet der Grosse Rat auch einen Gegenvorschlag, so kann das
-Volk vorbehaltlos erklären:
+5 Unterbreitet der Grosse Rat auch einen Gegenvorschlag, so kann das Volk
+vorbehaltlos erklären:
 a) ob es die Volksinitiative annimmt;
 b) ob es den Gegenvorschlag des Grossen Rates annimmt;
 c) welche der beiden Vorlagen in Kraft treten soll, falls sowohl die
@@ -2164,6 +2336,12 @@ beantworten. Zur Beantwortung der dritten Frage kreuzen sie einen der
 beiden Vorschläge an.
 7 Werden sowohl die Initiative als auch der Gegenvorschlag angenommen,
 so ist das Ergebnis der dritten Frage massgebend.
+45
+
+Politische Rechte – G
+
+115.1
+
 2. ABSCHNITT
 Referendum
 Art. 128 Veröffentlichung der Erlasse des Grossen Rates
@@ -2171,27 +2349,26 @@ Die vom Grossen Rat verabschiedeten Gesetze, Parlamentsverordnungen
 und Dekrete werden gemäss dem Gesetz über die Veröffentlichung der
 Erlasse veröffentlicht.
 Art. 129 Dringliche Erlasse
-1 Die vom Grossen Rat dringlich erklärten Erlasse unterstehen dem
+Die vom Grossen Rat dringlich erklärten Erlasse unterstehen dem
 Referendum, wenn ihre Geltungsdauer ein Jahr übersteigt. Das
 Referendumsrecht verhindert das Inkrafttreten dieser Erlasse jedoch nicht.
-
-47
-
-Politische Rechte – G
-
-115.1
-
 2 Wird ein dringlich erklärtes Gesetz vom Volk angenommen, so stellt der
-
 Staatsrat fest, dass es bis zu dem im Gesetz festgelegten Zeitpunkt weiter
 gilt.
 3 Wird ein dringlich erklärtes Gesetz vom Volk abgelehnt, bleibt es bis zu
 dem vom Staatsrat festgelegten Datum, längstens jedoch ein Jahr nach der
 Verabschiedung durch den Grossen Rat in Kraft.
 4 Die Geltungsdauer eines dringlichen Gesetzes beträgt höchstens 5 Jahre.
-Ein solches Gesetz kann nur durch einen Erlass verlängert werden, der
-dem ordentlichen Referendum untersteht.
-Art. 130 Volksreferendumsbegehren
+Ein solches Gesetz kann nur durch einen Erlass verlängert werden, der dem
+ordentlichen Referendum untersteht.
+1
+
+Art. 130
+
+Volksreferendumsbegehren
+
+1
+
 Das Referendumsbegehren muss innert 30 Tagen seit der
 Veröffentlichung des Gesetzes oder Dekrets angekündigt werden. Die
 Ankündigung erfolgt durch eine bei der Staatskanzlei eingereichte
@@ -2204,15 +2381,23 @@ Begehrens eingereichten Unterschriften werden berücksichtigt.
 3 Gesondert eingereichte Unterschriften, die sich gegen dieselbe Vorlage
 richten, werden demselben Begehren oder derselben Ankündigung
 zugerechnet.
-1
-
 Art. 131
 …
 
 Promulgierung des Gesetzes oder Dekrets
 
-Art. 132 Volksabstimmung
+46
+
+Politische Rechte – G
+
+Art. 132
+
+115.1
+
+Volksabstimmung
+
 1 Kommt das Referendumsbegehren zustande, so unterbreitet der Staatsrat
+
 das Gesetz oder Dekret dem Volk zur Abstimmung.
 2 Die Abstimmung muss innert 180 Tagen seit der Veröffentlichung der
 Feststellung über das Zustandekommen des Referendumsbegehrens im
@@ -2222,14 +2407,12 @@ Art. 133
 
 Konsequenzen der Abstimmung
 
-48
+Art. 134
 
-Politische Rechte – G
+Bericht an den Grossen Rat
 
-115.1
-
-Art. 134 Bericht an den Grossen Rat
 1 Der Staatsrat unterbreitet dem Grossen Rat innert drei Monaten in der
+
 ordentlichen Session einen Bericht über das Ergebnis der infolge des
 Referendums durchgeführten Volksabstimmung.
 2 Kann die Frist von drei Monaten nicht eingehalten werden, so wird der
@@ -2248,29 +2431,32 @@ Art. 135
 
 Parlamentarisches Referendum
 a) Referendumsbegehren
-1 Das Referendumsbegehren eines Viertels der Grossrätinnen und
-Grossräte (Art. 99 Abs. 3 der Kantonsverfassung) muss innert 30 Tagen
-nach der Veröffentlichung des Gesetzes oder Dekrets bei der Staatskanzlei
+1 Das Referendumsbegehren eines Viertels der Grossrätinnen und Grossräte
+(Art. 99 Abs. 3 der Kantonsverfassung) muss innert 30 Tagen nach der
+Veröffentlichung des Gesetzes oder Dekrets bei der Staatskanzlei
 eingereicht werden.
 2 Der Grosse Rat wird innert nützlicher Frist darüber informiert.
-3 Die Staatskanzlei veröffentlicht das Ergebnis der Auszählung der
-gültigen Stimmen und die Feststellung über das Zustandekommen oder
-Scheitern des Referendumsbegehrens im Amtsblatt.
+3 Die Staatskanzlei veröffentlicht das Ergebnis der Auszählung der gültigen
+Stimmen und die Feststellung über das Zustandekommen oder Scheitern
+des Referendumsbegehrens im Amtsblatt.
 
-Art. 136 b) Volksabstimmung und Konsequenzen der Abstimmung
+47
+
+Politische Rechte – G
+
+Art. 136
+
+115.1
+
+b) Volksabstimmung und Konsequenzen der Abstimmung
+
 1 Wurde das Referendumsbegehren gültig eingereicht, so unterbreitet der
+
 Staatsrat das Gesetz oder Dekret dem Volk zur Abstimmung.
 2 Die Volksabstimmung muss innert 180 Tagen seit der Veröffentlichung
 der Feststellung über das Zustandekommen des Referendumsbegehrens im
 Amtsblatt stattfinden.
 3 Im Übrigen gelten die Artikel 134 und 136h.
-
-49
-
-Politische Rechte – G
-
-115.1
-
 3. ABSCHNITT
 Volksmotion
 Art. 136a Begriff und Gegenstand
@@ -2285,8 +2471,10 @@ Art. 136b Text
 Der Text muss so formuliert sein, dass ausreichend klar daraus
 hervorgeht, welche Bestimmungen erlassen, geändert oder aufgehoben
 werden sollen.
-
 Art. 136c Unterschriftenbogen
+
+1
+
 Die Volksmotion wird auf einem Dokument eingereicht, das die
 folgenden Angaben enthält:
 a) die Überschrift und den Text der Volksmotion;
@@ -2299,24 +2487,26 @@ e) den Hinweis darauf, dass die Unterschrift persönlich und eigenhändig
 angebracht werden muss;
 f) den Hinweis auf die Strafdrohung für Unterschriftenfälschung oder
 missbräuchliche Unterzeichnung.
-2 Werden die Formvorschriften des vorstehenden Absatzes und von Artikel
-136d nicht eingehalten, so sind die Unterschriften ungültig.
-3 Das Sekretariat des Grossen Rates stellt einen Musterunterschriftenbogen
-zur Verfügung.
-1
 
-Art. 136d Unterschriften
-Die Unterschriften müssen nach den Vorschriften der Artikel 105 und 106
-Abs. 4 angebracht werden.
-
-50
+48
 
 Politische Rechte – G
 
 115.1
 
+2 Werden die Formvorschriften des vorstehenden Absatzes und von Artikel
+
+136d nicht eingehalten, so sind die Unterschriften ungültig.
+3 Das Sekretariat des Grossen Rates stellt einen Musterunterschriftenbogen
+
+zur Verfügung.
+Art. 136d Unterschriften
+Die Unterschriften müssen nach den Vorschriften der Artikel 105 und 106
+Abs. 4 angebracht werden.
 Art. 136e Einreichung der Bogen und Zustandekommen
-1 Die unterzeichneten Unterschriftenbogen werden alle auf einmal beim
+1 Die unterzeichneten Unterschriftenbogen werden alle auf
+
+einmal beim
 Sekretariat des Grossen Rates eingereicht.
 2 Das Sekretariat des Grossen Rats organisiert die Prüfung der
 Unterschriften und zählt sie aus; die Artikel 108–110 gelten sinngemäss.
@@ -2324,8 +2514,8 @@ Unterschriften und zählt sie aus; die Artikel 108–110 gelten sinngemäss.
 genügend gültigen Unterschriften unterstützt wird und teilt dies dem
 Komitee mit. Kommt die Motion aufgrund von einer oder mehreren
 ungültigen Unterschriften nicht zustande, so informiert das Sekretariat des
-Grossen Rates ausserdem alle betreffenden Personen; die Mitteilung
-enthält eine Rechtsmittelbelehrung (Art. 156).
+Grossen Rates ausserdem alle betreffenden Personen; die Mitteilung enthält
+eine Rechtsmittelbelehrung (Art. 156).
 Art. 136f Rückzug
 Beschliesst das Komitee, eine eingereichte Motion zurückzuziehen, so
 informiert es unverzüglich das Sekretariat des Grossen Rates. Nach
@@ -2340,25 +2530,20 @@ Art. 136h
 Steht dem Inkrafttreten eines Erlasses unter dem Gesichtspunkt der
 Ausübung der Volksrechte nichts oder nichts mehr entgegen, so
 promulgiert der Staatsrat den Erlass unverzüglich.
-4. KAPITEL
-Initiative und Referendum in Gemeindeangelegenheiten
-Art. 137
 
-Grundsatz
-
-1 Das Gesetz über die Gemeinden bestimmt, welche Fragen Gegenstand
-
-einer Initiative sein können und welche Beschlüsse dem Referendum
-unterliegen.
-
-51
+49
 
 Politische Rechte – G
 
 115.1
 
+4. KAPITEL
+Initiative und Referendum in Gemeindeangelegenheiten
+Art. 137 Grundsatz
+1 Das Gesetz über die Gemeinden bestimmt, welche Fragen Gegenstand
+einer Initiative sein können und welche Beschlüsse dem Referendum
+unterliegen.
 2 Die dem fakultativen Referendum unterstellten Beschlüsse werden vom
-
 Gemeinderat unter Angabe der erforderlichen Unterschriftenzahl innert 30
 Tagen im Amtsblatt veröffentlicht. Die Unterschriftenzahl wird aufgrund
 der Zahl der Personen festgesetzt, die am Tag, an dem diese Beschlüsse
@@ -2380,20 +2565,24 @@ Vorprüfung des Titels und des Texts der Initiative sowie der
 Unterschriftenbogen vor.
 4 Wenn nötig wird die Initiative in Zusammenarbeit mit dem
 Initiativkomitee berichtigt. Bei Uneinigkeit entscheidet der Oberamtmann.
-Art. 139
-
-b) Veröffentlichung und Unterschriftensammlung
-
-1 Spätestens 30 Tage nach der Einreichung des Begehrens veröffentlicht
-
-der Gemeinderat im Amtsblatt:
+Art. 139 b) Veröffentlichung und Unterschriftensammlung
+1 Spätestens 30 Tage nach der Einreichung des Begehrens veröffentlicht der
+Gemeinderat im Amtsblatt:
 a) den Wortlaut der Initiative;
 b) den Beginn und das Ende der Frist für die Unterschriftensammlung;
 c) die gemäss dem Gesetz über die Gemeinden erforderliche
 Unterschriftenzahl, die aufgrund der Zahl der am Tag der Einreichung
 des Begehrens im Stimmregister eingetragenen Personen festgesetzt
 wird.
+
+50
+
+Politische Rechte – G
+
+115.1
+
 2 Die Unterschriften müssen innert 90 Tagen seit der Veröffentlichung des
+
 Initiativtexts im Amtsblatt gesammelt werden.
 Art. 140
 
@@ -2404,27 +2593,23 @@ c) Prüfung und Auszählung der Unterschriften
 Gemeindeschreiberei innert 20 Tagen die Unterschriften, und der
 Gemeinderat veröffentlicht seinen Beschluss über das Zustandekommen
 oder Scheitern der Initiative im Amtsblatt.
-52
-
-Politische Rechte – G
-
-115.1
-
-2
-
-Kommt die Initiative nicht zustande, weil eine oder mehrere
+2 Kommt die Initiative nicht zustande, weil eine oder mehrere
 Unterschriften ungültig sind, so hält der Gemeinderat dies fest und
 informiert die Person oder die Personen, deren Unterschrift für ungültig
 erklärt wurde; die Mitteilung enthält eine Rechtsmittelbelehrung. Die
 Validierung der für ungültig erklärten Unterschriften infolge einer
 Beschwerde an das Kantonsgericht bleibt vorbehalten (Art. 156).
-Art. 141 d) Überprüfung der Initiative durch den Generalrat
-1 Ist die Initiative zustande gekommen, so übermittelt der Gemeinderat
-dem Generalrat das Ergebnis der Auszählung der Unterschriften und den
-Text der Initiative.
+Art. 141
+
+d) Überprüfung der Initiative durch den Generalrat
+
+1 Ist die Initiative zustande gekommen, so übermittelt der Gemeinderat dem
+
+Generalrat das Ergebnis der Auszählung der Unterschriften und den Text
+der Initiative.
 2 Der Generalrat befindet über die Gültigkeit der Initiative.
-3 Betrifft die Initiative ein allgemein verbindliches Reglement, so gelten
-die Artikel 126 und 127 über die Gesetzesinitiative auf Kantonsebene
+3 Betrifft die Initiative ein allgemein verbindliches Reglement, so gelten die
+Artikel 126 und 127 über die Gesetzesinitiative auf Kantonsebene
 sinngemäss.
 4 Der Artikel 118 über den Rückzug der Initiative auf Kantonsebene gilt
 sinngemäss.
@@ -2445,21 +2630,26 @@ Gemeindeschreiberei die Unterschriften, und der Gemeinderat
 veröffentlicht seinen Beschluss über das Zustandekommen oder Scheitern
 des Referendumsbegehrens im Amtsblatt. Diese Handlungen müssen innert
 30 Tagen seit der Einreichung des Begehrens erfolgen.
-3 Kommt das Referendumsbegehren nicht zustande, weil eine oder mehrere
-Unterschriften ungültig sind, so hält der Gemeinderat dies fest und
-informiert die Person oder die Personen, deren Unterschrift für ungültig
-erklärt wurde; die Mitteilung enthält eine Rechtsmittelbelehrung. Die
-Validierung der für ungültig erklärten Unterschriften infolge einer
-Beschwerde an das Kantonsgericht bleibt vorbehalten (Art. 156).
-
-53
+51
 
 Politische Rechte – G
 
 115.1
 
-Art. 144 b) Abstimmung
-1 Ist das Referendumsbegehren zustande gekommen, so unterbreitet der
+3 Kommt das Referendumsbegehren nicht zustande, weil eine oder mehrere
+
+Unterschriften ungültig sind, so hält der Gemeinderat dies fest und
+informiert die Person oder die Personen, deren Unterschrift für ungültig
+erklärt wurde; die Mitteilung enthält eine Rechtsmittelbelehrung. Die
+Validierung der für ungültig erklärten Unterschriften infolge einer
+Beschwerde an das Kantonsgericht bleibt vorbehalten (Art. 156).
+Art. 144
+
+b) Abstimmung
+
+1 Ist
+
+das Referendumsbegehren zustande gekommen, so unterbreitet der
 Gemeinderat den betreffenden Beschluss dem Volk zur Abstimmung.
 2 Die Abstimmung findet innert 180 Tagen seit der Veröffentlichung des
 Beschlusses über das Zustandekommen des Referendumsbegehrens statt.
@@ -2480,23 +2670,28 @@ Art. 146
 
 Einsprache gegen das Stimmregister
 a) Grundsatz
-1 Jede stimmberechtigte Person und jede körperschaftlich organisierte
-Partei oder Wählergruppe, die eine im Stimmregister vorgenommene oder
+1 Jede stimmberechtigte Person und jede körperschaftlich organisierte Partei
+oder Wählergruppe, die eine im Stimmregister vorgenommene oder
 unterlassene Eintragung oder Streichung bestreitet, kann schriftlich
 Einsprache erheben.
 2…
-3 Eine Person, deren Eintragung oder Streichung von einer anderen Person
-durch Einsprache bestritten wird, wird unverzüglich informiert. Es wird ihr
-eine kurze Frist zur Stellungnahme eingeräumt.
-
-54
+52
 
 Politische Rechte – G
 
 115.1
 
-Art. 147 b) Zuständige Behörde und Frist
-1 Die Einsprache wird an den Gemeinderat gerichtet. Dieser führt die
+3 Eine Person, deren Eintragung oder Streichung von einer anderen Person
+
+durch Einsprache bestritten wird, wird unverzüglich informiert. Es wird ihr
+eine kurze Frist zur Stellungnahme eingeräumt.
+Art. 147
+
+b) Zuständige Behörde und Frist
+
+1 Die
+
+Einsprache wird an den Gemeinderat gerichtet. Dieser führt die
 erforderliche Instruktion unverzüglich durch.
 2 Der Gemeinderat ist nur dann verpflichtet, vor dem betreffenden
 Urnengang über die Einsprache zu entscheiden, wenn sie fünf Tage vorher
@@ -2504,8 +2699,13 @@ bei ihm eintrifft.
 3 Sofern er nicht verpflichtet ist, vor dem Urnengang darüber zu befinden,
 entscheidet der Gemeinderat innert 30 Tagen über die Einsprache.
 4 Der Einspracheentscheid wird den Betroffenen unverzüglich eröffnet.
-Art. 148 c) Beschwerde
-1 Die betroffenen Personen können den Einspracheentscheid mit
+Art. 148
+
+c) Beschwerde
+
+1
+
+Die betroffenen Personen können den Einspracheentscheid mit
 Beschwerde an den Oberamtmann anfechten. Die Bundesbestimmungen
 über die Beschwerden in Bezug auf das eidgenössische Stimmregister
 bleiben vorbehalten.
@@ -2515,22 +2715,22 @@ Art. 149
 
 Streitigkeiten in Bezug auf die Zusammensetzung des
 Wahlbüros
-1 Jede stimmberechtigte Person und jede körperschaftlich organisierte
-Partei oder Wählergruppe kann die Zusammensetzung eines Wahlbüros
+1 Jede stimmberechtigte Person und jede körperschaftlich organisierte Partei
+oder Wählergruppe kann die Zusammensetzung eines Wahlbüros
 bestreiten.
 2 Zum Entscheid ist befugt:
 a) der Oberamtmann bei Streitigkeiten im Zusammenhang mit dem
 Wahlbüro einer Gemeinde;
 b) der Staatsrat bei Streitigkeiten im Zusammenhang mit dem Wahlbüro
 eines Kreises.
-3 Die Streitigkeit muss innert fünf Tagen seit der Ernennung des
-Wahlbüros anhängig gemacht werden. Es gibt keinen Fristenstillstand.
+3 Die Streitigkeit muss innert fünf Tagen seit der Ernennung des Wahlbüros
+anhängig gemacht werden. Es gibt keinen Fristenstillstand.
 4 Gegen den Entscheid kann gemäss den Artikeln 150 ff. Beschwerde
 geführt werden.
 5 Im Übrigen richtet sich das Verfahren nach dem Gesetz über die
 Verwaltungsrechtspflege.
 
-55
+53
 
 Politische Rechte – G
 
@@ -2539,8 +2739,8 @@ Politische Rechte – G
 Art. 149a Beschwerde gegen eine Nichtbewilligung der Auszählung mit
 optischen Lesegeräten
 1 Die Gemeinden können einen Entscheid der Staatskanzlei, die
-Auszählung der Stimmzettel mit optischen Lesegeräten nicht zu
-bewilligen, beim Staatsrat mit Beschwerde anfechten.
+Auszählung der Stimmzettel mit optischen Lesegeräten nicht zu bewilligen,
+beim Staatsrat mit Beschwerde anfechten.
 2 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
 Art. 149b Beschwerde gegen die Nichteintragung einer Partei im
 Parteienregister
@@ -2573,35 +2773,42 @@ Verfahrensbestimmungen
 a) Grundsatz
 Das Beschwerdeverfahren richtet sich unter Vorbehalt der folgenden
 Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege.
-Art. 152 b) Beschwerdelegitimation und Beschwerdefrist
-Jede stimmberechtigte Person und jede körperschaftlich organisierte
-Partei oder Wählergruppe ist beschwerdeberechtigt.
+Art. 152
+
+b) Beschwerdelegitimation und Beschwerdefrist
+
+1 Jede stimmberechtigte Person und jede körperschaftlich organisierte Partei
+
+oder Wählergruppe ist beschwerdeberechtigt.
 2 Die Beschwerde muss innert zehn Tagen seit der Veröffentlichung der
 Ergebnisse im Amtsblatt oder, bei kommunalen Abstimmungen und
 Wahlen, seit dem öffentlichen Anschlag der Ergebnisse eingelegt werden.
 3 Die Beschwerde gegen Vorbereitungshandlungen, einschliesslich der
 Bezeichnung einer Wahlliste (Art. 37) und ihrer Bereinigung (Art. 56),
 muss innert fünf Tagen ab Kenntnis des Beschwerdegrundes, jedoch
-1
-
-56
+spätestens innert zehn Tagen seit der Veröffentlichung oder dem
+54
 
 Politische Rechte – G
 
 115.1
 
-spätestens innert zehn Tagen seit der Veröffentlichung oder dem
-öffentlichen Anschlag der Ergebnisse des Urnengangs eingelegt werden.
-Es gibt keinen Fristenstillstand.
-Art. 153 c) Instruktion
+öffentlichen Anschlag der Ergebnisse des Urnengangs eingelegt werden. Es
+gibt keinen Fristenstillstand.
+Art. 153
+
+c) Instruktion
+
 Die Beschwerdeinstanz führt die Instruktion der Beschwerde von Amtes
 wegen unverzüglich durch und ergreift die nach den Umständen
 erforderlichen Massnahmen.
-Art. 154 d) Beschwerdeentscheid
-1
-Die Beschwerdeinstanz ist weder an die Begehren der
-Beschwerdeführerin oder des Beschwerdeführers noch an die
-vorgebrachten Gründe gebunden.
+Art. 154
+
+d) Beschwerdeentscheid
+
+1 Die Beschwerdeinstanz ist weder an die Begehren der Beschwerdeführerin
+
+oder des Beschwerdeführers noch an die vorgebrachten Gründe gebunden.
 2 Wird die Beschwerde gutgeheissen, so berichtigt die Beschwerdeinstanz
 die Ergebnisse des Urnengangs oder erklärt sie für ungültig und ordnet
 einen neuen Urnengang an. Bei Streitigkeiten in Bezug auf
@@ -2625,14 +2832,15 @@ Ist eine Initiative, ein Referendumsbegehren auf Kantons- oder
 Gemeindeebene oder eine Volksmotion nicht zustande gekommen, weil
 eine oder mehrere Unterschriften ungültig sind, so können die betreffenden
 Personen innert 10 Tagen nach der Mitteilung über die Ungültigkeit ihrer
-57
+Unterschrift beim Kantonsgericht Beschwerde einlegen (Art. 111 Abs. 3,
+136e Abs. 3, 140 Abs. 2 und 143 Abs. 3).
+
+55
 
 Politische Rechte – G
 
 115.1
 
-Unterschrift beim Kantonsgericht Beschwerde einlegen (Art. 111 Abs. 3,
-136e Abs. 3, 140 Abs. 2 und 143 Abs. 3).
 2. KAPITEL
 Strafbestimmungen
 Art. 157 Nach Bundesstrafrecht geahndete Widerhandlungen
@@ -2661,34 +2869,40 @@ Anzeigepflicht
 Gemeindeverwaltungen und der Wahlbüros müssen die Vergehen und
 Übertretungen im Bereich der politischen Rechte anzeigen, von denen sie
 Kenntnis erhalten.
-2
-Die Verletzung der Anzeigepflicht wird mit den in der
-Strafprozessordnung bei Ungehorsam vorgesehenen Strafen geahndet.
-Art. 160 Verfahren
-Die Verfolgung und die Beurteilung der Widerhandlungen richten sich
-nach der Strafprozessordnung.
+2…
+Art. 160
 
-58
+Verfolgung und Beurteilung
 
-Politische Rechte – G
-
-115.1
-
+Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
 VI. TITEL
 Übergangs- und Schlussbestimmungen
 Art. 161 Ausführungsbestimmungen
 Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen.
-Art. 162 Ausnahmeregelung
+
+56
+
+Politische Rechte – G
+
+Art. 162
+
+115.1
+
+Ausnahmeregelung
+
 In kantonalen und kommunalen Angelegenheiten kann der Staatsrat mit
 dem Einverständnis der betroffenen Gemeinden ausnahmsweise und in
 begrenztem Umfang von den Bestimmungen dieses Gesetzes über das
 Verfahren der Ausübung der politischen Rechte und der Auszählung
-abweichen, um im Hinblick auf die Anpassung der Ausübung dieser
-Rechte an die technischen Möglichkeiten Erfahrungen zu sammeln.
-Art. 163 Übergangsbestimmung
+abweichen, um im Hinblick auf die Anpassung der Ausübung dieser Rechte
+an die technischen Möglichkeiten Erfahrungen zu sammeln.
+Art. 163
+
+Übergangsbestimmung
+
 Die Urnengänge, für welche die Stimmberechtigten vor dem Inkrafttreten
-dieses Gesetzes einberufen wurden, richten sich weiterhin nach dem
-Gesetz vom 18. Februar 1976.
+dieses Gesetzes einberufen wurden, richten sich weiterhin nach dem Gesetz
+vom 18. Februar 1976.
 Art. 164 Aufhebung bisherigen Rechts
 Das Gesetz vom 18. Februar 1976 über die Ausübung der bürgerlichen
 Rechte (SGF 115.1) wird aufgehoben.
@@ -2699,32 +2913,48 @@ a) Gesetz über die Gemeinden
 Das Gesetz vom 25. September 1980 über die Gemeinden (SGF 140.1)
 wird wie folgt geändert:
 ...
-Art. 166 b) Gesetz über die Agglomerationen
+Art. 166
+
+b) Gesetz über die Agglomerationen
+
 Das Gesetz vom 19. September 1995 über die Agglomerationen (SGF
 140.2) wird wie folgt geändert:
 ...
-Art. 167 c) Gesetz über die Oberamtmänner
+Art. 167
+
+c) Gesetz über die Oberamtmänner
+
 Das Gesetz vom 20. November 1975 über die Oberamtmänner (SGF
 122.3.1) wird wie folgt geändert:
 ...
-59
+Art. 168
 
-Politische Rechte – G
+d) Gesetz über das Dienstverhältnis des Staatspersonals
 
-115.1
-
-Art. 168 d) Gesetz über das Dienstverhältnis des Staatspersonals
 Das Gesetz über das Dienstverhältnis des Staatspersonals (SGF 122.70.1)
 wird wie folgt geändert:
 ...
-Art. 169 e) Einführungsgesetz zum Zivilgesetzbuch
+
+57
+
+Politische Rechte – G
+
+Art. 169
+
+115.1
+
+e) Einführungsgesetz zum Zivilgesetzbuch
+
 Das Einführungsgesetz vom 22. November 1911 zum Schweizerischen
 Zivilgesetzbuch für den Kanton Freiburg (SGF 210.1) wird wie folgt
 geändert:
 ...
-Art. 170 Vollzug und Inkrafttreten
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt
-den Zeitpunkt des Inkrafttretens fest. 1)
+Art. 170
+
+Vollzug und Inkrafttreten
+
+Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt den
+Zeitpunkt des Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. August 2001, unter Vorbehalt der Genehmigung
 
 durch die zuständige Bundesbehörde (StRB 2.8.2001).
@@ -2734,4 +2964,4 @@ Dieses Gesetz ist von der Bundeskanzlei am 28.8.2001 genehmigt worden.
 Die Änderung vom 11.2.2009 ist von der Bundeskanzlei am 15.4.2009
 genehmigt worden.
 
-60
+58
