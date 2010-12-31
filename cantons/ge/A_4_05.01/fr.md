@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2010-06-17"
-source: "https://www.lexfind.ch/tolv/172800/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -38,8 +38,10 @@ Art. 3 (9) Direction cantonale de l'état civil
 La direction cantonale de l'état civil est chargée :
 a) de traiter la requête en réintégration d'un Genevois dans son droit de cité;
 b) de communiquer aux officiers d'état civil communaux les cas d'acquisition et de perte de la nationalité genevoise et du droit de cité communal.
-Art. 4 Tribunal administratif
-Les décisions prises en application des articles 2 à 4 de la loi peuvent faire l’objet d’un recours au Tribunal administratif.
+Art. 4 Chambre administrative de la Cour de justice (15)
+Les décisions prises en application des articles 2 à 4 de la loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice
+
+(15).
 
 Chapitre II Acquisition par décision de l’autorité cantonale
 Section 1 Naturalisation de Confédérés
@@ -238,12 +240,14 @@ Entrée en vigueur
 30.11.2009
 18.05.2010
 09.06.2010
+01.01.2011
 
 01.01.2008
 12.02.2009
 08.12.2009
 18.05.2010
 17.06.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 33/c
@@ -263,3 +267,4 @@ a. : 7, 8, 9
 12. a. : 11/1c (d. : 11/1d >> 11/1c)
 13. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
 14. a. : 5/1b, 11/1b
+15. n.t. : rectification selon 7C/1, B 2 05 (4 (note), 4)
