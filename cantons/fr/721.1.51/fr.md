@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.51"
 title: "Beschluss über das Sammeln von Pilzen"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/20574/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/20579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4711"
 format: "pdf"
 ---
@@ -42,6 +42,7 @@ champignons de toutes espèces.
 Art. 2
 1 Les gardes-faune et le personnel forestier sont chargés de veiller à
 l’application du présent arrêté.
+
 1
 
 721.1.51
@@ -59,16 +60,17 @@ peut, pour les besoins de l’enseignement ou de la recherche scientifique,
 accorder des dérogations aux dispositions du présent arrêté.
 Art. 4
 1 Les dispositions du présent arrêté s’appliquent à toutes les espèces de
+
 champignons croissant à l’état sauvage sur l’ensemble du territoire
 cantonal, à l’exception des champignons qui ont poussé dans les jardins et
 dans les vergers situés à proximité des habitations.
-2 Les dispositions plus restrictives concernant la cueillette des
-champignons dans certaines régions du canton (réserves naturelles,
-réserves mycologiques, etc.) demeurent réservées.
+2 Les dispositions plus restrictives concernant la cueillette des champignons
+dans certaines régions du canton (réserves naturelles, réserves
+mycologiques, etc.) demeurent réservées.
 Art. 5
-La personne qui contrevient à l’une des interdictions énoncées dans
-l’article 1 est passible d’une amende. La peine est prononcée par le préfet,
-conformément au code de procédure pénale.
+La personne qui contrevient à l’une des interdictions énoncées dans l’article
+1 est passible d’une amende. La peine est prononcée par le préfet,
+conformément à la loi sur la justice.
 Art. 6
 L’arrêté du 27 mars 1979 concernant la cueillette des champignons (RSF
 721.1.51) est abrogé.
