@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "863.104"
 title: "Arrêté fixant la mesure dans laquelle les dispositions de la loi sur le statut de la fonction publique sont applicables au directeur, à l'expert cantonal et au personnel de l'Etablissement cantonal d'assurance et de prévention"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/54585/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10261"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ fixant la mesure dans laquelle les dispositions de la loi
 sur le statut de la fonction publique sont applicables
 au directeur, à l'expert cantonal et au personnel
 de l'Etablissement cantonal d'assurance et de prévention
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 5, 6, 9 et 77 de la loi sur le statut de la fonction publique (LSt),
@@ -59,7 +63,15 @@ Art. 2 1Les compétences dévolues au Conseil d'Etat aux articles 2, alinéa 1,
 
 La Chambre peut déléguer une partie de ses attributions au directeur.
 
-FO 2003 No 96
+Contrats de droit
+privé
+
+Art. 3 La Chambre peut décider, en fonction du degré d'activité ou du niveau
+de responsabilité du poste, d'engager des collaborateurs sur la base de
+contrats de droit privé.
+o
+
+FO 2003 N 96
 1)
 RSN 151.510
 2)
@@ -70,13 +82,6 @@ RSN 863.10
 1
 
 863.104
-Contrats de droit
-privé
-
-Art. 3 La Chambre peut décider, en fonction du degré d'activité ou du niveau
-de responsabilité du poste, d'engager des collaborateurs sur la base de
-contrats de droit privé.
-
 Nomination
 
 Art. 4 La Chambre est l'autorité de nomination des collaborateurs de
@@ -152,12 +157,9 @@ Dans ce dernier cas, le surplus de dépense qui en résulte pour la Caisse de
 pensions est financé par l'établissement.
 Offres d'emploi
 
-2
-
 Art. 11 Le directeur est compétent pour établir et faire paraître les offres
 d'emploi.
 
-863.104
 Assurance
 
 Art. 12 L'assurance conclue par le Conseil d'Etat, couvrant les dommages
@@ -165,6 +167,9 @@ subis, lors d'un accident survenu pendant le service, par des véhicules
 automobiles privés, utilisés dans l'exercice de leurs fonctions par les titulaires
 de la fonctions publiques, est étendue aux collaborateurs de l'Etablissement.
 
+2
+
+863.104
 Directives
 
 Art. 13 La direction arrête, par voie de directives, les dispositions particulières
@@ -173,10 +178,10 @@ collaborateurs.
 
 Recours
 
-Art. 14 1Toute décision prise en vertu de la présente loi par le directeur
+Art. 144) 1Toute décision prise en vertu de la présente loi par le directeur
 concernant la situation d'un collaborateur peut faire l'objet d'un recours à la
-Chambre, puis au Tribunal administratif, conformément à la loi sur la
-procédure et la juridiction administratives, du 27 juin 19794).
+Chambre, puis au Tribunal cantonal, conformément à la loi sur la procédure et
+la juridiction administratives, du 27 juin 19795).
 2
 
 En dérogation à l'alinéa précédent, les décisions concernant la marche du
@@ -187,7 +192,7 @@ de recours uniquement auprès de la Chambre.
 Les décisions de la Chambre relatives à la retraite anticipée (art. 41 LSt et 12
 du présent arrêté), au renvoi pour justes motifs ou raisons graves (art. 45 LSt)
 et à la suspension provisoire (art. 51 LSt) peuvent faire l'objet d'un recours au
-Tribunal administratif.
+Tribunal cantonal.
 Disposition
 transitoire
 
@@ -209,7 +214,11 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 4)
+5)
 
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011
 RSN 152.130
 
 3
