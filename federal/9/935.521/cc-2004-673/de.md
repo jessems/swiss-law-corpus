@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/673"
 title: "Verordnung vom 24. September 2004 über Glücksspiele und Spielbanken (Spielbankenverordnung, VSBG)"
 short: "VSBG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 935.521
 
 (Spielbankenverordnung, VSBG)
-vom 24. September 2004 (Stand am 1. Januar 2010)
+vom 24. September 2004 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 58 und 59 des Spielbankengesetzes vom
@@ -100,86 +100,195 @@ Personen oder stimmrechtsverbundene Personengruppen, deren Beteiligung 5 Prozent
 sion eine Erklärung abgeben, ob sie die Beteiligung für sich oder treuhänderisch für
 Dritte besitzen und ob sie für diese Beteiligung Optionen oder ähnliche Rechte
 eingeräumt haben.
-Art. 5
+Art. 53
 
-Nachweis des guten Rufes
+Nachweis des guten Rufs und der einwandfreien Geschäftstätigkeit
 (Art. 12 Abs. 1 SBG)
 
-1 Zum Nachweis des guten Rufes muss die Gesuchstellerin über sich, die Mitglieder
+1 Die Gesuchstellerin muss der Kommission zum Nachweis des guten Rufs und der
 
-ihrer Organe, über die leitenden Angestellten, ihre wichtigsten Geschäftspartnerinnen und Geschäftspartner sowie über die an ihnen wirtschaftlich Berechtigten
-beziehungsweise der jeweiligen Mitglieder ihrer Organe namentlich folgende Dokumente beibringen:
+einwandfreien Geschäftstätigkeit Dossiers einreichen über:
+a.
+
+sich selbst;
+
+b.
+
+die Geschäftsleitungsmitglieder;
+
+c.
+
+die Verwaltungsratsmitglieder;
+
+d.
+
+die Revisionsstelle und die leitenden Revisorinnen und Revisoren;
+
+e.
+
+die wirtschaftlich Berechtigten;
+
+f.
+
+die wichtigsten Geschäftspartnerinnen und Geschäftspartner.
+
+2 Auf Verlangen der Kommission hin muss die Gesuchstellerin zusätzlich Dossiers
+
+einreichen über:
+
+3
 
 2
 
 a.
 
-Auszug aus dem Zentralstrafregister;
+Angestellte;
 
 b.
 
-Auszug aus dem Handelsregister;
+Mitglieder der Organe der wirtschaftlich Berechtigten;
 
 c.
 
-Auszug der letzten zehn Jahre aus dem Schuldbetreibungs- und Konkursregister;
+Mitglieder der Organe der wichtigsten Geschäftspartnerinnen;
 
-d.
-
-Kopie der Steuererklärungen der letzten zehn Jahre zusammen mit den entsprechenden Steuerveranlagungen;
-
-e.
-
-Lebenslauf einschliesslich sämtlicher geschäftlicher Engagements;
-
-f.
-
-Übersicht über die Einkommens- und Vermögensverhältnisse der letzten
-zehn Jahre;
-
-g.
-
-Übersicht über die finanziellen Beteiligungen der letzten zehn Jahre, einschliesslich aller Liegenschaftstransaktionen;
-
-h.
-
-Liste aller Strafuntersuchungen und straf- sowie zivilrechtlicher Prozesse der
-letzten zehn Jahre;
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
 
 Spielbankenverordnung
 
+935.521
+
+d.
+
+wirtschaftlich Berechtigte der wichtigsten Geschäftspartnerinnen und deren
+Mitglieder der Organe;
+
+e.
+
+wirtschaftlich Berechtigte, die nicht unter Artikel 4 Absatz 1 fallen.
+
+Art. 5a4
+
+Inhalt der Dossiers
+
+1 Die Dossiers über juristische Personen haben mindestens zu enthalten:
+
+a.
+
+einen Auszug aus dem Handelsregister;
+
+b.
+
+einen Auszug aus dem Aktienbuch oder Verzeichnis der Genossenschafterinnen und Genossenschafter;
+
+c.
+
+einen Auszug aus dem Schuldbetreibungs- und Konkursregister;
+
+d.
+
+den aktuellen Revisionsbericht mit geprüfter Jahresrechnung;
+
+e.
+
+den aktuellen Geschäftsbericht;
+
+f.
+
+die Konzernrechnung und das Konzernorganigramm;
+
+g.
+
+eine Übersicht über die finanziellen Beteiligungen;
+
+h.
+
+eine Liste aller Strafuntersuchungen und aller straf- und zivilrechtlichen Prozesse der letzten fünf Jahre;
+
 i.
+
+eine Liste aller Verfahren und Entscheide im Zusammenhang mit Betriebsund Berufsausübungsbewilligungen der letzten zehn Jahre.
+
+2 Die Dossiers über natürliche Personen haben mindestens zu enthalten:
+
+a.
+
+einen Auszug aus dem Zentralstrafregister;
+
+b.
+
+einen Auszug aus dem Schuldbetreibungs- und Konkursregister;
+
+c.
+
+eine Kopie der Steuererklärungen der letzten zwei Jahre zusammen mit den
+entsprechenden Steuerveranlagungen;
+
+d.
+
+einen Lebenslauf einschliesslich der Angaben über die wichtigsten Tätigkeiten und Geschäftsbeziehungen;
+
+e.
+
+eine Übersicht über die Einkommens- und Vermögensverhältnisse;
+
+f.
+
+eine Übersicht über die finanziellen Beteiligungen;
+
+g.
+
+eine Liste aller Strafuntersuchungen und aller straf- und zivilrechtlichen Prozesse der letzten fünf Jahre;
+
+h.
+
+eine Liste aller Verfahren und Entscheide im Zusammenhang mit Betriebsund Berufsausübungsbewilligungen der letzten zehn Jahre.
+
+3 Für Personen mit Sitz oder Wohnsitz im Ausland sind gleichwertige ausländische
+
+Dokumente beizubringen.
+4 Für die wichtigsten Geschäftspartnerinnen können der gute Ruf und die einwand-
+
+freie Geschäftstätigkeit mit anderen Dokumenten nachgewiesen werden.
+4
+
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
+
+3
 
 935.521
 
-Liste aller Verfahren und Entscheide im Zusammenhang mit Betriebs- und
-Berufsausübungsbewilligungen der letzten zehn Jahre.
+Dienstleistungsgewerbe
 
-2 Die Kommission kann diese Dokumente von Personen verlangen, deren direkte
+5 Die Kommission kann weitere Dokumente verlangen, wenn sie es für den Nach-
 
-oder indirekte Beteiligung am Aktienkapital oder deren Stimmrechte bei der Gesuchstellerin weniger als 5 Prozent betragen, wenn sie es für notwendig erachtet.
-3 Für das Personal legt sie fest, welche Kategorien von Personen welche Dokumente
+weis des guten Rufs oder der einwandfreien Geschäftstätigkeit als notwendig erachtet.
+6 Inhaberinnen
 
-vorlegen müssen.
-4 Hat oder hatte eine der Personen nach den Absätzen 1–3 in den letzten zehn Jahren
+einer eidgenössischen Bankenbewilligung haben zum Nachweis des
+guten Rufs lediglich die entsprechende Bewilligung der Eidgenössischen Finanzmarktaufsicht einzureichen.
+Art. 5b5
 
-Sitz oder Wohnsitz im Ausland, so sind gleichwertige ausländische Dokumente
-beizubringen.
-5 Inhaber einer eidgenössischen Bankenbewilligung haben zum Nachweis des guten
+Aktualisierung der Dossiers
 
-Rufes lediglich die entsprechende Bewilligung der Eidgenössischen Finanzmarktaufsicht3 einzureichen.
-Art. 6
+1 Wesentliche
 
-Einreichungspflicht
+Änderungen der Dossiers sind der Kommission ohne Verzug zu
 
-1 Aktiengesellschaften
+melden.
+2 Zudem müssen die Dossiers über die Mitglieder der Geschäftsleitung und des
 
-müssen die Eintragung im Handelsregister (Art. 641 des
-Obligationenrechts4; OR) sowie das Aktienbuch (Art. 686 OR) einreichen.
+Verwaltungsrates mindestens alle drei Jahre aktualisiert werden.
+Art. 5c6
 
-2 Genossenschaften müssen die Eintragung im Handelsregister sowie ein Verzeich-
+Wechsel bei den leitenden Angestellten und in der Geschäftsleitung
 
-nis der Genossenschafter nach Artikel 836 OR einreichen (Art. 835 OR).
+Die Gesuchstellerin muss der Kommission jeden Wechsel von Mitgliedern der
+Geschäftsleitung und von leitenden Angestellten melden und die Eignung der neuen
+Stelleninhaberinnen und -inhaber nach Artikel 12 Absatz 1 Buchstabe a darlegen.
+Art. 67
 
 2. Abschnitt: Standortkonzession
 Art. 7
@@ -198,26 +307,33 @@ kantonalem Recht.
 
 Standortkonzession kann erst erteilt werden, wenn die Zustimmung des
 Standortkantons und der Standortgemeinde vorliegt.
+
+5
+6
+7
+
+4
+
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
+Aufgehoben durch Ziff. I der V vom 24. Nov. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5545).
+
+Spielbankenverordnung
+
 Art. 8
+
+935.521
 
 Bericht über den volkswirtschaftlichen Nutzen
 (Art. 13 Abs. 1 Bst. b SBG)
 
 Im Bericht über den volkswirtschaftlichen Nutzen der Spielbank für die Standortregion berücksichtigt die Gesuchstellerin namentlich die Auswirkungen auf:
 a.
-3
-4
 
 den Arbeitsmarkt;
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-SR 220
-
-3
-
-935.521
-
-Dienstleistungsgewerbe
 
 b.
 
@@ -271,21 +387,18 @@ Voraussetzungen
 
 1 Die Gesuchstellerin muss insbesondere nachweisen, dass:
 
-4
+5
 
-a.
+935.521
 
-die Geschäftsführung und das leitende Personal des Spielbetriebs über das
-notwendige Fachwissen sowie über ausreichende Erfahrung in der Leitung
-einer Spielbank verfügen;
+Dienstleistungsgewerbe
 
+a.8 die Geschäftsleitungsmitglieder und das leitende Personal des Spielbetriebs
+über das notwendige Fachwissen sowie über ausreichende Erfahrung in der
+Leitung einer Spielbank verfügen;
 b.
 
 sie ein wirksames Qualitätsmanagementsystem betreibt (Art. 22);
-
-Spielbankenverordnung
-
-935.521
 
 c.
 
@@ -345,6 +458,17 @@ Anwendbarkeit
 
 Die in den Abschnitten 1–3 des 1. Kapitels vorgesehenen Bestimmungen sind sinngemäss auf die Inhaberin der Konzession anwendbar.
 
+8
+
+6
+
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
+
+Spielbankenverordnung
+
+935.521
+
 4. Abschnitt: Verfahren, Erteilung und Änderung der Konzession
 Art. 15
 
@@ -361,12 +485,7 @@ um eine Konzession B gestellt werden.
 
 Konzessionsverfahrens eingereichten Angaben und Unterlagen unverzüglich der
 Kommission zu melden.
-5
-
-935.521
 Art. 16
-
-Dienstleistungsgewerbe
 
 Prüfung des Gesuchs
 
@@ -413,6 +532,11 @@ die Beteiligungsverhältnisse zur Zeit der Gesuchseinreichung;
 c.
 
 die wichtigsten Geschäftspartnerinnen und Geschäftspartner;
+7
+
+935.521
+
+Dienstleistungsgewerbe
 
 d.
 
@@ -441,13 +565,6 @@ Betriebsaufnahme
 
 Konzessionsvoraussetzungen aus objektiven Gründen noch nicht oder erst auf Grund
 von Plänen oder Unterlagen nachgewiesen werden, so darf die Spielbank ihren
-
-6
-
-Spielbankenverordnung
-
-935.521
-
 Betrieb erst aufnehmen, wenn sie sämtliche Konzessionsvoraussetzungen erfüllt und
 die Kommission ihr die Genehmigung für die Betriebsaufnahme erteilt hat.
 2 Die Spielbank reicht der Kommission die ausstehenden Unterlagen so bald als
@@ -487,17 +604,20 @@ Entzug
 
 Die Kommission kann die Konzession namentlich entziehen, wenn durch die Spielbank oder mit ihrer Duldung in schwerwiegender Weise oder wiederholt:
 
-5
-6
+8
+
+Spielbankenverordnung
+
+935.521
 
 a.
 
-Geld im Sinne des Geldwäschereigesetzes vom 10. Oktober 19975 (GwG)
+Geld im Sinne des Geldwäschereigesetzes vom 10. Oktober 19979 (GwG)
 gewaschen wurde;
 
 b.
 
-die Sorgfaltspflichten des GwG und der Verordnung vom 28. Februar 20006
+die Sorgfaltspflichten des GwG und der Verordnung vom 28. Februar 200010
 über die Sorgfaltspflichten der Spielbanken zur Bekämpfung der Geldwäscherei nicht eingehalten wurden;
 
 c.
@@ -511,16 +631,6 @@ das Sozialkonzept nicht befolgt wurde;
 e.
 
 die Meldepflicht nach Artikel 19 nicht erfüllt wurde;
-
-SR 955.0
-[AS 2000 808. AS 2007 2955 Art. 30 Abs. 1]. Siehe heute die V vom 12. Juni 2007
-(SR 955.021).
-
-7
-
-935.521
-
-Dienstleistungsgewerbe
 
 f.
 
@@ -556,7 +666,25 @@ und dem Umfang ihrer Tätigkeit entspricht.
 Ressourcen schriftlich fest und dokumentiert sie; sie legt die Aufgaben und die
 Verantwortung der leitenden Angestellten einschliesslich der für die Bekämpfung
 der Geldwäscherei und der für das Sozialkonzept Verantwortlichen fest und beschreibt sie.
+3 Sie legt dar, wie sie die Konzessionsvoraussetzungen des guten Rufs und der
+
+einwandfreien Geschäftstätigkeit nach Artikel 12 Absatz 1 Buchstabe a SBG einhalten will.11
+9
+10
+11
+
+SR 955.0
+[AS 2000 808. AS 2007 2955 Art. 30 Abs. 1]. Siehe heute die V vom 12. Juni 2007
+(SR 955.021).
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
+
+9
+
+935.521
 Art. 23
+
+Dienstleistungsgewerbe
 
 Elektronisches Abrechnungs- und Kontrollsystem
 
@@ -568,7 +696,7 @@ das EAKS anzuschliessen.
 3 Das
 
 EAKS zeichnet bei Glücksspielautomaten und Jackpotsystemen sämtliche
-Daten nach den Bestimmungen der Verordnung vom 24. September 20047 über
+Daten nach den Bestimmungen der Verordnung vom 24. September 200412 über
 Überwachungssysteme und Glücksspiele (GSV) auf.
 Art. 24
 
@@ -580,16 +708,6 @@ zeit berechnen können.
 2 Die Daten sind in geeigneter Form zu speichern und nach der Überweisung der
 
 Spielbankenabgabe während mindestens fünf Jahren an einem sicheren Ort aufzubewahren.
-7
-
-8
-
-SR 935.521.21
-
-Spielbankenverordnung
-
-935.521
-
 3 Ausserordentliche Vorkommnisse an einem der angeschlossenen Spiele, der Aus-
 
 fall oder eine namhafte Störung des EAKS sind unverzüglich der Kommission zu
@@ -622,9 +740,15 @@ Sicherheitskonzept
 (Art. 14 Abs. 1 und Art. 21 SBG)
 
 Die Spielbank verfügt über ein Sicherheitskonzept, das sicherstellt, dass:
+12
 
-8
-9
+10
+
+SR 935.521.21
+
+Spielbankenverordnung
+
+935.521
 
 a.
 
@@ -650,17 +774,8 @@ der Geldfluss geregelt verläuft, namentlich zur Verhinderung von Vermögensdeli
 
 f.
 
-die Sorgfaltspflichten des 2. Kapitels des GwG8 sowie der Verordnung vom
-28. Februar 20009 über die Sorgfaltspflichten der Spielbanken zur Bekämpfung der Geldwäscherei eingehalten werden;
-SR 955.0
-[AS 2000 808. AS 2007 2955 Art. 30 Abs. 1]. Siehe heute die V vom 12. Juni 2007
-(SR 955.021).
-
-9
-
-935.521
-
-Dienstleistungsgewerbe
+die Sorgfaltspflichten des 2. Kapitels des GwG13 sowie der Verordnung vom
+28. Februar 200014 über die Sorgfaltspflichten der Spielbanken zur Bekämpfung der Geldwäscherei eingehalten werden;
 
 g.
 
@@ -710,6 +825,19 @@ Zugriffsrechte und Verwendung
 1 Die Spielbank erstellt ein Reglement, welches die Zugriffsrechte auf die Daten
 
 nach Artikel 28 regelt.
+13
+14
+
+SR 955.0
+[AS 2000 808. AS 2007 2955 Art. 30 Abs. 1]. Siehe heute die V vom 12. Juni 2007
+(SR 955.021).
+
+11
+
+935.521
+
+Dienstleistungsgewerbe
+
 2 Sie darf die Daten nach Artikel 28 nur an die Kommission und an Behörden wei-
 
 tergeben, wenn diese sie zur Erfüllung ihres gesetzlichen Auftrages benötigen.
@@ -732,12 +860,6 @@ Kommission gemeldet.
 strafbare Handlungen oder regelwidriges Spiel beobachtet und aufgezeichnet, so werden diese in einem Protokoll festgehalten. Die Kommission legt die
 Fälle fest, in denen sie benachrichtigt werden muss.
 
-10
-
-Spielbankenverordnung
-
-935.521
-
 6 Die Kommission entscheidet über die weitere Verwendung der Aufzeichnungen
 
 für die Fälle nach den Absätzen 4 und 5. Vorher dürfen keine Aufzeichnungen
@@ -745,6 +867,15 @@ gelöscht oder vernichtet werden.
 7 Das Departement erlässt weitere Bestimmungen über die Anforderungen an das
 
 Kameraüberwachungssystem und dessen Betrieb.
+Art. 30a15
+
+Zusätzliche technische Überwachung von Tischspielen
+
+1 Die Spielbank muss Tischspiele zusätzlich mit einem technischen Überwachungs-
+
+system überwachen, wenn die Sicherheitslage oder die Transparenz des Spielbetriebes gefährdet ist.
+2 Die Kommission kann den Betrieb eines solchen Systems anordnen.
+
 Art. 31
 
 Dokumentationspflicht
@@ -755,6 +886,10 @@ schen Kassen, Tischen, Glücksspielautomaten, Reserven und Haupttresor sowie auf
 Handlungen an Spieltischen, Glücksspielautomaten, Jackpotsystemen und EAKS
 und Eingriffe in diese zulassen.
 2 Zusätzlich werden folgende Handlungen protokolliert:
+
+15
+
+12
 
 a.
 
@@ -772,9 +907,16 @@ d.
 
 relevante Servicearbeiten sowie Soft- und Hardwaresupport an Spieltischen,
 Glücksspielautomaten, Jackpotsystemen, Kameraüberwachungssystem und
+
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
+
+Spielbankenverordnung
+
+935.521
+
 EAKS. Relevant sind alle Arbeiten, die der Aufrechterhaltung der Qualität
 dienen oder die Eigenschaften der Einrichtung verändern können.
-
 Art. 32
 
 Registrierung von Spielgewinnen bei Tischspielen
@@ -811,13 +953,7 @@ um Jackpotgewinne handelt.
 gespielt, so kann die Spielbank auf Verlangen der Besucherin oder des Besuchers
 den Nettospielgewinn registrieren, wenn sie oder er vor Spielbeginn die eingesetzten
 Mittel einer Kundenkarte hat gutschreiben lassen.
-
-11
-
-935.521
 Art. 34
-
-Dienstleistungsgewerbe
 
 Besondere Dokumentationsvorschriften
 
@@ -859,6 +995,12 @@ Bezüge und Einzahlungen auf das Depot mit Datum und Uhrzeit.
 
 3 Bei der Registrierung von Spielgewinnen hält die Spielbank folgende Daten fest:
 
+13
+
+935.521
+
+Dienstleistungsgewerbe
+
 a.
 
 Name, Vorname, Geburtsdatum und Adresse der Gewinnerin oder des Gewinners;
@@ -898,13 +1040,6 @@ fünf Jahren nach Überweisung der Spielbankenabgabe an einem sicheren Ort aufzu
 2 Die Protokolle nach Artikel 34 sind während zehn Jahren an einem sicheren Ort
 
 aufzubewahren.
-
-12
-
-Spielbankenverordnung
-
-935.521
-
 3 Die Kommission kann für einzelne Protokolle andere Fristen festlegen.
 4 Schreiben andere Bundesgesetze längere Fristen vor, so sind diese anwendbar.
 
@@ -917,6 +1052,9 @@ Sozialkonzept
 1 Die Spielbank erstellt ein Sozialkonzept und ergreift die entsprechenden Mass-
 
 nahmen bezüglich:
+
+14
+
 a.
 
 Prävention von Spielsucht;
@@ -936,6 +1074,10 @@ Erhebung von Daten betreffend die Spielsucht;
 e.
 
 Spielsperren.
+
+Spielbankenverordnung
+
+935.521
 
 2 Für die Umsetzung des Sozialkonzepts arbeitet die Spielbank mit einer Sucht-
 
@@ -977,12 +1119,6 @@ jährliche Weiterbildungskurse (Refresher) absolvieren.
 2 Die Mitarbeiterinnen und Mitarbeiter erhalten die ihrer Funktion angemessene
 
 Ausbildung; die Ausbildung muss insbesondere die frühzeitige Erkennung spielsuchtgefährdeter Spieler und die Intervention gemäss den im Sozialkonzept vorgesehenen Verfahren ermöglichen.
-13
-
-935.521
-
-Dienstleistungsgewerbe
-
 3 Sie
 
 müssen spätestens sechs Monate nach Arbeitsbeginn die Grundausbildung
@@ -1021,6 +1157,11 @@ die Aus- und Weiterbildung des Personals der Spielbanken;
 b.
 
 die Umsetzung der Massnahmen der Prävention;
+15
+
+935.521
+
+Dienstleistungsgewerbe
 
 c.
 
@@ -1071,13 +1212,8 @@ die Begründung der Sperre.
 4 Zusätzlich registriert sie bei Spielsperren nach Möglichkeit:
 
 a.
-14
 
 die berufliche und familiäre Situation der Spielerin oder des Spielers;
-
-Spielbankenverordnung
-
-935.521
 
 b.
 
@@ -1104,7 +1240,13 @@ sie klärt vorgängig ab, ob der Grund für die Sperre nicht mehr besteht.
 hierbei Folgendes:
 a.
 
+16
+
 Sie informiert die betroffene Person über das Verfahren.
+
+Spielbankenverordnung
+
+935.521
 
 b.
 
@@ -1142,12 +1284,7 @@ nach der Aufhebung der Spielsperre während fünf Jahren an einem sicheren Ort
 aufzubewahren, soweit andere Bundesgesetze keine längeren Fristen vorsehen. Die
 Kommission kann für einzelne Protokolle die Frist verkürzen oder bis auf zehn Jahre
 verlängern.
-15
-
-935.521
 Art. 45
-
-Dienstleistungsgewerbe
 
 Zahlungsmittel
 
@@ -1163,6 +1300,12 @@ die Spielbank eine Kredit- oder eine Debitkarte an, so dokumentiert sie die Tran
 4 Eine Spielbank, die Zahlungen mittels Kreditkarten akzeptiert, muss den Betrag
 
 spätestens am nächsten Bankarbeitstag nach der Transaktion einfordern.
+
+17
+
+935.521
+
+Dienstleistungsgewerbe
 
 3. Kapitel: Spielangebot
 1. Abschnitt: Tischspiele
@@ -1185,35 +1328,48 @@ Spielbanken mit einer Konzession A
 
 Spielbanken mit einer Konzession A dürfen unter Vorbehalt von Artikel 11 Absatz 2
 eine unbeschränkte Anzahl von Glücksspielautomaten betreiben.
-Art. 48
+Art. 4816
 
 Spielbanken mit einer Konzession B
 
-Spielbanken mit einer Konzession B dürfen unter Vorbehalt von Artikel 11 Absatz 2
-höchstens 150 Glücksspielautomaten betreiben.
+1 Spielbanken mit einer Konzession B dürfen höchstens 250 Glücksspielautomaten
 
-3. Abschnitt: Jackpotsysteme an den Geldspielautomaten
-Art. 49
+betreiben; vorbehalten bleibt Artikel 11 Absatz 2.
+2 Die Kommission kann in begründeten Einzelfällen Ausnahmen für zusätzliche
+
+Glücksspielautomaten erteilen.
+
+3. Abschnitt: Jackpotsysteme17
+Art. 4918
 
 Anzahl
 (Art. 8 SBG)
 
-1 Spielbanken mit einer Konzession A dürfen mehrere Jackpotsysteme betreiben.
-2 Spielbanken mit einer Konzession B dürfen ein einziges Jackpotsystem betreiben.
-
-16
-
-Spielbankenverordnung
-
+Spielbanken dürfen mehrere Jackpotsysteme betreiben.
 Art. 50
-
-935.521
 
 Vernetzung
 (Art. 8 Abs. 1 SBG)
 
 Die Vernetzung von Spielen zur Bildung von Jackpots zwischen Spielbanken ist nur
 Spielbanken mit einer Konzession A erlaubt.
+
+16
+17
+18
+
+18
+
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
+
+Spielbankenverordnung
+
+935.521
 
 4. Abschnitt: Spielturniere
 Art. 51
@@ -1251,12 +1407,6 @@ Spielregeln festgelegt.
 
 Höchstwert reduziert.
 
-17
-
-935.521
-
-Dienstleistungsgewerbe
-
 2. Abschnitt: Glücksspielautomaten
 Art. 55
 
@@ -1268,7 +1418,12 @@ Spielbanken mit einer Konzession A
 nicht beschränkt.
 2 Der Höchstgewinn pro Spiel ist nicht beschränkt.
 
+19
+
+935.521
 Art. 56
+
+Dienstleistungsgewerbe
 
 Spielbanken mit einer Konzession B
 (Art. 8 Abs. 2 und Art. 26 SBG)
@@ -1283,10 +1438,9 @@ Jackpotgewinne nicht eingeschlossen.
 3. Abschnitt: Jackpotsysteme
 Art. 57
 1 In Spielbanken mit einer Konzession A ist die Jackpothöhe nicht begrenzt.
-2 In
+2 In Spielbanken mit einer Konzession B darf die Gesamtsumme aller Jackpots nicht
 
-Spielbanken mit einer Konzession B darf die Jackpothöhe nicht mehr als
-100 000 Franken betragen.
+mehr als 200 000 Franken betragen.19
 
 4. Abschnitt: Spielregeln
 Art. 58
@@ -1318,7 +1472,13 @@ Art. 59
 Handbuch
 
 Die Spielbank reicht der Kommission für jedes Tischspiel ein Handbuch zur Genehmigung ein, aus welchem die Spielweise, der Spielablauf sowie die Verantwortlichkeiten beim Spiel hervorgehen.
-18
+
+19
+
+20
+
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
 
 Spielbankenverordnung
 
@@ -1375,16 +1535,17 @@ derselbe Geldspielautomat bereits vorgeführt wurde und die Betreiberin die
 Typen- und Softwareidentität mit dem vorgeführten Geldspielautomaten
 nachweisen kann.
 
-19
-
-935.521
 Art. 63
-
-Dienstleistungsgewerbe
 
 Abgrenzungskriterien
 
 Das Departement legt die Kriterien fest, nach denen die Geschicklichkeitsspielautomaten von den Glücksspielautomaten abgegrenzt werden. Es berücksichtigt
+21
+
+935.521
+
+Dienstleistungsgewerbe
+
 dabei namentlich, ob die Entscheidung über den in Aussicht gestellten Geldgewinn
 oder anderen geldwerten Vorteil in unverkennbarer Weise von der Geschicklichkeit
 der Spielerin oder des Spielers abhängt oder ob sie überwiegend auf Zufall beruht.
@@ -1427,25 +1588,25 @@ EAKS in Betrieb nimmt, reicht der Kommission eine Konformitätserklärung ein, i
 welcher sie bestätigt, dass die Tischspiele, Glücksspielautomaten, Jackpotsysteme
 oder das EAKS den spieltechnischen Anforderungen entsprechen.
 Art. 67
-1 Vor
 
 Dokumentationspflicht
+
+1 Vor
 
 der Inbetriebnahme eines Tischspiels, eines Glücksspielautomaten, eines
 Jackpotsystems oder eines EAKS reicht die Spielbank der Kommission Angaben
 und Unterlagen in einer Amtssprache oder in Englisch ein, die es der Kommission
 ermöglichen, die Einhaltung der spieltechnischen Anforderungen zu überprüfen.
 
-20
-
-Spielbankenverordnung
-
-935.521
-
 2 Das Departement regelt, welche Angaben und Unterlagen einzureichen sind.
 3 Die Angaben und Unterlagen müssen nicht eingereicht werden, wenn die Spiel-
 
 bank nachweist, dass sie bereits früher eingereicht worden sind.
+22
+
+Spielbankenverordnung
+
+935.521
 
 2. Abschnitt: Betrieb
 Art. 68
@@ -1464,7 +1625,7 @@ bankenöffnungszeiten geöffnet sein.
 1bis Die Kommission kann Spielbanken mit einer Konzession B, deren Standort-
 
 region wirtschaftlich von ausgeprägt saisonalem Tourismus abhängig ist und die
-trotz wirtschaftlicher Unternehmensführung keine angemessene Rentabilität erzielen, während 60 Tagen im Jahr Ausnahmen bewilligen.10
+trotz wirtschaftlicher Unternehmensführung keine angemessene Rentabilität erzielen, während 60 Tagen im Jahr Ausnahmen bewilligen.20
 2 Die Spielbank muss während der gesamten täglichen Öffnungszeit des Tischspiel-
 
 bereichs mindestens zwei Drittel der angebotenen Tischspielarten spielbereit halten.
@@ -1493,17 +1654,7 @@ Spielbank bei der Kommission eine Kopie der aktuellen Hard- und Software.
 3 Das Departement kann andere Vorschriften bezüglich der Hinterlegung der Kopien
 
 der Hard- und Software erlassen.
-
-10
-
-Eingefügt durch Ziff. I der V vom 5. Sept. 2007 (AS 2007 4387).
-
-21
-
-935.521
 Art. 71
-
-Dienstleistungsgewerbe
 
 Sicherstellung des Jackpots
 
@@ -1511,6 +1662,17 @@ Betreibt die Spielbank ein Jackpotsystem, so stellt sie vor dessen Inbetriebnahm
 sicher, dass die Jackpotsumme spätestens am übernächsten Bankarbeitstag der
 Gewinnerin oder dem Gewinner eines Jackpots ausbezahlt oder überwiesen werden
 kann. Diese Bestimmung gilt auch, wenn Jackpotsysteme verschiedener Spielbanken
+
+20
+
+Eingefügt durch Ziff. I der V vom 5. Sept. 2007 (AS 2007 4387).
+
+23
+
+935.521
+
+Dienstleistungsgewerbe
+
 untereinander vernetzt werden. Die Gewinnsumme ist von der Spielbank auszubezahlen, in welcher der Jackpot ausgelöst wurde.
 Art. 72
 
@@ -1561,18 +1723,17 @@ die International Financial Reporting Standards (IFRS).
 
 Bruttospielertrags für jeden Spieltyp die Form und den Inhalt der Daten bestimmen,
 die aufgezeichnet und an sie übergeben werden müssen.
-
-22
-
-Spielbankenverordnung
-
-935.521
-
 4 Führt die Spielbank Annexbetriebe, so sind für den Spielbetrieb und die Annex-
 
 betriebe neben der Unternehmensrechnung separate Jahresrechnungen zu erstellen.
 Für die Jahresrechnung der Annexbetriebe einer Spielbank kann die Kommission
 Erleichterungen bewilligen.
+
+24
+
+Spielbankenverordnung
+
+935.521
 
 8. Kapitel: Revision
 Art. 75
@@ -1584,9 +1745,9 @@ Prüfung
 rechtlich unabhängigen Revisionsstelle im Rahmen einer ordentlichen Revision
 prüfen zu lassen. Als Revisionsstelle können Revisionsunternehmen tätig sein, die
 über eine Zulassung als Revisionsexperten im Sinne des Revisionsaufsichtsgesetzes
-vom 16. Dezember 200511 verfügen.12
+vom 16. Dezember 200521 verfügen.22
 1bis Die jährlichen Honorare aus Revisionsdienstleistungen und anderen Dienstleistungen für die einzelnen Spielbanken und die mit ihnen durch einheitliche Leitung
-verbundenen Gesellschaften (Konzern) dürfen 10 Prozent der gesamten Honorarsumme des Revisionsunternehmens nicht übersteigen.13
+verbundenen Gesellschaften (Konzern) dürfen 10 Prozent der gesamten Honorarsumme des Revisionsunternehmens nicht übersteigen.23
 1ter Als leitende Revisorinnen und Revisoren werden natürliche Personen zugelassen,
 
 die:
@@ -1597,7 +1758,7 @@ als Revisionsexpertinnen oder Revisionsexperten nach dem Revisionsaufsichtsgeset
 b.
 
 über gründliche Kenntnisse des Spielbankengeschäfts und über Erfahrung in
-der Revision von Spielbankenunternehmen oder Unternehmen in einem anderen reglementierten Bereich verfügen.14
+der Revision von Spielbankenunternehmen oder Unternehmen in einem anderen reglementierten Bereich verfügen.24
 
 2 Die Kommission legt fest, welche zusätzlichen Kriterien die Revisionsstellen und
 
@@ -1610,26 +1771,7 @@ ihre Tätigkeit mit ihr. Verantwortlich bleibt die ausserhalb des Unternehmens s
 Verfügung.
 5 Die Kommission kann ausserordentliche Revisionen anordnen.
 
-11
-12
-13
-14
-
-[AS 1992 1210]. Siehe heute: der Revisionsaufsichtsverordnung vom 22. Aug. 2007
-(SR 221.302.3).
-Fassung gemäss Anhang Ziff. II 9 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
-in Kraft seit 1. Jan. 2008 (SR 221.302.3).
-Eingefügt durch Anhang Ziff. II 9 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
-in Kraft seit 1. Jan. 2008 (SR 221.302.3).
-Eingefügt durch Anhang Ziff. II 9 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
-in Kraft seit 1. Jan. 2008 (SR 221.302.3).
-
-23
-
-935.521
 Art. 76
-
-Dienstleistungsgewerbe
 
 Bericht
 
@@ -1639,10 +1781,30 @@ Bericht
 erkennen lassen. Er hat festzustellen, ob die in der ordnungsgemäss aufgestellten
 Bilanz ausgewiesenen Verbindlichkeiten durch die vorhandenen Aktiven gedeckt
 und die ausgewiesenen Eigenmittel vorhanden sind.
-3 Die Revisionsstelle hat die Aktiven und Passiven selbständig zu bewerten.
-4 Der Revisionsbericht hat neben den gesetzlichen Erfordernissen des OR zu folgen-
+21
+22
+23
+24
 
-den Punkten Stellung zu nehmen:
+[AS 1992 1210]. Siehe heute: der Revisionsaufsichtsverordnung vom 22. Aug. 2007
+(SR 221.302.3).
+Fassung gemäss Anhang Ziff. II 9 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
+in Kraft seit 1. Jan. 2008 (AS 2007 3989).
+Eingefügt durch Anhang Ziff. II 9 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
+in Kraft seit 1. Jan. 2008 (AS 2007 3989).
+Eingefügt durch Anhang Ziff. II 9 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
+in Kraft seit 1. Jan. 2008 (AS 2007 3989).
+
+25
+
+935.521
+
+Dienstleistungsgewerbe
+
+3 Die Revisionsstelle hat die Aktiven und Passiven selbständig zu bewerten.
+4 Der Revisionsbericht hat neben den gesetzlichen Erfordernissen des Obligationen-
+
+rechts25 zu folgenden Punkten Stellung zu nehmen:
 a.
 
 Einhaltung der finanziellen Voraussetzungen für eine Konzession;
@@ -1685,14 +1847,7 @@ einer gesonderten Abrechnung zu erfassen und zu belegen.
 5 Die Spielbanken legen die Verteilung des Tronc in einem Reglement fest. Sie
 
 teilen dieses Reglement den Mitarbeiterinnen und Mitarbeitern sowie der Kommission mit.
-
-24
-
-Spielbankenverordnung
-
 Art. 79
-
-935.521
 
 Abrechnungen und Dokumentationspflicht bei Tischspielen
 
@@ -1702,6 +1857,16 @@ Tischspiele fest. Sie unterbreiten es der Kommission zur Genehmigung.
 2 Zur Überprüfung des Bruttospielertrags der Tischspiele erstellen die Spielbanken
 
 täglich Abrechnungen.
+25
+
+26
+
+SR 220
+
+Spielbankenverordnung
+
+935.521
+
 3 Die Spielbanken erstellen jeden Monat eine Gesamtabrechnung und stellen sie der
 
 Kommission zu.
@@ -1723,7 +1888,7 @@ Glücksspielautomaten fest. Sie unterbreiten es der Kommission zur Genehmigung.
 2 Zur
 
 Überprüfung des Bruttospielertrags protokollieren die Spielbanken täglich
-mittels des EAKS die nach den Bestimmungen der GSV15 zu erhebenden Daten. Die
+mittels des EAKS die nach den Bestimmungen der GSV26 zu erhebenden Daten. Die
 Aufbewahrung der Daten richtet sich nach Artikel 24.
 
 3 Sie protokollieren mindestens einmal pro Monat die elektronischen, elektromecha-
@@ -1748,17 +1913,7 @@ sie der Kommission ein Verfahren zur Aussonderung dieser Einsätze vom Bruttospi
 3 Die unentgeltliche Teilnahme an Glücksspielen darf nicht mit der Leistung eines
 
 Eintrittspreises verbunden werden.
-
-15
-
-SR 935.521.21
-
-25
-
-935.521
-Art. 8216
-
-Dienstleistungsgewerbe
+Art. 8227
 
 Abgabesatz für Spielbanken
 (Art. 41 Abs. 2 und 3 SBG)
@@ -1769,7 +1924,20 @@ erträgen bis 10 Millionen Franken erhoben.
 2 Für jede weitere Million Franken Bruttospielertrag steigt der Grenzabgabesatz um
 
 0,5 Prozent bis zum Höchstsatz von 80 Prozent.
-Art. 8317
+26
+27
+
+SR 935.521.21
+Fassung gemäss Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5037).
+
+27
+
+935.521
+
+Dienstleistungsgewerbe
+
+Art. 8328
 Art. 84
 
 Reduktion in den ersten vier Betriebsjahren
@@ -1802,12 +1970,6 @@ dem Betrag, der in Projekte für öffentliche Interessen der Region oder für ge
 4 Als im öffentlichen Interesse der Region oder zu Gunsten gemeinnütziger Zwecke
 
 gilt insbesondere die Unterstützung:
-
-16
-17
-
-26
-
 a.
 
 der Kultur im weiteren Sinn wie die Unterstützung künstlerischen Schaffens
@@ -1816,15 +1978,6 @@ und kultureller Veranstaltungen;
 b.
 
 des Sports und sportlicher Veranstaltungen;
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5037).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2009, mit Wirkung seit 1. Jan. 2010
-(AS 2009 5037).
-
-Spielbankenverordnung
-
-935.521
 
 c.
 
@@ -1837,7 +1990,19 @@ des Tourismus.
 5 Bei der jährlichen definitiven Veranlagung prüft die Kommission, ob die Bedin-
 
 gungen für die Gewährung der Steuerermässigung weiterhin erfüllt sind.
+
+28
+
+28
+
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 5037).
+
+Spielbankenverordnung
+
 Art. 86
+
+935.521
 
 Vom saisonalen Tourismus abhängige Spielbanken
 mit einer Konzession B
@@ -1885,12 +2050,6 @@ periode eine Abgabeerklärung über die im betreffenden Quartal bzw. in der Abga
 einer vollständigen und exakten Abgabenerhebung fest. Sie bestimmt Form und
 Inhalt der Abgabeerklärungen sowie die Frist, innert welcher diese einzureichen
 sind.
-27
-
-935.521
-
-Dienstleistungsgewerbe
-
 4 Hat die Spielbank trotz Mahnung eine Abgabeerklärung nicht eingereicht oder
 
 können die Bruttospielerträge mangels zuverlässiger Unterlagen nicht einwandfrei
@@ -1899,6 +2058,12 @@ amtliche Veranlagung vor.
 5 Der Betrag für die Entschädigung der Kosten für die Abgabenerhebung entspricht
 
 20 Prozent der nicht durch die Gebühren nach den Artikeln 112–117 gedeckten
+29
+
+935.521
+
+Dienstleistungsgewerbe
+
 Kosten der Kommission. Er wird jährlich vom Betrag, der zu Gunsten des Ausgleichsfonds der AHV entrichtet wird, entnommen.
 6 Sind durch eine schuldhafte Verletzung von Verfahrenspflichten besondere Unter-
 
@@ -1920,7 +2085,7 @@ beperiode. Vorbehalten bleibt die Eröffnung eines Nachsteuerverfahrens nach Art
 geworden ist.
 3 Betreffend Stillstand und Unterbrechung der Verjährung sind die Artikel 120 und
 
-121 des Bundesgesetzes vom 14. Dezember 199018 über die direkte Bundessteuer
+121 des Bundesgesetzes vom 14. Dezember 199029 über die direkte Bundessteuer
 sinngemäss anwendbar.
 Art. 90
 
@@ -1941,17 +2106,6 @@ Akontozahlung
 abgabeerklärungen unter Anwendung des Abgabesatzes der vorangehenden Abgabeperiode erhoben. Steht der Abgabesatz der vorangehenden Abgabeperiode nicht
 fest, so wird auf den von der Kommission geschätzten Satz für die laufende Abgabeperiode abgestellt.
 2 Die Akontozahlungen sind 30 Tage nach dem Ende des Kalenderquartals fällig.
-
-18
-
-28
-
-SR 642.11
-
-Spielbankenverordnung
-
-935.521
-
 3 Die Akontozahlungen werden von der Kommission erhoben und sind direkt dem
 
 Bund abzuliefern.
@@ -1959,7 +2113,18 @@ Bund abzuliefern.
 
 abgezogen. Übersteigen die Akontozahlungen die geschuldete Abgabe, so wird der
 Überschuss an die Spielbank zurückerstattet.
+
+29
+
+30
+
+SR 642.11
+
+Spielbankenverordnung
+
 Art. 92
+
+935.521
 
 Zinsen
 
@@ -1971,7 +2136,7 @@ ein Verzugszins geschuldet.
 Abgaben ein Rückerstattungszins gewährt.
 3 Die Zinssätze für Verzugs- und Rückerstattungszinsen entsprechen den vom Eid-
 
-genössischen Finanzdepartement in der Verordnung vom 10. Dezember 199219 über
+genössischen Finanzdepartement in der Verordnung vom 10. Dezember 199230 über
 Fälligkeit und Verzinsung der direkten Bundessteuer festgelegten Sätzen.
 Art. 93
 
@@ -1995,16 +2160,6 @@ die Abgabenerhebung nach Artikel 88 Absatz 5 und der Rückerstattungszinse.
 
 nächsten Jahres an den Ausgleichsfonds der AHV.
 
-19
-
-SR 642.124
-
-29
-
-935.521
-
-Dienstleistungsgewerbe
-
 10. Kapitel: Kommission und Sekretariat
 1. Abschnitt: Wahl, Organisation
 Art. 95
@@ -2019,6 +2174,17 @@ Aufgaben der Kommission
 (Art. 15 und 48 SBG)
 
 1 Die Kommission erlässt die zum Vollzug des Gesetzes notwendigen Verfügungen.
+
+30
+
+SR 642.124
+
+31
+
+935.521
+
+Dienstleistungsgewerbe
+
 2 In
 
 dringenden Fällen und wichtigen laufenden Geschäften kann der Präsident
@@ -2031,7 +2197,7 @@ vorsorglichen Massnahmen anzuordnen (Art. 50 Abs. 3 SBG).
 4 Die
 
 Kommission gilt als spezialgesetzliche Aufsichtsbehörde nach Artikel 16
-GwG20.
+GwG31.
 Art. 97
 
 Organisation der Kommission
@@ -2058,17 +2224,7 @@ nalrecht des Bundes. Das Personal des Sekretariates wird mit öffentlichrechtlic
 Verträgen angestellt.
 3 Das Sekretariat untersteht nicht den plafonierten Personalbezügen des Bundes.
 
-20
-
-30
-
-SR 955.0
-
-Spielbankenverordnung
-
 Art. 99
-
-935.521
 
 Aufgaben des Sekretariates
 
@@ -2080,17 +2236,26 @@ vollzieht ihre Entscheide.
 auch mit den Kantonen, mit Botschaften und Konsulaten, mit in- und ausländischen
 Behörden sowie mit internationalen Organisationen.
 Art. 100
+1 Für
 
 Rechnungswesen
-
-1 Für
 
 das Rechnungswesen der Spielbankenkommission und ihres Sekretariates
 gelten die Erlasse über den Finanzhaushalt des Bundes.
 
+31
+
+32
+
+SR 955.0
+
+Spielbankenverordnung
+
+935.521
+
 2 Das Generalsekretariat des Departementes kann in seinem Budget einen Global-
 
-kredit nach Artikel 25 Absatz 1 der Finanzhaushaltsverordnung vom 11. Juni 199021
+kredit nach Artikel 25 Absatz 1 der Finanzhaushaltsverordnung vom 11. Juni 199032
 einstellen. Es darf diesem Sach- und Personalausgaben der Spielbankenkommission
 und ihres Sekretariates belasten.
 
@@ -2118,27 +2283,12 @@ ersuchen.
 2 Die Kommission und das Sekretariat dürfen ausländischen Behörden, die für den
 
 Vollzug der Glücksspielgesetzgebung zuständig sind, unter Beachtung von Artikel 6
-des Bundesgesetzes vom 19. Juni 199222 über den Datenschutz Daten, Auskünfte
+des Bundesgesetzes vom 19. Juni 199233 über den Datenschutz Daten, Auskünfte
 und Unterlagen, welche nicht öffentlich zugänglich sind, übermitteln, sofern sichergestellt ist, dass:
 a.
 
-21
-
-22
-
 die ersuchenden ausländischen Behörden an das Amtsgeheimnis gebunden
 sind;
-[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043, 1999
-1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537, 2004
-4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute: die V vom 5. April 2006
-(SR 611.01).
-SR 235.1
-
-31
-
-935.521
-
-Dienstleistungsgewerbe
 
 b.
 
@@ -2156,6 +2306,21 @@ keine Fabrikations- oder Geschäftsgeheimnisse offen gelegt werden.
 
 3 Die Bestimmungen über die Rechtshilfe in Strafsachen bleiben vorbehalten.
 
+32
+
+33
+
+[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043, 1999
+1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537, 2004
+4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute: die V vom 5. April 2006 (SR 611.01).
+SR 235.1
+
+33
+
+935.521
+
+Dienstleistungsgewerbe
+
 3. Abschnitt: Register
 Art. 103
 
@@ -2167,8 +2332,6 @@ Art. 104
 Inhalt des Registers
 
 1 Das Register beinhaltet namentlich folgende Daten und Dokumente:
-
-32
 
 a.
 
@@ -2202,11 +2365,7 @@ g.
 Angaben darüber, mit welchen organisatorischen Mitteln die Spielbank die
 Einhaltung des SBG und seiner Vollzugserlasse gewährleistet;
 
-h.
-
-Angaben über die berufliche Ausbildung und die persönlichen Qualifikationen der mit der Geschäftsführung der Spielbanken betrauten Personen, des
-leitenden Personals sowie des im Spielbetrieb eingesetzten Personals;
-
+h.34 Angaben über die berufliche Ausbildung und die persönlichen Qualifikationen der mit der Geschäftsführung der Spielbanken betrauten Personen;
 i.
 
 Erklärungen, Gesuche und Dokumente, welche die Spielbanken bei der
@@ -2222,15 +2381,16 @@ k.
 die Jahresrechnungen, Revisions-, Kontroll- und Geschäftsberichte der
 Spielbanken;
 
-Spielbankenverordnung
-
 l.
-
-935.521
 
 Berichte über Kontrollen sowie Akten von Zivil-, Straf- und Verwaltungsverfahren;
 
 m. Entscheide im Zusammenhang mit Glücks- und Geschicklichkeitsspielen;
+
+34
+
+34
+
 n.
 
 Meldungen in- und ausländischer Behörden;
@@ -2241,7 +2401,15 @@ Informationen aus den Konzessionsgesuchen;
 
 p.
 
-weitere Informationen, welche nach Auffassung der Kommission für die Erfüllung ihrer Aufgaben von Bedeutung sind.
+weitere Informationen, welche nach Auffassung der Kommission für die
+Erfüllung ihrer Aufgaben von Bedeutung sind.
+
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5545).
+
+Spielbankenverordnung
+
+935.521
 
 2 Die Kommission darf Daten über Drittpersonen nur erfassen, wenn es der Zweck
 
@@ -2263,7 +2431,7 @@ Mutation, dem Ablauf oder dem Entzug der Konzession aufbewahrt.
 3 Wird vor Ablauf der Fristen nach den Absätzen 1 und 2 ein Verfahren eingeleitet,
 
 so werden die Daten erst nach Abschluss des Verfahrens gelöscht.
-4 Die Bestimmungen des Bundesgesetzes vom 26. Juni 199823 über die Archivierung
+4 Die Bestimmungen des Bundesgesetzes vom 26. Juni 199835 über die Archivierung
 
 sind auf die Aufbewahrung von Daten anwendbar, die während des Verfahrens zur
 Konzessionserteilung gesammelt wurden.
@@ -2277,8 +2445,6 @@ Zuschlag, der die Aufwendungen anderer Dienststellen für die Kommission deckt.
 Der Zuschlag wird vom Departement festgelegt und kann pauschal erhoben werden.
 2 In den Kosten der Kommission sind enthalten:
 
-23
-
 a.
 
 die Aufsichtskosten;
@@ -2290,13 +2456,6 @@ die Kosten für verwaltungsstrafrechtliche Verfahren;
 c.
 
 die Kosten für die Abgabenerhebung nach Artikel 88 Absatz 5.
-SR 152.1
-
-33
-
-935.521
-
-Dienstleistungsgewerbe
 
 2. Abschnitt: Aufsichtskosten
 (Art. 53 SBG)
@@ -2304,6 +2463,15 @@ Dienstleistungsgewerbe
 Art. 107
 Die Aufsichtskosten werden durch die Aufsichtsabgaben der konzessionierten
 Spielbanken und durch Gebühren gedeckt.
+35
+
+SR 152.1
+
+35
+
+935.521
+
+Dienstleistungsgewerbe
 
 3. Abschnitt: Aufsichtsabgabe
 Art. 108
@@ -2352,12 +2520,6 @@ dafür Gebühren bezahlen.
 2 Sind für eine Dienstleistung oder eine Verfügung mehrere Personen gebühren-
 
 pflichtig, so haften sie solidarisch, sofern die Kommission keine andere Kostenaufteilung festlegt.
-34
-
-Spielbankenverordnung
-
-935.521
-
 3 Die Kommission kann für Gebühren Vorschüsse verlangen.
 4 Sie kann für Auskünfte Gebühren erheben.
 
@@ -2370,9 +2532,15 @@ Bemessung
 
 Gebühren werden nach Zeitaufwand und der erforderlichen Sachkenntnis
 bemessen. Die Höhe der Gebühr liegt zwischen 100 und 350 Franken pro Stunde, in
+
+36
+
+Spielbankenverordnung
+
+935.521
+
 Abhängigkeit der Funktionsstufe des ausführenden Personals und der Tatsache, ob
 ein Geschäft von der Kommission oder ihrem Sekretariat behandelt wird.
-
 2 Die Kommission legt die Gebühren in einem Reglement fest.
 
 Art. 114
@@ -2428,12 +2596,6 @@ ren.
 tenden Kosten, wo Treu und Glauben es gebieten, insbesondere bei Begehren um
 Feststellungsverfügungen oder bei besonders aufwändigen Dienstleistungen.
 
-35
-
-935.521
-
-Dienstleistungsgewerbe
-
 5. Abschnitt: Bezug
 Art. 118
 
@@ -2444,6 +2606,13 @@ Fälligkeit und Zinsen
 Verfügung fällig.
 2 Die Zahlungsfrist beträgt zehn Tage ab Fälligkeit.
 3 Nach Ablauf der Zahlungsfrist wird ein Verzugszins geschuldet.
+
+37
+
+935.521
+
+Dienstleistungsgewerbe
+
 4 Auf
 
 zu viel bezogenen Abgaben oder Gebühren wird ein Rückerstattungszins
@@ -2451,7 +2620,7 @@ gewährt.
 
 5 Die Zinssätze für Verzugs- und Rückerstattungszinsen entsprechen den vom Eid-
 
-genössischen Finanzdepartement in der Verordnung vom 10. Dezember 199224 über
+genössischen Finanzdepartement in der Verordnung vom 10. Dezember 199236 über
 Fälligkeit und Verzinsung der direkten Bundessteuer festgelegten Sätzen.
 Art. 119
 
@@ -2474,11 +2643,6 @@ Befugnisse
 
 Die Kommission kann alle Massnahmen, die zur Überwachung der Einhaltung der
 gesetzlichen Vorschriften erforderlich sind, anordnen. Sie kann insbesondere:
-
-24
-
-36
-
 a.
 
 Nachweise, Unterlagen und Informationen verlangen;
@@ -2507,12 +2671,6 @@ g.
 
 sichernde Massnahmen ergreifen;
 
-SR 642.124
-
-Spielbankenverordnung
-
-935.521
-
 h.
 
 Beschlagnahmungen anordnen;
@@ -2531,10 +2689,20 @@ Aufträge an Sachverständige
 2 Die Aufträge an die Sachverständigen erfolgen gestützt auf die Vorschriften über
 
 das öffentliche Beschaffungswesen.
+36
+
+38
+
+SR 642.124
+
+Spielbankenverordnung
+
+935.521
+
 3 Bei Aufträgen technischer Natur zieht die Kommission Stellen bei, die in der
 
 Schweiz nach Massgabe der Akkreditierungs- und Bezeichnungsverordnung vom
-17. Juni 199625 akkreditiert sind oder über eine gleichwertige Qualifikation verfügen.
+17. Juni 199637 akkreditiert sind oder über eine gleichwertige Qualifikation verfügen.
 4 Sie ergreift Massnahmen zur Sicherstellung einer einheitlichen Ausführung der
 
 Aufträge. Sie kann insbesondere die Sachverständigen aus- und weiterbilden.
@@ -2555,28 +2723,15 @@ Meldepflicht der Sachverständigen
 Werden Verletzungen gesetzlicher Vorschriften oder sonstige Missstände festgestellt, so benachrichtigen die beigezogenen Sachverständigen oder die mit der Aufsicht über die Spielbanken betrauten kantonalen Behördenvertreter unverzüglich die
 Kommission.
 
-13. Kapitel:26 …
+13. Kapitel:38 …
 Art. 124
-
-25
-26
-
-SR 946.512
-Aufgehoben durch Ziff. IV 80 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-37
-
-935.521
-
-Dienstleistungsgewerbe
 
 14. Kapitel: Schlussbestimmungen
 Art. 125
 
 Aufhebung bisherigen Rechts
 
-Die Spielbankenverordnung vom 23. Februar 200027 wird aufgehoben.
+Die Spielbankenverordnung vom 23. Februar 200039 wird aufgehoben.
 Art. 126
 
 Übergangsbestimmungen über den Weiterbetrieb von bisherigen
@@ -2588,6 +2743,21 @@ Automaten, die nach der neuen Gesetzgebung als Glücksspielautomaten gelten, im
 Rahmen von Artikel 60 SBG von den Kantonen zum Weiterbetrieb zugelassen, so
 dürfen diese nur bis zum 31. März 2005 am bisherigen Standort weiter betrieben
 werden.
+37
+38
+39
+
+SR 946.512
+Aufgehoben durch Ziff. IV 80 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[AS 2000 766, 2002 3954]
+
+39
+
+935.521
+
+Dienstleistungsgewerbe
+
 2 Die Reparatur sowie der Austausch oder der Ersatz in Betrieb stehender Glücksspielautomaten mit baugleichen Geräten sind zulässig, soweit die Massnahme zur
 Wiederherstellung des bisherigen Zustandes dient.
 
@@ -2600,13 +2770,11 @@ Inkrafttreten
 Kraft.
 2 Die Artikel 83, 88 Absatz 5 sowie 11. Kapitel, 1.-3. Abschnitt (Art. 106–111)
 
-treten rückwirkend auf den 1. Januar 2004 in Kraft.28
+treten rückwirkend auf den 1. Januar 2004 in Kraft.40
 
-27
-28
+40
 
-38
+40
 
-[AS 2000 766, 2002 3954]
 Diese Bestimmungen ersetzen die Art. 80 und 103-107 der Spielbankenverordnung vom
 23. Febr. 2000 (AS 2000 766).
