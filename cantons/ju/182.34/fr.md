@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "182.34"
 title: "Loi instituant le Conseil de prud’hommes"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/47816/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/47817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9003"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ matière
 a) Principe
 
 Art. 2 1 Le Conseil de prud’hommes juge les litiges entre employeurs et
-travailleurs qui découlent d’un contrat de travail.5)
+travailleurs qui découlent d’un contrat de travail de droit privé.5)26)
 2
 
 …6)
@@ -45,41 +45,27 @@ travailleurs qui découlent d’un contrat de travail.5)
 
 Le Conseil de prud’hommes connaît en outre des contestations qu’une autre
 loi ou règlement attribue à cette juridiction.
-b) Conflit de
-compétences
+Art. 2a7)27)
+b) Exceptions
 
-Art. 2a7) Lorsque le Conseil de prud’hommes est saisi, à la suite d’un
-déclinatoire de compétence émanant d’une instance civile de même niveau
-ou d’une transmission d’office en application de l’article 23 et qu’il estime que
-sa compétence n’est pas donnée, il soumet l’affaire à la Cour civile pour
-décision.
+Art. 326) Ne sont pas du ressort du Conseil de prud’hommes :
+a) les actions portées directement devant la Cour civile en vertu de l'article 8
+du Code de procédure civile30);
 
 1
 
 182.34
-c) Exceptions
-
-Art. 3 Ne sont pas du ressort du Conseil de prud’hommes :
-a) les contestations contre la Confédération, le Canton, les communes, les
-établissements ou fondations de droit public d’une part, et leur personnel
-ayant statut de droit public d’autre part;4)
-b) les cas prévus aux articles 2, chiffre 3, et 318 du Code de procédure
-civile8);
-c) les litiges que d’autres lois ou conventions attribuent à des juridictions
-spéciales ou à des tribunaux arbitraux; les dispositions du concordat du 27
-mars/27 août 1969 sur l’arbitrage9) sont réservées;
-d) les infractions pénales liées à un litige de sa compétence et les
-prétentions civiles qui en découlent et font l’objet d’une action civile
-adhésive.7)
+b) les affaires réglées par la loi fédérale du 11 avril 1889 sur la poursuite
+pour dettes et la faillite (LP)28) auxquelles la procédure sommaire
+s'applique.
 CHAPITRE II : Organisation
 SECTION 1 : Structure d'organisation
 Art. 410)
 Art. 56)
-
 Fonction
 
-Art. 6 1 Les membres du Conseil de prud’hommes sont nommés pour quatre
-ans.
+Art. 6 1 Les membres du Conseil de prud’hommes sont nommés pour la
+législature.20)
 2
 
 Ils entrent en fonction en même temps que les magistrats et les
@@ -91,8 +77,8 @@ greffier
 
 …10)
 
-Art. 74) 1 Le Conseil de prud’hommes est présidé par un magistrat du Tribunal
-de première instance.
+Art. 74) 1 Le Conseil de prud’hommes est présidé par un magistrat du
+Tribunal de première instance.
 2
 
 Le Tribunal de première instance désigne un greffier du Conseil de
@@ -106,10 +92,6 @@ Art. 8 1 Les groupes professionnels suivants sont constitués :
 électronique, plastique et toute autre branche s’y rapportant;
 2. bâtiment, bois, génie civil, mines, agriculture, sylviculture, pisciculture,
 horticulture, élevage et toute autre branche s’y rapportant;
-
-2
-
-182.34
 3. commerce et industrie de l’alimentation, tabac, commerce de détail, textile,
 chaussure, habillement, arts graphiques, services (hôtellerie, restauration,
 banques, assurances, etc.), professions libérales, hôpitaux et autres
@@ -118,6 +100,11 @@ activités n’entrant pas dans les groupes 1 et 2.5)
 
 Les contestations sur l’appartenance d’une entreprise à un groupe sont
 tranchées souverainement par le président du Tribunal cantonal.5)
+
+2
+
+182.34
+
 3
 
 Chaque groupe se divise en une section des employeurs et une section des
@@ -135,32 +122,23 @@ Art. 910)
 Compétences
 a) Président seul
 
-Art. 105) 1 Le président du Conseil de prud’hommes juge seul :
-a) les litiges d’une valeur de moins de 8 000 francs;4)
-b) les mesures provisoires fondées sur le contrat de travail, sous réserve de
-l’article 328, alinéa 1, du Code de procédure civile;
-c) les procédures en exécution de jugement rendu par le Conseil de
-prud’hommes ou son président comme juge unique;
-d) les conciliations conformément à l’article 22, alinéa 3;
-e) les demandes de preuve à futur.
+Art. 105)26) 1 Le président du Conseil de prud’hommes juge seul les
+contestations dont la valeur est inférieure à 10 000 francs.
 2
 
-Le président dirige les débats du Conseil de prud’hommes ainsi que les
-assemblées plénières.
-3
-
+Il est en outre compétent dans les cas prévus à l'article 5, alinéas 2 et 3, de
+la loi d'introduction du Code de procédure civile suisse8), ainsi que pour
+connaître des requêtes d'exécution de jugements rendus par le Conseil de
+prud'hommes ou son président comme juge unique ou par la Cour civile sur
+appel ou recours contre les jugements de ce dernier.
 b) Conseil de
 prud’hommes
 
-…10)
-
-Art. 115) Pour les débats et le jugement, le Conseil de prud’hommes se
-compose du président, du greffier et de deux assesseurs lorsque la valeur
-litigieuse est de 8 000 francs au moins.4)
-
-3
-
-182.34
+1
+Art. 115)
+Lorsque la valeur litigieuse est égale ou supérieure à
+10 000 francs, le Conseil de prud’hommes est composé, pour les débats et le
+jugement, du président et de deux assesseurs.4)26)
 
 Désignation des
 juges
@@ -187,13 +165,13 @@ cause.
 
 Le greffier donne gratuitement des renseignements sur toute question de la
 compétence du Conseil de prud’hommes.4)
+
 3
 
-Il cherche à concilier les parties et peut au besoin les convoquer.
+182.34
+3 et 4
 
-4
-
-Il reçoit la demande de qui fait appel au Conseil de prud’hommes.5)
+…27)
 
 5
 
@@ -216,19 +194,12 @@ ultérieurement une excuse valable, cette sanction pourra être annulée.
 
 Récusation
 
-Art. 144) 1 Les articles 10,11 et 12 du Code de procédure civile sont
-applicables à la récusation des membres et du greffier du Conseil de
-prud’hommes.
+Art. 144) 1 …27)
 2
 
 Il est statué sur une demande de récusation d’un membre ou du greffier du
 Conseil de prud’hommes, par le tribunal même, après que l’intéressé se sera
 retiré et aura été remplacé par son suppléant.
-
-4
-
-182.34
-
 3
 
 Si la récusation de tous les membres ou de la majorité des membres du
@@ -236,6 +207,7 @@ Conseil de prud’hommes est demandée, la Cour civile statue. Si elle déclare
 la récusation fondée, elle renvoie le jugement de l’affaire au Conseil de
 prud’hommes composé de membres non récusés; l’article 11, alinéa 2,
 s’applique.
+
 Locaux et
 personnel
 
@@ -254,14 +226,18 @@ règles prescrites aux articles suivants.4)
 
 Il ne peut être nommé qu’un juge par section dans la même entreprise.
 
+4
+
+182.34
+
 3
 
 Pour les débats et le jugement, le Conseil de prud’hommes siège dans la
 composition prévue aux articles 10 et 11.11)
 Eligibilité
 
-Art. 16a12) 1 Les conditions d’éligibilité sont définies conformément à l’article
-7, alinéa 3, de la loi d’organisation judiciaire.
+Art. 16a12) 1 Les assesseurs doivent avoir l'exercice des droits civils et des
+droits politiques en matière cantonale.24)
 2
 
 En outre, les candidats doivent être occupés depuis six mois au moins dans
@@ -275,25 +251,20 @@ formalités à remplir.
 
 Les candidatures doivent parvenir au Tribunal cantonal dans les trente jours
 qui suivent la publication.
-
-5
-
-182.34
-
 3
 
 Les candidatures doivent être signées par les candidats présentés; elles
 mentionnent la date de naissance, le domicile et la profession du candidat,
 l’entreprise qu’il gère ou qui l’emploie, la date de son entrée en activité dans
 cette dernière et la situation qu’il y occupe; les étrangers produisent en outre
-une attestation établissant qu’ils jouissent de l’exercice des droits politiques; si
-des candidatures paraissent douteuses, le président du Tribunal cantonal
+une attestation établissant qu’ils jouissent de l’exercice des droits politiques;
+si des candidatures paraissent douteuses, le président du Tribunal cantonal
 procède aux vérifications nécessaires et écarte d’office les candidats non
 éligibles.
 Nomination
 
-Art. 185) 1 S’il y a plus de candidatures valables pour une section qu’il n’y a de
-postes à pourvoir, le Tribunal cantonal procède à la nomination en tenant
+Art. 185) 1 S’il y a plus de candidatures valables pour une section qu’il n’y a
+de postes à pourvoir, le Tribunal cantonal procède à la nomination en tenant
 compte équitablement des candidatures proposées par les organisations
 professionnelles.
 2
@@ -312,325 +283,114 @@ candidatures par voie d’appel; il procède ensuite à la nomination.
 Lorsqu’en cours de période se produit une vacance, le Tribunal cantonal
 procède à une nomination complémentaire, pour la fin de ladite période, sur la
 base des propositions des organisations professionnelles, selon l’alinéa 1 cidessus.
+
+5
+
+182.34
+
 Publication
 
 Art. 19a7) Le Tribunal cantonal publie au Journal officiel la liste des juges
 nommés.
+
+Promesse
+solennelle
+
+Art. 19b25) Les assesseurs font la promesse solennelle devant le président
+du Tribunal de première instance.
 SECTION 3 : Sanctions disciplinaires6)
-Art. 206)
+
+Responsabilité
+disciplinaire
+
+Art. 206)25) Les dispositions de la loi d'organisation judiciaire3) relatives à la
+responsabilité disciplinaire s'appliquent par analogie aux assesseurs.
 CHAPITRE III : Procédure
 SECTION 1 : Déroulement de la procédure
 
 Dispositions
 complémentaires
 
-Art. 21 Le Code de procédure civile est applicable par analogie aux cas non
-réglés dans la présente loi.
+Art. 2126) Le Code de procédure civile30) est applicable aux causes dont
+connaît le Conseil de prud'hommes.
+Art. 21a7)
+
+Autorité de
+conciliation
+
+Art. 2226) 1 Le président du Conseil de prud'hommes ou, sur délégation de
+celui-ci, le greffier est autorité de conciliation.
+2
+
+Dans les litiges qui relèvent totalement ou partiellement de la loi fédérale du
+24 mars 1995 sur l'égalité29), il est assisté de deux juges assesseurs
+représentant paritairement les employeurs et les travailleurs ainsi que les
+hommes et les femmes.
+Art. 23 à 25a27)
+Représentation
+
+Art. 265)26) 1 Les parties peuvent se faire représenter par un mandataire.
+2
+
+Sont admis comme mandataires à titre professionnel :
+
+a) les avocats au sens de l'article 68, alinéa 2, lettre a, du Code de procédure
+civile30);
+b) les représentants d'associations locales, régionales ou cantonales de
+travailleurs ou d'employeurs.
 
 6
 
 182.34
-Valeur litigieuse
-
-Art. 21a7) 1 Le montant de la demande détermine la valeur litigieuse
-indépendamment des conclusions reconventionnelles.
-2
-
-La valeur litigieuse est constituée par le salaire brut, déduction faite des
-cotisations versées aux assurances sociales, à l’assurance-maladie ainsi que
-des impôts à la source.
-Introduction de la
-demande
-
-Art. 22 1 Quiconque veut saisir le Conseil de prud’hommes s’adresse, par
-écrit ou verbalement, au greffier en exposant sommairement l’objet du litige et
-en retenant des conclusions.5)
-
-Conciliation
-
-2
-
-Le greffier cherche à concilier les parties et peut les convoquer; en cas
-d'urgence, il les assigne à bref délai.
 3
 
-Le greffier peut aussi convoquer les parties directement devant le président,
-aux fins de conciliation, si ce dernier y consent.
-4
+Les mandataires mentionnés à l'alinéa 2, lettre b, doivent se faire inscrire
+sur la liste tenue à cet effet par le Tribunal de première instance.
+Art. 27 à 3427)
+SECTION 2 : Voies de recours
+Art. 35 à 3727)
+SECTION 3 : Force exécutoire des jugements
+Art. 3827)
+SECTION 4 : Frais et dépens
+Frais
 
-En cas d'arrangement, celui-ci est porté au procès-verbal et signé par les
-parties.
-5
-
-Il acquiert force exécutoire conformément à l'article 38 de la présente loi.
-
-Autorité
-incompétente
-
-Art. 235) La demande adressée à une autorité manifestement incompétente
-est transmise sans délai par celle-ci au Conseil de prud'hommes, sans
-préjudice pour le demandeur; les parties en sont immédiatement informées.
-
-Préparation de
-l'audience
-
-Art. 245) 1 Si la tentative de conciliation n'aboutit pas, le greffier note les faits
-essentiels de l'affaire, puis transmet le dossier au président qui, s'il l'estime
-nécessaire, peut ordonner un échange de mémoires entre les parties; si
-l'instance a été introduite par un mémoire, le président donne la faculté au
-défendeur de produire un mémoire de réponse.
+Art. 395)21) 1 La procédure devant le Conseil de prud'hommes est gratuite
+dans les litiges dont la valeur litigieuse ne dépasse pas 30 000 francs. L'article
+343, alinéa 3, du Code des obligations est réservé.
 2
 
-Le président cite les parties en indiquant le jour, l'heure et le lieu de
-l'audience; la citation contient, outre les indications ci-dessus, les conclusions
-de la demande et la commination des suites légales du défaut.
-Comparution aux
-5)
-audiences
+Lorsque la valeur litigieuse est supérieure, le décret fixant les émoluments
+judiciaires23) s'applique.
+3
 
-Art. 25 1 Les parties comparaissent en personne; elles exposent leur cause
-oralement.
+La conciliation devant le président est exempte d'émoluments et de débours.
+Toutefois, dans les litiges dont la valeur litigieuse dépasse 30 000 francs, le
+président peut en percevoir conformément au décret fixant les émoluments
+judiciaires23), sans être tenu de prélever une avance :
+a) si l'affaire nécessite un travail d'une importance particulière, notamment
+lorsqu'elle prend beaucoup de temps ou est complexe; ou
+b) si une partie viole des règles de procédure ou agit de manière téméraire
+ou abusive.
+4
+
+Le juge statue sur les dépens selon l'équité.
+
+Art. 4022)
+Art. 416)
 
 7
 
 182.34
 
-2
-
-Si l'une des parties est domiciliée hors du Canton ou victime d'un
-empêchement reconnu valable par le président, elle peut se faire représenter
-à l'audience par un membre adulte de sa famille; en outre, au moyen d'une
-procuration écrite, elle peut l'être par une personne exerçant la même
-profession ou travaillant dans la même entreprise.5)
-3
-
-Lorsque la présence des parties n'est pas nécessaire à l'audience des
-débats, le président peut les dispenser de comparaître personnellement si
-elles se font représenter par un mandataire au sens de l'article 26.5)
-4
-
-Au stade de la conciliation, les parties ne peuvent pas se faire représenter
-par un mandataire au sens de l'article 26.5)
-Assistance
-
-Art. 25a7) Les parties peuvent se faire assister aux audiences de conciliation
-et des débats par un mandataire au sens de l'article 26 ou par une personne
-de leur choix.
-
-Mandataires
-
-Art. 265) 1 Les parties peuvent faire appel à un mandataire pour les
-représenter à l'audience (art. 25, al. 3), les assister (art. 25a) ou pour
-accomplir à leur place d'autres actes de procédure.
-2
-
-Sont admis comme mandataires :
-
-a) les avocats inscrits au Tableau ou autorisés au sens de la loi sur la
-profession d'avocat13);
-b) les représentants d'associations locales, régionales ou cantonales de
-travailleurs ou d'employeurs;
-c) les cadres supérieurs de l'entreprise, pour les employeurs.
-3
-
-Les articles 83 à 87 du Code de procédure civile s'appliquent par analogie
-aux mandataires mentionnés à l'alinéa 2, lettres b et c.
-4
-
-Les mandataires mentionnés à l'alinéa 2, lettre b, doivent se faire inscrire sur
-la liste tenue à cet effet par le Tribunal cantonal.
-Assistance
-judiciaire gratuite
-
-Art. 27 Le président peut désigner un avocat d'office à la partie qui en fait la
-demande, si elle réunit les conditions d'octroi de l'assistance judiciaire
-gratuite.
-
-Langue
-
-Art. 28 1 La procédure se déroule en français.
-
-8
-
-182.34
-
-2
-
-Les personnes qui ne connaissent pas ou qui connaissent insuffisamment le
-français peuvent procéder dans leur langue maternelle; dans la mesure du
-possible, l'Etat met un interprète gratuitement à leur disposition.
-Publicité des
-débats
-
-Art. 29 Les débats du Conseil de prud'hommes sont publics.
-
-Règles de la
-procédure
-a) En général
-
-Art. 30 1 Les affaires sont liquidées selon les règles de la procédure
-ordinaire, mais les délais sont abrégés au maximum.
-2
-
-Il n'y a pas de féries judiciaires.
-
-b) Exception
-
-Art. 315) Les mesures provisoires (art. 327 du Code de procédure civile) et
-l'exécution des jugements sont réglées selon la procédure sommaire.
-
-Etablissement
-des faits
-
-Art. 32 1 Le Conseil de prud'hommes établit d'office l'état de fait.
-2
-
-Les preuves sont appréciées librement.
-
-Délibération et
-vote
-
-Art. 33
-Après avoir entendu les plaidoiries finales, le Conseil de
-prud'hommes délibère à huis clos et rend son jugement.
-
-Communication
-et notification du
-jugement
-a) Communication verbale
-b) Communication écrite
-
-Art. 344) 1 Le jugement est communiqué verbalement aux parties séance
-tenante avec indication des voies de recours.
-2
-
-Les parties peuvent renoncer à la communication verbale du jugement. En
-ce cas, le dispositif leur est notifié par écrit.
-3
-
-Lorsqu'il est frappé d'appel, le jugement est brièvement motivé par écrit (art.
-347 et suivants du Code de procédure civile).
-SECTION 2 : Voies de recours
-Appel
-
-Art. 354) Tout jugement du Conseil de prud'hommes est susceptible d'appel
-aux conditions et selon les formes prévues par les articles 343 à 349 et 395,
-alinéa 2, du Code de procédure civile.
-
-Pourvoi en nullité
-
-Art. 364) 1 Lorsque la valeur litigieuse est inférieure à 8 000 francs, les parties
-peuvent se pourvoir en nullité contre un jugement du président du Conseil de
-prud'hommes.
-
-9
-
-182.34
-
-2
-
-Le délai de pourvoi est de 30 jours à compter de la communication du
-jugement.
-Procédure
-devant la Cour
-civile
-
-Art. 36a7) 1 Les mandataires au sens de l'article 26 sont autorisés à
-représenter et à assister les parties devant la Cour civile.
-2
-
-Le président de la Cour civile décide s'il y a lieu ou non de procéder à un
-débat contradictoire devant celle-ci.4)
-Demande en
-revision,
-recevabilité
-
-Art. 37 Les parties peuvent introduire, devant le Conseil de prud'hommes qui
-a statué, une demande en revision dans les cas, formes et délais prévus par
-le Code de procédure civile :
-a) lorsqu'elles ont découvert des faits nouveaux après le jugement;
-b) lorsqu'elles n'ont découvert ou n'ont pu se procurer qu'après le jugement
-les moyens de preuve propres à établir les faits importants;
-c) quand il est constaté qu'une action punissable a influé sur la décision.
-SECTION 3 : Force exécutoire des jugements
-
-Force exécutoire
-
-Art. 385) Les jugements du président et du Conseil de prud'hommes sont
-exécutoires dix jours après avoir été notifiés, les transactions,
-acquiescements et désistements qui leur sont assimilés dix jours après la
-signature; demeure réservé l'article 317 du Code de procédure civile.
-SECTION 4 : Frais et dépens
-
-Frais
-
-Art. 395) 1 La procédure devant le Conseil de prud'hommes est gratuite
-jusqu'à une valeur litigieuse de 20 000 francs14).
-
-Dépens
-
-2
-
-Lorsque la valeur litigieuse est supérieure, les débours sont en règle
-générale supportés par les parties.
-3
-
-Procédure
-téméraire
-
-Le juge statue sur les dépens selon l'équité.
-
-Art. 40 La partie qui, par légèreté ou mauvaise foi, aura retenu des
-conclusions manifestement non fondées5), peut être condamnée au paiement
-des frais qui seraient perçus pour une affaire civile ordinaire.
-Art. 416)
-
-10
-
-182.34
-
 CHAPITRE IV : Dispositions transitoires et finales
-Dispositions
-transitoires
-a) Procédure en
-cours
-
-Art. 42 1 Le présent article règle le sort des procédures qui sont en cours au
-moment de l'entrée en vigueur de la présente loi, et qui relèvent de la
-compétence du Conseil de prud'hommes (art. 2 à 4 de la présente loi).
-2
-
-Pour établir s'il s'agit d'une procédure en cours au sens de l'alinéa
-précédent, la date du début de la litispendance, ou celle de l'acquisition de la
-force exécutoire de la décision mettant fin à la procédure, est déterminante.
-3
-
-En principe, les procédures en cours sont liquidées conformément au droit
-qui était en vigueur au début de la litispendance; le droit antérieur continue de
-régir ces cas.
-b) Jugements
-entrés en force
-
-Art. 43 Les jugements entrés en force avant la mise en vigueur de la
-présente loi sont susceptibles de revision au sens de l'article 37 si l'objet
-relève de la compétence du Conseil de prud'hommes.
-
+Art. 42 et 4327)
 Dispositions
 finales
-a) Abrogation
+Abrogation
 
 Art. 44 Sous réserve de l'article 42, alinéa 3, de la présente loi, le décret du 6
 décembre 1978 sur les tribunaux du travail est abrogé.
-
-b) Modification
-
-Art. 45 Le Code de procédure civile est modifié et complété comme il suit :
-Article 4
-…15)
-Article 304
-Abrogé
-Article 343, alinéa 3
-…15)
+Art. 4527)
 Art. 46 La loi du 9 novembre 1978 sur la formation professionnelle16) est
 modifiée comme il suit :
 Article 83, alinéas 2 et 3
@@ -648,9 +408,6 @@ facultatif
 
 Art. 48 La présente loi est soumise au référendum facultatif.
 
-11
-
-182.34
 e) Entrée en
 vigueur
 
@@ -661,6 +418,11 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Bernard Varrin
 Le secrétaire : Jean-Claude Montavon
+
+8
+
+182.34
+
 Dispositions transitoires et finales de la modification du 4 décembre
 1986
 1
@@ -691,50 +453,33 @@ RSJU 101
 RSJU 181.1
 4)
 Nouvelle teneur selon le ch. IV de la loi du 13 septembre 2000 modifiant les actes
-er
-législatifs liés à la réforme de la justice, en vigueur depuis le 1 janvier 2001
+législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
 5)
-er
-Nouvelle teneur selon le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1 mars
+Nouvelle teneur selon le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1er mars
 1987
 6)
-er
-Abrogé par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1 mars 1987
+Abrogé par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1er mars 1987
 7)
-er
-Introduit(e) par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1 mars 1987
+Introduit(e) par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1er mars 1987
 8)
 RSJU 271.1
 9)
 RS 279; RSJU 279.2
 10)
 Abrogé par le ch. IV de la loi du 13 septembre 2000 modifiant les actes législatifs liés à la
-er
-réforme de la justice, en vigueur depuis le 1 janvier 2001
+réforme de la justice, en vigueur depuis le 1er janvier 2001
 11)
-er
-Abrogé par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1 mars 1987.
+Abrogé par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1er mars 1987.
 Nouvelle teneur selon le ch. IV de la loi du 13 septembre 2000 modifiant les actes
-er
-législatifs liés à la réforme de la justice, en vigueur depuis le 1 janvier 2001
-2)
-
-12
-
-182.34
+législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
 12)
-
-er
-
-Introduit par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1 mars 1987.
+Introduit par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1er mars 1987.
 Nouvelle teneur selon le ch. IV de la loi du 13 septembre 2000 modifiant les actes
-er
-législatifs liés à la réforme de la justice, en vigueur depuis le 1 janvier 2001
+législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
 13)
 RSJU 188.11
 14)
-er
-Nouvelle teneur selon la section 3 de la loi du 20 septembre 1995, en vigueur depuis le 1
+Nouvelle teneur selon la section 3 de la loi du 20 septembre 1995, en vigueur depuis le 1er
 janvier 1996
 15)
 Texte inséré dans ledit Code
@@ -743,9 +488,44 @@ RSJU 413.11
 17)
 Texte inséré dans ladite loi
 18)
-er
-Art. 7 à 9 et 16 à 19 : 15 septembre 1983. Autres dispositions : 1 janvier 1984
-19) er
-1 mars 1987
+Art. 7 à 9 et 16 à 19 : 15 septembre 1983. Autres dispositions : 1er janvier 1984
+2)
 
-13
+9
+
+182.34
+
+19)
+
+1er mars 1987
+Nouvelle teneur selon le ch. IX de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+21)
+Nouvelle teneur selon le ch. IV de la loi du 24 mars 2010 modifiant des actes législatifs liés
+à la révision de la législation sur les émoluments, en vigueur depuis le 1er janvier 2011
+22)
+Abrogé par le ch. IV de la loi du 24 mars 2010 modifiant des actes législatifs liés à la
+révision de la législation sur les émoluments, en vigueur depuis le 1er janvier 2011
+23)
+RSJU 176.511
+24)
+Nouvelle teneur selon l'art. 74a, chiffre 3, de la loi d'organisation judiciaire (RSJU 181.1),
+en vigueur depuis le 1er janvier 2011
+25)
+Introduit par l'art. 74a, chiffre 3, de la loi d'organisation judiciaire, en vigueur depuis le
+1er janvier 2011
+26)
+Nouvelle teneur selon l'art. 17, chiffre 2, de la loi d'introduction du Code de procédure civile
+suisse du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier 2011
+27)
+Abrogé(s) par l'art. 17, chiffre 2, de la loi d'introduction du Code de procédure civile suisse
+du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier 2011
+28)
+RS 281.1
+29)
+RS 151.1
+30)
+RS 272
+20)
+
+10
