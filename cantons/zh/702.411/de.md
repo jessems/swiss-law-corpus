@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.411"
 title: "Verordnung zum Schutze des Landschaftsbildes beim Wehrmännerdenkmal Forch"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/123402/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22207"
 format: "pdf"
 ---
@@ -24,20 +24,21 @@ verordnet:
 I. Geltungsbereich
 § 1. Die Umgebung des Wehrmännerdenkmals Forch wird als
 geschütztes Gebiet erklärt. Dieses wird in drei Zonen eingeteilt.
-§ 2. Die Grenzen des Geltungsbereiches und der einzelnen
-Zonen sind in dem der Verordnung beigegebenen Zonenplan dargestellt.
-Der Plan ist Bestandteil der Verordnung.
+§ 2. 1 Die Grenzen des Geltungsbereiches und der einzelnen Zonen
+sind in dem der Verordnung beigegebenen Zonenplan dargestellt.
+2 Der Plan ist Bestandteil der Verordnung.
 
 II. Allgemeine Vorschriften
-§ 3. Für alle Massnahmen, welche auf das Denkmal und das
+§ 3. 1 Für alle Massnahmen, welche auf das Denkmal und das
 Orts-, Strassen- oder Landschaftsbild von Einfluss sind, ist eine Bewilligung der Direktion der öffentlichen Bauten einzuholen. Dies gilt
-insbesondere für Hochbauten, das Erstellen von Einfriedigungen, Reklamevorrichtungen, Freileitungen, Kiesgruben, Bodenverbesserungen, Bachverbauungen, Aufforstungen usw.
-Von der Bewilligungspflicht sind die für die Bestellung von Wald,
+insbesondere für Hochbauten, das Erstellen von Einfriedigungen,
+Reklamevorrichtungen, Freileitungen, Kiesgruben, Bodenverbesserungen, Bachverbauungen, Aufforstungen usw.
+2 Von der Bewilligungspflicht sind die für die Bestellung von Wald,
 Feld und Garten nötigen Vorkehrungen ausgenommen.
-Die Bewilligung ist, sofern nicht die Vorschriften über die einzelnen Zonen etwas anderes bestimmen, zu verweigern, wenn eine nachteilige Beeinflussung des Denkmals, des Orts-, Strassen- oder Landschaftsbildes oder eines im Interesse des Natur- und Heimatschutzes
+3 Die Bewilligung ist, sofern nicht die Vorschriften über die einzelnen Zonen etwas anderes bestimmen, zu verweigern, wenn eine nachteilige Beeinflussung des Denkmals, des Orts-, Strassen- oder Landschaftsbildes oder eines im Interesse des Natur- und Heimatschutzes
 erhaltungswürdigen Objektes zu befürchten ist.
 
-1.5.98 - 21
+1. 1. 11 - 71
 
 1
 
@@ -55,15 +56,15 @@ jener Gemeinde, in deren Gebiet das fragliche Grundstück liegt, einzureichen, d
 der Gemeinden, die Vorschriften aufstellen, welche über die Bestimmungen dieser Verordnung hinausgehen, bleiben vorbehalten.
 
 III. Vorschriften für die I. Zone (Zone mit absolutem Bauverbot)
-§ 7. In der I. Zone sind alle baulichen Massnahmen, die nach aussen in Erscheinung treten, verboten.
-Diesen Massnahmen werden das Erstellen von Mauern, Freileitungen, Reklametafeln, das Aufstapeln von grösseren Gegenständen, wie
-Brettern, sowie Abgrabungen gleichgestellt.
+§ 7. 1 In der I. Zone sind alle baulichen Massnahmen, die nach
+aussen in Erscheinung treten, verboten.
+2 Diesen Massnahmen werden das Erstellen von Mauern, Freileitungen, Reklametafeln, das Aufstapeln von grösseren Gegenständen, wie Brettern, sowie Abgrabungen gleichgestellt.
 
 IV. Vorschriften für die II. Zone (Zone mit Bewilligungspflicht)
 § 8. In dieser Zone gelten die im Abschnitt II «Allgemeine Vorschriften» aufgestellten Bestimmungen.
 
 V. Vorschriften für die III. Zone (Waldzone)
-§ 9. In diese Zone fallen alle Waldparzellen, gleichgültig, in wessen Eigentum sie stehen.
+§ 9. 1 In diese Zone fallen alle Waldparzellen, gleichgültig, in wessen Eigentum sie stehen.
 § 10. Kahlschlags- und Rodungsbewilligungen dürfen nur vom
 Regierungsrat und nur dann erteilt werden, wenn weder durch den
 Kahlschlag oder die Rodung noch durch die an der betreffenden Stelle
@@ -77,14 +78,14 @@ Verordnung zum Schutze des Landschaftsbildes Forch
 
 VI. Ausnahmen, Rekurse, Strafbestimmungen
 § 11. Der Regierungsrat ist berechtigt, unter sichernden Bedingungen Ausnahmen von den Bestimmungen dieser Verordnung zuzulassen, wenn besondere Verhältnisse, insbesondere öffentliche Interessen, es rechtfertigen.
-§ 12. Gegen alle gestützt auf diese Verordnung erlassenen Verfügungen der Direktion der öffentlichen Bauten kann Rekurs an den
+§ 12. 1 Gegen alle gestützt auf diese Verordnung erlassenen Verfügungen der Direktion der öffentlichen Bauten kann Rekurs an den
 Regierungsrat erhoben werden.
-Die Rekursfrist beträgt 30 Tage4.
-§ 13. Bei Übertretung der Vorschriften dieser Verordnung kann
+2 Die Rekursfrist beträgt 30 Tage4.
+§ 13. 1 Bei Übertretung der Vorschriften dieser Verordnung kann
 die Direktion der öffentlichen Bauten Wiederherstellung des früheren
 Zustandes verlangen. Wird einem solchen Befehl keine Folge gegeben,
 so ist die Direktion der öffentlichen Bauten berechtigt, die notwendigen Massnahmen auf Kosten des Fehlbaren durchführen zu lassen.
-Daneben können Übertretungen der Vorschriften dieser Verordnung mit Polizeibusse bis zu Fr. 1000 bestraft werden, sofern nicht die
+2 Daneben können Übertretungen der Vorschriften dieser Verordnung mit Busse5 bis zu Fr. 1000 bestraft werden, sofern nicht die
 Bestimmungen des Strafgesetzbuches3 zur Anwendung gelangen.
 § 14. Diese Verordnung tritt sofort in Kraft. Sie findet auch auf
 bereits bei den Behörden anhängige Projekte Anwendung.
@@ -92,12 +93,15 @@ bereits bei den Behörden anhängige Projekte Anwendung.
 1
 
 OS 38, 764 und GS V, 215.
-230.
+LS 230.
 3 SR 311.0.
-4 Fassung gemäss RRB vom 22. April 1998 (OS 54, 553).
+4 Fassung gemäss RRB vom 22. April 1998 (OS 54, 553). In Kraft seit 1. Januar
+1998.
+5 Fassung gemäss RRB vom 3. November 2010 (OS 65, 808; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
 2
 
-1.5.98 - 21
+1. 1. 11 - 71
 
 3
 
