@@ -4,1558 +4,808 @@ sr: "747.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/40/62_63_63"
 title: "Bundesgesetz vom 28. September 1923 über das Schiffsregister"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/62_63_63/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-40-62_63_63-20070101-de-pdf-a.pdf"
-format: "pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/62_63_63/20110101/de/xml/fedlex-data-admin-ch-eli-cc-40-62_63_63-20110101-de-xml-2.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über das Schiffsregister
-
 747.11
 
-vom 28. September 1923 (Stand am 13. Juni 2006)
+Bundesgesetz <br>über das Schiffsregister
+
+vom 28. September 1923 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 24ter, 64 und 64bis der Bundesverfassung1,
-nach Einsicht in eine Botschaft des Bundesrates vom 31. Oktober 19222,
+
+gestützt auf die Artikel 24<sup>ter</sup>, 64 und 64<sup>bis</sup> der Bundesverfassung[^1], <br>nach Einsicht in eine Botschaft des Bundesrates vom 31. Oktober 1922[^2],
+
 beschliesst:
 
-I. Das Schiffsregister
-a. Behörden
-Art. 1
-A. Schiffsregisteramt und
-Rheinschifffahrtsbehörde3
+# I. Das Schiffsregister
 
-1 Bei den vom Bundesrate als zuständig erklärten Grundbuchämtern
+## a. Behörden
 
-(Schiffsregisterämtern) wird ein eidgenössisches Schiffsregister geführt, in dem die gesetzlich vorgesehenen Eintragungen und Vormerkungen zu erfolgen haben.
-2 Die Rheinschifffahrtsbehörde des Kantons, in dessen Schiffsregister
+### A. Schiffsregisteramt und Rheinschifffahrtsbehörde<sup>[^3]</sup>
 
-ein auf dem Rhein unterhalb Rheinfelden verwendetes Schiff (Rheinschiff) aufgenommen werden muss, ist zuständig für die Ausstellung
-und den Widerruf:
-a.
+###### Art. 1
 
-der in Artikel 2 Absatz 3 der revidierten Rheinschifffahrtsakte
-vom 17. Oktober 18684 vorgesehenen Urkunde;
+<sup>1</sup> Bei den vom Bundesrate als zuständig erklärten Grundbuchämtern (Schiffsregisterämtern) wird ein eidgenössisches Schiffsregister geführt, in dem die gesetzlich vorgesehenen Eintragungen und Vormerkungen zu erfolgen haben.
 
-b.
+<sup>2</sup>
 
-der Bescheinigung nach Artikel 4 Absätze 2 und 3 dieses Gesetzes.5
+Die Rheinschifffahrtsbehörde des Kantons, in dessen Schiffsregister ein auf dem Rhein unterhalb Rheinfelden verwendetes Schiff (Rheinschiff) aufgenommen werden muss, ist zuständig für die Ausstellung und den Widerruf:
 
-Art. 2
-B. Aufsicht
+- a. der in Artikel 2 Absatz 3 der revidierten Rheinschifffahrtsakte vom 17. Oktober 1868[^4] vorgesehenen Urkunde;
+- b. der Bescheinigung nach Artikel 4 Absätze 2 und 3 dieses Gesetzes.[^5]
 
-1 Die
+### B. Aufsicht
 
-kantonalen Aufsichtsbehörden über das Grundbuch üben die
-Aufsicht über die Führung des Schiffsregisters aus.
+###### Art. 2
 
-2 Die Oberaufsicht steht dem Bundesrate zu.
-3 Die Vorschriften über die Aufsicht im Grundbuchwesen finden ent-
+<sup>1</sup> Die kantonalen Aufsichtsbehörden über das Grundbuch üben die Aufsicht über die Führung des Schiffsregisters aus.
 
-sprechende Anwendung.
-BS 7 305
-1
-[BS 1 3]
-2
-BBl 1922 III 1025
-3
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
-4
-SR 0.747.224.101
-5
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
+<sup>2</sup> Die Oberaufsicht steht dem Bundesrate zu.
 
-1
+<sup>3</sup> Die Vorschriften über die Aufsicht im Grundbuchwesen finden entsprechende Anwendung.
 
-747.11
+### C. Beschwerde
 
-Schifffahrt
+###### Art. 3[^6]
 
-Art. 36
-C. Beschwerde
+<sup>1</sup> Gegen die Amtsführung des Schiffsregisteramtes kann bei der kantonalen Aufsichtsbehörde Beschwerde geführt werden. Die Beschwerdefrist beträgt 30 Tage, sofern sich die Beschwerde gegen die Abweisung der Anmeldung einer Eintragung, Vormerkung, Abänderung oder Löschung richtet. In allen übrigen Fällen ist die Beschwerde unbefristet.
 
-1 Gegen die Amtsführung des Schiffsregisteramtes kann bei der kanto-
+<sup>2</sup> Die Entscheide der Rheinschifffahrtsbehörde können an eine kantonale Beschwerdeinstanz weitergezogen werden. Die Kantone ordnen das Verfahren.[^7]
 
-nalen Aufsichtsbehörde Beschwerde geführt werden. Die Beschwerdefrist beträgt 30 Tage, sofern sich die Beschwerde gegen die Abweisung der Anmeldung einer Eintragung, Vormerkung, Abänderung oder
-Löschung richtet. In allen übrigen Fällen ist die Beschwerde unbefristet.
-2 Die Entscheide der Rheinschifffahrtsbehörde können an eine kanto-
+<sup>3</sup> …[^8]
 
-nale Beschwerdeinstanz weitergezogen werden. Die Kantone ordnen
-das Verfahren.7
-3 ...8
+## b. Aufnahme der Schiffe in das Schiffsregister
 
-b. Aufnahme der Schiffe in das Schiffsregister
-Art. 49
-A. Aufnahme
-I. Obligatorische
+### A. Aufnahme
 
-1 In das Schiffsregister werden alle Binnenschiffe aufgenommen, die:
+#### I. Obligatorische
 
-a.
+###### Art. 4[^9]
 
-einem oder mehreren Eigentümern mit Wohnsitz in der
-Schweiz oder einer oder mehreren Handelsgesellschaften oder
-juristischen Personen oder deren Zweigniederlassungen mit
-Sitz in der Schweiz zu mehr als der Hälfte gehören;
+<sup>1</sup>
 
-b.
+In das Schiffsregister werden alle Binnenschiffe aufgenommen, die:
 
-zur gewerbsmässigen Beförderung von Personen oder Gütern
-auf schweizerischen Binnengewässern, einschliesslich der
-Grenzgewässer, oder auf dem Rhein unterhalb Rheinfelden
-verwendet werden, und
+- a. einem oder mehreren Eigentümern mit Wohnsitz in der Schweiz oder einer oder mehreren Handelsgesellschaften oder juristischen Personen oder deren Zweigniederlassungen mit Sitz in der Schweiz zu mehr als der Hälfte gehören;
+- b. zur gewerbsmässigen Beförderung von Personen oder Gütern auf schweizerischen Binnengewässern, einschliesslich der Grenzgewässer, oder auf dem Rhein unterhalb Rheinfelden verwendet werden, und
+- c. eine Tragfähigkeit von mindestens 20 t, oder, wenn sie nicht der Beförderung von Gütern dienen, eine Wasserverdrängung von mindestens 10 m<sup>3</sup> haben.
 
-c.
+<sup>2</sup>
 
-eine Tragfähigkeit von mindestens 20 t, oder, wenn sie nicht
-der Beförderung von Gütern dienen, eine Wasserverdrängung
-von mindestens 10 m3 haben.
+Ein Rheinschiff wird jedoch nur in das Schiffsregister aufgenommen, wenn die Rheinschifffahrtsbehörde dem Schiffsregisteramt bescheinigt, dass das Schiff:
 
-2 Ein Rheinschiff wird jedoch nur in das Schiffsregister aufgenommen,
+- a. die schweizerische Flagge auf dem Rhein führen darf, und
+- b. einer wirtschaftlich und geschäftlich selbständigen Unternehmung oder Zweigniederlassung gehört, die über eine für den Betrieb, die Ausrüstung und die Bemannung des Schiffes zweckmässig ausgebaute Betriebsorganisation in der Schweiz verfügt.
 
-wenn die Rheinschifffahrtsbehörde dem Schiffsregisteramt bescheinigt, dass das Schiff:
+<sup>3</sup> Werden die betrieblichen Aufgaben vom Schiffsführer oder einem Mitglied der Schiffsbesatzung an Bord besorgt und bescheinigt die Rheinschifffahrtsbehörde eine entsprechende Erklärung des Eigentümers, so kann ein Rheinschiff ins Schiffsregister nur eingetragen werden, wenn es nicht im Allein‑, Gesamt- oder Miteigentum einer juristischen Person oder Handelsgesellschaft steht.
 
-6
-7
-8
+<sup>4</sup> Der Bundesrat kann unter Bezeichnung des zuständigen Schiffsregisteramtes die Aufnahme von Schiffen, die auf andern Gewässern verwendet werden, in das Schiffsregister zulassen, wenn berechtigte Interessen vorliegen.
 
-9
+#### II. Fakultative
 
-2
+###### Art. 5[^10]
 
-a.
+<sup>1</sup> Auf Antrag des Eigentümers können auch Binnenschiffe in das Schiffsregister aufgenommen werden, die nicht zur gewerbsmässigen Beförderung von Gütern oder Personen verwendet werden. Solche Schiffe müssen eine Tragfähigkeit von 10 t oder, wenn sie nicht zur Beförderung von Gütern verwendet werden, eine Wasserverdrängung von 5 m<sup>3</sup> haben; sie müssen zudem die weiteren Voraussetzungen von Artikel 4 Absatz 1 erfüllen.
 
-die schweizerische Flagge auf dem Rhein führen darf, und
+<sup>2</sup> Handelt es sich um ein Rheinschiff, das zur gewerbsmässigen Beförderung verwendet wird, so müssen auch die Voraussetzungen von Artikel 4 Absätze 2 und 3 erfüllt sein.
 
-b.
+#### III. Ausschluss
 
-einer wirtschaftlich und geschäftlich selbständigen Unternehmung oder Zweigniederlassung gehört, die über eine für den
+###### Art. 6
 
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1985 (AS 1986 1130; BBl 1984 II 1453).
-Aufgehoben durch Anhang Ziff. 79 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
+<sup>1</sup> Schiffe einer Unternehmung, die gestützt auf eine Bundeskonzession die Schifffahrt betreibt, werden nicht in das Schiffsregister aufgenommen; für diese Schiffe gilt das Bundesgesetz vom 25. September 1917[^11] über Verpfändung und Zwangsliquidation von Eisenbahn- und Schifffahrtsunternehmungen.
 
-747.11
+<sup>2</sup> Ebenso findet dieses Gesetz auf die Schiffe der Schweizerischen Bundesbahnen keine Anwendung.
 
-Schiffsregister – BG
+### B. Aufnahmeverfahren
 
-Betrieb, die Ausrüstung und die Bemannung des Schiffes
-zweckmässig ausgebaute Betriebsorganisation in der Schweiz
-verfügt.
-3 Werden die betrieblichen Aufgaben vom Schiffsführer oder einem
+#### I. Anmeldepflicht
 
-Mitglied der Schiffsbesatzung an Bord besorgt und bescheinigt die
-Rheinschifffahrtsbehörde eine entsprechende Erklärung des Eigentümers, so kann ein Rheinschiff ins Schiffsregister nur eingetragen
-werden, wenn es nicht im Allein-, Gesamt- oder Miteigentum einer
-juristischen Person oder Handelsgesellschaft steht.
-4 Der Bundesrat kann unter Bezeichnung des zuständigen Schiffsregis-
+###### Art. 7
 
-teramtes die Aufnahme von Schiffen, die auf andern Gewässern verwendet werden, in das Schiffsregister zulassen, wenn berechtigte
-Interessen vorliegen.
-Art. 510
-II. Fakultative
+<sup>1</sup> Der Eigentümer des Schiffes, das die Voraussetzungen von Artikel 4 erfüllt, ist verpflichtet, dessen Aufnahme in das Schiffsregister zu bewirken, bevor er mit diesem Schiffe die regelmässigen Fahrten aufnimmt.
 
-1 Auf
+<sup>2</sup> Steht das Schiff im Miteigentum, so ist jeder Miteigentümer zur Anmeldung verpflichtet. Bei Kollektiv‑, Kommandit- und Kommanditaktiengesellschaften liegt die Anmeldepflicht den persönlich haftenden Gesellschaftern, bei Aktiengesellschaften und Genossenschaften ihren zeichnungsberechtigten Vertretern ob.
 
-Antrag des Eigentümers können auch Binnenschiffe in das
-Schiffsregister aufgenommen werden, die nicht zur gewerbsmässigen
-Beförderung von Gütern oder Personen verwendet werden. Solche
-Schiffe müssen eine Tragfähigkeit von 10 t oder, wenn sie nicht zur
-Beförderung von Gütern verwendet werden, eine Wasserverdrängung
-von 5 m3 haben; sie müssen zudem die weiteren Voraussetzungen von
-Artikel 4 Absatz 1 erfüllen.
-2 Handelt es sich um ein Rheinschiff, das zur gewerbsmässigen Beför-
+<sup>3</sup> Sind mehrere Verpflichtete vorhanden, so genügt die Anmeldung durch einen von ihnen.
 
-derung verwendet wird, so müssen auch die Voraussetzungen von
-Artikel 4 Absätze 2 und 3 erfüllt sein.
-Art. 6
-III. Ausschluss
+#### II. Zwangsaufnahme
 
-1 Schiffe einer Unternehmung, die gestützt auf eine Bundeskonzession
+###### Art. 8
 
-die Schifffahrt betreibt, werden nicht in das Schiffsregister aufgenommen; für diese Schiffe gilt das Bundesgesetz vom 25. September
-191711 über Verpfändung und Zwangsliquidation von Eisenbahn- und
-Schifffahrtsunternehmungen.
-2 Ebenso
+<sup>1</sup> Wird ein Schiff, das die in Artikel 4 genannten Voraussetzungen erfüllt, nicht zur Aufnahme in das Register angemeldet, so fordert das Schiffsregisteramt den oder die Anmeldepflichtigen auf, binnen zehn Tagen das Schiff anzumelden oder ihm die Gründe der Weigerung schriftlich bekannt zu geben.
 
-findet dieses Gesetz auf die Schiffe der Schweizerischen
-Bundesbahnen keine Anwendung.
-Art. 7
+<sup>2</sup> Weigert sich der Aufgeforderte, das Schiff anzumelden oder gibt er innerhalb der angesetzten Frist die Gründe der Weigerung nicht bekannt, so überweist das Registeramt die Sache der Aufsichtsbehörde. Diese entscheidet unverzüglich, ob die Voraussetzungen von Artikel 4 vorhanden sind.
 
-B. Aufnahmeverfahren
-I. Anmeldepflicht
+<sup>3</sup> Erachtet die Aufsichtsbehörde die Voraussetzungen der Aufnahme als gegeben und ist eine Beschwerde an das Bundesgericht nicht eingereicht oder abgewiesen worden, so weist die Aufsichtsbehörde das Schiffsregisteramt an, das Schiff in das Register aufzunehmen.[^12]
 
-10
-11
+#### III. Anmeldung
 
-1 Der Eigentümer des Schiffes, das die Voraussetzungen von Artikel 4
+##### a. örtlich <br>zuständiges <br>Registeramt
 
-erfüllt, ist verpflichtet, dessen Aufnahme in das Schiffsregister zu
-bewirken, bevor er mit diesem Schiffe die regelmässigen Fahrten aufnimmt.
+###### Art. 9[^13]
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
-SR 742.211
+<sup>1</sup> Zuständig für die Aufnahme des Schiffes ist das vom Bundesrat für das Gewässer, auf dem das Schiff verwendet wird, für zuständig erklärte Schiffsregisteramt.
 
-3
+<sup>2</sup> Sind für das gleiche Gewässer Schiffsregisterämter mehrerer Kantone zuständig, so hat der Eigentümer die Wahl, bei welchem Schiffsregisteramt er sein Schiff zur Aufnahme anmelden will. Jeder Kanton kann jedoch vorschreiben, dass Schiffe von Eigentümern mit Wohnsitz oder Sitz im Kanton in ein Schiffsregister dieses Kantons einzutragen sind.
 
-747.11
+##### b. Form <br>und Inhalt
 
-Schifffahrt
+###### Art. 10[^14]
 
-2 Steht
+<sup>1</sup> Die Anmeldung erfolgt beim zuständigen Schiffsregisteramt durch eine schriftliche, vom Anmeldenden unterzeichnete Erklärung.
 
-das Schiff im Miteigentum, so ist jeder Miteigentümer zur
-Anmeldung verpflichtet. Bei Kollektiv-, Kommandit- und Kommanditaktiengesellschaften liegt die Anmeldepflicht den persönlich haftenden Gesellschaftern, bei Aktiengesellschaften und Genossenschaften
-ihren zeichnungsberechtigten Vertretern ob.
-3 Sind mehrere Verpflichtete vorhanden, so genügt die Anmeldung
-durch einen von ihnen.
-Art. 8
+<sup>2</sup>
 
-II. Zwangsaufnahme
+Die Anmeldung hat zu enthalten:
 
-1 Wird ein Schiff, das die in Artikel 4 genannten Voraussetzungen
+- 1. Zeit und Ort der Erbauung und den Namen des Erbauers des Schiffes;
+- 2. die Gattung und den Baustoff des Schiffes;
+- 3.[^15] die Tragfähigkeit des Schiffes, oder, wenn es nicht zur Beförderung von Gütern verwendet wird, seine Wasserverdrängung sowie bei Schiffen mit eigener Antriebskraft die Maschinenleistung;
+- 4. den Namen und sonstige Merkmale des Schiffes;
+- 5. die Länge, Breite und Eintauchtiefe des Schiffes;
+- 6. Namen, Wohnsitz und Staatsangehörigkeit des oder der Eigentümer;
+- 7. das Gewässer, auf dem das Schiff verwendet wird;
+- 7.<sup>bis</sup>[^16] die Bescheinigung nach Artikel 4 Absätze 2 und 3 bei Rheinschiffen, die zur gewerbsmässigen Beförderung von Personen oder Gütern verwendet werden;
+- 8. das in- oder ausländische Schiffsregister, in dem das Schiff eingetragen ist oder eingetragen war;
+- 9. die allfällige Bezeichnung als bedingte Anmeldung gemäss Artikel 15.
 
-erfüllt, nicht zur Aufnahme in das Register angemeldet, so fordert das
-Schiffsregisteramt den oder die Anmeldepflichtigen auf, binnen zehn
-Tagen das Schiff anzumelden oder ihm die Gründe der Weigerung
-schriftlich bekannt zu geben.
-2 Weigert sich der Aufgeforderte, das Schiff anzumelden oder gibt er
+<sup>3</sup> Treten in den unter den Ziffern 2–5 genannten Tatsachen Veränderungen ein, so sind sie bei obligatorisch registrierten Schiffen von den gemäss Artikel 7 zur Anmeldung Verpflichteten und bei fakultativ registrierten Schiffen vom Eigentümer dem Schiffsregisteramt unverzüglich mitzuteilen.
 
-innerhalb der angesetzten Frist die Gründe der Weigerung nicht bekannt, so überweist das Registeramt die Sache der Aufsichtsbehörde.
-Diese entscheidet unverzüglich, ob die Voraussetzungen von Artikel 4
-vorhanden sind.
-3 Erachtet die Aufsichtsbehörde die Voraussetzungen der Aufnahme
+##### c. Glaubhaftmachung
 
-als gegeben und ist eine Beschwerde an das Bundesgericht nicht eingereicht oder abgewiesen worden, so weist die Aufsichtsbehörde das
-Schiffsregisteramt an, das Schiff in das Register aufzunehmen.12
-Art. 913
-III. Anmeldung
-a. örtlich
-zuständiges
-Registeramt
+###### Art. 11[^17]
 
-1 Zuständig für die Aufnahme des Schiffes ist das vom Bundesrat für
+<sup>1</sup> Wer ein Schiff für Aufnahme in das Schiffsregister anmeldet, hat sein Eigentum und die Angaben nach Artikel 10 Absatz 2 Ziffern 1–7, 8 und 9 glaubhaft zu machen.[^18]
 
-das Gewässer, auf dem das Schiff verwendet wird, für zuständig
-erklärte Schiffsregisteramt.
-2 Sind für das gleiche Gewässer Schiffsregisterämter mehrerer Kan-
+<sup>2</sup> Bei der Anmeldung von Veränderungen gemäss Artikel 10 Absatz 3 sind diese glaubhaft zu machen.
 
-tone zuständig, so hat der Eigentümer die Wahl, bei welchem Schiffsregisteramt er sein Schiff zur Aufnahme anmelden will. Jeder Kanton
-kann jedoch vorschreiben, dass Schiffe von Eigentümern mit Wohnsitz
-oder Sitz im Kanton in ein Schiffsregister dieses Kantons einzutragen
-sind.
-Art. 1014
-b. Form
-und Inhalt
+<sup>3</sup> Die Belege sind in jeder Amtssprache des Bundes zuzulassen.
 
-12
-13
-14
+##### d. Beilagen bei ausländischen Schiffen
 
-4
+###### Art. 12[^19]
 
-1 Die Anmeldung erfolgt beim zuständigen Schiffsregisteramt durch
+Wird zur Aufnahme in das Schiffsregister ein Schiff angemeldet, das im Ausland registriert war, so ist der Anmeldung eine Bescheinigung des ausländischen Schiffsregisteramtes beizulegen, dass das Schiff im Register gestrichen worden ist.
 
-eine schriftliche, vom Anmeldenden unterzeichnete Erklärung.
+#### IV. Prüfung <br>und Eintragung
 
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
+###### Art. 13[^20]
 
-747.11
+<sup>1</sup> Erachtet das Schiffsregisteramt die Voraussetzungen zur Aufnahme als gegeben, so nimmt es das Schiff in das Register auf, trägt die angemeldeten dinglichen Rechte und Vormerkungen ein und stellt den Schiffsbrief aus.
 
-Schiffsregister – BG
+<sup>2</sup> Die Aufnahme eines Schiffes in das Schiffsregister begründet an sich keine Steuerpflicht am Ort der Registrierung und gilt nicht als Einfuhr des Schiffes in die Schweiz.
 
-2 Die Anmeldung hat zu enthalten:
+#### V. Ungerechtfertigte <br>Aufnahme
 
-1.
+###### Art. 14[^21]
 
-Zeit und Ort der Erbauung und den Namen des Erbauers des
-Schiffes;
+<sup>1</sup> Ist die Aufnahme eines Schiffes in das Schiffsregister ungerechtfertigt, so kann jedermann, der dadurch in seinen dinglichen Rechten verletzt ist, binnen fünf Jahren seit der Aufnahme auf Streichung des Schiffes im Schiffsregister klagen. Vorbehalten bleiben die von gutgläubigen Dritten durch Eintragung erworbenen dinglichen Rechte und Ansprüche auf Schadenersatz.
 
-2.
+<sup>2</sup> Die Klage kann bei dem nach Artikel 37 zuständigen Richter angebracht werden.
 
-die Gattung und den Baustoff des Schiffes;
+#### VI. Bedingte Aufnahme
 
-3.15
+###### Art. 15[^22]
 
-die Tragfähigkeit des Schiffes, oder, wenn es nicht zur Beförderung von Gütern verwendet wird, seine Wasserverdrängung
-sowie bei Schiffen mit eigener Antriebskraft die Maschinenleistung;
+<sup>1</sup> Ein im Ausland registriertes Schiff kann auf Antrag bedingt in das Schiffsregister aufgenommen werden, indem die Aufnahme, die Eintragungen und die Vormerkungen im Register mit dem Vermerk vorgenommen werden, dass sie erst auf den Tag wirksam werden, an dem das Schiff im bisherigen, ausländischen Schiffsregister gestrichen wird.
 
-4.
+<sup>2</sup> Dem Anmeldenden wird ein Auszug aus dem Register mit den bedingten Eintragungen und Vormerkungen und dem Vermerk ausgestellt, dass alle Eintragungen und Vormerkungen erst mit der Streichung des Schiffes im bisherigen Schiffsregister wirksam werden.
 
-den Namen und sonstige Merkmale des Schiffes;
+<sup>3</sup> Wird die Bescheinigung über die Streichung des Schiffes im bisherigen Schiffsregister beigebracht, so ist der Vermerk über die bedingte Aufnahme und Eintragung zu streichen und der Schiffsbrief auszustellen. Die Wirkung der Aufnahme des Schiffes, der Eintragungen und Vormerkungen wird auf den Zeitpunkt der Streichung des Schiffes im bisherigen Schiffsregister zurückbezogen.
 
-5.
+#### VII. Bekanntmachung und <br>Ablösung <br>gesetzlicher <br>Pfandrechte
 
-die Länge, Breite und Eintauchtiefe des Schiffes;
+###### Art. 16[^23]
 
-6.
+<sup>1</sup> Die Aufnahme oder Streichung eines Schiffes im Schiffsregister ist vom Schiffsregisteramt im Schweizerischen Handelsamtsblatt zu veröffentlichen. Die Kantone können zusätzlich die Veröffentlichung im kantonalen Amtsblatt vorsehen.
 
-Namen, Wohnsitz und Staatsangehörigkeit des oder der Eigentümer;
+<sup>2</sup> Im Falle rechtsgeschäftlicher Veräusserung des Schiffes fordert das Schiffsregisteramt auf Begehren des Erwerbers durch zweimalige Bekanntmachung im Schweizerischen Handelsamtsblatt die Gläubiger der durch gesetzliche Pfandrechte ohne Eintragung gesicherten Forderungen (Art. 53<sup>bis</sup>) auf, binnen einer mindestens auf einen Monat bemessenen Frist seit der zweiten Bekanntmachung dem Schiffsregisteramt zuhanden des Erwerbers die Erklärung abzugeben, ob sie das Pfandrecht auch ihm gegenüber beanspruchen.
 
-7.
+<sup>3</sup> Der Pfandgläubiger, der diese Frist unbenutzt verstreichen lässt, verliert sein Pfandrecht am Schiff; an dessen Stelle tritt ein gesetzliches Pfandrecht ohne Eintragung an der Kaufpreisforderung des Veräusserers, soweit diese noch geschuldet ist.
 
-das Gewässer, auf dem das Schiff verwendet wird;
+#### VIII.<sup>[^24]</sup> Kennzeichen
 
-7.bis 16 die Bescheinigung nach Artikel 4 Absätze 2 und 3 bei Rheinschiffen, die zur gewerbsmässigen Beförderung von Personen
-oder Gütern verwendet werden;
-8.
+###### Art. 17
 
-das in- oder ausländische Schiffsregister, in dem das Schiff
-eingetragen ist oder eingetragen war;
+<sup>1</sup> Alle Schiffe, welche in das Schiffsregister aufgenommen worden sind, werden mit einem äusseren Kennzeichen versehen.
 
-9.
+<sup>2</sup> Form und Grösse sowie die Anbringung des Zeichens werden durch den Bundesrat bestimmt.
 
-die allfällige Bezeichnung als bedingte Anmeldung gemäss Artikel 15.
+### C. Übertragung und Streichung
 
-3 Treten in den unter den Ziffern 2–5 genannten Tatsachen Verände-
+#### I. Übertragung <br>in ein anderes Register<sup>[^25]</sup>
 
-rungen ein, so sind sie bei obligatorisch registrierten Schiffen von den
-gemäss Artikel 7 zur Anmeldung Verpflichteten und bei fakultativ
-registrierten Schiffen vom Eigentümer dem Schiffsregisteramt unverzüglich mitzuteilen.
-Art. 1117
-c. Glaubhaftmachung
+###### Art. 18[^26]
 
-1 Wer ein Schiff für Aufnahme in das Schiffsregister anmeldet, hat
+<sup>1</sup> Wird ein in das Schiffsregister aufgenommenes Schiff dauernd auf einem andern Gewässer verwendet, für das ein anderes Schiffsregisteramt zuständig ist, oder will der Eigentümer das Schiff in ein anderes, für dasselbe Gewässer vorgesehenes Schiffsregister aufnehmen lassen, so hat er beim bisherigen Schiffsregisteramt unter Beilegung des Schiffsbriefes ein schriftliches Gesuch auf Übertragung in das neue Register zu stellen.
 
-sein Eigentum und die Angaben nach Artikel 10 Absatz 2 Ziffern 1–7,
-8 und 9 glaubhaft zu machen.18
-2 Bei der Anmeldung von Veränderungen gemäss Artikel 10 Absatz 3
+<sup>2</sup> Das bisherige Schiffsregisteramt übermittelt dem andern Schiffsregisteramt einen vollständigen Auszug über alle Eintragungen und Vormerkungen und die auf das Schiff bezüglichen Belege. Gestützt darauf wird das Schiff im neuen Schiffsregister aufgenommen, und das Schiffsregisteramt nimmt alle Eintragungen und Vormerkungen vor, benachrichtigt alle dinglich und aus Vormerkungen Berechtigten, veröffentlicht gemäss Artikel 16 Absatz 1 die Übertragung und stellt dem Eigentümer einen neuen Schiffsbrief aus.
 
-sind diese glaubhaft zu machen.
-3 Die Belege sind in jeder Amtssprache des Bundes zuzulassen.
+<sup>3</sup> Die Aufnahme des Schiffes in das neue Schiffsregister ist dem bisherigen Schiffsregisteramt mitzuteilen, das gestützt auf diese Mitteilung die Streichung des Schiffes vornimmt.
 
-15
-16
-17
-18
+<sup>4</sup> Während eines Jahres seit der öffentlichen Bekanntmachung der Übertragung können sich die dinglich Berechtigten am Schiff weiterhin auf den Gerichtsstand und Betreibungsort am Ort der bisherigen Eintragung des Schiffes berufen.
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
+#### Ia. Wegfall der Voraussetzungen für die Aufnahme<sup>[^27]</sup>
 
-5
+###### Art. 19[^28]
 
-747.11
+<sup>1</sup> Entfallen die Voraussetzungen nach Artikel 4 für die Aufnahme des Schiffes in ein schweizerisches Schiffsregister, so haben der Eigentümer und bei rechtsgeschäftlicher Veräusserung auch der Erwerber, bei Erbgang und Zwangsvollstreckung nur der Erwerber, dem Schiffsregisteramt unverzüglich schriftlich unter Beilegung des Schiffsbriefes Antrag auf Streichung des Schiffes zu stellen. Artikel 7 Absätze 2 und 3 finden Anwendung. Unterbleibt der Antrag für ein Rheinschiff, so kann die Aufsichtsbehörde die Streichung von Amtes wegen verfügen und anmerken lassen.[^29]
 
-Schifffahrt
+<sup>2</sup> Das Schiffsregisteramt merkt den Antrag im Register an und setzt die aus Eintragungen und Vormerkungen Berechtigten durch eingeschriebenen Brief davon in Kenntnis mit der Aufforderung, binnen 20 Tagen Einsprache zu erheben, ansonsten die Streichung des Schiffes im Register erfolgt. Vom Zeitpunkt der Anmerkung an kann sich der Eigentümer eines Rheinschiffes nur noch zur Wahrung von Rechten aus Eintragungen und Vormerkungen darauf berufen, dass sein Schiff in einem schweizerischen Schiffsregister eingetragen ist.[^30]
 
-Art. 1219
-d. Beilagen bei
-ausländischen
-Schiffen
+<sup>3</sup> Wird Einsprache erhoben, so darf das Schiff im Register nicht gestrichen werden; das Schiffsregisteramt teilt dem Eigentümer die eingegangenen Einsprachen mit. Handelt es sich um ein Rheinschiff, so verliert die Einsprache jedoch mit Ablauf von fünf Jahren ihre Wirkung und das Schiff ist im Register zu streichen, sofern die Streichung nicht richterlich untersagt wird.[^31]
 
-Wird zur Aufnahme in das Schiffsregister ein Schiff angemeldet, das
-im Ausland registriert war, so ist der Anmeldung eine Bescheinigung
-des ausländischen Schiffsregisteramtes beizulegen, dass das Schiff im
-Register gestrichen worden ist.
-Art. 1320
+<sup>4</sup> Wird keine Einsprache erhoben, so wird das Schiff im Register gestrichen.
 
-IV. Prüfung
-und Eintragung
+#### II. Untergang. <br>Betriebsunfähigkeit
 
-1 Erachtet das Schiffsregisteramt die Voraussetzungen zur Aufnahme
+###### Art. 20
 
-als gegeben, so nimmt es das Schiff in das Register auf, trägt die
-angemeldeten dinglichen Rechte und Vormerkungen ein und stellt den
-Schiffsbrief aus.
-2 Die Aufnahme eines Schiffes in das Schiffsregister begründet an sich
+<sup>1</sup> Ist ein registriertes Schiff zugrunde gegangen oder dauernd betriebsunfähig geworden, so ist der Eigentümer verpflichtet, dem Schiffsregisteramte unverzüglich Anzeige zu erstatten. Artikel 7 Absätze 2 und 3 finden Anwendung.
 
-keine Steuerpflicht am Ort der Registrierung und gilt nicht als Einfuhr
-des Schiffes in die Schweiz.
-Art. 1421
-V. Ungerechtfertigte
-Aufnahme
+<sup>2</sup> Das Schiffsregisteramt merkt die Anzeige im Register an und setzt die aus Eintragungen und Vormerkungen Berechtigten hiervon durch eingeschriebenen Brief in Kenntnis mit dem Bemerken, dass das Schiff nach Ablauf von sechs Monaten im Register gestrichen werde, sofern gegen die Streichung keine Einsprache erhoben wird.
 
-1 Ist die Aufnahme eines Schiffes in das Schiffsregister ungerechtfer-
+<sup>3</sup> Eine Einsprache gegen die Streichung des Schiffes verliert mit Ablauf von fünf Jahren ihre Wirkung, und das Schiff ist im Register zu streichen, sofern die Streichung nicht richterlich untersagt wird.[^32]
 
-tigt, so kann jedermann, der dadurch in seinen dinglichen Rechten
-verletzt ist, binnen fünf Jahren seit der Aufnahme auf Streichung des
-Schiffes im Schiffsregister klagen. Vorbehalten bleiben die von gutgläubigen Dritten durch Eintragung erworbenen dinglichen Rechte und
-Ansprüche auf Schadenersatz.
-2 Die Klage kann bei dem nach Artikel 37 zuständigen Richter ange-
+#### III. Wegfall der Voraussetzungen der obligatorischen Aufnahme
 
-bracht werden.
-Art. 1522
-VI. Bedingte
-Aufnahme
+###### Art. 21
 
-1 Ein im Ausland registriertes Schiff kann auf Antrag bedingt in das
+<sup>1</sup> Fallen bei einem Schiff die Voraussetzungen der obligatorischen Aufnahme dahin, kann es aber im Schiffsregister eingetragen bleiben, so wird im Register eine dahingehende Bemerkung angebracht.[^33]
 
-Schiffsregister aufgenommen werden, indem die Aufnahme, die Eintragungen und die Vormerkungen im Register mit dem Vermerk vorgenommen werden, dass sie erst auf den Tag wirksam werden, an dem
-das Schiff im bisherigen, ausländischen Schiffsregister gestrichen
-wird.
-2 Dem Anmeldenden wird ein Auszug aus dem Register mit den be-
+<sup>2</sup> Die das Schiff betreffenden Eintragungen und Vormerkungen bleiben bestehen, solange nicht der Eigentümer von dem ihm durch Artikel 22 eingeräumten Rechte Gebrauch gemacht hat.
 
-dingten Eintragungen und Vormerkungen und dem Vermerk ausgestellt, dass alle Eintragungen und Vormerkungen erst mit der Streichung des Schiffes im bisherigen Schiffsregister wirksam werden.
-19
-20
-21
-22
+#### IV. Fakultativ registrierte <br>Schiffe
 
-6
+###### Art. 22
 
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
+Schiffe, die die Voraussetzungen von Artikel 4 nicht erfüllen, können auf schriftliches Begehren des Eigentümers jederzeit wieder gestrichen werden, sofern keine Eintragungen oder Vormerkungen bestehen oder die aus Eintragungen oder Vormerkungen Berechtigten schriftlich in die Streichung einwilligen.
 
-Schiffsregister – BG
+### D. Kosten
 
-747.11
+###### Art. 23
 
-3 Wird die Bescheinigung über die Streichung des Schiffes im bisheri-
+Die im Verfahren gemäss den Artikeln 13–22 bei dem Schiffsregisteramte entstehenden Kosten werden vom Schiffseigentümer getragen; das Schiffsregisteramt ist berechtigt, von ihm einen angemessenen Kostenvorschuss zu verlangen.
 
-gen Schiffsregister beigebracht, so ist der Vermerk über die bedingte
-Aufnahme und Eintragung zu streichen und der Schiffsbrief auszustellen. Die Wirkung der Aufnahme des Schiffes, der Eintragungen und
-Vormerkungen wird auf den Zeitpunkt der Streichung des Schiffes im
-bisherigen Schiffsregister zurückbezogen.
-Art. 1623
-VII. Bekanntmachung und
-Ablösung
-gesetzlicher
-Pfandrechte
+## c. Einrichtung und Führung des Schiffsregisters
 
-1 Die Aufnahme oder Streichung eines Schiffes im Schiffsregister ist
+### A. Hauptbuch
 
-vom Schiffsregisteramt im Schweizerischen Handelsamtsblatt zu veröffentlichen. Die Kantone können zusätzlich die Veröffentlichung im
-kantonalen Amtsblatt vorsehen.
-2 Im Falle rechtsgeschäftlicher Veräusserung des Schiffes fordert das
+###### Art. 24
 
-Schiffsregisteramt auf Begehren des Erwerbers durch zweimalige
-Bekanntmachung im Schweizerischen Handelsamtsblatt die Gläubiger
-der durch gesetzliche Pfandrechte ohne Eintragung gesicherten Forderungen (Art. 53bis) auf, binnen einer mindestens auf einen Monat
-bemessenen Frist seit der zweiten Bekanntmachung dem Schiffsregisteramt zuhanden des Erwerbers die Erklärung abzugeben, ob sie das
-Pfandrecht auch ihm gegenüber beanspruchen.
-3 Der Pfandgläubiger, der diese Frist unbenutzt verstreichen lässt, ver-
+<sup>1</sup> Jedes in das Schiffsregister aufgenommene Schiff erhält ein besonderes Blatt und eine Ordnungsnummer.
 
-liert sein Pfandrecht am Schiff; an dessen Stelle tritt ein gesetzliches
-Pfandrecht ohne Eintragung an der Kaufpreisforderung des Veräusserers, soweit diese noch geschuldet ist.
-Art. 17
-VIII.24 Kennzeichen
+<sup>2</sup> Auf jedem Blatt werden ausser der aus der Anmeldung sich ergebenden Schiffsbeschreibung in besonderen Abteilungen die in Artikel 26 Absatz 1 Ziffern 1–3 genannten Rechte eingetragen.
 
-1 Alle
+### B. Tagebuch. Belege
 
-Schiffe, welche in das Schiffsregister aufgenommen worden
-sind, werden mit einem äusseren Kennzeichen versehen.
+###### Art. 25
 
-2 Form und Grösse sowie die Anbringung des Zeichens werden durch
+<sup>1</sup> Die Anmeldungen zur Eintragung in das Schiffsregister werden nach ihrer zeitlichen Reihenfolge ohne Aufschub in das Tagebuch eingeschrieben, unter Angabe der anmeldenden Person und ihres Begehrens.
 
-den Bundesrat bestimmt.
-Art. 1825
-C. Übertragung
-und Streichung
-I. Übertragung
-in ein anderes
-Register26
+<sup>2</sup> Die Belege, auf deren Vorlegung hin die Eintragungen in das Schiffsregister vorgenommen werden, sind zweckmässig zu ordnen und aufzubewahren.
 
-23
-24
-25
-26
+### C. Eintragungen und <br>Anmerkungen
 
-1 Wird ein in das Schiffsregister aufgenommenes Schiff dauernd auf
+###### Art. 26
 
-einem andern Gewässer verwendet, für das ein anderes Schiffsregisteramt zuständig ist, oder will der Eigentümer das Schiff in ein anderes, für dasselbe Gewässer vorgesehenes Schiffsregister aufnehmen
+<sup>1</sup>
 
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Nummerierung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
+In das Schiffsregister werden folgende Rechte an Schiffen eingetragen:
 
-7
+- 1. das Eigentum;
+- 2. die Nutzniessungen;
+- 3. die Pfandrechte.
 
-747.11
+<sup>2</sup> Diese Rechte entstehen und erhalten ihren Rang und ihr Datum durch die Eintragung in das Hauptbuch.
 
-Schifffahrt
+<sup>3</sup> Ihre Wirkung wird auf den Zeitpunkt der Einschreibung in das Tagebuch zurückbezogen, vorausgesetzt, dass die gesetzlichen Ausweise der Anmeldung beigefügt oder bei den vorläufigen Eintragungen nachträglich rechtzeitig beigebracht werden.
 
-lassen, so hat er beim bisherigen Schiffsregisteramt unter Beilegung
-des Schiffsbriefes ein schriftliches Gesuch auf Übertragung in das
-neue Register zu stellen.
-2 Das
+<sup>4</sup> Die Zugehör wird auf Begehren des Eigentümers angemerkt und darf, wenn dies erfolgt ist, nur mit Zustimmung aller aus dem Register ersichtlichen Berechtigten gestrichen werden.
 
-bisherige Schiffsregisteramt übermittelt dem andern Schiffsregisteramt einen vollständigen Auszug über alle Eintragungen und
-Vormerkungen und die auf das Schiff bezüglichen Belege. Gestützt
-darauf wird das Schiff im neuen Schiffsregister aufgenommen, und das
-Schiffsregisteramt nimmt alle Eintragungen und Vormerkungen vor,
-benachrichtigt alle dinglich und aus Vormerkungen Berechtigten, veröffentlicht gemäss Artikel 16 Absatz 1 die Übertragung und stellt dem
-Eigentümer einen neuen Schiffsbrief aus.
+### D. Vormerkungen
 
-3 Die Aufnahme des Schiffes in das neue Schiffsregister ist dem bis-
+###### Art. 27
 
-herigen Schiffsregisteramt mitzuteilen, das gestützt auf diese Mitteilung die Streichung des Schiffes vornimmt.
-4 Während
+<sup>1</sup> Im Schiffsregister können Vor- und Rückkauf, Kaufrechte, Miete und Pacht vorgemerkt werden.
 
-eines Jahres seit der öffentlichen Bekanntmachung der
-Übertragung können sich die dinglich Berechtigten am Schiff weiterhin auf den Gerichtsstand und Betreibungsort am Ort der bisherigen
-Eintragung des Schiffes berufen.
-Art. 1927
+<sup>2</sup>
 
-1 Entfallen die Voraussetzungen nach Artikel 4 für die Aufnahme des
-Ia. Wegfall der
-Voraussetzungen
-Schiffes in ein schweizerisches Schiffsregister, so haben der Eigenfür die Aufnahme28
-tümer und bei rechtsgeschäftlicher Veräusserung auch der Erwerber,
+Ferner können Verfügungsbeschränkungen vorgemerkt werden:
 
-bei Erbgang und Zwangsvollstreckung nur der Erwerber, dem Schiffsregisteramt unverzüglich schriftlich unter Beilegung des Schiffsbriefes
-Antrag auf Streichung des Schiffes zu stellen. Artikel 7 Absätze 2 und
-3 finden Anwendung. Unterbleibt der Antrag für ein Rheinschiff, so
-kann die Aufsichtsbehörde die Streichung von Amtes wegen verfügen
-und anmerken lassen.29
-2 Das Schiffsregisteramt merkt den Antrag im Register an und setzt die
+- 1. auf Grund amtlicher Anordnung zur Sicherung streitiger oder vollziehbarer Ansprüche;
+- 2.[^34] aufgrund einer Pfändung;
+- 3. auf Grund eines Rechtsgeschäftes, für das diese Vormerkung im Gesetze vorgesehen ist.
 
-aus Eintragungen und Vormerkungen Berechtigten durch eingeschriebenen Brief davon in Kenntnis mit der Aufforderung, binnen
-20 Tagen Einsprache zu erheben, ansonst die Streichung des Schiffes
-im Register erfolgt. Vom Zeitpunkt der Anmerkung an kann sich der
-Eigentümer eines Rheinschiffes nur noch zur Wahrung von Rechten
-aus Eintragungen und Vormerkungen darauf berufen, dass sein Schiff
-in einem schweizerischen Schiffsregister eingetragen ist.30
-27
-28
-29
-30
+<sup>3</sup> Die persönlichen Rechte und die Verfügungsbeschränkungen erhalten durch die Vormerkung Wirkung gegenüber jedem später erworbenen Rechte.
 
-8
+### E. Anwendbare Bestimmungen des ZGB
 
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
-Letzter Satz eingefügt durch Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
-Letzter Satz eingefügt durch Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
+###### Art. 28
 
-Schiffsregister – BG
+Die Artikel 955, 961, 963–966, 967 Absätze 1 und 2, 969–971, 973–977 des Zivilgesetzbuches[^35] finden auf das Schiffsregister sinngemässe Anwendung.
 
-747.11
+## d. Der Schiffsbrief
 
-3 Wird Einsprache erhoben, so darf das Schiff im Register nicht gestri-
+### A. Allgemeines
 
-chen werden; das Schiffsregisteramt teilt dem Eigentümer die eingegangenen Einsprachen mit. Handelt es sich um ein Rheinschiff, so
-verliert die Einsprache jedoch mit Ablauf von fünf Jahren ihre Wirkung und das Schiff ist im Register zu streichen, sofern die Streichung
-nicht richterlich untersagt wird.31
-4 Wird
+###### Art. 29
 
-keine Einsprache erhoben, so wird das Schiff im Register
-gestrichen.
-Art. 20
+<sup>1</sup> Dem Eigentümer des Schiffes wird ein Schiffsbrief ausgestellt; dieser enthält eine genaue Wiedergabe des Registerinhaltes, die Verfügungsbeschränkungen ausgenommen.
 
-II. Untergang.
-Betriebsunfähigkeit
+<sup>2</sup> Eintragungen dinglicher und Vormerkungen persönlicher Rechte in das Schiffsregister dürfen nur unter gleichzeitiger Berichtigung des Schiffsbriefes vorgenommen werden. Ebenso ist die Streichung des Schiffes auf dem Schiffsbriefe zu vermerken.
 
-1 Ist ein registriertes Schiff zugrunde gegangen oder dauernd betriebs-
+<sup>3</sup> Im Falle der Veräusserung des Schiffes hat das Schiffsregisteramt den Schiffsbrief des Veräusserers zu vernichten und dem Erwerber einen neuen Schiffsbrief auszustellen.
 
-unfähig geworden, so ist der Eigentümer verpflichtet, dem Schiffsregisteramte unverzüglich Anzeige zu erstatten. Artikel 7 Absätze 2
-und 3 finden Anwendung.
-2 Das Schiffsregisteramt merkt die Anzeige im Register an und setzt
+### B. Verlust
 
-die aus Eintragungen und Vormerkungen Berechtigten hiervon durch
-eingeschriebenen Brief in Kenntnis mit dem Bemerken, dass das
-Schiff nach Ablauf von sechs Monaten im Register gestrichen werde,
-sofern gegen die Streichung keine Einsprache erhoben wird.
-3 Eine Einsprache gegen die Streichung des Schiffes verliert mit Ab-
+###### Art. 30
 
-lauf von fünf Jahren ihre Wirkung, und das Schiff ist im Register zu
-streichen, sofern die Streichung nicht richterlich untersagt wird.32
-Art. 21
-1 Fallen bei einem Schiff die Voraussetzungen der obligatorischen
-III. Wegfall der
-Voraussetzungen
-Aufnahme dahin, kann es aber im Schiffsregister eingetragen bleiben,
-der obligatorischen Aufnahme so wird im Register eine dahingehende Bemerkung angebracht.33
-2 Die das Schiff betreffenden Eintragungen und Vormerkungen blei-
+<sup>1</sup> Der Verlust des Schiffsbriefes ist dem Schiffsregisteramte unverzüglich mitzuteilen und glaubhaft zu machen.
 
-ben bestehen, solange nicht der Eigentümer von dem ihm durch Artikel 22 eingeräumten Rechte Gebrauch gemacht hat.
-Art. 22
-IV. Fakultativ
-registrierte
-Schiffe
+<sup>2</sup> Erachtet das Schiffsregisteramt den Verlust als glaubhaft, so erlässt es im Schweizerischen Handelsamtsblatte und, wenn nötig, in andern Blättern eine Publikation, durch die der Inhaber des Schiffsbriefes aufgefordert wird, diesen binnen Monatsfrist dem Registeramte einzureichen, widrigenfalls der Schiffsbrief kraftlos erklärt werde.
 
-31
-32
-33
+<sup>3</sup> Wird der Schiffsbrief innerhalb dieser Frist nicht vorgelegt, so wird er vom Schiffsregisteramte kraftlos erklärt. Die Kraftloserklärung ist einmal in den gleichen Blättern zu publizieren.
 
-Schiffe, die die Voraussetzungen von Artikel 4 nicht erfüllen, können
-auf schriftliches Begehren des Eigentümers jederzeit wieder gestrichen
-werden, sofern keine Eintragungen oder Vormerkungen bestehen oder
-die aus Eintragungen oder Vormerkungen Berechtigten schriftlich in
-die Streichung einwilligen.
+<sup>4</sup> Nach erfolgter Publikation wird dem Schiffseigentümer ein neuer Schiffsbrief ausgestellt.
 
-Letzter Satz eingefügt durch Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
+<sup>5</sup> Die Kosten des Verfahrens werden vom Schiffseigentümer getragen; dieser kann zur Leistung eines angemessenen Vorschusses verhalten werden.
 
-9
+# II. Die dinglichen Rechte an den in das Schiffsregister <br>aufgenommenen Schiffen
 
-747.11
+## a. Eigentum und Nutzniessung
 
-Schifffahrt
+### A. Eigentum
 
-Art. 23
-D. Kosten
+#### I. Erwerb
 
-Die im Verfahren gemäss den Artikeln 13–22 bei dem Schiffsregisteramte entstehenden Kosten werden vom Schiffseigentümer getragen;
-das Schiffsregisteramt ist berechtigt, von ihm einen angemessenen
-Kostenvorschuss zu verlangen.
+##### a. Eintragung
 
-c. Einrichtung und Führung des Schiffsregisters
-Art. 24
-A. Hauptbuch
+###### Art. 31
 
-1 Jedes in das Schiffsregister aufgenommene Schiff erhält ein beson-
+<sup>1</sup> Zum Erwerbe des Eigentums an einem in das Schiffsregister aufgenommenen Schiffe bedarf es der Eintragung in das Register.
 
-deres Blatt und eine Ordnungsnummer.
-2 Auf jedem Blatt werden ausser der aus der Anmeldung sich ergeben-
+<sup>2</sup> Bei Erbgang, Enteignung, Zwangsvollstreckung oder richterlichem Urteil erlangt indessen der Erwerber schon vor der Eintragung das Eigentum, kann aber im Schiffsregister erst dann über das Schiff verfügen, wenn die Eintragung erfolgt ist.
 
-den Schiffsbeschreibung in besonderen Abteilungen die in Artikel 26
-Absatz 1 Ziffern 1–3 genannten Rechte eingetragen.
-Art. 25
-B. Tagebuch.
-Belege
+##### b. Erwerbsarten
 
-1 Die Anmeldungen zur Eintragung in das Schiffsregister werden nach
+##### 1. Übertragung
 
-ihrer zeitlichen Reihenfolge ohne Aufschub in das Tagebuch eingeschrieben, unter Angabe der anmeldenden Person und ihres Begehrens.
-2 Die
+###### Art. 32
 
-Belege, auf deren Vorlegung hin die Eintragungen in das
-Schiffsregister vorgenommen werden, sind zweckmässig zu ordnen
-und aufzubewahren.
-Art. 26
+<sup>1</sup> Der Vertrag auf Übertragung des Eigentums an einem in das Schiffsregister aufgenommenen Schiffe bedarf zu seiner Verbindlichkeit der schriftlichen Form.
 
-C. Eintragungen
-und
-Anmerkungen
+<sup>2</sup> Die schriftliche Form wird dadurch hergestellt, dass die Parteien eine Urkunde unterzeichnen, welche die zur Eintragung erforderlichen Angaben enthält. Artikel 13 Absatz 2 des Obligationenrechtes[^36] ist nicht anwendbar.
 
-1 In das Schiffsregister werden folgende Rechte an Schiffen eingetra-
+##### 2. Ersitzung
 
-gen:
-1.
+###### Art. 33
 
-das Eigentum;
+<sup>1</sup> Ist jemand ungerechtfertigt im Schiffsregister als Eigentümer eingetragen, so kann sein Eigentum, nachdem er das Schiff in gutem Glauben fünf Jahre lang ununterbrochen und unangefochten besessen hat, nicht mehr angefochten werden.
 
-2.
+<sup>2</sup> Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitzung finden die Vorschriften über die Verjährung von Forderungen entsprechende Anwendung.
 
-die Nutzniessungen;
+##### c. Recht auf Eintragung
 
-3.
+###### Art. 34
 
-die Pfandrechte.
+<sup>1</sup> Der Erwerbsgrund gibt dem Erwerber gegen den Eigentümer einen persönlichen Anspruch auf Eintragung und, bei Weigerung des Eigentümers, das Recht auf gerichtliche Zusprechung des Eigentums.
 
-2 Diese Rechte entstehen und erhalten ihren Rang und ihr Datum durch
+<sup>2</sup> Bei Erbgang, Enteignung, Zwangsvollstreckung oder Urteil des Richters kann der Erwerber die Eintragung von sich aus erwirken.
 
-die Eintragung in das Hauptbuch.
-3 Ihre Wirkung wird auf den Zeitpunkt der Einschreibung in das Tage-
+#### II. Verlust
 
-buch zurückbezogen, vorausgesetzt, dass die gesetzlichen Ausweise
-der Anmeldung beigefügt oder bei den vorläufigen Eintragungen
-nachträglich rechtzeitig beigebracht werden.
-4 Die Zugehör wird auf Begehren des Eigentümers angemerkt und
+###### Art. 35
 
-darf, wenn dies erfolgt ist, nur mit Zustimmung aller aus dem Register
-ersichtlichen Berechtigten gestrichen werden.
+<sup>1</sup> Das Eigentum an einem registrierten Schiffe geht unter mit der Löschung des Eintrages.
 
-10
+<sup>2</sup> Der Zeitpunkt, auf den im Falle der Enteignung der Verlust eintritt, wird durch das Enteignungsrecht des Bundes und der Kantone bestimmt.
 
-747.11
+<sup>3</sup> Im Falle der Löschung des Eintrags durch Streichung des Schiffes (Art. 19–22) bleiben die Vorschriften des Zivilgesetzbuches[^37] über das Fahrniseigentum vorbehalten, es sei denn, das Schiff werde gleichzeitig in ein ausländisches Schiffsregister mit gleichen Wirkungen eingetragen.[^38]
 
-Schiffsregister – BG
+### B. Nutzniessung
 
-Art. 27
-D. Vormerkungen
+###### Art. 36
 
-1 Im Schiffsregister können Vor- und Rückkauf, Kaufrechte, Miete
+<sup>1</sup> Zur rechtsgeschäftlichen Bestellung einer Nutzniessung an einem in das Schiffsregister aufgenommenen Schiffe bedarf es eines schriftlichen Vertrages (Art. 32 Abs. 2) und der Eintragung in das Schiffsregister.
 
-und Pacht vorgemerkt werden.
-2 Ferner können Verfügungsbeschränkungen vorgemerkt werden:
+<sup>2</sup> Die gesetzliche Nutzniessung an Schiffen besteht gegenüber Dritten, die von der Berechtigung Kenntnis haben, auch ohne Eintrag im Schiffsregister.
 
-1.
+<sup>3</sup> Im Übrigen finden die Vorschriften des Zivilgesetzbuches[^39] über die Nutzniessung sinngemässe Anwendung.
 
-auf Grund amtlicher Anordnung zur Sicherung streitiger oder
-vollziehbarer Ansprüche;
+###### Art. 37[^40]
 
-2.34 aufgrund einer Pfändung;
-3.
+## b. Pfandrechte
 
-auf Grund eines Rechtsgeschäftes, für das diese Vormerkung
-im Gesetze vorgesehen ist.
+### A. Schiffsverschreibung
 
-3 Die persönlichen Rechte und die Verfügungsbeschränkungen erhal-
+#### I. Voraussetzungen
 
-ten durch die Vormerkung Wirkung gegenüber jedem später erworbenen Rechte.
-Art. 28
-E. Anwendbare
-Bestimmungen
-des ZGB
+##### a. Forderung
 
-Die Artikel 955, 961, 963–966, 967 Absätze 1 und 2, 969–971, 973–
-977 des Zivilgesetzbuches35 finden auf das Schiffsregister sinngemässe Anwendung.
+##### 1. Im <br>Allgemeinen
 
-d. Der Schiffsbrief
-Art. 29
-A. Allgemeines
+###### Art. 38
 
-1 Dem Eigentümer des Schiffes wird ein Schiffsbrief ausgestellt; dieser
-enthält eine genaue Wiedergabe des Registerinhaltes, die Verfügungsbeschränkungen ausgenommen.
-2 Eintragungen dinglicher und Vormerkungen persönlicher Rechte in
+<sup>1</sup> Durch vertragliches Pfandrecht (Schiffsverschreibung) kann eine beliebige, gegenwärtige oder zukünftige oder bloss mögliche Forderung pfandrechtlich sichergestellt werden.
 
-das Schiffsregister dürfen nur unter gleichzeitiger Berichtigung des
-Schiffsbriefes vorgenommen werden. Ebenso ist die Streichung des
-Schiffes auf dem Schiffsbriefe zu vermerken.
-3 Im Falle der Veräusserung des Schiffes hat das Schiffsregisteramt
+<sup>2</sup> Bei der Bestellung der Verschreibung ist ein bestimmter Betrag der Forderung in Landesmünze anzugeben.
 
-den Schiffsbrief des Veräusserers zu vernichten und dem Erwerber
-einen neuen Schiffsbrief auszustellen.
-Art. 30
-B. Verlust
+<sup>3</sup> Ist der Betrag der Forderung unbestimmt, so wird ein Höchstbetrag angegeben, bis zu dem das Schiff für alle Ansprüche des Gläubigers haftet.
 
-1 Der Verlust des Schiffsbriefes ist dem Schiffsregisteramte unver-
+##### 2. Anleihensobligationen
 
-züglich mitzuteilen und glaubhaft zu machen.
-2 Erachtet das Schiffsregisteramt den Verlust als glaubhaft, so erlässt
+###### Art. 39
 
-es im Schweizerischen Handelsamtsblatte und, wenn nötig, in andern
-34
-35
+Anleihensobligationen, die auf den Namen der Gläubiger oder auf den Inhaber lauten, können mit einer Schiffsverschreibung sichergestellt werden:
 
-Fassung gemäss Anhang Ziff. 20 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-SR 210
+- 1. durch Errichtung einer Schiffsverschreibung für das ganze Anleihen und Bezeichnung eines Stellvertreters für die Gläubiger und den Schuldner;
+- 2. durch Errichtung einer Schiffsverschreibung für das ganze Anleihen zugunsten der Ausgabestelle und Bestellung eines Pfandrechtes an dieser Pfandforderung für die Obligationsgläubiger.
 
-11
+##### b. Schiff
 
-747.11
+###### Art. 40
 
-Schifffahrt
+<sup>1</sup> Bei der Errichtung der Verschreibung ist das Schiff, das verpfändet werden soll, genau zu bezeichnen; das Schiff braucht nicht Eigentum des Schuldners zu sein.
 
-Blättern eine Publikation, durch die der Inhaber des Schiffsbriefes
-aufgefordert wird, diesen binnen Monatsfrist dem Registeramte einzureichen, widrigenfalls der Schiffsbrief kraftlos erklärt werde.
-3 Wird der Schiffsbrief innerhalb dieser Frist nicht vorgelegt, so wird
+<sup>2</sup> Auf mehreren Schiffen kann für eine Forderung eine Verschreibung errichtet werden, wenn sie dem nämlichen Eigentümer gehören oder im Eigentum solidarisch verpflichteter Schuldner stehen.
 
-er vom Schiffsregisteramte kraftlos erklärt. Die Kraftloserklärung ist
-einmal in den gleichen Blättern zu publizieren.
-4 Nach erfolgter Publikation wird dem Schiffseigentümer ein neuer
+<sup>3</sup> In allen andern Fällen ist bei der Verschreibung mehrerer Schiffe für die nämliche Forderung ein jedes von ihnen mit einem bestimmten Teilbetrag zu belasten, wobei die Belastung, sofern nichts anderes vereinbart ist, nach dem Wertverhältnis der Schiffe erfolgt.
 
-Schiffsbrief ausgestellt.
-5 Die Kosten des Verfahrens werden vom Schiffseigentümer getragen;
+#### II. Errichtung und Untergang
 
-dieser kann zur Leistung eines angemessenen Vorschusses verhalten
-werden.
+##### a. Errichtung
 
-II. Die dinglichen Rechte an den in das Schiffsregister
-aufgenommenen Schiffen
-a. Eigentum und Nutzniessung
-Art. 31
-A. Eigentum
-I. Erwerb
-a. Eintragung
+###### Art. 41
 
-1 Zum Erwerbe des Eigentums an einem in das Schiffsregister aufge-
+<sup>1</sup> Die Schiffsverschreibung entsteht, unter Vorbehalt der gesetzlichen Ausnahmen, mit der Eintragung in das Schiffsregister. Der Vertrag auf Errichtung einer Schiffsverschreibung bedarf zu seiner Gültigkeit der schriftlichen Form. Artikel 32 Absatz 2 ist anwendbar.
 
-nommenen Schiffe bedarf es der Eintragung in das Register.
-2 Bei Erbgang, Enteignung, Zwangsvollstreckung oder richterlichem
+<sup>2</sup> Steht das Schiff im Miteigentum, so kann jeder Eigentümer seinen Anteil mit einer Schiffsverschreibung belasten. Steht das Schiff im Gesamteigentum, so kann es nur insgesamt und im Namen aller Eigentümer verschrieben werden.
 
-Urteil erlangt indessen der Erwerber schon vor der Eintragung das
-Eigentum, kann aber im Schiffsregister erst dann über das Schiff verfügen, wenn die Eintragung erfolgt ist.
-Art. 32
-b. Erwerbsarten
-1. Übertragung
+<sup>3</sup> Über die errichtete Schiffsverschreibung wird auf Verlangen des Gläubigers ein Auszug aus dem Schiffsregister ausgestellt, dem jedoch nur die Eigenschaft eines Beweismittels, und nicht eines Wertpapiers, zukommt.
 
-1 Der Vertrag auf Übertragung des Eigentums an einem in das Schiffs-
+##### b. Untergang
 
-register aufgenommenen Schiffe bedarf zu seiner Verbindlichkeit der
-schriftlichen Form.
-2 Die schriftliche Form wird dadurch hergestellt, dass die Parteien eine
+###### Art. 42
 
-Urkunde unterzeichnen, welche die zur Eintragung erforderlichen
-Angaben enthält. Artikel 13 Absatz 2 des Obligationenrechtes36 ist
-nicht anwendbar.
-Art. 33
-2. Ersitzung
+<sup>1</sup> Die Schiffsverschreibung geht unter mit der Löschung des Eintrags. Ist die Forderung untergegangen, so kann der Eigentümer des verschriebenen Schiffes vom Gläubiger verlangen, dass er die Löschung des Eintrages bewillige.
 
-1 Ist jemand ungerechtfertigt im Schiffsregister als Eigentümer einge-
+<sup>2</sup> Der Untergang infolge von Enteignung richtet sich nach den Vorschriften des Enteignungsrechtes.
 
-tragen, so kann sein Eigentum, nachdem er das Schiff in gutem Glauben fünf Jahre lang ununterbrochen und unangefochten besessen hat,
-nicht mehr angefochten werden.
+<sup>3</sup> Ist der Schiffseigentümer nicht Schuldner der Forderung, so kann er die Forderung unter den gleichen Voraussetzungen ablösen, unter denen der Schuldner zur Tilgung der Forderung befugt ist.
 
-36
+<sup>4</sup> Befriedigt er den Gläubiger, so geht die Forderung auf ihn über.
 
-12
+#### III. Wirkung
 
-SR 220
+##### a. Umfang der Pfandhaft
 
-Schiffsregister – BG
+###### Art. 43
 
-747.11
+<sup>1</sup> Die Schiffsverschreibung belastet das Schiff mit Einschluss aller Bestandteile und aller Zugehör.
 
-2 Für die Berechnung der Fristen, die Unterbrechung und den Still-
+<sup>2</sup> Die Rechte Dritter an der Zugehör bleiben vorbehalten.
 
-stand der Ersitzung finden die Vorschriften über die Verjährung von
-Forderungen entsprechende Anwendung.
-Art. 34
-c. Recht auf
-Eintragung
+##### b. Mietzinse
 
-1 Der Erwerbsgrund gibt dem Erwerber gegen den Eigentümer einen
+###### Art. 44
 
-persönlichen Anspruch auf Eintragung und, bei Weigerung des Eigentümers, das Recht auf gerichtliche Zusprechung des Eigentums.
-2 Bei
+<sup>1</sup> Ist das verpfändete Schiff vermietet, so erstreckt sich die Pfandhaft auch auf die Mietzinsforderungen, die seit Anhebung der Betreibung auf Verwertung des Schiffes oder seit der Eröffnung des Konkurses über den Schuldner bis zur Verwertung auflaufen.
 
-Erbgang, Enteignung, Zwangsvollstreckung oder Urteil des
-Richters kann der Erwerber die Eintragung von sich aus erwirken.
-Art. 35
+<sup>2</sup> Den Zinsschuldnern gegenüber ist diese Pfandhaft erst wirksam, nachdem ihnen von der Betreibung Mitteilung gemacht oder der Konkurs veröffentlicht worden ist.
 
-II. Verlust
+<sup>3</sup> Rechtsgeschäfte des Schiffseigentümers über noch nicht verfallene Mietzinsforderungen sowie die Pfändung durch andere Gläubiger sind gegenüber einem Schiffspfandgläubiger, der vor der Fälligkeit der Forderung Betreibung auf Verwertung des Schiffes angehoben hat, nicht wirksam.
 
-1 Das
+<sup>4</sup> Den Mietzinsforderungen sind Ansprüche des Eigentümers aus Charterverträgen gleichgestellt.[^41]
 
-Eigentum an einem registrierten Schiffe geht unter mit der
-Löschung des Eintrages.
+##### c. Verjährung
 
-2 Der Zeitpunkt, auf den im Falle der Enteignung der Verlust eintritt,
+###### Art. 45
 
-wird durch das Enteignungsrecht des Bundes und der Kantone bestimmt.
-3 Im Falle der Löschung des Eintrags durch Streichung des Schiffes
+Forderungen, für welche eine Schiffsverschreibung eingetragen ist, unterliegen keiner Verjährung.
 
-(Art. 19–22) bleiben die Vorschriften des Zivilgesetzbuches37 über das
-Fahrniseigentum vorbehalten, es sei denn, das Schiff werde gleichzeitig in ein ausländisches Schiffsregister mit gleichen Wirkungen eingetragen.38
-Art. 36
-B. Nutzniessung
+##### d. Wertverminderungen
 
-1 Zur rechtsgeschäftlichen Bestellung einer Nutzniessung an einem in
+###### Art. 46[^42]
 
-das Schiffsregister aufgenommenen Schiffe bedarf es eines schriftlichen Vertrages (Art. 32 Abs. 2) und der Eintragung in das Schiffsregister.
-2 Die gesetzliche Nutzniessung an Schiffen besteht gegenüber Dritten,
+Bei Wertverminderungen des Pfandes stehen dem Gläubiger die nämlichen Rechte zu, wie sie die Artikel 808 Absätze 1 und 2, 809 und 810 Absatz 1 des Zivilgesetzbuches[^43] dem Grundpfandgläubiger einräumen.
 
-die von der Berechtigung Kenntnis haben, auch ohne Eintrag im
-Schiffsregister.
-3 Im Übrigen finden die Vorschriften des Zivilgesetzbuches39 über die
-Nutzniessung sinngemässe Anwendung.
+##### e. Pfandstelle
 
-37
-38
-39
+###### Art. 47
 
-SR 210
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-SR 210
+Die Vorschriften der Artikel 813–815 des Zivilgesetzbuches[^44] über die Pfandstelle beim Grundpfand finden auf die Schiffsverschreibung entsprechende Anwendung.
 
-13
+##### f. Befriedigung
 
-747.11
+###### Art. 48
 
-Schifffahrt
+Die Rechte des Gläubigers auf Befriedigung aus dem Pfande beurteilen sich nach den Artikeln 816–819 des Zivilgesetzbuches[^45].
 
-Art. 3740
-C. Gerichtsstand
+##### g. Versicherungssumme
 
-Klagen aus Eigentum und Nutzniessung an den in das Schiffsregister
-aufgenommenen Schiffen können bei dem am Ort des Schiffsregisters
-zuständigen Richter oder am schweizerischen Wohnsitz des Beklagten
-angebracht werden.
+###### Art. 49
 
-b. Pfandrechte
-Art. 38
-A. Schiffsverschreibung
-I. Voraussetzungen
-a. Forderung
-1. Im
-Allgemeinen
+<sup>1</sup> Eine fällig gewordene Versicherungssumme darf nur mit Zustimmung aller aus dem Register ersichtlichen Pfandgläubiger an den Eigentümer des versicherten Schiffes ausbezahlt werden.
 
-1 Durch
+<sup>2</sup> Gegen angemessene Sicherstellung ist sie jedoch dem Eigentümer zum Zwecke der Wiederherstellung des Unterpfandes herauszugeben.
 
-vertragliches Pfandrecht (Schiffsverschreibung) kann eine
-beliebige, gegenwärtige oder zukünftige oder bloss mögliche Forderung pfandrechtlich sichergestellt werden.
+##### h. Veräusserung
 
-2 Bei der Bestellung der Verschreibung ist ein bestimmter Betrag der
+###### Art. 50
 
-Forderung in Landesmünze anzugeben.
-3 Ist der Betrag der Forderung unbestimmt, so wird ein Höchstbetrag
+<sup>1</sup> Wird das verschriebene Schiff veräussert, so bleibt die Haftung des Schiffes und des Schuldners, wenn es nicht anders verabredet ist, unverändert.
 
-angegeben, bis zu dem das Schiff für alle Ansprüche des Gläubigers
-haftet.
-Art. 39
-2. Anleihensobligationen
+<sup>2</sup> Hat aber der neue Eigentümer die Schuldpflicht für die Pfandforderung übernommen, so wird der frühere Schuldner frei, wenn der Gläubiger diesem gegenüber nicht binnen Jahresfrist schriftlich erklärt, ihn beibehalten zu wollen.
 
-Anleihensobligationen, die auf den Namen der Gläubiger oder auf den
-Inhaber lauten, können mit einer Schiffsverschreibung sichergestellt
-werden:
-1.
+<sup>3</sup> Von der Übernahme der Schuld durch den Erwerber hat das Schiffsregisteramt dem Gläubiger unter Hinweis auf die vorstehende Bestimmung Kenntnis zu geben.
 
-durch Errichtung einer Schiffsverschreibung für das ganze Anleihen und Bezeichnung eines Stellvertreters für die Gläubiger
-und den Schuldner;
+<sup>4</sup> Die Jahresfrist für die Erklärung des Gläubigers läuft von dieser Mitteilung an.
 
-2.
+### B. Gesetzliche Pfandrechte
 
-durch Errichtung einer Schiffsverschreibung für das ganze Anleihen zugunsten der Ausgabestelle und Bestellung eines
-Pfandrechtes an dieser Pfandforderung für die Obligationsgläubiger.
+###### Art. 51
 
-Art. 40
-b. Schiff
+<sup>1</sup> Der Anspruch auf Errichtung eines gesetzlichen Pfandrechtes besteht
 
-1 Bei der Errichtung der Verschreibung ist das Schiff, das verpfändet
+- 1. für die Forderung des Verkäufers an dem verkauften Schiffe;
+- 2. für die Forderung der Miterben und Gemeinder aus Teilung an den Schiffen, die der Gemeinschaft gehörten;
+- 3. für die Forderungen aus Reparaturen eines Schiffes an dem reparierten Schiffe.
 
-werden soll, genau zu bezeichnen; das Schiff braucht nicht Eigentum
-des Schuldners zu sein.
-2 Auf mehreren Schiffen kann für eine Forderung eine Verschreibung
+<sup>2</sup> Die in diesem Artikel genannten gesetzlichen Pfandrechte bedürfen zu ihrer Gültigkeit der Eintragung in das Schiffsregister. Diese hat zu erfolgen in den Fällen der Ziffern 1 und 2 binnen drei Monaten nach der Übertragung des Eigentums, im Falle von Ziffer 3 binnen drei Monaten nach der Abnahme des reparierten Schiffes durch den Schiffseigentümer.
 
-errichtet werden, wenn sie dem nämlichen Eigentümer gehören oder
-im Eigentum solidarisch verpflichteter Schuldner stehen.
+<sup>3</sup> Die Artikel 38–50 dieses Gesetzes finden auf die gesetzlichen Pfandrechte entsprechende Anwendung.
 
-40
+### C. …
 
-14
+###### Art. 52[^46]
 
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
+### D. Ausschluss des Faustpfand- und Retentionsrechtes
 
-Schiffsregister – BG
+###### Art. 53
 
-747.11
+An einem in das Schiffsregister aufgenommenen Schiffe kann weder ein Faustpfandrecht bestellt noch ein Retentionsrecht geltend gemacht werden.
 
-3 In allen andern Fällen ist bei der Verschreibung mehrerer Schiffe für
+# II<sup>bis</sup>: Die Privilegien an Binnenschiffen[^47]
 
-die nämliche Forderung ein jedes von ihnen mit einem bestimmten
-Teilbetrag zu belasten, wobei die Belastung, sofern nichts anderes
-vereinbart ist, nach dem Wertverhältnis der Schiffe erfolgt.
-Art. 41
-II. Errichtung
-und Untergang
-a. Errichtung
+## Voraussetzungen und Wirkungen
 
-1 Die Schiffsverschreibung entsteht, unter Vorbehalt der gesetzlichen
+###### Art. 53<sup>bis</sup>[^48]
 
-Ausnahmen, mit der Eintragung in das Schiffsregister. Der Vertrag auf
-Errichtung einer Schiffsverschreibung bedarf zu seiner Gültigkeit der
-schriftlichen Form. Artikel 32 Absatz 2 ist anwendbar.
-2 Steht das Schiff im Miteigentum, so kann jeder Eigentümer seinen
+<sup>1</sup>
 
-Anteil mit einer Schiffsverschreibung belasten. Steht das Schiff im
-Gesamteigentum, so kann es nur insgesamt und im Namen aller Eigentümer verschrieben werden.
-3 Über
+Folgende Forderungen nebst Zinsen und Kosten des Verfahrens zur Erlangung eines vollstreckbaren Titels geniessen an dem Schiff, seinen Bestandteilen und seiner Zugehör ein gesetzliches Pfandrecht ohne Eintragung im Schiffsregister (Privileg), das den vertraglichen Pfandrechten (Schiffsverschreibung) nach Artikel 38 und den gesetzlichen Pfandrechten nach Artikel 51 im Range vorgeht:
 
-die errichtete Schiffsverschreibung wird auf Verlangen des
-Gläubigers ein Auszug aus dem Schiffsregister ausgestellt, dem jedoch
-nur die Eigenschaft eines Beweismittels, und nicht eines Wertpapiers,
-zukommt.
-Art. 42
+- 1. im Falle der Pfändung und Verarrestierung des Schiffes die Kosten der Instandhaltung seit Eintritt dieser Massnahmen und der für die Instandhaltung unerlässlichen Ausbesserungskosten;
+- 2. die Forderungen aus Arbeitsverträgen des Schiffsführers und der übrigen Mitglieder der Schiffsbesatzung, wobei die Forderungen auf Gehälter, Löhne oder Vergütungen nur bis zur Höhe des Betrages privilegiert sind, der einem Zeitraum von sechs Monaten entspricht;
+- 3. die Forderungen aus Hilfeleistung oder Bergung sowie die Beiträge des Schiffes zur Havarie-Grosse;
+- 4. die Ersatzforderungen des Gläubigers einer Schiffsverschreibung für seine Vorkehrungen zur Abwehr oder Beseitigung von Wertverminderungen des Pfandes gemäss den Artikeln 808 Absatz 3 und 810 Absatz 2 des Zivilgesetzbuches[^49].
 
-b. Untergang
+<sup>2</sup> Forderungen, die entstehen, während ein Schiff durch eine andere Person als den Eigentümer betrieben wird, geniessen gleichwohl ein gesetzliches Pfandrecht, es sei denn, das Schiff sei dem Eigentümer durch eine unerlaubte Handlung entzogen worden und der Gläubiger sei nicht in gutem Glauben gewesen. Die gesetzlichen Pfandrechte ohne Eintragung entstehen, gleichgültig ob das Schiff im In- oder Ausland oder überhaupt nicht in einem Schiffsregister eingetragen ist.
 
-1 Die Schiffsverschreibung geht unter mit der Löschung des Eintrags.
+<sup>3</sup> Der Rang der gesetzlichen Pfandrechte ohne Eintragung bestimmt sich nach der Reihenfolge ihrer Aufzählung in Absatz 1 hiervor. Der Rang zwischen den in Absatz 1 Ziffer 3 genannten Forderungen bestimmt sich jedoch in umgekehrter Reihenfolge der Zeitpunkte, zu denen sie entstanden sind. Reicht der zu verteilende Erlös nicht aus, so wird er unter die gleichrangigen Gläubiger nach dem Verhältnis ihrer Forderungen aufgeteilt.
 
-Ist die Forderung untergegangen, so kann der Eigentümer des verschriebenen Schiffes vom Gläubiger verlangen, dass er die Löschung
-des Eintrages bewillige.
-2 Der Untergang infolge von Enteignung richtet sich nach den Vor-
+<sup>4</sup> Die gesetzlichen Pfandrechte ohne Eintragung erlöschen mit der Tilgung der sichergestellten Forderung, mit der Zwangsverwertung des Schiffes sowie mit Ablauf eines Jahres seit dem Tage, an dem die sichergestellte Forderung fällig geworden ist, und bei Forderungen aus Hilfeleistung oder Bergung mit Ablauf eines Jahres seit dem Tage, an dem diese Massnahmen abgeschlossen sind, sofern der Gläubiger innerhalb dieser Fristen sein Pfandrecht nicht durch Klage, Betreibung auf Pfandverwertung oder Eingabe im Konkurs geltend gemacht hat oder ihm ein Arrest bewilligt worden ist.
 
-schriften des Enteignungsrechtes.
-3 Ist der Schiffseigentümer nicht Schuldner der Forderung, so kann er
+# III. Zwangsvollstreckung
 
-die Forderung unter den gleichen Voraussetzungen ablösen, unter
-denen der Schuldner zur Tilgung der Forderung befugt ist.
-4 Befriedigt er den Gläubiger, so geht die Forderung auf ihn über.
+## A. Anwendbares Recht
 
-Art. 43
-III. Wirkung
-a. Umfang der
-Pfandhaft
+###### Art. 54
 
-1 Die
+<sup>1</sup> Die Zwangsvollstreckung in registrierte Schiffe richtet sich nach den Regeln über die Vollstreckung in Grundstücke, sofern nicht in diesem Gesetze oder in der Vollziehungsverordnung etwas anderes bestimmt wird. Die Obliegenheiten des Grundbuchamtes werden durch das Schiffsregisteramt ausgeübt.
 
-Schiffsverschreibung belastet das Schiff mit Einschluss aller
-Bestandteile und aller Zugehör.
+<sup>2</sup> Die Schiffsverschreibung wird im Vollstreckungsverfahren der Grundpfandverschreibung gleichgestellt.
 
-2 Die Rechte Dritter an der Zugehör bleiben vorbehalten.
+<sup>3</sup> Ist das mit einem vertraglichen oder gesetzlichen Pfandrecht belastete Schiff nicht in einem schweizerischen Schiffsregister eingetragen, so kann der Gläubiger gegen einen in der Schweiz wohnhaften Schuldner je nach seiner Person die Betreibung auf Pfändung oder auf Konkurs anheben oder das Schiff, trotz der pfandrechtlichen Deckung, mit Arrest belegen lassen, selbst wenn der Schuldner in der Schweiz wohnt. Auf das Verfahren finden die Artikel 54 Absätze 1 und 2 und 57–61 entsprechende Anwendung.[^50]
 
-Art. 44
-b. Mietzinse
+## B. Besondere Bestimmungen
 
-1 Ist das verpfändete Schiff vermietet, so erstreckt sich die Pfandhaft
+### I. Zuständigkeit
 
-auch auf die Mietzinsforderungen, die seit Anhebung der Betreibung
-auf Verwertung des Schiffes oder seit der Eröffnung des Konkurses
-über den Schuldner bis zur Verwertung auflaufen.
+###### Art. 55[^51]
 
-15
+<sup>1</sup> Die Betreibung auf Pfandverwertung ist bei dem am Ort des Schiffsregisters, in dem das Schiff in der Schweiz eingetragen ist, zuständigen Betreibungsamt anzuheben und von diesem zu leiten, auch wenn sich das Schiff nicht in dessen Betreibungskreis befindet.
 
-747.11
+<sup>2</sup> Ebenso haben Pfändung, Verwaltung und Verwertung des Schiffes durch dasselbe Betreibungsamt zu erfolgen.
 
-Schifffahrt
+### II. Betreibung auf Pfändung
 
-2 Den
+#### a. Reihenfolge
 
-Zinsschuldnern gegenüber ist diese Pfandhaft erst wirksam,
-nachdem ihnen von der Betreibung Mitteilung gemacht oder der Konkurs veröffentlicht worden ist.
+###### Art. 56
 
-3 Rechtsgeschäfte des Schiffseigentümers über noch nicht verfallene
+<sup>1</sup> Ist eine Betreibung auf Pfändung angehoben worden, so werden Schiffe nur gepfändet, wenn das übrige bewegliche und unbewegliche Vermögen des Schuldners zur Deckung der Forderung nicht ausreicht oder wenn Gläubiger und Schuldner es gemeinsam verlangen. Artikel 95 Absatz 3 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^52] bleibt vorbehalten.
 
-Mietzinsforderungen sowie die Pfändung durch andere Gläubiger sind
-gegenüber einem Schiffspfandgläubiger, der vor der Fälligkeit der
-Forderung Betreibung auf Verwertung des Schiffes angehoben hat,
-nicht wirksam.
-4 Den
+<sup>2</sup> Von mehreren Schiffen werden zuerst diejenigen gepfändet, die sich nicht auf der Fahrt befinden, in letzter Linie diejenigen, welche ausländische Gewässer befahren.
 
-Mietzinsforderungen sind Ansprüche des Eigentümers aus
-Charterverträgen gleichgestellt.41
-Art. 45
+#### b. Wirkungen
 
-c. Verjährung
+###### Art. 57
 
-Forderungen, für welche eine Schiffsverschreibung eingetragen ist,
-unterliegen keiner Verjährung.
-Art. 4642
+<sup>1</sup> Wird ein Schiff gepfändet, so ist der Schiffsbrief unverzüglich dem Betreibungsamte auszuhändigen und von diesem in Verwahrung zu nehmen. Schiffseigentümer und Schiffsführer sind verpflichtet, das Schiff dem Betreibungsamte auf die erste Aufforderung hin zur Verfügung zu stellen.
 
-d. Wertverminderungen
+<sup>2</sup> Der Schiffsführer hat während der Dauer der Pfändung die vom Betreibungsamt gegebenen Weisungen zu befolgen. Die Einnahmen aus den Verträgen über die Verwendung des Schiffes sind an das Betreibungsamt abzuliefern.[^53]
 
-Bei Wertverminderungen des Pfandes stehen dem Gläubiger die nämlichen Rechte zu, wie sie die Artikel 808 Absätze 1 und 2, 809 und 810
-Absatz 1 des Zivilgesetzbuches43 dem Grundpfandgläubiger einräumen.
-Art. 47
+<sup>3</sup> Ist der Schiffseigentümer zugleich Schiffsführer, so kann das Betreibungsamt ihn jederzeit durch eine Drittperson ersetzen.
 
-e. Pfandstelle
+<sup>4</sup> Das gepfändete Schiff wird in amtliche Verwahrung genommen, sofern die Gefahr besteht, dass es in das Ausland verbracht werde, es wäre denn, dass die betreibenden Gläubiger auf die amtliche Verwahrung schriftlich verzichten.
 
-Die Vorschriften der Artikel 813–815 des Zivilgesetzbuches44 über die
-Pfandstelle beim Grundpfand finden auf die Schiffsverschreibung entsprechende Anwendung.
-Art. 48
+<sup>5</sup> Aus den während der Dauer der Pfändung einkassierten Erträgnissen können den betreibenden Gläubigern Abschlagszahlungen geleistet werden.
 
-f. Befriedigung
+#### c. Frist zur <br>Stellung des Verwertungsbegehrens
 
-Die Rechte des Gläubigers auf Befriedigung aus dem Pfande beurteilen sich nach den Artikeln 816–819 des Zivilgesetzbuches45.
+###### Art. 58
 
-g. Versicherungssumme
+Ist ein Schiff gepfändet worden, so kann das Verwertungsbegehren frühestens einen Monat und spätestens ein Jahr nach der Pfändung gestellt werden. Nehmen mehrere Gläubiger an der Pfändung teil, so laufen diese Fristen vom Tage des letzten Pfändungsbegehrens.
 
-1 Eine fällig gewordene Versicherungssumme darf nur mit Zustim-
+### III. Betreibung auf Pfandverwertung
 
-Art. 49
+###### Art. 59
 
-41
-42
-43
-44
-45
+<sup>1</sup> In der Betreibung auf Pfandverwertung übt das Betreibungsamt von der Zustellung des Zahlungsbefehles an die Verwaltung aus, sofern nicht der Gläubiger ausdrücklich oder durch Nichtleistung des Kostenvorschusses darauf verzichtet. Während der Dauer der Verwaltung ist Artikel 57 anwendbar.
 
-16
+<sup>2</sup> Hat der Schuldner oder der Pfandeigentümer gegen den Zahlungsbefehl Rechtsvorschlag erhoben, so fordert das Betreibungsamt den Gläubiger auf, innerhalb 20 Tagen entweder direkt Klage auf Anerkennung der Forderung oder Feststellung des Pfandrechtes anzuheben oder ein Rechtsöffnungsbegehren zu stellen und, wenn dieses abgewiesen werden sollte, innerhalb 20 Tagen seit rechtskräftiger Abweisung den ordentlichen Prozess auf Feststellung der Forderung oder des Pfandrechts einzuleiten. Die Aufforderung erfolgt mit der Androhung, dass im Falle der Nichteinhaltung dieser Fristen die beim Betreibungsamte eingegangenen Erträgnisse dem Schuldner oder Pfandeigentümer ausgehändigt würden.
 
-mung aller aus dem Register ersichtlichen Pfandgläubiger an den
-Eigentümer des versicherten Schiffes ausbezahlt werden.
+<sup>3</sup> Die Verwertung kann frühestens einen Monat und spätestens ein Jahr von der Zustellung des Zahlungsbefehles an verlangt werden.
 
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-SR 210
-SR 210
-SR 210
+### IV. Konkurs
 
-747.11
+###### Art. 60
 
-Schiffsregister – BG
+<sup>1</sup> Ist über den Schiffseigentümer der Konkurs eröffnet worden, so hat er oder der Schiffsführer das Schiff unverzüglich an den von der Konkursverwaltung bezeichneten Ort zu bringen. Die hieraus erwachsenden Kosten werden aus der Masse ersetzt.
 
-2 Gegen angemessene Sicherstellung ist sie jedoch dem Eigentümer
+<sup>2</sup> Der Schiffsbrief ist unverzüglich der Konkursverwaltung auszuhändigen.
 
-zum Zwecke der Wiederherstellung des Unterpfandes herauszugeben.
-Art. 50
-h. Veräusserung
+### V. Versteigerung
 
-1 Wird das verschriebene Schiff veräussert, so bleibt die Haftung des
+###### Art. 61
 
-Schiffes und des Schuldners, wenn es nicht anders verabredet ist,
-unverändert.
-2 Hat aber der neue Eigentümer die Schuldpflicht für die Pfandforde-
+<sup>1</sup> Bei der Versteigerung eines Schiffes sind die Pfandschulden und die ausstehenden pfandversicherten Zinsen aus dem Steigerungserlöse bar zu bezahlen, auch wenn die Kapitalschuld nicht fällig ist.
 
-rung übernommen, so wird der frühere Schuldner frei, wenn der Gläubiger diesem gegenüber nicht binnen Jahresfrist schriftlich erklärt, ihn
-beibehalten zu wollen.
-3 Von der Übernahme der Schuld durch den Erwerber hat das Schiffs-
+<sup>2</sup> Die Kosten der Wegschaffung eines gestrandeten, manövrierunfähigen oder gesunkenen Schiffes, das die Behörden im öffentlichen Interesse haben wegschaffen müssen, werden im Falle der Zwangsvollstreckung des Schiffes aus dem Verwertungserlös wie die Kosten der Verwertung vorab gedeckt.[^54]
 
-registeramt dem Gläubiger unter Hinweis auf die vorstehende Bestimmung Kenntnis zu geben.
-4 Die Jahresfrist für die Erklärung des Gläubigers läuft von dieser Mit-
+# IV. Strafbestimmungen[^55]
 
-teilung an.
-Art. 51
-B. Gesetzliche
-Pfandrechte
+## A. Ordnungsbussen
 
-1 Der Anspruch auf Errichtung eines gesetzlichen Pfandrechtes besteht
+###### Art. 62[^56]
 
-1.
+Wer die in den Artikeln 7, 10, 18, 19 und 20 aufgestellte Anmeldepflicht verletzt, wird von der kantonalen Aufsichtsbehörde mit einer Ordnungsbusse von 10 bis 1000 Franken belegt.
 
-für die Forderung des Verkäufers an dem verkauften Schiffe;
+## B. Strafen
 
-2.
+### I. Verletzung der Rechte Dritter
 
-für die Forderung der Miterben und Gemeinder aus Teilung an
-den Schiffen, die der Gemeinschaft gehörten;
+###### Art. 63
 
-3.
+<sup>1</sup> Wer zur Aufnahme in das Schiffsregister ein Schiff anmeldet, das schon in einem in- oder ausländischen Register registriert ist und die Tatsache der Registrierung dem Schiffsregisterführer verschweigt,
 
-für die Forderungen aus Reparaturen eines Schiffes an dem reparierten Schiffe.
+wer im Ausland an einem Schiff, das in der Schweiz registriert ist, vertragliche Pfandrechte oder Nutzniessungen bestellt oder persönliche Rechte vormerken lässt, durch welche die Rechtsstellung der im schweizerischen Register eingetragenen Berechtigten beeinträchtigt wird,
 
-2 Die in diesem Artikel genannten gesetzlichen Pfandrechte bedürfen
+wird mit Gefängnis oder mit Busse bestraft.[^57]
 
-zu ihrer Gültigkeit der Eintragung in das Schiffsregister. Diese hat zu
-erfolgen in den Fällen der Ziffern 1 und 2 binnen drei Monaten nach
-der Übertragung des Eigentums, im Falle von Ziffer 3 binnen drei
-Monaten nach der Abnahme des reparierten Schiffes durch den
-Schiffseigentümer.
-3 Die Artikel 38–50 dieses Gesetzes finden auf die gesetzlichen Pfand-
+<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis auf 10 000 Franken.
 
-rechte entsprechende Anwendung.
-Art. 5246
-C. Gerichtsstand
+### II. Betreibungs- <br>und Konkursvergehen
 
-46
+###### Art. 64[^58]
 
-Klagen betreffend die Pfandrechte nach den Artikeln 38, 51 und 53bis
-an den in das Schiffsregister aufgenommenen Schiffen können bei
-dem am Ort des Schiffsregisters zuständigen Richter oder beim Richter am schweizerischen Wohnsitz des Beklagten angebracht werden.
+Der Schiffseigentümer oder Schiffsführer, der die ihm vom Betreibungs- oder Konkursamt oder von der Konkursverwaltung erteilten Weisungen nicht befolgt, insbesondere das Schiff nach gestelltem Verlangen nicht zur Verfügung hält, wird mit Gefängnis oder mit Busse bestraft.
 
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
+### III. Widerhandlungen in <br>Geschäfts-<br>betrieben, durch Beauftragte <br>u. dgl.
 
-17
+###### Art. 65[^59]
 
-747.11
+<sup>1</sup> Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer juristischen Person, Kollektiv- oder Kommanditgesellschaft oder Einzelfirma oder sonst in Ausübung geschäftlicher oder dienstlicher Verrichtungen für einen andern begangen, so finden die Strafbestimmungen auf diejenigen natürlichen Personen Anwendung, welche die Tat verübt haben.
 
-Schifffahrt
+<sup>2</sup> Der Geschäftsherr oder Arbeitgeber, Auftraggeber oder Vertretene, der von der Widerhandlung Kenntnis hat oder nachträglich Kenntnis erhält und, obgleich es ihm möglich wäre, es unterlässt, sie abzuwenden oder ihre Wirkungen aufzuheben, untersteht der gleichen Strafandrohung wie der Täter.
 
-Art. 53
-D. Ausschluss
-des Faustpfandund Retentionsrechtes
+<sup>3</sup> Ist die Widerhandlung darauf zurückzuführen, dass der Geschäftsherr oder Arbeitgeber, Auftraggeber oder Vertretene seine Aufsichts- oder Sorgfaltspflichten verletzte, so untersteht er der gleichen Strafandrohung wie der Täter, kann jedoch nur mit Busse bestraft werden.
 
-An einem in das Schiffsregister aufgenommenen Schiffe kann weder
-ein Faustpfandrecht bestellt noch ein Retentionsrecht geltend gemacht
-werden.
+<sup>4</sup> Ist der Geschäftsherr oder Arbeitgeber, Auftraggeber oder Vertretene eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, so finden die Absätze 2 und 3 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich leitenden Personen oder Liquidatoren Anwendung.
 
-IIbis: Die Privilegien an Binnenschiffen47
-Art. 53bis 48
-Voraussetzungen 1 Folgende Forderungen nebst Zinsen und Kosten des Verfahrens zur
-und Wirkungen
+### IV. Strafverfolgung
 
-Erlangung eines vollstreckbaren Titels geniessen an dem Schiff, seinen
-Bestandteilen und seiner Zugehör ein gesetzliches Pfandrecht ohne
-Eintragung im Schiffsregister (Privileg), das den vertraglichen Pfandrechten (Schiffsverschreibung) nach Artikel 38 und den gesetzlichen
-Pfandrechten nach Artikel 51 im Range vorgeht:
-1.
+###### Art. 65<sup>bis</sup>[^60]
 
-im Falle der Pfändung und Verarrestierung des Schiffes die
-Kosten der Instandhaltung seit Eintritt dieser Massnahmen und
-der für die Instandhaltung unerlässlichen Ausbesserungskosten;
+Die Kantone verfolgen und beurteilen die nach diesem Gesetz unter Strafe gestellten Handlungen.
 
-2.
+# V. Schluss- und Übergangsbestimmungen
 
-die Forderungen aus Arbeitsverträgen des Schiffsführers und
-der übrigen Mitglieder der Schiffsbesatzung, wobei die Forderungen auf Gehälter, Löhne oder Vergütungen nur bis zur Höhe des Betrages privilegiert sind, der einem Zeitraum von
-sechs Monaten entspricht;
+## A. Verordnungen des Bundesrates
 
-3.
+###### Art. 66
 
-die Forderungen aus Hilfeleistung oder Bergung sowie die
-Beiträge des Schiffes zur Havarie-Grosse;
+<sup>1</sup> Der Bundesrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Vorschriften, wie namentlich über die Einrichtung und Führung des Registers, die zu erhebenden Gebühren und die Pflicht der Schiffsregisterämter, den eidgenössischen Behörden die registrierten Schiffe zu melden.[^61]
 
-4.
+<sup>2</sup> Der Bundesrat bestimmt, unter welchen Voraussetzungen ein Rheinschiff die schweizerische Flagge führen darf. Er kann vorschreiben, dass Aktien- und Kommanditaktiengesellschaften, denen solche Schiffe gehören, nur Namensaktien ausgeben dürfen.[^62]
 
-die Ersatzforderungen des Gläubigers einer Schiffsverschreibung für seine Vorkehrungen zur Abwehr oder Beseitigung
-von Wertverminderungen des Pfandes gemäss den Artikeln
-808 Absatz 3 und 810 Absatz 2 des Zivilgesetzbuches49.
+## B. Anpassung an das neue Recht
 
-2 Forderungen, die entstehen, während ein Schiff durch eine andere
+###### Art. 67[^63]
 
-Person als den Eigentümer betrieben wird, geniessen gleichwohl ein
-gesetzliches Pfandrecht, es sei denn, das Schiff sei dem Eigentümer
-durch eine unerlaubte Handlung entzogen worden und der Gläubiger
-sei nicht in gutem Glauben gewesen. Die gesetzlichen Pfandrechte
-ohne Eintragung entstehen, gleichgültig ob das Schiff im In- oder
-Ausland oder überhaupt nicht in einem Schiffsregister eingetragen ist.
+<sup>1</sup> Der Eigentümer eines Rheinschiffes hat innerhalb eines Jahres seit Inkrafttreten der Änderung vom 4. Oktober 1985[^64] des vorliegenden Bundesgesetzes dem Schiffsregisteramt eine Bescheinigung beizubringen, dass die neuen Voraussetzungen nach Artikel 4 Absätze 2 und 3 für die Aufnahme eines Schiffes erfüllt sind. Das Schiffsregisteramt kann aus wichtigen Gründen die Frist um höchstens ein Jahr verlängern.
 
-47
-48
-49
+<sup>2</sup> Wird die Bescheinigung nicht fristgemäss beigebracht, so ist das Schiff nach Artikel 19 im Schiffsregister zu streichen.
 
-18
+<sup>3</sup> Schiffe, die beim Inkrafttreten der Änderung vom 4. Oktober 1985 des vorliegenden Bundesgesetzes bereits im Schiffsregister eingetragen sind und lediglich die neue Mindestgrösse nicht haben, können eingetragen bleiben.
 
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-SR 210
+## C. Inkrafttreten
 
-Schiffsregister – BG
-
-747.11
-
-3 Der Rang der gesetzlichen Pfandrechte ohne Eintragung bestimmt
-
-sich nach der Reihenfolge ihrer Aufzählung in Absatz 1 hievor. Der
-Rang zwischen den in Absatz 1 Ziffer 3 genannten Forderungen bestimmt sich jedoch in umgekehrter Reihenfolge der Zeitpunkte, zu denen sie entstanden sind. Reicht der zu verteilende Erlös nicht aus, so
-wird er unter die gleichrangigen Gläubiger nach dem Verhältnis ihrer
-Forderungen aufgeteilt.
-4 Die gesetzlichen Pfandrechte ohne Eintragung erlöschen mit der Til-
-
-gung der sichergestellten Forderung, mit der Zwangsverwertung des
-Schiffes sowie mit Ablauf eines Jahres seit dem Tage, an dem die
-sichergestellte Forderung fällig geworden ist, und bei Forderungen aus
-Hilfeleistung oder Bergung mit Ablauf eines Jahres seit dem Tage, an
-dem diese Massnahmen abgeschlossen sind, sofern der Gläubiger
-innerhalb dieser Fristen sein Pfandrecht nicht durch Klage, Betreibung
-auf Pfandverwertung oder Eingabe im Konkurs geltend gemacht hat
-oder ihm ein Arrest bewilligt worden ist.
-
-III. Zwangsvollstreckung
-Art. 54
-A. Anwendbares
-Recht
-
-1 Die Zwangsvollstreckung in registrierte Schiffe richtet sich nach den
-
-Regeln über die Vollstreckung in Grundstücke, sofern nicht in diesem
-Gesetze oder in der Vollziehungsverordnung etwas anderes bestimmt
-wird. Die Obliegenheiten des Grundbuchamtes werden durch das
-Schiffsregisteramt ausgeübt.
-2 Die
-
-Schiffsverschreibung wird im Vollstreckungsverfahren der
-Grundpfandverschreibung gleichgestellt.
-
-3 Ist das mit einem vertraglichen oder gesetzlichen Pfandrecht belas-
-
-tete Schiff nicht in einem schweizerischen Schiffsregister eingetragen,
-so kann der Gläubiger gegen einen in der Schweiz wohnhaften
-Schuldner je nach seiner Person die Betreibung auf Pfändung oder auf
-Konkurs anheben oder das Schiff, trotz der pfandrechtlichen Deckung,
-mit Arrest belegen lassen, selbst wenn der Schuldner in der Schweiz
-wohnt. Auf das Verfahren finden die Artikel 54 Absätze 1 und 2 und
-57–61 entsprechende Anwendung.50
-
-50
-
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-
-19
-
-747.11
-
-Schifffahrt
-
-Art. 5551
-B. Besondere
-Bestimmungen
-I. Zuständigkeit
-
-1 Die Betreibung auf Pfandverwertung ist bei dem am Ort des Schiffs-
-
-registers, in dem das Schiff in der Schweiz eingetragen ist, zuständigen
-Betreibungsamt anzuheben und von diesem zu leiten, auch wenn sich
-das Schiff nicht in dessen Betreibungskreis befindet.
-2 Ebenso haben Pfändung, Verwaltung und Verwertung des Schiffes
-
-durch dasselbe Betreibungsamt zu erfolgen.
-Art. 56
-II. Betreibung
-auf Pfändung
-a. Reihenfolge
-
-1 Ist
-
-eine Betreibung auf Pfändung angehoben worden, so werden
-Schiffe nur gepfändet, wenn das übrige bewegliche und unbewegliche
-Vermögen des Schuldners zur Deckung der Forderung nicht ausreicht
-oder wenn Gläubiger und Schuldner es gemeinsam verlangen. Artikel
-95 Absatz 3 des Schuldbetreibungs- und Konkursgesetzes vom
-11. April 188952 bleibt vorbehalten.
-
-2 Von mehreren Schiffen werden zuerst diejenigen gepfändet, die sich
-
-nicht auf der Fahrt befinden, in letzter Linie diejenigen, welche ausländische Gewässer befahren.
-Art. 57
-b. Wirkungen
-
-1 Wird ein Schiff gepfändet, so ist der Schiffsbrief unverzüglich dem
-
-Betreibungsamte auszuhändigen und von diesem in Verwahrung zu
-nehmen. Schiffseigentümer und Schiffsführer sind verpflichtet, das
-Schiff dem Betreibungsamte auf die erste Aufforderung hin zur Verfügung zu stellen.
-2 Der
-
-Schiffsführer hat während der Dauer der Pfändung die vom
-Betreibungsamt gegebenen Weisungen zu befolgen. Die Einnahmen
-aus den Verträgen über die Verwendung des Schiffes sind an das
-Betreibungsamt abzuliefern.53
-
-3 Ist der Schiffseigentümer zugleich Schiffsführer, so kann das Betrei-
-
-bungsamt ihn jederzeit durch eine Drittperson ersetzen.
-4 Das
-
-gepfändete Schiff wird in amtliche Verwahrung genommen,
-sofern die Gefahr besteht, dass es in das Ausland verbracht werde, es
-wäre denn, dass die betreibenden Gläubiger auf die amtliche Verwahrung schriftlich verzichten.
-
-5 Aus den während der Dauer der Pfändung einkassierten Erträgnissen
-
-können den betreibenden Gläubigern Abschlagszahlungen geleistet
-werden.
-51
-52
-53
-
-20
-
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-SR 281.1
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-
-Schiffsregister – BG
-
-747.11
-
-Art. 58
-c. Frist zur
-Stellung des
-Verwertungsbegehrens
-
-Ist ein Schiff gepfändet worden, so kann das Verwertungsbegehren
-frühestens einen Monat und spätestens ein Jahr nach der Pfändung
-gestellt werden. Nehmen mehrere Gläubiger an der Pfändung teil, so
-laufen diese Fristen vom Tage des letzten Pfändungsbegehrens.
-Art. 59
-
-1 In der Betreibung auf Pfandverwertung übt das Betreibungsamt von
-III. Betreibung
-auf Pfandverwerder Zustellung des Zahlungsbefehles an die Verwaltung aus, sofern
-tung
-
-nicht der Gläubiger ausdrücklich oder durch Nichtleistung des Kostenvorschusses darauf verzichtet. Während der Dauer der Verwaltung ist
-Artikel 57 anwendbar.
-
-2 Hat der Schuldner oder der Pfandeigentümer gegen den Zahlungs-
-
-befehl Rechtsvorschlag erhoben, so fordert das Betreibungsamt den
-Gläubiger auf, innerhalb 20 Tagen entweder direkt Klage auf Anerkennung der Forderung oder Feststellung des Pfandrechtes anzuheben
-oder ein Rechtsöffnungsbegehren zu stellen und, wenn dieses abgewiesen werden sollte, innerhalb 20 Tagen seit rechtskräftiger Abweisung den ordentlichen Prozess auf Feststellung der Forderung oder des
-Pfandrechts einzuleiten. Die Aufforderung erfolgt mit der Androhung,
-dass im Falle der Nichteinhaltung dieser Fristen die beim Betreibungsamte eingegangenen Erträgnisse dem Schuldner oder Pfandeigentümer
-ausgehändigt würden.
-3 Die Verwertung kann frühestens einen Monat und spätestens ein Jahr
-
-von der Zustellung des Zahlungsbefehles an verlangt werden.
-Art. 60
-IV. Konkurs
-
-1 Ist über den Schiffseigentümer der Konkurs eröffnet worden, so hat
-
-er oder der Schiffsführer das Schiff unverzüglich an den von der
-Konkursverwaltung bezeichneten Ort zu bringen. Die hieraus erwachsenden Kosten werden aus der Masse ersetzt.
-2 Der Schiffsbrief ist unverzüglich der Konkursverwaltung auszuhän-
-
-digen.
-Art. 61
-V. Versteigerung 1 Bei der Versteigerung eines Schiffes sind die Pfandschulden und die
-
-ausstehenden pfandversicherten Zinsen aus dem Steigerungserlöse bar
-zu bezahlen, auch wenn die Kapitalschuld nicht fällig ist.
-2 Die Kosten der Wegschaffung eines gestrandeten, manövrierunfähi-
-
-gen oder gesunkenen Schiffes, das die Behörden im öffentlichen
-Interesse haben wegschaffen müssen, werden im Falle der Zwangs-
-
-21
-
-747.11
-
-Schifffahrt
-
-vollstreckung des Schiffes aus dem Verwertungserlös wie die Kosten
-der Verwertung vorab gedeckt.54
-
-IV. Strafbestimmungen55
-Art. 6256
-A. Ordnungsbussen
-
-Wer die in den Artikeln 7, 10, 18, 19 und 20 aufgestellte Anmeldepflicht verletzt, wird von der kantonalen Aufsichtsbehörde mit einer
-Ordnungsbusse von 10 bis 1000 Franken belegt.
-Art. 63
-
-B. Strafen
-I. Verletzung der
-Rechte Dritter
-
-1 Wer zur Aufnahme in das Schiffsregister ein Schiff anmeldet, das
-
-schon in einem in- oder ausländischen Register registriert ist und die
-Tatsache der Registrierung dem Schiffsregisterführer verschweigt,
-wer im Ausland an einem Schiff, das in der Schweiz registriert ist,
-vertragliche Pfandrechte oder Nutzniessungen bestellt oder persönliche
-Rechte vormerken lässt, durch welche die Rechtsstellung der im schweizerischen Register eingetragenen Berechtigten beeinträchtigt wird,
-wird mit Gefängnis oder mit Busse bestraft.57
-2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis auf 10 000
-
-Franken.
-Art. 6458
-II. Betreibungsund Konkursvergehen
-
-54
-55
-
-56
-57
-58
-
-22
-
-Der Schiffseigentümer oder Schiffsführer, der die ihm vom Betreibungs- oder Konkursamt oder von der Konkursverwaltung erteilten
-Weisungen nicht befolgt, insbesondere das Schiff nach gestelltem
-Verlangen nicht zur Verfügung hält, wird mit Gefängnis oder mit
-Busse bestraft.
-
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung der Sätze 2 und 3 gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit
-1. Febr. 1972 (AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-
-Schiffsregister – BG
-
-747.11
-
-Art. 6559
-III. Widerhandlungen in
-Geschäftsbetrieben, durch
-Beauftragte
-u. dgl.
-
-1 Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer
-
-juristischen Person, Kollektiv- oder Kommanditgesellschaft oder Einzelfirma oder sonst in Ausübung geschäftlicher oder dienstlicher Verrichtungen für einen andern begangen, so finden die Strafbestimmungen auf diejenigen natürlichen Personen Anwendung, welche die Tat
-verübt haben.
-2 Der Geschäftsherr oder Arbeitgeber, Auftraggeber oder Vertretene,
-
-der von der Widerhandlung Kenntnis hat oder nachträglich Kenntnis
-erhält und, obgleich es ihm möglich wäre, es unterlässt, sie abzuwenden oder ihre Wirkungen aufzuheben, untersteht der gleichen Strafandrohung wie der Täter.
-3 Ist die Widerhandlung darauf zurückzuführen, dass der Geschäftsherr
-
-oder Arbeitgeber, Auftraggeber oder Vertretene seine Aufsichts- oder
-Sorgfaltspflichten verletzte, so untersteht er der gleichen Strafandrohung wie der Täter, kann jedoch nur mit Busse bestraft werden.
-4 Ist der Geschäftsherr oder Arbeitgeber, Auftraggeber oder Vertretene
-
-eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, so
-finden die Absätze 2 und 3 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich leitenden Personen
-oder Liquidatoren Anwendung.
-Art. 65bis 60
-IV. Strafverfolgung
-
-Die Kantone verfolgen und beurteilen die nach diesem Gesetz unter
-Strafe gestellten Handlungen.
-
-V. Schluss- und Übergangsbestimmungen
-Art. 66
-A. Verordnungen des
-Bundesrates
-
-59
-60
-61
-
-1 Der Bundesrat erlässt die zur Ausführung dieses Gesetzes erforder-
-
-lichen Vorschriften, wie namentlich über die Einrichtung und Führung
-des Registers, die zu erhebenden Gebühren und die Pflicht der Schiffsregisterämter, den eidgenössischen Behörden die registrierten Schiffe
-zu melden.61
-
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972
-(AS 1972 345 355; BBl 1970 II 1236).
-
-23
-
-747.11
-
-Schifffahrt
-
-2 Der Bundesrat bestimmt, unter welchen Voraussetzungen ein Rhein-
-
-schiff die schweizerische Flagge führen darf. Er kann vorschreiben,
-dass Aktien- und Kommanditaktiengesellschaften, denen solche Schiffe gehören, nur Namensaktien ausgeben dürfen.62
-Art. 6763
-B. Anpassung an
-das neue Recht
-
-1 Der Eigentümer eines Rheinschiffes hat innerhalb eines Jahres seit
-
-Inkrafttreten der Änderung vom 4. Oktober 198564 des vorliegenden
-Bundesgesetzes dem Schiffsregisteramt eine Bescheinigung beizubringen, dass die neuen Voraussetzungen nach Artikel 4 Absätze 2 und
-3 für die Aufnahme eines Schiffes erfüllt sind. Das Schiffsregisteramt
-kann aus wichtigen Gründen die Frist um höchstens ein Jahr verlängern.
-2 Wird
-
-die Bescheinigung nicht fristgemäss beigebracht, so ist das
-Schiff nach Artikel 19 im Schiffsregister zu streichen.
-
-3 Schiffe, die beim Inkrafttreten der Änderung vom 4. Oktober 1985
-
-des vorliegenden Bundesgesetzes bereits im Schiffsregister eingetragen sind und lediglich die neue Mindestgrösse nicht haben, können
-eingetragen bleiben.
-Art. 68
-C. Inkrafttreten
+###### Art. 68
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 1. April 192465
 
-62
+Datum des Inkrafttretens: 1. April 1924[^65]
 
-63
-64
-65
-
-24
-
-Aufgehoben durch Art. 63 des BG vom 3. Okt. 1975 über die Binnenschifffahrt
-(SR 747.201). Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit
-15. Juli 1986 (AS 1986 1130 1134; BBl 1984 II 1453).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
-Diese Änderung ist am 15. Juli 1986 in Kraft getreten (AS 1986 1130 1134).
-BRB vom 24. März 1924 (AS 40 81).
+[^1]: [BS 1 3]
+[^2]: BBl 1922 III 1025
+[^3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^4]: SR 0.747.224.101
+[^5]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^6]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^7]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^8]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1985 (AS 1986 1130; BBl 1984 II 1453). Aufgehoben durch Anhang Ziff. 79 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^9]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^10]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^11]: SR 742.211
+[^12]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^13]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^14]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^15]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^16]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^17]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^18]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^19]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^20]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^21]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^22]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^23]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^24]: Nummerierung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^25]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^26]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^27]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^28]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^29]: Letzter Satz eingefügt durch Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^30]: Letzter Satz eingefügt durch Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^31]: Letzter Satz eingefügt durch Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^32]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^33]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^34]: Fassung gemäss Anhang Ziff. 20 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^35]: SR 210
+[^36]: SR 220
+[^37]: SR 210
+[^38]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^39]: SR 210
+[^40]: Aufgehoben durch Anhang 1 Ziff. II 22 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^41]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^42]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^43]: SR 210
+[^44]: SR 210
+[^45]: SR 210
+[^46]: Aufgehoben durch Anhang 1 Ziff. II 22 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^47]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^48]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^49]: SR 210
+[^50]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^51]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^52]: SR 281.1
+[^53]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^54]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^55]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+[^56]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^57]: Fassung der Sätze 2 und 3 gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^58]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^59]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^60]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^61]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1971, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^62]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^63]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986 (AS 1986 1130; BBl 1984 II 1453).
+[^64]: Diese Änderung ist am 15. Juli 1986 in Kraft getreten (AS 1986 1130 1134).
+[^65]: BRB vom 24. März 1924 (AS 40 62).
