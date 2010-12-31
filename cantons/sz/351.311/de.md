@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "351.311"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die Heimarbeit (Heimarbeitsgesetz)"
 lang: "de"
-version: "1992-06-16"
-source: "https://www.lexfind.ch/tolv/83581/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16922"
 format: "pdf-layout"
 ---
@@ -45,17 +45,19 @@ Gegen Verfügungen der Vollzugsbehörde kann nach den Vorschriften der Verordnun
 
 Für Bewilligungen nach Art. 7 Abs. 1 des Heimarbeitsgesetzes wird vom Arbeitgeber eine Gebühr von Fr. 20.- bis Fr. 200.- erhoben.
 
-###### § 5 Strafverfolgung
+###### § 5[^5] Strafverfolgung
 
-Widerhandlungen im Sinne der Strafbestimmungen des Heimarbeitsgesetzes werden nach den Vorschriften der Strafprozessordnung verfolgt.
+Widerhandlungen im Sinne der Strafbestimmungen des Heimarbeitsgesetzes werden nach den Vorschriften der Schweizerischen Strafprozessordnung verfolgt.
 
 ###### § 6
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Oktober 1983 in Kraft.
+<sup>2</sup> Sie tritt am 1. Oktober 1983 in Kraft.[^6]
 
-[^1]: GS 17-432 mit Änderung vom 16. Juni 1992 (GS 18-242).
+[^1]: GS 17-432 mit Änderungen vom 16. Juni 1992 (GS 18-242) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131q).
 [^2]: SR 822.31.
 [^3]: SR 822.311.
 [^4]: Abs. 2 in der Fassung vom 16. Juni 1992.
+[^5]: Fassung vom 7. Dezember 2010.
+[^6]: Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
