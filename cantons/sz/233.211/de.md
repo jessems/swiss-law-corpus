@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "233.211"
 title: "Vollzugsverordnung zur Kantonalen Ordnungsbussenverordnung"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/85963/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17487"
 format: "pdf-layout"
 ---
@@ -33,11 +33,11 @@ beschliesst:
 
 <sup>3</sup> Die zuständigen Ämter bezeichnen die einzelnen Funktionäre, welche zur Bussenerhebung befugt sind und statten sie mit amtlichen Ausweisen aus.
 
-###### § 2 Sicherstellung
+###### § 2[^4] Sicherstellung
 
 <sup>1</sup> Kann die fehlbare Person, die über keinen schweizerischen Wohnsitz verfügt, die Ordnungsbusse nicht sofort bezahlen, hat sie für deren Entrichtung eine angemessene Sicherheit zu leisten.
 
-<sup>2</sup> Lehnt sie das Ordnungsbussenverfahren ab, bezieht das Kontrollorgan nach den Bestimmungen der Strafprozessordnung eine Sicherheitsleistung für die Durchführung des ordentlichen Verfahrens.
+<sup>2</sup> Lehnt sie das Ordnungsbussenverfahren ab, stellt das Kontrollorgan nach den Bestimmungen der Schweizerischen Strafprozessordnung[^5] Gegenstände oder Vermögenswerte von ihr oder einer Drittperson für die Durchführung des ordentlichen Verfahrens vorläufig sicher.
 
 ###### § 3 Ordnungsbusse und ordentliches Verfahren
 
@@ -55,11 +55,13 @@ Die durch die Kontrollorgane erhobenen Ordnungsbussen fallen in die Staatskasse.
 
 ###### § 6 Inkraftsetzung
 
-<sup>1</sup> Diese Vollzugsverordnung tritt am 1. September 2009[^4] in Kraft.
+<sup>1</sup> Diese Vollzugsverordnung tritt am 1. September 2009[^6] in Kraft.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-74.
+[^1]: GS 22-74 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131m).
 [^2]: SRSZ 100.000.
 [^3]: SRSZ 233.210.
-[^4]: Abl 2009 1987.
+[^4]: Abs. 2 in der Fassung vom 7. Dezember 2010.
+[^5]: SR 312.
+[^6]: Abl 2009 1987. Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
