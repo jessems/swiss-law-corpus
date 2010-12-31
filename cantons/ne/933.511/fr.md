@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.511"
 title: "Règlement concernant les loteries et le commerce professionnel des valeurs à lots"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61444/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11612"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les loteries
 et le commerce professionnel des valeurs à lots
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les loteries et les paris professionnels, du 8 juin 19231);
@@ -61,7 +62,9 @@ dépendre l'acquisition ou le montant des prix principalement du hasard ou
 de circonstances inconnues au participant;
 3. l'installation et l'exploitation d'appareils de vente ou de jeu qui ne distribuent
 ni argent ni objet en tenant lieu, si l'acquisition, la nature ou la valeur du prix
-FO 2002 No 61
+o
+
+FO 2002 N 61
 1)
 RS 935.51
 2)
@@ -91,7 +94,6 @@ l'émission et le tirage des billets, ainsi que la délivrance des lots, sont en
 corrélation directe avec la réunion récréative: tombolas, jeux de lotos et
 autres jeux semblables;
 b) les loteries visant un but d'utilité publique ou de bienfaisance.
-
 2
 
 A titre exceptionnel, le Département de l'économie (ci-après: le département)
@@ -205,16 +207,14 @@ Conseil communal.
 Les demandes d'autorisation de loteries doivent comporter le plan de la loterie
 et fournir à l'autorité tous les renseignements qui lui sont nécessaires pour se
 prononcer en connaissance de cause (cf. art. 14 du présent règlement).
+Limitation
 
 3
 
 933.511
-Limitation
-
 Art. 13 Toute personne qui a été autorisée à organiser une loterie d'utilité
 publique ou de bienfaisance ne peut obtenir une nouvelle autorisation s'il ne
 s'est pas écoulé un délai d'un an depuis le tirage de la dernière.
-
 Conditions
 
 Art. 14 1Les autorisations d'organiser et d'exploiter des loteries sont délivrées
@@ -364,10 +364,10 @@ CHAPITRE III
 Voies de recours
 Voies de recours
 
-Art. 25 Les décisions du Conseil communal ou du SCP peuvent faire l'objet
-d'un recours au département, puis au Tribunal administratif, conformément aux
+Art. 255) Les décisions du Conseil communal ou du SCP peuvent faire l'objet
+d'un recours au département, puis au Tribunal cantonal, conformément aux
 dispositions de la loi sur la procédure et la juridiction administratives (LPJA),
-du 22 juin 19795).
+du 22 juin 19796).
 
 CHAPITRE IV
 Dispositions pénales
@@ -393,13 +393,17 @@ Art. 28 Le département est chargé de l'exécution du présent règlement.
 Abrogation
 
 Art. 29 Le règlement concernant les loteries et le commerce professionnel
-des valeurs à lots, du 17 décembre 19546), est abrogé.
+des valeurs à lots, du 17 décembre 19547), est abrogé.
 
 5)
 6)
+7)
 
 6
 
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011
 RSN 152.130
 RLN II 552
 
