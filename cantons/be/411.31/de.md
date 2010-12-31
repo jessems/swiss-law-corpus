@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118352/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/118362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -33,9 +33,9 @@ die Einwohnergemeinden des Amtsbezirks Aarberg (ohne Meikirch und Rapperswil)
 
 b
 
-vom Amtsbezirk Büren die Einwohnergemeinden Arch, Büetigen, Büren an der Aare, Busswil bei
-Büren, Diessbach bei Büren, Dotzigen, Leuzigen, Meienried, Oberwil bei Büren, Rüti bei Büren
-und Wengi
+vom Amtsbezirk Büren die Einwohnergemeinden Arch, Büetigen, Büren an der Aare, Diessbach
+bei Büren, Dotzigen, Leuzigen, Meienried, Oberwil bei Büren, Rüti bei Büren und Wengi
+[Fassung vom 25. 11. 2010]
 
 c
 
@@ -385,3 +385,5 @@ BAG 08–104, in Kraft am 1. 1. 2010
 BAG 09–27, in Kraft am 1. 1. 2010
 11.8.2009 GRB
 BAG 09–79, in Kraft am 1. 1. 2010
+25.11.2010 GRB
+BAG 10–112, in Kraft am 1. 1. 2011

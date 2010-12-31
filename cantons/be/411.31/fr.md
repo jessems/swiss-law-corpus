@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118352/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/118362/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -32,9 +32,9 @@ les communes du district d'Aarberg (sans Meikirch et Rapperswil);
 
 b
 
-les communes d'Arch, de Büetigen, de Büren an der Aare, de Busswil bei Büren, de Diessbach
-bei Büren, de Dotzigen, de Leuzigen, de Meienried, d'Oberwil bei Büren, de Rüti bei Büren et de
-Wengi, du district de Büren;
+les communes d'Arch, de Büetigen, de Büren an der Aare, de Diessbach bei Büren, de Dotzigen,
+de Leuzigen, de Meienried, d'Oberwil bei Büren, de Rüti bei Büren et de Wengi, du district de
+Büren; [Teneur du 25. 11. 2010]
 
 c
 
@@ -378,7 +378,7 @@ d'alpage d'Erlenbach et de Hintereggen (Oberwil i.S.); en vigueur dès le 1. 1. 
 25.11.2004 AGC
 ROB 04–101 (ch. 6); AGC concernant la transformation de la commune mixte de Guggisberg en une
 commune municipale et une commune bourgeoise autonomes, la suppression de la commune bourgeoise
-de Kehrsatz et de la corporation d’alpage d’Oey, la transformation de la paroisse générale catholique
+de Kehrsatz et de la corporation d'alpage d'Oey, la transformation de la paroisse générale catholique
 romaine de Bienne en une paroisse catholique romaine de Bienne et environs ainsi que la suppression
 des paroisses catholiques romaines de Sainte-Marie, de Saint-Nicolas et de Christ-Roi à Bienne; en
 vigueur dès le 1. 1. 2005
@@ -392,3 +392,6 @@ en une commune municipale du nom de Jegenstorf; en vigueur dès le 1. 1. 2010
 11.8.2009 AGC
 ROB 09–79 (ch. 3); AGC concernant la fusion des communes municipales de Tüscherz-Alfermée et de
 Twann en une commune municipale du nom de Twann-Tüscherz; en vigueur dès le 1. 1. 2010
+25.11.2010 AGC
+ROB 10–112 (ch. 4); AGC concernant la fusion des communes municipales de Busswil et de Lyss en une
+commune municipale du nom de Lyss; en vigueur dès le 1. 1. 2011
