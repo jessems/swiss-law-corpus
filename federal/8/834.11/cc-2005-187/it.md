@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ indennità di perdita di guadagno
 834.11
 
 (OIPG)
-del 24 novembre 2004 (Stato 1° gennaio 2010)
+del 24 novembre 2004 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -815,54 +815,54 @@ Capitolo 3: Disposizioni comuni
 Art. 3616
 
 Contributi
-(art. 19a LIPG)
+(art. 27 LIPG)
 
-1 I contributi ammontano allo 0,3 per cento del reddito dell’attività lucrativa. Nei
+1 I contributi ammontano allo 0,5 per cento del reddito dell’attività lucrativa. Nei
 
-limiti della tavola scalare di cui agli articoli 16 e 21 OAVS17, i contributi sono
-calcolati come segue:
+limiti della tavola scalare di cui agli articoli 16 e 21 OAVS, i contributi sono calcolati come segue:
 Reddito annuo dell’attività lucrativa
 di almeno fr.
 
 ma inferiore a fr.
 
-9 200
-16 000
-20 300
-22 600
-24 900
-27 200
-29 500
+9 300
+16 900
+21 200
+23 500
+25 800
+28 100
+30 400
+32 700
 
-16 000
-20 300
-22 600
-24 900
-27 200
-29 500
-31 800
+16 900
+21 200
+23 500
+25 800
+28 100
+30 400
+32 700
+35 000
 
 15
 16
-17
 
 12
 
-Tasso di contributo in percentuale
-del reddito
+Tasso di contributo in percentuale del reddito
+dell’attività lucrativa
 
-0,162
-0,165
-0,169
-0,173
-0,177
-0,181
-0,188
+0,269
+0,276
+0,282
+0,288
+0,295
+0,301
+0,314
+0,327
 
 RS 831.10
-Nuovo testo giusta il n. I dell'O del 26 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4727).
-RS 831.101
+Nuovo testo giusta il n. I dell'O del 24 set. 2010, vigore dal 1° gen. 2011 fino
+al 31 dic. 2015 (RU 2010 4589).
 
 834.11
 
@@ -873,45 +873,42 @@ di almeno fr.
 
 ma inferiore a fr.
 
-31 800
-34 100
-36 400
-38 700
-41 000
-43 300
-45 600
-47 900
-50 200
-52 500
+35 000
+37 300
+39 600
+41 900
+44 200
+46 500
+48 800
+51 100
+53 400
 
-34 100
-36 400
-38 700
-41 000
-43 300
-45 600
-47 900
-50 200
-52 500
-54 800
+37 300
+39 600
+41 900
+44 200
+46 500
+48 800
+51 100
+53 400
+55 700
 
-Tasso di contributo in percentuale
-del reddito
+Tasso di contributo in percentuale del reddito
+dell’attività lucrativa
 
-0,196
-0,204
-0,212
-0,219
-0,227
-0,238
-0,250
-0,262
-0,273
-0,285
+0,340
+0,353
+0,365
+0,378
+0,397
+0,417
+0,436
+0,455
+0,474
 
 2 Le persone che non esercitano un’attività lucrativa versano un contributo minimo
 
-compreso tra i 14 e i 300 franchi l’anno. Gli articoli 28–30 OAVS si applicano per
+compreso tra i 23 e i 500 franchi l’anno. Gli articoli 28–30 OAVS si applicano per
 analogia.
 Art. 37
 
@@ -929,7 +926,7 @@ ta di guadagno e per l’assicurazione contro la disoccupazione prelevati sull�
 direttamente assieme al rimborso dell’indennità o attraverso un accredito ad hoc.
 3 I contributi per gli assegni familiari nell’agricoltura versati dal datore di lavoro
 
-sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF18. La cassa
+sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF17. La cassa
 di compensazione addebita il montante corrispondente al conto dei contributi prelevati in virtù della LAF.
 4 La cassa di compensazione deduce dalle indennità che versa o direttamente a
 lavoratori salariati oppure a datori di lavoro non soggetti all’obbligo di versare
@@ -942,10 +939,10 @@ persona assicurata come reddito da attività lucrativa.
 tori salariati.
 6
 
-L’articolo 34d OAVS19 concernente il salario di poco conto non è applicabile.20
+L’articolo 34d OAVS18 concernente il salario di poco conto non è applicabile.19
 
+17
 18
-19
 
 RS 836.1
 RS 831.101
@@ -966,7 +963,7 @@ e per le persone che non esercitano un’attività lucrativa
 l’assicurazione per l’invalidità e per l’indennità di perdita di guadagno applicando la
 stessa aliquota valida per i lavoratori salariati. Inscrive l’indennità soggetta a contributi sul conto individuale della persona assicurata come reddito da attività lucrativa.
 2 Sull’assegno per spese di custodia non sono prelevati contributi.
-3 L’articolo 19 OAVS21 concernente le rimunerazioni di poco momento provenienti
+3 L’articolo 19 OAVS20 concernente le rimunerazioni di poco momento provenienti
 da attività accessorie non è applicabile.
 
 Art. 39
@@ -982,7 +979,7 @@ Crediti per restituzione di rendite irrecuperabili
 (art. 20 LIPG)
 
 Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 79bis
-OAVS22.
+OAVS21.
 Art. 41
 
 Copertura delle spese di amministrazione
@@ -1002,12 +999,12 @@ Disposizioni applicabili
 
 Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili per
 analogia le disposizioni del capo quarto come pure degli articoli 34–43, 200–203,
-205–211, 212bis e 213 OAVS23.
+205–211, 212bis e 213 OAVS22.
 
+19
 20
 21
 22
-23
 
 14
 
@@ -1041,47 +1038,20 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 24 dicembre 195924 sulle indennità per perdita di guadagno
+ordinanza del 24 dicembre 195923 sulle indennità per perdita di guadagno
 (OIPG)
 
 2.
 
-ordinanza del 31 luglio 197225 sulle indennità per perdita di guadagno ai
+ordinanza del 31 luglio 197224 sulle indennità per perdita di guadagno ai
 partecipanti ai corsi per monitori di «Gioventù e Sport»
 
 Art. 45
 
 Modifica del diritto vigente
 
-Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 27 giugno 199526 sull’assicurazione malattie
-Art. 110
-…
-2. Ordinanza del 20 dicembre 198227 sull’assicurazione contro gli infortuni
-Art. 7 cpv. 1 lett. b
-…
-Art. 115 cpv. 1 lett. d
-…
-
-24
-
-25
-26
-27
-
-[RU 1959 2240, 1964 332, 1969 324, 1973 2056 2153, 1976 63, 1981 1020 art. 5,
-1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 app. 3 n. 9, 1999 1854,
-2002 723 all. 2 n. 8 3350 3942, 2003 5215 n. II, 2004 4377]
-[RU 1972 1954]
-RS 832.102. La modifica qui appresso è inserita nell’O menzionata.
-RS 832.202. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-15
-
-834.11
+…25
 Art. 46
-
-Indennità per perdita di guadagno
 
 Disposizione transitoria
 
@@ -1094,4 +1064,21 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2005.
 
+23
+
+24
+25
+
+[RU 1959 2240, 1964 332, 1969 324, 1973 2056 2153, 1976 63, 1981 1020 art. 5,
+1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 app. 3 n. 9, 1999 1854,
+2002 723 all. 2 n. 8 3350 3942, 2003 5215 n. II, 2004 4377]
+[RU 1972 1954]
+Le modifiche possono essere consultate alla RU 2005 1251.
+
+15
+
+834.11
+
 16
+
+Indennità per perdita di guadagno

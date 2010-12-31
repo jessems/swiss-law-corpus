@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Erwerbsersatzverordnung vom 24. November 2004 (EOV)"
 short: "EOV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Erwerbsersatzgesetz
 834.11
 
 (EOV)
-vom 24. November 2004 (Stand am 1. Januar 2010)
+vom 24. November 2004 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -139,8 +139,7 @@ in einem unbefristeten oder mindestens für ein Jahr eingegangenen Arbeitsverhä
 b.
 
 ihre Arbeit infolge Krankheit, Unfall, Arbeitslosigkeit, Dienst, Mutterschaft,
-oder aus anderen von ihnen nicht verschuldeten Gründen unterbrochen
-haben.
+oder aus anderen von ihnen nicht verschuldeten Gründen unterbrochen haben.
 
 2 Das pro Tag erzielte vordienstliche Durchschnittseinkommen wird wie folgt er-
 
@@ -157,8 +156,7 @@ Verordnung
 
 a.
 
-Für im Stundenlohn Beschäftigte wird der letzte vor dem Dienstantritt
-erzielte Stundenlohn mit den in der letzten normalen Arbeitswoche vor dem
+Für im Stundenlohn Beschäftigte wird der letzte vor dem Dienstantritt erzielte Stundenlohn mit den in der letzten normalen Arbeitswoche vor dem
 Einrücken geleisteten Arbeitsstunden vervielfacht und anschliessend durch
 sieben geteilt.
 
@@ -445,8 +443,7 @@ für AHV-beitragspflichtige Personen: die Ausgleichskasse, die vor dem Einrücke
 
 b.
 
-für Personen mit Wohnsitz in der Schweiz, die der Beitragspflicht nicht
-unterstellt sind: die kantonale Ausgleichskasse ihres Wohnsitzkantons;
+für Personen mit Wohnsitz in der Schweiz, die der Beitragspflicht nicht unterstellt sind: die kantonale Ausgleichskasse ihres Wohnsitzkantons;
 
 c.
 
@@ -488,10 +485,9 @@ geber unverzüglich den entsprechenden Betrag aus oder verrechnet ihn nach Artik
 
 weise in die Freizeit der Arbeitnehmerin oder des Arbeitnehmers fällt oder der
 Arbeitgeber seinen Sitz im Ausland hat.
-3 Die
+3 Die Entschädigungen werden auf ein Bank- oder Postkonto ausbezahlt. Auf Ge-
 
-Entschädigungen werden auf ein Bank- oder Postkonto ausbezahlt. Auf
-Gesuch kann bar ausbezahlt werden.
+such kann bar ausbezahlt werden.
 
 7
 
@@ -626,14 +622,13 @@ Zur Bestimmung der Mindesterwerbsdauer gemäss Artikel 16b Absatz 1 Buchstabe b 
 11
 
 SR 0.142.112.681
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung
-der Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
-kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996,
-ABl Nr. L 28 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG)
-Nr. 307/1999 des Rates vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
-SR 0.831.109.268.1/.11 Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung
-(EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern bezogen werden. Massgeblich ist hingegen allein die im
-im Amtsblatt der EG publizierte Fassung.
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996, ABl Nr. L 28
+vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG) Nr. 307/1999 des Rates
+vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
+SR 0.831.109.268.1/.11 Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG)
+des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der
+EG publizierte Fassung.
 
 9
 
@@ -702,14 +697,13 @@ diesem Zeitpunkt schon erschöpft war.
 10
 
 SR 0.142.112.681
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung
-der Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
-kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996,
-ABl Nr. L 28 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG)
-Nr. 307/1999 des Rates vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
-SR 0.831.109.268.1/.11 Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung
-(EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im
-Amtsblatt der EG publizierte Fassung.
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996, ABl Nr. L 28
+vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG) Nr. 307/1999 des Rates
+vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
+SR 0.831.109.268.1/.11 Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG)
+des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der
+EG publizierte Fassung.
 SR 837.0
 
 834.11
@@ -802,8 +796,7 @@ anwendbar.
 2 Die Entschädigung wird monatlich nachschüssig ausgerichtet. Beträgt die monat-
 
 liche Entschädigung weniger als 200 Franken, so wird sie nach Beendigung des
-Anspruchs ausgerichtet. Vorbehalten bleibt die Verrechnung nach Artikel 19
-Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG16.
+Anspruchs ausgerichtet. Vorbehalten bleibt die Verrechnung nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG16.
 3 Für die Ausrichtung der Entschädigung gilt Artikel 21 Absätze 3 und 4 sinnge-
 
 mäss.
@@ -811,70 +804,64 @@ mäss.
 3. Kapitel: Gemeinsame Bestimmungen
 Art. 3617
 
-Beiträge
-(Art. 19a EOG)
+Beitragssatz
+(Art. 27 EOG)
 
-1 Der Beitrag vom Erwerbseinkommen beträgt 0,3 Prozent. Im Bereich der sin-
+1 Der Beitrag vom Erwerbseinkommen beträgt 0,5 Prozent. Im Bereich der sinken-
 
-kenden Skala nach den Artikeln 16 und 21 AHVV18 werden die Beiträge wie folgt
-berechnet:
+den Skala nach den Artikeln 16 und 21 AHVV werden die Beiträge wie folgt berechnet:
 Jährliches Erwerbseinkommen in Franken
 von mindestens
 
 aber weniger als
 
-9 200
-16 000
-20 300
-22 600
-24 900
-27 200
-29 500
-31 800
-34 100
-36 400
-38 700
-41 000
+9 300
+16 900
+21 200
+23 500
+25 800
+28 100
+30 400
+32 700
+35 000
+37 300
+39 600
 
-16 000
-20 300
-22 600
-24 900
-27 200
-29 500
-31 800
-34 100
-36 400
-38 700
-41 000
-43 300
+16 900
+21 200
+23 500
+25 800
+28 100
+30 400
+32 700
+35 000
+37 300
+39 600
+41 900
 
 16
 17
-18
 
 12
 
 Beitragsansatz in Prozenten
 des Erwerbseinkommens
 
-0,162
-0,165
-0,169
-0,173
-0,177
-0,181
-0,188
-0,196
-0,204
-0,212
-0,219
-0,227
+0,269
+0,276
+0,282
+0,288
+0,295
+0,301
+0,314
+0,327
+0,340
+0,353
+0,365
 
 SR 831.10
-Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4727).
-SR 831.101
+Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft vom 1. Jan. 2011 bis zum
+31. Dez. 2015 (AS 2010 4589).
 
 834.11
 
@@ -885,28 +872,31 @@ von mindestens
 
 aber weniger als
 
-43 300
-45 600
-47 900
-50 200
-52 500
+41 900
+44 200
+46 500
+48 800
+51 100
+53 400
 
-45 600
-47 900
-50 200
-52 500
-54 800
+44 200
+46 500
+48 800
+51 100
+53 400
+55 700
 
 Beitragsansatz in Prozenten
 des Erwerbseinkommens
 
-0,238
-0,250
-0,262
-0,273
-0,285
+0,378
+0,397
+0,417
+0,436
+0,455
+0,474
 
-2 Nichterwerbstätige entrichten einen Beitrag von 14 bis 300 Franken im Jahr. Die
+2 Nichterwerbstätige entrichten einen Beitrag von 23–500 Franken im Jahr. Die
 
 Artikel 28–30 AHVV gelten sinngemäss.
 Art. 37
@@ -925,7 +915,7 @@ den Erwerbsersatz und die Arbeitslosenversicherung oder schreibt ihm diese Beitr
 3 Sie vergütet dem Arbeitgeber zusammen mit der Entschädigung den darauf entfal-
 
 lenden Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer nach Artikel 18
-Absatz 1 FLG19 oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
+Absatz 1 FLG18 oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
 4 Von den Entschädigungen, welche die Ausgleichskasse Arbeitnehmerinnen und
 
 Arbeitnehmern direkt oder einem nicht beitragspflichtigen Arbeitgeber auszahlt,
@@ -935,11 +925,11 @@ Entschädigung im individuellen Konto der versicherten Person als Erwerbseinkomm
 5 Von der Zulage für Betreuungskosten werden keine Arbeitnehmerbeiträge abge-
 
 zogen.
-6 Artikel 34d AHVV20 über den geringfügigen Lohn ist nicht anwendbar.21
+6 Artikel 34d AHVV19 über den geringfügigen Lohn ist nicht anwendbar.20
 
+18
 19
 20
-21
 
 SR 836.1
 SR 831.101
@@ -962,9 +952,8 @@ und Nichterwerbstätige
 Invalidenversicherung und den Erwerbsersatz zum gleichen Ansatz wie für Arbeitnehmerinnen und Arbeitnehmer ab. Sie trägt die beitragspflichtige Entschädigung
 im individuellen Konto der versicherten Person als Erwerbseinkommen ein.
 2 Von der Zulage für Betreuungskosten werden keine Beiträge abgezogen.
-3 Artikel 19 AHVV22 über die geringfügigen Entgelte aus Nebenerwerb ist nicht
+3 Artikel 19 AHVV21 über die geringfügigen Entgelte aus Nebenerwerb ist nicht anwendbar.
 
-anwendbar.
 Art. 39
 
 Abrechnung
@@ -976,7 +965,7 @@ Art. 40
 Uneinbringliche Rückerstattungen
 (Art. 20 EOG)
 
-Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV23 anwendbar.
+Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV22 anwendbar.
 Art. 41
 
 Deckung der Verwaltungskosten
@@ -994,11 +983,11 @@ Anwendbare Bestimmungen
 
 Soweit im EOG und in dieser Verordnung nichts Abweichendes bestimmt wird,
 gelten die Vorschriften des Vierten Abschnittes sowie die Artikel 34–43, 200–203,
-205–211, 212bis und 213 AHVV24 sinngemäss.
+205–211, 212bis und 213 AHVV23 sinngemäss.
 
+21
 22
 23
-24
 
 14
 
@@ -1028,46 +1017,19 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 24. Dezember 195925 zur Erwerbsersatzordnung (EOV)
+Verordnung vom 24. Dezember 195924 zur Erwerbsersatzordnung (EOV)
 
 2.
 
-Verordnung vom 31. Juli 197226 über die Erwerbsausfallentschädigung an
+Verordnung vom 31. Juli 197225 über die Erwerbsausfallentschädigung an
 Teilnehmer der Leiterkurse von «Jugend und Sport»
 
 Art. 45
 
 Änderung bisherigen Rechts
 
-Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 27. Juni 199527 über die Krankenversicherung (KVV)
-Art. 110
-…
-2. Verordnung vom 20. Dezember 198228 über die Unfallversicherung (UVV)
-Art. 7 Abs. 1 Bst. b
-…
-Art. 115 Abs. 1 Bst. d
-…
-
-25
-
-26
-27
-28
-
-[AS 1959 2143, 1964 337, 1969 315, 1973 2153, 1976 63, 1981 1020 Art. 5,
-1983 919 Art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 Anhang 3 Ziff. 9,
-1999 1854, 2002 723 Anhang 2 Ziff. 8 3350 3942, 2003 5215 Ziff. II, 2004 4377]
-[AS 1972 1750]
-SR 832.102. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 832.202. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-15
-
-834.11
+…26
 Art. 46
-
-Erwerbsersatz
 
 Übergangsbestimmung
 
@@ -1080,4 +1042,21 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2005 in Kraft.
 
+24
+
+25
+26
+
+[AS 1959 2143, 1964 337, 1969 315, 1973 2153, 1976 63, 1981 1020 Art. 5,
+1983 919 Art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 Anhang 3 Ziff. 9,
+1999 1854, 2002 723 Anhang 2 Ziff. 8 3350 3942, 2003 5215 Ziff. II, 2004 4377]
+[AS 1972 1750]
+Die Änderungen können unter AS 2005 1251 konsultiert werden.
+
+15
+
+834.11
+
 16
+
+Erwerbsersatz
