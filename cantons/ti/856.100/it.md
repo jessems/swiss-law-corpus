@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "856.100"
 title: "Legge sugli assegni di famiglia"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/109730/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/109734/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20580"
 format: "pdf"
 ---
@@ -93,13 +93,13 @@ dell’aliquota contributiva per il ﬁnanziamento dell’assegno per ﬁgli e d
 essere gestiti e contabilizzati separatamente rispetto alle prestazioni familiari della legge.
 Capitolo secondo
 Lavoratori salariati di professioni non agricole
-A. Condizioni del diritto ed estensione del
-diritto in caso di malattia o infortunio
+[1]
+A. Condizioni del diritto
 1
 Art. 5
 Le condizioni del diritto agli assegni per ﬁgli e di formazione per i lavoratori salariati di
 professioni non agricole sono disciplinate dalla legislazione federale sugli assegni familiari.
-2 [1]
+2 [2]
 …
 B. Procedura
 I. Datori di lavoro
@@ -158,12 +158,11 @@ c) procedono alle necessarie compensazioni fra i contributi dovuti dai loro aﬃ
 questi anticipati ai loro salariati;
 d) vigilano sulla corretta applicazione della legge da parte dei loro affiliati;
 e) ricevono le richieste dei loro affiliati e procedono alla necessaria istruttoria;
+f) emanano le decisioni e le decisioni su opposizione;
 
-f)
 g)
 h)
 
-emanano le decisioni e le decisioni su opposizione;
 gestiscono le procedure ricorsuali;
 provvedono al loro equilibrio finanziario alimentando un’adeguata riserva di fluttuazione.
 
@@ -237,8 +236,8 @@ Le controversie sono giudicate dal Consiglio di Stato.
 2
 La decisione del Consiglio di Stato può essere invocata entro 30 giorni dal ricevimento dell’avviso
 riguardante l’affiliazione:
-
 a) dalle Casse di compensazione per gli assegni familiari interessate;
+
 b) dalle persone interessate.
 3Per le condizioni, la procedura ed i termini è applicabile la legislazione federale sull’AVS.
 II. Tribunale amministrativo
@@ -557,6 +556,69 @@ i dati statistici indicati agli art. 11 (ordinamento sui salariati) e 36 (ordina
 attività lucrativa) della legge.
 2
 Il rendiconto e i dati statistici devono essere inviati entro il 31 marzo dell’anno seguente.
+[3]
+Capitolo quinto
+Diritto a prestazioni familiari per il periodo successivo all’estinzione
+del diritto allo stipendio
+A. Prestazioni familiari in caso di malattia
+I. Diritto
+[4] 1
+Art. 45a
+Se il salariato è impossibilitato a lavorare a causa di malattia e il suo diritto agli assegni
+familiari è estinto in applicazione dell’art. 10 cpv. 1 OAFami, egli ha ancora diritto a prestazioni familiari per
+il periodo successivo ﬁno al dodicesimo mese dall’inizio dell’impedimento, anche se il diritto legale al salario
+è estinto.
+2
+Dall’importo dell’assegno è dedotta la quota-parte corrisposta allo stesso titolo dall’ente assicuratore.
+II. Condizioni del diritto, importo delle
+prestazioni e priorità
+[5] 1
+Art. 45b
+Per le condizioni del diritto e l’importo, alle prestazioni familiari ai salariati in malattia è
+applicabile la legislazione federale sugli assegni familiari e la relativa legislazione cantonale di esecuzione e
+complemento.
+2Il diritto agli assegni familiari o ad altre prestazioni d’assicurazione sociale per la medesima persona che
+da diritto è prioritario rispetto al diritto alle prestazioni familiari in caso di malattia.
+B. Organo di esecuzione
+[6]
+Art. 45c
+L’ordinamento sulle prestazioni familiari ai salariati in malattia è applicato dalla Cassa
+cantonale di compensazione per gli assegni familiari.
+C. Procedura e contenzioso
+[7] 1
+Art. 45d
+Il salariato inoltra una richiesta alla Cassa cantonale di compensazione per gli assegni
+familiari.
+2
+La Cassa emana una formale decisione, con la quale si pronuncia:
+a) sul diritto alle prestazioni familiari;
+b) sull’importo delle stesse;
+c) sulla scadenza del diritto;
+d) sui rimedi di diritto.
+D. Finanziamento
+[8] 1
+Art. 45e
+Le prestazioni familiari ai salariati in malattia sono finanziate dal Cantone.
+2
+Le Casse di compensazione per gli assegni familiari partecipano alle spese amministrative
+proporzionalmente al numero dei figli assicurati per l’assegno per figli e l’assegno di formazione.
+E. Fondo di compensazione
+[9] 1
+Art. 45f
+Per il ﬁnanziamento e le spese amministrative delle prestazioni familiari ai salariati in malattia
+è istituito un fondo di compensazione.
+2
+Le Casse di compensazione per gli assegni familiari e il Cantone versano al fondo di compensazione
+l’importo di cui all’art. 45e cpv. 2 della legge.
+3
+Il fondo di compensazione è gestito dalla Cassa cantonale di compensazione per gli assegni familiari.
+F. Diritto suppletorio
+[10]
+Art. 45g
+Alle prestazioni familiari ai salariati in malattia sono applicabili, per quanto non disposto
+diversamente, le disposizioni della legge per i lavoratori salariati di professioni non agricole e la legislazione
+
+federale sugli assegni familiari.
 TITOLO III
 Prestazioni familiari cantonali
 Capitolo primo
@@ -614,9 +676,6 @@ b) coabitano costantemente con il figlio;
 c) il padre o la madre ha il domicilio nel Cantone da almeno tre anni;
 d) soddisfano i requisiti della Laps.
 2
-
-2
-
 Se l’unità di riferimento è costituita, oltre che dal titolare del diritto anche da membri di cui alla Laps e
 nessuno di questi svolge un’attività lucrativa a tempo pieno o ne svolge una solo a tempo parziale, senza
 giustiﬁcati motivi, a questi è computabile un reddito ipotetico pari al guadagno di un’attività a tempo pieno
@@ -625,8 +684,11 @@ da lui esigibile.
 Il reddito ipotetico minimo è pari al doppio della soglia di intervento per il titolare del diritto ai sensi della
 Laps.
 B. Limite di età del figlio
+
 Art. 53
+
 L’assegno è riconosciuto fino alla fine del mese di compimento dei tre anni dell’ultimo figlio.
+
 C. Importo massimo dell’assegno
 1
 Art. 54
@@ -692,7 +754,6 @@ mesi dall’emissione della relativa fattura di collocamento.
 2
 La restituzione del termine è accordata qualora l’assicurato, per giustiﬁcati motivi, non ha potuto richiedere
 il rimborso in precedenza.
-
 Capitolo quinto
 Disposizioni comuni
 A. Titolare del diritto
@@ -703,6 +764,7 @@ Titolare del diritto all’assegno è il genitore.
 È considerato genitore:
 a) il genitore con il quale il figlio ha un vincolo di filiazione ai sensi del Codice civile svizzero;
 b) il futuro genitore adottivo.
+
 B. Riconoscimento dell’assegno ed
 estinzione del diritto
 1
@@ -770,7 +832,6 @@ I. Pagamento dell’assegno
 Art. 68
 L’assegno è versato al beneﬁciario, all’inizio di ogni mese, dalla Cassa cantonale di
 compensazione per gli assegni familiari.
-
 J. Assegno e contributo di mantenimento
 Art. 69
 Gli aventi diritto tenuti a pagare contributi di mantenimento per i ﬁgli in base a una sentenza o
@@ -779,6 +840,7 @@ K. Prescrizione
 Art. 70
 I termini di prescrizione previsti dalla LPGA e dalla LAVS non sono applicabili alle prestazioni
 familiari cantonali.
+
 L. Revisione della Cassa cantonale
 di compensazione per gli assegni familiari
 1
@@ -845,7 +907,6 @@ D. Fondo di compensazione
 1
 Art. 76
 Per il ﬁnanziamento e le spese amministrative delle prestazioni familiari cantonali è istituito un
-
 fondo di compensazione.
 2
 Le Casse di compensazione per gli assegni familiari e il Cantone versano al fondo di compensazione
@@ -854,6 +915,7 @@ del figlio) della legge.
 3
 Il fondo di compensazione è gestito dalla Cassa cantonale di compensazione per gli assegni familiari.
 TITOLO IV
+
 Disposizione abrogativa e finale
 A. Disposizione abrogativa
 Art. 77
@@ -871,5 +933,23 @@ Essa entra in vigore retroattivamente al 1° gennaio 2009.
 Pubblicata nel BU 2009, 59.
 
 [1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
 
+Nota marginale modificata dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
 Cpv. abrogato dalla L 17.12.2009; in vigore dal 1.1.2009 - BU 2010, 47.
+Capitolo introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
+Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
+Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
+Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
+Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
+Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
+Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
+Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
