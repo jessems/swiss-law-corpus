@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/170_170_170"
 title: "Regolamento di servizio dell'esercito del 22 giugno 1994 (RSE)"
 short: "RSE"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di servizio dell’esercito svizzero
 510.107.0
 
 (RS 04)1
-del 22 giugno 1994 (Stato 1° gennaio 2010)
+del 22 giugno 1994 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 150 capoverso 2 della legge militare del 3 febbraio 19952,3
@@ -152,9 +152,6 @@ Nel quadro della politica di sicurezza l’esercito assume importanza centrale.1
 Compito dell’esercito
 
 L’esercito ha per compito di:
-
-5
-
 a.
 
 contribuire alla prevenzione della guerra e al mantenimento della pace;
@@ -172,10 +169,20 @@ d.
 coadiuvare le autorità civili qualora i loro mezzi non siano più sufficienti in
 caso di gravi minacce alla sicurezza interna come pure segnatamente nel far
 fronte a catastrofi in Svizzera o all’estero.
-Obbligo militare
 
-Il nostro esercito è organizzato fondamentalmente secondo il principio di milizia e si
-fonda sull’obbligo militare generale per tutti i cittadini svizzeri.12 Le cittadine svizzere possono annunciarsi volontariamente per il servizio militare.
+512
+
+Obbligo di prestare servizio militare
+
+Il nostro esercito è organizzato fondamentalmente secondo il principio di milizia. Si
+fonda sull’obbligo di prestare servizio militare a cui sono assoggettati tutti i cittadini
+svizzeri. Le cittadine svizzere possono annunciarsi volontariamente per il servizio
+militare.
+6
+
+Subordinazione dell’esercito al potere civile
+
+Conformemente alla Costituzione e alla legge, l’esercito è subordinato al potere civile. L’autorità suprema dalla quale esso dipende in ogni circostanza è il Consiglio
 
 9
 10
@@ -188,19 +195,15 @@ Introdotto dal n. I dell’O del 19 dic. 2003, in vigore dal 1°mar. 2004
 (RU 2004 729).
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 
 3
 
 510.107.0
-6
 
 Organizzazione e amministrazione
 
-Subordinazione dell’esercito al potere civile
-
-Conformemente alla Costituzione e alla legge, l’esercito è subordinato al potere civile. L’autorità suprema dalla quale esso dipende in ogni circostanza è il Consiglio
 federale. Sono salve le decisioni che, in virtù della Costituzione o della legge, spettano all’Assemblea federale.
 7
 
@@ -256,6 +259,8 @@ impartire ordini. Chi comanda deve stabilire obiettivi, prendere decisioni e att
 compiti. Gli organi di comando devono anche elaborare le informazioni ricevute e
 trasmetterle in modo appropriato. Devono coordinare e controllare l’attività dei
 subordinati e collaborare con gli organi dello stesso livello. Devono motivare i loro
+subordinati, provvedere al loro benessere e impedire o comporre i dissidi interni. Ad
+ogni livello, il diritto e il dovere di comandare sono vincolati alla responsabilità.
 
 4
 
@@ -263,8 +268,6 @@ Reg. di servizio dell'esercito svizzero
 
 510.107.0
 
-subordinati, provvedere al loro benessere e impedire o comporre i dissidi interni. Ad
-ogni livello, il diritto e il dovere di comandare sono vincolati alla responsabilità.
 Anche dai subordinati si esige più della semplice obbedienza. Nel quadro del loro
 compito, devono agire in modo disciplinato, autonomo e responsabile. Devono
 informare i superiori e i camerati e collaborare con loro in modo efficace.
@@ -290,7 +293,7 @@ l’adempimento comune del compito, in caso di evento reale anche sacrificando l
 propria vita.
 10
 
-Obiettivi
+Condurre mediante obiettivi13
 
 I capi stabiliscono gli obiettivi da realizzare. Essi lasciano ai subordinati la maggior
 libertà possibile nella scelta dei mezzi. Tale libertà è limitata solo dalla necessità di
@@ -299,26 +302,32 @@ salvaguardare la coesione dell’insieme.
 
 Riflessione e impegno
 
-1 Condurre mediante obiettivi da realizzare esige dai capi coraggio, fiducia e rispetto
+1 Condurre mediante obiettivi esige dai capi coraggio, fiducia e rispetto per la libertà
 
-per la libertà d’azione dei subordinati.
+d’azione dei subordinati.14
 2 Questo modo di comando esige dai subordinati riflessione attiva e prontezza ad
 agire autonomamente e con iniziativa al servizio del compito da adempiere.
 
+13
+14
+
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+
+5
+
+510.107.0
 12
+
+Organizzazione e amministrazione
 
 Responsabilità
 
 1 I superiori portano la responsabilità di una tempestiva attribuzione di compiti ade-
 
 guati alla situazione. Essi stabiliscono i compiti solo dopo averne valutato le conseguenze. Sotto questo profilo, tengono conto delle capacità dei loro subordinati.
-
-5
-
-510.107.0
-
-Organizzazione e amministrazione
-
 2 Nel preparare le sue decisioni, il superiore può consultare i subordinati. Tuttavia,
 ne è responsabile soltanto lui.
 3 I superiori controllano se gli obiettivi stabiliti sono realizzati.
@@ -367,7 +376,6 @@ determinante a far sì che ognuno possa identificarsi con il suo compito e dare 
 meglio di sé. Essa crea tra superiori e subordinati quella fiducia che, in caso di
 urgenza e in condizioni difficili, consente di operare mediante ordini e istruzioni
 concisi.
-
 6
 
 Reg. di servizio dell'esercito svizzero
@@ -380,7 +388,7 @@ Valore dell’esempio personale
 
 Condurre presuppone autorità. Questa risulta in particolare dalla credibilità tecnica e
 personale dei superiori. I superiori conducono in primo luogo mediante il loro esempio personale. Essi incarnano la disciplina e l’impegno, ed esercitano in tal modo un
-effetto educativo sui loro subordinati.13
+effetto educativo sui loro subordinati.15
 17
 
 Spirito di corpo e lavoro
@@ -397,14 +405,15 @@ Gerarchia delle formazioni
 1 L’esercito è articolato in formazioni ed è organizzato gerarchicamente. Le forma-
 
 zioni possono essere raggruppate in funzione del compito. A tal fine i rapporti di
-subordinazione possono subire modifiche.14
+subordinazione possono subire modifiche.16
 2 Le formazioni dei vari livelli sono indicate qui appresso (in ordine ascendente):
 
+nucleo
 gruppo
 sezione
 unità (compagnia, batteria, colonna, squadriglia)
 corpo di truppa (battaglione, gruppo, squadra, comando)
-Grande Unità (brigata, formazione d’addestramento, regione territoriale).15
+Grande Unità (brigata, formazione d’addestramento, regione territoriale).17
 19
 
 Ordinamento del comando
@@ -419,16 +428,16 @@ inclusi quelli che gli sono subordinati temporaneamente.
 
 responsabilità.
 
-13
-14
 15
+16
+17
 
 Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
 Secondo e terzo per. introdotti dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 
 7
 
@@ -529,7 +538,7 @@ all’ordine militare hanno tuttavia il diritto e l’obbligo d’impartire ordi
 recluta
 soldato
 appuntato
-appuntato capo16
+appuntato capo18
 6 Gli ufficiali e i sottufficiali formano i quadri.
 7 I gradi dei sottufficiali sono:
 
@@ -542,7 +551,7 @@ sergente maggiore capo
 aiutante sottufficiale
 aiutante di stato maggiore
 aiutante maggiore
-aiutante capo17.
+aiutante capo19.
 
 sottufficiali superiori
 
@@ -557,8 +566,8 @@ capitano
 
 capitani
 
-16
-17
+18
+19
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
@@ -594,11 +603,11 @@ Sottufficiali
 1 I sottufficiali sono i superiori più vicini alla truppa. A seconda del grado, possono
 
 comandare gruppi, essere stretti collaboratori del caposezione o del comandante
-oppure essere impiegati in uno stato maggiore o in qualità di specialisti.18
+oppure essere impiegati in uno stato maggiore o in qualità di specialisti.20
 2 I sottufficiali hanno la propria sfera di competenza e di responsabilità. Sono, in
 
-particolare, responsabili dell’istruzione all’uso delle armi, degli apparecchi e dei veicoli nonché dell’educazione.19
-3 Gli appuntati capi che esercitano funzioni di sottufficiale sono considerati quadri.20
+particolare, responsabili dell’istruzione all’uso delle armi, degli apparecchi e dei veicoli nonché dell’educazione.21
+3 Gli appuntati capi che esercitano funzioni di sottufficiale sono considerati quadri.22
 
 24
 
@@ -606,13 +615,13 @@ Ufficiali
 
 1 Gli
 
-ufficiali portano la responsabilità del comando, dell’istruzione e dell’educazione nonché dell’impiego delle formazioni.21
+ufficiali portano la responsabilità del comando, dell’istruzione e dell’educazione nonché dell’impiego delle formazioni.23
 2 Gli ufficiali comandano le formazioni a partire dal livello di sezione. Possono
 
 essere impiegati negli stati maggiori o essere addetti a compiti particolari come specialisti.
 3 I sottufficiali, gli appuntati capi, gli appuntati e i soldati con conoscenze tecniche
 particolari possono, se necessario, svolgere funzioni d’ufficiale ed essere nominati
-ufficiali specialisti.22
+ufficiali specialisti.24
 
 25
 
@@ -621,15 +630,15 @@ Comandanti
 1 I comandanti comandano le formazioni, a partire dal livello d’unità, nell’impiego e
 
 nell’istruzione.
-2 Sono responsabili della prontezza di base e prontezza all’impiego23 della loro
+2 Sono responsabili della prontezza di base e prontezza all’impiego25 della loro
 
 formazione.
-18
-19
 20
 21
 22
 23
+24
+25
 
 10
 
@@ -643,7 +652,7 @@ Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 200
 (RU 2004 729).
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004.
 Nuova espr. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+(RU 2004 729). Di detta mod. è tenuto conto in tutto il presente testo.
 
 Reg. di servizio dell'esercito svizzero
 
@@ -674,7 +683,7 @@ all’impiego delle formazioni.
 3 Gli ufficiali di stato maggiore generale dirigono l’attività di stato maggiore negli
 stati maggiori delle Grandi Unità.
 
-2724
+2726
 
 Personale militare
 
@@ -696,7 +705,7 @@ professione e da sottufficiali a contratto temporaneo.
 5 Il personale militare incorporato come il resto dei militari in stati maggiori e unità,
 vi presta servizio militare alle medesime condizioni degli altri militari.
 
-24
+26
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
@@ -722,7 +731,7 @@ gruppi.
 
 Sottufficiali dell’unità
 
-2925
+2927
 
 1 I caporali comandano gruppi in determinati settori di servizio specialistici.
 2 I sergenti sono i capigruppo. Sono responsabili della prontezza di base e della
@@ -775,7 +784,7 @@ picchetto incidenti.
 capo della sezione del picchetto incidenti sono collaboratori diretti del comandante
 d’unità.
 
-25
+27
 
 12
 
@@ -796,7 +805,7 @@ sezione mediante l’esempio personale e, in caso d’impiego, condividono gli s
 i pericoli della loro truppa.
 2 Essi sono responsabili della prontezza di base e prontezza all’impiego della loro
 sezione.
-3 Dirigono l’istruzione e l’educazione nella loro sezione.26
+3 Dirigono l’istruzione e l’educazione nella loro sezione.28
 4 Per incarico del comandante, svolgono compiti particolari.
 
 31
@@ -812,23 +821,23 @@ bile dell’informazione completa dei suoi subordinati.
 
 del servizio.
 
-Capitolo 4: Istruzione ed educazione militare27
+Capitolo 4: Istruzione ed educazione militare29
 L’istruzione e l’educazione militari hanno lo scopo di preparare i militari alla guerra
 e ad affrontare altre situazioni di crisi. Di regola, l’istruzione e l’educazione sono
 concomitanti. L’istruzione è finalizzata al raggiungimento di conoscenze e capacità
-specifiche. L’educazione influisce sul comportamento e sui valori.28
-L’istruzione e l’educazione devono permettere ai quadri e alla truppa di prestare servizio anche sotto pesanti pressioni. Le esigenze sono perciò elevate.29 Talvolta
+specifiche. L’educazione influisce sul comportamento e sui valori.30
+L’istruzione e l’educazione devono permettere ai quadri e alla truppa di prestare servizio anche sotto pesanti pressioni. Le esigenze sono perciò elevate.31 Talvolta
 devono giungere ai limiti del sopportabile. Un elevato livello d’istruzione e il successo degli sforzi comuni favoriscono la fiducia nelle proprie capacità e nel sostegno
 che può essere atteso da camerati e superiori.
 L’istruzione e l’educazione militari si rivolgono ad adulti. Esse si fondano sul rispetto reciproco tra insegnanti e allievi. I superiori e gli insegnanti incoraggiano
 l’iniziativa e provvedono a creare buone condizioni. La responsabilità individuale e
-la collaborazione attiva degli allievi contribuiscono al successo.30
+la collaborazione attiva degli allievi contribuiscono al successo.32
 
-26
-27
 28
 29
 30
+31
+32
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
@@ -853,11 +862,11 @@ molti profittano nella loro attività civile delle esperienze e conoscenze acqui
 durante il servizio militare.
 Scopo dell’istruzione e dell’educazione militari
 
-3231
+3233
 
 Scopo dell’istruzione e dell’educazione militari è l’attitudine ad adempiere i compiti
 affidati all’esercito, in tempo di guerra e in altre situazioni di crisi anche con il sacrificio della vita.
-3332
+3334
 
 Istruzione ed educazione militari del singolo
 
@@ -901,15 +910,15 @@ Istruzione delle formazioni
 
 1 L’istruzione
 
-militare del singolo sfocia nell’istruzione della formazione.33 Le
+militare del singolo sfocia nell’istruzione della formazione.35 Le
 formazioni minori (gruppo, sezione e unità) costituiscono vere e proprie comunità
 operative. Esse adempiono i loro compiti nell’ambito di formazioni più grandi.
 
 2 L’istruzione deve permettere a una formazione di:
 
-31
-32
 33
+34
+35
 
 14
 
@@ -958,11 +967,11 @@ in condizioni il più possibile vicine alla realtà.
 4 Anche nel servizio di promovimento della pace, nel servizio d’appoggio e nel ser-
 
 vizio attivo, l’istruzione e l’educazione del singolo e della formazione vengono
-approfondite in funzione dell’impiego previsto.34
+approfondite in funzione dell’impiego previsto.36
 5 In tutti i servizi, l’istruzione dei quadri è un presupposto importante per il successo
 
 dell’istruzione della truppa.
-3635
+3637
 
 Responsabilità per l’istruzione e l’educazione
 
@@ -988,8 +997,8 @@ Successo dell’istruzione
 
 tari da istruire.
 
-34
-35
+36
+37
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
@@ -1087,7 +1096,7 @@ diana e del lavoro di una formazione militare.
 2 Le prescrizioni concernenti l’andamento del servizio sono valevoli per i servizi
 
 d’istruzione. Nel servizio di promovimento della pace, nel servizio d’appoggio e nel
-servizio attivo l’andamento del servizio è adeguato alla situazione del momento.36
+servizio attivo l’andamento del servizio è adeguato alla situazione del momento.38
 
 Sezione 1: La vita militare quotidiana
 42
@@ -1104,7 +1113,7 @@ ratamente.
 
 situazione e del compito, la sussistenza può essere distribuita in modo irregolare.
 
-36
+38
 
 Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
@@ -1190,7 +1199,7 @@ Ristabilimento
 
 1 Il ristabilimento comprende tutte le attività destinate a ripristinare la prontezza
 
-della formazione.37
+della formazione.39
 2 Esso si suddivide in servizio di parco e in servizio interno.
 3 Il comandante dell’unità regola le responsabilità e ordina i controlli.
 
@@ -1213,12 +1222,12 @@ Servizio interno
 
 1 Il servizio interno comprende la manutenzione dell’equipaggiamento personale, del
 
-materiale di corpo personale, nonché l’igiene corporale e la pulizia dell’alloggio.
-2 Ogni militare è responsabile della completezza, della manutenzione e della pron-
-
-tezza all’impiego dell’equipaggiamento personale e del materiale di corpo consegnatogli. Egli esegue autonomamente il servizio interno nei limiti del tempo impartitogli.
+materiale consegnatogli personalmente, nonché l’igiene corporale e la pulizia
+dell’alloggio.40
+2 Ogni militare è responsabile della completezza, della manutenzione e della prontezza all’impiego dell’equipaggiamento personale e del materiale consegnatogli.
+Egli esegue autonomamente il servizio interno nei limiti del tempo impartitogli.41
 3 Il servizio interno è diretto dal sergente maggiore capo. Per i controlli, il sergente
-maggiore capo dispone, d’intesa con il comandante d’unità, di quadri supplementari.38
+maggiore capo dispone, d’intesa con il comandante d’unità, di quadri supplementari.42
 
 52
 
@@ -1227,15 +1236,18 @@ Appello principale
 1 L’appello principale significa che l’unità ha concluso il lavoro giornaliero ed è
 
 ristabilita. L’unità si presenta al completo, ad eccezione dei distaccati e dei malati.
-2 L’appello principale ha luogo prima delle sere libere e prima del licenziamento
 
-dell’unità per il congedo generale.
-
-37
-38
+39
+40
+41
+42
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
 
@@ -1245,6 +1257,9 @@ Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 200
 
 Organizzazione e amministrazione
 
+2 L’appello principale ha luogo prima delle sere libere e prima del licenziamento
+
+dell’unità per il congedo generale.
 3 Il comandante può ordinare in altra forma la partenza per la libera uscita o il licen-
 
 ziamento per il congedo generale.
@@ -1275,7 +1290,7 @@ Appello serale
 
 Con l’appello serale terminano il giorno di lavoro e la libera uscita delle reclute, dei
 soldati e degli appuntati, come pure degli appuntati capi, sempreché non facciano
-parte dei quadri.39 Dopo l’appello serale l’alloggio non può più essere lasciato senza
+parte dei quadri.43 Dopo l’appello serale l’alloggio non può più essere lasciato senza
 autorizzazione.
 55
 
@@ -1283,19 +1298,19 @@ Congedo
 
 1 Il congedo generale è il tempo libero, della durata di più di una giornata, ordinato
 
-per la maggior parte dei militari che assolvono un servizio d’istruzione.40
+per la maggior parte dei militari che assolvono un servizio d’istruzione.44
 1bis Il congedo generale lungo è il congedo generale della durata di più di tre giornate
 
 durante o tra i servizi d’istruzione di base. Il capo dell’esercito stabilisce le date e la
 durata dei congedi generali lunghi ed emana istruzioni sui dettagli amministrativi
-relativi a tali congedi.41
+relativi a tali congedi.45
 2 Il congedo personale è il tempo libero concesso dal comandante competente su
 
-domanda personale. Il congedo personale è concesso se sussistono motivi imperativi; in tutti gli altri casi può essere concesso quando le prestazioni militari del richiedente e l’andamento del servizio lo consentono.42
-39
-40
-41
-42
+domanda personale. Il congedo personale è concesso se sussistono motivi imperati-
+
+43
+44
+45
 
 20
 
@@ -1305,19 +1320,18 @@ Nuovo testo giusta il n. III 1 dell’O del 9 nov. 2005, in vigore dal 1° gen. 
 (RU 2005 5099).
 Introdotto dal n. 1 dell'appendice all'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 42 91 5887).
-Nuovo testo giusta il n. III 1 dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5099).
 
 Reg. di servizio dell'esercito svizzero
 
 510.107.0
 
+vi; in tutti gli altri casi può essere concesso quando le prestazioni militari del richiedente e l’andamento del servizio lo consentono.46
 3 Al licenziamento per il congedo e all’entrata in servizio dopo il congedo i militari
 
 portano l’uniforme d’uscita. Il comandante può ordinare eccezioni. Durante il congedo è permesso portare abiti civili. È vietato cambiare la tenuta in pubblico.
 4 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 
-sport (DDPS)43 può emanare prescrizioni particolari per determinate occasioni.
+sport (DDPS)47 può emanare prescrizioni particolari per determinate occasioni.
 56
 
 Consulenza e assistenza
@@ -1325,7 +1339,7 @@ Consulenza e assistenza
 1 Per le questioni di carattere personale i militari possono rivolgersi direttamente al
 
 loro comandante, al medico di truppa, al cappellano militare e al Servizio sociale
-dell’esercito.44
+dell’esercito.48
 2 Se necessario, i militari ricevono un’assistenza spirituale, medica, psicologica e
 
 sociale.
@@ -1349,31 +1363,39 @@ Uniforme e presentazione
 1 L’uniforme
 
 è l’espressione dell’appartenenza all’esercito. Chi porta l’uniforme
-rappresenta la truppa e ha perciò l’obbligo di presentarsi e comportarsi correttamente.
+rappresenta la truppa e ha perciò l’obbligo di presentarsi e comportarsi correttamente. Segnatamente i capelli devono essere puliti e curati; i capelli lunghi non
+possono essere portati sciolti. I capelli, i gioielli e i piercing non devono ostacolare
+l’attività di servizio né compromettere la sicurezza personale. Il DDPS può stabilire i
+dettagli relativi all’immagine in uniforme.49
 
 2 Le Armi, i servizi ausiliari e le formazioni hanno segni distintivi particolari.
-3 È vietato portare capi di vestiario, accessori e altri oggetti non conformi alle pre-
 
-scrizioni.
-4 I capelli devono essere puliti e curati; i capelli lunghi non possono essere portati
+46
+47
+48
+49
 
-sciolti. I capelli non devono ostacolare l’attività di servizio né compromettere la
-sicurezza personale. Il DDPS può emanare prescrizioni dettagliate al proposito.
-
-43
-44
-
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. III 1 dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5099).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod.
+è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 
 21
 
 510.107.0
-59
 
 Organizzazione e amministrazione
+
+3 È vietato portare capi di vestiario, accessori e altri oggetti non conformi alle pre-
+
+scrizioni.
+4 ...50
+
+59
 
 Saluto e annuncio
 
@@ -1427,24 +1449,24 @@ formazione quale comunità di destini. Gli emblemi simboleggiano inoltre la Conf
 2 Le formazioni prendono in consegna i loro emblemi dopo l’entrata in servizio e li
 
 riconsegnano prima del licenziamento.
+
+50
+
+22
+
+Abrogato dal n. I 4 dell'O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5971).
+
+Reg. di servizio dell'esercito svizzero
+
+510.107.0
+
 3 Gli emblemi sono portati dall’alfiere nelle occasioni importanti. Essi rappresentano
 
 la formazione.
 4 L’aiutante di stato maggiore dello stato maggiore di battaglione o di gruppo è
 
-l’alfiere.45
-
-45
-
-22
-
-Introdotto dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-
-Reg. di servizio dell'esercito svizzero
-
+l’alfiere.51
 62
-
-510.107.0
 
 Cerimonie e manifestazioni militari
 
@@ -1490,7 +1512,17 @@ Assistenza religiosa
 cappellani militari.
 2 L’assistenza spirituale incombe ai cappellani militari evangelici riformati e catto-
 
-lici romani. Ad essi possono rivolgersi anche i militari di altre confessioni e religioni, quando le circostanze non permettono loro di ottenere aiuto da un proprio
+lici romani. Ad essi possono rivolgersi anche i militari di altre confessioni e reli51
+
+Introdotto dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+
+23
+
+510.107.0
+
+Organizzazione e amministrazione
+
+gioni, quando le circostanze non permettono loro di ottenere aiuto da un proprio
 assistente spirituale.
 3 I cappellani militari consigliano i comandanti nelle questioni concernenti l’assi-
 
@@ -1498,12 +1530,7 @@ stenza spirituale. Svolgono la propria attività di assistenti spirituali senza 
 4 I militari si assistono mutualmente nel bisogno e nello sconforto, in spirito di
 
 camerateria.
-23
-
-510.107.0
 65
-
-Organizzazione e amministrazione
 
 Funzioni religiose
 
@@ -1544,19 +1571,9 @@ Testamento del soldato
 
 gere un testamento in forma ordinaria ha diritto di fare un testamento d’urgenza. I
 capoversi seguenti riproducono soltanto il contenuto essenziale del Codice civile
-svizzero46 (art. 503, 506–508).47
-2 Il testamento d’urgenza è fatto oralmente, in presenza di due testimoni. Non pos-
-
-sono fungere da testimoni i parenti in linea diretta, i fratelli e le sorelle e i rispettivi
-coniugi, e il coniuge del testatore. I testimoni, i loro parenti in linea diretta, i loro
-fratelli, le loro sorelle e i coniugi di tutte queste persone non devono figurare nelle
-disposizioni testamentarie.
-3 I testimoni redigono immediatamente per scritto il testamento, lo firmano e lo
-
-depositano senza indugio presso un’autorità giudiziaria o lo trasmettono a un ufficiale che abbia almeno il grado di capitano.
-
-46
-47
+svizzero52 (art. 503, 506–508).53
+52
+53
 
 24
 
@@ -1568,6 +1585,15 @@ Reg. di servizio dell'esercito svizzero
 
 510.107.0
 
+2 Il testamento d’urgenza è fatto oralmente, in presenza di due testimoni. Non pos-
+
+sono fungere da testimoni i parenti in linea diretta, i fratelli e le sorelle e i rispettivi
+coniugi, e il coniuge del testatore. I testimoni, i loro parenti in linea diretta, i loro
+fratelli, le loro sorelle e i coniugi di tutte queste persone non devono figurare nelle
+disposizioni testamentarie.
+3 I testimoni redigono immediatamente per scritto il testamento, lo firmano e lo
+
+depositano senza indugio presso un’autorità giudiziaria o lo trasmettono a un ufficiale che abbia almeno il grado di capitano.
 4 Se in seguito diviene possibile redigere un testamento ordinario, il testamento d’urgenza perde ogni effetto quattordici giorni dopo il ripristino di tale possibilità.
 5 I comandanti informano tempestivamente i militari sulle disposizioni relative al
 
@@ -1593,9 +1619,22 @@ Sezione 1: Poteri di polizia della truppa
 Base legale
 
 Per l’adempimento dei propri compiti la truppa dispone dei necessari poteri di polizia. Tali poteri sono regolati in modo giuridicamente vincolante nell’ordinanza del
-26 ottobre 199448 concernente i poteri di polizia dell’esercito.49 I capoversi che
+26 ottobre 199454 concernente i poteri di polizia dell’esercito.55 I capoversi che
 seguono ne riassumono soltanto i punti principali.
+
+54
+55
+
+RS 510.32
+Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+
+25
+
+510.107.0
 69
+
+Organizzazione e amministrazione
 
 Campo d’applicazione
 
@@ -1606,20 +1645,7 @@ ordinamento.
 2 Nell’impiego, i poteri di polizia della truppa si estendono fin dove lo esige l’adem-
 
 pimento del compito affidatole.
-
-48
-49
-
-RS 510.32
-Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-
-25
-
-510.107.0
 70
-
-Organizzazione e amministrazione
 
 Proporzionalità
 
@@ -1673,34 +1699,17 @@ in caso estremo, far uso dell’arma.
 Uso delle armi da fuoco
 
 Nel quadro dei poteri di polizia, l’arma da fuoco può essere utilizzata come mezzo
-estremo, se gli altri mezzi disponibili non sono sufficienti:50
+estremo, se gli altri mezzi disponibili non sono sufficienti:56
+a.
 
-50
-51
-52
+56
+57
 
 26
 
-a.
-
-in stato di legittima difesa: per respingere un’aggressione pericolosa e illecita commessa da una persona contro la propria integrità fisica o vita o contro quelle di un’altra persona.51 L’uso dell’arma da fuoco è consentito soltanto se l’aggressione è già iniziata o sia imminente. La difesa contro
+in stato di legittima difesa: per respingere un’aggressione pericolosa e illecita commessa da una persona contro la propria integrità fisica o vita o contro quelle di un’altra persona.57 L’uso dell’arma da fuoco è consentito soltanto se l’aggressione è già iniziata o sia imminente. La difesa contro
 l’aggressione deve avvenire in modo adeguato alle circostanze;
 
-b.
-
-in stato di necessità: per preservare la propria integrità fisica e vita o quelle
-di un’altra persona da un pericolo imminente non altrimenti evitabile.52 Non
-è dato uno stato di necessità se il pericolo è imputabile a chi agisce o se si
-può ragionevolmente pretendere che la persona interessata rinunci al bene
-minacciato;
-
-c.
-
-per adempiere un compito di protezione o di sorveglianza, sempreché i beni
-giuridici da proteggere lo giustifichino e gli ordini dei superiori lo impongano nel caso particolare in base a disposizioni legali.
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
@@ -1709,6 +1718,19 @@ Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 200
 Reg. di servizio dell'esercito svizzero
 
 510.107.0
+
+b.
+
+in stato di necessità: per preservare la propria integrità fisica e vita o quelle
+di un’altra persona da un pericolo imminente non altrimenti evitabile.58 Non
+è dato uno stato di necessità se il pericolo è imputabile a chi agisce o se si
+può ragionevolmente pretendere che la persona interessata rinunci al bene
+minacciato;
+
+c.
+
+per adempiere un compito di protezione o di sorveglianza, sempreché i beni
+giuridici da proteggere lo giustifichino e gli ordini dei superiori lo impongano nel caso particolare in base a disposizioni legali.
 
 Sezione 2: Servizio di guardia
 73
@@ -1727,24 +1749,44 @@ truppa. Ognuno deve obbedire alle sue ingiunzioni.
 2 La guardia è subordinata direttamente al comandante che ha emanato l’ordine di
 
 guardia. Salvo altre istruzioni, il comandante della guardia riceve ordini solo da tale
-comandante e i militari della guardia solo dal comandante della guardia.
+comandante e i militari della guardia solo dal comandante della guardia.59
 3 Il servizio di guardia è effettuato, di regola, con l’arma da fuoco e con munizione
 
 da combattimento. Il DDPS regola i particolari.
-75
+7560
 
-Ordine di guardia
+Ordine d’impiego per il servizio di guardia
 
-1 L’ordine di guardia regola in dettaglio il compito, i diritti e gli obblighi della guar-
+1 L’ordine d’impiego per il servizio di guardia disciplina in dettaglio il compito, i
 
-dia. Regola in particolare l’uso delle armi da fuoco in base alle prescrizioni legali.
-2 I militari della guardia sono istruiti sull’ordine di guardia prima d’iniziare il servi-
+diritti e gli obblighi della guardia. Disciplina in particolare l’uso delle armi da fuoco
+e l’impiego di mezzi coercitivi al di sotto della soglia d’uso delle armi da fuoco in
+base alle prescrizioni legali.
+2 I militari della guardia sono istruiti sull’ordine d’impiego per il servizio di guardia
 
-zio di guardia.
-3 Ogni militare della guardia deve conoscere e rispettare l’ordine di guardia. In caso
+prima d’iniziare il servizio di guardia.
+3 Ogni militare della guardia è tenuto a conoscere e rispettare l’ordine d’impiego per
 
-di dubbi, chiede le spiegazioni necessarie prima di iniziare il servizio di guardia.
+il servizio di guardia. In caso di dubbi, chiede le spiegazioni necessarie prima di
+iniziare il servizio di guardia.
+
+58
+59
+60
+
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010 , in vigore dal 1° gen. 2011
+(RU 2010 5971).
+
+27
+
+510.107.0
 76
+
+Organizzazione e amministrazione
 
 Responsabilità
 
@@ -1763,12 +1805,6 @@ milizia.
 L’esercito può essere credibile ed efficace solo se tutti i militari adempiono i loro
 obblighi militari. Spesso, però, l’adempimento degli obblighi militari non si concilia
 con le pretese della vita civile. Ciò è particolarmente evidente per quanto riguarda
-27
-
-510.107.0
-
-Organizzazione e amministrazione
-
 l’obbligo dell’obbedienza e, in tempo di guerra, l’obbligo di adempiere il proprio
 compito anche con il sacrificio della vita.
 Prestare servizio significa quindi anche accettare le limitazioni dei diritti personali, a
@@ -1794,7 +1830,13 @@ rischi e i pericoli inerenti al servizio militare.
 solenne la loro volontà di adempiere questi obblighi fondamentali.
 3 Ogni militare ha il dovere di rispettare la dignità umana.
 
+28
+
+Reg. di servizio dell'esercito svizzero
+
 78
+
+510.107.0
 
 Obblighi secondo il diritto internazionale bellico
 
@@ -1833,13 +1875,7 @@ negoziatori che si fanno riconoscere come tali.
 
 4 I militari devono farsi riconoscere quali soldati regolari portando l’uniforme.
 
-28
-
-Reg. di servizio dell'esercito svizzero
-
 79
-
-510.107.0
 
 Obblighi dei superiori
 
@@ -1873,6 +1909,12 @@ sono ad essi applicabili.
 Camerateria
 
 I militari collaborano in spirito di camerateria. Essi rispettano la personalità e la proprietà degli altri militari e si assistono mutualmente nella necessità e nel pericolo. Lo
+29
+
+510.107.0
+
+Organizzazione e amministrazione
+
 spirito di camerateria è indipendente dal grado militare, dalle convinzioni politiche o
 religiose, dall’età, dal sesso, dalla lingua, dall’origine e dal colore della pelle.
 83
@@ -1895,19 +1937,14 @@ Tutela del segreto militare
 
 1 I militari devono rispettare le prescrizioni sulla tutela del segreto. Le informazioni
 
-di servizio classificate («SEGRETO» o «CONFIDENZIALE») o che per il loro contenuto non sono destinate a terzi non devono essere divulgate. Tale obbligo di man-
-
-29
-
-510.107.0
-
-Organizzazione e amministrazione
-
-tenere il segreto vale sia durante il servizio che fuori del servizio. Esso continua a
-valere anche dopo il termine dell’obbligo di prestare servizio militare.
+di servizio classificate («SEGRETO», «CONFIDENZIALE» o «AD USO
+INTERNO») o che per il loro contenuto non sono destinate a terzi non devono essere
+divulgate. Tale obbligo di mantenere il segreto vale sia durante il servizio che fuori
+del servizio. Esso continua a valere anche dopo il termine dell’obbligo di prestare
+servizio militare.61
 2 Solo chi ne ha bisogno per l’adempimento del proprio compito e ha superato un
 
-controllo di sicurezza relativo alle persone può essere messo a conoscenza di informazioni classificate o che devono rimanere segrete.53 Gli è consentito di far uso o di
+controllo di sicurezza relativo alle persone può essere messo a conoscenza di informazioni classificate o che devono rimanere segrete.62 Gli è consentito di far uso o di
 comunicare tali informazioni solo nella misura in cui lo esiga il suo compito.
 3 Chi lavora con informazioni o oggetti classificati o che devono rimanere segreti, o
 
@@ -1921,7 +1958,24 @@ Obbligo di accettare un grado o di assumere una funzione
 tufficiali e ufficiali idonei. Ogni militare può quindi essere obbligato a rivestire un
 grado o ad assumere una funzione. Egli è tenuto a prestare il servizio corrispondente
 e ad adempiere i relativi compiti fuori del servizio.
-2 A sottufficiali, appuntati capi, appuntati e soldati con conoscenze tecniche particolari possono essere affidate, se necessario, funzioni d’ufficiale (ufficiale specialista).54 Essi prestano i servizi corrispondenti a queste funzioni. Non devono invece
+2 A sottufficiali, appuntati capi, appuntati e soldati con conoscenze tecniche particolari possono essere affidate, se necessario, funzioni d’ufficiale (ufficiale specialista).63 Essi prestano i servizi corrispondenti a queste funzioni. Non devono invece
+61
+62
+63
+
+30
+
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+
+Reg. di servizio dell'esercito svizzero
+
+510.107.0
+
 prestare i servizi d’istruzione normalmente richiesti per conseguire il grado superiore
 o per la nuova funzione. Fintanto che esercitano la funzione, essi hanno gli stessi
 diritti e gli stessi obblighi degli ufficiali della stessa funzione.
@@ -1934,11 +1988,13 @@ Obbligo di aver cura dell’equipaggiamento e del materiale
 di proprietà della Confederazione.
 2 I militari devono trattare con cura e in modo adeguato l’equipaggiamento perso-
 
-nale, cioè l’arma, la munizione, il vestiario e il pacchettaggio, nonché il materiale di
-corpo e il resto del materiale dell’esercito, come pure le installazioni.
-3 Per tutta la durata del loro obbligo militare, i militari devono custodire in luogo
+nale, cioè l’arma, il vestiario e il pacchettaggio, nonché il resto del materiale
+dell’esercito, la munizione e le installazioni.64
+3 Per tutta la durata del loro obbligo di prestare servizio militare, i militari devono
 
-sicuro l’equipaggiamento personale e il materiale supplementare loro affidato e proteggerlo da perdite, danneggiamenti e distruzione.
+custodire in luogo sicuro l’equipaggiamento personale e il materiale supplementare
+loro affidato e proteggerli da perdite, danneggiamenti e distruzione. Il fucile
+d’assalto e il relativo otturatore devono essere conservati separatamente.65
 4 L’equipaggiamento deve essere tenuto in buono stato. Sono vietate modificazioni
 
 non conformi alle prescrizioni di oggetti d’equipaggiamento. Oggetti d’equipaggiamento inutilizzabili, danneggiati o mancanti, come pure capi di vestiario che non
@@ -1947,20 +2003,6 @@ dell’entrata in servizio.
 5 Il DDPS emana prescrizioni particolari per quanto concerne l’uso fuori del servizio
 
 di oggetti d’equipaggiamento.
-53
-54
-
-30
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-
-Reg. di servizio dell'esercito svizzero
-
-510.107.0
-
 6 In linea di principio è vietato dare in prestito oggetti d’equipaggiamento. Il DDPS
 
 stabilisce le eccezioni.
@@ -1983,6 +2025,20 @@ responsabilità soltanto se dimostra che il danno non è stato causato da violaz
 intenzionale o per grave negligenza dei suoi obblighi di servizio.
 4 Se non può essere accertata una responsabilità individuale, la formazione è responsabile della perdita e del danneggiamento del materiale affidatole. A copertura del
 danno può essere operata una deduzione dal soldo. La formazione non è responsabile se dimostra che nessuno dei propri militari ha causato il danno.
+64
+65
+
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+
+31
+
+510.107.0
+
+Organizzazione e amministrazione
+
 5 Se un militare, durante un’attività di servizio, causa un danno a terzi, la Confede-
 
 razione ne risponde. Il danneggiato non può promuovere un’azione giudiziaria direttamente contro il militare. La Confederazione può tuttavia rivalersi sul militare se
@@ -1996,58 +2052,70 @@ versa un’adeguata indennità.
 
 Obblighi concernenti la salute e le malattie
 
-1 Malattie trasmissibili o pregiudizi alla salute che, durante il servizio, possono arre-
+1 I militari devono mantenersi in forma. Malattie trasmissibili o pregiudizi alla salute
 
-care danno alla propria salute o a terzi devono essere annunciati al medico di truppa.
-All’entrata in servizio, la comunicazione dev’essere fatta in occasione della visita
-sanitaria.
+che, durante il servizio, possono arrecare danno alla propria salute o a terzi devono
+essere annunciati al medico di truppa. All’entrata in servizio, la comunicazione
+dev’essere fatta in occasione della visita sanitaria.66
 2 I militari devono sottoporsi alle visite e misure mediche ragionevolmente esigibili.
 
 Devono sottoporsi alle vaccinazioni e alle altre misure ordinate dal Consiglio federale per prevenire o combattere malattie trasmissibili o di natura maligna.
 3 Chi causa intenzionalmente la propria inabilità o la propria inidoneità a prestare
 
 servizio è punito secondo le disposizioni del Codice penale militare del 13 giugno
-192755.56
-
-55
-56
-
-RS 321.0
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-
-31
-
-510.107.0
+192767.68
 89
-
-Organizzazione e amministrazione
 
 Obblighi fuori del servizio
 
-1 I militari equipaggiati con fucile d’assalto e gli ufficiali subalterni uomini delle
+1 I militari equipaggiati con fucile d’assalto e gli ufficiali subalterni delle truppe
 
-truppe equipaggiate con fucile d’assalto devono partecipare agli esercizi di tiro
-obbligatori per tutta la durata del loro obbligo di prestare servizio militare. Tali esercizi sono organizzati da società di tiro civili. Chi non raggiunge il punteggio minimo
-prescritto è chiamato a un corso di tiro per «rimasti». Chi non effettua il tiro obbligatorio deve assolvere un corso di tiro per ritardatari.
+equipaggiate con fucile d’assalto devono partecipare agli esercizi di tiro obbligatori
+per tutta la durata del loro obbligo di prestare servizio militare. Tali esercizi sono
+organizzati da società di tiro civili. Chi non raggiunge il punteggio minimo prescritto
+è chiamato a un corso di tiro per «rimasti». Chi non effettua il tiro obbligatorio deve
+assolvere un corso di tiro per ritardatari.69
 2 La convocazione ai corsi per ritardatari ha luogo mediante affissi pubblici di chia-
 
 mata. Non vengono inviati ordini di marcia.
 3 I militari devono adempiere all’obbligo di notificazione militare. I cambiamenti di
 
 dati personali, dell’indirizzo e della professione devono essere annunciati entro due
-settimane al caposezione militare o al comando di circondario.57 Anche l’eventuale
+settimane al caposezione militare o al comando di circondario.70 Anche l’eventuale
 perdita del libretto di servizio va annunciata senza indugio.
+
+66
+67
+68
+69
+70
+
+32
+
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+RS 321.0
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+Nuovo testo giusta il n. I 4 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+
+Reg. di servizio dell'esercito svizzero
+
+510.107.0
+
 4 I militari che intendono soggiornare più di dodici mesi all’estero devono chiedere
 un congedo per l’estero. La domanda di congedo dev’essere presentata al comando
-di circondario competente.58
+di circondario competente.71
 5 I militari s’informano per tempo se e quando devono entrare in servizio. Gli affissi
 
 pubblici di chiamata danno tutte le indicazioni necessarie. Essi valgono come chiamata. Il luogo e l’ora d’entrata in servizio sono indicati nell’ordine di marcia. Chi,
 due settimane prima dell’inizio del servizio, non ha ricevuto l’ordine di marcia è
 tenuto ad annunciarsi al suo comandante. Chi ha dubbi per quanto concerne il suo
 obbligo di entrare in servizio s’informa presso il caposezione militare, il comando di
-circondario o il comandante.59
+circondario o il comandante.72
 90
 
 Lavori di preparazione al servizio e lavori di licenziamento
@@ -2060,34 +2128,13 @@ Essi devono poter adempiere i loro compiti sin dall’entrata in servizio.
 mare militari della truppa per lavori necessari alla preparazione o alla conclusione
 del servizio. I militari devono aiutare il loro comandante, su sua richiesta anche fuori
 del servizio, negli affari tecnici e amministrativi concernenti la propria formazione.
-9160
+9173
 
 Preparazione fuori del servizio, chiamata in servizio
 
 1 Fuori del servizio, i militari devono tenersi pronti in modo da poter sempre rispon-
 
 dere a una eventuale chiamata alle armi.
-
-57
-58
-59
-60
-
-32
-
-Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-Per. introdotto dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-
-Reg. di servizio dell'esercito svizzero
-
-510.107.0
-
 2 I militari possono essere chiamati alle armi per il servizio d’appoggio o per il ser-
 
 vizio attivo. La chiamata alle armi ha luogo mediante un ordine di marcia personale
@@ -2104,7 +2151,24 @@ cata.
 
 tal caso, devono prendere misure particolari in previsione dell’entrata in servizio.
 Ricevono per scritto le relative istruzioni.
+
+71
+72
+73
+
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+Per. introdotto dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+
+33
+
+510.107.0
 92
+
+Organizzazione e amministrazione
 
 Sanzioni
 
@@ -2145,13 +2209,7 @@ legislazione militare. Per principio, i militari hanno diritto di prendere conos
 dei dati che li concernono.
 3 I militari hanno diritto che i dati personali contenuti nel sistema informatico di
 
-gestione del personale dell’esercito, nel libretto di servizio o in altri documenti mili33
-
-510.107.0
-
-Organizzazione e amministrazione
-
-tari siano trattati confidenzialmente. Esiste, in particolare, il diritto al trattamento
+gestione del personale dell’esercito, nel libretto di servizio o in altri documenti militari siano trattati confidenzialmente. Esiste, in particolare, il diritto al trattamento
 confidenziale di dati provenienti da sentenze e decisioni di tribunali civili o militari,
 autorità amministrative od organi di comando.
 4 I militari hanno diritto che il segreto postale sia tutelato e che i medici, i loro col-
@@ -2163,7 +2221,14 @@ sui loro dati personali.
 
 dati possono tuttavia essere effettuati controlli, nel limite del possibile in presenza
 dell’interessato.
+
+34
+
+Reg. di servizio dell'esercito svizzero
+
 95
+
+510.107.0
 
 Libertà di credenza e di coscienza
 
@@ -2192,19 +2257,8 @@ Libertà d’espressione, esercizio dei diritti politici, attività politica
 vale anche per le opinioni sul servizio e sull’esercito. Quanto espresso non deve tuttavia pregiudicare l’adempimento del compito, l’obbedienza ai superiori, la disciplina, la coesione della truppa e l’andamento ordinato del servizio.
 2 Per quanto possibile, durante il servizio militare i militari esercitano il diritto di
 
-voto e di elezione mediante il voto anticipato o il voto per corrispondenza.61
-3 Ai militari è vietato organizzare o partecipare ad assemblee politiche, manifesta-
-
-zioni politiche o attività di propaganda politica di qualsiasi tipo, come pure raccogliere firme per candidature elettorali, iniziative popolari, referendum e petizioni:
-
-61
-
-34
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-
-Reg. di servizio dell'esercito svizzero
+voto e di elezione mediante il voto anticipato o il voto per corrispondenza.74
+3 Ai militari è vietato organizzare o partecipare ad assemblee politiche, manifestazioni politiche o attività di propaganda politica di qualsiasi tipo, come pure raccogliere firme per candidature elettorali, iniziative popolari, referendum e petizioni:
 
 a.
 
@@ -2217,8 +2271,6 @@ nel settore comunitario;
 c.
 
 quando portano l’uniforme.
-
-510.107.0
 
 4 È permesso portare l’uniforme durante le manifestazioni politiche organizzate dalle
 
@@ -2234,10 +2286,22 @@ pare a sedute o esercitare funzioni ufficiali, sempreché il servizio lo permett
 
 hanno, in linea di principio, diritto al congedo per partecipare alle sedute dei loro
 Consigli.
+
+74
+
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+
+35
+
+510.107.0
+
+Organizzazione e amministrazione
+
 3 I membri dell’Assemblea federale sono dispensati dal servizio d’istruzione e dal
 
 servizio d’appoggio per la durata delle sessioni e delle sedute di commissioni o
-gruppi delle Camere federali.62
+gruppi delle Camere federali.75
 98
 
 Diritto all’informazione
@@ -2283,17 +2347,7 @@ posta e sull’esito di quest’ultima.
 3 Il superiore fa proseguire per la via di servizio le proposte che esulano dalla sua
 
 competenza.
-62
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-
-35
-
-510.107.0
 100
-
-Organizzazione e amministrazione
 
 Consulenza e assistenza
 
@@ -2304,8 +2358,23 @@ il suo sostegno, in particolare in questioni personali e finanziarie.
 2 Per le questioni di carattere personale i militari possono rivolgersi direttamente al
 
 loro comandante, al medico di truppa, al cappellano militare e al Servizio sociale
-dell’esercito.63
+dell’esercito.76
+
+75
+76
+
+36
+
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+
+Reg. di servizio dell'esercito svizzero
+
 101
+
+510.107.0
 
 Diritto al soldo, all’alloggio e alla sussistenza, nonché a prestazioni
 particolari
@@ -2322,10 +2391,10 @@ perdita di guadagno in caso di servizio militare o di protezione civile.
 diritto alle prestazioni dell’assicurazione militare.
 5 Durante il servizio i viaggi effettuati con mezzi di trasporto pubblici sono a carico
 
-della Confederazione.64
+della Confederazione.77
 6 I militari hanno diritto all’invio gratuito di lettere e pacchi, conformemente alle
 
-prescrizioni della posta da campo.65
+prescrizioni della posta da campo.78
 7 In casi urgenti i militari possono essere raggiunti mediante la procedura di richia-
 
 mo tramite l’«Ufficio Svizzera».
@@ -2345,32 +2414,30 @@ Colloquio personale con il comandante
 
 risultato è insoddisfacente, il militare può esporre il caso al suo comandante in un
 colloquio personale.
-63
-64
-65
-
-36
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-
-Reg. di servizio dell'esercito svizzero
-
-510.107.0
-
 2 Il militare si rivolge al suo comandante diretto. Se questi è all’origine della verten-
 
 za, il militare si rivolge al superiore gerarchico successivo.
 3 Il comandante accorda il colloquio il più presto possibile. Se necessario, raccoglie
 
 più ampie informazioni. Egli comunica al militare il suo parere e come intende procedere ulteriormente.
-10466
+
+77
+78
+
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+
+37
+
+510.107.0
+
+Organizzazione e amministrazione
 
 Reclamo
+
+10479
 
 1 I militari possono presentare reclamo per scritto se sono convinti di avere subìto un
 
@@ -2411,7 +2478,7 @@ decisioni concernenti la proroga dell’obbligo di prestare servizio militare;
 
 h.
 
-...67
+...80
 
 i.
 
@@ -2439,21 +2506,7 @@ disposizioni legali figurano negli articoli 36 e 37 della legge militare del
 
 materia di differimento del servizio, di anticipazione del servizio, di servizio volontario e di dispensa. Contro tali decisioni può essere presentata, presso le autorità che
 le hanno emanate, una domanda di riesame.
-
-66
-67
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-Abrogata dal n. 1 dell'appendice 2 all'O del 21 nov. 2007, con effetto dal 1° gen. 2008
-(RU 2007 6751).
-
-37
-
-510.107.0
 105
-
-Organizzazione e amministrazione
 
 Istanza competente per il reclamo
 
@@ -2464,6 +2517,20 @@ competente per trattarlo, egli lo trasmette senza indugio all’istanza competen
 2 Sul reclamo decide il comandante immediatamente superiore del militare contro
 
 cui il reclamo è diretto. Se il reclamo è diretto contro più militari, è competente il
+79
+80
+
+38
+
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+Abrogata dal n. 1 dell'appendice 2 all'O del 21 nov. 2007, con effetto dal 1° gen. 2008
+(RU 2007 6751).
+
+Reg. di servizio dell'esercito svizzero
+
+510.107.0
+
 comandante superiore di tutti questi militari. Se il reclamo è diretto contro un’autorità militare, decide l’autorità ad essa preposta.
 3 Se l’istanza normalmente competente per il reclamo ha partecipato alla decisione
 
@@ -2507,14 +2574,7 @@ dell’ordine impugnato.
 2 Chi presenta reclamo o impugna una decisione pronunciata in seguito a un reclamo
 
 non può essere punito o subire altro pregiudizio per questo motivo.
-
-38
-
-Reg. di servizio dell'esercito svizzero
-
 108
-
-510.107.0
 
 Procedura
 
@@ -2525,6 +2585,13 @@ mante e la controparte e accerta i fatti. Fuori del servizio, l’audizione oral
 
 porre accertamenti complementari; essi possono consultare tutti gli atti relativi alla
 procedura di reclamo prima che sia pronunciata la decisione.
+
+39
+
+510.107.0
+
+Organizzazione e amministrazione
+
 3 Il reclamante può essere assistito da un patrocinatore o farsi rappresentare, sem-
 
 preché la durata del procedimento non ne risulti prolungata in modo sproporzionato.
@@ -2552,7 +2619,7 @@ quest’ultima può essere impugnata presso il DDPS la cui decisione è definiti
 2 Le decisioni delle autorità militari cantonali possono essere impugnate diretta-
 
 mente dinanzi al DDPS, sempreché il diritto cantonale non preveda un ricorso
-dinanzi al Governo cantonale.68
+dinanzi al Governo cantonale.81
 3 Al ricorso vanno allegate le decisioni delle istanze che si sono pronunciate in pre-
 
 cedenza.
@@ -2563,17 +2630,6 @@ dieci giorni; fuori del servizio, entro un mese. Le disposizioni relative al com
 al decorso dei termini (n. 106, cpv. 3 a 5), all’effetto del reclamo (n. 107) e alla procedura (n. 108, cpv. 1 a 3 e 5 a 7) valgono anche per il ricorso contro la decisione sul
 reclamo.
 
-68
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
-(RU 2004 729).
-
-39
-
-510.107.0
-
-Organizzazione e amministrazione
-
 Capitolo 9: Diritto penale militare
 In una formazione militare deve regnare l’ordine. Chi contravviene alla disciplina o
 addirittura commette un atto che la legge dichiara punibile, deve attendersi d’essere
@@ -2581,24 +2637,35 @@ punito.
 I militari sono soggetti al diritto penale militare (Codice penale militare e Procedura
 penale militare) quando sono in servizio, quando portano l’uniforme fuori del servizio e quando si tratta dell’adempimento dei loro obblighi fuori del servizio. In congedo e fuori del servizio il diritto penale militare si applica tuttavia solo ad infrazioni
 connesse in una certa misura al servizio militare.
+81
+
+40
+
+Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
+(RU 2004 729).
+
+Reg. di servizio dell'esercito svizzero
+
+510.107.0
+
 Una particolarità del diritto penale militare consiste nel fatto che l’inosservanza di
 prescrizioni d’ordine e i casi lievi d’infrazione contro disposizioni penali possono
 essere puniti disciplinarmente. Chi, durante il servizio militare, commette una mancanza di poca importanza non è quindi rinviato senz’altro dinanzi al giudice. Egli
 deve risponderne al proprio comandante, che lo conosce e che prende in considerazione anche le circostanze particolari inerenti al servizio militare.
 Le pene disciplinari sono: la riprensione, il divieto d’uscita, la multa disciplinare e
-gli arresti.69
+gli arresti.82
 Una decisione penale disciplinare può essere impugnata presso il comandante
 immediatamente superiore. La decisione di tale comandante può essere impugnata,
 se infligge arresti o una multa per un importo pari o superiore a 300 franchi, presso
-la sezione del tribunale militare di appello.70
-...71
+la sezione del tribunale militare di appello.83
+...84
 
 Capitolo 10: Disposizioni finali
-11072
+11085
 
 Diritto previgente: abrogazione
 
-Il regolamento di servizio dell’esercito svizzero (RS 80) del 27 giugno 197973 è
+Il regolamento di servizio dell’esercito svizzero (RS 80) del 27 giugno 197986 è
 abrogato.
 111
 
@@ -2606,13 +2673,11 @@ Entrata in vigore
 
 Il presente regolamento di servizio entra in vigore il 1° gennaio 1995.
 
-69
-70
-71
-72
-73
-
-40
+82
+83
+84
+85
+86
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
@@ -2623,24 +2688,25 @@ Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 200
 (RU 2004 729).
 [RU 1980 16, 1995 170 n. 110 cpv. 1 lett. a, nel testo del 22 giu. 1994].
 
-510.107.0
-
-Reg. di servizio dell'esercito svizzero
-
-Allegato 174
-
-74
-
-Abrogato dal n. IV lett. a dell’O del 29 ott. 2003, con effetto dal 1° mar. 2004
-(RU 2003 4541, 2004 943).
-
 41
 
 510.107.0
 
 Organizzazione e amministrazione
 
-Allegato 275
+Allegato 187
+
+87
+
+42
+
+Abrogato dal n. IV lett. a dell’O del 29 ott. 2003, con effetto dal 1° mar. 2004
+(RU 2003 4541, 2004 943).
+
+Reg. di servizio dell'esercito svizzero
+
+510.107.0
+Allegato 288
 (n. 2 cpv. 1 secondo per.)
 
 Disposizioni particolari relative al servizio di promovimento
@@ -2673,19 +2739,18 @@ cabile durante tutto il periodo di servizio (durata del rapporto di servizio). S
 eccettuate le vacanze e i giorni stabiliti di libero fuori del luogo d’intervento, fatto
 salvo il numero 8 capoverso 2.
 
-75
-
-42
+88
 
 Introdotto dal n. III dell’O del 9 set. 1998 (RU 1998 2288). Aggiornato giusta il n. II
 dell’O del 19 dic. 2003 (RU 2004 729) e il n. IV lett. b dell’O del 29 ott. 2003, in vigore
 dal 1° mar. 2004 (RU 2003 4541, 2004 943).
 
-Reg. di servizio dell'esercito svizzero
-
-2
+43
 
 510.107.0
+2
+
+Organizzazione e amministrazione
 
 Definizioni
 
@@ -2738,12 +2803,13 @@ conoscenze e delle capacità professionali.
 
 tinuata nel luogo d’intervento.
 
-43
+44
 
-510.107.0
+Reg. di servizio dell'esercito svizzero
+
 7
 
-Organizzazione e amministrazione
+510.107.0
 
 Uniforme e portamento
 
@@ -2805,13 +2871,12 @@ Beni personali
 
 Il DDPS stabilisce quali beni personali possono essere importati o esportati in occasione di un intervento e ne regola il trasporto.
 
-44
-
-Reg. di servizio dell'esercito svizzero
-
-13
+45
 
 510.107.0
+13
+
+Organizzazione e amministrazione
 
 Assistenza spirituale e funzioni religiose
 
@@ -2821,10 +2886,4 @@ particolari nel luogo d’intervento lo consentono.
 
 ...
 
-45
-
-510.107.0
-
 46
-
-Organizzazione e amministrazione
