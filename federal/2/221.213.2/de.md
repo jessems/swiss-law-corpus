@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/926_926_926"
 title: "Bundesgesetz vom 4. Oktober 1985 über die landwirtschaftliche Pacht (LPG)"
 short: "LPG"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/926_926_926/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-926_926_926-20080901-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/926_926_926/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-926_926_926-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Bundesgesetz
 221.213.2
 
 (LPG)
-vom 4. Oktober 1985 (Stand am 1. September 2008)
+vom 4. Oktober 1985 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 31octies und 64 der Bundesverfassung1,2
+gestützt auf die Artikel 31octies und 64 der Bundesverfassung1,2,
 nach Einsicht in die Botschaft des Bundesrates vom 11. November 19813,
 beschliesst:
 
@@ -57,12 +57,12 @@ AS 1986 926
 122 der BV vom 18. April 1999 (SR 101).
 2
 Fassung gemäss Anhang Ziff. 7 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (SR 272).
+seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 3
 BBl 1982 I 257
 4
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
+(AS 2008 3589; BBl 2006 6337).
 5
 SR 211.412.11
 
@@ -72,11 +72,11 @@ SR 211.412.11
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-4 Soweit dieses Gesetz nicht anwendbar ist oder keine besondern Vorschriften ent-
+4 Soweit
 
-hält, gilt das Obligationenrecht (OR)6, mit Ausnahme der Bestimmungen über die
-Pacht von Wohn- und Geschäftsräumen, derjenigen über die Hinterlegung des
-Pachtzinses und derjenigen über die Behörden und das Verfahren.7
+dieses Gesetz nicht anwendbar ist oder keine besonderen Vorschriften
+enthält, gilt das Obligationenrecht, mit Ausnahme der Bestimmungen über die Pacht
+von Wohn- und Geschäftsräumen und über die Hinterlegung des Pachtzinses.6
 
 2. Abschnitt: Ausnahmen
 Art. 2
@@ -98,14 +98,14 @@ anderer landwirtschaftlicher Grundstücke ohne Gebäude und unter 25 Aren.
 
 pachteten Grundstücken werden zusammengerechnet. Das gleiche gilt, wenn ein
 Eigentümer ein Grundstück an verschiedene Pächter verpachtet.
-Art. 2a8
+Art. 2a7
 
 Grundstücke in der Bauzone
 
 1 Dieses Gesetz gilt nicht für die Pacht von Grundstücken zur landwirtschaftlichen
 
 Nutzung, wenn der Pachtgegenstand vollständig in einer Bauzone nach Artikel 15
-des Raumplanungsgesetzes vom 22. Juni 19799 liegt.
+des Raumplanungsgesetzes vom 22. Juni 19798 liegt.
 2 Landwirtschaftliche Pachtverträge, deren Gegenstand während der Vertragsdauer
 
 vollständig einer Bauzone nach Artikel 15 des Raumplanungsgesetzes vom 22. Juni
@@ -121,18 +121,14 @@ Anteilsrechten an solchen abweichende Bestimmungen erlassen.
 
 6
 7
-
 8
-9
 
 2
 
-SR 220
-Fassung gemäss Ziff. II Art. 2 des BG vom 15. Dez. 1989 über die Änderung des OR
-(Miete und Pacht), in Kraft seit 1. Juli 1990 (SR 220 am Schluss, SchlB zu den Tit. VIII
-und VIIIbis).
+Fassung gemäss Anhang 1 Ziff. II 7 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft
+seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
+(AS 2008 3589; BBl 2006 6337).
 SR 700
 
 Landwirtschaftliche Pacht
@@ -146,7 +142,7 @@ Art. 4
 
 Pächter ein Gewerbe oder ein Grundstück zur landwirtschaftlichen Nutzung zu
 überlassen, und der Pächter, dafür einen Zins zu bezahlen.
-2 …10
+2 …9
 
 2. Abschnitt: Vorpachtrecht
 Art. 5
@@ -159,7 +155,7 @@ Gewerbes, welche dieses selber bewirtschaften wollen und dafür geeignet sind, e
 Vorpachtrecht vorsehen.
 2 Der Nachkomme kann ein solches Vorpachtrecht einem Dritten nur dann ent-
 
-gegenhalten, wenn es im Grundbuch angemerkt worden ist.11
+gegenhalten, wenn es im Grundbuch angemerkt worden ist.10
 3 Im Übrigen regeln die Kantone die Einzelheiten und das Verfahren.
 
 Art. 6
@@ -180,13 +176,13 @@ Jahre und für einzelne Grundstücke mindestens sechs Jahre.
 
 bewilligt hat. Das Gesuch ist spätestens drei Monate nach dem Antritt der Pacht einzureichen.
 
+9
 10
-11
 
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
+(AS 2003 4127; BBl 2002 4721).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
+(AS 2003 4127; BBl 2002 4721).
 
 3
 
@@ -197,7 +193,7 @@ Ergänzungs- und Ausführungserlasse zum OR
 3 Eine
 
 kürzere Pachtdauer wird bewilligt, wenn persönliche oder wirtschaftliche
-Verhältnisse einer Partei oder andere sachliche Gründe die Verkürzung rechtfertigen.12
+Verhältnisse einer Partei oder andere sachliche Gründe die Verkürzung rechtfertigen.11
 
 4 Wird die Bewilligung verweigert oder das Gesuch zu spät eingereicht, so gilt die
 
@@ -251,12 +247,12 @@ neu festgesetzt und der Pachtzins auf Beginn des folgenden Pachtjahres angepasst
 wird. Dies kann auch verlangt werden, wenn die allgemeinen Grundlagen für die
 Schätzung des Ertragswerts ändern.
 
-12
+11
 
 4
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
+(AS 2008 3589; BBl 2006 6337).
 
 Landwirtschaftliche Pacht
 
@@ -307,6 +303,12 @@ verlassen, wenn ihm Schadenersatz oder hinreichende Sicherheit geleistet worden
 ist.
 5 Die vorzeitige Beendigung der Pacht kann mit schriftlicher Zustimmung des Pächters im Veräusserungsvertrag geregelt werden.
 
+5
+
+221.213.2
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 6. Abschnitt: Beendigung der Pacht
 Art. 16
 
@@ -315,12 +317,6 @@ Kündigung im Allgemeinen
 1 Die Kündigung eines Pachtvertrags ist nur gültig, wenn sie schriftlich erfolgt. Auf
 
 Verlangen ist sie zu begründen.
-5
-
-221.213.2
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 2 Die Kündigungsfrist beträgt ein Jahr, wenn das Gesetz nichts anderes bestimmt;
 
 die Parteien können eine längere Frist vereinbaren.
@@ -329,8 +325,8 @@ die Parteien können eine längere Frist vereinbaren.
 termin gekündigt werden.
 4 Liegt der Pachtgegenstand teilweise in einer Bauzone nach Artikel 15 des Raum-
 
-planungsgesetzes vom 22. Juni 197913, so kann die Kündigung für die nicht in den
-Geltungsbereich des BGBB14 fallenden Grundstücke ausgesprochen und der Pachtvertrag ohne diese fortgesetzt werden.15
+planungsgesetzes vom 22. Juni 197912, so kann die Kündigung für die nicht in den
+Geltungsbereich des BGBB13 fallenden Grundstücke ausgesprochen und der Pachtvertrag ohne diese fortgesetzt werden.14
 Art. 17
 
 Vorzeitige Kündigung
@@ -353,14 +349,33 @@ den folgenden Frühjahrs- oder Herbsttermin schriftlich kündigen. Die Kündigun
 2 Wird der Pachtvertrag vom Verpächter gekündigt, so kann ein Nachkomme, der
 
 Ehegatte, die eingetragene Partnerin oder der eingetragene Partner des Pächters
-innert 30 Tagen den Eintritt in den Pachtvertrag erklären.16 Der Verpächter kann
+innert 30 Tagen den Eintritt in den Pachtvertrag erklären.15 Der Verpächter kann
 unter mehreren Bewerbern denjenigen bezeichnen, der in den Pachtvertrag eintreten
 soll.
 3 Bietet der Eintretende keine Gewähr für eine ordnungsgemässe Bewirtschaftung
 
 des Pachtgegenstandes oder ist die Fortsetzung der Pacht für den Verpächter aus
 andern Gründen unzumutbar, so kann der Verpächter innert 30 Tagen seit der Eintrittserklärung auf Auflösung des Pachtvertrags klagen.
+
+12
+13
+14
+15
+
+6
+
+SR 700
+SR 211.412.11
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
+(AS 2008 3589; BBl 2006 6337).
+Fassung gemäss Anhang Ziff. 12 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+
+Landwirtschaftliche Pacht
+
 Art. 19
+
+221.213.2
 
 Übernahme von Zupachten bei Betriebsübergabe
 
@@ -369,25 +384,6 @@ Art. 19
 und teilweise gepachtet ist, einer anderen Person zur Betriebsführung, so kann der
 Übernehmer des Gewerbes dem Verpächter eines Zupachtgrundstücks schriftlich
 erklären, dass er dieses Grundstück pachtweise weiterbewirtschaften möchte.
-
-13
-14
-15
-16
-
-6
-
-SR 700
-SR 211.412.11
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
-Fassung gemäss Anhang Ziff. 12 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-
-Landwirtschaftliche Pacht
-
-221.213.2
-
 2 Lehnt der Verpächter nicht innert dreier Monate seit Empfang der Erklärung den
 
 Übernehmer als neuen Pächter ab, oder verlangt er innert derselben Frist nicht den
@@ -416,8 +412,8 @@ aufgelöst sei, wenn der ausstehende Zins bis dahin nicht bezahlt sei.
 
 nicht beweist, dass ihn kein Verschulden trifft.
 
-7. Abschnitt: Pflichten des Pächters und des Verpächters17
-Art. 21a18
+7. Abschnitt: Pflichten des Pächters und des Verpächters16
+Art. 21a17
 
 Bewirtschaftungspflicht
 
@@ -429,28 +425,27 @@ für eine nachhaltige Ertragsfähigkeit des Bodens sorgen.
 gegenstand unter seiner Verantwortung durch Familienangehörige, Angestellte oder
 Mitglieder einer Gemeinschaft zur Bewirtschaftung, der er angehört, bewirtschaften
 oder einzelne Arbeiten durch Dritte ausführen lassen.
+
+16
+17
+
+Ursprünglich vor Art. 22. Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit
+1. Jan. 2004 (AS 2003 4127; BBl 2002 4721).
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4127; BBl 2002 4721).
+
+7
+
+221.213.2
 Art. 22
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Unterhaltspflicht, Reparaturen
 
 1 Der Verpächter ist verpflichtet, Hauptreparaturen am Pachtgegenstand, die wäh-
 
 rend der Pachtzeit notwendig werden, sobald ihm der Pächter von deren Notwendigkeit Kenntnis gegeben hat, auf seine Kosten auszuführen.
-
-17
-18
-
-Ursprünglich vor Art. 22. Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 4127 4130; BBl 2002 4721).
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
-
-7
-
-221.213.2
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 2 Der Pächter ist berechtigt, notwendige Hauptreparaturen selber auszuführen, wenn
 
 der Verpächter sie auf Anzeige hin nicht innert nützlicher Frist vorgenommen und
@@ -463,7 +458,7 @@ gewöhnlichen Unterhalt der Wege, Stege, Gräben, Dämme, Zäune, Dächer, Wasse
 4 Die Parteien können vereinbaren, dass der Pächter eine weitergehende Unterhalts-
 
 pflicht übernimmt und für Hauptreparaturen aufzukommen hat.
-Art. 22a19
+Art. 22a18
 
 Erneuerungen und Änderungen durch den Pächter
 
@@ -475,12 +470,19 @@ sein können, nur mit schriftlicher Zustimmung des Verpächters vornehmen.
 2 Hat der Verpächter zugestimmt, so kann er die Wiederherstellung des früheren
 
 Zustandes nur verlangen, wenn dies schriftlich vereinbart worden ist.
-Art. 22b20
+Art. 22b19
 
 Pflichtverletzungen des Pächters
 
 Der Verpächter kann mit einer Frist von sechs Monaten die Pacht schriftlich auf den
 folgenden Frühjahr- oder Herbsttermin kündigen, wenn der Pächter trotz schriftlicher Ermahnung beziehungsweise Aufforderung des Verpächters:
+
+18
+
+19
+
+8
+
 a.
 
 seine Bewirtschaftungspflicht nach Artikel 21a weiter verletzt;
@@ -495,7 +497,17 @@ eine Erneuerung oder Änderung nach Artikel 22a, die der Pächter ohne
 schriftliche Zustimmung des Verpächters vorgenommen hat, nicht innert
 angemessener Frist rückgängig macht.
 
+Eingefügt durch Ziff. II Art. 2 des BG vom 15. Dez. 1989 über die Änderung des OR
+(Miete und Pacht) (AS 1990 802; BBl 1985 I 1389). Fassung gemäss Ziff. I des BG vom
+20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4127; BBl 2002 4721).
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4127; BBl 2002 4721).
+
+Landwirtschaftliche Pacht
+
 Art. 23
+
+221.213.2
 
 Rückgabe. Verbesserungen und Verschlechterungen
 
@@ -506,24 +518,6 @@ befindet, zurückzugeben.
 
 verlangen, dass er für den Aufwand für Verbesserungen angemessen entschädigt
 wird, die er mit Zustimmung des Verpächters vorgenommen hat.
-
-19
-
-20
-
-8
-
-Eingefügt durch Ziff. II Art. 2 des BG vom 15. Dez. 1989 über die Änderung des OR
-(Miete und Pacht) (SR 220 am Schluss, SchlB zu den Tit. VIII und VIIIbis). Fassung
-gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4127 4130;
-BBl 2002 4721).
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
-
-Landwirtschaftliche Pacht
-
-221.213.2
-
 3 Für
 
 Verbesserungen, die lediglich aus der gehörigen Bewirtschaftung hervorgegangen sind, kann er keinen Ersatz fordern.
@@ -552,7 +546,7 @@ Ortsgebrauch nichts anderes bestimmen.
 
 Mehrwertes; hat er mehr empfangen, so hat er für Ersatz zu sorgen oder den Minderwert zu ersetzen.
 
-7. Abschnittbis:21 Retentionsrecht des Verpächters
+7. Abschnittbis:20 Retentionsrecht des Verpächters
 Art. 25b
 Der Verpächter hat für einen verfallenen und einen laufenden Jahrespachtzins das
 gleiche Retentionsrecht wie der Vermieter von Geschäftsräumen.
@@ -562,26 +556,28 @@ Art. 26
 
 Klage
 
-1 Kündigt eine Partei den Pachtvertrag, so kann die andere Partei innert dreier Mona-
+1 Kündigt
 
-te seit Empfang der Kündigung beim Richter auf Erstreckung der Pacht klagen.
-2 Läuft ein auf bestimmte Zeit abgeschlossener Pachtvertrag aus und kommt kein
+eine Partei den Pachtvertrag, so kann die andere Partei innert dreier
+Monate seit Empfang der Kündigung beim Richter auf Erstreckung der Pacht
+klagen.
 
-neuer Vertrag zustande, so kann jede Partei spätestens neun Monate vor Ablauf der
-Pacht beim Richter auf Erstreckung der Pacht klagen.
-
-21
+20
 
 Eingefügt durch Ziff. II Art. 2 des BG vom 15. Dez. 1989 über die Änderung des OR
-(Miete und Pacht), in Kraft seit 1. Juli 1990 (SR 220 am Schluss, SchlB zu den Tit. VIII
-und VIIIbis).
+(Miete und Pacht), in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389).
 
 9
 
 221.213.2
-Art. 27
 
 Ergänzungs- und Ausführungserlasse zum OR
+
+2 Läuft ein auf bestimmte Zeit abgeschlossener Pachtvertrag aus und kommt kein
+
+neuer Vertrag zustande, so kann jede Partei spätestens neun Monate vor Ablauf der
+Pacht beim Richter auf Erstreckung der Pacht klagen.
+Art. 27
 
 Urteil
 
@@ -598,7 +594,7 @@ b.
 
 der Pächter zahlungsunfähig ist;
 
-c.22
+c.21
 
 der Verpächter, sein Ehegatte, seine eingetragene Partnerin oder sein eingetragener Partner, ein naher Verwandter oder Verschwägerter den Pachtgegenstand selber bewirtschaften will;
 
@@ -606,10 +602,10 @@ d.
 
 das Gewerbe nicht erhaltenswürdig ist;
 
-e.23
+e.22
 
-der Pachtgegenstand teilweise in einer Bauzone nach Artikel 15 des Raumplanungsgesetzes vom 22. Juni 197924 liegt, für die Grundstücke, die nicht in
-den Geltungsbereich des BGBB25 fallen.
+der Pachtgegenstand teilweise in einer Bauzone nach Artikel 15 des Raumplanungsgesetzes vom 22. Juni 197923 liegt, für die Grundstücke, die nicht in
+den Geltungsbereich des BGBB24 fallen.
 
 3 Der behördliche Entscheid über den Pachtzins macht die Fortsetzung der Pacht in
 
@@ -629,18 +625,17 @@ Art. 29
 Ist nichts anderes bestimmt, so kann der Pächter auf die Rechte, die ihm oder seinen
 Erben nach den Vorschriften dieses Kapitels zustehen, nicht zum voraus verzichten.
 Abweichende Vereinbarungen sind nichtig.
-
+21
 22
 23
 24
-25
 
 10
 
 Fassung gemäss Anhang Ziff. 12 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
+(AS 2008 3589; BBl 2006 6337).
 SR 700
 SR 211.412.11
 
@@ -648,7 +643,7 @@ Landwirtschaftliche Pacht
 
 221.213.2
 
-3. Kapitel: Parzellenweise Verpachtung26
+3. Kapitel: Parzellenweise Verpachtung25
 Art. 30
 
 Bewilligungspflicht
@@ -672,11 +667,11 @@ gungsbehörde einholen.
 ist, nämlich:
 a.
 
-…27
+…26
 
 b.
 
-…28
+…27
 
 c.
 
@@ -685,7 +680,7 @@ das landwirtschaftliche Gewerbe nicht mehr erhaltungswürdig ist;
 d.
 
 das landwirtschaftliche Gewerbe ganz oder überwiegend in einer Bauzone
-nach Artikel 15 des Raumplanungsgesetzes29 liegt;
+nach Artikel 15 des Raumplanungsgesetzes28 liegt;
 
 e.
 
@@ -697,36 +692,37 @@ der Verpächter das Gewerbe bisher selber bewirtschaftet hat, dazu jedoch
 aus persönlichen Gründen, wie schwere Krankheit oder vorgerücktes Alter,
 nur noch teilweise in der Lage ist;
 
-g.30 anstelle der parzellenweise verpachteten Grundstücke oder Grundstücksteile
+g.29 anstelle der parzellenweise verpachteten Grundstücke oder Grundstücksteile
 andere Pachtsachen zugepachtet werden, die für den Betrieb des Gewerbes
 günstiger liegen oder geeigneter sind.
 2bis Die Behörde bewilligt ferner die parzellenweise Verpachtung eines landwirtschaftlichen Gewerbes, wenn:
 
+a.
+25
 26
 27
 28
 29
 30
 
+…30
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
+(AS 2008 3589; BBl 2006 6337).
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
+(AS 2003 4127; BBl 2002 4721).
 Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007, mit Wirkung seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
+(AS 2008 3589; BBl 2006 6337).
 SR 700
 Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 3012 3013; BBl 1996 IV 1).
+(AS 1998 3012; BBl 1996 IV 1).
+Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4127; BBl 2002 4721).
 
 11
 
 221.213.2
 
 Ergänzungs- und Ausführungserlasse zum OR
-
-a.
-
-…31
 
 b.
 
@@ -736,13 +732,13 @@ c.
 
 keine vorkaufs- oder zuweisungsberechtigte Person innerhalb der Verwandtschaft das Gewerbe zur Selbstbewirtschaftung übernehmen will, oder keine
 andere Person, die in der Erbteilung die Zuweisung verlangen könnte
-(Art. 11 Abs. 2 des BG vom 4. Okt. 199132 über das bäuerliche Bodenrecht),
+(Art. 11 Abs. 2 des BG vom 4. Okt. 199131 über das bäuerliche Bodenrecht),
 das Gewerbe zur Verpachtung als Ganzes übernehmen will; und
 
-d.33 der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner, der
+d.32 der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner, der
 oder die das Gewerbe zusammen mit dem Eigentümer bewirtschaftet hat, der
-parzellenweisen Verpachtung zustimmt.34
-3 …35
+parzellenweisen Verpachtung zustimmt.33
+3 …34
 
 Art. 32
 
@@ -757,36 +753,33 @@ Räumung des Grundstücks an.
 der Auflösung des Pachtvertrags entsteht.
 
 …
-Art. 33−3536
+Art. 333535
 
 31
 32
 33
 34
 35
-36
 
 12
 
-Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
 SR 211.412.11
 Fassung gemäss Anhang Ziff. 12 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 3012 3013; BBl 1996 IV 1).
+(AS 1998 3012; BBl 1996 IV 1).
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
+(AS 2003 4127; BBl 2002 4721).
 Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007, mit Wirkung seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
+(AS 2008 3589; BBl 2006 6337).
 
 Landwirtschaftliche Pacht
 
 221.213.2
 
-4. Kapitel: Pachtzins37
-1. Abschnitt: Grundsätze38
-Art. 35a39
+4. Kapitel: Pachtzins36
+1. Abschnitt: Grundsätze37
+Art. 35a38
 
 Vertragliche Regelungen
 
@@ -799,10 +792,10 @@ Früchten nach dem Ortsgebrauch, wenn nichts anderes vereinbart ist.
 haben.
 Art. 36
 
-Öffentlich-rechtliche Beschränkungen40
+Öffentlich-rechtliche Beschränkungen39
 
 1 Der Pachtzins unterliegt der behördlichen Kontrolle; er darf das zulässige Mass
-nicht übersteigen.41
+nicht übersteigen.40
 2 Der Bundesrat setzt die Sätze für die Verzinsung des Ertragswerts und die Abgel-
 
 tung der Verpächterlasten fest und bestimmt den Zuschlag für die allgemeinen Vorteile.
@@ -820,16 +813,16 @@ Art. 37
 Pachtzins für Gewerbe
 
 Der Pachtzins für landwirtschaftliche Gewerbe setzt sich zusammen aus:
-a.42 einer angemessenen Verzinsung des Ertragswerts nach Artikel 10 BGBB43;
+a.41 einer angemessenen Verzinsung des Ertragswerts nach Artikel 10 BGBB42;
 b.
 
+36
 37
 38
 39
 40
 41
 42
-43
 
 der Abgeltung der mittleren Aufwendungen der Verpächter für Anlagen und
 Einrichtungen (Verpächterlasten).
@@ -837,13 +830,13 @@ Einrichtungen (Verpächterlasten).
 Ursprünglich vor Art. 36.
 Ursprünglich vor Art. 36.
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
+(AS 2003 4127; BBl 2002 4721).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
+(AS 2003 4127; BBl 2002 4721).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
+(AS 2008 3589; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
+(AS 2008 3589; BBl 2006 6337).
 SR 211.412.11
 
 13
@@ -860,7 +853,7 @@ Pachtzins für einzelne Grundstücke
 a.
 
 einer angemessenen Verzinsung des Ertragswerts im Sinn von Artikel 6 des
-Bundesgesetzes vom 12. Dezember 194044 über die Entschuldung landwirtschaftlicher Heimwesen;
+Bundesgesetzes vom 12. Dezember 194043 über die Entschuldung landwirtschaftlicher Heimwesen;
 
 b.
 
@@ -901,7 +894,7 @@ Zinssatz. Verpächterlasten
 
 durchschnittlichen Zinssatzes für erste Hypotheken im Mittel mehrerer Jahre fest
 und passt ihn den nachhaltig veränderten Zinsverhältnissen an.
-2 …45
+2 …44
 3 Der Bundesrat bestimmt den Ansatz für die Verpächterlasten nach den durch-
 
 schnittlichen Aufwendungen in der Bemessungsperiode, die für die Berechnung des
@@ -912,17 +905,17 @@ Zuschlag für längere Pachtdauer
 
 Verabreden die Parteien eine Fortsetzungsdauer, welche die gesetzliche Fortsetzungsdauer um mindestens drei Jahre übersteigt, so ist für die ganze Fortsetzungsdauer ein Zuschlag von 15 Prozent zum Pachtzins zulässig.
 
-44
+43
 
-45
+44
 
 14
 
-[BS 9 80; AS 1955 685, 1962 1273 Art. 54 Abs. 1 Ziff. 4 Abs. 2, 1979 802.
-AS 1993 1410 Art. 93 Bst. b]. Heute: von Art. 10 des BG vom 4. Okt. 1991 über das
-bäuerliche Bodenrecht (SR 211.412.11).
+[BS 9 80; AS 1955 685, 1962 1273 Art. 54 Abs. 1 Ziff. 4 Abs. 2, 1979 802. AS 1993
+1410 Art. 93 Bst. b]. Heute: von Art. 10 des BG vom 4. Okt. 1991 über das bäuerliche
+Bodenrecht (SR 211.412.11).
 Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007, mit Wirkung seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
+(AS 2008 3589; BBl 2006 6337).
 
 Landwirtschaftliche Pacht
 
@@ -953,7 +946,7 @@ ton bezeichneten Behörden bei der Bewilligungsbehörde Einsprache erheben.
 2 Die Einsprache ist innert drei Monaten seit Kenntnis des Vertragsabschlusses oder
 
 der Anpassung des Pachtzinses zu erheben, spätestens aber innert zwei Jahren seit
-Pachtantritt oder seit dem Zeitpunkt, auf den die Pachtzinsanpassung erfolgt ist.46
+Pachtantritt oder seit dem Zeitpunkt, auf den die Pachtzinsanpassung erfolgt ist.45
 Art. 44
 
 Entscheid der Bewilligungsbehörde
@@ -971,24 +964,28 @@ Art. 45
 
 Zivilrechtliche Folgen
 
-1 Die Vereinbarung über den Pachtzins ist nichtig, soweit dieser das durch die Be-
+1 Die
 
-hörde festgesetzte Mass übersteigt.
-2 Pachtzinse, die aufgrund einer nichtigen Vereinbarung bezahlt worden sind, kön-
+Vereinbarung über den Pachtzins ist nichtig, soweit dieser das durch die
+Behörde festgesetzte Mass übersteigt.
 
-nen innert eines Jahres seit dem rechtskräftigen Entscheid über den Pachtzins, spätestens aber fünf Jahre nach ihrer Bezahlung zurückgefordert werden.
-3 Die Nichtigkeit des Pachtzinses berührt im Übrigen die Gültigkeit des Pachtvertra-
+2 Pachtzinse,
 
-ges nicht.
+die aufgrund einer nichtigen Vereinbarung bezahlt worden sind,
+können innert eines Jahres seit dem rechtskräftigen Entscheid über den Pachtzins,
+spätestens aber fünf Jahre nach ihrer Bezahlung zurückgefordert werden.
+
+3 Die Nichtigkeit des Pachtzinses berührt im Übrigen die Gültigkeit des Pachtvertrages nicht.
+
 Art. 46
 
 Nichtige Abreden
 
 Die Vertragsparteien können auf die Rechte, die ihnen nach diesem Abschnitt zustehen, nicht zum voraus verzichten.
-46
+45
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
+(AS 2003 4127; BBl 2002 4721).
 
 15
 
@@ -998,32 +995,23 @@ Ergänzungs- und Ausführungserlasse zum OR
 
 5. Kapitel: Verfahren und Behörden
 1. Abschnitt: Verfahren und Rechtsmittel
-Art. 47
+Art. 4746
 
-Grundsätze
+Verfahren
 
-1 Die Kantone sehen ein einfaches und rasches Verfahren vor.
-2 Der
-
-Richter und die Verwaltungsbehörden stellen den Sachverhalt von Amtes
-wegen fest. Die Parteien sind anzuhören.
-
-3 Soweit das Gesetz das Verfahren nicht regelt, ordnen es die Kantone.
-
-Art. 48
-
-Zivilrechtliche Klagen47
-
-1 Klagen aus dem Pachtvertrag beurteilt der Richter.
-2 …48
-
+Soweit dieses Gesetz das verwaltungsrechtliche Verfahren nicht regelt, ordnen es die
+Kantone; für zivilrechtliche Klagen gelten die Bestimmungen der Zivilprozessordnung vom 19. Dezember 200847.
+Art. 4848
 Art. 49
 
 Feststellungsverfügung der Verwaltungsbehörde
 
-1 Eine Partei, die ein schutzwürdiges Interesse hat, kann von der zuständigen Behör-
+1 Eine
 
-de feststellen lassen, ob die Verkürzung der Pachtdauer, die parzellenweise Verpachtung, die Zupacht oder der Pachtzins genehmigt werden kann.
+Partei, die ein schutzwürdiges Interesse hat, kann von der zuständigen
+Behörde feststellen lassen, ob die Verkürzung der Pachtdauer, die parzellenweise
+Verpachtung, die Zupacht oder der Pachtzins genehmigt werden kann.
+
 2 Die Partei kann schon vor dem Abschluss des Pachtvertrags um Erlass einer Fest-
 
 stellungsverfügung nachsuchen.
@@ -1045,18 +1033,20 @@ Auskunftspflicht
 Die Beteiligten müssen der zuständigen Verwaltungsbehörde auf Verlangen Auskunft erteilen, Einsicht in die Urkunden gewähren und den Augenschein gestatten,
 soweit es für die Erteilung einer Bewilligung, einen Einsprache- oder Beschwerdeentscheid oder eine Feststellungsverfügung notwendig ist.
 
+46
 47
 48
 49
 
 16
 
-Fassung gemäss Anhang Ziff. 7 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (SR 272).
-Aufgehoben durch Anhang Ziff. 7 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
+Fassung gemäss Anhang 1 Ziff. II 7 der Zivilprozessordnung vom 19. Dez. 2008,
+in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+SR 272
+Aufgehoben durch Anhang 1 Ziff. II 7 der Zivilprozessordnung vom 19. Dez. 2008,
+mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Aufgehoben durch Anhang Ziff. 18 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Landwirtschaftliche Pacht
 
@@ -1078,7 +1068,7 @@ c.
 die Beschwerdeinstanz.
 
 6. Kapitel:50 …
-Art. 54−57
+Art. 5457
 
 7. Kapitel: Schlussbestimmungen
 1. Abschnitt: Kantonale Ausführungsbestimmungen
@@ -1093,13 +1083,22 @@ mungen und ihre Behördenorganisation an.
 
 ten aufgehoben.
 
+2. Abschnitt: Änderung und Aufhebung von Bundesrecht
+Art. 59
+1.–3. …52
+4. Das Bundesgesetz vom 21. Dezember 196053 über die Kontrolle der landwirtschaftlichen Pachtzinse wird aufgehoben.
+
 50
 51
+52
+53
 
 Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007, mit Wirkung seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
+(AS 2008 3589; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
+(AS 2003 4127; BBl 2002 4721).
+Die Änderungen können unter AS 1986 926 konsultiert werden.
+[AS 1961 275, 1973 93 Ziff. I 4. AS 1987 1410]
 
 17
 
@@ -1107,76 +1106,10 @@ Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-2. Abschnitt: Änderung und Aufhebung von Bundesrecht
-Art. 59
-1. Das Bundesgesetz über die Organisation der Bundesrechtspflege vom
-16. Dezember 194352 wird wie folgt geändert:
-Art. 100 Bst. m
-…
-2. Das Bundesgesetz vom 12. Juni 195153 über die Erhaltung des bäuerlichen
-Grundbesitzes wird wie folgt geändert:
-Fünfter Abschnitt: Pachtverhältnisse
-(Art. 23–27)
-Aufgehoben
-Art. 44 Abs. 1
-…
-3. Das Obligationenrecht54 wird wie folgt geändert:
-Art. 275a55
-…
-Art. 281 Randtitel56
-…
-Art. 281bis und 281ter
-Aufgehoben
-
-52
-
-53
-54
-55
-56
-
-18
-
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
-767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
-1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776 Anhang
-Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75
-Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508
-Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6
-2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang
-Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang
-Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35
-1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543
-Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
-Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
-[AS 1952 403, 1973 93 Ziff I 3, 1977 237 Ziff. II 4. AS 1993 1410 Art. 93 Bst. a]
-SR 220
-Dieser Art. ist aufgehoben.
-Diese Art. haben heute eine neue Fassung.
-
-Landwirtschaftliche Pacht
-
-221.213.2
-
-Art. 284 Abs. 257
-…
-Art. 286 Randtitel58
-…
-Art. 28759
-Aufgehoben
-Art. 29060
-…
-Art. 29261
-…
-Art. 296, 300 und 30162
-Aufgehoben
-4. Das Bundesgesetz vom 21. Dezember 196063 über die Kontrolle der landwirtschaftlichen Pachtzinse wird aufgehoben.
-
 3. Abschnitt: Übergangsbestimmungen
 Art. 60
 
-Übergangsbestimmungen zum Inkrafttreten vom 20. Oktober 198664
+Übergangsbestimmungen zum Inkrafttreten vom 20. Oktober 198654
 
 1 Das Gesetz gilt mit Ausnahme der Bestimmungen über die Pachtdauer und die par-
 
@@ -1190,36 +1123,10 @@ Frühjahrstermin 1973 als Pachtantritt.
 Inkrafttretens oder auf ein späteres Datum gekündigt, so kann die betroffene Partei
 bis 30 Tage nach dem Inkrafttreten des Gesetzes auf Erstreckung nach den neuen
 Bestimmungen klagen.
-
-57
-58
-59
-60
-61
-62
-63
-64
-
-Diese Art. haben heute eine neue Fassung.
-Diese Art. haben heute eine neue Fassung.
-Diese Art. haben heute eine neue Fassung.
-Diese Art. haben heute eine neue Fassung.
-Diese Art. haben heute eine neue Fassung.
-Diese Art. haben heute eine neue Fassung.
-[AS 1961 275, 1973 93 Ziff. I 4. AS 1987 1410]
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
-
-19
-
-221.213.2
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 4 Hängige Klagen und Gesuche werden nach dem Recht beurteilt, das zur Zeit des
 
 Urteils oder Entscheids gilt.
-Art. 60a65
+Art. 60a55
 
 Übergangsbestimmungen zur Änderung vom 20. Juni 2003
 
@@ -1233,15 +1140,35 @@ ein landwirtschaftliches Gewerbe weiter.
 
 Pächter die Erstreckung, so stellt die Absicht des Verpächters, den Betrieb parzellenweise zu verpachten, keinen Grund dar, der die Fortsetzung der Pacht für den
 Verpächter unzumutbar macht.
-Art. 60b66
+Art. 60b56
 
 Übergangsbestimmung zur Änderung vom 5. Oktober 2007
 
 1 Verträge über die Pacht von Grundstücken zur landwirtschaftlichen Nutzung, deren
 
-Gegenstand vollständig in einer Bauzone nach Artikel 15 des Raumplanungsgesetzes vom 22. Juni 197967 liegt, bleiben dem landwirtschaftlichen Pachtrecht während
-der laufenden gesetzlichen Pachtdauer oder einer längeren vertraglichen Dauer oder
-einer bereits gerichtlich erstreckten Pachtdauer unterstellt.
+Gegenstand vollständig in einer Bauzone nach Artikel 15 des Raumplanungsgesetzes vom 22. Juni 197957 liegt, bleiben dem landwirtschaftlichen Pachtrecht
+während der laufenden gesetzlichen Pachtdauer oder einer längeren vertraglichen
+Dauer oder einer bereits gerichtlich erstreckten Pachtdauer unterstellt.
+
+54
+55
+56
+57
+
+18
+
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4127; BBl 2002 4721).
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4127; BBl 2002 4721).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
+(AS 2008 3589; BBl 2006 6337).
+SR 700
+
+Landwirtschaftliche Pacht
+
+221.213.2
+
 2 Pachtverträge über landwirtschaftliche Gewerbe, die den Anforderungen hinsicht-
 
 lich der Mindestgrösse eines landwirtschaftlichen Gewerbes (Art. 1 Abs. 1 Bst. b)
@@ -1253,21 +1180,19 @@ Art. 61
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 20. Oktober 198668;
-Art. 36–46, 54 Absatz 1 viertes und fünftes Lemma und 59 Ziffer 4: 25. Februar 198769
+Datum des Inkrafttretens: 20. Oktober 198658;
+Art. 36–46, 54 Absatz 1 viertes und fünftes Lemma und 59 Ziffer 4: 25. Februar 198759
 
-65
-66
-67
-68
-69
+58
+59
+
+BRB vom 2. Juni 1986
+V vom 11. Febr. 1987 (AS 1987 405)
+
+19
+
+221.213.2
 
 20
 
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4127 4130; BBl 2002 4721).
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
-(AS 2008 3589 3591; BBl 2006 6337).
-SR 700
-BRB vom 2. Juni 1986 (AS 1986 943)
-V vom 11. Febr. 1987 (AS 1987 405)
+Ergänzungs- und Ausführungserlasse zum OR

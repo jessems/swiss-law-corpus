@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/926_926_926"
 title: "Legge federale del 4 ottobre 1985 sull'affitto agricolo (LAAgr)"
 short: "LAAgr"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/926_926_926/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-926_926_926-20080901-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/926_926_926/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-926_926_926-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’affitto agricolo
 221.213.2
 
 (LAAgr)1
-del 4 ottobre 1985 (Stato 1° settembre 2008)
+del 4 ottobre 1985 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31octies e 64 della Costituzione federale2;3
@@ -55,16 +55,16 @@ RU 1986 926
 Nuova abbreviazione giusta l’art. 1 lett. a dell’O del 10 gen. 1996 che rettifica alcune
 abbreviazioni di titoli di atti normativi (RU 1996 208).
 2
-[CS 1 3; RU 1996 2503]. A queste disposizioni corrispondono ora agli art. 104 e 122 della
-Cost. federale del 18 apr. 1999 (RS 101).
+[CS 1 3; RU 1996 2503]. A queste disposizioni corrispondono ora agli art. 104 e 122
+della Cost. federale del 18 apr. 1999 (RS 101).
 3
 Nuovo testo giusta il n. 7 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RS 272).
+1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 4
 FF 1982 I 237
 5
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
+(RU 2008 3589; FF 2006 5815).
 6
 RS 211.412.11
 
@@ -76,8 +76,7 @@ Disposizioni di complemento e d’applicazione del CO
 
 4 Nella misura in cui la presente legge non è applicabile o non contiene disposizioni
 
-speciali, si applica il Codice delle obbligazioni7, eccettuate le disposizioni concernenti l’affitto di locali d’abitazione e commerciali, quelle sul deposito del fitto e
-quelle riguardanti le autorità e la procedura.8
+speciali, si applica il Codice delle obbligazioni, eccettuate le disposizioni concernenti l’affitto di locali d’abitazione e commerciali e quelle sul deposito del fitto.7
 
 Sezione 2: Eccezioni
 Art. 2
@@ -100,14 +99,14 @@ un’estensione minore.
 3 Se più fondi sono affittati dallo stesso locatore allo stesso affittuario, le loro super-
 
 fici sono sommate. Lo stesso vale laddove un proprietario affitti un fondo suddividendolo fra più affittuari.
-Art. 2a9
+Art. 2a8
 
 Fondi ubicati in una zona edificabile
 
 1 La presente legge non si applica all’affitto di fondi adibiti all’agricoltura qualora la
 
 cosa affittata sia interamente situata in una zona edificabile ai sensi dell’articolo 15
-della legge del 22 giugno 197910 sulla pianificazione del territorio.
+della legge del 22 giugno 19799 sulla pianificazione del territorio.
 2 I contratti di affitto agricolo in cui la cosa affittata per la durata del contratto è
 
 situata interamente in una zona edificabile ai sensi dell’articolo 15 della legge del
@@ -124,15 +123,13 @@ godimento e di partecipazione ad essi relativi, disposizioni che deroghino alla 
 7
 8
 9
-10
 
 2
 
-RS 220
-Nuovo testo giusta il n. II art. 2 della LF del 15 dic. 1989 che modifica il CO (locazione e
-affitto), in vigore dal 1° lug. 1990 (RS 220 in fine, disp. fin. tit. VIII e VIIIbis).
-Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
+Nuovo testo giusta il n. II 7 dell’all. 1 al codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008 (RU 2008 3589;
+FF 2006 5815).
 RS 700
 
 221.213.2
@@ -145,7 +142,7 @@ Art. 4
 1 L’affitto agricolo è un contratto con cui il locatore si obbliga a concedere all’affit-
 
 tuario un’azienda o un fondo, per uso agricolo e perché ne raccolga i frutti ed i proventi, e l’affittuario si obbliga a pagargli in corrispettivo un fitto.
-2 …11
+2 …10
 
 Sezione 2: Diritto preferenziale di affitto
 Art. 5
@@ -158,7 +155,7 @@ affitto in favore dei discendenti del locatore che intendono esercirle personalm
 ne sono idonei.
 2 Il discendente può opporre questo diritto a un terzo soltanto se ne è fatta menzione
 
-nel registro fondiario.12
+nel registro fondiario.11
 3 Per altro, i Cantoni regolano i particolari e la procedura.
 
 Art. 6
@@ -181,17 +178,17 @@ almeno sei anni per i singoli fondi.
 La domanda deve essere presentata entro tre mesi dall’inizio dell’affitto.
 3 Una durata più breve è autorizzata quando circostanze personali o economiche di
 
-una parte o altri motivi obiettivi lo giustifichino.13
+una parte o altri motivi obiettivi lo giustifichino.12
+10
 11
 12
-13
 
-Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
+Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004 (RU 2003 4127;
+FF 2002 4208).
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
+(RU 2003 4127; FF 2002 4208).
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
+(RU 2008 3589; FF 2006 5815).
 
 3
 
@@ -319,9 +316,9 @@ Disposizioni di complemento e d’applicazione del CO
 
 4 Se la cosa affittata è situata in parte in una zona edificabile ai sensi dell’articolo 15
 
-della legge del 22 giugno 197914 sulla pianificazione del territorio, la disdetta può
-essere data per i fondi che non rientrano nel campo d’applicazione della LDFR15 e il
-contratto d’affitto può essere continuato senza tali fondi.16
+della legge del 22 giugno 197913 sulla pianificazione del territorio, la disdetta può
+essere data per i fondi che non rientrano nel campo d’applicazione della LDFR14 e il
+contratto d’affitto può essere continuato senza tali fondi.15
 Art. 17
 
 Risoluzione anticipata
@@ -339,7 +336,7 @@ Morte dell’affittuario
 
 1 La disdetta va data per scritto, con preavviso di sei mesi.
 2 Se la disdetta è data dal locatore, un discendente, il coniuge o il partner registrato
-dell’affittuario può dichiarare entro 30 giorni di subentrare nel contratto.17 In caso di
+dell’affittuario può dichiarare entro 30 giorni di subentrare nel contratto.16 In caso di
 concorso di aventi diritto, il locatore designa colui che subentrerà nel contratto.
 3 Se il subentrante non offre garanzie sufficienti per una gestione normale della cosa
 
@@ -360,19 +357,19 @@ al locatore che intende continuare l’affitto complementare di un determinato l
 o non chiede la conclusione di un nuovo contratto d’affitto, l’assuntore subentra nel
 contratto.
 
+13
 14
 15
 16
-17
 
 6
 
 RS 700
 RS 211.412.11
-Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
+Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008 (RU 2008 3589;
+FF 2006 5815).
 Nuovo testo giusta il n. 12 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
 221.213.2
 
@@ -400,8 +397,8 @@ può notificargli per scritto che, in caso di mancato pagamento entro sei mesi, 
 
 d’essere esente da colpa.
 
-Sezione 7: Obblighi dell’affittuario e del locatore18
-Art. 21a19
+Sezione 7: Obblighi dell’affittuario e del locatore17
+Art. 21a18
 
 Obbligo di gestire la cosa affittata
 
@@ -430,13 +427,13 @@ alla fine dell’affitto.
 affittata. È tenuto alle piccole riparazioni in conformità degli usi locali, segnatamente all’ordinaria manutenzione delle strade, dei passaggi, dei fossi, delle dighe,
 delle siepi, dei tetti, degli acquedotti e simili.
 
+17
 18
-19
 
 Originario titolo avanti l’art. 22. Nuovo testo giusta il n. I della LF del 20 giu. 2003,
-in vigore dal 1° gen. 2004 (RU 2003 4127 4130; FF 2002 4208).
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
+in vigore dal 1° gen. 2004 (RU 2003 4127; FF 2002 4208).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4127;
+FF 2002 4208).
 
 7
 
@@ -447,7 +444,7 @@ Disposizioni di complemento e d’applicazione del CO
 4 Le parti possono convenire che l’affittuario sia tenuto ad un obbligo di manuten-
 
 zione più esteso e a provvedere anche a grandi riparazioni.
-Art. 22a20
+Art. 22a19
 
 Migliorie e modificazioni da parte dell’affittuario
 
@@ -458,7 +455,7 @@ nonché a cambiamenti nella gestione della cosa che potrebbero assumere un’imp
 2 Il locatore che ha dato il suo consenso può esigere il ripristino dello stato originale
 
 solo se ciò è stato convenuto per scritto.
-Art. 22b21
+Art. 22b20
 
 Violazione degli obblighi dell’affittuario
 
@@ -502,17 +499,17 @@ Frutti
 
 frutti non ancora raccolti alla fine dell’affitto.
 2 Egli può nondimeno pretendere un’indennità adeguata per le sue spese.
-20
+19
 
-21
+20
 
 8
 
 Introdotto dal n. II art. 2 della LF del 15 dic. 1989 che modifica il CO (locazione e affitto)
-(RS 220 in fine, disp. fin. tit. VIII e VIIIbis) Nuovo testo giusta il n. I della LF del
-20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4127 4130; FF 2002 4208).
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
+(RU 1990 802; FF 1985 I 1202). Nuovo testo giusta il n. I della LF del 20 giu. 2003,
+in vigore dal 1° gen. 2004 (RU 2003 4127 4130; FF 2002 4208).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4127;
+FF 2002 4208).
 
 221.213.2
 
@@ -530,7 +527,7 @@ misura corrispondente ad un normale esercizio.
 
 vuto una minore quantità; se ne ha ricevuto una quantità maggiore, la deve compensare in natura od in denaro.
 
-Sezione 7bis 22: Diritto di ritenzione del locatore
+Sezione 7bis 21: Diritto di ritenzione del locatore
 Art. 25b
 A garanzia del fitto annuale scaduto e di quello in corso il locatore ha lo stesso diritto di ritenzione come in materia di locazione di locali commerciali.
 
@@ -565,18 +562,18 @@ b.
 
 l’affittuario è divenuto insolvente;
 
-c.23 il locatore, il suo coniuge o il suo partner registrato, un parente od affine
+c.22 il locatore, il suo coniuge o il suo partner registrato, un parente od affine
 stretto intende gestire personalmente la cosa affittata;
 d.
+21
 22
-23
 
 non si giustifica di mantenere l’azienda;
 
-Introdotta dal n. II art. 2 della LF del 15 dic. 1989 che modifica il CO (locazione e
-affitto), in vigore dal 1° lug. 1990 (RS 220 in fine, disp. fin. tit. VIII e VIIIbis).
+Introdotta dal n. II art. 2 della LF del 15 dic. 1989 che modifica il CO (locazione
+e affitto), in vigore dal 1° lug. 1990 (RU 1990 802; FF 1985 I 1202).
 Nuovo testo giusta il n. 12 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
 9
 
@@ -584,9 +581,9 @@ registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
 Disposizioni di complemento e d’applicazione del CO
 
-e.24 la cosa affittata è situata in parte in una zona edificabile ai sensi dell’articolo
-15 della legge del 22 giugno 197925 sulla pianificazione del territorio per i
-fondi che non rientrano nel campo d’applicazione della LDFR26.
+e.23 la cosa affittata è situata in parte in una zona edificabile ai sensi dell’articolo
+15 della legge del 22 giugno 197924 sulla pianificazione del territorio per i
+fondi che non rientrano nel campo d’applicazione della LDFR25.
 3 La decisione con cui l’autorità determina il fitto non vanifica in nessun caso la
 
 protrazione dell’affitto.
@@ -605,7 +602,7 @@ Sezione 9: Disposizioni imperative
 Art. 29
 Salvo disposizione contraria della legge, l’affittuario non può rinunciare anticipatamente ai diritti conferiti a lui o ai suoi eredi dalle disposizioni del presente capitolo. Ogni altro patto è nullo.
 
-Capitolo 3: Affitto particella per particella27
+Capitolo 3: Affitto particella per particella26
 Art. 30
 
 Obbligo dell’autorizzazione
@@ -624,19 +621,19 @@ Motivi che giustificano l’autorizzazione
 
 dell’inizio dell’affitto.
 
+23
 24
 25
 26
-27
 
 10
 
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
+(RU 2008 3589; FF 2006 5815).
 RS 700
 RS 211.412.11
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
+(RU 2008 3589; FF 2006 5815).
 
 Affitto agricolo
 
@@ -646,11 +643,11 @@ Affitto agricolo
 
 a.
 
-…28
+…27
 
 b.
 
-…29
+…28
 
 c.
 
@@ -658,7 +655,7 @@ non si giustifica di mantenere l’azienda agricola;
 
 d.
 
-l’azienda agricola è ubicata interamente o prevalentemente in una zona edificabile ai sensi dell’articolo 15 della legge federale del 22 giugno 197930 sulla pianificazione del territorio;
+l’azienda agricola è ubicata interamente o prevalentemente in una zona edificabile ai sensi dell’articolo 15 della legge federale del 22 giugno 197929 sulla pianificazione del territorio;
 
 e.
 
@@ -671,7 +668,7 @@ il locatore non è più in grado per ragioni personali, quali malattia grave od
 età avanzata, di continuare ad esercire personalmente l’intera azienda, bensì
 solo parte della stessa.
 
-g.31 invece dei fondi o delle parti di fondo affittati particella per particella, altri
+g.30 invece dei fondi o delle parti di fondo affittati particella per particella, altri
 oggetti ubicati in una posizione più favorevole per l’azienda o più idonei
 sono affittati a titolo complementare.
 2bis L’autorità permette inoltre l’affitto particella per particella di un’azienda agricola
@@ -679,7 +676,7 @@ sono affittati a titolo complementare.
 se:
 a.
 
-…32
+…31
 
 b.
 
@@ -689,13 +686,14 @@ c.
 
 nessun parente titolare di un diritto di prelazione o di un diritto all’attribuzione intende riprendere l’azienda agricola per la coltivazione diretta o
 nessun’altra persona che potrebbe chiedere l’attribuzione nella divisione
-successoria (art. 11 cpv. 2 della LF del 4 ott. 199133 sul diritto fondiario
+successoria (art. 11 cpv. 2 della LF del 4 ott. 199132 sul diritto fondiario
 rurale) vuole riprendere integralmente l’azienda per affittarla;
 
-d.34 il coniuge o il partner registrato che ha gestito l’azienda con il proprietario
-acconsente all’affitto particella per particella.35
-3 …36
+d.33 il coniuge o il partner registrato che ha gestito l’azienda con il proprietario
+acconsente all’affitto particella per particella.34
+3 …35
 
+27
 28
 29
 30
@@ -704,24 +702,23 @@ acconsente all’affitto particella per particella.35
 33
 34
 35
-36
 
-Abrogata dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-Abrogata dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
+Abrogata dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004 (RU 2003 4127;
+FF 2002 4208).
+Abrogata dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008 (RU 2008 3589; FF
+2006 5815).
 RS 700
-Introdotta dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999
-(RU 1998 3012 3013; FF 1996 IV 1).
-Abrogata dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
+Introdotta dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 3012;
+FF 1996 IV 1).
+Abrogata dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004 (RU 2003 4127;
+FF 2002 4208).
 RS 211.412.11
 Nuovo testo giusta il n. 12 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
-Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999
-(RU 1998 3012 3013; FF 1996 IV 1).
-Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 3012;
+FF 1996 IV 1).
+Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004 (RU 2003 4127;
+FF 2002 4208).
 
 11
 
@@ -741,11 +738,11 @@ fondo.
 glimento del contratto di affitto.
 
 …
-Art. 33 a 3537
+Art. 33 a 3536
 
-Capitolo 4: Fitto38
-Sezione 1: Principi39
-Art. 35a40
+Capitolo 4: Fitto37
+Sezione 1: Principi38
+Art. 35a39
 
 Disposizioni contrattuali
 
@@ -757,7 +754,7 @@ locale, salvo patto contrario.
 
 Art. 36
 
-Restrizioni di diritto pubblico41
+Restrizioni di diritto pubblico40
 
 1 Il fitto è soggetto al controllo dell’autorità; esso non deve eccedere la misura con-
 
@@ -773,22 +770,22 @@ computate nel fitto.
 
 per una cosa locata, o una cosa non agricola affittata, vincolata a un affitto prevalentemente agricolo.
 
+36
 37
 38
 39
 40
-41
 
 12
 
-Abrogati dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
-Originario titolo avanti l’art. 36.
-Originario titolo avanti l’art. 36.
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
+Abrogati dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008 (RU 2008 3589;
+FF 2006 5815).
+Originario tit. avanti l’art. 36.
+Originario tit. avanti l’art. 36.
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4127;
+FF 2002 4208).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4127;
+FF 2002 4208).
 
 221.213.2
 
@@ -800,8 +797,8 @@ Art. 37
 Fitto per un’azienda agricola
 
 Il fitto per un’azienda agricola si compone di:
-a.42 una percentuale adeguata del valore di reddito secondo l’articolo 10
-LDFR43;
+a.41 una percentuale adeguata del valore di reddito secondo l’articolo 10
+LDFR42;
 b.
 
 un’indennità corrispondente alla media delle spese del locatore per gli
@@ -816,7 +813,7 @@ Fitto per singoli fondi
 a.
 
 un interesse adeguato del valore di reddito ai sensi dell’articolo 6 della legge
-federale del 12 dicembre 194044 sullo sdebitamento di poderi agricoli;
+federale del 12 dicembre 194043 sullo sdebitamento di poderi agricoli;
 
 b.
 
@@ -857,12 +854,12 @@ Tasso d’interesse. Oneri del locatore
 medio delle ipoteche di primo grado secondo la media di più anni e lo adegua alle
 variazioni durevoli di quest’ultimo.
 
+41
 42
 43
-44
 
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
+(RU 2008 3589; FF 2006 5815).
 RS 211.412.11
 [CS 9 79; RU 1955 711, 1962 1323 art. 54 cpv. 1 n. 4, e cpv. 2, 1979 892. RU 1993 1410
 art. 93 lett. b]. Ora: dell’art. 10 della LF del 4 ott. 1991 sul diritto fondiario rurale
@@ -874,7 +871,7 @@ art. 93 lett. b]. Ora: dell’art. 10 della LF del 4 ott. 1991 sul diritto fondi
 
 Disposizioni di complemento e d’applicazione del CO
 
-2 …45
+2 …44
 3 Il
 
 Consiglio federale fissa l’ammontare considerato degli oneri del locatore
@@ -913,7 +910,7 @@ sono fare opposizione presso l’autorità competente per l’autorizzazione.
 
 conoscenza della conclusione del contratto o dell’adeguamento del fitto, ma in ogni
 caso entro due anni dall’inizio dell’affitto o dal momento dell’adeguamento del
-fitto.46
+fitto.45
 Art. 44
 
 Decisione dell’autorità
@@ -927,15 +924,15 @@ l’azienda agricola o per il fondo sia lecito.
 3 Essa notifica la sua decisione alle parti e la comunica all’autorità legittimata a fare
 opposizione.
 
+44
 45
-46
 
 14
 
-Abrogato dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
+Abrogato dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008 (RU 2008 3589;
+FF 2006 5815).
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
+(RU 2003 4127; FF 2002 4208).
 
 221.213.2
 
@@ -963,24 +960,13 @@ sezione.
 
 Capitolo 5: Procedura e autorità
 Sezione 1: Procedura e rimedi di diritto
-Art. 47
+Art. 4746
 
-Principi
+Procedura
 
-1 I Cantoni prevedono una procedura semplice e rapida.
-2 Il giudice e le autorità amministrative accertano i fatti d’ufficio. Le parti devono
-
-essere sentite.
-3 I Cantoni disciplinano la procedura nella misura in cui non sia regolata dalla pre-
-
-sente legge.
-Art. 48
-
-Procedura civile47
-
-1 Le controversie risultanti dal contratto d’affitto sono decise dal giudice.
-2 …48
-
+I Cantoni disciplinano la procedura amministrativa nella misura in cui non sia regolata dalla presente legge; alle azioni civili si applicano le disposizioni del Codice di
+procedura civile del 19 dicembre 200847.
+Art. 4848
 Art. 49
 
 Decisione d’accertamento dell’autorità amministrativa
@@ -992,20 +978,7 @@ particella, l’affitto complementare o l’ammontare del fitto possano essere a
 2 Essa può chiedere la decisione d’accertamento anche prima della conclusione del
 
 contratto.
-
-47
-48
-
-Nuovo testo giusta il n. 7 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RS 272).
-Abrogato dal n. 7 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
-
-15
-
-221.213.2
 Art. 50
-
-Disposizioni di complemento e d’applicazione del CO
 
 Ricorso all’autorità cantonale di ricorso
 
@@ -1015,6 +988,23 @@ gnate nel termine di 30 giorni dinnanzi all’autorità cantonale di ricorso.
 2 L’autorità di ricorso notifica la propria decisione alle parti e all’opponente; la
 
 comunica altresì all’autorità inferiore.
+
+46
+47
+48
+
+Nuovo testo giusta il n. II 7 dell’all. 1 al codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+RS 272
+Abrogato dal n. II 7 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+
+15
+
+221.213.2
+
+Disposizioni di complemento e d’applicazione del CO
+
 Art. 5149
 Art. 52
 
@@ -1049,23 +1039,6 @@ Art. 58
 1 Gli atti normativi cantonali fondati sulla presente legge devono essere portati a
 
 conoscenza del Dipartimento federale di giustizia e polizia.51
-49
-50
-51
-
-16
-
-Abogato dal n. 18 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-
-Affitto agricolo
-
-221.213.2
-
 2 Per l’entrata in vigore della presente legge i Cantoni adeguano le loro disposizioni
 
 d’esecuzione e l’organizzazione delle loro autorità.
@@ -1073,76 +1046,36 @@ d’esecuzione e l’organizzazione delle loro autorità.
 
 nali contrarie.
 
-Sezione 2:
-Modificazione e abrogazione di disposizioni del diritto federale
-Art. 59
-1. La legge federale del 16 dicembre 194352 sull’organizzazione giudiziaria
-è modificata come segue:
-Art. 100 lett. m
-…
-2. La legge federale del 12 giugno 195153 sulla conservazione della proprietà
-fondiaria agricola è modificata come segue:
-Capo quinto: Del contratto d’affitto
-(art. 23–27)
-Abrogato
-Art. 44 cpv. 1
-…
-3. Il Codice delle obbligazioni54 è modificato come segue:
-Art. 275a55
-…
-Art. 281 marginale56
-…
-52
+49
+50
+51
 
-53
-54
-55
-56
+16
 
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
-1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
-1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36
-n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a, 1990 938 n.
-III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4,
-1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5,
-1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416
-n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2,
-2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543
-all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
-all. n. 7. RU 2006 1205 art. 131 cpv. 1]
-[RU 1552 419, 1973 93 n. I 3. RU 1993 1410 art. 93 lett. a].
-RS 220
-Questo art. è abrogato.
-Questo art. ha ora un nuovo testo.
-
-17
+Abrogato dal n. 18 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+Abrogato dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008 (RU 2008 3589;
+FF 2006 5815).
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4127; FF 2002 4208).
 
 221.213.2
 
-Disposizioni di complemento e d’applicazione del CO
+Affitto agricolo
 
-Art. 281bis e 281ter 57
-Abrogati
-Art. 284 cpv. 258
-…
-Art. 286 marginale59
-…
-Art. 28760
-Abrogato
-Art. 29061
-…
-Art. 29262
-…
-Art. 296, 300 e 30163
-…
-4. La legge federale del 21 dicembre 196064 concernente il controllo dei fitti agricoli
+Sezione 2:
+Modificazione e abrogazione di disposizioni del diritto federale
+Art. 59
+
+1. a 3. …52
+4. La legge federale del 21 dicembre 196053 concernente il controllo dei fitti agricoli
 è abrogata.
 
 Sezione 3: Disposizioni transitorie
 Art. 60
 
 Disposizioni transitorie relative all’entrata in vigore
-il 20 ottobre 198665
+il 20 ottobre 198654
 
 1 Eccettuate le disposizioni sulla durata dell’affitto, sull’affitto particella per parti-
 
@@ -1152,41 +1085,15 @@ da questa regolata.
 2 Se la data in cui l’affitto è iniziato non può essere determinata, si presume che l’af-
 
 fitto sia iniziato al termine primaverile del 1973 previsto dall’uso locale.
-57
-58
-59
-60
-61
-62
-63
-64
-65
-
-18
-
-Questi arti. hanno ora un nuovo testo.
-Questo art. ha ora un nuovo testo.
-Questo art. ha ora un nuovo testo.
-Questo art. ha ora un nuovo testo.
-Questo art. ha ora un nuovo testo.
-Questo art. ha ora un nuovo testo.
-Questi articoli hanno ora un nuovo testo.
-[RU 1961 286, 1973 99 n. I 4. RU 1987 405]
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4127
-4130; FF 2002 4208).
-
-221.213.2
-
-Affitto agricolo
-
 3 Se la disdetta è stata data prima dell’entrata in vigore della presente legge per un
+
 termine che coincide con la data dell’entrata in vigore della presente legge o ad essa
 successivo, la parte interessata può chiedere entro 30 giorni dall’entrata in vigore
 della presente legge la protrazione giudiziale dell’affitto secondo le nuove disposizioni.
 4 Le azioni e le domande pendenti sono decise secondo il diritto in vigore al momen-
 
 to della sentenza o della decisione.
-Art. 60a66
+Art. 60a55
 
 Disposizioni transitorie relative alla modifica del 20 giugno 2003
 
@@ -1197,15 +1104,35 @@ per la durata legale dell’affitto o per la durata più lunga stabilita nel con
 per la durata dell’affitto protratto giudizialmente.
 2 Se un siffatto contratto è disdetto per la fine della durata dell’affitto e l’affittuario
 
-chiede la protrazione giudiziale, l’intenzione del locatore di affittare l’azienda particella per particella non impedisce che si possa ragionevolmente pretendere da lui la
+chiede la protrazione giudiziale, l’intenzione del locatore di affittare l’azienda parti-
+
+52
+53
+54
+55
+
+Le modifiche possono essere consultate alla RU 1986 926.
+[RU 1961 286, 1973 99 n. I 4. RU 1987 405]
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4127;
+FF 2002 4208).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4127;
+FF 2002 4208).
+
+17
+
+221.213.2
+
+Disposizioni di complemento e d’applicazione del CO
+
+cella per particella non impedisce che si possa ragionevolmente pretendere da lui la
 protrazione dell’affitto.
-Art. 60b67
+Art. 60b56
 
 Disposizioni transitorie relative alla modifica del 5 ottobre 2007
 
 1 I contratti d’affitto relativi a fondi adibiti all’agricoltura, qualora la cosa affittata
 
-sia interamente situata in una zona edificabile secondo l’articolo 15 della legge federale del 22 giugno 197968 sulla pianificazione del territorio, rimangono sottoposti al
+sia interamente situata in una zona edificabile secondo l’articolo 15 della legge federale del 22 giugno 197957 sulla pianificazione del territorio, rimangono sottoposti al
 diritto in materia di affitto agricolo per la durata legale dell’affitto o, se più lunga,
 per la durata stabilita nel contratto o protratta giudizialmente.
 2 I contratti d’affitto relativi ad aziende agricole che non soddisfano più le esigenze
@@ -1213,34 +1140,23 @@ per la durata stabilita nel contratto o protratta giudizialmente.
 quanto alla dimensione minima (art. 1 cpv. 1 lett. b) sussistono come contratti relativi ad aziende agricole per la durata legale dell’affitto o, se più lunga, per la durata
 stabilita nel contratto o protratta giudizialmente.
 
-66
-67
-68
-
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
-(RU 2008 3589 3591; FF 2006 5815).
-RS 700
-
-19
-
-221.213.2
-
-Disposizioni di complemento e d’applicazione del CO
-
 Sezione 4: Referendum ed entrata in vigore
 Art. 61
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 20 ottobre 198669
-Art. 36 a 46, 54 cpv. 1 comma 4 e 5, 59 n. 4: 25 febbraio 198770.
+Data dell’entrata in vigore: 20 ottobre 198658
+Art. 36 a 46, 54 cpv. 1 comma 4 e 5, 59 n. 4: 25 febbraio 198759.
 
-69
-70
+56
+57
+58
+59
 
-20
+18
 
-DCF del 2 giu. 1986 (RU 1986 943).
+Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008 (RU 2008 3589;
+FF 2006 5815).
+RS 700
+DCF del 2 giu. 1986.
 O dell’11 feb. 1987 (RU 1987 405).
