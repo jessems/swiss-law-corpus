@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.1"
 title: "Gesetz über die öffentlichen Gaststätten und den Tanz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/27171/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/27175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5879"
 format: "pdf"
 ---
@@ -46,6 +46,7 @@ Art. 2
 Anwendungsbereich
 a) Dem Gesetz unterstellte Tätigkeiten
 Diesem Gesetz sind folgende Tätigkeiten unterstellt:
+
 1
 
 Öffentliche Gaststätten und Tanz – G
@@ -68,8 +69,8 @@ b) Dem Gesetz nicht unterstellte Tätigkeiten
 
 a) die Beherbergung, der Verkauf und die Abgabe von Speisen und
 Getränken durch Spitäler, Alters- und Pflegeheime oder ähnliche
-Betriebe, soweit diese Dienstleistungen dazu bestimmt sind, die
-eigenen Bedürfnisse zu decken;
+Betriebe, soweit diese Dienstleistungen dazu bestimmt sind, die eigenen
+Bedürfnisse zu decken;
 b) die Beherbergung, der Verkauf und die Abgabe von Speisen und
 Getränken durch Erziehungs-, Lehr- oder Bildungsanstalten und
 ähnliche Anstalten, soweit diese Dienstleistungen nur für die
@@ -83,24 +84,30 @@ Erfrischungsräumen von Fabriken, Kantinen auf Bauplätzen und
 der betreffenden Betriebe vorbehalten ist und der Getränkehandel nicht
 mit der Absicht betrieben wird, einen Gewinn zu erzielen;
 e) der Verkauf von Speisen und Getränken zum Mitnehmen.
-2 Im Übrigen sind die Bestimmungen der Bundesgesetzgebung
-vorbehalten.
+2 Im Übrigen sind die Bestimmungen der Bundesgesetzgebung vorbehalten.
 2. Kapitel
 Vollzugsorgane
 Art. 4
+
 Staatsrat
+
 1 Der Staatsrat übt die Oberaufsicht über die öffentlichen Gaststätten und
+
 den Tanz aus.
 2 Er erlässt die Ausführungsbestimmungen zu diesem Gesetz.
+
 2
 
 Öffentliche Gaststätten und Tanz – G
 
+Art. 5
+
 952.1
 
-Art. 5
 Direktion
+
 1 Die für die Gewerbepolizei zuständige Direktion 1) (die Direktion) sorgt
+
 für die Anwendung dieses Gesetzes und der Ausführungsbestimmungen.
 2 Sie hat insbesondere folgende Befugnisse:
 a) Sie erteilt und entzieht die Patente, mit Ausnahme der Patente K.
@@ -112,23 +119,26 @@ e) Sie setzt die Betriebsabgabe für die Patente, mit Ausnahme der
 Patente K, fest.
 f) ...
 g) ...
-h) Sie ernennt die Mitglieder der in Artikel 12 vorgesehenen
-Kommission.
+h) Sie ernennt die Mitglieder der in Artikel 12 vorgesehenen Kommission.
 i) ...
 j) Sie genehmigt das Programm des Fachkurses.
 k) ...
 l) Sie genehmigt den Namen einer öffentlichen Gaststätte sowie dessen
 Änderung.
-m) Sie setzt die ausserordentlichen Öffnungszeiten nach Artikel 46a Abs.
-1 fest.
+m) Sie setzt die ausserordentlichen Öffnungszeiten nach Artikel 46a Abs. 1
+fest.
 3 Im Übrigen fällt sie die Entscheide, für die dieses Gesetz oder dessen
 Ausführungsbestimmungen nicht die Zuständigkeit einer anderen Behörde
 vorsehen.
 1) Heute: Sicherheits- und Justizdirektion.
 
 Art. 6
+
 Amt
-1 Das Amt für Gewerbepolizei (das Amt) ist das Vollzugsorgan der
+
+1
+
+Das Amt für Gewerbepolizei (das Amt) ist das Vollzugsorgan der
 Direktion.
 2 Es hat folgende Befugnisse:
 a) Es setzt die Frist für eine vorläufige Betriebsnutzung fest und gewährt
@@ -146,8 +156,11 @@ Tätigkeiten im Kanton, die in den Geltungsbereich dieses Gesetzes
 fallen.
 3 Es erfüllt die Aufgaben, die das Ausführungsreglement ihm überträgt.
 Art. 7
+
 Kantonspolizei
+
 1 Die Kantonspolizei kontrolliert:
+
 a) die Einhaltung der Schliessungszeiten der öffentlichen Gaststätten
 sowie den Zeitplan der Veranstaltungen, die mit einer in diesem Gesetz
 vorgesehenen Bewilligung organisiert werden;
@@ -160,7 +173,9 @@ Nebenräume zu inspizieren. Die Wohnungen und die Zimmer des
 Betriebsleiters, der Angestellten und der Gäste können jedoch nur gemäss
 den Bestimmungen der Strafprozessordnung inspiziert werden.
 Art. 8
+
 Oberamtmann
+
 Der Oberamtmann hat folgende Befugnisse:
 a) Er erteilt und entzieht das Patent K und setzt die Betriebsabgabe für
 dieses Patent fest.
@@ -181,11 +196,14 @@ Art. 9–11
 
 Öffentliche Gaststätten und Tanz – G
 
+Art. 12
+
 952.1
 
-Art. 12
 Fachprüfungskommission
+
 1 Die Kommission für Wirtefachprüfungen setzt sich aus fünf Mitgliedern
+
 zusammen. Ein Mitglied vertritt die Direktion; drei Mitglieder werden auf
 Vorschlag der betreffenden Berufskreise ernannt.
 2 Die Mitglieder werden für eine Amtsperiode von vier Jahren ernannt.
@@ -196,14 +214,14 @@ vor, die mit der Prüfung der Anwärter betraut sind.
 3. Kapitel
 Rechtsmittel
 Art. 13
+1
+
 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar.
 2 Die Entscheide der Fachprüfungskommission können vorgängig mit
 Beschwerde bei der Direktion angefochten werden.
 3 ...
-1
-
 2. TITEL
 Hotellerie- und Restaurationsgewerbe
 1. Kapitel
@@ -217,22 +235,27 @@ B Patent für einen Betrieb mit Alkohol;
 C Patent für einen Betrieb ohne Alkohol;
 D Patent für ein Dancing oder ein Kabarett;
 E Zusatzpatent für eine Hotelbar;
+F Patent für ein Nachtrestaurant;
 5
 
 Öffentliche Gaststätten und Tanz – G
 
 952.1
 
-F Patent für ein Nachtrestaurant;
 G Patent für einen Betrieb, der einem Lebensmittelgeschäft angegliedert
 ist;
 H Sonderpatent;
 I Patent für einen hotelähnlichen Betrieb;
 K Patent von kurzer Dauer;
-T Traiteurpatent.
+T Traiteurpatent;
+U Patent für eine Bar, die zu einem Raum zur Ausübung der Prostitution
+gehört.
 Art. 15
+
 Patent A
+
 1 Das Patent A berechtigt den Inhaber, Gäste zu beherbergen, Speisen und
+
 Getränke, die an Ort und Stelle konsumiert werden können, abzugeben
 sowie solche zum Mitnehmen zu verkaufen.
 2 ...
@@ -241,15 +264,17 @@ Patent B
 Das Patent B berechtigt den Inhaber, Getränke, die an Ort und Stelle
 konsumiert werden können, abzugeben sowie solche zum Mitnehmen zu
 verkaufen. Für Restaurationsbetriebe berechtigt es den Inhaber ausserdem,
-Speisen, die an Ort und Stelle konsumiert werden können, abzugeben
-sowie solche zum Mitnehmen zu verkaufen.
+Speisen, die an Ort und Stelle konsumiert werden können, abzugeben sowie
+solche zum Mitnehmen zu verkaufen.
 Art. 17
 Patent C
 Das Patent C berechtigt den Inhaber, Speisen und Getränke ohne Alkohol,
 die an Ort und Stelle konsumiert werden können, abzugeben sowie solche
 zum Mitnehmen zu verkaufen.
 Art. 18
+
 Patent D
+
 Das Patent D für ein Dancing oder ein Kabarett berechtigt den Inhaber,
 Speisen und Getränke, die an Ort und Stelle konsumiert werden können,
 abzugeben sowie Darbietungen vorzuführen; der Inhaber muss über eine
@@ -272,26 +297,34 @@ Zimmer werden höchstens zwei Erwachsenenbetten angerechnet.
 weniger Betten erteilt werden, wenn dieser in ländlicher Gegend liegt und
 der Förderung des Tourismus dient.
 Art. 20
+
 Patent F
+
 1 Das Patent F für ein Nachtrestaurant berechtigt den Inhaber, Speisen und
+
 Getränke, die an Ort und Stelle konsumiert werden können, abzugeben
 sowie solche zum Mitnehmen zu verkaufen.
 2 Auf dem Kantonsgebiet können vier Patente dieser Kategorie erteilt
 werden, wovon eines ausschliesslich und zu besonderen Bedingungen
 einem Kasinobetrieb vorbehalten ist.
 Art. 21
+
 Patent G
+
+1
+
 Das Patent G berechtigt den Inhaber, in beschränktem Rahmen jene
 Speisen und Getränke zum Konsum an Ort und Stelle abzugeben, die in
 einem ständig geöffneten Lebensmittelgeschäft hauptsächlich zum
 Mitnehmen verkauft werden.
 2 Dieses Patent berechtigt jedoch nicht zum mobilen Verkauf von Speisen
 und Getränken in einer beweglichen oder temporären Einrichtung.
-1
-
 Art. 22
+
 Patent H
+
 1 Das Patent H berechtigt den Inhaber, im Rahmen eines nicht dauerhaften
+
 oder saisonbedingten sportlichen, kulturellen oder sozialen Anlasses
 Speisen und Getränke zum Konsum an Ort und Stelle anzubieten und
 ausnahmsweise zum Mitnehmen zu verkaufen.
@@ -311,11 +344,14 @@ der Gemeinschaft nötig ist.
 
 Öffentliche Gaststätten und Tanz – G
 
+Art. 23
+
 952.1
 
-Art. 23
 Patent I
+
 1
+
 Das Patent I berechtigt den Inhaber, einen hotelähnlichen
 Beherbergungsbetrieb für mehr als fünf Personen zu führen, z. B. eine
 Gemeinschaftsunterkunft, einen Lagerplatz für Zelte, Wohnwagen,
@@ -324,31 +360,39 @@ Bungalows oder eine Unterkunftsstätte in einem Bauernhof.
 Getränke, die an Ort und Stelle konsumiert werden können, zu den im
 Ausführungsreglement festsetzen Bedingungen abzugeben.
 Art. 24
+
 Patent K
+
 Das Patent K wird für eine Veranstaltung von kurzer Dauer erteilt, z. B.
 eine Messe, eine Kermesse, eine Versammlung, eine Sportveranstaltung
 oder ein Volksfest. Es überträgt die im Ausführungsreglement in groben
 Zügen festgelegten Rechte und Pflichten.
-Art. 24a Patent T
+Art. 24a
+
+Patent T
+
 Das Patent T berechtigt den Inhaber, Mahlzeiten für Dritte in deren
 Wohnung oder an anderen Orten anzubieten, indem Leistungen analog
 jenen eines Gastwirts erbracht werden, namentlich die Zubereitung, die
 Lieferung und das Servieren von Speisen und Getränken.
+Art. 24b Patent U
+1 Das Patent U berechtigt den Inhaber, in beschränktem Rahmen Getränke
+zum Konsum an Ort und Stelle in einem Raum abzugeben, der zur
+Ausübung der Prostitution bestimmt ist.
+2 Die Spezialvorschriften über die Ausübung der Prostitution bleiben
+ausdrücklich vorbehalten.
 2. KAPITEL
 Bedingungen für die Erteilung und den Entzug des Patentes
 1. Abschnitt
 Allgemeines
 Art. 25
+
 Grundsatz
+
 1 Das Patent ist persönlich und unübertragbar. Es wird der Person erteilt,
+
 die den Betrieb selber leitet oder für die zeitweilige Veranstaltung
 verantwortlich ist.
-2 Es wird für eine beschränkte Dauer, eine bestimmte Tätigkeit, einen
-bestimmten Ort und bestimmte Räumlichkeiten ausgestellt. Es kann zudem
-mit Auflagen und Bedingungen verbunden werden.
-3 Ist der Betriebsführer nicht selber Eigentümer der Liegenschaft, in der er
-eine Gaststätte führen will, so muss er die Zustimmung des Eigentümers
-haben.
 
 8
 
@@ -356,13 +400,26 @@ haben.
 
 952.1
 
+2 Es
+
+wird für eine beschränkte Dauer, eine bestimmte Tätigkeit, einen
+bestimmten Ort und bestimmte Räumlichkeiten ausgestellt. Es kann zudem
+mit Auflagen und Bedingungen verbunden werden.
+3 Ist der Betriebsführer nicht selber Eigentümer der Liegenschaft, in der er
+eine Gaststätte führen will, so muss er die Zustimmung des Eigentümers
+haben.
 Art. 26
+
 Juristische Person
+
 Will eine juristische Person einen Betrieb führen, so wird das Patent einem
 verantwortlichen Betriebsleiter erteilt.
 Art. 27
+
 Persönliche Anforderungen
+
 1 Das Patent wird einer Person erteilt:
+
 a) mit Schweizer Bürgerrecht, mit Bürgerrecht eines Mitgliedstaats der
 Europäischen Union oder eines Mitgliedstaats der Europäischen
 Freihandelsassoziation; Personen mit Bürgerrecht anderer Staaten
@@ -380,82 +437,81 @@ Ehegatten oder vom eingetragenen Partner des Betriebsführers und den
 werden, soweit diese bei der Betriebsführung eine verantwortliche Stellung
 einnehmen.
 Art. 28
-...
 
 Im Bau oder im Umbau befindlicher Betrieb
 
+...
 Art. 29
 Anzahl Patente
 1 Eine Person kann nur ein Patent erlangen.
 2 Sie kann jedoch mehrere Patente erlangen, wenn die von ihr geführten
 Betriebe sich in derselben Liegenschaft befinden oder eine geschäftliche
 Einheit bilden.
+
+9
+
+Öffentliche Gaststätten und Tanz – G
+
 Art. 30
+
+952.1
 
 Gültigkeitsdauer der Patente
 
 1 Die Patente haben folgende Gültigkeitsdauer:
 
 a) die Patente A, B, C, D, E, F und I: 5 Jahre;
-b) die Patente G, H und T: 1–3 Jahre;
+b) die Patente G, H, T und U: 1–3 Jahre;
 c) das Patent K: 1 – 20 Tage.
-9
-
-Öffentliche Gaststätten und Tanz – G
-
-952.1
-
 2 Die Gültigkeitsdauer der Patente kann gekürzt werden, wenn besondere
-
 Umstände es erfordern.
-
 3 Die Patente, mit Ausnahme des Patentes K, werden von Amtes wegen zu
-
 den im Ausführungsreglement festgelegten Bedingungen erneuert.
 2. Abschnitt
 Fachkenntnisse
 Art. 31
-
 Kantonaler Fähigkeitsausweis
-
 1 Wer ein Patent A, B, C, D oder F erlangen will, muss im Besitz eines
-
 kantonalen Fähigkeitsausweises für Betriebsführer öffentlicher Gaststätten
 sein.
 2 Wer ein Patent H oder I erlangen will, muss nur in den im
 Ausführungsreglement vorgesehenen Fällen im Besitz eines solchen
 Ausweises sein.
-3 Wer ein Patent G oder T erlangen will, muss im Besitz einer Bestätigung
-sein, wonach er oder sie die im Ausführungsreglement vorgesehene
-Ausbildung besucht hat.
+3 Wer ein Patent G, T oder U erlangen will, muss nachweisen können, dass
+die im Ausführungsreglement vorgesehene Ausbildung besucht wurde.
 Art. 32
 Kurse und Eignungsprüfungen
 1 Den Fähigkeitsausweis erlangt, wer eine Prüfung bestanden hat, bei der
 festgestellt wurde, dass die geprüfte Person für die Führung eines Betriebs
 die nötigen Kenntnisse im Hinblick auf die vom Gesetz festgelegten Ziele
 besitzt.
-2 Prüfungskandidaten müssen den von den Berufsverbänden in
+2
+Prüfungskandidaten müssen den von den Berufsverbänden in
 Zusammenarbeit mit der Direktion organisierten Fachkurs besucht haben.
 3 Das Ausführungsreglement legt für jedes Patent die Kursprogramme und
 die zu prüfenden Fächer unter Berücksichtigung der erworbenen Zeugnisse
 und Diplome oder der Berufserfahrung fest.
 Art. 33
-...
 
 Fachkurs
 
-Art. 34
-Ausnahmen
-1 Stirbt der Patentinhaber, so können der überlebende Ehegatte, der
-eingetragene Partner, die Kinder oder der Geschäftspartner des
-Betriebsführers den Betrieb ohne Fähigkeitsausweis während der für die
+...
 
 10
 
 Öffentliche Gaststätten und Tanz – G
 
+Art. 34
+
 952.1
 
+Ausnahmen
+
+1
+
+Stirbt der Patentinhaber, so können der überlebende Ehegatte, der
+eingetragene Partner, die Kinder oder der Geschäftspartner des
+Betriebsführers den Betrieb ohne Fähigkeitsausweis während der für die
 Erlangung dieses Ausweises nötigen Zeit, die von der Behörde festgesetzt
 wird, weiterführen.
 2 Dasselbe gilt für den Ehegatten oder den eingetragenen Partner, wenn der
@@ -473,20 +529,21 @@ mitgewirkt hat.
 Räumlichkeiten
 Art. 36
 1 Jeder Betrieb muss den in der Spezialgesetzgebung auf dem Gebiet der
+
 Bau-, Feuer- und Gesundheitspolizei vorgesehenen Anforderungen für
 Sicherheit, Sauberkeit und Hygiene genügen. Die Bestimmungen auf dem
 Gebiet des Umweltschutzes bleiben vorbehalten.
-2 Der Betriebsführer stellt so weit möglich Nichtraucher- und
-Rauchertische zur Verfügung. Die Nichtrauchertische müssen deutlich
-gekennzeichnet werden.
+2 Der Betriebsführer stellt so weit möglich Nichtraucher- und Rauchertische
+zur Verfügung. Die Nichtrauchertische müssen deutlich gekennzeichnet
+werden.
 3 Das Ausführungsreglement nennt die besonderen Bedingungen, die jeder
 Betrieb je nach Art des Patentes, dem er unterstellt ist, zusätzlich erfüllen
 muss.
 4 Die auf öffentlichem oder privatem Grund gelegene Terrasse einer
 öffentlichen Gaststätte wird bei der Prüfung des Patentgesuchs mit
 einbezogen. Die Bestimmungen der Gesetzgebung über die Benützung des
-öffentlichen Grundes und der Gesetzgebung über die Raumplanung und
-das Bauwesen bleiben vorbehalten.
+öffentlichen Grundes und der Gesetzgebung über die Raumplanung und das
+Bauwesen bleiben vorbehalten.
 
 11
 
@@ -501,13 +558,18 @@ Art. 37
 5. Abschnitt
 Entzug des Patentes
 Art. 38
+
 Fakultativer Entzug
+
 Das Patent kann entzogen werden, wenn der Betriebsführer die von diesem
-Gesetz, dessen Ausführungsreglement oder von der Gesetzgebung über
-den Tourismus auferlegten Pflichten nicht erfüllt.
+Gesetz, dessen Ausführungsreglement oder von der Gesetzgebung über den
+Tourismus auferlegten Pflichten nicht erfüllt.
 Art. 39
+
 Obligatorischer Entzug
+
 1 Das Patent muss entzogen werden, wenn eine der Voraussetzungen für
+
 dessen Erteilung nicht mehr erfüllt ist.
 2 Es muss ferner demjenigen Betriebsführer entzogen werden:
 a) dessen Betrieb innert drei Jahren zum zweiten Mal vorläufig
@@ -515,8 +577,8 @@ geschlossen werden musste;
 b) der innert fünf Jahren zweimal wegen grober Verletzung dieses
 Gesetzes verurteilt wurde;
 c) in dessen Betrieb schwer wiegende unordentliche Zustände herrschen
-oder gegen die guten Sitten verstossende Handlungen begangen
-worden sind;
+oder gegen die guten Sitten verstossende Handlungen begangen worden
+sind;
 d) ...
 Art. 40
 Neues Patentgesuch
@@ -524,6 +586,13 @@ Neues Patentgesuch
 während der der Betriebsführer kein neues Patentgesuch stellen kann.
 2 Diese Frist beginnt mit dem Tag, an dem der Entzugsentscheid
 rechtskräftig geworden ist.
+3. Kapitel
+Abgaben und Gebühren
+Art. 41
+
+Grundsätze
+
+1 Jedes Patent unterliegt:
 
 12
 
@@ -531,19 +600,18 @@ rechtskräftig geworden ist.
 
 Öffentliche Gaststätten und Tanz – G
 
-3. Kapitel
-Abgaben und Gebühren
-Art. 41
-Grundsätze
-1 Jedes Patent unterliegt:
 a) einer Erteilungsgebühr;
 b) einer Betriebsabgabe;
 c) einer Erneuerungsgebühr.
 2 Der Staatsrat setzt den Tarif für die Gebühren fest, die für die in
 Anwendung dieses Gesetzes getroffenen Entscheide erhoben werden.
 Art. 42
+
 Betriebsabgabe
-1 Die Betriebsabgabe wird aufgrund der Art, des Umsatzes und der
+
+1
+
+Die Betriebsabgabe wird aufgrund der Art, des Umsatzes und der
 Öffnungsdauer des Betriebes festgesetzt. Sie wird jährlich erhoben.
 2 Sie liegt zwischen folgenden Mindest- und Höchstbeträgen:
 Minimum
@@ -554,7 +622,7 @@ Fr.
 
 Fr.
 
-a) Patent A, B, E, G, H, I, T
+a) Patent A, B, E, G, H, I, T, U
 100.–
 4000.–
 b) Patent C
@@ -576,24 +644,28 @@ durchgeführt werden;
 b) 40 % für den Tourismusförderungsfonds;
 c) der Saldo für den Staat.
 Art. 43
+
 Schuldner
+
 Die Betriebsabgabe sowie die Erteilungs- und Erneuerungsgebühren sind
 vom Patentinhaber geschuldet.
+Art. 44
+
+Verzugszinsen
+
+1 Verzugszinsen sind ab dem auf der Rechnung erwähnten Verfalltag an
+
+geschuldet.
+2 Ihr Satz entspricht demjenigen, der jährlich von der für die direkten
+Steuern zuständigen Direktion 1) für den Bezug der Steuerforderungen
+festgesetzt wird.
+1) Heute: Finanzdirektion.
 
 13
 
 Öffentliche Gaststätten und Tanz – G
 
 952.1
-
-Art. 44
-Verzugszinsen
-1 Verzugszinsen sind ab dem auf der Rechnung erwähnten Verfalltag an
-geschuldet.
-2 Ihr Satz entspricht demjenigen, der jährlich von der für die direkten
-Steuern zuständigen Direktion 1) für den Bezug der Steuerforderungen
-festgesetzt wird.
-1) Heute: Finanzdirektion.
 
 4. Kapitel
 Betriebsführung
@@ -613,8 +685,8 @@ Art. 46
 a) Im Allgemeinen
 1 Die Betriebe mit einem Patent A, B, C, I oder K dürfen um 6.00 Uhr
 geöffnet werden . Sie müssen von Montag bis Donnerstag spätestens um
-23.30 Uhr und am Freitag, Samstag und Sonntag um 24.00 Uhr
-geschlossen werden.
+23.30 Uhr und am Freitag, Samstag und Sonntag um 24.00 Uhr geschlossen
+werden.
 2 Die Betriebe mit einem Patent D für ein Dancing oder ein Kabarett dürfen
 von 14.00 Uhr bis 4.00 Uhr geöffnet werden.
 3 ...
@@ -624,6 +696,13 @@ von 14.00 Uhr bis 4.00 Uhr geöffnet werden.
 11.00 Uhr bis 6 Uhr geöffnet werden.
 7 Die Betriebe mit einem Patent G dürfen nur zu den Öffnungszeiten des
 Lebensmittelgeschäfts, dem sie angegliedert sind, geöffnet werden.
+8 Für die Betriebe mit einem Patent H werden die Öffnungszeiten im
+Ausführungsreglement geregelt.
+Art. 46a abis) Ausserordentliche Öffnungszeiten
+1 Für Anlässe von nationaler Bedeutung kann die Direktion unter
+Berücksichtigung der betroffenen Regionen und der Kategorien der
+betroffenen Gaststätten ausserordentliche Öffnungszeiten für Gaststätten
+festsetzen.
 
 14
 
@@ -631,23 +710,16 @@ Lebensmittelgeschäfts, dem sie angegliedert sind, geöffnet werden.
 
 952.1
 
-8 Für
+2 Im Rahmen der zeitlich beschränkten Bewilligungen, die er erteilt, verfügt
 
-die Betriebe mit einem Patent H werden die Öffnungszeiten im
-Ausführungsreglement geregelt.
-
-Art. 46a abis) Ausserordentliche Öffnungszeiten
-1 Für Anlässe von nationaler Bedeutung kann die Direktion unter
-Berücksichtigung der betroffenen Regionen und der Kategorien der
-betroffenen Gaststätten ausserordentliche Öffnungszeiten für Gaststätten
-festsetzen.
-2 Im Rahmen der zeitlich beschränkten Bewilligungen, die er erteilt,
-verfügt der Oberamtmann für Anlässe von kantonaler oder regionaler
-Bedeutung über die gleiche Zuständigkeit.
+der Oberamtmann für Anlässe von kantonaler oder regionaler Bedeutung
+über die gleiche Zuständigkeit.
 Art. 47
+
 b) Vorverlegung der Öffnungszeit
-Auf begründetes Gesuch hin kann der Oberamtmann die Öffnungszeit
-eines Betriebes mit einem Patent A, B oder I mit Büvette um eine Stunde
+
+Auf begründetes Gesuch hin kann der Oberamtmann die Öffnungszeit eines
+Betriebes mit einem Patent A, B oder I mit Büvette um eine Stunde
 vorverlegen.
 Art. 48
 c) Verlängerung der Öffnungszeit
@@ -667,39 +739,42 @@ die Gebühren fest.
 4 Bei Veranstaltungen von allgemeinem Interesse kann der Oberamtmann
 die Verlängerungsbewilligungen von der Gebühr befreien.
 Art. 49
+
 d) Nächtliche Öffnungszeit
-1 Auf Gesuch hin kann der Oberamtmann die Verlängerung der
+
+1
+
+Auf Gesuch hin kann der Oberamtmann die Verlängerung der
 Öffnungszeit für eine öffentliche Gaststätte mit einem Patent A, B oder C
 für Samstag und Sonntag zu den im Reglement festgelegten Bedingungen
 bis 3.00 Uhr bewilligen.
+2 Er holt vorgängig die Stellungnahme der Direktion, der betroffenen
+Gemeinde sowie des Amtes für Umwelt ein.
+Art. 49bis Benützung der Räume
+Die Räume einer öffentlichen Gaststätte dürfen nur während den
+bewilligten Öffnungszeiten benützt werden.
+Art. 50
 
+Öffentliche Ordnung und Ruhe
+
+1 Der Betriebsführer sorgt für die Aufrechterhaltung der Ordnung in seinem
+
+Betrieb; wenn nötig, benachrichtigt er die Polizei.
 15
 
 Öffentliche Gaststätten und Tanz – G
 
 952.1
 
-2
+2 Er
 
-Er holt vorgängig die Stellungnahme der Direktion, der betroffenen
-Gemeinde sowie des Amtes für Umwelt ein.
-
-Art. 49bis Benützung der Räume
-Die Räume einer öffentlichen Gaststätte dürfen nur während den
-bewilligten Öffnungszeiten benützt werden.
-Art. 50
-Öffentliche Ordnung und Ruhe
-Der Betriebsführer sorgt für die Aufrechterhaltung der Ordnung in
-seinem Betrieb; wenn nötig, benachrichtigt er die Polizei.
-2 Er ergreift alle nötigen Massnahmen, damit die Nachbarschaft durch
+ergreift alle nötigen Massnahmen, damit die Nachbarschaft durch
 seinen Betrieb nicht belästigt wird.
 3 Wenn die Umstände es verlangen, werden ihm zur Wahrung des
 öffentlichen Interesses Auflagen gemacht.
 4 Der Oberamtmann ordnet die vorläufige Schliessung eines Betriebes an,
 in welchem unordentliche Zustände herrschen. Diese Massnahme kann
 höchstens 30 Tage dauern.
-1
-
 Art. 51
 
 Bedienungspflicht
@@ -715,7 +790,9 @@ warme Speisen abzugeben.
 4 Der Inhaber einer Bewilligung für die nächtliche Öffnung ist verpflichtet,
 bis 2.00 Uhr warme Speisen abzugeben.
 Art. 52
+
 Verweigerung des Empfangs und der Bedienung eines Gastes
+
 Während der Öffnungszeiten kann der Betriebsführer sich weigern, einen
 Gast zu empfangen und zu bedienen, wenn dieser durch sein Verhalten
 Ruhe und Ordnung im Betrieb stört.
@@ -724,12 +801,6 @@ Verbot des Ausschanks alkoholhaltiger Getränke
 Der Betriebsführer darf keinen Alkohol ausschenken oder ausschenken
 lassen:
 a) an Personen in offensichtlich betrunkenem Zustand;
-16
-
-Öffentliche Gaststätten und Tanz – G
-
-952.1
-
 b) an junge Leute, die das sechzehnte Altersjahr noch nicht vollendet
 haben;
 c) gebrannte Getränke an junge Leute, die das achtzehnte Altersjahr noch
@@ -741,8 +812,17 @@ die mit Alkohol in Zusammenhang stehen
 Die Durchführung von Wettbewerben und Spielen, die den Konsum von
 Alkohol fördern sollen, ist verboten, mit Ausnahme von
 Degustationswettbewerben.
+
+16
+
+Öffentliche Gaststätten und Tanz – G
+
 Art. 54
+
+952.1
+
 Alkoholfreie Getränke
+
 Der zum Ausschank von alkoholhaltigen Getränken berechtigte
 Betriebsführer muss mindestens drei alkoholfreie Getränke verschiedener
 Art anbieten, die bei gleicher Menge billiger sind als das billigste
@@ -753,8 +833,8 @@ Zutrittsalter
 der Zutritt zu öffentlichen Gaststätten mit einem Patent A, B, C, F, G, H, I
 oder K nur in Begleitung eines Erwachsenen gestattet, dessen Obhut sie
 anvertraut sind.
-2 Minderjährigen ist der Zutritt zu einem Betrieb mit einem Patent D oder
-E untersagt.
+2 Minderjährigen ist der Zutritt zu einem Betrieb mit einem Patent D, E
+oder U untersagt.
 3 Der Betriebsführer ist für die Einhaltung dieser Altersgrenzen
 verantwortlich.
 4 Wenn die Umstände es rechtfertigen, insbesondere wenn in einer
@@ -765,31 +845,43 @@ versieht er seinen Entscheid mit Bedingungen und Auflagen. Bei
 besonderen Veranstaltungen kann er auch eine höhere Altersgrenze
 festlegen.
 Art. 56
+
 Spiele
+
 1 Die mit Gewinn verbundenen Spiele sind in den öffentlichen Gaststätten
+
 verboten, wenn der Einsatz den Betrag der Konsumation übersteigt.
 2 Die Spezialgesetzgebung betreffend Spielapparate bleibt vorbehalten.
+Art. 57
+
+Lärmgrenzwert
+
+1 Jeder
+
+Betriebsführer muss die geeigneten Massnahmen ergreifen, um
+seine Gäste vor Gehörschäden zu bewahren.
+2 Die bundesrechtlichen Bestimmungen zum Schutz der Öffentlichkeit vor
+Lärmbelästigungen sind anwendbar.
+Art. 58
+
+Laserbeleuchtung
+
+1 Laserbeleuchtung darf nur mit der vorgängigen Bewilligung der Direktion
+
+verwendet werden.
+2 Die in der Bundesgesetzgebung festgesetzten besonderen Bedingungen
+zum Schutz der Öffentlichkeit sind anwendbar.
 
 17
 
 Öffentliche Gaststätten und Tanz – G
 
+Art. 59
+
 952.1
 
-Art. 57
-Lärmgrenzwert
-1 Jeder Betriebsführer muss die geeigneten Massnahmen ergreifen, um
-seine Gäste vor Gehörschäden zu bewahren.
-2 Die bundesrechtlichen Bestimmungen zum Schutz der Öffentlichkeit vor
-Lärmbelästigungen sind anwendbar.
-Art. 58
-Laserbeleuchtung
-1 Laserbeleuchtung darf nur mit der vorgängigen Bewilligung der
-Direktion verwendet werden.
-2 Die in der Bundesgesetzgebung festgesetzten besonderen Bedingungen
-zum Schutz der Öffentlichkeit sind anwendbar.
-Art. 59
 Wohnung des Betriebsführers
+
 Der
 Betriebsführer
 eines
@@ -800,8 +892,11 @@ eines
 Beherbergungsbetriebes ist gehalten, in dem Gebäude zu wohnen, in dem
 sich sein Betrieb befindet, es sei denn, es bestehe ein Nachtdienst.
 Art. 60
+
 Gästekontrolle
+
 1
+
 Der
 Betriebsführer
 eines
@@ -824,22 +919,23 @@ Die folgenden Bestimmungen gelten für jede öffentliche
 Tanzveranstaltung.
 2 Öffentlich ist eine Tanzveranstaltung, wenn sie einem unbeschränkten
 Personenkreis offen steht.
-
-18
-
-Öffentliche Gaststätten und Tanz – G
-
-952.1
-
 Art. 62
+
 Grundsatz
-1 Öffentliche Tanzveranstaltungen können nur von einem Betriebsführer
+
+1 Öffentliche Tanzveranstaltungen
+
+können nur von einem Betriebsführer
 mit einem Patent A, B, C oder I oder von einem Verein organisiert werden.
-2 Der Organisator muss eine Bewilligung haben; die Bedingungen für
-deren Erteilung werden im Ausführungsreglement festgesetzt.
+2 Der Organisator muss eine Bewilligung haben; die Bedingungen für deren
+Erteilung werden im Ausführungsreglement festgesetzt.
 Art. 63
+
 Ort der Tanzveranstaltungen
-1 Die Tanz-Bewilligung berechtigt den Inhaber, in einer öffentlichen
+
+1
+
+Die Tanz-Bewilligung berechtigt den Inhaber, in einer öffentlichen
 Gaststätte, in deren Nebenräumen, in anderen geeigneten Lokalen oder im
 Freien eine öffentliche Tanzveranstaltung zu organisieren.
 2 Findet die Tanzveranstaltung nicht in den Räumen einer öffentlichen
@@ -852,9 +948,19 @@ nennt
 die
 Hygieneund
 Sicherheitsbedingungen, die der Organisator einhalten muss.
+
+18
+
+Öffentliche Gaststätten und Tanz – G
+
 Art. 64
+
+952.1
+
 Gebühren
+
 1 Für die Tanz-Bewilligung ist eine Gebühr zu bezahlen. Der Staatsrat setzt
+
 den Tarif fest.
 2 An bestimmten Tagen im Jahr, die im Ausführungsreglement genannt
 werden, ist die öffentliche Tanzveranstaltung jedoch gebührenfrei.
@@ -866,36 +972,32 @@ Anzahl der Bewilligungen
 
 1 ...
 2 ...
-3 Der Oberamtmann kann die Erteilung von Bewilligungen je nach den
+3 Der Oberamtmann kann die Erteilung von
 
+Bewilligungen je nach den
 Umständen, insbesondere auf begründetes Gesuch des Gemeinderates hin,
 einschränken.
-
 Art. 66
+
 Gültigkeit der Bewilligung und Dauer der Tanzveranstaltung
+
 1 Die Bewilligung gilt für den oder die festgesetzten Tage.
 2 Die öffentliche Tanzveranstaltung kann um 13.30 Uhr beginnen und muss
+
 spätestens um 2.00 Uhr beendet sein.
 3 ...
 
-19
-
-Öffentliche Gaststätten und Tanz – G
-
 Art. 67
-...
-
-952.1
 
 Alkoholhaltige Getränke
 
+...
 Art. 68
 Zutrittsalter und alkoholhaltige Getränke
-1 Minderjährige, die das sechzehnte Altersjahr nicht vollendet haben,
-dürfen an einer öffentlichen Tanzveranstaltung nicht teilnehmen. Der
-Zutritt zu den Lokalen, in denen eine Tanzveranstaltung organisiert wird,
-ist ihnen jedoch in Begleitung eines Erwachsenen, dem sie anvertraut sind,
-gestattet.
+1 Minderjährige, die das sechzehnte Altersjahr nicht vollendet haben, dürfen
+an einer öffentlichen Tanzveranstaltung nicht teilnehmen. Der Zutritt zu
+den Lokalen, in denen eine Tanzveranstaltung organisiert wird, ist ihnen
+jedoch in Begleitung eines Erwachsenen, dem sie anvertraut sind, gestattet.
 2 Der Organisator ist für die Einhaltung dieser Vorschriften verantwortlich.
 3 Wenn die Umstände es rechtfertigen, kann der Oberamtmann das in
 Absatz 1 festgesetzte Zutrittsalter herabsetzen oder aufheben. Wenn nötig
@@ -904,14 +1006,27 @@ einschränkenden Bestimmungen für die Konsumation von alkoholhaltigen
 Getränken verbinden.
 Art. 69
 Lärmgrenzwert
-1 Der Organisator einer Tanzveranstaltung muss die geeigneten
+Der Organisator einer Tanzveranstaltung muss die geeigneten
 Massnahmen ergreifen, um die Beteiligten vor Gehörschäden zu bewahren.
+
+1
+
+19
+
+Öffentliche Gaststätten und Tanz – G
+
+952.1
+
 2 Die bundesrechtlichen Bestimmungen zum Schutz der Öffentlichkeit vor
+
 Lärmbelästigungen sind anwendbar.
 Art. 70
+
 Laserbeleuchtung
-1 Laserbeleuchtung darf nur mit der vorgängigen Bewilligung der
-Direktion verwendet werden.
+
+1 Laserbeleuchtung darf nur mit der vorgängigen Bewilligung der Direktion
+
+verwendet werden.
 2 Die in der Bundesgesetzgebung festgesetzten besonderen Bedingungen
 zum Schutz der Öffentlichkeit anwendbar.
 4. TITEL
@@ -919,23 +1034,20 @@ Straf-, Übergangs- und Schlussbestimmungen
 1. Kapitel
 Strafbestimmungen
 Art. 71
+
 Strafen
+
 1 Mit einer Busse bis zu 2000 Franken oder bei Rückfall innert zwei Jahren
+
 seit der letzten Widerhandlung bis zu 10 000 Franken wird bestraft:
-20
-
-Öffentliche Gaststätten und Tanz – G
-
-952.1
-
 a) der Betriebsführer oder Organisator, der eine in Artikel 2 dieses
 Gesetzes genannte Tätigkeit ausübt, ohne im Besitz des verlangten
 Patentes oder der vorgeschriebenen Bewilligung zu sein;
 b) der Betriebsführer oder Organisator, der die in den Artikeln 45–57, 59,
 60, 62 Abs. 1 und 66–70 dieses Gesetzes enthaltenen Pflichten nicht
 erfüllt;
-c) der Gast oder der Kunde, der die Anweisungen des Betriebsführers
-oder des Organisators nicht befolgt und dadurch in einer öffentlichen
+c) der Gast oder der Kunde, der die Anweisungen des Betriebsführers oder
+des Organisators nicht befolgt und dadurch in einer öffentlichen
 Gaststätte oder während einer öffentlichen Tanzveranstaltung die
 Ordnung stört.
 2 Bei einer schweren Widerhandlung kann eine Busse bis zu 20 000
@@ -946,10 +1058,18 @@ a) die Anweisungen des Betriebsführers oder des Organisators nicht
 befolgt und dadurch in einer öffentlichen Gaststätte oder während einer
 öffentlichen Tanzveranstaltung die Ordnung stört;
 b) gegen die Artikel 55 und 68 dieses Gesetzes verstösst.
+
+20
+
+Öffentliche Gaststätten und Tanz – G
+
 Art. 72
+
+952.1
+
 Verfahren
-Die Strafe wird vom Oberamtmann gemäss der Strafprozessordnung
-verhängt.
+
+Die Strafe wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
 2. Kapitel
 Übergangsbestimmungen
 Art. 73
@@ -959,26 +1079,23 @@ den Eigentümern der Liegenschaften erteilt wurden, werden von Amtes
 wegen durch Patente ersetzt, die dem neuen Recht entsprechen und den
 Betriebsführern erteilt werden.
 Art. 74
+
 Patente G
+
 Die Patente G für eine Pension behalten ihre Gültigkeit; die Patente G für
-die Vermietung oder Untervermietung von Zimmern fallen mit
-Inkrafttreten dieses Gesetzes dahin.
-
-21
-
-Öffentliche Gaststätten und Tanz – G
-
-952.1
-
+die Vermietung oder Untervermietung von Zimmern fallen mit Inkrafttreten
+dieses Gesetzes dahin.
 Art. 75
 Patente H
-1 Die vor dem Inkrafttreten dieses Gesetzes erteilten Patente H behalten
-ihre Gültigkeit, sofern sie dessen Bestimmungen entsprechen.
-2 Den betreffenden Inhabern wird eine Frist von drei Jahren ab
-Inkrafttreten dieses Gesetzes zur Anpassung an die Bestimmungen des
-neuen Rechts auferlegt.
+1 Die vor dem Inkrafttreten dieses Gesetzes erteilten Patente H behalten ihre
+Gültigkeit, sofern sie dessen Bestimmungen entsprechen.
+2 Den betreffenden Inhabern wird eine Frist von drei Jahren ab Inkrafttreten
+dieses Gesetzes zur Anpassung an die Bestimmungen des neuen Rechts
+auferlegt.
 Art. 76
+
 Betriebsbewilligungen
+
 Die Betriebsbewilligungen im Sinne des alten Gesetzes fallen mit
 Inkrafttreten dieses Gesetzes dahin.
 3. KAPITEL
@@ -989,9 +1106,18 @@ Das Gesetz vom 21. November 1972 über die öffentlichen Gaststätten, den
 Tanz und den Getränkehandel wird wie folgt geändert:
 ...
 Art. 78
+
 Inkrafttreten
+
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
+
+21
+
+Öffentliche Gaststätten und Tanz – G
+
+952.1
+
 1) Datum des Inkrafttretens: 1. Januar 1993 (StRB 10.2.1992).
 
 22
