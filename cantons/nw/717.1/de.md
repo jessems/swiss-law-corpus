@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "717.1"
 title: "Einführungsverordnung zur Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/64494/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/64495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12365"
 format: "pdf"
 ---
@@ -129,9 +129,7 @@ die Fleischkontrolleurinnen oder -kontrolleure;
 von der Kantonschemikerin oder vom Kantonschemiker und von der Kantonstierärztin oder vom Kantonstierarzt mit
 Spezialaufgaben betraute Personen.
 2 Sie vollziehen die ihnen durch die Lebensmittelgesetzgebung zugewiesenen Aufgaben.
-
-3 Die Kontrollorgane haben bei der Ausübung ihrer Obliegenheiten im Rahmen der Strafverfolgung die Eigenschaften
-von Organen der gerichtlichen Polizei im Sinne von § 3 der Strafprozessordnung 5 .
+3 … 13
 
 § 7
 
@@ -171,7 +169,7 @@ III.
 RECHTSSCHUTZ
 Einsprachen und Beschwerden
 
-1 Verfügungen über Massnahmen im Sinne von Art. 28-30 LMG 2 können bei der zuständigen Vollzugsbehörde
+1 Verfügungen über Massnahmen im Sinne von Art. 28–30 LMG 2 können bei der zuständigen Vollzugsbehörde
 
 binnen fünf Tagen nach erfolgter Zustellung mit Einsprache angefochten werden (Art. 55 Abs. 1 LMG 2 ).
 2 Gegen den Einspracheentscheid der Kantonschemikerin oder des Kantonschemikers kann binnen 10 Tagen nach
@@ -183,6 +181,7 @@ angefochten werden.
 4 Im übrigen richtet sich das Verfahren nach der Verordnung über das Verwaltungsverfahren und die
 
 Verwaltungsrechtspflege (Verwaltungsrechtspflegeverordnung) 7 .
+
 IV.
 
 FINANZIELLE BESTIMMUNGEN
@@ -222,7 +221,6 @@ SCHLUSSBESTIMMUNGEN
 Rechtskraft
 
 1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen. Sie tritt gemäss
-
 Art. 46 des Organisationsgesetzes 9 in Kraft.
 2 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Einführungsverordnung
 
@@ -277,3 +275,7 @@ A 1968, 956, 1157
 12
 
 Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft seit 1. Januar 2002
+
+13
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
