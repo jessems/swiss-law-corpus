@@ -3,19 +3,18 @@ jurisdiction: "BE"
 number: "873.111.2"
 title: "Prämientarif der Gebäudeversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/101421/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19766"
 format: "pdf"
 ---
 
 873.111.2
-24. November 2004
+18. Februar 2011
 
 Prämientarif der Gebäudeversicherung
 Die Gebäudeversicherung des Kantons Bern (GVB),
-gestützt auf die Artikel 12 Absatz 1 und 13 Absatz 3 des Gesetzes vom 6. Juni 1971 über die
-Gebäudeversicherung (GVG) [Aufgehoben durch G vom 9. 6. 2010 über die Gebäudeversicherung, BSG
+gestützt auf Artikel 15 des Gesetzes vom 9. Juni 2010 über die Gebäudeversicherung (GVG) [BSG
 873.11],
 beschliesst:
 1. Allgemeine Bestimmungen
@@ -48,25 +47,26 @@ Grundprämie
 
 flächenmässig und als Ganzes zu mindestens 4/5 aus nicht brennbaren Baustoffen oder Bauelementen
 bestehen, die feuerhemmend (F 30) sind.
-3 Alle nicht unter Absatz 2 vorstehend fallenden Gebäude gelten als nicht massiv.
-4 Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs
+3 Alle nicht unter Absatz 2 vorstehend fallende Gebäude gelten als nicht massiv.
+4 Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs,
 
 kann die GVB die Grundprämiensätze erhöhen oder ermässigen.
 Art. 4
 Zuschlagsprämie
 1 Die Prämienzuschläge werden gemäss nachstehenden Zuschlagstarifen erhoben.
-2 Für Gebäude mit einem Versicherungswert bis zu zehn Millionen Franken gilt die vereinfachte
+2 Für Gebäude mit einem Versicherungswert bis zu 10 Mio. Franken gilt die vereinfachte
 
 Zuschlagstarifierung (Anhang 3a). Dabei richtet sich die Zuschlagsprämie nach der Bauart, der
 Zweckbestimmung und dem Brandschutzstandard des entsprechenden Gebäudes. Für Spezialrisiken
-(SR) bis zu zehn Millionen Franken Versicherungswert gilt Anhang 3b.
-3 Für Gebäude mit einem Versicherungswert von mehr als zehn Millionen Franken ist der Grosstarif
+(SR) bis zu 10 Mio. Franken Versicherungswert gilt Anhang 3b.
+3 Für Gebäude mit einem Versicherungswert von mehr als 10 Mio. Franken ist der Grosstarif anwendbar
 
-anwendbar (Anhang 4a + 4b). Dabei richtet sich die Zuschlagsprämie nach der Zweckbestimmung, der
-Grösse und dem Brandsicherheitskoeffizienten (γ) des betreffenden Gebäudes.
+(Anhang 4a + 4b). Dabei richtet sich die Zuschlagsprämie nach der Zweckbestimmung, der Grösse und
+dem Brandsicherheitskoeffizienten (y) des betreffenden Gebäudes.
 4 Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs,
 
 kann die GVB die Zuschlagsprämien erhöhen oder ermässigen.
+
 Art. 5
 Bauversicherung
 1 Die Grundprämien für die Bauversicherung werden gemäss Anhang 2 erhoben. Für Bauvorhaben mit
@@ -85,22 +85,20 @@ vor Beginn der Bauarbeiten und dem ersten nach Abschluss der Bauarbeiten. Bei Ba
 2. Besondere Bestimmungen
 Art. 6
 Selbstbehalt
-1 Dem nachfolgenden Tarif (Anhänge 1 - 4) liegt der ordentliche GVB-Selbstbehalt zugrunde. Dieser
+1 Dem nachfolgenden Tarif (Anhänge 1–4) liegt der ordentliche GVB-Selbstbehalt zugrunde. Dieser
 
 beträgt pro Objekt und Ereignis für Elementarschäden 10 Prozent der Schadensumme, jedoch minimal
-100 Franken, maximal 1 000 Franken. Für Feuerschäden wird kein Selbstbehalt erhoben.
+100 Franken, maximal 1000 Franken. Für Feuerschäden wird kein Selbstbehalt erhoben.
 2 Sofern weitergehende Selbstbehalte gewünscht werden, wird die entsprechende Bruttoprämie des
 
 Gebäudes gemäss Anhang 5 rabattiert.
 3 Aus wichtigen Gründen kann die GVB weitergehendere Selbstbehalte vereinbaren.
 
 Art. 7
-„Gebäude PLUS“
-„Gebäude TOP“
-„Gebäude PLUS/TOP“
-Für die freiwilligen Zusatzdeckungen „Gebäude PLUS', „Gebäude TOP“ und „Gebäude PLUS/TOP“ wird
-unabhängig von der Grund- und Zuschlagsprämie des betreffenden Gebäudes eine Zusatzprämie auf dem
-entsprechenden Versicherungswert verrechnet (vgl. Anhang 5).
+«Gebäude PLUS» «Gebäude TOP» «Gebäude PLUS/ TOP»
+Für die freiwilligen Zusatzdeckungen «Gebäude PLUS», «Gebäude TOP» und «Gebäude PLUS/TOP»
+wird unabhängig von der Grund- und Zuschlagsprämie des betreffenden Gebäudes eine Zusatzprämie auf
+dem entsprechenden Versicherungswert verrechnet (vgl. Anhang 5).
 Art. 8
 Gewinnbeteiligung
 1 Die GVB entscheidet jährlich, ob den Gebäudeeigentümerinnen und -eigentümern eine generelle oder
@@ -129,7 +127,7 @@ für abgelegene Objekte mit erheblicher Brandbelastung,
 d
 
 für Gebäude mit erheblichen feuerpolizeilichen Mängeln, erhöhter Elementarschadengefährdung,
-fehlendem Löschschutz oder ungenügendem Schutz durch die Wehrdienste,
+fehlendem Löschschutz oder ungenügendem Schutz durch die Feuerwehr,
 
 e
 
@@ -146,12 +144,13 @@ für Gebäude, deren Bedachung aus einer weichen oder gemischten Dachhaut besteh
 
 h
 
-für leer stehende oder unbewohnte Gebäude. Die konkrete Bemessung dieser Zuschläge richtet
-sich nach den Schadenrisiken.
+für leer stehende oder unbewohnte Gebäude.
+
+Die konkrete Bemessung dieser Zuschläge richtet sich nach den Schadenrisiken.
 
 2 Die GVB kann sowohl bei den Grundprämien wie auch bei den Prämienzuschlägen im Einzelfall Rabatte
 
-gewähren, wenn sich diese aus wichtigen Gründen, namentlich aufgrund der Risikobeurteilung
+gewähren, wenn sich diese aus wichtigen Gründen, namentlich aufgrund der Risikobeurteilung,
 aufdrängen.
 3 Zuschlagsprämien für Dienstleistungen und Produkte, die in diesem Tarif nicht ausdrücklich erwähnt
 
@@ -185,7 +184,7 @@ in anderen besonderen Fällen.
 
 Art. 11
 Prämienbezug
-1 Die Prämien werden auf den Versicherungswerten gemäss Artikel 8 und 10 GVG erhoben.
+1 Die Prämien werden auf den Versicherungswerten gemäss Artikel 12 und 13 GVG erhoben.
 2 Die Prämien sind innert 30 Tagen seit Rechnungsstellung zu bezahlen.
 3 Wird die Prämie nicht fristgerecht bezahlt, ist die Eigentümerin oder der Eigentümer zu mahnen. In
 
@@ -194,15 +193,20 @@ besonderen Fällen kann die Mahnung unterbleiben.
 
 Art. 12
 Baukostenindex
-Der vorliegende Tarif basiert auf einem Baukostenindex von 185 Punkten.
+1 Der vorliegende Tarif basiert auf einem Baukostenindex von 194 Punkten.
+2 Die GVB kann diesen Tarif der Veränderung des Baukostenindexes entsprechend anpassen.
+
 Art. 13
 Inkrafttreten
-1 Der vorliegende Tarif tritt am 1. Januar 2005 in Kraft.
-2 Er ersetzt den Tarif vom 18. August 1998 und alle seither beschlossenen Anpassungen.
+1 Der vorliegende Tarif tritt per Inkrafttreten des Gebäudeversicherungsgesetzes vom 9. Juni 2010 in
+
+Kraft. [1. 1. 2011]
+2 Er ersetzt den Tarif vom 1. Januar 2005.
 
 Art. 14
 Übergangsrecht
-Soweit der vorliegende Tarif für bestehende Gebäude Prämienänderungen zur Folge hat, gelten
+1 Soweit der vorliegende Tarif für bestehende Gebäude Prämienänderungen zur Folge hat, gelten
+
 nachfolgende Regeln:
 a
 
@@ -211,22 +215,25 @@ unmittelbar zu vollziehen.
 
 b
 
-Individuelle Prämienanpassungen werden nur vollzogen, sofern das fragliche Gebäude von
-einem Geschäftsvorgang der GVB betroffen ist (namentlich bei Neuschätzungen sowie bei
-Schadenfällen).
+Individuelle Prämienanpassungen werden nur bei Neuschätzungen sowie bei Schadenfällen
+vollzogen. In allen Fällen bleibt Artikel 17 GVG [BSG 873.11] vorbehalten.
 
-In allen Fällen bleibt Artikel 15 GVG vorbehalten.
-Bern, 9. September 2004
+2 Bis zum Zeitpunkt, in dem die freiwilligen Zusatzdeckungen «Gebäude PLUS», «Gebäude TOP» und
 
-Der Verwaltungsrat
-der Gebäudeversicherung
-des Kantons Bern
-Der Präsident: Pfister
-Der Sekretär: Daxelhoffer
-Vom Regierungsrat genehmigt am 24. November 2004
-Die Tarife in den Anhängen 1 bis 6 werden hier in Anwendung von Artikel 5 des Publikationsgesetzes vom
-18. Januar 1993 nicht wiedergegeben. Sie können direkt bei der GVB, Papiermühlestrasse 130, 3063
-Ittigen, bezogen werden (Tel. 031 925 11 11; Homepagehttp://www.gvb.ch; E-Mail info@gvb.ch).
-Anhang
-24.11.2004 T
-BAG 05–4, in Kraft am 1. 1. 2005
+«Gebäude PLUS/TOP» von einer Tochtergesellschaft der GVB angeboten werden, ist Art. 7 nach wie vor
+anwendbar.
+Ittigen-Bern, 18. Februar 2011
+Der Verwaltungsratspräsident:Jörg Kaufmann
+Der Sekretär des Verwaltungsrates:Andreas Dettwiler
+
+Anhänge 1 bis 5
+Die Anhänge 1 bis 5 des Prämientarifs der Gebäudeversicherung werden in Anwendung von Artikel 5 des
+Publikationsgesetzes [BSG 103.1] in der Form eines Verweises veröffentlicht.
+Sie können bei folgender Stelle bezogen werden:
+GVB
+Papiermühlestrasse 130
+3063 Ittigen
+E-Mail: info@gvb.ch
+Anhang 6
+18.2.2011 T
+BAG 11–43, in Kraft am 1. 1. 2011
