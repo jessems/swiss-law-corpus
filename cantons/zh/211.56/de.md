@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.56"
 title: "Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119971/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/119974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21727"
 format: "pdf"
 ---
@@ -27,9 +27,7 @@ b. das Migrationsamt in den übrigen Fällen.
 2 Die Kantonspolizei ist ausserhalb der Präsenzzeiten des Migrationsamts befugt, stellvertretend für dieses zu handeln. Das Migrationsamt bestätigt solche Anordnungen der Kantonspolizei am nächsten
 Arbeitstag oder ersetzt sie durch eigene Anordnungen.
 3 Die Polizeiorgane wirken beim Vollzug mit.
-§ 2.5 Der Haftrichter des Bezirksgerichts Zürich ist die richter- Richterliche
-Behörde
-liche Behörde im Sinne des AuG3.
+§ 2.6
 
 B. Verfahren
 I. Allgemeine Bestimmungen
@@ -44,7 +42,7 @@ AuG3.
 discher Nationalität wird eine von ihr bezeichnete Drittperson in der einer Vertrauensperson
 Schweiz über die Festnahme orientiert.
 
-1. 4. 08 - 60
+1. 1. 11 - 71
 
 1
 
@@ -81,8 +79,7 @@ Haftanordnung
 
 § 9.5 1 Die zuständige kantonale Behörde ordnet die erforderlichen Massnahmen an zur Sicherstellung
 a. der Durchführung des Wegweisungsverfahrens,
-b. des Vollzugs eines Weg- oder Ausweisungsentscheides, sobald
-dieser erstinstanzlich eröffnet worden ist.
+b. des Vollzugs eines Weg- oder Ausweisungsentscheides, sobald dieser erstinstanzlich eröffnet worden ist.
 2 Fällt eine mildere Massnahme nicht in Betracht, wird ausländerrechtliche Haft gemäss AuG3 angeordnet.
 
 Haftüberprüfung
@@ -128,8 +125,10 @@ LS 175.2.
 In Kraft seit 1. Januar 2007.
 5 Fassung gemäss RRB vom 19. Dezember 2007 (OS 63, 8; ABl 2007, 2394). In
 Kraft seit 1. Januar 2008.
+6 Aufgehoben durch RRB vom 3. November 2010 (OS 65, 769; ABl 2010, 2429).
+In Kraft seit 1. Januar 2011.
 2
 
-1. 4. 08 - 60
+1. 1. 11 - 71
 
 3
