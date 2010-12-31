@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/124167/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "pdf"
 ---
@@ -37,12 +37,13 @@ A. Bewilligungs- und anzeigepflichtige Berufstätigkeiten
 Berufsausübung
 verantwortlich sowie berufsmässig oder im Einzelfall gegen Entgelt
 Bewilligungsa. Krankheiten, Verletzungen, sonstige gesundheitliche Beeinträch- a.
-pflichtige Tätigtigungen oder Schwangerschaften nach den Erkenntnissen der keiten
+pflichtige
+tigungen oder Schwangerschaften nach den Erkenntnissen der Tätigkeiten
 anerkannten Wissenschaften oder im Rahmen der wissenschaftlichen Forschung feststellt oder behandelt,
 b. sich in einem Beruf betätigt, den die Krankenversicherungsgesetzgebung zur Gruppe der Leistungserbringer zählt,
 c. übertragbare, die Allgemeinheit gefährdende Krankheiten feststellt oder behandelt,
 
-1. 7. 08 - 61
+1. 1. 11 - 71
 
 1
 
@@ -54,8 +55,7 @@ d. Verrichtungen zur Veränderung der Empfängnis- und Zeugungsfähigkeit vornim
 e. instrumentale Eingriffe in den Körperöffnungen oder körperverletzend unter der Haut vornimmt:
 1. an Kranken, Verletzten, gesundheitlich anderweitig Beeinträchtigten oder Schwangeren,
 2. im Rahmen der Gesundheitsförderung oder Prävention,
-f. Arzneimittel und Medizinprodukte in Verkehr bringt, deren
-Abgabe nach Bundesrecht bewilligungspflichtig ist,
+f. Arzneimittel und Medizinprodukte in Verkehr bringt, deren Abgabe nach Bundesrecht bewilligungspflichtig ist,
 g. unter einem eidgenössisch anerkannten Diplom der Komplementärmedizin tätig wird.
 2 Für ungefährliche Eingriffsarten kann der Regierungsrat die
 Bewilligungspflicht nach Abs. 1 lit. e aufheben.
@@ -69,7 +69,8 @@ b. Gewähr für eine einwandfreie Berufsausübung bietet und
 c. vertrauenswürdig ist.
 2 Sind in einem Gesundheitsberuf zu wenig Personen tätig, um die
 Versorgung der Bevölkerung sicherzustellen, kann die Direktion auch
-gleichartige andere als die von diesem Gesetz verlangten Diplome anerkennen.
+gleichartige andere als die von diesem Gesetz verlangten Diplome
+anerkennen.
 3 Die Bewilligung wird befristet erteilt.
 
 c. Entzug
@@ -133,7 +134,7 @@ aufnehmen kann.
 4 Auf Inhaberinnen und Inhaber ausserkantonaler Berufsausübungsbewilligungen findet dieses Verfahren unabhängig von der
 Dauer der Berufsausübung sinngemäss Anwendung.
 
-1. 7. 08 - 61
+1. 1. 11 - 71
 
 3
 
@@ -142,8 +143,7 @@ Dauer der Berufsausübung sinngemäss Anwendung.
 Gesundheitsgesetz (GesG)
 
 5 Die §§ 5–8 und 10–21 sowie die für die jeweilige Berufskategorie
-anwendbaren allgemeinen und besonderen Bestimmungen gelten
-sinngemäss.
+anwendbaren allgemeinen und besonderen Bestimmungen gelten sinngemäss.
 
 B. Berufsausübung
 Selbstständige
@@ -220,7 +220,7 @@ Selbsttötung,
 b. Wahrnehmungen, die auf die vorsätzliche Verbreitung gefährlicher
 übertragbarer Krankheiten bei Mensch und Tier schliessen lassen.
 
-1. 7. 08 - 61
+1. 1. 11 - 71
 
 5
 
@@ -310,7 +310,7 @@ einem Lehrauftrag für klinische Fächer im Rahmen ihrer Anstellung.
 3 Die allgemeinen Bestimmungen des 2. Teils (§§ 3–24) dieses Gesetzes gelten auch für die Medizinalberufe nach Bundesrecht, sofern
 das Bundesrecht nichts Abweichendes regelt.
 
-1. 7. 08 - 61
+1. 1. 11 - 71
 
 7
 
@@ -403,7 +403,7 @@ Sie bestellt eine Prüfungskommission.
 weiteren nach § 3 bewilligungspflichtigen Berufe im Gesundheits- im Gesundheitswesen
 wesen regelt der Regierungsrat durch Verordnung.
 
-1. 7. 08 - 61
+1. 1. 11 - 71
 
 9
 
@@ -464,9 +464,9 @@ das Leistungsangebot der Institution fachlich abdeckt.
 2 Im Übrigen gelten die Vorschriften über die Bewilligungserteilung und den Bewilligungsentzug der Berufe im Gesundheitswesen
 sinngemäss.
 § 37. 1 Die Altersheime, die Alters- und Pflegeheime, Pflegeheime Gesundheitssowie die Spitex-Institutionen unterstehen der gesundheitspolizei- polizeiliche
-lichen Aufsicht des Bezirksrates und der gesundheitspolizeilichen Aufsicht
-Oberaufsicht der Direktion. Der Bezirksrat erstattet der Direktion
-jährlich Bericht.
+lichen Aufsicht des Bezirksrates und der gesundheitspolizeilichen Ober- Aufsicht
+aufsicht der Direktion. Der Bezirksrat erstattet der Direktion jährlich
+Bericht.
 2 Die übrigen bewilligungspflichtigen Institutionen unterstehen der
 gesundheitspolizeilichen Aufsicht der Direktion.
 3 Die gesundheitspolizeiliche Aufsicht über Säuglings- und Kinderheime, Erziehungsheime, Erholungsheime, Heime für Behinderte und
@@ -485,7 +485,7 @@ solchen Nichtpflichtleistungen untersagen, deren Kosten die durchschnittlichen U
 in einem für das Gemeinwesen untragbaren Ausmass übersteigen. Die
 Spitäler der hochspezialisierten Versorgung und die Universität werden angehört.
 
-1. 7. 08 - 61
+1. 1. 11 - 71
 
 11
 
@@ -503,24 +503,23 @@ Verpflichtungen
 § 40. Von den allgemeinen Bestimmungen über die Berufe im
 Gesundheitswesen werden die §§ 12, 15 und 16 sinngemäss angewendet.
 
-2. Abschnitt: Spital- und Pflegeheimplanung
-Spital- und
-Pflegeheimlisten
+2. Abschnitt: Spitalplanung9
+Spitallisten
 
-§ 41. 1 Der Regierungsrat erstellt eine bedarfsgerechte Planung,
-die als Grundlage für die von ihm zu erlassenden Spital- und Pflegeheimlisten gemäss dem Bundesgesetz über die Krankenversicherung6
-dient. Die Planung umfasst die Bereiche Untersuchung, Behandlung
-und Pflege von Kranken einschliesslich medizinische Prävention,
-Rehabilitation und eine auch Sterbebegleitung umfassende Palliation.
-2 Die Direktion kann die Leistungsaufträge der Spital- und Pflegeheimlisten in Vereinbarungen mit den Leistungserbringern spezifizieren und quantifizieren. Kommt keine Einigung zu Stande, setzt die
-Direktion die Detaillierung der Leistungsaufträge in einer anfechtbaren Verfügung fest.
+§ 41.9 1 Der Regierungsrat erstellt eine bedarfsgerechte Planung,
+die als Grundlage für die von ihm zu erlassenden Spitallisten gemäss
+dem Bundesgesetz über die Krankenversicherung6 dient. Die Planung
+umfasst die Bereiche Untersuchung, Behandlung und Pflege von Kranken einschliesslich medizinischer Prävention, Rehabilitation und eine
+auch Sterbebegleitung umfassende Palliation.
+2 Die Direktion kann die Leistungsaufträge der Spitallisten in Vereinbarungen mit den Leistungserbringern spezifizieren und quantifizieren. Kommt keine Einigung zustande, setzt die Direktion die Detaillierung der Leistungsaufträge in einer anfechtbaren Verfügung fest.
 3 Hält sich eine Institution nicht an die Leistungsaufträge, kann die
 Direktion allfällige Staatsbeiträge kürzen.
 
 Datenerhebung
 
-§ 42. Die Direktion kann bei Institutionen der Spital- und Pflegeheimlisten Daten erheben und Unterlagen einsehen, soweit dies für
-den Vollzug der Gesetzgebung erforderlich ist.
+§ 42.9 Die Direktion kann bei Institutionen der Spitallisten Daten
+erheben und Unterlagen einsehen, soweit dies für den Vollzug der
+Gesetzgebung erforderlich ist.
 
 Organisatorische
 Vorschriften
@@ -574,7 +573,7 @@ Gefährdungspotenzial ist verboten auf öffentlichem Grund sowie in
 öffentlichen Gebäuden. Vom Verbot ausgenommen sind:
 a. Anschriften und Schilder von Betrieben,
 b. Werbung direkt in und an den Verkaufsstellen,
-1. 7. 08 - 61
+1. 1. 11 - 71
 
 13
 
@@ -591,8 +590,7 @@ vergleichbarem Gefährdungspotenzial ist verboten an Orten und Veranstaltungen, 
 18 Jahren besucht werden.
 4 Der Konsum von Tabak und Tabakerzeugnissen in öffentlichen
 Gebäuden ist verboten, wo er nicht ausdrücklich erlaubt ist.
-5 Der Verkauf und die kostenlose Abgabe von Tabak und Tabakerzeugnissen an Personen unter 16 Jahren sowie der Verkauf an
-allgemein zugänglichen Automaten sind verboten.
+5 Der Verkauf und die kostenlose Abgabe von Tabak und Tabakerzeugnissen an Personen unter 16 Jahren sowie der Verkauf an allgemein zugänglichen Automaten sind verboten.
 6 Die Abgabe von Alkohol an Personen unter 16 Jahren oder von
 gebrannten Wassern an Personen unter 18 Jahren ist auch dann verboten, wenn sie kostenlos erfolgt. Vom Verbot ausgenommen ist die
 Abgabe durch Inhaber der elterlichen Sorge.
@@ -665,7 +663,7 @@ diese zustimmt.
 4 Bei Kremationen ist die Leichenasche in einer Urne zu sammeln.
 Die Angehörigen der verstorbenen Person verfügen darüber im Rahmen der Schicklichkeit.
 
-1. 7. 08 - 61
+1. 1. 11 - 71
 
 15
 
@@ -759,7 +757,7 @@ h. eine Institution gemäss § 35 betreibt, ohne über eine Betriebsbewilligung 
 machen sich diejenigen natürlichen Personen strafbar, in deren
 Verantwortung die Pflicht zum Einholen der Bewilligung fällt,
 
-1. 7. 08 - 61
+1. 1. 11 - 71
 
 17
 
@@ -802,8 +800,8 @@ ausser Betrieb zu setzen.
 4. Abschnitt: Aufhebung bisherigen Rechts und Übergangsrecht
 Aufhebung
 
-§ 64.8 Die Bestimmungen des Gesetzes über das Gesundheitswesen vom 4. November 1962 werden mit Ausnahme der §§ 17, 39,
-39 a, 40, 59, 59 a–59 f sowie 83 lit. a und b aufgehoben.
+§ 64.9 Die Bestimmungen des Gesetzes über das Gesundheitswesen vom 4. November 1962 werden mit Ausnahme der §§ 17, 39, 40,
+40 a, 59 sowie 83 lit. a und b aufgehoben.
 18
 
 Gesundheitsgesetz (GesG)
@@ -817,7 +815,8 @@ Traditionelle Chinesische Medizin (TCM), Phytotherapie oder Osteopathie tätig w
 § 66. Bis zum Inkrafttreten des Bundesgesetzes über die univer- Medizinalberufe
 sitären Medizinalberufe (MedBG)4 gelten an Stelle von § 25 dieses nach Bundesrecht
 Gesetzes die nachstehenden Zulassungsregeln.
-a. Im Allgemeinen
+a. Im
+Allgemeinen
 
 § 67. 1 Die Bewilligung zur selbstständigen ärztlichen Tätigkeit b. Ärztinnen
 setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder der und Ärzte
@@ -840,7 +839,7 @@ oder eidgenössisch anerkanntem ausländischem Diplom für die
 gelegentliche Berufstätigkeit, die sie von ihrem Praxisstandort aus
 im Grenzgebiet des Kantons Zürich ausüben.
 
-1. 7. 08 - 61
+1. 1. 11 - 71
 
 19
 
@@ -879,7 +878,6 @@ der Gesuchsteller:
 2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die
 Krankenversicherung6 erforderlich ist, um Leistungen zu Lasten der
 obligatorischen Krankenpflegeversicherung erbringen zu können.
-
 1
 
 OS 63, 204. Inkrafttreten: 1. Juli 2008 (OS 63, 224).
@@ -890,6 +888,8 @@ ABl 2005, 121.
 6 SR 832.10.
 7 SR 0.142.112.681.
 8 Fassung gemäss G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915).
+9 Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010,
+918). In Kraft seit 1. Januar 2011.
 2
 
 20
@@ -906,31 +906,32 @@ Gesetz
 (vom 4. November 1962); Weitergeltung gemäss § 64 GesG
 § 17. Die Ärzte ausserhalb der Städte Zürich und Winterthur sind Privatberechtigt, mit Bewilligung der Direktion des Gesundheitswesens eine apotheken
 Privatapotheke zu führen.
-§ 39.5 1 Der Staat errichtet und betreibt zentrale Kantonsspitäler, Aufgaben
-Heil- und Pflegeanstalten für psychisch Kranke und Spezialkranken- von Staat und
-häuser, deren Einzugsgebiet sich über den ganzen Kanton erstreckt. Gemeinden
-2 Die Errichtung und der Betrieb anderer Spitäler und Krankenheime sind Sache der Gemeinde. Als Krankenheime gelten auch
-Pflegeabteilungen in Altersheimen.2
+§ 39.3 1 Der Kanton errichtet und betreibt Spitäler, deren Einzugs- Aufgaben
+gebiet sich über den ganzen Kanton oder grosse Teile davon erstreckt von Kanton und
+Gemeinden
+(überregionale Spitäler).
+2 Die Errichtung und der Betrieb anderer Spitäler ist Sache der
+Gemeinde.
 3 Die Wohngemeinde des Versicherten trägt den vom Bundesrecht
 vorgeschriebenen Anteil der öffentlichen Hand an der Finanzierung
-der stationären Spitalbehandlung von obligatorisch Krankenversicherten mit Wohnsitz im Kanton Zürich in den Halbprivat- und Privatabteilungen der Krankenhäuser.
+der stationären Spitalbehandlung von obligatorisch Krankenversicherten mit Wohnsitz im Kanton Zürich in den Halbprivat- und Privatabteilungen der Spitäler.
 4 Der Regierungsrat kann für die Umsetzung der bedarfsgerechten
-Planung der Spital- und Pflegeheimversorgung nach Massgabe der
-Bestimmungen über die Krankenversicherung einzelne Gemeinden
-zur Zusammenarbeit in einem Zweckverband verpflichten.3
-§ 39 a.8
-§ 40.1 1 Der Staat leistet Kostenanteile an die Investitionen und Staatsbeiträge
-den Betrieb der den Bedürfnissen der Bevölkerung dienenden Kran- und Beiträge an
-kenhäuser. Die Kostenanteile richten sich nach der finanziellen Leis- Krankenhäuser
-mit kantonaler
-tungsfähigkeit der Gesuchsteller. Sie betragen:
-Trägerschaft6
+Planung der Spitalversorgung nach Massgabe der Bestimmungen über
+die Krankenversicherung einzelne Gemeinden zur Zusammenarbeit
+verpflichten.
+5 Der Regierungsrat legt den nach der Bundesgesetzgebung über
+die Krankenversicherung für alle Kantonseinwohner geltenden Anteil
+der öffentlichen Hand an den Vergütungen der Leistungen der Spitäler
+fest.
+§ 39 a.2
+§ 40.3 1 Der Kanton leistet Kostenanteile an die Investitionen und Beitragsleistunden Betrieb der den Bedürfnissen der Bevölkerung dienenden Spitä- gen an Spitäler
+ler. Die Kostenanteile richten sich nach der finanziellen Leistungsfähigkeit der Gesuchsteller. Sie betragen:
 a. bis zu 90% der beitragsberechtigten Ausgaben der Gemeinden für
-kommunale und regionale Krankenhäuser,
+kommunale und regionale Spitäler,
 b. bis zu 100% der beitragsberechtigten Ausgaben für überregionale
-öffentliche Krankenhäuser und gemeinnützige private Krankenhäuser.
+öffentliche und gemeinnützige private Spitäler.
 
-1. 7. 08 - 61
+1. 1. 11 - 71
 
 21
 
@@ -938,13 +939,13 @@ b. bis zu 100% der beitragsberechtigten Ausgaben für überregionale
 
 Gesundheitsgesetz (GesG)
 
-2 Der Staat richtet den Gemeinden Kostenanteile an ihre Leistungen nach § 39 Abs. 3 aus. Die Höhe des Kostenanteils richtet sich nach
-dem Finanzkraftindex der Wohngemeinde und dem für sie anwendbaren Staatsbeitragssatz für kommunale und regionale Spitäler.4
+2 Der Kanton richtet den Gemeinden Kostenanteile an ihre Leistungen nach § 39 Abs. 3 aus. Die Höhe des Kostenanteils richtet sich
+nach dem Finanzkraftindex der Wohngemeinde und dem für sie anwendbaren Staatsbeitragssatz für kommunale und regionale Spitäler.
 
 Gebühren und
 Taxen
 
-§ 40 a.7 1 Die Leistungen der kantonalen und der von den Gemeinden betriebenen öffentlichrechtlichen Spitäler sind gebührenpflichtig.
+§ 40 a.1 1 Die Leistungen der kantonalen und der von den Gemeinden betriebenen öffentlichrechtlichen Spitäler sind gebührenpflichtig.
 2 Bei Patientinnen und Patienten der privaten und halbprivaten
 Abteilung oder mit Beanspruchung anderer Zusatzleistungen können
 über den Vollkosten liegende Taxen erhoben werden. Ergänzend wird
@@ -955,28 +956,17 @@ a. die in rechtlich ungetrennter Ehe lebenden Ehegatten,
 b. die Inhaber der elterlichen Sorge,
 c. die in registrierter oder eingetragener Partnerschaft lebenden Partnerinnen oder Partner,
 d. Taxgaranten und Auftraggeber für Leistungen, die in ihrem Auftrag erbracht worden sind.
-4 Für die kantonalen Spitäler ohne eigene Rechtspersönlichkeit erlässt der Regierungsrat eine Taxordnung.
+4 Für die kantonalen Spitäler ohne eigene Rechtspersönlichkeit
+erlässt der Regierungsrat eine Taxordnung.
 
 Staatsbeiträge
 an akut Kranke
 bei Platzmangel
 
-§ 59.10 An akut Kranke, die wegen Platzmangels in den allgemeinen Abteilungen des Universitätsspitals, des Kantonsspitals Winterthur oder der kantonalen psychiatrischen Kliniken in Krankenhäuser
-mit höheren Taxen eingewiesen werden müssen, kann der Staat einen
-angemessenen Beitrag an die Mehrkosten ausrichten.
-
-Spitalexterne
-Pflege
-a. Aufgaben der
-Gemeinden
-
-§ 59 a.9 1 Die Gemeinden sorgen für eine fachgerechte spitalexterne Kranken- und Gesundheitspflege (Spitex) ihrer Wohnbevölkerung durch
-a. eigene Spitex-Institutionen,
-b. Mitgliedschaft in Zweckverbänden mit eigenen Spitex-Institutionen,
-c. Beteiligung an der Trägerschaft von anderen Spitex-Institutionen,
-d. vertragliche Verpflichtung Dritter.
-2 Das Angebot umfasst neben dem Leistungsbereich der PflegePflichtleistungen der Sozialversicherungsgesetzgebung auch die notwendigen Dienste im hauswirtschaftlichen und betreuerischen Bereich
-für Personen, die wegen Krankheit, Mutterschaft, Unfall oder Behinderung nicht in der Lage sind, ihren Haushalt selbstständig zu führen.
+§ 59.3 An akut Kranke, die wegen Platzmangels in den allgemeinen Abteilungen des Universitätsspitals, des Kantonsspitals Winterthur
+oder der kantonalen psychiatrischen Kliniken in Spitäler mit höheren
+Taxen eingewiesen werden müssen, kann der Kanton einen angemessenen Beitrag an die Mehrkosten ausrichten.
+§ 59 a–59 f.4
 
 22
 
@@ -984,90 +974,25 @@ Gesundheitsgesetz (GesG)
 
 810.1
 
-3 Der Regierungsrat erlässt nach Anhörung der Gemeinden und
-des Fachverbandes der kantonalen Spitex-Institutionen Richtlinien
-über das Angebot gemäss Abs. 2 und die Qualität der Leistungserbringung. Er kann entsprechende Verbandsrichtlinien verbindlich erklären.
-
-§ 59 b.9 1 Der Staat entrichtet pauschalierte Kostenanteile an die b. Staatsbeiträge
-von den Gemeinden betriebenen oder beauftragten Spitex-Institutionen für Leistungen nach § 59 a Abs. 2.
-2 Die Höhe der Kostenanteile ergibt sich aus der Multiplikation
-folgender Faktoren:
-a. Zahl der in der Spitex-Institution geleisteten Leistungsstunden pro
-Leistungsbereich,
-b. Stundenpauschale des betreffenden Leistungsbereichs,
-c. Staatsbeitragssatz gemäss § 59 d.
-3 Die Direktion des Gesundheitswesens legt für Pflege-Pflichtleistungen und für nichtpflegerische Spitex-Leistungen separate Stundenpauschalen fest.
-4 Die Höhe der Stundenpauschalen orientiert sich an den durchschnittlichen ungedeckten Kosten pro Leistungsstunde gemäss § 59 c
-aller beitragsberechtigten Spitex-Institutionen im betreffenden Bereich.
-§ 59 c.9 1 Die durchschnittlichen ungedeckten Kosten pro Leis- c. Ungedeckte
-tungsstunde entsprechen dem durchschnittlichen anrechenbaren Auf- Kosten
-wand pro Leistungsstunde abzüglich
-a. der durchschnittlichen Leistungen gemäss Tarifen der Sozialversicherer im Bereich der Pflege-Pflichtleistungen,
-b. der höchstzulässigen Eigenleistungen der Leistungsbezügerinnen
-und -bezüger gemäss § 59 e im Bereich der nichtpflegerischen Spitex-Leistungen.
-2 Der durchschnittliche anrechenbare Aufwand pro Leistungsstunde ergibt sich aus den Kostenrechnungen des Rechnungsjahres,
-das dem Jahr der Beitragsfestlegung vorausgeht. Anrechenbar sind
-nur solche Kosten, die bei einer wirtschaftlichen Betriebsführung
-anfallen.
-3 Bei den Berechnungen kann auf eine repräsentative Stichprobe
-abgestellt werden.
-§ 59 d.9 1 Der Staatsbeitragssatz gemäss § 59 b Abs. 2 lit. c ist nach d. Staatsden Finanzkraftindizes der Wohngemeinden der Leistungsbezügerin- beitragssatz
-nen und -bezüger abgestuft und beträgt zwischen 25 und 50%.
-2 Er wird vom Regierungsrat in der Verordnung festgesetzt.
-
-1. 7. 08 - 61
-
-23
-
-810.1
-
-Gesundheitsgesetz (GesG)
-
-e. Höchstbelastung der
-Leistungsbezügerinnen
-und -bezüger
-
-§ 59 e.9 Für nichtpflegerische Spitex-Leistungen können den Leistungsbezügerinnen und -bezügern Eigenleistungen von höchstens
-50% des durchschnittlich anrechenbaren Aufwands pro Leistungsstunde in Rechnung gestellt werden.
-
-f. Datenerhebung und
-Einsicht in
-Unterlagen
-
-§ 59 f.9 Die Direktion des Gesundheitswesens kann bei den
-Gemeinden und den beitragsberechtigten Spitex-Institutionen regelmässig Daten erheben und Unterlagen einsehen, soweit dies für den
-Vollzug der Gesetzgebung oder für statistische Untersuchungen erforderlich ist. Für statistische Untersuchungen kann sie auch bei weiteren
-Leistungserbringern im Spitexbereich regelmässig Daten erheben.
-
-Kantonsrätliche
-Genehmigung
+§ 83. Die vom Regierungsrat auf Grund dieses Gesetzes erlasse- Kantonsrätliche
+nen Verordnungen sind dem Kantonsrat zur Genehmigung vorzu- Genehmigung
 von
+legen, sofern sie folgende Gebiete regeln:
 Verordnungen
-
-§ 83. Die vom Regierungsrat auf Grund dieses Gesetzes erlassenen Verordnungen sind dem Kantonsrat zur Genehmigung vorzulegen, sofern sie folgende Gebiete regeln:
 a. die Staatsbeiträge,
 b. die Kostgeldtaxen in den kantonalen Anstalten,
 ...
 
 1
 
-Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
-seit 1. Januar 1991 (OS 51, 350).
-2 Fassung gemäss G vom 27. September 1992 (OS 52, 251). In Kraft seit 1. Januar 1993 (OS 52, 253).
-3 Eingefügt durch EG zum KVG vom 13. Juni 1999 (OS 55, 436; ABl 1999, 169).
-In Kraft seit 1. Januar 2001 (OS 55, 443).
-4 Eingefügt durch G vom 15. März 2004 (OS 59, 496; ABl 2003, 1643). In Kraft
-seit 1. Januar 2005 (OS 59, 498).
-5 Fassung gemäss G vom 15. März 2004 (OS 59, 496; ABl 2003, 1643). In Kraft
-seit 1. Januar 2005 (OS 59, 498).
-6 Fassung gemäss G über das Universitätsspital Zürich (USZG) vom 19. September 2005 (OS 61, 426; ABl 2003, 126). In Kraft seit 1. Januar 2007.
-7 Eingefügt durch G über die ärztlichen Zusatzhonorare vom 12. Juni 2006
+Eingefügt durch G über die ärztlichen Zusatzhonorare vom 12. Juni 2006
 (OS 62, 469; ABl 2004, 871). In Kraft seit 1. Januar 2008.
-8 Aufgehoben durch G über die ärztlichen Zusatzhonorare vom 12. Juni 2006
+2 Aufgehoben durch G über die ärztlichen Zusatzhonorare vom 12. Juni 2006
 (OS 62, 469; ABl 2004, 871). In Kraft seit 1. Januar 2008.
-9 Eingefügt durch G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915). In Kraft
-seit 1. Januar 2008.
-10 Fassung gemäss G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915). In Kraft
-seit 1. Januar 2008.
+3 Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010,
+918). In Kraft seit 1. Januar 2011.
+4 Aufgehoben durch Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl
+2010, 918). In Kraft seit 1. Januar 2011.
+1. 1. 11 - 71
 
-24
+23
