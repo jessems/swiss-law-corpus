@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.31"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2009-08-17"
-source: "https://zh.odat.ch/cc/413.31-066.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/413.31-072.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23081"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -150,7 +150,7 @@ Der Bildungsrat
 - k. überprüft die Umsetzung der Jahresziele und die Einhaltung des Budgets,
 - l. nimmt zu neuen Erlassen im Bereich der Berufsbildung Stellung.
 
-###### § 12[^3] Schulleitung
+###### § 12[^3] b. Schulleitung
 
 <sup>1</sup> Die Schulleitung ist für die pädagogische, personelle, finanzielle und administrative Führung der Schule verantwortlich und vertritt diese nach aussen.
 
@@ -169,7 +169,7 @@ Der Bildungsrat
 - g. stellt der Schulkommission Antrag in Geschäften nach § 11 Abs. 5 lit. a, b, c, d, g, i und j,
 - h. erfüllt weitere der Schule zugewiesene Aufgaben.
 
-###### § 13[^3] Konvente der Lehrpersonen
+###### § 13[^3] c. Konvente der Lehrpersonen
 
 <sup>1</sup> Dem Gesamtkonvent gehören die Lehrpersonen in befristeter oder unbefristeter Anstellung sowie eine Vertretung der Lernenden an. Die Schulordnung kann weitere Konvente vorsehen.
 
@@ -415,7 +415,7 @@ Der Kanton kann Massnahmen zur Förderung der Inanspruchnahme von Weiterbildungs
 
 ## A. Leistungsvereinbarungen
 
-###### § 35[^6] Inhalt
+###### § 35[^8] Inhalt
 
 <sup>1</sup> Die Direktion schliesst Leistungsvereinbarungen nach diesem Gesetz ab. Diese regeln:
 
@@ -430,7 +430,7 @@ Der Kanton kann Massnahmen zur Förderung der Inanspruchnahme von Weiterbildungs
 
 ## B. Kostenübernahme, Kostenanteile und Subventionen
 
-###### § 36[^3] Kosten übernahme und -anteile
+###### § 36[^3] Kostenübernahme und -anteile
 
 <sup>1</sup> Der Kanton trägt die ungedeckten anrechenbaren Aufwendungen des in seinem Auftrag durchgeführten Berufsfachschul- und Berufsmaturitätsunterrichts.
 
@@ -446,7 +446,7 @@ Der Kanton kann Massnahmen zur Förderung der Inanspruchnahme von Weiterbildungs
 
 ###### § 37 Subventionen
 
-<sup>1</sup> Der Kanton kann Subventionen bis zu 75% der anrechenbaren Aufwendungen leisten für:[^6]
+<sup>1</sup> Der Kanton kann Subventionen bis zu 75% der anrechenbaren Aufwendungen leisten für:[^8]
 
 - a. vorbereitende Kurse für die eidgenössischen Berufsprüfungen und die eidgenössischen höheren Fachprüfungen gemäss § 27,
 - b. Bildungsgänge an höheren Fachschulen und Nachdiplomstudien gemäss § 28,
@@ -456,13 +456,13 @@ Der Kanton kann Massnahmen zur Förderung der Inanspruchnahme von Weiterbildungs
 
 <sup>2</sup> Übersteigt das nach Ausrichtung von Kostenanteilen verbleibende Defizit für Bildungsangebote gemäss § 36 Abs. 2 lit. b und c die zumutbare Eigenleistung des Bildungsanbieters, kann der Kanton das Defizit teilweise oder ganz übernehmen, wenn für das Angebot ein besonderes öffentliches Interesse besteht.[^3]
 
-###### § 38[^6] Beiträge an Investitionen
+###### § 38[^8] Beiträge an Investitionen
 
 <sup>1</sup> Der Regierungsrat kann in besonderen Fällen Investitionsbeiträge für bauliche Massnahmen an nichtkantonalen Schulen beschliessen, insbesondere wenn auf Grund bereits geleisteter Investitionsbeiträge eine Zweckbindung gemäss Abs. 2 besteht.
 
 <sup>2</sup> Beteiligt sich der Kanton massgeblich an den Investitionskosten, erfolgt dies unter der Auflage, dass das Gebäude oder die Anlage in der Regel während 25 Jahren zweckgemäss verwendet wird.
 
-###### § 39[^6] Beiträge an ausserkantonale Bildungsangebote
+###### § 39[^8] Beiträge an ausserkantonale Bildungsangebote
 
 Nehmen Personen Ausbildungsangebote wahr, die ausserhalb des Kantons angeboten werden, kann der Kanton unter folgenden Voraussetzungen Beiträge ausrichten:
 
@@ -477,7 +477,7 @@ Ausbildungseinrichtungen, die um Staatsbeiträge ersuchen, gewähren Einblick in
 
 ## C. Gebühren, Schul- und Kursgelder
 
-###### § 41[^6] Grundsatz
+###### § 41[^8] Grundsatz
 
 <sup>1</sup> Sofern die Gesetzgebung des Bundes über die Berufsbildung oder interkantonale Vereinbarungen keine Gebührenfreiheit vorsehen, erheben der Kanton und von ihm beauftragte Dritte Gebühren für Zulassungs-, Anerkennungs-, Bewilligungs- und Qualifikationsverfahren, für Verfahren zur Feststellung der Gleichwertigkeit nicht formalisierter Bildung und für das Ausstellen von Ausweisen und Diplomen.
 
@@ -485,17 +485,17 @@ Ausbildungseinrichtungen, die um Staatsbeiträge ersuchen, gewähren Einblick in
 
 <sup>3</sup> Die Kosten für die persönlichen Lehrmittel, für Unterrichtsmaterialien sowie für Studienwochen, Exkursionen und persönliche Zertifikate gehen zu Lasten der Lernenden.
 
-<sup>4</sup> Materialkosten und Raummieten, die bei Prüfungen zum Erwerb des eidgenössischen Fähigkeitszeugnisses, des eidgenössischen Berufsattests und des eidgenössischen Berufmaturitätszeugnisses anfallen, können den Anbietenden der Bildung in beruflicher Praxis in Rechnung gestellt werden (Art. 39 BBV[^8]).
+<sup>4</sup> Materialkosten und Raummieten, die bei Prüfungen zum Erwerb des eidgenössischen Fähigkeitszeugnisses, des eidgenössischen Berufsattests und des eidgenössischen Berufmaturitätszeugnisses anfallen, können den Anbietenden der Bildung in beruflicher Praxis in Rechnung gestellt werden (Art. 39 BBV[^9]).
 
 <sup>5</sup> Für unbegründetes Fernbleiben oder Zurücktreten von Prüfungen gemäss Abs. 4 kann eine Gebühr erhoben werden.
 
-###### § 42[^6] Gebühren für die Berufs-, Studien- und Laufbahnberatung
+###### § 42[^8] Gebühren für die Berufs-, Studien- und Laufbahnberatung
 
 <sup>1</sup> Für die Leistungen der Berufs-, Studien- und Laufbahnberatung werden Gebühren von Fr. 50 bis 300 je Stunde für Beratung und die Durchführung von Tests erhoben. Die Verordnung regelt die Ausnahmen.
 
 <sup>2</sup> Die Beratung von Personen bis zum vollendeten 20. Altersjahr sowie die Selbstinformation in den Berufsinformationszentren sind unentgeltlich.
 
-###### § 43[^6] Schul- und Kursgelder
+###### § 43[^8] Schul- und Kursgelder
 
 <sup>1</sup> Der Kanton und Dritte erheben für folgende, von ihm bzw. in seinem Auftrag angebotenen Ausbildungen Schul- oder Kursgelder:
 
@@ -555,20 +555,20 @@ Spricht eine Behörde gestützt auf Art. 62 oder 63 BBG eine Strafe aus, meldet 
 Folgende Gesetze werden aufgehoben:
 
 - a. [^3] Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 21. Juni 1987,
-- b. [^9] Gesetz über die Trägerschaft der Berufsschulen vom 2. Dezember 1984.
+- b. [^10][^8] Gesetz über die Trägerschaft der Berufsschulen vom 2. Dezember 1984.
 
 ###### § 50[^3] Änderung bisherigen Rechts
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Staatsbeitragsgesetz vom 1. April 1990[^10]: . . .[^11]
-- b. Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^12]: . . .[^11]
-- c. Gesetz über das Arbeitsverhältnis des Staatspersonals vom 27. September 1998[^13]: . . .[^11]
-- d. [^5] Volksschulgesetz vom 7. Februar 2005[^14]: . . .[^11]
-- e. [^5] Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986[^15]: . . .[^11]
-- f. Jugendhilfegesetz vom 14. Juni 1981[^16]: . . .[^11]
+- a. Staatsbeitragsgesetz vom 1. April 1990[^11]: . . .[^12]
+- b. Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^13]: . . .[^12]
+- c. Gesetz über das Arbeitsverhältnis des Staatspersonals vom 27. September 1998[^14]: . . .[^12]
+- d. [^5] Volksschulgesetz vom 7. Februar 2005[^15]: . . .[^12]
+- e. [^5] Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986[^16]: . . .[^12]
+- f. Jugendhilfegesetz vom 14. Juni 1981[^17]: . . .[^12]
 
-###### § 51[^6] Übergangsbestimmung
+###### § 51[^8] Übergangsbestimmung
 
 Anordnungen über Staatsbeiträge, die in Anwendung des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 21. Juni 1987 ergangen sind, bleiben in Kraft, sofern sie nicht unter Vorbehalt des neuen Rechts ausgesprochen wurden.
 
@@ -577,14 +577,15 @@ Anordnungen über Staatsbeiträge, die in Anwendung des Einführungsgesetzes zum
 [^3]: Inkrafttreten: 17. August 2009 (OS 64, 389).
 [^4]: SR 412.10.
 [^5]: Inkrafttreten: 1. April 2009.
-[^6]: Noch nicht in Kraft.
+[^6]: Inkrafttreten: 1. Januar 2011 (OS 66, 1).
 [^7]: LS 836.1; heute: Einführungsgesetz zum Bundesgesetz über die Familienzulagen (EG FamZG) vom 19. Januar 2009.
-[^8]: SR 412.101.
-[^9]: Teilinkrafttreten auf 16. August 2009 (OS 64, 389): Aufhebung der §§ 1 sowie 8–15.
-[^10]: LS 132.2.
-[^11]: Text siehe OS 64, 195.
-[^12]: LS 175.2.
-[^13]: LS 177.10.
-[^14]: LS 412.100.
-[^15]: LS 413.41.
-[^16]: LS 852.1.
+[^8]: Inkrafttreten: 1. Januar 2011 (OS 65, 912).
+[^9]: SR 412.101.
+[^10]: Teilinkrafttreten auf 16. August 2009 (OS 64, 389): Aufhebung der §§ 1 sowie 8–15.
+[^11]: LS 132.2.
+[^12]: Text siehe OS 64, 195.
+[^13]: LS 175.2.
+[^14]: LS 177.10.
+[^15]: LS 412.100.
+[^16]: LS 413.41.
+[^17]: LS 852.1.
