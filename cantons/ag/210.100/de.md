@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/1010/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/1011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-und Partnerschaftsgesetz 1) (EG ZGB)
-Vom 27. März 1911 (Stand 1. Januar 2010)
+und Partnerschaftsgesetz 1)(EG ZGB)
+Vom 27. März 1911 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 in Vollziehung des Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches 2),
@@ -24,24 +24,25 @@ beschliesst:
 § 1
 1
 Wo das Schweizerische Zivilgesetzbuch die Tätigkeit des Richters vorsieht,
-werden dessen Zuständigkeit und das gerichtliche Verfahren durch die Aargauische
-Zivilprozessordnung geregelt, soweit nicht andere gesetzliche Bestimmungen
-darüber bestehen.
+werden das Verfahren und die Zuständigkeit durch das Zivilprozessrecht geregelt,
+wenn nicht andere gesetzliche Bestimmungen darüber bestehen. 3)
 § 2
+1
 Wo das Zivilgesetzbuch von einer Behörde spricht, wird diese durch das
 gegenwärtige Einführungsgesetz bezeichnet.
-
-1
 
 1)
 
 2)
+
+3)
 
 Fassung gemäss Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen Gesetze an
 das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
 S. 318).
 SR 210. Die eingeklammerten Ziffern sind Artikel des Schweizerischen Zivilgesetzbuches,
 wenn keine andere Bezeichnung dabei enthalten ist.
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 
 AGS Bd. 1 S. 603
 
@@ -60,14 +61,13 @@ Zustellung,
 c)
 Verfügungen des Bezirksamtes in Vormundschaftssachen beim Obergericht
 innert 20 Tagen seit Zustellung,
-d)
-alle übrigen Verfügungen des Bezirksamtes beim Regierungsrat innert
+d) 2) alle übrigen Verfügungen des Bezirksamtes beim Regierungsrat innert
 20 Tagen seit Zustellung;
-e) 2) Entscheide des Regierungsrates über Namensänderungsgesuche, der
+e) 3) Entscheide des Regierungsrates über Namensänderungsgesuche, der
 Adoptionsbehörde und der kantonalen Aufsichtsbehörde im Zivilstandswesen,
 soweit sie nicht Disziplinarmassnahmen zum Gegenstand haben, beim
 Obergericht innert 20 Tagen seit Zustellung.
-§ 2a 3)
+§ 2a 4)
 Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide
 Geschlechter.
 1
@@ -97,13 +97,15 @@ Nachbargemeinde.
 1)
 
 2)
-
 3)
+
+4)
 
 2
 
 Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
 S. 511).
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
 S. 165).
 Eingefügt durch Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
@@ -241,21 +243,19 @@ andere Behörde bezeichnet ist, der Gerichtspräsident zuständig.
 1
 
 0.5. Fristansetzungen und Zustellungen
-§ 20
-1
-Wo das Gesetz die Ansetzung einer Frist durch den Richter vorsieht und die
-Prozessordnung dafür nicht das Bezirksgericht bezeichnet, erfolgt sie durch den
-Gerichtspräsidenten.
+§ 20 1) …
 § 21
+1
 Die Zustellung aussergerichtlicher Vorkehren, wie Kündigungen, Aufforderungen
 und Anzeigen, die auf amtlichem Wege vorgenommen werden will, kann durch das
 Betreibungsamt am Wohnorte der Gegenpartei erfolgen.
 2
-Der Grosse Rat legt die Gebühren fest. 1)
-1
+Der Grosse Rat legt die Gebühren fest. 2)
 
 1)
+2)
 
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
 S. 165).
 
@@ -265,61 +265,18 @@ S. 165).
 1. Ausführungsvorschriften zum Personenrecht
 1.1. Die natürlichen Personen
 1.1.1. Schutz der Persönlichkeit 1)
-§ 22 2)
-1
-Über eine Klage auf Erfüllung des Anspruches auf Gegendarstellung (28g Abs. 1)
-wird im summarischen Verfahren entschieden.
-2
-Der Beklagte hat keinen Anspruch auf Sicherheitsleistungen (§§ 105 ff., 306 ZPO).
-3
-Die Beschwerde gegen den Entscheid hat keine aufschiebende Wirkung.
+§ 22 2) …
 § 22a 3)
+1
 Zuständige Stelle für die sofortige Ausweisung aus der gemeinsamen Wohnung
 (28b Abs. 4) ist die Polizei.
 2
 Das Verfahren richtet sich nach den Bestimmungen über die Wegweisung und
 Fernhaltung gemäss § 34 Abs. 2 und 3 des Gesetzes über die Gewährleistung der
 öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005 4).
-1
 
 1.1.1bis. Die Verschollenerklärung 5)
-§ 22bis 6)
-Die Verschollenerklärung (35–38, 548, 550) erfolgt im summarischen Verfahren.
-2
-Der Sachverhalt wird von Amtes wegen festgestellt. 7)
-
-1
-
-1)
-
-2)
-
-3)
-
-4)
-5)
-
-6)
-
-7)
-
-6
-
-Fassung gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-Fassung gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-Eingefügt durch Gesetz vom 11. November 2008, in Kraft seit 1. Mai 2009 (AGS 2009
-S. 47).
-SAR 531.200
-Eingefügt durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-Eingefügt durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-
-210.100
+§ 22bis 2) …
 § 23
 1
 Wird die Verschollenerklärung ausgesprochen, so hat das Gericht den Zeitpunkt
@@ -330,70 +287,54 @@ einzutragen, öffentlich bekannt zu machen und dem Gesuchsteller mitzuteilen.
 
 1
 
-§ 25 1)
-1
-Über Klagen auf Umstossung der Verschollenerklärung (42, 547) 2) wird am Ort,
-wo die Verschollenerklärung ausgesprochen worden ist, im summarischen
-Verfahren entschieden.
-2
-Der Sachverhalt wird von Amtes wegen festgestellt.
-
-1.1.2. 3)
-§ 26 4) ...
-
-1.1.3. Die Beurkundung des Personenstandes
-§ 27 5)
-1
-Der Grosse Rat umschreibt und bezeichnet durch Dekret die Zivilstandskreise und
-legt den Sitz der Zivilstandsämter fest. Die betroffenen Gemeinden sind vorher
-anzuhören.
-§ 28 6)
-Die Gemeinden tragen die Kosten für die Errichtung und den Betrieb der
-Zivilstandsämter.
-
-1
+§ 25 2) …
 
 1)
 
 2)
-
 3)
 
 4)
-
 5)
 
-6)
+6
 
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-Die in diesem Erlass eingeklammerten Ziffern sind Artikel des Schweizerischen
-Zivilgesetzbuches (SR 210), wenn keine Bezeichnung dabei enthalten ist.
-Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
-(AGS 2003 S. 165).
-Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
-(AGS 2003 S. 165).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-
-7
+Fassung gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
+18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Eingefügt durch Gesetz vom 11. November 2008, in Kraft seit 1. Mai 2009 (AGS 2009
+S. 47).
+SAR 531.200
+Eingefügt durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
+18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
 
 210.100
-2
+1.1.2. 1)
+§ 26 1) …
 
+1.1.3. Die Beurkundung des Personenstandes
+§ 27 2)
+1
+Der Grosse Rat umschreibt und bezeichnet durch Dekret die Zivilstandskreise und
+legt den Sitz der Zivilstandsämter fest. Die betroffenen Gemeinden sind vorher
+anzuhören.
+§ 28 2)
+Die Gemeinden tragen die Kosten für die Errichtung und den Betrieb der
+Zivilstandsämter.
+2
 Die Gemeinden, die einen Zivilstandskreis bilden, regeln durch Vertrag die Art des
 Zusammenwirkens, die Kostentragung und die Organisation des Zivilstandsamtes.
 Zuständig für den Vertragsabschluss sind die Gemeinderäte. Kommt kein Vertrag zu
 Stande, entscheidet der Regierungsrat gemäss § 72 Abs. 2 des Gesetzes über die
-Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 1).
+Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 3).
 3
 Der Kanton belastet den Zivilstandsämtern die Kosten des informatisierten
 Standesregisters im Verhältnis zur Einwohnerzahl des Zivilstandskreises.
 4
 Der Gemeinderat am Sitz des jeweiligen Zivilstandsamtes stellt das erforderliche
 Personal an.
+1
+
 § 29 2)
 Der Regierungsrat erlässt die zum Vollzug des Bundesrechts nötigen
 Bestimmungen und bezeichnet die Aufsichtsbehörde.
@@ -402,80 +343,46 @@ Die Bürger- und Ortsbürgergemeinden erhalten aus dem informatisierten
 Standesregister auf Verlangen eine Liste ihrer Bürgerinnen und Bürger.
 1
 
-§ 30 3)
-Über Klagen auf Eintragung von streitigen Angaben über den Personenstand, auf
-Berichtigung oder auf Löschung einer Eintragung (42) wird im summarischen
-Verfahren entschieden.
-2
-Der Sachverhalt wird von Amtes wegen festgestellt.
-1
+§ 30 4) …
+§ 31 1) …
 
 1)
+
 2)
 
 3)
+4)
 
-8
-
+Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
+(AGS 2003 S. 165).
+Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
+S. 165).
 SAR 171.100
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+
+7
 
 210.100
-§ 31 1) ...
-§ 32 2) ...
-§ 33 3) ...
+§ 32 1) …
+§ 33 1) …
 
 1.2. Die juristischen Personen
 1.2.1. Vereine
-§ 34
-1
-Klagen auf Aufhebung von Vereinsbeschlüssen (75) sind im beschleunigten
-Verfahren zu behandeln.
-2
-Vorbehalten bleibt bei den im Handelsregister eingetragenen Vereinen die
-Anhebung der Klage beim Handelsgericht, wenn der erforderliche Streitwert
-vorhanden ist. 4)
+§ 34 2) …
 § 35
 1
-Über die Klage auf Aufhebung eines Vereins wegen Widerrechtlichkeit oder
-Unsittlichkeit seines Zweckes (78) wird im ordentlichen Verfahren verhandelt.
+… 2)
 2
-Zur Anhebung der Klage ist ausser den Beteiligten der Regierungsrat zuständig.
+Zur Anhebung der Klage auf Aufhebung eines Vereins wegen Widerrechtlichkeit
+oder Unsittlichkeit seines Zweckes (78) ist ausser den Beteiligten der Regierungsrat
+zuständig. 3)
 
 1.2.2. Stiftungen
-§ 36 5)
+§ 36 4)
 1
 Die Organe der Stiftungen haben deren Vermögen mit Sorgfalt zu verwalten. Sie
 achten dabei auf Sicherheit, Risikoverteilung, Liquidität und angemessenen Ertrag.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
-(AGS 2003 S. 165).
-Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
-(AGS 2003 S. 165).
-Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
-(AGS 2003 S. 165).
-Dahingefallen; § 11 des Gesetzes über die Abänderung des Zivilprozessrechtes vom
-20. März 1941.
-Fassung gemäss Gesetz vom 18. September 1984, in Kraft seit 1. Mai 1985 (AGS Bd. 11
-S. 479).
-
-9
-
-210.100
-§ 37 1)
+§ 37 5)
 1
 Der Regierungsrat bezeichnet die Aufsichtsbehörde über Stiftungen mit Sitz im
 Kanton, die nicht auf dem Gebiet der Personalvorsorge tätig sind.
@@ -491,6 +398,26 @@ d)
 die Besetzung der Stiftungsorgane;
 e)
 Stiftungsurkunden und Reglemente;
+1)
+
+2)
+3)
+4)
+
+5)
+
+8
+
+Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
+(AGS 2003 S. 165).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Fassung gemäss Gesetz vom 18. September 1984, in Kraft seit 1. Mai 1985 (AGS Bd. 11
+S. 479).
+Fassung gemäss § 3 Ziff. 4 des Gesetzes I zur Aufgabenteilung zwischen Kanton und
+Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 386).
+
+210.100
 f)
 die Liquidation.
 Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und
@@ -500,19 +427,14 @@ Die Aufsichtsbehörden treffen die zur Behebung festgestellter Mängel
 erforderlichen Massnahmen.
 4
 Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und
-legt im Rahmen der massgebenden Dekrete 2) kostendeckende Gebühren fest.
-§ 38 3)
+legt im Rahmen der massgebenden Dekrete 1) kostendeckende Gebühren fest.
+§ 38 2)
 1
-Der Regierungsrat bezeichnet die Aufsichtsbehörde über Personalvorsorgeeinrichtungen, die von Bundesrechts wegen (Art. 61 Abs. 1 BVG 4),
+Der Regierungsrat bezeichnet die Aufsichtsbehörde über Personalvorsorgeeinrichtungen, die von Bundesrechts wegen (Art. 61 Abs. 1 BVG 3),
 Art. 89bis Abs. 6 ZGB) der kantonalen Aufsicht unterliegen.
 2
 Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und
-legt im Rahmen der massgebenden Dekrete 5) kostendeckende Gebühren fest.
-§ 39 6)
-Über die Klage auf Aufhebung einer Stiftung (88 Abs. 2, 89 Abs. 1) entscheidet
-das Bezirksgericht im ordentlichen Verfahren.
-
-1
+legt im Rahmen der massgebenden Dekrete 1) kostendeckende Gebühren fest.
 
 1)
 
@@ -520,16 +442,6 @@ das Bezirksgericht im ordentlichen Verfahren.
 
 3)
 
-4)
-
-5)
-
-6)
-
-10
-
-Fassung gemäss § 3 Ziff. 4 des Gesetzes I zur Aufgabenteilung zwischen Kanton und
-Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 386).
 Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret,
 GGebD) vom 28. Oktober 1975 (SAR 661.710) und Dekret über die durch den Staat zu
 beziehenden Gebühren vom 23. November 1977 (SAR 661.110).
@@ -537,32 +449,31 @@ Fassung gemäss § 3 Ziff. 4 des Gesetzes I zur Aufgabenteilung zwischen Kanton 
 Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 386).
 Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom
 25. Juni 1982 (SR 831.40)
-Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret,
-GGebD) vom 28. Oktober 1975 (SAR 661.710) und Dekret über die durch den Staat zu
-beziehenden Gebühren vom 23. November 1977 (SAR 661.110).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
+
+9
 
 210.100
+
+§ 39 1) …
+
 2. Ausführungsvorschriften zum Familienrecht und
-Partnerschaftsrecht 1)
+Partnerschaftsrecht 2)
 2.1. Das Eherecht und das Recht der eingetragenen Partnerschaft 2)
-2.1.1. Das Eherecht 3)
-§ 40
+2.1.1. Das Eherecht 2)
+§ 40 1) …
+§ 41 3) …
+§ 42 1) …
+§ 42bis 4) …
+§ 42a 1) …
+§ 42b 1) …
+§ 43
+… 3)
+2
+Die Staatsanwaltschaft ist zuständig zur Erhebung von Klagen auf Eheungültigkeit
+von Amtes wegen (106 Abs. 1). 5)
 1
-Bei eherechtlichen Streitigkeiten soll der Richter Tatumstände, die ihm
-massgebend erscheinen, nötigenfalls von Amtes wegen untersuchen.
-§ 41 4) ...
-§ 42 5)
-1
-Im summarischen Verfahren entscheidet
-1. 6) ...
-1bis. 7) das Gericht am Wohnsitz der entmündigten Person über Klagen gegen die
-Verweigerung der Zustimmung des gesetzlichen Vertreters zur
-Eheschliessung (94 Abs. 2);
 
 1)
-
 2)
 
 3)
@@ -571,111 +482,21 @@ Eheschliessung (94 Abs. 2);
 
 5)
 
-6)
+10
 
-7)
-
-Fassung gemäss Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen Gesetze an
-das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 319).
-Fassung gemäss Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen Gesetze an
-das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 319).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 Fassung gemäss Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen Gesetze an
 das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
 S. 319).
 Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 (AGS 2003 S. 165).
-Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
-S. 499).
-Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
-(AGS 2003 S. 165).
-Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-
-11
-
-210.100
-2. 1) das gemäss Bundesgesetz über den Gerichtsstand in Zivilsachen
-(Gerichtsstandsgesetz, GestG) vom 24. März 2000 2) zuständige Gericht über
-a)
-Erweiterung der Vertretungsbefugnis eines Ehegatten (166 Abs. 2
-Ziff. 1),
-b)
-Ermächtigung eines Ehegatten zum Verkauf oder zur Kündigung der
-Familienwohnung oder zur anderweitigen Beschränkung der Rechte an
-den Wohnräumen der Familie (169 Abs. 2),
-c)
-selbstständige Begehren über die Verpflichtung eines Ehegatten oder
-Dritter zur Auskunfterteilung und Urkundenvorlage (170 Abs. 2),
-d)
-Massnahmen zum Schutz der ehelichen Gemeinschaft und deren
-Anpassung und Aufhebung (172 – 179),
-e)
-Wiederherstellung des früheren Güterstandes (187 Abs. 2) bzw. der
-Gütergemeinschaft (191 Abs. 1),
-f)
-Aufnahme eines Inventars (195a Abs. 1),
-g)
-selbstständige Begehren über die Einräumung von Zahlungsfristen (203
-Abs. 2, 218, 235 Abs. 2, 250 Abs. 2; 11 des Schlusstitels),
-h)
-Ermächtigung eines Ehegatten zur Ausschlagung oder Annahme einer
-Erbschaft (230 Abs. 2);
-3. 3) das gemäss Gerichtsstandsgesetz zuständige Gericht über Anordnung der
-Gütertrennung auf Begehren eines Ehegatten oder des gesetzlichen Vertreters
-eines Ehegatten (185);
-4. 4) das gemäss Gerichtsstandsgesetz zuständige Gericht über Anordnung der
-Gütertrennung auf Begehren der Aufsichtsbehörde in Betreibungssachen
-(189).
-§ 42bis 5) ...
-§ 42a 6)
-Über das Begehren auf Erlass vorsorglicher Massnahmen für die Dauer des
-Ehescheidungs- oder Ehetrennungsprozesses (137 Abs. 2) entscheidet der Präsident
-des für den Hauptprozess erstinstanzlich zuständigen Bezirksgerichts im
-summarischen Verfahren.
-
-1
-
-1)
-
-2)
-3)
-
-4)
-
-5)
-
-6)
-
-12
-
-Fassung des Einleitungssatzes gemäss Gesetz vom 25. Februar 2003, in Kraft seit
-1. September 2003 (AGS 2003 S. 165).
-SR 272
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
 Aufgehoben durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
 S. 499).
 Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
 S. 165).
 
 210.100
-§ 42b 1)
-1
-Über Anweisungen an die Schuldner (132 Abs. 1) und über Sicherstellungen (124
-Abs. 2 und 132 Abs. 2) wird im summarischen Verfahren entschieden.
-§ 43
-... 2)
-2
-Die Staatsanwaltschaft ist zuständig zur Erhebung von Klagen auf Eheungültigkeit
-von Amtes wegen (106 Abs. 1). 3)
-
-1
-
-§ 44 4)
+§ 44 1)
 1
 Die Gemeinden sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten
 gemeinsam
@@ -688,69 +509,22 @@ Eheoder
 Familienberatungsstellen wenden können; sie arbeiten bei der Erfüllung dieser
 Aufgabe mit bewährten Beratungsstellen zusammen oder schaffen selber geeignete
 Stellen.
+§ 45 2) …
 
-1)
-
-2)
-
-3)
-
-4)
-
-Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
-(AGS 2003 S. 165).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
-S. 499).
-
-13
-
-210.100
-§ 45 1) ...
-
-2.1.2. Das Recht der eingetragenen Partnerschaft 2)
-§ 45a 3)
+2.1.2. Das Recht der eingetragenen Partnerschaft 3)
+§ 45a 4) …
+§ 45b 3)
 1
-Das Gericht am Wohnsitz der entmündigten Person entscheidet im summarischen
-Verfahren über Klagen gegen die Verweigerung der Zustimmung des gesetzlichen
-Vertreters oder der gesetzlichen Vertreterin zur Eintragung der Partnerschaft (Art. 3
-Abs.
-2
-des
-Bundesgesetzes
-über
-die
-eingetragene
-Partnerschaft
-gleichgeschlechtlicher Paare [Partnerschaftsgesetz, PartG] vom 18. Juni 2004 4)).
-§ 45b 5)
 Die Staatsanwaltschaft ist zuständig zur Erhebung von Klagen auf Ungültigkeit der
 eingetragenen Partnerschaft von Amtes wegen (Art. 9 Abs. 2 PartG).
-
+§ 45c 4) …
+§ 45d 3)
 1
+Die Bestimmungen zum Eherecht (§§ 40–44) sind sinngemäss anwendbar.
 
-§ 45c 6)
-Im summarischen Verfahren entscheidet das gemäss Bundesgesetz über den
-Gerichtsstand in Zivilsachen (Gerichtsstandsgesetz, GestG) vom 24. März 2000 7)
-zuständige Gericht über
-a)
-Festlegung von Unterhaltsbeiträgen (Art. 13 Abs. 2 PartG) und Anweisung an
-die Schuldner (Art. 13 Abs. 3 PartG),
-b)
-Uneinigkeit bei Rechtsgeschäften betreffend die gemeinsame Wohnung
-(Art. 14 Abs. 2 PartG),
-c)
-Erweiterung und Beschränkung der Vertretungsbefugnis (Art. 15 Abs. 2 und 4
-PartG),
-d)
-Auskunftspflicht (Art. 16 Abs. 2 PartG),
-e)
-Regelung der Aufhebung des Zusammenlebens (Art. 17 Abs. 2 und 4 PartG),
-
-1
+2.2. Die Verwandtschaft
+2.2.1. Die Entstehung des Kindesverhältnisses 5)
+§ 46 4) …
 
 1)
 
@@ -761,124 +535,49 @@ Regelung der Aufhebung des Zusammenlebens (Art. 17 Abs. 2 und 4 PartG),
 4)
 5)
 
-6)
-
-7)
-
-14
-
+Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 499).
 Aufgehoben durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
 S. 499).
 Eingefügt durch Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen Gesetze an
 das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
 S. 319).
-Eingefügt durch Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen Gesetze an
-das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 319).
-SR 211.231
-Eingefügt durch Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen Gesetze an
-das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 320).
-Eingefügt durch Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen Gesetze an
-das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 320).
-SR 272
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
+S. 511).
+
+11
 
 210.100
-f)
-g)
-h)
-
-Aufnahme eines Inventars (Art. 20 Abs. 1 PartG),
-Beschränkung der Verfügungsbefugnis (Art. 22 PartG),
-Einräumung von Fristen bei Schulden zwischen eingetragenen Partnern
-(Art. 23 PartG).
-
-§ 45d 1)
+§ 47 1)
 1
-Die Bestimmungen zum Eherecht (§§ 40–44) sind sinngemäss anwendbar.
-
-2.2. Die Verwandtschaft
-2.2.1. Die Entstehung des Kindesverhältnisses 2)
-§ 46 3)
-1
-Über folgende Klagen entscheidet das Bezirksgericht im beschleunigten Verfahren:
-a)
-Anfechtung der Vermutung der Vaterschaft des Ehemannes (256),
-b)
-Anfechtung der Anerkennung (259 Abs. 2 und 3, 260a),
-c)
-Vaterschaftsklage (261),
-d)
-Anfechtung der Adoption (269 und 269a).
-§ 47 4)
 Zur Aussprechung der Adoption ist der Regierungsrat zuständig (268).
 2
-Er regelt das Verfahren. 5)
-1
-
-§ 48 6)
+Er regelt das Verfahren. 2)
+§ 48 3)
 1
 Zuständige Behörde im Sinne von Art. 316 Abs. 1bis ZGB ist die vom
 Regierungsrat bezeichnete Verwaltungsstelle.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-Eingefügt durch Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen Gesetze an
-das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 320).
-Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
-S. 511).
-Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
-S. 511).
-Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
-S. 511).
-Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-
-15
-
-210.100
 2
-
 Entscheide dieser Behörde können mit Beschwerde beim Verwaltungsgericht
 angefochten werden.
-§ 48a 1)
+§ 48a 2)
 1
 Zuständige Behörde im Sinne von Art. 268c Abs. 3 ZGB ist die vom Regierungsrat
 bezeichnete Verwaltungsstelle.
-§ 49 2)
+§ 49 1)
 1
 Zuständig zur Anfechtung einer Anerkennung (260a) ist der Gemeinderat der
 Heimat- oder Wohnsitzgemeinde des Anerkennenden.
-§ 50 3)
+§ 50 1)
 1
 Zuständige Behörde im Sinne von Art. 261 Abs. 2 ZGB ist der Gemeinderat des
 letzten Wohnsitzes des verstorbenen Vaters.
 
 2.2.2. Die Wirkungen des Kindesverhältnisses 4)
-§ 51 5)
-1
-Über folgende Klagen wird durch das Bezirksgericht im beschleunigten Verfahren
-entschieden:
-a)
-Unterhaltsklage (279),
-b)
-Änderung des Unterhaltsbeitrages (286),
-c)
-Ansprüche der unverheirateten Mutter (295).
+§ 51 5) …
+§ 52 5) …
+§ 53 5) …
 
 1)
 
@@ -890,87 +589,36 @@ Ansprüche der unverheirateten Mutter (295).
 
 5)
 
-16
+12
 
+Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
+S. 511).
 Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
 S. 165).
-Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
-S. 511).
-Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
-S. 511).
+Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
+S. 165).
 Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
 S. 511).
-Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
-S. 511).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 
 210.100
-
-§ 52 1)
-1
-Über vorsorgliche Massregeln gemäss Art. 281 – 284 ZGB entscheidet der
-Präsident des für die Beurteilung der Unterhaltsklage zuständigen Bezirksgerichtes
-im summarischen Verfahren 2).
-.
-§ 53 3)
-1
-Die Hinterlegung gemäss Art. 281 und 282 ZGB erfolgt auf Anordnung des
-Bezirksgerichtspräsidenten bei einer zur Annahme von Mündelgeldern zugelassenen
-Kasse.
 § 54
+1
 Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB richtet sich nach den
 Bestimmungen des Sozialhilfe- und Präventionsgesetzes (SPG) vom 6. März
-2001 4). 5)
+2001 1). 2)
 2
 Soweit gerichtliche Verfahren eingeleitet werden müssen, fällt die Vertretung
 durch die Vormundschaftsbehörde, eine von ihr bezeichnete Amtsstelle oder
 gemeinnützige private Institution nicht unter die den Anwälten vorbehaltene
-Tätigkeit. 6)
-
-1
-
-§ 55 7)
-1
-Über Anweisungen an die Schuldner (291) und die Verpflichtung der Eltern zur
-Sicherstellung von künftigen Unterhaltsbeiträgen (292) wird im summarischen
-Verfahren entschieden.
-
-1)
-
-2)
-
-3)
-
-4)
-5)
-
-6)
-
-7)
-
-Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
-S. 511).
-Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
-S. 511).
-SAR 851.200
-Fassung gemäss § 61 AbS. 3 des Gesetzes über die öffentliche Sozialhilfe und die soziale
-Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001, in Kraft seit
-1. Januar 2003 (AGS 2002 S. 274).
-Eingefügt durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-
-17
-
-210.100
-§ 55a 1)
+Tätigkeit. 3)
+§ 55 4) …
+§ 55a 5)
 1
 Zur Einreichung des Begehrens um Anweisung an die Schuldner und um
 Sicherstellung (291, 292) sind auch die vormundschaftlichen Organe und die
 Fürsorgebehörden zuständig.
-§ 55b 2)
+§ 55b 5)
 Jedermann ist berechtigt, die Gefährdung von Kindern der Vormundschaftsbehörde
 zu melden.
 2
@@ -978,7 +626,7 @@ Behörden und Beamte, namentlich Gerichte, Fürsorge-, Gesundheits- und
 Schulbehörden sowie Polizeiorgane sind zur Meldung an die Vormundschaftsbehörde verpflichtet.
 1
 
-§ 55c 3)
+§ 55c 5)
 1
 Das Begehren um Entzug der elterlichen Gewalt gemäss Art. 311 Abs. 1 ZGB ist
 von der Vormundschaftsbehörde zu stellen.
@@ -989,88 +637,103 @@ Verfahrensregeln des Gesetzes über die Verwaltungsrechtspflege.
 3
 Entscheidet die vormundschaftliche Aufsichtsbehörde erstinstanzlich, ist den
 Eltern Gelegenheit zu geben, sich zu äussern.
+
+1)
+2)
+
+3)
+
+4)
+5)
+
+SAR 851.200
+Fassung gemäss § 61 AbS. 3 des Gesetzes über die öffentliche Sozialhilfe und die soziale
+Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001, in Kraft seit
+1. Januar 2003 (AGS 2002 S. 274).
+Eingefügt durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
+18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
+S. 511).
+
+13
+
+210.100
 4
+
 Entscheide der vormundschaftlichen Aufsichtsbehörde über die Entziehung der
 elterlichen Gewalt können innert 20 Tagen durch Beschwerde an das Obergericht
 weitergezogen werden.
-§ 55d 4)
+
+§ 55d 1)
 1
 Der Grosse Rat legt die Gebühren für die Entgegennahme, Prüfung und
 Aufbewahrung des Inventars über das Kindesvermögen (318 Abs. 2) fest.
+§ 55e 2)
+1
+Zuständige Behörde für die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1
+lit. a der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption
+(PAVO) vom 19. Oktober 1977 3)) ist das vom Regierungsrat bezeichnete
+Departement.
+§ 55f 4)
+1
+Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über die internationale
+Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und
+Erwachsenen (BG-KKE) vom 21. Dezember 2007 5) ist das Departement
+Volkswirtschaft und Inneres.
+2
+Vollstreckungsbehörde gemäss Art. 12 Abs. 1 BG-KKE ist das Departement
+Volkswirtschaft und Inneres.
+
+2.2.3. Familiengemeinschaft
+§ 56
+1
+… 6)
+2
+… 7)
 
 1)
 
 2)
 
 3)
-
 4)
+5)
+6)
+7)
 
-18
+14
 
-Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
-S. 511).
-Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
-S. 511).
-Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978 (AGS Bd. 9
-S. 511).
 Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
 S. 165).
+Eingefügt durch § 38 AbS. 1 des Gesetzes über die Einrichtungen für Menschen mit
+besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006, in Kraft seit
+1. Januar 2007 (AGS 2006 S. 130).
+SR 211.222.338
+Eingefügt am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+SR 211.222.32
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Aufgehoben durch § 47 lit. q des Sozialhilfegesetzes vom 2. März 1982, in Kraft seit 1. Juli
+1983 (AGS Bd. 11 S. 27).
 
 210.100
-§ 55e 1)
-1
-Zuständige Behörde für die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1
-lit. a der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption
-(PAVO) vom 19. Oktober 1977 2)) ist das vom Regierungsrat bezeichnete
-Departement.
-
-2.2.3. Familiengemeinschaft
-§ 56
-1
-Über den Anspruch auf Unterstützung durch die Blutsverwandten (329 Abs. 3),
-sowie über das Verlangen eines Gemeinders um Eintritt in die Wirtschaft des
-Übernehmers (348 Abs. 2) wird im beschleunigten Verfahren entschieden.
-2
-... 3)
 § 57
 1
 Vorkehrungen gegenüber geisteskranken oder geistesschwachen Hausgenossen
 (333 Abs. 3) trifft der Gemeinderat.
 2
-... 4)
-
-1)
-
-2)
-3)
-
-4)
-
-Eingefügt durch § 38 AbS. 1 des Gesetzes über die Einrichtungen für Menschen mit
-besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006, in Kraft seit
-1. Januar 2007 (AGS 2006 S. 130).
-SR 211.222.338
-Aufgehoben durch § 47 lit. q des Sozialhilfegesetzes vom 2. März 1982, in Kraft seit 1. Juli
-1983 (AGS Bd. 11 S. 27).
-Aufgehoben durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-
-19
-
-210.100
-§ 58 1) ...
+… 1)
+§ 58 2) …
 
 2.3. Die Vormundschaft
-2.3.1. Allgemeines 2)
-§ 59 3)
+2.3.1. Allgemeines 3)
+§ 59 4)
 1
 Vormundschaftsbehörde ist der Gemeinderat.
 2
-Die Aufgaben der Vormundschaftsbehörde können einer aus mindestens
-5 Mitgliedern bestehenden Vormundschaftskommission übertragen werden. Ein
-Mitglied des Gemeinderates gehört ihr von Amtes wegen an. Sie konstituiert sich
-selbst. Das Aktuariat kann von einem Nichtmitglied geführt werden. 4)
+Die Aufgaben der Vormundschaftsbehörde können einer aus mindestens 5 Mitgliedern bestehenden Vormundschaftskommission übertragen werden. Ein Mitglied des
+Gemeinderates gehört ihr von Amtes wegen an. Sie konstituiert sich selbst. Das
+Aktuariat kann von einem Nichtmitglied geführt werden. 5)
 3
 Zwei oder mehr Gemeinden können die Bildung einer gemeinsamen
 Vormundschaftskommission vertraglich vereinbaren. Deren Zuständigkeit erstreckt
@@ -1087,10 +750,7 @@ Bestimmungen des Gesetzes über die Verwaltungsrechtspflege, insbesondere
 diejenigen über die Verwaltungsgerichtsbeschwerden.
 § 60
 Zuständig sind die Behörden des Wohnsitzes des Bevormundeten.
-2
-Der Vormundschaftsbehörde der Heimat stehen gegenüber Angehörigen, die in
-einer andern Gemeinde des Kantons wohnen, die gleichen Befugnisse zu, die ihr das
-Zivilgesetzbuch (378) gegenüber Angehörigen in andern Kantonen einräumt.
+
 1
 
 1)
@@ -1101,20 +761,28 @@ Zivilgesetzbuch (378) gegenüber Angehörigen in andern Kantonen einräumt.
 
 4)
 
-20
+5)
 
+Aufgehoben durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
+S. 305).
 Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 (AGS 2003 S. 165).
 Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
 S. 305).
 Fassung gemäss § 115 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom
 19. Dezember 1978, in Kraft seit 1. Juli 1981 (AGS Bd. 10 S. 201).
-Fassung gemäss § 3 Ziff. 4 des Gesetzes I zur Aufgabenteilung zwischen Kanton und
-Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 386).
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+
+15
 
 210.100
+2
+
+Der Vormundschaftsbehörde der Heimat stehen gegenüber Angehörigen, die in
+einer andern Gemeinde des Kantons wohnen, die gleichen Befugnisse zu, die ihr das
+Zivilgesetzbuch (378) gegenüber Angehörigen in andern Kantonen einräumt.
+
 § 61
-1
 Die Entmündigung gemäss Art. 369 und 370 ZGB und deren Aufhebung (433,
 436, 437) erfolgen im gerichtlichen Verfahren (§ 62 hienach).
 2
@@ -1122,20 +790,21 @@ In allen andern Fällen entscheidet über die Anordnung oder Aufhebung einer
 Vormundschaft oder einer Beistandschaft die Vormundschaftsbehörde, vorbehältlich
 der Anordnung oder Aufhebung der Familienvormundschaft durch die
 Aufsichtsbehörde (363 und 366).
+1
+
 § 62
-Das gerichtliche Verfahren für die Entmündigung und deren Aufhebung ist das
-beschleunigte, unter Vorbehalt nachfolgender Bestimmungen:
-a)
-Zur Klageanhebung sind die Verwandten und Verschwägerten, der
-heimatliche Gemeinderat und die Vormundschaftsbehörde berechtigt. Die
-letztere ist hiezu verpflichtet, wenn ihr durch eigene Wahrnehmung oder
-durch eine glaubhafte Anzeige Gründe zur Entmündigung bekannt werden.
-Um Aufhebung der Entmündigung kann auch der Bevormundete sowie
-jedermann, der ein Interesse hat, beim Gerichte nachsuchen.
-b)
+Zur Klageanhebung sind die Verwandten und Verschwägerten, der Gemeinderat
+des Heimatorts und die Vormundschaftsbehörde berechtigt. Die letztere ist dazu
+verpflichtet, wenn ihr durch eigene Wahrnehmung oder durch eine glaubhafte
+Anzeige Gründe zur Entmündigung bekannt werden. Um Aufhebung der
+Entmündigung kann auch der Bevormundete sowie jedermann, der ein Interesse hat,
+beim Gericht nachsuchen. 1)
+a) 2) …
+b) 2) …
+2
 Das Gericht trifft von Amtes wegen die erforderlichen Massnahmen, um die
-Gründe zur Entmündigung oder deren Aufhebung festzustellen (369, 370,
-374, 436, 437).
+Gründe zur Entmündigung oder deren Aufhebung festzustellen (369, 370, 374, 436,
+437). 3)
 1
 
 § 63
@@ -1148,32 +817,39 @@ Aufhebung werden von der Aufsichtsbehörde angeordnet.
 
 1
 
-§ 64a 1)
+§ 64a 4)
 Der Grosse Rat legt die Gebühr für die Ausstellung von Handlungsfähigkeitszeugnissen fest.
 1
 
+1)
+2)
+3)
+4)
+
+16
+
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Eingefügt am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
+S. 165).
+
+210.100
 § 65
 1
 Die Vormundschaftsbehörden können das Amt des Vormundes und Beistandes für
 alle oder für gewisse, von ihnen zu bezeichnende Fälle einem oder mehreren
 ständigen Vormundschaftsverwaltern übertragen, unter Vorbehalt der Art. 380 und
 381 des Zivilgesetzbuches.
-1)
-
-Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-
-21
-
-210.100
 § 66
-1
 Über die Aufbewahrung und die Anlage vormundschaftlichen Vermögens sowie
 über die Ablage und die Prüfung der Vormundschaftsrechnungen erlässt der
 Regierungsrat eine Verordnung (425).
 2
 Der Grosse Rat legt die Gebühren für die Prüfung der Rechnungen in
 Vormundschafts-, Beistandschafts- und Beiratschaftssachen fest. 1)
+1
+
 § 67
 1
 Für Schaden, der vom Vormund oder von der Vormundschaftsbehörde verschuldet
@@ -1184,12 +860,11 @@ Für Schaden, der von der Aufsichtsbehörde verschuldet worden und von ihr nicht
 gedeckt ist, haftet der Kanton (426 und 427).
 
 2.3.2. Fürsorgerische Freiheitsentziehung 2)
-§ 67a 3)
+§ 67a 2)
 1
 Vor jeder zwangsweisen Freiheitsentziehung soll der freiwillige Eintritt oder
 Verbleib in einer Anstalt angestrebt werden.
-§ 67b 4)
-1
+§ 67b 2)
 Über die Unterbringung oder Zurückbehaltung in einer geeigneten Anstalt (397)
 entscheidet
 a)
@@ -1200,24 +875,18 @@ bei Unmündigen die Vormundschaftsbehörde (310, 405a).
 Bei psychisch Kranken kann auch der Bezirksarzt die Unterbringung oder
 Zurückbehaltung anordnen.
 
+1
+
 1)
 
 2)
-
-3)
-
-4)
-
-22
 
 Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
 S. 165).
 Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
 S. 305).
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
+
+17
 
 210.100
 § 67c 1)
@@ -1226,7 +895,7 @@ Ist Gefahr im Verzuge, kann auch jeder praktizierende Arzt oder der Vormund die
 Unterbringung oder Zurückbehaltung vorläufig anordnen. Er benachrichtigt hierüber
 unverzüglich die zuständige Einweisungsbehörde, welche eine neue Anordnung
 erlässt und die nächsten Angehörigen davon in Kenntnis setzt.
-§ 67d 2)
+§ 67d 1)
 1
 Vor dem Entscheid über eine Anstaltsunterbringung kann die Einweisungsbehörde
 eine ärztliche Untersuchung anordnen. Für psychisch Kranke gilt Art. 397e Ziff. 5
@@ -1237,13 +906,13 @@ Anstalt eingewiesen werden.
 3
 Die Person darf nur so lange zurückbehalten werden, als es für die Untersuchung
 unbedingt erforderlich ist.
-§ 67e 3)
+§ 67e 1)
 1
 Ist die Unterbringung oder Zurückbehaltung vom Bezirksarzt angeordnet worden
 oder liegt nach einer vorläufigen Anordnung des Arztes oder des Vormundes noch
 kein Entscheid der Einweisungsbehörde vor, ist die Anstalt für die Entlassung
 zuständig, in allen übrigen Fällen die Einweisungsbehörde.
-§ 67ebis 4)
+§ 67ebis 2)
 Im Rahmen einer fürsorgerischen Freiheitsentziehung in der Psychiatrischen
 Klinik in Königsfelden dürfen Behandlungen und andere Vorkehrungen, die nach
 Massgabe des Einweisungsgrundes medizinisch indiziert sind, auch gegen den
@@ -1254,8 +923,12 @@ Beurteilung miteinbezogen werden.
 2
 Der Entscheid über den Einsatz von Zwangsmassnahmen obliegt ausschliesslich
 Fachärzten in leitender Stellung. Die ermächtigten Personen sind vom Vorsteher des
-Gesundheitsdepartementes 5) namentlich zu bezeichnen.
-
+Gesundheitsdepartementes 3) namentlich zu bezeichnen.
+3
+Vor dem Entscheid sind die Patienten vom zuständigen entscheidungsberechtigten
+Arzt anzuhören. Der Entscheid ist der betroffenen Person auch nach mündlicher
+Mitteilung mit Begründung und mit Rechtsmittelbelehrung schriftlich zu eröffnen,
+unter Mitteilung an den Kantonsarzt. Dieser führt ein entsprechendes Verzeichnis.
 1
 
 1)
@@ -1264,33 +937,21 @@ Gesundheitsdepartementes 5) namentlich zu bezeichnen.
 
 3)
 
-4)
+18
 
-5)
-
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
 Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
 S. 305).
 Eingefügt durch Gesetz vom 16. November 1999, in Kraft seit 3. Dezember 1999
 (AGS 1999 S. 367). Angenommen in der Volksabstimmung vom 12. März 2000.
 Heute: Departement Gesundheit und Soziales
 
-23
-
 210.100
-3
-
-Vor dem Entscheid sind die Patienten vom zuständigen entscheidungsberechtigten
-Arzt anzuhören. Der Entscheid ist der betroffenen Person auch nach mündlicher
-Mitteilung mit Begründung und mit Rechtsmittelbelehrung schriftlich zu eröffnen,
-unter Mitteilung an den Kantonsarzt. Dieser führt ein entsprechendes Verzeichnis.
 4
+
 Der Entscheid über den Einsatz von Zwangsmassnahmen kann innert 10 Tagen mit
 Beschwerde an das Verwaltungsgericht weitergezogen werden. § 67p gilt
 sinngemäss.
+
 § 67f 1)
 1
 Sobald der Zustand der betroffenen Person es erlaubt, hat die Anstalt
@@ -1299,7 +960,7 @@ wenn sie für den Entscheid selber zuständig ist, die Entlassung zu verfügen,
 b)
 in den übrigen Fällen bei der Einweisungsbehörde die definitive oder
 probeweise Entlassung zu beantragen.
-§ 67g 2)
+§ 67g 1)
 1
 Das Recht, die Entlassung zu beantragen, steht der betroffenen oder einer ihr nahe
 stehenden Person, der Anstalt sowie den Fürsorge- und Vormundschaftsbehörden
@@ -1311,36 +972,22 @@ selber zuständig ist, mit eigenem Antrag an die Einweisungsbehörde weiter.
 Liegt kein Entlassungsgesuch vor, prüft die Anstalt von Amtes wegen mindestens
 halbjährlich unter Kenntnisgabe an die Einweisungsbehörde, ob der weitere
 Aufenthalt in der Anstalt notwendig ist.
-§ 67h 3)
+§ 67h 1)
 Sind die Voraussetzungen für eine Entlassung nicht in allen Teilen erfüllt, kann die
 probeweise Entlassung, nötigenfalls mit Weisungen, angeordnet werden.
 2
 Mindestens einmal jährlich befindet die für die Entlassung zuständige Behörde von
 Amtes wegen darüber, ob die probeweise Entlassung in eine definitive umgewandelt
 werden kann.
+
 1
 
-1)
-
-2)
-
-3)
-
-24
-
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-
-210.100
 § 67i 1)
-1
 Die Versetzung der eingewiesenen Person in eine andere Art von Anstalt erfolgt
 im ordentlichen Einweisungsverfahren.
-§ 67k 2)
+1
+
+§ 67k 1)
 1
 Die zuständige Behörde oder eine Abordnung derselben hat die betroffene Person
 persönlich anzuhören
@@ -1350,12 +997,23 @@ Anstalt,
 b)
 vor der Bestätigung der vorläufigen Anordnung eines praktizierenden Arztes
 oder eines Vormundes (§ 67c),
+1)
+
+Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
+S. 305).
+
+19
+
+210.100
 c)
-vor einer Einweisung zur Untersuchung (§ 67d Abs. 2),
 d)
+
+vor einer Einweisung zur Untersuchung (§ 67d Abs. 2),
 sofern die Umstände es erfordern, vor dem Entscheid über ein
 Entlassungsgesuch.
-§ 67l 3)
+
+§ 67l 1)
+1
 Der Entscheid über die Unterbringung oder Zurückbehaltung in einer Anstalt
 sowie über Entlassungsgesuche ist der betroffenen Person mündlich oder schriftlich
 zu eröffnen. Er ist in jedem Fall mit schriftlicher Begründung und
@@ -1363,53 +1021,23 @@ Rechtsmittelbelehrung zuzustellen.
 2
 Wo die Umstände es erfordern, wird der Entscheid zusätzlich an eine dem
 Betroffenen nahe stehende Person zugestellt.
+§ 67m 1)
 1
-
-§ 67m 4)
 Vorschüsse für Verfahrenskosten, einschliesslich Expertisen, dürfen nicht verlangt
 werden.
-
+§ 67n 1)
 1
-
-§ 67n 5)
 Der betroffenen Person ist ein amtlicher Anwalt zu bestellen, wenn sie ihre
 Interessen nicht genügend zu wahren vermag oder andere Umstände dies erfordern.
 2
 Die Entschädigung des amtlichen Anwaltes richtet sich nach dem massgebenden
 Tarif. Sie kann vom kostenpflichtigen Betroffenen zurückgefordert werden.
-1
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-
-25
-
-210.100
 § 67o 1)
 1
 Zuständig für die gerichtliche Beurteilung einer fürsorgerischen Freiheitsentziehung (397d) ist das Verwaltungsgericht.
-§ 67p 2)
-1
-Für die Frist zur Anrufung des Richters und für das gerichtliche Verfahren gelten
-die Gerichtsferien nicht.
+§ 67p 1)
+Für die Frist zur Anrufung des Richters und das gerichtliche Verfahren gilt der
+Stillstand der Fristen gemäss Zivilprozessrecht nicht. 2)
 2
 Das Begehren um gerichtliche Beurteilung hat nur aufschiebende Wirkung, wenn
 die Einweisungsbehörde oder das Verwaltungsgericht sie verfügt.
@@ -1418,61 +1046,68 @@ Entscheidet das Verwaltungsgericht nicht innert Monatsfrist, so hat es von Amtes
 wegen unverzüglich darüber zu befinden, ob der in der Anstalt Untergebrachte oder
 Zurückbehaltene für die Dauer des Verfahrens aus der Anstalt entlassen werden
 kann (§ 44 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege 3)).
-§ 67q 4)
-1
-Im Übrigen gelten für das gesamte Verfahren der fürsorgerischen Freiheitsentziehung unter Vorbehalt des Bundesrechts die Vorschriften des Gesetzes
-über die Verwaltungsrechtspflege 5).
-§ 67r 6)
-1
-Die Kosten der Anstaltsunterbringung sind in erster Linie von der versorgten
-Person zu tragen. Soweit die eigenen Mittel nicht ausreichen, haben die Verwandten
-nach Art. 328 und 329 ZGB und subsidiär die unterstützungspflichtigen
-Gemeinwesen nach der Gesetzgebung über die öffentliche Fürsorge für die Kosten
-aufzukommen.
-§ 67s 7)
-Für die Beurteilung von Ansprüchen gemäss Art. 429a ZGB ist der Zivilrichter
-zuständig.
 1
 
 1)
 
 2)
+3)
 
+20
+
+Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
+S. 305).
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+
+210.100
+§ 67q 1)
+1
+Im Übrigen gelten für das gesamte Verfahren der fürsorgerischen Freiheitsentziehung unter Vorbehalt des Bundesrechts die Vorschriften des Gesetzes
+über die Verwaltungsrechtspflege 2).
+§ 67r 1)
+Die Kosten der Anstaltsunterbringung sind in erster Linie von der versorgten
+Person zu tragen. Soweit die eigenen Mittel nicht ausreichen, haben die Verwandten
+nach Art. 328 und 329 ZGB und subsidiär die unterstützungspflichtigen
+Gemeinwesen nach der Gesetzgebung über die öffentliche Fürsorge für die Kosten
+aufzukommen.
+
+1
+
+§ 67s 1)
+Für die Beurteilung von Ansprüchen gemäss Art. 429a ZGB ist der Zivilrichter
+zuständig.
+2
+Es gelten sinngemäss die Bestimmungen des Gesetzes über die Verantwortlichkeit
+der öffentlichen Beamten und Angestellten und über die Haftung des Staates und der
+Gemeinden für ihre Beamten 3).
+1
+
+3. Ausführungsvorschriften zum Erbrecht
+3.1. Erbrechtliche Bestimmungen
+§ 68 4) …
+§ 69 5) …
+
+1)
+
+2)
 3)
 4)
 
 5)
-6)
 
-7)
-
-26
-
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
 Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
 S. 305).
 SAR 271.200
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
-Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS Bd. 10
-S. 305).
+AGS Bd. 3 S. 29; aufgehoben (AGS 2010 S. 18)
+Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
+(AGS 2003 S. 165).
+Aufgehoben durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 499).
+
+21
 
 210.100
-2
-
-Es gelten sinngemäss die Bestimmungen des Gesetzes über die Verantwortlichkeit
-der öffentlichen Beamten und Angestellten und über die Haftung des Staates und der
-Gemeinden für ihre Beamten 1).
-
-3. Ausführungsvorschriften zum Erbrecht
-3.1. Erbrechtliche Bestimmungen
-§ 68 2) ...
-§ 69 3) ...
-
 3.2. Letztwillige Verfügungen
 § 70
 1
@@ -1488,33 +1123,16 @@ Abs. 1) oder zu Protokoll gegeben werden (507 Abs. 2).
 1
 
 3.3. Massnahmen für den Erbgang
-§ 72 4)
+§ 72 1)
 1
 Der Gerichtspräsident ist die zuständige Behörde für alle den Erbgang betreffenden
 Massnahmen unter Vorbehalt der nachfolgenden Bestimmungen.
-
-1)
-2)
-
-3)
-
-4)
-
-AGS Bd. 3 S. 29; aufgehoben (AGS 2010 S. 18)
-Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
-(AGS 2003 S. 165).
-Aufgehoben durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
-S. 499).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-
-27
-
-210.100
 § 73
-1
-Die Gemeinderäte haben dem Gerichtspräsidenten 1) von denjenigen Erbschaftsfällen Kenntnis zu geben, in denen nach Gesetz von Amtes wegen
+Die Gemeinderäte haben dem Gerichtspräsidenten 2) von denjenigen Erbschaftsfällen Kenntnis zu geben, in denen nach Gesetz von Amtes wegen
 Massnahmen getroffen werden müssen (553 Abs. 1 und 2, 554 Abs. 1–3, 555, 592).
+
+1
+
 § 74
 Die bei Beerbung eines Verschollenen zu leistende Sicherheit (546, 548 Abs. 2 und
 3) sowie der einer verschwundenen Person anfallende Erbteil (548 Abs. 1) werden
@@ -1527,29 +1145,49 @@ Verschwundenen verwaltet, kann, sobald die gesetzlichen Voraussetzungen
 zutreffen, die Verschollenerklärung verlangen (550).
 1
 
+1)
+
+2)
+
+22
+
+Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
+S. 165).
+Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
+18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+
+210.100
 § 75
-Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident 2) in allen
+1
+Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident 1) in allen
 Fällen (490, 552, 553, 581 und 595) durch den Gemeinderat des Wohnortes
 vornehmen.
-
-1
-
 § 76
 Über die Anordnung der Siegelung (551, 552) und über das Verfahren bei der
 Aufnahme und Eröffnung der Inventare erlässt der Regierungsrat eine Verordnung.
 
 1
 
-§ 76a 3)
-1
+§ 76a 2)
 Der Grosse Rat legt die Gebühren für die Ausstellung von Erbenverzeichnissen,
 die Aufnahme von Erbschaftsinventaren, die Siegelung von Erbschaften und die
 Verwaltung von Sicherheiten und Erbteilen fest.
-§ 77
-Die Eröffnung der letztwilligen Verfügungen und der Erbverträge (551, 556, 557,
-558) erfolgt durch den Gerichtspräsidenten. 4)
 
 1
+
+§ 77
+Die Eröffnung der letztwilligen Verfügungen und der Erbverträge (551, 556, 557,
+558) erfolgt durch den Gerichtspräsidenten. 3)
+2
+Ist eine Nacherbeneinsetzung verfügt, ordnet der Gerichtspräsident die
+Inventuraufnahme an (490). 4)
+1
+
+§ 78 5) …
+
+3.4. Besondere Streitfälle
+§ 79 6) …
+§ 80 6) …
 
 1)
 
@@ -1559,80 +1197,23 @@ Die Eröffnung der letztwilligen Verfügungen und der Erbverträge (551, 556, 55
 
 4)
 
-28
+5)
 
-Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+6)
+
 Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
 Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
 S. 165).
 Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
 S. 165).
-
-210.100
-2
-
-Ist eine Nacherbeneinsetzung verfügt, ordnet der Gerichtspräsident die
-Inventuraufnahme an (490). 1)
-
-§ 78 2) ...
-
-3.4. Besondere Streitfälle
-§ 79
-1
-Im summarischen Verfahren 3) sind geltend zu machen die Begehren betreffend:
-1.
-Sicherstellung der in eine Rente umgewandelten Nutzniessung des
-überlebenden Ehegatten (463 Abs. 2),
-2.
-Sicherstellung der Miterben gegenüber dem überlebenden Ehegatten (464),
-3.
-Sicherstellung der Vermächtnisnehmer (594 Abs. 2),
-4.
-Sicherung des Erbschaftsklägers (598 Abs. 2),
-5.
-Bestellung eines Vertreters der Erbengemeinschaft (602 Abs. 3),
-6.
-Sicherung der Miterben gegenüber einem zahlungsunfähigen Erben (604
-Abs. 3).
-§ 80
-Im beschleunigten Verfahren werden entschieden die Streitigkeiten über:
-1.
-Verschiebung der Teilung der Erbschaft wegen Unzeit (604 Abs. 2),
-2.
-Bildung der Teilungslose (611 Abs. 2),
-3.
-Zuweisung einer schwer teilbaren Erbschaftssache an einen Erben oder deren
-Versteigerung (612),
-4.
-Zuweisung zusammengehörender Sachen und Familienschriften (613),
-5.
-Bestellung von Sachverständigen für die Schätzung der Grundstücke zum
-Anrechnungswert (618), 4)
-6.
-Zuweisung, Veräusserung oder Teilung eines landwirtschaftlichen Gewerbes
-(621, 625).
-1
-
-1)
-
-2)
-
-3)
-
-4)
-
 Fassung gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
 Aufgehoben durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-Dahingefallen; § 9 des Gesetzes über die Abänderung des Zivilprozessrechtes vom
-20. März 1941.
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 
-29
+23
 
 210.100
 3.5. Besondere Vorschrift über Teilungen
@@ -1651,7 +1232,7 @@ Das öffentliche Gut, das dem Gebrauch von jedermann dient, wie Strassen,
 öffentliche Plätze, Gewässer, ist entweder Eigentum des Staates oder Eigentum der
 Gemeinde.
 2
-... 1)
+… 1)
 3
 Der Gebrauch dieses öffentlichen Gutes wird geordnet durch die Gesetze und
 Erlasse über das Strassenwesen, die Gewässer, die Wasserwerke, die Fischerei und
@@ -1671,7 +1252,7 @@ Land), gehört unter Vorbehalt anderweitigen Nachweises dem Staat.
 
 1)
 
-30
+24
 
 Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
 in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
@@ -1685,42 +1266,16 @@ Eigentum des Kantons.
 
 4.1.2. Inhalt und Beschränkungen des Grundeigentums
 4.1.2.1. Grenzstreitigkeiten
-§ 85 2)
-1
-Die Feststellung einer ungewissen Grenze (669) erfolgt im beschleunigten
-Verfahren.
+§ 85 2) …
 
 4.1.2.2. Ableitung von Quellen
-§ 86 3) ...
+§ 86 3) …
 
 4.1.2.3. Nachbarrecht
-§ 87 4) ...
-
-1)
-
-2)
-
-3)
-
-4)
-
-Eingefügt durch Ziff. II. des Einführungsgesetzes zur Bundesgesetzgebung über den Schutz
-von Umwelt und Gewässer (EG Umweltrecht, EG UWR) vom 4. September 2007, in Kraft
-seit 1. September 2008 (AGS 2008 S. 200).
-Fassung gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-Aufgehoben durch Ziff. II./3. des Wassernutzungsgesetzes (WnG) vom 11. März 2008, in
-Kraft seit 1. September 2008 (AGS 2008 S. 222).
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-
-31
-
-210.100
-
+§ 87 4) …
 § 88
 1
-Für neue Pflanzungen gelten, gemessen ab Stockmitte, folgende Vorschriften: 1)
+Für neue Pflanzungen gelten, gemessen ab Stockmitte, folgende Vorschriften: 5)
 2
 Hochstämmige Bäume, die nicht zu den Obstbäumen gehören, sowie Nuss- und
 Kastanienbäume dürfen nur in einer Entfernung von 6 m, andere Obstbäume nur in
@@ -1728,17 +1283,43 @@ einer Entfernung von 3 m, Zwergbäume, Zierbäume und Sträucher, die nicht höh
 sind als 3 m, nur in einer solchen von 1 m und Reben nur in einer solchen von ½ m
 von der Grenze gepflanzt werden. Zierbäume dürfen bis auf die Entfernung von 3 m
 gepflanzt werden, sofern sie eine Höhe von 6 m nicht übersteigen.
+
+1)
+
+2)
+3)
+
+4)
+
+5)
+
+Eingefügt durch Ziff. II. des Einführungsgesetzes zur Bundesgesetzgebung über den Schutz
+von Umwelt und Gewässer (EG Umweltrecht, EG UWR) vom 4. September 2007, in Kraft
+seit 1. September 2008 (AGS 2008 S. 200).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Aufgehoben durch Ziff. II./3. des Wassernutzungsgesetzes (WnG) vom 11. März 2008, in
+Kraft seit 1. September 2008 (AGS 2008 S. 222).
+Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
+in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
+Fassung gemäss Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
+BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
+
+25
+
+210.100
 3
-... 2)
-4
+
+… 1)
 Gegenüber Rebland erhöhen sich diese Entfernungen für Bäume, die nicht
-Zwergbäume sind, um je 2 m. 3)
+Zwergbäume sind, um je 2 m. 2)
 5
 Gegenüber Waldboden beträgt die Entfernung für alle Pflanzungen nur ½ m.
 6
 Gegenüber Grundstücken in der Landwirtschaftszone, die nicht zum Rebland
-zählen, muss ein Grenzabstand von 60 cm ab Gehölzrand eingehalten werden. 4)
-§ 89 5)
+zählen, muss ein Grenzabstand von 60 cm ab Gehölzrand eingehalten werden. 3)
+4
+
+§ 89 2)
 1
 Gegenüber Grundstücken in der Bauzone dürfen Gehölze, die nicht höher sind als
 1,80 m, bis auf 60 cm, ab Stockmitte gemessen, an die Grenze gesetzt und müssen
@@ -1753,37 +1334,13 @@ reduziert oder aufgehoben werden.
 1
 Für die Abstände gegenüber den öffentlichen Strassen, Plätzen und Gewässern
 bleiben in allen Fällen besondere gesetzliche Bestimmungen vorbehalten.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-32
-
-Fassung gemäss Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
-BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
-Aufgehoben durch Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen
-(Baugesetz, BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
-Fassung gemäss Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
-BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
-Eingefügt durch Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
-BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
-Fassung gemäss Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
-BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
-
-210.100
-§ 91 1)
-1
+§ 91 2)
 Der Eigentümer darf das Nachbargrundstück nach Vorankündigung betreten, um
 Gehölze an der Grenze zu schneiden sowie Mauern, Zäune und dergleichen an oder
 auf der Grenze zu unterhalten oder wieder in Stand zu setzen. Für daraus
 entstehenden Schaden hat er Ersatz zu leisten.
+
+1
 
 4.1.2.4. Betreten von Wald und Weide
 § 92
@@ -1793,20 +1350,45 @@ Die im Interesse der Kulturen vorbehaltenen Verbote betreffend Wald und Weide
 2
 Gegen ein erlassenes Verbot kann jederzeit Beschwerde geführt werden.
 
+1)
+
+2)
+
+3)
+
+26
+
+Aufgehoben durch Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen
+(Baugesetz, BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
+Fassung gemäss Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
+BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
+Eingefügt durch Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
+BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
+
+210.100
 4.1.2.5. Heimatschutz
-§ 93 2) ...
+§ 93 1) …
 
 4.1.2.6. Zerstückelung der Güter
 § 94
 1
 Die Zerstückelung von Grundstücken (616, 702) ist nur so weit zulässig, als die
 einzelnen zusammenhängenden Teile einen Flächeninhalt von wenigstens 36 Aren
-behalten oder durch Zusammenlegen mit Nachbargrundstücken erhalten. 3)
+behalten oder durch Zusammenlegen mit Nachbargrundstücken erhalten. 2)
 2
 Diese Bestimmung bezieht sich nicht auf Zier- und Pflanzgärten, Rebberge, Hofund Bauplätze und auch nicht auf Teilungen durch Enteignung.
 3
 Weitere Ausnahmen kann der Regierungsrat bewilligen, falls gewichtige Gründe
 vorliegen.
+§ 95 3)
+1
+Verträge, die diesen Vorschriften zuwiderlaufen oder deren Umgehung bezwecken,
+sind nichtig und geben kein Recht auf Eintragung in das Grundbuch.
+
+4.1.2.7. Bodenverbesserungen
+4.1.2.7.1. Betreffend Flurgrundstücke
+§ 96 4) …
+§ 97 5) …
 
 1)
 
@@ -1814,145 +1396,75 @@ vorliegen.
 
 3)
 
-Fassung gemäss Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
-BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
+4)
+
+5)
+
 Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
 in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 Fassung gemäss § 46 lit. b des Gesetzes über die Erhaltung und Förderung der
 Landwirtschaft (Landwirtschaftsgesetz) vom 11. November 1980, in Kraft seit 1. Januar
 1982 (AGS Bd. 10 S. 497).
-
-33
-
-210.100
-§ 95 1)
-1
-Verträge, die diesen Vorschriften zuwiderlaufen oder deren Umgehung bezwecken,
-sind nichtig und geben kein Recht auf Eintragung in das Grundbuch.
-
-1)
-
-34
-
 Fassung gemäss § 80 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968, in
 Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
-
-210.100
-4.1.2.7. Bodenverbesserungen
-4.1.2.7.1. Betreffend Flurgrundstücke
-§ 96 1) ...
-§ 97 2) ...
-§ 98 3) ...
-§ 99 4) ...
-§ 100 5) ...
-§ 101 6) ...
-§ 102 7) ...
-
-4.1.2.7.2. Betreffend Baugebiet
-§ 103 8) ...
-§ 104 1) ...
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
 Aufgehoben durch § 44 lit. k des Gesetzes über die Erhaltung und Förderung der
 Landwirtschaft (Landwirtschaftsgesetz) vom 11. November 1980, in Kraft seit 1. Januar
 1982 (AGS Bd. 10 S. 496).
 Aufgehoben durch § 80 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968, in
 Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
-Aufgehoben durch § 80 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968, in
-Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
-Aufgehoben durch § 80 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968, in
-Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
-Aufgehoben durch § 80 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968, in
-Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
-Aufgehoben durch § 80 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968, in
-Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
-Aufgehoben durch § 80 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968, in
-Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 
-35
+27
 
 210.100
-§ 105 2) ...
-§ 106 3) ...
-§ 107 4) ...
-§ 108 5) ...
-§ 109 6) ...
-§ 110 7) ...
-§ 111 8) ...
-§ 112 9) ...
-§ 113 10)...
-§ 114 11)...
+§ 98 1) …
+§ 99 1) …
+§ 100 1) …
+§ 101 1) …
+§ 102 1) …
+
+4.1.2.7.2. Betreffend Baugebiet
+§ 103 2) …
+§ 104 2) …
+§ 105 2) …
+§ 106 2) …
+§ 107 2) …
+§ 108 2) …
+§ 109 2) …
+§ 110 2) …
+§ 111 2) …
+§ 112 2) …
 
 1)
 
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 2)
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-3)
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-4)
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-5)
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-6)
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-7)
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-8)
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-9)
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-10)
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-11)
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 
-36
+28
+
+Aufgehoben durch § 80 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968, in
+Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
+Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
+in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 
 210.100
-§ 115 1) ...
-§ 116 2) ...
+
+§ 113 1) …
+§ 114 1) …
+§ 115 1) …
+§ 116 1) …
 
 4.1.3. Gefundene Sachen
-§ 117 3)
+§ 117 2)
 1
 Zur Auskündigung, Aufbewahrung und Versteigerung gefundener Sachen (720
 und 721) ist die Gemeinde des Fundorts zuständig.
-§ 117a 4)
+§ 117a 3)
+1
 Herrenlose Naturkörper und Altertümer von wissenschaftlichem Wert im
 Eigentum des Kantons können vom zuständigen Departement mit Zustimmung des
 Regierungsrates ausnahmsweise veräussert werden (724).
 2
 Legalitätsbescheinigungen für Besitzer von Sachen gemäss Absatz 1 werden vom
 zuständigen Departement ausgestellt.
-1
 
 4.2. Die beschränkten dinglichen Rechte
 4.2.1. Grunddienstbarkeiten
@@ -1970,10 +1482,6 @@ Tretrechte können unter allen Umständen gegen Entschädigung abgelöst werden.
 
 3)
 
-4)
-
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
 in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 Fassung gemäss Gesetz vom 17. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009
@@ -1981,61 +1489,25 @@ S. 272).
 Eingefügt durch Ziff. II./1. des Kulturgesetzes (KG) vom 31. März 2009, in Kraft seit
 1. Januar 2010 (AGS 2009 S. 302).
 
-37
+29
 
 210.100
-§ 119 1) ...
+§ 119 1) …
 
 4.2.2. Nutzniessung und Wohnrecht
-§ 120
-1
-Über das Begehren des Eigentümers gegen den Nutzniesser, dass er ihm Sicherheit
-leiste (760 und 762), ferner über Streitigkeiten zwischen Eigentümer und
-Nutzniesser wegen Aufnahme des Inventars (763), wegen gemeinsam zu
-ergreifender Massregeln (773) oder wegen der Abtretung von Forderungen und
-Wertpapieren (775) wird im summarischen Verfahren 2) entschieden.
-§ 121
-1
-Im beschleunigten Verfahren wird entschieden, welche Ausdehnung einem
-Wohnungsrechte zukommt (777 Abs. 2 und 3).
+§ 120 2) …
+§ 121 2) …
 
 4.2.3. Grundpfandrecht
-§ 122 3)
-1
-Gerichtliche Massregeln wegen Wertverminderung der Pfandsache (808–810)
-sowie die Pfandentlassungen wegen Abtrennung kleiner Stücke (811) werden vom
-Gerichtspräsidenten im summarischen Verfahren angeordnet. Er entscheidet auch
-über das Mass einer vom Schuldner zu leistenden Abzahlung (809 Abs. 3 und 811).
+§ 122 2) …
 § 123
+1
 Ein gesetzliches Grundpfandrecht besteht zu Gunsten der Gebäudeversicherungsanstalt auf dem versicherten Gebäude für einen verfallenen und den
 laufenden Versicherungsbeitrag. Dieses Pfandrecht besteht ohne Eintragung in das
 Grundbuch und geht allen eingetragenen Belastungen vor.
-
-1
-
-1)
-
-2)
-
-3)
-
-38
-
-Aufgehoben durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-
-210.100
-§ 124 1)
-1
-Entsteht wegen des Handwerker- oder Unternehmerpfandrechtes mit dem
-Eigentümer des Pfandgrundstückes über den Bestand oder Umfang der Forderung
-und des Pfandrechtes Streit (839), ist dieser im beschleunigten Verfahren
-durchzuführen.
+§ 124 2) …
 § 125
+1
 Die für Gülten erforderliche amtliche Schätzung der Pfänder (848) erfolgt
 gemeindeweise durch Schätzungsbehörden von je drei Mitgliedern, von denen zwei
 Mitglieder der Regierungsrat und eines der Gemeinderat der Gemeinde, wo die
@@ -2043,20 +1515,30 @@ Pfänder liegen, wählt.
 2
 In Bezug auf den Bauwert der Gebäude haben sich die Schätzungsbehörden an die
 Schätzungen der kantonalen Gebäudeversicherungsanstalt zu halten.
-1
-
 § 126
 Auch in die Schuldbriefe wird eine amtliche Schätzung der Pfänder (843)
 aufgenommen. Bei ihr soll aber nicht bloss der Ertrags-, Boden- und Bauwert,
 sondern auch der Verkehrswert des Pfandes berücksichtigt werden.
 2
 Bis auf weiteres dient als solche die Steuerschätzung.
+1
+
+1)
+
+2)
+
+30
+
+Aufgehoben durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
+18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+
+210.100
 3
+
 Der Grosse Rat kann aber auf den ihm gut scheinenden Zeitpunkt eine besondere
 Schätzung für die Schuldbriefe durch die gleichen Schätzungsbehörden wie für die
 Gülten anordnen.
-1
-
 § 127
 Über die Aufstellung und das Verfahren der Schätzungsbehörden und die
 Durchführung und Kontrollierung der Schätzungen erlässt der Regierungsrat eine
@@ -2071,22 +1553,7 @@ Bezirksamt unterzeichnet (857).
 Es hat vorher dem Schuldner und Pfandeigentümer Anzeige zu machen.
 1
 
-§ 129
-Ist in einem Schuldbrief oder einer Gült ein Bevollmächtigter genannt und fällt
-seine Vollmacht dahin (860 Abs. 3), so trifft auf Verlangen eines Beteiligten der
-Gerichtspräsident des Bezirks, in dem das Pfand liegt, die nötigen Anordnungen im
-Befehlsverfahren.
-
-1
-
-1)
-
-Fassung gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-
-39
-
-210.100
+§ 129 1) …
 § 130
 1
 Zahlungen des Pfandschuldners durch Hinterlegung (861 Abs. 2) sind an die
@@ -2108,6 +1575,13 @@ Betreibungsbeamten.
 
 1
 
+1)
+
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+
+31
+
+210.100
 § 134 1)
 1
 Der Regierungsrat erteilt die Bewilligung zur Ausübung des Pfandleihgewerbes,
@@ -2119,75 +1593,53 @@ Verordnung geregelt.
 
 4.3. Besitz und Grundbuch
 4.3.1. Besitzesklagen
-§ 135 2)
-1
-Die Klagen wegen Besitzesstörungen oder Besitzesentziehung durch verbotene
-Eigenmacht (927 und 928) werden im beschleunigten Verfahren behandelt.
+§ 135 2) …
 
-1)
-
-2)
-
-40
-
-Fassung gemäss Gesetz vom 4. Dezember 2007, in Kraft seit 1. Januar 2009 (AGS 2008
-S. 377).
-Fassung gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-
-210.100
 4.3.2. Grundbuch
 4.3.2.1. Organisation
-§ 136 1)
+§ 136 3)
 1
 Der Regierungsrat regelt die Organisation und die technischen Einzelheiten der
 Grundbuchführung.
 2
 Das Grundbuch kann mit elektronischer Datenverarbeitung (EDV-Grundbuch)
 geführt werden.
-§ 137 2) ...
+§ 137 4) …
 § 138
 1
 Der Grundbuchverwalter muss als Notar, der Katasterführer als Geometer
 patentiert sein.
-§ 139 3) ...
+§ 139 4) …
+
+1)
+
+2)
+3)
+
+4)
+
+32
+
+Fassung gemäss Gesetz vom 4. Dezember 2007, in Kraft seit 1. Januar 2009 (AGS 2008
+S. 377).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Fassung gemäss Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
+9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
+Aufgehoben durch Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
+9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
+
+210.100
 § 140
 1
 Die Gebühren, die für die Eintragungen in das Grundbuch und die damit
 verbundenen Vermessungsarbeiten erhoben werden dürfen (954), werden vom
 Grossen Rat festgesetzt und fallen in die Staatskasse.
-§ 141 4) ...
-§ 141a 5)
+§ 141 1) …
+§ 141a 2)
 1
 Der Grosse Rat regelt Organisation und Verfahren der amtlichen Vermessung
 sowie die Kostenverteilung zwischen Kanton, Gemeinden und Grundeigentümern.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Fassung gemäss Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
-9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
-Aufgehoben durch Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
-9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
-Aufgehoben durch Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
-9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Feb¬ruar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-Fassung gemäss Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
-9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
-
-41
-
-210.100
 2
-
 Der Regierungsrat regelt die Abgabe und Nutzung der Daten der amtlichen
 Vermessung und setzt die Verkaufspreise nach Massgabe der Fläche, der
 Datendichte und der Bestellmenge fest.
@@ -2195,7 +1647,7 @@ Datendichte und der Bestellmenge fest.
 Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen
 Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss
 Art. 2 Abs. 2 der Verordnung der Bundesversammlung über die Finanzierung der
-amtlichen Vermessung (FVAV) 1). 2)
+amtlichen Vermessung (FVAV) 3). 4)
 § 142
 1
 Die Notare und Gemeindeschreiber haben die Verträge, die sie für das Grundbuch
@@ -2204,32 +1656,25 @@ beurkunden, dem Grundbuchamt zur Eintragung anzumelden.
 Die Beamten und Angestellten des Grundbuchamtes dürfen, auch wenn sie zur
 öffentlichen Beurkundung berechtigte Personen sind, diese Beurkundungen nicht
 selber vornehmen.
-§ 143 3)
+§ 143 5)
 1
 Der Regierungsrat trifft Anordnungen, damit in den Gemeinden die zur Führung
 der Einwohner- und Objektregister und der Liegenschaftsbeurkundung
 erforderlichen Kontrollen nach den Angaben der Grundbuchämter durchgeführt
 werden.
-§ 144
-Die Grundbuchverwalter haben dem Staate Sicherheit (955) zu leisten im Betrage
-von Fr. 10'000.– bis Fr. 20'000.–. Das Nähere darüber bestimmt die
-Aufsichtsbehörde.
-
-1
-
-§ 145
-Die Aufsicht über die Grundbuchämter führt der Regierungsrat (956 und 957). Er
-erlässt darüber eine Verordnung.
-
-1
-
 1)
+
 2)
 
 3)
+4)
 
-42
+5)
 
+Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
+in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
+Fassung gemäss Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
+9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
 BBI 2005 S. 6029
 Eingefügt durch Ziff. I./1. des Gesetzes zur Umsetzung der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Kanton
@@ -2239,7 +1684,20 @@ Fassung gemäss Ziff. II. des Gesetzes über die Einwohner- und Objektregister s
 Meldewesen (Register- und Meldegesetz, RMG) vom 18. November 2008, in Kraft seit
 1. Mai 2009 (AGS 2009 S. 58).
 
+33
+
 210.100
+§ 144
+1
+Die Grundbuchverwalter haben dem Staate Sicherheit (955) zu leisten im Betrage
+von Fr. 10'000.– bis Fr. 20'000.–. Das Nähere darüber bestimmt die
+Aufsichtsbehörde.
+§ 145
+Die Aufsicht über die Grundbuchämter führt der Regierungsrat (956 und 957). Er
+erlässt darüber eine Verordnung.
+
+1
+
 4.3.2.2. Grundbuchrecht
 § 146
 1
@@ -2248,106 +1706,47 @@ dienenden Grundstücke sind in das Grundbuch einzutragen (944).
 2
 Für die Feststellung des Eigentümers sind die in diesem Gesetze enthaltenen
 Bestimmungen über das öffentliche Gut und das herrenlose Land massgebend.
-§ 147 1)
-1
-Vorläufige Eintragungen (961 und 966) können vom Gerichtspräsidenten im
-summarischen Verfahren angeordnet werden.
-§ 148 2)
-Das Begehren um Löschung oder Abänderung ungerechtfertigter Eintragungen
-oder um Löschung und Berichtigung fehlerhafter Eintragungen (975 und 977) ist
-wie das Begehren um Löschung wegen Untergang des dinglichen Rechtes (976),
-wenn darüber Streit entsteht, im beschleunigten Verfahren zu erledigen.
-
-1
+§ 147 1) …
+§ 148 1) …
 
 5. Anwendungs- und Einführungsbestimmungen
 5.1. Die Anwendung bisherigen und neuen Rechtes
 5.1.1. Eheliches Güterrecht
-§ 149 3)
+§ 149 2)
 1
 Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b des
-Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern 4).
+Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern 3).
+§ 150 1) …
 
 1)
-
 2)
 
 3)
 
-4)
+34
 
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
 S. 499).
 Heute: Departement Volkswirtschaft und Inneres
 
-43
-
 210.100
-§ 150 1)
+§ 151 1) …
+§ 151a 1)
 1
-Stehen Ehegatten, die vor dem 1. Januar 1988 geheiratet haben, unter einem
-Güterstand gemäss dem Zivilgesetzbuch in der Fassung vom 10. Dezember 1907
-(Art. 9e und 10 des Schlusstitels ZGB), kommen folgende Vorschriften zur
-Anwendung:
-1. 2) Über Begehren eines Gläubigers auf Anordnung der Gütertrennung (Art. 185
-ZGB, Fassung vom 10. Dezember 1907) wird im summarischen Verfahren
-entschieden.
-2.
-Der gemäss Art. 180 des Zivilgesetzbuches zuständige Richter entscheidet im
-summarischen Verfahren über Begehren um Wiederherstellung des früheren
-Güterstandes (Art. 187 Abs. 2 ZGB, Fassung vom 10. Dezember 1907) und
-über Begehren der Ehefrau um Sicherstellung ihres eingebrachten Gutes
-(Art. 189 Abs. 3 und 205 ZGB, Fassung vom 10. Dezember 1907).
-§ 151 3)
-1
-Über die Aufhebung einer vor dem 1. Januar 1988 begründeten fortgesetzten
-Gütergemeinschaft und über die Ausscheidung eines Kindes aus derselben
-(Art. 233–235 ZGB, Fassung vom 10. Dezember 1907) wird im summarischen
-Verfahren entschieden.
-§ 151a 4)
 Das auf den 31. Dezember 1987 abgeschlossene Güterrechtsregister (Art. 10e des
 Schlusstitels ZGB) und die Verzeichnisse gemäss Art. 9e Abs. 1 und 10b Abs. 1 des
 Schlusstitels zum Zivilgesetzbuch werden auf dem Handelsregisteramt aufbewahrt.
-
-1
-
-§ 151b 5)
-1
+§ 151b 2)
 Zuständig zur Entgegennahme von Erklärungen gemäss Art. 20 Abs. 1 des
 Bundesgesetzes vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der
 Niedergelassenen und Aufenthalter, Fassung gemäss Ziff. II/1 des Bundesgesetzes
 vom 5. Oktober 1984, in Kraft seit 1. Januar 1988, ist das Handelsregisteramt.
 
-1)
+1
 
-2)
-
-3)
-
-4)
-
-5)
-
-44
-
-Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
-S. 499).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-Eingefügt durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
-S. 499).
-Eingefügt durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
-S. 499).
-
-210.100
 5.1.2. Sachenrecht
-§ 152 1) ...
+§ 152 3) …
 § 153
 1
 Die bisherigen Pfand- und Kaufforderungstitel bleiben bestehen, ohne dass sie
@@ -2369,7 +1768,22 @@ Grundbuchwirkung, aber noch ohne Grundbuchwirkung zu Gunsten gutgläubiger
 Dritter (Art. 48 des Schlusstitels).
 1
 
+1)
+2)
+
+3)
+
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Eingefügt durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 499).
+Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
+in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
+
+35
+
+210.100
 § 155
+1
 Der Anlegung des Grundbuches hat die Bereinigung der bisherigen
 Fertigungsprotokolle voranzugehen. Dabei werden von Amtes wegen diejenigen
 Rechte in das Grundbuch und das Interimregister übertragen, die in der letzten zu
@@ -2380,8 +1794,6 @@ Wenn sich in der letzten Fertigung noch Überbindungen laufender Ansprachen
 vorfinden, die auf Grund der bis 1. Juli 1887 in Geltung gewesenen §§ 519 und 520
 des Aargauischen Bürgerlichen Gesetzbuches vorgenommen wurden, so erfolgt eine
 Übertragung dieser Ansprachen von Amtes wegen nicht mehr.
-1
-
 § 156
 Die bisherigen Fertigungsbehörden sind dem Staat dafür verantwortlich, dass ihre
 Mitteilungen an den Grundbuchführer mit dem Fertigungsprotokoll übereinstimmen.
@@ -2390,20 +1802,14 @@ Sollte das Fertigungsprotokoll selber unrichtig sein, so ist für ihr Verhältni
 beteiligten Parteien das bisherige Recht massgebend.
 1
 
-1)
-
-Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971,
-in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-
-45
-
-210.100
 § 157
-1
 Die Grundbuchverwalter sind dem Staat verantwortlich für die Führung der
 Interimregister, die Durchführung der Bereinigung und die Anlegung des
 Grundbuches. Ihre Haftung ist dieselbe wie nachher für die Führung des
 Grundbuches (955 Abs. 2).
+
+1
+
 § 158
 Der Staat ist den Beteiligten für den Schaden verantwortlich, der ihnen aus der
 Führung der Interimregister entsteht.
@@ -2420,7 +1826,12 @@ ist.
 Die näheren Vorschriften über die Führung der Interimregister, über das bei der
 Bereinigung zu beobachtende Verfahren, über die Anlegung des Grundbuches und
 den Zeitpunkt seines Inkrafttretens erlässt der Grosse Rat.
+
+36
+
+210.100
 § 160
+1
 Die auf Grund der Verordnung vom 11. Juli 1887 patentierten Fertigungsaktuare,
 die Ende 1911 ihr Amt bekleiden, werden, sofern sie noch einen Kurs mit Erfolg
 bestehen und entweder als Gemeindeschreiber oder bis zur Einführung des
@@ -2429,37 +1840,40 @@ Beurkundung von Liegenschaften den Gemeindeschreibern mit Fähigkeitsausweis
 gleichgestellt.
 2
 Die Kurse werden vom Regierungsrat veranstaltet.
-1
 
 5.1.3. Andere Übergangsbestimmungen 1)
-§ 160a 2)
+§ 160a 1)
 1
 Für Gehölze in Baumschulen, die vor dem 1. Januar 2010 angepflanzt worden sind,
 beträgt der Grenzabstand (§ 88), ab Stockmitte gemessen, 60 cm.
 
-1)
-
-2)
-
-46
-
-Eingefügt durch Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
-BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
-Eingefügt durch Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
-BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
-
-210.100
 5.2. Änderung bisherigen Rechtes
 5.2.1. Änderungen der Zivilprozessordnung
 § 161
 1
 Text im betreffenden Erlass eingefügt.
-§ 161a 1)
+§ 161a 2)
 1
 Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember
-1984 2) wird wie folgt geändert:
+1984 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
+1)
+
+2)
+
+3)
+
+Eingefügt durch Ziff. II./1. des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz,
+BauG) vom 10. März 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 258).
+Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
+S. 165).
+AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378
+(SAR 221.100)
+
+37
+
+210.100
 5.2.2. Änderung des Gesetzes über das Verfahren bei
 Verwaltungsstreitigkeiten vom 25. Juni 1841
 § 162
@@ -2480,30 +1894,30 @@ und der fruchtlosen Pfändung vom 28. Mai 1894
 1
 Text im betreffenden Erlass eingefügt.
 
+5.2.5. Änderung des Einführungsgesetzes zum Schweizerischen
+Obligationenrecht vom 27. Dezember 1911 1)
+§ 165a 1)
+1
+Das Einführungsgesetz zum Schweizerischen
+27. Dezember 1911 2) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+
 1)
 
 2)
 
-Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378
-(SAR 221.100)
-
-47
-
-210.100
-5.2.5. Änderung des Einführungsgesetzes zum Schweizerischen
-Obligationenrecht vom 27. Dezember 1911 1)
-§ 165a 2)
-1
-Das Einführungsgesetz zum Schweizerischen
-27. Dezember 1911 3) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
+38
 
 Obligationenrecht
 
 vom
 
+Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
+S. 165).
+AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387
+(SAR 210.200)
+
+210.100
 5.3. Aufhebung bisherigen Rechtes
 § 166
 1
@@ -2523,8 +1937,7 @@ Bestimmungen des Allgemeinen Bürgerlichen Gesetzbuches über
 Bevormundung wegen Verschwendung und Verbeiständung der
 Weibspersonen und die Vollziehungsverordnung hiezu vom 17. Heumonat
 1868,
-4.
-die Vollziehungsverordnung zum eidgenössischen Zivilstandsgesetz vom
+4. 1) die Vollziehungsverordnung zum eidgenössischen Zivilstandsgesetz vom
 24. Christmonat 1874,
 5.
 die zwei Gesetze vom 16. Wintermonat 1880 als Grundlage zu einer
@@ -2537,30 +1950,12 @@ die §§ 45 lit. a und 58 Abs. 2 des Forstgesetzes vom 29. Hornung 1860,
 8.
 die Regierungsverordnung vom 21. Christmonat 1847 betreffend
 Versicherung des Frauengutes.
-
 1
 
-1)
-
-2)
-
-3)
-
-48
-
-Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003
-S. 165).
-AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387
-(SAR 210.200)
-
-210.100
 § 168
 1
 Durch nachfolgende Erlasse werden aufgehoben:
-1.
-die Notariatsordnung vom 8. Mai 1811 und die beiden Gesetze vom
+1. 1) die Notariatsordnung vom 8. Mai 1811 und die beiden Gesetze vom
 5. Wintermonat 1849, soweit sie die Prüfung und die Beaufsichtigung der
 Notare betreffen, ferner die Verordnung über Prüfung der Fertigungsaktuare
 vom 11. Juli 1887, mit dem Inkrafttreten der in diesem Einführungsgesetz
@@ -2573,7 +1968,15 @@ Versiegelung, gerichtliche Vermögensverzeichnisse und erbschaftliche
 Schuldenrüfe mit dem Inkrafttreten der in diesem Einführungsgesetz
 vorgesehenen regierungsrätlichen Verordnung betreffend Siegelung und
 Inventare,
+1)
+
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+
+39
+
+210.100
 3.
+
 die Hypothekarordnung vom 1. März 1888, ferner die §§ 98–109 und 115 des
 Gemeindeorganisationsgesetzes vom 26. Wintermonat 1841 sowie die
 Bestimmung des Art. 47 lit. c der Staatsverfassung, wonach dem Gemeinderat
@@ -2585,11 +1988,6 @@ grossrätlichen Verordnung über die Einführung des Grundbuches.
 1
 Der Regierungsrat hat dieses Gesetz der Volksabstimmung zu unterbreiten und
 dem Bundesrat zur Genehmigung vorzulegen.
-
-49
-
-210.100
-
 § 170 1)
 1
 Der Regierungsrat regelt den Zeitpunkt und die Einzelheiten des Übergangs vom
@@ -2606,7 +2004,7 @@ Inkrafttreten: 1. Januar 1912
 
 1)
 
-50
+40
 
 Eingefügt durch Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998 vom
 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
