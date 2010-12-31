@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Legge federale del 20 giugno 1933 sul controllo del commercio in metalli preziosi e in lavori di metalli preziosi (Legge sul controllo dei metalli preziosi, LCMP)"
 short: "LCMP"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20100701-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e in lavori di metalli preziosi
 941.31
 
 (Legge sul controllo dei metalli preziosi, LCMP)1
-del 20 giugno 1933 (Stato 1° luglio 2010)
+del 20 giugno 1933 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 31sexies e 34ter lettera g
@@ -58,10 +58,10 @@ li preziosi con un titolo legale, nonché i lavori di metalli preziosi con
 un titolo legale combinati con materiale non metallico. Sono eccettuate
 le monete di metalli preziosi.
 
-RU 50 401 e CS 10 130
+CS 10 130
 1
-Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi
-e delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
+Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e
+delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
 2
 [CS 1 3; RU 1981 1244]
 3
@@ -140,7 +140,7 @@ Abrogato dal n. I della LF del 17 giu. 1994 (RU 1995 3102; FF 1993 929).
 Nuova espr. giusta il n. II della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102; FF 1993 II 929). Di tale modifica è tenuto conto in tutto il presente testo.
 
-Metalli preziosi. LF
+Metalli preziosi – LF
 
 941.31
 
@@ -269,9 +269,10 @@ gli articoli 10 a 12.
 3 Se si tratta di associazioni di fabbricanti, per le casse d’orologi può
 
 essere usato un marchio d’artefice collettivo munito di un numero progressivo.17
-4 È vietato mettere su di un lavoro l’indicazione del titolo senza im-
+4È
 
-primervi in pari tempo il marchio d’artefice.
+vietato mettere su di un lavoro l’indicazione del titolo senza
+imprimervi in pari tempo il marchio d’artefice.
 
 14
 15
@@ -289,7 +290,7 @@ Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 199
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102; FF 1993 II 929).
 
-Metalli preziosi. LF
+Metalli preziosi – LF
 
 941.31
 
@@ -416,7 +417,7 @@ Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 199
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102; FF 1993 II 929).
 
-Metalli preziosi. LF
+Metalli preziosi – LF
 
 941.31
 
@@ -541,13 +542,13 @@ Nuovo testo giusta il n. 19 dell’all. alla L del 18 mar. 2005 sulle dogane, in
 1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del
-18 mar. 2005 sulle dogane (RS 631.0).
+18 mar. 2005 sulle dogane (RS 631.0)
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102; FF 1993 II 929).
 Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e
 delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
 
-Metalli preziosi. LF
+Metalli preziosi – LF
 
 941.31
 
@@ -598,7 +599,7 @@ Nuovo testo giusta il n. 19 dell’all. alla L del 18 mar. 2005 sulle dogane, in
 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 Introdotto dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle
 indicazioni di provenienza (RU 1993 274; FF 1991 I 1). Nuovo testo giusta il n. 6 dell'all.
-alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551 2567; FF 2006 1).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102; FF 1993 II 929).
 Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
@@ -637,8 +638,9 @@ Revoca
 
 1 La patente di fonditore è rilasciata, a richiesta, dall’Ufficio centrale
 
-per la durata di quattro anni. Alla scadenza di questo termine, la patente può essere rinnovata purché sussistano le condizioni richieste dalla
-legge.40
+per la durata di quattro anni. Alla scadenza di questo termine, la
+patente può essere rinnovata purché sussistano le condizioni richieste
+dalla legge.40
 2 Se nel frattempo il titolare della patente ha cessato di soddisfare a
 queste condizioni o ha mancato ripetutamente agli obblighi assunti,
 l’autorità che ha rilasciato la patente dovrà revocarla d’ufficio a titolo
@@ -675,14 +677,12 @@ semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
 Abrogato dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
-Metalli preziosi. LF
+Metalli preziosi – LF
 
 941.31
 
 Art. 2743
 Art. 2844
-2. …
-
 Art. 2945
 Art. 3046
 Fabbricazione
@@ -810,7 +810,7 @@ Nuovo testo del per. giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressio
 semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
 (RU 2008 2265; FF 2007 309).
 
-Metalli preziosi. LF
+Metalli preziosi – LF
 
 941.31
 
@@ -930,7 +930,7 @@ Nuovo testo del per. giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressio
 semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
 (RU 2008 2265; FF 2007 309).
 
-Metalli preziosi. LF
+Metalli preziosi – LF
 
 941.31
 
@@ -981,8 +981,8 @@ Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 199
 Abrogati dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale, nel testo della LF del
-13. dic. 2002 (RU 2006 3459).
+la chiave di conversione dell’art. 333 cpv. 2‒6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 
 15
 
@@ -1048,7 +1048,7 @@ RS 311.0
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102; FF 1993 II 929).
 
-Metalli preziosi. LF
+Metalli preziosi – LF
 
 941.31
 
@@ -1172,14 +1172,14 @@ penale
 1 e 2 …68
 3 L’Ufficio centrale e gli uffici di controllo devono denunziare i reati
 
-da loro accertati all’autorità competente a perseguirli. Sono del resto
-
+da loro accertati all’autorità competente a perseguirli. ...69
 64
 65
 66
 67
 
 68
+69
 
 18
 
@@ -1191,16 +1191,16 @@ patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389)
 [RU III 355, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 3 286 art. 342 cpv. 2
 n. 3, 4 777 art. 61, 7 698 art. 69 n. 4, 7 813 art. 48. RU 54 799 art. 398 cpv. 2 lett. a].
 Ora: le disposizioni generali del CP (art. 334 CP – RS 311.0).
-Abrogati (art. 260 e segg., 342 cpv. 1 PP – RS 312.0). Vedi ora gli art. 340, 342 e 345 CP
-(RS 311.0) e l’art. 264 PP (RS 312.0).
+Abrogati (342 cpv. 1 PP – CS 3 286). Vedi ora il codice di procedura penale del
+5 ott. 2007 (RS 312.0).
+Per. abrogato dal n. II 32 dell’all. 1 al codice di procedura penale del 5 ott. 2007, con
+effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
-Metalli preziosi. LF
+Metalli preziosi – LF
 
 941.31
 
-applicabili gli articoli 247–267 della legge federale del 15 giugno
-193469 sulla procedura penale.70
-Art. 5571
+Art. 5570
 6. Inosservanza
 di prescrizioni
 d’ordine
@@ -1209,14 +1209,14 @@ a. Punibilità
 Chiunque, intenzionalmente o per negligenza, disattende una norma
 della presente legge o di un’ordinanza esecutiva, un’istruzione di
 carattere generale emanata in base a norme siffatte o una singola decisione notificatagli sotto comminatoria della pena contemplata nel presente articolo è punito con una multa disciplinare fino a 2000 franchi.
-Art. 5672
+Art. 5671
 
 b. Diritto applicabile e autorità
 incaricata del
 procedimento
 penale
 
-1 Le disposizioni generali della legge federale del 22 marzo 197473 sul
+1 Le disposizioni generali della legge federale del 22 marzo 197472 sul
 
 diritto penale amministrativo (art. 2 a 13) sono applicabili.
 2 Le infrazioni a tenore dell’articolo 55 sono perseguite e giudicate
@@ -1239,32 +1239,7 @@ anno, all’ufficio di controllo per farvi apporre un marchio provvisorio.
 Quest’ultimo autorizza il detentore a mettere i lavori in commercio
 ancora durante tre anni. Le norme più precise a questo proposito
 saranno stabilite dal Consiglio federale.
-2 …74
-
-69
-70
-71
-72
-73
-74
-
-RS 312.0
-Nuovo testo del per. giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
-in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-Nuovo testo giusta il n. 20 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-Nuovo testo giusta il n. 20 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 313.0
-Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
-delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265;
-FF 2007 309).
-
-19
-
-941.31
-
-Commercio
+2 …73
 
 Art. 58
 Abrogazione
@@ -1277,10 +1252,35 @@ disposizioni incompatibili con essa.
 2 In
 
 particolare, sono abrogate la legge federale del 23 dicembre
-188075 per il controllo e la garanzia del titolo dei lavori d’oro e d’argento, con la legge federale del 21 dicembre 188676 portante aggiunte
+188074 per il controllo e la garanzia del titolo dei lavori d’oro e d’ar-
+
+70
+71
+72
+73
+
+74
+
+Nuovo testo giusta il n. 20 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+Nuovo testo giusta il n. 20 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+RS 313.0
+Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
+delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265;
+FF 2007 309).
+[RU 5 363, 10 45]
+
+19
+
+941.31
+
+Commercio
+
+gento, con la legge federale del 21 dicembre 188675 portante aggiunte
 alla legge federale del 23 dicembre 1880 per il controllo e la garanzia
 del titolo dei lavori d’oro e d’argento, come pure la legge federale del
-17 giugno 188677 sul commercio dei cascami d’oro e d’argento.
+17 giugno 188676 sul commercio dei cascami d’oro e d’argento.
 Art. 59
 Entrata in vigore
 ed esecuzione
@@ -1290,9 +1290,9 @@ ed esecuzione
 legge.
 2 Esso emana le disposizioni necessarie per l’esecuzione.
 
-Data dell’entrata in vigore: 1° luglio 193478
+Data dell’entrata in vigore: 1° luglio 193477
 
-Disposizione finale della modifica del 17 giugno 199479
+Disposizione finale della modifica del 17 giugno 199478
 Gli oggetti fabbricati prima dell’entrata in vigore della modificazione
 del 17 giugno 1994, conformi alle precedenti prescrizioni ma non alle
 nuove, possono essere messi in commercio a titolo professionale per
@@ -1303,20 +1303,18 @@ presente modificazione.
 76
 77
 78
-79
 
 20
 
-[RU 5 363, 10 45]
 [RU 10 45]
 [RU 9 266]
-DCF dell’8 mag. 1934
+DCF dell’8 mag. 1934 (RU 50 419)
 RU 1995 3102
 
-Metalli preziosi. LF
+Metalli preziosi – LF
 
 941.31
-Allegato 180
+Allegato 179
 (art. 2 cpv. 2)
 
 Requisiti minimi per i lavori placcati
@@ -1342,7 +1340,7 @@ della qualità «coiffe or»: 200 micron
 
 800 millesimi
 
-80
+79
 
 Introdotto dalla LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102;
 FF 1993 II 929). Aggiornato dal n. I dell'O del 26 mag. 2010, in vigore dal 1° lug. 2010
@@ -1354,7 +1352,7 @@ FF 1993 II 929). Aggiornato dal n. I dell'O del 26 mag. 2010, in vigore dal 1° 
 
 Commercio
 
-Allegato 281
+Allegato 280
 (art. 3 cpv. 2)
 
 Titoli legali dei lavori di metalli preziosi e dei lavori
@@ -1417,9 +1415,9 @@ minimo
 
 999 millesimi
 
-81
+80
 
 22
 
-Introdotto dalla LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102;
-FF 1993 II 929).
+Introdotto dalla LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102; FF 1993 II 929).
