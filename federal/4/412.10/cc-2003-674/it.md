@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20080101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.10
 
 (Legge sulla formazione professionale, LFPr)
-del 13 dicembre 2002 (Stato 1° gennaio 2008)
+del 13 dicembre 2002 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 63 della Costituzione federale1;
@@ -507,7 +507,7 @@ persone particolarmente capaci e di persone con difficoltà di apprendimento;
 
 RS 170.512
 Introdotto dall’art. 21 n. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali, in vigore
-dal 1° gen. 2005 (RS 170.512).
+dal 1° gen. 2005 (RU 2004 4929; FF 2003 6699).
 
 7
 
@@ -760,7 +760,7 @@ I Cantoni provvedono affinché l’offerta di corsi di formazione professionale 
 
 RS 170.512
 Per. introdotto dall’art. 21 n. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali,
-in vigore dal 1° gen. 2005 (RS 170.512).
+in vigore dal 1° gen. 2005 (RU 2004 4929; FF 2003 6699).
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl –
 RS 171.10).
 
@@ -969,8 +969,8 @@ La Confederazione può proporre corsi di formazione agli altri responsabili dell
 formazione professionale, quali i periti d’esame e altre persone attive nella formazione professionale.
 Art. 48
 
-Promozione della pedagogia per la formazione professionale;
-Istituto di pedagogia per la formazione professionale
+Promozione della pedagogia per la formazione professionale; Istituto
+universitario federale per la formazione professionale (Istituto)13
 
 1 La Confederazione promuove la pedagogia per la formazione professionale.
 2 A tale scopo gestisce un Istituto di formazione superiore incaricato:
@@ -991,7 +991,7 @@ della formazione professionale e della formazione professionale continua.
 tiene conto delle esigenze dei Cantoni e delle regioni linguistiche.
 5 I conti, il preventivo e la pianificazione finanziaria dell’Istituto sottostanno alla
 
-legge federale del 6 ottobre 198913 sulle finanze della Confederazione. In casi particolari il Consiglio federale può prevedere deroghe, sempreché i compiti dell’Istituto
+legge federale del 6 ottobre 198914 sulle finanze della Confederazione. In casi particolari il Consiglio federale può prevedere deroghe, sempreché i compiti dell’Istituto
 lo giustifichino.
 6 Un emolumento può essere riscosso per offerte di formazione e prestazioni di ser-
 
@@ -1000,6 +1000,49 @@ vizi dell’Istituto. Il Consiglio federale emana le disposizioni d’esecuzione
 
 Cantoni altri istituti corrispondenti o riconoscere quelli esistenti.
 8 L’Istituto collabora con istituzioni di formazione adeguate.
+
+Art. 48a15
+
+Prestazioni commerciali
+
+1 L’Istituto può fornire a terzi prestazioni commerciali se queste:
+
+13
+14
+
+15
+
+a.
+
+sono strettamente correlate ai compiti principali;
+
+b.
+
+non pregiudicano l’adempimento dei compiti principali; e
+
+c.
+
+non richiedono considerevoli risorse materiali o di personale supplementari.
+Nuovo testo giusta il n. 1 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3, 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535, 3543 all. n. II 7 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143.
+RU 2006 1275 art. 64]. Vedi ora la LF del 7 ot. 2005 sulle finanze della Confederazione
+(RS 611.0).
+Introdotto dal n. 1 dell'all. della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+
+15
+
+412.10
+
+Istruzione speciale
+
+2 Le prestazioni commerciali sono fornite sulla base di una contabilità analitica, a
+
+prezzi che consentano almeno di coprire i costi. Il Dipartimento federale dell’economia può concedere deroghe per singole prestazioni, a condizione di non entrare in tal
+modo in concorrenza con l’economia privata.
 
 Capitolo 7:
 Orientamento professionale, negli studi e nella carriera
@@ -1011,21 +1054,6 @@ Principio
 
 giovani e gli adulti nella scelta di un indirizzo professionale o di studio oppure nella
 pianificazione della carriera professionale.
-
-13
-
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
-art. 7 n. 3, 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
-2003 535, 3543 all. n. II 7 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143.
-RU 2006 1275 art. 64]. Vedi ora la LF del 7 ot. 2005 sulle finanze della Confederazione
-(RS 611.0).
-
-15
-
-412.10
-
-Istruzione speciale
-
 2 Esso consiste in un servizio di informazione e in un servizio di orientamento per-
 
 sonalizzato.
@@ -1049,7 +1077,7 @@ negli studi e nella carriera. L’offerta di base è in genere gratuita.
 2 Essi provvedono a coordinare l’orientamento professionale, negli studi e nella car-
 
 riera con le misure del mercato del lavoro conformemente alla legge del 25 giugno
-198214 sull’assicurazione contro la disoccupazione.
+198216 sull’assicurazione contro la disoccupazione.
 
 Capitolo 8:
 Partecipazione della Confederazione alle spese per la formazione
@@ -1064,16 +1092,22 @@ Principio
 1 Nei limiti dei crediti concessi, la Confederazione partecipa adeguatamente alle
 
 spese per la formazione professionale conformemente alla presente legge.
+16
+
+16
+
+RS 837.0
+
+Formazione professionale
+
+412.10
+
 2 Per finanziare i compiti di cui all’articolo 53, versa ai Cantoni soprattutto contri-
 
 buti forfettari differenziati a seconda dei tipi di formazione di cui all’articolo 17
 capoversi 1 a 3. I Cantoni trasferiscono questi importi a terzi in proporzione ai
 compiti affidati loro.
 3 La Confederazione versa il resto della sua partecipazione a:
-
-14
-
-16
 
 a.
 
@@ -1089,13 +1123,7 @@ terzi per l’organizzazione degli esami federali di professione e degli esami
 professionali federali superiori nonché per cicli di formazione nelle scuole
 specializzate superiori (art. 56).
 
-RS 837.0
-
-Formazione professionale
-
 Art. 53
-
-412.10
 
 Contributi forfettari ai Cantoni
 
@@ -1103,8 +1131,10 @@ Contributi forfettari ai Cantoni
 
 mero di persone che seguono una formazione professionale di base. Tengono inoltre
 adeguatamente conto dell’ampiezza e del genere della formazione di base, nonché
-dell’offerta di formazione professionale superiore. Il Consiglio federale può considerare altri criteri.15
+dell’offerta di formazione professionale superiore. Il Consiglio federale può considerare altri criteri.17
 2 I contributi forfettari sono versati per i compiti seguenti:
+
+17
 
 a.
 
@@ -1129,7 +1159,15 @@ b.
 lo svolgimento di esami e altre procedure di qualificazione (art. 40 cpv. 1),
 fatto salvo l’articolo 52 capoverso 3 lettera c.
 
+Nuovo testo giusta il n. II 4 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
+dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+
+17
+
+412.10
 Art. 54
+
+Istruzione speciale
 
 Contributi per progetti di sviluppo della formazione professionale
 e della qualità
@@ -1144,18 +1182,8 @@ Contributi per prestazioni particolari di interesse pubblico
 
 a.
 
-15
-
 i provvedimenti volti all’attuazione di una parità effettiva tra uomo e donna
 e i provvedimenti di promozione della formazione e della formazione professionale continua dei disabili (art. 3 lett. c);
-Nuovo testo giusta il n. II 4 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-
-17
-
-412.10
-
-Istruzione speciale
 
 b.
 
@@ -1215,7 +1243,14 @@ federali
 La Confederazione può concedere contributi per l’organizzazione degli esami federali di professione e degli esami professionali federali superiori, nonché per i cicli di
 formazione nelle scuole specializzate superiori offerti da organizzazioni del mondo
 del lavoro.
+
+18
+
+Formazione professionale
+
 Art. 57
+
+412.10
 
 Condizioni e oneri
 
@@ -1237,14 +1272,7 @@ include sufficienti provvedimenti che assicurino lo sviluppo della qualità.
 2 Il Consiglio federale può prevedere altri oneri e altre condizioni. Disciplina il
 
 calcolo dei contributi.
-
-18
-
-Formazione professionale
-
 Art. 58
-
-412.10
 
 Riduzione e rifiuto dei contributi
 
@@ -1286,23 +1314,20 @@ lavoro competenti in materia di formazione, di formazione continua e di esami, p
 
 formazione professionale. Esse devono segnatamente sostenere le aziende del loro
 ramo nella formazione continua specifica al settore professionale.
-3 Su richiesta dell’organizzazione competente, il Consiglio federale può dichiarare
-
-obbligatoria la partecipazione a un fondo a favore della formazione professionale per
-le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 195616 concernente il
-conferimento del carattere obbligatorio generale al contratto collettivo di lavoro si
-applicano per analogia.
-4 Il Consiglio federale può procedere in questo senso a condizione che:
-
-16
-
-RS 221.215.311
 
 19
 
 412.10
 
 Istruzione speciale
+
+3 Su richiesta dell’organizzazione competente, il Consiglio federale può dichiarare
+
+obbligatoria la partecipazione a un fondo a favore della formazione professionale per
+le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 195618 concernente il
+conferimento del carattere obbligatorio generale al contratto collettivo di lavoro si
+applicano per analogia.
+4 Il Consiglio federale può procedere in questo senso a condizione che:
 
 a.
 
@@ -1347,25 +1372,24 @@ a.
 
 l’autorità cantonale designata dal Cantone, per le decisioni di autorità cantonali e di operatori con mandato cantonale;
 
-b.17 l’Ufficio federale, per altre decisioni di organizzazioni estranee all’amministrazione federale;
-c. e d. ...18
-2 Per il rimanente, la procedura è retta dalle disposizioni generali sulla procedura
-
-amministrativa federale.
-
-17
+b.19 l’Ufficio federale, per altre decisioni di organizzazioni estranee all’amministrazione federale;
 18
+19
 
 20
 
+RS 221.215.311
 Nuovo testo giusta il n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Abrogate dal n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 Formazione professionale
 
 412.10
+
+c. e d. ...20
+2 Per il rimanente, la procedura è retta dalle disposizioni generali sulla procedura
+
+amministrativa federale.
 
 Sezione 2: Disposizioni penali
 Art. 62
@@ -1400,7 +1424,7 @@ b.
 utilizza un titolo atto a suscitare l’impressione che egli abbia superato
 l’esame corrispondente o seguito con successo una procedura di qualificazione equivalente.
 
-2 Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 198619
+2 Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 198621
 
 contro la concorrenza sleale.
 Art. 64
@@ -1423,27 +1447,27 @@ prescrizioni.
 3 I Cantoni e le organizzazioni interessate sono sentiti prima di emanare:
 
 a.
+20
+21
 
 le disposizioni d’esecuzione;
+Abrogate dal n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+RS 241
 
+21
+
+412.10
 b.
+
+Istruzione speciale
 
 le ordinanze in materia di formazione.
 
 4 La Confederazione esercita l’alta vigilanza sull’esecuzione della presente legge da
 
 parte dei Cantoni.
-
-19
-
-RS 241
-
-21
-
-412.10
 Art. 66
-
-Istruzione speciale
 
 Cantoni
 
@@ -1454,7 +1478,7 @@ Delega di compiti a terzi
 
 La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del
 lavoro compiti d’esecuzione. Queste organizzazioni possono riscuotere emolumenti
-per le loro decisioni e per i servizi da loro prestati.20
+per le loro decisioni e per i servizi da loro prestati.22
 Art. 68
 
 Riconoscimento di diplomi e certificati esteri; cooperazione
@@ -1486,7 +1510,7 @@ Compiti della Commissione federale della formazione professionale
 
 1 La Commissione federale della formazione professionale svolge i seguenti compiti:
 
-20
+22
 
 22
 
@@ -1501,17 +1525,17 @@ b.
 valuta i progetti di sviluppo della formazione professionale secondo
 l’articolo 54, le richieste di sussidi per prestazioni particolari di interesse
 pubblico secondo l’articolo 55 e le richieste di sostegno nel settore della
-formazione professionale secondo l’articolo 56 nonché la ricerca, gli studi, i
-progetti pilota e la prestazione di servizi nel settore della formazione professionale e della formazione professionale continua secondo l’articolo 48
-capoverso 2 lettera b.
 
 Per. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
-(RU 2005 4635 4643; FF 2004 113).
+(RU 2005 4635; FF 2004 113).
 
 Formazione professionale
 
 412.10
 
+formazione professionale secondo l’articolo 56 nonché la ricerca, gli studi, i
+progetti pilota e la prestazione di servizi nel settore della formazione professionale e della formazione professionale continua secondo l’articolo 48
+capoverso 2 lettera b.
 2 La Commissione può, di propria iniziativa, presentare proposte e sottopone alle
 
 autorità che concedono i sussidi raccomandazioni relative ai progetti da valutare.
@@ -1551,11 +1575,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200421
+Data dell’entrata in vigore: 1° gennaio 200423
 
-21
+23
 
-DCF del 19 nov. 2003 (RU 2003 4579).
+DCF del 19 nov. 2003
 
 23
 
@@ -1571,141 +1595,25 @@ I
 Le seguenti leggi sono abrogate:
 1.
 
-legge federale del 19 aprile 197822 sulla formazione professionale;
+legge federale del 19 aprile 197824 sulla formazione professionale;
 
 2.
 
-legge federale del 19 giugno 199223 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
+legge federale del 19 giugno 199225 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
 
 II
 Gli atti legislativi seguenti sono modificati come segue:
-
-1. Legge federale del 16 dicembre 194324 sull’organizzazione giudiziaria
-Art. 99 cpv. 1 lett. f
-...
-
-22
-
-23
-24
+...26
 
 24
 
-[RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,
-1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2,
-1999 2374 I 2, 2003 187 n. II 2]
+25
+26
+
+24
+
+[RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n.
+17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2, 1999 2374 I 2,
+2003 187 n. II 2]
 [RU 1992 1973]
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
-784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
-1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886
-art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1,
-1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945
-all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498
-all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118
-all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114
-n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767
-n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a, 2004 1985 all. n. II 1 4719
-all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
-
-Formazione professionale
-
-412.10
-
-2. Legge federale del 26 marzo 193125 concernente la dimora e il
-domicilio degli stranieri
-Art. 17 cpv. 2bis
-...
-
-3. Codice delle obbligazioni26
-Art. 344
-...
-Art. 344a
-...
-Art. 345
-...
-Art. 345a
-...
-Art. 346
-...
-Art. 346a
-...
-
-4. Decreto federale del 13 giugno 1951 27 concernente la Croce Rossa
-svizzera
-Art. 2 cpv. 1
-...
-
-25
-
-26
-27
-
-[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
-1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
-701 n. I 1 3988 all. n. 3, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2
-n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007 359 all. n. 1. RU
-2007 5437 all. n. I]
-RS 220. Le modifiche qui appresso sono inserite nel Codice menzionato.
-RS 513.51. Le modifiche qui appresso sono inserite nel DF menzionato.
-
-25
-
-412.10
-Art. 3 cpv. 2 e 3
-...
-
-5. Legge federale del 29 aprile 1998 28 sull’agricoltura
-Ingresso
-...
-Titolo prima dell’art. 113
-
-...
-Capitolo 2 (art. 118–135)
-Abrogato
-Titolo prima dell’art. 136
-
-...
-Art. 136
-...
-Titolo prima dell’art. 137
-Abrogato
-Art. 137
-...
-Titolo prima dell’art. 138
-Abrogato
-Art. 138
-...
-Art. 139
-...
-
-28
-
-26
-
-RS 910.1. Le modifiche appresso sono inserite nella LF menzionata.
-
-Istruzione speciale
-
-Formazione professionale
-
-412.10
-
-6. Legge federale del 4 ottobre 199129 sulle foreste
-Ingresso
-...
-Art. 29 cpv. 4
-...
-Art. 39 cpv. 1 e 2
-...
-
-29
-
-RS 921.0. Le modifiche qui appresso sono inserite nella LF menzionata.
-
-27
-
-412.10
-
-28
-
-Istruzione speciale
+Le modifiche possono essere consultate alla RU 2003 4557.
