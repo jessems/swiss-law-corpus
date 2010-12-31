@@ -3,390 +3,376 @@ jurisdiction: "SG"
 number: "941.113"
 title: "Verordnung über die Organisation der Verwaltungsrekurskommission"
 lang: "de"
-version: "2010-10-01"
-source: "https://www.lexfind.ch/tolv/75541/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/75542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15049"
 format: "pdf"
 ---
 
 941.113
 
-Verordnung
-über die Organisation der Verwaltungsrekurskommission
-vom 2. Juni 1987 1
-Landammann und Regierung2 des Kantons St.Gallen
-erlassen
-in Anwendung von Art. 98 Abs. 1 lit. a des Gerichtsgesetzes vom 2. April
-19873,
-nach Anhören des Verwaltungsgerichtes
+Verordnung über die Organisation der
+Verwaltungsrekurskommission
+vom 2. Dezember 2010 1
+Das Verwaltungsgericht des Kantons St.Gallen
+erlässt
+gestützt auf Art. 98 Abs. 2 Ziff. 2 des Gerichtsgesetzes vom 2. April 1987 2
 als Verordnung:
 
-Gliederung
-Art. 1.4
-1 Die Verwaltungsrekurskommission ist in sechs Abteilungen gegliedert.
+I. Allgemeine Bestimmungen
 Zusammensetzung
-Art. 2.5
+Art. 1.
 1 Der Verwaltungsrekurskommission gehören als Mitglieder drei
-hauptamtliche und sechs nebenamtliche Richter an.6
-2 Die hauptamtlichen Richter sind Abteilungspräsidenten und Einzelrichter.
-3 Für die Beurteilung von Streitigkeiten betreffend Schätzungen,
-Landwirtschaft und fürsorgerische Freiheitsentziehung7 werden Fachrichter in
-der erforderlichen Zahl gewählt.8
-Konstituierung
-a) Grundsatz
+hauptamtliche und sechs nebenamtliche Richterinnen oder Richter an.
+2 Die hauptamtlichen Richterinnen oder Richter sind
+Abteilungspräsidentinnen oder Abteilungspräsidenten sowie
+Einzelrichterinnen oder Einzelrichter.
+3 Für die Beurteilung von Streitigkeiten, die in die Zuständigkeit der
+Abteilungen II und V fallen, werden Fachrichterinnen oder Fachrichter in der
+erforderlichen Zahl gewählt.
+Verwaltungsausschuss
+Art. 2.
+1 Die hauptamtlichen Richterinnen oder Richter bilden den
+Verwaltungsausschuss.
+2 Der Verwaltungsausschuss:
+a) unterbreitet der Konstituierungsversammlung je einen Vorschlag für die
+Zuteilung des Vorsitzes an die hauptamtlichen Richterinnen oder Richter
+sowie für die Zuteilung der nebenamtlichen Richterinnen oder Richter an
+die Abteilungen und Kammern;
+b) bestimmt den Turnus für das Präsidium des Gesamtgerichtes und regelt
+die Stellvertretung im Vorsitz;
+c) wählt und vereidigt die Gerichtsschreiberinnen oder Gerichtsschreiber
+sowie die Auditorinnen oder Auditoren und regelt deren Einsatz;
+d) wählt die Gesamtgerichtsschreiberin oder den Gesamtgerichtsschreiber;
+e) wählt das Kanzleipersonal;
+f) regelt den Beizug von ausserordentlichen Gerichtsschreiberinnen oder
+Gerichtsschreibern;
+g) erstattet dem Verwaltungsgericht Bericht über die Tätigkeit der
+Verwaltungsrekurskommission;
+h) unterbreitet Anträge zum Voranschlag;
+i) verwaltet die zur Verfügung stehenden Kredite;
+j) entscheidet über Gesuche um Kostenerlass.
+Präsidentin oder Präsident
 Art. 3.
-1 Die Verwaltungsrekurskommission konstituiert sich selbst.
-2 Nach der Gesamterneuerungswahl und nach der Ersatzwahl eines
-hauptamtlichen Richters während der Amtsdauer9 versammeln sich die hauptund die nebenamtlichen Richter auf Einladung und unter Vorsitz des
-amtsältesten Abteilungspräsidenten zu einer konstituierenden Sitzung.
-3 Die Versammlung weist auf Vorschlag des Verwaltungsausschusses den
-hauptamtlichen Richtern unter Berücksichtigung einer möglichst
-gleichmässigen Belastung den Vorsitz in den einzelnen Abteilungen und
-Kammern zu. Sie teilt die nebenamtlichen Richter auf Vorschlag des
-Verwaltungsausschusses den Abteilungen und Kammern zu.10
-b) Fachrichter
-Art. 4.11
-1 Die Fachrichter nehmen Einsitz in die Abteilungen, in die sie gewählt sind.
-Abteilung I
-a) Zusammensetzung
-Art. 5.12
+1 Eine Abteilungspräsidentin oder ein Abteilungspräsident amtet
+turnusgemäss für eine Amtsdauer von zwei Jahren als Präsidentin oder
+Präsident des Gesamtgerichtes.
+2
+Die Präsidentin oder der Präsident des Gesamtgerichtes:
+a) führt den Vorsitz im Verwaltungsausschuss;
+b) vertritt das Gericht nach aussen;
+c) beaufsichtigt das Personal;
+d) erledigt die Geschäfte, soweit nicht das Gesamtgericht oder der
+Verwaltungsausschuss zuständig sind.
+Gesamtgerichtsschreiberin oder Gesamtgerichtsschreiber
+Art. 4.
 1
-Die Abteilung I (Abgaben und öffentliche Dienstpflichten) umfasst zwei
-Kammern mit je einem hauptamtlichen und je zwei nebenamtlichen Richtern.
-b) erste Kammer
-Art. 6.13
-1 Die erste Kammer entscheidet über Rekurse und Beschwerden gegen
+Die Gesamtgerichtsschreiberin oder der Gesamtgerichtsschreiber:
+a) leitet die Gerichtskanzlei;
+b) ist für das Rechnungswesen verantwortlich;
+c) hat im Verwaltungsausschuss beratende Stimme und führt das Protokoll;
+d) vollzieht die vom Verwaltungsausschuss übertragenen Aufgaben.
+
+II. Konstituierung
+Grundsatz
+Art. 5.
+1 Die Verwaltungsrekurskommission konstituiert sich selbst.
+Konstituierungsversammlung
+a) Zusammensetzung
+Art. 6.
+1 Die hauptamtlichen und die nebenamtlichen Richterinnen oder Richter
+bilden die Konstituierungsversammlung.
+2 Die amtsälteste Abteilungspräsidentin oder der amtsälteste
+Abteilungspräsident leitet die Konstitutierungsversammlung und lädt zu deren
+Sitzungen ein.
+b) Einberufung
+Art. 7.
+1
+Die Konstitutierungsversammlung tritt nach der Gesamterneuerungswahl
+sowie nach der Ersatzwahl einer hauptamtlichen Richterin oder eines
+hauptamtlichen Richters zusammen.
+c) Zuständigkeit
+Art. 8.
+1
+Die Konstitutierungsversammlung:
+a) weist auf Vorschlag des Verwaltungsausschusses den hauptamtlichen
+Richterinnen oder Richtern unter Berücksichtigung einer möglichst
+gleichmässigen Belastung den Vorsitz in den einzelnen Abteilungen und
+Kammern zu. In Teilbereichen kann der Vorsitz einer anderen
+hauptamtlichen Richterin oder einem anderen hauptamtlichen Richter
+zugewiesen werden;
+b) teilt auf Vorschlag des Verwaltungsausschusses die nebenamtlichen
+Richterinnen oder Richter den Abteilungen und Kammern zu.
+Fachrichterinnen oder Fachrichter
+Art. 9.
+1
+Die Fachrichterinnen oder Fachrichter nehmen Einsitz in die Abteilungen, in
+die sie gewählt sind.
+Ersatzrichterinnen oder Ersatzrichter
+Art. 10.
+1
+Ersatzrichterinnen oder Ersatzrichter sind:
+a) die Richterinnen oder Richter sowie die Fachrichterinnen oder Fachrichter
+der übrigen Abteilungen und Kammern;
+b) die Mitglieder des Versicherungsgerichtes.
+2 Vorbehalten bleibt die Ernennung ausserordentlicher Ersatzrichterinnen
+oder Ersatzrichter durch die Regierung.
+
+III. Abteilungen und Kammern
+1. Allgemeine Bestimmungen
+Gliederung
+Art. 11.
+1
+Die Verwaltungsrekurskommission ist gegliedert in:
+a) Abteilung I, Abgaben und öffentliche Dienstpflichten;
+b) Abteilung II, Schätzungen, Landwirtschaft und Jagd;
+c) Abteilung III, Arbeitnehmerschutz, Berufsbildung und Sozialhilfe;
+d) Abteilung IV, Verkehr;
+e) Abteilung V, fürsorgerische Freiheitsentziehung und vormundschaftliche
+Massnahmen;
+f) Abteilung VI, Zwangsmassnahmen im Ausländerrecht.
+2
+Die Abteilungen I und II sind in Kammern gegliedert.
+Abteilungspräsidentin oder Abteilungspräsident
+Art. 12.
+1
+Die Abteilungspräsidentin oder der Abteilungspräsident:
+a) führt die Geschäfte der Abteilung oder der Kammer;
+b) erlässt Präsidialentscheide und -verfügungen;
+c) bestimmt die Besetzung der Abteilung oder der Kammer;
+d) bezeichnet die amtlich zu veröffentlichenden Entscheide;
+e) beurteilt als Einzelrichterin oder als Einzelrichter Zwangsmassnahmen im
+Ausländerrecht.
+
+Besetzung
+Art. 13.
+1 Abteilungen und Kammern sprechen Recht in der Besetzung von drei
+Mitgliedern.
+2
+Vorbehalten sind Einzelrichter- und Präsidialentscheide in den gesetzlich
+vorgesehenen Fällen.
+3
+In der Abteilung VI entscheidet eine hauptamtliche Richterin oder ein
+hauptamtlicher Richter als Einzelrichterin oder als Einzelrichter.
+Gerichtsschreiberin oder Gerichtsschreiber
+Art. 14.
+1
+Die Gerichtsschreiberin oder der Gerichtsschreiber erfüllt die vom
+Gerichtsgesetz vom 2. April 1987 übertragenen Aufgaben.
+2 Die Abteilungspräsidentin oder der Abteilungspräsident zieht die
+Gerichtsschreiberin oder den Gerichtsschreiber zur Mitarbeit bei.
+
+2. Zusammensetzung und Zuständigkeit
+a) Abteilung I
+
+Zusammensetzung
+Art. 15.
+1 Die Abteilung I umfasst zwei Kammern mit:
+a) je einer hauptamtlichen Richterin oder einem hauptamtlichen Richter;
+b) je zwei nebenamtlichen Richterinnen oder Richtern.
+Zuständigkeit
+a) Erste Kammer
+Art. 16.
+1
+Die erste Kammer entscheidet über Rekurse und Beschwerden gegen
 Verfügungen und Einspracheentscheide der Veranlagungsbehörden betreffend
 die direkte Bundessteuer und die im ersten bis vierten Abschnitt des zweiten
-Teils des Steuergesetzes14 geregelten Steuern einschliesslich der
-entsprechenden Nachsteuern, Revisionen, Steuerstrafen und
+Teils des Steuergesetzes vom 9. April 1998 geregelten Steuern einschliesslich
+der entsprechenden Nachsteuern, Revisionen, Steuerstrafen und
 Steuerausscheidungen.
-c) zweite Kammer
-Art. 7.15
-1 Die zweite Kammer entscheidet über Rekurse und Beschwerden gegen:
+b) Zweite Kammer
+Art. 17.
+1
+Die zweite Kammer entscheidet über Rekurse und Beschwerden gegen:
 a) Verfügungen und Einspracheentscheide der Veranlagungsbehörden
 betreffend die übrigen Steuern einschliesslich der entsprechenden
 Nachsteuern, Revisionen, Steuerstrafen und Steuerausscheidungen;
-
-abis) Verfügungen und Einspracheentscheide des kantonalen Steueramtes
-betreffend Steuerbezug;
-b) selbständige Verfügungen und Entscheide der obersten
+b) Einspracheentscheide des kantonalen Steueramtes betreffend Steuerbezug
+sowie Ausgleichs-, Verzugs- und Rückerstattungszinsen;
+c) selbständige Verfügungen und Entscheide der obersten
 Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer
 selbständigen öffentlich-rechtlichen Anstalt über Gebühren, Taxen,
 Beiträge und andere öffentlich-rechtliche Geldleistungen Privater sowie
 über öffentlich-rechtliche Sicherheitsleistungen und Rückerstattungen
 Privater;
-c) Verfügungen und Einspracheentscheide des kantonalen Steueramtes
+d) Verfügungen und Einspracheentscheide des kantonalen Steueramtes
 betreffend Rückerstattung und Rückleistung der Verrechnungssteuer;
-d) Verfügungen der Feuerschutzkommission betreffend die
+e) Verfügungen der Feuerschutzkommission betreffend die
 Feuerwehrdienstpflicht und die Ersatzsteuerpflicht;
-e) Entscheide des Gemeinderates betreffend die Veranlagung zum
+f) Entscheide des Gemeinderates betreffend die Veranlagung zum
 Feuerwehrdienstersatz;
-f) Verfügungen der Feuerschutzkommission betreffend die Wind- und
+g) Verfügungen der Feuerschutzkommission betreffend die Wind- und
 Feuerwachpflicht;
-g) Verfügungen der für die Festlegung der Wasserwehrpflicht zuständigen
+h) Verfügungen der für die Festlegung der Wasserwehrpflicht zuständigen
 Behörde;
-h) Einspracheentscheide der Wehrpflichtersatzverwaltung;
-i) Verfügungen des Baudepartementes über Perimeterbeiträge an das
-Rheinunternehmen.
+i) Einspracheentscheide der Militärpflichtersatzverwaltung;
+j) Verfügungen des Baudepartementes über Perimeterbeiträge an das
+Rheinunternehmen;
+k) Verfügungen des Baudepartementes über die Beiträge der Gemeinden
+nach dem Linthgesetz vom 4. April 2002;
+l) Verfügungen der Eidgenössischen Spielbankenkommission über die
+Kursaalabgabe.
+b) Abteilung II
 
-Abteilung II
-a) Zusammensetzung
-Art. 8.16
+Zusammensetzung
+Art. 18.
 1
-Die Abteilung II (Schätzungen, Landwirtschaft und Jagd) umfasst drei
-Kammern mit je einem hauptamtlichen Richter und zusammen acht bis zwölf
-Fachrichtern.
-b) erste Kammer
-Art. 9.17
-1
-Die erste Kammer (Schätzungen im landwirtschaftlichen Bereich,
-Landwirtschaft und Jagd) entscheidet über Rekurse und Beschwerden gegen:
-a) Verfügungen und Einspracheentscheide der für den Vollzug des
-Bundesgesetzes über die landwirtschaftliche Pacht zuständigen Behörde;
-b) Verfügungen nach Art. 80 und 86 des Bundesgesetzes über das bäuerliche
-Bodenrecht;
-c) Verfügungen der Landwirtschaftlichen Kreditgenossenschaft des Kantons
-St.Gallen und der Landwirtschaftlichen Bürgschaftsgenossenschaft des
-Kantons St.Gallen betreffend den Vollzug der Vorschriften über
-Investitionskredite und Betriebshilfe in der Landwirtschaft;
-d) Verfügungen des Amtes für Gesundheits- und Verbraucherschutz
-betreffend Entschädigungen für ungeniessbares Fleisch nach Art. 17
-Bst. b des Veterinärgesetzes18 und Art. 81bis der
-Tierseuchenverordnung19;
-e) ...;
-f) Einspracheentscheide des kantonalen Steueramtes betreffend besondere
-Verfügungen über Grundstückwerte nach Art. 178bis Abs. 1 des
-Steuergesetzes20, soweit es sich um Grundstücke nach Art. 58 des
-Steuergesetzes 21 handelt;
-g) Entscheide des Gemeinderates betreffend Ermittlung landwirtschaftlich
-genutzter Flächen;
-h) Einspracheentscheide der Meliorationskommission nach Art. 47 Abs. 1
-des Meliorationsgesetzes22;
-i) ...;
-k) Verfügungen und Entscheide der Schätzungskommission nach dem Gesetz
-über die Melioration der Rheinebene und die Errichtung eines
-Arbeitsbeschaffungskontos23;
-l) erstinstanzliche Entscheide der Wildschadenkommission nach Art. 55
-Abs. 1 des Jagdgesetzes24.
-c) zweite Kammer
-Art. 10.25
-1 Die zweite Kammer (Schätzungen im nichtlandwirtschaftlichen Bereich und
-in Enteignungssachen) entscheidet über Rekurse gegen:
-a) Einspracheentscheide des kantonalen Steueramtes betreffend besondere
-Verfügungen über Grundstückwerte nach Art. 178 bis Abs. 1 des
-Steuergesetzes26 soweit es sich nicht um Grundstücke nach Art. 58 des
-Steuergesetzes27 handelt;
-b) Verfügungen und Entscheide der Schätzungskommission bei
+Die Abteilung II umfasst drei Kammern mit:
 
-Landumlegung und Grenzbereinigung nach Art. 116 Abs. 3 lit. b und Art.
-122 Abs. 2 des Baugesetzes 28;
-c) ...
-d) Verfügungen und Entscheide der Schätzungskommission für
-Enteignungen;
-e) ...
+a) je einer hauptamtlichen Richterin oder einem hauptamtlichen Richter;
+b) insgesamt acht bis zwölf Fachrichterinnen oder Fachrichtern.
 
-d) dritte Kammer
-Art. 11.
-1
-Die dritte Kammer (Schätzungen nach dem Strassengesetz 29 und nach dem
-Wasserbaugesetz30) entscheidet über Rekurse gegen: 31
-a)32 Entscheide der zuständigen Gemeindebehörde oder der
-Schätzungskommission im Kostenverlegungsverfahren nach
-Strassengesetz33;
-b)34
-c) Entscheide der Schätzungskommission oder des Gemeinderates nach Art.
-8 Abs. 4, Art. 13, 21 Abs. 1, Art. 22, 29 Abs. 1 und Art. 32 Abs. 2 des
-Wasserbaugesetzes35.
-Abteilung III
-Art. 12.36
-1 Der Abteilung III (Arbeitnehmerschutz, Berufsbildung und Sozialhilfe)
-gehören ein hauptamtlicher und zwei nebenamtliche Richter an.
-2
-Die Abteilung entscheidet über Rekurse gegen:
-a) Verfügungen der zum Vollzug des eidgenössischen Arbeitsgesetzes37
-zuständigen Stellen betreffend die Anwendbarkeit des Gesetzes, die
-Arbeits- und Ruhezeit, den Sonderschutz der jugendlichen und weiblichen
-Arbeitnehmer und die Betriebsordnung;
-b) Verfügungen der zum Vollzug des Bundesgesetzes über die Heimarbeit38
-zuständigen Stelle;
-c) Verfügungen des Amtes für Berufsbildung gegenüber Lehrbetrieben und
-Lehrlingen;
-d) Verfügungen auf Rückerstattung finanzieller Sozialhilfe39.
-Abteilung IV
-Art. 13.40
-1
-Der Abteilung IV (Verkehr) gehören ein hauptamtlicher und zwei
-nebenamtliche Richter an.
-2 Die Abteilung entscheidet über Rekurse gegen:
-a) Verfügungen der für den Vollzug der Vorschriften der
-Strassenverkehrsgesetzgebung41 über Fahrzeuge und Fahrzeugführer
-zuständigen Behörden;
-b) Verfügungen der für den Vollzug der Vorschriften der
-Schifffahrtsgesetzgebung42 über Schiffe und Schiffsführer zuständigen
-Behörden.
-Abteilung V
-Art. 14.43
-1
-Der Abteilung V (fürsorgerische Freiheitsentziehung und
-vormundschaftliche Massnahmen) gehören ein hauptamtlicher Richter und 24
-bis 30 Fachrichter an.
-2 Die Abteilung entscheidet über Anfechtungen:
-a) der fürsorgerischen Freiheitsentziehung nach Art. 314a, 397a bis 397f,
-405a und 406 des Schweizerischen Zivilgesetzbuches44;
-b) der Bevormundung, Verbeiratung und Verbeiständung von Erwachsenen
-nach Art. 369 bis 372 und 392 bis 395 des Schweizerischen
-Zivilgesetzbuches45.
-Abteilung VI
-Art. 14bis.46
-1
-Der Abteilung VI (Zwangsmassnahmen im Ausländerrecht) gehören drei
-hauptamtliche Richter an.
-2
-Die nebenamtlichen Richter sind Ersatzrichter.
-Besetzung
-Art. 15.47
-1
-Die Abteilungen und die Kammern sprechen Recht in der Besetzung von
-drei Mitgliedern.
-2
-Vorbehalten sind Einzelrichter- und Präsidialentscheide in den gesetzlich
-
-vorgesehenen Fällen.
-3
-In der Abteilung VI entscheidet ein hauptamtlicher Richter als Einzelrichter.
-
-Ersatzrichter
-Art. 16.
-1 Ersatzrichter sind:
-a) die Richter und die Fachrichter der übrigen Abteilungen und Kammern;
-b) die Mitglieder des Versicherungsgerichtes.48
-2
-Die Ernennung ausserordentlicher Ersatzrichter durch die Regierung 49
-bleibt vorbehalten.50
-Verwaltungsausschuss
-Art. 17.51
-1
-Die hauptamtlichen Richter bilden den Verwaltungsausschuss.
-2
-Der Verwaltungsausschuss:
-a) unterbreitet an der konstituierenden Sitzung je einen Vorschlag für die
-Zuteilung des Vorsitzes an die hauptamtlichen Richter und für die
-Zuteilung der nebenamtlichen Richter an die Abteilungen und Kammern;
-b) bestimmt den Turnus für das Präsidium des Gesamtgerichtes und regelt
-die Stellvertretung im Vorsitz;
-c) wählt und vereidigt die Gerichtsschreiber sowie die Auditoren und regelt
-deren Einsatz;
-d) wählt den Gesamtgerichtsschreiber;
-e) wählt das Kanzleipersonal;
-f) regelt den Beizug von ausserordentlichen Gerichtsschreibern;
-g) erstattet dem Verwaltungsgericht Bericht über die Tätigkeit der
-Verwaltungsrekurskommission;
-h) unterbreitet Anträge zum Voranschlag;
-i) verwaltet die zur Verfügung stehenden Kredite und entscheidet über
-Erlassgesuche.
-Abteilungspräsident
-Art. 18.52
-1
-Der Abteilungspräsident:
-a) führt die Geschäfte der Abteilung oder der Kammer;
-b) erlässt Präsidialentscheide und -verfügungen 53;
-c) bestimmt die Besetzung der Abteilung oder der Kammer;
-d) bezeichnet die amtlich zu veröffentlichenden Entscheide. 54
-e) beurteilt als Einzelrichter Zwangsmassnahmen im Ausländerrecht 55
-Präsident des Gesamtgerichtes
+Zuständigkeit
+a) Erste Kammer
 Art. 19.
 1
-Ein Abteilungspräsident amtet turnusgemäss für eine Amtsdauer von zwei
-Jahren als Präsident des Gesamtgerichtes.
+Die erste Kammer beurteilt Streitigkeiten betreffend Schätzungen im
+landwirtschaftlichen Bereich sowie in Landwirtschaft und Jagd.
 2
-Der Präsident des Gesamtgerichtes:
-a) führt den Vorsitz im Verwaltungsausschuss;
-b) vertritt das Gericht nach aussen;
-c) beaufsichtigt das Personal;
-d) erledigt die Geschäfte, die nicht dem Gesamtgericht oder dem
-Verwaltungsausschuss vorbehalten sind.
-Gerichtsschreiber
+Sie entscheidet über Rekurse und Beschwerden gegen:
+a) Verfügungen und Einspracheentscheide der für den Vollzug des
+Bundesgesetzes über die landwirtschaftliche Pacht vom 4. Oktober 1985
+zuständigen Behörde;
+b) Verfügungen nach Art. 80 und 86 des Bundesgesetzes über das bäuerliche
+Bodenrecht vom 4. Oktober 1991;
+c) Verfügungen der für den Vollzug der Vorschriften über
+Investitionskredite, Strukturverbesserungen und Betriebshilfe in der
+Landwirtschaft zuständigen Stellen;
+d) Verfügungen des Amtes für Gesundheits- und Verbraucherschutz
+betreffend Entschädigungen für ungeniessbares Fleisch nach Art. 17
+Bst. b des Veterinärgesetzes vom 15. Juni 1971 und Art. 81bis der
+eidgenössischen Tierseuchenverordnung vom 27. Juni 1995;
+e) Einspracheentscheide des kantonalen Steueramtes betreffend besondere
+Verfügungen über Grundstückwerte nach Art. 178bis Abs. 1 des
+Steuergesetzes vom 9. April 1998, soweit es sich um Grundstücke nach
+Art. 58 des Steuergesetzes vom 9. April 1998 handelt;
+f) Entscheide des Gemeinderates betreffend Ermittlung landwirtschaftlich
+genutzter Flächen;
+g) Einspracheentscheide der Meliorationskommission nach Art. 47 Abs. 1
+des Meliorationsgesetzes vom 31. März 1977;
+h) Verfügungen und Entscheide der Schätzungskommission nach dem Gesetz
+über die Melioration der Rheinebene und die Errichtung eines
+Arbeitsbeschaffungskontos vom 21. Dezember 1941;
+i) Entscheide des Wildschadenschätzers.
+b) Zweite Kammer
 Art. 20.
 1
-Der Gerichtsschreiber erfüllt die ihm vom Gerichtsgesetz 56 übertragenen
-Aufgaben57.
-2
-Er wird von den Abteilungspräsidenten zur Mitarbeit beigezogen.
-Gesamtgerichtsschreiber
+Die zweite Kammer beurteilt Streitigkeiten betreffend Schätzungen im
+nichtlandwirtschaftlichen Bereich.
+2 Sie entscheidet über Rekurse gegen:
+a) Einspracheentscheide des kantonalen Steueramtes betreffend besondere
+Verfügungen über Grundstückwerte nach Art. 178bis Abs. 1 des
+Steuergesetzes vom 9. April 1998, soweit es sich nicht um Grundstücke
+nach Art. 58 des Steuergesetzes vom 9. April 1998 handelt;
+b) Verfügungen und Entscheide der Schätzungskommission bei
+Landumlegung und Grenzbereinigung nach Art. 116 Abs. 3 Bst. b und
+Art. 122 Abs. 2 des Baugesetzes vom 6. Juni 1972.
+c) Dritte Kammer
 Art. 21.
 1
-Der Gesamtgerichtsschreiber:
-a) leitet die Gerichtskanzlei;
-b) ist für das Rechnungswesen verantwortlich;
-c) hat im Verwaltungsausschuss beratende Stimme und führt das Protokoll;
-d)58 vollzieht die ihm vom Verwaltungsausschuss übertragenen Aufgaben.
-Aufhebung bisherigen Rechts
+Die dritte Kammer beurteilt Streitigkeiten betreffend Schätzungen nach dem
+Strassengesetz vom 12. Juni 1988 und nach dem Wasserbaugesetz vom
+17. Mai 2009.
+2 Sie entscheidet über Rekurse gegen:
+a) Entscheide der zuständigen Gemeindebehörde oder der
+Schätzungskommission im Kostenverlegungsverfahren nach
+Strassengesetz vom 12. Juni 1988;
+b) Verfügungen und Entscheide der zuständigen Stelle der Gemeinde oder
+des Kantons oder der Schätzungskommission im
+Kostenverlegungsverfahren nach Wasserbaugesetz vom 17. Mai 2009.
+c) Abteilung III
+
+Zusammensetzung
 Art. 22.
 1
-Die Verordnung über Organisation und Geschäftsgang der
-Verwaltungsrekurskommission vom 6. Juni 196659 wird aufgehoben.
-Art. 23. 60
-
+Die Abteilung III setzt sich zusammen aus:
+a) einer hauptamtlichen Richterin oder einem hauptamtlichen Richter;
+b) zwei nebenamtlichen Richterinnen oder Richtern.
+Zuständigkeit
+Art. 23.
 1
+Die Abteilung III beurteilt Streitigkeiten betreffend Arbeitnehmerschutz,
+Berufsbildung und Sozialhilfe.
+2
+Sie entscheidet über Rekurse gegen:
 
-Vollzugsbeginn
+a) Verfügungen der zum Vollzug des eidgenössischen Arbeitsgesetzes vom
+13. März 1964 zuständigen Stellen betreffend die Anwendbarkeit des
+Gesetzes, die Arbeits- und Ruhezeit, den Sonderschutz der jugendlichen
+und weiblichen Arbeitnehmer und die Betriebsordnung;
+b) Verfügungen der zum Vollzug des eidgenössischen Heimarbeitsgesetzes
+vom 20. März 1981 zuständigen Stelle;
+c) Verfügungen des Amtes für Berufsbildung gegenüber Lehrbetrieben und
+Lehrlingen;
+d) Verfügungen auf Rückerstattung von finanzieller Sozialhilfe.
+d) Abteilung IV
+
+Zusammensetzung
 Art. 24.
-1 Diese Verordnung wird ab 1. Juli 1987 angewendet.
+1 Die Abteilung IV setzt sich zusammen aus:
+a) einer hauptamtlichen Richterin oder einem hauptamtlichen Richter;
+b) zwei nebenamtlichen Richterinnen oder Richtern.
+Zuständigkeit
+Art. 25.
+1
+Die Abteilung IV beurteilt Streitigkeiten betreffend Verkehr.
+2
+Sie entscheidet über Rekurse gegen:
+a) Verfügungen der für den Vollzug der Vorschriften der
+Strassenverkehrsgesetzgebung über Fahrzeuge und Fahrzeugführer
+zuständigen Behörden;
+b) Verfügungen der für den Vollzug der Vorschriften der
+Schifffahrtsgesetzgebung über Schiffe und Schiffsführer zuständigen
+Behörden.
+e) Abteilung V
 
-1 nGS 22-52; nGS 26-113. In Vollzug ab 1. Juli 1987. Geändert durch
-Abschnitt II des V. Nachtrags zur V über die Entschädigungen an die
-nebenamtlichen Mitglieder der Verwaltungsrekurskommission, des
-Versicherungsgerichtes und des Verwaltungsgerichtes vom 17. November
-1987, nGS 22-88 (sGS 957.1, aufgehoben); Nachtrag vom 22. November
-1988, nGS 23-89; Art. 4 des RRB über die Zuständigkeit zur Bewilligung der
-vorzeitigen Veräusserung nichtlandwirtschaftlicher Grundstücke vom 10.
-Oktober 1989, nGS 24-67 (sGS 914.201, aufgehoben); II. Nachtrag vom 31.
-Oktober 1995, nGS 30-129; Art. 13 GWV vom 12. März 1996, nGS 31-45
-(sGS 553.11); Art. 66 JV vom 31. Oktober 1995, nGS 31-51 (sGS 853.11);
-Art. 25 VGS vom 5. Dezember 2000, nGS 36-23 (sGS 814.11); III. Nachtrag
-vom 16. Januar 2001, nGS 36-27; IV. Nachtrag vom 10. August 2004, nGS
-39-95; Abschnitt II Ziff. 71 des VI. Nachtrags zum GeschR vom 30. Oktober
-2007, nGS 42-101 (sGS 141.3); Abschnitt II Ziff. 3 des III. Nachtrags zur
-LaV vom 17. August 2010, nGS 45-94 (sGS 610.11).
-2 Fassung gemäss II. Nachtrag.
-3 sGS 941.1.
-4 Fassung gemäss IV. Nachtrag.
-5 Fassung gemäss IV. Nachtrag.
-6 Art. 16 Abs. 1 erster Satz GerG, sGS 941.1.
-7 Art. 314a, 397a bis 397f, 405 a und 406 des Schweizerischen
-Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-8 Art. 16 Abs. 1 zweiter Satz GerG, sGS 941.1.
-9 Art. 28 lit. b GerG, sGS 941.1.
-10 Fassung des zweiten Satzes gemäss II. Nachtrag.
-11 Fassung gemäss IV. Nachtrag.
-12 Fassung gemäss IV. Nachtrag.
-13 Fassung gemäss III. Nachtrag.
-14 sGS 811.1.
-15 Fassung gemäss III. Nachtrag.
-16 Fassung gemäss IV. Nachtrag.
-17 Geändert durch III. Nachtrag LaV, sGS 610.11.
-18 sGS 643.1.
-19 sGS 643.12.
-20 sGS 811.1.
-21 sGS 811.1.
-22 sGS 633.1.
-23 sGS 633.3.
-24 sGS 853.1.
-25 Fassung gemäss III. Nachtrag.
-26 sGS 811.1.
-27 sGS 811.1.
-28 sGS 731.1.
-29 sGS 732.1.
-30 sGS 734.11.
-31 Fassung des Ingresses gemäss II. Nachtrag.
-32 Fassung gemäss II. Nachtrag.
-33 sGS 732.1.
-34 Aufgehoben durch II. Nachtrag.
-35 sGS 734.11.
-36 Fassung gemäss IV. Nachtrag.
-37 SR 822.11.
-38 SR 822.31.
-39 Art. 21 SHG, sGS 381.1.
-40 Fassung gemäss IV. Nachtrag.
-41 Siehe namentlich eidg Strassenverkehrsgesetz vom 19. Dezember 1958,
-SR 741.01.
-42 Siehe namentlich eidg Transportgesetz, SR 742.40; eidgV über die
-Personenbeförderungskonzession, SR 744.11; BG über die Binnenschifffahrt,
-SR 747.201; eidg Binnenschifffahrtsverordnung, SR 747.201.1; BodenseeSchifffahrts-Ordnung, SR 747.223.1; G über die Schifffahrt auf den
-öffentlichen Gewässern, sGS 714.1; Schifffahrtsverordnung, sGS 714.11.
-43 Fassung gemäss III. Nachtrag.
-44 SR 210.
-45 SR 210.
+Zusammensetzung
+Art. 26.
+1
+Die Abteilung V setzt sich zusammen aus:
+a) einer hauptamtlichen Richterin oder einem hauptamtlichen Richter;
+b) 24 bis 30 Fachrichterinnen und Fachrichtern.
+Zuständigkeit
+Art. 27.
+1 Die Abteilung V beurteilt Streitigkeiten betreffend fürsorgerische
+Freiheitsentziehung und vormundschaftliche Massnahmen.
+2
+Sie entscheidet über Anfechtungen:
+a) der fürsorgerischen Freiheitsentziehung nach Art. 314 a, 397 a bis 397 f,
+405 a und 406 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
+1907;
+b) der Bevormundung, Verbeiratung und Verbeiständung von Erwachsenen
+nach Art. 369 bis 372 und 392 bis 395 des Schweizerischen
+Zivilgesetzbuches vom 10. Dezember 1907;
+c) von Entscheiden der vormundschaftlichen Aufsichtsbehörde betreffend die
+Zustimmung zur Sterilisation Entmündigter oder dauernd Urteilsunfähiger
+nach Art. 6 Abs. 2 Bst. b und Art. 7 Abs. 2 Bst. g des eidgenössischen
+Sterilisationsgesetzes vom 17. Dezember 2004.
+f) Abteilung VI
 
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
+Zusammensetzung
+Art. 28.
+1
+Die Abteilung VI setzt sich aus drei hauptamtlichen Richterinnen oder
+Richtern zusammen.
+2 Die nebenamtlichen Richterinnen und Richter sind Ersatzrichterinnen oder
+Ersatzrichter.
+Zuständigkeit
+Art. 29.
+1
+Die Abteilung VI entscheidet über Zwangsmassnahmen in Ausländerrecht.
 
-Eingefügt durch IV. Nachtrag.
-Fassung gemäss IV. Nachtrag.
-Art. 16 Abs. 3 GerG, sGS 941.1.
-Fassung gemäss II. Nachtrag.
-Art. 46 Abs. 2 GerG, sGS 941.1.
-Fassung gemäss III. Nachtrag.
-Fassung gemäss III. Nachtrag.
-Art. 66 GerG, sGS 941.1.
-Art. 63 GerG, sGS 941.1.
-Art. 93bis VRP, sGS 951.1.
-sGS 941.1.
-Art. 67 GerG, sGS 941.1.
-Eingefügt durch II. Nachtrag.
-nGS 20-106 (sGS 955.1).
-Aufgehoben durch II. Nachtrag.
+IV. Schlussbestimmung
+Vollzugsbeginn
+Art. 30.
+1 Dieser Erlass wird ab 1. Januar 2011 angewendet.
+Im Namen des Verwaltungsgerichtes,
+Der Präsident:
+
+Ulrich Cavelti
+Der Gerichtsschreiber:
+Thomas Vögeli
+
+1 Im Amtsblatt veröffentlicht am 20. Dezember 2010, ABl 2010, 3958 ff.; in
+Vollzug ab 1. Januar2011.
+2 sGS 941.1.
