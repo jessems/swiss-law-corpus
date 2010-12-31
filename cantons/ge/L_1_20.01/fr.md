@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/173847/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173849/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -264,63 +264,82 @@ Art. 38 Principe
 1 Sont soumis à une autorisation d’exploiter :
 a) les installations de traitement de déchets, y compris les installations mobiles; (20)
 b) les installations de stockage provisoire, de tri, de conditionnement ou de recyclage des déchets, à l’exception des points de récupération communaux;
-les installations de compostage traitant plus de 100 tonnes de déchets organiques par an.
+c) les installations de compostage traitant plus de 100 tonnes de déchets organiques par an.
 d) les composts de jardiniers, paysagistes et pépiniéristes dont le volume d’activité par entreprise excède un ou plusieurs andains d’une surface totale de 30 m 2 au sol. (12)
 2 Les dispositions fédérales relatives aux autorisations concernant les décharges contrôlées sont réservées. Les décharges contrôlées pour matériaux inertes sont en outre soumises à
 la loi sur les gravières et exploitations assimilées, du 28 octobre 1999, et son règlement d’application, du 19 avril 2000.(2)
 Art. 39 Demande préalable d’exploiter
-1 La demande préalable d’exploiter mentionnée à l’article 19, alinéa 2, de la loi doit être adressée au département, en 5 exemplaires, sur formule officielle et doit contenir les éléments
-suivants :
+1 La demande préalable d'exploiter mentionnée à l'article 19, alinéa 2, de la loi est communiquée à l'autorité compétente sur formule officielle, en 5 exemplaires (3 sur support papier et
+2 sur support informatique) et doit contenir les éléments suivants :(24)
 a) le plan de situation de l’installation projetée;
 b) la justification du projet, en particulier les besoins en capacité d’élimination et sa conformité au plan cantonal de gestion des déchets;
 c) la description technique du fonctionnement de l’installation et des principales mesures à prendre pour éviter toute atteinte à l’environnement;
 d) la justification sur les tonnages, les provenances et les compositions des déchets et sur les filières d’élimination des sous-produits.
-2 Le délai de réponse est de 40 jours à compter la date d’enregistrement de la demande. (17)
-Art. 40 Requête en autorisation d’exploiter
-La requête en autorisation d’exploiter mentionnée à l’article 20 de la loi doit être communiquée, en 5 exemplaires, sur formule officielle et doit contenir les documents suivants,
-également en 5 exemplaires :
-a) le plan de situation de l’installation;
-b) l’extrait du plan du registre foncier authentifié par son numéro d’enregistrement dans le journal du service de la mensuration officielle (19) ou certifié conforme par un ingénieur
-géomètre officiel. Dans ce plan doivent être précisés notamment l’aire de l’installation, les limites de propriété, l’aménagement des accès, le sens de circulation prévu, les
-emplacements de stationnement, les raccordements à la voie publique, les raccords aux canalisations d’évacuation des eaux, les bâtiments et les constructions existantes;
-c) la justification du projet, en particulier les besoins en capacité d’élimination et sa conformité au plan cantonal de gestion des déchets;
-d) la description technique sur le fonctionnement de l’installation, y compris :
+2 Le délai de réponse est de 30 jours à compter de la date d'enregistrement de la demande. (24)
+Art. 40(24) Requête en autorisation d’exploiter
+1 La requête en autorisation d'exploiter mentionnée à l'article 20 de la loi est communiquée à l'autorité compétente sur formule officielle, en 5 exemplaires (3 sur support papier et 2 sur
+support informatique).
+2 La requête en autorisation d'exploiter contient les documents suivants :
+a) le plan de situation de l'installation;
+b) l'extrait du plan du registre foncier authentifié par son numéro d'enregistrement dans le journal du service de la mensuration officielle ou certifié conforme par un ingénieur
+géomètre officiel. Dans ce plan doivent être précisés notamment l'aire de l'installation, les limites de propriété, l'aménagement des accès, le sens de circulation prévu, les
+emplacements de stationnement, les raccordements à la voie publique, les raccords aux canalisations d'évacuation des eaux, les bâtiments et les constructions existantes;
+c) la justification du projet, en particulier les besoins en capacité d'élimination et sa conformité au plan cantonal de gestion des déchets;
+d) la description technique du fonctionnement de l'installation, y compris :
 1° les types et les quantités des déchets collectés ou traités, leur composition, leur provenance et leur destination,
 2° la quantité et la composition des substances utilisées dans le traitement,
 3° les procédés utilisés pour la collecte ou le traitement,
 4° le bilan énergétique et les bilans de matières,
-5° les mesures prévues contre la pollution sonore, de l’air, de l’eau et du sol,
-6° la destination et l’élimination des sous-produits;
-e) une étude d’impact sur l’environnement si l’installation traite plus de 1 000 tonnes de déchets par année;
-f) la garantie financière pour l’assainissement du site;
-g) une assurance responsabilité civile couvrant les risques liés à l’exploitation;
-h) un règlement d’exploitation concernant le cahier des charges du personnel ainsi que sa formation;
-i) toutes les autres informations exigées par l’ordonnance fédérale sur le traitement des déchets, notamment à l’article 19;
-j) toutes les autres informations exigées par l'ordonnance sur les mouvements de déchets, du 22 juin 2005, notamment l'article 9. (17)
+5° les mesures prévues contre la pollution sonore, de l'air, de l'eau et du sol,
+6° la destination et l'élimination des sous-produits;
+e) une étude d'impact sur l'environnement si l'installation dépasse les seuils prévus dans l'ordonnance relative à l'étude de l'impact sur l'environnement, du 19 octobre 1988;
+f) une garantie financière pour l'assainissement du site;
+g) une assurance responsabilité civile couvrant les risques liés à l'exploitation;
+h) un règlement d'exploitation décrivant notamment l'organisation de l'installation, le cahier des charges du personnel et sa formation, le fonctionnement du site ainsi que les
+entretiens et contrôles de l'installation;
+i) toutes les autres informations exigées par l'ordonnance sur le traitement des déchets, du 10 décembre 1990, notamment à l'article 19;
+j) toutes les autres informations exigées par l'ordonnance sur les mouvements de déchets, du 22 juin 2005, notamment à l'article 9.
+3 Dans le but d'accélérer l'instruction d'une demande impliquant l'obtention de nombreux préavis, le département peut exiger la fourniture d'exemplaires supplémentaires du dossier, sur
+support papier et/ou sur support informatique.
+4 Le délai de réponse est de 60 jours à compter de l'enregistrement de la requête. Selon la complexité du dossier, le département peut prolonger ce délai et en fixer l'échéance. Le
+requérant en est avisé par écrit.
+5 Le département peut demander des informations supplémentaires. Le délai de réponse par l'autorité est alors suspendu jusqu'à réception des documents ou informations requis.
+6 Lorsque les documents ou informations requis ne sont pas parvenus au département dans un délai d'un an après avoir été demandés, la requête est considérée comme retirée,
+l'émolument d'enregistrement restant acquis à l'Etat.
+7 Le département peut accepter une requête en autorisation d'exploiter simplifiée lorsque le dossier est simple et ne nécessite pas la consultation de nombreux services.
 Art. 41 Autorités compétentes
 1 Lorsqu’une installation doit faire l’objet d’une demande d’autorisation de construire, au sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, la requête en
 autorisation d’exploiter est adressée au département chargé de l’application de la loi sur les constructions et les installations diverses.
 2 Dans tous les autres cas, la requête en autorisation d’exploiter est adressée au département.
 3 L’autorisation globale de construire et d’exploiter est délivrée par le département.
 Art. 42 Enregistrement des demandes
-1 Les demandes ne sont valablement déposées et, partant, l’autorité saisie que si les prescriptions concernant les documents et pièces à joindre ont été respectées et si l’émolument
+Les demandes ne sont valablement déposées et, partant, l’autorité saisie que si les prescriptions concernant les documents et pièces à joindre ont été respectées et si l’émolument
 d’enregistrement a été acquitté. Les dossiers incomplets sont retournés pour complément; ils ne sont pas enregistrés.
-2 Les délais d’examen ne courent que du jour de l’enregistrement.
-3 L’autorité compétente peut demander des informations supplémentaires ou accepter une demande simplifiée pour certains cas. Le délai d’examen par l’autorité est suspendu jusqu’à
-réception des documents ou informations requis.
 Art. 43 Décision
 1 Le département décide de l’octroi ou du rejet de l’autorisation.
 2 Si l’autorisation est refusée, le département notifie au requérant une décision dûment motivée.
 3 Il peut assortir l'autorisation d'exploiter de charges et conditions relatives à l'exploitation de l'installation. L'autorisation est délivrée pour une durée maximale de cinq ans. Elle peut être
 renouvelée.(10)
+Renouvellement
+
+4 En cas de dépôt valable respectant le délai fixé par l’autorisation d’exploiter :
+a) d’une requête en renouvellement d’une autorisation d’exploiter qui arrive à échéance;
+b) d’une requête en octroi d’une nouvelle autorisation lorsque le requérant est déjà au bénéfice d’une autorisation d’exploiter qui arrive à échéance,
+si l’instruction de la requête n’est pas terminée à dites échéances, l’ancienne autorisation demeure valable pendant une durée maximale de 3 mois après ces termes. L’autorité
+compétente peut décider, sur requête, de prolonger ce délai.(24)
 Art. 43A(8) Retrait de l'autorisation d'exploiter une installation concernée par une zone d'apport
 1 L’autorisation d’exploiter une installation concernée par une zone d’apport est retirée si l’installation n’est pas exploitée dans un délai de deux ans dès l’octroi définitif de l’autorisation.
 2 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa précédent, le département peut prolonger la validité de l’autorisation d’exploiter d’une
 année. Sous réserves de circonstances exceptionnelles, la prolongation ne peut être accordée qu’une seule fois.
 3 Si les agents chargés de l’application de la loi et du présent règlement constatent qu’une installation concernée par une zone d’apport n’est plus exploitée, l’autorisation est retirée.
-Art. 44(8) Publications
-Les requêtes en autorisation d’exploiter, les autorisations d’exploiter, les autorisations globales de construire et d’exploiter, les prolongations de la validité de l’autorisation d’exploiter
-pour les installations concernées par une zone d’apport et les transferts d’autorisation d’exploiter sont publiés une fois dans la Feuille d’avis officielle.
+Art. 44(24) Publications
+Font l'objet d'une unique publication dans la Feuille d'avis officielle :
+a) les requêtes en autorisation d'exploiter;
+
+b) les autorisations d'exploiter et les autorisations globales de construire et d'exploiter;
+c) les modifications d'autorisations d'exploiter;
+d) les prolongations de la validité des autorisations d'exploiter pour les installations concernées par une zone d'apport;
+e) les transferts d'autorisations d'exploiter.
 Art. 45 Consultation
 1 Pendant le délai de 30 jours à compter de la publication dans la Feuille d’avis officielle, le public peut consulter les demandes d’autorisation et les documents au département et lui
 adresser, par écrit, ses observations.
@@ -419,10 +438,16 @@ b) pour l'enregistrement d'une demande définitive
 300 F
 
 c) pour la délivrance de l'autorisation d'exploiter, selon la complexité du dossier
-d) pour le renouvellement de l'autorisation d'exploiter, selon la complexité du dossier
 
 de 1 000 à 12 000 F
+
+d) pour le renouvellement de l'autorisation d'exploiter, selon la complexité du dossier
+
 de 500 à 12 000 F
+
+e) pour la modification d’une autorisation d’exploiter, selon la complexité du dossier
+
+de 50 à 6 000 F (24)
 
 2 Un émolument complémentaire de 200 à 500 F peut être perçu lorsque l'instruction d'une demande entraîne des frais particuliers, tels que visites supplémentaires.
 3 Le montant des émoluments peut être réduit à titre exceptionnel jusqu'à 50% pour les projets d'intérêt général.
@@ -430,7 +455,7 @@ Art. 57 Perception
 Le département notifie un bordereau pour la perception des émoluments administratifs.
 Art. 58(17) Contrôles et expertises
 1 Le contrôle d'une installation d'élimination des déchets au bénéfice d'une autorisation d'exploiter donne lieu, selon la complexité du contrôle, à la perception d'un émolument de 200 à
-5 000 F.
+5 000 F. Le département peut renoncer à la perception d'un tel émolument lors de contrôles de peu d'importance.(24)
 2 Les autres contrôles et expertises exécutés en application de la loi ou du règlement donnent lieu à la perception d'un émolument facturé selon le tarif horaire.
 3 Une expertise technique confiée à des tiers donne lieu à la perception d'un émolument facturé au prix coûtant, toutes taxes comprises.
 Art. 59(17) Travaux d'office
@@ -458,182 +483,174 @@ Le premier mandat des membres de la commission de gestion globale des déchets p
 Art. 64(17) Clause abrogatoire
 Le règlement d’application de la loi sur l’élimination des résidus, du 5 mars 1979, est abrogé.
 
-ANNEXE(20)
-Classification, codification, tarif de traitement et limites de gratuité des installations publiques cantonales
-d’élimination des déchets
+ANNEXE(24)
 La classification, la codification, les taxes perçues et les limites de gratuité sont les suivantes :
 Code
 
 Catégorie
 
 Prix
-F/tonne
-(TVA et redevances
-incluses)
-
 Gratuit
-jusqu'à : kg
+F/tonne jusqu'à :
+(TVA et
+kg
+redevances
+incluses)
 
 a) Usine des Cheneviers
 Déchets urbains communaux
 1
 
-Déchets urbains issus de collectes communales : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant
-d'être déversés directement dans les fosses de stockage »
+Déchets urbains issus de collectes communales : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
+directement dans les fosses de stockage »
 
-261
+262
 
 0
 
 2
 
-Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou
-l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
+Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités
+nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
-311
+312
 
 0
 
 3
 
-Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires :
-« déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de
-stockage »
+Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets dont la plus
+grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
 
-261
-
-0
-
-Déchets de voirie encombrants, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres
-funéraires : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage
-préalable avant leur déversement dans les fosses de stockage »
-
-311
+262
 
 0
 
 4
 
+Déchets de voirie encombrants, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets dont
+l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de
+stockage »
+
+312
+
+0
+
 Déchets agricoles
 5
 
-Déchets non compostables des entreprises agricoles : « déchets dont la plus grande dimension est inférieure à 60 cm, leur
-permettant d'être déversés directement dans les fosses de stockage »
+Déchets non compostables des entreprises agricoles : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
+directement dans les fosses de stockage »
 
-261
+262
 
 0
 
 6
 
-Déchets non compostables encombrants des entreprises agricoles : « déchets dont l'une des dimensions est supérieure à 60 cm,
-ou l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
+Déchets non compostables encombrants des entreprises agricoles : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des
+particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
-406
-
-0
-
-261
+407
 
 0
 
-318
+262
 
 0
 
-406
-
-0
-
-416
+319
 
 0
 
 Déchets urbains industriels
 10
 
-Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
-directement dans les fosses de stockage »
+Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
+fosses de stockage »
 
-10A
-
-Déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant
-l'élimination des sous-produits animaux, du 23 juin 2004, dits déchets OESPA, soit de restes d'aliments provenant de moyens de
-transports opérant au niveau international (restes d'aliments étrangers) « déchets dont la plus grande dimension est inférieure à
-60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
+10A Déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant l'élimination des sousproduits animaux, du 23 juin 2004, dits déchets OESPA, soit de restes d'aliments provenant de moyens de transports opérant au niveau international
+(restes d'aliments étrangers) : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
+fosses de stockage »
 
 11
 
-Déchets industriels encombrants : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités
-nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
+Déchets industriels encombrants : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable
+avant leur déversement dans les fosses de stockage »
 
 12
 
-Déchets industriels confidentiels, c'est-à-dire les déchets devant être, soit broyés dans l'installation prévue à cet effet avant d'être
-incinérés, soit introduits directement dans les fours : « déchets qui, du fait de leur caractère spécial ne peuvent pas être déchargés
-dans les fosses de stockage ou dans les barges »
-Autres déchets industriels
+Déchets industriels confidentiels, c'est-à-dire les déchets devant être, soit broyés dans l'installation prévue à cet effet avant d'être incinérés, soit introduits
+directement dans les fours : « déchets qui, du fait de leur caractère spécial, ne peuvent pas être déchargés dans les fosses de stockage ou dans les
+barges »
 
+407
+
+0
+
+417
+
+0
+
+Autres déchets industriels
 13
 
 Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures intérieures
 
-428
+430
 
 0
 
 15
 
-Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, chargeurs, etc., nécessitant une réduction
-préalable de volume
+Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, chargeurs, etc., nécessitant une réduction préalable de volume
 
-406
+407
 
 0
 
 16
 
-Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux
-(émulsions, crèmes, etc.) et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits
-à éliminer sous contrôle de police, des douanes ou des assurances à l'exception des déchets nécessitant des traitements
-particuliers, conditionnés selon les prescriptions de l'usine des Cheneviers et dont la qualité est jugée suffisante pour être
-déversés directement dans les fosses de stockage
+Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes, etc.)
+et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des douanes
+ou des assurances à l'exception des déchets nécessitant des traitements particuliers, conditionnés selon les prescriptions de l'usine des Cheneviers et
+dont la qualité est jugée suffisante pour être déversés directement dans les fosses de stockage
 
-261
+262
+
+0
+
+407
 
 0
 
 17
 
-Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux
-(émulsions, crèmes, etc.) et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits
-à éliminer sous contrôle de police, des douanes ou des assurances à l'exception des déchets nécessitant des traitements
-particuliers, livrés dans des conditionnements nécessitant des opérations préalables de stockage, de tri et de reconditionnement et
-dont la qualité est jugée suffisante par l'usine des Cheneviers pour être déversés dans les fosses de stockage
-
-406
-
-0
+Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes, etc.)
+et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des douanes
+ou des assurances à l'exception des déchets nécessitant des traitements particuliers, livrés dans des conditionnements nécessitant des opérations
+préalables de stockage, de tri et de reconditionnement et dont la qualité est jugée suffisante par l'usine des Cheneviers pour être déversés dans les
+fosses de stockage
 
 18
 
-Déchets et sous-produits d'installation de traitement des déchets, notamment les déchets de stations d'épuration (à l'exception
-des boues) et des centres de traitement des déchets organiques
+Déchets et sous-produits d'installation de traitement des déchets, notamment les déchets de stations d'épuration (à l'exception des boues) et des centres
+de traitement des déchets organiques
 
-261
+262
 
 0
 
 19
 
-Déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (à l'exception des
-déchets issus des traitements grossiers à l'entrée d'installations)
+Déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (à l'exception des déchets issus des
+traitements grossiers à l'entrée d'installations)
 
-186
+187
 
 0
 
-261
+262
 
 0
 
@@ -641,27 +658,19 @@ déchets issus des traitements grossiers à l'entrée d'installations)
 
 0
 
-186
+187
 
 0
 
-341
+342
 
 0
 
-Déchets de chantier, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de
-cartons et papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être
-déversés directement dans les fosses de stockage »
-
-261
+262
 
 0
 
-Déchets de chantier encombrants, soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de
-bois et de cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des
-particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
-
-406
+407
 
 0
 
@@ -669,40 +678,44 @@ Boues d'épuration
 20
 
 Boues déshydratées des stations d'épuration
-Déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le
-département ou au bénéfice d'une autorisation d'exploiter délivrée par le canton de Vaud et soumis à la zone d'apport de
-l'usine des Cheneviers
+Déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département ou au bénéfice
+d'une autorisation d'exploiter délivrée par le canton de Vaud et soumis à la zone d'apport de l'usine des Cheneviers
 
 30
 
-Déchets de bois usagé mélangés issus du traitement mécanique des déchets (par exemple tri, broyage, compactage,
-granulation), dont la qualité est jugée suffisante par l'usine des Cheneviers, à l'exception des déchets de bois à problème
+Déchets de bois usagé mélangés issus du traitement mécanique des déchets (par exemple tri, broyage, compactage, granulation), dont la qualité est
+jugée suffisante par l'usine des Cheneviers, à l'exception des déchets de bois à problème
 
 40
 
-Déchets industriels banals (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de
-bois et de cartons et papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant
-d'être déversés directement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
+Déchets industriels banals (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
+papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses
+de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
 
 41
 
-Déchets industriels banals encombrants (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière
-plastique, de bois et de cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou
-l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage et dont la qualité est
-jugée suffisante par l'usine des Cheneviers »
+Déchets industriels banals encombrants (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de
+cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage
+préalable avant leur déversement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
 Déchets de chantier
 
 42
 
+Déchets de chantier, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de cartons et papiers souillés
+mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
+
 43
 
-Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels
-plantes ou organismes
+Déchets de chantier encombrants, soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
+papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage préalable avant
+leur déversement dans les fosses de stockage »
+Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels plantes ou organismes
+
 50
 
 Déchets issus de travaux sur des platanes (taille, élagage, abattage, dessouchage)
 
-291
+292
 
 0
 
@@ -731,106 +744,88 @@ Refus de mâchefers
 98
 
 0
-0
 
-Déchets organiques
-100
+100 Déchets ménagers organiques
 
-Déchets ménagers organiques
-
-173
-
-101
-
-Lavures de restaurants méthanisables
-
-173
+174
 
 0
 
-102
+101 Lavures de restaurants méthanisables
 
-Herbes
+174
 
-173
+0
+
+102 Herbes
+
+174
 
 100
 
-104
-
-Branchages
+104 Branchages
 
 110
 
 100
 
-105
+105 Déchets divers compostables
 
-Déchets divers compostables
-
-173
+174
 
 0
 
-106
+106 Déchets agricoles compostables
 
-Déchets agricoles compostables
-
-173
+174
 
 100
 
-107
+107 Déchets de faucardage
 
-Déchets de faucardage
-
-173
+174
 
 100
 
-108
+108 Troncs et souches d'arbres
 
-Troncs et souches d'arbres
-
-217
+218
 
 200
 
-109
+109 Feuilles mortes
 
-Feuilles mortes
-
-173
+174
 
 100
 
-200
-
-Taxe de prise en charge des déchets organiques des professionnels, par transport
+200 Taxe de prise en charge des déchets organiques des professionnels, par transport
 
 21,50
 
-0
+150
 
 nc
-
-Taxe additive pour livraison non conforme
 
 200
 
 0
+
+Déchets organiques
+
+Taxe additive pour livraison non-conforme
 
 Taxes de traitement
 1 Les gratuités mentionnées en regard des codes sont limitées à une seule livraison par jour et par client.
 2 Une taxe d'un minimum de 20 F est perçue pour les déchets agricoles encombrants non compostables, les déchets industriels encombrants et les déchets industriels confidentiels.
 3 La taxe de traitement des déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département (codes 30, 40 et 41) peut être
 diminuée par l'usine des Cheneviers de 80% au maximum pour le code 30 et de 20% au maximum pour les codes 40 et 41, en fonction de critères de qualité et/ou de quantité de
-déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais accordés.(20)
+déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais accordés.
 4 La taxe de traitement des déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (code 19) peut être diminuée par l'usine des
 Cheneviers de 20% au maximum, en fonction de critères de qualité et/ou de quantité de déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais
-accordés.(20)
+accordés.
 5 La taxe de traitement des déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant l'élimination des sous-produits
-animaux, du 23 juin 2004 (code 10A), est majorée de 40 F lors de livraisons effectuées en dehors des heures d'ouverture de l'usine des Cheneviers.(20)
+animaux, du 23 juin 2004 (code 10A), est majorée de 40 F lors de livraisons effectuées en dehors des heures d'ouverture de l'usine des Cheneviers.
 
 RSG
 
@@ -911,10 +906,12 @@ vigueur
 03.06.2009
 10.03.2010
 18.05.2010
+15.12.2010
 
 11.06.2009
 01.06.2010
 18.05.2010
+01.01.2011
 
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
@@ -963,3 +960,6 @@ taxes de traitement/3-4)
 21. n.t. : 15B/3
 22. n.t. : 7/1; a. : 7/2, 7/3, 8/4, 9, 10
 23. n.t. : rectification selon 7C/1, B 2 05 (2/1, 4/3)
+24. n. : 43/4, 56/1e;
+n.t. : 39/1 phr. 1, 39/2, 40, 44, 58/1, annexe;
+a. : 42/2, 42/3
