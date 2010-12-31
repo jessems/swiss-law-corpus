@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.211.1"
 title: "Geschäftsordnung für den Grossen Rat"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/128678/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128681/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22922"
 format: "pdf"
 ---
@@ -341,7 +341,8 @@ Zutritt zum Ratssaal
 
 a
 
-Mitglieder des Grossen Rates und des Regierungsrates;
+Mitglieder des Grossen Rates, des Regierungsrates und der Justizleitung; [Fassung vom 19. 1.
+2009]
 
 b
 
@@ -350,7 +351,8 @@ Funktion erfordert;
 
 c
 
-Personen, die ein Mitglied des Regierungsrates begleiten;
+Personen, die ein Mitglied des Regierungsrates und der Justizleitung begleiten; [Fassung vom 19.
+1. 2009]
 
 d
 
@@ -1502,9 +1504,7 @@ Verfahren
 1 Die Wahlen werden schriftlich und geheim vorgenommen. Die Ratspräsidentin oder der Ratspräsident
 
 nimmt an den Wahlen teil.
-2 Wahlen sind für Vollzeitstellen und Teilzeitstellen sowie für Teilzeitstellen mit unterschiedlichem
-
-Beschäftigungsgrad getrennt durchzuführen. [Fassung vom 6. 6. 2000]
+2 ... [Aufgehoben am 19. 1. 2009]
 3 Die Stimmenzählerinnen oder Stimmenzähler teilen für jeden Wahlgang die Stimmzettel aus und stellen
 
 die Zahl der ausgeteilten Stimmzettel fest. [Die Absätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis 4]
@@ -1516,6 +1516,9 @@ anwendet. [Die Absätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis 4]
 5 Gehen mehr Stimmzettel ein, als ausgeteilt wurden, ist die Wahl ungültig und wird wiederholt. [Die
 
 Absätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis 4]
+6 Die Ratspräsidentin oder der Ratspräsident eröffnet dem Grossen Rat das Ergebnis der Wahl.
+
+[Eingefügt am 19. 1. 2009]
 
 Art. 100... [Aufgehoben am 19 .1. 2009]
 
@@ -1549,8 +1552,8 @@ zu Grossratsbeschlüssen und Fragen. [Fassung vom 19. 1. 2009]
 3 Das Beschlussprotokoll [Fassung vom 9. 2. 2004] ist erst nach der Genehmigung gültig. Vorher sind
 
 Ausfertigungen, Abschriften oder Auszüge unzulässig und entfalten keine rechtsverbindliche Wirkung.
-Art. 104
 
+Art. 104
 Unterzeichnung und Genehmigung
 1 Die protokollführende Person bestätigt auf dem Beschlussprotokoll [Fassung vom 9. 2. 2004] mit ihrer
 
@@ -1606,8 +1609,8 @@ Anhang
 9.5.1989 GO
 GS 1989/188, in Kraft am 1. 6. 1990
 Änderungen
-15.3.1994 GO
 
+15.3.1994 GO
 BAG 94–33, in Kraft am 1. 6. 1994
 II.
 Diese Änderung tritt mit Ausnahme der Änderungen in Artikel 94, 94a, 95, 96, 97 und 98 auf den 1. Juni
@@ -1654,4 +1657,4 @@ BAG 05–138, in Kraft am 1. 6. 2006
 10.4.2008 D
 BAG 08–46, in Kraft am 1. 1. 2009
 19.1.2009 GO
-BAG 09–87, in Kraft am 1. 6. 2010
+BAG 09–87, in Kraft am 1. 6. 2010 bzw. 1. 1. 2011 (Art. 21 und Art. 99)
