@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "1.1101"
 title: "VERFASSUNG des Kantons Uri"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/88522/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/88524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17919"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 1.1101
 VERFASSUNG
 des Kantons Uri
-(vom 28. Oktober 1984 1 ; Stand am 1. Januar 2007)
+(vom 28. Oktober 1984 1 ; Stand am 1. Januar 2011)
 
 Im Namen Gottes!
 Das Volk von Uri, das sich in seiner grossen Mehrheit zum christlichen
@@ -1171,11 +1171,10 @@ a) genehmigt rechtsetzende Konkordate;
 b) genehmigt die Rechenschaftsberichte des Regierungsrates und des
 Obergerichtes;
 c) übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 Bundesverfassung 27 );
-d) verleiht das Kantonsbürgerrecht;
+28
+d)
 e) übt das Begnadigungsrecht aus;
 f) entscheidet Kompetenzkonflikte, soweit dafür nicht das Obergericht zuständig ist;
-g) nimmt von regierungsrätlichen Planungen Kenntnis;
-h) bewilligt Anleihen;
 ___________
 24
 
@@ -1189,10 +1188,15 @@ Fassung gemäss VA vom 2. Dezember 2001, in Kraft gesetzt auf den
 1. September 2003 (AB vom 26. Oktober 2001).
 27
 SR 101
+28
+Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 10. September 2010).
 
 21
 
 1.1101
+g) nimmt von regierungsrätlichen Planungen Kenntnis;
+h) bewilligt Anleihen;
 i) erfüllt weitere Aufgaben, die ihm die Gesetzgebung überträgt.
 2. Unterabschnitt:
 
@@ -1246,10 +1250,10 @@ pflegen;
 d) im Rahmen seiner Zuständigkeit rechtsgeschäftliche und vollziehende
 Konkordate abzuschliessen;
 e) Wahlen zu treffen, soweit diese Befugnisse nicht andern Organen übertragen sind;
-f) im Rahmen der Gesetzgebung Bürger aus dem Urner Landrecht zu entlassen;
 22
 
 1.1101
+f) im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen; 29
 g) dem Landrat regelmässig den Voranschlag, die Staatsrechnung und den
 Rechenschaftsbericht über die Regierungs- und Verwaltungstätigkeit
 vorzulegen;
@@ -1293,6 +1297,11 @@ durch die Mitglieder des Regierungsrates geleitet.
 3 Ausnahmsweise können privatrechtliche Organisationen mit der Erfüllung
 öffentlicher Aufgaben betraut werden, sofern die Mitwirkungsrechte und der
 Rechtsschutz der Bürger sowie die Aufsicht durch den Regierungsrat sichergestellt sind.
+___________
+29
+
+Fassung gemäss VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 10. September 2010).
 
 23
 
@@ -1301,7 +1310,7 @@ Rechtsschutz der Bürger sowie die Aufsicht durch den Regierungsrat sichergestel
 
 Die richterlichen Behörden
 
-Artikel 102 28 Grundsatz
+Artikel 102 30 Grundsatz
 1 Die richterlichen Behörden sind unabhängig und dem Gesetz und Recht
 
 verpflichtet.
@@ -1310,58 +1319,52 @@ verpflichtet.
 dem Landrat regelmässig einen Rechenschaftsbericht über die Rechtspflege im Kanton Uri.
 3 Die Verwaltungsbehörden erfüllen Aufgaben der Rechtsprechung, soweit
 die Gesetzgebung ihnen solche überträgt.
-Artikel 103 29 Organisation, Aufgaben und Verfahren
+Artikel 103 31 Organisation, Aufgaben und Verfahren
 1 Das Gesetz regelt die Organisation und die Zusammensetzung der richter-
 
 lichen Behörden. Es kann für einzelne Gerichte Abteilungen und Kommissionen vorsehen.
-2 Soweit die Gesetzgebung nichts anderes vorsieht, bestimmt die Verordnung die Zuständigkeit der richterlichen Behörden und das Verfahren vor
-diesen. Hiefür erlässt der Landrat namentlich die Zivilprozessordnung 30 , die
-Strafprozessordnung 31 und die Verordnung über die Verwaltungsrechtspflege 32 .
+2 Soweit die Gesetzgebung nichts anderes vorsieht, sind die Zuständigkeiten und Verfahren in einer Verordnung zu regeln. 32
 Artikel 104 33 Zivilgerichtsbarkeit
 1 Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
-a) die Vermittler;
-b) die Landgerichtspräsidenten Uri und Ursern;
+a) die Schlichtungsbehörde;
+b) die Landgerichtspräsidien Uri und Ursern;
 c) die Landgerichte Uri und Ursern;
 d) das Obergericht.
-2 Die Gesetzgebung kann bestimmte Zivilstreitigkeiten besonderen Organen
-zuweisen;
-3 Die Schiedsgerichtsbarkeit in Rechtssachen, über die die Parteien frei
-verfügen können, wird anerkannt. Die Gesetzgebung ordnet den Weiterzug
-von Schiedsurteilen an die Zivilgerichte.
+2 Das Gesetz kann bestimmte Zivilstreitigkeiten besonderen Organen zuweisen.
+
 ___________
-28
+30
 
 Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 16. April 1992).
-29
-Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 16. April 1992).
-30
-RB 9.2211
 31
-RB 3.9222
-32
-RB 2.2345
-33
 Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 16. April 1992).
+32
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+33
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
 
 24
 
 1.1101
 Artikel 105 34 Strafgerichtsbarkeit
-1 Die Strafgerichtsbarkeit wird ausgeübt durch:
+1 Die Strafgerichtsbarkeit wird ausgeübt durch: 35
 
-a) den Staatsanwalt im Strafbefehlsverfahren,
-b) die Landgerichte Uri und Ursern;
-c) das Obergericht.
+a) die Staatsanwaltschaft im Strafbefehlsverfahren;
+b) das Landgerichtsvizepräsidium Uri;
+c) das Landgerichtspräsidium Ursern;
+d) die Landgerichte Uri und Ursern;
+e) das Obergericht.
 2 Organe der Jugendstrafrechtspflege sind:
 a) der Jugendanwalt;
 b) das Jugendgericht;
 c) die Jugendgerichtskommission des Obergerichts.
 3 Die Gesetzgebung kann kantonale und gemeindliche Behörden und Verwaltungsstellen ermächtigen, geringfügige Bussen auszufällen. Der Weiterzug an ein Gericht bleibt gewährleistet.
-Artikel 105a 35
+Artikel 105a 36
 
 Verwaltungsgerichtsbarkeit
 
@@ -1383,30 +1386,33 @@ Selbständigkeit
 1 Im Rahmen der Verfassung und der Gesetzgebung sind die Gemeinden
 
 befugt, sich selbst zu organisieren, ihre Behörden und Angestellten zu wählen, ihre Aufgaben nach eigenem Ermessen zu erfüllen und ihre öffentlichen
-Sachen selbständig zu verwalten. 36
+Sachen selbständig zu verwalten. 37
 2 Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
-Artikel 107
-
-Aufgaben
-
-1 Die Einwohnergemeinden erfüllen alle Aufgaben von lokaler Bedeutung,
-
-soweit diese nicht in die Zuständigkeit anderer öffentlichrechtlicher Körper___________
+___________
 34
 
 Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 16. April 1992).
 35
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+36
 Eingefügt durch VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 16. April 1992).
-36
+37
 Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001
 (AB vom 14. April 2000).
 
 25
 
 1.1101
-schaften und Anstalten fallen. Sie erfüllen zudem die ihnen vom Kanton
+Artikel 107
+
+Aufgaben
+
+1 Die Einwohnergemeinden erfüllen alle Aufgaben von lokaler Bedeutung,
+
+soweit diese nicht in die Zuständigkeit anderer öffentlichrechtlicher Körperschaften und Anstalten fallen. Sie erfüllen zudem die ihnen vom Kanton
 übertragenen Aufgaben.
 2 Die Kirchgemeinden erfüllen die kirchlichen Aufgaben einer Gemeinde,
 wie sie sich aus der Verfassung und dem Organisationsstatut ergeben.
@@ -1430,7 +1436,7 @@ Organisation
 Stimmberechtigten an.
 Einwohnergemeinde hat einen Gemeinderat, jede Kirchgemeinde
 einen Kirchenrat und jede Ortsbürgergemeinde einen Ortsbürgerrat zu wählen. Für besondere Aufgaben können weitere Behörden, insbesondere ein
-Schulrat und ein Sozialrat 37 , gewählt werden.
+Schulrat und ein Sozialrat 38 , gewählt werden.
 3 Die Organisation der Korporationsbürgergemeinden richtet sich nach dem
 Recht der Korporationen.
 2 Jede
@@ -1440,6 +1446,16 @@ Artikel 109
 Zuständigkeit
 
 Soweit weder die Verfassung noch die Gesetzgebung etwas anderes bestimmt, ist der Gemeinderat beziehungsweise der Kirchenrat oder der Ortsbürgerrat zuständig, für die Gemeinde zu handeln.
+
+___________
+38
+
+Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
+(AB vom 22. August 1997).
+
+26
+
+1.1101
 2. Unterabschnitt:
 Artikel 110
 
@@ -1450,19 +1466,10 @@ Gemeindeversammlung
 1 Die Einwohnergemeindeversammlung ist zuständig:
 
 a) Rechtsvorschriften zu beschliessen;
-___________
-37
-
-Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
-(AB vom 22. August 1997).
-
-26
-
-1.1101
 b) den Voranschlag und die Rechnung der Gemeinde zu verabschieden;
 c) die Abgaben der Gemeinde festzulegen;
-d) das Gemeindebürgerrecht zu erteilen;
-e) die Landräte, den Gemeinderat, den Schulrat und den Sozialrat 38 und,
+d) 39
+e) die Landräte, den Gemeinderat, den Schulrat und den Sozialrat 40 und,
 sofern keine Kirchgemeinde besteht, den Ortspfarrer zu wählen;
 f) Ausscheidungsdekrete zu beschliessen;
 g) Verträge über die Aufgabenteilung und die Vermögensausscheidung
@@ -1477,7 +1484,7 @@ Gemeinderat
 1 Der
 
 Gemeinderat besteht aus dem Präsidenten, dem Vizepräsidenten,
-dem Verwalter, der Sozialvorsteherin oder Sozialvorsteher 39 und einem bis
+dem Verwalter, der Sozialvorsteherin oder Sozialvorsteher 41 und einem bis
 drei Mitgliedern.
 2 Er leitet und verwaltet die Gemeinde und vertritt sie nach aussen.
 3 Er hat namentlich:
@@ -1487,6 +1494,22 @@ c) die Geschäfte der Gemeindeversammlung vorzubereiten und zu vollziehen;
 d) die Aufträge des Regierungsrates zu erfüllen;
 e) alle Geschäfte zu erledigen und Verfügungen zu treffen, die Sache der
 Gemeinde und die nicht ausdrücklich einer anderen Behörde zugewiesen sind.
+
+___________
+39
+
+Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 10. September 2010).
+40
+Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
+(AB vom 22. August 1997).
+41
+Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
+(AB vom 22. August 1997).
+
+27
+
+1.1101
 Artikel 112
 
 Schulrat
@@ -1500,32 +1523,20 @@ a) das Schulwesen in der Gemeinde zu leiten;
 b) die Aufträge der Gemeindeversammlung und der kantonalen Behörden
 im Schulwesen zu vollziehen;
 c) die Lehrer zu wählen und zu beaufsichtigen;
-___________
-38
-
-Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
-(AB vom 22. August 1997).
-39
-Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
-(AB vom 22. August 1997).
-
-27
-
-1.1101
 d) die Geschäfte der Gemeindeversammlung über das Schulwesen vorzubereiten.
 Artikel 113
 
-Sozialrat 40
+Sozialrat 42
 
-1 Der Sozialrat 41 besteht aus dem Präsidenten, dem Vizepräsidenten, dem
+1 Der Sozialrat 43 besteht aus dem Präsidenten, dem Vizepräsidenten, dem
 
 Verwalter und zwei bis vier Mitgliedern.
 2 Er hat namentlich:
 
-a) die Sozialhilfe 42 in der Gemeinde zu leiten;
-b) die Gemeindebeschlüsse und Aufträge des Regierungsrates in der Sozialhilfe 43 zu vollziehen;
-c) das Vermögen, das der Sozialhilfe 44 gewidmet ist, zu verwalten;
-d) die Geschäfte der Gemeindeversammlung über die Sozialhilfe 45 vorzubereiten.
+a) die Sozialhilfe 44 in der Gemeinde zu leiten;
+b) die Gemeindebeschlüsse und Aufträge des Regierungsrates in der Sozialhilfe 45 zu vollziehen;
+c) das Vermögen, das der Sozialhilfe 46 gewidmet ist, zu verwalten;
+d) die Geschäfte der Gemeindeversammlung über die Sozialhilfe 47 vorzubereiten.
 3. Unterabschnitt:
 Artikel 114
 
@@ -1537,24 +1548,9 @@ Gemeindeversammlung
 
 wohnergemeindeversammlung, jedoch beschränkt auf kirchliche Angelegenheiten.
 2 Sie wählt den Kirchenrat und den Ortspfarrer.
-Artikel 115
-
-Kirchenrat
-
-1 Der Kirchenrat besteht aus dem Präsidenten, dem Vizepräsidenten, dem
-
-Verwalter und mindestens zwei Mitgliedern.
-2 Er erfüllt die ihm durch das Organisationsstatut zugewiesenen Aufgaben.
-
 ___________
-40
-
-Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
-(AB vom 22. August 1997).
-41
-Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
-(AB vom 22. August 1997).
 42
+
 Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
 (AB vom 22. August 1997).
 43
@@ -1566,10 +1562,25 @@ Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 19
 45
 Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
 (AB vom 22. August 1997).
+46
+Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
+(AB vom 22. August 1997).
+47
+Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
+(AB vom 22. August 1997).
 
 28
 
 1.1101
+Artikel 115
+
+Kirchenrat
+
+1 Der Kirchenrat besteht aus dem Präsidenten, dem Vizepräsidenten, dem
+
+Verwalter und mindestens zwei Mitgliedern.
+2 Er erfüllt die ihm durch das Organisationsstatut zugewiesenen Aufgaben.
+
 4. Unterabschnitt:
 Artikel 116
 
@@ -1622,6 +1633,9 @@ durch Volksinitiative der obligatorischen Volksabstimmung unterbreitet.
 Übergangsbestimmung
 Der Regierungsrat kann Volksinitiativen, die zur Zeit des Inkrafttretens dieser Verfassung hängig sind, redaktionell dem Text der neuen Verfassung anpassen.
 
+29
+
+1.1101
 Artikel 121
 
 Totalrevision
@@ -1629,10 +1643,6 @@ Totalrevision
 1 Der Landrat oder auf Volksinitiative hin das Volk können die Totalrevision
 
 der Kantonsverfassung beschliessen.
-
-29
-
-1.1101
 2 Die Totalrevision wird von einem Verfassungsrat vorgenommen, der vom
 
 Volk nach den Bestimmungen über die Landratswahlen gewählt wird. Mitglieder des Landrates und des Regierungsrates sind wählbar.
@@ -1646,12 +1656,12 @@ Artikel 122
 
 Aufhebung bisherigen Rechts
 
-Die Verfassung des Kantons Uri vom 6. Mai 1888 46 wird aufgehoben.
+Die Verfassung des Kantons Uri vom 6. Mai 1888 48 wird aufgehoben.
 Artikel 123
 
 Inkrafttreten
 
-Diese Verfassung tritt am 1. Januar 1985 in Kraft. Sie unterliegt der Gewährleistung durch die Bundesversammlung 47 .
+Diese Verfassung tritt am 1. Januar 1985 in Kraft. Sie unterliegt der Gewährleistung durch die Bundesversammlung 49 .
 Artikel 124
 
 Weitergeltung bisherigen Rechts
@@ -1677,8 +1687,8 @@ laufenden Amtsdauer, längstens bis zum 31. Dezember 1988, im Amt.
 stützen können, werden auf das Ende der laufenden Amtsdauer aufgelöst.
 
 ___________
-46
-47
+48
+49
 
 RB 1.1101
 Von der Bundesversammlung gewährleistet am 3. Oktober 1985.
