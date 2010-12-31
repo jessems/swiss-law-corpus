@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371"
 title: "Ordonnance du 12 avril 1995 sur la compensation des risques dans l'assurance-maladie (OCoR)"
 short: "OCoR"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,13 @@ dans l’assurance-maladie (OCoR1)
 
 832.112.1
 
-du 12 avril 1995 (Etat le 1er janvier 2010)
+du 12 avril 1995 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
-vu les art. 18 et 105 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie2
-(loi),
+vu les art. 18 et 105 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie
+(loi)2,
+vu la disposition transitoire de la modification du 21 décembre 2007 de la loi
+fédérale sur l’assurance-maladie (compensation des risques) (ch. II/1)3,4
 arrête:
 Art. 1
 
@@ -60,17 +62,17 @@ b.
 les coûts moyens par assuré de chaque groupe de risques réparti par sexe
 (moyenne du groupe).
 
-2 Sont déterminants pour le calcul des coûts moyens les coûts pris en charge pour
-
-tous les assurés d’un canton dans le cadre de l’assurance obligatoire des soins,
-déduction faite des participations aux coûts.
-
 RO 1995 1371
 1
 Abréviation introduite par le ch. I de l’O du 15 juin 1998, en vigueur depuis le
 1er janv. 1999 (RO 1998 1841).
 2
 RS 832.10
+3
+RO 2009 4755
+4
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6163).
 
 1
 
@@ -78,10 +80,14 @@ RS 832.10
 
 Assurance-maladie
 
+2 Sont déterminants pour le calcul des coûts moyens les coûts pris en charge pour
+
+tous les assurés d’un canton dans le cadre de l’assurance obligatoire des soins,
+déduction faite des participations aux coûts.
 3 Lorsque, dans un canton, apparaissent des écarts importants de l’évolution des
 
 coûts moyens, en raison de faibles effectifs d’assurés ou de certains cas de maladie
-onéreux, l’Office fédéral de la santé publique (OFSP)3, à la demande de l’organe
+onéreux, l’Office fédéral de la santé publique (OFSP)5, à la demande de l’organe
 chargé de gérer la compensation des risques (art. 7), fixe les coûts moyens pris en
 compte pour la compensation des risques d’après des principes actuariels.
 Art. 4
@@ -96,11 +102,11 @@ leurs mois d’assurance.
 liers) sont attribués au canton dans lequel ils exercent leur activité lucrative. Les
 membres de leur famille qui n’exercent pas d’activité lucrative sont attribués au
 même canton. Les assurés visés aux art. 4 et 5 de l’ordonnance du 27 juin 1995 sur
-l’assurance-maladie (OAMal)4 sont attribués au canton dans lequel ils avaient leur
+l’assurance-maladie (OAMal)6 sont attribués au canton dans lequel ils avaient leur
 dernière résidence ou dans lequel l’assureur a son siège. Les assurés qui sont soumis
 à l’assurance-maladie suisse en vertu de l’Accord du 30 novembre 1979 concernant
-la sécurité sociale des bateliers rhénans5 sont attribués au canton dans lequel
-l’assureur a son siège.6
+la sécurité sociale des bateliers rhénans7 sont attribués au canton dans lequel
+l’assureur a son siège.8
 2bis Ne sont pas pris en considération dans les effectifs visés à l’al. 1:
 
 a.
@@ -108,19 +114,19 @@ a.
 les personnes résidant à l’étranger et assurées sur une base contractuelle
 conformément aux art. 7a et 132, al. 3, OAMal;
 
-b.7 les assurés visés à l’art. 1, al. 2, let. d et e, OAMal, exception faite des frontaliers exerçant une activité lucrative en Suisse et des membres de leur
+b.9 les assurés visés à l’art. 1, al. 2, let. d et e, OAMal, exception faite des frontaliers exerçant une activité lucrative en Suisse et des membres de leur
 famille;
-c.8 les requérants d’asile, les personnes admises à titre provisoire et les personnes à protéger sans autorisation de séjour qui résident en Suisse et qui bénéficient de l’aide sociale.9
+c.10 les requérants d’asile, les personnes admises à titre provisoire et les personnes à protéger sans autorisation de séjour qui résident en Suisse et qui bénéficient de l’aide sociale.11
 
-3
-
-4
 5
+
 6
 7
 8
-
 9
+10
+
+11
 
 2
 
@@ -148,7 +154,7 @@ Compensation des risques
 moment où ils commencent à pratiquer l’assurance obligatoire des soins, tant que les
 données prévues aux al. 1 et 2 ne sont pas connues. Les assureurs qui changent de
 forme juridique ne sont pas considérés comme de nouveaux assureurs dans le cadre
-de la compensation des risques.10
+de la compensation des risques.12
 Art. 5
 
 Compensation des risques
@@ -163,7 +169,7 @@ moyenne du groupe et la moyenne générale.
 moyens déterminés d’après l’art. 3 et répartis par sexe se situent au-dessus de la
 moyenne générale, une contribution de compensation qui correspond à la différence
 entre la moyenne du groupe et la moyenne générale.
-Art. 611
+Art. 613
 
 Calcul des redevances de risque et des contributions
 de compensation
@@ -186,22 +192,21 @@ vement au cours de l’année qui suit l’année de compensation.
 
 sociale a été retirée au cours de l’année précédant l’année de compensation ne sont
 pas prises en compte dans le calcul provisoire de la compensation. Font exception
-les données des caisses qui ont été dissoutes et dont la fortune et l’effectif des assurés ont été transférés par contrat à un autre assureur selon l’art. 11 de la loi.12
+les données des caisses qui ont été dissoutes et dont la fortune et l’effectif des assurés ont été transférés par contrat à un autre assureur selon l’art. 11 de la loi.14
 
-10
-11
 12
+13
+14
 
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5079).
 Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
 (RO 1998 1841).
-Introduit par le ch. I de l’O du 3 déc. 2004 (RO 2004 5079). Voir aussi la disp. fin. de
-cette modification à la fin du présent texte.
+Introduit par le ch. I de l’O du 3 déc. 2004 (RO 2004 5079).
 
 3
 
 832.112.1
-Art. 6a13
+Art. 6a15
 
 Assurance-maladie
 
@@ -249,27 +254,44 @@ scientifique. Doivent notamment être étudiés les effets de la compensation de
 de changer d’assureur. L’OFSP fixe les modalités techniques de l’étude. Il peut
 recourir à un institut scientifique pour les travaux de recherche et l’évaluation des
 résultats de l’étude.
-Art. 914
+Art. 916
 
 Frais d’administration
 
-Les assureurs supportent les frais d’administration liés à la compensation des risques
-proportionnellement au nombre de leurs affiliés à l’assurance obligatoire des soins.
+1 Les
 
-13
-14
+assureurs supportent les frais d’administration liés à la compensation des
+risques proportionnellement au nombre de leurs affiliés à l’assurance obligatoire des
+soins.
+
+2 Sont notamment réputés frais d’administration liés à la compensation des risques:
+
+a.
+
+15
+16
 
 4
 
+les frais d’administration incombant à l’institution commune pour l’exécution de la compensation des risques;
 Introduit par le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
 (RO 1998 1841).
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5079).
 
 Compensation des risques
 
-Art. 1015
-
 832.112.1
+
+b.
+
+les coûts pour la révision des décomptes et du trafic des paiements dans la
+compensation des risques;
+
+c.
+
+les coûts des enquêtes effectuées auprès d’un échantillon d’assureurs conformément à l’art. 11, al. 2. 17
+
+Art. 1018
 
 Remise des données à l’organe d’exécution
 
@@ -285,22 +307,53 @@ l’année de compensation et de celle qui la suit.
 3 Lorsque les assureurs annoncent une erreur dans la remise des données plus de
 
 30 jours après la communication du solde selon l’art. 7, al. 2, l’institution commune
-peut refuser de recalculer la compensation des risques.16
+peut refuser de recalculer la compensation des risques.19
 4 Le recalcul de la compensation des risques est exclu si l’annonce est faite plus de
 
-2 ans après l’expiration du délai prévu à l’al. 3.17
-Art. 1118
+2 ans après l’expiration du délai prévu à l’al. 3.20
+Art. 1121
 
 Contrôle des données
 
 1 Les organes de révision des assureurs remettent à l’institution commune un rapport
 
 sur l’exactitude et l’exhaustivité des données fournies.
-2 L’institution commune vérifie avec son organe de révision l’exactitude et l’ex-
+2 L’institution commune vérifie, avec le concours des organes de révision qu’elle a
 
-haustivité des données fournies selon l’art. 10 au moyen d’enquêtes effectuées
-auprès d’un échantillon d’assureurs.
-Art. 1219
+désignés pour cette tâche, l’exactitude et l’exhaustivité des données fournies selon
+l’art. 10 au moyen d’enquêtes effectuées auprès d’un échantillon d’assureurs. 22
+3 Les assureurs supportent eux-mêmes les coûts que leur occasionnent les enquêtes
+
+auprès d’un échantillon d’assureurs. 23
+
+17
+18
+19
+20
+21
+22
+23
+
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6163).
+Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 1841).
+Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 140).
+Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5643).
+Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 1841).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6163).
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6163).
+
+5
+
+832.112.1
+Art. 1224
+
+Assurance-maladie
 
 Délais de paiement
 
@@ -324,33 +377,12 @@ un versement qui résulte du calcul définitif selon l’art. 6, al. 3.
 compensation calculée provisoirement pour l’année précédant l’année de compensation. Il doit être versé:
 a.
 
-15
-16
-17
-18
-19
-
 pour les redevances de risque versées par les assureurs à la compensation
 des risques: jusqu’au 15 février de l’année de compensation;
 
-Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 1841).
-Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 140).
-Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5643).
-Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 1841).
-Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 1841).
-
-5
-
-832.112.1
 b.
 
-Assurance-maladie
-
-pour les contributions de compensation versées par la compensation des risques aux assureurs: jusqu’au 15 mars de l’année de compensation.20
+pour les contributions de compensation versées par la compensation des risques aux assureurs: jusqu’au 15 mars de l’année de compensation.25
 
 3 Les paiements qui résultent du calcul provisoire de la compensation des risques
 
@@ -383,7 +415,23 @@ compensation des risques. Si des paiements n’ont pas été effectués à la da
 d’échéance, l’institution commune peut procéder aux paiements en se fondant sur les
 redevances de risque versées. Les contributions de compensation dues doivent être
 versées après réception de celles-ci et augmentées de l’intérêt moratoire prévu à
-l’al. 8.21
+l’al. 8.26
+
+24
+25
+26
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 1841).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5079).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 2000 (RO 2001 140).
+
+Compensation des risques
+
+832.112.1
+
 6 La compensation des créances et des dettes des assureurs entre différentes compen-
 
 sations des risques (provisoires et définitives ou d’années différentes) n’est pas autorisée. N’est de même pas autorisée la compensation des créances et des dettes entre
@@ -397,23 +445,11 @@ perçus. L’institution commune fixe le taux d’intérêt d’après les taux 
 l’année de compensation.
 8 Les assureurs qui ne s’acquittent pas à temps des montants dus doivent verser à
 
-l’institution commune un intérêt moratoire au taux annuel de 6 %.22
+l’institution commune un intérêt moratoire au taux annuel de 6 %.27
+Art. 12a28
 
-20
-21
-22
+Remise de données incorrectes29
 
-6
-
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5079).
-Nouvelle teneur selon le ch. I de l’O du 11 déc. 2000 (RO 2001 140).
-Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 140).
-
-Compensation des risques
-
-832.112.1
-
-Art. 12a23
 1 Même après avoir refusé de recalculer la compensation des risques visée à l’art. 10,
 
 al. 3 et 4, l’institution commune peut facturer aux assureurs qui lui ont fourni des
@@ -422,7 +458,10 @@ montant sera réparti entre les autres assureurs au prorata de leur participatio
 2 Les prétentions des assureurs qui ont fourni des données incorrectes à leur désa-
 
 vantage s’éteignent avec le refus de recalculer selon l’art. 10, al. 3 et 4.
-Art. 1324
+3 Si les montants prévus à l’al. 1 sont des montants bagatelles, l’institution commune
+
+peut les verser en même temps que les intérêts selon l’art. 13a. 30
+Art. 1331
 
 Fonds
 
@@ -434,10 +473,33 @@ atteigne un montant maximal de 500 000 francs. Des capitaux de ce fonds sont
 utilisés par l’institution commune pour pouvoir verser les contributions de compensation à l’échéance sans réduction en cas de retard de paiement de peu d’importance.
 Le fonds sera remboursé aux assureurs après la suppression de la compensation des
 risques.
+
+27
+28
+29
+30
+31
+
+Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 140).
+Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5643).
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6163).
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6163).
+Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 1841).
+
+7
+
+832.112.1
+
+Assurance-maladie
+
 2 L’institution commune édicte un règlement du fonds. Celui-ci règle notamment
 
 l’utilisation des capitaux et le versement de ceux-ci aux assureurs en cas de suppression de la compensation des risques. Le règlement nécessite l’approbation du Département fédéral de l’intérieur (département).
-Art. 13a25
+Art. 13a32
 
 Produit des intérêts
 
@@ -449,47 +511,62 @@ Art. 14
 
 Protection des données
 
-1 L’institution commune est tenue, sauf à l’égard de l’OFSP et de son propre organe
+1 L’institution
 
-de révision, de garder le secret sur les données qui permettent de déceler l’identité de
-l’assureur. Les tiers chargés de traiter les données sont également tenus de garder le
-secret sur celles-ci.
+commune est tenue, sauf à l’égard de l’OFSP et de ses propres
+organes de révision, de garder le secret sur les données qui permettent de déceler
+l’identité de l’assureur. Les tiers chargés de traiter les données sont également tenus
+de garder le secret sur celles-ci. 33
+
 2 Les données réunies ne doivent être utilisées que pour procéder à la compensation
 
 des risques et pour établir la statistique.
-23
-24
-25
-
-Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5643).
-Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 1841).
-Introduit par le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 1841).
-
-7
-
-832.112.1
 Art. 15
-
-Assurance-maladie
 
 Procédure et voies de droit
 
 1 En cas de litige sur l’exécution de la compensation des risques entre un assureur et
 
 l’institution commune, celle-ci rend une décision au sens de l’art. 5 de la loi fédérale
-du 20 décembre 1968 sur la procédure administrative26.
-2 …27
+du 20 décembre 1968 sur la procédure administrative34.
+2 …35
 
 Art. 16
 
-Réparation du dommage et mesures d’ordre
+Facturation des frais supplémentaires et mesures d’ordre36
 
-1 L’institution commune peut faire payer aux assureurs qui manquent à leur obliga-
+1 L’institution commune peut facturer aux assureurs qui manquent à leur obligation
 
-tion de remettre les données nécessaires ou de payer ce qu’ils doivent, ou qui fournissent des données incorrectes, les dommages qui en résultent.28
+de remettre les données nécessaires ou de payer ce qu’ils doivent, ou qui fournissent
+des données incorrectes, les frais supplémentaires qui en résultent.37
+
+32
+33
+34
+35
+
+36
+37
+
+8
+
+Introduit par le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 1841).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6163).
+RS 172.021
+Abrogé par le ch. II 96 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6163).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6163).
+
+Compensation des risques
+
+832.112.1
+
 2 L’OFSP peut proposer au département de retirer l’autorisation de pratiquer l’assu-
 
 rance-maladie sociale à un assureur qui, après sommation de l’OFSP, ne participe
@@ -501,54 +578,56 @@ Art. 17
 
 Dispositions finales
 
-1 L’ordonnance IX du 31 août 199229 sur l’assurance-maladie concernant la com-
+1 L’ordonnance IX du 31 août 199238 sur l’assurance-maladie concernant la com-
 
-pensation des risques entre les caisses-maladie (ordonnance IX) est abrogée.
-2 et 3 …30
+pensation des risques entre les caisses-maladie (ordonnance IX)39 est abrogée.
+2 et 3 …40
 4 La présente ordonnance entre en vigueur le 1er janvier 1996 et s’applique jusqu’au
 
 31 décembre 2005.
 5 La durée de validité de la présente ordonnance est prolongée de 5 ans après l’expi-
 
-ration du délai prévu à l’al. 4.31
+ration du délai prévu à l’al. 4.41
+6 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
 
-Disposition finale de la modification du 15 juin 199832
+2011.42
 
-26
-27
+Disposition finale de la modification du 15 juin 199843
+Disposition finale de la modification du 3 décembre 200444
+Disposition finale de la modification du 9 novembre 200545
+La présente modification s’applique à la compensation définitive des risques à partir
+de l’année 2004.
 
-28
-29
-30
-31
-32
+38
+39
+40
+41
+42
+43
+44
+45
 
-8
-
-RS 172.021
-Abrogé par le ch. II 96 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5643).
+[RO 1992 1738, 1993 2013]
 [RO 1992 1738, 1993 2013]
 Abrogés par le ch. IV 52 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5643).
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6163).
 RO 1998 1841. Abrogée par le ch. IV 52 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+RO 2004 5079. Abrogée par le ch. IV 52 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+RO 2005 5643
 
-Compensation des risques
+9
 
 832.112.1
 
-Disposition finale de la modification du 3 décembre 200433
-Disposition finale de la modification du 9 novembre 200534
-La présente modification s’applique à la compensation définitive des risques à partir
-de l’année 2004.
+Assurance-maladie
 
-Disposition transitoire de la modification du 26 août 200935
+Dispositions transitoires de la modification du 26 août 200946
 1 En 2012, la remise des données des assureurs à l’institution commune s’effectue,
 
 pour la compensation définitive des risques 2011, selon le droit actuel. Le calcul de
@@ -558,20 +637,9 @@ la compensation définitive des risques 2011 est régi par le droit actuel.
 les données pour 2010 et 2011 selon le nouveau régime de compensation des risques
 conformément à la modification de l’ordonnance du 26 août 2009.
 
-33
-34
-35
-
-RO 2004 5079. Abrogée par le ch. IV 52 de l’O du 22 août 2007 relative à la mise à jour
-formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-RO 2005 5643
-RO 2009 4761. En vigueur depuis le 1er janv. 2012 pour l’al. 1 et depuis le 1er janv. 2010
-pour l’al. 2.
-
-9
-
-832.112.1
+46
 
 10
 
-Assurance-maladie
+RO 2009 4761. En vigueur depuis le 1er janv. 2012 pour l’al. 1 et depuis le 1er janv. 2010
+pour l’al. 2.
