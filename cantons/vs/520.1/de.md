@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "520.1"
 title: "Ausführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/98566/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/98567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19310"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ausführungsgesetz
 zum Bundesgesetz über den Bevölkerungsschutz
 und den Zivilschutz
 vom 11. Februar 2005
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002 (BZG);
 eingesehen die Artikel 31 und 42 Absätze 1 und 2 der Kantonsverfassung;
@@ -56,10 +56,10 @@ c) die Dauer der Ausbildung (Art. 33 bis 37 BZG);
 d) die Verwirklichung der Schutzbauten, insbesondere die Planung, das
 Erstellen von freiwilligen oder vorgeschriebenen gemeinsamen Bauten, die
 Befreiung und die Nutzung zu zivilschutzfremden Zwecken (Art. 45 bis 58
+BZG);
 
 520.1
--2BZG);
-e) die Verwendung der Ersatzbeiträge für weitere Zivilschutzmassnahmen im
+-2e) die Verwendung der Ersatzbeiträge für weitere Zivilschutzmassnahmen im
 Rahmen der Gemeinden und der regionalen oder kantonalen Organisationsstrukturen, indem namentlich ein Teil dieser Beträge für das Alarmdispositiv, die Zivilschutzplanung, die Ausbildung, die persönliche Zusatzausrüstung und die Korpsausrüstung sowie für die Finanzierung der öffentlichen Schutzräume der anderen Gemeinden des Bezirks eingesetzt wird
 (Art. 47 Abs. 5 BZG).
 3
@@ -99,9 +99,10 @@ Modernisierung der Schutzbauten (Art. 52 Abs. 1 und 2 BZG).
 4
 Unter Vorbehalt einer anders lautenden kommunalen Regelung kann er auf
 dem Reglementswege bestimmte Zuständigkeiten des Gemeinderats an den
+Zivilschutzkommandanten oder an die kommunale oder interkommunale Zi-
 
 520.1
--3Zivilschutzkommandanten oder an die kommunale oder interkommunale Zivilschutzstelle abtreten.
+-3vilschutzstelle abtreten.
 5
 Er verabschiedet die Ausführungsbestimmungen der Verordnungen des
 Bundes (Art. 75 BZG) und nimmt die übrigen, ihm durch die kantonale Gesetzgebung übertragenen Befugnisse wahr.
@@ -151,10 +152,10 @@ Sanitätsbeständen sowie auf Grund der beruflichen Fähigkeiten der Schutzdiens
 -44
 
 Der Staatsrat legt die Bestände, die Aufgaben, die Ausbildung und die Ausrüstung der Detachemente fest.
-Art. 6
+Art. 6 1
 Zivilansprüche
-Die Zivilprozessordnung ist auf die Behandlung der auf das BZG gestützten
-Zivilklagen anwendbar (Art. 60 bis 65 und 67 BZG). Artikel 33 des vorliegenden Gesetzes bleibt vorbehalten.
+Die Schweizerische Zivilprozessordnung gilt für die auf das BZG gestützten
+Zivilklagen (Art. 60 bis 65 und 67 BZG). Artikel 33 des vorliegenden Gesetzes bleibt vorbehalten.
 Art. 7
 Strafverfahren
 1
@@ -190,11 +191,16 @@ a) verfügt die Direktion über die gleichen Befugnisse wie der Gemeinderat
 für die der Gemeinde obliegenden Aufgaben;
 b) verfügen der Zivilschutzkommandant und die interkommunale Zivilschutzstelle über die gleichen Befugnisse wie der Zivilschutzkommandant oder
 die kommunale Zivilschutzstelle für die der Gemeinde obliegenden Aufgaben.
-3
-Die interkommunale Vereinbarung bezeichnet die Gemeinde oder die Gemeinden, welche die Bauten und Einrichtungen der interkommunalen Organisation (Leitgemeinde) aufzunehmen haben, sowie die Bestände.
+
+1
+
+Fassung gemäss Art. 10 Ziff. 11 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO) vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr.
+26/2010)
 
 520.1
--5-
+-53
+
+Die interkommunale Vereinbarung bezeichnet die Gemeinde oder die Gemeinden, welche die Bauten und Einrichtungen der interkommunalen Organisation (Leitgemeinde) aufzunehmen haben, sowie die Bestände.
 
 3. Abschnitt: Ausbildung
 Art. 10
@@ -241,14 +247,13 @@ Art. 13
 In den Beurteilungszonen, in denen die Zahl der Schutzplätze nicht ausreicht,
 sorgen die Gemeinden dafür, dass dieser Mangel durch die Erstellung von
 ausgerüsteten öffentlichen Schutzräumen behoben wird (Art. 46 Abs. 2 BZG).
-Art. 14
+
+520.1
+-6Art. 14
 Gemeinsame Schutzräume a) Grundsätze
 1
 Das Departement ist allein zuständig, um auf Antrag der Gemeinde die Zusammenlegung der in Artikel 12 vorgesehenen Bauten zu einem oder mehreren gemeinsamen Schutzräumen anzuordnen.
-
-520.1
--62
-
+2
 Wenn die Zusammenlegung von privaten Schutzräumen zu gemeinsamen
 Schutzräumen beschlossen ist, bestimmt die Gemeinde, wer von den betroffenen Eigentümern oder ob die Gemeinde selbst, nach Anhören der Eigentümer
 und nach Einholen der Meinung des Departements, den Bau ausführt.
@@ -283,17 +288,16 @@ Art. 16
 Enteignung
 Die kantonale Gesetzgebung über die Enteignung ist anwendbar auf die Expropriationen, die zur Ausführung der Zivilschutzmassnahmen notwendig
 sind.
-Art. 17
+
+520.1
+-7Art. 17
 Baubewilligung
 1
 Die Baubewilligung für Arbeiten, welche die Pflicht zum Einrichten eines
 Schutzraums nach sich ziehen, kann nicht vor der Genehmigung des Projektes
 durch das Departement und gegebenenfalls vor Ablauf des in Artikel 14 und
 15 vorgesehenen Verfahrens erteilt werden.
-
-520.1
--72
-
+2
 Wird ein Gesuch um Erlass gestellt, so kann die Baubewilligung erst dann
 erteilt werden, wenn das Departement über den Grundsatz befunden und gegebenenfalls den Ersatzbeitrag festgesetzt hat. Der diesbezügliche Entscheid
 stellt eine Auflage dar, die getrennt von der Baubewilligung, zu welcher sie
@@ -334,10 +338,11 @@ b) im Bereiche der Wiederinstandstellungsarbeiten, bedingt oder nicht bedingt du
 c) zugunsten der Gemeinschaft. Die betroffenen Gemeindebehörden sind
 anzuhören.
 2
-Bei Katastrophen und Notlagen ist der kantonale und regionale Einsatz gemäss dem Gesetz über die Organisation im Falle von Katastrophen und ausserordentlichen Lagen geregelt. In Extremfällen ist einzig der Staatsrat zuständig.
+Bei Katastrophen und Notlagen ist der kantonale und regionale Einsatz ge-
 
 520.1
--8Art. 23
+-8mäss dem Gesetz über die Organisation im Falle von Katastrophen und ausserordentlichen Lagen geregelt. In Extremfällen ist einzig der Staatsrat zuständig.
+Art. 23
 Kommunaler und interkommunaler Einsatz
 1
 Der Gemeinderat, subsidiär der Präsident, der Vizepräsident oder bei ihrer
@@ -377,20 +382,20 @@ Die interkantonale Hilfe geht zu Lasten des Kantons, unter Vorbehalt interkanton
 Art. 26
 Kontrollführung
 Die Kontrollführung obliegt dem Departement (Art. 28 BZG).
-Art. 27
+
+520.1
+-9Art. 27
 Einrückungspflicht
 1
 Die Schutzdienstpflichtigen haben in Übereinstimmung mit den Anweisungen der aufbietenden Behörde in den Dienst einzurücken (Art. 27 Abs. 3
 BZG).
-
-520.1
--92
-
+2
 Die Arbeitgeber haben den Schutzdienstpflichtigen zu diesem Zweck freizustellen.
 3
 Das Departement legt mittels Weisungen die Ausnahmen von der Einrückungspflicht fest.
 
-6. Abschnitt: Verschiedene Bestimmungen und Schlussbestimmungen
+6. Abschnitt: Verschiedene Bestimmungen und
+Schlussbestimmungen
 Art. 28
 Gesetzeskonflikte
 Bei Konflikten zwischen dem Gesetz über die Organisation im Falle von Katastrophen und ausserordentlichen Lagen und dem vorliegenden Gesetz ist
@@ -427,12 +432,12 @@ Art. 33
 Haftung für Schäden
 1
 Hat der Kanton oder die Gemeinde für einen Schaden einzustehen, welcher
-einem Dritten während Kursen, Übungen oder jedes anderen Einsatzes des
-Zivilschutzes zugefügt wurde, so ist der Staatsrat beziehungsweise der Gemeinderat zuständig, um:
-a) eine Forderung auf Schadenersatz, die vom Geschädigten oder seinem
 
 520.1
-- 10 Beauftragten vorgebracht wurde, anzuerkennen (Art. 60 BZG);
+- 10 einem Dritten während Kursen, Übungen oder jedes anderen Einsatzes des
+Zivilschutzes zugefügt wurde, so ist der Staatsrat beziehungsweise der Gemeinderat zuständig, um:
+a) eine Forderung auf Schadenersatz, die vom Geschädigten oder seinem
+Beauftragten vorgebracht wurde, anzuerkennen (Art. 60 BZG);
 b) gegen die Person, die den Schaden absichtlich oder grobfahrlässig verursacht hat, eine Regressklage einzuleiten (Art. 61 BZG).
 2
 Vorbehalten bleibt das Gesetz über die Verantwortlichkeit der öffentlichen
@@ -441,9 +446,7 @@ Gemeinwesen und ihrer Amtsträger.
 Absatz 1 des vorliegenden Artikels ist sinngemäss auf die Prüfung der Ausrichtung einer angemessenen Entschädigung im Falle des Verlustes oder der
 Beschädigung von persönlichen Gegenständen anwendbar (Art. 64 BZG).
 Art. 34
-
 Aufhebung
-
 Sämtliche dem vorliegenden Gesetz zuwiderlaufenden Bestimmungen sind
 aufgehoben, namentlich:
 a) das Ausführungsgesetz zur Bundesgesetzgebung über den Zivilschutz und
@@ -458,33 +461,31 @@ vom 4. November 1992;
 e) Artikel 85 Ziffer 3 der Weisungen und Richtlinien über Schulhausbauten
 vom 30. Juli 1975.
 Art. 35
-
 Übergangsbestimmungen
-
 1
-
 Das vorliegende Gesetz ist auf die bei seinem Inkrafttreten hängigen Verfahren anwendbar.
 2
 Solange die Vollzugsbestimmungen des vorliegenden Gesetzes nicht verabschiedet sind, bleibt die Vollzugsverordnung vom 5. Juni 1996 zum Ausführungsgesetz vom 27. September 1989 zur Bundesgesetzgebung über den Zivilschutz und die Schutzräume in Kraft, sofern sie nicht im Widerspruch zu
 den Bestimmungen des Bundesrechts oder des vorliegenden Gesetzes steht.
 Art. 36
-1
-
 Referendum und Inkrafttreten
-
+1
 Die Artikel 5, 8, 9, 11, 20, 22 bis 25 des vorliegenden Gesetzes sind dem
 fakultativen Referendum unterstellt.
 2
 Die anderen Bestimmungen des vorliegenden Gesetzes sind nicht dem fakultativen Referendum unterstellt, da diese in Anwendung eines Bundesgesetzes
 verordnet werden.
-3
-Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.1
 
 520.1
-- 11 So angenommen in einziger Lesung (Art. 101 RGR) im Grossen Rat in Sitten,
+- 11 3
+
+Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.2
+So angenommen in einziger Lesung (Art. 101 RGR) im Grossen Rat in Sitten,
 den 11. Februar 2005.
 Der Präsident des Grossen Rates: Patrice Clivaz
 Der Chef des Parlamentsdienstes: Claude Bumann
-1
 
-Inkrafttreten am 1. Januar 2006
+2
+
+Inkrafttreten am 1. Jan. 2006 gemäss Beschluss vom 7. Dez. 2005 (GS/VS 2005, 55
+und 337)
