@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.200"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/584/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/586/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/129"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Schweizerischen Obligationenrecht
 (EG OR)
-Vom 27. Dezember 1911 (Stand 1. Januar 2006)
+Vom 27. Dezember 1911 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 in Vollziehung des Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches
@@ -22,51 +22,37 @@ zum Vollzug und zur Ergänzung des Schweizerischen Obligationenrechtes 2)
 beschliesst:
 
 1. Erfüllung der Obligationen
-§ 1
-1
-Der Gerichtspräsident ist zuständig:
-1.
-für die richterliche Bestimmung des Ortes der Hinterlegung geschuldeter
-Sachen (92 Abs. 2) 3),
-2.
-für die richterliche Bewilligung zum Verkauf geschuldeter Sachen (93),
-3.
-für die Ansetzung der Erfüllungsfrist (107).
-§ 1a 4)
+§ 1*
+
+…
+
+§ 1a *
 1
 Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide
 Geschlechter.
 
-1)
-2)
-3)
-
-4)
-
-SR 210
-SR 220
-Die eingeklammerten Ziffern sind Artikel des Bundesgesetzes betreffend die Ergänzung des
-Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911
-(SR 220).
-Eingefügt durch § 3 Ziff. 5 des Gesetzes I zur Aufgabenteilung zwischen Kanton und
-Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 387).
-
-AGS Bd. 1 S. 662
-
-1
-
-210.200
 2. Kauf und Tausch
 § 2
 1
 Die zuständige Behörde, bei der im Falle der Mängelrüge beim Viehhandel die
 Untersuchung des Tieres durch Sachverständige verlangt werden kann (202), ist der
 Gerichtspräsident. Er geht nach den Vorschriften der bundesrätlichen Verordnung
-vor (202 Abs. 3). 1)
+vor (202 Abs. 3). *
 2
-Für die Zuständigkeit des Gerichtes im Hauptverfahren sind die Bestimmungen der
-Zivilprozessordnung 2) massgebend. Der Streit wird im beschleunigten Verfahren
-verhandelt.
+…*
+
+1)
+2)
+
+SR 210
+SR 220
+
+* Änderungstabellen am Schluss des Erlasses
+AGS Bd. 1 S. 662
+
+1
+
+210.200
 § 3
 1
 Die zuständige Amtsstelle, die beim Verkauf übersandter, schnell in Verderbnis
@@ -74,62 +60,29 @@ geratender Sachen mitzuwirken hat (204 Abs. 3), ist der Betreibungsbeamte.
 § 4
 Wer ein landwirtschaftliches Gewerbe durch Kauf oder Tausch erwirbt, darf es
 nicht vor Ablauf von vier Jahren von der Eigentumsübertragung hinweg in Stücken
-weiter veräussern (218). 3)
+weiter veräussern (218). 1)
 2
 Dieses Verbot findet keine Anwendung auf Baugebiet, auf Grundstücke, die sich in
-vormundschaftlicher Verwaltung befinden, und auf Grundstücke, die im
-Betreibungs- und Konkursverfahren versteigert werden. 4)
+vormundschaftlicher Verwaltung befinden, und auf Grundstücke, die im Betreibungs- und Konkursverfahren versteigert werden. 1)
 3
-Der Regierungsrat kann, nach Anhörung des Gemeinderates, einen früheren
-Verkauf da gestatten, wo wichtige Gründe ihn rechtfertigen, wie namentlich, wenn
-es sich um den Verkauf durch die Erben des Käufers oder dergleichen handelt. 5)
+Der Regierungsrat kann, nach Anhörung des Gemeinderates, einen früheren Verkauf da gestatten, wo wichtige Gründe ihn rechtfertigen, wie namentlich, wenn es
+sich um den Verkauf durch die Erben des Käufers oder dergleichen handelt. 1)
 4
 Ein Verkauf, der diesen Vorschriften zuwiderläuft, ist nichtig und gibt kein Recht
-auf Eintragung in das Grundbuch. 6)
+auf Eintragung in das Grundbuch. 1)
 1
 
-1)
-
-2)
-3)
-
-4)
-
-5)
-
-6)
-
-2
-
-Fassung gemäss § 165a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
-(EG ZGB) vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003 S. 171).
-SAR 221.100
-Dahingefallen auf Grund von Art. 50 des Bundesgesetzes über die Erhaltung des
-bäuerlichen Grundbesitzes vom 12. Juni 1951 (SR 211.412.11).
-Dahingefallen auf Grund von Art. 50 des Bundesgesetzes über die Erhaltung des
-bäuerlichen Grundbesitzes vom 12. Juni 1951 (SR 211.412.11).
-Dahingefallen auf Grund von Art. 50 des Bundesgesetzes über die Erhaltung des
-bäuerlichen Grundbesitzes vom 12. Juni 1951 (SR 211.412.11).
-Dahingefallen auf Grund von Art. 50 des Bundesgesetzes über die Erhaltung des
-bäuerlichen Grundbesitzes vom 12. Juni 1951 (SR 211.412.11).
-
-210.200
-§ 4bis 1) ...
+§ 4bis * …
 § 5
-Zur Verschreibung einer freiwilligen öffentlichen Versteigerung von
-Liegenschaften (229 Abs. 2) ist nur zuständig, wer Verträge über die zu
-versteigernden Liegenschaften öffentlich beurkunden kann.
+1
+Zur Verschreibung einer freiwilligen öffentlichen Versteigerung von Liegenschaften (229 Abs. 2) ist nur zuständig, wer Verträge über die zu versteigernden Liegenschaften öffentlich beurkunden kann.
 2
 Dabei beziehen sich die gesetzlichen Ausschliessungsgründe der Urkundsperson
 nur auf ihr Verhältnis zum Versteigerer.
 3
 Die Bezeichnung des Leitenden (229 Abs. 3) steht dem Veräusserer frei.
-1
-
 § 6
-Versteigerungen jeder Art sind anfechtbar, wenn die vom Bundesgesetz
-aufgestellten Voraussetzungen (230) zutreffen, sowie namentlich in folgenden
-Fällen:
+Versteigerungen jeder Art sind anfechtbar, wenn die vom Bundesgesetz aufgestellten Voraussetzungen (230) zutreffen, sowie namentlich in folgenden Fällen:
 1.
 wenn sie an staatlich anerkannten Sonn- und Feiertagen abgehalten werden,
 2.
@@ -141,16 +94,17 @@ verabreicht oder versprochen werden,
 4.
 wenn der Verkäufer Bieter angestellt hat.
 2
-Die Anfechtungsklage wird im beschleunigten Verfahren verhandelt.
+…*
 1
 
-§ 6bis 2)
-In Streitigkeiten aus Kauf- und andern Verträgen zwischen Letztverbrauchern und
-Anbietern findet bis zu einem Streitwert von 8'000 Franken ein
-Schlichtungsverfahren statt (Art. 31sexies Bundesverfassung).
+1)
+
 2
-Der Grosse Rat regelt durch Dekret Zuständigkeit und Verfahren.
-1
+
+Dahingefallen auf Grund von Art. 50 des Bundesgesetzes über die Erhaltung des bäuerlichen Grundbesitzes vom 12. Juni 1951 (SR 211.412.11).
+
+210.200
+§ 6bis * …
 
 3. Schenkung
 § 7
@@ -159,41 +113,14 @@ Die zuständige Behörde, welche die Vollziehung einer im öffentlichen Interess
 liegenden Auflage verlangen kann (246 Abs. 2), ist der Gemeinderat, sofern es sich
 um das Interesse der Gemeinde handelt, sonst aber der Regierungsrat.
 
-1)
-
-2)
-
-Aufgehoben durch § 30 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über
-Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005, in Kraft seit 1. Januar
-2006 (AGS 2005 S. 563).
-Eingefügt durch § 446 des Zivilrechtspflegegesetzes (Zivilprozessordnung) (ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 393).
-
-3
-
-210.200
 4. Miete und Pacht
-§ 8
-1
-Die Ausweisung des Mieters oder Pächters wird vom Gerichtspräsidenten im
-Vollstreckungsverfahren durchgeführt: 1) 2)
-1.
-wenn mit der Betreibung des rückständigen Miet- oder Pachtzinses die
-Auflösung des Vertrages angedroht (Art. 265 und 293 des Obligationenrechts,
-Art. 282 des Schuldbetreibungs- und Konkursgesetzes) und weder ein
-Rechtsvorschlag noch Bezahlung innerhalb der gesetzlichen Frist erfolgt oder
-der Rechtsvorschlag beseitigt ist,
-2.
-wenn die Kündigung des Miet- oder Pachtvertrages durch das Betreibungsamt
-am Orte der gelegenen Sache dem Mieter oder Pächter unter Androhung der
-Ausweisung zugestellt und von ihm binnen zehn Tagen kein Rechtsvorschlag
-erhoben worden ist.
-§ 9
-1
-Ist Rechtsvorschlag erhoben oder wird eine Kündigung, die nicht durch das
-Betreibungsamt erfolgt ist, streitig gemacht, so entscheidet der Gerichtspräsident im
-summarischen Verfahren, ob der Vertrag aufgelöst oder rechtmässig gekündigt und
-die Ausweisung zulässig sei. 3) 4)
+§ 8*
+
+…
+
+§ 9*
+
+…
 
 5. Dienstvertrag
 § 10
@@ -203,90 +130,46 @@ vom Regierungsrat aufgestellt werden.
 2
 Der Regierungsrat überwacht auch die Ausführung der Bestimmungen über die
 Lehrverträge (325).
+§ 11 *
 
-1)
+…
 
-2)
-
-3)
-
-4)
-
-4
-
-Dahingefallen auf Grund von Art. 3 der Schlussbestimmungen zu den Titeln VIII und
-VIIIbis des Bundesgesetzes über die Änderung des Obligationenrechtes (Miete und Pacht)
-vom 15. Dezember 1990 (AS 1990 832).
-Fassung gemäss § 446 des Zivilrechtspflegegesetzes (Zivilprozessordnung) (ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 393).
-Dahingefallen auf Grund von Art. 3 der Schlussbestimmungen zu den Titeln VIII und
-VIIIbis des Bundesgesetzes über die Änderung des Obligationenrechtes (Miete und Pacht)
-vom 15. Dezember 1990 (AS 1990 832).
-Fassung gemäss § 446 des Zivilrechtspflegegesetzes (Zivilprozessordnung) (ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 393).
-
-210.200
-§ 11 1) ...
-§ 11bis 2)
+§ 11bis *
 Der Arbeitgeber hat den Arbeitnehmern wenigstens drei Wochen Ferien und den
 jugendlichen Arbeitnehmern bis zum vollendeten 19. Altersjahr wenigstens vier
 Wochen Ferien im Jahr zu gewähren.
 
 1
 
-5bis. Auftrag zur Ehe- oder zur Partnerschaftsvermittlung 3)
-§ 11ter 4)
-Der Regierungsrat bestimmt die zum Vollzug der Aufsicht über die berufsmässige
-Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem
-Ausland notwendigen Behörden durch Verordnung.
-2
-Das Verfahren richtet sich nach den Bestimmungen der Gesetzgebung über die
-Verwaltungsrechtspflege 5).
+5bis. Auftrag zur Ehe- oder zur Partnerschaftsvermittlung *
+§ 11ter *
 1
+Der Regierungsrat bestimmt die zum Vollzug der Aufsicht über die berufsmässige
+Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland notwendigen Behörden durch Verordnung.
+
+3
+
+210.200
+2
+
+Das Verfahren richtet sich nach den Bestimmungen der Gesetzgebung über die
+Verwaltungsrechtspflege 1).
 
 6. Kommission
 § 12
 1
-Die zuständige Amtsstelle, die beim Verkauf des zugesandten, schnell in
-Verderbnis geratenden Kommissionsgutes mitzuwirken hat (427), ist der
-Betreibungsbeamte.
+Die zuständige Amtsstelle, die beim Verkauf des zugesandten, schnell in Verderbnis geratenden Kommissionsgutes mitzuwirken hat (427), ist der Betreibungsbeamte.
 § 13
+Die Bewilligung zur Versteigerung des Kommissionsgutes (435) erteilt der Gerichtspräsident.
 1
-Die Bewilligung zur Versteigerung des Kommissionsgutes (435) erteilt der
-Gerichtspräsident.
 
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Aufgehoben durch § 446 des Zivilrechtspflegegesetzes (Zivilprozessordnung) (ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 393).
-Eingefügt durch Gesetz vom 6. März 1979, in Kraft seit 1. Januar 1980 (AGS Bd. 10
-S. 107).
-Eingefügt durch § 165a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
-(EG ZGB) vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003 S. 171).
-Eingefügt durch § 165a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
-(EG ZGB) vom 25. Februar 2003, in Kraft seit 1. September 2003 (AGS 2003 S. 171).
-SAR 271.200
-
-5
-
-210.200
 7. Frachtvertrag
 § 14
 1
 Die zuständige Amtsstelle, die beim Verkauf des Frachtgutes mitzuwirken hat
 (444), ist der Betreibungsbeamte.
 § 15
-Die amtliche Feststellung des Tatbestandes bei Frachtgütern, die schnellem
-Verderben ausgesetzt sind oder die darauf haftenden Kosten nicht decken (445),
-geschieht durch den Betreibungsbeamten.
+Die amtliche Feststellung des Tatbestandes bei Frachtgütern, die schnellem Verderben ausgesetzt sind oder die darauf haftenden Kosten nicht decken (445), geschieht durch den Betreibungsbeamten.
 
 1
 
@@ -302,14 +185,19 @@ der Gerichtspräsident anordnen.
 Die Bewilligung an öffentliche Lagergeschäfte zur Ausgabe von Warenpapieren
 (482) erteilt der Regierungsrat.
 
+1)
+
+4
+
+SAR 271.200
+
+210.200
 9. Spiel und Wette
 § 18
 1
-Für die Bewilligung der Lotterie- und Ausspielgeschäfte (515) sind die
-Bestimmungen des aargauischen Lotteriegesetzes massgebend.
+Für die Bewilligung der Lotterie- und Ausspielgeschäfte (515) sind die Bestimmungen des aargauischen Lotteriegesetzes massgebend.
 2
-Der Regierungsrat ist jedoch ermächtigt, über Lotterien zu wohltätigen oder
-gemeinnützigen öffentlichen Zwecken und den Handel mit Prämienlosen besondere
+Der Regierungsrat ist jedoch ermächtigt, über Lotterien zu wohltätigen oder gemeinnützigen öffentlichen Zwecken und den Handel mit Prämienlosen besondere
 Vorschriften aufzustellen.
 
 10. Verpfründungsvertrag
@@ -318,54 +206,33 @@ Vorschriften aufzustellen.
 Zuständig für die Genehmigung der Hausordnungen der Pfrundanstalten (524) ist
 der Regierungsrat.
 
-6
-
-210.200
 11. Genossenschaften
 § 20
 1
-Zur Anhebung der Klage auf Auflösung einer Genossenschaft wegen
-Widerrechtlichkeit oder Unsittlichkeit ihres Zweckes oder wegen mangelnder
-Organisation (710) 1) ist ausser den Beteiligten der Regierungsrat zuständig.
+Zur Anhebung der Klage auf Auflösung einer Genossenschaft wegen Widerrechtlichkeit oder Unsittlichkeit ihres Zweckes oder wegen mangelnder Organisation
+(710) 1) ist ausser den Beteiligten der Regierungsrat zuständig.
 
-12. Wertpapiere 2)
+12. Wertpapiere *
 § 21
 1
-Zur Aufnahme eines Wechselprotestes (814) 3) sind die Notare zuständig.
-§ 22
-1
-Bei abhanden gekommenen Wechseln ist die Anordnung der Hinterlegung des
-Wechselbetrages (791) 4) im summarischen Verfahren zu verlangen. 5)
-§ 23
-1
-Ist in Wechselsachen ein Rechtsvorschlag bewilligt, so wird der Prozess im
-beschleunigten Verfahren verhandelt.
-§ 23bis 6)
-Die Kraftloserklärung von Wertpapieren und anderen Urkunden erfolgt im
-summarischen Verfahren.
+Zur Aufnahme eines Wechselprotestes (814) 2) sind die Notare zuständig.
+§ 22 *
 
-1
+…
+
+§ 23 *
+
+…
+
+§ 23bis * …
 
 1)
 2)
 
-3)
-4)
-5)
-
-6)
-
 Heute: Art. 831 des Schweizerischen Obligationenrechts
-Fassung gemäss § 446 des Zivilrechtspflegegesetzes (Zivilprozessordnung) (ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 393).
 Heute: Art. 1035 des Schweizerischen Obligationenrechts
-Heute: Art. 1072 des Schweizerischen Obligationenrechts
-Fassung gemäss § 446 des Zivilrechtspflegegesetzes (Zivilprozessordnung) (ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 393).
-Eingefügt durch § 446 des Zivilrechtspflegegesetzes (Zivilprozessordnung) (ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 393).
 
-7
+5
 
 210.200
 13. Änderung und Aufhebung bisherigen Rechtes
@@ -383,7 +250,7 @@ Vollziehungsverordnung hierzu vom 14. Heumonat 1870.
 Die bisherigen gesetzlichen Bestimmungen, die eine unbegrenzte Amtskaution
 verlangen, fallen dahin.
 2
-... 1)
+…*
 1
 
 14. Schlussbestimmung
@@ -391,9 +258,8 @@ verlangen, fallen dahin.
 1
 Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.
 2
-Diejenigen Bestimmungen desselben, die eine notwendige Ergänzung zur
-Ausführung des neuen Obligationenrechtes bilden, werden vorläufig als Verordnung
-vom 1. Januar 1912 hinweg in Kraft erklärt.
+Diejenigen Bestimmungen desselben, die eine notwendige Ergänzung zur Ausführung des neuen Obligationenrechtes bilden, werden vorläufig als Verordnung vom 1.
+Januar 1912 hinweg in Kraft erklärt.
 
 Aarau, den 27. Dezember 1911
 
@@ -405,9 +271,264 @@ DR. SCHULTHESS
 Vom Bundesrat genehmigt am 26. Januar 1912.
 Inkrafttreten: 4. Februar 1912
 
-1)
+6
+
+210.200
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+06.03.1979
+18.12.1984
+18.12.1984
+18.12.1984
+18.12.1984
+18.12.1984
+18.12.1984
+18.12.1984
+02.07.2002
+02.07.2002
+25.02.2003
+25.02.2003
+25.02.2003
+22.02.2005
+23.03.2010
+23.03.2010
+23.03.2010
+23.03.2010
+23.03.2010
+23.03.2010
+23.03.2010
+23.03.2010
+23.03.2010
+
+Inkrafttreten
+01.01.1980
+01.01.1988
+01.01.1988
+01.01.1988
+01.01.1988
+01.01.1988
+01.01.1988
+01.01.1988
+01.01.2003
+01.01.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Element
+§ 11bis
+§ 6bis
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 11
+Titel 12.
+§ 22 Abs. 1
+§ 23bis
+§ 1a
+§ 27 Abs. 2
+§ 2 Abs. 1
+Titel 5bis.
+§ 11ter
+§ 4bis
+§1
+§ 2 Abs. 2
+§ 6 Abs. 2
+§ 6bis
+§8
+§9
+§ 22
+§ 23
+§ 23bis
+
+Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+AGS Bd. 10 S. 107
+AGS Bd. 12 S. 393
+AGS Bd. 12 S. 393
+AGS Bd. 12 S. 393
+AGS Bd. 12 S. 393
+AGS Bd. 12 S. 393
+AGS Bd. 12 S. 393
+AGS Bd. 12 S. 393
+AGS 2002 S. 387
+AGS 2002 S. 387
+AGS 2003 S. 171
+AGS 2003 S. 171
+AGS 2003 S. 171
+AGS 2005 S. 563
+AGS 2010/5-7
+AGS 2010/5-7
+AGS 2010/5-7
+AGS 2010/5-7
+AGS 2010/5-7
+AGS 2010/5-7
+AGS 2010/5-7
+AGS 2010/5-7
+AGS 2010/5-7
+
+7
+
+210.200
+
+Änderungstabelle - Nach Paragraph
+Element
+§1
+§ 1a
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 4bis
+§ 6 Abs. 2
+§ 6bis
+§ 6bis
+§8
+§ 8 Abs. 1
+§9
+§ 9 Abs. 1
+§ 11
+§ 11bis
+Titel 5bis.
+§ 11ter
+Titel 12.
+§ 22
+§ 22 Abs. 1
+§ 23
+§ 23bis
+§ 23bis
+§ 27 Abs. 2
 
 8
 
-Aufgehoben durch § 3 Ziff. 5 des Gesetzes I zur Aufgabenteilung zwischen Kanton und
-Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 387).
+Beschluss
+23.03.2010
+02.07.2002
+25.02.2003
+23.03.2010
+22.02.2005
+23.03.2010
+18.12.1984
+23.03.2010
+23.03.2010
+18.12.1984
+23.03.2010
+18.12.1984
+18.12.1984
+06.03.1979
+25.02.2003
+25.02.2003
+18.12.1984
+23.03.2010
+18.12.1984
+23.03.2010
+18.12.1984
+23.03.2010
+02.07.2002
+
+Inkrafttreten
+01.01.2011
+01.01.2003
+01.09.2003
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.1988
+01.01.2011
+01.01.2011
+01.01.1988
+01.01.2011
+01.01.1988
+01.01.1988
+01.01.1980
+01.09.2003
+01.09.2003
+01.01.1988
+01.01.2011
+01.01.1988
+01.01.2011
+01.01.1988
+01.01.2011
+01.01.2003
+
+Änderung
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+AGS 2010/5-7
+AGS 2002 S. 387
+AGS 2003 S. 171
+AGS 2010/5-7
+AGS 2005 S. 563
+AGS 2010/5-7
+AGS Bd. 12 S. 393
+AGS 2010/5-7
+AGS 2010/5-7
+AGS Bd. 12 S. 393
+AGS 2010/5-7
+AGS Bd. 12 S. 393
+AGS Bd. 12 S. 393
+AGS Bd. 10 S. 107
+AGS 2003 S. 171
+AGS 2003 S. 171
+AGS Bd. 12 S. 393
+AGS 2010/5-7
+AGS Bd. 12 S. 393
+AGS 2010/5-7
+AGS Bd. 12 S. 393
+AGS 2010/5-7
+AGS 2002 S. 387
