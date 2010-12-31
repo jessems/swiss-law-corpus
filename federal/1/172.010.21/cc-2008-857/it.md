@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Ordinanza del 5 dicembre 2008 sulla gestione immobiliare e la logistica della Confederazione (OILC)"
 short: "OILC"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-857-20100801-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-857-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la logistica della Confederazione
 172.010.21
 
 (OILC)
-del 5 dicembre 2008 (Stato 1° agosto 2010)
+del 5 dicembre 2008 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -65,7 +65,7 @@ RS 172.010
 2
 RS 414.110
 3
-Nuovo testo giusta il n. 1 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 4
 RS 172.010.1
@@ -78,7 +78,7 @@ RS 725.11
 
 172.010.21
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 aumento della trasparenza dei costi, della consapevolezza dei costi e del comportamento economico in considerazione segnatamente dei costi del ciclo di vita.
 2 Nell’ambito della gestione immobiliare, essa persegue i seguenti obiettivi strate-
@@ -154,11 +154,9 @@ Gestione immobiliare e logistica della Confederazione
 
 172.010.21
 
-b.
-
-conformemente agli articoli 25a della legge del 17 giugno 20057 sul Tribunale federale, 23a della legge del 4 ottobre 20028 sul Tribunale penale federale e 27a della legge del 17 giugno 20059 sul Tribunale amministrativo
-federale;
-
+b.7 conformemente agli articoli 25a della legge del 17 giugno 20058 sul Tribunale federale, 18 e 62 della legge del 19 marzo 20109 sull’organizzazione
+delle autorità penali e 27a della legge del 17 giugno 200510 sul Tribunale
+amministrativo federale;
 c.
 
 con la Società svizzera d’utilità pubblica (SSUP) sulla collaborazione concernente il Rütli, segnatamente nei settori dell’amministrazione, dell’utilizzazione e della manutenzione.
@@ -170,14 +168,14 @@ zioni.
 
 quanto essi riguardino questioni di ordine tecnico-amministrativo che non implicano
 oneri finanziari significativi.
-Art. 510
+Art. 511
 
 Convenzioni con altre istituzioni
 
 Gli OCI possono, su base contrattuale e a prezzi che coprono i costi, fornire prestazioni in materia di gestione immobiliare anche per:
 a.
 
-le unità amministrative dell’Amministrazione federale ai sensi dell’articolo 7a capoverso 1 lettere c e d OLOGA11;
+le unità amministrative dell’Amministrazione federale ai sensi dell’articolo 7a capoverso 1 lettere c e d OLOGA12;
 
 b.
 
@@ -198,26 +196,24 @@ Portafoglio immobiliare
 zione che non appartengono al portafoglio immobiliare del DDPS né al portafoglio
 immobiliare dei PF. Esso include anche gli immobili destinati all’adempimento dei
 compiti:
+a.
 
 7
 8
 9
 10
 11
-
-a.
+12
 
 dell’Assemblea federale nonché dei Servizi del Parlamento (art. 4 cpv. 1
 lett. a);
 
-b.
-
-dei Tribunali della Confederazione (art. 4 cpv. 1 lett. b);
-
+Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5049).
 RS 173.110
 RS 173.71
 RS 173.32
-Nuovo testo giusta il n. 1 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 RS 172.010.1
 
@@ -225,8 +221,9 @@ RS 172.010.1
 
 172.010.21
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
+b.13 dei Tribunali della Confederazione e del Ministero pubblico della Confederazione (art. 4 cpv. 1 lett. b);
 c.
 
 della Confederazione all’estero;
@@ -280,6 +277,10 @@ Organizzazione all’interno dell’Amministrazione federale
 
 1 Sono responsabili della gestione immobiliare i seguenti OCI:
 
+13
+
+4
+
 a.
 
 l’UFCL, per gli immobili che appartengono al portafoglio immobiliare
@@ -293,17 +294,16 @@ del DDPS;
 c.
 
 il Consiglio dei PF, per gli immobili che appartengono al portafoglio immobiliare dei PF.
-
-2 Per gli immobili a destinazione mista, la responsabilità è determinata in base alla
-
-destinazione principale.
-
-4
+Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5049).
 
 Gestione immobiliare e logistica della Confederazione
 
 172.010.21
 
+2 Per gli immobili a destinazione mista, la responsabilità è determinata in base alla
+
+destinazione principale.
 3 Se, in un caso particolare, le responsabilità non sono chiaramente definite e non si
 
 giunge a un’intesa, il problema va risolto tra i dipartimenti coinvolti. Se essi non
@@ -351,30 +351,23 @@ pianificazione pluriennale ed elaborazione degli obiettivi: nel quadro di una
 pianificazione pluriennale continua, elaborano gli obiettivi strategici e, in
 sintonia con questi ultimi, definiscono annualmente gli obiettivi operativi;
 
-f.12 sviluppo sostenibile: tengono conto in modo equilibrato, durante tutte le fasi
+f.14 sviluppo sostenibile: tengono conto in modo equilibrato, durante tutte le fasi
 della gestione immobiliare, dell’efficacia economica, della responsabilità
 ecologica e dei bisogni della società. Sono determinanti le raccomandazioni
 in materia di costruzione sostenibile della Conferenza di coordinamento
-degli organi della costruzione e degli immobili dei committenti pubblici13
-(KBOB)14.
-
-12
-13
 
 14
 
 RU 2009 1061
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-stato tenuto conto in tutto il presente testo.
-http://www.bbl.admin.ch/kbob/index.html?lang=it sotto Costruire in modo sostenibile
 
 5
 
 172.010.21
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
+degli organi della costruzione e degli immobili dei committenti pubblici15
+(KBOB)16.
 3 Nell’ambito della direzione tattica dei progetti gli OCI adempiono segnatamente i
 
 seguenti compiti:
@@ -409,6 +402,10 @@ immobiliare. Il DFF è competente per le indagini del portafoglio immobiliare de
 
 compiti:
 
+15
+
+16
+
 6
 
 a.
@@ -432,9 +429,19 @@ d.
 
 studi preliminari e progettazione: direzione delle diverse fasi relative agli
 studi di fattibilità, alle definizioni di progetti, alle procedure di selezione, ai
-progetti preliminari, ai progetti di costruzione, alle procedure d’autorizzazione e ai progetti di pubblicazione. L’ottimizzazione dei costi del ciclo di
-vita di un edificio dev’essere considerata in tutte le fasi di progetto;
+progetti preliminari, ai progetti di costruzione, alle procedure d’autoriz-
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Di detta mod. è tenuto conto in tutto il presente testo.
+http://www.bbl.admin.ch/kbob/00493/00495/index.html?lang=it
+
+Gestione immobiliare e logistica della Confederazione
+
+172.010.21
+
+zazione e ai progetti di pubblicazione. L’ottimizzazione dei costi del ciclo di
+vita di un edificio dev’essere considerata in tutte le fasi di progetto;
 e.
 
 bando di concorso e realizzazione: direzione delle diverse fasi relative al
@@ -442,11 +449,7 @@ bando di concorso, al confronto delle offerte, all’aggiudicazione, ai progetti
 d’esecuzione, all’esecuzione, alla messa in servizio e alla conclusione dei
 lavori in considerazione dei costi del ciclo di vita di un edificio;
 
-Gestione immobiliare e logistica della Confederazione
-
 f.
-
-172.010.21
 
 utilizzazione delle risorse: gli OCI mettono in atto una gestione delle risorse
 e dell’ambiente e allestiscono un rapporto periodico sull’utilizzazione delle
@@ -483,7 +486,7 @@ Camere federali, nonché delle indicazioni del dipartimento competente, gli OCI
 possono sbrigare nella loro sfera di competenze tutti gli affari in modo autonomo.
 Essi svolgono in particolare le seguenti mansioni:
 
-15
+17
 
 a.
 
@@ -507,7 +510,15 @@ locazione e affitto di immobili per l’Amministrazione federale;
 e.
 
 conclusione di operazioni di leasing nei limiti dell’articolo 52 dell’ordinanza
-del 5 aprile 200615 sulle finanze della Confederazione;
+del 5 aprile 200617 sulle finanze della Confederazione;
+
+RS 611.01
+
+7
+
+172.010.21
+
+Organizzazione dell’Amministrazione federale
 
 f.
 
@@ -522,14 +533,6 @@ h.
 
 attribuzione vincolante di immobili e locali alle OU dopo aver consultato i
 dipartimenti interessati;
-
-RS 611.01
-
-7
-
-172.010.21
-
-Organizzazione dell'Amministrazione federale
 
 i.
 
@@ -669,7 +672,7 @@ ai principi della strategia di portafoglio;
 172.010.21
 b.
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 alla pianificazione degli investimenti (pianificazione pluriennale, settori
 d’investimento;
@@ -719,18 +722,18 @@ Diritti e obblighi delle OU nel quadro della collaborazione
 
 1 Le OU dell’Amministrazione federale ai sensi degli articoli 7 e 7a capoverso 1
 
-lettere a e b OLOGA16 devono ricevere le prestazioni complete dall’UFCL.17
+lettere a e b OLOGA18 devono ricevere le prestazioni complete dall’UFCL.19
 2 Le OU dell’Amministrazione federale ai sensi dell’articolo 7a capoverso 1 lettere c
 e d OLOGA, nonché gli enti esterni incaricati di compiti amministrativi ai sensi
 dell’articolo 6 capoverso 3 primo periodo OLOGA e altre amministrazioni pubbliche possono ricevere le prestazioni dall’UFCL sulla base di una convenzione
-contrattuale.18
+contrattuale.20
 3 Le OU collaborano con l’UFCL allo scopo di raggiungere gli obiettivi di cui
 
 all’articolo 2 nei settori seguenti:
 
-16
-17
 18
+19
+20
 
 10
 
@@ -756,9 +759,9 @@ e.
 prove inerenti alla redditività di processi d’esercizio.
 
 RS 172.010.1
-Nuovo testo giusta il n. 1 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
-Nuovo testo giusta il n. 1 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 
 Gestione immobiliare e logistica della Confederazione
@@ -822,20 +825,20 @@ Level Agreement), tenendo conto delle relative disposizioni generali contenute n
 presente ordinanza.
 2 Lo svolgimento è retto dalle direttive e raccomandazioni in materia di gestione
 
-finanziaria e contabilità dell’Amministrazione federale delle finanze19.
+finanziaria e contabilità dell’Amministrazione federale delle finanze21.
 Art. 21
 
 Disciplinamenti speciali
 
 Si applicano disciplinamenti speciali:
 
-19
-20
 21
+22
+23
 
 a.
 
-per la gestione di posteggi, disciplinata nell’ordinanza del 20 maggio 199220
+per la gestione di posteggi, disciplinata nell’ordinanza del 20 maggio 199222
 concernente l’assegnazione di posteggi nell’Amministrazione federale;
 
 b.
@@ -845,7 +848,7 @@ per l’utilizzazione e l’esercizio di strutture per il vitto, i quali saranno
 c.
 
 per l’utilizzazione e l’esercizio di appartamenti di servizio, disciplinati
-nell’articolo 90 dell’ordinanza del 3 luglio 200121 sul personale federale.
+nell’articolo 90 dell’ordinanza del 3 luglio 200123 sul personale federale.
 
 www.accounting.admin.ch
 RS 172.058.41
@@ -855,7 +858,7 @@ RS 172.220.111.3
 
 172.010.21
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 Sezione 5: Compiti speciali dell’UFCL
 Art. 22
@@ -1035,7 +1038,7 @@ costruzioni sostenibili.
 
 172.010.21
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
 
 4 Nel quadro della gestione immobiliare, essa ha la facoltà di:
 
@@ -1116,13 +1119,13 @@ Gestione immobiliare e logistica della Confederazione
 172.010.21
 
 Capitolo 3: Logistica
-Art. 3022
+Art. 3024
 
 Campo di applicazione
 
 1 Il presente capitolo si applica all’Amministrazione federale ai sensi degli articoli 7
 
-e 7a capoverso 1 lettere a e b OLOGA23.
+e 7a capoverso 1 lettere a e b OLOGA25.
 2 I seguenti destinatari di prestazioni e servizi richiedenti non inclusi nel capoverso 1
 
 possono, sulla base di convenzioni contrattuali e a prezzi che coprono i costi, ricevere dall’UFCL forniture dai suoi assortimenti nonché prestazioni editoriali:
@@ -1130,10 +1133,7 @@ a.
 
 le unità amministrative dell’Amministrazione federale ai sensi dell’articolo 7a capoverso 1 lettere c e d OLOGA;
 
-b.
-
-i Tribunali della Confederazione;
-
+b.26 i Tribunali della Confederazione e il Ministero pubblico della Confederazione;
 c.
 
 gli enti esterni incaricati di compiti amministrativi ai sensi dell’articolo 6
@@ -1149,46 +1149,50 @@ Compiti e competenze dell’UFCL
 
 1 L’UFCL costituisce per l’Amministrazione federale ai sensi degli articoli 7 e 7a
 
-capoverso 1 lettere a e b OLOGA24 il fornitore esclusivo di prestazioni in tutte le
-fasi del processo logistico.25
+capoverso 1 lettere a e b OLOGA27 il fornitore esclusivo di prestazioni in tutte le
+fasi del processo logistico.28
 2 Decide in merito alla produzione propria o agli acquisti, incluse le cooperazioni
 negli acquisti.
 3 È un servizio centrale d’acquisto della Confederazione conformemente all’articolo
 
-3 dell’ordinanza del 22 novembre 200626 concernente l’organizzazione degli acquisti pubblici della Confederazione (Org–OAPub).
+3 dell’ordinanza del 22 novembre 200629 concernente l’organizzazione degli acquisti pubblici della Confederazione (Org–OAPub).
 4 Assume per l’Amministrazione federale ai sensi degli articoli 7 e 7a capoverso 1
 lettere a e b OLOGA compiti di supervisione nei settori degli acquisti e mette a
-disposizione gli strumenti necessari al riguardo.27
+disposizione gli strumenti necessari al riguardo.30
 5 È un servizio specializzato e un organo di normalizzazione per l’equipaggiamento
 
 d’ufficio e l’arredamento dei locali nonché le pubblicazioni della Confederazione.
-6 È il servizio centralizzato d’acquisto e di diffusione per le pubblicazioni federali e
 
-gli stampati; decide quali canali di diffusione devono essere utilizzati.
-7 Tiene, gestisce e diffonde gli articoli normalizzati nei seguenti assortimenti:
-
-22
-23
 24
 25
 26
 27
+28
+29
+30
 
-Nuovo testo giusta il n. 1 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 RS 172.010.1
+Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5049).
 RS 172.010.1
-Nuovo testo giusta il n. 1 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 RS 172.056.15
-Nuovo testo giusta il n. 1 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 
 15
 
 172.010.21
 
-Organizzazione dell'Amministrazione federale
+Organizzazione dell’Amministrazione federale
+
+6 È il servizio centralizzato d’acquisto e di diffusione per le pubblicazioni federali e
+
+gli stampati; decide quali canali di diffusione devono essere utilizzati.
+7 Tiene, gestisce e diffonde gli articoli normalizzati nei seguenti assortimenti:
 
 a.
 
@@ -1241,6 +1245,9 @@ Gestione immobiliare
 
 divergenze di opinione nel settore del portafoglio immobiliare dell’UFCL
 devono essere regolate mediante intesa:
+
+16
+
 a.
 
 tra il gestore del portafoglio dell’UFCL e un membro della direzione o
@@ -1250,17 +1257,14 @@ b.
 
 tra il gestore del portafoglio dell’UFCL e l’AL-OU, per le questioni in relazione con il fabbisogno immobiliare.
 
+Gestione immobiliare e logistica della Confederazione
+
+172.010.21
+
 2 Qualora una soluzione d’intesa non sia raggiunta, decide il capo del settore costru-
 
 zioni dell’UFCL.
-
-16
-
-Gestione immobiliare e logistica della Confederazione
-
 Art. 34
-
-172.010.21
 
 Progetti immobiliari (progetti di costruzione)
 
@@ -1287,7 +1291,7 @@ Gestione commerciale d’immobili (computo delle prestazioni)
 Nei casi di divergenze d’opinione nel settore della gestione commerciale d’immobili
 (computo delle prestazioni) sono applicate procedure secondo livelli gerarchici
 progressivi conformemente alle direttive e istruzioni relative alla gestione finanziaria
-e alla tenuta dei conti dell’Amministrazione federale delle finanze28.
+e alla tenuta dei conti dell’Amministrazione federale delle finanze31.
 Art. 36
 
 Esercizio d’immobili
@@ -1313,12 +1317,19 @@ Logistica
 1 Per l’eliminazione di divergenze d’opinione nel settore della logistica sono compe-
 
 tenti, per l’UFCL, nel primo livello:
-
-28
-
 a.
 
+31
+
 il capo della Divisione distribuzione, per i processi relativi all’equipaggiamento d’ufficio e alle pubblicazioni;
+
+www.accounting.admin.ch
+
+17
+
+172.010.21
+
+Organizzazione dell’Amministrazione federale
 
 b.
 
@@ -1328,13 +1339,6 @@ c.
 
 il capo del settore di prestazioni MediaCenterBund, per i processi relativi
 alla produzione su mandato.
-www.accounting.admin.ch
-
-17
-
-172.010.21
-
-Organizzazione dell'Amministrazione federale
 
 2 Nel secondo livello è competente in tutti i casi il capo del settore Logistica.
 
@@ -1372,21 +1376,16 @@ per l’applicazione della presente ordinanza in materia di gestione immobiliare
 fatti salvi gli articoli 8 e 27.
 2 L’UFCL emana istruzioni per il settore della logistica. È fatta salva l’ordinanza del
 
-26 settembre 200329 sull’informatica nell’Amministrazione federale (OIAF).
+26 settembre 200332 sull’informatica nell’Amministrazione federale (OIAF).
 Art. 42
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 14 dicembre 199830 sulla gestione immobiliare e la logistica della
+L’ordinanza del 14 dicembre 199833 sulla gestione immobiliare e la logistica della
 Confederazione è abrogata.
-Art. 43
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2009.
-
-29
-30
+32
+33
 
 18
 
@@ -1394,15 +1393,27 @@ RS 172.010.58
 [RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. 2 n. 1 5047 all. II 1,
 2004 305 all. II 2, 2005 481, 2006 5613 art. 30 cpv. 2 n. 2, 2007 2819 5957 all. 4 n. II 1]
 
+Gestione immobiliare e logistica della Confederazione
+
+Art. 43
+
+172.010.21
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2009.
+
+19
+
 Esecuzione
 
 D
 
 E
 
-19
+20
 
-31
+34
 
 RU 2009 1061
 
@@ -1460,7 +1471,7 @@ Periodicità
 
 Pa
 
-Allegato 131
+Allegato 134
 (art. 8 cpv. 5)
 
 172.010.21
@@ -1490,9 +1501,9 @@ Disposizioni completive alle responsabilità in materia di gestione immobiliare 
 
 Responsabilità in materia di gestione immobiliare nel settore dei PF (diagramma delle funzioni)
 
-Gestione immobiliare e logistica della Confederazione
+Organizzazione dell’Amministrazione federale
 
-20
+21
 
 a. Pianificazione/gestione
 Pianificazione della manutenzione delle singole
@@ -1585,7 +1596,7 @@ Periodicità
 
 Compito/Attività
 
-Organizzazione dell'Amministrazione federale
+Gestione immobiliare e logistica della Confederazione
 
 P
 A
@@ -1621,7 +1632,7 @@ OCI settore dei PF
 
 172.010.21
 
-21
+22
 
 Tenuta dettagliata dei crediti d’investimento
 Pianificazione delle liquidità
@@ -1648,7 +1659,7 @@ acquisto < 10 mio. fr.
 
 Compito/Attività
 
-Gestione immobiliare e logistica della Confederazione
+Organizzazione dell’Amministrazione federale
 
 i
 
@@ -1738,7 +1749,7 @@ OCI settore dei PF
 
 172.010.21
 
-22
+23
 
 c. Rapporti
 Rapporti trimestrali, cambiamento di valore,
@@ -1795,7 +1806,7 @@ Periodicità
 
 Compito/Attività
 
-Organizzazione dell'Amministrazione federale
+Gestione immobiliare e logistica della Confederazione
 
 P
 
@@ -1818,9 +1829,9 @@ OCI settore dei PF
 
 172.010.21
 
-Gestione immobiliare e logistica della Confederazione
+Organizzazione dell’Amministrazione federale
 
-Allegato 232
+Allegato 235
 (art. 11 cpv. 2)
 
 Portafoglio immobiliare dell’UFCL: persone di contatto
@@ -1861,7 +1872,11 @@ Esercizio d’immobili
 – Esercizio d’immobili e pulizia
 – Mobilio di sostituzione
 
-32
+35
+
+24
+
+RU 2009 1061
 
 UFCL
 
@@ -1901,14 +1916,9 @@ CP Utenti
 
 AL-OU o AL-U
 
-RU 2009 1061
-
-23
+Gestione immobiliare e logistica della Confederazione
 
 172.010.21
-
-Organizzazione dell'Amministrazione federale
-
 Allegato 3
 (art. 16 cpv. 4)
 
@@ -1983,11 +1993,11 @@ dei posti di lavoro, prestazioni di servizi dell’UFCL);
 
 assicura l’informazione interna concernente il settore immobiliare.
 
-24
-
-Gestione immobiliare e logistica della Confederazione
+25
 
 172.010.21
+
+Organizzazione dell’Amministrazione federale
 
 3. Compiti dell’addetto alla logistica negli immobili utilizzati dalle OU (AL-U)
 L’addetto alla logistica presso gli immobili utilizzati dalle OU (AL-U) è subordinato
@@ -2072,12 +2082,13 @@ dirige il comitato d’esercizio in progetti di costruzione esigenti;
 
 determina il fabbisogno di mobilio e installazioni;
 
-25
+26
 
-172.010.21
+Gestione immobiliare e logistica della Confederazione
+
 4.9.
 
-Organizzazione dell'Amministrazione federale
+172.010.21
 
 collabora al coordinamento e all’organizzazione di nuovi arredamenti,
 installazione di nuovi posti di lavoro e traslochi;
@@ -2094,4 +2105,10 @@ provvede affinché siano allestite le liste dei difetti all’attenzione dell’
 
 assicura l’informazione interna in merito al progetto di costruzione.
 
-26
+27
+
+172.010.21
+
+28
+
+Organizzazione dell’Amministrazione federale

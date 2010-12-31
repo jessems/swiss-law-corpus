@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Verordnung vom 5. Dezember 2008 über das Immobilienmanagement und die Logistik des Bundes (VILB)"
 short: "VILB"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-857-20100801-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-857-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ die Logistik des Bundes
 172.010.21
 
 (VILB)
-vom 5. Dezember 2008 (Stand am 1. August 2010)
+vom 5. Dezember 2008 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -110,7 +110,8 @@ und -organisationen;
 
 d.
 
-Zentralisierung hoheitlich begründeter Datenausgaben auf Medien wie Papier, CD usw.;
+Zentralisierung hoheitlich begründeter Datenausgaben auf Medien wie
+Papier, CD usw.;
 
 e.
 
@@ -148,11 +149,8 @@ a.
 
 mit der Verwaltungsdelegation der Bundesversammlung über die Zusammenarbeit im Bereich des Immobilienmanagements für die Bundesversammlung und die Parlamentsdienste;
 
-b.
-
-nach den Artikeln 25a des Bundesgerichtsgesetzes vom 17. Juni 20057, 23a
-des Strafgerichtsgesetzes vom 4. Oktober 20028 und 27a des Verwaltungsgerichtsgesetzes vom 17. Juni 20059;
-
+b.7 nach Artikel 25a des Bundesgerichtsgesetzes vom 17. Juni 20058, den Artikeln 18 und 62 des Strafbehördenorganisationsgesetzes vom 19. März 20109
+und Artikel 27a des Verwaltungsgerichtsgesetzes vom 17. Juni 200510;
 c.
 
 mit der Schweizerischen Gemeinnützigen Gesellschaft (SGG) über die Zusammenarbeit betreffend das Rütli, namentlich im Bereich der Verwaltung,
@@ -164,7 +162,7 @@ gen auszuhandeln.
 3 Es kann Anpassungen der Vereinbarungen selbstständig vereinbaren, soweit es um
 
 administrativ-technische Fragen geht, die keine bedeutenden finanziellen Aufwendungen verursachen.
-Art. 510
+Art. 511
 
 Vereinbarungen mit anderen Institutionen
 
@@ -176,11 +174,12 @@ Leistungen im Immobilienmanagement erbringen für:
 9
 10
 11
+12
 
 a.
 
 Einheiten der Bundesverwaltung nach Artikel 7a Absatz 1 Buchstaben c
-und d RVOV11;
+und d RVOV12;
 
 b.
 
@@ -191,6 +190,8 @@ c.
 
 weitere öffentliche Verwaltungen.
 
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5049).
 SR 173.110
 SR 173.71
 SR 173.32
@@ -219,10 +220,8 @@ a.
 
 der Bundesversammlung sowie der Parlamentsdienste (Art. 4 Abs. 1 Bst. a);
 
-b.
-
-der eidgenössischen Gerichte (Art. 4 Abs. 1 Bst. b);
-
+b.13 der eidgenössischen Gerichte und der Bundesanwaltschaft (Art. 4 Abs. 1
+Bst. b);
 c.
 
 des Bundes im Ausland;
@@ -259,9 +258,8 @@ Begriffe
 
 Anlagen, die entweder im Eigentum oder im Besitz, insbesondere Miete, Pacht oder
 Leasing, des Bundes stehen.
-2 Das Immobilienmanagement umfasst die Gesamtheit aller Massnahmen zur De-
-
-ckung des Raumbedarfs der Bundesverwaltung sowie zur Wahrung der Interessen
+2 Das Immobilienmanagement umfasst die Gesamtheit aller Massnahmen zur
+Deckung des Raumbedarfs der Bundesverwaltung sowie zur Wahrung der Interessen
 des Bundes als Liegenschaftseigentümer und -besitzer sowie als Bauherr, Liegenschaftsbewirtschafter und -betreiber.
 3 Als BLO werden die organisatorischen Einheiten bezeichnet, welche für das Im-
 
@@ -270,8 +268,12 @@ sind.
 4 Als Benutzerorganisationen (BO) werden die organisatorischen Einheiten bezeich-
 
 net, die eine oder mehrere Immobilien nutzen.
+13
 
 4
+
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5049).
 
 Immobilienmanagement und Logistik des Bundes
 
@@ -357,7 +359,7 @@ f.
 
 Nachhaltige Entwicklung: Sie berücksichtigen in allen Phasen des Immobilienmanagements in ausgewogener Weise die wirtschaftliche Leistungsfähigkeit, die ökologische Verantwortung und die gesellschaftlichen Bedürfnisse. Massgebend sind dabei die Empfehlungen «Nachhaltiges Bauen» der
 Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen
-Bauherren (KBOB)12.
+Bauherren (KBOB)14.
 
 3 Im Bereich der dispositiven Steuerung der Projekte erfüllen die BLO insbesondere
 
@@ -392,7 +394,7 @@ das EFD zuständig.
 Bereich der operativen Steuerung erfüllen die BLO insbesondere folgende
 Aufgaben:
 
-12
+14
 
 6
 
@@ -458,7 +460,7 @@ BLO können im Rahmen der von den eidgenössischen Räten bewilligten
 Verpflichtungs- und Voranschlagskredite sowie der Vorgaben des zuständigen
 Departementes in ihrem Zuständigkeitsbereich alle Geschäfte selbstständig erledigen. Insbesondere haben sie folgende Befugnisse:
 
-13
+15
 
 a.
 
@@ -480,7 +482,7 @@ Miete und Pacht von Immobilien für die Bundesverwaltung;
 
 e.
 
-Abschluss von Leasinggeschäften im Rahmen von Artikel 52 der Finanzhaushaltverordnung vom 5. April 200613;
+Abschluss von Leasinggeschäften im Rahmen von Artikel 52 der Finanzhaushaltverordnung vom 5. April 200615;
 SR 611.01
 
 7
@@ -491,7 +493,8 @@ Organisation der Bundesverwaltung
 
 f.
 
-verbindliche Definition von Standards bezüglich Bau, Flächenzuteilung, Inneneinrichtung, Liegenschaftsbewirtschaftung und -betrieb;
+verbindliche Definition von Standards bezüglich Bau, Flächenzuteilung,
+Inneneinrichtung, Liegenschaftsbewirtschaftung und -betrieb;
 
 g.
 
@@ -615,9 +618,11 @@ Art. 17
 
 Anträge der BO
 
-1 Die BO formulieren, begründen und beantragen ihre Immobilienbedürfnisse ge-
+1 Die
 
-mäss den Vorgaben des BBL.
+BO formulieren, begründen und beantragen ihre Immobilienbedürfnisse
+gemäss den Vorgaben des BBL.
+
 2 Sie müssen in ihren Anträgen den betriebswirtschaftlichen Nachweis ihrer Bedürf-
 
 nisse erbringen.
@@ -625,9 +630,6 @@ nisse erbringen.
 
 und Empfehlung des zuständigen GS beziehungsweise der anderen vorgesetzten
 Stelle ein; ausgenommen sind Anträge für bauliche Klein- und Unterhaltsmassnahmen.
-4 Das GS beziehungsweise die andere vorgesetzte Stelle prüft, beurteilt und priori-
-
-siert die Anträge, gleicht sie mit der Entwicklungsstrategie und der langfristigen
 
 9
 
@@ -635,6 +637,9 @@ siert die Anträge, gleicht sie mit der Entwicklungsstrategie und der langfristi
 
 Organisation der Bundesverwaltung
 
+4 Das GS beziehungsweise die andere vorgesetzte Stelle prüft, beurteilt und priori-
+
+siert die Anträge, gleicht sie mit der Entwicklungsstrategie und der langfristigen
 Planung des Departements oder ihrer Organisationseinheit ab, gibt die Empfehlung
 dazu ab und leitet die Anträge mit einer Begründung an das BBL weiter.
 Art. 18
@@ -699,28 +704,17 @@ Rechte und Pflichten der BO im Rahmen der Zusammenarbeit
 
 1 Die BO der Bundesverwaltung nach den Artikeln 7 und 7a Absatz 1 Buchstaben a
 
-und b RVOV14 müssen die Leistungen umfassend beim BBL beziehen.15
+und b RVOV16 müssen die Leistungen umfassend beim BBL beziehen.17
 2 Die BO der Bundesverwaltung nach Artikel 7a Absatz 1 Buchstaben c und d
 
 RVOV sowie externe Träger von Verwaltungsaufgaben im Sinne von Artikel 6
-Absatz 3 erster Satz RVOV und weitere öffentliche Verwaltungen können die Leistungen beim BBL aufgrund einer vertraglichen Vereinbarung beziehen.16
-3 Die BO arbeiten mit dem BBL zur Erreichung der Ziele nach Artikel 2 in den
+Absatz 3 erster Satz RVOV und weitere öffentliche Verwaltungen können die Leistungen beim BBL aufgrund einer vertraglichen Vereinbarung beziehen.18
 
-folgenden Bereichen zusammen:
-
-14
-15
 16
+17
+18
 
 10
-
-a.
-
-Raumbelegung und Nutzungsverdichtung;
-
-b.
-
-Planung und Optimierung nutzerspezifischer Betriebsabläufe;
 
 SR 172.010.1
 Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
@@ -731,6 +725,17 @@ Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 
 Immobilienmanagement und Logistik des Bundes
 
 172.010.21
+
+3 Die BO arbeiten mit dem BBL zur Erreichung der Ziele nach Artikel 2 in den
+
+folgenden Bereichen zusammen:
+a.
+
+Raumbelegung und Nutzungsverdichtung;
+
+b.
+
+Planung und Optimierung nutzerspezifischer Betriebsabläufe;
 
 c.
 
@@ -797,20 +802,28 @@ spezifischen Rechte und Pflichten in einem besonderen «Rahmen-Service-LevelAgre
 Verordnung den Rahmen.
 2 Die Abwicklung richtet sich nach den Richtlinien und Weisungen zur Haushalt-
 
-und Rechnungsführung Bund der Eidgenössischen Finanzverwaltung17.
+und Rechnungsführung Bund der Eidgenössischen Finanzverwaltung19.
 Art. 21
 
 Besondere Regelungen
 
 Besondere Regelungen gelten für:
-
-17
-18
-
 a.
 
+19
+20
+
 die Bewirtschaftung von Parkplätzen; sie ist in der Verordnung vom 20. Mai
-199218 über die Zuteilung von Parkplätzen in der Bundesverwaltung geregelt;
+199220 über die Zuteilung von Parkplätzen in der Bundesverwaltung geregelt;
+
+www.accounting.admin.ch
+SR 172.058.41
+
+11
+
+172.010.21
+
+Organisation der Bundesverwaltung
 
 b.
 
@@ -820,15 +833,7 @@ einer Vereinbarung zwischen dem BBL und dem Eidgenössischen Personalamt geregel
 c.
 
 die Nutzung und den Betrieb von Dienstwohnungen; für sie gilt Artikel 90
-der Bundespersonalverordnung vom 3. Juli 200119.
-www.accounting.admin.ch
-SR 172.058.41
-
-11
-
-172.010.21
-
-Organisation der Bundesverwaltung
+der Bundespersonalverordnung vom 3. Juli 200121.
 
 5. Abschnitt: Besondere Aufgaben des BBL
 Art. 22
@@ -887,6 +892,16 @@ FIPOI
 Das BBL stellt Mitglieder in den statutarischen Gremien der FIPOI (Fondation des
 Immeubles pour les Organisations Internationales) in Genf.
 
+21
+
+12
+
+SR 172.220.111.3
+
+Immobilienmanagement und Logistik des Bundes
+
+172.010.21
+
 6. Abschnitt:
 Koordinationskonferenz der Bau- und Liegenschaftsorgane der
 öffentlichen Bauherren und Zuständigkeit des EFD
@@ -896,10 +911,6 @@ Koordinationskonferenz der Bau- und Liegenschaftsorgane
 der öffentlichen Bauherren
 
 1 Die KBOB ist ein Gremium, dem mindestens angehören:
-
-19
-
-12
 
 a.
 
@@ -912,11 +923,6 @@ das Bundesamt für Strassen;
 c.
 
 das Bundesamt für Verkehr.
-SR 172.220.111.3
-
-Immobilienmanagement und Logistik des Bundes
-
-172.010.21
 
 2 Die KBOB kann weitere Mitglieder aufnehmen, insbesondere andere Bundesämter
 
@@ -978,6 +984,11 @@ des Bundes.
 e.
 
 Sie berücksichtigt die nachhaltige Entwicklung.
+13
+
+172.010.21
+
+Organisation der Bundesverwaltung
 
 f.
 
@@ -985,7 +996,8 @@ Sie berücksichtigt kulturelle Belange.
 
 g.
 
-Sie bietet regelmässig Aus- und Weiterbildungskurse zur Förderung der Zusammenarbeit im Immobilienbereich des Bundes für die im Immobilienmanagement tätigen Mitarbeiterinnen und Mitarbeiter an.
+Sie bietet regelmässig Aus- und Weiterbildungskurse zur Förderung der
+Zusammenarbeit im Immobilienbereich des Bundes für die im Immobilienmanagement tätigen Mitarbeiterinnen und Mitarbeiter an.
 
 3 Sie nimmt insbesondere in den folgenden Bereichen Koordinationsaufgaben wahr:
 
@@ -996,12 +1008,6 @@ Beschaffungs- und Vertragswesen;
 b.
 
 Preisänderungsfragen;
-
-13
-
-172.010.21
-
-Organisation der Bundesverwaltung
 
 c.
 
@@ -1061,12 +1067,17 @@ ETH-Bereich wird er als Bestandteil der Botschaft zum Voranschlag beantragt.
 
 Vorhaben sowie zum Betrieb von Immobilien erforderlichen Voranschlagskredite
 im jeweiligen Voranschlag.
+
+14
+
+Immobilienmanagement und Logistik des Bundes
+
+172.010.21
+
 4 In den Botschaften nach Absatz 2 werden für Vorhaben nach Absatz 1 Buchstabe a
 
 die voraussichtlichen jährlichen Betriebs- und Folgekosten des Gebäudes offengelegt.
 5 Die BLO können im Rahmen des Immobilienmanagements:
-
-14
 
 a.
 
@@ -1080,11 +1091,7 @@ c.
 
 Verpflichtungs- und Voranschlagskredite verwalten.
 
-Immobilienmanagement und Logistik des Bundes
-
 Art. 29
-
-172.010.21
 
 Finanzielle Steuerung
 
@@ -1092,13 +1099,13 @@ Die BLO erstellen für ihren jeweiligen Zuständigkeitsbereich jährlich rollend
 vierjährige sowie eine längerfristige Investitionsplanung für das Immobilienmanagement.
 
 3. Kapitel: Logistik
-Art. 3020
+Art. 3022
 
 Geltungsbereich
 
 1 Dieses Kapitel gilt für die Bundesverwaltung nach den Artikeln 7 und 7a Absatz 1
 
-Buchstaben a und b RVOV21.
+Buchstaben a und b RVOV23.
 2 Die folgenden Leistungsbezüger und Bedarfsstellen, die nicht von Absatz 1 erfasst
 
 sind, können vom BBL aufgrund vertraglicher Vereinbarungen zu kostendeckenden
@@ -1108,13 +1115,11 @@ a.
 die Einheiten der Bundesverwaltung nach Artikel 7a Absatz 1 Buchstaben c
 und d RVOV;
 
-b.
-
-die eidgenössischen Gerichte;
-
+b.24 die eidgenössischen Gerichte und die Bundesanwaltschaft;
 c.
 
-die externen Träger von Verwaltungsaufgaben im Sinne von Artikel 6 Absatz 3 erster Satz RVOV;
+die externen Träger von Verwaltungsaufgaben im Sinne von Artikel 6
+Absatz 3 erster Satz RVOV;
 
 d.
 
@@ -1126,32 +1131,20 @@ Aufgaben und Befugnisse des BBL
 
 1 Das BBL ist für die Bundesverwaltung nach den Artikeln 7 und 7a Absatz 1 Buch-
 
-staben a und b RVOV22 ausschliesslicher Leistungserbringer in allen Phasen des
-Logistikprozesses.23
-2 Es entscheidet über Eigenproduktion oder Beschaffung einschliesslich Beschaf-
-
-fungskooperationen.
-3 Es ist eine zentrale Beschaffungsstelle des Bundes gemäss Artikel 3 der Verord-
-
-nung vom 22. November 200624 über die Organisation des öffentlichen Beschaffungswesens des Bundes.
-4 Es nimmt für die Bundesverwaltung nach den Artikeln 7 und 7a Absatz 1 Buchsta-
-
-ben a und b RVOV Controlling-Aufgaben im Bereich des Beschaffungswesens wahr
-und stellt die dafür notwendigen Instrumente zur Verfügung.25
-20
-21
+staben a und b RVOV25 ausschliesslicher Leistungserbringer in allen Phasen des
+Logistikprozesses.26
 22
 23
 24
 25
+26
 
 Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
 SR 172.010.1
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5049).
 SR 172.010.1
-Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
-SR 172.056.15
 Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
 
@@ -1161,6 +1154,16 @@ Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 
 
 Organisation der Bundesverwaltung
 
+2 Es entscheidet über Eigenproduktion oder Beschaffung einschliesslich Beschaf-
+
+fungskooperationen.
+3 Es ist eine zentrale Beschaffungsstelle des Bundes gemäss Artikel 3 der Verord-
+
+nung vom 22. November 200627 über die Organisation des öffentlichen Beschaffungswesens des Bundes.
+4 Es nimmt für die Bundesverwaltung nach den Artikeln 7 und 7a Absatz 1 Buchsta-
+
+ben a und b RVOV Controlling-Aufgaben im Bereich des Beschaffungswesens wahr
+und stellt die dafür notwendigen Instrumente zur Verfügung.28
 5 Es ist Fachstelle und Standardisierungsorgan für die Bereiche Büroausrüstung und
 
 Raumausstattung sowie für die Publikationen des Bundes.
@@ -1208,6 +1211,18 @@ der Logistik sind nach Möglichkeit in gegenseitigem Einvernehmen auszuräumen.
 3 Für den Bereich des Immobilienmanagements legen die BLO das Verfahren und
 
 die Eskalationsstufen fest.
+27
+28
+
+16
+
+SR 172.056.15
+Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+
+Immobilienmanagement und Logistik des Bundes
+
+172.010.21
 
 2. Abschnitt:
 Im Bereich des BBL-Immobilienportfolios und der Logistik
@@ -1221,16 +1236,10 @@ im Bereich des BBL-Immobilienportfolios sind in
 gegenseitigem Einvernehmen auszuräumen:
 a.
 
-16
-
 bei Fragen im Zusammenhang mit der strategischen Planung: zwischen der
 Portfoliomanagerin oder dem Portfoliomanager des BBL und einem Geschäftsleitungsmitglied oder der oder dem IL-BO;
 
-Immobilienmanagement und Logistik des Bundes
-
 b.
-
-172.010.21
 
 bei Fragen im Zusammenhang mit einem Immobilienbedürfnis: zwischen
 der Portfoliomanagerin oder dem Portfoliomanager des BBL und der oder
@@ -1269,16 +1278,27 @@ In der kaufmännischen Gebäudebewirtschaftung
 Bei Meinungsverschiedenheiten in der kaufmännischen Gebäudebewirtschaftung
 (Leistungsverrechnung) kommt das Eskalationsverfahren gemäss den Richtlinien
 und Weisungen zur Haushalt- und Rechnungsführung Bund der Eidgenössischen
-Finanzverwaltung26 zur Anwendung.
+Finanzverwaltung29 zur Anwendung.
 Art. 36
 
 Im Immobilienbetrieb
 
 1 Meinungsverschiedenheiten
 
-im Immobilienbetrieb (Unterhalt oder Kleinmassnahmen, Gebäudebetrieb, Reinigung) sind in gegenseitigem Einvernehmen auszuräumen zwischen der oder dem Objektverantwortlichen des BBL und der oder dem
-IL-BO beziehungsweise der oder dem IL-SO.
+im Immobilienbetrieb (Unterhalt oder Kleinmassnahmen, Gebäudebetrieb, Reinigung) sind in gegenseitigem Einvernehmen auszu-
 
+29
+
+www.accounting.admin.ch
+
+17
+
+172.010.21
+
+Organisation der Bundesverwaltung
+
+räumen zwischen der oder dem Objektverantwortlichen des BBL und der oder dem
+IL-BO beziehungsweise der oder dem IL-SO.
 2 Kommt keine einvernehmliche Lösung zustande, so entscheidet die Leiterin oder
 
 der Leiter der Abteilung Objektmanagement des BBL.
@@ -1289,17 +1309,7 @@ Stelle der oder des IL-BO beziehungsweise der oder des IL-SO nach einer einverne
 4 Kommt keine einvernehmliche Lösung zustande, so entscheidet die Leiterin oder
 
 der Leiter des Bereichs Bauten des BBL.
-
-26
-
-www.accounting.admin.ch
-
-17
-
-172.010.21
 Art. 37
-
-Organisation der Bundesverwaltung
 
 In der Logistik
 
@@ -1347,6 +1357,12 @@ Vorbehalt abweichender Regelungen
 Vorbehalten bleiben abweichende Vermittlungs- und Schiedsverfahren bei Streitigkeiten, Meinungsverschiedenheiten oder strittigen Ansprüchen in Vereinbarungen
 gemäss Artikel 4.
 
+18
+
+Immobilienmanagement und Logistik des Bundes
+
+172.010.21
+
 5. Kapitel: Schlussbestimmungen
 Art. 41
 
@@ -1359,23 +1375,13 @@ Die Artikel 8 und 27 bleiben vorbehalten.
 2 Das
 
 BBL erlässt Weisungen für den Bereich Logistik. Vorbehalten bleibt die
-Bundesinformatikverordnung vom 26. September 200327.
-
-27
-
-18
-
-SR 172.010.58
-
-Immobilienmanagement und Logistik des Bundes
+Bundesinformatikverordnung vom 26. September 200330.
 
 Art. 42
 
-172.010.21
-
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Dezember 199828 über das Immobilienmanagement und
+Die Verordnung vom 14. Dezember 199831 über das Immobilienmanagement und
 die Logistik des Bundes wird aufgehoben.
 Art. 43
 
@@ -1383,8 +1389,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-28
+30
+31
 
+SR 172.010.58
 [AS 1999 1167, 2000 1227 Anhang Ziff. II 3, 2002 2047, 2003 4501 Anhang 2 Ziff. 1
 5047 Anhang Ziff. II 1, 2004 305 Anhang Ziff. II 2, 2005 481, 2006 5613 Art. 30 Abs. 2
 Ziff. 2, 2007 2819 5957 Anhang 4 Ziff. II 1]
