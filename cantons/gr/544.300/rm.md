@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.300"
 title: "Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/44756/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44759/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8316"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ tgadas confurm al senn las prescripziuns da la LPS 5), da l'ordinaziun ch'è
 4) CS 831.30
 5) CS 831.30
 
-1-1-2008
+1-1-2011
 
 1
 
@@ -72,17 +72,21 @@ d'impediments
 Limitaziun da
 l'indemnisaziun
 
-Art. 4
-En cas d'ina dimora en ina chasa vegnan messas a quint maximalmain las
-tariffas maximalas che vegnan fixadas dal chantun per las chasas da dimora ch'el sustegna cun contribuziuns (chasas da persunas attempadas e da
-tgira) respectivamain las taxas che vegnan fixadas dal chantun (instituziuns per persunas cun impediments).
+Art. 4 3)
+Sch'ina persuna stat en ina chasa da dimora, vegnan messas a quint
+maximalmain las participaziuns maximalas als custs tras ils abitants da
+chasas da persunas attempadas e da tgira e da gruppas da tgira che vegnan
+menziunadas sin la glista da las chasas da tgira (chasas da persunas
+attempadas e da tgira) respectivamain las tariffas per las instituziuns per
+persunas cun impediments ch'èn fixadas en la lescha davart la promoziun
+da persunas cun impediments.
 Art. 5
 Per expensas persunalas da persunas che vivan permanentamain u per in
 temp pli lung en ina chasa da dimora u en in ospital vegn concedida ina
 quota da 27 pertschient da l'import per ils bains generals ch'èn necessaris
 per viver per persunas che vivan sulettas.
-Art. 6 3)
-Per persunas che retschaivan ina renta da vegliadetgna e che vivan en chasas da dimora u en ospitals sto vegnir calculà il consum da facultad per
+Art. 6
+Per persunas che retschaivan ina renta da vegliadetgna e che vivan en chasas da dimora u en ospitals sto vegnir calculà il consum da la facultad per
 l'emprim onn da la retratga cun in tschintgavel.
 Art. 7
 1
@@ -98,26 +102,27 @@ Art. 8
 L'indemnisaziun da custs pervia da malsogna e pervia d'impediments è
 limitada a maximalmain:
 a) 25 000 francs l'onn per las suandantas persunas che vivan a chasa:
-1. persunas che vivan sulettas e persunas vaivas,
 1
 
 1) CS 831.301
 2) CS 831.10
-3) versiun tenor l'art. 47 da la lescha per promover la tgira da persunas malsaunas;
+3) versiun tenor l'art. 47 da la lescha per promover la tgira da persunas malsaunas,
 
-DG 506.000
+DG 506.000; entrà en vigur il 1. da schaner 2011
 4) CS 831.30
 
 2
 
-1-1-2008
+1-1-2011
 
 Lescha chantunala davart las prestaziuns supplementaras
 
 544.300
 
+1.
 2.
 
+persunas che vivan sulettas e persunas vaivas,
 conjugals ubain partenarias registradas e partenaris registrads da
 persunas che vivan en ina chasa da dimora u en in ospital;
 b) 50 000 francs l'onn per conjugals che vivan a chasa;
@@ -162,7 +167,7 @@ Organisaziun e procedura
 Art. 11
 La regenza surveglia l'execuziun da questa lescha.
 
-1-1-2008
+1-1-2011
 
 Surveglianza
 
@@ -222,7 +227,7 @@ Tgi che fa valair ina prestaziun supplementara per sasezza respectivamain per sa
 u tgi che ha il dretg d'inoltrar ina dumonda, sto dar a la cassa da cumpensaziun da la AVS tut las infurmaziuns confurm a la vardad e metter a disposiziun ils documents ch'èn necessaris per examinar las relaziuns decisivas sco er infurmar tala, sch'igl ha dà midadas tar las relaziuns persunalas
 ed economicas.
 
-1-1-2008
+1-1-2011
 
 Lescha chantunala davart las prestaziuns supplementaras
 
@@ -269,6 +274,6 @@ Entrada en vigur
 3) CUL 1966, 147
 4) mess en vigur cun CR dals 27 da november 2007 per il 1. da schaner 2008
 
-1-1-2008
+1-1-2011
 
 5
