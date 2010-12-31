@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.5"
 title: "Arrêté sur l'organisation et le fonctionnement d'une commission d'experts en matière de cadastre viticole"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/53129/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9992"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ commission d'experts en matière de cadastre viticole
 
 Etat au
 er
-1 juillet 2009
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance sur la viticulture et l'importation de vin (ordonnance sur le vin),
@@ -54,7 +54,6 @@ Elle enregistre les plantations soumises à notification obligatoire, soit toute
 les plantations uniques de 400 m2 au maximum, plantées conformément à
 l'article 2, alinéa 4, de l'ordonnance sur le vin, destinées exclusivement aux
 besoins privés de l'exploitant.
-
 Composition et
 nomination
 
@@ -71,7 +70,6 @@ c) l'expert viticole de la commission foncière rurale.
 
 Les membres de la commission sont nommés pour une durée de quatre ans
 par le Conseil d'Etat, sur proposition du chef du Département de l'économie.
-
 Fonctionnement
 1. En général
 
@@ -112,7 +110,6 @@ critères techniques, à l'exclusion de toute considération économique.
 
 Les préavis du service de l'aménagement du territoire et du service de la
 faune, des forêts et de la nature sont requis d'office.
-
 3
 
 Les délibérations sont dirigées par le président.
@@ -121,7 +118,6 @@ Les délibérations sont dirigées par le président.
 
 Sept membres doivent être présents pour que la commission puisse délibérer
 valablement. L'article 4, alinéa 2, demeure réservé.
-
 5
 
 La commission statue à la majorité des membres présents.
@@ -132,23 +128,31 @@ Le président ne vote pas, mais il départage en cas d'égalité.
 
 Recours
 
-Art. 65) 1Les décisions prises par la commission en vertu du présent
+5)
+
+1
+
+Art. 6
+Les décisions prises par la commission en vertu du présent
 règlement peuvent faire l'objet d'un recours auprès du Département de
-l'économie, puis du Tribunal administratif. La loi sur la procédure et la
-juridiction administratives est applicable.
+l'économie, puis du Tribunal cantonal. La loi sur la procédure et la juridiction
+administratives est applicable.
 2
 
 Le département saisi du recours peut faire procéder à une expertise par des
 experts choisis à l'extérieur du canton.
+6)
+
 Application
 
-Art. 76) Le Département de l'économie est chargé du présent arrêté.
+Art. 7
 
 Entrée en vigueur
 et publication
 
 Art. 8
 
+Le Département de l'économie est chargé du présent arrêté.
 1
 
 Le présent arrêté entre immédiatement en vigueur.
@@ -165,5 +169,7 @@ neuchâteloise.
 2
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
