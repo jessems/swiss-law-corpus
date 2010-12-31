@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.2"
 title: "Stellenvermittlungsverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126143/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/126147/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22577"
 format: "pdf"
 ---
@@ -15,28 +15,28 @@ format: "pdf"
 Ordonnance
 sur le placement du personnel (OPlac)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 30, alinéa 3 et l’article 31, alinéa 2 de la loi du 16 septembre 2004 sur le personnel (LPers)
+vu l'article 30, alinéa 3 et l'article 31, alinéa 2 de la loi du 16 septembre 2004 sur le personnel (LPers)
 [RSB 153.01],
 sur proposition de la Direction des finances,
 arrête:
 1. Dispositions générales
 Art. 1
 But et principe
-1 La présente ordonnance a pour but de faciliter le placement du personnel à l’intérieur et à l’extérieur de
+1 La présente ordonnance a pour but de faciliter le placement du personnel à l'intérieur et à l'extérieur de
 
-l’administration cantonale afin d’éviter le licenciement d'agents ou d'agentes dans les cas suivants:
+l'administration cantonale afin d'éviter le licenciement d'agents ou d'agentes dans les cas suivants:
 a
 
-suppression de postes résultant de mesures d’assainissement des finances,
+suppression de postes résultant de mesures d'assainissement des finances,
 
 b
 
 perte de poste liée à une modification des exigences ou à une suppression de postes dans le
 cadre de restructurations.
 
-2 Les Directions et la Chancellerie d’Etat s’efforcent en priorité de trouver pour les agents et agentes
+2 Les Directions, la Chancellerie d'Etat et la Direction de la magistrature s'efforcent en priorité de trouver
 
-concernés un poste dans la même Direction ou à la Chancellerie d’Etat.
+un poste dans leur domaine d'attribution pour les agents et agentes concernés. [Teneur du 18. 8. 2010]
 Art. 2
 Champ d’application
 1 La présente ordonnance s’applique à l’ensemble des employés et employées du canton ainsi qu’au
@@ -99,13 +99,14 @@ subordonné à l’Office du personnel.
 tâches. En particulier, il tient un registre des personnes à placer.
 Art. 4
 Compétence, coordination SCP
-1 L'application de la présente ordonnance ressortit aux Directions et à la Chancellerie d’Etat. Le SCP leur
+1 L'application de la présente ordonnance ressortit aux Directions, à la Chancellerie d'Etat et à la Direction
 
-apporte son concours.
-2 Les Directions et la Chancellerie d’Etat désignent, dans leur domaine d’attribution, une personne
+de la magistrature [Teneur du 18. 8. 2010] . Le SCP leur apporte son concours.
+2 Les Directions, la Chancellerie d'Etat et la Direction de la magistrature désignent, dans leur domaine
 
-responsable de la coordination SCP. Cette personne assure la mise en œ uvre des tâches confiées aux
-Directions et à la Chancellerie d’Etat par la présente ordonnance et la liaison avec le SCP.
+d'attribution, une personne responsable de la coordination SCP. Cette personne assure la mise en œuvre
+des tâches confiées aux Directions, à la Chancellerie d'Etat, aux autorités judiciaires et au Ministère public
+par la présente ordonnance et la liaison avec le SCP. [Teneur du 18. 8. 2010]
 Art. 5
 Priorité aux candidatures internes à l’administration cantonale
 1 Tous les services de l’administration cantonale qui ont un poste à pourvoir examinent en premier lieu les
@@ -368,10 +369,11 @@ personne concernée une rigueur particulière au sens de l’article 16.
 Art. 14
 
 Maintien du gain assuré
-1 Si l’entrée en fonction à un nouveau poste implique une réduction acceptable du traitement, l’ancien
+1 Si l'entrée en fonction à un nouveau poste implique une réduction acceptable du traitement, l'ancien
 
-gain assuré auprès de l’institution de prévoyance est maintenu. L’employeur ainsi que l’employé ou
-l'employée versent les cotisations prescrites par la loi pour l’ancien gain assuré.
+gain assuré est maintenu, pour autant que les règlements de l'institution de prévoyance compétente
+l'autorisent. Si le gain assuré est inchangé, l'employeur ainsi que l'employé ou l'employée versent les
+cotisations prescrites par la loi pour l'ancien gain assuré. [Teneur du 18. 8. 2010]
 2 Le gain assuré est ajusté en fonction de la nouvelle situation à la demande de la personne concernée.
 
 Art. 15
@@ -406,7 +408,7 @@ déterminer les prestations versées suite à un licenciement non fautif.
 3 La présente ordonnance est applicable à ces personnes lorsque les rapports de travail prennent fin du
 
 fait de la suppression d’un poste à durée déterminée.
-4. Offre d’emploi acceptable
+4. Offre d'emploi acceptable
 Art. 18
 Devoir d’information du SCP
 Le SCP adresse à l’autorité de nomination, au plus tard deux mois avant la fin des rapports de travail
@@ -448,7 +450,7 @@ Art. 23
 Un poste vacant peut être mis au concours à l’extérieur de l’administration, d'entente avec le SCP,
 lorsqu’il n’y a pas de candidat ou de candidate susceptible d’occuper le poste concerné parmi les agents
 et agentes menacés de licenciement.
-6. Aide à la recherche d’emploi à l’extérieur de l’administration
+6. Aide à la recherche d'emploi à l'extérieur de l'administration
 Art. 24
 Programme d’aide à la recherche d’emploi
 1 Tout agent ou agente menacée de licenciement peut demander à participer au programme d'aide à la
@@ -478,37 +480,40 @@ emploi de son obligation de travailler avant la fin du délai de licenciement.
 
 cantonale, mais au plus tard à l’expiration du délai de licenciement.
 Art. 26
-Période d’essai auprès d’un employeur extérieur à l’administration cantonale
-1 L’agent ou l’agente et son futur employeur extérieur à l’administration cantonale peuvent demander que
+Période d'essai auprès d'un employeur extérieur à l'administration cantonale
+1 L'agent ou l'agente et son futur employeur extérieur à l'administration cantonale peuvent demander que
 
-soit effectuée une période d’essai, pour autant que la décision de résiliation des rapports de travail de la
+soit effectuée une période d'essai, pour autant que la décision de résiliation des rapports de travail de la
 personne concernée ait été rendue.
-2 La période d’essai dure en règle générale un mois et peut exceptionnellement atteindre trois mois, mais
+2 La période d'essai dure en règle générale un mois et peut exceptionnellement atteindre trois mois, mais
 
 elle se termine au plus tard à la date de la fin des rapports de travail fixée dans la décision de
-licenciement. La durée de la période d'essai doit être fixée par écrit à l’avance; elle ne peut pas être
+licenciement. La durée de la période d'essai doit être fixée par écrit à l'avance; elle ne peut pas être
 prolongée.
 
-3 La personne qui effectue une période d’essai reçoit du canton, jusqu’à la fin de celle-ci, le salaire qu’elle
+3 La personne qui effectue une période d'essai reçoit du canton, jusqu'à la fin de celle-ci, le salaire qu'elle
 
 percevait dans ses fonctions antérieures, et sa situation au regard des assurances reste inchangée. Les
 rapports de travail avec le canton sont maintenus bien que le travail soit déjà accompli en faveur de
-l’employeur extérieur à l’administration cantonale.
-4 Le service dans lequel l’agent ou l’agente exerçait ses fonctions jusque-là conclut avec l’employeur
+l'employeur extérieur à l'administration cantonale.
+4 Le service dans lequel l'agent ou l'agente exerçait ses fonctions jusque-là conclut avec l'employeur
 
-extérieur à l’administration cantonale un contrat réglant l’indemnité à verser pour le travail fourni par la
+extérieur à l'administration cantonale un contrat réglant l'indemnité à verser pour le travail fourni par la
 personne placée; à cet effet, le service fait appel au concours de la Direction des finances (Office du
-personnel). Cette indemnité revêt si possible la forme d’un montant forfaitaire correspondant au traitement
-que le canton verse à l’agent ou à l’agente placée en application de l’alinéa 3. Le contrat est établi selon
-un modèle fourni par la Direction des finances (Office du personnel).
+personnel) ou de la Direction de la magistrature [Teneur du 18. 8. 2010] . Cette indemnité revêt si possible la
+forme d'un montant forfaitaire correspondant au traitement que le canton verse à l'agent ou à l'agente
+placée en application de l'alinéa 3. Le contrat est établi selon un modèle fourni par la Direction des
+finances (Office du personnel).
 7. Dispositions finales
 Art. 27
 Suspension de dispositions
-1 Lorsqu’il n'a pas d’agent ou d’agente à placer, le SCP en informe les Directions et la Chancellerie d’Etat.
+1 Lorsqu'il n'a pas d'agent ou d'agente à placer, le SCP en informe les Directions, la Chancellerie d'Etat et
 
-Dans ce cas, l’application de l'article 9, alinéa 1 et de l'article 23 est suspendue.
-2 La suspension dure jusqu'à nouvel avis du SCP aux Directions et à la Chancellerie d’Etat.
+la Direction de la magistrature [Teneur du 18. 8. 2010] . Dans ce cas, l'application de l'article 9, alinéa 1 et
+de l'article 23 est suspendue.
+2 La suspension dure jusqu'à nouvel avis du SCP aux Directions, à la Chancellerie d'Etat et à la Direction
 
+de la magistrature [Teneur du 18. 8. 2010] .
 Art. 28
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juillet 2005.
@@ -524,3 +529,5 @@ Modifications
 ROB 06–76 (II.); O sur l'Université (OUni); en vigueur dès le 1. 9. 2006
 15.10.2008 O
 ROB 08–114 (II.); Osur le personnel (OPers); en vigueur dès le 1. 1. 2009
+18.8.2010 O
+ROB 10–65 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2011
