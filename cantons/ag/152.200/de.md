@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/2341/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/2343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Organisation des Grossen Rates und über den
 Verkehr zwischen dem Grossen Rat, dem Regierungsrat
 und dem Obergericht (Geschäftsverkehrsgesetz, GVG)
-Vom 19. Juni 1990 (Stand 1. April 2009)
+Vom 19. Juni 1990 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 86 Abs. 1 der Kantonsverfassung,
@@ -154,14 +154,10 @@ Der Präsident kann sich durch den ersten oder zweiten Vizepräsidenten vertrete
 lassen. 1)
 4
 Sind Präsident und beide Vizepräsidenten verhindert, übernimmt das anwesende
-Ratsmitglied, das zuletzt Präsident war, den Vorsitz. 2)
+Ratsmitglied, das zuletzt Präsident war, den Vorsitz. 1)
 
 1)
 
-2)
-
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. April 2006 (AGS 2005
-S. 203).
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. April 2006 (AGS 2005
 S. 203).
 
@@ -177,7 +173,7 @@ einem Vertreter der Fraktionen. 1)
 2
 Der Präsident, der erste und der zweite Vizepräsident werden in der
 konstituierenden Sitzung nach der Inpflichtnahme des Rates und dann jeweils in der
-letzten Sitzung im März für ein Jahr gewählt. 2)
+letzten Sitzung im März für ein Jahr gewählt. 1)
 3
 Die Fraktionen bestimmen ihren Vertreter selber.
 4
@@ -193,7 +189,7 @@ Mitglieder und die Präsidenten der ständigen Kommissionen.
 2
 Das Büro kann für die Vorbereitung der vom Rat zu behandelnden Geschäfte
 nichtständige Kommissionen bestellen. Sie werden nach Erledigung des Geschäftes
-durch Beschluss des Büros aufgelöst. 3)
+durch Beschluss des Büros aufgelöst. 2)
 3
 Die Bestellung der Kommissionen erfolgt grundsätzlich im Verhältnis der
 Mitgliederzahlen der Fraktionen. Die nichtständigen Kommissionen können
@@ -202,7 +198,7 @@ einer in der Kommission nicht vertretenen Fraktion stammen oder fraktionslos sei
 4
 Hält eine Fraktion an einer vom Büro abgelehnten Kandidatur fest, entscheidet der
 Rat. Er kann ausserdem im Einzelfall den Wahlentscheid des Büros an sich ziehen.
-§ 13 4) Stellvertretung
+§ 13 2) Stellvertretung
 Die Mitglieder des Grossen Rates werden bei Abwesenheit in den Kommissionen
 durch andere Ratsmitglieder vertreten.
 2
@@ -210,36 +206,32 @@ Das Büro bestimmt auf Vorschlag der Fraktionen pro Kommissionsmitglied einen
 Stellvertreter.
 1
 
+§ 14
+Delegation von Entscheidungsbefugnissen
+Durch Gesetz können den Kommissionen Entscheidungsbefugnisse des Grossen
+Rates delegiert werden.
+
+1
+
 1)
 
 2)
-
-3)
-
-4)
 
 4
 
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. April 2006 (AGS 2005
 S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. April 2006 (AGS 2005
-S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
 
 152.200
-§ 14
-Delegation von Entscheidungsbefugnissen
-1
-Durch Gesetz können den Kommissionen Entscheidungsbefugnisse des Grossen
-Rates delegiert werden.
 2
+
 Kommissionsentscheide auf Grund einer Kompetenzdelegation sind dem Grossen
 Rat zur Kenntnis zu bringen. Er kann die Beschlussfassung im Einzelfall an sich
 ziehen. Mit dem Verzicht darauf wird der Kommissionsentscheid zum Beschluss des
 Grossen Rates.
+
 § 15
 Öffentlichkeit
 Kommissionssitzungen und deren Protokolle sind nicht öffentlich.
@@ -275,30 +267,25 @@ pro Jahr. Dieser Betrag kann durch den Grossen Rat jeweils auf die neue
 Legislaturperiode der Teuerung angepasst werden. 2)
 2
 Der Beitrag wird auf die Fraktionen wie folgt verteilt:
-a) 3) jede Fraktion erhält Fr. 1'500.– pro Fraktionsmitglied;
+a) 2) jede Fraktion erhält Fr. 1'500.– pro Fraktionsmitglied;
+b)
+der Restbetrag wird als Grundentschädigung zu gleichen Teilen auf die
+Fraktionen verteilt.
 1
 
 1)
 
 2)
 
-3)
-
 Fassung gemäss Ziff. II./2. des Gesetzes über die Information der Öffentlichkeit, den
 Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft seit 1. Juli 2008
 (AGS 2008 S. 65).
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 
 5
 
 152.200
-b)
-
-der Restbetrag wird als Grundentschädigung zu gleichen Teilen auf die
-Fraktionen verteilt.
-
 2.5. Protokollführung und Parlamentsdienst
 § 19
 Protokoll
@@ -315,12 +302,12 @@ und die Mitglieder des Grossen Rates bei ihrer parlamentarischen Arbeit. Er beso
 die administrativen Aufgaben des Rates und seiner Organe, insbesondere die
 Protokollführung. 2)
 2
-Der Parlamentsdienst erfüllt seine Aufgaben nach den Weisungen des Büros. 3)
+Der Parlamentsdienst erfüllt seine Aufgaben nach den Weisungen des Büros. 2)
 3
-Der Parlamentsdienst wird vom Ratssekretär geleitet. 4)
+Der Parlamentsdienst wird vom Ratssekretär geleitet. 2)
 4
-Das Büro stellt den Ratssekretär und die weiteren Mitarbeiter des Parlamentsdienstes an. Für das Dienstverhältnis gilt die kantonale Personalgesetzgebung. 5)
-§ 21 6) Übrige Dienste
+Das Büro stellt den Ratssekretär und die weiteren Mitarbeiter des Parlamentsdienstes an. Für das Dienstverhältnis gilt die kantonale Personalgesetzgebung. 3)
+§ 21 2) Übrige Dienste
 1
 Der Regierungsrat stellt dem Grossen Rat und dessen Organen die für ihre
 Tätigkeit erforderlichen Dienste in Ergänzung zum Parlamentsdienst zur Verfügung.
@@ -335,26 +322,13 @@ darüber in Kenntnis zu setzen.
 
 3)
 
-4)
-
-5)
-
-6)
-
 6
 
-S. 203).
 Aufgehoben durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
 Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
 
 152.200
@@ -367,14 +341,14 @@ Die Ratsmitglieder haben gegenüber der Verwaltung im Rahmen ihrer
 parlamentarischen Arbeit und unter Vorbehalt des Amtsgeheimnisses das Recht auf
 Auskünfte.
 2
-Die Angehörigen des Parlamentsdienstes verfügen über dieselben Informationsrechte wie die Organe des Grossen Rates, in deren Auftrag sie tätig sind. 2)
+Die Angehörigen des Parlamentsdienstes verfügen über dieselben Informationsrechte wie die Organe des Grossen Rates, in deren Auftrag sie tätig sind. 1)
 3
 Wird die Auskunft ganz oder teilweise verweigert, entscheidet auf Antrag das Büro
 nach Anhörung des Ratsmitgliedes oder der Angehörigen des Parlamentsdienstes
-und des Regierungsrates. 3)
+und des Regierungsrates. 2)
 4
 Die Pflicht zur Amtsverschwiegenheit gemäss § 24 Abs. 3 GVG erstreckt sich
-auch auf die Angehörigen des Parlamentsdienstes. 4)
+auch auf die Angehörigen des Parlamentsdienstes. 2)
 
 3.2. Kommissionen
 § 23
@@ -398,15 +372,7 @@ Berichtes an ihrem Begehren auf Aktenherausgabe fest, sind ihr die Akten zu
 
 2)
 
-3)
-
-4)
-
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
 Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
@@ -438,8 +404,7 @@ Die Untersuchungskommission ist zur Zeugeneinvernahme berechtigt. Vor jeder
 Befragung ist festzustellen, ob sich ein Mitarbeiter des Kantons oder ein Dritter als
 Auskunftsperson, als Zeuge oder als Sachverständiger zu äussern hat. Für die
 Befragung von Zeugen und Sachverständigen gelten § 24 Abs. 2 und 3 dieses
-Gesetzes sowie sinngemäss die Bestimmungen der Zivilprozessordnung vom
-18. Dezember 1984 2). 3)
+Gesetzes sowie sinngemäss die Bestimmungen des Zivilprozessrechts. 2)
 1
 
 4. Allgemeine Verfahrensordnung
@@ -448,46 +413,43 @@ Gesetzes sowie sinngemäss die Bestimmungen der Zivilprozessordnung vom
 Einberufung, Teilnahme
 1
 Der Präsident beruft den Grossen Rat von sich aus ein, ferner dann, wenn das
-Büro, mindestens 20 Mitglieder oder der Regierungsrat es begehren. 4)
+Büro, mindestens 20 Mitglieder oder der Regierungsrat es begehren. 3)
 2
 Die Mitglieder sind verpflichtet, den Sitzungen beizuwohnen.
+§ 27
+Verhandlungsfähigkeit
+Der Grosse Rat ist verhandlungsfähig, wenn mindestens 71 Mitglieder anwesend
+sind. 3)
+
+1
 
 1)
 
 2)
 3)
 
-4)
-
 8
 
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
-SAR 221.100
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 Fassung gemäss Gesetz vom 8. Juni 2004, in Kraft seit 1. November 2004 (AGS 2004
 S. 124).
 
 152.200
-§ 27
-Verhandlungsfähigkeit
-1
-Der Grosse Rat ist verhandlungsfähig, wenn mindestens 71 Mitglieder anwesend
-sind. 1)
 § 28
 Öffentlichkeit
 1
 Die Verhandlungen des Grossen Rates sind öffentlich.
 2
 Bild- und Tonaufnahmen der Ratsverhandlungen sind unter Vorbehalt der
-Bestimmungen in der Geschäftsordnung gestattet. 2)
+Bestimmungen in der Geschäftsordnung gestattet. 1)
 § 29
 Ausstand; Grundsatz
 1
 Mitglieder des Grossen Rates sind bei Geschäften, die sie oder ihre Ehegatten
 beziehungsweise eingetragenen Partner unmittelbar betreffen, im Rat und in seinen
-Kommissionen zum Ausstand verpflichtet. 3)
+Kommissionen zum Ausstand verpflichtet. 2)
 2
 Die gleiche Ausstandspflicht gilt für Mitglieder von leitenden Organen von
 juristischen Personen des privaten und öffentlichen Rechts mit Ausnahme der
@@ -508,7 +470,7 @@ wer in einer vom Grossen Rat vorzunehmenden Wahl für ein Vollamt
 Kandidat ist.
 2
 Eine Ausstandspflicht besteht zudem
-a) 4) ...
+a) 3) ...
 b)
 bei der Behandlung von Tarifordnungen für die praktizierenden Angehörigen
 der entsprechenden Berufsgruppen.
@@ -517,16 +479,20 @@ Bei Erlass und Genehmigung von allgemein verbindlichen Vorschriften und
 Nutzungsplänen gilt keine Ausstandspflicht.
 1
 
+§ 31
+Abstimmungen
+Für die Annahme eines Antrages oder einer Vorlage ist die Mehrheit der
+Stimmenden erforderlich, sofern Gesetz oder Geschäftsordnung nichts anderes
+bestimmen.
+
+1
+
 1)
 
 2)
 
 3)
 
-4)
-
-Fassung gemäss Gesetz vom 8. Juni 2004, in Kraft seit 1. November 2004 (AGS 2004
-S. 124).
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
 Fassung gemäss Ziff. I./3. des Gesetzes über die Anpassungen der kantonalen Gesetze an
@@ -538,13 +504,6 @@ S. 203).
 9
 
 152.200
-§ 31
-Abstimmungen
-1
-Für die Annahme eines Antrages oder einer Vorlage ist die Mehrheit der
-Stimmenden erforderlich, sofern Gesetz oder Geschäftsordnung nichts anderes
-bestimmen.
-
 4.2. Beratung und Beschlussfassung
 § 32
 Eintretensdebatte
@@ -587,20 +546,25 @@ Geschäft erledigt, und es sind sämtliche einschlägigen parlamentarischen Vors
 abgeschrieben.
 1
 
+§ 34a 2) Behördenreferendum
+Der Grosse Rat entscheidet nach der Schlussabstimmung über einen allfälligen
+Antrag, ein Gesetz oder einen Beschluss des Grossen Rates der Volksabstimmung
+zu unterstellen.
+1
+
 1)
+
+2)
 
 10
 
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
+Eingefügt durch § 76 AbS. 3 des Gesetzes über die politischen Rechte (GPR) vom
+18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002 S. 340).
 
 152.200
-§ 34a 1) Behördenreferendum
-1
-Der Grosse Rat entscheidet nach der Schlussabstimmung über einen allfälligen
-Antrag, ein Gesetz oder einen Beschluss des Grossen Rates der Volksabstimmung
-zu unterstellen.
-§ 35 2) Redaktionslesung
+§ 35 1) Redaktionslesung
 1
 Nach der Annahme in der Schlussabstimmung geht die Vorlage zur redaktionellen
 Überprüfung an den Regierungsrat.
@@ -611,7 +575,7 @@ Genehmigung. Stellt der Regierungsrat in einer Vorlage Widersprüche, Unklarheit
 oder offensichtliche Lücken fest, die materielle Änderungen nötig machen,
 unterbreitet er nach Rücksprache mit der vorberatenden Kommission dem Rat
 schriftlich entsprechende Anträge.
-§ 36 3) ...
+§ 36 2) ...
 § 37
 Vorzeitige Inkraftsetzung
 1
@@ -620,7 +584,7 @@ deren Inkraftsetzung keinen Aufschub erträgt, sofort in Kraft gesetzt werden.
 2
 Diese Gesetze werden nach den Voraussetzungen der Kantonsverfassung der
 nachträglichen Volksabstimmung unterbreitet; die Volksabstimmung ist
-unverzüglich anzusetzen. 4)
+unverzüglich anzusetzen. 1)
 
 5. Verhandlungsgegenstände
 5.1. Sachgeschäfte und Wahlen
@@ -630,32 +594,10 @@ Allgemeines
 Der Grosse Rat behandelt alle ihm durch die Verfassung und die Gesetze
 zugewiesenen und vom Regierungsrat unterbreiteten Geschäfte sowie
 parlamentarischen Vorstösse und an ihn gerichtete Petitionen.
-1)
-
-2)
-
-3)
-
-4)
-
-Eingefügt durch § 76 AbS. 3 des Gesetzes über die politischen Rechte (GPR) vom
-18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002 S. 340).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Aufgehoben durch Ziff. II. des Gesetzes über die politischen Rechte (GPR) vom 1. Juli
-2008, in Kraft seit 1. Januar 2009 (AGS 2008 S. 484).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-
-11
-
-152.200
 2
-
 Verfügungen von Behörden und Amtsstellen sowie Urteile der Gerichte können
 vom Grossen Rat oder von dessen Kommissionen nicht aufgehoben oder geändert
 werden.
-
 § 39
 Erlasse des Grossen Rates
 Erlasse des Grossen Rates sind Verfassungsänderungen, Gesetze, Dekrete und
@@ -663,6 +605,18 @@ Beschlüsse.
 
 1
 
+1)
+
+2)
+
+Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 203).
+Aufgehoben durch Ziff. II. des Gesetzes über die politischen Rechte (GPR) vom 1. Juli
+2008, in Kraft seit 1. Januar 2009 (AGS 2008 S. 484).
+
+11
+
+152.200
 § 39a 1) Oberaufsicht
 1
 Der Grosse Rat überprüft im Rahmen seiner Oberaufsicht die Regierungs- und
@@ -671,7 +625,8 @@ der staatlichen Planung und Steuerung.
 2
 Bevor der Grosse Rat zu einer Angelegenheit Stellung nimmt, gibt er dem
 Regierungsrat Gelegenheit, seine Führungs- und Aufsichtsfunktion auszuüben.
-§ 39b 2) Aussenbeziehungen
+§ 39b 1) Aussenbeziehungen
+1
 Der Regierungsrat informiert das Büro frühzeitig über wichtige Entwicklungen und
 Geschäfte im Bereich der Zusammenarbeit mit anderen Kantonen und mit
 ausländischen Staaten.
@@ -679,51 +634,39 @@ ausländischen Staaten.
 Das Büro weist die Angelegenheit der zuständigen Fachkommission zu. Diese
 entscheidet, ob sie die Information zur Kenntnis nimmt oder gegenüber dem
 Regierungsrat eine Stellungnahme abgibt.
-1
-
 § 40
-Wahlen und Amtsdauer 3)
+Wahlen und Amtsdauer 2)
+1
 Der Grosse Rat führt die ihm durch die Verfassung und andere Erlasse
 übertragenen Wahlen durch. Diese sind unter Vorbehalt der in der Geschäftsordnung
-festgelegten Voraussetzungen geheim vorzunehmen. 4)
+festgelegten Voraussetzungen geheim vorzunehmen. 2)
 2
 Im ersten Wahlgang ist gewählt, wer das absolute Mehr der gültig abgegebenen
 Stimmen erreicht. Erreichen mehr Kandidaten, als zu wählen sind, das absolute
 Mehr, sind diejenigen mit der höchsten Stimmenzahl gewählt. Erreichen im ersten
 Wahlgang weniger Kandidaten, als zu wählen sind, das absolute Mehr, entscheidet
 im zweiten Wahlgang das relative Mehr.
-1
+3
+Soweit Verfassung, Gesetz oder ein darauf gestütztes Dekret keine abweichende
+Regelung vorsehen, beginnt die Amtsdauer für die vom Grossen Rat gewählten
+Behörden und Mitarbeiter des Kantons am 1. Oktober desjenigen Jahres, in dem die
+Amtsdauer des Grossen Rates und des Regierungsrates beginnt. 2)
+4
+Die vom Grossen Rat gewählten Behörden und Mitarbeiter des Kantons bleiben bis
+zur vollzogenen Erneuerungswahl durch den neu gewählten Grossen Rat im Amt. 1)
 
 1)
 
 2)
 
-3)
-
-4)
-
 12
 
 Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
 
 152.200
-3
-
-Soweit Verfassung, Gesetz oder ein darauf gestütztes Dekret keine abweichende
-Regelung vorsehen, beginnt die Amtsdauer für die vom Grossen Rat gewählten
-Behörden und Mitarbeiter des Kantons am 1. Oktober desjenigen Jahres, in dem die
-Amtsdauer des Grossen Rates und des Regierungsrates beginnt. 1)
-4
-Die vom Grossen Rat gewählten Behörden und Mitarbeiter des Kantons bleiben bis
-zur vollzogenen Erneuerungswahl durch den neu gewählten Grossen Rat im Amt. 2)
-
 5.2. Parlamentarische Vorstösse
 § 41
 Allgemeines
@@ -731,78 +674,66 @@ Allgemeines
 Die Mitglieder des Grossen Rates, die Fraktionen, die Kommissionen und das Büro
 sind berechtigt, in Bezug auf Gegenstände, die in die Zuständigkeit des Rates fallen,
 Anträge auf Direktbeschluss, parlamentarische Initiativen, Motionen, Postulate und
-Interpellationen einzureichen. 3)
+Interpellationen einzureichen. 1)
 1bis
 Die Ratsmitglieder sowie die Fraktionen können diese auch gemeinsam
-einreichen. 4)
+einreichen. 2)
 2
 Der Wortlaut einer Motion oder eines Postulates kann im Verlaufe der Beratung
 nicht geändert werden. Zulässig ist die Umwandlung einer Motion in ein Postulat.
 3
 Kommissionen oder ein Viertel aller Mitglieder des Grossen Rates sind berechtigt,
 in Bezug auf Gegenstände, die in seine eigene Zuständigkeit oder in Zuständigkeiten
-des Regierungsrates fallen, Anträge für Aufträge an den Regierungsrat zu unterbreiten. 5)
+des Regierungsrates fallen, Anträge für Aufträge an den Regierungsrat zu unterbreiten. 3)
 4
 Der Wortlaut eines Auftrages kann im Verlaufe der Beratung vom Grossen Rat
-abgeändert werden. 6)
+abgeändert werden. 2)
 § 42
 Behandlung und Erledigung
 1
 Der Regierungsrat erstattet dem Grossen Rat innert drei Monaten nach Einreichung
 Bericht und Antrag zu Motionen, Postulaten und Aufträgen. Lehnt er ihre
 Entgegennahme ab, hat er dies schriftlich zu begründen. Innert der gleichen Frist
-beantwortet er Interpellationen. 7)
+beantwortet er Interpellationen. 1)
+1bis
+Erstattet der Regierungsrat den Bericht zur Überweisung nicht innert Frist, kann
+das Geschäft traktandiert werden. 2)
+2
+Wird ein hängiger parlamentarischer Vorstoss vom Erstunterzeichnenden
+zurückgezogen oder scheidet dieser aus dem Rat aus, ist das Geschäft erledigt.
+3
+Überwiesene Motionen, Postulate und Aufträge, für die der Grosse Rat keine
+besondere Frist angesetzt hat, erledigt der Regierungsrat innert vier Jahren. 1)
+4
+Kann der Regierungsrat diese Fristen nicht einhalten, so hat er dies zu begründen
+und neue Fristen für die Erledigung vorzuschlagen. 2)
+§ 43
+Antrag auf Direktbeschluss
+1
+Mit einem Antrag auf Direktbeschluss kann verlangt werden, dass der Grosse Rat
+im Bereich seiner ausschliesslichen Zuständigkeit einen Beschluss fasst.
+
 1)
 
 2)
 
 3)
 
-4)
-
-5)
-6)
-
-7)
-
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
 Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
 Berichtigung: AGS 2005 S. 474
-Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 
 13
 
 152.200
-1bis
+2
 
-Erstattet der Regierungsrat den Bericht zur Überweisung nicht innert Frist, kann
-das Geschäft traktandiert werden. 1)
-2
-Wird ein hängiger parlamentarischer Vorstoss vom Erstunterzeichnenden
-zurückgezogen oder scheidet dieser aus dem Rat aus, ist das Geschäft erledigt.
-3
-Überwiesene Motionen, Postulate und Aufträge, für die der Grosse Rat keine
-besondere Frist angesetzt hat, erledigt der Regierungsrat innert vier Jahren. 2)
-4
-Kann der Regierungsrat diese Fristen nicht einhalten, so hat er dies zu begründen
-und neue Fristen für die Erledigung vorzuschlagen. 3)
-§ 43
-Antrag auf Direktbeschluss
-1
-Mit einem Antrag auf Direktbeschluss kann verlangt werden, dass der Grosse Rat
-im Bereich seiner ausschliesslichen Zuständigkeit einen Beschluss fasst.
-2
 Gegenstand eines solchen Antrages können insbesondere die Ausübung
 bundesstaatlicher Mitwirkungsrechte und die Stellungnahme zu Vernehmlassungen
 des Regierungsrates an Bundesbehörden sein.
+
 § 44
 Parlamentarische Initiative
 Mit der parlamentarischen Initiative können ausgearbeitete Entwürfe für Erlass,
@@ -811,7 +742,7 @@ Dekretsbestimmungen beantragt werden.
 2
 Der Präsident stellt fest, ob mindestens 60 anwesende Mitglieder die
 parlamentarische Initiative vorläufig unterstützen. Trifft dies zu, wird die Initiative
-einer Kommission zu Bericht und Antrag überwiesen. 4)
+einer Kommission zu Bericht und Antrag überwiesen. 1)
 3
 Die Kommission kann das zuständige Departement zur Mitwirkung bei der
 Vorbereitung beiziehen, doch bleibt der Regierungsrat für seine Stellungnahme frei.
@@ -822,6 +753,25 @@ Motion
 1
 Die Motion verpflichtet den Regierungsrat, eine Verfassungs-, Gesetzes- oder
 Dekretsvorlage oder den Entwurf für einen Beschluss vorzulegen.
+§ 46
+Postulat
+Das Postulat verpflichtet den Regierungsrat, einen Bericht vorzulegen oder zu
+prüfen, ob eine Verfassungs-, Gesetzes- oder Dekretsvorlage, der Entwurf für einen
+Beschluss zu unterbreiten oder irgendeine andere Massnahme zu treffen sei.
+1
+
+§ 47
+Interpellation
+1
+Die Interpellation verlangt vom Regierungsrat Aufschluss über Angelegenheiten
+des Kantons. Sie wird in der Regel schriftlich beantwortet.
+§ 48 2) Auftrag
+Der Auftrag entfaltet für Geschäfte und Massnahmen im Kompetenzbereich des
+Grossen Rates gegenüber dem Regierungsrat die Wirkung einer Weisung und
+verpflichtet den Regierungsrat, einen Entwurf für einen Erlass des Grossen Rates
+vorzulegen oder Massnahmen zu treffen. 3)
+
+1
 
 1)
 
@@ -829,51 +779,29 @@ Dekretsvorlage oder den Entwurf für einen Beschluss vorzulegen.
 
 3)
 
-4)
-
 14
 
-S. 203).
-Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
 Fassung gemäss Gesetz vom 8. Juni 2004, in Kraft seit 1. November 2004 (AGS 2004
 S. 124).
+Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 203).
+Berichtigung: AGS 2005 S. 474
 
 152.200
-§ 46
-Postulat
-1
-Das Postulat verpflichtet den Regierungsrat, einen Bericht vorzulegen oder zu
-prüfen, ob eine Verfassungs-, Gesetzes- oder Dekretsvorlage, der Entwurf für einen
-Beschluss zu unterbreiten oder irgendeine andere Massnahme zu treffen sei.
-§ 47
-Interpellation
-1
-Die Interpellation verlangt vom Regierungsrat Aufschluss über Angelegenheiten
-des Kantons. Sie wird in der Regel schriftlich beantwortet.
-§ 48 1) Auftrag
-Der Auftrag entfaltet für Geschäfte und Massnahmen im Kompetenzbereich des
-Grossen Rates gegenüber dem Regierungsrat die Wirkung einer Weisung und
-verpflichtet den Regierungsrat, einen Entwurf für einen Erlass des Grossen Rates
-vorzulegen oder Massnahmen zu treffen. 2)
 2
+
 Der Auftrag verpflichtet den Regierungsrat in dessen eigenem Zuständigkeitsbereich, den Erlass oder die Änderung einer Verordnung oder eine andere
 Massnahme zu prüfen. Der Auftrag entfaltet die Wirkung einer Richtlinie, von der
-nur in begründeten Fällen abgewichen werden darf. 3)
+nur in begründeten Fällen abgewichen werden darf. 1)
 3
 Unzulässig ist ein Auftrag, der auf Einzelfallentscheide im Personalbereich, auf
 eine in gesetzlich geordnetem Verfahren zu treffende Verwaltungsverfügung oder
-einen Beschwerdeentscheid einwirkt. 4)
+einen Beschwerdeentscheid einwirkt. 1)
 4
 Der Regierungsrat zeigt dem Grossen Rat in seiner Stellungnahme zum Auftrag die
 Konsequenzen der Umsetzung auf, insbesondere die Auswirkungen auf die
 Aufgaben- und Finanzplanung. Er kann dem Grossen Rat Anträge für Vorentscheide
 unterbreiten.
-1
 
 5.3. Petition
 § 49
@@ -883,25 +811,10 @@ Als Petition wird die Eingabe von Behörden oder Privatpersonen behandelt, die
 bestimmte Begehren oder Beanstandungen enthält und keine besondere Rechtsform
 aufweist.
 
-1)
-
-2)
-3)
-4)
-
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Berichtigung: AGS 2005 S. 474
-Berichtigung: AGS 2005 S. 474
-Berichtigung: AGS 2005 S. 474
-
-15
-
-152.200
 6. Geschäftsverkehr zwischen dem Grossen Rat, seinen
 Kommissionen und dem Regierungsrat sowie dem Obergericht
 6.1. Regierungsrat
-§ 49a 1) Geschäftsplanung
+§ 49a 2) Geschäftsplanung
 1
 Das Büro legt auf Grund der Planung des Regierungsrates die während eines
 Quartals zu behandelnden Geschäfte so fest, dass genügend Zeit für die Behandlung
@@ -912,11 +825,26 @@ Vorlagen des Regierungsrates
 Jedes Geschäft an den Grossen Rat enthält eine erläuternde Botschaft und die
 materiellen Anträge.
 2
-... 2)
-3
 ... 3)
+3
+... 1)
+1)
+2)
+
+3)
+
+Berichtigung: AGS 2005 S. 474
+Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 203).
+Aufgehoben durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 203).
+
+15
+
+152.200
 4
-Die Botschaft beinhaltet Angaben zu folgenden Themenbereichen: 4)
+
+Die Botschaft beinhaltet Angaben zu folgenden Themenbereichen: 2)
 a)
 Ausgangslage,
 b)
@@ -942,29 +870,8 @@ Rückzug einer Vorlage
 1
 Der Regierungsrat kann eine Vorlage vor Beginn der Behandlung im Rat mit
 Zustimmung des Büros zurückziehen. Er hat den Rückzug zu begründen.
-
-1)
-
-2)
-
-3)
-
-4)
-
-16
-
-Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Aufgehoben durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Aufgehoben durch Gesetz vom 4. Dezember 2007, in Kraft seit 1. September 2008 (AGS
-2008 S. 205).
-Eingefügt durch Gesetz vom 4. Dezember 2007, in Kraft seit 1. September 2008 (AGS
-2008 S. 205).
-
-152.200
-§ 52 1) ...
-§ 53 2) ...
+§ 52 3) ...
+§ 53 3) ...
 § 54 3) ...
 § 55
 Vernehmlassungen
@@ -981,6 +888,26 @@ Mitgliedes des Regierungsrates und mit Zustimmung des Rates an den
 Verhandlungen teilnehmen. 4)
 1
 
+1)
+
+2)
+
+3)
+
+4)
+
+16
+
+Aufgehoben durch Gesetz vom 4. Dezember 2007, in Kraft seit 1. September 2008
+(AGS 2008 S. 205).
+Eingefügt durch Gesetz vom 4. Dezember 2007, in Kraft seit 1. September 2008
+(AGS 2008 S. 205).
+Aufgehoben durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 203).
+Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 203).
+
+152.200
 6.2. Grossrätliche Kommissionen
 § 57
 Kommissionsarbeit
@@ -990,36 +917,12 @@ zuständigen Departementes einzuladen.
 2
 Die Kommissionen können verwaltungsunabhängige Fachleute oder nach
 Absprache mit dem Departementsvorsteher Mitarbeiter des Kantons zur Mitwirkung
-beiziehen. 5)
+beiziehen. 1)
 3
 Weicht eine Kommission in einem Geschäft von den Anträgen des Regierungrates
 ab, ist dieser spätestens nach Abschluss der Beratungen zur Stellungnahme
 einzuladen.
 
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Aufgehoben durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Aufgehoben durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Aufgehoben durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-
-17
-
-152.200
 6.3. Obergericht
 § 58
 Vorlagen des Obergerichtes
@@ -1027,19 +930,19 @@ Vorlagen des Obergerichtes
 Vorlagen des Obergerichtes sind dem Grossen Rat über den Regierungsrat
 unverändert zum Beschluss vorzulegen. 1)
 2
-Der Regierungsrat kann Bemerkungen und abweichende Anträge formulieren. 2)
+Der Regierungsrat kann Bemerkungen und abweichende Anträge formulieren. 1)
 3
 Der Präsident des Obergerichtes ist bei den Beratungen des Rates über den
 Aufgaben- und Finanzplan, das Budget, den Jahresbericht und die weiteren
 Vorlagen der richterlichen Behörden anwesend und hat das Recht, Anträge zu
 stellen. Er ist in der Regel auch zu den Sitzungen der vorberatenden Kommission
-einzuladen. 3)
+einzuladen. 1)
 4
-Im Übrigen gelten die §§ 82–89 des Gerichtsorganisationsgesetzes vom
-11. Dezember 1984 4).
+Im Übrigen gelten die §§ 82–89 des Gerichtsorganisationsgesetzes vom 11.
+Dezember 1984 2).
 
-6bis. Entschädigungen der Mitglieder des Grossen Rates 5)
-§ 58a 6) Grundentschädigung, Sitzungsgeld und Spesenentschädigung
+6bis. Entschädigungen der Mitglieder des Grossen Rates 3)
+§ 58a 3) Grundentschädigung, Sitzungsgeld und Spesenentschädigung
 1
 Die Mitglieder des Grossen Rates beziehen eine jährliche Grundentschädigung
 sowie für die Teilnahme an den Sitzungen des Rates, des Büros, der
@@ -1048,36 +951,24 @@ Spesenentschädigungen.
 2
 Für eine Kommissionssitzung, die unmittelbar vor oder nach einer
 Grossratssitzung stattfindet, wird das halbe Sitzungsgeld ausgerichtet.
-3
-Der Ratspräsident, die Vizepräsidenten, die Kommissionspräsidenten sowie die
-Berichterstatter werden zusätzlich entschädigt.
-
 1)
 
 2)
-
 3)
 
-4)
-5)
-
-6)
-
-18
-
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
-Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 203).
 Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 203).
 SAR 155.100
 Eingefügt durch Gesetz vom 24. Februar 2009, in Kraft seit 1. April 2009 (AGS 2009
 S. 162).
-Eingefügt durch Gesetz vom 24. Februar 2009, in Kraft seit 1. April 2009 (AGS 2009
-S. 162).
+
+17
 
 152.200
+3
+
+Der Ratspräsident, die Vizepräsidenten, die Kommissionspräsidenten sowie die
+Berichterstatter werden zusätzlich entschädigt.
 § 58b 1) Fakultative Volksabstimmung
 1
 Der Grosse Rat setzt die Höhe des Sitzungsgeldes und der Entschädigungen fest.
@@ -1114,10 +1005,10 @@ Inkrafttreten: 1. August 1991
 
 3)
 
+18
+
 Eingefügt durch Gesetz vom 24. Februar 2009, in Kraft seit 1. April 2009 (AGS 2009
 S. 162).
 AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11
 S. 52, 449, 475; Bd. 13 S. 21, 171
 AGS Bd. 13 S. 570
-
-19
