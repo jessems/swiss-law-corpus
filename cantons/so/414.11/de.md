@@ -3,18 +3,18 @@ jurisdiction: "SO"
 number: "414.11"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/80859/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/80861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16370"
 format: "pdf"
 ---
 
 414.11
 Mittelschulgesetz
-Vom 29. Juni 2005 (Stand 1. Januar 2009)
+Vom 29. Juni 2005 (Stand 1. Januar 2011)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 71 Absatz 1 sowie auf Artikel 105 und Artikel 108 Absätze 1 und 2 der Kantonsverfassung vom 8. Juni 19861)
+gestützt auf Artikel 71 Absatz 1 sowie auf Artikel 105 und Artikel 108 Ab sätze 1 und 2 der Kantonsverfassung vom 8. Juni 1986 1)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 2. Mai 2005 (RRB Nr. 2005/1025)
 beschliesst:
@@ -95,6 +95,16 @@ Die Schulen entwickeln und sichern die Qualität ihrer Leistungen.
 2
 Das Departement erlässt dazu Vorgaben und veranlasst periodisch eine
 externe Beurteilung der Schulen.
+§ 8bis* Bildungsstatistik
+1
+Das Departement führt zur Steuerung und Entwicklung des Bildungswesens eine Bildungsstatistik.
+2
+Es bestimmt die zu erhebenden Informationen und Daten in den Bereichen Schüler und Schülerinnen, Bildungsabschlüsse, Schulpersonal und Bildungsausgaben sowie die zuständige Stelle für die Datenbearbeitung.
+3
+Die öffentlichen und privaten Schulträger liefern die notwendigen Informationen und Daten, insbesondere auch jene, die der Kanton dem Bund
+im Rahmen der Bildungsstatistik weiterzuleiten hat.
+4
+Der Datenschutz richtet sich nach der Informations- und Datenschutzgesetzgebung.
 
 2. Schüler und Schülerinnen
 § 9
@@ -102,18 +112,19 @@ Aufnahme
 1
 Schüler und Schülerinnen können eintreten, wenn sie die Aufnahmebedingungen erfüllen und ihren Wohnsitz oder ihren ständigen Aufenthalt
 im Kanton Solothurn haben.
-2
-Ausserkantonale Schüler und Schülerinnen können aufgenommen werden, wenn sie die Aufnahmebedingungen erfüllen. Sie haben ein Schulgeld zu bezahlen. Die Höhe des Schulgeldes richtet sich nach der Vereinbarung mit dem Herkunftskanton.
-3
-Das Departement legt die Bedingungen für die Aufnahme in die kantonalen Mittelschulen fest.
-§ 10
-Promotion und Prüfungen
-1
-Das Departement regelt Voraussetzungen, Kriterien, Verfahren und Entscheide für die Promotion, die Wiederholungsmöglichkeiten sowie die Maturitätsprüfung.
 
 2
 
 414.11
+Ausserkantonale Schüler und Schülerinnen können aufgenommen werden, wenn sie die Aufnahmebedingungen erfüllen. Sie haben ein Schulgeld zu bezahlen. Die Höhe des Schulgeldes richtet sich nach der Vereinbarung mit dem Herkunftskanton.
+3
+Das Departement legt die Bedingungen für die Aufnahme in die kanto nalen Mittelschulen fest.
+2
+
+§ 10
+Promotion und Prüfungen
+1
+Das Departement regelt Voraussetzungen, Kriterien, Verfahren und Entscheide für die Promotion, die Wiederholungsmöglichkeiten sowie die Maturitätsprüfung.
 § 11
 Schulbesuch und Schulordnung
 1
@@ -153,9 +164,13 @@ Anstellung
 1
 Anstellungsverhältnis und Besoldung der Lehrpersonen richten sich, soweit dieses Gesetz nichts anderes bestimmt, nach der Gesetzgebung über
 das Staatspersonal.
-2
+3
+
+414.11
 Das Departement legt die Voraussetzungen für die Lehrberechtigung der
 Lehrpersonen fest.
+2
+
 § 16
 
 Information, Mitwirkung und Mitverantwortung der Lehrpersonen
@@ -167,10 +182,6 @@ Die Lehrpersonen sind für die Abwicklung eines geordneten Unterrichts
 mitverantwortlich und wirken in der Schulentwicklung mit.
 3
 Der Regierungsrat bestimmt den Dienstauftrag.
-
-3
-
-414.11
 § 17
 Kündigung
 1
@@ -211,19 +222,19 @@ e)
 Fonds, Schenkungen, Spenden und weitere Drittmittel.
 2
 Der Kantonsrat bewilligt die für die Anwendung dieses Gesetzes notwendigen Beiträge des Kantons.
-3
+4
+
+414.11
 Er kann ausserordentliche Beiträge an Bauten, Veranstaltungen und Projekte gewähren.
 4
 Für Voranschlag, Finanzplanung, Rechnung und Revision der Mittelschulen gilt die Gesetzgebung über die wirkungsorientierte Verwaltungsführung.
+3
+
 § 21
 Schulgeldvereinbarungen
 1
 Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über den
 ausserkantonalen Schulbesuch abschliessen.
-
-4
-
-414.11
 § 22
 Gebühren und Kostenbeiträge
 1
@@ -253,6 +264,16 @@ die Einzelheiten.
 1
 Der Erlass von Verfügungen und deren Weiterzug richten sich grundsätzlich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen 1) und
 dem Gesetz über die Gerichtsorganisation2).
+
+1)
+2)
+
+BGS 124.11.
+BGS 125.12.
+
+5
+
+414.11
 § 25* Beschwerden in Leistungs- und Disziplinarsachen
 1
 Verfügungen, die Leistungen der Schüler und Schülerinnen zum Gegenstand haben wie Entscheide über Aufnahme, Promotion, Erwerb von Maturitätszeugnissen oder anderen Abschlusszeugnissen und Entlassungen sowie Verfügungen, die Disziplinarmassnahmen gegen Schüler und Schülerinnen betreffen, können innert 10 Tagen an das Departement weitergezogen werden.
@@ -262,19 +283,8 @@ Entscheide des Departements können innert 10 Tagen an das Verwaltungsgericht we
 Anstände aus dem Anstellungsvertrag
 1
 Rechtsschutz und Rechtspflege aus dem Anstellungsvertrag richten sich
-nach § 53 Abs. 1 und 3 des Staatspersonalgesetzes3) .
+nach § 53 Abs. 1 und 3 des Staatspersonalgesetzes1) .
 
-1)
-2)
-3)
-
-BGS 124.11.
-BGS 125.12.
-BGS 126.1.
-
-5
-
-414.11
 8. Weitere Bestimmungen
 § 27
 Private Mittelschulen
@@ -307,42 +317,33 @@ Alle diesem Gesetz widersprechenden Bestimmungen werden aufgehoben.
 2
 Insbesondere fallen dahin:
 a)
-Gesetz über die Kantonsschule Solothurn vom 29. August 19091).
-b)
-Gesetz über die Kantonsschule Olten vom 26. Mai 19632).
-c)
-Gesetz über die Neuregelung des Bereichs Handelsschulen an den
-Kantonsschulen vom 25. Juni 19953).
-d)
-Vollzugsverordnung zum Gesetz über die Kantonsschule Solothurn
-vom 5. Oktober 19094).
-e)
-Ausbau der solothurnischen Mittelschulen, VB vom 2. Juli 19675).
-f)
-Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der
-Unterstufe vom 1. April 19906).
-g)
-Verordnung zum Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der Unterstufe vom 30. Januar 19917).
-
+Gesetz über die Kantonsschule Solothurn vom 29. August 1909 2).
 1)
 2)
-3)
-4)
-5)
-6)
-7)
 
 6
 
+BGS 126.1.
 GS 64, 484 (BGS 414.11).
-GS 82, 405 (BGS 414.115).
-GS 93, 588 (BGS 414.115.1).
-GS 64, 575 (BGS 414.112).
-GS 84, 67 (BGS 414.116.1).
-GS 91, 635 (BGS 414.117.1).
-GS 92, 19 (BGS 414.117.2).
 
 414.11
+b)
+c)
+d)
+e)
+f)
+g)
+
+Gesetz über die Kantonsschule Olten vom 26. Mai 1963 3).
+Gesetz über die Neuregelung des Bereichs Handelsschulen an den
+Kantonsschulen vom 25. Juni 19952).
+Vollzugsverordnung zum Gesetz über die Kantonsschule Solothurn
+vom 5. Oktober 19093).
+Ausbau der solothurnischen Mittelschulen, VB vom 2. Juli 1967 4).
+Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der
+Unterstufe vom 1. April 1990 5).
+Verordnung zum Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der Unterstufe vom 30. Januar 19916).
+
 § 30
 Änderung von Erlassen
 1
@@ -356,6 +357,20 @@ Die Referendumsfrist ist am 21. Oktober 2005 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 2007.
 Publiziert im Amtsblatt vom 9. Dezember 2005.
 
+3)
+2)
+3)
+4)
+5)
+6)
+
+GS 82, 405 (BGS 414.115).
+GS 93, 588 (BGS 414.115.1).
+GS 64, 575 (BGS 414.112).
+GS 84, 67 (BGS 414.116.1).
+GS 91, 635 (BGS 414.117.1).
+GS 92, 19 (BGS 414.117.2).
+
 7
 
 414.11
@@ -363,43 +378,52 @@ Publiziert im Amtsblatt vom 9. Dezember 2005.
 Beschluss
 29.10.2008
 29.10.2008
+03.11.2010
 
 8
 
 Inkrafttreten
 01.01.2009
 01.01.2009
+01.01.2011
 
 Element
 § 24
 § 25
+§ 8bis
 
 Änderung
 totalrevidiert
 totalrevidiert
+eingefügt
 
 GS Fundstelle
--
+GS 105
 
 414.11
 Änderungstabelle - Nach Artikel
 Element
+§ 8bis
 § 24
 § 25
 
 Beschluss
+03.11.2010
 29.10.2008
 29.10.2008
 
 Inkrafttreten
+01.01.2011
 01.01.2009
 01.01.2009
 
 Änderung
+eingefügt
 totalrevidiert
 totalrevidiert
 
 GS Fundstelle
+GS 105
 -
 
 9
