@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.200"
 title: "Gesetz über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/4798/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/4799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Berufs- und Weiterbildung (GBW)
-Vom 6. März 2007 (Stand 1. Januar 2008)
+Vom 6. März 2007 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 66 des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 1) sowie die §§ 30 Abs. 2–4 und 32
@@ -547,13 +547,7 @@ Kriterien des Bestehens des Qualifikationsverfahrens anzurechnen.
 § 36
 Ausweise der beruflichen Grundbildung
 Das Departement Bildung, Kultur und Sport stellt das eidgenössische Berufsattest,
-das
-eidgenössische
-Fähigkeitszeugnis
-und
-das
-eidgenössische
-Berufsmaturitätszeugnis aus.
+das eidgenössische Fähigkeitszeugnis und das eidgenössische Berufsmaturitätszeugnis aus.
 2
 Es kann die Abgabe der Ausweise auf Gesuch hin Dritten übertragen.
 3
@@ -923,8 +917,8 @@ interkantonale Konferenzen.
 Preise der Anbieter
 1
 Die Preise für Vorbereitungskurse auf eidgenössische Berufsprüfungen und höhere
-Fachprüfungen sowie Nachdiplomstudien, die von öffentlichen und im Sinne von §
-15 bezeichneten Anbietern mit privater Trägerschaft angeboten werden, haben
+Fachprüfungen sowie Nachdiplomstudien, die von öffentlichen und im Sinne von
+§ 15 bezeichneten Anbietern mit privater Trägerschaft angeboten werden, haben
 mindestens die Vollkosten zu decken.
 § 60
 Kantonsbeiträge
@@ -1019,13 +1013,7 @@ Förderung anderer Qualifikationsverfahren,
 422.200
 9.
 
-Angebote
-privater
-oder
-öffentlicher
-Anbieter
-mit
-Leistungsvereinbarung.
+Angebote privater oder öffentlicher Anbieter mit Leistungsvereinbarung.
 2
 Die Beiträge werden nur gewährt, wenn die Leistungen längerfristig angelegt sind
 und eines besonderen Anreizes bedürfen.
@@ -1080,9 +1068,8 @@ SAR 331.210
 § 68
 Strafverfolgung
 1
-Für die Verfolgung der strafbaren Handlungen gemäss Berufsbildungsgesetz ist
-das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom
-11. November 1958 1) anwendbar.
+Für die Verfolgung der strafbaren Handlungen gemäss Berufsbildungsgesetz gelten
+die Vorschriften des Strafprozessrechts. 1)
 
 10. Schluss- und Übergangsbestimmungen
 § 69
@@ -1127,7 +1114,7 @@ Die §§ 56 und 57 gelten sinngemäss.
 
 20
 
-SAR 251.100
+Fassung vom 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-3)
 Fassung gemäss Ziff. I./3. des Gesetzes zur Umsetzung der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Kanton
 Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit 1. Januar 2008
