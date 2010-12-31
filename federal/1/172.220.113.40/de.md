@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Verordnung des ETH-Rates vom 18. September 2003 über die Professorinnen und Professoren der Eidgenössischen Technischen Hochschulen (Professorenverordnung ETH)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des ETH-Rates
 über die Professorinnen und Professoren
 der Eidgenössischen Technischen Hochschulen
 (Professorenverordnung ETH)
-vom 18. September 2003 (Stand am 1. Januar 2010)
+vom 18. September 2003 (Stand am 1. Januar 2011)
 Vom Bundesrat genehmigt am 26. November 2003
 
 Der ETH-Rat,
@@ -430,22 +430,22 @@ Lohn
 1 Bei der Anstellung wird der Anfangslohn zwischen dem Minimal- und dem Maxi-
 
 mallohn vereinbart, die für die betreffende Professorenkategorie massgebend sind.
-2 Die Minimal- und Maximallöhne betragen (Stand 2010):
+2 Die Minimal- und Maximallöhne betragen (Stand 2011):
 
 a.
 
-für ordentliche Professorinnen und Professoren 204 733 Franken und
-269 384 Franken;
+für ordentliche Professorinnen und Professoren 206 166 Franken und
+271 270 Franken;
 
 b.
 
-für ausserordentliche Professorinnen und Professoren 175 112 Franken und
-239 763 Franken;
+für ausserordentliche Professorinnen und Professoren 176 338 Franken und
+241 441 Franken;
 
 c.
 
-für Assistenzprofessorinnen und Assistenzprofessoren 145 456 Franken und
-210 107 Franken.15
+für Assistenzprofessorinnen und Assistenzprofessoren 146 474 Franken und
+211 578 Franken.15
 
 3 Bei der Vereinbarung des Anfangslohnes werden die Berufserfahrung, die bishe-
 
@@ -467,8 +467,8 @@ nen und Professoren beruht auf der Leistungsbeurteilung nach Artikel 4a.
 
 Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
-Fassung gemäss Ziff. III der V des ETH-Rates vom 10. Dez. 2009, vom BR genehmigt
-am 17. Febr. 2010 und in Kraft seit 1. Jan. 2010 (AS 2010 801).
+Fassung gemäss Ziff. III der V des ETH-Rates vom 7. Dez. 2010, vom BR genehmigt am
+23. Febr. 2011 und in Kraft seit 1. Jan. 2011 (AS 2011 929).
 Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
 
@@ -725,11 +725,11 @@ Familienzulage, sofern diese tiefer ist als jährlich:
 
 a.
 
-4336 Franken für das erste zulagenberechtigte Kind;
+4366 Franken für das erste zulagenberechtigte Kind;
 
 b.
 
-2799 Franken für jedes weitere zulagenberechtigte Kind;
+2819 Franken für jedes weitere zulagenberechtigte Kind;
 
 SR 832.20
 Fassung gemäss Ziff. III der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt
@@ -747,7 +747,7 @@ c.
 
 Bundespersonal
 
-3164 Franken für jedes weitere zulagenberechtigte Kind, welches das
+3186 Franken für jedes weitere zulagenberechtigte Kind, welches das
 16. Altersjahr vollendet hat und in Ausbildung steht oder erwerbsunfähig
 ist.26
 
@@ -807,8 +807,8 @@ b.
 
 Vorbezüge nach der Verordnung vom 3. Oktober 199431 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge;
 
-Fassung gemäss Ziff. III der V des ETH-Rates vom 10. Dez. 2009, vom BR genehmigt
-am 17. Febr. 2010 und in Kraft seit 1. Jan. 2010 (AS 2010 801).
+Fassung gemäss Ziff. III der V des ETH-Rates vom 7. Dez. 2010, vom BR genehmigt am
+23. Febr. 2011 und in Kraft seit 1. Jan. 2011 (AS 2011 929).
 SR 836.2
 Eingefügt durch Ziff. III der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt
 am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
