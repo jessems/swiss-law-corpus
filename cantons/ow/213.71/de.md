@@ -3,528 +3,283 @@ jurisdiction: "OW"
 number: "213.71"
 title: "Verordnung über die amtliche Schätzung der Grundstücke und das Grundpfandrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/69182/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.71/versions/164/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13527"
-format: "pdf"
+format: "lexwork"
 ---
 
 213.71
-Verordnung
-über die amtliche Schätzung der Grundstücke
-und das Grundpfandrecht (Schätzungs- und
-Grundpfandverordnung)
-vom 26. Oktober 20061
+
+Verordnung<br>über die amtliche Schätzung der Grundstücke und das Grundpfandrecht
+
+(Schätzungs- und Grundpfandverordnung)
+
+vom 26.10.2006 (Stand 01.01.2011)
 
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 22 des Gesetzes über die amtliche Schätzung der
-Grundstücke und das Grundpfandrecht vom 26. Oktober 20062,
+
+gestützt auf Artikel 22 des Gesetzes über die amtliche Schätzung der Grundstücke und das Grundpfandrecht vom 26. Oktober 2006[^1],
+
 beschliesst:
 
-I. Amtliche Schätzung
-A. Bewertungsgrundsätze
-1. Allgemeines
-Art. 1
+# 1. Amtliche Schätzung
 
-Geltungsbereich
+## 1.1. Bewertungsgrundsätze
 
-1
+### 1.1.1. Allgemeines
 
-Diese Verordnung findet Anwendung auf die Grundstückschätzungen für
-die Errichtung von Grundpfandrechten und auf die Schätzung von
-Grundstücken und Anlagen bei Flur- und Wuhrgenossenschaften sowie für
-die Feststellung des Anrechnungswertes bei einer Erbteilung.
-2
+###### Art. 1 Geltungsbereich
 
-Auf die Schätzungen nach Steuerrecht3 findet sie Anwendung, soweit nicht
-besondere Vorschriften4 entgegenstehen.
-Art. 2
+<sup>1</sup> Diese Verordnung findet Anwendung auf die Grundstückschätzungen für die Errichtung von Grundpfandrechten und auf die Schätzung von Grundstücken und Anlagen bei Flur- und Wuhrgenossenschaften sowie für die Feststellung des Anrechnungswertes bei einer Erbteilung.
 
-Schätzungsobjekte
+<sup>2</sup> Auf die Schätzungen nach Steuerrecht[^2] findet sie Anwendung, soweit nicht besondere Vorschriften[^3] entgegenstehen.
 
-1
+###### Art. 2 Schätzungsobjekte
 
-Nach Massgabe dieser Verordnung werden mit ihren Bestandteilen
-geschätzt:
-a. die Grundstücke gemäss Art. 655 des Schweizerischen Zivilgesetzbuches (ZGB)5,
-b. die Gebäude, die nicht Bestandteil eines Grundstücks sind, unter
-Berücksichtigung des Heimfalls,
-c. die Bahn- und Seilanlagen,
-d. die Freileitungen und Kabelanlagen,
-e. die Wasserwerke und Wasserleitungen,
-f. die Kanalisationen,
-g. weitere Werke oder Anlagen, die der Perimeterpflicht unterliegen.
-2
-Die mit den Grundstücken oder Anlagen verbundenen Rechte und Lasten
-sind bei der Bewertung zu berücksichtigen.
+<sup>1</sup> Nach Massgabe dieser Verordnung werden mit ihren Bestandteilen geschätzt:
 
-2. Schätzung der landwirtschaftlichen Grundstücke
-Art. 3
+- a. die Grundstücke gemäss Art. 655 des Schweizerischen Zivilgesetzbuches (ZGB)[^4];
+- b. die Gebäude, die nicht Bestandteil eines Grundstücks sind, unter Berücksichtigung des Heimfalls;
+- c. die Bahn- und Seilanlagen;
+- d. die Freileitungen und Kabelanlagen;
+- e. die Wasserwerke und Wasserleitungen;
+- f. die Kanalisationen;
+- g. weitere Werke oder Anlagen, die der Perimeterpflicht unterliegen.
 
-Landwirtschaftliche Grundstücke
+<sup>2</sup> Die mit den Grundstücken oder Anlagen verbundenen Rechte und Lasten sind bei der Bewertung zu berücksichtigen.
 
-Als landwirtschaftlich gilt ein Grundstück, das gemäss Landwirtschaftsgesetzgebung für die landwirtschaftliche oder gartenbauliche Nutzung
-geeignet ist.
+### 1.1.2. Schätzung der landwirtschaftlichen Grundstücke
 
-Schätzungs- und Grundpfandverordnung
+###### Art. 3 Landwirtschaftliche Grundstücke
 
-Art. 4
+<sup>1</sup> Als landwirtschaftlich gilt ein Grundstück, das gemäss Landwirtschaftsgesetzgebung für die landwirtschaftliche oder gartenbauliche Nutzung geeignet ist.
 
-213.71
+###### Art. 4 Wertermittlung
 
-Wertermittlung
+<sup>1</sup> Bei landwirtschaftlichen Grundstücken sind je nach Auftrag zu ermitteln:
 
-1
+- a. der Ertrags- bzw. der Steuerwert[^5], der Schätzungswert und der Verkehrswert;
+- b. die Belastungsgrenze für die Errichtung von Gülten gemäss Art. 848 ZGB[^6];
+- c. der Neuwert, der Minderwert und der Zeitwert der Gebäude.
 
-Bei landwirtschaftlichen Grundstücken sind je nach Auftrag zu ermitteln:
-a. der Ertrags- bzw. der Steuerwert6, der Schätzungswert und der
-Verkehrswert,
-b. die Belastungsgrenze für die Errichtung von Gülten gemäss Art. 848
-ZGB7,
-c. der Neuwert, der Minderwert und der Zeitwert der Gebäude.
-2
+<sup>2</sup> Der Ertragswert und der Schätzungswert gemäss Absatz 1 werden nach den Bestimmungen des Bundesgesetzes über das bäuerliche Bodenrecht[^7] ermittelt.
 
-Der Ertragswert und der Schätzungswert gemäss Absatz 1 werden nach
-den Bestimmungen des Bundesgesetzes über das bäuerliche Bodenrecht8
-ermittelt.
-Art. 5
-1
+###### Art. 5 Wertanwendung
 
-Wertanwendung
+<sup>1</sup> Der Ertragswert ist zugleich der Steuerwert.
 
-Der Ertragswert ist zugleich der Steuerwert.
+<sup>2</sup> Als Grundpfandschätzungswert (Belastungsgrenze) gilt der Schätzungswert im Sinne des Bundesgesetzes über das bäuerliche Bodenrecht[^8].
 
-2
+<sup>3</sup> Als Perimeterschätzungswert gilt der Ertragswert mit dem Zeitwert der Gebäude; bei Wäldern gilt ein bestimmter Ansatz je Quadratmeter, der vom kantonalen Amt für Wald und Raumentwicklung festzulegen ist.
 
-Als Grundpfandschätzungswert (Belastungsgrenze) gilt der Schätzungswert im Sinne des Bundesgesetzes über das bäuerliche Bodenrecht9.
-3
+### 1.1.3. Schätzung der nichtlandwirtschaftlichen Grundstücke
 
-Als Perimeterschätzungswert gilt der Ertragswert mit dem Zeitwert der
-Gebäude; bei Wäldern gilt ein bestimmter Ansatz je Quadratmeter, der vom
-kantonalen Amt für Wald und Raumentwicklung festzulegen ist.
-3. Schätzung der nichtlandwirtschaftlichen Grundstücke
-Art. 6
+###### Art. 6 Nichtlandwirtschaftliche Grundstücke
 
-Nichtlandwirtschaftliche Grundstücke
+<sup>1</sup> Als nichtlandwirtschaftliche Grundstücke gelten jene, die nicht der landwirtschaftlichen Nutzung gemäss Landwirtschaftsgesetzgebung dienen. Als nichtlandwirtschaftliche Grundstücke werden auch landwirtschaftliche Grundstücke behandelt, die zum Zwecke der Spekulation oder der Kapitalanlage erworben wurden und offensichtlich diesen Zwecken dienen.
 
-1
-Als nichtlandwirtschaftliche Grundstücke gelten jene, die nicht der
-landwirtschaftlichen Nutzung gemäss Landwirtschaftsgesetzgebung dienen.
-Als nichtlandwirtschaftliche Grundstücke werden auch landwirtschaftliche
-Grundstücke behandelt, die zum Zwecke der Spekulation oder der
-Kapitalanlage erworben wurden und offensichtlich diesen Zwecken dienen.
-2
+<sup>2</sup> Grundstücke, die ausschliesslich oder vorwiegend für gewerbliche oder industrielle Tierhaltungen, Gärtnereien, Baumschulen oder ähnliche Betriebe dienen, werden als nichtlandwirtschaftliche Grundstücke behandelt.
 
-Grundstücke, die ausschliesslich oder vorwiegend für gewerbliche oder
-industrielle Tierhaltungen, Gärtnereien, Baumschulen oder ähnliche Betriebe
-dienen, werden als nichtlandwirtschaftliche Grundstücke behandelt.
-Art. 7
+###### Art. 7 Wertermittlung
 
-Wertermittlung
+<sup>1</sup> Bei nichtlandwirtschaftlichen Grundstücken sind je nach Auftrag zu ermitteln:
 
-Bei nichtlandwirtschaftlichen Grundstücken sind je nach Auftrag zu ermitteln:
-a. der Verkehrswert,
-b. der Steuerwert10,
-c. die Belastungsgrenze für die Errichtung von Gülten gemäss Art. 848
-ZGB11,
-d. der Neuwert, der Minderwert und der Zeitwert der Gebäude.
-Art. 8
+- a. der Verkehrswert;
+- b. der Steuerwert[^9];
+- c. die Belastungsgrenze für die Errichtung von Gülten gemäss Art. 848 ZGB[^10];
+- d. der Neuwert, der Minderwert und der Zeitwert der Gebäude.
 
-Wertanwendung
+###### Art. 8 Wertanwendung
 
-Als Grundpfandschätzungswert gilt der Verkehrswert, als Perimeterschätzungswert der Steuerwert12.
-Art. 9
-1
+<sup>1</sup> Als Grundpfandschätzungswert gilt der Verkehrswert, als Perimeterschätzungswert der Steuerwert[^11].
 
-Verkehrswert im Allgemeinen
+###### Art. 9 Verkehrswert im Allgemeinen
 
-Der Verkehrswert ist der Schätzungswert, welcher in der Regel zwischen
-Realwert und Ertragswert liegt. Der erzielbare Kaufpreis ist angemessen zu
-berücksichtigen.
+<sup>1</sup> Der Verkehrswert ist der Schätzungswert, welcher in der Regel zwischen Realwert und Ertragswert liegt. Der erzielbare Kaufpreis ist angemessen zu berücksichtigen.
 
-Schätzungs- und Grundpfandverordnung
+<sup>2</sup> Preise, die zufolge persönlicher oder sonst im Einzelfall ungewöhnlicher Verhältnisse erzielt werden, wie Preise unter Verwandten, Liebhaber- und Spekulationspreise, sind nicht zu berücksichtigen.
 
-213.71
+###### Art. 10 Verkehrswert von Bauland
 
-2
+<sup>1</sup> Bei der Ermittlung des Verkehrswertes von Bauland sind insbesondere die örtlichen Verhältnisse, die Lage, die Überbauungswahrscheinlichkeit sowie der Erschliessungsgrad angemessen zu berücksichtigen.
 
-Preise, die zufolge persönlicher oder sonst im Einzelfall ungewöhnlicher
-Verhältnisse erzielt werden, wie Preise unter Verwandten, Liebhaber- und
-Spekulationspreise, sind nicht zu berücksichtigen.
-Art. 10
+###### Art. 11 Verkehrswert von gewerblichen und industriellen Betrieben
 
-Verkehrswert von Bauland
+<sup>1</sup> Bei der Ermittlung des Verkehrswertes von Grundstücken, die ausschliesslich oder vorwiegend gewerblichen oder industriellen Zwecken dienen, sind insbesondere die technische Entwertung und die Zweckmässigkeit der Anlagen, die Nutzungsmöglichkeiten sowie die Möglichkeit des Grundstückverkaufs angemessen zu berücksichtigen.
 
-Bei der Ermittlung des Verkehrswertes von Bauland sind insbesondere die
-örtlichen Verhältnisse, die Lage, die Überbauungswahrscheinlichkeit sowie
-der Erschliessungsgrad angemessen zu berücksichtigen.
-Art. 11
+###### Art. 12 Realwert
 
-Verkehrswert von gewerblichen
-und industriellen Betrieben
+<sup>1</sup> Der Realwert setzt sich zusammen aus der Summe des Bodenwertes, dem Zeitwert der Bauten sowie den Umgebungsanlagen und den Baunebenkosten.
 
-Bei der Ermittlung des Verkehrswertes von Grundstücken, die ausschliesslich oder vorwiegend gewerblichen oder industriellen Zwecken dienen, sind
-insbesondere die technische Entwertung und die Zweckmässigkeit der
-Anlagen, die Nutzungsmöglichkeiten sowie die Möglichkeit des
-Grundstückverkaufs angemessen zu berücksichtigen.
-Art. 12
+<sup>2</sup> Als Bodenwert gilt der Wert, den Land im Baugebiet in ähnlicher Lage erreicht hat und der voraussichtlich während einer längeren Zeitspanne erreicht werden kann. Der Bodenwert soll in einem angemessenen Verhältnis zur Nutzung und zum Gesamtanlagewert des Grundstücks stehen (Lageklassen).
 
-Realwert
+###### Art. 13 Ertragswert
 
-1
+<sup>1</sup> Der Ertragswert entspricht dem kapitalisierten Miet- bzw. Pachtwert des Grundstücks zu einem Satz, der nebst einer angemessenen Verzinsung des investierten Kapitals die bei der Bewirtschaftung des Grundstücks entstehenden Unkosten berücksichtigt. Zum Ertrag gehören auch die dem Eigenbedarf des Eigentümers oder der Eigentümerin dienenden Nutzungen des Grundstücks.
 
-Der Realwert setzt sich zusammen aus der Summe des Bodenwertes, dem
-Zeitwert der Bauten sowie den Umgebungsanlagen und den
-Baunebenkosten.
-2
+<sup>2</sup> Der Ertragswert von Waldungen wird nach der durch den Wirtschaftsplan geregelten Nutzung oder nach der bei nachhaltiger Bewirtschaftung zulässigen Nutzung berechnet, wenn kein Wirtschaftsplan besteht. Wurde eine Waldung nicht genutzt, so wird auf den nach örtlichen Verhältnissen zu erwartenden jährlichen Holzzuwachs abgestellt.
 
-Als Bodenwert gilt der Wert, den Land im Baugebiet in ähnlicher Lage
-erreicht hat und der voraussichtlich während einer längeren Zeitspanne
-erreicht werden kann. Der Bodenwert soll in einem angemessenen
-Verhältnis zur Nutzung und zum Gesamtanlagewert des Grundstücks stehen
-(Lageklassen).
-Art. 13
+## 1.2. Schätzungsverfahren
 
-Ertragswert
-
-1
+###### Art. 14 Veranlassung der Grundpfandschätzung
 
-Der Ertragswert entspricht dem kapitalisierten Miet- bzw. Pachtwert des
-Grundstücks zu einem Satz, der nebst einer angemessenen Verzinsung des
-investierten Kapitals die bei der Bewirtschaftung des Grundstücks
-entstehenden Unkosten berücksichtigt. Zum Ertrag gehören auch die dem
-Eigenbedarf des Eigentümers oder der Eigentümerin dienenden Nutzungen
-des Grundstücks.
-2
+<sup>1</sup> Der Eigentümer oder die Eigentümerin eines Grundstücks kann jederzeit eine Grundpfandschätzung verlangen. Nach Wertverminderungen ist er oder sie dazu verpflichtet.
 
-Der Ertragswert von Waldungen wird nach der durch den Wirtschaftsplan
-geregelten Nutzung oder nach der bei nachhaltiger Bewirtschaftung
-zulässigen Nutzung berechnet, wenn kein Wirtschaftsplan besteht. Wurde
-eine Waldung nicht genutzt, so wird auf den nach örtlichen Verhältnissen zu
-erwartenden jährlichen Holzzuwachs abgestellt.
-B. Schätzungsverfahren
-Art. 14
+<sup>2</sup> Hat das Grundbuch begründete Zweifel, ob eine Schätzung noch zutreffend ist, so kann es von sich aus eine neue Schätzung verlangen.
 
-Veranlassung der Grundpfandschätzung
-
-1
-
-Der Eigentümer oder die Eigentümerin eines Grundstücks kann jederzeit
-eine Grundpfandschätzung verlangen. Nach Wertverminderungen ist er oder
-sie dazu verpflichtet.
-2
-
-Hat das Grundbuch begründete Zweifel, ob eine Schätzung noch
-zutreffend ist, so kann es von sich aus eine neue Schätzung verlangen.
-Art. 15
-1
+###### Art. 15 Veranlassung der Perimeterschätzung
 
-Veranlassung der Perimeterschätzung
+<sup>1</sup> Die kantonale Steuerverwaltung wird tätig, wenn vom Regierungsrat ein entsprechender Auftrag erteilt wird.
 
-Die kantonale Steuerverwaltung wird tätig, wenn vom Regierungsrat ein
-entsprechender Auftrag erteilt wird.
+<sup>2</sup> Die zuständigen Organe der Genossenschaft können die Daten von Zwischenrevisionen unmittelbar bei der kantonalen Steuerverwaltung verlangen.
 
-Schätzungs- und Grundpfandverordnung
+###### Art. 16 Gesamt- und Teilrevision
 
-213.71
+<sup>1</sup> Jedes Grundstück ist in der Regel innert 15 Jahren von Amtes wegen einmal neu zu schätzen.
 
-2
+<sup>2</sup> Der Regierungsrat kann eine Gesamt- oder Teilrevision auf einen bestimmten Stichtag oder im Rahmen eines fortlaufenden Schätzungsverfahrens durchführen lassen.
 
-Die zuständigen Organe der Genossenschaft können die Daten von
-Zwischenrevisionen unmittelbar bei der kantonalen Steuerverwaltung
-verlangen.
-Art. 16
+###### Art. 17 Zwischenrevision
 
-Gesamt- und Teilrevision
+<sup>1</sup> Wenn im Bestand, in der rechtlichen oder tatsächlichen Qualität oder in der Nutzung eines Grundstücks eine wesentliche Änderung eingetreten ist, wird von Amtes wegen oder auf Begehren des Grundeigentümers oder der Grundeigentümerin eine Zwischenrevision vorgenommen.
 
-1
+<sup>2</sup> Revisionsgründe sind insbesondere:
 
-Jedes Grundstück ist in der Regel innert 15 Jahren von Amtes wegen
-einmal neu zu schätzen.
-2
+- a. Meliorationen, Güterzusammenlegungen, Entwässerungen, Aufforstungen, Rodungen, Verbauungen, raumplanerische Massnahmen;
+- b. Errichtung, Umbau oder Abbruch von Dauerbauten;
+- c. Änderung der Erschliessung durch Strassen, Kanalisationen und Leitungen aller Art;
+- d. Handänderungen von landwirtschaftlichen Grundstücken zu einem nicht durch die landwirtschaftliche Nutzung bestimmten Erwerbspreis oder Anrechnungswert;
+- e. Anstieg des Verkehrswertes landwirtschaftlicher Grundstücke auf eine nicht mehr durch die landwirtschaftliche Nutzung bestimmte Höhe;
+- f. Teilung oder Vereinigung von Grundstücken, sofern diese dadurch in ihrer Gesamtheit eine Wertveränderung erfahren.
 
-Der Regierungsrat kann eine Gesamt- oder Teilrevision auf einen
-bestimmten
-Stichtag
-oder
-im
-Rahmen
-eines
-fortlaufenden
-Schätzungsverfahrens durchführen lassen.
-Art. 17
-
-Zwischenrevision
-
-1
+<sup>3</sup> Die kantonale Steuerverwaltung kann nach Handänderungen Zwischenrevisionen vornehmen.
 
-Wenn im Bestand, in der rechtlichen oder tatsächlichen Qualität oder in der
-Nutzung eines Grundstücks eine wesentliche Änderung eingetreten ist, wird
-von Amtes wegen oder auf Begehren des Grundeigentümers oder der
-Grundeigentümerin eine Zwischenrevision vorgenommen.
-2
+<sup>4</sup> Sobald die Baubewilligungsbehörde einen Revisionsgrund feststellt, hat sie ihn von Amtes wegen zu melden. Sie prüft jährlich, ob die beantragten Revisionsschätzungen durchgeführt werden und erstattet hierüber dem Regierungsrat Bericht.
 
-Revisionsgründe sind insbesondere:
-a. Meliorationen, Güterzusammenlegungen, Entwässerungen, Aufforstungen, Rodungen, Verbauungen, raumplanerische Massnahmen;
-b. Errichtung, Umbau oder Abbruch von Dauerbauten;
-c. Änderung der Erschliessung durch Strassen, Kanalisationen und
-Leitungen aller Art;
-d. Handänderungen von landwirtschaftlichen Grundstücken zu einem nicht
-durch die landwirtschaftliche Nutzung bestimmten Erwerbspreis oder
-Anrechnungswert;
-e. Anstieg des Verkehrswertes landwirtschaftlicher Grundstücke auf eine
-nicht mehr durch die landwirtschaftliche Nutzung bestimmte Höhe;
-f. Teilung oder Vereinigung von Grundstücken, sofern diese dadurch in
-ihrer Gesamtheit eine Wertveränderung erfahren.
-3
+<sup>5</sup> Die mit der Erhebung der Erbschafts- und Schenkungssteuer beauftragten Amtsstellen sind befugt, eine amtliche Verkehrs- oder Ertragswertschätzung zu verlangen.
 
-Die kantonale Steuerverwaltung kann nach Handänderungen Zwischenrevisionen vornehmen.
-4
+<sup>6</sup> Das Schätzungsbegehren ist bei der kantonalen Steuerverwaltung einzureichen.
 
-Sobald die Baubewilligungsbehörde einen Revisionsgrund feststellt, hat sie
-ihn von Amtes wegen zu melden. Sie prüft jährlich, ob die beantragten
-Revisionsschätzungen durchgeführt werden und erstattet hierüber dem
-Regierungsrat Bericht.
-5
+###### Art. 18 Schätzung
 
-Die mit der Erhebung der Erbschafts- und Schenkungssteuer beauftragten
-Amtsstellen sind befugt, eine amtliche Verkehrs- oder Ertragswertschätzung
-zu verlangen.
-6
+<sup>1</sup> Die Schätzung ist in der Regel gestützt auf eine eingehende Besichtigung des Grundstücks oder der Anlage vorzunehmen. Der Zeitpunkt der Besichtigung ist den Parteien rechtzeitig mitzuteilen.
 
-Das Schätzungsbegehren ist bei der kantonalen Steuerverwaltung
-einzureichen.
-Art. 18
+<sup>2</sup> Der Eigentümer oder die Eigentümerin und andere Berechtigte haben den Schätzenden der kantonalen Steuerverwaltung innerhalb der üblichen Tageszeiten ungehindert Zutritt zu allen zu bewertenden Bereichen zu gewähren.
 
-Schätzung
+<sup>3</sup> Der Eigentümer oder die Eigentümerin oder eine Stellvertretung hat der Besichtigung des Schätzungsobjektes beizuwohnen, Auskunft zu geben und auf Verlangen in Kauf-, Miet- und Pachtverträge, in Baupläne, eingeschlossen kubische Berechnungen, sowie in Versicherungspolicen Einsicht zu gewähren.
 
-1
+###### Art. 19 Berichtigung
 
-Die Schätzung ist in der Regel gestützt auf eine eingehende Besichtigung
-des Grundstücks oder der Anlage vorzunehmen. Der Zeitpunkt der
-Besichtigung ist den Parteien rechtzeitig mitzuteilen.
-2
-Der Eigentümer oder die Eigentümerin und andere Berechtigte haben den
-Schätzenden der kantonalen Steuerverwaltung innerhalb der üblichen
-Tageszeiten ungehindert Zutritt zu allen zu bewertenden Bereichen zu
-gewähren.
-3
+<sup>1</sup> Erweist sich ein Schätzungswert wegen Nichtbeachtung wesentlicher Tatsachen oder infolge unrichtiger Rechtsanwendung in erheblichem Masse als unrichtig, so ist er von Amtes wegen neu festzusetzen.
 
-Der Eigentümer oder die Eigentümerin oder eine Stellvertretung hat der
-Besichtigung des Schätzungsobjektes beizuwohnen, Auskunft zu geben und
-auf Verlangen in Kauf-, Miet- und Pachtverträge, in Baupläne,
+<sup>2</sup> Rechnungsfehler werden von der kantonalen Steuerverwaltung berichtigt.
 
-Schätzungs- und Grundpfandverordnung
+###### Art. 20 Protokoll
 
-213.71
+<sup>1</sup> Die kantonale Steuerverwaltung hat über jede Schätzung ein Protokoll aufzunehmen, das die Nachprüfung des Schätzungsergebnisses ermöglicht.
 
-eingeschlossen kubische Berechnungen, sowie in Versicherungspolicen
-Einsicht zu gewähren.
-Art. 19
+<sup>2</sup> Das Protokoll hat zu enthalten:
 
-Berichtigung
+- a. die Namen der Parteien, der schätzenden Personen und der allfällig mitwirkenden Gutachter oder Gutachterinnen;
+- b. den Namen und die genaue Bezeichnung des Grundstücks;
+- c. die Grösse und Lage des Grundstücks, die Beschaffenheit des Bodens sowie das Alter und den Zustand der Anlagen;
+- d. die angewandten Schätzungsregeln und Berechnungsarten;
+- e. die ermittelten Werte;
+- f. den Versicherungswert und das Jahr seiner letzten Anpassung;
+- g. das Datum der Schätzung;
+- h. die Unterschrift der schätzenden Personen.
 
-1
-Erweist sich ein Schätzungswert wegen Nichtbeachtung wesentlicher
-Tatsachen oder infolge unrichtiger Rechtsanwendung in erheblichem Masse
-als unrichtig, so ist er von Amtes wegen neu festzusetzen.
-2
+###### Art. 21 Eröffnung der Schätzungswerte
 
-Rechnungsfehler werden von der kantonalen Steuerverwaltung berichtigt.
+<sup>1</sup> Die Schätzungswerte werden den Parteien in einem schriftlichen Bericht eröffnet.
 
-Art. 20
+<sup>2</sup> Dem zuständigen Grundbuch wird auf Verlangen der Bericht zugestellt, sobald die Schätzung rechtskräftig geworden ist.
 
-Protokoll
+<sup>3</sup> Anstelle der Berichtzustellung kann bei Perimeterschätzungen während 20 Tagen eine öffentliche Protokollauflage erfolgen.
 
-1
-Die kantonale Steuerverwaltung hat über jede Schätzung ein Protokoll
-aufzunehmen, das die Nachprüfung des Schätzungsergebnisses ermöglicht.
-2
+###### Art. 22 Nachführung der Schätzungsakten
 
-Das Protokoll hat zu enthalten:
-a. die Namen der Parteien, der schätzenden Personen und der allfällig
-mitwirkenden Gutachter oder Gutachterinnen,
-b. den Namen und die genaue Bezeichnung des Grundstücks,
-c. die Grösse und Lage des Grundstücks, die Beschaffenheit des Bodens
-sowie das Alter und den Zustand der Anlagen,
-d. die angewandten Schätzungsregeln und Berechnungsarten,
-e. die ermittelten Werte,
-f. den Versicherungswert und das Jahr seiner letzten Anpassung,
-g. das Datum der Schätzung,
-h. die Unterschrift der schätzenden Personen.
-Art. 21
+<sup>1</sup> Das Grundbuch meldet der kantonalen Steuerverwaltung die Begründung von Stockwerkeigentum und Miteigentumsanteilen, die Handänderungen und Grundstückmutationen. Die kantonale Steuerverwaltung ist berechtigt in die Grundbuchdaten Einsicht zu nehmen, soweit dies für die Aufgabenerfüllung notwendig ist.
 
-Eröffnung der Schätzungswerte
+<sup>2</sup> Die Baubewilligungsbehörden melden der kantonalen Steuerverwaltung auch die nur auf Zeit bewilligten Bauten durch Zustellung der Bewilligungsentscheide.
 
-1
+###### Art. 23 Schätzungsreglement
 
-Die Schätzungswerte werden den Parteien in einem schriftlichen Bericht
-eröffnet.
-2
+<sup>1</sup> Der Regierungsrat regelt die Schätzungen mit verbindlichen Richtlinien und Bewertungsnormen[^12] .
 
-Dem zuständigen Grundbuch wird auf Verlangen der Bericht zugestellt,
-sobald die Schätzung rechtskräftig geworden ist.
-3
+# 2. Grundpfandrecht
 
-Anstelle der Berichtzustellung kann bei Perimeterschätzungen während
-20 Tagen eine öffentliche Protokollauflage erfolgen.
-Art. 22
+###### Art. 24 \* …
 
-Nachführung der Schätzungsakten
+###### Art. 25 Zuständigkeiten des kantonalen Amtsnotars oder der Amtsnotarin
 
-1
+<sup>1</sup> Der kantonale Amtsnotar oder die kantonale Amtsnotarin ist für die Überwachung der Auslosung und Tilgung von Gülten (Art. 882 Abs. 2 ZGB[^13]) zuständig.
 
-Das Grundbuch meldet der kantonalen Steuerverwaltung die Begründung
-von Stockwerkeigentum und Miteigentumsanteilen, die Handänderungen
-und Grundstückmutationen. Die kantonale Steuerverwaltung ist berechtigt in
-die Grundbuchdaten Einsicht zu nehmen, soweit dies für die
-Aufgabenerfüllung notwendig ist.
-2
+<sup>2</sup> In Engelberg kann auch der Talammann diese Aufgabe erfüllen.
 
-Die Baubewilligungsbehörden melden der kantonalen Steuerverwaltung
-auch die nur auf Zeit bewilligten Bauten durch Zustellung der
-Bewilligungsentscheide.
-Art. 23
+###### Art. 26 Hinterlegung der Zahlung
 
-Schätzungsreglement
+<sup>1</sup> Zahlungen des Pfandschuldners oder der Pfandschuldnerin im Sinne von Art. 861 Abs. 2 ZGB[^14] können bei der Obwaldner Kantonalbank hinterlegt werden.
 
-Der Regierungsrat regelt die Schätzungen mit verbindlichen Richtlinien und
-Bewertungsnormen13.
+# 3. Übergangs- und Schlussbestimmungen
 
-Schätzungs- und Grundpfandverordnung
+###### Art. 27 Übergangsrecht
 
-213.71
+<sup>1</sup> Die aufgrund des bisherigen Rechts ermittelten Schätzungswerte gelten bis zu einer neuen Schätzung weiter.
 
-II. Grundpfandrecht
-Art. 24
+<sup>2</sup> Als Grundlage für Nachschätzungen bestehender Perimeter haben jene Ausgangswerte zu dienen, die in den einzelnen Perimeterprotokollen genannt sind. Um eine sachgerechte und rechtsgleiche Bewertung zu erhalten, sind nötigenfalls Ausgleiche zu treffen.
 
-Zuständigkeiten des Kantonsgerichtspräsidiums
+###### Art. 28 Änderung bisherigen Rechts
 
-Das Kantonsgerichtspräsidium I ist zuständig für:
-a. die Anordnung von Massnahmen, die der Wertsicherung einer
-Pfandsache dienen (Art. 808 und 809 ZGB14);
-b. die Anordnung von Massnahmen, wenn bei der Errichtung eines
-Schuldbriefes oder einer Gült die Vollmacht des Stellvertreters dahinfällt
-(Art. 860 ZGB15);
-c. die Kraftloserklärung eines Pfandtitels oder eines Zinscoupons (Art. 864,
-870 und 871 ZGB16).
-Art. 25
-
-Zuständigkeiten des kantonalen Amtsnotars
-oder der Amtsnotarin
-
-1
-
-Der kantonale Amtsnotar oder die kantonale Amtsnotarin ist für die
-Überwachung der Auslosung und Tilgung von Gülten (Art. 882 Abs. 2 ZGB17)
-zuständig.
-2
-
-In Engelberg kann auch der Talammann diese Aufgabe erfüllen.
-
-Art. 26
-
-Hinterlegung der Zahlung
-
-Zahlungen des Pfandschuldners oder der Pfandschuldnerin im Sinne von
-Art. 861 Abs. 2 ZGB18 können bei der Obwaldner Kantonalbank hinterlegt
-werden.
-
-III. Übergangs- und Schlussbestimmungen
-Art. 27
-
-Übergangsrecht
-
-1
-Die aufgrund des bisherigen Rechts ermittelten Schätzungswerte gelten bis
-zu einer neuen Schätzung weiter.
-2
-
-Als Grundlage für Nachschätzungen bestehender Perimeter haben jene
-Ausgangswerte zu dienen, die in den einzelnen Perimeterprotokollen
-genannt sind. Um eine sachgerechte und rechtsgleiche Bewertung zu
-erhalten, sind nötigenfalls Ausgleiche zu treffen.
-Art. 28
-
-Änderung bisherigen Rechts
-
-Die Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren vom 29. Februar 198019 wird wie folgt geändert:
-a. Art. 1
-Amtshandlungen der Urkundspersonen, der Grundbuchämter und der
-kantonalen Steuerverwaltung sind im Rahmen dieser Verordnung
-gebührenpflichtig.
-b. Art. 27
-Rechnungstellung
-Die Rechnungstellung erfolgt durch die kantonale Steuerverwaltung
-zugunsten der Finanzverwaltung, welche das Inkasso besorgt und die
-Rechnung führt.
-c. Art. 28
-Beschwerderecht
-1
-Gegen die Berechnung der Gebühren und Auslagen der Grundbuchämter und der kantonalen Steuerverwaltung kann beim
-Regierungsrat Beschwerde geführt werden, gegen jene der
-Urkundspersonen bei der Aufsichtsbehörde.
-
-Schätzungs- und Grundpfandverordnung
-
-213.71
-
-2
-
-Gegen Rechnungen der Urkundspersonen, der Grundbuchämter und
-der kantonalen Steuerverwaltung beträgt die Beschwerdefrist 20 Tage.
-Art. 29
-
-Aufhebung bisherigen Rechts
-
-Die Schätzungs- und Grundpfandverordnung vom 3. Juli 198620 wird
-aufgehoben.
-Art. 30
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.21
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-
-ABl 2006, 1574
-GDB 213.7
-Art. 45 ff. StG (GDB 641.4)
-Ausführungsbestimmungen über das Schätzungsreglement (GDB 213.711)
-SR 210
-Art. 47 StG (GDB 641.4)
-SR 210
-SR 211.412.11
-SR 211.412.11
-Art. 45 ff. StG (GDB 641.4)
-SR 210
-Art. 45 ff. StG (GDB 641.4)
-Ausführungsbestimmungen über das Schätzungsreglement (GDB 213.711)
-SR 210
-SR 210
-SR 210
-SR 210
-SR 210
-GDB 213.61
-LB XIX, 326
-Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt
+<sup>1</sup> ...[^15]
+
+###### Art. 29 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Schätzungs- und Grundpfandverordnung vom 3. Juli 1986[^16] wird aufgehoben.
+
+###### Art. 30 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt[^17].
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2006, 70
+
+geändert durch
+
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 10., OGS 2010, 41)
+
+OGS 2006, 70
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.10.2006 | 01.01.2007 | Erlass | Erstfassung | OGS 2006, 70 |
+| 21.05.2010 | 01.01.2011 | Art. 24 | aufgehoben | OGS 2010, 33 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.10.2006 | 01.01.2007 | Erstfassung | OGS 2006, 70 |
+| Art. 24 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+
+[^1]: GDB 213.7
+[^2]: Art. 45 ff. StG (GDB 641.4)
+[^3]: Ausführungsbestimmungen über das Schätzungsreglement (GDB 213.711)
+[^4]: SR 210
+[^5]: Art. 47 StG (GDB 641.1)
+[^6]: SR 210
+[^7]: SR 211.412.11
+[^8]: SR 211.412.11
+[^9]: Art. 45 ff. StG (GDB 641.4)
+[^10]: SR 210
+[^11]: Art. 45 ff. StG (GDB 641.4)
+[^12]: Ausführungsbestimmungen über das Schätzungsreglement (GDB 213.711)
+[^13]: SR 210
+[^14]: SR 210
+[^15]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2006, 70 konsultiert werden
+[^16]: OGS 1986, 118
+[^17]: Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt
