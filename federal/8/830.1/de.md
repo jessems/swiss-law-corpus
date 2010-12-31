@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)"
 short: "ATSG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20080801-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Sozialversicherungsrechts
 830.1
 
 (ATSG)
-vom 6. Oktober 2000 (Stand am 1. August 2008)
+vom 6. Oktober 2000 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 112 Absatz 1, 114 Absatz 1 und 117 Absatz 1
@@ -128,13 +128,13 @@ dem in Betracht kommenden ausgeglichenen Arbeitsmarkt.
 2
 
 Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003 (4. IV-Revision), in Kraft
-seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
 Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003 (4. IV-Revision), in Kraft
-seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
 Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003 (4. IV-Revision), in Kraft
-seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
 Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003 (4. IV-Revision), in Kraft
-seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
 
 Allgemeiner Teil des Sozialversicherungsrechts
 
@@ -197,13 +197,13 @@ Arbeitnehmer sein, wenn sie entsprechendes Erwerbseinkommen erzielen.
 14
 
 Eingefügt durch Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
-1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
 Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003 (4. IV-Revision), in Kraft
-seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
 Zweiter Satz eingefügt durch Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision),
-in Kraft seit 1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
 Fassung gemäss Anhang Ziff. 2 des BG vom 21. März 2003 (4. IV-Revision), in Kraft
-seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
 
 3
 
@@ -255,7 +255,7 @@ eine von der Versicherung zu erbringende Sachleistung.
 
 SR 210
 Eingefügt durch Anhang Ziff. 28 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 
 Allgemeiner Teil des Sozialversicherungsrechts
 
@@ -510,9 +510,9 @@ erteilen, die zur Abklärung des Anspruchs und zur Festsetzung der Versicherungs
 8
 
 Eingefügt durch Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
-1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
 Eingefügt durch Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
-1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
 
 Allgemeiner Teil des Sozialversicherungsrechts
 
@@ -713,11 +713,11 @@ Folgen treten nicht ein.
 21
 
 Eingefügt durch Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 11
 
@@ -786,7 +786,7 @@ Erwerbsausfall und Spesen.
 12
 
 Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Allgemeiner Teil des Sozialversicherungsrechts
 
@@ -859,7 +859,7 @@ die gesuchstellende Person ein schützenswertes Interesse glaubhaft macht.
 
 23
 
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051).
 
 13
 
@@ -996,7 +996,7 @@ von Beschwerden aus dem Bereich der Sozialversicherung.
 SR 281.1
 SR 172.021
 Eingefügt durch Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 15
 
@@ -1132,7 +1132,7 @@ verschiedener Sozialversicherungen.
 29
 
 Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 SR 173.110
 
 17
@@ -1286,7 +1286,7 @@ Bei Kapitalleistungen wird der Rentenwert berücksichtigt.
 
 SR 831.40
 Fassung gemäss Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
-1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
 
 19
 
@@ -1498,7 +1498,7 @@ tung stehende Organisationen richtet sich nach Artikel 19 des Verantwortlichkeit
 22
 
 Eingefügt durch Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
-1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
 SR 170.32
 
 Allgemeiner Teil des Sozialversicherungsrechts
@@ -1518,12 +1518,10 @@ Art. 79
 
 Strafbestimmungen
 
-1 Die
+1 Die Bestimmungen des Allgemeinen Teils des Strafgesetzbuches36 sowie Artikel 6
 
-allgemeinen Bestimmungen des Strafgesetzbuches36 sowie Artikel 6 des
-Bundesgesetzes vom 22. März 197437 über das Verwaltungsstrafrecht und Artikel
-258 des Bundesgesetzes vom 15. Juni 193438 über die Bundesstrafrechtspflege
-finden Anwendung.
+des Bundesgesetzes vom 22. März 197437 über das Verwaltungsstrafrecht finden
+Anwendung.38
 2 Die Strafverfolgung ist Sache der Kantone.
 
 Art. 80
@@ -1556,7 +1554,8 @@ Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die Ausführungsbesti
 SR 311.0
 SR 311.0
 SR 313.0
-SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 28 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 
 23
 
@@ -1604,1123 +1603,25 @@ Art. 83 Abs. 2: 1. März 2001
 24
 
 Aufgehoben durch Ziff. II 38 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-BRB vom 11. Sept. 2002 (AS 2002 3393).
-
-830.1
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+BRB vom 11. Sept. 2002
 
 Allgemeiner Teil des Sozialversicherungsrechts
 
-Anhang41
+830.1
+Anhang
 
 Änderung bisherigen Rechts
-Die nachfolgenden Erlasse werden wie folgt geändert:
+…41
 
-1. Geschäftsverkehrsgesetz vom 23. März 196242 (GVG)
-Ingress
-...
-Art. 43 Abs. 3 Bst. g
-...
-
-2. Verwaltungsverfahrensgesetz vom 20. Dezember 196843 (VwVG)
-Ingress
-...
-Art. 1 Abs. 3 zweiter Satz
-...
-Art. 3 Bst. dbis
-...
-
-3. Kernenergiehaftpflichtgesetz vom 18. März 198344 (KHG)
-Ingress
-...
 41
-42
 
-43
-44
-
-Bereinigt gemäss Ziff. I der V der BVers vom 21. Juni 2002 und des BG vom
-21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453 3472 3475; BBl 2002 803).
-[AS 1962 636, 1966 1325, 1970 1257, 1972 241 1486, 1974 1051 Ziff. II 1, 1978 688
-Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
-Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. 1, 1992 641 2344,
-1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868, 1997 753 Ziff. II 760 Art. 1
-2022 Anhang Ziff. 4, 1998 646 1418 2847 Anhang Ziff. 8, 1999 468, 2000 273 2093,
-2001 114 Ziff. I 1, 2003 2119. AS 2003 3543 Anhang Ziff. I 3]
-SR 172.021. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 732.44. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+Die Änd. können unter AS 2002 3453 3472 3475 3371 konsultiert werden.
 
 25
 
 830.1
 
-Sozialversicherung
-
-Art. 9 Abs. 1
-...
-
-4. Strassenverkehrsgesetz vom 19. Dezember 195845 (SVG)
-Ingress
-...
-Art. 80
-...
-
-5. Luftfahrtgesetz vom 21. Dezember 1948 46 (LFG)
-Ingress
-...
-Art. 77 Abs. 1
-...
-
-6. Zivildienstgesetz vom 6. Oktober 199547 (ZDG)
-Ingress
-...
-Art. 53 Abs. 2 Bst. b
-Aufgehoben
-
-7. Bundesgesetz vom 20. Dezember 194648 über die Alters- und
-Hinterlassenenversicherung (AHVG)
-Ingress
-...
-45
-46
-47
-48
-
 26
-
-SR 741.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 748.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 824.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 831.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Gliederungstitel vor Art. 1
-...
-Art. 1
-...
-Gliederungstitel vor Art. 1a
-...
-Art. 1a
-Bisheriger Art. 1
-Art. 14 Abs. 3 und 4 Bst. c–e
-3 ...
-4
-
-c.
-
-...
-
-d.
-
-...
-
-e.
-
-Aufgehoben
-
-Art. 16 Abs. 1 zweiter Satz und 3 zweiter Satz
-...
-Art. 18 Abs. 1 zweiter Satz und 2 erster Satz
-1 ... Aufgehoben
-2 ...
-
-Art. 20 Sachüberschrift und Abs. 1
-...
-Art. 22bis Abs. 2 und 3
-...
-Art. 22ter Abs. 2 zweiter und dritter Satz
-...
-Art. 41 Abs. 1
-...
-27
-
-830.1
-Art. 42 Abs. 1 erster Satz
-...
-Art. 43 Abs. 3
-...
-Art. 43bis Abs. 1 erster Satz und 5 erster Satz
-...
-Art. 43ter Abs. 1
-...
-Art. 44
-...
-Art. 45
-Aufgehoben
-Art. 46
-...
-Art. 47–48sexies
-Aufgehoben
-Art. 49
-...
-Art. 49b
-Aufgehoben
-Art. 50
-Aufgehoben
-
-28
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Art. 50a Abs. 1–3 und 4 Einleitungssatz
-1 ...
-2 Aufgehoben
-3 ...
-4 ...
-
-Art. 52
-...
-Art. 55 Abs. 1
-...
-Art. 57 Abs. 2 Bst h
-...
-Art. 62 Abs. 2 zweiter Satz
-...
-Art. 63 Abs. 5
-...
-Art. 64 Abs. 3bis und 6
-...
-Art. 66 Abs. 1
-Aufgehoben
-Art. 70
-...
-Art. 71a
-...
-Art. 72 Abs. 1
-...
-
-29
-
-830.1
-Art. 84
-...
-Art. 85
-Aufgehoben
-Art. 85bis Abs. 1 und 2
-1 ...
-2 Aufgehoben
-
-Art. 86
-...
-Art. 90
-...
-Art. 93, 94, 95a und 96
-Aufgehoben
-Art. 97
-...
-Art. 101ter
-...
-Art. 107 Abs. 1
-...
-Art. 110
-...
-Schlussbestimmungen der Änderung vom 24. Juni 1977
-(9. AHV-Revision)
-Bst. e
-...
-
-30
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-8. Bundesgesetz vom 19. Juni 195949 über die Invalidenversicherung
-(IVG)
-Ingress
-...
-Gliederungstitel vor Art. 1
-...
-Art. 1
-...
-Gliederungstitel vor Art. 1a
-...
-Art. 1a
-...
-Art. 3 Abs. 2
-...
-Art. 4 Abs. 1
-...
-Art. 5
-...
-Art. 6 Abs. 2
-...
-Art. 7
-...
-Art. 8 Abs. 4
-...
-
-49
-
-SR 831.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-31
-
-830.1
-Art. 9 Abs. 3
-...
-Art. 10 Sachüberschrift und Abs. 2
-...
-2 Aufgehoben
-
-Art. 13 Abs. 1
-...
-Art. 20 Abs. 1 erster Satz
-...
-Art. 22 Abs. 1 erster Satz
-...
-Art. 28 Abs. 1 zweiter Satz, 1ter erster Satz, 2 und 3
-1 Betrifft nur den französischen Text
-1ter ...
-2 Aufgehoben
-3 ...
-
-Art. 29 Abs. 1
-...
-Art. 30
-...
-Art. 31
-Aufgehoben
-Art. 34 Abs. 1 erster Satz und Buchstabe b, 4 und 5
-...
-Art. 35 Abs. 4
-...
-
-32
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Art. 38bis Abs. 1
-...
-Art. 40 Abs. 2
-...
-Art. 41
-Aufgehoben
-Art. 42 Abs. 1 und 2
-1 ...
-2 Aufgehoben
-
-Art. 44
-...
-Art. 45bis und 46
-Aufgehoben
-Art. 47–48
-...
-Art. 49
-Aufgehoben
-Art. 50
-...
-Art. 51 Abs. 1
-...
-Art. 52
-...
-Art. 53
-...
-
-33
-
-830.1
-Art. 55 Abs. 2
-...
-Art. 58
-...
-Art. 59a
-...
-Art. 60 Abs. 3
-...
-Art. 64 Abs. 1
-...
-Art. 66
-...
-Art. 66a
-...
-Art. 69
-...
-Art. 75bis
-...
-Art. 79 Abs. 1
-...
-Art. 81
-Aufgehoben
-Schlussbestimmungen der Änderung vom 24. Juni 1977
-(9. AHV-Revision)
-Bst. e
-...
-34
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-9. Bundesgesetz vom 19. März 196550 über Ergänzungsleistungen
-zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)
-Ingress
-...
-Gliederungstitel vor Art. 1
-...
-Art. 1
-...
-Gliederungstitel vor Art. 1a
-...
-Art. 1a
-...
-Art. 2 Abs. 1, 2 Einleitungssatz und 4
-...
-Art. 3 Abs. 2
-...
-Art. 3a Abs. 7 Bst. f
-...
-Art. 3d Abs. 5
-...
-Art. 6 Abs. 2 und 3
-...
-
-50
-
-[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2, 1985
-2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701 Ziff. I 6
-3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8. AS 2007
-6055 Art. 35].
-
-35
-
-830.1
-
-Sozialversicherung
-
-Art. 6a
-...
-Art. 7, 8 und 9a
-Aufgehoben
-Art. 9b
-...
-Art. 12
-...
-Art. 12a
-Aufgehoben
-Art. 13
-...
-Art. 14 Abs. 1
-...
-Art. 15a
-...
-
-10. Bundesgesetz vom 25. Juni 198251 über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)
-Ingress
-...
-Art. 34 Abs. 2
-Aufgehoben
-Art. 34a
-...
-
-51
-
-36
-
-SR 831.40. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-11. Bundesgesetz vom 18. März 199452 über die Krankenversicherung
-(KVG)
-Ingress
-...
-Gliederungstitel vor Art. 1
-...
-Art. 1
-...
-Gliederungstitel vor Art. 1a
-...
-Art. 1a
-...
-Art. 2
-Aufgehoben
-Art. 3 Abs. 3 Bst. a
-...
-Art. 16 und 17
-Aufgehoben
-Art. 18 Abs. 7 zweiter Satz
-...
-Art. 21
-...
-Art. 27
-...
-
-52
-
-SR 832.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-37
-
-830.1
-Art. 41 Abs. 3 zweiter Satz
-...
-Art. 42 Abs. 1 dritter Satz und 6
-...
-Art. 52 Abs. 2
-...
-Art. 57 Abs. 6 letzter Satz
-...
-Art. 63 Abs. 1
-...
-Art. 68 Abs. 3
-...
-Art. 72 Abs. 2 erster Satz, 3, 5 erster Satz und 6
-...
-Art. 73 Abs. 1
-...
-Gliederungstitel vor Art. 78
-...
-Art. 78
-...
-Art. 78a
-...
-Gliederungstitel vor Art. 79
-Aufgehoben
-
-38
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Art. 79
-...
-Gliederungstitel vor Art. 80
-...
-Art. 80 Sachüberschrift sowie Abs. 1 und 2
-...
-1 ...
-2 Aufgehoben
-
-Art. 81
-Aufgehoben
-Art. 82
-...
-Art. 83
-Aufgehoben
-Art. 84a Abs. 1–4 und 5 Einleitungssatz
-1 ...
-2 Aufgehoben
-3–5 ...
-
-Gliederungstitel vor Artikel 85
-Aufgehoben
-Art. 85
-...
-Art. 86
-...
-Art. 87
-...
-
-39
-
-830.1
-
-Sozialversicherung
-
-Art. 88
-Aufgehoben
-Art. 90a
-...
-Art. 91
-...
-Art. 93 Bst. b
-...
-Art. 93a Abs. 2
-...
-Art. 95
-Aufgehoben
-
-12. Bundesgesetz vom 20. März 198153 über die Unfallversicherung
-(UVG)
-Ingress
-...
-Gliederungstitel vor Art. 1
-...
-Art. 1
-...
-Gliederungstitel vor Art. 1a
-...
-Art. 1a
-Bisheriger Art. 1
-
-53
-
-40
-
-SR 832.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Art. 7 Abs. 1 Einleitungssatz
-...
-Art. 8 Abs. 1
-...
-Art. 9 Abs. 1 erster Satz und 3 zweiter Satz
-...
-Art. 15 Abs. 3 erster Satz
-...
-Art. 16 Abs. 1
-...
-Art. 17 Abs. 1 erster Satz und 2
-1 ...
-2 Aufgehoben
-
-Art. 18
-...
-Art. 19 Abs. 1 dritter Satz und Abs. 2 zweiter Satz
-Aufgehoben
-Art. 20 Abs. 2 erster Satz
-...
-Art. 21 Abs. 2 zweiter Satz
-Aufgehoben
-Art. 22
-...
-Art. 26 Abs. 1 und 2
-1 ...
-2 Aufgehoben
-
-41
-
-830.1
-Art. 27 dritter Satz
-...
-Art. 29 Abs. 5 und 6 dritter Satz
-5 ...
-6 ... Aufgehoben
-
-Art. 30 Abs. 3 vierter Satz
-Aufgehoben
-Art. 31 Abs. 4 erster Satz
-...
-Gliederungstitel vor Art. 36
-...
-Art. 36 Sachüberschrift
-...
-Gliederungstitel vor Art. 37
-Aufgehoben
-Art. 37 Abs. 2 und 3
-...
-Art. 38
-Aufgehoben
-Gliederungstitel vor Artikel 39
-Aufgehoben
-Art. 39
-...
-Gliederungstitel vor Artikel 40
-Aufgehoben
-
-42
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Art. 40
-Aufgehoben
-Gliederungstitel vor Artikel 41
-Aufgehoben
-Art. 41
-Aufgehoben
-Art. 42
-...
-Art. 43 und 44
-Aufgehoben
-Gliederungstitel vor Art. 45
-...
-Art. 45 Abs. 2
-...
-Art. 47
-...
-Art. 48 Abs. 2
-Aufgehoben
-Art. 49
-...
-Art. 50
-...
-Gliederungstitel vor Art. 51
-Aufgehoben
-
-43
-
-830.1
-Art. 51 und 52
-Aufgehoben
-Art. 61 Abs. 3 erster Satz
-...
-Art. 67
-Aufgehoben
-Art. 71
-...
-Art. 74 und 78
-Aufgehoben
-Art. 79 Abs. 1
-Betrifft nur die französische Version
-Art. 85 Abs. 5
-...
-Art. 94
-Aufgehoben
-Gliederungstitel vor Art. 96
-...
-Art. 96
-Bisheriger Art. 97a
-Art. 97
-...
-Art. 97a
-Aufgehoben
-
-44
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Art. 98
-...
-Gliederungstitel vor Art. 99
-...
-Art. 99
-...
-Art. 100
-...
-Art. 101
-Aufgehoben
-Art. 102
-Aufgehoben
-Art. 102a
-Aufgehoben
-Gliederungstitel vor Art. 103
-...
-Art. 103
-...
-Art.104
-...
-Gliederungstitel vor Art. 105
-...
-Art. 105
-...
-
-45
-
-830.1
-
-Sozialversicherung
-
-Art. 105a
-...
-Art. 106
-...
-Art. 107 und 108
-Aufgehoben
-Art. 109 Abs. 1 Bst. c und Abs. 2
-...
-Art. 110
-...
-Art. 114 und 115
-Aufgehoben
-
-13. Bundesgesetz vom 19. Juni 199254 über die Militärversicherung
-(MVG)
-Ingress
-...
-Gliederungstitel vor Art. 1
-...
-Art. 1
-...
-Gliederungstitel vor Art. 1a
-...
-Art. 1a
-bisheriger Art. 1
-
-54
-
-46
-
-SR 833.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Art. 2 Abs. 1 erster Satz und Abs. 2
-...
-Art. 3 Abs. 1 und 2
-...
-Art. 9 Abs. 2
-...
-Art. 10 Abs. 2
-...
-Art. 11 Sachüberschrift sowie Abs. 1 und 3
-1 Aufgehoben
-3 ...
-
-Art. 12 Abs. 1–3
-1 Aufgehoben
-2 ...
-3 Aufgehoben
-
-Art. 13
-...
-Art. 14 und 15
-Aufgehoben
-Art. 18 Abs. 1, 2 und 5
-1 Aufgehoben
-2 ...
-5 Aufgehoben
-
-Art. 20 Abs. 1
-...
-Art. 28 Abs. 3 erster Satz und 4
-...
-47
-
-830.1
-Art. 29 Abs. 2 erster Satz
-...
-Art. 31
-...
-Art. 33 Abs. 1 erster Satz und 3
-1 ...
-3 Aufgehoben
-
-Art. 40 Abs. 1, 3 und 4
-1 ...
-3 ...
-4 Aufgehoben
-
-Art. 41 Abs. 4 zweiter Satz
-...
-Art. 44 und 45
-Aufgehoben
-Art. 47 Abs. 2
-...
-Art. 65 Sachüberschrift sowie Abs. 1 und 2
-1 ...
-2 Aufgehoben
-
-Art. 66 Einleitungssatz
-...
-Art. 67
-...
-Art. 68 und 69
-Aufgehoben
-
-48
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Art. 70 zweiter Satz
-...
-Art. 71
-...
-Art. 72–74
-Aufgehoben
-Art. 75
-...
-Art. 76
-...
-Art. 77
-...
-Art. 79
-...
-Gliederungstitel vor Art. 81
-...
-Art. 82a
-...
-Gliederungstitel vor Art. 83
-...
-Art. 83 Abs. 3 und 4
-3 Aufgehoben
-4 ...
-
-Gliederungstitel vor Art. 85
-...
-
-49
-
-830.1
-Art. 85–87
-Aufgehoben
-Art. 88
-...
-Art. 89–92
-Aufgehoben
-Art. 93
-...
-Art. 94b
-Aufgehoben
-Art. 95
-...
-Art. 95a Abs. 1–5 und 6 Einleitungssatz
-1 ...
-2 Aufgehoben
-3 ...
-4 ...
-5 ...
-6 ...
-
-Art. 96–103
-Aufgehoben
-Gliederungstitel vor Art. 104
-...
-Art. 104–105
-...
-Art. 106
-Aufgehoben
-50
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Gliederungstitel vor Art. 107
-Aufgehoben
-Art. 107
-...
-Art. 112 Abs. 1
-...
-
-14. Erwerbsersatzgesetz vom 25. September 195255 (EOG)
-Ingress
-...
-Gliederungstitel vor Art. 1
-...
-Art. 1
-...
-Gliederungstitel vor Art. 1a
-...
-Art. 1a
-...
-Art. 2
-...
-Art. 3
-...
-Art. 17 Abs. 2 zweiter Satz
-...
-
-55
-
-SR 834.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-51
-
-830.1
-
-Sozialversicherung
-
-Art. 18 Abs. 2
-...
-Art. 19 Abs. 1 und 2 Bst. b und c
-1 Aufgehoben
-2
-
-b.
-
-...
-
-c.
-
-Aufgehoben
-
-Art. 20
-Aufgehoben
-Art. 21 Abs. 2 und 3
-...
-Art. 23 Sachüberschrift und Abs. 1
-...
-Art. 24
-...
-Art. 27 Abs. 3 zweiter Satz
-...
-Art. 29
-...
-Art. 29a
-...
-
-15. Bundesgesetz vom 20. Juni 195256 über die Familienzulagen
-in der Landwirtschaft (FLG)
-Ingress
-...
-56
-
-52
-
-SR 836.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Gliederungstitel vor Art. 1
-...
-Art. 1
-...
-Gliederungstitel vor Art. 1a
-...
-Art. 1a
-...
-Art. 11 und 12
-Aufgehoben
-Art. 14 Abs. 2 und 3
-...
-Art. 17
-Aufgehoben
-Art. 18 Abs. 3
-...
-Art. 22
-...
-Art. 25
-...
-
-16. Arbeitslosenversicherungsgesetz vom 25. Juni 1982 57 (AVIG)
-Ingress
-...
-
-57
-
-SR 837.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-53
-
-830.1
-Gliederungstitel vor Art. 1
-...
-Art. 1
-...
-Gliederungstitel vor Art. 1a
-...
-Art. 1a
-Bisheriger Art. 1
-Art. 2 Abs. 1 und Abs. 2 Bst. b
-...
-Art. 6
-...
-Art. 12
-...
-Art. 13 Abs. 2 Bst. c und d
-...
-Art. 14 Abs. 1 und 2 erster Satz
-...
-Art. 20 Abs. 4
-Aufgehoben
-Art. 22 Abs. 2 Bst. c
-...
-Art. 23 Abs. 1 zweiter Satz
-...
-
-54
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Art. 28 Abs. 1 erster Satz
-...
-Art. 55 Abs. 2
-...
-Art. 82 Sachüberschrift sowie Abs. 6
-...
-Art. 82a
-...
-Art. 83 Abs. 1 Bst. f und r
-...
-Art. 85 Abs. 1 Bst. e
-...
-Art. 85a
-Aufgehoben
-Art. 85d
-...
-Art.85e
-...
-Art. 88 Abs. 1 Bst d sowie Abs. 3–5
-...
-Art. 89a
-...
-Art. 92 Abs. 7 dritter Satz
-...
-
-55
-
-830.1
-Art. 94–95
-...
-Art. 96
-Aufgehoben
-Art. 96a
-Aufgehoben
-Art. 96d
-Aufgehoben
-Art. 97
-Aufgehoben
-Art. 97a Abs. 1–3 und 4 Einleitungssatz
-1 ...
-2 Aufgehoben
-3–4 ...
-
-98 und 99
-Aufgehoben
-Gliederungstitel vor Art. 100
-...
-Art. 100
-...
-Art. 101
-...
-Art. 102
-...
-Art. 103, 104 und 108
-Aufgehoben
-56
-
-Sozialversicherung
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-830.1
-
-Art. 110
-...
-Art. 111 Abs. 2
-...
-
-57
-
-830.1
-
-58
 
 Sozialversicherung
