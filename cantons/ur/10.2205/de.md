@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2205"
 title: "REGLEMENT über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/89528/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/89530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18074"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Ausrichtung von Ausbildungsbeiträgen
 (Stipendienreglement)
-(vom 8. Juli 2003 1 ; Stand am 1. Juni 2009)
+(vom 8. Juli 2003 1 ; Stand am 1. Januar 2011)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 24 der Verordnung vom 11. Dezember 2002 über die
@@ -158,13 +158,14 @@ Eingefügt durch RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
 3
 
 10.2205
-b) Kost und Logis auswärts: für Ausbildungen auf der Sekundarstufe II
-8 500 Franken und für die übrigen Ausbildungen 11 000 Franken;
+b) Kost und Logis auswärts: für Ausbildungen auf der Sekundarstufe II 8
+500 Franken, für die übrigen Ausbildungen oder im Jahr, nachdem die
+gesuchstellende Person das 19. Altersjahr erfüllt hat, 11 000 Franken; 6
 c) Aufenthalt in einem Internat: tatsächliche Kosten, höchstens aber die
 Beträge nach Buchstabe b.
 2 Die Ansätze gelten für Vollzeitausbildungen und für ein Jahr. Für Teilzeitausbildungen und für Ausbildungen, die weniger als ein Jahr dauern, sind
 sie entsprechend zu kürzen.
-Artikel 9b 6
+Artikel 9b 7
 
 b) allgemeine Lebenshaltungskosten
 
@@ -172,50 +173,56 @@ b) allgemeine Lebenshaltungskosten
 
 als anerkannt:
 a) Krankenkassenprämie: Richtprämie für die Krankenpflege Grundversicherung nach Artikel 9 des Reglements über die Prämienverbilligung für
-die Krankenpflege-Grundversicherung 7 , abzüglich der an den Familienhaushalt ausbezahlten Prämienverbilligung;
+die Krankenpflege-Grundversicherung 8 , abzüglich der an den Familienhaushalt ausbezahlten Prämienverbilligung;
 b) übrige Kosten wie Kleider, Wäsche und Taschengeld: bis 18 Jahre
-0 Franken, ab 18 Jahren 2 500 Franken.
+0 Franken, ab 18 Jahren 2 500 Franken;
+c) bei gesuchstellenden Personen, die bereits eine Erstausbildung abgeschlossen haben und berufsbegleitend eine zweite Ausbildung absolvieren: zusätzlich 7 000 Franken. 9
 2 Ist der gesuchstellenden Person das Wohnen bei den Eltern aus Gründen
 wie Alter oder persönliche Verhältnisse nicht zumutbar, werden die allgemeinen Lebenshaltungskosten mit folgenden Beträgen berücksichtigt:
 a) alleinstehende Personen: 25 000 Franken, abzüglich der Betrag der
 ausbezahlten Prämienverbilligung;
 b) verheiratete Personen oder Personen in eingetragener Partnerschaft:
-36 000 Franken, abzüglich der Betrag der ausbezahlten Prämienverbilligung; 8
+36 000 Franken, abzüglich der Betrag der ausbezahlten Prämienverbilligung; 10
 c) für jedes minderjährige oder in Ausbildung stehende Kind, für dessen
 Unterhalt die gesuchstellende Person zu sorgen hat: 6 000 Franken.
-Artikel 10
 
-Zumutbare Eigenleistung
-
-1 Die zumutbare Eigenleistung setzt sich zusammen aus: 9
-
-a) dem Betrag nach Artikel 12 Absatz 1 Buchstabe a;
-b) dem anrechenbaren Vermögen nach Artikel 12 Absatz 2, abzüglich
-20 000 Franken und abzüglich 10 000 Franken für jedes minderjährige
-oder in Ausbildung stehende Kind, für dessen Unterhalt die gesuchstellende Person zu sorgen hat, geteilt durch die mutmassliche Ausbildungsdauer in Jahren.
 ___________
 6
 
+Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2010).
+7
 Eingefügt durch RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
 (AB vom 23. April 2004).
-7
-RB 20.2213
 8
+RB 20.2213
+9
+Eingefügt durch RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2011).
+10
 Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
 (AB vom 19. Januar 2007).
-9
-Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
-(AB vom 23. April 2004).
 
 4
 
 10.2205
-2 Das minimale anrechenbare Einkommen (obligatorischer Ferienverdienst)
+Artikel 10
 
+Zumutbare Eigenleistung
+
+1 Die zumutbare Eigenleistung setzt sich zusammen aus: 11
+
+a) dem Betrag nach Artikel 12 Absatz 1 Buchstabe a;
+b) dem Reinvermögen nach Artikel 53 des Gesetzes über die direkten
+Steuern im Kanton Uri abzüglich 20 000 Franken und abzüglich 10 000
+Franken für jedes minderjährige oder in Ausbildung stehende Kind, für
+dessen Unterhalt die gesuchstellende Person zu sorgen hat, geteilt
+durch die mutmassliche Ausbildungsdauer in Jahren. 12
+2 Das minimale anrechenbare Einkommen (obligatorischer Ferienverdienst)
 beträgt für Vollzeitausbildungen auf der Sekundarstufe II 1 000 Franken und
 für Vollzeitausbildungen auf der Tertiärstufe 3 000 Franken.
-3 Bei Lernenden wird beim Lohn ein Freibetrag von 2 000 Franken in Abzug
-gebracht. 10
+3 Bei Lernenden wird beim Lohn ein Freibetrag von 3 000 Franken in Abzug
+gebracht. 13
 Artikel 11
 
 Zumutbare Fremdleistung
@@ -226,50 +233,54 @@ beitrages.
 2 Der mögliche Elternbeitrag errechnet sich aus der Differenz zwischen dem
 
 anrechenbaren Einkommen und den stipendienrechtlichen Abzügen.
-Artikel 12
+Artikel 12 14
 
-Anrechenbares Einkommen und anrechenbares Vermögen
+Anrechenbares Einkommen und
+anrechenbares Vermögen
 
 1 Das anrechenbare Einkommen setzt sich zusammen aus:
 
-a) dem Total der steuerbaren Einkünfte nach Artikel 20 bis 23 und 26 bis
-27 des Gesetzes über die direkten Steuern im Kanton Uri (StG) 11 , korrigiert um die Abzüge nach Artikel 30 bis 35 und Artikel 39 Buchstabe a
-und c StG 12 .
+a) dem Total der steuerbaren Einkünfte nach Artikel 18 bis 23 und 27 bis
+28 des Gesetzes über die direkten Steuern im Kanton Uri, korrigiert um
+die Abzüge nach Artikel 31 bis 36 und Artikel 38 Absatz 1 Buchstabe d
+und f des Gesetzes über die direkten Steuern im Kanton Uri;
 b) zuzüglich 6 Prozent des anrechenbaren Vermögens.
-2 Als anrechenbares Vermögen gilt das Reinvermögen nach Artikel 63
-StG 13 .
-Artikel 13 14
+2 Als anrechenbares Vermögen gilt das Reinvermögen nach Artikel 53 des
+Gesetzes über die direkten Steuern im Kanton Uri abzüglich eines Betrages
+von 50 000 Franken.
+
+___________
+11
+
+Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
+(AB vom 23. April 2004).
+12
+Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2010).
+13
+Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2010).
+14
+Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2010).
+
+5
+
+10.2205
+Artikel 13 15
 
 Stipendienrechtliche Abzüge
 
-Die stipendienrechtlichen Abzüge betragen:
-a) 60 000 Franken 15 für in rechtlich und tatsächlich ungetrennter Ehe oder
+1 Die stipendienrechtlichen Abzüge betragen:
+
+a) 60 000 Franken 16 für in rechtlich und tatsächlich ungetrennter Ehe oder
 eingetragener Partnerschaft Lebende;
 b) 50 000 Franken für Alleinerziehende;
 c) 7 000 Franken für jedes minderjährige oder in Ausbildung stehende
 Kind, für dessen Unterhalt die Eltern oder der allein erziehende Elternteil
 sorgt;
 d) die Staats-, Gemeinde-, Kirchen- und Bundessteuern der massgebenden Steuerveranlagung.
-___________
-10
-
-Eingefügt durch RRB vom 2. Juni 2009, in Kraft gesetzt auf den 1. Juni 2009
-(AB vom 19. Juni 2009).
-11
-RB 3.2211
-12
-RB 3.2211
-13
-RB 3.2211
-14
-Fassung gemäss RRB vom 16. August 2006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 25. August 2006).
-15
-Berichtigung gemäss RRB vom 26. Juni 2007 (AB vom 6. Juli 2007).
-
-5
-
-10.2205
+2 Der Abzug gemäss Absatz 1 Buchstabe c entfällt in den Fällen nach Artikel 9b Absatz 1 Buchstabe c und Artikel 9b Absatz 2. 17
 Artikel 14
 
 Teilweise Eltern unabhängige Berechnung
@@ -284,18 +295,35 @@ Artikel 15
 
 Höchst- und Mindestansätze
 
-1 Die Höchstansätze für die Ausbildungsbeiträge betragen:
+1 Die Höchstansätze für die Ausbildungsbeiträge betragen: 18
 
-a) 10 000 Franken bei unmündigen gesuchstellenden Personen;
-b) 13 000 Franken bei mündigen ledigen gesuchstellenden Personen;
-c) 18 000 Franken bei verheirateten oder in eingetragener Partnerschaft
-lebenden gesuchstellenden Personen; 16
-d) 31 000 Franken bei verheirateten oder in eingetragener Partnerschaft
+a) 11 000 Franken bei unmündigen gesuchstellenden Personen;
+b) 14 000 Franken bei mündigen ledigen gesuchstellenden Personen;
+c) 19 000 Franken bei verheirateten oder in eingetragener Partnerschaft
+lebenden gesuchstellenden Personen;
+d) 32 000 Franken bei verheirateten oder in eingetragener Partnerschaft
 lebenden gesuchstellenden Personen, wenn sich beide Ehegatten oder
-Partner in einer anerkannten Ausbildung befinden; 17
-e) zusätzlich 3 000 Franken für jedes Kind, zu dessen Unterhalt die gesuchstellende Person verpflichtet ist.
+Partner in einer anerkannten Ausbildung befinden;
+e) zusätzlich 4 000 Franken für jedes Kind, zu dessen Unterhalt die gesuchstellende Person verpflichtet ist.
 2 Stipendien von weniger als 300 Franken und Darlehen von weniger als
 500 Franken werden nicht ausbezahlt.
+___________
+15
+
+Fassung gemäss RRB vom 16. August 2006, in Kraft gesetzt auf den 1. Januar 2007
+(AB vom 25. August 2006).
+16
+Berichtigung gemäss RRB vom 26. Juni 2007 (AB vom 6. Juli 2007).
+17
+Eingefügt durch RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2011).
+18
+Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2010).
+
+6
+
+10.2205
 Artikel 16
 
 Verhältnis zwischen Stipendien und Darlehen
@@ -320,18 +348,6 @@ Verzinsung
 
 folgenden Monat zu verzinsen. Der Beginn der Verzinsung kann in begründeten Fällen aufgeschoben werden.
 2 Das Direktionssekretariat der Bildungs- und Kulturdirektion setzt den Beginn der Zinspflicht in Form einer Verfügung schriftlich fest.
-___________
-16
-
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-17
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-
-6
-
-10.2205
 Artikel 18
 
 Zinssatz
@@ -365,6 +381,9 @@ Gesuch
 1 Das Gesuch um Ausbildungsbeiträge ist innert der angesetzten Frist beim
 
 Direktionssekretariat der Bildungs- und Kulturdirektion einzureichen.
+7
+
+10.2205
 2 Es muss die auf dem Formular für Ausbildungsbeiträge verlangten Anga-
 
 ben und Unterlagen enthalten.
@@ -377,10 +396,6 @@ Mitteilung des Entscheides
 
 Das Direktionssekretariat der Bildungs- und Kulturdirektion teilt den Entscheid über die Gewährung des Ausbildungsbeitrages der gesuchstellenden
 Person und dem Amt für Finanzen in Form einer Verfügung schriftlich mit.
-
-7
-
-10.2205
 Artikel 23
 
 Ausfertigung des Darlehensvertrages
@@ -388,7 +403,7 @@ Ausfertigung des Darlehensvertrages
 1 Das Direktionssekretariat der Bildungs- und Kulturdirektion fertigt den Dar-
 
 lehensvertrag aus und unterbreitet ihn der Darlehensnehmerin oder dem
-Darlehensnehmer zur Unterzeichnung. 18
+Darlehensnehmer zur Unterzeichnung. 19
 2 Bei unmündigen Personen ist der Darlehensvertrag zusätzlich von der
 gesetzlichen Vertretung zu unterzeichnen.
 Artikel 24
@@ -405,7 +420,7 @@ Artikel 25
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 19 wird aufgehoben.
+Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 20 wird aufgehoben.
 Artikel 26
 
 Inkrafttreten
@@ -415,13 +430,12 @@ Dieses Reglement tritt am 1. Juli 2003 in Kraft.
 Im Namen des Regierungsrates
 Frau Landammann: Dr. Gabi Huber
 Der Kanzleidirektor: Dr. Peter Huber
-
 ___________
-18
+19
 
 Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
 (AB vom 23. April 2004).
-19
+20
 RB 10.2205
 
 8
