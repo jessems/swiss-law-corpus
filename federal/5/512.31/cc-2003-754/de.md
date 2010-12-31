@@ -4,8 +4,8 @@ sr: "512.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/754"
 title: "Verordnung vom 5. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 512.31
 
 (Schiessverordnung)
-vom 5. Dezember 2003 (Stand am 1. Januar 2010)
+vom 5. Dezember 2003 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 63 Absätze 3 und 4, 125 Absatz 3 und 150 Absatz 1
@@ -929,9 +929,9 @@ Bundes für die Wiederbeschaffung und einem Amortisationskostenanteil. Letzterer
 entspricht dem für das ausserdienstliche Schiesswesen anzurechnenden Anteil der
 Abschreibungskosten inklusive der Verzinsung des für die Munitionsherstellung
 betriebsnotwendigen Kapitals.
-2 Das VBS legt jeweils für drei Jahre einen einheitlichen Preis der Ordonnanz-
+2 Das VBS legt jeweils für drei Jahre einen einheitlichen Preis der Ordonnanzmuni-
 
-munition für Hand- und Faustfeuerwaffen fest.
+tion für Hand- und Faustfeuerwaffen fest.
 Art. 42
 
 Versicherungsschutz
@@ -1095,6 +1095,17 @@ Ausbildung
 leistungen anordnen.
 Art. 53
 
+Massnahmen gegen eidgenössische Schiessoffiziere sowie
+Präsidentinnen, Präsidenten und Mitglieder von kantonalen
+Schiesskommissionen
+
+Bei mangelhafter Erledigung administrativer Arbeiten oder bei der Missachtung von
+Fristen kann eidgenössischen Schiessoffizieren sowie Präsidentinnen, Präsidenten
+und Mitgliedern von kantonalen Schiesskommissionen die Pauschalentschädigung
+für administrative Aufwendungen durch die Gruppe Verteidigung gekürzt oder
+gestrichen werden.
+Art. 53a21
+
 Massnahmen gegen Besitzer einer Leihwaffe
 
 1 Bestehen Anzeichen oder Hinweise, dass ein Besitzer einer Leihwaffe sich selbst
@@ -1102,12 +1113,11 @@ Massnahmen gegen Besitzer einer Leihwaffe
 oder Dritte mit der Leihwaffe gefährden könnte, oder bestehen andere Anzeichen für
 oder Hinweise auf einen drohenden Missbrauch der Leihwaffe, so ordnet der Kreiskommandant die vorsorgliche Abnahme der Leihwaffe an. Er kann das kantonale
 Polizeikorps beauftragen, die persönliche Waffe zu seinen Handen einzuziehen.
-2 Behörden des Bundes, der Kantone und der Gemeinden sowie behandelnde oder
+2 Behörden des Bundes, der Kantone und der Gemeinden, behandelnde oder begut-
 
-begutachtende Ärztinnen, Ärzte, Psychologinnen und Psychologen, denen in Absatz 1 genannte Anzeichen oder Hinweise bekannt werden, melden diese umgehend
-dem Führungsstab der Armee oder dem Militärärztlichen Dienst. Schützen und
-Schützinnen können entsprechende Kenntnisse dem Vorstand ihres Schützenvereins
-melden. Dieser leitet in begründeten Fällen umgehend die erforderlichen Massnahmen ein.
+achtende Ärztinnen, Ärzte, Psychologinnen und Psychologen, denen in Absatz 1
+genannte Anzeichen oder Hinweise bekannt werden, können diese dem Führungsstab der Armee oder dem Militärärztlichen Dienst melden. Schützen und Schützinnen können entsprechende Kenntnisse dem Vorstand ihres Schützenvereins melden.
+Dieser leitet in begründeten Fällen umgehend die erforderlichen Massnahmen ein.22
 3 Der Führungsstab der Armee kann, wenn er Kenntnis von Anzeichen oder Hinwei-
 
 sen gemäss Absatz 1 erhält, den Kreiskommandanten schriftlich begründet mit der
@@ -1119,36 +1129,28 @@ oder einer Retablierungsstelle der LBA oder der Polizei zur vorsorglichen Hinter
 5 Der Führungsstab der Armee entscheidet, ob die Leihwaffe definitiv zurückge-
 
 nommen oder dem vorherigen Besitzer wieder ausgehändigt wird.
-Art. 53a21
 
-Massnahmen gegen eidgenössische Schiessoffiziere sowie
-Präsidentinnen, Präsidenten und Mitglieder von kantonalen
-Schiesskommissionen
+21
+22
 
-Bei mangelhafter Erledigung administrativer Arbeiten oder bei der Missachtung von
-Fristen kann eidgenössischen Schiessoffizieren sowie Präsidentinnen, Präsidenten
-und Mitgliedern von kantonalen Schiesskommissionen die Pauschalentschädigung
-für administrative Aufwendungen durch die Gruppe Verteidigung gekürzt oder
-gestrichen werden.
+16
+
+Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6497).
+Fassung gemäss Ziff. I 11 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+
+Schiessverordnung
+
 Art. 54
+
+512.31
 
 Strafrechtliche Sanktionen
 
 1 Die Strafbarkeit von Zuwiderhandlungen gegen Vorschriften des Schiesswesens
 
 ausser Dienst richtet sich nach den jeweils anwendbaren Bestimmungen des militärischen oder des zivilen Strafrechts.
-
-21
-
-16
-
-Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6497).
-
-Schiessverordnung
-
-512.31
-
 2 In schweren Fällen ist dem VBS eine militärgerichtliche Untersuchung zu beantra-
 
 gen.
@@ -1163,27 +1165,24 @@ Art. 56
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Februar 199122 über das Schiesswesen ausser Dienst wird
+Die Verordnung vom 27. Februar 199123 über das Schiesswesen ausser Dienst wird
 aufgehoben.
 Art. 57
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 10. November 199323 über die Militärversicherung wird wie
-folgt geändert:
-Art. 4
-…
+…24
 Art. 58
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-22
 23
+24
 
 [AS 1991 662, 1996 759, 1997 2624]
-SR 833.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderung kann unter AS 2003 5119 konsultiert werden.
 
 17
 
