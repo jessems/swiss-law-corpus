@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "721.01"
 title: "LOI sur la police des eaux dépendant du domaine public"
 lang: "fr"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/101085/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19706"
 format: "pdf"
 ---
 
-Adopté le 03.12.1957, entrée en vigueur le 11.04.1958 - Etat au 01.02.2009 (en vigueur)
+Adopté le 03.12.1957, entrée en vigueur le 11.04.1958 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur la police des eaux dépendant du domaine public
@@ -25,20 +25,15 @@ vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Chapitre I
-Art. 1
 
 Dispositions générales
-Objet
 
-10, 12
-
+Art. 1
+Objet 10, 12
 1
-
 La présente loi règle l’aménagement et la police des eaux dépendant du domaine public (en abrégé : eaux publiques), ainsi
-A
-que l'application, dans le canton, de la loi fédérale du 21 juin 1991 sur l’aménagement des cours d’eau et de l’ordonnance
-B
-du 2 novembre 1994 sur l’aménagement des cours d’eau .
+que l'application, dans le canton, de la loi fédérale du 21 juin 1991 sur l’aménagement des cours d’eau Aet de l’ordonnance
+du 2 novembre 1994 sur l’aménagement des cours d’eau B.
 1bis
 
 Elle a pour but de gérer les eaux de manière intégrée, selon les principes du développement durable.
@@ -52,13 +47,8 @@ aux dangers d'éboulement, d'érosion, d'exhaussement, d'inondation et pour rem�
 Ses dispositions de police sont applicables aux lacs et rivages dépendant du domaine public.
 
 Art. 2
-
-Définition des cours d'eau
-
-2, 9, 10
-
+Définition des cours d'eau 2, 9, 10
 1
-
 Sont seuls considérés comme « cours d'eau corrigés », au sens de la présente loi, les cours d'eau ou fraction de cours d'eau
 ayant fait l'objet d'une correction fluviale arrêtée par le Conseil d'Etat ou par le chef de département, ainsi que les canaux à
 ciel ouvert dépendant du domaine public créés en vertu de la loi sur les améliorations foncières.
@@ -69,30 +59,22 @@ Tous les autres cours d'eau sont considérés comme «cours d'eau non corrigés�
 3
 
 Lorsqu'un cours d'eau ou un tronçon de cours d'eau - corrigé ou non corrigé - fait l'objet d'une correction fluviale (y
-compris travaux de revitalisation totale ou partielle), son statut demeure inchangé, ceci sous réserve d'une décision contraire
-de l'autorité ayant constitué l'entreprise de correction fluviale conformément à l'article 19.
+compris travaux de revitalisation totale ou partielle), son statut demeure inchangé, ceci sous réserve d'une décision
+contraire de l'autorité ayant constitué l'entreprise de correction fluviale conformément à l'article 19.
 Art. 2a
-
-Préservation de l'espace cours d'eau
-
-12
-
+Préservation de l'espace cours d'eau 12
 1
-
 Les autorités cantonales et communales veillent à réserver et préserver l’espace nécessaire aux cours d’eau (désigné :
 "espace cours d’eau") pour :
-
-
+–
+–
 
 assurer une protection efficace contre les crues,
 préserver et assurer le développement des fonctions biologiques, naturelles et sociales des cours d'eau,
 notamment par des mesures de renaturation.
-
 2
-
 Elles délimitent l’espace cours d’eau conformément aux directives et recommandations de la Confédération et du service
-A
-en charge du domaine des eaux .
+en charge du domaine des eaux A.
 3
 
 A défaut de délimitation expresse, l’espace cours d’eau est réputé s’étendre à 10 mètres de part et d’autre du domaine
@@ -103,22 +85,13 @@ recommandations de la Confédération.
 L’espace cours d’eau est défini en tenant compte des contraintes locales, notamment du milieu bâti.
 
 Art. 2b
-
-Intégration à la planification
-
-12
-
+Intégration à la planification 12
 1
-
 L’espace cours d’eau est défini dans le cadre de l’établissement et la mise à jour des plans d’affectation, ou lorsque les
 circonstances l’exigent.
 2
 
 Il est reporté sur les plans d’affectation ou sur un document annexe.
-
-721.01
-
-L. police des eaux
 
 3
 
@@ -126,48 +99,43 @@ Les autorités définissent l’affectation et l’utilisation du sol de manièr
 cours d’eau, notamment avec les processus hydrodynamiques.
 4
 
-A
-
-L’article 77 LATC est réservé.
+L’article 77 LATC Aest réservé.
 
 Art. 2c
-
-Aménagement et renaturation de l'espace cours d'eau
-
-12
-
+Aménagement et renaturation de l'espace cours d'eau 12
 1
-
 Les cours d’eau sont aménagés de manière à assurer une protection efficace contre les crues, les glissements de terrain, et
 à préserver le développement des fonctions biologiques et naturelles.
+
+721.01
+
+L. police des eaux
+
 2
-3
 
 Lors d’interventions dans les eaux, le tracé naturel est autant que possible respecté ou, à défaut, reconstitué.
+
+3
+
 Le lit et les rives sont aménagés de façon à ce que :
-
-
-
-
+a.
+b.
+c.
+d.
 
 4
-
-L’aménagement tient compte des contraintes locales, notamment à proximité des milieux bâtis.
-
-Art. 2d
-1
 
 ils puissent accueillir une faune et une flore diversifiées ;
 les interactions entre eaux superficielles et eaux souterraines soient maintenues autant que possible ;
 une végétation adaptée à la station puisse croître sur les rives ;
 il y ait une capacité d'écoulement suffisante, selon la topographie locale.
 
-Constructions dans l'espace cours d'eau
+L’aménagement tient compte des contraintes locales, notamment à proximité des milieux bâtis.
 
-12
-
+Art. 2d
+Constructions dans l'espace cours d'eau 12
+1
 L’espace cours d’eau est inconstructible.
-
 2
 
 Est réservée la construction d’ouvrages liés aux fonctions et à l’aménagement des cours d’eau, à l’utilisation des eaux, à la
@@ -182,16 +150,11 @@ L’autorisation de l’article 12 est réservée dans tous les cas.
 
 5
 
-Les règlements communaux peuvent prévoir le report de la surface devenue inconstructible le long du cours d’eau dans les
-coefficients d'utilisation et d'occupation du sol de la surface à bâtir restante.
+Les règlements communaux peuvent prévoir le report de la surface devenue inconstructible le long du cours d’eau dans
+les coefficients d'utilisation et d'occupation du sol de la surface à bâtir restante.
 Art. 2e
-
-Constructions existantes
-
-12
-
+Constructions existantes 12
 1
-
 Les constructions et ouvrages existants à l’intérieur de l’espace cours d’eau peuvent subsister, à moins qu’ils n’entrent
 gravement en conflit avec les fonctions hydrologiques et naturelles à préserver, notamment la protection contre les crues.
 2
@@ -203,22 +166,12 @@ ses occupants ou usagers, incombent au détenteur.
 L’autorisation prévue à l’article 12 est réservée.
 
 Art. 2f
+Exceptions au régime de l'espace cours d'eau 12
 1
-
-Exceptions au régime de l'espace cours d'eau
-
-12
-
 Les articles 2a à 2e ne s’appliquent pas aux écoulements de minime importance en termes de débit et de valeur naturelle.
-
 Art. 2g
-
-Entretien des cours d'eau et des ouvrages de protection
-
-12
-
+Entretien des cours d'eau et des ouvrages de protection 12
 1
-
 L’espace cours d’eau doit être entretenu de façon à maintenir à un niveau constant la protection contre les crues, en
 particulier en ce qui concerne la capacité d’écoulement et la protection contre les glissements de terrain.
 2
@@ -238,19 +191,9 @@ immédiatement.
 
 Moyennant indemnisation du préjudice, les détenteurs de fonds riverains peuvent être tenus de les mettre à disposition
 dans la mesure où l’exécution de travaux le requiert, notamment pour y déposer temporairement des matériaux.
-
-721.01
-
-Police des eaux, utilisation des eaux publiques
-
 Art. 2h
-
-Etablissement des cartes de dangers "eau" ; intégration à la planification
-
-12
-
+Etablissement des cartes de dangers "eau" ; intégration à la planification 12
 1
-
 Les communes établissent les cartes de dangers liées aux eaux, en se conformant aux recommandations de la
 Confédération, du service en charge du domaine des eaux, ainsi que des autres services spécialisés.
 2
@@ -270,22 +213,17 @@ assurer la sécurité des personnes et des biens importants.
 Le Canton peut allouer des aides financières aux communes, dans la mesure des disponibilités. Les articles 30 et 31 sont
 applicables par analogie.
 Art. 3
-
-Autorités ; service spécialisé
-
-12
-
+Autorités ; service spécialisé 12
 1
-
 Le Département de la sécurité et de l'environnement (dénommé ci-après: «le département») exerce, sous la haute
 surveillance du Conseil d'Etat, la police des eaux publiques, avec le concours des municipalités dont les compétences sont
 fixées par la présente loi et par son règlement d'exécution.
 2
 
-A
-
-Le service en charge du domaine des eaux exerce la police des eaux et la surveillance en matière d’aménagement des
+Le service en charge du domaine des eaux Aexerce la police des eaux et la surveillance en matière d’aménagement des
 eaux, de renaturation et d’entretien de l'espace cours d’eau.
+
+Police des eaux, utilisation des eaux publiques
 3
 
 Il fixe l’espace cours d’eau et en définit l’aménagement. Il tient compte du préavis des autorités communales.
@@ -293,6 +231,8 @@ Il fixe l’espace cours d’eau et en définit l’aménagement. Il tient compt
 4
 
 Il exerce la surveillance en matière d’établissement des cartes de dangers liées aux eaux.
+
+721.01
 
 5
 
@@ -303,11 +243,8 @@ d’aménagement du territoire, de protection de la nature et de l’environneme
 En matière de renaturation, il s’assure la collaboration du service en charge des domaines forêts, faune et nature.
 
 Art. 4
-
 Organisation administrative
-
 1
-
 La surveillance et l'entretien des lacs et cours d'eau sont organisés par le Conseil d'Etat; il subdivise le canton en secteurs
 dont il fixe le nombre et l'étendue.
 2
@@ -318,70 +255,45 @@ A la tête de chacun d'eux est placé un chef de secteur des lacs et cours d'eau
 A
 
 Art. 5
-1
-
 Compétences
-
-La surveillance et l'entretien des cours d'eau incombent:
- au département, pour les cours d'eau corrigés;
- aux communes, pour les cours d'eau non corrigés, sous réserve des dispositions de l'article 12, dernier alinéa
-ci-après.
-
-Art. 6
-
-Mesure d'urgence
-
 1
-
+La surveillance et l'entretien des cours d'eau incombent:
+a. au département, pour les cours d'eau corrigés;
+b. aux communes, pour les cours d'eau non corrigés, sous réserve des dispositions de l'article 12, dernier alinéa
+ci-après.
+Art. 6
+Mesure d'urgence
+1
 En cas d'urgence, les municipalités prennent les mesures de sécurité commandées par les circonstances et en avisent
 immédiatement le chef du secteur ou, à son défaut, le département.
 Art. 7
-
 Dégradations
-
 1
-
 Les propriétaires riverains sont tenus d'aviser immédiatement la municipalité compétente de toute dégradation du cours
 d'eau ou de ses berges. S'il s'agit d'un cours d'eau corrigé, la municipalité en informe immédiatement le chef de secteur.
 Art. 8
+Police 5
 1
-
-Police
-
-5
-
 Les municipalités veillent, dans tous les cas, à l'application des dispositions de police concernant les lacs et cours d'eau.
-
-721.01
-
-L. police des eaux
-
 2
 
 …
 
 Art. 9
+Elagage
 1
-
+L'autorité de surveillance peut exiger du propriétaire riverain:
+a. la coupe ou l'élagage des végétaux dont la présence entrave le cours des eaux, compromet la stabilité des rives
+et des coteaux ou empêche le contrôle de l'étanchéité des digues;
+b. l'enlèvement des arbres tombés dans les cours d'eau.
 2
 
-Elagage
-
-L'autorité de surveillance peut exiger du propriétaire riverain:
- la coupe ou l'élagage des végétaux dont la présence entrave le cours des eaux, compromet la stabilité des rives
-et des coteaux ou empêche le contrôle de l'étanchéité des digues;
- l'enlèvement des arbres tombés dans les cours d'eau.
 A l'échéance du délai fixé, elle peut ordonner l'exécution du travail aux frais du propriétaire.
 
 Art. 10
+Boisement 11
 1
-
-Boisement
-
-11
-
 Les terrains boisés protégeant les rives ne peuvent être soustraits à leur destination sans l'autorisation du département.
-
 2
 
 Le département peut ordonner tout boisement nécessaire à la protection des cours d'eau. Il est procédé par voie
@@ -391,46 +303,42 @@ d'expropriation à l'égard des titulaires de droits privés lésés par cette m
 L'exploitation et les modes de culture des fonds grevés de ces charges sont soumis au contrôle de l'Etat.
 
 Art. 11
-
 Travaux interdits
-
 1
-
 Sont interdits tous actes de nature à porter dommage aux lacs et cours d'eau, ainsi qu'aux fonds riverains. Il est notamment
 interdit:
- d'endommager les ouvrages de correction et autres travaux;
- de dégrader les talus gazonnés ou ensemencés;
- d'entreposer des bois ou autres matériaux sur les cours d'eau;
- d'anticiper sur le domaine public par des labours ou de toute autre manière et de laisser circuler ou pâturer le
+a. d'endommager les ouvrages de correction et autres travaux;
+b. de dégrader les talus gazonnés ou ensemencés;
+c. d'entreposer des bois ou autres matériaux sur les cours d'eau;
+d. d'anticiper sur le domaine public par des labours ou de toute autre manière et de laisser circuler ou pâturer le
 bétail sur les talus ou autres terrains incorporés au domaine public des eaux;
- de toucher aux bornes-limites, appareils ou repères officiels.
+e. de toucher aux bornes-limites, appareils ou repères officiels.
 Art. 12
+Travaux soumis à autorisation ; régime ; modalités de l'autorisation 10, 12
 1
-
-Travaux soumis à autorisation ; régime ; modalités de l'autorisation
-
-10, 12
-
 Sont subordonnés à l'autorisation préalable du département :
-
-
-
-
-
-
-1bis
+a.
+b.
 
 tout ouvrage (construction, remblai, excavation, anticipation, consolidation, déversement, dépôt, etc) de
 même que toute intervention dans les lacs et sur leurs grèves, dans les cours d'eau, sur leurs rives et dans
 l'espace cours d'eau,
 tout ouvrage ou intervention à moins de 20 mètres de la limite du domaine public des cours d’eau et à moins
+
+721.01
+
+L. police des eaux
+
 de 10 mètres de la limite du domaine public des lacs,
 toute excavation à moins de 20 mètres de distance de la limite du domaine public des lacs,
 tout ouvrage ou intervention qui pourrait compromettre la sécurité des fonds riverains,
 toute coupe dans les plantations faites pour faciliter le colmatage ou protéger les berges, et toutes coupes
 importantes dans l’espace cours d’eau, coupes rases ou coupes ayant un effet sur les fonctions du cours d’eau.
-
+1bis
 Les conditions de l'article 2d applicables dans l’espace cours d’eau sont réservées.
+c.
+d.
+e.
 
 1ter
 
@@ -454,44 +362,24 @@ analogie.
 5
 
 Demeure réservée la publication prévue par la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage
-A
-B
-C
-(LPN) , la loi fédérale du 21 juin 1991 sur la pêche (LFSP) , la loi fédérale du 4 octobre 1991 sur les forêts (LFo) .
-
-721.01
-
-Police des eaux, utilisation des eaux publiques
-
+(LPN) A, la loi fédérale du 21 juin 1991 sur la pêche (LFSP) B, la loi fédérale du 4 octobre 1991 sur les forêts (LFo) C.
 Art. 12a
-
-Autorisation de déversement ou d'infiltration d'eaux claires
-
-7
-
+Autorisation de déversement ou d'infiltration d'eaux claires 7
 1
-
 Le déversement d'eaux claires dans les cours d'eau ou leur infiltration dans le sous-sol est soumise à l'autorisation du
 département.
 2
 
 La procédure est fixée par les articles 121 à 123 de la loi du 4 décembre 1985 sur l'aménagement du territoire et les
-A
-constructions pour les travaux soumis à autorisation de construire. Tous autres travaux modifiant les conditions
+constructions Apour les travaux soumis à autorisation de construire. Tous autres travaux modifiant les conditions
 hydrologiques naturelles autorisés ou prévus dans le cadre de procédures distinctes sont soumis aux dispositions du premier
 alinéa et de l'article 12b de la présente loi.
 Art. 12b
-
-Conditions de l'autorisation
-
-7
-
+Conditions de l'autorisation 7
 1
-
 Les eaux claires provenant de l'étanchéification de surface sont en principe réinfiltrées dans le sous-sol. Si ces eaux ne
 peuvent être réinfiltrées pour des raisons hydrogéologiques impérieuses, elles peuvent être évacuées par le réseau des
-A
-canalisations publiques prévu par l'article 21 de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution .
+canalisations publiques prévu par l'article 21 de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution A.
 2
 
 L'autorisation de déversement des eaux claires par des canalisations dans un cours d'eau est délivrée à la condition que le
@@ -502,39 +390,25 @@ d'écoulement à l'aval.
 Le département fixe les modalités d'évacuation. Il peut notamment imposer la création de bassins de rétention ou de zones
 inondables.
 Art. 12c
-
-Assainissement hydraulique
-
-7
-
+Assainissement hydraulique 7
 1
-
 Lorsqu'un cours d'eau n'est plus en mesure d'absorber les débits qui lui sont restitués par des canalisations d'eaux claires
 existantes, le département peut imposer la réduction de ces déversements. Ces mesures d'amélioration de déversements
 existants ne peuvent intervenir que si le cours d'eau subit de graves dommages, génère des risques d'inondations ou fait
 courir des dangers aux ouvrages tels que notamment ponts, voûtages, barrages.
 Art. 13
-
 Dévalage
-
 1
-
 Le département peut interdire le dévalage des bois sur le versant d'un cours d'eau lorsqu'il est de nature à provoquer des
 dommages à celui-ci ou à ses berges.
 Art. 14
-
 Rétablissement de l'état des lieux
-
 1
-
 Le département peut prescrire la destruction, aux frais du contrevenant, de tout ouvrage ou construction exécuté sans
 autorisation ainsi que la remise des lieux en l'état antérieur.
 Art. 15
-
 Constructions voisines des cours d'eau
-
 1
-
 Si un bâtiment est érigé à proximité immédiate d'un cours d'eau, ses fondations doivent être descendues au moins au
 niveau du plafond de celui-ci et, s'il s'agit d'un cours d'eau endigué, au niveau des fondations de l'endiguement.
 2
@@ -542,26 +416,26 @@ niveau du plafond de celui-ci et, s'il s'agit d'un cours d'eau endigué, au nive
 Tout propriétaire doit prendre les mesures propres à empêcher le reflux des eaux dans son bâtiment.
 
 Art. 16
-
 Extractions
-
 1
-
 Le droit d'extraire des matériaux du lit des cours d'eau, du rivage des lacs ou d'autres terrains dépendant du domaine
 public, appartient à l'Etat.
+
+Police des eaux, utilisation des eaux publiques
+
+721.01
+
 2
 
 Nul ne peut, même au droit de sa propriété, extraire sans autorisation du département des matériaux dépendant du
 domaine public.
 3
-4
 
 Cette autorisation peut être retirée en tout temps si l'intérêt public l'exige.
+
+4
+
 Les autorisations accordées aux communes pour l'entretien des voies publiques et des biens communaux sont gratuites.
-
-721.01
-
-L. police des eaux
 
 Chapitre II
 
@@ -572,28 +446,18 @@ SECTION I
 GÉNÉRALITÉS
 
 Art. 17
-
-Objet
-
-10
-
+Objet 10
 1
-
 Les corrections fluviales sont exécutées par des entreprises constituées conformément aux articles 19 et 20 ci-après. Elles
 ont pour objet:
- la correction d'un cours d'eau ou d'une fraction de cours d'eau;
- la correction complémentaire d'un cours d'eau ou d'une fraction de cours d'eau déjà corrigé;
- la reconstruction de tout ou partie d'un ouvrage de correction détruit dans un cours d'eau ou fraction de cours
+a. la correction d'un cours d'eau ou d'une fraction de cours d'eau;
+b. la correction complémentaire d'un cours d'eau ou d'une fraction de cours d'eau déjà corrigé;
+c. la reconstruction de tout ou partie d'un ouvrage de correction détruit dans un cours d'eau ou fraction de cours
 d'eau;
- la revitalisation d'un cours d'eau ou d'un tronçon de cours d'eau corrigé ou non corrigé.
+d. la revitalisation d'un cours d'eau ou d'un tronçon de cours d'eau corrigé ou non corrigé.
 Art. 18
-
-Projet
-
-9, 10
-
+Projet 9, 10
 1
-
 Lorsque le département constate la nécessité de la correction d'un cours d'eau, il en établit le projet en collaboration avec
 les communes intéressées et le soumet à une enquête publique de 20 jours au greffe municipal de chaque commune sise
 dans le périmètre intéressé au sens de l'article 33.
@@ -606,13 +470,8 @@ Les frais d'étude du projet de correction sont inclus dans le coût total des t
 …
 
 Art. 19
-
-Constitution de l'entreprise
-
-4, 9, 10
-
+Constitution de l'entreprise 4, 9, 10
 1
-
 L'entreprise de correction fluviale est constituée par un arrêté du Conseil d'Etat qui peut déléguer sa compétence au chef
 du département pour les objets de moindre importance tels que définis par le règlement d'application.
 2
@@ -621,24 +480,16 @@ Elle est dotée de la personnalité morale. Elle est exonérée de tous impôts 
 
 3
 
-A
-
-La loi du 16 mai 1961 sur la responsabilité de l'Etat, des communes et de leurs agents est applicable par analogie aux
+La loi du 16 mai 1961 sur la responsabilité de l'Etat, des communes et de leurs agents Aest applicable par analogie aux
 dommages causés par l'entreprise.
 Art. 20
-
 Groupement de corrections
-
 1
-
 Lorsque plusieurs corrections fluviales doivent être exécutées dans la même contrée, elles peuvent être groupées en une
 seule entreprise. Les comptabilités sont distinctes les unes des autres.
 Art. 21
-
 Travaux urgents
-
 1
-
 Le département peut faire exécuter les travaux partiels de correction qu'il juge urgents et indispensables pour la protection
 d'une route, d'un pont, d'une place publique, d'habitations ou de propriétés menacés par les eaux.
 2
@@ -646,15 +497,12 @@ d'une route, d'un pont, d'une place publique, d'habitations ou de propriétés m
 Les articles 30 et 32 ci-après sont applicables par analogie.
 
 Art. 22
-1
-
 Rétablissement des voies publiques
-
+1
 L'entreprise de correction fluviale rétablit, maintient ou dévie:
- les chaussées existant au moment de l'exécution de la correction;
- les ponts des routes communales existant avant la correction, ou ceux qui sont destinés à les remplacer;
- les ponts des routes cantonales.
-
+a. les chaussées existant au moment de l'exécution de la correction;
+b. les ponts des routes communales existant avant la correction, ou ceux qui sont destinés à les remplacer;
+c. les ponts des routes cantonales.
 2
 
 Après avoir été reconnus par le département, les municipalités entendues, les chaussées et ponts communaux sont remis
@@ -662,107 +510,75 @@ aux autorités communales qui pourvoient à leur entretien.
 3
 
 Après déduction des subventions, les ponts des routes cantonales sont soumis, en ce qui concerne leurs frais de
-A
-construction et d'entretien, aux dispositions de la loi sur les routes .
-Art. 23
+construction et d'entretien, aux dispositions de la loi sur les routes A.
+Art. 23 5
 1
 
-5
-
 Lorsqu'un cours d'eau constitue la limite du territoire communal et que sa correction entraîne un déplacement du milieu de
-A
-son lit, une nouvelle limite territoriale est fixée conformément aux dispositions de la loi sur les communes .
+son lit, une nouvelle limite territoriale est fixée conformément aux dispositions de la loi sur les communes A.
+
+SECTION II
+
+COMMISSION EXÉCUTIVE
+
+Art. 24
+Composition 10
+1
+Les entreprises de correction fluviale sont administrées par une commission exécutive de 3 à 5 membres désignés par le
+chef du département.
 
 721.01
 
-Police des eaux, utilisation des eaux publiques
+L. police des eaux
 
-SECTION II
-Art. 24
-
-COMMISSION EXÉCUTIVE
-Composition
-
-10
-
-1
-
-Les entreprises de correction fluviale sont administrées par une commission exécutive de 3 à 5 membres désignés par le
-chef du département.
 2
 
 …
 
 Art. 25
-1
-
 Attributions
-
-Les attributions de la commission exécutive sont les suivantes:
- l'administration générale de l'entreprise et sa gestion financière;
- l'entretien des travaux jusqu'à leur reconnaissance définitive.
-
-Art. 26
-
-Emprunt
-
-10
-
 1
-
+Les attributions de la commission exécutive sont les suivantes:
+a. l'administration générale de l'entreprise et sa gestion financière;
+b. l'entretien des travaux jusqu'à leur reconnaissance définitive.
+Art. 26
+Emprunt 10
+1
 Toute entreprise de correction fluviale peut contracter, sous la garantie de l'Etat, l'emprunt nécessaire à l'exécution des
 travaux, dans les limites fixées par la décision de l'autorité ayant constitué l'entreprise de correction fluviale.
 Art. 27
-
-Expropriation
-
+Expropriation 1
 1
-
-1
-
 Toute entreprise fluviale a le droit d'exproprier les immeubles et droits nécessaires à l'exécution de ses travaux.
 L'expropriation est régie:
-A
-B
- par la loi fédérale sur l'expropriation pour les cas visés par la loi fédérale sur la police des eaux ;
- par la loi vaudoise sur l'expropriation pour cause d'intérêt public pour tous les autres cas.
+a. par la loi fédérale sur l'expropriation Apour les cas visés par la loi fédérale sur la police des eaux B;
+b. par la loi vaudoise sur l'expropriation pour cause d'intérêt public pour tous les autres cas.
 Art. 28
-1
-
 Direction des travaux
-
+1
 La direction des travaux est assurée par le département.
-
 2
 
 Si l'importance de l'entreprise le justifie, le Conseil d'Etat peut confier cette tâche à un ingénieur-résident.
 
 Art. 29
+Liquidation de l'entreprise 10
 1
-
-Liquidation de l'entreprise
-
-10
-
 L'autorité ayant constitué l'entreprise de correction fluviale :
- libère de ses fonctions la commission exécutive après reconnaissance définitive des travaux, validation des
+a. libère de ses fonctions la commission exécutive après reconnaissance définitive des travaux, validation des
 comptes et adoption du plan d'amortissement de la dette;
- prononce la dissolution de l'entreprise de correction fluviale.
-
+b. prononce la dissolution de l'entreprise de correction fluviale.
 2
 
 …
 
 SECTION III
-Art. 30
 
 FINANCEMENT
-Subvention ordinaire
 
-9, 10
-
+Art. 30
+Subvention ordinaire 9, 10
 1
-
 L'Etat participe aux dépenses des entreprises de correction fluviales par une subvention dont le taux est de 40 % du
 montant total de ces dépenses.
 2
@@ -774,105 +590,87 @@ montant total de ces dépenses.
 …
 
 Art. 31
-
-Subvention extraordinaire
-
-9, 10
-
+Subvention extraordinaire 9, 10
 1
-
-L'Etat participe aux dépenses des entreprises de correction fluviale par une subvention extraordinaire, couvrant la causalité
-amont ainsi que la causalité et les avantages avals existants en dehors du périmètre intéressé au sens de l'article 33.
+L'Etat participe aux dépenses des entreprises de correction fluviale par une subvention extraordinaire, couvrant la
+causalité amont ainsi que la causalité et les avantages avals existants en dehors du périmètre intéressé au sens de l'article
+33.
 2
+
+Le taux moyen de cette subvention est calculé sur la base du taux attribué à chaque commune intéressée en fonction :
+a. de la participation financière aux travaux qui est établie conformément aux articles 35 et suivants et qui lui
+incombe avant déduction des subventions;
+b. de sa capacité financière.
 
 3
 
-Le taux moyen de cette subvention est calculé sur la base du taux attribué à chaque commune intéressée en fonction :
- de la participation financière aux travaux qui est établie conformément aux articles 35 et suivants et qui lui
-incombe avant déduction des subventions;
- de sa capacité financière.
-A
-
-Le règlement d'application définit un barème fixant le taux de subventionnement des communes selon leur capacité
+Le règlement d'application Adéfinit un barème fixant le taux de subventionnement des communes selon leur capacité
 financière.
-
-721.01
 Art. 32
-
-L. police des eaux
-
 Contribution du périmètre
-
 1
-
 Les dépenses de l'entreprise qui ne sont pas couvertes par les subventions de l'Etat et de la Confédération sont supportées
 par le périmètre intéressé.
 
 SECTION IV
-Art. 33
 
 PÉRIMÈTRE INTÉRESSÉ
-Définition
 
-10
-
+Art. 33
+Définition 10
 1
+Le périmètre intéressé comprend le territoire des communes sur lequel sont réalisés les travaux de correction fluviale et
+les échanges de parcelles y relatifs.
 
-Le périmètre intéressé comprend le territoire des communes sur lequel sont réalisés les travaux de correction fluviale et les
-échanges de parcelles y relatifs.
+Police des eaux, utilisation des eaux publiques
 2
 
+721.01
+
 Sont déterminant les biens (notamment les terrains, les bâtiments, les voies publiques ou ferrées) qui :
- retirent un avantage direct ou indirect des travaux de correction fluviale, notamment par la suppression du
+a. retirent un avantage direct ou indirect des travaux de correction fluviale, notamment par la suppression du
 danger des inondations ou des éboulements, par l'assainissement du sol ou par l'augmentation de sa valeur;
- augmentent les frais des travaux de correction fluviale ou les frais d'entretien des ouvrages de correction
+b. augmentent les frais des travaux de correction fluviale ou les frais d'entretien des ouvrages de correction
 fluviale;
- subissent un inconvénient direct ou indirect des travaux de correction fluviale, notamment par la création de
+c. subissent un inconvénient direct ou indirect des travaux de correction fluviale, notamment par la création de
 zones inondables.
 
 Art. 34
-
 Commission de classification
-
 1
-
 La contribution de chacun des biens sis dans le périmètre intéressé est fixée par une commission de classification nommée
 par le Conseil d'Etat.
 2
-3
 
 Cette commission est composée de trois à cinq membres pris en dehors du ou des cercles intéressés.
+
+3
+
 Elle peut consulter des experts de son choix.
 
 Art. 35
+Attributions
 1
-
 La commission de classification a les attributions suivantes:
- elle délimite le périmètre intéressé. Elle peut, si elle le juge nécessaire, le subdiviser en plusieurs
+a. elle délimite le périmètre intéressé. Elle peut, si elle le juge nécessaire, le subdiviser en plusieurs
 sous-périmètres dont les parts contributives sont différentes les unes des autres. Cette subdivision est justifiée
 notamment lorsqu'il s'agit:
- d'attribuer la part des dépenses résultant de travaux spéciaux aux seuls terrains qui en profitent;
- de calculer les parts contributives de chaque territoire communal en bloc et sans entrer dans le détail de
+a. d'attribuer la part des dépenses résultant de travaux spéciaux aux seuls terrains qui en profitent;
+b. de calculer les parts contributives de chaque territoire communal en bloc et sans entrer dans le détail de
 chaque immeuble, lorsque les communes se chargent de la totalité des frais incombant au périmètre de leur
 ressort;
- elle établit les plans du périmètre intéressé et, le cas échéant, des sous-périmètres;
- elle établit, en le subdivisant par territoires communaux, le rôle des fonds et autres biens, cadastrés ou non
+b. elle établit les plans du périmètre intéressé et, le cas échéant, des sous-périmètres;
+c. elle établit, en le subdivisant par territoires communaux, le rôle des fonds et autres biens, cadastrés ou non
 cadastrés, compris dans le périmètre intéressé;
- elle procède à leur classification conformément à l'article 36 ci-dessous;
- elle établit, s'il y a lieu, le tableau des plus-values;
- elle fixe le nombre des annuités nécessaires au paiement des contributions périmétriques.
-
+d. elle procède à leur classification conformément à l'article 36 ci-dessous;
+e. elle établit, s'il y a lieu, le tableau des plus-values;
+f. elle fixe le nombre des annuités nécessaires au paiement des contributions périmétriques.
 Art. 36
-1
-
-Attributions
-
 Contributions
-
+1
 La contribution de chacun des immeubles ou autres biens intéressés au sens de l'article 33, lettre a, est proportionnelle:
- à la valeur que leur attribue la commission de classification;
- au degré de l'intérêt que chacun des biens ou partie des biens assujettis retire de la correction.
-
+a. à la valeur que leur attribue la commission de classification;
+b. au degré de l'intérêt que chacun des biens ou partie des biens assujettis retire de la correction.
 Art. 37
 1
 
@@ -884,36 +682,22 @@ disposition.
 La contribution de chacun des biens de ce sous-périmètre est calculée conformément à l'article 36.
 
 Art. 38
-1
-
 Degré d'intérêt
-
+1
 Le degré d'intérêt de chaque bien intéressé est apprécié par la commission de classification d'après des coefficients
 compris entre zéro et dix. Ces coefficients peuvent être divisés en fractions décimales.
-
-721.01
-
-Police des eaux, utilisation des eaux publiques
 2
 
 Le coefficient le plus bas est appliqué au bien qui retire le moins d'avantage ou qui est le moins exposé, et le coefficient
 dix à celui qui retire le plus d'avantage ou qui est le plus exposé.
 Art. 39
-
 Calcul de la contribution
-
 1
-
 La cote de participation de chaque bien s'établit en multipliant la valeur d'estimation par le coefficient et en répartissant la
 dépense proportionnellement à ces produits.
 Art. 40
-
-Part de la commune
-
-10
-
+Part de la commune 10
 1
-
 Toute commune intéressée à une entreprise régie par la présente loi doit prendre à sa charge, pour cause d'utilité publique,
 la moitié au moins de la participation financière aux travaux qui est établie conformément aux articles 35 et suivants et qui
 lui incombe après déduction des subventions. Cette participation est déterminée par la décision de l'autorité ayant constitué
@@ -923,48 +707,35 @@ l'entreprise de correction fluviale.
 Cette participation communale ne profite qu'aux biens assujettis à l'impôt communal.
 
 Art. 41
-
 Plus-values
-
 1
-
 Le total des contributions à prélever sur un même immeuble ne doit pas dépasser la plus-value résultant de l'exécution des
 travaux.
+
+721.01
 2
 
+L. police des eaux
+
 Le montant de la plus-value est calculé en tenant compte:
- des valeurs comparées des biens intéressés avant tous travaux et après que ceux-ci auront produit leurs effets;
- de la dépréciation que subiraient les biens intéressés par l'action nuisible des eaux, notamment par érosion,
+a. des valeurs comparées des biens intéressés avant tous travaux et après que ceux-ci auront produit leurs effets;
+b. de la dépréciation que subiraient les biens intéressés par l'action nuisible des eaux, notamment par érosion,
 débordement ou inondation.
 
 Art. 42
-
 Enquête publique
-
 1
-
 Le dossier de classification comprenant le rapport de la commission, le plan du périmètre intéressé, le rôle des
 contribuables et, le cas échéant, le tableau des plus-values, est déposé pendant trente jours au greffe municipal de chaque
 commune du périmètre, où il peut être consulté par les propriétaires que cela concerne qui sont informés de ce dépôt par
 publication dans la «Feuille des avis officiels», par affichage au pilier public et par avis recommandé.
 Art. 43
-
-Recours
-
-8
-
+Recours 8
 1
-
 Les propriétaires intéressés peuvent recourir contre la décision de la commission de classification, par acte écrit et motivé,
 déposé au greffe municipal d'une des communes du périmètre, dans le délai d'enquête.
-Art. 43bis
-
-Révision de la classification
-
-4
-
+Art. 43bis Révision de la classification 4
 1
-
 La classification peut être révisée si des circonstances nouvelles le justifient, notamment lorsque des biens visés par
 l'article 33, lettre b font ultérieurement l'objet de travaux (drainages, canalisations ou autres ouvrages, etc.) qui ont pour
 effet d'augmenter, d'une façon appréciable, le débit du cours d'eau ou la rapidité de ses crues et ses frais d'entretien.
@@ -980,29 +751,20 @@ Le département statue sur la recevabilité de la demande. Si celle-ci est admis
 de classification ad hoc de statuer sur le fond.
 4
 
-A
-
-Les règles de la procédure sont fixées pour le surplus par le règlement d'application de la présente loi.
+Les règles de la procédure sont fixées pour le surplus par le règlement d'application Ade la présente loi.
 
 SECTION V
-Art. 44
 
 DISPOSITIONS DIVERSES
-Hypothèque légale
 
-3
-
+Art. 44
+Hypothèque légale 3, 13
 1
-
 Les contributions périmétriques dues pour les travaux prévus aux articles 17, 48 et 49 de la présente loi sont garanties par
-une hypothèque légale privilégiée, conformément aux articles 188 à 190 de la loi d'introduction du Code civil.
+une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois A.
 2
 
 Pour les contributions prévues à l'article 17 précité, la durée de l'hypothèque légale est de vingt ans.
-
-721.01
-
-L. police des eaux
 
 3
 
@@ -1013,14 +775,10 @@ prises par l'autorité de recours.
 4
 
 Les bordereaux de contribution ont force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et
-B
-la faillite .
+la faillite B.
 Art. 45
-
 Avance des communes
-
 1
-
 Si, par suite de remaniement ou de réunion parcellaire en cours ou pour d'autres causes analogues, la perception de la
 contribution due par des fonds déjà classifiés doit être ajournée jusqu'à ce que la classification puisse être appliquée au
 nouvel état de propriété, la contribution afférente à chacun d'eux est avancée par les communes respectives. Celles-ci en
@@ -1030,51 +788,37 @@ sont remboursées, intérêt compris, par les versements subséquents des propri
 S'il s'agit de travaux d'améliorations foncières en cours, la direction du syndicat intéressé en est avisée.
 
 Art. 46
-
-Travaux demandés par les syndicats d'améliorations foncières
-
-2
-
+Travaux demandés par les syndicats d'améliorations foncières 2
 1
-
 Si des travaux de correction fluviale, au sens de l'article premier de la présente loi, sont demandés par un syndicat
 d'améliorations foncières ou si de tels travaux doivent être exécutés en corrélation avec un remaniement parcellaire, la
 participation incombant au périmètre, déduction faite de la contribution communale, au sens de l'article 40, est supportée
 par le syndicat d'améliorations foncières. Elle est répartie entre les propriétaires par la commission de classification de ce
-A
-syndicat, conformément aux critères de la loi sur les améliorations foncières .
+syndicat, conformément aux critères de la loi sur les améliorations foncières A.
 Art. 47
-
 Travaux antérieurs
-
 1
-
 Lorsqu'un propriétaire a fait exécuter, dans les deux ans précédant la constitution de l'entreprise, des travaux de protection
 utiles à la correction, il peut demander que leur coût soit porté au crédit de son compte dans l'entreprise.
 2
 
 Le département décide si et dans quelle mesure il peut être fait droit à cette demande.
 
+Police des eaux, utilisation des eaux publiques
+
 Chapitre III
-Art. 48
-1
+
+721.01
 
 Entretien
 
-Cours d'eau corrigé
-
-6
-
-Les frais d'entretien des cours d'eau corrigés sont entièrement supportés par l'Etat.
-
-Art. 49
-
-Cours d'eau non corrigés
-
-4, 10
-
+Art. 48
+Cours d'eau corrigé 6
 1
-
+Les frais d'entretien des cours d'eau corrigés sont entièrement supportés par l'Etat.
+Art. 49
+Cours d'eau non corrigés 4, 10
+1
 Sur requête des communes intéressées, le département participe aux dépenses des communes relatives à l'entretien des
 cours d'eau non corrigés par une subvention dont le taux est déterminé conformément aux articles 30 et 31 applicables par
 analogie.
@@ -1086,76 +830,44 @@ l'amiable, la part incombant aux propriétaires est arrêtée par une commission
 34 et suivants de la présente loi.
 
 Chapitre IV
-Art. 50
-Art. 51
-
-8
+Art. 50 8
 
 Dispositions finales
 
 …
-Contraventions
 
-12
-
+Art. 51
+Contraventions 12
 1
-
 Les contraventions à la présente loi sont réprimées par une amende jusqu'à CHF 20'000.-. En cas de récidive, le maximum
 de l’amende est porté à CHF 30'000.-.
 2
 
-A
-
-La poursuite a lieu conformément à la loi sur la répression des contraventions .
+La poursuite a lieu conformément à la loi sur la répression des contraventions A.
 
 3
 
 Les condamnations prononcées sont sans préjudice de l'obligation du contrevenant d'effectuer la réparation du dommage
 causé et, en cas d'inexécution, du droit de l'Etat de la faire exécuter aux frais du contrevenant.
-Art. 52
-1
-
-Modification législative
-
-L'article 189, lettre A, de la loi d'introduction dans le Canton de Vaud du Code civil suisse, du 30 novembre 1910, est
-modifié comme il suit :
-
-Police des eaux, utilisation des eaux publiques
-
-
-
-Art. 53
-
-Art. 836
- Art 189.- Sont, en outre, garanties par une hypothèque légale:
- Sans inscription au registre foncier, les créances relatives:
- aux contributions prévues aux articles 44 et 48, deuxième alinéa, de la loi sur la police des eaux
-dépendant du domaine public ;
- (sans changement) ;
- (sans changement).
-
-3
-
-Art. 54
-1
-
-721.01
+Art. 52 13
 
 …
+
+Art. 53 3
+
+…
+
+Art. 54
 Abrogations
-
-Sont abrogés:
- la loi du 20 novembre 1894 sur la police des eaux courantes dépendant du domaine public ainsi que les lois
-modificatrices des 22 décembre 1902 et 8 septembre 1954;
- l'article 133 de la loi du 5 septembre 1933 sur les routes;
- toutes dispositions contraires à la présente loi.
-
-Art. 55
-
-Exécution
-
 1
-
+Sont abrogés:
+a. la loi du 20 novembre 1894 sur la police des eaux courantes dépendant du domaine public ainsi que les lois
+modificatrices des 22 décembre 1902 et 8 septembre 1954;
+b. l'article 133 de la loi du 5 septembre 1933 sur les routes;
+c. toutes dispositions contraires à la présente loi.
+Art. 55
+Exécution
+1
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi. Il édicte les dispositions d'application
 nécessaires.
 
@@ -1180,7 +892,7 @@ Tableau des modifications ( LPDP )
 721.01
 
 en vigueur
-Etat au 01.02.2009
+Etat au 01.01.2011
 
 Loi sur la police des eaux dépendant du domaine public (LPDP)
 du 03.12.1957
@@ -1869,4 +1581,4 @@ Art. 51
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
