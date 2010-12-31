@@ -3,702 +3,553 @@ jurisdiction: "ZG"
 number: "632.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/106536/de"
+version: "2011-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/632.11/versions/335/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20254"
-format: "pdf"
+format: "lexwork"
 ---
 
 632.11
 
-Verordnung
-zum Steuergesetz
-vom 30. Januar 20011)
+Verordnung<br>zum Steuergesetz
+
+Vom 30. Januar 2001 (Stand 1. Januar 2011)
+
 Der Regierungsrat des Kantons Zug,
-gestützt auf §§ 7 Abs. 4, 14 Abs. 4, 20 Abs. 1, 45 Abs. 2, 54 Abs. 4, 156, 158
-Abs. 1 und 233 des Steuergesetzes vom 25. Mai 20002),
+
+gestützt auf §§ 7 Abs. 4, 14 Abs. 4, 20 Abs. 1, 45 Abs. 2, 54 Abs. 4, 156, 158 Abs. 1 und 233 des Steuergesetzes vom 25. Mai 2000[^1],
+
 beschliesst:
-1. Abschnitt
-Natürliche Personen
-A. Allgemein
-§1
-Steuerpflicht bei Nebensteuerdomizil und Erbschaften
-Bei der Begründung eines Nebensteuerdomizils und bei Erbschaften erfolgt die Besteuerung
-a) des Einkommens aufgrund der tatsächlich erzielten Einkünfte;
-b) des Vermögens im Rahmen einer Gewichtung. Danach werden die massgebenden Vermögensteile im Verhältnis zur effektiven Besitzesdauer und
-zum Satz des Gesamtvermögens besteuert.
-§ 2 …3)
 
-GS 27, 1
-BGS 632.1
-3)
-Aufgehoben durch Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
-1)
-2)
+# 1. Natürliche Personen
 
-1
-2. A. – 1. 1. 2010 – 9
+## 1.1. Allgemein
 
-632.11
-§3
-Steuererleichterungen
-1
-Steuererleichterungen können in erster Linie bei der Neugründung von
-Unternehmen oder beim Zuzug aus dem Ausland gewährt werden.
-2
-Wenn einem Unternehmen bereits andernorts Steuererleichterungen gewährt wurden, kann auf ein Gesuch nur in Ausnahmefällen eingetreten werden.
-3
-Steuererleichterungen können bei besonderen Voraussetzungen gewährt
-werden wie insbesondere
-a) Schaffung einer massgeblichen Zahl von Arbeitsplätzen oder Lehrstellen;
-b) Förderung einer nachhaltigen Entwicklung des Lebens- und Wirtschaftsraumes Kanton Zug;
-c) Förderung von innovativer Wirtschaftstätigkeit.
-4
-Die Ermässigung wird als prozentuale Reduktion der Einkommens- und
-Vermögenssteuern gewährt. Sie ist beschränkt auf den Steuerbetrag, welcher
-auf das Einkommen aus selbstständiger Erwerbstätigkeit und das Geschäftskapital entfällt.
-5
-Steuererleichterungen können mit Bedingungen und Auflagen verbunden werden.
-6
-Steuererleichterungen können widerrufen werden, insbesondere bei
-Wegfall der Voraussetzungen. Die nicht bezogenen Steuern können bei
-Widerruf ganz oder teilweise nachgefordert werden.
+###### § 1 Steuerpflicht bei Nebensteuerdomizil und Erbschaften
 
-B. Einkommenssteuer
-§4
-Besteuerung nach dem Aufwand
-1
-Die Steuer nach dem Aufwand wird nach den jährlichen, in der Bemessungsperiode entstandenen Lebenshaltungskosten der Steuerpflichtigen und
-der von ihnen unterhaltenen, in der Schweiz lebenden Personen ermittelt. Vorbehältlich eines nach § 14 Abs. 3 StG höheren Steuerbetrages berechnet sich
-die Steuer mindestens auf
-a) dem Fünffachen des Mietzinses oder des Mietwertes der eigenen Wohnung bei eigener Haushaltsführung;
-b) dem Doppelten des Pensionspreises für Unterkunft und Verpflegung in
-den übrigen Fällen.
-2
-Bei der Berechnung der nach § 14 Abs. 3 StG massgebenden Steuer können die Kosten für den privaten Liegenschaftsunterhalt und gewöhnliche Ver2
+<sup>1</sup> Bei der Begründung eines Nebensteuerdomizils und bei Erbschaften erfolgt die Besteuerung
 
-632.11
-mögensverwaltungskosten für Vermögen mit hieraus fliessenden steuerbaren
-Einkünften in Abzug gebracht werden. Andere Abzüge und Sozialabzüge sind
-nicht zulässig.
-3
-Werden Einkünfte aus einem Staat nur dann von dessen Steuern entlastet, wenn der Kanton diese Einkünfte allein oder mit andern Einkünften zum
-Satz des Gesamteinkommens besteuert, so muss die steuerpflichtige Person
-zusätzlich zu den in § 14 Abs. 3 StG bezeichneten Einkünften alle aufgrund
-des betreffenden Doppelbesteuerungsabkommens der Schweiz zugewiesenen
-Einkommensbestandteile aus dem Quellenstaat unter Progressionsvorbehalt
-versteuern. Abziehbar sind nur die in Abs. 2 aufgeführten Kosten.
-§5
-Kapitalgewinne aus selbstständiger Erwerbstätigkeit
-1
-Bei kaufmännischer Buchführung gilt als Kapitalgewinn der den Einkommenssteuerwert übersteigende Betrag.
-2
-Liegen keine kaufmännisch geführten Bücher vor, wird der Kapitalgewinn aus der Differenz zwischen Gestehungskosten und Erlös ermittelt. Die
-steuerlich berücksichtigten Abschreibungen werden von den Gestehungskosten in Abzug gebracht.
-§6
-Eigenmietwert
-a) Allgemein
-1
-Der Eigenmietwert ist unter Berücksichtigung der Förderung von Eigentumsbildung und Selbstvorsorge auf mindestens 60 Prozent des Marktmietwertes festzulegen.
-2
-Der Marktmietwert entspricht einer Verzinsung des Verkehrswertes von
-5 Prozent, soweit nicht unter Berücksichtigung besonderer Verhältnisse, von
-Vergleichsobjekten oder einer aktuellen Schätzung der Liegenschafts-schätzungskommission eine Anpassung vorzunehmen ist.
-§7
-b) Unternutzung
-1
-Bei einer am Wohnsitz selbstbewohnten Liegenschaft oder einem Teil
-davon wird der Marktmietwert infolge dauernder Unternutzung reduziert.
-Voraussetzung ist einerseits ein offensichtliches Missverhältnis zwischen
-Wohnungsgrösse und der die Wohnung nutzenden Personen sowie anderseits
-das Bestehen einer effektiven Unternutzung.
-2
-Der Anspruch auf Reduktion des Marktmietwertes setzt kumulativ
-voraus:
-3
-2. A. – 1. 1. 2010 – 9
+- a) des Einkommens aufgrund der tatsächlich erzielten Einkünfte;
+- b) des Vermögens im Rahmen einer Gewichtung. Danach werden die massgebenden Vermögensteile im Verhältnis zur effektiven Besitzesdauer und zum Satz des Gesamtvermögens besteuert.
 
-632.11
-a) Mindestgrösse der Wohnung: 5 Zimmer;
-b) Verzicht auf jegliche Nutzung der entsprechenden Zimmer (auch nicht als
-Lagerräume);
-c) Verminderung der bisherigen Wohnbedürfnisse.
-3
-In der Regel wird kein Unternutzungsabzug gewährt, wenn die Liegenschaftsrechnung (steuerbarer Eigenmietwert abzüglich Schuldzinsen und
-Unterhalt) ein negatives Ergebnis ergibt.
-4
-Die Unterhaltspauschale bemisst sich nach dem infolge Unternutzung
-reduzierten Eigenmietwert.
-§8
-Unterhaltsbeiträge als Kapitalleistung
-Unterhaltsbeiträge in Form von Kapitalleistungen sind einerseits bei der
-Empfängerin oder beim Empfänger steuerfrei und können anderseits von der
-zur Leistung verpflichteten Person nicht in Abzug gebracht werden.
-§9
-Steuerfreie Einkünfte
-Als steuerfreie Einkünfte gelten auch Renten der Militärversicherung, die
-vor dem 1. Januar 1994 zu laufen begannen oder fällig wurden.
-§ 10
-Berufsauslagen
-Die Steuerverwaltung legt für die Berufsauslagen, insbesondere von Unselbstständigerwerbenden, Pauschalansätze fest. Der Nachweis höherer Kosten ist vorbehalten.
-§ 11 …1)
-§ 12
-Rückstellungen
-1
-Rückstellungen zu Lasten der Erfolgsrechnung sind zulässig für:
-a) im Geschäftsjahr bestehende Verpflichtungen, deren Höhe noch unbestimmt ist;
-b) Verlustrisiken, die mit Aktiven des Umlaufvermögens, insbesondere mit
-Waren und Debitoren, verbunden sind;
-1)
+###### § 2 \* …
 
-4
+###### § 3 Steuererleichterungen
 
-Aufgehoben durch Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
+<sup>1</sup> Steuererleichterungen können in erster Linie bei der Neugründung von Unternehmen oder beim Zuzug aus dem Ausland gewährt werden.
 
-632.11
-c) andere unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen.
-2
-Bisherige Rückstellungen werden dem steuerbaren Einkommen zugerechnet, soweit sie nicht mehr begründet sind.
-§ 13
-Liegenschaftsunterhalt
-1
-Als Kosten für den Unterhalt gelten insbesondere:
-a) Unterhaltskosten: Reparatur- und Ersatzkosten ohne Schaffung eines
-Mehrwertes sowie Einlagen in den Reparatur- und Erneuerungsfonds
-(Art. 712 ZGB);
-b) Betriebskosten: Periodische und allgemein erhobene Gebühren für die
-Entsorgung; Kosten für die Erschliessung (insbesondere Strassenbeleuchtung, -unterhalt und -reinigung); Hauswart- und Verwaltungskosten durch
-Dritte; Kosten für Gemeinschaftsanlagen usw.;
-c) Versicherungsprämien (Feuer-, Elementar-, Wasserschaden-, Glas- und
-Haftpflichtversicherungen).
-2
-Bei Fremdvermietung sind alle an Dritte bezahlten Gewinnungskosten abzugsfähig, soweit sie nicht wertvermehrenden Charakter haben. Vorbehalten bleibt die Regelung des Schuldzinsenabzuges gemäss § 30 Abs. 1
-Bst. a StG.
-3
-Nicht abziehbar sind grundsätzlich:
-a) …1)
-b) einmalige Beiträge des Grundeigentümers wie Erschliessungsbeiträge
-und Anschlussgebühren an Ver- und Entsorgungsanlagen;
-c) Kosten einer Heizanlage oder zentralen Warmwasseraufbereitungsanlage
-(insbesondere Energiekosten) sowie Gebühren für den Wasserverbrauch
-mit Ausnahme derjenigen, welche der Grundeigentümer für vermietete
-Objekte selbst übernimmt.
-4
-Anstelle der tatsächlichen Kosten können von der Finanzdirektion festgelegte Pauschalsätze in Abzug gebracht werden.
-5
-Bei Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt
-werden, können nur die tatsächlichen Kosten abgezogen werden.
-§ 14
-Schuldzinsen
-1
-Zinsen für das im Betrieb angelegte eigene Kapital sind nicht abzugsfähig. Zum eigenen Kapital zählen auch Guthaben des andern Eheteils, der ein1)
+<sup>2</sup> Wenn einem Unternehmen bereits andernorts Steuererleichterungen gewährt wurden, kann auf ein Gesuch nur in Ausnahmefällen eingetreten werden.
 
-Aufgehoben durch Änderung vom 1. Dez. 2009 (GS 30, 341); in Kraft am 1. Jan. 2010.
+<sup>3</sup> Steuererleichterungen können bei besonderen Voraussetzungen gewährt werden wie insbesondere
 
-5
-2. A. – 1. 1. 2010 – 9
+- a) Schaffung einer massgeblichen Zahl von Arbeitsplätzen oder Lehrstellen;
+- b) Förderung einer nachhaltigen Entwicklung des Lebens- und Wirtschaftsraumes Kanton Zug;
+- c) Förderung von innovativer Wirtschaftstätigkeit.
 
-632.11
-getragenen Partnerin oder des eingetragenen Partners und der gemeinsam mit
-dem Steuerpflichtigen veranlagten minderjährigen Kinder.1)
-2
-Baurechtszinsen für die private Eigennutzung des Baurechtsgrundstückes können nicht abgezogen werden.
-§ 152)
-Abzug bei Erwerbstätigkeit beider Eheteile
-oder beider eingetragenen Partnerinnen oder Partner
-1
-Als Erwerbseinkommen gelten die steuerbaren Einkünfte aus unselbständiger oder selbständiger Erwerbstätigkeit abzüglich der Aufwendungen
-nach den §§ 25 – 28 StG und der allgemeinen Abzüge nach § 30 Bst. d – f StG.
-2
-Ersatzeinkünfte wie insbesondere Taggelder der Erwerbsersatzordnung
-oder von Versicherungen sind dem Erwerbseinkommen gleichgestellt.
-§ 162)
-Krankheits- und Unfallkosten; behinderungsbedingte Kosten
-1
-Als Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten
-gelten insbesondere Aufwendungen für entsprechende medizinische, pflegerische und therapeutische Massnahmen sowie die Anschaffung und der
-Unterhalt von Hilfsmitteln; ebenfalls abzugsfähig sind behinderungsbedingte
-Mehrkosten des persönlichen Lebensbereichs.
-2
-Die Steuerverwaltung legt in besonderen Fällen Pauschalabzüge fest.
-Der Nachweis höherer Kosten ist vorbehalten.
-3
-Im Ausmass von Leistungen Dritter zur Verminderung von Krankheitsund Unfallkosten sowie von behinderungsbedingten Kosten besteht kein Anspruch auf Abzug.
-4
-Kosten für den Aufenthalt in Heil-, Kur- und Pflegeanstalten sind nur im
-Ausmass der Mehrkosten gegenüber dem normalen Lebensunterhalt abziehbar. Als Grundlage für die Kürzung dienen die Richtwerte für den Anspruch
-auf Ergänzungsleistungen der AHV/IV.
-§ 17
-Abzug von Spesen bei Tätigkeit für gemeinnützige Organisationen
-Spesen, welche die steuerpflichtige Person im Rahmen ihrer Tätigkeit für
-eine steuerbefreite gemeinnützige Organisation aufwendet, ohne dass diese
-zurückerstattet werden, sind den abzugsfähigen Zuwendungen an gemeinnützige Organisationen gleichgestellt.
-1)
-2)
+<sup>4</sup> Die Ermässigung wird als prozentuale Reduktion der Einkommens- und Vermögenssteuern gewährt. Sie ist beschränkt auf den Steuerbetrag, welcher auf das Einkommen aus selbstständiger Erwerbstätigkeit und das Geschäftskapital entfällt.
 
-6
+<sup>5</sup> Steuererleichterungen können mit Bedingungen und Auflagen verbunden werden.
 
-Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
-Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
+<sup>6</sup> Steuererleichterungen können widerrufen werden, insbesondere bei Wegfall der Voraussetzungen. Die nicht bezogenen Steuern können bei Widerruf ganz oder teilweise nachgefordert werden.
 
-632.11
-§ 181)
-Sozialabzüge
-1
-Bei unverheirateten Eltern mit gemeinsamem Haushalt hat derjenige
-Elternteil Anspruch auf den grossen persönlichen Abzug, den Kinderabzug
-und den Eheleutetarif, der die grösseren finanziellen Beiträge und den bedeutenderen Teil der Obhut oder Betreuung leistet. Im Zweifelsfall steht der
-Anspruch der Mutter zu.
-2
-Bei unverheirateten Eltern ohne gemeinsamen Haushalt hat bei alternierender Obhut derjenige Elternteil Anspruch auf den grossen persönlichen
-Abzug, den Kinderabzug und den Eheleutetarif, der Unterhaltsbeiträge für
-die Kinder erhält. Werden keine Unterhaltsbeiträge bezahlt, hat der Elternteil
-mit dem bedeutenderen Anteil an der tatsächlichen Betreuung des Kindes Anspruch auf den grossen persönlichen Abzug, den Kinderabzug und den Eheleutetarif.
-3
-Der andere Elternteil unterliegt dem Ledigentarif; er kann den Unterstützungsabzug geltend machen und hat Anspruch auf den kleinen persönlichen Abzug.
-§ 18bis …2)
-C. Vermögenssteuer
-§ 19
-Hausrat und persönliche Gebrauchsgegenstände
-1
-Hausrat und persönliche Gebrauchsgegenstände dienen dem allgemeinen persönlichen Bedarf des täglichen Gebrauchs.
-2
-Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen
-zählen insbesondere motorisierte Verkehrsmittel, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das
-gemeinhin Übliche deutlich übersteigt, oder die ein erhebliches Wertzuwachspotenzial enthalten.
-§ 20
-Grundstücke
-1
-Bei der Bestimmung des Verkehrswertes von Grundstücken sind die besonderen Verhältnisse der betreffenden Gegend und der Ertragswert angemessen zu berücksichtigen.
-Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
-Fassung gemäss Änderung vom 6. Nov. 2007 (GS 29, 399); aufgehoben durch Änderung vom 9. Dez. 2008
-(GS 29, 1029); in Kraft am 1. Jan. 2008.
-3)
-SR 822.41
-1)
-2)
+## 1.2. Einkommenssteuer
 
-7
-2. A. – 1. 1. 2010 – 9
+###### § 4 Besteuerung nach dem Aufwand
 
-632.11
-2
-Als Ertragswert gilt in der Regel der mit 6 bis 8 Prozent kapitalisierte
-Bruttoertrag der Liegenschaft. Alter und baulicher Zustand des Objektes sind
-angemessen zu berücksichtigen.
+<sup>1</sup> Die Steuer nach dem Aufwand wird nach den jährlichen, in der Bemessungsperiode entstandenen Lebenshaltungskosten der Steuerpflichtigen und der von ihnen unterhaltenen, in der Schweiz lebenden Personen ermittelt. Vorbehältlich eines nach § 14 Abs. 3 StG höheren Steuerbetrages berechnet sich die Steuer mindestens auf
 
-§ 21
-Wertpapiere und Forderungen
-1
-Bei der Bewertung von Wertpapieren mit regelmässiger Kursnotierung
-ist auf den durchschnittlichen Kurswert im letzten Monat der Steuerperiode
-oder dem Ende der Steuerpflicht abzustellen.
-2
-Bei der Bewertung bestrittener oder nachweisbar unsicherer Rechte und
-Forderungen ist dem Grad der Verlustwahrscheinlichkeit Rechnung zu tragen.
-§ 22
-Vermögensbemessung bei Aufwandbesteuerung
-Das steuerbare Vermögen entspricht in der Regel mindestens dem bei der
-Einkommenssteuer zugrunde gelegten und mit 5 Prozent kapitalisierten Aufwand gemäss § 14 Abs. 3 StG.
-2. Abschnitt
-Juristische Personen
-§ 23
-Anerkennung als juristische Person
-1
-Juristische Personen, deren Gründung oder Bestand offensichtlich ausschliesslich der Steuerumgehung oder Steuerverschiebung dient, haben keinen Anspruch auf steuerrechtliche Anerkennung. Ihre Einkünfte und Vermögenswerte werden den Berechtigten zugerechnet.
-2
-Familienstiftungen werden nur unter der Voraussetzung von Art. 335
-ZGB steuerlich anerkannt. Der Stifter muss auf alle Rechte am Stiftungsvermögen einschliesslich Nutzung desselben verzichten.
-§ 24
-Steuererleichterungen
-1
-Steuererleichterungen können in erster Linie bei der Neugründung von
-Unternehmen oder beim Zuzug aus dem Ausland gewährt werden.
-2
-Auf ein Gesuch kann nicht eingetreten werden,
-a) wenn eine Besteuerung als Holding- oder Verwaltungsgesellschaft erfolgt;
-b) wenn einem Unternehmen bereits andernorts Steuererleichterungen gewährt wurden. Vorbehalten bleiben Ausnahmefälle.
-8
+- a) dem Fünffachen des Mietzinses oder des Mietwertes der eigenen Wohnung bei eigener Haushaltsführung;
+- b) dem Doppelten des Pensionspreises für Unterkunft und Verpflegung in den übrigen Fällen.
 
-632.11
-3
-Steuererleichterungen können bei besonderen Voraussetzungen gewährt
-werden wie insbesondere
-a) Schaffung einer massgeblichen Zahl von Arbeitsplätzen oder Lehrstellen;
-b) Förderung einer nachhaltigen Entwicklung des Lebens- und Wirtschaftsraumes Kanton Zug;
-c) Förderung von innovativer Wirtschaftstätigkeit.
-4
-Die Ermässigung wird als prozentuale Reduktion der Gewinn- und Kapitalsteuern gewährt.
-5
-Steuererleichterungen können mit Bedingungen und Auflagen verbunden werden.
-6
-Steuererleichterungen können widerrufen werden, insbesondere bei
-Wegfall der Voraussetzungen. Die nicht bezogenen Steuern können bei
-Widerruf ganz oder teilweise nachgefordert werden.
+<sup>2</sup> Bei der Berechnung der nach § 14 Abs. 3 StG massgebenden Steuer können die Kosten für den privaten Liegenschaftsunterhalt und gewöhnliche Vermögensverwaltungskosten für Vermögen mit hieraus fliessenden steuerbaren Einkünften in Abzug gebracht werden. Andere Abzüge und Sozialabzüge sind nicht zulässig.
 
-§ 25
-Verdeckte Gewinnausschüttung
-1
-Die Beurteilung als verdeckte Gewinnausschüttung setzt voraus, dass
-die oder der Begünstigte oder eine dieser oder diesem nahestehende Person
-eine enge Beziehung insbesondere in Form einer Beteiligung am Unternehmen hat.
-2
-Als verdeckte Gewinnausschüttungen gelten namentlich:
-a) Kapital-, Miet- und Pachtzinsen, soweit sie von den landesüblichen Ansätzen abweichen;
-b) der Verzicht auf die übliche Gegenleistung bei Gewährung von Darlehen
-oder anderen Leistungen;
-c) übersetzte Entschädigungen für Arbeitsleistungen, Reise-, Verpflegungsund Repräsentationsspesen sowie nicht verrechnete Privatanteile für
-Autokosten usw.;
-d) vom Unternehmen ausgerichtete übersetzte Ruhegehälter.
-§ 26 …1)
-§ 27
-Rückstellungen
-1
-Rückstellungen zu Lasten der Erfolgsrechnung sind zulässig für:
-a) im Geschäftsjahr bestehende Verpflichtungen, deren Höhe noch unbestimmt ist;
-1)
+<sup>3</sup> Werden Einkünfte aus einem Staat nur dann von dessen Steuern entlastet, wenn der Kanton diese Einkünfte allein oder mit andern Einkünften zum Satz des Gesamteinkommens besteuert, so muss die steuerpflichtige Person zusätzlich zu den in § 14 Abs. 3 StG bezeichneten Einkünften alle aufgrund des betreffenden Doppelbesteuerungsabkommens der Schweiz zugewiesenen Einkommensbestandteile aus dem Quellenstaat unter Progressionsvorbehalt versteuern. Abziehbar sind nur die in Abs. 2 aufgeführten Kosten.
 
-Aufgehoben durch Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
+###### § 5 Kapitalgewinne aus selbstständiger Erwerbstätigkeit
 
-9
-2. A. – 1. 1. 2010 – 9
+<sup>1</sup> Bei kaufmännischer Buchführung gilt als Kapitalgewinn der den Einkommenssteuerwert übersteigende Betrag.
 
-632.11
-b) Verlustrisiken, die mit Aktiven des Umlaufvermögens, insbesondere mit
-Waren und Debitoren, verbunden sind;
-c) andere unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen.
-2
-Bisherige Rückstellungen werden dem steuerbaren Gewinn zugerechnet, soweit sie nicht mehr begründet sind.
-§ 28
-Verdecktes Eigenkapital
-1
-In der Regel wird bei Immobiliengesellschaften mindestens ein Fünftel
-und bei den übrigen Kapitalgesellschaften und Genossenschaften mindestens ein Siebtel des Steuerbuchwertes der Gesamtaktiven als Eigenkapital
-besteuert.
-2
-Für Gesellschaften und Genossenschaften, die vorwiegend sozialen
-Wohnungsbau mit Hilfe öffentlicher Mittel betreiben, darf das steuerbare
-Eigenkapital auf einen Zehntel beschränkt werden.
+<sup>2</sup> Liegen keine kaufmännisch geführten Bücher vor, wird der Kapitalgewinn aus der Differenz zwischen Gestehungskosten und Erlös ermittelt. Die steuerlich berücksichtigten Abschreibungen werden von den Gestehungskosten in Abzug gebracht.
 
-3. Abschnitt
-Quellensteuer
-§ 29
-Nebenerwerb
-Als Nebenerwerb gilt eine Tätigkeit, bei der
-a) die wöchentliche Arbeitszeit in der Regel weniger als 15 Stunden beträgt
-oder monatlich 60 Stunden nicht übersteigt und
-b) das Bruttoeinkommen weniger als Fr. 2000.– monatlich beträgt.
-§ 30
-Besondere Berufsauslagen
-Die kantonale Steuerverwaltung trägt bei Personen, welche im Kanton
-einer zeitlich befristeten Erwerbstätigkeit nachgehen, den besonderen Berufsauslagen durch entsprechende Abzüge Rechnung.
-§ 31
-Wechsel der Veranlagungsart
-Wenn ein Einkommen im Laufe derselben Steuerperiode zunächst der
-Quellensteuer und dann der ordentlichen Besteuerung oder umgekehrt unterliegt, erfolgt der Übergang von der einen zur anderen Besteuerungsart ent10
+###### § 6 Eigenmietwert – Allgemein
 
-632.11
-sprechend den bundesrechtlichen Vorschriften. Bereits bezahlte Quellenoder ordentliche Steuern werden zinslos angerechnet.
-§ 32
-Steuerbezug
-1
-Die an der Quelle erhobene Steuer ist im Zeitpunkt der Fälligkeit oder
-Verrechnung der steuerbaren Leistung geschuldet.
-2
-Der Steuerbetrag ist in der Regel innert 30 Tagen nach Fälligkeit von der
-Schuldnerin oder dem Schuldner der steuerbaren Leistung der Steuerverwaltung zu überweisen.
-3
-Für verspätet entrichtete Steuern werden Verzugszinsen belastet bzw. bei
-zuviel bezahlten Steuern Vergütungszinsen geleistet.
-4
-Im Übrigen gelten die allgemeinen Regeln des Steuerbezugs.
+<sup>1</sup> Der Eigenmietwert ist unter Berücksichtigung der Förderung von Eigentumsbildung und Selbstvorsorge auf mindestens 60 Prozent des Marktmietwertes festzulegen.
 
-4. Abschnitt
-Inventar
-§ 33
-Aufsicht über die Inventaraufnahme
-Die kantonale Steuerverwaltung beaufsichtigt die Durchführung der Inventaraufnahme durch die zuständige Gemeinde. Sie kann zu diesem Zweck
-Weisungen erlassen.
-5. Abschnitt
-Steuerbezug
-§ 34
-Allgemeine Fälligkeiten und Zahlungsfrist
-1
-Die Jahressteuern der natürlichen Personen werden am 30. November
-des Bemessungs- und Steuerjahres fällig.
-2
-Die Jahressteuern der juristischen Personen werden für Gesellschaften
-a) mit Geschäftsjahresende ab Juli bis Dezember am 1. März und
-b) mit Geschäftsjahresende ab Januar bis Juni am 1. September des auf das
-Bemessungs- und Steuerjahr folgenden Jahres fällig.
-3
-Die übrigen Steuern wie insbesondere Erbschafts- und Schenkungssteuern, Nachsteuern, Sondersteuern auf Liquidationsgewinnen, Kapitalabfindungen usw. sowie Bussen, Gebühren und Verfahrenskosten werden mit der
-Rechnungsstellung fällig.
-11
-2. A. – 1. 1. 2010 – 9
+<sup>2</sup> Der Marktmietwert entspricht einer Verzinsung des Verkehrswertes von 5 Prozent, soweit nicht unter Berücksichtigung besonderer Verhältnisse, von Vergleichsobjekten oder einer aktuellen Schätzung der Liegenschaftsschätzungskommission eine Anpassung vorzunehmen ist.
 
-632.11
-Die Zahlungsfrist beträgt 30 Tage.
-Nach dem allgemeinen Fälligkeitstermin zugestellte nachträgliche Steuerrechnungen sind innert 30 Tagen nach Rechnungsstellung zu bezahlen.
-4
-5
+###### § 7 Eigenmietwert – Unternutzung
 
-§ 35
-Sofortige Fälligkeit und Zahlungspflicht
-Die ganze Steuerforderung wird mit dem Tod fällig. In den folgenden Fällen wird sie fällig und ist sofort zahlbar:
-a) am Tage, an dem die Steuerpflicht infolge dauernden Wegzuges ins Ausland endet;
-b) mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im Handelsregister;
-c) im Zeitpunkt, wo eine steuerpflichtige Person mit Wohnsitz oder Sitz im
-Ausland ihren Geschäftsbetrieb, ihre Beteiligung an einem Geschäftsbetrieb, ihre Betriebsstätte oder ihren Grundbesitz aufgibt oder grundpfandgesicherte Guthaben zurückbezahlt erhält;
-d) bei Konkurseröffnung über die steuerpflichtige Person.
-§ 36
-Skonto
-1
-Natürliche Personen, die bis zum 31. Juli des laufenden Steuerjahres
-die ganze provisorische Jahressteuer bezahlen, erhalten einen Skonto von 2
-Prozent.
-2
-Die Finanzdirektion kann den Skonto bei wesentlich geänderten Verhältnissen auf maximal 3 Prozent erhöhen.
-3
-Juristische Personen haben keinen Anspruch auf einen Skonto.
-§ 37
-Vergütungszins
-1
-Irrtümlich oder aufgrund einer provisorischen, definitiven oder angefochtenen Veranlagung zu viel bezahlte Steuern werden im Ausmass des zu
-viel bezahlten Betrages vom Tage der Einzahlung an verzinst.
-2
-Sofern kein Anspruch auf den Skonto (§ 38) oder ein Anspruch auf Verzinsung gemäss Abs. 1 besteht, werden im Steuerjahr geleistete Zahlungen
-oder zur Verrechnung stehende Guthaben der steuerpflichtigen Person verzinst.
-3
-Unterbleibt gemäss Abs. 2 auf Begehren der steuerpflichtigen Person die
-Rückerstattung eines Steuerguthabens und ist an die Steuer des Folgejahres
-anzurechnen, wird dieses Steuerguthaben höchstens im Ausmass des Betrages der Jahressteuer verzinst.
-12
+<sup>1</sup> Bei einer am Wohnsitz selbstbewohnten Liegenschaft oder einem Teil davon wird der Marktmietwert infolge dauernder Unternutzung reduziert. Voraussetzung ist einerseits ein offensichtliches Missverhältnis zwischen Wohnungsgrösse und der die Wohnung nutzenden Personen sowie anderseits das Bestehen einer effektiven Unternutzung.
 
-632.11
-§ 38
-Ausgleichszins
-Ausgleichszinsen auf dem nachzuzahlenden Steuerrechnungsbetrag werden
-a) bei natürlichen Personen nach Ablauf eines Jahres und
-b) bei juristischen Personen nach Ablauf eines halben Jahres
-nach Eintritt der allgemeinen Fälligkeit der Steuer für das betreffende
-Steuerjahr berechnet.
-§ 39
-Zinslose Steuerrückerstattung, Verrechnung
-1
-Nicht verlangte Steuern werden ohne Zins zurückerstattet.
-2
-Steuerguthaben der steuerpflichtigen Person können mit nicht bezahlten,
-fälligen Steuerforderungen verrechnet werden.
+<sup>2</sup> Der Anspruch auf Reduktion des Marktmietwertes setzt kumulativ voraus:
 
-6. Abschnitt
-Gebühren
-§ 40
-Fristerstreckungen, Auskünfte
-1
-Fristerstreckungen zur Einreichung einer Steuererklärung sind im Jahr
-der Pflicht zur Einreichung gebührenfrei. Für weitergehende Fristverlängerungen wird eine Bearbeitungsgebühr bis zu 50 Franken verlangt.
-2
-Für Auskünfte wird eine Gebühr bis zu 100 Franken erhoben.
-§ 41
-Nichteinhalten der Zahlungsfristen
-Für eingeschriebene Mahnungen wegen Nichteinhaltens der Zahlungsfristen, für die Einleitung einer Betreibung, die Sicherstellung sowie das Begehren
-um Rechtsöffnung wird eine Bearbeitungsgebühr bis zu 100 Franken verlangt.
+- a) Mindestgrösse der Wohnung: 5 Zimmer;
+- b) Verzicht auf jegliche Nutzung der entsprechenden Zimmer (auch nicht als Lagerräume);
+- c) Verminderung der bisherigen Wohnbedürfnisse.
 
-7. Abschnitt
-Grundstückgewinnsteuer
-§ 42
-Überführung vom Privatvermögen ins Geschäftsvermögen
-Bei unüberbauten Grundstücken, welche innert einer Frist von in der Regel drei Jahren parzelliert, überbaut und ganz oder in Teilen verkauft werden,
-sind bei der durch die Überführung ins Geschäftsvermögen vorzunehmenden
-Besteuerung die Investitionen für die Steuersatzberechnung als Anlagekosten
-mitzuberücksichtigen.
-13
-2. A. – 1. 1. 2010 – 9
+<sup>3</sup> In der Regel wird kein Unternutzungsabzug gewährt, wenn die Liegenschaftsrechnung (steuerbarer Eigenmietwert abzüglich Schuldzinsen und Unterhalt) ein negatives Ergebnis ergibt.
 
-632.11
-8. Abschnitt
-Übrige Bestimmungen
-§ 43
-Einkommen und Vermögen sowie Gewinn und Kapital
-Bei der Berechnung des steuerpflichtigen Einkommens oder Gewinns
-wird auf das nächste Hundert und beim Vermögen oder Kapital auf das nächste Tausend abgerundet.
-§ 44
-Zustellung ohne Unterschrift
-Aufforderungen und Mahnungen zur Einreichung einer Steuererklärung
-sowie Veranlagungen, Steuerrechnungen und Zahlungsaufforderungen können durch Formular erfolgen und bedürfen keiner Unterschrift.
+<sup>4</sup> Die Unterhaltspauschale bemisst sich nach dem infolge Unternutzung reduzierten Eigenmietwert.
 
-9. Abschnitt
-Vollzug von Bundesgesetzgebung
-A. Direkte Bundessteuer
-§ 45
-Zuständigkeit
-1
-Die kantonale Steuerverwaltung vollzieht als Kantonale Verwaltung für
-die direkte Bundessteuer das Bundesgesetz über die direkte Bundessteuer
-(DBG) vom 14. Dezember 19901), soweit diese Verordnung nicht etwas anderes bestimmt.
-2
-Soweit das Verfahren nicht bundesrechtlich geregelt ist, gelten sinngemäss die Bestimmungen des Steuergesetzes.
-§ 46
-Zeitliche Bemessung, Steuerbezug
-1
-Die Veranlagung der direkten Bundessteuer erfolgt nach dem kantonalen
-System der Gegenwartsbemessung.
-2
-Der Steuerbezug erfolgt jährlich.
+###### § 8 Unterhaltsbeiträge als Kapitalleistung
 
-1)
+<sup>1</sup> Unterhaltsbeiträge in Form von Kapitalleistungen sind einerseits bei der Empfängerin oder beim Empfänger steuerfrei und können anderseits von der zur Leistung verpflichteten Person nicht in Abzug gebracht werden.
 
-SR 642.11
+###### § 9 Steuerfreie Einkünfte
 
-14
+<sup>1</sup> Als steuerfreie Einkünfte gelten auch Renten der Militärversicherung, die vor dem 1. Januar 1994 zu laufen begannen oder fällig wurden.
 
-632.11
-§ 47
-Kantonale Steuerrekurskommission
-1
-Das kantonale Verwaltungsgericht übt die Funktion als Steuerrekurskommission aus. Es ist einzige Beschwerdeinstanz.
-2
-Die Kosten des Verfahrens vor der Steuerrekurskommission werden
-nach den für die kantonalen Steuern massgebenden Bestimmungen festgesetzt.
-§ 47bis 1)
-Beschwerde gegen Erlassentscheide
-1
-Gegen den Entscheid der Kantonalen Verwaltung für die direkte Bundessteuer über ein Erlassgesuch kann die steuerpflichtige Person sinngemäss
-nach den Bestimmungen von Art. 140 DBG Beschwerde beim kantonalen
-Verwaltungsgericht erheben.
-2
-Mit der Beschwerde können die unrichtige oder ungenügende Feststellung des Sachverhalts und Rechtsverletzungen gerügt werden. Die
-Beschwerde hat keine aufschiebende Wirkung.
-§ 48
-Inventaraufnahme und Aufsicht
-1
-Die Inventaraufnahme sowie eine allenfalls notwendige Siegelung erfolgen durch die zuständige Gemeinde.
-2
-Die Kantonale Verwaltung für die direkte Bundessteuer übt die unmittelbare Aufsicht über die Inventarisation aus und sorgt für eine gleichmässige Durchführung in allen Gemeinden.
+###### § 10 Berufsauslagen
 
-B. Verrechnungssteuer
-§ 49
-Zuständigkeit
-Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton
-obliegenden Aufgaben das Bundesgesetz über die Verrechnungssteuer vom
-13. Oktober 19652) und trifft die entsprechenden Entscheide.
+<sup>1</sup> Die Steuerverwaltung legt für die Berufsauslagen, insbesondere von Unselbstständigerwerbenden, Pauschalansätze fest. Der Nachweis höherer Kosten ist vorbehalten.
 
-1)
-2)
+###### § 11 \* …
 
-Fassung gemäss Änderung vom 9. Dez. 2008 (GS 29, 1029); in Kraft am 1. Jan. 2009.
-SR 642.21
+###### § 12 Rückstellungen
 
-15
-2. A. – 1. 1. 2010 – 9
+<sup>1</sup> Rückstellungen zu Lasten der Erfolgsrechnung sind zulässig für:
 
-632.11
-§ 50
-Verfahren
-1
-Das Entscheid- und Rechtsmittelverfahren richtet sich nach den Art. 52
-bis 56 des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober
-19651).
-2
-Das kantonale Verwaltungsgericht übt die Funktion als Steuerrekurskommission aus. Es ist einzige Beschwerdeinstanz.
-§ 51
-Rückerstattung
-1
-Der Antrag auf Rückerstattung der Verrechnungssteuer ist zusammen
-mit der Steuererklärung einzureichen.
-2
-Die Verrechnungssteuer wird in der Regel mit den vom Kanton und den
-Gemeinden zu erhebenden Einkommens- und Vermögenssteuern verrechnet.
-In Ausnahmefällen kann eine Rückerstattung in bar erfolgen.
+- a) im Geschäftsjahr bestehende Verpflichtungen, deren Höhe noch unbestimmt ist;
+- b) Verlustrisiken, die mit Aktiven des Umlaufvermögens, insbesondere mit Waren und Debitoren, verbunden sind;
+- c) andere unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen.
 
-C. Pauschale Steueranrechnung
-§ 52
-Zuständigkeit
-Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben die Verordnung über die pauschale Steueranrechnung
-vom 22. August 19672) und trifft die entsprechenden Entscheide.
-§ 53
-Verfahren
-Das Entscheid- und Rechtsmittelverfahren richtet sich nach § 50 dieser
-Verordnung.
-§ 54
-Anrechnung
-1
-Der Antrag auf Anrechnung ist zusammen mit der Steuererklärung einzureichen.
-2
-Der Betrag der pauschalen Steueranrechnung wird mit den Steuern des
-Bundes, des Kantons und der Gemeinden verrechnet oder den Begünstigten
-ausbezahlt.
-1)
-2)
+<sup>2</sup> Bisherige Rückstellungen werden dem steuerbaren Einkommen zugerechnet, soweit sie nicht mehr begründet sind.
 
-SR 642.21
-SR 672.201
+###### § 13 Liegenschaftsunterhalt
 
-16
+<sup>1</sup> Als Kosten für den Unterhalt gelten insbesondere:
 
-632.11
-§ 55
-Belastung von Kanton und Gemeinden
-Der dem Bund gemäss Art. 20 der Bundesverordnung nicht zu belastende
-Teil der Beträge der pauschalen Steueranrechnung wird vom Kanton und den
-steuerberechtigten Gemeinden anteilsmässig entsprechend dem effektiven
-Steuerertrag aus der Veranlagung der anspruchsberechtigten Person getragen.
+- a) Unterhaltskosten: Reparatur- und Ersatzkosten ohne Schaffung eines Mehrwertes sowie Einlagen in den Reparatur- und Erneuerungsfonds (Art. 712 ZGB);
+- b) Betriebskosten: Periodische und allgemein erhobene Gebühren für die Entsorgung; Kosten für die Erschliessung (insbesondere Strassenbeleuchtung, -unterhalt und -reinigung); Hauswart- und Verwaltungskosten durch Dritte; Kosten für Gemeinschaftsanlagen usw.;
+- c) Versicherungsprämien (Feuer-, Elementar-, Wasserschaden-, Glas- und Haftpflichtversicherungen).
 
-10. Abschnitt
-Schlussbestimmungen
-§ 56 …1)
-§ 57
-Wechsel der zeitlichen Bemessung bei der direkten Bundessteuer
-Der Abzug der ausserordentlichen Aufwendungen erfolgt für die direkte
-Bundessteuer nach dem für die Kantons- und Gemeindesteuern massgebenden Revisionsverfahren (Art. 218 Abs. 4 Bst. a DBG).
-§ 58
-Inkrafttreten und Aufhebung bisherigen Rechts
-1
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft. Die
-§§ 49 –51 bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes.
-2
-Rückwirkend auf den 1. Januar 2001 werden folgende Erlasse aufgehoben:
-1. Vollziehungsverordnung zum Gesetz über die Kantons- und Gemeindesteuern vom 18. Juni 19792);
-2. Verordnung über die Erhebung einer Quellensteuer vom 4. Januar 19953);
-3. Verordnung über den Einschluss von Arbeitgebern in Personalvorsorgestiftungen vom 30. Dezember 19804);
-4. Reglement für die Beamten der kantonalen Steuerverwaltung vom 18. Juli
-19455);
-5. Regierungsratsbeschluss über die Erhebung der Kirchensteuer von Personen in gemischter Ehe vom 10. Dezember 19556);
-Aufgehoben durch Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
-GS 21, 257
-GS 25, 15
-4)
-GS 21, 575
-5)
-GS 15, 285
-6)
-GS 17, 293
-1)
-2)
-3)
+<sup>2</sup> Bei Fremdvermietung sind alle an Dritte bezahlten Gewinnungskosten abzugsfähig, soweit sie nicht wertvermehrenden Charakter haben. Vorbehalten bleibt die Regelung des Schuldzinsenabzuges gemäss § 30 Abs. 1 Bst. a StG.
 
-17
-2. A. – 1. 1. 2010 – 9
+<sup>3</sup> Nicht abziehbar sind grundsätzlich:
 
-632.11
-6. Regierungsratsbeschluss betreffend Entschädigung der Gemeinden bei
-Nachlass-Inventaraufnahmen für die direkte Bundessteuer vom 13. Juni
-19951);
-7. Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 4. Januar 19952);
-8. Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer
-vom 30. Dezember 19663);
-9. Vollziehungsverordnung zum Bundesratsbeschluss über die pauschale
-Steueranrechnung vom 11. Dezember 19674).
+- a) \* …
+- b) einmalige Beiträge des Grundeigentümers wie Erschliessungsbeiträge und Anschlussgebühren an Ver- und Entsorgungsanlagen;
+- c) Kosten einer Heizanlage oder zentralen Warmwasseraufbereitungsanlage (insbesondere Energiekosten) sowie Gebühren für den Wasserverbrauch mit Ausnahme derjenigen, welche der Grundeigentümer für vermietete Objekte selbst übernimmt.
+
+<sup>4</sup> Anstelle der tatsächlichen Kosten können von der Finanzdirektion festgelegte Pauschalsätze in Abzug gebracht werden.
+
+<sup>5</sup> Bei Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden, können nur die tatsächlichen Kosten abgezogen werden.
+
+###### § 14 Schuldzinsen
+
+<sup>1</sup> Zinsen für das im Betrieb angelegte eigene Kapital sind nicht abzugsfähig. Zum eigenen Kapital zählen auch Guthaben des andern Eheteils, der eingetragenen Partnerin oder des eingetragenen Partners und der gemeinsam mit dem Steuerpflichtigen veranlagten minderjährigen Kinder. \*
+
+<sup>2</sup> Baurechtszinsen für die private Eigennutzung des Baurechtsgrundstückes können nicht abgezogen werden.
+
+###### § 15 \* Abzug bei Erwerbstätigkeit beider Eheteile oder beider eingetragenen Partnerinnen oder Partner \*
+
+<sup>1</sup> Als Erwerbseinkommen gelten die steuerbaren Einkünfte aus unselbständiger oder selbständiger Erwerbstätigkeit abzüglich der Aufwendungen nach den §§ 25 –28 StG und der allgemeinen Abzüge nach § 30 Bst. d – f StG.
+
+<sup>2</sup> Ersatzeinkünfte wie insbesondere Taggelder der Erwerbsersatzordnung oder von Versicherungen sind dem Erwerbseinkommen gleichgestellt.
+
+###### § 16 Krankheits- und Unfallkosten; behinderungsbedingte Kosten \*
+
+<sup>1</sup> Als Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten gelten insbesondere Aufwendungen für entsprechende medizinische, pflegerische und therapeutische Massnahmen sowie die Anschaffung und der Unterhalt von Hilfsmitteln; ebenfalls abzugsfähig sind behinderungsbedingte Mehrkosten des persönlichen Lebensbereichs. \*
+
+<sup>2</sup> Die Steuerverwaltung legt in besonderen Fällen Pauschalabzüge fest. Der Nachweis höherer Kosten ist vorbehalten.
+
+<sup>3</sup> Im Ausmass von Leistungen Dritter zur Verminderung von Krankheits- und Unfallkosten sowie von behinderungsbedingten Kosten besteht kein Anspruch auf Abzug. \*
+
+<sup>4</sup> Kosten für den Aufenthalt in Heil-, Kur- und Pflegeanstalten sind nur im Ausmass der Mehrkosten gegenüber dem normalen Lebensunterhalt abziehbar. Als Grundlage für die Kürzung dienen die Richtwerte für den Anspruch auf Ergänzungsleistungen der AHV/IV. \*
+
+###### § 17 Abzug von Spesen bei Tätigkeit für gemeinnützige Organisationen
+
+<sup>1</sup> Spesen, welche die steuerpflichtige Person im Rahmen ihrer Tätigkeit für eine steuerbefreite gemeinnützige Organisation aufwendet, ohne dass diese zurückerstattet werden, sind den abzugsfähigen Zuwendungen an gemeinnützige Organisationen gleichgestellt.
+
+###### § 18 Sozialabzüge
+
+<sup>1</sup> Bei unverheirateten Eltern mit gemeinsamem Haushalt hat derjenige Elternteil Anspruch auf den grossen persönlichen Abzug, den Kinderabzug und den Eheleutetarif, der die grösseren finanziellen Beiträge und den bedeutenderen Teil der Obhut oder Betreuung leistet. Im Zweifelsfall steht der Anspruch der Mutter zu. \*
+
+<sup>2</sup> Bei unverheirateten Eltern ohne gemeinsamen Haushalt hat bei alternierender Obhut derjenige Elternteil Anspruch auf den grossen persönlichen Abzug, den Kinderabzug und den Eheleutetarif, der Unterhaltsbeiträge für die Kinder erhält. Werden keine Unterhaltsbeiträge bezahlt, hat der Elternteil mit dem bedeutenderen Anteil an der tatsächlichen Betreuung des Kindes Anspruch auf den grossen persönlichen Abzug, den Kinderabzug und den Eheleutetarif. \*
+
+<sup>3</sup> Der andere Elternteil unterliegt dem Ledigentarif; er kann den Unterstützungsabzug geltend machen und hat Anspruch auf den kleinen persönlichen Abzug. \*
+
+###### § 18<sup>bis</sup> \* Liquidationsgewinne \*
+
+<sup>1</sup> Wird die selbständige Erwerbstätigkeit nach dem vollendeten 55. Altersjahr oder wegen Unfähigkeit zur Weiterführung infolge Invalidität definitiv aufgegeben, so ist die Summe der in den letzten zwei Geschäftsjahren realisierten stillen Reserven getrennt vom übrigen Einkommen zu besteuern. Einkaufsbeiträge gemäss § 30 Bst. d StG sind abziehbar. Werden keine solchen Einkäufe vorgenommen, so wird die Steuer auf dem Betrag der realisierten stillen Reserven, für den die steuerpflichtige Person die Zulässigkeit eines Einkaufs gemäss § 30 Bst. d StG nachweist, zum Tarif für Kapitalleistungen aus Vorsorge nach § 37 StG berechnet; allfällige Kapitalleistungen aus Vorsorge, die in der gleichen Steuerperiode anfallen, werden mit diesem fiktiven Einkauf zusammengerechnet und gesamthaft besteuert. Für die Bestimmung des auf den Restbetrag der realisierten stillen Reserven anwendbaren Satzes ist ein Fünftel dieses Restbetrages massgebend. \*
+
+<sup>2</sup> Abs. 1 gilt auch für den überlebenden Eheteil, die anderen Erbenden und die Vermächtnisnehmenden, sofern sie das übernommene Unternehmen nicht fortführen; die steuerliche Abrechnung erfolgt spätestens fünf Kalenderjahre nach Ablauf des Todesjahres der Erblasserin oder des Erblassers. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
+
+## 1.3. Vermögenssteuer
+
+###### § 19 Hausrat und persönliche Gebrauchsgegenstände
+
+<sup>1</sup> Hausrat und persönliche Gebrauchsgegenstände dienen dem allgemeinen persönlichen Bedarf des täglichen Gebrauchs.
+
+<sup>2</sup> Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen insbesondere motorisierte Verkehrsmittel, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das gemeinhin Übliche deutlich übersteigt, oder die ein erhebliches Wertzuwachspotenzial enthalten.
+
+###### § 20 Grundstücke
+
+<sup>1</sup> Bei der Bestimmung des Verkehrswertes von Grundstücken sind die besonderen Verhältnisse der betreffenden Gegend und der Ertragswert angemessen zu berücksichtigen.
+
+<sup>2</sup> Als Ertragswert gilt in der Regel der mit 6 bis 8 Prozent kapitalisierte Bruttoertrag der Liegenschaft. Alter und baulicher Zustand des Objektes sind angemessen zu berücksichtigen.
+
+###### § 21 Wertpapiere und Forderungen
+
+<sup>1</sup> Bei der Bewertung von Wertpapieren mit regelmässiger Kursnotierung ist auf den durchschnittlichen Kurswert im letzten Monat der Steuerperiode oder dem Ende der Steuerpflicht abzustellen.
+
+<sup>2</sup> Bei der Bewertung bestrittener oder nachweisbar unsicherer Rechte und Forderungen ist dem Grad der Verlustwahrscheinlichkeit Rechnung zu tragen.
+
+###### § 22 Vermögensbemessung bei Aufwandbesteuerung
+
+<sup>1</sup> Das steuerbare Vermögen entspricht in der Regel mindestens dem bei der Einkommenssteuer zugrunde gelegten und mit 5 Prozent kapitalisierten Aufwand gemäss § 14 Abs. 3 StG.
+
+# 2. Juristische Personen
+
+###### § 23 Anerkennung als juristische Person
+
+<sup>1</sup> Juristische Personen, deren Gründung oder Bestand offensichtlich ausschliesslich der Steuerumgehung oder Steuerverschiebung dient, haben keinen Anspruch auf steuerrechtliche Anerkennung. Ihre Einkünfte und Vermögenswerte werden den Berechtigten zugerechnet.
+
+<sup>2</sup> Familienstiftungen werden nur unter der Voraussetzung von Art. 335 ZGB steuerlich anerkannt. Der Stifter muss auf alle Rechte am Stiftungsvermögen einschliesslich Nutzung desselben verzichten.
+
+###### § 24 Steuererleichterungen
+
+<sup>1</sup> Steuererleichterungen können in erster Linie bei der Neugründung von Unternehmen oder beim Zuzug aus dem Ausland gewährt werden.
+
+<sup>2</sup> Auf ein Gesuch kann nicht eingetreten werden,
+
+- a) wenn eine Besteuerung als Holding- oder Verwaltungsgesellschaft erfolgt;
+- b) wenn einem Unternehmen bereits andernorts Steuererleichterungen gewährt wurden. Vorbehalten bleiben Ausnahmefälle.
+
+<sup>3</sup> Steuererleichterungen können bei besonderen Voraussetzungen gewährt werden wie insbesondere
+
+- a) Schaffung einer massgeblichen Zahl von Arbeitsplätzen oder Lehrstellen;
+- b) Förderung einer nachhaltigen Entwicklung des Lebens- und Wirtschaftsraumes Kanton Zug;
+- c) Förderung von innovativer Wirtschaftstätigkeit.
+
+<sup>4</sup> Die Ermässigung wird als prozentuale Reduktion der Gewinn- und Kapitalsteuern gewährt.
+
+<sup>5</sup> Steuererleichterungen können mit Bedingungen und Auflagen verbunden werden.
+
+<sup>6</sup> Steuererleichterungen können widerrufen werden, insbesondere bei Wegfall der Voraussetzungen. Die nicht bezogenen Steuern können bei Widerruf ganz oder teilweise nachgefordert werden.
+
+###### § 25 Verdeckte Gewinnausschüttung
+
+<sup>1</sup> Die Beurteilung als verdeckte Gewinnausschüttung setzt voraus, dass die oder der Begünstigte oder eine dieser oder diesem nahestehende Person eine enge Beziehung insbesondere in Form einer Beteiligung am Unternehmen hat.
+
+<sup>2</sup> Als verdeckte Gewinnausschüttungen gelten namentlich:
+
+- a) Kapital-, Miet- und Pachtzinsen, soweit sie von den landesüblichen Ansätzen abweichen;
+- b) der Verzicht auf die übliche Gegenleistung bei Gewährung von Darlehen oder anderen Leistungen;
+- c) übersetzte Entschädigungen für Arbeitsleistungen, Reise-, Verpflegungs- und Repräsentationsspesen sowie nicht verrechnete Privatanteile für Autokosten usw.;
+- d) vom Unternehmen ausgerichtete übersetzte Ruhegehälter.
+
+###### § 26 \* …
+
+###### § 27 Rückstellungen
+
+<sup>1</sup> Rückstellungen zu Lasten der Erfolgsrechnung sind zulässig für:
+
+- a) im Geschäftsjahr bestehende Verpflichtungen, deren Höhe noch unbestimmt ist;
+- b) Verlustrisiken, die mit Aktiven des Umlaufvermögens, insbesondere mit Waren und Debitoren, verbunden sind;
+- c) andere unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen.
+
+<sup>2</sup> Bisherige Rückstellungen werden dem steuerbaren Gewinn zugerechnet, soweit sie nicht mehr begründet sind.
+
+###### § 28 Verdecktes Eigenkapital
+
+<sup>1</sup> In der Regel wird bei Immobiliengesellschaften mindestens ein Fünftel und bei den übrigen Kapitalgesellschaften und Genossenschaften mindestens ein Siebtel des Steuerbuchwertes der Gesamtaktiven als Eigenkapital besteuert.
+
+<sup>2</sup> Für Gesellschaften und Genossenschaften, die vorwiegend sozialen Wohnungsbau mit Hilfe öffentlicher Mittel betreiben, darf das steuerbare Eigenkapital auf einen Zehntel beschränkt werden.
+
+# 3. Quellensteuer
+
+###### § 29 Nebenerwerb
+
+<sup>1</sup> Als Nebenerwerb gilt eine Tätigkeit, bei der
+
+- a) die wöchentliche Arbeitszeit in der Regel weniger als 15 Stunden beträgt oder monatlich 60 Stunden nicht übersteigt und
+- b) das Bruttoeinkommen weniger als Fr. 2000.– monatlich beträgt.
+
+###### § 30 Besondere Berufsauslagen
+
+<sup>1</sup> Die kantonale Steuerverwaltung trägt bei Personen, welche im Kanton einer zeitlich befristeten Erwerbstätigkeit nachgehen, den besonderen Berufsauslagen durch entsprechende Abzüge Rechnung.
+
+###### § 31 Wechsel der Veranlagungsart
+
+<sup>1</sup> Wenn ein Einkommen im Laufe derselben Steuerperiode zunächst der Quellensteuer und dann der ordentlichen Besteuerung oder umgekehrt unterliegt, erfolgt der Übergang von der einen zur anderen Besteuerungsart entsprechend den bundesrechtlichen Vorschriften. Bereits bezahlte Quellen- oder ordentliche Steuern werden zinslos angerechnet.
+
+###### § 32 Steuerbezug
+
+<sup>1</sup> Die an der Quelle erhobene Steuer ist im Zeitpunkt der Fälligkeit oder Verrechnung der steuerbaren Leistung geschuldet.
+
+<sup>2</sup> Der Steuerbetrag ist in der Regel innert 30 Tagen nach Fälligkeit von der Schuldnerin oder dem Schuldner der steuerbaren Leistung der Steuerverwaltung zu überweisen.
+
+<sup>3</sup> Für verspätet entrichtete Steuern werden Verzugszinsen belastet bzw. bei zuviel bezahlten Steuern Vergütungszinsen geleistet.
+
+<sup>4</sup> Im Übrigen gelten die allgemeinen Regeln des Steuerbezugs.
+
+# 4. Inventar
+
+###### § 33 Aufsicht über die Inventaraufnahme
+
+<sup>1</sup> Die kantonale Steuerverwaltung beaufsichtigt die Durchführung der Inventaraufnahme durch die zuständige Gemeinde. Sie kann zu diesem Zweck Weisungen erlassen.
+
+# 5. Steuerbezug
+
+###### § 34 Allgemeine Fälligkeiten und Zahlungsfrist
+
+<sup>1</sup> Die Jahressteuern der natürlichen Personen werden am 30. November des Bemessungs- und Steuerjahres fällig.
+
+<sup>2</sup> Die Jahressteuern der juristischen Personen werden für Gesellschaften
+
+- a) mit Geschäftsjahresende ab Juli bis Dezember am 1. März und
+- b) mit Geschäftsjahresende ab Januar bis Juni am 1. September des auf das Bemessungs- und Steuerjahr folgenden Jahres fällig.
+
+<sup>3</sup> Die übrigen Steuern wie insbesondere Erbschafts- und Schenkungssteuern, Nachsteuern, Sondersteuern auf Liquidationsgewinnen, Kapitalabfindungen usw. sowie Bussen, Gebühren und Verfahrenskosten werden mit der Rechnungsstellung fällig.
+
+<sup>4</sup> Die Zahlungsfrist beträgt 30 Tage.
+
+<sup>5</sup> Nach dem allgemeinen Fälligkeitstermin zugestellte nachträgliche Steuerrechnungen sind innert 30 Tagen nach Rechnungsstellung zu bezahlen.
+
+###### § 35 Sofortige Fälligkeit und Zahlungspflicht
+
+<sup>1</sup> Die ganze Steuerforderung wird mit dem Tod fällig. In den folgenden Fällen wird sie fällig und ist sofort zahlbar:
+
+- a) am Tage, an dem die Steuerpflicht infolge dauernden Wegzuges ins Ausland endet;
+- b) mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im Handelsregister;
+- c) im Zeitpunkt, wo eine steuerpflichtige Person mit Wohnsitz oder Sitz im Ausland ihren Geschäftsbetrieb, ihre Beteiligung an einem Geschäftsbetrieb, ihre Betriebsstätte oder ihren Grundbesitz aufgibt oder grundpfandgesicherte Guthaben zurückbezahlt erhält;
+- d) bei Konkurseröffnung über die steuerpflichtige Person.
+
+###### § 36 Skonto
+
+<sup>1</sup> Natürliche Personen, die bis zum 31. Juli des laufenden Steuerjahres die ganze provisorische Jahressteuer bezahlen, erhalten einen Skonto von 2 Prozent.
+
+<sup>2</sup> Die Finanzdirektion kann den Skonto bei wesentlich geänderten Verhältnissen auf maximal 3 Prozent erhöhen.
+
+<sup>3</sup> Juristische Personen haben keinen Anspruch auf einen Skonto.
+
+###### § 37 Vergütungszins
+
+<sup>1</sup> Irrtümlich oder aufgrund einer provisorischen, definitiven oder angefochtenen Veranlagung zu viel bezahlte Steuern werden im Ausmass des zuviel bezahlten Betrages vom Tage der Einzahlung an verzinst.
+
+<sup>2</sup> Sofern kein Anspruch auf den Skonto (§ 38) oder ein Anspruch auf Verzinsung gemäss Abs. 1 besteht, werden im Steuerjahr geleistete Zahlungen oder zur Verrechnung stehende Guthaben der steuerpflichtigen Person verzinst.
+
+<sup>3</sup> Unterbleibt gemäss Abs. 2 auf Begehren der steuerpflichtigen Person die Rückerstattung eines Steuerguthabens und ist an die Steuer des Folgejahres anzurechnen, wird dieses Steuerguthaben höchstens im Ausmass des Betrages der Jahressteuer verzinst.
+
+###### § 38 Ausgleichszins
+
+<sup>1</sup> Ausgleichszinsen auf dem nachzuzahlenden Steuerrechnungsbetrag werden
+
+- a) bei natürlichen Personen nach Ablauf eines Jahres und
+- b) bei juristischen Personen nach Ablauf eines halben Jahres
+
+nach Eintritt der allgemeinen Fälligkeit der Steuer für das betreffende Steuerjahr berechnet.
+
+###### § 39 Zinslose Steuerrückerstattung, Verrechnung
+
+<sup>1</sup> Nicht verlangte Steuern werden ohne Zins zurückerstattet.
+
+<sup>2</sup> Steuerguthaben der steuerpflichtigen Person können mit nicht bezahlten, fälligen Steuerforderungen verrechnet werden.
+
+# 6. Gebühren
+
+###### § 40 Fristerstreckungen, Auskünfte
+
+<sup>1</sup> Fristerstreckungen zur Einreichung einer Steuererklärung sind im Jahr der Pflicht zur Einreichung gebührenfrei. Für weitergehende Fristverlängerungen wird eine Bearbeitungsgebühr bis zu 50 Franken verlangt.
+
+<sup>2</sup> Für Auskünfte wird eine Gebühr bis zu 100 Franken erhoben.
+
+###### § 41 Nichteinhalten der Zahlungsfristen
+
+<sup>1</sup> Für eingeschriebene Mahnungen wegen Nichteinhaltens der Zahlungsfristen, für die Einleitung einer Betreibung, die Sicherstellung sowie das Begehren um Rechtsöffnung wird eine Bearbeitungsgebühr bis zu 100 Franken verlangt.
+
+# 7. Grundstückgewinnsteuer
+
+###### § 42 Überführung vom Privatvermögen ins Geschäftsvermögen
+
+<sup>1</sup> Bei unüberbauten Grundstücken, welche innert einer Frist von in der Regel drei Jahren parzelliert, überbaut und ganz oder in Teilen verkauft werden, sind bei der durch die Überführung ins Geschäftsvermögen vorzunehmenden Besteuerung die Investitionen für die Steuersatzberechnung als Anlagekosten mitzuberücksichtigen.
+
+# 8. Übrige Bestimmungen
+
+###### § 43 Einkommen und Vermögen sowie Gewinn und Kapital
+
+<sup>1</sup> Bei der Berechnung des steuerpflichtigen Einkommens oder Gewinns wird auf das nächste Hundert und beim Vermögen oder Kapital auf das nächste Tausend abgerundet.
+
+###### § 44 Zustellung ohne Unterschrift
+
+<sup>1</sup> Aufforderungen und Mahnungen zur Einreichung einer Steuererklärung sowie Veranlagungen, Steuerrechnungen und Zahlungsaufforderungen können durch Formular erfolgen und bedürfen keiner Unterschrift.
+
+# 9. Vollzug von Bundesgesetzgebung
+
+## 9.1. Direkte Bundessteuer
+
+###### § 45 Zuständigkeit
+
+<sup>1</sup> Die kantonale Steuerverwaltung vollzieht als Kantonale Verwaltung für die direkte Bundessteuer das Bundesgesetz über die direkte Bundessteuer (DBG) vom 14. Dezember 1990[^2], soweit diese Verordnung nicht etwas anderes bestimmt.
+
+<sup>2</sup> Soweit das Verfahren nicht bundesrechtlich geregelt ist, gelten sinngemäss die Bestimmungen des Steuergesetzes.
+
+###### § 46 Zeitliche Bemessung, Steuerbezug
+
+<sup>1</sup> Die Veranlagung der direkten Bundessteuer erfolgt nach dem kantonalen System der Gegenwartsbemessung.
+
+<sup>2</sup> Der Steuerbezug erfolgt jährlich.
+
+###### § 47 Kantonale Steuerrekurskommission
+
+<sup>1</sup> Das kantonale Verwaltungsgericht übt die Funktion als Steuerrekurskommission aus. Es ist einzige Beschwerdeinstanz.
+
+<sup>2</sup> Die Kosten des Verfahrens vor der Steuerrekurskommission werden nach den für die kantonalen Steuern massgebenden Bestimmungen festgesetzt.
+
+###### § 47<sup>bis</sup> \* Beschwerde gegen Erlassentscheide
+
+<sup>1</sup> Gegen den Entscheid der Kantonalen Verwaltung für die direkte Bundessteuer über ein Erlassgesuch kann die steuerpflichtige Person sinngemäss nach den Bestimmungen von Art. 140 DBG Beschwerde beim kantonalen Verwaltungsgericht erheben.
+
+<sup>2</sup> Mit der Beschwerde können die unrichtige oder ungenügende Feststellung des Sachverhalts und Rechtsverletzungen gerügt werden. Die Beschwerde hat keine aufschiebende Wirkung.
+
+###### § 48 Inventaraufnahme und Aufsicht
+
+<sup>1</sup> Die Inventaraufnahme sowie eine allenfalls notwendige Siegelung erfolgen durch die zuständige Gemeinde.
+
+<sup>2</sup> Die Kantonale Verwaltung für die direkte Bundessteuer übt die unmittelbare Aufsicht über die Inventarisation aus und sorgt für eine gleichmässige Durchführung in allen Gemeinden.
+
+## 9.2. Verrechnungssteuer
+
+###### § 49 Zuständigkeit
+
+<sup>1</sup> Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben das Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965[^3] und trifft die entsprechenden Entscheide.
+
+###### § 50 Verfahren
+
+<sup>1</sup> Das Entscheid- und Rechtsmittelverfahren richtet sich nach den Art. 52 bis 56 des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965[^4].
+
+<sup>2</sup> Das kantonale Verwaltungsgericht übt die Funktion als Steuerrekurskommission aus. Es ist einzige Beschwerdeinstanz.
+
+###### § 51 Rückerstattung
+
+<sup>1</sup> Der Antrag auf Rückerstattung der Verrechnungssteuer ist zusammen mit der Steuererklärung einzureichen.
+
+<sup>2</sup> Die Verrechnungssteuer wird in der Regel mit den vom Kanton und den Gemeinden zu erhebenden Einkommens- und Vermögenssteuern verrechnet. In Ausnahmefällen kann eine Rückerstattung in bar erfolgen.
+
+## 9.3. Pauschale Steueranrechnung
+
+###### § 52 Zuständigkeit
+
+<sup>1</sup> Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben die Verordnung über die pauschale Steueranrechnung vom 22. August 1967[^5] und trifft die entsprechenden Entscheide.
+
+###### § 53 Verfahren
+
+<sup>1</sup> Das Entscheid- und Rechtsmittelverfahren richtet sich nach § 50 dieser Verordnung.
+
+###### § 54 Anrechnung
+
+<sup>1</sup> Der Antrag auf Anrechnung ist zusammen mit der Steuererklärung einzureichen.
+
+<sup>2</sup> Der Betrag der pauschalen Steueranrechnung wird mit den Steuern des Bundes, des Kantons und der Gemeinden verrechnet oder den Begünstigten ausbezahlt.
+
+###### § 55 Belastung von Kanton und Gemeinden
+
+<sup>1</sup> Der dem Bund gemäss Art. 20 der Bundesverordnung nicht zu belastende Teil der Beträge der pauschalen Steueranrechnung wird vom Kanton und den steuerberechtigten Gemeinden anteilsmässig entsprechend dem effektiven Steuerertrag aus der Veranlagung der anspruchsberechtigten Person getragen.
+
+# 10. Schlussbestimmungen
+
+###### § 56 \* Milderung wirtschaftliche Doppelbelastung
+
+<sup>1</sup> § 35 Abs. 4 und § 44 Abs. 2<sup>bis</sup> StG finden bis zum Inkrafttreten der sie ändernden Bestimmungen im Steuergesetz weiterhin Anwendung.
+
+###### § 57 Wechsel der zeitlichen Bemessung bei der direkten Bundessteuer
+
+<sup>1</sup> Der Abzug der ausserordentlichen Aufwendungen erfolgt für die direkte Bundessteuer nach dem für die Kantons- und Gemeindesteuern massgebenden Revisionsverfahren (Art. 218 Abs. 4 Bst. a DBG).
+
+###### § 58 Inkrafttreten und Aufhebung bisherigen Rechts
+
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft. Die §§ 49–51 bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes.
+
+<sup>2</sup> Rückwirkend auf den 1. Januar 2001 werden folgende Erlasse aufgehoben:
+
+- 1. Vollziehungsverordnung zum Gesetz über die Kantons- und Gemeindesteuern vom 18. Juni 1979[^6];
+- 2. Verordnung über die Erhebung einer Quellensteuer vom 4. Januar 1995[^7];
+- 3. Verordnung über den Einschluss von Arbeitgebern in Personalvorsorgestiftungen vom 30. Dezember 1980[^8];
+- 4. Reglement für die Beamten der kantonalen Steuerverwaltung vom 18. Juli 1945[^9];
+- 5. Regierungsratsbeschluss über die Erhebung der Kirchensteuer von Personen in gemischter Ehe vom 10. Dezember 1955[^10];
+- 6. Regierungsratsbeschluss betreffend Entschädigung der Gemeinden bei Nachlass-Inventaraufnahmen für die direkte Bundessteuer vom 13. Juni 1995[^11];
+- 7. Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 4. Januar 1995[^12];
+- 8. Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 30. Dezember 1966[^13];
+- 9. Vollziehungsverordnung zum Bundesratsbeschluss über die pauschale Steueranrechnung vom 11. Dezember 1967[^14].
+
 §§ 49–51 vom Bund genehmigt am 9. März 2001.
 
-GS 25, 115
-GS 25, 1
-3)
-GS 19, 271
-4)
-GS 19, 403
-1)
-2)
+GS 27, 1
 
-18
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.01.2001 | 01.01.2001 | Erlass | Erstfassung | GS 27, 1 |
+| 28.11.2006 | 01.01.2007 | § 2 | aufgehoben | GS 28, 869 |
+| 28.11.2006 | 01.01.2007 | § 11 | aufgehoben | GS 28, 869 |
+| 28.11.2006 | 01.01.2007 | § 15 | totalrevidiert | GS 28, 869 |
+| 28.11.2006 | 01.01.2007 | § 16 | Titel geändert | GS 28, 869 |
+| 28.11.2006 | 01.01.2007 | § 16 Abs. 1 | geändert | GS 28, 869 |
+| 28.11.2006 | 01.01.2007 | § 16 Abs. 3 | geändert | GS 28, 869 |
+| 28.11.2006 | 01.01.2007 | § 16 Abs. 4 | geändert | GS 28, 869 |
+| 28.11.2006 | 01.01.2007 | § 18 Abs. 1 | geändert | GS 28, 869 |
+| 28.11.2006 | 01.01.2007 | § 18 Abs. 2 | geändert | GS 28, 869 |
+| 28.11.2006 | 01.01.2007 | § 18 Abs. 3 | eingefügt | GS 28, 869 |
+| 28.11.2006 | 01.01.2007 | § 26 | aufgehoben | GS 28, 869 |
+| 28.11.2006 | 01.01.2007 | § 56 | aufgehoben | GS 28, 869 |
+| 02.10.2007 | 01.01.2008 | § 14 Abs. 1 | geändert | GS 29, 349 |
+| 02.10.2007 | 01.01.2008 | § 15 | Titel geändert | GS 29, 349 |
+| 06.11.2007 | 01.01.2008 | § 18<sup>bis</sup> | eingefügt | GS 29, 399 |
+| 09.12.2008 | 01.01.2009 | § 47<sup>bis</sup> | eingefügt | GS 29, 1029 |
+| 01.12.2009 | 01.01.2010 | § 13 Abs. 3, a) | aufgehoben | GS 30, 341 |
+| 07.12.2010 | 01.01.2011 | § 18<sup>bis</sup> | Titel geändert | GS 30, 791 |
+| 07.12.2010 | 01.01.2011 | § 18<sup>bis</sup> Abs. 1 | geändert | GS 30, 791 |
+| 07.12.2010 | 01.01.2011 | § 18<sup>bis</sup> Abs. 2 | geändert | GS 30, 791 |
+| 07.12.2010 | 01.01.2011 | § 18<sup>bis</sup> Abs. 3 | aufgehoben | GS 30, 791 |
+| 07.12.2010 | 01.01.2011 | § 18<sup>bis</sup> Abs. 4 | aufgehoben | GS 30, 791 |
+| 07.12.2010 | 01.01.2011 | § 56 | wieder in Kraft | GS 30, 791 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.01.2001 | 01.01.2001 | Erstfassung | GS 27, 1 |
+| § 2 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
+| § 11 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
+| § 13 Abs. 3, a) | 01.12.2009 | 01.01.2010 | aufgehoben | GS 30, 341 |
+| § 14 Abs. 1 | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
+| § 15 | 28.11.2006 | 01.01.2007 | totalrevidiert | GS 28, 869 |
+| § 15 | 02.10.2007 | 01.01.2008 | Titel geändert | GS 29, 349 |
+| § 16 | 28.11.2006 | 01.01.2007 | Titel geändert | GS 28, 869 |
+| § 16 Abs. 1 | 28.11.2006 | 01.01.2007 | geändert | GS 28, 869 |
+| § 16 Abs. 3 | 28.11.2006 | 01.01.2007 | geändert | GS 28, 869 |
+| § 16 Abs. 4 | 28.11.2006 | 01.01.2007 | geändert | GS 28, 869 |
+| § 18 Abs. 1 | 28.11.2006 | 01.01.2007 | geändert | GS 28, 869 |
+| § 18 Abs. 2 | 28.11.2006 | 01.01.2007 | geändert | GS 28, 869 |
+| § 18 Abs. 3 | 28.11.2006 | 01.01.2007 | eingefügt | GS 28, 869 |
+| § 18<sup>bis</sup> | 06.11.2007 | 01.01.2008 | eingefügt | GS 29, 399 |
+| § 18<sup>bis</sup> | 07.12.2010 | 01.01.2011 | Titel geändert | GS 30, 791 |
+| § 18<sup>bis</sup> Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | GS 30, 791 |
+| § 18<sup>bis</sup> Abs. 2 | 07.12.2010 | 01.01.2011 | geändert | GS 30, 791 |
+| § 18<sup>bis</sup> Abs. 3 | 07.12.2010 | 01.01.2011 | aufgehoben | GS 30, 791 |
+| § 18<sup>bis</sup> Abs. 4 | 07.12.2010 | 01.01.2011 | aufgehoben | GS 30, 791 |
+| § 26 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
+| § 47<sup>bis</sup> | 09.12.2008 | 01.01.2009 | eingefügt | GS 29, 1029 |
+| § 56 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
+| § 56 | 07.12.2010 | 01.01.2011 | wieder in Kraft | GS 30, 791 |
+
+[^1]: BGS 632.1
+[^2]: SR 642.11
+[^3]: SR 642.21
+[^4]: SR 642.21
+[^5]: SR 672.201
+[^6]: GS 21, 257
+[^7]: GS 25, 15
+[^8]: GS 21, 575
+[^9]: GS 15, 285
+[^10]: GS 17, 293
+[^11]: GS 25, 115
+[^12]: GS 25, 1
+[^13]: GS 19, 271
+[^14]: GS 19, 403
