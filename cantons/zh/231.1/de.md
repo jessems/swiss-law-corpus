@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/231.1-065.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/231.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,9 +20,9 @@ gestützt auf § 32 des EG zum ZGB vom 2. April 1911[^2],
 
 beschliesst:
 
-# A. Zivilstandskreise
+# A. Zivilstandskreise und Sonderzivilstandsamt[^3]
 
-###### § 1 Festlegung
+###### § 1 Festlegung der Zivilstandskreise
 
 <sup>1</sup> Der Regierungsrat legt nach Anhörung der Gemeinden die Zivilstandskreise fest.
 
@@ -31,19 +31,34 @@ beschliesst:
 - a. den Sitz und die Bezeichnung des Zivilstandskreises,
 - b. wem die Rechte und Pflichten zukommen, die nach Gesetz der Gemeinde oder einem Gemeindeorgan zukommen.
 
-<sup>3</sup> Zuständig für den Vertragsabschluss sind die Gemeinderäte. Die Vereinbarungen unterliegen der Genehmigung durch die kantonale Aufsichtsbehörde.
+<sup>3</sup> Zuständig für den Vertragsabschluss sind die Gemeinderäte. Die Vereinbarungen bedürfen der Genehmigung durch das Gemeindeamt.[^3]
+
+###### § 1a[^4] Sonderzivilstandsamt
+
+Der Kanton führt ein Sonderzivilstandsamt. Es wird vom Gemeindeamt geführt. Es hat Sitz in Zürich.
 
 # B. Geschäftsbetrieb
 
 ###### § 2[^3] Amtsräume
 
-Die Gemeinde stellt dem Zivilstandsamt mindestens ein würdiges Lokal zur Vornahme der Trauungen und zur Beurkundung von eingetragenen Partnerschaften sowie zweckdienliche Räumlichkeiten für die übrigen zivilstandsamtlichen Tätigkeiten zur Verfügung.
+<sup>1</sup> Die Sitzgemeinde des Zivilstandsamtes sorgt für zweckdienliche Räumlichkeiten zur Ausübung der zivilstandsamtlichen Tätigkeiten.
+
+<sup>2</sup> Die Sitzgemeinde des Zivilstandsamtes stellt für Trauungen und für die Beurkundung von eingetragenen Partnerschaften unentgeltlich mindestens ein Lokal zur Verfügung. Daneben kann sie weitere Lokale festlegen und deren Benützung gegen Entgelt vorsehen.
+
+<sup>3</sup> Lokale für Trauungen und für die Beurkundung von eingetragenen Partnerschaften sind
+
+- a. dem Anlass würdig,
+- b. für alle Paare zu den gleichen Bedingungen benutzbar,
+- c. dem Publikum kostenfrei zugänglich,
+- d. für Personen mit Behinderung geeignet.
+
+<sup>4</sup> Die Sitzgemeinde des Zivilstandsamtes meldet dem Gemeindeamt die Lokale für Trauungen und für die Beurkundung von eingetragenen Partnerschaften vor ihrer Benützung.
 
 ###### § 3[^3] Öffnungszeiten
 
-<sup>1</sup> Das Zivilstandsamt legt im Einvernehmen mit dem Gemeinderat die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest, während denen Ehepaare getraut und Partnerschaften beurkundet werden. Das Zivilstandsamt macht die Zeiten bekannt.
+<sup>1</sup> Das Zivilstandsamt legt im Einvernehmen mit dem Gemeinderat die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest, während denen Ehepaare getraut und eingetragene Partnerschaften beurkundet werden. Das Zivilstandsamt macht die Zeiten bekannt.
 
-<sup>2</sup> An Sonn- und allgemeinen Feiertagen sowie an lokalen Feiertagen der Sitzgemeinde des Zivilstandsamtes werden keine Trauungen oder Beurkundungen von Partnerschaften vorgenommen. Davon ausgenommen sind Nottrauungen nach Art. 62 Abs. 3 der eidgenössischen Zivilstandsverordnung (ZStV)[^4] und Notbeurkundungen nach Art. 75a Abs. 3 ZStV[^4].
+<sup>2</sup> An Sonn- und allgemeinen Feiertagen sowie an lokalen Feiertagen der Sitzgemeinde des Zivilstandsamtes werden keine Trauungen oder Beurkundungen von eingetragenen Partnerschaften vorgenommen. Davon ausgenommen sind Nottrauungen nach Art. 62 Abs. 3 der eidgenössischen Zivilstandsverordnung 28. April 2004 (ZStV)[^5] und Notbeurkundungen nach Art. 75 a Abs. 3 ZStV[^5].
 
 ###### § 4 Zivilstandsformulare
 
@@ -51,19 +66,19 @@ Die Gemeinde stellt dem Zivilstandsamt mindestens ein würdiges Lokal zur Vornah
 
 <sup>2</sup> Formulare zur Anzeige zivilstandsrechtlicher Vorgänge werden den Anzeigepflichtigen vom zuständigen Zivilstandsamt unentgeltlich zur Verfügung gestellt.
 
-###### § 5 Datensicherung
+###### § 5[^3] Datensicherung
 
-Die Gemeinde sorgt für eine sichere Aufbewahrung der Register, Belege und elektronischen Datenträger.
+Die Gemeinde sorgt für eine sichere Aufbewahrung der Register, Belege, Mikrofilme und elektronischen Datenträger.
 
-###### § 5a[^5] Sprachlich vermittelnde Personen
+###### § 5a[^6] Sprachlich vermittelnde Personen
 
-Für den Beizug von sprachlich vermittelnden Personen gemäss Art. 3 Abs. 2 ZStV[^4] gilt die Dolmetscherverordnung vom 26./ 27. November 2003[^6].
+Für den Beizug von sprachlich vermittelnden Personen gemäss Art. 3 Abs. 2 ZStV[^5] gilt die Dolmetscherverordnung vom 26./ 27. November 2003[^7].
 
 # C. Personal
 
 ###### § 6 Urkundspersonen ohne Fachausweis
 
-Personen, die den eidgenössischen Fachausweis erst nach ihrer Ernennung zur Zivilstandsbeamtin oder zum Zivilstandsbeamten erwerben werden (Art. 4 Abs. 4 ZStV[^4])[^3], erhalten die Berechtigung zum elektronischen Abschliessen einer Beurkundung gemäss Art. 28 ZStV[^4]
+Personen, die den eidgenössischen Fachausweis erst nach ihrer Ernennung zur Zivilstandsbeamtin oder zum Zivilstandsbeamten erwerben werden (Art. 4 Abs. 4 ZStV[^5])[^8], erhalten die Berechtigung zum elektronischen Abschliessen einer Beurkundung gemäss Art. 28 ZStV[^5]
 
 nur, wenn sie mindestens drei Monate auf einem Zivilstandsamt tätig gewesen sind. Die Leiterin oder der Leiter des Zivilstandsamtes kann die Frist auf sechs Monate verlängern.
 
@@ -71,11 +86,11 @@ nur, wenn sie mindestens drei Monate auf einem Zivilstandsamt tätig gewesen sin
 
 <sup>1</sup> Mit Zustimmung des Gemeinderates eines andern Zivilstandskreises kann eine Zivilstandsbeamtin oder ein Zivilstandsbeamter dieses Amtes als Stellvertretung ernannt werden.
 
-<sup>2</sup> Sind die Zivilstandsbeamtinnen und Zivilstandsbeamten eines Zivilstandsamtes wie auch deren Stellvertretung aus zwingenden Gründen während längerer Zeit verhindert, so bezeichnet die kantonale Aufsichtsbehörde nach Anhörung des Gemeinderates eine ausserordentliche Stellvertretung.
+<sup>2</sup> Sind die Zivilstandsbeamtinnen und Zivilstandsbeamten eines Zivilstandsamtes wie auch deren Stellvertretung aus zwingenden Gründen während längerer Zeit verhindert, so bezeichnet das Gemeindeamt[^3] nach Anhörung des Gemeinderates eine ausserordentliche Stellvertretung.
 
 ###### § 8 Meldung
 
-Wechsel in der Person einer Zivilstandsbeamtin oder eines Zivilstandsbeamten, der Stellvertretung oder einer Sachbearbeiterin oder eines Sachbearbeiters des Zivilstandsamtes sind umgehend der kantonalen Aufsichtsbehörde zu melden.
+Wechsel in der Person einer Zivilstandsbeamtin oder eines Zivilstandsbeamten, der Stellvertretung oder einer Sachbearbeiterin oder eines Sachbearbeiters des Zivilstandsamtes sind umgehend dem Gemeindeamt[^3] zu melden.
 
 ###### § 9 Administratives Personal
 
@@ -83,7 +98,7 @@ Die Gemeinde stellt das für die Amtsführung erforderliche Personal zur Verfüg
 
 ###### § 10 Aus- und Weiterbildung
 
-Die kantonale Aufsichtsbehörde kann Aus- und Weiterbildungskurse für obligatorisch erklären.
+Das Gemeindeamt[^3] kann Aus- und Weiterbildungskurse für obligatorisch erklären.
 
 # D. Aufsichtsbehörden
 
@@ -91,20 +106,29 @@ Die kantonale Aufsichtsbehörde kann Aus- und Weiterbildungskurse für obligator
 
 <sup>1</sup> Der Gemeinderat ist Aufsichts- und Beschwerdeinstanz, soweit die Organisation des Zivilstandsamtes in Frage steht.
 
-<sup>2</sup> Er beurteilt ausserdem Übertretungen gemäss Art. 91 ZStV[^4].
+<sup>2</sup> . . .[^9]
 
-###### § 12 Kantonale Aufsichtsbehörde
+###### § 12[^3] Kantonale Aufsichtsbehörden – a. Gemeindeamt
 
-<sup>1</sup> Kantonale Aufsichtsbehörde ist das Gemeindeamt des Kantons Zürich.
+<sup>1</sup> Kantonale Aufsichtsbehörde ist das Gemeindeamt.
 
-<sup>2</sup> Der kantonalen Aufsichtsbehörde kommen die im Bundesrecht erwähnten sowie insbesondere folgende Aufgaben zu:
+<sup>2</sup> Dem Gemeindeamt kommen die im Bundesrecht der kantonalen Aufsichtsbehörde übertragenen und folgende weitere Aufgaben zu:
 
 - a. Inspektion der Zivilstandsämter,
 - b. fachliche Unterstützung der Zivilstandsämter,
 - c. Benutzerverwaltung für Infostar und Vergabe der Benutzerrechte,
 - d. periodische Prüfung der Vorkehrungen der Gemeinden zur Datensicherung,
-- e. Behandlung von Beschwerden gemäss Art. 90 Abs. 1 ZStV[^4], unter Vorbehalt der Zuständigkeit des Gemeinderates,
-- f. Mitteilungen gemäss Art. 1 Abs. 5 ZStV[^4].
+- e. Mitteilungen gemäss Art. 1 Abs. 4 ZStV[^5] und Art. 1a Abs. 2 ZStV[^5].
+
+<sup>3</sup> Das Gemeindeamt entscheidet in eigenem Namen.
+
+<sup>4</sup> § 12 a bleibt vorbehalten.
+
+###### § 12a[^4] b. Direktion der Justiz und des Innern
+
+<sup>1</sup> Gegenüber dem Sonderzivilstandsamt ist die Direktion der Justiz und des Innern (Direktion) kantonale Aufsichtsbehörde.
+
+<sup>2</sup> Die Direktion ist Beschwerdeinstanz gemäss Art. 90 Abs. 1 ZStV[^5].
 
 # E. Finanzierung
 
@@ -124,46 +148,50 @@ Die kantonale Aufsichtsbehörde kann Aus- und Weiterbildungskurse für obligator
 - 2. das Zivilstandsamt am zürcherischen Heimatort einer der beteiligten Personen,
 - 3. das Zivilstandsamt am Sitz der Behörde, die erstinstanzlich entschieden hat.
 
-<sup>2</sup> Verwaltungsverfügungen des Bundes gemäss Art. 22 Abs. 2 ZStV[^4] und ausländische Entscheidungen oder Urkunden gemäss Art. 23 Abs. 1 ZStV[^4] werden vom Zivilstandsamt am Heimatort einer der beteiligten Personen beurkundet.
+<sup>2</sup> . . .[^9]
 
-###### § 14a[^7] b. Bei Bürgerrechtsentlassungen
+###### § 14a[^4] b. Besondere Zuständigkeiten
 
-Wird eine Person nur aus dem Gemeindebürgerrecht oder dem Kantonsbürgerrecht entlassen, ist das Zivilstandsamt am Sitz der Entlassungsbehörde für die Beurkundung zuständig.
+<sup>1</sup> Das Sonderzivilstandsamt beurkundet:
 
-###### § 15 c. Mitteilung
+- a. Adoptionen und deren Aufhebung,
+- b. Entlassungen aus dem Schweizer Bürgerrecht,
+- c. Geschlechtsänderungen,
+- d. Namensänderungen,
+- e. testamentarische Anerkennungen von Kindern,
+- f. Verschollenerklärungen und deren Aufhebung.
 
-<sup>1</sup> Gerichte, Verwaltungsbehörden und weitere Organe teilen ihre Entscheidungen dem gemäss § 14 zuständigen Zivilstandsamt mit.
+<sup>2</sup> Das Zivilstandsamt am Heimatort einer der beteiligten Personen beurkundet Verwaltungsverfügungen des Bundes gemäss Art. 22 Abs. 2 ZStV[^5] und ausländische Entscheide oder Urkunden gemäss Art. 23 Abs. 1 ZStV[^5]. Vorbehalten bleibt die Zuständigkeit gemäss Abs. 1.
 
-<sup>2</sup> Der kantonalen Aufsichtsbehörde werden mitgeteilt:
+<sup>3</sup> Das Zivilstandsamt am Sitz der Entlassungsbehörde beurkundet Entlassungen aus dem Gemeindebürgerrecht oder dem Kantonsbürgerrecht.
 
-- a. Urteile über Geschlechtsänderung,
-- b. Urteile über die Eintragung, Berichtigung und Löschung von Personendaten,
-- c. Adoptionsverfügungen und Aufhebungen von Adoptionen,
-- d. testamentarische Anerkennungen von Kindern.
+###### § 15[^3] c. Mitteilung
 
-###### § 16 Mitwirkung der kantonalen Aufsichtsbehörde
+<sup>1</sup> Gerichte, Verwaltungsbehörden und weitere Organe teilen ihre Entscheidungen dem gemäss §§ 14 und 14 a zuständigen Zivilstandsamt mit.
 
-<sup>1</sup> Besteht bei der Beurkundung des Personenstandes, in einem Eheschliessungsverfahren oder in einem Verfahren zur Eintragung einer Partnerschaft ein Bezug zum Ausland, werden die Akten der kantonalen Aufsichtsbehörde zur Prüfung unterbreitet.[^3]
+<sup>2</sup> Gerichte teilen dem Gemeindeamt Urteile über die Eintragung, Berichtigung und Löschung von Personendaten mit.
 
-<sup>2</sup> Die kantonale Aufsichtsbehörde prüft insbesondere
+###### § 16[^3] Mitwirkung der kantonalen Aufsichtsbehörde
 
-- a. die Frage der Namensführung, wenn ausländisches Recht auf den Namen anwendbar ist oder sein könnte,
-- b. die vorgelegten Urkunden, wenn der das Kind anerkennende Vater oder das Kind nicht Schweizer Bürger ist,
-- c. [^3] die Akten des Vorbereitungsverfahrens, wenn die Braut, der Bräutigam, eine einzutragende Partnerin oder ein einzutragender Partner das Schweizer Bürgerrecht nicht besitzt.
+<sup>1</sup> Ist eine ausländische Person nach Art. 15 a Abs. 2 ZStV[^5] in das Personenstandsregister aufzunehmen, sind die Akten dem Gemeindeamt zur Prüfung zu unterbreiten.
 
-<sup>3</sup> Die kantonale Aufsichtsbehörde kann ein Zivilstandsamt von der Vorlegungspflicht ganz oder teilweise befreien.
+<sup>2</sup> Das Gemeindeamt kann von der Vorlegungspflicht ganz oder teilweise befreien.
 
-###### § 17 Findelkinder
+###### § 17[^3] Findelkinder
 
 <sup>1</sup> Wer ein ausgesetztes Kind unbekannter oder unsicherer Herkunft findet, macht der Polizei des Fundortes sofort Anzeige.
 
-<sup>2</sup> Diese benachrichtigt umgehend den Gemeinderat des Fundortes und Letzterer die Vormundschaftsbehörde.
+<sup>2</sup> Diese benachrichtigt umgehend das Zivilstandsamt und den Gemeinderat des Fundortes und Letzterer die Vormundschaftsbehörde.
 
 <sup>3</sup> Der Gemeinderat gibt dem Kind Familien- und Vorname, bestimmt dessen Geburtstermin und erteilt ihm das Gemeindebürgerrecht.
 
+<sup>4</sup> Der Beschluss des Gemeinderates ist dem Zivilstandsamt des Fundortes mitzuteilen.
+
 ###### § 18 Meldung von Todesfällen
 
-Die Gemeinden bezeichnen eine Amtsstelle, bei der Todesfälle von Personen gemeldet werden können, die an ihrem Wohnort verstorben sind (Bestattungsamt).
+<sup>1</sup> Die Gemeinden bezeichnen eine Amtsstelle, bei der Todesfälle von Personen gemeldet werden können, die an ihrem Wohnort verstorben sind (Bestattungsamt).
+
+<sup>2</sup> Das Bestattungsamt stellt die von der meldepflichtigen Person unterschriebene Meldung unverzüglich und im Original dem zuständigen Zivilstandsamt zu.[^4]
 
 ###### § 19 Todesbescheinigung
 
@@ -177,11 +205,17 @@ Die Gemeinden bezeichnen eine Amtsstelle, bei der Todesfälle von Personen gemel
 
 <sup>2</sup> Kann der Ort des Todeseintrittes nicht festgestellt werden, erstattet sie die Anzeige dem Zivilstandsamt des Kreises, in dem die Leiche gefunden wurde.
 
-# G. Schlussbestimmungen
+# G. Rechtsschutz[^4]
 
-###### § 21 Anpassung des Anhangs
+###### § 20a[^4] Anfechtung von Beschwerdeentscheiden
 
-Die Direktion der Justiz und des Innern lässt die Angaben des Anhangs zu dieser Verordnung nachführen, wenn die zu einem Zivilstandskreis zusammengefassten Gemeinden den Namen oder den Sitz des Zivilstandskreises ändern.
+Beschwerdeentscheide der kantonalen Aufsichtsbehörde (§ 12 a Abs. 2) gemäss Art. 90 Abs. 2 ZStV[^5] können mit Beschwerde beim Verwaltungsgericht angefochten werden.
+
+# H. Schlussbestimmungen[^3]
+
+###### § 21[^3] Anpassung des Anhangs
+
+Die Direktion lässt die Angaben des Anhangs zu dieser Verordnung nachführen, wenn die zu einem Zivilstandskreis zusammengefassten Gemeinden den Namen oder den Sitz des Zivilstandskreises ändern.
 
 ###### § 22 Aufhebung bisherigen Rechts
 
@@ -191,22 +225,29 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 
 <sup>1</sup> Neben der vom Bundesrat vorgeschriebenen ereignisbezogenen Rückerfassung erfolgt eine systematische Rückerfassung und Überführung von Personendaten in die zentrale Datenbank Infostar.
 
-<sup>2</sup> Die systematische Rückerfassung ist abzuschliessen[^8]
-
-- a. bis 31. Dezember 2008, soweit sie sich auf die seit dem 1. Januar 1988 neu angelegten Familienregisterblätter bezieht,
-- b. bis 31. Dezember 2012 für alle lebenden Personen.
+<sup>2</sup> Die systematische Rückerfassung ist bis 31. Dezember 2012 für alle lebenden Personen abzuschliessen.[^3]
 
 <sup>3</sup> In erster Priorität werden Personendaten aufgrund eines zivilstandsamtlichen Ereignisses oder aufgrund eines Rückerfassungsauftrages aus einem anderen Zivilstandskreis in das neue System übertragen.
 
-<sup>4</sup> Die Zivilstandsämter erstatten jährlich Bericht an die kantonale Aufsichtsbehörde über den Stand der Rückerfassung in ihrem Zivilstandskreis.
+<sup>4</sup> Die Zivilstandsämter erstatten jährlich Bericht an das Gemeindeamt über den Stand der Rückerfassung in ihrem Zivilstandskreis.[^3]
 
 ###### § 24 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung[^9] durch den Bund auf den 1. Januar 2005 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung[^10] durch den Bund auf den 1. Januar 2005 in Kraft.
 
-<sup>2</sup> § 15 tritt mit Art. 22 und 43 Abs. 1–3 ZStV[^4] in Kraft.
+<sup>2</sup> § 15 tritt mit Art. 22 und 43 Abs. 1–3 ZStV[^5] in Kraft.
 
-# Anhang[^8]
+# Übergangsbestimmung zur Änderung vom 24. November 2010
+
+(OS 65, 1008)
+
+<sup>1</sup> Die bei Inkrafttreten der Verordnungsänderung erstinstanzlich hängigen Zivilstandsverfahren werden vom bisher zuständigen Zivilstandsamt beurteilt.
+
+<sup>2</sup> Die bei Inkrafttreten der Verordnungsänderung hängigen Rekursverfahren gegen Beschwerdeentscheide des Gemeindeamtes werden von der Direktion beurteilt.
+
+<sup>3</sup> Sämtliche Beschwerdeentscheide, die vor Inkrafttreten der Verordnungsänderung gefällt werden, sind unabhängig vom Datum ihrer Eröffnung oder dem Ablauf der Rechtsmittelfrist mit Rekurs bei der Direktion anzufechten.
+
+# Anhang[^11]
 
 (§§ 1 und 21)
 
@@ -226,11 +267,10 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 | Illnau-Effretikon | Illnau-Effretikon | Illnau-Effretikon, Kyburg, Lindau und Weisslingen |
 | Kloten | Kloten | Bassersdorf, Dietlikon, Kloten, Nürensdorf, Opfikon und Rümlang |
 | Küsnacht | Küsnacht | Erlenbach, Herrliberg, Küsnacht und Zumikon |
-| Männedorf | Männedorf | Männedorf, Meilen, Oetwil a. S. und Uetikon a. S. |
+| Männedorf | Männedorf | Hombrechtikon, Männedorf, Meilen, Oetwil a. S., Stäfa und Uetikon a. S. |
 | Pfäffikon | Pfäffikon | Fehraltorf, Hittnau, Pfäffikon, Russikon und Wildberg |
 | Rüti | Rüti | Bubikon, Dürnten, Rüti und Wald |
 | Sihltal | Adliswil | Adliswil und Langnau a. A. |
-| Stäfa-Hombrechtikon | Stäfa | Hombrechtikon und Stäfa |
 | Thalwil-Rüschlikon- Kilchberg | Thalwil | Kilchberg, Rüschlikon und Thalwil |
 | Uster | Uster | Egg, Mönchaltorf und Uster |
 | Volketswil | Volketswil | Greifensee, Schwerzenbach und Volketswil |
@@ -242,10 +282,14 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 
 [^1]: OS 59, 388.
 [^2]: LS 230.
-[^3]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^4]: SR 211.112.2.
-[^5]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2008.
-[^6]: LS 211.17.
-[^7]: Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
-[^8]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
-[^9]: Vom Bund genehmigt am 22. Dezember 2004.
+[^3]: Fassung gemäss RRB vom 24. November 2010 (OS 65, 1008; ABl 2010, 2666). In Kraft seit 1. Januar 2011.
+[^4]: Eingefügt durch RRB vom 24. November 2010 (OS 65, 1008; ABl 2010, 2666). In Kraft seit 1. Januar 2011.
+[^5]: SR 211.112.2.
+[^6]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2008.
+[^7]: LS 211.17.
+[^8]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^9]: Aufgehoben durch RRB vom 24. November 2010 (OS 65, 1008; ABl 2010, 2666). In Kraft seit 1. Januar 2011.
+[^10]: Vom Bund genehmigt am 22. Dezember 2004.
+[^11]: Fassung gemäss RRB vom 7. Dezember 2010 (OS 65, 1014; ABl 2010, 2965). In Kraft seit 1. Januar 2011.
+[^12]: Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
+[^13]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
