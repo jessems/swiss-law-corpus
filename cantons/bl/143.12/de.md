@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.12"
 title: "Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/12763/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/12765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3164"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
---
+1. Januar 2011
 
 143.12
 
@@ -84,7 +84,7 @@ Zur Koordination der Aufgaben der Direktion finden unter der Leitung der Direk-
 GS 28.436, SGS 140
 GS 28.448, SGS 140.1
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 2
 
@@ -192,7 +192,7 @@ GS 35.1073, SGS 143.31
 
 GS 33.1090, SGS 420.11
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 4
 
@@ -288,7 +288,7 @@ g. die Koordination der baulichen Angelegenheiten der Spitäler und der Kantonal
 Die Vollzugsaufgaben umfassen die dem Kanton durch eidgenössisches und
 kantonales Recht übertragenen Aufgaben, insbesondere:
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 6
 
@@ -372,24 +372,24 @@ b. GIS-Fachstelle;
 c. Kreisgeometerbüros Arlesheim/Liestal.
 § 16
 Aufgaben
-1
 Das Amt für Geoinformation vollzieht die Aufgaben im Vermessungs- und
 Geoinformationswesen, die dem Kanton durch eidgenössisches und kantonales
 Recht übertragen sind.
 2
 Die Aufgaben umfassen insbesondere:
+a. für den Bereich Vermessung:
+1
 
 1
 
 GS 33.385, SGS 108.31
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 8
 
 143.12
 
-a. für den Bereich Vermessung:
 1. die W ahrnehmung der kantonalen Vermessungsaufsicht. Sie steht unter
 der Leitung einer im Register eingetragenen Ingenieur-Geometerin (Kantonsgeometerin) oder eines Ingenieur-Geometers (Kantonsgeometer);
 2. die Aufsicht über die Ausführung und Nachführung der amtlichen Vermessung und ihre Koordination mit Nachbarbereichen;
@@ -418,12 +418,13 @@ Erarbeitung von Geodatenmodellen, bei Projekten, Beschaffungen und
 Schulungen im Geoinformationsbereich;
 9. die regelmässige und angemessene Information der Nutzer und Nutzerinnen des GIS.
 c. für den Bereich Kreisgeometerbüros:
+1. die laufende und periodische Nachführung der amtlichen Vermessung von
+Gemeinden gemäss § 184 Gesetz über die Einführung des Zivilgesetzbuches (EG ZGB) vom 16. November 2006 1 , die durch Erlass vorgesehene Ausführung von Erneuerungen der Vermessungswerke und die Ausführung von Bau- und Ingenieurvermessungen;
+1
 
 9
 
 143.12
-1. die laufende und periodische Nachführung der amtlichen Vermessung von
-Gemeinden gemäss § 184 Gesetz über die Einführung des Zivilgesetzbuches (EG ZGB) vom 16. November 2006 1 , die durch Erlass vorgesehene Ausführung von Erneuerungen der Vermessungswerke und die Ausführung von Bau- und Ingenieurvermessungen;
 2. die Pflege und Abgabe von Daten der amtlichen Vermessung und daraus
 abgeleiteter Produkte.
 
@@ -458,25 +459,25 @@ e. den Vollzug der eidgenössischen Ausländergesetzgebung, namentlich die
 Erteilung arbeitsmarktlicher Bewilligungen für ausländische Arbeitskräfte;
 f. die Durchführung der eidgenössischen Entsendebestimmungen;
 g. die Führung der Koordinationsstelle zur Bekämpfung der Schwarzarbeit;
-
-1
+h. die Verfahrensleitung bei der Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen sowie die Kontrolle der Einhaltung von Gesamtarbeitsverträgen bei öffentlichen Beschaffungen;
+i. den Vollzug der eidgenössischen und kantonalen Bestimmungen über das
+Messwesen durch die Fachstelle für das Messwesen (Eichstätte);
 
 1
 
 GS 36.153, SGS 211
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 10
 
 143.12
 
-h. die Verfahrensleitung bei der Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen sowie die Kontrolle der Einhaltung von Gesamtarbeitsverträgen bei öffentlichen Beschaffungen;
-i. den Vollzug der eidgenössischen und kantonalen Bestimmungen über das
-Messwesen durch die Fachstelle für das Messwesen (Eichstätte);
-j. den Vollzug der eidgenössischen und kantonalen Bestimmungen über die
+j.
+
+den Vollzug der eidgenössischen und kantonalen Bestimmungen über die
 W ohnbauförderung, samt Entscheid über Ausnahmen in Härtefällen gemäss
-§ 7 Absatz 2 des Gesetzes vom 29. Januar 19901 über die W ohnbau- und
+§ 7 Absatz 2 des Gesetzes vom 29. Januar 1990 1 über die W ohnbau- und
 Eigentumsförderung;
 k. die Koordination des Verfahrens bei Massenentlassungen;
 l. die Führung der öffentlichen Arbeitslosenkasse;
@@ -485,37 +486,15 @@ n. die Planung, Bereitstellung und Zuweisung von arbeitsmarktlichen Massnahmen;
 o. die Führung des Aktuariats verschiedener Kommissionen, namentlich der
 Zentralen Aufsichtskommission für Familienzulagen, der Tripartiten Kommission Flankierende Massnahmen sowie der Tripartiten Kommission für die
 Regionalen Arbeitsvermittlungszentren.
+2
+p. Auskunftserteilung und Beratung von Gemeinden sowie der Öffentlichkeit
+über die Anwendung der kantonalen Bestimmungen über die öffentlichen
+Ruhetage.
 3
-
 Das KIGA Baselland führt eine Kalibrierstelle für W aagen und Gewichte und
 eine Konformitätsbewertungsstelle für Waagen.
 
 E.
-
-Amt für Wald beider Basel (AfW)
-
-§ 19
-Organisation
-Das Amt für W ald beider Basel gliedert sich wie folgt:
-a. Stab;
-b. Fachbereiche (funktionale Gliederung);
-c. Forstkreise (geographische Gliederung).
-§ 20
-Aufgaben
-Das Amt für W ald beider Basel vollzieht im Bereich W ald die Aufgaben, die ihm
-durch eidgenössisches und kantonales Recht übertragen sind.
-2
-Der Aufgabenbereich umfasst insbesondere:
-a. die Erhebung und Auswertung der für die Kontrolle einer nachhaltigen W aldentwicklung notwendigen Daten;
-b. die Erfassung und Koordination der öffentlichen Interessen in der übergeordneten Planung und das Festlegen der öffentlichen Zielsetzungen im Wald;
-
-1
-
-1
-
-GS 30.393, SGS 842
-
-11
 
 143.12
 
@@ -540,6 +519,33 @@ b. Lebensmittelinspektorat;
 c. Trinkwasserinspektorat;
 d. Mikrobiologie;
 e. Chemie.
+
+Amt für Wald beider Basel (AfW)
+
+§ 19
+Organisation
+Das Amt für W ald beider Basel gliedert sich wie folgt:
+a. Stab;
+b. Fachbereiche (funktionale Gliederung);
+c. Forstkreise (geographische Gliederung).
+§ 20
+Aufgaben
+1
+Das Amt für W ald beider Basel vollzieht im Bereich W ald die Aufgaben, die ihm
+durch eidgenössisches und kantonales Recht übertragen sind.
+2
+Der Aufgabenbereich umfasst insbesondere:
+a. die Erhebung und Auswertung der für die Kontrolle einer nachhaltigen W aldentwicklung notwendigen Daten;
+b. die Erfassung und Koordination der öffentlichen Interessen in der übergeordneten Planung und das Festlegen der öffentlichen Zielsetzungen im Wald;
+
+1
+2
+
+11
+
+GS 30.393, SGS 842
+Ergänzung vom 14. Dezember 2010 (GS 37.316), in Kraft seit 1. Januar 2011.
+
 § 22
 Aufgaben
 1
@@ -561,7 +567,7 @@ und molekularbiologische Laboruntersuchungen);
 GS 33.196, SGS 791.11
 GS 31.808, SGS 571.12
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 12
 
@@ -657,7 +663,7 @@ i. die Durchführung des landwirtschaftlichen Boden- und Pachtrechtes.
 
 Das Landwirtschaftliche Zentrum Ebenrain ist zuständige Verwaltungsbehörde
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 14
 
