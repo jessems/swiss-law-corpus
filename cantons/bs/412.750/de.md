@@ -1,561 +1,648 @@
 ---
 jurisdiction: "BS"
 number: "412.750"
-title: "Verordnung für die Schulung und Förderung von Kindern und Jugendlichen mit Behinderungen"
+title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/20312/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/20313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4671"
 format: "pdf"
 ---
 
-SonderschulV
+Sonderpädagogik: V
 
 412.750
 
-Verordnung für die Schulung und Förderung
-von Kindern und Jugendlichen mit Behinderungen
-(Sonderschulverordnung)
-Vom 17. Juni 2008
-Der Regierungsrat des Kantons Basel-Stadt, auf Antrag des Erziehungsrats, in Ausführung der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE) vom 13. Dezember 20021) und gestützt auf
-§§ 64, 74 und 130 Abs. 3 des Schulgesetzes vom 4. April 19292) sowie auf
-§ 24 des Gesetzes betreffend kantonale Jugendhilfe vom 17. Oktober
-19843), beschliesst:
+Verordnung über die Schulung und Förderung von
+Schülerinnen und Schülern mit besonderem Bildungsbedarf
+(Sonderpädagogik; SPV)
+Vom 21. Dezember 2010 (Stand 1. Januar 2011)
+Der Regierungsrat,
+gestützt auf §§ 74 Abs. 2 lit. g und 130 Abs. 3 des Schulgesetzes
+vom 4. April 1929 1), in Ausführung der Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik vom
+25. Oktober 2007 2) und der Interkantonalen Vereinbarung für Soziale
+Einrichtungen (IVSE) vom 13. Dezember 2002 3), auf Antrag des Erziehungsrates,
+beschliesst:
 
-i. allgemeine bestimmungen
-Geltungsbereich
-§ 1. Diese Verordnung regelt die Schulung und die Förderung von
-Kindern und Jugendlichen mit Behinderungen mit Aufenthalt im Kanton Basel-Stadt.
+I. ALLGEMEINE BESTIMMUNGEN
+§ 1.
+
+Gegenstand
+
+Diese Verordnung regelt die Schulung und Förderung der Schülerinnen und Schüler mit besonderem Bildungsbedarf während der obligatorischen und nachobligatorischen Schulzeit bis längstens zum 20. Altersjahr.
 2
-Soweit diese Verordnung keine speziellen Bestimmungen enthält,
-gelten für die Sonderschulung die Bestimmungen der Schulgesetzgebung sinngemäss.
-Begriffe
-§ 2. Im Sinne dieser Verordnung
-gelten als Behinderungen voraussichtlich bleibende oder länger andauernde Beeinträchtigungen, welche seit der Geburt bestehen oder
-durch Krankheit oder Unfall verursacht worden sind;
+Die Förderung und Unterstützung von Kindern im Vorschulalter ist
+nicht Gegenstand dieser Verordnung; sie richtet sich nach § 64a des
+Schulgesetzes oder nach dem Gesetz betreffend die kantonale Jugendhilfe vom 17. Oktober 1984.
+1
+
+§ 2.
+
+Schülerinnen und Schüler mit besonderem Bildungsbedarf
+
+Schülerinnen und Schüler haben einen besonderen Bildungsbedarf,
+wenn sie mit dem Grundangebot der Schule nicht ausreichend gefördert werden können.
 2
-gelten als Kinder und Jugendliche alle Personen von Geburt bis zum
-vollendeten 20. Altersjahr;
-3
-gelten als Schülerinnen und Schüler schulpflichtige Kinder und Jugendliche sowie nicht mehr schulpflichtige und Jugendliche bis zum
-vollendeten 20. Altersjahr;
-4
-wird als Abteilung Sonderpädagogik die im Erziehungsdepartement
-mit der Planung, Steuerung, Finanzierung und Aufsicht betraute Fachstelle für die Schulung und Förderung von Kindern und Jugendlichen
-mit Behinderungen bezeichnet;
-5
-gelten als zuständige Gemeindebehörde die von den Gemeinden
-Bettingen und Riehen bezeichneten Fachstellen, die über Anträge der
-Eltern und Erziehungsberechtigten bzw. der mündigen Schülerinnen
-und Schüler auf Sonderschulung von Kindern mit Wohnort in den jeweiligen Gemeinden befinden.
+Ein besonderer Bildungsbedarf kann sich ergeben aufgrund von
+Leistungsschwäche, Behinderungen, mangelnden Deutschkenntnissen, auffälligen Verhaltensweisen, besonderen Biografien oder besonderer Leistungsfähigkeit.
 
 1
 
+SG 410.100.
+SG 419.630.
+3)
+SG 869.100.
 1)
 
-SG 869.100.
-SG 410.100.
-3)
-SG 415.100.
 2)
 
+1.1.2011
+
+86
+
 1
-1. 10. 2008 80
 
 412.750
+§ 3.
 
-Kindergärten / Primarschulen / Schulen für Behinderte
+Kindergärten / Primraschulen / Schulen für Behinderte
 
-Zuständige Stellen
-§ 3. Die Gemeinden Bettingen und Riehen sind zuständig für Schülerinnen und Schüler mit Wohnsitz in den Gemeinden Bettingen und
-Riehen, welche für den Kindergarten oder die Primarschule schulpflichtig sind.
+Ziele der sonderpädagogischen Schulung und Förderung
+
+Die sonderpädagogische Schulung und Förderung soll die Schülerinnen und Schüler mit besonderem Bildungsbedarf so unterstützen,
+dass sie eine ihren Begabungen und Fähigkeiten entsprechende Bildung erhalten, die sie mindestens in die Lage versetzt, soweit und so
+selbstständig wie möglich am gesellschaftlichen Leben teilzunehmen.
 2
-Die Abteilung Sonderpädagogik ist zuständig für Kinder und Jugendliche mit Aufenthaltsort im Kanton Basel-Stadt, welche nicht in
-die Zuständigkeit der Gemeinden gemäss Abs. 1 fallen.
+Die sonderpädagogische Schulung und Förderung soll angemessen
+und ausreichend sein. Die Schülerinnen und Schüler, welche der Förderung am dringendsten bedürfen, sind vorrangig zu berücksichtigen.
 3
-Die Gemeinden können mit dem Kanton Basel-Stadt vereinbaren,
-dass die Vorprüfung ganz oder teilweise durch die Abteilung Sonderpädagogik wahrgenommen wird. In diesem Fall werden die Zuständigkeiten in einer Verwaltungsvereinbarung festgehalten.
-§ 4. Die Abteilung Sonderpädagogik ist zuständig für die Planung,
-Steuerung und Aufsicht des gesamten sonderschulischen Angebots. Sie
-ist die kantonale Kontaktstelle für sämtliche den Bereich der Sonderpädagogik betreffenden Fragen.
+Die sonderpädagogische Schulung und Förderung soll, soweit wie
+möglich, integrativ im Rahmen der Regelschule erfolgen.
+1
 
-ii. anspruch, angebot und abklärung
-Anspruch
-§ 5. Anspruch auf Leistungen der Sonderschulung haben Schülerinnen und Schüler, welche infolge einer Behinderung nur mit zusätzlichen Massnahmen die Schulen für allgemeine Bildung besuchen können.
+II. FÖRDERANGEBOTE
+§ 4.
+
+Förderangebote
+
+Im Rahmen der Regelschule werden für Schülerinnen und Schüler
+mit besonderem Bildungsbedarf die folgenden Förderangebote bereitgestellt:
+a)
+Unterricht in Deutsch als Zweitsprache;
+b)
+Förderangebote für besonders leistungsfähige Schülerinnen
+und Schüler;
+c)
+Schulische Heilpädagogik;
+d)
+Logopädie;
+e)
+Psychomotorik.
 2
-Anspruch auf Leistungen haben überdies Kinder mit einer Behinderung oder von Behinderung bedrohte Kinder im Vorschulbereich.
-Angebot
-§ 6. Das Angebot der Sonderschulung umfasst:
-a) Integrative Sonderschulung im Rahmen der Regelschule einschliesslich Beratung,
-b) Unterricht an Schulen für Kinder und Jugendliche mit Behinderungen (Sonderschulen),
-c) stationäre Schulung (Sonderschulheime),
-d) heilpädagogische Früherziehung,
-e) Psychomotorik-Therapie,
-f) Logopädie,
-g) Legasthenie- und Dyskalkuliebehandlung,
-h) schulintegrierte Tagesbetreuung, schulergänzende Mittagstische
-und schulergänzende Betreuung sowie Tagesferien,
-i) Entlastungsangebote für Eltern und Erziehungsberechtigte und
-j) Fahrten.
-
-2
-
-SonderschulV
-
-412.750
-
-§ 7. Wenn immer möglich erfolgt die Sonderschulung integrativ im
-Rahmen der Regelschule und in der dem Aufenthaltsort der Kinder
-und Jugendlichen nächstgelegenen, geeigneten Schule oder Einrichtung.
-2
-Schülerinnen und Schüler mit einer Behinderung haben Anspruch
-darauf, dass vor einem Entscheid über einen Eintritt in eine Sonderschule oder spezielle Schule geprüft wird, ob sie mit geeigneten Massnahmen die öffentlichen Schulen besuchen können.
+In der Weiterbildungsschule werden nur die Förderangebote nach
+Abs. 1 lit. a–c, in den weiterführenden Schulen nur die Förderangebote nach Abs. 1 lit. a–b angeboten.
 3
-Besuchen sie eine Sonderschule oder eine stationäre Einrichtung der
-Sonderschulung, haben sie Anspruch darauf, dass die Möglichkeit ihres
-Übertritts in eine Klasse der Regelschule periodisch überprüft wird.
-
-iii. antrag, abklärung und entscheid
-Antrag der Eltern und Erziehungsberechtigten
-§ 8. Anträge für Leistungen sind von den Eltern und Erziehungsberechtigten rechtzeitig an die Abteilung Sonderpädagogik zu richten.
-Anträge, welche Schülerinnen und Schüler mit Wohnort in Bettingen
-und Riehen betreffen, werden nach einer Prüfung auf Vollständigkeit
-an die zuständige Gemeindebehörde weitergeleitet.
-2
-Urteilsfähige Kinder und Jugendliche werden im Rahmen ihrer Möglichkeiten persönlich zum Antrag angehört. Diese Anhörung erfolgt in
-der Regel durch die Abklärungsstelle.
-3
-Urteilsfähige, mündige Schülerinnen und Schüler stellen den Antrag
-selbst.
-Abklärung und Begleitung durch Abklärungsstellen
-§ 9. Die Abklärungsstellen richten ihre Abklärungsberichte mit
-einer Zusammenfassung der Indikation und einer Empfehlung über
-Art, Umfang und Dauer der möglichen Massnahmen an die Abteilung
-Sonderpädagogik im Erziehungsdepartement. Berichte, welche Schülerinnen und Schüler mit Wohnort in Bettingen und Riehen betreffen,
-werden nach einer Prüfung auf Vollständigkeit an die zuständige Gemeindebehörde weitergeleitet.
-2
-Abklärungen und Begleitungen durch kantonale Abklärungsstellen
-sind für Eltern und Erziehungsberechtigte grundsätzlich kostenlos.
-3
-Diese Berichte können von der Abteilung Sonderpädagogik bzw. der
-zuständigen Gemeindebehörde der mit der Durchführung der Massnahme beauftragten Stelle zur Verfügung gestellt werden.
-§ 10. Die mit der Abklärung beauftragten Stellen begleiten die Schulung und wirken bei der Koordination von verschiedenen Massnahmen
-mit. Sie überprüfen periodisch die Angemessenheit und Wirksamkeit
-der Massnahmen.
-
-3
-1. 10. 2008 80
-
-412.750
-
-Kindergärten / Primarschulen / Schulen für Behinderte
-
-Entscheid und Information
-§ 11. Die Abteilung Sonderpädagogik bzw. die zuständige Gemeindebehörde entscheidet in Absprache mit der zuständigen Schulleitung in Form einer Verfügung über die Anträge der Eltern und Erziehungsberechtigten bzw. der urteilsfähigen, mündigen Schülerinnen
-und Schüler.
-2
-Die Abteilung Sonderpädagogik bzw. die zuständige Gemeindebehörde kann die Zuständigkeit für den Entscheid generell für bestimmte
-Angebote delegieren. Die Delegation ist schriftlich festzuhalten. Wird
-aufgrund dieser Delegation ein Antrag der Eltern und Erziehungsberechtigten bzw. der mündigen Schülerin oder des mündigen Schülers
-abgelehnt, so erfolgt die Ablehnung durch eine Verfügung der Abteilung Sonderpädagogik bzw. der zuständigen Gemeindebehörde.
-§ 12. Die Abteilung Sonderpädagogik bzw. die zuständige Gemeindebehörde informiert die Schulleitungen über Entscheidungen,
-die Schülerinnen und Schüler der entsprechenden Schule betreffen.
-
-iv. spezielle bestimmungen zu den angeboten
-Integrative Sonderschulung im Rahmen der Regelschule
-§ 13. Integrative Sonderschulung bedeutet gemeinsamer Unterricht
-für Kinder mit und ohne Behinderungen in einer Klasse der Regelschule. Integrative Sonderschulung im Rahmen der Regelschule kann
-einzeln oder in Gruppen erfolgen und ist grundsätzlich für alle Behinderungsarten möglich.
-2
-Die Leistung der integrativen Sonderschulung erfolgt in der Übernahme der Kosten für geeignete Stütz- und Fördermassnahmen.
-3
-Die Abklärung und Empfehlung erfolgt durch den Schulpsychologischen Dienst (SPD) oder die Kinder- und Jugendpsychiatrische Klinik
-der Universitären Psychiatrischen Kliniken.
+Die Förderangebote umfassen auch die Beratung der Schülerin oder
+des Schülers, der Erziehungsberechtigten, der Lehrpersonen und der
+Schulleitung.
 4
-Die zusätzlichen Kosten für die integrative Sonderschulung gehen
-zulasten der zuständigen Stellen.
-Unterricht an Schulen für Kinder und Jugendliche mit Behinderungen
-(Sonderschulen)
-§ 14. Separative Sonderschulung bedeutet Unterricht in anerkannten Sonderschulen. Ausnahmsweise kann die separative Sonderschulung auch in anderer Weise erfolgen.
-2
-Die Leistung der Sonderschulung erfolgt in der Übernahme der bewilligten Schulungskosten, welche der entsprechenden Sonderschule
-direkt ausgerichtet werden.
-3
-Die Abklärung und Empfehlung erfolgt durch den Schulpsychologischen Dienst (SPD) oder die Kinder- und Jugendpsychiatrische Klinik
-der Universitären Psychiatrischen Kliniken.
-4
-Die Kosten für die bewilligte separative Sonderschulung gehen
-zulasten der zuständigen Stellen.
-
-4
-
-SonderschulV
-
-412.750
-
-Stationäre Schulung (Sonderschulheime)
-§ 15. Stationäre Schulung und Betreuung in anerkannten Sonderschulheimen bedeutet die stationäre Unterbringung in einer sonderpädagogischen Einrichtung, welche die Schulung sowie die Betreuung
-während mindestens zwei Nächten in der Woche umfasst.
-2
-Über die Anerkennung als Sonderschulheim entscheidet die Abteilung Sozialpädagogik gestützt auf die Interkantonale Vereinbarung für
-Soziale Einrichtungen (IVSE) vom 13. Dezember 2002 und die Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien
-vom 9. September 1997.
-3
-Über die stationäre Unterbringung entscheidet die Abteilung Kindes- und Jugendschutz (AKJS). Über die Sonderschulung im Rahmen
-der stationären Unterbringung entscheiden die zuständigen Stellen.
-Die Abteilung Kindes- und Jugendschutz und die zuständigen Stellen
-koordinieren ihren Entscheid. Der koordinierte Entscheid erfolgt in
-Form einer gemeinsamen Verfügung.
-4
-Die Abklärung und Empfehlung erfolgt durch den Schulpsychologischen Dienst (SPD), die Kinder- und Jugendpsychiatrische Klinik der
-Universitären Psychiatrischen Kliniken oder die Abteilung Kindesund Jugendschutz.
+Die Förderangebote werden, wenn immer möglich, in den Regelunterricht integriert.
 5
-Die Eltern und Erziehungsberechtigten beteiligen sich an den Kosten für die stationäre Unterbringung. Die Beiträge der Eltern und Erziehungsberechtigten richten sich nach der Verordnung über Beiträge
-an die Betreuung von Kindern und Jugendlichen in Heimen und Pflegefamilien vom 25. Oktober 1988 (Kinderbetreuungsverordnung). Die
-Kosten für die stationäre Schulung in Sonderschulheimen gehen zulasten der zuständigen Stellen.
-Heilpädagogische Früherziehung
-§ 16. Heilpädagogische Früherziehung ist ein Angebot für Kinder,
-die in ihrer Entwicklung erheblich gefährdet, gestört oder behindert
-sind. Sie umfasst auch die Früherfassung und -förderung von Kindern
-mit Seh- und Hörbeeinträchtigungen. Heilpädagogische Früherziehung setzt bei der Geburt ein und dauert bis zum Eintritt in den Kindergarten, in eine Sonderschule oder in ein Sonderschulheim. In Ausnahmefällen kann sie nach dem Eintritt in den Kindergarten, in eine
-Sonderschule oder in ein Sonderschulheim um längstens ein Jahr verlängert werden.
-2
-Heilpädagogische Früherziehung erfolgt in Form von Beratung und
-Förderung:
-a) Beratung umfasst die Abklärung und Unterstützung von Kindern,
-deren Eltern und Erziehungsberechtigten sowie des Betreuungsumfelds,
-b) Förderung umfasst Massnahmen für Kinder, deren Eltern und Erziehungsberechtigte sowie des Betreuungsumfelds. Die Förderung kann einzeln oder in Gruppen erfolgen.
-
-5
-1. 10. 2008 80
-
-412.750
-
-Kindergärten / Primarschulen / Schulen für Behinderte
-
-3
-
-Ausser für Kinder mit einer Sinnesbehinderung erfolgt eine doppelte
-Abklärung:
-a) Durch den Heilpädagogischen Dienst. Dieser führt eine Entwicklungsabklärung durch und erstellt einen schriftlichen Bericht mit
-heilpädagogischer Indikation und Empfehlung.
-b) Durch Fachärztinnen und Fachärzte in Kinder- und Jugendmedizin, Neuropädiatrie, Kinder- und Jugendpsychiatrie. Diese erstellen eine schriftliche Überweisung mit medizinischer Diagnose und
-Indikation.
-Für Kinder mit Sinnesbehinderungen genügt eine fachärztliche Überweisung gemäss Abs. 3 lit. b.
-4
-Die heilpädagogische Früherziehung wird vom Heilpädagogischen
-Dienst, dem «TSM Schulzentrum für Kinder und Jugendliche mit Behinderungen Münchenstein» oder dem «Audiopädagogischen Dienst
-der Gehörlosen- und Sprachheilschule GSR Riehen» durchgeführt.
-5
-Ergibt die heilpädagogische Früherziehung die Notwendigkeit einer
-Psychomotorik-Therapie, so kann ausnahmsweise PsychomotorikTherapie auch im Vorschulalter bewilligt werden.
+Die Schulen legen im Rahmen der kantonalen Vorgaben in ihren
+Konzepten für die Lernorganisation für Schülerinnen und Schüler mit
+besonderem Bildungsbedarf fest, wie die Förderangebote an ihrer
+Schule organisiert werden.
 6
-Die Kosten für bewilligte heilpädagogische Früherziehung gehen zulasten der Abteilung Sonderpädagogik.
-7
-Die Abteilung Sonderpädagogik kann von den Eltern und Erziehungsberechtigten für das unentschuldigte Fernbleiben von einem Abklärungs- oder Fördertermin eine Gebühr verlangen. Die Höhe der in
-Rechnung zu stellenden Gebühr wird vom Erziehungsdepartement
-festgelegt.
-Psychomotorik-Therapie
-§ 17. Psychomotorik-Therapie ist eine Therapie für Schülerinnen
-und Schüler mit Bewegungs- und Wahrnehmungsstörungen, welche
-den Kindergarten, die Primarschule oder die Sekundarstufe I besuchen.
+Die Förderangebote werden durch die der Schule zugeteilten kollektiven Ressourcen finanziert.
+1
+
+§ 5.
+
+Pädagogische Teams
+
+Das zuständige pädagogische Team nach § 63b Abs. 2 des Schulgesetzes besteht aus den Lehrpersonen und Fachpersonen, die für den
+Unterricht und die Förderung einer oder mehrerer Klassen zuständig
+sind.
+1
+
 2
-Psychomotorik-Therapie umfasst die Förderung der Schülerinnen
-und Schüler sowie die Beratung der Eltern, Erziehungsberechtigten
-und der Schule. Sie kann in Einzel- oder Gruppentherapien erfolgen.
-3
-Die Abklärung erfolgt durch Fachärztinnen und Fachärzte in Kinderund Jugendmedizin, Neuropädiatrie, Kinder- und Jugendpsychiatrie.
-Diese erstellen eine schriftliche Überweisung mit der medizinischen
-Diagnose und Indikation.
-4
-Die Abteilung Sonderpädagogik bzw. die zuständige Gemeindebehörde entscheidet aufgrund des Berichts der Fachärztin oder des Facharzts und einer Beurteilung des Kinder- und Jugendgesundheitsdiensts
-des Gesundheitsdepartements.
-5
-Die Psychomotorik-Therapie wird von anerkannten PsychomotorikTherapeutinnen und -Therapeuten durchgeführt.
-6
-Die Kosten für bewilligte Psychomotorik-Therapie gehen zulasten
-zuständigen Stellen.
 
-6
+Sonderpädagogik: V
 
-SonderschulV
+§ 6.
 
 412.750
 
-7
+Zuteilung von Förderangeboten
 
-Die Abteilung Sonderpädagogik bzw. die zuständige Gemeindebehörde kann von den Eltern und Erziehungsberechtigten für das unentschuldigte Fernbleiben von einem Abklärungs- oder Therapietermin
-eine Gebühr verlangen. Die Höhe der in Rechnung zu stellenden Gebühr wird vom Erziehungsdepartement festgelegt.
-Logopädie
-§ 18. Logopädie befasst sich mit Sprach- und Kommunikationsstörungen der gesprochenen Sprache, der Stimme, des Schluckens und des
-Sprechens.
+Das zuständige pädagogische Team stellt den Förderbedarf einer
+Schülerin oder eines Schülers fest.
 2
-Abklärung und Behandlung erfolgen durch eine anerkannte Logopädin oder einen anerkannten Logopäden.
+Es formuliert zuhanden der Schulleitung mögliche Massnahmen, um
+den festgestellten Förderbedarf zu decken. Es berücksichtigt dabei
+die Ergebnisse von Gesprächen mit den Erziehungsberechtigten und
+der Schülerin oder dem Schüler und allfällige Stellungnahmen von
+Fachpersonen.
 3
-Die Koordination der Abklärungen und Behandlungen erfolgt für
-den ganzen Kanton durch den Logopädischen Dienst.
+Die Schulleitung entscheidet, mit welchem Förderangebot die Schülerin oder der Schüler unterstützt wird.
 4
-Die Kosten für bewilligte Logopädieabklärungen und -behandlungen für Kinder vor der obligatorischen Schulpflicht gehen zulasten der
-Abteilung Sonderpädagogik. Die Kosten für Logopädieabklärungen
-und -behandlungen für Schülerinnen und Schüler gehen zulasten der
-zuständigen Stellen.
+Bei der Zuteilung der Förderangebote werden vorrangig die Schülerinnen und Schüler berücksichtigt, die den dringendsten Förderbedarf
+haben.
 5
-Die Abteilung Sonderpädagogik bzw. die zuständige Gemeindebehörde kann von den Eltern und Erziehungsberechtigten für das unentschuldigte Fernbleiben von einem Abklärungs- oder Behandlungstermin eine Gebühr verlangen. Die Höhe der in Rechnung zu stellenden
-Gebühr wird vom Erziehungsdepartement festgelegt.
-Legasthenie- und Dyskalkuliebehandlung
-§ 19. Legasthenie- und Dyskalkuliebehandlung befasst sich mit Leseund Rechtschreibestörungen bzw. Störungen des mathematischen
-Denkens.
-2
-Abklärung und Behandlung erfolgen durch anerkannte Logopädinnen und Logopäden oder durch schulische Heilpädagoginnen und
-Heilpädagogen.
-3
-Die Kosten für bewilligte Legasthenie- und Dyskalkuliebehandlungen für Schülerinnen und Schüler mit Wohnort in der Stadt Basel gehen
-zulasten der zuständigen Stellen.
-4
-Die Abteilung Sonderpädagogik bzw. die zuständige Gemeindebehörde kann von den Eltern und Erziehungsberechtigten für das unentschuldigte Fernbleiben von einem Abklärungs- oder Therapietermin
-eine Gebühr verlangen. Die Höhe der in Rechnung zu stellenden Gebühr wird vom Erziehungsdepartement festgelegt.
+Die Schulleitung kann den pädagogischen Teams Ressourcen zur eigenständigen Verwaltung zuteilen.
+6
+Schülerinnen und Schüler, die keine Fördermassnahmen erhalten,
+werden im Rahmen des Grundangebots der Regelschule gefördert.
 
-7
-1. 10. 2008 80
+1
+
+§ 7.
+
+Umsetzung und periodische Überprüfung der Förderangebote
+
+Das zuständige pädagogische Team ist verantwortlich für die Koordination der zugeteilten Förderangebote sowie für die Verwendung
+der zugeteilten Ressourcen.
+2
+Das zuständige pädagogische Team überprüft periodisch, spätestens
+nach einem Jahr, die Angemessenheit und Wirksamkeit der zugeteilten Förderangebote.
+
+1
+
+§ 8.
+
+Gemeinsame Förderangebote mehrerer Schulen
+
+Mehrere Schulen können einzelne Förderangebote gemeinsam bereitstellen; ausgenommen ist die schulische Heilpädagogik.
+2
+Die Gestaltung des Förderangebots sowie die Zuteilung der entsprechenden Ressourcen für die Schülerinnen und Schüler erfolgt gemeinsam durch die beteiligten Schulleitungen.
+3
+Für alle anderen Aufgaben, insbesondere für die Anstellung der
+Fachpersonen, ist die Schulleitung zuständig, an deren Standort das
+Förderangebot bereitgestellt wird.
+1
+
+III. VERSTÄRKTE MASSNAHMEN WÄHREND DER
+OBLIGATORISCHEN SCHULZEIT
+§ 9.
+
+Verstärkte Massnahmen
+
+Verstärkte Massnahmen sind Unterstützungsangebote, die sich
+durch eines oder mehrere der folgenden Merkmale auszeichnen:
+a)
+lange Dauer;
+b)
+hohe Intensität;
+c)
+hoher Spezialisierungsgrad der Fachpersonen sowie
+
+1
+
+1.1.2011
+
+86
+
+3
 
 412.750
 
-Kindergärten / Primarschulen / Schulen für Behinderte
+Kindergärten / Primraschulen / Schulen für Behinderte
 
-Schulintegrierte Tagesbetreuung, schulergänzende Mittagstische
-und schulergänzende Betreuung sowie Tagesferien
-§ 20. Schülerinnen und Schüler, welche an Regelschulen integrativen
-Unterricht besuchen, können die normalen Angebote der schulintegrierten Tagesbetreuung, der schulergänzenden Mittagstische und der
-schulergänzenden Betreuung sowie die Tagesferienangebote nutzen.
-Besteht kein genügendes und geeignetes Tagesferienangebot, so kann
-die zuständige Stelle Private mit der Organisation von speziell für Kinder mit Behinderungen geeigneten Angeboten betrauen.
+d)
+
+einschneidende Eingriffe in den Alltag, das soziale Umfeld
+oder den Lebenslauf der Schülerin oder des Schülers.
 2
-Die behinderungsbedingten Mehrkosten werden im Einzelfall festgestellt. Diese Mehrkosten gehen zulasten der zuständigen Stellen.
+Sie werden durch die den Schülerinnen und Schülern individuell zugeteilten Ressourcen finanziert (§ 10 Abs. 6 lit. c).
+§ 10.
+
+Zuteilung von verstärkten Massnahmen
+
+Erweisen sich die festgelegten Förderangebote als nicht ausreichend,
+prüft die Schulleitung mit dem zuständigen pädagogischen Team am
+runden Tisch, ob die Möglichkeiten der Schule im Rahmen des Grundangebotes und des Förderangebotes ausgeschöpft sind.
+2
+Stehen keine weiteren wirksamen Massnahmen im Rahmen des
+Grundangebotes und des Förderangebotes zur Verfügung, so beantragt die Schulleitung bei der Leiterin oder dem Leiter Volksschule
+bzw. der zuständigen Stelle der Gemeinden eine verstärkte Massnahme. Im letzten Schuljahr vor einem Stufenwechsel sollen in der Regel
+keine neuen Anträge mehr gestellt werden, ausgenommen im Jahr
+vor dem Übertritt vom Kindergarten in die Primarschule.
 3
-Die Sonderschulen bieten Betreuung und Verpflegung (Mittagstisch) zwischen der Unterrichtszeit am Morgen und der Unterrichtszeit
-am Nachmittag an. Die Sonderschulen können im Rahmen der
-Leistungsvereinbarung während der Schultage am Nachmittag sowie
-an unterrichtsfreien Nachmittagen schulergänzende Betreuung anbieten.
+Die Schulleitung meldet die Schülerin oder den Schüler beim schulpsychologischen Dienst zur Abklärung an und informiert die Erziehungsberechtigten über die Anmeldung.
 4
-Eltern und Erziehungsberechtigte stellen den Antrag für die Nutzung dieser Angebote rechtzeitig vor Beginn der Massnahme bei der
-entsprechenden Schule. Diese leitet den Antrag der zuständigen Stelle
-weiter.
+Der schulpsychologische Dienst stellt auf der Grundlage des Antrags
+der Schulleitung und des standardisierten Abklärungsverfahrens
+(SAV) den Förderbedarf der Schülerin oder des Schülers fest. Er holt
+die Stellungnahme der Erziehungsberechtigten zu seiner Abklärung
+und den möglichen Massnahmen ein. Der Abklärungsbericht wird mit
+der Stellungnahme der Erziehungsberechtigten und dem Antrag der
+Schulleitung der Fachstelle Zusätzliche Unterstützung zur Vorbereitung des Entscheids zuhanden der Leiterin oder des Leiters Volksschule bzw. der zuständigen Stelle der Gemeinden zugestellt.
 5
-Die Eltern und Erziehungsberechtigten beteiligen sich an den Kosten für diese Angebote. Die Abteilung Sonderpädagogik legt die
-Kostenbeteiligung gemäss den Richtlinien des Erziehungsdepartements in Form von Pauschalbeträgen fest (Mittags-, Nachmittags-,
-Tages- bzw. Wochenpauschale). Diese Pauschalen können für Kinder,
-deren Eltern und Erziehungsberechtigte Anspruch auf einkommensabhängige Prämienbeiträge gemäss §§ 16 ff. der Verordnung über die
-Krankenversicherung im Kanton Basel-Stadt (KVO) vom 7. November 1995 haben, nach Massgabe der Einkommensgruppen abgestuft
+Wenn die Grundlagen für die Entscheidung nicht eindeutig oder die
+Beteiligten sich uneinig sind, wird der Entscheid durch die Fachstelle
+Zusätzliche Unterstützung gemeinsam mit der Leiterin oder dem Leiter der zuständigen Abklärungsstelle und der Leiterin oder dem Leiter Sonderpädagogik der Volksschulleitung vorbereitet.
+6
+Die Leiterin oder der Leiter Volksschule bzw. die zuständige Stelle
+der Gemeinden entscheidet über die Zuteilung der verstärkten Massnahme. Sie oder er berücksichtigt dabei das Kindeswohl, den Abklärungsbericht, die Stellungnahme der Erziehungsberechtigten, die Positionen der betroffenen Schulleitungen, das zur Verfügung stehende
+Angebot und die zur Verfügung stehenden Ressourcen. Sie oder er
+legt insbesondere fest:
+a)
+die Art der Massnahme;
+b)
+den Schulungsort;
+c)
+den Umfang der individuellen Ressourcen;
+d)
+den Beginn und die Dauer der Massnahme.
+7
+Bei der Zuteilung werden vorrangig die Schülerinnen und Schüler
+berücksichtigt, die den dringendsten Förderbedarf haben.
+8
+Schülerinnen und Schüler, die keine verstärkten Massnahmen erhalten, werden im Rahmen des Grund- und Förderangebots der Regelschule gefördert.
+1
+
+4
+
+Sonderpädagogik: V
+
+§ 11.
+
+412.750
+
+Schulungsort
+
+Schülerinnen und Schüler, die eine verstärkte Massnahme erhalten,
+werden integrativ im Rahmen der Regelschule geschult.
+2
+Sie können in begründeten Fällen auch separativ geschult werden.
+1
+
+§ 12.
+
+Integrative Schulung
+
+Bei der integrativen Schulung werden die Schülerinnen und Schüler
+mit besonderem Bildungsbedarf in der Regelklasse mit zusätzlicher
+Unterstützung durch eine Fach- oder Lehrperson geschult.
+2
+Die unterstützende Fach- oder Lehrperson setzt in Absprache mit
+der für die Klasse zuständigen Regellehrperson den überwiegenden
+Teil ihres Pensums für den gemeinsamen Unterricht ein.
+3
+Die unterstützende Fach- oder Lehrperson und die für die Klasse zuständige Regellehrperson sprechen sich über die gemeinsam erteilten
+Lektionen, über die Lernziele und die Beurteilung ab.
+
+1
+
+§ 13.
+
+Separative Schulung
+
+Bei der separativen Schulung werden die Schülerinnen und Schüler
+mit besonderem Bildungsbedarf geschult:
+a)
+in sonderschulischen Spezialangeboten der Volksschule;
+b)
+in nichtstaatlichen Sonderschulen;
+c)
+in Privatschulen, sofern kein ausreichendes Angebot an staatlichen Schulen oder nichtstaatlichen Sonderschulen besteht;
+d)
+in anderen Betreuungsformen, sofern ein schulisches Angebot
+nach lit. a–c nicht ausreichend ist.
+1
+
+§ 14.
+
+Beginn und Dauer
+
+Die verstärkte Massnahme beginnt in der Regel mit dem neuen
+Schuljahr.
+2
+Die verstärkte Massnahme wird befristet. Sie dauert längstens bis
+zum Ende der Schulstufe.
+
+1
+
+§ 15.
+
+Änderung der Schulungsform oder des Schulungsorts
+
+Eine Änderung der Schulungsform oder des Schulungsorts muss
+nach dem in § 10 festgelegten Verfahren beantragt und entschieden
 werden.
-6
-Die restlichen Kosten gehen entsprechend der Leistungsvereinbarung zulasten der zuständigen Stellen.
-Entlastungsangebote für Eltern und Erziehungsberechtigte
-§ 21. Spezielle Entlastungsangebote für Eltern und Erziehungsberechtigte bieten befristete, stationäre Betreuung für Kinder und Jugendliche mit schweren Behinderungen. Diese werden in der Regel für
-maximal 60 Tage im Jahr gewährt.
 2
-Das Angebot ist beschränkt und es besteht kein Anspruch auf die
-Nutzung des Angebots. Das Angebot steht ausschliesslich Eltern und
-Erziehungsberechtigten zur Verfügung, deren Kinder bereits ein sonderschulisches Angebot gemäss § 6 lit. a bis c besuchen.
+Die Änderung der Schulungsform oder des Schulungsorts beginnt in
+der Regel mit dem neuen Schuljahr.
+
+1
+
+§ 16.
+
+Fahrten
+
+Schülerinnen und Schüler, die aufgrund einer Behinderung oder des
+Besuchs eines sonderschulischen Spezialangebots den Weg zur Schule
+nicht selbstständig zu Fuss oder mit den öffentlichen Verkehrsmitteln
+bewältigen können, haben Anspruch darauf, dass die Fahrt zur Schule
+von der Schule übernommen wird.
+1
+
+1.1.2011
+
+86
+
+5
+
+412.750
+
+Kindergärten / Primraschulen / Schulen für Behinderte
+
+Bis zum Ende des dritten Schuljahres entscheidet die Schulleitung
+auf der Grundlage von Richtlinien der Volksschulleitung.
+3
+Ab dem vierten Schuljahr entscheidet die Leiterin oder der Leiter
+Volksschule bzw. die zuständige Stelle der Gemeinden auf Antrag der
+Schulleitung. Die Notwendigkeit einer Fahrt zur Schule muss zuvor
+durch den Kinder- und Jugendgesundheitsdienst oder den schulpsychologischen Dienst abgeklärt werden.
+4
+Bei den Entscheiden werden die Ergebnisse von Gesprächen mit
+den Erziehungsberechtigten berücksichtigt.
+5
+Für die Organisation der Fahrten ist die zuständige Schulleitung verantwortlich.
+
+2
+
+IV. VERSTÄRKTE MASSNAHMEN NACH DER
+OBLIGATORISCHEN SCHULZEIT
+§ 17.
+Wenn für eine Schülerin oder einen Schüler mit besonderem Bildungsbedarf nach der obligatorischen Schulzeit keine geeignete Anschlusslösung im Rahmen der Unterstützung durch die Invalidenversicherung zur Verfügung steht, kann im Rahmen eines geeigneten
+schulischen Angebots eine verstärkte Massnahme längstens bis zum
+vollendeten 20. Altersjahr verlängert werden.
+2
+Während der verlängerten verstärkten Massnahme sind für die Schülerin oder den Schüler geeignete Anschlusslösungen zu suchen.
+
+1
+
+V. EINSCHULUNG UND STUFENWECHSEL
+§ 18.
+
+Verfahren bei der Einschulung
+
+Kinder, bei welchen ein besonderer Bildungsbedarf bereits vor Eintritt in den Kindergarten besteht oder angenommen wird, werden vor
+der Einschulung durch die Erziehungsberechtigten bei der zuständigen Abklärungsstelle zur Abklärung angemeldet.
+2
+Die zuständige Abklärungsstelle stellt auf der Grundlage des standardisierten Abklärungsverfahrens (SAV) den Förderbedarf des Kindes fest. Sie holt die Stellungnahme der Erziehungsberechtigten zu ihrer Abklärung und den möglichen Massnahmen ein. Der Abklärungsbericht wird mit der Stellungnahme der Erziehungsberechtigten der
+Schulleitung zugestellt, die nach der Einschulung zuständig ist.
+3
+Die Schulleitung entscheidet über die Zuteilung von Förderangeboten oder stellt einen Antrag auf eine verstärkte Massnahme. Die §§ 4–
+16 gelten analog.
+1
+
+6
+
+Sonderpädagogik: V
+
+§ 19.
+
+412.750
+
+Verfahren beim Stufenwechsel
+
+Wird vor einem Stufenwechsel bei einer Schülerin oder einem Schüler mit besonderem Bildungsbedarf angenommen, dass in der nächsten Schulstufe die Weiterführung einer bestehenden verstärkten
+Massnahme angezeigt ist, meldet die bisher zuständige Schulleitung
+frühzeitig die Schülerin oder den Schüler beim schulpsychologischen
+Dienst zur Abklärung an und informiert die Erziehungsberechtigten
+über die Anmeldung.
+2
+Der schulpsychologische Dienst stellt auf der Grundlage des standardisierten Abklärungsverfahrens (SAV) erneut den Förderbedarf der
+Schülerin oder des Schülers fest. Der Abklärungsbericht enthält die
+Stellungnahme der Erziehungsberechtigten und wird der Schulleitung
+zugestellt, die nach dem Stufenwechsel zuständig ist.
+3
+Die nach dem Stufenwechsel zuständige Schulleitung entscheidet
+über die Zuteilung von Förderangeboten oder stellt einen Antrag auf
+eine verstärkte Massnahme. Es gelten die §§ 4–16.
+
+1
+
+VI. FÖRDERPLANUNG, VERPFLICHTUNGEN UND
+DISPENSATIONEN
+§ 20.
+
+Förderplanung
+
+Für jede Schülerin und jeden Schüler, die bzw. der Förderangebote
+oder eine verstärkte Massnahme erhält, wird durch die zuständige
+Fachperson eine Förderplanung erstellt. Bei der Erstellung der Förderplanung wird das zuständige pädagogische Team einbezogen.
+2
+Am Ende der Schulstufe informiert die abgebende Schulleitung die
+aufnehmende Schulleitung über die bisherige Förderung und die mit
+der Förderung befassten Personen, sofern davon auszugehen ist, dass
+die Schülerin oder der Schüler auch in der neuen Schulstufe mit einer
+verstärkten Massnahme oder einem Förderangebot unterstützt werden wird.
+1
+
+§ 21.
+
+Verpflichtungen und Dispensationen
+
+Die Schulleitung kann nach § 66 des Schulgesetzes Schülerinnen und
+Schüler zu zusätzlichem Unterricht und zu Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig ist, oder
+vom Unterricht oder von einzelnen Unterrichtsfächern oder -stunden
+dispensieren.
+1
+
+1.1.2011
+
+86
+
+7
+
+412.750
+
+Kindergärten / Primraschulen / Schulen für Behinderte
+
+VII. ÜBERTRAGUNG VON AUFGABEN AN PRIVATE
+§ 22.
+
+Schulung durch anerkannte nichtstaatliche Sonderschulen
+und durch anerkannte nichtstaatliche Fachzentren
+
+Zur Sicherstellung eines ausreichenden Angebots kann das Erziehungsdepartement anerkannte nichtstaatliche Sonderschulen und anerkannte nichtstaatliche Fachzentren mit Aufgaben im Bereich der
+verstärkten Massnahmen, insbesondere der Sonderschulung, beauftragen.
+2
+Zu diesem Zweck schliesst das Erziehungsdepartement mit der Leistungsanbieterin oder dem Leistungsanbieter eine Leistungsvereinbarung ab. In der Vereinbarung werden insbesondere festgelegt:
+a)
+Art, Umfang und Qualität der Leistungen der Leistungsanbieterin bzw. des Leistungsanbieters;
+b)
+die finanzielle Abgeltung durch den Kanton bzw. die Gemeinden;
+c)
+die Berichterstattung, das Controlling, das Finanz- und Rechnungswesen;
+d)
+die Geltungsdauer und Auflösung der Vereinbarung.
+
+1
+
+§ 23.
+
+Schulung durch eine nicht anerkannte Privatschule im Einzelfall
+
+Besteht für die Schulung und Förderung einer Schülerin oder eines
+Schülers mit besonderem Bildungsbedarf an der Volksschule oder bei
+einer anerkannten Leistungsanbieterin oder einem anerkannten Leistungsanbieter kein geeignetes Angebot, so kann die Leiterin oder der
+Leiter Volksschule eine nicht als Leistungsanbieterin anerkannte Privatschule mit der Schulung und Förderung dieser Schülerin oder dieses Schülers betrauen.
+1
+
+VIII. ANERKENNUNG UND LISTE GEMÄSS DER
+INTERKANTONALEN VEREINBARUNG FÜR SOZIALE
+EINRICHTUNGEN (IVSE)
+§ 24.
+
+Anerkennung von nichtstaatlichen Leistungsanbieterinnen
+und Leistungsanbietern
+
+Nichtstaatliche Leistungsanbieterinnen und Leistungsanbieter im
+Bereich der Sonderschulung bedürfen einer Anerkennung durch die
+Fachstelle Zusätzliche Unterstützung.
+2
+Voraussetzung für die Anerkennung sind, dass die Leistungsanbieterin oder der Leistungsanbieter
+a)
+die Qualitätsstandards der Kantone zur Anerkennung von
+Leistungsanbietern im Bereich der Sonderpädagogik der
+Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) erfüllt;
+b)
+sich an den Lehrplänen der staatlichen Schulen orientiert;
+1
 
 8
 
-SonderschulV
+Sonderpädagogik: V
 
 412.750
 
-3
+c)
 
-Die Eltern und Erziehungsberechtigten beteiligen sich an den Kosten. Die Abteilung Sonderpädagogik legt die Kostenbeteiligung in
-Form von Pauschalbeträgen gemäss den Richtlinien des Erziehungsdepartements fest (Tages-, Wochenend- bzw. Wochenpauschale). Diese
-Pauschalen können für Kinder, deren Eltern und Erziehungsberechtigte Anspruch auf einkommensabhängige Prämienbeiträge gemäss
-§§ 16ff. der Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 7. November 1995 haben, nach Massgabe der
-Einkommensgruppen abgestuft werden.
-4
-Die restlichen Kosten übernimmt entsprechend der Leistungsvereinbarung die zuständige Stelle.
-Fahrten
-§ 22. Schülerinnen und Schüler, die wegen ihrer Behinderung den
-Weg vom Wohnort zum Unterricht oder zu einer pädagogisch-therapeutischen Massnahme nicht selbstständig oder mit zumutbarer Unterstützung der Eltern und Erziehungsberechtigten zurücklegen können,
-haben Anspruch auf Organisation und Finanzierung der Fahrten.
-2
-Für Schülerinnen und Schüler bis und mit der ersten Primarklasse
-entscheidet die Schulleitung der entsprechenden Schule auf Antrag der
-Eltern und Erziehungsberechtigten im Rahmen der Richtlinien der
-Abteilung Sonderpädagogik.
-3
-Für Fahrten ab der zweiten Primarklasse ist eine Abklärung und Stellungnahme durch den Kinder- und Jugendgesundheitsdienst des Gesundheitsdepartements nötig. Die Abteilung Sonderpädagogik bzw.
-die zuständige Gemeindebehörde entscheidet auf Antrag der Eltern
-und aufgrund der Empfehlung durch den Kinder- und Jugendgesundheitsdienst.
-4
-Die Organisation der Fahrten obliegt der entsprechenden Schule.
-5
-Für die Übernahme der Kosten von Fahrten im Zusammenhang mit
-einer pädagogisch-therapeutischen Massnahme entscheidet die zuständige Stelle auf Antrag der Eltern und Erziehungsberechtigten. Sie regelt auch die Verantwortung für die Organisation der Fahrten.
-6
-Die Kosten für die Fahrt vom Wohnort zum Unterricht und zurück
-gehen entsprechend der Leistungsvereinbarung und der bewilligten
-Tarife zulasten der zuständigen Stellen.
-
-9
-1. 10. 2008 80
-
-412.750
-
-Kindergärten / Primarschulen / Schulen für Behinderte
-
-v. anerkennung als schule für kinder und jugendliche
-mit behinderungen (sonderschule)
-Anerkennung als private Sonderschule
-§ 23. Die Anerkennung als private Schule für Kinder und Jugendliche mit Behinderungen (Sonderschule) gemäss § 130 Abs. 3 Schulgesetz kann unter folgenden Voraussetzungen erteilt werden:
-a) Es liegt eine gültige Bewilligung des Regierungsrats als Privatschule vor.
-b) Es werden Leistungen angeboten, die auf die Schulung und Förderung von Schülerinnen und Schülern mit Behinderungen ausgerichtet sind.
-c) Die Schule verfügt über ein Leitbild sowie ein Konzept für dessen
-Umsetzung.
-d) Für jede Schülerin bzw. für jeden Schüler wird ein individueller
-Förderplan erstellt.
-e) Die Lehrpersonen und Personen, die spezielle pädagogische
-Massnahmen durchführen, verfügen über die entsprechenden
-Qualifikationsvoraussetzungen.
-2
-Die Anerkennung als Sonderschule gibt kein Anrecht auf Beiträge
-des Kantons oder der Gemeinden.
-§ 24. Privatschulen, die als Sonderschule anerkannt werden wollen,
-richten ihr Gesuch mit den notwendigen Unterlagen an die Abteilung
-Sonderpädagogik.
-2
-Die Abteilung Sonderpädagogik entscheidet in Form einer Verfügung.
+den Unterricht so gestaltet, dass ein Übertritt einer Schülerin
+oder eines Schülers in ein integratives Angebot der Regelschule möglich ist.
 3
 Die Anerkennung kann befristet, an Bedingungen geknüpft oder mit
 Auflagen verbunden werden. Sie wird widerrufen, wenn die Anerkennungsvoraussetzungen nicht mehr gegeben sind.
-4
-Das Erziehungsdepartement erlässt entsprechende Richtlinien.
-Aufnahme auf die Liste gemäss der Interkantonalen Vereinbarung für
-Soziale Einrichtungen (IVSE)
-§ 25. Die Aufnahme auf die Liste gemäss der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE) kann unter folgenden
-Voraussetzungen erfolgen:
-a) Es liegt eine gültige Bewilligung als Schule für Kinder und Jugendliche mit Behinderungen (Sonderschule) gemäss § 23 vor.
-b) Der Bedarf ist im Rahmen des kantonalen Sonderschulkonzepts
-ausgewiesen.
-c) Die Institution verfügt über eine öffentlich-rechtliche oder private, gemeinnützige Trägerschaft.
-d) Die Gewaltentrennung zwischen Trägerschaft und Betrieb, und
-die Unabhängigkeit des leitenden Organs von der Geschäftsführung werden eingehalten.
-e) Die Leistungen und die Qualität der Leistungen sind definiert und
-die Abgeltung der Leistungen ist in einer Leistungsvereinbarung
-geregelt.
+§ 25.
+
+Aufsicht
+
+Die Fachstelle Zusätzliche Unterstützung übt die Aufsicht über die
+anerkannten nichtstaatlichen Leistungsanbieterinnen und -anbieter
+aus.
+1
+
+§ 26.
+
+Liste gemäss der Interkantonalen Vereinbarung für Soziale
+Einrichtungen (IVSE)
+
+Die Fachstelle Zusätzliche Unterstützung kann dem Sekretariat der
+Konferenz der kantonalen Sozialdirektoren (SODK) Leistungsanbieterinnen und Leistungsanbieter im Bereich der Sonderschulung melden, die auf die Liste gemäss der Interkantonalen Vereinbarung für
+Soziale Einrichtungen (IVSE) aufgenommen werden sollen.
+
+1
+
+2
+
+Nichtstaatliche Leistungsanbieterinnen und Leistungsanbieter können
+gemeldet werden, wenn die folgenden Voraussetzungen erfüllt sind:
+a)
+der Bedarf ist im sonderpädagogischen Konzept ausgewiesen;
+b)
+die nichtstaatliche Leistungsanbieterin oder der nichtstaatliche Leistungsanbieter ist nach § 24 anerkannt;
+c)
+mit der nichtstaatlichen Leistungsanbieterin oder dem nichtstaatlichen Leistungsanbieter wurde eine Leistungsvereinbarung nach § 22 abgeschlossen;
+d)
+die Leistungsanbieterin oder der Leistungsanbieter verfolgt
+einen gemeinnützigen Zweck;
+e)
+die operative und strategische Leitung der nichtstaatlichen
+Leistungsanbieterin oder des nichtstaatlichen Leistungsanbieters sind personell getrennt.
+
+IX. ZUSTÄNDIGKEITEN
+§ 27,
+
+Fachstelle Zusätzliche Unterstützung
+
+Die Fachstelle Zusätzliche Unterstützung ist zuständig für die kantonale Planung, Entwicklung, Beaufsichtigung und übergeordnete Finanzplanung der verstärkten Massnahmen.
+2
+Sie ist die Kontaktstelle zur Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) für den Bereich der Sonderpädagogik.
+1
+
+1.1.2011
+
+86
+
+9
+
+412.750
+§ 28.
+
+Kindergärten / Primraschulen / Schulen für Behinderte
+
+Datenbearbeitung
+
+Die zuständigen Stellen können zum Zweck der Planung, Beratung
+und Kontrolle Personendaten bearbeiten.
+2
+Sie können lnformationen und Daten austauschen, sofern keine besonders schützenswerten Interessen entgegenstehen.
+3
+Es gelten die Bestimmungen des kantonalen Datenschutzgesetzes.
+1
+
+X. RECHTSMITTEL
+§ 29.
+Entscheide der Schulleitungen können in den vom Kanton geführten
+Schulen nach den Bestimmungen des Organisationsgesetzes bei der
+zuständigen Departementsvorsteherin bzw. dem zuständigen Departementsvorsteher angefochten werden, in den von den Gemeinden
+geführten Schulen bei der zuständigen Stelle der Gemeinden.
+2
+Entscheide der Leiterin oder des Leiters Volksschule und der Fachstelle Zusätzliche Unterstützung können nach den Bestimmungen des
+Organisationsgesetzes bei der zuständigen Departementsvorsteherin
+bzw. dem zuständigen Departementsvorsteher angefochten werden,
+Entscheide der zuständigen Stelle der Gemeinden bei der zuständigen
+Stelle der Gemeinden.
+
+1
+
+XI. ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+§ 30.
+
+Gültigkeit der bisherigen Verfügungen
+
+Die auf der Grundlage der Verordnung für die Schulung und Förderung von Kindern und Jugendlichen mit Behinderungen (Sonderschulverordnung) vom 17. Juni 2008 ergangenen Verfügungen behalten ihre Gültigkeit. Bei den Verfügungen betreffend Logopädie oder
+Psychomotorik kann die zuständige Schulleitung einen Wechsel der
+Therapeutin oder des Therapeuten verlangen, wenn die Schule die
+Therapie selber anbietet.
+2
+Die ergangenen Verfügungen für die Privatschulung im Einzelfall
+behalten ihre Gültigkeit.
+1
+
+§ 31.
+
+Anerkannte Sonderschulen
+
+Die nach § 23 der Sonderschulverordnung anerkannten Sonderschulen gelten als anerkannte nichtstaatliche Leistungsanbieterinnen oder
+Leistungsanbieter nach § 24 dieser Verordnung.
+1
 
 10
 
-SonderschulV
+Sonderpädagogik: V
 
 412.750
 
-2
+Schlussbestimmung
+Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2011 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung für die Schulung und Förderung von Kindern und Jugendlichen mit Behinderungen (Sonderschulverordnung) vom 17. Juni 2008 aufgehoben.
 
-Es besteht kein Anrecht auf die Aufnahme auf die Liste gemäss der
-Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE).
-3
-Das Erziehungsdepartement erlässt entsprechende Richtlinien.
-4
-Das Erziehungsdepartement sorgt dafür, dass gemäss IVSE anerkannte Sonderschulen den IVSE-Organen für die Aufnahme auf die
-IVSE-Liste gemeldet werden.
-Anerkennung im Einzelfall
-§ 26. Besteht für die Schulung und Förderung eines Schülers bzw.
-einer Schülerin kein geeignetes Angebot in einer anerkannten Sonderschule, so kann die Abteilung Sonderpädagogik eine private Schule in
-der Region im Einzelfall anerkennen. In diesem Fall regelt sie die Qualitätsanforderungen und erteilt eine schriftliche Kostenübernahmegarantie.
-Qualität
-§ 27. Das Erziehungsdepartement erlässt Richtlinien für Mindeststandards, soweit diese nicht durch Interkantonale Vereinbarungen
-festgelegt sind. Die Richtlinien regeln insbesondere Anforderungen an
-die Strukturqualität, die notwendige Ausbildung für die Leitung, die
-Lehrpersonen und das Betreuungspersonal sowie den Betreuungsschlüssel.
-2
-Die Sonderschulen überprüfen laufend die Qualität ihrer Arbeit.
-Aufsicht
-§ 28. Alle Einrichtungen bzw. Angebote gemäss dieser Verordnung
-unterstehen der Aufsicht der Abteilung Sonderpädagogik.
-§ 29. Die Abteilung Sonderpädagogik achtet darauf, dass Abklärungen bezüglich Anspruch auf Leistungen der Sonderschulung und
-Durchführung von Massnahmen der Sonderschulung soweit wie möglich getrennt werden.
+1.1.2011
 
-vi. leistungsvereinbarungen
-§ 30. Die Abteilung Sonderpädagogik kann zur Sicherstellung des
-Angebots mit staatlichen und privaten Leistungsanbietern Leistungsvereinbarungen abschliessen.
-2
-Leistungsvereinbarungen umschreiben die Leistungen, die Qualität
-der Leistungen und die Abgeltung der Leistungen.
-3
-Leistungsvereinbarungen sind zu befristen. Die Vertragsdauer beträgt maximal vier Jahre.
-4
-Für private Leistungserbringer gilt sinngemäss das Subventionsgesetz vom 18. Oktober 1984.
-5
-Das Erziehungsdepartement kann entsprechende Richtlinien erlassen.
+86
 
 11
-1. 10. 2008 80
-
-412.750
-
-Kindergärten / Primarschulen / Schulen für Behinderte
-
-vii. sonderschulleitungskonferenz, informationen
-für lehrpersonen
-Sonderschulleitungskonferenz
-§ 31. Die Leitungen der Schulen für Kinder und Jugendliche mit Behinderungen im Kanton sowie von ausserkantonalen Sonderschuleinrichtungen, mit denen der Kanton eine Leistungsvereinbarung abgeschlossen hat, bilden die Sonderschulleitungskonferenz.
-2
-Die Konferenz koordiniert Massnahmen zur Qualitätssicherung. Sie
-kann zu aktuellen Fragen der Sonderschulung Stellung nehmen.
-3
-Der Sonderschulleitungskonferenz gehört je eine Vertretung der
-Leitung der Einrichtung an. Die Leitungen der Abklärungsstellen und
-weiterer Durchführungsstellen können zu den Konferenzen eingeladen werden. Sie haben beratende Stimme.
-4
-Die Sonderschulleitungskonferenz konstituiert sich selbst.
-Informationen für Lehrpersonen von Sonderschulen
-§ 32. Die Abteilung Sonderpädagogik kann Lehr- und Betreuungspersonen schriftlich informieren oder zu Informationsveranstaltungen
-bzw. Konferenzen einladen. Die Leitungen der Sonderschulen und der
-übrigen Einrichtungen leiten Informationen oder Einladungen weiter
-oder stellen auf Anfrage die Adressen der Lehrpersonen zur Verfügung.
-
-viii. anordnungen und rechtsmittel
-Mitwirkungspflicht
-§ 33. Eltern, Erziehungsberechtigte, Lehrpersonen, Schulleitungen
-und weitere Beteiligte sind verpflichtet, den zuständigen Behörden die
-erforderlichen Auskünfte vollständig und wahrheitsgemäss zu erteilen
-sowie die entsprechenden Unterlagen vorzulegen.
-Begründung und Rechtsmittelbelehrung
-§ 34. Die Behörde kann auf Begründung und Rechtsmittelbelehrung
-verzichten, wenn die Verfügung den Begehren der Gesuchstellenden
-voll entspricht und die Gesuchstellenden keine Begründung verlangen.
-
-12
-
-SonderschulV
-
-412.750
-
-Rekursverfahren
-§ 35. Gegen Verfügungen der Abteilung Sonderpädagogik, welche
-gemäss dieser Verordnung und deren Ausführungsbestimmungen ergehen, kann nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrats und der Verwaltung des Kantons BaselStadt vom 22. April 1976 bei der zuständigen Departementsvorsteherin
-bzw. beim zuständigen Departementsvorsteher Rekurs eingereicht
-werden.
-2
-Gegen Verfügungen der zuständigen Gemeindebehörden kann gemäss den Bestimmungen der Gemeindeordnung an den Gemeinderat
-rekurriert werden. Gegen Entscheide des Gemeinderats kann gemäss
-den kantonalen Bestimmungen Rekurs an den Regierungsrat ergriffen
-werden.
-ix. übergangsbestimmungen
-§ 36. Bisher von der Abteilung Sonderpädagogik erteilte Bewilligungen zur Schulung und Förderung von Kindern mit Behinderungen und
-Bewilligungen an behinderungsbedingte Transportkosten behalten
-ihre Gültigkeit.
-§ 37. Legasthenietherapeutinnen und -therapeuten mit anerkannter
-Ausbildung sind für die Behandlung von Lese- und Rechtschreibestörungen bzw. Störungen des mathematischen Denkens schulischen Heilpädagoginnen bzw. schulischen Heilpädagogen gleichgestellt.
-
-x. schlussbestimmungen
-Diese Verordnung ist zu publizieren. Sie wird am 1. August 2008
-wirksam. Die Bestimmungen von § 3, § 8, § 9, § 13, § 14, § 17, § 18, § 19,
-§ 20, § 21, § 22, welche die Zuständigkeit der Gemeinden Bettingen und
-Riehen für Kinder im Primarschulalter betreffen, werden am 1. August
-2009 wirksam.
-Die Verordnung betreffend die Ausrichtung von Beiträgen an die
-Schulung behinderter Kinder vom 31. Mai 1983 und die Verordnung
-betreffend Abklärung und Behandlung von Sprachgebrechen bei Kindern und Jugendlichen bis zum vollendeten 18. Lebensjahr vom 22. Dezember 1998 werden am 1. August 2008 aufgehoben.
-
-13
-1. 10. 2008 80
