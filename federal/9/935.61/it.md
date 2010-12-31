@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Legge federale del 23 giugno 2000 sulla libera circolazione degli avvocati (Legge sugli avvocati, LLCA)"
 short: "LLCA"
 lang: "it"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20090601-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla libera circolazione degli avvocati
 935.61
 
 (Legge sugli avvocati, LLCA)
-del 23 giugno 2000 (Stato 1° giugno 2009)
+del 23 giugno 2000 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 95 della Costituzione federale1;
@@ -49,7 +49,13 @@ possono esercitare la rappresentanza in giudizio.4
 
 catura in uno Stato membro dell’UE o dell’AELS5 con uno dei titoli professionali
 elencati nell’allegato.
+Art. 3
 
+Rapporti con il diritto cantonale
+
+1 Rimane salvo il diritto dei Cantoni di stabilire, nei limiti della presente legge, le
+
+esigenze cui è subordinato l’ottenimento della patente di avvocato.
 RU 2002 863
 1
 RS 101
@@ -59,24 +65,17 @@ RS 0.142.112.681
 FF 1999 4983
 4
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002
-(RU 2002 2134 2135; FF 2002 2381).
+(RU 2002 2134; FF 2002 2381).
 5
 Nuova espr. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002
-(RU 2002 2134 2135; FF 2002 2381). E stato tenuto conto di questa modifica in
-tutto il presente testo.
+(RU 2002 2134; FF 2002 2381). Di detta mod. è tenuto conto in tutto il presente testo.
 
 1
 
 935.61
-Art. 3
 
 Servizi
 
-Rapporti con il diritto cantonale
-
-1 Rimane salvo il diritto dei Cantoni di stabilire, nei limiti della presente legge, le
-
-esigenze cui è subordinato l’ottenimento della patente di avvocato.
 2 Lo stesso vale per il diritto dei Cantoni di abilitare i titolari delle patenti di avvo-
 
 cato da essi rilasciate a esercitare la rappresentanza dinanzi alle loro autorità giudiziarie.
@@ -135,20 +134,24 @@ di cui agli articoli 7 e 8.
 4 Le iscrizioni nel registro cantonale possono essere impugnate mediante ricorso
 
 anche dall’associazione degli avvocati del Cantone interessato.
-
-2
-
-Legge sugli avvocati
-
 Art. 76
-
-935.61
 
 Condizioni di formazione
 
 1 Per poter essere iscritto nel registro, l’avvocato dev’essere titolare di una patente. I
 
 Cantoni possono rilasciare la patente soltanto alle seguenti condizioni:
+6
+
+2
+
+Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4399; FF 2005 5907).
+
+Legge sugli avvocati
+
+935.61
+
 a.
 
 studi in giurisprudenza conclusi con l’ottenimento di una licenza o di un
@@ -177,9 +180,12 @@ a.
 
 avere l’esercizio dei diritti civili;
 
-b.7 non aver subìto condanne penali pronunciate per fatti incompatibili con la
+b.7
+
+non aver subìto condanne penali pronunciate per fatti incompatibili con la
 professione di avvocato, salvo che tali condanne non figurino più negli
 estratti del casellario giudiziale destinati a privati;
+
 c.
 
 non essere gravato da attestati di carenza di beni;
@@ -197,25 +203,13 @@ Art. 9
 Radiazione dal registro
 
 L’avvocato che non adempie più una delle condizioni di iscrizione è radiato dal registro.
-
-6
-7
-
-Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4399 4400; FF 2005 5907).
-Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4399 4400; FF 2005 5907).
-
-3
-
-935.61
 Art. 10
-
-Servizi
 
 Consultazione del registro
 
 1 Il registro può essere consultato:
+
+7
 
 a.
 
@@ -228,6 +222,15 @@ dalle autorità giudiziarie e amministrative degli Stati membri dell’UE o
 dell’AELS dinanzi alle quali un avvocato iscritto nel registro esercita le sue
 attività;
 
+Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4399; FF 2005 5907).
+
+3
+
+935.61
+
+Servizi
+
 c.
 
 dalle autorità cantonali di sorveglianza degli avvocati;
@@ -239,6 +242,12 @@ dall’avvocato, per le indicazioni che lo concernono.
 2 Chiunque ha il diritto di sapere se un avvocato è iscritto nel registro e se è sospeso
 
 o definitivamente escluso dall’esercizio dell’avvocatura.
+Art. 10a8
+
+Notifica
+
+I dati del registro necessari per l’attribuzione e l’utilizzo del numero d’identificazione delle imprese ai sensi della legge federale del 18 giugno 20109 sul numero
+d’identificazione delle imprese sono inoltre comunicati all’Ufficio federale di statistica.
 Art. 11
 
 Denominazione professionale
@@ -254,11 +263,6 @@ Art. 12
 Regole professionali
 
 L’avvocato è soggetto alle regole professionali seguenti:
-
-8
-
-4
-
 a.
 
 esercita la professione con cura e diligenza;
@@ -284,20 +288,27 @@ prima della conclusione di una causa, non può stipulare un accordo nel quale
 il suo cliente s’impegni a versargli parte dei proventi della causa anziché
 onorari; non può inoltre impegnarsi a rinunciare all’onorario in caso di soccombenza;
 
-f.8
-
-dev’essere assicurato contro le conseguenze della sua responsabilità civile
+f.10 dev’essere assicurato contro le conseguenze della sua responsabilità civile
 professionale secondo la natura e l’entità dei rischi connessi con la sua attività; la copertura assicurativa deve ammontare almeno a 1 milione di franchi
-all’anno; in luogo dell’assicurazione di responsabilità civile possono essere
-fornite garanzie equivalenti;
 
+8
+9
+10
+
+4
+
+Introdotto dal n. 3 dell'all. alla LF del 18 giu. 2010 sul numero d’identificazione delle
+imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
+RS 431.03
 Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4399 4400, 2007 2785; FF 2005 5907).
+(RU 2006 4399, 2007 2785; FF 2005 5907).
 
 Legge sugli avvocati
 
 935.61
 
+all’anno; in luogo dell’assicurazione di responsabilità civile possono essere
+fornite garanzie equivalenti;
 g.
 
 è tenuto ad assumere le difese d’ufficio e ad accettare i mandati di gratuito
@@ -332,7 +343,7 @@ Autorità cantonale di sorveglianza
 
 Ogni Cantone designa un’autorità incaricata della sorveglianza degli avvocati che
 esercitano la rappresentanza in giudizio nel suo territorio.
-Art. 159
+Art. 1511
 
 Obbligo di comunicazione
 
@@ -353,15 +364,11 @@ Procedimento disciplinare in un altro Cantone
 
 cato non iscritto nel registro cantonale ne informa l’autorità di sorveglianza del
 Cantone nel cui registro è iscritto l’avvocato.
-2 Se intende infliggere una misura disciplinare, consente all’autorità di sorveglianza
 
-del Cantone nel cui registro è iscritto l’avvocato di presentare osservazioni sul
-risultato dell’inchiesta.
-
-9
+11
 
 Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4399 4400; FF 2005 5907).
+(RU 2006 4399; FF 2005 5907).
 
 5
 
@@ -369,6 +376,10 @@ Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 200
 
 Servizi
 
+2 Se intende infliggere una misura disciplinare, consente all’autorità di sorveglianza
+
+del Cantone nel cui registro è iscritto l’avvocato di presentare osservazioni sul
+risultato dell’inchiesta.
 3 L’esito del procedimento è notificato all’autorità di sorveglianza del Cantone nel
 
 cui registro è iscritto l’avvocato.
@@ -439,7 +450,6 @@ dopo essere stati pronunciati.
 2 La sospensione dall’esercizio dell’avvocatura è cancellata dal registro dieci anni
 
 dopo la fine della sua validità.
-
 6
 
 Legge sugli avvocati
@@ -644,35 +654,8 @@ Art. 35
 
 Diritto vigente: abrogazione e modifica
 
-La legge federale del 16 dicembre 194310 sull’organizzazione giudiziaria è modificata come segue:
-Ingresso
-…
-Art. 29 cpv. 2
-…
-Art. 29 cpv. 3
-3 Abrogato
-
-10
-
-10
-
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
-784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
-1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886
-art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1,
-1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945
-all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498
-all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118
-all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114
-n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1,
-2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719
-all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
-
-Legge sugli avvocati
-
+...12
 Art. 36
-
-935.61
 
 Diritto transitorio
 
@@ -686,25 +669,36 @@ Referendum ed entrata in vigore
 2 Il Consiglio federale ne determina l’entrata in vigore. Gli articoli 2 capoversi 2 e 3
 
 e 10 capoverso 1 lettera b e le sezioni 4, 5 e 6 entrano in vigore soltanto in caso di
-entrata in vigore dell’Accordo del 21 giugno 199911 tra la Confederazione Svizzera,
+entrata in vigore dell’Accordo del 21 giugno 199913 tra la Confederazione Svizzera,
 da una parte, e la Comunità europea e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
-3 Per i cittadini di Stati membri dell’AELS, l’articolo 2 capoversi 2 e 3 e l’artico-
 
-lo 10 capoverso 1 lettera b cosí come le sezioni 4, 5 e 6 entrano in vigore unicamente in caso di entrata in vigore della legge federale del 14 dicembre 200112 relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo
-del 21 giugno 2001 di emendamento della Convenzione del 4 gennaio 1960 istitutiva
-dell’Associazione europea di libero scambio (AELS).13
-Data dell’entrata in vigore: 1° giugno 200214
-
-11
 12
 13
-14
 
+10
+
+La modifica può essere consultata alla RU 2002 863.
 RS 0.142.112.681
+
+Legge sugli avvocati
+
+935.61
+
+3 Per i cittadini di Stati membri dell’AELS, l’articolo 2 capoversi 2 e 3 e l’artico-
+
+lo 10 capoverso 1 lettera b cosí come le sezioni 4, 5 e 6 entrano in vigore unicamente in caso di entrata in vigore della legge federale del 14 dicembre 200114 relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo
+del 21 giugno 2001 di emendamento della Convenzione del 4 gennaio 1960 istitutiva
+dell’Associazione europea di libero scambio (AELS).15
+Data dell’entrata in vigore: 1° giugno 200216
+
+14
+15
+16
+
 RU 2002 685. Questa L è entrata in vigore il 1° giu. 2002.
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002
-(RU 2002 2134 2135; FF 2002 2381).
-DF del 24 apr. 2002 (RU 2002 872)
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002 (RU 2002 2134;
+FF 2002 2381).
+DCF del 24 apr. 2002
 
 11
 
@@ -712,7 +706,7 @@ DF del 24 apr. 2002 (RU 2002 872)
 
 Servizi
 
-Allegato15
+Allegato17
 (art. 21 cpv. 1 e 27 cpv. 1)
 
 Elenco dei titoli professionali negli Stati membri dell’UE e
@@ -745,20 +739,20 @@ Romania
 Slovacchia
 Slovenia
 
-15
+17
 
 12
 
 Rechtsanwalt
 Avocat/Advocaat/Rechtsanwalt
 Aдвокат
-Δικηγόρος
+ό
 Advokat
 Vandeadvokaat
 Asianajaja/Advokat
 Avocat
 Rechtsanwalt
-Δικηγοροζ
+
 Barrister, Solicitor
 Lögmaur
 Avvocato
@@ -780,9 +774,8 @@ Odvetnik/Odvetnica
 Aggiornato dal n. I della LF del 22 mar. 2002 (RU 2002 2134; FF 2002 2381) e dall’art. 2
 n. 16 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera circolazione delle persone
 ai nuovi Stati membri della CE e misure collaterali) (RU 2006 979; FF 2004 5203 5863)
-(RU 2006 979; FF 2004 5203 5863) e dall’art. 3 n. 12 del DF del 13 giu. 2008
-(rinnovo dell’Acc. sulla libera circolazione delle persone ed estensione alla Bulgaria e
-alla Romania), in vigore dal 1° giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
+(RU 2006 979; FF 2004 5203 5863) e dall’art. 3 n. 12 del DF del 13 giu. 2008 (rinnovo
+dell’Acc. sulla libera circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal 1° giu. 2009 (RU 2009 2411; FF 2008 1823).
 
 935.61
 
