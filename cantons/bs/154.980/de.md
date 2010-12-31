@@ -1,201 +1,189 @@
 ---
 jurisdiction: "BS"
 number: "154.980"
-title: "Verordnung betreffend die Gebühren für die Strafverfolgungsbehörden"
+title: "Verordnung betreffend die Verfahrenskosten für die Strafverfolgungsbehörden"
 lang: "de"
-version: "2004-05-01"
-source: "https://www.lexfind.ch/tolv/11873/de"
+version: "2011-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.980/versions/3193/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3034"
-format: "pdf"
+format: "lexwork"
 ---
 
-Strafverfolgungsbehörden: Gebührenverordnung
-
 154.980
 
-Verordnung betreffend
-die Gebühren für die Strafverfolgungsbehörden
-(Gebührenverordnung für die Strafverfolgungsbehörden)
-Vom 20. April 2004
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 4 des Gesetzes über die Verwaltungsgebühren vom 9. März 19721) sowie auf § 34
-der Strafprozessordnung vom 8. Januar 19972), beschliesst:
-Verfahrenskosten
-§ 1. Die verfahrensleitende Strafverfolgungsbehörde (die Staatsanwaltschaft oder die Behörde nach § 5 StPO) belastet als Verfahrenskosten in allen von ihr geführten Verfahren:
-a) ihre Kosten und Auslagen;
-b) die in dieser Verordnung aufgeführten Gebühren für Ermittlungshandlungen, Verfügungen und besondere Verrichtungen;
-c) eine Gebühr bei Abschluss des Verfahrens.
-2
-Vorbehalten bleiben die besonderen Bestimmungen des Gesetzes
-über die Jugendstrafrechtspflege.3)
-Kosten und Auslagen
-§ 2. Die Kosten und Auslagen umfassen insbesondere:
-a) die an Zeuginnen und Zeugen, Auskunftspersonen und Geschädigte für die Teilnahme an Untersuchungshandlungen ausbezahlten Entschädigungen;
-b) die Vergütungen an Sachverständige;
-c) die Wegpauschale für Dienstfahrten pro Einsatz;
-d) die Transport-, Unterkunfts- und Verpflegungsauslagen bei Amtshandlungen;
-e) die Kosten und Auslagen für Ermittlungshandlungen, Gutachten
-und Einsatz technischer Geräte;
-f) die durch Untersuchungshaft erwachsenden verrechenbaren Kosten und Auslagen;
-g) die Taxen für Post, Telefon, Telefax und Kurierdienste;
-h) Kosten bei Verkehrsdelikten gemäss Gebührenverordnung der
-Verkehrsabteilung der Kantonspolizei in Fällen, die von den Strafverfolgungsbehörden weiterverfolgt werden.
+Verordnung betreffend die Verfahrenskosten für die Strafverfolgungsbehörden
 
-1)
+Vom 2. November 2010 (Stand 1. Januar 2011)
 
-SG 153.800.
-SG 257.100.
-3)
-§ 1 Abs. 2: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt die Jugendstrafprozessordnung vom 15. 11. 2006 (SG 257.500).
-2)
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 1. 2007 75
+gestützt auf § 4 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972[^1] sowie auf Art. 445 und 424 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^2],
 
-154.980
+beschliesst:
 
-Gerichte / Staatsanwaltschaft / Strafverfolgungsbehörden
+###### § 1 Verfahrenskosten
 
-Ermittlungshandlungen, Verfügungen und besondere Amtshandlungen
-§ 3. Für die nachstehend aufgeführten Ermittlungshandlungen, Verfügungen und besonderen Amtshandlungen werden folgende Gebühren erhoben:
-Fr.
-a) Schriftliche Vorladung . . . . . . . . . . . . . . . . . . . . . . . .
-50.–
-bei Zustellung durch die Polizei . . . . . . . . . . . . . . . . .
-100.–
-b) Vorführungsbefehl . . . . . . . . . . . . . . . . . . . . . . . . . . .
-100.–
-c) Verwahrung und Verwaltung von Effekten . . . . . . .
-100.–
-d) Vornahme von Hausdurchsuchungen und Durchsuchungen von Sachen, Papieren und Datenträgern,
-Kontrollen, Rekonstruktionen, Augenscheinen
-Grundgebühr und erste Stunde . . . . . . . . . . . . . . . . .
-400.–
-pro weitere angebrochene Stunde . . . . . . . . . . . . . . .
-100.–
-multipliziert mit der Anzahl der beteiligten Mitarbeitenden
-e) Lagerung, Verwaltung und Vernichtung von sichergestellten und beschlagnahmten Gegenständen und
-Betäubungsmitteln sowie Verwaltung von Vermögenswerten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-100.– bis
-5000.–
-f) Einholen eines Strafregisterauszuges . . . . . . . . . . . .
-50.–
-g) Erlass und Revokation von Kollektiv-, Verbreitung
-national-, ST- oder IP-Meldungen . . . . . . . . . . . . . . .
-150.–
-h) Ripol-Ausschreiben (Personen) kantonal oder
-schweizerisch inkl. Revokation . . . . . . . . . . . . . . . . .
-150.–
-i) Ripol-Ausschreiben (Deliktsgut) kantonal oder
-schweizerisch inkl. Revokation
-Grundgebühr und erste Stunde . . . . . . . . . . . . . . . . .
-150.–
-pro weitere angebrochene Stunde . . . . . . . . . . . . . . .
-100.–
-k) Einholen von Auskünften bei anderen Amtsstellen
-(z. B. Betreibungsamt, Handelsregister etc.) . . . . . . .
-50.–
-l) Einholen von Auskünften bei Banken, Versicherungen etc. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-100.–
-m) Entscheid der Ersten Staatsanwältin oder des Ersten Staatsanwalts über Einsprachen in offensichtlich
-unbegründeten Fällen . . . . . . . . . . . . . . . . . . . . . . . . .
-50.– bis
-500.–
-n) Berichte und Gutachten der Revisorinnen und Revisoren sowie anderer Spezialistinnen und Spezialisten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-500.– bis
-20 000.–
-Besondere Kosten
-§ 4. Als besondere Kosten werden belastet:
-a) effektive Sektionskosten bei aussergewöhnlichen Todesfällen dem
-Nachlass;
-b) Kosten bei unentschuldigtem Ausbleiben von Vorgeladenen gemäss § 64 Abs. 2 StPO, insbesondere solche für Dolmetscherinnen
-und Dolmetscher, Zeuginnen und Zeugen, Sachverständige und
-einvernehmende Personen, den Säumigen.
+<sup>1</sup> Die Strafverfolgungsbehörden gemäss § 3 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) belasten den kostenpflichtigen Personen als Verfahrenskosten in allen von ihnen geführten Verfahren:
 
-2
+- a) ihre Gebühren zur Deckung des Aufwands;
+- b) die verrechenbaren Auslagen;
+- c) eine Gebühr bei Abschluss des Verfahrens.
 
-Strafverfolgungsbehörden: Gebührenverordnung
+###### § 2 Auslagen
 
-154.980
+<sup>1</sup> Die Auslagen umfassen insbesondere:
 
-Abschlussgebühren
-§ 5. Für den Verfahrensabschluss werden folgende Gebühren erhoben:
-a) Gebühr bei Abschluss des Verfahrens (Anklageerhebung, Verzeigung, Verwarnung, Einstellung)
-Fr.
-für jede kostenpflichtige Person . . . . . . . . . . . . . . . . .
-200.– bis
-10 000.–
-in ausserordentlichen Fällen . . . . . . . . . . . . . . . . . . . bis 50 000.–
-b) Gebühr bei Abschluss eines Rechtshilfeverfahrens,
-wenn von der betroffenen Person ausdrücklicher
-Erlass einer begründeten Schlussverfügung verlangt
-wird . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-200.– bis
-5000.–
-Gebührenbemessung
-§ 6. Wo in den §§ 3 und 4 ein Mindest- und ein Höchstgebührenansatz
-festgesetzt ist, wird die Gebühr nach Massgabe der aufgewendeten Arbeitszeit und der Bedeutung der Sache sowie unter Berücksichtigung
-des Verhaltens und der Leistungsfähigkeit der oder des Kostenpflichtigen bemessen.
-Zusätzliche Handlungen der Strafverfolgungsbehörden
-§ 7. Für zusätzliche Handlungen der Strafverfolgungsbehörden gelten folgende Gebühren, die vom Pflichtigen direkt zu entrichten sind:
-a) Gewährung von Akteneinsicht, Auskunftserteilung
-über ein Verfahren
-Fr.
-Grundgebühr und erste Stunde . . . . . . . . . . . . . . . . .
-100.–
-jede weitere Stunde . . . . . . . . . . . . . . . . . . . . . . . . . . .
-40.–
-Unmittelbar Beteiligte, denen nach Strafprozessordnung Verfahrensrechte zustehen (anzeigestellende Personen, Angeschuldigte und deren Verteidigung, Opfer, Geschädigte und deren Unfallversicherung, Klagende sowie die Beklagten im Privatklageverfahren), haben keine Gebühren zu entrichten.
-b) Anfertigung von Fotokopien inkl. Bearbeitungsgebühr für
-– Angeschuldigte und Geschädigte . . . pro Seite
-3.–
-– Dritte (z.B. Versicherungsgesellschaften)
-1–15 Seiten
-80.–
-– für jede weitere Fotokopie . . . . . . . . . . . . . . . . . . .
-3.–
-c) – Diebstahlsanzeige, Auffindungs-, Vermittlungsgebühr
-– bei Fahrrädern . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35.–
-– bei Motorfahrrädern . . . . . . . . . . . . . . . . . . . . . . .
-80.–
-– bei Motorrädern . . . . . . . . . . . . . . . . . . . . . . . . . . .
-150.–
+- a) Kosten für die amtliche Verteidigung und unentgeltliche Verbeiständung gemäss Tarif für amtliche Verteidigerinnen und amtliche Verteidiger (§ 27 EG StPO);
+- b) Kosten für Übersetzungen;
+- c) Entschädigungen für Sachverständige, insbesondere Kosten für Gutachten und Berichte;
+- d) Kosten für die Mitwirkung anderer Behörden;
+- e) Post-, Telefon- und ähnliche Spesen;
+- f) an Zeuginnen und Zeugen sowie Auskunftspersonen für die Teilnahme an Ermittlungs- und Untersuchungshandlungen ausbezahlte Entschädigungen;
+- g) durch vorläufige Festnahme, Untersuchungshaft sowie Ersatzmassnahmen an Stelle der Untersuchungshaft erwachsene Kosten und Auslagen;
+- h) Publikationskosten.
 
-3
-1. 1. 2007 75
+###### § 3 Entschädigung der Zeuginnen und Zeugen sowie der Auskunftspersonen
 
-154.980
+<sup>1</sup> Zeuginnen und Zeugen sowie die Auskunftspersonen werden für die notwendigen und belegten Spesen sowie den durch Belege nachgewiesenen Erwerbsausfall – maximal CHF 100 pro Stunde – angemessen entschädigt.
 
-Gerichte / Staatsanwaltschaft / Strafverfolgungsbehörden
+<sup>2</sup> Spesenentschädigungen richten sich nach den für Dienstreisen des Staatspersonals geltenden Bestimmungen der Spesenverordnung.
 
-d) Ermittlung der Halterin oder des Halters eines Fahrzeuges ohne Vorliegen einer Diebstahlsanzeige . . .
-40.–
-e) Mahngebühren betreffend Abholen von Fahrzeugen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-20.–
-f) Aufbewahrung von Fahrzeugen, Motorfahrrädern
-und Motorrädern
-– wird das Fahrzeug innert 10 Tagen nach Versand
-der Fundmeldung nicht abgeholt, kostet die Aufbewahrung nach Ablauf dieser Frist
-– Fahrräder und Motorfahrräder . . . . . . . . . . . . . . . 3.– pro Tag
-– Motorräder bis und mit 125 ccm . . . . . . . . . . . . . . 6.– pro Tag
-g) Verwertungsgebühr (Verwaltungsaufwand) für
-– Fahrräder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-25.–
-– Motorfahrräder . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-35.–
-– Motorräder bis und mit 125 ccm . . . . . . . . . . . . . .
-50.–
-zuzüglich die effektiven Kosten der Verschrottungsfirma gemäss Rechnungsstellung
-2
-Die Gebühren gemäss Abs. 1 lit. c–g werden auch im Falle eines Verzichts des Berechtigten auf die Rückgabe des Fahrzeugs geschuldet.
-Akteneinsicht
-§ 8. Die zur Akteneinsicht berechtigten Behörden sowie die offiziellen Opferhilfestellen haben für Akteneinsicht sowie Erstellen von
-Fotokopien keine Gebühren zu entrichten.
-Rekurs
-§ 9. Gegen Kostenverfügungen der Strafverfolgungsbehörden kann
-ausschliesslich nach den Vorschriften der Strafprozessordnung der Rekurs ergriffen werden.
-Diese Verordnung ist zu publizieren; sie wird auf den 1. Mai 2004
-wirksam. Auf den gleichen Zeitpunkt wird die Gebührenverordnung
-für die Strafverfolgungsbehörden vom 16. Dezember 1997 aufgehoben.
+<sup>3</sup> Bedürfen Zeuginnen und Zeugen oder Auskunftspersonen wegen besonderer Umstände einer Begleitperson, so richten sich deren Ansprüche nach dieser Bestimmung.
 
-4
+###### § 4 Gebühren zur Deckung des Aufwands
+
+<sup>1</sup> Der Aufwand umfasst insbesondere:
+
+- a) Wegpauschale für Dienstfahrten pro Einsatz;
+- b) Transport-, Unterkunfts- und Verpflegungsauslagen bei Amtshandlungen;
+- c) Kosten und Auslagen für Ermittlungs- und Untersuchungshandlungen;
+- d) Kosten für den Einsatz technischer Geräte.
+
+###### § 5 Ermittlungs- und Untersuchungshandlungen
+
+<sup>1</sup> Für die nachstehend aufgeführten Ermittlungs- und Untersuchungshandlungen werden folgende Gebühren erhoben:
+
+- a) [^3]
+  -  Schriftliche Vorladung: CHF 50
+  -  bei Zustellung durch die Polizei: CHF 100
+- b) Vorführungsbefehl: CHF 100
+- c) Verwahrung und Verwaltung von Effekten: CHF 100
+- d) Vornahme von Hausdurchsuchungen, Durchsuchungen von Aufzeichnungen, Personen und Gegenständen, Rekonstruktionen, Augenscheinen
+  -  Grundgebühr und erste Stunde: CHF 400
+  -  pro weitere angebrochene Stunde: CHF 100
+- . multipliziert mit der Anzahl der beteiligten Mitarbeitenden
+- e) Lagerung, Verwaltung und Vernichtung von sichergestellten und beschlagnahmten Gegenständen und Betäubungsmitteln sowie Verwaltung von Vermögenswerten : CHF 100 bis 5'000
+- f) Einholen eines Strafregisterauszuges: CHF 50
+- g) Erlass und Revokation von Kollektiv-, Verbreitung national-, ST- oder IP-Meldungen: CHF 150
+- h) Ripol-Ausschreiben (Personen) kantonal oder schweizerisch inkl. Revokation: CHF 150
+- i) Ripol-Ausschreiben (Deliktsgut) kantonal oder schweizerisch inkl. Revokation
+  -  Grundgebühr und erste Stunde: CHF 150
+  -  pro weitere angebrochene Stunde: CHF 100
+- k) Einholen von Auskünften bei anderen Amtsstellen (z.B. Betreibungsamt, Handelsregister, Steuerbehörde, etc.): CHF 50
+- l) Einholen von Auskünften bei Banken, Versicherungen etc.: CHF 100
+- m) Berichte und Gutachten der Revisorinnen und Revisoren sowie anderer Spezialistinnen und Spezialisten: CHF 500 bis 20'000
+
+###### § 6 Abschlussgebühren
+
+<sup>1</sup> Für den Verfahrensabschluss werden folgende Gebühren erhoben:
+
+- a)
+  -  Gebühr bei Abschluss des Verfahrens durch Anklageerhebung (auch im abgekürzten Verfahren), Einstellungsverfügung oder Nichtanhandnahmeverfügung für jede kostenpflichtige Person: CHF 200 bis 10'000
+  -  in ausserordentlichen Fällen: bis CHF 50'000
+- b)
+  -  Gebühr bei einem selbständigen Massnahmeverfahren: CHF 200 bis 10'000
+  -  in ausserordentlichen Fällen: bis CHF 50'000
+- c) Gebühr bei Abschluss eines Rechtshilfeverfahrens, wenn von der betroffenen Person ausdrücklicher Erlass einer begründeten Schlussverfügung verlangt wird: CHF 200 bis 5'000
+
+###### § 7 Gebühren im Strafbefehlsverfahren
+
+<sup>1</sup> Im Strafbefehlsverfahren werden von der Staatsanwaltschaft oder gemäss § 44 EG StPO von der Inkassostelle nachfolgende Gebühren erhoben:
+
+- a)
+  -  Gebühr bei Abschluss des Verfahrens durch Erlass eines Strafbefehls: CHF 200 bis 10'000
+  -  in ausserordentlichen Fällen: bis CHF 50'000
+- b)
+  -  Gebühr bei Rückzug einer Einsprache gegen einen Strafbefehl: CHF 50 bis 1'200
+  -  in ausserordentlichen Fällen: bis CHF 4'000
+- c)
+  -  Selbständiger nachträglicher Entscheid (z.B. Umwandlung von Bussen oder Geldstrafen, Ratenzahlungen etc.): CHF 50 bis 1'200
+  -  in ausserordentlichen Fällen: CHF 4'000
+- d) Gebühr bei Ablehnung eines Gesuches um Wiederherstellung einer Frist: CHF 50 bis 1'200
+
+###### § 8 Gebühren im Jugendstrafverfahren
+
+<sup>1</sup> Im Jugendstrafverfahren werden die folgenden Gebühren erhoben:
+
+- a) Gebühr bei Abschluss des Verfahrens durch Anklageerhebung, Erlass eines Strafbefehls oder Einstellungsverfügung für jede kostenpflichtige Person: CHF 30 bis 500
+- b) Gebühr bei Erlass eines selbständigen nachträglichen Entscheids (z.B. Umwandlung von persönlicher Leistung und Busse, Widerruf einer bedingten Strafe etc.): CHF 30 bis 500
+- c) Gebühr bei Erlass einer Verfügung über Weiterführung, Änderung oder Aufhebung einer Schutzmassnahme: CHF 30 bis 500
+- d) Gebühr bei Abschluss eines Rechtshilfeverfahrens, wenn von der betroffenen Person ausdrücklicher Erlass einer begründeten Schlussverfügung verlangt wird: CHF 30 bis 500
+
+<sup>2</sup> Die Gebühren zur Deckung des Aufwands und die verrechenbaren Auslagen im Jugendstrafverfahren richten sich nach dieser Verordnung.
+
+<sup>3</sup> Auf die Erhebung von Verfahrenskosten kann aus besonderen Gründen verzichtet werden.
+
+###### § 9 Gebühr für Akteneinsicht
+
+<sup>1</sup> Für die Einsichtnahme in Akten durch sowie die Auskunftserteilung über ein Verfahren an Dritte, nicht aber durch und an Parteien oder andere Verfahrensbeteiligte, denen gemäss Art. 105 Abs. 2 StPO zur Wahrung ihrer Interessen Parteirechte zustehen, wird nachfolgende Gebühr, die von der pflichtigen Person direkt zu entrichten ist, erhoben:
+
+- a) Grundgebühr und erste Stunde: CHF 100
+- b) jede weitere Stunde: CHF 40
+
+<sup>2</sup> Die zur Akteneinsicht berechtigten Behörden sowie die offiziellen Opferhilfestellen haben für die Akteneinsicht sowie das Erstellen von Fotokopien keine Gebühren zu entrichten.
+
+###### § 10 Gebühr für Fotokopien und Datenträger
+
+<sup>1</sup> Für die Anfertigung von Fotokopien wird nachfolgende Gebühr (inkl. Bearbeitungsgebühr) erhoben, die von der pflichtigen Person direkt zu entrichten ist:
+
+- a) beschuldigte Person und Privatklägerschaft pro Seite: CHF 3
+- b) Dritte (z.B. Versicherungsgesellschaften) 1–15 Seiten: CHF 80
+- c) für jede weitere Fotokopie: CHF 3
+
+<sup>2</sup> Anwältinnen und Anwälten der Parteien können die Verfahrensakten in elektronischer Form zugestellt werden. Für die elektronische Erfassung der Verfahrensakten und den Versand des Datenträgers (inkl. Bearbeitungsgebühr) haben sie eine Gebühr von CHF 20 zu entrichten.
+
+###### § 11 Zusätzliche Gebühren der Strafverfolgungsbehörden
+
+<sup>1</sup> Für zusätzliche Handlungen der Strafverfolgungsbehörden gelten folgende Gebühren, die von der pflichtigen Person direkt zu entrichten sind:
+
+- a) Diebstahlsanzeige, Auffindungs-, Sicherstellungs- und Vermittlungsgebühr
+  -  bei Fahrrädern: CHF 35
+  -  bei Motorfahrrädern: CHF 80
+  -  bei Motorrädern: CHF 150
+- b) Ermittlung der Halterin oder des Halters eines Fahrzeuges ohne Vorliegen einer Diebstahlsanzeige: CHF 40
+- c) Mahngebühren betreffend Abholen von Fahrzeugen: CHF 20
+- d) Aufbewahrung von Fahrzeugen, Motorfahrrädern und Motorrädern Wird das Fahrzeug innert 10 Tagen nach Versand der Fundmeldung nicht abgeholt, kostet die Aufbewahrung nach Ablauf dieser Frist:
+  -  Fahrräder und Motorfahrräder pro Tag: CHF 3
+  -  Motorräder bis und mit 125 ccm pro Tag: CHF 6
+- e) Verwertungsgebühr (Verwaltungsaufwand zuzüglich effektive Kosten der Verschrottungsfirma gemäss Rechnung) für
+  -  Fahrräder: CHF 25
+  -  Motorfahrräder: CHF 35
+  -  Motorräder bis und mit 125 ccm: CHF 50
+
+<sup>2</sup> Die Gebühren gemäss Abs. 1 werden auch im Falle eines Verzichts der berechtigten Person auf die Rückgabe des Fahrzeugs geschuldet.
+
+###### § 12 Gebührenbemessung
+
+<sup>1</sup> Die Strafverfolgungsbehörden gemäss § 3 EG StPO und die Inkassostelle setzen die Gebühren innerhalb der festgesetzten Ansätze unter Berücksichtigung des Zeitaufwands, der Bedeutung und der Schwierigkeit des Falls sowie des Verhaltens und der Leistungsfähigkeit der kostenpflichtigen Person fest.
+
+*Publikation, Wirksamkeit und aufgehobener Erlass*
+
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2011 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung betreffend die Gebühren für die Strafverfolgungsbehörden (Gebührenverordnung für die Strafverfolgungsbehörden) vom 20. April 2004 aufgehoben.
+
+KB 06.11.2010
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 02.11.2010 | 01.01.2011 | Erlass | Erstfassung | KB 06.11.2010 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.11.2010 | 01.01.2011 | Erstfassung | KB 06.11.2010 |
+
+[^1]: SG 153.800.
+[^2]: SR 312.0.
+[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
