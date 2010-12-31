@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.04"
 title: "Règlement d’application de l’article 16 de la loi sur l’instruction publique"
 lang: "fr"
-version: "2010-09-23"
-source: "https://www.lexfind.ch/tolv/174372/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31325"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Art. 2 Accréditation
 4 Conformément à son règlement interne de fonctionnement édicté par le département, le collège d'experts procède à l'examen approfondi des dossiers soumis et visite les écoles
 candidates.
 5 Le préavis du collège d'experts peut conclure aux propositions suivantes : non-accréditation, accréditation, accréditation avec conditions et/ou recommandations.
-6 Les décisions du département sont susceptibles de recours auprès du Tribunal administratif.
+6 Les décisions du département sont susceptibles de recours auprès de la chambre administrative de la Cour de justice (2).
 7 L'accréditation vaut pour une durée de 7 ans.
 Art. 3 Organismes non accrédités
 Le département peut subventionner d'autres organismes privés à but non lucratif pour d'autres formations artistiques qui ne sont pas offertes par les organismes visés à l'article 1.
@@ -176,8 +176,11 @@ Entrée en vigueur
 09.06.2010
 
 15.09.2010
+01.01.2011
 
 23.09.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 11/2, 11/3d
+2. n.t. : rectification selon 7C/1, B 2 05 (2/6)
