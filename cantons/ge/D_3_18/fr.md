@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179396/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31808"
 format: "pdf"
 ---
@@ -317,12 +317,12 @@ de sûretés.
 lendemain de son dépôt, au département qui est invité à déclarer s'il s'y oppose.
 3 S'il n'est pas fait opposition dans les 30 jours dès l'invitation, suite est donnée à la réquisition de radiation.
 4 En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être retirée dès que l'impôt est acquitté, que des sûretés sont fournies ou qu'une décision ou un jugement entrés
-en force établit que la créance fiscale contestée n'est pas fondée. Un recours peut être interjeté au Tribunal administratif contre le refus du département de retirer son opposition, dans
-les 30 jours dès la notification de la décision.
-Art. 41 Hypothèque légale
-La part des impôts sur le revenu, la fortune et le bénéfice, qui se rapporte à des immeubles, de même que l'impôt immobilier complémentaire et l'impôt sur les bénéfices et gains
-immobiliers sont au bénéfice d'une hypothèque légale sans inscription au sens de l'article 836 du code civil suisse et dans les termes prévus par l'article 80 de la loi d'application du
-code civil et du code des obligations, du 7 mai 1981.
+en force établit que la créance fiscale contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice (3) contre le refus du département de
+retirer son opposition, dans les 30 jours dès la notification de la décision.
+Art. 41(2) Hypothèque légale
+La part des impôts sur le revenu, la fortune et le bénéfice qui se rapporte à des immeubles, de même que l'impôt immobilier complémentaire et l'impôt sur les bénéfices et gains
+immobiliers sont au bénéfice d'une hypothèque légale sans inscription au sens de l'article 836 du code civil suisse et dans les termes prévus par l'article 160 de la loi d'application du
+code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
 
 Titre VI Prescription, réclamation et recours
 Art. 42 Prescription du droit de percevoir l'impôt
@@ -335,7 +335,6 @@ A moins que la présente loi ne contienne des dispositions spéciales, toutes le
 conditions qu'une décision de taxation.
 
 Titre VII Dispositions finales et transitoires
-
 Art. 44 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 45 Clause abrogatoire
@@ -364,6 +363,14 @@ Entrée en vigueur
 
 01.01.2010
 
+28.11.2010
+01.01.2011
+
+01.01.2011
+01.01.2011
+
 Modifications :
 1. n.t. : 1/b;
 a. : 1/c-e, 1/g ( d. : 1/f-h >> 1/c-d)
+2. n.t. : 41
+3. n.t. : rectification selon 7C/1, B 2 05 (40/4)
