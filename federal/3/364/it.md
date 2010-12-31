@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
 title: "Legge federale del 20 marzo 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Legge sulla coercizione, LCoe)"
 short: "LCoe"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ negli ambiti di competenza della Confederazione
 364
 
 (Legge sulla coercizione, LCoe)
-del 20 marzo 2008 (Stato 1° gennaio 2009)
+del 20 marzo 2008 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 57 capoverso 2, 121 e 123 capoverso 1 della Costituzione federale1;
@@ -47,12 +47,8 @@ b.
 a tutte le autorità cantonali che nell’ambito della legislazione sugli stranieri e
 sull’asilo devono far ricorso alla coercizione di polizia o a misure di polizia;
 
-c.
-
-a tutte le autorità cantonali che, in collaborazione con gli organi di polizia
-della Confederazione, adempiono compiti della polizia giudiziaria della
-Confederazione;
-
+c.3 a tutte le autorità cantonali che, in collaborazione con le autorità penali della
+Confederazione, adempiono compiti di polizia nell’ambito della giurisdizione federale;
 d.
 
 a tutte le autorità cantonali che su mandato di un’autorità federale effettuano
@@ -72,6 +68,9 @@ RU 2008 5463
 RS 101
 2
 FF 2006 2327
+3
+Nuovo testo giusta il n. II 11 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
+autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 
 1
 
@@ -347,7 +346,7 @@ Art. 21
 Sequestro di oggetti
 
 Qualora il sequestro di oggetti non sia retto da disposizioni di una legge speciale, si
-applica l’articolo 47 della legge federale del 22 marzo 19743 sul diritto penale
+applica l’articolo 47 della legge federale del 22 marzo 19744 sul diritto penale
 amministrativo.
 
 Sezione 5: Assistenza medica e impiego di medicamenti
@@ -370,7 +369,7 @@ Sorveglianza medica
 
 Una persona tenuta in stato di fermo o trasportata dev’essere sorvegliata da una persona con una formazione medica se:
 
-3
+4
 
 a.
 
@@ -512,7 +511,7 @@ comportamento con persone di diversa provenienza culturale.
 
 Sezione 8: Responsabilità per danni
 Art. 31
-1 La Confederazione risponde conformemente alla legge del 14 marzo 19584 sulla
+1 La Confederazione risponde conformemente alla legge del 14 marzo 19585 sulla
 
 responsabilità per i danni causati illecitamente da:
 a.
@@ -529,7 +528,7 @@ o sotto la direzione delle autorità federali.
 tone al cui servizio si trova la persona che ha causato il danno. La procedura è retta
 dall’articolo 10 capoverso 1 della legge del 14 marzo 1958 sulla responsabilità.
 
-4
+5
 
 RS 170.32
 
@@ -552,13 +551,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 20095
+Data dell'entrata in vigore: 1° gennaio 20096
 
-5
+6
 
 8
 
-DCF del 12 nov. 2008 (RU 2008 5470).
+DCF del 12 nov. 2008
 
 Legge sulla coercizione
 
@@ -568,51 +567,16 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
+...7
 
-1. Legge federale del 21 marzo 19976 sulle misure per la salvaguardia
-della sicurezza interna
-Art. 22 cpv. 4
-…
-
-2. Legge federale del 16 dicembre 20057 sugli stranieri
-Art. 98a
-…
-
-3. Legge federale del 15 giugno 19348 sulla procedura penale
-Art. 103 cpv. 3
-…
-
-4. Legge militare del 3 febbraio 19959
-Art. 92 cpv. 3bis
-…
-
-5. Legge del 18 marzo 200510 sulle dogane
-Art. 100 cpv. 1bis e 2
-…
-6
 7
-8
-9
-10
 
-RS 120. La modifica qui appresso é inserita nella LF menzionata.
-RS 142.20. La modifica qui appresso é inserita nella LF menzionata.
-RS 312.0. La modifica qui appresso é inserita nella LF menzionata.
-RS 510.10. La modifica qui appresso é inserita nella L menzionata.
-RS 631.0. La modifica qui appresso é inserita nella L menzionata.
+Le modifiche possono essere consultate alla RU 2008 5463.
 
 9
 
 364
 
-Coordinamento e prestazioni di servizio della polizia
-
-6. Legge federale del 21 dicembre 194811 sulla navigazione aerea
-Art. 21 cpv. 1bis
-…
-
-11
-
 10
 
-RS 748. La modifica qui appresso é inserita nella LF menzionata.
+Coordinamento e prestazioni di servizio della polizia
