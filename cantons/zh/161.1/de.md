@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/161.1-067.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/161.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -216,11 +216,12 @@ Der Bezirksrat bezeichnet die amtlichen Publikationsorgane des Bezirks und verö
 | e. Notarinnen und Notare | 4 Jahre | 2006 |
 | f. Gemeindebehörden, Grosser Gemeinderat | 4 Jahre | 2006 |
 | g. Friedensrichterinnen und Friedensrichter | 6 Jahre | 2009 |
-| h. Geschworene | 6 Jahre | 2007 |
+
+- h. . . .[^10]
 
 <sup>2</sup> Die Erneuerungswahlen für die Zürcher Mitglieder des Nationalrates und des Ständerates finden am zweitletzten Sonntag im Oktober statt (Art. 19 Abs.
 
-1 Bundesgesetz über die politischen Rechte vom 17. Dezember 1976[^3]; Art. 82 Abs. 2 KV[^10]).
+1 Bundesgesetz über die politischen Rechte vom 17. Dezember 1976[^3]; Art. 82 Abs. 2 KV[^11]).
 
 ## 4. Vorverfahren bei Mehrheitswahlen
 
@@ -244,7 +245,7 @@ Der Bezirksrat bezeichnet die amtlichen Publikationsorgane des Bezirks und verö
 
 <sup>4</sup> Der Wahlvorschlag kann mit einer Kurzbezeichnung versehen werden.
 
-<sup>5</sup> Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer ( § 117 Abs. 3 GPR). Solche Begehren können nicht eingesehen werden.
+<sup>5</sup> Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer (§ 117 Abs. 3 GPR). Solche Begehren können nicht eingesehen werden.
 
 ###### § 25 Prüfung
 
@@ -307,12 +308,12 @@ Die wahlleitende Behörde prüft, ob
   - 1. die gesetzlichen Voraussetzungen für das Ausfüllen der Wahl- und Stimmzettel (§§ 65–67 GPR),
   - 2. die Vorschrift, dass bei Wahlen mit mehreren gedruckten Wahlzetteln nur ein Wahlzettel verwendet werden darf,
 - b. briefliche Stimmabgabe:
-  - 1. Voraussetzungen und Vorgehen bei brieflicher Stimmabgabe (§ 69 Abs. 1 GPR),
-  - 2. Aufforderung, dass jede und jeder Stimmberechtigte ein eigenes Stimmzettelkuvert verwendet und dieses verschliessen soll,
-  - 3. Information über den Zeitpunkt der letzten Leerung des Briefkastens und Postfachs der Gemeindeverwaltung, wenn der Zeitpunkt vorverlegt ist (§ 70 Abs. 2 GPR),
+  - 1. Voraussetzungen und Vorgehen bei brieflicher Stimmabgabe ( § 69 Abs. 1 GPR),
+- 2. Aufforderung, dass jede und jeder Stimmberechtigte ein eigenes Stimmzettelkuvert verwendet und dieses verschliessen soll,
+- 3. Information über den Zeitpunkt der letzten Leerung des Briefkastens und Postfachs der Gemeindeverwaltung, wenn der Zeitpunkt vorverlegt ist ( § 70 Abs. 2 GPR),
 - c. Stimmabgabe an der Urne:
   - 1. Standorte und Öffnungszeiten der Urnen in den Abstimmungslokalen und in der Gemeindeverwaltung,
-  - 2. Voraussetzungen für die persönliche und die stellvertretende Stimmabgabe an der Urne (§ 68 Abs. 1 und 3 GPR).
+  - 2. Voraussetzungen für die persönliche und die stellvertretende Stimmabgabe an der Urne ( § 68 Abs. 1 und 3 GPR).
 
 <sup>2</sup> Die Informationen werden auf den entsprechenden Wahl- und Abstimmungsunterlagen aufgedruckt, notfalls auf einem separaten Informationsblatt.
 
@@ -580,13 +581,7 @@ Die Direktion veröffentlicht:
 
 ## 10. Weitere Wahlen
 
-###### § 59 Geschworene
-
-<sup>1</sup> Die Gemeinden melden der Direktion die Ergebnisse der Erneuerungs- und Ersatzwahlen von Geschworenen. Sie geben für jede gewählte Person den Namen, die Vornamen, das Geschlecht, das Geburtsjahr, den Beruf und die Adresse an.
-
-<sup>2</sup> Die Gemeinden melden der Direktion Geschworene, die aus dem Kanton weggezogen, vorzeitig entlassen worden oder verstorben sind oder welche die Wählbarkeit verloren haben. Der Wegzug in eine andere Gemeinde des Kantons führt nicht zum Verlust des Amtes.
-
-<sup>3</sup> Die Direktion stellt die Urliste der Geschworenen zusammen und veröffentlicht sie im Amtsblatt. Änderungen werden dem Geschworenengericht mitgeteilt.
+###### § 59[^10]
 
 ###### § 60 Nationalrat
 
@@ -646,15 +641,15 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 ###### § 65c[^5] Information und Terminplanung
 
-<sup>1</sup> Die Staatskanzlei teilt der zuständigen Direktion den Beginn der Sammelfrist einer Volksinitiative mit. Die zuständige Direktion teilt der Staatskanzlei mit, welche Form die Initiative aufweist (Art. 25 Abs. 1 KV[^10]).
+<sup>1</sup> Die Staatskanzlei teilt der zuständigen Direktion den Beginn der Sammelfrist einer Volksinitiative mit. Die zuständige Direktion teilt der Staatskanzlei mit, welche Form die Initiative aufweist (Art. 25 Abs. 1 KV[^11]).
 
 <sup>2</sup> Die Direktion der Justiz und des Innern teilt der Staatskanzlei die Einreichung der Unterschriftenlisten für eine Volksinitiative mit.
 
 <sup>3</sup> Die Staatskanzlei erstellt für jede eingereichte Volksinitiative eine Terminplanung und führt sie laufend nach. Sie setzt die zuständige Direktion über die Terminplanung in Kenntnis. Diese ist öffentlich einsehbar.
 
-<sup>4</sup> In begründeten Fällen kann die Staatskanzlei in Absprache mit der Geschäftsleitung des Kantonsrates eine von den vorstehenden Bestimmungen abweichende Terminplanung festlegen. Sie beachtet dabei die Fristvorgaben der Verfassung[^10].
+<sup>4</sup> In begründeten Fällen kann die Staatskanzlei in Absprache mit der Geschäftsleitung des Kantonsrates eine von den vorstehenden Bestimmungen abweichende Terminplanung festlegen. Sie beachtet dabei die Fristvorgaben der Verfassung[^11].
 
-§§ 65 d–65 f.[^11]
+§§ 65 d–65 f.[^12]
 
 ###### § 66 Rückzug der Volksinitiative
 
@@ -698,7 +693,7 @@ Die Verordnung über die Wahlen und Abstimmungen vom 2. Mai 1984 wird aufgehoben
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-###### § 71[^11]
+###### § 71[^12]
 
 [^1]: OS 59, 313. Vom Bund genehmigt am 24. November 2004.
 [^2]: LS 161.
@@ -709,7 +704,8 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 [^7]: SR 161.5.
 [^8]: SR 210.
 [^9]: Eingefügt durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
-[^10]: LS 101.
-[^11]: Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
-[^12]: SR 311.0.
-[^13]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
+[^10]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 767; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^11]: LS 101.
+[^12]: Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
+[^13]: SR 311.0.
+[^14]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
