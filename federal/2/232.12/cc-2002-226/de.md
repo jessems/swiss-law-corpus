@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Bundesgesetz vom 5. Oktober 2001 über den Schutz von Design (Designgesetz, DesG)"
 short: "DesG"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20080701-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 232.12
 
 (Designgesetz, DesG)
-vom 5. Oktober 2001 (Stand am 1. Juli 2008)
+vom 5. Oktober 2001 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 122 und 123 der Bundesverfassung1,
@@ -199,14 +199,15 @@ leben des Designrechts eine angemessene Entschädigung zu bezahlen.
 3
 
 Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 
 3
 
 232.12
-Art. 14
 
 Gewerblicher Rechtsschutz
+
+Art. 14
 
 Übertragung
 
@@ -258,14 +259,16 @@ Zwangsvollstreckung
 Das Designrecht unterliegt der Zwangsvollstreckung.
 
 4. Abschnitt: Vertretung
-Art. 18
-1 Wer an einem Verwaltungs- oder Gerichtsverfahren nach diesem Gesetz beteiligt
-
-ist und in der Schweiz keinen Wohnsitz oder Sitz hat, muss eine in der Schweiz
-niedergelassene Vertretung bestellen.
-2 Vorbehalten bleiben die Bestimmungen über die berufsmässige Prozessvertretung.
+Art. 184
+Wer an einem Verwaltungsverfahren nach diesem Gesetz beteiligt ist und in der
+Schweiz keinen Wohnsitz oder Sitz hat, muss eine hier niedergelassene Vertretung
+bestellen.
+4
 
 4
+
+Fassung gemäss Anhang 1 Ziff. II 11 der Zivilprozessordnung vom 19. Dez. 2008, in
+Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 232.12
 
@@ -306,7 +309,7 @@ Art. 20
 
 Sammelhinterlegung
 
-1 Designs, die nach dem Abkommen von Locarno vom 8. Oktober 19684 über die
+1 Designs, die nach dem Abkommen von Locarno vom 8. Oktober 19685 über die
 
 Errichtung der internationalen Klassifikation für gewerbliche Muster und Modelle
 derselben Klasse angehören, können in einer Sammelhinterlegung hinterlegt werden.
@@ -327,10 +330,10 @@ Voraussetzungen und Wirkungen der Priorität
 
 1 Ist ein Design erstmals in einem anderen Mitgliedstaat der Pariser Verbandsüber-
 
-einkunft vom 20. März 18835 zum Schutz des gewerblichen Eigentums oder mit
+einkunft vom 20. März 18836 zum Schutz des gewerblichen Eigentums oder mit
 Wirkung für einen solchen Staat vorschriftsgemäss hinterlegt worden, so kann die
-4
 5
+6
 
 SR 0.232.121.3
 SR 0.232.01/.04
@@ -363,7 +366,7 @@ Formerfordernisse nicht eingehalten werden.
 Rechtsinhaberin.
 
 3. Abschnitt:
-Eintragung und Schutzverlängerung; elektronischer Behördenverkehr6
+Eintragung und Schutzverlängerung; elektronischer Behördenverkehr7
 Art. 24
 
 Eintragung
@@ -390,12 +393,12 @@ Verordnung vorgesehenen Angaben sowie eine Reproduktion des hinterlegten
 Designs.
 2 Das Institut bestimmt das Publikationsorgan.
 
-6
+7
 
 6
 
 Fassung gemäss Anhang Ziff. 5 des BG vom 19. Dez. 2003 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
+Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
 
 232.12
 
@@ -416,7 +419,7 @@ aufgeschoben wird.
 
 Geheimhaltung ist unbefristet, wenn die Hinterlegung vor Ablauf des Aufschubs
 zurückgenommen wird.
-Art. 26a7
+Art. 26a8
 
 Elektronischer Behördenverkehr
 
@@ -444,17 +447,18 @@ einholen und Auszüge verlangen; Artikel 26 bleibt vorbehalten.
 2 Sie hat zudem das Recht, in das Aktenheft eingetragener Designs Einsicht zu
 
 nehmen. Der Bundesrat darf das Einsichtsrecht nur einschränken, wenn Fabrikations- oder Geschäftsgeheimnisse oder andere überwiegende Interessen entgegenstehen.
-3 Ausnahmsweise besteht das Einsichtsrecht in das Aktenheft schon vor der Ein-
+3 Ausnahmsweise
 
-tragung, soweit dadurch die Voraussetzungen und der Umfang des Schutzes (Art. 2–
-17) nicht verändert werden. Der Bundesrat regelt die Einzelheiten.
+besteht das Einsichtsrecht in das Aktenheft schon vor der
+Eintragung, soweit dadurch die Voraussetzungen und der Umfang des Schutzes
+(Art. 2–17) nicht verändert werden. Der Bundesrat regelt die Einzelheiten.
 Art. 28
 
 Löschung der Eintragung
 
 Das Institut löscht eine Eintragung ganz oder teilweise, wenn:
 
-7
+8
 
 a.
 
@@ -465,7 +469,7 @@ b.
 die Eintragung nicht verlängert wird;
 
 Eingefügt durch Anhang Ziff. 5 des BG vom 19. Dez. 2003 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
+Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
 
 7
 
@@ -492,13 +496,13 @@ Internationale Hinterlegung
 
 Wer ein gewerbliches Muster oder Modell (Design) international mit Benennung
 Schweiz hinterlegt, erlangt dadurch den Schutz dieses Gesetzes wie bei einer Hinterlegung in der Schweiz. Soweit die Bestimmungen des Haager Abkommens vom
-6. November 19258 über die internationale Hinterlegung gewerblicher Muster und
+6. November 19259 über die internationale Hinterlegung gewerblicher Muster und
 Modelle für die Inhaberin oder den Inhaber der internationalen Hinterlegung günstiger sind als dieses Gesetz, gehen sie diesem vor.
 
 4. Abschnitt: Gebühren
 Art. 30
 Die Höhe der nach diesem Gesetz und seiner Verordnung zu zahlenden Gebühren
-sowie die Zahlungsmodalitäten richten sich nach der Gebührenordnung des Eidgenössischen Instituts für Geistiges Eigentum vom 28. April 19979 (IGE-GebO).
+sowie die Zahlungsmodalitäten richten sich nach der Gebührenordnung des Eidgenössischen Instituts für Geistiges Eigentum vom 28. April 199710 (IGE-GebO).
 
 3. Kapitel: Rechtsschutz
 1. Abschnitt: Weiterbehandlung bei Fristversäumnis
@@ -506,7 +510,7 @@ Art. 31
 1 Versäumt die hinterlegende Person oder die Rechtsinhaberin eine Frist, die gegen-
 
 über dem Institut einzuhalten ist, so kann sie bei diesem die Weiterbehandlung
-beantragen.10
+beantragen.11
 2 Der Antrag muss innerhalb von zwei Monaten ab Kenntnisnahme des Fristver-
 
 säumnisses eingereicht werden, spätestens jedoch innerhalb von sechs Monaten nach
@@ -517,22 +521,22 @@ Handlung vollständig nachgeholt und die Weiterbehandlungsgebühr bezahlt werden
 Gutheissung des Weiterbehandlungsantrags durch das Institut stellt den
 Zustand her, der bei rechtzeitiger Handlung eingetreten wäre.
 
-4 Die Weiterbehandlung ist ausgeschlossen beim Versäumen der Fristen:
-
-8
 9
 10
+11
 
 8
 
-SR 0.232.121.1/.2
+[BS 11 1039]. Siehe heute: das Abk. vom 28. Nov. 1960 (SR 0.232.121.2).
 SR 232.148
 Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 
 232.12
 
 Designgesetz
+
+4 Die Weiterbehandlung ist ausgeschlossen beim Versäumen der Fristen:
 
 a.
 
@@ -542,7 +546,7 @@ b.
 
 für die Inanspruchnahme einer Priorität.
 
-2. Abschnitt:11 …
+2. Abschnitt:12 …
 Art. 32
 
 3. Abschnitt: Zivilrechtlicher Schutz
@@ -577,6 +581,8 @@ Leistungsklage
 Gericht verlangen:
 a.
 
+12
+
 eine drohende Verletzung zu verbieten;
 
 b.
@@ -585,18 +591,12 @@ eine bestehende Verletzung zu beseitigen;
 
 c.
 
-die beklagte Partei zu verpflichten, Herkunft und Umfang der in ihrem
-Besitz befindlichen, widerrechtlich hergestellten Gegenstände anzugeben
-und Adressaten sowie Umfang einer Weitergabe an gewerbliche Abnehmerinnen und Abnehmer zu nennen.
-
-2 Vorbehalten bleiben die Klagen nach dem Obligationenrecht12 auf Schadenersatz,
-auf Genugtuung sowie auf Herausgabe eines Gewinns entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag.
-11
-12
+die beklagte Partei zu verpflichten, Herkunft und Umfang der in ihrem Besitz befindlichen, widerrechtlich hergestellten Gegenstände anzugeben und
+Adressaten sowie Umfang einer Weitergabe an gewerbliche Abnehmerinnen
+und Abnehmer zu nennen.
 
 Aufgehoben durch Anhang Ziff. 22 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-SR 220
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 9
 
@@ -604,6 +604,8 @@ SR 220
 
 Gewerblicher Rechtsschutz
 
+2 Vorbehalten bleiben die Klagen nach dem Obligationenrecht13 auf Schadenersatz,
+auf Genugtuung sowie auf Herausgabe eines Gewinns entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag.
 3 Die Leistungsklage kann erst nach der Eintragung des Designs im Register ange-
 
 hoben werden. Ein Schaden kann rückwirkend auf den Zeitpunkt geltend gemacht
@@ -618,27 +620,29 @@ Art. 36
 
 Einziehung im Zivilverfahren
 
-Das Gericht kann die Einziehung und Verwertung oder Vernichtung13 der widerrechtlich hergestellten Gegenstände oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.
-Art. 37
-
-Einzige kantonale Instanz
-
-Die Kantone bezeichnen das Gericht, das für das ganze Kantonsgebiet als einzige
-Instanz für Zivilklagen zuständig ist.
-Art. 38
+Das Gericht kann die Einziehung und Verwertung oder Vernichtung14 der widerrechtlich hergestellten Gegenstände oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.
+Art. 3715
+Art. 3816
 
 Vorsorgliche Massnahmen
 
-1 Macht eine Person glaubhaft, dass sie in ihrem Designrecht verletzt wird oder eine
+Ersucht eine Person um die Anordnung vorsorglicher Massnahmen, so kann sie
+insbesondere verlangen, dass das Gericht Massnahmen anordnet:
+a.
 
-solche Verletzung befürchten muss und dass ihr aus dieser Verletzung ein nicht
-leicht wieder gutzumachender Nachteil droht, so kann sie die Anordnung vorsorglicher Massnahmen beantragen.
-2 Sie kann insbesondere verlangen, dass das Gericht Massnahmen zur Beweissiche-
+zur Beweissicherung;
 
-rung, zur Ermittlung der Herkunft widerrechtlich hergestellter Gegenstände, zur
-Wahrung des bestehenden Zustands oder zur vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen anordnet.
-3 Im Übrigen gelten die Artikel 28c–28f des Zivilgesetzbuches14 sinngemäss.
-4 Artikel 35 Absatz 4 gilt sinngemäss.
+b.
+
+zur Ermittlung der Herkunft widerrechtlich hergestellter Gegenstände;
+
+c.
+
+zur Wahrung des bestehenden Zustandes; oder
+
+d.
+
+zur vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen.
 
 Art. 39
 
@@ -650,17 +654,23 @@ Veröffentlichung.
 
 13
 14
+15
+16
 
 10
 
+SR 220
 Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-SR 210
+Aufgehoben durch Anhang 1 Ziff. II 11 der Zivilprozessordnung vom 19. Dez. 2008, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Fassung gemäss Anhang 1 Ziff. II 11 der Zivilprozessordnung vom 19. Dez. 2008, in
+Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 232.12
 
 Designgesetz
 
-Art. 4015
+Art. 4017
 
 Mitteilung von Urteilen
 
@@ -675,7 +685,7 @@ Designrechtsverletzung
 1 Eine Person wird auf Antrag der Rechtsinhaberin mit Freiheitsstrafe bis zu einem
 
 Jahr oder Geldstrafe bestraft, wenn sie deren Designrecht vorsätzlich verletzt, indem
-sie: 16
+sie: 18
 a.
 
 das Design widerrechtlich gebraucht;
@@ -693,8 +703,8 @@ ihrem Besitz befindlichen, widerrechtlich hergestellten Gegenstände anzugeben u
 2 Gewerbsmässige Handlungen werden von Amtes wegen verfolgt. Die Strafe ist
 
 Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine
-Geldstrafe zu verbinden.17
-Art. 41a18
+Geldstrafe zu verbinden.19
+Art. 41a20
 
 Nicht strafbare Handlungen
 
@@ -704,7 +714,7 @@ Art. 42
 Widerhandlung in Geschäftsbetrieben
 
 Bei Widerhandlungen in Geschäftsbetrieben durch Untergebene, Beauftragte oder
-Vertreter gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197419 über
+Vertreter gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197421 über
 das Verwaltungsstrafrecht.
 Art. 43
 
@@ -713,20 +723,20 @@ Aussetzung des Verfahrens
 1 Macht die angeschuldigte Person die Nichtigkeit oder die Nichtverletzung des
 
 Designrechts in einem Zivilverfahren geltend, so kann das Gericht das Strafverfahren aussetzen.
-15
-16
 17
 18
 19
+20
+21
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 SR 313.0
 
 11
@@ -756,12 +766,12 @@ Die Strafverfolgung ist Sache der Kantone.
 5. Abschnitt: Hilfeleistung der Zollverwaltung
 Art. 46
 
-Anzeige verdächtiger Waren20
+Anzeige verdächtiger Waren22
 
 1 Die Zollverwaltung ist ermächtigt, die Rechtsinhaberin eines hinterlegten Designs
 
 zu benachrichtigen, wenn der Verdacht besteht, dass die Ein-, Aus- oder Durchfuhr
-von widerrechtlich hergestellten Gegenständen bevorsteht.21
+von widerrechtlich hergestellten Gegenständen bevorsteht.23
 2 In diesem Falle ist die Zollverwaltung ermächtigt, die Gegenstände während drei
 
 Arbeitstagen zurückzuhalten, damit die Rechtsinhaberin einen Antrag nach Artikel 47 stellen kann.
@@ -772,7 +782,7 @@ Antrag auf Hilfeleistung
 1 Hat
 
 die Rechtsinhaberin oder die klageberechtigte Lizenznehmerin beziehungsweise der klageberechtigte Lizenznehmer eines hinterlegten Designs konkrete
-Anhaltspunkte dafür, dass die Ein-, Aus- oder Durchfuhr von widerrechtlich hergestellten Gegenständen bevorsteht, so kann sie oder er bei der Zollverwaltung schriftlich beantragen, die Freigabe der Gegenstände zu verweigern.22
+Anhaltspunkte dafür, dass die Ein-, Aus- oder Durchfuhr von widerrechtlich hergestellten Gegenständen bevorsteht, so kann sie oder er bei der Zollverwaltung schriftlich beantragen, die Freigabe der Gegenstände zu verweigern.24
 
 2 Die den Antrag stellende Person (Antragstellerin) muss alle ihr zur Verfügung
 
@@ -782,18 +792,18 @@ sind; dazu gehört eine genaue Beschreibung der Gegenstände.
 
 zur Deckung der Verwaltungskosten erheben.
 
-20
-21
 22
+23
+24
 
 12
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 
 232.12
 
@@ -809,7 +819,7 @@ die Zollverwaltung aufgrund eines Antrags nach Artikel 47 Absatz 1 den
 begründeten Verdacht, dass zur Ein-, Aus- oder Durchfuhr bestimmte Gegenstände
 widerrechtlich hergestellt worden sind, so teilt sie dies einerseits der Antragstellerin
 und andererseits der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise
-dem Anmelder, Besitzer oder Eigentümer der Gegenstände mit.23
+dem Anmelder, Besitzer oder Eigentümer der Gegenstände mit.25
 
 2 Die Zollverwaltung behält die betreffenden Gegenstände bis zu zehn Arbeitstage
 
@@ -819,7 +829,7 @@ vorsorgliche Massnahmen erwirken kann.
 
 begründeten Fällen kann die Zollverwaltung die betreffenden Gegenstände
 während höchstens zehn weiteren Arbeitstagen zurückbehalten.
-Art. 48a24
+Art. 48a26
 
 Proben oder Muster
 
@@ -835,7 +845,7 @@ versandt.
 müssen nach erfolgter Prüfung, soweit sinnvoll, zurückgegeben werden.
 Verbleiben Proben oder Muster bei der Antragstellerin, so unterliegen sie den
 Bestimmungen der Zollgesetzgebung.
-Art. 48b25
+Art. 48b27
 
 Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
@@ -854,21 +864,21 @@ sein.
 Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers die
 Übergabe von Proben oder Mustern verweigern.
 
-23
-24
 25
+26
+27
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 
 13
 
 232.12
-Art. 48c26
+Art. 48c28
 
 Gewerblicher Rechtsschutz
 
@@ -883,7 +893,7 @@ Anmelderin, Besitzerin oder Eigentümerin beziehungsweise dem Anmelder, Besitzer
 3 Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 48
 
 Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
-Art. 48d27
+Art. 48d29
 
 Zustimmung
 
@@ -895,13 +905,13 @@ erforderlich.
 
 tümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer die Vernichtung
 nicht innerhalb der Fristen nach Artikel 48 Absätze 2 und 3 ausdrücklich ablehnt.
-Art. 48e28
+Art. 48e30
 
 Beweismittel
 
 Vor der Vernichtung der Gegenstände entnimmt die Zollverwaltung Proben oder
 Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
-Art. 48f29
+Art. 48f31
 
 Schadenersatz
 
@@ -913,30 +923,30 @@ schliesslich die Antragstellerin für den entstandenen Schaden.
 Besitzer oder Eigentümer der Vernichtung schriftlich zugestimmt, so entstehen
 gegenüber der Antragstellerin auch dann keine Ansprüche auf Schadenersatz, wenn
 sich die Vernichtung später als unbegründet erweist.
-Art. 48g30
+Art. 48g32
 
 Kosten
 
 1 Die Vernichtung der Gegenstände erfolgt auf Kosten der Antragstellerin.
 
-26
-27
 28
 29
 30
+31
+32
 
 14
 
 Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 
 232.12
 
@@ -946,7 +956,7 @@ Designgesetz
 
 nach Artikel 48e entscheidet das Gericht im Zusammenhang mit der Beurteilung der
 Schadenersatzansprüche nach Artikel 48f Absatz 1.
-Art. 4931
+Art. 4933
 
 Haftungserklärung und Schadenersatz
 
@@ -991,10 +1001,10 @@ bleiben bis zum Ende der ersten Schutzperiode versiegelt.
 Absatz 4 findet nur auf Lizenzverträge Anwendung, welche nach
 Inkrafttreten dieses Gesetzes abgeschlossen oder bestätigt worden sind.
 
-31
+33
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+(AS 2008 2551; BBl 2006 1).
 
 15
 
@@ -1008,13 +1018,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 200232
+Datum des Inkrafttretens: 1. Juli 200234
 
-32
+34
 
 16
 
-BRB vom 8. März 2002 (AS 2002 1468)
+BRB vom 8. März 2002
 
 Designgesetz
 
@@ -1024,57 +1034,23 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Bundesgesetz vom 30. März 190033 betreffend die gewerblichen Muster und
+Das Bundesgesetz vom 30. März 190035 betreffend die gewerblichen Muster und
 Modelle wird aufgehoben.
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
+…36
 
-1. Obligationenrecht34
-Art. 332
-…
-Art. 332a
-Aufgehoben
-
-2. Bundesgesetz vom 24. März 199535 über Statut und Aufgaben
-des Eidgenössischen Instituts für Geistiges Eigentum
-Ingress
-…
-Art. 2 Abs. 1 Bst. a
-…
-
-33
-34
 35
+36
 
 [BS 2 873; AS 1956 805, 1962 459, 1988 1776 Anhang Ziff. I Bst. f, 1992 288 Anhang
 Ziff. 9, 1995 1784 5050 Anhang Ziff. 3]
-SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 172.010.31. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+Die Änderungen können unter AS 2002 1456 konsultiert werden.
 
 17
 
 232.12
 
-Gewerblicher Rechtsschutz
-
-3. Markenschutzgesetz vom 28. August 199236
-Ingress
-…
-Art. 38 Abs. 3
-…
-
-4. Patentgesetz vom 25. Juni 195437
-Ingress
-…
-Art. 29 Abs. 3
-Betrifft nur den französischen und den italienischen Text.
-Art. 61 Abs. 3
-…
-
-36
-37
-
 18
 
-SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 232.14. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+Gewerblicher Rechtsschutz

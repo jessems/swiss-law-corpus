@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Loi fédérale du 5 octobre 2001 sur la protection des designs (Loi sur les designs, LDes)"
 short: "LDes"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20080701-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des designs
 232.12
 
 (Loi sur les designs, LDes)
-du 5 octobre 2001 (Etat le 1er juillet 2008)
+du 5 octobre 2001 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 122 et 123 de la Constitution1,
@@ -210,7 +210,7 @@ indemnité équitable à partir du moment où le droit sur le design est rétabl
 3
 
 Introduit par le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 
 3
 
@@ -271,14 +271,16 @@ Section 4
 
 Représentation
 
-Art. 18
-1 Quiconque est partie à une procédure administrative ou judiciaire prévue par la
-
-présente loi et n’a en Suisse ni domicile ni siège doit désigner un mandataire établi
-en Suisse.
-2 Les dispositions réglant l’exercice de la profession d’avocat sont réservées.
+Art. 184
+Quiconque est partie à une procédure administrative prévue dans la présente loi et
+qui n’a en Suisse ni domicile ni siège doit désigner un représentant établi en Suisse.
 
 4
+
+4
+
+Nouvelle teneur selon le ch. II 11 de l'annexe 1 au code de procédure civile du
+19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 232.12
 
@@ -326,7 +328,7 @@ Dépôt multiple
 1 Des
 
 designs qui appartiennent à la même classe de produits en vertu de
-l’Arrangement de Locarno du 8 octobre 1968 instituant une classification internationale pour les dessins et modèles industriels4 peuvent faire l’objet d’un dépôt
+l’Arrangement de Locarno du 8 octobre 1968 instituant une classification internationale pour les dessins et modèles industriels5 peuvent faire l’objet d’un dépôt
 multiple.
 2 Le Conseil fédéral peut limiter le dépôt multiple quant aux dimensions et au poids.
 
@@ -337,7 +339,7 @@ Effets du dépôt
 Le dépôt crée la présomption de la nouveauté et de l’originalité du design ainsi que
 la présomption du droit de le déposer.
 
-4
+5
 
 RS 0.232.121.3
 
@@ -358,7 +360,7 @@ Conditions et effets de la priorité
 1 Lorsqu’un design a été légalement déposé pour la première fois dans un autre Etat
 
 partie à la Convention d’Union de Paris du 20 mars 1883 pour la protection de la
-propriété industrielle5, ou que le dépôt a effet dans l’un de ces Etats, le déposant ou
+propriété industrielle6, ou que le dépôt a effet dans l’un de ces Etats, le déposant ou
 son ayant cause peut revendiquer la date du premier dépôt pour déposer le même
 design en Suisse, à condition que le dépôt en Suisse ait lieu dans les six mois qui
 suivent le premier dépôt.
@@ -380,7 +382,7 @@ par le Conseil fédéral ne sont pas respectés.
 
 Section 3
 Inscription et prolongation de la protection; communication
-électronique avec les autorités6
+électronique avec les autorités7
 Art. 24
 
 Enregistrement
@@ -397,14 +399,14 @@ let. a, d ou e, est manifeste.
 de titulaire doivent en outre être inscrites dans le registre. Le Conseil fédéral peut
 prévoir l’inscription d’autres indications, telles que les restrictions au droit de disposer ordonnées par les tribunaux ou les autorités chargées de l’exécution forcée.
 
-5
 6
+7
 
 6
 
 RS 0.232.01/.04
 Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 19 déc. 2003 sur la signature
-électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
+électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
 
 232.12
 
@@ -432,7 +434,7 @@ publication immédiate.
 3 L’Institut garde secret le design déposé jusqu’à l’expiration de l’ajournement. Le
 
 secret est maintenu si le dépôt est retiré avant l’échéance de l’ajournement.
-Art. 26a7
+Art. 26a8
 
 Communication électronique avec les autorités
 
@@ -462,10 +464,10 @@ de fabrication ou d’affaires ou d’autres intérêts prépondérants s’y op
 que cela reste sans effets sur les conditions et la portée de la protection (art. 2 à 17).
 Le Conseil fédéral règle les modalités.
 
-7
+8
 
 Introduit par le ch. 5 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique,
-en vigueur depuis le 1er janv. 2005 (RS 943.03).
+en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
 
 7
 
@@ -505,7 +507,7 @@ Dépôt international
 Quiconque procède au dépôt international d’un dessin ou modèle industriel (design)
 désignant la Suisse bénéficie de la protection que la présente loi confère au titulaire
 d’un dépôt effectué en Suisse. Les dispositions de l’Arrangement de La Haye du
-6 novembre 1925 concernant le dépôt international des dessins et modèles industriels8 priment celles de la présente loi si elles sont plus favorables au titulaire du
+6 novembre 1925 concernant le dépôt international des dessins et modèles industriels9 priment celles de la présente loi si elles sont plus favorables au titulaire du
 dépôt international.
 
 Section 4
@@ -515,7 +517,7 @@ Taxes
 Art. 30
 Le montant des taxes à payer en vertu de la présente loi et de son ordonnance ainsi
 que les modalités de paiement sont régis par le règlement du 28 avril 1997 sur les
-taxes de l’Institut Fédéral de la Propriété Intellectuelle (IPI-RT)9.
+taxes de l’Institut Fédéral de la Propriété Intellectuelle (IPI-RT)10.
 
 Chapitre 3 Voies de droit
 Section 1
@@ -523,28 +525,31 @@ Poursuite de la procédure en cas d’inobservation d’un délai
 Art. 31
 1 Le déposant ou le titulaire qui n’a pas observé un délai devant être tenu à l’égard
 
-de l’Institut peut requérir de celui-ci la poursuite de la procédure.10
+de l’Institut peut requérir de celui-ci la poursuite de la procédure.11
 2 Il doit présenter sa requête dans les deux mois à compter du moment où il a eu
 
 connaissance de l’inobservation du délai, mais au plus tard dans les six mois à
 compter de l’expiration du délai non observé. En outre, pendant ces délais, il doit
-accomplir intégralement l’acte omis et s’acquitter de la taxe prévue pour la poursuite
-de la procédure.
-8
 9
+
 10
+11
 
 8
 
-RS 0.232.121.1/.2
+[RS 11 1000]. Voir actuellement l'ar. de la Haye du 28 nov. 1960 concernant le dépôt
+international des dessins ou modèles industriels révisé à La Haye le 28 nov. 1960
+(RS 0.232.121.2).
 RS 232.148
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 
 232.12
 
 Designs – Loi
 
+accomplir intégralement l’acte omis et s’acquitter de la taxe prévue pour la poursuite
+de la procédure.
 3 L’acceptation de la requête a pour effet de rétablir la situation qui eût résulté de
 
 l’accomplissement de l’acte en temps utile.
@@ -558,7 +563,7 @@ b.
 
 impartis pour revendiquer une priorité.
 
-Section 211
+Section 212
 
 …
 
@@ -599,7 +604,7 @@ Action en exécution d’une prestation
 
 au tribunal:
 
-11
+12
 
 a.
 
@@ -609,21 +614,21 @@ b.
 
 de la faire cesser, si elle dure encore;
 
-c.
-
-d’obliger le défendeur à indiquer la provenance et le nombre des objets en sa
-possession fabriqués illicitement, et à désigner les destinataires et le nombre
-des objets qui ont été remis à des acquéreurs industriels.
 Abrogée par le ch. 22 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 9
 
 232.12
+c.
 
 Propriété industrielle
 
-2 Sont réservées les actions intentées en vertu du code des obligations12 qui tendent
+d’obliger le défendeur à indiquer la provenance et le nombre des objets en sa
+possession fabriqués illicitement, et à désigner les destinataires et le nombre
+des objets qui ont été remis à des acquéreurs industriels.
+
+2 Sont réservées les actions intentées en vertu du code des obligations13 qui tendent
 au paiement de dommages-intérêts, à la réparation du tort moral ainsi qu’à la remise
 du gain en vertu des dispositions sur la gestion d’affaires.
 3 L’action en exécution d’une prestation ne peut être intentée qu’après l’enregistre-
@@ -638,28 +643,30 @@ Art. 36
 
 Confiscation dans la procédure civile
 
-Le tribunal peut ordonner la confiscation assortie de la réalisation ou de13 la destruction des objets fabriqués illicitement, ou des instruments, de l’outillage et des autres
+Le tribunal peut ordonner la confiscation assortie de la réalisation ou de14 la destruction des objets fabriqués illicitement, ou des instruments, de l’outillage et des autres
 moyens destinés principalement à leur fabrication.
-Art. 37
-
-Juridiction cantonale unique
-
-Chaque canton désigne pour l’ensemble de son territoire un tribunal unique chargé
-de connaître des actions civiles.
-Art. 38
+Art. 3715
+Art. 3816
 
 Mesures provisionnelles
 
-1 Peut requérir des mesures provisionnelles toute personne qui rend vraisemblable
+Toute personne qui demande des mesures provisionnelles peut en particulier requérir
+du juge qu’il les ordonne dans l’un des buts suivants:
+a.
 
-qu’elle subit ou risque de subir une violation de son droit sur le design et que cette
-violation risque de lui causer un préjudice difficilement réparable.
-2 Elle peut notamment exiger du tribunal qu’il ordonne les mesures propres à assurer
+assurer la conservation des preuves;
 
-la conservation des preuves, à déterminer la provenance des objets fabriqués illicitement, à préserver l’état de fait ou à assurer l’exécution provisoire des actions en
-prévention ou en cessation du trouble.
-3 Pour le surplus, les art. 28c à 28f du code civil14 sont applicables par analogie.
-4 L’art. 35, al. 4, est applicable par analogie.
+b.
+
+déterminer la provenance des objets fabriqués illicitement;
+
+c.
+
+préserver l’état de fait;
+
+d.
+
+assurer à titre provisoire la prévention ou la cessation du trouble.
 
 Art. 39
 
@@ -668,21 +675,25 @@ Publication du jugement
 Sur requête de la partie qui obtient gain de cause, le tribunal peut ordonner la publication du jugement aux frais de l’autre partie. Il détermine le mode et l’étendue de la
 publication.
 
-12
 13
 14
+15
+16
 
 10
 
 RS 220
 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
-RS 210
+Abrogé par le ch. II 11 de l'annexe 1 au code de procédure civile du 19 déc. 2008,
+avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Nouvelle teneur selon le ch. II 11 de l'annexe 1 au code de procédure civile du
+19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 232.12
 
 Designs – Loi
 
-Art. 4015
+Art. 4017
 
 Communication des jugements
 
@@ -700,7 +711,7 @@ Violation du droit sur un design
 1 Sur plainte du titulaire, est puni d’une peine privative de liberté d’un an au plus ou
 
 d’une peine pécuniaire, toute personne qui, intentionnellement, viole le droit du
-titulaire:16
+titulaire:18
 a.
 
 en utilisant illicitement son design;
@@ -718,8 +729,8 @@ et le nombre des objets qui ont été remis à des acquéreurs industriels.
 2 Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une
 
 peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de
-peine privative de liberté, une peine pécuniaire est également prononcée.17
-Art. 41a18
+peine privative de liberté, une peine pécuniaire est également prononcée.19
+Art. 41a20
 
 Actes non punissables
 
@@ -728,7 +739,7 @@ Art. 42
 
 Infractions commises dans le cadre de la gestion d’une entreprise
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif19
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif21
 s’appliquent aux infractions commises dans la gestion d’une entreprise par un subordonné, un mandataire ou un représentant.
 Art. 43
 
@@ -738,20 +749,20 @@ Suspension de la procédure
 
 dans une procédure civile, le tribunal peut suspendre la procédure pénale.
 
-15
-16
 17
 18
 19
+20
+21
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Introduit par le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 RS 313.0
 
 11
@@ -784,12 +795,12 @@ Intervention de l’Administration des douanes
 
 Art. 46
 
-Dénonciation d’objets suspects20
+Dénonciation d’objets suspects22
 
 1 L’Administration des douanes est habilitée à informer le titulaire d’un design
 
 déposé lorsqu’il y a lieu de soupçonner que l’importation, l’exportation ou le transit
-d’objets fabriqués illicitement sont imminents.21
+d’objets fabriqués illicitement sont imminents.23
 2 Dans ce cas, l’Administration des douanes est habilitée à retenir les objets pendant
 
 trois jours ouvrables afin de permettre au titulaire de déposer une demande en vertu
@@ -802,7 +813,7 @@ Demande d’intervention
 
 agir a des indices concrets permettant de soupçonner l’importation, l’exportation ou
 le transit imminents d’objets fabriqués illicitement, ils peuvent demander par écrit à
-l’Administration des douanes de refuser la mainlevée de ces objets.22
+l’Administration des douanes de refuser la mainlevée de ces objets.24
 2 Le requérant fournit à l’Administration des douanes toutes les indications dont il
 
 dispose et dont celle-ci a besoin pour statuer sur la demande; il lui remet notamment
@@ -811,18 +822,18 @@ une description précise des objets.
 
 pour couvrir les frais administratifs.
 
-20
-21
 22
+23
+24
 
 12
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 
 232.12
 
@@ -837,7 +848,7 @@ Rétention des objets
 à la suite d’une demande déposée en vertu de l’art. 47, al. 1
 l’Administration des douanes a des raisons fondées de soupçonner l’importation,
 l’exportation ou le transit d’objets fabriqués illicitement, elle en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des objets, d’autre
-part.23
+part.25
 
 2 Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’Adminis-
 
@@ -846,7 +857,7 @@ compter de la communication prévue à l’al. 1.
 3 Si les circonstances le justifient, l’Administration des douanes peut retenir les
 
 objets en cause durant un délai supplémentaire de dix jours ouvrables au plus.
-Art. 48a24
+Art. 48a26
 
 Echantillons
 
@@ -859,7 +870,7 @@ d’examen ou à le laisser examiner sur place les objets retenus.
 
 autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont
 soumis aux dispositions de la législation douanière.
-Art. 48b25
+Art. 48b27
 
 Protection des secrets de fabrication ou d’affaires
 
@@ -873,26 +884,26 @@ l’examen afin de protéger ses secrets de fabrication ou d’affaires.
 3 Sur demande motivée du déclarant, du possesseur ou du propriétaire des objets,
 
 l’Administration des douanes peut refuser la remise d’échantillons.
-Art. 48c26
+Art. 48c28
 
 Demande de destruction des objets
 
 1 Lorsqu’il dépose une demande en vertu de l’art. 47, al. 1 le requérant peut deman-
 
 der par écrit à l’Administration des douanes la destruction des objets.
-23
-24
 25
 26
+27
+28
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Introduit par le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Introduit par le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Introduit par le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 
 13
 
@@ -906,7 +917,7 @@ l’information visée à l’art. 48, al. 1.
 3 La demande de destruction ne donne pas lieu à une prolongation des délais prévus
 
 à l’art. 48, al. 2 et 3 pour l’obtention de mesures provisionnelles.
-Art. 48d27
+Art. 48d29
 
 Approbation
 
@@ -917,24 +928,24 @@ propriétaire.
 
 taire des objets ne s’oppose pas expressément à leur destruction dans les délais
 prévus à l’art. 48, al. 2 et 3.
-Art. 48e28
+Art. 48e30
 
 Moyens de preuve
 
 Avant la destruction des produits, l’Administration des douanes prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en
 dommages-intérêts.
-Art. 48f29
+Art. 48f31
 
 Dommages-intérêts
 
-1 Si la destruction des objets se révèle infondée, le requérant répond seul du dom-
+1 Si la destruction des objets se révèle infondée, le requérant répond seul du domma-
 
-mage qui en résulte.
+ge qui en résulte.
 2 Si le déclarant, le possesseur ou le propriétaire des objets donne son approbation
 
 par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant
 ne peut être tenu de verser des dommages-intérêts.
-Art. 48g30
+Art. 48g32
 
 Coûts
 
@@ -943,27 +954,27 @@ Coûts
 
 sens de l’art. 48e est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 48f, al. 1.
 
-27
-28
 29
 30
+31
+32
 
 14
 
 Introduit par le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Introduit par le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Introduit par le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 Introduit par le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
 
 232.12
 
 Designs – Loi
 
-Art. 4931
+Art. 4933
 
 Déclaration de responsabilité et dommages-intérêts
 
@@ -1015,14 +1026,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 200232
+Date de l’entrée en vigueur: 1er juillet 200234
 
-31
-32
+33
+34
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
-ACF du 8 mars 2002 (RO 2002 1468).
+1er juillet 2008 (RO 2008 2551; FF 2006 1).
+ACF du 8 mars 2002.
 
 15
 
@@ -1035,28 +1046,11 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 I
-La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels33 est abrogée.
+La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels35 est abrogée.
 II
 Le droit en vigueur est modifié comme suit:
+…36
 
-1. Code des obligations34
-Art. 332
-…
-Art. 332a
-Abrogé
-
-2. Loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut
-fédéral de la Propriété intellectuelle35
-Préambule
-…
-Art. 2, al. 1, let. a
-…
-
-3. Loi fédérale du 28 août 1992 sur la protection des marques36
-Préambule
-…
-33
-34
 35
 36
 
@@ -1064,33 +1058,4 @@ Préambule
 
 [RS 2 866; RO 1956 861, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe
 ch. 9, 1995 1784 5050 annexe ch. 3]
-RS 220. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 172.010.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 232.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Designs – Loi
-
-232.12
-
-Art. 38, al. 3
-…
-
-4. Loi fédérale du 25 juin 1954 sur les brevets d’invention37
-Préambule
-…
-Art. 29, al. 3
-…
-Art. 61, al. 3
-…
-
-37
-
-RS 232.14. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-17
-
-232.12
-
-18
-
-Propriété industrielle
+Les modifications peuvent être consultées au RO 2002 1456.
