@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.1"
 title: "Gesetz über die Hilfe und Pflege zu Hause"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18948/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4410"
 format: "pdf"
 ---
@@ -33,25 +33,27 @@ Gegenstand
 Dieses Gesetz regelt die Organisation und die Finanzierung der Hilfe und
 Pflege zu Hause.
 Art. 2
+
 Zweck
+
 Das Gesetz soll es jeder kranken, behinderten oder einer Unterstützung
 oder Überwachung bedürfenden Person ermöglichen, unabhängig von ihrer
 wirtschaftlichen und sozialen Lage so lange als möglich in ihrem
 gewohnten Umfeld zu leben. Somit will es:
-a) den Einsatz Angehöriger und Nahestehender für Personen, die
-aufgrund ihres Alters, ihrer familiären oder sozialen Situation, einer
-Krankheit oder Behinderung der Hilfe oder Pflege zu Hause bedürfen,
-fördern;
+a) den Einsatz Angehöriger und Nahestehender für Personen, die aufgrund
+ihres Alters, ihrer familiären oder sozialen Situation, einer Krankheit
+oder Behinderung der Hilfe oder Pflege zu Hause bedürfen, fördern;
+b) subsidiär eine gute Hilfe und Pflege zu Hause auf sowohl somatischem
+als auch psychischem Gebiet anbieten, einschliesslich bei Bedarf nach
+
 1
 
 Hilfe und Pflege zu Hause – G
 
 823.1
 
-b) subsidiär eine gute Hilfe und Pflege zu Hause auf sowohl somatischem
-als auch psychischem Gebiet anbieten, einschliesslich bei Bedarf nach
-palliativer Pflege und Pflege am Lebensende, indem es diesen
-Personen Dienste für Hilfe und Pflege zu Hause zur Verfügung stellt;
+palliativer Pflege und Pflege am Lebensende, indem es diesen Personen
+Dienste für Hilfe und Pflege zu Hause zur Verfügung stellt;
 c) weitere Massnahmen fördern und unterstützen, die den Verbleib zu
 Hause ermöglichen;
 d) zu einer eigenverantwortlichen und selbstbestimmten Lebensführung
@@ -70,14 +72,17 @@ Die Pauschalentschädigung ist eine finanzielle Hilfe an Angehörige und
 Nahestehende, die einer hilflosen Person langfristig und regelmässig Hilfe
 in bedeutendem Umfang leisten, so dass sie zu Hause leben kann.
 Art. 5
+
 c) Hilfe und Pflege zu Hause
+
 1 Die Hilfe und die Pflege zu Hause sind Leistungen sozialmedizinischer
+
 Art, die keine institutionelle Infrastruktur erfordern und dank denen eine
 Person in ihrem gewohnten Umfeld verbleiben kann. Im Besonderen
 handelt es sich um die folgenden Leistungen:
 a) Die Pflege zu Hause umfasst die auf ärztliche Verschreibung oder in
-ärztlichem Auftrag durchgeführten Untersuchungen, Behandlungen
-und Pflegeverrichtungen.
+ärztlichem Auftrag durchgeführten Untersuchungen, Behandlungen und
+Pflegeverrichtungen.
 b) Die Hilfe zu Hause umfasst hauswirtschaftliche Arbeiten sowie
 erzieherische und soziale Aufgaben. Sie ist ausgeschlossen, wenn die
 Bedürfnisse durch andere Dienste oder Institutionen wie Krippen,
@@ -86,29 +91,24 @@ c) Die Hilfe und die Pflege zu Hause umfassen auch die Evaluations-, die
 Informations- und die Beratungstätigkeit im Dienste der Ziele nach
 Artikel 2 sowie die für den Verbleib zu Hause unerlässlichen
 Massnahmen sozialer Betreuung.
+2
+Das Verzeichnis der obligatorischen Leistungen wird im
+Ausführungsreglement erstellt.
 
 2
+
+Hilfe und Pflege zu Hause – G
+
+Art. 6
 
 823.1
 
-Hilfe und Pflege zu Hause – G
-2
-
-Das Verzeichnis der obligatorischen
-Ausführungsreglement erstellt.
-
-Leistungen
-
-wird
-
-im
-
-Art. 6
 d) Weitere Massnahmen
-Die weiteren Massnahmen für den Verbleib zu Hause, die von
-Institutionen des Gesundheitswesens erteilt werden, umfassen
-insbesondere Leistungen für Personen mit besonderen chronischen
-Krankheiten, namentlich für Personen mit Diabetes oder Atemproblemen.
+
+Die weiteren Massnahmen für den Verbleib zu Hause, die von Institutionen
+des Gesundheitswesens erteilt werden, umfassen insbesondere Leistungen
+für Personen mit besonderen chronischen Krankheiten, namentlich für
+Personen mit Diabetes oder Atemproblemen.
 2. KAPITEL
 Organisation
 Art. 7
@@ -123,8 +123,12 @@ d) der Staatsrat.
 1) Heute: Direktion für Gesundheit und Soziales.
 
 Art. 8
+
 b) Gemeinden
-1 Die Gemeinden schliessen sich in einem Verband zusammen (der
+
+1
+
+Die Gemeinden schliessen sich in einem Verband zusammen (der
 Gemeindeverband), der alle Gemeinden eines Bezirks oder mehrerer
 Bezirke umfasst, um die Deckung des Bedarfs der Bevölkerung auf dem
 Gebiet der Hilfe und Pflege zu Hause zu gewährleisten. Sie können auch
@@ -139,6 +143,11 @@ für Hilfe und Pflege zu Hause.
 Pauschalentschädigung und unterbreiten dem Staatsrat einen Vorschlag zur
 Höhe dieser Entschädigung, die grundsätzlich regelmässig den
 Lebenshaltungskosten angepasst wird.
+Art. 9
+
+c) Bezirkskommissionen
+
+1 Es wird eine Kommission mit folgenden Befugnissen eingesetzt:
 
 3
 
@@ -146,9 +155,6 @@ Hilfe und Pflege zu Hause – G
 
 823.1
 
-Art. 9
-c) Bezirkskommissionen
-1 Es wird eine Kommission mit folgenden Befugnissen eingesetzt:
 a) Sie erarbeitet das Reglement über die Gewährung der
 Pauschalentschädigung und schlägt dem Gemeindeverband die Höhe
 dieser Entschädigung vor.
@@ -162,15 +168,16 @@ Gesundheitswesens auf regionaler wie auf kantonaler und
 Zuständigkeitsbereich einer anderen Behörde fallen.
 3 Im Einzelnen werden ihre Kompetenzen, ihre Zusammensetzung und ihre
 Organisation vom Staatsrat festgesetzt.
-4 Eine Kommission kann für einen oder mehrere Bezirke eingesetzt
-werden.
+4 Eine Kommission kann für einen oder mehrere Bezirke eingesetzt werden.
 Art. 10
+
 d) Direktion
+
 Die Direktion hat die folgenden Befugnisse:
 a) Sie genehmigt das Reglement über die Gewährung der
 Pauschalentschädigung.
-b) Sie erteilt die Betriebsbewilligungen an die Dienste für Hilfe und
-Pflege zu Hause.
+b) Sie erteilt die Betriebsbewilligungen an die Dienste für Hilfe und Pflege
+zu Hause.
 c) Sie genehmigt die von den Gemeindeverbänden erstellten
 Leistungsverträge.
 d) Sie erstellt die Leistungsaufträge mit weiteren Institutionen des
@@ -184,17 +191,19 @@ Bestand und die Qualifikation des Personals der Dienste.
 f) Sie erstellt die Statistik über die Hilfe und Pflege zu Hause, wobei die
 Daten nach Artikel 16 des Gesetzes vom 25. November 1994 über den
 Datenschutz anonymisiert werden müssen.
+g) Sie kann auch ein Dachorgan oder Dritte mit spezifischen Aufträgen
+betrauen.
 
 4
 
 Hilfe und Pflege zu Hause – G
 
+Art. 11
+
 823.1
 
-g) Sie kann auch ein Dachorgan oder Dritte mit spezifischen Aufträgen
-betrauen.
-Art. 11
 e) Staatsrat
+
 Der Staatsrat hat die folgenden Befugnisse:
 a) Er setzt den für die Hilfe zu Hause geltenden Benützertarif fest.
 b) Er genehmigt die Vereinbarungen zwischen den Diensten und den
@@ -202,15 +211,21 @@ Versicherern nach dem Bundesgesetz über die Krankenversicherung.
 c) Er beschliesst die Höhe der Pauschalentschädigung auf gemeinsamen
 Vorschlag der Gemeindeverbände. Können sich die Gemeindeverbände
 nicht auf einen Vorschlag einigen, so werden sie von der Direktion zu
-einer Versammlung einberufen, damit ein Betrag ausgehandelt wird,
-der im ganzen Kanton gilt.
+einer Versammlung einberufen, damit ein Betrag ausgehandelt wird, der
+im ganzen Kanton gilt.
 Art. 12
+
 Kantonales Dachorgan
+
 1 Die privaten und kommunalen Dienste für Hilfe und Pflege zu Hause
+
 bilden einen kantonalen Dachverband.
-2 Dieses Dachorgan ist der vorrangige Ansprechpartner der Direktion,
+Dieses Dachorgan ist der vorrangige Ansprechpartner der Direktion,
 namentlich für die Bestimmung der Rahmenbedingungen für den Betrieb
 der Dienste für Hilfe und Pflege zu Hause.
+
+2
+
 3. KAPITEL
 Subventionen und Finanzierung
 Art. 13
@@ -226,11 +241,12 @@ Gewährung der Pauschalentschädigung festgelegt.
 3 Die Pauschalentschädigung kann nicht gekürzt werden, wenn die zu
 betreuende Person Beiträge einer Privat- oder Sozialversicherung,
 namentlich eine Hilflosenentschädigung, bezieht. Die Entschädigung kann
-erhöht werden, insbesondere um der Schwere der betreuten Fälle
-Rechnung zu tragen.
+erhöht werden, insbesondere um der Schwere der betreuten Fälle Rechnung
+zu tragen.
 4 Für eine Person, die sich um ein behindertes Kind kümmert, entsteht der
-Anspruch auf die Pauschalentschädigung mit der Geburt des Kindes,
-sofern die übrigen Kriterien für die Gewährung erfüllt sind.
+Anspruch auf die Pauschalentschädigung mit der Geburt des Kindes, sofern
+die übrigen Kriterien für die Gewährung erfüllt sind.
+
 5
 
 Hilfe und Pflege zu Hause – G
@@ -247,7 +263,8 @@ Voraussetzungen erfüllen:
 a) Sie müssen eine Betriebsbewilligung haben.
 b) Sie bieten sämtliche Leistungen nach Artikel 5 an oder erteilen weitere
 Massnahmen nach Artikel 6.
-c) Sie sind nicht gewinnorientiert.
+c) Sie sind nicht gewinnorientiert und können ein überwiegendes
+öffentliches Interesse nachweisen.
 d) Sie wenden die vereinbarten oder festgesetzten Tarife an.
 e) Sie wenden die von der Direktion festgesetzten Rahmenbedingungen
 für den Betrieb an.
@@ -259,13 +276,11 @@ der
 kantonalen
 Gesundheitsplanung dem Bedarf der Bevölkerung auf dem Gebiet der
 Versorgung zu Hause.
-2 Die Dienste für Hilfe und Pflege zu Hause müssen zudem die
-Voraussetzungen für die Erteilung des Bundesbeitrags nach Artikel 101bis
-des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und
-Hinterlassenenversicherung erfüllen und dem kantonalen Dachverband
-angeschlossen sein.
+2…
 Art. 15
+
 b) Leistungsaufträge
+
 Der Leistungsauftrag nennt insbesondere:
 a) die in Betracht kommenden Leistungen im Einzelnen;
 b) die abgedeckte Bevölkerung;
@@ -282,26 +297,25 @@ Dienste wird von den Gemeinden übernommen.
 2 Der Staat gewährt den beauftragten Diensten Beiträge an die Kosten des
 Personals, das die Leistungen nach Artikel 5 ausführt. Der Beitragsansatz
 beträgt 35 %.
-6
-
-823.1
-
-Hilfe und Pflege zu Hause – G
 3
-
 Die
 Modalitäten
 der
+Beitragsberechnung
+werden
+im
 Ausführungsreglement festgelegt.
 
-Beitragsberechnung
+6
 
-werden
-
-im
+Hilfe und Pflege zu Hause – G
 
 Art. 17
+
+823.1
+
 bb) Weitere Massnahmen
+
 Für die Institutionen des Gesundheitswesens, die weitere Massnahmen für
 den Verbleib zu Hause erteilen, gewährt der Staat eine Subvention in Form
 von Pauschalbeträgen. Die vorgesehenen Beiträge berücksichtigen die im
@@ -309,22 +323,28 @@ Auftrag festgesetzten Leistungen, das Tätigkeitsvolumen und weitere
 Elemente, die für die Qualität der Leistungen, die Transparenz und die
 Eindämmung der Kostenentwicklung wesentlich sind.
 Art. 18
+
 cc) Grenzen
+
 Ausgaben, die die für den Staat geltenden Normen überschreiten, werden
 nicht subventioniert.
 Art. 19
+
 d) Entschädigung des Dachorgans
+
 Der Staat entschädigt das Dachorgan für die ihm nach Artikel 10 Bst. g
 erteilten Aufträge.
 Art. 20
+
 Tarife
+
 Die Tarife der Hilfe zu Hause werden nach dem Einkommen und
 Vermögen der Leistungsempfängerinnen und -empfänger festgesetzt, so
 dass deren Beteiligung wirtschaftlich tragbar ist.
 4. KAPITEL
 Rechtsmittel
 Art. 21
-Die Entscheide der Bezirkskommissionen müssen begründet und der
+1 Die Entscheide der Bezirkskommissionen müssen begründet und der
 betroffenen Person innerhalb von 90 Tagen seit der Einreichung des
 Gesuchs schriftlich und unter Angabe der ordentlichen Rechtsmittel und
 der Frist für deren Ergreifung mitgeteilt werden. Sie können innert 30
@@ -334,7 +354,6 @@ werden.
 angefochten werden.
 3 Die Entscheide der übrigen Vollzugsbehörden können mit Beschwerde
 nach dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
-1
 
 7
 
@@ -346,15 +365,18 @@ Hilfe und Pflege zu Hause – G
 Übergangs- und Schlussbestimmungen
 Art. 22
 Übergangsbestimmung
-Die Gemeinden müssen sich innerhalb von drei Jahren ab dem
-Inkrafttreten des Gesetzes gemäss den Anforderungen von Artikel 8 Abs. 1
-organisieren.
+Die Gemeinden müssen sich innerhalb von drei Jahren ab dem Inkrafttreten
+des Gesetzes gemäss den Anforderungen von Artikel 8 Abs. 1 organisieren.
 Art. 23
+
 Aufhebung bisherigen Rechts
+
 Das Gesetz vom 27. September 1990 über die spitalexterne Krankenpflege
 und die Familienhilfe (SGF 823.1) wird aufgehoben.
 Art. 24
+
 Inkrafttreten
+
 Der Staatsrat setzt das Datum des Inkrafttretens dieses Gesetzes fest. 1)
 1) Datum des Inkrafttretens: 1. Januar 2006 (StRB 25.10.2005).
 
