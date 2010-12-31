@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.110"
 title: "Ausführungsbestimmungen zum Gastwirtschaftsgesetz"
 lang: "rm"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/39500/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/39506/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7720"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ vegnir dumandada tar il departament d'economia publica e fatgs socials.
 6) integraziun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner
 
 2008
-1-1-2010
+1-1-2011
 
 1
 
@@ -129,7 +129,7 @@ schlattaina, CUL 2007, 1033; entrà en vigur il 1. d'avrigl 2007
 
 2
 
-1-1-2010
+1-1-2011
 
 Disposiziuns executivas tar la lescha d'ustaria
 
@@ -187,7 +187,7 @@ sanadad d'animals (uffizi).
 2008
 5) versiun tenor CR dals 19 da matg 2009; entrà en vigur il 1. da schaner 2010
 
-1-1-2010
+1-1-2011
 
 3
 
@@ -253,7 +253,7 @@ l'attribuziun da la classa da vendita.
 
 4
 
-1-1-2010
+1-1-2011
 
 Disposiziuns executivas tar la lescha d'ustaria
 
@@ -304,18 +304,77 @@ entrà en vigur il 1. da schaner 2008
 4) versiun tenor CR dals 19 da matg 2009; entrà en vigur il 1. da schaner 2010
 5) DG 945.100
 
-1-1-2010
+1-1-2011
 
 5
 
 945.110
 
-Disposiziuns
-transitoricas
+Disposiziuns executivas tar la lescha d'ustaria
 
-Entrada en vigur
+III.
+
+Procedura da multas disciplinaras 1)
+
+Art. 18a 2)
+1
+La commembra u il commember da la suprastanza communala
+respectivamain las terzas persunas ch'èn incaricadas da la vischnanca cun
+incumbensas da polizia èn autorisads da chastiar surpassaments da las
+disposiziuns davart la protecziun cunter l'abus d'alcohol tenor l'artitgel 23a
+da la lescha chantunala d'ustaria 3) cun ina multa disciplinara da 100
+francs.
+2
+La multa disciplinara dastga mo vegnir incassada al lieu, sche la
+cuntravenziun è vegnida observada da l'organ da polizia sez, sche la
+persuna fallibla va d'accord cun quai e sche las ulteriuras premissas da la
+legislaziun introductiva tar il cudesch da procedura penala svizzer 4) èn
+ademplidas.
+Art. 18b 5)
+1
+Sch'ina persuna fallibla paja immediatamain la multa, survegn ella ina
+quittanza. Questa quittanza è anonima e conferma che l'import da la multa
+disciplinara ch'è vegnì pajà è vegnì retschavì.
+2
+Sch'ina persuna fallibla na paja betg immediatamain la multa, survegn
+ella in formular da multa. Persunas senza domicil en Svizra ston deponer
+l'import u prestar in'autra garanzia adequata.
+3
+Il formular da multa sto cuntegnair las suandantas indicaziuns:
+a) num, prenum, data da naschientscha e domicil da la persuna fallibla;
+b) uras e lieu da la cuntravenziun cunter l'artitgel 23 da la lescha d'ustaria per il chantun Grischun 6);
+c) l'import da la multa;
+d) l'indicaziun ch'i vegnia exequida la procedura penala administrativa
+ordinaria, sche la multa na vegn betg pajada entaifer 30 dis;
+e) la data da la consegna dal formular da multa;
+f) la suttascripziun da l'organ da polizia.
+4
+Sche la multa vegn pajada entaifer il termin, vegn il formular destruì.
+Cas cuntrari vegn fatga ina denunzia tar l'autoritad communala
+
+1) integrà tenor la cifra 15 da l'agiunta tar la ORtLItPCC, FUC 2010, 4818, DG
+
+350.110; entrà en vigur il 1. da schaner 2011
+2) integrà tenor la cifra 15 da l'agiunta tar la ORtLItCPP, FUC 2010, 4818, DG
+
+350.110; entrà en vigur il 1. da schaner 2011
+3) DG 945.100
+4) DG 350.100
+5) integrà tenor la cifra 15 da l'agiunta tar la ORtLItCPP, FUC 2010, 4818, DG
+
+350.110; entrà en vigur il 1. da schaner 2011
+6) DG 945.100
+
+6
+
+1-1-2011
 
 Disposiziuns executivas tar la lescha d'ustaria
+
+945.110
+
+cumpetenta ed i vegn exequida la procedura penala administrativa
+ordinaria, per la quala la persuna fallibla è obligada da surpigliar ils custs.
 
 IV.
 
@@ -326,16 +385,18 @@ Art.
 19 1)
 
 Art. 20 2)
-Per fixar la vendida cun attribuir ina classa da vendita tenor l'artitgel 17 da
-la lescha 3) èn decisivas las taxaziuns vertentas fin ch'i vegn inoltrada ina
+Per fixar la vendida cun attribuir ina classa da vendita tenor l'artitgel 17 da Disposiziuns
+la lescha 3) èn decisivas las taxaziuns vertentas fin ch'i vegn inoltrada ina transitoricas
 taxaziun tenor il dretg nov.
 Art. 21
 Questas disposiziuns executivas entran en vigur il 1. da schaner 1999.
+
+Entrada en vigur
 
 1) abolì tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
 2) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
 3) DG 945.100
 
-6
+1-1-2011
 
-1-1-2010
+7

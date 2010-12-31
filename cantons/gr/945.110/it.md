@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.110"
 title: "Ausführungsbestimmungen zum Gastwirtschaftsgesetz"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/39500/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/39506/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7720"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ ripetutamente o in modo grave la legislazione federale o cantonale sulle
 5) Introduzione giusta DG del 18 dic. 2007; entrata in vigore il 1° gen. 2008
 6) Introduzione giusta DG del 18 dic. 2007; entrata in vigore il 1° gen. 2008
 
-1.1.2010
+1.1.2011
 
 1
 
@@ -121,7 +121,7 @@ federale sull'unione domestica registrata di coppie omosessuali, art. 1, n. 7, A
 
 2
 
-1.1.2010
+1.1.2011
 
 Disposizioni di attuazione della legge sugli esercizi pubblici e gli alberghi
 
@@ -177,7 +177,7 @@ alimentari e la salute degli animali (Ufficio).
 4) Numerazione giusta DG del 18 dic. 2007; entrata in vigore il 1° gen. 2008
 5) Testo giusta DG del 19 maggio 2009; entrato in vigore il 1° gennaio 2010
 
-1.1.2010
+1.1.2011
 
 3
 
@@ -246,7 +246,7 @@ una classe di vendita.
 
 4
 
-1.1.2010
+1.1.2011
 
 Disposizioni di attuazione della legge sugli esercizi pubblici e gli alberghi
 
@@ -285,44 +285,107 @@ Esso può prendere visione in modo particolare della documentazione ed
 esaminare le scorte, se queste sono importanti per la determinazione delle
 tasse ai sensi dell'articolo 17 della legge sugli esercizi pubblici e gli alberghi 4).
 
-IV.
+III.
 
-Disposizioni finali
+Procedura di multa disciplinare 5)
 
-Art.
-
-19 5)
-
-Art. 20 6)
-Fino all'inoltro di una tassazione in base al nuovo diritto per la Disposizioni
-determinazione della tassa tramite l'attribuzione a una classe di vendita transitorie
-
+Art. 18a 6)
+1
+Il membro della Sovrastanza comunale competente per i compiti di Competenza
+polizia, rispettivamente terzi ai quali il comune ha affidato tali compiti
+sono autorizzati a punire con una multa disciplinare di 100 franchi le
 1) Nuova numerazione del capoverso (finora cpv. 4) giusta DG del 18. dic. 2007;
 
 entrata in vigore il 1° gen. 2008
 2) Testo giusta DG del 18 dic. 2007; entrato in vigore il 1° gen. 2008
 3) Testo giusta DG del 19 maggio 2009; entrato in vigore il 1° gennaio 2010
 4) CSC 945.100
-5) Abrogazione giusta DG del 18 dic. 2007; entrata in vigore il 1° gen. 2008
-6) Testo giusta DG del 18 dic. 2007; entrato in vigore il 1° gen. 2008
+5) Introduzione
 
-1.1.2010
+giusta numero 15 dell'appendice OLACPP, FUC 2010, 4818;
+entrata in vigore il 1° gennaio 2011
+6) Introduzione giusta numero 15 dell'appendice OLACPP, FUC 2010, 4818;
+entrata in vigore il 1° gennaio 2011
+1.1.2011
 
 5
 
 945.110
 
 Disposizioni di attuazione della legge sugli esercizi pubblici e gli alberghi
-conformemente all'articolo 17 della legge 1) sono determinanti le
-tassazioni valide sinora.
+contravvenzioni alle disposizioni per la protezione dall'istigazione
+all'abuso di alcol conformemente all'articolo 23a della legge cantonale
+sugli esercizi pubblici e gli alberghi 1).
+2
+La multa disciplinare può essere riscossa sul posto soltanto se
+l'infrazione è stata osservata direttamente dall'organo di polizia, se il
+contravventore si dichiara d'accordo e se sono soddisfatti gli altri
+presupposti della legge d'applicazione del Codice di diritto processuale
+penale svizzero 2).
 
-Entrata in vigore
+Procedura
 
-Art. 21
-Le presenti disposizioni di attuazione entrano in vigore il 1o gennaio 1999.
+Art. 18b 3)
+1
+Se il contravventore paga immediatamente la multa, gli viene rilasciata
+una ricevuta. Essa è anonima e conferma la ricezione dell'importo della
+multa disciplinare pagata.
+2
+Se il contravventore non paga immediatamente la multa, gli viene
+rilasciato un modulo della multa. Le persone domiciliate all'estero devono
+depositare l'importo o fornire un'altra garanzia adeguata.
+3
+Il modulo della multa deve contenere le seguenti indicazioni:
+a) cognome, nome, data di nascita e domicilio del contravventore;
+b) ora e luogo dell'infrazione all'articolo 23 della legge sugli esercizi
+pubblici e gli alberghi del Cantone dei Grigioni 4);
+c) importo della multa;
+d) indicazione che in caso di mancato pagamento della multa entro 30
+giorni sarà avviata la procedura penale amministrativa ordinaria;
+e) data del rilascio del modulo della multa;
+f) firma dell'organo di polizia.
+4
+Se la multa viene pagata entro il termine, il modulo viene distrutto. In
+caso contrario si procede alla denuncia presso la competente autorità
+comunale e viene avviata la procedura penale amministrativa ordinaria,
+soggetta a spese.
 
 1) CSC 945.100
+2) CSC 350.100
+3) Introduzione
+
+giusta numero 15 dell'appendice OLACPP, FUC 2010, 4818;
+entrata in vigore il 1° gennaio 2011
+4) CSC 945.100
 
 6
 
-1.1.2010
+1.1.2011
+
+Disposizioni di attuazione della legge sugli esercizi pubblici e gli alberghi
+
+IV.
+
+Disposizioni finali
+
+Art.
+
+19 1)
+
+945.110
+
+Art. 20 2)
+Fino all'inoltro di una tassazione in base al nuovo diritto per la Disposizioni
+determinazione della tassa tramite l'attribuzione a una classe di vendita transitorie
+conformemente all'articolo 17 della legge 3) sono determinanti le
+tassazioni valide sinora.
+Art. 21
+Le presenti disposizioni di attuazione entrano in vigore il 1o gennaio 1999. Entrata in vigore
+
+1) Abrogazione giusta DG del 18 dic. 2007; entrata in vigore il 1° gen. 2008
+2) Testo giusta DG del 18 dic. 2007; entrato in vigore il 1° gen. 2008
+3) CSC 945.100
+
+1.1.2011
+
+7
