@@ -3,74 +3,59 @@ jurisdiction: "TG"
 number: "211.423"
 title: "Verordnung des Regierungsrates betreffend die Organisation der Verschreibungsämter und Aufsichtsbehörden über die Viehverpfändung"
 lang: "de"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/88428/de"
+version: "2011-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.423/versions/2454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17905"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.423
 
-Verordnung des Regierungsrates betreffend die
-Organisation der Verschreibungsämter und
-Aufsichtsbehörden über die Viehverpfändung
-vom 19. April 1918
+Verordnung des Regierungsrates betreffend die Organisation der Verschreibungsämter und Aufsichtsbehörden über die Viehverpfändung
 
-§ 1
-Die Betreibungsämter werden als Verschreibungsämter bezeichnet und
-besorgen die diesen nach der Verordnung des Bundesrates vom 30. Oktober 1917 1) übertragenen Funktionen.
-§ 2
-Obere kantonale Aufsichtsbehörde ist die Rekurskommission des Obergerichts. Untere kantonale Aufsichtsbehörden sind je für den betreffenden
-Bezirk die Präsidenten der Bezirksgerichte.
-§ 3 2)
-Die Rekurskommission des Obergerichtes prüft alljährlich bei Anlass der
-ordentlichen Visitationen die Tätigkeit der Bezirksgerichtspräsidenten als
-untere Aufsichtsbehörde.
-2
-Sie führt ein Register über die zum Abschluss von Viehverschreibungen
-ermächtigten Geldinstitute und Genossenschaften.
-3
-Die Ermächtigung und das Erlöschen einer Ermächtigung wird im
-kantonalen Amtsblatt veröffentlicht.
-1
+vom 19.04.1918 (Stand 01.01.2011)
 
-§ 4
-Die Bezirksgerichtspräsidenten haben alljährlich die Geschäftsführung der
-Verschreibungsämter zu prüfen.
+###### § 1
 
-1) V betreffend die Viehverpfändung vom 30. Oktober 1917; SR 211.423.1.
-2) Fassung gemäss RRV vom 19. November 1985.
+<sup>1</sup> Die Betreibungsämter werden als Verschreibungsämter bezeichnet und besorgen die diesen nach der Verordnung des Bundesrates vom 30. Oktober 1917[^1] übertragenen Funktionen.
 
-2/2009
+###### § 2
 
-1
+<sup>1</sup> Obere kantonale Aufsichtsbehörde ist das Obergericht. Untere kantonale Aufsichtsbehörden sind je für den betreffenden Bezirk die Präsidien der Bezirksgerichte. \*
 
-211.423
+###### § 3 \*
 
-Viehverpfändung - RRV
+<sup>1</sup> Das Obergericht prüft jährlich bei Anlass der ordentlichen Visitationen die Tätigkeit der Bezirksgerichtspräsidien als untere Aufsichtsbehörde. \*
 
-§ 5
-Die Bezirksgerichtspräsidenten üben auch die Aufsicht über die Amtstätigkeit der Viehinspektoren als Viehverschreibungsorgane nach Artikel
-32 der Verordnung des Bundesrates 1) aus. Sie haben auch die von den
-Viehinspektoren zu führenden Register (Artikel 30) alljährlich zu prüfen.
-§ 6
-Die Prüfung der von den Viehinspektoren geführten Register ist von den
-Bezirksgerichtspräsidenten in der Weise vorzunehmen, dass sie sich die
-Register von den Registerführern einsenden lassen; nötigenfalls können
-sie die Registerführer zu persönlicher Berichterstattung einladen.
-§ 7
-Über die Ergebnisse der Prüfung erstatten die unteren Aufsichtsorgane
-den obern zuhanden des schweizerischen Justitz- und Polizeidepartements
-alljährlich Bericht.
-§ 8 2)
-Die Gebühren, welche von den Viehinspektoren erhoben werden, fallen
-diesen als Entschädigung für ihren Aufwand zu.
-§ 9
-Diese Verordnung tritt mit 1. Mai 1918 in Kraft.
+<sup>2</sup> Es führt ein Register über die zum Abschluss von Viehverschreibungen ermächtigten Geldinstitute und Genossenschaften. \*
 
-1) V betreffend die Viehverpfändung vom 30. Oktober 1917; SR 211.423.1.
-2) Fassung gemäss RRV vom 10. Januar 1984.
+<sup>3</sup> Die Ermächtigung und das Erlöschen einer Ermächtigung wird im kantonalen Amtsblatt veröffentlicht.
 
-2
+###### § 4
 
-2/2009
+<sup>1</sup> Die Bezirksgerichtspräsidien haben jährlich die Geschäftsführung der Verschreibungsämter zu prüfen. \*
+
+###### § 5–8 \* …
+
+###### § 9
+
+<sup>1</sup> Diese Verordnung tritt mit 1. Mai 1918 in Kraft.
+
+33/1918
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 19.04.1918 | 01.05.1918 | Erstfassung | 33/1918 |
+| § 2 Abs. 1 | 21.09.2010 | 01.01.2011 | geändert | 38/2010 |
+| § 3 | 19.11.1985 | 01.01.1986 | geändert | 47/1985 |
+| § 3 Abs. 1 | 21.09.2010 | 01.01.2011 | geändert | 38/2010 |
+| § 3 Abs. 2 | 21.09.2010 | 01.01.2011 | geändert | 38/2010 |
+| § 4 Abs. 1 | 21.09.2010 | 01.01.2011 | geändert | 38/2010 |
+| § 5 | 21.09.2010 | 01.01.2011 | aufgehoben | 38/2010 |
+| § 6 | 21.09.2010 | 01.01.2011 | aufgehoben | 38/2010 |
+| § 7 | 21.09.2010 | 01.01.2011 | aufgehoben | 38/2010 |
+| § 8 | 21.09.2010 | 01.01.2011 | aufgehoben | 38/2010 |
+
+[^1]: Verordnung betreffend die Viehverpfändung (SR 211.423.1)
