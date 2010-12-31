@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.250"
 title: "Gesetz über die Unterstützung Bedürftiger"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/44529/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8273"
 format: "pdf"
 ---
@@ -20,9 +20,9 @@ Allgemeines
 
 Art. 1
 1
-Bedürftig ist, wer für seinen Lebensunterhalt und den seiner Familien- Grundsatz/
-angehörigen mit gleichem Wohnsitz nicht hinreichend oder nicht rechtzei- Begriff
-tig aus eigenen Mitteln aufkommen kann.
+Bedürftig ist, wer für seinen Lebensunterhalt und den seiner Familienan- Grundsatz/
+gehörigen mit gleichem Wohnsitz nicht hinreichend oder nicht rechtzeitig Begriff
+aus eigenen Mitteln aufkommen kann.
 2
 Die Unterstützungshilfe besteht in der Ausrichtung von Geld oder Naturalien an den Bedürftigen und in den Massnahmen zur Vermeidung drohender oder zur Behebung eingetretener Bedürftigkeit.
 3
@@ -46,7 +46,7 @@ Bei der Bemessung des Unterstützungsbedarfs berücksichtigt die zuständige Soz
 2) SR 210; siehe dazu GrV über die Bevorschussung von Unterhaltsbeiträgen für
 
 unmündige Kinder, BR 215.050
-1.01.2010
+1.01.2011
 
 1
 
@@ -109,7 +109,7 @@ GRP 1993/94, 325 und 881
 
 2
 
-1.01.2010
+1.01.2011
 
 Gesetz über die Unterstützung Bedürftiger
 
@@ -125,8 +125,7 @@ die Zuständigkeit für die Unterstützung Bedürftiger 1) eine Unterstützungsp
 Für die Unterstützung von Ausländern mit Wohnsitz oder Aufenthalt im
 Kanton gelten sinngemäss die Bestimmungen des Bundesgesetzes 2).
 5
-Für Ausländer, die sich nur auf der Durchreise befinden, obliegt die
-Unterstützungspflicht dem Kanton.
+Für Ausländer, die sich nur auf der Durchreise befinden, obliegt die Unterstützungspflicht dem Kanton.
 
 Art. 6 3)
 1
@@ -160,7 +159,7 @@ nach Massgabe des Bundesgesetzes 7) und allfälliger Staatsverträge ersatzpflic
 6) Aufhebung gemäss Volksbeschluss vom 12. Juni 1994; siehe FN zu Art. 5
 7) SR 851.1
 
-1.01.2010
+1.01.2011
 
 3
 
@@ -175,11 +174,12 @@ Art. 10 1)
 Ist der Unterstützte Bürger mehrerer Gemeinden des Kantons, so ist jene
 politische Gemeinde ersatzpflichtig, deren Bürgerrecht zuletzt erworben
 wurde.
-Art.
 
 Rückerstattungen
 
 1
+
+Art.
 
 11
 
@@ -225,7 +225,7 @@ Bundesgesetzes 4), soweit dieses Gesetz nicht selbst Vorschriften enthält.
 
 4
 
-1.01.2010
+1.01.2011
 
 Gesetz über die Unterstützung Bedürftiger
 
@@ -284,7 +284,7 @@ die erforderlichen Weisungen für den Vollzug dieses Gesetzes.
 5) Fassung gemäss Volksbeschluss vorn 12. Juni 1994; siehe FN zu Art. 5
 6) DVS
 
-1.01.2010
+1.01.2011
 
 5
 
@@ -294,14 +294,6 @@ Aufsicht der
 Regierung
 
 Beratung
-
-Vollzug
-
-Inkrafttreten,
-Aufhebung und
-Änderung
-bisherigen
-Rechtes
 
 Gesetz über die Unterstützung Bedürftiger
 
@@ -315,33 +307,79 @@ Art. 19
 Die zuständige kantonale Stelle für Unterstützung steht den Gemeindebehörden beratend zur Verfügung.
 
 V.
+Strafbarkeit
 
-Schlussbestimmungen
+Vollzug
+
+Strafbestimmungen 1)
+
+Art. 19a 2)
+1
+Sofern die Tat nicht nach anderen Vorschriften mit schwererer Strafe
+bedroht ist, wird mit Busse bestraft, wer:
+a) öffentliche oder gemeinnützige Unterstützungshilfe missbräuchlich
+verwendet;
+b) als unterstützungsbedürftige Person die ihr gestützt auf dieses Gesetz
+erteilten Weisungen nicht befolgt.
+2
+Widerhandlungen gegen diese Bestimmungen werden durch die ordentlichen Strafbehörden beurteilt.
+3
+Das Recht zur Strafanzeige richtet sich nach der Strafprozessordnung 3)
+und der kantonalen Einführungsgesetzgebung 4).
+
+VI.
+
+Schlussbestimmungen 5)
 
 Art.
 
 20
 
-Der Grosse Rat erlässt die erforderliche Vollziehungsverordnung. 1)
+Der Grosse Rat erlässt die erforderliche Vollziehungsverordnung. 6)
+
+1) Fassung gemäss Anhang Ziffer 12 EGzStPO, KA 2010 2406; am 1. Januar 2011
+
+in Kraft getreten
+2) Einfügung gemäss Anhang Ziffer 12 EGzStPO, KA 2010 2406; am 1. Januar
+
+2011 in Kraft getreten
+3) SR 312.0
+4) BR 350.100
+5) Fassung gemäss Anhang Ziffer 12 EGzStPO, KA 2010 2406; am 1. Januar 2011
+
+in Kraft getreten
+6) BR 546.260
+
+6
+
+1.01.2011
+
+Gesetz über die Unterstützung Bedürftiger
+
+546.250
+
 Art. 21
 1
+Inkrafttreten,
 Dieses Gesetz tritt auf den 1. Januar 1979 in Kraft.
+Aufhebung und
 2
 Der Armenfonds ist über die Verwaltungsrechnung aufzulösen.
+Änderung
 3
-Auf den Zeitpunkt des Inkrafttretens des Gesetzes wird das Gesetz über
-die öffentliche Armenfürsorge vom 24. April 1955 2) aufgehoben.
+Auf den Zeitpunkt des Inkrafttretens des Gesetzes wird das Gesetz über bisherigen
+Rechtes
+die öffentliche Armenfürsorge vom 24. April 1955 1) aufgehoben.
 4
-Gleichzeitig wird Artikel 31 bis Absatz 1 des Gesetzes über das Wandergewerbe und die Spiel- und Filmpolizei vom 16. Oktober 1966 3) wie
+Gleichzeitig wird Artikel 31 bis Absatz 1 des Gesetzes über das Wandergewerbe und die Spiel- und Filmpolizei vom 16. Oktober 1966 2) wie
 folgt geändert;
 5
 «Der Grosse Rat regelt die Lotterie-, Spiel- und Filmpolizei sowie das
 Sammelwesen auf dem Verordnungswege.»
 
-1) BR 546.260
-2) aRB 1431 und Revision AGS 1967, 356
-3) BR 935.100
+1) aRB 1431 und Revision AGS 1967, 356
+2) BR 935.100
 
-6
+1.01.2011
 
-1.01.2010
+7
