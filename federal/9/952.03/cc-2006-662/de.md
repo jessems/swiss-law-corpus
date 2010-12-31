@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/662"
 title: "Verordnung vom 29. September 2006 über die Eigenmittel und Risikoverteilung für Banken und Effektenhändler (Eigenmittelverordnung, ERV)"
 short: "ERV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/662/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-662-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/662/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-662-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Verordnung
 über die Eigenmittel und Risikoverteilung für Banken
 und Effektenhändler
 (Eigenmittelverordnung, ERV)
-vom 29. September 2006 (Stand am 1. Januar 2010)
+vom 29. September 2006 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 4 Absätze 2 und 4, Artikel 4bis
-Absatz 2 und 56 des Bankengesetzes vom 8. November 19341,
+gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 3g, 4 Absätze 2 und 4, Artikel 4bis
+Absatz 2 und 56 des Bankengesetzes vom 8. November 19341,2
 verordnet:
 
 1. Titel: Allgemeine Bestimmungen
@@ -58,13 +58,15 @@ Art. 3
 Geltungsbereich
 
 Diese Verordnung gilt für Banken nach dem Bankengesetz vom 8. November 1934
-und Effektenhändler nach dem Börsengesetz vom 24. März 19952 (im Folgenden
+und Effektenhändler nach dem Börsengesetz vom 24. März 19953 (im Folgenden
 Banken).
 
 AS 2006 4307
 1
 SR 952.0
 2
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
+3
 SR 954.1
 
 1
@@ -77,6 +79,14 @@ Kredit
 Begriffe
 
 In dieser Verordnung gelten als:
+
+4
+
+5
+6
+
+2
+
 a.
 
 regulierte Börse: eine nach international anerkannten Massstäben angemessen regulierte und beaufsichtigte Einrichtung, die den gleichzeitigen Kauf und
@@ -105,16 +115,34 @@ e.
 qualifiziertes Zinsinstrument: ein Zinsinstrument:
 1. mit einem Rating der Ratingklassen 1–4 von mindestens zwei anerkannten Ratingagenturen,
 2. mit einem Rating der Ratingklassen 1–4 von einer anerkannten Ratingagentur, wenn kein Rating einer schlechteren Ratingklasse einer andern
-von der Eidgenössischen Finanzmarktaufsicht (FINMA) 3 anerkannten
+von der Eidgenössischen Finanzmarktaufsicht (FINMA) 4 anerkannten
 Ratingagentur vorliegt,
 3. ohne Rating einer anerkannten Ratingagentur, aber mit einer Verfallsrendite und einer Restlaufzeit, die mit denjenigen von Titeln mit einem
 Rating der Ratingklassen 1–4 vergleichbar sind, sofern Titel des Emittenten an einer regulierten Börse oder an einem repräsentativen Markt
 gehandelt werden, oder
 4. ohne Rating einer anerkannten Ratingagentur (externes Rating), aber mit
 einem bankinternen Rating (internes Rating) entsprechend den Ratingklassen 1–4, sofern Titel des Emittenten an einer regulierten Börse
-oder an einem repräsentativen Markt gehandelt werden.
+oder an einem repräsentativen Markt gehandelt werden;
+
+f.5
+
+Basler Mindeststandards: diejenigen Dokumente des Basler Ausschusses für
+Bankenaufsicht, welche für die Berechnung der Eigenmittelanforderungen
+massgebend sind.6
+
+Ausdruck gemäss Anhang Ziff. 8 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in
+Kraft seit 1. Jan. 2009 (AS 2008 5363). Die Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
+Die Fussnoten zu diesem Ausdruck wurden im ganzen übrigen Text aufgehoben.
+Die aktuellen Basler Mindeststandards sind unter der Internetadresse www.bis.org/bcbs
+zugänglich und können bei der Bank für Internationalen Zahlungsausgleich, Centralplatz 2,
+4002 Basel bezogen werden.
+
+Eigenmittelverordnung
 
 Art. 5
+
+952.03
 
 Handelsbuch
 
@@ -122,19 +150,6 @@ Handelsbuch
 
 und in Waren, die mit Handelsabsicht oder zur Absicherung anderer Positionen
 gehalten werden.
-
-3
-
-2
-
-Ausdruck gemäss Anhang Ziff. 8 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161). Die Anpassung wurde im ganzen Text
-vorgenommen.
-
-Eigenmittelverordnung
-
-952.03
-
 2 Sie können dem Handelsbuch nur Positionen zuordnen:
 
 a.
@@ -177,7 +192,7 @@ Einzelinstitut auf Stufe der Finanzgruppe und des Finanzkonglomerates zu erfüll
 
 2 Die
 
-Konsolidierung erfasst sämtliche im Finanzbereich tätigen Gruppengesellschaften im Sinne der Artikel 11 und 13 der Bankenverordnung vom 17. Mai 19724
+Konsolidierung erfasst sämtliche im Finanzbereich tätigen Gruppengesellschaften im Sinne der Artikel 11 und 13 der Bankenverordnung vom 17. Mai 19727
 mit folgenden Ausnahmen:
 a.
 
@@ -200,13 +215,8 @@ Vollkonsolidierung, Quotenkonsolidierung und Abzüge
 1 Mehrheitsbeteiligungen an konsolidierungspflichtigen Unternehmen sind voll zu
 
 konsolidieren.
-2 Minderheitsbeteiligungen von wenigstens 20 Prozent an konsolidierungspflichtigen
 
-Unternehmen sind quotenkonsolidiert zu erfassen, wenn die Bank direkt oder indirekt
-mit anderen Eignern einen beherrschenden Einfluss ausübt. Dabei werden die anrechenbaren und erforderlichen Eigenmittel sowie die Klumpenrisiken entsprechend
-dem Beteiligungsanteil berücksichtigt.
-
-4
+7
 
 SR 952.02
 
@@ -216,6 +226,11 @@ SR 952.02
 
 Kredit
 
+2 Minderheitsbeteiligungen von wenigstens 20 Prozent an konsolidierungspflichtigen
+
+Unternehmen sind quotenkonsolidiert zu erfassen, wenn die Bank direkt oder indirekt
+mit anderen Eignern einen beherrschenden Einfluss ausübt. Dabei werden die anrechenbaren und erforderlichen Eigenmittel sowie die Klumpenrisiken entsprechend
+dem Beteiligungsanteil berücksichtigt.
 3 Die Bank kann für Minderheitsbeteiligungen nach Absatz 2 auch den Abzug vom
 
 Kernkapital und vom ergänzenden Kapital (Art. 31 Abs. 1 Bst. b) wählen. In diesem
@@ -258,7 +273,8 @@ Besondere Vorschriften
 
 1 In besonderen Fällen kann die FINMA eine Bank von der Erfüllung der Eigenmittel-
 
-und Risikoverteilungsvorschriften auf Stufe Einzelinstitut ganz oder teilweise befreien, namentlich wenn die Voraussetzungen nach Artikel 4 Absatz 3 der Bankenverordnung vom 17. Mai 19725 erfüllt sind.
+und Risikoverteilungsvorschriften auf Stufe Einzelinstitut ganz oder teilweise
+befreien, namentlich wenn die Voraussetzungen nach Artikel 4 Absatz 3 der Bankenverordnung vom 17. Mai 19728 erfüllt sind.
 2 In begründeten Fällen kann die FINMA Folgendes verlangen:
 
 a.
@@ -273,12 +289,7 @@ Absatz 2 die Vollkonsolidierung.
 3 Im Rahmen der auf Stufe der Finanzgruppe oder des Finanzkonglomerates zu
 
 erfüllenden Eigenmittelvorschriften kann sie ergänzend Auflagen betreffend die
-angemessene Kapitalisierung eines nicht als Einzelinstitut beaufsichtigten Unternehmens an der Spitze erlassen.
-4 Sie kann einer Bank in besonderen Fällen erlauben, im Finanzbereich tätige Grup-
-
-pengesellschaften aufgrund ihrer besonders engen Beziehung zur Bank bereits auf
-Stufe Einzelinstitut zu konsolidieren (Solokonsolidierung).
-5
+8
 
 4
 
@@ -286,9 +297,14 @@ SR 952.02
 
 Eigenmittelverordnung
 
-Art. 10
-
 952.03
+
+angemessene Kapitalisierung eines nicht als Einzelinstitut beaufsichtigten Unternehmens an der Spitze erlassen.
+4 Sie kann einer Bank in besonderen Fällen erlauben, im Finanzbereich tätige Grup-
+
+pengesellschaften aufgrund ihrer besonders engen Beziehung zur Bank bereits auf
+Stufe Einzelinstitut zu konsolidieren (Solokonsolidierung).
+Art. 10
 
 Untergeordnete Finanzgruppen
 
@@ -328,12 +344,17 @@ Rettung eines Unternehmens erworben werden;
 
 b.
 
-Effekten für die normale Dauer eines Emissionsgeschäfts übernommen
-werden; oder
+Effekten für die normale Dauer eines Emissionsgeschäfts übernommen werden; oder
 
 c.
 
 die Differenz zwischen dem Buchwert und den für diese Beteiligungen geltenden Obergrenzen vollständig durch freie anrechenbare Eigenmittel gedeckt ist.
+
+5
+
+952.03
+
+Kredit
 
 3. Kapitel: Nachweis angemessener Eigenmittel
 Art. 13
@@ -346,12 +367,7 @@ mittels eines von der FINMA festgelegten Eigenmittelausweises und reichen ihn
 innert zwei Monaten bei der Schweizerischen Nationalbank ein.
 2 Der Eigenmittelausweis auf konsolidierter Basis ist halbjährlich einzureichen.
 
-5
-
-952.03
 Art. 14
-
-Kredit
 
 Berechnungsgrundlagen
 
@@ -391,23 +407,19 @@ Anforderungen
 2 Sie dürfen weder mit Forderungen der Bank verrechnet noch aus Vermögenswerten
 
 der Bank sichergestellt werden.
-3 Sie sind den nichtnachrangigen Forderungen aller übrigen Gläubiger im Falle der
-
-Liquidation, des Konkurses oder eines Sanierungsverfahrens im Rang nachgehend.
-4 …6
 
 6
-
-6
-
-Aufgehoben durch Ziff. I der V vom 11. Nov. 2009, mit Wirkung seit 1. Jan. 2010
-(AS 2009 6101).
 
 Eigenmittelverordnung
 
-Art. 17
-
 952.03
+
+3 Sie sind den nichtnachrangigen Forderungen aller übrigen Gläubiger im Falle der
+
+Liquidation, des Konkurses oder eines Sanierungsverfahrens im Rang nachgehend.
+4 …9
+
+Art. 17
 
 Bestandteile und Berücksichtigung
 
@@ -457,7 +469,7 @@ d.
 
 der Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht des Zwischenabschlusses nach den Anforderungen der FINMA mit einer vollständigen
 Erfolgsrechnung nach Artikel 25a Absatz 1 der Bankenverordnung vom
-17. Mai 1972 7 respektive nach anerkannten internationalen Rechnungslegungsstandards vorliegt.
+17. Mai 1972 10 respektive nach anerkannten internationalen Rechnungslegungsstandards vorliegt.
 
 Art. 19
 
@@ -466,15 +478,11 @@ Innovatives Kernkapital
 1 Innovatives Kernkapital muss die Anforderungen nach Artikel 16 erfüllen und der
 
 Bank unbefristet zur Verfügung stehen.
-2 Es darf nur zurückbezahlt werden, wenn seit der Emission mindestens fünf Jahre
+9
+10
 
-vergangen sind oder sich die rechtliche Behandlung des innovativen Kernkapitals
-wesentlich zum Nachteil der Bank verändert hat. Die Initiative zur Rückzahlung muss
-von der Bank ausgehen. Für die Rückzahlung bedarf diese der Zustimmung der
-FINMA.
-
-7
-
+Aufgehoben durch Ziff. I der V vom 11. Nov. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 6101).
 SR 952.02
 
 7
@@ -483,6 +491,12 @@ SR 952.02
 
 Kredit
 
+2 Es darf nur zurückbezahlt werden, wenn seit der Emission mindestens fünf Jahre
+
+vergangen sind oder sich die rechtliche Behandlung des innovativen Kernkapitals
+wesentlich zum Nachteil der Bank verändert hat. Die Initiative zur Rückzahlung muss
+von der Bank ausgehen. Für die Rückzahlung bedarf diese der Zustimmung der
+FINMA.
 3 Mit dem innovativen Kernkapital darf für die Bank keine Verpflichtung zur Zahlung
 
 von im Voraus festgelegten Entschädigungen verbunden sein, ausser wenn die Bank
@@ -544,20 +558,20 @@ Prüfgesellschaft hinterlegten schriftlichen Erklärung hervorgeht, dass sich di
 verpflichtet, keinen der zwei Kapitalbestandteile ohne vorgängige Zustimmung der
 Prüfgesellschaft so weit herabzusetzen, dass die Grenze von 120 Prozent der nach
 Artikel 33 erforderlichen Eigenmittel unterschritten wird.
-Art. 22
-
-Kapitalanteile von Minderheitsaktionären
-
-Bei der konsolidierten Eigenmittelberechnung können Kapitalanteile von Minderheitsaktionären an voll konsolidierten Unternehmen im Sinne von Artikel 6 Absätze 2
-und 3 an das Kernkapital angerechnet werden.
 
 8
 
 Eigenmittelverordnung
 
-Art. 23
+Art. 22
 
 952.03
+
+Kapitalanteile von Minderheitsaktionären
+
+Bei der konsolidierten Eigenmittelberechnung können Kapitalanteile von Minderheitsaktionären an voll konsolidierten Unternehmen im Sinne von Artikel 6 Absätze 2
+und 3 an das Kernkapital angerechnet werden.
+Art. 23
 
 Bereinigtes Kernkapital
 
@@ -580,7 +594,7 @@ Goodwill und immaterielle Werte, mit Ausnahme von Software.
 
 a.
 
-im Zusammenhang mit Verbriefungen nach den Basler Mindeststandards8
+im Zusammenhang mit Verbriefungen nach den Basler Mindeststandards
 vorgesehene Abzüge;
 
 b.
@@ -608,26 +622,24 @@ Oberes ergänzendes Kapital («upper tier 2»)
 
 a.
 
-8
-
 hybride Instrumente, sofern sie:
 1. die Anforderungen nach Artikel 16 erfüllen,
 2. keinen festen Rückzahlungstermin enthalten und einzig auf Initiative der
 Bank frühestens nach fünf Jahren rückzahlbar sind,
 3. der Bank gestatten, fällige Zins- und Rückzahlungen aufzuschieben,
 ohne dass sie dadurch in Verzug gerät, und
-4. im Rahmen der Bestimmung einer allfälligen Unterdeckung im Sinne
-des Gesellschaftsrechts dem Gesellschaftskapital zugerechnet werden
-können;
-
-«International Convergence of Capital Measurement and Capital Standards – A Revised
-Framework/Comprehensive Version» vom Juni 2006 des Basler Ausschusses für Bankenaufsicht. Bezugsquelle: Bank for International Settlements, Centralbahnplatz 2, 4002 Basel.
 
 9
 
 952.03
 
 Kredit
+
+4.
+
+im Rahmen der Bestimmung einer allfälligen Unterdeckung im Sinne
+des Gesellschaftsrechts dem Gesellschaftskapital zugerechnet werden
+können;
 
 b.
 
@@ -636,8 +648,9 @@ stille Reserven in der Position Wertberichtigungen und Rückstellungen, sofern s
 c.
 
 stille Reserven im Anlagevermögen, wobei die Differenz zwischen dem
-Höchstwert nach Artikel 665 des Obligationenrechts9 und dem Buchwert auf
-45 Prozent der Differenz zwischen dem Marktwert und dem Buchwert begrenzt ist;
+Höchstwert nach Artikel 665 des Obligationenrechts11 und dem Buchwert auf
+45 Prozent der Differenz zwischen dem Marktwert und dem Buchwert
+begrenzt ist;
 
 d.
 
@@ -656,8 +669,8 @@ Art. 25
 Zusätzliches oberes ergänzendes Kapital beim SA-BIZ
 
 Banken, die den SA-BIZ anwenden, können Wertberichtigungen für Ausfallrisiken,
-die weder einem bestimmten Kreditnehmer noch einer bestimmten Position zugeordnet werden konnten (Pauschalwertberichtigungen zur Deckung von latenten
-Risiken), bis zu höchstens 1,25 Prozent der Summe der nach dem SA-BIZ gewichteten Positionen an das obere ergänzende Kapital anrechnen.
+die weder einem bestimmten Kreditnehmer noch einer bestimmten Position zugeordnet werden konnten (Pauschalwertberichtigungen zur Deckung von latenten Risiken),
+bis zu höchstens 1,25 Prozent der Summe der nach dem SA-BIZ gewichteten Positionen an das obere ergänzende Kapital anrechnen.
 Art. 26
 
 Zusätzliches oberes ergänzendes Kapital beim IRB
@@ -667,7 +680,7 @@ Zusätzliches oberes ergänzendes Kapital beim IRB
 schuss an Wertberichtigungen dem oberen ergänzenden Kapital anrechnen.
 2 Ein Überschuss liegt vor, wenn die Wertberichtigungen gemäss Basler Mindest-
 
-standards10 die nach dem IRB berechneten erwarteten Verluste übersteigen.
+standards die nach dem IRB berechneten erwarteten Verluste übersteigen.
 3 Der Überschuss darf höchstens im Umfang von 0,6 Prozent der Summe der nach
 
 dem IRB gewichteten Positionen angerechnet werden.
@@ -679,28 +692,24 @@ Unteres ergänzendes Kapital («lower tier 2»)
 
 einschliesslich Obligationenanleihen, welche die Anforderungen nach Artikel 16
 erfüllen und eine Ursprungslaufzeit von mindestens fünf Jahren aufweisen.
+2 In den letzten fünf Jahren vor der Rückzahlung wird ihre Anrechnung als Eigen-
 
-9
-10
+mittelbestandteil um einen kumulativen Abzug von jährlich je 20 Prozent des ur11
 
 10
 
 SR 220
-«International Convergence of Capital Measurement and Capital Standards – A Revised
-Framework/Comprehensive Version» vom Juni 2006 des Basler Ausschusses für Bankenaufsicht. Bezugsquelle: Bank for International Settlements, Centralbahnplatz 2, 4002 Basel.
 
 Eigenmittelverordnung
 
 952.03
 
-2 In den letzten fünf Jahren vor der Rückzahlung wird ihre Anrechnung als Eigen-
-
-mittelbestandteil um einen kumulativen Abzug von jährlich je 20 Prozent des ursprünglichen Nominalbetrages vermindert (rechnerische Amortisation). Im letzten
+sprünglichen Nominalbetrages vermindert (rechnerische Amortisation). Im letzten
 Jahr vor der Rückzahlung entfällt eine Anrechnung.
 3 Bei einer Kündigungsmöglichkeit durch den Gläubiger bestimmt der frühestmög-
 
 liche Kündigungstermin den Beginn der rechnerischen Amortisation.
-Art. 2811
+Art. 2812
 
 Zusätzliches unteres ergänzendes Kapital bei Kantonalbanken
 
@@ -748,11 +757,14 @@ kapitals anrechenbar.
 
 und auf 250 Prozent des zur Unterlegung der Marktrisiken verwendeten Kernkapitals
 beschränkt.
+4 Das untere ergänzende Kapital, das aufgrund der Beschränkung nach Absatz 2 oder
 
-11
+aufgrund der rechnerischen Amortisation nach Artikel 27 Absatz 1 nicht angerechnet
+werden kann, darf als Zusatzkapital bis auf 250 Prozent des zur Unterlegung der
 
-Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6101).
+12
+
+Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6101).
 
 11
 
@@ -760,10 +772,6 @@ Fassung gemäss Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Kredit
 
-4 Das untere ergänzende Kapital, das aufgrund der Beschränkung nach Absatz 2 oder
-
-aufgrund der rechnerischen Amortisation nach Artikel 27 Absatz 1 nicht angerechnet
-werden kann, darf als Zusatzkapital bis auf 250 Prozent des zur Unterlegung der
 Marktrisiken verwendeten Kernkapitals angerechnet werden, sofern es die Voraussetzungen nach Artikel 29 erfüllt.
 Art. 31
 
@@ -774,7 +782,7 @@ Abzüge vom bereinigten Kernkapital und vom ergänzenden Kapital
 gende Grössen je zur Hälfte abzuziehen:
 a.
 
-im Zusammenhang mit Verbriefungen nach den Basler Mindeststandards12
+im Zusammenhang mit Verbriefungen nach den Basler Mindeststandards
 vorgesehene Abzüge;
 
 b.
@@ -819,27 +827,21 @@ Eigenbesitz sind.
 
 satz 1 nur abziehen, wenn sie diese ausserhalb ihres Handelsbuches führen.
 
-12
+3. Titel: Erforderliche Eigenmittel
+1. Kapitel: Allgemeines
+Art. 33
+1 Die
+
+Mindestanforderungen («Säule 1»)
+
+anrechenbaren Eigenmittel müssen die erforderlichen Eigenmittel dauernd
+übersteigen.
 
 12
-
-«International Convergence of Capital Measurement and Capital Standards – A Revised
-Framework / Comprehensive Version» vom Juni 2006 des Basler Ausschusses für Bakenaufsicht. Bezugsquelle: Bank for International Settlements, Centralbahnplatz 2, 4002 Basel.
 
 Eigenmittelverordnung
 
 952.03
-
-3. Titel: Erforderliche Eigenmittel
-1. Kapitel: Allgemeines
-Art. 33
-
-Mindestanforderungen («Säule 1»)
-
-1 Die
-
-anrechenbaren Eigenmittel müssen die erforderlichen Eigenmittel dauernd
-übersteigen.
 
 2 Die erforderlichen Eigenmittel setzen sich zusammen aus:
 
@@ -893,6 +895,9 @@ Offenlegung («Säule 3»)
 
 und ihre Eigenmittel. Von dieser Pflicht ausgenommen sind Privatbankiers, die sich
 nicht öffentlich zur Annahme fremder Gelder empfehlen.
+2 Die
+
+FINMA erlässt technische Ausführungsbestimmungen. Sie bestimmt insbesondere, welche Informationen zusätzlich zur Jahresrechnung oder zu den Zwischenabschlüssen offen zu legen sind.
 
 13
 
@@ -905,10 +910,6 @@ Aufgehoben durch Ziff. I der V vom 11. Nov. 2009, mit Wirkung seit 1. Jan. 2010
 
 Kredit
 
-2 Die
-
-FINMA erlässt technische Ausführungsbestimmungen. Sie bestimmt insbesondere, welche Informationen zusätzlich zur Jahresrechnung oder zu den Zwischenabschlüssen offen zu legen sind.
-
 2. Kapitel: Kreditrisiken
 1. Abschnitt: Allgemeines
 Art. 36
@@ -919,8 +920,7 @@ In Zusammenhang mit der Berechnung der erforderlichen Eigenmittel wird mit
 Kreditrisiko die Gefahr eines Verlustes bezeichnet, der dadurch entsteht, dass:
 a.
 
-eine Gegenpartei ihren vertraglich vereinbarten Verpflichtungen nicht
-nachkommt; oder
+eine Gegenpartei ihren vertraglich vereinbarten Verpflichtungen nicht nachkommt; oder
 
 b.
 
@@ -958,8 +958,8 @@ Handelsbuch geführt werden;
 
 e.
 
-Nettopositionen in Beteiligungstiteln und Zinsinstrumenten, die im Handelsbuch geführt werden, sofern der De-Minimis-Ansatz (Art. 70 Abs. 1
-Bst. a.) angewendet wird;
+Nettopositionen in Beteiligungstiteln und Zinsinstrumenten, die im Handelsbuch geführt werden, sofern der De-Minimis-Ansatz (Art. 70 Abs. 1 Bst. a.)
+angewendet wird;
 
 f.
 
@@ -970,20 +970,18 @@ Handelsbuch geführt werden.
 Gegenparteien aufgegliedert wird, ist mit dem höchsten der Risikogewichte zu
 gewichten, mit denen die einzelnen Gegenparteien des Verbundes gewichtet werden.
 
-14
-
-Eigenmittelverordnung
-
 Art. 38
-
-952.03
 
 Ansätze
 
-1 Die Gewichtung der einzelnen Positionen zur Ermittlung der erforderlichen Ei-
+1 Die
 
-genmittel für Kreditrisiken nach Artikel 33 Absatz 2 Buchstabe a erfolgt nach einem
-der folgenden Ansätze:
+Gewichtung der einzelnen Positionen zur Ermittlung der erforderlichen
+Eigenmittel für Kreditrisiken nach Artikel 33 Absatz 2 Buchstabe a erfolgt nach
+einem der folgenden Ansätze:
+
+14
+
 a.
 
 dem SA-CH;
@@ -995,6 +993,10 @@ dem SA-BIZ; oder
 c.
 
 dem IRB.
+
+Eigenmittelverordnung
+
+952.03
 
 2 Der IRB und der SA-BIZ dürfen kombiniert werden.
 3 Die Anwendung des IRB erfordert eine Bewilligung der FINMA. Diese legt die
@@ -1056,12 +1058,6 @@ Positionen bei Ausserbilanzgeschäften
 1 Ausserbilanzgeschäfte sind mittels Kreditumrechnungsfaktoren in ein Kreditäqui-
 
 valent umzurechnen. Dieses bildet die nach Risiko zu gewichtende Position.
-15
-
-952.03
-
-Kredit
-
 2 Banken, die den IRB anwenden, berechnen das Kreditäquivalent für Eventualver-
 
 pflichtungen und unwiderrufliche Zusagen nach den Regeln des SA-BIZ, wo der IRB
@@ -1073,6 +1069,13 @@ Eventualverpflichtungen und unwiderrufliche Zusagen
 1 Bei Eventualverpflichtungen und unwiderruflichen Zusagen wird das Kreditäqui-
 
 valent im SA-CH und im SA-BIZ berechnet, indem der Nominalwert oder der
+
+15
+
+952.03
+
+Kredit
+
 Barwert des jeweiligen Geschäfts mit dessen Kreditumrechnungsfaktor nach Anhang
 1 multipliziert wird.
 2 Eventualverpflichtungen, an denen die Bank Unterbeteiligungen abgegeben hat,
@@ -1124,9 +1127,6 @@ Standardmethode
 
 Zur Berechnung des Kreditäquivalents nach der Standardmethode wird der grössere
 der beiden folgenden Beträge mit dem Faktor 1,4 multipliziert:
-
-16
-
 a.
 
 Marktwert der Derivate unter Berücksichtigung von Sicherheiten;
@@ -1135,11 +1135,7 @@ b.
 
 aufsichtsrechtlich festgelegte Risikoposition.
 
-Eigenmittelverordnung
-
 Art. 45
-
-952.03
 
 EPE-Modellmethode
 
@@ -1148,7 +1144,13 @@ EPE-Modellmethode
 wird die effektive EPE mit dem EPE-Faktor multipliziert.
 2 Die FINMA legt den EPE-Faktor im Einzelfall fest. Er beträgt mindestens 1,2.
 
+16
+
+Eigenmittelverordnung
+
 Art. 46
+
+952.03
 
 Zinsinstrumente und Beteiligungstitel
 
@@ -1186,9 +1188,9 @@ d.
 
 andere Sicherheiten.
 
-2 Auf Verlangen müssen die Banken der Prüfgesellschaft oder der FINMA nach-
+2 Auf Verlangen müssen die Banken der Prüfgesellschaft oder der FINMA nachwei-
 
-weisen, dass die risikomindernden Massnahmen in den betroffenen Rechtsordnungen
+sen, dass die risikomindernden Massnahmen in den betroffenen Rechtsordnungen
 rechtlich durchsetzbar sind.
 3 Die FINMA präzisiert diese risikomindernden Massnahmen.
 
@@ -1215,12 +1217,6 @@ Sicherungsgebers zugeteilt.
 verrechnet. Die Nettoposition verbleibt in der ursprünglichen Positionsklasse.
 4 Die FINMA präzisiert diese Ansätze.
 
-17
-
-952.03
-
-Kredit
-
 3. Abschnitt:
 Positionsklassen und deren Gewichtung nach SA-CH und nach SA-BIZ
 Art. 49
@@ -1228,6 +1224,13 @@ Art. 49
 Positionsklassen
 
 1 Die Banken ordnen die einzelnen Positionen Positionsklassen zu.
+
+17
+
+952.03
+
+Kredit
+
 2 In folgenden Positionsklassen können die einzelnen Positionen aufgrund externer
 
 Ratings gewichtet werden:
@@ -1293,12 +1296,14 @@ Art. 50
 
 Verwendung externer Ratings
 
-1 Banken können im SA-CH oder SA-BIZ Positionen mit Ratings von Ratingagen-
+1 Banken können im SA-CH oder SA-BIZ Positionen mit Ratings von Ratingagentu-
 
-turen gewichten, sofern diese von der FINMA zu diesem Zweck anerkannt sind.
-2 Die FINMA ordnet die Ratings der anerkannten Ratingagenturen einzelnen Ra-
+ren gewichten, sofern diese von der FINMA zu diesem Zweck anerkannt sind.
+2 Die
 
-tingklassen zu und legt die Risikogewichtung der einzelnen Klassen fest.
+FINMA ordnet die Ratings der anerkannten Ratingagenturen einzelnen
+Ratingklassen zu und legt die Risikogewichtung der einzelnen Klassen fest.
+
 3 Der Verwendung externer Ratings muss ein konkretes, institutsspezifisches Konzept
 
 zugrunde gelegt werden. Dieses ist konsequent zu befolgen.
@@ -1311,18 +1316,19 @@ Positionen dieser Klasse nach externen Ratings gewichten.
 
 liegt zur Gewichtung einer Position kein Rating einer anerkannten Ratingagentur vor,
 so sind die Gewichte der Ratingklasse «ohne Rating» zu verwenden.
-18
-
-Eigenmittelverordnung
-
 Art. 51
-
-952.03
 
 Verwendung externer Ratings auf Konzernebene
 
 Auf Konzernebene können die in den zu konsolidierenden Gesellschaften verwendeten Ratings verwendet werden.
+
+18
+
+Eigenmittelverordnung
+
 Art. 52
+
+952.03
 
 Anerkennung von Ratingagenturen
 
@@ -1390,12 +1396,6 @@ c.
 nach den Artikeln 27–29 als unteres ergänzendes Kapital oder Zusatzkapital
 angerechnet werden.
 
-19
-
-952.03
-
-Kredit
-
 Art. 5414
 
 Positionen in lokaler Währung gegenüber Zentralstaaten oder
@@ -1406,6 +1406,17 @@ Währung lautende Positionen gegenüber dem Zentralstaat oder der Zentralbank
 dieses Landes eine tiefere Risikogewichtung als nach Artikel 53 Absatz 1 vor, so
 können Banken solche Positionen analog gewichten, sofern diese Positionen in
 lokaler Währung dieses Landes refinanziert sind und die Bankenaufsicht dieses
+14
+
+Fassung gemäss Anhang Ziff. 8 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR AS 2008 5363).
+
+19
+
+952.03
+
+Kredit
+
 Landes angemessen ist. Diese analoge Gewichtung bezieht sich auf den Teil dieser
 Position, der in lokaler Währung refinanziert ist.
 Art. 55
@@ -1455,19 +1466,7 @@ Positionen gegenüber Unternehmen ohne Rating
 Gewichtet eine Bank die Positionen gegenüber Unternehmen unter der Verwendung
 von Ratings, so erhalten Positionen ohne Rating das Risikogewicht von 100 Prozent
 oder dasjenige des zugehörigen Zentralstaates, sofern dieses höher als 100 Prozent ist.
-
-14
-
-20
-
-Fassung gemäss Anhang Ziff. 8 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
-
-Eigenmittelverordnung
-
 Art. 58
-
-952.03
 
 Direkt und indirekt grundpfandgesicherte Positionen
 
@@ -1483,6 +1482,13 @@ finanzierten Objekts den Liegenschaftskategorien nach Anhang 4 zuzuordnen.
 
 sofern für diese Liegenschaften ein angemessenes und im Vergleich mit schweizerischen Wohnliegenschaften gleichwertiges Risikomanagement sichergestellt werden
 kann.
+
+20
+
+Eigenmittelverordnung
+
+952.03
+
 4 Das Risikogewicht von 35 Prozent gilt auch für verpfändete Vorsorgeguthaben und
 
 verpfändete Ansprüche auf Vorsorgeleistungen nach Artikel 30b des Bundesgesetzes
@@ -1523,9 +1529,6 @@ werden. Nicht zulässig ist jedoch die gleichzeitige Verwendung des Pauschalansa
 und des umfassenden Ansatzes.
 2 Der Pauschalansatz darf nur verwendet werden, wenn der Lombardkredit:
 
-15
-16
-
 a.
 
 gedeckt ist durch ein diversifiziertes Portfolio aus banküblichen, an einer
@@ -1536,15 +1539,7 @@ b.
 mindestens wöchentlich, bei aussergewöhnlichen Marktverhältnissen täglich
 zu Marktkursen bewertet wird.
 
-SR 831.40
-SR 831.461.3
-
-21
-
-952.03
 Art. 61
-
-Kredit
 
 Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten
 
@@ -1557,6 +1552,18 @@ gewichtet werden.
 
 nur die Differenz zwischen der Deckung und der Effektenposition mit Eigenmitteln
 unterlegt werden, wenn:
+15
+16
+
+SR 831.40
+SR 831.461.3
+
+21
+
+952.03
+
+Kredit
+
 a.
 
 die Deckung aus verpfändeten oder mindestens gleichwertig gesicherten
@@ -1604,13 +1611,6 @@ Verlustrisiko besteht (Positionen aus nicht abgewickelten Transaktionen) und die
 nach dem Prinzip «Lieferung gegen Zahlung» oder «Zahlung gegen Zahlung» über
 ein Zahlungs- oder Effektenabwicklungssystem abgewickelt werden, werden die
 erforderlichen Eigenmittel durch Multiplikation eines allfälligen positiven Wiederbeschaffungswertes mit dem entsprechenden Unterlegungssatz wie folgt berechnet:
-
-22
-
-952.03
-
-Eigenmittelverordnung
-
 Anzahl Bankwerktage nach
 dem vereinbarten Erfüllungsdatum
 
@@ -1626,24 +1626,32 @@ Unterlegungssatz
 75 %
 100 %
 
-2 Für Positionen aus nicht abgewickelten Transaktionen, die auf andere Weise ab-
+2 Für
 
-gewickelt werden, sind die erforderlichen Eigenmittel wie folgt zu berechnen:
+Positionen aus nicht abgewickelten Transaktionen, die auf andere Weise
+abgewickelt werden, sind die erforderlichen Eigenmittel wie folgt zu berechnen:
 a.
 
-Die Bank, welche ihre Leistung erbracht hat, behandelt das Geschäft wie einen Kredit, bis die Gegenleistung erbracht wird. Falls die Positionen nicht
+22
+
+Die Bank, welche ihre Leistung erbracht hat, behandelt das Geschäft wie
+einen Kredit, bis die Gegenleistung erbracht wird. Falls die Positionen nicht
 materiell sind, kann anstelle einer ratingabhängigen Risikogewichtung auch
 ein Risikogewicht von 100 Prozent eingesetzt werden.
 
+Eigenmittelverordnung
+
 b.
+
+952.03
 
 Falls fünf Bankwerktage nach dem dafür vereinbarten Erfüllungstermin die
 Gegenleistung nicht erbracht wurde, werden der gelieferte Wert und ein allfälliger Wiederbeschaffungswert je zur Hälfte vom Kernkapital und vom
 ergänzenden Kapital abgezogen.
 
-3 Repurchase-, Reverse-Repurchase-Agreements und Securities Lending und Bor-
+3 Repurchase-, Reverse-Repurchase-Agreements und Securities Lending und Borro-
 
-rowing werden ausschliesslich nach Artikel 61 behandelt.
+wing werden ausschliesslich nach Artikel 61 behandelt.
 Art. 64
 
 Multiplikatoren im SA-BIZ
@@ -1664,10 +1672,6 @@ Art. 65
 
 Ermittlung der erforderlichen Eigenmittel für Kreditrisiken den IRB anwenden, haben
 die Wahl zwischen:
-
-17
-18
-
 a.
 
 dem einfachen IRB (F-IRB17); oder
@@ -1676,18 +1680,9 @@ b.
 
 dem fortgeschrittenen IRB (A-IRB18).
 
-Stehend für Foundation IRB
-Stehend für Advanced IRB
-
-23
-
-952.03
-
-Kredit
-
 2 Die FINMA präzisiert die Berechnung. Sie richtet sich dabei nach den Basler
 
-Mindeststandards19.
+Mindeststandards.
 3 Sie kann für die Bestimmung der Höhe der erforderlichen Eigenmittel einen insti-
 
 tutsspezifischen Multiplikator festlegen.
@@ -1703,7 +1698,19 @@ Begriff
 Mit nicht gegenparteibezogenen Risiken wird die Gefahr eines Verlustes aufgrund
 von Wertänderungen oder Liquidation von nicht gegenparteibezogenen Aktiven wie
 Liegenschaften, Beteiligungen an Immobiliengesellschaften und anderen Sachanlagen bezeichnet.
+
+17
+18
+
+Stehend für Foundation IRB
+Stehend für Advanced IRB
+
+23
+
+952.03
 Art. 67
+
+Kredit
 
 Gewichtung
 
@@ -1741,18 +1748,8 @@ Grundsatz
 geführt werden, sowie von Devisen-, Gold- und Rohstoffpositionen in der gesamten
 Bank sind mit Eigenmitteln zu unterlegen.
 2 Die FINMA erlässt technische Ausführungsbestimmungen zu den Marktrisiken.
-19
-
-24
-
-«International Convergence of Capital Measurement and Capital Standards – A Revised
-Framework/Comprehensive Version» vom Juni 2006 des Basler Ausschusses für Bankenaufsicht. Bezugsquelle: Bank for International Settlements, Centralbahnplatz 2, 4002 Basel.
-
-Eigenmittelverordnung
 
 Art. 69
-
-952.03
 
 Begriff
 
@@ -1783,6 +1780,12 @@ dem Marktrisiko-Modellansatz.
 
 mittel aus der Summe der nach diesen Ansätzen berechneten erforderlichen Eigenmittel.
 
+24
+
+Eigenmittelverordnung
+
+952.03
+
 2. Abschnitt: De-Minimis-Ansatz
 Art. 71
 1 Banken, die bestimmte Grenzwerte nicht überschreiten, dürfen die erforderlichen
@@ -1801,6 +1804,9 @@ Zinsinstrumente im Handelsbuch
 
 ten erforderlich sind, ergeben sich aus der Multiplikation der Nettoposition pro
 Emittent mit den Sätzen nach Anhang 6.
+1bis Die FINMA erlässt technische Ausführungsbestimmungen zur Berechnung der
+Eigenmittel, die zur Unterlegung des spezifischen Risikos von Zinsinstrumenten aus
+Verbriefungen mit nach Risiken aufgeteilten Tranchen erforderlich sind.19
 2 Für die Unterlegung des allgemeinen Marktrisikos von Zinsinstrumenten entspre-
 
 chen die erforderlichen Eigenmittel der Summe der pro Währung mittels der Laufzeitmethode oder der Durationsmethode ermittelten Werte.
@@ -1812,16 +1818,7 @@ Aktieninstrumente im Handelsbuch
 
 menten erforderlich sind, betragen 8 Prozent der Summe der Nettopositionen pro
 Emittent.
-25
-
-952.03
-
-Kredit
-
-2 Für die Unterlegung von diversifizierten und liquiden Aktienportfolios genügen
-
-4 Prozent der Summe der Nettopositionen pro Emittent nach Artikel 39, für Aktienindexkontrakte 2 Prozent. Als diversifiziert und liquide gelten in diesem Zusammenhang Portfolios, die höchstens zu 5 Prozent Titel eines einzelnen Emittenten und
-nur börsenkotierte Aktieninstrumente enthalten.
+2 …20
 3 Für die Unterlegung des allgemeinen Marktrisikos von Aktieninstrumenten sind
 
 8 Prozent der Summe der Nettopositionen pro nationalen Markt erforderlich.
@@ -1832,6 +1829,20 @@ Devisenpositionen
 Zur Unterlegung des Marktrisikos für Devisenpositionen sind Eigenmittel in der
 Höhe von 10 Prozent der Summe der Netto-Longpositionen oder der Summe der
 Netto-Shortpositionen erforderlich. Massgebend ist der höhere Wert.
+
+19
+20
+
+Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
+Aufgehoben durch Ziff. I der V vom 10. Nov. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5429).
+
+25
+
+952.03
+
+Kredit
+
 Art. 75
 
 Gold- und Rohstoffpositionen
@@ -1839,41 +1850,29 @@ Gold- und Rohstoffpositionen
 1 Zur Unterlegung von Marktrisiken von Goldpositionen sind Eigenmittel in der Höhe
 
 von 10 Prozent der Nettoposition erforderlich.
-2 Zur Unterlegung von Marktrisiken von Rohstoffpositionen entsprechen die erfor-
+2 Zur Unterlegung des Rohstoffrisikos sind Eigenmittel in der Höhe von 20 Prozent
 
-derlichen Eigenmittel der Summe aus 20 Prozent der Nettoposition pro Rohstoffgruppe und 3 Prozent der Bruttoposition pro Rohstoffgruppe. Die Bruttoposition
-entspricht der Summe der absoluten Werte der Long- und der Shortpositionen.
+der Nettoposition pro Rohstoff-Gruppe erforderlich. Zur Unterlegung des Basisrisikos, des Zinsänderungsrisikos und des Risikos von Veränderungen von Terminpreisen aus Gründen, die nicht durch Zinssatzänderungen erklärt werden können
+(«Forward Gap Risk»), sind zusätzliche Eigenmittel in der Höhe von 3 Prozent der
+Bruttopositionen (Summe der absoluten Werte der Long- und der Short-Positionen)
+aller Rohstoffgruppen erforderlich.21
 
 4. Abschnitt: Marktrisiko-Modellansatz
-Art. 76
+Art. 7622
 
 Berechnung
 
-1 Für die Anwendung des Marktrisiko-Modellansatzes bedarf es einer Bewilligung
+1 Die Anwendung des Marktrisiko-Modellansatzes erfordert eine Bewilligung der
 
-der FINMA. Diese legt die Bewilligungsvoraussetzungen fest.
-2 Die Eigenmittel, die für die Unterlegung der nach diesem Ansatz quantifizierten
+FINMA. Diese legt die Bewilligungsvoraussetzungen fest.
+2 Die FINMA präzisiert die Berechnung der erforderlichen Eigenmittel nach dem
 
-Marktrisiken erforderlich sind, entsprechen dem jeweils höheren der folgenden
-Beträge:
-a.
+Marktrisiko-Modellansatz. Sie richtet sich dabei nach den Basler Mindeststandards.
+3 Die FINMA legt die im Marktrisiko-Modellansatz vorgesehenen Multiplikatoren im
 
-dem Value-at-Risk (VaR) des Vortages; oder
-
-b.
-
-dem Durchschnitt der täglichen VaR der vorangegangenen 60 Handelstage
-multipliziert mit einem institutsspezifischen Multiplikator.
-
-3 Die FINMA legt diesen Multiplikator im Einzelfall fest. Dabei trägt sie der Erfül-
-
-lung der Mindestanforderungen und der Prognosegenauigkeit des institutsspezifischen Risikoaggregationsmodells Rechnung. Der Multiplikator beträgt mindestens 3.
-
-26
-
-Eigenmittelverordnung
-
-952.03
+Einzelfall fest. Dabei trägt sie der Erfüllung der Mindestanforderungen und der
+Prognosegenauigkeit des institutsspezifischen Risikoaggregationsmodells Rechnung.
+Die Multiplikatoren betragen jeweils mindestens 3,0.
 
 5. Kapitel: Operationelle Risiken
 1. Abschnitt: Allgemeines
@@ -1892,6 +1891,12 @@ Berechnungsansätze
 1 Zur Bestimmung der für die Unterlegung operationeller Risiken erforderlichen
 
 Eigenmittel können die Banken zwischen den folgenden Ansätzen wählen:
+
+21
+22
+
+26
+
 a.
 
 dem Basisindikatoransatz;
@@ -1900,9 +1905,16 @@ b.
 
 dem Standardansatz; oder
 
-c.
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
 
-institutsspezifischen Ansätzen (AMA20).
+Eigenmittelverordnung
+
+952.03
+
+institutsspezifischen Ansätzen (AMA23).
+
+c.
 
 2 Die Anwendung eines institutsspezifischen Ansatzes erfordert eine Bewilligung der
 
@@ -1946,17 +1958,6 @@ berücksichtigen.
 
 entsprechende Aufwendungen vom Ertragsindikator nur abgezogen werden, wenn die
 Auslagerung innerhalb derselben Finanzgruppe erfolgt und konsolidiert erfasst wird.
-
-20
-
-Steht für Advanced Measurement Approaches.
-
-27
-
-952.03
-
-Kredit
-
 4 Zur Bestimmung des Ertragsindikators können Banken anstelle der schweizerischen
 
 Rechnungslegungsvorschriften international anerkannte Rechnungslegungsstandards
@@ -1983,6 +1984,16 @@ Standardansatz
 1 Die zur Unterlegung der operationellen Risiken erforderlichen Eigenmittel werden
 
 wie folgt berechnet:
+23
+
+Steht für Advanced Measurement Approaches.
+
+27
+
+952.03
+
+Kredit
+
 a.
 
 Für jedes Geschäftsfeld und für jedes der drei vorangegangenen Jahre ist ein
@@ -1995,8 +2006,7 @@ negative Zahlenwerte aus einzelnen Geschäftsfeldern mit positiven Zahlenwerten 
 
 c.
 
-Die erforderlichen Eigenmittel entsprechen dem Betrag des Dreijahresdurchschnitts. Für die Bildung des Durchschnitts werden allfällige negative
-Summanden gleich null gesetzt.
+Die erforderlichen Eigenmittel entsprechen dem Betrag des Dreijahresdurchschnitts. Für die Bildung des Durchschnitts werden allfällige negative Summanden gleich null gesetzt.
 
 2 Die Aktivitäten sind folgenden Geschäftsfeldern zuzuordnen und mit den folgenden
 
@@ -2049,17 +2059,10 @@ Wertschriftenprovisionsgeschäft
 
 12 %
 
-3 Die FINMA kann die Anwendung des Standardansatzes von zusätzlichen qualita-
+3 Die FINMA kann die Anwendung des Standardansatzes von zusätzlichen qualitati-
 
-tiven Anforderungen an das Risikomanagement abhängig machen.
-
-28
-
-Eigenmittelverordnung
-
+ven Anforderungen an das Risikomanagement abhängig machen.
 Art. 82
-
-952.03
 
 Institutsspezifische Ansätze (AMA)
 
@@ -2082,6 +2085,13 @@ Klumpenrisiko
 1 Ein Klumpenrisiko liegt vor, wenn die Gesamtposition gegenüber einer Gegenpartei
 
 oder einer Gruppe verbundener Gegenparteien 10 Prozent der anrechenbaren Eigenmittel der Bank erreicht oder überschreitet.
+
+28
+
+Eigenmittelverordnung
+
+952.03
+
 2 Die Banken müssen ihre Klumpenrisiken begrenzen und überwachen.
 
 Art. 84
@@ -2113,13 +2123,6 @@ Eigenmittel ausmachen.
 2 Bei der Berechnung dieser Obergrenze werden folgende Positionen nicht einbe-
 
 zogen:
-
-29
-
-952.03
-
-Kredit
-
 a.
 
 bei Anwendung des Schweizer Ansatzes:
@@ -2138,7 +2141,14 @@ bei Anwendung des internationalen Ansatzes:
 1. Positionen, welche gemäss Artikel 114 vollständig von der Berechnung
 der Gesamtposition einer Gegenpartei ausgenommen sind,
 2. Positionen gegenüber Banken sowie gegenüber Effektenhändlern, die
-einer den Banken gleichwertigen Aufsicht unterstehen, mit einer Ursprungslaufzeit von bis zu drei Monaten;
+einer den Banken gleichwertigen Aufsicht unterstehen, mit einer
+Ursprungslaufzeit von bis zu drei Monaten;
+
+29
+
+952.03
+
+Kredit
 
 c.
 
@@ -2157,7 +2167,8 @@ Positionen, die nach den Abzügen gemäss Buchstaben a–d kein Klumpenrisiko me
 
 f.
 
-Positionen gegenüber einem Konsortium nach Artikel 100 Absätze 2 Buchstabe d und 3, sofern und soweit sie gleichzeitig nach Artikel 101 in der Gesamtposition eines oder mehrerer anderer Konsorten als Teil von dessen
+Positionen gegenüber einem Konsortium nach Artikel 100 Absätze 2 Buchstabe d und 3, sofern und soweit sie gleichzeitig nach Artikel 101 in der
+Gesamtposition eines oder mehrerer anderer Konsorten als Teil von dessen
 Klumpenrisiko miterfasst sind.
 
 Art. 88
@@ -2181,13 +2192,6 @@ Unternehmen des Finanzbereichs ist.
 2 Werden Eigenmittel zur Deckung der Überschreitung eines Klumpenrisikos ver-
 
 wendet, so ist dies im Eigenmittelausweis nach Artikel 13 aufzuführen.
-
-30
-
-Eigenmittelverordnung
-
-952.03
-
 3 Die Überschreitung nach Absatz 1 Buchstabe b darf nicht weiter erhöht werden. Sie
 
 ist innerhalb von zwei Jahren nach dem rechtlichen Vollzug der Verbindung zu
@@ -2207,12 +2211,17 @@ einzeln einer angemessenen Aufsicht unterstehen; oder
 
 b.
 
-ihrerseits als Gegenpartei ausschliesslich Gruppengesellschaften haben,
-welche einzeln einer angemessenen Aufsicht unterstehen.
+ihrerseits als Gegenpartei ausschliesslich Gruppengesellschaften haben, welche einzeln einer angemessenen Aufsicht unterstehen.
 
 2 Gruppeninterne Positionen gegenüber anderen Gruppengesellschaften unterliegen
 
 aggregiert der ordentlichen Obergrenze von 25 Prozent der anrechenbaren Eigenmittel.
+
+30
+
+Eigenmittelverordnung
+
+952.03
 
 3. Abschnitt:
 Meldepflichten in Zusammenhang mit den Klumpenrisiken
@@ -2246,13 +2255,7 @@ und 103 Absatz 2 Buchstabe d von der Obergrenze ausgenommen sind.
 
 Prüfgesellschaft prüft die bankinterne Kontrolle der Klumpenrisiken und
 würdigt deren Entwicklung.
-
-31
-
-952.03
 Art. 91
-
-Kredit
 
 Meldung unzulässiger Überschreitungen
 
@@ -2269,28 +2272,31 @@ Aufsicht und Kontrolle zusammen mit dem Verzeichnis über die bestehenden
 Klumpenrisiken zuzustellen. Dabei ist zwischen den Gruppengesellschaften gemäss
 Artikel 89 Absatz 1 und Absatz 2 zu unterscheiden.
 
+31
+
+952.03
+
+Kredit
+
 4. Abschnitt: Berechnungsgrundsätze
 Art. 93
 
 Ansätze
 
-1 Banken, welche die für die Unterlegung der Kreditrisiken erforderlichen Eigen-
+1 Banken, welche die für die Unterlegung der Kreditrisiken erforderlichen Eigenmit-
 
-mittel nach dem SA-CH berechnen, müssen die Gesamtpositionen nach dem
-Schweizer Ansatz berechnen.
-2 Banken, welche die für die Unterlegung der Kreditrisiken erforderlichen Eigen-
+tel nach dem SA-CH berechnen, müssen die Gesamtpositionen nach dem Schweizer
+Ansatz berechnen.
+2 Banken, welche die für die Unterlegung der Kreditrisiken erforderlichen Eigenmit-
 
-mittel nach dem SA-BIZ oder dem IRB berechnen, müssen die Gesamtpositionen
-nach dem Internationalen Ansatz berechnen.
+tel nach dem SA-BIZ oder dem IRB berechnen, müssen die Gesamtpositionen nach
+dem Internationalen Ansatz berechnen.
 Art. 94
 
 Feste Übernahmezusagen aus Emissionen
 
 Die emittentenspezifischen Positionen für feste Übernahmezusagen aus Emissionen
 sind wie folgt zu berechnen:
-
-32
-
 a.
 
 Von festen Übernahmezusagen aus Emissionen von Schuld- und Beteiligungstiteln können abgegebene Unterbeteiligungen und feste Zeichnungen
@@ -2309,11 +2315,7 @@ Emission,
 6. 1 ab und mit dem sechsten Bankwerktag nach der Liberierung der
 Emission.
 
-Eigenmittelverordnung
-
 Art. 95
-
-952.03
 
 Beteiligungstitel und nachrangige Schuldtitel
 
@@ -2328,7 +2330,14 @@ Einzelwertberichtigungen und Einzelrückstellungen
 Vor der Gewichtung der einzelnen Positionen sind Einzelwertberichtigungen und
 Einzelrückstellungen abzuziehen, die für Positionen, Ausserbilanzgeschäfte und
 Netto-Longpositionen gebildet wurden.
+
+32
+
+Eigenmittelverordnung
+
 Art. 97
+
+952.03
 
 Positionen aus nicht abgewickelten Transaktionen
 
@@ -2376,12 +2385,6 @@ d.
 
 sie ein Konsortium bilden.
 
-33
-
-952.03
-
-Kredit
-
 3 Mehrere Konsortien gelten auch bei Identität einzelner oder aller Konsorten nicht
 
 als untereinander verbundene Gegenparteien; ebenso wenig sind andere Positionen
@@ -2402,15 +2405,23 @@ es sich um eine Bank handelt.
 5 Kollektive Kapitalanlagen und, im Falle von kollektiven Kapitalanlagen mit Teil-
 
 vermögen (Umbrella-Fonds) jedes Teilvermögen, gelten als eigenständige Gegenparteien. Verfügt eine Bank über aktuelle Informationen über die Zusammensetzung
-der Anlagen einer kollektiven Kapitalanlage, so kann sie die entsprechenden Bestandteile stattdessen den Gesamtpositionen der jeweiligen Emittenten der Anlage
+der Anlagen einer kollektiven Kapitalanlage, so kann sie die entsprechenden
+
+33
+
+952.03
+
+Kredit
+
+Bestandteile stattdessen den Gesamtpositionen der jeweiligen Emittenten der Anlage
 zurechnen.
 Art. 101
 
 Positionen gegenüber einem Konsortium
 
-1 Positionen gegenüber einem Konsortium werden den einzelnen Konsorten ent-
+1 Positionen gegenüber einem Konsortium werden den einzelnen Konsorten entspre-
 
-sprechend ihrer Quote angerechnet.
+chend ihrer Quote angerechnet.
 2 Im Fall einer Solidarschuldnerschaft muss die Bank die ganze Position gegenüber
 
 demjenigen Konsorten anrechnen, dessen Bonität sie beim Kreditentscheid am
@@ -2444,10 +2455,6 @@ c.
 auf vorgängiges Gesuch hin kurzfristige Überschreitungen der Obergrenze
 zulassen;
 
-Eigenmittelverordnung
-
-952.03
-
 d.
 
 die Ausnahme von der Obergrenze nach Artikel 89 Absatz 1 für einzelne oder
@@ -2473,6 +2480,10 @@ oder erhöhen;
 h.
 
 eine andere Frist ansetzen als in Artikel 88 Absatz 3 vorgesehen.
+
+Eigenmittelverordnung
+
+952.03
 
 2. Kapitel: Schweizer Ansatz
 Art. 104
@@ -2523,12 +2534,7 @@ bei internen gegenparteibezogenen Limiten für Derivate in der Höhe der als
 Kreditäquivalent ausgedrückten Risikolimite oder, bei Fehlen einer solchen
 Limite, in der Höhe eines Zehntels der gesprochenen Volumenlimite;
 
-35
-
-952.03
 c.
-
-Kredit
 
 bei internen, gegenparteibezogenen Limiten für Securities Lending and
 Borrowing (SLB)- und Repo-Transaktionen in der Höhe der maximal zulässigen ungedeckten Position.
@@ -2558,6 +2564,12 @@ Risikogewichtung
 dasjenige der erhaltenen Sicherheit entsprechend der Gewichtung der Kreditrisiken
 nach dem SA-CH (Art. 53–60) anzuwenden.
 2 Abweichend von Absatz 1 gelten folgende Gewichtungssätze:
+
+35
+
+952.03
+
+Kredit
 
 a.
 
@@ -2599,13 +2611,6 @@ Lombardkredite
 1 Banken, die den einfachen Ansatz (Art. 48 Abs. 1 Bst. a) allein oder zusammen mit
 
 dem Pauschalansatz (Art. 60) anwenden, können Lombardkredite, welche die Voraussetzungen für den Pauschalansatz (Art. 60 Abs. 2) erfüllen, mit 50 Prozent gewichten.
-
-36
-
-Eigenmittelverordnung
-
-952.03
-
 2 Bei Lombardkrediten, welche die Voraussetzungen für den Pauschalansatz nicht
 
 erfüllen, muss die Bank:
@@ -2620,9 +2625,25 @@ die Sicherheit in die einzelnen Positionen zerlegen und diese den entsprechenden
 
 3 Banken, die den einfachen Ansatz allein oder zusammen mit dem umfassenden
 
-Ansatz (Art. 48 Abs. 1 Bst. b) anwenden, haben nach dem einfachen Ansatz berechnete Positionen gemäss Absatz 2 und nach dem umfassenden Ansatz berechnete
-Positionen nach Artikel 118 Absatz 1 zu behandeln.
+Ansatz (Art. 48 Abs. 1 Bst. b) anwenden, haben nach dem einfachen Ansatz berechnete Positionen nach Absatz 2 und nach dem umfassenden Ansatz berechnete Positionen nach Artikel 118 Absatz 2 zu behandeln.24
+4 Das Verfahren nach Artikel 118 Absatz 2 darf nur angewendet werden, wenn die
+
+daraus entstandenen Konzentrationsrisiken angemessen begrenzt und überwacht
+werden. Andernfalls ist nach Absatz 2 Buchstabe a oder b vorzugehen.25
+
+24
+25
+
+36
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
+
+Eigenmittelverordnung
+
 Art. 108
+
+952.03
 
 Ausserbilanzgeschäfte
 
@@ -2665,6 +2686,19 @@ Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten
 
 Positionen aus Darlehens-, Repo- und repoähnlichen Geschäften mit Effekten sind
 nach Artikel 61 zu berechnen und nach den Artikeln 53–60 zu gewichten.
+Art. 112
+
+Emittentenspezifische Gesamtpositionen
+
+1 Die Netto-Longposition der Schuld- und Beteiligungstitel jedes einzelnen Emitten-
+
+ten mit gleicher Risikogewichtung inner- und ausserhalb des Handelsbuches berechnet sich nach Artikel 39, wobei feste Übernahmezusagen aus Emissionen nach Artikel
+94 behandelt werden können. Der Betrag, der sich daraus ergibt, ist nach den Artikeln
+53–60 zu gewichten.
+2 Unter den Eigenmittel- und Risikoverteilungsvorschriften nicht zu konsolidierende
+
+Beteiligungen ausserhalb des Bank-, Finanz- und Versicherungsbereichs werden mit
+166⅔ Prozent gewichtet.
 
 37
 
@@ -2672,32 +2706,17 @@ nach Artikel 61 zu berechnen und nach den Artikeln 53–60 zu gewichten.
 
 Kredit
 
-Art. 112
-
-Emittentenspezifische Gesamtpositionen
-
-1 Die Netto-Longposition der Schuld- und Beteiligungstitel jedes einzelnen Emit-
-
-tenten mit gleicher Risikogewichtung inner- und ausserhalb des Handelsbuches
-berechnet sich nach Artikel 39, wobei feste Übernahmezusagen aus Emissionen nach
-Artikel 94 behandelt werden können. Der Betrag, der sich daraus ergibt, ist nach den
-Artikeln 53–60 zu gewichten.
-2 Unter den Eigenmittel- und Risikoverteilungsvorschriften nicht zu konsolidierende
-
-Beteiligungen ausserhalb des Bank-, Finanz- und Versicherungsbereichs werden mit
-166⅔ Prozent gewichtet.
-
 3. Kapitel: Internationaler Ansatz
 Art. 113
 
 Gesamtposition
 
-Die Gesamtposition einer Gegenpartei ergibt sich nach dem internationalen Ansatz
+1 Die Gesamtposition einer Gegenpartei ergibt sich nach dem internationalen Ansatz
+
 aus folgenden Positionen:
 a.
 
-den nach Artikel 115 gewichteten Positionen unter Berücksichtigung der
-Ausnahmen nach Artikel 114;
+den nach Artikel 115 gewichteten Positionen unter Berücksichtigung der Ausnahmen nach Artikel 114;
 
 b.
 
@@ -2717,21 +2736,23 @@ e.
 
 den Netto-Longpositionen in Effekten (Art. 123).
 
-Art. 114
-
 Kreditäquivalent
 
 umgerechneten
 
 Ausserbilanzgeschäften
 
+2 Bei
+
+der Berechnung der Gesamtposition sind mindestens die der Gegenpartei
+mitgeteilten unwiderruflichen Kreditlimiten einzubeziehen.26
+
+Art. 114
+
 Ausnahmen von der Gesamtposition
 
 Von der Berechung der Gesamtposition einer Gegenpartei sind folgende Positionen
 ausgenommen:
-
-38
-
 a.
 
 Positionen gegenüber:
@@ -2744,19 +2765,12 @@ b.
 
 Positionen mit einer ausdrücklichen Garantie von Gegenparteien nach Buchstabe a;
 
-c.
+c. und d. …27
 
-Positionen, welche mit Schuldtiteln von Gegenparteien nach Buchstabe a
-besichert sind;
+26
+27
 
-d.
-
-Positionen gegenüber einer Zentralbank oder Zentralregierung in deren lokaler Währung, sofern diese Positionen in dieser Währung refinanziert und
-die Bedingungen nach Artikel 54 eingehalten sind;
-
-Eigenmittelverordnung
-
-952.03
+38
 
 e.
 
@@ -2777,7 +2791,15 @@ h.
 
 Positionen in inländischen Pfandbriefen;
 
+Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
+Aufgehoben durch Ziff. I der V vom 10. Nov. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5429).
+
+Eigenmittelverordnung
+
 i.
+
+952.03
 
 Positionen gedeckt durch Grundpfandrecht auf Wohnliegenschaften im Inund Ausland, welche vom Kreditnehmer selbst genutzt werden oder vermietet
 sind, bis zu 50 Prozent des Verkehrswertes der jeweiligen Liegenschaft.
@@ -2789,10 +2811,27 @@ Risikogewichtung
 1 Positionen gegenüber einer Gegenpartei werden grundsätzlich mit 100 Prozent
 
 gewichtet.
-2 Alle Positionen gegenüber Banken werden mit 20 Prozent gewichtet.
+2 …28
 3 Für Positionen gegenüber öffentlichrechtlichen Körperschaften der Ratingklassen 1
 
 und 2 gilt ein Gewichtungssatz von 20 Prozent.
+Art. 115a29
+
+Obergrenzen für Klumpenrisiken gegenüber Banken
+und Effektenhändlern
+
+In Abweichung von Artikel 86 beträgt die Obergrenze für einzelne Klumpenrisiken
+gegenüber Banken und Effektenhändlern:
+a.
+
+100 Prozent der anrechenbaren Eigenmittel, sofern diese weniger als
+250 Millionen Schweizer Franken betragen;
+
+b.
+
+250 Millionen Schweizer Franken, sofern die anrechenbaren Eigenmittel
+zwischen 250 und 1000 Millionen Schweizer Franken betragen.
+
 Art. 116
 
 Besicherte Positionen
@@ -2800,7 +2839,7 @@ Besicherte Positionen
 1 Eine Bank kann bei besicherten Positionen den besicherten Teil entweder in die
 
 Gesamtposition der Drittpartei oder in diejenige der Gegenpartei einbeziehen, wenn
-die Position durch eines der folgenden Instrumente besichert ist:
+die Position durch eines der folgenden Instrumente besichert ist und die Voraussetzungen nach Artikel 47 erfüllt sind:30
 a.
 
 Schuld- oder Beteiligungstitel von Dritten sowie Anteile von kollektiven
@@ -2818,88 +2857,54 @@ Garantien von Dritten.
 
 die Besicherung aus Schuld- oder Beteiligungstiteln von Dritten oder
 Anteilen von kollektiven Kapitalanlagen oder aus Treuhandanlagen bei Dritten, so
-kann eine Bank die einzelnen Positionen auch nach Artikel 117 oder Artikel 118
-berechnen.
-Art. 117
+kann eine Bank die einzelnen Positionen auch nach Artikel 118 berechnen.31
 
-Anrechnung von Sicherheiten unter dem einfachen Ansatz
+28
+29
+30
+31
 
-1 Banken, die im Rahmen des SA-BIZ den einfachen Ansatz anwenden, können
+Aufgehoben durch Ziff. I der V vom 10. Nov. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5429).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
 
-Sicherheiten nur anrechnen, wenn diese:
-a.
-
-für diesen Ansatz von der FINMA anerkannt sind;
-
-b.
-
-zum Marktwert bewertet werden;
-
-c.
-
-keine Laufzeit aufweisen oder deren Laufzeit mindestens derjenigen der besicherten Position entspricht; und
 39
 
 952.03
-d.
 
 Kredit
 
-für eine Laufzeit sicherungsübereignet oder verpfändet sind, die mindestens
-derjenigen der besicherten Position entspricht.
+Art. 11732
+Art. 11833
 
-2 Bareinlagen, Treuhandanlagen sowie Kassenobligationen können zum Nominalwert
+Anrechnung von Sicherheiten
 
-berücksichtigt werden.
-3 Bei der Anrechnung einer Sicherheit nach Absatz 1 sind folgende Abschläge zu
+1 Banken, die im Rahmen des SA-BIZ den einfachen Ansatz nach Artikel 48 Absatz 1
 
-berücksichtigen:
-a.
-
-33 Prozent für Schuldverschreibungen:
-1. von Zentralregierungen und Zentralbanken mit einem Rating der Ratingklassen 3 oder 4
-2. von öffentlichrechtlichen Körperschaften mit einem Rating der Ratingklassen 1−3, und
-3. von Banken sowie von Effektenhändlern, die einer den Banken gleichwertigen Aufsicht und Regulierung unterstehen, mit einem Rating der
-Ratingklassen 1−4;
-
-b.
-
-60 Prozent für Aktien, die einem Hauptindex angehören;
-
-c.
-
-50 Prozent für alle anderen anerkannten Sicherheiten.
-
-Art. 118
-
-Anrechnung von Sicherheiten unter dem umfassenden Ansatz
-und dem IRB
-
-1 Banken, die im Rahmen des SA-BIZ den umfassenden Ansatz nach Artikel 48
+Buchstabe a anwenden, können Sicherheiten nach dem Verfahren nach Artikel 116
+Absatz 1 anrechnen.
+2 Banken, die im Rahmen des SA-BIZ den umfassenden Ansatz nach Artikel 48
 
 Absatz 1 Buchstabe b oder den F-IRB anwenden, haben für besicherte Positionen die
 vollständig angepassten Positionswerte nach Artikel 48 Absatz 3 zu berechnen.
-2 Banken, die den A-IRB anwenden, können besicherte Positionen nach Absatz 1
+3 Banken, die den A-IRB anwenden, können besicherte Positionen nach Absatz 2
 
-berechnen oder eigene Verlustquoten (Loss Given Default; LGD) und Positionswerte
-(Exposure at Default; EAD) verwenden, wenn:
+berechnen oder dazu eigene Verlustquoten («Loss Given Default; LGD») und Positionswerte («Exposure at Default; EAD») verwenden, wenn:
 a.
 
 die Wirkungen von Finanzsicherheiten unabhängig von anderen LGD-relevanten Aspekten zuverlässig geschätzt werden können; und
 
 b.
 
-das Verfahren demjenigen für die Eigenmittelanforderungen verwendeten
-Ansatz entspricht.
+das Verfahren dem für die Eigenmittelanforderungen verwendeten Ansatz
+entspricht.
 
-3 Sicherheiten dürfen nach dem entsprechenden Verfahren angerechnet werden, wenn
+4 Sicherheiten dürfen nach dem Verfahren nach Absatz 2 oder 3 angerechnet werden,
 
-die daraus entstandenen Konzentrationsrisiken angemessen begrenzt und überwacht
-werden. Andernfalls ist einheitlich entweder der einfache Ansatz (Art. 117) oder das
-Verfahren nach Artikel 116 Absatz 1 anzuwenden.
-4 Die Ausnahmen nach Artikel 114 Buchstaben c, e und f finden im umfassenden
-
-Ansatz keine Berücksichtigung.
+wenn die daraus entstandenen Konzentrationsrisiken angemessen begrenzt und
+überwacht werden. Andernfalls ist das Verfahren nach Artikel 116 Absatz 1 anzuwenden.
 Art. 119
 
 Ausserbilanzgeschäfte
@@ -2907,14 +2912,7 @@ Ausserbilanzgeschäfte
 Ausserbilanzgeschäfte sind nach den Artikeln 120 und 121 in ihr Kreditäquivalent
 umzurechnen und mit den nach Gegenpartei nach Artikel 115 anwendbaren Sätzen zu
 gewichten.
-
-40
-
-Eigenmittelverordnung
-
 Art. 120
-
-952.03
 
 Eventualverpflichtungen und unwiderrufliche Zusagen
 
@@ -2937,6 +2935,20 @@ b.
 3 Für unwiderrufliche Kreditzusagen im Rahmen eines Syndikatskredits sind fol-
 
 gende Kreditumrechnungsfaktoren anzuwenden:
+
+32
+33
+
+40
+
+Aufgehoben durch Ziff. I der V vom 10. Nov. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5429).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
+
+Eigenmittelverordnung
+
+952.03
+
 a.
 
 0,0 vom Zeitpunkt der Abgabe der Zusage durch die Bank bis zur Annahme
@@ -2968,24 +2980,18 @@ Derivate
 2 Wenn ein Geschäft mit Derivaten bei Fälligkeit nicht abgewickelt wird, gelten die
 
 Regelungen nach Artikel 97.
-Art. 122
+Art. 12234
 
 Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten
 
-Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten sind nach den Artikeln
-117 und 118 zu behandeln.
+Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten sind nach Artikel 118 zu
+behandeln.
 Art. 123
 
 Emittentenspezifische Gesamtposition
 
 Unter Berücksichtigung der Ausnahmen nach Artikel 114 berechnen sich die Netto-Longpositionen jedes einzelnen Emittenten inner- und ausserhalb des Handelsbuches separat für Schuld- und Beteiligungstitel nach Artikel 39, wobei feste Übernahmezusagen aus Emissionen nach Artikel 94 behandelt werden können. Die
 Summe der einzelnen Netto-Longpositionen ergibt die emittentenspezifische Gesamtposition.
-
-41
-
-952.03
-
-Kredit
 
 5. Titel: Schlussbestimmungen
 Art. 124
@@ -2999,13 +3005,25 @@ altem und nach neuem Recht parallel berechnen. Zum Zweck der Vergleichbarkeit
 gilt Folgendes:
 a.
 
-Bei der Berechnung nach neuem Recht sind zu den erforderlichen Eigenmitteln nach Artikel 33 Absatz 2 die Abzüge nach den Artikeln 31 und 32 hinzuzurechnen, während die Wertberichtigungen und der angerechnete Überschuss nach den Artikeln 25 und 26 abzuziehen sind.
+34
 
+Bei der Berechnung nach neuem Recht sind zu den erforderlichen Eigenmitteln nach Artikel 33 Absatz 2 die Abzüge nach den Artikeln 31 und 32 hin-
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
+
+41
+
+952.03
+
+Kredit
+
+zuzurechnen, während die Wertberichtigungen und der angerechnete Überschuss nach den Artikeln 25 und 26 abzuziehen sind.
 b.
 
 Bei der Berechnung nach altem Recht sind zu den 8 Prozent der risikogewichteten Positionen nach Artikel 12 Absatz 2 der Bankenverordnung vom
-17. Mai 197221 die erforderlichen Eigenmittel zur Unterlegung von Marktrisiken nach Artikel 12 Absatz 5 der Bankenverordnung vom 17. Mai 1972
-sowie die Abzüge von den Eigenmitteln nach Artikel 11d der Bankenverordnung vom 17. Mai 1972 hinzuzurechnen.
+17. Mai 197235 die erforderlichen Eigenmittel zur Unterlegung von Marktrisiken nach Artikel 12 Absatz 5 der Bankenverordnung vom 17. Mai 1972 sowie
+die Abzüge von den Eigenmitteln nach Artikel 11d der Bankenverordnung
+vom 17. Mai 1972 hinzuzurechnen.
 
 2 Die FINMA kann weitere Anpassungen der Eigenmittel nach Absatz 1 zulassen.
 3 Unter Berücksichtigung weiterer Anpassungen nach Absatz 2 müssen die Eigen-
@@ -3032,51 +3050,17 @@ legen.
 6 Für Banken, die den IRB oder einen institutsspezifischen Ansatz erstmalig nach dem
 
 1. Januar 2008 anwenden, kann die FINMA entsprechende Untergrenzen festlegen.
-Art. 125
-
-Übergangsbestimmungen
-
-1 Die Banken können die Bestimmungen dieser Verordnung ab dem 1. Januar 2007
-
-anwenden.
-2 Spätestens ab dem 1. Januar 2008 müssen sie sie einhalten.
-
-21
-
-42
-
-AS 1995 253, 1998 16
-
-Eigenmittelverordnung
-
-952.03
-
-3 Der A-IRB für Kreditrisiken und institutsspezifische Ansätze für operationelle
-
-Risiken dürfen für die Bestimmung der erforderlichen Eigenmittel nicht vor dem
-1. Januar 2008 angewendet werden.
-4 Bis zur bankspezifischen Umstellung auf die vorliegende Verordnung gelten bis
-
-zum 31. Dezember 2007 weiterhin die Vorschriften der Bankenverordnung vom
-17. Mai 197222.
-5 Die Umstellung auf die neuen Eigenmittelvorschriften und die neuen Risikovertei-
-
-lungsvorschriften hat zum gleichen Zeitpunkt zu erfolgen. Die FINMA kann Ausnahmen bewilligen.
-6 Positionen, die bei der Umstellung auf die Risikoverteilungsvorschriften nach dieser
-
-Verordnung die Obergrenze nach Artikel 86 überschreiten, dürfen nicht mehr erhöht
-werden. Die Überschreitungen sind innerhalb von zwei Jahren zu beseitigen.
-7 Die FINMA kann die Übergangsfristen auf begründetes Gesuch hin verlängern.
-
-Art. 125a23
+Art. 12536
+Art. 125a37
 
 Übergangsbestimmungen zur Änderung vom 11. November 2009
 
 1 Bei
 
 Banken in der Rechtsform der Genossenschaft gelten im Jahr 2010 noch
-33,4 Prozent und im Jahr 2011 noch 16,7 Prozent der Summe der auf einen bestimmten Betrag lautenden Nachschusspflicht pro Kopf als unteres ergänzendes
-Kapital, sofern eine unwiderrufliche, schriftliche Verpflichtung des Genossenschafters nach Artikel 840 Absatz 2 des Obligationenrechts24 vorliegt.
+33,4 Prozent und im Jahr 2011 noch 16,7 Prozent der Summe der auf einen
+bestimmten Betrag lautenden Nachschusspflicht pro Kopf als unteres ergänzendes
+Kapital, sofern eine unwiderrufliche, schriftliche Verpflichtung des Genossenschafters nach Artikel 840 Absatz 2 des Obligationenrechts38 vorliegt.
 
 2 Für Kantonalbanken, die den SA-CH anwenden und für deren sämtliche nicht
 
@@ -3085,6 +3069,32 @@ erforderlichen Eigenmittel nach Artikel 33 Absatz 2 im Jahr 2010 um höchstens
 8,4 Prozent und im Jahr 2011 um höchstens 4,2 Prozent, soweit den erforderlichen
 Eigenmitteln nicht nach Artikel 28 angerechnete nachrangige Verbindlichkeiten
 gegenüberstehen.
+
+35
+36
+37
+38
+
+42
+
+AS 1995 253, 1998 16
+Aufgehoben durch Ziff. I der V vom 10. Nov. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5429).
+Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6101).
+SR 220
+
+Eigenmittelverordnung
+
+Art. 125b39
+
+952.03
+
+Übergangsbestimmungen zur Änderung vom 10. November 2010
+
+Die FINMA kann eine Bank oder einen Effektenhändler auf begründetes Gesuch hin
+bis zu einem bestimmten Zeitpunkt von der Einhaltung der geänderten Vorschriften
+im Bereich des internationalen Ansatzes der Risikoverteilung (Art. 113–123)
+befreien.
 Art. 126
 
 Änderung bisherigen Rechts
@@ -3096,14 +3106,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-22
-23
-24
+39
 
-AS 1972 821, 1995 253, 1996 45, 1998 16, 2004 2777
-Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6101).
-SR 220
+Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5429).
 
 43
 
@@ -4156,11 +4161,11 @@ Anhang 5
 
 52
 
-27
+42
 
-26
+41
 
-25
+40
 
 1.1
 Nein
@@ -4179,8 +4184,8 @@ Sie werden an einer regulierten Börse gehandelt
 125 %
 250 %
 
-100 %26
-150 %27
+100 %41
+150 %42
 100 %
 150 %
 
@@ -4205,7 +4210,7 @@ Nettoposition der im Bankenbuch und Handelsbuch gehaltenen Beteiligungstitel (gg
 Berücksichtigung von indirekt über Anteile
 von kollektiven Kapitalanlagen gehaltene Titel)
 stellt eine qualifizierte Beteiligung im Sinne von
-Artikel 3 Absatz 2 Buchstabe cbis des Bankengesetzes vom 8. November 193425 dar.
+Artikel 3 Absatz 2 Buchstabe cbis des Bankengesetzes vom 8. November 193440 dar.
 
 Positionsklasse Beteiligungstitel sowie Anteile von kollektiven Kapitalanlagen
 
@@ -4224,10 +4229,10 @@ Finanz- und Versicherungsbereichs
 
 53
 
-29
-30
+44
+45
 
-28
+43
 
 1.6
 
@@ -4279,7 +4284,7 @@ Es handelt sich um eine qualifizierte Beteiligung im Finanzbereich
 
 100 %
 150 %
-–30
+–45
 
 100 %
 150 %
@@ -4288,8 +4293,8 @@ Es handelt sich um eine qualifizierte Beteiligung im Finanzbereich
 150 %
 150 %
 
-–28
-–29
+–43
+–44
 
 SA-BIZ
 
@@ -4335,20 +4340,12 @@ Kategorie
 
 Ratingklasse
 
-Zentralregierungen
-und Zentralbanken
-
-1 oder 2
-3 oder 4
-
-Qualifizierte
-Zinsinstrumente
-(Art. 4 Bst. e)
-Übrige
-
-54
-
 Satz
+
+Zentralregierun- 1 oder 2
+gen
+3 oder 4
+und Zentralbanken
 
 0.00 %
 0.25 % (Restlaufzeit < 6 Monate)
@@ -4359,6 +4356,14 @@ Satz
 7
 12.00 %
 Ohne Rating 8.00 %
+
+Qualifizierte
+Zinsinstrumente
+(Art. 4 Bst. e)
+Übrige
+
+54
+
 0.25 % (Restlaufzeit < 6 Monate)
 1.00 % (Restlaufzeit > 6 Monate und < 24 Monate)
 1.60 % (Restlaufzeit > 24 Monate)
@@ -4376,47 +4381,16 @@ Anhang 7
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
+…46
 
-1. Bankenverordnung vom 17. Mai 197231
-Art. 4 Abs. 2
-…
-Gliederungstitel vor Art. 11
+46
 
-…
-Art. 11–14a
-…
-Art. 18 Abs. 3
-…
-Gliederungstitel vor Art. 21
-Aufgehoben
-Art. 21–22
-Aufgehoben
-
-2. Börsenverordnung vom 2. Dezember 199632
-Art. 22 Abs. 6
-…
-Art. 29
-…
-
-31
-32
-
-SR 952.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 954.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderungen können unter AS 2006 4307 konsultiert werden.
 
 55
 
 952.03
 
-Kredit
-
-3. EBK-Gebührenverordnung vom 2. Dezember 199633
-Art. 12 Abs. 1 Bst. i
-…
-
-33
-
 56
 
-[AS 1997 38, 2003 3701, 2006 4307 Anhang 7 Ziff. 3 5343. AS 2008 5343 Art. 38 Abs. 1
-Bst. a]
+Kredit
