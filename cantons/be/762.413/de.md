@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/131112/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/131122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -193,7 +193,7 @@ RVK Bern- Mittelland]
 
 72. Plagne
 
-15. Busswil bei Büren
+15. ... [Aufgehoben am 22. 12. 2010]
 
 73. Pontenet
 
@@ -398,7 +398,7 @@ Gemeinden der RVK 2 / Regionalkonferenz Oberaargau
 
 34. Rohrbach
 
-8. Bollodingen
+8. ... [Aufgehoben am 1. 12. 2010]
 
 35. Rohrbachgraben
 
@@ -446,7 +446,7 @@ Gemeinden der RVK 2 / Regionalkonferenz Oberaargau
 
 46. Walliswil bei Wangen
 
-20. Kleindietwil
+20. ... [Aufgehoben am 1. 12. 2010]
 
 47. Walterswil (BE)
 
@@ -454,7 +454,7 @@ Gemeinden der RVK 2 / Regionalkonferenz Oberaargau
 
 48. Wangen an der Aare
 
-22. Leimiswil
+22. ... [Aufgehoben am 1. 12. 2010]
 
 49. Wangenried
 
@@ -615,7 +615,7 @@ Gemeinden der RVK 4 / Regionalkonferenz Bern- Mittelland
 55. Linden (spätestens ab 1.1.2010) [bisher: RVK
 Emmental]
 
-2. Albligen
+2. ... [Aufgehoben am 1. 12. 2010]
 
 56. Lohnstorf (spätestens ab 1.1.2010) [bisher
 RVKOberland West]
@@ -766,75 +766,76 @@ RVK Emmental]
 
 37. Iffwil
 
-91. Stettlen
+90a. Schwarzenburg [Eingefügt am 1. 12. 2010]
 
 38. Ittigen
 
-92. Tägertschi
+91. Stettlen
 
 39. Jaberg
 
-93. Toffen
+92. Tägertschi
 
 40. Jegenstorf
 
-94. Trimstein
+93. Toffen
 
 41. Kaufdorf
 
-95. Urtenen-Schönbühl
+94. Trimstein
 
 42. Kehrsatz
 
-96. Vechigen
+95. Urtenen-Schönbühl
 
 43. Kernenried (bis spätestens 31.12.2009)
 
-97. Wahlern
+96. Vechigen
 
 44. Kiesen
 
-98. Wald (BE)
+97. ... [Aufgehoben am 1. 12. 2010]
 
 45. Kirchdorf (BE)
+
+98. Wald (BE)
+
+46. Kirchenthurnen
 
 99. Walkringen (spätestens ab 1.1.2010) [bisher:
 RVK Emmental]
 
-46. Kirchenthurnen
+47. Kirchlindach
 
 100. Wichtrach
 
-47. Kirchlindach
+48. Köniz
 
 101. Wiggiswil
 
-48. Köniz
-
-102. Wileroltigen
-
-49. Konolfingen (spätestens ab 1.1.2010) [bisher: 103. Wohlen bei Bern
+49. Konolfingen (spätestens ab 1.1.2010) [bisher: 102. Wileroltigen
 RVK Emmental]
 50. Krauchthal (bis spätestens 31.12.2009)
 
-104. Worb
+103. Wohlen bei Bern
 
 51. Kriechenwil
 
-105. Zauggenried
+104. Worb
 
 52. Landiswil (spätestens ab 1.1.2010) [bisher:
 RVK Emmental]
 
-106. Zäziwil (spätestens ab 1.1.2010) [bisher:
-RVK Emmental]
+105. Zauggenried
 
 53. Laupen
 
-107. Zollikofen
+106. Zäziwil (spätestens ab 1.1.2010) [bisher:
+RVK Emmental]
 
 54. Limpach
 
+107. Zollikofen
 108. Zuzwil (BE)
 
 5. Regionale Verkehrskonferenz Oberland West (RVK 5) / Regionalkonferenz Thun-Oberland West
@@ -1020,3 +1021,7 @@ BAG 07–118, in Kraft am 1. 1. 2008
 Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 11.11.2009 V
 über die Regionalkonferenzen, BAG 09–142 (II.), in Kraft am 1. 1. 2010
+1.12.2010 V
+über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
+22.12.2010 V
+über die Regionalkonferenzen, BAG 11–6 (II.), in Kraft am 1. 1. 2011
