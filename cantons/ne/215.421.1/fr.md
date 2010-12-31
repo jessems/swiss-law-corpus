@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.421.1"
 title: "Arrêté concernant les émoluments du service de la géomatique et du registre foncier (domaine de la géomatique)"
 lang: "fr"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/59467/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59468/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11255"
 format: "pdf"
 ---
@@ -17,18 +17,17 @@ décembre
 Arrêté
 concernant les émoluments du service de la géomatique
 et du registre foncier (domaine de la géomatique)1)
-§
 
 Etat au
 er
-1 juin 2009
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la mensuration officielle (LCMO), du 5 septembre
-19952);
+2)
+1995 ;
 vu le règlement d’exécution de la loi cantonale sur la mensuration officielle
-3)
-(RLCMO), du 18 décembre 1995 ;
+(RLCMO), du 18 décembre 19953);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
@@ -46,7 +45,6 @@ de la mensuration officielle.
 Les travaux exécutés par le service et les émoluments de diffusion des
 données de la mensuration officielle et du Système d'Information du Territoire
 Neuchâteloise (SITN) sont soumis à la TVA.
-
 Renseignement,
 recherche
 
@@ -64,13 +62,12 @@ fichiers numériques ne sont pas immédiats.
 
 Contestation
 
-Art. 4 Toute décision prise en application du présent arrêté peut faire l'objet
+Art. 46) Toute décision prise en application du présent arrêté peut faire l'objet
 d'un recours au Département de la gestion du territoire, puis au Tribunal
-administratif, conformément à la loi sur l'organisation du Conseil d'Etat et de
-
+cantonal, conformément à la loi sur l'organisation du Conseil d'Etat et de
 1)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A d u 6 mai 2009 (FO 2009 N° 18)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 6 mai 2009 (FO 2009 N° 18)
 o
 FO 1995 N 98
 2)
@@ -78,9 +75,12 @@ RSN 215.420
 3)
 RSN 215.421
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A d u 6 mai 2009 (FO 2009 N° 18)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 6 mai 2009 (FO 2009 N° 18)
 5)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
+6)
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 
 1
 
@@ -92,12 +92,7 @@ CHAPITRE 2
 Emoluments pour la mise à jour
 En général
 
-6)
-
-1
-
-Art. 5
-Les émoluments pour la mise à jour sont perçus selon le tableau
+Art. 57) 1Les émoluments pour la mise à jour sont perçus selon le tableau
 annexé au présent arrêté.
 2
 
@@ -159,12 +154,12 @@ réglementaires
 ........................................................... pour difficulté moyenne
 ........................................................... pour difficulté importante
 
-Art. 107) Pour les prestations de coordination avec les autres dispositions
+Art. 108) Pour les prestations de coordination avec les autres dispositions
 législatives ou réglementaires, un émolument de 30 à 120 francs (TVA non
 comprise) peut être perçu suivant la nature de l’affaire.
 
-6)
 7)
+8)
 
 2
 
@@ -222,27 +217,28 @@ m2
 1000
 
 %
-................................................................................................
+
+......................................................................................................
 – 50
-................................................................................................
+......................................................................................................
 – 40
-................................................................................................
+......................................................................................................
 – 30
-................................................................................................
+......................................................................................................
 – 20
-................................................................................................
+......................................................................................................
 – 10
-................................................................................................
+......................................................................................................
 0
-................................................................................................
+......................................................................................................
 + 10
-................................................................................................
+......................................................................................................
 + 20
-................................................................................................
+......................................................................................................
 + 30
-................................................................................................
+......................................................................................................
 + 40
-................................................................................................
+......................................................................................................
 + 50
 
 2
@@ -253,7 +249,12 @@ concernant les bâtiments.
 Propriété par
 étages
 
-Art. 128) 1Les émoluments suivants sont appliqués pour l’examen des
+9)
+
+1
+
+Art. 12
+Les émoluments suivants sont appliqués pour l’examen des
 dossiers des plans de répartition des unités juridiques des propriétés par
 étages (TVA non comprise):
 Fr.
@@ -275,7 +276,10 @@ CHAPITRE 3
 Emoluments selon le temps consacré
 Prestations
 
-Art. 139) Les prestations selon le temps consacré sont facturées aux prix
+10)
+
+Art. 13
+Les prestations selon le temps consacré sont facturées aux prix
 horaire suivants (TVA non comprise):
 Fr.
 
@@ -291,8 +295,8 @@ Personnel de secrétariat ......................................................
 Aide-géomètre ..................................................................................
 85. –
 
-8)
 9)
+10)
 
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
@@ -302,15 +306,12 @@ Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 
 215.421.1
 CHAPITRE 4
 Emoluments de diffusion des plans
-10)
-mensuration officielle et du SITN
+mensuration officielle et du SITN11)
 Extraits
 a) Plans du
 registre foncier
 et plan
 d'ensemble
-
-11)
 
 et
 
@@ -320,10 +321,7 @@ de
 
 la
 
-1
-
-Art. 14
-Les émoluments suivants sont dus pour la fourniture de copies de
+Art. 1412) 1Les émoluments suivants sont dus pour la fourniture de copies de
 plans du registre foncier et du plan d’ensemble (TVA non comprise):
 A4
 
@@ -367,20 +365,19 @@ perçu pour tous travaux spéciaux (ex: scannage de documents, plan spécial).
 
 Pour les collectivités publiques, une réduction de 50% est accordée sur
 chacun des émoluments.
-Art. 1512) Abrogé.
-
+Art. 1513) Abrogé.
 b) Protocoles des
 points fixes
 planimétriques
 et altimétriques
 
-Art. 1613) Les protocoles des points fixes planimétriques et altimétriques sont
+Art. 1614) Les protocoles des points fixes planimétriques et altimétriques sont
 facturés 5 francs par unité (TVA non comprise).
 
 c) Documents
 techniques
 
-Art. 1714) Les documents techniques de la mensuration officielle sont facturés
+Art. 1715) Les documents techniques de la mensuration officielle sont facturés
 (TVA non comprise):
 Fr.
 
@@ -390,31 +387,36 @@ Par reprographie A4 ............................................................
 Par reprographie A3 .......................................................................
 Par reprographie plan entier ..........................................................
 
-10)
-
 1.–
 2.–
 3.–
 4.–
 10.–
 
+d) Données du
+SITN
+
+11)
+
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
-12)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
 13)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
 14)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
-11)
+15)
+Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
+12)
 
 4
 
 215.421.1
-d) Données du
-SITN
+16)
 
-Art. 17a15) 1Les émoluments suivants sont dus pour la fourniture de plans
+1
+
+Art. 17a
+Les émoluments suivants sont dus pour la fourniture de plans
 issus des données du SITN (TVA non comprise):
 
 25.—
@@ -451,10 +453,10 @@ Le travail de préparation des plans est facturé selon le temps consacré, déf
 
 CHAPITRE 5
 Emoluments de diffusion des données
-mensuration officielle et du SITN16)
+mensuration officielle et du SITN17)
 Généralités
 
-Art. 1817)
+Art. 1818)
 
 numériques
 
@@ -478,7 +480,6 @@ traitement de la demande d'autorisation.
 Les émoluments de diffusion des données numériques, première livraison et
 mise à jour, sont indépendants du type de système informatique et du format
 d’échange de données.
-
 3
 
 Ils correspondent à l’indice d’application 100 (base de prix 1993, indice TH23
@@ -491,25 +492,20 @@ diffusion
 a) première
 livraison
 
-18)
-
-1
-
-Art. 19
-Les émoluments de diffusion de l’ensemble des couches
+Art. 1919) 1Les émoluments de diffusion de l’ensemble des couches
 vectorisées de la mensuration officielle provenant aussi bien de nouvelle
 mensuration, de renouvellement ou de digitalisation qualifiée sont les suivants
 sous réserve des alinéas 2 et 3:
 
-15)
+16)
 
 Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-17)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
 18)
+Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
+19)
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-16)
+17)
 
 5
 
@@ -619,7 +615,6 @@ Total par ha
 Pour la numérisation préalable, la participation de la commune aux frais
 d’investissement selon l’article 66 LCMO est de 50% des frais d’acquisition
 après déduction des subventions fédérales.
-
 3
 
 Pour les nouvelles mensurations et les renouvellements, la commune ne
@@ -627,7 +622,7 @@ s’acquitte pas de l’émolument de diffusion pour la livraison initiale du pr
 utilisateur permanent de la commune car elle a subventionné lesdits travaux.
 b) Mise à jour
 
-Art. 2019) Les émoluments annuels de mise à jour des données pour les
+Art. 2020) Les émoluments annuels de mise à jour des données pour les
 utilisateurs permanents correspondent à la part des frais de fonctionnement
 informatique et d’entretien de l’oeuvre cadastrale, respectivement à 5 francs,
 0 fr. 10 et 0 fr. 10 par hectare selon les types de zones (TVA non comprise).
@@ -636,13 +631,18 @@ Division par
 couches
 d'information
 
-Art. 2120) 1Les données
+Art. 21
+Les données
 d’information suivantes:
 
-19)
+21)
+
 20)
+21)
 
 6
+
+1
 
 peuvent
 
@@ -663,8 +663,6 @@ couches
 Code
 
 Couches d’information
-
-Coûts
 
 PBA
 
@@ -687,20 +685,19 @@ ALT
 
 Altimétrie ........................................................................................«0%
 
+Coûts
+
 2
 
 La couche "Points fixes" est obligatoire et représente une contribution de
 base.
-21)
-
 Emolument de
 diffusion du plan
 d'ensemble sous
 forme d'image
 numérique
 
-Art. 22
-L'émolument de diffusion pour les données informatiques du plan
+Art. 2222) L'émolument de diffusion pour les données informatiques du plan
 d’ensemble sous forme pixel est de 40 francs par plan.
 
 Emoluments de
@@ -709,7 +706,7 @@ données
 numériques du
 SITN
 
-Art. 22a22) 1Les émoluments de diffusion des données numériques du SITN
+Art. 22a23) 1Les émoluments de diffusion des données numériques du SITN
 sont les suivants:
 a) Données du modèle numérique de terrain (MNT), du modèle numérique de
 surface (MNS) et de produits dérivés:
@@ -722,8 +719,9 @@ Frs 100.- par km2
 2
 
 Grille altimétrique MNT ou MNS .............. 40.–/km
-Grilles altimétriques MNT et MNS............ 60.–/km2
-Ombrage MNT ou MNS ........................... 20.–/km2
+Grilles altimétriques MNT et MNS ............ 60.–/km2
+2
+Ombrage MNT ou MNS ........................... 20.–/km
 Ombrages MNT et MNS .......................... 30.–/km2
 Courbes de niveau................................... 40.–/km2
 Autre équidistance sur demande.
@@ -733,13 +731,15 @@ Autre équidistance sur demande.
 
 20.–/km
 30.–/km2
-10.–/km2
+2
+10.–/km
 15.–/km2
 20.–/km2
 
 10.–/km2
 15.–/km2
-5.–/km2
+2
+5.–/km
 7.5/km2
 10.–/km2
 
@@ -752,15 +752,13 @@ Autre résolution sur demande.
 2
 
 20.–/km
-2
-10.–/km
+10.–/km2
 
 2
 
 Sauf disposition contraire établie par le service gestionnaire, toutes autres
 données du SITN sont diffusées en facturant uniquement les frais de mise à
 disposition selon l'article 23.
-
 3
 
 Les prix se comprennent pour une utilisation simple sur un poste de travail,
@@ -768,13 +766,15 @@ d’une durée illimitée et sans mise à jour des données. Pour une licence
 d’entreprise (utilisation sur 2 postes ou plus), le prix des données est multiplié
 par un facteur deux. Pour une licence commerciale, le prix des données est
 multiplié par le facteur cinq.
-
 4
 
 La diffusion des données dans le cadre de mandats cantonaux est gratuite.
 
-21)
+Frais de mise à
+disposition
+
 22)
+23)
 
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
 Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
@@ -782,10 +782,10 @@ Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
 7
 
 215.421.1
-Frais de mise à
-disposition
+24)
 
-Art. 2323) Les frais de mise à disposition sont facturés selon le temps
+Art. 23
+Les frais de mise à disposition sont facturés selon le temps
 consacré et pour les fournitures, selon les frais effectifs. Un montant minimum
 de 50 francs sera perçu.
 
@@ -794,8 +794,7 @@ Dispositions finales
 Abrogation
 
 Art. 24 L’arrêté fixant les émoluments des travaux exécutés par le service
-24)
-des mensurations cadastrales, du 12 décembre 1975 , est abrogé.
+des mensurations cadastrales, du 12 décembre 197525), est abrogé.
 
 Entrée en vigueur
 
@@ -803,17 +802,15 @@ Art. 25
 
 1
 
-er
-
-Le présent arrêté entrera en vigueur le 1 janvier 1996.
+Le présent arrêté entrera en vigueur le 1er janvier 1996.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-23)
 24)
+25)
 
 8
 
@@ -825,11 +822,9 @@ RLN VI 306
 ANNEXE
 
 Tableau des émoluments perçus pour la mise à jour par le
-25)
-service
+service26)
 Prix unitaire
 (TVA non comprise)
-
 Unité
 
 Mensura-tion
@@ -1061,7 +1056,7 @@ MANDAT
 
 1.1
 
-25)
+26)
 
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
 
@@ -1337,11 +1332,6 @@ PT
 10
 
 215.421.1
-4.33
-4.34
-4.35
-4.36
-
 Calcul lié à conditions géométriques
 Ajustage pour digitalisation
 Dét. de coordonnées par digitalisation
@@ -1420,6 +1410,10 @@ HEURE
 
 32.00
 
+4.33
+4.34
+4.35
+4.36
 4.37
 4.38
 
