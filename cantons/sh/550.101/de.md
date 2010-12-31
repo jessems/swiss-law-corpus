@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "550.101"
 title: "Brandschutzverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/73764/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/73766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14599"
 format: "pdf"
 ---
@@ -20,25 +20,26 @@ und das öffentliche Baurecht im Kanton Schaffhausen (Baugesetz)
 1)
 vom 1. Dezember 1997 und Art. 42 des Gesetzes über den
 Brandschutz und die Feuerwehr (Brandschutzgesetz; BSG) vom 8.
-Dezember 2003 2) ,
+2)
+Dezember 2003 ,
 verordnet:
 
 A.
+§ 1
 
 Allgemeine Bestimmungen
+11)
 
-§ 1 11)
-1
+1 Die Kantonale Feuerpolizei sorgt für
 Kantonale
-Die Kantonale Feuerpolizei sorgt für
-Feuerpolizei 11)
+11)
+Feuerpolizei
 a) einen ausreichenden und wirksamen baulichen, technischen
 und betrieblichen Brandschutz;
 b) die einheitliche Durchführung des vorbeugenden Brandschutzes;
 c) die Sicherstellung der Leistungsfähigkeit im Feuerwehrwesen
 und der Löschwasserversorgung.
-2
-Sie erfüllt ihre Aufgaben durch
+2 Sie erfüllt ihre Aufgaben durch
 a) den Erlass von Anordnungen und Weisungen sowie von ergänzenden technischen und organisatorischen Vorschriften;
 b) die Kontrolle von Anlagen und Gebäuden in ihrem Zuständigkeitsbereich;
 c) die Überwachung des Vollzuges der gesetzlichen Grundlagen,
@@ -59,20 +60,10 @@ Brandschutzverordnung
 e) die Durchführung von Einführungs- und Weiterbildungskursen
 für Personen, die in den Gemeinden Aufgaben im Brandschutz
 erfüllen.
-3
-Zur Sicherstellung der einheitlichen Durchführung des Feuerwehrwesens unterhält die Feuerpolizei das Feuerwehrinspektorat.
-
+3 Zur Sicherstellung der einheitlichen Durchführung des Feuerwehrwesens unterhält die Feuerpolizei das Feuerwehrinspektorat.
+§ 2
 Gemeinden 11)
 
-Betriebe
-
-Richtlinien von
-Fachinstanzen 11)
-
-2
-
-§ 2 11)
-1
 Die Gemeinden
 a) erlassen die feuerpolizeilichen Anordnungen im Rahmen ihrer
 Zuständigkeit;
@@ -80,28 +71,40 @@ b) überwachen den Vollzug ihrer Anordnungen und der Brandschutzvorschriften in 
 c) regeln das Feuerwehrwesen und stellen eine Feuerwehr bereit,
 welche in der Lage ist, den Leistungsauftrag zu erfüllen;
 d) stellen die Löschwasserversorgung in ihrem Gebiet sicher.
-2
-Die Gemeinden setzen für Kontroll-, Aufsichts- oder Beratungsfunktionen im Brandschutz Personen ein, die aufgrund spezieller
+2 Die Gemeinden setzen für Kontroll-, Aufsichts- oder Beratungsfunktionen im Brandschutz Personen ein, die aufgrund spezieller
 Kenntnisse oder einschlägiger Berufserfahrung in der Lage sind,
 die Aufgaben fachgerecht zu erfüllen. Sie sorgen für die sorgfältige
 Einführung der Funktionäre in ihre Aufgaben und stellen ihre Weiterbildung sicher.
-3
-Die Gemeinde teilt der kantonalen Feuerpolizei die Übertragung
+3 Die Gemeinde teilt der kantonalen Feuerpolizei die Übertragung
 von Aufgaben gemäss Art. 36 BSG mit.
-§ 2a 12)
+1
+
+§ 2a
+Betriebe
+
+2
+
+12)
+
 Wer verpflichtet oder ermächtigt ist, eine Betriebsfeuerwehr zu bilden, trifft die erforderlichen Anordnungen und stellt eine Feuerwehr
 bereit, die in der Lage ist, den Leistungsauftrag zu erfüllen.
-§ 3 11)
-1
-Die im Anhang bezeichneten Richtlinien von Fachinstanzen sind
+§ 3
+
+Richtlinien von
+Fach11)
+instanzen
+
+11)
+
+11)
+
+1 Die im Anhang bezeichneten Richtlinien von Fachinstanzen sind
 verbindlich.
-2
-Die Planung und der Ausbau der Löschwasserversorgung richten
+2 Die Planung und der Ausbau der Löschwasserversorgung richten
 sich grundsätzlich nach dem aktuellen Stand der Technik. Der Leitfaden für die Versorgung mit Löschwasser des Schweizerischen
 Feuerwehrverbandes sowie die Richtlinien des Schweizerischen
 Vereins des Gas- und Wasserfaches (SVGW) bilden die technischen Grundlagen.
-3
-Das zuständige Departement kann ergänzende technische Weisungen erlassen.
+3 Das zuständige Departement kann ergänzende technische Weisungen erlassen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -118,8 +121,7 @@ Brandschutzanordnungen
 550.101
 
 § 4
-1
-Die zuständige Behörde entscheidet in Anwendung von Art. 6 BrandschutzBSG sowie § 1 und 2 BSV über die Brandschutzanforderungen, massnahmen
+1 Die zuständige Behörde entscheidet in Anwendung von Art. 6 BrandschutzBSG sowie § 1 und 2 BSV über die Brandschutzanforderungen, massnahmen
 welche sich insbesondere nach folgenden Kriterien bestimmen:
 a) Nutzung und Bauart des Gebäudes oder Anlage, die Lage und
 die Nachbarschaftsgefährdung;
@@ -128,27 +130,24 @@ c) Personenbelegung; erforderliche Flucht- und Rettungswege;
 d) Brandbelastung, Brennbarkeit der Materialien, toxische und korrosive Eigenschaften von Brandgasen sowie der Verqualmungsgefahr;
 e) Aktivierungsgefahren;
 f) Brandbekämpfungsmöglichkeit durch die Feuerwehr.
-2
-Die Kantonale Feuerpolizei entscheidet darüber, ob durch andere
+2 Die Kantonale Feuerpolizei entscheidet darüber, ob durch andere
 als vorgeschriebene Massnahmen das Schutzziel erreicht wird.
 Wer geltend macht, dass die Anforderungen an den Brandschutz
 durch andere als vorgeschriebene Massnahmen erreicht werden,
 hat dies mit einem entsprechenden Brandschutzkonzept nachzuweisen.
-3
-Zur Überprüfung und Festlegung der Einbaubestimmungen zieht
+3 Zur Überprüfung und Festlegung der Einbaubestimmungen zieht
 die Gemeinde die Kantonale Feuerpolizei bei, bevor sie den Einbau
-technischer Brandschutzanlagen (Brandmelde-, Sprinkler-, Entrauchungsanlagen usw.) verfügt. 12)
+technischer Brandschutzanlagen (Brandmelde-, Sprinkler-, Entrau12)
+chungsanlagen usw.) verfügt.
+
 § 5
-Die Erstellung, der Ersatz oder die Änderung von wärmetechni- Wärmetechnische
+1 Die Erstellung, der Ersatz oder die Änderung von wärmetechni- Wärmetechnische
 schen Anlagen ist bewilligungs- und meldepflichtig.
 Anlagen
-2
-Das Gesuch ist an die Gemeinde zu richten. Diese leitet Gesuche, die in den Zuständigkeitsbereich des Kantons fallen, an das
+2 Das Gesuch ist an die Gemeinde zu richten. Diese leitet Gesuche, die in den Zuständigkeitsbereich des Kantons fallen, an das
 Bauinspektorat weiter.
-3
-Der Gesuchsteller hat Angaben zu geben insbesondere über
+3 Der Gesuchsteller hat Angaben zu geben insbesondere über
 Stand- und Aufstellungsort, Installationsart und -typ, Brennstoff sowie Leistung der Anlage.
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -162,52 +161,54 @@ Brandschutzverordnung
 
 II.
 
+Brandschutzkontrollen
+
+§ 6
 Registerführung
 
+1
+Die Brandschutzbehörden führen ein Register über die kontrollpflichtigen Gebäude, Anlagen und Einrichtungen sowie die von ihnen ab In-Kraft-Treten des Gesetzes durchgeführten Brandschutzkontrollen.
+2 Die Kantonale Feuerpolizei erlässt Weisungen über Aufbau und
+Inhalt dieser Register und überprüft die Register der Gemeinden
+periodisch.
+
+§ 7
 Technische
 Brandschutzeinrichtungen
-und Kleintankanlagen 11)
+und Kleintank11)
+anlagen
 
+11)
+
+1 Die Kantonale Feuerpolizei veranlasst die Abnahme und die periodische Kontrolle technischer Brandschutzanlagen. Sie kann die
+Kontrollen zertifizierten Kontroll- und Prüfinstitutionen übertragen.
+2 Die Gemeinde nimmt neu erstellte, nicht revisionspflichtige Kleintankanlagen in Wohnbauten ab.
+
+§ 8
 Gebäude
 
 11)
 
-Mängelbehebung
-
-4
-
-Brandschutzkontrollen
-
-§ 6
-1
-Die Brandschutzbehörden führen ein Register über die kontrollpflichtigen Gebäude, Anlagen und Einrichtungen sowie die von ihnen ab In-Kraft-Treten des Gesetzes durchgeführten Brandschutzkontrollen.
-2
-Die Kantonale Feuerpolizei erlässt Weisungen über Aufbau und
-Inhalt dieser Register und überprüft die Register der Gemeinden
-periodisch.
-§ 7 11)
-1
-Die Kantonale Feuerpolizei veranlasst die Abnahme und die periodische Kontrolle technischer Brandschutzanlagen. Sie kann die
-Kontrollen zertifizierten Kontroll- und Prüfinstitutionen übertragen.
-2
-Die Gemeinde nimmt neu erstellte, nicht revisionspflichtige Kleintankanlagen in Wohnbauten ab.
-§ 8
 1
 Periodische Kontrollen erfolgen in den vom Baudepartement bewilligten Gebäuden. Bei gemischt genutzten Gebäuden unterliegt
 nur der Teil mit gewerblicher, landwirtschaftlicher oder industrieller
 Nutzung der periodischen Kontrolle. Bei Gebäuden von über 22 m
 Höhe werden die periodischen Kontrollen durch die Kantonale
-Feuerpolizei vorgenommen. 11)
-2
-Das zuständige Departement erlässt Weisungen über Art und
+11)
+Feuerpolizei vorgenommen.
+2 Das zuständige Departement erlässt Weisungen über Art und
 Umfang der periodischen Kontrollen.
 3
 Informationen über Brandschutzmängel in einem Gebäude sind
 an die zuständige Behörde weiterzuleiten, welche unverzüglich die
 erforderlichen Massnahmen einleitet.
+
 § 9
-1
-Ergibt die feuerpolizeiliche Kontrolle, dass eine unmittelbare Gefahr für Personen besteht, ist der Eigentümer, Veranstalter oder
+Mängelbehebung
+
+4
+
+1 Ergibt die feuerpolizeiliche Kontrolle, dass eine unmittelbare Gefahr für Personen besteht, ist der Eigentümer, Veranstalter oder
 Betreiber durch die zuständige Behörde aufzufordern, die Mängel
 sofort zu beheben, oder es ist ihm die Benützung der Anlage oder
 Einrichtung zu verbieten.
@@ -222,8 +223,7 @@ Brandschutzverordnung
 
 550.101
 
-3
-Sind die Mängel nach Ablauf der Frist nicht behoben, verfügt die
+3 Sind die Mängel nach Ablauf der Frist nicht behoben, verfügt die
 zuständige Behörde in der Regel eine Nachfrist. Verstreicht auch
 diese unbenutzt, so verfügt die zuständige Behörde die Mängelbehebung oder Nutzungseinschränkung an Gebäude und Anlagen
 auf Kosten des Eigentümers unter Bussen- und Kostenfolge.
@@ -233,15 +233,13 @@ III.
 Blitzschutz
 
 § 10
-1
-Die Kantonale Feuerpolizei ist Abnahme- und Prüfstelle für Blitz- Kontrollen
+1 Die Kantonale Feuerpolizei ist Abnahme- und Prüfstelle für Blitz- Kontrollen
 schutzanlagen. Die Abnahmen werden durch Blitzschutzexperten
 durchgeführt. Diese werden von der Kantonalen Feuerpolizei bestimmt.
-2
-Die Kantonale Feuerpolizei organisiert die periodischen Kontrollen
+2 Die Kantonale Feuerpolizei organisiert die periodischen Kontrollen
 der Blitzschutzanlagen innerhalb der vorgeschriebenen Intervalle.
-3
-Das Verfahren zur Mängelbehebung erfolgt nach § 9 dieser Verordnung.
+3 Das Verfahren zur Mängelbehebung erfolgt nach § 9 dieser Verordnung.
+
 § 11
 Der Eigentümer oder sein Vertreter hat der Kantonalen Feuerpoli- Meldepflicht
 zei jeden Blitzschlag zu melden, der das Bauwerk oder die Einrichtung getroffen hat. Die Meldepflicht besteht auch dann, wenn der
@@ -256,13 +254,12 @@ I.
 Organisation
 
 § 12
-1
-Die Aufsicht über die Feuerwehren obliegt dem Feuerwehrinspek- Aufsicht und
+1 Die Aufsicht über die Feuerwehren obliegt dem Feuerwehrinspek- Aufsicht und
 torat. Es erlässt Weisungen insbesondere über die Einsatzbereit- Zusammenarbeit
 schaft, die Alarmierung, die Organisation, Führung, Ausrüstung,
-Ausbildung und Administration der Feuerwehren. Der Feuerwehrinspektor wird für die Erfüllung seiner Aufgaben durch einen Stellvertreter sowie durch Feuerwehrinstruktoren und durch die Partnerorganisationen des Bevölkerungsschutzes unterstützt. 11)
-2
-Das Feuerwehrinspektorat ist kantonale Ausbildungsinstanz und
+Ausbildung und Administration der Feuerwehren. Der Feuerwehrinspektor wird für die Erfüllung seiner Aufgaben durch einen Stellvertreter sowie durch Feuerwehrinstruktoren und durch die Partneror11)
+ganisationen des Bevölkerungsschutzes unterstützt.
+2 Das Feuerwehrinspektorat ist kantonale Ausbildungsinstanz und
 kantonale Fachstelle für die Bereiche Feuerwehralarmierung, Feuerwehrtechnik, Löschwasserversorgung, Konzeption und Einsatz.
 
 Schaffhauser Rechtsbuch 1997
@@ -275,44 +272,34 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
-3
-Das Feuerwehrinspektorat koordiniert die Zusammenarbeit zwischen den Feuerwehren, den Feuerwehrinstanzen der Nachbarkantone und den Partnerorganisationen des Bevölkerungsschutzes
+3 Das Feuerwehrinspektorat koordiniert die Zusammenarbeit zwischen den Feuerwehren, den Feuerwehrinstanzen der Nachbarkantone und den Partnerorganisationen des Bevölkerungsschutzes
 im Sinne des Gesetzes über Organisation und Schutzmassnahmen
 bei ausserordentlichen Ereignissen (Katastrophen- und Nothilfege11)
 setz) vom 26. Juni 1995.
-4
-Das Feuerwehrinspektorat unterstützt die Aktivitäten des kantonalen Feuerwehrverbandes.
+4 Das Feuerwehrinspektorat unterstützt die Aktivitäten des kantonalen Feuerwehrverbandes.
 
-11)
-
+§ 13
 Orts- und
 Verbandsfeuerwehren
 
-§ 13
-1
-Die Organisation und die Mittel zur Sicherstellung einer ausreichenden Einsatzbereitschaft und zur Erfüllung des Leistungsauftrages werden vom Feuerwehrinspektorat festgelegt und richten
+1 Die Organisation und die Mittel zur Sicherstellung einer ausreichenden Einsatzbereitschaft und zur Erfüllung des Leistungsauftrages werden vom Feuerwehrinspektorat festgelegt und richten
 sich nach den Risiken und Gefahren, der Grösse und Besiedelung
 der Gemeinde sowie der zeitlichen Verfügbarkeit der Einsatzkräfte.
-2
-Die Feuerwehren gliedern sich in Stabs- und Einsatzformationen.
+2 Die Feuerwehren gliedern sich in Stabs- und Einsatzformationen.
 Verbände und grössere Gemeinden bilden mehrere Einsatzformationen, wenn vom zentralen Einsatzort der Feuerwehr aus der Leistungsauftrag nicht erfüllt werden kann.
 3
 Die Einsatzformationen müssen in der Lage sein, im Einsatzgebiet den Ersteinsatz sicherzustellen.
-11)
 
+§ 14
 Stützpunktfeuerwehren
-
-Aufgaben und
-Organisation
-der Stützpunktfeuerwehren 11)
 
 6
 
-§ 14
+11)
+
 1
 Die Feuerwehr der Stadt Schaffhausen ist kantonale Stützpunktfeuerwehr.
-2
-Regionale Stützpunktfeuerwehren sind
+2 Regionale Stützpunktfeuerwehren sind
 a) Schaffhausen für Bargen, Dörflingen und Merishausen;
 b) Neuhausen am Rheinfall für Beggingen, Beringen, Buchberg,
 Gächlingen, Guntmadingen, Hallau, Löhningen, Neunkirch,
@@ -320,49 +307,55 @@ Oberhallau, Rüdlingen, Schleitheim, Siblingen, Trasadingen
 und Wilchingen.
 c) Stein am Rhein für Buch, Hemishofen und Ramsen;
 d) Thayngen für Büttenhardt, Lohn und Stetten.
-§ 15 11)
-1
-Die kantonale Stützpunktfeuerwehr betreibt eine Chemiewehr und
+
+§ 15
+Aufgaben und
+Organisation
+der Stützpunkt11)
+feuerwehren
+
+11)
+
+11)
+
+1 Die kantonale Stützpunktfeuerwehr betreibt eine Chemiewehr und
 das kantonale Atemschutzzentrum, stellt die Schadenwehr für die
 Nationalstrasse sicher und unterstützt die Feuerwehren im Kanton
 mit den notwendigen Einsatzmitteln. Die Organisation und die Mittel zur Sicherstellung einer ausreichenden Einsatzbereitschaft und
-zur Erfüllung der Leistungsaufträge werden vom Feuerwehrinspektorat festgelegt. Für die kantonalen Hilfeleistungen werden die MitSchaffhauser Rechtsbuch 1997
+zur Erfüllung der Leistungsaufträge werden vom Feuerwehrinspektorat festgelegt. Für die kantonalen Hilfeleistungen werden die Mit-
+
+Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
 550.101
 
 tel durch das Feuerwehrinspektorat gemäss den zusätzlichen Aufgaben festgelegt.
-2
-Die regionalen Stützpunktfeuerwehren unterstützen die Feuerwehren in ihrem Einsatzgebiet mit den notwendigen Einsatzmitteln.
-3
-Die Stützpunktfeuerwehren gliedern sich so, dass sie den Leistungsauftrag in ihrer Gemeinde oder in ihrem Verbandsgebiet erfüllen können, auch wenn die Formation für die regionalen Hilfeleistungen ausserhalb der Gemeinde im Einsatz steht. Die Organisation und die Mittel zur Sicherstellung einer ausreichenden Einsatzbereitschaft und zur Erfüllung der Leistungsaufträge werden vom
+2 Die regionalen Stützpunktfeuerwehren unterstützen die Feuerwehren in ihrem Einsatzgebiet mit den notwendigen Einsatzmitteln.
+3 Die Stützpunktfeuerwehren gliedern sich so, dass sie den Leistungsauftrag in ihrer Gemeinde oder in ihrem Verbandsgebiet erfüllen können, auch wenn die Formation für die regionalen Hilfeleistungen ausserhalb der Gemeinde im Einsatz steht. Die Organisation und die Mittel zur Sicherstellung einer ausreichenden Einsatzbereitschaft und zur Erfüllung der Leistungsaufträge werden vom
 Feuerwehrinspektorat festgelegt, die Mittel für die regionalen Hilfeleistungen aufgrund der zusätzlichen Aufgaben.
-4
-Die Stützpunktfeuerwehren leisten nach Bedarf auch ausserhalb
+4 Die Stützpunktfeuerwehren leisten nach Bedarf auch ausserhalb
 ihres Einsatzgebietes Hilfe.
 § 16
-1
-Die Organisation und die Mittel zur Sicherstellung einer ausrei- Betriebschenden Einsatzbereitschaft und zur Erfüllung des Leistungsauf- feuerwehren
+1 Die Organisation und die Mittel zur Sicherstellung einer ausrei- Betriebschenden Einsatzbereitschaft und zur Erfüllung des Leistungsauf- feuerwehren
 trages werden vom Feuerwehrinspektorat festgelegt und richten
-sich nach den betrieblichen Verhältnissen. 11)
+11)
+sich nach den betrieblichen Verhältnissen.
+13)
 2
-… 13)
-3
-Die Betriebsfeuerwehr wird aus den zum Feuerwehrdienst geeigneten Betriebsangehörigen rekrutiert. In erster Linie sind diejenigen
+…
+3 Die Betriebsfeuerwehr wird aus den zum Feuerwehrdienst geeigneten Betriebsangehörigen rekrutiert. In erster Linie sind diejenigen
 Personen einzuteilen, die in der näheren Umgebung des Betriebes
 Wohnsitz haben. In Ausnahmefällen können auch Betriebsangehörige aus umliegenden Gemeinden eingeteilt werden. Deren Einteilung erfolgt im Einvernehmen mit den zuständigen Feuerwehrbehörden ihrer Wohngemeinde.
-4
-Während der Normalarbeitszeit leistet die Betriebsfeuerwehr in ihrem Zuständigkeitsbereich den Ersteinsatz.
+4 Während der Normalarbeitszeit leistet die Betriebsfeuerwehr in ihrem Zuständigkeitsbereich den Ersteinsatz.
+
 § 17
-1
-Die Alarmierung der Feuerwehren erfolgt über die Einsatzzentrale Alarmierung
+1 Die Alarmierung der Feuerwehren erfolgt über die Einsatzzentrale Alarmierung
 der Schaffhauser Polizei.
-2
-Das Feuerwehrinspektorat erstellt ein Alarmierungskonzept für die
-Feuerwehren. 11)
-3
-Die Kosten für die Beschaffung und den Unterhalt der Alarmzentrale werden dem Brandschutzfonds belastet. Die Schaffhauser Polizei stellt das Personal für den Betrieb der Alarmzentrale ohne
+2 Das Feuerwehrinspektorat erstellt ein Alarmierungskonzept für die
+11)
+Feuerwehren.
+3 Die Kosten für die Beschaffung und den Unterhalt der Alarmzentrale werden dem Brandschutzfonds belastet. Die Schaffhauser Polizei stellt das Personal für den Betrieb der Alarmzentrale ohne
 Kostenverrechnung zur Verfügung. Diese Leistung wird mit dem
 Anschluss der Mitarbeitenden der Schaffhauser Polizei an die Alarmzentrale ohne Kostenverrechnung ausgeglichen.
 
@@ -376,21 +369,13 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
-4
-Die Kantonale Feuerpolizei kann anderen Organisationen gegen
+4 Die Kantonale Feuerpolizei kann anderen Organisationen gegen
 Verrechnung Alarmierungskomponenten der kantonalen Feuerwehralarmierungseinrichtungen zur Verfügung stellen.
 
+§ 18
 Feuerwehrpflicht und
 Ersatzabgabe
 
-Beförderungen
-und
-Dienstgrade
-
-8
-
-§ 18
-1
 Die Dienstleistung in einer anderen Feuerwehr als in jener der
 Wohnsitzgemeinde, beispielsweise in einer Betriebsfeuerwehr oder
 einer Stützpunktfeuerwehr, gilt als Erfüllung der Feuerwehrpflicht
@@ -398,24 +383,30 @@ im Sinne von Art. 26 BSG. In diesem Fall darf die Wohnsitzgemeinde keine Ersatza
 sind, werden bei einem Wohnortwechsel in der neuen Gemeinde
 7)
 angerechnet.
-2
-Die Gemeinden erlassen Bestimmungen über die Befreiung von
+2 Die Gemeinden erlassen Bestimmungen über die Befreiung von
 der Feuerwehrpflicht und über die Höhe der Ersatzabgabe.
-3
-Die Ersatzabgabe ist zweckgebunden und ausschliesslich für das
+3 Die Ersatzabgabe ist zweckgebunden und ausschliesslich für das
 Feuerwehrwesen zu verwenden. Die Ersatzabgabe wird von der
 Wohnsitz- oder Aufenthaltsgemeinde erhoben, welche das Besteuerungsrecht besitzt. Bei unterjähriger Steuerpflicht wird die Abgabe
 nach der Dauer der Steuerpflicht erhoben.
+1
+
 § 19
+Beförderungen
+und
+Dienstgrade
+
+8
+
 1
 Für eine Beförderung sind Eignung, Erfahrung und entsprechende
 Ausbildung erforderlich. Beförderungen können erst vorgenommen
 werden, wenn die Ausbildung, die für die neue Funktion notwendig
 ist, abgeschlossen ist.
-2
-Jede Funktion muss in der Regel mindestens zwei Jahre lang bekleidet werden.
+2 Jede Funktion muss in der Regel mindestens zwei Jahre lang bekleidet werden.
+11)
 3
-Den Funktionen sind folgende Dienstgrade zugeordnet: 11)
+Den Funktionen sind folgende Dienstgrade zugeordnet:
 Funktion
 Dienstgrad
 a) Gruppenführer, Chef oder Stellvertreter
@@ -455,18 +446,16 @@ Oberst
 Einsatz und Leistungsaufträge
 
 § 20
-1
+1 … 13)
 Allgemeines
-… 13)
-2
-Die zuständige Feuerwehr leistet auf dem Schadenplatz die notwendige Hilfe gemäss ihrem Leistungsauftrag. Sie verhindert eine
+2 Die zuständige Feuerwehr leistet auf dem Schadenplatz die notwendige Hilfe gemäss ihrem Leistungsauftrag. Sie verhindert eine
 weitere Ausdehnung des Schadens und sorgt für die Gefahrenbeseitigung, soweit dies für die öffentliche Sicherheit erforderlich ist.
-3
-Die Feuerwehr trägt dem Interesse der Ursachenermittlung Rechnung und beachtet die entsprechenden Weisungen von Polizei und
+3 Die Feuerwehr trägt dem Interesse der Ursachenermittlung Rechnung und beachtet die entsprechenden Weisungen von Polizei und
 Untersuchungsbehörden.
+§ 21
+
 11)
 
-§ 21
 Zur Rettung von Personen und zur Brandbekämpfung trifft das Leistungsdes
 Ersteinsatzelement der Feuerwehr in der Regel mit acht Angehöri- auftrag
 Ersteinsatzgen, dem notwendigen Kader und der erforderlichen Ausrüstung elementes 11)
@@ -475,7 +464,10 @@ aufgebotenen Feuerwehreinsatzkräften an der Einsatzstelle ein:
 a) 10 Minuten in überwiegend dicht besiedelten Gebieten;
 b) 15 Minuten in überwiegend dünn besiedelten Gebieten;
 c) 20 Minuten in abgelegenen Gebieten.
-§ 22 11)
+§ 22
+
+11)
+
 1
 Zur Unterstützung der Ersteinsatzelemente trifft die aufgebotene LeistungsFormation der Stützpunktfeuerwehr in der Regel mit zehn Angehö- auftrag
 Stützpunktrigen, dem notwendigen Kader und der erforderlichen Ausrüstung feuerwehr 11)
@@ -500,48 +492,47 @@ Schaffhauser Rechtsbuch 1997
 Brandschutzverordnung
 
 Eingang der Alarmierung bei den aufgebotenen Feuerwehreinsatzkräften an der Einsatzstelle ein.
+§ 23
+Leistungsauftrag
+Betriebs11)
+feuerwehr
+
 11)
 
-Leistungsauftrag
-Betriebsfeuerwehr 11)
+1 Zur Rettung von Personen und zur Brandbekämpfung trifft das
+Ersteinsatzelement der Feuerwehr in der Regel mit acht Angehörigen, dem notwendigen Kader und der erforderlichen Ausrüstung
+innerhalb von zehn Minuten nach Eingang der Alarmierung bei den
+aufgebotenen betrieblichen Feuerwehreinsatzkräften an der
+Einsatzstelle im Betrieb ein.
+2 Kann diese Vorgabe ausserhalb der Normalarbeitszeit nicht erfüllt
+werden, muss der Ersteinsatz mit der zuständigen Orts- oder Verbandsfeuerwehr vereinbart und zu ihrer Unterstützung der erforderliche betriebsinterne technische Ereignisdienst bereitgestellt werden.
 
+§ 24
 Zusätzliche
 Aufgebote
+
+Wenn eine erfolgreiche Schadenbekämpfung durch die zuständige
+Feuerwehr nicht gewährleistet werden kann, ist in erster Linie die
+zuständige Stützpunktfeuerwehr, in zweiter Linie die Nachbarfeuerwehr aufzubieten.
+§ 25
 
 Führung im
 Einsatz
 
 10
 
-§ 23
-1
-Zur Rettung von Personen und zur Brandbekämpfung trifft das
-Ersteinsatzelement der Feuerwehr in der Regel mit acht Angehörigen, dem notwendigen Kader und der erforderlichen Ausrüstung
-innerhalb von zehn Minuten nach Eingang der Alarmierung bei den
-aufgebotenen betrieblichen Feuerwehreinsatzkräften an der
-Einsatzstelle im Betrieb ein.
-2
-Kann diese Vorgabe ausserhalb der Normalarbeitszeit nicht erfüllt
-werden, muss der Ersteinsatz mit der zuständigen Orts- oder Verbandsfeuerwehr vereinbart und zu ihrer Unterstützung der erforderliche betriebsinterne technische Ereignisdienst bereitgestellt werden.
-§ 24
-Wenn eine erfolgreiche Schadenbekämpfung durch die zuständige
-Feuerwehr nicht gewährleistet werden kann, ist in erster Linie die
-zuständige Stützpunktfeuerwehr, in zweiter Linie die Nachbarfeuerwehr aufzubieten.
-§ 25
 1
 Der erste auf dem Schadenplatz eintreffende Offizier leitet den
 Einsatz. Beim Einsatz einer Stützpunktfeuerwehr wird eine gemeinsame Einsatzleitung gebildet. Der Einsatzleiter wird in der Regel durch den ranghöchsten Stützpunktoffizier gestellt. Die Verantwortung für den Einsatz liegt beim zuständigen Feuerwehrkommando.
-2
-Über jeden Einsatz hat der Einsatzleiter der betroffenen Gemeinde oder des betroffenen Betriebes der Schaffhauser Polizei und
+2 Über jeden Einsatz hat der Einsatzleiter der betroffenen Gemeinde oder des betroffenen Betriebes der Schaffhauser Polizei und
 dem Feuerwehrinspektorat innert zehn Tagen einen schriftlichen
 Einsatzrapport zu erstatten.
-3
-Der Feuerwehrinspektor und sein Stellvertreter können den örtlichen Einsatzleiter unterstützen. Zudem unterhält die Kantonale
+3 Der Feuerwehrinspektor und sein Stellvertreter können den örtlichen Einsatzleiter unterstützen. Zudem unterhält die Kantonale
 Feuerpolizei eine aus Fachpersonen bestehende Kerngruppe Einsatzleitung Feuerwehr, die bei Grossereignissen zur Unterstützung
 durch die örtliche Einsatzleitung aufgeboten werden kann. Die Mitglieder der Kerngruppe werden von der Kantonalen Feuerpolizei
-ernannt, ausgerüstet und entschädigt. 11)
-4
-Der Feuerwehrinspektor, sein Stellvertreter oder die Mitglieder der
+11)
+ernannt, ausgerüstet und entschädigt.
+4 Der Feuerwehrinspektor, sein Stellvertreter oder die Mitglieder der
 Kerngruppe Einsatzleitung können bei Grossereignissen mit
 
 Schaffhauser Rechtsbuch 1997
@@ -553,21 +544,20 @@ Brandschutzverordnung
 Stabsaufgaben oder an Stelle des örtlichen Einsatzleiters mit der
 11)
 Einsatzleitung betraut werden.
-5
-Der Feuerwehrinspektor oder sein Stellvertreter können notfalls
-an Stelle der örtlichen Einsatzleitung die für die Schadenbewältigung oder -begrenzung erforderlichen Unterstützungsmittel anfordern und wenn notwendig weitergehende Massnahmen veranlassen. 12)
+5 Der Feuerwehrinspektor oder sein Stellvertreter können notfalls
+an Stelle der örtlichen Einsatzleitung die für die Schadenbewältigung oder -begrenzung erforderlichen Unterstützungsmittel anfordern und wenn notwendig weitergehende Massnahmen veranlas12)
+sen.
 § 26
-1
 Jede Veränderung des Schadenplatzes, insbesondere das Nie- Aufräumung,
 und
 der- oder Einreissen von Bauteilen, ist ohne ausdrückliche Bewilli- Sicherheit
 Entsorgung
 gung der Untersuchungsorgane und der Gebäudeversicherung untersagt. Vorbehalten bleiben die notwendigen Arbeiten zur Schadenbegrenzung.
-2
-Die Auf- oder Abräumung eines Schadenplatzes durch die Feuerwehr hat soweit zu erfolgen, als dies für die Bewältigung des Ereignisses und die Beseitigung der Gefahren erforderlich ist.
+2 Die Auf- oder Abräumung eines Schadenplatzes durch die Feuerwehr hat soweit zu erfolgen, als dies für die Bewältigung des Ereignisses und die Beseitigung der Gefahren erforderlich ist.
 3
 Die Feuerwehr kann im Auftrag des Gebäudeeigentümers und im
 Einvernehmen mit den zuständigen Amtsstellen und der Gebäudeversicherung gegen Entschädigung weitere Aufräumungs- und Sicherungsarbeiten übernehmen.
+1
 
 III.
 
@@ -577,18 +567,17 @@ Ausbildung
 Für die Ausbildung der Angehörigen der Feuerwehren sind die vom Grundlagen
 Feuerwehrinspektorat verbindlich erklärten Grundlagen und Reglemente massgebend.
 § 28
-1
 Die Anzahl Übungen der Feuerwehren und des Kaders wird vom Übungsdienst
 Feuerwehrinspektorat festgelegt und richtet sich nach den zugewiesenen Aufgaben und Bedürfnissen.
-2
-Die Übungen sind auf das ganze Kalenderjahr zu verteilen. Der
+2 Die Übungen sind auf das ganze Kalenderjahr zu verteilen. Der
 Übungsplan wird anfangs Jahr durch den Kommandanten nach
 den Vorgaben des Feuerwehrinspektorates erstellt und ist diesem
 zur Genehmigung einzureichen.
 3
 Der Besuch der vorangekündigten Übungen ist für die Feuerwehrangehörigen obligatorisch.
-4
-Die Feuerwehr ist berechtigt, im Einvernehmen mit dem Eigentümer und unter möglichster Schonung des Eigentums private und
+4 Die Feuerwehr ist berechtigt, im Einvernehmen mit dem Eigentümer und unter möglichster Schonung des Eigentums private und
+1
+
 Schaffhauser Rechtsbuch 1997
 
 1/2010
@@ -601,60 +590,63 @@ Brandschutzverordnung
 
 öffentliche Liegenschaften, Gebäude und Gelände für Übungen zu
 benützen.
+§ 29
+
 11)
 
 Inspektionen
+
+Das Feuerwehrinspektorat überprüft periodisch die Organisation,
+Führung, Administration, Ausbildung, Ausrüstung, Alarm- und Einsatzbereitschaft sowie die Erfüllung des Leistungsauftrages der
+Feuerwehren.
 
 Zusammenarbeit mit
 anderen
 Organisationen
 
-Ausbildungskurse
-
-§ 29
-Das Feuerwehrinspektorat überprüft periodisch die Organisation,
-Führung, Administration, Ausbildung, Ausrüstung, Alarm- und Einsatzbereitschaft sowie die Erfüllung des Leistungsauftrages der
-Feuerwehren.
-§ 30
-1
 Die Elektrizitätsversorgungsunternehmungen stellen den Feuerwehren elektrotechnisch ausgebildetes Personal für die Ausbildung
 von Angehörigen der Feuerwehr und den Ernstfalleinsatz zur Verfügung.
-2
-Die Ausbildung der Feuerwehren im Verkehrsdienst wird durch
+2 Die Ausbildung der Feuerwehren im Verkehrsdienst wird durch
 die Schaffhauser Polizei nach den Bedürfnissen der Feuerwehren
 11)
 zentral durchgeführt.
-§ 31
-1
+
+Ausbildungskurse
+
 Das Feuerwehrinspektorat sorgt für die geeigneten Grund-, Beförderungs-, Fach- und Weiterbildungskurse und beschafft, erstellt
 und betreibt die erforderliche Infrastruktur.
-2
-Es legt die Voraussetzungen für den Kursbesuch fest. Es kann
+2 Es legt die Voraussetzungen für den Kursbesuch fest. Es kann
 Angehörige der Feuerwehren zum Kursbesuch verpflichten.
 3
 Der Kanton übernimmt die Kosten der vom Feuerwehrinspektorat
 durchgeführten oder genehmigten Kurse, Rapporte und Übungen.
-4
-Die Kantonale Feuerpolizei erlässt Weisungen über die Entschädigungen der Kursteilnehmer. Für Kurse, die im Kanton stattfinden,
-werden keine Reisespesen vergütet. 11)
+4 Die Kantonale Feuerpolizei erlässt Weisungen über die Entschädigungen der Kursteilnehmer. Für Kurse, die im Kanton stattfinden,
+11)
+werden keine Reisespesen vergütet.
+
+§ 30
+1
+
+§ 31
+1
 
 IV.
 
+Ausrüstung
+
+§ 32
 Persönliche
 Ausrüstung
+
+Alle Angehörigen der Feuerwehr sind mit einer ihrer Aufgabe angemessenen und dem Stand der Technik entsprechenden persönlichen Schutzausrüstung auszurüsten.
+§ 33
 
 Ausrüstung der
 Einsatzformationen
 
 12
 
-Ausrüstung
-
-§ 32
-Alle Angehörigen der Feuerwehr sind mit einer ihrer Aufgabe angemessenen und dem Stand der Technik entsprechenden persönlichen Schutzausrüstung auszurüsten.
-§ 33
-1
-Jede Feuerwehr hat entsprechend ihrer Grösse die erforderliche
+1 Jede Feuerwehr hat entsprechend ihrer Grösse die erforderliche
 Grundausrüstung zu beschaffen. Diese umfasst Rettungs- und
 
 Schaffhauser Rechtsbuch 1997
@@ -666,16 +658,14 @@ Brandschutzverordnung
 Brandbekämpfungsmaterial für den Ersteinsatz sowie allenfalls zusätzliche, auf die Risiken und Gefahren abgestimmte Ergänzungsausrüstungen.
 2
 Jede Feuerwehr hat sich für den Atemschutzeinsatz auszurüsten.
-3
-Das Feuerwehrinspektorat legt die Ausrüstung im Einzelnen fest.
+3 Das Feuerwehrinspektorat legt die Ausrüstung im Einzelnen fest.
 Es kann eine zentrale Beschaffung von Feuerwehrmaterial vorschreiben oder veranlassen, sofern sich daraus wesentliche betriebliche, technische oder finanzielle Vorteile ergeben.
 § 34
 Fachdienste innerhalb der Feuerwehren wie Sanitäts-, Verkehrs-, Ausrüstung der
 Elektrodienst und Führungsunterstützung sind ihren Aufgaben ent- Fachdienste
 sprechend auszurüsten.
 § 35
-1
-Die Geräte und Ausrüstungen sind fachgerecht zu lagern, zu un- Lagerung,
+1 Die Geräte und Ausrüstungen sind fachgerecht zu lagern, zu un- Lagerung,
 und
 terhalten, stets einsatzbereit zu halten und nach Übungen oder Unterhalt
 Benützung
@@ -704,8 +694,7 @@ Dienstgrad in der Feuerwehr erfährt durch die Ernennung keine
 Der Instruktionsdienst setzt grundsätzlich den aktiven Dienst als
 Offizier in einer Feuerwehr im Kanton voraus. Der Rücktritt muss
 schriftlich sechs Monate vor Ende des Kalenderjahres erfolgen.
-4
-Die Kantonale Feuerpolizei kann Instruktoren aus wichtigen
+4 Die Kantonale Feuerpolizei kann Instruktoren aus wichtigen
 Gründen jederzeit abberufen.
 
 Schaffhauser Rechtsbuch 1997
@@ -716,58 +705,55 @@ Schaffhauser Rechtsbuch 1997
 
 550.101
 
-Einsatz
-
 Brandschutzverordnung
 
-§ 37
-1
+Einsatz
+
 Die Instruktoren stellen sich alljährlich als Kursleiter oder Klassenlehrer in kantonalen Grund-, Beförderungs-, Fach- oder Weiterbildungskursen zur Verfügung. Der Einsatz wird durch das Feuerwehrinspektorat nach Absprache mit den Betroffenen bestimmt.
-2
-Die Kantonalen Feuerwehrinstruktoren haben die jährlichen Ausund Weiterbildungskurse und Rapporte des Feuerwehrinspektorates sowie die obligatorischen Weiterbildungskurse der Schweizerischen Feuerwehrschule zu besuchen.
-3
-Die Feuerwehrkommandi können Instruktoren zur Unterstützung
+2 Die Kantonalen Feuerwehrinstruktoren haben die jährlichen Ausund Weiterbildungskurse und Rapporte des Feuerwehrinspektorates sowie die obligatorischen Weiterbildungskurse der Schweizerischen Feuerwehrschule zu besuchen.
+3 Die Feuerwehrkommandi können Instruktoren zur Unterstützung
 bei der Ausbildung anfordern. Einsatz und Besoldung erfolgen in
 direkter Absprache zwischen den Beteiligten.
-4
-Die Kantonale Feuerpolizei erlässt Weisungen über die Entschädigungen im Instruktionsdienst. Die Feuerwehrinstruktoren werden
+4 Die Kantonale Feuerpolizei erlässt Weisungen über die Entschädigungen im Instruktionsdienst. Die Feuerwehrinstruktoren werden
 auf Kosten der Kantonalen Feuerpolizei gemäss den Vorgaben des
 Feuerwehrinspektorates ausgerüstet.
 
-D.
+§ 37
+1
 
-Grundlagen
+D.
 
 Löschwasserversorgung
 
 § 38
-1
-Die Löschwasserversorgung basiert auf dem kantonalen Wasserwirtschaftsplan sowie auf der entsprechenden regionalen und
+Grundlagen
+
+1 Die Löschwasserversorgung basiert auf dem kantonalen Wasserwirtschaftsplan sowie auf der entsprechenden regionalen und
 kommunalen Wasserversorgungsplanung.
-2
-Die Trink-, Brauch- und Löschwasserversorgung ist aufeinander
+2 Die Trink-, Brauch- und Löschwasserversorgung ist aufeinander
 abzustimmen, damit eine wirtschaftliche und leistungsfähige Gesamtlösung entsteht.
 3
 Grundlage für die Löschwasserversorgung sind die Visionsstudien
-der QSW-Ingenieure GmbH für die Erstellung der generellen Wasserversorgungsprojekte (GWP) der Gemeinden. 11)
-
-Unterhaltspflicht
+der QSW-Ingenieure GmbH für die Erstellung der generellen Was11)
+serversorgungsprojekte (GWP) der Gemeinden.
 
 § 39
+Unterhaltspflicht
+
 Wasserversorgungsanlagen sind so in Stand zu halten, dass ihre
 Wirksamkeit jederzeit vollständig gewährleistet ist.
+§ 40
 
 Löschwasserversorgung
 innerhalb des
 Versorgungsgebietes
 
-§ 40
+14
+
 Im Versorgungsgebiet der öffentlichen Wasserversorgung ist der
 Löschschutz mit leistungsfähigen Leitungsnetzen und Hydranten
 sicherzustellen. Die Löschreserven, Leitungsdimensionen, Betriebsdrücke, die Leistung und die Anzahl der Hydranten richten
 sich nach den Brandrisiken in den einzelnen Siedlungsgebieten.
-
-14
 
 Schaffhauser Rechtsbuch 1997
 
@@ -783,14 +769,13 @@ wassereinrichtungen zu erstellen und zu betreiben. Die Leistungen
 der netzunabhängigen Löschwassereinrichtungen richten sich nach
 dem Brandrisiko der einzelnen Objekte.
 § 42
-1
-Die Gemeinden oder die von ihnen betrauten Körperschaften Planungspflicht
+1 Die Gemeinden oder die von ihnen betrauten Körperschaften Planungspflicht
 erstellen generelle Wasserversorgungsprojekte über ihr Versor- der Gemeinden
 gungsgebiet. Diese müssen periodisch den geänderten Verhältnissen angepasst werden und dem Stand der Technik entsprechen.
-2
-Die Gemeinden reichen die generellen Wasserversorgungsprojekte (GWP) zusammen mit den Gesuchen für die Subventionierung
+2 Die Gemeinden reichen die generellen Wasserversorgungsprojekte (GWP) zusammen mit den Gesuchen für die Subventionierung
 für die Löschwasserversorgung bei der Kantonalen Feuerpolizei
-ein. In Notfällen kann auf die Einreichung des GWP verzichtet werden. 6)
+ein. In Notfällen kann auf die Einreichung des GWP verzichtet wer6)
+den.
 3
 Die Gemeinden oder die von ihnen betrauten Körperschaften haben einen Löschwasser- und Hydrantenplan zu erstellen und den
 Feuerwehren und der Kantonalen Feuerpolizei unentgeltlich ab5)
@@ -805,15 +790,12 @@ I.
 Allgemeine Bestimmungen
 
 § 43
-1
-Der Kanton fördert durch Investitionsbeiträge aus dem Brand- Zweck der
+1 Der Kanton fördert durch Investitionsbeiträge aus dem Brand- Zweck der
 schutzfonds Massnahmen zur Verminderung der Brandgefahr und Beiträge
 zur Erfüllung der Feuerwehraufgaben.
-2
-Beiträge werden für notwendige und zweckmässige Anlagen, Einrichtungen und Geräte ausgerichtet, welche den Vorschriften und
+2 Beiträge werden für notwendige und zweckmässige Anlagen, Einrichtungen und Geräte ausgerichtet, welche den Vorschriften und
 dem Stand der Technik entsprechen.
-3
-Beiträge des Bundes oder Dritter werden für die Berechnung der
+3 Beiträge des Bundes oder Dritter werden für die Berechnung der
 beitragsberechtigten Kosten abgezogen, ausgenommen die Beiträge der Grundeigentümer.
 
 Schaffhauser Rechtsbuch 1997
@@ -824,55 +806,55 @@ Schaffhauser Rechtsbuch 1997
 
 550.101
 
+Brandschutzverordnung
+
+§ 44
 Auflagen
 
 Rückforderung
 von Beiträgen
 
-Verwirkung der
-Beiträge
-
-Brandschutzverordnung
-
-§ 44
 Der Beitragsempfänger und dessen Rechtsnachfolger hat die Anlage, die Einrichtung oder das Gerät einwandfrei zu unterhalten
 und dauernd betriebsbereit zu halten. Die Kantonale Feuerpolizei
 kann Anlagen, Einrichtungen und Geräte, für die Beiträge geleistet
 wurden, jederzeit kontrollieren.
 § 45
-1
 Beiträge können zurückgefordert werden, wenn:
 a) Auflagen nach § 44 dieser Verordnung trotz Mahnung nicht
 eingehalten werden;
 b) die Anlage, die Einrichtung oder das Gerät zweckentfremdet
 wird.
-2
-Wird eine Feuerwehr restrukturiert oder aufgelöst, ist in Zusammenarbeit mit dem Feuerwehrinspektorat ein Liquidationsplan für
-das subventionierte Material zu erstellen. 12)
-§ 46
+2 Wird eine Feuerwehr restrukturiert oder aufgelöst, ist in Zusammenarbeit mit dem Feuerwehrinspektorat ein Liquidationsplan für
+12)
+das subventionierte Material zu erstellen.
 1
+
+§ 46
+Verwirkung der
+Beiträge
+
 Ein Beitrag ist verwirkt, wenn er nicht innert Jahresfrist nach der
 Anschaffung, Inbetriebnahme oder Abnahme der beitragsberechtigten Einrichtungen, Geräte und Ausrüstungen beansprucht wird.
-2
-Wenn Bedingungen der Beitragszusicherung oder dieser Verordnung nicht eingehalten worden sind, wird kein Beitrag ausgerichtet.
-3
-Für Beiträge im baulichen Brandschutz beginnt die Jahresfrist mit
+2 Wenn Bedingungen der Beitragszusicherung oder dieser Verordnung nicht eingehalten worden sind, wird kein Beitrag ausgerichtet.
+3 Für Beiträge im baulichen Brandschutz beginnt die Jahresfrist mit
 dem Bezug des Gebäudes beziehungsweise der Inbetriebnahme
-der beitragsberechtigten Anlage. 12)
+12)
+der beitragsberechtigten Anlage.
+1
 
 II.
-
+§ 47
 Beitragsberechtigte
-Massnahmen 11)
+11)
+Massnahmen
 
 16
 
 Beiträge an Massnahmen des vorbeugenden
 Brandschutzes
+11)
 
-§ 47 11)
-1
-Für die nachfolgenden, freiwillig erstellten, in oder an das Gebäude ein- oder angebaute Brandschutzmassnahmen leistet der Kanton nach der Abnahme durch die Kantonale Feuerpolizei einen Beitrag von maximal 25 % der Erstellungskosten:
+1 Für die nachfolgenden, freiwillig erstellten, in oder an das Gebäude ein- oder angebaute Brandschutzmassnahmen leistet der Kanton nach der Abnahme durch die Kantonale Feuerpolizei einen Beitrag von maximal 25 % der Erstellungskosten:
 a) Von der VKF zugelassene Brandmeldeanlagen mit automatischer Alarmübermittlung zur Einsatzzentrale der Schaffhauser
 Polizei;
 b) Von der VKF zugelassene Sprinkleranlagen mit automatischer
@@ -889,11 +871,9 @@ Einsatzzentrale der Schaffhauser Polizei;
 d) Sprühflutanlagen;
 e) Blitzschutzanlagen;
 f) Wasserlöschposten.
-2
-Als Berechnungsgrundlage für den Beitrag gilt die Minimalvariante, welche zur Erreichung des Schutzzieles genügt. Von der Minimalvariante abweichende Kosten sind durch den Gesuchsteller mit
+2 Als Berechnungsgrundlage für den Beitrag gilt die Minimalvariante, welche zur Erreichung des Schutzzieles genügt. Von der Minimalvariante abweichende Kosten sind durch den Gesuchsteller mit
 dem Beitragsgesuch auszuweisen.
-3
-Keine Beiträge werden ausgerichtet für die Planung und die periodischen Kontrollen von Brandschutzeinrichtungen.
+3 Keine Beiträge werden ausgerichtet für die Planung und die periodischen Kontrollen von Brandschutzeinrichtungen.
 § 48
 
 13)
@@ -909,18 +889,14 @@ III.
 Beiträge an die Feuerwehren
 
 § 50
-1
-Der Kanton leistet Beiträge für die Anschaffung von Alarmie- Berechtigung
+1 Der Kanton leistet Beiträge für die Anschaffung von Alarmie- Berechtigung
 rungseinrichtungen, beweglichem Feuerwehrmaterial und Mannschaftsausrüstung, die für die Schadenabwehr bei Bränden, Explosionen und Elementarereignissen sowie bei technischen Einsätzen
 notwendig und zweckmässig sind. Bei gemeinsamen Beschaffungen werden die Beiträge gemäss Art. 32 BSG an den Endverbraucher ausgerichtet.
-2
-An Anschaffungen, die nicht notwendig, unwirtschaftlich oder, abgesehen von Löschmitteln, für den Verbrauch bestimmt sind, werden keine Beiträge gewährt.
-3
-Beiträge an die Beschaffung von besonderen oder kostenintensiven Geräten oder Fahrzeugen können davon abhängig gemacht
+2 An Anschaffungen, die nicht notwendig, unwirtschaftlich oder, abgesehen von Löschmitteln, für den Verbrauch bestimmt sind, werden keine Beiträge gewährt.
+3 Beiträge an die Beschaffung von besonderen oder kostenintensiven Geräten oder Fahrzeugen können davon abhängig gemacht
 werden, dass mehrere Feuerwehren diese gemeinsam beschaffen,
 unterhalten und einsetzen.
-4
-Gemeinden, welche infolge Zusammenschlusses mit anderen
+4 Gemeinden, welche infolge Zusammenschlusses mit anderen
 Gemeinden nach dem 31. Dezember 2004 aus mehreren Ortsteilen
 bestehen, erhalten den Subventionssatz für Verbandsfeuerwehren,
 sofern sie deren Leistungsauftrag gemäss § 13 und § 21 erfüllen.
@@ -935,52 +911,50 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
-5
-Bundesbeiträge an die Schadenwehren werden dem Kantonalen
+5 Bundesbeiträge an die Schadenwehren werden dem Kantonalen
 Brandschutzfonds gutgeschrieben. Für Anschaffungen, welche
 aufgrund von Bundesbeiträgen getätigt werden, leistet der Kanton
 Beiträge gemäss Art. 32 BSG.
 
-12)
-
+§ 50a
 Stützpunktfeuerwehren
 
-Verfahren
+12)
 
-Unterhalt und
-Ersatz
-
-18
-
-§ 50a
-1
-Die Stützpunktfeuerwehren erhalten für ihre kantonalen und regionalen Aufgaben jährliche Pauschalentschädigungen. Sie betragen
+1 Die Stützpunktfeuerwehren erhalten für ihre kantonalen und regionalen Aufgaben jährliche Pauschalentschädigungen. Sie betragen
 für die
 a) kantonale und regionale Stützpunktfeuerwehr Schaffhausen
 50'000 Franken;
 b) regionale Stützpunktfeuerwehr Neuhausen am Rheinfall 30'000
 Franken;
 c) regionalen Stützpunktfeuerwehren Stein am Rhein und Thayngen je 10'000 Franken.
-2
-Die Entschädigung wird nur ausgerichtet, wenn die Stützpunktfeuerwehr ihren Leistungsauftrag erfüllt.
+2 Die Entschädigung wird nur ausgerichtet, wenn die Stützpunktfeuerwehr ihren Leistungsauftrag erfüllt.
+
 § 51
+Verfahren
+
 1
 Für einzelne Anschaffungen von mehr als 250'000 Franken ist vor
 der Bestellung ein Beitragsgesuch mit den technischen Grundlagen
 sowie ein detaillierter Kostenvoranschlag an die Kantonale Feuerpolizei einzureichen. Für die Beschaffung sind die Submissionsvorschriften zu beachten. Das Feuerwehrinspektorat ist vor der Ausschreibung beratend beizuziehen.
-2
-Die Kantonale Feuerpolizei stellt die beitragsberechtigten Kosten
+2 Die Kantonale Feuerpolizei stellt die beitragsberechtigten Kosten
 fest und beantragt dem zuständigen Departement die Beitragszusicherung. Die Zusicherung wird befristet und kann auf Antrag verlängert werden. Ohne Beitragszusicherung werden keine Beiträge
 ausgerichtet. Der zugesicherte Betrag wird nach Abnahme des
 Fahrzeugs oder Gerätes durch das Feuerwehrinspektorat ausbezahlt.
-3
-Anschaffungen unter 250'000 Franken sind nach erfolgter Beschaffung spätestens bis Ende November gesamthaft unter Beilage
+3 Anschaffungen unter 250'000 Franken sind nach erfolgter Beschaffung spätestens bis Ende November gesamthaft unter Beilage
 der Lieferantenfakturen an die Kantonale Feuerpolizei einzureichen. Gleichzeitig sind der neue Übungsplan und alle am Jahresende geforderten Unterlagen beizulegen. Die Auszahlung erfolgt,
 wenn alle Unterlagen vollständig vorliegen.
+
 § 52
-1
-Bei Ersatzbeschaffungen vor Ablauf der Amortisationszeit werden
-die Beiträge anteilsmässig gekürzt. Ersatzbeschaffungen nach AbSchaffhauser Rechtsbuch 1997
+Unterhalt und
+Ersatz
+
+18
+
+1 Bei Ersatzbeschaffungen vor Ablauf der Amortisationszeit werden
+die Beiträge anteilsmässig gekürzt. Ersatzbeschaffungen nach Ab-
+
+Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
@@ -993,17 +967,16 @@ oder Ausrüstungen werden bei der Festlegung der beitragsberechtigten Kosten der
 Unterhalts- und Reparaturkosten sowie Abonnements- und Servicekosten sind nicht beitragsberechtigt.
 
 IV.
+§ 53
 
 Beiträge an die Löschwasserversorgung
+11)
 
-§ 53 11)
-1
-Der Kanton leistet Beiträge an die Kosten nach Abzug von Skonti Voraus- 11)
+1 Der Kanton leistet Beiträge an die Kosten nach Abzug von Skonti Voraus11)
 und Rabatten für die Erstellung und Beschaffung von Anlagen und setzungen
 Einrichtungen, die eine für die Brandbekämpfung ausreichende zonengerechte Erschliessung mit Löschwasser unter genügendem
 Druck sicherstellen.
-2
-Der Beitrag von 25 % wird ausgerichtet für:
+2 Der Beitrag von 25 % wird ausgerichtet für:
 a) die Erstellung von Reservoiren mit Löschreserve oder notwendige Vergrösserungen von bestehenden Löschreserven;
 b) die Erstellung von Quellfassungen, Grundwasserfassungen und
 Pumpwerken, die Reservoire mit Löschreserve speisen;
@@ -1020,8 +993,7 @@ richtet sich nach der Empfehlung zur Finanzierung der Wasserversorgung (W1006) d
 h) die Erstellung netzunabhängiger Löschwassereinrichtungen,
 welche für die Löschwasserentnahme durch die Feuerwehr
 notwendig und geeignet sind.
-3
-Für Anlagen oder Einrichtungen, die überwiegend zur Verbesserung der Trink- und Brauchwasserversorgung dienen, werden die
+3 Für Anlagen oder Einrichtungen, die überwiegend zur Verbesserung der Trink- und Brauchwasserversorgung dienen, werden die
 Beiträge um 50 % gekürzt.
 
 Schaffhauser Rechtsbuch 1997
@@ -1034,11 +1006,9 @@ Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
 
-4
-An Einkaufssummen, welche Gemeinden an regionale Wasserversorgungen zu erbringen haben, werden einmalige Beiträge von
+4 An Einkaufssummen, welche Gemeinden an regionale Wasserversorgungen zu erbringen haben, werden einmalige Beiträge von
 25 % ausgerichtet, sofern die Anlagen für die Löschwasserversorgung notwendig und für diese nicht bereits früher Beiträge ausgerichtet worden sind.
-5
-Es werden keine Beiträge gewährt für:
+5 Es werden keine Beiträge gewährt für:
 a) Projekte, die den kantonalen Konzepten, Vorschriften und Normen widersprechen;
 b) Projekte mit erteilter Beitragszusicherung, bei denen wesentliche Änderungen ohne schriftliche Zustimmung der kantonalen
 Feuerpolizei vorgenommen wurden;
@@ -1056,26 +1026,26 @@ l) Öffentlichkeitsarbeit;
 m) Versicherungsprämien und amtliche Gebühren;
 n) die Mehrwertsteuer bei mehrwertsteuerpflichtigen Wasserversorgungen.
 
+§ 54
 Verfahren
 
 20
 
-§ 54
-1
 Beitragsgesuche mit einer Investitionssumme über 20'000 Franken sind vor Baubeginn der Kantonalen Feuerpolizei einzureichen.
 Bauarbeiten dürfen erst aufgenommen werden, wenn der Beitrag
 durch die Kantonale Feuerpolizei schriftlich zugesichert worden ist.
-2
-Gesuche mit einer Investitionssumme von weniger als 20'000
+2 Gesuche mit einer Investitionssumme von weniger als 20'000
 Franken können, sofern die erstellten Anlagen und Einrichtung den
 Vorschriften und Normen für die Löschwasserversorgung entsprechen, nach Vorliegen der Schlussabrechnung eingereicht werden.
-3
-… 13)
+3 … 13)
 4
 Die Kantonale Feuerpolizei prüft die Gesuche in Zusammenarbeit
-mit dem Kantonalen Tiefbauamt und dem Interkantonalen Labor 14)
+14)
+mit dem Kantonalen Tiefbauamt und dem Interkantonalen Labor
 auf die Notwendigkeit, Zweckmässigkeit, Wirtschaftlichkeit und, ob
 die Anlagen den kantonalen und regionalen Planungen sowie den
+1
+
 Schaffhauser Rechtsbuch 1997
 
 Brandschutzverordnung
@@ -1086,16 +1056,13 @@ geltenden Vorschriften entsprechen. Vor der Zusicherung des Beitrages kann eine 
 und Kosten angeordnet werden. Vor der Zusicherung des Beitrages kann die Kantonale Feuerpolizei die nötigen Abklärungen und
 Ergänzungen verlangen. Mit der Beitragszusicherung wird die voraussichtliche Höhe des Beitrages bekannt gegeben und die Aus5)
 führungsfrist festgesetzt.
-5
-Wird das Projekt, für das Beiträge zugesichert worden sind, technisch geändert oder werden die Baukosten gegenüber dem Kostenvoranschlag überschritten, muss die Kantonale Feuerpolizei innert fünf Werktagen schriftlich informiert werden.
+5 Wird das Projekt, für das Beiträge zugesichert worden sind, technisch geändert oder werden die Baukosten gegenüber dem Kostenvoranschlag überschritten, muss die Kantonale Feuerpolizei innert fünf Werktagen schriftlich informiert werden.
 § 55
-1
 Termine für Druckproben oder die Abnahme einer Anlage sind mit Abnahme,
 Abrechnung
 der Kantonalen Feuerpolizei abzusprechen.
 und Auszahlung
-2
-Die Abrechnung und Auszahlung des Beitrages wird nach Einreichung folgender Unterlagen vorgenommen:
+2 Die Abrechnung und Auszahlung des Beitrages wird nach Einreichung folgender Unterlagen vorgenommen:
 a) Abnahmeprotokolle;
 b) Ausführungspläne;
 c) Bauabrechnung mit Originalbelegen und Ausscheidung des
@@ -1103,19 +1070,19 @@ Löschwasseranteils.
 3
 Die Auszahlung darf den zugesicherten Beitrag nicht überschrei12)
 ten.
+1
 
 F.
 
 Finanzierung
 
 § 56
-1
 Der Kanton finanziert seine Aufwendungen für den Brandschutz Brandschutzdurch die Brandschutzabgabe der Gebäudeeigentümer, Beiträge abgabe
-der Versicherungsgesellschaften sowie Gebühren. 11)
-2
-Die Höhe der Brandschutzabgabe richtet sich nach dem Gebäudeversicherungswert und nach der Bau- und Betriebsklasse gemäss der letzten Gebäudeschätzung.
-3
-Die Gebäude werden in folgende Bau- und Betriebsklassen eingeteilt: Zur Bauklasse 1 gehören Gebäude, deren Umfassungswände, Dachflächen, Tragkonstruktionen und Decken zu mindestens vier Fünftel aus Bauelementen, die wenigstens als feuerhemmend (F30) gelten, bestehen. Zur Bauklasse 2 gehören alle Gebäude, die nicht unter die Bauklasse 1 fallen. Die Einteilung in Betriebsklassen erfolgt nach der nutzungsabhängigen Gefährdung:
+11)
+der Versicherungsgesellschaften sowie Gebühren.
+2 Die Höhe der Brandschutzabgabe richtet sich nach dem Gebäudeversicherungswert und nach der Bau- und Betriebsklasse gemäss der letzten Gebäudeschätzung.
+3 Die Gebäude werden in folgende Bau- und Betriebsklassen eingeteilt: Zur Bauklasse 1 gehören Gebäude, deren Umfassungswände, Dachflächen, Tragkonstruktionen und Decken zu mindestens vier Fünftel aus Bauelementen, die wenigstens als feuerhemmend (F30) gelten, bestehen. Zur Bauklasse 2 gehören alle Gebäude, die nicht unter die Bauklasse 1 fallen. Die Einteilung in Betriebsklassen erfolgt nach der nutzungsabhängigen Gefährdung:
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1137,10 +1104,9 @@ erhöht
 hoch
 4
 sehr hoch
-4
-Die Brandschutzabgabe wird jährlich erhoben und beträgt pro
-9)
-tausend Franken Versicherungswert für ein ganzes Kalenderjahr:
+4 Die Brandschutzabgabe wird jährlich erhoben und beträgt pro
+tausend Franken Versicherungswert für ein ganzes Kalender15)
+jahr:
 Bauklasse
 
 Betriebsklasse
@@ -1149,33 +1115,32 @@ Betriebsklasse
 3
 4
 1
-Fr. 0.19
-Fr. 0.36
-Fr. 0.59
-Fr. 0.99
+Fr. 0.21
+Fr. 0.38
+Fr. 0.61
+Fr. 1.01
 2
-Fr. 0.28
-Fr. 0.49
-Fr. 0.72
-Fr. 1.12
-5
-Die Brandschutzabgabe beträgt mindestens 5 Franken pro Ge11)
+Fr. 0.30
+Fr. 0.51
+Fr. 0.74
+Fr. 1.14
+5 Die Brandschutzabgabe beträgt mindestens 5 Franken pro Ge11)
 bäude.
-
+§ 57
 Bezug der
 Brandschutzabgabe
 
-Brandschutzfonds
-
-22
-
-§ 57
-1
 Die Kantonale Gebäudeversicherung stellt den Gebäudeeigentümern die Brandschutzabgabe zusammen mit den Gebäudeversicherungsprämien in Rechnung.
 2
 Ist die Brandschutzabgabe nicht für ein ganzes Kalenderjahr geschuldet, so ist sie anteilsmässig für die entsprechende Zeitdauer
 zu entrichten. Angebrochene Monate werden voll berechnet. Vorbehalten bleibt die Mindesthöhe der Brandschutzabgabe.
+1
+
 § 58
+Brandschutzfonds
+
+22
+
 1
 Die Brandschutzabgabe und die Beiträge der privaten Versicherungsgesellschaften gemäss Art. 39 BSG werden dem Kantonalen
 Brandschutzfonds gutgeschrieben. Aus diesem werden sämtliche
@@ -1186,8 +1151,7 @@ die Brandschutzabgabe für das Folgejahr entsprechend erhöht.
 3
 Erreicht der Brandschutzfonds infolge von Überschüssen eine
 Höhe von mehr als der Hälfte des durchschnittlichen Jahresumsatzes, wird die Brandschutzabgabe im Folgejahr reduziert.
-4
-Der Brandschutzfonds wird durch die Gebäudeversicherung verwaltet. Er ist zum Zinssatz für variable Hypotheken der Schaffhauser Kantonalbank zu verzinsen.
+4 Der Brandschutzfonds wird durch die Gebäudeversicherung verwaltet. Er ist zum Zinssatz für variable Hypotheken der Schaffhauser Kantonalbank zu verzinsen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1207,13 +1171,15 @@ mit ihren gesamten personellen und materiellen Mitteln nicht zu
 bewältigen vermag. Über die Kostenübernahme entscheidet die
 7)
 Kantonale Feuerpolizei .
-§ 59a 12)
-1
-Die Gebühren für Beratungstätigkeiten gemäss Art. 37a BSG Gebühren
+
+§ 59a
+
+12)
+
+1 Die Gebühren für Beratungstätigkeiten gemäss Art. 37a BSG Gebühren
 werden nach dem geltenden Tarif Koordination der Bau- und Liegenschaftsorgane des Bundes (KBOB) für Verträge mit Architekten
 und Ingenieuren, Kategorie C, verrechnet.
-2
-Der Aufwand des Feuerwehrinspektorates gemäss Art. 32a Abs.
+2 Der Aufwand des Feuerwehrinspektorates gemäss Art. 32a Abs.
 2 BSG wird pauschal mit 80 Franken pro Stunde verrechnet. Die
 Kostenverrechnung ist vorgängig anzukündigen.
 3
@@ -1228,8 +1194,7 @@ G.
 Die in dieser Verordnung definierten technischen und organisatori- Übergangsschen Anforderungen an die Feuerwehren und Wasserversorgun- bestimmung
 gen sind bis 31. Dezember 2006 umzusetzen.
 § 61
-1
-Mit dem In-Kraft-Treten dieser Verordnung werden aufgehoben:
+1 Mit dem In-Kraft-Treten dieser Verordnung werden aufgehoben:
 Änderung
 bisherigen
 - § 1 Abs. 2; § 6 Abs. 2; §§ 18 - 35 der Verordnung über die Or- Rechts
@@ -1253,14 +1218,23 @@ ausserordentlichen Ereignissen (Katastrophen- und Nothilfeverordnung) vom 28. Ok
 
 2
 
-§ 12 Abs. 2:
+§
+
+12 Abs. 2:
+
 b) Feuerwehren der Gemeinden und Betriebsfeuerwehren
-§ 13 Abs. 1
+§
+
+13 Abs. 1
+
 Die Gemeinden legen fest, wer innerhalb der Gemeinde für die
 Alarmierung verantwortlich ist. Diese Stelle koordiniert alle Alarmierungsbelange in der Gemeinde (insbesondere Feuerwehr, Samaritervereine, Gemeindeführungsstab, Bevölkerung),
 und ist für die Kontakte zu den Nachbargemeinden und den
 kantonalen Behörden zuständig.
-§ 38 Abs. 2:
+§
+
+38 Abs. 2:
+
 Partner im koordinierten Sanitätsdienst sind das öffentliche Gesundheitswesen, der Zivilschutz, die Polizei, die Feuerwehren
 und die Armee sowie die privaten sanitätsdienstlichen und medizinischen Organisationen.
 -
@@ -1277,10 +1251,11 @@ In-Kraft-Treten
 24
 
 § 62
-1
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
+3)
 2
-Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
+Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1296,11 +1271,11 @@ Fussnoten:
 6)
 7)
 8)
-9)
 11)
 12)
 13)
 14)
+15)
 
 SHR 700.100.
 SHR 550.100.
@@ -1313,8 +1288,6 @@ Fassung gemäss RRB vom 12. Dezember 2006, in Kraft getreten am
 1. Januar 2007, (Amtsblatt 2006, S. 1735).
 Eingefügt durch RRB vom 12. Dezember 2006, in Kraft getreten am
 1. Januar 2007 (Amtsblatt 2006, 1735).
-Fassung gemäss RRB vom 4. Dezember 2007, in Kraft getreten am
-1. Januar 2008 (Amtsblatt 2007, S. 1840).
 Fassung gemäss RRB vom 15. Dezember 2009, in Kraft getreten am
 1. Januar 2010 (Amtsblatt 2009, S. 1907).
 Eingefügt durch RRB vom 15. Dezember 2009, in Kraft getreten am
@@ -1323,6 +1296,8 @@ Aufgehoben durch RRB vom 15. Dezember 2009, in Kraft getreten
 am 1. Januar 2010 (Amtsblatt 2009, S. 1907).
 Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
 2010 (Amtsblatt 2010, S. 726).
+Fassung gemäss RRB vom 19. Oktober 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1529).
 
 Schaffhauser Rechtsbuch 1997
 
