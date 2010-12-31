@@ -3,165 +3,101 @@ jurisdiction: "TG"
 number: "941.41"
 title: "Verordnung des Regierungsrates zur eidgenössischen Sprengstoffgesetzgebung"
 lang: "de"
-version: "1991-02-26"
-source: "https://www.lexfind.ch/tolv/88010/de"
+version: "2011-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/941.41/versions/2327/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17835"
-format: "pdf"
+format: "lexwork"
 ---
 
 941.41
 
-Verordnung des Regierungsrates zur
-eidgenössischen Sprengstoffgesetzgebung
-vom 26. Oktober 1982 1)
+Verordnung des Regierungsrates zur eidgenössischen Sprengstoffgesetzgebung
 
-§ 1 2)
-1 Der Vollzug der Bundesgesetzgebung über explosionsgefährliche
-Stoffe 3) obliegt, soweit er nicht ausdrücklich dem Bund vorbehalten ist,
-dem Departement für Justiz und Sicherheit.
-2 Das Departement kann insbesondere Weisungen für den Vollzug der
-Bestimmungen über den Verkehr mit explosionsgefährlichen Stoffen
-erlassen.
-§ 2
-Das Polizeikommando ist zuständig für
-01. Überwachung der Herstellung, des Handels und des Verbrauchs von
-Sprengmitteln und pyrotechnischen Gegenständen;
-02. Kontrolle der Lagerung und Sicherung von Sprengmitteln und
-pyrotechnischen Gegenständen;
-03. Überwachung der Beförderung von Spreng- und Zündmitteln;
-04. Kontrolle der Verwendung und Vernichtung von Sprengmitteln und
-pyrotechnischen Gegenständen;
-05. Bestimmung der Standorte der Sprengmittellager;
-06. Abnahme von Bau und Einrichtung der Sprengmittellager und -magazine;
-07. Abnahme der Prüfungen für den Erwerb von Spreng- und anderen
-Verwendungsausweisen, soweit nicht geeignete Organisationen der
-Wirtschaft zur Verfügung stehen;
-08. Erteilung von Verkaufsbewilligungen gemäss Artikel 10 Absatz 2
-des eidgenössischen Sprengstoffgesetzes 4);
-09. Erteilung der Verkaufsbewilligungen von losem Schiesspulver durch
-Private;
+vom 26.10.1982 (Stand 01.01.2011)
 
-Departement
+###### § 1 Departement \*
 
-Polizeikommando
+<sup>1</sup> Der Vollzug der Bundesgesetzgebung über explosionsgefährliche Stoffe obliegt, soweit er nicht ausdrücklich dem Bund vorbehalten ist, dem Departement für Justiz und Sicherheit.
 
-1)
-Vom Bundesrat genehmigt am 7. Dezember 1982.
-2)
-Fassung gemäss RRV vom 26. Februar 1991.
-3)
-SR 941.41 ff.
-4)
+<sup>2</sup> Das Departement kann insbesondere Weisungen für den Vollzug der Bestimmungen über den Verkehr mit explosionsgefährlichen Stoffen erlassen.
 
-SR 941.41
+###### § 2 Polizeikommando
 
-2/1999
+<sup>1</sup> Das Polizeikommando ist zuständig für:
 
-1
+- 1. \* Überwachung der Herstellung, des Handels und des Verbrauchs sowie Kontrolle der Lagerung und Sicherung von Sprengmitteln und pyrotechnischen Gegenständen;
+- 2. \* Erteilung und Widerruf von Erwerbsscheinen für Sprengmittel und pyrotechnische Gegenstände;
+- 3. Überwachung der Beförderung von Spreng- und Zündmitteln;
+- 4. Kontrolle der Verwendung und Vernichtung von Sprengmitteln und pyrotechnischen Gegenständen;
+- 5. Bestimmung der Standorte der Sprengmittellager;
+- 6. Abnahme von Bau und Einrichtung der Sprengmittellager und -magazine;
+- 7. Abnahme der Prüfungen für den Erwerb von Spreng- und anderen Verwendungsausweisen, soweit nicht geeignete Organisationen der Wirtschaft zur Verfügung stehen;
+- 8. Erteilung von Verkaufsbewilligungen gemäss Art. 10 Abs. 2 des eidgenössischen Sprengstoffgesetzes[^1];
+- 9. Erteilung der Verkaufsbewilligungen von losem Schiesspulver durch Private;
+- 10. Erteilung von Ausnahmebewilligungen für die Verwendung von Schiesspulver für die Feier historischer Anlässe oder für ähnliche Bräuche;
+- 11. Abgabe der Bescheinigungen über die Zuverlässigkeit von Bewerbern für Sprengausweise;
+- 12. Entzug der Spreng- und anderer Verwendungsausweise sowie der Verkaufsbewilligungen;
+- 13. Sicherstellung von Sprengmitteln und pyrotechnischen Gegenständen bei Entzug der Spreng- und anderer Verwendungsausweise sowie der Verkaufsbewilligungen und bei Widerruf der Erwerbsscheine.
 
-941.41
+###### § 3 \* …
 
-Eidgenössische Sprengstoffgesetzgebung – RRV
+###### § 4 Munizipalgemeinden[^2]
 
-10. Erteilung von Ausnahmebewilligungen für die Verwendung von
-Schiesspulver für die Feier historischer Anlässe oder für ähnliche
-Bräuche;
-11. Abgabe der Bescheinigungen über die Zuverlässigkeit von Bewerbern für Sprengausweise;
-12. Entzug der Spreng- und anderer Verwendungsausweise sowie der
-Verkaufsbewilligungen;
-13. Sicherstellung von Sprengmitteln und pyrotechnischen Gegenständen bei Entzug der Spreng- und anderer Verwendungsausweise
-sowie der Verkaufsbewilligungen und bei Widerruf der Erwerbsscheine.
+<sup>1</sup> Die Munizipalgemeinden erteilen die Bewilligung zum Verkauf von pyrotechnischen Gegenständen, die dem Vergnügen dienen.
 
-Bezirksämter
+<sup>2</sup> Sie sind für ihren Widerruf zuständig.
 
-Munizipalgemeinden
+<sup>3</sup> Sie orientieren das Polizeikommando.
 
-Beizug von
-Experten
+###### § 5 Beizug von Experten
 
-Gebühren
+<sup>1</sup> Zur Durchführung der Prüfungen für Spreng- und andere Verwendungsausweise können ausgewiesene Fachleute beigezogen werden.
 
-2
+###### § 6 Gebühren
 
-§ 3
-1 Die Bezirksämter erteilen Erwerbsscheine
-für Sprengmittel und
-pyrotechnische Gegenstände.
-2 Sie sind für ihren Widerruf zuständig.
-3 Sie orientieren das Polizeikommando.
-§ 4
-1 Die Munizipalgemeinden erteilen die Bewilligung zum Verkauf von
-pyrotechnischen Gegenständen, die dem Vergnügen dienen.
-2 Sie sind für ihren Widerruf zuständig.
-3 Sie orientieren das Polizeikommando.
-§ 5
-Zur Durchführung der Prüfungen für Spreng- und andere Verwendungsausweise können ausgewiesene Fachleute beigezogen werden.
-§ 6
-Für die Erteilung von Bewilligungen und Ausweisen werden folgende
-Gebühren erhoben:
-1. Verkaufsbewilligungen
-Fr. 20.– bis Fr. 200.–;
-2. Ausweise
-Fr. 20.–;
-3. Prüfungen für Sprengausweise:
-Kat. A
-Fr. 50.–;
-Kat. B
-Fr. 100.–;
-Kat. C
-Fr. 150.–;
+<sup>1</sup> Für die Erteilung von Bewilligungen und Ausweisen werden folgende Gebühren erhoben:
 
-2/1999
+- 1. Verkaufsbewilligungen
+- 2. Ausweise
+- 3. Prüfungen für Sprengausweise:
+  -  Kat. A
+  -  Kat. B
+  -  Kat. C
+- 4. Erwerbsscheine
+  -  Sprengmittel bis 5 kg und/oder 100 Sprengkapseln
+  -  Sprengmittel bis 25 kg und/oder 500 Sprengkapseln
+  -  Sprengmittel bis 50 kg und/oder 1 000 Sprengkapseln
+  -  Sprengmittel bis 100 kg und/oder 2 000 Sprengkapseln
+  -  Sprengmittel bis 500 kg und/oder 10 000 Sprengkapseln
+  -  Sprengmittel bis 1 000 kg und/oder 20 000 Sprengkapseln
+  -  Sprengmittel über 1 000 kg und/oder 20 000 Sprengkapseln
+  -  pyrotechnische Gegenstände bis 5 kg Bruttogewicht
+  -  pyrotechnische Gegenstände über 5 kg bis 100 kg Bruttogewicht
+  -  pyrotechnische Gegenstände über 100 kg Bruttogewicht
+- 5. besondere Kontrollen
 
-Eidgenössische Sprengstoffgesetzgebung – RRV
+###### § 7 Zusammenarbeit
 
-4.
+<sup>1</sup> Die für den Vollzug der Sprengstoffgesetzgebung zuständigen Stellen, die Baupolizeibehörden, das Industrie- und Gewerbeinspektorat und das Feuerschutzamt sind zur Zusammenarbeit verpflichtet.
 
-5.
+<sup>2</sup> Pläne und andere Unterlagen für Bauten und Anlagen, in denen explosionsgefährliche Stoffe gelagert oder verarbeitet werden, sind bei der zuständigen Gemeindebehörde einzureichen. Diese holt die Stellungnahme des Polizeikommandos ein.
 
-941.41
+###### § 8 Inkrafttreten
 
-Erwerbsscheine:
-a. Sprengmittel
-bis 0 §0005 kg und/oder 00100 Sprengkapseln
-Fr. 2.–,
-bis 00025 kg und/oder 00500 Sprengkapseln
-Fr. 5.–,
-bis 00 50 kg und/oder 01 000 Sprengkapseln
-Fr. 10.–,
-bis 0 0 100 kg und/oder 02 000 Sprengkapseln
-Fr. 20.–,
-bis 0 0 500 kg und/oder 10 000 Sprengkapseln
-Fr. 30.–,
-bis0 1 000 kg und/oder 20 000 Sprengkapseln
-Fr. 40.–,
-über 1 000 kg und/oder 20 000 Sprengkapseln
-Fr. 50.–,
-b. pyrotechnische Gegenstände
-bis 0 000 5 kg Bruttogewicht
-Fr. 2.–,
-über 000 5 kg bis 100 kg Bruttogewicht
-Fr. 10.–,
-über 0 100 kg Bruttogewicht
-Fr. 50.–;
-besondere Kontrollen
-Fr. 50.– bis 200.–.
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Bundesrat mit der Publikation im Amtsblatt in Kraft[^3].
 
-§ 7
-1 Die für den Vollzug der Sprengstoffgesetzgebung zuständigen Stellen,
-die Baupolizeibehörden, das Industrie- und Gewerbeinspektorat und das
-Feuerschutzamt sind zur Zusammenarbeit verpflichtet.
-2 Pläne und andere Unterlagen für Bauten und Anlagen, in denen
-explosionsgefährliche Stoffe gelagert oder verarbeitet werden, sind bei
-der zuständigen Gemeindebehörde einzureichen. Diese holt die Stellungnahme des Polizeikommandos ein.
-§ 8
-Diese Verordnung tritt nach der Genehmigung durch den Bundesrat mit
-der Publikation im Amtsblatt in Kraft.
+51/1982
 
-2/1999
+# Änderungstabelle - Nach Paragraph
 
-Zusammenarbeit
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 26.10.1982 | 23.12.1982 | Erstfassung | 51/1982 |
+| § 1 | 26.02.1991 | 01.01.1991 | Titel geändert | 9/1991 |
+| § 2 Abs. 1, 1. | 21.09.2010 | 01.01.2011 | geändert | 38/2010 |
+| § 2 Abs. 1, 2. | 21.09.2010 | 01.01.2011 | geändert | 38/2010 |
+| § 3 | 21.09.2010 | 01.01.2011 | aufgehoben | 38/2010 |
 
-Inkrafttreten
-
-3
+[^1]: SR 941.41
+[^2]: Jetzt Politische Gemeinden.
+[^3]: Vom Bundesrat genehmigt am 7. Dezember 1982.
