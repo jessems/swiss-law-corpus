@@ -1,0 +1,484 @@
+---
+jurisdiction: "BE"
+number: "164.214"
+title: "Geschäftsreglement der regionalen Schlichtungsbehörde Oberland"
+lang: "de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/133111/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23715"
+format: "pdf"
+---
+
+1
+
+164.214
+
+Geschäftsreglement der regionalen Schlichtungsbehörde Oberland
+(GeschR SB BO)
+vom 09.11.2010 (Stand 01.01.2011)
+
+Die regionale Schlichtungsbehörde Oberland,
+in Ausführung von Artikel 12 i. V. m. Artikel 15 des Gesetzes vom 11. Juni 2009
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft
+(GSOG)1),
+beschliesst:
+
+1 Stellung und Organisation
+Art. 1
+Stellung
+1
+Unter Vorbehalt der Aufgaben und Befugnisse der Justizleitung, des Obergerichts und des Regionalgerichts Oberland ist die Schlichtungsbehörde in Verwaltung und Organisation selbstständig.
+2
+
+Wo nötig, spricht sich die Geschäftsleiterin oder der Geschäftsleiter mit den
+Leitungsorganen der übrigen in der Region Oberland ansässigen Zivil- und
+Strafgerichtsbehörden und dem Obergericht ab.
+Art. 2
+Grundsätze der Selbstverwaltung
+1
+Die Grundsätze der Führungs-, Leistungs- und Kostenorientierung gemäss
+Artikel 3 Absatz 2, 4 und 5 des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)2) sind von sämtlichen leitenden Personen und Organen der Schlichtungsbehörde zu beachten und sinngemäss
+umzusetzen.
+2
+
+Die Schlichtungsbehörde bekennt sich gegen innen und aussen zum Grundsatz der Transparenz und zum Recht auf Information, unter Beachtung des
+Amtsgeheimnisses und des Datenschutzes.
+
+1)
+
+BSG 161.1
+BSG 620.0
+* Änderungstabellen am Schluss des Erlasses
+11-86
+2)
+
+164.214
+
+2
+
+2 Organe der regionalen Schlichtungsbehörde Oberland
+Art. 3
+Organe
+1
+Die Organe der Schlichtungsbehörde sind:
+a
+b
+c
+d
+
+die Vorsitzendenkonferenz,
+die Geschäftsleiterin oder der Geschäftsleiter,
+die Stellvertreterin oder der Stellvertreter der Geschäftsleiterin oder des
+Geschäftsleiters,
+die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber.
+
+2.1 Vorsitzendenkonferenz
+Art. 4
+Zusammensetzung und Stimmrecht
+1
+Alle der Schlichtungsbehörde durch das Obergericht zugeteilten ordentlich
+gewählten Vorsitzenden bilden die Vorsitzendenkonferenz.
+2
+
+Jede und jeder Vorsitzende verfügt unabhängig vom Beschäftigungsgrad über
+eine Stimme.
+3
+
+Die ausserordentlich eingesetzten Vorsitzenden können mit beratender Stimme an der Vorsitzendenkonferenz teilnehmen. Ab einer Einsatzdauer von
+sechs Monaten sind sie wie die ordentlich gewählten Vorsitzenden stimmberechtigt.
+4
+
+Die Geschäftsleiterin oder der Geschäftleiter übernimmt den Vorsitz der Vorsitzendenkonferenz.
+Art. 5
+Aufgaben
+1
+Die Vorsitzendenkonferenz beantragt dem Obergericht die Wahl einer oder eines Vorsitzenden als Geschäftsleiterin oder Geschäftsleiter für eine Dauer von
+drei Jahren (Art. 86 Abs. 2 GSOG).
+2
+
+Sie wählt
+
+a
+
+die Stellvertreterin oder den Stellvertreter der Geschäftsleiterin oder des
+Geschäftsleiters,
+b
+die leitende Gerichtsschreiberin oder den leitenden Gerichtsschreiber.
+3
+Sie ist für die Anstellung und die Festlegung des Beschäftigungsgrads des
+übrigen Personals zuständig.
+4
+5
+
+Sie legt den Umfang, die Art und die Organisation der Rechtsberatung fest.
+
+Sie legt die Entlastung von den ordentlichen Aufgaben für die Geschäftsleiterin oder den Geschäftsleiter und dessen Stellvertretung fest.
+
+3
+
+164.214
+
+6
+
+Sie legt die Entlastung von den ordentlichen Aufgaben für die leitende Gerichtsschreiberin oder den leitenden Gerichtsschreiber fest.
+7
+
+Sie ist für die Erarbeitung der Ressourcenvereinbarung mit dem Obergericht
+zuständig.
+8
+
+Sie ist unter Vorbehalt der Genehmigung des Obergerichts zuständig für den
+Erlass und die Änderung dieses Geschäftsreglements.
+Art. 6
+Einberufung, Traktandierung
+1
+Die Vorsitzendenkonferenz wird von der Geschäftsleiterin oder dem Geschäftsleiter einberufen,
+a
+b
+
+sobald ein Geschäft zur Beurteilung ansteht,
+wenn zwei Vorsitzende dies verlangen, wobei dieser Antrag der Geschäftsleiterin oder dem Geschäftsleiter zusammen mit den zu traktandierenden Geschäften einzureichen ist,
+c
+mindestens aber einmal pro Jahr.
+2
+Die Teilnahmeberechtigten werden schriftlich (auch per E-Mail) zu den Sitzungen einberufen.
+3
+
+Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber nimmt an
+den Sitzungen mit beratender Stimme teil.
+4
+
+Die Einberufung hat in der Regel zehn Tage vor dem Sitzungstag zu erfolgen,
+unter Beilegung der Traktanden und allfälliger Unterlagen.
+Art. 7
+Beschlussfassung
+1
+Die Vorsitzendenkonferenz beschliesst mit der relativen Mehrheit der abgegebenen Stimmen. Damit ein Beschluss gültig zustande kommt, muss mehr als
+die Hälfte aller Mitglieder an der Sitzung teilnehmen.
+2
+
+a
+
+Bei Stimmengleichheit entscheidet
+
+bei Beschlüssen: der Stichentscheid der Geschäftsleiterin oder des Geschäftsleiters;
+b
+bei Wahlen: das Los.
+3
+Zirkulationsbeschlüsse sind zulässig. Die Stimmabgabe erfolgt in diesem Fall
+schriftlich (auch per E-Mail) durch entsprechende Erklärung an die Geschäftsleiterin oder den Geschäftsleiter.
+
+164.214
+
+4
+
+2.2 Die Geschäftsleiterin oder der Geschäftsleiter
+Art. 8
+Aufgaben
+1
+Die Geschäftsleiterin oder der Geschäftsleiter sorgt für den ordnungsgemässen Geschäftsgang der Schlichtungsbehörde. Sie oder er ist verantwortlich für
+die Verwaltung der Schlichtungsbehörde und zuständig für alle Angelegenheiten, die nicht einem anderen Organ zugewiesen sind, insbesondere für
+a
+b
+c
+d
+e
+f
+g
+h
+i
+k
+l
+m
+n
+o
+p
+q
+r
+s
+
+die Vertretung der Schlichtungsbehörde gegenüber dem Obergericht und
+gegen aussen,
+die Erarbeitung und den Abschluss der Vereinbarung mit dem Regionalgericht Oberland,
+die Vertretung der Schlichtungsbehörde im Regionalgericht Oberland und
+die Wahrung deren Interessen in der Erweiterten Geschäftsleitung,
+die Bewirtschaftung der der Schlichtungsbehörde zur Verfügung stehenden Ressourcen,
+das Personalwesen der Schlichtungsbehörde, soweit nicht die Vorsitzendenkonferenz zuständig ist,
+das Sicherstellen einer hohen fachlichen und sozialen Kompetenz der Mitarbeiterinnen und Mitarbeiter,
+das Führen der Jahresgespräche mit der Stellvertreterin oder dem Stellvertreter, mit den Vorsitzenden, den Gerichtsschreiberinnen und Gerichtsschreibern und den Gerichtssekretärinnen und Gerichtssekretären,
+die Aufsicht über den Sekretariatsbetrieb,
+die Aufsicht über das Rechnungswesen,
+die Regelung über den Belastungsausgleich unter den Vorsitzenden,
+den Entscheid über die Aushilfe von Vorsitzenden in anderen Gerichtsund Schlichtungsbehörden,
+den Einsatz von Aushilfen aus anderen Behörden,
+die Einberufung und die Leitung der Sitzungen der Vorsitzendenkonferenz,
+den Vollzug der Beschlüsse der Vorsitzendenkonferenz,
+die Pflege des Kontakts mit den Fachrichterinnen und Fachrichtern und
+deren Information,
+die Festlegung der Grundsätze betreffend Registratur, Dossierführung und
+Archivierung,
+die Gewährleistung einer den Bedürfnissen angepassten Weiterbildung,
+die Ausarbeitung und Verabschiedung des Sicherheitskonzepts und der
+Hausordnung,
+
+5
+
+164.214
+
+t
+
+die Umsetzung der Datenschutzgesetzgebung, soweit diese anwendbar
+ist,
+u
+die Sicherung der elektronischen Daten, insbesondere durch den Erlass
+von Zugangsbeschränkungen und Weisungen.
+2
+Sie oder er kann die Erledigung von Geschäften und Aufgaben der leitenden
+Gerichtsschreiberin, dem leitenden Gerichtsschreiber oder einzelnen Vorsitzenden übertragen.
+Art. 9
+Stellvertreterin oder Stellvertreter
+1
+Die Stellvertreterin oder der Stellvertreter unterstützt die Geschäftsleiterin
+oder den Geschäftsleiter bei der Aufgabenerfüllung und vertritt sie oder ihn im
+Verhinderungsfall.
+
+2.3 Leitende Gerichtsschreiberin oder leitender Gerichtsschreiber
+Art. 10
+1
+Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber unterstützt die Geschäftsleiterin oder den Geschäftsleiter und führt an den Sitzungen der Vorsitzendenkonferenz das Protokoll.
+2
+
+Sie oder er koordiniert und delegiert die Zusatzaufgaben der Gerichtsschreiberinnen und Gerichtsschreiber sowie der Gerichtssekretärinnen und Gerichtssekretäre.
+3
+
+Die weiteren Aufgaben werden auf Vorschlag der Geschäftsleiterin oder des
+Geschäftsleiters durch die Vorsitzendenkonferenz definiert.
+
+2.4 Sekretariatsleitung
+Art. 11
+1
+Das Sekretariat verfügt über eine Leiterin oder einen Leiter.
+2
+
+a
+b
+
+Sie oder er ist zuständig für
+die Lernendenbetreuung,
+weitere ihr oder ihm übertragene besondere Aufgaben.
+
+2.5 Zeichnungsberechtigung und Finanzkompetenzen
+Art. 12
+Zeichnungsberechtigung
+1
+Bei Geschäften, die in die Zuständigkeit der Schlichtungsbehörde fallen, unterzeichnet die Geschäftsleiterin oder der Geschäftsleiter.
+
+164.214
+
+6
+
+2
+
+Im Übrigen richtet sich die Zeichnungsberechtigung nach den zugewiesenen
+Aufgaben. Eine Delegation ist möglich.
+3
+
+Vorbehalten bleiben andere anwendbare Bestimmungen.
+
+Art. 13
+Finanzkompetenzen
+1
+Die Geschäftsleiterin oder der Geschäftsleiter oder deren oder dessen Stellvertreterin oder Stellvertreter entscheidet über einmalige Ausgaben bis zu einer
+Höhe von 10 000 Franken in eigener Kompetenz.
+
+2.6 Protokollierung und Information
+Art. 14
+Grundsatz
+1
+Die Geschäftsleiterin oder der Geschäftsleiter informiert das Personal in geeigneter Form über ihre oder seine Tätigkeit.
+Art. 15
+Protokoll
+1
+Über die Anträge und Beschlüsse der Vorsitzendenkonferenz ist ein Protokoll
+zu verfassen, das in geraffter Form gleichzeitig auch Aufschluss über die Beratungen gibt.
+2
+
+Das Protokoll ist den Vorsitzenden innert fünf Tagen seit der Sitzung schriftlich
+(per E-Mail) zuzustellen.
+3
+
+Allfällige Ergänzungen und Berichtigungen sind innert fünf Tagen schriftlich
+geltend zu machen.
+4
+
+Dem übrigen Personal sind die Beschlüsse durch Protokollauszüge oder in
+anderer geeigneter Form durch die Geschäftsleiterin oder den Geschäftsleiter
+mitzuteilen.
+Art. 16
+Einsicht in Akten
+1
+Die Vorsitzenden haben Zugang zu allen Akten der Vorsitzendenkonferenz.
+2
+
+Sie haben Akteneinsicht in die Akten der Geschäftsleiterin oder des Geschäftsleiters, soweit sie persönlich betroffen sind oder wenn sie diese zur Ausübung ihrer Aufgaben benötigen.
+
+3 Verschiedene Bestimmungen
+Art. 17
+Tätigkeiten bei der Schlichtungsbehörde
+1
+Bei der Schlichtungsbehörde sind tätig:
+a
+
+die ordentlich gewählten Vorsitzenden,
+
+7
+
+164.214
+
+b
+c
+d
+
+die vom Obergericht eingesetzten ausserordentlichen Vorsitzenden,
+die Gerichtsschreiberinnen und die Gerichtsschreiber,
+die paritätischen Vertreterinnen und Vertreter für die arbeitsrechtlichen
+und mietrechtlichen Streitigkeiten (Fachrichterinnen und Fachrichter),
+die Gerichtssekretärinnen und Gerichtssekretäre,
+die Rechtspraktikantinnen und Rechtspraktikanten und die Lernenden.
+
+e
+f
+
+Art. 18
+Aufgaben der Vorsitzenden
+1
+Die Vorsitzenden sorgen für eine qualitativ hochwertige und effiziente Rechtsberatung und Schlichtung.
+2
+
+Sie erfüllen weitere, ihnen in der Gesetzgebung übertragene Aufgaben.
+
+Art. 19
+Beschäftigungsgrad
+1
+Der Beschäftigungsgrad der Vorsitzenden wird bei der Wahl durch den
+Grossen Rat festgesetzt. Über Änderungen des Beschäftigungsgrads während
+der Amtsdauer entscheidet die Geschäftsleitung des Obergerichts. Es besteht
+kein Anspruch auf Änderung des Beschäftigungsgrads.
+Art. 20
+Nebenbeschäftigungen und öffentliche Ämter
+1
+Gesuche von Vorsitzenden um Bewilligung von Nebenbeschäftigungen oder
+öffentlichen Ämtern sind mit allen nötigen Angaben bei der Geschäftsleiterin
+oder beim Geschäftsleiter einzureichen. Diese oder dieser übermittelt sie zusammen mit ihren oder seinen Bemerkungen und einem allfälligen Antrag an
+die Geschäftsleitung des Obergerichts.
+Art. 21
+Sicherheit
+1
+Die Geschäftsleiterin oder der Geschäftsleiter ist befugt, Anordnungen zum
+Schutz von Personen und Sachwerten zu erlassen, insbesondere generelle
+Eingangskontrollen zum Gebäude und zu den Gerichtssälen anzuordnen, Personen- und Gepäckkontrollen zu veranlassen sowie Personen aus dem Gebäude zu weisen.
+2
+
+Im Einzelfall können Sicherheitsmassnahmen auch durch die jeweiligen präsidierenden Vorsitzenden angeordnet werden, soweit möglich in Absprache mit
+der Geschäftsleiterin oder dem Geschäftsleiter.
+Art. 22
+Amtsgeheimnis
+1
+Alle Mitarbeiterinnen und Mitarbeiter sind bezüglich Tatsachen, von denen sie
+in der Ausübung ihrer dienstlichen Tätigkeit an der Schlichtungsbehörde Kenntnis erhalten, zur Verschwiegenheit verpflichtet.
+
+164.214
+
+8
+
+2
+
+Das Amtsgeheimnis gilt auch für Sachverständige, Dolmetscherinnen und
+Dolmetscher sowie weitere Mitwirkende. Diese sind durch die Verfahrensleitung auf die Schweigepflicht und die strafrechtlichen Folgen bei deren Verletzung aufmerksam zu machen.
+3
+
+Über die Entbindung vom Amtsgeheimnis entscheidet die Geschäftsleitung
+des Obergerichts.
+Art. 23
+Kleidung
+1
+Zu den Sitzungen der Schlichtungsbehörde erscheinen die Vorsitzenden, die
+Gerichtsschreiberinnen und Gerichtsschreiber, die Gerichtssekretärinnen und
+Gerichtssekretäre, die Fachrichterinnen und Fachrichter sowie die Vertreterinnen und Vertreter der Parteien in schicklicher Kleidung.
+Art. 24
+Konfliktregelung
+1
+Konflikte zwischen Mitarbeiterinnen und Mitarbeitern werden nach Möglichkeit
+intern beigelegt.
+2
+
+Die Beteiligten sind gehalten, zunächst das Gespräch unter sich und der von
+der Geschäftsleiterin oder dem Geschäftsleiter ernannten Ansprechperson zu
+suchen.
+3
+
+Kann keine Einigung erzielt werden, wird die Angelegenheit der Geschäftsleiterin oder dem Geschäftsleiter unterbreitet. Diese oder dieser trifft geeignete
+Massnahmen. Sie oder er kann das Obergericht einbeziehen.
+4
+
+Handelt es sich um eine Angelegenheit, die im Rahmen der Aufsicht von Bedeutung sein kann, so informiert die Geschäftsleiterin oder der Geschäftsleiter
+das Obergericht.
+
+4 Schlussbestimmungen
+Art. 25
+1
+Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+2
+
+Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
+
+Thun, 9. November 2010
+
+Im Namen der regionalen Schlichtungsbehörde Oberland
+Die Geschäftsleiterin: von Samson
+
+9
+
+164.214
+
+Von der Geschäftsleitung des Obergerichts genehmigt am 18. November 2010.
+
+164.214
+
+10
+
+Änderungstabelle - nach Beschluss
+Beschluss
+09.11.2010
+
+Inkrafttreten
+01.01.2011
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+11-86
+
+11
+
+164.214
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+09.11.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+11-86
