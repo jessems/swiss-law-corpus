@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.422"
 title: "Verordnung zum Schutze des Lützelsees, des Seeweidsees und des Uetzikerrietes"
 lang: "de"
-version: "1998-08-01"
-source: "https://www.lexfind.ch/tolv/120453/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/120456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21805"
 format: "pdf"
 ---
@@ -22,43 +22,46 @@ gestützt auf § 182 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuc
 verordnet:
 
 I. Geltungsbereich
-§ 1. Das Gebiet des Lützelsees, des Seeweidsees und des Uetzikerrietes (Gemeinde Hombrechtikon) wird als geschützt erklärt.
-Das Schutzgebiet wird in vier Zonen eingeteilt, nämlich:
-I. Zone: See- und Strandgebiet;
-II. Zone: Naturschutzgebiet;
-III. Zone: Landschaftsschutzgebiet;
+§ 1. 1 Das Gebiet des Lützelsees, des Seeweidsees und des Uetzikerrietes (Gemeinde Hombrechtikon) wird als geschützt erklärt.
+2 Das Schutzgebiet wird in vier Zonen eingeteilt, nämlich:
+I. Zone: See- und Strandgebiet,
+II. Zone: Naturschutzgebiet,
+III. Zone: Landschaftsschutzgebiet,
 IV. Zone: Wald.
-§ 2. Die Grenzen des Geltungsbereiches des Gebietes und der
+§ 2. 1 Die Grenzen des Geltungsbereiches des Gebietes und der
 einzelnen Zonen sind in dem der Verordnung beigegebenen Zonenplan dargestellt.
-Der Plan ist Bestandteil der Verordnung.
+2 Der Plan ist Bestandteil der Verordnung.
 
 II. Vorschriften für die I. Zone
 § 3. Die I. Zone umfasst das See- und Strandgebiet des Lützelsees
 und des Seeweidsees.
-§ 4. Das Betreten des Ufers dieser beiden Seen, auch zum
-Zwecke des Badens, ist nur an den hiefür besonders bezeichneten Stellen gestattet.
-§ 5. Alle Vorkehren, durch welche das Ufergelände oder der
+§ 4. Das Betreten des Ufers dieser beiden Seen, auch zum Zwecke
+des Badens, ist nur an den hiefür besonders bezeichneten Stellen gestattet.
+§ 5. 1 Alle Vorkehren, durch welche das Ufergelände oder der
 Pflanzenbestand beschädigt werden können, sind verboten.
 
-1.4.99 - 24
+1. 1. 11 - 71
 
 1
 
 702.422
-–
-–
-–
-–
-–
 
 Schutz des Lützelsees, Seeweidsees, Uetzikerrietes – V
 
+2
+
+–
+–
+–
+–
+–
+
 Insbesondere sind verboten:
-Das Befahren der Gewässer mit Booten aller Art;
+Das Befahren der Gewässer mit Booten aller Art,
 das Betreten oder Beschädigen der Bestände von Uferpflanzen,
-insbesondere von Schilf, Binsen und Seerosen;
-das Besteigen der schwimmenden Inseln im Lützelsee;
-das Entfernen von Pflanzen und Pflücken von Blumen aller Art;
+insbesondere von Schilf, Binsen und Seerosen,
+das Besteigen der schwimmenden Inseln im Lützelsee,
+das Entfernen von Pflanzen und Pflücken von Blumen aller Art,
 das Anfachen von Feuer.
 
 § 6. Die Ausübung von Jagd und Fischerei ist im Rahmen der hiefür geltenden Vorschriften gestattet.
@@ -67,22 +70,22 @@ III. Vorschriften für die II. Zone
 § 7. Die II. Zone umfasst die nähere Umgebung des Lützelsees
 und des Seeweidsees sowie das Uetzikerriet.
 § 8. Das Betreten dieser Zone ist Unberechtigten nur auf den hiefür freigegebenen und besonders bezeichneten Wegen gestattet.
-§ 9. Das Pflücken und Ausgraben von wildwachsenden Pflanzen
+§ 9. 1 Das Pflücken und Ausgraben von wildwachsenden Pflanzen
 ist verboten.
-Das Entfernen, Versetzen und Neuanpflanzen von Bäumen und
+2 Das Entfernen, Versetzen und Neuanpflanzen von Bäumen und
 Sträuchern bedarf einer Bewilligung der Direktion der öffentlichen
 Bauten.
-§ 10. Alle Vorkehren und Einrichtungen, die im Landschaftsbild
+§ 10. 1 Alle Vorkehren und Einrichtungen, die im Landschaftsbild
 in Erscheinung treten, Pflanzenbestände schädigen oder gefährden
 oder die Beschaffenheit des Bodens verändern können, sind verboten.
-Insbesondere sind verboten:
+2 Insbesondere sind verboten:
 – Das Errichten von Bauten aller Art, von Mauern, Einfriedigungen
-(ausser von Weidhägen), Reklamevorrichtungen, Antennen, Freileitungen und dergleichen;
+(ausser von Weidhägen), Reklamevorrichtungen, Antennen, Freileitungen und dergleichen,
 – das Zelten und Kampieren ausserhalb der hiezu vom Regierungsrat bewilligten Plätze sowie das Überlassen von Standplätzen zur
-Aufstellung von Wohnwagen, Zelten und dergleichen ohne Bewilligung des Regierungsrates;
-– Abgrabungen und Ablagerungen aller Art;
-– Vornahme von Entwässerungen;
-– Düngung der Riedflächen;
+Aufstellung von Wohnwagen, Zelten und dergleichen ohne Bewilligung des Regierungsrates,
+– Abgrabungen und Ablagerungen aller Art,
+– Vornahme von Entwässerungen,
+– Düngung der Riedflächen,
 – Anfachen von Feuer.
 
 2
@@ -96,31 +99,31 @@ wurde, ist unter Vorbehalt des § 10 gestattet.
 
 IV. Vorschriften für die III. Zone
 § 12. Die III. Zone umfasst das übrige, nicht bewaldete Schutzgebiet.
-§ 13. Für alle Vorkehren und Einrichtungen, die im Orts- oder
+§ 13. 1 Für alle Vorkehren und Einrichtungen, die im Orts- oder
 Landschaftsbild in Erscheinung treten, ist eine Bewilligung der Direktion der öffentlichen Bauten erforderlich.
-Insbesondere sind bewilligungspflichtig:
-– Das Erstellen und Verändern von Bauten aller Art;
-– das Errichten von Mauern, Einfriedigungen (ausser Weidhägen);
+2 Insbesondere sind bewilligungspflichtig:
+– Das Erstellen und Verändern von Bauten aller Art,
+– das Errichten von Mauern, Einfriedigungen (ausser Weidhägen),
 – das Zelten und Kampieren sowie das Überlassen von Standplätzen
-zur Aufstellung von Wohnwagen, Zelten und dergleichen;
-– das Aufstellen von Reklamevorrichtungen, Antennen, Freileitungen;
-– Abgrabungen und Ablagerungen aller Art;
-– das Entfernen von wildwachsenden Bäumen und Gebüschgruppen;
-– Aufforstungen;
-– Bachverbauungen;
-– die Anlage von Strassen und Wegen;
+zur Aufstellung von Wohnwagen, Zelten und dergleichen,
+– das Aufstellen von Reklamevorrichtungen, Antennen, Freileitungen,
+– Abgrabungen und Ablagerungen aller Art,
+– das Entfernen von wildwachsenden Bäumen und Gebüschgruppen,
+– Aufforstungen,
+– Bachverbauungen,
+– die Anlage von Strassen und Wegen,
 – das Anlegen und Erweitern von Strandbädern und Campingplätzen.
-Die Bewilligung darf nur erteilt werden, wenn die beabsichtigten
+3 Die Bewilligung darf nur erteilt werden, wenn die beabsichtigten
 Vorkehren weder das Orts- oder Landschaftsbild beeinträchtigen noch
 in anderer Weise den Wert des Schutzgebietes vermindern.
 § 14. Nicht bewilligungspflichtig sind die für die herkömmliche
 Bestellung von Wald, Feld und Garten nötigen Vorkehren.
-§ 15. Bauten haben von Bächen beidseits einen Abstand von
+§ 15. 1 Bauten haben von Bächen beidseits einen Abstand von
 15 m, von der Bachmitte aus gemessen, einzuhalten.
-Vom Wald haben sämtliche Bauten einen Abstand von 30 m einzuhalten.
-Längs bewaldeten Bächen gilt der Waldabstand.
+2 Vom Wald haben sämtliche Bauten einen Abstand von 30 m einzuhalten.
+3 Längs bewaldeten Bächen gilt der Waldabstand.
 
-1.4.99 - 24
+1. 1. 11 - 71
 
 3
 
@@ -131,10 +134,10 @@ Schutz des Lützelsees, Seeweidsees, Uetzikerrietes – V
 V. Vorschriften für die IV. Zone
 § 16. In diese Zone fallen alle Waldparzellen ohne Rücksicht auf
 die Eigentumsverhältnisse.
-§ 17. Rodungsbewilligungen dürfen nur vom Regierungsrat und
+§ 17. 1 Rodungsbewilligungen dürfen nur vom Regierungsrat und
 nur dann erteilt werden, wenn weder durch die Rodung noch durch die
 an der betreffenden Stelle geplanten Massnahmen eine Beeinträchtigung des Orts- und Landschaftsbildes eintritt.
-Kahlschlagsbewilligungen dürfen nur mit Zustimmung des kantonalen Forstdienstes4 und nur dann erteilt werden, wenn durch den
+2 Kahlschlagsbewilligungen dürfen nur mit Zustimmung des kantonalen Forstdienstes4 und nur dann erteilt werden, wenn durch den
 Kahlschlag keine Beeinträchtigung des Landschaftsbildes eintritt.
 
 VI. Bewilligungsverfahren
@@ -157,11 +160,11 @@ Schutz des Lützelsees, Seeweidsees, Uetzikerrietes – V
 
 702.422
 
-§ 22. Bei Übertretung der Vorschriften dieser Verordnung kann
+§ 22. 1 Bei Übertretung der Vorschriften dieser Verordnung kann
 die Direktion der öffentlichen Bauten Wiederherstellung des früheren
 Zustandes verlangen. Wird einem solchen Befehl keine Folge gegeben,
 so ist die Direktion der öffentlichen Bauten berechtigt, die notwendigen Massnahmen auf Kosten des Fehlbaren durchführen zu lassen.
-Daneben können Übertretungen der Vorschriften dieser Verordnung mit Polizeibusse bis auf Fr. 1000 bestraft werden, sofern nicht die
+2 Daneben können Übertretungen der Vorschriften dieser Verordnung mit Busse5 bis auf Fr. 1000 bestraft werden, sofern nicht die
 Bestimmungen des Strafgesetzbuches3 zur Anwendung gelangen.
 § 23. Gesetze und Verordnungen des Bundes, des Kantons oder
 der Gemeinden, die über die Bestimmungen dieser Verordnung hinausgehen, bleiben vorbehalten.
@@ -170,13 +173,15 @@ der Gemeinden, die über die Bestimmungen dieser Verordnung hinausgehen, bleiben
 1
 
 OS 42, 565 und GS V, 219.
-230.
+LS 230.
 3 SR 311.0.
 4 Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 638). In Kraft seit 1. August
 1998.
+5 Fassung gemäss RRB vom 3. November 2010 (OS 65, 809; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
 2
 
-1.4.99 - 24
+1. 1. 11 - 71
 
 5
 
