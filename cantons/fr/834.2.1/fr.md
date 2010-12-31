@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.1"
 title: "Gesetz über Pflegeheime für Betagte"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/27766/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/27770/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5947"
 format: "pdf"
 ---
@@ -44,21 +44,23 @@ Définition
 l’état de santé exige des soins infirmiers et une surveillance continue.
 titre exceptionnel, il peut accueillir des personnes qui, n’étant pas
 encore en âge AVS mais au bénéfice d’une rente de l’assurance-invalidité,
-
+sont atteintes d’un handicap physique ou d’une maladie qui laisse entrevoir
+une invalidité durable et un séjour définitif en milieu institutionnel.
+3 Le Conseil d’Etat peut prévoir d’autres exceptions.
 2 A
 
 1
 
 Etablissements médico-sociaux pour personnes âgées – L
 
+Art. 4
+
 834.2.1
 
-sont atteintes d’un handicap physique ou d’une maladie qui laisse entrevoir
-une invalidité durable et un séjour définitif en milieu institutionnel.
-3 Le Conseil d’Etat peut prévoir d’autres exceptions.
-Art. 4
 Planification
+
 1 Le Conseil d’Etat établit une planification des EMS, après consultation
+
 des milieux intéressés. Il tient compte des autres établissements et
 organisations qui hébergent ou s’occupent des personnes âgées.
 2 La planification a pour but d’évaluer les besoins de la population et de
@@ -72,9 +74,9 @@ Art. 5
 
 Reconnaissance
 a) En général
-1 Les établissements peuvent figurer sur la liste des EMS reconnus s’ils
-sont inclus dans la planification, s’ils garantissent des prestations de
-qualité et disposent du personnel en nombre proportionnel aux soins et à
+1 Les établissements peuvent figurer sur la liste des EMS reconnus s’ils sont
+inclus dans la planification, s’ils garantissent des prestations de qualité et
+disposent du personnel en nombre proportionnel aux soins et à
 l’accompagnement que nécessitent les résidants.
 2 La reconnaissance, selon l’alinéa 1, peut ne s’appliquer qu’à une partie de
 l’établissement.
@@ -83,39 +85,43 @@ résidants et l’effectif requis en personnel de soins et d’accompagnement. I
 fixe également les conditions minimales de reconnaissance. L’autorisation
 d’exploitation au sens de la loi sur la santé demeure réservée.
 Art. 6
+
 b) Conditions relatives à la sécurité des résidants
+
+1 La
+
 présence de personnel qualifié pour prodiguer des soins doit être
 garantie 24 heures sur 24.
 2 Sur demande motivée de l’établissement, des dérogations peuvent être
 accordées. Le règlement d’exécution fixe les conditions auxquelles ces
 dérogations sont accordées.
-1 La
+Art. 7
+Surveillance médicale
+La Direction en charge des institutions de santé 1) (ci-après : la Direction)
+exerce la surveillance de l’activité médicale et de soins des EMS au sens de
+la loi sur la santé.
+1) Actuellement : Direction de la santé et des affaires sociales.
 
 2
 
 Etablissements médico-sociaux pour personnes âgées – L
 
+Art. 8
+
 834.2.1
 
-Art. 7
-Surveillance médicale
-La Direction en charge des institutions de santé 1) (ci-après : la Direction)
-exerce la surveillance de l’activité médicale et de soins des EMS au sens
-de la loi sur la santé.
-1) Actuellement : Direction de la santé et des affaires sociales.
-
-Art. 8
 Commission consultative
+
 1 Le Conseil d’Etat nomme une commission consultative de neuf membres
+
 en matière d’EMS.
 2 Cette commission a pour tâche de conseiller le Conseil d'Etat et la
-Direction dans toutes les questions liées aux activités et au financement
-des institutions et à la prise en charge des personnes âgées.
+Direction dans toutes les questions liées aux activités et au financement des
+institutions et à la prise en charge des personnes âgées.
 3 Elle représente tous les milieux intéressés, notamment les communes, les
-assureurs-maladie, les institutions et les personnes âgées. Pour les
-membres représentant les personnes âgées, la limite d’âge prévue dans la
-loi réglant la durée des fonctions publiques accessoires n’est pas
-applicable.
+assureurs-maladie, les institutions et les personnes âgées. Pour les membres
+représentant les personnes âgées, la limite d’âge prévue dans la loi réglant
+la durée des fonctions publiques accessoires n’est pas applicable.
 Art. 9
 
 Communes
@@ -125,26 +131,27 @@ l’accueil des personnes âgées qui ne peuvent plus mener une existence
 indépendante.
 2 A cet effet, elles appliquent la planification des EMS.
 Art. 10
+
 b) Collaboration
-1 Pour remplir leurs obligations, les communes qui ne sont pas
-propriétaires d’un EMS constituent une ou des associations conformément
-à la loi sur les communes.
+
+1 Pour remplir leurs obligations, les communes qui ne sont pas propriétaires
+
+d’un EMS constituent une ou des associations conformément à la loi sur les
+communes.
 2 Seules ou en association, les communes peuvent passer des conventions
 avec des établissements publics ou privés.
 CHAPITRE 2
 Frais d’investissements et frais financiers
 Art. 11
+
 Libre choix du lieu de séjour
+
 La personne âgée choisit librement l’EMS du canton de Fribourg dans
 lequel elle désire séjourner.
-3
-
-Etablissements médico-sociaux pour personnes âgées – L
-
-834.2.1
-
 Art. 12
+
 Frais d’investissements
+
 Les frais d’investissements des immeubles et les frais financiers des EMS
 sont à la charge des communes.
 Art. 13
@@ -153,18 +160,33 @@ Commission de district
 a) Composition
 1 Chaque district dispose d’une commission des EMS (ci-après : la
 commission), composée de cinq membres.
+3
+
+Etablissements médico-sociaux pour personnes âgées – L
+
+834.2.1
+
 2 Le préfet nomme et préside en principe la commission. Les membres sont
+
 nommés pour une période législative.
 3 Les membres de la commission doivent représenter les milieux intéressés.
 4 Les frais de fonctionnement de la commission sont supportés par les
-communes du district, au prorata de leur population et de l’indice de leur
-capacité financière.
+communes du district, qui en déterminent la clé de répartition
+conformément aux règles applicables au mode de collaboration
+intercommunale choisi. Le délai transitoire prévu à l'article 22 al. 1 de la loi
+du 16 novembre 2009 sur la péréquation financière intercommunale (LPFI)
+s'applique par analogie.
 Art. 14
+
 b) Tâches
+
 1 La commission a les tâches suivantes :
-a) elle répartit entre les communes du district les frais financiers d’un
-séjour. La répartition est faite au prorata de leur population et de
-l’indice de leur capacité financière ;
+
+a) elle répartit les frais financiers d’un séjour entre les communes ayant
+constitué un pot commun à cet effet, selon la clé de répartition
+déterminée par les communes de manière conforme aux règles
+applicables au mode de collaboration intercommunale choisi. Le délai
+transitoire prévu à l'article 22 al. 1 LPFI s'applique par analogie ;
 b) elle préavise annuellement, à l’intention de la Direction, le calcul des
 frais financiers effectifs de chaque EMS de district mentionné dans la
 liste des EMS et transmet à celle-là un rapport y relatif ;
@@ -178,25 +200,27 @@ Art. 15
 
 Prise en compte des frais financiers
 
-1 Les frais financiers d’un établissement ne peuvent être mis à la charge
+1 Les frais financiers d’un établissement ne peuvent être mis à la charge des
 
-des résidants.
+résidants.
 2 Pour les résidants séjournant dans un EMS en dehors de leur district de
 domicile, les frais financiers sont facturés à la commune de domicile ou, le
 cas échéant, au pot commun constitué à cet effet, jusqu’à concurrence de la
 moyenne cantonale par résidant, déterminée par la Direction, sur la base
-des chiffres communiqués par les commissions de district. La décision de
+des chiffres communiqués par les commissions de district. La décision de la
+Direction est communiquée aux établissements, aux communes et à chaque
+commission de district.
+3 Le domicile de la personne âgée est celui qui précède l’entrée dans
+l’établissement.
+
 4
 
 Etablissements médico-sociaux pour personnes âgées – L
 
 834.2.1
 
-la Direction est communiquée aux établissements, aux communes et à
-chaque commission de district.
-3 Le domicile de la personne âgée est celui qui précède l’entrée dans
-l’établissement.
 4 Pour le calcul de la moyenne cantonale, la Direction tient compte en
+
 particulier de la somme des frais financiers des établissements inclus dans
 la liste des EMS, divisée par le nombre total des lits des établissements
 reconnus et par 365 jours.
@@ -218,7 +242,11 @@ En général
 
 sont couvertes principalement par :
 a) les ressources propres des résidants ;
-b) la prise en charge par les assureurs-maladie des frais de soins ;
+b) la prise en charge par les assureurs-maladie du coût des soins ;
+bbis)la participation des résidants au coût des soins non pris en charge par
+les assureurs-maladie ;
+ter
+b )la participation des pouvoirs publics au coût des soins résiduels ;
 c) les participations des pouvoirs publics octroyées aux résidants pour les
 frais relatifs à l’accompagnement ;
 d) les autres revenus de l’établissement.
@@ -227,6 +255,15 @@ l’alinéa 1 sont prises en charge par les communes liées à l’établissemen
 par convention ou par les statuts d’une association.
 3 Les communes règlent entre elles et les établissements les modalités de
 prise en compte des charges d’exploitation non couvertes.
+Art. 19
+
+Participation des résidants
+
+1 Les résidants participent aux frais d’accompagnement par leurs ressources
+
+propres, à l’exception de tout prélèvement direct sur une fortune inférieure
+à 200 000 francs.
+2 Le prix de pension est entièrement à la charge des résidants.
 
 5
 
@@ -234,15 +271,11 @@ Etablissements médico-sociaux pour personnes âgées – L
 
 834.2.1
 
-Art. 19
-Participation des résidants
-1 Les résidants participent aux charges d’exploitation par leurs ressources
-propres, à l’exception de tout prélèvement direct sur une fortune inférieure
-à 200 000 francs.
-2 Le prix de pension est entièrement à la charge des résidants.
-3 Le solde des ressources après paiement du prix de pension est affecté au
-financement des frais d’accompagnement conformément à l’article 22 et
-suivants de la présente loi.
+3 Le
+
+solde des ressources, après paiement du prix de pension et de la
+participation au coût des soins non pris en charge par les assureurs-maladie,
+est affecté au financement des frais d’accompagnement.
 4 Le règlement d’exécution fixe la part des revenus à la disposition des
 résidants pour leurs frais personnels. Le prélèvement annuel sur la fortune
 prise en compte à titre de ressources propres ne peut être supérieur à 10 %
@@ -263,11 +296,13 @@ Art. 21
 
 Prix des soins
 
-1 Les frais de soins sont entièrement à la charge des assureurs-maladie,
+1 Le coût des soins non pris en charge par les assureurs-maladie est pris en
 
-conformément à la législation fédérale sur l’assurance-maladie.
-Conseil d’Etat désigne par un arrêté la méthode d’évaluation des
-soins, après avoir consulté les milieux concernés.
+charge conformément à l’article 2 de la loi du 9 décembre 2010
+d’application de la loi fédérale sur le nouveau régime de financement des
+soins.
+2 Le Conseil d’Etat désigne par un arrêté la méthode d’évaluation des soins,
+après avoir consulté les milieux concernés.
 3 La décision fixant le niveau des soins peut faire l’objet d’un recours
 auprès de la commission d’experts cantonale, nommée par le Conseil
 d’Etat. La décision de cette commission est sujette à recours auprès du
@@ -275,28 +310,25 @@ Tribunal cantonal.
 4 Les associations faîtières des EMS et des assureurs-maladie sont
 représentées dans cette commission. Le règlement d’exécution en fixe la
 composition et le mode de fonctionnement.
-2 Le
-
 Art. 22
 
 Prix de l’accompagnement
 a) En général
 1 Les frais occasionnés par l’accompagnement sont à la charge des
 résidants. L’Etat et les communes participent à ces frais.
+2 Pour chaque établissement et sur la base du budget qu’elle approuve, la
+Direction fixe le prix de l’accompagnement en fonction du prix des soins.
+Les excédents entre le coût estimé et le coût réel de l’accompagnement font
+l’objet de correctifs annuels. En outre, le prix de l’accompagnement facturé
+aux résidants fait également l’objet d’une péréquation partielle entre
 6
 
 Etablissements médico-sociaux pour personnes âgées – L
 
 834.2.1
 
-2 Pour chaque établissement et sur la base du budget qu’elle approuve, la
-
-Direction fixe le prix de l’accompagnement en fonction du prix des soins.
-Les excédents entre le coût estimé et le coût réel de l’accompagnement
-font l’objet de correctifs annuels. En outre, le prix de l’accompagnement
-facturé aux résidants fait également l’objet d’une péréquation partielle
-entre différents niveaux de soins, afin de limiter le prix imposé aux cas
-lourds et mi-lourds (cas C et D).
+différents niveaux de soins, afin de limiter le prix imposé aux cas lourds et
+mi-lourds (cas C et D).
 3 L’accompagnement est l’ensemble des actes qui contribuent au maintien
 et au développement des capacités physiques, psychiques, spirituelles et
 sociales du résidant, dans la mesure où ces actes ne sont pas reconnus
@@ -304,8 +336,12 @@ comme soins au sens de la LAMal.
 4 Le Conseil d’Etat désigne les actes de l’accompagnement en tenant
 compte des niveaux de soins des résidants.
 Art. 23
+
 b) Conditions de subventionnement
-1 Les pouvoirs publics participent à titre subsidiaire aux frais de
+
+1
+
+Les pouvoirs publics participent à titre subsidiaire aux frais de
 l’accompagnement selon les dispositions applicables en matière de calcul
 des prestations complémentaires et si la personne remplit les conditions
 suivantes :
@@ -318,13 +354,21 @@ facturé par journée ;
 d) elle remplit les conditions fixées par la législation sur l’AVS ou,
 exceptionnellement, sur l’AI pour le droit à une rente ;
 e) elle est au bénéfice d’une prestation complémentaire maximale.
-2 Les résidants doivent fournir tous les renseignements relatifs à leur
-revenu et à leur fortune.
+2 Les résidants doivent fournir tous les renseignements relatifs à leur revenu
+et à leur fortune.
 3 La participation ne peut être accordée qu’en faveur des personnes
 séjournant dans un établissement reconnu selon l’article 5.
 4 La participation ne peut être accordée qu’en faveur de personnes qui sont
 domiciliées dans le canton depuis deux ans au moins avant le dépôt d’une
 demande pour cette participation.
+Art. 24
+c) Procédure de subventionnement
+participation fait l’objet d’une décision de la Caisse cantonale de
+compensation AVS. Elle est allouée pour chaque journée de présence dans
+l’EMS.
+2 La participation est versée à l’établissement dans lequel séjourne la
+personne bénéficiaire.
+1 La
 
 7
 
@@ -332,29 +376,24 @@ Etablissements médico-sociaux pour personnes âgées – L
 
 834.2.1
 
-Art. 24
-c) Procédure de subventionnement
-1 La participation fait l’objet d’une décision de la Caisse cantonale de
-compensation AVS. Elle est allouée pour chaque journée de présence dans
-l’EMS.
-2 La participation est versée à l’établissement dans lequel séjourne la
-personne bénéficiaire.
-3 En lieu et place de la personne, l’établissement peut introduire la
-demande de participation pour les personnes qu’il héberge.
+3 En lieu et place de la personne, l’établissement peut introduire la demande
+
+de participation pour les personnes qu’il héberge.
 4 La participation des pouvoirs publics reçue indûment doit être restituée
-par les bénéficiaires ou leurs héritiers. Les dispositions de la loi fédérale
-sur l’assurance-vieillesse et survivants sont applicables par analogie à la
+par les bénéficiaires ou leurs héritiers. Les dispositions de la loi fédérale sur
+l’assurance-vieillesse et survivants sont applicables par analogie à la
 restitution et à la libération de l’obligation de restituer.
 5 Le règlement d’exécution fixe la procédure de la demande de
 participation.
 Art. 25
+
 d) Part de l’Etat et des communes
+
 1 Les participations des pouvoirs publics sont prises en charge à raison de
+
 45 % par l’Etat et 55 % par l’ensemble des communes.
-2 La répartition entre les communes s’opère pour 50 % au prorata de leur
-population dite légale, sur la base des derniers chiffres arrêtés par le
-Conseil d’Etat, et pour 50 % en fonction de leur population légale,
-pondérée par l’indice de leur capacité financière.
+2 La répartition entre les communes s’opère au prorata de leur population
+dite légale, sur la base des derniers chiffres arrêtés par le Conseil d’Etat.
 3 Le règlement d’exécution fixe le mode de paiement par les communes.
 CHAPITRE 4
 Modes de séjour
@@ -362,24 +401,20 @@ Art. 26
 
 Modes de séjour
 a) Définitions
-1 Le séjour dans un EMS est prévu pour des personnes nécessitant des
-soins infirmiers et un accompagnement continu et pour une longue durée.
+1 Le séjour dans un EMS est prévu pour des personnes nécessitant des soins
+infirmiers et un accompagnement continu et pour une longue durée.
 2 La planification veille à ce qu’il y ait dans toutes les régions des
 possibilités d’accueil durant la journée et pour de courts séjours.
 3 Les EMS peuvent accueillir des personnes en foyers de jour ou pour de
 courts séjours. Les foyers de jour accueillent des personnes durant la
 journée, sans les héberger pour la nuit. Les courts séjours sont ceux dont la
 durée est limitée à trois mois au maximum.
-
-8
-
-Etablissements médico-sociaux pour personnes âgées – L
-
-834.2.1
-
 Art. 27
+
 b) Financement
+
 1 Les courts séjours sont assimilés aux séjours de longue durée en ce qui
+
 concerne leur financement.
 2 Les établissements peuvent facturer aux résidants une contribution aux
 frais effectifs pour les accueils durant la journée. La Direction définit les
@@ -387,13 +422,22 @@ prestations et fixe les tarifs sur la base de l’analyse et du préavis de la
 commission consultative.
 3 Les pouvoirs publics, conformément à l’article 25, peuvent encourager
 l’accueil de jour par le versement d’une aide financière aux EMS et à
+8
+
+Etablissements médico-sociaux pour personnes âgées – L
+
+834.2.1
+
 d’autres institutions. Les conditions sont fixées par le règlement
 d’exécution.
 CHAPITRE 5
 Voies de droit
 Art. 28
+
 Procédure et voies de droit
+
 1 Les décisions prises en application de la présente loi le sont selon les
+
 prescriptions du code de procédure et de juridiction administrative. Elles
 sont sujettes à recours conformément à ce code.
 2 Sont réservées les procédures régies par la loi fédérale sur l’assurancemaladie.
@@ -410,20 +454,22 @@ d’un amortissement de 4 %.
 Art. 30
 Abrogation
 Sont abrogées :
-a) la loi du 15 septembre 1983 sur les établissements pour personnes
-âgées (RSF 834.2.1) ;
+a) la loi du 15 septembre 1983 sur les établissements pour personnes âgées
+(RSF 834.2.1) ;
+b) la loi du 21 février 1980 sur le subventionnement des soins spéciaux
+dans les établissements pour personnes âgées (RSF 834.2.2).
+Art. 31
+
+Exécution et entrée en vigueur
+
+Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
+date d’entrée en vigueur. 1)
+1) Date d’entrée en vigueur : 1er janvier 2002 (ACE 10.10.2000).
+
 9
 
 Etablissements médico-sociaux pour personnes âgées – L
 
 834.2.1
-
-b) la loi du 21 février 1980 sur le subventionnement des soins spéciaux
-dans les établissements pour personnes âgées (RSF 834.2.2).
-Art. 31
-Exécution et entrée en vigueur
-Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
-date d’entrée en vigueur. 1)
-1) Date d’entrée en vigueur : 1er janvier 2002 (ACE 10.10.2000).
 
 10

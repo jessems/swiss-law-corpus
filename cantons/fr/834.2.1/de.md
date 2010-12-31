@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.1"
 title: "Gesetz über Pflegeheime für Betagte"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/27766/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/27770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5947"
 format: "pdf"
 ---
@@ -34,26 +34,33 @@ Das Gesetz gilt für Pflegeheime, die berechtigt sind, nach dem
 Bundesgesetz über die Krankenversicherung (KVG) vor allem
 Langzeitpatientinnen und -patienten Pflege zu erteilen.
 Art. 3
+
 Begriffsbestimmung
+
 1 Das Pflegeheim dient der Aufnahme betagter Personen, die wegen ihres
+
 Gesundheitszustandes der Krankenpflege und steten Überwachung
 bedürfen.
 2 Ausnahmsweise kann es auch Personen aufnehmen, die noch nicht im
-AHV-Alter sind, jedoch eine Rente der Invalidenversicherung beziehen
-und deren körperliche Behinderung oder Krankheit voraussichtlich zu
+AHV-Alter sind, jedoch eine Rente der Invalidenversicherung beziehen und
+deren körperliche Behinderung oder Krankheit voraussichtlich zu
 dauernder Invalidität führt, so dass ein definitiver Heimaufenthalt
 erforderlich ist.
+3 Der Staatsrat kann weitere Ausnahmen vorsehen.
+
 1
 
 Pflegeheime für Betagte – G
 
+Art. 4
+
 834.2.1
 
-3 Der Staatsrat kann weitere Ausnahmen vorsehen.
-
-Art. 4
 Planung
-1 Der Staatsrat erstellt nach Anhören der interessierten Kreise eine
+
+1
+
+Der Staatsrat erstellt nach Anhören der interessierten Kreise eine
 Pflegeheimplanung. Er berücksichtigt die übrigen Heime und
 Organisationen, die betagte Personen beherbergen oder betreuen.
 2 Die Planung bezweckt, den Bedarf der Bevölkerung zu ermitteln sowie
@@ -72,22 +79,28 @@ Anerkennung
 a) Allgemeines
 1 In die Liste der anerkannten Pflegeheime können Heime aufgenommen
 werden, wenn sie in die Planung aufgenommen wurden, gute Leistungen
-gewährleisten und über Personal verfügen, das in seiner Anzahl der von
-den Heimbewohnerinnen und -bewohnern benötigten Pflege und
-Betreuung entspricht.
+gewährleisten und über Personal verfügen, das in seiner Anzahl der von den
+Heimbewohnerinnen und -bewohnern benötigten Pflege und Betreuung
+entspricht.
 2 Die Anerkennung nach Absatz 1 kann sich auch nur auf einen Teil des
 Heims erstrecken.
-3 Das Ausführungsreglement setzt das Verhältnis zwischen der
+3 Das Ausführungsreglement
+setzt das Verhältnis zwischen der
 Pflegebedürftigkeit der im Heim untergebrachten Personen und der
-erforderlichen Anzahl Pflege- und Betreuungspersonal fest. Es legt auch
-die Mindestvoraussetzungen für die Anerkennung fest. Die
+erforderlichen Anzahl Pflege- und Betreuungspersonal fest. Es legt auch die
+Mindestvoraussetzungen
+für
+die
+Anerkennung
+fest.
+Die
 Betriebsbewilligung nach dem Gesundheitsgesetz bleibt vorbehalten.
 Art. 6
 
-b) Voraussetzungen im Hinblick auf die Sicherheit der im
-Heim untergebrachten Personen
-1 Die Anwesenheit von qualifiziertem Pflegepersonal muss rund um die
-Uhr gewährleistet sein.
+b) Voraussetzungen im Hinblick auf die Sicherheit der im Heim
+untergebrachten Personen
+1 Die Anwesenheit von qualifiziertem Pflegepersonal muss rund um die Uhr
+gewährleistet sein.
 2 Auf begründetes Gesuch des Heims können Abweichungen von dieser
 Vorschrift bewilligt werden. Das Ausführungsreglement nennt die
 Voraussetzungen, unter denen solche Abweichungen erlaubt werden.
@@ -96,10 +109,12 @@ Voraussetzungen, unter denen solche Abweichungen erlaubt werden.
 
 Pflegeheime für Betagte – G
 
+Art. 7
+
 834.2.1
 
-Art. 7
 Aufsicht über die medizinische Betreuung
+
 Die Direktion, die für die Institutionen des Gesundheitswesens zuständig
 ist 1) (die Direktion), hat die Aufsicht über die ärztliche und pflegerische
 Tätigkeit der Pflegeheime gemäss dem Gesundheitsgesetz.
@@ -109,13 +124,13 @@ Art. 8
 Beratende Kommission
 1 Der Staatsrat ernennt eine aus neun Mitgliedern bestehende beratende
 Kommission, die sich mit den Pflegeheimen befasst.
-2 Die Kommission berät den Staatsrat und die Direktion in allen Fragen,
-die mit der Tätigkeit und der Finanzierung der Heime und mit der
-Betreuung betagter Personen verbunden sind.
-3 In der Kommission vertreten sind die interessierten Kreise, namentlich
-die Gemeinden, die Krankenversicherer, die Heime und die Betagten. Für
-die Vertreterinnen und Vertreter der Betagten gilt die Altersgrenze nach
-dem Gesetz betreffend die Dauer der öffentlichen Nebenämter nicht.
+2 Die Kommission berät den Staatsrat und die Direktion in allen Fragen, die
+mit der Tätigkeit und der Finanzierung der Heime und mit der Betreuung
+betagter Personen verbunden sind.
+3 In der Kommission vertreten sind die interessierten Kreise, namentlich die
+Gemeinden, die Krankenversicherer, die Heime und die Betagten. Für die
+Vertreterinnen und Vertreter der Betagten gilt die Altersgrenze nach dem
+Gesetz betreffend die Dauer der öffentlichen Nebenämter nicht.
 Art. 9
 
 Gemeinden
@@ -123,7 +138,6 @@ a) Aufgaben
 1 Die Gemeinden stellen für die Betagten, die nicht mehr selbständig leben
 können, die nötigen Betreuungsplätze sicher.
 2 Zu diesem Zweck halten sie sich an die Pflegeheimplanung.
-
 Art. 10
 b) Zusammenarbeit
 1 Um ihren Verpflichtungen nachzukommen, bilden die Gemeinden, die
@@ -137,17 +151,18 @@ Art. 11
 Freie Wahl des Aufenthaltsortes
 Die betagte Person kann das Pflegeheim im Kanton Freiburg, in dem sie
 sich aufhalten möchte, frei wählen.
+Art. 12
 
+Investitionskosten
+
+Die Investitionskosten der Gebäude und die Finanzierungskosten der
+Pflegeheime gehen zu Lasten der Gemeinden.
 3
 
 Pflegeheime für Betagte – G
 
 834.2.1
 
-Art. 12
-Investitionskosten
-Die Investitionskosten der Gebäude und die Finanzierungskosten der
-Pflegeheime gehen zu Lasten der Gemeinden.
 Art. 13
 
 Bezirkskommission
@@ -157,20 +172,25 @@ aus fünf Mitgliedern.
 2 Grundsätzlich ernennt und präsidiert der Oberamtmann die Kommission.
 Die Mitglieder werden für eine Amtsdauer ernannt.
 3 Die Kommissionsmitglieder müssen die interessierten Kreise vertreten.
-4 Die Ausgaben für die Kommission werden von den Gemeinden des
-Bezirks im Verhältnis zu ihrer Bevölkerungszahl und ihrem
-Finanzkraftindex getragen.
+4 Die Betriebskosten der Kommission werden von den Gemeinden des
+Bezirkes getragen; diese bestimmen den Verteilschlüssel nach den für die
+gewählte Art der interkommunalen Zusammenarbeit geltenden Regeln. Die
+Übergangsfrist nach Artikel 22 Abs. 1 des Gesetzes vom 16. November
+2009 über den interkommunalen Finanzausgleich (IFAG) gilt sinngemäss.
 Art. 14
 
 b) Aufgaben
 
 1 Die Kommission hat die folgenden Aufgaben:
 
-a) Sie verteilt die Finanzierungskosten von Heimaufenthalten gemäss
-Artikel 15 unter den Gemeinden des Bezirks. Die Verteilung erfolgt im
-Verhältnis zur Bevölkerungszahl und zum Finanzkraftindex.
-b) Sie nimmt jährlich zuhanden der Direktion Stellung zur Berechnung
-der effektiven Finanzierungskosten jedes in der Liste der Pflegeheime
+a) Sie verteilt die Finanzierungskosten von Heimaufenthalten unter den
+Gemeinden, die dafür einen gemeinsamen Topf geschaffen haben,
+entsprechend dem Verteilschlüssel, den die Gemeinden nach den für die
+gewählte Art der interkommunalen Zusammenarbeit geltenden Regeln
+bestimmt haben. Die Übergangsfrist nach Artikel 22 Abs. 1 IFAG gilt
+sinngemäss.
+b) Sie nimmt jährlich zuhanden der Direktion Stellung zur Berechnung der
+effektiven Finanzierungskosten jedes in der Liste der Pflegeheime
 aufgeführten Pflegeheims des Bezirks und unterbreitet ihr einen
 entsprechenden Bericht.
 c) Sie trägt zur Koordination der Tätigkeit der Pflegeheime mit der
@@ -209,11 +229,13 @@ mitgeteilt.
 3 Als Wohnsitz der betagten Person gilt derjenige, den sie vor ihrem
 Heimeintritt hatte.
 4 Für die Berechnung des kantonalen Durchschnitts berücksichtigt die
-Direktion insbesondere die Summe der Finanzierungskosten der in die
-Liste der Pflegeheime aufgenommenen Heime; diese Summe wird durch
-die Gesamtbettenzahl der anerkannten Heime und durch 365 Tage geteilt.
+Direktion insbesondere die Summe der Finanzierungskosten der in die Liste
+der Pflegeheime aufgenommenen Heime; diese Summe wird durch die
+Gesamtbettenzahl der anerkannten Heime und durch 365 Tage geteilt.
 Art. 16
+
 Beteiligung an den Finanzierungskosten
+
 Die Beteiligung an den Finanzierungskosten geht zu Lasten der
 Wohngemeinde oder gegebenenfalls des zu diesem Zweck errichteten
 gemeinsamen Topfes.
@@ -232,48 +254,64 @@ Allgemeines
 werden in der Hauptsache gedeckt durch:
 a) die Eigenmittel der im Heim lebenden Personen;
 b) die Übernahme der Pflegekosten durch die Krankenversicherer;
+bbis)den Beitrag der Heimbewohnerinnen und -bewohner an die von der
+obligatorischen
+Krankenversicherung
+nicht
+übernommenen
+Pflegekosten;
+bter)den Beitrag der öffentlichen Hand an den allfälligen Restkosten für die
+Pflegeleistungen;
 c) die Beiträge der öffentlichen Hand, die den Heimbewohnerinnen und
 -bewohnern an die Kosten ihrer Betreuung gewährt werden;
 d) die übrigen Einnahmen des Heims.
 2 Die von den Mitteln nach Absatz 1 nicht gedeckten Betriebskosten
 werden von den Gemeinden übernommen, die durch Vereinbarung oder
-aufgrund der Statuten eines Gemeindeverbandes mit dem Heim verbunden
-sind.
-3 Die Gemeinden regeln untereinander und mit den Heimen die
-Einzelheiten der Übernahme der ungedeckten Betriebskosten.
 5
 
 Pflegeheime für Betagte – G
 
 834.2.1
 
+aufgrund der Statuten eines Gemeindeverbandes mit dem Heim verbunden
+sind.
+3 Die Gemeinden regeln untereinander und mit den Heimen die
+Einzelheiten der Übernahme der ungedeckten Betriebskosten.
 Art. 19
+
 Beteiligung der Heimbewohnerinnen und -bewohner
-1 Die im Heim untergebrachten Personen beteiligen sich mit ihren
-Eigenmitteln an den Betriebskosten, wobei Vermögen bis 200 000 Franken
-nicht direkt belastet werden kann.
+
+1
+
+Die Heimbewohnerinnen und -bewohner beteiligen sich mit ihren
+Eigenmitteln an den Betreuungskosten, wobei Vermögen bis 200 000
+Franken nicht direkt belastet werden können.
 2 Der Pensionspreis geht vollständig zu Lasten der im Heim
 untergebrachten Personen.
-3 Die nach Zahlung des Pensionspreises verbleibenden Eigenmittel werden
-für die Finanzierung der Betreuungskosten nach den Artikeln 22 ff. dieses
-Gesetzes verwendet.
+3 Die nach Zahlung des Pensionspreises und der Beteiligung an den von den
+Krankenversicherern nicht übernommenen Pflegekosten verbleibenden
+Mittel werden für die Finanzierung der Betreuungskosten verwendet.
 4 Das Ausführungsreglement setzt fest, welcher Einkommensanteil den
 Heimbewohnerinnen und -bewohnern für ihren persönlichen Bedarf zur
 Verfügung bleibt. Die jährliche Belastung des Vermögens als Eigenmittel
 darf 10 % nicht übersteigen.
 Art. 20
 Pensionspreis
-1 Der Pensionspreis ist für die Deckung der Ausstattung sowie der
+Der Pensionspreis ist für die Deckung der Ausstattung sowie der
 Beherbergungs- und der Verwaltungskosten des Heims bestimmt.
 2 Das Ausführungsreglement kann den Höchstbetrag des Pensionspreises
 festsetzen, der für die Bemessung der Ergänzungsleistungen AHV/IV
 berücksichtigt wird.
 3 Das Ausführungsreglement bestimmt die Kosten, die vom Pensionspreis
 gedeckt werden.
+1
+
 Art. 21
 Pflegekosten
-1 Die Pflegekosten gehen gemäss der Bundesgesetzgebung über die
-Krankenversicherung vollständig zu Lasten der Krankenversicherer.
+1 Die von der obligatorischen Krankenversicherung nicht übernommenen
+Pflegekosten werden nach Artikel 2 des Ausführungsgesetzes vom 9.
+Dezember 2010 zum Bundesgesetz über die Neuordnung der
+Pflegefinanzierung übernommen.
 2 Der Staatsrat bezeichnet mit Beschluss die Methode für die Beurteilung
 der Pflegebedürftigkeit, nachdem er die betroffenen Kreise angehört hat.
 3 Der Entscheid über den Grad der Pflegebedürftigkeit kann mit
@@ -286,15 +324,21 @@ ernannten
 kantonalen
 Expertenkommission angefochten werden. Der Entscheid dieser
 Kommission unterliegt der Beschwerde an das Kantonsgericht.
-4 Die Dachverbände der Pflegeheime und Krankenversicherer sind in
-dieser Kommission vertreten. Das Ausführungsreglement bestimmt deren
-Zusammensetzung und Arbeitsweise.
 
 6
 
 Pflegeheime für Betagte – G
 
 834.2.1
+
+4 Die Dachverbände der Pflegeheime und Krankenversicherer sind in dieser
+
+Kommission vertreten. Das Ausführungsreglement
+Zusammensetzung und Arbeitsweise.
+
+bestimmt
+
+deren
 
 Art. 22
 
@@ -318,11 +362,8 @@ Pflegeleistung im Sinne des KVG anerkannt werden.
 4 Der Staatsrat bezeichnet die Betreuungsmassnahmen in Berücksichtigung
 der Pflegebedürftigkeit der Person.
 Art. 23
-
 b) Voraussetzung der Subventionierung
-
 1 Die öffentliche Hand beteiligt sich subsidiär an den Betreuungskosten.
-
 Die Beteiligung erfolgt nach den geltenden Bestimmungen für die
 Berechnung der Ergänzungsleistungen und wenn die Person die folgenden
 Voraussetzungen erfüllt:
@@ -336,9 +377,6 @@ oder ausnahmsweise über die IV für den Anspruch auf eine Rente.
 e) Sie bezieht eine maximale Ergänzungsleistung.
 2 Die im Heim untergebrachten Personen müssen sämtliche Auskünfte über
 ihr Einkommen und ihr Vermögen erteilen.
-3 Die Beteiligung kann nur Personen gewährt werden, die in einem Heim
-wohnen, das in der Liste der nach Artikel 5 anerkannten Pflegeheime
-aufgeführt ist.
 
 7
 
@@ -346,9 +384,11 @@ Pflegeheime für Betagte – G
 
 834.2.1
 
-4
+3 Die Beteiligung kann nur Personen gewährt werden, die in einem Heim
 
-Die Beteiligung kann nur für Personen gewährt werden, die seit
+wohnen, das in der Liste der nach Artikel 5 anerkannten Pflegeheime
+aufgeführt ist.
+4 Die Beteiligung kann nur für Personen gewährt werden, die seit
 mindestens zwei Jahren vor der Einreichung eines Gesuchs um diese
 Beteilung im Kanton wohnhaft sind.
 Art. 24
@@ -381,10 +421,9 @@ d) Anteil des Kantons und der Gemeinden
 1 Die Beteiligung der öffentlichen Hand wird zu 45 % vom Kanton und zu
 
 55 % von der Gesamtheit der Gemeinden übernommen.
-2 Die Aufteilung unter den Gemeinden erfolgt zu 50 % im Verhältnis zu
-ihrer zivilrechtlichen Bevölkerungszahl nach den letzten vom Staatsrat
-beschlossenen Zahlen und zu 50 % im Verhältnis zu ihrer durch den
-Finanzkraftindex gewichteten zivilrechtlichen Bevölkerungszahl.
+2 Die Aufteilung unter den Gemeinden erfolgt im Verhältnis zu ihrer
+zivilrechtlichen Bevölkerungszahl, die aufgrund der letzten vom Staatsrat
+erlassenen Zahlen bestimmt wird.
 3 Das Ausführungsreglement setzt die Zahlungsart für die Gemeinden fest.
 4. KAPITEL
 Arten des Heimaufenthalts
@@ -396,7 +435,6 @@ a) Begriffsbestimmungen
 längere Dauer Krankenpflege und stete Betreuung benötigen.
 2 Die Planung sorgt dafür, dass in allen Regionen Möglichkeiten der
 Aufnahme tagsüber und für Kurzaufenthalte bestehen.
-
 8
 
 Pflegeheime für Betagte – G
@@ -414,8 +452,8 @@ Art. 27
 b) Finanzierung
 Kurzaufenthalte werden in ihrer Finanzierung den langfristigen
 Aufenthalten gleichgestellt.
-2 Die Heime können ihren Bewohnerinnen und Bewohnern einen Beitrag
-an die effektiven Kosten der Aufnahme tagsüber in Rechnung stellen. Die
+2 Die Heime können ihren Bewohnerinnen und Bewohnern einen Beitrag an
+die effektiven Kosten der Aufnahme tagsüber in Rechnung stellen. Die
 Direktion bestimmt die Leistungen und setzt die Tarife aufgrund der
 Prüfung und Stellungnahme der beratenden Kommission fest.
 3 Die öffentliche Hand kann nach Artikel 25 die Tagesstätten unterstützen,
@@ -436,8 +474,11 @@ Krankenversicherung geregelten Verfahren.
 6. KAPITEL
 Schlussbestimmungen
 Art. 29
+
 Rückerstattung der Subvention
+
 1 Die Investitionsbeiträge, die nach dem Gesetz vom 15. September 1983
+
 über Alters- und Pflegeheime vom Staat ausgerichtet wurden, müssen vom
 Eigentümer des Heimes zurückerstattet werden, wenn das Gebäude innert
 25 Jahren nach ihrer Gewährung einer anderen Verwendung zugeführt
@@ -449,17 +490,21 @@ Abschreibung von 4 %.
 
 Pflegeheime für Betagte – G
 
+Art. 30
+
 834.2.1
 
-Art. 30
 Aufhebung bisherigen Rechts
+
 Es werden aufgehoben:
 a) das Gesetz vom 15. September 1983 über Alters- und Pflegeheime
 (SGF 834.2.1);
 b) das Gesetz vom 21. Februar 1980 über die Beitragsleistung für
 Sonderbetreuung in Betagtenheimen (SGF 834.2.2).
 Art. 31
+
 Vollzug und Inkrafttreten
+
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 2002 (StRB 10.10.2000).
