@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "636.201"
 title: "Règlement d'exécution de la loi sur la taxe et la police des chiens"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57997/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57998/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10974"
 format: "pdf"
 ---
@@ -18,31 +18,43 @@ Règlement d'exécution
 de la loi sur la taxe et la police des chiens
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la taxe et la police des chiens, du 11 février 19971);
+1)
+
+vu la loi sur la taxe et la police des chiens, du 11 février 1997 ;
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
 arrête:
 
+2)
+
 Organisation
-Article premier2) Sous réserve des dispositions suivantes, le Département de
-1. Département de
-l'économie est chargé de l'application de la loi sur la taxe et la police des
-l'économie
-chiens, du 11 février 1997 (ci-après: la loi), et de ses dispositions d'exécution.
+1. Département
+de l'économie
 publique
+
+Article premier Sous réserve des dispositions suivantes, le Département
+de l'économie est chargé de l'application de la loi sur la taxe et la police des
+chiens, du 11 février 1997 (ci-après: la loi), et de ses dispositions d'exécution.
+
 2. Service
 vétérinaire
 
-Art. 23) Le service vétérinaire est l'organe d'exécution du Département de
+Art. 2 Le service vétérinaire est l'organe d'exécution du Département de
 l'économie.
 
 3. Communes
 
-Art. 3 1Les communes sont chargées de l'application des articles 2 à 4 de la
+Art. 3 Les communes sont chargées de l'application des articles 2 à 4 de la
 loi relatifs au prélèvement de la taxe.
+
+3)
+
+1
+
 2
 
 Sous réserve des dispositions concernant la faune sauvage, elles sont
@@ -63,9 +75,10 @@ e) séparer les chiens placés dans le refuge des chiens mis en pension;
 f) communiquer mensuellement au service vétérinaire une liste des chiens
 placés en refuge élaborée conformément aux directives du service
 vétérinaire;
-g) mettre à disposition des services de l'Etat et des communes de façon
-permanente des box destinés à accueillir des chiens. Le Département de
-FO 1997 No 92
+
+o
+
+FO 1997 N 92
 1)
 RSN 636.20
 2)
@@ -80,6 +93,8 @@ RS 455.1
 1
 
 636.201
+g) mettre à disposition des services de l'Etat et des communes de façon
+permanente des box destinés à accueillir des chiens. Le Département de
 l'économie arrête le nombre de box devant être mis à disposition. Ce
 nombre ne peut être inférieur à deux; un de ces box doit être accessible en
 tout temps. La mise à disposition est gratuite pour les services de l'Etat à
@@ -124,48 +139,49 @@ cantonale ainsi qu'à toute personne souhaitant obtenir de telles informations.
 morsures
 
 Art. 7b8) Le service vétérinaire fournit aux médecins les formulaires officiels
-leur permettant d'effectuer l'annonce de morsures au sens de l'article 12b de la
-loi.
+leur permettant d'effectuer l'annonce de morsures au sens de l'article 12b de
+la loi.
 
 Voies de droit
 
 Art. 89) 1Les décisions rendues par les communes en application des articles
 2, 3 et 4 de la loi peuvent faire l'objet d'un recours auprès du Département de
-la justice, de la sécurité et des finances, puis au Tribunal administratif.
+la justice, de la sécurité et des finances, puis au Tribunal cantonal.
 2
 
 Les décisions rendues par les communes et le service vétérinaire en
 application des articles 5 à 12b de la loi peuvent faire l'objet d'un recours
-auprès du Département de l'économie, puis au Tribunal administratif.
+auprès du Département de l'économie, puis au Tribunal cantonal.
 Dispositions
 transitoires
 
-Art. 9 1S'agissant des conditions d et e de l'article 4 du présent règlement, les
-institutions disposent d'un délai d'adaptation au 31 décembre 1998.
+1
+
+Art. 9 S'agissant des conditions d et e de l'article 4 du présent règlement,
+les institutions disposent d'un délai d'adaptation au 31 décembre 1998.
 2
 
 Le délai pour le dépôt des demandes de subventions pour l'année 1998 est
 fixé au 28 février 1998.
 Abrogation
-
-Art. 10 Le règlement d'exécution de la loi sur la taxe et la police des chiens,
-du 15 octobre 198010), est abrogé.
-
 6)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Introduit par A du 29 août 2001 (FO 2001 N° 65)
-8)
-Introduit par A du 29 août 2001 (FO 2001 N° 65)
-9)
-Teneur selon A du 29 août 2001 (FO 2001 N° 65) et A du 24 mai 2006 (FO 2006 N° 39)
-10)
-RLN VII 823
 7)
+8)
+9)
 
 2
 
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Introduit par A du 29 août 2001 (FO 2001 N° 65)
+Introduit par A du 29 août 2001 (FO 2001 N° 65) et modifié par A du 22 décembre 2010 (FO
+er
+2010 N° 51) avec effet au 1 janvier 2011
+Teneur selon A du 29 août 2001 (FO 2001 N° 65) et A du 24 mai 2006 (FO 2006 N° 39)
+
 636.201
+Art. 10 Le règlement d'exécution de la loi sur la taxe et la police des chiens,
+10)
+du 15 octobre 1980 , est abrogé.
 Entrée en vigueur
 et publication
 
@@ -173,11 +189,17 @@ Art. 11
 
 1
 
-Le présent règlement entre en vigueur le 1er janvier 1998.
+er
+
+Le présent règlement entre en vigueur le 1 janvier 1998.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+10)
+
+RLN VII 823
 
 3
