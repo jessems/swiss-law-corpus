@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "331.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/65873/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/65876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12770"
 format: "pdf"
 ---
 
-331.1 Gesetz über den Natur- und Landschaftsschutz (Naturschutzgesetz)
+331.1 Gesetz über den Natur- und Landschaftsschutz (Naturschutzgesetz, NSchG) 14
 vom 4. Februar 2004 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 21, 22 und 60 der Kantonsverfassung, in Ausführung von Art. 702 des Schweizerischen
@@ -319,10 +319,10 @@ wenn sie ein aktuelles Interesse glaubhaft machen.
 
 Art. 19
 
-Anmerkung im Grundbuch
+Anmerkung im Grundbuch 16
 
-Kanton und Gemeinden können ihre öffentlichrechtlichen Eigentumsbeschränkungen, die sich auf das Gesetz oder die
-gestützt darauf erlassenen Verordnungen oder Verfügungen abstützen, im Grundbuch anmerken lassen.
+Kanton und Gemeinden haben die verfügten oder vereinbarten öffentlich-rechtlichen Eigentumsbeschränkungen gemäss
+Art. 20 Abs. 1 des Gesetzes über das Grundbuch 17 im Grundbuch anmerken zu lassen.
 Art. 20
 
 Aufhebung des Schutzes
@@ -387,7 +387,7 @@ Pflanzensammeln und Tierfang, Bewilligungspflicht
 
 1 Das Sammeln wildwachsender Pflanzen und Pilze sowie das Fangen freilebender Tiere zu Erwerbszwecken
 
-bedürfen der Bewilligung der Fachstelle für Natur- und Landschaftsschutz.
+bedürfen der Bewilligung der Fachstelle für Natur- und Landschaftsschutz .
 2 Von dieser Bewilligungspflicht ausgenommen sind die land- und forstwirtschaftliche Nutzung sowie das Sammeln von
 Pilzen, Beeren, Tee- und Heilkräutern im ortsüblichen Umfang, soweit es sich nicht um geschützte Arten handelt.
 3 Das Sammeln von Pilzen in Mengen von mehr als 1 kg je Person und Tag überschreitet den ortsüblichen Umfang
@@ -479,8 +479,8 @@ nationaler Bedeutung;
 2.
 
 die Zuständigkeiten und Aufgaben des Kantons im Zusammenhang mit der Errichtung, dem Betrieb und der
-Qualitätssicherung der Pärke von nationaler Bedeutung.
 
+Qualitätssicherung der Pärke von nationaler Bedeutung.
 IV.
 
 ABGELTUNGEN, BEITRÄGE, FINANZIERUNG
@@ -493,8 +493,8 @@ Enteignungsentschädigung
 Verfügungen ergeben, begründen einen Anspruch auf volle Entschädigung, wenn sie in ihrer Wirkung einer Enteignung
 gleichkommen.
 2 Das Verfahren und die Entschädigung bei enteignungsähnlichen Eigentumsbeschränkungen richten sich nach dem
-
 Enteignungsgesetz 5 .
+
 Art. 28
 
 Abgeltung von Schutzmassnahmen
@@ -683,8 +683,9 @@ Aufsicht und Betreuung
 1 Die zuständige Direktion beziehungsweise der Gemeinderat sorgen für die Kennzeichnung der Naturschutz- und
 Pflanzenschutzgebiete sowie der geschützten Naturobjekte, soweit sich dies als nötig erweist.
 2 Sie beaufsichtigen die geschützten Gebiete und Naturobjekte und wachen in Zusammenarbeit mit den Polizei-, Forst, Wildhut- und Fischereiaufsichtsorganen über die Einhaltung der Vorschriften dieses Gesetzes.
-3 Die Aufsichtsorgane sind zur Beschlagnahme von gesammelten, feilgebotenen oder angeeigneten Pflanzen, Pilzen
-und Tieren im Sinne von Art. 68–70 der Strafprozessordnung 6 berechtigt.
+3 Ist Gefahr im Verzug, können die Aufsichtsorgane gesammelte, feilgebotene oder angeeignete Pflanzen, Pilze und
+Tiere zuhanden der Staatsanwaltschaft gemäss Art. 263 der Schweizerischen Strafprozessordnung (StPO 15 ) vorläufig
+sicherstellen. 14
 
 Art. 40
 
@@ -740,8 +741,8 @@ Beschwerdebefugnis
 
 1 Die Fachstelle ist im Rahmen ihrer sachlichen Zuständigkeit befugt, Verfügungen des Gemeinderates beim
 Regierungsrat anzufechten.
-2 Die Beschwerdebefugnis der Gemeinden und Organisationen zur Anfechtung von kommunalen oder kantonalen
 
+2 Die Beschwerdebefugnis der Gemeinden und Organisationen zur Anfechtung von kommunalen oder kantonalen
 Verfügungen und Entscheiden in Erfüllung einer Bundesaufgabe richtet sich nach dem Bundesgesetz über den Naturund Heimatschutz (NHG) 3 . 13
 3 Die Rechtsmittel gegen kommunale und kantonale Verfügungen, Entscheide und Erlasse, welche die Interessen des
 Natur- und Landschaftsschutzes berühren, stehen kantonalen sowie überkantonalen Organisationen und den Sektionen
@@ -759,7 +760,7 @@ sie seit mindestens zehn Jahren im Kanton tätig sind;
 
 sie rein ideelle Zwecke verfolgen. Allfällige wirtschaftliche Tätigkeiten müssen der Erreichung der ideellen Zwecke
 dienen. 13
-4 Art. 12c–12f NHG 3 sind auf Abs. 3 sinngemäss anwendbar 13 .
+4 Art. 12c–12f NHG 3 sind auf Abs. 3 sinngemäss anwendbar. 13
 
 Art. 46
 
@@ -810,7 +811,7 @@ Art. 50
 Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt unter Vorbehalt der Genehmigung des Bundes den Zeitpunkt des Inkrafttretens 1 .
+2 Der Regierungsrat bestimmt unter Vorbehalt der Genehmigung des Bundes den Zeitpunkt des Inkrafttretens.
 
 Endnoten
 1
@@ -864,3 +865,20 @@ Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92
 13
 
 Fassung gemäss Landratsbeschluss vom 3. Februar 2010, A 2010, 230, 739; in Kraft seit 1.Mai 2010
+
+14
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+15
+
+SR 312.0
+
+16
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
+vom Bund genehmigt am 25. Mai 2012
+
+17
+
+NG 214.1
