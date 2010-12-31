@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Legge federale del 17 dicembre 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Legge sul libero passaggio, LFLP)"
 short: "LFLP"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.42
 
 (Legge sul libero passaggio, LFLP)
-del 17 dicembre 1993 (Stato 1° gennaio 2010)
+del 17 dicembre 1993 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 34quater e 64 della Costituzione federale1;2
@@ -119,17 +119,17 @@ al più tardi due anni dopo l’insorgere del caso di libero passaggio.9
 2
 
 RS 831.40
-Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 5187
-5188; FF 2009 879 887).
-Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009
-5187 5188; FF 2009 879 887).
+Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 5187;
+FF 2009 879 887).
+Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5188; FF 2009 879 887).
 Introdotto dal n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
+1° gen. 2005 (RU 2004 1677; FF 2000 2431).
 RS 831.40
 Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP),
-in vigore dal 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
+in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
 
-Libero passaggio – LF
+Libero passaggio. LF
 
 831.42
 
@@ -190,16 +190,15 @@ tributi d’aumento, la prestazione d’uscita dev’essere calcolata in base al
 13
 
 Introdotto dal n. I 11 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
-in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP),
-in vigore dal 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
+in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
 Nuovo testo giusta il n. 30 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Introdotto dal n. I 8 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 (RU 2002 701; FF 1999 5092). Abrogato dal n. 3 dell’all. alla LF del 3 ott. 2003
-(1a revisione della LPP), con effetto dal 1° gen. 2005 (RU 2004 1677 1699;
-FF 2000 2431).
+(1a revisione della LPP), con effetto dal 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
 
 3
 
@@ -257,9 +256,9 @@ fatto salvo l’articolo 79a LPP15.16
 RS 831.40
 RS 831.40
 Per. introdotto dal n. I 11 della LF del 19 mar. 1999 sul programma di stabilizzazione
-1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+1998, in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
 
-Libero passaggio – LF
+Libero passaggio. LF
 
 Art. 10
 
@@ -321,7 +320,7 @@ allestire un conteggio annuale.
 17
 
 Nuovo testo giusta il n. I 11 della LF del 19 mar. 1999 sul programma di stabilizzazione
-1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+1998, in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
 
 5
 
@@ -390,7 +389,7 @@ sicurazione computabile e prende fine con il limite d’età ordinario previsto 
 
 6
 
-Libero passaggio – LF
+Libero passaggio. LF
 
 831.42
 
@@ -412,8 +411,7 @@ ammesse le seguenti deduzioni:
 
 a.
 
-contributo destinato a finanziare i diritti a prestazioni d’invalidità fino al
-limite ordinario d’età;
+contributo destinato a finanziare i diritti a prestazioni d’invalidità fino al limite ordinario d’età;
 
 b.
 
@@ -442,7 +440,8 @@ le somme previste nel regolamento per finanziare l’adeguamento delle rendite i
 corso all’evoluzione dei prezzi secondo l’articolo 36 LPP19 nonché le prestazioni
 minime per i casi assicurativi durante il periodo transitorio secondo l’articolo 33
 LPP possono essere dedotte dai contributi dell’assicurato.20
-4 4 I contributi destinati a finanziare prestazioni secondo il capoverso 2 lettere a–c
+4 I contributi destinati a finanziare prestazioni secondo il capoverso 2 lettere a–c
+
 possono essere dedotti dai contributi dell’assicurato soltanto se la parte non impiegata per le prestazioni e i costi di cui ai capoversi 2 e 3 frutta interessi.21
 5 Un terzo almeno dei contributi regolamentari complessivi versati dal datore di
 
@@ -454,24 +453,28 @@ lavoro e dal lavoratore sono considerati contributi del lavoratore.
 21
 
 Nuovo testo giusta il n. 5 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4635 4638; FF 2003 5557).
+(RU 2004 4635; FF 2003 5557).
 RS 831.40
 Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP),
-in vigore dal 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
+in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
 Nuovo testo giusta il n. 5 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4635 4638; FF 2003 5557).
+(RU 2004 4635; FF 2003 5557).
 
 7
 
 831.42
-Art. 18
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+6 L’aumento del 4 per cento per anno d’età a partire dai 20 anni di cui al capoverso 1
+
+non si applica ai contributi di cui all’articolo 33a LPP.22
+Art. 18
 
 Garanzia della previdenza obbligatoria
 
 Gli istituti di previdenza registrati devono rimettere all’assicurato uscente almeno
-l’avere di vecchiaia giusta l’articolo 15 LPP22.
+l’avere di vecchiaia giusta l’articolo 15 LPP23.
 Art. 19
 
 Disavanzo tecnico
@@ -479,7 +482,7 @@ Disavanzo tecnico
 Gli istituti di previdenza delle corporazioni di diritto pubblico che si scostano, con il
 consenso dell’autorità di sorveglianza, dal principio della compilazione del bilancio
 a cassa chiusa, non sono autorizzati a tener conto del disavanzo tecnico nel calcolo
-delle prestazioni d’uscita. Gli altri istituti di previdenza possono dedurre tali disavanzi soltanto in occasione di una liquidazione, parziale o totale (art. 23 cpv. 323).
+delle prestazioni d’uscita. Gli altri istituti di previdenza possono dedurre tali disavanzi soltanto in occasione di una liquidazione, parziale o totale (art. 23 cpv. 324).
 
 Sezione 5: Mantenimento della previdenza in casi particolari
 Art. 20
@@ -503,45 +506,48 @@ condizione che l’assicurato cambi cassa o piano di previdenza.
 2 Se il regolamento prevede un ordinamento almeno altrettanto favorevole per l’assi-
 
 curato, si può rinunciare ad allestire un conteggio.
-Art. 2224
+Art. 2225
 
 Divorzio
 a. Principio
 
 1 In caso di divorzio, le prestazioni d’uscita acquisite durante il matrimonio sono
 
-divise conformemente agli articoli 122, 123, 141 e 142 del Codice civile25; gli articoli 3–5 sono applicabili per analogia all’importo da trasferire.
+ripartite conformemente agli articoli 122 e 123 del Codice civile (CC)26 e agli artico22
 
-22
 23
 24
 25
+26
 
 8
 
+Introdotto dal n. II 2 della LF dell'11 dic. 2009 (Misure per agevolare la partecipazione al
+mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF
+2007 5199).
 RS 831.40
-Cpv. 3 è abrogato. Vedi ora: art. 23 cpv. 2.
+Il cpv. 3 è abrogato. Vedi ora: art. 23 cpv. 2.
 Nuovo testo giusta il n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118 1142; FF 1996 I 1).
+(RU 1999 1118; FF 1996 I 1).
 RS 210
 
-Libero passaggio – LF
+Libero passaggio. LF
 
 831.42
 
+li 280 e 281 del Codice di procedura civile del 19 dicembre 200827 (CPC); gli articoli 3–5 sono applicabili per analogia all’importo da trasferire.28
 2 Per ciascun coniuge la prestazione d’uscita da dividere corrisponde alla differenza
 
 fra la prestazione d’uscita aumentata degli averi di libero passaggio esistenti al
 momento del divorzio e la prestazione d’uscita aumentata degli averi di libero passaggio esistenti al momento della celebrazione del matrimonio (cfr. art. 24). Per
 questo calcolo si aggiungono alla prestazione d’uscita e all’avere di libero passaggio
-esistenti al momento della celebrazione del matrimonio gli interessi dovuti al
-momento del divorzio. I pagamenti in contanti effettuati durante il matrimonio non
-sono computati.
+esistenti al momento della celebrazione del matrimonio gli interessi dovuti al momento del divorzio. I pagamenti in contanti effettuati durante il matrimonio non sono
+computati.
 3 Le parti di un versamento unico finanziato durante il matrimonio da uno dei coniugi con beni che nel regime matrimoniale della partecipazione agli acquisti sarebbero
 beni propri per legge (art. 198 CC) devono essere dedotte, compresi gli interessi,
 dalla prestazione d’uscita da dividere.
 
-Art. 22a26
+Art. 22a29
 
 b. Matrimonio anteriore al 1° gennaio 1995
 
@@ -571,13 +577,15 @@ rapporto di previdenza e il valore zero, allorché non sia nota alcuna prestazio
 Dal valore ottenuto secondo la lettera a sono dedotti il valore calcolato secondo la
 lettera b e gli eventuali versamenti unici effettuati nell’intervallo, compreso l’interesse fino alla data prevista alla lettera a. La tabella indica quale parte dell’importo
 così calcolato vale quale prestazione d’uscita esistente al momento della celebrazione del matrimonio. All’importo risultante dalla tabella devono essere aggiunti la
-prestazione d’entrata dedotta conformemente alla lettera b e i versamenti unici effettuati prima della celebrazione del matrimonio, compreso l’interesse fino a questa
-data.
+27
+28
+29
 
-26
-
+RS 272
+Nuovo testo giusta il n. II 30 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118 1142; FF 1996 I 1).
+(RU 1999 1118; FF 1996 I 1).
 
 9
 
@@ -585,95 +593,97 @@ Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
+prestazione d’entrata dedotta conformemente alla lettera b e i versamenti unici effettuati prima della celebrazione del matrimonio, compreso l’interesse fino a questa
+data.
 3 La tabella tiene conto della durata di contribuzione fra la data del versamento della
 prestazione d’entrata prevista al capoverso 2 lettera b e la data del versamento della
 prestazione d’uscita prevista al capoverso 2 lettera a, nonché della durata di matrimonio intercorsa durante questo periodo di contribuzione.
 4 I capoversi 1 e 2 si applicano per analogia agli averi di libero passaggio acquisiti
 prima del 1° gennaio 1995.
 
-Art. 22b27
+Art. 22b30
 
 c. Indennità
 
 1 Nel
 
 caso in cui sia versata a uno dei coniugi un’indennità adeguata ai sensi
-dell’articolo 124 del Codice civile28, la sentenza di divorzio può prescrivere che una
+dell’articolo 124 del Codice civile31, la sentenza di divorzio può prescrivere che una
 parte della prestazione d’uscita sia imputata sulla medesima.
 2 Il giudice notifica d’ufficio all’istituto di previdenza l’importo da trasferire e gli
 
 fornisce le indicazioni necessarie alla continuazione della previdenza; per il trasferimento sono applicabili per analogia gli articoli 3–5.
-Art. 22c29
+Art. 22c32
 
 d. Riacquisto
 
 In caso di divorzio, l’istituto di previdenza deve accordare al coniuge debitore la
 possibilità di riacquistare la prestazione d’uscita trasferita. Le disposizioni sull’affiliazione a un nuovo istituto di previdenza sono applicabili per analogia.
-Art. 22d30
+Art. 22d33
 
 Unione domestica registrata
 
 Le disposizioni concernenti il divorzio si applicano per analogia in caso di scioglimento giudiziale dell’unione domestica registrata.
-Art. 2331
+Art. 2334
 
 Liquidazione parziale o liquidazione totale
 
 1 In caso di liquidazione parziale o totale dell’istituto di previdenza, al diritto alla
 
 prestazione d’uscita si aggiunge un diritto individuale o collettivo ai fondi liberi.
-2 La liquidazione parziale o totale è disciplinata dagli articoli 53b–53d LPP32.
+2 La liquidazione parziale o totale è disciplinata dagli articoli 53b–53d LPP35.
 
-27
-28
-29
 30
 31
 32
+33
+34
+35
 
 10
 
-Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118 1142; FF 1996 I 1).
+Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000(RU 1999
+1118; FF 1996 I 1).
 RS 210
 Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118 1142; FF 1996 I 1).
+(RU 1999 1118; FF 1996 I 1).
 Introdotto dal n. 30 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RS 211.231).
+in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP),
-in vigore dal 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
+in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
 RS 831.40
 
-Libero passaggio – LF
+Libero passaggio. LF
 
 831.42
 
 Sezione 6:
-Informazione dell’assicurato e documentazione in vista di un divorzio33
+Informazione dell’assicurato e documentazione in vista di un divorzio36
 Art. 24
 1 L’istituto di previdenza informa annualmente l’assicurato sulla prestazione d’uscita
 
-regolamentare secondo l’articolo 2.34
+regolamentare secondo l’articolo 2.37
 2 L’istituto
 
 di previdenza deve informare l’assicurato che contrae matrimonio o
 un’unione domestica registrata sulla prestazione di uscita alla data di celebrazione
-del matrimonio o di registrazione dell’unione domestica.35 L’istituto di previdenza
+del matrimonio o di registrazione dell’unione domestica.38 L’istituto di previdenza
 deve conservare questo dato e, in caso di uscita dell’assicurato, comunicarlo al
-nuovo istituto di previdenza o a un eventuale istituto di libero passaggio.36
+nuovo istituto di previdenza o a un eventuale istituto di libero passaggio.39
 3 In caso di divorzio o di scioglimento giudiziale dell’unione domestica registrata,
 
 l’istituto di previdenza deve informare, su richiesta, l’assicurato o il giudice degli
-averi determinanti per il calcolo della prestazione d’uscita da dividere.37
+averi determinanti per il calcolo della prestazione d’uscita da dividere.40
 
-Sezione 6a:38 Obblighi d’annuncio, Ufficio centrale del 2° pilastro
-Art. 24a39
+Sezione 6a:41 Obblighi d’annuncio, Ufficio centrale del 2° pilastro
+Art. 24a42
 
 Averi dimenticati
 
 Gli istituti di previdenza e gli istituti che gestiscono conti o polizze di libero passaggio annunciano all’Ufficio centrale del 2° pilastro le pretese non ancora fatte valere
 cui hanno diritto le persone che hanno raggiunto l’età conferente il diritto alla
-rendita ai sensi dell’articolo 13 capoverso 1 LPP40 (averi dimenticati).
-Art. 24b41
+rendita ai sensi dell’articolo 13 capoverso 1 LPP43 (averi dimenticati).
+Art. 24b44
 
 Obbligo d’annuncio degli istituti
 
@@ -683,30 +693,30 @@ saggio sono tenuti a mantenere periodicamente i contatti con i loro assicurati.
 2 Se non possono stabilire detti contatti, sono tenuti ad informarne l’Ufficio centrale
 
 del 2° pilastro.
-33
-34
-35
 36
 37
-
 38
 39
 40
+
 41
+42
+43
+44
 
 Nuovo testo giusta il n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118 1142; FF 1996 I 1).
+(RU 1999 1118; FF 1996 I 1).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP),
-in vigore dal 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
+in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
 Nuovo testo giusta il n. 30 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118 1142; FF 1996 I 1).
+(RU 1999 1118; FF 1996 I 1).
 Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1).
 Nuovo testo giusta il n. 30 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Introdotta dal n. I della LF del 18 dic. 1998, in vigore dal 1° maggio 1999
-(RU 1999 1384 1387; FF 1998 4409).
+(RU 1999 1384; FF 1998 4409).
 Vedi anche le disp. fin. mod. 18.12.1998 alla fine della presente legge.
 RS 831.40
 Vedi anche le disp. fin. mod. 18.12.1998 alla fine della presente L.
@@ -739,8 +749,7 @@ la sua data di nascita;
 
 d.
 
-il nome dell’istituto di previdenza o dell’istituto che gestisce i conti o le
-polizze di libero passaggio.
+il nome dell’istituto di previdenza o dell’istituto che gestisce i conti o le polizze di libero passaggio.
 
 Art. 24d
 
@@ -791,7 +800,7 @@ b.
 
 per gli istituti di previdenza che sottostanno alla presente legge e per gli istituti che gestiscono conti o polizze di libero passaggio.
 
-Libero passaggio – LF
+Libero passaggio. LF
 
 Art. 24f
 
@@ -801,56 +810,60 @@ Conservazione dei dati
 
 L’Ufficio centrale del 2° pilastro conserva gli annunci. L’obbligo di conservazione si
 estingue scaduti dieci anni da quando l’assicurato ha raggiunto l’età conferente il
-diritto alla rendita conformemente all’articolo 13 capoverso 1 LPP42.
+diritto alla rendita conformemente all’articolo 13 capoverso 1 LPP45.
 
-Sezione 6b:43 Prescrizione dei diritti e conservazione di documenti
+Sezione 6b:46 Prescrizione dei diritti e conservazione di documenti
 Art. 24g
-L’articolo 41 LPP44 è applicabile per analogia alla prescrizione dei diritti e alla
+L’articolo 41 LPP47 è applicabile per analogia alla prescrizione dei diritti e alla
 conservazione di documenti.
 
-Sezione 7: Applicabilità della LPP45
-Art. 2546
+Sezione 7: Applicabilità della LPP48
+Art. 2549
 
 Principio
 
-Le disposizioni della LPP47 concernenti l’utilizzazione sistematica del numero d’assicurato dell’AVS, il contenzioso, il trattamento e la comunicazione di dati personali, la consultazione degli atti, l’obbligo del segreto, nonché l’assistenza amministrativa si applicano per analogia.
-Art. 25a48
+Le disposizioni della LPP50 concernenti l’utilizzazione sistematica del numero d’assicurato dell’AVS, il contenzioso, il trattamento e la comunicazione di dati personali, la consultazione degli atti, l’obbligo del segreto, nonché l’assistenza amministrativa si applicano per analogia.
+Art. 25a51
 
 Procedura in caso di divorzio
 
 1 In caso di disaccordo fra i coniugi sulla prestazione d’uscita da dividere in caso di
 
-divorzio (art. 122 e 123 CC49), il giudice del luogo del divorzio competente ai sensi
-dell’articolo 73 capoverso 1 della LPP50 deve procedere d’ufficio alla divisione sulla
-base della chiave di ripartizione determinata dal giudice del divorzio, non appena gli
-sia stata deferita la controversia (art. 142 CC).
+divorzio (art. 122 e 123 CC52), il giudice del luogo del divorzio competente ai sensi
+dell’articolo 73 capoverso 1 LPP53 deve procedere d’ufficio alla divisione sulla base
+della chiave di ripartizione determinata dal giudice del divorzio, non appena gli sia
+stata deferita la controversia (art. 281 cpv. 3 CPC54).55
 2 I coniugi e gli istituti di previdenza professionale hanno qualità di parte in questa
 procedura. Il giudice impartisce loro un termine adeguato per inoltrare le rispettive
 conclusioni.
-
-42
-43
-44
 45
 46
 47
 48
 49
 50
+51
+52
+53
+54
+55
 
 RS 831.40
 Introdotta dal n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
+1° gen. 2005 (RU 2004 1677; FF 2000 2431).
 RS 831.40
 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2693; FF 2000 205).
 Nuovo testo giusta il n. 10 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
-dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 RS 831.40
 Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118 1142; FF 1996 I 1).
+(RU 1999 1118; FF 1996 I 1).
 RS 210
 RS 831.40
+RS 272
+Nuovo testo giusta il n. II 30 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 13
 
@@ -858,7 +871,7 @@ RS 831.40
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
-Sezione 8:51 Relazione con il diritto europeo
+Sezione 8:56 Relazione con il diritto europeo
 Art. 25b
 
 Campo d’applicazione
@@ -867,12 +880,12 @@ Campo d’applicazione
 
 Comunità europea (CE) ovvero apolidi o rifugiati residenti in Svizzera o nel territorio di uno Stato membro della CE che sono o sono stati sottoposti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri della
 CE nonché per i loro familiari, in merito alle prestazioni comprese nel campo di
-applicazione della presente legge si applicano anche le disposizioni sul coordinamento dei sistemi di sicurezza sociale previste nell’Accordo del 21 giugno 199952 tra
+applicazione della presente legge si applicano anche le disposizioni sul coordinamento dei sistemi di sicurezza sociale previste nell’Accordo del 21 giugno 199957 tra
 la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati
 membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera
-circolazione), nella versione dei Protocolli del 26 ottobre 200453 e del 27 maggio
-200854 relativi all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea.55
+circolazione), nella versione dei Protocolli del 26 ottobre 200458 e del 27 maggio
+200859 relativi all’estensione dell’Accordo ai nuovi Stati membri della Comunità
+europea.60
 2 Per
 
 i salariati e gli indipendenti cittadini svizzeri, islandesi, liechtensteinesi o
@@ -881,10 +894,10 @@ del Liechtenstein o della Norvegia, che sono o sono stati sottoposti alla legisl
 in materia di sicurezza sociale della Svizzera, dell’Islanda, del Liechtenstein o della
 Norvegia, nonché per i loro familiari, in merito alle prestazioni comprese nel campo
 di applicazione della presente legge si applicano anche le disposizioni dell’Accordo
-del 21 giugno 200156 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (Accordo AELS emendato) concernenti la coordinazione dei sistemi di sicurezza sociale.
+del 21 giugno 200161 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (Accordo AELS emendato) concernenti la coordinazione dei sistemi di sicurezza sociale.
 3 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
-membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1.57
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1.62
 Art. 25c
 
 Parità di trattamento
@@ -892,16 +905,15 @@ Parità di trattamento
 1 Le persone alle quali si applica l’articolo 25b capoverso 1, residenti in Svizzera o
 
 nel territorio di uno Stato membro della CE, hanno i medesimi diritti e doveri dei
-
-51
-
-52
-53
-54
-55
-
 56
+
 57
+58
+59
+60
+
+61
+62
 
 14
 
@@ -909,27 +921,27 @@ Introdotta dal n. I 8 della LF dell’8 ott. 1999 concernente l’Acc. tra la Co
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Nuovo testo
 giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
+1° gen. 2005 (RU 2004 1677; FF 2000 2431).
 RS 0.142.112.681
 RU 2006 995
 RS 0.142.112.681.1
 Nuovo testo giusta l’art. 3 n. 5 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
 circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
-1° giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
+1° giu. 2009 (RU 2009 2411; FF 2008 1823).
 RS 0.632.31
 Introdotto dall’art. 2 n. 10 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera
 circolazione delle persone ai nuovi Stati membri della CE e misure collaterali), in
-vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
+vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5203 5863).
 
-Libero passaggio – LF
+Libero passaggio. LF
 
 831.42
 
-cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione58 non disponga altrimenti.
+cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione63 non disponga altrimenti.
 2 Le persone alle quali si applica l’articolo 25b capoverso 2, residenti in Svizzera o
 nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi
 diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo
-AELS emendato59 non disponga altrimenti.
+AELS emendato64 non disponga altrimenti.
 
 Art. 25d
 
@@ -940,19 +952,18 @@ può essere ridotto, modificato, sospeso, ritirato o requisito per il fatto che 
 diritto risiede:
 a.
 
-nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione60 non disponga altrimenti;
+nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione65 non disponga altrimenti;
 
 b.
 
 nel territorio dell’Islanda, del Liechtenstein o della Norvegia, sempreché
-l’Accordo AELS emendato61 non disponga altrimenti.
+l’Accordo AELS emendato66 non disponga altrimenti.
 
 Art. 25e
 
 Calcolo delle prestazioni
 
-Le prestazioni comprese nel campo d’applicazione della presente legge sono
-calcolate esclusivamente secondo le disposizioni della medesima.
+Le prestazioni comprese nel campo d’applicazione della presente legge sono calcolate esclusivamente secondo le disposizioni della medesima.
 Art. 25f
 
 Restrizioni applicabili al pagamento in contanti negli Stati membri
@@ -961,7 +972,7 @@ della CE, in Islanda, nel Liechtenstein e in Norvegia
 1 L’assicurato non può esigere il pagamento in contanti, secondo l’articolo 5 capo-
 
 verso 1 lettera a, dell’avere di vecchiaia accumulato sino al momento dell’uscita
-dall’istituto di previdenza secondo l’articolo 15 LPP62 fintanto che:
+dall’istituto di previdenza secondo l’articolo 15 LPP67 fintanto che:
 a.
 
 è affiliato obbligatoriamente a un’assicurazione contro i rischi di vecchiaia,
@@ -977,18 +988,20 @@ c.
 
 risiede nel Liechtenstein.
 
-2 Il capoverso 1 lettera a entra in vigore cinque anni dopo l’entrata in vigore del-
+2 Il
 
-l’Accordo sulla libera circolazione63.
+capoverso 1 lettera a entra in vigore cinque anni dopo l’entrata in vigore
+dell’Accordo sulla libera circolazione68.
+
 3 Il capoverso 1 lettera b entra in vigore cinque anni dopo l’entrata in vigore
-dell’Accordo AELS emendato64.
-58
-59
-60
-61
-62
+dell’Accordo AELS emendato69.
 63
 64
+65
+66
+67
+68
+69
 
 RS 0.142.112.681
 RS 0.632.31
@@ -1004,7 +1017,7 @@ RS 0.632.31
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
-Sezione 9:65 Disposizioni finali
+Sezione 9:70 Disposizioni finali
 Art. 26
 
 Esecuzione
@@ -1018,7 +1031,7 @@ cento nei limiti del quale dev’essere fissato il tasso d’interesse tecnico. 
 dev’essere determinato sulla scorta dei tassi d’interesse tecnico realmente applicati.
 3 Per il calcolo delle prestazioni d’uscita da dividere conformemente all’articolo 22,
 il Consiglio federale fissa il tasso d’interesse applicabile alle prestazioni d’uscita e di
-libero passaggio acquisite al momento della celebrazione del matrimonio e ai versamenti unici.66
+libero passaggio acquisite al momento della celebrazione del matrimonio e ai versamenti unici.71
 
 Art. 27
 
@@ -1027,7 +1040,7 @@ Disposizioni transitorie
 1 Le prestazioni d’entrata e d’uscita sono fissate in base al diritto vigente al momen-
 
 to dell’affiliazione ad un istituto di previdenza o dell’uscita da un istituto.
-2 e 3 …67
+2 e 3 …72
 
 Art. 28
 
@@ -1036,48 +1049,48 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199568
+Data dell’entrata in vigore: 1° gennaio 199573
 
-Disposizione finale della modifica del 18 dicembre 199869
-Gli articoli 24a e 24b della legge del 17 dicembre 199370 sul libero passaggio si
+Disposizione finale della modifica del 18 dicembre 199874
+Gli articoli 24a e 24b della legge del 17 dicembre 199375 sul libero passaggio si
 applicano per analogia agli istituti di previdenza che gestiscono averi di previdenza o
 di libero passaggio costituiti prima dell’entrata in vigore della presente modifica.
 
-65
-66
-67
-68
-69
 70
+71
+72
+73
+74
+75
 
 16
 
 Originaria sezione 8.
 Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118 1142; FF 1996 I 1).
+(RU 1999 1118; FF 1996 I 1).
 Abrogati dal n. II 42 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-DCF del 3 ott. 1994 (RU 1994 2394).
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+DCF del 3 ott. 1994.
 RU 1999 1384
 RS 831.42
 
-Libero passaggio – LF
+Libero passaggio. LF
 
 831.42
 
-Disposizioni finali della modifica del 14 dicembre 2001 71
+Disposizioni finali della modifica del 14 dicembre 2001 76
 1 L’articolo 5a lettere a e b numero 1 entra in vigore cinque anni dopo l’entrata in
 
-vigore dell’Accordo del 21 giugno 199972 tra la Comunità europea e i suoi Stati
+vigore dell’Accordo del 21 giugno 199977 tra la Comunità europea e i suoi Stati
 membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle persone.
 2 L’articolo 5a lettere a e b numero 2 entra in vigore cinque anni dopo l’entrata in
 
-vigore dell’Accordo del 21 giugno 200173 di emendamento della Convenzione
+vigore dell’Accordo del 21 giugno 200178 di emendamento della Convenzione
 istitutiva dell’Associazione europea di libero scambio.
 
-71
-72
-73
+76
+77
+78
 
 RU 2002 685
 RS 0.142.112.681
@@ -1092,79 +1105,10 @@ Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 Allegato
 
 Modifica del diritto vigente
-1. Il Codice civile74 è modificato come segue:
-Art. 89bis cpv. 475
-…
+…79
 
-2. Il Codice delle obbligazioni76 è modificato come segue:
-Art. 331, marginale, cpv. 1, 3 e 4
-Non concerne il testo italiano.
-Art. 331a
-…
-Art. 331b
-…
-Art. 331c
-…
-Art. 361 cpv. 1
-…
-Art. 362 cpv. 1
-…
-
-74
-75
-76
+79
 
 18
 
-RS 210
-Questo disp. è ora abrogata.
-RS 220. Le modifiche qui appresso sono inserite nel codice menzionato.
-
-Libero passaggio – LF
-
-831.42
-
-3. La legge federale del 25 giugno 198277 sulla previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità è modificata come segue:
-Art. 5 cpv. 2 secondo periodo78
-…
-Art. 10 cpv. 3 primo periodo
-…
-Art. 15 cpv. 1 lett. b79
-…
-Art. 27
-…
-Art. 28–30
-Abrogati
-Art. 56 cpv. 1 lett. c e d80
-…
-Art. 59 cpv. 281
-…
-Art. 60 cpv. 5
-…
-Art. 70 cpv. 3
-…
-Art. 72 cpv. 382
-…
-
-77
-78
-79
-80
-81
-82
-
-RS 831.40. Le modifiche qui appresso sono inserite nella L menzionata.
-Questa disp. ha ora un nuovo testo.
-Questa disp. ha ora un nuovo testo.
-Questa disp. ha ora un nuovo testo.
-Questa disp. ha ora un nuovo testo.
-Questa disp. ha ora un nuovo testo.
-
-19
-
-831.42
-
-20
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+Le modifiche possono essere consultate alla RU 1994 2386.
