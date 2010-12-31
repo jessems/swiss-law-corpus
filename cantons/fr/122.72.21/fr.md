@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/20971/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/20973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -679,11 +679,12 @@ Personnel de l'Etat, classification des fonctions – A
 130
 150
 170
+180
 210
 220
 230
-250
-270
+240
+280
 290
 
 Fonctions :
@@ -706,22 +707,22 @@ Greffier/ière à la justice de paix
 Huissier/ière à l'Office des faillites
 Substitut à l’Office des faillites
 Préposé/e à l’Office des poursuites
-Greffier/ière adjoint/e au Tribunal
-d’arrondissement
+Greffier/ière adjoint/e
 Greffier/ière adjoint/e au Tribunal
 cantonal
-Greffier/ière à la Chambre pénale des
+Greffier/ière-chef/fe au Tribunal pénal des
 mineurs
-Greffier/ière-chef au Tribunal
+Greffier/ière-chef/fe au Tribunal
 d’arrondissement
+Greffier/ière-chef/fe au Ministère public
 Greffier/ière-chef au Tribunal cantonal
 Greffier/ière-rapporteur au Tribunal
 cantonal
 Juge de paix permanent/e
-Substitut du procureur général
-Juge d’instruction
-Président/e de la Chambre pénale des
-mineurs
+Procureur/e
+Juge ordinaire auprès du Tribunal des
+mesures de contrainte
+Président/e du Tribunal pénal des mineurs
 
 10–12
 14
@@ -736,22 +737,23 @@ m
 14
 12–16
 15
-16–18
+21–22
 11
 20
 22–26
 21–22
+23–24
 
 m
 c
 
-23–24
 24–25
+25–27
 25–27
 28–29
 28–29
 29
-30
+33
 33
 33
 
