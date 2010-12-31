@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.41"
 title: "LOI sur la protection des mineurs"
 lang: "fr"
-version: "2010-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/23767bf2-3479-4ca9-b4ba-0e67d9a34e4f/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ff3d39c9-5500-425d-847e-f86aae47713a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22756"
 format: "portal-html"
 ---
@@ -266,7 +266,7 @@ décrète
 
 ###### Art. 25 Mandat pénal[^28]
 
-<sup>1</sup> Le département exerce les mandats qui lui sont confiés conformément à la loi sur la juridiction pénale des mineurs.
+<sup>1</sup> Le département exerce les mandats qui lui sont confiés conformément à la loi fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs et à la loi d'introduction de la loi fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs.
 
 <sup>2</sup> …
 
