@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.11"
 title: "LOI sur la police cantonale"
 lang: "fr"
-version: "2010-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/404273e2-d068-4826-b95e-5c8da94a53df/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4dd0af07-8ed2-46ca-97f4-408204bc273d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21548"
 format: "portal-html"
 ---
@@ -87,7 +87,7 @@ décrète
 
 <sup>1</sup> Le personnel de la police cantonale est composé de fonctionnaires de police et, pour les activités n'exigeant pas le statut de fonctionnaire de police, d'autres fonctionnaires ainsi que d'employés engagés par contrat de droit privé.
 
-<sup>2</sup> Le Conseil d'Etat dresse l'état des fonctions dont les titulaires ont qualité de fonctionnaire de police.
+<sup>2</sup> Le Conseil d'Etat dresse l'état des fonctions dont les titulaires ont qualité de fonctionnaire de police. Après consultation du procureur général, il détermine également les policiers habilités à procéder à des auditions de témoins.
 
 <sup>3</sup> Il fixe l'effectif du personnel de la police cantonale.
 
@@ -263,13 +263,13 @@ décrète
 
 ###### Art. 21 Mesures sur la personne[^32]
 
-<sup>1</sup> Les personnes prévenues ou suspectes d'avoir commis un crime ou un délit, ou détenues de ce chef dans le canton, peuvent être soumises aux mesures, telles que prises de photographies ou d'empreintes, propres à établir leur identité ou leur culpabilité.
+<sup>1</sup> …
 
-<sup>2</sup> Les mêmes mesures peuvent être prises à l'égard des personnes dont l'identité est douteuse.
+<sup>2</sup> Les personnes dont l'identité est douteuse peuvent être soumises aux mesures, telles que prises de photographies ou d'empreintes, propres à établir leur identité.
 
 <sup>3</sup> En cas de refus de la personne, la décision d'un officier de police est nécessaire.
 
-<sup>4</sup> Sur demande d'une personne mise hors de cause, le chef du département peut ordonner la destruction du matériel photographique, dactyloscopique ou autre recueilli.
+<sup>4</sup> …
 
 ###### Art. 22 Droit d'intervenir d'urgence dans un domicile
 
@@ -281,7 +281,7 @@ décrète
 
 <sup>1</sup> Les fonctionnaires de police ont accès en tout temps, pour les besoins du service, aux lieux, manifestations et établissements ouverts au public.
 
-<sup>2</sup> Ils ne peuvent pénétrer dans les appartements et locaux privés attenants que dans les formes prévues par le Code de procédure pénale et la loi sur les contraventions.
+<sup>2</sup> …
 
 ###### Art. 24 Contrainte physique
 
@@ -305,11 +305,11 @@ décrète
 
 ###### Art. 26a Protection de la personnalité[^34]
 
-<sup>1</sup> Lorsqu'un fonctionnaire de police encourt des risques personnels ou pour sa famille du fait de sa mission, le commandant de la police cantonale, en accord avec les autorités de poursuite ou de jugement, prend les dispositions utiles pour protéger la personnalité de l'intéressé. Il peut notamment ordonner les mesures nécessaires pour empêcher que son identité soit révélée aux parties, à l'exception du procureur général.
+<sup>1</sup> Lorsqu'un fonctionnaire de police encourt des risques personnels ou pour sa famille du fait de sa mission, le commandant de la police cantonale prend les dispositions utiles pour protéger la personnalité de l'intéressé.
 
-<sup>2</sup> Si le fonctionnaire de police concerné par des mesures prévues à l'alinéa premier est impliqué en qualité de prévenu pour des faits relevant de la même affaire, l'anonymat dont il aura pu bénéficier durant l'enquête pourra prendre fin sur décision de l'autorité de jugement devant laquelle il sera, le cas échéant, renvoyé.
+<sup>2</sup> …
 
-<sup>3</sup> La loi fédérale sur l'investigation secrète est réservée.
+<sup>3</sup> …
 
 # Chapitre IV Résolution des conflits
 
