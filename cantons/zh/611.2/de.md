@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2008-04-01"
-source: "https://zh.odat.ch/cc/611.2-060.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/611.2-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -103,7 +103,7 @@ Das Finanzcontrolling erfolgt insbesondere unter den Aspekten
 Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
 
 - a. Personalausgaben für die bestehenden Anstellungen und für die Wiederbesetzung vakanter Stellen, einschliesslich Ausgaben für den Teuerungsausgleich, den Stufenaufstieg und Beförderungen,
-- b. Ausgaben, für die auf Grund von § 22 Abs. 1 lit. a–d CRG eine Kreditüberschreitung bewilligt werden könnte,
+- b. Ausgaben, für die aufgrund von § 22 Abs. 1 lit. a–d CRG eine Kreditüberschreitung bewilligt werden könnte,
 - c. Ausgaben für laufende Projekte,
 - d. Ausgaben zufolge Verwendung eines Verpflichtungskredites gemäss § 36 lit. a CRG,
 - e. weitere Ausgaben, wenn ohne ihre Tätigung gegen den Grundsatz der wirtschaftlichen Haushaltsführung oder den Grundsatz von Treu und Glauben verstossen würde.
@@ -327,7 +327,7 @@ Die Verzinsung von Kontokorrenten für Dritte sowie der liquiden Mittel der Best
   - 5. die für den sachgemässen Gebrauch erforderlichen Ausstattungen,
   - 6. Reserven für Unvorgesehenes; diese sind besonders auszuweisen,
   - 7. Steuern und Abgaben.
-- b. vor der Beschlussfassung anfallende Aufwendungen von Investitionsbeiträgen sowie von kantonalen Vorhaben, wenn sie auf Grund der Rechnungslegungsverordnung aktiviert werden müssen.
+- b. vor der Beschlussfassung anfallende Aufwendungen von Investitionsbeiträgen sowie von kantonalen Vorhaben, wenn sie aufgrund der Rechnungslegungsverordnung aktiviert werden müssen.
 
 <sup>2</sup> Der interne Aufwand eines Vorhabens wird nicht in die Ausgabe eingerechnet, ausgenommen der aktivierbare Arbeitsaufwand von kantonalen Angestellten.
 
@@ -420,8 +420,8 @@ Die Direktionen und die Staatskanzlei beschliessen über:
 
 - a. neue oder gebundene einmalige Ausgaben bis 1 Mio. Franken,
 - b. neue oder gebundene wiederkehrende Ausgaben bis jährlich Fr. 200 000,
-- c. gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000, sofern sie zu Lasten eines der im Anhang 1 aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind,
-- d. gebundene einmalige Ausgaben über 1 Mio. Franken und gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000, sofern sie auf Grund einer der im Anhang 2 aufgeführten Bestimmungen bewilligt werden.
+- c. gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000, sofern sie zulasten eines der im Anhang 1 aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind,
+- d. gebundene einmalige Ausgaben über 1 Mio. Franken und gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000, sofern sie aufgrund einer der im Anhang 2 aufgeführten Bestimmungen bewilligt werden.
 
 ###### § 40 Formen der Ausgabenbewilligung
 
@@ -562,17 +562,19 @@ Bestimmungen gemäss § 39 lit. d
 | – Steuerkraftausgleich | 11 Abs. 2 |  |
 | – Investitionsbeiträge bis 2 Mio. Franken | 20 |  |
 | – Steuerfussausgleich | 26 |  |
-| LS 321 | Kantonale Strafprozessordnung – Kosten einer Strafuntersuchung | 20 ff. |
+| LS 211.1<sup>[^5]</sup> | Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess – Kosten einer Strafuntersuchung | 89 ff. |
 | LS 341 | Einführungsgesetz zum Opferhilfegesetz – Kostenanteile an Opferhilfeberatungs-stellen | 3 Abs. 2 |
 | LS 410.3 | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Schulkoordination – Beitrag an Kosten des Konkordats | 5 Abs. 3 |
 | LS 412.100 | Volksschulgesetz |  |
 | – Betriebsbeiträge an die Besoldungen der Volksschullehrkräfte | 61 Abs. 1 und 2 |  |
-| – Investitionsbeiträge an Schulhausbauten – Beiträge an den Unterricht in Jahreskursen – Beiträge an Schulen mit einem hohen Anteil Fremdsprachiger | 62 Abs. 1 lit. a 62 Abs. 1 lit. b 2 62 Abs. 2 |  |
+| – Investitionsbeiträge an Schulhausbauten – Beiträge an den Unterricht in Jahreskursen | 62 Abs. 1 lit. a 62 Abs. 1 lit. b 2 |  |
+| – Beiträge an Schulen mit einem hohen Anteil Fremdsprachiger | 62 Abs. 2 |  |
 | – Kostenanteile an die Schulung von Kindern von Asylsuchenden | 62 Abs. 3 |  |
-| – Beiträge an die Musikschulen – Betriebsbeiträge an kommunale Sonderschulen | 63 65 Abs. 2 lit. b 1 |  |
+| – Beiträge an die Musikschulen | 63 |  |
+| – Betriebsbeiträge an kommunale Sonderschulen | 65 Abs. 2 lit. b 1 |  |
 | – Investitionsbeiträge an kommunale Tages-sonderschulen | 65 Abs. 2 lit. b 2 |  |
 | – Beiträge an die auswärtige Sonderschulung und -erziehung – Beiträge an den Schulpsychologischen Dienst | 65 Abs. 2 lit. b 3 1 ÜB VSG |  |
-| LS 413.21 | Mittelschulgesetz Staatsbeiträge an ausserkantonale Mittelschulen 34 auf Grund von Vereinbarungen gemäss § 34 |  |
+| LS 413.21 | Mittelschulgesetz Staatsbeiträge an ausserkantonale Mittelschulen 34 aufgrund von Vereinbarungen gemäss § 34 |  |
 | LS 413.30 | Gesetz über die Trägerschaft der Berufsschulen – Staatsbeiträge an nichtstaatliche Berufsfachschulen | 2 |
 | – Kostenanteile an übrige Einrichtungen und Veranstaltungen der Berufsschulen | 4 Abs. 1 |  |
 | LS 413.41 | Gesetz über die hauswirtschaftliche Fortbildung – Staatsbeiträge an die hauswirtschaftliche Fortbildung | 8 |
@@ -584,7 +586,7 @@ Bestimmungen gemäss § 39 lit. d
 | LS 722.1 | Strassengesetz – Kostenanteile für den Bau von Gemeindestrassen | 29 Abs. 1 |
 | – Kostenanteile für den Unterhalt von Gemeindestrassen | 30 Abs. 1 |  |
 | – Kostenanteile an die Städte Zürich und Winterthur für den Bau und Unterhalt von Strassen mit überkommunaler Bedeutung | 46 und 47 |  |
-| LS 832.01 | Einführungsgesetz Krankenversicherungsgesetz – Beiträge an Gemeinden für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen und Beihilfen – Beiträge an Gemeinden für die Prämienübernahme für Personen unter dem Existenzminimum und auf Grund von Verlustscheinen | 14 Abs. 3 18 Abs. 4 |
+| LS 832.01 | Einführungsgesetz Krankenversicherungsgesetz – Beiträge an Gemeinden für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen und Beihilfen – Beiträge an Gemeinden für die Prämienübernahme für Personen unter dem Existenzminimum und aufgrund von Verlustscheinen | 14 Abs. 3 18 Abs. 4 |
 | SR 836.1 | Bundesgesetz über die Familienzulagen in der Landwirtschaft – Beitrag an den Bund für Familienzulagen in der Landwirtschaft | Art. 21 |
 | SR 837.0 | Arbeitslosenversicherungsgesetz des Bundes – Kantonsbeitrag an den Bund für den AVIG-Vollzug | Art. 92 Abs. 7<sup>bis</sup> |
 | LS 851.1 | Sozialhilfegesetz – Wirtschaftliche Hilfe | 44 |
@@ -596,3 +598,4 @@ Bestimmungen gemäss § 39 lit. d
 [^2]: LS 611.
 [^3]: LS 172.11.
 [^4]: LS 101.
+[^5]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
