@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.113"
 title: "Verordnung über das Rechnungswesen und die übrige Führungsunterstützung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/2307/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/2310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/800"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Rechnungswesen und die übrige
 Führungsunterstützung (VRF)
-Vom 29. Juni 2005 (Stand 1. Januar 2010)
+Vom 29. Juni 2005 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 33 Abs. 2, 35, 36 Abs. 2 und 37 des Gesetzes über die
@@ -170,7 +170,7 @@ Ansprechpersonen für das Departement Finanzen und Ressourcen. 1)
 2
 Das Büro des Grossen Rats, die Finanzkontrolle und die beauftragte Person für
 Öffentlichkeit und Datenschutz können ihre Aufgaben im Zusammenhang mit dem
-Rechnungswesen einem Departement oder der Staatskanzlei übertragen. 2)
+Rechnungswesen einem Departement oder der Staatskanzlei übertragen. 1)
 3
 Das Departement Finanzen und Ressourcen ist verantwortlich für die Aufsicht über
 die fachliche und zeitgemässe Führung sowie die Weiterentwicklung des kantonalen
@@ -182,11 +182,11 @@ Rechnungswesen folgende Aufgaben:
 a)
 es koordiniert die dezentrale Führung der Bestandes- und
 Verwaltungsrechnung und konsolidiert diese;
-b) 3) es unterstützt und berät das Büro des Grossen Rats, das Leitungsorgan der
+b) 1) es unterstützt und berät das Büro des Grossen Rats, das Leitungsorgan der
 Gerichte, die Finanzkontrolle, die Departemente, die Staatskanzlei sowie die
 beauftragte Person für Öffentlichkeit und Datenschutz bei der Erfüllung ihrer
 im Zusammenhang mit dem Rechnungswesen stehenden Aufgaben;
-c) 4) es berät das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die
+c) 1) es berät das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die
 Finanzkontrolle, die Departemente, die Staatskanzlei sowie die beauftragte
 Person für Öffentlichkeit und Datenschutz in finanz- und
 betriebswirtschaftlichen Fragen;
@@ -199,29 +199,8 @@ f)
 es sorgt für die Pflege des Kontenplans und der Kontenstruktur;
 g)
 es sorgt für die Überwachung des Zahlungsverkehrs.
-
 1
 
-1)
-
-2)
-
-3)
-
-4)
-
-4
-
-Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 528).
-Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 528).
-Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 528).
-Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 528).
-
-612.113
 § 12
 
 Departement Finanzen und Ressourcen; Verfügung über Post- und
@@ -230,7 +209,17 @@ Bankkonten
 Das Departement Finanzen und Ressourcen verfügt über die Post- und Bankkonten
 der Bestandesrechnung. Die Eröffnung eines solchen Kontos erfolgt ausschliesslich
 durch das Departement Finanzen und Ressourcen.
+
+1)
+
+4
+
+Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar 2008
+(AGS 2007 S. 528).
+
+612.113
 2
+
 Die Führung von Postcheck- oder Bankkonten ausserhalb der Bestandesrechnung
 bedarf der Zustimmung des Departements Finanzen und Ressourcen. Sie wird nur in
 zwingenden Fällen und bei klarer Regelung des Zwecks, der
@@ -266,17 +255,21 @@ Budget), die Anträge für Zusatzfinanzierungen sowie den Jahresbericht.
 Massgebend für den Aufgaben- und Finanzplan (inklusive Budget) sind dabei die
 jährlich vom Regierungsrat erlassenen Planungsvorgaben zu den Aufgaben und
 Finanzen.
-
-5
-
-612.113
 2
-
 In den Aufgabenbereichen «Grosser Rat», «Rechtsprechung», «Finanzaufsicht»
 sowie «Öffentlichkeitsprinzip und Datenschutz» beschränkt sich die
 Zusammenarbeit mit dem Departement Finanzen und Ressourcen und der
 Staatskanzlei im Wesentlichen auf die formelle sowie zeitliche Koordination der
 Vorlagen. 1)
+
+1)
+
+Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar 2008
+(AGS 2007 S. 528).
+
+5
+
+612.113
 § 16
 Mitberichtsverfahren
 1
@@ -317,19 +310,8 @@ c)
 auf das Löschen bestehender Daten;
 d)
 nach dem jeweiligen Bearbeitungsmodus.
-
-1)
-
-6
-
-Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 528).
-
-612.113
-
 § 18
 Zuständigkeit für die Zuweisung von Rechten
-1
 Zuständig für die Zuweisung sind:
 a)
 in den der Staatskanzlei beziehungsweise den Departementen zum Vollzug
@@ -344,6 +326,12 @@ Justizverwaltung;
 d)
 im Aufgabenbereich «Finanzaufsicht» der Leiter oder die Leiterin der
 Finanzkontrolle.
+
+1
+
+6
+
+612.113
 e) 1) im Aufgabenbereich «Öffentlichkeitsprinzip und Datenschutz» die beauftragte
 Person für Öffentlichkeit und Datenschutz.
 2
@@ -359,7 +347,7 @@ Staatsschreiberin und die Generalsekretäre beziehungsweise die
 Generalsekretärinnen;
 b)
 die bezeichneten Mitarbeitenden der Abteilung Strategie und
-Aussenbeziehungen der Staatskanzlei, der Finanzverwaltung des
+Aussenbeziehungen der Staatskanzlei, der Finanzverwaltung 2) des
 Departements Finanzen und Ressourcen und der Finanzkontrolle.
 2
 Ein auf alle verbindlich gesetzten Sach- und Finanzdaten der Stufe Aufgabenbereiche beschränktes Sichtrecht haben die bezeichneten Mitarbeitenden des
@@ -377,14 +365,6 @@ elektronischen Sach- und Finanzdaten.
 
 1
 
-1)
-
-Eingefügt durch Verordnung vom 14. November 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 528).
-
-7
-
-612.113
 5. Teuerungsanpassung der Globalkredite
 § 21
 Arten der Teuerungsanpassung
@@ -396,6 +376,17 @@ festgelegt.
 Bei allen anderen Vorhaben kann nach Rücksprache mit dem Departement
 Finanzen und Ressourcen bei der Kreditbewilligung ein Index festgelegt werden.
 
+1)
+
+2)
+
+Eingefügt durch Verordnung vom 14. November 2007, in Kraft seit 1. Januar 2008
+(AGS 2007 S. 528).
+Heute: Abteilung Finanzen
+
+7
+
+612.113
 6. Schluss- und Übergangsbestimmungen
 § 22
 Aufhebung bisherigen Rechts
@@ -424,6 +415,17 @@ den Schutz wildlebender Säugetiere und Vögel sowie zum kantonalen Gesetz
 Die Verordnung über die Organisation der Strafanstalt Lenzburg vom 21. Januar
 2004 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+2
+Die Verordnung über die Organisation des Jugendheims Aarburg vom 21. Januar
+2004 7) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+3
+Die Verordnung über «Jugend und Sport» (J+S) und den freiwilligen Schulsport
+vom 4. September 2002 8) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+4
+Die Stipendienverordnung (StipV) vom 3. April 1969 9) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
 
 1)
 
@@ -433,6 +435,9 @@ Text im betreffenden Erlass eingefügt.
 5)
 
 6)
+7)
+8)
+9)
 
 8
 
@@ -444,34 +449,27 @@ AGS Bd. 6 S. 278; Bd. 11 S. 125; 2001 S. 21 (SAR SAR 231.111)
 AGS Bd. 7 S. 326; Bd. 8 S. 718; Bd. 10 S. 421, 451, 516; Bd. 11 S. 533; Bd. 12 S. 219,
 641; 2001 S. 22; 2004 S. 46 (SAR 933.111)
 AGS 2004 S. 1 (SAR 253.331)
+AGS 2004 S. 8 (SAR 253.371)
+AGS 2002 S. 297 (SAR 461.113)
+AGS Bd. 7 S. 256, 544; Bd. 12 S. 21; Bd. 13 S. 55; 1999 S. 210; 2002 S. 323; 2003 S. 79
+(SAR 471.111)
 
 612.113
-2
-
-Die Verordnung über die Organisation des Jugendheims Aarburg vom 21. Januar
-2004 1) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-3
-Die Verordnung über «Jugend und Sport» (J+S) und den freiwilligen Schulsport
-vom 4. September 2002 2) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-4
-Die Stipendienverordnung (StipV) vom 3. April 1969 3) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
 5
+
 Die Verordnung über die Organisation der Kantonalen Behindertendienste vom
-18. November 1998 4) wird wie folgt geändert:
+18. November 1998 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 6
-Die Spitalverordnung (SpiV) vom 26. Mai 2004 5) wird wie folgt geändert:
+Die Spitalverordnung (SpiV) vom 26. Mai 2004 2) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 7
 Die Verordnung über die Beitragsleistungen des Kantons im Bereich der
-spitalexternen Krankenpflege (Spitexverordnung) vom 10. Juli 1996 6) wird wie
+spitalexternen Krankenpflege (Spitexverordnung) vom 10. Juli 1996 3) wird wie
 folgt geändert:
 Text im betreffenden Erlass eingefügt.
 8
-Die Personal- und Lohnverordnung (PLV) vom 25. September 2000 7) wird wie
+Die Personal- und Lohnverordnung (PLV) vom 25. September 2000 4) wird wie
 folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 24
@@ -483,28 +481,6 @@ Die Anhänge 1–3 werden durch Verweisung (§ 9 des Publikationsgesetzes)
 publiziert. Sie können bei der Staatskanzlei oder beim Departement Finanzen und
 Ressourcen eingesehen beziehungsweise bezogen werden.
 1
-
-1)
-2)
-3)
-
-4)
-5)
-6)
-7)
-
-AGS 2004 S. 8 (SAR 253.371)
-AGS 2002 S. 297 (SAR 461.113)
-AGS Bd. 7 S. 256, 544; Bd. 12 S. 21; Bd. 13 S. 55; 1999 S. 210; 2002 S. 323; 2003 S. 79
-(SAR 471.111)
-AGS 1998 S. 305; 2002 S. 248 (SAR 877.311)
-AGS 2004 S. 57 (SAR 331.211)
-AGS 1996 S. 136; 2004 S. 322 (SAR 301.311)
-AGS 2000 S. 256; 2001 S. 37; 2002 S. 82, 434; 2003 S. 377 (SAR 165.111)
-
-9
-
-612.113
 
 § 25
 Übergangsrecht betreffend MIS
@@ -519,7 +495,17 @@ HUBER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-10
+1)
+2)
+3)
+4)
+
+AGS 1998 S. 305; 2002 S. 248 (SAR 877.311)
+AGS 2004 S. 57 (SAR 331.211)
+AGS 1996 S. 136; 2004 S. 322 (SAR 301.311)
+AGS 2000 S. 256; 2001 S. 37; 2002 S. 82, 434; 2003 S. 377 (SAR 165.111)
+
+9
 
 Anhang 1
 
@@ -548,15 +534,10 @@ Anhang 2
 
 612.113
 
-Anhang 2 1)
+Anhang 2 (Stand 1. Januar 2011)
 Liste der intern verrechneten Leistungen
 Dieser geänderte Anhang wird durch Verweisung publiziert. Er kann beim Departement Finanzen und Ressourcen oder der Staatskanzlei eingesehen beziehungsweise
 bezogen werden.
-
-1)
-
-Fassung gemäss Verordnung vom 28. Oktober 2009, in Kraft seit 1. Januar 2010 (AGS
-2009 S. 360).
 
 1
 
