@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/90909/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/90910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ berufsbezogenen Fragen;
 5. Vermittlung und Empfehlung pädagogisch-psychologischer, heilpädagogischer oder ärztlicher Massnahmen;
 6. Beratung bei der Umsetzung integrativer Massnahmen;
 
-1/2010
+1/2011
 
 Dienstleistungen
 
@@ -107,7 +107,7 @@ der Schutz vor Missbrauch gewährleistet ist.
 
 2
 
-1/2010
+1/2011
 
 Volksschule - RRV
 
@@ -126,8 +126,8 @@ Zusammenschlüssen
 
 II. Organisationsgrundlagen in den Schulgemeinden
 1. Allgemein
-§ 6
-Die Schulgemeinde ist im Rahmen übergeordneter Vorgaben verantwortlich für die Organisation und den Betrieb der Schule.
+§ 6 1)
+Die Schulgemeinde ist im Rahmen übergeordneter Vorgaben verantwortlich für die Organisation und den Betrieb der Schule sowie die Erfüllung der Schulpflicht der Schülerinnen und Schüler.
 § 7
 In den Schulgemeinden besteht
 1. eine klare Zuweisung von Aufgaben und Kompetenzen;
@@ -140,33 +140,24 @@ zwischen Behörde, Schulleitungen, Lehrpersonen, Schülern und
 Schülerinnen sowie den Erziehungsberechtigten;
 5. eine Regelung der Aussenkontakte, insbesondere mit kantonalen
 Stellen und Elternräten.
-§ 8
-1
-Die für die Personalführung zuständige Person
-1. führt jährliche Mitarbeitergespräche durch;
-2. führt hierzu Unterrichtsbesuche durch;
-3. führt mindestens alle zwei Jahre eine Mitarbeiterbeurteilung mit Zielvereinbarung durch, für Teilzeitangestellte mit einem Anstellungsgrad von unter 50 % mindestens alle drei Jahre.
 
-1/2010
-
-Aufgabe der
-Schulgemeinden
+Aufgaben der
+Schulgemeinde
 
 Organisationsplanung
 
-Personalführung
+1) Fassung
+
+gemäss RRV vom 28. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
+
+1/2011
 
 3
 
 411.111
 
-Volksschule - RRV
-
-Wird die Führung durch ein Behördenmitglied wahrgenommen, muss
-sich dieses entsprechend der Aufgabe in Pädagogik, Personal- und Betriebsführung ausbilden und wie eine eingesetzte Schulleitung
-regelmässig weiterbilden. Das Amt kann einen Ausbildungsnachweis
-verlangen.
-2
+Personalführung
 
 Qualität
 
@@ -175,6 +166,22 @@ Schulgemeinde
 
 Vertretung an
 Behördensitzungen
+
+4
+
+Volksschule - RRV
+
+§ 8
+Die für die Personalführung zuständige Person
+1. führt jährliche Mitarbeitergespräche durch;
+2. führt hierzu Unterrichtsbesuche durch;
+3. führt mindestens alle zwei Jahre eine Mitarbeiterbeurteilung mit Zielvereinbarung durch, für Teilzeitangestellte mit einem Anstellungsgrad von unter 50 % mindestens alle drei Jahre.
+2
+Wird die Führung durch ein Behördenmitglied wahrgenommen, muss
+sich dieses entsprechend der Aufgabe in Pädagogik, Personal- und Betriebsführung ausbilden und wie eine eingesetzte Schulleitung
+regelmässig weiterbilden. Das Amt kann einen Ausbildungsnachweis
+verlangen.
+1
 
 § 9
 1
@@ -199,12 +206,13 @@ Vertretungen an Behördensitzungen wahren in Personalbelangen den
 Ausstand. Die Behörde kann für einzelne Sitzungen weitere Ausschlüsse
 festlegen.
 
+1/2011
+
+Volksschule - RRV
+
+411.111
+
 2. Schule
-
-Unterricht
-
-4
-
 § 12
 1
 Die Schulgemeinden legen die pädagogischen Grundsätze fest.
@@ -214,11 +222,6 @@ regelmässig besucht und beurteilt. Es besteht ein Konzept für die Besuche
 und die Beurteilung mittels anerkannter Methoden.
 3
 Das Departement kann die Durchführung von standardisierten Beurteilungstests obligatorisch erklären.
-
-1/2010
-
-Volksschule - RRV
-
 § 13
 1
 Die Schulen stehen für Unterrichtsbesuche der Erziehungsberechtigten
@@ -242,21 +245,10 @@ Liegen die Schülerzahlen pro Abteilung länger als zwei Jahre mehr als
 Genehmigung der Schulaufsicht einzuholen.
 § 15
 Die Schulen führen für alle Schüler und Schülerinnen individuelle Laufbahnblätter.
-§ 16
-1
-Schulbehörde, Schulleitung und Lehrerschaft sorgen für eine ununterbrochene Beschulung der Kinder.
-2
-In jeder Schulgemeinde sind die erforderlichen Vorkehren für einen zeitigen Einsatz von Stellvertretungen bei kurzfristigen Ausfällen zu treffen.
-3
-Zur Vermeidung von Lücken bei absehbaren Ausfällen kann der Stundenplan entsprechend angepasst werden. Die Erziehungsberechtigten sind
-spätestens einen Monat im Voraus zu informieren.
-4
-Entstehen Lücken aufgrund von Kursen zur Schulentwicklung, kann der
-Unterricht pro Semester höchstens einen Tag ausfallen. Die Erziehungsberechtigten sind spätestens einen Monat im Voraus zu informieren.
 
-1/2010
+1/2011
 
-411.111
+Unterricht
 
 Schulbesuche
 
@@ -264,12 +256,12 @@ Klassengrösse
 
 Laufbahnblätter
 
-Pflicht zur
-Beschulung
-
 5
 
 411.111
+
+Pflicht zur
+Beschulung
 
 Schuljahr und
 Ferien
@@ -281,7 +273,19 @@ Schule
 
 Volksschule - RRV
 
+§ 16
+1)1 Die Schulgemeinde sorgt für eine ununterbrochene Beschulung der
+Kinder.
+2
+In jeder Schulgemeinde sind die erforderlichen Vorkehren für einen zeitigen Einsatz von Stellvertretungen bei kurzfristigen Ausfällen zu treffen.
+3
+Zur Vermeidung von Lücken bei absehbaren Ausfällen kann der Stundenplan entsprechend angepasst werden. Die Erziehungsberechtigten sind
+spätestens einen Monat im Voraus zu informieren.
+4
+Entstehen Lücken aufgrund von Kursen zur Schulentwicklung, kann der
+Unterricht pro Semester höchstens einen Tag ausfallen. Die Erziehungsberechtigten sind spätestens einen Monat im Voraus zu informieren.
 § 17
+1
 Das Schuljahr beginnt am 1. August und endet am 31. Juli.
 2
 Die Ferien umfassen 12 Wochen und verteilen sich wie folgt auf das
@@ -299,8 +303,6 @@ Die Schulgemeinde kann die 12. Woche an Pfingsten oder im Herbst einräumen.
 4
 Das Departement legt die Ferientermine fest und erlässt ergänzende
 Regelungen.
-1
-
 § 18
 1
 Gesuche um vorzeitige Entlassung aus der Schulpflicht sind begründet
@@ -310,31 +312,37 @@ Hat ein Kind die zur Erfüllung der Schulpflicht erforderlichen
 Schuljahre bereits absolviert, kann die Schulgemeinde aus wichtigem
 Grund die vorzeitige Beendigung der Schule anordnen oder bewilligen.
 
+1) Fassung
+
+gemäss RRV vom 28. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
+
+6
+
+1/2011
+
+Volksschule - RRV
+
+411.111
+
 III. Schulleitung
+§ 19
+1)1 Das einzuräumende Minimalpensum für die Schulleitungsaufgabe bemisst sich nach folgender Formel:
+
 Pensum für
 Schulleitungen
 
-§ 19
-1
-Das einzuräumende Minimalpensum für die Schulleitungsaufgabe bemisst sich nach folgender Formel:
-95 x Anzahl unterstellte Kinder
+90 x Anzahl unterstellte Kinder
 
 ______________________________________
 
-+ 5 = Anzahl Stellenprozente
-400
++ 10 = Anzahl Stellenprozente
+380
 2
 Massgeblich ist die durchschnittliche Kinderzahl der letzten drei Jahre.
 Bei einer Abweichung von über 10 % während mindestens dreier Jahre ist
 eine Anpassung vorzunehmen.
-
-6
-
-1/2010
-
-Volksschule - RRV
-
-§ 20 1)
+§ 20 2)
 1
 Als Schulleiter oder Schulleiterin darf angestellt werden, wer
 1. über ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom für die Volksschule sowie mindestens über fünf Jahre Unterrichtserfahrung verfügt
@@ -350,10 +358,32 @@ Gleichwertigkeit anderer Voraussetzungen oder Ausbildungen.
 Schulleiter und Schulleiterinnen, die in der gleichen Gemeinde an der
 Volksschule oder einem Kindergarten im Teilpensum unterrichten, werden
 einheitlich in der Rechtsstellung als Schulleiter oder Schulleiterin angestellt.
+1
+
+Anstellungsvoraussetzungen
+
+Schulleitungen
+mit Unterrichtspensen
+
+1) Fassung
+
+gemäss RRV vom 28. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
+2) Fassung gemäss RRV vom 15. Dezember 2009, in Kraft gesetzt auf den 1. Januar 2010.
+
+1/2011
+
+7
+
+411.111
+
+Volksschule - RRV
+
 2
 Für den Unterrichtsteil gelten die Pflichten für Volksschul- oder Kindergartenlehrpersonen sinngemäss. Namentlich gilt für diesen Teil der
 Berufsauftrag wie für eine Teilzeitlehrperson.
-1
+
+Besoldung
 
 § 22 1)
 1
@@ -363,27 +393,6 @@ Funktion in die Lohnklassen 21 bis 23 des Staatspersonals eingereiht.
 Für den Unterrichtsteil erfolgt die Besoldung gemäss der Lohnklasse,
 welche dem für die entsprechende Lehrtätigkeit vorbehaltenen Lohnband
 zugrunde liegt.
-
-411.111
-
-Anstellungsvoraussetzungen
-
-Schulleitungen
-mit Unterrichtspensen
-
-Besoldung
-
-1) Fassung gemäss RRV vom 15. Dezember 2009, in Kraft gesetzt auf den 1. Ja-
-
-nuar 2010.
-
-1/2010
-
-7
-
-411.111
-
-Volksschule - RRV
 
 IV. Spezielle Bestimmungen zu Stufen
 1. Kindergarten
@@ -405,14 +414,6 @@ Lektionen, die anderen während 24 Lektionen pro Woche unterrichtet.
 Übertritt in die
 Sekundarschule
 
-Niveauunterricht
-in der Sekundarschule
-
-Wechsel in der
-Sekundarschule
-
-8
-
 § 24
 1
 Die Klassenlehrperson stellt der aufnehmenden Schulgemeinde aufgrund
@@ -426,9 +427,23 @@ Anforderungen, die im Vergleich zum Antrag oder zur vorgesehenen
 Zuteilung höher liegen, kann eine Prüfung abgelegt werden.
 3
 Die aufnehmende Gemeinde nimmt die Zuteilung vor.
-4
+
+1) Fassung gemäss RRV vom 15. Dezember 2009, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2010.
+
+8
+
+1/2011
+
+Volksschule - RRV
+
+411.111
+
 Das Departement erlässt ergänzende Bestimmungen, insbesondere zur
 Zuteilung in Fächern mit Niveauführung, mit denen erst in der Sekundarschule begonnen wird.
+4
+
 § 25
 Die Niveaugruppen sind typenübergreifend, das heisst unter Einbezug des
 ganzen Leistungsspektrums der Sekundarschule, zusammenzustellen.
@@ -440,17 +455,9 @@ gilt § 24 Absatz 1 sinngemäss.
 Wechsel können auf den Beginn jedes Semesters vorgenommen werden.
 Im Einverständnis mit den Erziehungsberechtigten können sie auch zu
 anderen Zeitpunkten erfolgen.
-
-1/2010
-
-Volksschule - RRV
-
-411.111
-
+3
 Das Departement erlässt ergänzende Bestimmungen zur Promotion und
 zu Wechseln.
-3
-
 § 27
 In der Sekundarschule kann auf eine äussere Typengliederung oder eine
 Niveauführung verzichtet werden, wenn
@@ -464,16 +471,41 @@ hinausgehenden Differenzierung geführt wird;
 wird;
 4. für die ganze Schuleinheit in gleicher Weise auf eine äussere Typengliederung oder eine Niveauführung verzichtet wird.
 
+1/2011
+
+Niveauunterricht
+in der Sekundarschule
+
+Wechsel in der
+Sekundarschule
+
 Hoher Grad an
 innerer Differenzierung in der
 Sekundarschule
 
+9
+
+411.111
+
+Volksschule - RRV
+
 V. Pädagogische Massnahmen
+Förderung
+
+Aufgabenhilfe
+
 § 28
 1
 Kinder sind gemäss ihren individuellen Anlagen angemessen zu fördern.
-2
-Die Schulgemeinde erlässt ein Konzept, welches die Zuteilung der Fördermassnahmen im Rahmen der gegebenen Mittel regelt.
+1)2 Die Schulgemeinde erlässt ein Förderkonzept, welches folgende Bereiche regelt:
+1. Zielsetzung und Festlegung der Stütz- und Fördermassnahmen, der
+sonderpädagogischen Massnahmen sowie der Massnahmen der Begabtenförderung;
+2. Umgang mit sonderschulbedürftigen Kindern;
+3. Verfahren und Zuständigkeiten betreffend Anordnung von Massnahmen;
+4. Zusammenarbeit aller beteiligten Personen;
+5. Weiterbildung;
+6. Art und Periodizität der Überprüfung der Wirksamkeit der individuellen Massnahmen.
+1)3 Das Förderkonzept ist dem Amt zur Genehmigung vorzulegen.
 § 29
 1
 Ist ein Schüler oder eine Schülerin regelmässig nicht in der Lage, die
@@ -482,55 +514,49 @@ sie unter Aufsicht und in geeigneten Räumlichkeiten gelöst werden können.
 2
 Die Erziehungsberechtigten haben die Kosten der Aufgabenhilfe zu
 übernehmen, sofern die Schulbehörde nicht anders entscheidet.
+
+Nachhilfeunterricht
+
 § 30
 Sind bei einem Schüler oder einer Schülerin aus Gründen wie Krankheit,
 Unfall oder Umzug Wissenslücken entstanden, erteilt die Lehrperson unentgeltlichen Nachhilfeunterricht.
 
-1/2010
+Stütz- und
+Fördermassnahmen
 
-Förderung
+§ 31 1)
+1
+Stütz- und Fördermassnahmen können für Schülerinnen und Schüler
+angeordnet werden, welche in einzelnen Bereichen, unter anderem in Folge Fremdsprachigkeit, keine genügende Leistung zu erbringen vermögen.
+Sie sind in der Regel unentgeltlich.
 
-Aufgabenhilfe
+1) Fassung
 
-Nachhilfeunterricht
+gemäss RRV vom 28. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
 
-9
+10
 
-411.111
-
-Förderkurse
-
-Sonderpädagogische
-Massnahmen
-
-Einschulungsklassen
-
-Sonderklassen
+1/2011
 
 Volksschule - RRV
 
-§ 31
-Förderkurse werden angeordnet für Schüler und Schülerinnen, welche
-infolge besonderer Umstände, namentlich Fremdsprachigkeit, in einzelnen
-Fächern keine genügende Leistung zu erbringen vermögen.
+411.111
+
+Sie werden durch Lehrpersonen oder andere geeignete Personen durchgeführt. Deren Rechtsstellung regelt die Schulgemeinde.
 2
-Förderkurse können von Lehrpersonen oder anderen geeigneten Personen erteilt werden. Die Schulgemeinde regelt die hierfür zu leistende
-Besoldung.
-3
-In besonderen Fällen können die Erziehungsberechtigten zu einem Beitrag verpflichtet werden.
-1
 
 § 32 1)
-1
-Sonderpädagogische Massnahmen dienen der Behandlung von Teilleistungsschwächen wie Sprachgebrechen, Lese- und Rechtschreibeschwächen, Rechenschwächen, Bewegungsstörungen oder Verhaltensauffälligkeiten. Sie werden von der Schulbehörde oder der Schulleitung
-angeordnet. Sie sind unentgeltlich.
+2)1 Bei besonderem Förder- oder Unterstützungsbedarf im Zusammenhang
+mit Teilleistungsschwächen wie Lese-, Rechtschreib- und Rechenschwächen, Bewegungsauffälligkeiten, Auffälligkeiten der Sprache und des
+Sprechens oder Verhaltensschwierigkeiten sind von der Schulbehörde
+oder der Schulleitung sonderpädagogische Massnahmen zu ergreifen. Sie
+sind unentgeltlich.
 2
 Mit der Durchführung von sonderpädagogischen Massnahmen dürfen
 nur Fachpersonen mit einer von der EDK oder vom Amt anerkannten
 Ausbildung beauftragt werden.
-3
-Soll eine Massnahme länger als ein Jahr dauern, bedarf es dazu eines
-Antrages des Amtes.
+2)3 ...
 § 33
 1
 Schulpflichtige, in ihrer Entwicklung verzögerte Kinder können der Einschulungsklasse zugewiesen werden.
@@ -547,23 +573,35 @@ mit allgemeiner Lernbehinderung oder Verhaltensauffälligkeiten.
 2
 Die Schulung in Sonderklassen kann mit teilweisem Unterricht in der
 Regelklasse verbunden werden.
+§ 35
+Timeout-Klassen sind spezielle Sonderklassen, welche der vorübergehenden Beschulung sowie der Beobachtung und Persönlichkeitsförderung verhaltensauffälliger Schüler und Schülerinnen dienen.
+1
+
+Sonderpädagogische
+Massnahmen
+
+Einschulungsklassen
+
+Sonderklassen
+
+Timeout-Klassen
 
 1) Fassung
 
 gemäss RRV über die Rechtsstellung der sonderpädagogischen
 Fachpersonen an der Volksschule vom 15. Dezember 2009, in Kraft gesetzt auf
 den 1. Januar 2010.
+2) Fassung gemäss RRV vom 28. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
 
-10
+1/2011
 
-1/2010
+11
+
+411.111
 
 Volksschule - RRV
 
-§ 35
-1
-Timeout-Klassen sind spezielle Sonderklassen, welche der vorübergehenden Beschulung sowie der Beobachtung und Persönlichkeitsförderung verhaltensauffälliger Schüler und Schülerinnen dienen.
-2
 Die Platzierung darf nur in begründeten Ausnahmefällen drei Monate
 übersteigen.
 3
@@ -571,6 +609,16 @@ Es ist nach Möglichkeit der Lernstoff der Regelklasse zu vermitteln. Die
 Reintegration in die Regelklasse ist anzustreben.
 4
 Das Departement erlässt ein verbindliches Konzept.
+2
+
+Arbeitseinsätze
+
+Förderung
+Hochbegabter
+
+Begabtenförderung in Sport
+und Musik
+
 § 36
 1
 Arbeitseinsätze gelten als pädagogische Massnahme für einzelne Schülerinnen und Schüler und kommen in der Regel an der Sekundarschule in
@@ -580,8 +628,7 @@ Die Schule begleitet die Arbeitseinsätze und verfolgt die Wirkung der
 Massnahme mit den Erziehungsberechtigten und den Betrieben.
 3
 Die Vorgaben des Bundes für Kinder- und Jugendarbeit sind zu beachten.
-4
-Ein Eintrag ins Zeugnis erfolgt in Zusammenarbeit mit dem Betrieb.
+1)4 ...
 § 37
 1
 Der Förderung besonders begabter Kinder ist durch eine individuelle
@@ -600,36 +647,42 @@ Kind wohnt oder sich tatsächlich aufhält;
 3. Bewilligungsvoraussetzungen und -bedingungen;
 4. Aufnahmeverfahren und -voraussetzungen;
 5. Maximale Anzahl der Angebote und Plätze.
-2
-Das Departement kann auf Ersuchen von Schulgemeinden mit solchen
-Angeboten die Stundentafel anpassen.
 
-1/2010
+1) Fassung
 
-411.111
+gemäss RRV vom 28. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
 
-Timeout-Klassen
+12
 
-Arbeitseinsätze
-
-Förderung
-Hochbegabter
-
-Begabtenförderung in Sport
-und Musik
-
-11
-
-411.111
+1/2011
 
 Volksschule - RRV
 
-Überspringen
-einer Klasse
+411.111
+
+Das Departement kann auf Ersuchen von Schulgemeinden mit solchen
+Angeboten die Stundentafel anpassen.
+
+2
 
 § 39
 Das Überspringen einer Klasse kann gestattet werden, wenn zu erwarten
 ist, dass die erforderlichen Leistungen leicht erfüllt werden und die soziale sowie emotionale Entwicklung gesund erfolgen.
+§ 40
+Repetitionen werden angeordnet, wenn zu erwarten ist, dass mit ihnen
+Leistungsprobleme oder Rückstände in der persönlichen Entwicklung
+langfristig beseitigt werden.
+§ 41
+Ein Vorverlegen des Eintritts in den Kindergarten oder des Übertrittes in
+die obligatorische Schule ist möglich, wenn zu erwarten ist, dass die erforderlichen Leistungen leicht erfüllt werden und die soziale sowie emotionale Entwicklung gesund erfolgen.
+§ 42 1)
+Ein Hinausschieben des Eintritts in den Kindergarten oder des Übertritts
+in die obligatorische Schule ist möglich, wenn mit einem sofortigen Einoder Übertritt die schulische oder persönliche Entwicklung gefährdet
+wäre.
+
+Überspringen
+einer Klasse
 
 Repetition
 
@@ -640,26 +693,28 @@ Hinausschieben
 von Ein- und
 Übertritt
 
-§ 40
-Repetitionen werden angeordnet, wenn zu erwarten ist, dass mit ihnen
-Leistungsprobleme oder Rückstände in der persönlichen Entwicklung
-langfristig beseitigt werden.
-§ 41
-Ein Vorverlegen des Eintritts in den Kindergarten oder des Übertrittes in
-die obligatorische Schule ist möglich, wenn zu erwarten ist, dass die erforderlichen Leistungen leicht erfüllt werden und die soziale sowie emotionale Entwicklung gesund erfolgen.
-§ 42
-Ein Hinausschieben des Eintritts in den Kindergarten oder des Übertrittes
-in die obligatorische Schule ist anzuordnen, wenn mit einem sofortigen
-Ein- oder Übertritt die schulische oder persönliche Entwicklung ernsthaft
-gefährdet wäre.
-
 VI. Religionsunterricht
-Religionsunterricht
-
-§ 43 1)
+§ 43 2)
 1
 Der Religionsunterricht als konfessionelle Glaubenslehre wird von den
 Landeskirchen erteilt und in Zusammenarbeit mit den Schulträgern organisiert. Er kann unentgeltlich in Räumlichkeiten der Schulträger abgehalten werden.
+
+Religionsunterricht
+
+1) Fassung
+
+gemäss RRV vom 28. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
+2) Fassung gemäss RRV vom 15. September 2009, in Kraft gesetzt auf den 1. Januar 2010.
+
+1/2011
+
+13
+
+411.111
+
+Volksschule - RRV
+
 2
 Maximal zwei Lektionen pro Woche können in die ordentliche
 Unterrichtszeit integriert werden. Findet der Religionsunterricht während
@@ -667,19 +722,16 @@ der Blockzeit statt, muss die Betreuung von Kindern, die den Religionsunterricht
 3
 Die Kosten des Religionsunterrichts gehen zu Lasten der Landeskirchen.
 
-1) Fassung gemäss RRV vom 15. September 2009, in Kraft gesetzt auf den 1. Ja-
-
-nuar 2010.
-
-12
-
-1/2010
-
-Volksschule - RRV
-
-411.111
-
 VII. Private Schulung
+Private Schulung
+
+Privatschulen
+
+Nicht öffentlicher
+Unterricht
+
+14
+
 § 44
 1
 Private Schulung umfasst den Unterricht an Privatschulen und den nicht
@@ -695,6 +747,7 @@ Schule besucht hätte, können die daraus erwachsenden Kosten den
 Erziehungsberechtigten überbunden werden, wenn die Möglichkeit bestanden hätte, ihr Kind an Stelle einer privaten Schulung in der
 öffentlichen Schule unterrichten zu lassen.
 § 45
+1
 Die Bewilligung für einen Privatschulbetrieb wird erteilt, wenn aufgrund
 des unterbreiteten Programms der Anschluss an eine weiterführende
 öffentliche Schule gewährleistet ist und sowohl Infrastruktur als auch
@@ -703,13 +756,6 @@ Lehrkörper eine qualitativ gute Ausbildung erwarten lassen. Die Ankündigung mu
 Erstbewilligungen werden in der Regel provisorisch erteilt.
 3
 Das Departement erlässt eine ergänzende Richtlinie.
-
-Private Schulung
-
-1
-
-Privatschulen
-
 § 46
 1
 Der nicht öffentliche Unterricht wird bewilligt, wenn die Bildungsziele
@@ -717,20 +763,13 @@ des Kantons erfüllt werden.
 2
 Das Departement erlässt eine ergänzende Richtlinie.
 
-Nicht öffentlicher
-Unterricht
-
-1/2010
-
-13
-
-411.111
+1/2011
 
 Volksschule - RRV
 
-VIII. Schlussbestimmungen
-Übergangsregelungen
+411.111
 
+VIII. Schlussbestimmungen
 § 47
 Es gelten folgende Übergangsregelungen:
 1. Die Qualitätsanforderungen gemäss den §§ 7 bis 10 sind spätestens
@@ -745,21 +784,33 @@ alt geworden sind, mit Beginn des Schuljahres 2008/2009 ein.
 4. Bewilligungen und Anerkennungen nach bisherigem Recht gelten
 unter neuem Recht fort, es sei denn, es werde gestützt auf neues
 Recht im Einzelfall ein anderslautender Entscheid erlassen.
+
+Übergangsregelungen
+
 § 48 1)
+Die Schulgemeinden erstellen das Förderkonzept nach § 28 bis spätestens
+zu Beginn des Schuljahres 2014/2015.
+
+Übergangsregelung
+Förderkonzept
+
+§ 49
+Die Verordnung des Regierungsrates über die Volksschule und den Kindergarten vom 12. Dezember 1995 wird aufgehoben.
 
 Aufhebung
 bisherigen
 Rechtes
 
-Inkrafttreten
-
-§ 49
-Die Verordnung des Regierungsrates über die Volksschule und den Kindergarten vom 12. Dezember 1995 wird aufgehoben.
 § 50
 Das Gesetz über die Volksschule sowie diese Verordnung treten am 1. Januar 2008 in Kraft.
 
-1) Änderung bisherigen Rechtes, ABl. 2007, Seite 2792 f.
+Inkrafttreten
 
-14
+1) Fassung
 
-1/2010
+gemäss RRV vom 28. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
+
+1/2011
+
+15
