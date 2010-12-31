@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Verordnung vom 24. November 2004 über die medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit (VMBM)"
 short: "VMBM"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ der Diensttauglichkeit und der Dienstfähigkeit
 511.12
 
 (VMBDD)
-vom 24. November 2004 (Stand am 1. Januar 2010)
+vom 24. November 2004 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 20 Absatz 3, 148h und 150 Absatz 1 des Militärgesetzes vom
-3. Februar 19951 (MG)
-und Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20022
+gestützt auf die Artikel 20 Absatz 3 und 150 Absatz 1 des Militärgesetzes vom
+3. Februar 19951 (MG)2
+und Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20023
 über den Bevölkerungsschutz und den Zivilschutz,
 verordnet:
 
@@ -58,6 +58,9 @@ AS 2004 4955
 1
 SR 510.10
 2
+Fassung gemäss Ziff. I 7 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+3
 SR 520.1
 
 1
@@ -123,53 +126,28 @@ für die Angehörigen der Luftwaffe in besonderen Funktionen: das FAI.
 Entscheid der medizinischen UC gebunden.
 
 3. Abschnitt: Verfahren der medizinischen Untersuchungskommission
-Art. 6
+Art. 64
 
-Antrag auf medizinische Beurteilung
+Gesuch um medizinische Beurteilung
 
-1 Einen Antrag auf medizinische Beurteilung durch eine medizinische UC können
+1 Die Personen und Stellen nach Artikel 20 Absatz 1 MG können bei der Sanität der
 
-stellen:
-a.
-
-für im Dienst stehende Angehörige der Armee:
-die für die Betreuung der Truppe zuständigen Ärzte und Ärztinnen;
-
-b.
+LBA ein schriftliches und begründetes Gesuch um medizinische Beurteilung durch
+eine medizinische UC einreichen. Das Gesuch ist mit den notwendigen Beweismitteln zu versehen.
+4
 
 2
 
-für nicht im Dienst stehende Angehörige der Armee oder des Zivilschutzes:
+Fassung gemäss Ziff. I 7 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
 
 Medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-
 511.12
 
-die zu beurteilende Person,
-der behandelnde Zivilarzt oder die behandelnde Zivilärztin,
-die Ärzte oder Ärztinnen der Sanität der LBA und die Militärversicherung,
-die militärischen Strafverfolgungsbehörden,
-die zuständigen Behörden der Militärverwaltung,
-die Zivilschutzkommandanten und -kommandantinnen und zuständigen
-Behörden des Zivilschutzes,
-die medizinischen Leitungen von Kliniken und Spitälern;
-die Vollzugsstelle für den Zivildienst.
+2 Die zuständigen Ärzte und Ärztinnen der Sanität der LBA bezeichnen die für die
 
-2 Der Antrag ist schriftlich an die Sanität der LBA zu richten, zu begründen und mit
-
-den notwendigen Beweismitteln zu versehen.
-3 Die zuständigen Ärzte und Ärztinnen der Sanität der LBA bezeichnen die zustän-
-
-dige medizinische UC.
+Beurteilung zuständige medizinische UC.
 Art. 7
 
 Aufgebot
@@ -212,18 +190,11 @@ den Vorgaben von Anhang 1; bei Stimmengleichheit entscheidet der oder die Vorsit
 2 Ist ein Mitglied der medizinischen UC mit dem Entscheid nicht einverstanden, so
 
 kann es verlangen, dass seine Einwände in den Akten festgehalten werden.
-
-3
-
-511.12
-
-Wehrpflicht
-
 3 Der Entscheid wird der beurteilten Person mündlich erläutert und schriftlich eröff-
 
 net sowie der Person, die den Antrag gestellt hat, mitgeteilt.
 
-4. Abschnitt: Persönlichkeitsschutz3
+4. Abschnitt: Persönlichkeitsschutz5
 Art. 10
 
 Wahrung der Privatsphäre
@@ -234,12 +205,28 @@ ist die Privatsphäre der zu beurteilenden Person zu wahren.
 2 Dritte dürfen nur mit dem Einverständnis der zu beurteilenden Person anwesend
 
 sein.
+5
+
+Fassung gemäss Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen
+Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6667).
+
+3
+
+511.12
 Art. 11
+
+Wehrpflicht
 
 Dienst-, Amts- und Berufsgeheimnis
 
 Alle Wahrnehmungen anlässlich der medizinischen Beurteilung der Diensttauglichkeit und Dienstfähigkeit unterstehen dem Dienst-, Amts- beziehungsweise Berufsgeheimnis.
-Art. 12 und 134
+Art. 126
+
+Bearbeitung von Daten
+
+Die Sanität der LBA bearbeitet die Personendaten nach den Artikeln 6 und 7 der
+Verordnung vom 16. Dezember 20097 über die militärischen Informationssysteme.
+Art. 138
 
 5. Abschnitt: Rechtsmittel
 Art. 14
@@ -249,7 +236,7 @@ Grundsatz, Beschwerde- und Revisionsbefugnis
 1 Soweit Artikel 39 des Militärgesetzes und die Bestimmungen dieser Verordnung
 
 nichts anderes vorsehen, sind im Beschwerdeverfahren die Bestimmungen des
-Bundesgesetzes vom 20. Dezember 19685 über das Verwaltungsverfahren anwendbar.
+Bundesgesetzes vom 20. Dezember 19689 über das Verwaltungsverfahren anwendbar.
 2 Zum Einlegen eines Rechtsmittels sind grundsätzlich alle nach Artikel 6 beteiligten
 Personen und Dienststellen berechtigt.
 
@@ -258,22 +245,6 @@ Art. 15
 Kosten
 
 Das Beschwerdeverfahren ist kostenlos.
-
-3
-4
-5
-
-4
-
-Fassung gemäss Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen
-Informationssysteme, in Kraft seit 1. Jan. 2010 (SR 510.911).
-Aufgehoben durch Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen
-Informationssysteme, mit Wirkung seit 1. Jan. 2010 (SR 510.911).
-SR 172.021
-
-Medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit
-
-511.12
 
 6. Abschnitt: Schlussbestimmungen
 Art. 16
@@ -286,14 +257,33 @@ vollzieht diese Verordnung.
 2 Der Oberfeldarzt ist im Rahmen seiner Zuständigkeit zum Erlass von Weisungen
 
 ermächtigt.
+
+6
+7
+8
+9
+
+4
+
+Fassung gemäss Ziff. I 7 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+SR 510.911
+Aufgehoben durch Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen
+Informationssysteme, mit Wirkung seit 1. Jan. 2010 (AS 2009 6667).
+SR 172.021
+
+Medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit
+
 Art. 17
+
+511.12
 
 Aufhebung und Änderung bisherigen Rechtes
 
-1 Die Verordnung vom 9. September 19986 über die medizinische Beurteilung der
+1 Die Verordnung vom 9. September 199810 über die medizinische Beurteilung der
 
 Diensttauglichkeit und Dienstfähigkeit wird aufgehoben.
-2 Die Verordnung vom 10. April 20027 über die Rekrutierung wird gemäss An-
+2 Die Verordnung vom 10. April 200211 über die Rekrutierung wird gemäss An-
 
 hang 3 geändert.
 Art. 18
@@ -302,8 +292,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-6
-7
+10
+11
 
 [AS 1998 2656, 2002 723 Anhang 2 Ziff. 3]
 SR 511.11
@@ -457,29 +447,29 @@ Die beurteilte Person leistet keinen Militärdienst mehr beziehungsweise
 scheidet aus der Armee aus.
 
 Die Ziffern 2, 3 und 4 können untereinander kombiniert werden.
-D. Spezialisten8
+D. Spezialisten12
 Alle Entscheide wie unter Buchstabe C. Zusätzlicher Entscheid:
 8.
 
 «Tauglich, mit Einschränkungen»:
 Die Marsch-, Trag- und/oder Hebefähigkeit ist leicht oder erheblich eingeschränkt. Die beurteilte Person darf nur in differenzierten Funktionen ausgebildet und eingesetzt werden.
 
-8
+12
 
 8
 
 Bezeichnung gemäss Art. 4 der V vom 19. Nov. 2003 über die Militärdienstpflicht
-(SR 512.21).
+(AS 2003 4609).
 
 Medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit
 
 511.12
-Anhang 29
+Anhang 213
 
-9
+13
 
 Aufgehoben durch Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen
-Informationssysteme, mit Wirkung seit 1. Jan. 2010 (SR 510.911).
+Informationssysteme, mit Wirkung seit 1. Jan. 2010 (AS 2009 6667).
 
 9
 
@@ -491,20 +481,10 @@ Anhang 3
 (Art. 17 Abs. 2)
 
 Änderung bisherigen Rechts
-Die Verordnung vom 10. April 200210 über die Rekrutierung wird wie folgt geändert:
-Art. 12
-…
-Art. 12a
-…
-Art. 12b
-…
-Art. 27 Sachüberschrift
-…
-Art. 27a
-…
+…14
+
+14
 
 10
 
-10
-
-SR 511.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderung kann unter AS 2004 4955 konsultiert werden.
