@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "126.21"
 title: "Tarif der Verwaltungsgebühren"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23175/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5274"
 format: "pdf"
 ---
@@ -22,11 +22,11 @@ auf Antrag der Finanzdirektion und der Staatskanzlei,
 
 beschliesst:
 Art. 1
-Die Gebühren für Verrichtungen des Grossen Rates, des Wahlkollegiums,
-des Staatsrates, des Kantonsgerichtes, der Direktionen und der
-Staatskanzlei werden gemäss nachfolgendem Tarif festgesetzt,
-unbeschadet der in den Gesetzen vorgesehenen Abgaben, Gebühren,
-Stempelabgaben und Einregistrierungsgebühren, der Kosten und Auslagen:
+Die Gebühren für Verrichtungen des Grossen Rates, des Justizrates, des
+Staatsrates, des Kantonsgerichtes, der Direktionen und der Staatskanzlei
+werden gemäss nachfolgendem Tarif festgesetzt, unbeschadet der in den
+Gesetzen vorgesehenen Abgaben, Gebühren, Stempelabgaben und
+Einregistrierungsgebühren, der Kosten und Auslagen:
 Konzessionen, Bewilligungen, Genehmigungen
 Fr.
 
@@ -221,6 +221,7 @@ Arbeiten:
 80
 
 2‰
+
 3
 
 Verwaltungsgebühren – T
@@ -538,6 +539,7 @@ Definitive Registrierung
 150–2000
 36.
 Änderung oder Löschung eines Vermerks im
+
 7
 
 Verwaltungsgebühren – T
