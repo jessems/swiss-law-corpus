@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.111"
 title: "Verordnung über den Dienst des Polizeikorps"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.111/versions/867/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.111/versions/1339/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/83"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über den Dienst des Polizeikorps
 
 (Dienstreglement)
 
-Vom 11.10.1976 (Stand 01.01.2009)
+Vom 11.10.1976 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 4 Abs. 2 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^1] sowie § 10 des Dekretes über die Organisation der Kantonspolizei vom 2. Juni 1976[^2], \*
+gestützt auf § 4 Abs. 2 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^1], § 30 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^2] sowie § 10 des Dekrets über die Organisation der Kantonspolizei vom 2. Juni 1976[^3], \*
 
 beschliesst:
 
@@ -104,6 +104,10 @@ beschliesst:
 <sup>1</sup> Angehörige des Polizeikorps im Pikettdienst müssen sich im Pikettrayon oder an einem Ort aufhalten, von dem aus der Arbeitsort innert 30 Minuten erreicht werden kann.
 
 <sup>2</sup> In begründeten Fällen kann die Polizeikommandantin oder der Polizeikommandant eine Ausnahme von der Aufenthaltspflicht bewilligen.
+
+###### § 16b \* Zwangsmassnahmen
+
+<sup>1</sup> Zwangsmassnahmen gemäss § 30 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung sind der Polizeikommandantin oder dem Polizeikommandanten, den Abteilungschefinnen und Abteilungschefs, den Dienstchefinnen und Dienstchefs sowie den Pikett-Unteroffizierinnen und -Unteroffizieren vorbehalten.
 
 # 5. Disziplinarwesen
 
@@ -244,7 +248,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt 8 Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
 
-<sup>2</sup> Das Dienstreglement für das Polizeikorps vom 7. Oktober 1955/12. Juni 1970[^3] ist aufgehoben.
+<sup>2</sup> Das Dienstreglement für das Polizeikorps vom 7. Oktober 1955/12. Juni 1970[^4] ist aufgehoben.
 
 Aarau, den 11. Oktober 1976
 
@@ -307,6 +311,8 @@ Bd. 9 S. 345
 | 10.08.2005 | 01.09.2005 | § 23 Abs. 1 | geändert | 2005 S. 419 |
 | 10.08.2005 | 01.09.2005 | § 23 Abs. 2 | geändert | 2005 S. 419 |
 | 21.05.2008 | 01.01.2009 | § 20 | totalrevidiert | 2008 S. 465 |
+| 23.06.2010 | 01.01.2011 | Ingress | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 16b | eingefügt | 2010/5-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -314,6 +320,7 @@ Bd. 9 S. 345
 |---|---|---|---|---|
 | Erlass | 11.10.1976 | 05.12.1976 | Erstfassung | Bd. 9 S. 345 |
 | Ingress | 31.01.2001 | 01.04.2001 | geändert | 2001 S. 29 |
+| Ingress | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
 | § 1a | 31.01.2001 | 01.04.2001 | eingefügt | 2001 S. 29 |
 | § 3 Abs. 1 | 31.01.2001 | 01.04.2001 | geändert | 2001 S. 29 |
@@ -334,6 +341,7 @@ Bd. 9 S. 345
 | § 14 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 419 |
 | § 15 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
 | § 16a | 19.03.2003 | 01.05.2003 | eingefügt | 2003 S. 109 |
+| § 16b | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 17 Abs. 2 | 31.01.2001 | 01.04.2001 | geändert | 2001 S. 29 |
 | § 18 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
 | § 19 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 419 |
@@ -355,5 +363,6 @@ Bd. 9 S. 345
 | § 34 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
 
 [^1]: SAR 165.100
-[^2]: SAR 531.110
-[^3]: AGS Bd. 4 S. 305, Bd. 7 S. 428
+[^2]: SAR 251.200
+[^3]: AGS Bd. 9 S. 304; aufgehoben (AGS 2006 S. 104)
+[^4]: AGS Bd. 4 S. 305, Bd. 7 S. 428
