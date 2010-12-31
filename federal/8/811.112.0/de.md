@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Verordnung vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen (Medizinalberufeverordnung, MedBV)"
 short: "MedBV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20090101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,14 @@ universitären Medizinalberufen
 
 811.112.0
 
-vom 27. Juni 2007 (Stand am 1. Januar 2009)
+(Medizinalberufeverordnung, MedBV)1
+vom 27. Juni 2007 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absätze 2 und 3, 18 Absatz 3, 25 Absatz 2, 33 Absatz 3,
 35 Absatz 1, 36 Absatz 3, 39, 47 Absatz 1, 48 Absatz 2, 50 Absatz 2 und 60
-des Medizinalberufegesetzes vom 23. Juni 20061 (MedBG)
-und auf Artikel 46a Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19972,
+des Medizinalberufegesetzes vom 23. Juni 20062 (MedBG)
+und auf Artikel 46a Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19973,
 verordnet:
 
 1. Abschnitt: Diplome und Weiterbildungstitel
@@ -55,14 +56,13 @@ a.
 
 Praktische Ärztin oder Praktischer Arzt nach Anhang 1;
 
-b.
-
-Fachärztin oder Facharzt in einem Bereich nach Anhang 1;
-
 AS 2007 4055
 1
-SR 811.11
+Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
 2
+SR 811.11
+3
 SR 172.010
 
 1
@@ -71,14 +71,19 @@ SR 172.010
 
 Medizinalpersonen
 
+b.
+
+Fachärztin oder Facharzt in einem Bereich nach Anhang 1;
+
 c.
 
 Fachzahnärztin oder Fachzahnarzt nach Anhang 2;
 
 d.
 
-Fachchiropraktorin oder Fachchiropraktor nach Anhang 3.
+Fachchiropraktorin oder Fachchiropraktor nach Anhang 3;
 
+e.4 Fachapothekerin oder Fachapotheker nach Anhang 3a.
 2 Von Seiten des Bundes werden die eidgenössischen Weiterbildungstitel von der
 
 Direktorin oder dem Direktor des BAG unterzeichnet.
@@ -135,12 +140,17 @@ Diplome oder Weiterbildungstitel echt sind.
 
 EFTA kann sie zusätzlich bei der zuständigen ausländischen Stelle um eine Bestätigung nachsuchen, dass es sich um ein Diplom beziehungsweise einen Weiterbildungstitel der entsprechenden EG-Richtlinie nach Anhang 4 handelt.
 
+4
+
 2
+
+Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
 
 Diplome, Ausbildung, Weiterbildung und Berufsausübung
 in den universitären Medizinalberufen
 
-Art. 53
+Art. 55
 
 811.112.0
 
@@ -175,7 +185,7 @@ Versichertennummer der AHV;
 
 f.
 
-eine eindeutige Identifikationsnummer für die Medizinalpersonen (GLN4);
+eine eindeutige Identifikationsnummer für die Medizinalpersonen (GLN6);
 
 g.
 
@@ -216,19 +226,24 @@ die Medizinalberufekommission.
 
 ters der universitären Medizinalberufe gemäss den Artikeln 51–54 MedBG laufend
 und kostenlos zur Verfügung gestellt.
-3
-4
+5
+6
 
 Fassung gemäss Anhang 2 Ziff. 2 der Prüfungsverordnung MedBG vom 26. Nov. 2008,
-in Kraft seit 1. Jan. 2009 (SR 811.113.3).
+in Kraft seit 1. Jan. 2009 (AS 2008 6007).
 GLN steht für Global Location Number.
 
 3
 
 811.112.0
-Art. 6
 
 Medizinalpersonen
+
+5 Die für die Vergabe der GLN notwendigen Daten gemäss Absatz 2 werden der
+
+dafür zuständigen Organisation vom Sekretariat des Ressorts Ausbildung der
+MEBEKO zur Verfügung gestellt.7
+Art. 6
 
 Richtlinien-Konformitätsbescheinigungen
 
@@ -242,7 +257,7 @@ Periodische Prüfung der anerkannten Studiengänge in Chiropraktik
 
 rung der anerkannten Studiengänge in Chiropraktik zugrunde liegen, den Qualitätsanforderungen des MedBG entsprechen. Dazu vergleicht es die internationalen
 Qualitätsstandards mit den Standards, welche das Organ für Akkreditierung und
-Qualitätssicherung nach Artikel 7 Absatz 2 Buchstabe a des Universitätsförderungsgesetzes vom 8. Oktober 19995 gemäss den Vorgaben des MedBG erarbeitet hat.
+Qualitätssicherung nach Artikel 7 Absatz 2 Buchstabe a des Universitätsförderungsgesetzes vom 8. Oktober 19998 gemäss den Vorgaben des MedBG erarbeitet hat.
 2 Die Überprüfung findet mindestens alle sieben Jahre statt.
 
 2. Abschnitt: Ausbildung
@@ -273,23 +288,26 @@ finanziert.
 
 ren der Akkreditierung der Studiengänge sowie die Qualitätsstandards, welche die
 spezifischen Akkreditierungskriterien für jeden universitären Medizinalberuf konkretisieren.
-Art. 9
-
-International anerkannte Akkreditierungsinstitution für Studiengänge
-
-Eine Akkreditierungsagentur gilt als international anerkannte Akkreditierungsinstitution gemäss Artikel 48 Absatz 1 MedBG, wenn sie namentlich folgende Kriterien
-erfüllt:
-5
+7
+8
 
 4
 
+Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
 SR 414.20
 
 Diplome, Ausbildung, Weiterbildung und Berufsausübung
 in den universitären Medizinalberufen
 
+Art. 9
+
 811.112.0
 
+International anerkannte Akkreditierungsinstitution für Studiengänge
+
+Eine Akkreditierungsagentur gilt als international anerkannte Akkreditierungsinstitution gemäss Artikel 48 Absatz 1 MedBG, wenn sie namentlich folgende Kriterien
+erfüllt:
 a.
 
 Sie muss von der zuständigen Behörde des Sitzstaates zugelassen sein;
@@ -311,19 +329,19 @@ e.
 Sie muss die im nationalen und internationalen Raum gängigen und anerkannten Standards zur Überprüfung der Qualität von Akkreditierungsagenturen erfüllen, sofern diese nicht den Bestimmungen des MedBG widersprechen.
 
 3. Abschnitt: Weiterbildung
-Art. 10
+Art. 109
 
 Dauer
 
 Die Dauer der Weiterbildung für jeden einzelnen Weiterbildungstitel richtet sich
-nach den Anhängen 1–3.
+nach den Anhängen 1–3a.
 Art. 11
 
 Akkreditierung der Weiterbildungsgänge
 
 1 Das Akkreditierungsorgan gemäss Artikel 48 Absatz 2 MedBG ist das Organ für
 
-Akkreditierung und Qualitätssicherung nach Artikel 7 des Universitätsförderungsgesetzes vom 8. Oktober 19996.
+Akkreditierung und Qualitätssicherung nach Artikel 7 des Universitätsförderungsgesetzes vom 8. Oktober 199910.
 2 Das Akkreditierungsgesuch muss spätestens zwei Jahre vor Ablauf der Geltungs-
 
 dauer der Akkreditierung eingereicht werden.
@@ -333,15 +351,12 @@ gesuchs begonnen werden. Spätestens zwei Wochen nach Beginn der Selbstevaluatio
 4 Sobald das Akkreditierungsgesuch vorliegt, nimmt das Akkreditierungsorgan die
 
 Fremdevaluation auf.
-5 Die Akkreditierungsentscheide, die Expertenberichte und die Berichte des Akkre-
 
-ditierungsorgans werden von der Akkreditierungsinstanz im Abrufverfahren publiziert.
-6 Das EDI erlässt zur Konkretisierung des Akkreditierungskriteriums gemäss Arti-
+9
+10
 
-kel 25 Absatz 1 Buchstabe b MedBG Qualitätsstandards in einer Verordnung.
-
-6
-
+Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
 SR 414.20
 
 5
@@ -349,6 +364,13 @@ SR 414.20
 811.112.0
 
 Medizinalpersonen
+
+5 Die Akkreditierungsentscheide, die Expertenberichte und die Berichte des Akkre-
+
+ditierungsorgans werden von der Akkreditierungsinstanz im Abrufverfahren publiziert.
+6 Das EDI erlässt zur Konkretisierung des Akkreditierungskriteriums gemäss Arti-
+
+kel 25 Absatz 1 Buchstabe b MedBG Qualitätsstandards in einer Verordnung.
 
 4. Abschnitt: Berufsbezeichnung und Berufsausübung
 Art. 12
@@ -360,12 +382,29 @@ Berufsbezeichnung
 arztberufes sind eidgenössische Diplome entsprechend ihrem offiziellen Wortlaut
 und anerkannte ausländische Diplome gemäss Umschreibung in der entsprechenden
 EG-Richtlinie in der Fassung nach Anhang 4 zu verwenden. Anerkannte ausländische Diplome dürfen auch im Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung des Herkunftslandes verwendet werden.
-2 Eidgenössische und anerkannte ausländische Weiterbildungstitel müssen für den
+2 Eidgenössische und anerkannte ausländische Weiterbildungstitel müssen für die
 
-Arztberuf nach den in Anhang 1, für den Zahnarztberuf nach den in Anhang 2 und
-für den Chiropraktorenberuf nach den in Anhang 3 aufgelisteten Bezeichnungen
-verwendet werden. Sie dürfen auch mit einem praxisüblichen Synonym verwendet
-werden, soweit dieses nicht irreführend ist. Anerkannte ausländische Weiterbildungstitel dürfen auch im Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung des Herkunftslandes verwendet werden.
+folgenden Berufe nach den in den nachstehenden Anhängen aufgelisteten Bezeichnungen verwendet werden:
+a.
+
+für den Arztberuf: nach Anhang 1;
+
+b.
+
+für den Zahnarztberuf: nach Anhang 2;
+
+c.
+
+für den Chiropraktorenberuf: nach Anhang 3;
+
+d.
+
+für den Apothekerberuf: nach Anhang 3a.11
+
+2bis Sie dürfen auch mit einem praxisüblichen Synonym verwendet werden, soweit
+dieses nicht irreführend ist. Anerkannte ausländische Weiterbildungstitel dürfen
+auch im Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung
+des Herkunftslandes verwendet werden.12
 3 Nicht gemäss den Richtlinien 93/16/EWG und 78/686/EWG, 85/433/EWG und
 
 78/1026/EWG anerkannte ausländische Diplome und Weiterbildungstitel dürfen
@@ -376,7 +415,22 @@ terbildungstitel im Wortlaut und in der Landessprache ihres Ausstellungsstaates
 unter Beifügung des Herkunftslandes sowie einer Übersetzung in eine schweizerische Landessprache verwenden.
 5 Die Kantone treffen die nötigen Massnahmen.
 
+11
+12
+
+6
+
+Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
+Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
+
+Diplome, Ausbildung, Weiterbildung und Berufsausübung
+in den universitären Medizinalberufen
+
 Art. 13
+
+811.112.0
 
 Dienstleistungserbringer
 
@@ -406,13 +460,6 @@ Weiterbildungstiteln aus Nicht EU- bzw. EFTA-Staaten
 
 dungstitel aus einem Staat, mit dem die Schweiz keinen Vertrag über die gegenseitige Anerkennung abgeschlossen hat, können ihren Beruf selbstständig ausüben,
 wenn sie:
-6
-
-Diplome, Ausbildung, Weiterbildung und Berufsausübung
-in den universitären Medizinalberufen
-
-811.112.0
-
 a.
 
 eine Lehrverantwortung in einem akkreditierten Studien- oder Weiterbildungsgang in einem Spital übernehmen und ihren Beruf innerhalb dieses
@@ -444,30 +491,6 @@ Gebührenrahmen festgelegt sind, bemisst sich die Gebühr nach Zeitaufwand. Der 
 3 Die verfügende Behörde kann in begründeten Fällen einen angemessenen Kosten-
 
 vorschuss verlangen.
-4 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
-
-mungen der Allgemeinen Gebührenverordnung vom 8. September 20047.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 16
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 17. Oktober 20018 über die Weiterbildung und die Anerkennung der Diplome und Weiterbildungstitel der medizinischen Berufe wird aufgehoben.
-Art. 17
-
-Änderung bisherigen Rechts
-
-Die Verordnung vom 27. Juni 19959 über die Krankenversicherung wird wie folgt
-geändert:
-
-7
-8
-9
-
-SR 172.041.1
-[AS 2002 1189 1403, 2004 3869]
-SR 832.102. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 7
 
@@ -475,70 +498,74 @@ SR 832.102. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Medizinalpersonen
 
-Art. 38
-…
-Art. 39
-…
-Art. 40
-…
-Art. 41
-…
-Art. 42
-…
-Art. 43
-…
-Art. 44 Abs. 1 und 2
-…
+4 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
+
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200413.
+
+6. Abschnitt: Schlussbestimmungen
+Art. 16
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 17. Oktober 200114 über die Weiterbildung und die Anerkennung der Diplome und Weiterbildungstitel der medizinischen Berufe wird aufgehoben.
+Art. 17
+
+Änderung bisherigen Rechts
+
+…15
 Art. 18
 
 Übergangsbestimmungen
 
-1 Wer am 1. Juni 2002 über eine kantonale Bewilligung zur selbstständigen Be-
+1–8 …16
+9 Die bestandene erste interkantonale Prüfung in Chiropraktik entspricht für die
 
-rufsausübung verfügte und bis zu diesem Zeitpunkt keinen Facharzttitel der Verbindung der Schweizer Ärztinnen und Ärzte (FMH) erworben hatte, kann einen eidgenössischen Weiterbildungstitel beantragen, sofern er oder sie die Voraussetzungen
-nach den Absätzen 2–7 erfüllt.
-2 Allen antragsberechtigten Personen wird, sofern sie nicht einen Titel nach den
+Zulassung zur Weiterbildung gemäss Artikel 19 Absatz 1 MedBG einem entsprechenden eidgenössischen Diplom.
+Art. 18a17
 
-Absätzen 4–6 erhalten, der Titel «praktische Ärztin» oder «praktischer Arzt» erteilt.
-3 Anrechenbar an die geforderte Weiterbildung für einen Titel nach Artikel 3 Buch-
+Übergangsbestimmungen zur Änderung vom 17. November 2010
 
-stabe a sind selbstständige Praxistätigkeit bis zu einem Jahr sowie selbstständig
-durchgeführte Operationen, Untersuchungen usw. bis zu einem Drittel. Für die
-Titelerteilung müssen die übrigen im anwendbaren Weiterbildungsgang geforderten
-Weiterbildungsbedingungen erfüllt sein.
-4 Wer mindestens zwei Jahre an den Facharzttitel Allgemeinmedizin anrechenbare
+1 Personen, die vor Inkrafttreten der Änderung vom 17. November 2010 dieser
 
-Weiterbildung absolviert und pro fehlendes Weiterbildungsjahr während zweier
-Jahre selbstständig schwergewichtig in der Grundversorgung praktiziert hat, erhält
-den Facharzttitel «Allgemeinmedizin» ohne weitere Voraussetzungen.
-5 Wer mindestens drei Jahre an den Facharzttitel Psychiatrie und Psychotherapie
-beziehungsweise Kinder- und Jugendpsychiatrie und -psychotherapie anrechenbare
-Weiterbildung absolviert und pro fehlendes Weiterbildungsjahr während zweier
-Jahre selbstständig schwergewichtig im betreffenden Bereich praktiziert hat und
-zusätzlich 150 Stunden Supervision und eine psychotherapeutische Selbsterfahrung
+Verordnung den Weiterbildungsgang in Allgemeinmedizin oder Innerer Medizin
+begonnen haben, können ihre Weiterbildung entweder bis zum 31. Dezember 2015
+gemäss den bisherigen Weiterbildungsgängen abschliessen oder in den neuen Weiterbildungsgang in Allgemeiner Innerer Medizin wechseln. Diese Personen erhalten
+den neuen eidgenössischen Weiterbildungstitel in Allgemeiner Innerer Medizin.
+2 Personen, die vor Inkrafttreten der Änderung vom 17. November 2010 dieser
+
+Verordnung einen eidgenössischen Weiterbildungstitel in Allgemeinmedizin oder
+Innerer Medizin erworben haben, können entweder den bisherigen eidgenössischen
+Weiterbildungstitel weiter verwenden oder den neuen eidgenössischen Weiterbildungstitel in Allgemeiner Innerer Medizin auf Antrag hin voraussetzungslos erwerben.
+3 Die eidgenössischen Weiterbildungstitel in Spital- bzw. Offizinpharmazie können
+
+erst nach Akkreditierung der entsprechenden Weiterbildungsgänge erteilt werden.
+
+13
+14
+15
+16
+17
 
 8
+
+SR 172.041.1
+[AS 2002 1189 1403, 2004 3869]
+Die Änderung kann unter AS 2007 4055 konsultiert werden.
+Aufgehoben durch Ziff. I der V vom 17. Nov. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5419).
+Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
 
 Diplome, Ausbildung, Weiterbildung und Berufsausübung
 in den universitären Medizinalberufen
 
 811.112.0
 
-nachweisen kann, erhält den entsprechenden Facharzttitel ohne weitere Voraussetzung.
-6 Wer die Voraussetzungen nach den Absätzen 3–5 nicht erfüllt, aber mindestens
+4 Personen, die vor der Schaffung der eidgenössischen Weiterbildungstitel in Spital-
 
-fünf Jahre selbstständig, schwergewichtig im betreffenden Gebiet praktiziert hat,
-kann einen eidgenössischen Facharzttitel mit Bestehen der entsprechenden Facharztprüfung erwerben.
-7 Die Voraussetzungen für die Erteilung eines Weiterbildungstitels nach den Absät-
-
-zen 2–6 müssen bis spätestens 31. Dezember 2007 erfüllt sein. Es müssen überdies
-pro Jahr 80 Stunden lebenslange Fortbildung nach den Vorgaben der für die Weiterbildung verantwortlichen Organisation nachgewiesen werden.
-8 Das bisherige Recht betreffend die eidgenössischen Prüfungen umfasst auch die
-
-Gebühren.
-9 Die bestandene erste interkantonale Prüfung in Chiropraktik entspricht für die
-
-Zulassung zur Weiterbildung gemäss Artikel 19 Absatz 1 MedBG einem entsprechenden eidgenössischen Diplom.
+bzw. Offizinpharmazie einen entsprechenden privatrechtlichen Weiterbildungstitel
+erworben haben, dürfen sich als Fachapothekerin/Fachapotheker in Spital- bzw.
+Offizinpharmazie bezeichnen.
 Art. 19
 
 Inkrafttreten
@@ -551,12 +578,12 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 Medizinalpersonen
 
-Anhang 1
+Anhang 118
 (Art. 2 Abs. 1 Bst. a und b und Art. 10)
 
 Weiterbildung für Ärztinnen und Ärzte
 1. Weiterbildungsbereiche nach Artikel 5
-der Richtlinie 93/16/EWG10 und Weiterbildungsdauer
+der Richtlinie 93/16/EWG19 und Weiterbildungsdauer
 Anästhesiologie
 
 6 Jahre
@@ -569,7 +596,7 @@ Gynäkologie und Geburtshilfe
 
 6 Jahre
 
-Innere Medizin
+Allgemeine Innere Medizin
 
 5 Jahre
 
@@ -625,7 +652,7 @@ Dermatologie und Venerologie
 
 5 Jahre
 
-Endokrinologie-Diabetologie
+Endokrinologie/Diabetologie
 
 6 Jahre
 
@@ -645,7 +672,7 @@ Kardiologie
 
 6 Jahre
 
-Kiefer- und Gesichtschirurgie
+Mund-, Kiefer- und Gesichtschirurgie
 
 6 Jahre
 
@@ -657,20 +684,23 @@ Kinderchirurgie
 
 6 Jahre
 
-Klinische Pharmakologie und Toxikologie
-
-6 Jahre
-
-10
+18
+19
 
 10
 
+Fassung gemäss Ziff. II Abs. 1 der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
 Siehe Anhang 4 Bst. A.
 
 Diplome, Ausbildung, Weiterbildung und Berufsausübung
 in den universitären Medizinalberufen
 
 811.112.0
+
+Klinische Pharmakologie und Toxikologie
+
+6 Jahre
 
 Radiologie
 
@@ -713,17 +743,13 @@ Infektiologie
 6 Jahre
 
 2. Weiterbildungsbereich und -dauer nach den Artikeln 30–41
-der Richtlinie 93/16/EWG11
-(«spezifische Ausbildung in der Allgemeinmedizin»)
+der Richtlinie 93/16/EWG20 («spezifische Ausbildung in der
+Allgemeinmedizin»)
 Praktische Ärztin oder Praktischer Arzt
 
 3 Jahre
 
 3. Übrige Weiterbildungsbereiche und Weiterbildungsdauer
-Allgemeinmedizin
-
-5 Jahre
-
 Angiologie
 
 6 Jahre
@@ -748,7 +774,7 @@ Rechtsmedizin
 
 5 Jahre
 
-11
+20
 
 Siehe Anhang 4 Bst. A.
 
@@ -763,7 +789,7 @@ Anhang 2
 
 Weiterbildung für Zahnärztinnen und Zahnärzte
 1. Weiterbildungsbereiche und -dauer nach Artikel 4
-der Richtlinie 78/686/EWG12
+der Richtlinie 78/686/EWG21
 Kieferorthopädie
 
 4 Jahre
@@ -781,7 +807,7 @@ Rekonstruktive Zahnmedizin
 
 3 Jahre
 
-12
+21
 
 12
 
@@ -797,10 +823,10 @@ Anhang 3
 
 Weiterbildung für Chiropraktorinnen und Chiropraktoren
 Weiterbildungsbereiche und -dauer in Chiropraktik
-nach der Richtlinie 89/48/EWG13
+nach der Richtlinie 89/48/EWG22
 Fachchiropraktik
 
-13
+22
 
 2 Jahre
 
@@ -811,6 +837,31 @@ Siehe Anhang 4 Bst. E.
 811.112.0
 
 Medizinalpersonen
+
+Anhang 3a23
+(Art. 2 Abs. 1 Bst. e und Art. 10)
+
+Weiterbildung für Apothekerinnen und Apotheker
+Weiterbildungsbereiche und Weiterbildungsdauer in Pharmazie
+Offizinpharmazie
+
+2 Jahre
+
+Spitalpharmazie
+
+3 Jahre
+
+23
+
+14
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
+
+Diplome, Ausbildung, Weiterbildung und Berufsausübung
+in den universitären Medizinalberufen
+
+811.112.0
 
 Anhang 4
 (Art. 4 und 12)
@@ -874,13 +925,11 @@ Tierarztes, der Hebamme, des Architekten, des Apothekers und des Arztes
 
 Der Text dieser Rechtsakte kann unter eur-lex.europa.eu abgerufen oder beim BAG
 kostenlos eingesehen werden.
-
-14
-
-Diplome, Ausbildung, Weiterbildung und Berufsausübung
-in den universitären Medizinalberufen
+15
 
 811.112.0
+
+Medizinalpersonen
 
 B.
 Art. 4 Abs. 1 Bst. b
@@ -941,11 +990,12 @@ Richtlinie 85/432/EWG des Rates vom 16. Sept. 1985 zur Koordination der Rechtsun
 1985 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und
 sonstigen Befähigungsausweise des Apothekers und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts für bestimmte pharmazeutische Tätigkeiten (ABl. L 253 vom 24.9.1985, S. 37), geändert durch:
 
-15
+16
+
+Diplome, Ausbildung, Weiterbildung und Berufsausübung
+in den universitären Medizinalberufen
 
 811.112.0
-
-Medizinalpersonen
 
 –
 
@@ -985,9 +1035,6 @@ Richtlinie 78/1026/EWG des Rates vom 18. Dez. 1978 für die gegenseitige Anerken
 Tierarztes und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des
 Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. L 362
 vom 23.12.1978, S. 1), geändert durch:
-
-16
-
 –
 
 Akte über die Bedingungen des Beitritts der Republik Griechenland und die
@@ -1015,12 +1062,12 @@ Beschluss 95/1/EG, Euratom, EGKS des Rates der Europäischen Union vom
 1. Januar 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer
 Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom 1.1.1995, S. 1);
 
-Diplome, Ausbildung, Weiterbildung und Berufsausübung
-in den universitären Medizinalberufen
-
-–
+17
 
 811.112.0
+–
+
+Medizinalpersonen
 
 Richtlinie 2001/19/EG des Europäischen Parlaments und des Rates vom
 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und 92/51/EWG des
@@ -1054,24 +1101,29 @@ Tierarztes, der Hebamme, des Architekten, des Apothekers und des Arztes
 Der Text dieser Richtlinie kann unter eur-lex.europa.eu abgerufen oder beim BAG
 kostenlos eingesehen werden.
 
-17
+18
 
 811.112.0
 
-Medizinalpersonen
+Diplome, Ausbildung, Weiterbildung und Berufsausübung
+in den universitären Medizinalberufen
 
-Anhang 514
+Anhang 524
 (Art. 15)
 
 Gebühren
 Es werden folgende Gebühren festgelegt:
 1.
 
+Franken
+
 500
 150
 500
 50
 50
+
+2.
 
 für die Anerkennung ausländischer Diplome und den Eintrag
 in die Datenbank der MEBEKO:
@@ -1118,19 +1170,13 @@ Artikel 47 Absatz 2 MedBG
 10 000–
 50 000
 
+4.
+
 5.
 
 6.
 
-18
-
-Franken
-
-2.
-
-4.
-
-14
+24
 
 für das eidgenössische Diplom und den Eintrag in die Datenbank der MEBEKO
 a. Erteilung inklusive Ausweis
@@ -1141,4 +1187,12 @@ e
 separate Ausweiserteilung
 
 Fassung gemäss Anhang 2 Ziff. 2 der Prüfungsverordnung MedBG vom 26. Nov. 2008,
-in Kraft seit 1. Jan. 2009 (SR 811.113.3).
+in Kraft seit 1. Jan. 2009 (AS 2008 6007).
+
+19
+
+811.112.0
+
+20
+
+Medizinalpersonen
