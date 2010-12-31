@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/873"
 title: "Verordnung des VBS vom 6. Dezember 2007 über das Armeematerial (Armeematerialverordnung, VAMAT)"
 short: "VAMAT"
 lang: "de"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/873/20090801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-873-20090801-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/873/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-873-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ Verordnung des VBS
 514.20
 
 (Armeematerialverordnung, VAMAT)
-vom 6. Dezember 2007 (Stand am 1. August 2009)
+vom 6. Dezember 2007 (Stand am 1. Januar 2011)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
-gestützt auf die Artikel 37 Absatz 2 und 43 Absatz 4 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19971,
+gestützt auf Artikel 4 Absatz 2 der Organisationsverordnung vom 7. März 20031
+für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und
+Sport,2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -53,7 +54,7 @@ sowie für die Armee. Soweit Dritte im Auftrag oder anstelle der Verwaltungseinh
 a.
 
 Firmen mit Arbeitsaufträgen im Rahmen der Geheimschutzverordnung vom
-29. August 19902;
+29. August 19903;
 
 b.
 
@@ -63,14 +64,13 @@ c.
 
 weitere Personen, soweit dies schriftlich vereinbart wurde.
 
-3 Sie gilt für sämtliches Armeematerial, einschliesslich der Informatikmittel, die als
-
-Armeematerial ausgeschieden sind.
-
 AS 2007 6801
 1
-SR 172.010
+SR 172.214.1
 2
+Fassung gemäss Ziff. I 3 der V des VBS vom 14. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6099).
+3
 SR 510.413
 
 1
@@ -79,9 +79,12 @@ SR 510.413
 
 Ausrüstung
 
+3 Sie gilt für sämtliches Armeematerial, einschliesslich der Informatikmittel, die als
+
+Armeematerial ausgeschieden sind.
 4 Für die Beschaffung von Armeematerial gilt im Übrigen die Verordnung vom
 
-22. November 20063 über die Organisation des öffentlichen Beschaffungswesens
+22. November 20064 über die Organisation des öffentlichen Beschaffungswesens
 des Bundes.
 Art. 3
 
@@ -126,7 +129,7 @@ Nutzen und der technische Wert.
 wirtschaftlich günstigste Angebot erhält den Zuschlag. Vorbehalten sind politische
 und insbesondere strukturpolitische Entscheide.
 
-3
+4
 
 2
 
@@ -152,7 +155,7 @@ Auftraggeberin: die Gruppe Verteidigung (V), vertreten durch den Planungsstab de
 b.
 
 Auftragnehmerin: die armasuisse als zentrale Beschaffungsstelle gemäss der
-Verordnung vom 22. November 20064 über die Organisation des öffentlichen Beschaffungswesens des Bundes;
+Verordnung vom 22. November 20065 über die Organisation des öffentlichen Beschaffungswesens des Bundes;
 
 c.
 
@@ -198,7 +201,7 @@ und Dokumente können entsprechend angepasst werden.
 teilt und dementsprechend durchgeführt:
 a.
 
-4
+5
 
 Vorhaben mit geringer Komplexität; diese werden im Rahmen der Linienorganisation durchgeführt;
 SR 172.056.15
@@ -275,9 +278,9 @@ führung entsprechen. Die technischen Erprobungen sind, soweit möglich und
 zweckmässig, zusammen mit den Truppenversuchen durchzuführen.
 5 Der Rüstungschef (RC) trifft in Absprache mit dem Chef der Armee (CdA) die
 
-Typenwahl.5
+Typenwahl.6
 
-5
+6
 
 4
 
@@ -291,7 +294,7 @@ Armeematerialverordnung
 6 Bei Materialbeschaffungen im Rahmen des Rüstungsprogramms beantragt der RC
 
 in Absprache mit dem CdA dem Chef VBS die Typenwahl. Der RC vollzieht die
-Beschaffung aufgrund des getroffenen Typenentscheides.6
+Beschaffung aufgrund des getroffenen Typenentscheides.7
 Art. 9
 
 Beschaffungsreife
@@ -360,7 +363,7 @@ Ausbildung.
 
 Abnahme durch die armasuisse vom PST A an die LBA über.
 
-6
+7
 
 Eingefügt durch Ziff. I der V des VBS vom 6. Juli 2009, in Kraft seit 1. Aug. 2009
 (AS 2009 3547).
@@ -592,12 +595,8 @@ und schutzwürdiges Armeematerial darf nur jenen Personen
 zugänglich gemacht werden, die dieses Material für die Auftragserfüllung unbedingt
 benötigen. Sofern Armeematerial nummeriert ist, darf dieses nur mit Nummernkontrolle gegen Unterschrift ab-, weiter- oder zurückgegeben werden.
 
-2 GEHEIM
-
-klassifiziertes Armeematerial darf überdies nur Personen zugänglich
-gemacht werden, denen nach absolvierter Personensicherheitsprüfung eine positive
-Risikoverfügung ausgestellt wurde.
-
+2 GEHEIM oder VERTRAULICH klassifiziertes Armeematerial darf überdies nur
+Personen zugänglich gemacht werden, denen nach absolvierter Personensicherheitsprüfung eine positive Risikoverfügung ausgestellt wurde.8
 3 Der Zugang ist wenn möglich auf Teile des Materials zu beschränken. Er ist so
 
 spät als möglich und mit dem Hinweis auf die Schutzstufe zu gewähren.
@@ -641,6 +640,9 @@ Behandlungsvorschriften
 Der PST A erlässt in Zusammenarbeit mit der IOS, den beteiligten Verwaltungseinheiten der Gruppe V und der armasuisse sowie unter Berücksichtigung von Auflagen
 der Hersteller, des Herkunftslandes und des VBS Behandlungsvorschriften für
 klassifiziertes und schutzwürdiges Armeematerial. Diese regeln:
+
+8
+
 a.
 
 die Beschaffung;
@@ -671,6 +673,15 @@ g.
 
 die Lagerung;
 
+Fassung gemäss Ziff. I 3 der V des VBS vom 14. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6099).
+
+9
+
+514.20
+
+Ausrüstung
+
 h.
 
 die Instandhaltung;
@@ -678,11 +689,6 @@ die Instandhaltung;
 i.
 
 die Zugangsberechtigung;
-9
-
-514.20
-
-Ausrüstung
 
 j.
 
@@ -755,7 +761,6 @@ Grundsatz
 Armeematerial wird über verpflichtungskreditgesteuerte und finanzierungswirksame
 Beschaffungskredite Verteidigung sowie die jeweiligen Sachkredite, namentlich den
 Sachkredit IKT, budgetiert.
-
 10
 
 Armeematerialverordnung
@@ -817,7 +822,7 @@ Ausbildungsmunition und Munitionsbewirtschaftung
 
 aufzunehmen:
 
-7
+9
 
 a.
 
@@ -835,7 +840,7 @@ Armeematerial, das ausser Dienst gestellt wird;
 d.
 
 Munition für das Schiesswesen ausser Dienst, die als Ausnahme von der in
-Artikel 31 des Finanzhaushaltgesetzes vom 7. Oktober 20057 verlangten
+Artikel 31 des Finanzhaushaltgesetzes vom 7. Oktober 20059 verlangten
 Bruttodarstellung gegen Verrechung zur Verfügung gestellt wird und deren
 Erlös im AMB aufwandvermindernd vereinnahmt wird.
 
@@ -902,25 +907,25 @@ Vollzug
 Die Gruppe V und die armasuisse vollziehen diese Verordnung. Sie regeln die
 Zusammenarbeit und erlassen bei Bedarf Ausführungsbestimmungen in Form von
 Weisungen.
-Art. 358
+Art. 3510
 
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 
-8
-9
 10
+11
+12
 
 12
 
 a.
 
-Verordnung vom 25. April 19869 über die Beschaffung von Armeematerial;
+Verordnung vom 25. April 198611 über die Beschaffung von Armeematerial;
 
 b.
 
-Verordnung vom 1. Mai 199010 über den Schutz von Armeematerial;
+Verordnung vom 1. Mai 199012 über den Schutz von Armeematerial;
 
 AS 2008 547
 [AS 1986 910]
@@ -932,21 +937,18 @@ Armeematerialverordnung
 
 c.
 
-Vorschriften des Rüstungsausschusses vom 30. August 198811 über die
+Vorschriften des Rüstungsausschusses vom 30. August 198813 über die
 Liquidation von Armeematerial;
 
 d.
 
-Planungsverordnung des Eidgenössischen Militärdepartements vom 30. September 198212.
+Planungsverordnung des Eidgenössischen Militärdepartements vom 30. September 198214.
 
 Art. 36
 
 Änderung bisherigen Rechts
 
-Die Verordnung des VBS vom 9. Dezember 200313 über die persönliche Ausrüstung
-der Armeeangehörigen wird wie folgt geändert:
-Art. 1 Abs. 1 Bst. c
-...
+...15
 Art. 37
 
 Übergangsbestimmung
@@ -959,13 +961,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. Dezember 2007 in Kraft.
 
-11
-12
 13
+14
+15
 
 In der AS nicht publiziert.
 In der AS nicht publiziert.
-SR 514.101. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Die Änderung kann unter AS 2007 6801 konsultiert werden.
 
 13
 
