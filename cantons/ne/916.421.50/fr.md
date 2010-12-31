@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421.50"
 title: "Arrêté concernant le pacage"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/53831/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53833/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10122"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le pacage
 
 Etat au
 er
-1 avril 2010
+1 janvier 2011
 
 Le Département de l'économie de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les épizooties (LFE), du 1er juillet 19661), et son
@@ -34,7 +34,7 @@ Section 1: généralités
 Conditions
 générales
 
-Article premier 1Seuls des sujets provenant de troupeaux sains, dans
+Article premier4) 1Seuls des sujets provenant de troupeaux sains, dans
 lesquels ne règne aucune épizootie à déclaration obligatoire, sont admis à
 pâturer sur le territoire cantonal aux conditions du présent arrêté.
 2
@@ -44,9 +44,8 @@ Pendant les 20 jours précédant la montée à l'alpage, aucun animal ne doit
 (quarantaine).
 3
 
-Les responsables des exploitations d'estivage sont tenus d'aviser les
-inspecteurs du bétail de districts de la montée des animaux, au plus tard cinq
-jours avant celle-ci.
+Abrogé
+
 Registre des
 animaux
 
@@ -71,7 +70,7 @@ quitter l'estivage.
 
 Au surplus, les directives concernant l'identification des animaux à onglons de
 l'Office vétérinaire fédéral sont applicables.
-
+Documents
 o
 
 FO 2008 N 18
@@ -81,12 +80,13 @@ RS 916.40
 RS 916.401
 3)
 RSN 916.421
+4)
+er
+Teneur selon A du 2 décembre 2010 (FO 2010 N° 49) avec effet au 1 janvier 2011
 
 1
 
 916.421.50
-Documents
-
 Art. 4 1Les animaux conduits en estivage doivent être accompagnés d'un
 document d'accompagnement dûment rempli et signé par le détenteur. Ce
 document est remis au responsable de l'estivage.
@@ -173,35 +173,7 @@ Une réserve de fourrage pour au moins trois jours doit être à disposition dan
 chaque alpage ou à proximité.
 
 Section 3: inspecteurs du bétail
-Tâches
-
-Art. 12 Les inspecteurs du bétail de districts sont tenus:
-a) de contrôler la bonne tenue du registre d'effectif et les documents
-d'accompagnement;
-b) de contrôler, par sondage, l'identification des animaux à onglons;
-c) de contrôler, par sondage, les notifications à la banque de données sur le
-trafic des animaux (BDTA);
-d) de contrôler la bonne tenue du journal des traitements;
-e) de contrôler les documents d'accompagnement;
-f) de s'assurer que les pâturages sont entretenus correctement, que les
-clôtures des pâturages sont en bon état (art. 10), que les étables ont été
-nettoyées et désinfectées (art. 11), que les animaux sont en bonne
-condition et que leur état de santé ne présente rien de suspect.
-
-Rapports
-
-Art. 13 1Les inspecteurs du bétail adressent au vétérinaire cantonal un
-rapport pour chaque pâturage contrôlé au moyen du formulaire spécial.
-2
-
-Ce rapport doit être envoyé immédiatement si des mesures sanitaires doivent
-être prises par le vétérinaire cantonal ou, au plus tard, dans les trente jours qui
-suivent la montée si tout paraît en ordre.
-Indemnisation
-
-Art. 14 Les responsables d’estivage indemnisent les inspecteurs du bétail
-conformément à l'article premier de l'arrêté fixant le tarif des indemnités
-versées aux inspecteurs de bétail de districts, du 30 juin 19994).
+Art. 12 à 145)
 
 Section 4: contrôles vétérinaires
 Art. 15 1Le vétérinaire cantonal désigne le vétérinaire chargé du contrôle des
@@ -224,13 +196,6 @@ Brucellose
 Art. 17 1Tout animal des espèces bovine, ovine et caprine qui présente des
 signes d'avortement imminent ou qui a avorté doit être immédiatement isolé du
 troupeau.
-4)
-
-RSN 916.421.31
-
-3
-
-916.421.50
 2
 
 Le responsable de l'exploitation d'estivage ou son personnel doit avertir sans
@@ -265,15 +230,24 @@ dans le canton.
 
 Les bovins porteurs de signes visibles d’hypodermose sont immédiatement
 exclus de l’estivage et annoncés au vétérinaire cantonal.
+5)
+
+er
+
+Abrogés par A du 2 décembre 2010 (FO 2010 N° 49) avec effet au 1 janvier 2011
+
+3
+
+916.421.50
 Maladie de la
 langue bleue
 
-Art. 19a5)
+Art. 19a6)
 
 Diarrhée virale
 bovine (BVD)
 
-Art. 19b6) 1Seuls les bovins testés négatifs à l'égard de la BVD peuvent être
+Art. 19b7) 1Seuls les bovins testés négatifs à l'égard de la BVD peuvent être
 déplacés sur des estivages dans lesquels des bovins de différentes unités
 d'élevage sont détenus.
 2
@@ -300,28 +274,16 @@ acaricide avant l'estivage.
 Ce traitement sera attesté par une déclaration écrite du détenteur, qui sera
 conservée par le responsable de l'exploitation d'estivage avec les documents
 d'accompagnement.
-
-5)
-6)
-
-4
-
-Abrogé par A du 12 mars 2010 (FO 2010 N° 12)
-er
-Introduit par A du 1 avril 2009 (FO 2009 N° 14), teneur selon A du 12 mars 2010 (FO 2010
-N° 12)
-
-916.421.50
 3
 
 Le vétérinaire cantonal peut prescrire le traitement à appliquer.
 
 Charbon
 
-Art. 21 En cas de mort par le charbon (sang de rate ou symptomatique), le
+Art. 218) En cas de mort par le charbon (sang de rate ou symptomatique), le
 responsable d’estivage est tenu d'aviser immédiatement le propriétaire de
-l'animal ainsi que l'inspecteur du bétail et le vétérinaire chargé du contrôle,
-lesquels procèdent conformément à la législation en la matière.
+l'animal ainsi que le vétérinaire chargé du contrôle, lesquels procèdent
+conformément à la législation en la matière.
 
 CHAPITRE 3
 Pacage international
@@ -341,9 +303,24 @@ d'urgence
 Art. 24 Le vétérinaire cantonal est autorisé à prendre d'urgence les mesures
 qu'il jugera utiles en vue de l'exécution du présent arrêté.
 
+6)
+7)
+
+8)
+
+4
+
+Abrogé par A du 12 mars 2010 (FO 2010 N° 12)
+er
+Introduit par A du 1 avril 2009 (FO 2009 N° 14), teneur selon A du 12 mars 2010 (FO 2010
+N° 12)
+er
+Teneur selon A du 2 décembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011
+
+916.421.50
 Abrogation
 
-Art. 25 L'arrêté concernant le pacage, du 13 janvier 20007), est abrogé.
+Art. 25 L'arrêté concernant le pacage, du 13 janvier 20009), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -359,7 +336,7 @@ Le présent arrêté entre en vigueur le 1er mars 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
+9)
 
 FO 2000 N° 6
 
