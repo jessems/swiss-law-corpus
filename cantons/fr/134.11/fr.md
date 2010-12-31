@@ -1,0 +1,536 @@
+---
+jurisdiction: "FR"
+number: "134.11"
+title: "Verordnung über die Mediation in Zivil-, Straf- und Jugendstrafsachen"
+lang: "fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/31003/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6410"
+format: "pdf"
+---
+
+134.11
+Ordonnance
+du 6 décembre 2010
+
+sur la médiation en matière civile, pénale et pénale pour les
+mineurs
+
+Le Conseil d’Etat du canton de Fribourg
+Vu les articles 125, 126 et 127 de la loi du 31 mai 2010 sur la justice (LJ) ;
+Sur la proposition de la Direction de la sécurité et de la justice,
+
+Arrête :
+1. Dispositions générales
+Art. 1
+Objet
+La présente ordonnance fixe les modalités de la mise en œuvre, dans le
+cadre d’une procédure judiciaire, de la médiation civile, pénale et pénale
+pour les mineurs prévue dans la loi sur la justice.
+Art. 2
+Définition
+1 La médiation est un processus par lequel une personne qualifiée et
+autonome, le médiateur ou la médiatrice, conduit des entretiens en vue de la
+recherche d’une solution librement négociée entre personnes en litige.
+2 La médiation peut avoir lieu sur l’initiative d’une autorité judiciaire ou
+d’une ou plusieurs parties.
+2. Surveillance et discipline
+Art. 3
+
+Commission de la médiation en matière civile, pénale et pénale
+pour les mineurs
+a) Organisation et fonctionnement
+1 Une Commission de la médiation en matière civile, pénale et pénale pour
+les mineurs (ci-après : la Commission) est instituée par le Conseil d’Etat.
+Elle est composée :
+a) du conseiller d’Etat-Directeur ou de la conseillère d’Etat-Directrice de
+la sécurité et de la justice, qui la préside ;
+1
+
+Médiation en matière civile, pénale et pénale pour les mineurs – O
+
+134.11
+
+b) de deux magistrats ou magistrates du Pouvoir judiciaire et de deux
+suppléants ou suppléantes ;
+c) de deux médiateurs ou médiatrices et de deux suppléants ou
+suppléantes ;
+d) d’une personne représentant l’Ordre des avocats fribourgeois et d’un
+suppléant ou d’une suppléante.
+2 La Commission est nommée pour une période de quatre ans.
+3 Elle est rattachée administrativement à la Direction de la sécurité et de la
+justice. Son secrétariat est assuré par le Service de la justice.
+4 Pour le surplus, l’organisation et le fonctionnement de la Commission
+sont régis par le règlement du 31 octobre 2005 sur l’organisation et le
+fonctionnement des commissions de l’Etat.
+Art. 4
+b) Mission
+La Commission exerce la surveillance générale sur les personnes
+soumises à la présente ordonnance.
+2 Elle a en outre les attributions suivantes :
+a) elle décide des inscriptions, mises à jour et radiations à effectuer au
+tableau des médiateurs et médiatrices assermentés ;
+b) elle surveille la conformité de l’activité des médiateurs et médiatrices à
+leur serment ou à leur promesse solennelle ;
+c) elle exerce le pouvoir disciplinaire ;
+d) elle édicte les directives nécessaires.
+1
+
+Art. 5
+
+c) Exercice
+
+1 La Commission peut déléguer à l’un de ses membres ou au Service de la
+
+justice l’instruction et la préparation de ses décisions.
+2 Sauf si l’un de ses membres s’y oppose, la Commission peut statuer par
+
+voie de circulation lorsqu’elle décide des inscriptions, mises à jour et
+radiations au tableau des médiateurs et médiatrices.
+Art. 6
+
+Autorisation
+
+L’exercice de la fonction de médiateur ou médiatrice est subordonné à une
+autorisation de la Commission.
+Art. 7
+
+Conditions d’exercice
+a) En général
+L’exercice de la fonction de médiateur ou médiatrice est réservé aux
+personnes qui :
+2
+
+Médiation en matière civile, pénale et pénale pour les mineurs – O
+
+134.11
+
+a) sont âgées de 30 ans au moins ;
+b) sont au bénéfice d’un diplôme universitaire ou d’une formation jugée
+équivalente ;
+c) disposent d’une bonne expérience professionnelle ;
+d) disposent d’une formation spécifique attestée par une association
+reconnue en Suisse dans le domaine de la médiation (notamment la
+Chambre suisse de médiation commerciale, la Fédération suisse des
+associations de médiation, la Fédération suisse des avocats ou
+l’Association suisse pour la médiation) et d’aptitudes certifiées en
+matière de médiation ;
+e) disposent, pour justifier l’inscription au tableau, de qualifications
+particulières ou de domaines de spécialité, d’une expérience ou de
+connaissances suffisantes dans le domaine d’activité concerné ;
+f) ne font l’objet d’aucune inscription au casier judiciaire pour une
+infraction intentionnelle portant atteinte à la probité et à l’honneur.
+Art. 8
+b) Médiation familiale
+En plus de remplir les conditions d’exercice visées à l’article 7, le
+médiateur ou la médiatrice familial-e devra disposer du titre de médiateur
+ou médiatrice familial-e de l’Association suisse pour la médiation et
+satisfaire aux exigences de l’article 126 al. 3 LJ, à savoir posséder des
+connaissances approfondies en matière de psychologie de l’enfance,
+d’éducation des enfants ou de travail social.
+Art. 9
+
+Assermentation
+
+Avant d’entrer en fonction, le médiateur ou la médiatrice fait devant le
+président ou la présidente de la Commission le serment ou la promesse
+solennelle suivante :
+« Je jure ou je promets solennellement :
+– d’exercer ma mission dans le respect des lois, avec honneur,
+compétence et humanité ;
+– de sauvegarder l’indépendance inhérente à ma mission ;
+– de n’exercer aucune pression sur les parties à la procédure afin
+d’obtenir leur adhésion à une entente qui ne serait pas librement
+négociée ;
+– de veiller à ce que les personnes en litige concluent une entente libre et
+réfléchie ;
+– de ne plus intervenir d’aucune manière dans la procédure une fois ma
+mission achevée ;
+3
+
+Médiation en matière civile, pénale et pénale pour les mineurs – O
+
+–
+–
+
+134.11
+
+de préserver le caractère secret de la médiation ;
+de respecter les règles de déontologie. »
+
+Art. 10
+Tableau
+1 La Commission dresse le tableau des médiateurs et médiatrices
+assermentés.
+2 Lors d’une demande d’inscription, la Commission examine si la personne
+candidate remplit les conditions énumérées à l’article 7 et, le cas échéant, à
+l’article 8. Si nécessaire, elle entend l’intéressé-e.
+3 Le Service de la justice procède aux inscriptions, mises à jour et
+radiations.
+4 Le tableau mentionne les qualifications particulières ou les domaines de
+spécialité du médiateur ou de la médiatrice et, le cas échéant, l’office de
+médiation dont il ou elle dépend.
+Art. 11
+
+Sanctions disciplinaires
+
+1 En cas de manquement aux dispositions de la présente ordonnance ou aux
+
+règles déontologiques qui lui sont applicables, le médiateur ou la médiatrice
+peut faire l’objet d’une sanction disciplinaire prononcée par la
+Commission.
+2 Les sanctions peuvent consister, selon la gravité du manquement, en :
+a) un avertissement ;
+b) un blâme ;
+c) une amende jusqu’à 10 000 francs ;
+d) une suspension pour une durée maximale de deux ans ;
+e) un retrait de l’autorisation d’exercer.
+3 L’avertissement et le blâme peuvent être accompagnés d’une menace de
+radiation.
+Art. 12
+
+Procédure
+
+1 Les sanctions disciplinaires ne peuvent être prononcées qu’après enquête.
+2 Les dispositions du code de procédure et de juridiction administrative
+
+s’appliquent.
+Art. 13
+
+Prescription
+
+1 Le droit de prononcer une sanction disciplinaire se prescrit par deux ans
+
+dès la connaissance des faits.
+2 Ce délai est suspendu pendant la durée d’une procédure pénale.
+
+4
+
+Médiation en matière civile, pénale et pénale pour les mineurs – O
+
+134.11
+
+3 Dans tous les cas, le droit de prononcer une sanction disciplinaire se
+
+prescrit par sept ans dès que la faute a été commise.
+Art. 14
+
+Mesures
+
+Outre la suspension et le retrait pour motifs disciplinaires, la Commission
+retire l’autorisation d’exercer sa fonction au médiateur ou à la médiatrice
+qui :
+a) ne remplit pas ou ne remplit plus les conditions énumérées à l’article 7 ;
+b) est incapable de l’exercer notamment en raison de son état de santé.
+Art. 15
+
+Voies de droit
+
+Les décisions prises en application de la présente ordonnance peuvent faire
+l’objet d’un recours conformément au code de procédure et de juridiction
+administrative.
+3. Droits et obligations des médiateurs et médiatrices
+Art. 16
+
+Libre choix
+
+1 Les parties choisissent librement le médiateur ou la médiatrice parmi les
+
+personnes autorisées. Les articles 8 et 30 de la présente ordonnance ainsi
+que les dispositions relatives à l’assistance judiciaire sont réservés.
+2 Le médiateur ou la médiatrice s’engage à garantir le libre choix du
+médiateur ou de la médiatrice par les parties.
+Art. 17
+
+Indépendance
+
+1 Le médiateur ou la médiatrice exerce ses fonctions en toute indépendance,
+
+en particulier face à la juridiction saisie de la cause.
+Il ou elle exerce son activité sous sa propre responsabilité, la
+responsabilité de l’Etat étant exclue, sous réserve de l’article 30 al. 1.
+3 Il ou elle doit se récuser lorsque les motifs de récusation de la procédure
+applicable sont remplis.
+2
+
+Art. 18
+
+Impartialité et neutralité
+
+1 Le médiateur ou la médiatrice ne favorise ni l’une ni l’autre des parties en
+
+litige.
+2 Il ou elle n’exerce aucune pression sur les parties pour obtenir l’adhésion
+
+à un accord.
+
+5
+
+Médiation en matière civile, pénale et pénale pour les mineurs – O
+
+Art. 19
+
+134.11
+
+Confidentialité
+
+1 Le médiateur ou la médiatrice est tenu-e de garder le secret sur les faits
+
+dont il ou elle a acquis la connaissance dans l’exercice de ses fonctions et
+sur les opérations auxquelles il ou elle a procédé, participé ou assisté. Cette
+obligation subsiste alors même qu’il ou elle n’exerce plus la fonction de
+médiateur ou médiatrice.
+2 Aucune information confidentielle ne peut être communiquée à des tiers,
+à moins que le but de cette communication ne soit scientifique ou
+statistique.
+3 Le dossier constitué par le médiateur ou la médiatrice est intransmissible
+et insaisissable.
+Art. 20
+
+Diligence
+
+Le médiateur ou la médiatrice veille à ce que le processus de médiation se
+déroule dans un délai raisonnable, à moins que le ou la juge n’ait en
+personne fixé un délai.
+Art. 21
+
+Locaux
+
+Le médiateur ou la médiatrice reçoit les parties dans un lieu qui garantit la
+confidentialité.
+Art. 22
+
+Déontologie
+
+Pour le surplus, les règles de déontologie applicables sont celles de la
+Fédération suisse des associations de médiation.
+4. Processus de médiation
+Art. 23
+Entretiens préliminaires
+En principe, le médiateur ou la médiatrice invite dans un premier temps
+séparément les parties, en vue d’une prise de contact individuelle qui
+permettra de situer et de clarifier la démarche de médiation. Un entretien de
+groupe peut également avoir lieu aux mêmes fins.
+Art. 24
+
+Déroulement de la procédure
+
+1
+
+La démarche de médiation se poursuit avec la recherche active de
+solutions par des entretiens mettant, en principe, en présence des parties à
+la procédure.
+2 La médiation peut être interrompue en tout temps, autant par les parties
+que par le médiateur ou la médiatrice.
+
+6
+
+Médiation en matière civile, pénale et pénale pour les mineurs – O
+
+134.11
+
+3 L’interruption du processus de médiation doit être communiquée sans
+
+délai par écrit aux divers intervenants.
+Art. 25
+
+Résultat de la médiation
+
+1 Si la médiation aboutit à un accord, celui-ci est signé par chacune des
+
+parties et, le cas échéant, par leurs représentants légaux.
+2 Si la médiation n’a pas abouti, le médiateur ou la médiatrice en constatera
+
+l’échec.
+Art. 26
+
+Exécution de l’accord
+
+Les parties sont responsables de l’exécution de l’accord qu’elles ont passé.
+Art. 27
+
+Restitution à l’autorité compétente
+
+Le médiateur ou la médiatrice qui estime que sa mission est achevée
+communique immédiatement à l’autorité compétente le résultat de la
+médiation par la transmission de l’accord de médiation ou du constat de
+l’échec de celle-ci.
+Art. 28
+Confidentialité de la procédure
+Quel que soit le résultat de la médiation, nul ne peut se prévaloir auprès
+d’une autorité pénale, civile ou administrative de ce qui a été déclaré ou
+écrit au cours de la médiation, sous réserve de dispositions contraires du
+code de procédure applicable.
+Art. 29
+
+Frais de procédure
+
+1 Les frais de la procédure de médiation sont régis par la loi sur la justice et
+
+le droit de procédure applicable.
+2 Le montant des frais de la médiation et le montant des indemnités à verser
+
+aux médiateurs et médiatrices en cas d’assistance judiciaire sont fixés par le
+règlement sur la justice.
+3 En cas d’assistance judiciaire et dans les cas découlant de la première
+phrase de l’article 127 al. 2 LJ, le Service de la justice est compétent pour
+exiger le remboursement des frais, dans un délai de dix ans, conformément
+aux codes de procédure.
+5. Médiation en procédure pénale des mineurs
+Art. 30
+
+Organe de la médiation
+
+1 La médiation en procédure pénale des mineurs est exercée par le Bureau
+
+de la médiation, qui est rattaché administrativement au Service de la
+justice.
+7
+
+Médiation en matière civile, pénale et pénale pour les mineurs – O
+
+134.11
+
+2 L’autorité compétente peut également recourir à un médiateur ou une
+
+médiatrice assermenté-e.
+Art. 31
+
+Lieu de la médiation
+
+Les séances ont lieu à huis clos et, en général, dans les locaux du Bureau de
+la médiation, ou dans un lieu choisi par le médiateur ou la médiatrice.
+Art. 32
+
+Principe
+
+1 Le processus de médiation peut être déclenché par le ou la juge à tous les
+
+stades de la procédure.
+2 La médiation suspend provisoirement l’action pénale.
+
+Art. 33
+
+Critères de délégation
+
+1 Le ou la juge peut recourir à la médiation lorsque les conditions suivantes
+
+sont réunies :
+a) une personne lésée ou une victime ont été identifiées ;
+b) les faits constitutifs de l’infraction sont pour l’essentiel établis ;
+c) ces faits ont été globalement reconnus par l’auteur-e.
+2 Si l’auteur-e paraît s’être rendu-e coupable d’une infraction pour laquelle
+le code pénal prévoit une peine privative de liberté minimale d’un an, la
+médiation est soumise à l’accord préalable du Ministère public. L’accord
+doit être mentionné dans la décision de transmission du dossier au
+médiateur ou à la médiatrice. A défaut d’accord, le processus de médiation
+ne peut pas être mis en œuvre.
+3 Dans certains cas, le ou la juge peut, avant de recourir à la médiation,
+demander l’avis du médiateur ou de la médiatrice.
+Art. 34
+
+Information aux parties
+
+1 Dès que le ou la juge estime qu’une procédure de médiation peut être
+
+engagée, il ou elle en informe les parties par écrit.
+2 Par la suite, le médiateur ou la médiatrice donne connaissance aux parties
+
+de leurs droits en relation avec ce processus, de la nature volontaire et de la
+portée de la démarche ainsi que des conséquences possibles de leur
+décision sur la procédure pénale.
+Art. 35
+
+Transmission du dossier
+
+1 Le processus de médiation commence formellement par la transmission
+
+du dossier pénal au médiateur ou à la médiatrice.
+2 Le ou la juge impartit au médiateur ou à la médiatrice un délai raisonnable
+
+pour conduire la médiation, en tenant compte des spécificités de la cause,
+8
+
+Médiation en matière civile, pénale et pénale pour les mineurs – O
+
+134.11
+
+en particulier de la nature de l’infraction et de la situation personnelle des
+parties.
+3 Durant tout le processus, le ou la juge reste maître de l’action pénale. Il ou
+elle peut en tout temps s’enquérir de l’état d’avancement de la médiation.
+Art. 36
+
+Déroulement de la procédure
+
+1 La médiation pour les mineurs se déroule conformément aux articles 23 et
+
+suivants.
+2 En principe, elle a lieu en présence des représentants légaux des parties.
+3 Chacune des parties peut se faire assister de son ou sa défenseur-e, d’une
+
+personne représentant le Service de l’enfance et de la jeunesse et d’une
+personne de confiance.
+Art. 37
+
+Conséquences sur la procédure pénale
+
+Si la médiation aboutit, l’autorité pénale classe la procédure en application
+de l’article 17 al. 2 de la loi fédérale sur la procédure pénale applicable aux
+mineurs.
+Art. 38
+
+Gratuité de la procédure
+
+La procédure de médiation est gratuite.
+6. Médiation en procédure civile
+Art. 39
+
+Procédure
+
+La médiation civile est régie par le code de procédure civile suisse et la loi
+sur la justice.
+Art. 40
+
+Frais
+
+1 Les frais de la médiation sont à la charge des parties.
+2 La médiation est gratuite si les conditions de l’assistance judiciaire sont
+
+remplies et que l’autorité judiciaire recommande le recours à la médiation.
+3 Dans les affaires non pécuniaires relevant du droit de l’enfant et de la
+
+famille, la médiation est gratuite si les parties ne disposent pas des moyens
+nécessaires et que l’autorité judiciaire recommande le recours à la
+médiation.
+4 Dans les cas découlant des alinéas 2 et 3, le Service de la justice est
+compétent pour exiger le remboursement des frais, dans un délai de dix ans,
+conformément aux codes de procédure.
+
+9
+
+Médiation en matière civile, pénale et pénale pour les mineurs – O
+
+134.11
+
+7. Médiation en procédure pénale des adultes
+Art. 41
+Procédure
+1 Pour les infractions pénales poursuivies sur plainte, la médiation pénale
+peut intervenir dans le cadre de la procédure de conciliation de l’article 316
+du code de procédure pénale suisse.
+2 Dans les affaires pénales poursuivies d’office, les parties peuvent recourir
+à la médiation en ce qui concerne les aspects civils ou la réparation de
+l’article 53 du code pénal suisse, à la condition que l’autorité judiciaire
+saisie accepte la médiation.
+Art. 42
+Frais
+En application de l’article 427 al. 3 du code de procédure pénale suisse, la
+médiation est gratuite si elle aboutit à un retrait de plainte. Dans les autres
+cas, les frais de la médiation sont fixés conformément aux articles 422 et
+suivants du code de procédure pénale suisse.
+8. Disposition finale
+Art. 43
+La présente ordonnance entre en vigueur le 1er janvier 2011.
+
+10
