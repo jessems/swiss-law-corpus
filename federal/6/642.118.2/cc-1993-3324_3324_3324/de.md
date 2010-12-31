@@ -5,19 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Verordnung des EFD vom 19. Oktober 1993 über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV)"
 short: "QStV"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20080801-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über die Quellensteuer
-bei der direkten Bundessteuer
-
 642.118.2
-
+Verordnung
+über die Quellensteuer bei der direkten Bundessteuer
 (Quellensteuerverordnung, QStV)
-vom 19. Oktober 1993 (Stand am 1. August 2008)
+vom 19. Oktober 1993 (Stand am 1. Januar 2011)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 88 Absatz 4, 90 Absatz 2, 92 Absatz 5, 100 Absatz 3
@@ -57,9 +54,7 @@ im Nebenerwerb tätige Steuerpflichtige.
 2 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszah-
 
 lung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
-3 Die Eidgenössische Steuerverwaltung berechnet die Tarife gemäss Absatz 1 ent-
-
-sprechend den bei einjähriger ordentlicher Veranlagung geltenden Abzügen und
+3 Die Eidgenössische Steuerverwaltung berechnet die Tarife gemäss Absatz 1 entsprechend den bei einjähriger ordentlicher Veranlagung geltenden Abzügen und
 Tarifen (Art. 212–214 DBG). Für die Satzbestimmung werden die regelmässig fliessenden Einkünfte auf ein Jahr umgerechnet.
 4 …3
 
@@ -118,6 +113,7 @@ Ersatzeinkünfte
 des Erwerbseinkommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie aus
 Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören
 dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen.
+
 2 Nach dem entsprechenden Tarif gemäss Artikel 1 Absatz 1 werden an der Quelle
 
 besteuert:
@@ -171,6 +167,7 @@ Wechsel zwischen Quellensteuer und ordentlicher Veranlagung
 1 Die bisher an der Quelle besteuerte Person wird im ordentlichen Verfahren veran-
 
 lagt:
+
 a.
 
 ab Beginn des der Erteilung der Niederlassungsbewilligung folgenden
@@ -180,9 +177,7 @@ b.
 
 ab Beginn des Monats, der ihrer Heirat mit einer Person mit Schweizer Bürgerrecht oder mit Niederlassungsbewilligung folgt.
 
-2 Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehe-
-
-partner mit Schweizer Bürgerrecht oder Niederlassungsbewilligung lösen für eine
+2 Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehepartner mit Schweizer Bürgerrecht oder Niederlassungsbewilligung lösen für eine
 ausländische Arbeitnehmerin oder einen ausländischen Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des folgenden Monats wieder die Besteuerung an der
 Quelle aus.
 3 Wenn ein Einkommen im Laufe derselben Steuerperiode zunächst der Quellensteuer
@@ -221,9 +216,11 @@ und Referenten
 
 mindert um die direkt durch die Veranstaltung bedingten Gewinnungskosten (Abs. 3),
 dividiert durch die Zahl der Auftritts- und Probetage.
+
 2 Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu
 
 ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Tageseinkommen pro Kopf berechnet.
+
 3 Für den Abzug der Gewinnungskosten ist eine Pauschale von 20 Prozent der Brut-
 
 toeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
@@ -252,7 +249,6 @@ Im Ausland wohnhafte Empfängerinnen und Empfänger von Renten
 
 keine abweichende staatsvertragliche Regelung besteht, unterliegen die
 Renten nach den Artikeln 95 und 96 DBG der Quellensteuer.
-
 2 Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern Vertrags-
 
 staat zusteht, so hat sich der Schuldner der steuerbaren Leistung den ausländischen
@@ -263,9 +259,7 @@ Art. 11
 Im Ausland wohnhafte Empfängerinnen und Empfänger
 von Kapitalleistungen
 
-1 Kapitalleistungen gemäss Artikel 96 DBG sowie Kapitalleistungen aus öffentlich-
-
-rechtlichem Arbeitsverhältnis im Sinne von Artikel 95 DBG unterliegen ungeachtet
+1 Kapitalleistungen gemäss Artikel 96 DBG sowie Kapitalleistungen aus öffentlichrechtlichem Arbeitsverhältnis im Sinne von Artikel 95 DBG unterliegen ungeachtet
 der staatsvertraglichen Regelung immer der Quellensteuer gemäss Ziffer 3 des
 Anhangs.
 
@@ -358,9 +352,11 @@ Abrechnung zwischen Bund und Kantonen
 1 Ist die genaue Ermittlung des dem Bund zustehenden Anteils am Quellensteuer-
 
 ertrag des Kantons nur mit unverhältnismässigem Aufwand möglich, so wird pauschal abgerechnet.
+
 2 Die Eidgenössische Steuerverwaltung legt diesen Pauschalanteil im Einvernehmen
 
 mit dem Kanton aufgrund einheitlicher Berechnungskriterien fest.
+
 3 Die Kantone liefern nach Artikel 196 DBG den Bundesanteil an den im Laufe eines
 
 Monats bei ihnen eingegangenen Beträgen bis zum Ende des folgenden Monats ab.
@@ -381,19 +377,7 @@ Besteuerungsgrundlage
 
 Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHV-Ausgleichskasse
 gemeldeten Bruttolohns erhoben.
-
-6
-
-6
-
-Eingefügt durch Anhang Ziff. 1 der V vom 6. Sept. 2006 gegen die Schwarzarbeit, in Kraft
-seit 1. Jan. 2008 (SR 822.411).
-
-Quellensteuerverordnung
-
 Art. 17c
-
-642.118.2
 
 Ablieferung der Quellensteuer durch den Arbeitgeber
 
@@ -401,8 +385,19 @@ Ablieferung der Quellensteuer durch den Arbeitgeber
 
 die Abrechnung und die Ablieferung der Quellensteuer an die zuständige
 AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung vom 31. Oktober
-1947 7 über die Alters- und Hinterlassenenversicherung über das vereinfachte
-Abrechnungsverfahren sinngemäss.
+
+6
+
+6
+
+Eingefügt durch Anhang Ziff. 1 der V vom 6. Sept. 2006 gegen die Schwarzarbeit, in Kraft
+seit 1. Jan. 2008 (AS 2007 373).
+
+Quellensteuerverordnung
+
+642.118.2
+
+19477 über die Alters- und Hinterlassenenversicherung über das vereinfachte Abrechnungsverfahren sinngemäss.
 2 Wird die Steuer auf Mahnung der AHV-Ausgleichskasse hin nicht bezahlt, so
 
 erstattet diese der Steuerbehörde des Kantons Meldung, in dem der Arbeitgeber
@@ -443,6 +438,7 @@ SR 831.101
 Steuern
 
 Anhang8
+(Art. 3 Abs. 3, 4 Abs. 1, 11 Abs. 1 und Art. 12)
 1.
 
 Die Quellensteuer auf Ersatzeinkünften nach Artikel 3 Absatz 3 QStV beträgt
@@ -456,37 +452,33 @@ erfolgt, wenn die Bruttoeinkünfte in einem Kalenderjahr 120 000 Franken
 
 3.
 
-Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach Artikel 11 Absatz 1 QStV beträgt in Berücksichtigung der Artikel 36, 38 und 204
+Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach Artikel 11 Absatz 1 QStV beträgt in Berücksichtigung der Artikel 38, 204 und 214
 DBG:
-–
-–
-–
-–
-–
-–
-
-auf den ersten
-auf den weiteren
-auf den weiteren
-auf den weiteren
-auf den weiteren
-auf den weiteren
+– auf den ersten
+– auf den weiteren
+– auf den weiteren
+– auf den weiteren
+– auf den weiteren
+– auf den weiteren
+– auf den weiteren
 
 25 000 Franken
 25 000 Franken
 25 000 Franken
 25 000 Franken
 25 000 Franken
-650 000 Franken
+25 000 Franken
+740 000 Franken
 
 0,00 %
-0,25 %
-0,65 %
-1,10 %
-1,70 %
+0,20 %
+0,55 %
+0,90 %
+1,30 %
+2,05 %
 2,60 %
 
-Auf Kapitalleistungen über 775 000 Franken beträgt die Quellensteuer einheitlich 2,30 Prozent des Bruttobetrages.
+Auf Kapitalleistungen über 890 000 Franken beträgt die Quellensteuer einheitlich 2,30 Prozent des Bruttobetrages.
 4.
 
 8
@@ -520,5 +512,5 @@ Fr. 1000.–
 im Kalenderjahr.
 
 Eingefügt durch Ziff. I der V des EFD vom 2. Aug. 1994 (AS 1994 1788).
-Bereinigt gemäss Ziff. I der V des EFD vom 10. Juli 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4277).
+Bereinigt gemäss Ziff. I der V des EFD vom 22. Sept. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 4481).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordonnance du DFF du 19 octobre 1993 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20080801-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’impôt fédéral direct
 642.118.2
 
 (Ordonnance sur l’imposition à la source, OIS)
-du 19 octobre 1993 (Etat le 1er août 2008)
+du 19 octobre 1993 (Etat le 1er janvier 2011)
 
 Le Département fédéral des finances,
 vu les art. 88, al. 4, 90, al. 2, 92, al. 5, 100, al. 3, et 161, al. 1,
@@ -390,7 +390,7 @@ conformément à la législation sur les impôts.
 6
 
 Introduite par le ch. 1 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
-depuis le 1er janv. 2008 (RS 822.411).
+depuis le 1er janv. 2008 (RO 2007 373).
 RS 831.101
 
 Imposition à la source
@@ -430,6 +430,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1995.
 Impôts
 
 Appendice8
+(art. 3, al. 3, 4, al. 1, 11, al. 1, et art. 12)
 1.
 
 L’impôt à la source sur les revenus acquis en compensation selon l’art. 3,
@@ -442,38 +443,34 @@ lorsque le revenu brut dépasse 120 000 francs au cours d’une année civile.
 
 3.
 
-L’impôt à la source sur le montant brut des prestations en capital selon
-l’art. 11, al. 1, OIS, est calculé selon le barème suivant compte tenu des
-art. 36, 38 et 204 LIFD:
-–
-–
-–
-–
-–
-–
-
-sur les premiers
-sur les
-sur les
-sur les
-sur les
-sur les
+L’impôt à la source sur le montant brut de la prestation en capital selon
+l’art. 11, al. 1, OIS est calculé selon le barème suivant compte tenu des
+art. 38, 204 et 214 LIFD:
+– sur les premiers
+– sur les
+– sur les
+– sur les
+– sur les
+– sur les
+– sur les
 
 25 000 francs
 25 000 francs suivants
 25 000 francs suivants
 25 000 francs suivants
 25 000 francs suivants
-650 000 francs suivants
+25 000 francs suivants
+740 000 francs suivants
 
 0,00 %
-0,25 %
-0,65 %
-1,10 %
-1,70 %
+0,20 %
+0,55 %
+0,90 %
+1,30 %
+2,05 %
 2,60 %
 
-L’impôt à la source sur les prestations en capital supérieures à 775 000
+L’impôt à la source sur les prestations en capital supérieures à 890 000
 francs s’élève uniformément à 2,30 % du montant brut.
 4.
 
@@ -508,5 +505,5 @@ par année civile;
 par année civile.
 
 Introduit par le ch. I du l’O du DFF du 2 aoùt 1994 (RO 1994 1788). Mis à jour selon
-le ch. I de l’O du DFF du 10 juillet 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4277).
+le ch. I de l'O du DFF du 28 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010
+4481).
