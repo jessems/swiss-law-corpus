@@ -3,207 +3,129 @@ jurisdiction: "TG"
 number: "411.661"
 title: "Verordnung des Regierungsrates über Beiträge an Musikschulen für Jugendliche"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/91526/de"
+version: "2011-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.661/versions/224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18383"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.661
 
-Verordnung des Regierungsrates über Beiträge an
-Musikschulen für Jugendliche
-vom 2. April 1991 1)
+Verordnung des Regierungsrates über Beiträge an Musikschulen für Jugendliche
 
-I. Voraussetzungen der Anerkennung
-§ 1
-Als Träger von Musikschulen für Jugendliche werden Schulgemeinden,
-andere öffentlich-rechtliche Körperschaften oder gemeinnützige Vereine
-und Stiftungen anerkannt.
-§ 2 2)
-Mehr als die Hälfte aller Lektionen muss von Lehrpersonen erteilt
-werden, die im Besitze einer Lehrbefähigung einer Hochschule oder eines
-gleichwertigen Ausweises sind.
-§ 3
-Die Musikschule muss für mindestens acht Instrumentenfamilien Unterricht anbieten.
-2
-Einer Instrumentenfamilie gleichgesetzt werden
-1. Elementare Musikerziehung (musikalische Früherziehung beziehungsweise Grundschulung und Rhythmik für Kinder im Gruppenunterricht),
-2. Gesang,
-3. Tanz beziehungsweise Ballett.
-1
+vom 02.04.1991 (Stand 01.01.2011)
 
-Trägerschaft
+# 1. Voraussetzungen der Anerkennung
 
-Qualifikation der
-Lehrpersonen
+###### § 1 Trägerschaft
 
-Fächerangebot
+<sup>1</sup> Als Träger von Musikschulen für Jugendliche werden Schulgemeinden, andere öffentlich-rechtliche Körperschaften oder gemeinnützige Vereine und Stiftungen anerkannt.
 
-1) In Kraft getreten am 6. April 1991.
-2) Fassung gemäss RRV vom 25. November 2008, in Kraft gesetzt auf den 1. Ja-
+###### § 2 Qualifikation der Lehrpersonen
 
-nuar 2009.
+<sup>1</sup> Mehr als die Hälfte aller Lektionen muss von Lehrpersonen erteilt werden, die im Besitze einer Lehrbefähigung einer Hochschule oder eines gleichwertigen Ausweises sind. \*
 
-1/2009
+###### § 3 Fächerangebot
 
-1
+<sup>1</sup> Die Musikschule muss für mindestens acht Instrumentenfamilien Unterricht anbieten.
 
-411.661
+<sup>2</sup> Einer Instrumentenfamilie gleichgesetzt werden
 
-Anforderungen
-an den Unterricht
+- 1. \* Elementare Musikerziehung und Rhythmik,
+- 2. Gesang,
+- 3. Tanz beziehungsweise Ballett.
 
-Beiträge an Musikschulen - RRV
+###### § 4 \* Anforderungen an den Unterricht
 
-§ 4 1)
-Der Unterricht muss auf die Dauer von mindestens 38 Wochen pro Schuljahr angelegt und lehrplanmässig aufgebaut sein sowie in der Regel einmal pro Woche mit einer Dauer von mindestens 30 Minuten erteilt werden. Das Amt für Volksschule 2) kann Ausnahmen bewilligen.
+<sup>1</sup> Der Unterricht muss auf die Dauer von mindestens 38 Wochen pro Schuljahr angelegt und lehrplanmässig aufgebaut sein sowie in der Regel einmal pro Woche mit einer Dauer von mindestens 30 Minuten erteilt werden. Das Amt für Volksschule kann Ausnahmen bewilligen. \*
 
-II. Berechnung der Beiträge
-Beitragsempfänger
+# 2. Berechnung der Beiträge
 
-Beiträge
+###### § 5 \* Beitragsempfänger
 
-§ 5 3)
-4)1 Der Kanton leistet der Musikschule für alle Jugendlichen mit Wohnsitz
-im Kanton Thurgau, die das 20. Altersjahr noch nicht vollendet haben,
-einen Beitrag an die Kosten des Unterrichts.
-1)2 Der gleiche Beitrag kann auch einer ausserkantonalen Musikschule
-ausgerichtet werden, wenn sie die Anforderungen gemäss Abschnitt I
-erfüllt.
-1)3 ...
-§ 6 5)
-2)1 Für eine Jahreslektion zu 40 Minuten bezahlt der Kanton einen Beitrag
-von Fr. 1 430.–, wenn sie von einer Lehrperson erteilt wird, die im Besitze
-einer Lehrbefähigung gemäss § 2 ist. Wird die Lektion von einer anderen
-Lehrperson erteilt, beträgt der Ansatz Fr. 1 040.–. Der Regierungsrat passt
-die Pauschalen alle zwei Jahre der Kostenentwicklung an.
-2
-Die Pauschale wird bei abweichender Lektionendauer bis höchstens 60
-Minuten verhältnismässig gekürzt beziehungsweise erhöht.
-3
-Pro Jugendlichen wird höchstens eine Jahreslektion Einzelunterricht subventioniert. Zur besonderen Förderung werden in jeder Musikschule
-Mehrfachlektionen im Umfang von maximal 5 % der abgerechneten Lektionen anerkannt. Vorbehalten bleibt § 6a.
+<sup>1</sup> Der Kanton leistet der Musikschule für alle Kinder und Jugendlichen zwischen dem vollendeten vierten und 20. Altersjahr und mit Wohnsitz im Kanton Thurgau einen Beitrag an die Kosten des Unterrichts. \*
 
-1) Fassung gemäss RRV vom 16. April 2002, in Kraft gesetzt auf den 1. Januar
+<sup>2</sup> Der gleiche Beitrag kann auch einer ausserkantonalen Musikschule ausgerichtet werden, wenn sie die Anforderungen gemäss Abschnitt I erfüllt. \*
 
-2002.
+<sup>3</sup> … \*
 
-2) Fassung gemäss RRV vom 25. November 2008, in Kraft gesetzt auf den 1. Ja-
+###### § 6 \* Beiträge
 
-nuar 2009.
+<sup>1</sup> Für eine Jahreslektion zu 40 Minuten bezahlt der Kanton einen Beitrag von Fr. 1 840.-, wenn sie von einer Lehrperson erteilt wird, die im Besitze einer Lehrbefähigung gemäss § 2 ist. Wird die Lektion von einer anderen Lehrperson erteilt, beträgt der Ansatz Fr. 1 335.-. Der Regierungsrat passt die Pauschalen alle zwei Jahre der Kostenentwicklung an. \*
 
-3) Fassung gemäss RRV vom 13. Dezember 1994.
-4) Fassung gemäss RRV vom 9. Januar 1996.
-5) Fassung gemäss RRV vom 12. Dezember 2006, in Kraft gesetzt auf den 1. Ja-
+<sup>2</sup> Die Pauschale wird bei abweichender Lektionendauer bis höchstens 60 Minuten verhältnismässig gekürzt beziehungsweise erhöht.
 
-nuar 2007.
+<sup>3</sup> Pro Jugendlichen wird höchstens eine Jahreslektion Einzelunterricht subventioniert. Zur besonderen Förderung werden in jeder Musikschule Mehrfachlektionen im Umfang von maximal 5 % der abgerechneten Lektionen anerkannt. Vorbehalten bleibt § 6a.
 
-2
+<sup>4</sup> Für Gruppenunterricht oder die Leitung eines Chors, Orchesters, Instrumentalensembles und dergleichen wird maximal eine Jahreslektion zu 60 Minuten subventioniert.
 
-1/2009
+###### § 6a \* Förderung besonders Begabter
 
-Beiträge an Musikschulen - RRV
+<sup>1</sup> Für Kinder, die ein kantonal bewilligtes Förderprogramm für musisch besonders Begabte besuchen, umfasst die Unterstützung maximal 120 Minuten Einzelunterricht pro Woche beziehungsweise maximal das Dreifache für Formen nach § 6 Absatz 4. Die Lektionszeiten dürfen in diesem Rahmen frei festgelegt werden. \*
 
-411.661
+<sup>2</sup> Zur Finanzierung können Mittel aus dem Lotteriefonds eingesetzt werden.
 
-Für Gruppenunterricht oder die Leitung eines Chors, Orchesters, Instrumentalensembles und dergleichen wird maximal eine Jahreslektion zu 60
-Minuten subventioniert.
-4
+# 3. Verfahren
 
-§ 6a 1)
-2)1 Für Kinder, die ein kantonal bewilligtes Förderprogramm für musisch
-besonders Begabte besuchen, umfasst die Unterstützung maximal 120 Minuten Einzelunterricht pro Woche beziehungsweise maximal das Dreifache für Formen nach § 6 Absatz 4. Die Lektionszeiten dürfen in diesem
-Rahmen frei festgelegt werden.
-2
-Zur Finanzierung können Mittel aus dem Lotteriefonds eingesetzt werden.
+###### § 7 Anerkennungsverfahren
 
-Förderung
-besonders
-Begabter
+<sup>1</sup> Musikschulen, die für ihre Schüler Beiträge beanspruchen, müssen vom Departement für Erziehung und Kultur anerkannt werden.
 
-III. Verfahren
-§ 7
-1
-Musikschulen, die für ihre Schüler Beiträge beanspruchen, müssen vom
-Departement für Erziehung und Kultur anerkannt werden.
-2
-Sie haben dazu ein Gesuch mit folgenden Unterlagen einzureichen:
-1. Statuten, Reglemente usw.,
-2. Liste der Musiklehrer mit Angabe ihrer Ausweise,
-3. Liste des Unterrichtsangebots.
-§ 8 3)
-Die Beiträge an die einzelnen Schulen werden vom Amt für Volksschule 4) festgelegt.
-2
-Massgebend ist die Anzahl der erteilten Jahreslektionen, die sich aus
-dem Durchschnitt der Kalenderwochen 10 und 38 des jeweiligen Beitragsjahres ergibt.
-3
-Dem Amt sind die für die Beitragsberechnung erforderlichen Unterlagen
-einzureichen.
-1
+<sup>2</sup> Sie haben dazu ein Gesuch mit folgenden Unterlagen einzureichen:
 
-Anerkennungsverfahren
+- 1. Statuten, Reglemente usw.,
+- 2. Liste der Musiklehrer mit Angabe ihrer Ausweise,
+- 3. Liste des Unterrichtsangebots.
 
-Festsetzung
-der Beiträge;
-Unterlagen
+###### § 8 \* Festsetzung der Beiträge; Unterlagen
 
-1) Fassung gemäss RRV vom 28. März 2006, in Kraft gesetzt auf den 1. August
+<sup>1</sup> Die Beiträge an die einzelnen Schulen werden vom Amt für Volksschule festgelegt. \*
 
-2006.
+<sup>2</sup> Massgebend ist die Anzahl der erteilten Jahreslektionen, die sich aus dem Durchschnitt der Kalenderwochen 10 und 38 des jeweiligen Beitragsjahres ergibt.
 
-2) Fassung gemäss RRV vom 12. Dezember 2006, in Kraft gesetzt auf den 1. Ja-
+<sup>3</sup> Dem Amt sind die für die Beitragsberechnung erforderlichen Unterlagen einzureichen.
 
-nuar 2007.
+<sup>4</sup> Das Amt kann aufgrund der Lektionenzahl der Woche 10 nach Einreichung des Beitragsgesuches eine Akontozahlung von maximal 80 % leisten.
 
-3) Fassung gemäss RRV vom 16. April 2002, in Kraft gesetzt auf den 1. Januar
+###### § 8a \* Gesuchseinreichung; Verwirkung
 
-2002.
+<sup>1</sup> Die Beitragsgesuche sind bis spätestens Ende Oktober des Beitragsjahres einzureichen.
 
-4) Fassung gemäss RRV vom 25. November 2008, in Kraft gesetzt auf den 1. Ja-
+<sup>2</sup> Wird ein Beitragsgesuch nicht fristgerecht eingereicht, erlischt die Beitragsberechtigung für das betreffende Beitragsjahr.
 
-nuar 2009.
+# 4. Übergangs- und Schlussbestimmungen
 
-1/2009
+###### § 9 \* Übergangsbestimmung
 
-3
+<sup>1</sup> Die Abrechnung des Betriebsjahres 2006 erfolgt nach bisherigem Recht.
 
-411.661
+###### § 10 Inkrafttreten
 
-Beiträge an Musikschulen - RRV
+<sup>1</sup> § 25a des Gesetzes über das Unterrichtswesen[^1] und diese Verordnung treten mit der Veröffentlichung im Amtsblatt in Kraft.[^2]
 
-4
-Das Amt kann aufgrund der Lektionenzahl der Woche 10 nach Einreichung des Beitragsgesuches eine Akontozahlung von maximal 80 %
-leisten.
+ABl. 14/1991
 
-Gesuchseinreichung;
-Verwirkung
+# Änderungstabelle - Nach Paragraph
 
-§ 8a 1)
-1
-Die Beitragsgesuche sind bis spätestens Ende Oktober des Beitragsjahres
-einzureichen.
-2
-Wird ein Beitragsgesuch nicht fristgerecht eingereicht, erlischt die Beitragsberechtigung für das betreffende Beitragsjahr.
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 02.04.1991 | 06.04.1991 | Erstfassung | ABl. 14/1991 |
+| § 2 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | ABl. 48/2008 |
+| § 3 Abs. 2, 1. | 28.09.2010 | 01.01.2011 | geändert | ABl. 39/2010 |
+| § 4 | 16.04.2002 | 01.01.2002 |  | ABl. 16/2002 |
+| § 4 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | ABl. 48/2008 |
+| § 5 | 13.12.1994 | 01.01.1995 |  | ABl. 50/1994 |
+| § 5 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | ABl. 39/2010 |
+| § 5 Abs. 2 | 16.04.2002 | 01.01.2002 |  | ABl. 16/2002 |
+| § 5 Abs. 3 | 16.04.2002 | 01.01.2002 | aufgehoben | ABl. 16/2002 |
+| § 6 | 12.12.2006 | 01.01.2007 |  | ABl. 50/2006 |
+| § 6 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | ABl. 39/2010 |
+| § 6a | 28.03.2006 | 01.08.2006 | eingefügt | ABl. 14/2006 |
+| § 6a Abs. 1 | 12.12.2006 | 01.01.2007 | eingefügt | ABl. 50/2006 |
+| § 8 | 16.04.2002 | 01.01.2002 |  | ABl. 16/2002 |
+| § 8 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | ABl. 48/2008 |
+| § 8a | 13.12.1994 | 01.01.1995 | eingefügt | ABl. 50/1994 |
+| § 9 | 12.12.2006 | 01.01.2007 |  | ABl. 50/2006 |
 
-IV. Übergangs- und Schlussbestimmungen
-Übergangsbestimmung
-
-Inkrafttreten
-
-§ 9 2)
-Die Abrechnung des Betriebsjahres 2006 erfolgt nach bisherigem Recht.
-§ 10
-§ 25a des Gesetzes über das Unterrichtswesen 3) und diese Verordnung
-treten mit der Veröffentlichung im Amtsblatt in Kraft.
-
-1) Eingefügt durch RRV vom 13. Dezember 1994.
-2) Änderung bisherigen Rechtes, ABl. 2006, S. 764; § wieder eingefügt durch
-
-RRV vom 12. Dezember 2006, in Kraft gesetzt auf den 1. Januar 2007.
-
-3) vom 15. November 1978
-
-4
-
-1/2009
+[^1]: vom 15. November 1978
+[^2]: In Kraft getreten am 6. April 1991.
