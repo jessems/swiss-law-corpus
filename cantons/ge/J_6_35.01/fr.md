@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 35.01"
 title: "Règlement d’application de la loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/177482/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31609"
 format: "pdf"
 ---
@@ -130,7 +130,7 @@ b) sur la base de renseignements inexacts ou incomplets.
 3 L’organisme peut faire recours contre la révocation auprès du Conseil d’Etat.
 Art. 14 Hypothèque légale
 L’obligation de rembourser une subvention à la construction, à l’agrandissement, à la transformation ou à l’acquisition d’un immeuble, peut être garantie par une hypothèque légale
-conformément à la loi d’application du code civil et du code des obligations, du 7 mai 1981.
+conformément à la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010(4).
 
 Chapitre III Coordination
 Art. 15 Principe
@@ -187,12 +187,15 @@ vigueur
 28.02.2006
 10.03.2010
 18.05.2010
+01.01.2011
 
 28.02.2006
 01.06.2010
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9, 10)
 2. n.t. : 17/5; a. : 18, 19, 20/3
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1, 17/1)
+4. n.t. : rectification selon 7C/1, B 2 05 (14)
