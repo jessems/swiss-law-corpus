@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/96481/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/96482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "pdf"
 ---
@@ -71,7 +71,8 @@ verantwortlich. Sie können ihre Aufgaben den sozialmedizinischen Zentren
 übertragen.
 3
 Sie übermitteln dem Departement der Sozialdienste die für eine zweckmässige kantonale Sozialpolitik notwendigen Informationen.
-Art. 5 1
+Art. 5
+…1
 Art. 6
 Staatsrat
 Der Staatsrat:
@@ -238,8 +239,7 @@ einer Gemeinde werden die Kosten der geleisteten Sozialhilfe durch die vorherige
 3
 …
 
-6. Kapitel: A. Familienrechtliche Unterhalts- und
-Unterstützungspflicht
+6. Kapitel: A. Familienrechtliche Unterhalts- und Unterstützungspflicht
 Art. 20
 Unterhalts- und Unterstützungspflicht
 1
@@ -319,11 +319,10 @@ Kanton bis zum Betrag der geleisteten Hilfe geltend zu machen.
 2
 Die Zivilgerichte sind zuständig, über den Rückerstattungsanspruch zu entscheiden.
 3
-Das beschleunigte Verfahren ist anwendbar gemäss der Zivilprozessordnung
-der Republik und des Kantons Wallis.
+Die Schweizerische Zivilprozessordnung ist anwendbar.5
 
 7. Kapitel: Andere Fürsorgemassnahmen
-A. Beiträge an die spezialisierten Institutionen
+A. Beitr äge an die spezialisierten Institutionen
 Art. 25
 Bedingungen
 Um auf der Grundlage dieses Gesetzes einen Investitions- oder Betriebsbeitrag zu erhalten, muss eine öffentliche oder private spezialisierte Institution
@@ -354,10 +353,14 @@ Diese Beiträge können nicht an Einrichtungen gewährt werden, die folgenden Ge
 – Gesetz über den Schutz von Minderjährigen,
 – Dekret über die Hilfs- und Sonderschulen.
 3
-Das Gesetz vom 24. Juni 1980 über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle ist anwendbar.
+Das Gesetz vom 24. Juni 1980 über die Geschäftsführung und den Finanz5
+
+Fassung gemäss Art. 10 Ziff. 15 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO) vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr.
+26/2010)
 
 850.1
--8Art. 28
+-8haushalt des Kantons und deren Kontrolle ist anwendbar.
+Art. 28
 Ansatz
 Der Subventionsansatz variiert von 10 bis 40 Prozent je nach den finanziellen
 Möglichkeiten der spezialisierten Institution und der Art der Investition.
@@ -398,10 +401,11 @@ B. Weitere Leistungen
 Art. 34
 Leistungen an Vereine und Institutionen
 1
-Das Departement ermutigt die Tätigkeit der öffentlichen und privaten Vereine und Institutionen, die sich zum Ziel gesetzt haben, die gegenseitige Hilfe,
+Das Departement ermutigt die Tätigkeit der öffentlichen und privaten Verei-
 
 850.1
--9die soziale Integration und die persönliche Autonomie zu fördern. Es kann
+-9ne und Institutionen, die sich zum Ziel gesetzt haben, die gegenseitige Hilfe,
+die soziale Integration und die persönliche Autonomie zu fördern. Es kann
 diese finanziell unterstützen.
 2
 Beiträge können ebenfalls an Vereine und Institutionen mit sozialem Charakter gewährt werden, insofern ihre Tätigkeiten dem in Artikel 1, Absatz 4, aufgeführten Ziel entsprechen.
@@ -410,22 +414,46 @@ Die Bedingungen und Modalitäten zur Gewährung dieser Beiträge werden
 durch den Staatsrat festgelegt.
 
 C. Kostenaufteilung
-Art. 35 5 Kostenaufteilung
+Art. 35
+Kostenaufteilung
 1
-Die Gesamtausgaben für die anerkannten Betriebskosten und die an Institutionen und Vereine gewährten Hilfen werden zu 37 Prozent auf die Gemeinden
-und zu 63 Prozent auf den Staat verteilt.
+Die Gesamtausgaben der Subventionen an den Betrieb von Sonderinstitutionen und der an Institutionen und Vereine gewährten Hilfen werden zwischen
+dem Kanton und den Gemeinden gemäss den Bestimmungen des Gesetzes
+über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Sy steme für die soziale und berufliche Eingliederung aufgeteilt.6
 2
-Der Beitrag der Gemeinden wird gemäss den Bestimmungen des Gesetzes
-über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Sy steme für die soziale und berufliche Eingliederung festgelegt .
+…7
+
+D. Subventionen an sozialmedizinische Zentren
+Art. 35bis8 Kostenaufteilung
+Die Beteiligung des Kantons an den Betriebskosten des Sozialbereichs der
+sozialmedizinischen Zentren beträgt 62,5 Prozent des anerkannten Ausgabenüberschusses, während der Restbetrag zu Lasten derjenigen Gemeinden fällt,
+die durch das betreffende Zentrum versorgt werden.
 
 8. Kapitel: Schlussbestimmungen
 Art. 36
 1
 Das vorliegende Gesetz hebt dasjenige vom 2. Juni 1955 über die öffentliche
 Armenpflege sowie alle zuwiderlaufenden gesetzlichen Bestimmungen auf.
-2
+
+6
+
+Fassung gemäss Ziff II/13 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+7
+Aufgehoben durch Ziff II/13 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+8
+Eingefügt durch Ziff II/13 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+
+850.1
+- 10 2
+
 Der Staatsrat ist mit dem Vollzug des Gesetzes beauftragt und erlässt zu diesem Zweck die erforderlichen Vorschriften; er bestimmt den Zeitpunkt des
-Inkrafttretens.6
+Inkrafttretens.9
 3
 Dieses Gesetz ist dem fakultativen Referendum unterstellt.
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 29. März
@@ -433,10 +461,6 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 29. März
 Der Präsident des Grossen Rates: Jean-René Fournier
 Die Schriftführer: Herbert Marty, Florian Boisset
 
-5
+9
 
-Fassung gemäss D über die Änderung von Erlassen im Rahmen der Umsetzung der
-Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen vom 13. Sept. 2007, in Kraft seit 1. Jan. 2008. Gültig bis zum 31. Dez. 2010
-(GS/VS 2007, 170).
-6
 Inkrafttreten am 1. Jan. 1997 (GS/VS 1996, 169).
