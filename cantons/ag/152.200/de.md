@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht"
 lang: "de"
-version: "2009-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/341/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/948/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Grossen Rates und über den Verkehr zwische
 
 (Geschäftsverkehrsgesetz, GVG)
 
-Vom 19.06.1990 (Stand 01.04.2009)
+Vom 19.06.1990 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -228,7 +228,7 @@ beschliesst:
 
 <sup>1</sup> Einer parlamentarischen Untersuchungskommission sind auf ihr Begehren alle einschlägigen Amtsakten herauszugeben.
 
-<sup>2</sup> Die Untersuchungskommission ist zur Zeugeneinvernahme berechtigt. Vor jeder Befragung ist festzustellen, ob sich ein Mitarbeiter des Kantons oder ein Dritter als Auskunftsperson, als Zeuge oder als Sachverständiger zu äussern hat. Für die Befragung von Zeugen und Sachverständigen gelten § 24 Abs. 2 und 3 dieses Gesetzes sowie sinngemäss die Bestimmungen der Zivilprozessordnung vom 18. Dezember 1984[^1]. \*
+<sup>2</sup> Die Untersuchungskommission ist zur Zeugeneinvernahme berechtigt. Vor jeder Befragung ist festzustellen, ob sich ein Mitarbeiter des Kantons oder ein Dritter als Auskunftsperson, als Zeuge oder als Sachverständiger zu äussern hat. Für die Befragung von Zeugen und Sachverständigen gelten § 24 Abs. 2 und 3 dieses Gesetzes sowie sinngemäss die Bestimmungen des Zivilprozessrechts. \*
 
 # 4. Allgemeine Verfahrensordnung
 
@@ -368,7 +368,7 @@ beschliesst:
 
 <sup>2</sup> Der Wortlaut einer Motion oder eines Postulates kann im Verlaufe der Beratung nicht geändert werden. Zulässig ist die Umwandlung einer Motion in ein Postulat.
 
-<sup>3</sup> Kommissionen oder ein Viertel aller Mitglieder des Grossen Rates sind berechtigt, in Bezug auf Gegenstände, die in seine eigene Zuständigkeit oder in Zuständigkeiten des Regierungsrates fallen, Anträge für Aufträge an den Regierungsrat zu unterbreiten.[^2]
+<sup>3</sup> Kommissionen oder ein Viertel aller Mitglieder des Grossen Rates sind berechtigt, in Bezug auf Gegenstände, die in seine eigene Zuständigkeit oder in Zuständigkeiten des Regierungsrates fallen, Anträge für Aufträge an den Regierungsrat zu unterbreiten.[^1]
 
 <sup>4</sup> Der Wortlaut eines Auftrages kann im Verlaufe der Beratung vom Grossen Rat abgeändert werden. \*
 
@@ -412,11 +412,11 @@ beschliesst:
 
 ###### § 48 \* Auftrag
 
-<sup>1</sup> Der Auftrag entfaltet für Geschäfte und Massnahmen im Kompetenzbereich des Grossen Rates gegenüber dem Regierungsrat die Wirkung einer Weisung und verpflichtet den Regierungsrat, einen Entwurf für einen Erlass des Grossen Rates vorzulegen oder Massnahmen zu treffen.[^3]
+<sup>1</sup> Der Auftrag entfaltet für Geschäfte und Massnahmen im Kompetenzbereich des Grossen Rates gegenüber dem Regierungsrat die Wirkung einer Weisung und verpflichtet den Regierungsrat, einen Entwurf für einen Erlass des Grossen Rates vorzulegen oder Massnahmen zu treffen.[^2]
 
-<sup>2</sup> Der Auftrag verpflichtet den Regierungsrat in dessen eigenem Zuständigkeitsbereich, den Erlass oder die Änderung einer Verordnung oder eine andere Massnahme zu prüfen. Der Auftrag entfaltet die Wirkung einer Richtlinie, von der nur in begründeten Fällen abgewichen werden darf.[^4]
+<sup>2</sup> Der Auftrag verpflichtet den Regierungsrat in dessen eigenem Zuständigkeitsbereich, den Erlass oder die Änderung einer Verordnung oder eine andere Massnahme zu prüfen. Der Auftrag entfaltet die Wirkung einer Richtlinie, von der nur in begründeten Fällen abgewichen werden darf.[^3]
 
-<sup>3</sup> Unzulässig ist ein Auftrag, der auf Einzelfallentscheide im Personalbereich, auf eine in gesetzlich geordnetem Verfahren zu treffende Verwaltungsverfügung oder einen Beschwerdeentscheid einwirkt.[^5]
+<sup>3</sup> Unzulässig ist ein Auftrag, der auf Einzelfallentscheide im Personalbereich, auf eine in gesetzlich geordnetem Verfahren zu treffende Verwaltungsverfügung oder einen Beschwerdeentscheid einwirkt.[^4]
 
 <sup>4</sup> Der Regierungsrat zeigt dem Grossen Rat in seiner Stellungnahme zum Auftrag die Konsequenzen der Umsetzung auf, insbesondere die Auswirkungen auf die Aufgaben- und Finanzplanung. Er kann dem Grossen Rat Anträge für Vorentscheide unterbreiten.
 
@@ -495,7 +495,7 @@ beschliesst:
 
 <sup>3</sup> Der Präsident des Obergerichtes ist bei den Beratungen des Rates über den Aufgaben- und Finanzplan, das Budget, den Jahresbericht und die weiteren Vorlagen der richterlichen Behörden anwesend und hat das Recht, Anträge zu stellen. Er ist in der Regel auch zu den Sitzungen der vorberatenden Kommission einzuladen. \*
 
-<sup>4</sup> Im Übrigen gelten die §§ 82–89 des Gerichtsorganisationsgesetzes vom 11. Dezember 1984[^6].
+<sup>4</sup> Im Übrigen gelten die §§ 82–89 des Gerichtsorganisationsgesetzes vom 11. Dezember 1984[^5].
 
 # 6<sup>bis</sup>. Entschädigungen der Mitglieder des Grossen Rates \*
 
@@ -515,11 +515,11 @@ beschliesst:
 
 ###### § 59 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle diesem Gesetz widersprechenden Bestimmungen aufgehoben, insbesondere das Geschäftsreglement des Grossen Rates vom 16. September 1970[^7].
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle diesem Gesetz widersprechenden Bestimmungen aufgehoben, insbesondere das Geschäftsreglement des Grossen Rates vom 16. September 1970[^6].
 
 ###### § 60 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird in der Gesetzessammlung publiziert. Es tritt mit dem vom Grossen Rat zu erlassenden Dekret über die Geschäftsordnung[^8] in Kraft.
+<sup>1</sup> Dieses Gesetz wird in der Gesetzessammlung publiziert. Es tritt mit dem vom Grossen Rat zu erlassenden Dekret über die Geschäftsordnung[^7] in Kraft.
 
 Aarau, den 19. Juni 1990
 
@@ -605,6 +605,7 @@ Bd. 13 S. 531
 | 24.02.2009 | 01.04.2009 | Titel 6<sup>bis</sup>. | eingefügt | 2009 S. 162 |
 | 24.02.2009 | 01.04.2009 | § 58a | eingefügt | 2009 S. 162 |
 | 24.02.2009 | 01.04.2009 | § 58b | eingefügt | 2009 S. 162 |
+| 23.03.2010 | 01.01.2011 | § 25 Abs. 2 | geändert | 2010/5-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -634,6 +635,7 @@ Bd. 13 S. 531
 | § 22 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
 | § 24 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 203 |
 | § 25 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 25 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 26 Abs. 1 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 124 |
 | § 27 Abs. 1 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 124 |
 | § 28 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
@@ -675,11 +677,10 @@ Bd. 13 S. 531
 | § 58a | 24.02.2009 | 01.04.2009 | eingefügt | 2009 S. 162 |
 | § 58b | 24.02.2009 | 01.04.2009 | eingefügt | 2009 S. 162 |
 
-[^1]: SAR 221.100
+[^1]: Berichtigung: AGS 2005 S. 474
 [^2]: Berichtigung: AGS 2005 S. 474
 [^3]: Berichtigung: AGS 2005 S. 474
 [^4]: Berichtigung: AGS 2005 S. 474
-[^5]: Berichtigung: AGS 2005 S. 474
-[^6]: SAR 155.100
-[^7]: AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11 S. 52, 449, 475; Bd. 13 S. 21, 171
-[^8]: AGS Bd. 13 S. 570
+[^5]: SAR 155.100
+[^6]: AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11 S. 52, 449, 475; Bd. 13 S. 21, 171
+[^7]: AGS Bd. 13 S. 570
