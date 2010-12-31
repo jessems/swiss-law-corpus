@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/109352/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/109362/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -19,36 +19,35 @@ l'encaissement, sur les facilités de paiement, sur la remise, sur les
 portent les créances à recouvrer (Ordonnance sur la perception,
 OPER) [Teneur du 29. 10. 2003]
 Le Conseil-exécutif du canton de Berne,
-vu les articles 160 et 168 de la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD) [RS
-642.11], l'article 246 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11], les articles 35a et 53 de la
-loi du 10 novembre 1987 sur les finances (LF) [Abrogée par L du 26. 3. 2002 sur le pilotage des finances et
-des prestations (LFP); RSB 620.0] et l'article 9 de l'ordonnance du 18 octobre 1995 sur l'organisation et les
-tâches de la Direction des finances (OO FIN ) [RSB 152.221.171],
+vu l'article 246 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11], [Teneur du 2. 6. 2010]
 sur proposition de la Direction des finances,
 arrête:
 1. Champ d'application
-Art. 1
-La présente ordonnance s'applique à tous les impôts, émoluments, amendes et autres créances transmis
-au canton pour encaissement ainsi qu'aux facilités de paiement, à la remise d'impôt et aux éliminations de
-créances irrécouvrables dans la mesure où la législation fédérale ne comporte pas de dispositions
-propres.
+Art. 1 [Teneur du 2. 6. 2010]
+1 La présente ordonnance s'applique à tous les impôts, émoluments, amendes et autres créances
+
+transmis au canton pour encaissement ainsi qu'aux facilités de paiement, à la remise d'impôt et aux
+éliminations de créances irrécouvrables dans la mesure où la législation fédérale ne comporte pas de
+dispositions propres.
+2 Elle assimile le partenariat enregistré au mariage.
+
 2. Perception de l'impôt
-Art. 2
+Art. 2 [Teneur du 2. 6. 2010]
 Echéance
 1. Tranches
 Les tranches des impôts périodiques cantonal, communal et paroissial des personnes physiques échoient
-aux dates suivantes de l'année fiscale:
+au cours de l'année fiscale aux dates suivantes:
 a
 
-la première tranche, le 10 juin,
+la première tranche, le 20 mai,
 
 b
 
-la deuxième tranche, le 10 septembre et
+la deuxième tranche, le 20 août,
 
 c
 
-la troisième tranche, le 10 décembre.
+la troisième tranche, le 20 novembre.
 
 Art. 3
 Acomptes
@@ -64,10 +63,10 @@ Bordereaux d'impôt provisoires
 2 Le bordereau provisoire peut être établi sur la base du montant probable de l'impôt dû si la personne
 
 contribuable manque à ses obligations de coopération.
-
 3 Les montants facturés aux époux et payés conjointement par eux l’année de leur divorce ou de leur
 
 séparation sont répartis entre eux conformément à l’article 233, alinéa 3 LI [RSB 661.11], à moins que les
+
 époux demandent conjointement une autre répartition dans les 30 jours qui suivent la notification du
 décompte final. [Introduit le 17. 10. 2007]
 Art. 6
@@ -77,9 +76,9 @@ remise lors de la réquisition d'inscription au registre foncier ou sur la base 
 dû d'après l'avis du bureau du registre foncier.
 Art. 7
 Restitution
-1 Tout impôt acquitté mais qui n'est pas dû d'après la taxation entrée en force est restitué à la personne
+1 Tout montant d'impôt facturé et acquitté alors qu'il n'est pas dû d'après la taxation entrée en force est
 
-contribuable avec des intérêts.
+restitué à la personne contribuable avec un intérêt rémunératoire. [Teneur du 2. 6. 2010]
 2 Une restitution n'intervient que faute de possibilité de compensation.
 3 La Direction des finances arrête le seuil de restitution.
 4 Tout montant inférieur au seuil de restitution est abandonné s'il ne peut pas être compensé avec une
@@ -107,37 +106,58 @@ décomptes finals et toute autre créance mise en recouvrement. Les obligations 
 époux ne peuvent être compensées qu’avec la moitié au plus des impôts restituables. [Introduit le 17. 10.
 2007]
 
-Art. 9 [Teneur du 29. 10. 2003]
-Intérêts moratoires et intérêts rémunératoires
-1. Champ d'application
-La réglementation de l'assujettissement aux intérêts moratoires et aux intérêts rémunératoires et du calcul
-des intérêts s'applique aux impôts cantonal, communal et paroissial, aux impôts retenus à la source, aux
-rappels d'impôts ainsi qu'aux amendes et frais prononcés en application du droit pénal fiscal.
+Art. 8a [Introduit le 2. 6. 2010]
+Paiement anticipé
+1 Les impôts périodiques cantonal, communal et paroissial peuvent être réglés par paiements anticipés.
+2 Un paiement d'impôt est anticipé s'il intervient avant l'échéance du bordereau de tranche.
+3 Tout paiement anticipé dont le montant est nettement supérieur à l'impôt probable dû pour l'année
+
+fiscale en cours est remboursé sans intérêt.
+4 La compensation des paiements anticipés avec des créances conformément à l'article 8 est réservée.
+5 Les paiements anticipés sont déduits des bordereaux de tranche à l'expiration du délai de paiement de
+
+chaque bordereau de tranche.
+Art. 8b [Introduit le 2. 6. 2010]
+Rémunération des paiements anticipés
+1 Les paiements anticipés portent des intérêts jusqu'à ce qu'ils soient déduits des tranches. Tout paiement
+
+anticipé excédentaire porte des intérêts jusqu'à la fin de l'année fiscale.
+2 Les intérêts dégagés par des paiements anticipés et les éventuels paiements anticipés excédentaires
+
+sont considérés comme des paiements anticipés des impôts de l'année suivante et signifiés comme tels.
+Art. 9 [Teneur du 2. 6. 2010]
+
+Intérêts moratoires, intérêts rémunératoires et intérêts dégagés par les paiements anticipés
+1. Champ d'application [Teneur du 2. 6. 2010]
+1 La réglementation de l'assujettissement aux intérêts moratoires et aux intérêts rémunératoires, et du
+
+calcul des intérêts s'applique aux impôts cantonal, communal et paroissial, aux impôts retenus à la source,
+aux rappels d'impôts ainsi qu'aux amendes et frais prononcés en application du droit pénal fiscal.
+2 La réglementation des intérêts que portent les paiements anticipés s'applique aux paiements anticipés
+
+des impôts périodiques cantonal, communal et paroissial des personnes physiques.
 Art. 10
 2. Principes
 1 Les intérêts moratoires et les intérêts rémunératoires se calculent selon les mêmes règles.
-2 Les intérêts moratoires sont des intérêts passifs fiscalement déductibles, les intérêts rémunératoires
+2 Les intérêts moratoires sont des intérêts passifs fiscalement déductibles, les intérêts rémunératoires et
 
-sont des rendements de fortune imposables.
-Art. 11
+les intérêts que portent les paiements anticipés [Teneur du 2. 6. 2010] sont des rendements de fortune
+imposables.
+Art. 11 [Teneur du 2. 6. 2010]
 3. Assujettissement aux intérêts
-Les intérêts ne courent que sur les impôts facturés.
-
-Art. 12
+Les intérêts moratoires et les intérêts rémunératoires ne courent que sur les impôts facturés.
+Art. 12 [Teneur du 2. 6. 2010]
 4. Fixation du taux d'intérêt
-1 Le taux de l'intérêt moratoire et de l'intérêt rémunératoire est fixé pour chaque année fiscale en fonction
+1 Les taux de l'intérêt moratoire, de l'intérêt rémunératoire et de l'intérêt que portent les paiements
 
-du niveau des taux d'intérêt au moment considéré et des prévisions en la matière. Il est indiqué en
-appendice à la présente ordonnance. [Teneur du 29. 10. 2003]
-2 Ce taux d'intérêt reste valable pour les années fiscales suivantes sous réserve de modification. [Teneur
+anticipés sont fixés pour chaque année fiscale en fonction du niveau des taux d'intérêt au moment
+considéré et des prévisions en la matière. Ils sont indiqués en annexe à la présente ordonnance.
+2 Ces taux d'intérêt restent valables pour les années fiscales suivantes sous réserve de modification.
 
-du 29. 10. 2003]
-3 ... [Abrogé le 29. 10. 2003]
-
-Art. 13
+Art. 13 [Teneur du 2. 6. 2010]
 5. Année fiscale considérée
-Le taux des intérêts moratoires et des intérêts rémunératoires fixé par le Conseil-exécutif reste inchangé
-durant toute l'année fiscale considérée.
+Les taux de l'intérêt moratoire, de l'intérêt rémunératoire et de l'intérêt que portent les paiements anticipés
+que fixe le Conseil-exécutif restent inchangés durant toute l'année fiscale considérée.
 Art. 14
 6. Décision
 Par décision en relation avec le calcul des intérêts, il y a lieu d'entendre toute fixation et modification des
@@ -176,7 +196,6 @@ Art. 20 [Teneur du 29. 10. 2003]
 L'assujettissement aux intérêts moratoires est suspendu durant le délai de paiement fixé par le décompte
 final (décompte définitif) et la dernière décision.
 Art. 21
-
 7. Acquittement de la dette fiscale
 Une dette fiscale est acquittée dès qu'elle est créditée au compte de l'autorité de perception.
 Art. 22
@@ -217,6 +236,7 @@ de la prestation imposable dès le trente et unième jour suivant l'échéance (
 2 Le débiteur ou la débitrice de la prestation imposable ne peut pas répercuter ces intérêts sur la
 
 personne contribuable.
+
 3. Facilités de paiement
 Art. 27
 But
@@ -275,31 +295,24 @@ obligations auxquelles elles avaient été subordonnées ne sont pas respectées
 retrait préalable, par le ou la justiciable, de l'opposition formée contre une poursuite introduite pour obtenir
 le règlement de cette créance.
 4. Remise d'impôt
+
 Art. 34
-But
-1 La remise d'impôt a pour but de contribuer durablement à l'assainissement de la situation économique
-
-de la personne contribuable. Elle doit profiter à la personne contribuable elle-même et non à ses
-créanciers et créancières.
-2 La procédure de remise d'impôt ne remplace pas les voies de droit. Ni la légalité ni l'exactitude
-
-matérielle d'une taxation exécutoire ne peuvent être examinées au cours de cette procédure.
+... [Abrogé le 2. 6. 2010]
 Art. 35
 Droit à la remise
-1 Toute personne contribuable remplissant les conditions légales peut prétendre à une remise d'impôt.
-2 Sous réserve des motifs de rejet de l'article 45, la décision de remise d'impôt ne tient pas compte de la
+1 ... [Abrogé le 2. 6. 2010]
+2 Sous réserve des motifs de rejet de l'article 240c LI [RSB 661.11] [Teneur du 2. 6. 2010] , la décision de
 
-cause du dénuement invoqué par la personne contribuable.
+remise d'impôt ne tient pas compte de la cause du dénuement invoqué par la personne contribuable.
 3 En cas d'imposition à la source, seule la personne imposée à la source ou la personne qu'elle a
 
 désignée pour la représenter a qualité pour déposer une demande de remise d'impôt. Ce droit n'est pas
 accordé au débiteur ou à la débitrice de la prestation imposable.
 Art. 36
 Fondement
-1 L'autorité de remise d'impôt fonde sa décision sur l'examen de la situation économique globale de la
+1 Pour apprécier la situation économique, la fortune est prise en compte à sa valeur vénale. [Teneur du 2.
 
-personne contribuable. L'examen porte sur la situation au moment où la décision est prise compte tenu
-des perspectives d'évolution.
+6. 2010]
 2 L'autorité examine en outre si la personne contribuable peut ou aurait pu restreindre son train de vie
 
 dans des conditions acceptables.
@@ -307,9 +320,8 @@ dans des conditions acceptables.
 
 au sens du droit des poursuites (art. 93 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
 faillite; LP [RS 281.1]).
-4 Si la personne contribuable était en mesure à l'échéance de s'acquitter de la somme due dans les
+4 ... [Abrogé le 2. 6. 2010]
 
-délais, l'autorité de remise en tient compte dans sa décision.
 Art. 37
 Compétence
 1. Impôts cantonaux
@@ -338,21 +350,20 @@ produire un préavis. [Teneur du 29. 10. 2008]
 remise d'impôt.
 Art. 40
 Objet
-1 Seuls les impôts arrêtés par une taxation exécutoire peuvent être remis.
+1 ... [Abrogé le 2. 6. 2010]
 2 Les montants d'impôt acquittés ne sont remis que si leur paiement avait été subordonné à une réserve
 
 expresse ou implicite ou s'il s'agit d'un impôt retenu à la source. Tout paiement intervenu après le dépôt
 d'une demande de remise ou paiement de personnes recevant des prestations en vertu du décret du 16
 février 1971 concernant les allocations spéciales en faveur des personnes de condition modeste (décret
+
 sur les allocations, DAlloc) [RSB 866.1] sont considérés comme ayant été subordonnés à une réserve.
 [Teneur du 10. 11. 2004]
 3 La remise porte également sur les intérêts courus sur les montants d'impôt remis.
-4 Les amendes ainsi que les rappels d'impôt qui leur sont liés ne sont remis que dans des cas
+4 ... [Abrogé le 2. 6. 2010]
 
-exceptionnels particulièrement motivés.
 Art. 41
 Lieu de dépôt, forme et effet
-
 1 La demande de remise, motivée par écrit et accompagnée des moyens de preuve nécessaires, tels que
 
 le budget du ménage, est adressée à la commune compétente. Les personnes domiciliées à l'étranger qui
@@ -379,49 +390,7 @@ en matière de remise au canton.
 4 La demande ne suspend la perception des impôts que sur ordre de l'office d'encaissement.
 
 Art. 42
-Motifs de remise d'impôt
-L'impôt est en particulier remis en totalité ou en partie dans les cas suivants:
-a
-
-en cas de rigueur manifeste du régime légal ou d'injustice choquante d'un cas particulier que le
-législateur n'avait ni envisagées ni recherchées;
-
-b
-
-en cas de charges exceptionnelles de famille et d'obligations d'entretien qui réduisent la capacité
-contributive de la personne contribuable dans une telle mesure que le paiement la ferait tomber
-dans le dénuement;
-
-c
-
-lorsque le paiement de l'impôt dû représenterait pour la personne contribuable un sacrifice
-manifestement disproportionné par rapport à ses capacités financières et qu'il serait dès lors
-abusif d'exiger d'elle. Une telle disproportion peut exister lorsque la personne contribuable ne
-peut payer intégralement la dette fiscale dans un avenir plus ou moins proche bien qu'elle ait
-ramené son train de vie au minimum vital tel qu'il est défini en droit des poursuites (art. 93 LP
-[RS 281.1]);
-
-d
-
-en cas de pertes commerciales ou de pertes de capital élevées pour les personnes exerçant une
-activité lucrative indépendante ou les personnes morales, lorsque cet état de fait met en danger
-l'existence économique de l'entreprise et des emplois. La remise est subordonnée à la condition
-que les créanciers et créancières de même rang abandonnent partiellement leurs créances;
-
-e
-
-en cas de frais de maladie et d'autres frais de santé qui ne sont pas couverts par des tiers et qui
-peuvent mettre la personne contribuable dans une situation de dénuement; [Teneur du 17. 10.
-2007]
-
-f
-
-lorsque le paiement de la dette fiscale par prélèvement sur la fortune ou réalisation de cette
-dernière serait abusif pour la personne contribuable, en particulier si la fortune constitue une part
-intégrante et indispensable de sa prévoyance-vieillesse. A cet égard, la fortune doit toujours être
-prise en compte à sa valeur vénale. L'impôt sur les bénéfices de liquidation est toujours acquitté
-par prélèvement sur la fortune.
-
+... [Abrogé le 2. 6. 2010]
 Art. 42a [Introduit le 17. 10. 2007]
 Déduction spéciale selon l’article 41 LI
 1 Le revenu imposable est fixé à zéro dans les cas suivants:
@@ -460,65 +429,30 @@ revenus et la fortune déclarés chaque année sont inchangés.
 6 En cas de refus de la déduction spéciale, l’examen des conditions de remise au cours d’une éventuelle
 
 procédure de remise est réservé. Toute contestation dans le cadre de la taxation est exclue.
-Art. 43
+Art. 43 [Teneur du 2. 6. 2010]
 Impôt sur les gains immobiliers, impôt sur les successions et donations
-1 La remise des impôts sur les gains immobiliers ainsi que des impôts sur les successions et donations
+Les conditions plus strictes de remise des impôts sur les gains immobiliers, sur les successions et sur les
+donations (Art. 240b, al. 2 LI [RSB 661.11]) peuvent être réunies en cas d'assainissement ou de donation
+équivalant à une prestation d'assistance visant à assurer la subsistance.
 
-est soumise à des conditions plus strictes. Ces impôts doivent en principe être acquittés par prélèvement
-sur la fortune ou, en cas d'imposition de gains immobiliers, sur le produit de la vente.
-2 Un assainissement ou une donation équivalant à une prestation d'assistance visant à assurer la
-
-subsistance peut satisfaire aux conditions plus strictes.
 Art. 44
 Obligations
 Les remises partielles d'impôt peuvent être assorties d'obligations concernant le paiement des montants
 restant dus.
 Art. 45
-Motifs de rejet
-Une remise d'impôt peut être refusée entièrement ou partiellement lorsque la personne contribuable
-a
-
-a gravement contrevenu à ses obligations en procédure de taxation (en ne remettant pas sa
-déclaration d'impôt ou des pièces réclamées par exemple);
-
-b
-
-ne remet pas les pièces qui lui ont été réclamées pour statuer sur sa demande de remise d'impôt;
-
-c
-
-est surendettée et que la remise d'impôt profiterait avant tout à ses autres créanciers et
-créancières à moins que ceux-ci abandonnent leurs créances dans une mesure équivalente;
-
-d
-
-s'est mise intentionnellement ou par grave négligence dans l'impossibilité de s'acquitter de ses
-obligations de paiement à l'égard du canton ou de la commune;
-
-e
-
-est décédée et que ses héritiers n'ont pas de motifs de remise d'impôt.
-
+... [Abrogé le 2. 6. 2010]
 5. Remise d'impôt dans les procédures de liquidation et d'exécution forcée
 Art. 46
-Remise d'impôt en procédure de poursuite
-1 Une demande de remise d'impôt n'est recevable que si les créances fiscales faisant l'objet de poursuite
-
-ne sont pas contestées et que l'éventuelle opposition est retirée.
-2 Nulle demande de remise n'est recevable après engagement de la continuation de la poursuite.
-
+... [Abrogé le 2. 6. 2010]
 Art. 47
 Concordat, liquidation et faillite
-1 Toute demande de remise d'impôt émanant d'une personne contribuable se trouvant en procédure de
-
-concordat, de liquidation ou de faillite est irrecevable.
+1 ... [Abrogé le 2. 6. 2010]
 2 Un sursis au paiement des créances fiscales peut être prévu pour permettre un assainissement dans le
 
 cadre d'une procédure de faillite. Sa durée est limitée (art. 293 ss LP [RS 281.1]).
 3 Si la personne contribuable obtient un concordat judiciaire, la part non couverte du montant d'impôt est
 
 considérée comme remise.
-
 Art. 48
 Concordat extrajudiciaire
 1 L'adhésion à un concordat extrajudiciaire n'est possible qu'en cas d'adhésion de la majorité des autres
@@ -556,6 +490,7 @@ qu'elle lui en fournisse les motifs par écrit.
 Art. 51 [Teneur du 20. 2. 2008]
 Réexamen de la demande de remise [Teneur du 20. 2. 2008]
 Toute modification a posteriori de la taxation fondant la remise d’impôt engendre un nouvel examen de la
+
 demande de remise.
 7. Eliminations de créances irrécouvrables
 Art. 52
@@ -615,10 +550,14 @@ b
 les frais de poursuite qui ne peuvent pas être répercutés.
 
 8. Créances non fiscales
-Art. 53
-Les dispositions ci-avant s'appliquent par analogie à la hauteur du taux d'intérêt, aux facilités de paiement,
-à la remise et aux éliminations concernant des créances du canton et de ses établissements transmises
+Art. 53 [Teneur du 2. 6. 2010]
+1 Les dispositions ci-avant s'appliquent par analogie à la hauteur du taux d'intérêt, aux facilités de
+
+paiement et aux éliminations concernant des créances du canton et de ses établissements transmises
 pour perception aux offices d'encaissement.
+2 Les articles 240 et 240a à 240c LI [RSB 661.11] ainsi que les dispositions ci-avant s'appliquent par
+
+analogie à la remise. Les normes particulières de la législation spéciale sont réservées.
 9. Indemnité
 Art. 54
 1 En cas d'exécution mutuelle de tâches de perception entre canton et communes, les charges sont
@@ -636,120 +575,135 @@ Les actes législatifs suivants sont abrogés:
 661.741.1).
 Art. 56
 Entrée en vigueur
+
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 Berne, le 18 octobre 2000
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
-Annexe [Teneur du 2. 12. 2009]
-Le taux de l’intérêt moratoire et de l’intérêt rémunératoire applicable au cours de l’année fiscale 2010 est
-indiqué dans le tableau ci-dessous [Ce tableau indique pour mémoire les taux d’intérêt, toujours valables, des
-années fiscales antérieures, de 1997 à 2009]:
+Annexe [Teneur du 8. 12. 2010]
+(art. 12, al. 1)
+Les taux de l'intérêt moratoire, de l'intérêt rémunératoire et de l'intérêt que portent les paiements anticipés
+des années fiscales 1997 à 2011 sont indiqués dans le tableau ci-dessous:
 Année fiscale
 
-Taux de l’intérêt
-Année fiscale
-moratoire et de l’intérêt
-rémunératoire
+Intérêt moratoire et intérêt
+rémunératoire (en pour cent)
 
-Taux de l’intérêt
-moratoire et de l’intérêt
-rémunératoire
+Intérêt que portent les
+paiements anticipés (en pour
+cent)
 
-2010
+2011
 
-3,25
+3,00
 
-3,50
+1,00
 
-2003 [Ordonnance du
-27.11.2002 sur les intérêts
-moratoires et les intérêts
-rémunératoires en matière
-d’impôts directs, valable
-pour l’année fiscale 2003]
+2010 [Modification du 02.12.2009 3,25
 
-2009 [Modification du
-17.12.2008 de l’annexe
-de l’ordonnance sur la
+–
+
+de l'annexe de l'ordonnance sur la
 perception]
 
-3,50
+2009 [Modification du 17.12.2008 3,50
 
-2002 [ACE du
-19.12.2001 pour l’année
-fiscale 2002]
+–
 
-3,75
-
-2008 [Modification du
-
-4,00
-
-12.12.2007 de l’annexe
-de l’ordonnance sur la
+de l'annexe de l'ordonnance sur la
 perception]
 
-2007 [Modification du
+2008 [Modification du 12.12.2007 4,00
 
-4,25
+–
 
-20.12.2000 pour l’année
-fiscale 2001]
+de l'annexe de l'ordonnance sur la
+perception]
 
-3,50
+2007 [Modification du 29.11.2006 3,50
 
-29.11.2006 de l’annexe
-de l’ordonnance sur la
+–
+
+de l'annexe de l'ordonnance sur la
 perception]
 
 2006
 
-2001 [ACE du
-
-2000 [ACE du
-
-4,00
-
-14.12.1999 pour l’année
-fiscale 2000]
-
 3,25
 
-1999 [ACE du
-
-4,00
-
-20.12.1998 pour l’année
-fiscale 1999]
+–
 
 2005
 
 3,25
 
-1998 [ACE du
+–
+
+2004 [Modification du 29 octobre
+
+3,25
+
+–
+
+2003 [Ordonnance du 27.11.2002 3,50
+
+–
+
+2003 de l'ordonnance sur la
+perception]
+sur les intérêts moratoires et les
+intérêts rémunératoires en matière
+d'impôts directs (RSB 661.738.2),
+valable pour l'année fiscale 2003]
+
+2002 [ACE du 19.12.2001 pour
+
+3,75
+
+–
+
+4,25
+
+–
 
 4,00
 
-22.10.1997 pour l’année
-fiscale 1998]
+–
 
-2004 [Modification du 29 3,25
+4,00
 
-1997 [ACE du
+–
 
-octobre 2003 de
-l’ordonnance sur la
-perception]
+4,00
 
-13.11.1996 pour l’année
-fiscale 1997]
+–
 
 4,50
+
+–
+
+l'année fiscale 2002]
+
+2001 [ACE du 20.12.2000 pour
+l'année fiscale 2001]
+
+2000 [ACE du 14.12.1999 pour
+l'année fiscale 2000]
+
+1999 [ACE du 20.12.1998 pour
+l'année fiscale 1999]
+
+1998 [ACE du 22.10.1997 pour
+l'année fiscale 1998]
+
+1997 [ACE du 13.11.1996 pour
+l'année fiscale 1997]
 
 Appendice
 18.10.2000 O
 ROB 00–101; en vigueur dès le 1. 1. 2001
+
 Modifications
 29.10.2003 O
 ROB 03–107; en vigueur dès le 1. 1. 2004
@@ -764,9 +718,13 @@ ROB 08–5; en vigueur dès le 1. 1. 2008
 20.2.2008 O
 ROB 08–30; en vigueur dès le 1. 1. 2008
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
 17.12.2008 O
 ROB 09–4; en vigueur dès le 1. 1. 2009
 2.12.2009 O
 ROB 10–2; en vigueur dès le 1. 1. 2010
+2.6.2010 O
+ROB 10–49; en vigueur dès le 1. 1. 2011
+8.12.2010 O
+ROB 11–2; en vigueur dès le 1. 1. 2011
