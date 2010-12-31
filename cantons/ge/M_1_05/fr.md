@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05"
 title: "Loi sur les améliorations foncières"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/176233/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31495"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Art. 6 Initiatives
 Les initiatives d’entreprises collectives d’améliorations foncières peuvent émaner de particuliers, des autorités communales, de groupements intercommunaux ou de l’Etat.
 Art. 7 Autorité de surveillance
 1 Les entreprises d’améliorations foncières sont soumises au contrôle du département désigné par le Conseil d’Etat (ci-après : département) en qualité d’autorité de surveillance.
-2 Les contestations entre l’entreprise et le département peuvent faire l’objet d’un recours au Tribunal administratif.
+2 Les contestations entre l’entreprise et le département peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (8).
 Art. 8 Responsabilité de l’Etat
 La responsabilité de l’Etat n’est engagée par l’activité des entreprises d’améliorations foncières que dans la mesure où celle-ci implique un acte de puissance publique.
 Art. 9 Début des travaux
@@ -94,8 +94,8 @@ d’améliorations foncières durant 20 ans à partir du dernier versement.
 3 Cette charge foncière est dispensée d’inscription au registre foncier et prime les autres charges.
 
 Chapitre III Etudes préliminaires
-
 Art. 20 Définition du besoin
+
 Les propriétaires ou les communes qui désirent effectuer des travaux collectifs d’améliorations foncières doivent s’entendre sur le type d’améliorations qu’ils désirent faire exécuter.
 Art. 21 Demande d’étude préliminaire
 1 Lorsque les propriétaires ou les communes ont défini les travaux collectifs d’améliorations foncières qui doivent être exécutés sur leurs terres, ils peuvent s’adresser collectivement au
@@ -178,7 +178,6 @@ b) que les terres améliorées doivent être exploitées et les ouvrages entrete
 c) que les immeubles sont soumis aux restrictions du droit de propriété prévues aux articles 18, 19, 52 et 89.
 Art. 36 Obligations des notaires
 Les actes de transfert de propriété d’immeubles situés dans le périmètre doivent mentionner une reprise par l’acquéreur des dettes existantes, ainsi que les engagements pris envers le
-
 syndicat par l’ancien propriétaire.
 
 Section 2 Constitution obligatoire
@@ -257,8 +256,8 @@ Art. 50 Périmètre
 3 L’avis précise que les statuts dudit syndicat et le plan du périmètre proposé sont déposés dans les communes concernées pendant 30 jours dès la date de la publication de l’avis.
 4 Un avis identique est adressé sous pli recommandé à tous les propriétaires inclus dans le périmètre. Il précise que dans le même délai les réclamations écrites peuvent être déposées
 à la mairie.
-
 Art. 51 Exclusion du périmètre
+
 Les terrains bâtis dont les constructions sont groupées notamment sous forme de bourgs, peuvent être exclus du périmètre à moins que cette exclusion nuise aux intérêts du syndicat.
 Art. 52 Restriction du droit de disposer
 1 Dès que le périmètre est approuvé par le Conseil d’Etat, et jusqu’au transfert de propriété et des autres droits, il est interdit, dans ce périmètre, de bâtir, de transformer, de démolir et
@@ -339,8 +338,8 @@ Art. 68 Transfert de propriété
 1 Lorsque toutes les voies de droit ont été épuisées, le Conseil d’Etat peut arrêter le transfert de propriété.
 2 Dès le transfert de propriété et jusqu’à l’inscription des droits au registre foncier, le cadastre transitoire fait foi.
 Art. 69 Réception des travaux
-
 Lorsque les travaux sont terminés, le comité fait procéder à leur réception, en présence de l’entrepreneur, du technicien du syndicat et des représentants du département et de la
+
 commune.
 Art. 70 Transfert de la propriété des ouvrages collectifs
 1 Dès la réception des travaux, les ouvrages collectifs sont transférés de la propriété privée du syndicat au domaine public de la commune concernée.
@@ -362,10 +361,11 @@ mutation.
 3 Les droits personnels sont transférés sur les nouvelles parcelles en appliquant par analogie les dispositions relatives aux gages immobiliers.
 4 En règle générale, les servitudes maintenues passent en conservant leur rang sur les nouveaux immeubles. Les servitudes modifiées et nouvelles sont inscrites à un rang préférable
 aux gages immobiliers et aux droits personnels annotés.
-5 Les formalités de l’inscription sont régies conformément aux dispositions de la loi d’application du code civil et du code des obligations, du 7 mai 1981, lorsque cette inscription
-coïncide avec l’introduction du registre foncier fédéral et, par analogie, lorsque celui-ci existe déjà.
+5 Les formalités de l’inscription sont régies conformément aux dispositions de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010,
+lorsque cette inscription coïncide avec l’introduction du registre foncier fédéral et, par analogie, lorsque celui-ci existe déjà.(7)
 Art. 74 Mise à l’enquête
-1 L’immatriculation du nouvel état est mise à l’enquête publique au registre foncier, conformément aux dispositions de la loi d’application du code civil et du code des obligations.
+1 L’immatriculation du nouvel état est mise à l’enquête publique au registre foncier, conformément aux dispositions de la loi d’application du code civil suisse et autres lois fédérales en
+matière civile, du 28 novembre 2010(8).
 2 Le registre foncier adresse un avis recommandé à tous les propriétaires et titulaires de droits intéressés, en indiquant les voies de droit et le délai de réclamation.
 Art. 75 Modification de l’ordre des enquêtes publiques
 L’ordre des objets mis à l’enquête publique peut être modifié ou scindé, lorsque les intérêts du syndicat l’exigent.
@@ -394,9 +394,9 @@ Art. 81 Notification individuelle
 1 Le comité notifie par lettre recommandée à chaque propriétaire un extrait du document qui répartit définitivement les frais en lui indiquant le montant de sa contribution.
 2 Cette contribution est payable dans un délai de 3 mois.
 3 Une réclamation, portant sur son décompte individuel, peut être adressée dans les 30 jours par le propriétaire à la commission de classification.
-Art. 82 Hypothèque légale
+Art. 82(7) Hypothèque légale
 Le paiement des frais d’exécution et de toutes les sommes dues par les propriétaires ressortant du tableau comparatif est garanti par une hypothèque légale privilégiée, conformément à
-la loi d’application du code civil et du code des obligations.
+la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
 
 § 8 Procédure de dissolution
 Art. 83 Dissolution
@@ -419,8 +419,8 @@ Financement
 
 Section 3 Chemins, assainissement et autres travaux
 Art. 87 Application par analogie
-Les dispositions relatives au remaniement parcellaire agricole s’appliquent par analogie à tous les autres travaux d’améliorations foncières tels que l’amélioration de réseaux de
 
+Les dispositions relatives au remaniement parcellaire agricole s’appliquent par analogie à tous les autres travaux d’améliorations foncières tels que l’amélioration de réseaux de
 chemins agricoles, des travaux d’assainissement ou de constructions agricoles.
 
 Section 4 Entretien des ouvrages d’améliorations foncières
@@ -482,6 +482,8 @@ Entrée en vigueur
 18.09.2008
 19.09.2008
 11.11.2008
+28.11.2010
+01.01.2011
 
 12.02.1994
 15.11.1999
@@ -489,6 +491,8 @@ Entrée en vigueur
 01.01.2009
 25.11.2008
 11.11.2008
+01.01.2011
+01.01.2011
 
 a. approuvée par le Conseil fédéral
 le 15.12.1987
@@ -499,3 +503,5 @@ Modifications :
 4. a. : 92, 97, 98, 99, 100
 5. n. : 12/3
 6. n.t. : rectification selon 7C/1, B 2 05 (10)
+7. n.t. : 73/5, 82
+8. n.t. : rectification selon 7C/1, B 2 05 (7/2, 74/1)
