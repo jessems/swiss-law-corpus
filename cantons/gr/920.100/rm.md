@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.100"
 title: "Kantonales Waldgesetz"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40081/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40085/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7781"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ al. 1
 tar l’art. 2 al. 1
 3) abolì
 
-1-1-2008
+1-1-2011
 
 1
 
@@ -134,7 +134,7 @@ al. 1
 
 2
 
-1-1-2008
+1-1-2011
 
 Lescha chantunala davart il guaud (LCG)
 
@@ -199,7 +199,7 @@ al. 1
 CUL 2006, FUC 3330; entrà en vigur il 1. da schaner 2007
 6) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
 7) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-1-1-2008
+1-1-2011
 
 3
 
@@ -276,7 +276,7 @@ tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 
 4
 
-1-1-2008
+1-1-2011
 
 Lescha chantunala davart il guaud (LCG)
 
@@ -337,7 +337,7 @@ al. 1
 5) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
 realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 1630, entrà en vigur il 1. da schaner 2008
-1-1-2008
+1-1-2011
 
 5
 
@@ -417,7 +417,7 @@ realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 
 6
 
-1-1-2008
+1-1-2011
 
 Lescha chantunala davart il guaud (LCG)
 
@@ -481,7 +481,7 @@ al. 1
 2) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
 
 al. 1
-1-1-2008
+1-1-2011
 
 7
 
@@ -558,7 +558,7 @@ realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 
 8
 
-1-1-2008
+1-1-2011
 
 Lescha chantunala davart il guaud (LCG)
 
@@ -620,7 +620,7 @@ realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 2) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
 realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 1630; entrà en vigur il 1. da schaner 2008
-1-1-2008
+1-1-2011
 
 9
 
@@ -687,7 +687,7 @@ CUL 2006, FUC 3330; entrà en vigur il 1. da schaner 2007
 
 10
 
-1-1-2008
+1-1-2011
 
 Lescha chantunala davart il guaud (LCG)
 
@@ -754,7 +754,7 @@ guaud, sche questa è en l'interess public.
 Il chantun promova la scolaziun ed exercizis per cumbatter incendis da
 guaud.
 
-1-1-2008
+1-1-2011
 
 11
 
@@ -825,7 +825,7 @@ realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 
 12
 
-1-1-2008
+1-1-2011
 
 Lescha chantunala davart il guaud (LCG)
 
@@ -855,6 +855,16 @@ forestala
 dal chantun.
 2
 Ils custs per far ils plans da manaschi forestal van a quint dals proprietaris da guaud.
+Art.
+
+43 – 45 5)
+
+Art. 46
+... )
+
+1
+
+Credits
 
 1) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
 
@@ -869,36 +879,21 @@ realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 4) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
 realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 1630; entrà en vigur il 1. da schaner 2008
-1-1-2008
+5) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
+al. 1
+6) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
+1-1-2011
 
 13
 
 920.100
 
-Credits
-
 Lescha chantunala davart il guaud (LCG)
-
-Art.
-
-43 1)
-
-Art.
-
-44 2)
-
-Art.
-
-45 3)
-
-Art. 46
-1
-... )
-2 5)
+2 1)
 Ils credits d'investiziun vegnan liberads dal chantun ch'è responsabel
 per la garanzia da la restituziun.
 3
-... 6)
+... 2)
 
 VI.
 Surpassaments
@@ -906,8 +901,7 @@ Surpassaments
 Persecuziun
 penala:
 autoritad
-cumpetenta,
-denunzia penala
+cumpetenta
 
 Disposiziuns penalas
 
@@ -921,48 +915,50 @@ federal.
 Sche l'autur dal delict agescha per negligientscha munta la multa fin
 5 000 francs.
 3
-Surpassaments da las prescripziuns da l'artitgel 20 da questa lescha
-vegnan chastiads da las vischnancas cun ina multa fin a 5 000 francs.
-4 7)
-Las vischnancas pon chastiar la finala cuntravenziuns encunter il dretg
+... 3)
+4 4)
+En cas levs poi vegnir desistì d'in chasti.
+5 5)
+Las vischnancas pon chastiar cuntravenziuns cunter il dretg communal
 communal sco surpassaments, sche quellas n'èn betg gia chastiablas tenor
 dretg federal u chantunal.
-Art. 48
-1
-Delicts tenor l'artitgel 42 LG 8) vegnan giuditgads dal derschader penal.
+Art. 48 6)
+Surpassaments da las prescripziuns da l'artitgel 20 da questa lescha
+vegnan giuditgads da las vischnancas, uschenavant che la procedura federala da multas disciplinaras vegn applitgada.
 2
-Surpassaments tenor l'artitgel 43 LG e surpassaments dal dretg forestal
-chantunal vegnan giuditgads dal departament.
+La persecuziun ed il giudicament da las ulteriuras cuntravenziuns cunter
+il dretg forestal èn chaussa da las autoritads penalas ordinarias.
+1
 
-1) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-2) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-3) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-4) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-5) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
+1) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
 
 al. 1
-6) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-7) integraziun tenor conclus dal pievel dals 26 da november 2000; vesair A tar
+2) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
+3) versiun tenor la cifra 30 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en
 
-l’art. 2 al. 1
-8) CS 921.0
+vigur il 1. da schaner 2011
+4) versiun tenor la cifra 30 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en
+
+vigur il 1. da schaner 2011
+5) integrà tenor la cifra 30 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en
+
+vigur il 1. da schaner 2011
+6) versiun tenor la cifra 30 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en
+
+vigur il 1. da schaner 2011
 
 14
 
-1-1-2008
+1-1-2011
 
 Lescha chantunala davart il guaud (LCG)
 
+Art.
+
 920.100
 
-3 1)
-Delicts ston vegnir denunziads a la procura publica, surpassaments a
-l'uffizi forestal regiunal u a l'uffizi cumpetent. Ils uffizis cirquitals e la
-polizia chantunala èn però obligads d'acceptar tut las denunzias penalas.
+49 1)
 
-Art. 49
-La procedura sa drizza tenor las disposiziuns da la procedura penala 2) Procedura
-davart la procedura penala davant autoritads administrativas.
 Art. 50
 Sch'in obligà n'ademplescha betg la mesira ordinada en il senn da questa Execuziun
 lescha entaifer il termin fixà, succeda l'execuziun d'uffizi tras il servetsch d'uffizi
@@ -978,7 +974,7 @@ PROCEDURA
 
 Art.
 
-51 3)
+51 2)
 
 Art. 52
 1
@@ -993,23 +989,31 @@ dal departament.
 Sche l'object da l'expropriaziun s'extenda sin il territori da plirs chantuns,
 è applitgabel il dretg d'expropriaziun da la confederaziun.
 
-1) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
+2.
 
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-2) DG 350.000
-3) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
+EXECUZIUN
+
+Art. 53 3)
+Il cussegl grond regla ils detagls en in'ordinaziun. En spezial relascha el Cumpetenzas
+las disposiziuns davart la protecziun dal guaud, davart la protecziun cunter
+eveniments da la natira, davart la tgira e l'utilisaziun dal guaud, davart la
+finanziaziun da las mesiras da promoziun e fixescha il chasti per cuntravenziuns cunter la legislaziun dal guaud en cas da bagatella.
+
+1) abolì tenor la cifra 30 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en vigur
+
+il 1. da schaner 2011
+2) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
+
 CUL 2006, FUC 3331; entrà en vigur il 1. da schaner 2007
-1-1-2008
+3) versiun tenor CCG dals 18 d'avrigl 2007; PCG 2006/2007, 981; M pertutgant la
+
+realisaziun da la NGF-GR dals 9 da schaner 2007, 1937; CUL 2007, FUC 2007,
+1630; entrà en vigur il 1. da schaner 2008
+1-1-2011
 
 15
 
 920.100
-
-Lescha chantunala davart il guaud (LCG)
-
-2.
-Cumpetenzas
 
 Cumpetenza da
 las vischnancas
@@ -1017,16 +1021,10 @@ las vischnancas
 Organisaziun
 forestala
 
-EXECUZIUN
+Lescha chantunala davart il guaud (LCG)
 
-Art. 53 1)
-Il cussegl grond regla ils detagls en in'ordinaziun. El relascha en spezial
-disposiziuns davart la protecziun dal guaud, davart la protecziun cunter
-eveniments da la natira, davart la tgira e davart l'utilisaziun dal guaud,
-davart la finanziaziun da mesiras da promoziun sco er davart la pronunzia
-da chastis tar cuntravenziuns da bagatella cunter la legislaziun forestala.
 Art. 54
-1 2)
+1 1)
 Las vischnancas pon relaschar en accordanza cun il dretg surordinà in
 urden da guaud communal. Quel basegna l'approvaziun da l'uffizi
 cumpetent.
@@ -1034,14 +1032,14 @@ cumpetent.
 Sch'ina vischnanca na relascha betg in urden da guaud, vala l'urden da
 guaud normativ dal chantun.
 Art. 55
-3)Ils organs dal servetsch forestal èn l'uffizi cumpetent sco er ils uffizis
+2)Ils organs dal servetsch forestal èn l'uffizi cumpetent sco er ils uffizis
 regiunals forestals ed ils uffizis forestals da revier.
 2
 Entaifer ils cirquits forestals èn las surfatschas da guaud divididas en
 reviers forestals.
-3 4)
+3 3)
 Il schef da l'uffizi cumpetent maina e surveglia il servetsch forestal.
-4 5)
+4 4)
 Sco manaders d'in uffizi forestal regiunal pon vegnir elegids mo
 inschigners forestals ch'èn en possess dal certificat federal d'elegibladad
 per in uffizi forestal superiur.
@@ -1050,12 +1048,22 @@ Sco manaders d'in revier forestal pon vegnir emploiads mo selviculturs
 diplomads.
 1
 
+VIII. Disposiziuns finalas
+Aboliziun dal
+dretg vertent
+
+Art. 56
+Disposiziuns che cuntrafan a questa lescha èn abolidas, spezialmain:
+1. la lescha forestala dal chantun Grischun dals 6 d'october 1963; 5)
+2. l'artitgel 3 litera a cifra 7 da la lescha per promover l'economia
+publica en il chantun Grischun dals 23 da settember 1990. 6)
+
 1) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
 
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
+realisaziun da la NGF-GR dals 9 da schaner 200, 1937, CUL 2007, FUC 2007,
 1630; entrà en vigur il 1. da schaner 2008
 2) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 200, 1937, CUL 2007, FUC 2007,
+realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 1630; entrà en vigur il 1. da schaner 2008
 3) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
 realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
@@ -1063,28 +1071,19 @@ realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 4) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
 realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 1630; entrà en vigur il 1. da schaner 2008
-5) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
+5) CUL 1964, 410
+6) DG 932.100
 
 16
 
-1-1-2008
+1-1-2011
 
 Lescha chantunala davart il guaud (LCG)
 
 920.100
 
-VIII. Disposiziuns finalas
-Art. 56
-Aboliziun dal
-Disposiziuns che cuntrafan a questa lescha èn abolidas, spezialmain:
-dretg vertent
-1)
-1. la lescha forestala dal chantun Grischun dals 6 d'october 1963;
-2. l'artitgel 3 litera a cifra 7 da la lescha per promover l'economia
-publica en il chantun Grischun dals 23 da settember 1990. 2)
 Art. 57
+1
 Per las proceduras pendentas il mument da l'entrada en vigur da questa Disposiziuns
 lescha vala il nov dretg. L'autoritad cumpetenta tenor il dretg vegl transitorias
 liquidescha la procedura pendenta.
@@ -1104,17 +1103,13 @@ decretar la substituziun.
 5
 Ils urdens da guaud existents da las vischnancas ston vegnir adattads al
 nov dretg entaifer tschintg onns.
-1
-
 Art. 58
-La regenza metta en vigur 3) questa lescha suenter l’acceptaziun tras il Entrada en vigur
-pievel e l'approvaziun tras la confederaziun 4).
+La regenza metta en vigur 1) questa lescha suenter l’acceptaziun tras il Entrada en vigur
+pievel e l'approvaziun tras la confederaziun 2).
 
-1) CUL 1964, 410
-2) DG 932.100
-3) messa en vigur cun CR dals 26 da settember 1995 per il 1. da schaner 1996
-4) approvada cun la decisiun dal DFI dals 17 da mars 1995
+1) messa en vigur cun CR dals 26 da settember 1995 per il 1. da schaner 1996
+2) approvada cun la decisiun dal DFI dals 17 da mars 1995
 
-1-1-2008
+1-1-2011
 
 17

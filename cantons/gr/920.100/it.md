@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.100"
 title: "Kantonales Waldgesetz"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40081/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40085/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7781"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ PGC 1999/2000, 939
 5) Numero del capoverso giusta decreto popolare del 26 nov. 2000; vedi nota
 
 all'art. 2 cpv. 1
-1.1.2008
+1.1.2011
 
 1
 
@@ -132,7 +132,7 @@ all'art. 2 cpv. 1
 
 2
 
-1.1.2008
+1.1.2011
 
 Legge forestale
 
@@ -196,7 +196,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 AGS 2006, FUC 3421; entrata in vigore il 1° gen. 2007
 6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
 7) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
-1.1.2008
+1.1.2011
 
 3
 
@@ -261,7 +261,7 @@ AGS 2006, FUC 3421; entrata in vigore il 1° gen. 2007
 
 4
 
-1.1.2008
+1.1.2011
 
 Legge forestale
 
@@ -325,7 +325,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
 4) Testo
 
-1.1.2008
+1.1.2011
 
 5
 
@@ -396,7 +396,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 
 6
 
-1.1.2008
+1.1.2011
 
 Legge forestale
 
@@ -458,7 +458,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 1657; entrato in vigore il 1° gen. 2008
 2) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
 3) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
-1.1.2008
+1.1.2011
 
 7
 
@@ -525,7 +525,7 @@ in un piano aziendale forestale.
 
 8
 
-1.1.2008
+1.1.2011
 
 Legge forestale
 
@@ -582,7 +582,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 3) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
 all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 1657; entrato in vigore il 1° gen. 2008
-1.1.2008
+1.1.2011
 
 9
 
@@ -653,7 +653,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 
 10
 
-1.1.2008
+1.1.2011
 
 Legge forestale
 
@@ -705,7 +705,7 @@ successivamente.
 2) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
 AGS 2006, FUC 3422; entrata in vigore il 1° gen. 2007
-1.1.2008
+1.1.2011
 
 11
 
@@ -785,7 +785,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 
 12
 
-1.1.2008
+1.1.2011
 
 Legge forestale
 
@@ -832,7 +832,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 4) Introduzione giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
 all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 1658; entrata in vigore il 1° gen. 2008
-1.1.2008
+1.1.2011
 
 13
 
@@ -840,8 +840,6 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 
 Pianificazione
 forestale
-
-Crediti
 
 Legge forestale
 
@@ -854,27 +852,21 @@ I costi per l'allestimento dei piani aziendali forestali sono a carico dei
 proprietari di boschi.
 Art.
 
-43 2)
-
-Art.
-
-44 3)
-
-Art.
-
-45 4)
+Crediti
 
 Art. 46
 1
-... 5)
-2 6)
+... 3)
+2 4)
 I crediti d'investimento vengono svincolati dal Cantone, il quale è
 responsabile per la garanzia del rimborso.
 3
-... 7)
+... 5)
 
 VI.
 Contravvenzioni
+
+43 – 45 2)
 
 Disposizioni penali
 
@@ -885,46 +877,50 @@ punita dal diritto federale.
 2
 Se l'autore agisce per negligenza la multa ammonta fino a 5 000 franchi.
 3
-Le contravvenzioni alle prescrizioni dell'articolo 20 della presente legge
-vengono punite dai comuni con multa fino a 5 000 franchi.
-4 8)
-I comuni possono quindi punire infrazioni al diritto comunale alla strestregua di contravvenzioni, per quanto non sia già prevista una relativa
-pena nel diritto federale o cantonale.
+... 6)
+4 7)
+Nei casi di lieve entità si può prescindere da ogni pena.
+5 8)
+I comuni possono punire infrazioni al diritto comunale alla stregua di
+contravvenzioni, per quanto non sia già prevista una relativa pena nel
+diritto federale o cantonale.
+
 1) Introduzione giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
 
 all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 1658; entrata in vigore il 1° gen. 2008
 2) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
-3) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-4) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
+3) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
+4) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
 5) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
-6) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
-7) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
-8) Introduzione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2 cpv. 1
+6) Abrogazione giusta numero 30 dell'appendice LACPP, FUC 2010, 2474; entrata
+in vigore il 1° gennaio 2011
+7) Testo giusta numero 30 dell'appendice LACPP, FUC 2010, 2474; entrato in
+vigore il 1° gennaio 2011
+8) Introduzione giusta numero 30 dell'appendice LACPP, FUC 2010, 2474; entrata
+in vigore il 1° gennaio 2011
 
 14
 
-1.1.2008
+1.1.2011
 
 Legge forestale
 
 920.100
 
-Art. 48
+Art. 48 1)
 1
-Azione penale:
-I reati giusta l'articolo 42 LFo 1) vengono giudicati dal giudice penale.
-autorità
+Contravvenzioni alle prescrizioni dell'articolo 20 della presente legge Azione penale:
+sono giudicate dai comuni, per quanto trovi applicazione la procedura di autorità
+competente
+multa disciplinare secondo il diritto federale.
 2
-Le contravvenzioni giusta l'articolo 43 LFo e le contravvenzioni al competente,
-denuncia
-diritto forestale cantonale vengono giudicate dal Dipartimento.
-3 2)
-I reati devono essere denunciati alla Procura pubblica, le contravvenzioni all'Ufficio forestale regionale o all'Ufficio competente. Gli uffici di
-circolo e la Polizia cantonale sono tuttavia tenuti ad accogliere tutte le denunce penali.
-Art. 49
-La procedura si conforma alle disposizioni della legge sulla giustizia pe- Procedura
-nale 3) la procedura penale dinanzi alle autorità amministrative.
+Il perseguimento penale e il giudizio delle altre infrazioni di diritto
+forestale competono alle autorità penali ordinarie.
+Art.
+
+49 2)
+
 Art. 50
 Se chi vi è tenuto non ottempera a un provvedimento disposto ai sensi del- Esecuzione
 la presente legge entro il termine stabilito, ne consegue l'esecuzione d'uffi- d'ufficio
@@ -940,7 +936,7 @@ PROCEDURA
 
 Art.
 
-51 4)
+51 3)
 
 Art. 52
 Se i provvedimenti intesi alla conservazione del bosco o alla costruzione Espropriazione
@@ -954,16 +950,16 @@ Se l'oggetto dell'espropriazione si estende sul territorio di più Cantoni, è
 applicabile il diritto di espropriazione della Confederazione.
 1
 
-1) RS 921.0
-2) Testo
+1) Testo giusta numero 30 dell'appendice LACPP, FUC 2010, 2474; entrato in
 
-giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
-1657; entrato in vigore il 1° gen. 2008
-3) CSC 350.000
-4) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+vigore il 1° gennaio 2011
+2) Abrogazione giusta numero 30 dell'appendice LACPP, FUC 2010, 2474; entrata
+
+in vigore il 1° gennaio 2011
+3) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+
 AGS 2006, FUC 3422; entrata in vigore il 1° gen. 2007
-1.1.2008
+1.1.2011
 
 15
 
@@ -1031,7 +1027,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 
 16
 
-1.1.2008
+1.1.2011
 
 Legge forestale
 
@@ -1072,6 +1068,6 @@ l'approvazione da parte della Confederazione, 3) viene dichiarata in vigore 4) d
 3) Con decisione del 17 mar. 1995 del DFI
 4) Dichiarata in vigore con DG del 26 set. 1995 per il 1o gen. 1996
 
-1.1.2008
+1.1.2011
 
 17
