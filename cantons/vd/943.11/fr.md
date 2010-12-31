@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "943.11"
 title: "LOI sur les procédés de réclame"
 lang: "fr"
-version: "2007-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/96945990-dc7f-448c-a431-6bf15bcb571b/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5244b20f-657e-4e7d-a517-cc72bcc2741a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32163"
 format: "portal-html"
 ---
@@ -248,7 +248,7 @@ décrète
 
 <sup>1</sup> Les contraventions se poursuivent conformément à la loi sur les contraventions[^19] .
 
-<sup>2</sup> Pour la partie du territoire communal ou la municipalité est compétente pour l'application de la présente loi, le règlement communal peut prévoir que les contraventions se poursuivront selon les dispositions de la loi sur les sentences municipales.
+<sup>2</sup> Dans les limites de leurs compétences, les communes répriment les infractions à la présente loi conformément à la loi sur les contraventions.
 
 <sup>3</sup> La poursuite des infractions tombant sous le coup d'autres lois pénales demeure réservée.
 
