@@ -3,168 +3,130 @@ jurisdiction: "AG"
 number: "764.111"
 title: "Wassernutzungsverordnung"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/5100/de"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.111/versions/3804/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1383"
-format: "pdf"
+format: "lexwork"
 ---
 
 764.111
 
-Wassernutzungsverordnung (WnV)
-Vom 23. April 2008 (Stand 1. September 2008)
+Wassernutzungsverordnung
+
+(WnV)
+
+Vom 23.04.2008 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 27 Abs. 1 des Organisationsgesetzes (Gesetz über die Organisation
-des Regierungsrates und der kantonalen Verwaltung) vom 26. März 1985 1) und
-§§ 6 Abs. 2, 8 Abs. 3 und 37 Abs. 1 des Wassernutzungsgesetzes (WnG) vom
-11. März 2008 2),
+
+gestützt auf § 27 Abs. 1 des Organisationsgesetzes (Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung) vom 26. März 1985[^1] und §§ 6 Abs. 2, 8 Abs. 3 und 37 Abs. 1 des Wassernutzungsgesetzes (WnG) vom 11. März 2008[^2],
+
 beschliesst:
-§ 1
-Zuständigkeit
-Das Departement Bau, Verkehr und Umwelt (BVU) ist das für den Vollzug des
-WnG zuständige Departement.
 
-1
+###### § 1 Zuständigkeit
 
-§ 2
-Wasserwirtschaftliches Informationssystem
-Das BVU führt ein wasserwirtschaftliches Informationssystem. Dieses beinhaltet
-a)
-das Gewässersystem,
-b)
-die hydrometrischen Stationen mit ihren Pegeln und Abflussdaten,
-c)
-die wasserrechtlichen Konzessionen und Bewilligungen,
-d)
-die Daten der Wasserkraftwerke, deren Leistung und Energieproduktion,
-e)
-die Rest- und Dotierwassermengen der Ausleitkraftwerke,
-f)
-die Probeentnahmestellen für die Wasserqualität mit den entsprechenden
-physikalischen, chemischen und biologischen Daten,
-g)
-Grundwasserdaten,
-h)
-Grundwasserentnahmen für den Eigengebrauch gemäss § 3,
-i)
-andere zweckdienliche Daten und Informationen.
+<sup>1</sup> Das Departement Bau, Verkehr und Umwelt (BVU) ist das für den Vollzug des WnG zuständige Departement.
 
-1
+###### § 2 Wasserwirtschaftliches Informationssystem
 
-1)
-2)
+<sup>1</sup> Das BVU führt ein wasserwirtschaftliches Informationssystem. Dieses beinhaltet
 
-SAR 153.100
-SAR 764.100
+- a) das Gewässersystem,
+- b) die hydrometrischen Stationen mit ihren Pegeln und Abflussdaten,
+- c) die wasserrechtlichen Konzessionen und Bewilligungen,
+- d) die Daten der Wasserkraftwerke, deren Leistung und Energieproduktion,
+- e) die Rest- und Dotierwassermengen der Ausleitkraftwerke,
+- f) die Probeentnahmestellen für die Wasserqualität mit den entsprechenden physikalischen, chemischen und biologischen Daten,
+- g) Grundwasserdaten,
+- h) Grundwasserentnahmen für den Eigengebrauch gemäss § 3,
+- i) andere zweckdienliche Daten und Informationen.
 
-AGS 2008 S. 236
+###### § 3 Ausnahmen von der Bewilligungspflicht
 
-1
+<sup>1</sup> Von der Bewilligungspflicht ausgenommen sind Grundwasserentnahmen für den Eigengebrauch bis 1,5 l/s. Art und Umfang der Grundwasserentnahme sind dem BVU zu melden.
 
-764.111
-§ 3
-Ausnahmen von der Bewilligungspflicht
-1
-Von der Bewilligungspflicht ausgenommen sind Grundwasserentnahmen für den
-Eigengebrauch bis 1,5 l/s. Art und Umfang der Grundwasserentnahme sind dem
-BVU zu melden.
-§ 4
-Dauer der Bewilligungen
-1
-Die maximale Bewilligungsdauer beträgt
-a)
-bei der Grundwassernutzung 20 Jahre,
-b)
-bei der Nutzung des Oberflächenwassers 10 Jahre.
-2
-Die Bewilligungsdauer für die Nutzung der Gewässer durch Bauten und Anlagen
-ist, ausser bei temporären Bauten und Anlagen, in der Regel unbefristet; die
-maximale Bewilligungsdauer für Boots- und Badehäuser beträgt 20 Jahre.
-§ 5
-Neukonzessionierung von Kleinwasserkraftwerken
-Eine Konzession für Kleinwasserkraftwerke wird in der Regel nur erteilt, wenn die
-Nettoleistung mindestens 10 kW beträgt und keine unerwünschten Auswirkungen
-auf das Gewässer als Lebensraum für Fische zu erwarten sind.
-1
+###### § 4 Dauer der Bewilligungen
 
-§ 6
+<sup>1</sup> Die maximale Bewilligungsdauer bei der Grundwassernutzung, der Nutzung des Oberflächengewässers und der Nutzung der Gewässer für Boots- und Badehäuser beträgt 20 Jahre. \*
 
-Nutzungsbeschränkungen bei Wasserentnahmen aus
-Oberflächengewässern
-1
-Wasserentnahmen aus Fliessgewässern mit einer Niederwassermenge
-(Abflussmenge Q347) von weniger als 50 l/s können bewilligt werden,
-a)
-wenn Wasserentnahmen aus dem Trink- oder Brauchwassernetz nicht möglich
-sind,
-b)
-für die Speisung von Weihern,
-c)
-für den museumsmässigen Betrieb von ehemaligen Mühlen und Sägereien.
+- a) \* …
+- b) \* …
 
-§ 7
-Beherrschende Stellung
-Eine beherrschende Stellung im Sinne von § 15 WnG hat inne, wer aufgrund seiner
-finanziellen Beteiligung, seines Stimmrechts oder aus anderen Gründen die
-Verwaltung oder Geschäftsführung entscheidend beeinflussen kann.
-2
-Eine Beherrschung einer juristischen Person wird insbesondere vermutet, wenn die
-Person
-a)
-mehr als einen Drittel des Aktien- oder Stammkapitals besitzt,
-b)
-über mehr als einen Drittel der Stimmen in der General- oder
-Gesellschafterversammlung verfügt,
-c)
-der juristischen Person rückzahlbare Mittel zur Verfügung stellt, die mehr als
-einen Drittel der Aktiven der juristischen Person ausmachen.
-3
-Eine Beherrschung einer Kollektiv- oder Kommanditgesellschaft durch eine
-Person wird vermutet, wenn diese
-a)
-unbeschränkt haftender Gesellschafter ist,
-1
+<sup>2</sup> Die Nutzung der Gewässer durch übrige Bauten und Anlagen ist, ausser bei temporären Bauten und Anlagen, in der Regel unbefristet. \*
 
-2
+###### § 5 Neukonzessionierung von Kleinwasserkraftwerken
 
-764.111
-b)
-c)
+<sup>1</sup> Eine Konzession für Kleinwasserkraftwerke wird in der Regel nur erteilt, wenn die Nettoleistung mindestens 50 kW beträgt und keine unerwünschten Auswirkungen auf das Gewässer als Lebensraum für Fische zu erwarten sind. \*
 
-der Gesellschaft als Kommanditär Mittel zur Verfügung stellt, die einen
-Drittel der Eigenmittel der Gesellschaft übersteigen,
-der Gesellschaft oder unbeschränkt haftenden Gesellschaftern rückzahlbare
-Mittel zur Verfügung stellt, die mehr als einen Drittel der Aktiven der
-Gesellschaft ausmachen.
+###### § 6 Nutzungsbeschränkungen bei Wasserentnahmen aus Oberflächengewässern
 
-§ 8
-Beiträge an die Vernetzung von Kleinwasserkraftwerken
-1
-Bei bestehenden Kleinwasserkraftwerken mit einer Leistung von weniger als
-1'000 kW, deren Restwassermenge den Gewässerschutzbedingungen entspricht,
-werden an den Bau von Umgehungsgewässern bzw. Fischpässen Beiträge bis 50 %
-der Kosten entrichtet. Die Höhe des Beitrags richtet sich nach der ökologischen
-Bedeutung der Vernetzung.
-§ 9
-Publikation, Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie wird, unter
-Vorbehalt des unbenutzten Ablaufs der Referendumsfrist zum Wassernutzungsgesetz (WnG) vom 11. März 2008 1) auf den 1. September 2008 2) in Kraft
-gesetzt.
-1
+<sup>1</sup> Wasserentnahmen aus Fliessgewässern mit einer Niederwassermenge (Abflussmenge Q₃₄₇) von weniger als 50 l/s können bewilligt werden,
+
+- a) wenn Wasserentnahmen aus dem Trink- oder Brauchwassernetz nicht möglich sind,
+- b) für die Speisung von Weihern,
+- c) für den museumsmässigen Betrieb von ehemaligen Mühlen und Sägereien.
+
+###### § 7 Beherrschende Stellung
+
+<sup>1</sup> Eine beherrschende Stellung im Sinne von § 15 WnG hat inne, wer aufgrund seiner finanziellen Beteiligung, seines Stimmrechts oder aus anderen Gründen die Verwaltung oder Geschäftsführung entscheidend beeinflussen kann.
+
+<sup>2</sup> Eine Beherrschung einer juristischen Person wird insbesondere vermutet, wenn die Person
+
+- a) mehr als einen Drittel des Aktien- oder Stammkapitals besitzt,
+- b) über mehr als einen Drittel der Stimmen in der General- oder Gesellschafterversammlung verfügt,
+- c) der juristischen Person rückzahlbare Mittel zur Verfügung stellt, die mehr als einen Drittel der Aktiven der juristischen Person ausmachen.
+
+<sup>3</sup> Eine Beherrschung einer Kollektiv- oder Kommanditgesellschaft durch eine Person wird vermutet, wenn diese
+
+- a) unbeschränkt haftender Gesellschafter ist,
+- b) der Gesellschaft als Kommanditär Mittel zur Verfügung stellt, die einen Drittel der Eigenmittel der Gesellschaft übersteigen,
+- c) der Gesellschaft oder unbeschränkt haftenden Gesellschaftern rückzahlbare Mittel zur Verfügung stellt, die mehr als einen Drittel der Aktiven der Gesellschaft ausmachen.
+
+###### § 8 Beiträge an die Vernetzung von Kleinwasserkraftwerken
+
+<sup>1</sup> Bei bestehenden Kleinwasserkraftwerken mit einer Leistung von weniger als 1'000 kW, deren Restwassermenge den Gewässerschutzbedingungen entspricht, werden an den Bau von Umgehungsgewässern bzw. Fischpässen Beiträge bis 50 % der Kosten entrichtet. Die Höhe des Beitrags richtet sich nach der ökologischen Bedeutung der Vernetzung.
+
+###### § 9 Publikation, Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie wird, unter Vorbehalt des unbenutzten Ablaufs der Referendumsfrist zum Wassernutzungsgesetz (WnG) vom 11. März 2008[^3] auf den 1. September 2008[^4] in Kraft gesetzt.
 
 Aarau, 23. April 2008
 
 Regierungsrat Aargau
+
 Landammann
-BEYELER
+
+Beyeler
+
 Staatsschreiber
-DR. GRÜNENFELDER
 
-1)
-2)
+Dr. Grünenfelder
 
-SAR 764.100
-RRB vom 4. Juni 2008
+2008 S. 236
 
-3
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 23.04.2008 | 01.09.2008 | Erlass | Erstfassung | 2008 S. 236 |
+| 30.06.2010 | 01.01.2011 | § 4 Abs. 1 | geändert | 2010/5-13 |
+| 30.06.2010 | 01.01.2011 | § 4 Abs. 1, lit. a) | aufgehoben | 2010/5-13 |
+| 30.06.2010 | 01.01.2011 | § 4 Abs. 1, lit. b) | aufgehoben | 2010/5-13 |
+| 30.06.2010 | 01.01.2011 | § 4 Abs. 2 | geändert | 2010/5-13 |
+| 30.06.2010 | 01.01.2011 | § 5 Abs. 1 | geändert | 2010/5-13 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.04.2008 | 01.09.2008 | Erstfassung | 2008 S. 236 |
+| § 4 Abs. 1 | 30.06.2010 | 01.01.2011 | geändert | 2010/5-13 |
+| § 4 Abs. 1, lit. a) | 30.06.2010 | 01.01.2011 | aufgehoben | 2010/5-13 |
+| § 4 Abs. 1, lit. b) | 30.06.2010 | 01.01.2011 | aufgehoben | 2010/5-13 |
+| § 4 Abs. 2 | 30.06.2010 | 01.01.2011 | geändert | 2010/5-13 |
+| § 5 Abs. 1 | 30.06.2010 | 01.01.2011 | geändert | 2010/5-13 |
+
+[^1]: SAR 153.100
+[^2]: SAR 764.100
+[^3]: SAR 764.100
+[^4]: RRB vom 4. Juni 2008
