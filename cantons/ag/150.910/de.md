@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.910"
 title: "Submissionsdekret"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/2664/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/2673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/869"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 150.910
 
 Submissionsdekret (SubmD)
-Vom 26. November 1996 (Stand 1. Januar 2009)
+Vom 26. November 1996 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. l der Kantonsverfassung, Art. 11 des Bundesgesetzes
@@ -20,7 +20,7 @@ gestützt auf § 82 Abs. 1 lit. l der Kantonsverfassung, Art. 11 des Bundesgeset
 Art. 3 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen
 (IVöB) vom 25. November 1994/15. März 2001 2), in Ausführung des GATT/WTOÜbereinkommens über das öffentliche Beschaffungswesen vom 15. April 1994 3)
 und des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der
-Europäischen Gemeinschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens vom 21. Juni 1999 4), 5)
+Europäischen Gemeinschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens vom 21. Juni 1999 4), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -28,45 +28,37 @@ beschliesst:
 § 1
 Gleichbehandlung und Nichtdiskriminierung
 1
-Mit diesem Dekret soll ein wirksamer Wettbewerb gefördert werden. Die
-Anbietenden sind in allen Phasen des Vergabeverfahrens gleich zu behandeln. Die
-Vergabestelle vermeidet jede Diskriminierung der Anbietenden, insbesondere durch
-die Bestimmung der technischen Spezifikationen und der zu verwendenden
-Produkte.
+Mit diesem Dekret soll ein wirksamer Wettbewerb gefördert werden. Die Anbietenden sind in allen Phasen des Vergabeverfahrens gleich zu behandeln. Die Vergabestelle vermeidet jede Diskriminierung der Anbietenden, insbesondere durch die
+Bestimmung der technischen Spezifikationen und der zu verwendenden Produkte.
+2
+Anbietende aus Staaten oder Kantonen, die kein Gegenrecht halten, können keine
+Ansprüche aus diesem Dekret geltend machen.
 
 1)
 2)
 3)
 4)
-5)
 
 SR 943.02
 SAR 150.950
 SR 0.632.231.422
 SR 0.172.052.68
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 1997 S. 1
 
 1
 
 150.910
-2
-
-Anbietende aus Staaten oder Kantonen, die kein Gegenrecht halten, können keine
-Ansprüche aus diesem Dekret geltend machen.
 § 2
-Vertraulichkeit und Urheberrechte 1)
-1
-Die Vergabestelle behandelt die Angaben und Unterlagen der Anbietenden
-vertraulich. Vorbehalten bleiben die nach dem Zuschlag zu veröffentlichenden
-Mitteilungen und die den nicht berücksichtigten Anbietenden zwingend zu
-erteilenden Auskünfte.
+Vertraulichkeit und Urheberrechte *
+Die Vergabestelle behandelt die Angaben und Unterlagen der Anbietenden vertraulich. Vorbehalten bleiben die nach dem Zuschlag zu veröffentlichenden Mitteilungen und die den nicht berücksichtigten Anbietenden zwingend zu erteilenden Auskünfte.
 2
 Unterlagen dürfen ohne das Einverständnis der Anbietenden oder ohne gesetzliche
 Grundlage weder genutzt noch an Dritte weitergeleitet oder diesen bekannt gemacht
-werden. 2)
+werden. *
+1
+
 § 3
 Arbeits- und Umweltschutzbedingungen
 1
@@ -78,63 +70,41 @@ und Arbeitsbedingungen einhalten;
 b)
 Frau und Mann, insbesondere hinsichtlich Lohn, gleich behandeln;
 c)
-die schweizerischen und aargauischen oder mit diesen gleichwertige
-Umweltschutzvorschriften einhalten.
+die schweizerischen und aargauischen oder mit diesen gleichwertige Umweltschutzvorschriften einhalten.
 2
-Die Vergabestelle ist berechtigt, die Einhaltung dieser Bestimmungen zu
-kontrollieren oder kontrollieren zu lassen. Auf Verlangen haben die Anbietenden
-deren Einhaltung zu bestätigen oder nachzuweisen.
-§ 4 3) Ausstand
-Der Ausstand von Mitgliedern der Vergabestellen richtet sich nach den
-Vorschriften des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 4).
-
+Die Vergabestelle ist berechtigt, die Einhaltung dieser Bestimmungen zu kontrollieren oder kontrollieren zu lassen. Auf Verlangen haben die Anbietenden deren
+Einhaltung zu bestätigen oder nachzuweisen.
+§ 4*
+Ausstand
+Der Ausstand von Mitgliedern der Vergabestellen richtet sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
+VRPG) vom 4. Dezember 2007 1).
 1
-
-1)
-
-2)
-
-3)
-
-4)
-
-2
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Ziff. 1. des Dekrets über die Anpassung der kantonalen Dekrete an das
-Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 391).
-SAR 271.200
-
-150.910
 
 1.2. Geltungsbereich
 § 5
 Vergabestellen
-1
 Diesem Dekret unterstehen als Vergabestellen:
 a)
 der Kanton und seine Anstalten;
-b) 1) Gemeinden, deren Anstalten und Gemeindeverbände;
-c) 2) andere Träger kantonaler oder kommunaler Aufgaben;
-d) 3) privatrechtliche Träger, soweit der zu vergebende Auftrag von Bund,
-Kantonen,
-Gemeinden,
-Gemeindeverbänden
-oder
-anderen
-öffentlichrechtlichen Organisationen zu mehr als 50 % subventioniert wird;
+b) * Gemeinden, deren Anstalten und Gemeindeverbände;
+c) * andere Träger kantonaler oder kommunaler Aufgaben;
+d) * privatrechtliche Träger, soweit der zu vergebende Auftrag von Bund, Kantonen, Gemeinden, Gemeindeverbänden oder anderen öffentlichrechtlichen Organisationen zu mehr als 50 % subventioniert wird;
 e)
 andere öffentlichrechtliche Organisationen.
 2
-... 4)
+…*
+1
+
+1)
+
+2
+
+SAR 271.200
+
+150.910
 § 6
 Auftragsarten
-1
-Diesem Dekret unterliegen alle Arten von öffentlichen Aufträgen, insbesondere: 5)
+Diesem Dekret unterliegen alle Arten von öffentlichen Aufträgen, insbesondere: *
 a)
 Bauaufträge gemäss Anhang 1;
 b)
@@ -145,6 +115,7 @@ Dienstleistungsaufträge gemäss Anhang 2.
 2
 Sinngemäss kann es auf die Vergabe anderer staatlicher Dienste und Leistungen
 angewendet werden.
+1
 
 1.3. Verfahrensarten
 § 7
@@ -152,195 +123,86 @@ Formen
 1
 Im offenen Verfahren schreibt die Vergabestelle den Auftrag öffentlich aus. Alle
 Anbietenden können ein Angebot einreichen.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Aufgehoben durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung des Einleitungssatzes gemäss Dekret vom 18. Oktober 2005, in Kraft seit
-31. Dezember 2005 (AGS 2005 S. 652).
-
-3
-
-150.910
 2
-
 Im selektiven Verfahren schreibt die Vergabestelle den Auftrag öffentlich aus. Alle
 Anbietenden können einen Antrag auf Teilnahme einreichen. Die Vergabestelle
 bestimmt auf Grund der Eignung nach § 10 dieses Dekrets die Anbietenden, die ein
-Angebot einreichen dürfen. Sie kann in der Ausschreibung die Zahl der zur
-Angebotsabgabe eingeladenen Anbietenden beschränken, wenn die Auftragsvergabe
-effizienter abgewickelt werden kann. Dabei muss ein wirksamer Wettbewerb
-gewährleistet sein. 1)
+Angebot einreichen dürfen. Sie kann in der Ausschreibung die Zahl der zur Angebotsabgabe eingeladenen Anbietenden beschränken, wenn die Auftragsvergabe effizienter abgewickelt werden kann. Dabei muss ein wirksamer Wettbewerb gewährleistet sein. *
 3
 Im Einladungsverfahren bestimmt die Vergabestelle, welche Anbietenden sie ohne
-öffentliche Ausschreibung direkt zur Angebotsabgabe einladen will. Sie muss,
-sofern möglich, mindestens drei Angebote einholen. 2)
+öffentliche Ausschreibung direkt zur Angebotsabgabe einladen will. Sie muss, sofern möglich, mindestens drei Angebote einholen. *
 4
 Im freihändigen Verfahren vergibt die Vergabestelle den Auftrag ohne öffentliche
-Ausschreibung. 3)
-§ 8 4) Wahl des Verfahrens
+Ausschreibung. *
+§ 8*
+Wahl des Verfahrens
 1
-Aufträge sind im offenen oder selektiven Verfahren zu vergeben, wenn der
-geschätzte Wert des Einzelauftrags folgenden Betrag übersteigt: 5)
+Aufträge sind im offenen oder selektiven Verfahren zu vergeben, wenn der geschätzte Wert des Einzelauftrags folgenden Betrag übersteigt: *
 a)
 Fr. 500'000.– bei Aufträgen des Bauhauptgewerbes;
 b)
-Fr. 250'000.– bei Lieferungen, Dienstleistungen und Aufträgen des
-Baunebengewerbes.
+Fr. 250'000.– bei Lieferungen, Dienstleistungen und Aufträgen des Baunebengewerbes.
 2
 Aufträge sind im Einladungsverfahren zu vergeben, wenn der geschätzte Wert des
-Einzelauftrags folgenden Betrag übersteigt: 6)
+Einzelauftrags folgenden Betrag übersteigt: *
 a)
 Fr. 300'000.– bei Aufträgen des Bauhauptgewerbes;
-b) 7) Fr. 150'000.– bei Dienstleistungen und Aufträgen des Baunebengewerbes;
-c) 8) Fr. 100'000.– bei Lieferungen.
+b) * Fr. 150'000.– bei Dienstleistungen und Aufträgen des Baunebengewerbes;
+c) * Fr. 100'000.– bei Lieferungen.
+
 3
-Der Auftrag kann freihändig vergeben werden, wenn:
-a)
-der geschätzte Wert des Einzelauftrags den Betrag für das
-Einladungsverfahren nicht erreicht;
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-4
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Januar 2000, in Kraft seit 29. Februar 2000 (AGS 2000
-S. 33).
-Fassung gemäss Dekret vom 18. Januar 2000, in Kraft seit 29. Februar 2000 (AGS 2000
-S. 33).
-Fassung des Einleitungssatzes gemäss Dekret vom 18. Oktober 2005, in Kraft seit
-31. Dezember 2005 (AGS 2005 S. 652).
-Fassung des Einleitungssatzes gemäss Dekret vom 18. Oktober 2005, in Kraft seit
-31. Dezember 2005 (AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
 
 150.910
-b) 1) im offenen, selektiven oder Einladungsverfahren ausschliesslich Angebote
-eingereicht werden, die aufeinander abgestimmt sind oder die nicht den
-wesentlichen Anforderungen der Ausschreibung entsprechen;
-c) 2) im offenen, selektiven oder Einladungsverfahren keine Angebote eingehen
+3
+
+Der Auftrag kann freihändig vergeben werden, wenn:
+a)
+der geschätzte Wert des Einzelauftrags den Betrag für das Einladungsverfahren nicht erreicht;
+b) * im offenen, selektiven oder Einladungsverfahren ausschliesslich Angebote
+eingereicht werden, die aufeinander abgestimmt sind oder die nicht den wesentlichen Anforderungen der Ausschreibung entsprechen;
+c) * im offenen, selektiven oder Einladungsverfahren keine Angebote eingehen
 oder keine Anbietenden die Eignungskriterien erfüllen;
-d) 3) auf Grund der technischen oder künstlerischen Besonderheiten des Auftrags
-oder aus Gründen des Schutzes geistigen Eigentums nur eine Person als
-Anbietende in Frage kommt und es keine angemessene Alternative gibt;
-e) 4) die Einhaltung übergeordneter Grundsätze wie Geheimhaltung,
-Berufsgeheimnis oder Schutz der Persönlichkeit sonst nicht möglich ist;
-f) 5) aufgrund unvorhersehbarer Ereignisse die Beschaffung so dringlich wird, dass
+d) * auf Grund der technischen oder künstlerischen Besonderheiten des Auftrags
+oder aus Gründen des Schutzes geistigen Eigentums nur eine Person als Anbietende in Frage kommt und es keine angemessene Alternative gibt;
+e) * die Einhaltung übergeordneter Grundsätze wie Geheimhaltung, Berufsgeheimnis oder Schutz der Persönlichkeit sonst nicht möglich ist;
+f) * aufgrund unvorhersehbarer Ereignisse die Beschaffung so dringlich wird, dass
 kein offenes, selektives oder Einladungsverfahren durchgeführt werden kann;
-g) 6) Leistungen zur Ersetzung, Ergänzung oder Erweiterung bereits erbrachter
-Leistungen dem oder der ursprünglichen Anbietenden vergeben werden
-müssen, weil einzig dadurch die Austauschbarkeit mit schon vorhandenem
-Material oder Dienstleistungen gewährleistet ist;
-h) 7) unvorhersehbare Ereignisse zusätzliche Leistungen verlangen, um einen zuvor
+g) * Leistungen zur Ersetzung, Ergänzung oder Erweiterung bereits erbrachter
+Leistungen dem oder der ursprünglichen Anbietenden vergeben werden müssen, weil einzig dadurch die Austauschbarkeit mit schon vorhandenem Material oder Dienstleistungen gewährleistet ist;
+h) * unvorhersehbare Ereignisse zusätzliche Leistungen verlangen, um einen zuvor
 im Wettbewerb vergebenen Auftrag auszuführen oder abzurunden, und eine
 Trennung vom ursprünglichen Auftrag aus technischen oder wirtschaftlichen
 Gründen für die Vergabestelle mit erheblichen Schwierigkeiten verbunden
 wäre. Der Wert der zusätzlichen Leistung darf höchstens die Hälfte des Werts
 des ursprünglichen Auftrags ausmachen;
-i) 8) die Vergabestelle einen neuen gleichartigen Auftrag vergibt, der sich auf
-einen Grundauftrag bezieht, der im offenen, selektiven oder
-Einladungsverfahren vergeben wurde. Sie hat in der öffentlichen
-Ausschreibung oder den Ausschreibungsunterlagen für das Grundobjekt
-darauf hingewiesen, dass für solche Aufträge das freihändige
-Vergabeverfahren angewendet werden kann;
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-5
-
-150.910
-j) 1) die Vergabestelle Erstanfertigungen von Gütern (Prototypen) oder neuartige
-Dienstleistungen beschafft, die auf ihr Ersuchen im Rahmen eines
-Forschungs-, Versuchs-, Studien- oder Neuentwicklungsauftrags hergestellt
-oder entwickelt werden;
-k) 2) die Vergabestelle im Voraus die Absicht bekannt gegeben hat, den Vertrag
-mit der Gewinnerin oder dem Gewinner eines Planungs- oder
-Gesamtleistungswettbewerbs abzuschliessen;
-l) 3) die Vergabestelle Güter an Warenbörsen beschafft;
-m) 4) die Vergabestelle Güter im Rahmen einer günstigen, zeitlich befristeten
-Gelegenheit zu einem Preis beschaffen kann, der erheblich unter den üblichen
+i) * die Vergabestelle einen neuen gleichartigen Auftrag vergibt, der sich auf einen Grundauftrag bezieht, der im offenen, selektiven oder Einladungsverfahren vergeben wurde. Sie hat in der öffentlichen Ausschreibung oder den Ausschreibungsunterlagen für das Grundobjekt darauf hingewiesen, dass für solche Aufträge das freihändige Vergabeverfahren angewendet werden kann;
+j) * die Vergabestelle Erstanfertigungen von Gütern (Prototypen) oder neuartige
+Dienstleistungen beschafft, die auf ihr Ersuchen im Rahmen eines Forschungs-, Versuchs-, Studien- oder Neuentwicklungsauftrags hergestellt oder
+entwickelt werden;
+k) * die Vergabestelle im Voraus die Absicht bekannt gegeben hat, den Vertrag
+mit der Gewinnerin oder dem Gewinner eines Planungs- oder Gesamtleistungswettbewerbs abzuschliessen;
+l) * die Vergabestelle Güter an Warenbörsen beschafft;
+m) * die Vergabestelle Güter im Rahmen einer günstigen, zeitlich befristeten Gelegenheit zu einem Preis beschaffen kann, der erheblich unter den üblichen
 Preisen liegt, insbesondere bei Liquidationsverkäufen.
 4
 In den Fällen von Absatz 3 kann die Vergabestelle eine Wettbewerbssituation
 dadurch schaffen, dass sie ohne öffentliche Ausschreibung verschiedene Anbietende
 nach ihrer Wahl zur Einreichung eines Angebotes einlädt.
+
+4
+
+150.910
 5
+
 Die eidgenössische Mehrwertsteuer wird bei der Berechnung des Auftragswerts
-nicht berücksichtigt. 5)
-§ 8a 6) Besondere Berechnungsmethoden; Liefer- und Dienstleistungsaufträge
+nicht berücksichtigt. *
+§ 8a * Besondere Berechnungsmethoden; Liefer- und Dienstleistungsaufträge
 1
 Ein Auftrag darf nicht in der Absicht aufgeteilt werden, die Anwendung der
 Vergabebestimmungen zu umgehen.
 2
-Vergibt die Vergabestelle mehrere gleichartige Liefer- oder Dienstleistungsaufträge oder teilt sie einen Liefer- oder Dienstleistungsauftrag in mehrere
-gleichartige Einzelaufträge (Lose), so berechnet sich der Auftragswert auf Grund:
+Vergibt die Vergabestelle mehrere gleichartige Liefer- oder Dienstleistungsaufträge oder teilt sie einen Liefer- oder Dienstleistungsauftrag in mehrere gleichartige
+Einzelaufträge (Lose), so berechnet sich der Auftragswert auf Grund:
 a)
 des tatsächlichen Werts der während der vergangenen 12 Monate vergebenen
 wiederkehrenden Aufträge; oder
@@ -348,39 +210,8 @@ b)
 des geschätzten Werts der wiederkehrenden Aufträge, die in den 12 Monaten
 nach der Vergabe des ersten Auftrags vergeben werden.
 3
-Enthält ein Auftrag die Option auf Folgeaufträge, so ist in der Regel der
-Gesamtwert massgebend.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-6
-
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-150.910
+Enthält ein Auftrag die Option auf Folgeaufträge, so ist in der Regel der Gesamtwert massgebend.
 4
-
 Der Auftragswert für Liefer- und Dienstleistungsaufträge in der Form von Leasing,
 Miete oder Mietkauf sowie für Aufträge, die nicht ausdrücklich einen Gesamtpreis
 vorsehen, wird wie folgt berechnet:
@@ -391,8 +222,9 @@ b)
 bei Verträgen mit unbestimmter Laufzeit wird die monatliche Rate mit 48
 multipliziert.
 
-1.4. Planungs- und Gesamtleistungswettbewerb 1)
-§ 9 2) Planungs- und Gesamtleistungswettbewerb
+1.4. Planungs- und Gesamtleistungswettbewerb *
+§ 9*
+Planungs- und Gesamtleistungswettbewerb
 1
 Wer einen Planungs- oder Gesamtleistungswettbewerb veranstaltet, regelt im
 Rahmen dieses Dekrets das Verfahren im Einzelfall. Die Vergabestelle kann dabei
@@ -400,81 +232,57 @@ ganz oder teilweise auf einschlägige Bestimmungen von Fachverbänden verweisen,
 soweit solche Bestimmungen nicht gegen die Grundsätze dieses Dekrets verstossen.
 
 1.5. Zulassung
-§ 10 3) Eignungskriterien
+§ 10 * Eignungskriterien
 1
 Die Vergabestelle kann für jeden Auftrag oberhalb der Schwellenwerte gemäss § 8
-Abs. 1 dieses Dekrets in der Ausschreibung beziehungsweise in den
-Ausschreibungsunterlagen festlegen, welche für die Ausführung des betreffenden
-Auftrags wesentlichen Eignungskriterien die Anbietenden erfüllen und welche
-unerlässlichen Nachweise, insbesondere bezüglich der finanziellen, wirtschaftlichen
-und fachlichen Leistungsfähigkeit, sie erbringen müssen.
-2
-Neu im Markt Auftretenden ohne entsprechende Referenzen ist unter
-Berücksichtigung der Qualitätsanforderungen nach Möglichkeit eine angemessene,
-niemanden diskriminierende Chance einzuräumen.
-§ 11
-General- oder Totalunternehmen; Arbeitsgemeinschaft
-Bei Vergabe eines Auftrags an ein General- oder Totalunternehmen muss jedes an
-der Ausführung beteiligte Subunternehmen die Bedingungen gemäss den §§ 3 und
-10 dieses Dekrets erfüllen. Vergaben an General- und Totalunternehmen können mit
-der Auflage verbunden werden, sich bei der Weitervergabe an die Vorschriften
-dieses Dekretes zu halten.
+Abs. 1 dieses Dekrets in der Ausschreibung beziehungsweise in den Ausschreibungsunterlagen festlegen, welche für die Ausführung des betreffenden Auftrags
+wesentlichen Eignungskriterien die Anbietenden erfüllen und welche unerlässlichen
+Nachweise, insbesondere bezüglich der finanziellen, wirtschaftlichen und fachlichen
+Leistungsfähigkeit, sie erbringen müssen.
 
-1
-
-1)
-
-2)
-
-3)
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-7
+5
 
 150.910
 2
 
-Die Vergabestelle kann die Bekanntgabe der Namen und den Sitz aller an der
-Ausführung des Auftrags beteiligten Unternehmen verlangen.
+Neu im Markt Auftretenden ohne entsprechende Referenzen ist unter Berücksichtigung der Qualitätsanforderungen nach Möglichkeit eine angemessene, niemanden
+diskriminierende Chance einzuräumen.
+§ 11
+General- oder Totalunternehmen; Arbeitsgemeinschaft
+1
+Bei Vergabe eines Auftrags an ein General- oder Totalunternehmen muss jedes an
+der Ausführung beteiligte Subunternehmen die Bedingungen gemäss den §§ 3 und
+10 dieses Dekrets erfüllen. Vergaben an General- und Totalunternehmen können mit
+der Auflage verbunden werden, sich bei der Weitervergabe an die Vorschriften dieses Dekretes zu halten.
+2
+Die Vergabestelle kann die Bekanntgabe der Namen und den Sitz aller an der Ausführung des Auftrags beteiligten Unternehmen verlangen.
 3
 Schliessen die Ausschreibungsunterlagen die Bildung von Arbeitsgemeinschaften
-nicht ausdrücklich aus, können mehrere Anbietende ein gemeinsames Angebot
-einreichen. Jedes Mitglied muss die Bedingungen der §§ 3 und 10 dieses Dekrets
-erfüllen.
+nicht ausdrücklich aus, können mehrere Anbietende ein gemeinsames Angebot einreichen. Jedes Mitglied muss die Bedingungen der §§ 3 und 10 dieses Dekrets erfüllen.
 
 1.6. Ausschreibung
 § 12
 Form und Inhalt
 1
-Jeder Auftrag, der im offenen oder selektiven Verfahren vergeben wird, ist
-mindestens im amtlichen Publikationsorgan der Vergabestelle auszuschreiben und
-im kantonalen Amtsblatt anzuzeigen. Im Einladungsverfahren und im freihändigen
-Verfahren erfolgt die Einladung zur Angebotsabgabe durch direkte Mitteilung. 1)
+Jeder Auftrag, der im offenen oder selektiven Verfahren vergeben wird, ist mindestens im amtlichen Publikationsorgan der Vergabestelle auszuschreiben und im kantonalen Amtsblatt anzuzeigen. Im Einladungsverfahren und im freihändigen Verfahren erfolgt die Einladung zur Angebotsabgabe durch direkte Mitteilung. *
 2
-Die Ausschreibung enthält in der Regel die Angaben gemäss Anhang 3. Die
-Ausschreibungsunterlagen enthalten in der Regel zusätzlich die Angaben gemäss
-Anhang 5.
+Die Ausschreibung enthält in der Regel die Angaben gemäss Anhang 3. Die Ausschreibungsunterlagen enthalten in der Regel zusätzlich die Angaben gemäss Anhang 5.
 3
-Die Ausschreibungsunterlagen sind so zu gestalten, dass die Anbietenden
-ordnungsgemäss offerieren können.
+Die Ausschreibungsunterlagen sind so zu gestalten, dass die Anbietenden ordnungsgemäss offerieren können.
 § 13
 Fristen
 1
 Die Vergabestelle setzt die Frist für das Einreichen des Angebots oder des Antrags
-auf Teilnahme so fest, dass allen Anbietenden genügend Zeit zur Prüfung der
-Unterlagen und zur Ausarbeitung des Angebots bleibt.
+auf Teilnahme so fest, dass allen Anbietenden genügend Zeit zur Prüfung der Unterlagen und zur Ausarbeitung des Angebots bleibt.
 2
 Verlängert sie die Frist für Anbietende, so gilt die Fristverlängerung auch für alle
 anderen und ist diesen gleichzeitig und rechtzeitig bekannt zu geben.
 
+6
+
+150.910
 1.7. Angebote
-§ 14 2) Form und Vergütung
+§ 14 * Form und Vergütung
 1
 Die Anbietenden müssen ihre Anträge auf Teilnahme oder ihr Angebot schriftlich,
 vollständig und innert der angegebenen Frist einreichen.
@@ -483,57 +291,34 @@ Das Angebot kann auch elektronisch eingereicht werden, wenn:
 a)
 die Vergabestelle die elektronische Einreichung in der Ausschreibung zulässt;
 b)
-Gewähr für die Identität der Anbietenden sowie die Vertraulichkeit des
-Angebots besteht und
-1)
-
-2)
-
-8
-
-Fassung gemäss Dekret vom 18. Januar 2000, in Kraft seit 29. Februar 2000 (AGS 2000
-S. 33).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-150.910
+Gewähr für die Identität der Anbietenden sowie die Vertraulichkeit des Angebots besteht und
 c)
 die Unabänderlichkeit des Angebots gewährleistet ist.
 3
 Das Angebot muss mit der rechtsgültigen oder beglaubigten Unterschrift versehen
 sein.
 4
-Anträge auf Teilnahme können auch per Internet, Telegramm oder Telefax
-eingereicht werden.
+Anträge auf Teilnahme können auch per Internet, Telegramm oder Telefax eingereicht werden.
 5
 Vorbehältlich besonderer Zusicherungen erfolgt die Ausarbeitung der Angebote
 ohne Vergütung.
 § 15
 Öffnung der Angebote
+1
 Alle Eingaben sind bis nach Ablauf der Eingabefrist verschlossen aufzubewahren.
 2
-Die Angebote werden durch mindestens zwei Beauftragte der Vergabestelle
-geöffnet. Sie erstellen und unterzeichnen ein Öffnungsprotokoll. Dieses wird allen
-Anbietenden im offenen und selektiven Verfahren umgehend zur Verfügung
-gestellt. 1)
+Die Angebote werden durch mindestens zwei Beauftragte der Vergabestelle geöffnet. Sie erstellen und unterzeichnen ein Öffnungsprotokoll. Dieses wird allen Anbietenden im offenen und selektiven Verfahren umgehend zur Verfügung gestellt. *
 3
-Verspätet eingelangte Eingaben müssen ausgeschieden und den Anbietenden
-umgehend zurückgegeben werden.
-1
-
+Verspätet eingelangte Eingaben müssen ausgeschieden und den Anbietenden umgehend zurückgegeben werden.
 § 16
 Varianten
-Den Anbietenden steht es frei, Offerten für Varianten und Teilangebote
-einzureichen.
+1
+Den Anbietenden steht es frei, Offerten für Varianten und Teilangebote einzureichen.
 2
-Die Vergabestelle bezeichnet in den Ausschreibungsunterlagen die
-Mindestanforderungen an Varianten und Teilangebote.
+Die Vergabestelle bezeichnet in den Ausschreibungsunterlagen die Mindestanforderungen an Varianten und Teilangebote.
 3
 Das Angebot einer Variante ist ungültig, wenn damit nicht eine Offerte für das
-Grundangebot eingereicht wird. Ausnahmen von diesem Grundsatz sind in den
-Ausschreibungsunterlagen festzulegen. 2)
-1
-
+Grundangebot eingereicht wird. Ausnahmen von diesem Grundsatz sind in den Ausschreibungsunterlagen festzulegen. *
 § 17
 Bereinigung der Angebote; Verbot von Abgebotsrunden
 1
@@ -543,32 +328,18 @@ eine vergleichbare Basis.
 Sind Angaben eines Angebots unklar, insbesondere bezüglich Bauabläufen und
 Prozessoptimierungen, so können von den Anbietenden Erläuterungen, fachliche
 Präsentationen, Begehungen usw. verlangt werden, die schriftlich festzuhalten
-sind. 3)
-3
-Die Vergabestelle darf offensichtliche Rechnungsfehler korrigieren.
-
-1)
-
-2)
-
-3)
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-9
+sind. *
+7
 
 150.910
-4
+3
 
+Die Vergabestelle darf offensichtliche Rechnungsfehler korrigieren.
 Verhandlungen zwischen der Vergabestelle und den Anbietenden über Preise sind
-unzulässig. 1)
+unzulässig. *
 5
-Im freihändigen Verfahren sind Verhandlungen zulässig. 2)
+Im freihändigen Verfahren sind Verhandlungen zulässig. *
+4
 
 1.8. Zuschlag
 § 18
@@ -578,58 +349,29 @@ Das wirtschaftlich günstigste Angebot erhält den Zuschlag.
 2
 Kriterien zur Ermittlung des wirtschaftlich günstigsten Angebots sind insbesondere
 Qualität, Preis, Erfahrung, Innovation, Termin, Garantie- und Unterhaltsleistungen,
-Betriebs- und Unterhaltskosten, technischer Wert, Zweckmässigkeit, Ästhetik,
-Umweltverträglichkeit, Kundendienst, Ausbildung von Lehrlingen, gerechte
-Abwechslung und Verteilung. 3)
+Betriebs- und Unterhaltskosten, technischer Wert, Zweckmässigkeit, Ästhetik, Umweltverträglichkeit, Kundendienst, Ausbildung von Lehrlingen, gerechte Abwechslung und Verteilung. *
 3
-In der Ausschreibung oder in den Ausschreibungsunterlagen sind die
-Zuschlagskriterien mit ihrer Gewichtung anzugeben. Fehlen diese Angaben, gilt als
-Zuschlagskriterium der Preis. Allfällige Teilkriterien sind mit ihrer Gewichtung
-anzugeben. 4)
+In der Ausschreibung oder in den Ausschreibungsunterlagen sind die Zuschlagskriterien mit ihrer Gewichtung anzugeben. Fehlen diese Angaben, gilt als Zuschlagskriterium der Preis. Allfällige Teilkriterien sind mit ihrer Gewichtung anzugeben. *
 4
 Der Zuschlag für weitgehend standardisierte Güter kann ausschliesslich nach dem
 Kriterium des niedrigsten Preises erfolgen.
 § 19
 Teilung des Auftrags
-1
-Die Vergabestelle kann einen Auftrag in Lose aufteilen oder an mehrere
-Anbietende zusammen vergeben.
+Die Vergabestelle kann einen Auftrag in Lose aufteilen oder an mehrere Anbietende zusammen vergeben.
 2
-Sie hat diese Absicht zum Voraus in der Ausschreibung oder in den
-Ausschreibungsunterlagen bekannt zu geben. Andernfalls steht es den Anbietenden
-frei, vom Angebot zurückzutreten.
+Sie hat diese Absicht zum Voraus in der Ausschreibung oder in den Ausschreibungsunterlagen bekannt zu geben. Andernfalls steht es den Anbietenden frei, vom
+Angebot zurückzutreten.
+1
 
 1.9. Bekanntmachung und Vertragsschluss
 § 20
 Eröffnung, Einsicht, Auskunftspflicht
-1
 Die Vergabestelle teilt den Anbietenden den Zuschlag schriftlich mit. Er ist kurz zu
 begründen.
-1)
-
-2)
-
-3)
-
-4)
-
-10
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-150.910
 2
-
 Die Vergabestelle gewährt den nicht berücksichtigten Anbietenden nach erfolgtem
 Zuschlag Einsicht in das Verzeichnis der bereinigten Schlusssummen und erteilt
-ihnen auf Gesuch hin umgehend folgende Auskünfte: 1)
+ihnen auf Gesuch hin umgehend folgende Auskünfte: *
 a)
 angewandtes Vergabeverfahren;
 b)
@@ -640,7 +382,13 @@ d)
 die wesentlichen Gründe für die Nichtberücksichtigung;
 e)
 Eigenschaften und Vorteile des berücksichtigten Angebots.
+1
+
+8
+
+150.910
 3
+
 Die Auskunft kann verweigert werden, wenn:
 a)
 öffentliche Interessen verletzt würden;
@@ -649,17 +397,17 @@ berechtigte wirtschaftliche Interessen der Anbietenden beeinträchtigt oder der
 lautere Wettbewerb zwischen ihnen verletzt würde.
 § 21
 Vertragsschluss
+1
 Der Vertrag mit den Anbietenden darf nach dem Zuschlag geschlossen werden,
 wenn:
 a)
 die Beschwerdefrist unbenutzt abgelaufen ist;
-b) 2) im Fall einer Beschwerde feststeht, dass die Beschwerdeinstanz dieser keine
+b) * im Fall einer Beschwerde feststeht, dass die Beschwerdeinstanz dieser keine
 aufschiebende Wirkung erteilt.
 2
 Ist ein Beschwerdeverfahren ohne aufschiebende Wirkung gegen den Zuschlag
 hängig, so teilt die Vergabestelle einen allfälligen Vertragsschluss umgehend der
 Beschwerdeinstanz mit.
-1
 
 1.10. Abschluss, Abbruch und Wiederholung des Verfahrens
 § 22
@@ -670,48 +418,32 @@ Die Vergabestelle ist nicht zum Zuschlag verpflichtet.
 Aus wichtigen Gründen kann das Verfahren jederzeit abgebrochen oder wiederholt
 werden, insbesondere wenn:
 a)
-kein Angebot eingereicht wurde, das die in der Ausschreibung oder den
-Ausschreibungsunterlagen
-festgelegten
-Kriterien
-und
-technischen
-Anforderungen erfüllt;
+kein Angebot eingereicht wurde, das die in der Ausschreibung oder den Ausschreibungsunterlagen festgelegten Kriterien und technischen Anforderungen
+erfüllt;
 b)
-auf Grund veränderter Rahmen- oder Randbedingungen oder wegen
-wegfallender Wettbewerbsverzerrungen günstigere Angebote zu erwarten
-sind;
-
-1)
-
-2)
-
-Fassung des Einleitungssatzes gemäss Dekret vom 18. Oktober 2005, in Kraft seit
-31. Dezember 2005 (AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-11
-
-150.910
-c) 1) die eingereichten Angebote keinen wirksamen Wettbewerb garantieren;
-d) 2) eine wesentliche Änderung der nachgefragten Leistung erforderlich wurde.
+auf Grund veränderter Rahmen- oder Randbedingungen oder wegen wegfallender Wettbewerbsverzerrungen günstigere Angebote zu erwarten sind;
+c) * die eingereichten Angebote keinen wirksamen Wettbewerb garantieren;
+d) * eine wesentliche Änderung der nachgefragten Leistung erforderlich wurde.
 3
 Der Abbruch und die Wiederholung des Verfahrens ist den Anbietenden durch die
 Vergabestelle sofort schriftlich mitzuteilen.
 
 1.11. Rechtsschutz
-§ 23 3) Anwendbares Recht
+§ 23 * Anwendbares Recht
 1
 Soweit dieses Dekret nichts anderes bestimmt, richtet sich der Rechtsschutz nach
 den Vorschriften des VRPG.
 § 24
 Beschwerde
-Gegen Verfügungen der Vergabestelle kann direkt beim Verwaltungsgericht
-Beschwerde erhoben werden. 4)
+1
+Gegen Verfügungen der Vergabestelle kann direkt beim Verwaltungsgericht Beschwerde erhoben werden. *
+9
+
+150.910
 2
+
 Sind die Schwellenwerte des Einladungsverfahrens erreicht, gelten als anfechtbare
-Verfügungen: 5)
+Verfügungen: *
 a)
 die Ausschreibung;
 b)
@@ -723,83 +455,44 @@ der Ausschluss vom Vergabeverfahren;
 e)
 der Widerruf des Zuschlags oder der Abbruch des Vergabeverfahrens.
 3
-Der Ausschluss von künftigen Vergabeverfahren kann unabhängig vom
-Schwellenwert angefochten werden. 6)
-1
-
+Der Ausschluss von künftigen Vergabeverfahren kann unabhängig vom Schwellenwert angefochten werden. *
 § 25
 Beschwerdefrist und -gründe
 1
 Die Beschwerde ist innert 10 Tagen seit Eröffnung der Verfügung einzureichen.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-12
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Ziff. 1. des Dekrets über die Anpassung der kantonalen Dekrete an das
-Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 391).
-Fassung gemäss Ziff. 1. des Dekrets über die Anpassung der kantonalen Dekrete an das
-Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 391).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-150.910
 2
-
 Mit der Beschwerde können gerügt werden:
 a)
-Rechtsverletzungen, einschliesslich Überschreitung oder Missbrauch des
-Ermessens;
+Rechtsverletzungen, einschliesslich Überschreitung oder Missbrauch des Ermessens;
 b)
-unrichtige oder unvollständige Feststellung des rechtserheblichen
-Sachverhalts.
+unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts.
 3
 Die Unangemessenheit der Verfügung darf nicht überprüft werden.
 4
-Es gelten keine Gerichtsferien. 1)
-§ 26 2) Aufschiebende Wirkung
+Der Stillstand der Fristen gemäss Zivilprozessrecht gilt nicht. *
+§ 26 * Aufschiebende Wirkung
 1
 Die Beschwerde hat keine aufschiebende Wirkung.
 2
 Die Beschwerdeinstanz kann der Beschwerde auf Gesuch oder von Amtes wegen
-die aufschiebende Wirkung erteilen, wenn die Beschwerde als ausreichend
-begründet erscheint und keine überwiegenden Interessen entgegenstehen.
+die aufschiebende Wirkung erteilen, wenn die Beschwerde als ausreichend begründet erscheint und keine überwiegenden Interessen entgegenstehen.
 3
 Der Präsident der zuständigen Kammer des Verwaltungsgerichts entscheidet über
 die aufschiebende Wirkung innert 20 Tagen nach Eingang der Beschwerde.
-§ 27 3) Beschwerdeentscheid
-Ist der Vertrag noch nicht abgeschlossen, so kann die Beschwerdeinstanz die
-Aufhebung der Verfügung beschliessen und sie an die Vergabestelle mit oder ohne
-verbindliche Anordnungen zurückweisen.
+§ 27 * Beschwerdeentscheid
+1
+Ist der Vertrag noch nicht abgeschlossen, so kann die Beschwerdeinstanz die Aufhebung der Verfügung beschliessen und sie an die Vergabestelle mit oder ohne verbindliche Anordnungen zurückweisen.
 2
-Ist der Vertrag bereits abgeschlossen und erweist sich die Beschwerde als
-begründet, so stellt die Beschwerdeinstanz fest, dass die Verfügung rechtswidrig ist.
+Ist der Vertrag bereits abgeschlossen und erweist sich die Beschwerde als begründet, so stellt die Beschwerdeinstanz fest, dass die Verfügung rechtswidrig ist.
 3
 Der Entscheid ist in der Regel innert zwei Monaten zu fällen.
-1
 
+10
+
+150.910
 1.12. Sanktionen
 § 28
 Sanktionen
-1
 Bei Vorliegen genügender Gründe schliesst die Vergabestelle Anbietende vom
 Verfahren aus oder widerruft den Zuschlag. Dies gilt insbesondere, wenn diese:
 a)
@@ -810,45 +503,25 @@ c)
 Steuern oder Sozialabgaben nicht bezahlt haben;
 d)
 den Verpflichtungen aus § 3 dieses Dekrets nicht nachkommen;
-
-1)
-
-2)
-
-3)
-
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-13
-
-150.910
 e)
-
 Abreden getroffen haben, die einen wirksamen Wettbewerb beseitigen oder
 erheblich beeinträchtigen;
 f)
 sich in einem Konkursverfahren befinden;
-g) 1) wesentliche Formvorschriften verletzt haben, insbesondere durch
-Nichteinhaltung der Eingabefrist, fehlende Unterschrift, Unvollständigkeit des
-Angebots oder Änderung der Ausschreibungsunterlagen;
-h) 2) an der Erarbeitung der Unterlagen für das Vergabeverfahren derart mitgewirkt
+g) * wesentliche Formvorschriften verletzt haben, insbesondere durch Nichteinhaltung der Eingabefrist, fehlende Unterschrift, Unvollständigkeit des Angebots
+oder Änderung der Ausschreibungsunterlagen;
+h) * an der Erarbeitung der Unterlagen für das Vergabeverfahren derart mitgewirkt
 haben, dass sie die Vergabe wesentlich zu ihren Gunsten beeinflussen können.
 2
 Widerhandlungen gegen die Vergabebestimmungen durch eine subventionierte
 Vergabestelle können durch den ganzen oder teilweisen Entzug der Subventionen
 geahndet werden.
-
-1.13. Archivierung 3)
-§ 28a 4) Aktenaufbewahrungspflicht
 1
-Soweit nicht weitergehende Bestimmungen bestehen, sind die Vergabeakten
-während mindestens drei Jahren nach dem Abschluss des Verfahrens
-aufzubewahren.
+
+1.13. Archivierung *
+§ 28a * Aktenaufbewahrungspflicht
+1
+Soweit nicht weitergehende Bestimmungen bestehen, sind die Vergabeakten während mindestens drei Jahren nach dem Abschluss des Verfahrens aufzubewahren.
 2
 Zu den Vergabeakten gehören:
 a)
@@ -862,90 +535,44 @@ die Verfügungen im Rahmen des Vergabeverfahrens;
 e)
 das berücksichtigte Angebot.
 
-1)
-
-2)
-
-3)
-
-4)
-
-14
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
+11
 
 150.910
 2. Zusätzliche Bestimmungen für den Anwendungsbereich des
 GATT/WTO-Übereinkommens und des Abkommens zwischen
 der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über bestimmte Aspekte des öffentlichen
-Beschaffungswesens 1)
+Beschaffungswesens *
 2.1. Geltungsbereich
 § 29
 Anwendungsbereich
-1
 Die zusätzlichen Bestimmungen kommen für Vergaben zur Anwendung, die die
 Schwellenwerte für die Anwendung des GATT/WTO-Übereinkommens über das
 öffentliche Beschaffungswesen oder des Abkommens zwischen der Schweizerischen
 Eidgenossenschaft und der Europäischen Gemeinschaft über bestimmte Aspekte des
-öffentlichen Beschaffungswesens (Bilaterales Abkommen) gemäss Anhang 10
-erreichen. 2)
+öffentlichen Beschaffungswesens (Bilaterales Abkommen) gemäss Anhang 10 erreichen. *
 2
 Ansonsten gelten die Allgemeinen Bestimmungen dieses Dekrets.
-§ 30 3) Vergabestellen
 1
-Als Vergabestellen gelten ebenfalls Behörden sowie öffentliche und private
-Unternehmen, die mit ausschliesslichen oder besonderen Rechten in den Sektoren
-Wasser-, Energie-, Verkehrsversorgung oder Telekommunikation tätig sind. Sie
-unterstehen dem Dekret nur für Aufträge, die sie zur Durchführung ihrer in der
-Schweiz ausgeübten Tätigkeiten in diesen Bereichen vergeben.
+
+§ 30 * Vergabestellen
+1
+Als Vergabestellen gelten ebenfalls Behörden sowie öffentliche und private Unternehmen, die mit ausschliesslichen oder besonderen Rechten in den Sektoren Wasser-, Energie-, Verkehrsversorgung oder Telekommunikation tätig sind. Sie unterstehen dem Dekret nur für Aufträge, die sie zur Durchführung ihrer in der Schweiz
+ausgeübten Tätigkeiten in diesen Bereichen vergeben.
 2
 Staatsverträge können weitere Vergabestellen vorsehen.
 § 31
 Gesamtwert
-Bei der Berechnung des Auftragswerts ist jede Form der Abgeltung zu
-berücksichtigen.
-2
-Vergibt die Vergabestelle für die Realisierung eines Bauwerks mehrere
-Bauaufträge, so ist deren Gesamtwert massgebend. Ein Bauwerk ist das Ergebnis
-der Gesamtheit von Hoch- und Tiefbauarbeiten.
-3
-... 4)
 1
-
-1)
-
-2)
-
-3)
-
-4)
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Aufgehoben durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-15
-
-150.910
+Bei der Berechnung des Auftragswerts ist jede Form der Abgeltung zu berücksichtigen.
+2
+Vergibt die Vergabestelle für die Realisierung eines Bauwerks mehrere Bauaufträge, so ist deren Gesamtwert massgebend. Ein Bauwerk ist das Ergebnis der Gesamtheit von Hoch- und Tiefbauarbeiten.
+3
+…*
 4
+…*
 5
-
-... 1)
-... 2)
-
+…*
 § 32
 Bagatellklausel für Bauaufträge
 1
@@ -953,13 +580,13 @@ Bauaufträge, die die Vergabestelle im Rahmen der Realisierung eines Bauwerks
 vergibt, und die je einzeln den Wert von 2 Millionen Franken nicht erreichen und
 zusammengerechnet 20 % des Wertes des gesamten Bauwerks nicht überschreiten,
 fallen nicht unter die zusätzlichen Bestimmungen dieses Dekrets.
+12
 
+150.910
 2.2. Verfahrensarten
 § 33
 Prüfsystem für das selektive Verfahren; ständige Listen
-1
-Die Vergabestelle kann ein Prüfsystem einrichten, um Anbietende auf ihre
-Eignung hin zu prüfen.
+Die Vergabestelle kann ein Prüfsystem einrichten, um Anbietende auf ihre Eignung hin zu prüfen.
 2
 Die Vergabestelle kann ständige Listen über qualifizierte Anbietende führen. Das
 Prüfsystem muss garantieren, dass die Eignung von Anbietenden, die ein Gesuch um
@@ -970,10 +597,12 @@ einer angemessenen Frist in die Liste aufgenommen werden. Die eingeschriebenen
 Anbietenden sind über die Aufhebung einer Liste zu informieren. Der Ausschluss
 von eingeschriebenen Anbietenden muss schriftlich begründet werden.
 4
-Vergabestellen, die ständige Listen qualifizierter Anbietender führen,
-veröffentlichen jedes Jahr mindestens im kantonalen Amtsblatt eine
-Bekanntmachung mit den Angaben gemäss Anhang 7.
-§ 33a 3) Freihändige Vergabe
+Vergabestellen, die ständige Listen qualifizierter Anbietender führen, veröffentlichen jedes Jahr mindestens im kantonalen Amtsblatt eine Bekanntmachung mit den
+Angaben gemäss Anhang 7.
+1
+
+§ 33a * Freihändige Vergabe
+1
 Die Vergabestelle erstellt zuhanden des Departements Bau, Verkehr und Umwelt
 über jeden freihändig vergebenen Auftrag einen Bericht. Dieser enthält:
 a)
@@ -988,51 +617,33 @@ ist;
 e)
 das Datum der Veröffentlichung nach § 36.
 
-1
-
-1)
-
-2)
-
-3)
-
-16
-
-Aufgehoben durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Aufgehoben durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-150.910
 2.3. Ausschreibung
 § 34
 Form und Fristen
 1
-Jeder Auftrag, der im offenen oder selektiven Verfahren vergeben wird, ist
-mindestens im kantonalen Amtsblatt auszuschreiben. Zusätzlich erfolgt mindestens
-die Publikation der Zusammenfassung der Ausschreibung im Schweizerischen
-Handelsamtsblatt (SHAB) oder auf einer gemeinsamen elektronischen Plattform von
-Bund und Kantonen. 1)
+Jeder Auftrag, der im offenen oder selektiven Verfahren vergeben wird, ist mindestens im kantonalen Amtsblatt auszuschreiben. Zusätzlich erfolgt mindestens die
+Publikation der Zusammenfassung der Ausschreibung im Schweizerischen Handelsamtsblatt (SHAB) oder auf einer gemeinsamen elektronischen Plattform von Bund
+und Kantonen. *
 2
-Aufträge, die für einen bestimmten Zeitraum geplant sind, können gesamthaft
-ausgeschrieben werden.
+Aufträge, die für einen bestimmten Zeitraum geplant sind, können gesamthaft ausgeschrieben werden.
 3
 Vergabestellen, die ständige Listen über geeignete Anbietende führen, können
 Aufträge auch im Rahmen eines Prüfsystems nach § 33 dieses Dekrets ausschreiben.
 4
 Es gelten die Minimalfristen gemäss Anhang 6.
+
+13
+
+150.910
 § 35
 Inhalt
 Die Ausschreibung enthält mindestens die Angaben gemäss Anhang 3, gleichzeitig
 ist eine Zusammenfassung in französischer Sprache zu publizieren. Diese enthält die
 Angaben gemäss Anhang 4.
 2
-Sind bei gesamthafter Ausschreibung mehrerer Aufträge nicht alle Angaben
-gemäss Anhang 3 verfügbar, enthält die Ausschreibung mindestens diejenigen
-gemäss Anhang 4 sowie die Aufforderung an die Anbietenden, ihr Interesse bekannt
-zu geben.
+Sind bei gesamthafter Ausschreibung mehrerer Aufträge nicht alle Angaben gemäss Anhang 3 verfügbar, enthält die Ausschreibung mindestens diejenigen gemäss
+Anhang 4 sowie die Aufforderung an die Anbietenden, ihr Interesse bekannt zu
+geben.
 3
 Bei Bauaufträgen werden in den Ausschreibungsunterlagen die Stellen bezeichnet,
 welche über die am Ort der Bauausführung geltenden Arbeitsschutzbestimmungen
@@ -1043,165 +654,103 @@ oder bei deren Fehlen, die branchenüblichen Vorschriften Auskunft geben.
 2.4. Bekanntmachung
 § 36
 Veröffentlichung
-1
 Die Vergabestelle veröffentlicht spätestens 72 Tage nach erfolgtem Zuschlag eine
 Bekanntmachung mit den Angaben gemäss Anhang 8 mindestens im kantonalen
-Amtsblatt und wahlweise im Schweizerischen Handelsamtsblatt oder auf einer
-gemeinsamen elektronischen Plattform von Bund und Kantonen. 2)
+Amtsblatt und wahlweise im Schweizerischen Handelsamtsblatt oder auf einer gemeinsamen elektronischen Plattform von Bund und Kantonen. *
+1
 
-1)
-
-2)
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-
-17
-
-150.910
 2.5. Rechtsschutz
 § 37
 Aufschiebende Wirkung; Beschwerde und Beschwerdeentscheid
-1
-Die Beschwerde hat keine aufschiebende Wirkung. 1)
+Die Beschwerde hat keine aufschiebende Wirkung. *
 2
 Als Verfügungen der Vergabestelle gelten:
-a) 2) ...
-b) 3) ...
-c) 4) ...
-d) 5) ...
+a) * …
+b) * …
+c) * …
+d) * …
 e)
 Entscheid über die Aufnahme oder den Ausschluss von Anbietenden in eine
 oder aus einer der ständigen Listen über geeignete Anbietende.
 3
-... 6)
+…*
 4
-Ist der Vertrag noch nicht abgeschlossen, so kann die Beschwerdeinstanz die
-Aufhebung der Verfügung beschliessen und in der Sache selbst entscheiden oder sie
-an die Vergabestelle mit oder ohne verbindliche Anordnungen zurückweisen. 7)
+Ist der Vertrag noch nicht abgeschlossen, so kann die Beschwerdeinstanz die Aufhebung der Verfügung beschliessen und in der Sache selbst entscheiden oder sie an
+die Vergabestelle mit oder ohne verbindliche Anordnungen zurückweisen. *
+1
+
 § 38
 Schadenersatz
 1
 Die Vergabestelle haftet für Schaden, den sie durch eine rechtswidrige Verfügung
 verursacht hat.
-2
-Die Haftung ist beschränkt auf die Aufwendungen, die den Anbietenden im
-Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
-3
-Das Schadenersatzbegehren ist innert Jahresfrist, nachdem die Rechtswidrigkeit in
-einem Beschwerdeentscheid festgestellt worden ist, bei der Beschwerdeinstanz
-einzureichen.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-18
-
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Aufgehoben durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Aufgehoben durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Aufgehoben durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Aufgehoben durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Aufgehoben durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
+14
 
 150.910
+2
+
+Die Haftung ist beschränkt auf die Aufwendungen, die den Anbietenden im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
+3
+Das Schadenersatzbegehren ist innert Jahresfrist, nachdem die Rechtswidrigkeit in
+einem Beschwerdeentscheid festgestellt worden ist, bei der Beschwerdeinstanz einzureichen.
+
 2.6. Überwachung
 § 39
 Statistik
-1
 Jede Vergabestelle erstellt über die vergebenen Aufträge jährlich eine Statistik mit
-den Angaben gemäss Anhang 9 zuhanden des Baudepartementes 1). Dieses
-übermittelt eine Kopie an die zuständige Bundesstelle.
+den Angaben gemäss Anhang 9 zuhanden des Baudepartementes 1). Dieses übermittelt eine Kopie an die zuständige Bundesstelle.
+1
 
 3. Schlussbestimmungen
 § 40
 Anpassungen an übergeordnetes Recht; Schwellenwerte
-1
 Der Regierungsrat gibt die verbindlichen Schwellenwerte in Schweizer Franken für
 die Anwendung des GATT/WTO-Übereinkommens und des Abkommens zwischen
 der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über
 bestimmte Aspekte des öffentlichen Beschaffungswesens mindestens einmal jährlich
-bekannt. 2)
+bekannt. *
 2
-Der Regierungsrat passt die Schwellenwerte in den §§ 5, 8 und 24 sowie die
-zusätzlichen Bestimmungen des 2. Teils den verbindlichen Vorgaben des
-eidgenössischen oder internationalen Rechts an, wenn dabei keine erhebliche
-Entscheidungsfreiheit besteht. 3)
+Der Regierungsrat passt die Schwellenwerte in den §§ 5, 8 und 24 sowie die zusätzlichen Bestimmungen des 2. Teils den verbindlichen Vorgaben des eidgenössischen oder internationalen Rechts an, wenn dabei keine erhebliche Entscheidungsfreiheit besteht. *
 3
-... 4)
+…*
+1
+
 § 41
 Aufhebung und Änderung bisherigen Rechts
 1
-Die grossrätliche Verordnung über die Vergebung öffentlicher Arbeiten und
-Lieferungen (Submissionsverordnung) vom 16. Juli 1940 5) wird aufgehoben.
+Die grossrätliche Verordnung über die Vergebung öffentlicher Arbeiten und Lieferungen (Submissionsverordnung) vom 16. Juli 1940 2) wird aufgehoben.
 2
-Das Dekret über die Organisation des Obergerichts, des Handelsgerichts, des
-Versicherungsgerichts und des Verwaltungsgerichts (Gerichtsorganisationsdekret,
-GOD) vom 23. Juni 1987 6) wird wie folgt geändert: 7)
+Das Dekret über die Organisation des Obergerichts, des Handelsgerichts, des Versicherungsgerichts und des Verwaltungsgerichts (Gerichtsorganisationsdekret,
+GOD) vom 23. Juni 1987 3) wird wie folgt geändert: 4)
 Text im betreffenden Erlass eingefügt.
 
 1)
 2)
-
 3)
-
 4)
 
-5)
-6)
-7)
-
 Heute: Departement Bau, Verkehr und Umwelt
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
-Aufgehoben durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
-(AGS 2005 S. 652).
 AGS Bd. 4 S. 813
 AGS Bd. 12 S. 433; 1996 S. 76 (SAR 155.110)
 Inkrafttreten: 17. Februar 1997 (AGS 1997 S. 23).
 
-19
+15
 
 150.910
-
 § 42
 Übergangsbestimmungen
-1
 Dieses Dekret findet Anwendung auf alle geplanten Aufträge:
 a)
 die nach seinem Inkrafttreten ausgeschrieben werden oder
 b)
 soweit die Aufträge ohne Ausschreibung vergeben werden, über die vor dem
 Inkrafttreten noch kein Vertrag geschlossen wurde.
+1
+
 § 43
 Inkrafttreten
-Dieses Dekret ist in der Gesetzessammlung zu publizieren. Der Regierungsrat
-bestimmt den Zeitpunkt des Inkrafttretens.
-
 1
+Dieses Dekret ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Aarau, 26. November 1996
 
@@ -1216,10 +765,846 @@ Inkrafttreten: 1. Mai 1997 1)
 1)
 2)
 
-20
+16
 
 RRB vom 18. Dezember 1996 (AGS 1997 S. 23).
 RRB vom 8. Januar 1997 (AGS 1997 S. 23).
+
+150.910
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+18.01.2000
+18.01.2000
+18.01.2000
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+
+Inkrafttreten
+29.02.2000
+29.02.2000
+29.02.2000
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+
+Element
+§ 7 Abs. 4
+§8
+§ 12 Abs. 1
+Ingress
+§2
+§ 2 Abs. 2
+§ 5 Abs. 1, lit. b)
+§ 5 Abs. 1, lit. c)
+§ 5 Abs. 1, lit. d)
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 2, lit. b)
+§ 8 Abs. 2, lit. c)
+§ 8 Abs. 3, lit. b)
+§ 8 Abs. 3, lit. c)
+§ 8 Abs. 3, lit. d)
+§ 8 Abs. 3, lit. e)
+§ 8 Abs. 3, lit. f)
+§ 8 Abs. 3, lit. g)
+§ 8 Abs. 3, lit. h)
+§ 8 Abs. 3, lit. i)
+§ 8 Abs. 3, lit. j)
+§ 8 Abs. 3, lit. k)
+§ 8 Abs. 3, lit. l)
+§ 8 Abs. 3, lit. m)
+§ 8 Abs. 5
+§ 8a
+Titel 1.4.
+§9
+§ 10
+§ 14
+§ 15 Abs. 2
+§ 16 Abs. 3
+§ 17 Abs. 2
+§ 17 Abs. 4
+§ 17 Abs. 5
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 20 Abs. 2
+§ 21 Abs. 1, lit. b)
+§ 22 Abs. 2, lit. c)
+§ 22 Abs. 2, lit. d)
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 25 Abs. 4
+§ 26
+§ 27
+§ 28 Abs. 1, lit. g)
+§ 28 Abs. 1, lit. h)
+Titel 1.13.
+§ 28a
+Titel 2.
+§ 29 Abs. 1
+§ 30
+§ 31 Abs. 3
+§ 31 Abs. 4
+§ 31 Abs. 5
+§ 33a
+
+Änderung
+eingefügt
+totalrevidiert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+
+AGS Fundstelle
+AGS 2000 S. 33
+AGS 2000 S. 33
+AGS 2000 S. 33
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+
+17
+
+150.910
+Beschluss
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+11.12.2007
+11.12.2007
+11.12.2007
+23.03.2010
+
+18
+
+Inkrafttreten
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+
+Element
+§ 34 Abs. 1
+§ 36 Abs. 1
+§ 37 Abs. 1
+§ 37 Abs. 2, lit. a)
+§ 37 Abs. 2, lit. b)
+§ 37 Abs. 2, lit. c)
+§ 37 Abs. 2, lit. d)
+§ 37 Abs. 3
+§ 37 Abs. 4
+§ 40 Abs. 1
+§ 40 Abs. 2
+§ 40 Abs. 3
+§4
+§ 23
+§ 24 Abs. 1
+§ 25 Abs. 4
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2008 S. 391
+AGS 2008 S. 391
+AGS 2008 S. 391
+AGS 2010/5-8
+
+150.910
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+§2
+§ 2 Abs. 2
+§4
+§ 5 Abs. 1, lit. b)
+§ 5 Abs. 1, lit. c)
+§ 5 Abs. 1, lit. d)
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 7 Abs. 4
+§8
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 2, lit. b)
+§ 8 Abs. 2, lit. c)
+§ 8 Abs. 3, lit. b)
+§ 8 Abs. 3, lit. c)
+§ 8 Abs. 3, lit. d)
+§ 8 Abs. 3, lit. e)
+§ 8 Abs. 3, lit. f)
+§ 8 Abs. 3, lit. g)
+§ 8 Abs. 3, lit. h)
+§ 8 Abs. 3, lit. i)
+§ 8 Abs. 3, lit. j)
+§ 8 Abs. 3, lit. k)
+§ 8 Abs. 3, lit. l)
+§ 8 Abs. 3, lit. m)
+§ 8 Abs. 5
+§ 8a
+Titel 1.4.
+§9
+§ 10
+§ 12 Abs. 1
+§ 14
+§ 15 Abs. 2
+§ 16 Abs. 3
+§ 17 Abs. 2
+§ 17 Abs. 4
+§ 17 Abs. 5
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 20 Abs. 2
+§ 21 Abs. 1, lit. b)
+§ 22 Abs. 2, lit. c)
+§ 22 Abs. 2, lit. d)
+§ 23
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 25 Abs. 4
+§ 25 Abs. 4
+§ 26
+§ 27
+§ 28 Abs. 1, lit. g)
+§ 28 Abs. 1, lit. h)
+Titel 1.13.
+§ 28a
+Titel 2.
+§ 29 Abs. 1
+§ 30
+
+Beschluss
+18.10.2005
+18.10.2005
+18.10.2005
+11.12.2007
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.01.2000
+18.01.2000
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.01.2000
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+11.12.2007
+11.12.2007
+18.10.2005
+18.10.2005
+18.10.2005
+23.03.2010
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+
+Inkrafttreten
+31.12.2005
+31.12.2005
+31.12.2005
+01.01.2009
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+29.02.2000
+29.02.2000
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+29.02.2000
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+01.01.2009
+01.01.2009
+31.12.2005
+31.12.2005
+31.12.2005
+01.01.2011
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+
+Änderung
+geändert
+Titel geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+totalrevidiert
+
+AGS Fundstelle
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2008 S. 391
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2000 S. 33
+AGS 2000 S. 33
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2000 S. 33
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2008 S. 391
+AGS 2008 S. 391
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2010/5-8
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+
+19
+
+150.910
+Element
+§ 31 Abs. 3
+§ 31 Abs. 4
+§ 31 Abs. 5
+§ 33a
+§ 34 Abs. 1
+§ 36 Abs. 1
+§ 37 Abs. 1
+§ 37 Abs. 2, lit. a)
+§ 37 Abs. 2, lit. b)
+§ 37 Abs. 2, lit. c)
+§ 37 Abs. 2, lit. d)
+§ 37 Abs. 3
+§ 37 Abs. 4
+§ 40 Abs. 1
+§ 40 Abs. 2
+§ 40 Abs. 3
+
+20
+
+Beschluss
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+18.10.2005
+
+Inkrafttreten
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+31.12.2005
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+
+AGS Fundstelle
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
+AGS 2005 S. 652
 
 150.910
 
@@ -1296,142 +1681,6 @@ Zentrale Produkteklassifikation der UNO vom 15. November 1990
 2
 
 Anhang 1
-
-150.910
-
-Anhang 10
-
-Anhang 10 1)
-
-Schwellenwerte im Staatsvertragsbereich
-a) Government Procurement Agreement GPA (WTOÜbereinkommen über das öffentliche Beschaffungswesen)
-Vergabestelle
-
-Kantone
-Behörden und öffentliche Unternehmen in
-den Sektoren Wasser,
-Energie, Verkehr und
-Telekommunikation
-
-1)
-
-Auftragswert CHF
-(Auftragswert SZR)
-Bauarbeiten
-(Gesamtwert)
-
-Lieferungen
-
-Dienstleistungen
-
-9'575'000
-(5'000'000)
-
-383'000
-(200'000)
-
-383'000
-(200'000)
-
-9'575'000
-(5'000'000)
-
-766'000
-(400'000)
-
-766'000
-(400'000)
-
-Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005 (AGS
-2005 S. 652).
-
-1
-
-150.910
-
-Anhang 10
-
-b) Gemäss Bilateralem Abkommen zwischen der
-Schweizerischen Eidgenossenschaft und der Europäischen
-Gemeinschaft sind auch folgende Vergabestellen dem
-Staatsvertragsbereich unterstellt:
-Vergabestelle
-
-Bauarbeiten
-(Gesamtwert)
-
-Lieferungen
-
-Dienstleistungen
-
-9'575'000
-(6'000'000)
-
-383'000
-(240'000)
-
-383'000
-(240'000)
-
-Private Unternehmen
-mit ausschliesslichen
-oder besonderen Rechten in den Sektoren
-Wasser, Energie und
-Verkehr (inkl. Drahtseilbahnen und Skiliftanlagen)
-
-9'575'000
-(6'000'000)
-
-766'000
-(480'000)
-
-766'000
-(480'000)
-
-Öffentliche sowie aufgrund eines besonderen
-oder ausschliesslichen
-Rechts tätige private
-Unternehmen
-im
-Bereich des Schienenverkehrs und der
-Gas- und Wärmeversorgung
-
-8'000'000
-(5'000'000)
-
-640'000
-(400'000)
-
-640'000
-(400'000)
-
-Öffentliche sowie aufgrund eines besonderen
-oder ausschliesslichen
-Rechts tätige private
-Unternehmen
-im
-Bereich
-der
-Telekommunikation
-
-8'000'000
-(5'000'000)
-
-960'000
-(600'000)
-
-960'000
-(600'000)
-
-Gemeinden
-Bezirke
-
-2
-
-Auftragswert CHF
-(Auftragswert EURO)
-
-/
 
 150.910
 
@@ -1526,22 +1775,24 @@ Stadt- und Landschaftsplanung
 
 150.910
 
+Anhang 2
+
 Dienstleistungsaufträge nach
 § 6 Abs. 1 lit. c:
-
-Anhang 2
 
 Zentrale Produkteklassifikation (CPC)
 Referenz-Nr.
 
 12.
 
-Technische Beratung und Planung, 867
+Technische Beratung und Planung,
 integrierte technische Leistungen,
 zugehörige wissenschaftliche und
 technische Beratung, technische
 Versuche und Analysen bei
 Bauvorhaben
+
+867
 
 13.
 
@@ -1551,12 +1802,14 @@ zwecks Erarbeitung von Lösungsvorschlägen)
 
 14.
 
-Technische Beratung und Planung, 867
+Technische Beratung und Planung,
 integrierte technische Leistungen,
 zugehörige wissenschaftliche und
 technische Beratung, technische
 Versuche und Analysen, soweit
 nicht Bauvorhaben betreffend
+
+867
 
 15.
 
@@ -1590,7 +1843,6 @@ Anhang 3
 150.910
 
 Anhang 3
-
 Angaben für die öffentliche Ausschreibung im offenen oder selektiven Verfahren:
 1.
 2.
@@ -1607,18 +1859,6 @@ Angaben für die öffentliche Ausschreibung im offenen oder selektiven Verfahren
 
 1)
 
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
 Name und Anschrift der Vergabestelle;
 Gegenstand und Umfang des Auftrags;
 Auftragsart;
@@ -1626,29 +1866,18 @@ Verfahrensart;
 Eignungskriterien und die zulässigen Nachweise;
 Zuschlagskriterien in der Reihenfolge ihrer Bedeutung und mit ihrer
 Gewichtung; 1)
-voraussichtlicher Zeitpunkt der Ausführung oder Lieferung; 2)
-Sprache oder Sprachen des Angebotes; 3)
+voraussichtlicher Zeitpunkt der Ausführung oder Lieferung; 1)
+Sprache oder Sprachen des Angebotes; 1)
 Anschrift und Frist für das Einreichen der Angebote und Anträge auf
-Teilnahme; 4)
-Anschrift und Frist für den Bezug der Ausschreibungsunterlagen; 5)
-Höhe der zu entrichtenden Beträge für den Bezug der Ausschreibungsunterlagen sowie die Zah
+Teilnahme; 1)
+Anschrift und Frist für den Bezug der Ausschreibungsunterlagen; 1)
+Höhe der zu entrichtenden Beträge für den Bezug der
+Ausschreibungsunterlagen sowie die Zahlungsbedingungen; 1)
 Hinweis, ob der Auftrag unter das GATT-Übereinkommen über das
-öffentliche Beschaffungswesen fällt. 7)
+öffentliche Beschaffungswesen fällt. 1)
 
-Fassung gemäss Dekret vom 18. Januar 2000, in Kraft seit 29. Februar 2000 (AGS 2000 S.
-33).
-Fassung gemäss Dekret vom 18. Januar 2000, in Kraft seit 29. Februar 2000 (AGS 2000 S.
-33).
-Fassung gemäss Dekret vom 18. Januar 2000, in Kraft seit 29. Februar 2000 (AGS 2000 S.
-33).
-Fassung gemäss Dekret vom 18. Januar 2000, in Kraft seit 29. Februar 2000 (AGS 2000 S.
-33).
-Fassung gemäss Dekret vom 18. Januar 2000, in Kraft seit 29. Februar 2000 (AGS 2000 S.
-33).
-Fassung gemäss Dekret vom 18. Januar 2000, in Kraft seit 29. Februar 2000 (AGS 2000 S.
-33).
-Fassung gemäss Dekret vom 18. Januar 2000, in Kraft seit 29. Februar 2000 (AGS 2000 S.
-33).
+Fassung gemäss Dekret vom 18. Januar 2000, in Kraft seit 29. Februar 2000 (AGS 2000
+S. 33).
 
 1
 
@@ -1663,7 +1892,6 @@ Anhang 4
 150.910
 
 Anhang 4
-
 Die Zusammenfassung der Ausschreibung enthält mindestens folgende Angaben:
 1.
 2.
@@ -1686,7 +1914,6 @@ Anhang 5
 150.910
 
 Anhang 5
-
 Inhalt für die in einem offenen oder selektiven Verfahren abgegebenen
 Ausschreibungsunterlagen:
 1.
@@ -1737,7 +1964,6 @@ Anhang 6
 150.910
 
 Anhang 6
-
 Minimalfristen für die Angebotseinreichung nach GATT-Übereinkommen:
 Die Fristen dürfen nicht kürzer sein als:
 a)
@@ -1878,3 +2104,143 @@ Vorschriften des GATT-Übereinkommens vergeben wurden.
 2
 
 Anhang 9
+
+150.910
+
+Anhang 10
+
+Anhang 10 1)
+
+Schwellenwerte im Staatsvertragsbereich 2)
+a) Government Procurement Agreement GPA (WTOÜbereinkommen über das öffentliche Beschaffungswesen)
+Vergabestelle
+
+Kantone
+Behörden und öffentliche Unternehmen in
+den Sektoren Wasser,
+Energie, Verkehr und
+Telekommunikation
+
+1)
+
+2)
+
+Auftragswert CHF
+(Auftragswert SZR)
+Bauarbeiten
+(Gesamtwert)
+
+Lieferungen
+
+Dienstleistungen
+
+8'700'000
+(5'000'000)
+
+350'000
+(200'000)
+
+350'000
+(200'000)
+
+8'700'000
+(5'000'000)
+
+700'000
+(400'000)
+
+700'000
+(400'000)
+
+Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
+(AGS 2005 S. 652).
+Gemäss Beschluss vom 23. Juni 2010 des interkantonalen Organs für das öffentliche
+Beschaffungswesen, in Kraft seit 1. Juli 2010.
+
+1
+
+150.910
+
+Anhang 10
+
+b) Gemäss Bilateralem Abkommen zwischen der
+Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft sind auch folgende Vergabestellen dem
+Staatsvertragsbereich unterstellt:
+Vergabestelle
+
+Bauarbeiten
+(Gesamtwert)
+
+Lieferungen
+
+Dienstleistungen
+
+8'700'000
+(6'000'000)
+
+350'000
+(240'000)
+
+350'000
+(240'000)
+
+Private Unternehmen
+mit ausschliesslichen
+oder besonderen Rechten in den Sektoren
+Wasser, Energie und
+Verkehr (inkl. Drahtseilbahnen und Skiliftanlagen)
+
+8'700'000
+(6'000'000)
+
+700'000
+(480'000)
+
+700'000
+(480'000)
+
+Öffentliche sowie aufgrund eines besonderen
+oder ausschliesslichen
+Rechts tätige private
+Unternehmen
+im
+Bereich des Schienenverkehrs und der
+Gas- und Wärmeversorgung
+
+8'000'000
+(5'000'000)
+
+640'000
+(400'000)
+
+640'000
+(400'000)
+
+Öffentliche sowie aufgrund eines besonderen
+oder ausschliesslichen
+Rechts tätige private
+Unternehmen
+im
+Bereich
+der
+Telekommunikation
+
+8'000'000
+(5'000'000)
+
+960'000
+(600'000)
+
+960'000
+(600'000)
+
+Gemeinden
+Bezirke
+
+2
+
+Auftragswert CHF
+(Auftragswert EURO)
+
+/
