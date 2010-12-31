@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "814.11"
 title: "LOI sur la gestion des déchets"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/124971/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124980/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22411"
 format: "pdf"
 ---
 
-Adopté le 05.09.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2009 (en vigueur)
+Adopté le 05.09.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur la gestion des déchets
@@ -573,10 +573,13 @@ Art. 35
 
 Hypothèque légale
 
+2
+
 1
 
 Les créances en recouvrement des frais d'intervention et en restitution des subventions sont garanties par une hypothèque
-légale privilégiée grevant le fonds concerné, conformément aux articles 188 à 190 de la loi d'introduction du Code civil.
+A
+légale privilégiée grevant le fond concerné, conformément au code de droit privé judiciaire vaudois .
 Art. 36
 
 Dispositions pénales
@@ -673,7 +676,7 @@ Tableau des modifications ( LGD )
 814.11
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2011
 
 Loi sur la gestion des déchets (LGD)
 du 05.09.2006
@@ -732,11 +735,38 @@ Art.
 
 Alinéa(s)
 
+814.11-03
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
+(RA/FAO 13.07.2012)
+
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 11.09.2012)
+
+bloc le 03.07.2012
+Actes liés
+Art.
+30a
+39a
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
+
+historique
 historique
 
 Tableau des commentaires (LGD)
@@ -826,5 +856,5 @@ Art. 36
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
 Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
