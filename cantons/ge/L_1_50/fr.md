@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 50"
 title: "Loi sur le remembrement foncier urbain"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/177034/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31562"
 format: "pdf"
 ---
@@ -208,17 +208,17 @@ Décision
 2 Elle tranche simultanément toutes les questions relatives à un remembrement foncier déterminé.
 3 Les décisions sont communiquées au département et à l’entreprise de remembrement.
 
-§ 2 Recours au Tribunal administratif (3)
+§ 2 Recours à la chambre administrative de la Cour de justice (11)
 Art. 39(3) Recours
-Les décisions de la commission d’estimation peuvent faire l’objet d’un recours au Tribunal administratif.
-Art. 40 Compétences du Tribunal administratif
-La compétence du Tribunal administratif (3) est limitée à l’examen des questions soumises à la commission d’estimation en conformité de l’article 36.
+Les décisions de la commission d’estimation peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).
+Art. 40 Compétences de la chambre administrative de la Cour de justice (11)
+La compétence de la chambre administrative de la Cour de justice (11) est limitée à l’examen des questions soumises à la commission d’estimation en conformité de l’article 36.
 Art. 41 Appel en cause
 Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier et dont la situation peut être modifiée selon les conclusions du recourant doit
-être appelée en cause, soit par le recourant, soit d’office par le Tribunal administratif.(3)
+être appelée en cause, soit par le recourant, soit d’office par la chambre administrative de la Cour de justice(11).(3)
 Art. 42 Procédure
 1 Les dispositions des articles 50, 71 et 74 de la loi sur l’expropriation sont applicables par analogie. (3)
-2 Le Tribunal administratif tranche simultanément toutes les questions relatives à un remembrement foncier déterminé. (3)
+2 La chambre administrative de la Cour de justice (11) tranche simultanément toutes les questions relatives à un remembrement foncier déterminé. (3)
 3 Les décisions sont communiquées au département et à l’entreprise de remembrement.
 
 Section 3 Approbation des tableaux définitifs des échanges
@@ -234,7 +234,7 @@ Art. 45 Etablissement et envoi
 Après l’homologation prévue à l’article 44, le département notifie à chaque intéressé un bordereau pour le montant de ses participations aux opérations de remembrement foncier.
 Art. 46 Opposition
 1 Si le bordereau n’est pas conforme au tableau d’échange dressé en application de la présente loi, il peut être frappé d’opposition dans les 10 jours à compter de sa réception.
-2 Cette opposition est formée par voie de procédure sommaire devant la Cour de justice qui statue selon les règles de la loi de procédure civile.
+2 Cette opposition est formée devant la chambre civile de la Cour de justice qui statue selon les règles de la procédure sommaire. (10)
 Art. 47 Force exécutoire
 1 Le bordereau notifié par le département en application de l’article 45 est assimilé aux jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la
 faillite s’il n’a pas été frappé d’opposition dans le délai légal ou si cette opposition a été écartée par l’instance judiciaire.
@@ -254,8 +254,8 @@ code civil).
 Naissance
 
 2 L’hypothèque prend naissance, sans inscription, à la date de l’ouverture de l’enquête publique ou, lorsque celle-ci n’a pas lieu, dès la notification prévue à l’article 30. Elle est en 1 er
-rang, en concours avec les autres hypothèques légales de droit public et prime tout autre gage immobilier et charge foncière.
 
+rang, en concours avec les autres hypothèques légales de droit public et prime tout autre gage immobilier et charge foncière.
 Répartition
 
 3 L’hypothèque légale grève chaque immeuble à concurrence de la participation financière imposée à son propriétaire.
@@ -344,8 +344,8 @@ L’entrée en possession des nouveaux immeubles a lieu lors de l’entrée en v
 Art. 64 Par décision du Conseil d’Etat
 1 Le Conseil d’Etat peut, dès l’approbation du projet de remembrement foncier, avancer ou différer la mise en possession des nouveaux immeubles.
 2 Toutefois, l’entrée en possession anticipée des immeubles dont les propriétaires sont évincés ne peut avoir lieu que selon les modalités des articles 81 b, lettres b et c, et 81 c à 81 e
-de la loi sur l’expropriation.
 
+de la loi sur l’expropriation.
 Art. 65 Notification
 Le département notifie aux intéressés la décision du Conseil d’Etat relative à l’entrée en possession et, en cas d’entrée en possession anticipée, saisit la commission d’estimation ou la
 Cour de justice.
@@ -354,11 +354,11 @@ Titre III Remembrement foncier par voie d’expropriation
 Chapitre I Dispositions applicables
 Art. 66 Loi sur l’expropriation
 A moins que la présente loi n’en dispose autrement, la loi sur l’expropriation est applicable à l’exclusion toutefois :
-a) des articles 1 à 5, 12 et 13 du titre I : Droits d’expropriation,
-b) du titre III : Mesures préalables à l’expropriation, en entier,
-c) de l’article 43 du titre IV : Commission d’estimation,
-d) des articles 62, lettre a, et 71 du titre VI : Recours au Tribunal administratif, (4)
-e) des articles 80 et 81a du titre VII : Exécution,
+a) des articles 1 à 5, 12 et 13 du titre I : Droits d’expropriation;
+b) du titre III : Mesures préalables à l’expropriation, en entier;
+c) de l’article 43 du titre IV : Commission d’estimation;
+d) des articles 62, lettre a, et 71 du titre VI : Recours à la chambre administrative de la Cour de justice (11);(4)
+e) des articles 80 et 81a du titre VII : Exécution;
 f) du titre VIII : Dispositions diverses et finales, en entier.
 
 Chapitre II Indemnité d’expropriation et estimation des terrains
@@ -421,18 +421,18 @@ qui sont intervenus au cours de l’enquête publique.
 Section 2 Expropriation
 Art. 79(1) Dispositions applicables et recours
 1 Sous réserve des dispositions de la présente section, la procédure prévue par le titre V de la loi sur l’expropriation est applicable. (5)
-2 Les décisions de la commission cantonale de conciliation et d’estimation peuvent faire l’objet d’un recours au Tribunal administratif. (3)
-3 L’article 50 de la loi sur l’expropriation est applicable devant le Tribunal administratif. (5)
+2 Les décisions de la commission cantonale de conciliation et d’estimation peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).(3)
+3 L’article 50 de la loi sur l’expropriation est applicable devant la chambre administrative de la Cour de justice (11).(5)
 Art. 80 Dépôt des dossiers
-Le département transmet à la commission d’estimation le dossier de tous les cas figurant au tableau prévu à l’article 77, lettre c, soit pour déterminer le montant des indemnités, soit
 
+Le département transmet à la commission d’estimation le dossier de tous les cas figurant au tableau prévu à l’article 77, lettre c, soit pour déterminer le montant des indemnités, soit
 pour faire homologuer les conventions amiables.
 Art. 81 Transaction
-1 Toute transaction amiable ou conciliatoire doit être homologuée soit par la commission d’estimation, soit par le Tribunal administratif. (5)
+1 Toute transaction amiable ou conciliatoire doit être homologuée soit par la commission d’estimation, soit par la chambre administrative de la Cour de justice (11).(5)
 2 Le procès-verbal d’homologation doit indiquer séparément les divers éléments de l’indemnité; il a même valeur que les décisions définitives de l’instance qui l’a homologué.
 Art. 82(1)
 Art. 83 Décision
-La commission d’estimation ou le Tribunal administratif (5) tranche simultanément toutes les questions relatives à une opération d’expropriation déterminée.
+La commission d’estimation ou la chambre administrative de la Cour de justice (11) tranche simultanément toutes les questions relatives à une opération d’expropriation déterminée.
 
 Section 3 Estimation des nouveaux immeubles
 § 1 Recours à la commission d’estimation
@@ -450,18 +450,18 @@ Décision
 
 3 Les décisions sont communiquées au département et à l’entreprise de remembrement.
 
-§ 2 Recours au Tribunal administratif (3)
+§ 2 Recours à la chambre administrative de la Cour de justice (11)
 Art. 86 Recours
-Les décisions de la commission d’estimation peuvent faire l’objet d’un recours au Tribunal administratif. (3)
+Les décisions de la commission d’estimation peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).(3)
 Art. 87 Compétence
-1 La compétence du Tribunal administratif (3) est limitée à l’examen des questions soumises à la commission d’estimation en conformité de l’article 85.
+1 La compétence de la chambre administrative de la Cour de justice (11) est limitée à l’examen des questions soumises à la commission d’estimation en conformité de l’article 85.
 Procédure
 
-2 L’article 50 de la loi sur l’expropriation est applicable devant le Tribunal administratif. (3)
+2 L’article 50 de la loi sur l’expropriation est applicable devant la chambre administrative de la Cour de justice (11).(3)
 Décision
 
-3 Le Tribunal administratif (3) tranche simultanément les recours interjetés en application du présent paragraphe et les questions qui lui ont été soumises dans la procédure
-d’expropriation.
+3 La chambre administrative de la Cour de justice (11) tranche simultanément les recours interjetés en application du présent paragraphe et les questions qui lui ont été soumises dans
+la procédure d’expropriation.
 4 Les décisions sont communiquées au département et à l’entreprise de remembrement.
 
 § 3 Approbation du tableau définitif des estimations
@@ -470,7 +470,7 @@ Art. 88 Tableau définitif
 nouveaux immeubles.
 2 Le tableau définitif est porté à la connaissance des propriétaires intéressés qui, dans le délai de 10 jours, peuvent faire valoir leurs observations.
 Art. 89 Homologation
-A l’échéance du délai prévu à l’article 88, alinéa 2, le tableau définitif est soumis pour homologation au Tribunal administratif. (3)
+A l’échéance du délai prévu à l’article 88, alinéa 2, le tableau définitif est soumis pour homologation à la chambre administrative de la Cour de justice (11).(3)
 
 Chapitre IV Distribution des nouveaux immeubles
 Section 1 Biens des collectivités publiques
@@ -691,8 +691,8 @@ Titre VII Dispositions finales et transitoires
 Art. 130 Notifications
 1 Les notifications et communications officielles prescrites par la présente loi sont faites par lettre recommandée.
 2 Les propriétaires d’immeubles ou titulaires de droits domiciliés hors du canton ne peuvent invoquer le défaut de réception de l’avis s’ils n’ont pas de mandataire à Genève.
-Art. 131 Computation des délais
-Les dispositions de la loi de procédure civile relatives à la computation des délais sont applicables.
+Art. 131 (10) Computation des délais
+Les dispositions du code de procédure civile suisse relatives à la computation des délais sont applicables.
 Art. 132 Règlement
 Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi.
 
@@ -700,43 +700,17 @@ RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 L 1 50
 
 L sur le remembrement foncier urbain
 
-Date d'adoption
-
-Entrée en vigueur
-
-11.06.1965
-
-24.07.1965
-
-06.12.1968
-
-01.03.1969
-
-09.10.1969
-29.05.1970
-
-01.01.1970
-21.06.1971
-
-30.04.1971
-18.03.1972
-18.04.1975
-
-22.06.1971
-29.04.1972
-31.05.1975
-
-14.04.1988
-28.04.1994
-30.05.2006
-
-11.06.1988
-25.06.1994
-30.05.2006
+11.06.1965 24.07.1965
 
 Modifications :
 1. n.t. : 42/1, 79;
@@ -752,3 +726,25 @@ n.t. : intitulé de la loi, 2-4, 5-8, 13, 29
 7. n.t. : 2
 8. n.t. : dénomination du département (10/1)
 9. n.t. : rectification selon 7C/1, B 2 05 (10)
+10. n.t. : 46/2, 131
+11. n.t. : rectification selon 7C/1, B 2 05 (paragraphe 2 de la section 2 du chap. II du titre II, 39, 40 (note), 40, 41, 42/2, 66/d, 79/2, 79/3, 81/1, 83, paragraphe 2 de la
+section 3 du chap. III du titre III, 86, 87/1, 87/2, 87/3, 89)
+
+06.12.1968 01.03.1969
+09.10.1969 01.01.1970
+29.05.1970 21.06.1971
+
+30.04.1971 22.06.1971
+18.03.1972 29.04.1972
+18.04.1975 31.05.1975
+14.04.1988
+28.04.1994
+30.05.2006
+28.11.2010
+01.01.2011
+
+11.06.1988
+25.06.1994
+30.05.2006
+01.01.2011
+01.01.2011
