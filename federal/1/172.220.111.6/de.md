@@ -4,8 +4,8 @@ sr: "172.220.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/453"
 title: "Verordnung vom 17. Oktober 2001 über die auf Amtsdauer gewählten Angestellten (Amtsdauerverordnung)"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/453/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-453-20090201-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/453/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-453-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die auf Amtsdauer gewählten Angestellten
 (Amtsdauerverordnung)
-vom 17. Oktober 2001 (Stand am 1. Februar 2009)
+vom 17. Oktober 2001 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001 (BPG),
@@ -34,18 +34,15 @@ diese auf Amtsdauer gewählt werden und soweit die Bundesversammlung
 und das Bundesgericht diese Anstellungen nicht selbst regeln (Art. 9 Abs. 4
 BPG);
 
-d.
+d.3 den Oberauditor der Armee und die Staatsanwälte und Staatsanwältinnen des
+Bundes (Art. 9 Abs. 5 BPG und Art. 22 Abs. 2 des Strafbehördenorganisationsgesetzes vom 19. März 20104);
+e.
 
-den Oberauditor der Armee, den Bundesanwalt oder die Bundesanwältin, die
-stellvertretenden Bundesanwälte und Bundesanwältinnen sowie die Staatsanwälte und Staatsanwältinnen des Bundes und deren Stellvertreter und
-Stellvertreterinnen (Art. 9 Abs. 5 BPG und Art. 32 Abs. 1 Bundespersonalverordnung vom 3. Juli 20013; BPV);
+…5
 
-e.4 die eidgenössischen Untersuchungsrichterinnen und Untersuchungsrichter
-(Art. 15 Abs. 1 Bst. e Strafgerichtsgesetz vom 4. Okt. 20025).
-2 Soweit
+2 Soweit diese Verordnung keine besonderen Regelungen enthält, ist die Bundesper-
 
-diese Verordnung keine besonderen Regelungen enthält, ist die BPV
-anwendbar.
+sonalverordnung vom 3. Juli 20016 (BPV) anwendbar.
 Art. 2
 
 Begründung des Arbeitsverhältnisses und Amtsdauer
@@ -63,13 +60,17 @@ SR 172.220.1
 Aufgehoben durch Anhang Ziff. 3 der V vom 7. Sept. 2005, mit Wirkung seit 1. Jan. 2007
 (AS 2005 4595).
 3
-SR 172.220.111.3
+Fassung gemäss Anhang der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5793).
 4
-Eingefügt durch Anhang Ziff. 3 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
-des Personals des Bundesstrafgerichts und des Bundesverwaltungsgerichts, in Kraft seit
-1. Nov. 2003 (SR 172.220.117).
-5
 SR 173.71
+5
+Eingefügt durch Anhang Ziff. 3 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
+des Personals des Bundesstrafgerichts und des Bundesverwaltungsgerichts (AS 2003
+3669). Aufgehoben durch den Anhang der V vom 24. Nov. 2010, mit Wirkung seit
+1. Jan. 2011 (AS 2010 5793).
+6
+SR 172.220.111.3
 
 1
 
@@ -103,7 +104,7 @@ f.
 
 die Vorsorgeeinrichtung und den Vorsorgeplan.
 
-4 Die Amtsdauer richtet sich nach Artikel 32 Absatz 2 BPV6 oder nach den spezial-
+4 Die Amtsdauer richtet sich nach Artikel 32 Absatz 2 BPV7 oder nach den spezial-
 
 gesetzlichen Bestimmungen.
 Art. 3
@@ -115,18 +116,18 @@ Beendigung des Arbeitsverhältnisses
 schriftlichen Auflösungsvertrag jederzeit auf jeden Zeitpunkt auflösen.
 2 Die einseitige Beendigung des Arbeitsverhältnisses durch die Wahlbehörde oder
 
-die angestellte Person richtet sich nach Artikel 32 Absätze 3–5 BPV7.
+die angestellte Person richtet sich nach Artikel 32 Absätze 3–5 BPV8.
 Art. 4
 
 Lohn
 
 1 Die Wahlbehörde bestimmt in der Wahlverfügung die Lohnklasse nach Artikel 36
 
-BPV8 und den Anfangslohn nach Artikel 37 BPV.
+BPV9 und den Anfangslohn nach Artikel 37 BPV.
 2 Der Lohn erhöht sich auf den 1. Januar jedes Jahres um drei Prozent des Höchst-
 
-betrages der verfügten Lohnklasse, bis er diesen Höchstbetrag erreicht.9
-3 Es werden keine Leistungsprämien nach Artikel 49 BPV ausgerichtet.10
+betrages der verfügten Lohnklasse, bis er diesen Höchstbetrag erreicht.10
+3 Es werden keine Leistungsprämien nach Artikel 49 BPV ausgerichtet.11
 
 Art. 5
 
@@ -134,11 +135,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-6
 7
 8
 9
 10
+11
 
 2
 
