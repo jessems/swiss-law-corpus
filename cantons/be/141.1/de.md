@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/129169/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/129182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -1569,8 +1569,9 @@ kantonalen Geschwornen dauert in allen Fällen bis zum 31. Dezember 1982.
 Art. 99
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Gesetz vom 31. Januar 1909 über die Organisation der Gerichtsbehörden [Aufgehoben durch G
-vom 14. 3. 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen; BSG 161.1],
+1. Gesetz vom 31. Januar 1909 über die Organisation der Gerichtsbehörden [Aufgehoben, jetzt G
+vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft; BSG 161.1],
+
 2. Gemeindegesetz vom 20. Mai 1973 [Aufgehoben durch Gemeindegesetz vom 16.3.1998; BSG
 170.11],
 3. Gesetz vom 3. Dezember 1961 über das Fürsorgewesen [Aufgehoben durch Sozialhilfegesetz vom
@@ -1652,7 +1653,7 @@ Anhang 2 [Eingefügt am 30. 11. 2008]
 Zu Artikel 24b GPR
 Der in Artikel 24b bezeichnete Wahlkreis Mittelland-Süd besteht aus den folgenden Einwohnergemeinden:
 1. ... [Aufgehoben am 24. 2. 2009]
-2. Albligen,
+2. ... [Aufgehoben am 19. 10. 2010]
 3. Arni (BE),
 4. Belp,
 5. Belpberg,
@@ -1683,8 +1684,8 @@ Der in Artikel 24b bezeichnete Wahlkreis Mittelland-Süd besteht aus den folgend
 30. Mühlethurnen,
 31. Münsingen,
 32. Niederhünigen,
-33. Niedermuhlern,
 
+33. Niedermuhlern,
 34. Noflen,
 35. Oberbalm,
 36. Oberdiessbach,
@@ -1701,7 +1702,7 @@ Der in Artikel 24b bezeichnete Wahlkreis Mittelland-Süd besteht aus den folgend
 47. Tägertschi,
 48. Toffen,
 49. Trimstein,
-50. Wahlern,
+50. Schwarzenburg, [Fassung vom 19. 10. 2010]
 51. Wald (BE),
 52. Walkringen,
 53. Wichtrach,
@@ -1727,9 +1728,9 @@ BAG 94–67, in Kraft am 1. 1. 1995
 24.3.1994 G
 BAG 94–90, in Kraft am 1. 11. 1994 [RRB Nr. 2818 vom 7. 9. 1994]
 8.5.1995 G
+
 über das öffentliche Dienstrecht, BAG 95–78 (II.), in Kraft am 1. 1. 1996
 14.3.1995 G
-
 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen, BAG 95–64 (Art. 111), in Kraft am 1.
 1. 1996 bzw. am 1. 1. 1997 [RRB Nr. 2348 vom 6. 9. 1995]
 10.3.1997 G
@@ -1779,4 +1780,7 @@ Inkrafttretens des GSOG hin.
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
 am 1. 1. 2010
 24.3.2010 G
+
 Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
+19.10.2010 GRB
+BAG 10–111, in Kraft am 1. 1. 2011
