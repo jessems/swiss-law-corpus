@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "133.11.1"
 title: "RÈGLEMENT d'application de la loi du 17 novembre 1975 sur la police cantonale"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/96109/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/96111/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18970"
 format: "pdf"
 ---
 
-Adopté le 30.06.1976, entrée en vigueur le 01.07.1976 - Etat au 01.01.2007 (en vigueur)
+Adopté le 30.06.1976, entrée en vigueur le 01.07.1976 - Etat au 01.01.2011 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 17 novembre 1975 sur la police cantonale
@@ -68,47 +68,75 @@ laboratoires, les commissaires adjoints et les inspecteurs principaux.
 
 Art. 3
 
-Fonctionnaires supérieurs de police au sens du CPP
+Compétences spéciales de police judiciaire (art. 7a LPJu)
 
-8
+8, 13
 
 1
 
-Sont fonctionnaires supérieurs de police spécialement désignés par le Conseil d'Etat au sens des articles 168, alinéa 3,
+Les agents ou officiers de police énumérés ci-dessous peuvent ordonner les mesures de contrainte suivantes (art. 7a,
 A
-et 186 du Code de procédure pénale :
-
-
+al. 1 LPJu ) :
+
+
 
 
-
+
+
+en cas d'urgence, ordonner des recherches à l'encontre de personnes dont le lieu de séjour est inconnu et dont la
+B
+présence est nécessaire au déroulement de la procédure (avis de recherche, art. 210, al. 1 CPP ) :
+ commandant et le vice-commandant de la police cantonale ;
+ le commandant de la gendarmerie et son remplaçant ;
+ le chef de la police de sûreté, son remplaçant et les commissaires ;
+ le commandant de la police municipale de Lausanne, son remplaçant et le chef de subdivision de
+police judiciaire municipale ;
+ les autres officiers de police lorsqu'ils fonctionnent comme officier de service de la police cantonale
+et de la police municipale de Lausanne ;
+lorsqu'il y a péril en la demeure, pénétrer dans des locaux sans mandat de perquisition (visite domiciliaire,
+art. 213, al. 2 CPP) : tout agent ou officier de police judiciaire ;
+lorsqu'il y a péril en la demeure, ordonner l'examen des orifices et des cavités du corps qu'il est impossible
+d'examiner sans l'aide d'un instrument et effectuer des perquisitions sans mandat (perquisitions, fouilles et
+examens, art. 241, al. 3 CPP) : tout agent ou officier de police judiciaire ;
+ordonner le prélèvement non invasif d'échantillons ou l'établissement d'un profil d'ADN à partir de matériel
+biologique ayant un rapport avec l'infraction (analyse de l'ADN, art. 255, al. 2 CPP) : les collaborateurs
+spécialement formés désignés par le commandant de la police cantonale ;
+
+133.11.1
+
+
+
+
+R. d'applic. LPol
+
+ordonner la saisie des données signalétiques d'une personne (saisie de données signalétiques, art. 260,
+al. 2 et 3 CPP) : les collaborateurs spécialement formés désignés par le commandant de la police cantonale ;
+lorsqu'il y a péril en la demeure, provisoirement mettre en sûreté des objets et des valeurs patrimoniales à
+l'intention du ministère public ou du tribunal (séquestre, art. 263, al. 3 CPP) : tout agent ou officier de police
+judiciaire ;
+observer secrètement des personnes et des choses dans des lieux librement accessibles et effectuer des
+enregistrements audio et vidéo (observation, art. 282 CPP) : tout agent ou officier de police judiciaire.
+
+2
+
+L'arrestation provisoire d'une personne prise en flagrant délit de contravention ou interceptée immédiatement après un tel
+acte est approuvée, si elle excède trois heures, par un officier de la police cantonale ou d'une police municipale (art. 7a,
+al. 2 LPJu).
 
 TITRE II
-
-le commandant de la police cantonale, son remplaçant et l'officier de police à l'état-major ;
-le commandant de la gendarmerie et son remplaçant ;
-le chef de la police de sûreté, son remplaçant et les commissaires ;
-le commandant de la police municipale de Lausanne, son remplaçant et le chef de la section de police judiciaire
-municipale ;
-les autres officiers de police lorsqu'ils fonctionnent comme officier de service de la police cantonale et de la
-police municipale de Lausanne.
 
 COMMANDANT DE LA POLICE CANTONALE, ÉTAT -MAJOR, SERVICES GÉNÉRAUX ET
 CHEFS DE CORPS
 
 Art. 4
-1
 
 Commandant de la police cantonale:
 a) subordonnés directs; services généraux
 
+1
+
 Le commandant de la police cantonale a sous ses ordres directs l'état-major de la police cantonale, le commandant de la
 gendarmerie et le chef de la police de sûreté (ci-après les chefs de corps).
-
-133.11.1
-
-R. d'applic. LPol
-
 2
 
 Il organise les services généraux et peut déléguer la direction de tout ou partie d'entre eux à son remplaçant ou à ses
@@ -173,15 +201,18 @@ Les grades qu'ils occupent ne sont pas pris en considération dans le calcul du 
 sont détachés.
 Art. 10
 1
+2
 
 Chefs de corps
 
 Les chefs de corps ont le commandement direct de leurs corps respectifs.
 
-2
-
 Ils contrôlent la bonne marche du service et, en particulier, l'exécution des réquisitions qui leur sont attribuées par le
 commandant de la police cantonale.
+
+133.11.1
+
+Police
 3
 
 Ils renseignent le commandant de la police cantonale sur tout ce qui intéresse l'ordre public et le préviennent
@@ -192,19 +223,7 @@ Art. 11
 1
 2
 
-STATUT DES ASPIRANTS
-Organisation des écoles d'aspirants
-
-Des écoles d'aspirants sont organisées selon les besoins.
 Les crédits nécessaires sont inscrits au budget, où ils font l'objet d'un chapitre distinct.
-
-133.11.1
-
-Police
-
-Art. 12
-1
-
 Conditions d'admission
 
 9
@@ -218,7 +237,7 @@ ou à l'honneur;
  être au bénéfice d'une bonne instruction et, si possible, d'un certificat de capacité ou d'une formation
 équivalente;
  posséder les qualités de caractère et les aptitudes intellectuelles et physiques nécessaires;
- avoir en principe une taille d'au moins 172 cm pour les hommes et 160 cm pour les femmes.
+ avoir en principe une taille d'au moins 172 cm pour les hommes et 160 cm pour les femmes.
  Police de sûreté
  à 3. comme pour la gendarmerie;
  être au bénéfice d'une bonne instruction ainsi que d'un certificat de capacité ou d'une formation
@@ -232,6 +251,15 @@ conditions d'admission que les candidats à la police de sûreté.
 
 Art. 13
 1
+
+Organisation des écoles d'aspirants
+
+Des écoles d'aspirants sont organisées selon les besoins.
+
+Art. 12
+1
+
+STATUT DES ASPIRANTS
 
 Examens
 
@@ -276,6 +304,10 @@ département.
 
 Elle compte comme temps de service.
 
+133.11.1
+
+R. d'applic. LPol
+
 3
 
 …
@@ -283,24 +315,20 @@ Elle compte comme temps de service.
 Art. 17
 1
 
+Traitement des aspirants
+
 Le traitement des aspirants est arrêté par le chef du département, d'entente avec le Département des finances.
 
 Art. 18
-1
-
-Traitement des aspirants
 
 Accidents et maladies
 
 4
 
+1
+
 En cas d'accident professionnel ou de maladie, les aspirants sont soignés aux frais de l'Etat dans les mêmes limites que les
 fonctionnaires de police.
-
-133.11.1
-
-R. d'applic. LPol
-
 2
 
 …
@@ -374,7 +402,7 @@ grave, tente de se soustraire par la fuite à l'arrestation ou à une détention
 qu'une personne, faisant courir à autrui un danger grave et imminent pour sa vie ou sa santé, tente de se
 soustraire par la fuite à une arrestation ou à une détention en cours d'exécution;
  pour libérer un otage;
- pour empêcher une atteinte criminelle grave et imminente à des installations servant à la collectivité et
+ pour empêcher une atteinte criminelle grave et imminente à des installations servant à la collectivité et
 dont la destruction lui causerait un important préjudice.
 
 Art. 24
@@ -386,6 +414,10 @@ DISPOSITIONS DIVERSES
 Voie du service
 
 Sauf disposition contraire, la voie du service est de règle dans la police cantonale.
+
+133.11.1
+
+Police
 
 Art. 26
 
@@ -400,16 +432,13 @@ prévenir immédiatement dans les cas graves ou s'il y a urgence.
 Le même devoir incombe aux autres membres du personnel de la police cantonale.
 
 Art. 27
-1
 
 Fonctionnaire de police victime ou auteur d'une infraction
 
+1
+
 Le commandant de la police cantonale est avisé dès que possible lorsqu'un fonctionnaire de police est victime, dans
 l'exercice de ses fonctions, de violences ou d'une autre infraction.
-
-133.11.1
-
-Police
 2
 
 Il en est de même lorsqu'un fonctionnaire de police commet un acte pouvant donner lieu à enquête pénale, que ce soit à
@@ -502,7 +531,11 @@ pour le personnel désigné.
 
 Des agents des polices municipales peuvent, à la demande ou avec l'accord de l'autorité communale, être appelés à suivre
 des cours organisés dans le cadre de la police cantonale. Sont réservées les dispositions impératives des lois spéciales.
+
+133.11.1
 Art. 35
+
+R. d'applic. LPol
 
 Tirs
 
@@ -511,9 +544,11 @@ Tirs
 Des tirs aux armes remises à titre individuel ont lieu chaque année pour les fonctionnaires de police. Des exercices avec
 d'autres armes sont organisés selon les besoins.
 2
-3
 
 Les programmes des tirs sont soumis par les chefs de corps à l'approbation du commandant de la police cantonale.
+
+3
+
 L'article 34 alinéas 4 et 5 est applicable.
 
 Art. 36
@@ -524,10 +559,6 @@ Evaluations
 11
 
 Les fonctionnaires de police sont soumis à des évaluations personnelles périodiques.
-
-133.11.1
-
-R. d'applic. LPol
 
 2
 
@@ -618,6 +649,10 @@ stationnement, d'habillement et de téléphone.
 Elle couvre également la contribution de l'Etat aux frais de santé et aux frais dentaires du fonctionnaire de police prévue à
 B
 l'article 17 de la loi .
+
+133.11.1
+
+Police
 5
 
 …
@@ -655,11 +690,6 @@ Caporal
 10 ans de service
 Sergent
 15 ans de service
-
-133.11.1
-
-Police
-
 Art. 42
 
 Heures supplémentaires
@@ -689,37 +719,29 @@ Art. 47
 Art. 48
 Art. 49
 Art. 50
-
-5
-
-…
-
-5
-
-…
-
-5
-
-…
-
-5
-
-…
-
-5
-
-…
-
-5
-
-…
-
-5
-
-…
-
 Art. 51
 
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+…
+…
+…
+…
+…
+…
+…
 Frais funéraires
 
 1
@@ -731,14 +753,17 @@ accord entre la famille et la police cantonale.
 L'Etat supporte les frais engagés par la police cantonale. Les autres frais sont répartis entre la famille et l'Etat selon
 décision du chef du département.
 Art. 52
+1
 
 Consultation des associations du personnel
 
-1
-
 Pour la conclusion d'assurances collectives contre les accidents ou la maladie, les associations du personnel sont
 consultées si les primes sont supportées en tout ou en partie par les assurés.
+
+133.11.1
 Art. 52a
+
+R. d'applic. LPol
 
 4, 12
 
@@ -751,6 +776,8 @@ TITRE VIII
 Art. 62
 1
 
+2
+
 …
 GENDARMERIE
 
@@ -762,10 +789,10 @@ Dans la gendarmerie, l'ordre hiérarchique des fonctions est le suivant :
  Officiers
  commandant du corps
  remplaçant du commandant avec le grade de capitaine ou de major
- capitaine
- premier-lieutenant
- lieutenant
- Sous-officiers supérieurs
+ capitaine
+ premier-lieutenant
+ lieutenant
+ Sous-officiers supérieurs
  adjudant
  sergent-major
  Autres collaborateurs
@@ -773,12 +800,6 @@ Dans la gendarmerie, l'ordre hiérarchique des fonctions est le suivant :
  caporal
  appointé
  gendarme
-
-133.11.1
-2
-
-R. d'applic. LPol
-
 Le grade du commandant est fixé par le Conseil d'Etat, celui de son remplaçant par le chef du département.
 
 Art. 63
@@ -797,13 +818,11 @@ En cas de nécessité, le chef du département peut décider d'engager un deuxi�
 
 Art. 64
 1
+2
 
 Affectation et mutations
 
 Le commandant de la gendarmerie décide de l'affectation des nouveaux gendarmes selon leurs aptitudes et les besoins.
-
-2
-
 Il décide de même des mutations.
 
 3
@@ -839,13 +858,18 @@ a) création et suppression
 
 La création et la suppression des postes sont décidées par le chef du département sur proposition du commandant de la
 gendarmerie et préavis du commandant de la police cantonale.
-b) visites et inspections
-
 Art. 67
 1
 
+b) visites et inspections
+
 Le commandant de la gendarmerie et les officiers procèdent à des visites et inspections des postes. Les rapports
 d'inspection sont communiqués au commandant de la police cantonale.
+
+133.11.1
+
+Police
+
 Art. 68
 
 Habillement et équipement
@@ -865,9 +889,10 @@ Le chef du département fixe, dans un ordre de service, le détail des tenues de
 Il est compétent pour procéder aux adjudications nécessaires à l'acquisition de ces équipements.
 
 Art. 69
-Art. 70
 
 7
+
+Art. 70
 
 …
 Gendarmes affectés à des tâches spéciales
@@ -891,19 +916,17 @@ Gendarmes détachés à la sûreté
 Des gendarmes peuvent être détachés à la police de sûreté avec l'accord du commandant de la police cantonale et les chefs
 de corps.
 2
-3
-4
 
 Ils sont soumis pour tout ce qui touche à leur travail, au chef de la police de sûreté.
+
+3
+
 Les alinéas 3 et 4 de l'article 9 sont applicables.
+
+4
 
 Un gendarme ne peut être transféré définitivement à la police de sûreté qu'après un stage d'un an au moins et seulement
 lorsqu'il remplit les conditions d'admission à la police de sûreté.
-
-133.11.1
-
-Police
-
 Art. 72
 
 Congé absolu
@@ -933,10 +956,10 @@ Dans la police de sûreté, l'ordre hiérarchique des fonctions est le suivant :
  Officiers
  chef de corps
  remplaçant du chef de corps avec le grade de commissaire principal
- chef de l'identité judiciaire et des laboratoires
- commissaire
- commissaire-adjoint
- inspecteur principal
+ chef de l'identité judiciaire et des laboratoires
+ commissaire
+ commissaire-adjoint
+ inspecteur principal
  Cadres intermédiaires
  inspecteur principal adjoint
  Inspecteurs
@@ -963,19 +986,25 @@ corps.
 
 Art. 75
 1
-2
-3
 
 Affectation et mutations
 
 Le chef de la police de sûreté décide de l'affectation des nouveaux inspecteurs selon leurs aptitudes et les besoins.
+
+133.11.1
+2
+3
+
+R. d'applic. LPol
+
 Il décide de même des mutations.
 Sur leur demande, il entend préalablement les intéressés.
 
 Art. 76
-Art. 77
 
 11
+
+Art. 77
 
 …
 Tenue
@@ -987,22 +1016,20 @@ du chef du département fixe les détails de cette tenue et précise si et dans 
 exigences du service doit être portée.
 Art. 78
 1
-2
 
 Identité judiciaire et laboratoires
 
 L'identité judiciaire et les laboratoires sont rattachés à la police de sûreté.
 
+2
+
 L'identité judiciaire est seule compétente pour procéder aux constats techniques sur l'ensemble du territoire cantonal pour
 toutes les infractions, sauf les accidents de circulation.
-
-133.11.1
 
 TITRE X
 Art. 79
 1
 
-DISPOSITIONS FINALES
 Clause abrogatoire
 
 Sont abrogés:
@@ -1013,7 +1040,7 @@ Sont abrogés:
 Art. 80
 1
 
-R. d'applic. LPol
+DISPOSITIONS FINALES
 
 Exécution et mise en vigueur
 A
@@ -1029,7 +1056,7 @@ Tableau des modifications ( RLPol )
 133.11.1
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2011
 
 Règlement d'application de la loi du 17 novembre 1975 sur la police
 cantonale (RLPol)
@@ -1503,10 +1530,34 @@ Art.
 
 Alinéa(s)
 
+133.11.1-13
+
 En vigueur le
+
+modif. en
 
 Etat
 Abrogation
+
+(RA/FAO 18.03.2011)
+
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 18.03.2011)
+
+bloc le 09.03.2011
+Actes liés
+Art.
+3
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
 
 historique
 
@@ -1535,7 +1586,8 @@ Art. 3
 
 lien vers article
 
-Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+Comm. A : Loi du 03.12.1940 sur la police judiciaire ( RSV 133.15)
+Comm. B : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
 RSV 312.01)
 
 Art. 9
