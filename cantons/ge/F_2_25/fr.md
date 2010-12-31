@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 25"
 title: "Loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179509/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31827"
 format: "pdf"
 ---
@@ -87,8 +87,8 @@ au sens de l’article 5;
 b) celui qui, selon l’article 6, n’annonce pas au service les personnes présentes depuis au moins 3 mois dans son établissement;
 c) celui qui, selon l’article 7, refuse de fournir au service les renseignements nécessaires à l’établissement et à la tenue du registre des habitants ou qui lui fournit des
 renseignements inexacts ou erronés.
-2 Le département de la sécurité, de la police et de l’environnement (1) prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
-3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+2 Le département de la sécurité, de la police et de l’environnement (2) prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (1)
 Art. 12 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 13 Clause abrogatoire
@@ -111,9 +111,12 @@ officiels de personnes
 
 03.11.2009
 
+27.08.2009
 18.05.2010
 
+01.01.2011
 18.05.2010
 
-Modification :
-1. n.t. : rectification selon 7C/1, B 2 05 (11/2)
+Modifications :
+1. n.t. : 11/3
+2. n.t. : rectification selon 7C/1, B 2 05 (11/2)
