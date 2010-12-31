@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281.1"
 title: "Verordnung über die Betreibungs- und Gemeindeammannämter"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/281.1-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/281.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22603"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,9 +16,9 @@ Verordnung über die Betreibungs- und Gemeindeammannämter (VBG)
 
 Das Obergericht,
 
-gestützt auf § 87 des Gemeindegesetzes vom 6. Juni 1926[^2], §§ 42 Abs. 2 und 106 Abs. 2 des Gerichtsverfassungsgesetzes vom 13. Juni 1976 (GVG)[^3]
+gestützt auf § 87 des Gemeindegesetzes vom 6. Juni 1926[^2], §§ 76 Abs. 2 und 80 Abs. 2 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG) vom 10. Mai 2010[^3]
 
-sowie § 24 lit. c des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007 (EG SchKG)[^4],
+sowie § 24 lit. c des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) vom 26. November 2007[^4][^5]
 
 beschliesst:
 
@@ -28,9 +28,7 @@ beschliesst:
 
 In dieser Verordnung bedeuten:
 
-Amt:
-
-Betreibungs- und Gemeindeammannamt.
+Amt: Betreibungs- und Gemeindeammannamt.
 
 Verwaltungskommission:
 
@@ -46,8 +44,8 @@ Umfasst ein Betreibungskreis mehrere Gemeinden, richtet sich die Wahrnehmung der
 
 <sup>1</sup> Das Betreibungsamt ist innerhalb seines Betreibungskreises zuständig für die Führung
 
-- a. des Eigentumsvorbehaltsregisters gemäss Art. 715 ZGB[^5],
-- b. des Viehverschreibungsprotokolls gemäss Art. 885 ZGB[^5].
+- a. des Eigentumsvorbehaltsregisters gemäss Art. 715 ZGB[^6],
+- b. des Viehverschreibungsprotokolls gemäss Art. 885 ZGB[^6].
 
 <sup>2</sup> Das Betreibungsamt Zürich 2 führt das Eigentumsvorbehaltsregister der Stadt Zürich.
 
@@ -55,7 +53,7 @@ Umfasst ein Betreibungskreis mehrere Gemeinden, richtet sich die Wahrnehmung der
 
 ###### § 4 Einigungsverhandlungen
 
-Das Betreibungsamt kann die Durchführung von Einigungsverhandlungen gemäss Art. 9 Abs. 1 der Verordnung des Bundesgerichts vom 17. Januar 1923 über die Pfändung und Verwertung von Anteilen an Gemeinschaftsvermögen (VVAG)[^6] und Art. 73 e der Verordnung des Bundesgerichts vom 23. April 1920 über die Zwangsverwertung von Grundstücken (VZG)[^7]
+Das Betreibungsamt kann die Durchführung von Einigungsverhandlungen gemäss Art. 9 Abs. 1 der Verordnung des Bundesgerichts vom 17. Januar 1923 über die Pfändung und Verwertung von Anteilen an Gemeinschaftsvermögen (VVAG)[^7] und Art. 73 e der Verordnung des Bundesgerichts vom 23. April 1920 über die Zwangsverwertung von Grundstücken (VZG)[^8]
 
 an das Bezirksgericht überweisen.
 
@@ -65,7 +63,7 @@ Für Schuldbetreibungen gegen die Stadt Zürich oder die Stadt Winterthur ist da
 
 ###### § 6 Vorzeitige Entlassung aus dem Amt
 
-Über die vorzeitige Entlassung der Betreibungsbeamtin oder des Betreibungsbeamten aus dem Amt entscheidet gemäss § 36 Abs. 1 lit. c des Gesetzes über die politischen Rechte vom 1. September 2003 (GPR)[^8] der Gemeinderat.
+Über die vorzeitige Entlassung der Betreibungsbeamtin oder des Betreibungsbeamten aus dem Amt entscheidet gemäss § 36 Abs. 1 lit. c des Gesetzes über die politischen Rechte vom 1. September 2003 (GPR)[^9] der Gemeinderat.
 
 ###### § 7 Verzeichnis der Betreibungsbeamtinnen und Betreibungsbeamten und der Stellvertretungen
 
@@ -86,7 +84,7 @@ Das Betreibungsinspektorat erstellt zu Beginn jeder Amtsdauer ein Verzeichnis de
 
 - a. das Verzeichnis der Kreisschreiben (Missivenverzeichnis),
 - b. für die betreibungsamtlichen Geschäfte:
-  - 1. die Bücher gemäss Art. 8 Abs. 1 Ziff. 1–5 der Verordnung vom 5. Juni 1996 über die im Betreibungs- und Konkursverfahren zu verwendenden Formulare und Register sowie die Rechnungsführung (VFRR)[^9]:
+  - 1. die Bücher gemäss Art. 8 Abs. 1 Ziff. 1–5 der Verordnung vom 5. Juni 1996 über die im Betreibungs- und Konkursverfahren zu verwendenden Formulare und Register sowie die Rechnungsführung (VFRR)[^10]:
   - das Eingangsregister,
   - das Betreibungsbuch,
   - das Gruppenbuch,
@@ -103,15 +101,15 @@ Das Betreibungsinspektorat erstellt zu Beginn jeder Amtsdauer ein Verzeichnis de
   - 10. das Verzeichnis der Requisitionen,
   - 11. das Lagerbuch, sofern das Betreibungsamt ein Gantlokal führt,
   - 12. das Handelsregisterverzeichnis, sofern nicht die Möglichkeit besteht, elektronisch auf das Handelsregister des Kantons Zürich zuzugreifen und das Amt jederzeit einen vollständigen und zuverlässigen Zugang zum Internet hat,
-  - 13. das Eigentumsvorbehaltsregister gemäss Art. 16 f. der Verordnung vom 19. Dezember 1910 betreffend die Eintragung der Eigentumsvorbehalte[^10],
-  - 14. das Viehverschreibungsprotokoll gemäss Art. 6 Verordnung vom 30. Oktober 1917 betreffend die Viehverpfändung[^11].
+  - 13. das Eigentumsvorbehaltsregister gemäss Art. 16 f. der Verordnung vom 19. Dezember 1910 betreffend die Eintragung der Eigentumsvorbehalte[^11],
+  - 14. das Viehverschreibungsprotokoll gemäss Art. 6 Verordnung vom 30. Oktober 1917 betreffend die Viehverpfändung[^12].
 - c. für die gemeindeammannamtlichen Geschäfte:
-  - 1. das Beglaubigungsregister gemäss Verordnung des Obergerichts über die Beglaubigungen durch die Gemeindeammänner vom 19. Oktober 1977[^12],
+  - 1. das Beglaubigungsregister gemäss Verordnung des Obergerichts über die Beglaubigungen durch die Gemeindeammänner vom 19. Oktober 1977[^13],
   - 2. die Geschäftskontrolle.
 
 <sup>2</sup> Das Amt verwendet für die Rechnungsführung:
 
-- a. das Kassa- und das Kontokorrentbuch gemäss Art. 8 Abs. 1 Ziff. 6 und 7 und Art. 14 und 15 VFRR[^9],
+- a. das Kassa- und das Kontokorrentbuch gemäss Art. 8 Abs. 1 Ziff. 6 und 7 und Art. 14 und 15 VFRR[^10],
 - b. das Mehrkontenjournal, sofern ein Post- oder Bankkonto geführt wird,
 - c. das Bilanzheft,
 - d. das Postbescheinigungsbuch oder Listen für Geldsendungen,
@@ -147,7 +145,7 @@ Das Betreibungsinspektorat erstellt zu Beginn jeder Amtsdauer ein Verzeichnis de
 
 <sup>1</sup> Die Unterzeichnung erfolgt eigenhändig.
 
-<sup>2</sup> Vorbehalten bleiben im Verfahren der Schuldbetreibung die Verwendung von Faksimilestempeln gemäss Art. 6 VFRR[^9] und weitere von der Verwaltungskommission zugelassene Formen der mechanischen oder elektronischen Unterschrift.
+<sup>2</sup> Vorbehalten bleiben im Verfahren der Schuldbetreibung die Verwendung von Faksimilestempeln gemäss Art. 6 VFRR[^10] und weitere von der Verwaltungskommission zugelassene Formen der mechanischen oder elektronischen Unterschrift.
 
 <sup>3</sup> Die Unterzeichnung darf erst nach der Ausstellung eines Formulars erfolgen.
 
@@ -269,9 +267,9 @@ Das Betreibungsinspektorat kann über den Einsatz von Informatikmitteln ergänze
 
 ## A. Obergericht und Bezirksgerichte
 
-###### § 28 Aufsicht des Obergerichts
+###### § 28[^5] Aufsicht des Obergerichts
 
-Die Wahrnehmung der Aufgaben des Obergerichts als obere kantonale Aufsichtsbehörde über die Ämter richtet sich ergänzend zu dieser Verordnung nach der Verordnung des Obergerichts über die Organisation des Obergerichts vom 22. Juni 2005[^13].
+Die Wahrnehmung der Aufgaben des Obergerichts als obere kantonale Aufsichtsbehörde über die Ämter richtet sich ergänzend zu dieser Verordnung nach der Verordnung über die Organisation des Obergerichts vom 3. November 2010[^14].
 
 ###### § 29 Weisungen der Verwaltungskommission
 
@@ -313,7 +311,7 @@ Der Gemeinderat kann im Rahmen seiner Aufsichtszuständigkeit gemäss § 6 Abs. 
 
 <sup>3</sup> Das Bezirksgericht entscheidet nach Abwägung der Interessen über das Einsichtsgesuch. Es teilt seinen Entscheid auch dem betreffenden Amt und dem Betreibungsinspektorat mit.
 
-<sup>4</sup> Gegen den Entscheid des Bezirksgerichtes ist der Rekurs nach Verwaltungsrechtspflegegesetz (VRG)[^14] an die Verwaltungskommission zulässig.
+<sup>4</sup> Gegen den Entscheid des Bezirksgerichtes ist der Rekurs nach Verwaltungsrechtspflegegesetz (VRG)[^15] an die Verwaltungskommission zulässig.
 
 ## C. Betreibungsinspektorat
 
@@ -323,9 +321,9 @@ Der Gemeinderat kann im Rahmen seiner Aufsichtszuständigkeit gemäss § 6 Abs. 
 
 <sup>2</sup> Der Betreibungsinspektorin oder dem Betreibungsinspektor obliegt die Leitung und Organisation des Betreibungsinspektorats.
 
-###### § 36 Aufgaben, Grundsatz
+###### § 36[^5] Aufgaben, Grundsatz
 
-Das Betreibungsinspektorat erfüllt die ihm gemäss § 29 der Verordnung des Obergerichts über die Organisation des Obergerichts vom 22. Juni 2005[^13] und dieser Verordnung übertragenen Aufgaben.
+Das Betreibungsinspektorat erfüllt die ihm gemäss § 26 der Verordnung über die Organisation des Obergerichts vom 3. November 2010[^14] und dieser Verordnung übertragenen Aufgaben.
 
 ###### § 37 Inspektionen
 
@@ -422,13 +420,14 @@ Diese Verordnung tritt am 1. Juli 2010 in Kraft.
 [^2]: LS 131.1.
 [^3]: LS 211.1.
 [^4]: LS 281.
-[^5]: SR 210.
-[^6]: SR 281.41.
-[^7]: SR 281.42.
-[^8]: LS 161.
-[^9]: SR 281.31.
-[^10]: SR 211.413.1.
-[^11]: SR 211.423.1.
-[^12]: LS 131.3.
-[^13]: LS 212.51.
-[^14]: LS 175.2.
+[^5]: Fassung gemäss B vom 3. November 2010 (OS 65, 865; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
+[^6]: SR 210.
+[^7]: SR 281.41.
+[^8]: SR 281.42.
+[^9]: LS 161.
+[^10]: SR 281.31.
+[^11]: SR 211.413.1.
+[^12]: SR 211.423.1.
+[^13]: LS 131.3.
+[^14]: LS 212.51.
+[^15]: LS 175.2.
