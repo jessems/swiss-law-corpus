@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/111265/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/111278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -487,6 +487,7 @@ unselbstständigen Stiftungen sind an den Regierungsrat delegiert. Im Übrigen g
 Ausgabenbefugnisse.
 2.1.7 Besondere Rechnung
 Art. 36
+Anstalten, Organisationseinheiten und Betriebe [Eingefügt am 11. 6. 2009]
 1 Der Grosse Rat kann auf Antrag des Regierungsrates Anstalten, Organisationseinheiten und Betrieben
 
 die Führung einer Besonderen Rechnung bewilligen, wenn
@@ -508,8 +509,15 @@ Geschäftsberichts speziell auszuweisen.
 4 Für Anstalten, Organisationseinheiten und Betriebe mit Besonderer Rechnung kann der Grosse Rat zur
 
 Stabilisierung der finanziellen Entwicklung die Finanzpläne auf Antrag des Regierungsrates verbindlich
-erklären.
 
+erklären.
+Art. 36a [Eingefügt am 11. 6. 2009]
+Gerichtsbehörden und Staatsanwaltschaft
+1 Die Gerichtsbehörden und die Staatsanwaltschaft führen eine Besondere Rechnung gemäss Artikel 36.
+2 In Abweichung von Artikel 36 Absatz 2 regelt die Justizleitung die Art und Weise der Rechnungsführung
+
+durch Reglement. Die fachliche und technische Integration in das Finanz- und Rechnungswesen des
+Kantons und in die gesamtstaatlichen Prozesse ist zu gewährleisten.
 2.2 Leistungsrechnung
 Art. 37
 Funktion der Leistungsrechnung
@@ -581,6 +589,7 @@ erfasst und den Produkten zugerechnet.
 
 von Betriebsdaten und Sachleistungen zur Verfügung.
 Art. 41
+
 Leistungsverrechnung
 1 Die Leistungsverrechnung umfasst die Erfassung und Verrechnung von Leistungen, die
 
@@ -590,7 +599,6 @@ Organisationseinheiten des Kantons untereinander erbringen.
 
 3. Ausgaben, Ausgabenbewilligungen
 3.1 Grundsätze
-
 Art. 42
 Ausgabe
 1 Als Ausgabe gilt die dauernde Bindung kantonaler Mittel des Finanzvermögens für die Erfüllung
@@ -652,7 +660,7 @@ ein Volksbeschluss,
 
 c
 
-ein Beschluss des Grossen Rates, der fakultativen Volksabstimmung untersteht.
+ein Beschluss des Grossen Rates, der der fakultativen Volksabstimmung untersteht.
 
 2 Der Regierungsrat kann ausnahmsweise eine Ausgabe, für deren Bewilligung er grundsätzlich zuständig
 
@@ -663,6 +671,7 @@ Nettoprinzip, Projektierungskosten
 1 Für die Bestimmung der Ausgabenbefugnis ist von den Nettobeträgen auszugehen, wenn Beiträge
 
 Dritter rechtlich verbindlich zugesichert und wirtschaftlich sichergestellt sind.
+
 2 Der Aufwand der unmittelbaren Projektierung bildet Gegenstand einer besonderen
 
 Ausgabenbewilligung. Bei der späteren Realisierung des Projekts ist er zur Bestimmung der
@@ -673,7 +682,6 @@ Einmalige Ausgaben
 1 Bei einmaligen Ausgaben bestimmt sich die Ausgabenbefugnis nach der Gesamtausgabe für den
 
 gleichen Gegenstand.
-
 2 Ausgaben, die sich gegenseitig bedingen, müssen zusammengerechnet werden. In die
 
 Ausgabenbewilligung sind diejenigen Aufwendungen aufzunehmen, die in einem sachlichen und zeitlichen
@@ -744,6 +752,7 @@ bewilligten gebundenen Ausgaben, wären sie neu, der fakultativen Volksabstimmun
 3.3 Formen von Ausgabenbewilligungen
 Art. 49
 Ordentliche und ausserordentliche Ausgabenbewilligungen
+
 1 Ausgaben werden in der Form von Verpflichtungskrediten und Zusatzkrediten bewilligt.
 2 Die ordentliche Form der Ausgabenbewilligung ist der Verpflichtungskredit.
 3 Ein Verpflichtungskredit ist grundsätzlich vor der Realisierung zu bewilligen.
@@ -754,7 +763,6 @@ a Grundsatz
 1 Der Verpflichtungskredit enthält die betragsmässig begrenzte Ermächtigung für einen bestimmten
 
 Zweck Verpflichtungen einzugehen.
-
 2 Einjährige Verpflichtungskredite enthalten Verpflichtungen, welche ausschliesslich Zahlungen im Jahr
 
 des Voranschlags zur Folge haben.
@@ -812,6 +820,7 @@ Ausgabenbewilligung eine Preisstands- oder Wechselkursklausel enthält.
 
 mit bedeutenden nachteiligen Folgen möglich, dürfen unaufschiebbare Verpflichtungen durch die sachlich
 zuständige Stelle eingegangen werden.
+
 5 Übersteigt infolge des Zusatzkredits die Gesamtausgabe neu die abschliessende Ausgabenbefugnis
 
 des Grossen Rates, so orientiert der Regierungsrat bei unaufschiebbaren Verpflichtungen (Abs. 4)
@@ -822,7 +831,6 @@ Voranschlagskredit
 1 Mit dem Voranschlagskredit wird die zuständige Stelle der Direktion ermächtigt, unter Vorbehalt der
 
 Ausgabenbefugnisse anderer Organe
-
 a
 
 die Verwaltungsrechnung für den bezeichneten Zweck per Saldo bis zum festgelegten Betrag zu
@@ -896,6 +904,7 @@ Leistungsrechnung,
 
 im Rahmen der Genehmigung des Geschäftsberichts genehmigt.
 Art. 58
+
 b Unaufschiebbare Verpflichtungen
 Der Regierungsrat kann bereits vor der Bewilligung des Nachkredits Verpflichtungen eingehen, wenn ein
 Aufschub für den Kanton erhebliche nachteilige Folgen hätte.
@@ -1127,7 +1136,6 @@ den Prüfbericht der Finanzkontrolle.
 
 Art. 64
 Parlamentarische Steuerung
-
 Der Grosse Rat nimmt seine Steuerungsfunktion durch Rechtsetzung, Beschluss über den Voranschlag,
 Behandlung von Berichten des Regierungsrates, Stellungnahmen zu diesen Berichten und durch Einsatz
 parlamentarischer Instrumente wahr.
@@ -1193,6 +1201,7 @@ von Mitarbeiterinnen und Mitarbeitern der kantonalen Verwaltung (Tarif nach Aufw
 4 Die Tarife bezeichnen die Gebühren in Frankenbeträgen oder in Taxpunkten.
 
 Art. 69
+
 Bemessung der Tarife
 a Grundsätzliches
 1 Die Gebühren sollen alle Kosten decken, die dem Kanton durch die betreffende Leistung entstehen.
@@ -1224,7 +1233,7 @@ bei Gerichts- und Verwaltungsjustizverfahren.
 4 Die Tarife enthalten Pauschalgebühren. Die Kosten für besondere zusätzliche Leistungen wie
 
 Untersuchungen, Gutachten und dergleichen können zusätzlich verrechnet werden.
-5 Bei Rahmentarifen darf der obere Tarifwert höchstens das Fünffache des unteren Tarifwerts betragen.
+5 ... [Aufgehoben am 11. 6. 2009]
 
 Art. 70
 b für Justizverfahren
@@ -1268,6 +1277,7 @@ geschuldet.
 4 Verzugszinse von geringer Höhe werden nicht erhoben. Der Regierungsrat regelt den Grenzwert durch
 
 Verordnung.
+
 6. Zuständigkeiten
 Art. 75
 Grosser Rat
@@ -1387,6 +1397,7 @@ Franken übersteigt oder wenn der Kanton mit der Annahme Verpflichtungen eingehe
 
 m den Beschluss des periodischen Programms zur Aufgabenüberprüfung und die Berichterstattung
 an den Grossen Rat über die Ergebnisse von Aufgabenüberprüfungen,
+
 n
 
 die Festlegung der Produkte und Produktgruppen.
@@ -1395,7 +1406,6 @@ die Festlegung der Produkte und Produktgruppen.
 
 Art. 77
 b Rechtsetzung
-
 1 Der Regierungsrat regelt durch Verordnung
 
 a
@@ -1468,7 +1478,7 @@ die Ausgabenbefugnisse der ihm unterstellten Organisationseinheiten,
 
 s
 
-die Ausgabenbefugnisse der Gerichtsbehörden,
+... [Aufgehoben am 11. 6. 2009]
 
 t
 
@@ -1488,8 +1498,8 @@ Art. 78
 c Ausgabenbefugnisse
 1 Der Regierungsrat kann die ihm durch Verfassung oder Gesetz übertragenen Ausgabenbefugnisse
 
-durch Verordnung ganz oder teilweise den Direktionen und der Staatskanzlei, den Gerichtsbehörden sowie
-anderen Behörden weiterübertragen.
+durch Verordnung ganz oder teilweise den Direktionen und der Staatskanzlei sowie anderen Behörden
+weiter übertragen. [Fassung vom 11. 6. 2009]
 2 Der Regierungsrat kann die Direktionen und die Staatskanzlei durch Verordnung ermächtigen, ihre
 
 Ausgabenbefugnisse ganz oder teilweise an die ihnen unterstellten Organisationseinheiten
@@ -1622,7 +1632,6 @@ Erhöhung der Transparenz der staatlichen Leistungen.
 Art. 82
 Gestaffelte Einführung von NEF 2000
 a Grundsätzliches
-
 1 Soweit der Regierungsrat bei einer gestaffelten Einführung von NEF 2000 das vorliegende Gesetz noch
 
 nicht in Kraft gesetzt hat, gilt für die betreffenden Direktionen und die Staatskanzlei das Gesetz vom 10.
@@ -1662,20 +1671,9 @@ für die dezentrale Justizverwaltung eine Besondere Rechnung gemäss Artikel 36 
 abweichenden Kosten-, Leistungs- und Erlösrechnung beschliessen.
 
 Art. 85
-d Gerichtsbehörden
-1 Bis zum Inkrafttreten einer besonderen gesetzlichen Regelung führen die Gerichtsbehörden eine
-
-Besondere Rechnung gemäss Artikel 36.
-2 In Abweichung von Artikel 36 Absatz 2 regelt der Grosse Rat die Rechnungskreise sowie die Art und
-
-Weise der Rechnungsführung durch Dekret. Er erlässt dabei namentlich besondere Vorschriften über das
-Nachkreditwesen.
-Art. 85a [Eingefügt am 31. 3. 2008]
-e Kantonale Aufsichtsstelle für Datenschutz
-1 Die kantonale Aufsichtsstelle für Datenschutz führt eine Besondere Rechnung gemäss Artikel 36.
-2 In Abweichung von Artikel 36 Absatz 2 regelt der Grosse Rat die Art und Weise der Rechnungsführung
-
-durch Dekret.
+... [Aufgehoben am 27. 10. 2010]
+Art. 85a
+... [Aufgehoben am 11. 6. 2009]
 Art. 86
 f Grosser Rat [Fassung vom 31. 3. 2008]
 Der Grosse Rat führt ab dem Inkrafttreten dieses Gesetzes für die Staatskanzlei und bis zum Inkrafttreten
@@ -1689,6 +1687,7 @@ weiter bilanziert und müssen bis spätestens zum 31. Dezember 2008 ausgeglichen
 
 Amtsvorsteherin oder den Amtsvorsteher über.
 Art. 88
+
 Abweichungen von gesetzlichen und fachlichen Anforderungen in der Einführungsphase
 Der Regierungsrat ist befugt, in den ersten fünf Jahren seit dem ersten teilweisen Inkrafttreten des
 Gesetzes von gesetzlichen und fachlichen Anforderungen an die Haushaltsführung abzuweichen. Er kann
@@ -1745,11 +1744,11 @@ vom 14. 6. 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatun
 Art. 92
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
-
 1. Gesetz vom 7. Februar 1990 über die Stellenschaffung, -plafonierung und -bewirtschaftung (BSG
 153.02),
 2. Gesetz vom 10. November 1987 über den Finanzhaushalt (Finanzhaushaltgesetz, FHG) (BSG
 620.0).
+
 Art. 93
 Inkrafttreten
 1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -1799,3 +1798,8 @@ BAG 07–36, in Kraft am 1. 4. 2007
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 19.1.2009 G
 über den Grossen Rat, BAG 09–86 (II.), in Kraft am 1. 6. 2010
+11.6.2009 G
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
+am 1. 1. 2011
+27.10.2010 V
+BAG 10–109, in Kraft am 1. 1. 2011
