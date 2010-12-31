@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/130249/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -1221,9 +1221,8 @@ Généralités
 2 Les débats devant les tribunaux sont publics. Les jugements des tribunaux sont motivés par écrit. La loi
 
 règle les exceptions.
-3 Les districts sont les arrondissements judiciaires du canton. La loi peut réunir plusieurs districts en un
+3 La loi règle la compétence des tribunaux. [Teneur du 24. 9. 2006]
 
-arrondissement judiciaire.
 Art. 98
 Juridiction civile
 1 La juridiction civile est exercée par
@@ -1249,7 +1248,7 @@ les présidents et présidentes des tribunaux,
 
 b
 
-les tribunaux de district ou d'arrondissement,
+les tribunaux d'arrondissement ou les tribunaux collégiaux régionaux, [Teneur du 24. 9. 2006]
 
 c
 
@@ -1291,7 +1290,6 @@ Art. 101a [Introduit le 3. 3. 2002; la garantie fédérale a été accordée à 
 
 Frein à l’endettement appliqué au compte de fonctionnement [Teneur du 24. 2. 2008]
 1 Le budget ne peut présenter d'excédent de charges.
-
 2 L'excédent de charges du rapport de gestion [Teneur du 24. 2. 2008] est reporté au budget du deuxième
 
 exercice suivant, dans la mesure où il ne peut pas être couvert par le capital propre.
@@ -1371,6 +1369,7 @@ Principes de taxation
 1 Le régime fiscal est aménagé sur la base des principes de l'universalité et de l'égalité de droit et tient
 
 compte de la capacité économique des contribuables.
+
 2 Les impôts des personnes physiques sont calculés de manière à ménager les personnes
 
 économiquement faibles, à maintenir la volonté du particulier d'exercer une activité lucrative et à
@@ -1437,8 +1436,8 @@ fédéral.
 2 Le droit cantonal accorde aux communes la plus grande liberté de décision possible.
 
 Art. 110
-
 Coopération intercommunale
+
 1 Le canton encourage la coopération intercommunale.
 2 Les communes peuvent participer à des syndicats de communes ou à d'autres organisations afin
 
@@ -1704,6 +1703,8 @@ ROB 04–9; en vigueur dès le 1. 1. 2006 (art. 72 et 73) et le 1. 6. 2006 (art.
 ROB 05–115; en vigueur dès le 1. 6. 2006
 24.9.2006 Const
 ROB 09–83; en vigueur dès le 1. 1. 2010
+24.9.2006 Const
+ROB 10–58; en vigueur dès le 1. 1. 2011
 17.6.2007 Const
 ROB 07–102; en vigueur dès le 1. 1. 2008
 Les Chambres fédérales ont accordé leur garantie à cette modification constitutionnelle le 12 juin 2008 (FF
