@@ -1,687 +1,152 @@
 ---
 jurisdiction: "VD"
 number: "173.655"
-title: "LOI sur le Tribunal des baux"
+title: "LOI sur la juridiction en matière de bail"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/95586/fr"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.655?id=8369a114-8c7e-4fdb-8ff7-fac85f0d7d68"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18895"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 13.12.1981, entrée en vigueur le 01.01.1983 - Etat au 01.01.2011 (en vigueur)
-
 LOI
-sur le Tribunal des baux
-(LTB)
 
-173.655
+sur la juridiction en matière de bail
 
-du 13 décembre 1981
+(LJB)
 
-Chapitre I
-Art. 1
+du 9 novembre 2010
 
-Compétence et organisation
+LE GRAND CONSEIL DU CANTON DE VAUD
 
-1
+vu le projet de loi présenté par le Conseil d'Etat
 
-1
+décrète
 
-Le Tribunal des baux (ci-après: le tribunal) connaît, à l'exclusion des autres tribunaux, de tout litige entre bailleurs et
-locataires ou leurs ayants droit relatifs aux baux à loyer portant sur des choses immobilières, quelle que soit la valeur
-litigieuse.
-2
-3
+# Chapitre I Champ d'application et compétences
 
-Il est également compétent en matière de baux à ferme non agricoles.
-Le tribunal n'est en revanche pas compétent en matière:
-A
- de procédures d'expulsion dans le cas où le bail est résilié en raison d'un retard dans le paiement du loyer;
- de procédures qui relèvent des autorités chargées de l'application dans le Canton de Vaud de la loi fédérale sur
-B
-la poursuite pour dettes et la faillite notamment des mainlevées d'opposition.
+###### Art. 1 Objet
 
-4
+<sup>1</sup> La présente loi s'applique aux contestations relatives aux baux à loyers portant sur des choses immobilières, quelle que soit la valeur litigieuse.
 
-Les commissions de conciliation et commissions paritaires instituées ou reconnues par le droit fédéral ou cantonal
-conservent toutes les compétences qui leur sont conférées.
-5
+<sup>2</sup> Elle est également applicable en matière de baux à ferme non agricoles.
 
-Toute juridiction autre que le tribunal doit décliner d'office sa compétence dans les contestations relevant des alinéas 1 et
-2.
-Art. 2
-1
+<sup>3</sup> Elle ne s'applique en revanche ni aux procédures d'expulsion dans le cas où le bail est résilié en raison d'un retard dans le paiement du loyer, ni aux procédures qui relèvent des autorités chargées de l'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite[^1] , notamment des mainlevées d'opposition.
 
-1, 3
+###### Art. 2 Compétence
 
-Le tribunal exerce son activité dans tout le canton. Son greffe est à Lausanne.
+<sup>1</sup> Les contestations mentionnées à l'article 1, alinéas 1 et 2 relèvent de la compétence exclusive du Tribunal des baux.
 
-2
+<sup>2</sup> La tentative de conciliation a lieu devant les commissions préfectorales de conciliation ou les commissions de conciliation et commissions paritaires instituées ou reconnues par le droit fédéral ou cantonal.
 
-Le tribunal tient audience dans l'arrondissement où est située la chose louée; lorsque cette dernière se trouve hors du
-canton, il tient audience dans l'arrondissement où le défendeur a son domicile, sa résidence habituelle ou un établissement;
-à défaut, il siège à Lausanne.
-3
+# Chapitre II Tribunal des baux
 
-Il peut être dérogé à l'alinéa qui précède avec l'accord des parties.
+###### Art. 3 Siège du Tribunal des baux
 
-Art. 3
-1
+<sup>1</sup> Le Tribunal des baux exerce son activité dans tout le canton. Son siège est fixé par le Tribunal cantonal.
 
-1, 4
+<sup>2</sup> Il tient audience dans l'arrondissement où est située la chose louée. Lorsque cette dernière se trouve hors du canton, il tient audience dans l'arrondissement où le défendeur a son domicile, sa résidence habituelle ou un établissement ; à défaut, il siège à Lausanne.
 
-Le tribunal est composé:
- d'un ou plusieurs présidents et, au besoin, d'un ou plusieurs vice-présidents, qui sont des juristes professionnels;
- de juges assesseurs représentatifs des milieux de propriétaires et des organisations de locataires;
- d'experts;
- d'un greffier et, le cas échéant, d'un ou plusieurs greffiers-substituts, ainsi que de collaborateurs de greffe.
+<sup>3</sup> Il peut être dérogé à l'alinéa qui précède avec l'accord des parties.
 
-2
+###### Art. 4 Organisation du Tribunal des baux
 
-Sur préavis du Tribunal cantonal, le Conseil d'Etat fixe le nombre des présidents, vice-présidents, juges assesseurs,
-greffiers-substituts et collaborateurs de greffe.
-3
+<sup>1</sup> Le Tribunal des baux est composé :
 
-Le ou les présidents, vice-présidents et juges assesseurs sont magistrats judiciaires au sens de la loi sur l'organisation
-A
-judiciaire .
-4
+- a. d'un ou plusieurs présidents et, au besoin, d'un ou plusieurs vice-présidents, qui sont au bénéfice d'une formation juridique complète ;
+- b. de juges assesseurs représentatifs des milieux de propriétaires et des organisations de locataires ;
+- c. d'experts ;
+- d. d'un greffier et, le cas échéant, d'un ou plusieurs greffiers-substituts, ainsi que de collaborateurs de greffe.
 
-Le président a le même rang et le même salaire qu'un président de tribunal d'arrondissement.
+<sup>2</sup> Sur préavis du Tribunal cantonal, le Conseil d'Etat fixe le nombre des présidents, vice-présidents, juges assesseurs, greffiers-substituts et collaborateurs de greffe
 
-Art. 4
-1
+<sup>3</sup> Le ou les présidents, vice-présidents et juges assesseurs sont magistrats judiciaires au sens de la loi sur l'organisation judiciaire[^2] .
 
-Les membres de tribunal sont nommés par le Tribunal cantonal. Pour la nomination des membres du tribunal désignés
-sous lettres b et c, le Tribunal cantonal consulte préalablement les milieux de propriétaires et les organisations de locataires.
+<sup>4</sup> Le président a le même traitement qu'un président de tribunal d'arrondissement.
 
-173.655
-Chapitre II
-Art. 5
+###### Art. 5 Nomination des présidents et des assesseurs du Tribunal des baux
 
-L. Tribunal des baux
+<sup>1</sup> Les membres du tribunal sont nommés par le Tribunal cantonal. Pour la nomination des membres du tribunal désignés sous lettres b) et c) de l'article 4, le Tribunal cantonal consulte préalablement les organisations de propriétaires et de locataires.
 
-Procédure
+###### Art. 6 Constitution du Tribunal des baux
 
-1
+<sup>1</sup> Le Tribunal des baux est constitué par un président ou vice-président et deux assesseurs dont l'un représente les propriétaires, l'autre les locataires.
 
-1
+<sup>2</sup> Le président ou vice président choisit si possible les assesseurs parmi ceux qui sont domiciliés ou qui travaillent dans l'arrondissement où le tribunal tient audience.
 
-Le demandeur ouvre action par une requête écrite et motivée, désignant les noms, prénoms et domicile, le cas échéant
-raison sociale et siège du défendeur ou de son représentant; si le défendeur est locataire, la requête précise son état civil. La
-requête comporte en outre des conclusions.
-2
+<sup>3</sup> Il peut, avec l'accord des parties, renoncer au concours des assesseurs lorsque la cause ne lui paraît pas présenter de difficultés particulières.
 
-Demeurent réservées les actions fondées sur des dispositions de droit fédéral qui requièrent un appel préalable à une
-commission de conciliation ou à une commission paritaire.
-3
+<sup>4</sup> En tout temps, le tribunal peut s'adjoindre le concours d'un ou plusieurs experts, qui participent à l'instruction, aux débats et aux délibérations du tribunal, avec voix consultative.
 
-Lorsque le tribunal est saisi d'une action pour laquelle la conciliation préalable est obligatoire, le président ou le
-vice-président (ci-après: le juge) transmet d'office la requête à la commission compétente.
-4
+<sup>5</sup> En principe, la composition de la cour est communiquée aux parties au moins 30 jours avant l'audience.
 
-La date du dépôt auprès du tribunal reste celle de l'ouverture d'action.
+# Chapitre III Commissions de conciliation
 
-Art. 6
+###### Art. 7 Commission préfectorale de conciliation en matière de baux – a) Composition
 
-1
+<sup>1</sup> Dans chaque district est constituée une Commission de conciliation en matière de baux, formée du préfet qui fonctionne comme président et de deux assesseurs, dont l'un représente les locataires, l'autre les propriétaires.
 
-1
+<sup>2</sup> Le préfet qui fonctionne comme président de la commission dispose d'une formation juridique complète ou d'une formation spécifique en matière de droit du bail.
 
-Le juge examine et, le cas échéant, décline d'office sa compétence ou celle du tribunal après avoir recueilli l'avis des
-parties.
-2
+<sup>3</sup> Les assesseurs sont nommés sur proposition des organisations de propriétaires et de locataires par le Conseil d'Etat qui en dresse la liste pour chaque district au début de chaque législature. Les assesseurs sont domiciliés ou travaillent dans le district.
 
-…
+<sup>4</sup> Peuvent en outre être reconnus comme autorités de conciliation les organes paritaires prévus dans des conventions cadres en matière de baux à loyer ou dans des conventions semblables, pour autant qu'elles soient formées conformément à l'article 200, alinéa 1 CPC[^3] .
 
-3
+###### Art. 8 b) Convocation des assesseurs
 
-…
+<sup>1</sup> Le préfet convoque les assesseurs, en règle générale à tour de rôle.
 
-Art. 7
-1
+<sup>2</sup> Ils prennent connaissance du dossier au minimum 48 heures à l'avance.
 
-1
+###### Art. 9 Arbitrage
 
-Le tribunal est constitué par le juge et deux assesseurs dont l'un représente les propriétaires, l'autre les locataires.
+<sup>1</sup> Par convention, les parties peuvent reconnaître la commission de conciliation comme tribunal arbitral. La commission est tenue d'assumer cette charge.
 
-2
+###### Art. 10 Autres tâches des commissions
 
-Le juge choisit si possible les assesseurs parmi ceux qui sont domiciliés dans le district où le tribunal tient audience.
+<sup>1</sup> Les commissions de conciliation sont également chargées de conseiller les parties dans toute question relative aux baux à loyer ou au baux à ferme non agricoles de choses immobilières (art. 201 CPC[^3] ).
 
-3
+<sup>2</sup> Si la commission est saisie d'une requête de conciliation alors qu'une procédure d'expulsion est déjà engagée, elle transmet la requête à l'autorité compétente.
 
-Il peut, avec l'accord des parties, renoncer au concours des assesseurs lorsque la cause ne lui paraît pas présenter de
-difficulté particulière.
-4
+# Chapitre IV Représentation professionnelle
 
-En tout temps, le tribunal peut s'adjoindre le concours d'un ou plusieurs experts, qui participent à l'instruction, aux débats
-et aux délibérations du tribunal, avec voix consultative.
-Art. 8
+###### Art. 11 Assistance et représentation
 
-1
+<sup>1</sup> Les agents d'affaires brevetés et les personnes dûment autorisées par une organisation représentative de locataires ou de bailleurs préalablement autorisée par le Tribunal cantonal peuvent assister ou représenter professionnellement les parties devant le Tribunal des baux et les commissions de conciliation.
 
-1
+# Chapitre V Frais
 
-…
+###### Art. 12 Frais
 
-2
+<sup>1</sup> La procédure devant le tribunal est gratuite.
 
-S'il admet sa compétence ou celle du tribunal, le juge fixe l'audience et en communique la date aux parties dans les trente
-jours dès réception de l'acte d'ouverture d'action. Le délai de comparution est de trente jours au moins, sauf en matière de
-mesures provisionnelles.
-Art. 9
-1
+<sup>2</sup> Une partie qui agit de façon téméraire ou qui complique inutilement le procès peut être tenue de payer un émolument de 500 francs au maximum.
 
-1, 5
+<sup>3</sup> Elle peut aussi être astreinte à payer à l'autre partie des dépens d'un montant maximum de 1500 francs.
 
-Les parties sont assignées par lettre recommandée énonçant:
- le but de la citation;
- l'invitation à produire toutes pièces utiles, à requérir au besoin une inspection locale, à amener à l'audience les
-témoins dont l'audition apparaît utile ou à en requérir l'assignation dans le délai que le juge fixe.
+###### Art. 13 Baux commerciaux
 
-2
+<sup>1</sup> En dérogation à l'article 12, lorsque le litige concerne le bail commercial et que les circonstances ou la situation des parties ne s'y opposent pas, les articles 95 et suivants du Code de procédure civile suisse[^4] relatifs aux frais, aux dépens et aux sûretés sont applicables à la procédure devant le tribunal.
 
-Lorsque les locaux loués servent de logement de famille ou de logement commun au sens de l'article 14 de la loi fédérale
-A
-sur le partenariat et que le litige a trait au congé ou à la prolongation d'un bail à loyer, le conjoint ou le partenaire
-enregistré du preneur est assigné d'office; l'alinéa qui précède lui est applicable.
-Art. 10
+<sup>2</sup> L'émolument est calculé en fonction de la nature de la cause et de la valeur litigieuse.
 
-1
+# Chapitre VI Dispositions finales et transitoires
 
-1
+###### Art. 14
 
-Seuls les avocats, les agents d'affaires brevetés et les personnes dûment autorisés par une organisation représentative de
-locataires ou de bailleurs peuvent assister ou représenter habituellement les parties devant le tribunal.
-2
-3
+<sup>1</sup> Pour les préfets en fonction lors de l'entrée en vigueur de la présente loi, l'article 7, alinéa 2 deviendra contraignant 5 ans après l'entrée en vigueur de la loi.
 
-A
+###### Art. 15 Abrogations
 
-Les dispositions du code de procédure civile sont au surplus applicables à la représentation.
-Toutefois, la procuration des personnes autorisées au sens de l'alinéa premier est dispensée de la légalisation.
+<sup>1</sup> La loi du 13 décembre 1981 sur le Tribunal des baux est abrogée.
 
-Art. 11
-1
-2
+<sup>2</sup> La loi du 12 mai 1982 fixant la procédure dans les contestations relatives aux baux à loyer immobiliers et aux baux à ferme non agricoles est abrogée.
 
-1
+###### Art. 16 Exécution et entrée en vigueur
 
-Le tribunal tente la conciliation; il peut le faire en tout temps.
-Il établit d'office les faits.
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-173.655
-
-Tribunal des baux
-3
-
-Les preuves sont administrées autant que possible séance tenante.
-
-4
-
-Le juge règle sommairement les difficultés qui peuvent s'élever à leur sujet; il peut ordonner d'office toute preuve utile.
-
-5
-
-Le tribunal peut déléguer un ou plusieurs de ses membres pour procéder à des mesures d'instruction portant sur des
-questions qui requièrent des connaissances spéciales.
-Art. 12
-1
-
-1, 2
-
-Le tribunal statue par un seul jugement sur les faits et sur tous les moyens exceptionnels et de fond.
-
-2
-
-Toutefois, lorsque le procès soulève des questions exceptionnelles ou de fond susceptibles d'être instruites séparément et
-dont la solution est de nature à mettre fin au litige ou à le simplifier considérablement, le tribunal peut, après avoir
-interpellé les parties, décider de disjoindre l'instruction et le jugement de ces questions.
-3
-4
-
-Il est tenu d'ordonner cette disjonction, lorsqu'elle présente des avantages évidents, en évitant un procès long et coûteux.
-Le dispositif doit être communiqué aux parties dans les trente jours suivant la clôture de l'instruction. L'article 117a OJV
-est réservé.
-
-A
-5
-
-En cas de défaut de l'avance de frais, de désistement, de transaction passée hors audience ou de passé expédient, le juge, à
-huis clos, raie la cause du rôle et statue sur les dépens.
-6
-
-Il constate, après avoir recueilli l'avis des parties, mais en principe sans tenir audience, la péremption de l'instance ou
-l'irrecevabilité de la requête formée tardivement.
-Art. 13
-
-3
-
-1
-
-Les parties peuvent recourir au Tribunal cantonal contre les jugements du tribunal comme en matière de recours contre les
-jugements du tribunal d'arrondissement en procédure accélérée ou sommaire.
-Art. 14
-1
-
-1
-
-La procédure devant le tribunal est gratuite.
-
-2
-
-Une partie qui agit de façon téméraire ou qui complique inutilement le procès peut être tenue de payer un émolument de
-Fr. 500.- au maximum.
-3
-
-Elle peut aussi être astreinte à payer à l'autre partie des dépens d'un montant maximum de Fr. 1500.-.
-
-Art. 14a
-
-1
-
-1
-
-En dérogation à l'article 14, lorsque le litige concerne un bail commercial et que les circonstances ou la situation des
-A
-parties ne s'y opposent pas, les articles 90 à 100 du code de procédure civile relatifs aux frais, aux dépens et aux sûretés
-sont applicables à la procédure devant le tribunal.
-2
-
-L'émolument est calculé en fonction de la nature de la cause et de la valeur litigieuse.
-
-Art. 15
-1
-
-A
-
-Les règles du code de procédure civile (titre XII CPC) relatives à la procédure sommaire sont applicables, en tant qu'elles
-ne dérogent pas aux dispositions de la présente loi.
-
-173.655
-
-L. Tribunal des baux
-
-Chapitre III
-Art. 16
-Art. 17
-Art. 18
-Art. 19
-Art. 20
-
-1
-
-1
-
-1
-
-1
-
-1
-
-Dispositions finales
-
-…
-…
-…
-…
-…
-
-Art. 21
-1
-
-Les causes pendantes lors de l'entrée en vigueur de la présente loi restent soumises à l'autorité compétente en vertu des
-dispositions modifiées ou abrogées.
-Art. 22
-1
-
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
-de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Cette loi a été adoptée en votation populaire le 13.12.1981 ; elle est entrée en vigueur le 01.01.1983.
-
-Tableau des modifications ( LTB )
-
-173.655
-
-en vigueur
-Etat au 01.01.2011
-
-Loi sur le Tribunal des baux (LTB)
-EMPL :
-14.09.1981 pm 1229
-
-du 13.12.1981
-
-(RA/FAO 1981 425)
-
-1er débat :
-14.09.1981 pm 1285
-
-2ème débat :
-16.09.1981 am 1492
-
-ev le 01.01.1983
-
-(RA/FAO -)
-
-Abrogé et remplacé par loi du 09.11.2010 sur la juridiction en matière de bail (RSV 173.655)
-
-(RA/FAO 1991 80)
-
-173.655-01
-
-modif. en
-
-EMPL :
-27.11.1990 am 827
-
-1er débat :
-27.11.1990 am 873, 896
-20.02.1991 am 1870
-
-2ème débat :
-27.02.1991 pm 2328
-
-Art.
-1
-1
-1
-2
-3
-5
-5
-6
-6
-7
-8
-8
-9
-10
-11
-12
-12
-14a
-14
-16
-17
-18
-19
-20
-
-En vigueur le
-
-Etat
-Modification
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-
-ev le 01.07.1991
-
-(RA/FAO 1991 80)
-
-bloc le 27.02.1991
-
-Alinéa(s)
-1,2,3 tt2-3
-5
-3 tt1,tt4
-1 a,2,3
-1
-3,4
-1
-2,3
-2,3
-2
-1
-2
-1
-5
-6
-
-173.655-02
-
-modif. en
-
-(RA/FAO 1993 216)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.09.1993
-
-(RA/FAO 1993 216)
-
-bloc le 21.06.1993
-EMPL :
-14.06.1993 pm 664
-
-1er débat :
-14.06.1993 pm 733
-
-2ème débat :
-21.06.1993 pm 1064
-
-Art.
-12
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-4
-
-(RA/FAO 1999 162)
-
-173.655-03
-
-modif. en
-
-EMPL :
-03.05.1999 pm 110
-
-1er débat :
-2ème débat :
-03.05.1999 pm 133
-17.05.1999 pm 928, 935
-04.05.1999 am 151, pm 180
-
-Art.
-2
-13
-
-En vigueur le
-
-historique
-
-ev le 01.10.2000
-
-(RA/FAO 1999 162)
-
-bloc le 17.05.1999
-
-173.655-04
-
-Alinéa(s)
-2
-
-modif. en
-bloc le 18.01.2005
-
-Etat
-Modification
-Modification
-
-(RA/FAO 01.03.2005)
-
-historique
-historique
-
-ev le 01.05.2005
-
-(RA/FAO 26.04.2005)
-
-EMPL :
-08.12.2004 pm 5995
-
-1er débat :
-08.12.2004 pm 6147
-
-2ème débat :
-18.01.2005 am 6974
-
-Art.
-3
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-1 d,2,4
-
-(RA/FAO 29.12.2006)
-
-173.655-05
-
-modif. en
-
-EMPL :
-13.12.2006 am 6638
-
-1er débat :
-13.12.2006 am 6794
-
-2ème débat :
-19.12.2006 pm 7105
-
-Art.
-9
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-ev le 01.01.2007
-
-(RA/FAO 20.02.2007)
-
-bloc le 19.12.2006
-
-173.655-99
-
-Alinéa(s)
-2
-
-(RA/FAO 16.11.2010)
-
-acte
-
-historique
-
-ev le 01.01.2011
-
-abrogé le 09.11.2010
-Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-
-(RA/FAO 24/28/31.12.2010)
-
-173.655
-
-Tableau des commentaires (LTB)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi sur le Tribunal des baux (LTB)
-du 13.12.1981
-Art. 1
-
-lien vers article
-
-Comm. A : Loi du 18.05.1955 sur la procédure d’expulsion en matière de baux à loyer et à ferme ( RSV
-221.305)
-Comm. B : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite ( RSV 280.05)
-
-Art. 3
-
-lien vers article
-
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
-
-Art. 9
-
-lien vers article
-
-Comm. A : Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS
-211.231)
-
-Art. 10 lien vers article
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 12 lien vers article
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
-
-Art. 14a lien vers article
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 15 lien vers article
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+[^1]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^2]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[^3]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^4]: Code de procédure civile suisse du 19.12.2008 (RS 272)
