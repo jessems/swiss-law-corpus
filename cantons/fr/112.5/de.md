@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.5"
 title: "Gesetz über die Zahl und den Umfang der Verwaltungsbezirke"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/28321/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6032"
 format: "pdf"
 ---
@@ -41,27 +41,32 @@ Chésopelloz, Corminboeuf, Corpataux-Magnedens, Corserey, Cottens,
 Ependes, Farvagny, Ferpicloz, Freiburg, Givisiez, Le Glèbe, GrangesPaccot, Grolley, Hauterive (FR), Marly, Matran, Le Mouret, Neyruz,
 Noréaz, Pierrafortscha, Ponthaux, Prez-vers-Noréaz, Rossens, Senèdes, La
 Sonnaz, Treyvaux, Villars-sur-Glâne, Villarsel-sur-Marly, Vuisternens-enOgoz.
+
 1
 
 Zahl und Umfang der Verwaltungsbezirke – G
 
+Art. 3
+
 112.5
 
-Art. 3
 Sensebezirk
+
 Der Sensebezirk besteht aus folgenden neunzehn Gemeinden:
-Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried,
-Oberschrot, Plaffeien, Plasselb, Rechthalten, St. Antoni, St. Silvester, St.
-Ursen, Schmitten, Tafers, Tentlingen, Überstorf, Wünnewil-Flamatt,
-Zumholz.
+Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot,
+Plaffeien, Plasselb, Rechthalten, St. Antoni, St. Silvester, St. Ursen,
+Schmitten, Tafers, Tentlingen, Überstorf, Wünnewil-Flamatt, Zumholz.
 Art. 4
+
 Greyerzbezirk
-Der Greyerzbezirk besteht aus folgenden siebenundzwanzig Gemeinden:
+
+Der Greyerzbezirk besteht aus folgenden sechsundzwanzig Gemeinden:
 Bas-Intyamon, Botterens, Broc, Bulle, Cerniat, Charmey, Châtel-surMontsalvens, Corbières, Crésuz, Echarlens, Grandvillard, Gruyères,
-Hauteville, Haut-Intyamon, Jaun, Marsens, Morlon, Le Pâquier, Pont-enOgoz, Pont-la-Ville, Riaz, La Roche, Sâles, Sorens, Vaulruz, Villarvolard,
-Vuadens.
+Hauteville, Haut-Intyamon, Jaun, Marsens, Morlon, Le Pâquier, Pont-enOgoz, Pont-la-Ville, Riaz, La Roche, Sâles, Sorens, Vaulruz, Vuadens.
 Art. 5
+
 Seebezirk
+
 Der Seebezirk besteht aus folgenden sechsundzwanzig Gemeinden:
 Barberêche, Bas-Vully, Büchslen, Courgevaux, Courlevon, Courtepin,
 Cressier, Fräschels, Galmiz, Gempenach, Greng, Gurmels, Haut-Vully,
@@ -69,12 +74,14 @@ Jeuss, Kerzers, Kleinbösingen, Lurtigen, Meyriez, Misery-Courtion,
 Muntelier, Murten, Ried bei Kerzers, Salvenach, Ulmiz, Villarepos,
 Wallenried.
 Art. 6
+
 Glanebezirk
+
 Der Glanebezirk besteht aus folgenden zwanzig Gemeinden:
 Auboranges, Billens-Hennens, Chapelle, Le Châtelard, Châtonnaye,
 Ecublens, La Folliaz, Grangettes, Massonnens, Mézières, Montet, Romont,
-Rue, Siviriez, Torny, Ursy, Villaz-Saint-Pierre, Villorsonnens,
-Vuarmarens, Vuisternens-devant-Romont.
+Rue, Siviriez, Torny, Ursy, Villaz-Saint-Pierre, Villorsonnens, Vuarmarens,
+Vuisternens-devant-Romont.
 Art. 7
 Broyebezirk
 Der Broyebezirk besteht aus folgenden einunddreissig Gemeinden:
@@ -83,24 +90,27 @@ Domdidier, Dompierre, Estavayer-le-Lac, Fétigny, Font, Gletterens,
 Léchelles, Lully, Ménières, Montagny, Les Montets, Morens, Murist,
 Nuvilly, Prévondavaux, Rueyres-les-Prés, Russy, Saint-Aubin, Sévaz,
 Surpierre, Vallon, Vernay, Villeneuve, Vuissens.
-
+Art. 8
+Vivisbachbezirk
+Der Vivisbachbezirk besteht aus folgenden neun Gemeinden:
+Attalens, Bossonnens, Châtel-Saint-Denis, Le Flon, Granges, Remaufens,
+Saint-Martin, Semsales, La Verrerie.
 2
 
 112.5
 
 Zahl und Umfang der Verwaltungsbezirke – G
 
-Art. 8
-Vivisbachbezirk
-Der Vivisbachbezirk besteht aus folgenden neun Gemeinden:
-Attalens, Bossonnens, Châtel-Saint-Denis, Le Flon, Granges, Remaufens,
-Saint-Martin, Semsales, La Verrerie.
 Art. 9
+
 Aufhebung
+
 Das Gesetz vom 12. Mai 1858 über die Zahl und den Umfang der
 Verwaltungsbezirke wird aufgehoben.
 Art. 10
+
 Inkrafttreten
+
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das
 Datum des Inkrafttretens fest 1).
 1) Datum des Inkrafttretens: 1. Juli 1988 (StRB 31.5.1988).
@@ -183,28 +193,17 @@ Farvagny
 
 14.11.1995
 
+Cormérod,
+Cournillens,
+Courtion, Misery
+
 Misery-Courtion
 
 1.1.1997
 
 24.09.1996
 
-Cormérod,
-Cournillens,
-
-3
-
-112.5
-
-Zahl und Umfang der Verwaltungsbezirke – G
-
-Früherer Name
-
-Neuer Name
-
-Seit
-
-Dekret
+Billens, Hennens
 
 Billens-Hennens
 
@@ -222,13 +221,25 @@ CorpatauxMagnedens
 02.02.1999
 
 Montagny-la-Ville,
-Montagny-les-Monts
 
 Montagny
 
 1.1.2000
 
 11.02.2000
+3
+
+112.5
+
+Zahl und Umfang der Verwaltungsbezirke – G
+
+Früherer Name
+
+Neuer Name
+
+Seit
+
+Dekret
 
 Gurmels,
 Kleingurmels
@@ -314,8 +325,19 @@ Haut-Intyamon
 
 18.09.2001
 
-Courtion, Misery
-Billens, Hennens
+Le Mouret
+
+1.1.2003
+
+17.09.2002
+
+Pont-en-Ogoz
+
+1.1.2003
+
+17.09.2002
+
+Montagny-les-Monts
 
 Chavannes-sousOrsonnens,
 Orsonnens,
@@ -328,10 +350,15 @@ Sâles
 Gillarens,
 Promasens, Rue
 Albeuve, Lessoc,
-Montbovon,
-Neirivue
+Montbovon, Neirivue
 Bonnefontaine,
 Essert, Montévraz,
+Oberried, Praroman,
+Zénauva
+Avry-devant-Pont,
+Le Bry, Gumefens
+Gurmels,
+Guschelmuth,
 
 4
 
@@ -346,24 +373,6 @@ Neuer Name
 Seit
 
 Dekret
-
-Oberried, Praroman,
-Zénauva
-
-Le Mouret
-
-1.1.2003
-
-17.09.2002
-
-Avry-devant-Pont,
-Le Bry, Gumefens
-
-Pont-en-Ogoz
-
-1.1.2003
-
-17.09.2002
 
 Gurmels
 
@@ -433,8 +442,18 @@ Bas-Intyamon
 
 06.11.2003
 
-Gurmels,
-Guschelmuth,
+Siviriez
+
+1.1.2004
+
+06.11.2003
+
+Vuisternensdevant-Romont
+
+1.1.2004
+
+06.11.2003
+
 Liebistorf,
 Wallenbuch
 Les Ecasseys,
@@ -447,6 +466,12 @@ Estavayer-leGibloux, RueyresSaint-Laurent,
 Villarlod, Villarselle-Gibloux
 Courtaman,
 Courtepin
+
+Chavannes-les-Forts,
+Prez-vers-Siviriez,
+Siviriez, Villaraboud
+La Neirigue,
+Vuisternens-devantRomont
 
 5
 
@@ -462,27 +487,8 @@ Seit
 
 Dekret
 
-Chavannes-les-Forts,
-Prez-vers-Siviriez,
-Siviriez, Villaraboud
-
-Siviriez
-
-1.1.2004
-
-06.11.2003
-
-La Neirigue,
-Vuisternens-devantRomont
-
-Vuisternensdevant-Romont
-
-1.1.2004
-
-06.11.2003
-
-Le Crêt,
-Grattavache, Progens
+Le Crêt, Grattavache,
+Progens
 
 La Verrerie
 
@@ -598,6 +604,14 @@ Ried bei Kerzers
 
 21.06.2005
 
+Bollion, Lully, Seiry
+
+Lully
+
+1.1.2006
+
+21.06.2005
+
 Aumont, Frasses,
 Granges-de-Vesin,
 Montet
@@ -609,24 +623,8 @@ Vuarmarens
 
 6
 
-112.5
-
 Zahl und Umfang der Verwaltungsbezirke – G
 
-Früherer Name
-
-Neuer Name
-
-Seit
-
-Dekret
-
-Bollion, Lully, Seiry
-
-Lully
-
-1.1.2006
-
-21.06.2005
+112.5
 
 7
