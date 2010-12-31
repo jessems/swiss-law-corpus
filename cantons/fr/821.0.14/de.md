@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.14"
 title: "Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/29260/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29262/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6165"
 format: "pdf"
 ---
@@ -27,7 +27,9 @@ auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
+
 Gegenstand
+
 Diese Verordnung führt die Bestimmungen des Schweizerischen
 Strafgesetzbuches über den straflosen Schwangerschaftsabbruch aus. Sie
 bezeichnet die zuständigen Behörden, präzisiert die besonderen
@@ -42,21 +44,26 @@ Beratungsstelle für Schwangerschaftsfragen. Er informiert und berät die
 Öffentlichkeit und alle Personen, die dies wünschen, ebenfalls über Fragen
 im Zusammenhang mit einem allfälligen Schwangerschaftsabbruch. Er
 gewährleistet die Weiterbetreuung von Personen, die dies verlangen.
-2 Er arbeitet mit den Spitälern und Ärzten des Kantons zusammen, indem
-er ihnen Informationen über seine Dienstleistungen und allgemeine
+2 Er arbeitet mit den Spitälern und Ärzten des Kantons zusammen, indem er
+ihnen Informationen über seine Dienstleistungen und allgemeine
 Informationen über den Schwangerschaftsabbruch zur Verfügung stellt.
+
 1
 
 Verfahren bei straflosem Schwangerschaftsabbruch – V
 
+Art. 3
+
 821.0.14
 
-Art. 3
 b) Kantonsarztamt
-1 Das Kantonsarztamt überwacht gemäss der Gesetzgebung über das
+
+1
+
+Das Kantonsarztamt überwacht gemäss der Gesetzgebung über das
 Gesundheitswesen, ob die Schwangerschaftsabbrüche fachgerecht
-durchgeführt werden und ob die Gesundheitsfachpersonen ihre Aufgaben
-in diesem Gebiet erfüllen.
+durchgeführt werden und ob die Gesundheitsfachpersonen ihre Aufgaben in
+diesem Gebiet erfüllen.
 2
 Es
 führt
@@ -66,8 +73,11 @@ Datensammlung
 über
 Schwangerschaftsabbrüche.
 Art. 4
+
 c) Direktion für Gesundheit und Soziales
+
 1 Die Direktion für Gesundheit und Soziales (die Direktion) erstellt den
+
 Leitfaden nach Artikel 120 Abs. 1 Bst. b StGB und achtet darauf, dass die
 Informationen objektiv und wertneutral sind. Der Leitfaden muss ebenfalls
 Adressen von privaten Vereinen und Stellen enthalten, die moralische und
@@ -83,7 +93,11 @@ Besondere Bedingungen
 a) Spitäler
 1 Die Spitäler, die auf der Liste der Spitäler des Kantons Freiburg
 aufgeführt sind und gemäss ihrem Leistungsauftrag Gynäkologie und
-Chirurgie anbieten, sind ermächtigt, Schwangerschaftsabbrüche
+Chirurgie
+anbieten,
+sind
+ermächtigt,
+Schwangerschaftsabbrüche
 durchzuführen.
 2 Die auf dieser Liste aufgeführten öffentlichen Spitäler müssen
 Schwangerschaftsabbrüche gemäss den gesetzlichen Bestimmungen
@@ -94,22 +108,23 @@ Die Schwangerschaftsabbrüche müssen unter der direkten Verantwortung
 einer Ärztin oder eines Arztes mit dem Weiterbildungstitel in Gynäkologie
 und Geburtshilfe und einer Bewilligung zur Berufsausübung im Kanton
 durchgeführt werden.
-
-2
-
-Verfahren bei straflosem Schwangerschaftsabbruch – V
-
-821.0.14
-
 Art. 7
 
 Verfahren beim freiwilligen Schwangerschaftsabbruch
 a) Schriftliches Gesuch
-Die schwangere Frau, die ihre Schwangerschaft unterbrechen will, muss
-ein schriftliches Gesuch an eine Gynäkologin oder einen Gynäkologen
-richten. Die Direktion erstellt zu diesem Zweck ein Formular.
+Die schwangere Frau, die ihre Schwangerschaft unterbrechen will, muss ein
+schriftliches Gesuch an eine Gynäkologin oder einen Gynäkologen richten.
+Die Direktion erstellt zu diesem Zweck ein Formular.
+2
+
+Verfahren bei straflosem Schwangerschaftsabbruch – V
+
 Art. 8
+
+821.0.14
+
 b) Gespräch und Übermittlung von Informationen
+
 Die
 Gynäkologinnen
 und
@@ -121,7 +136,9 @@ Gespräch mit der schwangeren Frau führen, sie beraten, sie über die
 gesundheitlichen Risiken des Eingriffs informieren und ihr den von der
 Direktion erstellten Leitfaden aushändigen.
 Art. 9
+
 c) Schwangere Frau unter 16 Jahren
+
 Die
 Gynäkologinnen
 und
@@ -134,14 +151,15 @@ Mitarbeiter des Dienstes für Familienplanung und Sexualinformation ein
 Gespräch stattgefunden hat. Die Direktion erstellt zu diesem Zweck ein
 Bestätigungsformular.
 Art. 10
+
 Schwangerschaftsabbruch nach 12 Wochen
+
 Das nach Artikel 119 Abs. 1 StGB verlangte ärztliche Urteil muss
 schriftlich erstellt werden. Es wird in das Patientendossier integriert. Diese
 ärztlichen Urteile können ebenfalls von anderen Ärztinnen und Ärzten
 ausgestellt werden als denjenigen, die den Schwangerschaftsabbruch
 durchführen, vorausgesetzt, dass sie über eine Bewilligung zur
 Berufsausübung im Kanton Freiburg verfügen.
-
 Art. 11
 Weiterleitung von Informationen und Datenschutz
 1
@@ -154,16 +172,10 @@ einen
 Schwangerschaftsabbruch durchgeführt haben, müssen dies auf dem
 amtlichen Formular dem Kantonsarztamt mitteilen.
 2 Die Personendaten unterliegen dem Arztgeheimnis. Jede Bearbeitung von
-Daten zu statistischen Zwecken muss vorgängig der Kantonalen
-Aufsichtsbehörde für Datenschutz zur Stellungnahme unterbreitet werden.
+Daten zu statistischen Zwecken muss vorgängig der Kantonale Behörde für
+Öffentlichkeit und Datenschutz zur Stellungnahme unterbreitet werden.
 Art. 12
 Inkrafttreten
 Diese Verordnung tritt am 1. Oktober 2002 in Kraft.
 
 3
-
-Verfahren bei straflosem Schwangerschaftsabbruch – V
-
-821.0.14
-
-4
