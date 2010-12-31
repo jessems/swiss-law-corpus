@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.100"
 title: "Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85401/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17365"
 format: "pdf-layout"
 ---
@@ -197,11 +197,11 @@ Die Mitteilung über die Prämienverbilligung ist mit einem Hinweis zu versehen,
 
 <sup>2</sup> Gegen Verfügungen über die Zuweisung oder Befreiung von der Krankenpflege-Grundversicherung muss bei der verfügenden Stelle zuerst Einsprache gemäss dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts[^10] erhoben werden.
 
-###### § 24 2. Kantonales Versicherungsgericht
+###### § 24[^11] 2. Kantonales Versicherungsgericht
 
 <sup>1</sup> Das Verwaltungsgericht ist das kantonale Versicherungsgericht.
 
-<sup>2</sup> Es ist auch für die Entscheidungen von Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach den Bestimmungen über das verwaltungsgerichtliche Klageverfahren zuständig.
+<sup>2</sup> Es ist auch für die Entscheidung von Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung zuständig.
 
 # VIII. Schlussbestimmungen
 
@@ -209,7 +209,7 @@ Die Mitteilung über die Prämienverbilligung ist mit einem Hinweis zu versehen,
 
 <sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich in Verletzung seiner Mitwirkungspflicht gemäss § 2 dieses Gesetzes unwahre Angaben macht oder der Pflicht zur Verschwiegenheit gemäss § 3 dieses Gesetzes nicht nachkommt.
 
-<sup>2</sup> Vorbehalten bleiben die Straftatbestände des Schweizerischen Strafgesetzbuches,[^11] des Bundesgesetzes über die Krankenversicherung und der Steuergesetzgebung.
+<sup>2</sup> Vorbehalten bleiben die Straftatbestände des Schweizerischen Strafgesetzbuches,[^12] des Bundesgesetzes über die Krankenversicherung und der Steuergesetzgebung.
 
 ###### § 26 2. Abänderung dieses Gesetzes
 
@@ -225,9 +225,9 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Prämienverbilligung
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlich und in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt am 1. Januar 2008 in Kraft.
+<sup>3</sup> Es tritt am 1. Januar 2008 in Kraft.[^13]
 
-[^1]: GS 21-145.
+[^1]: GS 21-145 mit Änderung vom 18. November 2009 (JV, GS 22-82ad).
 [^2]: Angenommen in der Volksabstimmung vom 25. November 2007 mit 23 507 Ja gegen 3987 Nein (Abl 2007 2187).
 [^3]: SR 832.10.
 [^4]: SR 830.1.
@@ -237,4 +237,6 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Prämienverbilligung
 [^8]: SR 830.1.
 [^9]: SRSZ 234.110.
 [^10]: SR 830.1.
-[^11]: SR 311.0.
+[^11]: Abs. 2 in der Fassung vom 18. November 2009.
+[^12]: SR 311.0.
+[^13]: Änderung vom 18. November 2009 ist am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
