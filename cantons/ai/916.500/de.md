@@ -3,22 +3,22 @@ jurisdiction: "AI"
 number: "916.500"
 title: "Alpgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/2804/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/2805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/906"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 916.500
 
 Alpgesetz
-vom 30. April 1995 1
+vom 30. April 19951
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
 beschliesst:
 
 l. Allgemeines
@@ -31,22 +31,22 @@ Landschaftsbildes ist Rechnung zu tragen.
 
 Zweck
 
-Art. 2 3
+Art. 23
 Der örtliche Geltungsbereich dieses Gesetzes wird durch den Grossen Rat festgelegt.
 
 Geltungsbereich
 
-Art. 3 4
+Art. 34
 Der Vollzug dieses Gesetzes obliegt, soweit nichts anderes bestimmt ist, dem Landund Forstwirtschaftsdepartement (nachfolgend Departement genannt).
 
-1 Mit Revisionen vom 28. April 1996, 30. April 2000 und 24. April 2005.
+1 Mit Revisionen vom 28. April 1996, 30. April 2000, 24. April 2005 und 26. April 2009.
 2 Ingress abgeändert durch LdsgB vom 24. April 2005.
 3 Abgeändert durch LdsgB vom 24. April 2005.
 4 Abgeändert durch LdsgB vom 24. April 2005.
 
 Zuständigkeiten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 916.500
 
@@ -54,7 +54,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
 II. Nutzungsgrundsätze
 1. Landwirtschaftliche Nutzung
-Art. 4 1
+Art. 41
 Bewirtschaftung
 
 1
@@ -74,13 +74,13 @@ zulässig.
 Im Alpgebiet dürfen keine Stoffe verwendet werden, die höher eingestuft sind als
 Gifte der Klasse 5 im Sinne der Bundesgesetzgebung über den Verkehr mit Giften.
 Flächenbehandlungen gegen Unkraut sind verboten.
-Art. 5 2
+Art. 52
 Bewirtschaftungszwang
 
 Sofern ein wesentliches öffentliches Interesse besteht, kann das Departement die
 Bewirtschaftung von unbewirtschafteten Alpen durch staatliche Organe oder Dritte
 anordnen. Hiefür sind die vorhandenen Gebäulichkeiten zur Verfügung zu stellen. In
-diesem Falle ist dem säumigen Eigentümer * oder Pächter keine Entschädigung
+diesem Falle ist dem säumigen Eigentümer* oder Pächter keine Entschädigung
 auszurichten. Zudem hat dieser für die durch die Ersatzvornahme entstehenden
 Kosten aufzukommen.
 
@@ -110,7 +110,7 @@ Alpzeit besondere Bestimmungen erlassen.
 2 Abgeändert durch LdsgB vom 24. April 2005.
 * Die Verwendung der männlichen Bezeichnungen gilt singemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 916.500
@@ -119,7 +119,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
 Das Entfachen von Feuer an brandgefährdeten Stellen im Freien und in der Nähe
 von Gebäuden ist verboten.
-Art. 8 1
+Art. 81
 1
 
 Das Alpgebiet darf mit Ausnahme der bewilligten Routen nicht mit Fahrrädern befahren werden.
@@ -139,11 +139,11 @@ Der Grosse Rat kann für weitere Tätigkeiten, die die Alpen besonders belasten,
 Vorschriften erlassen.
 III. Beitragsleistungen und Unterhalt
 
-Art. 9 2
+Art. 92
 Der Kanton fördert die Erhaltung und Bewirtschaftung der Alpen insbesondere mit
 Beiträgen an Infrastruktur- und Bodenverbesserungsmassnahmen. Er kann zudem
 unabhängig zu den Leistungen des Bundes für die Sömmerung Beiträge ausrichten.
-Art. 10 3
+Art. 103
 
 Beiträge für Infrastruktur- und
 Bodenverbesserungsmassnahmen
@@ -161,7 +161,7 @@ werden die entsprechenden Beiträge zwischen diesen je zur Hälfte aufgeteilt.
 
 Beitragsempfänger
 
-Art. 12 4
+Art. 124
 1
 
 Das Departement kann in Fällen von Naturkatastrophen sowohl die Eigentümer als
@@ -174,7 +174,7 @@ notwendigen Instandstellungs- und Aufräumungsarbeiten finanziell oder durch eig
 
 Hilfe bei Naturkatastrophen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 916.500
 
@@ -184,14 +184,14 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
 Die Verteilung allfälliger Kosten für die Aufräumungsarbeiten wird vorgängig vom
 Departement geregelt.
-IV. Gemeine Alpen des Kantons 1
+IV. Gemeine Alpen des Kantons1
 
 Art. 13
 Bewerbungsrecht
 
 Schweizerbürgerinnen und Schweizerbürger mit Wohnsitz im Kanton Appenzell
 I. Rh. sind berechtigt, sich in den gemeinen Alpen um ein Hüttenrecht zu bewerben.
-Art. 14 2
+Art. 142
 
 Weitere Vorschriften
 
@@ -199,15 +199,15 @@ Die Einzelheiten wie Art der Nutzung, Entschädigungen, Frondienstleistungen usw
 werden vom Grossen Rat geregelt.
 V. Rekursrecht und Strafverfolgung
 
-Art. 15 3
-Art. 16 4
+Art. 153
+Art. 164
 Strafbestimmungen
 
 1
 
 Widerhandlungen gegen Vorschriften dieses Gesetzes sowie der dazugehörenden
-Ausführungsbestimmungen und gestützt der darauf erlassenen Verfügungen werden mit Busse bestraft. Das Strafverfahren richtet sich nach den Bestimmungen der
-kantonalen Strafprozessordnung.
+Ausführungsbestimmungen und gestützt der darauf erlassenen Verfügungen werden mit Busse bestraft. Das Strafverfahren richtet sich nach dem Einführungsgesetz
+zur Schweizerischen Strafprozessordnung.
 2
 
 Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektivoder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für sie gehandelt haben
@@ -219,18 +219,18 @@ Art. 17
 Ausführungsbestimmungen
 
 Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
-
 1 Titel geändert durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997).
 2 Abgeändert durch LdsgB vom 24. April 2005.
 3 Aufgehoben durch VerwVG vom 30. April 2000.
-4 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005 (Inkrafttreten: 1. Januar 2007).
+4 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005 (Inkrafttreten: 1. Januar 2007). Abgeändert
+(Abs. 1) durch EG StPO vom 26. April 2009 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
 916.500
 
-Art. 18 1
+Art. 181
 Dieses Gesetz tritt nach Annahme durch die Landsgemeinde auf den 1. Januar
 1996 in Kraft.
 
