@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "341"
 title: "Einführungsgesetz zum Opferhilfegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/341-059.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/341-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22570"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,7 +30,7 @@ Der Regierungsrat anerkennt Beratungsstellen der Gemeinden und privater Organisa
 
 <sup>1</sup> Der Staat leistet den anerkannten Beratungsstellen angemessene Kostenanteile an die für die Erfüllung ihrer Aufgaben gemäss Opferhilfegesetz notwendigen Aufwendungen jeweils nach Genehmigung der Jahresrechnung und des Tätigkeitsberichts.
 
-<sup>2</sup> Die zuständige Direktion setzt die Höhe der Kostenanteile im einzelnen fest. Sie kann Kostenvorschüsse gewähren, erstmals nach Genehmigung der ersten Jahresrechnung.
+<sup>2</sup> Die zuständige Direktion setzt die Höhe der Kostenanteile im Einzelnen fest. Sie kann Kostenvorschüsse gewähren, erstmals nach Genehmigung der ersten Jahresrechnung.
 
 ###### § 4 Aufsicht
 
@@ -48,7 +48,7 @@ Der Regierungsrat anerkennt Beratungsstellen der Gemeinden und privater Organisa
 
 ###### § 6 Akteneinsicht durch Beratungsstellen
 
-Polizei, Strafuntersuchungsbehörden und Gerichte gewähren den anerkannten Beratungsstellen Einsicht in die Akten des Verfahrens, in dem das Opfer einer Straftat, das ihre Hilfe in Anspruch nimmt, als geschädigte Person auftritt. Das Akteneinsichtsrecht darf nur insoweit verweigert werden, als dies gemäss Strafprozessordnung auch gegenüber der geschädigten Person selbst zulässig wäre.
+Polizei, Strafuntersuchungsbehörden und Gerichte gewähren den anerkannten Beratungsstellen Einsicht in die Akten des Verfahrens, in dem das Opfer einer Straftat, das ihre Hilfe in Anspruch nimmt, als geschädigte Person auftritt. Das Akteneinsichtsrecht darf nur insoweit verweigert werden, als dies gemäss Strafprozessordnung[^3] auch gegenüber der geschädigten Person selbst zulässig wäre.
 
 ###### § 7 Ausbildung des Personals der Beratungsstellen
 
@@ -62,7 +62,7 @@ Der Regierungsrat kann die Anforderungen an die Ausbildung des Personals, welche
 
 <sup>2</sup> Die Opferhilfestelle setzt auf Gesuch des Opfers einer Straftat die Höhe von Entschädigung und Genugtuung im Sinne des Opferhilfegesetzes fest und richtet diese aus. Sie richtet sich dabei nach der Gerichtspraxis.
 
-<sup>3</sup> Das Personal der kantonalen Opferhilfestelle unterliegt nicht der Anzeigepflicht gemäss § 21 StPO[^3].
+<sup>3</sup> Das Personal der kantonalen Opferhilfestelle unterliegt nicht der Anzeigepflicht gemäss § 167 GOG[^4].[^5]
 
 <sup>4</sup> Der Regierungsrat erlässt eine Verordnung über Unterstellung und Verfahren der Opferhilfestelle.
 
@@ -113,7 +113,7 @@ Das Opfer kann gegen den Entscheid der kantonalen Opferhilfestelle über Entsch�
 
 ###### § 17
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^4]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^6]
 
 # E. Schlussbestimmungen
 
@@ -123,14 +123,16 @@ Der Regierungsrat ist berechtigt, das Gesetz durch Verordnung an übergeordnetes
 
 ###### § 19 Übergangsbestimmungen
 
-Die Bestimmungen über die Beschwerde an das Sozialversicherungsgericht (§ 16) sowie über den Rekurs an eine gerichtliche Instanz bei Einstellung oder Nichtanhandnahme von Strafuntersuchungen (§ 402 StPO)[^3] finden auch auf Rechtsmittelverfahren Anwendung, die bei Inkrafttreten bereits hängig sind.
+Die Bestimmungen über die Beschwerde an das Sozialversicherungsgericht (§ 16) sowie über den Rekurs an eine gerichtliche Instanz bei Einstellung oder Nichtanhandnahme von Strafuntersuchungen (§ 402 StPO) finden auch auf Rechtsmittelverfahren Anwendung, die bei Inkrafttreten bereits hängig sind.
 
 ###### § 20 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^5]
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^7]
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 [^2]: OS 53, 225.
-[^3]: LS 321.
-[^4]: Text siehe OS 53, 225.
-[^5]: In Kraft seit 1. Januar 1996 (OS 53, 251).
+[^3]: SR 312.0.
+[^4]: LS 211.1.
+[^5]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^6]: Text siehe OS 53, 225.
+[^7]: In Kraft seit 1. Januar 1996 (OS 53, 251).
