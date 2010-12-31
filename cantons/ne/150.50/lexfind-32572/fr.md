@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.50"
 title: "Loi sur la transparence des activités étatiques"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/188191/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/188193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32572"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la transparence des activités étatiques (LTAE)
 
 Etat au
 er
-1 décembre 2008
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, 17, 18, 51, 65 et 85 de la Constitution cantonale1);
@@ -76,7 +76,9 @@ Sont publiques:
 
 a) les sessions du Grand Conseil;
 b) les séances des Conseils généraux.
-FO 2006 No 50
+o
+
+FO 2006 N 50
 1)
 RSN 101
 
@@ -302,7 +304,7 @@ mesure prévue par la présente loi.
 2
 
 L'accès aux documents officiels ayant trait aux procédures judiciaires,
-juridictionnelles, administratives et d'arbitrage est régi par les lois spéciales et
+juridictionnelles administratives et d'arbitrage est régi par les lois spéciales et
 les codes de procédure.
 3
 
@@ -500,13 +502,13 @@ Le Conseil d'Etat fixe le tarif des émoluments.
 Recours
 1. Voies
 
-Art. 32 1Le Grand Conseil, le Conseil d'Etat et le Tribunal cantonal statuent
+Art. 325) 1Le Grand Conseil, le Conseil d'Etat et le Tribunal cantonal statuent
 définitivement sur les demandes concernant leurs activités.
 2
 
 Les décisions rendues par les autres autorités judiciaires sont susceptibles de
-recours auprès du Tribunal administratif selon la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19795).
+recours auprès du Tribunal cantonal selon la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 19796).
 3
 
 Les décisions des autres autorités sont susceptibles de recours selon la
@@ -532,46 +534,50 @@ lorsque le demandeur aurait pu y avoir accès avant son archivage en vertu de
 la présente loi.
 
 TITRE V
-Préposé cantonal à la gestion de l’information6)
+Préposé cantonal à la gestion de l’information7)
 Nomination et
 statut
 
-Art. 367) La nomination et le statut du préposé sont régis par la loi cantonale
-sur la protection des données (LCPD), du 30 septembre 20088).
+Art. 368) La nomination et le statut du préposé sont régis par la loi cantonale
+sur la protection des données (LCPD), du 30 septembre 20089).
 
 Compétences
 1. Principe
 
-Art. 36a9) 1Le préposé est chargé de promouvoir la transparence des activités
+Art. 36a10) 1Le préposé est chargé de promouvoir la transparence des activités
 étatiques, de rendre les décisions et donner les avis prévus par la présente loi.
 2
 
 Chaque année, le préposé adresse au Grand Conseil et au Conseil d'Etat un
 rapport sur ses activités et en assure la publicité. Il peut en outre leur adresser
 en tout temps, d'office ou sur demande, un rapport spécial.
-2. Promotion de la Art. 36b10) Le préposé:
+2. Promotion de la Art. 36b11) Le préposé:
 transparence et
 avis
 a) informe le public sur les principes de la présente loi;
 
-b) sensibilise les autorités aux exigences de la transparence;
 5)
 
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RSN 152.130
-Teneur selon L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
 7)
 Teneur selon L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
 8)
-RSN 150.30
+Teneur selon L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
 9)
-Introduit par L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
+RSN 150.30
 10)
+Introduit par L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
+11)
 Introduit par L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
 6)
 
 7
 
 150.50
+b) sensibilise les autorités aux exigences de la transparence;
 c) se prononce sur les projets d’actes législatifs ayant un impact sur la
 transparence;
 d) assiste et conseille les particuliers et les autorités en matière de
@@ -579,7 +585,7 @@ transparence.
 3. Droit de
 consultation
 
-Art. 36c11) 1Dans l'accomplissement de ses tâches, le préposé a le droit de
+Art. 36c12) 1Dans l'accomplissement de ses tâches, le préposé a le droit de
 consulter tous les documents officiels.
 2
 
@@ -588,7 +594,7 @@ Le secret de fonction et le secret professionnel ne peuvent lui être opposés.
 Procédure
 1. Saisine
 
-Art. 36d12) 1Le préposé peut être saisi:
+Art. 36d13) 1Le préposé peut être saisi:
 a) lorsque l'autorité rend une décision au sens des articles 29, alinéa 3, 30 et
 31, alinéas 2 et 3;
 b) lorsque l'autorité ne répond pas à une demande dans un délai raisonnable
@@ -603,7 +609,7 @@ Le préposé doit être saisi dans les trente jours qui suivent la notification 
 décision attaquée.
 2. Citation
 
-Art. 36e13) 1Aussitôt qu'il est saisi de la requête, le préposé la notifie à
+Art. 36e14) 1Aussitôt qu'il est saisi de la requête, le préposé la notifie à
 l'autorité et, le cas échéant, à l’opposant à la communication ou au demandeur
 du document officiel.
 2
@@ -619,7 +625,7 @@ tard à l'audience, une réponse écrite à la requête.
 3. Audience et
 décision
 
-Art. 36f14) 1A l'audience, le préposé s'efforce d'amener les parties à un accord.
+Art. 36f15) 1A l'audience, le préposé s'efforce d'amener les parties à un accord.
 2
 
 Si l'une des parties ne comparaît pas, la conciliation est réputée avoir échoué;
@@ -635,7 +641,7 @@ Si la conciliation n'aboutit pas, le préposé rend une décision.
 4. Gratuité et
 émolument
 
-Art. 36g15) 1La procédure est gratuite.
+Art. 36g16) 1La procédure est gratuite.
 2
 
 Un émolument peut être perçu en cas de renouvellement abusif d'une
@@ -644,30 +650,30 @@ demande.
 
 Le Conseil d'Etat fixe le tarif des émoluments.
 
-11)
+12)
 
 Introduit par L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
-Introduit par L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
-13)
 Introduit par L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
 14)
 Introduit par L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
 15)
 Introduit par L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
-12)
+16)
+Introduit par L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
+13)
 
 8
 
 150.50
 Recours
 
-Art. 36h16) 1La décision du préposé est sujette à recours auprès du Tribunal
-administratif.
+Art. 36h17) 1La décision du préposé est sujette à recours auprès du Tribunal
+cantonal.
 2
 
-Le recours contre les décisions où le Tribunal administratif est lui-même partie
-pour ses propres documents est du ressort de l'une des cours civiles du
-Tribunal cantonal.
+Le recours contre les décisions où la cour compétente du Tribunal cantonal
+est elle-même partie pour ses propres documents est du ressort de la Cour
+civile du Tribunal cantonal.
 3
 
 La procédure de recours est régie par la LPJA.
@@ -675,7 +681,7 @@ La procédure de recours est régie par la LPJA.
 4
 
 L'autorité dont la décision a été rejetée par le préposé peut recourir au
-Tribunal administratif, puis au Tribunal fédéral dans les limites du droit fédéral.
+Tribunal cantonal, puis au Tribunal fédéral dans les limites du droit fédéral.
 
 TITRE VI
 Dispositions transitoires et finales
@@ -693,7 +699,7 @@ Art. 38 Le Conseil d'Etat édicte les dispositions d'exécution.
 Abrogation
 
 Art. 39 L'article 23, alinéa 4, 2e phrase, de la loi sur les communes, du 21
-décembre 196417), est abrogé.
+décembre 196418), est abrogé.
 
 Publication et
 entrée en vigueur
@@ -715,10 +721,12 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 20 juin 2007.
 L'entrée en vigueur est fixée avec effet au 1er octobre 2007.
 
-16)
 17)
 
-Introduit par L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
+Introduit par L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48) et modifié par L du 27
+er
+janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+18)
 RSN 171.1
 
 9
