@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "867.1"
 title: "Gesetz über die Nidwaldner Gebäude- und Mobiliarversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63240/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12046"
 format: "pdf"
 ---
 
 867.1 Gesetz über die Nidwaldner Gebäude- und Mobiliarversicherung
-(Sachversicherungsgesetz)
+(Sachversicherungsgesetz; NSVG 16 )
 vom 27. April 1986 1
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung,
@@ -38,9 +38,9 @@ Art. 3
 
 Mittel
 
-1 Die Leistungen der Anstalt werden in erster Linie aus den Prämien der Versicherten, ferner aus Kapitalerträgnissen,
-Rückversicherungsleistungen, allfälligen Leistungen von Pools und dergleichen, und notfalls aus dem Reservefonds
-bestritten.
+1 Die Leistungen der Anstalt werden aus den Prämien der Versicherten, der Präventions- und Interventionsabgabe,
+Kapitalerträgnissen, Rückversicherungsleistungen, allfälligen Leistungen von Pools und dergleichen sowie notfalls aus
+dem Reservefonds bestritten. 16
 2 Die Mittel der Anstalt dürfen nur zur Erfüllung der gesetzlich vorgesehenen Zwecke verwendet werden.
 3 Der Kanton haftet für die Verbindlichkeiten der Anstalt, sofern die Mittel gemäss Absatz 1 nicht ausreichen.
 
@@ -68,11 +68,11 @@ die Wahl des Verwaltungsrates und dessen Präsidenten;
 
 2.
 
-... 13
+… 13
 
 3.
 
-... 14
+… 14
 
 4.
 
@@ -864,12 +864,21 @@ eingefordert oder zurückerstattet wird.
 
 Art. 56
 
-Prämienbemessung
+Prämienbemessung 16
 
-Die Prämien sind so anzusetzen, dass die Einnahmen ausreichen, um die Schäden zu vergüten, den Reservefonds
-angemessen zu äufnen, die Rückversicherungsprämien und Beiträge gemäss Art. 51 Absatz 2 zu bezahlen, die
-gesetzlichen Beiträge an bestimmte Brandverhütungs- und Brandbekämpfungsmassnahmen zu leisten und die
-Verwaltungskosten zu decken.
+Die Prämien sind so zu bemessen, dass die Einnahmen ausreichen, um:
+1.
+
+Schäden zu vergüten;
+
+2.
+
+die Rückversicherungsprämien und Beiträge gestützt auf Art. 51 Abs. 2 zu bezahlen;
+
+3.
+
+den Reservefonds angemessen zu äufnen.
+
 Art. 57
 
 Grundsätze für den Prämientarif
@@ -979,6 +988,36 @@ Art. 64
 Prämienbezug
 
 Die Prämien werden durch die Anstalt bezogen.
+5a.
+
+Präventions- und Interventionsabgabe 16
+
+Art. 64a
+
+Pflicht, Bemessung 16
+
+1 Die Versicherten haben der Anstalt nebst den Versicherungsprämien für jedes Kalenderjahr von den jeweils gültigen
+Versicherungswerten der Gebäude- und Mobiliarversicherung eine zweckgebundene Präventions- und
+Interventionsabgabe zu entrichten.
+2 Die Abgabe ist so zu bemessen, dass die Einnahmen ausreichen, um Folgendes zu finanzieren:
+
+1.
+
+die gesetzlichen Aufgaben der Anstalt bezüglich:
+a)
+
+Brandverhütung und –bekämpfung;
+
+b)
+2.
+
+Elementarschadenverhütung und –bekämpfung;
+
+die Verwaltungskosten der Anstalt für diese Tätigkeitsbereiche.
+
+3 Die Vorschriften über die Versicherungsprämien gemäss Art. 55 Abs. 3–6 und Art. 57–64 sind für diese Abgabe
+sinngemäss anwendbar.
+
 6.
 
 Rückversicherung, Mitversicherung und Reservefonds
@@ -1054,6 +1093,7 @@ Art. 72
 
 Bei Total- und Teilschäden ist der Schaden nach dem Verhältnis des tatsächlichen Versicherungswertes des
 beschädigten Objektteils zum Versicherungswert des ganzen Objektes zu ermitteln.
+
 Art. 73
 
 Schätzungsorgane
@@ -1136,6 +1176,7 @@ Art. 81
 1 Die Anstalt ist berechtigt, vom Versicherten den Nachweis über die Höhe des Schadens zu verlangen; die
 Versicherungssumme bildet keinen Beweis für das Vorhandensein und den Wert der versicherten Sachen im Zeitpunkt
 des Schadenfalles.
+
 2 Dem Versicherten darf aus der Vergütung kein Gewinn über den ersatzpflichtigen Neuwert hinaus erwachsen.
 3 Waren und Naturerzeugnisse werden zum Marktpreis entschädigt.
 4 Ein persönlicher Liebhaberwert wird nur berücksichtigt, wenn dies ausdrücklich vereinbart ist.
@@ -1302,6 +1343,7 @@ Sicherung der Grundpfandgläubiger
 
 1 Gegenüber Grundpfandgläubigern, deren Forderungen aus dem Vermögen des Versicherten nicht gedeckt sind,
 haftet die Anstalt im Schadenfall bis zur Höhe der Entschädigung selbst dann, wenn der Versicherte den
+
 Entschädigungsanspruch ganz oder teilweise verwirkt hat.
 2 Die Leistungen der Anstalt an die Grundpfandgläubiger sind ihr vom Versicherten zurückzuerstatten, soweit ihm kein
 Anspruch auf Schadenvergütung zusteht.
@@ -1330,7 +1372,6 @@ Art. 99
 Auszahlung
 
 1 Die Auszahlung von Entschädigungsbeiträgen für bei der Anstalt versicherte bewegliche Sachen erfolgt, sobald der
-
 Entschädigungsbetrag rechtsgültig festgesetzt ist.
 2 Die Auszahlung erfolgt, sofern nicht ein Pfandrecht beziehungsweise eine Abtretung der Anstalt schriftlich mitgeteilt
 wurde, an den Versicherten.
@@ -1393,6 +1434,7 @@ Feuerschutzgesetzgebung und die Kosten des Amtes für Feuerschutz wird je Jahr i
 Vorjahres-Versicherungskapitals zur Verfügung gestellt.
 2 Werden die auf diese Weise verfügbaren Mittel nicht voll benötigt, sind sie einem Subventions-Ausgleichsfonds
 zuzuweisen.
+
 3 Reichen in einem Jahr die Mittel (einschliesslich des Ausgleichsfonds) nicht aus, sind prozentuale Kürzungen der
 Beiträge vorzunehmen.
 4 Beitragsgesuche, die eine in der Vollziehungsverordnung festgesetzte Höhe übersteigen, werden nur berücksichtigt,
@@ -1420,7 +1462,6 @@ Einsprache
 1 Gegen das Ergebnis der Schätzung von Gebäuden oder beweglichen Sachen, gegen Schadenabschätzungen sowie
 gegen Verfügungen der Direktion kann der Versicherte binnen 20 Tagen nach erfolgter Zustellung bei der Direktion
 schriftlich Einsprache erheben.
-
 2 Die Einsprache muss einen Antrag sowie eine Begründung enthalten.
 3 Die Direktion hat jedem Einsprecher auf Verlangen Gelegenheit zu geben, seine Anträge mündlich zu begründen.
 4 Nach der Prüfung der Einsprache erlässt die Direktion einen Einspracheentscheid, der dem Einsprecher mit
@@ -1433,7 +1474,7 @@ Weiterzug
 
 1 Einspracheentscheide der Direktion betreffend die Schätzung von Gebäuden oder beweglichen Sachen können
 binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde an die Schätzungs-Beschwerdekommission weitergezogen
-werden; diese entscheidet end-gültig.
+werden; diese entscheidet endgültig.
 2 Einspracheentscheide der Direktion betreffend die Schadenabschätzungen können binnen 20 Tagen nach erfolgter
 Zustellung mit Beschwerde an die Schätzungs-Beschwerdekommission weitergezogen werden.
 3 Die übrigen Einspracheentscheide der Direktion können binnen 20 Tagen nach erfolgter Zustellung durch
@@ -1452,6 +1493,7 @@ Art. 106
 Widerhandlungen
 
 1 Widerhandlungen gegen Vorschriften dieses Gesetzes und der zugehörigen Vollziehungsverordnung werden auf
+
 Antrag der Anstalt mit Busse 15 bestraft.
 2 Die Bestimmungen des Schweizerischen Strafgesetzbuches 7 finden sinngemäss Anwendung.
 
@@ -1467,6 +1509,7 @@ Verhältnis zum bisherigen Recht
 gelten bis zur rechtskräftigen Neuschätzung der Versicherungsobjekte.
 2 Schäden, die vor dem Inkrafttreten dieses Gesetzes eingetreten sind, und Schäden, die noch nicht neu geschätzte
 Objekte betreffen, werden nach dem bisherigen Gesetz erledigt.
+
 3 Der Landrat kann in der Vollziehungsverordnung weitere Übergangsbestimmungen erlassen.
 
 Art. 108
@@ -1509,10 +1552,6 @@ Art. 110
 
 Neuwertschätzungen und Anschlussgebühren beziehungsweise Perimeterbeiträge
 
-Art. 110
-
-Neuwertschätzungen und Anschlussgebühren beziehungsweise Perimeterbeiträge
-
 Mehrwerte, die sich gegenüber den bisherigen Versicherungswerten wegen der Neuwertdeckung ergeben, dürfen nicht
 für Anschlussgebühren- und Perimeterbeitragsnachforderungen herangezogen werden.
 Art. 111
@@ -1521,13 +1560,13 @@ Anpassung bestehender Gesetze
 1. Gerichtsgesetz
 
 Das Gesetz vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz) 11 wird wie folgt
-geändert: ...
+geändert: …
 Art. 112
 
 2. Hypothekargesetz
 
 Das Hypothekargesetz des Kantons Unterwalden nid dem Wald vom 29. April 1900 in der bereinigten Fassung vom 14.
-Februar 1933 12 wird wie folgt geändert: ...
+Februar 1933 12 wird wie folgt geändert: …
 Art. 113
 
 Vollzug
@@ -1615,3 +1654,7 @@ Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1461, A 2004, 56
 15
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+16
+
+Fassung gemäss Landratsbeschluss vom 9. Februar 2011, A 2011, 234, 754, in Kraft seit 1. Januar 2011
