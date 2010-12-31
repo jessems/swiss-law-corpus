@@ -4,8 +4,8 @@ sr: "742.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/118"
 title: "Ordinanza dell'Assemblea federale del 9 ottobre 1998 relativa al regolamento del fondo per i grandi progetti ferroviari"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/118/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-118-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/118/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-118-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per i grandi progetti ferroviari1
 
 742.140
 
-del 9 ottobre 1998 (Stato 1° gennaio 2010)
+del 9 ottobre 1998 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 196 numero 3 capoverso 3 della Costituzione federale2;
@@ -39,22 +39,20 @@ Art. 2
 Struttura e contenuto
 
 1 Il fondo si compone di un conto economico e di un bilancio.
-2 Il conto economico ingloba gli oneri e i redditi:
+2 Il conto economico ingloba i ricavi e le spese:
 
 a.
 
-i redditi si compongono delle attribuzioni al fondo sotto forma di introiti a
-destinazione vincolata, di capitalizzazione di mutui e di concessione di anticipi, nonché degli interessi attivi sui mutui e sul patrimonio netto;
+i ricavi si compongono delle attribuzioni al fondo sotto forma di entrate a
+destinazione vincolata, dell’attivazione di mutui nonché di interessi attivi sui
+mutui;
 
 b.
 
-gli oneri si compongono dei prelievi messi a disposizione dei progetti, dei
+le spese si compongono dei prelievi messi a disposizione dei progetti, dei
 rimborsi degli impegni vincolati alla loro realizzazione e al relativo finanziamento, degli interessi passivi sugli impegni del fondo nonché degli
-ammortamenti degli attivi.
+ammortamenti degli attivi.6
 
-3 Il bilancio comprende l’insieme degli attivi e degli impegni vincolati alla realizza-
-
-zione e al finanziamento dei progetti.
 RU 1999 775
 1
 Nuovo testo giusta il n. I dell’O dell’AF del 17 giu. 2005, in vigore dal 1° gen. 2005
@@ -72,13 +70,20 @@ art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2
 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
 Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (LFC), in vigore
 dal 1° mag. 2006 (RS 611.0).
+6
+Nuovo testo giusta il n. I dell’O dell’AF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5017; FF 2010 5017).
 
 1
 
 742.140
-Art. 3
 
 Ferrovie
+
+3 Il bilancio comprende l’insieme degli attivi e degli impegni vincolati alla realizza-
+
+zione e al finanziamento dei progetti.
+Art. 3
 
 Procedura di prelievo
 
@@ -125,7 +130,7 @@ Art. 4
 Procedura d’attribuzione
 
 Nel quadro delle competenze definite nell’articolo 23 capoverso 2 delle disposizioni
-transitorie della Costituzione federale6 e in base a una pianificazione finanziaria intesa
+transitorie della Costituzione federale7 e in base a una pianificazione finanziaria intesa
 a garantire il finanziamento dei progetti, il Consiglio federale decide periodicamente il
 livello di prelievo dei diversi mezzi finanziari che possono essere attribuiti al fondo.
 Art. 5
@@ -137,11 +142,11 @@ permettono la partecipazione diretta di privati o di organizzazioni internaziona
 grandi progetti ferroviari, la soluzione scelta non deve condurre a un superamento del
 limite prestabilito del livello di indebitamento massimo della Confederazione
 conformemente all’articolo 23 capoverso 2 lettera d delle disposizioni transitorie della
-Costituzione federale7, né a un accrescimento dei rischi finanziari che possono avere
+Costituzione federale8, né a un accrescimento dei rischi finanziari che possono avere
 un impatto sui conti della Confederazione.
 
-6
 7
+8
 
 2
 
@@ -150,7 +155,7 @@ un impatto sui conti della Confederazione.
 
 Regolamento del fondo per i grandi progetti ferroviari
 
-Art. 68
+Art. 69
 
 742.140
 
@@ -176,23 +181,14 @@ lettere b ed e della Costituzione federale deve essere iscritto nel budget e nel
 pianificazione finanziaria del fondo per il rimborso degli anticipi. Il meccanismo di
 rimborso non può essere allentato per la realizzazione di nuovi progetti o nuove parti
 di progetto. La presente regolamentazione si applica finché la totalità degli anticipi è
-stata rimborsata.9
+stata rimborsata.10
 4 In caso di ritardi nella costruzione o di altri eventi imprevedibili il Consiglio federale
 
 può prorogare al massimo di due anni le scadenze previste nei capoversi 2 e 3. Gli
 anticipi sono concessi a un tasso d’interesse di mercato. Tale interesse è imputato al
 conto economico. L’Amministrazione federale delle finanze determina le modalità
 d’applicazione.
-Art. 7
-
-Rimunerazione del patrimonio netto
-
-1 Il patrimonio netto del fondo rappresenta il saldo attivo del bilancio, quando l’in-
-
-sieme degli anticipi sono stati rimborsati.
-2 La rimunerazione di un eventuale patrimonio netto si effettua alle condizioni del
-
-mercato. Il provento è iscritto nel conto economico.
+Art. 711
 Art. 8
 
 Approvazione dei conti e pianificazione finanziaria
@@ -203,16 +199,19 @@ dell’Assemblea federale.
 2 Stabilisce
 
 una pianificazione finanziaria su tre anni. Ne informa l’Assemblea
-federale, in margine al preventivo.10
+federale, in margine al preventivo.12
 
-8
 9
 10
+11
+12
 
 Nuovo testo giusta il n. I dell’O dell’AF del 17 giu. 2005, in vigore dal 1° gen. 2005
 (RU 2005 2517; FF 2004 4695).
 Nuovo testo giusta il n. I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° gen. 2010
 (RU 2009 11669; FF 2007 6933).
+Abrogato dal n. I dell’O dell’AF del 18 giu. 2010, con effetto dal 1° gen. 2011
+(RU 2010 5017; FF 2010 5017).
 Nuovo testo giusta il n. I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° gen. 2010
 (RU 2009 11669; FF 2007 6933).
 
@@ -238,7 +237,7 @@ gallerie di base; quelli per gli altri progetti sono trasformati in mutui a tass
 rimborsabili condizionatamente. Inoltre, i mutui a tassi variabili e rimborsabili
 condizionatamente concessi per il raccordo della Svizzera orientale all’asse di transito
 del San Gottardo sono trasformati, in ragione del 25 per cento delle spese di investimento effettuate tra il 1998 e il 2004, in contributi a fondo perso. Restano iscritti nei
-conti del fondo.11
+conti del fondo.13
 2 La trasformazione dei mutui è contabilizzata nel conto capitale della Confedera-
 
 zione.
@@ -246,17 +245,17 @@ Art. 11
 
 Referendum, entrata in vigore e durata di validità
 
-1 Il presente decreto12, di obbligatorietà generale, non sottostà al referendum in virtù
+1 Il presente decreto14, di obbligatorietà generale, non sottostà al referendum in virtù
 
-dell’articolo 23 capoverso 3 delle disposizioni transitorie della Costituzione federale.13
-2 Entra in vigore simultaneamente al decreto federale del 20 marzo 1998 14 sulla
+dell’articolo 23 capoverso 3 delle disposizioni transitorie della Costituzione federale.15
+2 Entra in vigore simultaneamente al decreto federale del 20 marzo 1998 16 sulla
 costruzione e sul finanziamento dei progetti d’infrastruttura dei trasporti pubblici con
 effetto a decorrere dal 1° gennaio 1998 e resta in vigore per la durata dello stesso.
 
-11
-12
 13
 14
+15
+16
 
 4
 
