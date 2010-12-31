@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10.03"
 title: "Règlement sur les frais, émoluments et indemnités en procédure administrative"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/176572/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176573/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31523"
 format: "pdf"
 ---
@@ -45,23 +45,15 @@ La juridiction peut allouer à une partie pour les frais indispensables occasion
 Chapitre II Frais divers
 Art. 7 (1) Délivrance et émoluments
 Pour les copies, extraits, attestations, déclarations ou autres pièces, les émoluments sont les suivants :
-1°
-
-par page ou fraction de page
+1° par page ou fraction de page
 
 5F
 
-2°
-
-montant pour photocopies, par page ou fraction de page
+2° montant pour photocopies, par page ou fraction de page
 
 2F
 
-3°
-
-montant réduit dès la 11 e photocopie, par page ou fraction de page supplémentaire
-
-1F
+3° montant réduit dès la 11 e photocopie, par page ou fraction de page supplémentaire 1 F
 
 Art. 8 Consultation de dossiers et recherches
 1 L’émolument de vacation pour la consultation d’un dossier relatif à une cause liquidée s’élève à 10 F.
@@ -78,7 +70,7 @@ procédure est gratuite pour le recourant ou le demandeur. L'article 88 de la lo
 l'assistance juridique.
 Art. 11(2) Exemption des frais de recours
 1 La procédure de recours est gratuite pour les décisions en matière de naturalisation et pour les décisions en matière de privation de liberté.
-2 L'autorité qui recourt contre une décision de la commission cantonale de recours en matière administrative est exemptée des frais de procédure et émoluments.
+2 L'autorité qui recourt contre une décision du Tribunal administratif de première instance (3) est exemptée des frais de procédure et émoluments.
 Art. 12(2) Assistance juridique
 1 La partie au bénéfice de l'assistance juridique n'acquitte pas les émoluments dont elle a été dispensée.
 2 La partie ayant sollicité l'assistance juridique est provisoirement dispensée d'avancer ces émoluments jusqu'à droit jugé sur sa demande d'assistance.
@@ -103,10 +95,13 @@ Entrée en vigueur
 
 01.04.1992
 07.01.2009
+01.01.2011
 
 16.04.1992
 01.01.2009
+01.01.2011
 
 Modifications :
 1. n.t. : 2, 6, 7; a. : 4
 2. n. : (d. : 11 >> 13) 11, 12; n.t. : 10
+3. n.t. : rectification selon 7C/1, B 2 05 (11/2)
