@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.110"
 title: "Ausführungsbestimmungen zum Gastwirtschaftsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/39500/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/39506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7720"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ treten.
 
 treten.
 
-1.01.2010
+1.01.2011
 
 1
 
@@ -110,7 +110,7 @@ getreten.
 
 2
 
-1.01.2010
+1.01.2011
 
 Ausführungsbestimmungen zum Gastwirtschaftsgesetz
 
@@ -161,7 +161,7 @@ getreten.
 4) Fassung gemäss RB vom 27. März 2007; am 1. Juni 2007 in Kraft getreten.
 5) Aufgehoben gemäss RB vom 27. März 2007; am 1. Juni 2007 in Kraft getreten.
 
-1.01.2010
+1.01.2011
 
 3
 
@@ -227,7 +227,7 @@ treten.
 
 4
 
-1.01.2010
+1.01.2011
 
 Ausführungsbestimmungen zum Gastwirtschaftsgesetz
 
@@ -284,7 +284,7 @@ am 1. Januar 2008 in Kraft getreten.
 6) Fassung gemäss RB vom 18. Dezember 2007; am 1. Januar 2008 in Kraft getreten.
 7) Fassung gemäss RB vom 19. Mai 2009; am 1. Januar 2010 in Kraft getreten.
 
-1.01.2010
+1.01.2011
 
 5
 
@@ -295,9 +295,70 @@ Es kann insbesondere in Unterlagen Einsicht nehmen und Vorräte prüfen, soweit 
 
 2
 
-Übergangsbestimmungen
+III.
+Zuständigkeit
 
-Inkrafttreten
+Verfahren
+
+Ordnungsbussenverfahren 2)
+
+Art. 18a 3)
+1
+Das für den Polizeibereich zuständige Mitglied des Gemeindevorstandes
+beziehungsweise die von der Gemeinde mit den polizeilichen Aufgaben
+betrauten Dritten sind befugt, Übertretungen der Bestimmungen zum
+Schutz vor Verleitung zu Alkoholmissbrauch gemäss Artikel 23a des kantonalen Gastwirtschaftsgesetzes 4) mit einer Ordnungsbusse von 100
+Franken zu ahnden.
+2
+Auf der Stelle darf die Ordnungsbusse nur erhoben werden, wenn die
+Widerhandlung vom Polizeiorgan selber beobachtet wurde, die fehlbare
+Person damit einverstanden ist und die übrigen Voraussetzungen der Einführungsgesetzgebung zur Schweizerischen Strafprozessordnung 5) erfüllt
+sind.
+Art. 18b 6)
+1
+Bezahlt eine fehlbare Person die Busse sofort, erhält sie eine Quittung.
+Diese ist anonym und bestätigt den Empfang des bezahlten Ordnungsbussenbetrages.
+2
+Bezahlt eine fehlbare Person die Busse nicht sofort, erhält sie ein Bussenformular. Personen ohne Wohnsitz in der Schweiz haben den Betrag zu
+hinterlegen oder eine andere angemessene Sicherheit zu leisten.
+3
+Das Bussenformular hat folgende Angaben zu enthalten:
+a) Name, Vorname, Geburtsdatum und Wohnort der fehlbaren Person;
+b) Zeit und Ort der Widerhandlung gegen Artikel 23 des Gastwirtschaftsgesetzes für den Kanton Graubünden 7);
+c) den Bussenbetrag;
+
+1) BR 945.100
+2) Einfügung gemäss Anhang Ziffer 15 RVzEGzStPO, KA 2010, S. 4818; am 1.
+
+Januar 2011 in Kraft getreten
+3) Einfügung gemäss Anhang Ziffer 15 RVzEGzStPO, KA 2010, S. 4818; am 1.
+
+Januar 2011 in Kraft getreten
+4) BR 945.100
+5) BR 350.100
+6) Einfügung gemäss Anhang Ziffer 15 RVzEGzStPO, KA 2010, S. 4818; am 1.
+
+Januar 2011 in Kraft getreten
+7) BR 945.100
+
+6
+
+1.01.2011
+
+Ausführungsbestimmungen zum Gastwirtschaftsgesetz
+
+945.110
+
+d)
+
+den Hinweis, dass das ordentliche Verwaltungsstrafverfahren durchgeführt wird, sofern die Busse nicht innert 30 Tagen bezahlt wird;
+e) das Datum der Abgabe des Bussenformulars;
+f) die Unterschrift des Polizeiorgans.
+4
+Bei Bezahlung der Busse innert Frist wird das Formular vernichtet.
+Andernfalls erfolgt die Verzeigung bei der zuständigen Gemeindebehörde,
+und es wird das kostenpflichtige ordentliche Verwaltungsstrafverfahren
+durchgeführt.
 
 IV.
 
@@ -305,21 +366,22 @@ Schlussbestimmungen
 
 Art.
 
-19 2)
+19 1)
 
-Art. 20 3)
-Für die Festsetzung der Abgabe durch Zuweisung in eine Umsatzklasse
-gemäss Artikel 17 des Gesetzes 4) sind bis zur Einreichung einer Veranlagung nach neuem Recht die bisher geltenden Veranlagungen massgebend.
+Art. 20 2)
+Für die Festsetzung der Abgabe durch Zuweisung in eine Umsatzklasse Übergangsgemäss Artikel 17 des Gesetzes 3) sind bis zur Einreichung einer Veranla- bestimmungen
+gung nach neuem Recht die bisher geltenden Veranlagungen massgebend.
 Art. 21
 Diese Ausführungsbestimmungen treten am 1. Januar 1999 in Kraft.
 
-1) BR 945.100
-2) Aufgehoben gemäss RB vom 18. Dezember 2007; am 1. Januar 2008 in Kraft
+Inkrafttreten
+
+1) Aufgehoben gemäss RB vom 18. Dezember 2007; am 1. Januar 2008 in Kraft
 
 getreten.
-3) Fassung gemäss RB vom 18. Dezember 2007; am 1. Januar 2008 in Kraft getreten.
-4) BR 945.100
+2) Fassung gemäss RB vom 18. Dezember 2007; am 1. Januar 2008 in Kraft getreten.
+3) BR 945.100
 
-6
+1.01.2011
 
-1.01.2010
+7
