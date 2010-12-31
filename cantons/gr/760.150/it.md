@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.150"
 title: "Kantonale Fischereiverordnung"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/42444/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42451/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8001"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ norma dell'articolo 9 della presente ordinanza.
 7) Abrogazione giusta DG del 24 giugno 2008; entrata in vigore il 1° gennaio
 
 2009
-1.1.2010
+1.1.2011
 
 1
 
@@ -124,7 +124,7 @@ pesca.
 
 2
 
-1.1.2010
+1.1.2011
 
 Ordinanza cantonale sulla pesca
 
@@ -181,7 +181,7 @@ concernente la protezione delle acque è competente anche per il rilascio
 giusta DG del 24 giugno 2008; entrati in vigore il 1° gennaio 2009
 2) RS 814.20
 
-1.1.2010
+1.1.2011
 
 3
 
@@ -240,13 +240,11 @@ Gli articoli 3 e 5, da 9 a 13 nonché gli articoli 18 e 19 della presente ordina
 2) Approvato il 28 dic. 2001 dal Dipartimento federale per l'ambiente, i trasporti,
 
 l'energia e le comunicazioni
-DG del 24 giugno 2008; entrato in vigore il 1° gennaio 2009
-
-3) Testo giusta
+3) Testo giusta DG del 24 giugno 2008; entrato in vigore il 1° gennaio 2009
 
 4
 
-1.1.2010
+1.1.2011
 
 Ordinanza cantonale sulla pesca
 
@@ -257,13 +255,14 @@ V.
 Vigilanza sulla pesca
 
 Art. 18
-1
-I compiti e le competenze del direttore dell'Ufficio per la caccia e la pe- Posizione degli
+1 1)
+I compiti e le competenze del direttore dell'Ufficio per la caccia e la Posizione degli
 ufficiali di
-sca, dei guardapesca cantonali, dei guardiani della selvaggina, della poli- organi
+pesca, dei guardapesca cantonali, dei guardiani della selvaggina, della organi
 vigilanza sulla
-zia cantonale e dei guardiani del Parco nazionale si conformano alla legge pesca
-cantonale sulla giustizia penale.
+polizia cantonale e dei guardiani del Parco nazionale si conformano al pesca
+Codice di procedura penale 2) e alla legislazione d'applicazione
+cantonale 3).
 2
 Essi devono specialmente denunciare tutte le contravvenzioni alla
 legislazione sulla pesca di cui sono venuti a conoscenza; se sospettano
@@ -274,7 +273,7 @@ borse e le tasche e i mezzi di trasporto nonché a sequestrare pesci catturati
 illegalmente e attrezzi e ausili utilizzati illegalmente.
 Art.
 
-19 1)
+19 4)
 
 VI.
 
@@ -283,26 +282,31 @@ Disposizioni finali
 Art. 20
 Le disposizioni di attuazione della legge cantonale sulla pesca del 28 feb- Abrogazione del
 diritto previgente
-braio 1994 2) sono abrogate.
+braio 1994 5) sono abrogate.
 Art.
 
-21 3)
+21 6)
 
-Art. 22 4)
+Art. 22 7)
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
 Entrata in vigore
 
-1) Abrogazione giusta DG del 17 novembre 2009; entrata in vigore il 1° gennaio
+1) Testo giusta numero 9 dell'appendice OLACPP, FUC 2010, 4816; entrato in
+
+vigore il 1° gennaio 2011
+2) RS 312.0
+3) CSC 550.100
+4) Abrogazione giusta DG del 17 novembre 2009; entrata in vigore il 1° gennaio
 
 2010
-2) AGS 1994, 2919; AGS 1996, 3773; AGS 1998, 4293 e AGS 1999, 4482
-3) Abrogazione giusta DG del 24 giugno 2008; entrata in vigore il 1° ge
+5) AGS 1994, 2919; AGS 1996, 3773; AGS 1998, 4293 e AGS 1999, 4482
+6) Abrogazione giusta DG del 24 giugno 2008; entrata in vigore il 1° gennaio
 
-nnaio
 2009
-4) Approvato il 28 dic. 2001 dal Dipartimento federale per l'ambiente, i trasporti,
+7) Approvato il 28 dic. 2001 dal Dipartimento federale per l'ambiente, i trasporti,
+
 l'energia e le comunicazioni
-1.1.2010
+1.1.2011
 
 5
