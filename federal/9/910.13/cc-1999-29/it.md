@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/29"
 title: "Ordinanza del 7 dicembre 1998 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD)"
 short: "OPD"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente i pagamenti diretti all’agricoltura
 910.13
 
 (Ordinanza sui pagamenti diretti, OPD)
-del 7 dicembre 1998 (Stato 1° gennaio 2010)
+del 7 dicembre 1998 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 70 capoversi 5 e 6, 73 capoversi 4 e 5, 74 capoversi 4 e 5, 75
@@ -1506,15 +1506,18 @@ superficie agricola utile propria né su quella affittata;
 c.
 
 per superfici la cui qualità è pregiudicata da una gestione non appropriata o
-da una temporanea utilizzazione non agricola.
+da una temporanea utilizzazione non agricola;
 
+d.88 per terreni edificabili urbanizzati la cui edificazione inizia prima della scadenza del periodo obbligatorio applicabile alla superficie di compensazione
+ecologica o la cui durata dell’affitto è più breve del periodo obbligatorio
+applicabile alla superficie di compensazione ecologica.
 Art. 43
 
 Altri gestori che hanno diritto ai contributi
 
 1 I gestori esclusi dai pagamenti diretti in virtù dell’articolo 2 capoversi 1 lettera c, 2,
 
-4 o 5 hanno diritto ai contributi per la compensazione ecologica.88
+4 o 5 hanno diritto ai contributi per la compensazione ecologica.89
 2 I gestori esclusi dai pagamenti diretti in virtù degli articoli 22 o 23, o i cui paga-
 
 menti diretti sono ridotti in virtù di questi stessi articoli, hanno diritto almeno ai
@@ -1530,43 +1533,42 @@ Art. 44
 
 Condizioni generali
 
-1 …89
+1 …90
 2 Le superfici devono essere gestite nel modo indicato per un periodo di almeno sei
 
 anni dopo la notifica.
 3 Previa consultazione del servizio cantonale di protezione della natura, i Cantoni
 
 possono autorizzare una durata minima ridotta per la gestione indicata se:
-
+a.
 87
 88
 89
+90
 
 20
 
-a.
-
 la stessa superficie viene impiantata in un altro luogo come superficie di
 compensazione ecologica conformemente al capitolo 1; e
-
-b.
-
-il nuovo impianto favorisce la biodiversità e la protezione delle risorse naturali.
-
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6117).
+Introdotta dal n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5855).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5321).
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5321).
 
 O sui pagamenti diretti
 
+b.
+
 910.13
+
+il nuovo impianto favorisce la biodiversità e la protezione delle risorse naturali.
 
 4 La vegetazione tagliata deve essere asportata. Si possono tuttavia formare mucchi
 
 di rami e di strame per motivi di protezione della natura.
-5 È vietato pacciamare.90
+5 È vietato pacciamare.91
 
 Art. 45
 
@@ -1578,7 +1580,7 @@ trattamenti pianta per pianta in caso di piante problematiche, sempreché queste
 possano essere rimosse meccanicamente con un aggravio ragionevole.
 2 Le superfici devono essere falciate almeno una volta all’anno. Il primo sfalcio è
 
-autorizzato:91
+autorizzato:92
 a.
 
 il 15 giugno, al più presto, nella zona di pianura;
@@ -1594,31 +1596,27 @@ il 15 luglio, al più presto, nelle zone di montagna III e IV.
 2bis Previa consultazione del servizio di protezione della natura, il Cantone può anti-
 
 cipare di due settimane al massimo le date di sfalcio nelle regioni a sud delle Alpi
-caratterizzate da una vegetazione particolarmente precoce.92
+caratterizzate da una vegetazione particolarmente precoce.93
 3 Le superfici possono essere soltanto falciate; l’ultima crescita può tuttavia servire
 
 al pascolo al più tardi fino al 30 novembre se le condizioni del suolo sono favorevoli
-e salvo altre disposizioni. Il pascolo autunnale inizia al più presto il 1° settembre.93
+e salvo altre disposizioni. Il pascolo autunnale inizia al più presto il 1° settembre.94
 3bis Per le superfici, per le quali sono versati contributi secondo l’ordinanza del
-4 aprile 200194 sulla qualità ecologica o secondo la LPN95, possono essere stabilite
+4 aprile 200195 sulla qualità ecologica o secondo la LPN96, possono essere stabilite
 prescrizioni di utilizzazione che derogano ai capoversi 2 e 3. Il servizio cantonale
-per la protezione della natura fissa, in una convenzione scritta, la deroga alle prescrizioni di utilizzazione.96
+per la protezione della natura fissa, in una convenzione scritta, la deroga alle prescrizioni di utilizzazione.97
 4 Nel caso di superfici con una composizione botanica insoddisfacente e previa con-
 
 sultazione del servizio cantonale di protezione della natura, l’autorità cantonale può
 autorizzare la rimozione meccanica o chimica della vegetazione allo scopo di procedere a una risemina.
-5 Per la risemina dev’essere utilizzata una miscela di graminacee e specie erbacee
 
-con aggiunta di fiori di prato raccomandata dalle stazioni federali di ricerche o
-un’adeguata semente con fiorume.
-
-90
 91
 92
 93
 94
 95
 96
+97
 
 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6117).
 Nuovo testo giusta l’art. 22 n. 1 dell’O del 4 apr. 2001 sulla qualità ecologica
@@ -1635,9 +1633,14 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 21
 
 910.13
-Art. 46
 
 Agricoltura
+
+5 Per la risemina dev’essere utilizzata una miscela di graminacee e specie erbacee
+
+con aggiunta di fiori di prato raccomandata dalle stazioni federali di ricerche o
+un’adeguata semente con fiorume.
+Art. 46
 
 Condizioni e oneri particolari per i prati sfruttati in modo poco
 intensivo
@@ -1651,13 +1654,13 @@ essere rimosse meccanicamente con un aggravio ragionevole.
 2 L’apporto di azoto è autorizzato soltanto per mezzo di letame o composto. Se
 
 sull’insieme dell’azienda sono disponibili unicamente sistemi per spandere il liquame completo, è ammesso liquame completo diluito in piccole dosi (al massimo
-15 kg N per ha e per dose), tuttavia non prima del primo sfalcio.97 Per ettaro e
+15 kg N per ha e per dose), tuttavia non prima del primo sfalcio.98 Per ettaro e
 all’anno è ammessa una concimazione con al massimo 30 kg di azoto assimilabile.
 2bis Per le superfici, per le quali sono versati contributi secondo l’ordinanza del
-4 aprile 200198 sulla qualità ecologica o secondo la LPN99, possono essere stabilite
+4 aprile 200199 sulla qualità ecologica o secondo la LPN100, possono essere stabilite
 prescrizioni di concimazione che derogano al capoverso 2. Il servizio cantonale per
 la protezione della natura fissa, in una convenzione scritta, la deroga alle prescrizioni
-di utilizzazione.100
+di utilizzazione.101
 3 Per il resto, sono applicabili le condizioni e gli oneri previsti nell’articolo 45 capo-
 
 versi 2–5.
@@ -1678,23 +1681,17 @@ e rivieraschi
 1 Una fascia di superficie inerbita o da strame di una larghezza tra 3 e 6 metri deve
 
 essere mantenuta lungo entrambi i lati di siepi, boschetti campestri e rivieraschi.
-Questa fascia non è richiesta su entrambi i lati se uno di essi non si trova sulla superficie agricola utile propria o in affitto, o se la siepe, il boschetto campestre o rivierasco fiancheggia una strada, un sentiero, un muro o un corso d’acqua.101
-2 La fascia di superficie inerbita o da strame deve essere falciata almeno ogni tre
+Questa fascia non è richiesta su entrambi i lati se uno di essi non si trova sulla super-
 
-anni conformemente alle date previste all’articolo 45 capoverso 2 e vi è ammessa la
-pascolazione conformemente ai periodi previsti all’articolo 45 capoverso 3. Se essa
-97
+98
 
 Nuovo testo del per. giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5321).
-98
-RS 910.14
 99
-RS 451
-100 Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5321). Nuovo testo giusta il n. I
+RS 910.14
+100 RS 451
+101 Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5321). Nuovo testo giusta il n. I
 dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6117).
-101 Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° gen. 2010
-(RU 2009 2575).
 
 22
 
@@ -1702,6 +1699,11 @@ dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6117).
 
 O sui pagamenti diretti
 
+ficie agricola utile propria o in affitto, o se la siepe, il boschetto campestre o rivierasco fiancheggia una strada, un sentiero, un muro o un corso d’acqua.102
+2 La fascia di superficie inerbita o da strame deve essere falciata almeno ogni tre
+
+anni conformemente alle date previste all’articolo 45 capoverso 2 e vi è ammessa la
+pascolazione conformemente ai periodi previsti all’articolo 45 capoverso 3. Se essa
 confina con i pascoli, vi è ammessa la pascolazione conformemente ai periodi previsti all’articolo 45 capoverso 2.
 3 Nelle siepi, nei boschetti campestri e rivieraschi e sulle fasce di superficie inerbita
 
@@ -1712,7 +1714,7 @@ meccanicamente con un aggravio ragionevole.
 4 Le siepi, i boschetti campestri e rivieraschi devono essere curati adeguatamente. La
 
 cura deve essere effettuata durante il riposo vegetativo.
-Art. 49102
+Art. 49103
 
 Contributi
 
@@ -1767,9 +1769,22 @@ nelle zone di montagna III e IV
 
 1900 franchi.
 
+102
+
+Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° gen. 2010
+(RU 2009 2575).
+103 Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° gen. 2010
+(RU 2009 2575).
+
+23
+
+910.13
+
+Agricoltura
+
 Sezione 3:
 Maggesi fioriti, maggesi da rotazione, fasce di colture estensive in
-campicoltura e strisce su superficie coltiva103
+campicoltura e strisce su superficie coltiva104
 Art. 50
 
 Condizioni e oneri per i maggesi fioriti
@@ -1785,19 +1800,6 @@ b.
 che prima della semina erano utilizzate come superfici coltive o occupate da
 colture perenni;
 
-102
-
-Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° gen. 2010
-(RU 2009 2575).
-103 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6117).
-
-23
-
-910.13
-
-Agricoltura
-
 c.
 
 situate nella regione di pianura; e
@@ -1809,22 +1811,22 @@ larghe almeno 3 m.
 2 Non devono essere utilizzati né concimi né prodotti fitosanitari. È ammesso il
 
 trattamento puntuale in caso di piante problematiche, sempreché queste non possano
-essere rimosse meccanicamente con un aggravio ragionevole.104
+essere rimosse meccanicamente con un aggravio ragionevole.105
 3 Un maggese fiorito deve essere mantenuto nello stesso luogo per almeno due anni
 
 ma al massimo per sei anni. Dev’essere mantenuto almeno fino al 15 febbraio
-dell’anno seguente l’anno di contribuzione.105
+dell’anno seguente l’anno di contribuzione.106
 3bis Sulla stessa particella può essere impiantato nuovamente un maggese fiorito al
 più presto dopo quattro periodi di vegetazione. In luoghi appropriati, il servizio
-cantonale per la protezione della natura può autorizzare una risemina o il mantenimento prolungato del maggese fiorito nello stesso luogo.106
+cantonale per la protezione della natura può autorizzare una risemina o il mantenimento prolungato del maggese fiorito nello stesso luogo.107
 4 La superficie messa a maggese fiorito può essere falciata fra il 1° ottobre e il
 
 15 marzo, a partire dal secondo anno e solo per una metà. Sulla superficie falciata è
 ammessa una lavorazione superficiale del terreno. Nel primo anno, se vi è invasione
-di malerbe, si può procedere a uno sfalcio di pulizia.107
+di malerbe, si può procedere a uno sfalcio di pulizia.108
 5 D’intesa con il servizio cantonale per la protezione della natura, le autorità canto-
 
-nali possono autorizzare un inerbimento spontaneo su superfici appropriate.108
+nali possono autorizzare un inerbimento spontaneo su superfici appropriate.109
 Art. 51
 
 Condizioni e oneri per i maggesi da rotazione
@@ -1832,10 +1834,32 @@ Condizioni e oneri per i maggesi da rotazione
 1 Per maggesi da rotazione si intendono le superfici:
 
 a.
+104
+105
+106
+107
+108
+109
+
+24
 
 seminate con una miscela di sementi raccomandata per i maggesi da rotazione dalle stazioni federali di ricerche;
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6117).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5321).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+RU 2003 5321).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6117).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
+
+O sui pagamenti diretti
 
 b.
+
+910.13
 
 che prima della semina erano utilizzate come superfici coltive o occupate da
 colture perenni;
@@ -1853,32 +1877,7 @@ che misurano almeno 6 metri di larghezza e comprendono almeno 20 are.
 mantenute fino al 15 febbraio dell’anno seguente l’anno di contribuzione (maggese
 da rotazione annuale) o fino al 15 settembre del secondo anno di contribuzione
 (maggese da rotazione biennale). I maggesi da rotazione annuali e biennali possono
-essere prolungati al massimo di un periodo di vegetazione.109
-
-104
-105
-106
-107
-108
-109
-
-24
-
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5321).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-RU 2003 5321).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6117).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5321).
-
-O sui pagamenti diretti
-
-910.13
-
+essere prolungati al massimo di un periodo di vegetazione.110
 3 Previa consultazione del servizio cantonale di protezione della natura, le autorità
 
 cantonali possono autorizzare su superfici appropriate un inerbimento spontaneo o
@@ -1889,12 +1888,12 @@ messa a maggese da rotazione al più presto nel quarto ciclo vegetativo.
 5 Non devono essere utilizzati né concimi né prodotti fitosanitari. È ammesso il
 
 trattamento puntuale in caso di piante problematiche, sempreché queste non possano
-essere rimosse meccanicamente con un aggravio ragionevole.110
+essere rimosse meccanicamente con un aggravio ragionevole.111
 6 I maggesi da rotazione possono essere falciati fra il 1° ottobre e il 15 marzo. Il
 
 Cantone può autorizzare uno sfalcio supplementare dopo il 1° luglio per le superfici
 situate nella zona d’afflusso Z giusta l’articolo 29 dell’ordinanza del 28 ottobre
-1998111 sulla protezione delle acque.
+1998112 sulla protezione delle acque.
 Art. 52
 
 Condizioni e oneri per le fasce di colture estensive in campicoltura
@@ -1904,7 +1903,7 @@ Condizioni e oneri per le fasce di colture estensive in campicoltura
 colture campicole gestite in modo estensivo:
 a.
 
-…112
+…113
 
 b.
 
@@ -1922,6 +1921,22 @@ seminate con cereali, colza, girasole o leguminose a granelli.
 3 È vietato combattere le malerbe con mezzi meccanici e sostanze chimiche ad
 ampio raggio. Sono ammessi i trattamenti pianta per pianta in caso di piante problematiche, sempreché queste non possano essere rimosse meccanicamente con un
 aggravio ragionevole.
+
+110
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5321).
+111 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5321).
+112 RS 814.201
+113 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5321).
+
+25
+
+910.13
+
+Agricoltura
+
 4 In casi motivati l’autorità cantonale può ammettere una lotta meccanica contro le
 
 malerbe sull’intera superficie. In questo caso il diritto al contributo cessa per l’anno
@@ -1932,21 +1947,7 @@ ficie almeno due colture principali susseguenti.
 6 Le colture impiantate sulle fasce di colture estensive in campicoltura devono essere
 
 trebbiate una volta giunte a maturazione.
-
-110
-
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5321).
-111 RS 814.201
-112 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5321).
-
-25
-
-910.13
-
-Agricoltura
-
-Art. 52a113
+Art. 52a114
 
 Condizioni e oneri per striscia su superficie coltiva
 
@@ -1990,6 +1991,12 @@ Art. 53
 Contributi
 
 Il contributo annuo per ettaro è fissato come segue per:
+
+114
+115
+
+26
+
 a.
 
 i maggesi fioriti
@@ -2012,21 +2019,7 @@ d.
 
 una striscia su superficie coltiva
 
-2300 franchi114
-
-Sezione 4: Alberi da frutto ad alto fusto nei campi
-Art. 54
-1 Per alberi da frutto ad alto fusto nei campi s’intendono:
-
-a.
-
-113
-114
-
-26
-
-alberi da frutto a nocciolo e alberi da frutto a granella, il cui numero per
-ettaro è inferiore al numero degli alberi di un frutteto;
+2300 franchi115
 
 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6117).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
@@ -2034,15 +2027,24 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 200
 
 O sui pagamenti diretti
 
-b.
-
 910.13
 
-ciliegi, il cui numero per ettaro è inferiore al numero degli alberi di un frutteto nonché castagni e noci in selve curate.115
+Sezione 4: Alberi da frutto ad alto fusto nei campi
+Art. 54
+1 Per alberi da frutto ad alto fusto nei campi s’intendono:
+
+a.
+
+alberi da frutto a nocciolo e alberi da frutto a granella, il cui numero per
+ettaro è inferiore al numero degli alberi di un frutteto;
+
+b.
+
+ciliegi, il cui numero per ettaro è inferiore al numero degli alberi di un frutteto nonché castagni e noci in selve curate.116
 
 1bis I singoli alberi devono essere piantati a una distanza che garantisca una capacità
 di sviluppo e di rendimento normale degli alberi. Misure fitosanitarie devono essere
-realizzate conformemente alle istruzioni dei Cantoni.116
+realizzate conformemente alle istruzioni dei Cantoni.117
 2 L’altezza del tronco deve essere di almeno 1,2 m per gli alberi da frutto a nocciolo
 
 e di almeno 1,6 m per gli altri alberi da frutto.
@@ -2055,8 +2057,8 @@ danno diritto ai contributi.
 5 Il contributo è concesso per alberi secondo il capoverso 1 lettera a, per un massimo
 
 di 160 alberi per ettaro, e per alberi secondo il capoverso 1 lettera b, per un massimo
-di 100 alberi per ettaro.117
-6 Il contributo annuo per albero ammonta a 15 franchi.118
+di 100 alberi per ettaro.118
+6 Il contributo annuo per albero ammonta a 15 franchi.119
 
 Capitolo 2: Produzione estensiva di cereali e colza
 Art. 55
@@ -2080,24 +2082,16 @@ stimolanti chimici di sintesi delle difese naturali; e
 
 d.
 
-insetticidi.119
+insetticidi.120
 
 2 Le esigenze della produzione estensiva devono essere rispettate sull’insieme delle
 
 superfici dell’azienda per:
-a.120 frumento senza frumento da foraggio, segale, miglio, spelta, farro e piccola
-spelta nonché miscela di questi tipi di cereali;
-b.
-
-115
 116
 117
 118
 119
 120
-
-avena, orzo e triticale nonché miscela di questi tipi di cereali o miscela di tipi
-di cereali secondo le lettere a, b e c;
 
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6117).
@@ -2106,8 +2100,6 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 (RU 2007 6117).
 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6117).
 Nuovo testo giusta il n. I dell’O del 10 gen. 2001 (RU 2001 232).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6117).
 
 27
 
@@ -2115,19 +2107,26 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 
 Agricoltura
 
+a.121 frumento senza frumento da foraggio, segale, miglio, spelta, farro e piccola
+spelta nonché miscela di questi tipi di cereali;
+b.
+
+avena, orzo e triticale nonché miscela di questi tipi di cereali o miscela di tipi
+di cereali secondo le lettere a, b e c;
+
 c.
 
 frumento da foraggio; o
 
 d.
 
-colza.121
+colza.122
 
 2bis Sono considerati frumenti da foraggio le varietà di frumento menzionate come
-tali nell’«elenco delle varietà raccomandate» di swiss granum122 per il corrispondente raccolto.123
+tali nell’«elenco delle varietà raccomandate» di swiss granum123 per il corrispondente raccolto.124
 2ter I capiazienda che coltivano frumento e frumento da foraggio nella loro azienda e
 
-che annunciano soltanto frumento o frumento da foraggio per la produzione estensiva, devono segnalare la corrispondente particella con un cartello posto sul bordo.124
+che annunciano soltanto frumento o frumento da foraggio per la produzione estensiva, devono segnalare la corrispondente particella con un cartello posto sul bordo.125
 3 Il raccolto per l’estrazione di granelli dev’essere effettuato a maturazione avvenuta.
 4 Le superfici delle singole culture devono comprendere almeno 20 are per particella.
 
@@ -2145,12 +2144,12 @@ Principio
 1 La
 
 Confederazione concede contributi ai gestori che applicano nell’azienda le
-disposizioni degli articoli 3, 6–16 e 38–39 dell’ordinanza del 22 settembre 1997125
+disposizioni degli articoli 3, 6–16 e 38–39 dell’ordinanza del 22 settembre 1997126
 sull’agricoltura biologica.
 2 Un gestore che rinuncia all’agricoltura biologica, non può richiedere i relativi con-
 
 tributi nei due anni successivi.
-Art. 58126
+Art. 58127
 
 Contributi
 
@@ -2162,8 +2161,24 @@ Il contributo annuo per ettaro è fissato come segue:
 124
 125
 126
+127
 
 28
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6117).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5321).
+swiss granum, Kapellenstrasse 5, 3011 Berna
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
+RS 910.18
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2010
+(RU 2010 2319).
+
+910.13
+
+O sui pagamenti diretti
 
 a.
 
@@ -2183,20 +2198,7 @@ per la rimanente superficie agricola utile
 
 200 franchi
 
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5321).
-swiss granum, Kapellenstrasse 5, 3011 Berna
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
-RS 910.18
-Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2010
-(RU 2010 2319).
-
-O sui pagamenti diretti
-
-910.13
-
-Capitolo 3a: Contributi etologici127
+Capitolo 3a: Contributi etologici128
 Art. 59
 
 Principio
@@ -2222,7 +2224,7 @@ Sistemi di stabulazione particolarmente rispettosi degli animali
 1 Per
 
 sistemi di stabulazione particolarmente rispettosi degli animali (SSRA)
-s’intendono sistemi di stabulazione ad aree multiple:128
+s’intendono sistemi di stabulazione ad aree multiple:129
 a.
 
 nei quali gli animali sono tenuti liberi in gruppi;
@@ -2254,23 +2256,22 @@ c.
 
 definire i casi nei quali il gestore può derogare alle disposizioni;
 
-d.
-
-autorizzare i Cantoni a concedere, in singoli casi e a determinate condizioni,
-deroghe alle dimensioni minime.
-
-127
+128
 
 Originario cap. 4 del tit. 3. Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal
 1° gen. 2004 (RU 2003 5321).
-128 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
+129 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
 (RU 2008 3777).
 
 29
 
 910.13
+d.
 
 Agricoltura
+
+autorizzare i Cantoni a concedere, in singoli casi e a determinate condizioni,
+deroghe alle dimensioni minime.
 
 Art. 61
 
@@ -2287,7 +2288,7 @@ invernale;
 
 b.
 
-ai suini, ai conigli e al pollame da reddito è concessa l’uscita quotidiana.129
+ai suini, ai conigli e al pollame da reddito è concessa l’uscita quotidiana.130
 
 2 Pascolo, corte, area con clima esterno e stalla rispondono ai bisogni degli animali.
 3 Il DFE emana prescrizioni concernenti l’uscita per le singole categorie di animali.
@@ -2311,13 +2312,13 @@ deroghe alle prescrizioni sull’uscita o alle dimensioni minime.
 
 6 Stabilisce come deve essere documentata l’uscita.
 
-Art. 62130
+Art. 62131
 
 Contributi
 
 1 Il contributo annuo per unità di bestiame grosso per SSRA è fissato come segue:
 
-a.131 animali della specie bovina e bufali di oltre 120 giorni,
+a.132 animali della specie bovina e bufali di oltre 120 giorni,
 equini di oltre 30 mesi, animali della specie caprina di oltre
 un anno
 
@@ -2329,7 +2330,7 @@ b.
 
 suini, senza lattonzoli
 
-c.132 galline e galli da allevamento (razze ovaiole e da ingrasso),
+c.133 galline e galli da allevamento (razze ovaiole e da ingrasso),
 ovaiole, pollastrelle, galletti e pulcini, polli da ingrasso e
 tacchini nonché conigli
 
@@ -2337,33 +2338,27 @@ tacchini nonché conigli
 
 2 Il contributo annuo per unità di bestiame grosso per URA è fissato come segue:
 
-a.133 animali della specie bovina e bufali, equini, animali della
-specie ovina e caprina di oltre un anno, agnelli magri
-nonché conigli
-129
 130
-131
-132
-133
-
-30
-
-180 franchi
 
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008
 (RU 2008 3777).
-Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
+131 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
 (RU 2008 3777).
-Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+132 Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6091).
-Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+133 Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6091).
-Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2010
-(RU 2010 2319 6417).
+
+30
+
+910.13
 
 O sui pagamenti diretti
 
-910.13
+a.134 animali della specie bovina e bufali, equini, animali della
+specie ovina e caprina di oltre un anno, agnelli magri nonché conigli
+
+180 franchi
 
 b.
 
@@ -2385,7 +2380,7 @@ tacchini
 
 280 franchi
 
-Art. 62a134
+Art. 62a135
 
 Titolo 4: Procedura
 Capitolo 1: Domanda, termini, dati e controlli
@@ -2393,15 +2388,39 @@ Art. 63
 
 Domanda
 
-I pagamenti diretti sono versati soltanto su domanda scritta. La domanda deve essere
-inoltrata all’autorità designata dal Cantone di domicilio.
+1 I pagamenti diretti sono versati soltanto su domanda scritta. La domanda deve
+
+essere inoltrata all’autorità designata dal Cantone di domicilio.
+2 Il Cantone decide:
+
+a.
+
+se la domanda deve essere presentata in forma cartacea o via Internet;
+
+b.
+
+quali moduli devono essere firmati;
+
+c.
+
+se le domande presentate via Internet possono essere munite di firma elettronica qualificata secondo l’articolo 2 lettera c della legge federale del
+19 dicembre 2003136 sulla firma elettronica.137
+
 Art. 64
 
 Dati
 
 1 A complemento dei dati relativi alla struttura aziendale conformemente all’ordi-
 
-nanza del 7 dicembre 1998135 sui dati agricoli, il gestore notifica all’autorità designata dal Cantone di domicilio, in particolare:
+nanza del 7 dicembre 1998138 sui dati agricoli, il gestore notifica all’autorità designata dal Cantone di domicilio, in particolare:
+
+134
+135
+136
+137
+138
+139
+
 a.
 
 i tipi di pagamenti diretti giusta l’articolo 1 di cui fa richiesta;
@@ -2412,7 +2431,22 @@ la prova che le esigenze ecologiche sono rispettate giusta il titolo 1 capitolo 
 
 c.
 
-le superfici, per le quali richiede contributi conformemente alla LPN136;
+le superfici, per le quali richiede contributi conformemente alla LPN139;
+
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2010
+(RU 2010 2319 6417).
+Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 al 31 dic. 2007
+(RU 2006 4827).
+RS 943.03
+Introdotto dal n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5855).
+RS 919.117.71
+RS 451
+
+31
+
+910.13
+
+Agricoltura
 
 d.
 
@@ -2424,30 +2458,10 @@ e.
 la conferma dell’esattezza dei dati da parte del richiedente e del servizio di
 controllo;
 
-f.137 i pagamenti diretti UE ricevuti per l’anno precedente per le superfici nella
+f.140 i pagamenti diretti UE ricevuti per l’anno precedente per le superfici nella
 zona limitrofa estera coltivate per tradizione familiare.
 1bis I gestori di aziende con superfici nella zona limitrofa estera coltivate per tradizione familiare sono tenuti, su richiesta, a presentare al Cantone un attestato del
-servizio estero incaricato dei versamenti relativo ai pagamenti diretti UE stanziati.138
-
-134
-135
-136
-137
-138
-
-Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 al 31 dic. 2007
-(RU 2006 4827).
-RS 919.117.71
-RS 451
-Introdotta dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 883).
-Introdotto dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 883).
-
-31
-
-910.13
-
-Agricoltura
-
+servizio estero incaricato dei versamenti relativo ai pagamenti diretti UE stanziati.141
 2 Il Cantone allestisce liste riassuntive dei pagamenti diretti per l’insieme del territo-
 
 rio cantonale. L’Ufficio federale emana le direttive in merito.
@@ -2458,7 +2472,7 @@ modalità tecniche e organizzative della trasmissione dei dati.
 4 Il Cantone notifica ogni anno all’Ufficio federale le formazioni continue agricole
 
 che danno diritto ai pagamenti diretti giusta l’articolo 2 capoverso 1bis lettera a.
-L’Ufficio federale pubblica un elenco nazionale.139
+L’Ufficio federale pubblica un elenco nazionale.142
 Art. 65
 
 Termine di domanda e di notifica
@@ -2482,41 +2496,43 @@ Controlli
 
 garantiscano controlli obiettivi e imparziali; essi verificano, per campionatura,
 l’attività di controllo esercitata dalle organizzazioni associate o accreditate. A tale
-scopo i Cantoni sono autorizzati a emanare istruzioni per l’esecuzione dei controlli.140
+scopo i Cantoni sono autorizzati a emanare istruzioni per l’esecuzione dei controlli.143
 1bis I controlli dei programmi di produzione estensiva, agricoltura biologica, contributi etologici e prova che le esigenze ecologiche sono rispettate hanno luogo tra il
-1° ottobre dell’anno precedente quello di contribuzione e il 30 settembre dell’anno di
-contribuzione.141
-2 I gestori che richiedono contributi per l’agricoltura biologica secondo il titolo 3
-capitolo 3, devono essere controllati da un ente di certificazione accreditato giusta
-l’articolo 28 o 29 dell’ordinanza del 22 settembre 1997142 sull’agricoltura biologica.
-I Cantoni sorvegliano i controlli. Gli enti di certificazione mettono a disposizione dei
-Cantoni i documenti necessari per decidere del contributo.
-3 Il Cantone o l’organizzazione verifica i dati forniti dal gestore, l’osservanza delle
 
-condizioni e degli oneri nonché il diritto ai contributi.
-
-139
 140
+141
+142
+143
 
+32
+
+Introdotta dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 883).
+Introdotto dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 883).
 Introdotto dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 883).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5321).
-141 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6117).
-142 RS 910.18
-
-32
 
 O sui pagamenti diretti
 
 910.13
 
+1° ottobre dell’anno precedente quello di contribuzione e il 30 settembre dell’anno di
+contribuzione.144
+2 I gestori che richiedono contributi per l’agricoltura biologica secondo il titolo 3
+capitolo 3, devono essere controllati da un ente di certificazione accreditato giusta
+l’articolo 28 o 29 dell’ordinanza del 22 settembre 1997145 sull’agricoltura biologica.
+I Cantoni sorvegliano i controlli. Gli enti di certificazione mettono a disposizione dei
+Cantoni i documenti necessari per decidere del contributo.
+3 Il Cantone o l’organizzazione verifica i dati forniti dal gestore, l’osservanza delle
+
+condizioni e degli oneri nonché il diritto ai contributi.
 4 I Cantoni dispongono affinché:
 
-a.143 le frequenze delle ispezioni e il coordinamento delle ispezioni si rifacciano
-all’ordinanza del 14 novembre 2007144 sul coordinamento dei controlli;
+a.146 le frequenze delle ispezioni e il coordinamento delle ispezioni si rifacciano
+all’ordinanza del 14 novembre 2007147 sul coordinamento dei controlli;
 b.
 
-i controlli, in particolare in materia di tenuta di animali, siano in parte effettuati senza preavviso.145
+i controlli, in particolare in materia di tenuta di animali, siano in parte effettuati senza preavviso.148
 
 5 Nel caso di irregolarità o di dati inesatti riscontrati durante il controllo, il Cantone
 
@@ -2539,52 +2555,44 @@ in base alle condizioni nel giorno di riferimento. Per gli animali da reddito ch
 consumano foraggio grezzo i contributi sono fissati in base all’effettivo di animali
 determinante secondo gli articoli 29 e 29a. Per quanto concerne gli altri animali da
 reddito, è determinante il numero medio di animali detenuti nell’azienda durante i 12
-mesi precedenti il giorno di riferimento.146
+mesi precedenti il giorno di riferimento.149
 1bis In casi motivati, il Cantone può aumentare o diminuire l’effettivo determinante
 di cui agli articoli 29 e 29a. Vi è un caso motivato in particolare se:
 
-a.
-
-la ripartizione degli effettivi sulle aziende costituenti una comunità aziendale
-settoriale non è corretta;
-
-b.147 i detentori di animali in questione forniscono la prova documentale scritta,
-corredata della firma che, nonostante la rettifica dei dati di cui all’articolo 5a
-capoverso 2 dell’ordinanza BDTA del 23 novembre 2005148, l’effettivo di
-cui all’articolo 29 non corrisponde all’effettivo reale.149
-
-143
 144
 145
 146
-147
-148
-149
 
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6117).
+RS 910.18
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6117).
-RS 910.15
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+147 RS 910.15
+148 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5321).
-Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
+149 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
 (RU 2008 3777).
-Nuovo testo giusta il n. 5 dell'all. all'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4255).
-RS 916.404
-Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3777).
 
 33
 
 910.13
+a.
 
 Agricoltura
 
+la ripartizione degli effettivi sulle aziende costituenti una comunità aziendale
+settoriale non è corretta;
+
+b.150 i detentori di animali in questione forniscono la prova documentale scritta,
+corredata della firma che, nonostante la rettifica dei dati di cui all’articolo 5a
+capoverso 2 dell’ordinanza BDTA del 23 novembre 2005151, l’effettivo di
+cui all’articolo 29 non corrisponde all’effettivo reale.152
 2 Il giorno di riferimento è la data della rilevazione conformemente all’ordinanza del
 
-7 dicembre 1998150 sui dati agricoli.
+7 dicembre 1998153 sui dati agricoli.
 3 Il contributo per tipo di contributo è calcolato in base alle classi di dimensioni di
 
-cui all’articolo 20.151
+cui all’articolo 20.154
 4 Per calcolare l’importo totale da versare al gestore, va osservato il seguente ordine:
 
 a.
@@ -2599,7 +2607,7 @@ c.
 
 riduzioni dei contributi conformemente all’articolo 70;
 
-d.152 deduzione dei pagamenti diretti UE conformemente all’articolo 4a.153
+d.155 deduzione dei pagamenti diretti UE conformemente all’articolo 4a.156
 Art. 68
 
 Versamento dei pagamenti diretti
@@ -2621,6 +2629,31 @@ principale unitamente alla lista riassuntiva ed entro il 1° marzo dell’anno s
 conteggio finale con le distinte di pagamento relative a tutti i tipi di pagamenti
 diretti.
 
+150
+151
+152
+153
+154
+155
+156
+
+34
+
+Nuovo testo giusta il n. 5 dell'all. all'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4255).
+RS 916.404
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3777).
+RS 919.117.71
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6117).
+Introdotta dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 883).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5321).
+
+O sui pagamenti diretti
+
+910.13
+
 Capitolo 3:
 Ritiro della domanda, sanzioni amministrative
 e notificazione di decisioni
@@ -2629,31 +2662,14 @@ Art. 69
 Ritiro della domanda
 
 Il gestore che non intende o non può più rispettare le condizioni e gli oneri deve ritirare immediatamente la sua domanda. Deve informarne per scritto l’autorità competente designata dal Cantone prima di intraprendere qualsiasi intervento ad essa relativo.
-
-150
-151
-
-RS 919.117.71
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6117).
-152 Introdotta dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 883).
-153 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5321).
-
-34
-
-O sui pagamenti diretti
-
 Art. 70
-
-910.13
 
 Riduzione e diniego dei contributi
 
 1 I Cantoni riducono o negano i contributi conformemente alla direttiva della Confe-
 
 renza dei direttori cantonali dell’agricoltura del 27 gennaio 2005 (versione del
-12 settembre 2008) relativa alla riduzione dei pagamenti diretti se il richiedente:154
+12 settembre 2008) relativa alla riduzione dei pagamenti diretti se il richiedente:157
 a.
 
 ha fornito, intenzionalmente o per negligenza, indicazioni non veritiere;
@@ -2677,7 +2693,7 @@ e.
 non ha osservato le prescrizioni rilevanti per l’agricoltura previste dalla legge sulla protezione delle acque, dalla legge sulla protezione dell’ambiente e
 dalla legge sulla protezione della natura e del paesaggio;
 
-f.155 non notifica o non notifica correttamente i dati di cui all’articolo 4 dell’ordinanza BDTA del 23 novembre 2005156 oppure non tiene correttamente i
+f.158 non notifica o non notifica correttamente i dati di cui all’articolo 4 dell’ordinanza BDTA del 23 novembre 2005159 oppure non tiene correttamente i
 documenti sul traffico di animali.
 2 L’inosservanza di prescrizioni giusta il capoverso 1 lettera e va constatata con una
 
@@ -2685,7 +2701,7 @@ decisione definitiva.
 3 In caso di violazione intenzionale o ripetuta di prescrizioni, i Cantoni possono
 
 negare il versamento di contributi per cinque anni al massimo.
-Art. 70a157
+Art. 70a160
 
 Forza maggiore
 
@@ -2693,6 +2709,22 @@ Forza maggiore
 
 ecologiche sono rispettate e ai contributi ecologici ed etologici non sono adempite, il
 Cantone può rinunciare alla riduzione o al diniego dei contributi.
+
+157
+
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5819).
+158 Introdotta dal n. I dell’O del 25 giu. 2008 (RU 2008 3777). Nuovo testo giusta il n. 5
+dell'all. all'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
+159 RS 916.404
+160 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
+
+35
+
+910.13
+
+Agricoltura
+
 2 Sono considerati casi di forza maggiore, in particolare:
 
 a.
@@ -2718,21 +2750,6 @@ e.
 
 epizoozie che colpiscono l’intero effettivo di animali dell’azienda o una parte di esso;
 
-154
-
-Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5819).
-155 Introdotta dal n. I dell’O del 25 giu. 2008 (RU 2008 3777). Nuovo testo giusta il n. 5
-dell'all. all'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
-156 RS 916.404
-157 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
-
-35
-
-910.13
-
-Agricoltura
-
 f.
 
 danni gravi alle colture dovuti a malattie o a organismi nocivi;
@@ -2746,7 +2763,7 @@ grandine o scarti considerevoli rispetto ai valori medi del passato.
 
 forza maggiore, allegando le corrispondenti prove, entro dieci giorni da quando ne
 ha avuto conoscenza.
-Art. 70b158
+Art. 70b161
 
 Disposizioni transitorie concernenti la modifica
 del 14 novembre 2007
@@ -2775,37 +2792,35 @@ Esecuzione
 siano stati incaricati della sua esecuzione.
 2 Se necessario, si avvale di altri uffici federali interessati.
 3 Vigila sull’esecuzione nei Cantoni.
-4 Può emanare prescrizioni sulla presentazione dei documenti per il controllo e delle
 
-registrazioni.159
-Art. 73160
-
-158
-
-Introdotto dal n. I dell’O dell’8 nov. 2006 (RU 2006 4827). Nuovo testo giusta il n. I
-dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6117).
-159 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
-160 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5321).
+161
 
 36
 
-O sui pagamenti diretti
+Introdotto dal n. I dell’O dell’8 nov. 2006 (RU 2006 4827). Nuovo testo giusta il n. I
+dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6117).
 
-Art. 73a161
+O sui pagamenti diretti
 
 910.13
 
-Disposizioni transitorie concernenti la modifica del 26 novembre
-2003162
+4 Può emanare prescrizioni sulla presentazione dei documenti per il controllo e delle
 
-1 …163
+registrazioni.162
+Art. 73163
+Art. 73a164
+
+Disposizioni transitorie concernenti la modifica del 26 novembre
+2003165
+
+1 …166
 2 La condizione di cui all’articolo 2 capoverso 1 lettera c è adempiuta per i gestori
 
 che hanno ricevuto pagamenti diretti l’ultimo anno prima dell’entrata in vigore
 dell’articolo 2 capoverso 1 lettera c.
-3 e 4 …164
+3 e 4 …167
 
-Art. 73b165
+Art. 73b168
 
 Disposizioni transitorie concernenti la modifica
 del 14 novembre 2007
@@ -2817,13 +2832,24 @@ dopo la scadenza della durata di utilizzazione ordinaria.
 2 Per l’anno di coltivazione 2007–2008 si applicano le disposizioni del diritto ante-
 
 riore relative alla prova che le esigenze ecologiche sono rispettate.
-Art. 73c166
+Art. 73c169
 
 Disposizioni transitorie concernenti la modifica del 25 giugno 2008
 
-1 I gestori ricevono fino alla fine del 2011 il contributo per la detenzione di animali
+1 I gestori ricevono fino alla fine del 2013 il contributo per la detenzione di animali
 
-in condizioni di produzione difficili che hanno ricevuto nel 2008, se:
+in condizioni di produzione difficili che hanno ricevuto nel 2008, se:170
+
+162
+163
+164
+165
+166
+167
+168
+169
+170
+
 a.
 
 in seguito al passaggio alla limitazione dei contributi di cui all’articolo 30 e
@@ -2843,17 +2869,26 @@ d.
 i loro pagamenti diretti non vengono diminuiti di oltre 3000 franchi secondo
 l’articolo 70.
 
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5321).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
+RU 2003 5321
+Abrogato dal n. I dell’O del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3777).
+Abrogati dal n. I dell’O del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3777).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6117).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3777).
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011
+(RU 2010 2319).
+
+37
+
+910.13
+
+Agricoltura
+
 2 In caso di modifica sostanziale della situazione aziendale si applica il nuovo diritto.
 
 Sono considerate modifiche sostanziali in particolare:
-
-161
-162
-163
-164
-165
-166
-
 a.
 
 l’aumento o la riduzione di oltre 5 ha della superficie agricola utile;
@@ -2862,27 +2897,14 @@ b.
 
 l’aumento o la riduzione di oltre 5 UBGFG dell’effettivo di animali da reddito che consumano foraggio grezzo.
 
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5321).
-RU 2003 5321
-Abrogato dal n. I dell’O del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3777).
-Abrogati dal n. I dell’O del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3777).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6117).
-Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3777).
-
-37
-
-910.13
-
-Agricoltura
-
-Art. 73d167
+Art. 73d171
 Art. 74
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-167
+171
 
 38
 
@@ -2893,7 +2915,7 @@ del 6 mag. 2009, con effetto dal 1° lug. 2009 (RU 2009 2575).
 
 O sui pagamenti diretti
 
-Allegato168
+Allegato172
 (titolo 1 capitolo 3)
 
 Prova che le esigenze ecologiche sono rispettate: regole tecniche
@@ -2941,18 +2963,18 @@ Bilancio delle sostanze nutritive
 1 Mediante il bilancio delle sostanze nutritive si deve dimostrare che l’apporto di
 
 azoto o di fosforo non è stato eccessivo. Il bilancio è calcolato sulla base del metodo
-«Suisse-Bilanz» dell’Ufficio federale dell’agricoltura e dell’AGRIDEA169 o mediante un metodo di calcolo equivalente.
+«Suisse-Bilanz» dell’Ufficio federale dell’agricoltura e dell’AGRIDEA173 o mediante un metodo di calcolo equivalente.
 2 In caso di costruzione di edifici assoggettati all’obbligo del permesso che compor-
 
 tano un aumento dell’effettivo di animali per ettaro di superficie fertilizzabile, deve
 essere provato che, con il nuovo effettivo di animali e includendo provvedimenti
 tecnici e contratti di ritiro di concimi aziendali, il bilancio fosforico rimane equilibrato, senza margine di tolleranza.
 
-168
+172
 
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007 (RU 2007 6117). Aggiornato dal
 n. II dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6091).
-169 Associazione svizzera per lo sviluppo dell’agricoltura e delle aree rurali
+173 Associazione svizzera per lo sviluppo dell’agricoltura e delle aree rurali
 
 39
 
@@ -2970,7 +2992,7 @@ sfruttati in modo poco intensivo non possono essere concimati. È fatto salvo il
 capoverso 4.
 4 Le aziende che si trovano in un settore d’alimentazione (Zo) delimitato dal Cantone
 
-secondo l’articolo 29 capoverso 1 lettera d dell’ordinanza del 28 ottobre 1998170
+secondo l’articolo 29 capoverso 1 lettera d dell’ordinanza del 28 ottobre 1998174
 sulla protezione delle acque con riguardo alla problematica del fosforo e che secondo «Suisse-Bilanz» presentano un grado di autofertilizzazione in fosforo (quoziente
 tra apporto di sostanze nutritive prima delle forniture di concime aziendale e fabbisogno nutritivo delle colture) maggiore del 100 per cento, possono spandere al
 massimo l’80 per cento del fabbisogno di fosforo. Se, mediante campioni di terreno
@@ -3004,7 +3026,7 @@ per aziende con colture speciali e allevamento di animali senza base foraggiera,
 Cantoni possono chiedere un bilancio delle sostanze nutritive anche se non sono
 raggiunti i valori limite citati.
 
-170
+174
 
 40
 
@@ -3094,7 +3116,7 @@ Superfici di compensazione ecologica computabili
 
 Le superfici di compensazione ecologica illustrate di seguito sono computabili sulla
 compensazione ecologica conformemente all’articolo 7 capoverso 1, sempre che
-siano rispettate le rispettive condizioni e oneri. Non sono computabili le superfici escluse dalla superficie agricola utile conformemente all’articolo 16 OTerm171
+siano rispettate le rispettive condizioni e oneri. Non sono computabili le superfici escluse dalla superficie agricola utile conformemente all’articolo 16 OTerm175
 oppure quelle escluse dal diritto ai contributi conformemente all’articolo 42.
 
 3.1.1
@@ -3116,7 +3138,7 @@ Pascoli magri
 
 Condizioni e oneri:
 
-171
+175
 
 42
 
@@ -3176,7 +3198,7 @@ autorizzazione degli organi forestali cantonali competenti
 –
 
 PFS solo su autorizzazione degli organi forestali cantonali competenti (O del
-30 nov. 1992172 sulle foreste)
+30 nov. 1992176 sulle foreste)
 
 –
 
@@ -3201,7 +3223,7 @@ Alberi da frutta a nocciolo o a granella e noci
 Condizioni e oneri:
 si applicano le prescrizioni secondo l’articolo 54 con le seguenti eccezioni:
 
-172
+176
 
 –
 
@@ -3375,7 +3397,7 @@ Possono essere escluse parti di superfici.
 Agricoltura
 
 Eccezioni
-Le superfici che soddisfano i criteri di qualità dell’ordinanza del 4 aprile 2001173
+Le superfici che soddisfano i criteri di qualità dell’ordinanza del 4 aprile 2001177
 sulla qualità ecologica possono derogare all’esigenza della copertura del suolo e
 della lavorazione del terreno, sempre che siano soddisfatte tutte le altre condizioni.
 D’intesa con l’Ufficio cantonale per la protezione della natura, per promuovere
@@ -3417,7 +3439,7 @@ Quota massima delle colture principali
 principali rispetto alla superficie coltiva è limitata come segue:
 In %
 
-173
+177
 
 46
 
@@ -3740,7 +3762,7 @@ e la foraggicoltura
 
 1 Nel quadro della prova che le esigenze ecologiche sono rispettate, i prodotti fitosa-
 
-nitari autorizzati secondo l’ordinanza del 18 maggio 2005174 sui prodotti fitosanitari
+nitari autorizzati secondo l’ordinanza del 18 maggio 2005178 sui prodotti fitosanitari
 e non menzionati nel capoverso 2 possono essere impiegati liberamente, considerate
 le prescrizioni d’utilizzazione. Sono fatte salve le prescrizioni per la campicoltura e
 la foraggicoltura di cui al numero 6.2.
@@ -3748,7 +3770,7 @@ la foraggicoltura di cui al numero 6.2.
 
 dei seguenti prodotti fitosanitari per le pertinenti indicazioni necessita di un’autorizzazione speciale secondo il numero 6.4:
 
-174
+178
 
 50
 
