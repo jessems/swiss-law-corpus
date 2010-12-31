@@ -4,8 +4,8 @@ sr: "172.220.111.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/408"
 title: "Ordinanza del 10 giugno 2004 sulla gestione dei posti di lavoro e del personale nell'ambito di programmi di sgravio e di riorganizzazioni"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20090201-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sulla gestione dei posti di lavoro e del personale nell’ambito
 di programmi di sgravio e di riorganizzazioni
-del 10 giugno 2004 (Stato 1° febbraio 2009)
+del 10 giugno 2004 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoversi 5–8, 31 capoversi 3–5 e 37 della legge del 24 marzo
@@ -211,7 +211,11 @@ Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2
 
 Personale federale
 
-2 L’UFPER domanda i mezzi finanziari necessari per siffatti pensionamenti mediante il secondo supplemento al budget.
+2 L’UFPER
+
+domanda i mezzi finanziari necessari per siffatti pensionamenti
+mediante preventivo.11
+
 3 I capoversi 1 e 2 non si applicano al DDPS.
 
 Art. 8
@@ -233,7 +237,7 @@ Finanziamento
 
 1 I dipartimenti e la Cancelleria federale finanziano le rispettive misure secondo la
 
-presente ordinanza.11
+presente ordinanza.12
 2 Le unità amministrative riservano i mezzi necessari per le riqualificazioni e per i
 
 perfezionamenti mirati mediante il credito di formazione. L’UFPER e la CRU
@@ -244,8 +248,8 @@ Disposizioni di esecuzione
 
 Dopo aver consultato gli altri dipartimenti e la Cancelleria federale, il DFF può
 emanare le disposizioni di esecuzione necessarie.
-Art. 10a12
-Art. 1113
+Art. 10a13
+Art. 1114
 
 Entrata in vigore e durata di validità
 
@@ -255,16 +259,22 @@ presente ordinanza entra in vigore il 1° luglio 2004 con effetto sino al
 31 dicembre 2008.
 
 2 La durata di validità è prorogata sino al 31 dicembre 2010.
+3 La durata di validità è prorogata sino al 31 dicembre 2014.15
 
 11
 12
 13
+14
+15
 
 4
 
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5799).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6635).
 Introdotto dal n. 2 dell’all. all’O del 7 set. 2005 (RU 2005 4595). Abrogato dal n. I dell’O
 del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6635).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6635).
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5799).
