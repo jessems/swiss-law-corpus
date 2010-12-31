@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.1"
 title: "Verordnung über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/66949/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/66951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13016"
 format: "pdf"
 ---
@@ -116,8 +116,9 @@ Prinzipien der Verwaltungstätigkeit
 Grundsatz der Gesetzmässigkeit
 
 1 Die Behörde ist bei der Erfüllung ihrer Aufgaben an Gesetz und Recht gebunden.
-2 Sie darf in die Rechte der Einzelnen nur eingreifen und ihm Pflichten nur auferlegen, soweit es rechtlich zulässig ist.
+2 Sie darf in die Rechte der Einzelnen nur eingreifen und ihnen Pflichten nur auferlegen, soweit es rechtlich zulässig
 
+ist.
 § 6
 
 Öffentliches Interesse
@@ -231,13 +232,12 @@ Parteivertretung
 
 § 16
 
-2. Voraussetzungen
+2. Voraussetzungen 20
 
-1 Der Parteivertreter muss unbeschränkte Handlungsfähigkeit besitzen; für die vertragliche Vertretung vor dem
-
-Verwaltungsgericht gilt Art. 60 des Gerichtsgesetzes 2 .
-2 Der Parteivertreter hat als Ausweis eine Vollmacht zu den Akten zu legen; legt der Parteivertreter binnen angesetzter
-Frist keine Vollmacht auf, tritt die Behörde auf seine Eingabe nicht ein.
+1 Die Parteivertretung muss unbeschränkte Handlungsfähigkeit besitzen; für die vertragliche Vertretung vor dem
+Verwaltungsgericht gelten die Bestimmungen des Gerichtsgesetzes und des kantonalen Anwaltsgesetzes.
+2 Die Parteivertretung hat als Ausweis eine Vollmacht zu den Akten zu legen; legt die Parteivertretung binnen
+angesetzter Frist keine Vollmacht auf, tritt die Behörde auf ihre Eingabe nicht ein.
 
 III.
 
@@ -284,14 +284,44 @@ B.
 § 21
 
 Ausstand
-Grundsatz
+Verwaltungsverfahren 20
 
-In Bezug auf den Ausstand gelten die Bestimmungen der Behörden- 5 , der Beamten- 6 beziehungsweise der
-Gerichtsgesetzgebung 2 .
+Im Verwaltungs- und Verwaltungsbeschwerdeverfahren richtet sich der Ausstand nach den Bestimmungen des
+Behörden 5 - beziehungsweise des Personalgesetzes 6 .
+§ 21a
+
+Gerichtsverfahren 20
+
+1 Im Verfahren vor dem Verwaltungsgericht und dem Verfassungsgericht gelten für den Ausstand die Bestimmungen
+
+der Zivilprozessordnung 21 sinngemäss.
+2 Über streitige Ausstandsbegehren entscheidet:
+
+1.
+
+die in der Sache zuständige Abteilung des Gerichts, wenn Mitglieder der Abteilung oder die Gerichtsschreiberin
+beziehungsweise der Gerichtsschreiber betroffen ist;
+
+2.
+
+das Kantonsgericht, wenn das Verwaltungsgericht oder das Verfassungsgericht für den Entscheid gemäss Ziffer 1
+nicht mehr gehörig besetzt werden kann.
+3 Der Entscheid ist binnen 20 Tagen mit Beschwerde anfechtbar:
+
+1.
+
+beim Obergericht, wenn das Verwaltungsgericht betroffen ist;
+
+2.
+
+beim Verwaltungsgericht, wenn das Verfassungsgericht betroffen ist.
+
 C.
-§ 22
 
 Rechtshilfe
+
+§ 22
+
 Grundsatz
 
 1 Rechtshilfe wird im Rahmen der geltenden interkantonalen Vereinbarungen gewährt.
@@ -317,9 +347,14 @@ Vorsorgliche Massnahmen
 rechtliche Interessen einstweilen zu schützen.
 2 In dringenden Fällen können diese Massnahmen durch den Vorsitzenden der Kollegialbehörde oder die beauftragte
 Stelle getroffen werden.
-3 Die vorsorgliche Massnahme kann gemäss § 69 angefochten werden; im übrigen sind die Paragraphen 194 und
+3 Ist die Angelegenheit in der Hauptsache noch nicht rechtshängig, setzt die Behörde der gesuchstellenden Partei eine
+Frist zur Einreichung der Beschwerde, mit der Androhung, die angeordnete Massnahme falle bei ungenutztem Ablauf
+der Frist ohne Weiteres dahin. 20
+4 Haben sich die Umstände geändert oder erweisen sich die vorsorglichen Massnahmen nachträglich als
+ungerechtfertigt, so können sie geändert oder aufgehoben werden. 20
+5 Mit Rechtskraft des Entscheides in der Hauptsache fallen die Massnahmen von Gesetzes wegen dahin. Die Behörde
+kann die Weitergeltung anordnen, wenn es der Vollstreckung dient oder das Gesetz dies vorsieht. 20
 
-folgende der Zivilprozessordnung 7 sinngemäss anwendbar.
 § 25
 
 Sistierung
@@ -333,6 +368,7 @@ Abschreibung
 
 1 Fällt im Verlaufe des Verfahrens das rechtserhebliche Interesse an einem Entscheid in der Sache weg, namentlich
 infolge Rückzuges der Parteibegehren oder Einigung, erklärt die Behörde das Verfahren als erledigt.
+
 2 Sie kann den Parteien die Verfahrenskosten auferlegen.
 
 § 27
@@ -350,9 +386,11 @@ nachweist.
 
 Die Parteiverhandlungen und Beratungen vor den Verwaltungsbehörden sind nicht öffentlich.
 E.
-§ 29
 
 Formvorschriften
+
+§ 29
+
 Form und Sprache
 
 1 Das Verfahren ist schriftlich, soweit die Gesetzgebung keine Parteiverhandlungen vorschreibt oder gestattet.
@@ -418,13 +456,35 @@ Fristenlauf
 
 Gesetzliche Fristen laufen von dem Zeitpunkt an, in welchem die Tatsache, woran sie geknüpft sind, eingetreten ist;
 behördliche Fristen laufen vom Empfang der Mitteilung an, sofern die Behörde nicht etwas anderes bestimmt.
-§ 33a 17
+§ 33a
 
-Stillstand der Fristen
+Stillstand der Fristen 20
 
-1 In Einsprache- und Rechtsmittelverfahren vor den Verwaltungsbehörden stehen gesetzlich bestimmte Fristen in der
-Zeit vom 22. Dezember bis 6. Januar sowie sieben Tage vor und nach Ostern still.
-2 Der Stillstand der Fristen in Verwaltungsgerichtsverfahren richtet sich nach dem Gerichtsgesetz.
+1 In Einspracheverfahren vor den Verwaltungsbehörden stehen gesetzliche oder von der Behörde nach Tagen
+bestimmte Fristen still:
+
+1.
+
+vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern;
+
+2.
+
+vom 18. Dezember bis und mit dem 2. Januar.
+
+2 In Rechtsmittelverfahren vor den Verwaltungsbehörden sowie in Verwaltungsgerichtsverfahren stehen diese Fristen
+still:
+
+1.
+
+vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern;
+
+2.
+
+vom 15. Juli bis und mit dem 15. August;
+
+3.
+
+vom 18. Dezember bis und mit dem 2. Januar.
 
 § 34
 
@@ -451,9 +511,9 @@ Erstreckung
 
 1 Eine gesetzlich bestimmte Frist kann nicht erstreckt werden.
 2 Behördlich bestimmte Fristen kann die Behörde oder der Vorsitzende erstrecken, wenn vor Fristablauf ein Gesuch
-
 gestellt und ein ausreichender Grund glaubhaft gemacht wird; diese Vorschrift gilt sinngemäss auch für die Verschiebung
 von Terminen. 17
+
 § 37
 
 Säumnisfolgen
@@ -538,9 +598,11 @@ Informationsrecht
 2 Sie orientiert die Parteien auf Anfrage über den Stand des hängigen Verfahrens.
 
 2.
-§ 44
 
 Akteneinsicht
+
+§ 44
+
 Grundsatz
 
 1 Die Parteien sind berechtigt, in ihren eigenen Angelegenheiten am Sitz der entscheidenden Behörde folgende Akten
@@ -561,9 +623,10 @@ als Beweismittel dienende Urkunden, Protokolle und Gutachten;
 4.
 
 Ausfertigungen eröffneter Entscheide.
-2 Für die Gewährung der Akteneinsicht wird keine Gebühr erhoben, soweit es sich nicht um eine abgeschlossene
 
+2 Für die Gewährung der Akteneinsicht wird keine Gebühr erhoben, soweit es sich nicht um eine abgeschlossene
 Sache handelt. 19
+
 § 45
 
 Ausnahmen
@@ -605,6 +668,7 @@ eröffneten Entscheiden.
 Massgeblichkeit geheimer Akten
 
 Wird einer Partei die Einsichtnahme in ein Aktenstück verweigert, darf auf dieses zum Nachteil der Partei nur abgestellt
+
 werden, wenn ihr die Behörde von seinem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis und ihr
 ausserdem Gelegenheit gegeben hat, sich zu äussern und Gegenbeweismittel zu beantragen.
 § 47
@@ -701,7 +765,7 @@ ein öffentliches oder erhebliches privates Interesse dadurch verletzt wird oder
 
 § 52
 
-Zeugniseinvernahme
+Zeugeneinvernahme
 
 1 Zur Zeugeneinvernahme sind berechtigt:
 
@@ -713,21 +777,20 @@ der Gesamtregierungsrat, ein Ausschuss oder der Landammann im Rechtsmittelverfah
 
 das Verwaltungsgericht, ein Ausschuss oder der Vorsitzende;
 
-3.
-
 die andern verwaltungsrechtlichen Instanzen, ein Ausschuss oder der Vorsitzende. 17
+
+3.
 
 2 Der Regierungsrat kann Personen, die mit einer amtlichen Untersuchung beauftragt sind, zur Zeugeneinvernahme
 ermächtigen. 17
-3 Für die Zeugnispflicht, das Zeugnisverweigerungsrecht und die Durchführung der Zeugeneinvernahme gelten
-sinngemäss die Paragraphen 146-155 der Zivilprozessordnung 7 .
+3 … 20
 
 § 53
 
-Ergänzende Bestimmungen
+Ergänzende Bestimmungen 20
 
-Auf das Beweisverfahren finden ergänzend die Paragraphen 135-137, 139-144, 156-177 der Zivilprozessordnung 7
-sinngemäss Anwendung.
+Auf das Beweisverfahren finden ergänzend die Art. 150–193 der Schweizerischen Zivilprozessordnung (ZPO) 21
+Anwendung.
 IV.
 § 54
 
@@ -764,7 +827,6 @@ frist- und formgerechte Rechtsvorkehr.
 Erlass des Entscheides
 
 1 Sind alle verfahrensrechtlichen Voraussetzungen erfüllt, entscheidet die Behörde in der Sache.
-
 2 Durch den Entscheid erledigt die Behörde alle Anträge der Parteien.
 
 § 56
@@ -922,7 +984,7 @@ bringt sie ihm diese Absicht zur Kenntnis und räumt ihm Gelegenheit zur Vernehm
 
 4. Ergänzende Bestimmungen
 
-1 Das Einspracheverfahren richtet sich unter dem Vorbehalt ausdrücklicher Regelung sinngemäss nach § 70 - § 77
+1 Das Einspracheverfahren richtet sich unter dem Vorbehalt ausdrücklicher Regelung sinngemäss nach § 70–77
 sowie § 79.
 2 Auf Antrag des Einsprechers hat die Behörde eine Einspracheverhandlung durchzuführen.
 
@@ -1089,9 +1151,10 @@ allfällige Beweisanträge;
 5.
 
 Datum und Unterschrift der Partei oder des Vertreters.
-2 Der angefochtene Entscheid mit Zustellkuvert, die zur Verfügung stehenden Beweisurkunden und eine allfällige
 
-Vertretungsvollmacht sind beizulegen. 17
+2 Der angefochtene Entscheid mit Zustellkuvert, die zur Verfügung stehenden Beweisurkunden und eine allfällige
+Vertretungsvollmacht sind beizulegen.17
+
 § 75
 
 3. Mängel
@@ -1108,7 +1171,7 @@ Vernehmlassungen
 und der Vorinstanz einzuholen.
 2 Die Vernehmlassung ist binnen 30 Tagen, bei der Anfechtung von Zwischenentscheiden oder
 Vollstreckungsentscheiden binnen 14 Tagen seit der Zustellung einzureichen; diese Fristen können in besonders
-dringenden Fällen verkürzt oder gemäss § 36 auf höchstens 60 beziehungsweise 30 Tage verlängert werden; § 73 - 75
+dringenden Fällen verkürzt oder gemäss § 36 auf höchstens 60 beziehungsweise 30 Tage verlängert werden; § 73–75
 sind sinngemäss anwendbar.
 3 Die Vernehmlassungen sind den Parteien zur Kenntnisnahme zuzustellen.
 
@@ -1155,7 +1218,6 @@ Begriff
 
 1 Die Verwaltungsbeschwerde ist die schriftliche, an eine Frist gebundene Anfechtung von Entscheiden unterer
 Verwaltungsbehörden bei der oberen Verwaltungsbehörde.
-
 2 Die obere Verwaltungsbehörde ist verpflichtet, den angefochtenen Entscheid zu überprüfen, die Sache zu
 entscheiden oder zum neuen Entscheid an die Vorinstanz zurückzuweisen.
 
@@ -1196,6 +1258,7 @@ Beweismittel berufen.
 Massgebende Verhältnisse 17
 
 Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die Beurteilung der Verwaltungsbeschwerde die
+
 tatsächlichen und rechtlichen Verhältnisse im Zeitpunkt des Entscheides massgebend.
 § 86
 
@@ -1230,23 +1293,22 @@ zum neuen Entscheid an die zuständige Instanz zurückzuweisen.
 Zulässigkeit
 
 Die Zulässigkeit der Verwaltungsgerichtsbeschwerde richtet sich nach der Gesetzgebung, insbesondere nach Art. 28
-Abs. 2 des Gerichtsgesetzes 2 .
+Abs. 2 22 des Gerichtsgesetzes 2 .
 § 90
 
 Beschwerdegründe
 
 Mit der Verwaltungsgerichtsbeschwerde können nur Rechtsverletzungen geltend gemacht werden; Überschreitung oder
 Missbrauch des Ermessens gelten als Rechtsverletzung.
+§ 91
 
 Neue Tatsachen und Anträge 17
 
-§ 91
-
 Im Beschwerdeverfahren vor dem Verwaltungsgericht können keine neuen Tatsachen geltend gemacht oder neue
 Anträge gestellt werden.
-Massgebende Verhältnisse 17
-
 § 92
+
+Massgebende Verhältnisse 17
 
 Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die Beurteilung der
 Verwaltungsgerichtsbeschwerde die tatsächlichen Verhältnisse im Zeitpunkt des angefochtenen Entscheides
@@ -1264,11 +1326,9 @@ erörtern, wovon nichts ins Protokoll aufzunehmen ist.
 
 Das Verwaltungsgericht darf über die zur Sache gestellten Parteianträge nicht hinausgehen.
 3.
-
-Verwaltungsgerichtliche Klage
-
 § 95
 
+Verwaltungsgerichtliche Klage
 Begriff
 
 Die verwaltungsgerichtliche Klage ist das schriftliche, an eine Frist gebundene Gesuch an das Verwaltungsgericht,
@@ -1280,6 +1340,7 @@ Funktionären anderseits zu beurteilen.
 Zulässigkeit
 
 Die Zulässigkeit der verwaltungsgerichtlichen Klage richtet sich nach der Gesetzgebung.
+
 § 97
 
 Vorverfahren
@@ -1360,10 +1421,17 @@ Datum und Unterschrift des Beklagten oder seines Vertreters.
 
 § 101
 
-Widerklage
+Widerklage 20
 
-Der Beklagte kann mit einer Widerklage an den Kläger Gegenansprüche stellen, die mit der Klage in rechtlichem
-Zusammenhang stehen; § 119 Abs. 2-4 der Zivilprozessordnung 7 ist sinngemäss anwendbar.
+1 Die beklagte Partei kann mit einer Widerklage an die Klägerschaft Gegenansprüche stellen, die mit der Klage in
+rechtlichem Zusammenhang stehen.
+2 Die Widerklage ist wie die Klage abzufassen und mit der Antwort einzureichen.
+3 Hinsichtlich der Widerklage tritt die Klägerschaft in die Stellung der beklagten Partei, und es gelten für sie die für die
+Rechtsantwort aufgestellten Bestimmungen.
+4 Klage und Widerklage sollen in einem einzigen Verfahren erledigt werden; das Gericht kann jedoch von Amtes
+wegen oder auf Verlangen einer Partei die Widerklage in jedem Stadium des Prozesses in ein besonderes Verfahren
+verweisen.
+
 § 102
 
 Neue Tatsachen
@@ -1377,6 +1445,7 @@ Verhandlung
 Der Vorsitzende ordnet auf Antrag einer Partei oder von Amtes wegen eine Gerichtsverhandlung an, wenn dies
 zweckmässig erscheint; in diesen Fällen kann jede Partei in einem Schlussvortrag den Prozess in rechtlicher Hinsicht
 erörtern, wovon nichts ins Protokoll aufzunehmen ist.
+
 § 104
 
 Streitwert
@@ -1473,6 +1542,7 @@ Zuständigkeit
 
 1 Die Aufsichtsbeschwerde ist bei der Aufsichtsinstanz einzureichen.
 2 Richtet sich die Aufsichtsbeschwerde gegen ein Mitglied einer Kollegialbehörde, ist diese zur Behandlung zuständig.
+
 3 Aufsichtsbeschwerden gegen die oberste Verwaltungsbehörde einer kantonalen Anstalt entscheidet der Landrat.
 
 § 113
@@ -1490,86 +1560,223 @@ Entscheid
 2 Sie trifft die erforderlichen Massnahmen; sie kann angefochtene Amtshandlungen ändern oder aufheben.
 
 VII.
-§ 115
 
 KOSTEN
+
+A.
+
+Amtliche Kosten und Parteienschädigung 20
+
+§ 115
+
 Begriff
 
 Die Kosten des Verwaltungsverfahrens umfassen die amtlichen Kosten (Gebühren und Auslagen) sowie die
 Parteientschädigung.
 § 116
 
-Anwendbares Recht
+Weitere Bestimmungen 20
 
-1 Die Festlegung der Gebühren im Verwaltungsverfahren richtet sich unter dem Vorbehalt besonderer Bestimmungen
+1 Die Erhebung der amtlichen Kosten im erstinstanzlichen Verwaltungsverfahren richtet sich nach der
+Gebührengesetzgebung 8 .
+2 Im verwaltungsinternen Rechtsmittelverfahren richtet sich die Erhebung der amtlichen Kosten unter Vorbehalt der
+Kostentragung nach der Gebührengesetzgebung. Die Festlegung der Parteientschädigung richtet sich nach der
+Gesetzgebung über die Prozesskosten 9 .
+3 Die Festlegung der amtlichen Kosten sowie der Parteientschädigung im Verfahren vor dem Verwaltungsgericht
+richtet sich nach der Gesetzgebung über die Prozesskosten.
 
-nach der Gebührengesetzgebung 8 . 19
-2 Im Verfahren vor dem Verwaltungsgericht ist die Prozesskostenverordnung 9 anwendbar.
-3 Die Auferlegung der Prozesskosten im verwaltungsgerichtlichen Klageverfahren richtet sich nach den Art.93 ff. der
-
-Zivilprozessordnung 7 . 19
 § 117
 
-... 19
+Sicherstellung der Kosten 20
+1. Kostenvorschuss
+
+1 Im erstinstanzlichen Verwaltungsverfahren und im verwaltungsinternen Beschwerdeverfahren ist ein
+Kostenvorschuss gemäss Art. 17 des Gebührengesetzes 8 zu leisten.
+2 Im Verwaltungsgerichts- und dem Verfassungsgerichtsverfahren hat die beschwerdeführende oder klagende Partei
+einen angemessenen Kostenvorschuss für die amtlichen Kosten zu leisten. Die Gegenpartei kann zur Leistung eines
+Kostenvorschusses verpflichtet werden, wenn dies aufgrund der Beweisanträge angezeigt erscheint.
+3 Die Verfahrensleitung legt die Höhe des Kostenvorschusses fest.
 
 § 118
 
-Unentgeltliche Rechtspflege
+2. Sicherheit für die Parteientschädigung 20
 
-1 Die Behörde befreit eine bedürftige Partei auf Antrag von der Bezahlung der amtlichen Kosten.
-2 Die Gewährung der unentgeltlichen Rechtspflege im Verwaltungsbeschwerdeverfahren richtet sich sinngemäss nach
-Art. 51 und folgende des Gerichtsgesetzes sowie § 98 der Zivilprozessordnung 7 .
-3 Die Gewährung der unentgeltlichen Rechtspflege im Verfahren vor dem Verwaltungsgericht richtet sich nach Art. 51
-des Gerichtsgesetzes 2 .
+1 Die beschwerdeführende oder klagende Partei hat auf Antrag der Gegenpartei für deren Parteientschädigung
+Sicherheit zu leisten, wenn sie:
+
+1.
+
+keinen Wohnsitz oder Sitz in der Schweiz hat;
+
+2.
+
+zahlungsunfähig erscheint, namentlich wenn gegen sie der Konkurs eröffnet oder ein Nachlassverfahren im Gang
+ist oder Verlustscheine bestehen;
+
+3.
+
+Prozesskosten aus früheren Verfahren schuldet; oder
+
+4.
+
+wenn andere Gründe für eine erhebliche Gefährdung der Parteientschädigung bestehen.
+2 Vorbehalten bleiben staatsvertragliche Regelungen.
 
 § 119
 
-... 19
+3. Leistung des Kostenvorschusses und der Sicherheit 20
 
+1 Die Verfahrensleitung setzt eine Frist zur Leistung des Kostenvorschusses und der Sicherheit.
+2 Vorsorgliche Massnahmen kann das Gericht schon vor der Leistung der Sicherheit anordnen.
+3 Werden der Kostenvorschuss oder die Sicherheit auch nicht binnen einer kurzen Nachfrist geleistet, tritt das Gericht
+
+auf die Beschwerde oder die Klage nicht ein.
 § 120
 
-Verletzung von Verfahrensvorschriften
+Verletzung von Verfahrensvorschriften 20
 
 Kosten, die eine Partei durch pflichtwidriges Verhalten im Verfahren oder verspätetes Vorbringen von Tatsachen oder
 Beweismitteln verursacht, gehen in jedem Fall zu ihren Lasten.
 § 121
 
-... 19
+Tragen der amtlichen Kosten 20
+1. Kostenpflicht der Gemeinwesen
 
-§ 122
-
-2. Ermässigung oder Erlass
-
-1 ... 19
-2 ... 19
-3 Im übrigen können die kantonalen Rechtsmittelinstanzen den Gemeinden und andern dem Kanton nachgeordneten
+1 Von Gemeinwesen werden keine amtlichen Kosten erhoben, ausser bei einer Streitsache mit vermögensrechtlichen
+Interessen.
+2 Die kantonalen Rechtsmittelinstanzen können den Gemeinden und anderen dem Kanton nachgeordneten
 Gemeinwesen amtliche Kosten auferlegen, wenn ihren Behörden grobe Verfahrensmängel oder offenbare
 Rechtsverletzungen zur Last fallen.
 
-§ 123
+§ 122
 
-3. Rechtsmittelverfahren
+2. Rechtsmittelverfahren 20
 
 1 Die Partei hat die amtlichen Kosten im Rechtsmittelverfahren zu tragen, wenn sie unterliegt, auf ihr Rechtsmittel nicht
 eingetreten wurde oder wenn sie das Rechtsmittel zurückgezogen hat.
 2 Unterliegt eine kostenpflichtige Partei nur teilweise, werden die amtlichen Kosten angemessen herabgesetzt.
 
+§ 123
+
+Parteientschädigung 20
+
+1 Im erstinstanzlichen Verwaltungsverfahren wird unter Vorbehalt abweichender Bestimmungen keine
+Parteientschädigung zugesprochen.
+2 Im Beschwerdeverfahren ist der ganz oder teilweise obsiegenden Partei eine angemessene Entschädigung zu
+Lasten der unterliegenden Partei zuzuerkennen.
+3 Stehen sich im Beschwerdeverfahren Privatparteien gegenüber, hat in der Regel die unterliegende Privatpartei die
+Parteientschädigung zu tragen. Das Gemeinwesen hat einen angemessenen Teil der Parteientschädigung zu tragen,
+wenn ihm grobe Verfahrensfehler oder offenbare Rechtsverletzungen zur Last fallen.
+4 Den am Verfahren beteiligten Gemeinwesen wird in der Regel keine Parteientschädigung zugesprochen.
+
+B. 20
+
+Unentgeltliche Rechtspflege
+
 § 124
 
-Parteientschädigung 17
+Anspruch
 
-1 Sind an Rechtsmittelverfahren Parteien mit gegensätzlichen Interessen beteiligt, hat in der Regel die unterliegende
-der obsiegenden die Kosten zu ersetzen.
-2 Wenn der Vorinstanz grobe Verfahrensfehler oder offenbare Rechtsverletzungen zur Last fallen, wird der
-obsiegenden Partei zulasten des Gemeinwesens, dem die Vorinstanz angehört, eine angemessene Vergütung für ihre
-Vertretungskosten zugesprochen.
+Eine natürliche Person hat Anspruch auf unentgeltliche Rechtspflege, wenn:
+1.
+
+sie nicht über die erforderlichen Mittel verfügt; und
+
+2.
+
+ihr Rechtsbegehren nicht aussichtslos erscheint.
+
+§ 124a
+
+Umfang
+
+1 Die unentgeltliche Rechtspflege umfasst:
+
+1.
+
+die Befreiung von Vorschuss- und Sicherheitsleistungen;
+
+2.
+
+die Befreiung von den amtlichen Kosten;
+
+3.
+
+die Bestellung einer Rechtsbeiständin oder eines Rechtsbeistandes, wenn dies zur Wahrung der Rechte notwendig
+ist, insbesondere wenn die Gegenpartei anwaltlich vertreten ist; die Rechtsbeiständin oder der Rechtsbeistand
+kann bereits zur Vorbereitung des Rechtsmittelverfahrens bestellt werden.
+2 Sie kann ganz oder teilweise gewährt werden.
+3 Sie befreit nicht von der Bezahlung einer Parteientschädigung an die Gegenpartei.
+
+§ 124b
+
+Gesuch und Verfahren
+
+1 Das Gesuch um unentgeltliche Rechtspflege kann vor oder nach Eintritt der Rechtshängigkeit gestellt werden.
+2 Die gesuchstellende Person hat ihre Einkommens- und Vermögensverhältnisse darzulegen und sich zur Sache sowie
+über ihre Beweismittel zu äussern. Sie kann die Person der gewünschten Rechtsbeiständin oder des gewünschten
+Rechtsbeistands im Gesuch bezeichnen.
+
+3 Der oder die Vorsitzende der Rechtsmittelinstanz entscheidet über das Gesuch im summarischen Verfahren gemäss
+der ZPO 21 . Die Gegenpartei kann angehört werden. Sie ist immer anzuhören, wenn die unentgeltliche Rechtspflege die
+Leistung der Sicherheit für die Parteientschädigung umfassen soll.
+4 Die unentgeltliche Rechtspflege kann ausnahmsweise rückwirkend bewilligt werden.
+5 Wird der Rechtsstreit an eine höhere Instanz gezogen, ist die unentgeltliche Rechtspflege neu zu beantragen.
+6 Ausser bei Bös- oder Mutwilligkeit werden im Verfahren um die unentgeltliche Rechtspflege keine Gerichtskosten
+erhoben.
+
+§ 124c
+
+Entzug der unentgeltlichen Rechtspflege
+
+Der oder die Vorsitzende der Rechtsmittelinstanz entzieht die unentgeltliche Rechtspflege, wenn der Anspruch darauf
+nicht mehr besteht oder nie bestanden hat.
+§ 124d
+
+Rechtsmittel
+
+Wird die unentgeltliche Rechtspflege ganz oder teilweise abgelehnt oder entzogen, kann der Entscheid mit Beschwerde
+angefochten werden.
+§ 124e
+
+Auferlegung der Verfahrenskosten
+
+1 Unterliegt die unentgeltlich prozessführende Partei, werden die Verfahrenskosten wie folgt auferlegt:
+
+1.
+
+die unentgeltliche Rechtsbeiständin oder der unentgeltliche Rechtsbeistand wird vom Kanton angemessen
+entschädigt;
+
+2.
+
+die amtlichen Kosten gehen zulasten des Kantons;
+
+3.
+
+der Gegenpartei werden die Vorschüsse, die sie geleistet hat, zurückerstattet;
+
+4.
+
+die unentgeltlich prozessführende Partei hat der Gegenpartei die Parteientschädigung zu bezahlen.
+
+2 Obsiegt die unentgeltlich prozessführende Partei und ist die Parteientschädigung bei der Gegenpartei nicht oder
+voraussichtlich nicht einbringlich, wird die unentgeltliche Rechtsbeiständin oder der unentgeltliche Rechtsbeistand vom
+Kanton angemessen entschädigt. Mit der Zahlung geht der Anspruch auf den Kanton über.
+3 Bei Rechtsmittelverfahren vor einer Gemeindebehörde tritt an Stelle des Kantons die Gemeinde.
+
+§ 124f
+
+Nachzahlung
+
+1 Eine Partei, der die unentgeltliche Rechtspflege gewährt wurde, ist zur Nachzahlung verpflichtet, sobald sie dazu in
+der Lage ist.
+2 Der Anspruch des Kantons verjährt zehn Jahre nach Abschluss des Verfahrens.
 
 VIII.
-
-VOLLSTRECKUNG
-
 § 125
 
+VOLLSTRECKUNG
 Vollstreckbarkeit
 
 1 Entscheide sind vollstreckbar, sobald kein ordentliches Rechtsmittel mehr zulässig ist oder wenn dem Rechtsmittel
@@ -1593,9 +1800,10 @@ Vollstreckungsarten
 Entscheide, die eine Pflicht zur Geldzahlung oder Sicherheitsleistung begründen, werden bei Verzug des Pflichtigen
 nach den Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs 10 vollstreckt; sie sind
 vollstreckbaren Urteilen gemäss Art. 80 dieses Bundesgesetzes gleichgestellt, sobald sie in Rechtskraft erwachsen sind.
+
 § 128
 
-Handlung, Dulden, Unterlassen
+2. Handlung, Dulden, Unterlassen
 
 Ist der Entscheid auf Vornahme einer Handlung, auf Dulden oder Unterlassen gerichtet, können folgende
 Vollstreckungsmassnahmen getroffen werden:
@@ -1642,7 +1850,7 @@ Entscheid festzusetzen.
 Verwaltungsgerichtliche Klagen
 
 Die Urteile des Verwaltungsgerichts gemäss § 95 und folgende werden nach den Vorschriften der Zivilprozessordnung
-7 vollstreckt.
+21 vollstreckt.
 § 133
 
 Auswärtige Entscheide
@@ -1677,11 +1885,12 @@ Verwaltungsbeschwerde beziehungsweise die Verwaltungsgerichtsbeschwerde sinngem�
 Änderung bestehender Verordnungen
 1. Regierungsratsverordnung
 
-1 § 6 Abs.2, § 25, § 27 sowie § 94-§ 112 der Verordnung vom 21. April 1978 über die Organisation und die
+1 § 6 Abs.2, § 25, § 27 sowie § 94–112 der Verordnung vom 21. April 1978 über die Organisation und die
 
-Geschäftsführung des Regierungsrates und der Kantonsverwaltung (Regierungsratsverordnung 12 ) werden
+Geschäftsführung des Regierungsrates und der Kantonsverwaltung (Regierungsratsverordnung) 12 werden
 aufgehoben.
-2 Die Regierungsratsverordnung lautet neu:...
+
+2 Die Regierungsratsverordnung lautet neu: …
 
 § 137
 
@@ -1690,16 +1899,16 @@ aufgehoben.
 1 § 7 Abs. 2 der Einführungsverordnung vom 16. Dezember 1983 zur Bundesgesetzgebung über die
 
 Unfallversicherung 13 wird aufgehoben.
-2 § 7 Abs. 2 lautet neu:...
+2 § 7 Abs. 2 lautet neu: …
 
 § 138
 
 3. Anwaltsverordnung
 
 1 § 5 der Verordnung vom 8. April 1972 über die vertragliche Vertretung der Parteien vor den Gerichten
-(Anwaltsverordnung) 14 wird aufgehoben.
 
-2 Die Anwaltsverordnung lautet neu:...
+(Anwaltsverordnung) 14 wird aufgehoben.
+2 Die Anwaltsverordnung lautet neu: …
 
 § 139
 
@@ -1708,7 +1917,7 @@ Unfallversicherung 13 wird aufgehoben.
 1 § 4 der Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung (Beurkundungsverordnung) 15 wird
 
 aufgehoben.
-2 Die Beurkundungsverordnung lautet neu:...
+2 Die Beurkundungsverordnung lautet neu: …
 
 § 140
 
@@ -1716,10 +1925,9 @@ aufgehoben.
 Landwirtschaft
 
 1 § 9 und § 10 der Einführungsverordnung vom 22. Dezember 1962 zum Bundesgesetz über Investitionskredite und
-
 Betriebshilfe in der Landwirtschaft 16 werden aufgehoben.
 2 Die Einführungsverordnung zum Bundesgesetz über Investitionskredite und Betriebshilfe in der Landwirtschaft lautet
-neu:...
+neu: …
 
 § 141
 
@@ -1804,3 +2012,15 @@ Fassung gemäss Landratsbeschluss vom 26. März 1997, A 1997, 535, 859; in Kraft
 19
 
 Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft seit 1. Januar 2002
+
+20
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+21
+
+SR 272
+
+22
+
+heute Art. 38 des Gerichtsgesetzes vom 9. Juni 2010
