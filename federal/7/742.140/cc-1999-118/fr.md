@@ -4,8 +4,8 @@ sr: "742.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/118"
 title: "Ordonnance de l'Assemblée fédérale du 9 octobre 1998 portant règlement du fonds pour les grands projets ferroviaires"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/118/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-118-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/118/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-118-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ ferroviaires1
 
 742.140
 
-du 9 octobre 1998 (Etat le 1er janvier 2010)
+du 9 octobre 1998 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 196, ch. 3, al. 3, de la Constitution2,
@@ -43,11 +43,8 @@ Composition et structure
 1 Le fonds se compose d’un compte de résultats et d’un bilan.
 2 Le compte de résultats comprend:
 
-a.
-
-les revenus, qui se composent des attributions au fonds sous forme de recettes à affectation spéciale, de la capitalisation des prêts et des avances ainsi
-que des intérêts actifs sur les prêts et sur le patrimoine net;
-
+a.6 les revenus, qui se composent des attributions au fonds sous forme de recettes à affectation spéciale, des prêts inscrits à l’actif ainsi que des intérêts
+actifs sur les prêts;
 b.
 
 les charges, qui se composent des prélèvements consacrés aux projets, des
@@ -55,9 +52,6 @@ remboursements des engagements liés à la réalisation et au financement des
 projets, des intérêts passifs sur ces engagements et des amortissements des
 actifs.
 
-3 Le bilan comprend l’ensemble des actifs et des engagements liés à la réalisation et
-
-au financement des projets.
 RO 1999 775
 1
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 juin 2005, en vigueur depuis le
@@ -75,13 +69,20 @@ ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch.
 2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
 2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la
 LF du 7 oct. 2005 (RS 611.0).
+6
+Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5017; FF 2009 6525).
 
 1
 
 742.140
-Art. 3
 
 Chemins de fer
+
+3 Le bilan comprend l’ensemble des actifs et des engagements liés à la réalisation et
+
+au financement des projets.
+Art. 3
 
 Procédure de prélèvement
 
@@ -126,7 +127,7 @@ Art. 4
 Procédure d’attribution
 
 Dans le cadre des compétences définies à l’art. 23, al. 2, des dispositions transitoires
-de la constitution fédérale6 et sur la base d’une planification financière garantissant
+de la constitution fédérale7 et sur la base d’une planification financière garantissant
 la couverture des coûts des projets, le Conseil fédéral décide périodiquement dans
 quelle mesure les différents moyens financiers prévus sont versés au fonds.
 Art. 5
@@ -136,11 +137,11 @@ Participation financière de tiers aux projets
 Lorsque le Conseil fédéral détermine les modalités organisationnelles et financières
 permettant la participation directe d’organismes privés ou d’organisations internationales aux projets, la solution retenue ne doit pas conduire à un dépassement de
 la limite d’endettement fixée à l’art. 23, al. 2, let. d, des dispositions transitoires de
-la constitution fédérale7, ni à un accroissement des risques financiers pouvant avoir
+la constitution fédérale8, ni à un accroissement des risques financiers pouvant avoir
 un impact ultérieur sur les comptes de la Confédération.
 
-6
 7
+8
 
 2
 
@@ -149,7 +150,7 @@ un impact ultérieur sur les comptes de la Confédération.
 
 Règlement du fonds pour les grands projets ferroviaires
 
-Art. 68
+Art. 69
 
 742.140
 
@@ -175,22 +176,13 @@ affecté au titre de l’art. 196, ch. 3, al. 2, let. b et e, de la Constitution
 inscrits au budget et dans la planification financière du fonds afin de rembourser les
 avances. La disposition relative aux remboursements ne peut être assouplie pour
 réaliser de nouveaux projets ou parties de projet. Cette règle s’applique jusqu’à ce
-que l’ensemble des avances ait été remboursé. 9
+que l’ensemble des avances ait été remboursé. 10
 4 En cas de retards de construction ou d’autres événements imprévisibles, le Conseil
 
 fédéral peut prolonger de deux ans au plus les délais mentionnés aux al. 2 et 3. Les
 avances portent un intérêt conforme au marché. Cet intérêt est imputé au compte de
 résultats. L’Administration fédérale des finances détermine les modalités d’application.
-Art. 7
-
-Rémunération du patrimoine net
-
-1 Le patrimoine net du fonds représente le solde actif du bilan, lorsque l’ensemble
-
-des avances ont été remboursées.
-2 La rémunération d’un éventuel patrimoine net s’effectue aux conditions du marché.
-
-Le produit est inscrit au compte de résultats.
+Art. 711
 Art. 8
 
 Approbation des comptes et planification financière
@@ -200,16 +192,19 @@ Approbation des comptes et planification financière
 l’Assemblée fédérale.
 2 Il établit une planification financière sur trois ans. Il en informe l’Assemblée
 
-fédérale parallèlement au budget.10
+fédérale parallèlement au budget.12
 
-8
 9
 10
+11
+12
 
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 juin 2005, en vigueur depuis le
 1er janv. 2005 (RO 2005 2517; FF 2004 4977).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 20 mars 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 1169; FF 2007 7217).
+Abrogé par le ch. I de l'O de l'Ass. féd. du 18 juin 2010, avec effet au 1er janv. 2011
+(RO 2010 5017; FF 2009 6525).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 20 mars 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 1169; FF 2007 7217).
 
@@ -234,27 +229,27 @@ contributions à fonds perdu pour les tunnels de base et en prêts conditionnell
 remboursables à intérêt variable pour les autres projets. De plus, les prêts conditionnellement remboursables à intérêt variable accordés pour le raccordement de la
 Suisse orientale à l’axe du Saint-Gothard sont transformés, à hauteur de 25 % de la
 somme des investissements effectués entre 1998 et 2004, en contributions à fonds
-perdu. Ils restent inscrits dans les comptes du fonds.11
+perdu. Ils restent inscrits dans les comptes du fonds.13
 2 La transformation des prêts est comptabilisée dans le compte capital de la Confédé-
 
 ration.
-Art. 1112
+Art. 1114
 
 Référendum, entrée en vigueur et durée de validité
 
-1 Le présent arrêté13, qui est de portée générale, n’est pas sujet au référendum en
+1 Le présent arrêté15, qui est de portée générale, n’est pas sujet au référendum en
 
 vertu de l’art. 23, al. 3, des dispositions transitoires de la constitution.
-2 Il14 entre en vigueur en même temps que l’arrêté fédéral du 20 mars 1998 relatif à
-la réalisation et au financement des projets d’infrastructure des transports publics15,
+2 Il16 entre en vigueur en même temps que l’arrêté fédéral du 20 mars 1998 relatif à
+la réalisation et au financement des projets d’infrastructure des transports publics17,
 avec effet rétroactif au 1er janvier 1998, et reste en vigueur aussi longtemps que ce
 dernier.
 
-11
-12
 13
 14
 15
+16
+17
 
 4
 

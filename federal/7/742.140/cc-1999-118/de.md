@@ -4,8 +4,8 @@ sr: "742.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/118"
 title: "Verordnung der Bundesversammlung vom 9. Oktober 1998 über das Reglement des Fonds für die Eisenbahngrossprojekte"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/118/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-118-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/118/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-118-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Eisenbahngrossprojekte1
 
 742.140
 
-vom 9. Oktober 1998 (Stand am 1. Januar 2010)
+vom 9. Oktober 1998 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 196 Ziffer 3 Absatz 3 der Bundesverfassung2,
@@ -43,19 +43,14 @@ Gliederung und Inhalt
 1 Der Fonds besteht aus einer Erfolgsrechnung und einer Bilanz.
 2 Die Erfolgsrechnung umfasst:
 
-a.
-
-den Ertrag: dieser setzt sich zusammen aus den Fondseinlagen in Form von
-zweckgebundenen Einnahmen, aus der Aktivierung von Darlehen und Vorschüssen sowie aus Aktivzinsen auf den Darlehen und dem Nettovermögen;
-
+a.6 den Ertrag: dieser setzt sich zusammen aus den Fondseinlagen in Form von
+zweckgebundenen Einnahmen, aus der Aktivierung von Darlehen sowie aus
+Aktivzinsen auf den Darlehen;
 b.
 
 den Aufwand: dieser setzt sich zusammen aus Entnahmen für Projekte, aus
 Rückzahlungen der Verpflichtungen betreffend deren Bau und Finanzierung,
 aus Passivzinsen auf den Verpflichtungen des Fonds und aus der Abschreibung von Aktiven.
-
-3 Die Bilanz umfasst alle Aktiven und alle Verpflichtungen betreffend den Bau und
-die Finanzierung der Projekte.
 
 AS 1999 775
 1
@@ -70,17 +65,24 @@ Fassung gemäss Ziff. I der V der BVers vom 20. März 2009, in Kraft seit 1. Jan
 (AS 2009 1169; BBl 2007 7683).
 5
 [AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff.11,
-1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7,
-2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute: das
-BG vom 7. Okt. 2005 (SR 611.0).
+1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7,2001
+707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191, 2004 1633
+Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute: das BG vom
+7. Okt. 2005 (SR 611.0).
+6
+Fassung gemäss Ziff. I der V der BVers vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5017; BBl 2009 7207).
 
 1
 
 742.140
-Art. 3
 
 Eisenbahnen
+
+3 Die Bilanz umfasst alle Aktiven und alle Verpflichtungen betreffend den Bau und
+die Finanzierung der Projekte.
+
+Art. 3
 
 Entnahmeverfahren
 
@@ -122,7 +124,7 @@ Art. 4
 
 Einlageverfahren
 
-Im Rahmen der in Artikel 23 Absatz 2 der Übergangsbestimmungen der Bundesverfassung6 festgelegten Zuständigkeiten und auf Grund einer Finanzplanung, welche die Kostendeckung der Projekte gewährleistet, legt der Bundesrat regelmässig
+Im Rahmen der in Artikel 23 Absatz 2 der Übergangsbestimmungen der Bundesverfassung7 festgelegten Zuständigkeiten und auf Grund einer Finanzplanung, welche die Kostendeckung der Projekte gewährleistet, legt der Bundesrat regelmässig
 fest, in welcher Höhe die verschiedenen vorgesehenen Finanzmittel dem Fonds
 zugewiesen werden.
 Art. 5
@@ -132,11 +134,11 @@ Finanzielle Beteiligung Dritter an den Projekten
 Legt der Bundesrat die organisatorischen und finanziellen Modalitäten für eine
 direkte Beteiligung privater oder internationaler Organisationen an den Projekten
 fest, so darf die gewählte Lösung weder zu einer Überschreitung der festgelegten
-Höchstverschuldung des Bundes nach Artikel 23 Absatz 2 Buchstabe d der Übergangsbestimmungen der Bundesverfassung7 noch zu einer Zunahme der finanziellen
+Höchstverschuldung des Bundes nach Artikel 23 Absatz 2 Buchstabe d der Übergangsbestimmungen der Bundesverfassung8 noch zu einer Zunahme der finanziellen
 Risiken führen, die sich später zu Lasten des Bundes auswirken können.
 
-6
 7
+8
 
 2
 
@@ -145,7 +147,7 @@ Risiken führen, die sich später zu Lasten des Bundes auswirken können.
 
 Reglement des Fonds für die Eisenbahngrossprojekte
 
-Art. 68
+Art. 69
 
 742.140
 
@@ -170,23 +172,14 @@ des Gotthard-Basistunnels sind im Budget und in der Finanzplanung des Fonds
 mindestens 50 Prozent der zweckgebundenen Fondseinlagen nach Artikel 196
 Ziffer 3 Absatz 2 Buchstaben b und e der Bundesverfassung zur Rückzahlung der
 Bevorschussung einzusetzen. Die Rückzahlungsbestimmung darf für die Verwirklichung neuer Projekte oder Projektteile nicht gelockert werden. Diese Regelung
-gilt, bis die gesamte Bevorschussung zurückbezahlt ist.9
+gilt, bis die gesamte Bevorschussung zurückbezahlt ist.10
 4 Bei Bauverzögerungen oder anderen unvorhersehbaren Ereignissen kann der Bun-
 
 desrat die in den Absätzen 2 und 3 genannten Fristen um höchstens zwei Jahre
 verlängern. Auf der Bevorschussung werden marktgemässe Zinsen erhoben. Diese
 werden der Erfolgsrechnung belastet. Die Eidgenössische Finanzverwaltung legt die
 Einzelheiten fest.
-Art. 7
-
-Verzinsung von Nettovermögen
-
-1 Das Nettovermögen des Fonds entspricht dem Aktivüberschuss der Bilanz nach
-
-Rückzahlung der gesamten Bevorschussung.
-2 Die Verzinsung von allfälligem Nettovermögen erfolgt zu marktmässigen Bedin-
-
-gungen. Der Erlös wird in der Erfolgsrechnung verbucht.
+Art. 711
 Art. 8
 
 Genehmigung der Rechnung und Finanzplanung
@@ -196,16 +189,19 @@ Genehmigung der Rechnung und Finanzplanung
 Fonds zur Genehmigung.
 2 Er
 
-erstellt eine Finanzplanung über drei Jahre. Er bringt sie der Bundesversammlung zusammen mit dem Voranschlag zur Kenntnis.10
+erstellt eine Finanzplanung über drei Jahre. Er bringt sie der Bundesversammlung zusammen mit dem Voranschlag zur Kenntnis.12
 
-8
 9
 10
+11
+12
 
 Fassung gemäss Ziff. I der V der BVers vom 17. Juni 2005, in Kraft seit 1. Jan. 2005
 (AS 2005 2517; BBl 2004 5313).
 Fassung gemäss Ziff. I der V der BVers vom 20. März 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 1169; BBl 2007 7683).
+Aufgehoben durch Ziff. I der V der BVers vom 18. Juni 2010, mit Wirkung seit
+1. Jan. 2011 (AS 2010 5017; BBl 2009 7207).
 Fassung gemäss Ziff. I der V der BVers vom 20. März 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 1169; BBl 2007 7683).
 
@@ -228,27 +224,27 @@ Verbuchung der bereits getätigten Investitionen
 1 Per 1. Januar 2005 werden die für die Eisenbahngrossprojekte zwischen 1998 und
 
 2004 gewährten marktgemäss verzinslichen, rückzahlbaren Darlehen für die Basistunnel in A-Fonds-perdu-Beiträge und diejenigen für die übrigen Projekte in variabel verzinsliche, bedingt rückzahlbare Darlehen umgewandelt. Für den Anschluss
-der Ostschweiz an die Transitachse Gotthard werden zusätzlich variabel verzinsliche, bedingt rückzahlbare Darlehen im Umfang von 25 Prozent der Investitionskosten zwischen 1998 und 2004 in A-Fonds-perdu-Beiträge umgewandelt. Sie verbleiben in der Rechnung des Fonds.11
+der Ostschweiz an die Transitachse Gotthard werden zusätzlich variabel verzinsliche, bedingt rückzahlbare Darlehen im Umfang von 25 Prozent der Investitionskosten zwischen 1998 und 2004 in A-Fonds-perdu-Beiträge umgewandelt. Sie verbleiben in der Rechnung des Fonds.13
 2 Die Umwandlung wird in der Bestandesrechnung verbucht.
 
-Art. 1112
+Art. 1114
 
 Referendum, Inkrafttreten und Geltungsdauer
 
 1 Dieser
 
-Beschluss ist allgemein verbindlich13; er untersteht nach Artikel 23
+Beschluss ist allgemein verbindlich15; er untersteht nach Artikel 23
 Absatz 3 der Übergangsbestimmungen der Bundesverfassung nicht dem Referendum.
-2 Er14 tritt gleichzeitig mit dem Bundesbeschluss vom 20. März 199815 über Bau und
+2 Er16 tritt gleichzeitig mit dem Bundesbeschluss vom 20. März 199817 über Bau und
 
 Finanzierung von Infrastrukturvorhaben des öffentlichen Verkehrs mit Wirkung ab
 dem 1. Januar 1998 in Kraft und gilt ebenso lang.
 
-11
-12
 13
 14
 15
+16
+17
 
 4
 
