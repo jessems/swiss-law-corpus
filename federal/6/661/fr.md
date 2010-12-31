@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
 title: "Loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (LTEO)"
 short: "LTEO"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la taxe d’exemption de l’obligation de servir
 661
 
 (LTEO)
-du 12 juin 1959 (Etat le 1er janvier 2010)
+du 12 juin 1959 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 18, al. 4, et 45bis, al. 2, de la constitution1; 2
@@ -57,21 +57,20 @@ Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er
 FF 1958 II 349
 4
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 5
 Selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980
-(RO 1979 1733 1739; FF 1978 II 933), les titres marginaux ont été remplacés par des
-titres médians.
+(RO 1979 1733; FF 1978 II 933), les titres marginaux ont été remplacés par des titres
+médians.
 6
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933). Selon la même disposition, les titres
-marginaux ont été remplacés par des titres médians.
+1er janv. 1980 (RO 1979 1733; FF 1978 II 933). Selon la même disposition, les titres marginaux ont été remplacés par des titres médians.
 7
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 8
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 9
 Abrogée par le ch. 8 de l’appendice à la LF du 22 juin 1990 (RO 1990 1882;
 FF 1989 II 1078).
@@ -88,6 +87,26 @@ tant qu’hommes astreints au service.
 
 accompli effectivement son service militaire11, bien qu’il n’ait pas été incorporé pendant l’année entière en tant qu’homme astreint au service.
 Art. 312
+
+Durée de l’assujettissement à la taxe
+
+1 L’assujettissement à la taxe commence au début de l’année au cours de laquelle la
+
+personne astreinte atteint l’âge de 20 ans.
+2 Il se termine:
+
+a.
+
+pour les personnes qui ne sont pas incorporées dans une formation de
+l’armée et qui ne sont pas astreintes au service civil, à la fin de l’année au
+cours de laquelle elles atteignent l’âge de 30 ans;
+
+b.
+
+pour les personnes qui sont incorporées dans une formation de l’armée ou
+qui sont astreintes au service civil, au plus tard à la fin de l’année au cours
+de laquelle elles atteignent l’âge de 34 ans.
+
 Art. 4
 
 Exonération de la taxe13
@@ -101,12 +120,7 @@ vital au sens du droit des poursuites;
 abis.16 est considéré comme inapte au service en raison d’un handicap majeur et
 perçoit une rente ou une allocation pour impotent de l’assurance-invalidité
 fédérale ou de l’assurance-accidents;
-ater.17 est considéré comme inapte au service en raison d’un handicap majeur et
-qui n’est pas au bénéfice d’une allocation pour impotent, mais remplit
-cependant une des deux exigences minimales pour l’octroi d’une telle allocation;
-b.18 a été déclaré inapte au service ou dispensé du service parce que le service
-militaire ou le service civil a porté atteinte à sa santé;
-c.19 n’a pu accomplir son service militaire ou son service civil pour cause de participation aux séances de l’Assemblée fédérale, appartient au personnel militaire ou est exempté du service personnel conformément à la législation relative au service militaire ou au service civil;
+
 10
 11
 12
@@ -114,36 +128,37 @@ c.19 n’a pu accomplir son service militaire ou son service civil pour cause de
 14
 15
 16
-17
-18
-19
 
 2
 
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 Actuellement «son service militaire ou son service civil».
-Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933).
+Nouvelle teneur selon le ch. 5 de l'annexe à la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
+1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
-en vigueur depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
-en vigueur depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Introduite par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
-Introduite par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 1994 2777 2784 art. 1; FF 1993 II 708).
 
 661
 
 Loi fédérale
 
-d.20 atteint la limite d’âge à laquelle les militaires de la troupe et les sous-officiers, excepté les sous-officiers supérieurs, sont libérés des obligations militaires;
+ater.17 est considéré comme inapte au service en raison d’un handicap majeur et
+qui n’est pas au bénéfice d’une allocation pour impotent, mais remplit
+cependant une des deux exigences minimales pour l’octroi d’une telle allocation;
+b.18 a été déclaré inapte au service ou dispensé du service parce que le service
+militaire ou le service civil a porté atteinte à sa santé;
+c.19 n’a pu accomplir son service militaire ou son service civil pour cause de participation aux séances de l’Assemblée fédérale, appartient au personnel militaire ou est exempté du service personnel conformément à la législation relative au service militaire ou au service civil;
+d.
+
+...20
+
 e.
 
 a acquis ou perdu la nationalité suisse.21
@@ -166,16 +181,9 @@ Exonération des Suisses de l’étranger de la taxe militaire25
 cours de l’année d’assujettissement, est domicilié à l’étranger si:26
 a.
 
-au début de l’année d’assujettissement, il est domicilié à l’étranger sans
-interruption depuis plus de trois ans;
-
-b.27 au cours de l’année d’assujettissement, il doit accomplir un service militaire
-effectif ou un service civil dans l’Etat étranger où il est domicilié ou payer
-une taxe correspondant à la taxe d’exemption suisse;
-c.28 au cours de l’année d’assujettissement, en qualité de ressortissant de l’Etat
-étranger où il est domicilié, il est à la disposition de l’armée ou du service
-civil de cet Etat, après y avoir accompli les services réglementaires.
-
+17
+18
+19
 20
 21
 22
@@ -184,27 +192,29 @@ civil de cet Etat, après y avoir accompli les services réglementaires.
 24
 25
 26
-27
-28
 
+au début de l’année d’assujettissement, il est domicilié à l’étranger sans
+interruption depuis plus de trois ans;
+Introduite par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 2777 2784 art. 1; FF 1993 II 708).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
+Abrogée par le ch. 5 de l'annexe à la LF du 19 mars 2010, avec effet au 1er janv. 2011
+(RO 2010 6015; FF 2009 5331).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
+1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
 Introduit par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708). Nouvelle
 teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur
-depuis le 1er janv. 1997 (RS 824.0).
+depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 Introduit par le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980
-(RO 1979 1733 1739; FF 1978 II 933).
+(RO 1979 1733; FF 1978 II 933).
 Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+(RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Actuellement «la taxe d’exemption de l’obligation de servir».
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 
 3
 
@@ -212,6 +222,12 @@ en vigueur depuis le 1er janv. 1997 (RS 824.0).
 
 Taxe d’exemption de l’obligation de servir
 
+b.27 au cours de l’année d’assujettissement, il doit accomplir un service militaire
+effectif ou un service civil dans l’Etat étranger où il est domicilié ou payer
+une taxe correspondant à la taxe d’exemption suisse;
+c.28 au cours de l’année d’assujettissement, en qualité de ressortissant de l’Etat
+étranger où il est domicilié, il est à la disposition de l’armée ou du service
+civil de cet Etat, après y avoir accompli les services réglementaires.
 2 Si l’homme astreint aux obligations de servir était domicilié antérieurement à
 
 l’étranger, ces séjours sont imputés sur la période de trois ans mentionnée à l’al. 1,
@@ -240,11 +256,9 @@ Service militaire et service civil34
 1bis Le service civil comprend les jours de service pris en compte conformément à la
 
 législation sur le service civil.36
-2 …37
-3 Ne sont pas considérés comme service militaire ou service civil au sens de la pré-
 
-sente loi:38
-
+27
+28
 29
 30
 31
@@ -253,35 +267,37 @@ sente loi:38
 34
 35
 36
-37
-38
 
 4
 
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3707; FF 2002 816).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 Abrogé par l’art. 3 al. 1 de la LF du 14 déc. 1973 sur la taxe d’exemption du service
-militaire frappant les Suisses de l’étranger (RS 661.0).
+militaire frappant les Suisses de l’étranger (RO 1974 795; FF 1973 I 1145).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
+1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
 Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Introduit par le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur
-depuis le 1er janv. 1997 (RS 824.0).
-Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 
 661
 
 Loi fédérale
 
+2 …37
+3 Ne sont pas considérés comme service militaire ou service civil au sens de la pré-
+
+sente loi:38
 a.39 la participation à des cours techniques prémilitaires, au recrutement, à l’inspection d’armes et d’équipement dans les communes, à l’inspection complémentaire, au tir obligatoire hors service, à un cours de tir de retardataires ou
 à un cours pour tireurs «restés»;
 b.40 la participation à des exercices ou à des cours d’associations militaires et de
@@ -309,7 +325,8 @@ les épidémies ou pour d’autres raisons ne tenant pas à sa personne.
 
 doit pas s’acquitter de la taxe s’il l’a déjà payée pour l’année au cours de laquelle il
 aurait dû accomplir régulièrement le service.
-
+37
+38
 39
 40
 41
@@ -318,21 +335,24 @@ aurait dû accomplir régulièrement le service.
 44
 45
 
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004
 (RO 2003 3707 3712; FF 2002 816).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
+1er janv. 1995 (RO 1994 2777 2784 art. 1 ; FF 1993 II 708).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3707; FF 2002 816).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
-Introduit par le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil (RS 824.0).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
+Introduit par le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil (RO 1996
+1445; FF 1994 III 1597). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 1085; FF 2008 2379).
 
 5
 
@@ -404,18 +424,18 @@ dans lesquelles se trouvait l’assujetti à la fin de l’année d’assujettis
 
 Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 Abrogée par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 Abrogée par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 
 661
 
@@ -468,20 +488,20 @@ accomplis jusqu’à la fin de l’année d’assujettissement.
 62
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933).
 Abrogé par le ch. 8 de l’appendice à la LF du 22 juin 1990 (RO 1990 1882;
 FF 1989 II 1078).
 Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
+1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 
 7
 
@@ -539,16 +559,16 @@ canton compétent en vertu de l’art. 23 est applicable.68
 8
 
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 
 661
 
@@ -625,12 +645,12 @@ les services de la protection civile des communes;
 
 RS 831.10
 Introduit par le ch. 7 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
-AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Nouvelle expression selon le ch. II al. 1 let. d de la LF du 18 mars 2005 sur le transfert
 à la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
-(RO 2005 2881 2883; FF 2004 2659).
+(RO 2005 2881; FF 2004 2659).
 RS 832.20
 
 9
@@ -701,26 +721,26 @@ l’étranger, mais qui doivent s’annoncer au service militaire ou civil en Su
 et y accomplir leurs obligations afférentes.
 
 Abrogée par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 Nouvelle teneur selon le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation
 de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
 légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
 légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
 légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
 légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1 ; FF 1993 II 708).
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 
 661
 
@@ -780,13 +800,13 @@ que membre ou organe de la personne morale ou en tant que bénéficiaire
 d’une fondation.
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 
 11
 
@@ -853,14 +873,14 @@ dispositions de l’art. 30, al. 2, 3 et 4, sont applicables par analogie.
 12
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
+1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
+1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
 
 661
 
@@ -926,13 +946,13 @@ contre la taxation.
 94
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
+1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
 Introduit par le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980
-(RO 1979 1733 1739; FF 1978 II 933).
+(RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. 62 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 
 13
 
@@ -991,13 +1011,13 @@ assortie d’un délai supplémentaire de 15 jours est notifiée à l’assujett
 14
 
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 
 661
 
@@ -1060,16 +1080,16 @@ pas un trop grand préjudice.
 104
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 RS 281.1
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 
 15
 
@@ -1132,16 +1152,16 @@ tout ou en partie, au cas où leur recouvrement provoquerait des difficultés pa
 16
 
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 RS 281.1
 Nouvelle teneur selon le ch. 62 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Introduit par le ch. 62 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 
 661
 
@@ -1193,15 +1213,15 @@ réclamation et de recours (art. 30 et 31).115
 115
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
+1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 
 17
 
@@ -1255,13 +1275,13 @@ Art. 42120
 18
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708).
 
 661
@@ -1278,10 +1298,10 @@ Art. 44
 
 Action pénale et jugement
 
-1 L’action pénale et le jugement des infractions à la présente loi incombent aux auto-
+1 L’action pénale et le jugement des infractions à la présente loi incombent aux
 
-rités du canton chargé de la taxation; ils sont régis par les art. 247 à 253 et 258 à
-278bis de la loi fédérale du 15 juin 1934 sur la procédure pénale121.122
+autorités du canton chargé de la taxation; ils sont régis par le code de procédure
+pénale du 5 octobre 2007121.122
 2 L’administration cantonale chargée de percevoir la taxe d’exemption est compé-
 
 tente pour rendre le jugement lorsque les conditions requises pour prononcer une
@@ -1318,14 +1338,14 @@ après déduction des taxes remboursées en vertu de l’art. 39.125
 126
 
 RS 312.0
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+Nouvelle teneur selon le ch. II 20 de l'annexe 1 au code de procédure pénale
+du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 327; FF 1999 7145).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3707 3712; FF 2002 816).
+(RO 2003 3707; FF 2002 816).
 Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 327; FF 1999 7145).
 
@@ -1387,14 +1407,14 @@ la loi fédérale du 29 mars 1901 complétant celle du 28 juin 1878 sur la taxe
 d’exemption du service militaire132;
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1733 1739; FF 1978 II 933).
+1er janv. 1980 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2777; RS 661.0 art. 1; FF 1993 II 708).
+1er janv. 1995 (RO 1994 2777 2784 art. 1; FF 1993 II 708).
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
-en vigueur depuis le 1er janv. 1997 (RS 824.0).
+en vigueur depuis le 1er janv. 1997 (RO 1996 1445; FF 1994 III 1597).
 Introduit par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933).
 Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010
-(RO 2009 1085 1087; FF 2008 2379).
+(RO 2009 1085; FF 2008 2379).
 [RS 5 156]
 [RS 5 161]
 
@@ -1454,7 +1474,7 @@ sement à laquelle elle s’applique pour la première fois.139
 1975 11, 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10,
 1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043
 annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7].
-ACF du 14 déc. 1959 (RO 1959 2114)
+ACF du 14 déc. 1959
 RO 1979 1733; FF 1978 II 933
 [RO 1964 894]
 Abrogée par le ch. 8 de l’appendice à la LF du 22 juin 1990 (RO 1990 1882;
@@ -1489,4 +1509,4 @@ sement à laquelle elle s’applique pour la première fois.141
 
 RO 1994 2777; FF 1993 II 708
 Elle est applicable pour la première fois à l’année 1995 (art. 1 du l’O du 9 nov. 1994 –
-RS 661.0).
+RO 1994 2874).
