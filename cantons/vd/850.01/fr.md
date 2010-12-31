@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/124441/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "pdf"
 ---
 
-Adopté le 24.11.2003, entrée en vigueur le 01.01.2005 - Etat au 01.01.2010 (en vigueur)
+Adopté le 24.11.2003, entrée en vigueur le 01.01.2005 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur l'organisation et le financement de la politique sociale
@@ -43,44 +43,32 @@ a. d'instituer un Conseil de politique sociale;
 b. de définir les types de dépenses faisant partie de la répartition financière entre l'Etat et les communes;
 c. de régler les modalités de financement de ces coûts.
 Art. 2
-Champ d'application 3, 4, 5, 6
+Champ d'application 3, 4, 5, 6, 7
 1
 La présente loi s'applique à la législation suivante :
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV) ;
-loi du 10 février 2004 sur les mesures d'aide et d'intégration pour personnes handicapées (LAIH) ;
-loi du 10 février 2004 sur le recouvrement et les avances sur pensions alimentaires (LRAPA) ;
-loi du 30 novembre 1954 sur les allocations familiales (LAlloc) ;
-loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance- maladie (LVLAMal) ;
-loi du 29 novembre 1965 sur les prestations complémentaires à l'assurance- vieillesse, survivants et invalidité
-(LVPC) ;
-loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS) ;
-loi du 5 juillet 2005 sur l'emploi (LEmp) ;
-loi du 25 mai 1977 sur l'enseignement spécialisé (LES) ;
-...
-loi du 16 décembre 1992 d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions
-(LVLAVI) ;
-loi scolaire du 12 juin 1984 (LS) ;
-...
-loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA) ;
-loi du 29 mai 1985 sur la santé publique (LSP) ;
-loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF).
+loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV) A;
+loi du 10 février 2004 sur les mesures d'aide et d'intégration pour personnes handicapées (LAIH) B ;
+loi du 10 février 2004 sur le recouvrement et les avances sur pensions alimentaires (LRAPA) C;
+loi du 23 septembre 2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations
+cantonales en faveur de la famille (LVLAFam) D ;
+e. loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie (LVLAMal) E ;
+f. loi du 13 novembre 2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité
+(LVPC) F;
+g. loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS) G;
+h. loi du 5 juillet 2005 sur l'emploi (LEmp) H;
+i. ...
+j. ...
+k. loi du 24 février 2009 d'application de la loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions
+(LVLAVI) I ;
+l. ...
+m. ...
+n. loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA) J ;
+o. loi du 29 mai 1985 sur la santé publique (LSP) K ;
+p. loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF) L.
+a.
+b.
+c.
+d.
 
 Art. 3
 Catégorisation des prestations
@@ -271,7 +259,7 @@ Font partie de la répartition financière entre l'Etat et les communes les dép
 Les dépenses prises en compte sont les dépenses de l'exercice en cours.
 
 Art. 15
-Types de dépenses 4, 6
+Types de dépenses 4, 6, 7
 1
 Font partie de la répartition financière entre l'Etat et les communes les types de dépenses suivants :
 a.
@@ -291,16 +279,15 @@ organismes n'offrant pas de prestations directes aux bénéficiaires, sous rése
 vertu de l'article 10, lettre d de la présente loi et de celles du Conseil d'Etat ;
 g. les subventions aux associations régionales et aux autres organes appliquant la LASV A;
 h. les frais de formation du personnel appliquant l'action sociale cantonale, en vertu de l'article 18 de la LASV ;
-i. les charges de l'Ecole cantonale pour enfants sourds (ci-après : ECES) ;
-j. les frais liés à l'accueil des requérants d'asile qui incombent au canton et les frais de scolarisation des enfants de
-requérants d'asile, pour autant dans ce dernier cas qu'il s'agisse de frais ordinairement à charge des communes ;
+i. ...
+j. ...
 k. les traitements et charges sociales du personnel des services de l'Etat qui effectuent des tâches similaires à
 celles assumées par les institutions, lieux et associations cités aux lettres d et g du présent article ;
 l. la participation financière cantonale prévue par la LACI B.
 2
 Un règlement précise la nature des dépenses afférentes aux différentes lois énumérées à l'article 2.
 Art. 16
-Revenus et remboursements 6
+Revenus et remboursements 6, 7
 1
 Tous les revenus et remboursements liés aux dépenses mentionnées à l'article 15 sont à déduire des dépenses faisant partie
 de la répartition financière entre l'Etat et les communes.
@@ -310,7 +297,7 @@ Ne font pas partie des revenus déductibles :
 
 a. l'allocation et l'utilisation de fonds ;
 b. les amortissements ;
-c. les loyers et revenus d'immeubles, à l'exception de ceux de l'ECES.
+c. les loyers et revenus d'immeubles.
 3
 Un règlement précise la nature des revenus et remboursements afférents aux différentes lois énumérées à l'article 2.
 
@@ -360,10 +347,10 @@ le Contrôle cantonal des finances tient compte des dispositions qui précèdent
 conformité de la facture sociale.
 
 Art. 18
-Répartition entre communes
+Répartition entre communes 7
 1
-La contribution annuelle de chaque commune, par habitant, est calculée selon la classification financière, déterminée
-conformément aux articles 2, 3, 4, 5 et 6 de la loi sur les péréquations intercommunales A.
+La contribution annuelle de chaque commune est calculée conformément aux articles 2, 3, 4, 5 et 6 de la loi
+du 15 juin 2010 sur les péréquations intercommunales A.
 Art. 19 1
 
 Chapitre V
@@ -385,7 +372,7 @@ Tableau des modifications ( LOF )
 850.01
 
 en vigueur
-Etat au 01.01.2010
+Etat au 01.01.2011
 
 Loi sur l'organisation et le financement de la politique sociale (LOF)
 du 24.11.2003
@@ -704,7 +691,11 @@ Alinéa(s)
 1 i,j
 2c
 
+850.01-08
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
@@ -713,10 +704,31 @@ Abrogation
 Modification
 Modification
 
+(RA/FAO 21.12.2010)
+
 historique
 historique
 historique
 historique
+historique
+
+ev le 01.10.2011
+
+(RA/FAO 21.06.2011)
+
+bloc le 23.11.2010
+Actes liés
+Art.
+2
+
+Alinéa(s)
+1q
+
+En vigueur le
+
+Etat
+Introduction
+
 historique
 
 850.01
@@ -797,4 +809,4 @@ Comm. B : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
 
 Art. 18 lien vers article
 
-Comm. A : Loi du 28.06.2005 sur les péréquations intercommunales ( RSV 175.51)
+Comm. A : Loi du 15.06.2010 sur les péréquations intercommunales ( RSV 175.51)
