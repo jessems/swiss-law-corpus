@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "342.12"
 title: "Beschluss über Arbeitsentgelt und Vergütungen für die in den Konkordatsanstalten eingewiesenen Gefangenen"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/29894/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6246"
 format: "pdf"
 ---
@@ -16,7 +16,6 @@ du 25 septembre 2008
 relative à la rémunération et aux indemnités versées aux
 personnes détenues placées dans les établissements
 concordataires
-
 La Conférence latine des autorités cantonales compétentes en
 matière d’exécution des peines et des mesures
 Vu les articles 74, 75, 83, 90 al. 3, 372 al. 3 et 380 du code pénal suisse du
@@ -64,8 +63,11 @@ intégralement et, ils ont la faculté de faire participer les personnes détenu
 régulière (art. 380 CPS).
 Aussi, le droit fédéral a prévu que la personne condamnée est astreinte à
 participer :
-– par compensation de ceux-ci avec les prestations de travail ;
-– proportionnellement au revenu ou à la fortune si la personne
+–
+–
+
+par compensation de ceux-ci avec les prestations de travail ;
+proportionnellement au revenu ou à la fortune si la personne
 condamnée refuse d’effectuer le travail attribué ;
 – par imputation d’une partie du gain réalisé en cas de semi-détention, de
 travail externe ou du travail et du logement externes.
@@ -113,6 +115,7 @@ adaptées aux circonstances.
 semi-détention, du travail externe ou du travail et du logement externes
 (art. 380 al. 2 let. c CPS).
 5 Les dispositions de l’article 380 al. 2 let. b CPS sont réservées.
+
 Art. 2
 
 Buts
@@ -137,12 +140,11 @@ Art. 3
 
 Fixation de la rémunération et de l’indemnité
 
-1
-
 La rémunération et l’indemnité sont fixées par la direction de
 l’établissement d’après la durée du travail et les prestations effectives, en
 rapport avec la capacité de travail (productivité, attitude sur le lieu de
 travail, fiabilité, motivation au travail, difficulté et pénibilité de la tâche à
+1
 
 3
 
@@ -222,33 +224,42 @@ importante est nécessaire ou qui sont occupées à des travaux plus pénibles.
 rémunération ou l’indemnité équitable, en cas de prestations de travail
 insuffisantes ou d’attitude négative.
 Art. 6
-
 Calcul de la rémunération, de l’indemnité et des suppléments
-
 1 La rémunération nette, l’indemnité et les suppléments sont fixés chaque
-
 jour par la direction de l’établissement.
 2 La rémunération, l’indemnité et les suppléments sont répartis en 3 parts :
 
 –
-–
-–
 
 disponible (65 %)
+
+–
+
 réservée (20 %)
+
+–
+
 bloquée (15 %).
 
 Art. 7
 
 Utilisation par la personne détenue de la rémunération, de
 l’indemnité et des suppléments
+
 1 La part disponible (65 %) peut être utilisée librement, notamment pour :
-– les acquisitions personnelles pour les menus besoins (articles d’usage
+
+–
+
+les acquisitions personnelles pour les menus besoins (articles d’usage
 courant, denrées, boissons, tabac, etc.), les abonnements à des journaux,
 le matériel de loisirs, etc. ; il en est de même pour l’aide à la famille,
 aux proches ou les remboursements ;
-– les frais et les dépenses pour les autorisations de sortie ;
-– les taxes pour l’utilisation de la radio, de la télévision et des différents
+
+–
+–
+
+les frais et les dépenses pour les autorisations de sortie ;
+les taxes pour l’utilisation de la radio, de la télévision et des différents
 moyens de communication ;
 
 5
@@ -282,8 +293,8 @@ logement externes constituée pour la préparation de la libération
 conditionnelle ou définitive ou pour le départ de la Suisse ne peut pas être
 entamée par la personne détenue. Ce montant est mis à disposition des
 autorités de probation lorsque la personne est sous mandat de probation ou
-des services sociaux ou de l’autorité de placement au moment de
-l’élargissement. Cette dernière décide de l’attribution et du montant.
+des services sociaux ou de l’autorité de placement au moment d’un
+allègement. Cette dernière décide de l’attribution et du montant.
 Art. 8
 
 Versement de la rémunération ou de l’indemnité équitable
@@ -291,6 +302,7 @@ Versement de la rémunération ou de l’indemnité équitable
 1 Les montants sont versés par la direction chaque mois sur un compte
 
 ouvert pour la personne détenue.
+
 2 La personne détenue reçoit un décompte mensuel. Elle est conseillée pour
 
 la gestion de cette rémunération pendant sa détention par l’établissement ou
@@ -303,7 +315,6 @@ Argent ou valeurs en possession de la personne détenue à son
 entrée en détention ou en cours de détention
 1 La personne détenue qui arrive dans un lieu de détention ou un
 établissement et qui dispose d’argent qui ne provient pas d’une activité
-
 6
 
 Etablissements concordataires, rémunération des détenus – Décision
