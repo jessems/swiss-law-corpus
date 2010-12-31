@@ -3,286 +3,185 @@ jurisdiction: "AI"
 number: "560.100"
 title: "Hundegesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/187717/de"
+version: "2011-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/560.100/versions/1077/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1268"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-1
+560.100
 
-661
+Hundegesetz
 
-Hundegesetz (HuG)
-vom 24. April 2005
+(HuG)
+
+vom 24.04.2005 (Stand 01.01.2011)
+
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf Art. 30 und 59 des eidgenössischen Tierseuchengesetzes vom 1. Juli
-1966 (TSG) und Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
+gestützt auf Art. 30 und 59 des eidgenössischen Tierseuchengesetzes vom 1. Juli 1966 (TSG) und Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-I. Allgemeine Bestimmungen
 
-Art. 1
-Dieses Gesetz regelt das Halten und die Kontrolle von Hunden sowie die Erhebung
-einer Hundesteuer.
+# I. Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Art. 2
-Die Standeskommission übt die Oberaufsicht über die Hundegesetzgebung aus.
+<sup>1</sup> Dieses Gesetz regelt das Halten und die Kontrolle von Hunden sowie die Erhebung einer Hundesteuer.
 
-Oberaufsicht
+###### Art. 2 Oberaufsicht
 
-Art. 3
-1
+<sup>1</sup> Die Standeskommission übt die Oberaufsicht über die Hundegesetzgebung aus.
 
-Sofern die Zuständigkeit für den Vollzug in diesem Gesetz nicht geregelt ist, wird
-diese von der Standeskommission festgelegt.
+###### Art. 3 Zuständigkeit
 
-Zuständigkeit
+<sup>1</sup> Sofern die Zuständigkeit für den Vollzug in diesem Gesetz nicht geregelt ist, wird diese von der Standeskommission festgelegt.
 
-2
+<sup>2</sup> Die Zuständigkeit der Bezirke richtet sich nach dem Wohnsitz des Hundehalters[^1] bzw. dem Gebiet, in welchem streunende oder herrenlose Hunde aufgegriffen worden sind.
 
-Die Zuständigkeit der Bezirke richtet sich nach dem Wohnsitz des Hundehalters
-bzw. dem Gebiet, in welchem streunende oder herrenlose Hunde aufgegriffen worden sind.
-II. Hundehaltung
+# II. Hundehaltung
 
-Art. 4
-Hunde sind entsprechend den Vorschriften der eidgenössischen Tierschutzgesetzgebung artgerecht zu halten.
+###### Art. 4 Artgerechte Haltung
 
-Artgerechte Haltung
+<sup>1</sup> Hunde sind entsprechend den Vorschriften der eidgenössischen Tierschutzgesetzgebung artgerecht zu halten.
 
-Art. 5
-1
+###### Art. 5 Gefährdung und Belästigung
 
-Hunde sind so zu halten, dass sie Menschen und Tiere nicht gefährden oder belästigen sowie fremdes Eigentum nicht beschädigen.
-2
+<sup>1</sup> Hunde sind so zu halten, dass sie Menschen und Tiere nicht gefährden oder belästigen sowie fremdes Eigentum nicht beschädigen.
 
-Bösartige oder bissige Hunde sind zur Vermeidung einer Gefährdung oder Belästigung sowie einer Beschädigung von fremdem Eigentum insbesondere in einem si-
+<sup>2</sup> Bösartige oder bissige Hunde sind zur Vermeidung einer Gefährdung oder Belästigung sowie einer Beschädigung von fremdem Eigentum insbesondere in einem sicheren Gehege zu halten, an der Leine zu führen oder mit einem Maulkorb zu versehen.
 
-Gefährdung und
-Belästigung
+###### Art. 6 Leinenzwang und Betretungsverbot
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-2
+<sup>1</sup> Das Laufenlassen von Hunden auf Pausenplätzen von Schulhausanlagen sowie auf Spiel- oder Sportplätzen ist untersagt. Für spezielle Anlässe kann der Bezirk mit Einverständnis des betroffenen Grundeigentümers eine Ausnahmebewilligung erteilen.
 
-661
+<sup>2</sup> Der Bezirk kann im Interesse der öffentlichen Ordnung und Sicherheit weitere Zonen mit Leinenzwang oder auch hundefreie Zonen anordnen.
 
-cheren Gehege zu halten, an der Leine zu führen oder mit einem Maulkorb zu versehen.
-Art. 6
-Leinenzwang
-und Betretungsverbot
+<sup>3</sup> Der Hundehalter hat dafür zu sorgen, dass sein Hund ohne Einwilligung der Eigentümer private Gärten oder Wiesen im fortgeschrittenen Wachstum nicht betritt. Bei Miet- und Pachtverhältnissen steht das Einwilligungsrecht dem Mieter bzw. dem Pächter zu.
 
-1
+<sup>4</sup> Das Halten oder Mitführen von Hunden in Räumen, in denen Lebensmittel verarbeitet, zubereitet, gelagert oder abgegeben werden, ist verboten. Ausgenommen sind:
 
-Das Laufenlassen von Hunden auf Pausenplätzen von Schulhausanlagen sowie
-auf Spiel- oder Sportplätzen ist untersagt. Für spezielle Anlässe kann der Bezirk mit
-Einverständnis des betroffenen Grundeigentümers eine Ausnahmebewilligung erteilen.
-2
+- a) Hunde, die eine blinde Person führen;
+- b) Hunde in Gästeräumen von Gastgewerbebetrieben, wenn die für den Betrieb verantwortliche Person dies erlaubt.
 
-Der Bezirk kann im Interesse der öffentlichen Ordnung und Sicherheit weitere Zonen mit Leinenzwang oder auch hundefreie Zonen anordnen.
-Der Hundehalter* hat dafür zu sorgen, dass sein Hund ohne Einwilligung der Eigentümer private Gärten oder Wiesen im fortgeschrittenen Wachstum nicht betritt. Bei
-Miet- und Pachtverhältnissen steht das Einwilligungsrecht dem Mieter bzw. dem
-Pächter zu.
-3
+###### Art. 7 Beseitigung von Verunreinigungen
 
-4
+<sup>1</sup> Der Hundehalter ist verpflichtet, den Kot seines Hundes von öffentlichen und fremden privaten Grundstücken fachgerecht zu beseitigen.
 
-Das Halten oder Mitführen von Hunden in Räumen, in denen Lebensmittel verarbeitet, zubereitet, gelagert oder abgegeben werden, ist verboten. Ausgenommen sind:
-a) Hunde, die eine blinde Person führen;
-b) Hunde in Gästeräumen von Gastgewerbebetrieben, wenn die für den Betrieb
-verantwortliche Person dies erlaubt.
-Art. 7
-Beseitigung von
-Verunreinigungen
+###### Art. 8 Angriffe
 
-Der Hundehalter ist verpflichtet, den Kot seines Hundes von öffentlichen und fremden privaten Grundstücken fachgerecht zu beseitigen.
-Art. 8
+<sup>1</sup> Es ist verboten, Hunde auf Menschen oder Tiere zu hetzen oder absichtlich zu reizen. Dieses Verbot gilt sinngemäss nicht für Jagdzwecke, den ordentlichen Viehtrieb sowie Ausbildungszwecke im Hinblick auf eine anerkannte Schutzhundeprüfung.
 
-Angriffe
+<sup>2</sup> Die mit der Aufsicht über einen Hund betraute Person hat mit allen ihr zu Gebote stehenden Mitteln einzugreifen, wenn ihr Hund einen Menschen oder ein Tier bedroht oder angreift.
 
-1
+<sup>3</sup> Vorbehalten bleibt Art. 2 des Polizeigesetzes vom 29. April 2001 (PolG).
 
-Es ist verboten, Hunde auf Menschen oder Tiere zu hetzen oder absichtlich zu reizen. Dieses Verbot gilt sinngemäss nicht für Jagdzwecke, den ordentlichen Viehtrieb sowie Ausbildungszwecke im Hinblick auf eine anerkannte Schutzhundeprüfung.
-2
+###### Art. 9 Meldung von Bedrohungen, Angriffen und Bissverletzungen
 
-Die mit der Aufsicht über einen Hund betraute Person hat mit allen ihr zu Gebote
-stehenden Mitteln einzugreifen, wenn ihr Hund einen Menschen oder ein Tier bedroht
-oder angreift.
-3
+<sup>1</sup> Bedrohungen, Angriffe oder Bissverletzungen durch Hunde können der Kantonspolizei oder dem zuständigen Bezirksrat gemeldet werden.
 
-Vorbehalten bleibt Art. 2 des Polizeigesetzes.
+<sup>2</sup> Polizeifunktionäre und Versicherungsunternehmungen sowie Ärzte sind verpflichtet, die ihnen zur Kenntnis gebrachten bzw. von ihnen behandelten Bissverletzungen durch Hunde zu melden.
 
-* Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
+###### Art. 10 Massnahmen
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-3
+<sup>1</sup> Der Bezirk hat – allenfalls unter Beizug des Veterinäramtes oder verwaltungsexterner Experten – die notwendigen Massnahmen anzuordnen, wenn
 
-661
+- a) der Hundehalter seinen Pflichten nicht nachkommt;
+- b) ein schwerwiegender Verdacht einer Bedrohung besteht;
+- c) bei einem Hund Verhaltensauffälligkeiten wie Bösartigkeit, ausserordentliche Gefährlichkeit etc. festgestellt werden.
 
-Art. 9
-1
-
-Bedrohungen, Angriffe oder Bissverletzungen durch Hunde können der Kantonspolizei oder dem zuständigen Bezirksrat gemeldet werden.
-2
-
-Polizeifunktionäre und Versicherungsunternehmungen sowie Ärzte sind verpflichtet,
-die ihnen zur Kenntnis gebrachten bzw. von ihnen behandelten Bissverletzungen
-durch Hunde zu melden.
+<sup>2</sup> Er hat insbesondere:
 
-Meldung von
-Bedrohungen,
-Angriffen und
-Bissverletzungen
+- a) Weisungen über Erziehung, Pflege oder Unterbringung des Hundes zu erlassen;
+- b) Weisungen über Beaufsichtigung einschliesslich eines ständigen Leinen- oder Maulkorbzwangs zu erlassen;
+- c) einen Hund unter Beobachtung zu stellen;
+- d) einen Wesenstest des Hundes anzuordnen;
+- e) den Besuch eines Hundehalterkurses oder eines Erziehungskurses für Hunde anzuordnen;
+- f) in schwerwiegenden Fällen dem betreffenden Halter die Hundehaltung zu verbieten bzw. die entschädigungslose Beseitigung des Hundes anzuordnen;
+- g) andere geeignete Massnahmen zu ergreifen.
 
-Art. 10
-1
+<sup>3</sup> Im Hinblick auf Massnahmen im Sinne von Abs. 2 dieses Artikels kann der Bezirk den Hund vorläufig einziehen und diesen geeignet unterbringen.
 
-Der Bezirk hat - allenfalls unter Beizug des Veterinäramtes oder verwaltungsexterner Experten - die notwendigen Massnahmen anzuordnen, wenn
-a) der Hundehalter seinen Pflichten nicht nachkommt;
-b) ein schwerwiegender Verdacht einer Bedrohung besteht;
-c) bei einem Hund Verhaltensauffälligkeiten wie Bösartigkeit, ausserordentliche
-Gefährlichkeit etc. festgestellt werden.
+<sup>4</sup> Die Kosten für Massnahmen im Sinne von Abs. 2 und 3 dieses Artikels sind vom Hundehalter zu übernehmen.
 
-Massnahmen
+<sup>5</sup> Rechtskräftige Verfügungen ausserkantonaler Amtsstellen oder Behörden im Sinne von Abs. 2 dieses Artikels haben auch im Kanton Appenzell I.Rh. Gültigkeit. Hundehalter, die im Kanton Appenzell I.Rh. neu Wohnsitz begründen, haben derartige Verfügungen dem Bezirk zu melden.
 
-2
+###### Art. 11 Streunende oder herrenlose Hunde
 
-Er hat insbesondere:
-a) Weisungen über Erziehung, Pflege oder Unterbringung des Hundes zu erlassen;
-b) Weisungen über Beaufsichtigung einschliesslich eines ständigen Leinen- oder
-Maulkorbzwangs zu erlassen;
-c) einen Hund unter Beobachtung zu stellen;
-d) einen Wesenstest des Hundes anzuordnen;
-e) den Besuch eines Hundehalterkurses oder eines Erziehungskurses für Hunde
-anzuordnen;
-f) in schwerwiegenden Fällen dem betreffenden Halter die Hundehaltung zu verbieten bzw. die entschädigungslose Beseitigung des Hundes anzuordnen;
-g) andere geeignete Massnahmen zu ergreifen.
-3
+<sup>1</sup> Der Bezirk sorgt auf Kosten des Hundehalters für die Unterbringung, Fütterung und Pflege streunender Hunde.
 
-Im Hinblick auf Massnahmen im Sinne von Abs. 2 dieses Artikels kann der Bezirk
-den Hund vorläufig einziehen und diesen geeignet unterbringen.
-4
+<sup>2</sup> Kann der Hundehalter nicht binnen drei Tagen ausfindig gemacht werden, wird der Hund vom Bezirk einer geeigneten Person oder Institution zur Betreuung auf deren Kosten übergeben. Für den bisherigen Hundehalter besteht kein Anspruch auf Entschädigung. Vorbehalten bleibt Art. 722 Abs. 1<sup>bis</sup> ZGB.
 
-Die Kosten für Massnahmen im Sinne von Abs. 2 und 3 dieses Artikels sind vom
-Hundehalter zu übernehmen.
-5
+<sup>3</sup> Verlangt der Hundehalter die Herausgabe des Hundes vor Ablauf der Frist im Sinne von Art. 722 Abs. 1<sup>bis</sup> ZGB, hat er die aufgelaufenen Kosten für die Unterbringung und Fütterung des Hundes zu übernehmen bzw. jener Person oder Institution zurückzuerstatten, welcher der Hund im Sinne von Abs. 2 dieses Artikels übergeben worden ist.
 
-Rechtskräftige Verfügungen ausserkantonaler Amtsstellen oder Behörden im Sinne
-von Abs. 2 dieses Artikels haben auch im Kanton Appenzell I.Rh. Gültigkeit. Hundehalter, die im Kanton Appenzell I.Rh. neu Wohnsitz begründen, haben derartige Verfügungen dem Bezirk zu melden.
-Art. 11
-1
+<sup>4</sup> Streunende oder herrenlose Hunde können auch von der Kantonspolizei aufgegriffen werden, wobei sie diese jedoch jenem Bezirk zu übergeben hat, auf dessen Gebiet sie aufgegriffen worden sind. Mit dessen Zustimmung können solche Hunde direkt von der Kantonspolizei an geeignete Personen oder Institutionen im Sinne von Abs. 2 dieses Artikels weitergegeben werden.
 
-Der Bezirk sorgt auf Kosten des Hundehalters für die Unterbringung, Fütterung und
-Pflege streunender Hunde.
-2
+# III. Hundekontrolle
 
-Kann der Hundehalter nicht binnen drei Tagen ausfindig gemacht werden, wird der
-Hund vom Bezirk einer geeigneten Person oder Institution zur Betreuung auf deren
+###### Art. 12 Meldepflicht
 
-Streunende oder
-herrenlose Hunde
+<sup>1</sup> Wer einen mehr als drei Monate alten Hund hält, hat diesen anlässlich der nächsten Hundelösung dem Bezirk zu melden.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-4
+###### Art. 13 Tierärztliche Kontrolle
 
-661
+<sup>1</sup> Sofern es die seuchenpolizeiliche Lage erfordert, sind vom Kantonstierarzt tierärztliche Kontrollen der Hunde anzuordnen. Die diesbezüglichen Kosten sind von den Hundehaltern zu übernehmen.
 
-Kosten übergeben. Für den bisherigen Hundehalter besteht kein Anspruch auf Entschädigung. Vorbehalten bleibt Art. 722 Abs. 1bis ZGB.
-3
+###### Art. 14 Kennzeichnung und Registrierung
 
-Verlangt der Hundehalter die Herausgabe des Hundes vor Ablauf der Frist im Sinne
-von Art. 722 Abs. 1bis ZGB, hat er die aufgelaufenen Kosten für die Unterbringung
-und Fütterung des Hundes zu übernehmen bzw. jener Person oder Institution zurückzuerstatten, welcher der Hund im Sinne von Abs. 2 dieses Artikels übergeben
-worden ist.
-4
+<sup>1</sup> Alle Hunde sind unter Vorbehalt der einschlägigen Bundesgesetzgebung gemäss den Bestimmungen der kantonalen Hundeverordnung auf Kosten des Hundehalters zu kennzeichnen und registrieren zu lassen.
 
-Streunende oder herrenlose Hunde können auch von der Kantonspolizei aufgegriffen werden, wobei sie diese jedoch jenem Bezirk zu übergeben hat, auf dessen Gebiet sie aufgegriffen worden sind. Mit dessen Zustimmung können solche Hunde
-direkt von der Kantonspolizei an geeignete Personen oder Institutionen im Sinne von
-Abs. 2 dieses Artikels weitergegeben werden.
-III. Hundekontrolle
+# IV. Hundesteuer und Haftung
 
-Art. 12
-Meldepflicht
+###### Art. 15 Hundesteuer
 
-Wer einen mehr als drei Monate alten Hund hält, hat diesen anlässlich der nächsten
-Hundelösung dem Bezirk zu melden.
-Art. 13
+<sup>1</sup> Die Steuer beträgt für einen mehr als drei Monate alten Hund im Minimum Fr. 50.-- und im Maximum Fr. 500.-- pro Jahr.
 
-Tierärztliche
-Kontrolle
+<sup>2</sup> Der Steuerertrag verbleibt dem Bezirk. Er ist kostendeckend zu erheben und zweckgebunden zu verwenden.
 
-Sofern es die seuchenpolizeiliche Lage erfordert, sind vom Kantonstierarzt tierärztliche Kontrollen der Hunde anzuordnen. Die diesbezüglichen Kosten sind von den
-Hundehaltern zu übernehmen.
-Art. 14
+<sup>3</sup> Der Einzug der Steuer im Sinne dieses Artikels obliegt dem Bezirk.
 
-Kennzeichnung
-und Registrierung
+<sup>4</sup> Der Bezirk ist verpflichtet, für jeden Hund jährlich einen Beitrag in die Tierseuchenkasse abzuliefern.
 
-Alle Hunde sind unter Vorbehalt der einschlägigen Bundesgesetzgebung gemäss
-den Bestimmungen der kantonalen Hundeverordnung auf Kosten des Hundehalters
-zu kennzeichnen und registrieren zu lassen.
-IV. Hundesteuer und Haftung
+###### Art. 16 Steuerbefreiung
 
-Art. 15
-Hundesteuer
+<sup>1</sup> Der Grosse Rat kann auf dem Verordnungswege gewisse Hunde teilweise oder ganz von der Steuerpflicht befreien.
 
-1
+###### Art. 17 Haftung und Versicherungspflicht
 
-Die Steuer beträgt für einen mehr als drei Monate alten Hund im Minimum Fr. 50.—
-und im Maximum Fr. 500.— pro Jahr.
-2
+<sup>1</sup> Die Haftung für Schäden, die durch Hunde verursacht werden, richtet sich nach den Bestimmungen des Obligationenrechts.
 
-Der Steuerertrag verbleibt dem Bezirk. Er ist kostendeckend zu erheben und
-zweckgebunden zu verwenden.
-3
+<sup>2</sup> Die Hundehalter haben für ihre Hunde eine Haftpflichtversicherung abzuschliessen.
 
-Der Einzug der Steuer im Sinne dieses Artikels obliegt dem Bezirk.
+# V. Strafverfolgung
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-5
+###### Art. 18 \* Strafbestimmungen
 
-661
+<sup>1</sup> Widerhandlungen gegen die Vorschriften dieses Gesetzes sowie der dazugehörenden Ausführungsbestimmungen und gestützt darauf erlassene Verfügungen werden mit Busse bestraft. Das Strafverfahren richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung.
 
-4
+# VI. Ausführungs- und Schlussbestimmungen
 
-Der Bezirk ist verpflichtet, für jeden Hund jährlich einen Beitrag in die Tierseuchenkasse abzuliefern.
-Art. 16
-Der Grosse Rat kann auf dem Verordnungswege gewisse Hunde teilweise oder
-ganz von der Steuerpflicht befreien.
+###### Art. 19 Ausführungsbestimmungen
 
-Steuerbefreiung
+<sup>1</sup> Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
 
-Art. 17
-1
+###### Art. 20 Inkrafttreten und Aufhebung bisherigen Rechts
 
-Die Haftung für Schäden, die durch Hunde verursacht werden, richtet sich nach
-den Bestimmungen des Obligationenrechts.
-2
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde auf den 1. Januar 2006 in Kraft. Mit dem Inkrafttreten werden alle diesem Gesetz widersprechenden Bestimmungen aufgehoben.
 
-Die Hundehalter haben für ihre Hunde eine Haftpflichtversicherung abzuschliessen.
+cGS -
 
-Haftung und
-Versicherungspflicht
+# Änderungstabelle – Nach Beschluss
 
-V. Strafverfolgung
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 24.04.2005 | 01.01.2006 | Erlass | Erstfassung | - |
+| 26.04.2009 | 01.01.2011 | Art. 18 | geändert | - |
 
-Art. 18
-Widerhandlungen gegen die Vorschriften dieses Gesetzes sowie der dazugehörenden Ausführungsbestimmungen und gestützt darauf erlassene Verfügungen werden
-mit Busse bestraft. Das Strafverfahren richtet sich nach den Bestimmungen der kantonalen Strafprozessordnung.
+# Änderungstabelle – Nach Artikel
 
-Strafbestimmungen
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 24.04.2005 | 01.01.2006 | Erstfassung | - |
+| Art. 18 | 26.04.2009 | 01.01.2011 | geändert | - |
 
-VI. Ausführungs- und Schlussbestimmungen
-
-Art. 19
-Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
-
-Ausführungsbestimmungen
-
-Art. 20
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde auf den 1. Januar 2006
-in Kraft. Mit dem Inkrafttreten werden alle diesem Gesetz widersprechenden Bestimmungen aufgehoben.
-
-Inkrafttreten und
-Aufhebung bisherigen Rechts
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
