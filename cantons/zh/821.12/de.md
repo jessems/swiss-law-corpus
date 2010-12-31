@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.12"
 title: "Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/126029/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/126030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22555"
 format: "pdf"
 ---
@@ -18,19 +18,17 @@ für hauswirtschaftliche Arbeitnehmer
 (vom 29. Mai 1991)1
 Der Regierungsrat,
 auf Antrag der Direktion der Volkswirtschaft und gestützt auf Art. 359,
-359 a und 360 des Schweizerischen Obligationenrechts (OR)4,
+359 a und 360 des Schweizerischen Obligationenrechts (OR)2,
 beschliesst:
 I. Für die bestehenden und neu abzuschliessenden Arbeitsverträge für hauswirtschaftliche Arbeitnehmer gilt folgender
 
 Normalarbeitsvertrag
 A. Für vollbeschäftigte Arbeitnehmer
 Art. 1. 1 Die Bestimmungen dieses Normalarbeitsvertrages (nach- Geltungsbereich
-stehend NAV genannt) finden Anwendung auf alle im Kanton bestehenden Arbeitsverhältnisse zwischen Arbeitnehmern beiderlei
-Geschlechts (nachfolgend Arbeitnehmer genannt), die ausschliesslich
-oder überwiegend hauswirtschaftliche Arbeiten in einem privaten
-Haushalt oder einem Kollektivhaushalt (z. B. Heim, Pension, Anstalt,
-Krankenhaus), in einem Büro, einer Praxis oder Werkstatt verrichten,
-und ihren Arbeitgebern.
+stehend NAV genannt) finden Anwendung auf alle im Kanton bestehenden Arbeitsverhältnisse zwischen Arbeitnehmern beiderlei Geschlechts
+(nachfolgend Arbeitnehmer genannt), die ausschliesslich oder überwiegend hauswirtschaftliche Arbeiten in einem privaten Haushalt oder
+einem Kollektivhaushalt (z.B. Heim, Pension, Anstalt, Krankenhaus),
+in einem Büro, einer Praxis oder Werkstatt verrichten, und ihren Arbeitgebern.
 2 Amtlich anerkannte Haushaltlehrverhältnisse sowie Au-pair- und
 Volontärverhältnisse sind grundsätzlich eingeschlossen. Für Lehrverhältnisse gelten die nachstehenden Bestimmungen nur so weit, als
 der Lehrvertrag oder das Berufsbildungsrecht keine abweichenden
@@ -43,7 +41,7 @@ Kantone oder Gemeinden, einem besonderen NAV oder einem
 Gesamtarbeitsvertrag unterstellt sind.
 4 Für Arbeitsverhältnisse zwischen nicht vollbeschäftigten Arbeitnehmern und ihren Arbeitgebern gelten die Bestimmungen des Abschnittes B.
 
-1. 1. 07 - 55
+1. 1. 11 - 71
 
 1
 
@@ -119,8 +117,7 @@ anrechenbaren Stundenlohn zuzüglich 25% zu entschädigen, wobei
 der Monat zu vier Wochen berechnet wird. Der Arbeitgeber hat eine
 einwandfreie Kontrolle der Überstunden zu führen. Die Überstunden
 sind am Ende jeden Monats abzurechnen.
-5 Die Tagesarbeit der Jugendlichen muss, mit Einschluss der
-Pausen, innert eines Zeitraumes von zwölf Stunden liegen.
+5 Die Tagesarbeit der Jugendlichen muss, mit Einschluss der Pausen, innert eines Zeitraumes von zwölf Stunden liegen.
 6 Der Arbeitgeber darf Jugendliche während der Nacht und an
 Sonntagen nicht beschäftigen.
 
@@ -145,11 +142,9 @@ Gelegenheit zu geben, ihre religiösen Pflichten zu erfüllen.
 5 Für nicht eingenommene Mahlzeiten während der freien Tage hat
 der Arbeitnehmer Anspruch auf eine Verpflegungsentschädigung, die
 den Ansätzen der AHV entspricht.
-6 Nach erfolgter Kündigung hat der Arbeitgeber dem Arbeitnehmer Zeit für das Suchen einer anderen Stelle einzuräumen. Dem
-Arbeitnehmer ist zu diesem Zweck neben der ordentlichen Freizeit
-wenn nötig bis zu drei Stunden in der Woche an einem oder zwei
-Nachmittagen freizugeben.
-1. 1. 07 - 55
+6 Nach erfolgter Kündigung hat der Arbeitgeber dem Arbeitnehmer Zeit für das Suchen einer anderen Stelle einzuräumen. Dem Arbeitnehmer ist zu diesem Zweck neben der ordentlichen Freizeit wenn
+nötig bis zu drei Stunden in der Woche an einem oder zwei Nachmittagen freizugeben.
+1. 1. 11 - 71
 
 3
 
@@ -182,9 +177,8 @@ d. ab 11. Dienstjahr
 e. alle übrigen Arbeitnehmer
 4 Wochen
 2 Ist der Anspruch für eine fünfte Ferienwoche durch die Anzahl
-der Dienstjahre begründet (Abs. 1 lit. d), steht es dem Arbeitgeber
-frei, den Anspruch für die fünfte Ferienwoche durch die zusätzliche
-Auszahlung eines Viertels des monatlichen Bruttolohnes abzugelten.
+der Dienstjahre begründet (Abs. 1 lit. d), steht es dem Arbeitgeber frei,
+den Anspruch für die fünfte Ferienwoche durch die zusätzliche Auszahlung eines Viertels des monatlichen Bruttolohnes abzugelten.
 3 Der Arbeitnehmer hat während der Ferien Anspruch auf den
 Barlohn und eine Entschädigung für den ausfallenden Naturallohn
 nach den Ansätzen der AHV.
@@ -223,7 +217,7 @@ gelebt hat,
 3 Tage,
 sofern keine Familiengemeinschaft bestand,
 1 Tag
-2 Diese Bestimmungen gelten sinngemäss für eingetragene Partnerschaften.11
+2 Diese Bestimmungen gelten sinngemäss für eingetragene Partnerschaften.10
 Art. 10. 1 Der Lohn des Arbeitnehmers besteht in der Regel aus Lohn,
 einem Bruttolohn. Er soll dem Aufgabenbereich, dem Ausbildungs- Unterkunft,
 stand und den Fähigkeiten des Arbeitnehmers entsprechen und orts- Verpflegung
@@ -246,9 +240,9 @@ Abzüge auszurichten.
 weiteren Monat und nach fünfjähriger Dienstdauer für zwei weitere
 Monate, gerechnet vom Todestag an, zu entrichten, sofern der Arbeitnehmer den Ehegatten, den eingetragenen Partner oder minderjährige
 Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt,
-denen gegenüber er eine Unterstützungspflicht erfüllt hat.12
+denen gegenüber er eine Unterstützungspflicht erfüllt hat.11
 
-1. 1. 07 - 55
+1. 1. 11 - 71
 
 5
 
@@ -261,7 +255,7 @@ bei Verhinderung der
 Arbeitsleistung
 (Art. 324 a OR)
 
-Art. 11.9 1 Wird der Arbeitnehmer aus Gründen, die in seiner
+Art. 11.8 1 Wird der Arbeitnehmer aus Gründen, die in seiner
 Person liegen, wie Krankheit, Unfall, Schwangerschaft und Niederkunft, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes, ohne sein Verschulden an der Arbeitsleistung verhindert, so hat ihm der Arbeitgeber, sofern das Arbeitsverhältnis für eine
 unbestimmte Zeit oder für mehr als drei Monate eingegangen worden
 ist und die Lohnzahlungspflicht nicht besonders geregelt ist, innerhalb
@@ -282,8 +276,8 @@ Hälfte der Prämien der Krankenpflegeversicherung bezahlt hat.
 
 Krankentaggeldversicherung
 
-Art. 12.9 1 Der Arbeitgeber hat zu Gunsten des Arbeitnehmers
-eine Krankentaggeldversicherung im Sinne von Art. 67 ff. des Bundesgesetzes über die Krankenversicherung (KVG)6 abzuschliessen.
+Art. 12.8 1 Der Arbeitgeber hat zu Gunsten des Arbeitnehmers
+eine Krankentaggeldversicherung im Sinne von Art. 67 ff. des Bundesgesetzes über die Krankenversicherung (KVG)5 abzuschliessen.
 2 Zu versichern ist ein pro Arbeitsjahr einmal aufgeschobenes
 Krankentaggeld in der Höhe von 80% des bei Versicherungsbeginn
 vereinbarten Bar- und Naturallohnes ab dem 31. Krankheitstag. Das
@@ -302,21 +296,21 @@ Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer
 
 821.12
 
-Art. 12 a.8 1 Der Arbeitgeber stellt bei Abschluss des Arbeitsver- Krankenpflegetrages sicher, dass der Arbeitnehmer im Sinne von Art. 3 KVG für versicherung
+Art. 12 a.7 1 Der Arbeitgeber stellt bei Abschluss des Arbeitsver- Krankenpflegetrages sicher, dass der Arbeitnehmer im Sinne von Art. 3 KVG für versicherung
 Krankenpflege versichert ist.
 2 Unterlässt es der Arbeitnehmer, sich zu versichern, meldet dies
 der Arbeitgeber dessen Wohnsitzgemeinde.
-Art. 13. Der Arbeitgeber hat den Arbeitnehmer gemäss Bundes- Unfallgesetz über die Unfallversicherung (UVG)7 gegen Berufs- und Nicht- versicherung
+Art. 13. Der Arbeitgeber hat den Arbeitnehmer gemäss Bundes- Unfallgesetz über die Unfallversicherung (UVG)6 gegen Berufs- und Nicht- versicherung
 berufsunfälle sowie Berufskrankheiten zu versichern. Die Prämien für
 die Versicherung der Berufsunfälle und -krankheiten trägt der Arbeitgeber, jene für die Nichtberufsunfallversicherung der Arbeitnehmer.
 Abweichende Vereinbarungen zugunsten des Arbeitnehmers bleiben
 vorbehalten.
-Art. 13 a.8 Soweit der Arbeitgeber seinen Pflichten zur Versiche- Einhaltung der
+Art. 13 a.7 Soweit der Arbeitgeber seinen Pflichten zur Versiche- Einhaltung der
 rung des Arbeitnehmers gegen die wirtschaftlichen Folgen von Krank- Versicherungsheit, Mutterschaft und Unfall nicht nachkommt, haftet er selbst für die pflicht
 unversicherten Risiken.
 Art. 14. 1 Der Arbeitgeber hat den Arbeitnehmer gemäss Bun- Berufliche
 desgesetz über die berufliche Alters-, Hinterlassenen- und Invaliden- Vorsorge
-vorsorge (BVG)5 zu versichern, wenn der Arbeitnehmer für eine
+vorsorge (BVG)4 zu versichern, wenn der Arbeitnehmer für eine
 Dauer von mehr als drei Monaten beschäftigt wird und wenn sein
 Bruttolohn die Mindestlöhne des koordinierten Lohnes gemäss Art. 8
 Abs. 1 BVG erreicht. Der Beitrag des Arbeitgebers für die berufliche
@@ -340,7 +334,7 @@ Arbeitsfähigkeit. Vorbehalten bleibt Art. 339 c OR.
 3 Die sich aus Arbeitgeberbeiträgen ergebenden Leistungen einer
 Personalfürsorgeeinrichtung können auf die Abgangsentschädigung
 angerechnet werden.
-1. 1. 07 - 55
+1. 1. 11 - 71
 
 7
 
@@ -380,10 +374,9 @@ einem Monat auf ein Monatsende gekündigt werden.
 2 Der Arbeitnehmer verlässt die Stelle am letzten Tag der Kündigungsfrist; fällt dieser auf einen Sonntag oder Feiertag, so ist der
 Austritt auf den vorangehenden Werktag vorzuverlegen.
 3 Die fristlose Auflösung des Arbeitsverhältnisses nach Art. 337
-und 337 a OR bleibt vorbehalten. Die fristlose Entlassung eines
-minderjährigen oder bevormundeten Arbeitnehmers ist seinem gesetzlichen Vertreter vorgängig anzuzeigen.
-4 Der Kündigende muss die Kündigung schriftlich begründen,
-wenn die andere Partei dies verlangt.
+und 337 a OR bleibt vorbehalten. Die fristlose Entlassung eines minderjährigen oder bevormundeten Arbeitnehmers ist seinem gesetzlichen Vertreter vorgängig anzuzeigen.
+4 Der Kündigende muss die Kündigung schriftlich begründen, wenn
+die andere Partei dies verlangt.
 5 Die Kündigung darf nicht missbräuchlich sein nach Art. 336 OR.
 
 Gesetzliche
@@ -394,7 +387,7 @@ Art. 19. 1 Nach Ablauf der Probezeit darf der Arbeitgeber das
 Arbeitsverhältnis nicht kündigen:
 a.10 während die andere Partei schweizerischen obligatorischen Militär- oder Schutzdienst oder schweizerischen Zivildienst leistet,
 sowie, sofern die Dienstleistung mehr als 11 Tage dauert, während
-4 Wochen vorher und nachher;
+4 Wochen vorher und nachher,
 
 8
 
@@ -407,9 +400,9 @@ b.
 während der Arbeitnehmer ohne eigenes Verschulden durch
 Krankheit oder durch Unfall ganz oder teilweise an der Arbeitsleistung verhindert ist, und zwar im ersten Dienstjahr während
 30 Tagen, ab zweitem bis und mit fünftem Dienstjahr während
-90 Tagen und ab sechstem Dienstjahr während 180 Tagen;
+90 Tagen und ab sechstem Dienstjahr während 180 Tagen,
 c. während der Schwangerschaft und in den 16 Wochen nach der
-Niederkunft einer Arbeitnehmerin;
+Niederkunft einer Arbeitnehmerin,
 d. während der Arbeitnehmer mit Zustimmung des Arbeitgebers an
 einer von der zuständigen Bundesbehörde angeordneten Dienstleistung für eine Hilfsaktion im Ausland teilnimmt.
 2 Auch die weiteren gesetzlichen Kündigungsbeschränkungen für
@@ -425,11 +418,10 @@ tritt des mündlich oder schriftlich vereinbarten Arbeitsverhältnisses, (Art. 3
 so hat der Arbeitnehmer Anspruch auf einen Viertel des Bruttolohnes
 für einen Monat sowie allenfalls auf Ersatz für weiteren Schaden.
 3 Kann die Arbeit aus Gründen, die beim Arbeitgeber liegen, nicht
-geleistet werden, so bleibt der Arbeitgeber zur Entrichtung des Bruttolohnes verpflichtet, ohne dass der Arbeitnehmer zur Nachleistung
-verpflichtet ist.
+geleistet werden, so bleibt der Arbeitgeber zur Entrichtung des Bruttolohnes verpflichtet, ohne dass der Arbeitnehmer zur Nachleistung verpflichtet ist.
 4 Der Arbeitnehmer muss sich auf den Lohn anrechnen lassen, was
-er wegen Verhinderung an der Arbeitsleistung erspart oder durch anderweitige Arbeit erworben oder zu erwerben absichtlich unterlassen
-hat.
+er wegen Verhinderung an der Arbeitsleistung erspart oder durch
+anderweitige Arbeit erworben oder zu erwerben absichtlich unterlassen hat.
 Art. 21. 1 Tritt der Arbeitnehmer ohne wichtigen Grund die UngerechtferArbeitsstelle nicht an oder verlässt er sie fristlos, so hat der Arbeit- tigter Nichtoder
 geber Anspruch auf eine Entschädigung, die einem Viertel des Brutto- antritt
 Verlassen der
@@ -440,7 +432,7 @@ Ersatz für weiteren Schaden.
 erwachsen als der Entschädigung gemäss dem vorstehenden Absatz
 entspricht, so kann der Richter diese nach seinem Ermessen herabsetzen.
 
-1. 1. 07 - 55
+1. 1. 11 - 71
 
 9
 
@@ -486,12 +478,12 @@ Art. 25. Die Regelung in Art. 7 Abs. 1 gilt nur bei mindestens
 
 Krankentaggeldversicherung
 
-Art. 26.10 Der Arbeitgeber hat die Leistungen gemäss Art. 12
+Art. 26.9 Der Arbeitgeber hat die Leistungen gemäss Art. 12
 Abs. 2 zu versichern und übernimmt mindestens die Hälfte der Prämien der Krankentaggeldversicherung.
 
 Unfallversicherung
 
-Art. 27.9 Der Arbeitnehmer muss gemäss den Bestimmungen des
+Art. 27.8 Der Arbeitnehmer muss gemäss den Bestimmungen des
 UVG versichert sein. Arbeitnehmer, deren wöchentliche Arbeitszeit
 bei einem Arbeitgeber nicht mindestens 8 Stunden beträgt, sind nur
 für Berufsunfälle und -krankheiten zu versichern.
@@ -506,8 +498,8 @@ Art. 28. In Abweichung von der Regelung in Art. 8 kann bei Ferien
 Arbeitnehmern, die im Stundenlohn entschädigt werden, der auf die
 Ferienzeit entfallende Lohnanspruch zusammen mit dem Stundenlohn
 ausbezahlt werden, sofern dies schriftlich ausgewiesen und das Feriengeld separat aufgeführt wird. Der Zuschlag für das Feriengeld beträgt:
-bei 4 Wochen Ferien 8,33%;
-bei 5 Wochen Ferien 10,63%;
+bei 4 Wochen Ferien 8,33%,
+bei 5 Wochen Ferien 10,63%,
 bei 6 Wochen Ferien 13,04% des Stundenlohnes.
 Art. 29. Der erste Monat nach Dienstantritt gilt als Probezeit, Probezeit
 während welcher es jeder Partei freisteht, das Arbeitsverhältnis unter
@@ -517,15 +509,14 @@ Art. 30. 1 Ist das Arbeitsverhältnis auf eine bestimmte Zeit ein- Kündigung
 gegangen, so endigt es auf diesen Termin.
 2 Bei einem auf unbestimmte Zeit eingegangenen Arbeitsverhältnis kann dieses unter Einhaltung einer Kündigungsfrist von einem
 Monat auf ein Monatsende gekündigt werden.
-3 Der Kündigende muss die Kündigung schriftlich begründen,
-wenn die andere Partei dies verlangt.
+3 Der Kündigende muss die Kündigung schriftlich begründen, wenn
+die andere Partei dies verlangt.
 4 Die Kündigung darf nicht missbräuchlich sein nach Art. 336 OR.
 
 C. Rechtspflege
-Art. 31. Das Verfahren bei allen Streitigkeiten aus hauswirt- Streitigkeiten
-schaftlichen Arbeitsverhältnissen richtet sich nach den einschlägigen
-Bestimmungen des Gerichtsverfassungsgesetzes2 sowie der Zivilprozessordnung3. Der Gerichtsstand bestimmt sich wahlweise nach dem
-Arbeitsort oder nach dem Wohnsitz des Beklagten.
+Art. 31.12 Das Verfahren bei allen Streitigkeiten aus hauswirt- Streitigkeiten
+schaftlichen Arbeitsverhältnissen richtet sich nach den Bestimmungen
+der ZPO3.
 
 D. Schlussbestimmungen
 Art. 32. Der Arbeitgeber übergibt dem Arbeitnehmer ein Exemp- Aushändigung
@@ -534,22 +525,19 @@ lar dieses NAV.
 Art. 33. Die zwingenden und ergänzenden Vorschriften des Bun- Vorbehalt
 des Gesetzes
 des und des kantonalen Rechts bleiben vorbehalten.
+Art. 34. Die Vertreter der Arbeitgeber und Arbeitnehmer treffen Verhandlungen
+sich auf Wunsch einer Partei einmal pro Jahr zur Besprechung der Fra- der
+gen, welche die durch diesen Normalarbeitsvertrag geregelten Arbeits- Sozialpartner
+verhältnisse betreffen.
 
-1. 1. 07 - 55
+1. 1. 11 - 71
 
 11
 
 821.12
-Verhandlungen
-der
-Sozialpartner
 
 Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer
 
-Art. 34. Die Vertreter der Arbeitgeber und Arbeitnehmer treffen
-sich auf Wunsch einer Partei einmal pro Jahr zur Besprechung der
-Fragen, welche die durch diesen Normalarbeitsvertrag geregelten
-Arbeitsverhältnisse betreffen.
 II. Dieser Beschluss tritt auf den 1. Juli 1991 in Kraft. Er ersetzt
 den Beschluss vom 19. März 1986.
 III. Veröffentlichung im Amtsblatt und in der Gesetzessammlung.
@@ -557,22 +545,23 @@ III. Veröffentlichung im Amtsblatt und in der Gesetzessammlung.
 1
 
 OS 51, 687.
-LS 211.1.
-3 LS 271.
-4 SR 220.
-5 SR 831.40.
-6 SR 832.10.
-7 SR 832.20.
-8 Eingefügt durch RRB vom 29. Januar 2003 (OS 58, 14). In Kraft seit 1. März
+SR 220.
+3 SR 272.
+4 SR 831.40.
+5 SR 832.10.
+6 SR 832.20.
+7 Eingefügt durch RRB vom 29. Januar 2003 (OS 58, 14). In Kraft seit 1. März
 2003.
-9 Fassung gemäss RRB vom 29. Januar 2003 (OS 58, 14). In Kraft seit 1. März
+8 Fassung gemäss RRB vom 29. Januar 2003 (OS 58, 14). In Kraft seit 1. März
 2003.
-10 Fassung gemäss RRB vom 22. Oktober 2003 (OS 58, 237). In Kraft seit 1. Januar
+9 Fassung gemäss RRB vom 22. Oktober 2003 (OS 58, 237). In Kraft seit 1. Januar
 2004.
-11 Eingefügt durch RRB vom 29. November 2006 (OS 61, 493; ABl 2006, 1696).
+10 Eingefügt durch RRB vom 29. November 2006 (OS 61, 493; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
-12 Fassung gemäss RRB vom 29. November 2006 (OS 61, 493; ABl 2006, 1696).
+11 Fassung gemäss RRB vom 29. November 2006 (OS 61, 493; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
+12 Fassung gemäss RRB vom 3. November 2010 (OS 65, 819; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
 2
 
 12
@@ -582,6 +571,7 @@ Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer
 821.12
 
 Anhang
+
 Vereinbarung
 1. Zwischen ________________________________ als Arbeitgeber(in)
 _________________________________________________________
@@ -618,6 +608,6 @@ ___________________________
 Bezugsstellen des Normalarbeitsvertrages:
 Kantonale Drucksachen- und Materialzentrale KDMZ, 8090 Zürich
 Hauswirtschaft Zürich, Florastrasse 48, 8008 Zürich
-1. 1. 07 - 55
+1. 1. 11 - 71
 
 13
