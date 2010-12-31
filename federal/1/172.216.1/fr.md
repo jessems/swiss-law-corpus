@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Ordonnance du 14 juin 1999 sur l'organisation du Département fédéral de l'économie, de la formation et de la recherche (Org DEFR)"
 short: "Org DEFR"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20100801-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Département fédéral de l’économie
 172.216.1
 
 (Org DFE)
-du 14 juin 1999 (Etat le 1er août 2010)
+du 14 juin 1999 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 43, al. 2, et l’art. 55 de la loi fédérale du 21 mars 1997 sur l’organisation du
@@ -254,8 +254,20 @@ Office fédéral de la formation professionnelle et de la technologie
 
 1 L’Office fédéral de la formation professionnelle et de la technologie (OFFT) est le
 
-centre de compétence de la Confédération pour les questions liées à la formation
-professionnelle, aux hautes écoles spécialisées et à la politique en matière de technologie.
+centre de compétences de la Confédération:
+a.
+
+pour les questions de portée nationale ou internationale liées à la formation
+professionnelle, aux hautes écoles spécialisées et à la politique en matière
+d’innovation et de technologie;
+
+b.
+
+pour la coordination de la reconnaissance mutuelle des diplômes avec
+l’Union européenne (UE) et l’ Association européenne de libre-échange
+(AELE) et, dans son domaine de compétences, pour la reconnaissance des
+diplômes étrangers. 10
+
 2 En collaboration avec les cantons, le secteur économique et les organisations com-
 
 pétentes, il poursuit notamment les objectifs suivants:
@@ -266,23 +278,10 @@ pétentes, il poursuit notamment les objectifs suivants:
 
 8
 9
+10
 
 4
 
-a.
-
-dans le domaine de la formation professionnelle: assurer et renforcer la qualité et l’attrait de la formation professionnelle en fonction de l’évolution des
-besoins, sur le marché du travail, en professionnels qualifiés;
-
-b.
-
-dans le domaine des hautes écoles spécialisées: assurer et renforcer la qualité, l’attrait et l’adéquation aux besoins de la formation et de la recherche
-dans les hautes écoles spécialisées et intégrer ces dernières dans le réseau
-suisse des hautes écoles;
-
-c.
-
-dans le domaine de la technologie et de l’innovation: promouvoir les activités novatrices et les capacités d’innovation, notamment par une application
 Introduite par l’art. 15 de l’O du 8 déc. 2006 sur la coordination de la politique de la
 Confédération en faveur des petites et moyennes entreprises, en vigueur depuis le
 1er fév. 2007 (RO 2007 73).
@@ -296,27 +295,40 @@ Introduit par le ch. 5 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis l
 1er août 2010 (RO 2010 3175).
 Introduit par le ch. 5 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
+Nouvelle teneur selon le ch. 5 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 3175).
 
 Organisation du Département fédéral de l'économie
 
 172.216.1
 
-rapide des nouvelles connaissances au travers de produits et de procédés novateurs;
-3 La Commission pour la technologie et l’innovation (CTI) est, au sein de l’OFFT, le
+a.
 
-centre de compétence pour la promotion de l’innovation et pour le transfert des connaissances et des technologies. L’organisation et les tâches de la CTI sont réglées
-dans des actes législatifs particuliers10.
+dans le domaine de la formation professionnelle: assurer et renforcer la qualité et l’attrait de la formation professionnelle en fonction de l’évolution des
+besoins, sur le marché du travail, en professionnels qualifiés;
+
+b.
+
+dans le domaine des hautes écoles spécialisées: assurer et renforcer la qualité, l’attrait et l’adéquation aux besoins de la formation et de la recherche
+dans les hautes écoles spécialisées et intégrer ces dernières dans le réseau
+suisse des hautes écoles;
+
+c.11 dans le domaine de la technologie et de l’innovation: assurer et renforcer les
+activités novatrices et la capacité d’innovation ainsi que l’intégration de la
+Suisse dans l’espace international de recherche et d’innovation.
+3 … 12
 4 Le département peut confier à l’OFFT des tâches liées à l’Institut fédéral des
 
 hautes études en formation professionnelle (IFFP) qui relève de la compétence
-départementale.11
-5 S’agissant de la politique de la formation, de la recherche et de la technologie,
+départementale.13
+5 Dans le domaine de la politique de la formation, de la recherche et de la technolo-
 
-l’OFFT et le Secrétariat d’Etat12 du DFI assument, en commun, la responsabilité de
-la planification stratégique des prestations et des ressources. L’OFFT assume la
-responsabilité primaire de la politique fédérale dans le domaine de la formation
-professionnelle, des hautes écoles spécialisées et de la technologie, y compris les
-tâches, au niveau international, de la politique en matière de technologie.
+gie, l’OFFT et le Secrétariat d’Etat à la formation et à la recherche du DFI sont
+responsables conjointement de la planification stratégique des prestations et des
+ressources. L’OFFT a la responsabilité première du pilotage de la formation et de la
+politique fédérale de la formation professionnelle, des hautes écoles spécialisées, de
+la technologie et de l’innovation, y compris, pour ces deux derniers domaines, des
+tâches exercées au niveau international. 14
 Art. 7
 
 Office fédéral de l’agriculture
@@ -325,6 +337,11 @@ Office fédéral de l’agriculture
 
 dération pour les questions relevant du secteur agricole.
 2 Il poursuit notamment les objectifs suivants:
+
+11
+12
+13
+14
 
 a.
 
@@ -340,21 +357,14 @@ l’écoulement de denrées agricoles en Suisse et à l’étranger, des prestat
 écologiques de l’agriculture par une exploitation compatible avec l’environnement et un développement de l’agriculture acceptable du point de vue
 social.
 
-3 Les stations fédérales de recherches et d’essais et le Haras national suisse sont
-
-subordonnés à l’OFAG sous la dénomination générique Agroscope. Agroscope est le
-centre de compétences de la Confédération dans le domaine de la recherche agronomique. Il soutient les efforts de l’agriculture pour la production de denrées alimentaires de haute qualité et compétitives qui répondent aux exigences du développement durable. Son organisation et ses tâches sont régies par les art. 114 et 115 de la
-
-10
-11
-12
-
-O du 17 déc. 1982 sur l’octroi de subsides pour l’encouragement de la technologie et de
-l’innovation (RO 1983 464).
+Nouvelle teneur selon le ch. 5 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 3175).
+Abrogé par le ch. 5 de l'annexe 3 à l'O du 30 juin 2010, avec effet au 1er janv. 2011
+(RO 2010 3175).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 14 sept. 2005 sur l’IFFP, en vigueur
 depuis le 1er janv. 2007 (RO 2005 4607).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. 5 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 3175).
 
 5
 
@@ -362,16 +372,20 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Chancellerie fédérale et départements fédéraux
 
-loi du 29 avril 1998 sur l’agriculture13 et par l’ordonnance du 9 juin 2006 sur la
-recherche agronomique14.15
-4 ... 16
+3 Les stations fédérales de recherches et d’essais et le Haras national suisse sont
+
+subordonnés à l’OFAG sous la dénomination générique Agroscope. Agroscope est le
+centre de compétences de la Confédération dans le domaine de la recherche agronomique. Il soutient les efforts de l’agriculture pour la production de denrées alimentaires de haute qualité et compétitives qui répondent aux exigences du développement durable. Son organisation et ses tâches sont régies par les art. 114 et 115 de la
+loi du 29 avril 1998 sur l’agriculture15 et par l’ordonnance du 9 juin 2006 sur la
+recherche agronomique16.17
+4 … 18
 5 L’OFAG gère le secrétariat du comité national de l’Organisation des Nations Unies
 
 pour l’alimentation et l’agriculture (comité suisse de la FAO).
 6 Dans le domaine de la propriété intellectuelle, l’OFAG accomplit les tâches qui lui
 
 sont dévolues par la loi fédérale du 20 mars 1975 sur la protection des obtentions
-végétales17.
+végétales19.
 Art. 8
 
 Office vétérinaire fédéral
@@ -406,19 +420,12 @@ tant qu’institut de recherche. L’IVI est le centre de compétence de la Conf
 en matière de lutte contre les épizooties. Il se consacre notamment au diagnostic, à la
 surveillance et au contrôle des épizooties hautement contagieuses dans le but
 d’empêcher les dommages sanitaires et économiques; il procède également à l’enregistrement des vaccins à usage vétérinaire.
-4 Dans le domaine de la législation sur les denrées alimentaires, l’OVF accomplit les
 
-tâches liées à l’engraissement et à l’abattage du bétail ainsi qu’à la production de la
-viande, contrôle l’importation, le transit et l’exportation de la viande et des produits
-carnés et veille à l’assurance de la qualité du lait et des autres denrées alimentaires
-d’origine animale; pour le reste, le domaine des denrées alimentaires relève de
-l’Office fédéral de la santé publique du DFI.
-
-13
-14
 15
 16
 17
+18
+19
 
 6
 
@@ -434,6 +441,13 @@ Organisation du Département fédéral de l'économie
 
 172.216.1
 
+4 Dans le domaine de la législation sur les denrées alimentaires, l’OVF accomplit les
+
+tâches liées à l’engraissement et à l’abattage du bétail ainsi qu’à la production de la
+viande, contrôle l’importation, le transit et l’exportation de la viande et des produits
+carnés et veille à l’assurance de la qualité du lait et des autres denrées alimentaires
+d’origine animale; pour le reste, le domaine des denrées alimentaires relève de
+l’Office fédéral de la santé publique du DFI.
 5 L’Unité fédérale pour la filière alimentaire (UFAL) est rattachée administrative-
 
 ment à l’OVF. Elle est dirigée conjointement par les directeurs de l’OFAG, de
@@ -441,7 +455,7 @@ l’Office fédéral de la santé publique du DFI et de l’OVF. Elle soutient c
 dans la surveillance de l’exécution des législations phytosanitaire et relative aux
 aliments pour animaux, à la santé animale, à la protection des animaux et aux denrées alimentaires, ainsi que dans l’élaboration du plan de contrôle national. Par sa
 fonction de coordination, elle contribue à garantir la sécurité alimentaire à toutes les
-étapes de la chaîne de production alimentaire. 18
+étapes de la chaîne de production alimentaire. 20
 Art. 9
 
 Office fédéral pour l’approvisionnement économique du pays
@@ -471,7 +485,7 @@ sécurité de l’approvisionnement.
 
 3 L’organisation de l’approvisionnement économique du pays est réglée dans des
 
-actes législatifs particuliers19.
+actes législatifs particuliers21.
 Art. 10
 
 Office fédéral du logement
@@ -479,18 +493,9 @@ Office fédéral du logement
 1 L’Office fédéral du logement (OFL) est le centre de compétence de la Confédéra-
 
 tion en matière de politique du logement; il est compétent en ce qui concerne les
-mesures d’aide à la construction et à l’accession à la propriété de logements et il
-accomplit des tâches relevant du droit du bail à loyer.
-2 Il poursuit notamment les objectifs suivants:
 
-a.
-
-18
-19
-
-aider les groupes de personnes défavorisés à se procurer des logements,
-encourager la construction de logements en coopérative, assurer le maintien
-du domaine bâti et favoriser l’accession à la propriété de logements;
+20
+21
 
 Introduit par le ch. 5 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
@@ -502,6 +507,16 @@ O du 6 juillet 1983 d’organisation de l’approvisionnement du pays (RS 531.11
 172.216.1
 
 Chancellerie fédérale et départements fédéraux
+
+mesures d’aide à la construction et à l’accession à la propriété de logements et il
+accomplit des tâches relevant du droit du bail à loyer.
+2 Il poursuit notamment les objectifs suivants:
+
+a.
+
+aider les groupes de personnes défavorisés à se procurer des logements,
+encourager la construction de logements en coopérative, assurer le maintien
+du domaine bâti et favoriser l’accession à la propriété de logements;
 
 b.
 
@@ -521,7 +536,7 @@ obligatoire générale.
 3 L’OFL
 
 assume, en matière de droit du bail à loyer, les tâches prévues à
-l’art. 34septies de la constitution fédérale20; pour le reste, le droit du bail à loyer relève
+l’art. 34septies de la constitution fédérale22; pour le reste, le droit du bail à loyer relève
 du DFJP.
 
 Section 3
@@ -538,7 +553,7 @@ surveillance des prix qui ne résultent pas d’une concurrence efficace.
 et d’instaurer la transparence en matière de prix.
 3 L’organisation et les tâches de la Surveillance des prix sont réglées dans des actes
 
-législatifs particuliers21.
+législatifs particuliers23.
 Art. 12
 
 Bureau de la consommation
@@ -549,20 +564,11 @@ pour les questions qui concernent les consommateurs dans le cadre de la politiqu
 économique générale.
 2 L’organisation et les tâches du Bureau de la consommation sont réglées dans des
 
-actes législatifs particuliers22.
-Art. 13
+actes législatifs particuliers24.
 
-Bureau de l’intégration
-
-1 Le Bureau de l’intégration est le centre de compétence de la Confédération pour les
-
-questions concernant l’intégration européenne et, dans ce domaine, il est l’organe
-commun et permanent de coordination, au sens de l’art. 55 LOGA, du département
-et du DFAE.
-
-20
-21
 22
+23
+24
 
 8
 
@@ -574,8 +580,17 @@ LF du 5 oct. 1990 sur l’information des consommatrices et des consommateurs
 
 Organisation du Département fédéral de l'économie
 
+Art. 13
+
 172.216.1
 
+Bureau de l’intégration
+
+1 Le Bureau de l’intégration est le centre de compétence de la Confédération pour les
+
+questions concernant l’intégration européenne et, dans ce domaine, il est l’organe
+commun et permanent de coordination, au sens de l’art. 55 LOGA, du département
+et du DFAE.
 2 Il est directement subordonné au secrétaire d’Etat du DFAE et au secrétaire d’Etat
 
 du département et constitue le service chargé des affaires ayant trait à l’Union européenne au sein de la Direction politique du DFAE et du SECO.
@@ -604,7 +619,7 @@ e.
 assurer l’information sur la politique suisse en matière d’intégration, sur
 l’intégration européenne en général et sur le droit européen.
 
-Art. 1423
+Art. 1425
 
 Organe d’exécution du service civil
 
@@ -613,7 +628,7 @@ Organe d’exécution du service civil
 tences de la Confédération pour le service civil. Il pourvoit au traitement des
 demandes d’admission au service civil, à l’organisation efficace de l’affectation des
 personnes astreintes au service civil (personnes astreintes) et veille à ce que la
-l’utilité économique de ce service soit garantie. 24
+l’utilité économique de ce service soit garantie. 26
 2 L’organe d’exécution assume notamment les tâches suivantes:
 
 a.
@@ -632,8 +647,8 @@ il place les personnes astreintes.
 
 actes législatifs particuliers.
 
-23
-24
+25
+26
 
 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avril 2009
 (RO 2009 1071).
@@ -657,7 +672,7 @@ Commission de la concurrence
 1 La Commission de la concurrence (COMCO) et son secrétariat sont le centre de
 
 compétence de la Confédération pour les questions de concurrence et les questions
-relevant de la loi sur le marché intérieur25.
+relevant de la loi sur le marché intérieur27.
 2 La COMCO poursuit notamment les objectifs suivants:
 
 a.
@@ -669,12 +684,22 @@ b.
 
 favoriser l’accès sans discrimination au marché intérieur suisse.
 
-2bis ...26
+2bis …28
 3 L’organisation et les tâches de la COMCO sont réglées dans des actes législatifs
 
-particuliers27.
-Art. 15a28
-Art. 15b29
+particuliers29.
+Art. 15a30
+
+Commission pour la technologie et l’innovation
+
+1 La Commission pour la technologie et l’innovation (CTI) et son secrétariat sont le
+
+centre de compétences de la Confédération pour la promotion de l’innovation et le
+transfert de savoir et de technologie.
+2 Les tâches et l’organisation de la CTI sont régies par la loi du 7 octobre 1983 sur la
+
+recherche31.
+Art. 15b32
 
 Institut fédéral des hautes études en formation professionnelle
 
@@ -684,26 +709,16 @@ recherche dans les domaines de la formation professionnelle, de la pédagogie pr
 2 L’organisation
 
 et les tâches de l’institut sont réglées dans l’ordonnance du
-14 septembre 2005 sur l’Institut fédéral des hautes études en formation professionnelle30.
+14 septembre 2005 sur l’Institut fédéral des hautes études en formation professionnelle33.
 
-Art. 15c31
-
-Assurance suisse contre les risques à l’exportation
-
-L’organisation et les tâches de l’Assurance suisse contre les risques à l’exportation
-(ASRE) sont régies par la loi fédérale du 16 décembre 2005 sur l’Assurance suisse
-contre les risques à l’exportation32.
-
-25
-26
 27
-
 28
 29
+
 30
 31
-
 32
+33
 
 10
 
@@ -714,31 +729,36 @@ l'annexe 3 à l'O du 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3175).
 LF du 6 oct. 1995 sur le marché intérieur (RS 943.02).
 Loi du 6 oct. 1995 sur les cartels (RS 251).
 LF du 21 déc. 1948 sur l’aviation (RS 748.0).
-Pas encore en vigueur.
+Introduit par le ch. 5 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 3175).
+RS 420.1
 Anciennement art. 15a. Introduit par le ch. 1 de l’annexe à l’O du 14 sept. 2005 sur
 l’IFFP, en vigueur depuis le 1er janv. 2007 (RO 2005 4607).
 RS 412.106.1
-Anciennement art. 15b. Introduit par l’art. 30 ch. 1 de l’O du 25 oct. 2006 sur l’Assurance
-suisse contre les risques à l’exportation, en vigueur depuis le 1er janv. 2007
-(RO 2006 4403).
-RS 946.10
 
 Organisation du Département fédéral de l'économie
 
-Art. 15d33
+Art. 15c34
 
 172.216.1
+
+Assurance suisse contre les risques à l’exportation
+
+L’organisation et les tâches de l’Assurance suisse contre les risques à l’exportation
+(ASRE) sont régies par la loi fédérale du 16 décembre 2005 sur l’Assurance suisse
+contre les risques à l’exportation35.
+Art. 15d36
 
 Suisse Tourisme
 
 L’organisation et les tâches de Suisse Tourisme (ST) sont régies par la loi du
-21 décembre 1955 concernant Suisse Tourisme34.
-Art. 15e35
+21 décembre 1955 concernant Suisse Tourisme37.
+Art. 15e38
 
 Société suisse de crédit hôtelier
 
 L’organisation et les tâches de la Société suisse de crédit hôtelier (SCH) sont régies
-par la loi fédérale du 20 juin 2003 sur l’encouragement du secteur de l’hébergement36.
+par la loi fédérale du 20 juin 2003 sur l’encouragement du secteur de l’hébergement39.
 
 Chapitre 4
 
@@ -758,28 +778,34 @@ Abrogations et modifications du droit en vigueur
 a.
 
 l’arrêté du Conseil fédéral du 15 janvier 1946 sur l’organisation de l’Office
-fédéral de l’industrie, des arts et métiers et du travail37;
+fédéral de l’industrie, des arts et métiers et du travail40;
 
 b.
 
-l’ordonnance du 1er juillet 1992 concernant l’Institut de virologie et d’immunoprophylaxie38.
+l’ordonnance du 1er juillet 1992 concernant l’Institut de virologie et d’immunoprophylaxie41.
 
-2 à 4 ...39
+2 à 4 …42
 
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1999.
-
-33
 34
+
 35
 36
 37
 38
 39
+40
+41
+42
 
+Anciennement art. 15b. Introduit par l’art. 30 ch. 1 de l’O du 25 oct. 2006 sur l’Assurance
+suisse contre les risques à l’exportation, en vigueur depuis le 1er janv. 2007
+(RO 2006 4403).
+RS 946.10
 Introduit par le ch. 5 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er août
 2010 (RO 2010 3175).
 RS 935.21
