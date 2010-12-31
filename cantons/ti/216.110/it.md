@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "216.110"
 title: "Regolamento concernente la legge sul registro fondiario"
 lang: "it"
-version: "2006-10-13"
-source: "https://www.lexfind.ch/tolv/108709/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/108715/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20459"
 format: "pdf"
 ---
@@ -232,12 +232,14 @@ Espropriazione per causa di pubblica utilità
 Art. 29
 In caso di espropriazione l’espropriante provvede, a proprie spese, a richiedere tutte le iscrizioni
 nel registro fondiario presentando i documenti giustificativi prescritti dalla legge e il piano di mutazione.
-Esecutività delle sentenze di altri Tribunali Svizzeri e delle
+Esecutività delle sentenze di tribunali svizzeri e delle
+[5]
 decisioni di autorità estere
+[6]
 Art. 30
-Le iscrizioni a registro fondiario fondate su sentenze di tribunali di altri Cantoni o su decisioni
-emanate da autorità estere sono subordinate al giudizio di delibazione rispettivamente al riconoscimento
-dell’esecutività da parte del Tribunale di appello a norma del Codice di procedura civile (CPC).
+Le iscrizioni nel registro fondiario fondate su sentenze di tribunali di altri Cantoni o su decisioni
+emanate da autorità estere sono subordinate a quanto previsto dagli articoli 335 e seguenti del codice di
+procedura civile del 19 dicembre 2008 (CPC).
 Ipoteche legali di diritto pubblico (art. 836 CCS)
 1L’iscrizione delle ipoteche legali di diritto pubblico, in quanto prevista dalla legge, deve essere
 Art. 31
@@ -260,10 +262,9 @@ dell’attestazione di avvenuta iscrizione nel registro fondiario.
 Classificazione e conservazione (art. 11 LRF)
 1Tutti i documenti giustiﬁcativi (richieste di iscrizione e documenti annessi) vanno muniti del
 Art. 33
+
 numero d’ordine corrispondente a quello dell’iscrizione nel libro giornale.
-
 2Gli stessi devono essere conservati in ordine cronologico e rilegati in appositi volumi.
-
 Attestato di iscrizione
 Art. 34
 Eseguita l’iscrizione, l’uﬃciale del registro fondiario rilascia, a richiesta degli istanti, una copia dei
@@ -321,9 +322,10 @@ precedente, nonché le servitù da rappresentare sui piani catastali.
 sè stanti e permanenti di superficie e quelle riguardanti le proprietà per piani.
 CAPITOLO V
 Diritti di pegno immobiliare in caso di raggruppamento
-terreni o ricomposizione particellare
 
-Procedura (art. 6 LRF)
+terreni o ricomposizione particellare
+[7]
+Procedura
 Art. 42
 Il trasferimento dei diritti di pegno immobiliare, a norma dell’articolo 802 CCS, avviene secondo
 la procedura seguente:
@@ -357,11 +359,14 @@ conciliazione.
 2In caso di mancata conciliazione, i reclami sono trasmessi per decisione all’autorità di vigilanza sul registro
 fondiario.
 Procedura giudiziaria
-1Il giudizio dell’autorità di vigilanza può essere impugnato mediante azione giudiziaria davanti al
+[8] 1
 Art. 46
-Pretore, entro 30 giorni dall’intimazione.
-2La procedura è quella di camera di consiglio (articolo 361 CPC).
-3La sentenza contiene le opportune disposizioni per l’uﬃciale del registro fondiario e ha gli eﬀetti previsti
+La decisione dell’autorità di vigilanza è impugnabile davanti al pretore entro il termine di trenta
+giorni dall’intimazione.
+2
+È applicabile per analogia la procedura sommaria del CPC.
+3
+La sentenza contiene le opportune disposizioni per l’uﬃciale del registro fondiario e ha gli eﬀetti previsti
 dall’articolo 975 del CCS.
 TITOLO VI
 Rapporti giuridici durante l’esecuzione del
@@ -383,10 +388,10 @@ a) durata
 Art. 49
 Il primo periodo del raggruppamento terreni inizia con l’approvazione deﬁnitiva del progetto di
 massima e termina con il decreto di immissione in possesso provvisorio dei nuovi fondi.
+
 b) compiti dell’ufficiale dei registri
 Art. 50
 Durante questo periodo l’uﬃciale del registro fondiario deve trasmettere l’elenco mensile delle
-
 mutazioni, servitù, oneri fondiari, annotazioni e menzioni anche al geometra assuntore.
 Menzione nel registro fondiario
 1Approvato in via deﬁnitiva il progetto di massima del raggruppamento terreni, la Sezione
@@ -449,8 +454,8 @@ deﬁnitivo o prodeﬁnitivo, la Sezione boniﬁche fondiarie e catasto, prima d
 nuovo riparto dei fondi, trasmette all’ufficiale del registro fondiario i documenti di cui all’articolo 54.
 2Il piano geometrico del nuovo riparto dei fondi, riservato quanto previsto dall’art. 5 LRPT, deve essere
 aggiornato alla data di entrata in vigore del trasferimento dei diritti reali limitati.
-b) trasferimento dei diritti reali limitati
 
+b) trasferimento dei diritti reali limitati
 1L’ufficiale del registro fondiario esegue il trasferimento dei diritti reali limitati.
 Art. 59
 2Contestualmente è data notiﬁcazione agli interessati dell’avvenuto trasferimento dei diritti reali limitati,
@@ -462,7 +467,6 @@ Le decisioni possono essere impugnate, mediante azione da proporre davanti al Pr
 dall’intimazione.
 4Ultimata la procedura, impregiudicato l’esito delle contestazioni, l’adeguamento del registro fondiario entra
 in vigore contemporaneamente all’approvazione definitiva del nuovo riparto fondi.
-
 Esenzione tasse
 Art. 60
 Tutte le modiﬁcazioni del registro fondiario previste agli articoli precedenti sono esenti da tasse e
@@ -512,6 +516,7 @@ sistemazione sulle nuove particelle;
 b) nel registro fondiario deﬁnitivo o prodeﬁnitivo, previa sistemazione di tutte le iscrizioni ﬁguranti nei fogli
 modificati.
 2Le relative iscrizioni sono esenti da tasse.
+
 3Le spese del geometra sono a carico dei Comuni interessati.
 
 Fusione o separazione di Comuni (art. 7 LRF)
@@ -550,7 +555,7 @@ informazione fondiaria del Cantone Ticino) approvato dall’autorità federale c
 2Per la tenuta del registro automatizzato valgono le disposizioni di cui agli articoli 111 e seguenti del RRF.
 3
 Le quote relative a comproprietà di coniugi, di posti di parcheggio, di strade, di piazzali e simili non sono
-[5]
+[9]
 intavolate nel registro fondiario come fondi.
 Istruzioni particolari sulla tenuta
 Art. 73
@@ -568,7 +573,7 @@ I geometri revisori hanno diritto all’accesso diretto ai dati informatizzati d
 limiti previsti dall’articolo 111m cpv. 1 del RRF.
 2
 La Divisione della giustizia, sentito il preavviso tecnico del Centro sistemi informativi, autorizza l’accesso ai
-[6]
+[10]
 dati alle persone e alle autorità menzionate dal diritto federale.
 3
 L’autorità di vigilanza sul registro fondiario emana le disposizioni per l’accesso ai dati.
@@ -578,9 +583,9 @@ tramite del sistema informatico
 Art. 76
 sistema informatico cantonale del registro fondiario.
 2E’ competenza dell’autorità di vigilanza sul registro fondiario emanare speciali direttive sul contenuto e la
+
 forma delle richieste nonché sulle modalità di immissione.
 3L’iscrizione nel giornale della richiesta inoltrata per mezzo del sistema informatico cantonale (in linea) ha
-
 luogo soltanto al momento in cui è pervenuta all’Uﬃcio dei registri un’istanza scritta, datata e ﬁrmata dal
 richiedente contenente l’esatta riproduzione dei dati introdotti.
 4I dati introdotti nel sistema informatico cantonale del registro fondiario non ancora iscritti nel libro giornale
@@ -639,10 +644,10 @@ creditore, del debitore e dell’importo.
 dalla pubblicazione della grida, lo stato attuale delle ipoteche presentando la prova dell’esistenza del
 rapporto di debito e un’istanza di subingresso di creditore.
 b) cancellazioni a istanza di parte
+
 Art. 86
 Le ipoteche divenute senza oggetto per l’estinzione dei crediti o dei diritti garantiti devono essere
 cancellate su istanza degli interessati da presentare al competente ufficio dei registri.
-
 c) comunicazioni all’ufficio del
 registro fondiario federale
 Art. 87
@@ -652,9 +657,9 @@ d) mancata notificazione
 Art. 88
 Nel caso in cui non sia pervenuta nessuna notiﬁcazione, le rispettive iscrizioni non sono trascritte
 nel nuovo registro.
-[7]
+[11]
 Formulario dei diritti reali trascritti d’ufficio
-[8]
+[12]
 Art. 89
 L’Uﬃcio del registro fondiario federale provvede alla compilazione di un formulario “dei diritti
 reali” in cui sono riportati d’ufficio i seguenti dati:
@@ -681,7 +686,7 @@ limitati trascritti d’ufficio
 1
 Art. 91
 L’Uﬃcio del registro fondiario federale pubblica sul Foglio uﬃciale un bando, della durata
-[9]
+[13]
 minima di un mese, per la verifica dei diritti reali limitati trascritti d’ufficio.
 2La pubblicazione deve essere ripetuta 15 giorni prima della scadenza del bando medesimo.
 3Un estratto del Foglio uﬃciale viene inviato, a cura dell’Uﬃcio del registro fondiario federale, al Municipio
@@ -694,7 +699,7 @@ Gli interessati sono diﬃdati a voler notiﬁcare davanti all’Uﬃcio del reg
 entro il termine del bando, i diritti reali limitati - attivi e passivi - preesistenti all’entrata in vigore del CCS
 (1.1.1912) e produrre i relativi documenti giustificativi.
 Verifica dei diritti reali limitati trascritti d’ufficio
-[10]
+[14]
 1
 Art. 93
 I formulari dei diritti reali sono trasmessi per conoscenza ai proprietari e ai titolari di diritti
@@ -702,17 +707,17 @@ reali limitati.
 2
 Nel periodo del bando gli interessati possono esaminare, presso l’Uﬃcio del registro fondiario federale, i
 documenti di impianto esposti.
-[11]
+[15]
 Dati non contestati
-[12]
+[16]
 Art. 94
 In assenza di specifiche contestazioni le risultanze del bando si hanno per accettate.
 Convocazione dei proprietari e dei titolari
 di diritti reali limitati
 Art. 95
 Per casi particolari, l’Uﬃcio del registro fondiario federale può convocare i proprietari e i titolari di
-diritti reali limitati.
 
+diritti reali limitati.
 Comunicazione ai terzi interessati
 Art. 96
 Dei diritti notificati durante il bando è data comunicazione ai terzi interessati.
@@ -740,7 +745,7 @@ I diritti che, a norma del CCS, non possono più essere costituiti vengono ricon
 nuovo in quanto anteriori al 1° gennaio 1912. Essi potranno solo essere menzionati. L’Uﬃcio del registro
 fondiario federale cercherà in via conciliativa di modificare tali diritti secondo le forme del CCS.
 Contestazioni
-[13] 1
+[17] 1
 Art. 101
 Le contestazioni circa l’esattezza del contenuto dei formulari dei diritti reali limitati devono
 essere, di regola, formulate presso l’Uﬃcio del registro fondiario federale preposto o comunque presentate
@@ -751,7 +756,7 @@ fondiario federale, entro 15 giorni dall’intimazione.
 3
 Le contestazioni devono essere motivate.
 Procedura di conciliazione
-[14]
+[18]
 1
 Art. 102
 L’Uﬃcio del registro fondiario federale esamina le contestazioni e può eventualmente
@@ -768,18 +773,21 @@ Le decisioni dell’autorità di vigilanza sul registro fondiario, brevemente mo
 alle parti interessate prima dell’entrata in vigore del registro fondiario, con l’indicazione dei termini di
 impugnazione.
 Procedure giudiziarie
-1Il giudizio dell’autorità di vigilanza sul registro fondiario può essere impugnato mediante azione
+[19] 1
 Art. 105
-giudiziaria davanti al Pretore, entro 30 giorni dall’intimazione.
-2La procedura è quella di camera di consiglio (articolo 361 CPC).
-3La sentenza deve contenere le opportune disposizioni per l’uﬃciale del registro fondiario e ha gli eﬀetti
+La decisione dell’autorità di vigilanza è impugnabile davanti al pretore entro il termine di
+trenta giorni dall’intimazione.
+2
+È applicabile per analogia la procedura sommaria del CPC.
+3
+La sentenza deve contenere le opportune disposizioni per l’uﬃciale del registro fondiario e ha gli eﬀetti
 previsti dall’articolo 975 del CCS.
 Menzione nel registro fondiario (art. 38 LRF)
 Art. 106
 Nel caso di contestazione, la menzione prevista all’articolo 38 della Legge sul registro fondiario
+
 è inscritta nei fogli indicativi del libro mastro a cura dell’Uﬃcio del registro fondiario federale sulla base di
 una dichiarazione rilasciata dall’autorità giudiziaria che conferma l’esistenza del reclamo.
-
 Entrata in vigore
 Art. 107 Compiute le operazioni previste dal titolo decimo del presente regolamento, l’autorità di vigilanza
 sul registro fondiario, impregiudicato l’esito dei reclami di cui all’articolo 105, ﬁssa la data dell’entrata in
@@ -838,9 +846,9 @@ e di raggruppamento terreni
 1In sede di raggruppamento terreni e di misurazione catastale si deve procedere
 Art. 112
 all’accertamento e all’adeguamento della proprietà per piani originaria (ediﬁci con locali e piani di proprietari
+
 diversi) come pure all’accertamento e al rilievo dei diritti di sporgenza preesistenti.
 2Le risultanze dell’accertamento e dell’adeguamento di cui al cpv. 1 sono pubblicate, in sede di
-
 misurazione, in base alla procedura prevista per gli schizzi di terminazione, rispettivamente per gli atti di
 misurazione.
 3Le risultanze dell’accertamento e dell’adeguamento di cui al cpv. 1 sono pubblicate, in sede di
@@ -869,10 +877,12 @@ delle iscrizioni.
 5Le spese della procedura amministrativa sono a carico dello Stato. Quelle relative all’allestimento dei piani
 di ripartizione sono a carico del richiedente.
 b) ricorso
-Art. 115 1La decisione dell’autorità di vigilanza sul registro fondiario può essere impugnata nel termine di
-30 giorni davanti al Pretore, che giudica secondo le norme di procedura di camera di consiglio (articolo 360
-e relativi CPC).
-2E’ esclusa la competenza del Giudice di pace.
+[20] 1
+Art. 115
+La decisione dell’autorità di vigilanza è impugnabile davanti al pretore entro il termine di
+trenta giorni dall’intimazione.
+2
+È applicabile per analogia la procedura sommaria del CPC.
 Epurazione del registro fondiario definitivo
 o prodefinitivo (art. 7 LRF)
 Art. 116 Per l’adeguamento della proprietà per piani originaria, l’autorità di vigilanza sul registro fondiario
@@ -899,8 +909,8 @@ Art. 119
 fondo principale e per ogni foglio speciale di proprietà per piani nel quale sono riportati i diritti reali iscritti a
 registro fondiario.
 2I creditori ipotecari e i titolari di diritti personali devono ritornare il formulario, debitamente sottoscritto, in
-segno di accettazione o con eventuali osservazioni, entro un mese dall’invio.
 
+segno di accettazione o con eventuali osservazioni, entro un mese dall’invio.
 Contestazioni
 Art. 120
 L’interessato che intende contestare la nuova iscrizione deve interporre ricorso all’Uﬃcio del
@@ -921,9 +931,11 @@ Art. 123
 Le decisioni dell’autorità di vigilanza sul registro fondiario, brevemente motivate, sono intimate
 alle parti interessate, con l’indicazione dei termini di impugnazione.
 Procedure giudiziarie
-Art. 124 1Il giudizio dell’Autorità di vigilanza sul registro fondiario può essere impugnato mediante azione
-giudiziaria davanti al Pretore, entro 30 giorni dall’intimazione.
-2La procedura è quella di camera di consiglio (articolo 361 CPC).
+[21] 1
+Art. 124
+La decisione dell’autorità di vigilanza è impugnabile davanti al pretore entro il termine di
+trenta giorni dall’intimazione.
+2È applicabile per analogia la procedura sommaria del CPC.
 3La sentenza deve contenere le opportune disposizioni per l’uﬃciale del registro fondiario e ha gli eﬀetti
 previsti dall’articolo 975 del CCS.
 4Nei fogli indicativi del libro mastro viene menzionata l’esistenza del reclamo analogamente a quanto
@@ -959,21 +971,24 @@ Disposizioni finali abrogative
 Art. 130 I. Sono abrogati:
 A. il regolamento della legge sul registro fondiario 2.2.1933 del 9.7.1935.
 B. Il decreto esecutivo concernente la costituzione ed emissione di cartelle ipotecarie di rendita fondiaria
-in sede di registro fondiario provvisorio, del 31.8.1912.
-C. Gli articoli 116, 117, 118, 119, 120 e 121 del regolamento sulla misurazione catastale in esecuzione
 
+C.
+
+in sede di registro fondiario provvisorio, del 31.8.1912.
+Gli articoli 116, 117, 118, 119, 120 e 121 del regolamento sulla misurazione catastale in esecuzione
 della legge 2 febbraio 1933 sul registro fondiario del 9 luglio 1935.
+
 II.
 Il regolamento sulla misurazione catastale in esecuzione della legge 2 febbraio 1933 sul registro fondiario
 del 9 luglio 1935, è modificato come segue:
 TITOLO
 Regolamento della legge sulle misurazioni catastali, del 9 luglio 1935.
 Entrata in vigore
-[15]
+[22]
 Art. 131
 Il presente regolamento, ottenuta la necessaria approvazione dell’autorità federale, viene
 pubblicato sul Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino ed entra
-[16]
+[23]
 immediatamente in vigore.
 
 Pubblicato nel BU 1998, 165.
@@ -994,11 +1009,22 @@ Pubblicato nel BU 1998, 165.
 [14]
 [15]
 [16]
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
+[23]
 
 Cpv. modificato dal R 20.12.2005; in vigore dal 1.1.2006 - BU 2005, 453.
 Nota marginale modificata dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 428.
 Art. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 428.
 Cpv. modificato dal R 25.8.1999; in vigore dal 27.8.1999 - BU 1999, 214.
+Nota marginale modificata dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 561.
+Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 561.
+Nota marginale modificata dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 561.
+Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 561.
 Cpv. introdotto dal R 25.8.1999; in vigore dal 27.8.1999 - BU 1999, 214.
 Cpv. modificato dal R 5.7.2005; in vigore dal 8.7.2005 - BU 2005, 216.
 Nota marginale modificata dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
@@ -1009,5 +1035,8 @@ Nota marginale modificata dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311
 Art. modificato dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
 Art. modificato dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
 Art. modificato dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
+Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 561.
+Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 561.
+Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 561.
 Approvazione federale: 2 giugno 1998 - BU 1998, 181.
 Entrata in vigore: 5 giugno 1998 - BU 1998, 181.
