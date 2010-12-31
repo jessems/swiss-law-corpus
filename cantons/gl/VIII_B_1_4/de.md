@@ -3,96 +3,119 @@ jurisdiction: "GL"
 number: "VIII B/1/4"
 title: "Verordnung zum kantonalen Umweltschutzgesetz"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/32933/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/32936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6739"
 format: "pdf"
 ---
 
-Kanton Glarus
-1999
-
 VIII B/1/4
-
 Verordnung zum kantonalen Umweltschutzgesetz
-(Vom 26. Juni 1991)
-(Genehmigt vom Eidgenössischen Departement des Innern am 16. September 1991)
+Vom 26. Juni 1991 (Stand 1. Januar 2011)
 
 Der Landrat,
 gestützt auf Artikel 2 Absatz 2 des Einführungsgesetzes vom 7. Mai 1989
 zum Bundesgesetz über den Umweltschutz (kantonales Umweltschutzgesetz)1),
 verordnet:
 
-I. Allgemeine Bestimmungen
-Art. 1**
-......
+1. Allgemeine Bestimmungen
+Art. 1 *
+
+……
+
 Art. 2 *
+
 Umweltschutz im öffentlichen Dienst
+
+1
+
 Bei der Vergabe von Aufträgen durch die öffentliche Hand ist die Umweltverträglichkeit der angebotenen Verfahren, Ausrüstungen und Materialien
 als wichtiges Kriterium des Zuschlages zu berücksichtigen. Die kantonale
 Umweltschutzfachstelle orientiert regelmässig über den Stand der Technik
 von umweltschonenden Verfahren und Produkten.
 Art. 3 *
+
 Ausbildung von Behördenmitgliedern und Angestellten
+
+1
+
 Die kantonale Umweltschutzfachstelle informiert die Departemente und die
 Gemeinden über Möglichkeiten zur Ausbildung der Behördenmitglieder und
 Angestellten im Umweltschutzbereich.
 
-II. Schutz vor Luftverunreinigungen
+2. Schutz vor Luftverunreinigungen
 Art. 4
-Zuständigkeiten von Kanton und Gemeinden bei der Kontrolle von Anlagen
-1
-Die Gemeinden sind zuständig für die Kontrolle von Öl- und Gasfeuerungen unter 350 kW Feuerungswärmeleistung und Feststofffeuerungen unter
-70 kW Feuerungswärmeleistung.
-2 Der Kanton ist zuständig für die Kontrolle aller übrigen Anlagen, die der
-Luftreinhalteverordnung unterstellt sind.
 
+Zuständigkeiten von Kanton und Gemeinden bei der Kontrolle
+von Anlagen
+
+1
+
+Die Gemeinden sind zuständig für die Kontrolle von Öl- und Gasfeuerun gen unter 350 kW Feuerungswärmeleistung und Feststofffeuerungen unter
+70 kW Feuerungswärmeleistung.
+2
+Der Kanton ist zuständig für die Kontrolle aller übrigen Anlagen, die der
+Luftreinhalteverordnung unterstellt sind.
+Art. 5 *
+
+Aufgabenerfüllung durch die Gemeinden
+
+1
+
+Für die Kontrollen im Zuständigkeitsbereich der Gemeinden (Art. 4 Abs. 1)
+setzt der Gemeinderat einen Feuerungskontrolleur ein und ordnet bei ungenügenden Kontrollresultaten die notwendigen Massnahmen an.
 1)
 
 GS VIII B/1/3
-** Aufgehoben LR 15. Februar 2006 per LG 2006
 
-7. 5. 2006 – 30/31
+SBE V/1 34
 
 1
 
 VIII B/1/4
+2
 
-Umweltschutz – V
+Die Betreiber übernehmen die Kosten für die Routinekontrollen.
+Die Gemeinden können die im Rahmen eines Serviceabonnements durchgeführte Feuerungskontrolle anerkennen, wenn
+a.
+zwischen der Gemeinde und der Fachfirma ein Vertrag abgeschlossen
+wird;
+b.
+der administrative und Kontrollaufwand der Gemeinde von der Fachfirma entschädigt wird;
+c.
+der Feuerungskontrolleur innerhalb einer Kontrollperiode bei mindestens 10 Prozent der von Fachfirmen geprüften Feuerungen Stichprobenmessungen durchführt. Bei ungenügendem Ergebnis der Stichprobenmessung verrechnet die Gemeinde der Fachfirma die anfallenden
+Kosten.
+d.
+die Fachfirmen über entsprechend ausgebildetes Personal und Messgeräte verfügen und eine zuverlässige Kontrolle garantieren.
+4
+Der von der Gemeinde eingesetzte Feuerungskontrolleur beurteilt auch die
+im Rahmen von Serviceabonnements durchgeführten Kontrollen auf Vollständigkeit und Einhaltung der Grenzwerte.
+3
 
-Art. 5 *
-Aufgabenerfüllung durch die Gemeinden
+Art. 6 *
 1
 
-Für die Kontrollen im Zuständigkeitsbereich der Gemeinden (Art. 4 Abs. 1)
-setzt der Gemeinderat einen Feuerungskontrolleur ein und ordnet bei
-ungenügenden Kontrollresultaten die notwendigen Massnahmen an.
-2
-Die Betreiber übernehmen die Kosten für die Routinekontrollen.
-3
-Die Gemeinden können die im Rahmen eines Serviceabonnements durchgeführte Feuerungskontrolle anerkennen, wenn
-a. zwischen der Gemeinde und der Fachfirma ein Vertrag abgeschlossen
-wird;
-b. der administrative und Kontrollaufwand der Gemeinde von der Fachfirma
-entschädigt wird;
-c. der Feuerungskontrolleur innerhalb einer Kontrollperiode bei mindestens
-10 Prozent der von Fachfirmen geprüften Feuerungen Stichprobenmessungen durchführt. Bei ungenügendem Ergebnis der Stichprobenmessung verrechnet die Gemeinde der Fachfirma die anfallenden Kosten.
-d. die Fachfirmen über entsprechend ausgebildetes Personal und Messgeräte verfügen und eine zuverlässige Kontrolle garantieren.
-4 Der von der Gemeinde eingesetzte Feuerungskontrolleur beurteilt auch die
-im Rahmen von Serviceabonnements durchgeführten Kontrollen auf Vollständigkeit und Einhaltung der Grenzwerte.
-Art. 6 *
 Aufgabenerfüllung durch den Kanton
-1 Der zuständigen kantonalen Verwaltungsbehörde obliegen:
-a. die Zulassung von Kontrolleuren mit eidgenössischer Berufsprüfung für
-alle der Luftreinhalteverordnung unterstellten Anlagen;
-b. die Anleitung und Überwachung der durch die Gemeinden und Fachfirmen beauftragten Feuerungskontrolleure und die Koordination ihrer
+
+Der zuständigen kantonalen Verwaltungsbehörde obliegen:
+a.
+die Zulassung von Kontrolleuren mit eidgenössischer Berufsprüfung
+für alle der Luftreinhalteverordnung unterstellten Anlagen;
+b.
+die Anleitung und Überwachung der durch die Gemeinden und Fachfirmen beauftragten Feuerungskontrolleure und die Koordination ihrer
 Tätigkeiten;
-c. die Ausarbeitung eines Pflichtenheftes für die Feuerungskontrolle;
-d. die Ausarbeitung von Durchführungsbestimmungen für die Feuerungskontrolle, im Besonderen von Bedingungen für die Verträge zwischen
+c.
+die Ausarbeitung eines Pflichtenheftes für die Feuerungskontrolle;
+d.
+die Ausarbeitung von Durchführungsbestimmungen für die Feuerungskontrolle, im Besonderen von Bedingungen für die Verträge zwischen
 Gemeinden und Fachfirmen in Form eines verbindlichen Mustervertrages;
-e. die Kontrolle der dem Kanton übertragenen Anlagen; die kantonale Verwaltungsbehörde kann diese Kontrollen auch Privaten übertragen;
-f. die Anordnung der notwendigen Massnahmen bei Sanierungen im Zuständigkeitsbereich des Kantons;
-g. der Entscheid über die Gewährung von Erleichterungen bei Sanierungen.
+e.
+die Kontrolle der dem Kanton übertragenen Anlagen; die kantonale
+Verwaltungsbehörde kann diese Kontrollen auch Privaten übertragen;
+f.
+die Anordnung der notwendigen Massnahmen bei Sanierungen im Zuständigkeitsbereich des Kantons;
+g.
+der Entscheid über die Gewährung von Erleichterungen bei Sanierungen.
 2
 Die kantonale Fachstelle für Brandschutz und Feuerwehr kontrolliert im
 Rahmen der brandschutztechnischen Beurteilung von Feuerungsanlagen,
@@ -101,106 +124,122 @@ werden.
 
 2
 
-Umweltschutz – V
-
 VIII B/1/4
+3. Schutz vor Lärm
+Art. 7
 
-III. Schutz vor Lärm
-Art. 7 *
 Aufgaben der Gemeinden
+
 1
 
 Der Gemeinderat vollzieht unter Vorbehalt von Artikel 8 die bundesrechtlichen Vorschriften über:
-a. die Durchführung von Schallschutzmassnahmen an bestehenden Gebäuden, soweit dies im Zusammenhang mit der Errichtung, der wesentlichen
-Änderung sowie der Sanierung öffentlicher oder konzessionierter ortsfester Anlagen erforderlich ist (Art. 10, 15 und 18 Lärmschutzverordnung,
-LSV);
-b. die Schall- und Laserverordnung.
+a.
+die Durchführung von Schallschutzmassnahmen an bestehenden Gebäuden, soweit dies im Zusammenhang mit der Errichtung, der wesentlichen Änderung sowie der Sanierung öffentlicher oder konzessionierter ortsfester Anlagen erforderlich ist (Art. 10, 15 und 18 Lärmschutzverordnung, LSV);
+b. * die Schall- und Laserverordnung.
 2
 Der Gemeinderat erbringt zuhanden der zuständigen kantonalen Verwaltungsbehörde bei Neueinzonungen von Bauzonen den Nachweis, dass die
 Grenzwerte der Lärmschutzverordnung (Art. 29 LSV) eingehalten werden
-können.
+können. *
 3
 Der Gemeinderat ist verantwortlich für die Erstellung und Durchführung
-von Lärmsanierungsprogrammen entlang von Gemeinde- und Gemeindeverbindungsstrassen.
+von Lärmsanierungsprogrammen entlang von Gemeinde- und Gemeindeverbindungsstrassen. *
 Art. 8 *
-Aufgaben des Kantons
-1 Für die Lärmsanierung von Strassen beschliesst der Regierungsrat die
-Mehrjahrespläne zuhanden des Bundes.
-2 Der zuständigen kantonalen Verwaltungsbehörde obliegen ausser den im
-Gesetz genannten Aufgaben:
-a. das Führen von Verzeichnissen über die Lärmbelastung bei bestehenden
-lärmigen Anlagen, soweit nicht der Bund hierfür zuständig ist, insbesondere die Ausarbeitung von Lärmkatastern entlang von Strassen;
-b. der Vollzug der Lärmschutzverordnung bei Eisenbahnen und Flugfeldern,
-soweit nicht der Bund oder eine andere Behörde dafür zuständig ist;
-c. die lärmtechnische Kontrolle von typengeprüften beweglichen Geräten
-und Maschinen;
-d. die Gewährung von Erleichterungen, wenn die Forderungen des Mindestschallschutzes nicht eingehalten werden können (Art. 32 Abs. 3 LSV);
-e. die Prüfung der von den zuständigen Strassenbaubehörden (Art. 83 Strassengesetz) ausgearbeiteten Lärmsanierungsprogramme bei Strassen;
-f. bis zur Zuordnung der Empfindlichkeitsstufen durch die Gemeinden im
-Rahmen der Nutzungsplanung ordnet sie im Einzelfall die Empfindlichkeitsstufen zu (Art. 44 Abs. 3 LSV).
-3
-Eine mit dem Strassenbau befasste kantonale Verwaltungsbehörde sorgt
-für:
-a. die Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen
-bei National- und Kantonsstrassen;
 
-7. 5. 2006 – 30/31
+Aufgaben des Kantons
+
+1
+
+Für die Lärmsanierung von Strassen beschliesst der Regierungsrat die
+Mehrjahrespläne zuhanden des Bundes.
+2
+Der zuständigen kantonalen Verwaltungsbehörde obliegen ausser den im
+Gesetz genannten Aufgaben: *
+a.
+das Führen von Verzeichnissen über die Lärmbelastung bei bestehenden lärmigen Anlagen, soweit nicht der Bund hierfür zuständig ist, insbesondere die Ausarbeitung von Lärmkatastern entlang von Strassen;
+b.
+der Vollzug der Lärmschutzverordnung bei Eisenbahnen und Flugfeldern, soweit nicht der Bund oder eine andere Behörde dafür zuständig
+ist;
+c.
+die lärmtechnische Kontrolle von typengeprüften beweglichen Geräten
+und Maschinen;
+d.
+die Gewährung von Erleichterungen, wenn die Forderungen des Mindestschallschutzes nicht eingehalten werden können (Art. 32 Abs. 3
+LSV);
+e.
+die Prüfung der von den zuständigen Strassenbaubehörden (Art. 83
+Strassengesetz) ausgearbeiteten Lärmsanierungsprogramme bei
+Strassen;
+f.
+bis zur Zuordnung der Empfindlichkeitsstufen durch die Gemeinden im
+Rahmen der Nutzungsplanung ordnet sie im Einzelfall die Empfindlichkeitsstufen zu (Art. 44 Abs. 3 LSV).
 
 3
 
 VIII B/1/4
+3
 
-Umweltschutz – V
+Eine mit dem Strassenbau befasste kantonale Verwaltungsbehörde sorgt
+für: *
+a.
+die Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen
+bei National- und Kantonsstrassen;
+b.
+die Abstimmung des Vorgehens mit den Gemeinden bei allen Lärmund Schallschutzmassnahmen an Strassen im Rahmen von Lärmsanierungsprogrammen. In Streitfällen entscheidet der Regierungsrat.
+Art. 9 *
 
-b. die Abstimmung des Vorgehens mit den Gemeinden bei allen Lärm- und
-Schallschutzmassnahmen an Strassen im Rahmen von Lärmsanierungsprogrammen. In Streitfällen entscheidet der Regierungsrat.
-Art. 9 **
-......
+……
 
-IV. Umweltgefährdende Chemikalien
-Art. 10*
+4. Umweltgefährdende Chemikalien *
+Art. 10 *
+
 Fachbewilligungen
-Die zuständige kantonale Verwaltungsbehörde erteilt die Fachbewilligungen
-nach der Chemikalienrisikoreduktionsverordnung.
-Art. 10 a
-Weitere Zuständigkeiten kantonaler Vollzugsorgane
+
+1
+
+Die zuständige kantonale Verwaltungsbehörde erteilt die Fachbewilligungen nach der Chemikalienrisikoreduktionsverordnung.
+Art. 10a * Weitere Zuständigkeiten kantonaler Vollzugsorgane
+1
+
 Der Regierungsrat regelt die weiteren Zuständigkeiten der kantonalen Vollzugsorgane im Bereich besonders gefährlicher Stoffe, Zubereitungen und
 Gegenstände.
-Art. 11**
-......
-Art. 12 **
-......
+Art. 11 *
 
-V. Bodenschutz
-Art. 13*
+……
+
+Art. 12 *
+
+……
+
+5. Bodenschutz
+Art. 13 *
+1
+
 Fallen bei einer Sanierung aufgrund von Artikel 25 Absatz 3 des Gesetzes
 Kosten für die öffentliche Hand an, so entscheidet das zuständige Departement über die Aufteilung der Kosten zwischen Kanton und Gemeinden. Es
-berücksichtigt dabei die Verantwortlichkeiten, die Finanzkraft der betroffenen Gemeinden sowie die Kostenhöhe.
+berücksichtigt dabei die Verantwortlichkeiten sowie die Kostenhöhe.
 
-VI. Katastrophen- und Strahlenschutz
-Art. 14*
-Der Regierungsrat erlässt Bestimmungen über Organisation und Betrieb
-eines kantonalen Schadendienstes (Öl- und Chemiewehr). Der Vollzug
-dieser Bestimmungen obliegt dem zuständigen Departement.
-** Art. 9 und 12 aufgehoben LR 15. Februar 2006 per LG 2006, Art. 11 aufgehoben LR
+6. Katastrophen- und Strahlenschutz *
+Art. 14 *
+1
 
-11. November 1998 per 1. Januar 1999
-
+Der Regierungsrat erlässt Bestimmungen über Organisation und Betrieb eines kantonalen Schadendienstes (Öl- und Chemiewehr). Der Vollzug dieser
+Bestimmungen obliegt dem zuständigen Departement.
 4
 
-Umweltschutz – V
-
 VIII B/1/4
+7. Abfälle und Sanierung von belasteten Standorten *
+Art. 15 *
 
-VII. Abfälle und Sanierung von belasteten Standorten
-Art. 15*
 Ausnahme von der Bewilligungspflicht
+
+1
+
 Kompostanlagen für ein Einzugsgebiet von weniger als 500 Einwohnern
 sind von der Bewilligungspflicht gemäss Artikel 32 Absatz 2 des Gesetzes
 ausgenommen.
-Art. 15 a
-Entsorgung von Bau- und Sonderabfällen
+Art. 15a * Entsorgung von Bau- und Sonderabfällen
 1
+
 Der Gemeinderat kann bei der Erstellung, Änderung oder dem Abbruch von
 Bauten und Anlagen Angaben über die Entsorgung der anfallenden Bauabfälle verlangen.
 2
@@ -208,91 +247,920 @@ Sonderabfälle aus Industrie und Gewerbe werden vom Kanton verwertet,
 unschädlich gemacht oder beseitigt, wenn weder der Abgeber noch der
 Empfänger ermittelt werden kann oder wenn die Entsorgungspflicht wegen
 Zahlungsunfähigkeit der Pflichtigen nicht erfolgen kann.
+Art. 16
 
-Art. 16*
 Sammlung von Sonderabfällen
+
 1
 
 Die zuständige kantonale Verwaltungsbehörde sorgt zusammen mit den
-betroffenen Produzenten oder Händlern für die Einrichtung von Sammelstellen für Sonderabfälle. Die Sammelstellen sollen wenn immer möglich bei
-den Verkaufsstellen liegen.
-2 Ausnahmsweise können die Kosten für die Entsorgung von Kleinmengen
-aus Haushaltungen von weniger als 10 kg pro Haushalt und Jahr von der
-öffentlichen Hand übernommen werden. Dabei können die Gemeinden die
-Entsorgung spezieller Sonderabfälle (z. B. Altöl und Batterien) und der Kanton die Entsorgung der übrigen Sonderabfälle finanzieren. Bei regelmässigen Entsorgungsaktionen in den Gemeinden werden die Kosten zwischen
+betroffenen Produzenten oder Händlern für die Einrichtung von Sammelstellen für Sonderabfälle. Die Sammelstellen sollen wenn immer möglich bei den
+Verkaufsstellen liegen. *
+2
+Ausnahmsweise können die Kosten für die Entsorgung von Kleinmengen
+aus Haushaltungen von weniger als 10 kg pro Haushalt und Jahr von der öffentlichen Hand übernommen werden. Dabei können die Gemeinden die
+Entsorgung spezieller Sonderabfälle (z. B. Altöl und Batterien) und der
+Kanton die Entsorgung der übrigen Sonderabfälle finanzieren. Bei regelmäs sigen Entsorgungsaktionen in den Gemeinden werden die Kosten zwischen
 Kanton und Gemeinde halbiert.
-3 . . . . . .**
+3
+…… *
 Art. 17 *
+
 Finanzierung der Sanierung von Altlasten
+
+1
+
 Fallen bei der Sanierung aufgrund von Artikel 34 Absatz 3 des Gesetzes
 Kosten für die öffentliche Hand an, so entscheidet das zuständige Departement über die Aufteilung der Kosten zwischen Kanton und Gemeinde. Es
-**
-
-Aufgehoben LR 11. November 1998 per 1. Januar 1999
-
-7. 5. 2006 – 30/31
+berücksichtigt dabei die Verantwortlichkeiten sowie die Kostenhöhe.
 
 5
 
 VIII B/1/4
-
-Umweltschutz – V
-
-berücksichtigt dabei die Verantwortlichkeiten, die Finanzkraft der betroffenen Gemeinden sowie die Kostenhöhe.
 Art. 18 *
+
 Bauvorhaben auf mit Abfällen belasteten Standorten
-1 Wenn Bauten und Anlagen, die sich auf einen mit Abfällen belasteten
+
+1
+
+Wenn Bauten und Anlagen, die sich auf einen mit Abfällen belasteten
 Standort auswirken, erstellt oder geändert werden, so sorgt die Baubewilligungsbehörde dafür, dass der Bauherr vor Bewilligungserteilung Art, Umfang und Lage der Belastungen abklärt und Massnahmen zur Behebung
 oder Verminderung der Belastung erarbeitet und sie im Rahmen der Bauausführung durchführt.
-2 Die zuständige kantonale Verwaltungsbehörde berät die Baubewilligungsbehörde beim Vollzug der Vorschriften über die Erstellung und Änderung
-von Bauten und Anlagen auf einem mit Abfällen belasteten Standort.
-
+2
+Die zuständige kantonale Verwaltungsbehörde berät die Baubewilligungsbehörde beim Vollzug der Vorschriften über die Erstellung und Änderung
+von Bauten und Anlagen auf einem mit Abfällen belasteten Standort. *
 Art. 19
+
 Finanzierung von Entsorgungsanlagen für Sonderabfälle
-1 Für die Projektierung, Erstellung und Änderung von Anlagen zur Behand-
 
-lung von Sonderabfällen kann der Kanton Beiträge leisten, sich kapitalmässig beteiligen, Darlehen gewähren oder Bürgschaften übernehmen.
-2 Der Ersteller hat eine angemessene Eigenleistung zu erbringen.
+1
+
+Für die Projektierung, Erstellung und Änderung von Anlagen zur Behandlung von Sonderabfällen kann der Kanton Beiträge leisten, sich kapitalmässig beteiligen, Darlehen gewähren oder Bürgschaften übernehmen.
+2
+Der Ersteller hat eine angemessene Eigenleistung zu erbringen.
 3
-Die Subventionsbehörde kann ihre Beitragsleistung davon abhängig
-machen, dass die interessierten Gemeinden zusammen Beiträge bis zur
-Höhe des Kantonsbeitrages leisten.
-Art. 20 **
-......
+Die Subventionsbehörde kann ihre Beitragsleistung davon abhängig machen, dass die interessierten Gemeinden zusammen Beiträge bis zur Höhe
+des Kantonsbeitrages leisten.
+Art. 20 *
 
-VIII. Schlussbestimmungen
+……
+
+8. Schlussbestimmungen *
 Art. 21
+
 Übergangsbestimmung zum Lärmschutz
+
+1
+
 Sofern die Gemeinden die Lärmempfindlichkeitsstufen gemäss Lärmschutzverordnung bis zum 1. April 1997 nicht ausdrücklich zugeordnet haben, gelten die Zuordnungen gemäss Artikel 43 Absatz 1 der Lärmschutzverordnung.
-
-** Aufgehoben LR 11. November 1998 per 1. Januar 1999
-
-6
-
-Umweltschutz – V
-
-VIII B/1/4
-
 Art. 22
+1
+
 Inkrafttreten
+
 Der Regierungsrat bestimmt das Inkrafttreten dieser Verordnung.
-Datum des Inkrafttretens: 1. Januar 1992; Artikel 5 Absatz 2 bereits ab 1. November 1991 in Kraft.1)
-Änderungen der Verordnung:
-LR 25. Juni 1997 (SBE 6. Bd. Heft 5 S. 466)
-Art. 5, (6) in Kraft ab 1. August 1997
-LR 11. Nov. 1998 (SBE 7. Bd. Heft 2 S. 75)
-Art. (1), 7 Abs. 1 Bst. b und Abs. 3, 8 Abs. 1 (+), (2) und 4, Abs. 2–4
-zu 1–3, (9), (10), 11 (+), (13), Titel VI., (14), Titel VII., (15), 15a (n), 16
-Abs. 3 (+), (18), Titel VIII. (+), 20 (+), Titel IX. zu VIII., alle Bezeichnungen «Forstdirektion» durch «zuständige Direktion» ersetzt, in
-Kraft ab 1. Januar 1999.
-LR 15. Febr. 2006 (SBE 9. Bd. Heft 6 S. 000)
-Art. 1 (+), 2, 3, 6, 7 Abs. 2, 8 Abs. 2 und 3, 9 (+), Titel IV., Art. 10, 10 a (n),
-12 (+), 13, 14, 15, 16 Abs. 1, 17, 18 Abs. 2 in Kraft ab LG 2006
+
+Datum des Inkrafttretens: 1. Januar 1992; Artikel 5 Absatz 2 bereits ab
+1. November 1991 in Kraft.1)
 
 1)
 
+6
+
 B des RR vom 22. Oktober 1991
 
-7. 5. 2006 – 30/31
+VIII B/1/4
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+25.06.1997
+
+01.08.1997
+
+Art. 5
+
+totalrevidiert
+
+SBE VI/5 466
+
+25.06.1997
+
+01.08.1997
+
+Art. 6
+
+totalrevidiert
+
+SBE VI/5 466
+
+11.11.1998
+
+01.01.1999
+
+Art. 1
+
+totalrevidiert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 7 Abs. 1, b.
+
+geändert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 7 Abs. 3
+
+geändert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 8
+
+totalrevidiert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 9
+
+totalrevidiert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 10
+
+totalrevidiert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 11
+
+aufgehoben
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 13
+
+totalrevidiert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Titel 6.
+
+geändert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 14
+
+totalrevidiert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Titel 7.
+
+geändert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 15
+
+totalrevidiert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 15a
+
+eingefügt
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 16 Abs. 3
+
+aufgehoben
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 18
+
+totalrevidiert
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Art. 20
+
+aufgehoben
+
+SBE VII/2 75
+
+11.11.1998
+
+01.01.1999
+
+Titel 8.
+
+geändert
+
+SBE VII/2 75
+
+15.02.2006
+
+07.05.2006
+
+Art. 1
+
+aufgehoben
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 2
+
+totalrevidiert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 3
+
+totalrevidiert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 6
+
+totalrevidiert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 7 Abs. 2
+
+geändert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 8 Abs. 2
+
+geändert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 8 Abs. 3
+
+geändert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 9
+
+aufgehoben
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Titel 4.
+
+geändert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 10
+
+totalrevidiert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 10a
+
+eingefügt
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 12
+
+aufgehoben
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 13
+
+totalrevidiert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 14
+
+totalrevidiert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 15
+
+totalrevidiert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 16 Abs. 1
+
+geändert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 17
+
+totalrevidiert
+
+SBE IX/6 311
+
+15.02.2006
+
+07.05.2006
+
+Art. 18 Abs. 2
+
+geändert
+
+SBE IX/6 311
 
 7
+
+VIII B/1/4
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+24.11.2010
+
+01.01.2011
+
+Art. 13
+
+totalrevidiert
+
+SBE XI/7 491
+
+24.11.2010
+
+01.01.2011
+
+Art. 17
+
+totalrevidiert
+
+SBE XI/7 491
+
+8
+
+VIII B/1/4
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 1
+
+11.11.1998
+
+01.01.1999
+
+totalrevidiert
+
+SBE VII/2 75
+
+Art. 1
+
+15.02.2006
+
+07.05.2006
+
+aufgehoben
+
+SBE IX/6 311
+
+Art. 2
+
+15.02.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/6 311
+
+Art. 3
+
+15.02.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/6 311
+
+Art. 5
+
+25.06.1997
+
+01.08.1997
+
+totalrevidiert
+
+SBE VI/5 466
+
+Art. 6
+
+25.06.1997
+
+01.08.1997
+
+totalrevidiert
+
+SBE VI/5 466
+
+Art. 6
+
+15.02.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/6 311
+
+Art. 7 Abs. 1, b.
+
+11.11.1998
+
+01.01.1999
+
+geändert
+
+SBE VII/2 75
+
+Art. 7 Abs. 2
+
+15.02.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/6 311
+
+Art. 7 Abs. 3
+
+11.11.1998
+
+01.01.1999
+
+geändert
+
+SBE VII/2 75
+
+Art. 8
+
+11.11.1998
+
+01.01.1999
+
+totalrevidiert
+
+SBE VII/2 75
+
+Art. 8 Abs. 2
+
+15.02.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/6 311
+
+Art. 8 Abs. 3
+
+15.02.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/6 311
+
+Art. 9
+
+11.11.1998
+
+01.01.1999
+
+totalrevidiert
+
+SBE VII/2 75
+
+Art. 9
+
+15.02.2006
+
+07.05.2006
+
+aufgehoben
+
+SBE IX/6 311
+
+Titel 4.
+
+15.02.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/6 311
+
+Art. 10
+
+11.11.1998
+
+01.01.1999
+
+totalrevidiert
+
+SBE VII/2 75
+
+Art. 10
+
+15.02.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/6 311
+
+Art. 10a
+
+15.02.2006
+
+07.05.2006
+
+eingefügt
+
+SBE IX/6 311
+
+Art. 11
+
+11.11.1998
+
+01.01.1999
+
+aufgehoben
+
+SBE VII/2 75
+
+Art. 12
+
+15.02.2006
+
+07.05.2006
+
+aufgehoben
+
+SBE IX/6 311
+
+Art. 13
+
+11.11.1998
+
+01.01.1999
+
+totalrevidiert
+
+SBE VII/2 75
+
+Art. 13
+
+15.02.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/6 311
+
+Art. 13
+
+24.11.2010
+
+01.01.2011
+
+totalrevidiert
+
+SBE XI/7 491
+
+Titel 6.
+
+11.11.1998
+
+01.01.1999
+
+geändert
+
+SBE VII/2 75
+
+Art. 14
+
+11.11.1998
+
+01.01.1999
+
+totalrevidiert
+
+SBE VII/2 75
+
+Art. 14
+
+15.02.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/6 311
+
+Titel 7.
+
+11.11.1998
+
+01.01.1999
+
+geändert
+
+SBE VII/2 75
+
+Art. 15
+
+11.11.1998
+
+01.01.1999
+
+totalrevidiert
+
+SBE VII/2 75
+
+Art. 15
+
+15.02.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/6 311
+
+Art. 15a
+
+11.11.1998
+
+01.01.1999
+
+eingefügt
+
+SBE VII/2 75
+
+Art. 16 Abs. 1
+
+15.02.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/6 311
+
+Art. 16 Abs. 3
+
+11.11.1998
+
+01.01.1999
+
+aufgehoben
+
+SBE VII/2 75
+
+Art. 17
+
+15.02.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/6 311
+
+Art. 17
+
+24.11.2010
+
+01.01.2011
+
+totalrevidiert
+
+SBE XI/7 491
+
+Art. 18
+
+11.11.1998
+
+01.01.1999
+
+totalrevidiert
+
+SBE VII/2 75
+
+Art. 18 Abs. 2
+
+15.02.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/6 311
+
+9
+
+VIII B/1/4
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 20
+
+11.11.1998
+
+01.01.1999
+
+aufgehoben
+
+SBE VII/2 75
+
+Titel 8.
+
+11.11.1998
+
+01.01.1999
+
+geändert
+
+SBE VII/2 75
+
+10
