@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Taraverordnung vom 4. November 1987"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20080701-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Taraverordnung
 
 632.13
 
-vom 4. November 1987 (Stand am 1. Juli 2008)
+vom 4. November 1987 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 Absatz 2 des Zolltarifgesetzes vom 9. Oktober 19861,
@@ -59,10 +59,10 @@ Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2981).
 4
 Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 5
 Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 6
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2981).
@@ -113,8 +113,7 @@ Wiederverwendung ihrer Natur nach nicht ausgeschlossen erscheint; oder
 
 b.
 
-aus den Umständen eindeutig hervorgeht, dass der höhere Zoll für sie
-umgangen werden soll.
+aus den Umständen eindeutig hervorgeht, dass der höhere Zoll für sie umgangen werden soll.
 
 Art. 511
 
@@ -126,8 +125,7 @@ Grund des Nettogewichts mit Tarazuschlag veranlagt.
 2 Ist für Waren, die zur Nettoveranlagung angemeldet oder in einem offenen Zoll-
 
 lager, einem Lager für Massengüter oder einem Zollfreilager ausgepackt und alsdann unverpackt zur Veranlagung angemeldet werden, im Anhang kein Tarasatz
-vorgesehen, so wird auf ihrem Nettogewicht ein Tarazuschlag von 10 Prozent
-berechnet.
+vorgesehen, so wird auf ihrem Nettogewicht ein Tarazuschlag von 10 Prozent berechnet.
 
 7
 8
@@ -140,13 +138,13 @@ berechnet.
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2981).
 Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 Fassung gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 
 632.13
 
@@ -159,10 +157,9 @@ Tarasätze
 1 Die Tarasätze sind im Anhang aufgeführt. Sie sind in Prozent des Nettogewichts
 
 angegeben.
-2 Das
+2 Das Eidgenössische Finanzdepartement kann die Tarasätze ändern oder den An-
 
-Eidgenössische Finanzdepartement kann die Tarasätze ändern oder den
-Anhang ergänzen, wenn dies wegen veränderter Verhältnisse in Bezug auf die Verpackungen nötig ist oder Missbräuche und Unbilligkeiten vermieden werden sollen.
+hang ergänzen, wenn dies wegen veränderter Verhältnisse in Bezug auf die Verpackungen nötig ist oder Missbräuche und Unbilligkeiten vermieden werden sollen.
 Art. 7
 
 Aufhebung bisherigen Rechts und Inkrafttreten
@@ -189,10 +186,11 @@ Anhang13
 4
 
 Fassung gemäss Anhang 4 Ziff. II 5 der V vom 28. Juni 2006 (AS 2006 2995). Bereinigt
-gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006 (SR 631.01), Art. 2 der
-V vom 8. Juni 2007 (AS 2007 2885) und der V vom 16. Mai 2007 über die Änderung des
+gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006 (AS 2007 1469), Art. 2
+der V vom 8. Juni 2007 (AS 2007 2885), der V vom 16. Mai 2007 über die Änderung des
 Zolltarifs im Anhang zum Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit
-Dinkel, in Kraft seit 1. Juli 2008 (AS 2007 2271).
+Dinkel (AS 2007 2271) und Ziff. I Abs. 2 der V vom 27. Okt. 2010 über die Änderung
+des Zolltarifs in Anhang 1 des Zolltarifgesetzes und über die Anpassung der Taraverordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5057).
 
 632.13
 
@@ -818,12 +816,15 @@ Tarifnummer
 10
 100
 10
+
 25
 
 10
+
 26
 
 100
+
 26
 26
 
@@ -837,6 +838,7 @@ Tarifnummer
 10
 5
 10
+
 27
 
 100
@@ -845,34 +847,42 @@ Tarifnummer
 15
 100
 15
+
 26
 
 15
+
 26
 
 15
+
 26
 
-15
-10
-15
-10
 15
 10
 15
 10
+15
+10
+15
+10
+
 26
 
 10
+
 26
 
 10
+
 26
 
 10
+
 26
 
 10
+
 26
 
 10
@@ -881,9 +891,11 @@ Tarasatz
 26
 
 10
+
 26
 
 10
+
 26
 
 100
@@ -1256,6 +1268,7 @@ Tarasatz
 
 10
 15
+
 30
 
 5

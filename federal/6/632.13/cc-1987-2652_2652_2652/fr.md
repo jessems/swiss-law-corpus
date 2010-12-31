@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordonnance du 4 novembre 1987 sur la tare"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20080701-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la tare
 
 632.13
 
-du 4 novembre 1987 (Etat le 1er juillet 2008)
+du 4 novembre 1987 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 2, al. 2, de la loi du 9 octobre 1986 sur le tarif des douanes1,
@@ -52,7 +52,7 @@ déterminer si un emballage est suffisant pour protéger une marchandise
 contre les dommages consécutifs au transport, on se fonde sur les exigences du
 genre de transport concerné.6
 
-RO 1987 2652
+RO 1987 1871
 1
 RS 632.10
 2
@@ -63,10 +63,10 @@ Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1e
 (RO 2001 2981).
 4
 Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 5
 Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 6
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2981).
@@ -145,13 +145,13 @@ emballées aux fins de taxation, elles sont soumises à une tare additionnelle �
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2981).
 Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 Ordonnance sur la tare
 
@@ -171,7 +171,7 @@ Art. 7
 
 Abrogation du droit en vigueur et entrée en vigueur
 
-1 L’ordonnance du 1er décembre 195912 sur la tare est abrogée.
+1 L’ordonnance du 1er décembre 1959 sur la tare12 est abrogée.
 2 La présente ordonnance entre en vigueur le 1er janvier 1988.
 
 12
@@ -193,11 +193,13 @@ Annexe13
 4
 
 Nouvelle teneur selon le ch. II 5 de l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995).
-Mise à jour selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-(RS 631.01) et l’art. 2 des O du 8 juin 2007 (RO 2007 2885) et du 16 mai 2007 sur la
+Mise à jour selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes
+(RO 2007 1469), l’art. 2 des O du 8 juin 2007 (RO 2007 2885), du 16 mai 2007 sur la
 modification du tarif des douanes annexé à la loi sur le tarif des douanes ainsi que
-d’autres actes législatifs traitant de l’épeautre, en vigueur depuis le 1er juillet 2008
-(RO 2007 2271).
+d’autres actes législatifs traitant de l’épeautre (RO 2007 2271) et le ch. I al. 2 de l'O du
+27 oct. 2010 portant modification du tarif des douanes dans l’annexe 1 de la loi sur le tarif
+des douanes et adaptation de l’ordonnance sur la tare, en vigueur depuis le 1er janv. 2011
+(RO 2010 5057).
 
 632.13
 
@@ -757,17 +759,21 @@ de tare
 10
 100
 10
+
 24
 
 10
 100
 10
+
 25
 
 10
+
 26
 
 100
+
 26
 26
 
@@ -781,6 +787,7 @@ de tare
 10
 5
 10
+
 27
 
 100
@@ -789,34 +796,42 @@ de tare
 15
 100
 15
+
 26
 
 15
+
 26
 
 15
+
 26
 
-15
-10
-15
-10
 15
 10
 15
 10
+15
+10
+15
+10
+
 26
 
 10
+
 26
 
 10
+
 26
 
 10
+
 26
 
 10
+
 26
 
 10
@@ -883,9 +898,11 @@ de tare
 26
 
 10
+
 26
 
 10
+
 26
 
 100
@@ -1257,6 +1274,7 @@ de tare
 
 10
 15
+
 30
 
 5
