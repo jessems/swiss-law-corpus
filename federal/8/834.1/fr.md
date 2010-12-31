@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090601-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en cas de service et de maternité
 834.1
 
 (Loi sur les allocations pour perte de gain, LAPG)1
-du 25 septembre 1952 (Etat le 1er juin 2009)
+du 25 septembre 1952 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6,7
@@ -33,7 +33,7 @@ de gain, à moins que la présente loi ne déroge expressément à la LPGA.
 RO 1952 1046
 1
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 2
 Cette disposition correspond à l’art. 34ter, al. 1, let. d, de la constitution du 29 mai 1874
 (RS 1 3).
@@ -48,12 +48,13 @@ Cette disposition correspond à l’art. 64bis de la constitution du 29 mai 1874
 RS 101
 7
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 8
 FF 1951 III 305
 9
 Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 10
 RS 830.1
 
@@ -94,8 +95,10 @@ terme de personnes qui font du service.
 Art. 2 et 320
 
 11
+
 12
 13
+
 14
 15
 16
@@ -108,23 +111,25 @@ Art. 2 et 320
 2
 
 Introduit par le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II
+181 888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 Introduit par le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. 1 de la LF du 3 oct. 2003, avec effet au 1er juillet 2005
-(RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II
+181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 1 de la LF du 3 oct. 2003, avec effet au 1er juillet 2005 (RO 2005 1429;
+FF 2002 6998, 2003 1032 2595).
 RS 824.0
 Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005
-(RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 [RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14. RO 2003 4187
 art. 76 ch. 1]. Voir actuellement l’art. 22, al. 1, de la LF du 4 oct. 2002 sur la protection de
 la population et sur la protection civile (RS 520.1).
 RS 415.0
 RS 510.10
-Abrogés par le ch. 1 de la LF du 3 oct. 2003, avec effet au 1er juillet 2005
-(RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+Abrogés par le ch. 1 de la LF du 3 oct. 2003, avec effet au 1er juillet 2005 (RO 2005
+1429; FF 2002 6998, 2003 1032 2595).
 
 834.1
 
@@ -175,22 +180,23 @@ Allocation d’exploitation
 salariée un revenu supérieur à celui de leur activité indépendante, les personnes qui
 font du service et qui dirigent une entreprise en qualité de propriétaires, de fermiers
 ou d’usufruitiers, ou qui participent activement à la direction d’une entreprise comme associés d’une société en nom collectif, associés indéfiniment responsables
-d’une société en commandite ou membres d’une autre communauté de personnes
-visant un but lucratif et ne possédant pas la personnalité juridique.
+
 21
 22
 23
 24
+
 25
 26
 
 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1998, en vigueur depuis le
-1er juillet 1999 (RO 1999 1571 1576; FF 1998 3013).
+1er juillet 1999 (RO 1999 1571; FF 1998 3013).
 Abrogé par le ch. I de la LF du 18 déc. 1998 (RO 1999 1571; FF 1998 3013).
 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20; RO 1982 1724 art. 1 al. 1).
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1;
+FF 1976 III 143).
 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1998, en vigueur depuis le
-1er janv. 2000 (RO 1999 1571 1576; FF 1998 3013).
+1er janv. 2000 (RO 1999 1571; FF 1998 3013).
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959, en vigueur depuis le
 1er janv. 1960 (RO 1959 589; FF 1958 II 1349).
 
@@ -200,6 +206,8 @@ Nouvelle teneur selon le ch. I de la LF du 6 mars 1959, en vigueur depuis le
 
 Allocations pour perte de gain
 
+d’une société en commandite ou membres d’une autre communauté de personnes
+visant un but lucratif et ne possédant pas la personnalité juridique.
 2 Les personnes qui font du service et qui travaillent dans une exploitation agricole
 
 comme membres de la famille de l’exploitant peuvent prétendre à l’allocation d’exploitation s’il faut engager un remplaçant pendant qu’elles accomplissent un service
@@ -248,11 +256,11 @@ al. 1 à 3.
 4
 
 Introduit par le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1976 57 62; FF 1975 I 1209).
+(RO 1976 57; FF 1975 I 1209).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 
 834.1
 
@@ -306,16 +314,16 @@ suivants du montant maximal prévu à l’art. 16a:
 36
 
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 RS 831.10
 Abrogé par le ch. I de la LF du 6 mars 1959 (RO 1959 589; FF 1958 II 1349).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 Abrogé par le ch. I de la LF du 18 déc. 1998 (RO 1999 1571; FF 1998 3013).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1976 57 62; FF 1975 I 1209).
+(RO 1976 57; FF 1975 I 1209).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 
 5
 
@@ -394,10 +402,10 @@ une modification d’au moins 12 %.
 6
 
 Introduit par le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1976 57 62; FF 1975 I 1209).
-Actuellement «245 fr.» (art. 7 al. 1 de l’O 09 du 26 sept. 2008 (RS 831.108).
+(RO 1976 57; FF 1975 I 1209).
+Actuellement «245 fr.» (art. 7 al. 1 de l’O 11 du 24 sept. 2010 - RS 831.108).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 
 834.1
 
@@ -423,7 +431,7 @@ et
 c.
 
 à la date de l’accouchement:
-1. sont salariées au sens de l’art. 10 de la loi du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)42,
+1. sont salariées au sens de l’art. 10 LPGA42,
 2. exercent une activité indépendante au sens de l’art. 12 LPGA, ou
 3. travaillent dans l’entreprise de leur mari contre un salaire en espèces.
 
@@ -464,7 +472,7 @@ terme si la mère reprend une activité lucrative ou si elle décède.
 43
 
 Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005
-(RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 RS 831.10
 RS 830.1
 Voir aussi les disp. fin. 3 oct. 2003 à la fin du présent texte.
@@ -560,7 +568,7 @@ d’adoption et prélever, pour le financement de ces prestations, des cotisatio
 
 8
 
-Actuellement «196 fr.» (art. 7 al. 2 de l’O 09 du 26 sept. 2008 (RS 831.108).
+Actuellement «196 fr.» (art. 7 al. 2 de l’O 11 du 24 sept. 2010 - RS 831.108).
 RS 831.20
 RS 832.10
 RS 832.20
@@ -624,26 +632,28 @@ légaux, en dérogation à l’art. 20, al. 1, LPGA56.
 2 L’allocation est payée par la caisse de compensation auprès de laquelle la demande
 
 doit être présentée. Les ayants droit qui, avant la naissance du droit, exerçaient une
-activité salariée reçoivent l’allocation de leur employeur, à moins que des motifs
-particuliers ne commandent le paiement par les soins de la caisse de compensation.
 50
 51
 52
+
 53
 54
+
 55
 56
 
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 RS 830.1
 Phrase introduite par le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 RS 830.1
 
 9
@@ -652,6 +662,8 @@ RS 830.1
 
 Allocations pour perte de gain
 
+activité salariée reçoivent l’allocation de leur employeur, à moins que des motifs
+particuliers ne commandent le paiement par les soins de la caisse de compensation.
 3 L’allocation n’est versée que si l’intéressé fait valoir sa prétention conformément
 
 aux prescriptions légales et qu’il prouve que les conditions y relatives sont remplies.
@@ -700,7 +712,6 @@ fin de la période visée à l’art. 16d.
 59
 60
 61
-
 62
 63
 64
@@ -708,16 +719,14 @@ fin de la période visée à l’art. 16d.
 10
 
 Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1393 1396; FF 1985 I 785).
+(RO 1987 1393; FF 1985 I 785).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 RS 836.1
 Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005
-(RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
-Abrogé par le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1). Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003,
-en vigueur depuis le 1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998,
-2003 1032 2595).
+(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet
+2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 RS 830.1
 RS 831.10
 RS 836.1
@@ -767,23 +776,25 @@ personnes n’exerçant aucune activité lucrative) des contributions aux frais 
 70
 
 71
+
 72
 73
 74
 
 Phrase introduite par l’art. 93 de la LF du 23 mars 1962 sur la protection civile
-[RO 1962 1127]. Nouvelle teneur selon le ch. II 2 de la LF du 3 oct. 2008, en vigueur
-depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
+(RO 1962 1127; FF 1961 II 693). Nouvelle teneur selon le ch. II 2 de la LF du
+3 oct. 2008, en vigueur depuis le 1er avril 2009 (RO 2009 1093; FF 2008 2379).
 RS 831.10
 RS 830.1
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis
-le 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
 RS 510.10
 [RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14. RO 2003 4187 art. 76
 ch. 1]. Voir actuellement la LF du 4 oct. 2002 sur la protection de la population et sur la
 protection civile (RS 520.1).
 Introduit par le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II
+181 888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959, en vigueur depuis le
 1er janv. 1960 (RO 1959 589; FF 1958 II 1349).
 Nouvelle dénomination selon le ch. II let. a de la LF du 18 déc. 1968 (RO 1969 318;
@@ -834,11 +845,14 @@ de la présente loi d’une manière qualifiée dans les articles précités.
 
 75
 76
+
 77
 78
+
 79
 80
 81
+
 82
 83
 84
@@ -848,20 +862,23 @@ de la présente loi d’une manière qualifiée dans les articles précités.
 
 RS 830.1
 Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 831.10
 Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Nouvelle dénomination selon le ch. I f de la LF du 19 juin 1987, en vigueur depuis le
-1er janv. 1988 (RO 1987 1393 1396; FF 1985 I 785).
+1er janv. 1988 (RO 1987 1393; FF 1985 I 785).
 Partie de phrase abrogée par le ch. I de la LF du 18 déc. 1998 (RO 1999 1571;
 FF 1998 3013).
 Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 RS 831.10
 Nouvelle teneur selon le ch. 113 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 RS 831.10
 
 834.1
@@ -898,9 +915,6 @@ visés aux art. 3 et 12 LAVS89. Les personnes assurées à titre facultatif en s
 tions. Le Conseil fédéral en établit le montant en tenant compte de l’art. 28. La cotisation perçue sur le revenu d’une activité lucrative ne peut dépasser 0,5 %. Les cotisations des assurés n’exerçant aucune activité lucrative sont échelonnées selon la
 condition sociale; leur minimum ne peut être supérieur à 15 francs90 ni leur maximum dépasser 500 francs par an. Les cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et survivants. En l’occurrence, il y a lieu de
 maintenir le rapport entre le taux en pour cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art. 8, al. 1, LAVS. Son art. 9bis est applicable par analogie.91
-3 Les cotisations sont perçues sous la forme d’un supplément aux cotisations de l’as-
-
-surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA92, sont applicables par analogie.93 94
 
 86
 87
@@ -908,10 +922,6 @@ surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les d�
 89
 90
 91
-92
-93
-
-94
 
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
 (RO 1959 589; FF 1958 II 1349).
@@ -919,28 +929,37 @@ RS 831.10
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
 (RO 1959 589; FF 1958 II 1349).
 RS 831.10
-Actuellement «14 fr.» (art. 9 de l’O 09 du 26 sept. 2008 (RS 831.108).
+Du 1er janv. 2011 au 31 déc. 2015, la cotisation minimum est fixée à 23 fr. (art. 9 de
+l’O 11 du 24 sept. 2010 - RS 831.108).
 Nouvelle teneur selon le ch. I de la LF du 19 juin 1987, en vigueur depuis le
-1er janv. 1988 (RO 1987 1393 1396; FF 1985 I 785).
-RS 830.1
-Nouvelle teneur de la phrase selon le ch. 14 de l’annexe à la LF du 6 oct. 2000
-sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
-(RS 830.1).
-Introduit par le ch. VII de la LF du 4 oct. 1968 modifiant la loi sur l’assurance-vieillesse
-et survivants, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+1er janv. 1988 (RO 1987 1393; FF 1985 I 785).
 
 13
 
 834.1
-Art. 2895
 
 Allocations pour perte de gain
 
+3 Les cotisations sont perçues sous la forme d’un supplément aux cotisations de l’as-
+
+surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA92, sont applicables par analogie.93 94
+Art. 2895
+
 Fonds de compensation du régime des allocations pour perte de gain
 
-Il est créé, sous la dénomination de «Fonds de compensation du régime des allocations pour perte de gain», un fonds indépendant qui est crédité ou débité de toutes les
-ressources et prestations prévues par la présente loi. Ce fonds ne doit pas, en règle
-générale, être inférieur à la moitié du montant des dépenses annuelles. Il est administré par les mêmes organes et géré de la même manière que le Fonds de compensation de l’assurance-vieillesse et survivants. L’art. 110 LAVS96 est applicable.
+1 Un fonds indépendant est crée sous la dénomination de «Fonds de compensation
+
+du régime des allocations pour perte de gain»; il est crédité ou débité de toutes les
+ressources et prestations prévues par la présente loi.
+2 Les recettes et les dépenses du régime des allocations pour perte de gain doivent
+
+faire l’objet d’une comptabilité et d’un bilan séparés.
+3 Les avoirs du fonds en liquidités et en placements ne doivent pas, en principe, être
+
+inférieurs à 50 % des dépenses annuelles.
+4 Le fonds est administré par les mêmes organes que le Fonds de compensation de
+
+l’assurance-vieillesse et survivants. L’art. 110 LAVS96 est applicable par analogie.
 
 Chapitre 597 Relation avec le droit européen
 Art. 28a98
@@ -949,6 +968,47 @@ Art. 28a98
 également applicables aux personnes visées à l’art. 2 du Règlement
 no 1408/7199 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement tant
 qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+
+92
+93
+
+94
+95
+
+96
+97
+98
+
+99
+
+14
+
+RS 830.1
+Nouvelle teneur de la phrase selon le ch. 14 de l’annexe à la LF du 6 oct. 2000
+sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
+(RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Introduit par le ch. VII de la LF du 4 oct. 1968 modifiant la loi sur l’assurance-vieillesse
+et survivants, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
+l’assurance-invalidité, en vigueur depuis le 1er janv. 2011 (RO 2010 3835;
+FF 2005 4377).
+RS 831.10
+Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005
+(RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+Nouvelle teneur selon l’art. 2 ch. 13 de l’AF du 17 déc. 2004 (extension de l’ac. sur la
+libre circulation des personnes aux nouveaux Etats membres de la CE et mesures
+d’accompagnement), en vigueur depuis le 1er avril 2006 (RO 2006 979;
+FF 2004 5523 6187).
+Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
+membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
+version en vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.1) et la Convention AELE révisée.
+
+834.1
+
+Loi fédérale
+
 a.100 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
 circulation des personnes (accord sur la libre circulation des personnes)101
@@ -956,54 +1016,6 @@ dans la version des protocoles du 26 octobre 2004102 et du 27 mai 2008103
 relatifs à l’extension de l’accord sur la libre circulation des personnes
 aux nouveaux Etats membres de la CE, son annexe II et les règlements
 nos 1408/71 et 574/72104 dans leur version adaptée;
-
-95
-96
-97
-98
-
-99
-
-100
-
-101
-102
-103
-104
-
-14
-
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1976 57 62; FF 1975 I 1209).
-RS 831.10
-Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005
-(RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
-Nouvelle teneur selon l’art. 2 ch. 13 de l’AF du 17 déc. 2004 (extension de l’ac. sur la
-libre circulation des personnes aux nouveaux Etats membres de la CE et mesures
-d’accompagnement), en vigueur depuis le 1er avril 2006 (RO 2006 979 994;
-FF 2004 5523 6187).
-Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
-membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
-version en vigueur selon l’accord sur la libre circulation des personnes
-(RS 0.831.109.268.1) et la Convention AELE révisée.
-Nouvelle teneur selon l’art. 3 ch. 8 de l’AF du 13 juin 2008 (reconduction et extension de
-l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
-1er juin 2009 (RO 2009 2411 2420; FF 2008 1927).
-RS 0.142.112.681
-RO 2006 995
-RS 0.142.112.681.1
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
-d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
-sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
-famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
-vigueur selon l’accord sur la libre circulation des personnes (RS 0.831.109.268.11) et la
-Convention AELE révisée.
-
-834.1
-
-Loi fédérale
-
 b.105 la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange106 dans la version de l’Accord du 21 juin 2001 amendant la
 Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
 nos 1408/71 et 574/72 dans leur version adaptée.
@@ -1021,7 +1033,45 @@ Dispositions applicables
 Les dispositions de la LAVS109 concernant le traitement de données personnelles,
 l’effet suspensif et la prise en charge des frais et taxes postales sont applicables par
 analogie.
+
+100
+
+101
+102
+103
+104
+
+105
+106
+107
+108
+109
+
+Nouvelle teneur selon l’art. 3 ch. 8 de l’AF du 13 juin 2008 (reconduction et extension de
+l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
+1er juin 2009 (RO 2009 2411; FF 2008 1927).
+RS 0.142.112.681
+RO 2006 995
+RS 0.142.112.681.1
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
+d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
+sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
+famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
+vigueur selon l’accord sur la libre circulation des personnes (RS 0.831.109.268.11) et la
+Convention AELE révisée.
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+RS 0.632.31
+Anciennement chap. 5
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis
+le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+RS 831.10
+
+15
+
+834.1
 Art. 29a110
+
+Allocations pour perte de gain
 
 Communication de données
 
@@ -1036,42 +1086,6 @@ l’art. 24 de ladite loi.
 ble par analogie.
 Art. 30114
 Art. 31115
-
-105
-106
-107
-108
-109
-110
-
-111
-112
-113
-114
-115
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-RS 0.632.31
-Anciennement chap. 5
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis
-le 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-RS 831.10
-Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2770; FF 2000 219).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis
-le 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-RS 830.1
-RS 661. Actuellement «LF sur la taxe d’exemption de l’obligation de servir».
-RS 831.10
-Abrogé par le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
-Abrogé par le ch. II 45 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-
-15
-
-834.1
-
-Allocations pour perte de gain
-
 Art. 32116
 Art. 33
 
@@ -1086,6 +1100,35 @@ Entrée en vigueur et exécution
 1 La présente loi entre en vigueur le 1er janvier 1953.
 2 …117
 3 Le Conseil fédéral est chargé de l’exécution de la présente loi; il édictera les dispositions nécessaires.
+
+110
+
+111
+112
+113
+114
+115
+116
+117
+
+16
+
+Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2770; FF 2000 219).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis
+le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+RS 830.1
+RS 661. Actuellement «LF sur la taxe d’exemption de l’obligation de servir».
+RS 831.10
+Abrogé par le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
+Abrogé par le ch. II 45 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+Abrogé par le ch. II art. 6 ch. 8 de la LF du 25 juin 1971 revisant les titres X et Xbis du
+CO (contrat de travail) (RO 1971 1461; FF 1967 II 249).
+Abrogé par le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
+
+Loi fédérale
+
+834.1
 
 Dispositions finales de la modification du 20 mars 1981118
 Dispositions finales de la modification du 3 octobre 2003119
@@ -1104,23 +1147,6 @@ dans les 98 jours précédant l’entrée en vigueur de la présente modificatio
 des prestations intervient toutefois au plus tôt à l’entrée en vigueur de celle-ci, et
 uniquement pour la période non encore écoulée du droit aux allocations prévu à
 l’art. 16d.
-
-116
-
-Abrogé par le ch. II art. 6 ch. 8 de la LF du 25 juin 1971 revisant les titres X et Xbis du
-CO (contrat de travail) (RS 220 in fine, disp. fin. et trans. tit. X).
-117 Abrogé par le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
-118 RS 832.20 annexe ch. 3. Abrogées par le ch. II 45 de la LF du 20 mars 2008 relative à la
-mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452;
-FF 2007 5789).
-119 RO 2005 1429; FF 2002 6998, 2003 1032 2595
-
-16
-
-Loi fédérale
-
-834.1
-
 3. Contrats d’assurance
 1 Les dispositions de contrats d’assurance qui prévoient des indemnités journalières
 
@@ -1129,6 +1155,13 @@ de cette date sont remboursées.
 2 Le droit à l’indemnité journalière pour un accouchement qui a eu lieu auparavant
 
 est réservé.
+
+118
+
+RO 1982 1676 annexe ch. 3; FF 1976 III 143. Abrogées par le ch. II 45 de la LF du
+20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au
+1er août 2008 (RO 2008 3437; FF 2007 5789).
+119 RO 2005 1429; FF 2002 6998, 2003 1032 2595
 
 17
 
