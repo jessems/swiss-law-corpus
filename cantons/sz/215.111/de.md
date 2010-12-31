@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "215.111"
 title: "Vollzugsverordnung zur Verordnung über das Bergregal und die Nutzung des Untergrundes"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82183/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16673"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ c) ist Aufsichtsbehörde im Sinne von § 37 VBNU.
 Das Amt für Raumentwicklung ist im Übrigen in den weiteren Belangen zuständig, in denen nicht eine andere Instanz hiefür bezeichnet ist.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 1
 
@@ -152,7 +152,7 @@ Bewilligungsgesuch während 20 Tagen öffentlich auf und gibt die Auflage im
 Amtsblatt bekannt.
 1
 
-§ 11
+§ 11 7
 
 4. Einsprache
 
@@ -160,24 +160,26 @@ Gegen das Rahmenkonzessionsgesuch kann während der Auflagefrist bei der
 für den Erlass des Nutzungsplanes zuständigen Behörde Einsprache erhoben
 werden. Wird das Rahmenkonzessionsgesuch zusammen mit einem kantonalen
 Nutzungsplan aufgelegt, richtet sich die Einsprachebefugnis nach § 11 des
-Planungs- und Baugesetzes.7 Erfolgt die Auflage zusammen mit einem kommunalen Nutzungsplan, richtet sich die Einsprachebefugnis nach § 25 Abs. 3 des
-Planungs- und Baugesetzes.8
+Planungs- und Baugesetzes.8 Erfolgt die Auflage zusammen mit einem kommunalen Nutzungsplan, richtet sich die Einsprachebefugnis nach § 25 Abs. 3 des
+Planungs- und Baugesetzes.9
 2
 Gegen das Konzessions- oder Bewilligungsgesuch kann während der Auflagefrist Einsprache erhoben werden. Öffentlich-rechtliche Einsprachen sind nach
-Massgabe der Verordnung über die Verwaltungsrechtspflege9 bei der für das
-massgebende Verfahren zuständigen Behörde (§ 34 VBNU), privatrechtliche Einsprachen nach Massgabe der Zivilprozessordnung10 beim zuständigen Einzelrichter am Ort der gelegenen Sache einzureichen.
+Massgabe der Verordnung über die Verwaltungsrechtspflege10 bei der für das
+massgebende Verfahren zuständigen Behörde (§ 34 VBNU), privatrechtliche
+Einsprachen nach Massgabe der Schweizerischen Zivilprozessordnung11 beim
+zuständigen Einzelrichter am Ort der gelegenen Sache einzureichen.
 3
 Die für die Erteilung der Rahmenkonzession, der Konzession oder der Bewilligung zuständige Behörde beurteilt öffentlich-rechtliche Einsprachen gegen das
 Gesuch für die Nutzung des Bergregals oder des Untergrundes, der Einzelrichter
-im beschleunigten Verfahren privatrechtliche Einsprachen gegen das Konzessions- oder Bewilligungsgesuch.
+im summarischen Verfahren privatrechtliche Einsprachen gegen das Konzessions- oder Bewilligungsgesuch.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 3
 
 215.111
-§ 12 11
+§ 12 12
 
 5. Koordination
 a) Grundsatz
@@ -187,14 +189,14 @@ kommunalen Nutzungsplanverfahren der Gemeinderat für die Koordination nach
 den Grundsätzen von §§ 13-15 verantwortlich.
 2
 Ist für die konzessions- oder bewilligungspflichtige Tätigkeit gleichzeitig ein
-Baubewilligungsverfahren notwendig, so erfolgt die Koordination nach den Bestimmungen des Planungs- und Baugesetzes12 und der Vollzugsverordnung zum
-Planungs- und Baugesetz.13
+Baubewilligungsverfahren notwendig, so erfolgt die Koordination nach den Bestimmungen des Planungs- und Baugesetzes13 und der Vollzugsverordnung zum
+Planungs- und Baugesetz.14
 3
 Ist kein Baubewilligungsverfahren erforderlich, so koordiniert das Amt für
 Raumentwicklung nach den Grundsätzen von §§ 13-15.
 1
 
-§ 13 14
+§ 13 15
 
 b) Verfahren
 
@@ -211,7 +213,7 @@ Rahmenkonzessionsgesuch erhobenen Einsprachen an das Volkswirtschaftsdepartement
 3
 Die koordinierende Behörde berücksichtigt bei ihren Entscheiden die Entscheide der anderen zuständigen Instanzen.
 
-§ 14 15
+§ 14 16
 
 c) Entscheid
 
@@ -242,7 +244,7 @@ Nutzung des Bergregals oder des Untergrundes sowie die Einsprachen zusammen mit 
 215.111
 Sämtliche Entscheide sind den Parteien gleichzeitig zuzustellen.
 Gegen die Entscheide über das Gesuch für die Nutzung des Bergregals oder
-des Untergrundes sowie gegen Einspracheentscheide kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege16 Beschwerde erhoben
+des Untergrundes sowie gegen Einspracheentscheide kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege17 Beschwerde erhoben
 werden.
 2
 3
@@ -300,7 +302,7 @@ Verordnung umschriebenen Punkte geregelt sein.
 Die Bewilligung für Vorbereitungsmassnahmen muss zusätzlich die Art der
 Wiederherstellung und Rekultivierung regeln.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 5
 
@@ -311,7 +313,7 @@ IV. Gebühren und Abgaben
 1. Gebühren
 
 Für die Festsetzung der Gebühren ist die Gebührenordnung für die Verwaltung
-und die Rechtspflege im Kanton Schwyz vom 20. Januar 197517 massgebend.
+und die Rechtspflege im Kanton Schwyz vom 20. Januar 197518 massgebend.
 § 21
 
 2. Einmalige Abgabe
@@ -339,7 +341,7 @@ von Kavernen und Stollen sowie andere Bauten und Anlagen im Rahmen von
 § 44 Abs. 2 VBNU nach den Kriterien in § 42 VBNU fest.
 
 V. Schluss- und Übergangsbestimmungen
-§ 23 18
+§ 23 19
 
 1. Geplante und bestehende Nutzungen
 
@@ -353,57 +355,59 @@ einzureichen.
 
 2. Inkrafttreten
 
-Diese Verordnung tritt am 1. Juli 2000 in Kraft.19
+Diese Verordnung tritt am 1. Juli 2000 in Kraft.20
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
 
 1
-
-GS 19-615 mit Änderung vom 18. Juni 2008 (VVzPBG, GS 22-19b).
-SRSZ 215.110.
-3
-Fassung vom 18. Juni 2008.
+GS 19-615 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19b) und vom 7. Dezember
+2010 (Anpassung StPO und JV, GS 22-131k).
 2
+SRSZ 215.110.
 
 6
 
 215.111
-4
+3
 
 Fassung vom 18. Juni 2008.
+Fassung vom 18. Juni 2008.
+5
 Abs. 2 in der Fassung vom 18. Juni 2008.
 6
 Abs. 3 in der Fassung vom 18. Juni 2008.
 7
-SRSZ 400.100.
+Abs. 2 und 3 in der Fassung vom 7. Dezember 2010.
 8
 SRSZ 400.100.
 9
-SRSZ 234.110.
-10
-SRSZ 232.110.
-11
-Abs. 1 und 3 in der Fassung vom 18. Juni 2008.
-12
 SRSZ 400.100.
-13
-SRSZ 400.111.
-14
-Abs. 2 in der Fassung vom 18. Juni 2008.
-15
-Abs. 2 und 3 in der Fassung vom 18. Juni 2008.
-16
+10
 SRSZ 234.110.
+11
+SR 272.
+12
+Abs. 1 und 3 in der Fassung vom 18. Juni 2008.
+13
+SRSZ 400.100.
+14
+SRSZ 400.111.
+15
+Abs. 2 in der Fassung vom 18. Juni 2008.
+16
+Abs. 2 und 3 in der Fassung vom 18. Juni 2008.
 17
-SRSZ 173.111.
+SRSZ 234.110.
 18
-Abs. 1 und 2 in der Fassung vom 18. Juni 2008.
+SRSZ 173.111.
 19
-Abl 2000 851; Änderung vom 18. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1323) in Kraft
-getreten.
-5
+Abs. 1 und 2 in der Fassung vom 18. Juni 2008.
+20
+Abl 2000 851; Änderungen vom 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1323) und
+vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+4
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 7
