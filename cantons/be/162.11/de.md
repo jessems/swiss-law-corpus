@@ -1,690 +1,904 @@
 ---
 jurisdiction: "BE"
 number: "162.11"
-title: "Geschäftsreglement des Obergerichts des Kantons Bern"
+title: "Organisationsreglement des Obergerichts"
 lang: "de"
-version: "2000-03-27"
-source: "https://www.lexfind.ch/tolv/123856/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22276"
 format: "pdf"
 ---
 
 162.11
-9. Dezember 1996
+23. Dezember 2010
 
-Geschäftsreglement des Obergerichts des Kantons Bern
+Organisationsreglement des Obergerichts
+(OrR OG)
 Das Obergericht des Kantons Bern,
-in Ausführung von Artikel 10 Ziffer 3 und Artikel 17 des Gesetzes vom 14. März 1995 über die
-Organisation der Gerichtsbehörden in Zivil- und Strafsachen [Aufgehoben durch G vom 11. 6. 2009 über die
-Organisation der Gerichtsbehörden und der Staatsanwaltschaft; BSG 161.1] (GOG),
+in Ausführung von Artikel 12 und Artikel 38 Absatz 2 Buchstabe b des Gesetzes vom 11. Juni 2009 über
+die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG [BSG 161.1]),
 beschliesst:
-I. Plenum, Abteilungen, Unterabteilungen und Kammern
+1. Stellung und Führung
 Art. 1
-Plenum
-1 Das Plenum des Obergerichts fasst seine Beschlüsse mit der absoluten Mehrheit der gültig
+1 Das Obergericht ist in der Rechtsprechung unabhängig und nur dem Recht verpflichtet.
+2 Im Rahmen der gesetzlichen Vorgaben und unter Vorbehalt der Aufgaben und Befugnisse der
 
-abgegebenen Stimmen, wobei die Präsidentin oder der Präsident mitstimmt.
-2 Wenn für die vom Obergericht zu treffenden Wahlen mehrere Vorschläge vorliegen, so müssen die
+Justizleitung verwaltet es sich und die unter seiner Aufsicht stehenden Gerichtsbehörden selbst. Dabei
+beachten seine Leitungsorgane sinngemäss die Grundsätze der Führungs-, Leistungs- und
+Kostenorientierung gemäss Artikel 3 Absatz 2, 4 und 5 des Gesetzes vom 26. März 2002 über die
+Steuerung von Finanzen und Leistungen (FLG) [BSG 620.0].
+3 Die Leitungsorgane des Obergerichts sprechen sich bei Bedarf mit denjenigen des Verwaltungsgerichts
 
-Wahlen in geheimer Abstimmung vorgenommen werden. Die Bestimmung der Vizepräsidentin oder des
-Vizepräsidenten des Obergerichts erfolgt stets in geheimer Wahl.
-3 Stimmenthaltungen, leere oder ungültige Stimmen werden zur Festsetzung des absoluten Mehrs nicht
+und der Generalstaatsanwaltschaft ab.
+4 Das Obergericht bekennt sich gegen innen und aussen zum Grundsatz der Transparenz und zum Recht
 
-gezählt.
-4 Wenn keine oder keiner der Kandidierenden das absolute Mehr erhalten hat, so erfolgt ein zweiter
-
-Wahlgang zwischen den beiden mit den höchsten Stimmenzahlen.
-5 Die Anciennität begründet keinen Wahlanspruch.
-6 Das Plenum befindet bei seinen Beschlüssen gleichzeitig über die Bekanntgabe des Inhaltes an die
-
-Mitarbeiterinnen und Mitarbeiter des Obergerichts. Bei Zirkulationsbeschlüssen des Plenums entscheidet
-das Präsidium (Art. 16) in klaren und die Leitung des Obergerichts in zweifelhaften Fällen bezüglich der
-Bekanntgabe.
+auf Information, unter Beachtung des Amtsgeheimnisses und des Datenschutzes.
+2. Organe der Gerichtsleitung
+2.1 Präsidium
 Art. 2
-Mitteilungen an die Mitglieder
-1 Allen Mitgliedern des Obergerichts ist von der Kanzlei auf dem Zirkulationsweg von folgenden
+Präsidentin oder Präsident
+1 Die Präsidentin oder der Präsident nimmt die Aufgaben gemäss Artikel 37 GSOG wahr, insbesondere
 
-Schriftstücken Kenntnis zu geben:
 a
 
-Kreisschreiben des Bundesgerichts oder seiner Abteilungen, des Bundesrates und der
-eidgenössischen Departemente, des Regierungsrates und seiner Direktionen sowie weiteren
-Erlassen und Mitteilungen von allgemeinem Interesse, die nicht der eidgenössischen oder
-kantonalen Gesetzessammlung oder im Amtsblatt des Kantons Bern veröffentlicht werden;
+vertritt sie oder er die Zivil-, Straf- und Jugendgerichtsbarkeit des Kantons Bern nach aussen,
 
 b
 
-Verwaltungsbericht des Obergerichts;
+vertritt sie oder er die Zivil-, Straf- und Jugendgerichtsbarkeit des Kantons Bern in der
+Justizleitung und informiert über deren Beschlüsse,
 
 c
 
-Verwaltungsbericht des Regierungsrates und der Gerichtsbehörden des Kantons Bern;
+beruft sie oder er die Sitzungen des Plenums, der Geschäftsleitung und der erweiterten
+Geschäftsleitung ein und leitet diese,
 
 d
 
-Kreisschreiben des Obergerichts oder seiner Abteilungen.
+führt sie oder er die Generalsekretärin oder den Generalsekretär, die Fachverantwortliche oder
+den Fachverantwortlichen für Ressourcen sowie die Leitung Controlling.
 
-2 Jedem Mitglied ist auf Verlangen ein Exemplar oder eine Kopie der in Absatz 1 genannten Schriftstücke
+2 Sie oder er kann von den Präsidentinnen und Präsidenten der Abteilungen Berichte einfordern und
 
-auszuhändigen. Der Verwaltungsbericht des Obergerichts und der Justiz-, Gemeinde- und
-Kirchendirektion des Kantons Bern werden jeder Oberrichterin und jedem Oberrichter ausgehändigt.
+ihnen in administrativen Belangen Weisungen erteilen.
+3 Sie oder er erstattet dem Plenum jährlich Bericht über ihre oder seine Tätigkeit.
+4 Sie oder er wird im Umfange seiner oder ihrer Leitungsfunktionen von den Aufgaben in der
+
+Rechtsprechung entlastet.
 Art. 3
-Verwaltungsbericht des Obergerichts
-Auf Ende Januar jedes Jahres melden die einzelnen Abteilungen, Unterabteilungen und Kammern der
-Präsidentin oder dem Präsidenten des Obergerichts ihre Anregungen für den dem Grossen Rat zu
-erstattenden Bericht (Art. 19 Abs. 2 GOG [Aufgehoben durch G vom 11. 6. 2009 über die Organisation der
-Gerichtsbehörden und der Staatsanwaltschaft; BSG 161.1] ), insbesondere festgestellte Mängel und
-wünschbare Verbesserungen in der Rechtspflege oder Gesetzgebung.
+Vizepräsidentin oder Vizepräsident
+1 Die Vizepräsidentinnen oder die Vizepräsidenten vertreten und unterstützen die Präsidentin oder den
+
+Präsidenten bei der Aufgabenerfüllung.
+2 Sie oder er wird im Umfang ihrer oder seiner Leitungsfunktionen von den Aufgaben in der
+
+Rechtsprechung entlastet.
+2.2 Plenum
 
 Art. 4
-Abteilungen, Unterabteilungen und Kammern
-1 Die Präsidentinnen oder Präsidenten der Abteilungen, Unterabteilungen und Kammern werden vom
+Aufgaben und Befugnisse
+1 Das Plenum nimmt die Aufgaben gemäss Artikel 38 Absatz 2 GSOG wahr.
+2 Es legt für die Präsidentin oder den Präsidenten und die Vizepräsidentinnen und Vizepräsidenten des
 
-Obergericht auf je drei Jahre gewählt.
-2 Diesen Präsidentinnen und Präsidenten steht es frei, die Mitglieder mit dem Präsidium einzelner
+Obergerichts die Entlastung von den Aufgaben in der Rechtsprechung fest.
+3 Es stellt der Justizkommission des Grossen Rates Antrag auf Einleitung des Abberufungsverfahrens für
 
-Sitzungen zu beauftragen.
-Art. 5 [Fassung vom 14. 1. 2000]
-Appellationshof und Strafkammern
-1 Der Appellationshof setzt sich aus einer deutsch- sowie einer französisch- / deutschsprachigen
+Mitglieder des Obergerichts.
+4 Es entscheidet über Geschäfte, die ihm von den Abteilungen oder der Geschäftsleitung unterbreitet
 
-Zivilkammer zusammen.
-2 Der Strafabteilung gehören eine deutschsprachige Strafkammer sowie zwei französisch- /
+werden.
+5 Es kann der Justizleitung Anliegen unterbreiten.
 
-deutschsprachige Strafkammern an.
+Art. 5
+Einberufung
+1 Das Plenum wird von der Präsidentin oder vom Präsidenten einberufen.
+2 Die Einberufung können ausserdem verlangen
+
+a
+
+die Geschäftsleitung,
+
+b
+
+eine Abteilung,
+
+c
+
+mindestens sechs Gerichtsmitglieder.
+
+3 Die Mitglieder des Gerichts werden schriftlich zu den Sitzungen eingeladen.
+4 Die Einladung mit der Traktandenliste ist in der Regel mindestens fünf Kalendertage vor dem
+
+Sitzungstag zuzustellen. Allfällige Unterlagen sind der Einladung beizufügen oder zur Einsicht aufzulegen.
 Art. 6
-Aufteilung der Mitglieder
-Das Obergericht verteilt seine Mitglieder alle drei Jahre auf die Abteilungen, Unterabteilungen und
-Kammern. In der Zwischenzeit nötig werdende Versetzungen sind für den Rest der Amtsdauer
-vorzunehmen.
-Art.7
-Übertritt
-Wird ein Sitz frei, so ist ein Übertritt aus einer anderen Abteilung, Unterabteilung oder Kammer erst auf
-den Zeitpunkt des Amtsantrittes der Nachfolgerin oder des Nachfolgers zulässig.
+Wahlvorschläge
+1 Der Vorschlag an den Grossen Rat betreffend die Wahl der Präsidentin oder des Präsidenten setzt in
+
+der Regel voraus, dass die betreffende Person die Funktion der Abteilungspräsidentin oder des
+Abteilungspräsidenten ausgeübt hat.
+2 Die Präsidentin oder der Präsident legt die Frist für die Einreichung von Wahlvorschlägen fest.
+3 Wählbar sind nur Kandidatinnen und Kandidaten, deren Kandidatur allen Mitgliedern des Gerichts
+
+zusammen mit der Einladung zur Wahlversammlung bekannt gegeben worden ist.
+Art. 7
+Wahlverfahren
+1 Das Plenum nimmt seine Wahlen nach Massgabe von Artikel 46 GSOG vor.
+2 Die Wahlen erfolgen in der Regel geheim.
+3 Stimmenthaltungen, leere oder ungültige Stimmen werden zur Bestimmung des absoluten Mehrs nicht
+
+gezählt.
+4 Erreicht niemand das absolute Mehr, so scheidet nach jedem Wahlgang die Kandidatin oder der
+
+Kandidat mit der geringsten Stimmenzahl aus.
+5 Bei Stimmengleichheit im letzten Wahlgang entscheidet das Los.
+
 Art. 8
-Präsidien
-1 Ein Mitglied des Obergerichts kann nicht gleichzeitig Präsidentin oder Präsident zweier Abteilungen,
+Beschlussfassung
+1 Das Plenum fasst seine Beschlüsse nach Massgabe von Artikel 46 GSOG.
+2 Stimmenthaltungen, leere oder ungültige Stimmen werden zur Bestimmung des absoluten Mehrs nicht
 
-Unterabteilungen oder Kammern sein. Ausgenommen ist die Verbindung des Präsidiums der
-Anklagekammer mit demjenigen einer Strafkammer oder des Präsidiums einer Zivil- oder Strafkammer mit
-demjenigen des Plenums der betreffenden Abteilung.
-2 Anwaltskammer, Aufsichtskammer, Prüfungskommission für Fürsprecher und Rekurskommission für
+gezählt.
+3 Über die Anwendung des Zirkulationsverfahrens entscheidet das Präsidium. Die Beschlussfassung auf
 
-fürsorgerische Freiheitsentziehungen gelten nicht als Unterabteilungen im Sinne von Absatz 1.
+dem Zirkulationsweg ist ausgeschlossen, wenn eine Abteilung oder mindestens sechs Mitglieder des
+Obergerichts die Diskussion eines Geschäftes verlangen.
+
+4 Für die Anstellung der Generalsekretärin oder des Generalsekretärs sowie für die Anstellung der oder
+
+des Fachverantwortlichen für Ressourcen erarbeitet die Geschäftsleitung einen Vorschlag zuhanden des
+Plenums.
+2.3 Geschäftsleitung
 Art. 9
-Geschäftsverteilung
-1 Jede Abteilung regelt die Zuteilung der Geschäfte selber. Besteht eine Abteilung aus mehreren
+Aufgaben
+1 Die Geschäftsleitung ist verantwortlich für die Gerichtsverwaltung und zuständig für alle
 
-Unterabteilungen oder Kammern, so ist auf eine gleichmässige Verteilung auf dieselben und innerhalb
-derselben auf eine gleichmässige Belastung der einzelnen Mitglieder zu achten.
-2 Für die Verteilung der Geschäfte ist grundsätzlich der Zeitpunkt ihres Einlangens massgebend.
-3 Die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident des Obergerichts, die
-
-Mitglieder der kantonalen Aufsichtsbehörde in Betreibungs- und Konkurssachen und der Anklagekammer,
-die Präsidentin oder der Präsident des Kassationshofes sowie die Präsidentin oder der Präsident und die
-Vizepräsidentinnen oder Vizepräsidenten der Rekurskommission für fürsorgerische Freiheitsentziehung
-sind angemessen zu entlasten.
-Art. 10
-Geschäfte in französischer Sprache
-1 Zur Instruktion oder zum Referat werden Geschäfte einer Oberrichterin oder einem Oberrichter
-
-französischer Muttersprache zugeteilt, wenn eine der nachfolgenden Voraussetzungen gegeben ist:
-
-1. Verhandlungssprache ist nach gesetzlicher Vorschrift (Art. 6 der Kantonsverfassung [Fassung
-vom 17. 11. 1997]; Art. 121 ZPO [Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur
-Strafprozessordnung und zur Jugendstrafprozessordnung; BSG 271.1]; Art. 2 und 3 Verordnung über
-die Sprachenregelung in der Gerichts- und Justizverwaltung des Amtsbezirks Biel vom 18.
-Oktober 1995 [BSG 152.381]) französisch;
-2. beide Parteien wünschen, dass die Verhandlung in französischer Sprache geführt wird;
-3. eine Partei wünscht Verhandlung in französischer Sprache und die andere Partei stimmt auf
-Anfrage zu.
-2 Die Einreichung einer Rechtsschrift in französischer Sprache begründet die widerlegbare Vermutung,
-
-dass die betreffende Partei Verhandlung in französischer Sprache wünscht.
-3 Erscheint die Zuteilung eines Geschäftes fraglich, klärt, solange das Geschäft noch keiner Kammer
-
-zugeteilt ist, die Präsidentin oder der Präsident der Abteilung oder Unterabteilung ab, ob eine der
-vorstehenden Voraussetzungen gegeben ist. Ist ein Geschäft bereits zugeteilt, ist die entsprechende
-Abklärung Sache der Instruktionsrichterin oder des Instruktionsrichters, der Referentin oder des
-Referenten.
-4 Ist das Vorliegen einer der Voraussetzungen unter zwei Kammern, unter den Parteien oder zwischen
-
-der befassten Kammer und einer Partei streitig, so entscheidet die Präsidentin oder der Präsident der
-Abteilung oder Unterabteilung.
-5 Spielt in einem Verfahren vor einer deutschsprachigen Kammer die französische Sprache eine
-
-wesentliche Rolle, so stellt sich auf Wunsch der befassten Kammer ein französischsprachiges Mitglied zur
-Mitwirkung zur Verfügung. [Fassung vom 14. 1. 2000]
-Art. 11
-Sitzungstage
-1 Jede Unterabteilung und Kammer setzt ihre Sitzungstage selber fest.
-2 Die Sitzungen der Zivil- und Strafkammern wie auch der übrigen Unterabteilungen, der Plena (Art. 12
-
-GOG [Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
-Staatsanwaltschaft; BSG 161.1] ) und des Gesamtgerichts werden von den jeweiligen Präsidentinnen oder
-Präsidenten nach Bedarf angeordnet.
-Art. 12
-Zirkulationsbeschlüsse
-1 Geschäfte, über die ohne Anwesenheit der Parteien verhandelt wird, können auf dem Zirkulationsweg
-
-behandelt werden. Die Obergerichtsschreiberin oder der Obergerichtsschreiber und die
-Kammerschreiberinnen oder Kammerschreiber können dabei zur Mitarbeit beigezogen werden.
-2 Die schriftlichen Entscheide nennen im Eingang den Sitzungstag, die urteilenden Richterinnen und
-
-Richter sowie die Gerichtsschreiberin oder den Gerichtsschreiber.
-3 Auf Antrag eines Mitgliedes ist über jedes Geschäft in mündlicher Verhandlung zu entscheiden.
-
-Art. 13
-Stellvertretung
-1 Für Mitglieder, die verhindert sind, an den Verhandlungen teilzunehmen, sind Mitglieder einer andern
-
-Unterabteilung oder Kammer beizuziehen.
-2 Bei Ausstand, Ablehnung oder andern Streitfällen bezeichnet die Präsidentin oder der Präsident des
-
-Obergerichts das Ersatzmitglied.
-3 Stellvertretungen für längere Zeit ordnet die Leitung des Obergerichts an.
-
-Art. 14
-Ferienordnung
-1 Jede Unterabteilung und Kammer regelt die Ferien ihrer Mitglieder selber. Die zuständige Präsidentin
-
-oder der zuständige Präsident ist bei Ferienabwesenheit eines Mitgliedes verantwortlich für den
-kontinuierlichen Geschäftsgang, soweit erforderlich unter Beizug von Suppleantinnen oder Suppleanten.
-2 Die Leitung des Obergerichts führt die Ferienliste für die Mitglieder des Obergerichts.
-
-Art. 15
-Kleidung
-1 Die Richterinnen und Richter sowie die Protokollführerinnen und Protokollführer erscheinen zu den
-
-Hauptverhandlungen in dunkler Kleidung.
-2 In besonderen Fällen (z. B. bei Augenscheinen) kann die Kammerpräsidentin oder der
-
-Kammerpräsident andere Anordnungen treffen.
-3 Vorbehalten sind ferner abweichende Regelungen für diejenigen Gerichte, denen nebenamtliche
-
-Mitglieder angehören.
-4 Die Anwältinnen und Anwälte haben zu den Verhandlungen in schicklicher Kleidung zu erscheinen.
-
-II. Präsidium, Vizepräsidium und Leitung des Obergerichts
-Art. 16
-Präsidium
-Der Präsidentin oder dem Präsidenten des Obergerichts obliegen:
+Angelegenheiten, die nicht einem andern Organ zugewiesen sind, insbesondere für die Geschäfte gemäss
+Artikel 39 Absatz 2 GSOG. Weiter obliegt ihr:
 a
 
-Die Vertretung des Obergerichts nach aussen;
+die Festlegung der Aufgaben der Vizepräsidien,
 
 b
 
-die Erledigung der ihr oder ihm nach Gesetz und Dekret zugewiesenen Aufgaben;
+die Genehmigung von Reglementen der unter der Aufsicht des Obergerichts stehenden
+Gerichtsbehörden,
 
 c
 
-der Vollzug und die Überwachung der in ihren oder seinen Aufgabenbereich fallenden
-Beschlüsse des Plenums und der Leitung des Obergerichts;
+die Bewilligung von Nebenbeschäftigungen und öffentlichen Ämtern des Personals des
+Obergerichts sowie der Mitglieder der beaufsichtigten Gerichtsbehörden (Art. 30 Abs. 2 Bst. b
+GSOG),
 
 d
 
-die Verbindung zum Grossen Rat und dessen Kommissionen sowie zum Regierungsrat und
-dessen Direktionen;
+der Erlass von Weisungen und Kreisschreiben zu Fragen der Gerichtsverwaltung und die
+Kontrolle der Umsetzung,
 
 e
 
-die Verbindung zu den Kreis- und Untersuchungsrichterämtern und der Staatsanwaltschaft im
-Kanton Bern sowie zu den Ober- und Kantonsgerichten anderer Kantone;
+die Verabschiedung der Strategie des Obergerichts und des Konzepts über die Aufsicht und das
+Controlling zuhanden des Plenums,
 
 f
 
-die Verbindung zu schweizerischen und bernischen Vereinigungen der Richterinnen und Richter,
-Anwältinnen und Anwälte
+die Zuteilung von Gerichtsschreiberinnen und Gerichtsschreibern auf die Abteilungen,
 
 g
 
-die Betreuung des Informationswesens nach aussen und der Vernehmlassungen;
+die Festlegung der Grundsätze betreffend Registratur, Dossierführung und Archivierung,
 
 h
 
-der Vorsitz bei den Sitzungen des Plenums, der Leitung des Obergerichts und dessen
-Ausschuss sowie die Vorbereitung der zu behandelnden Geschäfte;
+die Umsetzung der Beschlüsse der Justizleitung betreffend Finanzen und Rechnungswesen,
 
 i
 
-die Vertretung der Vizepräsidentin oder des Vizepräsidenten.
-
-Art.17
-Vizepräsidium
-Der Vizepräsidentin oder dem Vizepräsidenten des Obergerichts obliegen:
-a
-
-die Aufsicht über die Verwaltungsangelegenheiten des Obergerichts (Personelles, Rechnungs-,
-Bauwesen usw.);
-
-b
-
-der Vollzug und die Überwachung der in ihren oder seinen Aufgabenbereich fallenden
-Beschlüsse des Plenums und der Leitung des Obergerichts;
-
-c
-
-das Ausbildungswesen, soweit es nicht Sache der Abteilungen ist;
-
-d
-
-der Sicherheitsdienst;
-
-e
-
-die Betreuung des Informationswesens innerhalb des Obergerichts;
-
-f
-
-die Vertretung der Präsidentin oder des Präsidenten.
-
-Art. 18
-Leitung
-1 Die Leitung des Obergerichts ist zuständig für:
-
-a
-
-Allgemeine Justizverwaltungsangelegenheiten;
-
-b
-
-Fragen der oberinstanzlichen Rechtsprechung, soweit sie nicht in die Zuständigkeit der
-Abteilungen und Unterabteilungen fallen;
-
-c
-
-die Geschäftsverteilung, soweit sie nicht Sache der Abteilungen ist (Art. 9);
-
-d
-
-Personalfragen;
-
-e
-
-die Anstellung der Leiterin oder des Leiters Zentrale Dienste, der Kammerschreiberinnen und schreiber sowie der Kanzleiangestellten;
-
-f
-
-Fragen der Information und Repräsentation;
-
-g
-
-Fragen der Gesetzgebung;
-
-h
-
-dringliche Beschlüsse des Obergerichts;
-
-i
-
-die Abfassung des Geschäftsberichtes;
+die Gewährleistung einer den Bedürfnissen angepassten Weiterbildung,
 
 k
 
-die Behandlung der Bau-, Verwaltungs- und Organisationsfragen und die Beschlussfassung im
-Kreditwesen;
+die Verabschiedung eines Sicherheitskonzepts und der Hausordnung.
 
-l
+2 Sie kann die Erledigung von Geschäften und Aufgaben an das Generalsekretariat, die
 
-die Ernennung von Delegierten und Kommissionen zur Betreuung einzelner, zeitlich und sachlich
-abgrenzbarer Angelegenheiten;
+Fachverantwortliche oder den Fachverantwortlichen für Ressourcen sowie an besondere Kommissionen
+übertragen.
+Art. 10
+Einberufung und Abstimmung
+1 Die Präsidentin oder der Präsident beruft die Sitzungen der Geschäftsleitung ein und leitet diese.
+2 Jedes Mitglied der Geschäftsleitung kann beim Präsidium die Einberufung einer Sitzung oder die
 
-m weitere ihr vom Plenum zugewiesene Aufgaben.
-2 Vorbehalten bleiben die Zuständigkeiten der Obergerichtsschreiberin oder des Obergerichtsschreibers
+Traktandierung eines Geschäfts verlangen.
+3 Die Mitglieder der Geschäftsleitung werden zu den Sitzungen schriftlich und unter Angabe der
 
-und der Leiterin oder des Leiters Zentrale Dienste gemäss Abschnitt IV und V.
-3 Die Präsidentin oder der Präsident leitet die Sitzungen.
-4 Ist die Präsidentin oder der Präsident einer Abteilung verhindert, an einer Sitzung der Leitung des
+Traktanden eingeladen. Allfällige Unterlagen werden der Einladung beigelegt oder zur Einsicht aufgelegt.
+4 Zu den Sitzungen der Geschäftsleitung können bei Bedarf weitere interne oder externe Personen mit
 
-Obergerichtes teilzunehmen, so hat eine Stellvertreterin oder ein Stellvertreter aus der entsprechenden
-Abteilung mit den nötigen Weisungen daran teilzunehmen.
-5 Die Leitung des Obergerichts ist beschlussfähig, wenn wenigstens drei Mitglieder anwesend sind. Für
+beratender Stimme beigezogen werden.
+5 Die Geschäftsleitung trifft ihre Entscheide, Beschlüsse und Wahlen nach Massgabe von Artikel 46
 
-die Beschlussfassung gilt Artikel 1 Absatz 1 und 3 dieses Reglementes sowie Artikel 9 Absatz 3 GOG
-[Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft;
-BSG 161.1] .
-6 Die Obergerichtsschreiberin oder der Obergerichtsschreiber führt das Protokoll und bringt es den
+GSOG. Artikel 7 und 8 sind sinngemäss anwendbar.
+6 In Belangen der Fachaufsicht sind ausschliesslich die Präsidentin oder der Präsident sowie die
 
-Mitgliedern des Obergerichts zur Kenntnis. Die Mitarbeiterinnen und Mitarbeiter werden mit einem
-Protokollauszug bedient.
-Art. 19
-Leitungsausschuss
-1 Die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident des Obergerichts
+Abteilungspräsidentinnen und Abteilungspräsidenten stimmberechtigt.
+2.4 Erweiterte Geschäftsleitung
+Art. 11
+Aufgaben
+1 Die Erweiterte Geschäftsleitung ist das instanzenübergreifende Koordinationsorgan der Zivil-, Straf- und
 
-bilden den Leitungsausschuss. Sie ziehen bei Bedarf die Obergerichtsschreiberin oder den
-Obergerichtsschreiber und die Leiterin oder den Leiter Zentrale Dienste bei. Diese haben beratende
-Stimme.
-2 Der Ausschuss bereitet die Sitzungen der Obergerichtsleitung vor. Er tritt unter der Leitung der
+Jugendgerichtsbarkeit.
+2 Sie sorgt für den Informationsfluss und die Abstimmung der Interessen zwischen dem Obergericht und
 
-Obergerichtspräsidentin oder des Obergerichtspräsidenten zu diesem Zweck und zur gegenseitigen
-Orientierung in der Regel einmal pro Monat zusammen.
-3 Bei Bedarf wird ein Protokoll geführt.
+den unter seiner Aufsicht stehenden Gerichtsbehörden.
 
-III. Aufsichtskammer und Kommissionen
-Art. 20
-Aufsichtskammer
-1 Für die Beaufsichtigung der unteren Organe der Zivil- und Strafrechtspflege (Art. 8 Abs. 2 GOG
+3 Sie erarbeitet und diskutiert Grundlagen, auf deren Basis das Obergericht seine Leitungsfunktionen
 
-[Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft;
-BSG 161.1] ) bestellt das Obergericht bei der Verteilung seiner Mitglieder auf die Abteilungen,
+wahrnehmen kann.
+4 Sie sorgt für eine einheitliche Geschäftsführung in den Regionen.
 
-Unterabteilungen und Kammern (Art. 6) eine Aufsichtskammer aus fünf Mitgliedern. Die
-Obergerichtspräsidentin oder der Obergerichtspräsident hat von Amtes wegen Einsitz.
-2 Dieser Kammer obliegen insbesondere:
+Art. 12
+Einberufung und Beschlussfassung
+1 Die Präsidentin oder der Präsident des Obergerichts beruft die Sitzungen ein und leitet diese.
+2 Jedes Mitglied kann beim Präsidium die Einberufung einer Sitzung oder die Traktandierung eines
+
+Geschäfts verlangen.
+3 Die Mitglieder werden zu den Sitzungen schriftlich und unter Angabe der Traktanden eingeladen.
+
+Allfällige Unterlagen werden der Einladung beigelegt oder zur Einsicht aufgelegt.
+4 Zu den Sitzungen können bei Bedarf weitere interne oder externe Personen mit beratender Stimme
+
+beigezogen werden.
+5 Die Erweiterte Geschäftsleitung fasst ihre Beschlüsse nach Massgabe von Artikel 46 GSOG und Artikel
+
+8. Über die Anwendung des Zirkulationsverfahrens entscheidet das Präsidium.
+2.5 Generalsekretariat
+Art. 13
+Aufgaben
+1 Die Generalsekretärin oder der Generalsekretär organisiert und leitet das Generalsekretariat.
+2 Sie oder er unterstützt mit ihren oder seinen Mitarbeiterinnen und Mitarbeitern die übrigen Organe der
+
+Gerichtsleitung bei der Aufgabenerfüllung. Sie oder er bereitet die Geschäfte des Präsidiums, des
+Plenums, der Geschäftsleitung und der Erweiterten Geschäftsleitung vor und setzt deren Beschlüsse um.
+3 Sie oder er
 
 a
 
-die Prüfung der Inspektionsberichte des Justizinspektorates; sie kann solche Berichte auch
-selber anfordern;
+erledigt das administrative Tagesgeschäft der Leitungsorgane und führt deren Sekretariat,
 
 b
 
-die Prüfung aller organisatorischen, administrativen und personellen Fragen im Zusammenhang
-mit der Tätigkeit der untern Gerichtsbehörden;
+ist verantwortlich für das Protokoll der Sitzungen des Plenums, der Geschäftsleitung und der
+Erweiterten Geschäftsleitung,
 
 c
 
-die Ausarbeitung von Gehaltsanträgen bezüglich der Gerichtspräsidentinnen und -präsidenten,
-Prokuratorinnen und Prokuratoren, Untersuchungsrichterinnen und -richter;
+koordiniert die Berichterstattung über die Zivil-, Straf- und Jugendgerichtsbarkeit,
 
 d
 
-die Erhebung und Prüfung der Nebenbeschäftigungen der dem Obergericht unterstellten
-Justizpersonen;
+erstellt den Geschäftsbericht,
 
 e
 
-die Behandlung weiterer ihr vom Obergericht oder von der Obergerichtspräsidentin oder dem
-Obergerichtspräsidenten unterbreiteten Geschäfte.
-
-3 Als Spruchbehörde entscheidet die Aufsichtskammer in folgenden Fällen: [Absatz 3 Fassung vom 17. 11.
-
-1997]
-
-a
-
-im Beschwerdeverfahren gemäss Artikel 18 GOG [Aufgehoben durch G vom 11. 6. 2009 über die
-Organisation der Gerichtsbehörden und der Staatsanwaltschaft; BSG 161.1] ;
-
-b
-
-im Ausstands- und Beschwerdeverfahren gegen das Haftgericht gemäss Artikel 31 des Gesetzes
-vom 6. Oktober 1940 betreffend die Einführung des Schweizerischen Strafgesetzbuches
-[Aufgehoben durch G vom 9. 4. 2009 über das kantonale Strafrecht; BSG 311.1] (Art. 30 ff. bzw. 327
-ff. StrV [Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1]);
-
-c
-
-im Administrativverfahren gemäss Artikel 45 und 45 a des Gesetzes vom 5. November 1992 über
-das öffentliche Dienstrecht [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01]
-(Personalgesetz, PG). Gegen eine vorläufige Einstellung im Amt (Art. 45 a PG) kann innert 30
-Tagen schriftlich und begründet Beschwerde beim Plenum des Obergerichts geführt werden.
-
-4 Die Kammer wird von der Präsidentin oder dem Präsidenten nach Bedarf zu Sitzungen
-
-zusammengerufen. Sie kann Beschlüsse auch auf dem Zirkulationsweg fassen.
-5 Die Kammer stellt die erforderlichen Anträge an das Obergericht. Vorbehalten bleiben die gesetzlichen
-
-Zuständigkeiten der Obergerichtspräsidentin oder des Obergerichtspräsidenten, des Plenums der
-Strafabteilung, der Anklagekammer, der Generalprokuratur und der Justiz-, Gemeinde- und
-Kirchendirektion sowie des Regierungsrates.
-Art. 21
-Bibliothekskommission
-1 Das Obergericht bestellt jeweils anlässlich der Zusammensetzung seiner Abteilungen, Unterabteilungen
-
-und Kammern (Art. 6) eine Bibliothekskommission aus fünf Mitgliedern.
-2 Die Bibliothekskommission verwaltet den Kredit für die Bibliothek des Obergerichts, verlangt jährlich die
-
-nötigen Kredite, entscheidet über Bücheranschaffungen und regelt und überwacht die Benützung der
-Bibliothek. Sie sorgt dafür, dass die wichtigsten Veröffentlichungen jedem Mitglied des Obergerichts in
-seinem Arbeitszimmer zur Verfügung stehen.
-Art. 22
-EDV-Kommission
-1 Die EDV-Kommission wird durch ein Mitglied des Obergerichts präsidiert. Neben der am Obergericht
-
-eingesetzten EDV-Fachperson haben die Obergerichtsschreiberin oder der Obergerichtsschreiber sowie
-die Leiterin oder der Leiter Zentrale Dienste von Amtes wegen Einsitz.
-2 Der Kommission obliegen insbesondere:
-
-a
-
-die Bewirtschaftung des EDV-Budgets;
-
-b
-
-die Abdeckung laufender EDV-Bedürfnisse, wie namentlich Schutz des Systems vor Virenbefall
-und Fremdzugriffen;
-
-c
-
-die Evaluation neuer Programme oder Systeme;
-
-d
-
-die Aus- und Weiterbildung der erforderlichen EDV-Fachkräfte;
-
-e
-
-die Formulierung und Umsetzung mittel- und langfristige Ziele zur Gewährleistung einer
-zeitgemässen EDV-Infrastruktur.
-
-3 Sie pflegt engen Kontakt mit dem Informatikkoordinator der Justiz-, Gemeinde- und Kirchendirektion.
-4 Sie erstattet der Leitung des Obergerichts jährlich einen Bericht über ihre Tätigkeit.
-
-IV. Gerichtsschreiberinnen und Gerichtsschreiber
-
-Art. 23
-Gemeinsame Bestimmungen
-1 Die Obergerichtsschreiberin oder der Obergerichtsschreiber sowie die Kammerschreiberinnen oder
-
-Kammerschreiber sind innerhalb ihres jeweiligen Geschäftskreises für die Protokollführung, die
-Motivierung und Ausfertigung der vom Gericht ausgefällten Urteile und gefassten Beschlüsse sowie für
-deren rechtzeitige Zustellung an die Parteien verantwortlich. Sie haben für die Ausführung der vom Gericht
-getroffenen Anordnungen zu sorgen.
-2 Im übrigen gelten für sie in bezug auf ihre Pflichten, unter Vorbehalt der nachstehenden Bestimmungen,
-
-die Vorschriften des Reglements betreffend die Obliegenheiten der Gerichtsschreiberinnen und
-Gerichtsschreiber analog.
-Art. 24
-Obergerichtsschreiberin oder -schreiber
-1 Der Obergerichtsschreiberin oder dem Obergerichtsschreiber obliegen:
-
-a
-
-die Protokollführung bei den Sitzungen des Obergerichts, der Plena der Zivil- und Strafabteilung,
-der Aufsichtskammer, der Anwaltskammer, der Leitung des Obergerichts, sowie im Einzelfall der
-Zivil- und Strafkammern sowie des Kassationshofes;
-
-b
-
-die Besorgung des Sekretariates des Obergerichts, der Aufsichtskammer, der
-Prüfungskommission für Fürsprecher sowie dasjenige der Anwaltskammer;
-
-c
-
-die Beaufsichtigung der fachlichen Tätigkeit der Kammerschreiberinnen und Kammerschreiber;
-
-d
-
-die Regelung des Einsatzes und der notwendigen Stellvertretungen der Kammerschreiberinnen
-oder Kammerschreiber; letztere, sofern längerdauernd, nach Weisungen der Geschäftsleitung;
-
-e
-
-die Vorbereitung der Anstellung der Kammerschreiberinnen und Kammerschreiber;
+verfasst die Vernehmlassungen, Mitberichte und Stellungnahmen, soweit dafür nicht die
+Abteilungen zuständig sind,
 
 f
 
-die Verantwortung für die Führung und Ordnung der Bibliothek;
+führt und überwacht Projekte der Zivil-, Straf- und Jugendgerichtsbarkeit,
 
 g
 
-die Verbindung zu den Herausgebern von Fachzeitschriften und zu den Informationsmedien;
+redigiert Kreisschreiben und Weisungen, soweit dafür nicht die Abteilungen zuständig sind, und
+verantwortet deren Übersetzung und Bekanntmachung,
 
 h
 
-die Koordination betreffend das Nachführen der EDV-Regestensammlung bedeutender Urteile
-und Entscheide der Zivil- und Strafabteilung;
+koordiniert und besorgt die Kommunikation gegen innen und aussen,
 
 i
 
-die Bewilligung von Ferien und Urlauben sowie Ferienübertragungen von einem auf das
-nächstfolgende Jahr betreffend Kammerschreiberinnen und Kammerschreiber.
+unterstützt die Richterinnen und Richter bei der fallspezifischen Kommunikation,
 
-2 Das Obergericht bezeichnet aus der Zahl der Kammerschreiberinnen und Kammerschreiber eine
+k
 
-ständige Stellvertreterin oder einen ständigen Stellvertreter.
-3 Bei Verhinderung sowohl der Obergerichtsschreiberin oder des Obergerichtsschreibers wie auch der
+wirkt mit bei der Umsetzung von Massnahmen der Aufsicht und des Controllings,
 
-Stellvertretung, beauftragt die Obergerichtspräsidentin oder der Obergerichtspräsident eine andere
-Kammerschreiberin oder einen anderen Kammerschreiber mit der Stellvertretung.
-Art. 25
-Kammerschreiberinnen und -schreiber
-1 1 Den einzelnen Abteilungen, Unterabteilungen und Kammern wird auf Vorschlag der Leitung des
+l
 
-Obergerichts vom Plenum die erforderliche Anzahl Kammerschreiberinnen oder Kammerschreiber
-dauernd zur selbständigen Besorgung des Sekretariates zugeteilt. Diese kann hiefür ein besonderes
-Pflichtenheft aufstellen.
-2 Die Zuweisung der Sekretariate an die einzelnen Kammerschreiberinnen oder Kammerschreiber erfolgt
+ist verantwortlich für das Bibliothekswesen sowie die Dokumentation der Rechtsprechung der
+Zivil-, Straf- und Jugendgerichtsbarkeit,
 
-durch die Leitung des Obergerichts.
-3 Die Kammerschreiberinnen oder Kammerschreiber tragen die Verantwortung für die
+m ist verantwortlich für das Sekretariat der Anwaltsaufsichtsbehörde und der
+Anwaltsprüfungskommission,
+n
 
-Sekretariatsgeschäfte bei ihrer jeweiligen Unterabteilung oder Kammer und haben für die speditive
-Erledigung der Kanzleiarbeiten derselben zu sorgen.
-4 Die einer Unterabteilung oder Kammer zugeteilten Kammerschreiberinnen oder Kammerschreiber
+führt ein Register über bewilligte Nebenbeschäftigungen und öffentliche Ämter von Richterinnen
+und Richtern,
 
-vertreten sich gegenseitig.
-5 Für die stellvertretungs- oder aushilfsweise, unterabteilungs- oder kammerübergreifende Einsetzung von
+o
 
-Kammerschreiberinnen oder Kammerschreibern ist die Obergerichtsschreiberin oder der
-Obergerichtsschreiber zuständig.
-6 Die gemäss Absatz 5 beigeordneten Kammerschreiberinnen oder Kammerschreiber tragen hinsichtlich
+ist verantwortlich für die Aufsicht über das Personal, soweit die Aufsicht nicht durch die
+Abteilungspräsidien wahrgenommen wird,
 
-der von ihnen übernommenen Geschäfte die nämliche Verantwortung wie die von ihnen vertretenen
-Kolleginnen und Kollegen.
-7 Die französischsprachigen Kammerschreiberinnen oder Kammerschreiber wirken zudem als
+p
 
-Übersetzerinnen oder Übersetzer des ihnen zugeteilten Sekretariates.
-V. Leiterin oder Leiter Zentrale Dienste
-Art. 26
-Ausgaben und Befugnisse
-1 Der Leiterin oder dem Leiter Zentrale Dienste (LZD) als Kanzlei- und Personalchefin bzw. Kanzlei- und
+berät die beaufsichtigten Gerichtsbehörden in administrativen Belangen und sorgt für die
+Koordination und den Informationsfluss,
 
-Personalchef obliegen:
+q
+
+erfüllt Sonderaufgaben im Auftrag des Präsidiums, des Plenums, der Geschäftsleitung und der
+Erweiterten Geschäftsleitung.
+
+4 Sie oder er kann das Obergericht in gesamtstaatlichen Gremien und gegenüber Institutionen und
+
+Behörden vertreten.
+Art. 14
+Stellvertreterin oder Stellvertreter
+Die Generalsekretärin oder der Generalsekretär wird vertreten durch die Fachverantwortliche oder den
+Fachverantwortlichen für Ressourcen.
+2.6 Fachverantwortliche oder Fachverantwortlicher für Ressourcen
+Art. 15
+Aufgaben
+1 Die oder der Fachverantwortliche für Ressourcen ist im Rahmen der Vorgaben der Justizleitung
+
+verantwortlich für das Personal, die Personalentwicklung, das Finanz- und Rechnungswesen, die
+Infrastruktur sowie die betriebliche Sicherheit in der Zivil-, Straf- und Jugendgerichtsbarkeit.
+2 Sie oder er führt die Supportdienste.
+3 Sie oder er berät die Ressourcenverantwortlichen der Regionalgerichte und sorgt für die Koordination
+
+und den Informationsfluss.
+4 Sie oder er
+
 a
 
-die Beaufsichtigung der Tätigkeit der Kanzleiangestellten, der Weibelin oder des Weibels, der
-Plantons sowie der Hauswartin oder des Hauswartes;
+plant, führt und koordiniert den Budgetierungsprozess für das Obergericht und die erste Instanz,
 
 b
 
-das Führen einer Absenzenkontrolle;
+bereitet mit der Stabsstelle für Ressourcen die Hochrechnung vor und erteilt der
+Geschäftsleitung, der Erweiterten Geschäftsleitung und den Geschäftsleitungen der
+Regionalgerichte Auskünfte über die laufende Rechnung,
 
 c
 
-das Erstellen von Pflichtenheften für die Kanzleiangestellten im Einvernehmen mit der oder dem
-betreffenden Abteilungspräsidentin bzw. Abteilungspräsidenten;
+bereitet den Jahresabschluss des Obergerichts vor und koordiniert die Vorbereitung des
+Jahresabschlusses der Regionalgerichte sowie die finanzielle Berichterstattung der Zivil-, Strafund Jugendgerichtsbarkeit,
 
 d
 
-das Erstellen einer alljährlichen Ferienliste im Einvernehmen mit der Obergerichtsvizepräsidentin
-oder dem Obergerichtsvizepräsidenten sowie der Obergerichtsschreiberin oder dem
-Obergerichtsschreiber;
+führt das Finanz- und Rechnungswesen des Obergerichts,
 
 e
 
-die Verantwortung für den gesamten Kanzleibetrieb, das Rechnungs- und Kreditwesen, die
-Führung der Archive, den Sicherheitsdienst sowie die administrative Zusammenarbeit mit der
-Justiz-, Gemeinde- und Kirchendirektion;
+koordiniert nach den Vorgaben der Stabsstelle für Ressourcen das Finanz- und
+Rechnungswesen der Zivil-, Straf- und Jugendgerichtsbarkeit,
 
 f
 
-die Anordnung der notwendigen Stellvertretungen mit Ausnahme derjenigen der
-Kammerschreiberinnen und Kammerschreiber, längerdauernde nach Rücksprache mit den
-Abteilungs- oder Kammerpräsidentinnen oder -präsidenten gemäss den Weisungen der Leitung
-des Obergerichts;
+erarbeitet, plant und bewirtschaftet mit der Stabsstelle für Ressourcen den Gesamtstellenetat
+sowie die Gesamtpersonalkosten der Zivil-, Straf- und Jugendgerichtsbarkeit,
 
 g
 
-die Vorbereitung der Anstellung der Kanzleiangestellten;
+erarbeitet zusammen mit der Stabsstelle für Ressourcen Personalgrundsätze zuhanden der
+Geschäftsleitung und der Erweiterten Geschäftsleitung,
 
 h
 
-die Bewilligung von Ferien und Urlauben sowie Ferienübertragungen von einem auf das
-nächstfolgende Jahr betreffend die Kanzleiangestellten, die Weibelin oder den Weibel, die
-Plantons sowie die Hauswartin oder den Hauswart.
+plant und koordiniert mit der Stabsstelle für Ressourcen die Einreihungssystematik, die
+Gehaltsordnung, die Mitarbeitergespräche und die Umsetzung der Leistungsentlöhnung und
+unterstützt die Stabsstelle für Ressourcen bei der Personalverwaltung,
 
-2 Die Leiterin oder der Leiter Zentrale Dienste ist für ihre bzw. seine Stellvertretung selber besorgt.
+i
+
+plant und koordiniert mit der Stabsstelle für Ressourcen die IT-Ziele und Strategien und
+unterstützt sie bei der Budgetierung,
+
+k
+
+regelt mit den Fachverantwortlichen der ersten Instanz die Arbeitsweise in den Supportbereichen
+und erteilt ihnen die erforderlichen Weisungen,
+
+l
+
+erarbeitet mit der Stabsstelle für Ressourcen ein IT-Sicherheitskonzept,
+
+m unterstützt die Abteilungen bei der Personalplanung und -rekrutierung,
+n
+
+erarbeitet zusammen mit den Ressourcenverantwortlichen der Regionalgerichte
+Sicherheitskonzepte und sorgt für deren Umsetzung,
+
+o
+
+plant zusammen mit der Stabsstelle für Ressourcen und mit den zuständigen Stellen der
+Zentralverwaltung den Bedarf und den Unterhalt der durch die Zivil-, Straf- und
+Jugendgerichtsbarkeit benötigten Infrastruktur,
+
+p
+
+plant und koordiniert zusammen mit der Stabsstelle für Ressourcen die Nutzung der durch die
+Zivil-, Straf- und Jugendgerichtsbarkeit benötigten und benützten Grundstücke und Gebäude,
+
+q
+
+beschafft und verwaltet in Absprache mit der Stabsstelle für Ressourcen und den
+Ressourcenverantwortlichen der Regionalgerichte das benötigte Mobiliar und die Geräte,
+
+r
+
+gewährleistet in Absprache mit den Fachverantwortlichen des Verwaltungsgerichts, der
+Staatsanwaltschaft und den Fachverantwortlichen der Regionalgerichte eine den Bedürfnissen
+angepasste Weiterbildung des nicht akademischen Personals.
+
+Art. 16
+Stellvertreterin oder Stellvertreter
+Die oder der Fachverantwortliche für Ressourcen wird durch die Generalsekretärin oder den
+Generalsekretär vertreten.
+Art. 17
+Zusammenarbeit mit anderen Organen
+1 Die oder der Fachverantwortliche für Ressourcen unterstützt die Organe der Gerichtsleitung und die
+
+Abteilungsleitungen in ihrem oder seinem Aufgabengebiet durch die Erarbeitung und Bereitstellung von
+Entscheidgrundlagen.
+2 Sie oder er ist in ihrem oder seinem Aufgabengebiet Ansprechstelle der Stabsstelle für Ressourcen für
+
+den gesamten Bereich der Zivil-, Straf- und Jugendgerichtsbarkeit.
+3 Sie oder er kann auf Anordnung der Geschäftsleitung in ihrem oder seinem Fachbereich das
+
+Obergericht oder die Zivil-, Straf- und Jugendgerichtsbarkeit in gesamtstaatlichen Gremien und gegenüber
+Institutionen und Behörden vertreten.
+2.7 Unterschrift und Protokolle
+Art. 18
+Unterschrift
+1 Bei Geschäften, die in die Zuständigkeit des Gesamtgerichts, der Geschäftsleitung oder der Erweiterten
+
+Geschäftsleitung fallen, unterzeichnen die Präsidentin oder der Präsident und die Generalsekretärin oder
+der Generalsekretär gemeinsam.
+2 Im Übrigen richtet sich die Zeichnungsberechtigung nach den zugewiesenen Aufgaben. Eine Delegation
+
+ist möglich.
+3 Andere Bestimmungen bleiben vorbehalten.
+
+Art. 19
+Protokolle
+Über die Sitzungen des Plenums, der Geschäftsleitung und der Erweiterten Geschäftsleitung wird ein
+Protokoll geführt.
+2.8 Finanzkompetenzen
+Art. 20
+Finanzkompetenzen
+1 Die Präsidentin oder der Präsident entscheidet über Ausgaben bis zu einer Höhe von 10 000 Franken in
+
+eigener Kompetenz.
+2 Die Generalsekretärin oder der Generalsekretär entscheidet über Ausgaben bis zu einer Höhe von 5
+
+000 Franken in eigener Kompetenz.
+2.9 Information
+Art. 21
+Grundsätze
+1 Die Leitungsorgane informieren die Gerichtsmitglieder und das Personal zeitgerecht und in geeigneter
+
+Form über ihre Tätigkeit.
+2 Protokolle der Sitzungen des Plenums, der Geschäftsleitung und der Erweiterten Geschäftsleitung
+
+werden den Mitgliedern des Obergerichts zur Kenntnis gebracht. Zur Wahrung des Schutzes der
+Persönlichkeit oder aus wichtigen betrieblichen Gründen kann in Einzelfällen davon abgewichen werden.
+3 Das Personal kann mit Protokollauszügen bedient werden.
+
+Art. 22
+Einsicht in Akten
+1 Die Mitglieder der Geschäftsleitung haben Zugang zu allen Akten des Plenums, der Erweiterten
+
+Geschäftsleitung und der Abteilungen.
+2 Die übrigen Mitglieder des Obergerichts haben Akteneinsicht, soweit sie persönlich betroffen sind oder
+
+wenn sie diese zur Ausübung ihrer Aufgaben benötigen.
+3. Abteilungen
+Art. 23
+Aufgaben und Organisation
+1 Die Zivilabteilung und die Strafabteilung beurteilen die ihnen zugewiesenen Verfahren und erfüllen
+
+weitere Aufgaben.
+2 Die französischsprachigen Richterinnen und Richter werden beiden Abteilungen zugewiesen.
+
+Mindestens eine Richterin oder ein Richter gehört je auch dem Handelsgericht, der Aufsichtsbehörde in
+Betreibungs- und Konkurssachen sowie der Rekurskommission für fürsorgerische Freiheitsentziehungen
+an.
+3 Bei der Bestellung der Abteilungen sind die fachlichen Kenntnisse der Richterinnen und Richter
+
+angemessen zu berücksichtigen. Die Anciennität begründet weder Wahl- noch Zuteilungsansprüche.
+4 Bei Abteilungsübertritten wird der genaue Zeitpunkt gemeinsam durch beide Abteilungspräsidien
+
+festgesetzt.
+5 Die Richterinnen und Richter sind bei Bedarf zur Aushilfe in der anderen Abteilung verpflichtet.
+6 Die Abteilungen organisieren sich selbst, soweit die Organisation nicht durch das Gesetz und durch
+
+dieses Reglement vorgegeben ist.
+7 Organe der Abteilungen sind das Abteilungspräsidium, die Abteilungskonferenz und die
+
+Spruchbehörden.
+Art. 24
+Abteilungspräsidium
+1 Die Abteilungspräsidentin oder der Abteilungspräsident nimmt die Aufgaben gemäss Artikel 44 GSOG
+
+wahr, insbesondere
+a
+
+führt sie oder er die Abteilung und sorgt für die ordnungsgemässe Erledigung der Geschäfte,
+
+b
+
+stellt sie oder er nach Anhörung der Richterinnen und Richter Antrag um Anstellung und
+Zuteilung der Gerichtsschreiberinnen und Gerichtsschreiber sowie des weiteren Personals,
+
+c
+
+überwacht sie oder er die einheitliche Rechtsprechung in der Abteilung,
+
+d
+
+bezeichnet sie oder er die Richterinnen und Richter, die für einzelne Geschäfte in einer anderen
+Abteilung mitwirken.
+
+2 Sie oder er wird durch die stellvertretende Abteilungspräsidentin oder den stellvertretenden
+
+Abteilungspräsidenten oder durch ein anderes Mitglied der Abteilung vertreten.
+Art. 25
+Abteilungskonferenz
+1 Die Mitglieder der Abteilung bilden unter dem Vorsitz der Abteilungspräsidentin oder des
+
+Abteilungspräsidenten je die Abteilungskonferenz.
+2 Über die Sitzungen der Abteilungskonferenz wird ein Protokoll geführt.
+3 Die Abteilungskonferenz beschliesst über gerichtsorganisatorische Belange der Abteilung. Sie ist
+
+zuständig für
+a
+
+die Wahl der stellvertretenden Abteilungspräsidentin oder des stellvertretenden
+Abteilungspräsidenten,
+
+b
+
+die Bestimmung der geschäftsleitenden Gerichtsschreiberin oder des geschäftsleitenden
+Gerichtsschreibers auf Antrag der Abteilungspräsidentin oder des Abteilungspräsidenten,
+
+c
+
+die Übertragung weiterer dauernder Aufgaben auf die Gerichtsschreiberinnen und
+Gerichtsschreiber.
+
+4 Sie stellt der Geschäftsleitung in folgenden Fällen Antrag:
+
+a
+
+Genehmigung ihres Organisationsreglements,
+
+b
+
+Wahl der Abteilungspräsidentin oder des Abteilungspräsidenten zuhanden des Plenums,
+
+c
+
+Bezeichnung der Richterinnen und Richter, die in anderen Abteilungen oder in externen
+Arbeitsgruppen mitwirken.
+
+5 Sie kann die zur Gewährleistung einer einheitlichen Rechtssprechung in ihrem Fachbereich
+
+erforderlichen Praxisfestlegungen treffen und Kreisschreiben zuhanden der erstinstanzlichen Gerichte
+erlassen.
+6 Sie beschliesst über Vernehmlassungsentwürfe zu gesetzgeberischen Vorlagen in ihrem Fachbereich.
+7 Sie kann einzelfallweise oder ständige Ausschüsse bilden und diesen Aufgaben in ihrem
+
+Zuständigkeitsbereich übertragen.
+Art. 26
+Spruchbehörden der Zivilabteilung
+Die Spruchbehörden der Zivilabteilung sind:
+a
+
+die erste und die zweite Zivilkammer,
+
+b
+
+das Handelsgericht,
+
+c
+
+die Aufsichtsbehörde in Betreibungs- und Konkurssachen,
+
+d
+
+die Rekurskommission für fürsorgerische Freiheitsentziehungen.
 
 Art. 27
-1 Die Leiterin oder der Leiter Zentrale Dienste verfügt in eigener Kompetenz über Aufwendungen für
+Spruchbehörden der Strafabteilung
+Die Spruchbehörden der Strafabteilung sind:
+a
 
-Mobiliaranschaffungen und Reparaturen, die für den Einzelfall 3000 Franken nicht übersteigen.
-2 Sie oder er orientiert die Leitung des Obergerichts jeweilen bei nächster Gelegenheit über die von ihr
+die Beschwerdekammer in Strafsachen,
 
-oder ihm getroffenen Verfügungen.
-3 Für Mobiliaranschaffungen und Reparaturen, die ihre oder seine Kompetenz übersteigen, in Planungs-
+b
 
-und Baufragen sowie für die Zuteilung der Räume stellt sie oder er der Leitung des Obergerichts Antrag.
-VI. Weibel- und Plantondienst
+die erste und die zweite Strafkammer.
+
 Art. 28
-Obergerichtsweibelin oder -weibel
-Die Obergerichtsweibelin oder der Obergerichtsweibel versieht den Weibeldienst bei den Sitzungen des
-Gesamtobergerichts und der Zivilkammern.
+Zuständigkeiten in der Zivilabteilung
+1 Die erste und die zweite Zivilkammer behandeln
+
+a
+
+die mit Berufung (Art. 308 bis 318 der Schweizerischen Zivilprozessordnung vom 19. Dezember
+2008 [ZPO] [SR 272; BBl 2009 21] oder Beschwerde (Art. 319 bis 327 ZPO) weitergezogenen
+Streitigkeiten,
+
+b
+
+die Streitigkeiten nach Artikel 6 Absatz 2 und 3 des Einführungsgesetzes zur
+Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)
+[BSG 271.1],
+
+c
+
+die Angelegenheiten, die gemäss Artikel 10 Absatz 2, 17 Absatz 4, 20a Absatz 3, 23a Absatz 1,
+26c Absatz 3, 26e Absatz 1, 36 Absatz 1, 40b Absatz 3, 51 Absatz 2, 74a, 124 Absatz 2 des
+Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches
+(EG ZBG) [BSG 211.1] an das Obergericht weiter gezogen werden können,
+
+d
+
+Ablehnungsbegehren eines Regionalgerichts in seiner Gesamtheit (Art. 18 Abs. 2 EG ZSJ),
+
+e
+
+Begehren um Abberufung von hauptamtlichen Behördenmitgliedern (Art. 45 Abs. 4 GSOG),
+
+f
+
+Zivilverfahren, für welche die eidgenössische oder kantonale Gesetzgebung eine einzige
+kantonale Instanz vorsieht und die keinem anderen Gericht zugewiesen sind.
+
+2 Das Handelsgericht behandelt die Streitigkeiten, für die Artikel 7 EG ZSJ seine Zuständigkeit vorsieht.
+3 Die Aufsichtsbehörde in Betreibungs- und Konkurssachen behandelt als einzige kantonale
+
+Aufsichtsbehörde gemäss Artikel 13 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und
+Konkurs (SchKG) [SR 281.1] (Art. 10 des Einführungsgesetzes vom 16. März 1995 zum Bundesgesetz
+
+über Schuldbetreibung und Konkurs [EG SchKG] [BSG 281.1] in der Fassung vom 11.6.2009) sämtliche
+ihr in diesem Gesetz und weiteren eidgenössischen und kantonalen Erlassen übertragenen Aufgaben.
+4 Die Rekurskommission für fürsorgerische Freiheitsentziehungen behandelt Rekurse gemäss Artikel 34
+
+des Gesetzes vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
+Massnahmen der persönlichen Fürsorge (FFEG) [Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und
+Erwachsenenschutz , BSG 213.316], Artikel 41d des Gesundheitsgesetzes vom 2. Dezember 1984 (GesG)
+[BSG 811.01] und 314a des Schweizerischen Zivilgesetzbuchs (ZGB) [SR 210].
 Art. 29
-1 Die Obergerichtsweibelin oder der Obergerichtsweibel besorgt in dem ihr oder ihm zugewiesenen
+Zuständigkeiten in der Strafabteilung
+1 Die erste und die zweite Strafkammer behandeln:
 
-Geschäftsbereich (Art. 28) die Zirkulation der Akten, die Beförderung und Verteilung der Post und führt im
-übrigen alle ihr oder ihm von den Richtern, Gerichts- und Kammerschreiberinnen oder Gerichts- und
-Kammerschreiberinnen sowie von den betreffenden Kanzleien erteilten Aufträge aus.
-2 Sie oder er begleitet die Obergerichtspräsidentin oder den Obergerichtspräsidenten nach deren oder
+a
 
-dessen Anordnung bei Repräsentationen.
+die mit Berufung gemäss Artikel 398 ff. der Schweizerischen Strafprozessordnung vom 5.
+Oktober 2007 (StPO) [SR 312.0; BBl 2007 6977] weitergezogenen Urteile der Regionalgerichte
+und des Wirtschaftsstrafgerichts,
 
-3 Soweit ihr oder ihm die übrigen Obliegenheiten dazu Zeit lassen, verrichtet er auch Kanzlei- und
+b
 
-Archivarbeiten nach den Weisungen der Leiterin oder des Leiters Zentrale Dienste.
+Revisionsgesuche gemäss Artikel 410 ff. StPO,
+
+c
+
+Beschwerden gemäss Artikel 81a des Gesetzes vom 25. Juni 2003 über den Straf- und
+Massnahmenvollzug (SMVG) [BSG 341.1] und Artikel 69 Absatz 4 EG ZSJ,
+
+d
+
+Berufungen gemäss Artikel 40 der Schweizerischen Jugendstrafprozessordnung vom 20. März
+2009 (Jugendstrafprozessordnung, JStPO) [SR 312.1; BBl 2009 1993] .
+
+2 Die Beschwerdekammer in Strafsachen oder deren Verfahrensleitung behandelt:
+
+a
+
+Beschwerden gemäss Artikel 393 ff. StPO,
+
+b
+
+Beschwerden gemäss Artikel 39 und 43 JStPO.
+
 Art. 30
-Plantons
-1 Beim Handelsgericht, bei den Strafkammern und der Anklagekammer sowie beim Kassationshof werden
+Geschäfte in französischer Sprache
+1 Geschäfte in französischer Sprache werden durch eine französischsprachige Richterin oder einen
 
-die Funktionen der Weibelin oder des Weibels durch Plantons ausgeübt. Diese vertreten sich gegenseitig.
-2 Die Plantons können auf Anordnung der Leiterin oder des Leiters Zentrale Dienste wie die Weibelin oder
+französischsprachigen Richter instruiert und verhandelt.
+2 In die Spruchbehörde nimmt in der Regel eine weitere französischsprachige Richterin oder ein weiterer
 
-der Weibel zu Kanzlei- und Archivarbeiten herangezogen werden.
-3 Das Obergericht bezeichnet einen der Plantons als ständige ordentliche Stellvertreterin oder ständigen
-
-ordentlichen Stellvertreter der Obergerichtsweibelin oder des Obergerichtsweibels.
+französischsprachiger Richter Einsitz.
 Art. 31
-Stellvertretung
-Die Obergerichtsweibelin oder der Obergerichtsweibel kann in Verhinderungsfällen sowie bei
-Arbeitsüberlastung einzelne Verrichtungen im Einvernehmen mit der Leiterin oder dem Leiter Zentrale
-Dienste an die in Artikel 30 vorgesehenen Plantons übertragen.
+Abteilungssekretariat
+1 Die Abteilungen verfügen je über ein Abteilungssekretariat. Es erledigt die auf der Abteilung anfallenden
+
+Sekretariatsarbeiten.
+2 Jedem Abteilungssekretariat steht eine Leiterin oder ein Leiter vor. Sie oder er ist verantwortlich für die
+
+Organisation des Sekretariats, die Führung des Personals und die ordnungsgemässe Erledigung der
+anfallenden Arbeiten. Ihr oder ihm obliegt in ihrem oder seinem Fachbereich auch die Koordination mit den
+französischsprachigen Mitarbeiterinnen und Mitarbeitern des Sekretariats.
+3 Die Abteilungssekretariate stehen unter der administrativen Aufsicht der Generalsekretärin oder des
+
+Generalsekretärs. Die fachliche Aufsicht obliegt der jeweiligen Abteilungspräsidentin oder dem jeweiligen
+Abteilungspräsidenten.
+4 Die Abteilungssekretariate sind gegenseitig zur Aushilfe verpflichtet.
+
+4. Richterinnen und Richter
 Art. 32
-Einzelheiten der in Artikel 28 bis 30 aufgezählten Dienste regelt die Leitung des Obergerichts in einem
-besonderen Pflichtenheft.
-VII. Schlussbestimmungen
+Tätigkeiten am Obergericht
+Am Obergericht sind tätig:
+a
+
+die an das Obergericht gewählten ordentlichen Richterinnen und Richter,
+
+b
+
+die an das Obergericht gewählten Ersatzrichterinnen und Ersatzrichter,
+
+c
+
+die an das Handelsgericht und die Rekurskommission für fürsorgerische Freiheitsentziehungen
+gewählten Fachrichterinnen und Fachrichter.
+
 Art. 33
-Aufhebung von Erlassen
-Folgende Reglemente werden aufgehoben:
-1. Geschäftsreglement des Obergerichts des Kantons Bern vom 23. Februar 1987.
-2. Reglement betreffend die Obliegenheiten des Obergerichtsschreibers, des Leiters Zentrale
-Dienste, der Kammerschreiber und des Weibels des Obergerichts vom 16. September 1982.
+Aufgaben
+1 Die Richterinnen und Richter sorgen für eine qualitativ hochwertige und effiziente Rechtsprechung.
+2 Sie erfüllen weitere, ihnen in der Gesetzgebung übertragene Aufgaben, namentlich auf dem Gebiet der
+
+Gerichtsverwaltung und der Aufsicht.
 Art. 34
-Inkrafttreten
-Dieses Reglement tritt fünf Tage nach der Veröffentlichung in Kraft [24. 2. 1997].
-Bern, 9. Dezember 1996
+Beschäftigungsgrad
+1 Der Beschäftigungsgrad der Richterinnen und Richter wird bei der Wahl durch den Grossen Rat, bei
+
+Änderung während der Amtsdauer durch das Plenum des Obergerichts festgesetzt.
+2 Ein Gesuch um Änderung des Beschäftigungsgrads während der Amtsdauer ist bei der Geschäftsleitung
+
+zuhanden des Plenums einzureichen.
+3 Es besteht kein Anspruch auf Änderung des Beschäftigungsgrads.
+
+Art. 35
+Nebenbeschäftigungen und öffentliche Ämter
+1 Das Bewilligungsgesuch zur Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes ist bei
+
+der Geschäftsleitung einzureichen. Diese leitet das Gesuch mit einem Antrag zuhanden der
+Justizkommission an die Justizleitung weiter.
+2 Das Bewilligungsgesuch enthält die notwendigen Angaben über Art und Umfang der
+
+Nebenbeschäftigung oder des öffentlichen Amtes sowie über den Zeitaufwand, der voraussichtlich damit
+verbunden sein wird.
+5. Gerichtsschreiberinnen und Gerichtsschreiber
+Art. 36
+Aufgaben und Stellung
+1 Die Gerichtsschreiberinnen und Gerichtsschreiber
+
+a
+
+erarbeiten Urteilsentwürfe unter der Verantwortung einer Richterin oder eines Richters,
+
+b
+
+führen das Protokoll an Verhandlungen und Beratungen,
+
+c
+
+redigieren die schriftlichen Entscheide,
+
+d
+
+teilen das Urteilsdispositiv schriftlich mit,
+
+e
+
+stellen auf Verlangen die Rechtskraftbescheinigung aus,
+
+f
+
+wirken nach Bedarf bei der Instruktion der Fälle mit,
+
+g
+
+vertreten sich gegenseitig und helfen einander aus,
+
+h
+
+erfüllen weitere Aufgaben für die Abteilungen.
+
+2 Die Instruktionsrichterin oder der Instruktionsrichter kann eine Gerichtsschreiberin oder einen
+
+Gerichtsschreiber ermächtigen, eine Instruktionsverfügung in ihrem oder seinem Namen zu unterzeichnen.
+3 Die Gerichtsschreiberinnen und Gerichtsschreiber unterstehen fachlich dem jeweiligen
+
+Abteilungspräsidium, administrativ der Generalsekretärin oder dem Generalsekretär.
+Art. 37
+Leitende Gerichtsschreiberin oder leitender Gerichtsschreiber
+1 Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber unterstützt die Präsidentin oder den
+
+Präsidenten der Abteilung und führt an der Abteilungskonferenz das Protokoll.
+2 Ihre oder seine Amtsdauer endet spätestens mit derjenigen der Präsidentin oder des Präsidenten der
+
+Abteilung.
+6. Personalangelegenheiten
+Art. 38
+
+1 Das Obergericht regelt die Zuständigkeiten für Personalangelegenheiten und Weiterbildung nach den
+
+Vorgaben der Justizleitung.
+2 Für die Behandlung betrieblicher Personalangelegenheiten kann die Geschäftsleitung durch Reglement
+
+eine Betriebskommission einsetzen. Sie wird auch eingesetzt, wenn es mindestens die Hälfte aller
+Mitarbeiterinnen und Mitarbeiter verlangt.
+7. Gerichtsbetrieb
+Art. 39
+Sicherheit und Datenschutz
+1 Die Geschäftsleitung ist befugt, Anordnungen zum Schutz von Personen und Sachwerten zu erlassen,
+
+insbesondere generelle Eingangskontrollen zum Gebäude und zu den Gerichtssälen anzuordnen,
+Personen- und Gepäckkontrollen zu veranlassen sowie Personen aus dem Gebäude zu weisen.
+2 Im Einzelfall können Sicherheitsmassnahmen auch durch die jeweiligen Vorsitzenden der
+
+Spruchbehörden angeordnet werden, soweit möglich in Absprache mit dem Generalsekretariat.
+3 Die Geschäftsleitung sorgt für die Umsetzung der Vorschriften der Datenschutzgesetzgebung soweit
+
+diese anwendbar ist (Art. 4 Abs. 2 Bst. c des Datenschutzgesetzes vom 19. Februar 1986 [KDSG] [BSG
+152.04] Sie ist befugt, zur Sicherung der elektronischen Daten Zugangsberechtigungen zu erteilen und
+Weisungen zu erlassen.
+4 Im Übrigen gelten die Regelungen über die Aktenherausgabe und -einsicht.
+
+Art. 40
+Amtsgeheimnis
+1 Alle Mitarbeiterinnen und Mitarbeiter sind zur Verschwiegenheit verpflichtet bezüglich Tatsachen, von
+
+denen sie bei der Ausübung ihrer dienstlichen Tätigkeit am Obergericht Kenntnis erhalten haben.
+2 Das Amtsgeheimnis gilt auch für Sachverständige, Dolmetscherinnen und Dolmetscher sowie weitere
+
+Mitwirkende. Diese sind durch die Verfahrensleitung auf die Schweigepflicht und die strafrechtlichen
+Folgen bei deren Verletzung aufmerksam zu machen.
+3 Die Geschäftsleitung entscheidet über die Entbindung vom Amtsgeheimnis für das Zeugnis vor Gericht.
+
+Art. 41
+Kleidung
+1 Zu den öffentlichen Sitzungen des Gerichts erscheinen die Richterinnen und Richter, die
+
+Gerichtsschreiberinnen und Gerichtsschreiber sowie bei Verhandlungen die Parteivertreterinnen und
+Parteivertreter in dunkler und dezenter Kleidung.
+2 Vorbehalten bleiben abweichende Verfügungen der Verfahrensleitung.
+
+8. Konfliktregelung
+Art. 42
+1 Konflikte zwischen Richterinnen und Richtern werden nach Möglichkeit gerichtsintern beigelegt.
+2 Die Beteiligten sind verpflichtet, zunächst das Gespräch unter sich und dann innerhalb der betroffenen
+
+Abteilung zu suchen.
+3 Führen diese Gespräche nicht zu einer Einigung, wird die Angelegenheit der Präsidentin oder dem
+
+Präsidenten des Obergerichts unterbreitet. Sie oder er zieht bei Bedarf die Geschäftsleitung bei. Diese trifft
+geeignete Massnahmen. Sie kann die Justizleitung einbeziehen.
+4 Scheitern sämtliche internen Versuche zur Beilegung des Konflikts und handelt es sich um eine
+
+wesentliche Angelegenheit, die im Rahmen der Oberaufsicht von Bedeutung sein kann, so informiert die
+Geschäftsleitung die Justizleitung zuhanden der Justizkommission.
+9. Schlussbestimmungen
+Art. 43
+Aufhebung eines Erlasses
+Das Geschäftsreglement vom 9. Dezember 1996 des Obergerichts des Kantons Bern wird aufgehoben
+(BSG 162.11).
+
+Art. 44
+Inkrafttreten und Publikation
+1 Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+2 Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
+
+Bern, 23. Dezember 2010
 Im Namen des Obergerichts
-Der Obergerichtspräsident: Naegeli
-Der Obergerichtsschreiber: Scheurer
+Der Präsident: Trenkel
+Der Generalsekretär:Kohler
 Anhang
-9.12.1996 R
-BAG 97–12, in Kraft am 24. 2. 1997
-Änderungen
-17.11.1997 R
-BAG 97-121, in Kraft am 1. 1. 1998
-14.1.2000 R
-BAG 00–13, in Kraft am 27. 3. 2000
+23.12.2010 R
+BAG 11–70, in Kraft am 1. 1. 2011
