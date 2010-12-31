@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.53"
 title: "Informatikverordnung"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/114505/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/114509/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21060"
 format: "pdf"
 ---
@@ -29,18 +29,20 @@ Diese Verordnung regelt die Planung, die Beschaffung, den Betrieb sowie die Kont
 Für die Gerichte und Anstalten gilt sie insoweit, als diese Informatikleistungen des Kantons beziehen. Das Obergericht und das Verwaltungsgericht übernehmen diesfalls die gleichen Aufgaben wie eine Direktion, die
 Anstalten diejenigen eines Amtes.
 3
-Sie gilt nicht für die schuleigenen Netze der kantonalen Schulen und Anlagen der Gebäudetechnik, Telefonie und Anlagen, die ausschliesslich für die
-Steuerung technischer Prozesse eingesetzt werden.
-
+Sie gilt nicht für die von den Schülerinnen und Schülern benutzten
+Server und Arbeitsplatzeinrichtungen der kantonalen Schulen, Anlagen der
+Gebäudetechnik und Anlagen, die ausschliesslich für die Steuerung technischer Prozesse eingesetzt werden.4)
 GS 28, 137
 BGS 111.1
 3)
 BGS 153.1
+4)
+Fassung gemäss Änderung vom 28. Sept. 2010 (GS 30, 597); in Kraft am 1. Jan. 2011.
 1)
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2011 – 12
 
 153.53
 §2
@@ -75,16 +77,23 @@ Koordination
 1
 Das AIO definiert einheitliche Vorgehensweisen und Architekturen, legt
 standardisierte Hard- und Softwareprodukte fest und koordiniert gemeinsame
-Lösungen für vergleichbare Funktionalitäten.
+Lösungen für vergleichbare Funktionalitäten. Abweichende Architekturen
+bedürfen der Genehmigung des AIO.1)
 2
-Es sorgt dafür, dass identische Daten, die für die Erfüllung verschiedener Aufgaben genutzt werden, möglichst zentral gepflegt oder über koordinierende Schnittstellen ausgetauscht werden. Dabei richten sich die Zugriffsberechtigungen nach dem Datenschutzgesetz sowie den Bestimmungen über
-das Amtsgeheimnis.
+Es sorgt dafür, dass identische Daten, die für die Erfüllung verschiedener Aufgaben genutzt werden, möglichst zentral gepflegt oder über
+koordinierende Schnittstellen in einem gesicherten technischen Umfeld
+ausgetauscht werden. Dabei richten sich die Zugriffsberechtigungen nach
+dem Datenschutzrecht und den Bestimmungen über das Amtsgeheimnis.1)
+1)
+
+2
+
+Fassung gemäss Änderung vom 28. Sept. 2010 (GS 30, 597); in Kraft am 1. Jan. 2011.
+
+153.53
 3
 Es koordiniert die Zusammenarbeit mit dem Bund, den Kantonen und
 Gemeinden.
-2
-
-153.53
 §6
 Informatikprojektportfolio
 1
@@ -99,6 +108,7 @@ Portfolio aufgeführt.
 Das Portfolio muss vom Regierungsrat, vorgängig zum ordentlichen
 Budgetierungsprozess, bewilligt werden. Änderungen am Portfolio, welche
 die Gerichte betreffen, bedürfen der vorgängigen Absprache mit dem zuständigen Obergericht oder Verwaltungsgericht.
+
 §7
 Budgetierung
 1
@@ -123,13 +133,14 @@ Sofern Informatikleistungen nicht vom AIO selbst erbracht werden,
 richtet sich die Beschaffung nach den Vorschriften des Submissionsrechts.
 Verträge sind entsprechend den Mustervorlagen der Schweizerischen Informatikkonferenz auszugestalten.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2011 – 12
 
 153.53
 §9
 Eigenentwicklung
 Es werden keine eigenen Softwarelösungen entwickelt. Ausgenommen
 sind Anpassungen von Standardprodukten sowie die Entwicklung von Kleinanwendungen. Standardprodukte werden Individuallösungen vorgezogen.
+
 4. Abschnitt
 Betrieb
 § 10
@@ -137,7 +148,17 @@ Informatik-Basisdienste
 1
 Das AIO sorgt für die Planung, die Realisierung, den Betrieb, den Support und die Sicherheit des kantonalen Netzwerks, der Server und Arbeitsplatzeinrichtungen sowie amtsübergreifender Fachanwendungen.
 2
-Die Zuger Polizei, die GIS-Fachstelle und die Schulen stellen die Basisdienste für ihre Server und Arbeitsplatzeinrichtungen selbst sicher.
+Die Schulen stellen die Basisdienste für die von den Schülerinnen und
+Schülern benutzten Server und Arbeitsplatzeinrichtungen selber sicher. Das
+Hochbauamt betreibt die Anlagen der Telefonie.1)
+3
+Die Zuger Polizei
+a) kann die Basisdienste für ihre Server und Arbeitsplatzeinrichtungen bis
+zur erfolgten Umsetzung ihrer eigenen Strategischen Informatikplanung
+2010–2013 selber sicherstellen;
+b) regelt gemeinsam mit dem AIO die Übergabe ihrer Server und Arbeitsplatzeinrichtungen an das AIO;
+c) vereinbart mit dem AIO die Sicherheitsstandards für den Betrieb der
+Basisdienste.1)
 § 11
 Informatik-Zusatzdienste
 1
@@ -146,6 +167,13 @@ Das AIO erbringt als zusätzliche Dienstleistungen die Einführungsbegleitung, d
 Das AIO kann die projektverantwortlichen Direktionen oder Ämter auf
 elektronische oder schriftliche Anfrage hin ermächtigen, Informatik-Zusatzdienste von Drittlieferanten oder dezentralen Informatikeinheiten zu beziehen. Eine solche Ermächtigung wird nur dann erteilt, wenn dem AIO spezialisiertes Know-how fehlt, Kapazitätsengpässe oder andere wichtige Gründe
 vorliegen und es die Informatiksicherheit erlaubt.
+1)
+
+4
+
+Fassung gemäss Änderung vom 28. Sept. 2010 (GS 30, 597); in Kraft am 1. Jan. 2011.
+
+153.53
 § 12
 Leistungsvereinbarungen und Leistungsverrechnung
 1
@@ -157,9 +185,6 @@ Die interne Leistungsverrechnung erfolgt gemäss Leistungsvereinbarung.
 Supportorganisation
 1
 Das AIO ist zuständig für die Supportorganisation. Es stellt den Anwendersupport über ein zentrales Helpdesk (Rotes Telefon) sicher.
-4
-
-153.53
 2
 Das AIO kann die Direktionen oder Ämter auf schriftliches Gesuch hin
 ermächtigen, den Fachanwendungssupport durch einen eigenen Mitarbeiter
@@ -190,6 +215,10 @@ im Informatikprojektportfolio.
 3
 Das operative Controlling umfasst die Überprüfung der Informatikaufwände in der Laufenden Rechnung und die Kontrolle der zweckbestimmten
 Mittelverwendung.
+5
+2. A. – 1. 1. 2011 – 12
+
+153.53
 § 16
 Projekt-Controlling
 1
@@ -204,10 +233,13 @@ oder des verantwortlichen Amts abzuschliessen.
 Bei Projekten mit einem Investitionsvolumen von mehr als Fr. 500 000.–
 nimmt der Regierungsrat vom Schlussbericht Kenntnis. Bei entsprechenden
 Projekten der Gerichte erfolgt die Kenntnisnahme durch das zuständige Obergericht oder Verwaltungsgericht.
-5
-2. A. – 1. 1. 2007 – 0
+§ 16a1)
+Sicherheits-Controlling
+Die für die Fachanwendungen verantwortlichen Gerichte, Direktionen
+und Ämter lassen die Betriebssicherheit der Fachanwendungen durch das
+AIO überprüfen. Das AIO legt den Prüfungsinhalt und die Prüfungsperiodizität in Absprache mit den Fachanwendungsverantwortlichen fest. Das AIO
+kann für das Sicherheits-Controlling externe Spezialisten beiziehen.
 
-153.53
 6. Abschnitt
 Zuständigkeiten
 § 17
@@ -223,6 +255,13 @@ Die Direktionen und Ämter
 a) sind Eigner amtsinterner Fachanwendungen und für den sicheren Umgang
 mit den bearbeiteten Daten verantwortlich;
 b) bezeichnen für jede amtsinterne Fachanwendung eine Fachanwendungsverantwortliche oder einen Fachanwendungsverantwortlichen.
+1)
+
+6
+
+Fassung gemäss Änderung vom 28. Sept. 2010 (GS 30, 597); in Kraft am 1. Jan. 2011.
+
+153.53
 § 19
 Amt für Informatik und Organisation
 Das Amt für Informatik und Organisation
@@ -239,9 +278,6 @@ und dem Betrieb von Informatikmitteln zu beachten sind;
 b) überprüft in Zusammenarbeit mit dem AIO neue Informatikmittel auf
 Risiken bezüglich Datenschutz und Datensicherheit;
 c) trifft sich periodisch mit Vertretern des AIO zwecks Besprechung datenschutz- und datensicherheitsrelevanter Themen.
-6
-
-153.53
 § 21
 Informatikkoordinatorinnen und -koordinatoren der Direktionen
 1
@@ -258,10 +294,15 @@ f) stellen die Einhaltung der Informatikvorgaben in ihren Direktionen sicher.
 Informatikkonferenz
 1
 Unter der Leitung des AIO versammeln sich die Informatikkoordinatorinnen und -koordinatoren zur Informatikkonferenz.
-2
+7
+2. A. – 1. 1. 2011 – 12
+
+153.53
 Die Informatikkonferenz
 a) nimmt Stellung zu direktionsübergreifenden Projekten und entsprechenden Anträgen sowie bei der Festlegung von Standards;
 b) dient dem Informationsaustausch zwischen den Informatikkoordinatorinnen und -koordinatoren sowie dem AIO.
+2
+
 § 23
 Fachanwendungsverantwortliche
 1
@@ -278,10 +319,7 @@ d) sind im Besitze der Originalsoftware und Originaldokumentation und
 stellen deren Aktualisierung sicher;
 e) stellen dem AIO eine Kopie aller im Zusammenhang mit einer Fachanwendung abgeschlossenen Verträge zu und sind verantwortlich für die
 Aufbewahrung der Originale.
-7
-2. A. – 1. 1. 2007 – 0
 
-153.53
 7. Abschnitt
 Schlussbestimmung
 § 24
