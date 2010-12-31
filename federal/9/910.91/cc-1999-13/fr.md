@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordonnance du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation (Ordonnance sur la terminologie agricole, OTerm)"
 short: "OTerm"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20090101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des formes d’exploitation
 910.91
 
 (Ordonnance sur la terminologie agricole, OTerm)
-du 7 décembre 1998 (Etat le 1er janvier 2009)
+du 7 décembre 1998 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,2
@@ -684,17 +684,25 @@ Terminologie agricole
 
 3 Les surfaces au sens de l’al. 1, let. d, e et f, sont considérées comme surface agri-
 
-cole utile:
+cole utile si l’exploitant prouve:
 a.
 
-si l’exploitant prouve qu’il s’agit de surfaces au sens de l’art. 14, al. 1, let. a,
-b, d ou e, situées dans un périmètre voué à l’utilisation agricole, et que leur
-affectation principale est l’exploitation agricole, et
+que les surfaces sont situées en dehors du périmètre à usage non agricole et
+que leur affectation principale est l’exploitation agricole;
 
 b.
 
-si un bail à ferme au sens de la LBFA28 a été conclu par écrit pour les surfaces selon l’al. 1, let. e et f, et que la surface utilisée d’un seul tenant par
-l’exploitant a une superficie de 25 ares au moins.29
+qu’il s’agit de surfaces au sens de l’art. 14, al. 1, let. a, b, d ou e, dont il est
+propriétaire ou pour lesquelles il a conclu un bail à ferme par écrit;
+
+c.
+
+qu’un bail à ferme a été conclu par écrit au sens de la LBFA28 pour les surfaces affermées selon l’al. 1, let. e et f; et
+
+d.
+
+que la surface utilisée d’un seul tenant par l’exploitant a une superficie de
+25 ares au moins.29
 
 Art. 1730
 
@@ -737,23 +745,18 @@ ment). Elles se composent des terres ouvertes et des prairies artificielles.
 2 Par terres ouvertes, on entend les surfaces affectées à des cultures annuelles des
 
 champs, à la culture de légumes et de baies annuels ou à celle de plantes aromatiques
-et médicinales annuelles. Les jachères florales, les jachères tournantes et les ourlets
-sur terres assolées font partie des terres ouvertes.32
 
 28
 29
 30
 31
-32
 
 RS 221.213.2
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2493).
+Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5869).
 Nouvelle teneur selon le ch. 50 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 RS 631.0
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3813).
 
 9
 
@@ -761,6 +764,8 @@ Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1e
 
 Agriculture
 
+et médicinales annuelles. Les jachères florales, les jachères tournantes et les ourlets
+sur terres assolées font partie des terres ouvertes.32
 3 Par prairies artificielles, on entend les prairies ensemencées qui sont exploitées
 
 pendant un cycle de végétation au moins dans le cadre de l’assolement.
@@ -814,13 +819,15 @@ Art. 20
 Surfaces herbagères
 
 Par surfaces herbagères, on entend les prairies artificielles (art. 18, al. 3) et les surfaces herbagères permanentes (art. 19).
-
+32
 33
 34
 35
 
 10
 
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3813).
 Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 2493).
 RS 921.01
@@ -1051,7 +1058,7 @@ dans les conditions suivantes:
 42
 
 Abrogé par l’art. 14 de l’O du 8 nov. 2006 sur les désignations «montagne» et «alpage»,
-avec effet au 1er janv. 2007 (RS 910.19).
+avec effet au 1er janv. 2007 (RO 2006 4833).
 Anciennement avant l’art. 30. Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
