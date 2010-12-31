@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.300"
 title: "Submissionsgesetz"
 lang: "it"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/41969/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41973/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7961"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ presente legge.
 3) pagina 279
 4) PGC 2003/2004, 596
 
-1.7.2007
+1.1.2011
 
 1
 
@@ -117,7 +117,7 @@ portatori di handicap, istituti di beneficenza e istituti di pena, nonché all'a
 2
 Le commesse non devono essere aggiudicate conformemente alla
 presente legge se:
-1.7.2007
+1.1.2011
 
 Legge sugli appalti pubblici (Lap)
 a)
@@ -173,7 +173,7 @@ fornite e autorizzare il committente alla verifica.
 Il committente può richiedere una garanzia adeguata ad un offerente che
 si trova in una procedura concordataria, prima dell'aggiudicazione dell'appalto.
 
-1.7.2007
+1.1.2011
 
 3
 
@@ -230,11 +230,11 @@ b) La procedura selettiva, con cui il committente mette pubblicamente a
 concorso la commessa e tutti gli offerenti possono presentare una domanda di partecipazione. Il committente stabilisce, in base a criteri di
 idoneità, gli offerenti che in una seconda fase possono inoltrare un'of1) Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione do-
 
-mestica registrata di coppie omosessuali, art. 1, n. 8, AGS 2006, FUC 4899; entrato in vigore il 1° apr. 2007.
+mestica registrata di coppie omosessuali, art. 1, n. 8, AGS 2006, FUC 4899; entrato in vigore il 1° apr. 2007
 
 4
 
-1.7.2007
+1.1.2011
 
 Legge sugli appalti pubblici (Lap)
 
@@ -282,7 +282,7 @@ a) per commesse nell'edilizia principale inferiori a 100 000 franchi;
 b) per commesse nell'edilizia secondaria inferiori a 50 000 franchi;
 c) per commesse di forniture inferiori a 50 000 franchi;
 d) per commesse di prestazioni di servizio inferiori a 100 000 franchi.
-1.7.2007
+1.1.2011
 
 5
 
@@ -348,7 +348,7 @@ comunicazione scritta.
 
 1
 
-1.7.2007
+1.1.2011
 
 Legge sugli appalti pubblici (Lap)
 
@@ -401,7 +401,7 @@ sua firma oppure che non contiene o che contiene in modo
 incompleto, nel caso di un consorzio di offerenti, la firma degli altri
 consorziati;
 c) inoltra un'offerta incompleta o che non corrisponde ai requisiti dell'avviso di gara;
-1.7.2007
+1.1.2011
 
 7
 
@@ -464,7 +464,7 @@ Il committente può interrompere la procedura di aggiudicazione per motivi impor
 La procedura può essere ripetuta in special modo se:
 1
 
-1.7.2007
+1.1.2011
 
 Legge sugli appalti pubblici (Lap)
 
@@ -504,11 +504,10 @@ Art. 26
 I ricorsi devono essere inoltrati in forma scritta e debitamente motivati Procedura di
 ricorso
 entro 10 giorni dalla notifica della decisione.
-2
-La procedura deve svolgersi il più rapidamente possibile. I termini fissati
-dal giudice possono essere prorogati solo in seguito a fondati motivi e di
-regola una volta sola. Per il resto fanno stato per analogia le disposizioni
-del codice di procedura civile 1) sulla procedura accelerata.
+2 1)
+La procedura deve svolgersi il più rapidamente possibile. I termini
+fissati dal giudice possono essere prorogati solo in seguito a fondati
+motivi e di regola una volta sola.
 3
 Non vengono applicate le prescrizioni sulle ferie giudiziarie.
 Art. 27
@@ -520,9 +519,10 @@ b) l'accertamento errato o incompleto di fatti giuridicamente rilevanti.
 2
 È esclusa la censura dell'inadeguatezza.
 
-1) CSC 320.000
+1) Testo giusta numero 7 dell'appendice alla LACPC, FUC 2010, 2525; entrato in
 
-1.7.2007
+vigore il 1° gennaio 2011
+1.1.2011
 
 9
 
@@ -570,33 +570,34 @@ di aggiudicazione e di impugnazione.
 3
 La domanda di risarcimento dei danni va inoltrata al più tardi entro un
 anno dall'accertamento dell'illegalità.
-4
-La competenza e la procedura si conformano alle disposizioni del codice
-di procedura civile 1).
+4 1)
+La competenza e la procedura si conformano alle disposizioni della
+legge cantonale sulla responsabilità dello Stato 2).
+
+1) Testo giusta numero 7 dell'appendice alla LACPC, FUC 2010, 2525; entrato in
+
+vigore il 1° gennaio 2011
+2) CSC 170.050
+
+10
+
+1.1.2011
+
+Legge sugli appalti pubblici (Lap)
 
 VII.
-Violazione di
-prescrizioni di
-diritto del lavoro
+
+803.300
 
 Sanzioni
 
 Art. 31
 1
-Il Governo e le autorità designate giusta atti normativi speciali sono
-competenti per l'accettazione di denunce da parte dei lavoratori, delle
+Il Governo e le autorità designate giusta atti normativi speciali sono Violazione di
+di
+competenti per l'accettazione di denunce da parte dei lavoratori, delle prescrizioni
+diritto del lavoro
 commissioni paritetiche o di altri organi di controllo.
-
-1) CSC 320.000
-
-10
-
-1.7.2007
-
-Legge sugli appalti pubblici (Lap)
-
-803.300
-
 2
 In caso di gravi contravvenzioni alle disposizioni in materia di protezione dei lavoratori e alle condizioni di lavoro oppure al principio della
 parità di trattamento tra uomo e donna, il Governo o l'autorità designata
@@ -611,7 +612,6 @@ pubblici. Tale elenco è accessibile ai committenti e agli organi di controllo, 
 5
 Altre autorità, che pronunciano sanzioni di diritto di aggiudicazione contro un'impresa in seguito a violazioni delle disposizioni in materia di protezione dei lavoratori o delle condizioni di lavoro, trasmettono al dipartimento incaricato dell'esecuzione delle prescrizioni sugli appalti pubblici
 una copia della relativa decisione.
-
 Art. 32
 1
 Il committente può procedere contro offerenti che hanno fornito indi- Falsa
@@ -628,22 +628,27 @@ Le contravvenzioni alle disposizioni di aggiudicazione commesse da com- Revoca d
 mittenti sovvenzionati possono essere punite mediante una revoca totale o sovvenzioni
 parziale delle sovvenzioni.
 
-VIII. Statistica
-Art. 34
-1
-Ogni committente comunica le proprie commesse aggiudicate nel settore Obbligo di
-dei trattati internazionali al dipartimento competente per l'esecuzione della statistica
-presente legge.
 1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3416; entrato in vigore il 1° gen. 2007
-1.7.2007
+1.1.2011
 
 11
 
 803.300
 
 Legge sugli appalti pubblici (Lap)
+
+VIII. Statistica
+Obbligo di
+statistica
+
+Art. 34
+1
+Ogni committente comunica le proprie commesse aggiudicate nel settore
+dei trattati internazionali al dipartimento competente per l'esecuzione della
+presente legge.
+2
 Nel settore non contemplato dai trattati internazionali tutte le commesse
 che vengono aggiudicate nell'ambito del pubblico concorso e della procedura selettiva nonché della procedura a invito, vanno comunicate al dipartimento competente per l'esecuzione. In egual misura devono essere notificate tutte le commesse con procedura per incarico diretto, il cui valore di
 aggiudicazione supera i 50 000 franchi o che vengono aggiudicate sulla
@@ -659,14 +664,11 @@ f) prezzo dell'offerta tenuta in considerazione;
 g) data dell'aggiudicazione.
 4
 Il dipartimento allestisce ogni anno una statistica e la trasmette agli interessati.
-2
 
 IX.
 Esecuzione
 
 Abrogazioni
-
-Diritto transitorio
 
 Disposizioni finali
 
@@ -682,35 +684,37 @@ Vengono abrogate:
 a) la Legge sugli appalti pubblici del 7 giugno 1998 1);
 b) i numeri 2 fino a 5 della Decisione d'adesione del Cantone dei Gri
 gioni al Concordato intercantonale sugli appalti pubblici del 25 novembre 1994 2).
-2
-Se atti normativi vigenti rinviano a disposizioni in contrasto con la presente legge oppure con le relative disposizioni d'esecuzione, vengono applicate le prescrizioni corrispondenti della presente legge.
-Art. 37
-Tutte le commesse che all'entrata in vigore della presente legge sono già
-state messe a pubblico concorso rispettivamente sottoposte agli offerenti
+
 1) AGS 1998, 4081
 2) CSC 803.400
 
 12
 
-1.7.2007
+1.1.2011
 
 Legge sugli appalti pubblici (Lap)
 
 803.300
 
+2
+Se atti normativi vigenti rinviano a disposizioni in contrasto con la presente legge oppure con le relative disposizioni d'esecuzione, vengono applicate le prescrizioni corrispondenti della presente legge.
+
+Art. 37
+Tutte le commesse che all'entrata in vigore della presente legge sono già Diritto transitorio
+state messe a pubblico concorso rispettivamente sottoposte agli offerenti
 per la presentazione di un'offerta, vengono trattate secondo il diritto precedente.
 Art. 38
+1
 La presente legge sottostà al referendum facoltativo.
 2
 Il Governo stabilisce l'entrata in vigore 1) della presente legge.
-1
 
 Referendum ed
 entrata in vigore
 
 1) Il termine di referendum è scaduto inutilizzato il 19 mag. 2004. Posta in vigore
 
-per il 1° lug. 2004 con DG del 25 mag. 2004.
-1.7.2007
+per il 1° lug. 2004 con DG del 25 mag. 2004
+1.1.2011
 
 13
