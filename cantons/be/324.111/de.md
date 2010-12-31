@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/119542/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/119549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -82,8 +82,9 @@ auferlegt. Vorbehalten bleibt Artikel 2 der eidgenössischen Ordnungsbussenveror
 
 2 Lehnt die fehlbare Person das Ordnungsbussenverfahren für eine von mehreren ihr vorgeworfenen
 
-Übertretungen ab, so findet auf alle Übertretungen das ordentliche Verfahren gemäss Gesetz vom 15.
-März 1995 über das Strafverfahren (StrV) [BSG 321.1] Anwendung.
+Übertretungen ab, so findet auf alle Übertretungen das ordentliche Verfahren gemäss Schweizerischer
+Strafprozessordnung vom 5. Oktober 2007 (StPO [SR 312.0; BBl 2007 6977] ) [Fassung vom 27. 10. 2010]
+Anwendung.
 Art. 4
 Ablehnung, Verzeigung
 Die zur Erhebung von Ordnungsbussen ermächtigten Polizeiorgane sind verpflichtet, der fehlbaren
@@ -194,19 +195,19 @@ der Spielapparateverordnung vom
 
 B
 
-Einführungsgesetz zum
-Strafgesetzbuch
+Gesetz über das kantonale
+Strafrecht [Fassung vom 27. 10.
+2010]
 
 4.
 
 Leichte Fälle von
 Nachtruhestörung und des
 unanständigen Benehmens (Art.
-15 des Gesetzes vom 6. Oktober
-1940 betreffend die Einführung
-des Schweizerischen
-Strafgesetzbuches [EG StGB
-[BSG 311.1]]),
+12 des Gesetzes vom 9. April
+2009 über das kantonale
+Strafrecht [KStrG [BSG 311.1]] ),
+[Fassung vom 27. 10. 2010] ],
 a
 
 Nachtruhestörung
@@ -501,11 +502,10 @@ Verordnung vom 26. Februar
 2003 über den Wildtierschutz
 [WTSchV [BSG 922.63]] i.V.m.
 Art. 31 Abs. 1 Bst. c JWG) [Die
-
-100.-
-
 Ziffern 28 bis 30 entsprechen den
 bisherigen Ziffern 26 bis 28]
+
+100.-
 
 29.
 
@@ -564,5 +564,6 @@ Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
 5.11.2008 V
 BAG 08–126, in Kraft am 1. 1. 2009
 1.4.2009 V
-
 zum Schutz vor Passivrauchen, BAG 09–44 (Art. 6), in Kraft am 1. 7. 2009
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011

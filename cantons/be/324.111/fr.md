@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/119542/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/119549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -78,8 +78,8 @@ celles-ci sont cumulées pour constituer une amende globale. Les dispositions de
 fédérale du 4 mars 1996 sur les amendes d'ordre (OAO) [RS 741.031] sont réservées.
 2 Si la personne en question refuse la procédure de l'amende d'ordre pour une seule des contraventions
 
-qui lui sont reprochées, la procédure ordinaire selon le Code de procédure pénale du 15 mars 1995 (CPP)
-[RSB 321.1] sera appliquée à toutes ces contraventions.
+qui lui sont reprochées, la procédure ordinaire selon le code de procédure pénale suisse du 5 octobre
+2007 (CPP) [RS 312.0; FF2007 6583] [Teneur du 27. 10. 2010] sera appliquée à toutes ces contraventions.
 
 Art. 4
 Refus, dénonciation
@@ -146,6 +146,8 @@ A
 
 Police du commerce
 
+CHF
+
 1.
 
 Ne pas être porteur de la carte
@@ -157,18 +159,18 @@ itinérant [RS 943.1])
 2. [Teneur du 1. 4. 2009]
 
 En tant que client ou cliente, ne 40.pas quitter un établissement
-d’hôtellerie ou de restauration à
-l’heure de fermeture (art. 49, al.
+d'hôtellerie ou de restauration à
+l'heure de fermeture (art. 49, al.
 1, lit. f, de la loi du 11 novembre
-1993 sur l’hôtellerie et la
+1993 sur l'hôtellerie et la
 restauration [LHR] [RSB 935.11])
 
 2a. [Introduit le 1. 4. 2009]
 
-En tant que client ou cliente, ne 40.pas respecter l’interdiction de
+En tant que client ou cliente, ne 40.pas respecter l'interdiction de
 fumer (art. 49, al. 1, lit. f, de la loi
 du 11 novembre 1993 sur
-l’hôtellerie et la restauration
+l'hôtellerie et la restauration
 [LHR] [RSB 935.11] et art. 5 de la
 loi du 10 septembre 2008 sur la
 protection contre le tabagisme
@@ -177,27 +179,26 @@ passif [LPTP] [RSB 811.51])
 3.
 
 Admettre une personne plus
-100.jeune que la limite d’âge dans un
+100.jeune que la limite d'âge dans un
 salon de jeu (art. 20 de
-l’ordonnance du 20 décembre
+l'ordonnance du 20 décembre
 1995 sur les appareils de jeu
 [OAJ] [RSB 935.551])
 
 B
 
-Loi sur l’introduction du Code
-pénal suisse
+Loi sur le droit pénal cantonal
+[Teneur du 27. 10. 2010]
 
-4. [Teneur du 5. 11. 2008]
-
-Légers cas de tapage nocturne
-et de conduite inconvenante (art.
-15 de la loi du 6 octobre 1940 sur
-l’introduction du Code pénal
-suisse [LiCPS] [RSB 311.1]),
+4. [Teneur du 27. 10. 2010]
 
 C
 
+Légers cas de tapage nocturne
+et de conduite inconvenante (art.
+12 de la loi du 9 avril 2009 sur le
+droit pénal cantonal [LDPén]
+[RSB 311.1] ),
 a
 
 tapage nocturne
@@ -213,8 +214,6 @@ conduite inconvenante
 avec tapage nocturne
 
 Affaires vétérinaires
-
-CHF
 
 90.90.-
 
@@ -238,7 +237,7 @@ intercantonale du 13 septembre
 
 8. [Teneur du 17. 5. 2006]
 
-Ne pas effectuer l’identification
+Ne pas effectuer l'identification
 40.d'un perroquet ou d'un chien (art.
 9 de l'ordonnance fédérale du 27
 juin 1995 sur les épizooties
@@ -260,7 +259,7 @@ OFE)
 
 12.
 
-Ne pas respecter l’interdiction de 100.circuler sur des routes forestières
+Ne pas respecter l'interdiction de 100.circuler sur des routes forestières
 (art. 43, al. 1 de la loi fédérale du
 4 octobre 1991 sur les forêts
 [LFo] [RS 921.0])
@@ -345,12 +344,12 @@ sauvage
 
 15.
 
-Ne pas observer l’obligation de
+Ne pas observer l'obligation de
 50.déclarer en cas de défense
 personnelle (art. 8, al. 5 de
-l’ordonnance du 26 février 2003
+l'ordonnance du 26 février 2003
 sur la chasse [OCh] [RSB
-922.111] en relation avec l’art. 31,
+922.111] en relation avec l'art. 31,
 al. 1, lit. a de la loi du 25 mars
 2002 sur la chasse et la faune
 sauvage [LCh] [RSB 922.11]
@@ -362,7 +361,7 @@ Ne pas avoir déclaré
 de gibier qui a lieu dans le cadre
 des restrictions de temps ou de
 lieu fixées pour la chasse (art. 16
-OCh en relation avec l’art. 31, al.
+OCh en relation avec l'art. 31, al.
 1, lit. a LCh)
 
 17.
@@ -370,20 +369,20 @@ OCh en relation avec l’art. 31, al.
 Outrepasser de 11 à 30% la
 100.distance maximale de tir admise
 (art. 18 OCh en relation avec
-l’art. 31, al. 1, lit. a LCh)
+l'art. 31, al. 1, lit. a LCh)
 
 18.
 
-Exercice de la chasse pendant la 100.même période après l’utilisation
-d’un véhicule à moteur privé (art.
+Exercice de la chasse pendant la 100.même période après l'utilisation
+d'un véhicule à moteur privé (art.
 21, al. 1 et 2 OCh en relation
-avec l’art. 31, al. 1, lit. a LCh)
+avec l'art. 31, al. 1, lit. a LCh)
 
 19.
 
 Vignette non apposée sur le
 véhicule (art. 21, al. 4 OCh en
-relation avec l’art. 31, al. 1, lit. a
+relation avec l'art. 31, al. 1, lit. a
 LCh)
 
 20.
@@ -392,12 +391,12 @@ Ne pas être porteur des pièces
 20.de légitimation ou autres
 documents prescrits pour les
 invités, en particulier de
-l’attestation qu’un examen de
+l'attestation qu'un examen de
 chasse reconnu a été passé (art.
-4, al. 1 et 2 de l’ordonnance de
+4, al. 1 et 2 de l'ordonnance de
 Direction sur la chasse du 27
 mars 2003 [ODCh] [RSB
-922.111.1] en relation avec l’art.
+922.111.1] en relation avec l'art.
 18, al. 4 de la loi fédérale du 20
 juin 1986 sur la chasse et la
 protection des mammifères et
@@ -412,7 +411,7 @@ Ne pas être porteur des pièces
 20.de légitimation ou autres
 documents prescrits pour les
 chasseurs et les chasseuses, en
-particulier d’une autorisation de
+particulier d'une autorisation de
 chasse personnelle valable (art.
 18, al. 4 LChP)
 
@@ -421,7 +420,7 @@ chasse personnelle valable (art.
 Utilisation d'un maximum de
 deux chiens de chasse en plus
 du nombre autorisé (art. 7, al. 1
-et 2 ODCh en relation avec l’art.
+et 2 ODCh en relation avec l'art.
 18, al. 1, lit. d LChP), par
 chasseur ou chasseuse pour
 chaque chien en plus
@@ -430,7 +429,7 @@ chaque chien en plus
 
 Dressage de chiens de chasse
 (art. 9 ODCh en relation avec
-l’art. 18, al. 1, lit. d LChP)
+l'art. 18, al. 1, lit. d LChP)
 a
 
 sans autorisation,
@@ -438,7 +437,7 @@ sans autorisation,
 b
 
 en violation des conditions
-de l’autorisation
+de l'autorisation
 
 50.-
 
@@ -446,8 +445,8 @@ de l’autorisation
 
 24.
 
-Déposer de la viande de porc sur 100.une place d’appât (art. 13 ODCh
-en relation avec l’art. 47 de la loi
+Déposer de la viande de porc sur 100.une place d'appât (art. 13 ODCh
+en relation avec l'art. 47 de la loi
 fédérale du 1er juillet 1966 sur les
 épizooties [LFE] [RS 916.40])
 
@@ -456,11 +455,11 @@ fédérale du 1er juillet 1966 sur les
 Inscription incomplète ou
 30.incorrecte, ou omission
 d'inscription, avant la prise de
-possession, d’un animal tiré qui
+possession, d'un animal tiré qui
 peut être chassé avec la seule
 patente de base ou avec la
 patente E (art. 17, al. 1 ODCh en
-relation avec l’art. 31, al. 1, lit. a
+relation avec l'art. 31, al. 1, lit. a
 LCh)
 
 26. [Teneur du 17. 5. 2006]
@@ -473,7 +472,7 @@ l'inscription entachée d'erreur ne
 concerne ni l'espèce, ni le sexe,
 ni l'âge pour les chamois, ni la
 zone de gestion du gibier (art. 17
-ODCh en relation avec l’art. 31,
+ODCh en relation avec l'art. 31,
 al. 1, lit. a LCh)
 
 27. [Teneur du 17. 5. 2006]
@@ -482,17 +481,17 @@ Non-indication du jour et/ou du
 30.mois du tir résultant du nondétachement des languettes
 correspondantes sur la marque à
 gibier (art. 17, al. 2 ODCh en
-relation avec l’art. 31, al. 1, lit. a
+relation avec l'art. 31, al. 1, lit. a
 LCh)
 
 28. [Anciens chiffres 26 à 28]
 
-Non-respect de l’obligation de
+Non-respect de l'obligation de
 100.tenir les chiens en laisse (art. 3,
-al. 1, lit. e de l’ordonnance du 26
+al. 1, lit. e de l'ordonnance du 26
 février 2003 sur la protection de
 la faune sauvage [OPFS] [RSB
-922.63] en relation avec l’art. 31,
+922.63] en relation avec l'art. 31,
 al. 1, lit. c LCh)
 
 29. [Anciens chiffres 26 à 28]
@@ -500,15 +499,15 @@ al. 1, lit. c LCh)
 Non-respect des interdictions
 100.dans les zones de protection de
 la faune sauvage (art. 3, al. 1, lit.
-f OPFS en relation avec l’art. 31,
+f OPFS en relation avec l'art. 31,
 al. 1, lit. c LCh)
 
 30. [Anciens chiffres 26 à 28]
 
 Laisser errer des chiens sans
 100.surveillance (art. 7, al. 1 OPFS
-en relation avec l’art. 18, al. 1, lit.
-d LChP ainsi que l’art. 31, al. 1,
+en relation avec l'art. 18, al. 1, lit.
+d LChP ainsi que l'art. 31, al. 1,
 lit. c LCh)
 
 G [Introduite le 17. 5. 2006]
@@ -518,16 +517,16 @@ publique
 
 31. [Introduit le 17. 5. 2006]
 
-Circuler sur des espaces verts ou 120.d’autres surfaces non destinées
+Circuler sur des espaces verts ou 120.d'autres surfaces non destinées
 à la circulation motorisée (art.
-58a de l’ordonnance cantonale
+58a de l'ordonnance cantonale
 du 20 octobre 2004 sur la
 circulation routière [OCCR] [RSB
 761.111])
 
 32. [Introduit le 17. 5. 2006]
 
-Stationner sur des espaces verts 120.ou d’autres surfaces non
+Stationner sur des espaces verts 120.ou d'autres surfaces non
 destinées à la circulation
 motorisée (art. 58a OCCR)
 
@@ -549,3 +548,6 @@ ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
 ROB 08–126; en vigueur dès le 1. 1. 2009
 1.4.2009 O
 ROB 09–44 (art. 6); O sur la protection contre le tabagisme passif (OPTP); en vigueur dès le 1. 7. 2009
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
