@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421.35"
 title: "Règlement relatif aux émoluments en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/62986/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62988/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11978"
 format: "pdf"
 ---
@@ -17,11 +17,10 @@ juin
 Règlement
 relatif aux émoluments en matière de lutte contre les
 épizooties et d’élimination des cadavres d’animaux
-§
 
 Etat au
 er
-1 janvier 2009
+1 janvier 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les épizooties (LFE), du 1er juillet 19661);
@@ -147,7 +146,7 @@ er
 
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
 er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroac tif au 1 janvier 2009
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
 7)
 RS 910.91
 8)
@@ -160,12 +159,12 @@ Teneur selon A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janv
 er
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
 er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroac tif au 1 janvier 2009
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
 11)
 er
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
 er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroac tif au 1 janvier 2009
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
 
 2
 
@@ -219,26 +218,23 @@ de la moyenne des coûts externes des deux années précédentes.
 Le montant total des émoluments perçus ne peut pas dépasser 400.000
 francs par an. Si les coûts externes dépassent 400.000 francs, la part qui
 dépasse cette somme reste à la charge de l'Etat.
-
 3
 
 Le financement de campagnes d'éradication particulières fait l'objet d'arrêtés
 spéciaux.
-
+Calcul de
+l'émolument
 12)
 
 er
 
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
 er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroac tif au 1 janvier 2009
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
 
 3
 
 916.421.35
-Calcul de
-l'émolument
-
 Art. 1313) Le montant global des émoluments est réparti entre les détenteurs
 de la manière suivante:
 a) abrogée
@@ -248,7 +244,6 @@ alinéa 4, les émoluments sont calculés en application de l'arrêté annuel du
 Conseil d'Etat fixant le montant des émoluments (art. 16);
 c) le solde est réparti entre les exploitations agricoles mentionnées à l'article 8,
 alinéas 1 et 2, proportionnellement au nombre d'UGB qu'elles détiennent.
-
 Taxe de base
 
 Art. 1414) 1Une taxe de base est perçue par détenteur afin de couvrir les frais
@@ -257,7 +252,6 @@ administratifs liés à l'encaissement des émoluments.
 
 La taxe de base est réduite lorsque l'encaissement des émoluments est
 effectué par réduction des paiements directs versés.
-
 3
 
 Abrogé
@@ -304,19 +298,18 @@ les vingt jours à compter de leur notification.
 
 La réclamation est adressée au SCAV. Elle doit exposer clairement l'objet de
 la contestation, ainsi que les faits et les preuves à l'appui.
-
 13)
 
 er
 
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
 er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroac tif au 1 janvier 2009
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
 14)
 er
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
 er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroac tif au 1 janvier 2009
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
 15)
 er
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007
@@ -325,8 +318,10 @@ er
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007
 17)
 er
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
-A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007, A
+du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°51) avec effet au
+er
+1 janvier 2011
 
 4
 
@@ -334,8 +329,7 @@ A du 18 février 2008 (FO 2008 N° 14)
 3
 
 Le SCAV rend une décision sur réclamation qui peut faire l'objet d'un recours
-au Département de l'économie, puis auprès du Tribunal administratif.
-
+au Département de l'économie, puis auprès du Tribunal cantonal.
 4
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
