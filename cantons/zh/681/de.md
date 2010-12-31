@@ -3,18 +3,19 @@ jurisdiction: "ZH"
 number: "681"
 title: "Verordnung über die Gebühren der Gemeindebehörden"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/122987/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122989/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22146"
 format: "pdf"
 ---
 
-Verordnung über die Gebühren der Gemeindebehörden
+Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
 681
 
 Verordnung
 über die Gebühren der Gemeindebehörden
+(VOGG)15
 (vom 8. Dezember 1966)1
 Der Regierungsrat,
 gestützt auf § 63 des Gesetzes über das Gemeindewesen vom 6. Juni
@@ -58,34 +59,46 @@ von Privaten oder Parteien darf in sämtlichen
 Verwaltungsbereichen eine den Gesichtspunkten von § 5 Abs. 1 entsprechende
 Gebühr bezogen werden.9
 
-1. 10. 08 - 62
+1. 1. 11 - 71
 
 1
 
 681
+7.
 
-Verordnung über die Gebühren der Gemeindebehörden
+8.14
 
-7. Für Beschlüsse und Verfügungen, mit denen eine
+Verordnung über die Gebühren der Gemeindebehörden (VOGG)
+
+Für Beschlüsse und Verfügungen, mit denen eine
 Sache ohne materiellen Entscheid erledigt wird,
 können die in den Ziff. 4 und 5 aufgestellten
 Ansätze bis auf einen Fünftel herabgesetzt werden.
+Für die zweite und jede weitere schriftliche
+Mahnung nach Ablauf der Zahlungsfrist
+
+Fr.
+
+20
+
 B.11
 
 C. Finanzverwaltung8
-1. Aufbewahrung von Kautionen der Ausländer
+1.
+
+2.
+
+Aufbewahrung von Kautionen der Ausländer
 ohne anerkannte und gültige Ausweisschriften
 jährlich pro Fr. 1000
 jährlich unter Fr. 1000
 oder pauschal, höchstens aber
-2. Aufbewahrung von Wertschriften im privaten
+Aufbewahrung von Wertschriften im privaten
 Interesse (vormundschaftliche
 Vermögensverwahrung ausgenommen)
 jährlich pro Fr. 1000
 jährlich unter Fr. 1000
 oder pauschal
-
-Fr.
 
 5
 5
@@ -108,9 +121,7 @@ Bestätigung, Schriftenaufbewahrung und -rückgabe
 Wiederholung der Anmeldung gemäss § 34
 Gemeindegesetz2
 3. Auszüge aus dem Einwohnerregister
-4. Aufforderung zur Abgabe, Erneuerung oder
-Vorweisung von Schriften oder zur Anmeldung
-oder Meldung eines Adresswechsels
+
 2
 
 20
@@ -118,22 +129,30 @@ oder Meldung eines Adresswechsels
 60
 30
 
-20
+Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
-Verordnung über die Gebühren der Gemeindebehörden
+4.
 
-5.13 Auskünfte aus dem Einwohnerregister gemäss
+5.13
+
+6.10
+
+Aufforderung zur Abgabe, Erneuerung oder
+Vorweisung von Schriften oder zur Anmeldung
+oder Meldung eines Adresswechsels
+Auskünfte aus dem Einwohnerregister gemäss
 Gemeindegesetz2:
 – Voraussetzungslose Auskünfte (§ 39 Abs. 1 GG2)
 – Auskunft, wenn berechtigtes Interesse
 vorausgesetzt wird (§ 39 Abs. 2 GG2)
-10
-6. Gesuch für den erstmaligen Lernfahrausweis sowie
+Gesuch für den erstmaligen Lernfahrausweis sowie
 Umtausch des ausländischen Führerausweises
 und die damit verbundene Identitätskontrolle
 
 681
 Fr.
+20
+
 10
 20
 
@@ -170,7 +189,7 @@ Baubewilligungsverfahrens
 Behördliche Anordnungen ausserhalb eines
 Baubewilligungsverfahrens
 
-1. 10. 08 - 62
+1. 1. 11 - 71
 
 100 – 20 000
 
@@ -185,7 +204,7 @@ Baubewilligungsverfahrens
 
 681
 
-Verordnung über die Gebühren der Gemeindebehörden
+Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
 F. Vormundschaftswesen8
 1. Anträge betreffend Entmündigung, Verbeiständung
@@ -241,9 +260,9 @@ Fr.
 20 – 70
 20 – 5000
 
-681
+Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
-Verordnung über die Gebühren der Gemeindebehörden
+681
 
 8. Prüfung und Abnahme eines amtlichen Inventars,
 von Vormundschafts-, Beistandschafts- oder
@@ -295,7 +314,7 @@ zivilrechtlichen Angelegenheiten
 Eintragung und Zustellung
 zusätzliche Gänge je
 
-1. 10. 08 - 62
+1. 1. 11 - 71
 
 50 – 5000
 80
@@ -310,7 +329,7 @@ zusätzliche Gänge je
 
 681
 
-Verordnung über die Gebühren der Gemeindebehörden
+Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
 3.9 Beglaubigungen
 a. Beglaubigung einer Unterschrift oder eines
@@ -374,7 +393,7 @@ Fr.
 80
 80
 
-Verordnung über die Gebühren der Gemeindebehörden
+Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
 681
 
@@ -418,7 +437,7 @@ I. Verwaltungsstrafverfahren8
 2. Untersuchungsgebühr (nach Einsprache)
 3. Überweisungsgebühr (nach Einsprache)
 
-1. 10. 08 - 62
+1. 1. 11 - 71
 
 20 – 300
 20 – 1500
@@ -428,7 +447,7 @@ I. Verwaltungsstrafverfahren8
 
 681
 
-Verordnung über die Gebühren der Gemeindebehörden
+Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
 § 2.8 1 An Schreibgebühren werden verrechnet:
 Fr.
@@ -456,7 +475,8 @@ e. Für Fotokopien je nach Auflage
 f. Für Plankopien und dergleichen die Selbstkosten.
 2 Massgebend für die Berechnung der Schreibgebühren ist die Zahl
 der Ausfertigungen gemäss Mitteilungssatz des Dispositivs unter Einschluss eines Aktenexemplars. Mitteilungen an Amtsstellen fallen nur
-in Betracht, wenn es sich um die Vorinstanz handelt oder wenn die Zustellung gesetzlich vorgeschrieben ist.
+in Betracht, wenn es sich um die Vorinstanz handelt oder wenn die
+Zustellung gesetzlich vorgeschrieben ist.
 3 Für Korrespondenzen werden Schreibgebühren verrechnet, wenn
 eine Verwaltungsgebühr zu erheben ist.
 4 Die Schreibgebühren sind, sofern nichts anderes bestimmt ist, mit
@@ -474,7 +494,7 @@ und auf dem Beschluss oder der Verfügung vorgemerkt.
 
 8
 
-Verordnung über die Gebühren der Gemeindebehörden
+Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
 681
 
@@ -507,10 +527,10 @@ vom 22. Februar 1951.
 OS 42, 570 und GS IV, 485.
 LS 131.1.
 3 LS 170.4.
-4 LS 175.2.
+4 LS 175.2. Heute: Verwaltungsrechtspflegegesetz (VRG).
 2
 
-1. 10. 08 - 62
+1. 1. 11 - 71
 
 9
 
@@ -518,7 +538,7 @@ LS 131.1.
 
 5
 
-Verordnung über die Gebühren der Gemeindebehörden
+Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
 Aufgehoben durch RRB vom 21. September 1983 (OS 48, 779). In Kraft seit
 1. Januar 1984.
@@ -537,5 +557,9 @@ Kraft seit 1. Januar 2006.
 seit 1. Oktober 2008.
 13 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 338; ABl 2008, 916). In Kraft
 seit 1. Oktober 2008.
+14 Eingefügt durch RRB vom 24. November 2010 (OS 65, 1013; ABl 2010, 2666).
+In Kraft seit 1. Januar 2011.
+15 Fassung gemäss RRB vom 24. November 2010 (OS 65, 1013; ABl 2010, 2666).
+In Kraft seit 1. Januar 2011.
 
 10
