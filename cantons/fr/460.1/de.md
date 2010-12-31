@@ -1,0 +1,302 @@
+---
+jurisdiction: "FR"
+number: "460.1"
+title: "Sportgesetz"
+lang: "de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/31044/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6417"
+format: "pdf"
+---
+
+460.1
+Sportgesetz (SportG)
+vom 16. Juni 2010
+
+Der Grosse Rat des Kantons Freiburg
+gestützt auf die Bundesgesetzgebung über die Förderung von Sport und
+Bewegung;
+gestützt auf Artikel 80 der Verfassung des Kantons Freiburg vom 16. Mai
+2004;
+nach Einsicht in die Botschaft des Staatsrates vom 19. Januar 2010;
+auf Antrag dieser Behörde,
+
+beschliesst:
+1. KAPITEL
+Allgemeine Bestimmungen
+Art. 1
+Gegenstand und Zweck
+1 Dieses Gesetz schafft Rahmenbedingungen zur Förderung und
+Unterstützung von sportlichen Aktivitäten der Bevölkerung aller
+Altersstufen und leistet damit einen Beitrag zum Wohlbefinden und zur
+Erhaltung der Gesundheit der Bevölkerung sowie zu einer gesunden
+Entwicklung der Jugend, wobei die moralischen und ethischen Grundsätze
+des Sports beachtet werden.
+2 Es umfasst Bestimmungen zum Vollzug der Bundesgesetzgebung über die
+Förderung von Sport und Bewegung; der obligatorische Schulsport ist
+ausgenommen.
+Art. 2
+
+Subsidiarität des staatlichen Handelns auf Kantons- und
+Gemeindeebene
+Der Staat und die Gemeinden fördern und unterstützen die sportlichen
+Aktivitäten der Bevölkerung im Rahmen dieses Gesetzes, soweit diese
+Aufgabe nicht vom Bund oder von Dritten übernommen wird.
+
+1
+
+460.1
+
+Sportgesetz
+
+Art. 3
+Achtung der Fairness und der Sicherheit im Sport
+1 Der Staat und die Gemeinden treten für die Einhaltung von Fairness und
+Sicherheit im Sport ein und bekämpfen unerwünschte Begleiterscheinungen
+des Sports, namentlich Doping.
+2 Sie arbeiten mit Bund und Sportorganisationen zusammen. Finanzhilfen
+an Vereine und Sportklubs machen sie von deren Anstrengungen zugunsten
+des fairen und sicheren Sports abhängig.
+2. KAPITEL
+Förderung sportlicher Aktivitäten
+Art. 4
+
+Schulsport
+a) Obligatorischer Schulsport
+Die Bundesgesetzgebung über den obligatorischen Sportunterricht wird
+über die in der Schulgesetzgebung vorgesehenen Lehrpläne umgesetzt.
+Art. 5
+
+b) Freiwilliger Schulsport
+
+Der Staat und die Gemeinden unterstützen die Durchführung von
+freiwilligem Schulsport ausserhalb der Unterrichtszeit während der
+Unterrichtswochen.
+2 Sie können sich an den Kosten für die Entschädigungen der
+Kursleiterinnen und Kursleiter für den freiwilligen Schulsport beteiligen.
+Der Staatsrat erlässt die entsprechenden Vorschriften.
+1
+
+Art. 6
+
+Freizeitsport
+
+Der Staat unterstützt Sportorganisationen, die Freizeitsportaktivitäten
+anbieten, mit Beratung und Information.
+2 Der Staat und die Gemeinden stellen ihre Sportanlagen den im
+Freizeitsport tätigen Organisationen zur Verfügung. Für Personal- und
+Betriebskosten können sie eine Gebühr erheben.
+3 Der Staat fördert die Schaffung von Freizeitsportanlagen, wobei er
+raumplanungs- und umweltrechtlichen Auflagen Rechnung trägt.
+1
+
+Art. 7
+
+Leistungssport
+
+1 Der Staat unterstützt den leistungsorientierten Nachwuchssport vorrangig
+
+mit den in der Schulgesetzgebung vorgesehenen Massnahmen.
+2 Wenn die Umstände es rechtfertigen, kann er auch für junge
+Nachwuchssportlerinnen und Nachwuchssportler, die einem regionalen
+oder nationalen Kader oder einer Elitemannschaft in der Schweiz
+angehören und ihren Wohnsitz seit mindestens zwei Jahren im Kanton
+2
+
+460.1
+
+Sportgesetz
+
+haben, Beiträge an die Schulgelder für den ausserkantonalen Schulbesuch
+leisten. Der Staatsrat legt die Voraussetzungen für die Gewährung der
+Beiträge fest.
+Art. 8
+
+Sportinfrastruktur
+
+1 Der Staat unterstützt in erster Linie den Bau von Sportanlagen für den
+
+Schulsport. Er kann auch den Bau von Sportanlagen von kantonaler und
+nationaler Bedeutung für den Freizeit- und/oder den Leistungssport
+unterstützen.
+2 Der Staat sorgt für eine optimale, bedarfsgerechte Verteilung der
+Sportinfrastrukturen auf der Grundlage des kantonalen Sportkonzepts. Zu
+diesem Zweck erstellt er ein Inventar der Sportanlagen.
+Art. 9
+Sportveranstaltungen
+Der Staat kann Sportveranstaltungen von kantonsübergreifender,
+nationaler oder internationaler Bedeutung unterstützen. Diese
+Unterstützung erfolgt in Form von logistischen Leistungen, insbesondere
+durch die Bereitstellung von Infrastruktureinrichtungen.
+2
+Der Staat kann Sportorganisationen, die Veranstaltungen von
+kantonsübergreifender, nationaler oder internationaler Bedeutung
+organisieren, finanziell unterstützen.
+3 Der Staatsrat legt die Voraussetzungen für die Gewährung einer
+logistischen oder finanziellen Unterstützung fest.
+1
+
+3. KAPITEL
+Mittel
+Art. 10
+
+Kantonaler Sportfonds
+
+1 Es wird ein kantonaler Sportfonds (der Fonds) eingerichtet.
+2 Der Fonds dient folgenden Zwecken:
+
+a) Förderung des leistungsorientierten Nachwuchssports unter den
+Voraussetzungen nach Artikel 7;
+b) Förderung von Sportveranstaltungen im Sinne von Artikel 9;
+c) Finanzierung des kantonalen Sportpreises nach Artikel 11;
+d) Förderung des Sports in den Bereichen, die nicht in den Rahmen von
+Jugend und Sport fallen oder deren Finanzierung durch Zuwendungen
+oder Beiträge der Lotterien nicht oder ungenügend abgedeckt sind.
+3 Der Fonds wird geäufnet durch:
+
+3
+
+460.1
+
+Sportgesetz
+
+a) die im Voranschlag der für den Sport zuständigen Direktion 1) (die
+Direktion) vorgesehenen Beträge;
+b) die Vermächtnisse, Schenkungen und Zuwendungen zu seinen Gunsten;
+c) den Ertrag aus dem Fondsvermögen;
+d) alle weiteren Mittel, die ihm zugewiesen werden.
+4 Die Direktion legt die Voraussetzungen für die Gewährung von
+Finanzhilfen fest und entscheidet über die Verwendung der Fondsmittel.
+Über Beträge von mehr als 50 000 Franken entscheidet jedoch der Staatsrat.
+1) Heute: Direktion für Erziehung, Kultur und Sport.
+
+Art. 11
+Sportpreis
+Der Staat verleiht Personen oder Institutionen, die sich besonders
+verdienstvoll für die Sportförderung im Kanton eingesetzt haben, einen
+Preis. Er verleiht zudem jungen Sportlerinnen und Sportlern, die zu den
+Hoffnungsträgern in ihrem Sport gehören, einen Förderpreis, um sie in der
+Ausübung ihrer Sportart zu unterstützen.
+Art. 12
+Kantonales Sportkonzept
+Der Staatsrat erarbeitet ein kantonales Sportkonzept. Er legt darin die
+Prioritäten fest und stellt sicher, dass die Anstrengungen der öffentlichen
+Hand und der Sportorganisationen im Bereich der Förderung von
+Sportaktivitäten und Sportanlagen koordiniert werden. Informationen dazu
+werden im Tätigkeitsbericht des Staatsrats gegeben.
+4. KAPITEL
+Organisation
+Art. 13
+
+Staatsrat
+
+Der Staatsrat übt die Oberaufsicht im Bereich der Förderung der
+Sportaktivitäten aus und legt diesbezüglich die allgemeinen politischen
+Leitlinien fest.
+1
+
+2 Er hat insbesondere folgende Aufgaben:
+
+a) Er verabschiedet das kantonale Sportkonzept.
+b) Er entscheidet über Unterstützungsbeiträge aus dem Fonds, die 50 000
+Franken übersteigen.
+c) Er bestimmt die Organisation und die Arbeitsweise der kantonalen
+Sportkommission und ernennt deren Präsidentin oder Präsidenten,
+Vizepräsidentin oder Vizepräsidenten und die weiteren Mitglieder.
+4
+
+460.1
+
+Sportgesetz
+
+d) Er
+erlässt
+die
+Ausführungsreglement.
+
+Anwendungsbestimmungen
+
+in
+
+einem
+
+Art. 14
+Für den Sport zuständige Direktion
+1 Die Direktion sorgt für die Umsetzung dieses Gesetzes und übt alle
+Befugnisse aus, die keiner anderen Behörde oder Verwaltungseinheit
+zugewiesen sind. Ihr steht zu diesem Zweck ein Amt zur Verfügung, das
+sich für die Belange des Sports einsetzt 1) (das Amt).
+2 Sie hat insbesondere folgende Befugnisse:
+
+a) Sie behandelt auf Kantonsebene sämtliche Fragen im Zusammenhang
+mit der Förderung sportlicher Aktivitäten.
+b) Sie setzt die allgemeinen politischen Leitlinien zur Förderung
+sportlicher Aktivitäten um.
+c) Sie entscheidet über Beiträge aus dem Fonds bis zu 50 000 Franken.
+d) Sie sorgt für die Einhaltung des kantonalen Sportkonzepts.
+e) Sie stellt die Verbindung zwischen dem Staat und den
+Sportorganisationen (Klubs, Verbänden, Vereinen) sowie dem Bund
+und den Gemeinden sicher.
+f) Sie stellt die Information der Bevölkerung sicher.
+1) Heute: Amt für Sport.
+
+Art. 15
+
+Kantonale Sportkommission
+a) Zusammensetzung
+1 Die kantonale Sportkommission (die Kommission) wird gebildet aus einer
+Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder einem
+Vizepräsidenten und sieben weiteren Mitgliedern. Alle Mitglieder der
+Kommission werden vom Staatsrat ernannt. Die Vorsteherin oder der
+Vorsteher der Direktion oder eine von ihr oder ihm bezeichnete Person
+kann mit beratender Stimme an den Sitzungen teilnehmen.
+2 Breitensport, Leistungssport, Sportwissenschaft und die Gemeinden sind
+darin angemessen vertreten, so namentlich die kantonale Dachorganisation
+der Sportverbände mit vier Mitgliedern.
+Art. 16
+
+b) Befugnisse
+
+1 Die Kommission ist ein beratendes Organ der Direktion.
+2 Sie wird zu Fragen der Sportpolitik und Subventionierung, die dem
+Staatsrat unterbreitet werden, konsultiert. Sie gibt zudem ihre Empfehlung
+zur Verleihung des Sportpreises ab.
+
+5
+
+460.1
+
+Sportgesetz
+
+Auf Wunsch der Direktion wird die Kommission auch eingeladen, zu
+anderen Fragen, insbesondere zu geplanten Sportbauten oder Sportanlagen,
+Stellung zu nehmen.
+3
+
+Art. 17
+
+Jugend und Sport
+
+1 Das Programm Jugend und Sport wird vom Amt geleitet. Dieses übt die
+
+Befugnisse aus, die die Bundesgesetzgebung den Kantonen zuweist.
+2 Insbesondere organisiert das Amt die kantonalen Ausbildungskurse und
+-lager.
+5. KAPITEL
+Rechtsmittel
+Art. 18
+1 Die in Anwendung dieses Gesetzes getroffenen Entscheide können mit
+Beschwerde nach dem Gesetz über die Verwaltungsrechtspflege
+angefochten werden.
+2 Gegen Subventionsentscheide kann innert zehn Tagen nach Mitteilung bei
+der Behörde, die sie erlassen hat, Einsprache erhoben werden.
+3 Die Einsprache muss schriftlich erfolgen. Sie muss eine kurze Angabe der
+Gründe und Rechtsbegehren enthalten.
+6. KAPITEL
+Schlussbestimmung
+Art. 19
+1 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
+dem Finanzreferendum.
+2 Es tritt am 1. Januar 2011 in Kraft.
+
+6
