@@ -3,289 +3,158 @@ jurisdiction: "LU"
 number: "690"
 title: "Gesetz über die Umwandlung der Luzerner Kantonalbank in eine Aktiengesellschaft"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/61256/de"
+version: "2011-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/690/versions/2356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11578"
-format: "pdf"
+format: "lexwork"
 ---
-
-SRL-Nummer
 
 690
 
-Titel
+Gesetz<br>über die Umwandlung der Luzerner Kantonalbank in eine Aktiengesellschaft
 
-Gesetz über die Umwandlung der Luzerner Kantonalbank in eine
-Aktiengesellschaft (Umwandlungsgesetz)
+(Umwandlungsgesetz)
 
-Abkürzung
-Datum
-
-8. Mai 2000
-
-Inkrafttreten
-
-1. Januar 2001
-
-Fundstelle
-
-K 2000 1205 und G 2000 305
-
-Änderungen
-Rechtstext
-
-HTML
-
-PDF (108KB)
-
-SRL Nr. 690
-Gesetz
-über die Umwandlung der Luzerner Kantonalbank
-in eine Aktiengesellschaft (Umwandlungsgesetz)
-vom 8. Mai 2000*
+vom 08.05.2000 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 14. Dezember 19991,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Dezember 1999[^1],
+
 beschliesst:
 
-I. Allgemeines
-§1
+# 1 Allgemeines
 
-Umwandlung
+###### § 1 Umwandlung
 
-1
+<sup>1</sup> Die Luzerner Kantonalbank wird mit der Handelsregister-Eintragung ohne Liquidation der bestehenden öffentlich-rechtlichen Anstalt des Kantons Luzern in eine Aktiengesellschaft im Sinn von Artikel 620 ff. des Schweizerischen Obligationenrechts[^2] mit Sitz in Luzern umgewandelt.
 
-Die Luzerner Kantonalbank wird mit der Handelsregister-Eintragung ohne Liquidation
-der bestehenden öffentlich-rechtlichen Anstalt des Kantons Luzern in eine Aktiengesellschaft im Sinn von Artikel 620ff. des Schweizerischen Obligationenrechts2 mit Sitz in
-Luzern umgewandelt.
-2
-Mit der Eintragung in das Handelsregister wird die Aktiengesellschaft vollumfänglich
-Rechtsnachfolgerin der bisherigen öffentlich-rechtlichen Anstalt.
-3
+<sup>2</sup> Mit der Eintragung in das Handelsregister wird die Aktiengesellschaft vollumfänglich Rechtsnachfolgerin der bisherigen öffentlich-rechtlichen Anstalt.
 
-Die Firma «Luzerner Kantonalbank» bleibt unverändert.
+<sup>3</sup> Die Firma «Luzerner Kantonalbank» bleibt unverändert.
 
-§2
+###### § 2 Zweck
 
-Zweck
+<sup>1</sup> Zweck der Aktiengesellschaft ist der gewinnorientierte Betrieb einer Universalbank, die bankübliche Geschäfte nach anerkannten Bankgrundsätzen tätigt. Die Bank berücksichtigt besonders die Bedürfnisse der Bevölkerung und der Wirtschaft des Kantons Luzern.
 
-1
+<sup>2</sup> Die Statuten regeln die Einzelheiten.
 
-Zweck der Aktiengesellschaft ist der gewinnorientierte Betrieb einer Universalbank,
-die bankübliche Geschäfte nach anerkannten Bankgrundsätzen tätigt. Die Bank berücksichtigt besonders die Bedürfnisse der Bevölkerung und der Wirtschaft des Kantons Luzern.
-* K 2000 1205 und G 2000 305
-1
-GR 2000 202
-2
-SR 220
+###### § 3 Mindestbeteiligung und Veräusserung von Aktien
 
-2
-2
+<sup>1</sup> Der Kanton Luzern hält mindestens 51 Prozent des Aktienkapitals und der Aktienstimmen.
 
-Nr. 690
-Die Statuten regeln die Einzelheiten.
+<sup>2</sup> Er kann, unter Berücksichtigung der Kapitalmarktverhältnisse, Aktien an Dritte veräussern. Der Regierungsrat bestimmt Anzahl, Verkaufszeitpunkt und Konditionen.
 
-§3
+<sup>3</sup> ... \*
 
-Mindestbeteiligung und Veräusserung von Aktien
+###### § 4 Ausübung der Aktionärsrechte
 
-1
+<sup>1</sup> Der Regierungsrat nimmt die dem Kanton Luzern zustehenden Aktionärsrechte einschliesslich der Ausübung von Bezugsrechten ohne betragliche Beschränkung wahr.
 
-Der Kanton Luzern hält mindestens 51 Prozent des Aktienkapitals und der Aktienstimmen.
-2
-Er kann, unter Berücksichtigung der Kapitalmarktverhältnisse, Aktien an Dritte veräussern. Der Regierungsrat bestimmt Anzahl, Verkaufszeitpunkt und Konditionen.
-3
+<sup>2</sup> Die Statuten regeln die Einzelheiten.
 
-Der Buchgewinn aus der Veräusserung von Aktien der Luzerner Kantonalbank ist für
-zusätzliche Abschreibungen zu verwenden.
+# 2 Staatsgarantie
 
-§4
+###### § 5 Umfang
 
-Ausübung der Aktionärsrechte
+<sup>1</sup> Der Kanton Luzern haftet im Sinn der Bundesgesetzgebung über die Banken und Sparkassen für alle Verbindlichkeiten der Luzerner Kantonalbank, soweit deren eigene Mittel nicht ausreichen.
 
-1
+###### § 6 Abgeltung
 
-Der Regierungsrat nimmt die dem Kanton Luzern zustehenden Aktionärsrechte einschliesslich der Ausübung von Bezugsrechten ohne betragliche Beschränkung wahr.
-2
+<sup>1</sup> Die Luzerner Kantonalbank leistet dem Kanton für die Staatsgarantie eine Abgeltung.
 
-Die Statuten regeln die Einzelheiten.
+<sup>2</sup> Die jährliche Abgeltung beträgt 0,2 Prozent des gesetzlichen Eigenmittelbedarfs zuzüglich 2 Prozent des Zwischenergebnisses gemäss der eidgenössischen Bankenverordnung.
 
-II. Staatsgarantie
-§5
+###### § 7 Berichterstattung
 
-Umfang
-Der Kanton Luzern haftet im Sinn der Bundesgesetzgebung über die Banken und Sparkassen für alle Verbindlichkeiten der Luzerner Kantonalbank, soweit deren eigene Mittel nicht ausreichen.
+<sup>1</sup> Die aktienrechtliche Revisionsstelle erstattet dem Regierungsrat jährlich Bericht über die Eigenmittel- und Risikosituation der Luzerner Kantonalbank.
 
-§6
-1
+# 3 Organisation und Aufsicht
 
-Abgeltung
+###### § 8 Organisation und Aufsicht
 
-Die Luzerner Kantonalbank leistet dem Kanton für die Staatsgarantie eine Abgeltung.
+<sup>1</sup> Organisation und Aufsicht richten sich nach den Statuten und nach den Bestimmungen der eidgenössischen Bankengesetzgebung.
 
-2
+###### § 9 Verantwortlichkeit
 
-Die jährliche Abgeltung beträgt 0,2 Prozent des gesetzlichen Eigenmittelbedarfs zuzüglich 2 Prozent des Zwischenergebnisses gemäss der eidgenössischen Bankenverordnung.
+<sup>1</sup> Für die zivilrechtliche Verantwortlichkeit der Organe der Luzerner Kantonalbank und ihrer Mitglieder gelten die Bestimmungen des Bundesrechts.
 
-§7
+###### § 10 Regierungsrat
 
-Berichterstattung
-Die aktienrechtliche Revisionsstelle erstattet dem Regierungsrat jährlich Bericht über
-die Eigenmittel- und Risikosituation der Luzerner Kantonalbank.
+<sup>1</sup> Die Rechtshandlungen zur Umwandlung der Luzerner Kantonalbank obliegen dem Regierungsrat.
 
-Nr. 690
+<sup>2</sup> Unter dem Vorbehalt der Genehmigung durch den Grossen Rat beschliesst der Regierungsrat die ersten Statuten der Luzerner Kantonalbank und wählt sowohl die Mitglieder als auch den Präsidenten oder die Präsidentin des ersten Verwaltungsrates sowie die erste Revisionsstelle nach der Umwandlung.
 
-3
+# 4 Übergangs- und Schlussbestimmungen
 
-III. Organisation und Aufsicht
-§8
+###### § 11 Umwandlung von Dotationskapital
 
-Organisation und Aufsicht
+<sup>1</sup> Das per 31. Dezember 2000 in der Bilanz ausgewiesene Dotationskapital wird umgewandelt in voll liberiertes Aktienkapital.
 
-Organisation und Aufsicht richten sich nach den Statuten und nach den Bestimmungen
-der eidgenössischen Bankengesetzgebung.
+<sup>2</sup> Sämtliche Aktien sind gültig gezeichnet und durch den Aktivenüberschuss der Luzerner Kantonalbank vollständig liberiert.
 
-§9
+###### § 12 Umwandlung von Partizipationskapital
 
-Verantwortlichkeit
+<sup>1</sup> Das per 31. Dezember 2000 in der Bilanz ausgewiesene Partizipationskapital wird umgewandelt in voll liberiertes Aktienkapital.
 
-Für die zivilrechtliche Verantwortlichkeit der Organe der Luzerner Kantonalbank und
-ihrer Mitglieder gelten die Bestimmungen des Bundesrechts.
+<sup>2</sup> Sämtliche Aktien sind gültig gezeichnet und durch den Aktivenüberschuss der Luzerner Kantonalbank vollständig liberiert.
 
-§ 10
+###### § 13 Beibehaltung des Grundkapitals
 
-Regierungsrat
-Die Rechtshandlungen zur Umwandlung der Luzerner Kantonalbank obliegen dem Regierungsrat.
-1
+<sup>1</sup> Weder das per 31. Dezember 2000 in der Bilanz ausgewiesene Dotationskapital noch das per 31. Dezember 2000 in der Bilanz ausgewiesene Partizipationskapital dürfen vor der Handelsregister-Eintragung der Luzerner Kantonalbank als Aktiengesellschaft verändert werden.
 
-2
-Unter dem Vorbehalt der Genehmigung durch den Grossen Rat beschliesst der Regierungsrat die ersten Statuten der Luzerner Kantonalbank und wählt sowohl die Mitglieder
-als auch den Präsidenten oder die Präsidentin des ersten Verwaltungsrates sowie die erste Revisionsstelle nach der Umwandlung.
+###### § 14 Fortführung der Luzerner Kantonalbank
 
-IV. Übergangs- und Schlussbestimmungen
-§ 11
+<sup>1</sup> Die Luzerner Kantonalbank wird als Aktiengesellschaft mit Aktiven und Passiven gemäss Umwandlungsbilanz per 31. Dezember 2000 ohne Liquidation fortgeführt.
 
-Umwandlung von Dotationskapital
+###### § 15 Recht auf Dividende
 
-1
+<sup>1</sup> Mit der Handelsregister-Eintragung der Luzerner Kantonalbank als Aktiengesellschaft erwerben die Aktionärinnen und Aktionäre rückwirkend auf den 1. Januar 2001 das Recht auf Dividende.
 
-Das per 31. Dezember 2000 in der Bilanz ausgewiesene Dotationskapital wird umgewandelt in voll liberiertes Aktienkapital.
-2
+###### § 16 Anspruch auf Abgeltung der Staatsgarantie
 
-Sämtliche Aktien sind gültig gezeichnet und durch den Aktivenüberschuss der Luzerner Kantonalbank vollständig liberiert.
+<sup>1</sup> Mit der Handelsregister-Eintragung der Luzerner Kantonalbank als Aktiengesellschaft entsteht der Anspruch des Kantons Luzern auf Abgeltung der Staatsgarantie gemäss § 6 rückwirkend ab dem 1. Januar 2001. Gleichzeitig erlöscht der Anspruch auf Verzinsung des Dotationskapitals nach § 8 Absatz 1 des Kantonalbankgesetzes vom 19. Oktober 1982[^3].
 
-§ 12
+###### § 17 Steuerpflicht als Aktiengesellschaft
 
-Umwandlung von Partizipationskapital
+<sup>1</sup> Die Steuerpflicht der Luzerner Kantonalbank als Aktiengesellschaft beginnt am 1.Januar 2001 unter der Voraussetzung ihrer Handelsregister-Eintragung als Aktiengesellschaft.
 
-1
+###### § 18 Grosser Rat
 
-Das per 31. Dezember 2000 in der Bilanz ausgewiesene Partizipationskapital wird umgewandelt in voll liberiertes Aktienkapital.
-2
+<sup>1</sup> Die ersten Statuten der Luzerner Kantonalbank und die Wahl der Mitglieder und des Präsidenten oder der Präsidentin des ersten Verwaltungsrates sowie der ersten Revisionsstelle bedürfen der Genehmigung des Grossen Rates.
 
-Sämtliche Aktien sind gültig gezeichnet und durch den Aktivenüberschuss der Luzerner Kantonalbank vollständig liberiert.
+<sup>2</sup> Über spätere Statutenänderungen und Wahlen beschliesst die Generalversammlung der Luzerner Kantonalbank.
 
-§ 13
+###### § 19 Aufhebung des Kantonalbankgesetzes
 
-Beibehaltung des Grundkapitals
-Weder das per 31. Dezember 2000 in der Bilanz ausgewiesene Dotationskapital noch
-das per 31. Dezember 2000 in der Bilanz ausgewiesene Partizipationskapital dürfen vor
+<sup>1</sup> Das Gesetz über die Luzerner Kantonalbank (Kantonalbankgesetz) vom 19. Oktober 1982[^4] wird auf den Zeitpunkt der Handelsregister-Eintragung der Luzerner Kantonalbank als Aktiengesellschaft[^5] aufgehoben.
 
-4
+###### § 20 Änderung von Erlassen[^6]
 
-Nr. 690
+###### § 21 Inkrafttreten
 
-der Handelsregister-Eintragung der Luzerner Kantonalbank als Aktiengesellschaft verändert werden.
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt der Volksabstimmung[^7].
 
-§ 14
+K 2000 1205 | G 2000 305
 
-Fortführung der Luzerner Kantonalbank
-Die Luzerner Kantonalbank wird als Aktiengesellschaft mit Aktiven und Passiven gemäss Umwandlungsbilanz per 31. Dezember 2000 ohne Liquidation fortgeführt.
+# Änderungstabelle - nach Paragraf
 
-§ 15
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 08.05.2000 | 01.01.2001 | Erstfassung | K 2000 1205 \| G 2000 305 |
+| § 3 Abs. 3 | 13.09.2010 | 01.01.2011 | aufgehoben | G 2010 252 |
 
-Recht auf Dividende
+# Änderungstabelle - nach Beschlussdatum
 
-Mit der Handelsregister-Eintragung der Luzerner Kantonalbank als Aktiengesellschaft
-erwerben die Aktionärinnen und Aktionäre rückwirkend auf den 1. Januar 2001 das
-Recht auf Dividende.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 08.05.2000 | 01.01.2001 | Erlass | Erstfassung | K 2000 1205 \| G 2000 305 |
+| 13.09.2010 | 01.01.2011 | § 3 Abs. 3 | aufgehoben | G 2010 252 |
 
-§ 16
-
-Anspruch auf Abgeltung der Staatsgarantie
-Mit der Handelsregister-Eintragung der Luzerner Kantonalbank als Aktiengesellschaft
-entsteht der Anspruch des Kantons Luzern auf Abgeltung der Staatsgarantie gemäss § 6
-rückwirkend ab dem 1. Januar 2001. Gleichzeitig erlöscht der Anspruch auf Verzinsung
-des Dotationskapitals nach § 8 Absatz 1 des Kantonalbankgesetzes vom 19. Oktober
-19823.
-
-§ 17
-
-Steuerpflicht als Aktiengesellschaft
-
-Die Steuerpflicht der Luzerner Kantonalbank als Aktiengesellschaft beginnt am 1.Januar
-2001 unter der Voraussetzung ihrer Handelsregister-Eintragung als Aktiengesellschaft.
-
-§ 18
-
-Grosser Rat
-
-1
-
-Die ersten Statuten der Luzerner Kantonalbank und die Wahl der Mitglieder und des
-Präsidenten oder der Präsidentin des ersten Verwaltungsrates sowie der ersten Revisionsstelle bedürfen der Genehmigung des Grossen Rates.
-2
-
-Über spätere Statutenänderungen und Wahlen beschliesst die Generalversammlung der
-Luzerner Kantonalbank.
-
-§ 19
-
-Aufhebung des Kantonalbankgesetzes
-
-Das Gesetz über die Luzerner Kantonalbank (Kantonalbankgesetz) vom 19. Oktober
-19824 wird auf den Zeitpunkt der Handelsregister-Eintragung der Luzerner Kantonalbank als Aktiengesellschaft5 aufgehoben.
-3
-
-G 1982 325 (SRL Nr. 690)
-G 1982 325 (SRL Nr. 690)
-Die Luzerner Kantonalbank wurde am 9. März 2001 als Aktiengesellschaft in das Handelsregister eingetragen (SHAB No 52 – 1937).
-4
-5
-
-Nr. 690
-
-§ 20
-
-5
-Änderung von Erlassen
-
-Folgende Erlasse werden auf den Zeitpunkt der Handelsregister-Eintragung der Luzerner Kantonalbank als Aktiengesellschaft geändert:
-a. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 19726
-§ 1 Absatz 1 d
-1 Gemeinwesen im Sinne dieses Gesetzes sind:
-d. die vermögensfähigen Verwaltungseinheiten des Kantons, der Gemeinden und
-der Landeskirchen, wie Anstalten mit Rechtspersönlichkeit, Körperschaften,
-Zweckverbände und andere Organisationen des öffentlichen Rechts.
-b. Finanzhaushaltgesetz vom 13. September 19777
-§ 1 Absatz 3
-3 Die Ausgleichskasse des Kantons Luzern, die Familienausgleichskasse des Kantons Luzern, die Luzerner Familienausgleichskasse für Selbständigerwerbende, die
-Gebäudeversicherung und die Arbeitslosenkasse des Kantons Luzern sind dem Gesetz nicht unterstellt.
-
-§ 21
-
-Inkrafttreten
-Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt der Volksabstimmung8.
-
-Luzern, 8. Mai 2000
-Im Namen des Grossen Rates
-Der Präsident: Ruedy Scheidegger
-Der Staatsschreiber: Viktor Baumeler
-
-6
-7
-8
-
-SRL Nr. 40
-SRL Nr. 600
-Das Gesetz wurde in der Volksabstimmung vom 24. September 2000 angenommen (K 2000 2447).
+[^1]: GR 2000 202
+[^2]: SR 220
+[^3]: G 1982 325 (SRL Nr. 690)
+[^4]: G 1982 325 (SRL Nr. 690)
+[^5]: Die Luzerner Kantonalbank wurde am 9. März 2001 als Aktiengesellschaft in das Handelsregister eingetragen (SHAB No 52 – 1937).
+[^6]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^7]: Das Gesetz wurde in der Volksabstimmung vom 24. September 2000 angenommen (K 2000 2447).
