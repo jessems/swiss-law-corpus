@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.09"
 title: "Arrêté concernant l'application de la législation fédérale sur l'asile"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62742/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62744/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11885"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant l'application de la législation fédérale sur
 l'asile
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'asile (LAsi), du 26 juin 19981), et ses ordonnances
@@ -49,7 +50,9 @@ Conseil d'Etat
 Article premier Le Conseil d'Etat est l'autorité compétente pour:
 a) exercer la haute surveillance cantonale en matière d'asile;
 b) décider l'ouverture de centres d'accueil pour requérants d'asile.
-FO 2001 No 35
+o
+
+FO 2001 N 35
 1)
 RS 142.31
 2)
@@ -227,16 +230,15 @@ président.
 
 En cas d'égalité des voix, la présidente ou le président tranche.
 
-3
-
-132.09
 d) appels à des
 tiers
 
+3
+
+132.09
 Art. 12 La commission peut faire appel à des représentants d'autres services
 ou entités administratives, voire à des personnes externes pour l'étude de
 questions particulières.
-
 e) indemnisation
 
 Art. 13 Les membres de la commission, à l'exception des représentants de
@@ -450,6 +452,9 @@ Art. 33 Le requérant d'asile, la personne admise à titre provisoire ou la
 personne à protéger est tenu de collaborer à la constatation des faits et de se
 tenir à la disposition des autorités cantonales.
 
+Changement
+d'adresse
+
 18)
 
 RSN 831.02
@@ -462,13 +467,9 @@ Introduit par A du 23 octobre 2002 (FO 2002 N° 81) et modifié par A du 24 mai 
 6
 
 132.09
-Changement
-d'adresse
-
 Art. 34 Le requérant d'asile, la personne admise à titre provisoire ou la
 personne à protéger doit communiquer immédiatement à l'office de la
 procédure d'asile son adresse ainsi que tout changement de celle-ci.
-
 Assignation d'un
 logement ou d'un
 lieu de séjour
@@ -529,6 +530,8 @@ Art. 40 La consultation du dossier dans le cadre de la procédure d'asile est
 régie par la loi fédérale sur la procédure administrative, du 20 décembre
 196823).
 
+b) cantonal
+
 21)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
@@ -540,12 +543,9 @@ RS 172.021
 7
 
 132.09
-b) cantonal
-
 Art. 41 La consultation du dossier cantonal par l'intéressé ou son mandataire
 est régie par la loi cantonale sur la procédure et la juridiction administratives,
 du 27 juin 197924).
-
 Consultation par
 des tiers
 
@@ -601,16 +601,15 @@ CHAPITRE 9
 Voies de droit
 Recours
 
-Art. 47 Les décisions prises par les services de l'asile et des réfugiés, des
+Art. 4725) Les décisions prises par les services de l'asile et des réfugiés, des
 étrangers et de l'action sociale peuvent faire l'objet d'un recours auprès de leur
-département respectif, puis au Tribunal administratif, conformément à la loi sur
-la procédure et la juridiction administratives, du 27 juin 1979.
+département respectif, puis au Tribunal cantonal, conformément à la loi sur la
+procédure et la juridiction administratives, du 27 juin 1979.
 
-24)
+24) RSN 152.130
+25)Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 
 8
-
-RSN 152.130
 
 132.09
 CHAPITRE 10
@@ -618,7 +617,7 @@ Dispositions finales
 Modification
 
 Art. 48 L'article 2, lettre b, de l'arrêté d'exécution de la loi d'introduction de la
-loi sur le séjour et l'établissement des étrangers, du 3 juin 199825), est modifié
+loi sur le séjour et l'établissement des étrangers, du 3 juin 199826), est modifié
 comme suit:
 b) pour les requérants d'asile, les requérants d'asile déboutés, les personnes
 admises à titre provisoire et les personnes à protéger, le service de l'asile et
@@ -628,16 +627,16 @@ Abrogation
 
 Art. 49 Le présent arrêté abroge:
 a) l'arrêté portant ouverture d'un centre d'accueil pour requérants d'asile, du 5
-novembre 198626);
+novembre 198627);
 b) l'arrêté concernant l'application de la législation fédérale sur l'asile, du 6
-mars 198927);
+mars 198928);
 c) l'arrêté instituant une commission consultative concernant les requérants
-d'asile, du 21 février 199028);
+d'asile, du 21 février 199029);
 d) l'arrêté concernant les obligations des employeurs (et instances assimilées)
 de demandeurs d'asile et de personnes admises à titre provisoire à l'égard
-des autorités d'assistance, du 8 juillet 199629);
+des autorités d'assistance, du 8 juillet 199630);
 e) l'arrêté nommant les membres du groupe de contact interdépartemental en
-matière d'asile, du 2 octobre 199730).
+matière d'asile, du 2 octobre 199731).
 
 Entrée en vigueur
 et publication
@@ -653,18 +652,18 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-25)
+26)
 
 RSN 132.025
 RLN XII 129
-27)
-RLN XIV 107
 28)
-RLN XIV 430
+RLN XIV 107
 29)
-FO 1996 N° 51
+RLN XIV 430
 30)
+FO 1996 N° 51
+31)
 Non publié
-26)
+27)
 
 9
