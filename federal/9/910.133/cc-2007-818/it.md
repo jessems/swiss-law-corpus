@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/818"
 title: "Ordinanza del 14 novembre 2007 concernente i contributi d'estivazione (Ordinanza sui contributi d'estivazione, OCEst)"
 short: "OCEst"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente i contributi d’estivazione
 910.133
 
 (Ordinanza sui contributi d’estivazione, OCEst)
-del 14 novembre 2007 (Stato 1° gennaio 2010)
+del 14 novembre 2007 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 77 capoversi 2 e 3, 168, 170 capoverso 3 e 177 capoverso 1
@@ -405,6 +405,12 @@ carico usuale di cui all’articolo 7 capoverso 2 lettera a.
 
 ed esigere un riesame della decisione presentando un piano di gestione. Deve presentare il piano entro 12 mesi.
 
+5
+
+910.133
+
+Agricoltura
+
 Sezione 3: Calcolo dei contributi
 Art. 102
 
@@ -413,27 +419,12 @@ Contributi di estivazione
 Il contributo d’estivazione è calcolato in base al carico usuale stabilito e ammonta a:
 a.
 
-2
-
 per carico normale per gli ovini, eccettuate le pecore lattifere:
 – gregge permanentemente sorvegliato
 330 franchi
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° gen. 2010
-(RU 2010 2321).
-
-5
-
-910.133
-
-–
-–
-
-Agricoltura
-
-pascoli da rotazione
-altri pascoli
-
+– pascoli da rotazione
 250 franchi
+– altri pascoli
 120 franchi
 
 b.
@@ -475,7 +466,19 @@ Detenzione di animali estivati
 
 Gli animali estivati devono essere tenuti in pascoli recintati o essere controllati una
 volta alla settimana.
+
+2
+
+6
+
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° gen. 2010
+(RU 2010 2321).
+
+Ordinanza sui contributi d’estivazione
+
 Art. 14
+
+910.133
 
 Protezione dei pascoli, delle superfici non pascolabili
 e delle superfici che rientrano nella protezione della natura
@@ -490,14 +493,7 @@ colo.
 
 superfici che rientrano nella protezione della natura devono essere gestite
 secondo le prescrizioni.
-
-6
-
-Ordinanza sui contributi d’estivazione
-
 Art. 15
-
-910.133
 
 Concimazione dei pascoli
 
@@ -538,6 +534,17 @@ Apporto di foraggi
 
 possono essere utilizzati al massimo 50 kg di foraggi essiccati o 140 kg di foraggi
 insilati per CN e periodo d’estivazione.
+
+3
+
+RS 814.81
+
+7
+
+910.133
+
+Agricoltura
+
 2 Per le vacche munte, le capre lattifere e le pecore lattifere è inoltre ammesso
 
 l’apporto di 100 kg di foraggi essiccati e 100 kg di foraggi concentrati per CN e
@@ -553,16 +560,7 @@ Manutenzione di edifici, impianti e accessi
 
 Gli edifici, gli impianti e gli accessi devono essere conservati in condizioni adeguate
 e deve essere effettuata la relativa manutenzione.
-3
-
-RS 814.81
-
-7
-
-910.133
 Art. 19
-
-Agricoltura
 
 Misure in caso di danni ecologici
 
@@ -578,7 +576,27 @@ Domanda
 1 I contributi d’estivazione sono versati su domanda. La domanda deve essere inol-
 
 trata entro il 31 luglio di ogni anno all’autorità designata dal Cantone di domicilio.
+1bis Il Cantone decide:
+a.
+
+se la domanda deve essere presentata in forma cartacea o via Internet;
+
+b.
+
+quali moduli devono essere firmati;
+
+c.
+
+se le domande presentate via Internet possono essere munite di firma elettronica qualificata secondo l’articolo 2 lettera c della legge federale del
+19 dicembre 20034 sulla firma elettronica.5
+
 2 La domanda deve contenere i dati seguenti:
+
+4
+5
+6
+
+8
 
 a.
 
@@ -598,7 +616,15 @@ le modifiche eventuali della superficie di pascolo utilizzabile;
 
 e.
 
-la conferma dell’esattezza dei dati da parte del servizio comunale di controllo competente.
+…6
+
+RS 943.03
+Introdotto dal n. II 1 dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5855).
+Abrogata dal n. II 1 dell'O del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5855).
+
+Ordinanza sui contributi d’estivazione
+
+910.133
 
 3 Per le aziende d’estivazione e le aziende pastorizie sono determinanti le condizioni
 
@@ -636,14 +662,7 @@ l’80 per cento dei contributi.
 contributi che non hanno potuto essere versati cadono in prescrizione dopo
 cinque anni. Il Cantone deve rimborsarli all’Ufficio federale dell’agricoltura
 (UFAG).
-
-8
-
-Ordinanza sui contributi d’estivazione
-
 Art. 23
-
-910.133
 
 Dati richiesti per il versamento dei contributi
 
@@ -667,6 +686,13 @@ attività di controllo.
 2 Il Cantone o l’organizzazione controlla i dati forniti dal gestore, il diritto ai contri-
 
 buti e il rispetto delle esigenze.
+
+9
+
+910.133
+
+Agricoltura
+
 3 Per ogni azienda d’estivazione, azienda pastorizia e azienda con pascoli comunitari
 
 il gestore della banca dati sul traffico di animali calcola l’effettivo di bovini al
@@ -676,7 +702,7 @@ dati sul traffico di animali e i Cantoni.
 4 In
 
 materia di controlli sono determinanti le disposizioni dell’ordinanza del
-14 novembre 20074 sul coordinamento dei controlli.
+14 novembre 20077 sul coordinamento dei controlli.
 
 Sezione 7: Sanzioni amministrative e notifica delle decisioni
 Art. 25
@@ -684,9 +710,6 @@ Art. 25
 Riduzione o rifiuto dei contributi
 
 1 Il Cantone riduce o rifiuta il contributo se il richiedente:
-
-4
-5
 
 a.
 
@@ -703,16 +726,7 @@ non presenta tempestivamente la domanda di contributi;
 d.
 
 non può presentare i documenti sul traffico di animali secondo l’ordinanza
-BDTA del 23 novembre 20055;
-
-RS 910.15
-RS 916.404
-
-9
-
-910.133
-
-Agricoltura
+BDTA del 23 novembre 20058;
 
 e.
 
@@ -721,11 +735,9 @@ non rispetta o non rispetta interamente le disposizioni della presente ordinanza
 f.
 
 non rispetta prescrizioni rilevanti per l’agricoltura della legge federale del
-4 ottobre 19916 sulle foreste, della legge federale del 24 gennaio 19917 sulla
-protezione delle acque, della legge federale del 7 ottobre 19838 sulla protezione dell’ambiente, della legge federale del 1° luglio 19669 sulla protezione
-della natura e del paesaggio o della legge federale del 9 marzo 197810 sulla
-protezione degli animali e che dette violazioni sono state constatate con una
-decisione esecutiva;
+4 ottobre 19919 sulle foreste, della legge federale del 24 gennaio 199110 sulla protezione delle acque, della legge federale del 7 ottobre 198311 sulla protezione dell’ambiente, della legge federale del 1° luglio 196612 sulla protezione della natura e del paesaggio o della legge federale del 9 marzo 197813
+sulla protezione degli animali e che dette violazioni sono state constatate con
+una decisione esecutiva;
 
 g.
 
@@ -738,7 +750,30 @@ rifiutare la concessione di contributi per un massimo di cinque anni.
 4 I contributi percepiti a torto devono essere restituiti conformemente all’artico-
 
 lo 171 LAgr.
+7
+8
+9
+10
+11
+12
+13
+
+10
+
+RS 910.15
+RS 916.404
+RS 921.0
+RS 814.20
+RS 814.01
+RS 451
+[RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006
+2197 all. n. 45. RU 2008 2965 art. 43]. Vedi ora la LF del 16 dic. 2005 (RS 455).
+
+Ordinanza sui contributi d’estivazione
+
 Art. 26
+
+910.133
 
 Forza maggiore
 
@@ -747,14 +782,6 @@ Forza maggiore
 essere adempiute o lo sono soltanto parzialmente, il Cantone può rinunciare alla
 riduzione o al rifiuto dei contributi.
 2 Sono considerati casi di forza maggiore, in particolare:
-
-6
-7
-8
-9
-10
-
-10
 
 a.
 
@@ -793,17 +820,6 @@ h.
 avvio dello sfruttamento quale superficie d’estivazione nell’ambito di un
 raggruppamento di alpeggi o di fondi.
 
-RS 921.0
-RS 814.20
-RS 814.01
-RS 451
-[RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006
-2197 all. n. 45. RU 2008 2965 art. 43]. Vedi ora la LF del 16 dic. 2005 (RS 455).
-
-Ordinanza sui contributi d’estivazione
-
-910.133
-
 3 Il gestore deve comunicare per scritto all’autorità cantonale competente i casi di
 
 forza maggiore, allegando le corrispondenti prove, entro dieci giorni da quando ne
@@ -829,42 +845,50 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 marzo 200011 concernente i contributi d’estivazione è abrogata.
+L’ordinanza del 29 marzo 200014 concernente i contributi d’estivazione è abrogata.
+
+14
+
+[RU 2000 1105 1292, 2002 1140, 2005 2695 n. II 17]
+
+11
+
+910.133
 Art. 30
+
+Agricoltura
 
 Modifica del diritto vigente
 
-… 12
+… 15
 Art. 31
 
 Disposizioni transitorie
 
-Il carico usuale stabilito in base all’ordinanza del 29 marzo 200013 sui contributi
+Il carico usuale stabilito in base all’ordinanza del 29 marzo 200016 sui contributi
 d’estivazione rimane applicabile fintanto che non è operato alcun adeguamento
 secondo l’articolo 9.
-Art. 31a14
+Art. 31a17
 Art. 32
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-11
-12
-13
-14
+15
+16
+17
 
-[RU 2000 1105 1292, 2002 1140, 2005 2695 n. II 17]
+12
+
 La modifica può essere consultata alla RU 2007 6139.
 [RU 2000 1105 1292, 2002 1140, 2005 2695 n. II 17]
 Introdotto dal n. II 1 dell’O del 25 giu. 2008 (RU 2008 3777). Abrogato dal n. II 1
 dell'O del 6 mag. 2009, con effetto dal 1° gen. 2009 (RU 2009 2575).
 
-11
-
 910.133
 
-Agricoltura
+Ordinanza sui contributi d’estivazione
 
 Allegato 1
 (art.7)
@@ -959,15 +983,15 @@ valutazione dell’idoneità della superficie, effettuate da specialisti.
 a
 b
 
-12
-
 In luoghi sfavorevoli (superfici declive, ombrose, umide o secche) sono determinanti,
 per principio, i valori più bassi.
 Media ponderata per ovino estivato = 0,0861 UBG
 
+13
+
 910.133
 
-Ordinanza sui contributi d’estivazione
+Agricoltura
 
 Allegato 2
 (art. 25)
@@ -1033,13 +1057,13 @@ non è stata aggiornata
 riduzione dei contributi del 50 per cento,
 al massimo 6000 franchi
 
-13
+14
 
 910.133
 
-1.3
+Ordinanza sui contributi d’estivazione
 
-Agricoltura
+1.3
 
 Durata del pascolo
 
@@ -1125,13 +1149,13 @@ raddoppio della
 In caso di recidiva
 sull’arco di quattro anni riduzione
 
-14
+15
 
 910.133
 
-Ordinanza sui contributi d’estivazione
-
 5
+
+Agricoltura
 
 Documenti e registrazioni incompleti
 
@@ -1216,11 +1240,11 @@ meteorologiche (art. 17 cpv. 1)
 10 per cento, min. 200 fr.
 max. 3000 fr.
 
-15
+16
 
 910.133
 
-Agricoltura
+Ordinanza sui contributi d’estivazione
 
 Lacuna
 
@@ -1261,4 +1285,10 @@ pascolo di rotazione non sono interamente adempiute, i contributi sono ridotti a
 tasso applicato agli altri pascoli. Questa disposizione non è applicabile in caso di
 documenti o registrazioni inesistenti o incompleti; in questo caso i contributi vengono ridotti secondo il numero 5.
 
-16
+17
+
+910.133
+
+18
+
+Agricoltura
