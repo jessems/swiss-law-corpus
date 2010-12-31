@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.221"
 title: "Règlement d'exécution de la loi sur les mesures en faveur des invalides"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/56133/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56134/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10571"
 format: "pdf"
 ---
@@ -19,10 +19,12 @@ de la loi sur les mesures en faveur des invalides
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les mesures en faveur des invalides, du 11 décembre 19721);
+1)
+
+vu la loi sur les mesures en faveur des invalides, du 11 décembre 1972 ;
 sur la proposition du conseiller d'Etat, chef des départements de Justice et de
 l'Economie publique,
 arrête:
@@ -34,9 +36,11 @@ autant qu'ils aient été désignés et reconnus par le Conseil d'Etat:
 a) les établissements spécialisés pour enfants, adolescents et adultes;
 b) les ateliers d'occupation et centres de réadaptation pour invalides;
 c) les homes et foyers pour invalides, pour autant qu'ils ne soient pas soumis
-à la loi sur l'aide aux institutions de santé (LAIS), du 25 mars 19963), ou à la
+3)
+à la loi sur l'aide aux institutions de santé (LAIS), du 25 mars 1996 , ou à la
 loi sur les établissements spécialisés pour personnes âgées (LESPA), du
-21 mars 19724).
+4)
+21 mars 1972 .
 Principes
 
 Art. 2 Des subventions d'exploitation complémentaires à celles de
@@ -66,9 +70,11 @@ RSN 832.30
 1
 
 820.221
+5)
+
 Reconnaissance
 
-Art. 35) La décision de reconnaissance est rendue par le Conseil d’Etat, sur
+Art. 3 La décision de reconnaissance est rendue par le Conseil d’Etat, sur
 requête de l’établissement, après enquête du service des établissements
 spécialisés (ci-après: SDES).
 
@@ -86,7 +92,9 @@ s'il s'agit de frais d'exploitation.
 Ecoles
 spécialisées
 
-Art. 4a7) Pour les écoles spécialisées transférées au Département de
+7)
+
+Art. 4a Pour les écoles spécialisées transférées au Département de
 l’éducation, de la culture et des sports, à savoir le Centre pédagogique de
 Malvilliers, le secteur «enfance et adolescence» du Centre régional
 d’apprentissages spécialisés Berne, Jura, Neuchâtel (CERAS) et le secteur
@@ -99,11 +107,16 @@ Personnel
 A. Des établissements spécialisés pour enfants et adolescents
 Directeur
 
-Art. 58) 1Le directeur doit posséder la formation, l'expérience et les aptitudes
+8)
+
+1
+
+Art. 5
+Le directeur doit posséder la formation, l'expérience et les aptitudes
 nécessaires à la bonne marche de l'établissement. Il doit être muni:
-a) du titre requis par la législation cantonale en matière d'enseignement public,
-si l'établissement dispense à ses pensionnaires un enseignement assimilé à
-l'enseignement qu'ils recevraient dans une école publique;
+a) du titre requis par la législation cantonale en matière d'enseignement
+public, si l'établissement dispense à ses pensionnaires un enseignement
+assimilé à l'enseignement qu'ils recevraient dans une école publique;
 b) du diplôme d'éducateur spécialisé ou du brevet
 l'établissement ne dispense pas ledit enseignement.
 
@@ -124,6 +137,8 @@ assimilé à celui qu'ils recevraient dans une école publique, seules peuvent e
 être chargées des personnes remplissant les conditions requises par la
 législation cantonale en matière d'enseignement public.
 
+Educateurs
+
 5)
 6)
 7)
@@ -137,9 +152,12 @@ Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 
 820.221
-Educateurs
+9)
 
-Art. 79) 1Les personnes chargées de l'éducation des enfants ou des
+1
+
+Art. 7
+Les personnes chargées de l'éducation des enfants ou des
 adolescents doivent avoir la formation et les aptitudes nécessaires.
 2
 
@@ -165,7 +183,9 @@ b) les personnes bénéficiant d'une formation reconnue équivalente par le
 SDES.
 
 C. Des ateliers d'occupation permanente et centres de réadaptation
-Art. 9 1La direction et les cadres responsables de l'atelier doivent posséder la
+1
+
+Art. 9 La direction et les cadres responsables de l'atelier doivent posséder la
 formation et les aptitudes nécessaires à la bonne marche de l'entreprise. Il en
 est de même pour le personnel d'encadrement.
 2
@@ -190,13 +210,12 @@ Secret de fonction
 
 Art. 12 1Il est interdit aux personnes travaillant, à quelque titre que ce soit,
 dans un établissement de divulguer des faits dont elles ont eu connaissance
-dans l'exercice de leurs fonctions et qui doivent rester secrets en raison de leur
-nature, des circonstances ou d'instructions spéciales.
+dans l'exercice de leurs fonctions et qui doivent rester secrets en raison de
+leur nature, des circonstances ou d'instructions spéciales.
 2
 
 Il est également interdit, dans les mêmes limites, de communiquer à un tiers
 ou de conserver des documents de service en original ou en copie.
-
 9)
 
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
@@ -234,7 +253,9 @@ Gestion
 A. Dispositions communes
 Documents
 
-Art. 1413)
+13)
+
+Art. 14
 
 1
 
@@ -304,13 +325,16 @@ Participation aux frais d'exploitation
 A. Pour les établissements spécialisés pour enfants et adolescents
 Montant
 
-Art. 1716) Les frais d'exploitation pris en charge par l'Etat représentent la
+16)
+
+Art. 17
+Les frais d'exploitation pris en charge par l'Etat représentent la
 différence entre:
 – la part du prix de pension facturée aux parents, subsidiairement à
 l'assistance publique ou à d'autres répondants, fixée en fonction des
-prescriptions de l'Office fédéral des assurances sociales et, pour les rentiers
-AI dès 18 ans, en fonction de leurs ressources par décision du SDES, sur la
-base des dispositions édictées par le département,
+prescriptions de l'Office fédéral des assurances sociales et, pour les
+rentiers AI dès 18 ans, en fonction de leurs ressources par décision du
+SDES, sur la base des dispositions édictées par le département,
 et
 – l'excédent de dépenses calculé conformément aux articles 23 à 27 du
 présent règlement, après déduction des subventions de l'assuranceinvalidité à l'exploitation.
@@ -322,7 +346,10 @@ règlement, après déduction des subventions de l'assurance-invalidité à
 l'exploitation.
 
 C. Pour les homes pour invalides
-Art. 1918) Les frais d'exploitation pris en charge par l'Etat représentent la
+18)
+
+Art. 19
+Les frais d'exploitation pris en charge par l'Etat représentent la
 différence entre:
 – la part du prix de pension facturée au pensionnaire ou à ses parents,
 subsidiairement à l'assistance publique ou à d'autres répondants, fixée en
@@ -386,7 +413,6 @@ e) la valeur des denrées fournies par une exploitation agricole annexe, mais
 au maximum jusqu'à concurrence des prix du marché;
 f) les frais d'acquisition du linge de maison et des vêtements professionnels, à
 l'exclusion des frais de linge et de vêtements personnels des pensionnaires;
-g) les frais de surveillance médicale et d'hygiène;
 19)
 
 Teneur selon A du 15 août 2007 (FO 2007 N° 61)
@@ -399,6 +425,7 @@ Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 3 septembre 1997 (FO 19
 6
 
 820.221
+g) les frais de surveillance médicale et d'hygiène;
 h) l'amortissement des immeubles:
 – jusqu'à concurrence de 2% au maximum de leur valeur d'acquisition,
 diminuée des subventions fédérales et cantonales, pour les institutions
@@ -418,17 +445,18 @@ ans par exemple), ou être activés au bilan dans la mesure où ils entraînent
 une plus value des bâtiments;
 j) les frais d'aménagements extérieurs des bâtiments, dans la mesure où ils
 n'ont pas un caractère luxueux;
-k) l'amortissement des véhicules à moteur jusqu'à concurrence de 20% de leur
-prix d'acquisition, déduction faite des subventions fédérales ou cantonales
-éventuelles, des dons et du montant de reprise des anciens véhicules.
+k) l'amortissement des véhicules à moteur jusqu'à concurrence de 20% de
+leur prix d'acquisition, déduction faite des subventions fédérales ou
+cantonales éventuelles, des dons et du montant de reprise des anciens
+véhicules.
 Demeurent réservés les cas spéciaux qui sont négociés avec le SDES;
 l) l'amortissement des biens mobiliers autres que les véhicules à moteur
 jusqu'à concurrence de 10% de la valeur résiduelle au bilan, sous réserve
 des dispositions prévues à la lettre h, deuxième tiret.
 Pour les ateliers d'occupation à vocation industrielle, cet amortissement
 peut être pris en considération jusqu'à concurrence de 20% de la valeur
-résiduelle au bilan, le SDES étant toutefois autorisé à déroger à cette norme
-en cas de nécessité;
+résiduelle au bilan, le SDES étant toutefois autorisé à déroger à cette
+norme en cas de nécessité;
 m) les frais d'acquisition de biens immobiliers autres que les véhicules à
 moteur, dans la mesure où ils n'ont pas entraîné une augmentation de la
 valeur au bilan;
@@ -445,12 +473,11 @@ a) les dépenses occasionnées par la participation de la direction et du
 personnel à des congrès professionnels en Suisse ou à l'étranger, ainsi
 qu'à des manifestations similaires;
 b) les sommes versées aux pensionnaires à titre d'argent de poche;
-c) la valeur des cadeaux faits au personnel, aux stagiaires ou à des
-pensionnaires;
-
 7
 
 820.221
+c) la valeur des cadeaux faits au personnel, aux stagiaires ou à des
+pensionnaires;
 d) les frais de contribution à l'entretien d'anciens pensionnaires;
 e) les montants dont est débité le compte d'exploitation en contrepartie de
 denrées alimentaires ou d'autres biens reçus en cadeaux;
@@ -469,7 +496,6 @@ considération
 
 En principe, toutes les recettes sont prises en considération, qu'elles
 soient réalisées par l'établissement lui-même ou par un fonds qui en dépend.
-
 2
 
 Sont notamment pris en considération:
@@ -499,10 +525,10 @@ tiers et affectés à des buts déterminés;
 c) le produit des collectes et autres recettes de même nature;
 d) les dons et legs.
 Art. 27 Les charges et recettes des exploitations agricoles annexes ne sont
-prises en considération, dans la mesure prévue aux articles 23 à 26, que si ces
-exploitations servent principalement à l'approvisionnement de l'établissement
-ou si elles revêtent une grande importance pour l'application de mesures
-éducatives ou pédagogiques.
+prises en considération, dans la mesure prévue aux articles 23 à 26, que si
+ces exploitations servent principalement à l'approvisionnement de
+l'établissement ou si elles revêtent une grande importance pour l'application de
+mesures éducatives ou pédagogiques.
 
 8
 
@@ -514,23 +540,26 @@ a) ordinaire
 
 Art. 2822) 1Un établissement ou atelier d'occupation ne peut prétendre à une
 participation aux frais d'exploitation enregistrés pendant un exercice déterminé
-que s'il adresse à cet effet une requête au SDES dans les 6 mois qui suivent la
-clôture de cet exercice.
+que s'il adresse à cet effet une requête au SDES dans les 6 mois qui suivent
+la clôture de cet exercice.
 2
 
 La demande de participation doit être rédigée sur une formule spéciale
 délivrée par le secrétariat aux maisons d'enfants et être accompagnée de
 toutes les pièces justificatives exigées.
+23)
+
 b) extraordinaire
 
-Art. 2923) Si un établissement ou atelier d'occupation éprouve des difficultés
+Art. 29
+Si un établissement ou atelier d'occupation éprouve des difficultés
 de trésorerie et qu'il est à même de l'établir, il peut obtenir du SDES un ou des
 acomptes provisoires.
 
 Recours
 
 Art. 3024) Les décisions prises par le SDES peuvent faire l'objet d'un recours
-au département, puis au Tribunal administratif, conformément à la loi sur
+au département, puis au Tribunal cantonal, conformément à la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
 198325), et à la loi sur la procédure et la juridiction administratives, du 27 juin
 197926).
@@ -539,11 +568,11 @@ TITRE VII
 Octroi de subsides en cas de placement dans des établissements
 ou ateliers, homes, sis hors du canton, d'enfants, d'adolescents,
 d'invalides adultes domiciliés dans le canton
-Art. 3127) 1Les placements hors du canton dans un établissement ou un home
-d’enfants, d’adolescents ou d’adultes invalides domiciliés dans le canton, ou la
-fréquentation d’ateliers d’occupation hors du canton par ces mêmes personnes
-sont régis par la convention intercantonale relative aux institutions sociales
-(CIIS), du 13 décembre 2002.
+Art. 3127) 1Les placements hors du canton dans un établissement ou un
+home d’enfants, d’adolescents ou d’adultes invalides domiciliés dans le
+canton, ou la fréquentation d’ateliers d’occupation hors du canton par ces
+mêmes personnes sont régis par la convention intercantonale relative aux
+institutions sociales (CIIS), du 13 décembre 2002.
 2
 
 Dans de tels cas, le subside cantonal est versé conformément aux articles 17
@@ -565,8 +594,9 @@ canton, agréé au préalable par le SDES.
 
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-24)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 25)
 RSN 152.100
 26)
@@ -574,6 +604,7 @@ RSN 152.130
 27)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 23)
+24)
 
 9
 
@@ -582,8 +613,8 @@ TITRE VIII
 Frais de construction
 Frais considérés
 
-Art. 32 1Sont considéré comme frais de construction au sens de la loi, et pour
-autant qu'il concernent des immeubles nécessaires au fonctionnement de
+Art. 32 1Sont considéré comme frais de construction au sens de la loi, et
+pour autant qu'il concernent des immeubles nécessaires au fonctionnement de
 l'institution, les dépenses pour:
 a) la construction, l'agrandissement ou la transformation de bâtiments, y
 compris les logements du personnel qui sont indispensables à
@@ -630,7 +661,9 @@ Octroi
 
 Art. 34 Les décisions de subventions sont rendues conformément à la loi et
 au présent règlement.
-Art. 35 1Les subventions doivent être restituées si l'institution s'écarte du but
+1
+
+Art. 35 Les subventions doivent être restituées si l'institution s'écarte du but
 qui a justifié leur octroi ou interrompt son exploitation.
 2
 
@@ -643,6 +676,7 @@ d'exploitation à compter du moment de leur octroi.
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 
 820.221
+
 TITRE IX
 Dispositions transitoires et finales
 Entrée en vigueur
