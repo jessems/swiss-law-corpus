@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "412.11"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/68549/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/68552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13373"
 format: "pdf"
 ---
@@ -43,6 +43,7 @@ die
 
 Die Schulleitung bestimmt unter Beachtung der Blockzeiten die täglichen
 Unterrichtszeiten und die Pausen für die verschiedenen Stufen und Klassen.
+
 3
 
 Die Unterrichtszeit pro Lektion beträgt 45 Minuten.
@@ -55,11 +56,13 @@ Blockzeiten
 
 Die Blockzeiten umfassen den Zeitrahmen von vier Lektionen an fünf
 Vormittagen für den obligatorischen Kindergarten und die Primarschule.
+
 2
 
 Für kurzfristige Schulausfälle und ordentliche unterrichtsfreie Zeiten
 innerhalb der Blockzeiten ist die Betreuung der Schülerinnen und Schüler
 sicherzustellen.
+
 3
 
 Das zuständige Departement regelt weitere Ausnahmen und Einzelheiten.
@@ -72,21 +75,44 @@ Schulergänzende Tagesstrukturen und Angebote
 
 Die Einwohnergemeinde erhebt mit geeigneten Mitteln den Bedarf an
 schulergänzenden Tagesstrukturen und entsprechenden Angeboten.
+
 2
 
 Der Einwohnergemeinderat legt die Höhe der Beiträge der Erziehungsberechtigten in einem Reglement fest, sofern die Einwohnergemeinde die
 schulergänzenden Tagesstrukturen selber anbietet.
+
 3
 
 Für die Führung von schulergänzenden Tagesstrukturen stellt die
 Einwohnergemeinde ihre vorhandene Infrastruktur unentgeltlich zur
 Verfügung und trägt die diesbezüglichen Betriebskosten.
+
 4
+
 Überträgt die Einwohnergemeinde die Führung von schulergänzenden
 Tagesstrukturen einer privaten Institution, so schliesst sie mit dieser eine
 Leistungsvereinbarung ab.
 
+1
+
+2
+
+ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 87); geändert durch die
+Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege
+(Übergangsrechtliche Anpassung von
+Erlassen)
+vom
+25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987), und das Gesetz
+über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (ABl 2010,
+1030/1068 Ziff. III. 17. und 1327)
+GDB 410.1
+
+Volksschulverordnung
+
 Art. 5
+
+412.11
 
 Stundenplan
 
@@ -96,13 +122,10 @@ Die Lehrpersonen gestalten den Stundenplan im Rahmen der Vorgaben zu
 den Blockzeiten gemäss Art. 3 dieser Verordnung, der kantonalen
 Stundentafel und der von der Schulleitung festgelegten täglichen
 Unterrichtszeiten.
+
 2
 
 Die Schulleitung ist für die Einhaltung der Vorgaben verantwortlich.
-
-Volksschulverordnung
-
-412.11
 
 3
 
@@ -145,9 +168,11 @@ Art. 8
 Promotion und Übertritt
 
 1
+
 Ist es auf Grund von Leistung und Entwicklungsstand angezeigt, so
 wiederholen oder überspringen Schülerinnen und Schüler der
 Volksschulstufe im Rahmen der Promotionsbestimmungen eine Klasse.
+
 2
 
 Der Regierungsrat regelt den Übertritt von der Primarschule in die
@@ -168,26 +193,25 @@ c. Lehrpersonen für Deutsch für Fremdsprachige.
 Individuell festgelegte Lernziele werden im Zeugnis ausgewiesen.
 
 Art. 10
+1
 
 b. Spezialklassen
-
-1
 
 In Einführungsklassen:
 a. werden schulpflichtige, aber noch nicht in allen Teilen schulfähige
 Schülerinnen und Schüler unterrichtet;
 b. wird der Lehrstoff der ersten Primarklasse auf zwei Schuljahre verteilt;
 c. gilt der Besuch der beiden Schuljahre als ein Pflichtschuljahr.
+
+Volksschulverordnung
+
+412.11
+
 2
 
 Kleinklassen (in der Primarschule) und Werkklassen (in der Orientierungsschule) werden von Schülerinnen und Schülern mit besondern
 pädagogischen Bedürfnissen besucht.
-
-Volksschulverordnung
-
 Art. 11
-
-412.11
 
 c. Verfahren
 
@@ -195,6 +219,7 @@ c. Verfahren
 
 Die Schulleitung entscheidet auf Antrag der Lehrpersonen und der
 Erziehungsberechtigten über die geeigneten Förderangebote.
+
 2
 
 Sind die Beteiligten mit diesem Entscheid nicht einverstanden, so
@@ -210,30 +235,36 @@ Kindergarteneintritt
 
 Kinder, die bis zum 30. Juni das fünfte Altersjahr vollenden, treten auf
 Beginn des nächsten Schuljahres in das obligatorische Kindergartenjahr ein.
+
 2
 
 Die Einwohnergemeinde meldet den Schulleitungen die Kinder, die bis zum
 massgebenden Stichtag das fünfte Altersjahr vollendet haben.
+
 3
 
 Die Schulleitungen informieren die Erziehungsberechtigten, deren Kinder in
 das obligatorische Kindergartenjahr aufgenommen werden.
+
 4
+
 Ein früherer Kindergarteneintritt ist auf Antrag der Erziehungsberechtigten
 möglich, sofern dies dem Wohl des Kindes entspricht. Die Schulleitung
 entscheidet über den Antrag.
-
 Art. 13
 
 Übertritt in die Primarschule
 
 1
+
 Kinder, welche bis zum 30. Juni das sechste Altersjahr erreicht haben,
 treten auf Beginn des nächsten Schuljahres in die Primarschule ein.
+
 2
 
 Die Schulleitung kann auf Antrag der Erziehungsberechtigten jüngere
 Kinder in die Primarschule aufnehmen, sofern sie schulfähig sind.
+
 3
 
 Die Schulleitung kann auf Antrag der Erziehungsberechtigten oder der
@@ -263,22 +294,27 @@ b. Kooperative Orientierungsschule
 Die kooperative Orientierungsschule umfasst die Stammklassen und die
 Niveaugruppen; beide werden auf einer grundlegenden und einer
 erweiterten Anforderungsstufe unterrichtet.
-
 2
 
 Das zuständige Departement legt fest, welche Fächer in Niveaugruppen
 geführt werden. Die übrigen Fächer werden in den Stammklassen
 unterrichtet.
+
+3
+
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 7.), und das Gesetz über die Justizreform
+(Ziff. III. 17)
+
+Volksschulverordnung
+
+412.11
+
 3
 
 Der Regierungsrat regelt die Zuteilung der Schülerinnen und Schüler zu
 den Stammklassen in Ausführungsbestimmungen.
-
-Volksschulverordnung
-
 Art. 16
-
-412.11
 
 c. Integrierte Orientierungsschule
 
@@ -288,6 +324,7 @@ Die integrierte Orientierungsschule umfasst die Stammklassen und die
 Niveaugruppen. Die Stammklassen bestehen aus Schülerinnen und
 Schülern verschiedener Anforderungsstufen. Die Niveaugruppen werden auf
 einer grundlegenden und einer erweiterten Anforderungsstufe unterrichtet.
+
 2
 
 Das zuständige Departement legt fest, welche Fächer in Niveaugruppen
@@ -299,6 +336,7 @@ Art. 17
 Schulergänzende Tagesstrukturen
 
 1
+
 Für die Führung von schulergänzenden Tagesstrukturen gemäss Art. 12
 Abs. 2 des Bildungsgesetzes4 werden an die Einwohnergemeinde oder an
 private Institutionen während höchstens drei Jahren Beiträge geleistet.
@@ -307,6 +345,7 @@ private Institutionen während höchstens drei Jahren Beiträge geleistet.
 Die Höhe der Beiträge richtet sich nach der Anzahl der
 Betreuungseinheiten. Eine Betreuungseinheit entspricht der Betreuung eines
 Kindes während einer Stunde.
+
 3
 
 Pro Betreuungseinheit wird Fr. 1.40 entrichtet.
@@ -316,6 +355,7 @@ Pro Betreuungseinheit wird Fr. 1.40 entrichtet.
 Voraussetzung für die Beiträge ist ein Betriebskonzept, das die vom
 zuständigen Departement aufgestellten Minimalanforderungen und
 Qualitätskriterien erfüllt.
+
 5
 
 Das zuständige Departement regelt die Einzelheiten.
@@ -339,14 +379,16 @@ b. Art. 12 gestaffelte Einführung des neuen Stichtags bis Ende April im
 Hinblick auf das Schuljahr 2006/07, bis Ende Mai im Hinblick auf das
 Schuljahr 2007/08, bis Ende Juni im Hinblick auf das Schuljahr 2008/09;
 c. Art. 14 bis 16 Einführung bis zu Beginn des Schuljahres 2009/10.
+
 2
 
 Im Jahr 2011 ist die Fortsetzung der Regelung von Art. 17 dieser
 Verordnung zu überprüfen.
 Art. 19
-1
 
 Aufhebung bisherigen Rechts
+
+1
 
 Es werden aufgehoben:
 a. die Art. 8, 10, 11, 12, 15, 15a, 16, 19, 20, 21, 23, 33, 49, 52 bis 56, 61 bis
@@ -355,14 +397,22 @@ a. die Art. 8, 10, 11, 12, 15, 15a, 16, 19, 20, 21, 23, 33, 49, 52 bis 56, 61 bi
 b. die Richtlinien des Erziehungsdepartements betreffend die Festsetzung
 von Blockzeiten im Kindergarten und in der Primarschule vom 19. Januar
 19946,
-c. Ziff. 5 des Erziehungsratsbeschlusses vom 30. November 1988
-betreffend die Dauer der Unterrichtsstunden für die Volksschule7.
+
+4
+5
+
+GDB 410.1
+LB XVI, 153
 
 Volksschulverordnung
 
+c. Ziff. 5 des Erziehungsratsbeschlusses vom 30. November
+betreffend die Dauer der Unterrichtsstunden für die Volksschule7.
+2
+
 412.11
 
-2
+1988
 
 Art. 58a der Verordnung über den Kindergarten und die Volksschule
 (Schulverordnung) vom 30. Juni 19788 wird auf den 1. August 2006
@@ -373,31 +423,11 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.9
 
-1
-
-2
-3
-4
-5
 6
 7
 8
 9
 
-ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 87); geändert durch die
-Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege
-(Übergangsrechtliche
-Anpassung
-von
-Erlassen)
-vom
-25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987)
-GDB 410.1
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 7.)
-GDB 410.1
-LB XVI, 153
 Unveröffentlicht
 Unveröffentlicht
 LB XVI, 153
