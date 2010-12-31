@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "235.15"
 title: "Verordnung des Obergerichtes über das Verfahren bei freiwilligen öffentlichen Versteigerungen"
 lang: "de"
-version: "1979-12-19"
-source: "https://www.lexfind.ch/tolv/124877/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22405"
 format: "pdf"
 ---
@@ -18,34 +18,29 @@ Verordnung des Obergerichtes
 Versteigerungen
 (vom 19. Dezember 1979)1
 Das Obergericht,
-gestützt auf Art. 236 OR7, § 223 EGzZGB4, § 87 Gemeindegesetz2, §§ 42
-Abs. 2 und 106 Abs. 2 GVG3,
-verordnet:
+gestützt auf Art. 236 des Schweizerischen Obligationenrechts (OR)
+vom 30. März 19117, § 223 des Einführungsgesetzes zum Schweizerischen
+Zivilgesetzbuch (EG zum ZGB) vom 2. April 19114, § 87 des Gemeindegesetzes vom 6. Juni 19262, §§ 76 Abs. 2 und 80 Abs. 2 des Gesetzes über
+die Gerichts- und Behördenorganisation im Zivil- und Strafprozess
+(GOG) vom 10. Mai 20103,9
+beschliesst:
 
 I. Durchführungsbefugnis
-§ 1. Freiwillige öffentliche Versteigerungen sind unter Vorbehalt Gemeindeammann und
-der Ausnahmen gemäss § 223 EGzZGB4 durchzuführen:
+§ 1. 1 Freiwillige öffentliche Versteigerungen sind unter Vorbehalt Gemeindeammann und
+der Ausnahmen gemäss § 223 EG zum ZGB4 durchzuführen:
 Auktionator
-a) unter Leitung und Verantwortung des Gemeindeammanns,
-b) unter Leitung und Verantwortung einer Privatperson (Auktionator),
+a. unter Leitung und Verantwortung des Gemeindeammanns,
+b. unter Leitung und Verantwortung einer Privatperson (Auktionator),
 unter Mitwirkung des Gemeindeammanns.
-Der Gemeindeammann kann die ihm obliegenden Aufgaben seinen
-Angestellten übertragen.
+2 Der Gemeindeammann kann die ihm obliegenden Aufgaben seinen Angestellten übertragen.
 
 II. Durchführung durch Gemeindeammann
-§ 2. Die Durchführung von freiwilligen öffentlichen Versteigerun- Zuständigkeit
-gen obliegt:
-a) bei Fahrnisversteigerungen grundsätzlich dem Gemeindeammann
-am Ort der Versteigerung. Vorbehalten bleibt der Fall, wo für
-mehrere Amtskreise ein gemeinsames Gantlokal besteht,
-b) bei Grundstücksversteigerungen dem Gemeindeammann am Ort
-der gelegenen Sache. Liegt ein Grundstück in verschiedenen Amtskreisen, ist der Gemeindeammann eines jeden dieser Kreise zuständig. Liegen mehrere gemeinsam zu versteigernde Grundstücke
-desselben Eigentümers in verschiedenen Amtskreisen, kann der
-Auftraggeber wahlweise einen Gemeindeammann dieser Kreise
-mit der Versteigerung aller Grundstücke beauftragen.
-§ 3. Die Durchführung einer freiwilligen öffentlichen Versteige- Durchführungsrung darf nicht abgelehnt, jedoch von der Leistung eines angemessenen pflicht
-Kostenvorschusses abhängig gemacht werden.
-X. X. 03 - xx
+§ 2. 1 Die Durchführung von freiwilligen öffentlichen Versteige- Zuständigkeit
+rungen obliegt:
+a. bei Fahrnisversteigerungen grundsätzlich dem Gemeindeammann
+am Ort der Versteigerung. Vorbehalten bleibt der Fall, wo für mehrere Amtskreise ein gemeinsames Gantlokal besteht,
+
+1. 1. 11 - 71
 
 1
 
@@ -53,83 +48,88 @@ X. X. 03 - xx
 
 Verfahren bei freiwilligen öffentlichen Versteigerungen – V
 
-Die Annahme von Gegenständen, deren Versteigerung nicht zumutbar ist, kann verweigert werden.
+b. bei Grundstücksversteigerungen dem Gemeindeammann am Ort
+der gelegenen Sache. Liegt ein Grundstück in verschiedenen Amtskreisen, ist der Gemeindeammann eines jeden dieser Kreise zuständig. Liegen mehrere gemeinsam zu versteigernde Grundstücke
+desselben Eigentümers in verschiedenen Amtskreisen, kann der
+Auftraggeber wahlweise einen Gemeindeammann dieser Kreise
+mit der Versteigerung aller Grundstücke beauftragen.
+Durchführungspflicht
+
+§ 3. 1 Die Durchführung einer freiwilligen öffentlichen Versteigerung darf nicht abgelehnt, jedoch von der Leistung eines angemessenen
+Kostenvorschusses abhängig gemacht werden.
+2 Die Annahme von Gegenständen, deren Versteigerung nicht
+zumutbar ist, kann verweigert werden.
+
 Prüfungsbefugnis
 
-§ 4. Der Gemeindeammann versteigert die Gegenstände gestützt
+§ 4. 1 Der Gemeindeammann versteigert die Gegenstände gestützt
 auf die erhaltenen Angaben.
-Er kann jedoch eine unterschriftliche Erklärung über die Verfügungsberechtigung sowie den Nachweis verlangen, dass die zu versteigernden Gegenstände nicht mit amtlichem Beschlag belegt sind.
-Er ist befugt, den Nachweis für die Richtigkeit von Angaben über
+2 Er kann jedoch eine unterschriftliche Erklärung über die Verfügungsberechtigung sowie den Nachweis verlangen, dass die zu versteigernden Gegenstände nicht mit amtlichem Beschlag belegt sind.
+3 Er ist befugt, den Nachweis für die Richtigkeit von Angaben über
 die Herkunft von Kunstwerken und Antiquitäten aus bestimmten
 Sammlungen oder bestimmtem Besitz zu verlangen.
 
 Verzeichnis
 
-§ 5. Der Auftraggeber hat dem Gemeindeammann ein Verzeichnis des Steigerungsgutes einzureichen, welches als Grundlage für das
-Steigerungsprotokoll dienen kann. Wenn es sich als zweckmässig erweist, kann das Verzeichnis auch erst bei der Aufnahme des Steigerungsprotokolls erstellt werden.
-Zur Versteigerung von Grundstücken ist vom Auftraggeber ein vollständiger Grundbuchauszug und ein Katasterplan einzureichen, die als
-Grundlage für die Versteigerung dienen.
+§ 5. 1 Der Auftraggeber hat dem Gemeindeammann ein Verzeichnis des Steigerungsgutes einzureichen, welches als Grundlage für
+das Steigerungsprotokoll dienen kann. Wenn es sich als zweckmässig
+erweist, kann das Verzeichnis auch erst bei der Aufnahme des Steigerungsprotokolls erstellt werden.
+2 Zur Versteigerung von Grundstücken ist vom Auftraggeber ein
+vollständiger Grundbuchauszug und ein Katasterplan einzureichen,
+die als Grundlage für die Versteigerung dienen.
 
 Veröffentlichung
 
-§ 6. Freiwillige öffentliche Versteigerungen von Fahrnis sind mindestens drei Tage, von Grundstücken mindestens 20 Tage vor Durchführung in einem geeigneten Publikationsorgan bekanntzumachen.
-Dabei sind Ort und Zeit der Versteigerung genau anzugeben. Das
-Steigerungsgut ist bei Fahrnis mindestens der Gattung nach zu bezeichnen.
-Grundstücke sind genau zu umschreiben. Es ist anzugeben, wann
+§ 6. 1 Freiwillige öffentliche Versteigerungen von Fahrnis sind
+mindestens drei Tage, von Grundstücken mindestens 20 Tage vor
+Durchführung in einem geeigneten Publikationsorgan bekanntzumachen. Dabei sind Ort und Zeit der Versteigerung genau anzugeben.
+Das Steigerungsgut ist bei Fahrnis mindestens der Gattung nach zu
+bezeichnen.
+2 Grundstücke sind genau zu umschreiben. Es ist anzugeben, wann
 die Steigerungsbedingungen beim Amt eingesehen werden können
 und wann das Grundstück besichtigt werden kann.
-Bei Fahrnisversteigerungen ist dem Publikum in der Regel Gelegenheit zu geben, das Steigerungsgut vor der Versteigerung zu besichtigen.
-
-Steigerungsbedingungen
-
-§ 7. Die Steigerungsbedingungen werden vom Gemeindeammann
-aufgestellt. Die Vorschläge des Auftraggebers sind im gesetzlich zulässigen Rahmen zu berücksichtigen.
-Aus den Steigerungsbedingungen sollen insbesondere die Zahlungsbedingungen, die Regelung der Herausgabe des Steigerungsgutes und
-die allfällige Wegbedingung der Gewährleistung ersichtlich sein, für zu
-versteigernde Grundstücke ausserdem der Antrittstermin, zu überbindende Grundpfandschulden, Mietverhältnisse, Versicherungsverträge,
-Brennstoffvorräte, Sicherstellung von Grundsteuern usw.
-
+3 Bei Fahrnisversteigerungen ist dem Publikum in der Regel Gelegenheit zu geben, das Steigerungsgut vor der Versteigerung zu besichtigen.
 2
 
 Verfahren bei freiwilligen öffentlichen Versteigerungen – V
 
 235.15
 
-Im weiteren sollen die Steigerungsbedingungen darauf hinweisen,
+§ 7. 1 Die Steigerungsbedingungen werden vom Gemeindeammann Steigerungsaufgestellt. Die Vorschläge des Auftraggebers sind im gesetzlich zuläs- bedingungen
+sigen Rahmen zu berücksichtigen.
+2 Aus den Steigerungsbedingungen sollen insbesondere die Zahlungsbedingungen, die Regelung der Herausgabe des Steigerungsgutes
+und die allfällige Wegbedingung der Gewährleistung ersichtlich sein,
+für zu versteigernde Grundstücke ausserdem der Antrittstermin, zu
+überbindende Grundpfandschulden, Mietverhältnisse, Versicherungsverträge, Brennstoffvorräte, Sicherstellung von Grundsteuern usw.
+3 Im Weiteren sollen die Steigerungsbedingungen darauf hinweisen,
 dass die Versteigerung gestützt auf die Angaben des Auftraggebers
 erfolgt.
-Werden Grundstücke versteigert, so sind den Steigerungsbedingungen Grundbuchauszug und Katasterplan beizufügen.
+4 Werden Grundstücke versteigert, so sind den Steigerungsbedingungen Grundbuchauszug und Katasterplan beizufügen.
 § 8. Die Steigerungsbedingungen sind nach der Eröffnung der BekanntVersteigerung zu verlesen, sofern sie nicht für jedermann leicht zu- machung der
 gänglich und gut sichtbar im Steigerungslokal angeschlagen sind oder Steigerungsbedingungen
 in ausreichender Anzahl zur Selbstbedienung aufliegen.
-§ 9. Es kann mündlich oder schriftlich geboten werden.
+§ 9. 1 Es kann mündlich oder schriftlich geboten werden.
 Angebote
-Angebote sind nur in festen Beträgen und bedingungslos zulässig.
+2 Angebote sind nur in festen Beträgen und bedingungslos zulässig.
 Das höchste schriftliche Angebot gilt als Mindestangebot.
-Die Beamten, Angestellten und Hilfspersonen des Amtes dürfen
+3 Die Beamten, Angestellten und Hilfspersonen des Amtes dürfen
 weder für sich selbst noch für Dritte bieten.
-Angebote von offensichtlich nicht urteilsfähigen Personen dürfen
+4 Angebote von offensichtlich nicht urteilsfähigen Personen dürfen
 nicht angenommen werden.
-§ 10. Der Bietende ist nach Massgabe der Steigerungsbedingun- Bindung
-gen an sein Angebot gebunden. Er wird, falls diese nichts anderes des Bieters
+§ 10. 1 Der Bietende ist nach Massgabe der Steigerungsbedin- Bindung
+gungen an sein Angebot gebunden. Er wird, falls diese nichts anderes des Bieters
 bestimmen, frei, wenn ein höheres Angebot erfolgt oder sein Angebot
 nicht sofort nach dem üblichen Aufruf angenommen wird (Art. 231
-OR)7.
-Die Steigerungsbedingungen können die Bindung des Bietenden
-an sein Angebot über die Steigerungsverhandlung hinaus für Grundstücke nur vorsehen, wenn die Veräusserung oder der Erwerb der Genehmigung einer Behörde bedarf; im übrigen müssen solche Bindungen befristet werden.
-§ 11. Die Steigerungsgegenstände werden vorbehältlich abwei- Aufruf
+OR7).
+2 Die Steigerungsbedingungen können die Bindung des Bietenden
+an sein Angebot über die Steigerungsverhandlung hinaus für Grundstücke nur vorsehen, wenn die Veräusserung oder der Erwerb der
+Genehmigung einer Behörde bedarf; im Übrigen müssen solche Bindungen befristet werden.
+§ 11. 1 Die Steigerungsgegenstände werden vorbehältlich abwei- Aufruf
 chender Weisungen des Auftraggebers einzeln versteigert. Wenn es sich
 als zweckmässig erweist, können mehrere Gegenstände zusammen
 aufgerufen werden.
-Werden Mindestangebote festgelegt, sind diese jeweils vor dem ersten
-Aufruf bekanntzugeben.
-Jedes Mehrangebot nach dem ersten oder zweiten Aufruf hat zur
-Folge, dass der Aufruf von neuem beginnt.
-Erfolgen gleichzeitig zwei oder mehrere Angebote und will keiner
-der Bieter zurücktreten oder mehr bieten, so wird der Aufruf des
-nächsttieferen Angebotes wiederholt.
 
-X. X. 03 - xx
+1. 1. 11 - 71
 
 3
 
@@ -137,12 +137,19 @@ X. X. 03 - xx
 
 Verfahren bei freiwilligen öffentlichen Versteigerungen – V
 
+2 Werden Mindestangebote festgelegt, sind diese jeweils vor dem ersten Aufruf bekanntzugeben.
+3 Jedes Mehrangebot nach dem ersten oder zweiten Aufruf hat zur
+Folge, dass der Aufruf von neuem beginnt.
+4 Erfolgen gleichzeitig zwei oder mehrere Angebote und will keiner der Bieter zurücktreten oder mehr bieten, so wird der Aufruf des
+nächsttieferen Angebotes wiederholt.
+
 Zuschlag
 
-§ 12. Der Zuschlag wird unter Vorbehalt abweichender Steigerungsbedingungen nach dem dritten und letzten Aufruf dem Meistbietenden erteilt.
-Bieten mehrere Personen gemeinsam und erklären sie nichts anderes,
-so wird ihnen der Zuschlag zu Miteigentum zu gleichen Teilen erteilt.
-Dem Auftraggeber steht es frei, vor dem dritten Aufruf auf ein Angebot hin, welches ihm nicht annehmbar oder ungenügend erscheint,
+§ 12. 1 Der Zuschlag wird unter Vorbehalt abweichender Steigerungsbedingungen nach dem dritten und letzten Aufruf dem Meistbietenden erteilt.
+2 Bieten mehrere Personen gemeinsam und erklären sie nichts anderes, so wird ihnen der Zuschlag zu Miteigentum zu gleichen Teilen
+erteilt.
+3 Dem Auftraggeber steht es frei, vor dem dritten Aufruf auf ein
+Angebot hin, welches ihm nicht annehmbar oder ungenügend erscheint,
 seine Zustimmung ausdrücklich zu verweigern. Dadurch entfallen der
 dritte Aufruf und der Zuschlag. In diesem Falle wird der Bieter von
 seiner Bindung befreit.
@@ -155,27 +162,20 @@ vorbehalten.
 
 Protokoll
 
-§ 14. Es ist ein Steigerungsprotokoll zu führen, in welches Steigerungsgegenstand und Zuschlagspreis aufgenommen werden. Wird der
-Kaufpreis nicht sofort bezahlt oder handelt es sich um meldepflichtige
-Handänderungen, sind ausserdem Namen und Adresse des Ersteigerers
-zu protokollieren.
-Werden Grundstücke versteigert, ist jedes Angebot mit Namen und
-Adresse des Bieters zu protokollieren.
-Nach Beendigung der Versteigerung haben Protokollführer und
+§ 14. 1 Es ist ein Steigerungsprotokoll zu führen, in welches Steigerungsgegenstand und Zuschlagspreis aufgenommen werden. Wird
+der Kaufpreis nicht sofort bezahlt oder handelt es sich um meldepflichtige Handänderungen, sind ausserdem Namen und Adresse des Ersteigerers zu protokollieren.
+2 Werden Grundstücke versteigert, ist jedes Angebot mit Namen
+und Adresse des Bieters zu protokollieren.
+3 Nach Beendigung der Versteigerung haben Protokollführer und
 Steigerungsleiter das Steigerungsprotokoll zu unterschreiben. Ist ein
 Grundstück versteigert worden, hat auch der Ersteigerer zu unterzeichnen, und es sind seine Personalien aufzuführen.
 
 Ordnungsbefugnis
 des Gemeindeammanns
 
-§ 15. Der Gemeindeammann sorgt für gute Ordnung während
+§ 15. 1 Der Gemeindeammann sorgt für gute Ordnung während
 der Versteigerung. Nötigenfalls kann er die Hilfe der Polizeiorgane
 beanspruchen.
-Jede Beeinflussung der Versteigerung durch Scheinangebote sowie
-durch die Versprechung oder Gewährung von Vorteilen, wie zum Beispiel durch unentgeltliche Abgabe alkoholischer Getränke, Ess- und
-Raucherwaren, ist untersagt. Der Gemeindeammann ist verpflichtet,
-solche Vorkommnisse zu verhindern. Er stellt die Versteigerung ein,
-wenn seinen Anordnungen nicht sofort Folge geleistet wird.
 
 4
 
@@ -183,37 +183,37 @@ Verfahren bei freiwilligen öffentlichen Versteigerungen – V
 
 235.15
 
+2 Jede Beeinflussung der Versteigerung durch Scheinangebote sowie
+durch die Versprechung oder Gewährung von Vorteilen, wie zum Beispiel durch unentgeltliche Abgabe alkoholischer Getränke, Ess- und
+Raucherwaren, ist untersagt. Der Gemeindeammann ist verpflichtet,
+solche Vorkommnisse zu verhindern. Er stellt die Versteigerung ein,
+wenn seinen Anordnungen nicht sofort Folge geleistet wird.
+
 III. Durchführung durch Auktionator
-§ 16. Die Mitwirkung bei freiwilligen öffentlichen Versteigerun- Mitwirkender
+§ 16. 1 Die Mitwirkung bei freiwilligen öffentlichen Versteigerun- Mitwirkender
 gen, die von einer Privatperson durchgeführt werden (Auktionen), Gemeindeobliegt dem Gemeindeammann am Ort der Durchführung, bei Grund- ammann
 stücksauktionen dem Gemeindeammann am Ort der gelegenen Sache.
-Versteigerungen, die nur einem beschränkten Personenkreis zugänglich sind, dürfen nicht als Auktionen angekündigt werden.
-§ 17. Der Gemeindeammann darf die Mitwirkung nicht ablehnen, Mitwirkungses sei denn, der Auktionator biete keine Gewähr für ein ordnungs- pflicht
+2 Versteigerungen, die nur einem beschränkten Personenkreis
+zugänglich sind, dürfen nicht als Auktionen angekündigt werden.
+§ 17. 1 Der Gemeindeammann darf die Mitwirkung nicht ableh- Mitwirkungsnen, es sei denn, der Auktionator biete keine Gewähr für ein ordnungs- pflicht
 gemässes Verfahren. Letzteres ist namentlich anzunehmen, wenn der
 Auktionator wiederholt Vorschriften dieser Verordnung verletzt hat.
-Die Mitwirkung kann von der Leistung eines angemessenen Kostenvorschusses abhängig gemacht werden.
-§ 18. Die Mitwirkung des Gemeindeammanns beschränkt sich Umfang der
+2 Die Mitwirkung kann von der Leistung eines angemessenen Kostenvorschusses abhängig gemacht werden.
+§ 18. 1 Die Mitwirkung des Gemeindeammanns beschränkt sich Umfang der
 auf die ihm in diesem Abschnitt sowie durch die §§ 13 (Streitfälle) und 15 Mitwirkung
 (Ordnungsbefugnis des Gemeindeammanns) zugewiesenen Aufgaben.
-§ 9 Abs. 3 findet Anwendung.
-§ 19. Dem Auktionator obliegen neben der Leitung der Auktion Aufgaben und
+2 § 9 Abs. 3 findet Anwendung.
+§ 19. 1 Dem Auktionator obliegen neben der Leitung der Auktion Aufgaben und
 die Veröffentlichung, die Bereitstellung und Herausgabe des Steige- Pflichten des
 rungsgutes, der Aufruf, der Zuschlag, die Protokollierung, der Einzug Auktionators
 des Steigerungserlöses, die Abrechnung mit den Auftraggebern sowie
 die gesamte Organisation.
-Die Bestimmungen der §§ 6 (Veröffentlichung), 9 Abs. 1, 4 (Angebote), 10 (Bindung des Bieters), 11 Abs. 1, 3, 4 (Aufruf) und 12 (Zuschlag) gelten auch für Auktionen.
-Befolgt der Auktionator Bestimmungen dieser Verordnung nicht
+2 Die Bestimmungen der §§ 6 (Veröffentlichung), 9 Abs. 1, 4 (Angebote), 10 (Bindung des Bieters), 11 Abs. 1, 3, 4 (Aufruf) und 12 (Zuschlag) gelten auch für Auktionen.
+3 Befolgt der Auktionator Bestimmungen dieser Verordnung nicht
 und widersetzt er sich den Anordnungen des Gemeindeammanns,
 stellt dieser die Versteigerung ein.
-§ 20. Der Auktionator hat dem Gemeindeammann ein Verzeich- Verzeichnis
-nis des Steigerungsgutes einzureichen, das als Katalog ausgestaltet sein
-kann. Es soll enthalten:
-a) Name und Adresse des verantwortlichen Auktionators,
-b) die Steigerungsbedingungen,
-c) eine ausdrückliche Erklärung, falls die Echtheit der zu versteigernden Gegenstände nicht gewährleistet ist,
-d) Hinweis auf das Gemeindeammannamt als mitwirkende Behörde,
 
-X. X. 03 - xx
+1. 1. 11 - 71
 
 5
 
@@ -221,26 +221,35 @@ X. X. 03 - xx
 
 Verfahren bei freiwilligen öffentlichen Versteigerungen – V
 
-e) Hinweis, dass jede Haftung des mitwirkenden Gemeindeammanns,
+Verzeichnis
+
+§ 20. 1 Der Auktionator hat dem Gemeindeammann ein Verzeichnis des Steigerungsgutes einzureichen, das als Katalog ausgestaltet sein
+kann. Es soll enthalten:
+a. Name und Adresse des verantwortlichen Auktionators,
+b. die Steigerungsbedingungen,
+c. eine ausdrückliche Erklärung, falls die Echtheit der zu versteigernden Gegenstände nicht gewährleistet ist,
+d. Hinweis auf das Gemeindeammannamt als mitwirkende Behörde,
+e. Hinweis, dass jede Haftung des mitwirkenden Gemeindeammanns,
 der Gemeinde und des Staates für Handlungen des Auktionators
 entfällt.
-Der Auktionator haftet für die ihm zumutbare Sorgfalt bei der Erstellung des Verzeichnisses.
+2 Der Auktionator haftet für die ihm zumutbare Sorgfalt bei der
+Erstellung des Verzeichnisses.
+
 Steigerungsbedingungen
 
-§ 21. Die Aufstellung der Steigerungsbedingungen obliegt dem
+§ 21. 1 Die Aufstellung der Steigerungsbedingungen obliegt dem
 Auktionator.
-Auf Grundstücksauktionen findet § 7 Abs. 2 und 4 dieser Verordnung Anwendung.
-In den Steigerungsbedingungen ist ausdrücklich vorzusehen, wenn
+2 Auf Grundstücksauktionen findet § 7 Abs. 2 und 4 dieser Verordnung Anwendung.
+3 In den Steigerungsbedingungen ist ausdrücklich vorzusehen, wenn
 Angebote und Aufrufe unterhalb der vom Auftraggeber gesetzten
 Limite zulässig sein sollen und Gegenstände ohne Verkauf zugeschlagen
 oder zurückgenommen werden können, ohne dass dies für die Auktionsteilnehmer vor Abschluss der Auktion erkennbar ist.
 
 Steigerungszeit
 
-§ 22. Auktionen sind während den ordentlichen Ladenöffnungszeiten durchzuführen. Ausnahmen können nur im Einvernehmen mit
-dem Gemeindeammann und nach den Vorschriften des Gesetzes über
-die öffentlichen Ruhetage und über die Verkaufszeit im Detailhandel
-vom 14. März 19716 erfolgen.
+§ 22.9 Auktionen sind während den ordentlichen Ladenöffnungszeiten durchzuführen. Ausnahmen können nur im Einvernehmen mit
+dem Gemeindeammann und nach den Vorschriften des Ruhetags- und
+Ladenöffnungsgesetzes vom 26. Juni 20006 erfolgen.
 
 Einsichtsrecht
 des Gemeindeammanns
@@ -252,16 +261,12 @@ Protokoll des Auktionators Einsicht zu nehmen.
 
 Protokoll
 
-§ 24. Die Führung des Protokolls obliegt dem Auktionator. Aus
+§ 24. 1 Die Führung des Protokolls obliegt dem Auktionator. Aus
 dem Protokoll muss insbesondere hervorgehen, ob und zu welchem
 Preis ein Steigerungsgegenstand verkauft wurde.
-Daneben führt der Gemeindeammann ein zusätzliches, amtliches
+2 Daneben führt der Gemeindeammann ein zusätzliches, amtliches
 Steigerungsprotokoll, in welches Steigerungsgegenstand und Zuschlagspreis aufzunehmen sind.
-Werden Grundstücke versteigert, protokolliert der Gemeindeammann überdies jedes Angebot mit Namen und Adresse des Bieters.
-Nach Beendigung der Auktion hat der Gemeindeammann sein
-Steigerungsprotokoll zu unterschreiben. Ist ein Grundstück versteigert
-worden, hat auch der Ersteigerer zu unterzeichnen, und es sind seine
-Personalien aufzuführen.
+3 Werden Grundstücke versteigert, protokolliert der Gemeindeammann überdies jedes Angebot mit Namen und Adresse des Bieters.
 
 6
 
@@ -269,34 +274,39 @@ Verfahren bei freiwilligen öffentlichen Versteigerungen – V
 
 235.15
 
-§ 25. Teilnehmern an der Auktion ist nach deren Abschluss auf Auskunftspflicht
+4 Nach Beendigung der Auktion hat der Gemeindeammann sein
+Steigerungsprotokoll zu unterschreiben. Ist ein Grundstück versteigert
+worden, hat auch der Ersteigerer zu unterzeichnen, und es sind seine
+Personalien aufzuführen.
+
+§ 25. 1 Teilnehmern an der Auktion ist nach deren Abschluss auf Auskunftspflicht
 Anfrage Auskunft über nicht verkaufte Stücke zu erteilen.
-In Publikationen über Auktionsresultate dürfen nur tatsächlich erfolgte Verkäufe aufgenommen werden.
+2 In Publikationen über Auktionsresultate dürfen nur tatsächlich
+erfolgte Verkäufe aufgenommen werden.
 
 IV. Gebühren-, Straf- und Schlussbestimmung
-§ 26.
-
-Die Gebühren werden durch den Regierungsrat festgelegt. Gebühren
-
-§ 27. Verstösse gegen die Vorschriften dieser Verordnung werden Strafnach dem Gesetz betreffend die Ordnungsstrafen vom 30. Oktober 18665 bestimmung
-geahndet. Vorbehalten bleibt die Androhung von Bestrafung wegen
-Ungehorsams gemäss Art. 292 StGB8.
-Der Gemeindeammann kann von Amtes wegen einschreiten.
+§ 26. Die Gebühren werden durch den Regierungsrat festgelegt. Gebühren
+§ 27. 1 Verstösse gegen die Vorschriften dieser Verordnung werden Strafnach dem Gesetz betreffend die Ordnungsstrafen vom 30. Oktober bestimmung
+18665 geahndet. Vorbehalten bleibt die Androhung von Bestrafung
+wegen Ungehorsams gemäss Art. 292 StGB8.
+2 Der Gemeindeammann kann von Amtes wegen einschreiten.
 § 28. Diese Verordnung tritt mit ihrer Veröffentlichung im Amts- Schlussbestimmung
 blatt in Kraft. Sie ist in die Gesetzessammlung aufzunehmen.
 
 1
 
 OS 47, 228 und GS II, 292.
-131.1.
-3 211.1.
-4 230.
-5 312.
-6 822.4.
+LS 131.1.
+3 LS 211.1.
+4 LS 230.
+5 LS 312.
+6 LS 822.4.
 7 SR 220.
 8 SR 311.0.
+9 Fassung gemäss B vom 3. November 2010 (OS 65, 853; ABl 2010, 2525). In
+Kraft seit 1. Januar 2011.
 2
 
-X. X. 03 - xx
+1. 1. 11 - 71
 
 7
