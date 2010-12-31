@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773"
 title: "Bundesgesetz vom 18. Dezember 1992 über die Schweizerische Nationalbibliothek (Nationalbibliotheksgesetz, NBibG)"
 short: "NBibG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20080801-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 432.21
 
 (Nationalbibliotheksgesetz, NBibG)
-vom 18. Dezember 1992 (Stand am 1. August 2008)
+vom 18. Dezember 1992 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 nach Einsicht in die Botschaft des Bundesrates vom 19. Februar 19922,
@@ -141,9 +141,33 @@ des Bibliothekswesens übernehmen.
 
 Nationalbibliotheksgesetz
 
-Art. 9
+Art. 8a3
 
 432.21
+
+Gewerbliche Leistungen
+
+1 Die Nationalbibliothek kann Dritten gewerbliche Leistungen erbringen, wenn diese
+
+Leistungen:
+a.
+
+mit den Hauptaufgaben in einem engen Zusammenhang stehen;
+
+b.
+
+die Erfüllung der Hauptaufgaben nicht beeinträchtigen; und
+
+c.
+
+keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
+
+2 Gewerbliche Leistungen sind auf der Grundlage einer Kosten- und Leistungsrech-
+
+nung zu mindestens kostendeckenden Preisen zu erbringen. Das Departement des
+Innern kann für bestimmte Leistungen Ausnahmen zulassen, wenn dadurch die
+Privatwirtschaft nicht konkurrenziert wird.
+Art. 9
 
 Weitere Tätigkeiten
 
@@ -176,6 +200,18 @@ Finanzhilfen
 1 Der Bund kann Finanzhilfen ausrichten an öffentliche Institutionen der Kantone
 
 und Gemeinden, die mit der Nationalbibliothek zusammenarbeiten und:
+
+3
+
+Eingefügt durch Anhang Ziff. 2 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5003; BBl 2009 7207).
+
+3
+
+432.21
+
+Archive. Bibliotheken. Museen
+
 a.
 
 Dienstleistungen auf dem Gebiet des Bibliotheks- oder Informationswesens
@@ -199,12 +235,6 @@ Nationalbibliothek angliedern, welche bedeutende Sammlungen von Druckwerken
 oder anderen Informationsträgern besitzen, die unter den Sammelauftrag fallen.
 2 Der Bundesrat entscheidet über die Übernahme.
 
-3
-
-432.21
-
-Archive. Bibliotheken. Museen
-
 5. Abschnitt: Kommission
 Art. 14
 1 Der Bundesrat wählt eine Kommission der Schweizerischen Nationalbibliothek mit
@@ -212,7 +242,7 @@ Art. 14
 neun Mitgliedern.
 2 Die Kommission:
 
-a.3 …
+a.4 …
 b.
 
 verfolgt die Entwicklung des Bibliothekswesens;
@@ -240,6 +270,18 @@ Art. 15
 Vollzug
 
 1 Der Bundesrat vollzieht dieses Gesetz. Er erlässt die Ausführungsbestimmungen.
+
+4
+
+4
+
+Aufgehoben durch Ziff. II 21 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+
+Nationalbibliotheksgesetz
+
+432.21
+
 2 Er kann Vereinbarungen über die internationale Zusammenarbeit im Tätigkeits-
 
 bereich der Nationalbibliothek abschliessen.
@@ -247,7 +289,7 @@ Art. 16
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 29. September 19114 betreffend die Schweizerische Nationalbibliothek wird aufgehoben.
+Das Bundesgesetz vom 29. September 19115 betreffend die Schweizerische Nationalbibliothek wird aufgehoben.
 Art. 17
 
 Referendum und Inkrafttreten
@@ -255,16 +297,18 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1 Juni 19935
+Datum des Inkrafttretens: 1 Juni 19936
 
-3
+5
+6
 
-4
+[BS 4 185 195 Art. 3 Abs. 2]
+BRB vom 21. Mai 1993
+
 5
 
-4
+432.21
 
-Aufgehoben durch Ziff. II 21 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-[BS 4 185 195 Art. 3 Abs. 2]
-BRB vom 21. Mai 1993 (AS 1993 1777).
+6
+
+Archive. Bibliotheken. Museen
