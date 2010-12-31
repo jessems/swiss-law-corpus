@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/18269/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "pdf"
 ---
@@ -41,16 +41,16 @@ Art. 2
 Montant
 1 L’indemnité est égale à 127 francs par mois, versée à la fin de chaque
 mois.
+2 Pour les apprentis forestiers-bûcherons et apprenties forestièresbûcheronnes, elle est de 80 fr. 40 par mois, versée à la fin de chaque mois.
 1
 
 Personnel forestier, indemnités spéciales – R
 
 921.27
 
-2
+3
 
-Pour les apprentis forestiers-bûcherons et apprenties forestièresbûcheronnes, elle est de 80 fr. 40 par mois, versée à la fin de chaque mois.
-3 Pour les travailleurs et travailleuses temporaires, elle est égale à
+Pour les travailleurs et travailleuses temporaires, elle est égale à
 70 centimes par heure.
 2. Indemnité pour l’utilisation de véhicules privés sur des chemins
 difficiles
@@ -70,9 +70,9 @@ Art. 4
 
 Montant et versement
 
-1 L’indemnité est égale à 1465 francs par année pour les ayants droit de
+1 L’indemnité est égale à 1534 francs par année pour les ayants droit de
 
-l’article 3 let. a, b et c et à 85 centimes par kilomètre pour les ayants droit
+l’article 3 let. a, b et c et à 89 centimes par kilomètre pour les ayants droit
 de l’article 3 let. d.
 2 L’indemnité est versée comme il suit :
 a) à la fin de l’année et en proportion du temps d’activité déployée pour
@@ -85,18 +85,17 @@ Ayants droit
 forestiers-bûcherons et apprenties forestières-bûcheronnes qui ne peuvent
 pas prendre leur repas de midi à domicile en raison du fait qu’ils travaillent
 à une distance impliquant un déplacement de plus de vingt minutes
-
-2
-
-Personnel forestier, indemnités spéciales – R
-
-921.27
-
 (quarante minutes pour l’aller et le retour jusqu’au domicile) bénéficient
 d’une indemnité de repas.
 2 La pause consacrée à la prise du repas ne compte pas comme temps de
 travail.
+2
+
+Personnel forestier, indemnités spéciales – R
+
 Art. 6
+
+921.27
 
 Montant
 
@@ -127,32 +126,34 @@ détermine les ayants droit et fixe les montants en leur faveur.
 apprentis forestiers-bûcherons et apprenties forestières-bûcheronnes de
 première année. Un montant de 80 fr. 85 est versé à la fin de chaque mois
 aux apprentis forestiers-bûcherons et apprenties forestières-bûcheronnes de
-deuxième et troisième année. L’indemnité est payée à la fin de chaque
-mois aux forestiers-bûcherons et forestières-bûcheronnes ainsi qu’aux
+deuxième et troisième année. L’indemnité est payée à la fin de chaque mois
+aux forestiers-bûcherons et forestières-bûcheronnes ainsi qu’aux
 travailleurs et travailleuses de forêt. Elle est payée annuellement en
 décembre aux forestiers et forestières.
-
+5. Indemnité de loyer
+Art. 9
+Ayants droit
+1 Les forestiers et forestières qui utilisent dans le cadre de leur fonction une
+partie de leur logement pour exercer leur activité (travail de bureau)
+bénéficient d’une indemnité.
+2 L’ingénieur forestier ou l’ingénieure forestière d’arrondissement
+détermine les ayants droit selon les critères suivants : utilisation effective
+d’une partie du logement, équipement adéquat à disposition, travail
 3
 
 Personnel forestier, indemnités spéciales – R
 
 921.27
 
-5. Indemnité de loyer
-Art. 9
-Ayants droit
-1 Les forestiers et forestières qui utilisent dans le cadre de leur fonction
-une partie de leur logement pour exercer leur activité (travail de bureau)
-bénéficient d’une indemnité.
-2 L’ingénieur forestier ou l’ingénieure forestière d’arrondissement
-détermine les ayants droit selon les critères suivants : utilisation effective
-d’une partie du logement, équipement adéquat à disposition, travail
 administratif important et régulier à fournir, impossibilité d’effectuer ce
 travail dans le bureau de l’arrondissement.
 Art. 10
+
 Montant et versement
+
 1 Le montant de l’indemnité est de 1379 francs par année.
 2 L’indemnité est versée chaque année en décembre, la première fois en
+
 décembre 1991.
 5a. Indemnité pour l’utilisation de matériel informatique personnel
 Art. 10a
@@ -164,8 +165,8 @@ Ayants droit
 leur matériel informatique personnel pour exercer leur activité (travail de
 bureau) bénéficient d’une indemnité.
 2 L’ingénieur forestier ou l’ingénieure forestière d’arrondissement
-détermine les ayants droit selon les critères suivants : équipement adéquat
-à disposition, travail administratif important et régulier à fournir,
+détermine les ayants droit selon les critères suivants : équipement adéquat à
+disposition, travail administratif important et régulier à fournir,
 impossibilité d’effectuer ce travail dans le bureau de l’arrondissement.
 Art. 10b
 
@@ -175,16 +176,9 @@ Montant et versement
 
 sur la base d’une directive approuvée par le Service de l’informatique et
 des télécommunications. Le montant de l’indemnité est notamment
-fonction de la configuration et de la fréquence d’utilisation de
-l’équipement et de son éventuelle utilisation simultanée à d’autres fins.
+fonction de la configuration et de la fréquence d’utilisation de l’équipement
+et de son éventuelle utilisation simultanée à d’autres fins.
 2 L’indemnité est versée chaque année, en décembre.
-
-4
-
-Personnel forestier, indemnités spéciales – R
-
-921.27
-
 6. Adaptation des indemnités
 Art. 11
 1 L’indemnité pour l’équipement individuel de sécurité correspond au coût
@@ -193,15 +187,25 @@ rapport au montant figurant dans la brochure «Equipement de protection
 individuel du personnel forestier» éditée annuellement par la SUVA.
 2 Le montant de l’indemnité fixé à l’article 2 correspond à l’indice des prix
 à la consommation de novembre 2007, les montants des indemnités fixés
-aux articles 4 al. 1 et 11a al. 5 correspondent au coût calculé au 1er juillet
-2008 et le montant de l’indemnité fixé à l’article 6, à l’indice de novembre
-2006. Les montants des autres indemnités fixés dans le présent règlement
-correspondent à l’indice des prix à la consommation de novembre 1996.
-Tous ces montants sont adaptés conformément à l’article 132 RPers,
-applicable par analogie.
+aux articles 4 al. 1 et 11a al. 5 correspondent au coût calculé au 1er janvier
+2011 et le montant de l’indemnité fixé à l’article 6 correspond à l’indice de
+novembre 2006. Les montants des autres indemnités fixés dans le présent
+règlement correspondent à l’indice des prix à la consommation de
+4
+
+Personnel forestier, indemnités spéciales – R
+
+921.27
+
+novembre 1996. Tous ces montants sont adaptés conformément à l’article
+132 RPers, applicable par analogie.
 6a. Surveillance de la faune, de la flore, de la chasse et de la pêche
-Art. 11a Gardes-faune
+Art. 11a
+
+Gardes-faune
+
 1 Les gardes-faune qui ne peuvent pas prendre un repas principal à leur
+
 domicile en raison de leur travail ont droit :
 a) pour un repas principal pris dans le terrain (pique-nique), à l’indemnité
 de subsistance fixée à l’article 6 du présent règlement ;
@@ -220,25 +224,27 @@ règlement.
 matériel informatique personnel pour exercer leur activité (travail de
 bureau) bénéficient de l’indemnité fixée à l’article 10b du présent
 règlement.
+5 Les gardes-faune qui utilisent leur véhicule privé pour effectuer les
+déplacements nécessaires à l’accomplissement de leur travail touchent une
+indemnité kilométrique calculée selon le barème figurant dans l’annexe 2
+du RPers, augmentée de 10 centimes. Pour les transports lourds (p. ex.
+appareils de pêche électrique, bacs à poissons) ou lorsque le véhicule tracte
+une remorque, l’indemnité kilométrique est de 89 centimes.
+Art. 11b
+
+Gardes auxiliaires
+
+Lorsqu’ils sont appelés à assumer des tâches spéciales ordonnées par le
+coordinateur ou la coordinatrice de région ou par le ou la garde-faune
+auquel ou à laquelle ils sont subordonnés, les gardes auxiliaires bénéficient
+des indemnités fixées à l’article 11a al. 1 et 4 du présent règlement.
+
 5
 
 Personnel forestier, indemnités spéciales – R
 
 921.27
 
-5
-
-Les gardes-faune qui utilisent leur véhicule privé pour effectuer les
-déplacements nécessaires à l’accomplissement de leur travail touchent une
-indemnité kilométrique calculée selon le barème figurant dans l’annexe 2
-du RPers, augmentée de 10 centimes. Pour les transports lourds (p. ex.
-appareils de pêche électrique, bacs à poissons) ou lorsque le véhicule tracte
-une remorque, l’indemnité kilométrique est de 85 centimes.
-Art. 11b Gardes auxiliaires
-Lorsqu’ils sont appelés à assumer des tâches spéciales ordonnées par le
-coordinateur ou la coordinatrice de région ou par le ou la garde-faune
-auquel ou à laquelle ils sont subordonnés, les gardes auxiliaires bénéficient
-des indemnités fixées à l’article 11a al. 1 et 4 du présent règlement.
 7. Entrée en vigueur et publication
 Art. 12
 1 Ce règlement entre en vigueur rétroactivement au 1er janvier 1991.
