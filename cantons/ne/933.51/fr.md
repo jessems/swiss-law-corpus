@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.51"
 title: "Loi concernant l'exécution de la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/56249/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10589"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ mai
 1924
 
 Loi
-concernant l'exécution de la loi fédérale du 8 juin
-19231) sur les loteries et les paris professionnels
+concernant l'exécution de la loi fédérale du 8 juin 19231)
+sur les loteries et les paris professionnels (LE-LFLot)2)
 
 Etat en
-janvier 2001
+janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -27,7 +27,7 @@ décrète:
 
 Article premier Aucune loterie ne peut être organisée et exploitée dans le
 canton sans une autorisation.
-Art. 22) 1Peuvent être seules autorisées, à la condition qu'elles ne comportent
+Art. 23) 1Peuvent être seules autorisées, à la condition qu'elles ne comportent
 aucun lot en espèces sous quelque forme que ce soit:
 a) les loteries organisées à l'occasion d'une réunion récréative, lorsque
 l'émission et le tirage des billets, ainsi que la délivrance des lots, sont en
@@ -46,7 +46,12 @@ Art. 3 L'autorisation d'organiser et d'exploiter une loterie ne peut être
 accordée que si des raisons d'intérêt public (abus du nombre des loteries,
 simultanéité de plusieurs loteries, absence de nécessité, etc.) ne s'y opposent
 pas.
-Art. 43) 1L'autorité compétente pour accorder les autorisations de loteries est
+4)
+
+1
+
+Art. 4
+L'autorité compétente pour accorder les autorisations de loteries est
 le Conseil d'Etat.
 2
 
@@ -54,25 +59,36 @@ Le Conseil d'Etat peut déléguer ses pouvoirs à une instance administrative
 cantonale inférieure ou à l'autorité communale.
 3
 
-Les décisions prises par ces autorités peuvent faire l'objet de recours,
-conformément à la loi sur la procédure et la juridiction administratives.
+Les décisions prises par le Conseil d'Etat peuvent faire l'objet d'un recours au
+Tribunal cantonal.
 
 1)
 
 RS 935.51
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 RLN I 451
-2)
-Teneur selon L du 11 octobre 1943
 3)
-Teneur selon L du 27 juin 1979 (RLN VII 356)
+Teneur selon L du 11 octobre 1943
+4)
+Teneur selon L du 27 juin 1979 (RLN VII 356) et L du 2 novembre 2010 (FO 2010 N° 45)
+2)
 
 1
 
 933.51
-Art. 4a4) 1Le Conseil d'Etat est habilité à conclure avec d'autres cantons des
+4
+
+Les décisions prises par l'instance administrative cantonale inférieure ou par
+l'autorité communale peuvent faire l'objet d'un recours au département
+désigné par le Conseil d'Etat, puis au Tribunal cantonal.
+5
+
+La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19795).
+Art. 4a6) 1Le Conseil d'Etat est habilité à conclure avec d'autres cantons des
 conventions ayant notamment pour but:
-a) de coordonner la politique des cantons en matière d'autorisation de grandes
-loteries;
+a) de coordonner la politique des cantons en matière d'autorisation de
+grandes loteries;
 b) de définir comme grandes loteries celles dont la valeur d'émission dépasse
 100.000 francs ou tout autre montant supérieur;
 c) d'organiser une péréquation des bénéfices d'exploitation des grandes
@@ -90,13 +106,13 @@ bienfaisance actives dans les territoires d'autorisation.
 
 Il est également habilité à modifier et à dénoncer de telles conventions.
 
-Art. 4b5) La répartition entre les institutions d'utilité publique et de
+Art. 4b7) La répartition entre les institutions d'utilité publique et de
 bienfaisance de la part des bénéfices d'exploitation des grandes loteries
 attribuée au canton est assurée par une commission de répartition dont le
 Conseil d'Etat nomme les membres et arrête les modalités de fonctionnement.
 La commission est composée de représentants des secteurs privé et public
 des domaines concernés.
-Art. 4c6) Le Conseil d'Etat désigne la représentation cantonale au sein des
+Art. 4c8) Le Conseil d'Etat désigne la représentation cantonale au sein des
 organes des grandes loteries.
 Art. 5 Le commerce professionnel des valeurs à lots ne peut être exercé
 dans le canton qu'en vertu d'une autorisation du Conseil d'Etat, qui
@@ -104,27 +120,48 @@ déterminera dans chaque cas les conditions de l'autorisation.
 Art. 6 Les paris professionnels sont interdits sur le territoire du canton.
 Art. 7 Le Conseil d'Etat est chargé d'arrêter, par voie de règlement, les
 mesures d'application de la présente loi.
-Art. 8 Les infractions aux dispositions de la présente loi et au règlement qui
-sera édicté par le Conseil d'Etat seront punies conformément aux dispositions
-pénales de la loi fédérale.
-Art. 9 Sont abrogées toutes dispositions contraires à la présente loi,
-notamment l'article 210 du code pénal.
 
-4)
 5)
 6)
+7)
+8)
 
 2
 
+RSN 152.130
 Introduit par L du 24 octobre 2000 (FO 2000 N° 84)
 Introduit par L du 24 octobre 2000 (FO 2000 N° 84)
 Introduit par L du 24 octobre 2000 (FO 2000 N° 84)
 
 933.51
+9)
+
+1
+
+Art. 8
+Celui qui, intentionnellement ou par négligence, aura contrevenu à la
+présente loi ou à ses dispositions d'exécution, sera puni de l'amende jusqu'à
+40.000 francs.
+2
+
+La tentative et la complicité sont punissables.
+
+3
+
+Demeurent réservées les dispositions pénales de la loi fédérale.
+
+Art. 910)
 Art. 10 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
 formalités du référendum, à la promulgation et à l'exécution de la présente loi,
-qui entrera en vigueur le 1er juillet 1924.
+er
+qui entrera en vigueur le 1 juillet 1924.
 
 Loi promulguée par le Conseil d'Etat le 15 juillet 1924.
+
+9)
+10)
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45)
 
 3
