@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.10"
 title: "Loi sur les routes et voies publiques"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/53568/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10082"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les routes et voies publiques (LRVP)
 
 Etat au
 er
-1 janvier 2010
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 décrète:
@@ -34,7 +34,9 @@ Art. 2 Aucune route ou voie publique ne peut être cancellée ou la direction en
 Art. 3 Il ne peut être ouvert aucune route ou voie publique nouvelle, lors
 même qu'il n'en résulterait aucune charge pour l'Etat sans le consentement du
 Conseil d'Etat.
-Art. 41) Une commune ou l'Etat peut exiger d'une commune limitrophe
+1)
+
+Art. 4 Une commune ou l'Etat peut exiger d'une commune limitrophe
 l'entretien d'un chemin vicinal ou de dévestiture, après toutefois qu'une
 enquête administrative préalable, à laquelle les intéressés seront présents, en
 aura constaté la nécessité.
@@ -70,12 +72,12 @@ Teneur selon L du 20 mars 1972
 Les autres corporations ou les particuliers sont dans la même obligation, mais
 moyennant indemnité préalable (art. 8 de la Constitution), qui sera déterminée
 soit à l'amiable, soit à teneur de la loi.
-Art. 63) Les communes qui voudront ou qui devront corriger ou rectifier leurs
+3)
+
+Art. 6 Les communes qui voudront ou qui devront corriger ou rectifier leurs
 chemins vicinaux, rues, sentiers, places, et élever des constructions sur la voie
 publique, devront en référer au Département de la gestion du territoire (ciaprès: le département) pour obtenir l'approbation du Conseil d'Etat.
-Art. 7
-
-4)
+Art. 7 4)
 
 TITRE II
 Surveillance
@@ -95,14 +97,17 @@ Celui-ci est le premier fonctionnaire de cette administration; il est placé sou
 la direction des Travaux publics, à laquelle il adresse ses rapports; il fait
 exécuter les travaux de routes par les employés des ponts et chaussées sous
 ses ordres.
-
 Art. 106) 1L'entretien des routes cantonales est effectué sous la direction et la
 surveillance des voyers-chefs nommés par le Conseil d'Etat.
 2
 
 Les voyers-chefs sont sous les ordres de l'ingénieur des ponts et chaussées.
+7)
 
-Art. 117) 1Les routes cantonales sont entretenues, tant pour le travail que
+1
+
+Art. 11
+Les routes cantonales sont entretenues, tant pour le travail que
 pour la surveillance journalière, par des cantonniers qui auront domicile à
 proximité de leur cantonnement.
 2
@@ -110,13 +115,11 @@ proximité de leur cantonnement.
 Les routes cantonales sont divisées en tronçons répartis entre les
 cantonniers; l'étendue de chaque tronçon sera déterminée d'après la localité et
 la fréquentation des routes.
-
 3
 
 Les cantonniers feront, dans le courant de l'année, tous les travaux
 d'entretien sur leur tronçon, soigneront l'ouverture des routes en temps d'hiver,
 et en maintiendront la police, conformément à la présente loi.
-
 4
 
 La préparation des matériaux pour l'entretien des routes, leur transport aux
@@ -152,17 +155,23 @@ Art. 14 La première classe comprend les routes commerciales et postales qui
 correspondent avec celles des pays voisins.
 Art. 15 Les seconde et troisième classes comprennent les routes de
 communications intérieures, postales ou très fréquentées.
-Art. 168) La quatrième classe comprend les chemins vicinaux ou de
+8)
+
+Art. 16 La quatrième classe comprend les chemins vicinaux ou de
 communication d'une commune à une autre, les chemins publics de
 dévestiture ou d'exploitation, les sentiers publics, les rues et places des villes
 et villages du canton qui ne font pas partie des routes cantonales.
-9)
-Art. 17 Le Conseil d'Etat classera les routes cantonales dans le cadre des
+Art. 179) Le Conseil d'Etat classera les routes cantonales dans le cadre des
 lois et décrets votés par le Grand Conseil.
 
 TITRE IV
 De la largeur, de l'élargissement et de l'abornement des routes
-Art. 1810) 1Le minimum de la largeur viable des routes, non compris les
+10)
+
+1
+
+Art. 18
+Le minimum de la largeur viable des routes, non compris les
 fossés et talus, est fixé de la manière suivante:
 Routes cantonales
 Pour la 1re classe: ......................................................................
@@ -184,7 +193,6 @@ par le Conseil d'Etat, détermineront la largeur de ces chemins.
 En sus de cette largeur, chaque route doit avoir l'étendue de terrain
 nécessaire pour fossés, talus, places de dépôt de matériaux et, s'il y a lieu,
 pour trottoirs, parapets et bouteroues, qui font partie intégrante des routes.
-
 Art. 19 Dans les contours et à l'entrée des villes et villages, la largeur des
 routes devra être augmentée où le besoin s'en fera sentir.
 8)
@@ -219,7 +227,11 @@ que la dégradation des bâtiments, murs et autres clôtures jouxtant ces routes
 mettra les propriétaires riverains dans le cas de les reconstruire. A cet effet,
 les propriétaires sont tenus, avant de faire reconstruire leurs bâtiments, murs
 et autres clôtures dégradés, d'en donner avis au département, si c'est une
-route de 1re, 2e ou 3e classe, ou à la commune, si c'est une route de 4e classe.
+re
+e
+e
+e
+route de 1 , 2 ou 3 classe, ou à la commune, si c'est une route de 4 classe.
 2
 
 Le rélargissement de cette portion de route sera réglé selon que l'alignement
@@ -240,7 +252,8 @@ revendiquer le terrain jusqu'à la ligne extérieure de l'avant-toit qu'en
 route.
 Art. 26 Le bornage s'exécute par l'autorité administrative pour les routes de
 1re, 2e et 3e classe, et par les autorités communales pour les routes et chemins
-de 4e classe. Dans l'un ou dans l'autre cas, les propriétaires riverains seront
+e
+de 4 classe. Dans l'un ou dans l'autre cas, les propriétaires riverains seront
 appelés. Il sera dressé officiellement un procès-verbal de ces opérations.
 
 11)
@@ -256,7 +269,8 @@ RSN 710
 Art. 27 Les riverains des routes et voies publiques paieront collectivement la
 moitié des frais de l'abornement.
 Art. 2813) 1Chaque commune devra faire planter au bord des routes de 1re, 2e
-et 3e classe, à la limite de son territoire, une borne de 30 cm de haut, d'après
+e
+et 3 classe, à la limite de son territoire, une borne de 30 cm de haut, d'après
 une forme prescrite par le département.
 2
 
@@ -280,7 +294,6 @@ mise à l'enquête publique n'est pas nécessaire.
 
 Les intéressés et les communes concernées peuvent faire une opposition
 écrite et motivée au département pendant le délai de mise à l'enquête.
-
 Art. 3116) Si le plan d'alignement cantonal incorpore au minimum le tracé, la
 largeur et le niveau des chaussées ainsi que les trottoirs, la présente
 procédure n'est pas applicable.
@@ -311,12 +324,18 @@ Abrogé par L du 20 mars 1972
 5
 
 735.10
-Art. 34 Les dépenses pour l'entretien ordinaire des routes de 1re, 2e et 3e
+re
+
+e
+
+e
+
+Art. 34 Les dépenses pour l'entretien ordinaire des routes de 1 , 2 et 3
 classe seront fixées par le budget annuel de l'Etat.
-18) 1
-Les constructions nouvelles, les corrections et l'entretien des
-Art. 35
-routes de 4e classe, chemins vicinaux ou de dévestiture autres que ceux
+
+Art. 3518) 1Les constructions nouvelles, les corrections et l'entretien des
+e
+routes de 4 classe, chemins vicinaux ou de dévestiture autres que ceux
 appartenant à des propriétaires riverains et entretenus par eux, comme aussi
 les ponts dans l'intérieur des villes et villages dépendant de ces routes, sont
 entièrement à la charge des communes et des intéressés.
@@ -325,12 +344,7 @@ entièrement à la charge des communes et des intéressés.
 En cas de négligence dans l'entretien ou dans la police desdits chemins, le
 département pourvoira aux travaux nécessaires, à la charge des communes et
 des intéressés.
-19)
-
-1
-
-Les 2% du produit de la taxe des véhicules automobiles, des
-Art. 35a
+Art. 35a19) 1Les 2% du produit de la taxe des véhicules automobiles, des
 remorques et des bateaux sont versés dans un fonds spécial dénommé "fonds
 des routes communales", géré par l'Etat.
 2
@@ -343,11 +357,11 @@ faveur des travaux de construction, de rénovation et de renouvellement des
 revêtements des voies publiques appartenant aux communes, ainsi que pour
 certains travaux d'entretien.
 21)
-Le fonds des routes communales peut être mis à contribution pour
+
 Art. 35c
+Le fonds des routes communales peut être mis à contribution pour
 les voies communales ouvertes à la circulation publique générale et répondant
 aux critères suivants:
-
 a) les routes en zone d'urbanisation parcourues par un trafic de transit
 intercommunal important et permanent;
 b) les routes en dehors des zones d'urbanisation utilisées par un trafic de
@@ -382,7 +396,12 @@ Teneur selon L du 5 octobre 1988 (RLN XIV 20)
 b) l'aménagement de places de parc à buts touristiques ou sportifs, hors
 localités, ainsi que de places d'arrêts pour les transports publics en bordure
 des routes cantonales et communales.
-Art. 35e23) 1Les travaux à l'intérieur des localités concernant les passages,
+23)
+
+1
+
+Art. 35e
+Les travaux à l'intérieur des localités concernant les passages,
 places, terrains communaux, les routes collectrices et de desserte ne peuvent
 pas bénéficier de subventions.
 2
@@ -413,7 +432,6 @@ Art. 3926) Quoique les travaux d'hiver soient à la charge de l'Etat (art. 32), 
 cantonniers pourront, dans les cas d'urgence, réclamer l'assistance des
 communes les plus voisines, lesquelles seront indemnisées par le
 département.
-
 Art. 4027) 1Si, par l'effet d'éboulements considérables, de dégradations,
 d'inondations ou de tout autre événement imprévu, la route était rendue
 impraticable, les communes, sur la réquisition du département, devront rétablir
@@ -450,7 +468,12 @@ recevoir les eaux et de pourvoir à leur écoulement; les rigoles destinées à
 recevoir les eaux des terrains en amont de la route ou au même niveau ne
 pourront en aucun cas être ni obstruées, ni dégradées par les propriétaires de
 ces terrains.
-Art. 4228) 1Toutes les eaux traversant les routes doivent être conduites par
+28)
+
+1
+
+Art. 42
+Toutes les eaux traversant les routes doivent être conduites par
 des canaux en maçonnerie, dont la construction et l'entretien sont à la charge
 de celui qui entretient la route, sauf les cas suivants:
 a) les conduits d'eau destinés à des usines ou à d'autres établissements
@@ -466,16 +489,21 @@ la route sans l'autorisation du département.
 Art. 43 Les eaux pluviales s'écoulant des toits sur les routes, fossés ou
 rigoles, seront encaissées jusqu'au sol dans des canaux ou tuyaux de
 descente.
-Art. 4429) Excepté dans l'intérieur des villes et villages, les fontaines
+29)
+
+Art. 44
+Excepté dans l'intérieur des villes et villages, les fontaines
 publiques ou particulières à établir seront placées au moins à 1 m 80 du bord
 de la route. Celles qui sont actuellement plus rapprochées, en cas de
 réparation majeure, devront être transportées à la distance voulue, à moins
 toutefois d'impossibilité absolue, ce dont le Conseil d'Etat décidera.
-Art. 4530) Les dommages provenant du fait de fontaines sur les routes seront
+30)
+
+Art. 45
+Les dommages provenant du fait de fontaines sur les routes seront
 supportés par les communes ou les propriétaires.
 Art. 46 Les eaux grasses de ménage et égouts ne peuvent être dirigées sur
 la voie publique.
-
 Art. 47 Tout propriétaire de prairies arrosées est tenu d'en diriger les eaux et
 de les contenir, afin de ne pas nuire aux routes.
 Art. 48 Les chemins, issues ou autres dégagements aboutissant à une route
@@ -503,10 +531,7 @@ l'éboulement des terres et matériaux.
 Il est défendu d'endommager les talus qui bordent les routes, de les labourer
 et mettre en culture autrement qu'en gazon, si le talus est la propriété du
 riverain.
-31)
-
-Les murs servant de soutènement aux routes sont faits et
-Art. 50
+Art. 5031) Les murs servant de soutènement aux routes sont faits et
 entretenus par les propriétaires des routes; d'autre part, les murs
 d'épaulement qui retiennent les terres en amont seront faits et entretenus par
 leurs propriétaires. Si ces murs viennent à ébouler et que les riverains ne
@@ -521,8 +546,12 @@ dégâts causés par des éboulements de terre.
 2
 
 Le département est compétent33).
+34)
 
-Art. 5234) 1Nul ne pourra élever ou rétablir un mur bordant une route
+1
+
+Art. 52
+Nul ne pourra élever ou rétablir un mur bordant une route
 proprement dite, cantonale ou communale, à plus de 1 m 20 du sol de la
 route; les murs qui soutiennent les terrains plus élevés que le sol de la route
 ne pourront dépasser de plus de 0 m 60 le niveau de ces terrains, lorsque leur
@@ -531,7 +560,6 @@ hauteur dépasse 1 m 20.
 
 Dans les montagnes, les murs longeant les routes cantonales devront être
 éloignés de 7 m 50 du centre de la route.
-
 Art. 5335) Sous réserve des règlements locaux, dans les villes ou villages qui
 ont ou auront des plans sanctionnés, les murs servant à clore des cours,
 jardins et autres dépendances immédiates des habitations pourront être
@@ -588,7 +616,12 @@ La distance est calculée par rapport à l'axe de la route.
 Aux carrefours de routes, les distances à observer sont déterminées:
 a) pour les routes cantonales par le département;
 b) pour les routes communales par le Conseil communal.
-Art. 56a38) 1Pour les transformations, les agrandissements d'immeubles
+38)
+
+1
+
+Art. 56a
+Pour les transformations, les agrandissements d'immeubles
 existants et les constructions de peu d'importance telles que garages,
 annexes, places de stationnement, une dérogation aux distances fixées par
 l'article 56 de la loi peut être accordée si elle ne porte pas atteinte à la sécurité
@@ -603,14 +636,17 @@ l'approbation du département.
 3
 
 Elle peut faire l'objet d'un recours selon la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197939).
-40)
-
-Art. 56b
-Les articles 22, alinéa 3 (plans d'alignement cantonaux), et 77,
+39)
+administratives (LPJA), du 27 juin 1979 .
+Art. 56b40) Les articles 22, alinéa 3 (plans d'alignement cantonaux), et 77,
 alinéa 2 (plans d'alignement communaux), de la loi cantonale sur
 l'aménagement du territoire sont applicables par analogie.
-Art. 5741) 1Les propriétaires riverains pourront établir des haies vives ou
+41)
+
+1
+
+Art. 57
+Les propriétaires riverains pourront établir des haies vives ou
 sèches, mais à 0 m 30 en arrière des bornes ou limites; leur hauteur ne pourra
 dépasser de plus de 1 m 20 le sol de la route. Le renouvellement de ces haies
 s'effectue conformément aux prescriptions de l'article 55.
@@ -639,29 +675,26 @@ Teneur selon L du 20 mars 1972
 
 Les propriétaires riverains sont tenus de tailler les haies vives tous les ans, du
 côté de la route.
-
 Art. 5842) 1Les propriétaires riverains ne pourront désormais faire des
 plantations d'arbres fruitiers ou de haute futaie qu'à 1 m 80 des limites.
 2
 
 Toutefois, dans un but d'utilité publique, le département pourra autoriser des
 plantations d'arbres une distance plus rapprochée.
-43)
-
-Art. 59
-Durant la mauvaise saison, les communes continueront de jalonner
+Art. 5943) Durant la mauvaise saison, les communes continueront de jalonner
 les routes qui ne sont pas bordées d'arbres: ces jalons dépasseront de 1 m 50
 le sol de la route et seront placés à 9 mètres de distance l'un de l'autre.
 Art. 6044) Les propriétaires d'arbres dont les branches gênent le passage des
 routes ou chemins sont tenus de les élaguer à 4 m 50 au-dessus du sol de la
 route; sinon, il y sera pourvu à leurs frais.
-Art. 6145) Les forêts qui sont traversées ou longées par une route cantonale
+45)
+
+Art. 61
+Les forêts qui sont traversées ou longées par une route cantonale
 doivent être abattues par les propriétaires à une distance de 9 m 60 du milieu
 de la route. Pour des chemins vicinaux et de dévestiture, il suffit de couper les
 branches inclinées sur le chemin à la hauteur de 4 m 50.
-46)
-Sont exceptées de cette règle les bandes de forêts longeant des
-Art. 62
+Art. 6246) Sont exceptées de cette règle les bandes de forêts longeant des
 routes, dont les talus inférieurs sont escarpés; en ce qui les concerne, leur
 défrichement ne pourra avoir lieu que sous la direction de l'ingénieur des ponts
 et chaussées, qui désignera les arbres qui ne pourront être coupés pour la
@@ -672,8 +705,10 @@ pied d'une forêt qui, par son exploitation, pourrait causer des éboulements de
 terre ou de rocaille, on doit toujours laisser une bande de 6 mètres de largeur
 jouxtant la route sans être exploitée, et les arbres qui seuls menacent ruine
 pourront être enlevés avec autorisation du département.
+Art. 63
 
-Art. 63 47)
+47)
+
 Art. 6448) Les places de tir ne pourront désormais être établies dans le
 voisinage des routes et des chemins qu'avec l'autorisation du département.
 Art. 65 Toutes portes ou clédars aboutissant aux routes cantonales ne
@@ -701,7 +736,12 @@ Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 11
 
 735.10
-Art. 6649) 1Il ne peut être établi sur un sol jouxtant une route ou un chemin
+49)
+
+1
+
+Art. 66
+Il ne peut être établi sur un sol jouxtant une route ou un chemin
 aucun tas de bois, sauf ceux adossés aux habitations, aucun étang, creux ou
 fumier, mare ou canal, qu'à une distance de 1 m 50 du bord de la route pour
 re
@@ -712,16 +752,18 @@ les routes de 1 et 2 classe, et de 0 m 60 pour les autres routes et chemins.
 A moins que ces établissements ne soient séparés de la route par un mur de
 1 m 20 de hauteur, cette règle est obligatoire pour les établissements de ce
 genre placés le long des routes et rues des villes et villages.
-50)
-
-Les tourbières, les carrières de pierre, sable, gravier, marne, tuf,
-Art. 67
+Art. 6750) Les tourbières, les carrières de pierre, sable, gravier, marne, tuf,
 etc., en exploitation au-dessous des routes, doivent être éloignées de 3 mètres
 et entourées de barrières solides, établies et entretenues aux frais des
 propriétaires. Si ces exploitations sont au-dessus des routes, les places de
 dépôt doivent être assez dégagées pour que la voie publique ne soit pas
 encombrée ou la circulation entravée.
-Art. 6851) 1Les matériaux d'entretien existant dans les carrières ou groisières
+51)
+
+1
+
+Art. 68
+Les matériaux d'entretien existant dans les carrières ou groisières
 appartenant à l'Etat, ainsi que sur les rivages du lac et dans les lits des
 rivières, ne pourront être enlevés par les communes ou par les particuliers,
 sans l'autorisation du département.
@@ -729,9 +771,16 @@ sans l'autorisation du département.
 
 Les dispositions de la loi sur l'extraction de matériaux du 31 janvier 1991 sont
 réservées.
-Art. 69 52)
+Art. 69
 
-Art. 7053) 1Les pierres, terres et autres matériaux ne peuvent être enlevés sur
+52)
+
+53)
+
+1
+
+Art. 70
+Les pierres, terres et autres matériaux ne peuvent être enlevés sur
 les routes sans autorisation.
 2
 
@@ -772,45 +821,46 @@ Teneur selon L du 20 mars 1972
 
 735.10
 TITRE VII
-55)
-Du passage libre des routes
-Art. 72 à 81 56)
+Du passage libre des routes55)
+Art. 72 à 81
+
+56)
+
 Art. 82 On ne peut enrayer sur les routes et chemins vicinaux qu'avec le
 sabot, à moins qu'il n'y ait de la neige ou de la glace: alors seulement les
 chaînes et les griffes sont tolérées.
-Art. 83
-
-57)
-
+Art. 83 57)
 Art. 84 Nul ne peut lasser traîner sur les routes cantonales, même en hiver,
 des chaînes, des limonières, mener des bois en traîne, des arbres, des
 branches ou tous autres objets qui nuisent aux voies publiques.
-58)
-
-Le chablage est entièrement interdit sur toutes les routes, à moins
-Art. 85
+Art. 8558) Le chablage est entièrement interdit sur toutes les routes, à moins
 de permission spéciale des autorités.
-Art. 86 et 87 59)
+Art. 86 et 87
+
+59)
+
+TITRE VIIBIS60)
+Procédure – voies de droit
+Procédure et
+recours
+
+Art. 87a61) 1La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197962).
+2
+
+Les décisions du département et du Conseil d'Etat peuvent faire l'objet d'un
+recours auprès du Tribunal cantonal.
 
 TITRE VIII
 Dispositions pénales
-Art. 8860) Tous les agents relevant du département, quelles que soient leurs
+Art. 8863) Tous les agents relevant du département, quelles que soient leurs
 fonctions, sont spécialement chargés de veiller avec soin à l'entière exécution
 des dispositions prescrites aux titres VI et VII de la présente loi, pour la
 conservation et la police des routes et chemins.
-Art. 8961) 1Chaque fois que ces agents auront constaté une contravention
+Art. 8964) 1Chaque fois que ces agents auront constaté une contravention
 résultant d'une infraction aux règles prescrites dans les articles 41 à 70 de la
 présente loi, ou la non-observation des mesures qui y sont déterminées, ils
 sont tenus d'en faire l'objet d'un rapport adressé à leur supérieur immédiat.
-2
-
-Ils feront rapport au ministère public, lorsqu'il s'agira de contraventions au titre
-VII de la présente loi.
-Art. 9062) Le département, auquel les rapports mentionnés au premier alinéa
-de l'article 89 seront transmis par l'ingénieur en chef, pourvoira dans les limites
-fixées au titre VI, à l'exécution de tous les travaux nécessaires à la
-conservation des routes.
-
 55)
 
 er
@@ -827,91 +877,80 @@ Teneur selon L du 20 mars 1972
 er
 Abrogés par L du 1 octobre 1968
 60)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 61)
-Teneur selon L du 20 mars 1972
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 62)
+RSN 152.130
+63)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+64)
+Teneur selon L du 20 mars 1972
 56)
 
 13
 
 735.10
-Art. 9163) A cet effet, il adressera immédiatement aux communes ou aux
+2
+
+Ils feront rapport au ministère public, lorsqu'il s'agira de contraventions au titre
+VII de la présente loi.
+Art. 9065) Le département, auquel les rapports mentionnés au premier alinéa
+de l'article 89 seront transmis par l'ingénieur en chef, pourvoira dans les limites
+fixées au titre VI, à l'exécution de tous les travaux nécessaires à la
+conservation des routes.
+Art. 9166) A cet effet, il adressera immédiatement aux communes ou aux
 particuliers, qui seront en contravention aux articles précités, l'ordre d'exécuter
 les travaux nécessaires et prévus par la présente loi, dans un délai dont la
 durée sera en rapport avec la nature et l'importance de ces travaux.
-64)
+Art. 9267) Ce délai expiré et sauf recours au Tribunal cantonal, il fait exécuter
+les travaux ou les réparations aux frais des communes et des particuliers;
+dans le cas où le retard causé par la non-exécution de l'ordre reçu donnerait
+ouverture à une action en dommages-intérêts, soit de la part de l'Etat, soit de
+la part des particuliers, les tribunaux en connaîtront et statueront.
+Art. 9368) 1Celui qui, intentionnellement ou par négligence, aura enfreint les
+dispositions de la présente loi ou de ses dispositions d'exécution, est passible
+de l'amende jusqu'à 40.000 francs.
+2La tentative et la complicité sont punissables.
 
-Ce délai expiré et sauf recours au Tribunal administratif, il fait
-Art. 92
-exécuter les travaux ou les réparations aux frais des communes et des
-particuliers; dans le cas où le retard causé par la non-exécution de l'ordre reçu
-donnerait ouverture à une action en dommages-intérêts, soit de la part de
-l'Etat, soit de la part des particuliers, les tribunaux en connaîtront et statueront.
-Art. 9365) Seront punis d'une amende de 5 à 40 francs tous ceux qui
-contreviendront aux règles fixées dans les titres VI et VII de la présente loi.
-Art. 9466) En cas de récidive dans les douze mois ou d'infraction grave, la
-peine sera l'amende jusqu'à 40.000 francs.
-Art. 95 La peine à l'amende déterminée dans les deux articles précédents est
-indépendante de l'action qui pourrait être ouverte contre l'auteur de la
-contravention, en réparation des dommages causés soit à l'Etat, soit à des
-particuliers.
-Art. 96 à 98
-
-67)
-
-Art. 9968) Les agents dépendant du département, les gendarmes et gardeschampêtres, sont spécialement chargés de pourvoir, par des rapports d'office,
-à la répression des contraventions prévues dans les articles 71 à 85 de la
-présente loi.
-Art. 10069) Toutes les difficultés résultant des dispositions prévues par la
-présente loi et qui s'élèveraient entre les communes et les particuliers seront
-soumises au département. L'article 34, alinéa 2, de la loi sur l'organisation du
-Conseil d'Etat est réservé.
-Art. 10170) L'attribution de 3% du produit de la taxe des véhicules
-automobiles, des remorques et des bateaux au "fonds des routes
-communales", prévue à l'article 35a, est réduite à 1,5% durant l'année 2007.
-
-63)
-
-Teneur selon L du 20 mars 1972
-er
-Teneur selon L du 20 mars 1972 et L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VII
-356)
-65)
-Teneur selon L du 18 novembre 1929
-66)
-er
-Teneur selon L du 20 novembre 1940 avec effet au 1 janvier 1942 et L du 31 octobre 2006
-(FO 2006 N° 85)
-67)
-er
-Abrogés par L du 1 octobre 1968
-68)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 69)
-er
-Teneur selon L du 20 mars 1972, L du 27 juin 1979 avec effet au 1 juillet 1980 (RLN VII
-356) et L du 25 janvier 2005 (FO 2005 N° 10) avec e ffet au 31 mai 2005
-70)
-Introduit par L du 6 décembre 2006 (FO 2006 N° 95)
-64)
 
-14
+Art. 94 à 95
 
-735.10
+Art. 96 à 9870)
+Art. 99 à 10171)
+
 Dispositions transitoires
 a) La présente loi entre en vigueur dès le jour de sa promulgation;
-b)
-
-71)
-
+b) 72)
 c) les lois ou arrêtés contraires à la présente loi sont abrogés.
 
 Loi promulguée par arrêté du Conseil d'Etat, du 17 septembre 1849.
 
+65)
+
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Teneur selon L du 20 mars 1972
+67)
+er
+Teneur selon L du 20 mars 1972 et L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VII
+er
+356) et L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 janvier 2011
+68)
+Teneur selon L du 18 novembre 1929 et L du 2 novembre 2010 (FO 2010 N° 45)
+69)
+er
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+70)
+er
+Abrogés par L du 1 octobre 1968
 71)
-
+er
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+72)
 Sans objet
+66)
 
-15
+14
