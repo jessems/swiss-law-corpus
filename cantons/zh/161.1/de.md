@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/123702/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ c. weitere Personen mit politischem Wohnsitz in der Gemeinde, die
 gemäss dem Recht der anerkannten kirchlichen Körperschaften
 stimm- und wahlberechtigt sind.
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 1
 
@@ -65,8 +65,7 @@ Zugehörigkeit zu einem Stimmkreis gemäss § 17 GPR.
 2 Bei Auslandschweizerinnen und Auslandschweizern gibt das
 Stimmregister zudem an, wann die Anmeldung oder deren Erneuerung im Sinne von Art. 3, 7 und 16 der Verordnung über die politischen
 Rechte der Auslandschweizer7 abläuft.
-3 Das Stimmregister beruht soweit möglich auf den Daten des
-Einwohnerregisters.
+3 Das Stimmregister beruht soweit möglich auf den Daten des Einwohnerregisters.
 
 d. Eintragungen
 
@@ -139,7 +138,7 @@ c. Anordnung von kantonalen Wahlen und Abstimmungen (§§ 57–59
 GPR),
 d. Entscheid über die Verwendung eines Beiblatts nach § 61 GPR,
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 3
 
@@ -179,7 +178,7 @@ und Abstimmungen12
 
 § 14. Das Statistische Amt des Kantons ist
 a. kantonale Zentralstelle gemäss Art. 5 der eidgenössischen Verordnung über die politischen Rechte5 bei eidgenössischen Abstimmungen,
-b. kantonales Wahlbüro gemäss Art. 7a der eidgenössischen Verordnung5 bei Nationalratswahlen.
+b. kantonales Wahlbüro gemäss Art. 7 a der eidgenössischen Verordnung5 bei Nationalratswahlen.
 
 4
 
@@ -224,7 +223,7 @@ behindert wird.
 tung der Antwortkuverts in der Gemeindekanzlei gemäss § 37 werden
 durch mindestens ein weiteres Mitglied des Wahlbüros oder der
 Gemeindeverwaltung überwacht oder kontrolliert.
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 5
 
@@ -288,9 +287,7 @@ Grosser Gemeinderat
 2006
 g. Friedensrichterinnen und Friedensrichter 6 Jahre
 2009
-h. Geschworene
-6 Jahre
-2007
+h. . . .14
 2 Die Erneuerungswahlen für die Zürcher Mitglieder des Nationalrates und des Ständerates finden am zweitletzten Sonntag im Oktober statt (Art. 19 Abs. 1 Bundesgesetz über die politischen Rechte vom
 17. Dezember 19764; Art. 82 Abs. 2 KV2).
 
@@ -319,8 +316,8 @@ Vornamen, Geburtsdatum und Adresse an und fügen ihre Unterschrift
 hinzu.
 4 Der Wahlvorschlag kann mit einer Kurzbezeichnung versehen
 werden.
-5 Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer (§ 117 Abs. 3
-GPR). Solche Begehren können nicht eingesehen werden.
+5 Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer (§ 117 Abs. 3 GPR).
+Solche Begehren können nicht eingesehen werden.
 § 25. Die wahlleitende Behörde prüft, ob
 Prüfung
 a. die Vorgeschlagenen wahlfähig sind und die Angaben gemäss § 24
@@ -339,7 +336,7 @@ e. die ergänzenden Angaben gemäss § 24 Abs. 2.
 Abs. 2 GPR), wird auf diesen die Kurzbezeichnung gemäss § 24 Abs. 4
 angegeben.
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 7
 
@@ -370,8 +367,7 @@ dass sie den Namen derselben Person auf jede Liste mit unterschiedlichem Beschä
 Wahl- und
 Abstimmungstage
 
-§ 28. 1 Kantonale Abstimmungen finden an den reservierten Abstimmungsterminen des Bundes statt. Der Regierungsrat legt die
-kantonalen Wahltermine bis Ende August des Vorjahres fest.
+§ 28. 1 Kantonale Abstimmungen finden an den reservierten Abstimmungsterminen des Bundes statt. Der Regierungsrat legt die kantonalen Wahltermine bis Ende August des Vorjahres fest.
 2 Die Direktion gibt die reservierten Abstimmungstermine und die
 Wahltermine für eidgenössische und kantonale Wahlen spätestens
 Mitte September des Vorjahres bekannt.
@@ -426,7 +422,7 @@ zu können, wie etwa Zugehörigkeit zu einer Kirch- oder Schulgemeinde.
 d. Datum des Urnengangs.
 3 Er enthält zudem ein einziges Feld für die Unterschrift der stimmberechtigten Person (§ 68 Abs. 1 und Abs. 3 und § 69 Abs. 1 lit. a GPR).
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 9
 
@@ -516,7 +512,7 @@ Stimmen einzeln ausgezählt werden.
 3 Bei kantonalen Wahlen werden die Entscheide nach Abs. 1 und 2
 vom Statistischen Amt getroffen.12
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 11
 
@@ -595,8 +591,8 @@ restlichen werden mit «ungültig eingelegt» bezeichnet.
 gedruckten
 zettel zur Verfügung, so werden
 Wahlzetteln
-a. die brieflich eingegangenen, gültig eingelegten Wahlzettel mit
-einem Kontrollstempel versehen;
+a. die brieflich eingegangenen, gültig eingelegten Wahlzettel mit einem
+Kontrollstempel versehen;
 b. die in die Urne gelegten Wahlzettel, die keinen entsprechenden
 Kontrollstempel aufweisen, mit «ungültig eingelegt» bezeichnet.
 § 46. Ist eine Person vor dem Wahlgang öffentlich zur Wahl Zählung bei
@@ -617,7 +613,7 @@ Protokoll ferner:
 a. die Zahl der eingegangenen Wahl- oder Stimmzettel und davon die
 Zahl der gültig eingelegten und der ungültig eingelegten Zettel,
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 13
 
@@ -702,7 +698,7 @@ Reihenfolge zusammen, unter Angabe der Listenbezeichnung und der Kandidierenden
 Listennummer.
 2 Sie macht die Zusammenstellung den Wahlbüros der Gemeinden
 bekannt.
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 15
 
@@ -775,16 +771,7 @@ von Sitzen,
 d. die Namen der gewählten Mitglieder des Kantonsrates.
 
 10. Weitere Wahlen
-§ 59. 1 Die Gemeinden melden der Direktion die Ergebnisse der Geschworene
-Erneuerungs- und Ersatzwahlen von Geschworenen. Sie geben für
-jede gewählte Person den Namen, die Vornamen, das Geschlecht, das
-Geburtsjahr, den Beruf und die Adresse an.
-2 Die Gemeinden melden der Direktion Geschworene, die aus dem
-Kanton weggezogen, vorzeitig entlassen worden oder verstorben sind
-oder welche die Wählbarkeit verloren haben. Der Wegzug in eine
-andere Gemeinde des Kantons führt nicht zum Verlust des Amtes.
-3 Die Direktion stellt die Urliste der Geschworenen zusammen und
-veröffentlicht sie im Amtsblatt. Änderungen werden dem Geschworenengericht mitgeteilt.
+§ 59.14
 § 60. Die Bereinigungsfrist gemäss Art. 29 Abs. 4 des Bundes- Nationalrat
 gesetzes über die politischen Rechte endet am dritten Montag nach
 dem Schlusstermin für die Wahlanmeldung gemäss § 110 GPR.
@@ -795,18 +782,18 @@ geben der Direktion schriftlich Namen, Vornamen, Geburtsdatum und
 Adresse bekannt. Sie bestätigen durch eigenhändige Unterschrift ihre
 Mitgliedschaft.
 2 Die Direktion prüft die Stimmberechtigung der Mitglieder.
-1. 1. 10 - 67
+3 Anordnungen und Zustellungen gehen an die Vertreterin oder
+den Vertreter des Initiativkomitees. Diese oder dieser und im Verhinderungsfall die Stellvertretung sind berechtigt, im Namen der andern
+Mitglieder des Komitees zu handeln. Vorbehalten bleibt das Mehrheitserfordernis für den Rückzug der Initiative gemäss §§ 138 c und
+138 d GPR.12
+
+1. 1. 11 - 71
 
 17
 
 161.1
 
 Verordnung über die politischen Rechte (VPR)
-
-3 Anordnungen und Zustellungen gehen an die Vertreterin oder
-den Vertreter des Initiativkomitees. Diese oder dieser und im Verhinderungsfall die Stellvertretung sind berechtigt, im Namen der andern
-Mitglieder des Komitees zu handeln. Vorbehalten bleibt das Mehrheitserfordernis für den Rückzug der Initiative gemäss §§ 138 c und
-138 d GPR.12
 
 Vorprüfung
 
@@ -849,18 +836,17 @@ a. Ausformulierte Initiativen
 § 65 a.12 1 Hat der Regierungsrat beantragt, eine Initiative in der
 Form des ausgearbeiteten Entwurfs für vollständig ungültig zu erklären, entscheidet der Kantonsrat darüber innert der Frist nach § 130
 Abs. 2 Satz 2 GPR.
+2 Andernfalls beschliesst der Kantonsrat innert 23 Monaten nach
+Einreichung der Initiative über Zustimmung oder Ablehnung, sofern
+weder der Regierungsrat einen Gegenvorschlag beantragt noch der
+Kantonsrat die Ausarbeitung eines solchen beschlossen hat.
+3 In den übrigen Fällen beschliesst der Kantonsrat innert 29 Monaten nach Einreichung der Initiative über Zustimmung oder Ablehnung.
 
 18
 
 Verordnung über die politischen Rechte (VPR)
 
 161.1
-
-2 Andernfalls beschliesst der Kantonsrat innert 23 Monaten nach
-Einreichung der Initiative über Zustimmung oder Ablehnung, sofern
-weder der Regierungsrat einen Gegenvorschlag beantragt noch der
-Kantonsrat die Ausarbeitung eines solchen beschlossen hat.
-3 In den übrigen Fällen beschliesst der Kantonsrat innert 29 Monaten nach Einreichung der Initiative über Zustimmung oder Ablehnung.
 
 § 65 b.12 1 Hat der Regierungsrat dem Kantonsrat beantragt, eine b. Initiativen
 Initiative in der Form der allgemeinen Anregung vollständig ungültig in der Form
@@ -869,8 +855,7 @@ zu erklären, entscheidet der Kantonsrat darüber innert der Frist nach der
 Anregung
 § 130 Abs. 2 Satz 2 GPR.
 2 Beschliesst der Kantonsrat, eine Initiative in der Form der allgemeinen Anregung ohne Gegenvorschlag umzusetzen, unterbreitet
-ihm der Regierungsrat innert 16 Monaten nach Einreichung der Initiative Bericht und Antrag über die Umsetzungsvorlage. Der Kantonsrat
-beschliesst darüber innert 23 Monaten nach Einreichung der Initiative.
+ihm der Regierungsrat innert 16 Monaten nach Einreichung der Initiative Bericht und Antrag über die Umsetzungsvorlage. Der Kantonsrat beschliesst darüber innert 23 Monaten nach Einreichung der Initiative.
 3 Beschliesst der Kantonsrat, die Initiative umzusetzen und einen
 Gegenvorschlag zur Umsetzungsvorlage auszuarbeiten, so unterbreitet
 ihm der Regierungsrat innert 19 Monaten nach Einreichung der Initiative Bericht und Antrag über die Umsetzungsvorlage sowie den
@@ -893,8 +878,11 @@ dabei die Fristvorgaben der Verfassung2.
 § 66. 1 Bevor der Regierungsrat die Volksabstimmung anordnet, Rückzug der
 gibt die Direktion dem Initiativkomitee Gelegenheit zum Rückzug der Volksinitiative
 Initiative.
+2 Für den Rückzug ist die Unterschrift der Mehrheit der Mitglieder
+des Initiativkomitees erforderlich.
+3 Der unbedingte oder bedingte Rückzug wird im Amtsblatt publiziert.12
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 19
 
@@ -902,9 +890,6 @@ Initiative.
 
 Verordnung über die politischen Rechte (VPR)
 
-2 Für den Rückzug ist die Unterschrift der Mehrheit der Mitglieder
-des Initiativkomitees erforderlich.
-3 Der unbedingte oder bedingte Rückzug wird im Amtsblatt publiziert.12
 4 Wird eine Initiative zurückgezogen und unterliegt der Gegenvorschlag dem fakultativen Referendum, veröffentlicht die Direktion
 den Gegenvorschlag im Amtsblatt.
 
@@ -966,8 +951,10 @@ In Kraft seit 1. Januar 2010.
 Kraft seit 1. Januar 2010.
 13 Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463).
 In Kraft seit 1. Januar 2010.
+14 Aufgehoben durch RRB vom 3. November 2010 (OS 65, 767; ABl 2010, 2429).
+In Kraft seit 1. Januar 2011.
 2
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 21
