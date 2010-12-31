@@ -3,82 +3,45 @@ jurisdiction: "NW"
 number: "714.3"
 title: "Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/64607/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/64608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12409"
 format: "pdf"
 ---
 
 714.3 Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige
-aus Nidwalden (Heimbeitragsgesetz) 1
-vom 29. April 1984 2
+aus Nidwalden (Heimbeitragsgesetz, HBG) 7
+vom 29. April 1984 1
 Die Landsgemeinde,
 gestützt auf Art. 28 und Art. 52 der Kantonsverfassung,
 beschliesst:
+Geltungsbereich 7
+
 Art. 1
 
-Geltungsbereich*
+1 Dieses Gesetz regelt unter Vorbehalt von Abs. 2 die Behandlung und Betreuung von hilfebedürftigen Personen mit
+Wohnsitz in Nidwalden in stationären Einrichtungen. Es bildet Grundlage für kantonale Beitragsleistungen.
+2 Für Pflegeleistungen im Rahmen der obligatorischen Krankenpflegeversicherung ist die Bundesgesetzgebung über
+die Krankenversicherung (KVG) 2 und die dazugehörige kantonale Gesetzgebung 3 anwendbar.
 
-Dieses Gesetz regelt die Behandlung und Betreuung von hilfebedürftigen Personen mit Wohnsitz in Nidwalden in
-stationären Einrichtungen; betreffend die stationäre Behandlung und Betreuung von Personen im Rahmen der
-obligatorischen Krankenpflegeversicherung ist im weitern die Bundesgesetzgebung über die Krankenversicherung 3 und
-die dazugehörige kantonale Gesetzgebung 4 anwendbar.
-Art. 1a
-
-Grundsatz*
-
-1 Zur Sicherstellung der Aufnahme von hilfebedürftigen Personen kann der Regierungsrat unter dem Vorbehalt der
-Genehmigung durch den Landrat Verträge abschliessen und interkantonalen Vereinbarungen beitreten.
-2 In den Verträgen und interkantonalen Vereinbarungen sind insbesondere die zu entrichtenden
-Betriebskostenbeiträge oder die Beteiligung am Betriebsdefizit festzulegen.
+Arten von Heimen und Anstalten 7
 
 Art. 2
 
-Arten von Heimen und Anstalten
-
-1 Für einen Vertragsabschluss können Heime und Anstalten in Frage kommen, die Hilfebedürftige nachstehender Art
+Für einen Vertragsabschluss können Heime und Anstalten in Frage kommen, die Hilfebedürftige nachstehender Art
 aufnehmen:
-
 1.
 
-Schwerstbehinderte;
+Menschen mit einer geistigen oder körperlichen Behinderung;
 
 2.
 
-Chronischkranke und Pflegebedürftige (Pflegeheime);
-
-3.
-
-schwer Seh- oder Hörgeschädigte;
-
-4.
-
-Paraplegiker;
-
-5.
-
-Epileptiker;
-
-6.
-
-Suchtkranke;
-
-7.
-
-psychisch Kranke;
-
-8.
-
-Personen mit ansteckenden Krankheiten.
-
-2 Der Landrat kann in der Vollziehungsverordnung weitere Arten von Heimen und Anstalten bezeichnen, die für einen
-Vertragsabschluss in Frage kommen können.
+kranke Personen mit besonderem Betreuungsaufwand.
+Wohnsitz der hilfebedürftigen Person 5
 
 Art. 3
 
-Wohnsitz der hilfebedürftigen Person 5
-
-Der Wohnsitz der hilfebedürftigen Person wird sinngemäss nach Art. 8 des Sozialhilfegesetzes 6 ermittelt.
+Der Wohnsitz der hilfebedürftigen Person wird sinngemäss nach Art. 8 des Sozialhilfegesetzes 4 ermittelt.
 Art. 4
 
 Kostentragung
@@ -86,14 +49,9 @@ Kostentragung
 1 Die aufgrund der vertraglichen Abmachung auszurichtenden Beiträge sind vom Hilfebedürftigen dem Kanton
 zurückzuerstatten, soweit ihm dies zugemutet werden kann; der Landrat regelt die Einzelheiten in der
 Vollziehungsverordnung.
-
-Aufwendungen für Beitragsleistungen, die von hilfebedürftigen Personen nicht zurückerstattet werden, sind vom
-Kanton zu tragen. 7
-2
-
-3
-
-...*
+2 Aufwendungen für Beitragsleistungen, die von hilfebedürftigen Personen nicht zurückerstattet werden, sind vom
+Kanton zu tragen. 6
+3… 5
 
 Art. 5
 
@@ -101,15 +59,38 @@ Vollzug
 
 Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften, insbesondere über das Verfahren und
 die Rechtsmittel.
-
 Art. 6
 
 Rechtskraft
 
+1 Dieses Gesetz tritt am 1. Januar 1985 in Kraft.
+2 Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+
+Endnoten
 1
 
-Dieses Gesetz tritt am 1. Januar 1985 in Kraft.
+A 1984, 551
 
 2
 
-Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+SR 832,10 ff
+
+3
+
+NG 742.1 ff
+
+4
+
+NG 761.1
+
+5
+
+Fassung gemäss Landratsbeschluss vom 29. Januar 1997, 165, 626; in Kraft seit 1. Januar 1998
+
+6
+
+Fassung gemäss Landratsbeschluss vom 3. Juni 1998, A 1998, 1023, 1530; in Kraft seit 1. Januar 1999
+
+7
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1093, in Kraft seit 1. Januar 2011
