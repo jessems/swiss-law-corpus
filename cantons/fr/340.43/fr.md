@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.43"
 title: "Beschluss über die rechtliche Stellung der Besucher von Gefangenen"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/22462/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22467/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5121"
 format: "pdf"
 ---
@@ -38,6 +38,7 @@ libération.
 Art. 2
 1 L’autorisation est délivrée par le Service de probation.
 2 Sous réserve des articles 10 et 11, l’autorisation est valable initialement
+
 pour un an. Elle peut être renouvelée pour un an, puis par période de deux
 ans.
 
@@ -52,7 +53,9 @@ Les candidatures sont soumises pour préavis à la direction des
 Etablissements de Bellechasse et au chef du Service de l’application des
 sanctions pénales et des prisons.
 Art. 4
-1 Le visiteur reçoit une formation de base obligatoire et est tenu de
+1
+
+Le visiteur reçoit une formation de base obligatoire et est tenu de
 participer régulièrement aux cours et séances déterminés par le Service de
 probation.
 2 Ce service peut prendre en charge tout ou partie des frais de formation.
@@ -60,7 +63,6 @@ Art. 5
 1 Les visiteurs des détenus sont placés sous l’autorité et la surveillance
 
 directes du Service de probation.
-
 2 Sur proposition des établissements de détention, le Service de probation
 
 désigne les personnes à visiter et fixe les modalités générales des visites ; il
@@ -70,17 +72,20 @@ peut restreindre ou préciser le droit de visite.
 établissements de détention.
 Art. 6
 1 La visite a lieu au jour, à l’heure et aux conditions fixés en accord avec
-les établissements de détention ; l’autorisation du juge d’instruction est
-réservée en cas de détention préventive.
+
+les établissements de détention ; demeurent réservées l’autorisation du
+Ministère public en cas de détention provisoire et celle de la personne qui
+dirige la procédure en cas de détention pour des motifs de sûreté.
 2 La visite peut se dérouler, en principe, en dehors des jours réservés
 ordinairement aux visites.
 3 L’entretien a lieu, en principe, en dehors de la présence de tiers.
 Art. 7
 1 Le visiteur doit se montrer digne de la confiance qui lui est témoignée.
-2 Il est tenu de garder le secret, même après l’expiration de son
-autorisation, sur les faits dont il a eu connaissance dans l’exercice ou à
-l’occasion de l’exercice de son activité. Les dispositions sanctionnant la
-violation de l’obligation de garder le secret sont réservées.
+2 Il est tenu de garder le secret, même après l’expiration de son autorisation,
+
+sur les faits dont il a eu connaissance dans l’exercice ou à l’occasion de
+l’exercice de son activité. Les dispositions sanctionnant la violation de
+l’obligation de garder le secret sont réservées.
 3 Il lui est interdit de communiquer des renseignements ou des documents
 sans l’autorisation écrite du Service de probation.
 
@@ -94,18 +99,19 @@ Visiteurs des détenus – A
 
 détenus ; le Service de probation peut accorder des dérogations. Les
 compétences des autres autorités sont réservées.
-
 Art. 8
 Le visiteur a droit à une équitable indemnité pour ses frais de déplacement.
 Art. 9
-1 Les établissements de détention peuvent restreindre, interrompre ou
+1
+
+Les établissements de détention peuvent restreindre, interrompre ou
 supprimer temporairement le droit de visite, notamment lorsque la sécurité
 ou la bonne marche de l’établissement de détention l’exige.
-2 La modification du droit de visite décidée par le Service de probation
-(art. 5 al. 2) est réservée.
+2 La modification du droit de visite décidée par le Service de probation (art.
+5 al. 2) est réservée.
 Art. 10
-Le Service de probation retire l’autorisation lorsque le visiteur ne se
-montre pas digne de la confiance qui lui a été témoignée.
+Le Service de probation retire l’autorisation lorsque le visiteur ne se montre
+pas digne de la confiance qui lui a été témoignée.
 Art. 11
 Le visiteur peut en tout temps renoncer à son autorisation.
 Art. 12
@@ -113,6 +119,7 @@ Art. 12
 Art. 13
 1 Cet arrêté entre en vigueur le 1er janvier 1987.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 3
