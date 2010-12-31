@@ -3,19 +3,19 @@ jurisdiction: "AI"
 number: "640.010"
 title: "Steuerverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/2447/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/2448/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/819"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 640.010
 
 Steuerverordnung (StV)
-vom 20. November 2000 1
+vom 20. November 20001
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 in Ausführung des Steuergesetzes vom 25. April 1999 (StG),
@@ -30,21 +30,21 @@ Jahres massgebend.
 Kirchensteuer
 (Art. 2 StG)
 
-Art. 2 2
+Art. 22
 Der Grosse Rat setzt den Steuerfuss gemäss Art. 3 Abs. 2 lit. a StG bei der Budgetberatung fest.
 
 Steuerfussfestsetzung (Art. 3
 Abs. 2 StG)
 
-Art. 2bis 3
-Die Stellung eingetragener Partner * im Sinne des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004 entspricht in
+Art. 2bis3
+Die Stellung eingetragener Partner* im Sinne des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004 entspricht in
 dieser Verordnung derjenigen von Ehegatten.
-Art. 3 4
+Art. 34
 
 II. Einkommens- und Vermögenssteuern
-Art. 4 5
+Art. 45
 
-1 Mit Revision vom 26. Juni 2006.
+1 Mit Revisionen vom 26. Juni 2006 und 25. Oktober 2010.
 2 Abgeändert durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
 3 Eingefügt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
@@ -54,7 +54,7 @@ Art. 4 5
 Eingetragene
 Partnerschaft
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 640.010
 
@@ -120,12 +120,12 @@ oder von einem direkten Nachkommen landwirtschaftlich genutzt wird. Ein Revers
 kann in der Regel für die Erstpachtdauer vereinbart werden. Sind die vorgenannten
 Voraussetzungen nach der Erstpachtdauer weiterhin erfüllt, kann der Revers ausnahmsweise bis höchstens 15 Jahre ab Beginn der Verpachtung verlängert werden.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 640.010
 
-Art. 8 1
+Art. 81
 Art. 9
 1
 
@@ -189,13 +189,13 @@ e) Unterhaltsbeiträge (Art. 26 lit. f
 und Art. 35
 Abs. 1 lit. c StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 640.010
 
 4
 
-Art. 13 1
+Art. 131
 Art. 14
 Abzüge bei selbständiger Erwerbstätigkeit
 a) Abschreibungen (Art. 31
@@ -252,7 +252,7 @@ Abschreibung auf dem Ersatzobjekt verwendet werden. Die Frist wird erstreckt,
 
 1 Aufgehoben durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
 640.010
@@ -276,7 +276,7 @@ e) Verluste
 (Art. 33 Abs. 2
 StG)
 
-Art. 19
+Art. 191
 1
 
 Als Unterhaltskosten gelten:
@@ -287,6 +287,12 @@ b) bei Eigengebrauch die Betriebskosten, soweit sie nicht unmittelbar durch die
 Nutzung bedingt sind;
 c) bei Vermietung oder Verpachtung die Betriebskosten, die nicht auf den Mieter
 oder Pächter überwälzt werden.
+
+Abzüge bei Nutzung von Liegenschaften des
+Privatvermögens
+(Art. 34 Abs. 2
+und 4 StG)
+
 2
 
 Zu den abziehbaren Versicherungsprämien gehören die Prämien für Sach- und
@@ -296,51 +302,35 @@ Haftpflichtversicherung für die Liegenschaft.
 Als Verwaltungskosten abziehbar sind auch die notwendigen tatsächlichen Auslagen des Steuerpflichtigen, soweit sie nicht Entschädigung für eigene Arbeit darstellen.
 4
 
-Die Instandstellungskosten neu erworbener Liegenschaften sind im Rahmen der
-bundesgerichtlichen Rechtsprechung ebenfalls abziehbar. Betragen diese Kosten in
-den ersten beiden Jahren nach dem Erwerb nicht mehr als 5 % des Erwerbspreises,
-sind sie vollständig abziehbar. Die übrigen Aufwendungen sind abziehbar, soweit
-sie nicht wertvermehrender Natur sind.
 5
 
 Der Steuerpflichtige kann für jede Veranlagungsperiode und für jede Liegenschaft
 zwischen dem Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen.
+Art. 202
+1
 
-Abzüge bei Nutzung von Liegenschaften des
-Privatvermögens
-(Art. 34 Abs. 2
-und 4 StG)
+Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und Pflegekinder.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+1 Abs. 4 aufgehoben durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
+2 Abgeändert durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
 
-640.010
-
-6
-
-Art. 20 1
 Sozialabzüge
 beim Einkommen
 (Art. 37 StG)
 
-1
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und Pflegekinder.
+640.010
+
+6
 
 2
 
 Die Ausbildungskosten gemäss Art. 37 lit. b StG gelten als selbst bezahlt, wenn die
 Kosten der besuchten Schule hauptsächlich durch Elternbeiträge, nicht aber durch
 staatliche Leistungen finanziert werden.
-Art. 21
-
-Ermässigung bei
-Dividenden
-(Art. 38 Abs. 4
-StG)
-
-Die Beteiligung gilt als längerfristig gehalten, wenn der Steuerpflichtige mindestens
-ein volles Jahr lang Eigentümer derselben ist.
-
+Art. 211
+Art. 22
 Steuerfreies
 Vermögen
 (Art. 41 Abs. 2
@@ -348,7 +338,6 @@ StG)
 
 1
 
-Art. 22
 Zum Hausrat gehören die Gegenstände, die zur üblichen Einrichtung einer Wohnung gehören und tatsächlich Wohnzwecken dienen, namentlich Möbel, Teppiche,
 Bilder, Küchen- und Gartengeräte, Geschirr, Bücher sowie Geräte der Unterhaltungs- und Gebrauchselektronik.
 2
@@ -381,9 +370,17 @@ Vermögenssteuer
 Bei der Berechnung der ergänzenden Vermögenssteuer werden keine steuerfreien
 Beträge abgezogen.
 
-1 Abgeändert durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
+Steuerberechnung (Art. 45
+Abs. 4 StG)
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Die auf einer Beteiligung lastende Vermögenssteuer wird im Verhältnis dieser Beteiligung zum Total der Vermögenswerte berechnet.
+
+Art. 24bis2
+
+1 Aufgehoben durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
+2 Eingefügt durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 7
 
 640.010
@@ -411,7 +408,7 @@ StG)
 
 Für die Steuerausscheidung wird Art. 55 StG sinngemäss angewendet. Der
 schweizerische Vorausanteil beträgt wenigstens 10 %.
-Art. 26 1
+Art. 261
 1
 
 Bei internationalen Steuerausscheidungen bedarf der Wechsel zur direkten Zuweisung der Gewinn- und Kapitalanteile der Zustimmung der Steuerbehörde.
@@ -446,7 +443,7 @@ der Steuerpflicht
 (Art. 58 Abs. 1
 lit. f StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 640.010
 
@@ -481,7 +478,7 @@ Zuwendungen
 lit. c StG)
 
 Freiwillige Zuwendungen sind nicht geschäftsmässig begründet, soweit sie vorwiegend im Interesse von Personen geleistet werden, die der zuwendenden juristischen Person nahestehen.
-Art. 31 1
+Art. 311
 Art. 32
 
 c) Abschreibungen, Wertberichtigungen, Rückstellungen und
@@ -510,11 +507,22 @@ Ein qualifizierter Fehlbetrag nach Art. 670 OR ist nicht Voraussetzung für die 
 
 1 Aufgehoben durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 9
 
 640.010
 
+Art. 33bis1
+1
+
+Massgebend ist der nach Art. 60 ff. StG berechnete Reingewinn.
+
+2
+
+Die Satzhalbierung ist für jene Gewinnanteile ausgeschlossen,
+a) für die bereits der Beteiligungsabzug nach Art. 68 StG gewährt wird oder
+b) welche aufgrund von interkantonalen oder internationalen Regelungen für die
+Steuererteilung anderen Steuerdomizilen zugewiesen werden.
 Art. 34
 1
 
@@ -529,14 +537,18 @@ b) Leistungen, die geschäftsmässig begründeter Aufwand der Gesellschaft oder
 Genossenschaft sind;
 c) Kapital- und Aufwertungsgewinne sowie Erlöse aus dem Verkauf von Bezugsrechten, soweit nicht Art. 68 Abs. 4 StG anwendbar ist.
 
+Steuerberechnung: Gewinnsteuersatz
+bei Ausschüttung
+im Folgejahr
+(Art. 67 Abs. 2
+StG)
 Steuerberechnung:
 a) Ermässigungen für gemischte Beteiligungsgesellschaften
 (Art. 68 und 192
 StG)
 
-Art. 35
-Für die Ermittlung der Quote von 20 % können mehrere Veräusserungen in einem
-Geschäftsjahr zusammengerechnet werden.
+Art. 352
+Für die Ermittlung der Quote von 10 % können mehrere Veräusserungen oder Aufwertungen in einem Geschäftsjahr zusammengerechnet werden.
 Art. 36
 1
 
@@ -555,13 +567,8 @@ Eine reine Vermögensverwaltung liegt vor, soweit Vermögenswerte verwaltet werd
 auch Darlehen von Beteiligungsinhabern.
 4
 
-Die in der Schweiz ausgeübten Hilfsfunktionen im Konzern dürfen keine eigenständige Bedeutung haben, sondern müssen eng mit der Geschäftstätigkeit der Konzerngesellschaften verknüpft sein. Als Hilfsfunktionen gelten insbesondere Inkasso,
-Fakturierung, Marktuntersuchungen, das Zusammenstellen von technischen und
-wirtschaftlichen Informationen, die Verwertung von Immaterialgüterrechten innerhalb
-des Konzerns sowie die konzerninterne Finanzierung einschliesslich des Cash- Managements.
-5
-
-Als unzulässige Geschäftstätigkeit in der Schweiz gelten insbesondere die Fabrikation, der Handel, die Erbringung von Dienstleistungen, die Ausübung von Treuhandfunktionen, die Akquisition, die Werbung und die Vermittlung von Geschäften.
+Die in der Schweiz ausgeübten Hilfsfunktionen im Konzern dürfen keine eigenständige Bedeutung haben, sondern müssen eng mit der Geschäftstätigkeit der Kon1 Eingefügt durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
+2 Abgeändert durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
 
 b) Kapitalgewinne auf Beteiligungen (Art. 68
 Abs. 4 StG)
@@ -571,12 +578,19 @@ Verwaltungsgesellschaften
 und Art. 70 Abs.
 1 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 640.010
 
 10
 
+zerngesellschaften verknüpft sein. Als Hilfsfunktionen gelten insbesondere Inkasso,
+Fakturierung, Marktuntersuchungen, das Zusammenstellen von technischen und
+wirtschaftlichen Informationen, die Verwertung von Immaterialgüterrechten innerhalb
+des Konzerns sowie die konzerninterne Finanzierung einschliesslich des Cash- Managements.
+5
+
+Als unzulässige Geschäftstätigkeit in der Schweiz gelten insbesondere die Fabrikation, der Handel, die Erbringung von Dienstleistungen, die Ausübung von Treuhandfunktionen, die Akquisition, die Werbung und die Vermittlung von Geschäften.
 Art. 37
 Steuerperiode
 (Art. 77 Abs. 3
@@ -624,13 +638,13 @@ Die von den Grundsätzen gemäss Abs. 1 abweichenden Teilungen werden steuerlich
 Eine Zuwendung unterliegt auch dann der Schenkungssteuer, wenn zwischen Leistung und Gegenleistung ein offensichtliches Missverhältnis besteht (gemischte
 Schenkung). Steuerlich liegt eine gemischte Schenkung vor, wenn der Wertunterschied mindestens 25 % beträgt.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 11
 
 640.010
 
 VI. Grundstückgewinnsteuer
-Art. 40 1
+Art. 401
 Art. 41
 1
 
@@ -654,7 +668,7 @@ Erfolgt die Ersatzbeschaffung erst nach der Veräusserung, wird der bereits erho
 Grundstückgewinne, deren Besteuerung aufgeschoben worden ist, werden bei der
 Veräusserung des Ersatzgrundstückes besteuert. Für die Steuerberechnung wird
 die Besitzesdauer des ersetzten Grundstückes mitberücksichtigt.
-Art. 42 2
+Art. 422
 1
 
 Nicht zum steuerbaren Erlös gehören Inkonvenienzentschädigungen, soweit vom
@@ -688,7 +702,7 @@ Die Standeskommission kann Mindestwerte festlegen, bis zu denen auf eine Steuere
 Steuerbemessung
 (Art. 114 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 640.010
 
@@ -711,7 +725,7 @@ wenn sich der Veräusserer zur teilweisen oder vollständigen Bezahlung der Hand
 3
 
 Wird der Steueranspruch oder die Steuerberechnung bestritten, kann der Steuerpflichtige bei der Steuerbehörde schriftlich Einsprache erheben (Art. 143 StG).
-Art. 46 1
+Art. 461
 Steuerbefreiung
 (Art. 118 StG)
 
@@ -760,7 +774,7 @@ Art. 49
 
 1 Abgeändert durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 13
 
 640.010
@@ -782,7 +796,7 @@ der Steuerbehörde auch dann einreichen, wenn keine Erbschaftssteuerpflicht best
 Verfahrenspflichten der Erben
 (Art. 141 StG)
 
-Art. 52 1
+Art. 521
 1
 
 Der Staat erhält von den Bezirken und Gemeinden eine Veranlagungsentschädigung von 1,2 % sowie eine Bezugsentschädigung von 0,8 % der an sie abgelieferten Steuererträge.
@@ -794,7 +808,7 @@ Steuerbezug
 
 Als Entschädigung für den Bezug der Quellensteuern erhält der Staat 10 % der
 abgelieferten Steuerbeträge.
-Art. 53 2
+Art. 532
 1
 
 Allgemeiner Fälligkeitstermin für die periodisch geschuldeten Steuern ist der
@@ -828,7 +842,7 @@ Zahlungsfrist
 (Art. 160 Abs. 2
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 640.010
 
@@ -852,7 +866,7 @@ Betreibung
 (Art. 163 StG)
 
 Auf die Betreibung kann verzichtet werden, wenn sie aufgrund der finanziellen Verhältnisse offensichtlich mit einem Verlustschein enden würde.
-Art. 56 1
+Art. 561
 
 Gesetzliches
 Pfandrecht
@@ -898,7 +912,7 @@ Wohnsitz am 1. Januar 2001 im Kanton in der Steuererklärung für das Steuerjahr
 2001 zum Geschäftsvermögen erklärt werden.
 1 Abgeändert (Abs. 1) durch GrRB vom 26. Juni 2006 (Inkrafttreten. 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 15
 
 640.010
@@ -937,7 +951,7 @@ Artikels werden bei der Veranlagung der beteiligten steuerpflichtigen natürlich
 Personen für das Steuerjahr 2001 in einer anfechtbaren Verfügung, gegen welche
 Einsprache und Beschwerde erhoben werden kann, festgelegt.
 XII. Schlussbestimmungen
-Art. 59 und Art. 60 1
+Art. 59 und Art. 601
 Art. 61
 Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 2001 in
 Kraft.
