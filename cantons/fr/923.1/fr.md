@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/21239/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/21243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "pdf"
 ---
@@ -43,6 +43,8 @@ Champ d’application
 
 a) la capture et la conservation, dans les eaux publiques et privées, des
 poissons, des écrevisses et des organismes leur servant de pâture ;
+b) la profession de pêcheur, dans la mesure où son exercice n’est pas
+réglementé par les concordats intercantonaux.
 
 1
 
@@ -50,13 +52,15 @@ poissons, des écrevisses et des organismes leur servant de pâture ;
 
 Pêche – L
 
-b) la profession de pêcheur, dans la mesure où son exercice n’est pas
-réglementé par les concordats intercantonaux.
 2 La pêche dans les eaux privées est soumise aux règles de police fixées au
+
 chapitre IV.
-3 Les articles 32 al. 1, 37 et 45 s’appliquent aussi aux installations de
+Les articles 32 al. 1, 37 et 45 s’appliquent aussi aux installations de
 pisciculture, ainsi qu’aux eaux privées établies artificiellement et dans
 lesquelles les poissons et les écrevisses ne peuvent pénétrer naturellement.
+
+3
+
 Art. 3
 
 Droit de pêche
@@ -72,10 +76,10 @@ par l’affermage de lots.
 Art. 4
 Exercice du droit de pêche
 Nul ne peut pêcher dans les eaux soumises à la régale sans être au
-bénéfice d’une concession obtenue selon l’un des modes prévus à l’article
-3 al. 3.
-2 Nul ne peut pêcher dans les eaux privées non soumises à la régale ou
-dans les installations privées artificielles sans l’autorisation du propriétaire.
+bénéfice d’une concession obtenue selon l’un des modes prévus à l’article 3
+al. 3.
+2 Nul ne peut pêcher dans les eaux privées non soumises à la régale ou dans
+les installations privées artificielles sans l’autorisation du propriétaire.
 1
 
 CHAPITRE II
@@ -91,16 +95,20 @@ de la pêche dans les eaux intercantonales ;
 d) détermine le régime de la pêche dans les eaux soumises à la régale ;
 e) nomme les membres de la commission consultative de la pêche ;
 f) fixe le montant du permis, des taxes et des émoluments ;
+g) veille, de façon générale, à la sauvegarde des intérêts de la pêche.
+
 2
 
 923.1
 
 Pêche – L
 
-g) veille, de façon générale, à la sauvegarde des intérêts de la pêche.
 Art. 6
+
 Direction
+
 1 La Direction en charge de la pêche 1) (ci-après : la Direction) prend les
+
 mesures nécessaires à la surveillance et aux intérêts de la pêche, à la
 protection de la faune piscicole et de la flore aquatique.
 2 Elle est l’autorité compétente en matière de pêche au sens de la loi
@@ -109,8 +117,11 @@ fédérale sur la pêche.
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
 Art. 7
+
 Service
+
 1 Le Service des forêts et de la faune (ci-après : le Service) est chargé des
+
 tâches directes d’exécution et des interventions techniques en matière de
 pêche.
 2 Il accomplit les tâches spéciales, notamment administratives, que lui
@@ -135,26 +146,21 @@ définis.
 CHAPITRE III
 Régale
 Art. 9
+
 A. Répartition des eaux
+
 Le Conseil d’Etat désigne :
+a) les eaux soumises au régime de l’affermage ;
+b) les eaux soumises au régime du permis ;
 3
 
 Pêche – L
 
-a)
-b)
-c)
-d)
-e)
-
 923.1
 
-les eaux soumises au régime de l’affermage ;
-les eaux soumises au régime du permis ;
-les eaux dans lesquelles la pêche est libre sous certaines conditions ;
-les réserves permanentes et temporaires ;
-les cours d’eau affectés à l’élevage.
-
+c) les eaux dans lesquelles la pêche est libre sous certaines conditions ;
+d) les réserves permanentes et temporaires ;
+e) les cours d’eau affectés à l’élevage.
 Art. 10
 B. Permis de pêche – Conditions générales
 1 Ne peuvent obtenir un permis les personnes qui
@@ -170,8 +176,8 @@ engin de pêche ou pour dommage causé à un tel engin ;
 e) ont été condamnées, pendant les trois dernières années, pour dommage
 volontaire à la propriété foncière en exerçant la pêche ;
 f) ont été condamnées, pendant les trois dernières années, une fois pour
-infraction intentionnelle ou trois fois pour infraction par négligence à
-la législation sur la pêche ;
+infraction intentionnelle ou trois fois pour infraction par négligence à la
+législation sur la pêche ;
 g) n’ont pas, sans raison valable et bien qu’ayant reçu de l’autorité
 compétente un avertissement, retourné, l’année précédente, leur
 statistique de pêche dûment remplie et signée.
@@ -182,13 +188,6 @@ auxquelles est subordonné le droit de pêcher au lieu de leur domicile.
 intentionnelle à la législation sur la pêche ou pour l’une des infractions
 énoncées à l’alinéa premier let. c, d, ou e du présent article, la décision
 quant à l’octroi du permis est différée.
-
-4
-
-923.1
-
-Pêche – L
-
 Art. 11
 
 Mineurs
@@ -196,15 +195,25 @@ a) Pêche libre
 1 Les mineurs de moins de 14 ans révolus peuvent pêcher avec leurs
 propres engins dans les eaux sur lesquelles s’étend la régale de l’Etat sans
 être au bénéfice d’un permis.
-2 Ce droit ne leur appartient, toutefois, qu’en présence du détenteur de
+
+4
+
+923.1
+
+Pêche – L
+2
+
+Ce droit ne leur appartient, toutefois, qu’en présence du détenteur de
 l’autorité parentale concessionnaire d’un droit de pêche ou d’un autre
 adulte, également concessionnaire, à qui leur garde a été confiée.
-3 Le produit de cette pêche libre doit être porté au carnet de contrôle et
-dans la statistique du concessionnaire présent.
+3 Le produit de cette pêche libre doit être porté au carnet de contrôle et dans
+la statistique du concessionnaire présent.
 4 Aucun concessionnaire de droit de pêche ne peut avoir simultanément
 sous sa surveillance plus de trois mineurs de moins de 14 ans révolus.
 Art. 12
+
 b) Permis
+
 Les mineurs ne peuvent obtenir un permis de pêche qu’avec l’autorisation
 écrite du détenteur de l’autorité parentale.
 Art. 13
@@ -231,22 +240,19 @@ ou partie de l’année civile pour laquelle il a été délivré.
 
 même période.
 Art. 15
+
 Forme et port
+
 1 Le permis est signé de son titulaire. Le permis général est muni d’une
+
 photographie récente du concessionnaire.
-
-5
-
-923.1
-
-Pêche – L
-2
-
 Tout pêcheur est tenu de porter son permis et de le présenter sur
 réquisition d’un agent chargé de la surveillance de la pêche ou du
 propriétaire, du locataire ou du fermier du bien-fonds riverain.
 3 Les pêcheurs ont le droit de se demander réciproquement la présentation
 de leurs permis.
+2
+
 Art. 16
 
 Retrait / Rétention
@@ -254,31 +260,68 @@ Retrait / Rétention
 1 Le permis est immédiatement retiré par le Service, lorsqu’un fait excluant
 
 son octroi se produit ou se révèle après coup.
+5
+
+923.1
+
+Pêche – L
+
 2 Le Service retient, jusqu’à droit connu, le permis dont le titulaire fait
 
 l’objet d’une poursuite pénale pour infraction intentionnelle à la législation
-sur la pêche ou pour l’une des infractions énoncées à l’article 10 al. 1 let.
-c, d ou e.
+sur la pêche ou pour l’une des infractions énoncées à l’article 10 al. 1 let. c,
+d ou e.
 3 L’interdiction d’exercer la pêche, prononcée par une autorité judiciaire
 suisse comme peine accessoire, est réservée.
 Art. 17
+
 Impossibilité de pêcher
+
 Lorsqu’un permis est retiré ou retenu, lorsqu’il est impossible de pêcher
-pour une raison quelconque, l’Etat n’est pas tenu de verser une indemnité
-ni de rembourser tout ou partie du montant du permis, des taxes et des
+pour une raison quelconque, l’Etat n’est pas tenu de verser une indemnité ni
+de rembourser tout ou partie du montant du permis, des taxes et des
 émoluments.
 Art. 18
+
 C. Pêche affermée
-1 Les articles 10, 12, 14, 15, 16 et 17 s’appliquent par analogie aux
-fermiers de lots de pêche.
-2 Les personnes qui n’ont pas l’exercice des droits civils ne peuvent
-obtenir l’adjudication d’un lot de pêche.
+
+1 Les articles 10, 12, 14, 15, 16 et 17 s’appliquent par analogie aux fermiers
+
+de lots de pêche.
+2 Les personnes qui n’ont pas l’exercice des droits civils ne peuvent obtenir
+
+l’adjudication d’un lot de pêche.
 Art. 19
+
 Durée et clauses particulières
+
+1
+
 Le Conseil d’Etat détermine la durée d’affermage et les conditions
 générales d’enchères des lots de pêche.
 2 La Direction fixe les clauses particulières à chaque contrat d’affermage.
-1
+CHAPITRE IV
+Exercice de la pêche
+Art. 20
+
+Dans le temps
+
+Les périodes, les jours et les heures pendant lesquels la pêche peut être
+pratiquée sont fixés par le Conseil d’Etat.
+Art. 21
+
+Dans l’espace
+
+Il est interdit de pêcher :
+a) dans les eaux constituées en réserves par le Conseil d’Etat ;
+b) dans les installations servant à l’élevage du poisson.
+Art. 22
+
+Droit de marchepied
+
+1 Les pêcheurs ont le droit de marcher et de stationner au bord des eaux sur
+
+lesquelles s’étend la régale cantonale.
 
 6
 
@@ -286,29 +329,16 @@ générales d’enchères des lots de pêche.
 
 Pêche – L
 
-CHAPITRE IV
-Exercice de la pêche
-Art. 20
-Dans le temps
-Les périodes, les jours et les heures pendant lesquels la pêche peut être
-pratiquée sont fixés par le Conseil d’Etat.
-Art. 21
-Dans l’espace
-Il est interdit de pêcher :
-a) dans les eaux constituées en réserves par le Conseil d’Etat ;
-b) dans les installations servant à l’élevage du poisson.
-Art. 22
-Droit de marchepied
-1 Les pêcheurs ont le droit de marcher et de stationner au bord des eaux sur
-lesquelles s’étend la régale cantonale.
 2 L’exercice de ce droit ne peut être empêché ou restreint par des clôtures,
+
 des mises à ban ou des interdictions privées de circuler.
 3 Les pêcheurs ne peuvent toutefois s’introduire dans les bâtiments, les
+
 usines, les chantiers et leurs dépendances. Ils sont responsables, selon le
 droit fédéral, des dommages qu’ils causent à la propriété d’autrui.
-4 Les propriétaires, les locataires et les fermiers de biens-fonds peuvent
-être libérés par le Conseil d’Etat de la servitude prévue aux alinéas 1 et 2
-s’ils justifient que celle-ci présente pour eux des inconvénients graves.
+4 Les propriétaires, les locataires et les fermiers de biens-fonds peuvent être
+libérés par le Conseil d’Etat de la servitude prévue aux alinéas 1 et 2 s’ils
+justifient que celle-ci présente pour eux des inconvénients graves.
 Art. 23
 
 Engins autorisés
@@ -324,24 +354,17 @@ b) pour l’écrevisse, les cerceaux ou balances.
 3 Le pêcheur peut utiliser une bouteille à vairons (gobe-mouche) ou une
 nasse à vairons pour la capture des amorces dont il a personnellement
 besoin.
-
-7
-
-Pêche – L
-
-923.1
-
-4
-
-Le Conseil d’Etat arrête, par ailleurs, les prescriptions nécessaires
+4 Le Conseil d’Etat arrête, par ailleurs, les prescriptions nécessaires
 concernant les particularités et les modes d’emploi des engins, ainsi que le
 nombre d’engins utilisables.
 Art. 24
+
 Modes de pêche interdits
+
 Outre les interdictions prévues par la législation fédérale, il est prohibé :
 a) de jeter des amorces pour attirer le poisson ;
-b) d’utiliser comme appâts des œufs de poissons ou de batraciens,
-naturels ou artificiels.
+b) d’utiliser comme appâts des œufs de poissons ou de batraciens, naturels
+ou artificiels.
 Art. 25
 
 Protection du poisson
@@ -350,12 +373,25 @@ a) Longueur minimale
 les poissons pour être capturés.
 2 Tout poisson capturé qui n’atteint pas la dimension exigée doit être
 immédiatement remis à l’eau, mort ou vif.
+
+7
+
+923.1
+
+Pêche – L
+
 Art. 26
+
 b) Périodes de protection
+
 Le poisson capturé accidentellement hors des périodes de pêche fixées par
 le Conseil d’Etat doit être immédiatement remis à l’eau, mort ou vif.
 Art. 27
+
 Statistique de la pêche
+
+1
+
 Une formule de statistique ou un carnet de contrôle des captures de
 poissons est délivré aux titulaires de permis et aux fermiers de lots de
 pêche, afin que les données statistiques exigées par la législation fédérale
@@ -364,28 +400,25 @@ puissent être établies.
 pêche.
 3 Le Conseil d’Etat fixe les modalités d’utilisation de la formule ou du
 carnet.
-1
-
 Art. 28
+
 Entrave à l’exercice de la pêche
+
 Il est interdit d’entraver l’exercice de la pêche, notamment en jetant dans
 les eaux des objets ou des matières qui sont de nature à éloigner les
 poissons et les écrevisses ou à détériorer les engins de pêche.
-
-8
-
-923.1
-
-Pêche – L
-
 Art. 29
 Concours de pêche
 Dans les limites de la législation fédérale, le Service peut autoriser des
 dérogations aux dispositions légales et réglementaires, lors de
 l’organisation de concours de pêche.
 Art. 30
+
 Commerce du produit de la pêche
-1 A l’expiration des trois premiers jours des périodes générales et
+
+1
+
+A l’expiration des trois premiers jours des périodes générales et
 particulières de protection fixées par le Conseil d’Etat, il est interdit de
 transporter, d’aliéner, d’acquérir ou de servir dans les établissements
 publics les poissons dont la pêche est interdite sur territoire fribourgeois. Il
@@ -393,14 +426,18 @@ en est de même, en tout temps, des poissons qui n’ont pas la dimension
 exigée.
 2 Les poissons pêchés licitement sont exceptés, à condition que leur
 provenance soit déterminable.
+
+8
+
+923.1
+
+Pêche – L
+
 CHAPITRE V
 Protection des intérêts de la pêche
 Art. 31
-
 Aménagement piscicole, repeuplement
-
 1 Le Service pourvoit au repeuplement des eaux sur lesquelles s’étend la
-
 régale de la pêche. A cet effet, il exploite ou fait exploiter des
 établissements et des installations de pisciculture.
 2 Pour des raisons scientifiques ou d’aménagement piscicole, notamment
@@ -420,20 +457,16 @@ eaux ouvertes à la pêche est subordonnée à l’autorisation du Service.
 
 ainsi que de poissons utilisés comme appâts ne sont autorisées qu’aux
 titulaires de permis.
-
-9
-
-923.1
-
-Pêche – L
-
 Art. 33
 Navigation
 La navigation peut être restreinte ou interdite par le Conseil d’Etat, dans la
 mesure où elle porte préjudice aux intérêts généraux de la pêche.
 Art. 34
+
 Véhicules automobiles
+
 1 Sans autorisation spéciale, il est interdit de circuler ou de stationner dans
+
 les eaux sur lesquelles s’étend la régale de la pêche avec des véhicules
 automobiles au sens de la législation fédérale sur la circulation routière.
 2 Les cyclomoteurs notamment sont considérés comme des véhicules
@@ -445,12 +478,19 @@ Animaux domestiques
 1 Il est interdit de laisser divaguer des animaux domestiques dans les eaux
 
 sur lesquelles s’étend la régale de la pêche.
-2 Les canards et les oies domestiques trouvés dans cette situation sont,
-
+canards et les oies domestiques trouvés dans cette situation sont,
 après un premier avertissement donné à leur propriétaire, confisqués et
 vendus au profit du canton.
 3 Pour des chevaux et autres équidés montés, seul le franchissement des
 cours d’eau par le trajet le plus court est admis.
+2 Les
+
+9
+
+923.1
+
+Pêche – L
+
 Art. 36
 
 Pollution des eaux
@@ -463,36 +503,26 @@ de rendement piscicole, d’estimation et de taxation.
 2 A l’égard du fermier de cours d’eau, l’Etat ne pourvoit qu’au
 repeuplement des eaux qui ont été polluées. Le fermier possède une action
 civile contre l’auteur du dommage supplémentaire qu’il subit.
-3 Chaque bénéficiaire d’un droit de pêche dispose d’une action en
-cessation de trouble contre celui qui porte illégalement atteinte à l’exercice
-de son droit, notamment en polluant l’eau, en la souillant, en la détournant,
-en la retenant ou en la prélevant. Cette action n’est recevable que
-lorsqu’elle est conforme à l’intérêt public.
-4 Le président du tribunal d’arrondissement, sous réserve du recours civil
-au Tribunal cantonal, connaît de cette action. Le for est celui du lieu où le
-trouble est provoqué ou ressenti, au choix du demandeur. Les règles
-spéciales pour la procédure devant le juge unique (art. 179 à 191 CPC)
-sont applicables.
-
-10
-
-923.1
-
-Pêche – L
-
+3 Chaque bénéficiaire d’un droit de pêche dispose d’une action en cessation
+de trouble contre celui qui porte illégalement atteinte à l’exercice de son
+droit, notamment en polluant l’eau, en la souillant, en la détournant, en la
+retenant ou en la prélevant. Cette action n’est recevable que lorsqu’elle est
+conforme à l’intérêt public.
+4 Cette action est portée devant le juge civil conformément à la loi sur la
+justice.
 Art. 37
+
 Débit minimal d’eau
-1 La mise à sec, même temporaire, d’un cours d’eau, d’un canal ou d’un
-lac est interdite.
-2 Les interventions techniques prévues par la loi fédérale sont
-subordonnées à une autorisation préalable écrite de la Direction.
-3 En cas de prélèvement, de dérivation ou d’accumulation d’eau licitement
-effectués, le débit minimal de dotation nécessaire au peuplement naturel
-des animaux aquatiques doit être maintenu tout le long du cours d’eau. Le
-débit minimal de dotation sera fixé dans chaque cas par le Conseil d’Etat
-en fonction des données hydrologiques, piscicoles et de la protection de
-l’environnement, et après consultation des milieux intéressés.
+
+1 La mise à sec, même temporaire, d’un cours d’eau, d’un canal ou d’un lac
+
+est interdite.
+2 Les interventions techniques prévues par la loi fédérale sont subordonnées
+
+à une autorisation préalable écrite de la Direction.
+3…
 4 Il ne peut être procédé à aucune opération de prélèvement, de dérivation
+
 ou d’accumulation d’eau dans des cours d’eau dont le débit d’étiage est
 inférieur à 50 litres à la seconde.
 5 Le Conseil d’Etat peut, toutefois, accorder des dérogations aux exigences
@@ -512,26 +542,26 @@ durant la période de frai du poisson noble qui s’y trouve (truite : du 1er
 octobre au 1er mars, ombre : du 1er décembre au 15 mai).
 2 La Direction peut accorder des dérogations en cas de nécessité,
 notamment pour des travaux d’endiguement qui doivent être effectués en
-un moment donné et pour d’autres travaux urgents d’intérêt public qui
-touchent à un cours d’eau.
-3 En cas de dérogation, la réparation du dommage causé aux intérêts de la
-pêche est réservée. Toutefois, pour les travaux d’endiguement, la
-réparation se limite aux mesures à prendre pour la sauvegarde du poisson.
-Art. 39
-Installations diverses
-1 Les écluses et les vannes d’étangs, de piscines et d’installations
-d’irrigations, les crépines d’aspiration qui utilisent l’eau d’un lac, d’un
-canal ou d’un cours d’eau, doivent être munies d’une protection pour
-empêcher le passage du poisson.
-11
+10
 
 923.1
 
 Pêche – L
-2
 
-La Direction peut ordonner en tout temps l’inspection des usines et
+un moment donné et pour d’autres travaux urgents d’intérêt public qui
+touchent à un cours d’eau.
+3 En cas de dérogation, la réparation du dommage causé aux intérêts de la
+pêche est réservée. Toutefois, pour les travaux d’endiguement, la réparation
+se limite aux mesures à prendre pour la sauvegarde du poisson.
+Art. 39
+Installations diverses
+Les écluses et les vannes d’étangs, de piscines et d’installations
+d’irrigations, les crépines d’aspiration qui utilisent l’eau d’un lac, d’un
+canal ou d’un cours d’eau, doivent être munies d’une protection pour
+empêcher le passage du poisson.
+2 La Direction peut ordonner en tout temps l’inspection des usines et
 installations hydrauliques utilisant les eaux soumises à la régale.
+1
 
 Art. 40
 Exécution des mesures
@@ -540,63 +570,59 @@ concession ou une autorisation impose certaines mesures en vue de la
 protection du poisson, ne satisfait pas à ses obligations, la Direction peut
 faire exécuter les mesures imposées aux frais de la personne en défaut.
 Art. 41
+
 Autres mesures de protection
+
 Le Conseil d’Etat peut prendre toutes autres mesures techniques ou
 financières en vue
-a) d’encourager la recherche dans le domaine de la biologie des eaux et
-de la pêche, notamment l’étude des maladies des poissons et la lutte
-contre ces maladies, l’étude de l’exploitation piscicole des eaux et celle
-de l’économie piscicole ;
+a) d’encourager la recherche dans le domaine de la biologie des eaux et de
+la pêche, notamment l’étude des maladies des poissons et la lutte contre
+ces maladies, l’étude de l’exploitation piscicole des eaux et celle de
+l’économie piscicole ;
 b) de lutter contre la prolifération des poissons indésirables ;
-c) d’assurer la formation des agents chargés de l’aménagement piscicole
-et de la surveillance de la pêche, ainsi que des pêcheurs
-professionnels ;
+c) d’assurer la formation des agents chargés de l’aménagement piscicole et
+de la surveillance de la pêche, ainsi que des pêcheurs professionnels ;
 d) d’encourager l’écoulement du poisson indigène ;
 e) de remettre en état et d’améliorer les eaux piscicoles publiques ;
 f) d’encourager l’information du public dans le domaine de la
 connaissance de la faune et de la flore aquatiques.
+
+11
+
+Pêche – L
+
+923.1
+
 CHAPITRE VI
 Surveillance de la pêche
 Art. 42
-
 Agents
-
 1 Sont chargés de la surveillance de la pêche :
-
 a) les gardes-faune et le personnel administratif assermenté du Service ;
 b) les agents de police ;
 c) le personnel forestier ;
 d) les gardes auxiliaires nommés par la Direction.
 2 Ces personnes, assermentées, sont munies d’une carte de légitimation
 qu’elles doivent présenter dans l’exercice de leurs fonctions.
-
-12
-
-Pêche – L
-
-923.1
-
-3
-
-Leurs droits et obligations sont déterminés par leurs règlements de
-service respectifs.
+3 Leurs droits et obligations sont déterminés par leurs règlements de service
+respectifs.
 Art. 43
 
 Droits et obligations des agents
 a) En général
-1 Les agents chargés de la surveillance de la pêche sont tenus de dénoncer
-à l’autorité compétente toutes les infractions à la législation sur la pêche,
-sur l’aménagement des eaux ou sur la protection des eaux contre la
-pollution qui parviennent à leur connaissance et de prendre toutes les
-mesures utiles pour établir les faits, identifier les délinquants et prévenir de
-nouvelles infractions.
+1 Les agents chargés de la surveillance de la pêche sont tenus de dénoncer à
+l’autorité compétente toutes les infractions à la législation sur la pêche, sur
+l’aménagement des eaux ou sur la protection des eaux contre la pollution
+qui parviennent à leur connaissance et de prendre toutes les mesures utiles
+pour établir les faits, identifier les délinquants et prévenir de nouvelles
+infractions.
 2 Ils ont notamment le droit, en tout temps,
 a) d’inviter les pêcheurs trouvés sans permis à les suivre au poste de
 police le plus proche pour établir leur identité ;
 b) d’exiger des pêcheurs la présentation de leurs engins et du produit de
 leur pêche ;
-c) d’examiner le contenu des paniers, poches et autres récipients destinés
-à recevoir les poissons capturés ;
+c) d’examiner le contenu des paniers, poches et autres récipients destinés à
+recevoir les poissons capturés ;
 d) d’exiger des pêcheurs la levée, en leur présence, des engins qui leur
 paraissent suspects ;
 e) de relever, en l’absence des pêcheurs, les engins qu’ils présument
@@ -605,6 +631,12 @@ f) de visiter les embarcations, les véhicules, les viviers, les installations
 frigorifiques, les magasins et les entrepôts de toute nature appartenant
 aux pêcheurs, aux restaurateurs et aux marchands de poissons ;
 g) de perquisitionner dans les ports et dans les gares ;
+12
+
+923.1
+
+Pêche – L
+
 h) de retenir les permis lorsqu’une infraction paraît commise ;
 i) de confisquer les engins employés d’une manière illégale, les engins
 prohibés, ainsi que les poissons capturés d’une manière illégale.
@@ -612,16 +644,12 @@ prohibés, ainsi que les poissons capturés d’une manière illégale.
 résiste.
 4 La garantie de l’inviolabilité du domicile demeure réservée.
 Art. 44
+
 b) Collaboration intercantonale
+
 Le Conseil d’Etat conclut les accords nécessaires pour fixer les conditions
 dans lesquelles les agents chargés de la surveillance de la pêche peuvent
 a) collaborer avec les agents d’un autre canton ;
-13
-
-923.1
-
-Pêche – L
-
 b) pénétrer sur le territoire d’un autre canton pour y exercer leurs
 fonctions.
 Art. 44bis Assistance juridique
@@ -650,44 +678,49 @@ du bail à ferme.
 3 Dans les deux cas, le pêcheur n’a droit à aucune indemnité de la part de
 
 l’Etat.
+13
+
+923.1
+
+Pêche – L
+
 Art. 47
+
 Rétention administrative du permis
+
+1
+
 Le permis est immédiatement retenu par l’agent qui a constaté
 l’infraction.
 2 Il n’est restitué qu’après paiement de l’amende et des frais de procédure.
-1
-
 Art. 48
 
 Confiscation
 
 1 Les engins de pêche prohibés ou employés d’une manière illégale, ainsi
 
-que les poissons capturés d’une manière illégale ou le produit de leur
-
-14
-
-Pêche – L
-
-923.1
-
-vente, sont confisqués au profit de l’Etat, même si aucune personne
-déterminée ne peut être poursuivie ou condamnée.
+que les poissons capturés d’une manière illégale ou le produit de leur vente,
+sont confisqués au profit de l’Etat, même si aucune personne déterminée ne
+peut être poursuivie ou condamnée.
 2 Les engins autorisés sont restitués à leur propriétaire après paiement de
 l’amende et des frais de procédure.
 Art. 49
-Poursuite pénale
-La poursuite et le jugement des infractions en matière de pêche ont lieu
-conformément au code de procédure pénale.
+
+Poursuite et jugement
+
+La poursuite et le jugement des infractions ont lieu conformément à la loi
+sur la justice.
 Art. 50
+
 Communication des jugements
-Tout jugement pénal rendu en matière de pêche est, dès qu’il est
-exécutoire, communiqué par le greffe du tribunal au Service.
-2 Lorsque la privation du droit de pêche a été prononcée, communication
-en est faite par le Service à l’Office fédéral de la protection de
-l’environnement, Division de la pêche.
+
 1
 
+Tout jugement pénal rendu en matière de pêche est, dès qu’il est
+exécutoire, communiqué par le greffe du tribunal au Service.
+2 Lorsque la privation du droit de pêche a été prononcée, communication en
+est faite par le Service à l’Office fédéral de la protection de
+l’environnement, Division de la pêche.
 CHAPITRE VIII
 Dispositions finales
 Art. 51
@@ -699,6 +732,12 @@ Entrée en vigueur
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
 date d’entrée en vigueur. 1)
 1) Date d'entrée en vigueur : 1er novembre 1979 (ACE 23.10.1979
+
+14
+
+Pêche – L
+
+923.1
 
 Approbation
 Cette loi a été approuvée par le Conseil fédéral le 9.10.1979.
