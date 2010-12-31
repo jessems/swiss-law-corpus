@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "10.1.1.3"
 title: "Legge di applicazione alla Legge federale sul lavoro a domicilio del 20 marzo 1981"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/116335/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/116337/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21237"
 format: "pdf"
 ---
@@ -45,9 +45,8 @@ di lavoro e dei lavoratori allo scopo di esaminare i problemi concernenti il lav
 Penalità
 [1]
 Art. 5
-
-Le infrazioni alla LLD sono perseguite secondo la Legge di procedura per le contravvenzioni.
-
+Le infrazioni alla LLD sono perseguite secondo la legge del 20 aprile 2010 di procedura per le
+contravvenzioni.
 Autorità di ricorso
 [2]
 Art. 6
@@ -65,6 +64,6 @@ Pubblicata nel BU 1984, 255.
 [2]
 [3]
 
-Art. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 388.
+Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU 2004, 388.
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 40.
 Entrata in vigore: 9 novembre 1984.
