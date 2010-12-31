@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.91.11"
 title: "Reglement über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/26201/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/26203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5733"
 format: "pdf"
 ---
@@ -239,10 +239,11 @@ Art. 12
 
 Forme (art. 13 let. a AIMP)
 
-1 Pour les procédures ouvertes ou sélectives, l’appel d’offres paraît dans la
+1 Pour les procédures ouvertes ou sélectives, l’appel d’offres est publié sur
 
-Feuille officielle et sur le Système d’information sur les marchés publics
-en Suisse (www.simap.ch).
+la plate-forme Internet pour les marchés publics gérée par l’association
+simap.ch (www.simap.ch). Un renvoi à cette publication paraît
+simultanément dans la Feuille officielle.
 2…
 3 Dans le cas des procédures sur invitation et de gré à gré, l’invitation à
 soumissionner se fait par communication directe. La procédure de gré à gré
@@ -270,13 +271,14 @@ d) l’adresse où les documents d’appel d’offres peuvent être demandés.
 Art. 14
 Indications (art. 13 let. a AIMP)
 L’appel d’offres contient au minimum les indications suivantes :
-a) le nom et l’adresse de l’adjudicateur ;
+
 6
 
 Marchés publics – R
 
 122.91.11
 
+a) le nom et l’adresse de l’adjudicateur ;
 b) le type de procédure ;
 c) l’objet et l’importance du marché, y compris les options concernant des
 marchés complémentaires ;
@@ -310,14 +312,15 @@ e) la langue des offres et documents ;
 f) le lieu et le délai de remise d’une offre ou d’une demande de
 participation à la procédure sélective ;
 g) la durée de validité de l’offre ;
-h) les critères d’aptitude ainsi que les preuves à fournir par le
-soumissionnaire ;
+
 7
 
 Marchés publics – R
 
 122.91.11
 
+h) les critères d’aptitude ainsi que les preuves à fournir par le
+soumissionnaire ;
 i) les critères d’adjudication dans l’ordre d’importance et leur
 pondération ;
 j) les conditions de paiement ;
@@ -354,8 +357,6 @@ l’équivalence de ces spécifications techniques.
 4 Les adjudicateurs ne doivent pas solliciter ni accepter, d’une manière qui
 aurait pour effet d’empêcher la concurrence, des avis pouvant être utilisés
 pour l’établissement des spécifications relatives à un marché déterminé, de
-la part d’une société qui pourrait avoir un intérêt commercial dans le
-marché.
 1
 
 8
@@ -364,6 +365,8 @@ Marchés publics – R
 
 122.91.11
 
+la part d’une société qui pourrait avoir un intérêt commercial dans le
+marché.
 Art. 17
 Renseignements
 1 Les adjudicateurs répondent dans les plus brefs délais aux questions ayant
@@ -400,10 +403,6 @@ offre ;
 c) quarante jours dès l’envoi initial des invitations à remettre une offre
 dans la procédure sélective avec utilisation de listes permanentes pour
 la présentation d’une offre.
-Art. 19
-Délais : exceptions (art. 13 let. c AIMP)
-1 Dans des cas particuliers, les délais de l’article 18 peuvent être réduits,
-mais en aucun cas à moins de dix jours.
 
 9
 
@@ -411,8 +410,11 @@ Marchés publics – R
 
 122.91.11
 
+Art. 19
+Délais : exceptions (art. 13 let. c AIMP)
+1 Dans des cas particuliers, les délais de l’article 18 peuvent être réduits,
+mais en aucun cas à moins de dix jours.
 2 Les délais de l’article 18 peuvent être réduits à vingt-quatre jours dans les
-
 cas suivants :
 a) lorsqu’un avis séparé a été publié entre quarante jours et douze mois à
 l’avance et qu’il contient les indications de l’article 14 ; les
@@ -445,21 +447,18 @@ placés après examen des offres sont appelés à fournir tous les documents
 requis.
 1
 
-Art. 21
-
-Listes permanentes (art. 13 let. e AIMP)
-
-1 Les adjudicateurs peuvent tenir ou faire tenir des listes permanentes de
-
-soumissionnaires qualifiés.
-2 Les adjudicateurs qui tiennent ou font tenir des listes permanentes de
-soumissionnaires qualifiés publient ou font publier chaque année au
 10
 
 Marchés publics – R
 
 122.91.11
 
+Art. 21
+Listes permanentes (art. 13 let. e AIMP)
+1 Les adjudicateurs peuvent tenir ou faire tenir des listes permanentes de
+soumissionnaires qualifiés.
+2 Les adjudicateurs qui tiennent ou font tenir des listes permanentes de
+soumissionnaires qualifiés publient ou font publier chaque année au
 minimum un avis dans la Feuille officielle comprenant les indications
 suivantes :
 a) l’énumération des listes tenues ;
@@ -494,19 +493,18 @@ soumissionnaire.
 a) l’adjudicateur l’a admis dans l’appel d’offres ;
 b) l’identité du soumissionnaire et la confidentialité de l’offre sont
 garanties ;
-c) elle ne peut pas être modifiée.
-3 L’offre doit être rédigée dans la langue de la procédure de passation du
-marché. Les offres pour des marchés de l’Etat peuvent être rédigées dans
-les deux langues. L’offre porte la signature originale ou authentifiée de son
-auteur.
 11
 
 Marchés publics – R
 
 122.91.11
 
+c) elle ne peut pas être modifiée.
+3 L’offre doit être rédigée dans la langue de la procédure de passation du
+marché. Les offres pour des marchés de l’Etat peuvent être rédigées dans
+les deux langues. L’offre porte la signature originale ou authentifiée de son
+auteur.
 4 L’offre ne peut plus être modifiée à l’échéance du délai.
-
 Art. 23a Présentation d’une demande de participation
 Les demandes de participation à une procédure sélective doivent être faites
 dans le délai par poste, fax ou par voie électronique dans la mesure où
@@ -543,11 +541,6 @@ ne répond pas aux dispositions de l’article 11 let. e, f, g AIMP ;
 a conclu des ententes qui contreviennent à une concurrence efficace ou
 y nuisent considérablement ;
 f) fait l’objet d’une procédure de faillite ;
-g) a été reconnu coupable pénalement, par une décision judiciaire, d’une
-faute professionnelle ;
-h) ne respecte pas les exigences essentielles de forme, n’a pas rempli
-complètement l’offre, ne l’a pas signée, n’a pas respecté le délai de
-remise ou a modifié les documents d’appel d’offres.
 
 12
 
@@ -555,9 +548,12 @@ Marchés publics – R
 
 122.91.11
 
-2
-
-Lors de la passation de marchés, seules doivent être prises en
+g) a été reconnu coupable pénalement, par une décision judiciaire, d’une
+faute professionnelle ;
+h) ne respecte pas les exigences essentielles de forme, n’a pas rempli
+complètement l’offre, ne l’a pas signée, n’a pas respecté le délai de
+remise ou a modifié les documents d’appel d’offres.
+2 Lors de la passation de marchés, seules doivent être prises en
 considération les offres des soumissionnaires qui respectent les
 dispositions de protection du travail, de même que les conditions de travail
 des conventions collectives de travail, les contrats de travail habituels ou,
@@ -582,7 +578,6 @@ Interdiction des négociations (art. 11 let. c AIMP)
 1 Les négociations entre l’adjudicateur et les soumissionnaires sur les prix,
 
 les remises de prix et les modifications de prestations sont interdites.
-
 2 Elles sont toutefois autorisées dans la procédure de gré à gré.
 
 Art. 29
@@ -591,16 +586,6 @@ Si un adjudicateur reçoit une offre anormalement plus basse que les autres,
 il peut demander des renseignements au soumissionnaire pour s’assurer
 que celui-ci respecte les conditions de participation et puisse remplir les
 conditions du marché.
-SECTION 6
-Attribution du marché
-Art. 30
-Critères d’adjudication (art. 13 let. f AIMP)
-Le marché est adjugé au soumissionnaire ayant présenté l’offre
-économiquement la plus avantageuse. Les critères suivants peuvent en
-particulier être pris en considération : la qualité, le prix, les délais, les
-coûts d’exploitation, le service après-vente, le développement durable, la
-
-1
 
 13
 
@@ -608,6 +593,14 @@ Marchés publics – R
 
 122.91.11
 
+SECTION 6
+Attribution du marché
+Art. 30
+Critères d’adjudication (art. 13 let. f AIMP)
+1 Le marché est adjugé au soumissionnaire ayant présenté l’offre
+économiquement la plus avantageuse. Les critères suivants peuvent en
+particulier être pris en considération : la qualité, le prix, les délais, les
+coûts d’exploitation, le service après-vente, le développement durable, la
 convenance de la prestation, la valeur technique, la formation d’apprentis,
 l’esthétique, l’assurance-qualité, la créativité et l’infrastructure.
 2 L’adjudication de biens largement standardisés peut également intervenir
@@ -622,9 +615,10 @@ Art. 32
 Publication de l’adjudication du marché
 1 Pour les marchés soumis aux traités internationaux, chaque adjudicateur
 publie, au plus tard dans les septante-deux jours après l’adjudication du
-marché, un communiqué qui paraît dans la Feuille officielle et sur le
-Système d’information sur les marchés publics en Suisse (www.simap.ch).
-Cette communication contient les indications suivantes :
+marché, un communiqué sur la plate-forme Internet pour les marchés
+publics gérée par l’association simap.ch (www.simap.ch). Un renvoi à
+cette communication paraît simultanément dans la Feuille officielle. Cette
+communication contient les indications suivantes :
 a) le type de procédure utilisée ;
 b) l’objet et l’importance du marché ;
 c) le nom et l’adresse de l’adjudicateur ;
@@ -633,6 +627,13 @@ e) le nom et l’adresse de l’adjudicataire ;
 f) le prix de l’offre retenue.
 2 ...
 3 ...
+
+14
+
+Marchés publics – R
+
+122.91.11
+
 Art. 33
 Révocation de l’adjudication
 L’adjudicateur peut révoquer l’adjudication pour les motifs fixés à l’article
@@ -646,12 +647,6 @@ motifs, notamment dans les cas suivants :
 a) aucune offre satisfaisant aux exigences techniques et aux critères
 définis dans les documents d’appel d’offres ou dans l’appel d’offres
 n’a été remise ;
-14
-
-Marchés publics – R
-
-122.91.11
-
 b) les offres déposées ne permettent pas de garantir une concurrence
 efficace ;
 c) en raison de modifications des conditions cadres ou marginales, des
@@ -661,8 +656,12 @@ d) une modification importante du marché a été nécessaire ;
 e) il ne dispose pas du financement suffisant pour adjuger le marché à
 l’offre économiquement la plus avantageuse.
 2 L’interruption ou la répétition de la procédure font l’objet d’une
-communication immédiate aux soumissionnaires, écrite et motivée. Elles
-ne donnent droit à aucune indemnité en faveur des soumissionnaires.
+communication immédiate aux soumissionnaires, écrite et motivée, et sont
+publiées sur la plate-forme Internet pour les marchés publics gérée par
+l’association simap.ch (www.simap.ch). Un renvoi à cette publication
+paraît simultanément dans la Feuille officielle.
+3 L’interruption ou la répétition d’une procédure ne donnent droit à aucune
+indemnité en faveur des soumissionnaires.
 Art. 34a
 
 Décisions de l’adjudicateur
@@ -675,6 +674,12 @@ la voie de recours.
 a) le type de procédure appliqué ;
 b) le nom du soumissionnaire retenu ;
 c) le prix de l’offre retenue ;
+15
+
+Marchés publics – R
+
+122.91.11
+
 d) les motifs essentiels pour lesquels son offre n’a pas été retenue ;
 e) les caractéristiques et avantages de l’offre retenue.
 SECTION 7
@@ -684,13 +689,6 @@ Délai de recours
 Le délai de recours contre la décision du préfet statuant comme autorité de
 recours contre une décision communale en matière de marché public est
 également de dix jours.
-
-15
-
-Marchés publics – R
-
-122.91.11
-
 SECTION 8
 Surveillance
 Art. 36
@@ -714,6 +712,13 @@ a) de l’accord intercantonal ;
 b) du présent règlement, à l’exception toutefois des articles 15 al. 1 let. k,
 18 al. 3, 19 et 32.
 2 Les dispositions fédérales relatives aux routes nationales sont réservées.
+
+16
+
+Marchés publics – R
+
+122.91.11
+
 Art. 39
 Réciprocité
 1 Les soumissionnaires des autres cantons sont admis, sous réserve des
@@ -730,13 +735,6 @@ Choix du type de procédure
 1 Le marché peut être adjugé selon la procédure de gré à gré s’il est
 inférieur à :
 a) 100 000 francs pour les marchés de construction de second œuvre ;
-
-16
-
-Marchés publics – R
-
-122.91.11
-
 b) 100 000 francs pour les marchés de fournitures ;
 c) 150 000 francs pour les marchés de construction de gros œuvre ;
 d) 150 000 francs pour les marchés de services.
@@ -762,8 +760,14 @@ marchés.
 Art. 44
 Ouverture des offres
 L’adjudicateur fixe les modalités relatives à l’ouverture des offres.
+17
+
+Marchés publics – R
+
 Art. 45
 ...
+
+122.91.11
 
 Décisions de l’adjudicateur
 
@@ -774,12 +778,6 @@ Art. 46 et 47
 Art. 47a Statistiques (art. 4 al. 2 let. e AIMP)
 Sur demande de l’autorité intercantonale, la Direction de l’aménagement,
 de l’environnement et des constructions lui transmet, à l’intention de la
-17
-
-Marchés publics – R
-
-122.91.11
-
 Confédération, la statistique annuelle des marchés soumis aux traités
 internationaux.
 Art. 47b Archivage (art. 13 let. i AIMP)
@@ -799,7 +797,18 @@ Concours
 Art. 48
 construction d’un bâtiment ou d’un ouvrage d’art fait en principe
 l’objet d’un concours.
-2 L’adjudicateur peut toutefois renoncer au concours si la valeur est
+
+1 La
+
+18
+
+Marchés publics – R
+
+122.91.11
+
+2
+
+L’adjudicateur peut toutefois renoncer au concours si la valeur est
 inférieure à :
 a) 5 millions de francs (indice des prix de janvier 1998) pour un
 bâtiment ;
@@ -810,14 +819,6 @@ présente une complexité particulière ou ne se prête pas à un concours.
 4 Les règlements des concours d’architecture et de génie civil établis par la
 Société suisse des ingénieurs et des architectes sont en principe
 applicables.
-1 La
-
-18
-
-122.91.11
-
-Marchés publics – R
-
 CHAPITRE 5
 Sanctions
 Art. 49
@@ -841,24 +842,20 @@ central des adjudications (RSF 122.91.42) ;
 c) l’arrêté du 30 décembre 1980 concernant l’attribution, par l’Etat, de
 mandats aux architectes et aux ingénieurs et l’organisation de concours
 (RSF 122.91.51) ;
-d) les articles 61 et 62 du règlement du 28 décembre 1981 d’exécution de
-la loi sur les communes (RSF 140.11).
-Art. 51
-
-Entrée en vigueur
-
-1 Le présent règlement entre en vigueur le 1er juillet 1998.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-
-imprimé en livrets.
-
-———————
-
 19
+
+122.91.11
 
 Marchés publics – R
 
-122.91.11
+d) les articles 61 et 62 du règlement du 28 décembre 1981 d’exécution de
+la loi sur les communes (RSF 140.11).
+Art. 51
+Entrée en vigueur
+1 Le présent règlement entre en vigueur le 1er juillet 1998.
+2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+imprimé en livrets.
+———————
 
 Annexe 1
 Marchés de construction
@@ -897,6 +894,12 @@ Annexe 2
 Preuves
 1. Extrait du registre du commerce
 2. Extrait du registre des poursuites et faillites
+20
+
+Marchés publics – R
+
+122.91.11
+
 3. Déclaration portant sur le nombre et la fonction des personnes
 occupées au sein de l’entreprise durant les trois années qui ont précédé
 l’appel d’offres
@@ -905,13 +908,6 @@ techniques dont les entreprises disposent pour exécuter le travail prévu
 5. Diplômes et certificats attestant les capacités professionnelles des
 collaborateurs de l’entreprise et, voire ou, de ses cadres dirigeants,
 notamment des responsables prévus pour l’exécution du marché
-
-20
-
-Marchés publics – R
-
-122.91.11
-
 6. Déclaration concernant l’obligation de respecter les conditions de
 travail
 7. Listes des principaux travaux exécutés durant les cinq années qui ont
@@ -939,3 +935,9 @@ pour l’exécution du marché
 17. Preuve du paiement des cotisations sociales et des impôts.
 
 21
+
+Marchés publics – R
+
+122.91.11
+
+22
