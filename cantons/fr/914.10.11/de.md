@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Tierseuchen"
 lang: "de"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/27130/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/27132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
@@ -38,6 +38,7 @@ Der Staatsrat übt über die Direktion der Institutionen und der Land- und
 Forstwirtschaft (die Direktion) die Oberaufsicht aus über die Bekämpfung
 der Tierseuchen und den Verkehr mit Tieren, tierischen Stoffen und
 anderen Gegenständen im Sinne der Tierseuchengesetzgebung des Bundes.
+
 1
 
 Tierseuchen – B
@@ -73,37 +74,37 @@ Die Amtstierärzte und ihre Stellvertreter werden vom Staatsrat ernannt und
 stehen unter der Aufsicht des Kantonstierarztes.
 Art. 7
 1 Jedem Amtstierarzt wird ein Tätigkeitsgebiet anvertraut. Die Anzahl und
+
 Grösse der Tätigkeitsgebiete werden in einer besonderen Verordnung
 festgelegt.
+2 Die Aufgaben der Amtstierärzte gehen aus der Tierseuchengesetzgebung
+des Bundes hervor.
 2
 
 Tierseuchen – B
 
 914.10.11
 
-2 Die Aufgaben der Amtstierärzte gehen aus der Tierseuchengesetzgebung
+3
 
-des Bundes hervor.
 Die Amtstierärzte führen ausserdem die Aufträge aus, die ihnen vom
 Veterinäramt in folgenden Bereichen anvertraut werden:
 a) Tierschutz;
 b) Überwachung des Verzeichnisses verabreichter Antibiotika gemäss
 Artikel 160 Abs. 8 des Bundesgesetzes vom 29. April 1998 über die
 Landwirtschaft.
-
-3
-
 IV. Viehinspektoren
 Art. 8–10
 ...
 V. Bieneninspektoren
+
 Art. 11
 Das Kantonsgebiet ist in mehrere Bienen-Inspektionskreise eingeteilt,
 deren Zahl und Abgrenzung vom Staatsrat bestimmt werden.
 2 Die Bieneninspektoren und ihre Stellvertreter werden durch den Staatsrat
-auf Antrag des kantonalen Verbandes freiburgischer Bienenzüchter
-ernannt. Ihre Aufgaben gehen aus der Bundesgesetzgebung sowie aus
-ihrem Pflichtenheft hervor.
+auf Antrag des kantonalen Verbandes freiburgischer Bienenzüchter ernannt.
+Ihre Aufgaben gehen aus der Bundesgesetzgebung sowie aus ihrem
+Pflichtenheft hervor.
 3 ...
 4 Die Bieneninspektoren werden von der Nutztierversicherungsanstalt
 entschädigt.
@@ -115,6 +116,7 @@ Art. 12 und 13
 VII. Para-tierärztliche Berufe
 Art. 14
 ...
+
 3
 
 Tierseuchen – B
@@ -145,6 +147,10 @@ Art. 21
 XII. Wanderschafherden
 Art. 22
 ...
+XIII. Verwendung von Produkten tierischer Herkunft und Speiseresten
+als Tierfutter
+Art. 23
+...
 
 4
 
@@ -152,17 +158,13 @@ Tierseuchen – B
 
 914.10.11
 
-XIII. Verwendung von Produkten tierischer Herkunft und
-Speiseresten als Tierfutter
-Art. 23
-...
 XIV. Entschädigungen für Tierverluste
 Art. 24
 …
 XV. Strafbestimmungen und Rechtsmittel
 Art. 25
 Zuwiderhandlungen gegen die Gesetzgebung über die Bekämpfung von
-Tierseuchen werden nach der Strafprozessordnung verfolgt und beurteilt.
+Tierseuchen werden nach dem Justizgesetz verfolgt und beurteilt.
 Art. 26
 Die in Anwendung dieses Beschlusses getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
@@ -178,13 +180,7 @@ rückwirkend auf den 1. Januar 1971 in Kraft.
 Art. 29
 ...
 
-5
-
-Tierseuchen – B
-
-914.10.11
-
 Genehmigung
 Dieser Beschluss ist vom Bundesrat am 17.5.1971 genehmigt worden.
 
-6
+5
