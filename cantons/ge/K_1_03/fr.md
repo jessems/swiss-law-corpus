@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/178807/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -106,7 +106,8 @@ chiffre 2 du code pénal suisse.
 représentant d’organisations se vouant statutairement à la défense des droits des patients.
 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux.
 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président peut statuer à titre provisionnel.
-5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès du Tribunal administratif.
+5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès de la chambre administrative de la
+Cour de justice (7).
 6 Cette commission du secret professionnel est rattachée administrativement au département.
 7 Elle exerce en toute indépendance les compétences que la présente loi lui confère.
 Art. 13 Communes
@@ -172,8 +173,8 @@ Art. 26 Prévention des accidents
 1 L’Etat encourage les actions de prévention des accidents, comportant des mesures passives agissant sur l’environnement et des mesures actives agissant sur les comportements.
 2 Il soutient la diffusion dans les populations concernées d’informations sur les comportements sûrs et sur la gestion et la maîtrise des risques.
 Art. 27 Prévention des dépendances
-1 L’Etat soutient les actions de prévention des addictions ainsi que les mesures de réduction des risques dans ce domaine, en particulier auprès des mineurs.
 
+1 L’Etat soutient les actions de prévention des addictions ainsi que les mesures de réduction des risques dans ce domaine, en particulier auprès des mineurs.
 2 La publicité pour les boissons alcoolisées, les produits du tabac, les médicaments et les autres substances nuisibles à la santé est interdite dans les limites des dispositions fédérales
 et cantonales.
 
@@ -223,8 +224,8 @@ Art. 35 Admission des patients dans les institutions de santé
 1 Nul ne peut être admis contre son gré dans une institution de santé, sauf sur la base d’une décision de privation de liberté à des fins d’assistance ou d’une mesure thérapeutique ou
 d’internement selon le code pénal suisse.
 2 La privation de liberté à des fins d’assistance est réglée par le code civil et par la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006. L’admission des
-personnes faisant l’objet d’une mesure thérapeutique ou d’un internement est régie par le code pénal suisse et la loi d’application du code pénal et d’autres lois fédérales en matière
-pénale, du 14 mars 1975.
+personnes faisant l’objet d’une mesure thérapeutique ou d’un internement est régie par le code pénal suisse et la loi d’application du code pénal suisse et d’autres lois fédérales en
+matière pénale, du 27 août 2009 (7).
 Art. 36 Sortie d’une institution de santé
 1 Le patient peut quitter à tout moment une institution de santé. Cette dernière a le droit de lui demander une confirmation écrite de sa décision, après l’avoir clairement informé des
 risques ainsi encourus.
@@ -253,6 +254,7 @@ Art. 41 Voies de droit
 plainte ou d’une dénonciation, la commission de surveillance.
 2 A moins que la saisine de la commission de surveillance ne soit manifestement irrecevable ou mal fondée ou qu’un intérêt public prépondérant ne justifie l’instruction de l’affaire par la
 commission de surveillance, il peut être proposé aux parties de résoudre à l’amiable leur différend devant l’instance de médiation.
+
 3 La procédure est réglée par la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006.
 
 Section 2 Principaux droits du patient
@@ -337,8 +339,8 @@ professionnel de la santé de son choix.
 2 Ce droit ne s’étend pas aux notes rédigées par le professionnel de la santé exclusivement pour son usage personnel, ni aux données concernant des tiers et protégées par le secret
 professionnel.
 Art. 56 Traitement des données
-1 Le traitement des données du patient, en particulier la communication de données à autrui, est régi par la législation fédérale, la législation cantonale sur la protection des données
 
+1 Le traitement des données du patient, en particulier la communication de données à autrui, est régi par la législation fédérale, la législation cantonale sur la protection des données
 personnelles ainsi que par les dispositions spéciales de la présente loi.
 2 Le traitement des données dans le cadre du réseau communautaire d’informatique médicale est au surplus régi par la loi spéciale y relative.
 Art. 57 Conservation du dossier
@@ -500,8 +502,8 @@ Les ententes entre professionnels de la santé en vue d’obtenir un avantage fi
 Art. 84 Compétences et responsabilité
 1 Le professionnel de la santé ne peut fournir que les soins pour lesquels il a la formation et l’expérience nécessaires.
 2 Il doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient ou d’un autre professionnel de la santé.
-3 Il ne peut déléguer des soins à un autre professionnel de la santé que si ce dernier possède la formation et les compétences pour fournir ces soins.
 
+3 Il ne peut déléguer des soins à un autre professionnel de la santé que si ce dernier possède la formation et les compétences pour fournir ces soins.
 4 Lorsque les soins exigés par l’état de santé du patient excèdent ses compétences, le professionnel de la santé est tenu de s’adjoindre le concours d’un autre professionnel habilité à
 fournir ces soins ou d’adresser le patient à un professionnel compétent.
 Art. 85(4) Assurance responsabilité civile
@@ -581,6 +583,7 @@ f) de se prévaloir de formations sanctionnées par la législation fédérale o
 3 Les personnes exerçant une pratique complémentaire et inscrites dans les registres sont autorisées à faire paraître les annonces nécessaires à leur fonctionnement, dans les limites
 définies par voie réglementaire par le Conseil d’Etat.
 4 Les dispositions concernant les droits des patients et les obligations des professionnels de la santé sont applicables par analogie.
+
 5 Le Conseil d’Etat peut en outre soumettre à conditions ou interdire des pratiques complémentaires lorsqu’un intérêt prépondérant de santé publique l’exige. Le département peut
 procéder aux contrôles nécessaires afin de s’assurer du respect des exigences de la présente loi.
 
@@ -663,8 +666,8 @@ l’établissement titulaire d’une autorisation de fabrication s’ils sont in
 Art. 113 Prescription de médicaments
 1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires autorisés à pratiquer peuvent prescrire des médicaments, dans les limites de leurs compétences et compte
 tenu de la législation fédérale en la matière. Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sagefemme et à quelles conditions.(4)
-2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
 
+2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
 Art. 114 Professionnels de la santé autorisés à remettre des médicaments
 1 Les professionnels de la santé habilités à remettre des médicaments, dans la mesure fixée par le droit fédéral, doivent posséder une autorisation délivrée par le département.
@@ -747,6 +750,7 @@ b) le département, s’agissant de l’interdiction de pratiquer une profession
 c) le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre définitif, pour tout ou partie du champ d’activité;
 d) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 5 000 F.
 2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a ou d.
+
 Institutions de santé
 
 3 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des
@@ -830,17 +834,15 @@ m) aura contrevenu aux injonctions et interdictions fixées par le Conseil d’E
 2 La tentative et la complicité sont punissables. (4)
 3 Les dispositions pénales de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont réservées. (4)
 4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale.
-Art. 135 Voies de droit
-1 Les sanctions administratives prononcées en vertu de la présente loi peuvent faire l’objet d’un recours au Tribunal administratif conformément aux articles 56A et suivants de la loi sur
-l’organisation judiciaire, du 22 novembre 1941, et de la loi sur la procédure administrative, du 12 septembre 1985.
-2 Sont réservées les décisions prises par le médecin cantonal et le pharmacien cantonal, en vertu de l'article 127, alinéa 1, lettre c, de la présente loi, qui peuvent faire l'objet d'un
-recours préalable dans les 10 jours auprès de la commission de surveillance. (2)
-3 Le plaignant, au sens de l’article 8, alinéa 1, de la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006, ne peut pas recourir
+Art. 135 (6) Voies de droit
+1 Les décisions prises par le médecin cantonal et le pharmacien cantonal en vertu de l’article 127, alinéa 1, lettre c, de la présente loi peuvent faire l’objet d’un recours préalable dans
+les 30 jours auprès de la commission de surveillance.
+2 Le plaignant, au sens de l’article 8, alinéa 1, de la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006, ne peut pas recourir
 contre les sanctions administratives prononcées par le département ou le médecin cantonal et le pharmacien cantonal.
 
 Chapitre XII Dispositions finales et transitoires
-
 Art. 136 Clause abrogatoire
+
 Sont abrogées :
 a) la loi instituant un plan directeur des prestations sanitaires, du 30 mars 1995;
 b) la loi concernant la constatation des décès et les interventions sur les cadavres humains, du 16 septembre 1988;
@@ -885,10 +887,14 @@ Entrée en vigueur
 25.11.2008
 
 04.12.2009
+26.09.2010
+01.01.2011
 
 01.04.2010
+01.01.2011
+01.01.2011
 
-Modifications et commentaires :
+Modifications et commentaire :
 a. ad 59, 136/c : (autre date d’entrée en vigueur)
 1. n.t. : 16/1i
 2. n.t. : 135/2
@@ -897,3 +903,5 @@ a. ad 59, 136/c : (autre date d’entrée en vigueur)
 n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 133, 134/1 phr. 1, 134/2, 134/3;
 a. : 75/1d, 76, 77
 5. n. : 101/5
+6. n.t. : 135
+7. n.t. : rectification selon 7C/1, B 2 05 (12/5, 35/2)
