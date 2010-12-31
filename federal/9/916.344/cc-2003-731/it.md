@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/731"
 title: "Ordinanza del 26 novembre 2003 concernente gli effettivi massimi per la produzione di carne e di uova (Ordinanza sugli effettivi massimi, OEmax)"
 short: "OEmax"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20040101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di carne e di uova
 916.344
 
 (Ordinanza sugli effettivi massimi, OEmax)
-del 26 novembre 2003 (Stato 22 dicembre 2003)
+del 26 novembre 2003 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 46 capoversi 1 e 3, 47 capoverso 2 e 177 capoverso 1 della legge del
@@ -135,18 +135,22 @@ b.
 
 i suinetti e i mezzanotti (fino a 30 kg) prodotti nella propria azienda.
 
-Art. 5
+Art. 52
 
-Comunità aziendali
+Comunità aziendali e comunità aziendali settoriali
 
-Nel caso di comunità aziendali gli effettivi massimi previsti dagli articoli 2–4 valgono singolarmente per ogni azienda associata.
-Art. 6
-
-Comunità aziendali settoriali
-
-Nel caso di comunità aziendali settoriali, gli effettivi massimi previsti dagli articoli 2–4 valgono sia per l’insieme delle comunità aziendali settoriali sia singolarmente per ciascuna azienda interessata.
+Nel caso di comunità aziendali e comunità aziendali settoriali gli effettivi massimi
+previsti dagli articoli 2–4 valgono singolarmente per ogni azienda associata.
+Art. 63
 
 2
+3
+
+2
+
+Nuovo testo giusta il n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5881).
+Abrogato dal n. I dell'O del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5881).
 
 Effettivi massimi per la produzione di carne e di uova
 
@@ -158,7 +162,7 @@ senza cedere concime aziendale a terzi
 Art. 7
 1 Per le aziende che forniscono la prova di rispettare le esigenze ecologiche senza
 
-cedere concime aziendale a terzi, il limite superiore dell’effettivo di animali consentito è calcolato in funzione delle prestazioni richieste secondo l’allegato 1 numero 2.1 capoversi 2 e 3 dell’ordinanza del 7 dicembre 19982 sui pagamenti diretti.
+cedere concime aziendale a terzi, il limite superiore dell’effettivo di animali consentito è calcolato in funzione delle prestazioni richieste secondo l’allegato 1 numero 2.1 capoversi 2 e 3 dell’ordinanza del 7 dicembre 19984 sui pagamenti diretti.
 2 Se il limite superiore supera gli effettivi di cui agli articoli 2–4, le aziende in que-
 
 stione devono presentare all’autorità cantonale competente, mediante l’apposito modulo, una domanda di registrazione dell’effettivo massimo loro applicabile.
@@ -196,18 +200,20 @@ e.
 
 l’autorità cantonale competente attesta che nell’azienda suinicola la protezione delle acque è garantita dal profilo edilizio e del materiale.
 
-Art. 9
+Art. 95
 
-Valorizzazione di sottoprodotti provenienti dalla trasformazione del
-latte
+Valorizzazione di sottoprodotti provenienti dalla trasformazione
+del latte
 
 L’Ufficio federale rilascia su domanda un’autorizzazione eccezionale alle aziende di
 allevamento di suini che valorizzano sottoprodotti provenienti dalla trasformazione
-del latte, se mediante tali sottoprodotti coprono almeno il 30 per cento del fabbisogno energetico dei suini.
-
-2
+del latte, se tali sottoprodotti coprono almeno il 25 per cento del fabbisogno energetico dei suini.
+4
+5
 
 RS 910.13
+Nuovo testo giusta il n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5881).
 
 3
 
@@ -230,15 +236,12 @@ regionale;
 
 b.
 
-impianti eventualmente esistenti per il trattamento e la preparazione dei
-sottoprodotti adempiono le esigenze dell’ordinanza del 3 febbraio 19933
-concernente l’eliminazione dei rifiuti di origine animale e degli articoli 40–
-47 dell’ordinanza del 27 giugno 19954 sulle epizoozie;
+impianti eventualmente esistenti per il trattamento e la preparazione dei sottoprodotti adempiono le esigenze dell’ordinanza del 3 febbraio 19936 concernente l’eliminazione dei rifiuti di origine animale e degli articoli 40–47
+dell’ordinanza del 27 giugno 19957 sulle epizoozie;
 
 c.
 
-i sottoprodotti utilizzati coprono almeno il 40 per cento del fabbisogno
-energetico dei suini.
+i sottoprodotti utilizzati coprono almeno il 40 per cento del fabbisogno energetico dei suini.
 
 2 Per verificare se la valorizzazione dei sottoprodotti è un compito di interesse pub-
 
@@ -275,13 +278,15 @@ Autorizzazione eccezionale
 1 L’Ufficio federale rilascia un’autorizzazione eccezionale in funzione della quantità
 
 di sottoprodotti valorizzati.
+6
 
-3
+7
+
 4
 
-4
-
-RS 916.441.22
+[RU 1993 920, 1996 1215 n. II, 1998 1575 all. n. 2, 1999 1523 all. n. 2, 2001 259 n. II
+1337 all. n. 4, 2002 4325 art. 5. RU 2004 3079 art. 43 cpv. 1]. Vedi ora l'O del 23 giu.
+2004 concernente l'eliminazione dei sottoprodotti di origine animale (RS 916.441.22).
 RS 916.401
 
 Effettivi massimi per la produzione di carne e di uova
@@ -306,7 +311,7 @@ bestiame o cessato l’esercizio aziendale
 Art. 15
 1 Le aziende che negli anni 1993 e 1994 hanno ricevuto contributi in virtù dell’ordi-
 
-nanza del 13 gennaio 19935 concernente i contributi per la cessazione dell’esercizio
+nanza del 13 gennaio 19938 concernente i contributi per la cessazione dell’esercizio
 aziendale, non possono, durante i 20 anni successivi, aumentare l’effettivo di
 bestiame o riprendere la produzione senza l’autorizzazione dell’Ufficio federale.
 2 L’Ufficio federale può autorizzare un’azienda ad aumentare l’effettivo di bestiame
@@ -320,7 +325,7 @@ Riscossione della tassa
 
 L’Ufficio federale riscuote una tassa se sono tenuti più animali di quelli:
 
-5
+8
 
 a.
 
@@ -397,12 +402,11 @@ h.
 polli da ingrasso (periodo d’ingrasso fino a 35 giorni)
 
 3.80
+3.40
 
 i.
 
 polli da ingrasso (periodo d’ingrasso fino a 28 giorni)
-
-3.40
 
 j.
 
@@ -457,7 +461,7 @@ Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza sugli effettivi massimi del 7 dicembre 19986 è abrogata.
+L’ordinanza sugli effettivi massimi del 7 dicembre 19989 è abrogata.
 Art. 22
 
 Disposizioni transitorie
@@ -465,7 +469,7 @@ Disposizioni transitorie
 1 Le menzioni nel registro fondiario concernenti la limitazione dell’effettivo di be-
 
 stiame, iscritte come restrizioni di diritto pubblico della proprietà e limitate a 20 anni
-secondo l’ordinanza del 13 gennaio 19937 concernente i contributi per la cessazione
+secondo l’ordinanza del 13 gennaio 199310 concernente i contributi per la cessazione
 dell’esercizio aziendale, rimangono in vigore.
 2 L’Ufficio del registro fondiario competente radia d’ufficio una siffatta menzione se
 
@@ -480,8 +484,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-6
-7
+9
+10
 
 [RU 1999 452, 2000 403]
 [RU 1993 865 1598 all. 2 n. 5, 1994 784. RU 1995 217 n. I 2]
