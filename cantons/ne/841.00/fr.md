@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.00"
 title: "Loi sur l'aide au logement"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/63807/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12189"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ janvier
 2008
 
 Loi
-sur l'aide au logement
+sur l'aide au logement (LAL2)1)
 
 Etat au
 er
-1 janvier 2010
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'initiative législative populaire cantonale "Pour la construction et la
@@ -64,7 +64,6 @@ Sont notamment réputés organisations oeuvrant à la construction de
 logements d’utilité publique, les maîtres d’ouvrages s’occupant de la
 construction de logements d’utilité publique et d’autres institutions se
 consacrant à l’encouragement de l’offre de logements à prix abordable.
-
 3
 
 Est réputée d’utilité publique, toute fondation et/ou coopérative d’habitation, à
@@ -79,8 +78,12 @@ Aide fédérale
 
 Art. 6 Les soutiens accordés en vertu de la présente loi n’excluent pas les
 aides accordées sur la base des dispositions fédérales en la matière.
-o
+1)
 
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+o
 FO 2008 N 16
 
 1
@@ -116,14 +119,12 @@ toutes autres personnes susceptibles de fournir des informations utiles, de
 renseigner l’autorité sur le nombre de logements vacants, l’état locatif des
 immeubles ou tous autres éléments nécessaires à l’établissement de la
 statistique.
-
 3
 
 Les données collectées à des fins statistiques ne peuvent être utilisées dans
 d’autres buts. Les données destinées à la publication ou à l’archivage doivent
 être rendues anonymes de manière à ce qu’aucune identification ne soit
 possible.
-
 Aide au logement
 
 Art. 10 L'Etat favorise la réalisation de logements à loyer abordable et la
@@ -219,8 +220,7 @@ propriétaire.
 Dans le but de remédier à la pénurie de logements à loyer abordable et
 permettre la réalisation de ces derniers, l'Etat peut recourir à l'expropriation. La
 loi sur l'expropriation pour cause d'utilité publique (LEXUP), du 26 janvier
-19871), est dans ce cas applicable.
-
+19872), est dans ce cas applicable.
 Utilisation des
 terrains
 
@@ -238,7 +238,7 @@ Les biens-fonds acquis en vertu de l'article 19, alinéa 3, sont voués sans
 retard à la construction. L'obligation de construire est mentionnée au registre
 foncier.
 
-1)
+2)
 
 RSN 710
 
@@ -315,13 +315,14 @@ Il est géré par le département désigné par le Conseil d'Etat.
 
 Financement
 
-4
-
 Art. 29 Le fonds est alimenté par des annuités budgétaires annuelles.
 
-841.00
 CHAPITRE 5
 Aide individuelle
+
+4
+
+841.00
 Définition
 
 Art. 30 L'aide individuelle au logement correspond à une aide financière au
@@ -391,7 +392,6 @@ représentants des milieux immobiliers. Il en réglemente la composition.
 
 La commission est présidée par le ou la conseiller-ère d'Etat, chef-fe du
 département. Le secrétariat est assumé par l'office cantonal du logement.
-
 Observatoire
 cantonal du
 logement
@@ -404,9 +404,6 @@ afin de permettre d'anticiper les évolutions de ce marché.
 
 Le Conseil d'Etat détermine sa composition.
 
-5
-
-841.00
 CHAPITRE 7
 Procédure
 Présentation des
@@ -419,19 +416,19 @@ département.
 
 Les projets pour lesquels une mesure d'encouragement est sollicitée peuvent
 être présentés en tout temps mais avant le début de la réalisation.
+5
 
+841.00
 3
 
 Les projets doivent être présentés sous forme de dossiers complets
 comportant en particulier les plans du bâtiment à construire ou à rénover, un
 plan financier détaillé, les mesures d'encouragement sollicitées et, si possible,
 la sanction des plans de construction ou de rénovation.
-
 4
 
 Aucun projet ne peut être pris en considération après le début de sa
 réalisation.
-
 5
 
 Les projets sont examinés en fonction de leur qualité architecturale, de la
@@ -458,7 +455,6 @@ parties.
 
 Par ailleurs, il est fait référence à la charte des maîtres d'ouvrage d'utilité
 publique.
-
 Obligation de
 renseigner
 
@@ -467,8 +463,12 @@ bénéficie est tenu de fournir tout renseignement relevant de cette mesure.
 
 Disposition pénale
 
-Art. 41 Celui qui contrevient à la présente loi ou à ses dispositions
-réglementaires sera puni d'une amende.
+Art. 413) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+la présente loi ou à ses dispositions d'exécution sera passible de l'amende
+jusqu'à 40.000 francs.
+2
+
+La tentative et la complicité sont punissables.
 
 CHAPITRE 8
 Dispositions finales
@@ -476,7 +476,7 @@ Dispositions
 transitoires et
 finales
 
-Art. 422) Le fonds d'aide au logement est alimenté par une annuité de
+Art. 424) Le fonds d'aide au logement est alimenté par une annuité de
 1 million de francs en 2009 et de 1,55 million de francs en 2010. Les annuités
 sont ensuite fixées de manière à atteindre et à maintenir en permanence le
 capital du fonds à 3 millions de francs.
@@ -485,13 +485,6 @@ Référendum
 
 Art. 43 La présente loi est soumise au référendum facultatif.
 
-2)
-
-6
-
-Teneur selon L du 2 décembre 2009 (FO 2009 N° 49)
-
-841.00
 Promulgation et
 entrée en vigueur
 
@@ -501,6 +494,17 @@ l'exécution de la présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
+3)
+4)
+
+6
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 décembre 2009 (FO 2009 N° 49)
+
+841.00
 Loi promulguée par le Conseil d'Etat le 2 avril 2008.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
 
