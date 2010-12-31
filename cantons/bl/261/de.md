@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "261"
 title: "Gesetz über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/15961/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/15962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3726"
 format: "pdf"
 ---
@@ -13,90 +13,9 @@ format: "pdf"
 
 261
 
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-
 Gesetz
 über den Vollzug von Strafen und Massnahmen
 (Strafvollzugsgesetz, StVG)
-
-Erlasstitel
-
-Gesetz über den Vollzug von Strafen und Massnahmen
-(Strafvollzugsgesetz, StVG)
-
-Vom 21. April 2005
-
-SGS-Nr.
-
-261
-
-GS 35.1092
-
-GS-Nr.
-
-35.1092
-
-Erlassdatum 21. April 2005 (LRV 2004-235)
-In Kraft seit
-
-1. Januar 2007
-
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 1 , beschliesst:
-A.
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
-
-GS-Nr.
-
-In Kraft seit
-
-Bemerkungen
-
-Allgemeine Bestimmungen
-
-§1
-Geltungsbereich, Definitionen
-1
-Dieses Gesetz regelt die Zuständigkeiten, welche den kantonalen Behörden für
-den Vollzug der Sanktionen des Schweizerischen Strafgesetzbuches zukommen.
-2
-Als "urteilendes Gericht" wird jene Behörde bezeichnet, welche den rechtskräftigen Strafentscheid erlassen hat. Für Strafbefehle sind dies die Statthalterämter und das Besondere Untersuchungsrichteramt (§§ 7 und 8 StPO 2 ).
-3
-Ist die Behörde nach Absatz 2 kein Gericht, übernimmt deren Leitung jene
-Zuständigkeiten, welche in den nachfolgenden Bestimmungen dem Gericht oder
-dessen Präsidium zugewiesen sind.
-§2
-Ergänzende Bestimmungen
-Der Regierungsrat erlässt ergänzende Bestimmungen über Zuständigkeiten,
-Verfahren und Vollzugsmodalitäten in Strafvollzugssachen.
-
-B.
-
-Ausführung der Bestimmungen des Schweizerischen
-Strafgesetzbuches (StGB)3
-
-§3
-
-Vollzug von Geldstrafen und Bussen (Art. 35 - 36 und 103 ff.
-StGB)
-1
-Vollzugsbehörde für Geldstrafen und Bussen ist das urteilende Gericht.
-2
-Das Präsidium des urteilenden Gerichts entscheidet über die Verlängerung der
-1
-2
-3
-
-GS 29.276, SGS 100
-GS 33.825, SGS 251
-Die Reihenfolge der nachfolgenden Bestimmungen richtet sich nach der Systematik des StGB (SR 311.0).
-
-78 - 1.1.2007
 
 2
 
@@ -109,7 +28,58 @@ Das Präsidium des urteilenden Gerichts stellt fest, wann eine Geldstrafe oder
 Busse uneinbringlich ist und an ihrer Stelle eine Ersatzfreiheitsstrafe vollzogen
 werden muss. Es beauftragt die Vollzugsbehörde gemäss § 4 mit dem Vollzug
 der Ersatzfreiheitsstrafe.
+
+Vom 21. April 2005
 §4
+
+GS 35.1092 – Vademekum dieses Erlasses
+
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
+Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 1 , beschliesst:
+A.
+
+Allgemeine Bestimmungen
+
+§1
+Geltungsbereich, Definitionen
+Dieses Gesetz regelt die Zuständigkeiten, welche den kantonalen Behörden für
+den Vollzug der Sanktionen des Schweizerischen Strafgesetzbuches zukommen.
+2
+Als "urteilendes Gericht" wird jene Behörde bezeichnet, welche den rechtskräftigen Strafentscheid erlassen hat. Für Strafbefehle ist dies die Staatsanwaltschaft.2
+3
+Ist die Behörde nach Absatz 2 kein Gericht, übernimmt deren Leitung jene
+Zuständigkeiten, welche in den nachfolgenden Bestimmungen dem Gericht oder
+dessen Präsidium zugewiesen sind.
+
+1
+
+§2
+Ergänzende Bestimmungen
+Der Regierungsrat erlässt ergänzende Bestimmungen über Zuständigkeiten,
+Verfahren und Vollzugsmodalitäten in Strafvollzugssachen.
+
+B.
+
+Ausführung der Bestimmungen des Schweizerischen
+Strafgesetzbuches (StGB)3
+
+§3
+
+Vollzug von Geldstrafen und Bussen
+(Art. 35 - 36 und 103 ff. StGB)
+1
+Vollzugsbehörde für Geldstrafen und Bussen ist das urteilende Gericht.
+2
+Das Präsidium des urteilenden Gerichts entscheidet über die Verlängerung der
+1
+2
+3
+
+GS 29.276, SGS 100
+Fassung vom 12. März 2009 (GS 37.105), in Kraft seit 1. Januar 2011.
+Die Reihenfolge der nachfolgenden Bestimmungen richtet sich nach der Systematik des StGB (SR 311.0).
+
+86 - 1.1.2011
 
 Vollzug von Freiheitsstrafen und Massnahmen: zuständige
 Behörde
@@ -137,12 +107,10 @@ Gesuch hin zulässig.
 3
 Im Vollstreckungsbefehl wird auf die Möglichkeit besonderer Vollzugsformen
 hingewiesen, sofern solche in Frage kommen.
-
 1
 
 §6
 Allgemeine Kompetenzen der Vollzugsbehörde
-1
 Die Vollzugsbehörde plaziert die verurteilte Person in einer geeigneten Anstalt.
 Sie berücksichtigt dabei die Ausführungen des Urteils, des Gutachtens sowie die
 persönlichen Voraussetzungen und die Gefährlichkeit der verurteilten Person.
@@ -154,26 +122,32 @@ c. die Verlegung in offenere Abteilungen innerhalb der Anstalt, in andere Anstal
 d. die bedingte Entlassung, vorbehältlich der Fälle von Art. 64a Absatz 6 und
 64c Absätze 4 - 6 StGB,
 e. die Anordnung von Weisungen,
+1
 
 3
-f.
 
 261
+
+4
+
+Sie kann die Zuständigkeit zur Verlegung innerhalb der Anstalt und zur Gewährung von Urlaub an die Strafanstalt delegieren.
+
+1
+
+f.
+
 die Festlegung der Probezeit.
 
 3
 
-Sie kann die Zuständigkeit zur Verlegung innerhalb der Anstalt und zur Gewährung von Urlaub an die Strafanstalt delegieren.
-
 §7
-Sicherungsmassnahmen
-Die Vollzugsbehörde kann zur Sicherung des Strafvollzugs alle Massnahmen
-anordnen, die im Untersuchungsverfahren zulässig sind.
+Aufschiebende Wirkung1
+1
+2
+...
 2
 Anordnungen der Vollzugsbehörde sind unmittelbar vollstreckbar. Beschwerden
 dagegen kommt keine aufschiebende W irkung zu, wenn nicht die Beschwerdeinstanz auf Gesuch hin diese verfügt.
-1
-
 §8
 Gemeinnützige Arbeit (Art. 37 - 39, 107 und 375 StGB)
 Zeigt sich im Verlauf der Strafuntersuchung, dass als Sanktion gemeinnützige
@@ -191,11 +165,11 @@ Freiheitsstrafe ist das Präsidium des urteilenden Gerichts.
 4
 Die Vollzugsbehörde kann andere Kantone oder, wenn Gewähr für eine korrekte Durchführung gegeben ist, auch öffentliche oder private Organisationen mit
 dem Vollzug von gemeinnütziger Arbeit beauftragen.
-
 1
 
 §9
 Stationäre Massnahmen (Art. 59 - 62d StGB)
+1
 Zuständig für die Verlängerung der stationären Massnahmen gemäss Artikel 59
 Absatz 4 oder Artikel 60 Absatz 4 StGB oder deren Abänderung gemäss Artikel
 62c Absatz 6 StGB ist das urteilende Gericht. Die Vollzugsbehörde stellt entsprechend Antrag.
@@ -209,31 +183,16 @@ deren Aufschub (Art. 62c Abs. 2 StGB). Erachtet die Vollzugsbehörde eine
 andere Massnahme oder eine Verwahrung als notwendig, stellt sie Antrag an das
 urteilende Gericht (Artikel 62c Absatz 3 StGB).
 
-1
+261
 
 § 10
 Ambulante Massnahmen (Art. 63 f. StGB)
 Das Präsidium des Gerichts, welches das Sachurteil gefällt hat, ist zuständig für
-
-1
-
-78 - 1.1.2007
-
-4
-
-261
-
-a.
-
-die Verlängerung der ambulanten Massnahmen gemäss Artikel 63 Absatz 4
+a. die Verlängerung der ambulanten Massnahmen gemäss Artikel 63 Absatz 4
 StGB
-deren Abänderung gemäss Artikel 63b Absatz 5 StGB
-die Anrechnung eines allfälligen mit der ambulanten Behandlung verbundenen Freiheitsentzugs auf den Vollzug der Freiheitsstrafe gemäss Artikel 63b
+b. deren Abänderung gemäss Artikel 63b Absatz 5 StGB
+c. die Anrechnung eines allfälligen mit der ambulanten Behandlung verbundenen Freiheitsentzugs auf den Vollzug der Freiheitsstrafe gemäss Artikel 63b
 Absatz 4 StGB.
-
-b.
-c.
-
 Die Vollzugsbehörde stellt entsprechend Antrag.
 2
 Die Vollzugsbehörde ist zuständig für
@@ -241,9 +200,9 @@ a. eine vorübergehende stationäre Platzierung gemäss Artikel 63 Absatz 3
 StGB
 b. für den Entscheid über den Vollzug der aufgeschobenen Freiheitsstrafe
 gemäss Artikel 63b Absätze 1-3 StGB.
+
 § 11
 Verwahrung (Art. 64 - 64b und 65 StGB)
-1
 Zuständig für eine Verlängerung der Probezeit gemäss Artikel 64a Absatz 2
 StGB ist das Präsidium des Gerichts, welches das Sachurteil gefällt hat.
 2
@@ -252,8 +211,13 @@ Absatz 3 StGB oder eine Abänderung der Verwahrung in eine andere Massnahme gem�
 3
 Zuständig für die bedingte Entlassung aus der Verwahrung gemäss den Artikeln
 64a bis 64c StGB ist die Vollzugsbehörde.
-Fachkommission für gemeingefährliche Straftäter (Art. 64b
-StGB)
+
+1
+
+§ 12
+
+Fachkommission für gemeingefährliche Straftäter
+(Art. 64b StGB)
 1
 Der Regierungsrat setzt eine Fachkommission gemäss Artikel 64b Absatz 2
 StGB ein und erlässt die erforderlichen Bestimmungen.
@@ -263,8 +227,29 @@ Der Regierungsrat kann entsprechende Vereinbarungen abschliessen.
 3
 Die Fachkommission gibt auf Anfrage der Gerichte oder der Vollzugsbehörden
 Empfehlungen ab. Sie hat keine Entscheidbefugnis.
+§ 131
+§ 14
+Berufsverbot (Art. 67f. StGB)
+Zuständig für die Einschränkung oder Aufhebung eines Berufsverbots gemäss
+Artikel 67a Absätze 3-5 StGB ist die Vollzugsbehörde.
+
+1
+2
+
+Fassung vom 12. März 2009 (GS 37.105), in Kraft seit 1. Januar 2011.
+Aufgehoben am 12. März 2009 (GS 37.105), mit Wirkung ab 1. Januar 2011.
+
+86 - 1.1.2011
+
+1
+
+Aufgehoben am 12. März 2009 (GS 37.105), mit Wirkung ab 1. Januar 2011.
 
 5
+
+261
+
+6
 
 261
 
@@ -272,76 +257,24 @@ Empfehlungen ab. Sie hat keine Entscheidbefugnis.
 Vollzugsplanung (Art. 75 StGB)
 Die Vollzugsplanung erfolgt gemeinsam zwischen den Institutionen des Strafund Massnahmevollzugs und der Vollzugsbehörde. Die verurteilte Person wird in
 geeigneter W eise miteinbezogen.
+
+Person vor der Zuführung an den ersuchenden Kanton im Sinne von Artikel 357
+Absatz 4 StGB ist die Justiz-, Polizei- und Militärdirektion.
+
 § 16
 Elektronisch überwachter Freiheitsentzug
 Freiheitsstrafen einschliesslich Halbgefangenschaft und Arbeits-/W ohnexternat
 können im Rahmen der bundesrechtlichen Vorgaben in Form des elektronisch
 überwachten Freiheitsentzuges vollzogen werden. Der Regierungsrat regelt die
 Einzelheiten.
-§ 17
-Unterbrechung des Vollzugs (Art. 92 StGB)
-Zuständig für die Unterbrechung des Vollzugs einer Freiheitsstrafe oder Massnahme gemäss Artikel 92 StGB ist die Vollzugsbehörde.
-§ 18
-Bewährungshilfe, Weisungen (Art. 95 StGB)
-Zuständig für Entscheide gemäss Artikel 95 Absatz 4 StGB sind bei bedingt
-aufgeschobenen Strafen das Präsidium des urteilenden Gerichts und bei bedingten Entlassungen die Vollzugsbehörde.
-§ 19
-
-Strafantragsberechtigte Behörde bei Vernachlässigung von
-Unterstützungspflichten (Art. 217 Ziffer 2 StGB)
-Strafantragsberechtigt im Sinne von Artikel 217 Ziffer 2 StGB sind auch die
-Vormundschaftsbehörden und das kantonale Sozialamt.
-
-§ 12
-
-§ 13
-Friedensbürgschaft (Art. 66 StGB)
-1
-Die Statthalterämter und das Besondere Untersuchungsrichteramt sind nach
-Massgabe der Zuständigkeitsbestimmungen von § 2 und §§ 7-9 StPO zuständig
-für die Anordnung der Friedensbürgschaft im Sinne von Artikel 66 StGB.
-2
-Gegen die Anordnung der Sicherheitshaft gemäss Artikel 66 Absatz 2 StGB
-kann innert drei Tagen nach der Zustellung des Entscheids Einsprache beim
-Strafgerichtspräsidium erhoben werden. Dieses entscheidet endgültig.
-§ 14
-Berufsverbot (Art. 67f. StGB)
-Zuständig für die Einschränkung oder Aufhebung eines Berufsverbots gemäss
-Artikel 67a Absätze 3-5 StGB ist die Vollzugsbehörde.
-
-§ 20
-
-Rechtshilfe, Zuführung an andere Kantone (Art. 356 und 357
-StGB)
-1
-Die Entscheidung darüber, ob eine Person, die in einem andern Kanton wegen
-eines politischen oder wegen eines durch das Mittel der Druckerpresse begangenen Verbrechens oder Vergehens strafrechtlich verfolgt wird, diesem Kanton
-zuzuführen sei, trifft der Regierungsrat nach Anhörung der Staatsanwaltschaft.
-2
-Zuständige Behörde für die Einvernahme der beschuldigten oder verurteilten
-Person vor der Zuführung an den ersuchenden Kanton im Sinne von Artikel 357
-Absatz 4 StGB ist die Justiz-, Polizei- und Militärdirektion.
-§ 21
-
-Verfahrenshandlungen von Untersuchungs- und
-Gerichtsbehörden anderer Kantone
-1
-Zuständige Behörde gemäss Artikel 24 des Konkordats vom 5. November 1992
-über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen ist
-das Verfahrensgericht in Strafsachen.
-2
-Das Verfahrensgericht in Strafsachen benachrichtigt unverzüglich die nach
-kantonalem Recht zuständige Behörde.
-78 - 1.1.2007
-
-6
-
-261
 
 § 22
 Koordinationsstelle Strafregister
 Die Justiz-, Polizei- und Militärdirektion ist die Koordinationsstelle gemäss Artikel
 367 Absatz 1 Buchstabe e StGB.
+
+§ 211
+
 § 23
 Verfügung über Bussen usw. (Art. 374 StGB)
 Die innerhalb der kantonalen Gerichtsbarkeit verhängten Geldstrafen, Bussen
@@ -351,13 +284,56 @@ Für die Verwertung von Gegenständen ist die Justiz-, Polizei- und Militärdire
 
 1
 
+§ 17
+Unterbrechung des Vollzugs (Art. 92 StGB)
+Zuständig für die Unterbrechung des Vollzugs einer Freiheitsstrafe oder Massnahme gemäss Artikel 92 StGB ist die Vollzugsbehörde.
+§ 181
+Bewährungshilfe, Weisungen (Art. 95 StGB)
+1
+Zuständig für Entscheide gemäss Artikel 95 Absatz 4 StGB 2 sind bei bedingt
+aufgeschobenen Strafen das Präsidium des urteilenden Gerichts und bei bedingten Entlassungen die Vollzugsbehörde.
+2
+Die Zuständigkeit (Präsidium, Dreier- oder Fünferkammer des Strafgerichts
+oder Dreier- oder Fünferkammer des Kantonsgerichts) für die Rückversetzung in
+den Straf- und Massnahmenvollzug im Sinne von Artikel 95 Absatz 5 StGB 3
+richtet sich nach der Höhe der Reststrafe4 .
+§ 19
+
+Strafantragsberechtigte Behörde bei Vernachlässigung von
+Unterstützungspflichten (Art. 217 Ziffer 2 StGB)
+Strafantragsberechtigt im Sinne von Artikel 217 Ziffer 2 StGB sind auch die
+Vormundschaftsbehörden und das kantonale Sozialamt.
+§ 20
+
+Rechtshilfe, Zuführung an andere Kantone
+(Art. 356 und 357 StGB)
+1
+Die Entscheidung darüber, ob eine Person, die in einem anderen Kanton wegen
+eines politischen oder wegen eines durch eine Veröffentlichung in einem Medium
+begangenen Verbrechens oder Vergehens strafrechtlich verfolgt wird, diesem
+Kanton zuzuführen sei, trifft der Regierungsrat nach Anhörung der Staatsanwaltschaft.5
+2
+Zuständige Behörde für die Einvernahme der beschuldigten oder verurteilten
+1
+2
+3
+4
+5
+
+Fassung vom 12. März 2009 (GS 37.105), in Kraft seit 1. Januar 2011.
+SR 311.0
+SR 311.0
+GS 37.85, SGS 250
+Fassung vom 12. März 2009 (GS 37.105), in Kraft seit 1. Januar 2011.
+
+86 - 1.1.2011
+
 C.
 
 Anstalten
 
 § 24
 Anstalten für Haft und Straf- und Massnahmenvollzug
-1
 Der Regierungsrat erlässt Vorschriften über den Straf- und Massnahmenvollzug
 im Sinne der Artikel 377 ff. StGB.
 2
@@ -371,6 +347,7 @@ Anstaltsbetriebs erfordern.
 4
 Für die Verpflegung und die Betreuung der Gefangenen können Kostenanteile
 erhoben werden. Der Regierungsrat regelt die Kostenansätze.
+1
 
 D.
 
@@ -382,20 +359,30 @@ Der Kanton kann mit andern Kantonen Vereinbarungen treffen über den Vollzug
 von Strafen, Massnahmen und anderen Haftarten, die dazu benötigten Anstalten
 und die Aus- und W eiterbildung des Personals. Für deren Abschluss ist der
 Regierungsrat zuständig, soweit darin nicht verfassungsändernde oder gesetzeswesentliche Regelungen getroffen werden.
-
-E.
-
-Begnadigung
-
-§ 26
-Zuständigkeit für Begnadigungen
 1
-Der Landrat ist die zuständige Behörde für Begnadigungen gemäss Artikel 381
+
+Aufgehoben am 12. März 2009 (GS 37.105), mit Wirkung ab 1. Januar 2011.
 
 7
 
 261
 
+E.
+
+Begnadigung
+
+8
+
+261
+
+§ 31
+Inkrafttreten
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 1 .
+
+§ 26
+Zuständigkeit für Begnadigungen
+1
+Der Landrat ist die zuständige Behörde für Begnadigungen gemäss Artikel 381
 f. StGB und im Sinne von § 67 Absatz 1 Buchstabe g der Kantonsverfassung 1
 sowie für Urteile, die aufgrund kantonalen Rechts ergangen sind, vorbehältlich
 Absatz 2.
@@ -427,16 +414,12 @@ Strafgesetzbuch wird aufgehoben.
 1. Das Gesetz vom 30. Oktober 1941 3 betreffend die Einführung des Schweizerischen Strafgesetzbuches (EG StGB) wird wie folgt geändert: ...4
 2. Das Gesetz vom 3. Juni 1999 5 betreffend die Strafprozessordnung (StPO) wird
 wie folgt geändert: ...6
-§ 31
-Inkrafttreten
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 7 .
 1
 2
 3
 4
 5
 6
-7
 
 GS 29.276, SGS 100
 GS 25.33, SGS 241.1
@@ -444,6 +427,49 @@ GS 18.592, SGS 241
 GS 35.1099
 GS 33.825, SGS 251
 GS 35.1099
+
+86 - 1.1.2011
+
+1
+
 Vom Regierungsrat am 19. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-78 - 1.1.2007
+Vademekum
+Erlasstitel
+
+Gesetz über den Vollzug von Strafen und Massnahmen
+(Strafvollzugsgesetz, StVG)
+
+SGS-Nr.
+
+261
+
+GS-Nr.
+
+35.1092
+
+Erlassdatum 21. April 2005 (LRV 2004-235)
+In Kraft seit
+
+1. Januar 2007
+
+> Übersicht Systematische Gesetzessammlung des Kantons BL
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
+sind. > Mehr
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Datum
+
+GS-Nr.
+
+In Kraft seit
+
+Bemerkungen
+
+12.03.2009
+
+37.85
+
+01.01.2011
+
+mit EG StPO
