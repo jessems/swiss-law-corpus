@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.1"
 title: "Gesetz über die Hilfe und Pflege zu Hause"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18948/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18950/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4410"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ CHAPITRE PREMIER
 Dispositions générales
 Art. 1
 Objet
-La présente loi régit l’organisation et le financement de l’aide et des soins
-à domicile.
+La présente loi régit l’organisation et le financement de l’aide et des soins à
+domicile.
 Art. 2
 But
 La présente loi a pour but d’offrir à toute personne malade, handicapée ou
@@ -42,13 +42,14 @@ sociale, d’une maladie ou d’un handicap, nécessitent une aide ou des
 soins à domicile ;
 b) offrir subsidiairement une aide et des soins à domicile de qualité aussi
 bien dans le domaine somatique que dans le domaine psychique, y
+compris en cas de besoins en soins palliatifs et en fin de vie, en mettant
+
 1
 
 Aide et soins à domicile – L
 
 823.1
 
-compris en cas de besoins en soins palliatifs et en fin de vie, en mettant
 à la disposition de ces personnes des services d’aide et de soins à
 domicile ;
 c) encourager et soutenir d’autres mesures de maintien à domicile ;
@@ -63,17 +64,15 @@ a) l’indemnité forfaitaire ;
 b) l’aide et les soins à domicile ;
 c) les autres mesures.
 Art. 4
+
 b) Indemnité forfaitaire
+
 L’indemnité forfaitaire est une aide financière accordée aux parents et aux
 proches qui apportent une aide régulière, importante et durable à une
 personne impotente pour lui permettre de vivre à domicile.
 Art. 5
-
 c) Aide et soins à domicile
-
-1 L’aide et les soins à domicile sont des prestations de nature médico-
-
-sociale qui ne nécessitent pas d’infrastructure institutionnelle et qui
+1 L’aide et les soins à domicile sont des prestations de nature médicosociale qui ne nécessitent pas d’infrastructure institutionnelle et qui
 permettent de maintenir une personne dans son environnement habituel. En
 particulier :
 a) les soins à domicile comprennent les examens, les traitements et les
@@ -88,17 +87,18 @@ décrits à l’article 2 et les mesures d’encadrement social strictement
 nécessaires au maintien à domicile.
 2 La liste des prestations obligatoires est établie dans le règlement
 d’exécution.
+Art. 6
 
+d) Autres mesures
+
+Les autres mesures de maintien à domicile, fournies par des institutions de
+santé, comprennent en particulier les prestations aux personnes atteintes de
 2
 
 Aide et soins à domicile – L
 
 823.1
 
-Art. 6
-d) Autres mesures
-Les autres mesures de maintien à domicile, fournies par des institutions de
-santé, comprennent en particulier les prestations aux personnes atteintes de
 maladies chroniques particulières, notamment les personnes souffrant de
 diabète ou éprouvant des difficultés respiratoires.
 CHAPITRE 2
@@ -115,8 +115,12 @@ d) le Conseil d’Etat.
 1) Actuellement : Direction de la santé et des affaires sociales.
 
 Art. 8
+
 b) Communes
-1 Les communes se réunissent en association (ci-après : association de
+
+1
+
+Les communes se réunissent en association (ci-après : association de
 communes) groupant l’ensemble des communes d’un district, voire
 l’ensemble des communes de plusieurs districts, afin de garantir la
 couverture des besoins de la population en matière d’aide et de soins à
@@ -132,6 +136,15 @@ de soins à domicile.
 l’octroi de l’indemnité forfaitaire et font, à l’intention du Conseil d’Etat,
 une proposition unique sur le montant de cette indemnité qui, en principe,
 est régulièrement adaptée au coût de la vie.
+Art. 9
+
+c) Commissions de district
+
+1 Il est institué une commission dont les attributions sont les suivantes :
+
+a) elle élabore le règlement concernant l’octroi de l’indemnité forfaitaire
+et fait, à l’intention de l’association de communes, une proposition sur
+le montant de cette indemnité ;
 
 3
 
@@ -139,12 +152,6 @@ Aide et soins à domicile – L
 
 823.1
 
-Art. 9
-c) Commissions de district
-1 Il est institué une commission dont les attributions sont les suivantes :
-a) elle élabore le règlement concernant l’octroi de l’indemnité forfaitaire
-et fait, à l’intention de l’association de communes, une proposition sur
-le montant de cette indemnité ;
 b) elle décide de l’octroi de l’indemnité forfaitaire définie à l’article 13 ;
 c) elle s’assure que les services d’aide et de soins à domicile travaillent en
 collaboration avec les hôpitaux, les établissements pour personnes
@@ -156,7 +163,9 @@ ressortissent pas à une autre autorité.
 fixés par le Conseil d’Etat.
 4 Une commission peut être instituée pour un ou plusieurs districts.
 Art. 10
+
 d) Direction
+
 La Direction a les attributions suivantes :
 a) elle approuve le règlement concernant l’octroi de l’indemnité
 forfaitaire ;
@@ -168,14 +177,20 @@ d) elle établit, avec d’autres institutions de santé, les mandats de
 prestations nécessaires à la couverture des besoins de la population ;
 e) elle fixe les conditions cadres d’exploitation des services et autres
 institutions de santé mandatées, notamment leur collaboration et leur
-coordination, les normes comptables, statistiques et de qualité,
-l’horaire d’intervention, ainsi que l’effectif et la qualification du
-personnel des services ;
+coordination, les normes comptables, statistiques et de qualité, l’horaire
+d’intervention, ainsi que l’effectif et la qualification du personnel des
+services ;
 f) elle établit les statistiques de l’aide et des soins à domicile, les données
 devant être rendues anonymes conformément à l’article 16 de la loi du
 25 novembre 1994 sur la protection des données ;
 g) elle peut également confier des mandats spécifiques à un organe faîtier
 ou à un tiers.
+Art. 11
+e) Conseil d’Etat
+Le Conseil d’Etat a les attributions suivantes :
+a) il fixe le tarif applicable en matière d’aide à domicile ;
+b) il approuve les conventions conclues entre les services et les assureurs
+conformément à la loi fédérale sur l’assurance-maladie ;
 
 4
 
@@ -183,12 +198,6 @@ Aide et soins à domicile – L
 
 823.1
 
-Art. 11
-e) Conseil d’Etat
-Le Conseil d’Etat a les attributions suivantes :
-a) il fixe le tarif applicable en matière d’aide à domicile ;
-b) il approuve les conventions conclues entre les services et les assureurs
-conformément à la loi fédérale sur l’assurance-maladie ;
 c) il arrête, sur la proposition unique des associations de communes, le
 montant de l’indemnité forfaitaire. A défaut de proposition unique, la
 Direction réunit les associations de communes pour négocier un
@@ -197,9 +206,9 @@ Art. 12
 Organe faîtier cantonal
 1 Les services privés et communaux d’aide et de soins à domicile se
 constituent en association faîtière cantonale.
-2 Cet organe faîtier est l’interlocuteur privilégié de la Direction,
-notamment pour la détermination des conditions cadres d’exploitation des
-services d’aide et de soins à domicile.
+2 Cet organe faîtier est l’interlocuteur privilégié de la Direction, notamment
+pour la détermination des conditions cadres d’exploitation des services
+d’aide et de soins à domicile.
 CHAPITRE 3
 Subventions et financement
 Art. 13
@@ -222,28 +231,28 @@ Art. 14
 
 Aide et soins à domicile et autres mesures
 a) Conditions
-1 Pour être mandatées selon les articles 8 al. 3 et 10 let. d, les institutions
-de santé doivent :
+1 Pour être mandatées selon les articles 8 al. 3 et 10 let. d, les institutions de
+santé doivent :
+a) être au bénéfice d’une autorisation d’exploitation ;
+b) offrir l’ensemble des prestations selon l’article 5 ou fournir d’autres
+mesures au sens de l’article 6 ;
+c) ne poursuivre aucun but lucratif et justifier d’un intérêt public
+prépondérant ;
+d) appliquer les tarifs convenus ou fixés ;
 5
 
 Aide et soins à domicile – L
 
 823.1
 
-a) être au bénéfice d’une autorisation d’exploitation ;
-b) offrir l’ensemble des prestations selon l’article 5 ou fournir d’autres
-mesures au sens de l’article 6 ;
-c) ne poursuivre aucun but lucratif ;
-d) appliquer les tarifs convenus ou fixés ;
 e) appliquer les conditions cadres d’exploitation arrêtées par la Direction ;
 f) répondre, compte tenu de la planification sanitaire cantonale, aux
 besoins de la population en matière de maintien à domicile.
-2 Les services d’aide et de soins à domicile doivent en outre remplir les
-conditions d’octroi de la subvention fédérale versée en vertu de l’article
-101bis de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
-survivants et être affiliés à l’association faîtière cantonale.
+2…
 Art. 15
+
 b) Mandats de prestations
+
 Le mandat de prestations contient notamment :
 a) le détail des prestations considérées ;
 b) la population desservie ;
@@ -263,32 +272,40 @@ subvention est de 35 %.
 3 Les modalités de calcul de la subvention sont définies dans le règlement
 d’exécution.
 Art. 17
+
 bb) Autres mesures
+
 Pour les institutions de santé fournissant les autres mesures de maintien à
 domicile, l’Etat alloue des montants forfaitaires au titre de subvention. Les
 subventions prévues tiennent compte des prestations fixées dans le mandat,
 du volume de l’activité et d’autres éléments pertinents pour réaliser la
+qualité des prestations, la transparence et la maîtrise de l’évolution des
+coûts.
+Art. 18
+
+cc) Limites
+
+Les dépenses excédant les normes applicables par l’Etat ne sont pas
+subventionnées.
+Art. 19
+
+d) Indemnisation de l’organe faîtier
+
+L’Etat indemnise l’organe faîtier pour les mandats qui lui sont confiés
+conformément à l’article 10 let. g.
 6
 
 Aide et soins à domicile – L
 
+Art. 20
+
 823.1
 
-qualité des prestations, la transparence et la maîtrise de l’évolution des
-coûts.
-Art. 18
-cc) Limites
-Les dépenses excédant les normes applicables par l’Etat ne sont pas
-subventionnées.
-Art. 19
-d) Indemnisation de l’organe faîtier
-L’Etat indemnise l’organe faîtier pour les mandats qui lui sont confiés
-conformément à l’article 10 let. g.
-Art. 20
 Tarifs
+
 Les tarifs de l’aide à domicile sont fixés en fonction du revenu et de la
-fortune des bénéficiaires de prestations, de telle façon que leur
-participation soit économiquement supportable.
+fortune des bénéficiaires de prestations, de telle façon que leur participation
+soit économiquement supportable.
 CHAPITRE 4
 Voies de droit
 Art. 21
@@ -297,31 +314,30 @@ notifiées par écrit à la personne intéressée dans un délai de nonante jour
 dès le dépôt de la demande, en indiquant la voie ordinaire de recours et le
 délai pour l’utiliser. Elles sont sujettes à réclamation auprès de la
 commission, dans les trente jours dès leur communication.
-2 Les décisions sur réclamation sont sujettes à recours au Tribunal
-cantonal.
+2 Les décisions sur réclamation sont sujettes à recours au Tribunal cantonal.
 3 Les décisions prises par les autres autorités d’application peuvent faire
 l’objet d’un recours, conformément au code de procédure et de juridiction
 administrative.
 CHAPITRE 5
 Dispositions finales
 Art. 22
+
 Disposition transitoire
+
 Les communes disposent d’un délai de trois ans dès l’entrée en vigueur de
 la présente loi pour s’organiser conformément aux exigences de l’article 8
 al. 1.
-7
-
-Aide et soins à domicile – L
-
-823.1
-
 Art. 23
+
 Abrogation
+
 La loi du 27 septembre 1990 sur les soins et l’aide familiale à domicile
 (RSF 823.1) est abrogée.
 Art. 24
+
 Entrée en vigueur
+
 Le Conseil d'Etat fixe la date d’entrée en vigueur de la présente loi. 1)
 1) Date d’entrée en vigueur : 1er janvier 2006 (ACE 25.10.2005).
 
-8
+7
