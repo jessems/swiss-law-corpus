@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Ordinanza del 14 novembre 2007 sull'allevamento di animali (OAlle)"
 short: "OAlle"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’allevamento di animali
 916.310
 
 (OAlle)
-del 14 novembre 2007 (Stato 1° gennaio 2010)
+del 14 novembre 2007 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 144 capoverso 2, 146 e 177 della legge federale del
@@ -938,16 +938,6 @@ razza delle Franches Montagnes.
 
 all’ordinanza del 16 giugno 200636 sulle tasse UFAG.
 
-Capitolo 3:
-Immissione in commercio di animali da allevamento, sperma, ovuli non
-fecondati ed embrioni
-Sezione 1: Condizioni zootecniche e genealogiche
-Art. 19
-
-Esigenza del certificato di ascendenza e genealogico
-
-Gli animali da allevamento delle specie bovina, suina, ovina, caprina ed equina,
-come anche il loro sperma, gli ovuli non fecondati e gli embrioni, devono essere
 35
 
 36
@@ -963,7 +953,17 @@ Allevamento di animali
 
 916.310
 
-accompagnati da un certificato di ascendenza e genealogico al momento dell’immissione in commercio.
+Capitolo 3:
+Immissione in commercio di animali da allevamento, sperma, ovuli non
+fecondati ed embrioni
+Sezione 1: Condizioni zootecniche e genealogiche
+Art. 1937
+
+Esigenza del certificato di ascendenza e genealogico
+
+Gli animali da allevamento delle specie bovina, suina, ovina e caprina, come anche il
+loro sperma, gli ovuli non fecondati e gli embrioni, devono essere accompagnati da
+un certificato di ascendenza e genealogico al momento dell’immissione in commercio.
 Art. 20
 
 Certificato di ascendenza e genealogico per gli animali
@@ -1022,6 +1022,9 @@ ascendenza: numeri del libro genealogico dei genitori e dei nonni;
 
 m. risultati degli esami funzionali con indicazione dell’organo che ha effettuato
 l’esame, nonché i valori zootecnici dell’animale, dei genitori e dei nonni;
+
+37
+
 n.
 
 nel caso di animali gravidi, data dell’inseminazione o della monta, oltre ai
@@ -1035,6 +1038,61 @@ p.
 
 nome, in stampatello, dell’organo che ha rilasciato il certificato nonché firma
 giuridicamente valida.
+
+Nuovo testo giusta il n. II dell'O del 12 mag. 2010, in vigore dal 1° gen. 2011
+(RU 2010 2525).
+
+13
+
+916.310
+Art. 20a38
+
+Agricoltura
+
+Certificato di ascendenza e genealogico per gli animali
+da allevamento della specie equina
+
+Il certificato di ascendenza e genealogico per animali da allevamento della specie
+equina fa parte del passaporto per equide. A titolo complementare ai dati contenuti
+nel passaporto per equide di cui all’articolo 15d dell’ordinanza del 27 giugno 199539
+sulle epizoozie, esso deve contenere i seguenti dati:
+a.
+
+nome e indirizzo dell’organo competente per la tenuta del libro genealogico
+d’origine al momento del rilascio del passaporto;
+
+b.
+
+nome e indirizzo dell’allevatore;
+
+c.
+
+numero d’identificazione (UELN, Universal Equiden Life Number) del
+padre, se disponibile;
+
+d.
+
+razza dell’animale;
+
+e.
+
+categoria del registro d’allevamento, se disponibile;
+
+f.
+
+albero genealogico;
+
+g.
+
+eventuale verifica dell’attestato d’origine, se disponibile;
+
+h.
+
+metodo alternativo d’identificazione;
+
+i.
+
+risultati degli esami funzionali.
 
 Art. 21
 
@@ -1054,12 +1112,7 @@ le informazioni sull’identificazione dello sperma e degli ovuli, ed eventualme
 data del prelievo, il nome e l’indirizzo della stazione di inseminazione o del
 centro di trasferimento degli embrioni nonché dell’acquirente.
 
-13
-
-916.310
 Art. 22
-
-Agricoltura
 
 Certificato di ascendenza e genealogico per gli embrioni di animali
 da allevamento
@@ -1069,10 +1122,22 @@ da allevamento
 to contiene i seguenti dati:
 a.
 
+38
+39
+
+14
+
 i dati aggiornati, elencati all’articolo 20, relativi ai donatori di sperma e di
 embrioni;
 
+Introdotto dal n. II dell'O del 12 mag. 2010, in vigore dal 1° gen. 2011 (RU 2010 2525).
+RS 916.401
+
+Allevamento di animali
+
 b.
+
+916.310
 
 le informazioni sull’identificazione dei prodotti, la data dell’inseminazione,
 la data del prelievo, il nome e indirizzo della stazione di inseminazione o del
@@ -1112,13 +1177,6 @@ Attribuzione di quote del contingente doganale
 
 attribuite in base all’ordine d’arrivo delle domande presso l’UFAG.
 2 Il contingente doganale parziale per animali della specie bovina è messo all’asta.
-
-14
-
-Allevamento di animali
-
-916.310
-
 3 Le quote del contingente doganale di sperma di toro possono essere attribuite
 
 soltanto a stazioni di inseminazione che producono in Svizzera e che soddisfano le
@@ -1131,9 +1189,15 @@ b.
 
 almeno il 50 per cento dello sperma venduto dalla stazione di inseminazione
 dal 30° mese (luglio) al 7° mese incluso (giugno) prima del periodo di contingentamento proviene da tori indigeni. La percentuale raggiunta va comprovata
+
+15
+
+916.310
+
+Agricoltura
+
 registrando separatamente, per ciascuna razza e categoria di tori, la produzione,
 l’acquisto e la vendita di sperma.
-
 4 Nei primi due anni d’attività, alle nuove stazioni di inseminazione possono essere
 
 attribuite quote del contingente doganale soltanto se producono e vendono sperma di
@@ -1188,12 +1252,6 @@ contingentamento, il 30 per cento durante il primo semestre di tale periodo.
 importati all’aliquota di dazio del contingente fino a sei mesi d’età senza essere
 computati nel contingente doganale, se è provato che discendono dalla madre importata.
 
-15
-
-916.310
-
-Agricoltura
-
 Capitolo 4: Esportazione di animali da allevamento
 Art. 29
 
@@ -1204,8 +1262,14 @@ Contributi all’esportazione
 contributi all’esportazione di animali d’allevamento di tutte le specie con ascendenza
 attestata come anche di animali da reddito della specie bovina. Nel quadro dei crediti
 autorizzati, fino al 31 dicembre 2009 possono essere versati contributi
+16
+
+Allevamento di animali
+
+916.310
+
 all’esportazione di animali d’allevamento di tutte le specie con ascendenza attestata
-come anche di animali da reddito della specie bovina.37
+come anche di animali da reddito della specie bovina.40
 2 Il
 
 Dipartimento federale dell’economia (Dipartimento) fissa periodicamente
@@ -1240,19 +1304,8 @@ esportato, riscuotere tasse; queste necessitano dell’approvazione da parte del
 
 zioni per campionatura al confine.
 
-37
-
-16
-
-Per. introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5871).
-
-Allevamento di animali
-
-916.310
-
 Capitolo 5: Disposizioni finali
-Art. 3138
+Art. 3141
 
 Esecuzione
 
@@ -1265,11 +1318,24 @@ Le organizzazioni di allevamento che ottengono contributi in virtù della presen
 ordinanza presentano annualmente all’UFAG un rapporto sull’attività svolta. Nella
 misura in cui concernono l’applicazione della presente ordinanza, la gestione e la
 contabilità di dette organizzazioni sono sottoposte alla vigilanza dell’UFAG.
+40
+41
+
+Per. introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+
+17
+
+916.310
 Art. 33
+
+Agricoltura
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199839 concernente l’allevamento di animali è abrogata.
+L’ordinanza del 7 dicembre 199842 concernente l’allevamento di animali è abrogata.
 Art. 34
 
 Disposizione transitoria relativa alle organizzazioni di allevamento
@@ -1277,7 +1343,7 @@ riconosciute
 
 Il riconoscimento delle organizzazione di allevamento secondo il diritto previgente
 resta valido fino al 31 dicembre 2009.
-Art. 3540
+Art. 3543
 Art. 36
 
 Entrata in vigore
@@ -1285,19 +1351,10 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2008.
 2 L’articolo 13 capoverso 1 entra in vigore il 1° gennaio 2009.
 
-38
-39
-40
-
-Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5871).
-[RU 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 n. III 4861]
-Abgrogato dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6365).
-
-17
-
-916.310
+42
+43
 
 18
 
-Agricoltura
+[RU 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 n. III 4861]
+Abgrogato dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6365).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Ordonnance du 14 novembre 2007 sur l'élevage (OE)"
 short: "OE"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’élevage
 916.310
 
 (OE)
-du 14 novembre 2007 (Etat le 1er janvier 2010)
+du 14 novembre 2007 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 144, al. 2, 146 et 177 de la loi du 29 avril 1998 sur l’agriculture1,
@@ -68,14 +68,14 @@ RO 2007 6411
 1
 RS 910.1
 2
-Nouvelle expression selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le
+Nouvelle expression selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 5871). Il a été tenu compte de cette modification dans tout le
 présent texte.
 3
 Introduit par le ch. II 1 de l’O du 14 mai 2008, en vigueur depuis le 1er juin 2008
 (RO 2008 2275).
 4
-Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 
 1
@@ -86,7 +86,7 @@ Agriculture
 
 Section 2
 Reconnaissance des organisations d’élevage et des entreprises privées
-d'élevage5
+d’élevage5
 Art. 26
 
 Conditions
@@ -97,7 +97,8 @@ bovins, de porcins, d’ovins ou de caprins ainsi que d’équidés, de lapins, 
 d’abeilles mellifères ou de camélidés du Nouveau-monde lorsqu’elle:
 a.
 
-est conçue comme une organisation d’entraide et se compose d’éleveurs actifs;
+est conçue comme une organisation d’entraide et se compose d’éleveurs
+actifs;
 
 b.
 
@@ -157,9 +158,9 @@ selon les règles zootechniques en vigueur, des appréciations génétiques conf
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 
 916.310
@@ -239,7 +240,7 @@ i.
 exerce une activité zootechnique selon l’art. 1 de manière neutre et en vertu
 des règles généralement reconnues au plan international.
 
-Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 
 3
@@ -335,9 +336,11 @@ Epreuves de performance
 gistrer et à mettre en relief les performances d’un animal, son état sanitaire et ses
 caractéristiques morphologiques, dans la mesure où ces éléments ont leur importance dans l’évaluation du sujet sur les plans de la sélection, de l’économie d’entreprise,
 de la garde et de l’alimentation.
-2 Les épreuves de performance prennent en compte les méthodes scientifiques re-
+2 Les
 
-connues au plan international.
+épreuves de performance prennent en compte les méthodes scientifiques
+reconnues au plan international.
+
 3 Les organisations d’élevage et les entreprises privées d’élevage tenant des registres
 
 pour des reproducteurs porcins hybrides édictent des règlements comprenant les
@@ -414,9 +417,9 @@ e.
 
 mesures d’assurance de la qualité;
 
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 
 5
@@ -512,9 +515,9 @@ d.11
 3.50 francs par échantillon laitier examiné selon la méthode ICAR AT4 ou
 selon la méthode ATM4;
 
-Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
 
 916.310
@@ -605,7 +608,7 @@ distribution des résultats zootechniques.
 
 12
 
-Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 
 7
@@ -675,19 +678,19 @@ b.
 
 le contrôle laitier sans examen de la composition du lait. 19
 
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
-Introduite par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduite par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
-Introduite par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduite par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
 
 916.310
@@ -762,11 +765,11 @@ s’applique individuellement à chaque organisation d’élevage reconnue.
 21
 22
 
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
 
 9
@@ -832,13 +835,13 @@ de 30 jours ouvrables. La fédération d’élevage peut associer au contrôle l
 
 10
 
-Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
-Nouvelle teneur de la phrase selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er
-janv. 2009 (RO 2008 5871).
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur de la phrase selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5871).
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 
 916.310
@@ -903,19 +906,19 @@ Le montant maximum alloué pour les projets de recherche sur les ressources zoog
 34
 
 RS 910.15
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
-Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6365).
 
 11
@@ -954,7 +957,8 @@ transmet à la population ses connaissances en matière d’élevage et de séle
 
 e.
 
-participe à des manifestations zootechniques et à d’autres manifestations importantes pour l’élevage d’équidés;
+participe à des manifestations zootechniques et à d’autres manifestations
+importantes pour l’élevage d’équidés;
 
 f.
 
@@ -972,18 +976,22 @@ Mise dans le commerce d’animaux d’élevage, de leur semence,
 d’ovules non fécondés et d’embryons
 Section 1
 Conditions zootechniques et généalogiques
-Art. 19
+Art. 1936
 
 Exigence de certificats d’ascendance et d’élevage
 
-Les animaux d’élevage des espèces bovine, porcine, ovine, caprine et équine, de
-même que leur semence, ovules non fécondés ou embryons, doivent être accompagnés d’un certificat d’ascendance et d’élevage lorsqu’ils sont mis dans le commerce.
+Les animaux d’élevage des espèces bovine, porcine, ovine et caprine, de même que
+leur semence, ovules non fécondés ou embryons, doivent être accompagnés d’un
+certificat d’ascendance et d’élevage lorsqu’ils sont mis dans le commerce.
 
 35
+36
 
 12
 
 RS 910.11
+Nouvelle teneur selon le ch. II de l’O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 2525).
 
 916.310
 
@@ -1058,6 +1066,66 @@ p.
 
 nom du service chargé de la délivrance en caractères d’imprimerie et signature légale.
 
+Art. 20a37
+
+Certificat d’ascendance et d’élevage pour les équidés reproducteurs
+
+Le certificat d’ascendance et d’élevage pour les équidés reproducteurs est compris
+dans le passeport équin. En plus des indications contenues dans le passeport équin
+selon l’art. 15d de l’ordonnance du 27 juin 1995 sur les épizooties38, il doit contenir
+les données suivantes:
+
+37
+38
+
+a.
+
+le nom et l’adresse du service chargé de gérer le herd-book au moment de
+l’établissement du passeport;
+
+b.
+
+le nom et l’adresse de l’éleveur;
+
+c.
+
+le numéro d’identification (UELN, numéro universel d’identification des
+équidés) du père de l’animal, s’il est disponible;
+
+d.
+
+la race de l’animal;
+
+Introduit par le ch. II de l’O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 2525).
+RS 916.401
+
+13
+
+916.310
+
+Agriculture
+
+e.
+
+la catégorie mentionnée au registre généalogique, si elle est disponible;
+
+f.
+
+l’arbre généalogique;
+
+g.
+
+le cas échéant, le contrôle du certificat d’origine, s’il est disponible;
+
+h.
+
+la méthode d’identification de remplacement, le cas échéant;
+
+i.
+
+les résultats des épreuves de productivité.
+
 Art. 21
 
 Certificats d’ascendance et de performance pour la semence ou
@@ -1075,12 +1143,7 @@ informations sur la désignation de la semence et des ovules, éventuellement
 aussi du récipient, sur le nombre de doses ou de paillettes, la date du prélèvement, les nom et adresse du centre d’insémination ou de transfert
 d’embryons et sur l’acheteur.
 
-13
-
-916.310
 Art. 22
-
-Agriculture
 
 Certificat d’ascendance et d’élevage pour les embryons d’animaux
 reproducteurs
@@ -1111,6 +1174,12 @@ les animaux reproducteurs femelles, les ovules et les embryons soient accompagn�
 d’un certificat d’ascendance ou d’un certificat de productivité, pour autant que
 l’acheteur y renonce.
 
+14
+
+916.310
+
+O sur l’élevage
+
 Section 2
 
 Insémination artificielle des bovins
@@ -1139,12 +1208,6 @@ du fur et à mesure).
 2 Le contingent tarifaire partiel des animaux de l’espèce bovine est attribué par
 
 adjudication.
-14
-
-916.310
-
-O sur l’élevage
-
 3 Ont droit aux parts de contingent tarifaire de semence de taureaux les centres
 
 d’insémination produisant dans le pays, lorsqu’ils:
@@ -1154,7 +1217,10 @@ testent régulièrement des taureaux nés en Suisse, et
 
 b.
 
-ont vendu, durant la période allant du 30e mois (juillet) au 7e mois (juin) inclus précédant la période contingentaire, au moins 50 % de semence de taureaux indigènes. Ce pourcentage doit être attesté par des enregistrements relatifs à la production, à l’achat et à la vente de semence, répartis par race et
+ont vendu, durant la période allant du 30e mois (juillet) au 7e mois (juin)
+inclus précédant la période contingentaire, au moins 50 % de semence de
+taureaux indigènes. Ce pourcentage doit être attesté par des enregistrements
+relatifs à la production, à l’achat et à la vente de semence, répartis par race et
 par catégorie de taureaux.
 
 4 Des parts de contingent tarifaire peuvent être attribuées aux nouveaux centres
@@ -1172,6 +1238,12 @@ porcine, ovine et caprine
 1 Dans le cadre des parts de contingent tarifaire, on ne peut importer des bovins, des
 
 porcs, des moutons et des chèvres d’élevage qu’aux fins suivantes:
+15
+
+916.310
+
+Agriculture
+
 a.
 
 amélioration de son propre élevage (et uniquement des animaux inscrits au
@@ -1209,12 +1281,6 @@ de la période contingentaire, 30 % au cours du premier semestre de ladite péri
 du contingent sans être imputés au contingent s’ils descendent de la mère à importer,
 preuves à l’appui.
 
-15
-
-916.310
-
-Agriculture
-
 Chapitre 4
 
 Exportation d’animaux d’élevage
@@ -1228,7 +1294,7 @@ Contributions à l’exportation
 espèces dont l’ascendance est attestée et l’exportation d’animaux de rente de l’espèce
 bovine peuvent donner droit à des contributions jusqu’au 31 décembre 2009. Les
 demandes de contributions doivent être adressées au plus tard d’ici le 10 janvier
-2010. 36
+2010. 39
 2 Le Département fédéral de l’économie (département) fixe périodiquement le mon-
 
 tant maximum des contributions, compte tenu de la situation régnant sur le marché
@@ -1248,6 +1314,17 @@ Versement des contributions à l’exportation et contrôle
 organisations d’élevage sont chargées du versement des contributions à
 l’exportation.
 
+39
+
+16
+
+Phrase introduite par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+
+916.310
+
+O sur l’élevage
+
 2 Elles vérifient le droit aux contributions et en fixent le montant, généralement à
 
 l’occasion d’un marché public, sur la base des critères définis par l’OFAG.
@@ -1262,22 +1339,11 @@ par animal exporté; son montant doit être approuvé par le département.
 
 par sondages à la frontière.
 
-36
-
-16
-
-Phrase introduite par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5871).
-
-916.310
-
-O sur l’élevage
-
 Chapitre 5
 
 Dispositions finales
 
-Art. 3137
+Art. 3140
 
 Exécution
 
@@ -1294,7 +1360,7 @@ Art. 33
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur l’élevage38 est abrogée.
+L’ordonnance du 7 décembre 1998 sur l’élevage41 est abrogée.
 Art. 34
 
 Disposition transitoire concernant les organisations
@@ -1302,22 +1368,21 @@ d’élevage reconnues
 
 La reconnaissance à titre d’organisation d’élevage en vertu de l’ancien droit vaut
 jusqu’au 31 décembre 2009.
-Art. 3539
+Art. 3542
 Art. 36
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2008, sous réserve de l’al. 2.
 2 L’art. 13, al. 1, entre en vigueur le 1er janvier 2009.
+40
+41
+42
 
-37
-38
-39
-
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5871).
 [RO 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 ch. III 4861]
-Abrogé par le ch. I de l'O du 18 nov. 2009, avec effet au 1er janv. 2010
+Abrogé par le ch. I de l’O du 18 nov. 2009, avec effet au 1er janv. 2010
 (RO 2009 6365).
 
 17
