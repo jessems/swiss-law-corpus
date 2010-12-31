@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/71175/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/71177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -237,11 +237,12 @@ Bei Personen, denen Beiträge aufgrund provisorischer Steuerdaten ausbezahlt wur
 Steuerdaten abgewiesen wurde, wird von Amtes wegen eine Neuberechnung vorgenommen und eine Rückforderung bzw. Nachzahlung veranlasst, wenn sich das anrechenbare Einkommen gemäss definitiver Veranlagung für das massgebliche Basisjahr gegenüber dem angerechneten provisorischen Wert um mehr als 25
 Prozent, mindestens aber 5'000 Franken, erhöht bzw. reduziert.
 § 14
-1 Personen, die für die im Regelfall massgebliche Steuerperiode Ausschlussdrei Monate nach Ablauf der ordentlichen Frist ohne bewilligte gründe
+Personen, die für die im Regelfall massgebliche Steuerperiode Ausschlussdrei Monate nach Ablauf der ordentlichen Frist ohne bewilligte gründe
 Fristverlängerung keine Steuererklärung eingereicht haben, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
 2
 Liegt die letzte definitive Steuerveranlagung mehr als drei Jahre
 zurück, kann das Verfahren sistiert werden.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -392,6 +393,7 @@ Anspruchsberechtigte Personen werden durch die AHVAusgleichskasse über das Verf
 20)
 Prämienverbilligung orientiert.
 § 22
+1
 Quellensteuerpflichtige Personen erhalten in der Regel ein Antragsformular zugestellt. Personen, die kein Antragsformular erhalten haben, können ein solches bei der AHV-Ausgleichskasse be29)
 ziehen.
 2 Die eingegangenen Gesuche werden durch die AHV-Ausgleichs29)
@@ -399,7 +401,6 @@ kasse geprüft.
 3 Die Anträge werden durch die kantonale Steuerverwaltung um die
 massgeblichen Einkommenswerte ergänzt und anschliessend an
 die AHV-Ausgleichskasse weitergeleitet.
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -449,7 +450,7 @@ Kraft.
 Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
 Schaffhauser Rechtsbuch 1997
 
-1/2010
+1/2011
 
 9
 
@@ -460,42 +461,44 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 Anhang
 
 Durchführung der Prämienverbilligung im
-Jahre 2010 30)
+Jahre 2011 32)
 1.
 
 Berechnungsgrundlagen, ordentliches
 Verfahren
 
-Die Richtprämien gemäss § 11 des Dekretes (Jahresprämien)
+1 Die Richtprämien gemäss § 11 des Dekretes (Jahresprämien)
 werden für die Prämienregion 1 (Stadt Schaffhausen, ohne Hemmental, und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1984 und älter
-Fr. 3’504.-b) Personen der Jahrgänge 1985 - 1991
-Fr. 3’216.-c) Kinder (Jahrgänge 1992 und jünger)
-Fr. 780.-2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden, inkl. Hemmental) gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1984 und älter
-Fr. 3’348.-b) Personen der Jahrgänge 1985 - 1991
-Fr. 2’916.-c) Kinder (Jahrgänge 1992 und jünger)
-Fr. 720.-3 Der maximale Beitrag im Sinne von § 13 Abs. 3 des Dekretes
+a) Personen der Jahrgänge 1985 und älter
+Fr. 3’780.-b) Personen der Jahrgänge 1986 - 1992
+Fr. 3’504.-c) Kinder (Jahrgänge 1993 und jünger)
+Fr. 852.-2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden, inkl. Hemmental) gelten folgende Richtprämien:
+a) Personen der Jahrgänge 1985 und älter
+Fr. 3’540.-b) Personen der Jahrgänge 1986 - 1992
+Fr. 3’204.-c) Kinder (Jahrgänge 1993 und jünger)
+Fr. 780.-3
+Der maximale Beitrag im Sinne von § 13 Abs. 3 des Dekretes
 wird auf 75 Prozent der Richtprämie festgelegt.
-1
-
 4 Zur Bestimmung des anrechenbaren Einkommens im Sinne von
 § 12 der Verordnung wird auf die Steuerfaktoren abgestellt, die an
-einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2010 verfügbar
+einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2011 verfügbar
 sind.
 
 2.
 
 Richtprämien Sozialhilfe
 
-1
 Die Richtprämien für Personen, die durch die öffentliche Sozialhilfe unterstützt werden (§ 19 des Dekretes, § 19 der Verordnung,
 Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen, ohne Hemmental, und Gemeinde Neuhausen am Rheinfall)
 wie folgt festgelegt:
-a) Personen der Jahrgänge 1984 und älter
-Fr. 3'822.-b) Personen der Jahrgänge 1985 - 1991
-Fr. 3’378.-c) Kinder (Jahrgänge 1992 und jünger)
-Fr. 894.-2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden), die durch die Sozialhilfe unterstützt werden, gelten folgende Richtprämien:
+a) Personen der Jahrgänge 1985 und älter
+Fr. 4’080.-b) Personen der Jahrgänge 1986 - 1992
+Fr. 3’726.-c) Kinder (Jahrgänge 1993 und jünger)
+Fr. 954.-2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden), die durch die Sozialhilfe unterstützt werden, gelten folgende Richtprämien:
+a) Personen der Jahrgänge 1985 und älter
+Fr. 3’810.-b) Personen der Jahrgänge 1986-1992
+Fr. 3’420.-c) Kinder (Jahrgänge 1993 und jünger)
+Fr. 882.-1
 
 10
 
@@ -503,15 +506,9 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-a) Personen der Jahrgänge 1984 und älter
-b) Personen der Jahrgänge 1985-1991
-c) Kinder (Jahrgänge 1992 und jünger)
-
 3.
 
 832.111
-
-Fr. 3’576.-Fr. 3’066.-Fr. 822.--
 
 Versand Antragsformulare
 
@@ -519,29 +516,29 @@ Antragsformulare sind durch die AHV-Ausgleichskasse in der
 Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12
 des Dekrets über den Vollzug des Krankenversicherungsgesetzes
 die folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1984 und älter
-Fr. 28’950.-b) Alleinstehende Jahrgang 1985 bis 1989
-Fr. 26’550.-c) Verheiratete (gemeinsam besteuert)
-Fr. 58’150.-d) Zuschlag pro Kind Jahrgang 1992 und jünger
-Fr. 6'500.-e) Zuschlag pro Kind Jahrgang 1990 / 1991
-Fr. 26’800.-2 Für die Prämienregion 2 gelten folgende Grenzwerte:
-a) Alleinstehende Jahrgang 1984 und älter
-Fr. 27’650.-b) Alleinstehende Jahrgang 1985 bis 1989
-Fr. 24’050.-c) Verheiratete (gemeinsam besteuert)
-Fr. 55’550.-d) Zuschlag pro Kind Jahrgang 1992 und jünger
-Fr. 6'000.-e) Zuschlag pro Kind Jahrgang 1990 / 1991
-Fr. 24’300.-1
+a) Alleinstehende Jahrgang 1985 und älter
+Fr. 31’250.-b) Alleinstehende Jahrgang 1986 bis 1990
+Fr. 28’950.-c) Verheiratete (gemeinsam besteuert)
+Fr. 62’750.-d) Zuschlag pro Kind Jahrgang 1993 und jünger
+Fr. 7'100.-e) Zuschlag pro Kind Jahrgang 1991 / 1992
+Fr. 29’200.-2 Für die Prämienregion 2 gelten folgende Grenzwerte:
+a) Alleinstehende Jahrgang 1985 und älter
+Fr. 29’250.-b) Alleinstehende Jahrgang 1986 bis 1990
+Fr. 26’450.-c) Verheiratete (gemeinsam besteuert)
+Fr. 58’750.-d) Zuschlag pro Kind Jahrgang 1993 und jünger
+Fr. 6'500.-e) Zuschlag pro Kind Jahrgang 1991 / 1992
+Fr. 26’700.-1
 
 4.
 
 Fristen
 
 Für das Antragsverfahren gelten die folgenden Termine:
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2010;
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2011;
 b) ordentliche Frist zur Einreichung der Anträge: 30. September
-2010;
+2011;
 c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
-15. November 2010.
+15. November 2011.
 
 5.
 
@@ -550,6 +547,9 @@ Auszahlung
 Die Prämienverbilligungsbeiträge werden grundsätzlich an die
 Krankenversicherer ausbezahlt. Die Auszahlung an die Versicherten erfolgt nur in Ausnahmefällen, insbesondere wenn der Krankenversicherer der anspruchsberechtigten Person sich nicht am
 Verfahren beteiligt oder in Fällen mit besonderem Klärungsbedarf.
+2 Bei Personen, die durch die öffentliche Sozialhilfe unterstützt
+werden, werden die Prämienverbilligungsbeiträge in der Regel an
+die Sozialhilfebehörden ausbezahlt.
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -561,11 +561,6 @@ Schaffhauser Rechtsbuch 1997
 832.111
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
-
-2
-Bei Personen, die durch die öffentliche Sozialhilfe unterstützt
-werden, werden die Prämienverbilligungsbeiträge in der Regel an
-die Sozialhilfebehörden ausbezahlt.
 
 Fussnoten:
 1) SHR 832.110.
@@ -602,10 +597,10 @@ Oktober 2006 (Amtsblatt 2006, S. 1359).
 am 1. Januar 2008 (Amtsblatt 2007, S. 1929, 2008, S. 84).
 29) Fassung gemäss RRB vom 2. Dezember 2008, in Kraft getreten am
 1. Januar 2009 (Amtsblatt 2008, S. 1789).
-30) Fassung gemäss RRB vom 10. November 2009, in Kraft getreten
-am 1. Januar 2010 (Amtsblatt 2009, S. 1745).
 31) Fassung von Satz 2 gemäss RRB vom 2. September 2009, in Kraft
 getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
+32) Fassung gemäss RRB vom 2. November 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1581).
 
 12
 
