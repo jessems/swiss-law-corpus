@@ -1,0 +1,153 @@
+---
+jurisdiction: "OW"
+number: "663.111"
+title: "Ausführungsbestimmungen zum Gesetz über das Elektrizitätswerk Obwalden"
+lang: "de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/663.111/versions/616/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/13843"
+format: "lexwork"
+---
+
+663.111
+
+Ausführungsbestimmungen<br>zum Gesetz über das Elektrizitätswerk Obwalden
+
+vom 06.12.2010 (Stand 01.01.2011)
+
+Der Regierungsrat des Kantons Obwalden,
+
+gestützt auf Artikel 10 Buchstabe a b und f des Gesetzes über das Elektrizitätswerk Obwalden vom 22. September 2004[^1],
+
+beschliesst:
+
+# 1. Wahl des Verwaltungsrats
+
+###### Art. 1 Wahl
+
+<sup>1</sup> Der Regierungsrat wählt in der Regel im Quartal vor Beginn der neuen Amtsdauer die Mitglieder des Verwaltungsrates und bestimmt den Präsidenten bzw. die Präsidentin.
+
+<sup>2</sup> Die Wahlvorschläge des Verwaltungsrates und der Einwohnergemeinderäte sind spätestens vier Monate vor Beginn der neuen Amtsdauer dem Bau- und Raumentwicklungsdepartement einzureichen.
+
+###### Art. 2 Rücktritt, Abberufung und Ersatzwahl
+
+<sup>1</sup> Rücktritte auf das Ende eines Amtsjahres sind in der Regel bis Ende November des Vorjahres bekannt zu geben. Liegen gesundheitliche oder andere wichtige Gründe vor, so kann der Regierungsrat einen vorzeitigen Rücktritt während des Amtsjahres bewilligen. Der Rücktritt ist gegenüber der Präsidentin oder dem Präsidenten des Verwaltungsrats zu erklären; der Rücktritt des Präsidenten oder der Präsidentin gegenüber dem Vizepräsidium.
+
+<sup>2</sup> Während der Amtsdauer nötige Ersatzwahlen erfolgen für den Rest der Amtsdauer. Die Wahlvorschläge des Verwaltungsrats und der Einwohnergemeinden sind spätestens zwei Monate nach Genehmigung des Rücktritts durch den Regierungsrat dem Bau- und Raumentwicklungsdepartement einzureichen.
+
+<sup>3</sup> Der Regierungsrat kann ein Mitglied oder das Präsidium vom Amt abberufen, sofern es die Voraussetzungen für dessen Ausübung nicht mehr erfüllt oder eine schwere Verfehlung begangen hat. Die Ersatzwahl durch den Regierungsrat erfolgt gemäss Absatz 2.
+
+<sup>4</sup> Ein Antrag des Verwaltungsrats zur Abberufung eines Mitgliedes oder des Präsidiums bedarf einer einfachen Mehrheit des Verwaltungsrates.
+
+###### Art. 3 Wahlvorschläge des Verwaltungsrates und der Einwohnergemeinderäte
+
+<sup>1</sup> Bei der Aufstellung seiner Wahlvorschläge beachten der Verwaltungsrat und die Einwohnergemeinderäte, dass die Mitglieder des Verwaltungsrates aufgrund ihrer Erfahrung und Fachkompetenz Gewähr für eine einwandfreie Geschäftstätigkeit bieten. Bei den Wahlvorschlägen sind ausgewiesene Fachkenntnisse und Erfahrung in den Bereichen Energie- oder Finanzdienstleistungen, der regionalen Wirtschaft oder der Unternehmensführung sowie eine ausgewogene Zusammensetzung nach den besonderen Anforderungen des Kantons und des Elektrizitätswerks Obwalden Beachtung zu schenken.
+
+<sup>2</sup> Der Regierungsrat berücksichtigt bei der Wahl eine ausgewogene Zusammensetzung des Verwaltungsrates.
+
+###### Art. 4 Entschädigung
+
+<sup>1</sup> Der Regierungsrat genehmigt die Art und Höhe der Entschädigung der Mitglieder des Verwaltungsrats.
+
+<sup>2</sup> Der Verwaltungsrat reicht in der Regel seinen Genehmigungsantrag für die vorgesehene Entschädigung innerhalb des ersten Semesters der neuen Amtsdauer dem Regierungsrat ein.
+
+# 2. Aufsicht über das Elektrizitätswerk Obwalden
+
+###### Art. 5 Aufsichtsorgane
+
+<sup>1</sup> Der Kantonsrat übt die Oberaufsicht über das Elektrizitätswerk Obwalden aus, der Regierungsrat die direkte Aufsicht, insbesondere die Kontrolle der Einhaltung der kantonalen Rechtsvorschriften.
+
+<sup>2</sup> Die Organe des Elektrizitätswerks Obwalden nehmen ihre Aufsichtspflichten in Eigenverantwortung wahr, insbesondere:
+
+- a. der Verwaltungsrat gemäss Art. 13 des Gesetzes über das Elektrizitätswerk Obwalden[^2];
+- b. die Direktion gemäss Art. 14 des Gesetzes über das Elektrizitätswerk Obwalden und nach Massgabe des Organisationsreglements des Verwaltungsrats;
+- c. die externe Revisionsstelle sinngemäss nach den Vorschriften der Art. 727 ff. des Schweizerischen Obligationenrechts[^3].
+
+<sup>3</sup> Der Regierungsrat übt die unmittelbare Aufsicht, insbesondere die Kontrolle der Einhaltung der kantonalen Rechtsvorschriften, gestützt auf die Informationen und Grundlagen gemäss Art. 6 und Art. 7 dieser Ausführungsbestimmungen aus.
+
+<sup>4</sup> Der Kantonsrat übt die Oberaufsicht über das Elektrizitätswerk gestützt auf den Bericht und Antrag des Regierungsrats sowie den Geschäftsbericht des Elektrizitätswerkes aus.
+
+###### Art. 6 Informationspflicht
+
+<sup>1</sup> Die externe Revisionsstelle berichtet und informiert den Verwaltungsrat über wichtige Feststellungen im Rahmen der Revision.
+
+<sup>2</sup> Die externe Revisionsstelle berichtet dem Verwaltungsrat zuhanden des Regierungsrats über die Ergebnisse der Revision in der Regel mit der Antragsstellung auf Genehmigung der Jahresrechnung.
+
+<sup>3</sup> Zusätzlich zum Revisionstestat der externen Revisionsstelle informiert der Verwaltungsrat den Regierungsrat in der Regel bis Ende April an einer Aussprache über den Geschäftsverlauf des Elektrizitätswerks.
+
+###### Art. 7 Grundlagen des Regierungsrats und des Kantonsrats
+
+<sup>1</sup> Der Regierungsrat nimmt seine Aufsicht auf der Grundlage des Geschäftsberichts, des Revisionstestats der externen Revisionsstelle, der ergänzenden Informationen des Verwaltungsrats sowie allfällig veranlasster Sonderprüfungen wahr. Er erstattet darüber dem Kantonsrat in der Regel bis Ende Mai Bericht und Antrag auf Genehmigung des Geschäftsberichts.
+
+<sup>2</sup> Der Regierungsrat nimmt keinen politischen Einfluss auf die Geschäftsführung des kantonalen Elektrizitätswerks Obwalden.
+
+# 3. Geschäftsbericht, Jahresrechnung, Revision
+
+###### Art. 8 Inhalt des Geschäftsberichtes
+
+<sup>1</sup> Der Geschäftsbericht hat die Anforderungen gemäss Art. 662 ff. des Schweizerischen Obligationenrechtes[^4] zu erfüllen. Er hat zudem detaillierte Informationen zur „Corporate governance" zu beinhalten. Dazu gehören insbesondere:
+
+- a. Angaben zum obersten Leitungsorgan und der Geschäftsleitung, insbesondere Interessenbindung, Amtsdauer, Ausschüsse, Befugnisse von Leitungsorgan und Geschäftsleitung, Informations- und Kontrollinstrumente gegenüber der Geschäftsleitung,
+- b. Angaben zur Geschäftsleitung, insbesondere Mitglieder und Interessenbindungen,
+- c. Entschädigungen, Beteiligungen und Darlehen an Verwaltungsrat und Geschäftsleitung.
+
+###### Art. 9 Ordnungsmässige Rechnungslegung
+
+<sup>2</sup> Der Einzelabschluss ist nach den Grundsätzen ordnungsmässiger Rechnungslegung so aufzustellen, dass die Vermögens-, Finanz- und Ertragslage des Elektrizitätswerkes möglichst zuverlässig beurteilt werden kann und ein den tatsächlichen Verhältnissen entsprechendes Bild vermittelt. Die Rechnung ist in der Regel nach den Empfehlungen der Fachkommission zur Rechnungslegung (Swiss GAAP FER) zu erstellen. Abweichungen von diesen Empfehlungen sind offenzulegen und zu begründen.
+
+###### Art. 10 Revisionsstelle
+
+<sup>1</sup> Die Revisionsstelle hat die Anforderungen gemäss Art. 727b und Art. 728 des Schweizerischen Obligationenrechtes[^5] zu erfüllen und über eine ihrer Geschäftstätigkeit angemessene Berufshaftpflichtversicherung zu verfügen.
+
+<sup>2</sup> Die Aufgaben der Revisionsstelle richten sich nach Art. 728a des Schweizerischen Obligationenrechtes[^6].
+
+###### Art. 11 Revisionsbericht
+
+<sup>1</sup> Der Revisionsbericht richtet sich nach Art. 728b und Art. 728c des Schweizerischen Obligationenrechtes[^7].
+
+# 4. Verzinsung des Dotationskapitals
+
+###### Art. 12 Zinssatz
+
+<sup>1</sup> Der Zinssatz richtet sich nach der Rendite der zehnjährigen Schweizer Bundesobligationen zuzüglich einem Zuschlag für die risikogerechte Entschädigung.
+
+<sup>2</sup> Es gilt das arithmetische Mittel der der Auszahlung vorangehenden zwölf Monatswerte Oktober bis September, veröffentlicht durch die Schweizerische Nationalbank.
+
+<sup>3</sup> Der Zuschlag für die risikogerechte Entschädigung richtet sich nach der Berechnung und Veröffentlichung der Elektrizitätskommission gemäss Art. 13 Abs. 3 Bst. b der Stromversorgungsverordnung[^8].
+
+###### Art. 13 Auszahlung
+
+<sup>1</sup> Die Zinszahlung an den Kanton und die Einwohnergemeinden ist in der Regel bis Mitte Dezember des laufenden Geschäftsjahres durch das Elektrizitätswerk Obwalden unaufgefordert vorzunehmen.
+
+# 5. Schlussbestimmungen
+
+###### Art. 14 Übergangsrecht
+
+<sup>1</sup> Die Verzinsung des Dotationskapitals 2010 erfolgt nach den Vorschriften dieser Ausführungsbestimmungen.
+
+###### Art. 15 Inkrafttreten
+
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
+
+OGS 2010, 85
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.12.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 85 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.2010 | 01.01.2011 | Erstfassung | OGS 2010, 85 |
+
+[^1]: GDB 663.1
+[^2]: GDB 663.1
+[^3]: SR 220
+[^4]: SR 220
+[^5]: SR 220
+[^6]: SR 220
+[^7]: SR 220
+[^8]: SR 734.71
