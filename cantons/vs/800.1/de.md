@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/98236/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/98238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19255"
 format: "pdf"
 ---
@@ -1590,28 +1590,24 @@ Art. 139 Aufhebung / Übergangsbestimmungen
 Alle Bestimmungen, die diesem Gesetz zuwiderlaufen, werden aufgehoben,
 insbesondere das Gesundheitsgesetz vom 9. Februar 1996.
 2
-In Erwartung einer Spezialgesetzgebung wird die Beteiligung des Kantons
-an den Investitions- und Betriebskosten der Alters- und Pflegeheime und der
-sozialmedizinischen Zentren wie folgt festgelegt:
-a) die Beteiligung des Kantons an den Investitionskosten der Alters- und Pflegeheime beläuft sich auf 30 Prozent der berücksichtigten Kosten;
-b) die Beteiligung des Kantons an den Betriebskosten der Alters- und Pflegeheime beläuft sich auf höchstens 30 Prozent der berücksichtigten Kosten,
-auf der Grundlage periodischer Prüfungen und gemäss der Planung;
-c) die Beteiligung des Kantons an den Investitionskosten der sozialmedizini-
+…1
+
+1
+
+Aufgehoben durch Art. 10 des Dekrets über die Finanzierung der Langzeitpflege vom
+5. Mai 2010. In Kraft seit 1. Jan. 2011 (Abl. Nr. 35/2010)
 
 800.1
-- 34 schen Zentren beläuft sich auf 50 Prozent der berücksichtigten Kosten; der
-Rest geht zu Lasten der Gemeinden, mit Ausnahme der über die Betriebsrechnung finanzierten Investitionen;
-d) die Beteiligung des Kantons an den Betriebskosten der sozialmedizinischen Zentren beläuft sich auf 62.5 Prozent des Mehrbetrags der berücksichtigten Kosten; der Rest geht zu Lasten der Gemeinden.
-Art. 140 Inkrafttreten
+- 34 Art. 140 Inkrafttreten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum.
 2
-Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Gesetzes fest.1
+Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Gesetzes fest.2
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14. Februar
 2008.
 Der Präsident des Grossen Rates: Georges Mariétan
 Der Chef des Parlamentsdienstes: Claude Bumann
 
-1
+2
 
 Inkrafttreten am 1. Juli 2009 (Abl. Nr. 17/2009)
