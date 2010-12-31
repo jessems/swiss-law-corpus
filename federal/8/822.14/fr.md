@@ -4,262 +4,145 @@ sr: "822.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037"
 title: "Loi fédérale du 17 décembre 1993 sur l'information et la consultation des travailleurs dans les entreprises (Loi sur la participation)"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1037_1037_1037-20040401-fr-pdf-a.pdf"
-format: "pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037/20110101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1037_1037_1037-20110101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur l’information et la consultation
-des travailleurs dans les entreprises
-
 822.14
+
+Loi fédérale <br>sur l’information et la consultation des travailleurs dans les entreprises
 
 (Loi sur la participation)
-du 17 décembre 1993 (Etat le 6 avril 2004)
+
+du 17 décembre 1993 (État le 1<sup>er</sup> janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 34ter, al. 1, let. b, de la constitution fédérale1;
-vu le message du Conseil fédéral du 24 février 19932,
+
+vu l’art. 34<sup>ter</sup>, al. 1, let. b, de la constitution fédérale[^1];<br>vu le message du Conseil fédéral du 24 février 1993[^2],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Champ d’application
 
-Art. 1
+La présente loi s’applique à toutes les entreprises privées qui, en Suisse, occupent des travailleurs en permanence.
 
-Champ d’application
+###### Art. 2 Dérogations
 
-La présente loi s’applique à toutes les entreprises privées qui, en Suisse, occupent
-des travailleurs en permanence.
-Art. 2
+Il peut être dérogé à la présente loi en faveur des travailleurs. Les dérogations en défaveur des travailleurs ne sont admises que par voie de convention collective de travail; elles sont exclues en ce qui concerne les art. 3, 6, 9, 10, 12 et 14, al. 2, let. b.
 
-Dérogations
+###### Art. 3 Droit d’être représenté
 
-Il peut être dérogé à la présente loi en faveur des travailleurs. Les dérogations en défaveur des travailleurs ne sont admises que par voie de convention collective de travail; elles sont exclues en ce qui concerne les articles 3, 6, 9, 10, 12 et 14, 2e alinéa,
-lettre b.
-Art. 3
+Dans les entreprises occupant au moins cinquante travailleurs, ceux-ci peuvent élire parmi eux des représentants, regroupés en une ou plusieurs représentations.
 
-Droit d’être représenté
+###### Art. 4 Participation dans les entreprises sans représentation des travailleurs
 
-Dans les entreprises occupant au moins cinquante travailleurs, ceux-ci peuvent élire
-parmi eux des représentants, regroupés en une ou plusieurs représentations.
-Art. 4
+Dans les entreprises ou secteurs d’entreprise sans représentation des travailleurs, ces derniers exercent directement le droit à l’information et le droit à la participation prévus aux art. 9 et 10.
 
-Participation dans les entreprises sans représentation
-des travailleurs
+# Section 2 Représentation des travailleurs
 
-Dans les entreprises ou secteurs d’entreprise sans représentation des travailleurs, ces
-derniers exercent directement le droit à l’information et le droit à la participation
-prévus aux articles 9 et 10.
+###### Art. 5 Election initiale
 
-RO 1994 1037
-1
-[RS 1 3]
-2
-FF 1993 I 757
+<sup>1</sup> Lorsque la demande en est faite par un cinquième des travailleurs, il y a lieu de déterminer, par un vote secret, si la majorité des votants souhaite la formation d’une représentation. Dans les entreprises comptant plus de 500 travailleurs, il suffit que le vote soit demandé par cent d’entre eux.
 
-1
+<sup>2</sup> L’élection doit être organisée si la majorité des votants s’est prononcée en faveur de la formation d’une telle représentation.
 
-822.14
+<sup>3</sup> L’employeur et les travailleurs organisent en commun la votation et l’élection.
 
-Protection des travailleurs
+###### Art. 6 Principes régissant les élections
 
-Section 2
+Les élections sont générales et libres. Sur demande d’un cinquième des travailleurs participant à l’élection, celle-ci doit se dérouler au bulletin secret.
 
-Représentation des travailleurs
+###### Art. 7 Nombre de représentants
 
-Art. 5
+<sup>1</sup> Le nombre des représentants des travailleurs est déterminé conjointement par l’employeur et les travailleurs. La taille et la structure de l’entreprise doivent être équitablement prises en compte.
 
-Election initiale
+<sup>2</sup> La représentation compte trois membres au moins.
 
-1 Lorsque la demande en est faite par un cinquième des travailleurs, il y a lieu de
+###### Art. 8 Mandat
 
-déterminer, par un vote secret, si la majorité des votants souhaite la formation d’une
-représentation. Dans les entreprises comptant plus de 500 travailleurs, il suffit que le
-vote soit demandé par cent d’entre eux.
-2 L’élection doit être organisée si la majorité des votants s’est prononcée en faveur
-de la formation d’une telle représentation.
-3 L’employeur et les travailleurs organisent en commun la votation et l’élection.
+La représentation des travailleurs défend, envers l’employeur, les intérêts communs des travailleurs. Elle les informe régulièrement sur son activité.
 
-Art. 6
+# Section 3 Droits de participation
 
-Principes régissant les élections
+###### Art. 9 Droit à l’information
 
-Les élections sont générales et libres. Sur demande d’un cinquième des travailleurs
-participant à l’élection, celle-ci doit se dérouler au bulletin secret.
-Art. 7
+<sup>1</sup> La représentation des travailleurs a le droit d’être informée en temps opportun et de manière complète sur toutes les affaires dont la connaissance lui est nécessaire pour s’acquitter convenablement de ses tâches.
 
-Nombre de représentants
+<sup>2</sup> L’employeur est tenu d’informer la représentation des travailleurs au moins une fois par an sur les conséquences de la marche des affaires sur l’emploi et pour le personnel.
 
-1 Le nombre des représentants des travailleurs est déterminé conjointement par l’em-
+###### Art. 10 Droits de participation particuliers
 
-ployeur et les travailleurs. La taille et la structure de l’entreprise doivent être équitablement prises en compte.
-2 La représentation compte trois membres au moins.
+La représentation des travailleurs dispose, sur la base de la législation y relative, de droits de participation dans les domaines suivants:
 
-Art. 8
+- a.[^3] sécurité au travail au sens de l’art. 82 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^4] et protection des travailleurs au sens de l’art. 48 de la loi du 13 mars 1964 sur le travail[^5];
+- b. le transfert de l’entreprise au sens des art. 333 et 333*a* du code des obligations[^6];
+- c. les licenciements collectifs au sens de l’art. 335*d* à 335*g* du code des obligations;
+- d.[^7] l’affiliation à une institution de la prévoyance professionnelle et la résiliation d’un contrat d’affiliation.
 
-Mandat
+# Section 4 Collaboration
 
-La représentation des travailleurs défend, envers l’employeur, les intérêts communs
-des travailleurs. Elle les informe régulièrement sur son activité.
+###### Art. 11 Principe
 
-Section 3
+<sup>1</sup> La collaboration entre l’employeur et la représentation des travailleurs dans le domaine de l’exploitation de l’entreprise repose sur le principe de la bonne foi.
 
-Droits de participation
+<sup>2</sup> L’employeur doit soutenir la représentation des travailleurs dans l’exercice de ses activités. Il met à sa disposition les locaux, les moyens matériels et les services administratifs nécessaires.
 
-Art. 9
+###### Art. 12 Protection des représentants des travailleurs
 
-Droit à l’information
+<sup>1</sup> L’employeur n’a pas le droit d’empêcher les représentants des travailleurs d’exercer leur mandat.
 
-1 La représentation des travailleurs a le droit d’être informée en temps opportun et de
+<sup>2</sup> Il ne doit pas défavoriser les représentants des travailleurs, pendant ou après leur mandat, en raison de l’exercice de cette activité. Cette protection est aussi étendue aux personnes se portant candidates à l’élection dans une représentation des travailleurs.
 
-manière complète sur toutes les affaires dont la connaissance lui est nécessaire pour
-s’acquitter convenablement de ses tâches.
-2 L’employeur est tenu d’informer la représentation des travailleurs au moins une
+###### Art. 13 Exercice du mandat pendant les heures de travail
 
-fois par an sur les conséquences de la marche des affaires sur l’emploi et pour le personnel.
-Art. 10
+Les représentants des travailleurs peuvent exercer leur mandat durant les heures de travail à condition que ce mandat l’exige et que leurs activités professionnelles le permettent.
 
-Droits de participation particuliers
+###### Art. 14 Devoir de discrétion
 
-La représentation des travailleurs dispose, sur la base de la législation y relative, de
-droits de participation dans les domaines suivants:
+<sup>1</sup> Les représentants des travailleurs sont tenus de garder, à l’égard des personnes étrangères à l’entreprise qui n’ont pas qualité pour assurer la défense des intérêts du personnel, le secret sur les affaires qui concernent l’exploitation de l’entreprise et qui sont portées à leur connaissance dans le cadre de leur mandat.
 
-2
+<sup>2</sup>
 
-822.14
+L’employeur et les représentants des travailleurs sont tenus de garder le secret envers toute personne en ce qui concerne:
 
-Participation
+- a. les affaires pour lesquelles l’employeur ou la représentation des travailleurs sur la base d’intérêts légitimes l’exigent expressément;
+- b. les affaires personnelles des travailleurs.
 
-a.3 sécurité au travail au sens de l’article 82 de la loi fédérale du 20 mars 1981
-sur l’assurance-accidents4 et protection des travailleurs au sens de l’article
-48 de la loi du 13 mars 1964 sur le travail5;
-b.
+<sup>3</sup> Les travailleurs qui n’ont pas de représentation dans l’entreprise et qui exercent directement les droits à l’information et le droit d’être consultés au sens de l’art. 4, de même que les personnes étrangères à l’entreprise qui ont le droit d’être informées au sens de l’al. 1, sont aussi liés par le devoir de discrétion.
 
-le transfert de l’entreprise au sens des articles 333 et 333a du code des obligations6;
+<sup>4</sup> Les travailleurs qui ont été informés par la représentation des travailleurs, en application de l’art. 8 de la présente loi, sont aussi tenus de garder le secret.
 
-c.
+<sup>5</sup> Le devoir de discrétion subsiste alors même que la charge a pris fin.
 
-les licenciements collectifs au sens de l’article 335d à 335g du code des obligations;
+# Section 5 Organisation et procédure judiciaire
 
-d.7 l’affiliation à une institution de la prévoyance professionnelle et la résiliation
-d’un contrat d’affiliation.
+###### Art. 15
 
-Section 4
+<sup>1</sup> Les conflits découlant de l’application de la présente loi ou d’une réglementation contractuelle de participation sont soumis aux autorités compétentes pour connaître des litiges relevant des rapports de travail, sous réserve de la compétence accordée aux organes contractuels de conciliation et d’arbitrage.
 
-Collaboration
+<sup>2</sup> Ont qualité pour recourir les employeurs et les travailleurs intéressés et leurs associations. Dans ce dernier cas, seule l’action en constatation est admissible.
 
-Art. 11
+<sup>3</sup> ...[^8]
 
-Principe
+# Section 6 Dispositions finales
 
-1 La collaboration entre l’employeur et la représentation des travailleurs dans le do-
+###### Art. 16
 
-maine de l’exploitation de l’entreprise repose sur le principe de la bonne foi.
-2 L’employeur doit soutenir la représentation des travailleurs dans l’exercice de ses
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-activités. Il met à sa disposition les locaux, les moyens matériels et les services administratifs nécessaires.
-Art. 12
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Protection des représentants des travailleurs
+Date de l’entrée en vigueur: 1<sup>er</sup> mai 1994[^9]
 
-1 L’employeur
-
-n’a pas le droit d’empêcher les représentants des travailleurs
-d’exercer leur mandat.
-
-2 Il ne doit pas défavoriser les représentants des travailleurs, pendant ou après leur
-
-mandat, en raison de l’exercice de cette activité. Cette protection est aussi étendue
-aux personnes se portant candidates à l’élection dans une représentation des travailleurs.
-Art. 13
-
-Exercice du mandat pendant les heures de travail
-
-Les représentants des travailleurs peuvent exercer leur mandat durant les heures de
-travail à condition que ce mandat l’exige et que leurs activités professionnelles le
-permettent.
-
-3
-4
-5
-6
-7
-
-Nouvelle teneur selon l’art. 64 de la loi du 13 mars 1964 sur le travail, dans la teneur du
-20 mars 1998, en vigueur depuis le 1er août 2000 (RS 822.11).
-RS 832.20
-RS 822.11
-RS 220
-Introduite par le ch. 5 de l'annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur
-depuis le 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
-
-3
-
-822.14
-
-Protection des travailleurs
-
-Art. 14
-
-Devoir de discrétion
-
-1 Les représentants des travailleurs sont tenus de garder, à l’égard des personnes
-
-étrangères à l’entreprise qui n’ont pas qualité pour assurer la défense des intérêts du
-personnel, le secret sur les affaires qui concernent l’exploitation de l’entreprise et
-qui sont portées à leur connaissance dans le cadre de leur mandat.
-2 L’employeur et les représentants des travailleurs sont tenus de garder le secret en-
-
-vers toute personne en ce qui concerne:
-a.
-
-les affaires pour lesquelles l’employeur ou la représentation des travailleurs
-sur la base d’intérêts légitimes l’exigent expressément;
-
-b.
-
-les affaires personnelles des travailleurs.
-
-3 Les travailleurs qui n’ont pas de représentation dans l’entreprise et qui exercent di-
-
-rectement les droits à l’information et le droit d’être consultés au sens de l’article 4,
-de même que les personnes étrangères à l’entreprise qui ont le droit d’être informées
-au sens du 1er alinéa, sont aussi liés par le devoir de discrétion.
-4 Les travailleurs qui ont été informés par la représentation des travailleurs, en ap-
-
-plication de l’article 8 de la présente loi, sont aussi tenus de garder le secret.
-5 Le devoir de discrétion subsiste alors même que la charge a pris fin.
-
-Section 5
-
-Organisation et procédure judiciaire
-
-Art. 15
-1 Les conflits découlant de l’application de la présente loi ou d’une réglementation
-
-contractuelle de participation sont soumis aux autorités compétentes pour connaître
-des litiges relevant des rapports de travail, sous réserve de la compétence accordée
-aux organes contractuels de conciliation et d’arbitrage.
-2 Ont qualité pour recourir les employeurs et les travailleurs intéressés et leurs as-
-
-sociations. Dans ce dernier cas, seule l’action en constatation est admissible.
-3 La procédure est simple, rapide et gratuite. Les faits sont établis d’office.
-
-Section 6
-
-Dispositions finales
-
-Art. 16
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er mai 19948
-
-8
-
-4
-
-RO 1994 1041
+[^1]: [RS 1 3]
+[^2]: FF 1993 I 757
+[^3]: Nouvelle teneur selon l’art. 64 de la L du 13 mars 1964 sur le travail, dans la teneur du 20 mars 1998, en vigueur depuis le 1er août 2000 (RO 2000 1569; FF 1998 1128).
+[^4]: RS 832.20
+[^5]: RS 822.11
+[^6]: RS 220
+[^7]: Introduite par le ch. 5 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er avril 2004 (RO 2004 1677; FF 2000 2495).
+[^8]: Abrogé par le ch. II 27 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^9]: ACF du 8 avril 1994
