@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordonnance du DFF du 6 décembre 2001 concernant l'ordonnance sur le personnel de la Confédération (O-OPers)"
 short: "O-OPers"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.220.111.31
 
 (O-OPers)
-du 6 décembre 2001 (Etat le 1er janvier 2010)
+du 6 décembre 2001 (Etat le 1er janvier 2011)
 
 Le Département fédéral des finances,
 vu l’art. 116, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel
@@ -152,7 +152,7 @@ Art. 73
 
 Chapitre 3
 
-Retraite anticipé4
+Retraite anticipée4
 
 Art. 85
 
@@ -554,7 +554,7 @@ rale, le gain déterminant est fixé après entente avec l’OFPER.
 3 Les prestations en cas d’accident professionnel ou en cas d’atteinte à la santé due à
 
 une maladie professionnelle assimilable à un accident professionnel ne sont versées
-que pour la durée pendant laquelle l’employé concerné, son conjoint − ou son partenaire − et les enfants de ceux-ci peuvent faire valoir des droits aux prestations de la
+que pour la durée pendant laquelle l’employé concerné, son conjoint  ou son partenaire  et les enfants de ceux-ci peuvent faire valoir des droits aux prestations de la
 Caisse fédérale de pensions.
 4 En cas de décès de l’employé par suite d’un accident de travail, les survivants
 
@@ -690,7 +690,7 @@ Horaire par groupe
 
 1 Lorsque le travail est organisé par groupes d’au moins deux employés, la respon-
 
-sabilité − liée ou non à certaines charges − de l’aménagement de l’horaire de travail
+sabilité  liée ou non à certaines charges  de l’aménagement de l’horaire de travail
 peut être déléguée au groupe.
 
 2 Les dispositions régissant l’horaire à l’année s’appliquent par analogie.
@@ -1184,7 +1184,71 @@ c.
 
 des frais engendrés par la représentation de la Confédération.
 
+Art. 51a36
+
+Soutien des départements à l’accueil extrafamilial d’enfants
+(art. 75a, al. 1, let. a, OPers)
+
+1 L’employeur participe aux coûts de l’accueil extrafamilial d’enfants.
+2 Les départements peuvent:
+
+a.
+
+exploiter leurs propres structures d’accueil pour les enfants de leurs
+employés;
+
+b.
+
+financer des places de crèche dans des structures externes et les réserver aux
+enfants de leurs employés.
+
+Art. 51b37
+
+Remboursement du coût de l’accueil extrafamilial d’enfants
+(art. 75a, al. 2, OPers)
+
+1 La
+
+part remboursée des coûts de l’accueil extrafamilial d’enfants est calculée
+conformément à l’annexe 2.
+
+2 L’accueil extrafamilial d’un enfant de moins de 18 mois donne droit à un rembour-
+
+sement mensuel maximal de 3600 francs, celui d’un enfant plus âgé à un remboursement mensuel maximal de 2400 francs.
+3 Sont déduits du remboursement:
+
+a.
+
+les rabais accordés par la structure d’accueil, les parents de jour ou les particuliers accueillant l’enfant;
+
+b.
+
+les remboursements consentis par d’autres employeurs; et
+
+c.
+
+les économies fiscales forfaitaires de l’impôt fédéral direct calculées par
+l’administration fiscale suite à la déduction pour l’accueil des enfants.
+
+4 Lorsque les deux parents exercent une activité lucrative et vivent dans le même
+
+ménage, le remboursement proportionnel correspond à la somme des pourcentages
+d’occupation moins 100 %.
+
+36
+37
+
+Introduit par le ch. I de l'O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5967).
+Introduit par le ch. I de l'O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5967).
+
+17
+
+172.220.111.31
 Art. 52
+
+Personnel fédéral
 
 Prime de fidélité
 (art. 73 OPers)
@@ -1205,7 +1269,7 @@ prime est échue.
 prime de fidélité correspond à la moyenne des taux d’occupation des cinq années
 précédentes. Le calcul du montant versé en espèces est basé sur un salaire annuel
 pour un taux d’activité de 100 % à la date à laquelle la prime est échue.
-Art. 5336
+Art. 5338
 
 Abonnement général et abonnement demi-tarif des CFF
 (art. 76 OPers)
@@ -1245,17 +1309,7 @@ d.
 solution est meilleur marché pour la Confédération.
 4 L’abonnement doit être utilisé pour les voyages de service.
 
-36
-
-Nouvelle teneur selon le ch. I de l'O du DFF du 11 déc. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6575).
-
-17
-
-172.220.111.31
 Art. 54
-
-Personnel fédéral
 
 Montant des indemnités
 (art. 79 OPers)
@@ -1266,12 +1320,21 @@ notamment en fonction de l’âge et de la situation professionnelle et personne
 l’employé.
 2 Est déterminant pour le calcul de l’indemnité le dernier salaire annuel (sans l’indemnité pour charges d’assistance).
 
+38
+
+18
+
+Nouvelle teneur selon le ch. I de l'O du DFF du 11 déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6575).
+
+Personnel de la Confédération – O du DFF
+
 Section 7
-
-Management d’idées
-
 Art. 55
 
+172.220.111.31
+
+Management d’idées
 Buts
 (art. 74 OPers)
 
@@ -1303,14 +1366,7 @@ importants, il est possible de doubler, au maximum, le montant prévu à l’al.
 6 Les primes et les mesures sont inscrites à l’article de compte «rétribution du per-
 
 sonnel» et portées à la charge de l’unité d’organisation à qui profite l’idée.
-
-18
-
-Personnel de la Confédération – O du DFF
-
-Art. 5737
-
-172.220.111.31
+Art. 5739
 
 Compétences
 (art. 74 OPers)
@@ -1328,13 +1384,24 @@ Prise en compte des revenus de l’activité lucrative
 1 Si les prestations de la Caisse fédérale de pension visées à l’art. 80, al. 1, OPers,
 
 ajoutées aux revenus qu’une personne tire de son activité lucrative après avoir quitté
+39
+
+Nouvelle teneur selon le ch. I de l'O du DFF du 11 déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6575).
+
+19
+
+172.220.111.31
+
+Personnel fédéral
+
 l’administration fédérale, mais avant sa 65e année dépassent le salaire, les indemnités de résidence et les suppléments assurés d’un employé comparable, les prestations
 de la Caisse fédérale de pensions (CFP) sont réduites.
 2 Les revenus de l’activité lucrative visés à l’al. 1 sont réduits du montant des déduc-
 
 tions admises par l’ordonnance du DFF du 10 février 1993 sur la déduction des frais
 professionnels des personnes exerçant une activité lucrative dépendante en matière
-d’impôt fédéral direct38. Un forfait est possible, notamment en cas d’activité professionnelle indépendante.
+d’impôt fédéral direct40. Un forfait est possible, notamment en cas d’activité professionnelle indépendante.
 3 Il est possible de ne pas opérer cette réduction, en tout ou en partie, s’il s’agit d’un
 
 cas de rigueur sociale ou que cet abandon s’avère inéquitable pour d’autres raisons.
@@ -1360,20 +1427,6 @@ le calcul du montant à remettre est calculé une fois par an.
 2 Il correspond aux prestations financières, uniques ou périodiques, obtenues pour
 
 l’activité exercée au profit de tiers, moins une déduction forfaitaire de 40 % pour les
-
-37
-38
-
-Nouvelle teneur selon le ch. I de l'O du DFF du 11 déc. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6575).
-RS 642.118.1
-
-19
-
-172.220.111.31
-
-Personnel fédéral
-
 impôts, les gains et les cotisations sociales ainsi que la prévoyance professionnelle.
 Les frais remboursés ne sont pas pris en compte.
 3 Le montant à remettre est déduit du salaire mensuel de l’employé, après entente
@@ -1388,9 +1441,23 @@ Comportement en cas de maladie ou d’accident
 d’accident.
 2 Lorsque son absence dure plus de cinq jours ouvrés, il fournit un certificat médical
 
-à l’autorité compétente.39 Celle-ci peut raccourcir ce délai en cas d’absences répétées pour cause de maladie.
+à l’autorité compétente.41 Celle-ci peut raccourcir ce délai en cas d’absences répétées pour cause de maladie.
+
+40
+41
+
+20
+
+RS 642.118.1
+Nouvelle teneur selon le ch. I de l'O du DFF du 22 sept. 2009, en vigueur depuis le
+1er oct. 2009 (RO 2009 4771).
+
+Personnel de la Confédération – O du DFF
+
+172.220.111.31
+
 2bis Lors de pandémies représentant une menace pour la santé publique, le délai visé
-à l’al. 2 est étendu à 10 jours ouvrés. Le DFF fixe le début et la fin de la mesure.40
+à l’al. 2 est étendu à 10 jours ouvrés. Le DFF fixe le début et la fin de la mesure.42
 3 Au cas où le retour d’un voyage à l’étranger est rendu impossible par une maladie
 
 ou par un accident, un médecin doit attester la durée de l’incapacité de voyager.
@@ -1409,35 +1476,21 @@ exerce éventuellement au profit de tiers.
 2 Si l’employé a résilié ses rapports de travail et qu’il perçoit des prestations en vertu
 
 des art. 63 et 79, al. 5, OPers, il communique à l’unité d’organisation dans laquelle il
-était engagé le montant, conforme à la vérité, d’autres rentes ou revenus.41
+était engagé le montant, conforme à la vérité, d’autres rentes ou revenus.43
 3 Les employés doivent être rendus attentifs à leur devoir visé aux al. 1 et 2.
-
-39
-40
-41
-
-20
-
-Nouvelle teneur selon le ch. I de l'O du DFF du 22 sept. 2009, en vigueur depuis le
-1er oct. 2009 (RO 2009 4771).
-Introduit par le ch. I de l'O du DFF du 22 sept. 2009, en vigueur depuis le 1er oct. 2009
-(RO 2009 4771).
-Nouvelle teneur selon le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral
-à la suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
-1er juillet 2008 (RO 2008 2739).
-
-Personnel de la Confédération – O du DFF
 
 Chapitre 6
 Art. 63
-
-172.220.111.31
 
 Participation et partenariat social
 Comité de suivi des partenaires sociaux
 (art. 108, al. 2, OPers)
 
 Le comité de suivi des partenaires sociaux assure l’accompagnement de la rémunération et des questions relatives aux horaires de travail et aux congés, particulièrement en ce qui concerne:
+
+42
+43
+
 a.
 
 l’évaluation de la fonction;
@@ -1461,6 +1514,18 @@ e.
 l’utilisation par le supérieur d’une plus large marge d’appréciation en
 matière d’octroi de congés.
 
+Introduit par le ch. I de l'O du DFF du 22 sept. 2009, en vigueur depuis le 1er oct. 2009
+(RO 2009 4771).
+Nouvelle teneur selon le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral
+à la suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
+1er juillet 2008 (RO 2008 2739).
+
+21
+
+172.220.111.31
+
+Personnel fédéral
+
 Chapitre 7
 
 Dispositions finales
@@ -1470,88 +1535,59 @@ Art. 64
 Abrogation du droit en vigueur
 
 Sont abrogés:
-
-42
-43
-44
-45
-46
-47
-
 1.
 
 l’ordonnance du DFF du 5 décembre 1986 réglant la mise en compte de la
-durée des déplacements42;
+durée des déplacements44;
 
 2.
 
 l’ordonnance du DFF du 18 décembre 1987 régissant les jours de repos du
-personnel de l’administration générale de la Confédération43;
+personnel de l’administration générale de la Confédération45;
 
 3.
 
 l’ordonnance du DFF du 30 juin 1987 concernant le revenu déterminant tiré
-d’activités accessoires et l’obligation de verser ledit revenu44;
+d’activités accessoires et l’obligation de verser ledit revenu46;
 
 4.
 
-l’ordonnance du DFF du 21 décembre 1972 concernant l’indemnité de résidence prévue par la loi sur le statut des fonctionnaires45;
+l’ordonnance du DFF du 21 décembre 1972 concernant l’indemnité de résidence prévue par la loi sur le statut des fonctionnaires47;
 
 5.
 
 l’ordonnance du DFF du 5 mai 1989 concernant la Commission d’experts
 chargée d’estimer les exigences attachées aux fonctions dans
-l’administration générale de la Confédération46;
+l’administration générale de la Confédération48;
 
 6.
 
 l’ordonnance du DFF du 1er septembre 1989 concernant la Commission
-d’experts chargée d’estimer les exigences attachées aux fonctions supérieures47;
-
-[RO 1987 25, 1995 5128]
-[RO 1988 387, 1995 5129]
-[RO 1987 988, 1995 5130]
-[RO 1973 261, 1978 2, 1984 259, 1989 1384, 1990 882, 1991 1409, 1994 9, 1995 5131]
-[RO 1990 927]
-[RO 1989 2344]
-
-21
-
-172.220.111.31
-
-Personnel fédéral
+d’experts chargée d’estimer les exigences attachées aux fonctions supérieures49;
 
 7.
 
 l’ordonnance du DFF du 18 décembre 1987 réglant l’octroi de l’indemnité
-pour service du dimanche pendant les jours fériés48;
+pour service du dimanche pendant les jours fériés50;
 
 8.
 
-l’ordonnance du DFF du 4 novembre 1991 concernant le service de permanence dans l’administration générale de la Confédération49;
+l’ordonnance du DFF du 4 novembre 1991 concernant le service de permanence dans l’administration générale de la Confédération51;
 
 9.
 
 l’ordonnance du DFF du 30 juin 1987 concernant la gratification pour
-ancienneté de service50;
+ancienneté de service52;
 
-10. l’ordonnance du DFF du 18 décembre 1987 régissant les vacances du personnel de l’administration générale de la Confédération51;
-11. le règlement du DFF du 3 février 1997 de l’instance de recours paritaire prévue dans le StF52;
+10. l’ordonnance du DFF du 18 décembre 1987 régissant les vacances du personnel de l’administration générale de la Confédération53;
+11. le règlement du DFF du 3 février 1997 de l’instance de recours paritaire prévue dans le StF54;
 12. l’ordonnance du DFF du 13 septembre 1993 sur l’engagement temporaire
-d’anciens apprentis inscrits comme chômeurs53;
-13. l’ordonnance du DFF du 17 février 1960 concernant le Service médical de
-l’administration générale de la Confédération54;
-14. l’ordonnance du DFF du 14 novembre 1989 concernant le travail à l’écran
-de visualisation55;
-15. l’ordonnance du DFF du 5 juin 1991 sur l’augmentation du salaire réel du
-personnel de la Confédération en 199156;
-16. l’ordonnance du DFF du 20 décembre 1995 réglementant l’horaire à la carte
-dans l’administration générale de la Confédération (OHC)57;
-17. l’ordonnance du DFF du 18 avril 1991 régissant l’indemnité pour frais de
-déplacement58;
-18. l’ordonnance du DFF du 26 août 1968 concernant le gain pris en considération pour calculer les prestations d’assistance de la Confédération en cas
-d’accident de service59.
+d’anciens apprentis inscrits comme chômeurs55;
 
+44
+45
+46
+47
 48
 49
 50
@@ -1560,31 +1596,39 @@ d’accident de service59.
 53
 54
 55
-56
-57
-58
-59
 
 22
 
+[RO 1987 25, 1995 5128]
+[RO 1988 387, 1995 5129]
+[RO 1987 988, 1995 5130]
+[RO 1973 261, 1978 2, 1984 259, 1989 1384, 1990 882, 1991 1409, 1994 9, 1995 5131]
+[RO 1990 927]
+[RO 1989 2344]
 [RO 1988 399, 1995 5137]
 [RO 1992 7]
 [RO 1987 996, 1995 5138]
 [RO 1988 401, 1995 5140, 1997 980]
 [RO 1997 768, 2001 123]
 [RO 1993 2937]
-[RO 1960 289, 1984 190, 1989 2178]
-[RO 1989 2444]
-[RO 1991 1378]
-[RO 1996 643]
-[RO 1991 1091, 1995 5136]
-[RO 1968 1127]
 
 Personnel de la Confédération – O du DFF
 
-Art. 65
-
 172.220.111.31
+
+13. l’ordonnance du DFF du 17 février 1960 concernant le Service médical de
+l’administration générale de la Confédération56;
+14. l’ordonnance du DFF du 14 novembre 1989 concernant le travail à l’écran
+de visualisation57;
+15. l’ordonnance du DFF du 5 juin 1991 sur l’augmentation du salaire réel du
+personnel de la Confédération en 199158;
+16. l’ordonnance du DFF du 20 décembre 1995 réglementant l’horaire à la carte
+dans l’administration générale de la Confédération (OHC)59;
+17. l’ordonnance du DFF du 18 avril 1991 régissant l’indemnité pour frais de
+déplacement60;
+18. l’ordonnance du DFF du 26 août 1968 concernant le gain pris en considération pour calculer les prestations d’assistance de la Confédération en cas
+d’accident de service61.
+Art. 65
 
 Disposition transitoire pour l’évaluation des fonctions
 (art. 20 OPers)
@@ -1592,7 +1636,7 @@ Disposition transitoire pour l’évaluation des fonctions
 L’évaluation des fonctions selon l’art. 52, al. 4, OPers est régie par analogie conformément aux chiffres 2001 à 5024 des prescriptions du DFF du 1er janvier 1989
 concernant les promotions, sauf dispositions contraires de l’OPers et de la présente
 ordonnance.
-Art. 6660
+Art. 6662
 Art. 67
 
 Disposition transitoire pour le versement proportionnel
@@ -1609,14 +1653,20 @@ al. 1.
 soixantième de la prime de fidélité sera versé par mois entier suivant la
 15e année de service accomplie.
 
-Art. 68
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2002.
-
+56
+57
+58
+59
 60
+61
+62
 
+[RO 1960 289, 1984 190, 1989 2178]
+[RO 1989 2444]
+[RO 1991 1378]
+[RO 1996 643]
+[RO 1991 1091, 1995 5136]
+[RO 1968 1127]
 Abrogé par le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral
 à la suite du changement de régime de prévoyance de PUBLICA, avec effet au
 1er juillet 2008 (RO 2008 2739).
@@ -1624,9 +1674,19 @@ Abrogé par le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédé
 23
 
 172.220.111.31
+Art. 68
 
 Personnel fédéral
 
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2002.
+
+24
+
+Personnel de la Confédération – O du DFF
+
+172.220.111.31
 Annexe 1
 (art. 11)
 
@@ -1677,8 +1737,6 @@ l’exploitation.
 étrangère
 1.
 
-24
-
 Les employés de nationalité suisse dont le lieu de travail est situé dans la
 zone limitrophe étrangère reçoivent une allocation de séjour à l’étranger.
 Celle-ci se compose:
@@ -1688,12 +1746,12 @@ trouve dans la partie 3.
 b. d’un supplément pour les frais particuliers liés au séjour à l’étranger
 dans toutes les communes de la zone limitrophe étrangère. Le montant
 du supplément est mentionné dans la partie 3.
+25
 
 172.220.111.31
-
-Personnel de la Confédération – O du DFF
-
 c.
+
+Personnel fédéral
 
 d’un supplément par enfant du début à la fin de la scolarité obligatoire.
 Le montant du supplément est mentionné dans la partie 3.
@@ -1912,11 +1970,13 @@ Andermatt
 0
 5
 
+26
+
 *
 
-25
-
 172.220.111.31
+
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -1963,8 +2023,6 @@ No
 6191
 6051
 
-26
-
 Lieu de travail
 
 Andwil (SG)
@@ -2009,8 +2067,6 @@ Aumont
 Ausserberg
 *
 Ausserbinn
-
-Personnel fédéral
 
 Zone
 1989
@@ -2196,9 +2252,11 @@ Bargen (SH)
 Bäriswil
 3
 
+27
+
 172.220.111.31
 
-Personnel de la Confédération – O du DFF
+Personnel fédéral
 
 Commune
 No
@@ -2468,17 +2526,17 @@ Birr
 0
 0
 
-*
+28
 
 *
 
 *
 
-27
+*
 
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -2659,8 +2717,6 @@ Bottenwil
 4193
 2292
 
-28
-
 *
 *
 
@@ -2764,9 +2820,9 @@ Zone
 0
 0
 
-172.220.111.31
+29
 
-Personnel de la Confédération – O du DFF
+172.220.111.31
 
 Commune
 No
@@ -2813,6 +2869,8 @@ No
 5854
 2614
 
+30
+
 Lieu de travail
 
 Brunnadern
@@ -2856,6 +2914,8 @@ Büron
 Bursins
 Burtigny
 Büsserach
+
+Personnel fédéral
 
 Zone
 1989
@@ -3043,9 +3103,9 @@ Cavigliano
 0
 2
 
-29
-
 172.220.111.31
+
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -3092,11 +3152,7 @@ No
 5872
 6234
 
-30
-
 Lieu de travail
-
-Personnel fédéral
 
 Zone
 1989
@@ -3320,9 +3376,9 @@ A
 Zone
 1989
 
-172.220.111.31
+31
 
-Personnel de la Confédération – O du DFF
+172.220.111.31
 
 Commune
 No
@@ -3369,7 +3425,11 @@ No
 2257
 6452
 
+32
+
 Lieu de travail
+
+Personnel fédéral
 
 Zone
 1989
@@ -3592,9 +3652,9 @@ Diemtigen
 
 *
 
-31
-
 172.220.111.31
+
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -3639,8 +3699,6 @@ No
 1126
 1054
 
-32
-
 Lieu de travail
 
 Diepflingen
@@ -3683,8 +3741,6 @@ Dürrenäsch
 Dürrenroth
 Ebersecken
 Ebikon
-
-Personnel fédéral
 
 Zone
 1989
@@ -3864,9 +3920,11 @@ Ennetmoos
 0
 6
 
+33
+
 172.220.111.31
 
-Personnel de la Confédération – O du DFF
+Personnel fédéral
 
 Commune
 No
@@ -3995,6 +4053,8 @@ Evionnaz
 0
 Evolène
 2
+
+34
 
 *
 
@@ -4137,9 +4197,9 @@ Fisibach
 0
 0
 
-33
-
 172.220.111.31
+
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -4184,8 +4244,6 @@ No
 6133
 3862
 5312
-
-34
 
 Lieu de travail
 
@@ -4234,8 +4292,6 @@ Fully
 Furna
 *
 Fusio
-
-Personnel fédéral
 
 Zone
 1989
@@ -4419,9 +4475,11 @@ A
 Zone
 1989
 
+35
+
 172.220.111.31
 
-Personnel de la Confédération – O du DFF
+Personnel fédéral
 
 Commune
 No
@@ -4689,7 +4747,7 @@ bei Aadorf
 1
 3
 
-*
+36
 
 *
 
@@ -4701,11 +4759,11 @@ bei Aadorf
 
 *
 
-35
+*
 
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -4911,8 +4969,6 @@ Holderbank (AG)
 977
 407
 
-36
-
 Habkern
 Hagenbuch
 Hägendorf
@@ -4981,9 +5037,11 @@ A
 
 *
 
+37
+
 172.220.111.31
 
-Personnel de la Confédération – O du DFF
+Personnel fédéral
 
 Commune
 No
@@ -5248,6 +5306,8 @@ Kerns
 581
 5111
 
+38
+
 *
 
 A
@@ -5261,11 +5321,9 @@ Lieu de travail
 Zone
 1989
 
-37
-
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -5537,8 +5595,6 @@ Lauperswil
 0
 1
 
-38
-
 A
 B
 C
@@ -5548,9 +5604,9 @@ F
 G
 H
 
-172.220.111.31
+39
 
-Personnel de la Confédération – O du DFF
+172.220.111.31
 
 Commune
 No
@@ -5596,6 +5652,8 @@ No
 542
 176
 
+40
+
 Lieu de travail
 
 Lausanne
@@ -5640,6 +5698,8 @@ Lignières
 Ligornetto
 Limpach
 Lindau
+
+Personnel fédéral
 
 Zone
 1989
@@ -5823,11 +5883,9 @@ Zone
 0
 0
 
-39
-
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -6008,8 +6066,6 @@ Maschwanden
 2936
 6715
 
-40
-
 *
 
 *
@@ -6108,9 +6164,9 @@ Zone
 0
 0
 
-172.220.111.31
+41
 
-Personnel de la Confédération – O du DFF
+172.220.111.31
 
 Commune
 No
@@ -6157,7 +6213,11 @@ No
 6751
 4106
 
+42
+
 Lieu de travail
+
+Personnel fédéral
 
 Zone
 1989
@@ -6387,11 +6447,9 @@ A
 
 8
 
-41
-
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -6655,8 +6713,6 @@ Novaggio
 6458
 1092
 
-42
-
 A
 
 *
@@ -6672,9 +6728,11 @@ A
 Zone
 1989
 
+43
+
 172.220.111.31
 
-Personnel de la Confédération – O du DFF
+Personnel fédéral
 
 Commune
 No
@@ -6854,6 +6912,8 @@ Oltingen
 4073
 4256
 
+44
+
 *
 
 *
@@ -6952,11 +7012,9 @@ C
 Zone
 1989
 
-43
-
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -7060,8 +7118,6 @@ C
 5320
 
 *
-
-44
 
 A
 
@@ -7241,14 +7297,16 @@ Zone
 2
 1
 
-172.220.111.31
+45
 
-Personnel de la Confédération – O du DFF
+172.220.111.31
 
 Commune
 No
 
 Lieu de travail
+
+Personnel fédéral
 
 Zone
 1989
@@ -7382,6 +7440,8 @@ Randogne
 2
 1
 
+46
+
 310
 3336
 6199
@@ -7513,9 +7573,9 @@ Zone
 0
 2
 
-45
-
 172.220.111.31
+
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -7561,8 +7621,6 @@ No
 5592
 5645
 4436
-
-46
 
 Lieu de travail
 
@@ -7611,8 +7669,6 @@ Romainmôtier-Envy
 Romanel-sur-Lausanne
 Romanel-sur-Morges
 Romanshorn
-
-Personnel fédéral
 
 Zone
 1989
@@ -7798,9 +7854,11 @@ Rümlingen
 8
 1
 
+47
+
 172.220.111.31
 
-Personnel de la Confédération – O du DFF
+Personnel fédéral
 
 Commune
 No
@@ -7979,6 +8037,8 @@ Salins
 226
 3104
 
+48
+
 Lieu de travail
 
 Salmsach
@@ -8071,11 +8131,9 @@ Zone
 0
 0
 
-47
-
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -8256,8 +8314,6 @@ Seegräben
 4177
 2099
 
-48
-
 *
 
 *
@@ -8354,9 +8410,9 @@ Zone
 0
 0
 
-172.220.111.31
+49
 
-Personnel de la Confédération – O du DFF
+172.220.111.31
 
 Commune
 No
@@ -8402,6 +8458,8 @@ No
 5535
 5727
 5727
+
+50
 
 Lieu de travail
 
@@ -8454,6 +8512,8 @@ A St-Cergue/La Cure
 
 *
 *
+
+Personnel fédéral
 
 Zone
 1989
@@ -8636,11 +8696,9 @@ Stein am Rhein
 Steinach
 2
 
-49
-
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -8910,8 +8968,6 @@ Tremona
 4320
 5130
 
-50
-
 *
 
 *
@@ -8929,10 +8985,10 @@ Tremona
 *
 
 *
+
+51
 
 172.220.111.31
-
-Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -9192,7 +9248,11 @@ Valcolla
 3986
 3986
 
+52
+
 Lieu de travail
+
+Personnel fédéral
 
 0
 4
@@ -9214,9 +9274,9 @@ Lieu de travail
 *
 *
 
-51
-
 172.220.111.31
+
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -9263,11 +9323,7 @@ No
 5234
 3604
 
-52
-
 Lieu de travail
-
-Personnel fédéral
 
 Zone
 1989
@@ -9485,9 +9541,11 @@ Vullierens
 Zone
 1989
 
+53
+
 172.220.111.31
 
-Personnel de la Confédération – O du DFF
+Personnel fédéral
 
 Commune
 No
@@ -9757,6 +9815,8 @@ Wisen (SO)
 4
 0
 
+54
+
 *
 
 A
@@ -9764,11 +9824,9 @@ B
 C
 D
 
-53
-
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -9912,8 +9970,6 @@ Zeihen
 652
 6011
 
-54
-
 A
 
 Lieu de travail
@@ -9987,9 +10043,11 @@ Zwischbergen
 1
 5
 
+55
+
 172.220.111.31
 
-Personnel de la Confédération – O du DFF
+Personnel fédéral
 
 Partie 2
 Exploitations ou parties d’exploitations transférées qui donnent droit
@@ -10085,11 +10143,11 @@ Zone
 
 3
 
-55
+56
 
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 7203 St-Louis
 
@@ -10113,4 +10171,50 @@ Supplément en vertu du ch. 4, al. 1, let. c
 Le supplément s’élève à 1099 francs par année pour les enfants jusqu’à 12 ans. Pour
 les enfants de plus de 12 ans, ce montant s’élève à 1275 francs (état 2001)
 
-56
+57
+
+172.220.111.31
+
+Personnel fédéral
+
+Annexe 263
+(art. 51b, al. 1)
+
+Tarif applicable au calcul du remboursement des coûts
+de l’accueil extrafamilial d’enfants
+Revenu brut mensuel du ménage
+(en francs)
+
+Remboursement des coûts
+en %
+
+10 000 à 20 000
+9 400 à 9 999
+8 800 à 9 399
+8 200 à 8 799
+7 600 à 8 199
+7 000 à 7 599
+6 400 à 6 999
+5 800 à 6 399
+5 200 à 5 799
+4 600 à 5 199
+moins de 4 600
+
+50
+55
+60
+65
+70
+75
+80
+85
+90
+95
+100
+
+63
+
+58
+
+Introduite par le ch. II de l'O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5967).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV)"
 short: "VBPV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Bundespersonalverordnung
 172.220.111.31
 
 (VBPV)
-vom 6. Dezember 2001 (Stand am 1. Januar 2010)
+vom 6. Dezember 2001 (Stand am 1. Januar 2011)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 116 Absatz 1 der Bundespersonalverordnung
@@ -1115,6 +1115,67 @@ c.
 
 für die Wahrnehmung der Vertretung des Bundes.
 
+Art. 51a36
+
+Unterstützung der familienergänzenden Kinderbetreuung
+durch die Departemente
+(Art. 75a Abs. 1 Bst. a BPV)
+
+1 Der Arbeitgeber beteiligt sich an den Kosten der familienergänzenden Kinder-
+
+betreuung.
+
+36
+
+16
+
+Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5967).
+
+Verordnung des EFD zur Bundespersonalverordnung
+
+172.220.111.31
+
+2 Die Departemente können:
+
+a.
+
+eigene Kinderbetreuungsstätten für ihre Angestellten betreiben;
+
+b.
+
+in externen Kinderbetreuungsstätten Krippenplätze finanzieren und für Kinder ihrer Angestellten reservieren.
+
+Art. 51b37
+
+Vergütung von Kosten der familienergänzenden Kinderbetreuung
+(Art. 75a Abs. 2 BPV)
+
+1 Die Höhe der Vergütung von Kosten für die familienergänzende Kinderbetreuung
+
+bemisst sich nach Anhang 2.
+2 Für die familienergänzende Betreuung eines Kindes unter 18 Monaten werden
+monatlich höchstens 3600 Franken, für diejenige eines älteren Kindes monatlich
+höchstens 2400 Franken vergütet.
+3 Die Vergütung vermindert sich um:
+
+a.
+
+Rabatte der Kinderbetreuungsstätte, der Tageseltern oder der betreuenden
+Privatpersonen;
+
+b.
+
+Vergütungen anderer Arbeitgeber; und
+
+c.
+
+die von der Steuerverwaltung pauschal berechneten steuerlichen Einsparungen infolge der Abzüge für die Kinderbetreuung bei der direkten Bundessteuer.
+
+4 Sind beide Elternteile erwerbstätig und leben beide im gleichen Haushalt, so ent-
+
+spricht die anteilsmässige Vergütung der Summe der Beschäftigungsgrade abzüglich
+100 Prozentpunkte.
 Art. 52
 
 Treueprämie
@@ -1125,18 +1186,22 @@ Treueprämie
 3 Der Barbetrag richtet sich nach dem Jahreslohn, der am Tag der Fälligkeit von der
 
 angestellten Person unter Einschluss der versicherten Zulagen bezogen wird.
-
-16
-
-Verordnung des EFD zur Bundespersonalverordnung
-
-172.220.111.31
-
 4 Bei unregelmässiger Arbeit oder unterschiedlichem Beschäftigungsgrad wird die
 
 Treueprämie entsprechend dem durchschnittlichen Beschäftigungsgrad der letzten
 fünf Jahre ausgerichtet. Basis für die Berechnung des Barbetrages ist der im Zeitpunkt der Fälligkeit auf 100 Prozent aufgerechnete Jahreslohn.
-Art. 5336
+
+37
+
+Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5967).
+
+17
+
+172.220.111.31
+Art. 5338
+
+Bundespersonal
 
 Generalabonnement und Halbtaxabonnement der SBB
 (Art. 76 BPV)
@@ -1199,20 +1264,21 @@ Ziele
 Das Ideenmanagement hat zum Ziel, das Kreativitäts- und Innovationspotenzial der
 Angestellten und der Organisationseinheiten zu fördern und auszuschöpfen, das
 eigenverantwortliche und leistungsbereite Denken und Handeln zu begünstigen und
-damit zu einem zielorientierten und effizienten Wirken beizusteuern. Die Angestell36
+damit zu einem zielorientierten und effizienten Wirken beizusteuern. Die Angestellten und Teams sollen sich aktiv an den Veränderungs- und Verbesserungsprozessen
+beteiligen. Die Vorgesetzten sind in den Innovationsprozess zu integrieren.
+
+38
+
+18
 
 Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6575).
 
-17
+Verordnung des EFD zur Bundespersonalverordnung
+
+Art. 56
 
 172.220.111.31
-
-Bundespersonal
-
-ten und Teams sollen sich aktiv an den Veränderungs- und Verbesserungsprozessen
-beteiligen. Die Vorgesetzten sind in den Innovationsprozess zu integrieren.
-Art. 56
 
 Wert einer Idee
 (Art. 74 BPV)
@@ -1237,7 +1303,7 @@ Höchstbetrag nach Absatz 4 maximal verdoppelt werden.
 6 Die Prämien und Leistungen werden aus der Rubrik «Personalbezüge» bezahlt und
 
 gehen zu Lasten der Organisationseinheit, welcher die Idee zugute kommt.
-Art. 5737
+Art. 5739
 
 Zuständigkeiten
 (Art. 74 BPV)
@@ -1257,28 +1323,26 @@ satz 1 BPV zusammen mit dem Erwerbseinkommen, das eine Person nach dem Ausscheid
 den Lohn, den Ortszuschlag und die versicherten Zulagen einer vergleichbaren angestellten Person, so werden die Pensionskassenleistungen gekürzt.
 2 Das Erwerbseinkommen nach Absatz 1 wird um die Abzüge vermindert, die nach
 
-der Verordnung des EFD vom 10. Februar 199338 über den Abzug von Berufskosten
+der Verordnung des EFD vom 10. Februar 199340 über den Abzug von Berufskosten
 der unselbstständigen Erwerbstätigkeit bei der direkten Bundessteuer zulässig sind.
-
-37
-38
-
-18
-
-Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6575).
-SR 642.118.1
-
-Verordnung des EFD zur Bundespersonalverordnung
-
-172.220.111.31
-
 Eine Pauschalisierung, namentlich bei einer selbstständigen Erwerbstätigkeit, ist
 möglich.
 3 Von einer Anrechnung kann ganz oder teilweise abgesehen werden, wenn sie eine
 
 soziale Härte darstellen würde oder aus andern Gründen als unbillig erscheint.
+39
+40
+
+Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6575).
+SR 642.118.1
+
+19
+
+172.220.111.31
 Art. 59
+
+Bundespersonal
 
 Dienstwohnung
 (Art. 90 BPV)
@@ -1318,27 +1382,27 @@ oder Unfall der Arbeit fernbleiben müssen.
 digen Stelle ein ärztliches Zeugnis ein. Bei wiederholten krankheitsbedingten Abwesenheiten kann diese Frist verkürzt werden.
 2bis Bei Pandemien, die eine Bedrohung für die öffentliche Gesundheit darstellen,
 wird die Frist nach Absatz 2 auf zehn Arbeitstage verlängert. Das EFD legt Anfang
-und Ende der Massnahme fest.39
+und Ende der Massnahme fest.41
 3 Verunmöglichen Krankheit oder Unfall im Ausland die Rückreise, so hat ein Arzt
 
 oder eine Ärztin zu bescheinigen, wie lange die Reiseunfähigkeit dauert.
-
-39
-
-Eingefügt durch Ziff. I der V des EFD vom 22. Sept. 2009, in Kraft seit 1. Okt. 2009
-(AS 2009 4771).
-
-19
-
-172.220.111.31
-
-Bundespersonal
-
 4 Wird ein Kur- oder Erholungsaufenthalt verordnet, so reicht die angestellte Person
 
 bei der zuständigen Stelle ein schriftliches Gesuch ein. Sie legt dem Gesuch in
 einem verschlossenen Briefumschlag ein entsprechendes Zeugnis zuhanden des ärztlichen Dienstes bei oder stellt es diesem direkt zu.
+
+41
+
+20
+
+Eingefügt durch Ziff. I der V des EFD vom 22. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4771).
+
+Verordnung des EFD zur Bundespersonalverordnung
+
 Art. 62
+
+172.220.111.31
 
 Meldepflicht
 
@@ -1349,7 +1413,7 @@ Festlegung und Ausrichtung von Leistungen des Arbeitgebers erforderlichen Angabe
 
 Leistungen nach den Artikeln 63 und 79 Absatz 5 BPV, so meldet sie anderweitige
 Renten oder Erwerbseinkommen wahrheitsgetreu der Organisationseinheit, bei der
-sie zuletzt angestellt war.40
+sie zuletzt angestellt war.42
 3 Die Angestellten sind in geeigneter Form auf die Meldepflichten nach Absatz 1
 
 und 2 aufmerksam zu machen.
@@ -1361,11 +1425,6 @@ Begleitausschuss der Sozialpartner
 (Art. 108 Abs. 2 BPV)
 
 Der Begleitausschuss begleitet die Praxis bei der Entlöhnung sowie bei Arbeitszeitund Urlaubsfragen insbesondere bezüglich:
-
-40
-
-20
-
 a.
 
 der Funktionsbewertung;
@@ -1389,14 +1448,6 @@ e.
 der Anwendung des erweiterten Ermessensspielraums der Vorgesetzten bei
 der Gewährung von Urlaub.
 
-Fassung gemäss Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
-Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008
-(AS 2008 2739).
-
-Verordnung des EFD zur Bundespersonalverordnung
-
-172.220.111.31
-
 7. Kapitel: Schlussbestimmungen
 Art. 64
 
@@ -1405,54 +1456,69 @@ Aufhebung bisherigen Rechts
 Die folgenden Erlasse werden aufgehoben:
 1.
 
-Verordnung des EFD vom 5. Dezember 198641 über die Anrechnung von
+42
+
+43
+
+Verordnung des EFD vom 5. Dezember 198643 über die Anrechnung von
 Reisezeiten;
+
+Fassung gemäss Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
+Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008
+(AS 2008 2739).
+[AS 1987 25, 1995 5128]
+
+21
+
+172.220.111.31
+
+Bundespersonal
 
 2.
 
-Verordnung des EFD vom 18. Dezember 198742 über Ruhetage für das Personal der allgemeinen Bundesverwaltung;
+Verordnung des EFD vom 18. Dezember 198744 über Ruhetage für das Personal der allgemeinen Bundesverwaltung;
 
 3.
 
-Verordnung des EFD vom 30. Juni 198743 über das anrechenbare Einkommen und die Ablieferung bei Nebenbeschäftigungen;
+Verordnung des EFD vom 30. Juni 198745 über das anrechenbare Einkommen und die Ablieferung bei Nebenbeschäftigungen;
 
 4.
 
-Verordnung des EFD vom 21. Dezember 197244 über den Ortszuschlag des
+Verordnung des EFD vom 21. Dezember 197246 über den Ortszuschlag des
 Beamtengesetzes;
 
 5.
 
-Verordnung des EFD vom 5. Mai 198945 für die begutachtende Kommission
+Verordnung des EFD vom 5. Mai 198947 für die begutachtende Kommission
 für Stellenbewertung in der allgemeinen Bundesverwaltung (V BeKo I);
 
 6.
 
-Verordnung des EFD vom 1. September 198946 der begutachtenden Kommission für die Bewertung höherer Stellen (V BeKo II);
+Verordnung des EFD vom 1. September 198948 der begutachtenden Kommission für die Bewertung höherer Stellen (V BeKo II);
 
 7.
 
-Verordnung des EFD vom 18. Dezember 198747 über die Vergütung von
+Verordnung des EFD vom 18. Dezember 198749 über die Vergütung von
 Sonntagsdienst an Feiertagen;
 
 8.
 
-Verordnung des EFD vom 4. November 199148 über den Pikettdienst in der
+Verordnung des EFD vom 4. November 199150 über den Pikettdienst in der
 allgemeinen Bundesverwaltung;
 
 9.
 
-Verordnung des EFD vom 30. Juni 198749 über das Dienstaltersgeschenk;
+Verordnung des EFD vom 30. Juni 198751 über das Dienstaltersgeschenk;
 
-10. Verordnung des EFD vom 18. Dezember 198750 über Ferien für das Personal der allgemeinen Bundesverwaltung;
-11. Geschäftsordnung des EFD vom 3. Februar 199751 der paritätischen Beschwerdeinstanz nach dem Beamtengesetz;
-12. Verordnung des EFD vom 13. September 199352 über die befristete Anstellung arbeitsloser Lehrabgänger und Lehrabgängerinnen;
-13. Verordnung des EFD vom 17. Februar 196053 über den ärztlichen Dienst der
+10. Verordnung des EFD vom 18. Dezember 198752 über Ferien für das Personal der allgemeinen Bundesverwaltung;
+11. Geschäftsordnung des EFD vom 3. Februar 199753 der paritätischen Beschwerdeinstanz nach dem Beamtengesetz;
+12. Verordnung des EFD vom 13. September 199354 über die befristete Anstellung arbeitsloser Lehrabgänger und Lehrabgängerinnen;
+13. Verordnung des EFD vom 17. Februar 196055 über den ärztlichen Dienst der
 allgemeinen Bundesverwaltung;
-
-41
-42
-43
+14. Verordnung des EFD vom 14. November 198956 über die Arbeit an Bildschirmgeräten;
+15. Verordnung des EFD vom 5. Juni 199157 über die Reallohnerhöhung 1991;
+16. Verordnung des EFD vom 20. Dezember 199558 über die flexible Arbeitszeit
+in der allgemeinen Bundesverwaltung (FLAZV);
 44
 45
 46
@@ -1463,8 +1529,14 @@ allgemeinen Bundesverwaltung;
 51
 52
 53
+54
+55
+56
+57
+58
 
-[AS 1987 25, 1995 5128]
+22
+
 [AS 1988 387, 1995 5129]
 [AS 1987 988, 1995 5130]
 [AS 1973 263, 1978 2, 1984 259, 1989 1384, 1990 882, 1991 1409, 1994 9, 1995 5131]
@@ -1477,20 +1549,17 @@ allgemeinen Bundesverwaltung;
 [AS 1997 768, 2001 123]
 [AS 1993 2937]
 [AS 1960 276, 1984 190, 1989 2178]
+[AS 1989 2444]
+[AS 1991 1378]
+[AS 1996 643]
 
-21
+Verordnung des EFD zur Bundespersonalverordnung
 
 172.220.111.31
 
-Bundespersonal
-
-14. Verordnung des EFD vom 14. November 198954 über die Arbeit an Bildschirmgeräten;
-15. Verordnung des EFD vom 5. Juni 199155 über die Reallohnerhöhung 1991;
-16. Verordnung des EFD vom 20. Dezember 199556 über die flexible Arbeitszeit
-in der allgemeinen Bundesverwaltung (FLAZV);
-17. Verordnung des EFD vom 18. April 199157 über die Spesenvergütung bei
+17. Verordnung des EFD vom 18. April 199159 über die Spesenvergütung bei
 dienstlicher Abwesenheit;
-18. Verfügung des EFD vom 26. August 196858 betreffend massgebender Verdienst für die Berechnung der Fürsorgeleistungen des Bundes bei Betriebsunfällen.
+18. Verfügung des EFD vom 26. August 196860 betreffend massgebender Verdienst für die Berechnung der Fürsorgeleistungen des Bundes bei Betriebsunfällen.
 Art. 65
 
 Übergangsbestimmung für die Funktionsbewertung
@@ -1499,7 +1568,7 @@ Art. 65
 Die Bewertung der Funktionen nach Artikel 52 Absatz 4 BPV richtet sich sinngemäss nach den Ziffern 2001-5024 der Beförderungsvorschriften des EFD vom
 1. Januar 1989, soweit die BPV und die vorliegende Verordnung nichts anderes
 regeln.
-Art. 6659
+Art. 6661
 Art. 67
 
 Übergangsbestimmung für die anteilsmässige Ausrichtung
@@ -1521,27 +1590,22 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-54
-55
-56
-57
-58
 59
+60
+61
 
-22
-
-[AS 1989 2444]
-[AS 1991 1378]
-[AS 1996 643]
 [AS 1991 1091, 1995 5136]
 [AS 1968 1086]
 Aufgehoben durch Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
 Bundesrechts infolge des Primatwechsels bei PUBLICA, mit Wirkung seit 1. Juli 2008
 (AS 2008 2739).
 
-Verordnung des EFD zur Bundespersonalverordnung
+23
 
 172.220.111.31
+
+Bundespersonal
+
 Anhang 1
 (Art. 11)
 
@@ -1589,6 +1653,8 @@ Ort verlegt wurden.
 4. Auslandzulagen in den Gemeinden der ausländischen Grenzzone
 1.
 
+24
+
 Angestellte schweizerischer Nationalität mit Arbeitsort in der ausländischen
 Grenzzone erhalten eine Auslandzulage. Diese setzt sich zusammen aus:
 a. dem Ortszuschlag nach den in der Schweiz geltenden Grundsätzen. Die
@@ -1598,11 +1664,10 @@ b. einem Zuschlag für die mit dem Aufenthalt im Ausland verbundenen
 besonderen Auslagen in allen Gemeinden der ausländischen Grenzzone.
 Die Höhe des Zuschlags ist in Teil 3 aufgeführt.
 c. einem Zuschlag pro Kind vom Beginn bis zum Abschluss der obligatorischen Schulpflicht. Die Höhe des Zuschlags ist in Teil 3 aufgeführt.
-23
 
 172.220.111.31
 
-Bundespersonal
+Verordnung des EFD zur Bundespersonalverordnung
 
 2.
 
@@ -1840,14 +1905,27 @@ Arbedo-Castione
 0
 4
 
-24
+25
 
 172.220.111.31
 
-Verordnung des EFD zur Bundespersonalverordnung
+Bundespersonal
 
 Gemeinde
 Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
 
 2881
 4401
@@ -1862,12 +1940,12 @@ Nr.
 4061
 602
 5144
-5144
+5144 A*
 3921
 5145
 1362
 3801
-3801
+3801 A*
 5702
 5241
 5091
@@ -1881,17 +1959,15 @@ Nr.
 2822
 2001
 6191
-6051
-3702
+6051 *
+3702 *
 322
 2173
 6401
 4223
 5302
 5451
-3681
-
-Arbeitsort
+3681 *
 
 Arboldswil
 Arbon
@@ -1906,12 +1982,12 @@ Arnex-sur-Orbe
 Arni (AG)
 Arni (BE)
 Arogno
-A* Arogno-Valmara/Pugera
+Arogno-Valmara/Pugera
 Arosa
 Arosio
 Arth
 Arvigo
-A* Arvigo/Landarenca
+Arvigo/Landarenca
 Arzier
 Arzo
 Ascona
@@ -1925,9 +2001,7 @@ Auenstein
 Augst
 Aumont
 Ausserberg
-*
 Ausserbinn
-*
 Ausserferrera
 Auswil
 Autigny
@@ -1935,19 +2009,7 @@ Auvernier
 Auw
 Avegno
 Avenches
-*
 Avers
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
 
 0
 3
@@ -2114,11 +2176,11 @@ Bassins
 Bätterkinden
 3
 
-25
+26
 
 172.220.111.31
 
-Bundespersonal
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
@@ -2388,11 +2450,11 @@ Bivio
 1
 2
 
-26
+27
 
 172.220.111.31
 
-Verordnung des EFD zur Bundespersonalverordnung
+Bundespersonal
 
 Gemeinde
 Nr.
@@ -2573,6 +2635,8 @@ Bovernier
 2823
 112
 
+28
+
 *
 
 *
@@ -2675,11 +2739,9 @@ Stufe
 1
 1
 
-27
-
 172.220.111.31
 
-Bundespersonal
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
@@ -2832,8 +2894,6 @@ Buus
 0
 0
 
-28
-
 5161
 Cademario
 5162
@@ -2946,9 +3006,9 @@ Cernier
 0
 0
 
-172.220.111.31
+29
 
-Verordnung des EFD zur Bundespersonalverordnung
+172.220.111.31
 
 Gemeinde
 Nr.
@@ -2995,7 +3055,11 @@ Nr.
 2010
 6473
 
+30
+
 Arbeitsort
+
+Bundespersonal
 
 Stufe
 1989
@@ -3210,9 +3274,9 @@ Cormoret
 Cornaux
 1
 
-29
-
 172.220.111.31
+
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
@@ -3300,10 +3364,6 @@ Cugnasco
 Cugy (FR)
 5516
 Cugy (VD)
-
-30
-
-Bundespersonal
 
 Stufe
 1989
@@ -3484,14 +3544,12 @@ Dietlikon
 9
 7
 
+31
+
 172.220.111.31
 
-Verordnung des EFD zur Bundespersonalverordnung
-
 Gemeinde
 Nr.
-
-Arbeitsort
 
 Stufe
 1989
@@ -3503,6 +3561,64 @@ Arbeitsort
 
 Stufe
 1989
+
+4231
+Dietwil
+216
+Dinhard
+4194
+Dintikon
+3982
+Disentis/Muster
+3982 A * Disentis/Mompe-Medel
+644
+Dittingen
+3722
+Domat/Ems
+6475
+Dombresson
+6475 A * Dombresson/
+Joux-du-Plane
+2013
+Domdidier
+2014
+Dompierre (FR)
+5035
+Dongio
+1001
+Doppleschwand
+6212
+Dorénaz
+26
+Dorf
+2915
+Dörflingen
+2473
+Dornach
+4065
+Dottikon
+4304
+Döttingen
+386
+Dotzigen
+4406
+Dozwil
+191
+Dübendorf
+2293
+Düdingen
+645
+Duggingen
+5715
+Duillier
+2573
+Dulliken
+113
+Dürnten
+4134
+Dürrenäsch
+952
+Dürrenroth
 
 0
 0
@@ -3513,6 +3629,28 @@ Stufe
 2
 0
 1
+
+1126
+1054
+3352
+5518
+5633
+2131
+5634
+5482
+5787
+5635
+
+0
+6
+1
+2
+6
+0
+3
+0
+1
+13
 
 2188
 4096
@@ -3640,63 +3778,22 @@ Eriswil
 0
 1
 
-4231
-Dietwil
-216
-Dinhard
-4194
-Dintikon
-3982
-Disentis/Muster
-3982 A * Disentis/Mompe-Medel
-644
-Dittingen
-3722
-Domat/Ems
-6475
-Dombresson
-6475 A * Dombresson/
-Joux-du-Plane
-2013
-Domdidier
-2014
-Dompierre (FR)
-5035
-Dongio
-1001
-Doppleschwand
-6212
-Dorénaz
-26
-Dorf
-2915
-Dörflingen
-2473
-Dornach
-4065
-Dottikon
-4304
-Döttingen
-386
-Dotzigen
-4406
-Dozwil
-191
-Dübendorf
-2293
-Düdingen
-645
-Duggingen
-5715
-Duillier
-2573
-Dulliken
-113
-Dürnten
-4134
-Dürrenäsch
-952
-Dürrenroth
+32
+
+Arbeitsort
+
+Bundespersonal
+
+Ebersecken
+Ebikon
+Ebnat-Kappel
+Echallens
+Echandens
+Echarlens
+Echichens
+Eclépens
+Ecoteaux
+Ecublens (VD)
 
 2
 0
@@ -3719,49 +3816,14 @@ Dürrenroth
 0
 1
 
-1126
-1054
-3352
-5518
-5633
-2131
-5634
-5482
-5787
-5635
-
-0
-6
-1
-2
-6
-0
-3
-0
-1
-13
-
-Ebersecken
-Ebikon
-Ebnat-Kappel
-Echallens
-Echandens
-Echarlens
-Echichens
-Eclépens
-Ecoteaux
-Ecublens (VD)
-
-31
-
 172.220.111.31
+
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
 
 Arbeitsort
-
-Bundespersonal
 
 Stufe
 1989
@@ -3874,8 +3936,6 @@ Eysins
 4196
 6789
 5072
-
-32
 
 Fahrni
 Fahrwangen
@@ -4024,9 +4084,9 @@ Stufe
 2
 0
 
-172.220.111.31
+33
 
-Verordnung des EFD zur Bundespersonalverordnung
+172.220.111.31
 
 Gemeinde
 Nr.
@@ -4071,6 +4131,8 @@ Nr.
 1342
 2259
 494
+
+34
 
 Arbeitsort
 
@@ -4118,6 +4180,8 @@ Gaiserwald
 Galgenen
 Galmiz
 Gals
+
+Bundespersonal
 
 Stufe
 1989
@@ -4296,11 +4360,9 @@ Givrins
 Stufe
 1989
 
-33
-
 172.220.111.31
 
-Bundespersonal
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
@@ -4565,8 +4627,6 @@ Güttingen
 Gy
 4
 
-34
-
 *
 
 *
@@ -4578,9 +4638,9 @@ Gy
 Stufe
 1989
 
-172.220.111.31
+35
 
-Verordnung des EFD zur Bundespersonalverordnung
+172.220.111.31
 
 Gemeinde
 Nr.
@@ -4666,6 +4726,10 @@ Herbetswil
 Herbligen
 4811
 Herdern
+
+36
+
+Bundespersonal
 
 Stufe
 1989
@@ -4845,11 +4909,9 @@ Horn
 3
 1
 
-35
-
 172.220.111.31
 
-Bundespersonal
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
@@ -5069,8 +5131,6 @@ Kirchberg (BE)
 5486
 5009
 
-36
-
 Icogne
 Igis
 A Igis/Landquart
@@ -5123,9 +5183,11 @@ Isone
 0
 0
 
+37
+
 172.220.111.31
 
-Verordnung des EFD zur Bundespersonalverordnung
+Bundespersonal
 
 Gemeinde
 Nr.
@@ -5154,14 +5216,14 @@ Nr.
 4310
 4276
 355
-355 A
-355 B
-355 C
-355 D
-355 E
-355 F
-355 G
-355 H
+355
+355
+355
+355
+355
+355
+355
+355
 612
 413
 1133
@@ -5303,6 +5365,17 @@ Kyburg-Buchegg
 5406
 5637
 
+38
+
+A
+B
+C
+D
+E
+F
+G
+H
+
 Arbeitsort
 
 Laax
@@ -5394,9 +5467,9 @@ Stufe
 5
 0
 
-37
-
 172.220.111.31
+
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
@@ -5443,13 +5516,9 @@ Nr.
 2917
 2526
 
-38
-
 *
 
 Arbeitsort
-
-Bundespersonal
 
 Stufe
 1989
@@ -5665,9 +5734,11 @@ Lyssach
 6
 0
 
+39
+
 172.220.111.31
 
-Verordnung des EFD zur Bundespersonalverordnung
+Bundespersonal
 
 Gemeinde
 Nr.
@@ -5864,9 +5935,9 @@ Melchnau
 5198
 Melide
 2
-1
 4033
 Mellingen
+1
 3293
 Mels
 1
@@ -5926,6 +5997,8 @@ Meyrin
 Mézières (FR)
 0
 
+40
+
 *
 
 *
@@ -5938,16 +6011,17 @@ Arbeitsort
 Stufe
 1989
 
-39
-
 172.220.111.31
 
-Bundespersonal
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
 
 Arbeitsort
+
+Stufe
+1989
 
 5791
 5199
@@ -6071,11 +6145,6 @@ Morbio Inferiore
 4
 Morbio Superiore
 1
-
-40
-
-Stufe
-1989
 
 Gemeinde
 Nr.
@@ -6211,9 +6280,11 @@ Müntschemier
 1
 1
 
+41
+
 172.220.111.31
 
-Verordnung des EFD zur Bundespersonalverordnung
+Bundespersonal
 
 Gemeinde
 Nr.
@@ -6227,9 +6298,6 @@ Gemeinde
 Nr.
 
 Arbeitsort
-
-Stufe
-1989
 
 3202
 1367
@@ -6478,19 +6546,25 @@ Nyon
 Oberägeri
 Oberbalm
 
-1
-1
+42
 
-41
+Stufe
+1989
+
+1
+1
 
 172.220.111.31
 
-Bundespersonal
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
 
 Arbeitsort
+
+Stufe
+1989
 
 983
 4108
@@ -6538,8 +6612,8 @@ Oberbipp
 1
 Oberbözberg
 0
-1
 Oberbuchsiten
+1
 Oberbüren
 1
 Oberburg
@@ -6614,11 +6688,6 @@ Obersiggenthal
 5
 Oberstammheim
 0
-
-42
-
-Stufe
-1989
 
 Gemeinde
 Nr.
@@ -6752,17 +6821,16 @@ Comballaz
 2
 3
 
+43
+
 172.220.111.31
 
-Verordnung des EFD zur Bundespersonalverordnung
+Bundespersonal
 
 Gemeinde
 Nr.
 
 Arbeitsort
-
-Stufe
-1989
 
 5410 B
 5410 C
@@ -6860,6 +6928,11 @@ Personico
 Péry
 Peseux
 Pfäfers
+
+44
+
+Stufe
+1989
 
 2
 1
@@ -7011,11 +7084,9 @@ Stufe
 1
 2
 
-43
-
 172.220.111.31
 
-Bundespersonal
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
@@ -7217,9 +7288,6 @@ Réclère
 2
 1
 6
-
-44
-
 0
 5
 0
@@ -7276,96 +7344,107 @@ Stufe
 11
 2
 
-172.220.111.31
+45
 
-Verordnung des EFD zur Bundespersonalverordnung
+172.220.111.31
 
 Gemeinde
 Nr.
 
+1369
+4316
+12
+879
+590
+4111
+3536
+5726
+1707
+6068
+5263
+5609
+5217
+2149
+5413
+6802
+6413
+2479
+653
+653
+1142
+337
+4431
+4011
+338
+339
+5861
+5761
+5592
+5645
+4436
+1039
+2096
+1007
+3537
+5125
+1065
+5798
+68
+3215
+3216
+
+46
+
+*
+
 Arbeitsort
 
-1369 *
 Riemenstalden
-4316
 Rietheim
-12
 Rifferswil
-879
 Riggisberg
-590
 Ringgenberg (BE)
-4111
 Riniken
-3536
 Riom-Parsonz
-5726
 La Rippe
-1707
 Risch
-6068 *
+*
 Ritzingen
-5263
 Riva San Vitale
-5609
 Rivaz
-5217
 Rivera
-2149
 La Roche
-5413
 Roche (VD)
-6802 *
+*
 Roche-d’Or
-6413
 Rochefort
-2479
 Rodersdorf
-653
 Roggenburg
-653 A * Roggenburg-Neumühle
-1142
+A * Roggenburg-Neumühle
 Roggliswil
-337
 Roggwil (BE)
-4431
 Roggwil (TG)
-4011
 Rohr (AG)
-338
 Rohrbach
-339
 Rohrbachgraben
-5861
 Rolle
-5761
 Romainmôtier-Envy
-5592
 Romanel-sur-Lausanne
-5645
 Romanel-sur-Morges
-4436
 Romanshorn
-1039
 Römerswil
-2096
 Romont (FR)
-1007
 Romoos
-3537 *
+*
 Rona
-5125
 Ronco sopra Ascona
-1065
 Root
-5798
 Ropraz
-68
 Rorbas
-3215
 Rorschach
-3216
 Rorschacherberg
+
+Bundespersonal
 
 Stufe
 1989
@@ -7544,11 +7623,9 @@ Rüte
 2
 0
 
-45
-
 172.220.111.31
 
-Bundespersonal
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
@@ -7560,6 +7637,8 @@ Stufe
 
 Gemeinde
 Nr.
+
+Arbeitsort
 
 3256
 1626
@@ -7767,10 +7846,6 @@ Schmerikon
 4143
 Schmiedrued
 
-46
-
-Arbeitsort
-
 Stufe
 1989
 
@@ -7816,9 +7891,11 @@ Stufe
 0
 0
 
+47
+
 172.220.111.31
 
-Verordnung des EFD zur Bundespersonalverordnung
+Bundespersonal
 
 Gemeinde
 Nr.
@@ -7830,8 +7907,6 @@ Stufe
 
 Gemeinde
 Nr.
-
-Arbeitsort
 
 2305
 3514 *
@@ -8040,6 +8115,10 @@ Sonceboz-Sombeval
 5129 *
 Sonogno
 
+48
+
+Arbeitsort
+
 Stufe
 1989
 
@@ -8085,98 +8164,104 @@ Stufe
 0
 1
 
-47
-
 172.220.111.31
+
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
 
+5224
+445
+6639
+5225
+2153
+6724
+3023
+768
+1218
+3694
+3694
+4040
+793
+2302
+3893
+3892
+6459
+3203
+3337
+3236
+3787
+3787
+6292
+3930
+3376
+2303
+2304
+2041
+6414
+5535
+5727
+5727
+5685
+5434
+6155
+443
+6245
+5888
+6246
+5435
+6247
+
 Arbeitsort
 
-5224
 Sonvico
-445
 Sonvilier
-6639
 Soral
-5225
 Sorengo
-2153
 Sorens
-6724
 Soyhières
-3023
 Speicher
-768
 Spiez
-1218
 Spiringen
-3694 *
+*
 Splügen
-3694 A * Splügenberg
-4040
+A * Splügenberg
 Spreitenbach
-793
 St. Stephan
-2302
 St. Antoni
-3893 *
+*
 St. Antönien
-3892 *
+*
 St. Antönien/Ascharina
-6459
 St. Blaise
-3203
 St. Gallen
-3337
 St. Gallenkappel
-3236
 St. Margrethen
-3787
 St. Moritz
-3787 A St. Moritz/Champfer
-6292
+A St. Moritz/Champfer
 St. Niklaus
-3930 *
+*
 St. Peter
-3376
 St. Peterzell
-2303
 St. Silvester
-2304
 St. Ursen
-2041
 St-Aubin (FR)
-6414
 St-Aubin-Sauges
-5535
 St-Barthélemy (VD)
-5727
 St-Cergue
-5727 A St-Cergue/La Cure
-5685
+A St-Cergue/La Cure
 St-Cierges
-5434
 St-George
-6155
 St-Gingolph
-443
 St-Imier
-6245 *
+*
 St-Jean
-5888
 St-Légier-la-Chiésaz
-6246
 St-Léonard
-5435
 St-Livres
-6247 *
+*
 St-Luc
-
-48
-
-Bundespersonal
 
 Stufe
 1989
@@ -8350,9 +8435,11 @@ Stetten (AG)
 Stetten (SH)
 0
 
+49
+
 172.220.111.31
 
-Verordnung des EFD zur Bundespersonalverordnung
+Bundespersonal
 
 Gemeinde
 Nr.
@@ -8372,22 +8459,22 @@ Stufe
 
 4606
 358
-3504
+3504 *
 4116
 4285
 749
 2499
 2532
-3695
+3695 *
 4012
 4510
 5501
 4178
 957
-3540
-3600
+3540 *
+3600 *
 1103
-3744
+3744 *
 750
 
 Stettfurt
@@ -8429,6 +8516,28 @@ Sutz-Lattrigen
 5
 2
 4
+
+2306
+4077
+625
+4696
+3733
+5729
+3745 *
+6295
+751
+713
+2862
+4320
+5130
+5131
+3652 *
+2863
+2307
+6010
+5226
+3024
+4145
 
 Tafers
 Tägerig
@@ -8600,39 +8709,11 @@ Troinex
 2
 11
 
-*
-
-*
-
-*
-*
-*
-
-2306
-4077
-625
-4696
-3733
-5729
-3745 *
-6295
-751
-713
-2862
-4320
-5130
-5131
-3652 *
-2863
-2307
-6010
-5226
-3024
-4145
-
-49
+50
 
 172.220.111.31
+
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
@@ -8660,6 +8741,8 @@ Nr.
 6114
 752
 753
+
+Arbeitsort
 
 Troistorrents
 A * Troistorrents/Morgins
@@ -8707,10 +8790,6 @@ Twann
 1709
 6201
 
-50
-
-Arbeitsort
-
 Udligenswil
 Ueberstorf
 Uebeschi
@@ -8727,8 +8806,6 @@ Ulrichen
 Umiken
 Unterägeri
 Unterbäch
-
-Bundespersonal
 
 Stufe
 1989
@@ -8906,9 +8983,9 @@ Vauffelin
 2
 2
 
-172.220.111.31
+51
 
-Verordnung des EFD zur Bundespersonalverordnung
+172.220.111.31
 
 Gemeinde
 Nr.
@@ -8954,6 +9031,8 @@ Nr.
 5537
 5651
 2228
+
+52
 
 Arbeitsort
 
@@ -9001,6 +9080,8 @@ Villars-Burquin
 Villars-le-Terroir
 Villars-Ste-Croix
 Villars-sur-Glâne
+
+Bundespersonal
 
 Stufe
 1989
@@ -9179,11 +9260,9 @@ Waldenburg
 1
 0
 
-51
-
 172.220.111.31
 
-Bundespersonal
+Verordnung des EFD zur Bundespersonalverordnung
 
 Gemeinde
 Nr.
@@ -9453,11 +9532,11 @@ Wolfhalden
 0
 0
 
-52
+53
 
 172.220.111.31
 
-Verordnung des EFD zur Bundespersonalverordnung
+Bundespersonal
 
 Gemeinde
 Nr.
@@ -9469,8 +9548,6 @@ Stufe
 
 Gemeinde
 Nr.
-
-Arbeitsort
 
 4182
 2408
@@ -9610,6 +9687,10 @@ Zwingen
 6011 *
 Zwischbergen
 
+54
+
+Arbeitsort
+
 Stufe
 1989
 
@@ -9639,8 +9720,6 @@ Stufe
 6
 1
 5
-
-53
 
 172.220.111.31
 
@@ -9724,3 +9803,53 @@ Der Zuschlag beträgt pro Jahr für Kinder bis zu 12 Jahren 1099 Franken. Für K
 über 12 Jahre beträgt er 1275 Franken (Indexstand 2001).
 
 56
+
+Verordnung des EFD zur Bundespersonalverordnung
+
+172.220.111.31
+Anhang 262
+(Art. 51b Abs. 1)
+
+Tarifliste für die Vergütung von Kosten
+für die familienergänzende Kinderbetreuung
+Bruttohaushaltseinkommen pro Monat
+(in Franken)
+
+Vergütung der Kosten in %
+
+10 000–20 000
+9 400– 9 999
+8 800– 9 399
+8 200– 8 799
+7 600– 8 199
+7 000– 7 599
+6 400– 6 999
+5 800– 6 399
+5 200– 5 799
+4 600– 5 199
+unter 4 600
+
+50
+55
+60
+65
+70
+75
+80
+85
+90
+95
+100
+
+62
+
+Eingefügt durch Ziff. II der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5967).
+
+57
+
+172.220.111.31
+
+58
+
+Bundespersonal
