@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.100"
 title: "Kantonales Fischereigesetz"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/42480/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42486/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8004"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ pestga.
 
 1) M dals 14 da december 1999, 413; PCG 1999/2000, 939
 
-1-7-2010
+1-1-2011
 
 1
 
@@ -129,7 +129,7 @@ fr. 150.–
 
 2
 
-1-7-2010
+1-1-2011
 
 Lescha da pestga
 
@@ -185,8 +185,8 @@ Per mantegnair la varietad natirala da las spezias sco er per proteger e Mantegn
 varietad
 per utilisar persistentamain ils peschs ed ils giambers relascha la regenza la
 natirala da las
-spezias ed
 spezialmain disposiziuns davart:
+spezias ed
 utilisaziun
 a) las spezias che ston vegnir protegidas;
 persistenta
@@ -197,7 +197,7 @@ e) las metodas da pestgar e las estgas;
 f) la pestga e l'utilisaziun da peschs d'estga;
 g) la pestga da macrofauna d'aua;
 h) il metter enavos peschs e giambers schanegiads;
-1-7-2010
+1-1-2011
 
 3
 
@@ -269,7 +269,7 @@ La regenza po limitar u scumandar l'exercizi d'activitads da temp liber e
 da sport d'aua, sche la protecziun da questas auas, da las rivas, da la flora
 e da la fauna u auters interess publics impurtants pretendan quai.
 
-1-7-2010
+1-1-2011
 
 Lescha da pestga
 
@@ -320,7 +320,7 @@ da schaner 2007
 2) versiun tenor l'art. 55 da la lescha da chatscha, DG 740.000; entrà en vigur il 1.
 
 da schaner 2007
-1-7-2010
+1-1-2011
 
 5
 
@@ -395,7 +395,7 @@ da schaner 2007
 
 6
 
-1-7-2010
+1-1-2011
 
 Lescha da pestga
 
@@ -458,7 +458,7 @@ da schaner 2007
 4) versiun tenor l'art. 55 da la lescha da chatscha, DG 740.000; entrà en vigur il 1.
 
 da schaner 2007
-1-7-2010
+1-1-2011
 
 7
 
@@ -514,7 +514,8 @@ multa fin 20 000 francs, sch'il surpassament na vegn betg gia chastià tenor
 dretg federal. L'emprova e la cumplicitad èn chastiablas.
 2 3)
 Uschenavant ch'il dretg federal u questa lescha na dispona betg
-autramain, sa drizza la procedura tenor la procedura penala chantunala.
+autramain, sa drizza la procedura tenor il cudesch da procedura penala 4) e
+tenor la legislaziun introductiva chantunala 5).
 
 1) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
 
@@ -522,95 +523,48 @@ CUL 2006, FUC 3322; entrà en vigur il 1. da schaner 2007
 2) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
 
 CUL 2006, FUC 3322; entrà en vigur il 1. da schaner 2007
-3) versiun tenor il conclus dal pievel dals 30 da november 2003; rapport pertutgant
+3) versiun tenor la cifra 17 da l'agiunta tar la LItCPP, FUC 2010, 2440; entrà en
 
-l'examinaziun da las structuras e da las prestaziuns per sanar las finanzas dal
-chantun dals 11 da mars 2003, 3; PCG 2003/2004, 299; entra en vigur il 1. da
-favrer 2004
+vigur il 1. da schaner 2011
+4) CS 312.0
+5) DG 350.100
 
 8
 
-1-7-2010
+1-1-2011
 
 Lescha da pestga
 
 760.100
 
 Art. 36a 1)
-1
-Surpassaments pon vegnir chastiads en ina procedura simplifitgada cun Procedura da
-multas disciplinaras, sch'i sa tracta da fatgs simpels e cleramain multas
+Surpassaments pon vegnir chastiads en la procedura da multas Procedura da
+multas
+disciplinaras tenor il dretg chantunal.
 disciplinaras
-registrabels. La multa disciplinara dastga importar maximalmain 300
-francs. En quest connex na dastgan vegnir incassads nagins ulteriurs custs.
-2
-La vita anteriura e las relaziuns persunalas da l'autur dal delict na vegnan
-betg resguardadas en il rom da la procedura da multas disciplinaras.
-3
-La procedura da multas disciplinaras è exclusa:
-a) tar cuntravenziuns, tras las qualas l'autur dal delict ha periclità u violà
-persunas u ha chaschunà donns materials;
-b) tar cuntravenziuns che n'èn betg vegnidas observadas u constatadas
-d'in organ autorisà da surveglianza da pestga sez;
-c) tar cuntravenziuns d'uffants;
-d) tar delicts e surpassaments tenor la legislaziun federala da pestga cun
-excepziun da las cuntravenziuns cunter las disposiziuns da schanetg;
-e) sch'i vegn ultra da quai reproschà a l'autur dal delict ina
-cuntravenziun che na vegn betg menziunada en la glista da las
-multas.
-4
-Sch'in autur dal delict che n'ha betg domicil en Svizra na paja betg
-immediatamain la multa, sto el deponer l'import u prestar in'autra garanzia
-adequata.
-5
-La regenza regla ils detagls en in'ordinaziun. Ella fa en emprima lingia
-ina glista dals surpassaments che ston vegnir chastiads cun multas
-disciplinaras, fixescha l'import da la multa, designescha ils organs da
-surveglianza da pestga autorisads d'incassar multas disciplinaras, fixescha
-lur obligaziuns e circumscriva las premissas, tar las qualas sto vegnir fatga
-stringentamain ina procedura penala ordinaria.
 Art. 36b 2)
 La consegna tralaschada u retardada da la carta da statistica u dal Consegna
 da la
-cudeschet da statistica vegn chastiada da l'uffizi cumpetent a norma da las tralaschada
+cudeschet da statistica vegn chastiada da l'uffizi cumpetent en la tralaschada
 glista dals peschs
-disposiziuns davart la procedura penala davant autoritads administrativas pigliads
-cun ina multa da fin 200 francs.
+procedura da multas disciplinaras tenor il dretg chantunal cun ina multa da pigliads
+fin a 200 francs.
 Art. 37
 1
-Ils peschs pigliads illegalmain appartegnan al chantun.
-
 Peschs pigliads
+Ils peschs pigliads illegalmain appartegnan al chantun.
 illegalmain
-
-1) integraziun tenor il conclus dal pievel dals 30 da november 2003; rapport
-
-pertutgant l'examinaziun da las structuras e da las prestaziuns per sanar las
-finanzas dal chantun dals 11 da mars 2003, 3; PCG 2003/2004, 299; entra en
-vigur il 1. da favrer 2004
-2) versiun tenor l'art. 55 da la lescha da chatscha, DG 740.000; entrà en vigur il 1.
-da schaner 2007
-1-7-2010
-
-9
-
-760.100
-
-Lescha da pestga
+2
 Per ils peschs pigliads illegalmain che na pon betg pli vegnir utilisads,
 sto vegnir pajada ina indemnisaziun al chantun. Questa indemnisaziun
 vegn calculada tenor la valur commerziala da peschs vivs.
-3 1)
+3 3)
 L'autoritad penala che giuditgescha la preda illegala ha a medem temp
 er da decider davart l'indemnisaziun.
-2
-
-Retratga dal dretg
-d'ir a pestga
-
 Art. 38
 1
-La retratga dal dretg d'ir a pestga sco chasti accessori sa drizza tenor il
+La retratga dal dretg d'ir a pestga sco chasti accessori sa drizza tenor il Retratga dal dretg
+d'ir a pestga
 dretg federal.
 2
 Sche la patenta da pestga vegn obtegnida cun rampigns, sto il derschader
@@ -618,37 +572,52 @@ retrair il dretg d'ir a pestga per almain in onn e per maximalmain tschintg
 onns, e quai sco mesira administrativa.
 
 X.
-Aboliziun dal
+
+Disposiziuns finalas
+
+Art. 39
+La lescha da pestga dal chantun Grischun dals 20 d'october 1968 4) vegn Aboliziun dal
 dretg vertent
+abolida.
+
+1) versiun tenor la cifra 17 da l'agiunta tar la LItCPP, FUC 2010, 2440; entrà en
+
+vigur il 1. da schaner 2011
+2) versiun tenor la cifra 17 da l'agiunta tar la LItCPP, FUC 2010, 2440; entrà en
+
+vigur il 1. da schaner 2011
+3) versiun tenor il conclus dal pievel dals 30 da november 2003; rapport pertutgant
+
+l'examinaziun da las structuras e da las prestaziuns per sanar las finanzas dal
+chantun dals 11 da mars 2003, 3; PCG 2003/2004, 299; entra en vigur il 1. da
+favrer 2004
+4) vDG 1969, 54 e midadas tenor il register tar la CUL
+1-1-2011
+
+9
+
+760.100
 
 Disposiziuns
 transitorias
 
 Entrada en vigur
 
-Disposiziuns finalas
+Lescha da pestga
 
-Art. 39
-La lescha da pestga dal chantun Grischun dals 20 d'october 1968 2) vegn
-abolida.
 Art. 40
 Questa lescha vegnan er appplitgada per las proceduras penalas ed
 administrativas pendentas il mument da sia entrada en vigur, sche las
 disposiziuns correspundentas èn pli favuraivlas per las persunas
 pertutgadas.
 Art. 41
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 3).
+La regenza fixescha il termin da l'entrada en vigur da questa lescha 1).
 
-1) versiun tenor il conclus dal pievel dals 30 da november 2003; rapport pertutgant
+1) artitgel 5 alinea 2, artitgel 6 ed artitgel 9 alinea 3 ed alinea 5 entran en vigur
 
-l'examinaziun da las structuras e da las prestaziuns per sanar las finanzas dal
-chantun dals 11 da mars 2003, 3; PCG 2003/2004, 299; entra en vigur il 1. da
-favrer 2004
-2) vDG 1969, 54 e midadas tenor il register tar la CUL
-3) artitgel 5 alinea 2, artitgel 6 ed artitgel 9 alinea 3 ed alinea 5 entran en vigur
 tenor CR dals 5 da december 2000 per il 1. da schaner 2001; tut las ulteriuras
 disposiziuns per il 1. da schaner 2002
 
 10
 
-1-7-2010
+1-1-2011
