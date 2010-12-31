@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "754.1"
 title: "Kantonale Vollziehungsverordnung zum Bundesgesetz über die Luftfahrt"
 lang: "de"
-version: "1951-05-07"
-source: "https://bgs.zg.ch/api/de/texts_of_law/754.1/versions/813/show_as_json"
+version: "2011-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/754.1/versions/1050/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19754"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Vollziehungsverordnung zum Bundesgesetz über die Luftfahrt
 
-Vom 23. Februar 1951 (Stand 7. Mai 1951)
+Vom 23. Februar 1951 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -63,7 +63,7 @@ beschliesst:
 - 2. Der Gesuchsgegner wird zur Vernehmlassung innert 1 bis 5 Tagen eingeladen.
 - 3. Der Gerichtspräsident ist berechtigt, eine förmliche Parteiverhandlung anzuordnen und durch persönliche Befragung, Einholung von Urkunden und amtlichen Berichten, Abhörung von Zeugen sich Gewissheit über den Sachverhalt zu verschaffen. Er kann zur Beibringung von Beweisen kurze zerstörliche Fristen ansetzen. Handgelübde und Eid sind als Beweismittel ausgeschlossen.
 - 4. Über das gestellte Begehren wird mit oder ohne Parteiverhandlung unter freier Würdigung der Beweismittel durch kurz begründete Verfügung entschieden. Sind die Parteien zu einer Verhandlung vorgeladen und erscheint eine Partei nicht, so wird auf Grund der Akten entschieden. Der Entscheid ist sofort nach Eingang der Vernehmlassung oder nach der Parteiverhandlung zu fällen und den Parteien zuzustellen.
-- 5. Gegen den Entscheid des Kantonsgerichtspräsidenten kann gemäss § 208 f. der Zivilprozessordnung[^12] Beschwerde an die Justizkommission erhoben werden.
+- 5. \* Der Entscheid des Kantonspräsidenten kann gemäss den Bestimmungen des Gerichtsorganisationsgesetzes[^12] beim Obergericht angefochten werden.
 
 # 3. Gebühren
 
@@ -88,12 +88,14 @@ GS 16, 507
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 23.02.1951 | 07.05.1951 | Erlass | Erstfassung | GS 16, 507 |
+| 14.12.2010 | 01.01.2011 | § 10 Abs. 1, 5. | geändert | GS 30, 191 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.02.1951 | 07.05.1951 | Erstfassung | GS 16, 507 |
+| § 10 Abs. 1, 5. | 14.12.2010 | 01.01.2011 | geändert | GS 30, 191 |
 
 [^1]: SR 748.0
 [^2]: AS 1950 I 496; in den folgenden Anm.: «alte VV»; heute ganzer Erlass aufgehoben durch Art. 143 der V vom 14. Nov. 1973 über die Luftfahrt (Luftfahrtverordnung, LFV) – SR 748.01.
@@ -106,7 +108,7 @@ GS 16, 507
 [^9]: Heute Art. 87 Abs. 3 LFV
 [^10]: Obsolet. Für die Fesselballone und andere Fluggeräte und Flugkörper gilt heute die V vom 6. Sept. 1976 über bestimmte Fluggeräte und Flugkörper (VFF) – SR 748.941.
 [^11]: Obsolet. Für die Werbung an und mit Luftfahrzeugen gelten heute die Art. 82 f. LFV, welche keine entsprechenden Vorbehalte zugunsten kantonaler Instanzen enthalten.
-[^12]: BGS 222.1
+[^12]: GS 30, 619 (BGS 161.1)
 [^13]: BGS 641.1
 [^14]: BGS 222.2
 [^15]: Vom Bundesrat genehmigt am 7. Mai 1951 (GS 16, 510).
