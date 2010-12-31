@@ -4,8 +4,8 @@ sr: "172.041.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/760_780_777"
 title: "Ordinanza del 10 settembre 1969 sulle tasse e spese nella procedura amministrativa"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nella procedura amministrativa
 
 172.041.0
 
-del 10 settembre 1969 (Stato 1° gennaio 2009)
+del 10 settembre 1969 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge del 21 marzo 19971 sull’organizzazione del
@@ -66,9 +66,9 @@ Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 200
 
 1
 
-172.041.0
+Tasse e spese riscosse secondo il diritto federale
 
-Procedura amministrativa – Tasse e spese
+172.041.0
 
 2 Nelle cause con interesse pecuniario la tassa di decisione è di:
 Valore litigioso in franchi
@@ -137,7 +137,7 @@ Abrogato dal n. I dell’O del 21 feb. 2007, con effetto dal 1° mag. 2007
 (RU 2007 1075).
 Introdotto dal n. I dell’O del 6 nov. l985, in vigore dal 1° gen. 1986 (RU 1985 1697).
 
-Procedura amministrativa – Tasse e spese
+Tasse e spese nella procedura amministrativa
 
 Art. 4b8
 
@@ -200,14 +200,14 @@ libero apprezzamento quali siano le spese ripetibili.
 8
 
 Introdotto dal n. 2 dell’all. n. 3 dell’O del 3 feb. 1993 concernente l’organizzazione e la
-proedura delle commisioni federali di ricorso e di arbitrato [RU 1993 879]. Nuovo testo
+proedura delle commisioni federali di ricorso e di arbitrato (RU 1993 879). Nuovo testo
 giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1075).
 
 3
 
-172.041.0
+Tasse e spese riscosse secondo il diritto federale
 
-Procedura amministrativa – Tasse e spese
+172.041.0
 
 2 Gli articoli 8–13 del regolamento dell’11 dicembre 20069 sulle tasse e sulle spese
 
@@ -271,7 +271,7 @@ Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 200
 [RU 2006 5305. RU 2008 2209 art. 22]. Ora: R del 21 feb. 2008 (RS 173.320.2).
 Nuovo testo giusta il n. I dell’O dell’11 dic. 1978 (RU 1978 2053).
 
-Procedura amministrativa – Tasse e spese
+Tasse e spese nella procedura amministrativa
 
 Art. 12
 
@@ -341,40 +341,42 @@ Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 200
 
 5
 
-172.041.0
+Tasse e spese riscosse secondo il diritto federale
 
-Procedura amministrativa – Tasse e spese
+172.041.0
 
 2 Se alla parte è addossata una tassa di decisione giusta l’articolo 1 o una tassa di
 
 giustizia giusta l’articolo 13 capoverso 2, le tasse di riproduzione per fotocopia di cui
 al capoverso 1 lettera a sono incluse nella rispettiva tassa.
-Art. 1521
+3 La tassa per la comunicazione successiva per via elettronica di decisioni secondo
+
+l’articolo 11 dell’ordinanza del 18 giugno 201021 sulla comunicazione per via elettronica nell’ambito di procedimenti amministrativi è di 20 franchi.22
+Art. 1523
 
 Esame degli atti di una causa liquidata
 
 La tassa per l’esame degli atti di una causa definita oggetto di una decisione passata
 in giudicato è di franchi 30; ove occorra, essa è aumentata della tassa di cui
 all’articolo 16.
-Art. 1622
+Art. 1624
 
 Ricerche
 
 La tassa per le ricerche negli atti di una causa liquidata è di franchi 50 per mezz’ora;
 ogni frazione di mezz’ora conta come una mezz’ora.
-Art. 1723
-Art. 1824
+Art. 1725
+Art. 1826
 
 Legalizzazioni e attestazioni
 
 La tassa per una legalizzazione o un’attestazione è di franchi 20. Se l’attestazione è
 emanata in forma di decisione è applicabile l’articolo 13.
 
-IIIa. Applicabilità dell’ordinanza generale sugli emolumenti25
-Art. 1926
-Si applicano le disposizioni dell’ordinanza generale dell’8 settembre 200427 sugli
+IIIa. Applicabilità dell’ordinanza generale sugli emolumenti27
+Art. 1928
+Si applicano le disposizioni dell’ordinanza generale dell’8 settembre 200429 sugli
 emolumenti, fatte salve le disposizioni speciali della presente ordinanza.
-Art. 20 e 2128
 
 21
 22
@@ -384,25 +386,30 @@ Art. 20 e 2128
 26
 27
 28
+29
 
 6
 
+RS 172.021.2
+Introdotto dall’art. 14 dell’O del 18 giu. 2010 sulla comunicazione per via elettronica
+nell’ambito di procedimenti amministrativi, in vigore dal 1° gen. 2011 (RU 2010 3031).
 Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007
 (RU 2007 1075).
 Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007
 (RU 2007 1075).
 Abrogato dal n. I dell’O del 21 feb. 2007, con effetto dal 1° mag. 2007 (RU 2007 1075).
-Nuovo testo giusta il n. 2 dell'all. all'O del 29 ott. 2008 sull’organizzazione della
-Cancelleria federale, in vigore dal 1° gen. 2009 (RS 172.210.10).
+Nuovo testo giusta il n. 2 dell’all. all’O del 29 ott. 2008 sull’organizzazione della
+Cancelleria federale, in vigore dal 1° gen. 2009 (RU 2008 5153).
 Introdotta dal n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1075).
 Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007
 (RU 2007 1075).
 RS 172.041.1
-Abrogati dal n. I dell’O del 21 feb. 2007, con effetto dal 1° mag. 2007 (RU 2007 1075).
 
-Procedura amministrativa – Tasse e spese
+Tasse e spese nella procedura amministrativa
 
 172.041.0
+
+Art. 20 e 2130
 
 IV. Disposizioni finali
 Art. 22
@@ -411,26 +418,24 @@ della legge.
 Art. 23
 1 All’entrata in vigore della presente ordinanza sono abrogati il decreto del Consiglio
 
-federale del 15 luglio 196629 concernente le spese di procedura in materia di ricorso
+federale del 15 luglio 196631 concernente le spese di procedura in materia di ricorso
 e la riscossione di tasse di cancelleria nell’Amministrazione federale, nonché tutte le
 eventuali disposizioni contrarie; restano riservate quelle di cui agli articoli 13 capoverso 1, e 21.
 2 La disposizione dell’articolo 158 del decreto dell’Assemblea federale del 30 marzo
 
-194930 concernente l’amministrazione dell’esercito svizzero rimane provvisoriamente in vigore.
-3 L’articolo 14 capoverso 1 dell’ordinanza del 10 luglio 196831 su le tasse e le indennità da riscuotere nella procedura di espropriazione è modificato come segue:
+194932 concernente l’amministrazione dell’esercito svizzero rimane provvisoriamente in vigore.
+3 …33
 
-…32
-
-29
 30
 31
 32
+33
 
+Abrogati dal n. I dell’O del 21 feb. 2007, con effetto dal 1° mag. 2007 (RU 2007 1075).
 [RU 1966 931]
 RS 510.30. Ora: O dell’Ass. fed. sull’amministrazione dell’esercito. Inoltre l’art. citato è
 abrogato.
-RS 711.3. Ora: O sulle tasse e indennità nella procedura d’espropriazione.
-La modifica qui appresso é inserita nell’O menzionata.
+La modifica può essere consultata alla RU 1969 777.
 
 7
 
@@ -438,4 +443,4 @@ La modifica qui appresso é inserita nell’O menzionata.
 
 8
 
-Procedura amministrativa – Tasse e spese
+Tasse e spese riscosse secondo il diritto federale

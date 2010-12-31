@@ -4,8 +4,8 @@ sr: "172.041.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/760_780_777"
 title: "Verordnung vom 10. September 1969 über Kosten und Entschädigungen im Verwaltungsverfahren"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20090101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ im Verwaltungsverfahren
 
 172.041.0
 
-vom 10. September 1969 (Stand am 1. Januar 2009)
+vom 10. September 1969 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -71,7 +71,7 @@ Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 
 172.041.0
 
-Von der Bundesverwaltung erhobene Gebühren und Kosten
+Gemäss Bundesgesetzgebung erhobene Gebühren und Kosten
 
 2 In Streitigkeiten mit Vermögensinteresse beträgt die Spruchgebühr:
 Vermögensinteresse in Franken
@@ -138,7 +138,7 @@ Aufgehoben durch Ziff. I der V vom 21. Febr. 2007, mit Wirkung seit 1. Mai 2007
 Eingefügt durch Ziff. I der V vom 6. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1697).
 
-Verwaltungsverfahren – Kosten und Entschädigungen
+Kosten und Entschädigungen im Verwaltungsverfahren
 
 Art. 4b8
 
@@ -202,14 +202,14 @@ sie die Kostennote nicht rechtzeitig ein, so setzt die Beschwerdeinstanz die Par
 8
 
 Eingefügt durch Anhang 3 Ziff. 2 der V vom 3. Febr. 1993 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen [AS 1993 879]. Fassung
+Verfahren eidgenössischer Rekurs- und Schiedskommissionen (AS 1993 879). Fassung
 gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007 (AS 2007 1075).
 
 3
 
 172.041.0
 
-Von der Bundesverwaltung erhobene Gebühren und Kosten
+Gemäss Bundesgesetzgebung erhobene Gebühren und Kosten
 
 2 Die Artikel 8–13 des Reglements vom 11. Dezember 20069 über die Kosten und
 Entschädigungen vor dem Bundesverwaltungsgericht sind sinngemäss auf die Parteientschädigung anwendbar.10
@@ -250,9 +250,6 @@ Revisionsverfahren
 Bestimmungen der Artikel 1–5 und 7–9 finden auf die Revision eines
 Beschwerdeentscheides sinngemäss Anwendung.
 
-2 Zieht die Beschwerdeinstanz ihren Beschwerdeentscheid zugunsten einer Partei in
-
-Revision und hat die Partei die ihr im Beschwerdeentscheid auferlegten Verfahrenskosten bezahlt, so sind diese ihr zurückzuerstatten.
 9
 10
 11
@@ -263,7 +260,8 @@ Revision und hat die Partei die ihr im Beschwerdeentscheid auferlegten Verfahren
 
 4
 
-[AS 2006 5305. AS 2008 2209 Art. 22]. Heute: des R vom 21. Febr. 2008 (SR 173.320.2).
+[AS 2006 5305. AS 2008 2209 Art. 22]. Heute: des R vom 21. Febr. 2008
+(SR 173.320.2).
 Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 (AS 2007 1075).
 Aufgehoben durch Ziff. I der V vom 21. Febr. 2007, mit Wirkung seit 1. Mai 2007
@@ -272,13 +270,17 @@ Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 (AS 2007 1075).
 Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 (AS 2007 1075).
-[AS 2006 5305. AS 2008 2209 Art. 22]. Heute: des R vom 21. Febr. 2008 (SR 173.320.2).
+[AS 2006 5305. AS 2008 2209 Art. 22]. Heute: des R vom 21. Febr. 2008
+(SR 173.320.2).
 Fassung gemäss Ziff. I der V vom 11 Dez. 1978 (AS 1978 2053).
 
-Verwaltungsverfahren – Kosten und Entschädigungen
+Kosten und Entschädigungen im Verwaltungsverfahren
 
 172.041.0
 
+2 Zieht die Beschwerdeinstanz ihren Beschwerdeentscheid zugunsten einer Partei in
+
+Revision und hat die Partei die ihr im Beschwerdeentscheid auferlegten Verfahrenskosten bezahlt, so sind diese ihr zurückzuerstatten.
 3 Der zurückzuerstattende Betrag ist verhältnismässig zu kürzen, wenn die Partei nur
 
 teilweise obsiegt, und in der Entscheidungsformel (Dispositiv) des Revisionsentscheides zu beziffern.
@@ -324,8 +326,8 @@ nach den Artikeln 19 und 20.
 19
 
 Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3845). Aufgehoben durch Ziff. I der V vom 21. Febr. 2007, mit Wirkung seit
-1. Mai 2007 (AS 2007 1075).
+(AS 2002 3845). Aufgehoben durch Ziff. I der V vom 21. Febr. 2007, mit Wirkung
+seit 1. Mai 2007 (AS 2007 1075).
 Fassung gemäss Ziff. I der V vom 11 Dez. 1978 (AS 1978 2053).
 Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 (AS 2007 1075).
@@ -336,7 +338,7 @@ Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 
 172.041.0
 
-Von der Bundesverwaltung erhobene Gebühren und Kosten
+Gemäss Bundesgesetzgebung erhobene Gebühren und Kosten
 
 III. Verschiedene Kanzleigebühren
 Art. 1420
@@ -357,20 +359,24 @@ besonderen Formaten.
 2 Wird einer Partei eine Spruchgebühr nach Artikel 1 oder eine Entscheidgebühr
 
 nach Artikel 13 Absatz 2 auferlegt, so sind die Kopierkosten nach Absatz 1 Buchstabe a in der betreffenden Gebühr enthalten.
-Art. 1521
+3 Die Kosten für die zusätzliche elektronische Zustellung von Verfügungen nach
+
+Artikel 11 der Verordnung vom 18. Juni 201021 über die elektronische Übermittlung
+im Rahmen eines Verwaltungsverfahrens betragen 20 Franken.22
+Art. 1523
 
 Einsichtnahme in die Akten einer erledigten Sache
 
 Die Gebühr für die Einsichtnahme einer Partei in die Akten einer rechtskräftig erledigten Sache beträgt 30 Franken; sie erhöht sich gegebenenfalls um die Gebühr nach
 Artikel 16.
-Art. 1622
+Art. 1624
 
 Nachforschungen
 
 Die Gebühr für Nachforschungen in Akten einer erledigten Sache beträgt 50 Franken
 je halbe Stunde; der Bruchteil einer halben Stunde zählt als halbe Stunde.
-Art. 1723
-Art. 1824
+Art. 1725
+Art. 1826
 
 Beglaubigungen und Bescheinigungen
 
@@ -382,11 +388,16 @@ es sich bei der Bescheinigung um eine Verfügung, so ist Artikel 13 anwendbar.
 22
 23
 24
+25
+26
 
 6
 
 Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 (AS 2007 1075).
+SR 172.021.2
+Eingefügt durch Art. 14 der V vom 18. Juni 2010 über die elektronische Übermittlung im
+Rahmen eines Verwaltungsverfahrens, in Kraft seit 1. Jan. 2011 (AS 2010 3031).
 Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 (AS 2007 1075).
 Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
@@ -394,40 +405,36 @@ Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 Aufgehoben durch Ziff. I der V vom 21. Febr. 2007, mit Wirkung seit 1. Mai 2007
 (AS 2007 1075).
 Fassung gemäss Anhang Ziff. 2 der Organisationsverordnung vom 29. Okt. 2008 für die
-Bundeskanzlei, in Kraft seit 1. Jan. 2009 (SR 172.210.10).
+Bundeskanzlei, in Kraft seit 1. Jan. 2009 (AS 2008 5153).
 
-Verwaltungsverfahren – Kosten und Entschädigungen
+Kosten und Entschädigungen im Verwaltungsverfahren
 
 172.041.0
 
-IIIa. Anwendbarkeit der Allgemeinen Gebührenverordnung25
-Art. 1926
+IIIa. Anwendbarkeit der Allgemeinen Gebührenverordnung27
+Art. 1928
 Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die
-Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200427.
-Art. 20–2128
+Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200429.
+Art. 20–2130
 
 IV. Schlussbestimmungen
 Art. 22
 Diese Verordnung tritt, im Rahmen von Artikel 81 des Verwaltungsverfahrensgesetzes, am 1. Oktober 1969 in Kraft.
 Art. 23
-1 Mit ihrem Inkrafttreten werden der Bundesratsbeschluss vom 15. Juli 196629 über
+1 Mit ihrem Inkrafttreten werden der Bundesratsbeschluss vom 15. Juli 196631 über
 
 Beschwerdekosten und Kanzleigebühren in der Bundesverwaltung und alle abweichenden Bestimmungen aufgehoben; vorbehalten bleiben abweichende Bestimmungen im Sinne der Artikel 13 Absatz 1, und 21.
-2 Die Bestimmung von Artikel 158 des Bundesbeschlusses vom 30. März 194930
+2 Die Bestimmung von Artikel 158 des Bundesbeschlusses vom 30. März 194932
 über die Verwaltung der schweizerischen Armee bleibt vorläufig in Kraft.
-3 Die Bestimmung von Artikel 14 Absatz 1 der Verordnung vom 10. Juli 196831 über
+3 …33
 
-die Gebühren und Entschädigungen im Enteignungsverfahren wird wie folgt geändert:
-…32
-
-25
-26
 27
 28
 29
 30
 31
 32
+33
 
 Eingefügt durch Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 (AS 2007 1075).
@@ -439,8 +446,7 @@ Aufgehoben durch Ziff. I der V vom 21. Febr. 2007, mit Wirkung seit 1. Mai 2007
 [AS 1966 913]
 SR 510.30. Heute: V der BVers vom 30. März 1949 über die Verwaltung der Armee.
 Artikel 158 ist aufgehoben.
-SR 711.3. Heute: V über Gebühren und Entschädigungen im Enteignungsverfahren.
-Text siehe in der genannten V.
+Die Änderungen können unter AS 1969 760 konsultiert werden.
 
 7
 
@@ -448,4 +454,4 @@ Text siehe in der genannten V.
 
 8
 
-Von der Bundesverwaltung erhobene Gebühren und Kosten
+Gemäss Bundesgesetzgebung erhobene Gebühren und Kosten

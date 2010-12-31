@@ -4,8 +4,8 @@ sr: "172.041.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/760_780_777"
 title: "Ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20090101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ en procédure administrative
 
 172.041.0
 
-du 10 septembre 1969 (Etat le 1er janvier 2009)
+du 10 septembre 1969 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -138,7 +138,7 @@ Abrogé par le ch. I de l’O du 21 fév. 2007, avec effet au 1er mai 2007 (RO 2
 Introduit par le ch. I de l’O du 6 nov. 1985, en vigueur depuis le 1er janv. 1986
 (RO 1985 1697).
 
-Procédure administrative – Frais et indemnités
+Frais et indemnités en procédure administrative
 
 Art. 4b8
 
@@ -199,7 +199,7 @@ l’autorité de recours fixe les dépens d’office et selon sa libre apprécia
 8
 
 Introduit par le ch. 2 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage [RO 1993 879].
+procédure des commissions fédérales de recours et d’arbitrage (RO 1993 879).
 Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
 (RO 2007 1075).
 
@@ -277,7 +277,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1
 (RS 173.320.2).
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1978 (RO 1978 2053).
 
-Procédure administrative – Frais et indemnités
+Frais et indemnités en procédure administrative
 
 172.041.0
 
@@ -360,21 +360,25 @@ spécial.
 
 l’art. 13, al. 2, est mis à charge d’une partie, les frais de reproduction par photocopie
 visés à l’al. 1, let. a, sont inclus dans l’émolument correspondant.
-Art. 1525
+3 Les frais de notification additionnelle de décisions par voie électronique au sens de
+
+l’art. 11 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le
+cadre d’une procédure administrative25 s’élèvent à 20 francs.26
+Art. 1527
 
 Consultation du dossier d’une affaire liquidée
 
 L’émolument pour la consultation du dossier relatif à une affaire liquidée par une
 décision passée en force s’élève à 30 francs; le cas échéant, l’émolument visé à
 l’art. 16 est facturé en sus.
-Art. 1626
+Art. 1628
 
 Recherches
 
 L’émolument de vacation pour recherche dans les dossiers d’une affaire liquidée est
 de 50 francs par demi-heure; une fraction de demi-heure compte pour une demiheure.
-Art. 1727
-Art. 1828
+Art. 1729
+Art. 1830
 
 Légalisations et attestations
 
@@ -386,51 +390,51 @@ forme d’une décision, l’art. 13 est applicable.
 26
 27
 28
+29
+30
 
 6
 
 Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
 (RO 2007 1075).
+RS 172.021.2
+Introduit par l'art. 14 de l'O du 18 juin 2010 sur la communication électronique dans le
+cadre de procédures administratives, en vigueur depuis le 1er janv. 2011 (RO 2010 3031).
 Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
 (RO 2007 1075).
 Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
 (RO 2007 1075).
 Abrogé par le ch. I de l’O du 21 fév. 2007, avec effet au 1er mai 2007 (RO 2007 1075).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 29 oct. 2008 sur l’organisation de la
-Chancellerie fédérale, en vigueur depuis le 1er janv. 2009 (RS 172.210.10).
+Chancellerie fédérale, en vigueur depuis le 1er janv. 2009 (RO 2008 5153).
 
-Procédure administrative – Frais et indemnités
+Frais et indemnités en procédure administrative
 
 172.041.0
 
-IIIa. Applicabilité de l’ordonnance générale sur les émoluments29
-Art. 1930
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments31
+IIIa. Applicabilité de l’ordonnance générale sur les émoluments31
+Art. 1932
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments33
 sont applicables, sauf disposition particulière de la présente ordonnance.
-Art. 20 et 2132
+Art. 20 et 2134
 
 IV. Dispositions finales
 Art. 22
-La présente ordonnance entre en vigueur le 1er octobre 196933, dans les limites de
+La présente ordonnance entre en vigueur le 1er octobre 196935, dans les limites de
 l’art. 81 de la loi.
 Art. 23
-1 L’arrêté du Conseil fédéral du 15 juillet 196634 concernant les frais de procédure en
+1 L’arrêté du Conseil fédéral du 15 juillet 1966 concernant les frais de procédure en
 
-matière de recours et la perception d’émoluments de chancellerie dans l’administration fédérale est abrogé dès l’entrée en vigueur de la présente ordonnance, de
+matière de recours et la perception d’émoluments de chancellerie dans l’administration fédérale36 est abrogé dès l’entrée en vigueur de la présente ordonnance, de
 même que toutes les dispositions contraires à celle-ci; sont réservées les dispositions
 contraires visées aux art. 13, al. 1, et 21.
 2 L’art.
 
 158 de l’arrêté de l’Assemblée fédérale du 30 mars 1949 concernant
-l’administration de l’armée suisse35 reste provisoirement en vigueur.
+l’administration de l’armée suisse37 reste provisoirement en vigueur.
 
-3 L’art. 14, al. 1, de l’ordonnance du 10 juillet 1968 sur les émoluments et indem-
+3 …38
 
-nités à percevoir dans la procédure d’expropriation36 est modifié comme suit:
-…37
-
-29
-30
 31
 32
 33
@@ -438,6 +442,7 @@ nités à percevoir dans la procédure d’expropriation36 est modifié comme su
 35
 36
 37
+38
 
 Introduit par le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
 (RO 2007 1075).
@@ -449,8 +454,7 @@ RO 1969 1024
 [RO 1966 939]
 RS 510.30. Actuellement «O de l’Ass. féd. concernant l’administration de l’armée».
 Cet article est abrogé.
-RS 711.3
-Texte inséré dans ladite O.
+La modification peut être consultée au RO 1969 780.
 
 7
 
