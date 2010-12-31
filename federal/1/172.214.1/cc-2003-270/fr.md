@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordonnance du 7 mars 2003 sur l'organisation du Département fédéral de la défense, de la protection de la population et des sports (Org-DDPS)"
 short: "Org-DDPS"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -311,9 +311,10 @@ d.
 
 il gère les offices centraux Atome et Matériel de guerre et le service d’information sur le contrôle des biens;
 
-e.21 il gère le centre de situation et d’analyse de la Centrale d’enregistrement et
-d’analyse pour la sûreté de l’information MELANI, utilisée à des fins de
-renseignement;
+e.
+
+il gère la Centrale d’enregistrement et d’analyse pour la sûreté de l’information MELANI, utilisée à des fins de renseignement;
+
 f.
 
 il veille à établir des présentations de la situation en matière de sécurité et à
@@ -322,7 +323,7 @@ d’envergure intercantonale, nationale et internationale;
 
 5 Il est subordonné en qualité d’office fédéral au chef du département.
 
-Art. 8a22
+Art. 8a21
 
 Section 4
 
@@ -369,10 +370,10 @@ Art. 10
 Objectifs et fonctions
 
 1 Le Groupement Défense est dirigé par le chef de l’armée.
-21
-22
+2 Il poursuit, conformément aux directives politiques, les objectifs suivants:
 
-RO 2011 3249
+21
+
 Abrogé par le ch. II 10 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement
 de la Confédération, avec effet au 1er janv. 2010 (RO 2009 6937).
 
@@ -381,8 +382,6 @@ de la Confédération, avec effet au 1er janv. 2010 (RO 2009 6937).
 172.214.1
 
 Chancellerie fédérale et départements fédéraux
-
-2 Il poursuit, conformément aux directives politiques, les objectifs suivants:
 
 a.
 
@@ -426,22 +425,22 @@ Art. 11
 Unités administratives subordonnées et leurs fonctions
 
 Sont subordonnés au Groupement Défense avec les fonctions suivantes:
-a.23 l’Etat-major de l’armée:
+a.22 l’Etat-major de l’armée:
 1. appuie le chef de l’armée dans la conduite du Groupement Défense,
 2. établit la planification stratégique et militaire globale, la doctrine
 militaire et les bases pour le développement du Groupement Défense et
 de l’armée.
-3. 24 est responsable de la gestion de la sécurité pour le DDPS et l’armée.
+3. 23 est responsable de la gestion de la sécurité pour le DDPS et l’armée.
 
+22
 23
 24
-25
 
 6
 
 b.
 
-... 25
+... 24
 
 c.
 
@@ -456,6 +455,10 @@ l’Instruction supérieure des cadres de l’armée:
 elle est responsable de la formation et du perfectionnement des militaires
 professionnels et des officiers de milice;
 
+e.
+
+les Forces terrestres:
+elles assurent les disponibilités de base et opérationnelles des formations subordonnées;
 Nouvelle teneur selon le ch. I de l'O du 24 juin 2009, en vigueur depuis le 1er juillet 2009
 (RO 2009 3131).
 Introduit par le ch. I de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
@@ -465,11 +468,6 @@ Abrogée par le ch. I de l'O du 24 juin 2009, avec effet au 1er juillet 2009 (RO
 Organisation du DDPS
 
 172.214.1
-
-e.
-
-les Forces terrestres:
-elles assurent les disponibilités de base et opérationnelles des formations subordonnées;
 
 f.
 
@@ -481,14 +479,14 @@ g.
 la base logistique de l’armée:
 elle assume les tâches transversales des Forces terrestres et des Forces aériennes et appuie celles-ci pour l’instruction et l’engagement;
 
-h.26 la Base d’aide au commandement:
+h.25 la Base d’aide au commandement:
 elle fournit des prestations pour l’ensemble de l’aide au commandement de
 l’armée et pour le soutien technique de la gestion nationale des crises dans
 les domaines des technologies de l’information et de la communication
 (TIC), des infrastructures de conduite, des méthodes de conduite, de la
 conduite de la guerre électronique, de la cryptologie et de la radio d’ambassade; elle fournit également des prestations ordinaires dans le domaine TIC
 au profit de l’administration du DDPS.
-Art. 11a27
+Art. 11a26
 
 Protection des informations et des objets
 
@@ -496,35 +494,35 @@ Protection des informations et des objets
 
 de l’armée, dirige la gestion de la sécurité pour le DDPS et l’armée dans des domaines déterminés, comme les informations, les personnes, les biens et la sécurité de
 l’environnement au sens de l’art. 10 de la loi fédérale du 7 octobre 1983 sur la
-protection de l’environnement28.
+protection de l’environnement27.
 2 Elle remplit les tâches prévues à l’art. 2 de l’ordonnance du 14 décembre 1998 sur
 
-la sécurité militaire29.
+la sécurité militaire28.
 3 Elle assume, de surcroît, les tâches interdépartementales suivantes:
 
 a.
 
 les tâches prévues à l’art. 20a de l’ordonnance du 4 juillet 2007 concernant
-la protection des informations de la Confédération30;
+la protection des informations de la Confédération29;
 
 b.
 
 les tâches prévues par l’ordonnance du 19 décembre 2001 sur les contrôles
-de sécurité relatifs aux personnes31;
+de sécurité relatifs aux personnes30;
 
 c.
 
-les tâches prévues par l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires32.
+les tâches prévues par l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires31.
 
 4 Elle édicte des directives et des instructions dans les domaines mentionnés à l’al. 1.
 
+25
 26
 27
 28
 29
 30
 31
-32
 
 Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
 Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257). Nouvelle teneur selon le
@@ -553,13 +551,13 @@ Objectifs et fonctions
 
 directives politiques, le Groupement armasuisse assure un approvisionnement de
 l’armée, du DDPS et des tiers en produits et services dans les domaines des systèmes
-d’armes, des systèmes informatiques, du matériel et des constructions; cet approvisionnement est effectué selon les principes économiques et dans les délais.33
+d’armes, des systèmes informatiques, du matériel et des constructions; cet approvisionnement est effectué selon les principes économiques et dans les délais.32
 2 Pour poursuivre cet objectif, le Groupement armasuisse assume les tâches suivan-
 
-tes:34
-a. 35 il évalue des biens et des services pour le DDPS, l’armée et l’administration
+tes:33
+a. 34 il évalue des biens et des services pour le DDPS, l’armée et l’administration
 fédérale et les acquiert conformément à l’ordonnance du 22 novembre 2006
-sur l’organisation des marchés publics de la Confédération36; il liquide les
+sur l’organisation des marchés publics de la Confédération35; il liquide les
 systèmes, le matériel et les constructions qui ne figurent plus dans l’inventaire militaire;
 b.
 
@@ -576,7 +574,7 @@ d.
 il offre, en tant que centre spécialisé dans le domaine topographique de la
 Confédération, des données de référence géographiques.
 
-Art. 1337
+Art. 1336
 
 Unités administratives subordonnées et leurs fonctions
 
@@ -593,11 +591,11 @@ phases de planification, d’utilisation et de mise hors service;
 
 b.
 
+32
 33
 34
 35
 36
-37
 
 8
 
@@ -623,7 +621,7 @@ c.
 le domaine de compétences armasuisse Immobilier:
 il assume le rôle de l’organe chargé des constructions et des immeubles pour
 le portefeuille immobilier du DDPS selon l’ordonnance du 14 décembre
-1998 concernant la gestion de l’immobilier et la logistique de la Confédération38;
+1998 concernant la gestion de l’immobilier et la logistique de la Confédération37;
 
 d.
 
@@ -651,7 +649,7 @@ Art. 14
 
 conformément aux directives politiques:
 
-38
+37
 
 a.
 
@@ -673,7 +671,7 @@ annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch.
 
 Chancellerie fédérale et départements fédéraux
 
-2 Pour ces objectifs, il assume les tâches suivantes:39
+2 Pour ces objectifs, il assume les tâches suivantes:38
 
 a.
 
@@ -697,7 +695,7 @@ d.
 il surveille l’exécution par les cantons des prescriptions fédérales concernant
 la protection civile et appuie ces derniers lors de l’instruction et de l’engagement des organisations de la protection de la population;
 
-e.40 il permet la diffusion des informations lors de situations extraordinaires en
+e.39 il permet la diffusion des informations lors de situations extraordinaires en
 mettant à disposition les infrastructures techniques nécessaires en cas de défaillance des moyens civils ordinaires.
 
 Section 8
@@ -713,8 +711,8 @@ aînés.
 
 2 Dans ce cadre, il exerce les fonctions suivantes:
 
+38
 39
-40
 
 10
 
@@ -759,7 +757,7 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 13 décembre 1999 sur l’organisation du Département fédéral de
 
-la défense, de la protection de la population et des sports41 est abrogée.
+la défense, de la protection de la population et des sports40 est abrogée.
 2 La modification du droit actuel figure dans l’annexe.
 
 Art. 18
@@ -768,7 +766,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-41
+40
 
 [RO 2000 330, 2001 124 art. 12 al. 1, 2002 723 appendice 2 ch. 1 1453, 2003 237]
 
@@ -782,9 +780,9 @@ Annexe
 (art. 17, al. 2)
 
 Modification du droit en vigueur
-…42
+…41
 
-42
+41
 
 12
 
