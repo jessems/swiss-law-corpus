@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.300"
 title: "Submissionsgesetz"
 lang: "rm"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/41969/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41973/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7961"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ a) promover ina concurrenza efficazia tranter ils offerents;
 b) garantir il tractament egual da tut las offerentas e da tut ils offerents
 sco er ina surdada imparziala;
 c) promover l'impundaziun economica dals meds publics;
-d) da garantir la transparenza e la protecziun giuridica tar proceduras da
+d) garantir la transparenza e la protecziun giuridica tar proceduras da
 surdada.
 Art. 2
 Las indicaziuns davart las persunas e davart las funcziuns en questa lescha Egualitad da las
@@ -49,7 +49,7 @@ auter or dal senn da questa lescha.
 3) pagina 279
 4) PCG 2003/2004, 596
 
-1-7-2009
+1-1-2011
 
 1
 
@@ -124,7 +124,7 @@ resguardadas.
 2
 La regenza regla ils detagls.
 
-1-7-2009
+1-1-2011
 
 Lescha da submissiun (Lsub)
 
@@ -184,7 +184,7 @@ vegnì exequì tar el ina sequestraziun en ils ultims 12 mais.
 Sin dumonda ha mintga offerent da cumprovar la correctadad da las
 indicaziuns fatgas e d'autorisar l'incumbensader da controllar quai.
 
-1-7-2009
+1-1-2011
 
 3
 
@@ -260,7 +260,7 @@ federala davart il partenadi registrà da pèrs da la medema schlattaina, CUL
 
 4
 
-1-7-2009
+1-1-2011
 
 Lescha da submissiun (Lsub)
 
@@ -301,7 +301,7 @@ francs;
 b) d'incaricas da l'industria secundara da construcziun sur 150 000
 francs;
 c) d'incaricas da furniziun sur 150 000 francs;
-d) d'incaricas da prestaziuns da servetsch sur 250 000 francs;
+d) d'incaricas da prestaziuns da servetsch sur 250 000 francs.
 2. La procedura d'invit per surdadas:
 a) d'incaricas da l'industria principala da construcziun sur 100 000
 e sut 400 000 francs;
@@ -315,7 +315,7 @@ a) d'incaricas da l'industria principala da construcziun sut 100 000
 francs;
 1
 
-1-7-2009
+1-1-2011
 
 5
 
@@ -327,7 +327,7 @@ b)
 d'incaricas da l'industria secundara da construcziun sut 50 000
 francs;
 c) d'incaricas da furniziun sut 50 000 francs;
-d) d'incaricas da prestaziuns da servetsch sut 100 000 francs;
+d) d'incaricas da prestaziuns da servetsch sut 100 000 francs.
 2
 Observond il dretg surordinà po la regenza decider, d'adattar las valurs
 minimalas.
@@ -386,7 +386,7 @@ entaifer il termin inditgà.
 3
 La regenza regla ils detagls e las excepziuns.
 
-1-7-2009
+1-1-2011
 
 Lescha da submissiun (Lsub)
 
@@ -441,12 +441,11 @@ offerents ils criteris d'agiudicaziun.
 Art. 22
 In'offerta na vegn betg resguarda spezialmain en quel cas, sche l'offerent: Motivs
 d'exclusiun
-a)
-na scriva betg u na scriva betg correctamain l'adressa u la
-remartga (chavazzin) pretendida sin la cuverta d'inoltraziun u
-n'observa betg il termin d'inoltraziun;
+a) na scriva betg u na scriva betg correctamain l'adressa u la remartga
+(chavazzin) pretendida sin la cuverta d'inoltraziun u n'observa betg il
+termin d'inoltraziun;
 
-1-7-2009
+1-1-2011
 
 7
 
@@ -497,7 +496,7 @@ L'incumbensader po delegar internamain la cumpetenza da communitgar.
 En il sectur da contracts internaziunals publitgescha l'incumbensader il
 pli tard 72 dis suenter l'agiudicaziun ina communicaziun che ha da
 cumparair almain en il fegl uffizial chantunal. Questa communicaziun
-cuntegna las sequentas indicaziuns:
+cuntegna las suandantas indicaziuns:
 a) tip da la procedura applitgada;
 b) l'object e la dimensiun da l'incarica;
 c) num ed adressa da l'incumbensader:
@@ -513,7 +512,7 @@ L'incumbensader po interrumper la procedura per motivs impurtants.
 3
 La procedura po vegnir repetida, numnadamain sche:
 
-1-7-2009
+1-1-2011
 
 Lescha da submissiun (Lsub)
 
@@ -521,11 +520,11 @@ Lescha da submissiun (Lsub)
 
 a)
 
-i n`è vegnì inoltrà nagin'offerta che ademplescha ils criteris u las
+i n'è vegnì inoltrà nagin'offerta che ademplescha ils criteris u las
 pretaisas da la publicaziun e dals documents da publicaziun;
 b) pervia da cundiziuns da basa midadas ins po spetgar offertas pli
 bunmartgadas;
-c) as offertas inoltradas na garanteschan nagina concurrenza efficazia;
+c) las offertas inoltradas na garanteschan nagina concurrenza efficazia;
 d) ina midada essenziala da la prestaziun dumandada è daventada
 necessaria;
 e) las offertas valaivlas surpassan considerablamain il preventiv.
@@ -556,11 +555,10 @@ Art. 26
 Recurs ston ins inoltrar en scrit e cun motivaziun entaifer 10 dis dapi la Procedura da
 recurs
 communicaziun da la disposiziun.
-2
-La procedura duai vegnir exequida uschè spert sco pussaivel. Ils termins
-giudizials dastgan vegnir prolungads mo per motivs plausibels e per regla
-mo ina giada. Dal rest valan confurm al senn las disposiziuns davart la
-procedura accelerada tenor la procedura civila 1).
+2 1)
+La procedura duai vegnir exequida uschè spert sco pussaivel. Ils
+termins giudizials dastgan vegnir prolungads mo per motivs plausibels e
+per regla mo ina giada.
 3
 Las prescripziuns davart las vacanzas da dretgira na vegnan betg
 applitgadas.
@@ -570,9 +568,11 @@ Motivs da recurs
 Cun il recurs pon vegnir reprimandadas:
 a) violaziuns da dretg, inclusiv il surpassament u l'abus dal parairi;
 b) constataziun faussa u incumpletta dals fatgs ch'èn giuridicamain relevants.
-1) DG 320.000
 
-1-7-2009
+1) versiun tenor la cifra 7 da l'agiunta tar la LItCPC, FUC 2010, 2509; entrà en
+
+vigur il 1. da schaner 2011
+1-1-2011
 
 9
 
@@ -631,15 +631,18 @@ procedura da surdada e da meds legals.
 3
 La dumonda d'indemnisaziun sto vegnir inoltrada enfin il pli tard 1 onn
 suenter la constataziun da l'illegalitad.
-4
-La cumpetenza e la procedura sa drizzan tenor las directivas da la
-procedura civila 1).
+4 1)
+La cumpetenza e la procedura sa drizzan tenor las disposiziuns da la
+lescha chantunala davart la responsabladad dal stadi 2).
 
-1) DG 320.000
+1) versiun tenor la cifra 7 da l'agiunta tar la LItCPC, FUC 2010, 2509; entrà en
+
+vigur il 1. da schaner 2011
+2) DG 170.050
 
 10
 
-1-7-2009
+1-1-2011
 
 Lescha da submissiun (Lsub)
 
@@ -688,7 +691,7 @@ publicaziun u en in contract da fin a 10 % da la summa d'offerta
 verifitgada;
 c) l'exclusiun d'acquisiziuns futuras per maximalmain 5 onns.
 2
-Ulteriurs pass giuridics encunter ils offerents fallibels restan resalvads.
+Ulteriurs pass giuridics cunter ils offerents fallibels restan resalvads.
 Art. 33
 Cuntravenziuns da las disposiziuns da surdada tras incumbensaders Privaziun da
 subvenziunads pon vegnir sancziunadas cun la privaziun parziala u totala contribuziuns
@@ -699,7 +702,7 @@ da la subvenziun.
 tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3324; entrà en vigur il 1. da schaner 2007
 
-1-7-2009
+1-1-2011
 
 11
 
@@ -753,7 +756,7 @@ Ella inditgescha il departament ch'è cumpetent per la scolaziun ed il
 perfecziunament dals responsabels da submissiun en il chantun, per manar
 la statistica sco er per elavurar ina basa unifitgada e per dar infurmaziuns.
 Art. 36
-Abolids vegnan:
+Abolidas vegnan:
 a) la lescha da submissiun dals 7 da zercladur 1998 1);
 b) las cifras 2 fin 5 dal conclus da participaziun dal chantun Grischun a
 la cunvegna interchantunala davart las acquisiziuns publicas dals 25
@@ -765,7 +768,7 @@ da november 1994 2).
 
 12
 
-1-7-2009
+1-1-2011
 
 Lescha da submissiun (Lsub)
 
@@ -793,6 +796,6 @@ entrada en vigur
 
 vegnids inoltrads nagins referendums; messa en vigur cun CR dals 25 da matg
 2004 per il 1. da fanadur 2004
-1-7-2009
+1-1-2011
 
 13
