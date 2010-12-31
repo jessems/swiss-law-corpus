@@ -3,21 +3,25 @@ jurisdiction: "NE"
 number: "820.301.02"
 title: "Arrêté fixant les taxes journalières des établissements spécialisés et le montant laissé à disposition des pensionnaires pour leurs dépenses personnelles"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/63438/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12090"
 format: "pdf"
 ---
 
 820.301.02
-15
+22
 décembre
-2008
+2010
 
 Arrêté
 fixant les taxes journalières des établissements
 spécialisés et le montant laissé à disposition des
 pensionnaires pour leurs dépenses personnelles
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC),
@@ -27,15 +31,13 @@ l'AVS et à l'AI (LCPC), du 6 novembre 20072);
 vu le règlement d'exécution de la loi d'introduction de la loi fédérale sur les
 prestations complémentaires à l'AVS et à l'AI (RLCPC), du 10 décembre
 20073);
-vu l’ordonnance fédérale sur les adaptations à l'évolution des salaires et des
-prix dans le régime de l'AVS, de l'AI et des APG, du 26 septembre 20084);
-vu la loi sur les mesures en faveur des invalides, du 11 décembre 19725);
+vu la loi sur les mesures en faveur des invalides, du 11 décembre 19724);
 vu le règlement d'exécution de la loi sur les mesures en faveur des invalides,
-du 29 mars 19896);
+du 29 mars 19895);
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
-adolescents du canton (LESEA), du 22 novembre 19677);
+adolescents du canton (LESEA), du 22 novembre 19676);
 vu le règlement d'exécution de la loi sur l'aide financière aux établissements
-spécialisés pour enfants et adolescents du canton, du 29 mars 19898);
+spécialisés pour enfants et adolescents du canton, du 29 mars 19897);
 sur la proposition des conseillers d'Etat, chef du Département de la santé et
 des affaires sociales et chef du Département de l'économie,
 arrête:
@@ -47,28 +49,6 @@ un établissement spécialisé reconnu par le Conseil d'Etat ou par la
 Convention intercantonale relative aux institutions sociales (CIIS);
 b) le montant qui est laissé à la disposition des pensionnaires pour leurs
 dépenses personnelles.
-
-FO 2008 No 57
-1)
-RS 831.30
-2)
-RSN 820.30
-3)
-RSN 820.301
-4)
-RS 831.108
-5)
-RSN 820.22
-6)
-RSN 820.221
-7)
-RSN 832.10
-8)
-RSN 832.101
-
-1
-
-820.301.02
 Art. 2
 
 1
@@ -76,46 +56,90 @@ Art. 2
 Les taxes journalières maximales sont fixées comme suit:
 
 Foyer Handicap, La Chaux-de-Fonds
+
+Fr. 138.-
+
 Foyer Handicap, Neuchâtel
-Le Devens, St-Aubin
-Fondation Goéland, l'Auvent
-Fondation en faveur des adultes en difficultés sociales:
-– Foyer Feu Vert
-– Foyer du Rocher
-– Foyer de Prébarreau
-Fondation Goéland, Pontareuse
-Fondation Ressource, Foyer André
-Alfaset
+
+Fr. 138.-
+
+o
+
+FO 2010 N 51
+1)
+RS 831.30
+2)
+RSN 820.30
+3)
+RSN 820.301
+4)
+RSN 820.22
+5)
+RSN 820.221
+6)
+RSN 832.10
+7)
+RSN 832.101
+
+1
+
+820.301.02
 Les Perce Neige
+
+Fr. 138.-
+
+Le Devens, St-Aubin
+
+Fr. 138.-
+
+Fondation Goéland, l'Auvent et Pontareuse
+
+Fr. 138.-
+
+Fondation Ressource, Foyer André
+
+Fr. 138.-
+
+Fondation en faveur des adultes en difficultés sociales:
+- Foyer Feu Vert
+
+Fr. 138.-
+
+- Foyer du Rocher
+
+Fr. 138.-
+
+- Foyer de Prébarreau
+
+Fr. 138.-
+
+Alfaset
+
+Fr. 138.-
+
 Placements hors canton
 
-Fr. 138.–
-Fr. 138.–
-Fr. 138.–
-Fr. 138.–
-Fr. 128.–
-Fr. 128.–
-Fr. 128.–
-Fr. 128.–
-Fr. 128.–
-Fr. 128.–
-Fr. 128.–
-Fr. 128.–
+Fr. 128.-
 
 2
 
-Lors de l’adaptation des rentes AVS et AI à l’évolution des salaires et des prix,
-les montants des taxes journalières sont adaptés de manière appropriés.
+Les montants des taxes journalières subissent le même renchérissement que
+les rentes AI et AVS.
 Art. 3 Le montant laissé à la disposition des pensionnaires pour leurs
-dépenses personnelles est fixé à 4800 francs par année.
-Art. 4
+dépenses personnelles est fixé à 4'800 francs par année.
+Art. 4 Lors de séjours de courte durée (un mois au maximum par année) de
+personnes qui ont un appartement à charge, le prix coûtant de l’institution
+validé par le Service des établissements spécialisés pourra être pris en
+considération dans le cadre du remboursement par la quotité disponible des
+frais médicaux.
+Art. 5
 2
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2009.
+Le présent arrêté entre en vigueur le 1er janvier 2011.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+neuchâteloise
 
 2
