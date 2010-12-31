@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/42793/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42796/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -41,8 +41,8 @@ rilascio delle licenze designati dall'Ufficio per la caccia e la pesca.
 2 3)
 L'Ufficio pubblica gli uffici di rilascio delle licenze nel Foglio ufficiale
 cantonale.
-3 4)
-Le licenze vengono rilasciate a partire dal 10 agosto.
+3
+... 4)
 Art. 4
 1
 Al momento dell'acquisto della licenza devono essere presentati agli Documentazione
@@ -52,10 +52,10 @@ caccia e il certificato comprovante la stipulazione dell'assicurazione di
 1) CSC 740.000
 2) Testo giusta DG del 17 novembre 2009; entrato in vigore il 1° gennaio 2010
 3) Testo giusta DG del 17 novembre 2009; entrato in vigore il 1° gennaio 2010
-4) Introduzione giusta DG del 17 novembre 2009; entrata in vigore il 1° gennaio
+4) Abrogazione giusta DG del 9 novembre 2010; entrata in vigore il 1° gennaio
 
-2010
-1.1.2010
+2011
+1.1.2011
 
 1
 
@@ -130,7 +130,7 @@ L'Ufficio per la caccia e la pesca dispone un controllo ogni dieci anni.
 
 2
 
-1.1.2010
+1.1.2011
 
 Ordinanza governativa sulla caccia (OGC)
 
@@ -191,7 +191,7 @@ nella zona di caccia o per ritornare con l'arma da caccia nei loro rifugi. I
 veicoli devono essere parcheggiati la sera stessa su un posteggio
 autorizzato.
 
-1.1.2010
+1.1.2011
 
 3
 
@@ -273,7 +273,7 @@ nonché all'approntamento di depositi, scorte e simili.
 
 4
 
-1.1.2010
+1.1.2011
 
 Ordinanza governativa sulla caccia (OGC)
 
@@ -325,7 +325,7 @@ ricerca è interrotta.
 
 1) RS 922.01
 
-1.1.2010
+1.1.2011
 
 5
 
@@ -411,7 +411,7 @@ anche in merito alla marcatura di mammiferi e uccelli protetti.
 
 6
 
-1.1.2010
+1.1.2011
 
 Ordinanza governativa sulla caccia (OGC)
 
@@ -470,7 +470,7 @@ illegalmente.
 1) CSC 740.000
 2) CSC 350.000
 
-1.1.2010
+1.1.2011
 
 7
 
@@ -541,7 +541,7 @@ motivi, deve essere rimborsato il valore di un animale vivo equivalente.
 
 8
 
-1.1.2010
+1.1.2011
 
 Ordinanza governativa sulla caccia (OGC)
 
@@ -560,6 +560,6 @@ Entrata in vigore
 1) AGS 1990, 2274 e modifiche giusta AGS 1994, 3057; AGS 1995, 3270; AGS
 
 1996, 3775; AGS 1998, 4143; AGS 1998, 4284 e AGS FUC 2004, 2780
-1.1.2010
+1.1.2011
 
 9
