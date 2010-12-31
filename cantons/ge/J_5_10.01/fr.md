@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/178170/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178171/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -164,7 +164,8 @@ et les PC, lesquelles sont applicables par analogie, ainsi qu'en application de 
 a) la démarche ne paraît pas vouée à l'échec;
 b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
-3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès du Tribunal cantonal des assurances sociales.
+3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès de la chambre des assurances sociales de la Cour de
+justice(3).
 
 Chapitre VIII Dispositions finales et transitoires
 Art. 20 Clause abrogatoire
@@ -196,10 +197,13 @@ Entrée en vigueur
 
 09.03.2009
 03.11.2010
+01.01.2011
 
 01.01.2009
 11.11.2010
+01.01.2011
 
 Modifications :
 1. n. : 2/2, 2/3, 11A
 2. n.t. : 5/2, 6/3, 7/1, 10
+3. n.t. : rectification selon 7C/1, B 2 05 (19/3)
