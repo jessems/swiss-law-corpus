@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Kantonale Tierschutzverordnung"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/100702/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/100706/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ format: "pdf"
 Ordonnance cantonale
 sur la protection des animaux (OCPA)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 42 de la loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA) [RS 455], ainsi
-que les articles 13, 45 et 51 de la loi cantonale du 16 juin 1997 sur l’agriculture (LCAB) [RSB 910.1],
-sur proposition de la Direction de l’économie publique,
+vu l'article 42 de la loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA) [RS 455], ainsi
+que les articles 13, 45 et 51 de la loi cantonale du 16 juin 1997 sur l'agriculture (LCAB) [RSB 910.1],
+sur proposition de la Direction de l'économie publique,
 arrête:
 1. Objet
 Art. 1
@@ -44,6 +44,30 @@ Art. 4
 Coordination entre le Service vétérinaire et la Police cantonale
 Le Service vétérinaire et la Police cantonale doivent coordonner leurs activités de façon à garantir la
 protection des animaux ainsi que les conditions optimales pour les enquêtes judiciaires.
+Art. 4a [Introduit le 27. 10. 2010]
+Autorité compétente pour la procédure pénale
+1. Désignation
+1 L'Association faîtière des organisations bernoises de protection des animaux (DBT) est désignée
+
+comme l'autorité cantonale à laquelle reviennent les droits de partie dans les procédures pénales
+concernant les délits contre la protection des animaux.
+2 Elle est placée dans ce domaine sous la surveillance de la Direction de l'économie publique et elle
+
+rédige un rapport annuel sur son activité.
+3 Les modalités de l'exécution des tâches et de la surveillance sont réglées par une convention conclue
+
+entre la DBT et la Direction de l'économie publique.
+Art. 4b [Introduit le 27. 10. 2010]
+2. Droits de partie
+1 Dans le cadre des procédures pénales relevant du droit de la protection des animaux, la DBT a tous les
+
+droits de partie au sens du Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure
+
+pénale, CPP) [RS 312.0]. Toute contestation d'une décision quant à la sanction qu'elle prononce est
+exclue.
+2 La DBT peut en tout temps déclarer par écrit ou par oral qu'elle renonce à user des droits de partie qui
+
+lui reviennent; la déclaration orale est consignée au procès-verbal. La renonciation est définitive.
 3. Collaboration avec des tiers
 Art. 5
 Recours à d’autres autorités par le Service vétérinaire
@@ -150,7 +174,6 @@ fonction de la valeur du point.
 3 La valeur du point, fixée à 1 franc 47 centimes, sert de base de calcul. Cette valeur peut être adaptée au
 
 renchérissement par la Direction de l’économie publique, la Commission étant préalablement entendue.
-
 4 Les barèmes suivants sont applicables aux prestations des membres de la Commission:
 
 Prestation
@@ -264,7 +287,6 @@ pour une durée de quatre ans, sur proposition de la Direction de l’économie 
 2 Les organisations intéressées peuvent proposer des candidats ou des candidates à la Direction de
 
 l’économie publique en vue de la nomination.
-
 Art. 15
 Indemnisation
 Les membres de la Commission sont indemnisés selon l’ordonnance concernant les indemnités
@@ -301,12 +323,12 @@ Rédaction des procès-verbaux et des rapports
 décisions et les principaux considérants.
 2 Les commissions présentent un rapport d’activité annuel à la Direction de l’économie publique.
 
-5. Droit d’accès, obligations d’informer et communication des données
-5.1 Droit d’accès
+5. Droit d'accès, obligations d'informer et communication des données
+5.1 Droit d'accès
 Art. 21
 Le droit d’accès au sens de l’article 39 LPA s’étend aux particuliers dont les services ont été requis, pour
 autant qu’ils se présentent en même temps que l’autorité.
-5.2 Obligation d’informer
+5.2 Obligation d'informer
 Art. 22
 Organes de police
 1 La Police cantonale et les organes de police des communes, des épizooties et de la chasse, les
@@ -318,7 +340,6 @@ fautes de peu d’importance – qu’ils auront constatées dans l’exercice d
 2 La Police cantonale et les organes de police des communes annoncent au Service vétérinaire les cas
 
 de détention d’animaux sauvages où il est soupçonné que la sécurité publique n’est pas garantie.
-
 3 Une obligation d’informer plus étendue selon la législation spéciale est réservée.
 
 Art. 23
@@ -335,7 +356,7 @@ Le Service vétérinaire est habilité à mettre à disposition des autorités o
 une convention de prestations ou au cas par cas, les données sur les détenteurs ou détentrices d’animaux
 nécessaires à l’accomplissement de leurs tâches.
 6. Problèmes liés à la législation sur la protection des animaux dans le cadre de détentions
-d’animaux de rente
+d'animaux de rente
 Art. 25
 Diagnostic précoce de problèmes liés à la législation sur la protection des animaux
 Le Service vétérinaire met à profit aussi bien la collaboration avec des tiers que les déclarations prescrites
@@ -354,6 +375,7 @@ d’autres personnes appropriées, et assure la coordination nécessaire au sein
 
 détentrice d’animaux, afin de garantir rapidement et durablement une détention des animaux de rente
 respectant à nouveau les prescriptions sur la protection des animaux.
+
 4 Les dispositions de droit fédéral régissant l’intervention des autorités sont réservées.
 
 7. Chiens
@@ -373,7 +395,6 @@ Le Service vétérinaire est habilité à communiquer ses décisions et celles d
 aux services compétents des autres cantons.
 Art. 29
 Mesures en particulier
-
 1 En vertu de l’article 79, alinéa 3 OPAn, le Service vétérinaire ordonne en particulier les mesures
 
 suivantes:
@@ -442,6 +463,7 @@ laisse dans les zones de délassement intercommunales et le long des eaux.
 Art. 31
 Coûts
 Les coûts pour les enquêtes ou les mesures ordonnées par le Service vétérinaire sont à la charge du
+
 détenteur ou de la détentrice de chien.
 7.2 Formation
 Art. 32
@@ -453,13 +475,12 @@ Chiens de chasse
 Le Service vétérinaire agrée, d’entente avec l’Inspection de la chasse, les terriers artificiels pour le
 dressage et les examens de chiens de terrier.
 8. Animaux sauvages
-8.1 Autorisations de détention d’animaux sauvages
+8.1 Autorisations de détention d'animaux sauvages
 Art. 34
 Dossiers de requête
 1 Le Service vétérinaire examine les demandes d’autorisation de détention d’animaux sauvages
 
 également sous l’angle de la sécurité publique.
-
 2 Le requérant ou la requérante doit prouver qu’il ou elle peut garantir une détention d’animaux sauvages
 
 sans danger pour les tiers.
@@ -499,6 +520,7 @@ pêcheuses à la ligne sont encadrés à tout moment par des personnes spéciali
 au sens de l’article 5a de l’ordonnance fédérale du 24 novembre 1993 relative à la loi fédérale sur la pêche
 (OLFP) [RS 923.01] ou au sens de l’article 198 OPAn, et être au bénéfice de trois ans d’expérience de
 pêche à la ligne.
+
 3 L’exploitant ou l’exploitante doit remettre aux pêcheurs et pêcheuses à la ligne une fiche d’information
 
 décrivant les principaux aspects d’une pratique de la pêche respectant la protection des animaux.
@@ -520,7 +542,6 @@ Direction de l’économie publique.
 [RSB 155.21].
 
 Art. 41
-
 Modification d’un acte législatif
 L’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (ordonnance sur les
 émoluments; OEmo) [RSB 154.21] est modifiée comme suit:
@@ -543,3 +564,6 @@ le chancelier: Nuspliger
 Appendice
 21.1.2009 O
 ROB 09–19; en vigueur dès le 1. 4. 2009
+Modification
+27.10.2010 O
+ROB 10–102; en vigueur dès le 1. 1. 2011
