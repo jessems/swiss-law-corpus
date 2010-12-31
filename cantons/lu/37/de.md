@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/54332/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -33,15 +33,20 @@ G 2003 127
 
 Änderungen
 
-Tabelle (44KB)
+Tabelle (90KB)
 
 Rechtstext
 
 HTML
 
-PDF (118KB)
+Hinweise
 
-Tabelle der Änderungen der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 6. Mai 2003 (G 2003 127)
+PDF (184KB)
+
+Erlass ändert per 1. Februar 2011
+
+Tabelle der Änderungen der Verordnung über die Aufgaben der Departemente und der Staatskanzlei
+sowie die Gliederung der Departemente in Dienststellen vom 6. Mai 2003 (G 2003 127)
 Nr. der
 Änderung
 
@@ -81,18 +86,6 @@ Spitalverordnung, 24. 1. 06
 16. 3. 07
 Änderung
 5. 6. 07
-Verordnung über 15. 6. 07
-die Errichtung, Organisation
-und Finanzierung der zentralen
-Statistikstelle
-Änderung
-13. 11. 07
-Änderung
-27. 11. 07
-Änderung
-11. 12. 07
-Änderung
-10. 11. 09
 
 6.
 7.
@@ -103,12 +96,6 @@ Statistikstelle
 12.
 13.
 14.
-15.
-
-16.
-17.
-18.
-19.
 
 Datum
 
@@ -184,23 +171,51 @@ geändert
 —
 —
 —
-—
 
 G 2006 37
 G 2007 33
 G 2007 177
-G 2007 208
 
 §8
 §§ 4, 6, 8
 §§ 2, 3, 5, 6, 8
+
+geändert
+geändert
+geändert
+
+15.
+
+16.
+17.
+18.
+19.
+20.
+
+Verordnung über 15. 6. 07
+die Errichtung, Organisation
+und Finanzierung der zentralen
+Statistikstelle
+Änderung
+13. 11. 07
+Änderung
+27. 11. 07
+Änderung
+11. 12. 07
+Änderung
+10. 11. 09
+Änderung
+14. 12. 10
+
+—
+
+G 2007 208
+
 §§ 4, 8
 
 geändert
-geändert
-geändert
-geändert
 
+—
 —
 —
 —
@@ -210,12 +225,15 @@ G 2007 324
 G 2007 383
 G 2007 497
 G 2009 369
+G 2010 358
 
 §8
 §8
 §§ 4, 8
 §8
+§8
 
+geändert
 geändert
 geändert
 geändert
@@ -279,6 +297,7 @@ n. Vermessungswesen.
 §3
 
 Bildungs- und Kulturdepartement
+
 Zu den Aufgaben des Bildungs- und Kulturdepartementes gehören insbesondere
 a. Erziehung und Bildung,
 b. Wissenschaft und Forschung,
@@ -292,6 +311,7 @@ i. Kulturpflege und Kulturförderung,
 j. …5
 
 3
+
 Gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde der Unterabsatz h neu gefasst und der Unterabsatz m aufgehoben.
 4
 Gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde der Unterabsatz h neu gefasst und der Unterabsatz m aufgehoben.
@@ -435,6 +455,7 @@ b. Bildungs- und Kulturdepartement
 5. Dienststelle Hochschulbildung, Kultur und Sport17
 
 14
+
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
 Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 15
@@ -511,14 +532,8 @@ Dienstaufsicht:
 12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin28
 13. Regierungsstatthalter und -statthalterinnen
 14. Schlichtungsbehörde für Miete und Pacht
-15. Staatsanwaltschaft
-unterstellt:
-– Amtsstatthalterämter
-– Jugendanwaltschaft
-– Kantonales Untersuchungsrichteramt29
-f.
-
-Staatskanzlei
+15. Staatsanwaltschaft29
+f. Staatskanzlei
 administrativ zugeordnet:
 – Finanzkontrolle
 – kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte30
@@ -527,13 +542,13 @@ IV. Schlussbestimmungen
 §9
 
 Aufhebung eines Erlasses
-
 Die Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
 Gliederung der Departemente in Dienststellen vom 14. August 200031 wird aufgehoben.
 
 § 10
 
 Inkrafttreten
+
 Die Verordnung tritt am 1. Juli 2003 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 6. Mai 2003
@@ -542,10 +557,11 @@ Schultheiss: Margrit Fischer-Willimann
 Staatsschreiber: Viktor Baumeler
 
 28
+
 Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde
 Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
 29
-Gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde Unterabsatz e neu gefasst.
+Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 30
 Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
 31
