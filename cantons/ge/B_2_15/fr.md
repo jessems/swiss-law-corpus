@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 15"
 title: "Loi sur les archives publiques"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/177924/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177926/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31656"
 format: "pdf"
 ---
@@ -118,14 +118,13 @@ documents et la protection des données personnelles, du 5 octobre 2001.
 ont été clos.
 4 Les documents classés selon des noms de personnes et qui contiennent des données personnelles sensibles ou des profils de la personnalité ne peuvent être consultés que 10 ans
 après le décès de la personne concernée, à moins que celle-ci n'en ait autorisé la consultation. Si la date de la mort est inconnue ou n'est déterminable que moyennant un travail
-disproportionné, le délai de protection expire 100 ans après la naissance. Si ni la date du décès, ni celle de la naissance ne peuvent être déterminées, le délai de protection expire 100
-ans à compter de l'ouverture du dossier.
+disproportionné, le délai de protection expire 100 ans après la naissance. Si ni la date du décès, ni celle de la naissance ne peuvent être déterminées, le délai de protection expire
+100 ans à compter de l'ouverture du dossier.
 5 Le Conseil d’Etat, soit pour lui le département, peut autoriser la consultation des archives avant l’expiration des délais prévus aux alinéas 3 et 4, si aucun intérêt public ou privé
 prépondérant digne de protection ne s’y oppose, en particulier :
 a) si la consultation est faite dans l’intérêt prépondérant de la personne touchée ou de tiers, ou
-b) si les documents sont nécessaires à l’exécution d’un projet de recherche déterminé; dans ce cas, il peut être exigé que les données personnelles soient rendues anonymes.
-6 La compétence prévue à l’alinéa 5 appartient au président de la commission de gestion du pouvoir judiciaire pour les archives judiciaires et à l’autorité communale pour les archives
-communales.
+b) siles documents sont nécessaires à l’exécution d’un projet de recherche déterminé; dans ce cas, il peut être exigé que les données personnelles soient rendues anonymes.
+6 La compétence prévue à l’alinéa 5 appartient au Ministère public pour les archives judiciaires et au magistrat communal responsable pour les archives communales. (3)
 7 A l'expiration des délais de protection figurant aux alinéas 3 et 4, l'accès aux archives en question peut encore être limité, par les autorités visées aux alinéas 5 et 6, en considération
 d'un intérêt public ou privé majeur et manifestement prépondérant qui s'y opposerait.
 8 Restent réservées les restrictions d'accès résultant de conventions de dépôt conclues avec les actuels ou précédents propriétaires d'archives d'origine privée, ou dictées par l'état de
@@ -150,7 +149,7 @@ l’information du public, l’accès aux documents et la protection des donnée
 
 Chapitre V Interdiction d’accès
 Art. 16 Interdiction d’accès
-1 En cas de violation de la présente loi, de ses règlements d’application et des décisions prises en application de cette législation, le Conseil d’Etat, soit pour lui le chef du département ,
+1 En cas de violation de la présente loi, de ses règlements d’application et des décisions prises en application de cette législation, le Conseil d’Etat, soit pour lui le chef du département,
 peut interdire au contrevenant l’accès aux Archives d’Etat pour une durée maximale d’un an.
 2 La compétence prévue à l’alinéa 1 appartient au magistrat communal responsable ou à l’organe directeur des institutions publiques visées à l’article 1, alinéa 1, lettre b, chiffre 4, en ce
 qui concerne l’accès à leurs locaux d’archives.
@@ -165,16 +164,16 @@ Art. 17 Contenu de la décision
 2 La décision autorisant la destruction d’un fonds d’archives historiques mentionne en outre le préavis de la commission consultative des archives.
 Art. 18 Recours
 1 Les décisions prises en application de la présente loi et de ses dispositions d’exécution sont sujettes à recours.
-2 Le recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du
-22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+2 Le recours contre les décisions prises par le Ministère public en vertu de la présente loi ou de ses dispositions d’application, est du ressort de la chambre administrative de la Cour de
+justice ou, si la décision porte sur les archives de la Cour de justice, de la Cour d’appel du pouvoir judiciaire.(3)
 3 Le préposé cantonal à la protection des données et à la transparence a qualité pour recourir lorsque la décision prise suppose l’application coordonnée de la loi sur l’information du
 public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(2)
 Art. 19 Qualité pour recourir
 Les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de l’histoire ou à la sauvegarde d’archives
 ont qualité pour recourir contre l’autorisation de détruire un fonds d’archives historiques.
 Art. 20 Mesures d’instruction
-Dans le cadre de l’instruction du recours, le Tribunal administratif peut consulter les archives dont la décision attaquée limite ou exclut la consultation. Il prend toute mesure utile pour
-éviter que le recourant ait accès à ces archives avant droit jugé.
+Dans le cadre de l’instruction du recours, la chambre administrative de la Cour de justice (4) peut consulter les archives dont la décision attaquée limite ou exclut la consultation. Elle
+prend toute mesure utile pour éviter que le recourant ait accès à ces archives avant droit jugé.
 
 Chapitre VII Dispositions finales et transitoires
 Art. 21 Dispositions d’application
@@ -182,8 +181,8 @@ Art. 21 Dispositions d’application
 2 Il arrête le tarif de l’émolument prévu à l’article 11, alinéa 5, de la présente loi.
 Art. 22 Clause abrogatoire
 La loi sur les archives publiques, du 2 décembre 1925, est abrogée.
-
 Art. 23 Entrée en vigueur
+
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 RSG
@@ -208,8 +207,16 @@ Entrée en vigueur
 01.03.2002
 01.01.2010
 
+26.09.2010
+01.01.2011
+
+01.01.2011
+01.01.2011
+
 Modifications :
 1. n. : 12/1 phr. 3
 2. n. : 1/4, 15A, 18/3;
 n.t. : 1/1b, 4, 9/2, 11, 12;
 a. : 14/2, 14/3, 14/4
+3. n.t. : 12/6, 18/2
+4. n.t. : rectification selon 7C/1, B 2 05 (20)
