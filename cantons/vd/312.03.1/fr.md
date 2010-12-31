@@ -3,794 +3,230 @@ jurisdiction: "VD"
 number: "312.03.1"
 title: "TARIF des frais judiciaires pénaux"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/93785/fr"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5cf10443-5508-4ce2-a9a1-fce79d3faa99/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18631"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 07.10.2003, entrée en vigueur le 01.11.2003 - Etat au 01.01.2009 (en vigueur)
-
 TARIF
-des frais judiciaires pénaux
-(TFJP)
 
-312.03.1
+des frais de procédure et indemnités en matière pénale
 
-du 7 octobre 2003
+(TFIP)
+
+du 28 septembre 2010
 
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 
-vu l'article 8, alinéa 4 de la loi d'organisation judiciaire du 12 décembre 1979 A
+vu l'article 32 de la loi d'introduction du Code de procédure pénale suisse du 19 mai 2009 (LVCPP)[^1]
+
 arrête
-arrête
-
-Chapitre I
-Art. 1
-
-Dispositions générales
-
-1
-
-1
-
-Le tarif des frais judiciaires pénaux détermine les frais dus par les parties à l'Etat à la suite d'une instruction pénale, dans
-le cadre d'une commission rogatoire ou à la suite d'une condamnation pénale. Les frais comprennent les émoluments et les
-débours.
-2
-
-L'émolument, au sens du présent tarif, assure la couverture du travail de l'office et celle de ses dépenses courantes, telles
-que frais de port, téléphone et téléfax en Suisse, indemnités de transport (sous réserve des chiffres 4 et 5 de l'alinéa
-suivant), etc.
-3
-
-Sont des débours :
-1. les sommes que l'office paie à des tiers mis en oeuvre par lui : médecin, expert, traducteur, défenseur d'office,
-entreprise spécialisée, banque, etc.;
-2. les notes établies par les services spécialisés de la police, y compris les brigades de la circulation, pour des
-rapports et des constats scientifiques ou techniques, pour les frais d'intervention, etc.;
-3. les notes établies par les autres services de l'Etat, soit notamment les notes de geôle, d'escorte, d'hôpital, de
-recherches par ordinateur, etc.;
-4. l'indemnité prévue à l'article 31 du présent tarif;
-5. les frais de déplacement et de séjour hors du canton et à l'étranger des magistrats, des fonctionnaires et des
-agents de la police judiciaire chargés d'une mission par l'autorité judiciaire;
-6. les frais occasionnés par la mise en oeuvre des agents infiltrés;
-7. les indemnités versées aux témoins, assignés d'office ou à la requête d'une partie, ainsi qu'aux dénonciateurs;
-8. les frais particuliers occasionnés par la comparution et la protection des témoins;
-9. les frais occasionnés par la mise en oeuvre de mesures de surveillance de la correspondance postale ou des
-télécommunications;
-10. les frais d'insertion dans les journaux et de téléphone et téléfax à l'étranger.
-
-Art. 2 1
-1
-
-Pour chaque affaire, il est établi une liste de frais indiquant les émoluments et les débours de tous les offices, à l'exclusion
-des indemnités prélevées sur le dépôt ou l'avance de frais de la partie, qui font l'objet d'un décompte spécial (art. 6
-ci-dessous).
-2
-
-Pour chaque partie condamnée aux frais, il est établi une note de frais indiquant la somme qu'elle devra payer à l'Etat.
-
-3
-
-La liste de frais reste au dossier. La note de frais est destinée à l'autorité chargée du recouvrement des frais. Le Ministère
-public l'envoie à cette autorité une fois le jugement devenu définitif et exécutoire.
-4
-
-L'office est dispensé d'établir une liste de frais dans les affaires où le juge peut facilement arrêter la note de frais (refus de
-suivre, décisions et jugements du président du Tribunal des mineurs, du tribunal ou du juge d'application des peines, rejet
-d'une demande de révision par le Tribunal cantonal, décisions du président telles que révocation du sursis, cautionnement
-préventif de l'article 57 CP A, réhabilitation, etc.).
-5
-
-Le Tribunal cantonal établit la formule de la liste de frais et celle de la note de frais.
-
-Art. 3
-1
-
-La liste de frais est établie par le greffier pour les émoluments et débours de l'office. Le Ministère public peut, sans
-préjudice de son droit de recours, la rectifier d'office jusqu'à la transmission du dossier à l'autorité de jugement.
-Art. 3bis 1
-1
-
-Le juge instructeur arrête la note de frais en cas d'ordonnance de refus de suivre, de non-lieu, de condamnation et de
-dessaisissement.
-
-312.03.1
-2
-
-T. frais judiciaires pénaux
-
-Le Tribunal d'accusation arrête la note de frais :
-a. en cas d'arrêt prononçant ou confirmant un non-lieu ou un refus de suivre, la note étant limitée aux frais relatifs
-aux opérations de recours lorsque le juge instructeur a statué conformément à l'alinéa premier ci-dessus, à
-moins qu'il ne soit aussi saisi d'un recours sur les frais (art. 11);
-b. en cas d'arrêt sur opposition, limitée aux frais et dépens, contre une ordonnance de condamnation (art. 270, al. 2
-CPP A);
-c. dans les autres cas, lorsqu'il condamne le recourant aux frais de son recours (art. 307 CPP).
-
-3
-
-Le Tribunal arrête la note de frais, lorsqu'il y a renvoi, pour les opérations de l'enquête (y compris celles devant le
-Tribunal d'accusation) et celles du jugement, le montant fixé par le juge instructeur dans l'ordonnance de condamnation
-pouvant ainsi être modifié.
-4
 
-La Cour de cassation pénale et la Chambre des révisions arrêtent la note de frais pour leurs opérations, ainsi que pour les
-opérations antérieures si elles sont saisies d'un recours sur les frais ou si leur arrêt a une influence sur les frais.
-5
+# Chapitre I Dispositions générales
 
-Le juge d'application des peines arrête la note de frais lorsque, dans une décision ou un jugement, il entend faire supporter
-en tout ou en partie les frais au condamné.
-Art. 4
-1
+###### Art. 1 Champ d'application[^2]
 
-Au moment où il rend sa décision sur le fond, le juge porte sur la note de frais la somme résultant de l'addition des
-émoluments et des débours de la liste de frais, sous les réserves suivantes :
-1. lorsqu'il y a plusieurs prévenus, le juge répartit cette somme, la partie ne pouvant être condamnée qu'au
-paiement des débours qui la concernent;
-2. le juge ne porte pas sur la note de frais les frais figurant sur la liste relatifs aux infractions à raison desquelles le
-prévenu a été libéré (art. 157, al. 3 CPP A). L'article 158 CPP est réservé;
-3. le juge peut réduire ou augmenter le montant des émoluments pour tenir compte des circonstances particulières
-et notamment pour les adapter à la nature de l'affaire, à la peine infligée, au travail fourni par l'office et à la
-situation financière de la partie;
-4. le juge peut aussi réduire les débours pour tenir compte de la situation financière de la partie.
-2
-
-Lorsque la partie qui devra supporter les frais a usé de procédés abusifs qui ont alourdi les opérations, le juge peut
-augmenter le montant des émoluments, mais sans dépasser le double du maximum prévu.
-3
+<sup>1</sup> Le présent tarif détermine les frais dus par les parties à l'Etat à la suite d'une procédure pénale, dans le cadre d'une commission rogatoire ou en cas de décision judiciaire ultérieure indépendante.
 
-Les cours du Tribunal cantonal arrêtent la note de frais après rédaction de l'arrêt, en appliquant les règles qui précèdent.
+###### Art. 2 Emoluments et débours
 
-Art. 5 1
-1
+<sup>1</sup> Les frais de procédure se composent des émoluments visant à couvrir les frais et les débours effectivement supportés.
 
-Le juge de première instance et le Tribunal d'accusation ne sont pas tenus d'indiquer dans quelle proportion ils répartissent
-les frais entre les prévenus, ni quelle fraction des frais ils mettent à la charge de la partie lorsque celle-ci n'est condamnée
-qu'à une part des frais (art. 157, al. 2 et 3 et 159 CPP A).
-2
+<sup>2</sup> Sont notamment des débours:
 
-Il en va de même pour le juge d'application des peines lorsqu'il n'entend faire supporter qu'une partie des frais au
-condamné.
-3
+- 1. les frais imputables à la défense d'office et à l'assistance gratuite ;
+- 2. les frais d'interprète ou de traducteur, l'article 426 alinéa 3 lettre b CPP étant réservé ;
+- 3. les frais d'expertise ;
+- 4. les sommes que l'office paie à des tiers mis en œuvre par lui : médecin, entreprise spécialisée, etc. ;
+- 5. les notes établies par les services spécialisés de la police ;
+- 6. les notes établies par les autres services de l'Etat à l'exception des frais afférant à la détention avant jugement (notes de geôle) ;
+- 7. les frais de participation d'autres autorités (entraide judiciaire) ;
+- 8. les frais engendrés par les mesures de protection au sens des articles 149 et ss CPP ;
+- 9. les frais de déplacement et de séjour hors du canton et à l'étranger des magistrats, des fonctionnaires et des agents de la police judiciaire chargés d'une mission par l'autorité judiciaire ;
+- 10. les frais occasionnés par les mesures de surveillance secrètes ;
+- 11. les indemnités versées aux témoins, assignés d'office ou à la requête d'une partie, aux dénonciateurs, aux experts ;
+- 12. l'indemnité à des tiers au sens des articles 211 alinéa 2 CPP et 26 LVCPP[^1] ;
+- 13. les frais de port, de téléphone et autres frais analogues (publication du jugement ; audition par vidéoconférence).
 
-Le juge motive sommairement dans le jugement sa décision d'augmenter les émoluments (art. 4, ch. 3 ci-dessus).
+###### Art. 3 Liste de frais et note de frais
 
-Art. 6
-1
+<sup>1</sup> Pour chaque affaire, l'office concerné établit une liste de frais indiquant ses émoluments et ses débours. La fourniture de sûretés (art. 125 CPP et 238 CPP) fait l'objet d'un décompte spécial.
 
-Lorsque la partie a fait un dépôt ou une avance de frais, le juge ordonne la restitution immédiate du solde disponible ou le
-porte en déduction du montant de la note de frais.
-Art. 7 1
-1
+<sup>2</sup> Pour chaque partie condamnée aux frais, il est établit une note de frais indiquant la somme qu'elle devra payer à l'Etat ; les articles 135 alinéa 4 et 426 alinéa 4 CPP sont réservés.
 
-Le juge signe la note de frais et indique en outre, dans l'ordonnance, dans le jugement, dans le prononcé ou dans l'arrêt, le
-montant des frais mis à la charge de chaque partie.
-Art. 8
-1
+<sup>3</sup> La liste de frais reste au dossier. La note de frais est destinée à l'autorité chargée du recouvrement des frais.
 
-L'office réunit les notes de débours pour la date du jugement et se renseigne auprès des services de l'Etat sur le coût de la
-détention et sur celui de l'hospitalisation à cette date.
-2
+###### Art. 4 Dispense de liste de frais
 
-Les débours venus à la connaissance du juge après le jugement, l'arrêt ou l'une des décisions mentionnées à l'article 3 bis,
-alinéa 1er sont portés sur la liste de frais. Si l'importance de ces débours le justifie, le juge peut établir une note de frais
-complémentaire qui est communiquée au Ministère public et à la partie, par lettre-signature avec accusé de réception et avis
-du droit et du délai de recours; cette communication ne peut intervenir plus de six mois après le jugement ou l'arrêt.
-Art. 9 1
-1
+<sup>1</sup> L'autorité pénale est dispensée d'établir une liste de frais dans les affaires où elle peut facilement arrêter la note de frais (décisions et jugements du président et/ou du Tribunal des mineurs, du juge d'application des peines et/ou du Collège des juges d'application des peines, décisions du président du tribunal d'arrondissement, décisions postérieures au jugement, etc.).
 
-La partie condamnée aux frais par le juge d'instruction, le président du tribunal de première instance, le tribunal de
-première instance ou le juge d'application des peines, le Ministère public, ainsi que le défenseur d'office dans les cas des
-articles 27 à 30, peuvent recourir pour fausse application du tarif.
-2
+###### Art. 5 Procédure et recouvrement
 
-Le recours fondé sur une fausse application de l'article 4, alinéa 1er, chiffres 3 et 4, et alinéa 2 ci-dessus n'est recevable
-que pour abus du pouvoir d'appréciation.
+<sup>1</sup> Chaque office arrête sa note de frais et la porte sur la liste de frais.
 
-Procédure pénale en général
+<sup>2</sup> En règle générale, la note de frais n'est adressée à l'autorité de recouvrement qu'une fois le jugement devenu définitif et exécutoire, de sorte que les frais, arrêtés par l'autorité concernée, suivent le sort de la cause au fond.
 
-312.03.1
+<sup>3</sup> Toutefois, lorsqu'en cours de procédure, l'autorité de recours condamne le recourant aux frais de son recours, elle peut adresser sa note à l'autorité de recouvrement. Dans ce cas, elle ne porte pas ses frais sur la liste de frais.
 
-Art. 10
-1
+###### Art. 6 Calcul et répartition des frais
 
-Le Ministère public peut, dans les dix jours dès réception du dossier, rectifier d'office les erreurs manifestes de la note de
-frais au sens de l'article 3 bis du tarif.
-2
+<sup>1</sup> Au moment où elle rend sa décision sur le fond, l'autorité pénale porte sur la note de frais la somme résultant de l'addition des frais et des débours de la liste des frais, sous les réserves suivantes:
 
-La note de frais rectifiée est communiquée à la partie par lettre-signature avec accusé de réception et avis du droit et du
-délai de recours.
-3
+- 1. lorsqu'il y a plusieurs prévenus, chaque prévenu supporte une part des frais communs et les frais qui lui sont propres. Les frais communs sont répartis proportionnellement entre les prévenus. L'article 418 alinéa 2 CPP est réservé ;
+- 2. le prévenu ne supporte pas les frais relatifs aux infractions à raison desquelles il est libéré. Les articles 419 et 426 alinéa 2 CPP sont réservés.
 
-Les articles 11 à 13 du tarif sont applicables par analogie.
+<sup>2</sup> L'article 425 CPP est réservé.
 
-Art. 11 1
-1
+###### Art. 7 Sûretés et avance de frais
 
-Le recours est porté au Tribunal d'accusation s'il s'agit d'une décision du juge instructeur et à la Cour de cassation pénale
-s'il s'agit d'une décision du tribunal de première instance ou de son président, ainsi que du juge d'application des peines.
-2
+<sup>1</sup> L'autorité pénale compétente ordonne la restitution immédiate au prévenu des sûretés libérées. L'article 239 alinéa 2 CPP est réservé. Si la partie a été astreinte à une avance de frais, le solde disponible lui est restitué ou, en cas de condamnation à des frais, est porté en déduction du montant de la note.
 
-Les articles 58 et 59 de la loi sur la juridiction pénale des mineurs Asont réservés.
+###### Art. 8 Communication des frais
 
-Art. 12
-1
+<sup>1</sup> La direction de la procédure signe la note de frais et indique en outre, dans l'ordonnance, dans le jugement, dans le prononcé ou dans l'arrêt le montant des frais mis à la charge de chaque partie.
 
-Le recours sur le montant des frais s'exerce et s'instruit avec le recours sur le fond ou avec le recours sur le principe de la
-condamnation à tout ou partie des frais.
-2
+###### Art. 9 Note de frais complémentaire
 
-S'il n'y a pas de recours sur le fond ni sur le principe de la condamnation à tout ou partie des frais, le recours s'exerce et
-s'instruit comme un recours sur le fond, sous les réserves suivantes :
-1. le délai de mémoire n'est imparti que s'il y a recours du Ministère public et seulement aux parties intimées à ce
-recours;
-2. l'arrêt est rendu à huis clos.
-Art. 13
-1
+<sup>1</sup> L'office réunit les notes des débours pour la date du jugement.
 
-L'autorité de recours maintient ou réforme la note de frais après avoir pris, le cas échéant, des renseignements
-complémentaires.
-Art. 14
-1
+<sup>2</sup> Si des débours sont portés à la connaissance de l'autorité pénale après la date du jugement, de l'arrêt ou de toute décision qui clôt la procédure, la direction de la procédure peut établir une note de frais complémentaire.
 
-Les notes de frais et les coupons sont assimilés à une décision judiciaire (art. 80 LP A).
+###### Art. 10 Recours
 
-Chapitre II
+<sup>1</sup> La partie condamnée aux frais et le Ministère public peuvent recourir pour fausse application du tarif.
 
-Les émoluments
+<sup>2</sup> Le recours s'exerce conformément aux dispositions du titre 9 du Code de procédure pénale suisse.
 
-SECTION I
+###### Art. 11 Titre à la mainlevée
 
-COPIE ET CONSULTATION DES DOSSIERS
+<sup>1</sup> Les notes de frais et les coupons sont assimilés à une décision judiciaire au sens de l'article 80 LP[^3] .
 
-Art. 15
-1
+# Chapitre II Les émoluments
 
-Pour toutes les opérations relatives à la rédaction d'une attestation ou déclaration qui n'est pas remise d'office, il est perçu
-un émolument de 50 à 300 francs.
-2
+###### Art. 12 Attestations, copies, photocopies[^4]
 
-Pour les copies, photocopies ou extraits d'actes, certifiés conformes, qui ne sont pas délivrés d'office, il est dû un
-émolument de 2 francs par page ou fraction de page, mais 20 francs au moins. S'il est demandé simultanément plus de
-cinquante photocopies, celles qui dépassent ce nombre ne sont comptées qu'un franc.
-3
+<sup>1</sup> Pour toutes les opérations relatives à la rédaction d'une attestation ou déclaration qui n'est pas remise d'office, il est perçu un émolument de 50 à 300 francs.
 
-Pour les photocopies non certifiées conformes effectuées à la demande d'une partie ou d'un tiers, il est dû 2 francs par
-page. S'il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne sont comptées
-qu'un franc. Les photocopies effectuées par une partie, son conseil ou un tiers sur un appareil à la disposition du public sont
-comptées 30 centimes.
-4
+<sup>2</sup> Pour les copies, photocopies ou extraits d'actes, certifiés conformes, qui ne sont pas délivrés d'office, il est dû un émolument de 2 francs par page ou fraction de page, mais 20 francs au moins. S'il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne sont comptées qu'un franc.
 
-Pour des recherches dans les archives nécessitant plus d'une demi-heure, il est perçu un émolument de 80 francs pour
-l'heure initiale ou fraction de celle-ci supérieure à une demi-heure, puis de 30 francs par demi-heure ou fraction de
-demi-heure ultérieure.
-5
+<sup>3</sup> Pour les photocopies non certifiées conformes effectuées à la demande d'une partie ou d'un tiers, il est dû 2 francs par page. S'il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne sont comptées qu'un franc. Les photocopies effectuées par une partie, son conseil ou un tiers sur un appareil à la disposition du public sont comptées 30 centimes.
 
-Si son office dispose des moyens techniques nécessaires, le greffier peut fournir une copie des documents dont il dispose
-déjà sous une forme numérique à la partie ou au tiers qui en font la demande. L'émolument est calculé sur la base du poids
-total des fichiers dupliqués à raison de 50 centimes pour 20 Ko (kilooctet), déduction faite des fichiers déjà fournis
-antérieurement contre émolument sous cette forme. L'émolument est de 30 francs au moins.
-Art. 16
-1
+<sup>4</sup> Pour des recherches dans les archives nécessitant plus d'une demi-heure, il est perçu un émolument de 80 francs pour l'heure initiale ou fraction de celle-ci supérieure à une demi-heure, puis de 30 francs par demi-heure ou fraction de demi-heure ultérieure.
 
-La consultation du dossier par une partie, son conseil ou son assureur est en principe gratuite.
+<sup>5</sup> Si son office dispose des moyens techniques nécessaires, le greffier peut fournir une copie des documents dont il dispose déjà sous une forme numérique à la partie ou au tiers qui en font la demande. Il est perçu un émolument de 100 à 300 francs par support de données de type DVD ou équivalent.
 
-2
+###### Art. 13 Consultation du dossier
 
-Lorsque, exceptionnellement, à la requête du conseil d'une partie, le dossier est envoyé par la poste à celui-ci, ledit conseil
-s'acquitte contre remboursement d'un émolument de 50 francs, taxes postales comprises. Le conseil d'office en est dispensé.
-3
+<sup>1</sup> La consultation du dossier par une partie, son conseil ou son assureur est en principe gratuite.
 
-La consultation par un tiers du dossier d'une affaire terminée (art. 153 CPP A) donne lieu à un émolument que le greffier
-arrête en fonction des recherches effectuées, mais au maximum à 500 francs.
+<sup>2</sup> Lorsque, exceptionnellement, à la requête du conseil d'une partie, le dossier est envoyé par la poste à celui-ci, ledit conseil s'acquitte contre remboursement d'un émolument de 50 francs, taxes postales comprises. Le conseil d'office en est dispensé.
 
-312.03.1
+<sup>3</sup> La consultation par un tiers du dossier d'une affaire terminée donne lieu à un émolument que le greffier arrête en fonction des recherches effectuées, mais au maximum à 500 francs.
 
-T. frais judiciaires pénaux
+###### Art. 14 Procédure d'encaissement
 
-Art. 17
-1
+<sup>1</sup> Les émoluments prévus aux articles 12 et 13 sont encaissés après établissement d'un coupon en deux exemplaires, dont un est remis au requérant.
 
-Les émoluments prévus aux articles 15 et 16 sont encaissés après établissement d'un coupon en deux exemplaires, dont un
-est remis au requérant.
+###### Art. 15 Juge d'application des peines
 
-SECTION II
+<sup>1</sup> L'émolument est établi sur la base du nombre de pages des procès-verbaux des opérations et audiences, ainsi que des prononcés.
 
-JUGE INSTRUCTEUR
+<sup>2</sup> Par page ou fraction de page, il est de 75 francs.
 
-Art. 18
-1
+###### Art. 16 Tribunal des mesures de contrainte
 
-L'émolument est établi sur la base du nombre de pages des procès-verbaux des opérations et décisions et des auditions, y
-compris les auditions par la police.
-2
+<sup>1</sup> L'émolument est établi sur la base du nombre de pages des procès-verbaux des opérations et audiences, ainsi que des prononcés.
 
-Par page ou fraction de page, il est de 75 francs.
+<sup>2</sup> Par page ou fraction de page, il est de 75 francs.
 
-Art. 18bis
-1
+<sup>3</sup> Il est réduit de moitié en cas de procédure pénale applicable aux mineurs.
 
-Pour une ordonnance de refus de suivre, l'émolument est de 100 à 600 francs.
+###### Art. 17 Tribunal des mineurs
 
-2
+<sup>1</sup> Pour les décisions ou les jugements rendus par le tribunal ou son président, l'émolument est de 100 à 3'000 francs.
 
-Il comprend l'émolument prévu à l'article 18.
+###### Art. 18 Président du tribunal d'arrondissement
 
-SECTION III
+<sup>1</sup> Pour toutes les décisions prises sans audience, l'émolument est de 200 à 500 francs.
 
-PROCUREUR GÉNÉRAL
+<sup>2</sup> Pour toutes les décisions prises en audience, l'émolument est de 300 à 700 francs.
 
-Art. 19
-1
+###### Art. 19 Tribunaux d'arrondissement
 
-L'article 18 est applicable par analogie à l'ordonnance de classement rendue par le Procureur général.
+<sup>1</sup> L'émolument est fondé sur la demi-journée d'audience à raison de:
 
-SECTION IV
+- 700 francs pour le tribunal de police ;
+- 1'500 francs pour le tribunal correctionnel ;
+- 2'000 francs pour le tribunal criminel.
 
-TRIBUNAL DES MINEURS
+<sup>2</sup> L'audience consacrée à la délibération et à la lecture du jugement n'est pas comptée.
 
-Art. 20
-1
+<sup>3</sup> Si l'audience du tribunal de police a duré moins d'une heure, y compris la lecture du jugement, l'émolument est de 400 francs.
 
-Pour les décisions ou les jugements du président ou du tribunal, l'émolument est de 100 à 1'500 francs.
+###### Art. 20 Chambre des recours pénale
 
-SECTION V
+<sup>1</sup> L'émolument est établi sur la base du nombre de pages. Par page ou par fraction de page, il est de:
 
-PRÉSIDENT DU TRIBUNAL D'ARRONDISSEMENT
+- 110 francs lorsque la Chambre des recours pénale statue en collège
+- 90 francs lorsque l'arrêt est rendu par un juge unique (art. 395 CPP).
 
-Art. 21
-1
+<sup>2</sup> L'émolument est réduit de moitié en cas de procédure pénale applicable aux mineurs.
 
-Pour les décisions prises sans audience, l'émolument est de 200 à 500 francs.
+###### Art. 21 Cour d'appel pénale
 
-2
+<sup>1</sup> L'émolument est établi sur la base du nombre de pages. Par page ou par fraction de page, il est de:
 
-Pour les décisions prises en audience, l'émolument est de 300 à 600 francs.
+- 110 francs lorsque le jugement est rendu par la juridiction d'appel ;
+- 90 francs lorsque le jugement est rendu par un juge unique.
 
-SECTION VI
-Art. 22
-1
+<sup>2</sup> Lorsque la Cour d'appel pénale statue en procédure orale (art. 405 CPP ), il est en outre compté 700 francs par demi-journée d'audience. Si l'audience a duré moins d'une heure, l'émolument est de 400 francs.
 
-TRIBUNAUX D'ARRONDISSEMENT
+<sup>3</sup> L'émolument est réduit de moitié en cas de procédure pénale applicable aux mineurs.
 
-3
+###### Art. 22 Révision et récusation
 
-L'émolument est fondé sur la demi-journée d'audience à raison de :
+<sup>1</sup> Les articles 20 et 21 s'appliquent par analogie aux demandes de révision et de récusation.
 
-– 700 francs pour le tribunal de police ;
-– 1'500 francs pour le tribunal correctionnel à deux juges ;
-– 1'800 francs pour le tribunal correctionnel à quatre juges ;
-– 2'500 francs pour le tribunal criminel.
-2
-L'audience consacrée à la délibération et à la lecture du jugement n'est pas comptée; l'application de l'article 4, alinéa 1er,
-chiffre 3 du tarif est réservée.
-3
+# Chapitre III Les débours[^5]
 
-Si l'audience du tribunal de police a duré moins d'une heure, y compris la lecture du jugement, l'émolument est de 400
-francs.
+###### Art. 23 Experts, interprètes, traducteurs, professions médicales et paramédicales
 
-SECTION VII
+<sup>1</sup> La direction de la procédure arrête le montant des frais d'experts, d'interprètes ou de traducteurs.
 
-TRIBUNAL CANTONAL
+<sup>2</sup> Ces personnes fournissent, sur demande, une note détaillée pour leurs opérations, vacations et débours.
 
-Art. 23
-1
+<sup>3</sup> Les médecins, dentistes, chimistes, vétérinaires (etc.) sont indemnisés conformément aux tarifs qui les concernent. Les interprètes sont indemnisés, sauf exception, à un tarif horaire de 60 francs. S'ils sont indépendants, le tarif horaire est de 75 francs.
 
-Pour les audiences devant le Tribunal d'accusation au sens de l'article 305, alinéa 2 CPP A, l'émolument est de 300 francs.
+###### Art. 24 Transports et déplacements
 
-2
+<sup>1</sup> Les indemnités de transport et de déplacements des magistrats et des fonctionnaires judiciaires sont fixées par un arrêté spécial.
 
-Pour les arrêts du Tribunal d'accusation, par page ou fraction de page, l'émolument est :
-– pour un recours contre une décision rendue par le juge des mineurs, de 80 francs;
-– pour un recours contre une décision rendue par le juge d'instruction ou le président du tribunal
-d'arrondissement, de 110 francs
+###### Art. 25 Autres indemnités
 
-3
+<sup>1</sup> Le témoin cité en justice a droit, s'il est domicilié hors de la localité où siège l'autorité de jugement, à une indemnité de transport correspondant au coût du déplacement par les transports publics, calculée au tarif le plus bas, et, s'il n'y a pas de transport public, à une indemnité de 70 centimes par kilomètre parcouru. En outre, la direction de la procédure lui alloue sur demande une indemnité de 20 à 300 francs par demi-journée, selon le gain et le temps perdus.
 
-Pour les arrêts de la Cour de cassation pénale, par page ou fraction de page, l'émolument est :
-– pour un recours contre une décision du président du tribunal d'arrondissement, un jugement du président du
-Tribunal des mineurs ou du Tribunal des mineurs, de 90 francs;
-– pour un recours contre un jugement du tribunal de police, du tribunal correctionnel ou du tribunal criminel, de
-130 francs.
+<sup>2</sup> Si le témoin est assigné à la requête d'une partie, celle-ci peut être astreinte à en avancer les frais.
 
-4
+<sup>3</sup> Le témoin amené par une partie n'a pas droit à une indemnité.
 
-Pour les arrêts du président de la Cour de cassation pénale, l'émolument est de 300 à 600 francs.
+###### Art. 26 Règlement des débours et indemnités
 
-Procédure pénale en général
+<sup>1</sup> Les débours et indemnités dus aux défenseurs d'office, témoins, interprètes, experts, médecins, ainsi qu'à toute personne commise ou requise par l'autorité judiciaire, sont payés par l'office concerné, après modération lorsque le montant de l'indemnité doit être visé par la direction de la procédure.
 
-312.03.1
+<sup>2</sup> Le règlement des notes des services de l'Etat fait l'objet d'instructions spéciales. Les notes des polices municipales pour les rapports scientifiques ou techniques sont payées par l'office concerné à la réception du rapport.
 
-5
+# Chapitre IV Dispositions transitoires et finales
 
-Pour les arrêts de la Chambre des révisions sur une demande de révision et de la Cour administrative en matière de
-récusation, par page ou fraction de page, l'émolument est de 80 à 130 francs.
+###### Art. 27 Droit transitoire et entrée en vigueur
 
-SECTION VIII 2
+<sup>1</sup> Le Titre 12 du CPP s'applique à titre de droit transitoire. Sous cette réserve, le présent tarif entre en vigueur le 1er janvier 2011. Il abroge le tarif des frais judiciaires pénaux du 7 octobre 2003.
 
-…
-
-SECTION IX
-
-JUGE D'APPLICATION DES PEINES 1
-
-Art. 24bis 1
-1
-
-L'émolument est établi sur la base du nombre de pages des procès-verbaux des opérations, des décisions et des auditions
-
-2
-
-Par page ou fraction de page, il est de 75 francs.
-
-Chapitre III
-
-Les débours
-
-SECTION I
-
-EXPERTS, INTERPRÈTES, TRADUCTEURS
-
-Art. 25
-1
-
-Le juge arrête le montant des frais d'experts, d'interprètes ou de traducteurs.
-
-2
-
-Ces personnes fournissent, sur demande, une note détaillée pour leurs opérations, vacations et débours.
-
-SECTION II
-
-PROFESSIONS MÉDICALES ET PARAMÉDICALES
-
-Art. 26
-1
-
-Les médecins, dentistes, chimistes, sages-femmes et experts médico-légaux, ainsi que les vétérinaires, sont indemnisés
-conformément aux tarifs qui les concernent.
-
-SECTION III
-
-DÉFENSEUR D'OFFICE
-
-Art. 27 1
-1
-
-Le défenseur d'office reçoit dans les causes :
-1. du tribunal de police ou du président du Tribunal des mineurs :
-– pour consulter le dossier et conférer avec le client 125 à 400 francs;
-– pour la préparation de l'audience 100 à 500 francs;
-– par demi-journée de débats, l'audience de lecture du jugement n'étant pas comptée 100 à 500 francs
-2. du tribunal correctionnel ou du Tribunal des mineurs :
-– pour consulter le dossier et conférer avec le client 200 à 2'000 francs;
-– pour la préparation de l'audience 125 à 2'200 francs;
-– par demi-journée de débats, l'audience de lecture du jugement n'étant pas comptée 200 à 800 francs.
-3. du tribunal criminel :
-– pour consulter le dossier et conférer avec le client 400 à 2'000 francs;
-– pour la préparation de l'audience 200 à 3'200 francs;
-– par demi-journée de débats, l'audience de lecture du jugement n'étant pas comptée 200 à 800 francs.
-4. du juge d'application des peines :
-– pour consulter le dossier et conférer avec le client 200 à 2'000 francs;
-– pour la préparation de l'audience 200 à 3'200 francs;
-– par demi-journée de débats, l'audience de lecture du jugement n'étant pas comptée 200 à 800 francs.
-
-Art. 28
-1
-
-Pour un recours au Tribunal d'accusation ou à la Cour de cassation pénale, ainsi que pour une demande de révision, la
-cour alloue au défenseur d'office qui a rédigé le recours ou le mémoire une indemnité pouvant aller jusqu'à 2'000 francs.
-Art. 29
-1
-
-L'indemnité allouée tient compte du fait que le défenseur d'office est un stagiaire ou un avocat breveté. Dans le cas où le
-défenseur d'office avait été préalablement choisi par le prévenu, il est tenu compte de la provision reçue.
-Art. 30
-1
-
-Le défenseur d'office soumet à l'autorité compétente, avant la décision statuant sur les frais, la liste détaillée de ses
-opérations et débours, lorsqu'il a dû déployer une activité telle que les indemnités ci-dessus sont manifestement
-insuffisantes.
-2
-
-L'autorité compétente fixe alors une indemnité équitable par décision brièvement motivée et communiquée au défenseur
-d'office.
-
-312.03.1
-SECTION IV
-
-T. frais judiciaires pénaux
-
-INDEMNITÉS À DES TIERS
-
-Art. 31
-1
-
-Pour toutes les autres opérations nécessitées par les besoins de l'enquête et ordonnées par le juge, notamment pour aider à
-arrêter un prévenu ou à l'escorter en prison (art. 58 et 125 CPP A), pour le transport d'un cadavre ou d'un blessé, pour veille,
-garde ou fournitures diverses, il peut être alloué une indemnité équitable, sans préjudice des droits des tiers à des
-dommages-intérêts éventuels (art. 125, al. 3 CPP).
-2
-
-Les dispositions du règlement pour les colonnes de secours sont réservées.
-
-SECTION V
-
-TRANSPORTS ET DÉPLACEMENTS
-
-Art. 32
-1
-
-Les indemnités de transport et de déplacements des magistrats, jurés, fonctionnaires judiciaires et défenseurs d'office sont
-fixées par un arrêté spécial.
-
-Chapitre IV
-
-Les autres indemnités
-
-SECTION I
-
-TÉMOINS
-
-Art. 33
-1
-
-S'il le demande, le témoin cité en justice reçoit, s'il est domicilié hors de la localité ou siège le juge, une indemnité de
-transport correspondant au coût du déplacement par les transports publics, calculée au tarif le plus bas, et s'il n'y a pas de
-transport public, une indemnité de 60 centimes par kilomètre parcouru. Dans des cas exceptionnels, le juge peut lui allouer
-une indemnité de 20 à 250 francs par demi-journée, selon le gain et le temps perdus.
-2
-
-Si le témoin est assigné à la requête d'une partie, celle-ci peut être astreinte à en avancer les frais.
-
-3
-
-Le témoin amené par une partie n'a pas droit à une indemnité.
-
-SECTION II
-
-DÉNONCIATEURS
-
-Art. 34
-1
-
-Les indemnités prévues à l'article précédent peuvent être allouées au dénonciateur dont l'audition est nécessaire.
-
-SECTION III
-
-JURÉS
-
-Art. 35
-1
-
-Les jurés reçoivent, outre les indemnités de transport et de déplacements, la même indemnité d'audience que les juges des
-tribunaux d'arrondissement.
-
-Chapitre V
-
-Règlement des débours et indemnités
-
-Art. 36
-1
-
-Les débours et indemnités dus aux défenseurs d'office, jurés, témoins, interprètes, experts, médecins, ainsi qu'à toute
-personne commise ou requise par l'autorité judiciaire, sont payés par le greffier, après modération si le montant de
-l'indemnité doit être visé par le juge.
-2
-
-Le règlement des notes des services de l'Etat fait l'objet d'instructions spéciales. Les notes des polices municipales pour
-les rapports scientifiques ou techniques sont payées par les offices à la réception du rapport.
-
-Chapitre VI
-
-Dispositions transitoires et finales
-
-Art. 37
-1
-
-Le présent tarif est applicable à toutes les causes, quel que soit l'état de la procédure. Les listes de frais déjà établies sur la
-base du tarif du 17 août 1999 sont cependant maintenues.
-Art. 38
-1
-
-Le présent tarif entrera en vigueur le 1er novembre 2003.
-
-2
-
-Il abroge le tarif du 17 août 1999.
-
-Tableau des modifications ( TFJP )
-
-312.03.1
-
-en vigueur
-Etat au 01.01.2009
-
-Tarif des frais judiciaires pénaux (TFJP)
-
-312.03.1-01
-
-du 07.10.2003
-
-(RA/FAO 2003 610)
-
-ev le 01.11.2003
-
-(RA/FAO 2003 610)
-
-modif. en
-
-(RA/FAO 22.12.2006)
-
-ev le 01.01.2007
-
-(RA/FAO 22.12.2006)
-
-bloc le 18.12.2006
-Art.
-C2, S9
-1
-2
-3bis
-5
-7
-9
-11
-24bis
-27
-
-Alinéa(s)
-
-En vigueur le
-
-1
-4
-5
-2
-1
-
-1 ch.4
-
-312.03.1-02
-
-modif. en
-
-Etat
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-
-(RA/FAO 06.06.2008)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 15.04.2008
-
-(RA/FAO 06.06.2008)
-
-bloc le 27.05.2008
-Actes liés
-Art.
-C2, S8
-24
-
-Alinéa(s)
-
-312.03.1-03
-
-En vigueur le
-
-modif. en
-
-Etat
-Abrogation
-Abrogation
-
-(RA/FAO 16.12.2008)
-
-historique
-historique
-
-ev le 01.01.2009
-
-(RA/FAO 16.12.2008)
-
-bloc le 04.11.2008
-Actes liés
-Art.
-22
-
-Alinéa(s)
-1
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Tableau des commentaires (TFJP)
-
-312.03.1
-
-en vigueur
-
-lien vers acte en vigueur
-
-Tarif des frais judiciaires pénaux (TFJP)
-du 07.10.2003
-Préambule
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
-
-Art. 2
-
-lien vers article
-
-Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-
-Art. 3bis
-
-lien vers article
-
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 11
-
-lien vers article
-
-Comm. A : Loi du 31.10.2006 sur la juridiction pénale des mineurs ( RSV 312.05)
-
-Art. 14
-
-lien vers article
-
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-
-Art. 16
-
-lien vers article
-
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 23
-
-lien vers article
-
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 31
-
-lien vers article
-
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+[^1]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[^2]: Historique: Modif. 1 du 18.02.2014 (Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Art. 26a; entrée en vigueur au 01.04.2014)
+[^3]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^4]: Historique: Modif. 3 du 19.03.2019 (Modification Al. 1-3; entrée en vigueur au 01.09.2019)
+[^5]: Historique: Modif. 1 du 18.02.2014 (Modification ; entrée en vigueur au 01.04.2014)
+[^6]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^7]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^8]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
