@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "328.13"
 title: "Verordnung über die Begnadigung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/75538/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/75540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15050"
 format: "pdf"
 ---
 
 328.13
 Verordnung über die Begnadigung
-RRB vom 22. Dezember 1972 (Stand 1. Januar 2007)
+RRB vom 22. Dezember 1972 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 394 b, 395, 396 und 401 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 und § 225 Absatz 4 der Strafprozessordnung (StPO) vom 7 Juni 1970
@@ -62,14 +62,12 @@ Vgl. BG vom 18. März 1971.
 Bearbeitung
 1
 1
-Das Bau- und Justizdepartement ) bearbeitet die Begnadigungsgesuche.
-Es erhebt die Akten und Informationen und stellt dem Regierungsrat Antrag.
-§ 5.
-Aufschiebende Wirkung
-Für die Gewährung oder Ablehnung der aufschiebenden Wirkung ist nach
+Die Staatskanzlei ) bearbeitet die Begnadigungsgesuche. Es erhebt die
+Akten und Informationen und stellt dem Regierungsrat Antrag.
 2
-§ 224 Absatz 2 StPO der Vorsteher des Bau- und Justizdepartementes )
-zuständig.
+
+§ 5. ) Aufschiebende Wirkung
+Die Staatskanzlei kann dem Gesuch die aufschiebende Wirkung erteilen.
 § 6.
 Verweigerung der aufschiebenden Wirkung
 1
@@ -83,8 +81,8 @@ der Regel keine aufschiebend e Wirkung zuerkannt, wenn es nicht innert
 30 Tagen seit Rechtskraft des Urteils gestellt wird.
 § 7.
 Rekursrecht
-Gegen die Verweigerung der aufschiebenden Wirkung kann innert 10
-Tagen an das Verwaltungsgericht Rekurs eingereicht werden.
+Gegen die Verweigerung der aufschiebenden Wirkung kann innert
+10 Tagen an das Verwaltungsgericht Rekurs eingereicht werden.
 § 8.
 Bedingungen
 1
@@ -114,8 +112,8 @@ ________________
 
 2
 
-Bezeichnung gemäss Departementszusammenlegung vom 27. Juni 1995
-Bezeichnung gemäss Departementszusammenlegung vom 27. Juni 1995.
+Neue Zuständigkeit vom 28. September 2010.
+§ 5 Fassung vom 28. September 2010.
 Bezeichnung gemäss Departementszusammenlegung vom 27. Juni 1995.
 
 328.13
@@ -143,6 +141,7 @@ ________________
 )
 
 Inkrafttreten der Änderungen vom:
-- 23. Oktober 2006 am 1. Januar 2007.
+- 23. Oktober 2006 am 1. Januar 2007;
+- 28. September 2010 am 1. Januar 2011.
 
 3
