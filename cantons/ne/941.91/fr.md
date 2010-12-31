@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.91"
 title: "Loi concernant la profession de maître coiffeur"
 lang: "fr"
-version: "1972-03-20"
-source: "https://www.lexfind.ch/tolv/54773/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10308"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ novembre
 
 Loi
 concernant la profession de maître coiffeur
+
+Etat au
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -29,10 +33,13 @@ disposition, les installations, l'outillage, la lingerie, etc.
 
 Les salons de coiffure se trouvant à l'étage doivent avoir une entrée distincte
 et être nettement séparés des pièces d'habitation.
-Art. 9 et 102)
-Art. 113) Les contraventions aux dispositions de la présente loi et aux
-mesures d'exécution sont passibles de l'amende jusqu'à cinq cent francs au
-plus.
+2)
+
+Art. 9 et 10
+3)
+
+Art. 11 Celui qui, intentionnellement ou par négligence, aura contrevenu à
+la présente loi ou à ses dispositions d'exécution, sera puni de l'amende.
 Art. 12 Le Conseil d'Etat et chargé d'élaborer le règlement d'exécution qui
 fixe les détails d'application de la présente loi.
 Art. 13 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu après les
@@ -46,6 +53,8 @@ Abrogés par L du 20 mars 1972
 2)
 Abrogés par L du 20 mars 1972
 3)
-Teneur selon L du 20 mars 1972
+er
+Teneur selon L du 20 mars 1972 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1
+janvier 2011
 
 1
