@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.610"
 title: "Verordnung betreffend die Einführung des Grundbuches im Kanton Wallis"
 lang: "fr"
-version: "1966-11-01"
-source: "https://www.lexfind.ch/tolv/96352/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/96354/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19008"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 pour l'introduction du registre foncier en Valais
 du 9 décembre 1919
-
+_______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 en exécution des articles 942 et suivants et 40, alinéa 1, du titre final du Code
 civil suisse et 279 et suivants de la loi d'application;
@@ -83,12 +83,12 @@ Dès que ces documents seront prêts, il en sera fait le dépôt public au greff
 communal pendant le délai fixé par le Service cantonal du registre foncier. Les
 intéressés seront invités à prendre connaissance et à inscrire sur un registre ad
 hoc les observations qu'ils auraient à produire.
-
-211.610
--3Art. 10
+Art. 10
 Les propriétaires devront, à cette occasion, dénoncer les servitudes actives et
 passives affectant leurs propriétés.
-La réquisition sera présentée par écrit et devra contenir:
+
+211.610
+-3La réquisition sera présentée par écrit et devra contenir:
 a) la définition exacte du droit invoqué;
 b) la désignation du titre ou de l'acte sur lequel se fonde le droit, avec indication de sa date et du numéro sous lequel il est inscrit dans les registres publics, ou s'il n'existe pas de titre, l'indication de la cause d'acquisition;
 c) le nom et le domicile et une désignation suffisante de l'ayant droit;
@@ -115,16 +115,20 @@ tout attenant et indivisible, elles seront portées sur le même feuillet.
 Art. 15
 En cas de copropriété d'un immeuble, le feuillet mentionnera le nom de tous
 les copropriétaires, avec la quote-part revenant à chacun d'eux.
-Art. 161
-Abrogé
+Art. 16
+…1
 Art. 17
 La commission locale prévue à l'article 7 provoquera pour les bâtiments la
 transformation de la propriété des étages en copropriété avec servitude de
 jouissance.
+Art. 18
+S'il s'agit d'une propriété commune, on indiquera, outre le nom de la commu1
+
+Abrogé par la modification du 13 sept. 1966. En vigueur depuis le 1 er nov. 1966
+(RO/VS 1966, 148)
 
 211.610
--4Art. 18
-S'il s'agit d'une propriété commune, on indiquera, outre le nom de la communauté, sa cause ou sa nature, succession, biens des familles, etc., et, si possible, le nom des ayants droit et des administrateurs.
+-4nauté, sa cause ou sa nature, succession, biens des familles, etc., et, si possible, le nom des ayants droit et des administrateurs.
 Art. 19
 Les droits distincts et permanents sur les immeubles, tels que le droit de superficie, le droit à une source sur le fonds d'autrui recevront un feuillet spécial.
 Art. 20
@@ -156,12 +160,12 @@ Si la conciliation aboutit, il en sera donné acte sur le feuillet y relatif, le
 Les oppositions non liquidées feront l'objet d'une mention spéciale: une liste
 en sera dressée, indiquant le numéro du feuillet, l'immeuble et la portée de
 l'opposition.
-
-211.610
--5Art. 27
+Art. 27
 Dès que ces opérations seront terminées et que les modifications et additions
 en résultant auront été reportées sur les feuillets, l'état des immeubles avec le
-double du plan cadastral sera transmis au conservateur des hypothèques de
+
+211.610
+-5double du plan cadastral sera transmis au conservateur des hypothèques de
 l'arrondissement dont fait partie la commune.
 Art. 28
 Pendant la durée de ces opérations et aussi longtemps que les feuillets et le
@@ -193,11 +197,11 @@ Art. 33
 Si les parties n'arrivent pas à s'entendre au sujet de leurs droits de propriété, le
 conservateur des hypothèques les renverra à se pourvoir devant les tribunaux
 ordinaires.
+Le renvoi sera signifié par le conservateur des hypothèques aux parties par
+lettres chargées.
 
 211.610
--6Le renvoi sera signifié par le conservateur des hypothèques aux parties par
-lettres chargées.
-L'action devra être introduite, à peine de déchéance, dans un délai de deux
+-6L'action devra être introduite, à peine de déchéance, dans un délai de deux
 mois dès réception de l'avis. Elle est dispensée des préliminaires de la conciliation.
 
 Chapitre 4: Epuration et établissement du registre foncier
@@ -236,11 +240,11 @@ Les conservateurs des hypothèques et les fonctionnaires spéciaux ont le droit
 d'exiger la production des titres originaux ou des copies légalisées de ceux-ci;
 ils doivent en délivrer un reçu.
 En cas de non-production, il pourra être procédé conformément aux dispositions de l'article 976, alinéa 3, du Code civil suisse (art. 284 loi d'application).
+Art. 37
+Lorsque les droits réels ont été provisoirement épurés et constatés, ils sont
 
 211.610
--7Art. 37
-Lorsque les droits réels ont été provisoirement épurés et constatés, ils sont
-inscrits, pour chaque immeuble, sur le feuillet établi pour celui-ci (feuillet de
+-7inscrits, pour chaque immeuble, sur le feuillet établi pour celui-ci (feuillet de
 biens-fonds), dans les sections spéciales à ce destinées (cf. art. 280, chiffre 5;
 art. 285, loi d'application).
 Art. 38
@@ -276,11 +280,14 @@ Art. 41
 Le prononcé est communiqué aux parties par lettres chargées, avec assignation
 d'un délai fixé par la commission et qui n'excédera pas deux mois, durant lequel ceux qui s'estiment lésés dans leurs droits par le prononcé peuvent ouvrir
 action devant le juge ordinaire du for de la situation de l'immeuble.
+Le code de procédure civile suisse est applicable. 2
+2
+
+Nouvelle teneur selon l’art. 10 ch. 8 de la loi d’application du code de procédure civile
+suisse (LACPC) du 11 fév. 2009. En vigueur depuis le 1er jan. 2011 (BO No 26/2010)
 
 211.610
--8Cette action est dispensée du préliminaire de la conciliation. Les actions en
-opposition sont liquidées selon les formes de la procédure civile.
-Lorsque le jugement est passé en force de chose jugée, le juge en donne d'office communication au conservateur de ce registre, ensuite de quoi il est procédé à l'inscription définitive (art. 288 loi d'application).
+-8Lorsque le jugement est passé en force de chose jugée, le juge en donne d'office communication au conservateur de ce registre, ensuite de quoi il est procédé à l'inscription définitive (art. 288 loi d'application).
 Art. 42
 Si une action en opposition n'a pas été intentée dans le délai utile, le prononcé
 de la commission acquiert force de chose jugée, et le président de la commission le communique immédiatement au bureau des hypothèques sur feuilletsminutes (art. 289 loi d'application).
@@ -304,12 +311,12 @@ autres feuillets de biens-fonds.
 Art. 46
 Il pourra être procédé aux inscriptions au registre foncier sans attendre la solution juridique des actions en opposition. Durant le litige, le maintien des droits
 réels litigieux est assuré sur la base d'une communication officielle de la demande par la voie de l'inscription provisoire (art. 961 CCA et art. 293 loi d'application).
-
-211.610
--9Art. 47
+Art. 47
 Les droits réels qui ne peuvent plus être constitués à teneur des dispositions du
 Code civil (art. 45 titre final CCS sont traités, quant à l'inscription au registre
-foncier, selon les dispositions des articles 267 et suivants de la loi d'application ainsi conçue:
+
+211.610
+-9foncier, selon les dispositions des articles 267 et suivants de la loi d'application ainsi conçue:
 "Art. 267. – Les droits réels existants, dont la constitution n'est plus permise
 par le droit nouveau, tel que le droit de propriété sur les divers étages d'une
 maison, ou le droit de propriété sur les arbres plantés dans le fonds d'autrui,
@@ -343,14 +350,13 @@ le journal et les registres accessoires prévus à l'article 108 de l'ordonnance
 le registre foncier.
 Les anciens registres ne seront plus utilisés et resteront comme pièces à l'appui.
 
-211.610
-- 10 -
-
 Chapitre 5: Pénalités
 Art. 50
 Les propriétaires qui ne se conforment pas aux prescriptions de cette ordonnance et aux instructions données par l'autorité compétente, sont punis d'une
 amende de 10 à 200 francs.
-Art. 51
+
+211.610
+- 10 Art. 51
 Les amendes sont prononcées par le Département des finances, éventuellement sur le préavis de la commission cantonale ou du conservateur des hypothèques.
 Art. 52
 Les autorités communales qui, par leur faute ou négligence, entravent l'exécution de cette ordonnance sont passibles d'une amende de 100 à 500 francs.
@@ -360,22 +366,11 @@ quinze jours dès réception de la décision.
 
 Chapitre 6: Dispositions finales
 Art. 53
-Le Département des finances est chargé de l'exécution de la présente ordonnance, qui entrera en vigueur dès son approbation par le Conseil fédéral.
+Le Département des finances est chargé de l'exécution de la présente ordonnance, qui entrera en vigueur dès son approbation par le Conseil fédéral. 3
 Ainsi arrêté, en Conseil d'Etat, à Sion, le 9 décembre 1919.
 Le président du Conseil d'Etat: E. Delacoste
 Le chancelier d'Etat: Osw. Allet
-Intitulé et modifi cations
 
-Publication
+3
 
-O concernant l'introduction du registre foncier
-du Valais du 9 septembre 1919
-RO/VS 1919, 498
-1
-modification du 13 septembre 1966: a.: art. 16 RO/VS 1966, 148
-a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
-
-Entrée en
-vigueur
-9.12.1919
-1.11.1966
+Entrée en vigueur le 9 déc. 1919 (RO/VS 1919, 498)
