@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12.01"
 title: "Règlement d’exécution de la loi sur les agents intermédiaires"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/175276/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175277/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
 format: "pdf"
 ---
@@ -75,8 +75,8 @@ fonction (art. 320 CPS).
 Art. 15 Taxation
 1 Tout différend quant aux honoraires, provisions, commissions, déboursés ou émoluments réclamés par un agent intermédiaire peut faire l’objet d’une demande de taxation adressée
 au département(11).
-2 Celui-ci transmet la demande à une commission de taxation de 3 membres, composée du président du Tribunal de première instance, qui la préside, d'un représentant du
-département et d'un représentant de la profession entrant en considération (agents en fonds de commerce, agents de renseignements).(14)
+2 Celui-ci transmet la demande à une commission de taxation de 3 membres, composée du président du Tribunal civil (17), qui la préside, d'un représentant du département et d'un
+représentant de la profession entrant en considération (agents en fonds de commerce, agents de renseignements). (14)
 Art. 16 Carte de légitimation des agents de renseignements
 1 Les agents de renseignements et leurs employés doivent être en possession d’une carte de légitimation qu’ils sont tenus de présenter spontanément à toute personne à laquelle ils
 s’adressent dans l’exercice de leur profession.
@@ -166,6 +166,10 @@ Entrée en vigueur
 18.05.2010
 11.11.2010
 
+01.01.2011
+
+01.01.2011
+
 Modifications :
 1. d.t. : 26 devenu sans objet
 2. n.t. : 15/3 phr. 1, 19
@@ -186,3 +190,4 @@ a. : 8
 15. n.t. : rectification selon 7C/1, B 2 05 (1)
 16. n. : 3 (note), 12 (note), 13 (note), 14 (note), 17 (note), 21 (note), 22 (note), 23 (note), 24 (note), 25 (note);
 n.t. : 1
+17. n.t. : rectification selon 7C/1, B 2 05 (15/2)
