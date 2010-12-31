@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 10.02"
 title: "Règlement d’application des prescriptions fédérales sur le tir hors du service"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173364/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173365/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31233"
 format: "pdf"
 ---
@@ -91,13 +91,14 @@ h) disposent d’une assurance responsabilité civile couvrant les dommages pouv
 Art. 8 Soumission aux prescriptions fédérales et cantonales
 1 Les sociétés de tir reconnues doivent se conformer aux dispositions fédérales en matière de tir hors du service et au présent règlement.
 2 Le département (5) peut cesser de reconnaître les sociétés qui ne satisfont pas à cette exigence. (1)
-3 Les sociétés de tir peuvent recourir au Tribunal administratif contre les décisions du département (5) relatives à leur reconnaissance et à l’acceptation des places de tir. (1)
+3 Les sociétés de tir peuvent recourir à la chambre administrative de la Cour de justice (10) contre les décisions du département (5) relatives à leur reconnaissance et à l’acceptation des
+places de tir. (1)
 4 Les dispositions relatives aux places de tir, à l’utilisation de la munition, aux mesures de sécurité et à la compétence de la commission cantonale de tir concernent également les
 autres groupements pratiquant le tir.
 Art. 9 Exécution des exercices fédéraux
 1 Les sociétés de tir s’assurent que les tireurs astreints qui se présentent au stand :
-a) soient impérativement porteurs de leur livret de tir ou de leur livret de performances militaire, le cas échéant et dans la mesure où ils détiennent ce document le jour du tir, de
 
+a) soient impérativement porteurs de leur livret de tir ou de leur livret de performances militaire, le cas échéant et dans la mesure où ils détiennent ce document le jour du tir, de
 leur livret de service;
 b) n’aient pas déjà antérieurement accompli, même partiellement, leur tir dans une autre société.
 2 Elles veillent à informer les tireurs qui n’ont pas satisfait aux exigences minimales requises de leur faculté de répéter, immédiatement ou lors d’une séance ultérieure de la même
@@ -184,8 +185,8 @@ b) en qualité de représentants des communes :
 4° un délégué des communes de la rive gauche,
 5° un délégué des communes de la rive droite, ces deux derniers désignés par le comité de l’Association.
 3 La commission peut en outre s’entourer, chaque fois qu’elle le juge nécessaire, des avis de tous autres organes ou spécialistes compétents.
-4 Les membres de la commission sont nommés par le Conseil d’Etat au début de chaque législature. Les mutations intervenant en cours de législature font l’objet d’un arrêté rectificatif
 
+4 Les membres de la commission sont nommés par le Conseil d’Etat au début de chaque législature. Les mutations intervenant en cours de législature font l’objet d’un arrêté rectificatif
 ponctuel.
 5 La commission se réunit selon les besoins.
 6 Ses attributions consistent notamment à :
@@ -248,8 +249,10 @@ Entrée en vigueur
 10.09.2009
 
 18.05.2010
+01.01.2011
 
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 1/1, 2/1, 4, 7/1, 7/2b, 7/2g, 8/2-3, 10, 11/1, 12/3, 14/3, 16/1, 17/2, 18 (note), 18/2a 1°-2°, 18/7, 19/2, 20, 22/2
@@ -264,3 +267,4 @@ a. : 5/2, 17/2 (d. : 17/3 >> 17/2)
 n.t. : 14/2c 5°, 17/2a, 17/2b, 18/2b 2°, 19;
 a. : 1/3
 9. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2/1, 11/2, 22/2)
+10. n.t. : rectification selon 7C/1, B 2 05 (8/3)
