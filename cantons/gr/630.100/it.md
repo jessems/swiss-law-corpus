@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "630.100"
 title: "Gesetz über die Katastrophenhilfe"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43797/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/43800/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8154"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ e) mantenere l'igiene pubblica e coordinarla con altri servizi sanitari,
 3) Introduzione giusta decreto popolare del 26 nov. 2000; M 14 dic. 1999, 413;
 
 PGC 1999/2000, 939
-1.1.2009
+1.1.2011
 
 1
 
@@ -128,7 +128,7 @@ PGC 1999/2000, 939
 
 2
 
-1.1.2009
+1.1.2011
 
 Legge sull'aiuto in caso di catastrofi
 
@@ -183,7 +183,7 @@ giore di direzione cantonale.
 4) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
 5) Testo giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
 
-1.1.2009
+1.1.2011
 
 3
 
@@ -242,7 +242,7 @@ d'urgenza della Confederazione. 3)
 
 4
 
-1.1.2009
+1.1.2011
 
 Legge sull'aiuto in caso di catastrofi
 
@@ -273,15 +273,7 @@ Il Dipartimento vigila sull'esecuzione del diritto in materia di protezione
 civile.
 Art.
 
-19 4)
-
-Art.
-
-20 5)
-
-Art.
-
-21 6)
+19 – 21 4)
 
 2.
 
@@ -289,40 +281,38 @@ ISTRUZIONE
 
 Art.
 
-22 7)
+22 5)
 
 Art. 23
-1 8)
+1 6)
 La formazione, che giusta il diritto federale incombe ai comuni, è Servizio
 d'istruzione
 garantita dal Cantone.
+7)
 2
-... 9)
+...
 3
 Di regola le esercitazioni della protezione civile si svolgono nei comuni.
+Art. 24 8)
+Gli affissi di chiamata del Cantone pubblicamente esposti o gli avvisi pre- Chiamata
+liminari di servizio sono equiparati alla chiamata in servizio personale.
 
 1) Testo giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
 2) RS 520.1
 3) RS 520.2
 4) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
 5) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
-6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
+6) Testo giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
 7) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
 8) Testo giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
-9) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
 
-1.1.2009
+1.1.2011
 
 5
 
 630.100
 
 Legge sull'aiuto in caso di catastrofi
-
-Chiamata
-
-Art. 24 1)
-Gli affissi di chiamata del Cantone pubblicamente esposti o gli avvisi preliminari di servizio sono equiparati alla chiamata in servizio personale.
 
 3.
 Impianti in
@@ -351,50 +341,47 @@ MISURE EDILIZIE
 
 SPESE E SUSSIDI
 
-Art. 26 2)
-1 3)
+Art. 26 1)
+1 2)
 Il Cantone si assume, a seconda della capacità finanziaria del comune,
 dal 15 al 35 percento delle spese del personale e del materiale per la
 formazione. La rimanente partecipazione ai costi viene addebitata ai
 comuni in relazione al loro numero di abitanti.
 2
 Per gli interventi in caso di catastrofi e in situazioni d'emergenza valgono le stesse aliquote.
-Art. 27 4)
+Art. 27 3)
 La riscossione e l’amministrazione dei sussidi sostitutivi avviene tramite
 il Cantone. Il Governo decide annualmente sull’impiego di questi sussidi
 nell’ambito dei crediti concessi iscritti nel preventivo.
-
-1
-
-1) Testo giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
-2) Testo giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
-3) Testo
-
-giusta DGC del 20 apr. 2004, 743; M concernente il riesame delle
-strutture e delle prestazioni per il risanamento delle finanze cantonali del 13
-gen. 2004, 586; PGC 2003/2004, 761; posto in vigore con DG del 10ago. 2004
-per il 1° set. 2004
-4) Testo giusta DGC del 20 apr. 2004, 743; M concernente il riesame delle
-strutture e delle prestazioni per il risanamento delle finanze cantonali del 13
-gen. 2004, 586; PGC 2003/2004, 761; posto in vigore con DG del 10ago. 2004
-per il 1° set. 2004
-
-6
-
-1.1.2009
-
-Legge sull'aiuto in caso di catastrofi
-
-630.100
-
 2
 Per la costruzione e il rinnovamento di rifugi pubblici il Cantone versa, a
 seconda della capacità finanziatia del comune, sussidi sostitutivi dal 75
 all’85 percento.
 3
 I sussidi sostitutivi iscritti nel bilancio dei comuni devono essere impiegati secondo il diritto federale.
+1
+
+1) Testo giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
+2) Testo
+
+giusta DGC del 20 apr. 2004, 743; M concernente il riesame delle
+strutture e delle prestazioni per il risanamento delle finanze cantonali del 13
+gen. 2004, 586; PGC 2003/2004, 761; posto in vigore con DG del 10ago. 2004
+per il 1° set. 2004
+3) Testo giusta DGC del 20 apr. 2004, 743; M concernente il riesame delle
+strutture e delle prestazioni per il risanamento delle finanze cantonali del 13
+gen. 2004, 586; PGC 2003/2004, 761; posto in vigore con DG del 10ago. 2004
+per il 1° set. 2004
+
+6
+
+1.1.2011
+
+Legge sull'aiuto in caso di catastrofi
 
 VI.
+
+630.100
 
 Servizio sanitario coordinato
 
@@ -436,29 +423,29 @@ Nel quadro del servizio sanitario coordinato gli ospedali sono tenuti a:
 a) preparare organi di pronto soccorso,
 b) accogliere e curare i pazienti loro assegnati,
 c) tenere provviste di medicamenti e materiale sanitario.
-1.1.2009
+
+VII.
 
 Pazienti
 
 Doveri speciali,
 degli ospedali
 
+Coordinamento di altri servizi
+
+Art. 32
+1
+Il Governo emana istruzioni per il coordinamento di altri servizi disposto Obbligo al
+coordinamento
+dalla Confederazione, segnatamente per:
+
+1.1.2011
+
 7
 
 630.100
 
 Legge sull'aiuto in caso di catastrofi
-
-VII.
-Obbligo al
-coordinamento
-
-Coordinamento di altri servizi
-
-Art. 32
-1
-Il Governo emana istruzioni per il coordinamento di altri servizi disposto
-dalla Confederazione, segnatamente per:
 a) la trasmissione e l'informazione,
 b) l'approvvigionamento e il trasporto,
 c) la polizia,
@@ -504,25 +491,24 @@ Il Cantone costruisce dei rifugi per i suoi beni culturali mobili e allestisce u
 3
 Se alcuni comuni costruiscono rifugi in comune, è applicabile l'articolo
 25.
+4
+Il Cantone versa un sussidio del 20 percento alle spese riconosciute dalla
+Confederazione ai provvedimenti presi per la protezione dei beni culturali.
+Il sussidio può essere aumentato al massimo di un ulteriore 20 percento
+per provvedimenti documentali.
 1
 
 1) Testo giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
 
 8
 
-1.1.2009
+1.1.2011
 
 Legge sull'aiuto in caso di catastrofi
 
-630.100
-
-Il Cantone versa un sussidio del 20 percento alle spese riconosciute dalla
-Confederazione ai provvedimenti presi per la protezione dei beni culturali.
-Il sussidio può essere aumentato al massimo di un ulteriore 20 percento
-per provvedimenti documentali.
-4
-
 X.
+
+630.100
 
 Senzatetto e profughi
 
@@ -545,10 +531,10 @@ XI. Rimedio giuridico e disposizioni penali e finali
 1)
 
 Art. 38
-1
+1 2)
 Chi non osserva le istruzioni e disposizioni delle autorità competenti a Disposizioni
-norma della presente legge o dei suoi atti legislativi di attuazione, viene penali
-punito con arresto o multa. 2)
+norma della presente legge o dei suoi atti legislativi di attuazione, è punito penali
+dall'Ufficio con la multa.
 2
 Restano riservate le disposizioni penali delle relativi leggi federali.
 Art.
@@ -559,36 +545,36 @@ Art. 39 4)
 Il Governo emana le disposizioni d'esecuzione necessarie all'esecuzione Disposizioni
 d'esecuzione
 della legge.
-
+Art. 40
+1
+Abrogazioni
+Vengono abrogate:
+a) la legge d'introduzione del 25 ottobre 1964 alla legge federale sulla
+protezione civile del 23 marzo 1962 e alla legge federale sull'edilizia
+di protezione civile del 4 ottobre 1963 (legge cantonale sulla protezione civile), 5)
 1) Testo giusta decreto popolare del. 26. nov. 2000; vedi la nota all'art. 1
-2) La pena ammessa si conforma all'art. 4 cpv. 1 LGP, CSC 350.000 (soltanto
+2) Testo giusta numero 14 dell'appendice alla LACPP, FUC 2010, 2468; entrato in
 
-multa)
+vigore il 1° gennaio 2011
 3) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
 AGS 2006, FUC 3412; entrata in vigore il 1° gen. 2007
 4) Testo giusta decreto popolare del. 26. nov. 2000; vedi la nota all'art. 1
+5) RC 1964, 548
 
-1.1.2009
+1.1.2011
 
 9
 
 630.100
 
-Abrogazioni
-
 Legge sull'aiuto in caso di catastrofi
+b)
 
-Art. 40
-1
-Vengono abrogate:
-a) la legge d'introduzione del 25 ottobre 1964 alla legge federale sulla
-protezione civile del 23 marzo 1962 e alla legge federale sull'edilizia
-di protezione civile del 4 ottobre 1963 (legge cantonale sulla protezione civile), 1)
-b) la legge concernente l'approvvigionamento della popolazione civile
+la legge concernente l'approvvigionamento della popolazione civile
 con materiale da medicazione per i tempi di guerra del 6 ottobre
-1963 2).
-2 3)
+1963 1).
+2 2)
 La legge sulla promozione della cura degli ammalati del 2 dicembre
 1979 è modificata come segue:
 Art. 35
@@ -597,15 +583,14 @@ abrogato.
 Entrata in vigore
 
 Art. 41
-Il Governo dichiara in vigore la presente legge 4) se viene accettato il
+Il Governo dichiara in vigore la presente legge 3) se viene accettato il
 complemento della costituzione cantonale con un nuovo articolo 43,
 votato contemporaneamente alla legge.
 
-1) RC 1964, 548
-2) RC 1964, 372
-3) Testo giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
-4) Dichiarata in vigore con DG 19 giu. 1989 per il 1o gen. 1990
+1) RC 1964, 372
+2) Testo giusta decreto popolare del 26 nov. 2000; vedi la nota all'art. 1
+3) Dichiarata in vigore con DG 19 giu. 1989 per il 1o gen. 1990
 
 10
 
-1.1.2009
+1.1.2011
