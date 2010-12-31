@@ -1,0 +1,425 @@
+---
+jurisdiction: "GR"
+number: "350.110"
+title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
+lang: "rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/52233/rm"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
+format: "pdf"
+---
+
+350.110
+
+Ordinaziun tar la lescha introductiva tar il cudesch
+da procedura penala svizzer (ORtLItCPP)
+sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) sco er sin ils
+art. 7 al. 4, 11 al. 2, 29 al. 2, 34 al. 1 lit. c e d, 34 al. 2, 37 al. 4 lit. a e 41
+al. 2 da la lescha introductiva tar il cudesch da procedura penala svizzer 2)
+relaschada da la regenza ils 21 da december 2010
+
+I.
+
+Organisaziun da la procura publica
+
+Art. 1
+1
+Structuraziun
+La procura publica è dividida en:
+a) l'emprima procuratura publica u l'emprim procuratur public e sia substituta u ses substitut;
+b) la chanzlia;
+c) la procura per giuvenils;
+d) la partiziun per delicts e per crims;
+e) la partiziun per surpassaments;
+f) las filialas.
+2
+La procura per giuvenils, las partiziuns e las filialas sa cumponan dal
+dumber necessari da procuraturas publicas e da procuraturs publics respectivamain da procuraturas e da procuraturs per giuvenils, da referendarias e da referendaris sco er d'emploiadas e d'emploiads da chanzlia.
+3
+Las partiziuns vegnan manadas d'ina procuratura publica directiva u d'in
+procuratur public directiv.
+Art. 2
+1
+La procura publica maina filialas a Tavau, a Glion, a Roveredo, a Same- Filialas
+dan ed a Tusaun.
+2
+Las filialas stattan sut la direcziun professiunala da la substituta u dal
+substitut da l'emprima procuratura publica u da l'emprim procuratur public.
+3
+Areguard las filialas ha ella u el las incumbensas d'ina procuratura publica directiva u d'in procuratur public directiv en il cas singul.
+
+1) DG 110.100
+2) DG 350.100
+
+1-1-2011
+
+1
+
+350.110
+
+Emprima procuratura publica u
+emprim procuratur public
+
+Chanzlia
+
+Register penal
+
+Ordinaziun tar la LItCPP
+
+Art. 3
+1
+En quai che reguarda il persunal, il manaschi e la professiun cumpiglia la
+direcziun da la procura publica en spezial las suandantas incumbensas:
+a) organisar en moda effizienta l'andament da las fatschentas;
+b) reglar l'organisaziun da pichet e la substituziun entaifer la procura publica;
+c) survegliar la lavur e las pendenzas;
+d) exequir las incumbensas dal dretg da persunal che vegnan attribuidas
+a la direcziun dal post da servetsch tras il dretg chantunal;
+e) relaschar directivas davart l'obligaziun d'infurmaziun da la polizia e
+davart auters aspects da la collavuraziun en la procedura penala.
+2
+L'emprima procuratura publica u l'emprim procuratur public po delegar
+singulas cumpetenzas a sia substituta u a ses substitut ubain – areguard la
+partiziun respectiva – a la procuratura publica directiva u al procuratur public directiv respectivamain a la procuratura directiva u al procuratur directiv per giuvenils.
+3
+La substituta u il substitut da l'emprima procuratura publica u da l'emprim procuratur public exequescha sias incumbensas, sche:
+a) ina incumbensa è vegnida delegada ad ella u ad el en il cas singul u
+en general;
+b) ina incumbensa sto vegnir ademplida durant l'absenza da l'emprima
+procuratura publica u da l'emprim procuratur public.
+Art. 4
+La chanzlia ha en spezial las suandantas incumbensas:
+a) registrar tut ils cas che entran sco er manar e controllar ils registers;
+b) communitgar e quintar giu las decisiuns;
+c) liquidar la correspundenza e scriver ils protocols;
+d) archivar las actas da la procedura penala;
+e) avair quità da la biblioteca;
+f) liquidar ulteriuras lavurs administrativas en connex cun la procedura
+penala u cun ils fatgs dal persunal sin ordinaziun da l'emprima procuratura publica u da l'emprim procuratur public e da la scheffa u dal
+schef da chanzlia.
+Art. 5
+1
+Il post chantunal da coordinaziun per il register penal vegn manà da la
+procura publica a norma dal dretg federal.
+2
+Ella sto ademplir er las ulteriuras incumbensas tenor l'ordinaziun dal
+cussegl federal davart il register penal 1).
+
+1) CS 331
+
+2
+
+1-1-2011
+
+Ordinaziun tar la LItCPP
+
+II.
+
+350.110
+
+Disposiziuns cumplementaras
+
+Art. 6
+1
+A la procura publica ston vegnir communitgadas tut las decisiuns en Communicaziun
+decisiuns
+chaussas penalas, nua che las disposiziuns dal cudesch da procedura pena- da
+penalas
+1)
+la èn vegnidas applitgadas.
+2
+A l'uffizi per l'execuziun giudiziala ston vegnir communitgadas tut las
+decisiuns en chaussas penalas che appartegnan a sia cumpetenza d'execuziun.
+3
+Sche l'incasso è chaussa da l'administraziun da finanzas, la ston las decisiuns vegnir communitgadas en il dispositiv.
+4
+Decisiuns, tar las qualas la giurisdicziun gratuita vegn concedida, ston
+vegnir communitgadas a l'administraziun da taglia en il dispositiv.
+Art. 7
+1
+Mesiras extrapenalas en il senn da la lescha introductiva 2) èn en spezial: Annunzia da proceduras penalas
+a) la retratga u la refusa d'ina permissiun per pratitgar la professiun;
+e da sentenzias
+a las autoritads
+b) la pronunzia d'in scumond da pratitgar la professiun;
+1. en general
+c) la retratga d'in attest da qualificaziun;
+d) la terminaziun d'ina relaziun da lavur u d'ina activitad en uffizi d'onur
+pervia da violaziun d'obligaziuns professiunalas u pervia d'in cumportament chastiabel che pudess restrenscher la pratica da la professiun u l'activitad en uffizi d'onur;
+e) autras mesiras disciplinaras u da surveglianza;
+f) la retratga d'ina permissiun dal dretg da persunas estras u autras mesiras dal dretg da persunas estras.
+2
+L'obligaziun d'annunzia premetta in connex objectiv tranter il cumportament chastiabel e la mesira extrapenala. La procura publica e l'autoritad
+da surveglianza respectiva sa cunvegnan davart ils fatgs correspundents
+sco er davart la furma e davart la dimensiun da l'annunzia.
+3
+L'annunzia vegn per regla fatga a l'autoritad da surveglianza respectiva.
+4
+Obligaziuns d'annunzia tenor la legislaziun speziala restan resalvadas.
+Art. 8
+1
+L'examinaziun da mesiras extrapenalas po resultar tras la persuna incul- 2. champs
+pada, tras il causal penal che sto vegnir giuditgà u tras il bain giuridic pro- d'applicaziun
+tegì.
+2
+Ord vista dal persunal sto la pussaivladad da mesiras vegnir examinada
+en spezial, sche las persunas inculpadas:
+a) lavuran sco persunas d'instrucziun;
+1) CS 312.0
+2) art. 29 LItCPP, DG 350.100
+
+1-1-2011
+
+3
+
+350.110
+
+Ordinaziun tar la LItCPP
+b)
+c)
+d)
+
+lavuran cun uffants u cun giuvenils;
+pratitgeschan ina professiun dal sectur da la sanadad;
+lavuran en ina instituziun ch'è suttamessa a l'obligaziun da dumandar
+ina permissiun u a la surveglianza dal stadi e sch'i vegnan tgirads
+umans u animals en questa instituziun;
+e) èn burgaisas estras.
+3
+Areguard il causal sto in'annunzia ad in'autoritad vegnir examinada en
+spezial en cas da cuntravenziuns cunter:
+a) la legislaziun da sanadad;
+b) il dretg da victualias;
+c) la legislaziun davart las persunas estras e davart ils fatgs d'asil;
+d) la legislaziun da chatscha e da pestga;
+e) la legislaziun d'agricultura;
+f) la legislaziun davart la protecziun dals animals;
+g) la legislaziun davart ils fatgs veterinars;
+h) la legislaziun forestala.
+4
+La procura publica e l'autoritad da surveglianza respectiva sa cunvegnan
+davart las activitads e davart ils fatgs correspundents.
+
+Expertas ed
+experts uffizials
+1. instituziuns
+
+2. secturs spezials
+
+Art. 9
+Sco expertas ed experts uffizials u nominads permanentamain en il senn
+da la procedura penala 1) e da la legislaziun introductiva chantunala 2) vegnan designads:
+a) sco institut da medischina legala: la partiziun per medischina legala
+da l'ospital chantunal dal Grischun;
+b) sco instituziun per la psichiatria d'uffants e da giuvenils: la fundaziun
+per la psichiatria d'uffants e da giuvenils dal Grischun;
+c) sco instituziun per la protecziun da l'uffant: la gruppa per la protecziun da l'uffant da l'ospital chantunal dal Grischun.
+Art. 10
+La renconuschientscha sco expertas ed experts uffizials u nominads permanentamain vala per ils suandants secturs:
+a) medias e medis districtuals:
+1. scleriment simpel da mortoris extraordinaris (examinaziun da la
+bara).
+b) servetsch forensic dals servetschs psichiatrics dal Grischun;
+1. scleriment da la responsabladad penala;
+2. scleriment da la necessitad e/u da l'adequatezza da mesiras;
+
+1) CS 312.0
+2) art. 34 LItCPP, DG 350.100
+
+4
+
+1-1-2011
+
+Ordinaziun tar la LItCPP
+
+350.110
+
+3.
+
+giudicament da perditgas sco er d'infurmantas e d'infurmants,
+sche lur abilitad da far deposiziuns è dubitaivla pervia d'ina malsogna psichica.
+institut da medischina legala:
+1. scleriment da mortoris extraordinaris (examinaziun da la bara,
+obducziun, expertisa);
+2. identificaziun da persunas mortas nunenconuschentas;
+3. giudicament da blessuras corporalas;
+4. examinaziun da victimas da delicts sexuals;
+5. reconstrucziun d'eveniments a maun da constataziuns;
+6. giudicaments concernent l'alcohol (recalculaziuns, calculaziuns
+teoreticas).
+instituziun per la psichiatria d'uffants e da giuvenils:
+1. scleriments psichiatrics e/u psicologics d'uffants e da giuvenils.
+instituziun per la protecziun da l'uffant:
+1. assistenza per uffants e per giuvenils, en tut ils cas ch'i vegn suspectà x-ina furma da maltractament.
+
+c)
+
+d)
+e)
+
+III.
+
+Taxas per proceduras davant autoritads administrativas
+e davant la procura publica
+
+Art. 11
+1
+La taxa per cuvrir ils custs da proceduras penalas davant la procura pu- Tariffa da taxas
+1. procura publica
+blica importa:
+a) decisiun davart la cumpetenza
+fr.
+50.– fin
+500.–
+b) inquisiziun e decisiun en la procedura da
+mandat penal en cas da surpassaments
+fr. 100.– fin
+1 000.–
+c) inquisiziun e decisiun en autras proceduras da mandat penal
+fr. 100.– fin
+2 000.–
+d) inquisiziun tras la procura publica
+fr. 200.– fin 20 000.–
+e) relasch da decisiuns posteriuras ed autonomas
+fr.
+50.– fin
+2 000.–
+2
+En proceduras penalas tenor la procedura penala per giuvenils 1) sto il
+rom da taxas vegnir reducì per la mesadad.
+3
+En proceduras penalas d'ina dimensiun extraordinaria, d'ina difficultad
+speziala u cun pliras persunas inculpadas pon las taxas maximalas vegnir
+augmentadas correspundentamain.
+4
+Ordaifer la procedura penala sa drizzan las taxas da la procura publica
+tenor las disposiziuns che valan per la procedura administrativa 2).
+1) CS 312.1
+2) art. 72 LGA, DG 370.100, ed ordinaziun davart ils custs en proceduras admini-
+
+strativas, DG 370.120
+1-1-2011
+
+5
+
+350.110
+
+2. autoritads
+administrativas
+
+Indemnisaziun
+da perditgas
+
+Ordinaziun tar la LItCPP
+
+Art. 12
+1
+La taxa per cuvrir ils custs da proceduras penalas davant autoritads administrativas sa cumpona d'ina taxa dal stadi e da las taxas d'emissiun e da
+communicaziun.
+2
+Las tariffas da taxas sa drizzan tenor las disposiziuns che valan per la
+procedura administrativa 1).
+Art. 13
+1
+Per lur interrogaziun, inclusiv lur custs per vegnir e per turnar, vegnan
+las perditgas indemnisadas cun 30 francs per ura.
+2
+Sche la perditga fa valair ina perdita da gudogn pli gronda, sto ella cumprovar quai. L'indemnisaziun importa maximalmain 500 francs per di.
+3
+Spesas tenor il dretg chantunal da persunal 2) vegnan pajadas sin dumonda.
+
+IV.
+Procura publica
+
+Dretgiras
+districtualas
+
+Contabilitad
+
+Art. 14
+1
+Las expensas ch'èn resultadas en la procedura d'inquisiziun vegnan surpigliadas anticipadamain da la procura publica.
+2
+Prestaziuns da garanzia e confiscaziuns che han l'intent da cuvrir ils
+custs ston vegnir assegnadas immediatamain a l'administraziun da finanzas. Suenter che las inquisiziuns èn terminadas, communitgescha la procura publica a l'administraziun da finanzas l'ulteriura utilisaziun.
+Art. 15
+La dretgira districtuala procura per l'incassament dals custs ch'èn vegnids
+adossads a las persunas ch'èn participadas a la procedura. Ella quinta giu
+periodicamain ils custs d'inquisiziun cun l'administraziun da finanzas ed
+assegna immediatamain quests custs.
+2
+Sch'ils custs vegnan adossads en la sentenzia mo parzialmain a las persunas participadas u sch'ils custs na pon betg vegnir incassads cumplainamain, sto la summa entrada vegnir duvrada l'emprim per pajar la multa.
+3
+La dretgira districtuala sto inoltrar a l'administraziun da finanzas in avis
+da perdita davart la part dals custs da procedura che n'è betg incassabla –
+quai cun agiuntar ils documents d'incassament u ina decisiun da stritgada
+motivada. La stritgada dastga vegnir fatga pir, cur che la debitura u il
+debitur è vegnì stumà senza success u sch'igl è invan d'iniziar la procedura
+da scussiun.
+1
+
+1) ordinaziun davart ils custs en proceduras administrativas, DG 370.120, u regu-
+
+laziun tenor la legislaziun speziala
+2) art. 26 ss. OP, DG 170.410
+
+6
+
+1-1-2011
+
+Ordinaziun tar la LItCPP
+
+350.110
+
+L'indemnisaziun per la defensiun uffiziala sto vegnir pajada or da la cassa da la dretgira districtuala.
+4
+
+V.
+
+Disposiziuns finalas
+
+Art. 16
+1
+Cun l'entrada en vigur da questa ordinaziun vegnan abolids ils suandants Aboliziun
+da relaschs
+relaschs:
+a) ordinaziun davart l'organisaziun e la gestiun da la procura publica
+dals 16 da december 1974 1);
+b) ordinaziun davart l'incassament da multas disciplinaras sin il lieu dals
+11 da november 1974 2);
+c) ordinaziun davart las taxas e l'indemnisaziun da las persunas che coopereschan en la procedura penala sco er davart la contabilitad dals
+16 da december 1974 3);
+d) ordinaziun davart la communicaziun en scrit da decisiuns penalas
+dals 24 da favrer 1975 4).
+2
+Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas
+tras questa ordinaziun, vegnan applitgadas las disposiziuns correspundentas dal cudesch da procedura penala svizzer 5) respectivamain da la procedura penala per giuvenils 6) e da la legislaziun introductiva chantunala respectiva 7).
+Art. 17
+La midada d'ordinaziuns da la regenza vegn reglada en l'agiunta 8).
+
+Midada dal
+dretg vertent
+
+Art. 18
+Per proceduras penalas davant autoritads administrativas sin il champ dal Cumpetenza
+da las autoritads
+dretg d'agricultura è cumpetent il departament.
+penalas adminiArt. 19
+Questa ordinaziun entra en vigur il 1. da schaner 2011.
+
+strativas
+
+Entrada en vigur
+
+1) CUL 1974, 682
+2) CUL 1974, 628
+3) CUL 1974, 687
+4) CUL 1975, 723
+5) CS 312.0
+6) CS 312.1
+7) DG 350.100
+8) l'agiunta n'è betg cuntegnida en il DG, vesair FUC 2010, 4814 ss.
+
+1-1-2011
+
+7
