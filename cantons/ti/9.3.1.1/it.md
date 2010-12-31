@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "9.3.1.1"
 title: "Decreto legislativo sulla protezione delle bellezze naturali e del paesaggio"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/189870/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/189871/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32798"
 format: "pdf"
 ---
@@ -107,18 +107,20 @@ persona giuridica o la società commerciale rispondono solidalmente per il pagam
 Le multe previste dalla presente legge o dalla Legge federale sulla protezione della natura e del paesaggio
 [13]
 sono inflitte dal Dipartimento competente.
-4È applicabile la Legge di procedura per le contravvenzioni.
+[14]
+4
+È applicabile la legge del 20 aprile 2010 di procedura per le contravvenzioni.
 Art. 10
 
 …
 
-[14]
-
 [15]
+
+[16]
 Art. 11
 Decorsi i termini per l’esercizio del diritto di referendum, il presente decreto è pubblicato nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-[16]
+[17]
 Il Consiglio di Stato ne fissa la data dell’entrata in vigore.
 
 N.B. NORMA TRANSITORIA:
@@ -163,9 +165,11 @@ Norma transitoria: v. BU 1992, 210; testo completo, nota a fine legge.
 [14]
 [15]
 [16]
+[17]
 
 Art. introdotto dal DL 8.7.1968; in vigore dal 18.8.1968 - BU 1968, 174.
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19.
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
 Art. abrogato dalla L 12.12.2001; in vigore dal 1.3.2002 - BU 2002, 68; precedente modifica: BU 1968, 174.
 È l’art. 4 del DL 8.7.1968 (numerazione rettificata); in vigore dal 18.8.1968 - BU 1968, 174.
 
