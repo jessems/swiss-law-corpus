@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.30"
 title: "Loi cantonale sur la protection de la personnalité"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/55763/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10504"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ septembre
 
 Loi
 sur la protection des données (LCPD)
+
+Etat au
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 11 de la Constitution de la République et Canton de Neuchâtel (Cst.
@@ -61,17 +65,20 @@ et des Conseils généraux, ainsi que de leurs commissions.
 
 La présente loi ne s'applique pas aux procédures judiciaires, juridictionnelles
 administratives et d'arbitrage pendantes.
-3
 
-Le Conseil d'Etat peut exclure du champ d'application de la loi des autorités
-définies aux lettres e, f et g de l'article précédent si leur soumission à la
-FO 2008 No 48
+o
+
+FO 2008 N 48
 1)
 RSN 101
 
 1
 
 150.30
+3
+
+Le Conseil d'Etat peut exclure du champ d'application de la loi des autorités
+définies aux lettres e, f et g de l'article précédent si leur soumission à la
 présente loi porte atteinte à leur capacité de concurrence; ces autorités sont
 alors soumises aux dispositions fédérales sur la protection des données
 applicables aux personnes privées.
@@ -113,18 +120,17 @@ CHAPITRE PREMIER
 Principes
 Légalité
 
+2
+
 Art. 5 Les autorités ne peuvent traiter des données que s’il existe une base
 légale ou si le traitement sert à l'accomplissement d'une tâche légale.
 
+150.30
 Proportionnalité et
 bonne foi
 
 Art. 6 1Le traitement des données doit être effectué conformément au
 principe de la proportionnalité; les autorités ne peuvent ainsi traiter des
-
-2
-
-150.30
 données que pour autant qu’elles soient nécessaires à l'accomplissement de
 leurs tâches.
 2
@@ -203,13 +209,14 @@ profils de la personnalité.
 
 La déclaration est faite par le maître du fichier avant que le fichier soit
 opérationnel.
+
+3
+
+150.30
 3
 
 Le Conseil d'Etat règle les modalités et le contenu des déclarations de
 fichiers.
-3
-
-150.30
 3. Registre public
 
 Art. 12
@@ -502,7 +509,6 @@ données comprend la consultation sur place et l'obtention des données par
 
 Le maître du fichier peut aussi communiquer oralement les données si la
 requérante ou le requérant s'en satisfait.
-
 Limites
 
 Art. 28
@@ -599,11 +605,12 @@ fondée sur les articles 30 à 33, il doit indiquer sommairement et par écrit l
 motifs de sa décision, de même que la possibilité de saisir le préposé selon
 l'article 37.
 
+CHAPITRE 3
+Procédure
+
 8
 
 150.30
-CHAPITRE 3
-Procédure
 Demande
 
 Art. 35 1Les demandes fondées sur la présente loi ne sont soumises à
@@ -683,29 +690,31 @@ Le Conseil d'Etat fixe le tarif des émoluments.
 
 Recours
 
-Art. 41 1La décision du préposé est sujette à recours auprès du Tribunal
-administratif.
+Art. 415) 1La décision du préposé est sujette à recours auprès du Tribunal
+cantonal.
 2
 
-Le recours contre les décisions où le Tribunal administratif est lui-même partie
-pour ses propres données est du ressort de l'une des cours civiles du Tribunal
-cantonal.
+Le recours contre les décisions où la cour compétente du Tribunal cantonal
+est elle-même partie pour ses propres données est du ressort de la Cour civile
+du Tribunal cantonal.
 3
 
 La procédure de recours est régie par la LPJA.
 
+4
+
+L'autorité dont la décision a été rejetée par le préposé peut recourir au
+Tribunal cantonal, puis au Tribunal fédéral dans les limites du droit fédéral.
 4)
+5)
 
 RSN 152.130
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 
 9
 
 150.30
-4
-
-L'autorité dont la décision a été rejetée par le préposé peut recourir au
-Tribunal administratif, puis au Tribunal fédéral dans les limites du droit fédéral.
-
 TITRE IV
 Préposé cantonal à la gestion de l'information
 Nomination et
@@ -725,7 +734,7 @@ administrativement à la chancellerie d’Etat.
 3
 
 Pour le surplus, le statut du préposé est régi par la loi sur le statut de la
-fonction publique, du 28 juin 19955).
+fonction publique, du 28 juin 19956).
 2. Ressources
 humaines
 
@@ -734,19 +743,12 @@ ses tâches.
 2
 
 Il dispose d’un secrétariat permanent.
+1
 
 3. Budget et
 comptes
 
 Art. 44
-
-1
-
-Le préposé dispose de son propre budget.
-
-2
-
-Il présente au Conseil d’Etat son budget et ses comptes.
 
 Compétences:
 1. Principe
@@ -755,10 +757,17 @@ Art. 45 1Le préposé est chargé de promouvoir la protection des données au
 sein des autorités, de tenir le registre public des fichiers déclarés, de rendre
 les décisions et donner les avis prévus par la présente loi, ainsi que de
 surveiller l'application de la législation relative à la protection des données.
+
+Le préposé dispose de son propre budget.
+
+2
+
+Il présente au Conseil d’Etat son budget et ses comptes.
+
 2
 
 Il assume les tâches qui lui sont conférées par la loi sur la transparence des
-activités étatiques (LTAE), du 28 juin 20066).
+activités étatiques (LTAE), du 28 juin 20067).
 3
 
 Chaque année, le préposé adresse au Grand Conseil, par le biais de la
@@ -788,8 +797,10 @@ b) sensibilise les autorités aux exigences de la protection des données;
 c) se prononce sur les projets d'actes législatifs ayant un impact sur la
 protection des données, en particulier ceux prévoyant l’installation de
 systèmes de vidéosurveillance;
-5)
+d) assiste et conseille les particuliers et les autorités en matière de protection
+des données.
 6)
+7)
 
 10
 
@@ -797,8 +808,6 @@ RSN 152.510
 RSN 150.50
 
 150.30
-d) assiste et conseille les particuliers et les autorités en matière de protection
-des données.
 4. Surveillance:
 a) principe
 
@@ -866,9 +875,6 @@ civile
 Art. 52 La responsabilité civile de l'autorité est régie par le droit cantonal sur
 la responsabilité des collectivités publiques et de leurs agents.
 
-11
-
-150.30
 TITRE VI
 Dispositions transitoires et finales
 Droit transitoire:
@@ -878,6 +884,9 @@ déclaration
 Art. 53 1Pour les fichiers existants lors de l'entrée en vigueur de la présente
 loi, le répertoire de fichiers prévu à l'article 10 est constitué dans un délai de
 quatre ans.
+11
+
+150.30
 2
 
 Les fichiers existants soumis à déclaration au sens de l'article 11 sont
@@ -907,7 +916,7 @@ Art. 57 La modification du droit en vigueur est réglée en annexe.
 Abrogation
 
 Art. 58 La loi cantonale sur la protection de la personnalité (LCPP), du
-14 décembre 19827), est abrogée.
+14 décembre 19828), est abrogée.
 
 Publication et
 entrée en vigueur
@@ -928,7 +937,7 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par le Conseil d'Etat le 12 novembre 2008.
 
-7)
+8)
 
 12
 
@@ -938,37 +947,35 @@ RLN XI 472
 Annexe
 (art. 57)
 Les actes législatifs ci-après sont modifiés comme suit:
-Loi sur le contrôle des habitants (LCdH), du 3 février 19988)
-Art. 319)
-Art. 3510)
-Loi sur la transparence des activités étatiques (LTAE)11)
-Art. 29, al. 312)
-Art. 3013)
-Art. 31, al. 3bis (nouveau)14)
-Titre précédant l'art. 3615)
-Art. 3616)
-Art. 36a (nouveau)17)
-Art. 36b (nouveau)18)
-Art. 36c (nouveau)19)
-Art. 36d (nouveau)20)
-Art. 36e (nouveau)21)
-Art. 36f (nouveau)22)
-Art. 36g (nouveau)23)
-Art. 36h (nouveau)24)
-Loi cantonale sur les marchés publics (LCMP), du 23 mars 199925)
-Art. 6a, al. 226)
-Loi sur la prostitution et la pornographie (LProst), du 29 juin 200527)
-Art. 4, al. 328)
-8)
+Loi sur le contrôle des habitants (LCdH), du 3 février 19989)
+Art. 3110)
+Art. 3511)
+Loi sur la transparence des activités étatiques (LTAE) 12)
+Art. 29, al. 313)
+Art. 3014)
+Art. 31, al. 3bis (nouveau)15)
+Titre précédant l'art. 3616)
+Art. 3617)
+Art. 36a (nouveau)18)
+Art. 36b (nouveau)19)
+Art. 36c (nouveau)20)
+Art. 36d (nouveau)21)
+Art. 36e (nouveau)22)
+Art. 36f (nouveau)23)
+Art. 36g (nouveau)24)
+Art. 36h (nouveau)25)
+Loi cantonale sur les marchés publics (LCMP), du 23 mars 199926)
+Art. 6a, al. 227)
+Loi sur la prostitution et la pornographie (LProst), du 29 juin 200528)
+Art. 4, al. 329)
+9)
 
 RSN 132.0
 Texte inséré dans ladite L
-10)
-Texte inséré dans ladite L
 11)
-RSN 150.50
-12)
 Texte inséré dans ladite L
+12)
+RSN 150.50
 13)
 Texte inséré dans ladite L
 14)
@@ -994,13 +1001,15 @@ Texte inséré dans ladite L
 24)
 Texte inséré dans ladite L
 25)
-RSN 601.72
+Texte inséré dans ladite L
 26)
-Texte inséré dans ladite L
+RSN 601.72
 27)
-RSN 941.70
-28)
 Texte inséré dans ladite L
-9)
+28)
+RSN 941.70
+29)
+Texte inséré dans ladite L
+10)
 
 13
