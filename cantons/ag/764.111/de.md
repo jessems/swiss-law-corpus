@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.111"
 title: "Wassernutzungsverordnung"
 lang: "de"
-version: "2008-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.111/versions/726/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.111/versions/3804/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1383"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungsverordnung
 
 (WnV)
 
-Vom 23.04.2008 (Stand 01.09.2008)
+Vom 23.04.2008 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -47,16 +47,16 @@ beschliesst:
 
 ###### § 4 Dauer der Bewilligungen
 
-<sup>1</sup> Die maximale Bewilligungsdauer beträgt
+<sup>1</sup> Die maximale Bewilligungsdauer bei der Grundwassernutzung, der Nutzung des Oberflächengewässers und der Nutzung der Gewässer für Boots- und Badehäuser beträgt 20 Jahre. \*
 
-- a) bei der Grundwassernutzung 20 Jahre,
-- b) bei der Nutzung des Oberflächenwassers 10 Jahre.
+- a) \* …
+- b) \* …
 
-<sup>2</sup> Die Bewilligungsdauer für die Nutzung der Gewässer durch Bauten und Anlagen ist, ausser bei temporären Bauten und Anlagen, in der Regel unbefristet; die maximale Bewilligungsdauer für Boots- und Badehäuser beträgt 20 Jahre.
+<sup>2</sup> Die Nutzung der Gewässer durch übrige Bauten und Anlagen ist, ausser bei temporären Bauten und Anlagen, in der Regel unbefristet. \*
 
 ###### § 5 Neukonzessionierung von Kleinwasserkraftwerken
 
-<sup>1</sup> Eine Konzession für Kleinwasserkraftwerke wird in der Regel nur erteilt, wenn die Nettoleistung mindestens 10 kW beträgt und keine unerwünschten Auswirkungen auf das Gewässer als Lebensraum für Fische zu erwarten sind.
+<sup>1</sup> Eine Konzession für Kleinwasserkraftwerke wird in der Regel nur erteilt, wenn die Nettoleistung mindestens 50 kW beträgt und keine unerwünschten Auswirkungen auf das Gewässer als Lebensraum für Fische zu erwarten sind. \*
 
 ###### § 6 Nutzungsbeschränkungen bei Wasserentnahmen aus Oberflächengewässern
 
@@ -109,12 +109,22 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 23.04.2008 | 01.09.2008 | Erlass | Erstfassung | 2008 S. 236 |
+| 30.06.2010 | 01.01.2011 | § 4 Abs. 1 | geändert | 2010/5-13 |
+| 30.06.2010 | 01.01.2011 | § 4 Abs. 1, lit. a) | aufgehoben | 2010/5-13 |
+| 30.06.2010 | 01.01.2011 | § 4 Abs. 1, lit. b) | aufgehoben | 2010/5-13 |
+| 30.06.2010 | 01.01.2011 | § 4 Abs. 2 | geändert | 2010/5-13 |
+| 30.06.2010 | 01.01.2011 | § 5 Abs. 1 | geändert | 2010/5-13 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.04.2008 | 01.09.2008 | Erstfassung | 2008 S. 236 |
+| § 4 Abs. 1 | 30.06.2010 | 01.01.2011 | geändert | 2010/5-13 |
+| § 4 Abs. 1, lit. a) | 30.06.2010 | 01.01.2011 | aufgehoben | 2010/5-13 |
+| § 4 Abs. 1, lit. b) | 30.06.2010 | 01.01.2011 | aufgehoben | 2010/5-13 |
+| § 4 Abs. 2 | 30.06.2010 | 01.01.2011 | geändert | 2010/5-13 |
+| § 5 Abs. 1 | 30.06.2010 | 01.01.2011 | geändert | 2010/5-13 |
 
 [^1]: SAR 153.100
 [^2]: SAR 764.100
