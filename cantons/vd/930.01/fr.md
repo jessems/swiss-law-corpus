@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "930.01"
 title: "LOI sur l'exercice des activités économiques"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/110264/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/110294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20623"
 format: "pdf"
 ---
 
-Adopté le 31.05.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2009 (en vigueur)
+Adopté le 31.05.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur l'exercice des activités économiques
@@ -37,7 +37,6 @@ décrète
 TITRE I
 
 DISPOSITIONS GÉNÉRALES
-
 Art. 1
 But
 1
@@ -67,24 +66,39 @@ Art. 4
 Activités soumises à autorisation
 1
 La loi soumet également à autorisation les activités suivantes :
-a. maître de sports de neige;
-b. guide de montagne;
-c. accompagnateur en montagne;
-d. exploitation d'une entreprise ou d'une école qui propose les activités prévues aux lettres a, b et c du présent
-article;
-e. vente aux enchères publiques volontaire d'objets mobiliers;
-f. collecte destinée à des oeuvres de bienfaisance ou d'utilité publique;
-g. activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un
-partenariat stable entre des personnes venant de l'étranger ou s'y rendant;
-h. activité soumise à autorisation en vertu de la loi fédérale sur le commerce itinérant A;
-i. octroi de crédit à la consommation et courtage en crédit au sens de l'article 39 de la loi fédérale sur le crédit à la
-consommation B, ainsi que prêt sur gages et achat professionnel a réméré;
-j. commerce d'occasions;
-k. exploitation d'appareils automatiques mis à disposition du public contre finance.
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+maître de sports de neige ;
+guide de montagne ;
+accompagnateur en montagne ;
+exploitation d'une entreprise ou d'une école qui propose les activités prévues aux lettres a, b et c du présent
+article ;
+vente aux enchères publiques volontaire d'objets mobiliers ;
+collecte destinée à des oeuvres de bienfaisance ou d'utilité publique ;
+activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un
+partenariat stable entre des personnes venant de l'étranger ou s'y rendant ;
 
 930.01
 
 L. exercice des activités économiques
+
+h.
+i.
+
+activité soumise à autorisation en vertu de la loi fédérale sur le commerce itinérant A;
+octroi de crédit à la consommation et courtage en crédit au sens de l'article 39 de la loi fédérale sur le crédit à la
+consommation B, ainsi que prêt sur gages et achat professionnel a réméré ;
+commerce d'occasions ;
+exploitation d'appareils automatiques mis à disposition du public contre finance.
+
+j.
+k.
 
 Art. 5
 Activités économiques présentant un danger pour la sécurité et l'ordre publics
@@ -166,6 +180,11 @@ La demande d'autorisation est adressée à l'autorité compétente, au moins 30 
 
 Toute modification essentielle des conditions d'exploitation liées à l'autorisation doit être annoncée dans les 7 jours à
 l'autorité compétente.
+
+Police du commerce en général
+
+930.01
+
 Art. 13
 Préavis
 1
@@ -182,11 +201,7 @@ commerciale, sa durée ainsi que l'emplacement et le genre des installations uti
 
 Pour les personnes morales l'autorisation est délivrée à la personne morale elle-même, sauf si l'autorisation dépend
 d'aptitudes et de capacités d'ordre personnel, auquel cas elle est délivrée au responsable.
-
-Police du commerce en général
 3
-
-930.01
 
 La durée de la validité de l'autorisation est fixée par le règlement d'exécution A.
 
@@ -219,12 +234,20 @@ Art. 19
 Retrait de l'autorisation
 1
 L'autorité compétente retire l'autorisation, notamment lorsque :
-a. la sécurité et l'ordre publics l'exigent;
-b. les conditions d'octroi de l'autorisation ne sont plus remplies;
-c. le titulaire de l'autorisation ne s'acquitte plus des émoluments dus;
-d. le requérant l'a obtenue par de fausses déclarations;
-e. le titulaire de l'autorisation contrevient à ses obligations de façon grave et répétée;
-f. le titulaire a enfreint de façon grave et répétée la législation régissant les activités économiques.
+a.
+b.
+c.
+d.
+e.
+f.
+
+la sécurité et l'ordre publics l'exigent ;
+les conditions d'octroi de l'autorisation ne sont plus remplies ;
+le titulaire de l'autorisation ne s'acquitte plus des émoluments dus ;
+le requérant l'a obtenue par de fausses déclarations ;
+le titulaire de l'autorisation contrevient à ses obligations de façon grave et répétée ;
+le titulaire a enfreint de façon grave et répétée la législation régissant les activités économiques.
+
 Art. 20
 Emoluments
 1
@@ -232,11 +255,9 @@ Le Conseil d'Etat fixe par voie réglementaire Ale tarif des émoluments destin�
 de l'administration occasionné par l'octroi, le renouvellement, le retrait et le refus d'autorisations.
 
 Chapitre II
-
-Activités relevant de la compétence du canton
-
 SECTION I
 
+Activités relevant de la compétence du canton
 MAÎTRE DE SPORTS DE NEIGE, ENTREPRISE ET ÉCOLE DE SPORTS DE NEIGE
 
 Art. 21
@@ -255,6 +276,11 @@ Devoirs
 Il est interdit au maître de sports de neige autorisé, s'il n'est pas lui-même guide de montagne, de conduire
 professionnellement des personnes hors des terrains sécurisés en montagne, sans être accompagné d'un guide de montagne
 autorisé.
+
+930.01
+
+L. exercice des activités économiques
+
 2
 
 Le maître de sports de neige, l'entreprise et l'école de sports de neige doivent offrir leurs services en promouvant la
@@ -268,11 +294,6 @@ neige doivent être assurés par un maître de sports de neige autorisé.
 
 L'école ou l'entreprise peut confier en enseignement à des auxiliaires dont la formation et le nombre répond aux exigences
 fixées par le règlement A, notamment lors de périodes d'affluence ou d'enseignements spéciaux.
-
-930.01
-
-L. exercice des activités économiques
-
 Art. 25
 Conditions d'octroi de l'autorisation
 1
@@ -341,7 +362,11 @@ particulier en se mettant à disposition de l'organisateur.
 
 Les modalités de fonctionnement sont fixées par le règlement sur les colonnes de secours.
 
+Police du commerce en général
+
 SECTION II
+
+930.01
 
 GUIDE DE MONTAGNE, ACCOMPAGNATEUR EN MONTAGNE, ENTREPRISE ET ÉCOLE PROPOSANT CES
 ACTIVITÉS
@@ -366,11 +391,6 @@ particuliers pour la progression ou exploiter une entreprise ou une école y rel
 Le guide de montagne et l'accompagnateur en montagne en formation sont également soumis à autorisation. Ils ne
 peuvent exercer leur activité que sous le contrôle et la responsabilité d'un guide ou d'un accompagnateur en montagne
 autorisé, dans l'activité correspondante.
-
-Police du commerce en général
-
-930.01
-
 4
 
 Les activités de sports de tourisme nécessitant une formation supplémentaire font l'objet d'une mention supplémentaire sur
@@ -424,19 +444,23 @@ Colonnes de secours
 1
 L'article 28 est applicable par analogie.
 
+930.01
+
+L. exercice des activités économiques
+
 SECTION III
 
 VENTE AUX ENCHÈRES PUBLIQUES VOLONTAIRE
 
 Art. 38
-Principe
+Principe 4
 1
 La vente aux enchères publiques volontaire ou de gré à gré d'objets mobiliers est soumise à l'obtention préalable d'une
 autorisation délivrée par le département.
 2
 
-Elle est au surplus soumise aux dispositions de la procédure civile, aux articles 229 à 236 du Code des obligations A, ainsi
-qu'à la loi fédérale sur le transfert international des biens culturels B.
+Elle est au surplus soumise aux dispositions du code de droit privé judiciaire vaudois, aux articles 229 à 236 du Code des
+obligations Aainsi qu'à la loi fédérale sur le transfert international des biens culturels B.
 Art. 39
 Exception
 1
@@ -460,115 +484,17 @@ publicité. Elles sont en outre affichées visiblement dans le local des ventes 
 
 Les conditions de vente sont transmises au département.
 
-930.01
-
-L. exercice des activités économiques
-
 Art. 42
 Droits d'enchères
 1
 Les droits d'enchères perçus sont déterminés librement.
 Art. 43
-Commission des ventes aux enchères
-1
-Une commission cantonale des ventes aux enchères est nommée pour chaque législature par le Conseil d'Etat.
-2
 
-La commission doit notamment :
-a. donner son préavis dans les cas prévus par la loi, ainsi que sur les questions qui lui sont soumises par le
-département ou les associations concernées;
-b. surveiller le bon déroulement des activités soumises à autorisation et, le cas échéant, signaler aux autorités
-compétentes les contraventions à la présente loi;
-c. nommer un bureau afin de pouvoir traiter des questions urgentes.
-
-3
-
-Le règlement d'exécution Afixe les modalités de fonctionnement de la commission.
+…
 
 SECTION IV
 
-COLLECTES, VENTES ET MANIFESTATIONS DESTINÉES À DES OEUVRES DE BIENFAISANCE OU
-D'UTILITÉ PUBLIQUE
-
-Art. 44
-Principe
-1
-L'annonce publique et l'organisation d'une collecte, vente ou manifestation destinée à des oeuvres de bienfaisance ou
-d'utilité publique sont soumises à l'octroi préalable d'une autorisation par le département.
-Art. 45
-Exceptions
-1
-Ne sont pas soumis à la loi :
-a. les ventes régulières de marchandises confectionnées par des établissements sanitaires, scolaires ou par des
-ateliers protégés;
-b. les collectes, ventes et manifestations qu'une communauté ecclésiastique ou une institution religieuse organise
-exclusivement parmi ses fidèles ou ses bienfaiteurs réguliers;
-c. les oeuvres privées auxquelles l'Etat a confié, par voie d'arrêté, une mission d'ordre public et qui sont soumises
-à sa surveillance et à son contrôle financier;
-d. les recouvrements de cotisations, appels de fonds et autres opérations analogues, effectués exclusivement
-auprès de leurs membres par les associations régulièrement constituées;
-e. les quêtes effectuées par les associations régulièrement constituées au cours ou à l'issue d'une manifestation
-organisée par elles et en rapport avec le but principal de la réunion ou de l'association.
-Art. 46
-Travail des mineurs
-1
-Les mineurs âgés de moins de 15 ans révolus ne peuvent effectuer une collecte, vente ou manifestation soumise à la
-présente loi, sous réserve des lois spéciales.
-Art. 47
-Procédure
-1
-Si la collecte, la vente ou la manifestation intéresse la population d'une seule commune, la demande d'autorisation est
-adressée à la municipalité, qui la transmet, avec son préavis, au département par l'intermédiaire de la préfecture, qui y joint
-également son préavis.
-2
-
-Si la collecte, la vente ou la manifestation intéresse la population d'un district, la demande est adressée à la préfecture, qui
-la transmet, avec son préavis, au département.
-3
-
-Dans tous les autres cas, la demande est adressée directement au département.
-
-Art. 48
-Conditions à l'octroi de l'autorisation
-1
-L'autorisation est délivrée à condition qu'un budget détaillé prévoyant l'attribution à l'oeuvre soit remis avec la demande.
-2
-
-Lorsque l'opération est organisée par une société à but lucratif en faveur d'une oeuvre de bienfaisance ou d'utilité
-publique, le budget doit prévoir l'attribution à l'oeuvre de la moitié au moins des fonds recueillis ou des recettes brutes.
-Lorsque le pourcentage des fonds recueillis alloué à l'oeuvre caritative est inférieur, le donateur doit en être dûment averti.
-3
-
-L'autorisation est accordée pour un temps, une région et un but déterminés.
-
-Art. 49
-Refus d'autorisation
-1
-L'autorisation peut être refusée :
-1. si l'utilité de la collecte n'est pas démontrée;
-2. si la collecte n'est pas organisée de manière sérieuse;
-3. si, lors d'une collecte antérieure, autorisée en vertu de la présente loi et destinée à une oeuvre identique ou
-similaire, la moitié au moins des sommes ou des dons recueillis n'a pas pu être attribuée à l'oeuvre.
-
-Police du commerce en général
-
-930.01
-
-Art. 50
-Contrôle
-1
-Des comptes complets et détaillés, avec pièces justificatives, sont établis pour toute collecte, vente ou manifestation
-soumise à la présente loi. Le département peut demander la vérification des comptes par un expert comptable reconnu par
-la profession.
-2
-
-Le règlement d'exécution Afixe les modalités de contrôle.
-
-Art. 51
-Réaffectation
-1
-En l'absence d'autorisation ou en cas de retrait de l'autorisation, les fonds déjà recueillis sont remis au département qui
-décide de leur affectation.
+…
 
 SECTION V
 
@@ -618,6 +544,11 @@ d'assurance responsabilité civile professionnelle en application de l'article 7
 
 Est considéré comme tel, le cas où les fonds propres ne laissent aucun doute quant à la capacité du donneur de crédit à
 faire face à d'éventuelles demandes de dommages et intérêts.
+
+Police du commerce en général
+
+930.01
+
 Art. 57
 Reconnaissance des institutions d'assainissement des dettes
 1
@@ -635,8 +566,6 @@ Quiconque entend exercer sur le territoire cantonal le prêt sur gage ou l'achat
 rachat du vendeur doit être autorisé par le département à cet effet (art. 907 et 914 CC A).
 2
 
-3
-
 Le requérant doit remplir les conditions suivantes :
 a. établir, par la production d'un extrait de son casier judiciaire, qu'il n'a pas fait l'objet dans les deux ans
 précédant le dépôt de la demande, de condamnation en relation avec les activités définies à l'alinéa 1;
@@ -644,14 +573,11 @@ b. produire un extrait de l'Office des poursuites qui établit que le demandeur 
 c. s'il n'est pas suisse, fournir une autorisation d'établissement ou à ce défaut, une autorisation lui permettant
 d'exercer l'activité motivant sa demande.
 
+3
+
 S'il s'agit d'une société, le requérant, qu'il soit gérant, directeur ou administrateur, doit produire, en sus des pièces
 mentionnées à l'alinéa 2, un extrait du registre du commerce ainsi qu'une déclaration par laquelle la société lui confère le
 pouvoir de diriger ou de gérer l'activité en cause.
-
-930.01
-
-L. exercice des activités économiques
-
 Art. 59
 Sûretés
 1
@@ -711,7 +637,10 @@ de ses marchandises, par des pièces comptables, et l'identité complète de ses
 
 Le département se réserve le droit de contrôler ces pièces, en tout temps.
 
+930.01
 Chapitre III
+
+L. exercice des activités économiques
 
 Autorisation délivrée par la préfecture
 
@@ -746,17 +675,11 @@ aux communes lorsqu'elles apportent la preuve d'une surveillance effectuée.
 
 Le montant rétrocédé ne peut pas dépasser le 50 % de l'émolument perçu par la préfecture.
 
-Police du commerce en général
-
 Chapitre IV
-
-Autorisation délivrée par la commune
-
 SECTION I
 
+Autorisation délivrée par la commune
 COMMERCE D'OCCASIONS
-
-930.01
 
 Art. 67
 1
@@ -807,6 +730,11 @@ Principe
 L'exploitation de distributeurs et d'appareils automatiques de marchandises et de prestations de services, mis à disposition
 du public contre finance, dans un lieu accessible au public est soumise à l'obtention préalable d'une autorisation délivrée par
 la commune du lieu de situation.
+
+Police du commerce en général
+
+930.01
+
 2
 
 La loi sur les auberges et les débits de boissons A, la loi fédérale sur les denrées alimentaires et les objets usuels Bet la loi
@@ -826,9 +754,8 @@ Vente de tabac
 Est interdite la vente de tabac par le biais d'appareils automatiques aux endroits accessibles au public, à l'exception des
 appareils placés à l'intérieur des établissements surveillés par leur exploitant.
 Art. 74
-Interdiction de vente de tabac aux mineurs
-1
-Est interdite la vente de tabac à des mineurs.
+
+…
 
 TITRE IV
 
@@ -846,11 +773,6 @@ Les articles 76 à 83 ne s'appliquent pas aux contrats régis par la loi fédér
 
 Ils ne s'appliquent pas non plus lorsque l'emprunteur ou le bénéficiaire du crédit est assujetti à l'inscription au registre du
 commerce ou est une société de droit étranger.
-
-930.01
-
-L. exercice des activités économiques
-
 Art. 76
 Insertions obligatoires
 1
@@ -894,6 +816,11 @@ Art. 80
 Interdiction de la publicité
 1
 La publicité pour le petit crédit à la consommation est interdite.
+
+930.01
+
+L. exercice des activités économiques
+
 Art. 81
 Fixation du taux d'intérêts
 1
@@ -935,20 +862,20 @@ Compétence cantonale
 1
 Le département est compétent pour dénoncer les infractions à l'ordonnance fédérale sur l'indication des prix (ci-après :
 OIP) Aet assure la surveillance de la presse.
-
-Police du commerce en général
-
-930.01
-
 Art. 85
 Tâches communales
 1
 Les communes sont chargées de :
-a. veiller à l'observation des dispositions de l'OIP Asur leur territoire;
-b. signaler au département les cas d'infractions qui doivent faire l'objet d'une dénonciation, par la transmission de
-leurs rapports;
-c. adresser des avertissements aux contrevenants;
-d. procurer au département tous les renseignements nécessaires à l'accomplissement de sa tâche.
+a.
+b.
+c.
+d.
+
+veiller à l'observation des dispositions de l'OIP Asur leur territoire ;
+signaler au département les cas d'infractions qui doivent faire l'objet d'une dénonciation, par la transmission de
+leurs rapports ;
+adresser des avertissements aux contrevenants ;
+procurer au département tous les renseignements nécessaires à l'accomplissement de sa tâche.
 
 SECTION III
 
@@ -978,6 +905,8 @@ Magnétisme et manipulations psychiques
 Seules les personnes autorisées par la législation sanitaire peuvent pratiquer le magnétisme, le somnambulisme,
 l'hypnotisme ou d'autres techniques s'appuyant sur des capacités thérapeutiques ou de modification du psychisme d'autrui.
 
+Police du commerce en général
+
 TITRE V
 
 SURVEILLANCE ET VOIES DE DROIT
@@ -985,6 +914,8 @@ SURVEILLANCE ET VOIES DE DROIT
 SECTION I
 
 EN GÉNÉRAL
+
+930.01
 
 Art. 89
 Principe
@@ -1023,7 +954,7 @@ Les décisions communales peuvent faire l'objet d'un recours administratif aupr�
 
 3
 
-La loi sur la procédure administrative Aest applicable.
+…
 
 SECTION II
 
@@ -1038,10 +969,6 @@ les activités économiques soumises à la présente loi.
 
 Le contrôle peut également avoir lieu sous forme de sondage.
 
-930.01
-
-L. exercice des activités économiques
-
 Art. 94
 Droit d'exiger la production de pièces
 1
@@ -1055,34 +982,19 @@ L'autorité entend le titulaire de l'autorisation et toute personne qu'elle pré
 
 Elle établit un procès-verbal lors de chaque audition.
 
-Art. 96
-Séquestre
-1
-L'autorité qui constate une infraction peut séquestrer immédiatement les objets qui ont servi ou devaient servir à
-commettre cette infraction ou qui sont le produit d'une infraction, si ces objets compromettent la sécurité des personnes, la
-morale ou l'ordre public.
-2
+Art. 96 3
 
-Un procès-verbal du séquestre est dressé par l'autorité en présence du contrevenant ou d'un témoin.
+…
 
 Art. 97
 Gains illicites
 1
 Au surplus, les dispositions du Code pénal Asur la confiscation sont applicables au gain illicite.
-Art. 98
-Vente dans le cadre du séquestre
-1
-Les objets séquestrés peuvent être vendus après un délai de trois mois depuis le séquestre, sauf pour les objets se
-détériorant rapidement.
-2
-
-Le contrevenant est averti de la date de la vente.
-
-3
-
-Pour le surplus, la loi sur les contraventions As'applique.
+Art. 98 3
 
 TITRE VI
+
+…
 
 DISPOSITIONS PÉNALES ET POURSUITE DES INFRACTIONS
 
@@ -1091,14 +1003,23 @@ Sanction
 1
 Est passible d'une amende jusqu'à Fr. 20'000.-, ou jusqu'à Fr. 50'000.-, en cas de récidive dans les deux ans à compter du
 moment de l'infraction :
-a. celui qui donne des indications incomplètes, inexactes ou fallacieuses pour obtenir une autorisation;
-b. celui qui pratique sans autorisation une activité soumise à autorisation en vertu de la présente loi ou des lois
-fédérales réservées;
-c. celui qui contrevient de façon grave et répétée aux obligations liées à son autorisation;
-d. celui qui pratique des activités ou des conditions contractuelles interdites par la présente loi.
+a.
+b.
+c.
+d.
 2
 
+celui qui donne des indications incomplètes, inexactes ou fallacieuses pour obtenir une autorisation ;
+celui qui pratique sans autorisation une activité soumise à autorisation en vertu de la présente loi ou des lois
+fédérales réservées ;
+celui qui contrevient de façon grave et répétée aux obligations liées à son autorisation ;
+celui qui pratique des activités ou des conditions contractuelles interdites par la présente loi.
+
 La poursuite a lieu conformément à la loi sur les contraventions A.
+
+930.01
+
+L. exercice des activités économiques
 
 Art. 100
 Droits éludés
@@ -1132,11 +1053,6 @@ ou d'utilité publique.
 
 Un délai de deux ans dès l'entrée en vigueur de la présente loi est prévu pour la mise en oeuvre des dispositions relatives
 aux accompagnateurs en montagne.
-
-Police du commerce en général
-
-930.01
-
 Art. 102
 Abrogation
 1
@@ -1164,12 +1080,12 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.2006
 
+en vigueur
+Etat au 01.01.2011
+
 Tableau des modifications ( LEAE )
 
 930.01
-
-en vigueur
-Etat au 01.01.2009
 
 Loi sur l'exercice des activités économiques (LEAE)
 du 31.05.2005
@@ -1228,10 +1144,12 @@ bloc le 28.10.2008
 Actes liés
 Art.
 92
-92
 
 Alinéa(s)
 2
+
+92
+
 3
 
 930.01-03
@@ -1242,14 +1160,16 @@ modif. en
 
 Etat
 Abrogation
+
+historique
+
 Modification
+
+historique
 
 (RA/FAO 16.06.2009)
 
-historique
-historique
-
-ev le 01.01.2011
+ev le 31.12.2010
 
 (RA/FAO 27.04.2010)
 
@@ -1257,24 +1177,30 @@ bloc le 19.05.2009
 Actes liés
 Art.
 96
-98
 
 Alinéa(s)
 
-930.01-04
-
 En vigueur le
-
-modif. en
+01.01.2011
 
 Etat
 Abrogation
+
+historique
+
+98
+
+01.01.2011
+
 Abrogation
 
-(RA/FAO 26.01.2010)
+historique
 
-historique
-historique
+930.01-04
+
+modif. en
+
+(RA/FAO 26.01.2010)
 
 ev le 01.01.2011
 
@@ -1282,16 +1208,560 @@ ev le 01.01.2011
 
 bloc le 16.12.2009
 Actes liés
+Les modiﬁcations 3 et 4 entrent en vigueur au 1er janvier 2011. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
 38
 
 Alinéa(s)
 2
 
+930.01-05
+
 En vigueur le
 
 Etat
 Modification
+
+modif. diff. le 03.06.2014 (RA/FAO 24.06.2014)
+
+historique
+
+ev le 01.11.2014
+
+(RA/FAO 16.09.2014)
+Actes liés
+
+Entrée en vigueur : 01.11.2014, à l'exception des articles 66a à 66g et 66k à 66m et de l'article 2 abrogeant la loi du 1er décembre 1882 d'impôt sur la
+vente en détail du tabac qui entrent en vigueur le 1er janvier 2016
+Art.
+T3, C2, S1
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+T3, C2, S2
+
+Modification
+
+historique
+
+T3, C2, S4
+
+Abrogation
+
+historique
+
+T3, C3
+
+01.01.2016
+
+Modification
+
+historique
+
+T3, C3, S1
+
+01.01.2016
+
+Introduction
+
+historique
+
+T3, C3, S2
+
+01.01.2016
+
+Introduction
+
+historique
+
+T4, S5
+
+Introduction
+
+historique
+
+T5, S3
+
+Introduction
+
+historique
+
+3
+
+2
+
+Modification
+
+historique
+
+4
+
+1 a,b,c
+
+Modification
+
+historique
+
+4
+
+1 d,f
+
+Abrogation
+
+historique
+
+4
+
+1l
+
+Introduction
+
+historique
+
+18a
+
+Introduction
+
+historique
+
+18b
+
+Introduction
+
+historique
+
+19
+
+1 e,f
+
+Modification
+
+historique
+
+20
+
+2
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+20a
+21
+
+t,1
+
+Modification
+
+historique
+
+21
+
+2
+
+Introduction
+
+historique
+
+21a
+
+Introduction
+
+historique
+
+21b
+
+Introduction
+
+historique
+
+22
+
+Abrogation
+
+historique
+
+23
+
+Abrogation
+
+historique
+
+24
+
+Abrogation
+
+historique
+
+25
+
+Abrogation
+
+historique
+
+26
+
+Abrogation
+
+historique
+
+27
+
+Abrogation
+
+historique
+
+28
+
+1
+
+Modification
+
+historique
+
+29
+
+t,1
+
+Modification
+
+historique
+
+29
+
+2-4
+
+Abrogation
+
+historique
+
+30
+
+t,1
+
+Modification
+
+historique
+
+30
+
+2
+
+Introduction
+
+historique
+
+31
+
+Abrogation
+
+historique
+
+32
+
+Abrogation
+
+historique
+
+33
+
+Abrogation
+
+historique
+
+34
+
+Abrogation
+
+historique
+
+35
+
+Abrogation
+
+historique
+
+36
+
+Abrogation
+
+historique
+
+37
+
+Abrogation
+
+historique
+
+43
+
+Abrogation
+
+historique
+
+44
+
+Abrogation
+
+historique
+
+45
+
+Abrogation
+
+historique
+
+46
+
+Abrogation
+
+historique
+
+47
+
+Abrogation
+
+historique
+
+48
+
+Abrogation
+
+historique
+
+49
+
+Abrogation
+
+historique
+
+50
+
+Abrogation
+
+historique
+
+51
+
+Abrogation
+
+historique
+
+66a
+
+01.01.2016
+
+Introduction
+
+historique
+
+66b
+
+01.01.2016
+
+Introduction
+
+historique
+
+66c
+
+01.01.2016
+
+Introduction
+
+historique
+
+66d
+
+01.01.2016
+
+Introduction
+
+historique
+
+66e
+
+01.01.2016
+
+Introduction
+
+historique
+
+66f
+
+01.01.2016
+
+Introduction
+
+historique
+
+66g
+
+01.01.2016
+
+Introduction
+
+historique
+
+66h
+
+Introduction
+
+historique
+
+66i
+
+Introduction
+
+historique
+
+66j
+
+Introduction
+
+historique
+
+66k
+
+01.01.2016
+
+Introduction
+
+historique
+
+66l
+
+01.01.2016
+
+Introduction
+
+historique
+
+66m
+
+01.01.2016
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+66n
+73
+
+1
+
+74
+84
+
+1
+
+Modification
+
+historique
+
+85
+
+1b
+
+Modification
+
+historique
+
+88a
+
+Introduction
+
+historique
+
+88b
+
+Introduction
+
+historique
+
+88c
+
+Introduction
+
+historique
+
+88d
+
+Introduction
+
+historique
+
+92
+
+1
+
+Modification
+
+historique
+
+92
+
+3
+
+Abrogation
+
+historique
+
+Introduction
+
+historique
+
+98a
+
+98b
+
+Introduction
+
+historique
+
+98c
+
+Introduction
+
+historique
+
+99
+
+1,2
+
+Modification
+
+historique
+
+99
+
+3
+
+Introduction
 
 historique
 
@@ -1305,8 +1775,9 @@ lien vers acte en vigueur
 
 Loi sur l'exercice des activités économiques (LEAE)
 du 31.05.2005
+
 Préambule
-Comm. A : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 Comm. B : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 Comm. C : Code civil suisse du 10.12.1907 (RS 210)
 Comm. D : Loi fédérale du 23.03.2001 sur le commerce itinérant (RS 943.1)
@@ -1337,14 +1808,14 @@ Art. 7
 lien vers article
 
 Comm. A : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 8
 
 lien vers article
 
 Comm. A : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 Comm. B : Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)
 
 Art. 13
@@ -1354,7 +1825,8 @@ lien vers article
 Comm. A : Actuellement loi du 18.12.2007 d'application dans le Canton de Vaud de la législation fédérale
 sur les étrangers (RSV 142.11)
 Comm. B : Règlement d'application du 08.11.1989 de la loi fédérale du 07.10.1983 sur la protection de
-l'environnement ( RSV 814.01.1)
+l'environnement (RSV 814.01.1)
+
 Comm. C : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
 
 Art. 14
@@ -1362,28 +1834,28 @@ Art. 14
 lien vers article
 
 Comm. A : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 17
 
 lien vers article
 
 Comm. A : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 20
 
 lien vers article
 
 Comm. A : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 24
 
 lien vers article
 
 Comm. A : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 25
 
@@ -1391,26 +1863,26 @@ lien vers article
 
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 Comm. B : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 26
 
 lien vers article
 
 Comm. A : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 27
 
 lien vers article
 
-Comm. A : Voir loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Voir loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
 Art. 28
 
 lien vers article
 
-Comm. A : Règlement du 11.06.1971 pour les colonnes de secours ( RSV 935.21.2)
+Comm. A : Règlement du 11.06.1971 pour les colonnes de secours (RSV 935.21.2)
 
 Art. 38
 
@@ -1424,21 +1896,21 @@ Art. 43
 lien vers article
 
 Comm. A : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 50
 
 lien vers article
 
 Comm. A : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 52
 
 lien vers article
 
 Comm. A : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 53
 
@@ -1450,8 +1922,8 @@ Art. 55
 
 lien vers article
 
-Comm. A : Ordonnance du 06.11.2002 relative à la loi fédérale sur le crédit à la consommation (RS
-221.214.11)
+Comm. A : Ordonnance du 06.11.2002 relative à la loi fédérale du 23.03.2001 sur le crédit à la
+consommation (RS 221.214.11)
 
 Art. 56
 
@@ -1459,8 +1931,8 @@ lien vers article
 
 Comm. A : Abrogé implicitement par la modiﬁcation du 25.11.2005 (RO 2006 95) de l'ordonnance fédérale
 du 06.11.2002 sur le crédit à la consommation, en vigueur au 01.03.2006 (RS 221.214.11)
-Comm. B : Ordonnance du 06.11.2002 relative à la loi fédérale sur le crédit à la consommation (RS
-221.214.11)
+Comm. B : Ordonnance du 06.11.2002 relative à la loi fédérale du 23.03.2001 sur le crédit à la
+consommation (RS 221.214.11)
 
 Art. 58
 
@@ -1473,14 +1945,26 @@ Art. 60
 lien vers article
 
 Comm. A : Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite ( RSV 280.05)
+poursuite pour dettes et la faillite (RSV 280.05)
 
 Art. 62
 
 lien vers article
 
 Comm. A : Voir loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées
-alimentaires et les objets usuels ( RSV 817.01)
+alimentaires et les objets usuels (RSV 817.01)
+
+Art. 63
+
+lien vers article
+
+Comm. A : Loi fédérale du 23.03.2001 sur le commerce itinérant (RS 943.1)
+
+Art. 63
+
+lien vers article
+
+Comm. A : Loi fédérale du 23.03.2001 sur le commerce itinérant (RS 943.1)
 
 Art. 63
 
@@ -1495,6 +1979,32 @@ lien vers article
 Comm. A : L'appellation "département chargé de la police du commerce" est abr. et remplacée par
 "département" (R 1967, p. 37)
 
+Art. 64
+
+lien vers article
+
+Comm. A : L'appellation "département chargé de la police du commerce" est abr. et remplacée par
+"département" (R 1967, p. 37)
+
+Art. 64
+
+lien vers article
+
+Comm. A : L'appellation "département chargé de la police du commerce" est abr. et remplacée par
+"département" (R 1967, p. 37)
+
+Art. 65
+
+lien vers article
+
+Comm. A : Loi fédérale du 23.03.2001 sur le commerce itinérant (RS 943.1)
+
+Art. 65
+
+lien vers article
+
+Comm. A : Loi fédérale du 23.03.2001 sur le commerce itinérant (RS 943.1)
+
 Art. 65
 
 lien vers article
@@ -1506,7 +2016,7 @@ Art. 67
 lien vers article
 
 Comm. A : Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du
-commerce ( RSV 930.01.1)
+commerce (RSV 930.01.1)
 
 Art. 68
 
@@ -1519,11 +2029,10 @@ Art. 71
 lien vers article
 
 Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
-
 Comm. B : Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
 Comm. C : Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
 Comm. D : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 75
 
@@ -1560,13 +2069,13 @@ Art. 91
 lien vers article
 
 Comm. A : Règlement du 22.02.2006 d’application de la loi du 31.05.2005 sur l’exercice des activités
-économiques ( RSV 930.01.1)
+économiques (RSV 930.01.1)
 
 Art. 92
 
 lien vers article
 
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 97
 
@@ -1574,14 +2083,8 @@ lien vers article
 
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
-Art. 98
-
-lien vers article
-
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
-
 Art. 99
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
