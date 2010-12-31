@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/18745/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -46,8 +46,8 @@ Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 122.0.12
 
 b) die Allgemeinbildung auf der Sekundarstufe 2;
-c) den beruflichen Unterricht auf der Sekundarstufe 2 und der Tertiärstufe
-für die Berufe auf dem Gebiet der Gesundheit und der sozialen Arbeit;
+c) den beruflichen Unterricht auf der Tertiärstufe für die Berufe auf dem
+Gebiet der Gesundheit und der sozialen Arbeit;
 d) die Berufsausbildung der Lehrpersonen;
 e) die Angelegenheiten der Universität;
 f) die Schul- und Berufsberatung;
@@ -73,11 +73,11 @@ zur Schifffahrt;
 h) die Fahrzeugsteuer;
 i) die Feuerpolizei und die Brandbekämpfung;
 j) die Gebäudeversicherung;
-k) die Beziehungen zu den Gerichtsbehörden und der Staatsanwaltschaft;
+k) die Beziehungen zu den Gerichtsbehörden;
+kbis)die Mediation in Zivil- und Strafsachen;
 l) den Vollzug und die Vollstreckung der strafrechtlichen Sanktionen;
 lbis) die Bewährungshilfe;
 m) die Advokatur und das Notariat;
-
 2
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
@@ -85,9 +85,9 @@ Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 122.0.12
 
 n) die Aufsicht über die Einrichtungen der beruflichen Vorsorge und die
-Stiftungen;
-o) die allgemeine Gesetzgebung;
-p) den Schutz der Personendaten,
+Stiftungen,
+o) …
+p) …
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 4
 Direktion der Institutionen und der Land- und Forstwirtschaft
@@ -135,8 +135,10 @@ die Arbeitsbeziehungen;
 den Arbeitnehmerschutz;
 das Handelsregister;
 die Berufsbildung;
-den beruflichen Unterricht und die Weiterbildung in den gewerblichen,
-industriellen, kaufmännischen und technischen Berufen;
+den beruflichen Unterricht in den gewerblichen, industriellen,
+kaufmännischen und technischen Berufen und in den Berufen der
+Gesundheit, der sozialen Arbeit und der bildenden Kunst sowie die
+berufsorientierte Weiterbildung;
 h) die höhere Berufsbildung und die Nachdiplomstudien in Technik und
 Wirtschaft;
 i) den öffentlichen Verkehr;
@@ -162,14 +164,13 @@ g) die Schwangerschaftsberatung und die Sexualinformation;
 h) die nicht veterinärmedizinische Heilmittelkontrolle;
 i) die Sozialhilfe;
 j) die Sozialversicherungen;
-k) das Wohl betagter Personen;
-
 4
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+k) das Wohl betagter Personen;
 l) die Integration behinderter Personen;
 m) die Unterhaltsbeiträge;
 n) den Jugendschutz und die Einrichtungen zur Betreuung von Kindern
@@ -241,21 +242,23 @@ Der Zuständigkeitsbereich der Staatskanzlei umfasst:
 a) das Sekretariat des Staatsrates;
 b) die Beziehungen zwischen dem Staatsrat und dem Grossen Rat, in
 Zusammenarbeit mit dem Sekretariat des Grossen Rates;
-c) die Information;
+c) die Information und den Zugang zu den Dokumenten;
+cbis)den Datenschutz;
 d) die amtlichen Veröffentlichungen;
 e) den Sprachendienst;
 f) die Koordination der Aussenbeziehungen;
-g) die Materialbeschaffung und die Drucksachen;
 6
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+g) die Materialbeschaffung und die Drucksachen;
 h) die Wahlen und Abstimmungen;
 i) die Beglaubigungen;
 j) das Protokoll und die Organisation von offiziellen Veranstaltungen;
-k) den Weibeldienst und den internen Postdienst,
+k) den Weibeldienst und den internen Postdienst;
+l) die allgemeine Gesetzgebung,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 3. Schlussbestimmungen
 Art. 10

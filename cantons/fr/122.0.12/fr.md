@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/18745/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -46,8 +46,7 @@ Attributions des Directions et de la Chancellerie – O
 122.0.12
 
 b) l’enseignement du degré secondaire 2 de formation générale ;
-c) l’enseignement professionnel des degrés secondaire 2 et tertiaire dans
-le domaine santé-social ;
+c) l’enseignement professionnel du degré tertiaire dans le domaine santésocial ;
 d) la formation professionnelle du personnel enseignant ;
 e) les affaires universitaires ;
 f) l’orientation scolaire et professionnelle ;
@@ -73,11 +72,11 @@ navigation ;
 h) l’impôt sur les véhicules ;
 i) la police du feu et la défense contre l’incendie ;
 j) l’assurance des bâtiments ;
-k) les relations avec le Pouvoir judiciaire et le Ministère public ;
+k) les relations avec le Pouvoir judiciaire ;
+kbis)la médiation en matière civile et pénale ;
 l) l’application et l’exécution des sanctions pénales ;
 lbis) la probation ;
 m) le barreau et le notariat ;
-
 2
 
 Attributions des Directions et de la Chancellerie – O
@@ -85,9 +84,9 @@ Attributions des Directions et de la Chancellerie – O
 122.0.12
 
 n) la surveillance des institutions de prévoyance professionnelle et des
-fondations ;
-o) la législation générale ;
-p) la protection des données personnelles,
+fondations,
+o) …
+p) …
 et les autres tâches placées dans sa compétence.
 Art. 4
 Direction des institutions, de l’agriculture et des forêts
@@ -124,20 +123,14 @@ Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
-b)
-c)
-d)
-e)
-f)
-g)
-
 la politique de l’emploi et la lutte contre le chômage ;
 les relations du travail ;
 la protection des travailleurs ;
 le registre du commerce ;
 la formation professionnelle ;
-l’enseignement professionnel de base et le perfectionnement
-professionnel dans l’artisanat, l’industrie, le commerce et la technique ;
+l’enseignement professionnel initial dans les domaines de l’artisanat,
+de l’industrie, du commerce, de la technique, de la santé, du social et
+des arts visuels, ainsi que le perfectionnement professionnel ;
 h) la formation supérieure et postgrade en technique et gestion ;
 i) la politique des transports publics ;
 j) l’énergie ;
@@ -148,6 +141,14 @@ n) le tourisme ;
 o) les relations politiques et économiques avec les entreprises de transport
 du courrier et de télécommunications,
 et les autres tâches placées dans sa compétence.
+
+b)
+c)
+d)
+e)
+f)
+g)
+
 Art. 6
 Direction de la santé et des affaires sociales
 La Direction de la santé et des affaires sociales a dans ses attributions :
@@ -163,13 +164,13 @@ i) l’aide sociale ;
 j) les assurances sociales ;
 k) le bien-être des personnes âgées ;
 l) l’intégration sociale des personnes handicapées ;
-m) les pensions alimentaires ;
 4
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+m) les pensions alimentaires ;
 n) la protection de la jeunesse et les structures d’accueil de la petite
 enfance ;
 o) l’aide aux victimes d’infractions ;
@@ -207,8 +208,6 @@ Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
-Art. 8
-
 Direction de l’aménagement, de l’environnement et des
 constructions
 La Direction de l’aménagement, de l’environnement et des constructions a
@@ -216,6 +215,7 @@ dans ses attributions :
 a) l’aménagement du territoire ;
 abis) le développement durable ;
 ater) la mise en œuvre de la politique fédérale des agglomérations ;
+b) la protection de l’environnement ;
 c) la protection des eaux ;
 d) la protection de la nature et du paysage ;
 e) la coordination en matière de protection contre les dangers naturels ;
@@ -230,27 +230,31 @@ l) les marchés publics ;
 m) la police des constructions ;
 n) les relations d’actionnariat avec les compagnies de transports publics,
 et les autres tâches placées dans sa compétence.
+Art. 8
+
 Art. 9
 Chancellerie d’Etat
 La Chancellerie d’Etat a dans ses attributions :
 a) le secrétariat du Conseil d’Etat ;
 b) les relations entre le Conseil d’Etat et le Grand Conseil, en
 collaboration avec le Secrétariat du Grand Conseil ;
-c) l’information ;
+c) l’information et le droit d’accès aux documents ;
+cbis)la protection des données ;
 d) les publications officielles ;
 e) le service des langues ;
 f) la coordination des relations extérieures ;
-g) les achats de matériel et les imprimés ;
-h) les élections et votations ;
 6
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+g) les achats de matériel et les imprimés ;
+h) les élections et votations ;
 i) les légalisations ;
 j) le protocole et l’organisation des manifestations officielles ;
-k) le service des huissiers et le courrier interne,
+k) le service des huissiers et le courrier interne ;
+l) la législation générale,
 et les autres tâches placées dans sa compétence.
 3. Dispositions finales
 Art. 10
