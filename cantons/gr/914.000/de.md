@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "914.000"
 title: "Veterinärgesetz"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/40408/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7814"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ den Tierschutz, die Berufe der Tiergesundheitspflege, den Viehhandel sowie den B
 2) BR 110.100
 3) Seite 81
 
-1.01.2009
+1.01.2011
 
 1
 
@@ -108,7 +108,7 @@ f) Mitwirkung bei der Erforschung von Tierkrankheiten, soweit dies im
 Interesse des Kantons liegt;
 1
 
-1.01.2009
+1.01.2011
 
 Veterinärgesetz (VetG)
 
@@ -161,7 +161,7 @@ Die Schätzungsexpertinnen und Schätzungsexperten legen in der Regel Schätzung
 zungsexperten
 kämpfung geleistet werden, fest.
 
-1.01.2009
+1.01.2011
 
 3
 
@@ -218,7 +218,7 @@ und den Nachweis zu erbringen, dass sie ihre Tätigkeit bisher rechtmässig
 ausgeübt hat. Sie hat dem Amt jederzeit über ihre Tätigkeiten Auskunft zu
 er33teilen. Im Übrigen ist sie den Bewilligungsinhabern gleichgestellt.
 
-1.01.2009
+1.01.2011
 
 Veterinärgesetz (VetG)
 
@@ -267,7 +267,7 @@ Eine Bewilligung zur Ausübung eines weiteren Berufes der Tiergesund- Bewilligun
 heitspflege wird nur erteilt, wenn sich die Gesuchstellerin oder der Gesuchsteller mittels Ablegen einer Prüfung darüber ausweist, dass sie oder
 er über die nötige Erfahrung beim Diagnostizieren von Tierseuchen sowie
 über ausreichende Kenntnisse der Tierseuchen-, Heilmittel- und Tierschutzgesetzgebung verfügt.
-1.01.2009
+1.01.2011
 
 5
 
@@ -326,7 +326,7 @@ Art. 22
 1
 Besamungstechnikerinnen und Besamungstechniker sowie Inhaberinnen
 und Inhaber einer Berufsausübungsbewilligung für weitere Berufe der
-1.01.2009
+1.01.2011
 
 Veterinärgesetz (VetG)
 
@@ -378,7 +378,7 @@ Die Regierung kann ein Reglement über den Betrieb der regionalen
 Sammelstellen erlassen.
 1
 
-1.01.2009
+1.01.2011
 
 7
 
@@ -436,7 +436,7 @@ Die verbleibenden Kosten gehen zu Lasten der Gemeinden und der Betreiber der Sch
 aufgrund der Einwohner- und Schlachtzahlen sowie allenfalls der Gewichtsmengen vor. Für Standortgemeinden kantonaler Sammelstellen
 kann die Regierung den Kostenanteil angemessen reduzieren.
 
-1.01.2009
+1.01.2011
 
 Veterinärgesetz (VetG)
 
@@ -489,7 +489,7 @@ bis Fr. 10.00
 bis Fr. 5.00
 3. je Tier der Schaf- und Ziegengattung
 bis Fr. 5.00
-1.01.2009
+1.01.2011
 
 9
 
@@ -552,7 +552,7 @@ Fleisch- und Milchverwertung verfügen.
 Art. 40
 Aufträge für amtliche Untersuchungen sind den Laboratorien des Amtes
 zuzuleiten. Es entscheidet, welche Aufträge an bestimmte auswärtige Laboratorien zur Erledigung weitergeleitet werden.
-1.01.2009
+1.01.2011
 
 Veterinärgesetz (VetG)
 
@@ -600,7 +600,7 @@ schen Gesetzgebung und ergänzender kantonaler Bestimmungen geleistet. für
 1. Im Allge2
 Die Regierung ist befugt, soweit es im öffentlichen Interesse liegt, für meinen
 weitere Tierkrankheiten die Entschädigungsgrundsätze ganz oder teilweise anwendbar zu erklären.
-1.01.2009
+1.01.2011
 
 11
 
@@ -651,7 +651,7 @@ Art. 49
 Aus dem Tierseuchenfonds können Beiträge geleistet werden:
 a) an die Instruktion und Durchführung der Fleischhygiene;
 b) an Tiergesundheitsdienste;
-c) bis zu 50 Prozent an die Erstellungskosten von regionalen Sammelstellen zur Entsorgung tierischer Nebenprodukte oder anderer Anla1.01.2009
+c) bis zu 50 Prozent an die Erstellungskosten von regionalen Sammelstellen zur Entsorgung tierischer Nebenprodukte oder anderer Anla1.01.2011
 
 Veterinärgesetz (VetG)
 
@@ -699,7 +699,7 @@ Das Entlöhnen der Wasenmeister ist Sache der Gemeinden.
 
 1) BR 914.100
 
-1.01.2009
+1.01.2011
 
 13
 
@@ -752,7 +752,7 @@ Gegenständen
 VIEHMÄRKTE UND AUSSTELLUNGEN
 
 Art. 53
-Bei akuter Seuchengefahr oder der Gefahr der Verschleppung ansteckender Krankheiten ist das Amt befugt, die Nichtabhaltung oder die vorüber1.01.2009
+Bei akuter Seuchengefahr oder der Gefahr der Verschleppung ansteckender Krankheiten ist das Amt befugt, die Nichtabhaltung oder die vorüber1.01.2011
 
 Veterinärgesetz (VetG)
 
@@ -803,7 +803,7 @@ melden.
 Die Tierärztinnen und Tierärzte, die Besamungstechnikerinnen und Besamungstechniker, die Inhaberinnen und Inhaber einer Berufsausübungsbewilligung für weitere Berufe der Tiergesundheitspflege, die Fleischkontrolleurinnen und Fleischkontrolleure, die Kantonspolizei, die Jagdaufsichtsorgane sowie die weiteren Organe der Tierseuchenpolizei melden
 dem Amt Widerhandlungen gegen die Tierschutzgesetzgebung.
 
-1.01.2009
+1.01.2011
 
 15
 
@@ -873,7 +873,7 @@ Das Amt ist berechtigt, einen Hund bei Anzeichen von Verhaltensauffälligkeiten 
 Die Kosten der Wesensprüfung und allfälliger weiterer Untersuchungen
 gehen zu Lasten der Hundehalterin oder des Hundehalters, sofern die Wesensprüfung ergibt, dass das Tier für die Allgemeinheit gefährlich ist.
 
-1.01.2009
+1.01.2011
 
 Veterinärgesetz (VetG)
 
@@ -921,7 +921,7 @@ In allen Fällen, in denen Kantonsbeiträge Voraussetzungen von Bundes- Bundes- 
 beiträgen sind, gilt die Regel, dass der Kanton die ihm durch die Bundes- Kantonsbeiträge
 gesetzgebung zugemuteten Beiträge gewährt.
 
-1.01.2009
+1.01.2011
 
 17
 
@@ -978,7 +978,7 @@ der Tierarzneimittel, der Lebensmittel und des Tierschutzes auszutauschen.
 Die Daten können mittels eines Abrufverfahrens beidseitig zugänglich
 gemacht werden.
 
-1.01.2009
+1.01.2011
 
 Veterinärgesetz (VetG)
 
@@ -1008,42 +1008,60 @@ pflicht
 2
 Einrichtungen, Geräte und Stoffe, die einer verbotenen Berufsausübung
 dienen, werden entschädigungslos eingezogen.
+Art. 76a 1)
+1
+2. Gefährdung
+Mit Busse wird bestraft, wer:
+durch Tiere
+a) ein wildes oder bösartiges Tier nicht gehörig verwahrt;
+b) durch Reizen, Scheumachen oder unbefugtes Befreien von Tieren eine Gefahr für Menschen oder Sachen herbeiführt;
+c) ein Tier auf Menschen oder andere Tiere hetzt;
+d) ein Tier, das unter seiner Aufsicht steht, von Angriffen auf Menschen
+oder andere Tiere nicht abhält.
+2
+Liegt eine Widerhandlung gegen Absatz 1 vor, kann das Amt die Tötung
+des Tieres anordnen.
 Art. 77
-Wer vorsätzlich oder fahrlässig dieses Gesetz oder darauf beruhende Er- 2. Weitere Widerlasse des Kantons oder der Gemeinde verletzt, wird mit Busse bis 20 000 handlungen
+Wer vorsätzlich oder fahrlässig dieses Gesetz oder darauf beruhende Er- 3. Weitere Widerlasse des Kantons oder der Gemeinde verletzt, wird mit Busse bis 20 000 handlungen 2)
 Franken bestraft.
 Art. 78
 Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer juris- Juristische
 und
 tischen Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personen
 Gesellschaften
-Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung
-geschäftlicher oder dienstlicher Verrichtungen für einen andern begangen,
-so sind die entsprechenden Bestimmungen des Bundesverwaltungsstrafrechts anwendbar.
-Art. 79
-Widerhandlungen gegen dieses Gesetz oder darauf beruhende Erlasse ver- Verjährung
-jähren innerhalb von zwei Jahren seit Beendigung der strafbaren Handlung. Die absolute Verjährung tritt nach fünf Jahren ein. Die Strafe einer
-Widerhandlung verjährt in fünf Jahren.
-Art. 80
-Übertretungen dieses Gesetzes, seiner Ausführungsbestimmungen 1) sowie Zuständigkeit und
-der zugehörigen übergeordneten eidgenössischen Gesetzgebung werden Verfahren
-1) BR 914.100
+1) Einfügung gemäss Anhang Ziffer 29 EGzStPO, KA 2010, 2414; am 1. Januar
 
-1.01.2009
+2011 in Kraft getreten
+2) Fassung gemäss Anhang Ziffer 29 EGzStPO, KA 2010, 2414; am 1. Januar
+
+2011 in Kraft getreten
+1.01.2011
 
 19
 
 914.000
 
 Veterinärgesetz (VetG)
-durch die zuständige kantonale Verwaltungsbehörde nach den Bestimmungen des Gesetzes über die Strafrechtspflege 1) betreffend das Strafverfahren vor Verwaltungsbehörden beurteilt.
+Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung
+geschäftlicher oder dienstlicher Verrichtungen für einen andern begangen,
+so sind die entsprechenden Bestimmungen des Bundesverwaltungsstrafrechts anwendbar.
+
+Verjährung
+
+Art. 79
+Widerhandlungen gegen dieses Gesetz oder darauf beruhende Erlasse verjähren innerhalb von zwei Jahren seit Beendigung der strafbaren Handlung. Die absolute Verjährung tritt nach fünf Jahren ein. Die Strafe einer
+Widerhandlung verjährt in fünf Jahren.
+
+Art. 80 1)
+Zuständigkeit und Übertretungen dieses Gesetzes, seiner Ausführungsbestimmungen sowie
+Verfahren
+der zugehörigen übergeordneten eidgenössischen Gesetzgebung werden
+durch die zuständige kantonale Verwaltungsbehörde nach den Bestimmungen über das Strafverfahren vor Verwaltungsbehörden beurteilt.
 
 XIII. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 Übergangsbestimmungen
-
-Referendum,
-Inkrafttreten
 
 Art. 81
 Mit dem Inkrafttreten dieses Gesetzes wird das Veterinärgesetz vom 25.
@@ -1061,17 +1079,31 @@ seit Inkrafttreten dieses Gesetzes beim Amt zu melden und an die Berufsund Verha
 Gibt eine Person ihre Tätigkeit, die sie vor Inkrafttreten dieses Gesetzes
 rechtmässig ohne Bewilligung ausgeübt hat, auf, hat sie bei Wiederaufnahme ihrer Tätigkeit eine Bewilligung nach Artikel 13 ff. dieses Gesetzes
 einzuholen.
-Art. 83
-1
-Dieses Gesetz untersteht dem fakultativen Referendum 3).
-2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 4) dieses Gesetzes.
 
-1) BR 350.100
+1) Fassung gemäss Anhang Ziffer 29 EGzStPO, KA 2010, 2414; am 1. Januar
+
+2011 in Kraft getreten
 2) AGS 1994, 3126
-3) Die Referendumsfrist ist am 12. Dezember 2007 ungenutzt abgelaufen.
-4) Mit RB vom 11. November 2008 auf den 1. Dezember 2008 in Kraft gesetzt.
 
 20
 
-1.01.2009
+1.01.2011
+
+Veterinärgesetz (VetG)
+
+914.000
+
+Art. 83
+Referendum,
+Dieses Gesetz untersteht dem fakultativen Referendum 1).
+Inkrafttreten
+2
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 2) dieses Gesetzes.
+1
+
+1) Die Referendumsfrist ist am 12. Dezember 2007 ungenutzt abgelaufen.
+2) Mit RB vom 11. November 2008 auf den 1. Dezember 2008 in Kraft gesetzt.
+
+1.01.2011
+
+21
