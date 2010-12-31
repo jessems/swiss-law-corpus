@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.415"
 title: "Verordnung über die regionale Kulturkonferenz Langenthal"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/117535/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/117547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21378"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ Verordnung
 über die regionale Kulturkonferenz Langenthal
 (VRKK Langenthal)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 13c und Artikel 17 des Kulturförderungsgesetzes vom 11. Februar 1975 (KFG) [BSG
-423.11],
+gestützt auf Artikel 13c und Artikel 17 des Kulturförderungsgesetzes vom 11. Februar 1975 (KFG)
+[Aufgehoben durch Kantonales Kulturförderungsgesetz vom 12. 6. 2012, BSG 423.11] ,
 auf Antrag der Erziehungsdirektion,
 beschliesst:
 I. Allgemeines
@@ -39,7 +39,8 @@ den in dieser Verordnung bezeichneten Kulturinstituten.
 Art. 2
 Zentrumsgemeinde
 Die Einwohnergemeinde Langenthal gilt als Zentrumsgemeinde im Sinne von Artikel 13c Absatz 1
-Buchstabe a des Kulturförderungsgesetzes [BSG 423.11].
+Buchstabe a des Kulturförderungsgesetzes [Aufgehoben durch Kantonales Kulturförderungsgesetz vom 12. 6.
+2012, BSG 423.11].
 Art. 3
 Organisation und Mitgliedschaft
 1 Die RKK Langenthal beschliesst selbstständig über die ihr zur Erfüllung ihrer Aufgaben zweckmässig
@@ -54,7 +55,8 @@ Aufgaben
 1 Die RKK Langenthal nimmt für die Region Langenthal die Aufgaben wahr, die ihr durch das
 
 Kulturförderungsgesetz zugewiesen sind, insbesondere die Ausarbeitung der Subventionsverträge
-gemäss Artikel 13d des Kulturförderungsgesetzes [BSG 423.11].
+gemäss Artikel 13d des Kulturförderungsgesetzes [Aufgehoben durch Kantonales Kulturförderungsgesetz vom
+12. 6. 2012, BSG 423.11].
 2 Sie kann weitere Aufgaben im Interesse der Kulturförderung und -pflege in der Region Langenthal
 
 übernehmen.
@@ -62,7 +64,9 @@ II. Kulturinstitute und ihre Finanzierungsträger
 Art. 5
 Bedeutende Kulturinstitute
 In der Region Langenthal werden nach den Bestimmungen der Artikel 13b bis 13f des
-Kulturförderungsgesetzes [BSG 423.11] finanziert
+Kulturförderungsgesetzes [Aufgehoben durch Kantonales Kulturförderungsgesetz vom 12. 6. 2012, BSG 423.11]
+finanziert
+
 a
 
 das Stadttheater Langenthal (Regiebetrieb der Stadt Langenthal),
@@ -92,11 +96,11 @@ Einwohnergemeinde Langenthal und die beitragspflichtigen umliegenden Gemeinden.
 
 Subventionsverträgen zu regeln.
 III. Beitragspflichtige umliegende Gemeinden
-Art. 7 [Fassung vom 11. 11. 2009]
+Art. 7 [Fassung vom 1. 12. 2010]
 Gemeinden
 Beitragspflichtige umliegende Gemeinden sind Aarwangen, Bannwil, Bleienbach, Busswil bei Melchnau,
-Kleindietwil, Leimiswil, Lotzwil, Madiswil, Melchnau, Obersteckholz, Reisiswil, Roggwil (BE), Rohrbach,
-Rütschelen, Schwarzhäusern, Thunstetten, Ursenbach und Wynau.
+Lotzwil, Madiswil, Melchnau, Obersteckholz, Reisiswil, Roggwil BE, Rohrbach, Rütschelen,
+Schwarzhäusern, Thunstetten, Ursenbach und Wynau.
 Art. 8
 Festlegung der Beiträge
 Die Beiträge der einzelnen Gemeinden sind in geeigneter Weise abzustufen und in den
@@ -118,3 +122,5 @@ BAG 00–11, in Kraft am 1. 3. 2000
 Kraft am 1. 1. 2007
 11.11.2009 V
 über die Regionalkonferenzen, BAG 09–142 (II.), in Kraft am 1. 1. 2010
+1.12.2010 V
+über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011

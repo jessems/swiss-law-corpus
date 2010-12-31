@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.415"
 title: "Verordnung über die regionale Kulturkonferenz Langenthal"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/117535/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/117547/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21378"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ sur la conférence culturelle régionale de Langenthal (OCCRég
 Langenthal)
 Le Conseil-exécutif du canton de Berne,
 vu l'article 13c et l'article 17 de la loi du 11 février 1975 sur l'encouragement des activités culturelles
-(LEAC) [RSB 423.11],
+(LEAC) [Abrogée par L du 12. 6. 2012 sur l'encouragement des activités culturelles (LEAC); RSB 423.11] ,
 arrête:
 I. Généralités
 Article premier
@@ -38,7 +38,8 @@ des institutions culturelles désignées dans la présente ordonnance.
 Art. 2
 Commune centrale
 La commune municipale de Langenthal constitue une commune centrale au sens de l'article 13c, 1er
-alinéa, lettre a de la loi sur l'encouragement des activités culturelles [RSB 423.11].
+alinéa, lettre a de la loi sur l'encouragement des activités culturelles [Abrogée par L du 12. 6. 2012 sur
+l'encouragement des activités culturelles (LEAC); RSB 423.11].
 Art. 3
 Organisation et adhésion
 1 La CCRég Langenthal décide en toute autonomie de l'organisation lui paraissant appropriée pour
@@ -52,8 +53,9 @@ Art. 4
 Tâches
 1 La CCRég Langenthal assume pour la région de Langenthal les tâches que lui attribue la loi sur
 
-l'encouragement des activités culturelles [RSB 423.11], notamment l'élaboration des contrats de
-subventionnement prévus à l'article 13d de ladite loi.
+l'encouragement des activités culturelles [Abrogée par L du 12. 6. 2012 sur l'encouragement des activités
+culturelles (LEAC); RSB 423.11], notamment l'élaboration des contrats de subventionnement prévus à
+l'article 13d de ladite loi.
 2 Elle peut se charger d'autres tâches dans le cadre de l'encouragement des activités culturelles ou de sa
 
 propre action culturelle dans la région de Langenthal.
@@ -61,7 +63,9 @@ II. Les institutions culturelles et les responsables de leur financement
 Art. 5
 Institutions culturelles importantes
 Dans la région de Langenthal, les dispositions des articles 13b à 13f de la loi sur l'encouragement des
-activités culturelles [RSB 423.11] régissent le financement des institutions suivantes:
+activités culturelles [Abrogée par L du 12. 6. 2012 sur l'encouragement des activités culturelles (LEAC); RSB
+423.11] régissent le financement des institutions suivantes:
+
 a
 
 le Théâtre de la ville de Langenthal (institution de la Ville de Langenthal),
@@ -91,11 +95,11 @@ la commune municipale de Langenthal et les communes périphériques tenues de ve
 
 contrats de subventionnement.
 III. Communes périphériques tenues de verser des subventions
-Art. 7 [Teneur du 11. 11. 2009]
+Art. 7 [Teneur du 1. 12. 2010]
 Communes
 Les communes périphériques tenues de verser des subventions sont Aarwangen, Bannwil, Bleienbach,
-Busswil bei Melchnau, Kleindietwil, Leimiswil, Lotzwil, Madiswil, Melchnau, Obersteckholz, Reisiswil,
-Roggwil (BE), Rohrbach, Rütschelen, Schwarzhäusern, Thunstetten, Ursenbach et Wynau.
+Busswil bei Melchnau, Lotzwil, Madiswil, Melchnau, Obersteckholz, Reisiswil, Roggwil BE, Rohrbach,
+Rütschelen, Schwarzhäusern, Thunstetten, Ursenbach et Wynau.
 Art. 8
 Fixation des subventions
 Les subventions des différentes communes sont échelonnées et fixées de manière appropriée dans les
@@ -113,7 +117,9 @@ Appendice
 ROB 00–11; en vigueur dès le 1. 3. 2000
 Modifications
 1.11.2006 O
-ROB 06–127 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+ROB 06–127 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2007
 11.11.2009 O
 ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2010
+1.12.2010 O
+ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
