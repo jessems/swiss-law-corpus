@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "810.100"
 title: "Wasserrechtsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/41697/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7936"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Seen, Bäche) sind zum Gemeingebrauch bestimmt.
 
 1) B vom 13. Juni 1994, 193; GRP 1994/95, 334 (1. Lesung), 697 (2. Lesung)
 
-1.01.2010
+1.01.2011
 
 1
 
@@ -109,7 +109,7 @@ September 2009 in Kraft getreten
 
 2
 
-1.01.2010
+1.01.2011
 
 Wasserrechtsgesetz des Kantons Graubünden
 
@@ -155,7 +155,7 @@ GRP 1998/99, 397
 3) Aufgehoben gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 11
 
 Abs. 1
-1.01.2010
+1.01.2011
 
 3
 
@@ -215,7 +215,7 @@ Regierung vom 2. März 2004, 144.
 
 4
 
-1.01.2010
+1.01.2011
 
 Wasserrechtsgesetz des Kantons Graubünden
 
@@ -265,7 +265,7 @@ Kraftwerkunternehmen zu beteiligen.
 2
 Den Gemeinden ist bei der Erteilung, Änderung und Übertragung von
 Konzessionen und dem Kanton bei deren Genehmigung Gelegenheit zu
-1.01.2010
+1.01.2011
 
 5
 
@@ -324,7 +324,7 @@ und des Kantons.
 Veräussert der Konzessionär heimfallbelastete Anlageteile ohne Zustimmung der Konzessionsgemeinden und des Kantons, hat er diesen den
 Schaden zu ersetzen.
 
-1.01.2010
+1.01.2011
 
 Wasserrechtsgesetz des Kantons Graubünden
 
@@ -378,7 +378,7 @@ vereinbarten Zins- und Tilgungsplanes.
 Gemeinden und Kanton können gemeinsam die Erneuerung der Anlagen
 anordnen.
 
-1.01.2010
+1.01.2011
 
 7
 
@@ -431,7 +431,7 @@ Abs. 1
 
 8
 
-1.01.2010
+1.01.2011
 
 Wasserrechtsgesetz des Kantons Graubünden
 
@@ -484,7 +484,7 @@ Abs. 1
 3) Einfügung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 11
 
 Abs. 1
-1.01.2010
+1.01.2011
 
 9
 
@@ -546,7 +546,7 @@ Konzessionsdauer.
 
 10
 
-1.01.2010
+1.01.2011
 
 Wasserrechtsgesetz des Kantons Graubünden
 
@@ -598,7 +598,7 @@ zicht, so fallen die auf öffentlichem oder privatem Boden errichteten Anlagen z
 Wassers, die Turbinen und Pumpen mit den Gebäuden, in denen sie sich
 befinden, die Zugehör, die zum Betrieb des Werkes dienenden Grundstü-
 
-1.01.2010
+1.01.2011
 
 11
 
@@ -652,7 +652,7 @@ verpflichtet, alle Unterlagen und Informationen, wie jährliche Abschreibungs-, 
 Dem zuständigen Departement und den Gemeinden stehen die Steuerakten der Konzessionäre zur Einsichtnahme offen.
 1
 
-1.01.2010
+1.01.2011
 
 Wasserrechtsgesetz des Kantons Graubünden
 
@@ -703,7 +703,7 @@ innert zwei Jahren zu entscheiden, ob sie bereit sind, auf ein Erneuerungsgesuch
 die Dauer der bestehenden Konzession um die Dauer der Überschreitung
 der Frist.
 
-1.01.2010
+1.01.2011
 
 13
 
@@ -741,11 +741,12 @@ Die Grundeigentümer sind verpflichtet, die Ausführung dieser Vorarbeiten zu du
 entschädigen. Nötigenfalls wird dies im Verfahren gemäss kantonalem
 Enteignungsgesetz 1) festgelegt.
 Art. 50
-1
 Gesuche um Erteilung, Änderung oder Übertragung einer Wasserrechtskonzession sind den betroffenen Gemeinden einzureichen. Der Gesuchsteller hat gleichzeitig die Regierung über die Einreichung des Gesuches
 zu orientieren.
 2
 Die Gemeinden und der Kanton streben eine enge Zusammenarbeit an.
+1
+
 Art. 51
 1
 Das Konzessionsverfahren richtet sich nach den Vorschriften der betroffenen Gemeinden.
@@ -772,7 +773,7 @@ von den betroffenen Gemeinden in ortsüblicher Weise zu publizieren.
 
 14
 
-1.01.2010
+1.01.2011
 
 810.100
 
@@ -821,15 +822,15 @@ Die Auflage ist im Kantonsamtsblatt unter Hinweis auf die allfällig erteilten w
 (VRG),
 
 AGS 2006, KA 3325, am 1. Januar 2007 in Kraft getreten.
-1.01.2010
+1.01.2011
 
 15
 
 810.100
 
 Wasserrechtsgesetz des Kantons Graubünden
-1)Der Konzessionsgenehmigungsentscheid kann innert 30 Tagen mit Beschwerde an das Verwaltungsgericht weitergezogen werden. Das Beschwerderecht steht auch den Gemeinden zu.
-3
+3 1)
+Der Konzessionsgenehmigungsentscheid kann innert 30 Tagen mit Beschwerde an das Verwaltungsgericht weitergezogen werden. Das Beschwerderecht steht auch den Gemeinden zu.
 
 4. Projektgenehmigungsverfahren
 a) Gesuch,
@@ -872,9 +873,7 @@ Versorgung mit elektrischer Energie
 
 Art.
 
-61 bis Art.
-
-71 3)
+61 – 71 3)
 
 1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 
@@ -886,7 +885,7 @@ September 2009 in Kraft getreten
 
 16
 
-1.01.2010
+1.01.2011
 
 Wasserrechtsgesetz des Kantons Graubünden
 
@@ -896,26 +895,23 @@ Strafbestimmungen 1)
 
 Art.
 
-72 2)
-
-Art.
-
-73 3)
-
-Art.
-
-74 4)
+72 – 74 2)
 
 810.100
 
 Art. 75
-1
-Widerhandlungen gegen das vorliegende Gesetz, seine Vollzugsbestim- 5)1. Strafmungen und die sich darauf stützenden Verfügungen und Entscheide wer- bestimmungen
+1 4)
+Widerhandlungen gegen das vorliegende Gesetz, seine Vollzugsbe- 3)1. Strafstim-mungen und die sich darauf stützenden Verfügungen und Entscheide bestimmungen
 a) Busse
-den von der Regierung mit Busse bis zu 100 000 Franken bestraft.
+wer-den von dem für die Wasserkraftnutzung zuständigen Departement
+mit Busse bis zu 100 000 Franken bestraft.
 2
 Fahrlässige Widerhandlungen, Versuch und Gehilfenschaft sind strafbar.
-3
+3 5)
+In leichten Fällen kann von einer Strafe abgesehen werden.
+4 6)
+Das Verfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.
+5 7)
 Vorbehalten bleiben das Recht der Regierung, die Konzession als verwirkt zu erklären, sowie das Recht zur Ersatzvornahme.
 Art. 76
 1
@@ -925,7 +921,7 @@ begangen, wird die juristische Person gebüsst.
 2
 Die Bestrafung der handelnden Organe oder Vertreter bleibt vorbehalten.
 Art. 77
-Die Regierung kann Anlagen, die in Missachtung des Gesetzes, seiner 6)2. ErsatzVollzugsbestimmungen und von sich darauf stützenden Verfügungen und vornahme
+Die Regierung kann Anlagen, die in Missachtung des Gesetzes, seiner 8)2. ErsatzVollzugsbestimmungen und von sich darauf stützenden Verfügungen und vornahme
 Entscheiden erstellt worden sind, auf Kosten des Verursachers beseitigen
 sowie den ursprünglichen Zustand wiederherstellen lassen.
 
@@ -935,15 +931,18 @@ sowie den ursprünglichen Zustand wiederherstellen lassen.
 AGS 2006, KA 3325, am 1. Januar 2007 in Kraft getreten.
 2) Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 (VRG), AGS 2006, KA 3325, am 1. Januar 2007 in Kraft getreten.
-3) Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-(VRG), AGS 2006, KA 3325, am 1. Januar 2007 in Kraft getreten.
-4) Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-(VRG), AGS 2006, KA 3325, am 1. Januar 2007 in Kraft getreten.
-5) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+3) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
 AGS 2006, KA 3325, am 1. Januar 2007 in Kraft getreten.
-6) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+4) Fassung gemäss Anhang Ziffer 22 EGzStPO, KA 2010, 2412; am 1. Januar
+2011 in Kraft getreten
+5) Einfügung gemäss Anhang Ziffer 22 EGzStPO, KA 2010, 2412; am 1. Januar
+2011 in Kraft getreten
+6) Einfügung gemäss Anhang Ziffer 22 EGzStPO, KA 2010, 2412; am 1. Januar
+2011 in Kraft getreten
+7) Neue Absatznummerierung als Folge der Einfügung der Absätze 3 und 4
+8) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
 AGS 2006, KA 3325, am 1. Januar 2007 in Kraft getreten.
-1.01.2010
+1.01.2011
 
 17
 
@@ -991,20 +990,22 @@ Art. 82
 Dieses Gesetz findet auf bestehende Konzessionen Anwendung, soweit
 dadurch nicht wohlerworbene Rechte verletzt werden.
 Art. 83
-1
 Für Konzessionen, die bereits vor der Teilrevision vom 9. Mai 1954
 verliehen wurden, bleiben die Heimfallbestimmungen jener Konzessionen
 anwendbar. Sehen solche Konzessionen ein Heimfallrecht vor, so nimmt
 der Kanton am Heimfall teil, jedoch nur im Verhältnis der halben, noch
 nicht abgelaufenen, zur gesamten Verleihungsdauer. Artikel 43 Absatz 2
 ist auf solche Konzessionen anwendbar.
+
+1
+
 1) BR 810.110
 2) aRB 1018 und Änderung in der AGS gemäss Sachwortregister BR
 3) BR 175.050
 
 18
 
-1.01.2010
+1.01.2011
 
 Wasserrechtsgesetz des Kantons Graubünden
 
@@ -1026,6 +1027,6 @@ Kraft 1) gesetzt.
 
 1) Mit RB vom 20. Juni 1995 auf den 1. Juli 1995 in Kraft gesetzt
 
-1.01.2010
+1.01.2011
 
 19
