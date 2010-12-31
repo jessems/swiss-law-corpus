@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/468/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über den Vollzug von Strafen und Massnahmen
 
 (Strafvollzugsverordnung, SMV)
 
-Vom 09.07.2003 (Stand 01.01.2009)
+Vom 09.07.2003 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 91 Abs. 3 und 380 Abs. 3 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 1937[^1], Art. 39 Abs. 1 des Bundesgesetzes über das Jugendstrafrecht (Jugendstrafgesetz, JStG) vom 20. Juni 2003[^2], Art. 19 der Verordnung zum Strafgesetzbuch und zum Militärstrafgesetz (V-StGB-MStG) vom 19. September 2006[^3], Art. 13 Abs. 2 der Verordnung über das Strafregister (VOSTRA-Verordnung) vom 29. September 2006[^4], § 9 des Organisationsgesetzes (Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung) vom 26. März 1985[^5], §§ 77, 241 Abs. 2 und 3, 241b Abs. 2, 242 Abs. 3, 247 und 248b des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^6], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^7] sowie § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^8], \*
+gestützt auf § 9 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1], §§ 14 Abs. 2 und 4, 22 Abs. 3, 32 Abs. 1, 46 Abs. 1, 48 Abs. 2, 49 Abs. 2, 51 Abs. 3 und 55 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^2], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^3], sowie § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^4], \*
 
 beschliesst:
 
@@ -33,13 +33,13 @@ beschliesst:
 
 <sup>3</sup> Die Bestimmungen dieser Verordnung gelten sinngemäss auch für Personen in Untersuchungs- oder Sicherheitshaft, soweit dies mit dem Haftzweck vereinbar ist und das Strafprozessrecht keine abweichenden Vorschriften enthält.
 
-<sup>4</sup> Die Bestimmungen des Bundesrechts über den Straf- und Massnahmenvollzug sowie die Vorschriften des Konkordats über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz (Strafvollzugskonkordat) vom 4. März 1959[^9] bleiben vorbehalten.
+<sup>4</sup> Die Bestimmungen des Bundesrechts über den Straf- und Massnahmenvollzug sowie die Vorschriften des Konkordats der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006[^5] bleiben vorbehalten. \*
 
 # 2. Behörden
 
 ###### § 2 1. Grosser Rat
 
-<sup>1</sup> Der Grosse Rat ist die Begnadigungsbehörde nach den hierfür geltenden besonderen Bestimmungen[^10].
+<sup>1</sup> Der Grosse Rat ist die Begnadigungsbehörde nach den hierfür geltenden besonderen Bestimmungen[^6].
 
 ###### § 3 2. Regierungsrat
 
@@ -59,10 +59,11 @@ beschliesst:
 - b) der Entscheid über Versetzung, Entlassung sowie Widerruf von Verfügungen;
 - c) die Kontrolle über den Vollzug;
 - d) der Einzug von ausgefällten Geldstrafen, Bussen und auferlegten Verfahrenskosten.
+- e) \* die Rechtshilfe im Rahmen des Vollzugs von Strafen und Massnahmen.
 
-###### § 5 \* 4. Bezirksämter
+###### § 5 \* 4. Leitung des Amts für Justizvollzug \*
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres kann die Bezirksämter mit dem Vollzug von Freiheitsstrafen bis zu 30 Tagen beauftragen. Zuständig ist bei Kantonseinwohnern das Bezirksamt des Wohnorts, ansonsten dasjenige des Urteilsorts.
+<sup>1</sup> Die Leitung des Amts für Justizvollzug erteilt die schriftliche Ermächtigung zur Information von Personen, Institutionen und Amtsstellen, die mit der Behandlung, Betreuung oder Kontrolle von Personen im Straf- und Massnahmenvollzug betraut sind. \*
 
 ###### § 6 \* 5. Gerichts-, Amts- und Gemeindekassen
 
@@ -70,17 +71,17 @@ beschliesst:
 
 ###### § 7 \* 6. Jugendanwaltschaft
 
-<sup>1</sup> Die Jugendanwaltschaft ist zuständig für den Straf- und Massnahmenvollzug gegenüber Jugendlichen gemäss den Vorschriften über die Jugendstrafrechtspflege[^11].
+<sup>1</sup> Die Jugendanwaltschaft ist zuständig für den Straf- und Massnahmenvollzug gegenüber Jugendlichen gemäss den Vorschriften über die Jugendstrafrechtspflege[^7].
 
 ###### § 8 \* 7. Organe der Bewährungshilfe
 
 <sup>1</sup> Die Organe der Bewährungshilfe übernehmen die in dieser Verordnung genannten Aufgaben.
 
-###### § 9 8. Staatsanwaltschaft
+###### § 9 8. Oberstaatsanwaltschaft \*
 
-<sup>1</sup> Der Staatsanwaltschaft obliegt die Funktion der kantonalen Koordinationsstelle für die Bearbeitung der Daten im Strafregister.
+<sup>1</sup> Der Oberstaatsanwaltschaft obliegt die Funktion der kantonalen Koordinationsstelle für die Bearbeitung der Daten im Strafregister. \*
 
-<sup>2</sup> Sie überwacht den Vollzug der bei bedingten Strafen erteilten Weisungen (Art. 94 StGB), wenn keine Bewährungshilfe angeordnet wird. \*
+<sup>2</sup> Sie überwacht den Vollzug der bei bedingten Strafen erteilten Weisungen (Art. 94 StGB). \*
 
 ###### § 10 \* …
 
@@ -88,24 +89,24 @@ beschliesst:
 
 ###### § 11 1. Konkordatsanstalten
 
-<sup>1</sup> Der Kanton Aargau gehört dem Konkordat über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz (Strafvollzugskonkordat) vom 4. März 1959 an.
+<sup>1</sup> Der Kanton Aargau gehört dem Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006 an. \*
 
 <sup>2</sup> Die Freiheitsstrafen von mehr als einem Monat und sichernde Massnahmen werden in der Regel in den hierfür vorgesehenen Konkordatsanstalten vollzogen. Aus wichtigen Gründen kann der Vollzug auch in Anstalten anderer Konkordate durchgeführt werden.
 
 <sup>3</sup> Das Departement Volkswirtschaft und Inneres bezeichnet weitere Anstalten, in denen Freiheitsstrafen und Massnahmen vollzogen werden können. \*
 
-###### § 12 2. Kantonale Strafanstalt Lenzburg
+###### § 12 2. Justizvollzugsanstalt Lenzburg \*
 
 <sup>1</sup> Der Kanton Aargau betreibt in Lenzburg eine Konkordatsanstalt für Männer.
 
-<sup>2</sup> In der Strafanstalt Lenzburg werden vollzogen:
+<sup>2</sup> In der Justizvollzugsanstalt Lenzburg werden vollzogen: \*
 
 - a) \* Freiheitsstrafen von mehr als einem Monat und Verwahrungen;
 - b) \* vorzeitiger Sanktionsvollzug und Untersuchungshaft, sofern die zuständige richterliche Behörde die Versetzung bewilligt oder angeordnet hat;
 - c) \* Auslieferungshaft, sofern der Gefangene zustimmt;
 - d) andere freiheitsentziehende Sanktionen während höchstens drei Monaten bis zum Übertritt in die geeignete Vollzugsanstalt.
 
-<sup>3</sup> Die Organisation der Strafanstalt Lenzburg wird durch separate Verordnung geregelt.
+<sup>3</sup> Die Organisation der Justizvollzugsanstalt Lenzburg wird durch separate Verordnung geregelt. \*
 
 ###### § 13 3. Jugendheim Aarburg
 
@@ -129,15 +130,15 @@ beschliesst:
 - c) \* Personen, die ihre Strafe tageweise oder in Halbgefangenschaft verbüssen;
 - d) \* Personen, die von einer Anstalt zur Verfügung gestellt werden, für die Dauer bis zur Einweisung in eine andere Anstalt;
 - e) \* Personen, die vorläufig festgenommen wurden, und Transportanten;
-- f) Personen, die von Gemeinderäten zu einer Freiheitsstrafe verurteilt wurden, sofern der Bezirksamtmann einer Aufnahme zustimmt.
+- f) \* …
 
 <sup>2</sup> Das Departement Volkswirtschaft und Inneres bezeichnet diejenigen Bezirksgefängnisse, in denen Freiheitsstrafen in der Form des tageweisen Vollzugs und der Halbgefangenschaft und solche von über einem Monat Dauer im Normalvollzug verbüsst werden können. \*
 
-<sup>3</sup> Der Bezirksamtmann ist für den geordneten Betrieb des Bezirksgefängnisses verantwortlich, namentlich für die Sicherheit und für den richtigen Vollzug. Er erlässt eine vom Departement Volkswirtschaft und Inneres zu genehmigende Hausordnung. \*
+<sup>3</sup> Das Amt für Justizvollzug ist für den geordneten Betrieb der Bezirksgefängnisse verantwortlich, namentlich für die Sicherheit und für den richtigen Vollzug. Es erlässt eine Hausordnung. \*
 
 ###### § 15 \* 5. Weitere Vollzugsanstalten
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres entscheidet über den Fortbestand, Um- und Ausbau bestehender und die Schaffung neuer Einrichtungen für den Vollzug aller Arten von freiheitsentziehenden Sanktionen. Die Zuständigkeit des Grossen Rats gemäss § 20 der Strafprozessordnung sowie die Kompetenzordnung des Finanzhaushaltsrechts bleiben vorbehalten.
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres entscheidet über den Fortbestand, Um- und Ausbau bestehender und die Schaffung neuer Einrichtungen für den Vollzug aller Arten von freiheitsentziehenden Sanktionen. Die Zuständigkeit des Grossen Rats gemäss § 16 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung sowie die Kompetenzordnung des Finanzhaushaltsrechts bleiben vorbehalten. \*
 
 ###### § 16 \* 6. Psychiatrische Klinik Königsfelden und andere Massnahmenvollzugsanstalten
 
@@ -149,7 +150,7 @@ beschliesst:
 
 ###### § 17 1. Mitteilung der Urteile
 
-<sup>1</sup> Die urteilende strafrichterliche Behörde teilt alle rechtskräftigen Urteile über unbedingte Freiheitsstrafen und Massnahmen der zuständigen Vollzugsbehörde innert 14 Tagen mit. Sie legt der Mitteilung einen Auszug der Strafakten und Protokolle bei, aus dem sich die persönlichen Verhältnisse, der aktuelle Gesundheitszustand sowie die Einkommens- und Vermögensverhältnisse der verurteilten Person ergeben. \*
+<sup>1</sup> Die urteilende Behörde teilt alle rechtskräftigen Urteile über gemeinnützige Arbeit, unbedingte Freiheitsstrafen und Massnahmen der Vollzugsbehörde innert 14 Tagen mit. Sie legt der Mitteilung die für den Vollzug erforderlichen Akten und Protokolle bei, aus dem sich die persönlichen Verhältnisse, der aktuelle Gesundheitszustand sowie die Einkommens- und Vermögensverhältnisse der verurteilten Person ergeben. \*
 
 <sup>2</sup> Die zuständige richterliche Behörde teilt dem Departement Volkswirtschaft und Inneres alle Entscheide über die Bewilligung des vorzeitigen Straf- oder Massnahmenvollzugs mit. \*
 
@@ -157,15 +158,15 @@ beschliesst:
 
 ###### § 18 2. Sicherung des Straf- und Massnahmenvollzugs
 
-<sup>1</sup> Ist zu befürchten, dass sich die einzuweisende Person dem Straf- oder Massnahmenvollzug entziehen will, kann die urteilende richterliche Behörde noch vor Rechtskraft des Strafurteils oder Strafbefehls zur Sicherung des Vollzugs Haft anordnen (§ 67 Abs. 2 StPO).
+<sup>1</sup> … \*
 
-<sup>2</sup> Dasselbe Recht steht den Vollzugsbehörden nach Rechtskraft des Strafurteils oder Strafbefehls zu (§ 237 Abs. 3 StPO).
+<sup>2</sup> … \*
 
-<sup>3</sup> Zur Sicherung des Straf- und Massnahmenvollzugs können die urteilende richterliche Behörde oder die Vollzugsbehörde auch eine Sicherheitsleistung der einzuweisenden Person anordnen. Die §§ 78 ff. der Strafprozessordnung gelten sinngemäss.
+<sup>3</sup> Zur Sicherung des Straf- und Massnahmenvollzugs können die urteilende Behörde oder die Vollzugsbehörde auch eine Sicherheitsleistung der einzuweisenden Person anordnen. Die Art. 237 ff. der Schweizerischen Strafprozessordnung gelten sinngemäss. \*
 
 ###### § 19 3. Vorladung
 
-<sup>1</sup> Befindet sich die einzuweisende Person noch nicht in Haft und besteht keine Fluchtgefahr, kündigt die Vollzugsbehörde bei Freiheitsstrafen und stationären Massnahmen in der Regel den bevorstehenden Vollzug an. Die Vollzugsbehörde kann die einzuweisende Person auffordern, hinsichtlich des Vollzugsantritts innerhalb einer festgesetzten Zeitspanne einen begründeten Antrag zu stellen.
+<sup>1</sup> Befindet sich die einzuweisende Person noch nicht in Haft und besteht keine Fluchtgefahr, kündigt die Vollzugsbehörde bei Freiheitsstrafen, sofern es sich nicht um Ersatzfreiheitsstrafen handelt, und bei stationären Massnahmen in der Regel den bevorstehenden Vollzug an. Die Vollzugsbehörde kann die einzuweisende Person auffordern, hinsichtlich des Vollzugsantritts innerhalb einer festgesetzten Zeitspanne einen begründeten Antrag zu stellen. \*
 
 <sup>2</sup> Die einzuweisende Person wird durch die Vollzugsbehörde aufgefordert, sich zur bestimmten Zeit am vorgegebenen Einrückungsort einzufinden. Leistet sie dem Aufgebot nicht Folge, kann die Vollzugsbehörde sie verhaften und zum Vollzug vorführen lassen.
 
@@ -179,17 +180,17 @@ beschliesst:
 
 <sup>3</sup> Der Vollzug der gemeinnützigen Arbeit kann wegen Arbeitsunfähigkeit längstens für 12 Monate seit Zustellung der Vollzugsankündigung aufgeschoben werden. \*
 
-<sup>4</sup> Der Unterbruch eines bereits angetretenen Vollzugs ist aus wichtigen Gründen möglich (§ 238 StPO).
+<sup>4</sup> Der Unterbruch eines bereits angetretenen Vollzugs ist aus wichtigen Gründen möglich. \*
 
 ###### § 21 5. Begnadigungen
 
 <sup>1</sup> Das Begnadigungsgesuch einer verurteilten Person, die sich wegen des vom Gesuch betroffenen Urteils schon im Vollzug befindet, hat keine aufschiebende Wirkung.
 
-<sup>2</sup> In allen anderen Fällen kann das Departement Volkswirtschaft und Inneres von sich aus oder auf begründetes Gesuch hin die aufschiebende Wirkung erteilen, sofern das Begnadigungsgesuch innert 30 Tagen seit Zustellung der ersten Vorladung zum Vollzugsantritt eingereicht wird oder die Aufschubgründe erst danach eintreten. \*
+<sup>2</sup> In allen anderen Fällen kann die Vollzugsbehörde von sich aus oder auf begründetes Gesuch hin die aufschiebende Wirkung erteilen, wenn das Begnadigungsgesuch innert 30 Tagen seit der Zustellung der ersten Vorladung zum Vollzugantritt eingereicht wird oder die Aufschubsgründe erst danach eintreten. \*
 
-###### § 22 6. Mitteilung an die Vormund-schaftsbehörde
+###### § 22 6. Mitteilung an die Vormundschaftsbehörde
 
-<sup>1</sup> Tritt eine mündige Person eine Freiheitsstrafe von über einem Jahr (nach Abzug der angerechneten Untersuchungshaft) oder eine freiheitsentziehende Massnahme an, macht die Vollzugsbehörde oder die von ihr beauftragte Anstaltsleitung der zuständigen Vormundschaftsbehörde Mitteilung, um die Errichtung einer Vormundschaft gemäss Art. 371 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^12] prüfen zu lassen.
+<sup>1</sup> Tritt eine mündige Person eine Freiheitsstrafe von über einem Jahr (nach Abzug der angerechneten Untersuchungshaft) oder eine freiheitsentziehende Massnahme an, macht die Vollzugsbehörde oder die von ihr beauftragte Anstaltsleitung der zuständigen Vormundschaftsbehörde Mitteilung, um die Errichtung einer Vormundschaft gemäss Art. 371 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^8] prüfen zu lassen.
 
 # 5. Vollzug der gemeinnützigen Arbeit
 
@@ -199,7 +200,7 @@ beschliesst:
 
 <sup>1</sup> Als gemeinnützig gilt eine Arbeit, die unentgeltlich zu Gunsten sozialer Einrichtungen, Werken in öffentlichem Interesse oder hilfsbedürftiger Personen geleistet wird. \*
 
-<sup>2</sup> Das Departement Volkswirtschaft und Inneres bestimmt, welche Einrichtungen für den Vollzug gemeinnütziger Arbeit zugelassen werden. \*
+<sup>2</sup> Die Vollzugsbehörde bestimmt, welche Einrichtungen für den Vollzug gemeinnütziger Arbeit zugelassen werden. \*
 
 <sup>3</sup> Hilfsbedürftig ist eine Person, wenn sie wegen ihres Alters oder einer Krankheit der Pflege und Betreuung bedarf. Keine gemeinnützige Arbeit stellt die Pflege und Betreuung hilfsbedürftiger Personen dar, die mit der verurteilten Person verwandt oder verschwägert sind oder ihr sonst nahe stehen. \*
 
@@ -217,21 +218,21 @@ beschliesst:
 
 <sup>1</sup> Beim Vollzug der gemeinnützigen Arbeit werden Arbeitsweg und Essenspausen nicht angerechnet. \*
 
-<sup>2</sup> In der Regel sind pro Woche mindestens zehn Stunden gemeinnützige Arbeit zu leisten. \*
+<sup>2</sup> In der Regel sind pro Woche mindestens acht Stunden gemeinnützige Arbeit zu leisten. \*
 
 <sup>3</sup> Der tägliche oder wöchentliche Ruhebedarf der verurteilten Person darf durch den Vollzug der gemeinnützigen Arbeit nicht gänzlich beseitigt werden.
 
 ###### § 27 \* 5. Einsatzplanung
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres kann die verurteilte Person zur Abklärung der Einsatzmöglichkeiten zu einer persönlichen Besprechung vorladen.
+<sup>1</sup> Die Vollzugsbehörde kann die verurteilte Person zur Abklärung der Einsatzmöglichkeiten zu einer persönlichen Besprechung vorladen. \*
 
-<sup>2</sup> Das Departement Volkswirtschaft und Inneres legt die Vollzugsmodalitäten schriftlich fest.
+<sup>2</sup> Die Vollzugsbehörde legt die Vollzugsmodalitäten fest. \*
 
 ###### § 28 \* 6. Vereinbarung mit Einsatzbetrieb
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres schliesst mit dem Einsatzbetrieb eine Vereinbarung ab, in welcher insbesondere die innerhalb des Einsatzbetriebs verantwortliche Person für die Leitung und Überwachung der gemeinnützigen Arbeit bezeichnet wird.
+<sup>1</sup> Die Vollzugsbehörde schliesst mit dem Einsatzbetrieb eine Vereinbarung ab, in welcher insbesondere die innerhalb des Einsatzbetriebs verantwortliche Person für die Leitung und Überwachung der gemeinnützigen Arbeit bezeichnet wird. \*
 
-<sup>2</sup> Der Einsatzbetrieb meldet Unregelmässigkeiten bei der Ausführung der gemeinnützigen Arbeit unverzüglich dem Departement Volkswirtschaft und Inneres.
+<sup>2</sup> Der Einsatzbetrieb meldet Unregelmässigkeiten bei der Ausführung der gemeinnützigen Arbeit unverzüglich der Vollzugsbehörde. \*
 
 ###### § 29 7. Haftung
 
@@ -241,20 +242,22 @@ beschliesst:
 
 ###### § 30 8. Abbruch \*
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres bricht den Vollzug der gemeinnützigen Arbeit ab, wenn die verurteilte Person auf die Leistung gemeinnütziger Arbeit verzichtet oder trotz Mahnung \*
+<sup>1</sup> Die Vollzugsbehörde bricht den Vollzug der gemeinnützigen Arbeit ab, wenn die verurteilte Person auf die Leistung gemeinnütziger Arbeit verzichtet oder trotz Mahnung \*
 
 - a) ohne ausreichende Begründung der zugewiesenen Arbeit fernbleibt oder auferlegte Weisungen nicht einhält, oder
 - b) \* mit der Arbeitsleistung hinter den Anforderungen zurückbleibt, welche billigerweise gestellt werden können, oder
 - c) \* durch anderes schuldhaftes Verhalten die Weiterbeschäftigung für den Einsatzbetrieb unzumutbar macht.
 - d) \* …
 
-<sup>2</sup> Das Departement Volkswirtschaft und Inneres orientiert die strafrichterliche Behörde schriftlich über den Abbruch und die Gründe des Abbruchs. \*
+<sup>1<sup>bis</sup></sup> Die Vollzugsbehörde bricht den Vollzug der gemeinnützigen Arbeit ohne vorherige Mahnung ab, wenn die verurteilte Person zum Nachteil des Einsatzbetriebs eine strafbare Handlung begeht. \*
 
-<sup>3</sup> Das Departement Volkswirtschaft und Inneres ordnet den Vollzug der sistierten Ersatzfreiheitsstrafe an, wenn die gemeinnützige Arbeit erst auf nachträgliches Gesuch der verurteilten Person angeordnet worden ist (Art. 36 Abs. 3 lit. c und Abs. 5 StGB). In diesem Fall ist die Abbruchsverfügung mit Verwaltungsgerichtsbeschwerde anfechtbar. In den übrigen Fällen ist die Abbruchsverfügung des Departements Volkswirtschaft und Inneres endgültig. \*
+<sup>2</sup> Die Vollzugsbehörde orientiert die urteilende Behörde schriftlich über den Abbruch und seine Gründe. \*
+
+<sup>3</sup> Die Vollzugsbehörde ordnet den Vollzug der sistierten Ersatzfreiheitsstrafe an, wenn die gemeinnützige Arbeit erst auf nachträgliches Gesuch der verurteilten Person angeordnet worden ist (Art. 36 Abs. 3 lit. c und Abs. 5 StGB). In diesem Fall ist die Abbruchsverfügung mit Verwaltungsgerichtsbeschwerde anfechtbar. In den übrigen Fällen ist die Abbruchsverfügung der Vollzugsbehörde endgültig. \*
 
 ###### § 31 \* 9. Beendigung
 
-<sup>1</sup> Der Vollzug endet mit der vollständigen Verbüssung der unbedingt zu vollziehenden Arbeitsleistung. Der Einsatzbetrieb bescheinigt dem Departement Volkswirtschaft und Inneres die ordentliche Beendigung der gemeinnützigen Arbeit.
+<sup>1</sup> Der Vollzug endet mit der vollständigen Verbüssung der unbedingt zu vollziehenden Arbeitsleistung. Der Einsatzbetrieb bescheinigt der Vollzugsbehörde die ordentliche Beendigung der gemeinnützigen Arbeit. \*
 
 # 5<sup>bis</sup>. Vollzug von Freiheitsstrafen \*
 
@@ -332,7 +335,7 @@ beschliesst:
 
 <sup>1</sup> Soweit diese Verordnung nichts anderes bestimmt, gelten für den Vollzug der Halbgefangenschaft die Vorschriften über den Normalvollzug.
 
-<sup>2</sup> Bei Wohlverhalten am Arbeitsplatz und in der Vollzugsanstalt kann der Bezirksamtmann ab dem dritten Vollzugsmonat stundenweise Freizeit ausserhalb der Vollzugsanstalt gewähren.
+<sup>2</sup> Bei Wohlverhalten am Arbeitsplatz und in der Vollzugsanstalt kann die Vollzugsbehörde ab dem dritten Vollzugsmonat stundenweise Freizeit ausserhalb der Vollzugsanstalt gewähren. \*
 
 <sup>3</sup> Die Versicherung gegen Unfälle auf dem Arbeitsweg und am Arbeitsort ist Sache der verurteilten Person.
 
@@ -346,7 +349,7 @@ beschliesst:
 
 ###### § 43 \* 5. Abklärung der Voraussetzungen
 
-<sup>1</sup> Die verurteilte Person hat die Belege für die Fortsetzung der Arbeit oder Ausbildung innerhalb von 20 Tagen nach der Ankündigung des Strafvollzugs der zuständigen Vollzugsbehörde einzureichen.
+<sup>1</sup> Die verurteilte Person hat die Belege für die Fortsetzung der Arbeit oder Ausbildung innerhalb von 20 Tagen nach der Ankündigung des Strafvollzugs beziehungsweise bei Ersatzfreiheitsstrafen spätestens bei Antritt des Vollzugs der Vollzugsbehörde einzureichen. \*
 
 <sup>2</sup> Die Vollzugsbehörde entscheidet schriftlich über den Vollzug in der Form der Halbgefangenschaft und legt die Vollzugsmodalitäten sowie den zu zahlenden Vollzugskostenvorschuss fest.
 
@@ -386,7 +389,7 @@ beschliesst:
 
 <sup>1</sup> Dauert der Vollzug über sechs Monate, hat die Vollzugsanstalt auf Verlangen der Vollzugsbehörde über die Eingewiesenen ausführlich Bericht zu erstatten, insbesondere im Zusammenhang mit Entlassungsgesuchen. Unabhängig von der Vollzugsdauer nimmt sie schriftlich Stellung zu anderen Begehren und Beschwerden der inhaftierten Personen.
 
-<sup>2</sup> Die Berichterstattung erfolgt auch ohne Gesuch bei Freiheitsstrafen nach Ablauf von zwei Dritteln derselben und bei Massnahmen nach Ablauf der gesetzlichen Mindestdauer (§ 239 StPO). Bei den übrigen Massnahmen auf unbestimmte Dauer ist jährlich mindestens einmal zu berichten und zur Frage einer allfälligen Entlassung Stellung zu nehmen.
+<sup>2</sup> Die Berichterstattung erfolgt auch ohne Gesuch bei Freiheitsstrafen nach Ablauf von zwei Dritteln derselben und bei Massnahmen nach Ablauf der gesetzlichen Mindestdauer. Bei den übrigen Massnahmen auf unbestimmte Dauer ist jährlich mindestens einmal zu berichten und zur Frage einer allfälligen Entlassung Stellung zu nehmen. \*
 
 ###### § 47a \* 2<sup>bis</sup>. Änderung der Sanktion
 
@@ -514,19 +517,9 @@ beschliesst:
 
 # 7. Gemeingefährliche Straftäter und Straftäterinnen
 
-###### § 59 1. Zuständigkeit der Fachkommission
+###### § 59 \* …
 
-<sup>1</sup> Die Fachkommission zur Überprüfung der Gemeingefährlichkeit von Straftätern und Straftäterinnen im Freiheitsentzug (Fachkommission) beurteilt die Gefangenen aus dem Zuständigkeitsbereich der aargauischen Strafverfolgungs- und Strafvollzugsbehörden, bei denen sich Grundsatzfragen der Vollzugsplanung, insbesondere der Wahl des Vollzugsortes, oder die Gewährung von Vollzugsöffnungen stellen. \*
-
-<sup>2</sup> Der Vorsteher oder die Vorsteherin des Departements Volkswirtschaft und Inneres ernennt die Mitglieder der Fachkommission. \*
-
-###### § 60 2. Verfahren
-
-<sup>1</sup> Das Verfahren zur Beurteilung der Gemeingefährlichkeit von Gefangenen bestimmt sich nach den hiermit als verbindlich erklärten Richtlinien des Strafvollzugskonkordats betreffend gemeingefährliche Straftäter und Straftäterinnen im Freiheitsentzug.
-
-<sup>2</sup> Der Vorsteher oder die Vorsteherin des Departement Volkswirtschaft und Inneres erlässt das Geschäftsreglement der Fachkommission. \*
-
-<sup>3</sup> Die Fachkommission gibt ihre schriftlich begründete Empfehlung der anfragenden Behörde ab, die daraufhin über die Vollzugsplanung oder die Gewährung von Vollzugslockerungen entscheidet.
+###### § 60 \* …
 
 ###### § 61 3. Vollzugslockerungen
 
@@ -555,7 +548,9 @@ beschliesst:
 
 ###### § 64 3. Eintritt
 
-<sup>1</sup> Die Aufnahme in eine Vollzugsanstalt erfolgt gestützt auf einen schriftlichen Auftrag der Vollzugsbehörde. Vorbehalten bleibt die Zuständigkeit der richterlichen Behörde zur Bewilligung oder Anordnung des vorzeitigen Vollzugs (§ 75 StPO). Mündliche Aufträge zur Aufnahme sind umgehend schriftlich zu bestätigen.
+<sup>1</sup> Die Aufnahme in eine Vollzugsanstalt erfolgt gestützt auf einen schriftlichen Auftrag der Vollzugsbehörde. Vorbehalten bleibt die Zuständigkeit der Verfahrensleitung zur Bewilligung des vorzeitigen Vollzugs. Mündliche Aufträge sind umgehend schriftlich zu bestätigen. \*
+
+<sup>1<sup>bis</sup></sup> Einweisungen im Rahmen des vorzeitigen Strafvollzugs erfolgen in der Regel in eine geschlossene Vollzugseinrichtung. Nach Eintritt in die Vollzugseinrichtung kann die Verfahrensleitung die Vollzugskompetenz an die Vollzugsbehörde delegieren. Einweisungen zum vorzeitigen Massnahmenvollzug bedürfen der Zustimmung der Vollzugsbehörde. \*
 
 <sup>2</sup> Die nicht polizeilich zugeführten Eintretenden haben sich mit einem amtlichen Ausweispapier mit Lichtbild über ihre Identität auszuweisen. Über alle Neueintritte sind ein Protokoll mit Signalement sowie ein Verzeichnis über die abgenommenen und abgegebenen Effekten zu erstellen. \*
 
@@ -578,7 +573,7 @@ beschliesst:
 
 ###### § 66 5. Arbeit und Ausbildung
 
-<sup>1</sup> Die Gefangenen im Normalvollzug sind zur Arbeit oder Ausbildung verpflichtet, soweit die Vollzugsanstalt über ein entsprechendes Angebot verfügt. Der Arbeitseinsatz kann nur ausserhalb der Vollzugsanstalt geleistet werden, wenn die Voraussetzungen für das Arbeitsexternat erfüllt sind. Bei Gefangenen in den Bezirksgefängnissen muss zudem die Zustimmung des Bezirksamtmannes vorliegen. \*
+<sup>1</sup> Die Gefangenen im Normalvollzug sind zur Arbeit oder Ausbildung verpflichtet, wenn die Vollzugsanstalt über ein entsprechendes Angebot verfügt. Der Arbeitseinsatz kann nur ausserhalb der Vollzugsanstalt geleistet werden, wenn die Voraussetzungen für das Arbeitsexternat erfüllt sind. \*
 
 <sup>2</sup> Für die geleistete Arbeit beziehungsweise für an deren Stelle besuchte Aus- beziehungsweise Weiterbildung erhalten die Gefangenen ein angemessenes Entgelt beziehungsweise eine angemessene Vergütung. Die Vollzugsanstalt bestimmt die Höhe des Entgelts oder der Vergütung anhand der erbrachten Leistung und unter Berücksichtigung der Richtlinien des Strafvollzugskonkordats über das Arbeitsentgelt. Sie legt die Art der Auszahlung oder Gutschrift fest. \*
 
@@ -591,7 +586,7 @@ beschliesst:
 
 ###### § 67 6. Gesundheit und Betreuung
 
-<sup>1</sup> Die Gefangenen erhalten während des Vollzugs eine ausreichende medizinische Grundversorgung. Bei einer Einweisung in ein Spital muss die öffentliche Sicherheit gewahrt bleiben.
+<sup>1</sup> Die Gefangenen erhalten während des Vollzugs eine ausreichende medizinische Grundversorgung, die in der Regel durch die Amtsärztin oder den Amtsarzt gewährleistet wird. Bei einer Einweisung in ein Spital muss die öffentliche Sicherheit gewahrt bleiben. \*
 
 <sup>2</sup> Die Gefangenen erhalten dreimal täglich eine Mahlzeit. Diätkost und zusätzliche Verpflegung werden nur auf Anordnung einer ärztlichen Fachperson abgegeben.
 
@@ -607,7 +602,7 @@ beschliesst:
 
 ###### § 69 b) Besuche
 
-<sup>1</sup> Die Gefangenen dürfen mit Bewilligung der Anstaltsleitung Besuche von Verwandten und nahen Bezugspersonen empfangen. Bei Untersuchungshäftlingen ist zudem die Bewilligung des zuständigen Untersuchungsrichters beziehungsweise der zuständigen Untersuchungsrichterin einzuholen.
+<sup>1</sup> Die Gefangenen dürfen mit Bewilligung der Anstaltsleitung Besuche von Verwandten und nahen Bezugspersonen empfangen. Bei Untersuchungs- und Sicherheitshaft ist zudem die Bewilligung der Verfahrensleitung einzuholen. \*
 
 <sup>2</sup> Die Hausordnung bestimmt die Besuchsmodalitäten und kann insbesondere Einschränkungen bezüglich der Häufigkeit, der Dauer der Besuche und der Anzahl der Besuchenden vorsehen.
 
@@ -615,7 +610,7 @@ beschliesst:
 
 ###### § 70 c) Urlaub
 
-<sup>1</sup> Die Vollzugsbehörde oder, wenn sie die Zuständigkeit delegiert hat, die Vollzugsanstalt können den Gefangenen auf ein rechtzeitiges begründetes Gesuch hin Sach- und Beziehungsurlaub bewilligen. Sie berücksichtigen dabei die Konkordatsrichtlinien über die Urlaubsgewährung.
+<sup>1</sup> Die Vollzugsbehörde oder, wenn sie die Zuständigkeit delegiert hat, die Vollzugsanstalt können den Gefangenen auf ein rechtzeitiges begründetes Gesuch hin Ausgang, Sach- und Beziehungsurlaub bewilligen. Sie berücksichtigen dabei die Konkordatsrichtlinien über die Urlaubsgewährung. \*
 
 <sup>2</sup> Das Urlaubsgesuch wird abgelehnt, wenn Fluchtgefahr besteht oder eine Gefährdung der öffentlichen Sicherheit zu befürchten ist.
 
@@ -657,13 +652,13 @@ beschliesst:
 <sup>1</sup> Disziplinarische Sanktionen sind:
 
 - a) mündlicher oder schriftlicher Verweis;
-- b) \* Entzug, Verweigerung oder Einschränkung von Vergünstigungen, insbesondere durch Beschränkung der Freizeit und der Aussenkontakte sowie durch den Entzug von Radio und Fernsehen oder des Rechts auf Selbstverköstigung gemäss § 75 Abs. 2 StPO für eine bestimmte Zeit;
+- b) \* Entzug, Verweigerung oder Einschränkung von Vergünstigungen, insbesondere durch Beschränkung der Freizeit und der Aussenkontakte sowie durch den Entzug von Radio und Fernsehen für eine bestimmte Zeit;
 - c) \* Beschränkung der Verfügung über das Arbeitsentgelt oder die Ausbildungsvergütung;
 - c)<sup>bis</sup> \* Busse;
 - d) Einschliessung auf der Wohnzelle;
 - e) bedingter oder unbedingter Arrest.
 
-<sup>2</sup> Gefangene sowie Insassen des Jugendheims Aarburg können mit Arreststrafen von höchstens 20 Tagen bestraft werden. Aus Sicherheitsgründen oder bei Verdunklungsgefahr kann bereits vor Erlass der Disziplinarverfügung Sicherheitshaft von höchstens 24 Stunden angeordnet werden.
+<sup>2</sup> Gefangene können mit Arreststrafen von höchstens 20 Tagen, Insassen des Jugendheims Aarburg und anderer anerkannter Einrichtungen des Jugendstraf- und -massnahmenvollzugs mit Arreststrafen von höchstens 7 Tagen bestraft werden. Aus Sicherheitsgründen oder bei Verdunklungsgefahr kann bereits vor Erlass der Disziplinarverfügung Sicherheitshaft von höchstens 24 Stunden angeordnet werden. \*
 
 <sup>3</sup> Mit der Verhängung einer Arreststrafe können auch der Entzug, die Verweigerung oder die Einschränkung von Vergünstigungen für eine bestimmte Zeit sowie die Verfügungsbeschränkung über das Arbeitsentgelt oder die Ausbildungsvergütung verbunden werden. \*
 
@@ -671,9 +666,9 @@ beschliesst:
 
 ###### § 75 c) Zuständigkeiten
 
-<sup>1</sup> Die Disziplinargewalt gegenüber Gefangenen in den Bezirksgefängnissen obliegt dem Bezirksamtmann.
+<sup>1</sup> Die Disziplinargewalt gegenüber Gefangenen in den Bezirksgefängnissen obliegt dem Amt für Justizvollzug. \*
 
-<sup>2</sup> Gefangene in der Strafanstalt Lenzburg und Insassen des Jugendheims Aarburg unterliegen der Disziplinargewalt des Direktors.
+<sup>2</sup> Gefangene in der Justizvollzugsanstalt Lenzburg und Insassen des Jugendheims Aarburg sowie anderer anerkannter Einrichtungen des Jugendstraf- und -massnahmenvollzugs unterliegen der Disziplinargewalt der Direktorin oder des Direktors. Sie oder er kann die Disziplinargewalt an Mitarbeitende delegieren. Von der Delegation ausgenommen ist die Arreststrafe. \*
 
 <sup>3</sup> Insassen anderer Vollzugsanstalten unterliegen der Disziplinargewalt der jeweiligen Anstaltsleitung.
 
@@ -683,7 +678,7 @@ beschliesst:
 
 <sup>1</sup> Vor der Anordnung einer Disziplinierung ist die betroffene Person anzuhören.
 
-<sup>2</sup> Disziplinarverfügungen des Bezirksamtmanns sowie der Direktoren der Strafanstalt Lenzburg und des Jugendheims Aarburg können innert drei Tagen seit deren Eröffnung mit schriftlicher Beschwerde beim Departement Volkswirtschaft und Inneres angefochten werden. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Vollzugspersonal übergeben wird. Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. \*
+<sup>2</sup> Disziplinarverfügungen können innert drei Tagen seit deren Eröffnung mit schriftlicher Beschwerde beim Departement Volkswirtschaft und Inneres oder, wenn sie von der Direktorin oder dem Direktor einer anderen anerkannten Einrichtung des Jugendstraf- und -massnahmenvollzugs erlassen werden, beim Departement Bildung, Kultur und Sport angefochten werden. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Vollzugspersonal übergeben wird. Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. \*
 
 <sup>3</sup> Beschwerdeentscheide des Departements Volkswirtschaft und Inneres können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
 
@@ -691,7 +686,7 @@ beschliesst:
 
 <sup>1</sup> Gefangene sind am letzten Tag der Strafe zu entlassen.
 
-<sup>2</sup> Strafunterbruch, bedingte Entlassung und Entlassung aus Massnahmen auf unbestimmte Dauer dürfen nur gestützt auf eine Verfügung der Vollzugsbehörde erfolgen. Vorbehalten bleibt die Zuständigkeit der richterlichen Behörden beim vorzeitigen Vollzug (§ 75 StPO).
+<sup>2</sup> Strafunterbruch, bedingte Entlassung und Entlassung aus Massnahmen auf unbestimmte Dauer dürfen nur gestützt auf eine Verfügung der Vollzugsbehörde erfolgen. Vorbehalten bleibt die Zuständigkeit der Verfahrensleitung beim vorzeitigen Vollzug. \*
 
 <sup>3</sup> Die Vollzugsanstalt teilt der Vollzugsbehörde jeden Austritt sowie in den in dieser Verordnung vorgesehenen Fällen den neuen Aufenthaltsort der ausgetretenen Person schriftlich mit.
 
@@ -729,7 +724,7 @@ beschliesst:
 
 ###### § 83 6. Amtsgeheimnis, Aktenvernichtung
 
-<sup>1</sup> Sämtliche in der Bewährungshilfe tätigen Personen unterstehen dem Amtsgeheimnis. \*
+<sup>1</sup> Sämtliche in der Bewährungshilfe tätigen Personen unterstehen dem Amtsgeheimnis. Sie sind zur Offenbarung des Amtsgeheimnisses berechtigt, wenn eine Einwilligung der betroffenen Person oder der Leitung des Amts für Justizvollzug vorliegt. \*
 
 <sup>2</sup> Die unterstellenden Behörden legen fest, wie lange die Personendaten zu archivieren beziehungsweise wann sie zu vernichten sind.
 
@@ -751,7 +746,7 @@ beschliesst:
 
 ###### § 87 2. Zuständigkeiten
 
-<sup>1</sup> Die Betreuung kann auf Antrag der inhaftierten Person durch die zuständige untersuchungsrichterliche Behörde, die Vollzugsbehörde oder die Vollzugsanstalt angeordnet werden.
+<sup>1</sup> Die Betreuung kann auf Antrag der inhaftierten Person durch die Verfahrensleitung, die Vollzugsbehörde oder die Vollzugsanstalt angeordnet werden. \*
 
 <sup>2</sup> Die durchgehende soziale Betreuung wird sichergestellt durch die Seelsorge, das Vollzugspersonal und die Sozialdienste der Vollzugsanstalten sowie durch Private, die durch das Departement Volkswirtschaft und Inneres bezeichnet werden. \*
 
@@ -761,19 +756,19 @@ beschliesst:
 
 <sup>1</sup> Die Gerichtskassen vollziehen die Geldstrafen und Bussen und besorgen den Einzug der Gerichtskosten. Hierfür teilen ihnen die Gerichte die rechtskräftigen Urteile mit. \*
 
-<sup>2</sup> Die durch die Strafbefehlsrichter und Strafbefehlsrichterinnen ausgefällten Geldstrafen, Bussen und Kosten werden durch die Amtskassen und das Departement Volkswirtschaft und Inneres eingezogen. Hierfür sind die rechtskräftigen Strafbefehle weiterzuleiten. \*
+<sup>2</sup> Die durch die Staatsanwaltschaft mit Strafbefehlen ausgefällten Geldstrafen, Bussen und Kosten werden durch deren Amtskassen oder, nach Überweisung zum Vollzug der Ersatzfreiheitsstrafen, durch das Departement Volkswirtschaft und Inneres eingezogen. Hierfür sind die rechtskräftigen Strafbefehle weiterzuleiten. \*
 
 <sup>3</sup> Die durch die Gemeinderäte ausgefällten Bussen und Kosten werden durch die Gemeindekassen eingezogen.
 
 ###### § 89 \* 2. Andere Massnahmen a) Berufsverbot
 
-<sup>1</sup> Die urteilende strafrichterliche Behörde meldet ein ausgesprochenes Berufsverbot (Art. 67 f. StGB) der Vollzugsbehörde mit einem zusätzlichen Doppel des rechtskräftigen Urteils.
+<sup>1</sup> Die Staatsanwaltschaft oder die strafrichterliche Behörde meldet ein ausgesprochenes Berufsverbot (Art. 67 f. StGB) der Vollzugsbehörde mittels Zustellung des rechtskräftigen Strafbefehls oder Urteils. \*
 
 <sup>2</sup> Die Vollzugsbehörde sorgt für die Überwachung der Einhaltung des Berufsverbots. Sie kann hierfür Auskünfte bei der Wohngemeinde der verurteilten Person einholen. Die verurteilte Person hat der Vollzugsbehörde den Wechsel von Wohnsitz und Arbeitsplatz unaufgefordert und ohne Verzug zu melden.
 
 ###### § 90 \* b) Fahrverbot
 
-<sup>1</sup> Hat die strafrichterliche Behörde ein Fahrverbot (Art. 67b StGB) angeordnet, teilt sie das rechtskräftige Urteil dem zuständigen Strassenverkehrsamt mit.
+<sup>1</sup> Hat die Staatsanwaltschaft oder die strafrichterliche Behörde ein Fahrverbot (Art. 67b StGB) angeordnet, teilt sie den Strafbefehl oder das Urteil dem zuständigen Strassenverkehrsamt nach Rechtskraft mit. \*
 
 <sup>2</sup> Das Strassenverkehrsamt bestimmt das Datum, ab welchem das Fahrverbot gilt, zieht den Führerausweis ein und bewahrt ihn bis zum Ablauf der Sanktion auf. Es trägt das Fahrverbot in das Fahrberechtigungsregister ein.
 
@@ -783,7 +778,7 @@ beschliesst:
 
 ###### § 92 \* 1. Eintragende Behörden
 
-<sup>1</sup> Die Strafjustiz- und Strafvollzugsbehörden (Bezirksämter, Untersuchungsrichteramt, Staatsanwaltschaft, Jugendanwaltschaft, Gerichte und die Sektion Straf- und Massnahmenvollzug im Departement Volkswirtschaft und Inneres) sowie die Koordinationsstelle tragen Verurteilungen und nachträgliche Entscheide direkt (online) ins automatisierte Strafregister (Register) beim Bundesamt für Justiz (Bundesamt) ein.
+<sup>1</sup> Die Strafjustiz- und Strafvollzugsbehörden (Staatsanwaltschaft, Jugendanwaltschaft, Gerichte und das Amt für Justizvollzug) sowie die Koordinationsstelle tragen Verurteilungen und nachträgliche Entscheide direkt (online) ins automatische Strafregister (Register) beim Bundesamt für Justiz (Bundesamt) ein. \*
 
 ###### § 93 2. Koordinationsstelle
 
@@ -813,7 +808,7 @@ beschliesst:
 
 ###### § 97 2. Vollzugskosten
 
-<sup>1</sup> Die Tagessätze des Vollzugs in der Strafanstalt Lenzburg und des Vollzugs ausserkantonaler Urteile in den Bezirksgefängnissen richten sich nach den Beschlüssen des Strafvollzugskonkordats.
+<sup>1</sup> Das Kostgeld für den Vollzug in der Justizvollzugsanstalt Lenzburg und für den Vollzug ausserkantonaler Urteile in den Bezirksgefängnissen richtet sich nach den Beschlüssen des Strafvollzugskonkordats. \*
 
 <sup>2</sup> Der Tagessatz für den Vollzug der von aargauischen Behörden angeordneten Untersuchungs- und Sicherheitshaft sowie der aargauischen Urteile in den Bezirksgefängnissen beträgt Fr. 80.–. Mit dem Tagessatz sind insbesondere abgegolten:
 
@@ -830,7 +825,7 @@ beschliesst:
 
 <sup>1</sup> Die Kosten des Strafvollzugs und der Verwahrung gemäss Art. 64 StGB trägt vorbehältlich der Fälle gemäss § 100 der Kanton. \*
 
-<sup>2</sup> Die Kostenverlegung bei Behandlungs- und Schutzmassnahmen erfolgt durch das Departement Volkswirtschaft und Inneres nach den Vorschriften von § 243 StPO. \*
+<sup>2</sup> Die Vollzugsbehörde verlegt die Kosten des Straf- und Massnahmenvollzugs auf die verurteilte Person beziehungsweise die Kosten für Schutzmassnahmen auf die Eltern verurteilter Jugendlicher. \*
 
 <sup>3</sup> Bei der Ermittlung der finanziellen Verhältnisse zur Festlegung der von den Verurteilten oder deren Eltern zu tragenden Kostenanteile haben die Verurteilten, deren Eltern und die Wohngemeinden mitzuwirken.
 
@@ -846,19 +841,19 @@ beschliesst:
 
 ###### § 100 \* c) Normalvollzug und Verwahrung
 
-<sup>1</sup> Kommt eine Kostenbeteiligung gemäss Art. 380 Abs. 2 lit. b oder c StGB in Betracht, prüft die Vollzugsbehörde die Einkommens- und Vermögensverhältnisse der Verurteilten. Als Grundlage hierfür dienen die von den strafrichterlichen Behörden zusammen mit dem Vollzugsauftrag sowie die von der Vollzugsanstalt und den Organen der Bewährungshilfe bei der Entlassung übermittelten Unterlagen.
+<sup>1</sup> Kommt eine Kostenbeteiligung gemäss Art. 380 Abs. 2 lit. b oder c StGB in Betracht, prüft die Vollzugsbehörde die Einkommens- und Vermögensverhältnisse der Verurteilten. Als Grundlage hierfür dienen die von den urteilenden Behörden zusammen mit dem Vollzugsauftrag sowie die von der Vollzugsanstalt und den Organen der Bewährungshilfe bei der Entlassung übermittelten Unterlagen. \*
 
 ###### § 101 d) Behandlungs- und Schutzmassnahmen \*
 
-<sup>1</sup> Die Kosten einer ambulanten Massnahme trägt in der Regel die verurteilte Person. Auf begründetes Gesuch hin kann die Vollzugsbehörde eine gänzliche oder teilweise Übernahme der Vollzugskosten durch den Staat anordnen.
+<sup>1</sup> Die Kosten einer ambulanten Massnahme oder einer Weisung trägt in der Regel die verurteilte Person. Auf begründetes Gesuch hin kann die Vollzugsbehörde eine gänzliche oder teilweise Übernahme der Vollzugskosten durch den Staat anordnen. \*
 
-<sup>2</sup> Die Abrechnung und Verteilung der ungedeckten Restkosten des Massnahmenvollzugs auf die Gemeinden gemäss § 243 Abs. 1 lit. c StPO erfolgt einmal jährlich, spätestens im Februar. Abgerechnet werden die bis zum 31. Dezember des Vorjahrs in Rechnung gestellten Vollzugskosten nach der vom Statistischen Amt zu Beginn des Vorjahrs festgestellten Einwohnerzahl der Gemeinden.
+<sup>2</sup> … \*
 
 # 13. Rechtsmittel
 
 ###### § 102 Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen und Entscheide der Bezirksämter und der Leitungen der Vollzugsanstalten betreffend den Straf- und Massnahmenvollzug kann, sofern sie nicht die Kostentragung betreffen, Beschwerde beim Departement Volkswirtschaft und Inneres erhoben werden. \*
+<sup>1</sup> Gegen Verfügungen und Entscheide der Direktionen und Leitungen der Vollzugsanstalten betreffend den Straf- und Massnahmenvollzug kann Beschwerde beim Departement Volkswirtschaft und Inneres erhoben werden. \*
 
 <sup>2</sup> Gegen Verfügungen und erstinstanzliche Entscheide des Departements Volkswirtschaft und Inneres kann, sofern sie nicht die Kostentragung oder die Entlassung aus dem Straf- und Massnahmenvollzug betreffen, Beschwerde beim Regierungsrat erhoben werden. \*
 
@@ -886,17 +881,19 @@ beschliesst:
 
 <sup>2</sup> Für vor Inkrafttreten der Verordnungsänderung vom 22. November 2006 ausgesprochene Freiheitsstrafen kann das Departement Volkswirtschaft und Inneres unter den altrechtlichen Voraussetzungen den Vollzug in der Form der gemeinnützigen Arbeit bewilligen. \*
 
+<sup>3</sup> Diejenigen Strafvollzugsverfahren, die beim Inkrafttreten dieser Verordnung hängig sind, werden von den nach altem Recht zuständigen Behörden bis am 31. Dezember 2012 weitergeführt. Die am 1. Januar 2013 noch hängigen Verfahren werden von der nach neuem Recht zuständigen Behörde weitergeführt. \*
+
 ###### § 104 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Mit Inkrafttreten dieser Verordnung sind folgende Erlasse aufgehoben:
 
-- a) Verordnung über die Eintragung und die Bearbeitung der Strafregisterdaten vom 17. November 1999[^13];
-- b) Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsordnung) vom 23. Januar 1964[^14];
-- c) Verordnung über den Vollzug kurzer Freiheitsstrafen vom 23. November 1981[^15];
-- d) Verordnung über die Erhebung von Gebühren für die Gewährung besonderer Vollzugsformen bei kurzen Freiheitsstrafen vom 16. Mai 2001[^16];
-- e) Verordnung über den Vollzug von kurzen Freiheitsstrafen in der Form der gemeinnützigen Arbeit vom 20. Dezember 1995[^17];
-- f) Verordnung über die Schutzaufsicht vom 11. August 1999[^18];
-- g) Verordnung über die Bezirksgefängnisse vom 7. Juli 1961[^19].
+- a) Verordnung über die Eintragung und die Bearbeitung der Strafregisterdaten vom 17. November 1999[^9];
+- b) Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsordnung) vom 23. Januar 1964[^10];
+- c) Verordnung über den Vollzug kurzer Freiheitsstrafen vom 23. November 1981[^11];
+- d) Verordnung über die Erhebung von Gebühren für die Gewährung besonderer Vollzugsformen bei kurzen Freiheitsstrafen vom 16. Mai 2001[^12];
+- e) Verordnung über den Vollzug von kurzen Freiheitsstrafen in der Form der gemeinnützigen Arbeit vom 20. Dezember 1995[^13];
+- f) Verordnung über die Schutzaufsicht vom 11. August 1999[^14];
+- g) Verordnung über die Bezirksgefängnisse vom 7. Juli 1961[^15].
 
 ###### § 105 Inkrafttreten und Publikation
 
@@ -1079,6 +1076,69 @@ Pfirter
 | 21.05.2008 | 01.01.2009 | § 76 Abs. 3 | geändert | 2008 S. 453 |
 | 21.05.2008 | 01.01.2009 | § 102 Abs. 2 | geändert | 2008 S. 453 |
 | 21.05.2008 | 01.01.2009 | § 102 Abs. 3 | geändert | 2008 S. 453 |
+| 23.06.2010 | 01.01.2011 | Ingress | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 4 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 4 Abs. 2, lit. e) | eingefügt | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 5 | Titel geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 5 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 9 | Titel geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 9 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 9 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 11 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 | Titel geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 Abs. 3 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 14 Abs. 1, lit. f) | aufgehoben | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 14 Abs. 3 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 15 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 17 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 18 Abs. 1 | aufgehoben | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 18 Abs. 2 | aufgehoben | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 18 Abs. 3 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 19 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 20 Abs. 4 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 21 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 23 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 26 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 27 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 27 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 28 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 28 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 30 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 30 Abs. 1<sup>bis</sup> | eingefügt | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 30 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 30 Abs. 3 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 31 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 41 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 43 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 47 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 59 | aufgehoben | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 60 | aufgehoben | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 64 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 64 Abs. 1<sup>bis</sup> | eingefügt | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 66 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 67 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 69 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 70 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 74 Abs. 1, lit. b) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 74 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 75 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 75 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 76 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 77 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 83 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 87 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 88 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 89 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 90 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 92 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 97 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 98 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 100 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 101 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 101 Abs. 2 | aufgehoben | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 102 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 103 Abs. 3 | eingefügt | 2010/5-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1086,19 +1146,31 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 09.07.2003 | 01.09.2003 | Erstfassung | 2003 S. 188 |
 | Ingress | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 453 |
+| Ingress | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 4 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 3 Abs. 1, lit. c) | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 336 |
 | § 4 | 10.08.2005 | 01.09.2005 | Titel geändert | 2005 S. 361 |
 | § 4 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 337 |
+| § 4 Abs. 2, lit. e) | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 5 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 337 |
+| § 5 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
+| § 5 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 6 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 337 |
 | § 7 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 337 |
 | § 8 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 337 |
+| § 9 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
+| § 9 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 9 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 337 |
+| § 9 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 10 | 21.05.2008 | 01.01.2009 | aufgehoben | 2008 S. 453 |
+| § 11 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 11 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 361 |
+| § 12 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
+| § 12 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 12 Abs. 2, lit. a) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 12 Abs. 2, lit. b) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 12 Abs. 2, lit. c) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
+| § 12 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 13 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 13 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 14 Abs. 1, lit. a) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
@@ -1106,20 +1178,31 @@ Pfirter
 | § 14 Abs. 1, lit. c) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 14 Abs. 1, lit. d) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 14 Abs. 1, lit. e) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
+| § 14 Abs. 1, lit. f) | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
 | § 14 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 14 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 361 |
+| § 14 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 15 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 362 |
+| § 15 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 16 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 338 |
 | § 17 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
+| § 17 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 17 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 362 |
 | § 17 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 362 |
+| § 18 Abs. 1 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
+| § 18 Abs. 2 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
+| § 18 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 19 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 19 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
 | § 20 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
+| § 20 Abs. 4 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 21 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 362 |
+| § 21 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | Titel 5.1. | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 339 |
 | § 23 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 339 |
 | § 23 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
 | § 23 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 362 |
+| § 23 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 23 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
 | § 24 Abs. 1 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 339 |
 | § 24 Abs. 2 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 339 |
@@ -1127,16 +1210,26 @@ Pfirter
 | § 26 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 340 |
 | § 26 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
 | § 26 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
+| § 26 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 27 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 340 |
+| § 27 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 27 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 28 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 363 |
+| § 28 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 28 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 30 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 340 |
 | § 30 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
+| § 30 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 30 Abs. 1, lit. b) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
 | § 30 Abs. 1, lit. c) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
 | § 30 Abs. 1, lit. d) | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 340 |
+| § 30 Abs. 1<sup>bis</sup> | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 30 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
+| § 30 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 30 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
+| § 30 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 31 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 340 |
+| § 31 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | Titel 5<sup>bis</sup>. | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 341 |
 | Titel 5<sup>bis</sup>.1. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 341 |
 | § 32 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 341 |
@@ -1153,12 +1246,15 @@ Pfirter
 | § 40 Abs. 1, lit. a) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 342 |
 | § 40 Abs. 1, lit. b) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 342 |
 | § 40 Abs. 1, lit. c) | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 342 |
+| § 41 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 43 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 342 |
+| § 43 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 44 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
 | § 44 Abs. 1, lit. a) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
 | § 45 Abs. 1, lit. a) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
 | Titel 5<sup>bis</sup>.3. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
 | § 46 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
+| § 47 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 47a | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 343 |
 | § 48 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
 | Titel 5<sup>bis</sup>.4. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
@@ -1184,28 +1280,42 @@ Pfirter
 | Titel 6.3. | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 346 |
 | § 58a | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 346 |
 | § 58b | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 346 |
+| § 59 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
 | § 59 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
 | § 59 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 364 |
+| § 60 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
 | § 60 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 364 |
 | § 62 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 364 |
 | § 62 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
 | § 63 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
+| § 64 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 64 Abs. 1<sup>bis</sup> | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 64 Abs. 2 | 02.05.2007 | 01.07.2007 | geändert | 2007 S. 63 |
 | § 65 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
 | § 66 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
+| § 66 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 66 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
 | § 66 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
+| § 67 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 68 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 348 |
+| § 69 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 70 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 72a | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 348 |
 | § 73 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 348 |
 | § 73 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 348 |
 | § 74 Abs. 1, lit. b) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 348 |
+| § 74 Abs. 1, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 74 Abs. 1, lit. c) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 348 |
 | § 74 Abs. 1, lit. c)<sup>bis</sup> | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 348 |
+| § 74 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 74 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 348 |
 | § 74 Abs. 4 | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 348 |
+| § 75 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 75 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 76 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 365 |
+| § 76 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 76 Abs. 3 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 453 |
+| § 77 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | Titel 9. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 349 |
 | Titel 9.1. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 349 |
 | § 78 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 349 |
@@ -1214,48 +1324,57 @@ Pfirter
 | § 81 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 349 |
 | § 82 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 350 |
 | § 83 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 350 |
+| § 83 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 84 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 350 |
 | § 85 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 350 |
+| § 87 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 87 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 365 |
 | Titel 10. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 350 |
 | § 88 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 350 |
 | § 88 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 350 |
 | § 88 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 350 |
+| § 88 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 89 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 351 |
+| § 89 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 90 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 351 |
+| § 90 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 91 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 351 |
 | § 92 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 366 |
+| § 92 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 95 Abs. 2 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 351 |
 | § 96 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 351 |
+| § 97 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 98 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 351 |
 | § 98 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 351 |
+| § 98 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 98 Abs. 4 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 366 |
 | § 99 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 351 |
 | § 99 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 351 |
 | § 100 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 352 |
+| § 100 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 101 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 352 |
+| § 101 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 101 Abs. 2 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
 | § 102 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 367 |
+| § 102 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 102 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 453 |
 | § 102 Abs. 3 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 453 |
 | § 102 Abs. 6 | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 352 |
 | § 103 Abs. 2 | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 352 |
+| § 103 Abs. 3 | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 
-[^1]: SR 311.0
-[^2]: SR 311.1
-[^3]: SR 311.01
-[^4]: SR 331
-[^5]: SAR 153.100
-[^6]: SAR 251.100
-[^7]: SAR 271.200
-[^8]: SAR 661.110
-[^9]: AGS Bd. 4 S. 710; aufgehoben (AGS 2007 S. 271)
-[^10]: Dekret über die Begnadigung vom 17. März 1981 (SAR 253.710)
-[^11]: Dekret über die Jugendstrafrechtspflege (DJStP) vom 14. November 2006 (SAR 251.150)
-[^12]: SR 210
-[^13]: AGS 1999 S. 377; 2000 S. 55
-[^14]: AGS Bd. 6 S. 6; 1999 S. 187; 2002 S. 408
-[^15]: AGS Bd. 10 S. 506; Bd. 11 S. 437; Bd. 12 S. 58; Bd. 13 S. 271; 1996 S. 378; 1998 S. 227
-[^16]: AGS 2001 S. 137
-[^17]: AGS 1996 S. 47; 1998 S. 229
-[^18]: AGS 1999 S. 185
-[^19]: AGS Bd. 5 S.188; Bd. 6 S. 302; Bd. 7 S. 449; Bd. 8 S. 322; Bd. 9 S. 103; Bd. 10 S. 265, 503; Bd. 13 S. 325; 1996 S. 379
+[^1]: SAR 153.100
+[^2]: SAR 251.200
+[^3]: SAR 271.200
+[^4]: SAR 661.110
+[^5]: SAR 253.020
+[^6]: Dekret über die Begnadigung vom 17. März 1981 (SAR 253.710)
+[^7]: Dekret über die Jugendstrafrechtspflege (DJStP) vom 14. November 2006 (SAR 251.150)
+[^8]: SR 210
+[^9]: AGS 1999 S. 377; 2000 S. 55
+[^10]: AGS Bd. 6 S. 6; 1999 S. 187; 2002 S. 408
+[^11]: AGS Bd. 10 S. 506; Bd. 11 S. 437; Bd. 12 S. 58; Bd. 13 S. 271; 1996 S. 378; 1998 S. 227
+[^12]: AGS 2001 S. 137
+[^13]: AGS 1996 S. 47; 1998 S. 229
+[^14]: AGS 1999 S. 185
+[^15]: AGS Bd. 5 S.188; Bd. 6 S. 302; Bd. 7 S. 449; Bd. 8 S. 322; Bd. 9 S. 103; Bd. 10 S. 265, 503; Bd. 13 S. 325; 1996 S. 379
