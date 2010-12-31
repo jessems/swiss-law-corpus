@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847"
 title: "Legge federale del 20 marzo 1998 sulle Ferrovie federali svizzere (LFFS)"
 short: "LFFS"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle Ferrovie federali svizzere
 742.31
 
 (LFFS)
-del 20 marzo 1998 (Stato 1° gennaio 2010)
+del 20 marzo 1998 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 26 della Costituzione federale1;
@@ -63,7 +63,7 @@ FF 1997 I 809
 RS 742.101
 4
 Introdotto dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
-dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 
 1
 
@@ -120,9 +120,9 @@ zione sulle prestazioni durante la sua vigenza.
 2
 
 Abrogati dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
-dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 Introdotto dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
-dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 
 Ferrovie federali svizzere. LF
 
@@ -299,13 +299,13 @@ bili alle FFS.
 16
 
 Abrogati dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
-dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 Nuovo testo giusta il n. I della LF del 17 giu. 2005, in vigore dal 1° gen. 2005
 (RU 2005 4777; FF 2004 4695).
 Nuovo testo giusta il n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 Abrogato dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
-dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 
 5
 
@@ -374,7 +374,7 @@ guare mediante decisione le attribuzioni di cui al capoverso 2 lettera b.
 
 RS 721.80
 Nuovo testo giusta il n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 RS 220
 RS 221.301
 
@@ -407,6 +407,12 @@ dell’Azienda FFS, fatto salvo il decreto federale del 20 marzo 199821 sul rifi
 alle FFS o alle società da esse designate e nelle quali esse hanno una partecipazione
 preponderante deve essere effettuata conformemente al relativo annuncio e senza
 conseguenze fiscali e tributarie.
+Art. 26a22
+
+Disposizione transitoria
+
+La prima convenzione sulle prestazioni conclusa dopo l’entrata in vigore della
+modifica del 17 dicembre 2010 della presente legge è valida due anni.
 Art. 27
 
 Referendum ed entrata in vigore
@@ -414,14 +420,17 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:22 1° gennaio 1999
+Data dell’entrata in vigore:23 1° gennaio 1999
 Art. 16: 1° dicembre 1998
 
 21
 22
+23
 
 [RU 1998 2845. RU 2008 3437 n. I 13]
-DCF del 25 nov. 1998 (RU 1998 2853).
+Introdotto dal n. I della LF del 17 dic. 2010, in vigore dal 1° gen. 2011 (RU 2011 1389;
+FF 2010 4327).
+DCF del 25 nov. 1998.
 
 7
 
@@ -432,98 +441,16 @@ Ferrovie federali svizzere
 Allegato
 
 Diritto previgente: abrogazione e modifica
-1.nLa legge federale del 23 giugno 194423 sulle Ferrovie federali
-svizzere è abrogata.
-2.L’ordinamento dei funzionari del 30 giugno 192724 è modificato come
-segue:
-Art. 62b
-…
+1. La legge federale del 23 giugno 194424 sulle Ferrovie federali svizzere
+Abrogata
 
-3. La legge federale del 16 dicembre 194325 sull’organizzazione
-giudiziaria è modificata come segue:
-Art. 119 cpv. 1
-…
+2. a 9. ...25
 
-4. La legge federale del 9 ottobre 199226 sulla statistica federale è
-modificata come segue:
-Art. 2 cpv. 1 lett. b
-…
-
-23
 24
 25
-
-26
 
 8
 
 [CS 7 195; RU 1962 371, 1968 1181 n. II cpv. 1, 1977 2249 n. I 813, 1979 114 art. 69,
-1982 1225, 1986 1974, 1987 263, 1997 3017; RS 742.40 art. 53 n. 6. RS 742.31 all. n. 1]
-[CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 allegato n. 4, 2000 411 n. II 1853,
-2001 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
-1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
-n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
-1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33
-let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227
-all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155
-all. n. 6 2465 all. n. 5, 1998 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
-all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
-art. 11cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
-all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
-2005 5685 all.n. 7. RU 2006 1205 art. 131 cpv. 1]
-RS 431.01. La modifica qui appresso è inserita nel testo menzionato.
-
-Ferrovie federali svizzere. LF
-
-742.31
-
-5. La legge del 6 ottobre 198927 sulle finanze della Confederazione è
-modificata come segue:
-Art. 1 cpv. 2
-Abrogato
-
-6. La legge federale del 27 giugno 197328 sulle tasse di bollo è modificata
-come segue:
-Art. 6 cpv. 1 lett. c
-…
-
-7. La legge federale del 23 dicembre 195329 sulla Banca nazionale è
-modificata come segue:
-Art 53 cpv. 4
-…
-
-8. La legge del 23 marzo 196230 sui rapporti fra i Consigli è modificata
-come segue:
-Art. 45 cpv. 1
-…
-
-9. La legge federale del 4 ottobre 197431 a sostegno di provvedimenti
-per migliorare le finanze federali è modificata come segue:
-Art 2 cpv. 1
-…
-
-27
-
-28
-29
-30
-31
-
-RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
-art. 7 n. 3, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471, 2003 535 4265
-5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]
-RS 641.10. La modifica qui appresso è inserita nel testo menzionato.
-[RU 1954 499, 1979 983 1376, 1993 399, 1997 2252, 2000 1144 all. n. 4. RU 2004 1985
-all. n. I 2].
-RU 1962 811, 1984 768, 1985 452, 1987 600 art. 16 n. 3, 1989 257, 1990 1642,
-1992 2344, 2000 273. RU 2003 3543 allegato n. I 3 ]
-RS 611.010. La modifica qui appresso è inserita nel testo menzionato.
-
-9
-
-742.31
-
-10
-
-Ferrovie federali svizzere
+1982 1225, 1986 1974 art. 53 n. 6, 1987 263, 1997 3017]
+Le mod. possono essere consultate alla RU 1998 2847.

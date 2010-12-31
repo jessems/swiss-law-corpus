@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847"
 title: "Loi du 20 mars 1998 sur les Chemins de fer fédéraux (LCFF)"
 short: "LCFF"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les Chemins de fer fédéraux
 742.31
 
 (LCFF)
-du 20 mars 1998 (Etat le 1er janvier 2010)
+du 20 mars 1998 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 26 de la constitution1,
@@ -66,7 +66,7 @@ FF 1997 I 853
 RS 742.101
 4
 Introduit par le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 1
 
@@ -129,9 +129,9 @@ modifier la convention sur les prestations pendant sa période de validité.
 2
 
 Abrogés par le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Introduit par le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 Chemins de fer fédéraux – Loi
 
@@ -326,14 +326,14 @@ l’utilisation des forces hydrauliques17 est réservée.
 17
 
 Abrogés par le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2005, en vigueur depuis
 le 1er janv. 2005 (RO 2005 4777; FF 2004 4977).
 Nouvelle teneur selon le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 Abrogé par le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, avec
-effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 RS 721.80
 
 5
@@ -412,7 +412,7 @@ fondation.
 6
 
 Nouvelle teneur selon le ch. II 17 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 RS 220
 RS 221.301
@@ -438,6 +438,12 @@ l’établissement CFF, sous réserve de l’arrêté fédéral du 20 mars 1998 
 
 droits réels transférés aux CFF ou aux sociétés qu’ils ont désignées et dans lesquelles ils détiennent la majorité sont effectuées conformément à l’annonce qui en est
 faite et sans qu’aucun impôt ni aucun émolument ne soit perçu.
+Art. 26a22
+
+Disposition transitoire
+
+La première convention sur les prestations conclue après l’entrée en vigueur de la
+modification du 17 décembre 2010 de la présente loi est limitée à deux ans.
 Art. 27
 
 Référendum et entrée en vigueur
@@ -445,14 +451,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 22 1er janvier 1999
+Date de l’entrée en vigueur: 23 1er janvier 1999
 Art. 16: 1er décembre 1998
 
 21
 22
+23
 
 [RO 1998 2845. RO 2008 3437 ch.I 13]
-ACF du 25 nov. 1998 (RO 1998 2853).
+Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2011 1389; FF 2010 4495).
+ACF du 25 nov. 1998
 
 7
 
@@ -463,99 +472,17 @@ Chemins de fer
 Annexe
 
 Abrogation et modification du droit en vigueur
-1. La loi fédérale du 23 juin 1944 sur les Chemins de fer fédéraux23
+1. La loi fédérale du 23 juin 1944 sur les Chemins de fer fédéraux24
 Abrogée
 
-2. Le statut des fonctionnaires du 30 juin 192724 est modifié comme suit:
-Art. 62b
-…
+2. à 9.
+…25
 
-3. La loi fédérale sur l’organisation judiciaire du 16 décembre 194325
-est modifiée comme suit:
-Art. 119, al. 1
-…
-
-4. La loi du 9 octobre 1992 sur la statistique fédérale26 est modifiée
-comme suit:
-Art. 2, al. 1, let. b
-…
-23
 24
 25
-
-26
 
 8
 
 [RS 7 195; RO 1962 365, 1968 1265 ch. II al. 1, 1977 2249 ch. I 813, 1979 114 art. 69,
 1982 1225, 1986 1974 art. 53 ch. 6, 1987 263, 1997 3017]
-[RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 appendice ch. 4, 2000 411 ch. II 1853,
-2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1].
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
-ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
-2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
-894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
-annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
-2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
-ch. III. RO 2006 1205 art. 131 al. 1].
-RS 431.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-Chemins de fer fédéraux – Loi
-
-742.31
-
-5. La loi fédérale du 6 octobre 1989 sur les finances de la
-Confédération27 est modifiée comme suit:
-Art. 1, al. 2
-Abrogé
-
-6. La loi fédérale du 27 juin 1973 sur les droits de timbre28 est modifiée
-comme suit:
-Art. 6, al. 1, let. c
-…
-
-7. La loi du 23 décembre 1953 sur la Banque nationale29 est modifiée
-comme suit:
-Art. 53, al. 4
-…
-
-8. La loi du 23 mars 1962 sur les rapports entre les conseils30 est
-modifiée comme suit:
-Art. 45, al. 1
-…
-
-9. La loi fédérale du 4 octobre 1974 instituant des mesures destinées
-à améliorer les finances fédérales31 est modifiée comme suit:
-Art. 2, al. 1
-…
-27
-
-28
-29
-30
-31
-
-[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
-ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
-2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
-2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64].
-RS 641.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
-[RO 1954 613, 1979 983 1376, 1993 399, 1997 2252, 2000 1144 annexe ch. 4.
-RO 2004 1985 annexe ch. I 2]
-[RO 1962 811, 1984 768, 1989 257, 1984 768, 1985 452, 1987 600 art. 16 ch. 3,
-1990 1642, 1992 2344, 2000 273, 2003 3543 annexe ch. I 3].
-RS 611.010. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-9
-
-742.31
-
-10
-
-Chemins de fer
+Les modifications peuvent être consultées au RO 1998 2847.
