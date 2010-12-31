@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "870.511"
 title: "Ausführungsbestimmungen über die fürsorgerische Freiheitsentziehung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66217/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/66219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12849"
 format: "pdf"
 ---
@@ -36,19 +36,14 @@ Zuständigkeit im ausserordentlichen Verfahren
 Die im Kanton praktizierenden Ärzte sind gemäss Art. 397b Abs. 2 ZGB für
 die Fälle zuständig, in denen Gefahr im Verzuge liegt oder die Person
 psychisch krank ist.
+
 2
 
 Sie haben unverzüglich die zuständige Gemeindebehörde zu benachrichtigen, die im ordentlichen Verfahren über die Weiterführung der
 fürsorgerischen Freiheitsentziehung entscheidet und sofort die nächsten
 Angehörigen benachrichtigt.
-Art. 3
-
-Gerichtliche Beurteilung
-
-Das Verwaltungsgericht ist gemäss Art. 397d ZGB unmittelbar zuständig,
-über Begehren um gerichtliche Beurteilung einer fürsorgerischen
-Freiheitsentziehung zu entscheiden.
-Art. 45
+Art. 35
+Art. 46
 
 Art. 5
 
@@ -56,7 +51,7 @@ Inkrafttreten
 
 Diese Ausführungsbestimmungen treten mit der Ergänzung des 10. Titels
 des Zivilgesetzbuches über die fürsorgerische Freiheitsentziehung am
-1. Januar 1981 in Kraft.6
+1. Januar 1981 in Kraft.7
 
 1
 
@@ -65,15 +60,27 @@ des Zivilgesetzbuches über die fürsorgerische Freiheitsentziehung am
 4
 5
 6
+7
 
 LB XVII, 342; geändert durch Nachtrag vom 21. August 1984, vom Bundesrat
-genehmigt am 22. Oktober 1984, in Kraft seit 1. Januar 1985 (LB XIX, 48), und die
+genehmigt am 22. Oktober 1984, in Kraft seit 1. Januar 1985 (LB XIX, 48), die
 Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des
 Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007 (ABl 2007, 810 und
-1003)
+1003),
+und
+die
+Ausführungsbestimmungen
+über
+die
+Anpassung
+des
+Verordnungsrechts des Regierungsrats an die Justizreform im Bereich der Zivil- und
+Strafrechtspflege (Ausführungsbestimmungen zur Justizreform) vom 6. Dezember
+2010, in Kraft seit 1. Januar 2011 (ABl 2010, 2394 Ziff. 12)
 SR 210 (AS 1980, 31)
 GDB 101
 Fassung gemäss Nachtrag vom 21. August 1984
+Aufgehoben durch AB zur Justizreform vom 6. Dezember 2010
 Aufgehoben durch die Ausführungsbestimmungen über die Bereinigung des
 Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 24.)
 Vom Bundesrat am 30. Dezember 1980 genehmigt
