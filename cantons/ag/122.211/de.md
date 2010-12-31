@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.211"
 title: "Verordnung zum Gesetz über die Einwohner- und Objektregister sowie das Meldewesen"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/5255/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/5256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1411"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über die Einwohner- und Objektregister sowie
 das Meldewesen (Register- und Meldeverordnung, RMV)
-Vom 11. März 2009 (Stand 1. Mai 2009)
+Vom 11. März 2009 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 13 Abs. 4 und 27 Abs. 1 des Gesetzes über die Organisation des
@@ -197,8 +197,8 @@ Mietvertrag aufgeführt.
 Datenbereitstellung für Statistik
 1
 Stichtage der Datenbereitstellung für die Einwohnerstatistik und für die
-Baustatistik nach Bundesrecht sind der 31. März, 30. Juni, 30. September und
-31. Dezember.
+Baustatistik nach Bundesrecht sind der 31. März, 30. Juni, 30. September und 31.
+Dezember.
 2
 Die Daten müssen spätestens am 15. des Folgemonats bereinigt sein und beim
 kantonalen Einwohner- oder Objektregister eintreffen.
@@ -457,7 +457,8 @@ Einzelauskünfte aus dem Einwohnerregister an Dritte
 Fr. 20.–
 f)
 Listenauskünfte aus dem Einwohnerregister
-Fr. 0.05 pro Person, mindestens jedoch Fr. 100.–.
+Fr. 0.05 pro Person,
+mindestens jedoch Fr. 100.–.
 2
 Keine Gebühren werden erhoben für die
 a)
@@ -470,8 +471,8 @@ Ausstellung von Heimatausweisen für Personen unter 18 Jahren.
 
 § 28
 2. Fachstelle Datenaustausch
-Die Gebühr für Listenauskünfte aus dem kantonalen Einwohnerregister beträgt
-Fr. 0.05 pro Person, mindestens jedoch Fr. 100.–.
+Die Gebühr für Listenauskünfte aus dem kantonalen Einwohnerregister beträgt Fr.
+0.05 pro Person, mindestens jedoch Fr. 100.–.
 
 1
 
@@ -490,9 +491,8 @@ gestellt.
 § 30
 Erstmalige Harmonisierung
 1
-Die Fachstelle Datenaustausch regelt in Zusammenarbeit mit dem kantonalen
-Statistischen Amt die erstmalige Harmonisierung der Register. Dies betrifft
-insbesondere
+Die Fachstelle Datenaustausch regelt in Zusammenarbeit mit Statistik Aargau die
+erstmalige Harmonisierung der Register. Dies betrifft insbesondere 1)
 a)
 Zuteilung der neuen Versichertennummer und Aktualisierung der
 Einwohnerregister,
@@ -508,10 +508,9 @@ e)
 Aktualisierung der in den Gemeinden eingesetzten Software für Einwohnerund Objektregister.
 § 31
 Publikation und Inkrafttreten
+1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Mai
 2009 in Kraft.
-
-1
 
 Aarau, 11. März 2009
 
@@ -520,6 +519,10 @@ Landammann
 BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
+
+1)
+
+Fassung vom 8. September 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-16)
 
 9
 
