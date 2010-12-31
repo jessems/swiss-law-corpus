@@ -4,8 +4,8 @@ sr: "512.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/754"
 title: "Ordonnance du 5 décembre 2003 sur le tir hors du service (Ordonnance sur le tir)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le tir hors du service
 512.31
 
 (Ordonnance sur le tir)
-du 5 décembre 2003 (Etat le 1er janvier 2010)
+du 5 décembre 2003 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 63, al. 3 et 4, 125, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995
@@ -1143,10 +1143,11 @@ d’un usage abusif de son arme, le commandant d’arrondissement ordonne la rep
 pour la lui remettre.
 2 Les autorités fédérales, cantonales et communales ainsi que les médecins et psy-
 
-chologues traitants ou experts doivent, s’ils ont connaissance d’éléments tels que
-ceux visés à l’al. 1, en informer immédiatement l’Etat-major de conduite de l’armée
-ou le Service médico-militaire. Les tireurs qui en ont connaissance peuvent
-s’adresser au comité de leur société de tir. Celui-ci prend immédiatement les mesures qui s’imposent.
+chologues traitants ou experts peuvent, s’ils ont connaissance d’éléments ou
+d’indications tels que ceux visés à l’al. 1, en informer l’Etat-major de conduite de
+l’armée ou le Service médico-militaire. Les tireurs qui ont connaissance d’une telle
+situation peuvent s’adresser au comité de leur société de tir. Dans les cas avérés,
+celui-ci prend immédiatement les mesures qui s’imposent.22
 3 L’Etat-major de conduite de l’armée peut, s’il a connaissance d’éléments tels que
 
 ceux visés à l’al. 1, ordonner au commandant d’arrondissement de procéder à la
@@ -1183,15 +1184,17 @@ Art. 56
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 février 1991 sur le tir hors du service22 est abrogée.
-
+L’ordonnance du 27 février 1991 sur le tir hors du service23 est abrogée.
 21
 22
+23
 
 16
 
 Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6497).
+Nouvelle teneur selon le ch. I 11 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv.
+2011 (RO 2010 5971).
 [RO 1991 662, 1996 759, 1997 2624]
 
 Tir hors du service - O
@@ -1202,19 +1205,16 @@ Art. 57
 
 Modification du droit en vigueur
 
-L’ordonnance du 10 novembre 1993 sur l’assurance militaire23 est modifiée comme
-suit:
-Art. 4
-...
+...24
 Art. 58
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-23
+24
 
-RS 833.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+La modification peut être consultée au RO 2003 5119.
 
 17
 
