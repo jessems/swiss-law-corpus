@@ -3,86 +3,62 @@ jurisdiction: "NW"
 number: "313.71_Anhang"
 title: "Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens (Anhang)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/66224/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/66230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12850"
 format: "pdf"
 ---
 
-313.71_Anhang 1
+Vereinbarung Berufe Gesundheitswesen
+
+Anhang 313.71
+
+ANHANG1
+Beitrag
+2011
+
 I.
-
-Beitrag 2009
-
-–
+-
 
 Berufsschule für Gesundheits- und Krankenpflege Zug
-
-13'580.–
-
-–
-
-Ausbildungszentrum Gesundheitsberufe Luzern DN II
-
-13'580.–
-
-–
-
-Klinikschule der Psychiatrischen Klinik Oberwil/Zug
-
-13'580.–
-
-–
-
-Schule für Gemeindekrankenpflege Wilen / Sarnen
-
-13'580.–
-
 Höhere Fachschule Gesundheit Zentralschweiz,
-Kompetenzzentren Luzern, Zug und Wilen / Sarnen
+Ausbildung Gesundheits- und Krankenpflege DN II
 
+II.
+III.
+-
+
+13'580.–
+13'580.–
+
+Höhere Fachschule Gesundheit Zentralschweiz, Luzern
+Ausbildung Pflegefrau/-mann HF (2-5 Jahre)
 14'180.–
-
-Schule für Pflegeassistenz Luzern
+Berufsbildungszentrum Gesundheit und Soziales Luzern, Ausbildung Pflegeassistenz (1 Jahr)
 
 7'280.–
 
-Schule für Physiotherapie Luzern
-
-16'910.–
-
-Schule für bioanalytische Analytiker/in HF Luzern
-
-15'240.–
-
-II.
-–
-III.
-–
 IV.
-–
+Höhere Fachschule Gesundheit Zentralschweiz, Ausbildung Biomedizinische Analytik HF
+
+20‘000.--
+
 V.
-–
-VI.
-–
+-
 
-Berufsfachschule Fachangestellte Gesundheit FAGE
---
-
+Berufsfachschule Fachangelstellte Gesundheit FAGE
 Nachholbildung FAGE (GIBZ Zug)
 
-6'000.–
+7‘100.--
 
-Für die modularisierte Nachholbildung werden insgesamt höchstens drei Jahresbeiträge in Rechnung gestellt.
-VII.
-–
-
-Orthoptik-Ausbildung
-
-Es ist ein Schulgeld in gleicher Höhe zu entrichten, wie es die Deutschschweizer Schule für Orthoptik St. Gallen für
-Luzerner Schülerinnen in Rechnung stellt.
-Endnoten
+Für die modularisierte Nachholbildung werden insgesamt
+höchstens drei Jahresbeiträge in Rechnung gestellt.
+______________________
 1
 
-Fassung gemäss Beschluss der ZGDK vom 19. September 2008, A 2009, 49; in Kraft seit 1. Januar 2009; vom
-Regierungsrat genehmigt am 05. Januar 2009
+Fassung gemäss Beschluss der ZGDK vom 16. September 2010, A 2010, 2051; vom
+Regierungsrat genehmigt am 16. November 2010
+
+Stand: 1. Januar 2011
+
+7
