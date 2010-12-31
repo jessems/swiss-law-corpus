@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "221.313"
 title: "LOI d'application de la loi fédérale du 4 octobre 1985 sur le bail à ferme agricole"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/88951520-4ebf-4c78-822d-f2277a6711b9/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/221.313?id=169a0482-a155-4c64-8954-60a66a5025ec"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22796"
 format: "portal-html"
 ---
@@ -95,6 +95,12 @@ décrète
 
 <sup>1</sup> La durée initiale des baux à ferme portant sur des vignes et des champs de pieds-mère est de douze ans au moins.
 
+###### Art. 12a Emphytéose[^5]
+
+<sup>1</sup> Le bail à ferme agricole portant sur des vignes, des arbres fruitiers ou d'autres cultures spéciales, attaché à un droit de superficie principal (art. 678, al. 3 CC[^6] ) ou le droit de superficie sur de telles cultures qui doit être assimilé à un bail à ferme agricole (art. 1, al. 2 LBFA[^1] ) est réputé avoir la même durée que le droit de superficie convenu entre parties.
+
+<sup>2</sup> Il n'est pas tacitement prolongé selon l'article 8, alinéa 1, lettre b) LBFA.
+
 # Chapitre IV Autorités compétentes (art. 53 LBFA)
 
 ###### Art. 13 Commission d'affermage – a) Attributions
@@ -108,15 +114,15 @@ décrète
 - e. statuer sur l'opposition contre le fermage d'un immeuble (art. 43 et 44 LBFA)
 - f. rendre une décision en constatation (art. 49 LBFA).
 
-###### Art. 14 b) Composition[^5]
+###### Art. 14 b) Composition[^7]
 
 <sup>1</sup> La Commission d'affermage se compose de cinq à sept membres nommés par le Conseil d'Etat pour la durée d'une législature, dont au moins un représentant des bailleurs et un représentant des fermiers. La commission s'adjoint un secrétaire-juriste pour la rédaction de ses décisions.
 
 <sup>2</sup> La Commission d'affermage délibère valablement dès que trois de ses membres sont présents.
 
-###### Art. 15 Département en charge de l'agriculture[^6]
+###### Art. 15 Département en charge de l'agriculture[^8]
 
-<sup>1</sup> Le Département en charge de l'agriculture[^1] est l'autorité compétente pour :
+<sup>1</sup> Le Département en charge de l'agriculture[^9] est l'autorité compétente pour :
 
 - a. former opposition contre l'affermage complémentaire (art. 33, al. 4 LBFA[^1] ) ;
 - b. donner un préavis à la Commission d'affermage quant à l'approbation du fermage d'une entreprise (art. 42 et 44 LBFA) ;
@@ -127,9 +133,9 @@ décrète
 
 <sup>3</sup> Le Département en charge de l'agriculture peut déléguer à une organisation professionnelle agricole, par convention, les tâches administratives liées à l'activité de la Commission d'affermage.
 
-###### Art. 16 …[^7]
+###### Art. 16 …[^10]
 
-###### Art. 17 …[^8]
+###### Art. 17 …[^11]
 
 ###### Art. 18 Commission préfectorale de conciliation – a) Attribution
 
@@ -143,7 +149,7 @@ décrète
 
 ###### Art. 20 Autorité judiciaire
 
-<sup>1</sup> Les litiges relevant de l'autorité judiciaire sont tranchés par le président du tribunal d'arrondissement[^9] , quelle que soit la valeur litigieuse.
+<sup>1</sup> Les litiges relevant de l'autorité judiciaire sont tranchés par le président du tribunal d'arrondissement , quelle que soit la valeur litigieuse.
 
 # Chapitre V Procédure (art. 47 LBFA)
 
@@ -151,69 +157,49 @@ décrète
 
 <sup>1</sup> Pour saisir la Commission d'affermage, la partie requérante adresse à son président une requête écrite et motivée.
 
-###### Art. 22[^10]
+###### Art. 22[^12]
 
 <sup>1</sup> La Commission d'affermage ordonne les mesures d'instruction qu'elle juge utiles, faisant notamment procéder d'office aux expertises nécessaires.
 
 <sup>2</sup> Pour les requêtes concernant le fermage d'une entreprise, elle demande un préavis au Département en charge de l'agriculture .
 
-###### Art. 23[^11]
+###### Art. 23[^13]
 
 <sup>1</sup> Le recours doit être interjeté par acte écrit, adressé en trois exemplaires à la Commission d'affermage dans les trente jours suivant la notification de la décision (art. 50, al. 1, LBFA[^1] ).
 
 <sup>2</sup> L'acte de recours doit être motivé; il indique les conclusions du ou des recourants et les mesures complémentaires d'instruction requises.
 
-###### Art. 24 …[^12]
+###### Art. 24 …[^14]
 
-###### Art. 25 …[^13]
+###### Art. 25 …[^15]
 
-###### Art. 26 …[^14]
+###### Art. 26 …[^16]
 
-###### Art. 27 …[^15]
+###### Art. 27 …[^17]
 
-###### Art. 28 …[^16]
+###### Art. 28 …[^18]
 
-###### Art. 29 …[^17]
+###### Art. 29 …[^19]
 
-###### Art. 30 Devant la commission préfectorale de conciliation[^18]
+###### Art. 30 Devant la commission préfectorale de conciliation[^20]
 
-<sup>1</sup> Les requêtes visant à prolonger le bail et relatives à l'exercice du droit de préaffermage doivent être adressées au préfet du district du lieu de situation de l'immeuble ou du domicile ou du siège du défendeur dans les délais prescrits (art. 26 LBFA et 7 de la présente loi).
+<sup>1</sup> En matière de baux à ferme agricoles, la tentative de conciliation s'opère devant la commission préfectorale de conciliation.
 
-<sup>2</sup> Le dépôt de la requête en prolongation de bail suspend les effets de la résiliation.
+<sup>2</sup> …
 
-###### Art. 31[^19]
+###### Art. 31 …[^21]
 
-<sup>1</sup> La séance de conciliation a lieu dans les trente jours dès le dépôt de la requête, sauf accord contraire de toutes les parties.
+###### Art. 32 …[^22]
 
-<sup>2</sup> La commission préfectorale peut exiger la production de toutes les pièces utiles à l'examen de la cause.
+###### Art. 33 b) Autres litiges[^23]
 
-<sup>3</sup> Après avoir entendu les parties, elle peut se retirer ou suspendre la séance pour préparer une proposition de conciliation.
+<sup>1</sup> Les litiges afférant au droit de préaffermage (art. 4 et suivants) sont tranchés par le président du tribunal d'arrondissement qui peut s'adjoindre le concours de deux experts pour le jugement au fond.
 
-<sup>4</sup> La procédure est gratuite.
-
-<sup>5</sup> Si la conciliation échoue, le préfet transmet d'office la cause au président du tribunal d'arrondissement à bref délai.
-
-<sup>6</sup> Les articles 5, alinéa 1bis et 9 à 21a de la loi du 12 mai 1982 fixant la procédure dans les contestations relatives aux baux à loyer immobiliers et aux baux à ferme non agricoles sont applicables par analogie à la procédure devant la commission de conciliation en tant qu'ils ne dérogent pas aux règles de la présente loi.
-
-###### Art. 32 Procédure judiciaire[^20] – a) Prolongation du bail
-
-<sup>1</sup> Les règles du code de procédure civile relatives à la procédure sommaire sont applicables à la requête en prolongation du bail dans la mesure où la présente loi n'y déroge pas.
-
-<sup>2</sup> Sauf décision contraire du juge, la suspension des effets de la résiliation est maintenue durant la procédure judiciaire.
-
-<sup>3</sup> Les conclusions reconventionnelles ne sont pas admises.
-
-<sup>4</sup> Il n'y a pas de féries judiciaires.
-
-###### Art. 33 b) Autres litiges[^21]
-
-<sup>1</sup> Les autres litiges relevant du bail à ferme agricole sont instruits conformément aux règles de la procédure accélérée.
-
-<sup>2</sup> Le président peut faire appel à des experts.
+<sup>2</sup> Le for est fixé impérativement au lieu de situation de la partie économiquement la plus importante de l'entreprise agricole.
 
 # Chapitre VI Emoluments et frais administratifs
 
-###### Art. 34[^22]
+###### Art. 34[^24]
 
 <sup>1</sup> La Commission d'affermage perçoit un émolument de 20 à 500 francs, exceptionnellement jusqu'à 1000 francs.
 
@@ -225,11 +211,11 @@ décrète
 
 ###### Art. 36
 
-<sup>1</sup> Les témoins cités sont indemnisés conformément au tarif des frais judiciaires civils[^23] .
+<sup>1</sup> Les témoins cités sont indemnisés conformément au tarif des frais judiciaires civils[^25] .
 
-###### Art. 36a Dispositions transitoires[^24]
+###### Art. 36a Dispositions transitoires[^26]
 
-<sup>1</sup> Le découpage territorial prévu aux articles 1 à 11 de la loi du 30 mai 2006 sur le découpage territorial[^25] est applicable dès le 1er janvier 2008.
+<sup>1</sup> Le découpage territorial prévu aux articles 1 à 11 de la loi du 30 mai 2006 sur le découpage territorial[^27] est applicable dès le 1er janvier 2008.
 
 <sup>2</sup> Les causes pendantes à cette date sont transmises à la commission de conciliation compétente selon le nouveau découpage territorial
 
@@ -243,26 +229,27 @@ décrète
 [^2]: Historique: Modif. 3 du 17.09.2002 (Modification Al. 1; entrée en vigueur au 29.11.2002; Introduction Al. 2; entrée en vigueur au 29.11.2002)
 [^3]: Ordonnance du 14.11.2007 sur les contributions d'estivage (RS 910.133)
 [^4]: Historique: Modif. 4 du 19.12.2006 (Modification Art. 8; entrée en vigueur au 01.01.2007)
-[^5]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
-[^6]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008)
-[^7]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 16; entrée en vigueur au 01.07.1991)
-[^8]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 17; entrée en vigueur au 01.07.1991)
-[^9]: Mise à jour par loi du 17.05.1999 sur l'adaptation de la législation vaudoise ensuite de la réforme de l'organisation judiciaire (R 1999 159)
-[^10]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008)
-[^11]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 23; entrée en vigueur au 01.07.1991) / Modif. 2 du 27.02.1991 (Modification Art. 23; entrée en vigueur au 01.07.1991)
-[^12]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 24; entrée en vigueur au 01.07.1991)
-[^13]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 25; entrée en vigueur au 01.07.1991)
-[^14]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 26; entrée en vigueur au 01.07.1991)
-[^15]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 27; entrée en vigueur au 01.07.1991)
-[^16]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 28; entrée en vigueur au 01.07.1991)
-[^17]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 29; entrée en vigueur au 01.07.1991)
-[^18]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 16.12.2009 (Introduction Art. 12a; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011)
-[^19]: Historique: Modif. 5 du 12.12.2007 (Introduction Al. 6; entrée en vigueur au 01.01.2008) / Modif. 6 du 16.12.2009 (Introduction Art. 12a; entrée en vigueur au 01.01.2011; Abrogation Art. 31; entrée en vigueur au 01.01.2011)
-[^20]: Historique: Modif. 6 du 16.12.2009 (Introduction Art. 12a; entrée en vigueur au 01.01.2011; Abrogation Art. 32; entrée en vigueur au 01.01.2011)
-[^21]: Historique: Modif. 6 du 16.12.2009 (Introduction Art. 12a; entrée en vigueur au 01.01.2011; Modification Art. 33; entrée en vigueur au 01.01.2011)
-[^22]: Historique: Modif. 2 du 27.02.1991 (Abrogation Al. 2; entrée en vigueur au 01.07.1991)
-[^23]: Tarif du 28.09.2010 des frais judiciaires civils (BLV 270.11.5)
-[^24]: Historique: Modif. 5 du 12.12.2007 (Introduction Art. 36a; entrée en vigueur au 01.01.2008)
-[^25]: Loi du 30.05.2006 sur le découpage territorial (BLV 132.15)
-[^26]: Voir l'organigramme de l'Etat de Vaud
-[^27]: Code civil suisse du 10 décembre 1907, RS 210
+[^5]: Historique: Modif. 6 du 16.12.2009 (Introduction Art. 12a; entrée en vigueur au 01.01.2011)
+[^6]: Code civil suisse du 10 décembre 1907, RS 210
+[^7]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
+[^8]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008)
+[^9]: Voir l'organigramme de l'Etat de Vaud
+[^10]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 16; entrée en vigueur au 01.07.1991)
+[^11]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 17; entrée en vigueur au 01.07.1991)
+[^12]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008)
+[^13]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 23; entrée en vigueur au 01.07.1991) / Modif. 2 du 27.02.1991 (Modification Art. 23; entrée en vigueur au 01.07.1991)
+[^14]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 24; entrée en vigueur au 01.07.1991)
+[^15]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 25; entrée en vigueur au 01.07.1991)
+[^16]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 26; entrée en vigueur au 01.07.1991)
+[^17]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 27; entrée en vigueur au 01.07.1991)
+[^18]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 28; entrée en vigueur au 01.07.1991)
+[^19]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 29; entrée en vigueur au 01.07.1991)
+[^20]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011)
+[^21]: Historique: Modif. 5 du 12.12.2007 (Introduction Al. 6; entrée en vigueur au 01.01.2008) / Modif. 6 du 16.12.2009 (Abrogation Art. 31; entrée en vigueur au 01.01.2011)
+[^22]: Historique: Modif. 6 du 16.12.2009 (Abrogation Art. 32; entrée en vigueur au 01.01.2011)
+[^23]: Historique: Modif. 6 du 16.12.2009 (Modification Art. 33; entrée en vigueur au 01.01.2011)
+[^24]: Historique: Modif. 2 du 27.02.1991 (Abrogation Al. 2; entrée en vigueur au 01.07.1991)
+[^25]: Tarif du 28.09.2010 des frais judiciaires civils (BLV 270.11.5)
+[^26]: Historique: Modif. 5 du 12.12.2007 (Introduction Art. 36a; entrée en vigueur au 01.01.2008)
+[^27]: Loi du 30.05.2006 sur le découpage territorial (BLV 132.15)
+[^28]: Mise à jour par loi du 17.05.1999 sur l'adaptation de la législation vaudoise ensuite de la réforme de l'organisation judiciaire (R 1999 159)
