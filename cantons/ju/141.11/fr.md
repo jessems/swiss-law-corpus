@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "141.11"
 title: "Décret concernant l’admission au droit de cité communal et cantonal et la libération des liens de ce droit de cité"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/47365/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/47366/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8895"
 format: "pdf"
 ---
@@ -187,17 +187,17 @@ communal, ou la promesse d’admission de ressortissants d’autres
 cantons suisses ou de pays étrangers, a lieu dans les communes
 municipales et les communes mixtes par décision prise à la majorité de
 l’assemblée communale (art. 4, al. 1, LDC).
+
+3
+
+141.11
+
 2
 
 L’admission et la promesse d’admission au droit de cité communal
 peuvent d’ailleurs être mises par le règlement communal dans la
 compétence souveraine du conseil général (art. 74, al. 2, de la loi sur les
 communes6)).
-
-3
-
-141.11
-
 b) Dans les
 communes
 bourgeoises
@@ -244,8 +244,8 @@ pas eu lieu, l’acte d’admission prévu à l’article 11 du présent décret
 peut être délivré au candidat.
 2
 
-S’il s’agit d’une promesse d’admission en faveur d’un ressortissant d’un
-autre canton ou d’un étranger, on indiquera dans l’acte y relatif les
+S’il s’agit d’une promesse d’admission en faveur d’un ressortissant
+d’un autre canton ou d’un étranger, on indiquera dans l’acte y relatif les
 raisons justifiant la dispense de la condition du séjour de deux ans. Le
 postulant devra alors demander au Gouvernement cette dispense dans
 sa requête en obtention du droit de cité cantonal.
@@ -259,33 +259,33 @@ Art. 14 1 Si l’admission au droit de cité communal est promise
 gratuitement à un étranger au Canton, le conseil communal ou
 bourgeois devra demander lui-même au Gouvernement l’octroi du droit
 de cité cantonal (art. 19, al. 2, du présent décret).
-2
-
-II devra également produire les pièces prescrites par l’article 20 du
-présent décret, en quoi on pourra cependant faire abstraction de celles
-concernant les conditions de revenu et de fortune.
 
 4
 
 141.11
 
+2
+
+II devra également produire les pièces prescrites par l’article 20 du
+présent décret, en quoi on pourra cependant faire abstraction de celles
+concernant les conditions de revenu et de fortune.
 IV. Finance
 d'admission :
 1. Montant
 
 Art. 15 1 Pour l’admission ou la promesse d’admission au droit de cité,
 les communes municipales et les communes mixtes peuvent percevoir
-un émolument de naturalisation qui se monte à :14)
+un émolument de naturalisation qui se monte à :
 a)
 b)
 
 pour les étrangers de moins de 25 ans,
-par personne
+par personne :
 pour les étrangers de plus de 25 ans,
-par dossier
+par dossier :
 
-200 francs;
-500 à 1 000 francs.
+200 points;
+500 à 1 000 points.14)16)
 
 2
 
@@ -329,17 +329,17 @@ une demande écrite signée par le postulant ou son mandataire dûment
 autorisé. Si I’intéressé n’a pas l’exercice des droits civils, la demande
 sera signée par son représentant légal (art. 422, ch. 2, CC). Toutes
 procurations produites seront légalisées.
+
+5
+
+141.11
+
 2
 
 Dans le cas de la promesse d’admission au droit de cité communal
 faite gratuitement à un étranger au Canton, c’est le conseil communal ou
 bourgeois de la commune en cause qui présentera la susdite demande
 (voir art. 14 du présent décret).
-
-5
-
-141.11
-
 III. Pièces
 justificatives
 
@@ -397,15 +397,15 @@ qu’à la commune qui a accordé ou promis le droit de cité communal; en
 même temps, l’intéressé est invité à verser la taxe de naturalisation
 prévue à I’article 24, alinéa 2, et à faire la promesse solennelle
 conformément à l’article 23a du présent décret.
-2
-
-L’intéressé reçoit l’arrêté de naturalisation après s’être acquitté de la
-taxe de naturalisation et après avoir fait la promesse solennelle.
 
 6
 
 141.11
 
+2
+
+L’intéressé reçoit l’arrêté de naturalisation après s’être acquitté de la
+taxe de naturalisation et après avoir fait la promesse solennelle.
 4. Promesse
 solennelle
 a) Citoyens
@@ -432,29 +432,11 @@ citoyens."
 
 V. Finances
 
-Art. 2414) 1 L'émolument de naturalisation se monte à :
-a)
-b)
-
-pour les étrangers de moins de 25 ans,
-par personne
-pour les étrangers de plus de 25 ans,
-par dossier
-
-200 francs;
-500 à 1 000 francs.
-
-2
-
-L'émolument d'octroi du droit de cité cantonal à un citoyen suisse se
-monte à 100 francs.
-3
-
-Le Gouvernement arrête le montant de l'émolument dans les limites
-fixées aux alinéas 1 et 2. Il peut réduire le montant de l'émolument ou le
-remettre complètement si les circonstances le justifient.
+Art. 2414)16) L'émolument de naturalisation est déterminé conformément
+à la législation sur les émoluments.
 SECTION 3 : Registres du droit de cité communal et délivrance des
 papiers d'origine
+
 I. Registres du
 droit de cité
 communal
@@ -477,14 +459,14 @@ droit de cité communal dans la commune bourgeoise (art. 2, al. 1, LDC).
 
 La forme et la tenue du registre des bourgeois sont déterminées par le
 règlement bourgeoisial.
+Art. 279) 1 Les registres des bourgeois sont placés sous la surveillance
+de la Section de l’état civil et des habitants qui les inspectera
+périodiquement.
 
 7
 
 141.11
 
-Art. 279) 1 Les registres des bourgeois sont placés sous la surveillance
-de la Section de l’état civil et des habitants qui les inspectera
-périodiquement.
 2
 
 Si la Section de l’état civil et des habitants constate des irrégularités ou
@@ -540,14 +522,13 @@ Art. 359) 1 Pour être valable, l’acte d’origine doit être signé par le ma
 ou le président de la bourgeoisie et par le préposé au contrôle des
 habitants ou le teneur du registre des bourgeois; il doit être muni du
 sceau approprié.
+2
+
+L’acte d’origine est adressé au titulaire, sans légalisation.
 
 8
 
 141.11
-
-2
-
-L’acte d’origine est adressé au titulaire, sans légalisation.
 
 3
 
@@ -582,18 +563,8 @@ a délivrés; celle-ci en assure la destruction.
 
 7. Emoluments
 
-Art. 387) 1 Les émoluments dus pour la délivrance, le renouvellement et
-l’annulation des actes d’origine sont fixés par décrets du Parlement.
-2
+Art. 387)17)
 
-Les émoluments sont indexés à l’indice 124,7 points OFIAMT de
-décembre 1982 et sont adaptés à l’évolution du coût de la vie;
-l’adaptation est calculée à la fin de chaque année; dès l’année suivante,
-elle n’est répercutée que par franc(s).
-3
-
-Le Gouvernement adapte le montant des émoluments par voie
-d’arrêté.
 8. Tenue du
 registre
 a) Principe
@@ -609,15 +580,15 @@ Art 39a8) 1 En cas de pluralité de droits de cité, chaque commune
 d’origine reçoit communication de la délivrance de l’acte d’origine et
 inscrit celui-ci dans son registre en indiquant la date de délivrance et la
 commune d’émission.
+2
+
+Toute mention (restitution, annulation ou perte, etc.) est communiquée
+aux différents lieux d’origine.
 
 9
 
 141.11
 
-2
-
-Toute mention (restitution, annulation ou perte, etc.) est communiquée
-aux différents lieux d’origine.
 9. Départ à
 l'étranger
 
@@ -692,8 +663,8 @@ de cité communal, lorsque l’intéressé justifie :
 bénéfice d’une promesse d’admission (art. 9, al. 2, LDC).
 2
 
-Les prescriptions des articles 41, alinéas 2 et 3, et 42 du présent décret
-sont applicables par analogie.
+Les prescriptions des articles 41, alinéas 2 et 3, et 42 du présent
+décret sont applicables par analogie.
 2. En cas de
 renonciation à
 cette nationalité
@@ -730,7 +701,6 @@ vigueur
 Art. 48 Le Gouvernement fixe la date de l’entrée en vigueur13) du
 présent décret.
 Delémont, le 6 décembre 1978
-
 AU NOM DE L’ASSEMBLEE CONSTITUANTE
 DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
@@ -744,8 +714,7 @@ Le secrétaire général : Joseph Boinay
 
 RS 143.12
 Nouvelle teneur du préambule selon le ch. l du décret du 10 mai 1984, en vigueur
-er
-depuis le 1 juillet 1984
+depuis le 1er juillet 1984
 3)
 RSJU 101
 4)
@@ -755,36 +724,38 @@ RS 210
 6)
 RSJU 190.11
 7)
-er
-Nouvelle teneur selon le ch. l du décret du 10 mai 1984, en vigueur depuis le 1
+Nouvelle teneur selon le ch. l du décret du 10 mai 1984, en vigueur depuis le 1er
 juillet 1984
 8)
-er
-Introduit par le ch. l du décret du 10 mai 1984, en vigueur depuis le 1 juillet 1984
+Introduit par le ch. l du décret du 10 mai 1984, en vigueur depuis le 1er juillet 1984
 9)
 Nouvelle teneur selon la section 1 du décret du 14 décembre 1994 modifiant la
 répartition des tâches et des charges entre l'Etat et les communes, en vigueur
-er
-depuis le 1 janvier 1995
+depuis le 1er janvier 1995
 10)
 RSJU 212.121
 11)
 Abrogés par la section 1 du décret du 14 décembre 1994 modifiant la répartition des
-er
-tâches et des charges entre I’Etat et les communes, en vigueur depuis le 1 janvier
+tâches et des charges entre I’Etat et les communes, en vigueur depuis le 1er janvier
 1995
 12)
 RS 141.0
 13) er
 1 janvier 1979
 14)
-er
-Nouvelle teneur selon le ch. l du décret du 23 octobre 2002, en vigueur depuis le 1
+Nouvelle teneur selon le ch. l du décret du 23 octobre 2002, en vigueur depuis le 1er
 janvier 2003
 15)
-er
-Abrogé par le ch. l du décret du 23 octobre 2002, en vigueur depuis le 1 janvier
+Abrogé par le ch. l du décret du 23 octobre 2002, en vigueur depuis le 1er janvier
 2003
+16)
+Nouvelle teneur selon l'article 30, alinéa 2, lettre a, du décret du 24 mars 2010 fixant
+les émoluments de l'administration cantonale (RSJU 176.21), en vigueur depuis le
+1er janvier 2011
+17)
+Abrogé par l'article 30, alinéa 2, lettre a, du décret du 24 mars 2010 fixant les
+émoluments de l'administration cantonale (RSJU 176.21), en vigueur depuis le
+1er janvier 2011
 2)
 
 12
