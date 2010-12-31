@@ -3,420 +3,367 @@ jurisdiction: "GR"
 number: "835.100"
 title: "Gesetz über die Vergütung nicht versicherbarer Elementarschäden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41188/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/263413/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7886"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-835.100
-
-Lescha davart l'indemnisaziun da donns elementars
-betg assicurabels (LIDE)
-acceptada dal pievel ils 23 da settember 1984 1)
-
-I.
-
-Disposiziuns generalas
-
-Art. 1
-Per l'indemnisaziun da donns elementars betg assicurabels da bains immo- Intent
-bigliars e da cultivaziuns che sa furman entras eveniments extraordinaris
-da la natira endrizza il chantun ina cassa per donns elementars in fond per
-agid d'urgenza agiuntà
-Art. 2
-La "cassa per donns elementars dal chantun Grischun", numnada suandan- Cassa per donns
-tamain cassa, è ina instituziun autonoma da dretg public cun sedia a Cuira. elementars
-Art. 3
-1
-La regenza surveglia la cassa.
-
-Surveglianza
-
-Art. 4
-1
-Organisaziun
-Organs da la cassa èn:
-a) organs e lur
-a) la cumissiun administrativa
-elecziun
-b) il secretariat
-c) l'organ da controlla.
-2
-Il cussegl grond designescha il secretariat. El po delegar quel cumplainamain u parzialmain ad ina instituziun chantunala u ad in uffizi chantunal.
-3
-La regenza elegia la cumissiun administrativa sco er l'organ da controlla.
-Art. 5
-1
-b) cumpetenzas
-La cassa maina in agen quint.
-2
-Dal rest circumscriva il cussegl grond las cumpetenzas dals organs da la
-cassa, uschenavant ch'ellas n'èn betg fixadas en la lescha.
-Art. 6
-Per obligaziuns stat la cassa bun mo cun sia atgna facultad.
-
-c) responsabladad
-
-1) M dals 14 da november 1983, 221; PCG 1992/84, 577
-
-1-1-2007
-
-1
-
-835.100
-
-Lescha davart l'indemnisaziun da donns elementars betg assicurabels
-
-d) rapport e quint
-annual
-
-Art. 7
-1
-La regenza approva il rapport ed il quint annual.
-2
-La cassa sto rapportar al cussegl grond annualmain davart la gestiun ed il
-quint.
-
-Art. 8
-e) investiziun dals 1 Ils meds finanzials da la cassa e dal fond per agid d'urgenza ston vegnir
-meds finanzials
-investids en moda segira.
-2
-Las investiziuns tar il chantun vegnan tschainsidas cul medem pertschient sco las hipotecas per l'agricultura en emprim rang da la banca
-chantunala.
-
-II.
-Dretg
-
-Donns cun dretg
-d'indemnisaziun
-
-2
-
-Indemnisaziuns
-
-Art. 9
-1
-Da princip ha il proprietari da l'object donnegià il dretg d'indemnisaziun.
-2
-Il locatari, il fittadin u l'autorisà d'exequir il dretg da construcziun ha il
-dretg d'indemnisaziun enstagl dal proprietari, sche quest dretg al cumpeta
-tenor lescha u contract.
-Art. 10
-L'indemnisaziun sa referescha a donns ch'èn vegnids chaschunads tras
-stempraus, auas grondas, inundaziuns, lavinas, pressiun da la naiv, sbuvaditschs, bovas e chametgs (senza fieu) vi da bains immobigliars e vi da
-cultivaziuns.
-2
-Resguardads vegnan donns vi da:
-a) bains immobigliars, cun exclusiun dals edifizis erigids sisur, dals objects sumegliants ad edifizis e dals bains movibels;
-b) indrizs per lur acces e per lur segirtad, sch'els n'èn betg assicurabels;
-c) pumers, nuschers, chastagners, vits, chaglias da pumaraida, plantas e
-chaglias decorativas, chaglias da flurs e autras plantas cultivadas;
-d) guaud, sche pli che 20 pertschient da la provisiun da laina existenta
-per parcella è vegnida donnegiada;
-e) creschientscha da l'erva, graun, legums, puma, pumaraida, tubac ed
-autras cultivaziuns agriculas, sch'ellas èn il mument dal donn anc
-betg vegnidas tagliadas, prendidas or da la terra u giu da las plantas,
-giu da las rits e giu da las chaglias;
-f) bains immobigliars ed implants tecnic-culturals d'associaziuns en il
-senn da l'artitgel 7 alinea 1 da la lescha da meglieraziun dal chantun
-Grischun.
-1
-
-1-1-2007
-
-Lescha davart l'indemnisaziun da donns elementars betg assicurabels
-
-835.100
-
-Art. 11
-1
-Donns senza
-Betg indemnisads vegnan donns:
-dretg
-a) che na cuntanschan betg ina summa minimala fixada dal cussegl d'indemnisaziun
-grond;
-b) vi da proprietad ed en l'obligaziun da mantegniment da la confederaziun, dals chantuns, da las vischnancas e d'autras corporaziuns da
-dretg public. Exclus èn donns vi da cultivaziuns sin bains immobigliars ch'èn affitads a persunas dal dretg privat;
-c) ch'eran da prevair e che avessan pudì vegnir impedids cun prender a
-temp mesiras da defensiun raschunaivlas;
-d) che n'èn betg vegnids chaschunads tras ina influenza d'ina vehemenza
-extraordinaria u che derivan d'ina influenza evitabla, particularmain
-donns en consequenza da lavur u da construcziun manglusa sco er en
-consequenza da tgira manglusa u da mantegniment manglus, en
-consequenza d'ina metoda da cultivaziun u da racolta nunadattada sco
-er donns vi da cultivaziuns ordaifer da la perioda da vegetaziun;
-e) ch'èn resultads en consequenza da moviments dal terratsch artifizials
-u d'autras influenzas umanas, directas u indirectas;
-f) che derivan d'ina canalisaziun manglusa e da midadas betg
-confurmas als fatgs dal curs d'aua, da lingias d'aua ruttas ni che
-perdan, da fermadas artifizialas u d'auters implants idraulics.
-2
-Betg indemnisadas vegnan ultra da quai expensas da mesiras per evitar
-donns.
-
-III.
-
-Stimaziun dal donn
-
-Art. 12
-1
-La stimaziun dals donns succeda confurm al senn tenor las directivas dal Princips da
-stimaziun
-fond svizzer per agid en cas da donns elementars betg assicurabels.
-2
-Las lavurs da reconstrucziun ston en general ed uschè lunsch ch'igl è
-cumportabel vegnir exequidas dals donnegiads cun agens meds.
-
-IV.
-
-Princips d'indemnisaziun
-
-Art. 13
-1
-Per cumplettar las contribuziuns dal fond svizzer per agid en cas da Tariffa
-donns elementars betg assicurabels conceda la cassa ina indemnisaziun da d'indemnisaziun
-maximalmain 50 pertschient dal donn imputabel. Ensemen cun autras
-contribuziuns na dastga l'indemnisaziun betg surpassar 90 pertschient dal
-donn imputabel.
-2
-Las contribuziuns tenor la lescha u tenor in contract da terzas persunas
-han la precedenza avant quellas da la cassa.
-
-1-1-2007
-
-3
-
-835.100
-
-Indemnisaziun da
-valur reducida
-
-Lescha davart l'indemnisaziun da donns elementars betg assicurabels
-
-Art. 14
-Ina indemnisaziun da valur reducida po vegnir concedia, sche:
-a) ina reparatura n'è betg pussaivla u betg necessaria confurm a l'utilisaziun fin uss;
-b) ils custs da reparatura èn sproporziunads cumpareglià cun il retgav
-enfin uss u cun la valita da la chaussa.
-
-V.
-Annunzia da
-donn, perdita
-
-Obligaziun da
-diminuir il donn
-
-Decisiun
-d'indemnisaziun
-
-Motivs da refusa
-
-4
-
-Procedura en cas da donn
-
-Art. 15
-Il donn sto vegnir annunzià suenter ch'el è vegnì constatà immediatamain
-a l'uffizi da stimaziun cumpetent. Dretgs d'indemnisaziun che na vegnan
-betg fatgs valaivels entaifer in onn dapi ch'il cas da donn è succedì, èn
-perdids.
-Art. 16
-1
-En il cas da donn èn ils autorisads da far pretensiuns obligads da prender
-tut las mesiras imputablas ch'èn addattadas per tegnair il donn uschè pitschen sco pussaivel.
-2
-La cassa indemnisescha ils custs che resultan per quai tenor la tariffa da
-l'artitgel 13. Exclusas èn expensas da mesiras ch'èn evidentamain incunvegnentas.
-3
-Sch'il donnegià violescha l'obligaziun da diminuir il donn, na vegn betg
-indemnisà il donn supplementar chaschunà tras quai.
-Art. 17
-Il secretariat fixescha l'indemnisaziun. La stimaziun da l'uffizi da stimaziun al serva latiers sco basa.
-Art. 18
-Il secretariat po refusar ina indemnisaziun cumplettamain u per part, sche:
-a) l'annunzia da donn succeda pir suenter la reparaziun dal donn;
-b) l'annunzia da donn na vegn betg fatga a savair a temp cun l'intent
-d'engrevgiar u d'impedir d'eruir la raschun dal donn u da l'autezza dal
-donn;
-c) l'autorisà da far pretensiuns fa midadas vi da la chaussa donnegiada
-che na servan betg a la reducziun dal donn, e quai senza il consentiment da l'uffizi da stimaziun cumpetent;
-d) i vegnan fatgas sapientivamain indicaziuns faussas en l'annunzia dal
-donn.
-
-1-1-2007
-
-Lescha davart l'indemnisaziun da donns elementars betg assicurabels
-
-Art. 19
-Ils custs da la stimaziun da donn paja la cassa.
-
-VI.
-
-835.100
-
-Custs da
-stimaziun
-
-Finanziaziun da la cassa
-
-Art. 20
-1
-Taxas e
-A la cassa fluescha mintg'onn:
-contribuziuns a la
-a) ina taxa per ils bains immobigliars che giaschan en il chantun e ch'èn cassa
-cumpigliads tenor ils artitgels 10 ed 11 en la legitimaziun
-d'indemnisaziun da maximalmain
-– 2 raps per fr. 1 000 da la summa da l'assicuranza d'edifizis dals
-edifizis assicurads e dals objects sumegliants ad edifizis per
-bains immobigliars betg surbajegiads;
-– 1 promil da la valur da taglia sin la facultad, senza deducziun
-dals daivets, per bains immobigliars betg surbajegiads.
-Obligads da pajar taxas èn ils proprietaris dals bains immobigliars, tar
-bains immobigliars surbajegiads en il dretg da construcziun ils autorisads dal dretg da construcziun;
-b) ina contribuziun dal chantun;
-c) autras contribuziuns sco er donaziuns ed iertas;
-d) il tschains da la reserva per donns.
-2
-Il cussegl grond fixescha l'autezza da la taxa en il rom da alinea 1. El Autezza da la
-da la
-fixescha plinavant mintgamai ina taxa minimala per proprietari e per taxa
-contribuziun dal
-vischnanca da domicil dal bain immobigliar.
-chantun
-3
-Il cussegl grond fixescha plinavant la contribuziun dal chantun.
-4
-La taxa e las contribuziuns ston vegnir fixadas resguardond ils ulteriurs
-retgavs uschia che las entradas tanschan per pajar tut las expensas e per
-augmentar commensuradamain la reserva per donns.
-Art.
-
-21 1)
-
-Art. 22
-In avanzament dal quint da manaschi sto per regla vegnir repartì per dus Applicaziun da
-l'avanzament
-terzs a la reserva per donns e per in terz al fond per agid d'urgenza.
-Art. 23
-Sch'ils meds disponibels na tanschan tar donns extraordinaris betg per cu- Donns
-vrir il basegn, po il manco vegnir emprestà dal chantun. L'emprest sto ve- extraordinaris
-gnir tschainsì cun il medem pertschient sco las ipotecas per l'agricultura
-en emprim rang da la banca chantunala e vegnir restituì a donn e cust dals
-avanzaments dal manaschi.
-1) abolì tenor l'art. 163 cifra 7 LItCCS
-
-1-1-2007
-
-5
-
-835.100
-
-Lescha davart l'indemnisaziun da donns elementars betg assicurabels
-
-VII.
-Fond per agid
-d'urgenza
-
-Contribuziuns per
-agid d'urgenza
-
-Contribuziuns en cas d'urgenza
-
-Art. 24
-Per impedir situaziuns d'urgenza senza culpa che resultan d'eveniments
-natirals, vegn augmentà in fond per agid d'urgenza.
-Art. 25
-1
-La regenza dispona dal fond per agid d'urgenza. Ella fixescha il tip e la
-dimensiun da la contribuziun en il singul cas; il donnegià e la cassa ston
-vegnir tadlads avant.
-2
-En situaziuns d'urgenza pon contribuziuns er vegnir concedidas a mesiras per prevegnir a donns.
-3
-Las contribuziuns tenor ils alineas 1 e 2 vegnan concedidas senza resguard sin la natira giuridica dals retschaviders.
-
-VIII. Finanziaziun dal fond per agid d'urgenza
-Contribuziuns
-
-Art. 26
-1
-Al fond per agid d'urgenza vegnan per regla affluids mintg'onn ils suandants meds:
-a) in terz da l'avanzament dal quint da manaschi da la cassa tenor l'artitgel 22;
-b) ina contribuziun dal chantun;
-c) ina contribuziun da la banca chantunala;
-c) autras contribuziuns sco er donaziuns ed iertas;
-e) ils tschains dal fond per agid d'urgenza.
-2
-Il cussegl grond fixescha la contribuziun dal chantun.
-
-IX.
-Protesta
-
-Meds legals
-
-Art. 27
-1 1)
-Cunter disposiziuns dal secretariat pon ins far protesta en scrit tar quel
-entaifer 30 dis dapi la communicaziun.
-2
-En la protesta ston vegnir circumscrittas e motivadas las midadas
-pretendidas.
-
-1) versiun
-
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3327; entrà en vigur il 1. da schaner 2007
-
-6
-
-1-1-2007
-
-Lescha davart l'indemnisaziun da donns elementars betg assicurabels
-
-835.100
-
-Art. 28 1)
-Decisiuns da protesta pon vegnir contestadas tar la dretgira administrativa Recurs
-cun recurs entaifer 30 dis dapi la communicaziun.
-
-X.
-
-Disposiziuns finalas e transitorias
-
-Art. 29
-Il cussegl grond relascha in'ordinaziun executiva. 2)
-
-Ordinaziun
-executiva
-
-Art. 30
-Cun l'entrada en vigur da questa lescha vegn la lescha davart l'indemnisa- Aboliziun dal
-ziun da donns elementars betg assicurabels dals 4 d'october 1959 3) abo- dretg vertent
-lida.
-Art. 31
-Ils cas da donn ch'èn succedids avant l'entrada en vigur 4) da questa lescha Relaziun cun il
-dretg vertent
-vegnan reglads tenor il dretg vertent.
-Art. 32
-Or dal fond per donns elementars vegnan mess 1'000'000 francs en il fond Fonds vertents
-per agid d'urgenza. Il rest sco er la reserva per la gulivaziun da donns van
-en la reserva per donns da la cassa.
-Art. 33
-La regenza fixescha il termin da l'entrada en vigur 5) da questa lescha.
-
-Entrada en vigur
-
-1) versiun
-
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3327; entrà en vigur il 1. da schaner 2007
-2) DG 835.110
-3) CUL 1959, 73
-4) messa en vigur cun CR 10 d'october 1984 per il 1. da schaner 1985
-5) messa en vigur cun CR dals 10 d'october 1984 per il 1. da schaner 1985
-1-1-2007
-
-7
+Lescha davart l'indemnisaziun da donns elementars betg assicurabels (LIDE)
+
+dals 23-09-1984 (versiun dals 01-01-2011)
+
+acceptada dal pievel ils 23 da settember 1984[^1]
+
+# 1. Disposiziuns generalas
+
+###### Art. 1 Intent
+
+<sup>1</sup> Per l'indemnisaziun da donns elementars betg assicurabels da bains immobigliars e da cultivaziuns che sa furman entras eveniments extraordinaris da la natira endrizza il chantun ina cassa per donns elementars ed in fond per agid d'urgenza agiuntà.
+
+###### Art. 2 Cassa per donns elementars
+
+<sup>1</sup> La "cassa per donns elementars dal chantun Grischun", numnada suandantamain cassa, è ina instituziun autonoma da dretg public cun sedia a Cuira.
+
+###### Art. 3 Surveglianza
+
+<sup>1</sup> En spezial è la regenza cumpetenta per: \*
+
+- a) eleger las commembras ed ils commembers da la cumissiun administrativa e designar il presidi;
+- b) eleger il post da revisiun;
+- c) designar il secretariat;
+- d) fixar ils princips dal rendaquint da la cassa;
+- e) approvar il rapport annual ed il quint annual da la cassa;
+- f) approvar l'indemnisaziun da la cumissiun administrativa.
+
+<sup>2</sup> Il rapport annual ed il quint annual ston vegnir suttamess al cussegl grond per laschar prender enconuschientscha. \*
+
+###### Art. 4 Organs
+
+<sup>1</sup> Organs da la cassa èn: \*
+
+- a) la cumissiun administrativa;
+- b) la direcziun;
+- c) il post da revisiun.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+###### Art. 5 \* Cumissiun administrativa
+
+<sup>1</sup> La cumissiun administrativa sa cumpona d'ina presidenta u d'in president e da quatter fin sis ulteriuras commembras ed ulteriurs commembers.
+
+<sup>2</sup> En spezial ha ella las suandantas incumbensas:
+
+- a) elecziun e surveglianza da la direcziun;
+- b) approvaziun dal preventiv e deliberaziun dal rapport annual e dal quint annual per mauns da la regenza;
+- c) relasch da directivas davart las finamiras ed ils princips sco er davart la procedura per constituir las retenziuns e las reservas;
+- d) relasch da disposiziuns cumplementaras davart l'organisaziun e davart la gestiun da la cassa.
+
+###### Art. 5a \* Direcziun
+
+<sup>1</sup> La direcziun è cumpetenta per tut las fatschentas che na tutgan betg a la cumpetenza d'auters organs.
+
+###### Art. 5b \* Post da revisiun
+
+<sup>1</sup> Il post da revisiun po sa cumponer d'ina u da pliras persunas ubain d'ina persuna giuridica.
+
+<sup>2</sup> El controllescha, sche la contabilitad e sch'il quint annual correspundan a las pretensiuns legalas, e fa in rapport a la cumissiun administrativa ed a la regenza.
+
+###### Art. 6 Responsabladad \*
+
+<sup>1</sup> Per obligaziuns stat la cassa bun mo cun sia atgna facultad.
+
+###### Art. 7 \*…
+
+###### Art. 8 \*…
+
+# 2. Indemnisaziuns
+
+###### Art. 9 Dretg
+
+<sup>1</sup> Da princip ha la proprietaria u il proprietari da l'object donnegià il dretg d'indemnisaziun.
+
+<sup>2</sup> La locataria u il locatari, la fittadina u il fittadin ubain la persuna ch'è autorisada d'exequir il dretg da construcziun ha il dretg d'indemnisaziun empè da la proprietaria u dal proprietari, sche quest dretg tutga ad ella u ad el tenor lescha u contract.
+
+###### Art. 10 Donns cun dretg d'indemnisaziun
+
+<sup>1</sup> L'indemnisaziun sa referescha a donns ch'èn vegnids chaschunads tras orcans, auas grondas, inundaziuns, lavinas, pressiun da la naiv, sbuvaditschs, bovas e chametgs (senza fieu) vi da bains immobigliars e vi da cultivaziuns.
+
+<sup>2</sup> Resguardads vegnan donns vi da:
+
+- a) bains immobigliars, cun exclusiun dals edifizis erigids sisur, dals objects sumegliants ad edifizis e dals bains movibels;
+- b) indrizs per lur acces e per lur segirtad, sch'els n'èn betg assicurabels;
+- c) pumers, nuschers, chastagners, vits, chaglias da pumaraida, plantas e chaglias decorativas, chaglias da flurs ed autras plantas cultivadas;
+- d) guaud, sche passa 20 pertschient da la provisiun da laina existenta per parcella è vegnida donnegiada;
+- e) \* la creschientscha da l'erva, sch'ella n'era anc betg vegnida tagliada il mument dal donn e sch'igl è stà pertutgà passa 10 pertschient da l'entira surfatscha verda;
+- f) \* las ulteriuras culturas agriculas, sch'ellas n'eran betg gia racoltadas il mument dal donn e, sch'i n'è betg usità d'assicurar ina perdita da la racolta;
+- g) \* bains immobigliars ed implants tecnic-culturals d'associaziuns en il senn da la lescha da meglieraziun dal chantun Grischun.
+
+###### Art. 11 Donns senza dretg d'indemnisaziun
+
+<sup>1</sup> Betg indemnisads vegnan donns:
+
+- a) \* che na cuntanschan betg ina summa minimala fixada da la regenza, maximalmain dentant 500 francs;
+- b) vi da proprietad ed en l'obligaziun da mantegniment da la confederaziun, dals chantuns, da las vischnancas e d'autras corporaziuns da dretg public. Exclus èn donns vi da cultivaziuns sin bains immobigliars ch'èn affitads a persunas dal dretg privat;
+- c) ch'eran da prevair e che avessan pudì vegnir impedids cun prender a temp mesiras da defensiun raschunaivlas;
+- d) che n'èn betg vegnids chaschunads tras ina influenza d'ina vehemenza extraordinaria u che derivan d'ina influenza evitabla, particularmain donns en consequenza da lavur u da construcziun manglusa sco er en consequenza da tgira manglusa u da mantegniment manglus, en consequenza d'ina metoda da cultivaziun u da racolta nunadattada sco er donns vi da cultivaziuns ordaifer la perioda da vegetaziun;
+- e) ch'èn resultads en consequenza da moviments dal terratsch artifizials u d'autras influenzas umanas, directas u indirectas;
+- f) \* che derivan d'ina canalisaziun manglusa e da midadas betg confurmas als fatgs dal curs d'aua, da lingias d'aua ruttas ni che perdan, da fermadas artifizialas u d'auters implants idraulics;
+- g) \* vi da rempars d'auas publicas.
+
+<sup>2</sup> Betg indemnisadas vegnan ultra da quai expensas da mesiras per evitar donns.
+
+# 3. Stimaziun dal donn
+
+###### Art. 12 Princips da stimaziun
+
+<sup>1</sup> La stimaziun dals donns vegn fatga confurm al senn tenor las directivas dal fond svizzer per agid en cas da donns elementars betg assicurabels.
+
+<sup>2</sup> Las lavurs da reconstrucziun ston en general ed uschè lunsch che quai è raschunaivel e cumportabel vegnir exequidas da las persunas donnegiadas cun agens meds. \*
+
+# 4. Princips d'indemnisaziun
+
+###### Art. 13 Tariffa d'indemnisaziun
+
+<sup>1</sup> La cassa conceda ina indemnisaziun da maximalmain 50 fin 80 pertschient dal donn imputabel. La regenza fixescha la tariffa d'indemnisaziun. \*
+
+<sup>2</sup> Ensemen cun autras contribuziuns na dastga l'indemnisaziun betg surpassar 90 pertschient dal donn imputabel. \*
+
+<sup>3</sup> Las contribuziuns tenor la lescha u tenor in contract da terzas persunas han la precedenza avant quellas da la cassa. \*
+
+###### Art. 14 Indemnisaziun da valur reducida
+
+<sup>1</sup> Ina indemnisaziun da valur reducida po vegnir concedida, sche:
+
+- a) ina reparatura n'è betg pussaivla u betg necessaria confurm a l'utilisaziun fin uss;
+- b) ils custs da reparatura èn sproporziunads cumpareglià cun il retgav fin uss u cun la valita da la chaussa.
+
+# 5. Procedura en cas da donn
+
+###### Art. 15 \* Annunzia dal donn
+
+<sup>1</sup> Il donn sto vegnir annunzià immediatamain suenter ch'el è vegnì constatà a l'uffizi da stimaziun cumpetent.
+
+<sup>2</sup> La regenza designescha ils posts ch'èn cumpetents per la stimaziun da donns elementars betg assicurabels.
+
+###### Art. 15a \* Obligaziun da dar infurmaziuns
+
+<sup>1</sup> Las vischnancas ed ils uffizis dal chantun èn obligads da dar al secretariat ed als posts da stimaziun gratuitamain tut las infurmaziuns necessarias per la realisaziun da questa lescha.
+
+###### Art. 16 Obligaziun da diminuir il donn
+
+<sup>1</sup> En il cas da donn èn las persunas ch'èn autorisadas da far pretensiuns obligadas da prender tut las mesiras imputablas ch'èn adattadas per tegnair il donn uschè pitschen sco pussaivel.
+
+<sup>2</sup> La cassa indemnisescha ils custs che resultan per quai tenor la tariffa da l'artitgel 13. Exclusas èn expensas da mesiras ch'èn evidentamain incunvegnentas.
+
+<sup>3</sup> Sche la persuna donnegiada violescha l'obligaziun da diminuir il donn, na vegn betg indemnisà il donn supplementar chaschunà tras quai.
+
+###### Art. 17 \* Decisiun d'indemnisaziun
+
+<sup>1</sup> Il secretariat fixescha l'indemnisaziun.
+
+###### Art. 18 Motivs da refusa
+
+<sup>1</sup> Il secretariat po refusar u reducir ina indemnisaziun, sche: \*
+
+- a) l'annunzia dal donn vegn fatga pir suenter la reparaziun dal donn;
+- b) l'annunzia dal donn na vegn betg fatga a savair a temp cun l'intent d'engrevgiar u d'impedir d'eruir la raschun dal donn u da l'autezza dal donn;
+- c) la persuna ch'è autorisada da far pretensiuns fa midadas vi da la chaussa donnegiada che na servan betg a la reducziun dal donn, e quai senza il consentiment da l'uffizi da stimaziun cumpetent;
+- d) \* i vegnan fatgas sapientivamain indicaziuns faussas en l'annunzia dal donn;
+- e) \* il donn na vegn betg reparà entaifer 2 onns dapi il mument dal donn.
+
+<sup>2</sup> Dretgs d'indemnisaziun che na vegnan betg fatgs valair entaifer 1 onn dapi il mument dal donn scadan. \*
+
+<sup>3</sup> Sch'igl èn avant maun motivs impurtants, po il secretariat prolungar adequatamain il termin tenor l'alinea 1 litera e. \*
+
+###### Art. 19 Custs da stimaziun
+
+<sup>1</sup> Ils custs da la stimaziun da donn paja la cassa.
+
+# 6. Finanziaziun da la cassa
+
+###### Art. 20 \* Taxa e contribuziuns a la cassa
+
+<sup>1</sup> A la cassa fluescha mintga onn:
+
+- a) ina taxa per ils bains immobigliars che giaschan en il chantun e ch'èn cumpigliads tenor ils artitgels 10 ed 11 en la legitimaziun d'indemnisaziun da maximalmain
+  - 1. 2 raps per mintga 1000.– francs da la summa da l'assicuranza d'edifizis dals edifizis assicurads e dals objects sumegliants ad edifizis per bains immobigliars surbajegiads, minimalmain dentant 5.– francs per proprietaria u per proprietari da bains immobigliars e per vischnanca da staziunament. Obligads da pajar taxas èn las proprietarias ed ils proprietaris dals bains immobigliars, tar bains immobigliars surbajegiads en il dretg da construcziun las persunas autorisadas dal dretg da construcziun;
+  - 2. 1 promil da la valur da taglia per bains immobigliars betg surbajegiads, minimalmain dentant 5.– francs per proprietaria u per proprietari da bains immobigliars e per vischnanca da staziunament. Obligads da pajar taxas èn las proprietarias ed ils proprietaris dals bains immobigliars, tar bains immobigliars surbajegiads en il dretg da construcziun las persunas autorisadas dal dretg da construcziun.
+- b) …
+- c) …
+- d) …
+
+<sup>2</sup> La regenza fixescha l'autezza da la taxa en il rom da l'alinea 1 litera a. Ella fxescha plinavant ina taxa minimala.
+
+<sup>3</sup> …
+
+<sup>4</sup> Resguardond ils ulteriurs retgavs sto la taxa vegnir fixada, uschia che las entradas tanschan per pajar tut las expensas e per augmentar adequatamain il fond da reservas.
+
+<sup>5</sup> L'imposiziun e l'incassament da las taxas per bains immobigliars surbajegiads vegnan fatgs tras l'assicuranza d'edifizis, per bains immobigliars betg surbajegiads tras l'administraziun da taglia, e quai senza che quai stoppia vegnir indemnisà. \*
+
+###### Art. 21 \*…
+
+###### Art. 22 \* Applicaziun da l'avanzament
+
+<sup>1</sup> In surpli dal quint da gestiun sto vegnir repartì, fin ch'il fond per agid d'urgenza ha cuntanschì 10 milliuns francs, per dus terzs al fond da reservas e per in terz al fond per agid d'urgenza.
+
+###### Art. 22a \* Reservas
+
+<sup>1</sup> La cassa augmenta in fond da reservas, fin che quel ha cuntanschì 50 milliuns francs.
+
+###### Art. 23 \* Donns extraordinaris
+
+<sup>1</sup> Sch'ils meds finanzials disponibels na tanschan betg per cuvrir il basegn tar donns extraordinaris, po il chantun conceder a la cassa ina contribuziun u in emprest da daners cun tschains.
+
+# 7. Contribuziuns en cas d'urgenza
+
+###### Art. 24 Fond per agid d'urgenza
+
+<sup>1</sup> Per impedir situaziuns d'urgenza senza culpa che resultan d'eveniments natirals, vegn augmentà in fond per agid d'urgenza.
+
+###### Art. 25 Contribuziuns per agid d'urgenza
+
+<sup>1</sup> La regenza dispona dal fond per agid d'urgenza. Ella fixescha il tip e la dimensiun da la contribuziun en il singul cas; la persuna donnegiada e la cassa ston vegnir tadlads avant.
+
+<sup>2</sup> En situaziuns d'urgenza senza culpa pon er vegnir concedidas contribuziuns a mesiras per prevegnir a donns ed a donns elementars betg assicurabels vi d'edifizis. \*
+
+<sup>3</sup> Las contribuziuns tenor ils alineas 1 e 2 vegnan concedidas senza resguard sin la natira giuridica da las retschavidras e dals retschaviders.
+
+# 8. Finanziaziun dal fond per agid d'urgenza
+
+###### Art. 26 \* Contribuziuns
+
+<sup>1</sup> Al fond per agid d'urgenza vegn repartì in terz dal surpli dal quint da gestiun da la cassa, fin ch'il fond ha cuntanschì 10 milliuns francs.
+
+<sup>2</sup> Sch'ils meds finanzials disponibels na tanschan betg per cuvrir il basegn tar donns extraordinaris, po il chantun conceder al fond per agid d'urgenza ina contribuziun u in emprest da daners cun tschains.
+
+# 9. Meds legals
+
+###### Art. 27 Protesta
+
+<sup>1</sup> Cunter disposiziuns dal secretariat pon ins far protesta en scrit tar quel entaifer 30 dis dapi la communicaziun. \*
+
+<sup>2</sup> … \*
+
+###### Art. 28 \*…
+
+# 10. Disposiziuns finalas e transitoricas
+
+###### Art. 29 \*…
+
+###### Art. 30 \*…
+
+###### Art. 31 \* Disposiziun transitorica
+
+<sup>1</sup> Cas da donns ch'èn capitads avant l'entrada en vigur da questa revisiun parziala dals 15 da zercladur 2010 vegnan reglads tenor il dretg vertent.
+
+###### Art. 32 \*…
+
+###### Art. 33 Entrada en vigur
+
+<sup>1</sup> La regenza fixescha il termin da l'entrada en vigur[^2] da questa lescha.
+
+Tabella da las modificaziuns - tenor conclus
+
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 23-09-1984 | 01-01-1985 | relasch | emprima versiun | - |
+| 12-06-1994 | 01-10-1994 | Art. 21 | aboliziun | - |
+| 31-08-2006 | 01-01-2007 | Art. 27 al. 1 | midada | 2006, 3327 |
+| 15-06-2010 | 01-01-2011 | Art. 3 al. 1 | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 3 al. 2 | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 4 al. 1 | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 4 al. 2 | aboliziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 4 al. 3 | aboliziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 5 | revisiun totala | - |
+| 15-06-2010 | 01-01-2011 | Art. 5a | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 5b | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 6 | midada dal titel | - |
+| 15-06-2010 | 01-01-2011 | Art. 7 | aboliziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 8 | aboliziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 10 al. 2, e) | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 10 al. 2, f) | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 10 al. 2, g) | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 11 al. 1, a) | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 11 al. 1, f) | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 11 al. 1, g) | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 12 al. 2 | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 13 al. 1 | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 13 al. 2 | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 13 al. 3 | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 15 | revisiun totala | - |
+| 15-06-2010 | 01-01-2011 | Art. 15a | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 17 | revisiun totala | - |
+| 15-06-2010 | 01-01-2011 | Art. 18 al. 1 | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 18 al. 1, d) | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 18 al. 1, e) | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 18 al. 2 | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 18 al. 3 | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 20 | revisiun totala | - |
+| 15-06-2010 | 01-01-2011 | Art. 20 al. 5 | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 22 | revisiun totala | - |
+| 15-06-2010 | 01-01-2011 | Art. 22a | integraziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 23 | revisiun totala | - |
+| 15-06-2010 | 01-01-2011 | Art. 25 al. 2 | midada | - |
+| 15-06-2010 | 01-01-2011 | Art. 26 | revisiun totala | - |
+| 15-06-2010 | 01-01-2011 | Art. 27 al. 2 | aboliziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 28 | aboliziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 29 | aboliziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 30 | aboliziun | - |
+| 15-06-2010 | 01-01-2011 | Art. 31 | revisiun totala | - |
+| 15-06-2010 | 01-01-2011 | Art. 32 | aboliziun | - |
+
+Tabella da las modificaziuns - tenor element
+
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 23-09-1984 | 01-01-1985 | emprima versiun | - |
+| Art. 3 al. 1 | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 3 al. 2 | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 4 al. 1 | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 4 al. 2 | 15-06-2010 | 01-01-2011 | aboliziun | - |
+| Art. 4 al. 3 | 15-06-2010 | 01-01-2011 | aboliziun | - |
+| Art. 5 | 15-06-2010 | 01-01-2011 | revisiun totala | - |
+| Art. 5a | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 5b | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 6 | 15-06-2010 | 01-01-2011 | midada dal titel | - |
+| Art. 7 | 15-06-2010 | 01-01-2011 | aboliziun | - |
+| Art. 8 | 15-06-2010 | 01-01-2011 | aboliziun | - |
+| Art. 10 al. 2, e) | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 10 al. 2, f) | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 10 al. 2, g) | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 11 al. 1, a) | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 11 al. 1, f) | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 11 al. 1, g) | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 12 al. 2 | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 13 al. 1 | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 13 al. 2 | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 13 al. 3 | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 15 | 15-06-2010 | 01-01-2011 | revisiun totala | - |
+| Art. 15a | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 17 | 15-06-2010 | 01-01-2011 | revisiun totala | - |
+| Art. 18 al. 1 | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 18 al. 1, d) | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 18 al. 1, e) | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 18 al. 2 | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 18 al. 3 | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 20 | 15-06-2010 | 01-01-2011 | revisiun totala | - |
+| Art. 20 al. 5 | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 21 | 12-06-1994 | 01-10-1994 | aboliziun | - |
+| Art. 22 | 15-06-2010 | 01-01-2011 | revisiun totala | - |
+| Art. 22a | 15-06-2010 | 01-01-2011 | integraziun | - |
+| Art. 23 | 15-06-2010 | 01-01-2011 | revisiun totala | - |
+| Art. 25 al. 2 | 15-06-2010 | 01-01-2011 | midada | - |
+| Art. 26 | 15-06-2010 | 01-01-2011 | revisiun totala | - |
+| Art. 27 al. 1 | 31-08-2006 | 01-01-2007 | midada | 2006, 3327 |
+| Art. 27 al. 2 | 15-06-2010 | 01-01-2011 | aboliziun | - |
+| Art. 28 | 15-06-2010 | 01-01-2011 | aboliziun | - |
+| Art. 29 | 15-06-2010 | 01-01-2011 | aboliziun | - |
+| Art. 30 | 15-06-2010 | 01-01-2011 | aboliziun | - |
+| Art. 31 | 15-06-2010 | 01-01-2011 | revisiun totala | - |
+| Art. 32 | 15-06-2010 | 01-01-2011 | aboliziun | - |
+
+[^1]: M dals 14 da november 1983, 221; PCG 1983/84, 577
+[^2]: mess en vigur cun CR dals 10 d'october 1984 per il 1. da schaner 1985
