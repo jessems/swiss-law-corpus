@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.11"
 title: "Beschluss betreffend den Schutz der freiburgischen Tier- und Pflanzenwelt"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/22715/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5173"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Arrêté
 du 12 mars 1973
 
 concernant la protection de la faune et de la flore
-fribourgeoise
+fribourgeoises
 
 Le Conseil d’Etat du canton de Fribourg
-Vu la loi fédérale du 10 juin 1925 sur la chasse et la protection des
-oiseaux, révisée le 23 mars 1962 ;
+Vu la loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux,
+révisée le 23 mars 1962 ;
 Vu la loi cantonale du 7 février 1951 sur la chasse, modifiée le 4 février
 1959 ;
 Vu l’arrêté bisannuel d’exécution de dite loi ;
@@ -42,6 +42,7 @@ a) en vertu de la législation fédérale sur la chasse :
 longtemps qu’ils sont allaités) et les mères qui les accompagnent ;
 – les marmottes de l’année ;
 – le grand tétras (coq de bruyère) ;
+– l’ours, le lynx, le chat sauvage, la loutre, le castor et le hérisson ;
 1
 
 Protection de la faune et de la flore – A
@@ -49,9 +50,7 @@ Protection de la faune et de la flore – A
 721.1.11
 
 –
-–
 
-l’ours, le lynx, le chat sauvage, la loutre, le castor et le hérisson ;
 toutes les espèces d’oiseaux qu’on rencontre en Suisse à l’état
 sauvage et dont la chasse n’est pas permise,
 b) en vertu de la législation fédérale sur la protection de la nature et du
@@ -68,9 +67,11 @@ tétras hybride, le râle des genêts ;
 – certains animaux protégés dans tout le canton, ou dans des régions
 déterminées, par l’arrêté bisannuel sur l’exercice de la chasse.
 Art. 2
+
 Plantes intégralement protégées
-Il est interdit d’arracher ou de cueillir les plantes suivantes (y compris
-leurs boutons, fleurs, fruits ou graines) :
+
+Il est interdit d’arracher ou de cueillir les plantes suivantes (y compris leurs
+boutons, fleurs, fruits ou graines) :
 Anémone vernale
 Pulsatilla vernalis
 * Androsaces (toutes les espèces)
@@ -95,17 +96,15 @@ Narcissus pseudonarcissus
 * Lilium martagon
 Massette (toutes les espèces)
 Typha
-
+* Nénuphar (les 2 espèces)
+* Nuphar luteum et Nuphar
+pumilum
 2
 
 Protection de la faune et de la flore – A
 
 721.1.11
 
-* Nénuphar (les 2 espèces)
-
-* Nuphar luteum et Nuphar
-pumilum
 * Nymphéa
 * Nymphaea alba
 * Orchidée y.c. Sabot de Vénus et Orchis * Orchidaceae y.c. Cypripedium
@@ -156,14 +155,17 @@ Anémone alpine
 Pulsatilla alpina
 Anémone à fleurs de narcisse
 Anemone narcissiflora
+Anthéric à fleurs de Lis
+Anthericum liliago
+Arnica
+Arnica montana
+
 3
 
 721.1.11
 
 Protection de la faune et de la flore – A
 
-Anthéric à fleurs de Lis
-Arnica
 Aster des Alpes
 Bois-gentil
 Doronic à grandes fleurs
@@ -187,9 +189,8 @@ Toutes les plantes alpines en
 coussinets
 Chatons de saules (toutes les espèces)
 Chatons de noisetier
+Art. 6
 
-Anthericum liliago
-Arnica montana
 Aster alpinus
 Daphne mezereum
 Doronicum grandiflorum
@@ -212,29 +213,32 @@ Silene, Draba et Petrocallis
 Salix
 Corylus avellana
 
-Art. 6
 Autres plantes sauvages
+
 1 L’arrachage et la cueillette de toute plante non protégée en vertu des
+
 articles précédents et croissant à l’état sauvage sont limités à la quantité
 qu’on peut tenir dans la main. La vente de ces plantes est interdite.
 2 Cette disposition n’est pas applicable à la récolte des champignons et des
 baies.
+Art. 7
 
+Conservation des biotopes
+
+1 Pour prévenir la disparition d’espèces animales et végétales indigènes, il
+
+faut conserver les biotopes tels que rives des lacs et des cours d’eau, mares,
+marécages, marais, étangs, bosquets, haies, arbres isolés, en particulier
 4
 
 Protection de la faune et de la flore – A
 
 721.1.11
 
-Art. 7
-Conservation des biotopes
-1 Pour prévenir la disparition d’espèces animales et végétales indigènes, il
-faut conserver les biotopes tels que rives des lacs et des cours d’eau,
-mares, marécages, marais, étangs, bosquets, haies, arbres isolés, en
-particulier chênes, tilleuls, érables, foyards, qui servent de source
-d’alimentation et de refuge aux oiseaux, offrent des endroits pour la
-nidification et la couvaison et sont de plus un élément intéressant du
-paysage. La coupe périodique des haies reste autorisée.
+chênes, tilleuls, érables, foyards, qui servent de source d’alimentation et de
+refuge aux oiseaux, offrent des endroits pour la nidification et la couvaison
+et sont de plus un élément intéressant du paysage. La coupe périodique des
+haies reste autorisée.
 2 Sauf autorisation exceptionnelle, il est interdit de mettre le feu à la
 végétation, notamment aux talus des voies de chemin de fer, des routes et
 autres.
@@ -245,19 +249,22 @@ situées dans des réserves naturelles.
 loi fédérale sur la protection de la nature et du paysage, interdisant leur
 destruction.
 5 Les travaux d’exploitation forestière ou agricole, de génie civil,
-d’améliorations foncières, de remaniements parcellaires et de destruction
-de plantes nuisibles doivent être entrepris en respectant les dispositions du
+d’améliorations foncières, de remaniements parcellaires et de destruction de
+plantes nuisibles doivent être entrepris en respectant les dispositions du
 présent arrêté et en tenant compte des intérêts dignes de protection de
 l’agriculture et de la sylviculture. L’utilisation de produits antiparasitaires
 et d’engrais chimiques est interdite dans les réserves naturelles.
 Art. 8
-...
 
 Exceptions autorisées
 
+...
 Art. 9
+
 Surveillance
+
 1 Le personnel forestier et les gardes-faune sont chargés, en vertu de leurs
+
 fonctions, de dénoncer au préfet toute infraction aux prescriptions du
 présent arrêté.
 2 La Direction de l’aménagement, de l’environnement et des constructions
@@ -266,30 +273,32 @@ sociétés pour la protection de la nature, clubs alpins, etc.) et leur délivre
 une carte de légitimation.
 3 Les prescriptions spéciales de la législation sur la chasse et la pêche sont
 réservées.
-
-5
-
-Protection de la faune et de la flore – A
-
-721.1.11
-
 Art. 10
 Dispositions pénales
 1 La personne qui contrevient à l’une des interdictions énoncées dans les
 articles 2 à 7 est passible d’une amende. La peine est prononcée par le
-préfet, conformément au code de procédure pénale.
+préfet, conformément à la loi sur la justice.
 2 L’application des dispositions pénales de la loi fédérale sur la protection
 de la nature et du paysage est réservée.
+5
+
+Protection de la faune et de la flore – A
+
 Art. 11
+
+721.1.11
+
 Entrée en vigueur
-1 Le présent arrêté entre immédiatement en vigueur et abroge les arrêtés
-des 1er juillet 1938 et 9 avril 1946 concernant la protection de la flore
+
+1 Le présent arrêté entre immédiatement en vigueur et abroge les arrêtés des
+
+1er juillet 1938 et 9 avril 1946 concernant la protection de la flore
 fribourgeoise.
 2 Il sera publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets, ainsi qu’en affiches, accompagné de la liste des plantes
 protégées par la législation fédérale. Les communes font afficher le présent
-arrêté dans les principaux lieux publics (bâtiments scolaires, salles
-d’attente de gares, bureaux de poste, hôtels, auberges etc.).
+arrêté dans les principaux lieux publics (bâtiments scolaires, salles d’attente
+de gares, bureaux de poste, hôtels, auberges etc.).
 
 Annexe
 Liste des plantes protégées sur tout le territoire de la Confédération :
@@ -318,19 +327,26 @@ Daphné camélée
 Daphne Cneorum
 Daphné des Alpes
 Daphne alpina
+Dictame blanc
+Dictamnus albus
+Dracocéphale (les deux espèces)
+Dracocephalum
+Ephèdre de Suisse
+Ephedra helvetica
+Eritrichium nain
+Eritrichium nanum
+Erythrone dent de chien
+Erythronium Dens-canis
+Fritillaire pintade
+Fritillaria Meleagris
+Glaïeul (toutes les espèces)
+Gladiolus
 6
 
 721.1.11
 
 Protection de la faune et de la flore – A
 
-Dictame blanc
-Dracocéphale (les deux espèces)
-Ephèdre de Suisse
-Eritrichium nain
-Erythrone dent de chien
-Fritillaire pintade
-Glaïeul (toutes les espèces)
 Iris de Sibérie
 Joubarbe à grandes fleurs
 Joubarbe de Wulfen
@@ -356,14 +372,12 @@ Pavot des Alpes
 Pavot orangé
 Pied d’alouette
 Pivoine officinale
+Polystic à dents sétacées
+Polystic de Braun
+Pulsatille vulgaire
+Tulipes sauvages (toutes les
+espèces)
 
-Dictamnus albus
-Dracocephalum
-Ephedra helvetica
-Eritrichium nanum
-Erythronium Dens-canis
-Fritillaria Meleagris
-Gladiolus
 Iris sibirica
 Sempervivum grandiflorum
 Sempervivum Wulfeni
@@ -389,22 +403,15 @@ Papaver alpinum
 Papaver aurantiacum
 Delphinium elatum
 Paeonia officinalis
-
-7
-
-721.1.11
-
-Protection de la faune et de la flore – A
-
-Polystic à dents sétacées
-Polystic de Braun
-Pulsatille vulgaire
-Tulipes sauvages (toutes les
-espèces)
-
 Polystichum setiferum
 Polystichum Braunii
 Pulsatilla vulgaris
 Tulipa
+
+7
+
+Protection de la faune et de la flore – A
+
+721.1.11
 
 8
