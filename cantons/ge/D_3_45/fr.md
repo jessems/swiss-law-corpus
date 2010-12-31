@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 45"
 title: "Loi sur la constitution de réserves de crise par l’économie privée"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/175191/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31398"
 format: "pdf"
 ---
@@ -59,8 +59,8 @@ sont exactes et complètes.
 Art. 8 (6)
 1 Les décisions des autorités fédérales et, le cas échéant, du Tribunal administratif fédéral lient l'autorité chargée de l'application de la présente loi.
 2 Toutefois, ceux des litiges relatifs à la ristourne de l'impôt cantonal et communal dont le sort ne découle pas automatiquement de la décision du Tribunal administratif fédéral peuvent
-être soumis à la commission cantonale de recours en matière administrative, puis au Tribunal administratif, conformément aux articles 44 et suivants de la loi de procédure fiscale, du
-4 octobre 2001.
+être soumis au Tribunal administratif de première instance(7), puis à la chambre administrative de la Cour de justice (7), conformément aux articles 44 et suivants de la loi de procédure
+fiscale, du 4 octobre 2001.
 Art. 9
 1 Le Conseil d’Etat édicte les dispositions d’application et d’exécution nécessaires sur la base des règles fédérales.
 2 La part de l’impôt cantonal et communal susceptible d’être ristournée doit être versée à un compte spécial à la Banque nationale, compte indépendant de la trésorerie courante de
@@ -96,18 +96,21 @@ Entrée en vigueur
 11.06.1999
 04.10.2001
 18.09.2008
+01.01.2011
 
 01.01.1989
 25.06.1994
 01.01.2000
 01.01.2002
 01.01.2009
+01.01.2011
 
 Modifications :
 1. n.t. : préambule
-Création du RSG
+Création du rs/GE
 2. n. : 11/2
 3. n.t. : dénomination du département (5/3)
 4. n.t. : 8/2
 5. n.t. : 8/2
 6. n.t. : 8
+7. n.t. : rectification selon 7C/1, B 2 05 (8/2)
