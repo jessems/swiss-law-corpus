@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "fr"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/95883/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/95888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -44,15 +44,10 @@ d'Etat sont soumis à son appréciation.
 Chapitre 1: Membres du Grand Conseil
 Section 1: Droits des députés
 a) Droits
-Art. 3
+Art. 33
+Abrogé
+
 Levée de l'immunité
-1
-Seule l'autorité judiciaire saisie de la plainte ou de l'affaire peut demander au
-Grand Conseil la levée de l'immunité.
-2
-La décision du Grand Conseil est précédée d'un rapport de la commission de
-justice. Celle-ci entend le député qui fait l'objet de la demande de levée de
-l'immunité et, le cas échéant, le plaignant.
 
 171.100
 -2Art. 4
@@ -874,17 +869,9 @@ Ordre du jour
 A la clôture de chaque séance, l’ordre du jour de la séance suivante est affiché et publié sur le site officiel du canton du Valais.
 2
 L'assemblée ne traite à chaque séance que les objets figurant à son ordre du
-jour. Il ne peut être dérogé à cette règle que par une décision exp resse du
-Grand Conseil ou pour recevoir une communication de la présidence ou du
-Conseil d'Etat.
-3
-L'assemblée ne traite à chaque séance que les objets figurant à son ordre du
 jour. Il ne peut être dérogé à cette règle que par une décision expresse du
 Grand Conseil ou pour recevoir une communication de la présidence ou du
 Conseil d'Etat.
-
-171.100
-- 18 -
 
 Section 2: Séances
 a) Principes généraux
@@ -894,7 +881,10 @@ Public
 Une tribune est réservée au public. Toute manifestation y est interdite. Après
 un rappel à l'ordre, le président fait expulser, au besoin par la force publique,
 ceux qui s'obstinent à perturber les délibérations. La séance est alors suspendue jusqu'à l'exécution de cet ordre.
-2
+
+171.100
+- 18 2
+
 La distribution de tracts ou autres affiches publicitaires de même que la récolte de signatures est interdite dans le bâtiment du Grand Conseil, sauf autorisation préalable du président.
 Art. 761
 Médias
@@ -934,9 +924,7 @@ fonctionnaire, que la délibération intéresse en raison de ses fonctions, à y
 4
 Lorsque le huis clos est décidé, le procès-verbal de la séance n'est pas publié
 et le bulletin des séances ne reproduit pas les délibérations. Toutes les personnes présentes sont tenues au secret de fonction à moins que le Grand Conseil
-
-171.100
-- 19 n'en décide autrement, publiquement et sans délibération.
+n'en décide autrement, publiquement et sans délibération.
 
 b) Dispositions d'ordre
 Art. 79
@@ -946,7 +934,9 @@ Un député qui désire la parole s'annonce au président. Il s'exprime en fran�
 2
 En principe, un député ne peut prendre la parole plus de deux fois sur un
 même sujet. Le président peut accorder des exceptions pour les porte-parole
-de groupes.
+
+171.100
+- 19 de groupes.
 3
 Le président de la commission, son rapporteur et le conseiller d'Etat compétent peuvent obtenir la parole en tout temps pour apporter des éclaircissements
 ou des rectifications.
@@ -956,7 +946,7 @@ Cas particulier
 Le président peut prendre part aux délibérations. Dans ce cas, il l'annonce à
 l'assemblée et se fait remplacer par le vice-président.
 2
-Les rapporteurs et présidents de commissions ont le droit d'exprimer leur
+Les rapport eurs et présidents de commissions ont le droit d'exprimer leur
 opinion personnelle; dans ce cas, ils annoncent qu'ils ne parlent pas au nom de
 la commission.
 Art. 81
@@ -990,10 +980,7 @@ a) dix minutes pour les porte-parole des groupes dans les débats d'entrée en
 matière;
 b) abrogé;
 c) cinq minutes pour les autres interventions.
-
-171.100
-- 20 3
-
+3
 Celui qui reprend la parole sur le même sujet n'a droit qu'à un temps de parole réduit de moitié.
 Art. 83
 Débat réduit
@@ -1005,7 +992,9 @@ des travaux), peut décider qu’une affaire soit délibérée en débat réduit
 2
 Dans ce cas, le temps de parole est réduit de moitié et les députés ne peuvent
 s'exprimer qu'une fois. Cette règle n'est pas applicable au rapporteur et au
-président de commissions ainsi qu'au représentant du Conseil d'Etat.
+
+171.100
+- 20 président de commissions ainsi qu'au représentant du Conseil d'Etat.
 Art. 841
 Règles de comportement, sanctions
 1
@@ -1046,9 +1035,7 @@ d’entrée en matière ne sont précédées de la lecture des rapports de la co
 d’Etat ne sont pas lus à l’assemblée.
 2
 Au lieu de refuser l'entrée en matière, le Grand Conseil peut décider:
-
-171.100
-- 21 a) d'ajourner la décision d'entrée en matière;
+a) d'ajourner la décision d'entrée en matière;
 b) de renvoyer le projet à la commission compétente ou au Conseil d'Etat.
 3
 Si aucun député ne demande l'ajournement, le renvoi ou ne s'oppose à l'entrée en matière, celle-ci est réputée acceptée.
@@ -1060,7 +1047,10 @@ passe à la discussion article par article.
 2
 Le Grand Conseil peut décider de discuter le projet chapitre par chapitre ou
 dans son ensemble.
-3
+
+171.100
+- 21 3
+
 Les textes servant de base à la discussion ne sont pas lus à l'assemblée à
 moins que le Grand Conseil n'en décide autrement.
 Art. 891
@@ -1090,9 +1080,7 @@ Art. 91
 Réexamen des amendements
 Le Conseil d'Etat et le président de la commission peuvent demander qu'un
 amendement adopté soit réexaminé, notamment quant à son aspect financier.
-
-171.100
-- 22 La discussion sur l'article visé reprendra alors à la fin des délibérations (art.
+La discussion sur l'article visé reprendra alors à la fin des délibérations (art.
 93).
 Art. 921
 Fin de la discussion sur chaque article
@@ -1113,7 +1101,10 @@ Réouverture de la discussion
 A la fin de la discussion de détail, tout député peut proposer que l'on revienne sur un article ou une affaire.
 2
 Il motive brièvement sa proposition et le Grand Conseil en décide, sans délibérations.
-3
+
+171.100
+- 22 3
+
 Si la proposition est acceptée, la discussion est reprise sur l'article ou l'affaire
 visés.
 Art. 94
@@ -1145,10 +1136,7 @@ variantes.
 Dans l'affirmative, la discussion est ouverte sur les propositions de variantes.
 Le Grand Conseil peut aussi décider le renvoi à la commission ou au Conseil
 d'Etat pour l'élaboration et la formulation des variantes.
-
-171.100
-- 23 3
-
+3
 Le Conseil d'Etat peut aussi proposer, dans son message, de soumettre des
 variantes au vote du peuple.
 Art. 97
@@ -1172,7 +1160,10 @@ Les décisions sont adoptées à la suite d'une seule lecture.
 2
 Pour les décisions susceptibles de référendum, les deux lectures peuvent
 avoir lieu au cours de la même session, à des jours différents.
-3
+
+171.100
+- 23 3
+
 L'approbation d'un acte législatif par le Grand Conseil se donne sous la
 forme d'une décision adoptée en une seule lecture.
 Art. 100 Lecture supplémentaire
@@ -1197,9 +1188,6 @@ Pour les actes législatifs et les décisions susceptibles de référendum, le
 Conseil d'Etat doit prendre position sur les propositions des commissions
 avant chaque lecture.
 
-171.100
-- 24 -
-
 e) Votations
 Art. 1031 Scrutateurs
 1
@@ -1220,7 +1208,11 @@ b) les scrutateurs comptent les suffrages.
 3
 Dans tous les cas, le président contrôle et proclame les résultats. En cas de
 doute, chaque député peut demander une contre-épreuve.
-Art. 1051 Rôle du président
+
+171.100
+- 24 1
+
+Art. 105 Rôle du président
 1
 Le président ne vote pas. En cas d'égalité des suffrages, il départage; dans ce
 cas, il peut motiver son vote.
@@ -1247,10 +1239,7 @@ L’article 121 est applicable par analogie.
 Art. 1081 Motion d'ordre
 1
 La motion d'ordre est une demande concernant la procédure des délibérations, des votations et des élections au sens du présent règlement.
-
-171.100
-- 25 2
-
+2
 Toute motion d'ordre doit être discutée préalablement et mise au vote avant
 la discussion de fond.
 Art. 109 Objet de la votation
@@ -1272,7 +1261,9 @@ Cette disposition ne s'applique pas au vote final qui a lieu au vote nominal.
 Si une entrée en matière donne lieu à un vote, celui-ci est nominal.
 4
 Lorsque le Conseil d'Etat se rallie à une proposition, chaque député peut
-demander d'opposer, par un vote, cette proposition au projet du Conseil d'Etat.
+
+171.100
+- 25 demander d'opposer, par un vote, cette proposition au projet du Conseil d'Etat.
 Art. 1111 Ordre des votes
 1
 Lorsque des propositions sont amendées et sous-amendées, on met d'abord
@@ -1298,10 +1289,7 @@ fonctionner.
 3
 Lors d'une élection de renouvellement d'une autorité, le candidat sortant
 communique s'il accepte une nouvelle candidature.
-
-171.100
-- 26 4
-
+4
 Avant l'ouverture du scrutin, le président du Grand Conseil récapitule les
 propositions de candidatures. Après le troisième tour, seuls les candidats ayant
 participé à l'un des scrutins précédents sont éligibles.
@@ -1321,7 +1309,9 @@ ou charges à repourvoir, l'élection peut avoir lieu tacitement. Le Grand
 Conseil en décide.
 2
 Cette disposition ne s'applique pas à l'élection du président et des viceprésidents du Grand Conseil ainsi qu'à celle du président et du vice-président
-du Tribunal cantonal et du procureur général.
+
+171.100
+- 26 du Tribunal cantonal et du procureur général.
 Art. 1161 Déroulement du scrutin
 1
 Pour chaque tour du scrutin, les scrutateurs distribuent les bulletins de vote
@@ -1345,9 +1335,7 @@ Art. 119 Bulletins blancs et nuls
 1
 Les bulletins blancs et les bulletins nuls ne sont pas pris en considération.
 Sont nuls:
-
-171.100
-- 27 a) tout bulletin illisible ou équivoque;
+a) tout bulletin illisible ou équivoque;
 b) tout bulletin renfermant une expression outrageante;
 c) tout bulletin ne renfermant aucun nom de personne éligible.
 2
@@ -1371,7 +1359,9 @@ Le président notifie le résultat de l'élection au Grand Conseil.
 Les vices de forme doivent être invoqués dès la proclamation des résultats.
 3
 Le Grand Conseil statue sur les élections contestées. Celles-ci ne peuvent
-plus être attaquées, devant le Grand Conseil, pour vice de forme dès que l'élu
+
+171.100
+- 27 plus être attaquées, devant le Grand Conseil, pour vice de forme dès que l'élu
 a prêté serment ou que la séance est levée.
 4
 Les états détaillés ainsi que les bulletins de vote sont conservés pendant le
@@ -1396,10 +1386,7 @@ Art. 124 Dispense de message, ajournement d'actes législatifs
 Les projets adoptés par le Grand Conseil en premiers débats sont, en règle
 générale, portés d'office sans nouveau message à l'ordre du jour d'une session
 ultérieure.
-
-171.100
-- 28 2
-
+2
 Les projets ajournés sont présentés de nouveau par le Conseil d'Etat à une
 session ultérieure, sauf décision contraire du Grand Conseil.
 
@@ -1421,7 +1408,10 @@ Art. 1261 Procédure urgente
 1
 L'auteur d'une intervention à caractère urgent motive brièvement l'urgence au
 début de son texte.
-2
+
+171.100
+- 28 2
+
 L'urgence n'est admise que si l'intervention porte sur un événement d'actualité, imprévisible et qui nécessite une réaction ou une mesure immédiate.
 Art. 1271 Recevabilité
 1
@@ -1445,9 +1435,7 @@ L'auteur d'une intervention peut retirer cette dernière jusqu'au vote du Grand
 Conseil sur sa prise en considération.
 2
 Les autres signataires ont toujours le droit de retirer leurs signatures avant le
-
-171.100
-- 29 développement de la proposition.
+développement de la proposition.
 Art. 130 Transformations
 Lorsque les conditions formelles sont remplies et avec l'accord de leur auteur,
 peuvent être transformés:
@@ -1471,7 +1459,9 @@ a) l'état des travaux du Grand Conseil ou de l'administration sur un même
 objet;
 b) les concordances éventuelles de l'initiative avec la planification intégrée
 pluriannuelle ou avec une initiative populaire annoncée ou déposée;
-c) la possibilité de transformer l'initiative en motion, postulat ou interpellation.
+
+171.100
+- 29 c) la possibilité de transformer l'initiative en motion, postulat ou interpellation.
 4
 Dans ce cadre, la commission peut:
 a) refuser l’initiative;
@@ -1494,9 +1484,7 @@ accompagnées d’un rapport. Celui-ci doit satisfaire aux mêmes exigences
 qu’un message accompagnant un projet d’acte législatif.
 2
 Sur la proposition de la commission, le Grand Conseil décide s'il faut prolonger le délai ou classer l'initiative.
-
-171.100
-- 30 Art. 133 Droit de l'auteur de l'initiative
+Art. 133 Droit de l'auteur de l'initiative
 1
 La commission chargée de l'examen de l'initiative parlementaire entend son
 auteur s'il n'en est pas membre.
@@ -1521,7 +1509,11 @@ Si le délai de six mois n'est pas respecté, le motionnaire peut adresser le d�
 est impérativement inscrite à l'ordre du jour de la session suivante.
 3
 Le Grand Conseil peut décider le classement de la motion après son développement.
-Art. 1361 Réponse du Conseil d'Etat
+
+171.100
+- 30 1
+
+Art. 136 Réponse du Conseil d'Etat
 1
 La motion développée, le Conseil d'Etat répond au plus tard dans les six
 mois.
@@ -1546,9 +1538,7 @@ Art. 139 Motion acceptée, réalisation
 La motion acceptée est renvoyée au Conseil d'Etat pour qu'il l'exécute.
 2
 La motion doit être réalisée dans le délai de deux ans. Sur demande motivée,
-
-171.100
-- 31 le Grand Conseil peut prolonger ce délai de deux ans au plus. Au lieu de prolonger le délai, le Grand Conseil peut confier l'exécution de la motion à une
+le Grand Conseil peut prolonger ce délai de deux ans au plus. Au lieu de prolonger le délai, le Grand Conseil peut confier l'exécution de la motion à une
 commission.
 3
 La motion est réalisée lorsque le Conseil d'Etat, cas échéant la commission,
@@ -1572,7 +1562,10 @@ non; son temps de parole est limité à trois minutes.
 3
 Le Conseil d'Etat peut adjoindre à sa réponse un texte distribué à tous les
 députés.
-4
+
+171.100
+- 31 4
+
 Un débat n'a lieu que si le Grand Conseil le décide.
 
 f) Résolution
@@ -1594,10 +1587,7 @@ Le Conseil d'Etat répond par écrit dans un délai de deux mois suivant la date
 du dépôt.
 2
 La réponse est communiquée par écrit à l'intervenant et au service parlementaire. Elle est en principe publiée sur le site officiel du canton du Valais.
-
-171.100
-- 32 3
-
+3
 Le bureau du Grand Conseil peut inviter l'intervenant à prendre directement
 contact avec le représentant du Conseil d'Etat. Une réponse écrite du Conseil
 d'Etat peut toutefois être exigée par l'intervenant.
@@ -1630,7 +1620,9 @@ bureau qui élabore un projet de réponse soumis à l'approbation du Grand
 Conseil.
 2
 Les pétitions visant un objet qui ne relève pas de la compétence du Grand
-Conseil sont transmises à l'autorité compétente en informant les pétitionnaires.
+
+171.100
+- 32 Conseil sont transmises à l'autorité compétente en informant les pétitionnaires.
 Art. 146 Irrecevabilité
 1
 Les pétitions anonymes, contraires à l'ordre public, et celles contenant des
@@ -1647,9 +1639,6 @@ leurs représentants.
 Le Grand Conseil peut transmettre la pétition et sa prise de position au
 Conseil d'Etat pour information, cas échéant pour valoir comme motion ou
 postulat.
-
-171.100
-- 33 -
 
 b) Consultations fédérales
 Art. 148 Réponse en matière d'installations atomiques
@@ -1681,17 +1670,29 @@ Le présent règlement abroge le règlement du Grand Conseil du 18 novembre
 Il s'applique en lieu et place des dispositions qu'il abroge et auxquelles la
 législation en vigueur se réfère.
 Art. 151 Disposition transitoire
-Les commissions de haute surveillance et les commissions spéciales en fonction lors de l'entrée en vigueur du présent règlement le restent jusqu'à la fin de
+Les commissions de haute surveillance et les commissions spéciales en fonc-
+
+171.100
+- 33 tion lors de l'entrée en vigueur du présent règlement le restent jusqu'à la fin de
 leur mandat.
 Art. 152 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er mai 2002.
 Ainsi décidé en séance du Grand Conseil, à Sion, le 13 septembre 2001.
 La présidente du Grand Conseil: Marie-Therese Schwery
 Les secrétaires: Roland Carron, Werner Lagger
-
-171.100
-- 34 Intitulé et modifications
+Intitulé et modifications
 R du Grand Conseil du 13 septembre 2001
+1
+Modification du 9 octobre 2008: a: art. 15, 51,
+56, 122; n: art. 45bis, 73bis; n.t.: art. 7, 11, 14, 20,
+25, 28, 38, 43-46, 48, 50, 52, 54, 55, 57, 59, 63,
+65, 68-71, 73, 74, 76, 78, 82, 84, 86, 89, 92, 101,
+103, 105, 106, 108, 110, 111, 116, 117, 123, 125127, 131, 135, 136, 141-143
+2
+Modification du 11 février 2009: n.t.: annexe 1
+3
+Modification du 11 février 2009: a.: art. 3
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
 
@@ -1700,21 +1701,15 @@ en vigueur
 RO/VS 2001, 216
 1.5.2002
 
-1
-
-Modification du 9 octobre 2008: a: art. 15, 51,
-56, 122; n: art. 45bis, 73bis; n.t.: art. 7, 11, 14, 20,
-25, 28, 38, 43-46, 48, 50, 52, 54, 55, 57, 59, 63,
-65, 68-71, 73, 74, 76, 78, 82, 84, 86, 89, 92, 101,
-103, 105, 106, 108, 110, 111, 116, 117, 123, 125127, 131, 135, 136, 141-143
-2
-Modification du 11 février 2009: n.t.: annexe 1
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
-
 BO No 8/2009
+BO No 13/2009
 
 1.3.2009
 11.2.2009
+1.1.2011
+
+171.100
+- 34 -
 
 Annexe 1
 Indemnités parlementaires
@@ -1743,9 +1738,7 @@ Une indemnité de 200 francs par demi-journée par séance au Grand Conseil et
 par séance de commission pour autant que le député ou le suppléant ne siège
 pas simultanément au plénum.
 Ces mêmes indemnités sont versées aux membres du Bureau du Grand
-
-171.100
-- 35 Conseil si ces derniers sont appelés à faire partie d’une commission ordinaire
+Conseil si ces derniers sont appelés à faire partie d’une commission ordinaire
 du Grand Conseil.
 Une indemnité de 200 francs pour une séance de groupe, par session du Grand
 Conseil.
@@ -1757,7 +1750,9 @@ Une indemnité supplémentaire de 50 francs par heure pour
 - d'autres travaux administratifs sur délégation du président
 Indemnités informatiques
 Une indemnité informatique de 600 francs par an.
-Indemnités de déplacement
+
+171.100
+- 35 Indemnités de déplacement
 Une indemnité kilométrique de 70 centimes pour l'utilisation du véhicule privé.
 Indemnités pour séance de nuit
 Une indemnité supplémentaire de 110 francs pour une séance de nuit dès
@@ -1792,7 +1787,7 @@ Remise par le Conseil d’Etat de la planification semestrielle des objets qu’
 souhaite voir traités par le parlement (art. 63 al. 2 LOCRP).
 Dix semaines avant la session du Grand Conseil
 Transmission par le Conseil d’Etat de la liste détaillée des objets adoptés ainsi
-que des rapport s (art. 63 al. 3 LOCRP et art. 123 al. 1 du règlement du Grand
+que des rapports (art. 63 al. 3 LOCRP et art. 123 al. 1 du règlement du Grand
 Conseil).
 Huit semaines avant la session du Grand Conseil
 Transmission par le Conseil d’Etat du budget et de la planification intégrée

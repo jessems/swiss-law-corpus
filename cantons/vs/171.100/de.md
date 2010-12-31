@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/95883/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/95888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -46,20 +46,15 @@ Staatsrat betreffen, diesem zur Stellungnahme unterbreitet.
 1. Kapitel: Mitgliedschaft des Grossen Rates
 1. Abschnitt: Recht der Abgeordneten
 a) Rechte
-Art. 3
+Art. 33
 Aufhebung der Immunität
-1
-Einzig die Gerichtsbehörde, bei der die Klage oder der Handel hängig ist,
-kann beim Grossen Rat die Aufhebung der Immunität verlangen.
+Aufgehoben
 
 2
 
 171.100
--22
+-2-
 
-Dem Beschluss des Grossen Rates geht ein Bericht der Justizkommission
-voraus. Diese hört den Abgeordneten, der durch das Begehren auf Aufhebung
-der Immunität betroffen ist, und gegebenenfalls den Kläger an.
 Art. 4
 Persönliche Erklärung
 1
@@ -96,16 +91,17 @@ Rates.
 Art. 9
 Streitigkeiten
 Streitigkeiten über Entschädigungen werden endgültig durch das Büro entschieden.
-
-171.100
--3Art. 10
+Art. 10
 Finanzielle Mittel
 1
 Dem Grossen Rat werden die finanziellen Mittel über den Voranschlag zur
 Verfügung gestellt.
 2
 Der Parlamentsdienst verwaltet im Auftrag des Präsidiums den Voranschlag.
-3
+
+171.100
+-33
+
 Die Buchhaltung wird gemäss den Bestimmungen des Gesetzes über die
 Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle
 geführt.
@@ -148,14 +144,14 @@ Das Präsidium überwacht die Einhaltung der Offenlegungspflicht der Interessenb
 Der Parlamentsdienst erstellt das Register über die Angaben der Abgeordneten gemäss den Weisungen des Büros. Dieses Register wird auf der offiziellen
 Internetseite des Kantons Wallis veröffentlicht.
 
+3. Abschnitt: Statut der Suppleanten
+Art. 151
+Aufgehoben
+
 4
 
 171.100
 -4-
-
-3. Abschnitt: Statut der Suppleanten
-Art. 151
-Aufgehoben
 
 2. Kapitel: Organisation des Grossen Rates
 1. Abschnitt: Führungsorgane
@@ -197,12 +193,13 @@ e) es nimmt die Ernennungen unter Vorbehalt der Befugnisse des Büros und
 des Grossen Rates vor;
 f) es übt alle Befugnisse aus, die ihm gemäss Gesetz und Reglement zustehen;
 g) wenn es notwendig ist, kann es die Vorbereitung eines Geschäftes an ein
-
-171.100
--5an anderes Organ des Grossen Rates oder an eine Kommission delegieren;
+an anderes Organ des Grossen Rates oder an eine Kommission delegieren;
 h) es kann seine Befugnisse gemäss einschlägigem Reglement an den Parlamentsdienst delegieren.
 3
 Wenn es notwendig ist, kann der Präsident die Vorbereitung eines Geschäftes an ein anderes Organ des Grossen Rates delegieren.
+
+171.100
+-5-
 
 b) Büro
 Art. 18
@@ -504,7 +501,7 @@ Grossen Rates.
 Die Kommission kann mit der Prüfung von Beschwerden und Klagen, die ihr
 überwiesen werden, beauftragt werden sowie mit der Prüfung anderer Geschäfte, namentlich jener betreffend die Anwendung des Gesetzes über die
 Organisation der Räte und die Beziehungen zwischen den Gewalten vom
-28. März 1996 und dieses Regl ements.
+28. März 1996 und dieses Reglements.
 4
 Eine Aufgabe besteht zudem darin, die Haftbedingungen, die Ausübung der
 Pflichten und die Beachtung der Rechte der in den kantonalen Strafanstalten
@@ -1702,6 +1699,8 @@ R des Grossen Rates vom 13. September 2001
 125-127, 131, 135, 136, 141-143
 2
 Änderung vom 11. Februar 2009: n.W.: Anhang 1
+3
+Änderung vom 11. Februar 2009: a.: Art. 3
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -1712,7 +1711,11 @@ GS/VS 2001, 221
 Abl. Nr 8/2009
 
 1.3.2009
+
+Abl. Nr. 13/2009
+
 11.2.2009
+1.1.2011
 
 Anhang 1
 Parlamentarische Entschädigung
@@ -1740,14 +1743,13 @@ Abgeordnete und Suppleanten2
 Ein Sitzungsgeld von 200 Franken pro Halbtag im Grossen Rat und in den
 Kommissionen, sofern der Abgeordnete oder Suppleant nicht gleichzeitig im
 Plenum sitzt.
-Diese gleichen Entschädigungen werden den Mitgliedern des Büros des Gros-
 
 36
 
 171.100
 - 36 -
 
-sen Rates ausbezahlt, wenn sie als Mitglied einer ordentlichen Kommission
+Diese gleichen Entschädigungen werden den Mitgliedern des Büros des Grossen Rates ausbezahlt, wenn sie als Mitglied einer ordentlichen Kommission
 des Grossen Rates bezeichnet werden.
 Eine Entschädigung von 200 Franken für eine Fraktionssitzung pro Session
 des Grossen Rates.
