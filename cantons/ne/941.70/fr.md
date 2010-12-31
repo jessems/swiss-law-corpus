@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.70"
 title: "Loi sur la prostitution et la pornographie"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/62999/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11980"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la prostitution et la pornographie (LProst)
 
 Etat au
 er
-1 décembre 2008
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 7, 10, 26 et 55 de la Constitution de la République et Canton de
@@ -60,16 +60,18 @@ Art. 3 La prostitution est l'activité d'une personne qui se livre habituellemen
 des actes sexuels ou d'ordre sexuel, avec un nombre déterminé ou
 indéterminé de clients, moyennant rémunération.
 
-FO 2005 No 50
+Obligation
+d'informer
+
+o
+
+FO 2005 N 50
 1)
 RSN 101
 
 1
 
 941.70
-Obligation
-d'informer
-
 Art. 42) 1Toute personne s'adonnant à la prostitution, désireuse de s'y
 adonner, ou qui cesse toute activité liée à celle-ci, est tenue d'informer
 l'autorité compétente.
@@ -187,14 +189,29 @@ autorités.
 
 Contrôles
 
-Art. 12 1Les autorités compétentes peuvent en tout temps, dans le cadre de
+Art. 123) 1Les autorités compétentes peuvent en tout temps, dans le cadre de
 leurs attributions respectives et au besoin par la contrainte, procéder au
 contrôle des salons et de l'identité des personnes qui s'y trouvent.
 2
 
-Ce droit d'inspection s'étend aux appartements ou aux locaux particuliers des
-personnes qui desservent ces salons ou qui y logent, lorsque ceux-ci sont
-attenants au salon.
+L'accès aux appartements ou aux locaux particuliers des personnes qui
+desservent ces salons ou qui y logent, lorsque ceux-ci sont attenants au salon,
+est soumis aux dispositions du code de procédure pénale suisse (CPP), du 5
+octobre 20074), relatives à la visite domiciliaire.
+3
+
+Dans l'exercice de leurs fonctions, les collaborateurs de l'autorité compétente
+chargés de ces contrôles ont qualité d'agents de la police judiciaire.
+
+3)
+4)
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+RS 312.0
+
+3
+
+941.70
 Fermeture du
 salon
 
@@ -204,9 +221,6 @@ a) n'a pas rempli son obligation d'annoncer en vertu de l'article 8;
 b) ne remplit pas ou plus les conditions personnelles de l'article 9;
 c) n'a pas procédé aux communications qui lui incombent en vertu de l'article
 10;
-3
-
-941.70
 d) n'a pas respecté les obligations que lui impose l'article 11.
 2
 
@@ -276,63 +290,56 @@ concertent pour assurer une application cohérente de la présente loi.
 A cette fin, elles se transmettent leurs informations, se donnent connaissance
 des infractions qu'elles constatent et se communiquent les décisions qu'elles
 rendent.
+4
+
+941.70
 Mesures
 administratives
 a) visite des lieux
 
-Art. 193) 1Dans la mesure nécessaire à l'exécution de la présente loi, les
+Art. 195) 1Dans la mesure nécessaire à l'exécution de la présente loi, les
 représentants de l'autorité compétente ont accès aux lieux et locaux où
 s'exerce la prostitution ou le commerce d'objets pornographiques et sont
 autorisés:
-3)
-
-4
-
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
-
-941.70
 a) à inspecter les locaux, ainsi que, pour ceux où s'exerce la prostitution, les
 objets, registres, livres comptables et pièces justificatives qui s'y trouvent;
 b) à saisir et à emporter le matériel pouvant servir de pièce à conviction.
 2
 
-L'intervention de la police neuchâteloise s'effectue au surplus conformément
-au code de procédure pénale neuchâtelois et à la loi sur la police
-neuchâteloise (LPol).
+Abrogé
+
 b) autres mesures
 
-Art. 20 1Indépendamment des autres mesures prévues par la législation
+Art. 206) 1Indépendamment des autres mesures prévues par la législation
 fédérale ou cantonale, ou par la présente loi et ses dispositions d'exécution,
 l'autorité compétente prend toute mesure propre à faire cesser un état de fait
 contraire au droit.
 2
 
-Elle peut notamment ordonner la fermeture de locaux, l'enlèvement
-d'installations ou le séquestre d'objets ou de valeurs servant, ayant servi ou
-devant servir à une activité illicite, ou qui en sont le produit.
-c) séquestre
+Elle peut notamment ordonner la fermeture de locaux ou l'enlèvement
+d'installations.
+Séquestre
 
-Art. 21 Les objets et valeurs séquestrés sont remis à l'autorité judiciaire
-compétente, qui statue sur leur sort conformément aux dispositions du code
-pénal suisse et du code de procédure pénale neuchâtelois.
+Art. 217) Les collaborateurs de l'autorité compétente qui ont la qualité
+d'agents de la police judiciaire peuvent séquestrer des objets ou des valeurs
+patrimoniales, conformément aux articles 263 et suivants CPP.
 
-Procédure et voies Art. 22 La procédure et les voies de droit sont régies par la
+Procédure et voies Art. 228) 1La procédure et les voies de droit sont régies par la loi sur la
 de droit
-procédure et la juridiction administratives (LPJA), du 27 juin 19794)
+procédure et la juridiction administratives (LPJA), du 27 juin 19799).
+2
 
-loi sur la
-, et la loi sur
-l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
-19835).
+Les décisions prises en application de la présente loi peuvent faire l'objet d'un
+recours au département désigné par le Conseil d'Etat, puis au Tribunal
+cantonal.
 
 CHAPITRE 7
 Dispositions pénales
-Infractions à la
-présente loi
+Contraventions
 
-Art. 23 1Sous réserve de l'application des dispositions pénales particulières
-de la législation fédérale et cantonale, les infractions à la présente loi et à ses
-dispositions d'exécution sont punies des arrêts ou de l'amende.
+Art. 2310) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+la présente loi ou à ses dispositions d'exécution, sera puni de l'amende jusqu'à
+40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
@@ -346,6 +353,27 @@ a) au département compétent, lorsqu'elle concerne l'application du droit
 cantonal;
 b) au Conseil communal intéressé, lorsqu'elle concerne l'application du droit
 communal.
+
+5)
+
+er
+
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du 2
+novembre 2010 (FO 2010 N° 45)
+6)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+7)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+8)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+9)
+RSN 152.130
+10)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+
+5
+
+941.70
 2
 
 Si l'administration cantonale ou le Conseil communal en fait la demande, le
@@ -358,15 +386,7 @@ conformité
 
 Art. 25 Les personnes concernées par la présente loi ont un délai de trois
 mois, dès son entrée en vigueur, pour s'y conformer.
-4)
-5)
 
-RSN 152.130
-RSN 152.100
-
-5
-
-941.70
 Promulgation
 
 Art. 26
