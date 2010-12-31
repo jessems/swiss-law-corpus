@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Verordnung vom 29. November 2002 über die Beförderung gefährlicher Güter auf der Strasse (SDR)"
 short: "SDR"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ auf der Strasse
 741.621
 
 (SDR)
-vom 29. November 2002 (Stand am 1. Januar 2010)
+vom 29. November 2002 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 4, 103 und 106 des Strassenverkehrsgesetzes
@@ -123,6 +123,7 @@ integrierenden Bestandteil dieser Verordnung.
 2 Das Bundesamt für Strassen (ASTRA) führt eine Liste der weiteren internationalen
 
 Abkommen, denen die Schweiz im Rahmen des ADR beigetreten ist.9
+
 Art. 5
 
 Ausnahmen und Abweichungen
@@ -179,6 +180,7 @@ Versand der Güter
 1 Wer gefährliche Güter versendet, muss sich vergewissern, dass der Transport zu
 
 den in dieser Verordnung verlangten Bedingungen ausgeführt wird.
+
 2 Die versendende Person muss sich vergewissern, dass die vom Empfänger oder
 
 Beförderer gelieferten Verpackungen den Vorschriften entsprechen. Ist sie dazu
@@ -213,6 +215,7 @@ Zusätzliche Pflichten und Rechte der Fahrzeugführer
 1 Der Fahrzeugführer muss vor der Beförderung gefährlicher Güter die vorgeschrie-
 
 benen Dokumente zur Kenntnis nehmen.
+
 2 Fahrzeugführern, die gefährliche Güter befördern, ist der Genuss alkoholischer
 
 Getränke während der Arbeitszeit und innert sechs Stunden vor Beginn der Arbeit
@@ -247,8 +250,8 @@ Füllen und Entleeren von Tanks
 dürfen nicht an Stellen umgepumpt werden, wo sie leicht in ein ober- oder unterirdisches Gewässer oder unmittelbar in die Kanalisation fliessen könnten. Werden
 regelmässig grössere Mengen aufgefüllt und entleert, sind zusätzlich die Vorschriften über den Gewässerschutz zu beachten.
 3 Für die Einhaltung der Vorschriften beim Füllen der Tanks sind die versendenden
-
 wie die füllenden Personen verantwortlich.
+
 Art. 13
 
 Verkehrsbeschränkungen
@@ -263,10 +266,11 @@ entsprechend signalisierte Strassenstrecken (2.10.1, 2.11; Art. 19
 Abs. 1 SSV13) dürfen von Fahrzeugen mit gefährlichen Gütern nicht oder nur
 beschränkt befahren werden. Diese Strecken sowie die damit verbundenen
 Beschränkungen sind in Anhang 2 dieser Verordnung enthalten.14
+2bis Ausnahmebewilligungen
 
-2bis Ausnahmebewilligungen für Strassenstrecken nach Absatz 2 können erteilt
+für Strassenstrecken nach Absatz 2 können erteilt
+
 werden:
-
 a.
 
 für Nationalstrassen: vom ASTRA;
@@ -504,7 +508,7 @@ SR 741.013
 Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 2189).
 Fassung gemäss Anhang Ziff. 18 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 SR 741.41
 Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 2189).
@@ -521,6 +525,7 @@ Anpassungen und Weisungen
 1 Die Anhänge dieser Verordnung können vom Eidgenössischen Departement für
 
 Umwelt, Verkehr, Energie und Kommunikation (Departement) erlassen und geändert werden.
+
 2 Das Departement kann für den Vollzug dieser Verordnung Weisungen erlassen.
 
 5. Abschnitt: Schlussbestimmungen
@@ -533,56 +538,12 @@ Aufhebung und Änderung bisherigen Rechts
 der Strasse wird aufgehoben.
 2 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Ordnungsbussenverordnung vom 4. März 199629
-Anhang 1 Ziff. 104 und 105
-…
-2. Verordnung vom 19. Juni 199530 über die technischen Anforderungen
-an Strassenfahrzeuge
-Art. 1 Abs. 4
-…
-Art. 3 Abs. 3 Bst. r
-…
-3. Verordnung vom 19. Juni 199531 über Gebühren des Bundesamtes
-für Strassen im Bereich der Strassenverkehrsgesetzgebung
-Anhang 1 Ziff. 3
-…
-4. Verkehrsversicherungsverordnung vom 20. November 195932
-Art. 12 Abs. 1
-…
-
-28
-29
-30
-31
-32
-
-8
-
-[AS 1985 620 , 1989 2482, 1994 3006 Art. 36 Ziff. 3, 1995 4425 Anhang 1 Ziff. II 11
-4866, 1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 Art. 6, 1999 751 Ziff. II, 2002 1183]
-SR 741.031. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 741.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-[AS 1995 3991, 1998 1796 Art. 1 Ziff. 3, 2002 4212 Art. 29 Abs. 2 Ziff. 3, 2003 3369,
-2006 1673 4705 Ziff. II 61. AS 2007 5773 Art. 9].
-SR 741.31. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-Beförderung gefährlicher Güter auf der Strasse
-
-741.621
-
-5. Verordnung vom 19. Juni 199533 über die Typengenehmigung
-von Strassenfahrzeugen
-Anhang 1, Ziffer 2.3, 7. Lemma
-Aufgehoben
-6. Verordnung vom 15. Juni 200134 über Gefahrgutbeauftragte für
-die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässer
-Art. 3 Bst. b
-…
+…29
 Art. 30
 
 Übergangsbestimmung
 
-Einträge in Fahrzeugausweise von Tankfahrzeugen nach Artikel 1535 der Verordnung vom 17. April 198536 über die Beförderung gefährlicher Güter auf der Strasse
+Einträge in Fahrzeugausweise von Tankfahrzeugen nach Artikel 1530 der Verordnung vom 17. April 198531 über die Beförderung gefährlicher Güter auf der Strasse
 ersetzen bis zum nächsten Halterwechsel oder bis zur nächsten Fahrzeugprüfung die
 gemäss ADR geforderte Zulassungsbescheinigung.
 Art. 31
@@ -591,38 +552,35 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-33
-34
-35
-36
+28
+29
+30
+31
 
-SR 741.511
-SR 741.622. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+8
+
+[AS 1985 620 , 1989 2482, 1994 3006 Art. 36 Ziff. 3, 1995 4425 Anhang 1 Ziff. II 11
+4866, 1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 Art. 6, 1999 751 Ziff. II, 2002 1183]
+Die Änderungen können unter AS 2001 4212 konsultiert werden.
 AS 1994 3006
 [AS 1985 620]
 
-9
+Beförderung gefährlicher Güter auf der Strasse
 
 741.621
+Anhang 132
+Anhang 233
+Anhang 334
 
-Strassenverkehr
+32
 
-Anhang 137
-Anhang 238
-Anhang 339
+33
 
-37
+34
 
-38
-
-39
-
-10
-
-Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR
-veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
-Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen
-werden (siehe AS 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735).
+Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf
+Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden (siehe
+AS 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735, 2010 4283).
 Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR
 veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
 Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen
@@ -631,3 +589,11 @@ Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR
 veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
 Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen
 werden (siehe AS 2002 4224, 2008 5087).
+
+9
+
+741.621
+
+10
+
+Strassenverkehr
