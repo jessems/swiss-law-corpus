@@ -1,278 +1,311 @@
 ---
 jurisdiction: "TI"
 number: "572.110"
-title: "Regolamento della legge di applicazione alla legge federale 25 marzo 1977 sugli esplosivi del 17 giugno 1981"
+title: "Regolamento della legge di applicazione della legge federale 25 marzo 1977 sugli esplosivi"
 lang: "it"
-version: "2004-04-23"
-source: "https://www.lexfind.ch/tolv/111884/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/111900/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20782"
 format: "pdf"
 ---
 
-9.2.2.4.1: R della legge di applicazione alla legge federale 25 marzo 1977 sugli esplosivi del 17 giugno 1981
-- 20 aprile 2004
-
 9.2.2.4.1
 Regolamento
-della legge di applicazione alla legge federale 25 marzo 1977
-sugli esplosivi del 17 giugno 1981
-(del 20 aprile 2004)
+della legge di applicazione della legge federale 25 marzo 1977
+sugli esplosivi (RLCLEspl)
+(del 14 dicembre 2010)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la Legge di applicazione alla legge federale 25 marzo 1977 sugli esplosivi del 17 giugno 1981,
-d e c r e t a :
-Capitolo I
-Autorità competenti
-Autorità competenti (art. 2 e 3)
-1
+visti gli art. 2 e 6 della legge del 10 novembre 2010 di applicazione della legge federale 25 marzo
+1977 sugli esplosivi (LCLEspl),
+decreta:
+Autorità competente
+1Il Dipartimento delle istituzioni, Polizia cantonale, è l’autorità competente per
 Art. 1
-Il Dipartimento delle istituzioni, Sezione dei permessi e dell’ immigrazione, Uﬃcio dei permessi
-(in seguito: Ufficio) è l’ autorità competente ad applicare la Legge.
-2
-La Polizia cantonale è competente per il rilascio degli attestati di cui all’ art. 3 lett. f) della legge.
-Capitolo II
-Tasse
-Permessi di vendita al dettaglio di pezzi pirotecnici
-da spettacolo (art. 3 lett. a)
-1
+l’applicazione delle disposizioni federali e cantonali sugli esplosivi.
+2La Polizia cantonale può delegare le attività di controllo alle polizie comunali.
+Autorizzazione per spettacoli con impiego di
+fuochi d’artificio che presentano un rischio
+potenziale elevato (categoria 4) 1. Domanda
 Art. 2
-Per il rilascio di un’ autorizzazione di vendita al dettaglio di pezzi pirotecnici da spettacolo è
-percepita una tassa di fr. 100.--.
-2
-Se l’ autorizzazione concerne ditte con più succursali la tassa è aumentata di fr. 50.-- per ogni ulteriore
-posto di vendita autorizzato.
-Permessi per grandi utilizzatori (art. 3 lett. a)
+La domanda per l’ottenimento dell’autorizzazione per spettacoli con impiego di fuochi
+d’artificio di categoria 4 deve essere presentata su modulo ufficiale alla Polizia cantonale almeno
+15 giorni prima della data prevista, già munita del preavviso del Municipio del comune dove è
+organizzato lo spettacolo e della Federazione cantonale ticinese servizi ambulanze, con i seguenti
+allegati:
+a) planimetria 1:25 000 con indicazione dei punti di carica e di tiro;
+b) copia dell’attestato di assicurazione responsabilità civile.
+2. Rilascio
+1La Polizia cantonale rilascia l’autorizzazione per la tenuta dello spettacolo pirotecnico
 Art. 3
+e informa gli uffici cantonali e gli enti coinvolti.
+2L’autorizzazione può contenere oneri e condizioni.
+Permessi di vendita al dettaglio di fuochi d’artificio
+1. Domanda
+Art. 4
+La domanda per l’ottenimento dell’autorizzazione per la vendita al dettaglio di fuochi
+d’artificio deve essere presentata su modulo ufficiale alla Polizia cantonale entro il 31 maggio di
+ogni anno con i seguenti allegati:
+a) piano dettagliato degli spazi commerciali di vendita e deposito dei fuochi d’artificio;
+b) fotocopia di un documento d’identità del responsabile di vendita.
+2. Rilascio
+Art. 5
+La Polizia cantonale rilascia l’autorizzazione per la vendita al dettaglio di fuochi
+d’artificio che può contenere oneri e condizioni.
+Tasse permessi per grandi utilizzatori di esplosivi
+Art. 6
 Sono percepite le seguenti tasse:
-a) Esplosivi
+a) esplosivi
 fino a
 10 kg
-fr. 20.-da
-11
+20 fr.
+da
+11 kg
 a
 100 kg
-fr. 30.-da
-101
+30 fr.
+da
+101 kg
 a
 200 kg
-fr. 40.-da
-201
+40 fr.
+da
+201 kg
 a
 350 kg
-fr. 50.-da
-351
+50 fr.
+da
+351 kg
 a
 500 kg
-fr. 70.-da
-501
+70 fr.
+da
+501 kg
 a
 750 kg
-fr. 90.-da
-751
+90 fr.
+da
+751 kg
 a
-1000 kg
-fr. 110.-da
-1001
+1'000 kg
+110 fr.
+da
+1'001 kg
 a
-2000 kg
-fr. 150.-da
-2001
+2'000 kg
+150 fr.
+da
+2'001 kg
 a
-3000 kg
-fr. 180.-oltre
-3001 kg
-fr. 200.-b) Miccia detonante
-fino a
-200 m
-fr. 20.-da
-201
-a
-500 m
-fr. 30.-da
-501
-a
-1'000 m
-fr. 50.-da
-1001
-a
-3'000 m
-fr. 80.-da
-3001
-a
-5'000 m
-fr. 100.-da
-5001
-a
-7'500 m
-fr. 130.-da
-7501
-a
-10'000 m
-fr. 170.-oltre
-10'001 m
-fr. 200.-c) Detonatori elettrici, elettronici e non elettrici
+3'000 kg
+180 fr.
+oltre
+3'000 kg
+200 fr.
+
+1
+
+b) detonatori elettrici, elettronici e non elettrici
 fino a
 500 pezzi
-fr. 20.-da
+20 fr.
+da
 501
 a
 2'500 pezzi
-fr. 50.-da
-2501
+50 fr.
+da
+2'501
 a
 5'000 pezzi
-fr. 80.-da
-5001
+80 fr.
+da
+5'001
 a
 7'500 pezzi
-fr. 110.-da
-7501
+110 fr.
+da
+7'501
 a
 10'000 pezzi
-fr. 140.-oltre
-10'001 pezzi
-fr. 170.--
-
-d) Miccia di sicurezza
-fino a
-da
-201
-a
-da
-501
-a
-da
-1001
-a
-da
-3001
-a
-da
-5001
-a
-da
-7501
-a
+140 fr.
 oltre
-
+10'000 pezzi
+170 fr.
+c) miccia di sicurezza
+fino a
 200 m
+20 fr.
+da
+201 m
+a
 500 m
+30 fr.
+da
+501 m
+a
 1'000 m
+50 fr.
+da
+1'001 m
+a
 3'000 m
+80 fr.
+da
+3'001 m
+a
 5'000 m
+100 fr.
+da
+5'001 m
+a
 7'500 m
+130 fr.
+da
+7'501 m
+a
 10'000 m
-10'001 m
-
-fr. 20.-fr. 30.-fr. 50.-fr. 80.-fr. 100.-fr. 130.-fr. 170.-fr. 200.--
-
-Permessi per piccoli utilizzatori (art. 3 lett. i)
-Art. 4
+170 fr.
+oltre
+10'000 m
+200 fr.
+Tasse permessi per piccoli utilizzatori di esplosivi
+Art. 7
 Sono percepite le seguenti tasse:
-a) Esplosivi
+a) esplosivi
 fino a
 5 kg
-fr. 5.-da
-6
+5 fr.
+da
+6 kg
 a
 10 kg
-fr. 15.-da
-11
+15 fr.
+da
+11 kg
 a
 15 kg
-fr. 20.-da
-16
+25 fr.
+da
+16 kg
 a
 20 kg
-fr. 35.-da
-21
+40 fr.
+da
+21 kg
 a
 25 kg
-fr. 50.-b) Miccia detonante
+55 fr.
+b) detonatori elettrici, elettronici e non elettrici
 fino a
-200 m
-fr. 5.-da
-201
+5 pezzi
+5 fr.
+da
+6
 a
-500 m
-fr. 10.-da
-501
+20 pezzi
+30 fr.
+da
+21
 a
-1'000 m
-fr. 15.-da
-1001
-a
-3'000 m
-fr. 20.-da
-3001
-a
-5'000 m
-fr. 25.-da
-5001
-a
-7'500 m
-fr. 30.-da
-7501
-a
-10'000 m
-fr. 35.-oltre
-10'001 m
-fr. 40.-c) Detonatori elettrici, elettronici e non elettrici
-fino a
-10 pezzi
-fr. 10.-da
-11
-a
-30 pezzi
-fr. 20.-da
-31
-a
-50 pezzi
-fr. 30.-da
-51
+40 pezzi
+50 fr.
+da
+41
 a
 75 pezzi
-fr. 40.-da
+75 fr.
+da
 76
 a
 100 pezzi
-fr. 50.-d) Miccia di sicurezza
+100 fr.
+c) miccia di sicurezza
 fino a
-200 m
-fr. 5.-da
-201
+10 m
+5 fr.
+da
+11 m
 a
-500 m
-fr. 10.-da
-501
+20 m
+25 fr.
+da
+21 m
 a
-1'000 m
-fr. 15.-da
-1001
+30 m
+55 fr.
+da
+31 m
 a
-3'000 m
-fr. 20.-da
-3001
+40 m
+70 fr.
+da
+41 m
 a
-5'000 m
-fr. 25.-da
-5001
+50 m
+85 fr.
+oltre
+50 m
+100 fr.
+Tasse autorizzazioni spettacoli con impiego
+di fuochi d’artificio che presentano
+un rischio potenziale elevato (categoria 4)
+Art. 8
+Per ogni autorizzazione è percepita una tassa base di fr. 200.–, alla quale sono
+aggiunti gli importi seguenti, a seconda della quantità di materiale pirotecnico utilizzato:
+fino a
+200 kg
+100 fr.
+da
+201 kg
 a
-7'500 m
-fr. 30.-da
-7501
+400 kg
+200 fr.
+da
+401 kg
 a
-10'000 m
-fr. 35.-oltre
-10'001 m
-fr. 40.-Entrata in vigore
-Art. 5
-Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-[1]
-entra immediatamente in vigore.
+600 kg
+300 fr.
+da
+601 kg
+a
+800 kg
+400 fr.
+da
+801 kg
+a
+1000 kg
+500 fr.
+da
+1001 kg
+a
+1200 kg
+600 fr.
+da
+1201 kg
+a
+1500 kg
+700 fr.
+oltre
+1500 kg
+800 fr.
+Tasse permessi di vendita al dettaglio
+di fuochi d’artificio
+Art. 9
+Per il primo giorno di vendita è percepita una tassa di 50 franchi e per ogni giorno
+supplementare 30 franchi.
+Norma abrogativa
 
-Pubblicato nel BU 2004, 197.
+2
 
-[1]
+Art. 10
+Il regolamento del 20 aprile 2004 della legge del 17 giugno 1981 di applicazione alla
+legge federale 25 marzo 1977 sugli esplosivi è abrogato.
+Entrata in vigore
+Art. 11
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+esecutivi ed entra in vigore il 1° gennaio 2011.
 
-Entrata in vigore: 23 aprile 2004 - BU 2004, 189.
+Pubblicato nel BU 2010, 612.
+
+3
