@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/565"
 title: "Ordonnance du DDPS du 25 août 2009 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l'homme et à l'aide humanitaire (OPers-PDHH-DDPS)"
 short: "OPers-PDHH-DDPS"
 lang: "fr"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/565/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-565-20091001-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/565/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-565-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sur le personnel affecté à la promotion de la paix,
 au renforcement des droits de l’homme et à l’aide
 humanitaire
 (OPers-PDHH-DDPS)
-du 25 août 2009 (Etat le 1er octobre 2009)
+du 25 août 2009 (Etat le 1er janvier 2011)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
-vu l’art. 40 de l’ordonnance du 2 décembre 2005 sur le personnel affecté
-à la promotion de la paix, au renforcement des droits de l’homme et à l’aide
+vu l’art. 40 de l’ordonnance du 2 décembre 2005 sur le personnel affecté à
+la promotion de la paix, au renforcement des droits de l’homme et à l’aide
 humanitaire (OPers-PDHH)1,
 arrête:
 
@@ -35,7 +35,8 @@ Objet et champ d’application
 
 1 La présente ordonnance règle pour les engagements militaires et la partie militaire
 
-des engagements civilo-militaires en faveur de la promotion de la paix, du renforcement des droits de l’homme et de l’aide humanitaire:
+des engagements civilo-militaires en faveur de la promotion de la paix, du renforcement des droits de l’homme et de l’aide humanitaire et pour la formation de troupes
+étrangères à l’étranger:2
 a.
 
 les rapports de travail du personnel à former et du personnel engagé;
@@ -50,13 +51,17 @@ s’applique impérativement aussi au personnel militaire qui accomplit la forma
 ou l’engagement.
 3 Elle ne s’applique pas aux militaires qui accomplissent la formation ou l’engage-
 
-ment dans le cadre du service militaire avec imputation sur la durée totale des services d’instruction selon les art. 9 et 10 de l’ordonnance du 19 novembre 2003 concernant les obligations militaires (OOMi)2 ou qui accomplissent un service militaire
-volontaire au sens de l’art. 35 OOMi.
+ment dans le cadre du service militaire avec imputation sur la durée totale des services d’instruction selon les art. 9 et 10 de l’ordonnance du 19 novembre 2003
+concernant les obligations militaires (OOMi)3 ou qui accomplissent un service
+militaire volontaire au sens de l’art. 35 OOMi.
 
 RO 2009 4773
 1
 RS 172.220.111.9
 2
+Nouvelle teneur selon le ch. I 1 de l'O du DDPS du 14 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6099).
+3
 RS 512.21
 
 1
@@ -64,13 +69,13 @@ RS 512.21
 172.220.111.91
 Art. 2
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Compétences
 
 1 Les autorités compétentes pour les décisions de l’employeur sont celles citées à
 
-l’art. 2 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération3 ainsi
+l’art. 2 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération4 ainsi
 que dans les directives s’y basant.
 2 L’Etat-major de conduite de l’armée est compétent pour gérer le personnel.
 
@@ -86,13 +91,12 @@ Rapports de travail
 2 Le fait d’avoir achevé la formation ne donne pas automatiquement droit à être
 
 recruté pour un engagement.
-3 Pendant
+3 Pendant la durée des rapports de travail, le personnel a le statut de militaire con-
 
-la durée des rapports de travail, le personnel a le statut de militaire
-contractuel au sens de l’art. 47, al. 3, de la loi du 3 février 1995 sur l’armée et
-l’administration militaire4 (LAAM) à l’exception des militaires de métier selon
+tractuel au sens de l’art. 47, al. 3, de la loi du 3 février 1995 sur l’armée et
+l’administration militaire5 (LAAM) à l’exception des militaires de métier selon
 l’art. 47, al. 1, LAAM. Il n’est pas soumis à l’ordonnance du DDPS du 9 décembre
-2003 sur le personnel militaire5.
+2003 sur le personnel militaire6.
 Art. 4
 
 Durée déterminée du contrat de travail
@@ -113,12 +117,20 @@ accord. L’Etat-major de conduite de l’armée peut accorder une prolongation 
 5 La durée d’un contrat de travail, ou de contrats de travail qui se succèdent sans
 
 interruption, ne doit pas excéder cinq ans.
+Art. 5
 
-3
+Grade militaire
+
+1 Dans le cadre de la formation et de l’engagement, le personnel revêt:
+
+a.
 4
 5
+6
 
 2
+
+le grade qu’il avait jusqu’alors dans l’armée;
 
 RS 172.220.111.3
 RS 510.10
@@ -127,17 +139,7 @@ RS 172.220.111.310.2
 Personnel affecté à la promotion de la paix, au renforcement des droits
 de l’homme et à l’aide humanitaire. O du DDPS
 
-Art. 5
-
 172.220.111.91
-
-Grade militaire
-
-1 Dans le cadre de la formation et de l’engagement, le personnel revêt:
-
-a.
-
-le grade qu’il avait jusqu’alors dans l’armée;
 
 b.
 
@@ -151,12 +153,12 @@ le grade de soldat s’il n’était pas incorporé auparavant dans l’armée.
 
 a.
 
-la nomination au grade d’officier spécialiste selon l’art. 104 LAAM6;
+la nomination au grade d’officier spécialiste selon l’art. 104 LAAM7;
 
 b.
 
 l’attribution d’un autre grade pour une durée limitée en vertu de l’art. 63,
-al. 1, OOMi7.
+al. 1, OOMi8.
 
 Section 3
 
@@ -191,8 +193,8 @@ l’engagement.
 an et de 30 jours par mois.
 4 Ne comptent pas comme jours de vacances:
 
-6
 7
+8
 
 a.
 
@@ -220,7 +222,7 @@ RS 512.21
 172.220.111.91
 Art. 8
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Congé pour faire et pour défaire les bagages
 
@@ -250,14 +252,14 @@ Art. 9
 
 Services d’instruction selon l’OOMi
 
-Si un service d’instruction selon l’appendice 3 OOMi8 coïncide totalement ou partiellement avec un engagement, l’autorité compétente ordonne un déplacement de
+Si un service d’instruction selon l’appendice 3 OOMi9 coïncide totalement ou partiellement avec un engagement, l’autorité compétente ordonne un déplacement de
 service pour des raisons militaires, conformément à l’art. 29 OOMi.
 Art. 10
 
 Qualification et proposition
 
 Pour la qualification et la proposition du personnel en formation et du personnel en
-engagement, les art. 41, 43 et 44 OOMi9 sont applicables par analogie.
+engagement, les art. 41, 43 et 44 OOMi10 sont applicables par analogie.
 Art. 11
 
 Taxe d’exemption de l’obligation de servir
@@ -274,44 +276,21 @@ Art. 12
 
 Modification du droit en vigueur
 
-L’ordonnance du 11 décembre 2003 du DDPS sur le tir hors du service10 est modifiée comme suit:
-Art. 6, let. abis
-…
+…11
+Art. 13
 
-8
+Abrogation du droit en vigueur
+
+L’ordonnance du 26 février 1997 sur le service de promotion de la paix12 est abrogée.
+
 9
 10
+11
+12
 
 4
 
 RS 512.21
 RS 512.21
-RS 512.311. La modification ci-dessous est insérée dans ladite ordonnance.
-
-Personnel affecté à la promotion de la paix, au renforcement des droits
-de l’homme et à l’aide humanitaire. O du DDPS
-
-Art. 13
-
-172.220.111.91
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 26 février 1997 sur le service de promotion de la paix11 est abrogée.
-Art. 14
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er octobre 2009.
-
-11
-
-[RO 1997 860]
-
-5
-
-172.220.111.91
-
-6
-
-Personnel de la Confédération
+La mod. peut être consultée au RO 2009 4773.
+[RO 1997
