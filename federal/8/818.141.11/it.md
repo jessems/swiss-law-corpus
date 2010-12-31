@@ -4,17 +4,20 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordinanza del DFI del 13 gennaio 1999 concernente le dichiarazioni di medici e laboratori"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20090701-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-818.141.11
 Ordinanza
-del DFI concernente le dichiarazioni di medici e laboratori1
-del 13 gennaio 1999 (Stato 1° luglio 2009)
+del DFI concernente le dichiarazioni
+di medici e laboratori1
 
-Il Dipartimento federale dell’interno,
+818.141.11
+
+del 13 gennaio 1999 (Stato 1° gennaio 2011)
+
+Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 3 capoverso 3 dell’ordinanza del 13 gennaio 19992
 sulla dichiarazione,
 ordina:
@@ -83,7 +86,7 @@ Allegato 14
 (art. 1)
 
 Dichiarazioni che permettono l’identificazione delle persone
-(Stato giugno 2009)
+(Stato gennaio 2011)
 Elenco delle dichiarazioni che i medici e i laboratori devono sempre effettuare in
 modo da permettere l’identificazione delle persone (con cognome e nome della
 persona interessata).
@@ -104,24 +107,16 @@ botulinum-Toxin
 
 – Corynebacterium diphtheriae
 
-– Epiglottite
-
-– Haemophilus influenzae
-
 – Febbri emorragiche virali/
 febbre gialla
 
 – Virus delle febbri emorragiche/
 virus della febbre gialla
 
-– Influenza A(H1N1) 2009a
-
-– Virus Influenza A(H1N1) 2009a
-
-– Influenza A HxNy (nuovo subtipo)
+– Influenza A HxNy (nuovo subtipo)a
 
 – Virus Influenza A HxNy
-(nuovo subtipo)
+(nuovo subtipo)a
 
 – Malattia di Creuzfeldt-Jakob
 
@@ -167,8 +162,8 @@ tuberculosis
 
 4
 
-Nuovo testo giusta il n. I dell’O del DFI del 18 giu. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2809).
+Nuovo testo giusta il n. I dell’O del DFI del 16 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5515).
 
 3
 
@@ -192,7 +187,7 @@ a
 
 4
 
-Influenza A(H1N1), apparsa per la prima volta in aprile 2009
+senza Influenza A(H1N1), apparsa per la prima volta in aprile 2009
 
 Dichiarazioni di medici e laboratori
 
@@ -201,7 +196,7 @@ Allegato 25
 (art. 2)
 
 Prime dichiarazioni dei medici
-(Stato giugno 2009)
+(Stato gennaio 2011)
 Elenco delle osservazioni che i medici che lavorano negli ospedali devono dichiarare
 di propria iniziativa ai medici cantonali competenti.
 Oggetto
@@ -260,8 +255,8 @@ b
 di un collega con un titolo di specialista FMH per le malattie infettive (o medicina tropicale e medicina di viaggio)
 senza influenza A(H1N1), apparsa per la prima volta in aprile 2009
 
-Nuovo testo giusta il n. I dell’O del DFI del 18 giu. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2809).
+Nuovo testo giusta il n. I dell’O del DFI del 16 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5515).
 
 5
 
@@ -288,22 +283,11 @@ Difterite
 
 somministrazione di antitossina.
 
-Epiglottide
-
-triade: 1. febbre, 2. mal di gola, 3. stridore inspiratorio
-(non dichiarare lo pseudocrup).
-
 sospetto clinico. Indicare la diagnosi e i Paesi visitati.
 Febbre gialla e altre
 febbri emorragiche
 virali (differenti
 da quelle elencate sopra)
-Influenza A(H1N1)
-2009
-
-influenza A(H1N1), apparsa per la prima volta in aprile
-2009
-
 Morbillo
 
 triade: 1. febbre, 2. esantema maculo-papuloso, 3. tosse,
@@ -334,7 +318,7 @@ Creutzfeldt-Jakob
 
 dopo indagine neurologica residenziale, secondo i criteri
 europei per CJD sporadica: 1. demenza progressiva,
-2. reperto EEG, 3. ≥ 2 di 4 segni clinici.
+2. reperto EEG, 3.  2 di 4 segni clinici.
 
 Malaria (paludismo)
 
@@ -347,7 +331,7 @@ diagnosi clinica.
 
 Tubercolosi
 
-inizio di terapia con ≥ 3 antitubercolotici diversi o la messa
+inizio di terapia con  3 antitubercolotici diversi o la messa
 in evidenza in coltura di micobatteri del complesso
 m. tubercolosis (non dichiarare la chemioprofilassi e la
 reazione positiva alla tubercolina).
@@ -362,7 +346,7 @@ Allegato 36
 (art. 3)
 
 Dichiarazioni dei laboratori
-(Stato giugno 2009)
+(Stato gennaio 2011)
 Elenco delle osservazioni che i laboratori devono dichiarare di propria iniziativa ai
 medici cantonali competenti e all’UFSP.
 Metodoa
@@ -425,32 +409,26 @@ data del prelievo, materiale, aumento del
 titolo; le prove vanno inviate al centro di
 referenza indicato dall’UFSP.
 
-Virus Influenza
-A(H1N1) 2009
-
-C G A
-
-S
-
-messa in evidenza, secondo il concetto di
-laboratorio dell’UFSP, della nuova variante di virus apparsa in aprile 2009; data del
-prelievo, metodo (precisare la messa in
-evidenza di H, N o M); le prove vanno
-inviate al centro di referenza indicato
-dall’UFSP.
-
 Virus Influenza A
 C G A
 HxNy (nuovo subtipo
 con potenziale
-pandemico)
+pandemico)b
+Y. pestis
+
 6
+
+C G A
 
 data del prelievo, materiale, tipo; le prove
 vanno inviate al centro di referenza indicato dall’UFSP.
+S
 
-Nuovo testo giusta il n. I dell’O del DFI del 18 giu. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2809).
+data del prelievo, materiale, metodo sierologico, IgM, aumento del titolo IgG  4 o
+sieroconversione.
+
+Nuovo testo giusta il n. I dell’O del DFI del 16 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5515).
 
 7
 
@@ -460,21 +438,13 @@ Lotta contro le malattie
 
 Metodoa
 
-Y. pestis
-
 Commento e altri dati necessari
-
-C G A
-
-S
 
 Dichiarare entro un giorno
 Aumento delle
 osservazioni o
 evento particolare
 
-data del prelievo, materiale, metodo sierologico, IgM, aumento del titolo IgG ≥ 4× o
-sieroconversione.
 osservazioni che superano la soglia prevista per un dato luogo e un dato lasso di
 tempo e che normalmente non devono
 essere annunciate entro 24 ore o non
@@ -489,6 +459,12 @@ messa in evidenza della tossina.
 
 EHEC verotossina
 pos.
+
+C G
+
+data del prelievo, metodo, sierotipo, tipo di
+tossina.
+
 Virus della febbre
 gialla e di altre
 febbri emorragiche
@@ -496,12 +472,9 @@ febbri emorragiche
 elencate sopra)
 
 C G
-C G
 
 S
 
-data del prelievo, metodo, sierotipo, tipo di
-tossina.
 IgM o sieroconversione, agente, data del
 prelievo.
 
@@ -511,9 +484,7 @@ C G
 
 S
 
-H. influenzae
-
-C
+data del prelievo, materiale, metodo sierologico, risultato.
 
 L. monocytogenes
 
@@ -523,11 +494,7 @@ N. meningitidis
 
 C G
 
-data del prelievo, materiale, metodo sierologico, risultato.
-soltanto da luogo normalmente sterile;
-data del prelievo, materiale, tipo.
 data del prelievo, materiale.
-
 M
 
 soltanto da luogo normalmente sterile,
@@ -544,7 +511,7 @@ C G A
 
 S
 
-data del prelievo, materiale, metodo sierologico (IgM, aumento del titolo ≥ 4×,
+data del prelievo, materiale, metodo sierologico (IgM, aumento del titolo  4,
 sieroconversione).
 
 Virus della
@@ -554,7 +521,7 @@ C G
 
 S
 
-aumento del titolo ≥ 4×, sieroconversione,
+aumento del titolo  4, sieroconversione,
 data del prelievo.
 
 S
@@ -578,21 +545,7 @@ Dichiarazioni di medici e laboratori
 
 Metodoa
 
-Virus Influenza
-A(H1N1) 2009
-
-C G A
-
 Commento e altri dati necessari
-
-S
-
-risultato specifico negativo della messa in
-evidenza della nuova variante di virus
-apparsa in aprile 2009, secondo il concetto
-di laboratorio dell’UFSP; data del prelievo,
-metodo (precisare la messa in evidenza di
-H, N o M)
 
 Dichiarare entro una settimana
 Brucella
@@ -622,16 +575,16 @@ C G A
 
 soltanto del tratto genitale. Data del prelievo, materiale, metodo.
 
-Virus dell’encefalite
-da zecche
+H. influenzae
+
+C
+
+soltanto da luogo normalmente sterile; data
+del prelievo, materiale, tipo.
+
 HIV
 
 C G A
-
-S
-
-data del prelievo, metodo, risultato, IgM,
-aumento del titolo ≥ 4×, sieroconversione.
 
 S
 
@@ -640,7 +593,7 @@ di test (Bollettino UFSP 2006, n. 51, pagg.
 1035-1047), gruppo, tipo. Invio dei formulari di dichiarazione complementare
 HIV/Aids ai medici curanti.
 Laboratori di screening: per ogni test HIV
-reattivo trasmettere l'indirizzo e il numero
+reattivo trasmettere l’indirizzo e il numero
 di telefono del committente al laboratorio
 di conferma.
 Dichiarare all’UFSP entro il 31 gennaio
@@ -656,6 +609,12 @@ Legionella
 
 C G A
 
+N. gonorrhoeae
+
+C G
+
+Plasmodium
+
 S
 
 data del prelievo, materiale, metodo sierologico, titolo degli anticorpi, specie, PCR.
@@ -664,11 +623,13 @@ dell’anno successivo: numero complessivo
 di test eseguiti durante l’anno (secondo il
 metodo e il materiale prelevato) e numero
 di test positivi.
+data del prelievo.
+data del prelievo, specie, metodo
+(microscopico, test rapido).
+
 9
 
 818.141.11
-
-N. gonorrhoeae
 
 Lotta contro le malattie
 
@@ -676,19 +637,11 @@ Metodoa
 
 Commento e altri dati necessari
 
-C G
-
-data del prelievo.
-
-Plasmodium
-
-data del prelievo, specie, metodo
-(microscopico, test rapido).
-
 Prioni
 
 data del prelievo, materiale, istologia,
-messa in evidenza di PrPSc, 14-3-3 proteine nel liquor in caso di sospetto di CJD.
+messa in evidenza di PrPSc, 14-3-3 proteine nel liquor in caso di sospetto
+di CJD.
 
 Salmonella
 
@@ -706,23 +659,21 @@ S. pneumoniae
 
 C G
 
-soltanto da luogo normalmente sterile;
-data del prelievo, materiale, tipo.
+soltanto da luogo normalmente sterile; data
+del prelievo, materiale, tipo.
 
 T. pallidum
 
 G
-
-MS
 
 Trichinella spiralis
 Virus della
 chikungunya
 
 MS
-C G
 
-Virus dell’epatite A
+MS
+C G
 
 data del prelievo, materiale, titolo degli
 anticorpi, metodo sierologico
@@ -737,18 +688,28 @@ S
 
 data del prelievo, IgM.
 
+Virus dell’encefalite
+da zecche
+
+S
+
+data del prelievo, metodo, risultato, IgM,
+aumento del titolo  4, sieroconversione.
+
+Virus dell’epatite A
+
 S
 
 anti-HAV-IgM; data del prelievo.
 
 Virus dell’epatite B
 
-A
+G A
 
 S
 
-antigene HBs e/o anti-HBc-IgM; data del
-prelievo.
+antigene HBs e/o anti-HBc-IgM e/o PCR;
+data del prelievo.
 
 Virus dell’epatite C
 
@@ -769,8 +730,21 @@ C G A
 
 S
 
-data del prelievo, materiale, tipo.
+risultati positivi (test rapido antigene
+esclusivo): data del prelievo, materiale,
+tipo/sottotipo;
 
+Virus del Nilo
+occidentale
+(VNO)
+a
+b
+
+10
+
+rislultati negativi di test d’influenza, non
+sottotipo specifici (test rapido antigene
+esclusivo): numero totale di test a settimana.
 G
 
 S
@@ -778,15 +752,9 @@ S
 PCR; eventualmente: differenziare
 VNO/Kunjin, indicazione della provenienza (I oppure II ) se VNO.
 
-Virus del Nilo
-occidentale
-(VNO)
-a
-
-10
-
 C=coltura/isolato; G=genoma (DNA/RNA); A=antigene; E=microscopia elettronica;
 M =microscopia; S=sierologia.
+senza influenza A(H1N1), apparsa per la prima volta in aprile 2009
 
 818.141.11
 
@@ -796,7 +764,7 @@ Allegato 47
 (art. 4)
 
 Dichiarazioni complementari dei medici
-(Stato giugno 2009)
+(Stato gennaio 2011)
 Elenco delle dichiarazioni complementari che i medici cantonali richiedono ai medici curantia.
 Dopo la prima dichiarazione del medico
 
@@ -807,11 +775,6 @@ Entro un giorno
 
 – Bacillus anthracis
 
-– Botulismo
-
-– Clostridium botulinum, Clostridium
-botulinum-Toxin
-
 – Aumento delle osservazioni
 o evento particolare
 (se necessità di indagini)
@@ -819,13 +782,14 @@ o evento particolare
 – Aumento delle osservazioni o evento
 particolare (se necessità di indagini)
 
+– Botulismo
+
+– Clostridium botulinum, Clostridium
+botulinum-Toxin
+
 – Difterite
 
 – Corynebacterium diphtheriae
-
-– Epiglottite
-
-– Haemophilus influenzae
 
 – Febbri emorragiche virali/
 febbre gialla
@@ -833,14 +797,10 @@ febbre gialla
 – Virus delle febbri emorragiche/
 virus della febbre gialla
 
-– Influenza A(H1N1) 2009b
-
-– Virus Influenza A(H1N1) 2009b
-
-– Influenza A HxNy (nuovo subtipo)
+– Influenza A HxNy (nuovo subtipo)b
 
 – Virus Influenza A HxNy
-(nuovo subtipo)
+(nuovo subtipo)b
 
 – Malattia invasiva da meningococchi
 
@@ -875,11 +835,13 @@ Acuta Severa)
 
 – Virus del vaiolo (Variola/Vaccinia)
 – Vibrio cholerae
+– Virus della rosolia
+– EHEC verotossina pos.
 
 7
 
-Nuovo testo giusta il n. I dell’O del DFI del 18 giu. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2809).
+Nuovo testo giusta il n. I dell’O del DFI del 16 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5515).
 
 11
 
@@ -891,14 +853,16 @@ Lotta contro le malattie
 
 Dopo la dichiarazione di laboratorio
 
-– Virus della rosolia
-– EHEC verotossina pos.
 Entro una settimana
 – HIV/Aids (dopo test HIV positivo e/o
 prima malattia che definisce l’Aids
 secondo i criteri europei)
 – Decessi in persone con infezione da
 HIV o Aids
+– Epiglottite
+
+– Haemophilus influenzae
+
 – Malattia di Creutzfeldt-Jakob
 
 – Prioni
@@ -933,4 +897,4 @@ b
 
 In caso di HIV i laboratori di conferma inviano il modulo complementare al medico
 committente.
-Influenza A(H1N1), apparsa per la prima volta in aprile 2009.
+senza Influenza A(H1N1), apparsa per la prima volta in aprile 2009.
