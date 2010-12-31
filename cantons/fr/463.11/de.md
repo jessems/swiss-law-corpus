@@ -1,388 +1,315 @@
 ---
 jurisdiction: "FR"
 number: "463.11"
-title: "Reglement über die Verteilung der Sport-Toto-Gelder"
+title: "Verordnung über die Verteilung des Anteils des Kantons Freiburg am Nettogewinn der Gesellschaft der Loterie Romande zugunsten des Sports"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/18932/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4407"
 format: "pdf"
 ---
 
 463.11
-Reglement
-vom 15. Februar 2005
+Verordnung
+vom 29. Juni 2010
 
-über die Verteilung der Sport-Toto-Gelder
+über die Verteilung des Anteils des Kantons Freiburg am
+Nettogewinn der Gesellschaft der Loterie Romande
+zugunsten des Sports
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien
 und die gewerbsmässigen Wetten;
-gestützt auf Artikel 2 Abs. 4 des Beschlusses vom 6. Februar 1995 über die
-Abteilung für Sport und die Kommission für Sport und Sporterziehung;
-gestützt auf den Vertrag vom 13. November 2001 zwischen der Société de
-la Loterie de la Suisse romande und der Lotteriegemeinschaft, die von der
-Interkantonalen Landeslotterie, der SEVA Lotteriegenossenschaft und der
-Sport-Toto-Gesellschaft gebildet wird;
-gestützt auf die Statuten der Société de la Loterie de la Suisse romande
-vom 6. Februar 2002;
-gestützt auf die Statuten der Sport-Toto-Gesellschaft vom 10. Mai 2003
-über die Verwendung der Sport-Toto-Anteile in den Kantonen;
+gestützt auf die Interkantonale Vereinbarung vom 7. Januar 2005 über die
+Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal
+oder gesamtschweizerisch durchgeführten Lotterien und Wetten;
+gestützt auf die 9. Interkantonale Vereinbarung über die Gesellschaft der
+Loterie Romande vom 18. November 2005;
+gestützt auf das Gesetz vom 22. September 1982 betreffend die Dauer der
+öffentlichen Nebenämter;
+gestützt auf das Lotteriegesetz vom 14. Dezember 2000;
+gestützt auf die Statuten der Gesellschaft der Loterie Romande vom 29.
+Mai 2008;
 auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-Gegenstand
-Dieses Reglement regelt die Verteilung der Sport-Toto-Gelder, die dem
-Kanton Freiburg aus der jährlichen Verteilung der Gewinne der
-Lotteriegemeinschaft (LoGe) und der Loterie Romande (LORO) zufallen.
-Art. 2
-Verwendung der finanziellen Mittel
-1 Die Mittel werden ausschliesslich für die Sporterziehung der Jugend und
-allgemein für die Förderung des Sports verwendet.
+Anwendungsbereich
+Diese Verordnung regelt die Verteilung des Anteils des Kantons Freiburg
+am Nettogewinn der Gesellschaft der Loterie Romande zugunsten des
+Sports.
+
 1
 
-Verteilung der Sport-Toto-Gelder – R
+Nettogewinn der Loterie Romande zugunsten des Sports – V
+
+Art. 2
 
 463.11
 
+Verwendung der Gewinne
+
+1 Die Nettogewinne der Gesellschaft der Loterie Romande zugunsten des
+
+Sports werden ausschliesslich für die Sporterziehung der Jugend sowie für
+die Förderung gemeinnütziger sportlicher Aktivitäten und Sportanlagen
+verwendet.
+2 Sie dürfen nur dazu dienen, gemeinnützige Tätigkeiten zu ermöglichen
+oder zu erleichtern.
+3 Sie dürfen auf keinen Fall zur Erfüllung öffentlich-rechtlicher gesetzlicher
+Verpflichtungen verwendet werden (Art. 5 des Bundesgesetzes vom 8. Juni
+1923 betreffend die Lotterien und die gewerbsmässigen Wetten).
+Art. 3
+Gemeinnützigkeit
+1 Gemeinnützig im Sinne von Artikel 2 Abs. 1 sind die nicht
+gewinnorientierten sportlichen Aktivitäten von Vereinen, Verbänden, Klubs
+und anderen Institutionen, die, ohne einen Meinungs-, Ideologie- und
+Glaubenszwang auszuüben, dem Gemeinwohl dienen.
+2 Gemeinnützig sind Sportanlagen, die für alle oder einen Teil der
+Bevölkerung zugänglich sind und nicht ausschliesslich oder überwiegend
+kommerziellen und/oder touristischen Zwecken dienen.
+Art. 4
+
+Bestimmungszweck der Gewinne
+
+1 Die Nettogewinne der Gesellschaft der Loterie Romande zugunsten des
+
+Sports werden unter Vorbehalt von Artikel 3 namentlich zur Unterstützung
+folgender Bereiche ausgerichtet:
+a) Freiwilliger Schulsport;
+b) Freizeitsport;
+c) Leistungssport, vorrangig Förderung des leistungsorientierten
+Nachwuchssports;
+d) Sportanlagen;
+e) Sportmaterialeinkäufe;
+f) Grössere Sportveranstaltungen;
+g) Aus- und Weiterbildungskurse, Trainingslager und Intervalltrainings;
+h) Ausserordentliche sportliche Veranstaltungen und Aktionen oder solche
+mit präventiver Zielsetzung.
+2 Im Übrigen dienen sie der Äufnung eines Reservefonds, der hauptsächlich
+für grössere Sportanlagen von regionaler, kantonaler oder nationaler
+Bedeutung bestimmt ist.
+
 2
 
-Sie dürfen gemäss Artikel 5 des Bundesgesetzes vom 8. Juni 1923
-betreffend die Lotterien und die gewerbsmässigen Wetten nicht zur
-Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen verwendet
-werden.
-Art. 3
-Verteilung der Gelder
-Beiträge werden in folgenden Bereichen ausgerichtet:
-a) Unterstützung der ordentlichen sportlichen Tätigkeit (ordentlicher
-Beitrag);
-b) Beiträge für Sportbauten;
-c) Beiträge für Materialeinkäufe;
-d) Beiträge
-für
-interregionale,
-nationale
-oder
-internationale
-Sportveranstaltungen;
-e) Beiträge für Aus- und Weiterbildungskurse, Trainingslager und
-aufgeteilte Trainings;
-f) Beiträge für Tätigkeiten von «Sport für alle»;
-g) Beiträge für Spitzensportlerinnen und Spitzensportler und Talente;
-h) ausserordentliche Beiträge;
-i) Einlagen in den Reservefonds;
-j) Unterstützung des freiwilligen Schulsports;
-k) Deckung der Verwaltungskosten der kantonalen Organe, die mit dem
-Vollzug dieses Reglements beauftragt sind.
+Nettogewinn der Loterie Romande zugunsten des Sports – V
+
+463.11
+
 2. KAPITEL
-Kantonale Ausführungsorgane
-Art. 4
+Ausführende Organe
+Art. 5
 Staatsrat
 Der Staatsrat hat folgende Befugnisse:
-a) Er sorgt durch die kantonale Kommission für Sport und Sporterziehung
-dafür, dass das Gesetz vom 8. Juni 1923 betreffend die Lotterien und
-die gewerbsmässigen Wetten und dieses Reglement eingehalten
-werden.
-b) Er genehmigt jedes Jahr auf Antrag der Direktion für Erziehung,
-Kultur und Sport (die Direktion) den Verteilungsplan des kantonalen
-Gewinnanteils.
-
-2
-
-Verteilung der Sport-Toto-Gelder – R
-
-463.11
-
-Art. 5
-Kantonale Kommission für Sport und Sporterziehung
-Die kantonale Kommission für Sport und Sporterziehung (die
-Kommission) hat im Rahmen dieses Reglements folgende Befugnisse:
-a) Sie legt in Richtlinien, die von der Direktion genehmigt werden, die
-Kriterien für die Gewährung des ordentlichen Beitrags und der übrigen
-Beiträge fest.
-b) Sie erstellt zuhanden der Direktion den jährlichen Verteilungsplan;
-dieser bedarf der Genehmigung durch den Staatsrat. Dabei sieht sie
-insbesondere den Betrag für den Freiburgischen Verband für Sport für
-verschiedene Beitragskategorien vor.
-c) Sie entscheidet über die Gewährung von ausserordentlichen Beträgen.
-d) Sie entscheidet über die Unterstützung des freiwilligen Schulsports.
-e) Sie überprüft die Verwendung der gewährten Beiträge.
-f) Im Konfliktfall holt sie die Stellungnahme der Direktion ein.
-g) Sie trifft die Entscheide, die nicht in die Zuständigkeit eines anderen
-Organs fallen.
+a) Er ernennt für eine Amtsperiode den Präsidenten oder die Präsidentin
+und die weiteren Mitglieder der kantonalen Kommission der Loterie
+Romande für den Sport (LoRo-Sport-Kommission). Er achtet dabei auf
+eine gleichmässige Vertretung der betroffenen Kreise des Kantons.
+b) Er genehmigt das Organisationsreglement der LoRo-SportKommission.
+c) Er sorgt für die Einhaltung des Bundesgesetzes vom 8. Juni 1923
+betreffend die Lotterien und die gewerbsmässigen Wetten sowie dieser
+Verordnung durch die LoRo-Sport-Kommission.
+d) Er prüft die ihm von der LoRo-Sport-Kommission unterbreiteten
+Vorschläge über die Verteilung der Nettogewinne der Gesellschaft der
+Loterie Romande zugunsten des Sports und bringt seinerseits
+Vorschläge und Bemerkungen an.
+e) Er genehmigt in einem Beschluss die von der LoRo-Sport-Kommission
+getroffenen Verteilungsentscheide.
 Art. 6
 
-Unterkommission
-a) Zusammensetzung
-1 Die Unterkommission setzt sich aus fünf von der Direktion bezeichneten
-Mitgliedern zusammen; drei von ihnen sind Mitglieder der Kommission.
-2 Präsidentin oder Präsident ist die Vorsteherin oder der Vorsteher des
-Amts für Sport.
-3 Eine Architektin oder ein Architekt oder eine Bauingenieurin oder ein
-Bauingenieur muss ihr als technische Beraterin oder technischer Berater
-angehören.
+Kantonale Kommission der Loterie Romande für den Sport
+a) Organisation
+1 Der LoRo-Sport-Kommission gehören an eine Präsidentin oder ein
+Präsident und vier Mitglieder, von denen zwei die kantonale
+Dachorganisation der Sportverbände vertreten. Zwei weitere Mitglieder
+vertreten das Amt für Sport und das Hochbauamt; sie haben beratende
+Stimme.
+2 Die LoRo-Sport-Kommission organisiert sich in den Grenzen dieser
+Verordnung selbst.
+3 Sie gibt sich ein Organisationsreglement, das sie dem Staatsrat zur
+Genehmigung vorlegt.
 Art. 7
+
 b) Befugnisse
-Die Unterkommission hat die folgenden Befugnisse:
-a) Sie prüft zuhanden der Kommission die Vorschläge für die Gewährung
-ordentlicher oder ausserordentlicher Beiträge.
-b) Sie entscheidet über die Gewährung von Beiträgen an die Sportbauten
-und den Materialeinkauf.
-c) Sie ermächtigt die Gesuchstellerinnen und Gesuchsteller, mit den
-Bauarbeiten für Sportbauten zu beginnen.
+
+Die LoRo-Sport-Kommission hat folgende Befugnisse:
+a) Sie erlässt für jeden Bereich nach Artikel 4 Abs. 1 Richtlinien, die die
+Kriterien für die Zuteilung der Beiträge regeln.
+b) Sie prüft die Beitragsgesuche, die an sie gerichtet werden.
 
 3
 
-Verteilung der Sport-Toto-Gelder – R
+Nettogewinn der Loterie Romande zugunsten des Sports – V
 
 463.11
 
+c) Sie unterbreitet dem Staatsrat Vorschläge zur Entscheidung über die
+Gesuche.
+d) Sie prüft die vom Staatsrat auf diese Vorschläge gemachten
+Anregungen und Einwendungen.
+e) Sie entscheidet über die geprüften Beitragsgesuche.
+f) Sie kontrolliert die Verwendung der gewährten Beiträge.
+g) Sie entscheidet über die Aufhebung und die Rückzahlung von
+Beiträgen, die ihre Rechtfertigung verloren haben.
 Art. 8
-Amt für Sport
-Das Amt für Sport hat im Rahmen dieses Reglements folgende Befugnisse:
-a) Es führt die Entscheide der Unterkommission aus.
-b) Es bewilligt die Auszahlung der von der Unterkommission gewährten
-Beiträge, wenn die entsprechenden Auflagen erfüllt sind.
-c) Es kontrolliert die Verwendung der gewährten Beiträge und legt
-gegenüber der Kommission Rechenschaft ab.
-d) Es erhält die Beziehungen mit der LoGe und der LORO aufrecht.
-e) Es erledigt die laufenden Geschäfte.
+c) Arbeitsweise
+1 Soweit die vorliegende Verordnung nichts Abweichendes bestimmt, gilt
+das Reglement über die Organisation und die Arbeitsweise der
+Kommissionen des Staates für die LoRo-Sport-Kommission sinngemäss.
+2 Die Betriebskosten der LoRo-Sport-Kommission werden aus dem Anteil
+des Kantons Freiburg am Nettogewinn der Gesellschaft der Loterie
+Romande zugunsten des Sports gedeckt.
 Art. 9
-Freiburgischer Verband für Sport
-Der Freiburgische Verband für Sport (FVS) hat folgende Befugnisse:
-a) Er führt bei Verbänden und Vereinen eine Umfrage durch, aufgrund
-der die Verteilung des ordentlichen Beitrags festgelegt wird.
-b) Er entscheidet anhand des ihm jährlich zugewiesenen Betrags über die
-Gewährung von Beiträgen für Sportveranstaltungen, Aus- und
-Weiterbildungskurse, Trainingslager und aufgeteilte Trainings, für
-Tätigkeiten von «Sport für alle» sowie von Spitzensportlerinnen und
-Spitzensportlern oder Talenten.
-c) Er überwacht die Verwendung der gewährten Beiträge und legt
-gegenüber der Kommission Rechenschaft ab.
-3. KAPITEL
-Bedingungen der Beitragsgewährung
+d) Rechnungsprüfung
+Die Rechnung der LoRo-Sport-Kommission wird jedes Jahr vom
+Finanzinspektorat geprüft.
 Art. 10
-Allgemeine Bedingungen
-Beiträge können erhalten:
-a) grundsätzlich die Vereine und Verbände, deren Dachorganisation der
-Swiss Olympic Association angehört;
-b) der freiwillige Schulsport;
-c) der Firmensport, soweit die Strukturen (zum Beispiel die Anlagen) der
-Allgemeinheit zugänglich sind.
+e) Jahresbericht
+Die LoRo-Sport-Kommission verfasst zuhanden des Staatsrats jedes Jahr
+einen Tätigkeitsbericht, der namentlich folgende Informationen enthält:
+a) die Namen der Empfängerinnen oder der Empfänger sowie die Höhe
+der gewährten Beiträge je Bereich;
+b) die Art der unterstützten Aktivitäten und Projekte;
+c) die Verwendung und den Stand des Reservefonds;
+d) den Bericht des Finanzinspektorats.
+Art. 11
+
+Finanzverwaltung
+
+1 Die dem Kanton aus dem Gewinn der Loterie Romande zufliessenden
+
+Gelder zugunsten des Sports werden nach Abzug der Gebühren auf einem
+von der Finanzverwaltung verwalteten besonderen Konto zur Verfügung
+der LoRo-Sport-Kommission gehalten.
+2 Die Finanzverwaltung verwaltet ebenfalls den Reservefonds.
 
 4
 
-Verteilung der Sport-Toto-Gelder – R
+Nettogewinn der Loterie Romande zugunsten des Sports – V
 
 463.11
 
-1. Sportliche Tätigkeit
-Art. 11
-Ordentliche sportliche Tätigkeit
-1 Die Unterstützung der ordentlichen sportlichen Tätigkeit wird
-Sportvereinen und Sportverbänden aufgrund ihrer Mitgliederbestände
-gewährt. Die Eigenschaft als Mitglied wird in Richtlinien festgelegt, die
-von der Direktion genehmigt werden.
-2 Der ordentliche Beitrag wird nicht gewährt, wenn der Verein oder
-Verband auf die Umfrage des FVS nicht antwortet.
+3. KAPITEL
+Verfahren für Beitragsgesuche
 Art. 12
-Unterstützte Tätigkeiten
-1 Es können unterstützt werden:
-a) interregionale, nationale und internationale Sportveranstaltungen;
-b) Aus- und Weiterbildungskurse, Trainingslager und aufgeteilte
-Trainings;
-c) Tätigkeiten von «Sport für alle»;
-d) Spitzensportlerinnen und Spitzensportler oder Talente.
-2 Die Gewährungsbedingungen werden gemäss Artikel 5 Bst. a dieses
-Reglements in Richtlinien festgehalten.
+
+Beitragsgesuche
+a) Grundsätze
+1 Beitragsgesuche müssen schriftlich an die LoRo-Sport-Kommission
+gerichtet werden.
+2
+Sie können von Vereinen, Verbänden, Klubs und weiteren
+gemeinnützigen Institutionen eingereicht werden. Schulen können Gesuche
+für den freiwilligen Schulsport einreichen.
+3 Mit dem Gesuch müssen alle sachdienlichen Belege eingereicht werden,
+namentlich Statuten, Stiftungsurkunde, Liste der Vorstandsmitglieder,
+Mitgliederliste, genehmigte Jahresrechnung mit dem Revisionsbericht,
+angenommenes Budget, Kostenvoranschläge und Finanzierungsplan.
+4 Es besteht kein Rechtsanspruch auf einen Beitrag.
 Art. 13
-Nicht unterstützte Tätigkeiten
-1 Nicht unterstützt werden insbesondere:
-a) Tätigkeiten, die eine öffentlich-rechtliche gesetzliche Verpflichtung
-darstellen;
-b) die Sanierung der finanziellen Situation eines Sportvereins oder
-Sportverbands;
-c) die Schuldentilgung.
-2 Die Richtlinien führen die übrigen nicht unterstützten Tätigkeiten auf.
+
+b) Unzulässige Gesuche
+
+1
+
+Auf Gesuche einer Privatperson oder einer Personengruppe ohne
+Rechtspersönlichkeit wird nicht eingetreten.
+2 Auf Gesuche für eine Defizitgarantie wird nicht eingetreten.
 Art. 14
-Beitragsgesuch
-Beitragsgesuche für Tätigkeiten nach Artikel 12 dieses Reglements müssen
-an den FVS gerichtet werden.
+
+c) Fristen
+
+1
+
+Die LoRo-Sport-Kommission verteilt die Beiträge vierteljährlich. Die
+Beitragsgesuche müssen jeweils vor Ende Februar, Mai, August oder
+November eingereicht werden.
+2 Beitragsgesuche, die beim Ablauf dieser Fristen unvollständig sind,
+werden erst im darauf folgenden Quartal behandelt.
 Art. 15
-Rückerstattung
-1 Wurde ein Beitrag aufgrund falscher Angaben gewährt, so kann die
-Rückerstattung des gesamten Beitrags oder eines Teils davon verlangt
-werden.
+
+d) Erneute Einreichung eines Gesuches
+
+Wer einen Beitrag erhalten hat, kann im gleichen Jahr in der Regel kein
+neues Gesuch stellen.
+Art. 16
+
+Prüfung der Gesuche
+a) Zusätzliche Angaben
+Wer ein Beitragsgesuch gestellt hat, kann von der LoRo-Sport-Kommission
+jederzeit aufgefordert werden, die gelieferten Angaben zu vervollständigen.
+Art. 17
+
+b) Anhörung der Amtsstellen
+
+Die LoRo-Sport-Kommission prüft die ihr unterbreiteten Beitragsgesuche
+und gibt den betroffenen Amtsstellen die Möglichkeit zur Stellungnahme.
 5
 
-Verteilung der Sport-Toto-Gelder – R
+Nettogewinn der Loterie Romande zugunsten des Sports – V
+
+Art. 18
 
 463.11
 
-2
+Übermittlung der Vorschläge
 
-Der Betrag muss innert 30 Tagen zurückerstattet werden. Wird eine
-andere Zahlungsweise gewährt, so wird ab Fälligkeit der Forderung ein
-Zins von 5 % pro Jahr erhoben.
-Art. 16
-Verweigerung, Streichung oder Kürzung des Beitrags
-Werden Richtlinien nicht beachtet, so wird der Beitrag abgelehnt,
-aufgehoben oder gekürzt.
-2. Sportbauten und Materialeinkäufe
-Art. 17
-Unterstützte Bauten
-1 Unterstützt werden kann der Bau oder Umbau von Sportanlagen oder
-Sportbauten, deren Kosten mindestens auf 5000 Franken veranschlagt
-werden.
-2 Die Beitragsgewährung hängt grundsätzlich davon ab, ob die Anlagen
-und Gebäude anderen Verbänden, Schulen oder dem Amt für Sport zur
-Verfügung gestellt werden.
-3 Die Gewährungsbedingungen werden in Richtlinien nach Artikel 5 dieses
-Reglements geregelt.
-Art. 18
-Nicht unterstützte Bauten
-1 Nicht unterstützt werden insbesondere:
-a) Anlagen und Gebäude, die eine öffentlich-rechtliche gesetzliche
-Verpflichtung darstellen;
-b) Anlagen und Gebäude, die ausschliesslich kommerziellen oder
-touristischen Zwecken dienen;
-c) Anlagen und Gebäude, für die die Ausgaben schon getätigt worden
-sind oder für die die Bauarbeiten begonnen haben, bevor eine
-Bewilligung gemäss Artikel 7 Bst. c dieses Reglements erteilt wurde;
-d) Grundstückkäufe;
-e) die Schuldentilgung;
-f) der ordentliche Unterhalt von Anlagen und Gebäuden.
-2 Die Richtlinien führen die übrigen nicht unterstützten Bauten auf.
+Hat die LoRo-Sport-Kommission die Prüfung der Gesuche, auf die
+einzutreten ist, abgeschlossen, so teilt sie der Direktion für Erziehung,
+Kultur und Sport zuhanden des Staatsrats die vorgeschlagenen Entscheide
+mit.
 Art. 19
-Unterstütztes Material
-1 Unterstützt werden kann der Material- oder Geräteeinkauf, dessen Kosten
-sich auf mindestens 1000 Franken beläuft.
+Entscheid
+1 Die LoRo-Sport-Kommission entscheidet nach Kenntnisnahme allfälliger
+Anregungen und Einwendungen des Staatsrats über die vollständige oder
+teilweise Annahme oder Ablehnung des Beitragsgesuches.
+2 Die von der LoRo-Sport-Kommission getroffenen und vom Staatsrat
+genehmigten Entscheide sind endgültig. Sie sind nicht auf dem Rechtsweg
+anfechtbar.
+4. KAPITEL
+Reservefonds
+Art. 20
+
+Äufnung des Reservefonds
+
+1 Es wird ein Reservefonds eingerichtet, der hauptsächlich für Beiträge an
+
+grössere Sportanlagen von regionaler, kantonaler oder nationaler
+Bedeutung bestimmt ist.
+2 Er wird jährlich mit einem Betrag von mindestens 5 % des Nettogewinns
+der Gesellschaft der Loterie Romande zugunsten des Sports gespeist.
+Art. 21
+
+Verwendung der Mittel des Reservefonds
+
+1 Die LoRo-Sport-Kommission muss Beiträge aus dem Reservefonds von
+
+dossierspezifischen Gewährungsbedingungen abhängig machen.
+2 Es besteht kein Rechtsanspruch auf einen Beitrag aus dem Reservefonds.
+3 Für die Genehmigung von Beiträgen aus dem Reservefonds von unter
+
+50 000 Franken ist die Direktion für Erziehung, Kultur und Sport zuständig,
+von Beiträgen ab 50 000 Franken der Staatsrat.
+5. KAPITEL
+Schlussbestimmungen
+Art. 22
+
+Aufhebung bisherigen Rechts
+
+Das Reglement vom 15. Februar 2005 über die Verteilung der Sport-TotoGelder (SGF 463.11) wird aufgehoben.
+
 6
 
-Verteilung der Sport-Toto-Gelder – R
+Nettogewinn der Loterie Romande zugunsten des Sports – V
+
+Art. 23
 
 463.11
 
-2 Die Gewährungsbedingungen werden in Richtlinien nach Artikel 5 dieses
+Inkrafttreten
 
-Reglements geregelt.
-Art. 20
-Nicht unterstützte Materialkosten
-1 Nicht unterstützt werden insbesondere:
-a) der ordentliche Materialunterhalt;
-b) die Schuldentilgung.
-2 Die Richtlinien enthalten die Liste der nicht unterstützten Materialkosten.
-Art. 21
-Beitragsgesuch
-1 Die Beitragsgesuche nach den Artikeln 17 und 19 dieses Reglements
-müssen an die Unterkommission gerichtet werden.
-2 Die folgenden Dokumente müssen beigelegt werden:
-a) für die Bauten
-– ein Situationsplan;
-– die Baupläne;
-– ein detaillierter Voranschlag;
-– eine Aufstellung der Baukosten;
-– gegebenenfalls eine schriftliche Bestätigung des Gemeinderats;
-– gegebenenfalls eine Stellungnahme des Kantonalverbands;
-b) für den Materialeinkauf
-– die Rechnungen und Zahlungsbelege des laufenden Jahres und des
-Vorjahres.
-Art. 22
-Änderung der Kosten für Sportbauten
-Ist der Betrag der bezahlten Rechnungen kleiner als der zum Zeitpunkt des
-Gesuchs geschätzte Betrag, so wird der Beitrag für die Sportbauten bei
-gleich bleibendem Satz entsprechend gekürzt. Ist der Betrag höher, wird
-der Beitrag nicht erhöht.
-Art. 23
-Rückerstattung
-1 Wurde ein Beitrag für eine Sportbaute oder für Material aufgrund
-falscher Angaben ausgezahlt oder sind die Bedingungen, die dazu
-berechtigten, vor Ablauf von zehn Jahren ab Beitragszahlung nicht mehr
-erfüllt, so kann die vollständige oder teilweise Rückerstattung verlangt
-werden.
+Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
 7
-
-Verteilung der Sport-Toto-Gelder – R
-
-463.11
-
-2
-
-Im ersten Jahr muss der gesamte Beitrag zurückerstattet werden. Im
-Folgenden muss für jedes Jahr 10 % des ursprünglichen Betrags weniger
-zurückerstattet werden.
-3 Der Betrag muss innert 30 Tagen zurückerstattet werden. Wird eine
-andere Zahlungsart gewährt, so wird ab Fälligkeit der Forderung ein Zins
-von 5 % pro Jahr erhoben.
-Art. 24
-Verweigerung oder Streichung eines Beitrags
-1 Die Abrechnungen für die Sportbauten müssen bis spätestens ein Jahr
-nach Abschluss der Arbeiten eingereicht werden; wird diese Auflage nicht
-erfüllt, so kann der Beitrag gestrichen werden.
-2 Wird mit dem Bau nicht innert zwei Jahren nach Beitragsgewährung
-begonnen, so wird der Beitrag gestrichen.
-3 Beim Material werden nur die Rechnungen, denen Zahlungsbelege für
-Käufe im laufenden Jahr oder im Vorjahr beigefügt sind, berücksichtigt.
-4 Die Nichtbeachtung der Richtlinien kann ebenfalls zu einer
-Verweigerung oder Streichung des Beitrags führen.
-3. Ausserordentlicher Beitrag
-Art. 25
-Gesuche für ausserordentliche Beiträge müssen an die Unterkommission
-gerichtet werden. Die Gesuchstellerin oder der Gesuchsteller muss die
-Jahresrechnung und einen Finanzplan für das Projekt vorlegen, für das das
-Gesuch gestellt wird.
-4. Beiträge an den Reservefonds
-Art. 26
-1 Gemäss den Empfehlungen von LoGe und LORO ist ein Reservefonds
-
-vorgesehen. Dieser wird durch jährliche Entnahmen aus den verfügbaren
-Mitteln gespeist.
-2 Der Reservefonds ist für Beiträge an grössere regionale, kantonale oder
-nationale Sportbauten und für ausserordentliche Beiträge bestimmt.
-3 Es besteht kein Anspruch auf Unterstützung aus dem Reservefonds, und
-die Beitragssätze der Richtlinien sind nicht anwendbar.
-
-8
-
-Verteilung der Sport-Toto-Gelder – R
-
-463.11
-
-4 Kommission und Unterkommission müssen die Unterstützung aus dem
-
-Reservefonds von dossierspezifischen Gewährungsbedingungen abhängig
-machen.
-5 Die Gewährung eines Beitrags von 50 000 Franken und mehr muss
-hingegen vom Staatsrat genehmigt werden.
-5. Verwaltungskosten
-Art. 27
-1 Die Verwaltungskosten nach Artikel 3 dieses Reglements sind
-Gegenstand einer besonderen Rechnung.
-2 Sie umfassen insbesondere die Kosten der Unterkommission und der
-Sport-Toto-Kommission des FVS.
-4. KAPITEL
-Rechtsmittel und Schlussbestimmungen
-Art. 28
-Rechtsmittel
-1 Gegen die in Anwendung dieses Reglements von der Unterkommission
-oder dem Freiburgischen Verband für Sport getroffenen Entscheide kann
-innert 30 Tagen bei der Kommission schriftlich Einsprache erhoben
-werden.
-2 Gegen die Entscheide der Kommission kann gemäss Gesetz über die
-Verwaltungsrechtspflege Beschwerde erhoben werden.
-3 Jeder schriftliche Entscheid muss die Rechtsmittel und die Einspracheoder Beschwerdefrist angeben.
-Art. 29
-Aufhebung bisherigen Rechts
-Das Reglement vom 27. Februar 1996 über die Verteilung der Sport-TotoGelder (SGF 463.11) wird aufgehoben.
-Art. 30
-Inkrafttreten
-1 Dieses Reglement wird rückwirkend auf den 1. Januar 2005 in Kraft
-gesetzt.
-2 Die bis zu diesem Datum hängigen Beitragsgesuche werden nach
-bisherigem Recht behandelt.
-
-9
