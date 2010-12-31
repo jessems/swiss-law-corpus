@@ -3,141 +3,116 @@ jurisdiction: "AI"
 number: "211.500"
 title: "Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2003-04-27"
-source: "https://www.lexfind.ch/tolv/187475/de"
+version: "2011-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.500/versions/1502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/947"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-1
+211.500
 
-231
+Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland \*
 
-Einführungsgesetz zum Bundesgesetz
-über den Erwerb von Grundstücken
-durch Personen im Ausland (EG BewG)
-vom 26. April 19871
+(EG BewG)
+
+vom 26.04.1987 (Stand 01.01.2011)
+
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 36 Abs. 1 und 2 des Bundesgesetzes über den Erwerb von
-Grundstücken durch Personen im Ausland vom 16. Dezember 1983 (BewG) sowie
-Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+
+gestützt auf Art. 36 Abs. 1 und 2 des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland vom 16. Dezember 1983 (BewG) sowie Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-l. Kantonale Bewilligungsgründe und Beschränkungen
-Art. 1
-Zusätzlich zu den allgemeinen Bewilligungsgründen in Art. 8 BewG wird der Erwerb
-von Grundstücken durch Personen im Ausland bewilligt, wenn das Grundstück einer
-natürlichen Person als Hauptwohnung am Ort ihres rechtmässigen und tatsächlichen Wohnsitzes, solange dieser andauert, dient.
 
-Kantonaler Bewilligungsgrund
+# l. Kantonale Bewilligungsgründe und Beschränkungen
 
-II. Bewilligungs- und Beschwerdebehörden
-Art. 23
-Bewilligungsbehörde im Sinne von Art. 15 Abs. 1 lit. a BewG ist das Volkswirtschaftsdepartement.
+###### Art. 1 Kantonaler Bewilligungsgrund
 
-Bewilligungsbehörde
+<sup>1</sup> Zusätzlich zu den allgemeinen Bewilligungsgründen in Art. 8 BewG wird der Erwerb von Grundstücken durch Personen im Ausland bewilligt, wenn das Grundstück einer natürlichen Person als Hauptwohnung am Ort ihres rechtmässigen und tatsächlichen Wohnsitzes, solange dieser andauert, dient.
 
-Art. 34
-Beschwerdeberechtigte Behörde im Sinne von Art. 15 Abs. 1 lit. b BewG ist das
-Justiz-, Polizei- und Militärdepartement.
+# II. Bewilligungs- und Beschwerdebehörden
 
-Beschwerdeberechtigte Behörde
+###### Art. 2 \* Bewilligungsbehörde
 
-Art. 45
-Beschwerdeinstanz im Sinne von Art. 15 Abs. 1 lit. c BewG ist das Verwaltungsgericht.
-1 Mit Revisionen vom 25. April 1999 und 27. April 2003.
-2 Titel abgeändert durch LdsgB vom 27. April 2003.
-3 Abgeändert durch LdsgB vom 27. April 2003.
-4 Abgeändert durch LdsgB vom 27. April 2003.
-5 Abgeändert durch VerwGG vom 25. April 1999.
+<sup>1</sup> Bewilligungsbehörde im Sinne von Art. 15 Abs. 1 lit. a BewG ist das Volkswirtschaftsdepartement.
 
-Beschwerdeinstanz
+###### Art. 3 \* Beschwerdeberechtigte Behörde
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+<sup>1</sup> Beschwerdeberechtigte Behörde im Sinne von Art. 15 Abs. 1 lit. b BewG ist das Justiz-, Polizei- und Militärdepartement.
 
-231
+###### Art. 4 \* Beschwerdeinstanz
 
-2
+<sup>1</sup> Beschwerdeinstanz im Sinne von Art. 15 Abs. 1 lit. c BewG ist das Verwaltungsgericht.
 
-Art. 5
-Zivil- und Strafgerichte
+###### Art. 5 \* Zivil- und Strafgerichte
 
-Für Streitigkeiten zivilrechtlicher Natur gemäss Art. 26 und 27 BewG sind die ordentlichen Zivilgerichte zuständig und für Strafsachen gemäss Art. 28–35 BewG die
-Strafverfolgungs- und Gerichtsbehörden im Sinne der kantonalen Strafprozessordnung.
-III. Bewilligungs- und Beschwerdeverfahren
+<sup>1</sup> Für Streitigkeiten zivilrechtlicher Natur gemäss Art. 26 und 27 BewG sind die ordentlichen Zivilgerichte zuständig und für Strafsachen gemäss Art. 28–35 BewG die Strafverfolgungs- und Gerichtsbehörden im Sinne des Einführungsgesetzes zur Schweizerischen Strafprozessordnung.
 
-Art. 6
-Einleitung des
-Verfahrens
+# III. Bewilligungs- und Beschwerdeverfahren
 
-Der Grundbuchverwalter macht die Parteien auf die Bewilligungspflicht aufmerksam.
-Art. 7
+###### Art. 6 Einleitung des Verfahrens
 
-Gesuchseinreichung
+<sup>1</sup> Der Grundbuchverwalter[^1] macht die Parteien auf die Bewilligungspflicht aufmerksam.
 
-1
+###### Art. 7 Gesuchseinreichung
 
-Die Parteien oder ihre Vertreter haben die Bewilligung beim Volkswirtschaftsdepartement einzuholen.
-2
+<sup>1</sup> Die Parteien oder ihre Vertreter haben die Bewilligung beim Volkswirtschaftsdepartement einzuholen.
 
-Dem begründeten schriftlichen Gesuch sind der Grundbuchauszug (Liegenschaftenbeschreibung) und eine Planskizze beizufügen; das Volkswirtschaftsdepartement
-kann weitere Unterlagen einfordern.
-3
+<sup>2</sup> Dem begründeten schriftlichen Gesuch sind der Grundbuchauszug (Liegenschaftenbeschreibung) und eine Planskizze beizufügen; das Volkswirtschaftsdepartement kann weitere Unterlagen einfordern.
 
-Zudem hat es über alle Gesuche eine Kontrolle zu führen.
-Art. 81
+<sup>3</sup> Zudem hat es über alle Gesuche eine Kontrolle zu führen.
 
-Entscheid
+###### Art. 8 \* Entscheid
 
-1
+<sup>1</sup> Das Volkswirtschaftsdepartement teilt seine Entscheide schriftlich und entsprechend den bundesrechtlichen Formvorschriften den Parteien, dem Justiz-, Polizei- und Militärdepartement und dem Bundesamt für Justiz mit. Die Weiterleitung der Akten an das Bundesamt für Justiz obliegt dem Volkswirtschaftsdepartement.
 
-Das Volkswirtschaftsdepartement teilt seine Entscheide schriftlich und entsprechend den bundesrechtlichen Formvorschriften den Parteien, dem Justiz-, Polizeiund Militärdepartement und dem Bundesamt für Justiz mit. Die Weiterleitung der Akten an das Bundesamt für Justiz obliegt dem Volkswirtschaftsdepartement.
-2
+<sup>2</sup> Das Kantonsgericht teilt seine Entscheide den Parteien, dem Volkswirtschaftsdepartement und dem Justiz-, Polizei- und Militärdepartement sowie dem Bundesamt für Justiz mit.
 
-Das Kantonsgericht teilt seine Entscheide den Parteien, dem Volkswirtschaftsdepartement und dem Justiz-, Polizei- und Militärdepartement sowie dem Bundesamt
-für Justiz mit.
-Art. 9
-Rechtskraft
+###### Art. 9 Rechtskraft
 
-1
+<sup>1</sup> Wird der Entscheid weder durch die Parteien noch die beschwerdeberechtigten Behörden weitergezogen, so erwächst er in Rechtskraft.
 
-Wird der Entscheid weder durch die Parteien noch die beschwerdeberechtigten
-Behörden weitergezogen, so erwächst er in Rechtskraft.
-2
+<sup>2</sup> Das Volkswirtschaftsdepartement vergewissert sich der Rechtskraft und teilt den rechtsgültigen Entscheid den Parteien und dem Grundbuchverwalter mit.
 
-Das Volkswirtschaftsdepartement vergewissert sich der Rechtskraft und teilt den
-rechtsgültigen Entscheid den Parteien und dem Grundbuchverwalter mit.
+# IV. Gebühren
 
-1 Abgeändert durch LdsgB vom 27. April 2003.
+###### Art. 10 Gebühren
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-3
+<sup>1</sup> Für alle Entscheide sind Gebühren von Fr. 100.-- bis Fr. 6000.-- festzusetzen. Die Standeskommission regelt deren nähere Ausgestaltung.
 
-231
+<sup>2</sup> Das Volkswirtschaftsdepartement kann angemessene Vorschüsse verlangen, die bei der Landesbuchhaltung zu deponieren sind.
 
-IV. Gebühren
-Art. 10
-1
+# V. Schlussbestimmung
 
-Für alle Entscheide sind Gebühren von Fr. 100.— bis Fr. 6000.— festzusetzen. Die
-Standeskommission regelt deren nähere Ausgestaltung.
+###### Art. 11 Inkrafttreten
 
-Gebühren
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde unter Vorbehalt der Genehmigung durch den Bundesrat auf den 1. Januar 1988 in Kraft.
 
-2
+<sup>2</sup> Vom Bundesrat genehmigt am 18. Juni 1987.
 
-Das Volkswirtschaftsdepartement kann angemessene Vorschüsse verlangen, die
-bei der Landesbuchhaltung zu deponieren sind.
-V. Schlussbestimmung
-Art. 11
-1
+cGS -
 
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde unter Vorbehalt der
-Genehmigung durch den Bundesrat auf den 1. Januar 1988 in Kraft. Mit dem Inkrafttreten wird die Verordnung über den Erwerb von Grundstücken durch Personen im
-Ausland vom 10. Juni 1985 aufgehoben.
-2
+# Änderungstabelle – Nach Beschluss
 
-Vom Bundesrat genehmigt am 18. Juni 1987.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 26.04.1987 | 01.01.1988 | Erlass | Erstfassung | - |
+| 25.04.1999 | 25.04.1999 | Art. 4 | geändert | - |
+| 27.04.2003 | 27.04.2003 | Erlasstitel | geändert | - |
+| 27.04.2003 | 27.04.2003 | Art. 2 | geändert | - |
+| 27.04.2003 | 27.04.2003 | Art. 3 | geändert | - |
+| 27.04.2003 | 27.04.2003 | Art. 8 | geändert | - |
+| 26.04.2009 | 01.01.2011 | Art. 5 | geändert | - |
 
-Inkrafttreten und
-Aufhebung bisherigen Rechts
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 26.04.1987 | 01.01.1988 | Erstfassung | - |
+| Erlasstitel | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 2 | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 3 | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 4 | 25.04.1999 | 25.04.1999 | geändert | - |
+| Art. 5 | 26.04.2009 | 01.01.2011 | geändert | - |
+| Art. 8 | 27.04.2003 | 27.04.2003 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
