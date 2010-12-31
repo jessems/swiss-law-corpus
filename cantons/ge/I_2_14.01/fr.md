@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.01"
 title: "Règlement concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177103/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31570"
 format: "pdf"
 ---
@@ -93,8 +93,8 @@ Art. 10 Examen pour les chefs d’entreprises et de succursales
 1 L’examen est organisé par le service selon les besoins, en principe au moins une fois par année.
 2 Le responsable de l’entreprise de sécurité ou le chef de succursale doit être inscrit à l’examen par l’entreprise de sécurité au moyen de la formule d’inscription adéquate.
 3 Le contenu, le barème et les conditions de réussite de l’examen sont réglés par une directive de la commission concordataire (art. 8, al. 2, du concordat).
-4 En cas d’échec, le candidat peut recourir contre le résultat de l’épreuve auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté,
-l’établissement arbitraire d’un fait étant assimilé à une violation du droit.
+4 En cas d’échec, le candidat peut recourir contre le résultat de l’épreuve auprès de la chambre administrative de la Cour de justice (8). Cette dernière ne peut contrôler que la légalité
+du résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.
 
 Art. 11(1)
 Art. 12 Traitement des données concernant les personnes soumises au concordat
@@ -205,6 +205,7 @@ Entrée en vigueur
 10.09.2008
 08.12.2008
 18.05.2010
+01.01.2011
 
 30.05.2006
 12.10.2006
@@ -212,6 +213,7 @@ Entrée en vigueur
 18.09.2008
 01.01.2009
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n. : 2/2d, 3/e;
@@ -223,3 +225,4 @@ a. : chap. II, 6, 8-9, 11
 5. n. : 4/o
 6. n.t. : 13/1
 7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+8. n.t. : rectification selon 7C/1, B 2 05 (10/4)
