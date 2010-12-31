@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "851.111"
 title: "Arrêté portant adaptation des limites de revenu et de fortune ainsi que du montant maximal des avances en matière d'avance et de versement provisionnel de contributions d'entretien"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45265/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45267/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8436"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ vu l’article 11 de l’ordonnance du 5 décembre 2000 concernant l’avance et
 versement provisionnel de contributions d’entretien (OARPA)2),
 considérant que les montants de référence destinés à la couverture des besoins
 vitaux pour les prestations complémentaires à l’assurance-vieillesse, survivants
-et invalidité ont été adaptés avec effet au 1er janvier 2009,4)
+et invalidité ont été adaptés avec effet au 1er janvier 2011,4)
 considérant que l'indice suisse des prix à la consommation a passé de 99,6
 points en janvier 2000 à 105,9 points en octobre 2006, de sorte que la condition
 d'indexation se trouve ainsi réalisée,
@@ -48,12 +48,12 @@ limite de fortune, en général (art. 5, al. 1, OARPA)
 limite de fortune, pour les enfants (art. 5, al. 1, OARPA)
 
 2 127 francs;
-3 155 francs5);
-815 francs5);
-543 francs5);
-272 francs5);
+3 183 francs5);
+829 francs5);
+552 francs5);
+276 francs5);
 744 francs;
-2 427 francs5);
+2 455 francs5);
 319 francs;
 31 898 francs;
 10 633 francs.
@@ -71,10 +71,10 @@ b) pour les deux premiers enfants, par enfant
 c) pour les troisième et quatrième enfants, par enfant
 d) dès le cinquième enfant, par enfant
 
-780 francs;
-815 francs;
-543 francs;
-272 francs.5)
+794 francs5);
+829 francs5);
+552 francs5);
+276 francs5).
 
 3
 
@@ -111,8 +111,10 @@ RSJU 851.1
 RSJU 851.11
 RSJU 831.301
 Nouvelle teneur du préambule selon le ch. I de l'arrêté du 16 décembre 2008, en vigueur
-depuis le 1er janvier 2009
+depuis le 1er janvier 2009. Nouvelle teneur du préambule selon le ch. I de l'arrêté du 7
+décembre 2010, en vigueur depuis le 1er janvier 2011.
 Nouvelle teneur selon le ch. I de l'arrêté du 16 décembre 2008, en vigueur depuis le
-1er janvier 2009
+1er janvier 2009. Nouvelle teneur selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur
+depuis le 1er janvier 2011.
 
 2
