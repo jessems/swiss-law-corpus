@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.197"
 title: "Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de viticulteur"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/59461/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59462/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11254"
 format: "pdf"
 ---
@@ -20,11 +20,12 @@ de fin d'apprentissage de la profession de viticulteur
 
 Etat au
 er
-1 mars 2008
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
-vu la loi fédérale sur l'agriculture, du 29 avril 19982);
+2)
+vu la loi fédérale sur l'agriculture, du 29 avril 1998 ;
 vu l'ordonnance fédérale sur la formation professionnelle agricole, du 13
 décembre 19933);
 vu la loi cantonale sur la formation professionnelle, du 23 juin 19814);
@@ -67,8 +68,9 @@ supérieure.
 
 Pour le titulaire d'un certificat fédéral de capacité d'une autre profession, le
 service de la formation professionnelle peut réduire la durée de
+o
 
-FO 1999 No 30
+FO 1999 N 30
 1)
 RS 412.10
 2)
@@ -124,10 +126,13 @@ Maîtres et
 exploitations
 d'apprentissage
 
-Art. 6 1Le service de la formation professionnelle, sur préavis du service de la
+Art. 6 Le service de la formation professionnelle, sur préavis du service de la
 viticulture et de la commission, reconnaît les maîtres et les exploitations
-d'apprentissage ou leur refuse cette qualité. Elle peut accorder temporairement
-à un exploitant l'autorisation de former des apprentis.
+d'apprentissage ou leur refuse cette qualité. Elle peut accorder
+temporairement à un exploitant l'autorisation de former des apprentis.
+
+1
+
 2
 
 Pour être reconnu comme maître d'apprentissage, le candidat doit répondre
@@ -151,7 +156,7 @@ techniques qu'elles ne peuvent enseigner.
 
 L'exploitation d'apprentissage doit être axée sur la viticulture à titre principal.
 Elle doit offrir des conditions d'entretien et de prévention des accidents
-satisfaisantes et être structurée, équipée et dirigée de telle façon que l'apprenti
+satisfaisantes et être structurée, équipée et dirigée de telle façon que
 6)
 
 2
@@ -159,7 +164,7 @@ satisfaisantes et être structurée, équipée et dirigée de telle façon que l
 Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 
 414.197
-puisse acquérir
+l'apprenti puisse acquérir le degré de formation requis par le programme
 d'apprentissage.
 Nombre
 d'apprentis par
@@ -167,22 +172,6 @@ exploitation
 
 Art. 7
 fois.
-
-le
-
-degré
-
-de
-
-formation
-
-requis
-
-par
-
-le
-
-programme
 
 1
 
@@ -198,7 +187,9 @@ commission.
 Devoirs du maître
 d'apprentissage
 
-Art. 8 1Le maître d'apprentissage répond de la formation de l'apprenti. Il
+1
+
+Art. 8 Le maître d'apprentissage répond de la formation de l'apprenti. Il
 forme ce dernier conformément aux exigences des directives du programme
 d'apprentissage. Il ne peut confier à l'apprenti des travaux ne relevant pas de
 l'exercice de sa profession.
@@ -224,10 +215,12 @@ notamment, aux cours pour maîtres d'apprentissage.
 Les autres obligations du maître d'apprentissage sont consignées dans le
 contrat d'apprentissage.
 Devoirs de
+l'apprenti et de
+son représentant
+légal
+
 Art. 9 1L'apprenti est tenu de faire tout son possible pour assurer le succès
-l'apprenti et de son
 de l'apprentissage.
-représentant légal
 2
 
 Il doit notamment:
@@ -271,7 +264,9 @@ La prise en charge des primes relatives à l’assurance contre les accidents
 non professionnels est réglée dans le contrat.
 Contrat
 
-Art. 11 1Tout apprentissage fait l'objet d'un contrat. Les contrats sont établis
+1
+
+Art. 11 Tout apprentissage fait l'objet d'un contrat. Les contrats sont établis
 sur des formules officielles délivrées par le secrétariat de la commission. Ils
 doivent être retournés à ce dernier, signés par les parties, avant le début de
 l'apprentissage.
@@ -285,9 +280,9 @@ du contrat et le service de la viticulture en conserve un dans ses dossiers. Un
 Programme
 d'apprentissage
 
-Art. 12 Le programme d'apprentissage est décrit dans des directives édictées
-par le service de la formation professionnelle, sur préavis du service de la
-viticulture et de la commission.
+Art. 12 Le programme d'apprentissage est décrit dans des directives
+édictées par le service de la formation professionnelle, sur préavis du service
+de la viticulture et de la commission.
 
 ll. Examen de fin d'apprentissage
 But
@@ -298,8 +293,8 @@ de la formation sont atteints.
 Compétences et
 organisation
 
-Art. 14 1L'examen est organisé d'entente avec l'école qui a organisé les cours
-professionnels.
+Art. 14 1L'examen est organisé d'entente avec l'école qui a organisé les
+cours professionnels.
 2
 
 Il a lieu à l'école professionnelle ou dans un établissement approprié. Il dure
@@ -315,8 +310,8 @@ d'examen ne peut être exigée de l'apprenti.
 
 Est en outre admis à se présenter à l'examen le candidat qui, sans avoir
 accompli l'apprentissage régulier de la profession, l'a exercée pendant au
-moins quatre ans et demi et prouve avoir suivi l'enseignement professionnel ou
-acquis les connaissances professionnelles d'une autre manière.
+moins quatre ans et demi et prouve avoir suivi l'enseignement professionnel
+ou acquis les connaissances professionnelles d'une autre manière.
 Experts
 
 Art. 16 1Les experts neuchâtelois désignés par la commission participent aux
@@ -329,7 +324,6 @@ Ils sont tenus de suivre les cours d'experts organisés à leur attention.
 
 Ni les proches parents d'un apprenti, ni le maître d'apprentissage ne peuvent
 fonctionner comme experts.
-
 4
 
 414.197
@@ -337,7 +331,6 @@ fonctionner comme experts.
 
 Deux experts au moins procèdent à l'appréciation des travaux exécutés, ainsi
 qu'aux interrogations orales.
-
 Programme
 d'examen
 
@@ -421,14 +414,17 @@ somme obtenue par 12 (la note de la branche travaux pratiques ayant un
 coefficient de 3, celle de connaissances de culture générale de 2 et celle de
 viticulture-oenologie de 2 également). La moyenne finale est calculée à la
 décimale près.
-Réussite de
-l'examen
 
-Art. 20 1L'examen est réussi lorsque les trois conditions cumulatives
-suivantes sont réunies:
 5
 
 414.197
+Réussite de
+l'examen
+
+1
+
+Art. 20 L'examen est réussi lorsque les trois conditions cumulatives
+suivantes sont réunies:
 a) la note globale est égale ou supérieure à 4.0;
 b) la note attribuée aux travaux pratiques est égale ou supérieure à 4.0;
 c) la note attribuée au cahier d'exploitation est égale ou supérieure à 4.0.
@@ -456,7 +452,12 @@ obtenu une moyenne inférieure à 4.0.
 Certificat de
 capacité
 
-Art. 227) 1L'apprenti qui a subi avec succès l'examen de fin d'apprentissage
+7)
+
+1
+
+Art. 22
+L'apprenti qui a subi avec succès l'examen de fin d'apprentissage
 reçoit le certificat fédéral de capacité délivré par le département. Il est autorisé
 à s'intituler "viticulteur avec certificat fédéral de capacité".
 2
@@ -471,7 +472,7 @@ lll. Dispositions finales
 Recours
 
 Art. 238) Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours au département, puis auprès du Tribunal administratif,
+faire l'objet d'un recours au département, puis auprès du Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives, du 27
 juin 19799).
 
@@ -493,7 +494,9 @@ neuchâteloise.
 7)
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 9)
 RSN 152.130
 10)
