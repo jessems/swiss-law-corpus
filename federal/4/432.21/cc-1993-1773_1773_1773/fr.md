@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773"
 title: "Loi fédérale du 18 décembre 1992 sur la Bibliothèque nationale suisse (Loi sur la Bibliothèque nationale, LBNS)"
 short: "LBNS"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20080801-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la Bibliothèque nationale suisse
 432.21
 
 (Loi sur la Bibliothèque nationale, LBNS)
-du 18 décembre 1992 (Etat le 1er août 2008)
+du 18 décembre 1992 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu le message du Conseil fédéral du 19 février 19921,
@@ -62,11 +62,6 @@ b.
 
 se rapportent à la Suisse, à ses ressortissants ou à ses habitants ou
 
-c.
-
-sont créés, en partie ou en totalité, par des auteurs suisses ou par des auteurs
-étrangers liés à la Suisse.
-
 RO 1993 1773
 1
 FF 1992 II 1421
@@ -74,8 +69,12 @@ FF 1992 II 1421
 1
 
 432.21
+c.
 
 Archives. Bibliothèques. Musées
+
+sont créés, en partie ou en totalité, par des auteurs suisses ou par des auteurs
+étrangers liés à la Suisse.
 
 2 Dans l’accomplissement de son mandat de collection, la Bibliothèque nationale tra-
 
@@ -147,9 +146,33 @@ bibliothéconomie.
 
 Loi sur la Bibliothèque nationale
 
-Art. 9
+Art. 8a2
 
 432.21
+
+Prestations commerciales
+
+1 La Bibliothèque nationale peut fournir des prestations commerciales à des tiers
+
+pour autant que ces prestations remplissent les conditions suivantes:
+a.
+
+elles sont liées étroitement à ses tâches principales;
+
+b.
+
+elles n’entravent pas l’exécution de ses tâches principales;
+
+c.
+
+elles n’exigent pas d’importantes ressources matérielles et humaines supplémentaires.
+
+2 Les prestations commerciales sont fournies à des prix permettant au moins de
+
+couvrir les coûts calculés sur la base d’une comptabilité analytique. Le Département
+fédéral de l’intérieur peut autoriser des dérogations pour certaines prestations à
+condition qu’elles n’entrent pas en concurrence avec le secteur privé.
+Art. 9
 
 Autres activités
 
@@ -182,6 +205,17 @@ prestations qu’elle fournit.
 
 2 Le Conseil fédéral fixe l’objet et le montant des émoluments.
 
+2
+
+Introduit par le ch. 2 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+
+3
+
+432.21
+
+Archives. Bibliothèques. Musées
+
 Section 4
 
 Aides financières et rapports avec d’autres institutions
@@ -207,12 +241,6 @@ d’information tombant sous le coup du mandat.
 accessibles au public les informations imprimées ou conservées sur d’autres supports
 que le papier acquises ou produites avec l’aide de la Confédération.
 
-3
-
-432.21
-
-Archives. Bibliothèques. Musées
-
 Art. 13
 
 Rattachement d’institutions
@@ -233,9 +261,13 @@ Art. 14
 (commission) comprenant neuf membres.
 2 La commission:
 
+3
+
+4
+
 a.
 
-…2
+…3
 
 b.
 
@@ -254,6 +286,13 @@ Bibliothèque nationale ou étant de nature à les influencer;
 e.
 
 encourage la coopération en matière de bibliothéconomie.
+
+Abrogée par le ch. II 21 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+
+Loi sur la Bibliothèque nationale
+
+432.21
 
 3 La commission doit être consultée avant que ne soient prises des décisions impor-
 
@@ -275,33 +314,21 @@ Art. 16
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 29 septembre 1911 sur la Bibliothèque nationale suisse3 est abrogée.
-
-2
-3
-
-4
-
-Abrogée par le ch. II 21 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-[RS 4 193 204 art. 3 al. 2]
-
-Loi sur la Bibliothèque nationale
-
+La loi fédérale du 29 septembre 1911 sur la Bibliothèque nationale suisse4 est abrogée.
 Art. 17
-
-432.21
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juin 19934
+Date de l’entrée en vigueur: 1er juin 19935
 
 4
+5
 
-ACF du 21 mai 1993 (RO 1993 1777).
+[RS 4 193 204 art. 3 al. 2]
+ACF du 21 mai 1993
 
 5
 
