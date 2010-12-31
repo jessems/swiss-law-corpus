@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "rm"
-version: "1966-11-29"
-source: "https://www.lexfind.ch/tolv/46084/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46087/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ cussegl federal ils 18 da favrer 1947
 3) cf. latiers er la lescha davart la protecziun da las plantas e dals bulieus, DG
 
 498.100
-1-7-2008
+1-1-2011
 
 1
 
@@ -112,7 +112,7 @@ La cumissiun ha l'incumbensa da giuditgar dumondas da la protecziun da
 la natira e da la patria per mauns da la regenza e da suttametter sezza a la
 regenza ed a las vischnancas propostas per mesiras spezialas.
 
-1-7-2008
+1-1-2011
 
 Ordinaziun davart la protecziun da la natira e da la patria
 
@@ -176,7 +176,7 @@ areguard l'istorgia u areguard la scienza natirala, dal qual il mantegniment man
 2) abolì tenor l'art. 17 al. 2 da la lescha per promover la protecziun da la natira e da
 
 la patria en il chantun Grischun, DG 496.000
-1-7-2008
+1-1-2011
 
 3
 
@@ -234,7 +234,7 @@ relaschs dal cussegl grond a la LDA, CUL 1967, 358; M dals 10 da mars 1966,
 
 4
 
-1-7-2008
+1-1-2011
 
 Ordinaziun davart la protecziun da la natira e da la patria
 b)
@@ -288,7 +288,7 @@ vegnan remartgadas en il register funsil sin annunzia da la regenza.
 1) versiun tenor CCG dals 29 da november 1966; M dals 27 da settember 1966,
 
 371; PCG 1966, 384
-1-7-2008
+1-1-2011
 
 5
 
@@ -354,7 +354,7 @@ dal cussegl grond a la LDA, CUL 1967, 358; M dals 10 da mars 1966, 1; PCG
 
 6
 
-1-7-2008
+1-1-2011
 
 Ordinaziun davart la protecziun da la natira e da la patria
 
@@ -404,7 +404,7 @@ relaschs dal cussegl grond a la LDA, CUL 1967, 358; M dals 10 da mars 1966,
 371; PCG 1966, 384
 4) versiun tenor CCG dals 29 da november 1966; M dals 27 da settember 1966,
 371; PCG 1966, 384
-1-7-2008
+1-1-2011
 
 7
 
@@ -446,17 +446,16 @@ penalas
 
 1
 
-Art. 22
+Art. 22 5)
 Tgi che surpassa intenziunadamain las prescripziuns da questa
 ordinaziun, las disposiziuns relaschadas da las vischnancas davart la
-protecziun da la natira e da la patria sco er las disposiziuns relaschadas tar
+protecziun da la natira e da la patria sco er las disposiziuns relaschadas per
 lur execuziun, e quai tras donnegiar, impestar u sfigurar cuntradas, lieus
-ed auters objects protegids, vegn chastià cun arrest u cun multa 5) (art. 31
-LI tar il CP 6)).
+ed auters objects protegids, vegn chastià cun multa.
 2
 La regenza e l'autoritad cumpetenta da las vischnancas èn autorisadas da
-relaschar disposiziuns che na crodan betg sut l'artitgel 31 LI tar il CP 7)
-cun inditgar la smanatscha da sancziun penala da l'artitgel 292 CP 8).
+relaschar disposiziuns – cun excepziun da disposiziuns penalas – cun
+inditgar la smanatscha da sancziun penala da l'artitgel 292 CP 6).
 1) CS 210
 2) ussa art. 111 al. 2 LItCCS; DG 210.100
 3) versiun tenor la revisiun tras l'art. 1 cifra 8 OCG davart l'adattaziun da relaschs
@@ -464,21 +463,22 @@ cun inditgar la smanatscha da sancziun penala da l'artitgel 292 CP 8).
 dal cussegl grond a la LDA; M dals 10 da mars 1966, 1; PCG 1966, 32, 101
 (emprima lectura), 329, 405 (segunda lectura)
 4) CS 210
-5) il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000 (mo pli multa)
-6) ussa art. 40 PP, DG 350.000
-7) ussa art. 40 PP, DG 350.000
-8) CS 311
+5) versiun tenor l'art. 2 cifra 2 da l'ordinaziun davart l'aboliziun e l'adattaziun
+d'ordinaziuns dal cussegl grond en connex cun l'entrada en vigur dal cudesch da
+procedura penala e da la lescha introductiva chantunala, CUL 2010, FUC 4804;
+entrà en vigur il 1. da schaner 2011
+6) CS 311.0
 
 8
 
-1-7-2008
+1-1-2011
 
 Ordinaziun davart la protecziun da la natira e da la patria
 
 Art. 23
 Questa ordinaziun entra en vigur cun l'approvaziun dal cussegl grond.
 
-1-7-2008
+1-1-2011
 
 496.100
 
