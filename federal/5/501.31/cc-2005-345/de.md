@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/345"
 title: "Verordnung vom 27. April 2005 über den Koordinierten Sanitätsdienst (VKSD)"
 short: "VKSD"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-345-20050601-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-345-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ Verordnung
 501.31
 
 (VKSD)
-vom 27. April 2005 (Stand am 17. Mai 2005)
+vom 27. April 2005 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 148 Buchstaben a–c und e und 150 Absatz 1 des
-Militärgesetzes vom 3. Februar 19951 (MG)
+gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 19951
 und Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes
-vom 4. Oktober 20022 (BZG),
+vom 4. Oktober 20022,3
 verordnet:
 
 1. Abschnitt: Aufgaben des Koordinierten Sanitätsdienstes
@@ -54,14 +53,15 @@ Beauftragter des Bundesrates für den KSD
 1 Die Leitung des KSD obliegt dem Beauftragten des Bundesrates für den KSD
 
 (Beauftragter KSD).
-2 Der Bundesrat wählt den Beauftragten KSD. Der Beauftragte KSD ist in dieser
 
-Funktion direkt dem Bundesrat unterstellt.
 AS 2005 2119
 1
 SR 510.10
 2
 SR 520.1
+3
+Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
 
 1
 
@@ -69,6 +69,9 @@ SR 520.1
 
 Allgemeine Bestimmungen
 
+2 Der Bundesrat wählt den Beauftragten KSD. Der Beauftragte KSD ist in dieser
+
+Funktion direkt dem Bundesrat unterstellt.
 3 Der Beauftragte KSD ist organisatorisch dem Eidgenössischen Departement für
 
 Verteidigung, Bevölkerungsschutz und Sport angegliedert.
@@ -79,8 +82,8 @@ Aufgaben des Beauftragten KSD
 Der Beauftragte KSD hat folgende Aufgaben:
 a.
 
-Er erstellt eine konsolidierte Risikoanalyse, informiert die zuständigen
-Behörden und empfiehlt geeignete Massnahmen zur Prävention, Bewältigung und Begrenzung der Risiken.
+Er erstellt eine konsolidierte Risikoanalyse, informiert die zuständigen Behörden und empfiehlt geeignete Massnahmen zur Prävention, Bewältigung
+und Begrenzung der Risiken.
 
 b.
 
@@ -121,33 +124,29 @@ Kontakt mit Bund und Kantonen
 
 Der Beauftragte KSD ist ermächtigt, mit den zivilen und militärischen Stellen des
 Bundes und der Kantone direkt zu verkehren.
-Art. 6
+Art. 64
 
 Bearbeitung von Daten
 
-1 Der Beauftragte KSD betreibt ein automatisiertes Informationssystem, in dem die
-
-Daten für den KSD gespeichert werden.
-2 Er darf im Informationssystem Personendaten bearbeiten, die ihm vom Bundesamt
-
-für Gesundheit (BAG), den Kantonen, dem Personalinformationssystem der Armee
-(PISA) und der Vereinigungen der Ärzte, Zahnärzte und Apotheker zur Verfügung
-gestellt werden, soweit diese für die Personalzuweisung im Rahmen des KSD erforderlich sind.
-3 Er darf Personendaten den von den Kantonen bezeichneten Stellen weitergeben,
-
-soweit diese die Daten zur Erfüllung des KSD-Auftrages benötigen.
-
-2
-
-Koordinierter Sanitätsdienst
-
+Der Beauftragte KSD bearbeitet Personendaten für den KSD nach Artikel 35 der
+Verordnung vom 16. Dezember 20095 über die militärischen Informationssysteme.
 Art. 7
-
-501.31
 
 Beteiligte Institutionen
 
 Der Beauftragte KSD wird auf Stufe Bund durch folgende Institutionen unterstützt:
+
+4
+5
+
+2
+
+Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+SR 510.911
+
+Koordinierter Sanitätsdienst
+
 a.
 
 Leitungskonferenz KSD;
@@ -161,6 +160,8 @@ c.
 Fachgruppen.
 
 Art. 8
+
+501.31
 
 Leitungskonferenz KSD
 
@@ -211,19 +212,17 @@ Geschäftsstelle KSD
 3 Sie führt das Sekretariat des Beauftragten KSD, der Leitungskonferenz KSD, des
 
 SANKO und der Fachgruppen.
+4 Der Beauftragte KSD verfügt in der Geschäftsstelle KSD über die ihm von der
+
+organisatorisch vorgesetzten Verwaltungseinheit zugeteilten personellen und finanziellen Ressourcen.
 3
 
 501.31
 
 Allgemeine Bestimmungen
 
-4 Der Beauftragte KSD verfügt in der Geschäftsstelle KSD über die ihm von der
-
-organisatorisch vorgesetzten Verwaltungseinheit zugeteilten personellen und finanziellen Ressourcen.
-
 3. Abschnitt:
-Militär- und katastrophenmedizinische Ausbildungszusammenarbeit
-und Förderungsmassnahmen
+Kompetenzzentrum für Militär- und Katastrophenmedizin6
 Art. 12
 
 Militär- und katastrophenmedizinische Ausbildungszusammenarbeit
@@ -231,15 +230,13 @@ Militär- und katastrophenmedizinische Ausbildungszusammenarbeit
 1 Der Beauftragte KSD fördert und koordiniert die militär- und katastrophenmedi-
 
 zinische Ausbildungszusammenarbeit.
-2 Das Projekt «Schweizerische integrierte Akademie für Militär- und Katastrophen-
+2 Das Kompetenzzentrum für Militär- und Katastrophenmedizin wird unterstützt:7
 
-medizin (SAMK)» wird unterstützt:
 a.
 
-für die Weiter- und Fortbildung von Angehörigen universitärer Medizinalberufe sowie weiteren Angehörigen von Gesundheitsberufen, welche im
-Sanitätsdienst der Armee, in einer anderen Partnerorganisation des KSD
-oder im Schweizerischen Korps für humanitäre Hilfe in einer Kaderfunktion
-tätig sind;
+für die Weiter- und Fortbildung von Angehörigen universitärer Medizinalberufe sowie weiteren Angehörigen von Gesundheitsberufen, welche im Sanitätsdienst der Armee, in einer anderen Partnerorganisation des KSD oder
+im Schweizerischen Korps für humanitäre Hilfe in einer Kaderfunktion tätig
+sind;
 
 b.
 
@@ -248,22 +245,36 @@ für die Förderung der militär- und katastrophenmedizinischen Forschung.
 3 Für die Zusammenarbeit mit Stellen ausserhalb der Bundesverwaltung kann der
 
 Beauftragte KSD Leistungsverträge abschliessen.
-Art. 13
+Art. 138
 
-Geschäftsstelle SAMK
+Geschäftsstelle
 
-1 Dem Beauftragten KSD wird für die Leitung des Projekts SAMK eine Geschäfts-
+1 Dem Beauftragten KSD wird für die Leitung des Kompetenzzentrums für Mili-
 
-stelle zur Verfügung gestellt. Die Geschäftsstelle SAMK ist ihm direkt unterstellt.
-2 Die Geschäftsstelle SAMK erledigt Aufgaben und Arbeiten des Beauftragen KSD
+tär- und Katastrophenmedizin eine Geschäftsstelle zur Verfügung gestellt. Die
+Geschäftsstelle ist ihm direkt unterstellt.
+2 Die Geschäftsstelle erledigt Aufgaben und Arbeiten des Beauftragten KSD und
 
-und weiterer Stellen der Projektorganisation SAMK. Zu diesem Zweck verkehrt sie
-direkt mit zivilen und militärischen Behörden und Stellen sowie privaten Organisationen und Institutionen.
-3 Der Beauftragte KSD verfügt in der Geschäftsstelle SAMK über die ihm von der
+weiterer Stellen des Kompetenzzentrums. Zu diesem Zweck verkehrt sie direkt mit
+zivilen und militärischen Behörden und Stellen sowie privaten Organisationen und
+Institutionen.
+3 Der Beauftragte KSD verfügt in der Geschäftsstelle über die ihm von der organisa-
 
-organisatorisch vorgesetzten Verwaltungseinheit zugeteilten personellen und finanziellen Ressourcen.
+torisch vorgesetzten Verwaltungseinheit zugeteilten personellen und finanziellen
+Ressourcen.
+
+6
+7
+8
 
 4
+
+Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
 
 Koordinierter Sanitätsdienst
 
@@ -277,33 +288,30 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 1.
 
-Verordnung vom 1. September 19763 über die Vorbereitung des Koordinierten Sanitätsdienstes;
+Verordnung vom 1. September 19769 über die Vorbereitung des Koordinierten Sanitätsdienstes;
 
 2.
 
-Verordnung vom 18. Juni 19844 über das Eidgenössische Sanitätsdienstliche
-Koordinationsorgan.
+Verordnung vom 18. Juni 198410 über das Eidgenössische Sanitätsdienstliche Koordinationsorgan.
 
 Art. 15
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 5. Dezember 20035 über den Zivilschutz (Zivilschutzverordnung, ZSV) wird wie folgt geändert:
-Art. 31 Abs. 3
-...
+…11
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2005 in Kraft.
 
-3
-4
-5
+9
+10
+11
 
 [AS 1976 1837, 1994 135]
 [AS 1984 689]
-SR 520.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderung kann unter AS 2005 2119 konsultiert werden.
 
 5
 
