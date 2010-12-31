@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/128820/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128825/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -297,9 +297,9 @@ des registres des électeurs des communes bourgeoises et des corporations bourge
 Art. 24
 Communes paroissiales
 La présente ordonnance est applicable par analogie aux registres des électeurs des communes
-paroissiales, dans la mesure où l'ordonnance du 8 mai 1996 sur l'élection des ecclésiastiques [Abrogée par
-O du 31. 5. 2006 sur l'élection des ecclésiastiques; RSB 410.131] ne prescrit rien d'autre. [Teneur du 23. 10.
-2002]
+paroissiales, dans la mesure où l'ordonnance du 8 mai 1996 sur l'élection des ecclésiastiques [Abrogée,
+actuellement O du 19. 10. 2011 sur les rapports de travail des titulaires de poste d'ecclésiastique ou
+d'ecclésiastique auxiliaire (OREA); RSB 414.311] ne prescrit rien d'autre. [Teneur du 23. 10. 2002]
 
 Art. 25
 Entrée en vigueur
