@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "211.000"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2008-04-27"
-source: "https://www.lexfind.ch/tolv/4930/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/4933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1349"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 211.000
@@ -40,13 +40,13 @@ ZGB Art. 720a Abs. 2 Entgegennahme von Fundanzeigen.
 2 Mit Revisionen vom 24. April 1949, 29. April 1951, 29. April 1962, 24. April 1966, 27. April 1969,
 26. April 1970, 29. April 1973, 30. April 1978, 29. April 1979, 26. April 1981, 28. April 1985, 26. April
 1987, 26. April 1992, 25. April 1993, 24. April 1994, 28. April 1996, 25. April 1999, 29. April 2001,
-27. April 2003, 25. April 2004, 24. April 2005, 30. April 2006 und 27. April 2008.
+27. April 2003, 25. April 2004, 24. April 2005, 30. April 2006, 27. April 2008 und 25. April 2010.
 3 Abgeändert durch LdsgB vom 27. April 2003.
 4 Abgeändert durch LdsgB vom 24. April 1949 und 27. April 2003.
 5 Eingefügt durch LdsgB vom 25. April 2004.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -95,7 +95,7 @@ Lemma) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 3 Eingefügt durch LdsgB vom 29. April 2001. Ergänzt (Lemma 2) durch LdsgB vom 27. April 2003.
 Aufgehoben (Lemma 1) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 ZGB
@@ -144,7 +144,7 @@ Zuständigkeiten bei Verfügungen auf einseitiges Begehren
 LdsgB vom 27. April 2003. Angefügt (letztes Lemma) durch LdsgB vom 30. April 2006 (Inkrafttreten:
 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -154,19 +154,21 @@ Art. 8 - Art. 111
 Art. 122
 1
 
-Das Kantonsgericht ist für folgende im Zivilrecht vorgesehenen richterlichen Verfügungen bzw. Entscheide zuständig:
-a) als Abteilung
+Eine Kommission des Bezirksgerichts ist für folgende im Zivilrecht vorgesehenen
+richterlichen Verfügungen und Entscheide zuständig:
 ZGB
-Art. 269, 269a Anfechtung der Adoption;
 ZGB
+ZGB
+ZGB
+
+Art. 269, 269a
 Art. 314
-Beschwerde bei Entziehung der elterlichen Sorge.
-b) als Kommission von 3 Richtern
-ZGB
 Art. 397d
-Beschwerde bei fürsorgerischer Freiheitsentziehung;
-ZGB
 Art. 368 ff.
+
+Anfechtung der Adoption;
+Beschwerde bei Entziehung der elterlichen Sorge;
+Beschwerde bei fürsorgerischer Freiheitsentziehung;
 Beschwerde gegen Rekursentscheide der Standeskommission betreffend Errichtung bzw. Weiterführung einer
 Vormundschaft;
 ZGB
@@ -197,9 +199,10 @@ Art. 11) durch LdsgB vom 29. April 2001.
 Bundesrat genehmigt am 13. Mai 1992). Ergänzt durch LdsgB vom 25. April 1993 (vom Bundesrat
 genehmigt am 21. Juni 1993). Abgeändert (lit. b erster Satz) durch GOG vom 25. April 1999. Neue
 Fassung durch LdsgB vom 29. April 2001. Abgeändert (Abs. 1 lit. a und Abs. 2 erster Satz) durch
-LdsgB vom 27. April 2003. Abgeändert durch LdsgB vom 27. April 2008.
+LdsgB vom 27. April 2003. Abgeändert durch LdsgB vom 27. April 2008. Abgeändert (Abs. 1) durch
+EG ZPO vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
 211.000
@@ -236,7 +239,7 @@ am 12. Mai 1987). Abgeändert (Abs. 1) durch LdsgB vom 24. April 1994 (vom Bunde
 am 5. Juli 1994).
 3 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -266,7 +269,7 @@ Die gesetzlich vorgeschriebene Bekanntmachung im Schweizerischen Handelsamtsblat
 2 Neue Fassung durch LdsgB vom 27. April 2003.
 3 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 7
 
 211.000
@@ -306,7 +309,7 @@ Eine Revision der Statuten bedarf jeweilen erneuter Genehmigung durch den Grosse
 4 Bestandesgarantie für altrechtliche Korporationen als Körperschaften (GrRB vom 23. November
 1914).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -346,7 +349,7 @@ genehmigt am 12. Mai 1987). Aufgehoben durch LdsgB vom 27. April 2003.
 6 Abgeändert (Abs. 2) durch LdsgB vom 30. April 1978. Abgeändert (Abs. 1) durch LdsgB vom
 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 9
 
 211.000
@@ -388,7 +391,7 @@ April 1992. Aufgehoben (Art. 37) durch LdsgB vom 27. April 2003.
 5 Abgeändert durch LdsgB vom 30. April 1978 und 27. April 2003.
 6 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -427,7 +430,7 @@ einer Beiratschaft können von den Betroffenen, deren Verwandten sowie jedermann
 4 Neue Fassung durch LdsgB vom 26. April 1992. Abgeändert (Abs. 2) durch LdsgB vom 29. April
 2001. Aufgehoben (Abs. 3) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 11
 
 211.000
@@ -466,7 +469,7 @@ Durch eine Abordnung der Aufsichtsbehörde soll jährlich wenigstens einmal Durc
 6 Aufgehoben durch LdsgB vom 27. April 2003.
 7 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -503,7 +506,7 @@ durch LdsgB vom 27. April 2003.
 3 Neu eingefügt (E. Fürsorgerische Freiheitsentziehung, Art. 70a - Art. 70n) durch LdsgB vom 26. April
 1981 (Vom Bundesrat genehmigt am 2. Juli 1981).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 13
 
 211.000
@@ -547,7 +550,7 @@ Eine freiwillig in eine Anstalt eingetretene Person kann nur dann gegen ihren Wi
 zurückbehalten werden, wenn die Vormundschaftsbehörde am Wohnsitz des Betroffenen die Freiheitsentziehung nachträglich im ordentlichen Verfahren angeordnet
 hat. Für die vorsorgliche Zurückbehaltung gilt Art. 70e sinngemäss.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -590,7 +593,7 @@ Der Präsident der Rekursbehörde bestellt der betroffenen Person wenn nötig ei
 unentgeltlichen Rechtsbeistand.
 1 Abgeändert (Abs. 1) durch GOG vom 25. April 1999. Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 15
 
 211.000
@@ -633,7 +636,7 @@ kann durch einen von der Vormundschaftsbehörde ernannten Vormund erfolgen.
 2 Abgeändert durch LdsgB vom 27. April 1969. Aufgehoben (Abs. 2) durch LdsgB vom 27. April 2003.
 3 Aufgehoben (Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -668,7 +671,7 @@ durch LdsgB vom 27. April 2003.
 4 Neue Fassung durch LdsgB vom 27. April 2003.
 5 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 17
 
 211.000
@@ -698,7 +701,7 @@ Als Zugehör zum Grundstück sind die vorhandenen und für das Grundstück besti
 2 Neue Fassung durch LdsgB vom 27. April 2003.
 3 Neue Fassung (Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -739,7 +742,7 @@ BauG vom 28. April 1963. Aufgehoben (Art. 91) durch BauG vom 28. April 1985. Auf
 4 Aufgehoben durch LdsgB vom 27. April 2003.
 5 Neue Fassung (Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 19
 
 211.000
@@ -784,7 +787,7 @@ ein ausreichender Weg unentgeltlich angewiesen wird.
 2003.
 2 Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -841,7 +844,7 @@ vom 11. November bis Ende Februar gestattet; bei späterer Benutzung desselben
 
 1 Aufgehoben (Abs. 3) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 21
 
 211.000
@@ -895,7 +898,7 @@ Witterungsverhältnissen für die Offenhaltung der Kirchen- und Schulwege zu sor
 1 Neue Fassung (Abs. 1 und 4) durch LdsgB vom 27. April 2003.
 2 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -936,7 +939,7 @@ gehört demjenigen, welcher den Hag unterhalten muss. Auf Verlangen des Anstöss
 3 Neue Fassung durch LdsgB vom 27. April 2003.
 4 Ergänzt durch BauG vom 28. April 1985 (Inkrafttreten: 17. März 1986).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 23
 
 211.000
@@ -976,7 +979,7 @@ Ortschaftsbilder und Aussichtspunkte auf dem Wege der Zwangsenteignung, insbeson
 27. April 2003.
 2 Aufgehoben durch LdsgB vom 24. April 1949.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -1022,7 +1025,7 @@ Für Grenzgewässer bleiben die Rechte der angrenzenden Kantone vorbehalten.
 2 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 3 Neue Fassung durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 25
 
 211.000
@@ -1060,7 +1063,7 @@ gewährleistet. Vorbehalten bleiben die Einschränkungen der Bundesgesetzgebung.
 1 Abgeändert (Abs. 1) durch Wasserbaugesetz vom 29. April 2001 (Inkrafttreten: 1. Januar 2002).
 2 Aufgehoben durch Wasserbaugesetz vom 29. April 2001 (Inkrafttreten: 1. Januar 2002).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -1108,7 +1111,7 @@ ihm auszuführendes Werk vorzubehalten und die Konzession zu verweigern.
 1 Neue Fassung durch LdsgB vom 27. April 2003.
 2 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 27
 
 211.000
@@ -1150,7 +1153,7 @@ Art. 1571
 Der Kanton ist berechtigt, bei Neuanlagen oder wesentlichen Erweiterungen schon
 bestehender Wasserwerke auf Kantonsgebiet einen jährlichen Wasserzins zu erheben. Wird Wasser aus dem Kanton fortgeleitet oder eine Stauanlage errichtet, wel1 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -1193,7 +1196,7 @@ Schaden ist voller Ersatz zu leisten.
 2 Abgeändert durch LdsgB vom 27. April 2003.
 3 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 29
 
 211.000
@@ -1232,7 +1235,7 @@ begründen (Art. 836 ZGB).
 2 Abgeändert durch LdsgB vom 27. April 2003.
 3 Neue Fassung (Abs. 1 lit. a und Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -1272,7 +1275,7 @@ Aufgehoben durch LdsgB vom 27. April 2003.
 1934. Aufgehoben (Art. 176) durch LdsgB vom 27. April 2003.
 4 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 31
 
 211.000
@@ -1321,7 +1324,7 @@ April 2005 (Inkrafttreten: 31. Oktober 2005).
 5 Eingefügt durch LdsgB vom 24. April 2005 (Inkrafttreten: 31. Oktober 2005; vom Eidg. Justiz- und
 Polizeidepartement genehmigt am 19. Mai 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -1344,7 +1347,7 @@ Grundbuchformen zu regeln haben.
 2 Eingefügt durch LdsgB vom 24. April 2005 (Inkrafttreten: 31. Oktober 2005; vom Eidg. Justiz- und
 Polizeidepartement genehmigt am 19. Mai 2005).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 33
 
 211.000
@@ -1381,7 +1384,7 @@ Protokoll aufzunehmen und ebenfalls, sofern nichts anderes in den Gantbedingun1 
 3 Aufgehoben durch LdsgB vom 27. April 2003.
 4 Abgeändert (Abs. 1, zweiter Satz) durch LdsgB vom 24. April 1994.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -1420,7 +1423,7 @@ gekommen sind (Art. 115, 149 SchKG).
 1 Neue Fassung durch LdsgB vom 26. April 1987. Aufgehoben durch LdsgB vom 27. April 2003.
 2 Eingefügt durch LdsgB vom 26. April 1987.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 35
 
 211.000
@@ -1457,7 +1460,7 @@ und Schuldner gemeinsam und zu gleichen Teilen.
 5 Aufgehoben durch LdsgB vom 27. April 1969.
 6 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 211.000
 
@@ -1502,7 +1505,7 @@ Mai 2005).
 4 Eingefügt durch LdsgB vom 24. April 2005 (Inkrafttreten: 31. Oktober 2005; vom Eidg. Justiz- und
 Polizeidepartement genehmigt am 19. Mai 2005).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 37
 
 211.000
