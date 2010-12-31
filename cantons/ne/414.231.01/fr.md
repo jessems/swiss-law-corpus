@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.231.01"
 title: "Règlement d'organisation du Centre neuchâtelois d'intégration professionnelle (CNIP)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/57327/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57328/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10846"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ janvier
 Règlement
 d'organisation du Centre neuchâtelois d'intégration
 professionnelle (CNIP)
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Centre neuchâtelois d’intégration professionnelle (LCNIP), du
@@ -148,7 +152,6 @@ RSN 152.510
 A la requête du président ou du vice-président, les décisions du Conseil
 peuvent aussi être prises par voie de circulation, à moins que des délibérations
 orales ne soient demandées par l’un de ses membres.
-
 Procès-verbal
 
 Art. 10 1Les décisions mais également les délibérations et les nominations
@@ -157,7 +160,6 @@ sont consignées dans un procès-verbal.
 
 Il mentionne les membres présents et est signé par le président et le
 secrétaire.
-
 Droit aux
 renseignements et
 à la consultation
@@ -168,13 +170,11 @@ sur toutes les affaires du CNIP.
 
 Pendant les séances, chaque membre du Conseil peut exiger des
 renseignements des autres membres ainsi que du directeur.
-
 3
 
 En dehors des séances, chaque membre du Conseil peut exiger du directeur
 des renseignements sur la marche du CNIP et, avec l’autorisation du
 président, sur des affaires déterminées.
-
 Indemnités
 
 Art. 12 Pour leur activité, les membres du Conseil ont droit à une indemnité
@@ -187,10 +187,10 @@ Art. 13 Le règlement du Centre neuchâtelois d'intégration professionnelle
 (CNIP), du 4 juillet 19945) est abrogé.
 Voies de recours
 
-Art. 14 Toute décision prise par le directeur en application du présent
+Art. 146) Toute décision prise par le directeur en application du présent
 règlement concernant la situation d’un collaborateur peut faire l’objet d’un
-recours au Conseil, puis au Tribunal administratif, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19796).
+recours au Conseil, puis au Tribunal cantonal, conformément à la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19797).
 
 Dispositions
 transitoires
@@ -216,9 +216,12 @@ neuchâteloise.
 4)
 5)
 6)
+7)
 
 RSN 151.10
 FO 1994 N° 52
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 152.130
 
 3
