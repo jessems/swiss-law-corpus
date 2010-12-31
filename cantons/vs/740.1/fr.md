@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "740.1"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/94775/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/94778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18779"
 format: "pdf"
 ---
@@ -46,15 +46,16 @@ Elle sert à l’application de la loi fédérale sur les chemins de fer et de s
 Elle vise aussi à soutenir et à promouvoir la réalisation et l’exploitation des
 infrastructures nécessaires à l’ouverture du canton en matière de transports
 publics et par voies aériennes.
-Art. 2
-Principes
-Les entreprises de transport établissent l'offre et le compte prévisionnel pour
+
 1
 
 RO/VS 1999, 6
 
 740.1
--2les prestations de trafic régional commandées conjointement par la Confédération et le canton. Elles participent, selon les besoins et sur demande du Département, à l'information des régions et des communes.
+-2Art. 2
+Principes
+Les entreprises de transport établissent l'offre et le compte prévisionnel pour
+les prestations de trafic régional commandées conjointement par la Confédération et le canton. Elles participent, selon les besoins et sur demande du Département, à l'information des régions et des communes.
 Art. 3
 Mesures
 1
@@ -103,11 +104,11 @@ Conformément au droit fédéral, le canton alloue des prêts et aides financiè
 pour le financement des investissements des entreprises de transport.
 2
 Sont en particulier considérés comme des investissements, les constructions,
-les remplacements ou les compléments d’installations et d’équipements, les
-acquisitions de véhicules destinés à:
 
 740.1
--3a) augmenter sensiblement la rentabilité et la capacité;
+-3les remplacements ou les compléments d’installations et d’équipements, les
+acquisitions de véhicules destinés à:
+a) augmenter sensiblement la rentabilité et la capacité;
 b) assurer ou améliorer la sécurité de l'exploitation;
 c) prendre des mesures en faveur des handicapés.
 3
@@ -156,13 +157,13 @@ Principes
 1
 La Confédération et le canton indemnisent sur la base des comptes prévisionnels les entreprises de transport pour les coûts non couverts planifiés reconnus du trafic régional, selon les modalités prévues par la loi fédérale sur
 les chemins de fer et ses dispositions d’application.
-2
-Les communes participent aux indemnités du trafic régional et aux aides
-financières pour l'exploitation du trafic d'agglomération.
 
 740.1
--43
+-42
 
+Les communes participent aux indemnités du trafic régional et aux aides
+financières pour l'exploitation du trafic d'agglomération.
+3
 La Confédération et le canton peuvent octroyer des contributions d'investissements aux entreprises de chemin de fer, de téléphérique, de navigation et
 d'automobile concessionnaires.
 4
@@ -204,15 +205,12 @@ Les participations communales sont notifiées aux communes par le Département.
 
 2
 
-Teneur selon ch. VIII du décret concernant la modification d’actes dans le cadre de la
-mise en œuvre de la reforme de la péréquation financière et de la répartition des tâches
-entre la Confédération et les cantons du 13 sept. 2007, en vigueur depuis le 1er janv.
-2008 (RO/VS 2007, 168)
+Nouvelle teneur selon le ch. II/9 de la loi concernant la mise en œuvre de la réforme de
+la péréquation financière et de la répartition de tâches entre la Confédération, le canton
+et les communes du 16 juin 2010. En vigueur depuis le 1 er janv. 2011 (BO No 28/2010)
 3
-Introduit par ch. VIII du décret concernant la modification d’actes dans le cadre de la
-mise en œuvre de la reforme de la péréquation financière et de la répartition des tâches
-entre la Confédération et les cantons du 13 sept. 2007, en vigueur depuis le 1er janv.
-2008 (RO/VS 2007, 168)
+Introduit par le ch. II/9 de la loi concernant la mise en œuvre de la réforme de la péréquation financière et de la répartition de tâches entre la Confédération, le canton et les
+communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No 28/2010)
 4
 Teneur selon l’art. 29 de la loi sur la politique régionale du 12 déc. 2008, en vigueur
 depuis le 1 er janv. 2010 (BO No 3/2009; 51/2009)
@@ -331,7 +329,7 @@ Section 5: Dispositions transitoires et finales
 Art. 19
 Dispositions d’exécution
 1
-Le Conseil d’Etat édicte les dispositions nécessaires à l’exécution de la présente loi.
+Le Conseil d’Etat édicte les dispositions nécessaires à l’exé cution de la présente loi.
 2
 Il adopte également une ordonnance concernant la procédure et les compétences en matière de construction et d'exploitation de téléphériques et skilifts
 sans concession fédérale.
@@ -405,8 +403,7 @@ communes desservies
 7
 
 Entrée en vigueur au 1 er juin 1999 selon l’arrêté du 19 mai 1999 (RO/VS 1999, 349)
-Introduit par ch. VIII du décret concernant la modification d’actes dans le cadre de la
-mise en œuvre de la reforme de la péréquation financière et de la répartition des tâches
-entre la Confédération et les cantons du 13 sept. 2007, en vigueur depuis le 1er janv.
-2008 (RO/VS 2007, 168)
+Nouvelle teneur selon le ch. II/9 de la loi concernant la mise en œuvre de la réforme de
+la péréquation financière et de la répartition de tâches entre la Confédération, le canton
+et les communes du 16 juin 2010. En vigueur depuis le 1 er janv. 2011 (BO No 28/2010)
 8
