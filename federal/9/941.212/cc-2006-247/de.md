@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/247"
 title: "Verordnung des EJPD vom 19. März 2006 über Messanlagen und Messmittel für Flüssigkeiten ausser Wasser (VFlaW)"
 short: "VFlaW"
 lang: "de"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20061030/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20061030-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EJPD
 
 941.212
 
-vom 19. März 2006 (Stand am 2. Mai 2006)
+vom 19. März 2006 (Stand am 1. Januar 2011)
 
 Das Eidgenössische Justiz- und Polizeidepartement,
 gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771
@@ -87,8 +87,10 @@ und zum Zwecke einer Korrektur oder Umwertung bestimmte für die Flüssigkeit ch
 
 d.
 
-Mengenumwerter: Teil des Rechenwerks, bestehend aus verbundenen Messgeräten, der unter Berücksichtigung der Eigenschaften der Flüssigkeit wie
-Temperatur oder Dichte, die mittels der betreffenden verbundenen Messgeräte ermittelt werden oder in einem Speicher gespeichert sind, automatisch:
+Mengenumwerter: Teil des Rechenwerks, bestehend aus verbundenen
+Messgeräten, der unter Berücksichtigung der Eigenschaften der Flüssigkeit
+wie Temperatur oder Dichte, die mittels der betreffenden verbundenen
+Messgeräte ermittelt werden oder in einem Speicher gespeichert sind, automatisch:
 1. das im Messzustand ermittelte Volumen der Flüssigkeit in ein Volumen
 im Basiszustand oder in eine Masse umrechnet, oder
 2. die im Messzustand ermittelte Masse der Flüssigkeit in ein Volumen im
@@ -144,18 +146,19 @@ Grundlegende Anforderungen
 
 Messanlagen für Flüssigkeiten müssen die grundlegenden Anforderungen nach
 Anhang 1 der Messmittelverordnung und nach Anhang 2 der vorliegenden Verordnung erfüllen.
+
+2
+
+Messanlagen für Flüssigkeiten ausser Wasser
+
 Art. 7
+
+941.212
 
 Verfahren für das Inverkehrbringen
 
 Die Konformität der Messanlagen für Flüssigkeiten mit den grundlegenden Anforderungen nach Artikel 6 wird nach Wahl der Herstellerin nach einem der folgenden
 Verfahren nach Anhang 2 der Messmittelverordnung bewertet und bescheinigt:
-2
-
-Messanlagen für Flüssigkeiten ausser Wasser
-
-941.212
-
 a.
 
 Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität mit der
@@ -164,8 +167,7 @@ Bauart auf der Grundlage einer Prüfung der Produkte (Modul F);
 b.
 
 Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität mit der
-Bauart auf der Grundlage der Qualitätssicherung für die Produktion
-(Modul D);
+Bauart auf der Grundlage der Qualitätssicherung für die Produktion (Modul D);
 
 c.
 
@@ -222,20 +224,19 @@ b.
 die Messgeräte in Stand gehalten werden und die der Abnützung, Alterung
 und Verschmutzung unterworfenen Teile periodisch revidiert werden.
 
+3
+
+941.212
 Art. 10
+
+Handel
 
 Fehlergrenzen bei Kontrollen
 
 Bei Beanstandungen im Sinne von Artikel 29 Absatz 1 der Messmittelverordnung
 oder bei der amtlichen Kontrolle von Messmitteln ausserhalb der Eichung gilt als
 Fehlergrenze das Doppelte der im Anhang 2 der vorliegenden Verordnung festgelegten Fehlergrenzen.
-
-3
-
-941.212
 Art. 11
-
-Handel
 
 Aufhebung bisherigen Rechts
 
@@ -300,7 +301,7 @@ Normenvereinigung (SNV), Bürglistrasse 29, 8400 Winterthur.
 
 Handel
 
-Anhang 2
+Anhang 27
 (Art. 6)
 
 Spezifische Anforderungen an Messanlagen für Flüssigkeiten
@@ -336,7 +337,12 @@ kann.
 Durchflussbereich
 Bereich zwischen dem Mindestdurchfluss Qmin und dem Höchstdurchfluss Qmax.
 
+7
+
 6
+
+Bereinigt gemäss Art. 14 der Alkoholbestimmungsverordnung vom 5. Okt. 2010, in Kraft
+seit 1. Jan. 2011 (AS 2010 4595).
 
 941.212
 
@@ -478,6 +484,11 @@ das Vierfache des Wertes der Tabelle 2, bezogen auf 0,1 L
 
 0,1 L ≤ V < 0,2 L das Vierfache des Wertes der Tabelle 2
 0,2 L ≤ V < 0,4 L das Doppelte des Wertes der Tabelle 2, bezogen auf 0,4 L
+
+2.3
+
+2.4.1
+
 0,4 L ≤ V < 1 L
 
 das Doppelte des Wertes der Tabelle 2
@@ -486,18 +497,13 @@ das Doppelte des Wertes der Tabelle 2
 
 der Wert der Tabelle 2, bezogen auf 2 L
 
-2.3
-
 Unabhängig von der Messmenge wird der Absolutbetrag der Fehlergrenze
 durch den grösseren der beiden folgenden Werte angegeben:
 – der Absolutbetrag der in Tabelle 2 oder 3 angegebenen Fehlergrenzen;
 – der Absolutbetrag der Fehlergrenzen für die kleinste Messmenge Emin.
-
-2.4.1
-
 Für kleinste Messmengen ab 2 L gelten die folgenden Bedingungen:
 Bedingung 1
-Emin erfüllt die Bedingung: Emin ≥ 2×R, wobei R der kleinste Teilungswert der
+Emin erfüllt die Bedingung: Emin  2×R, wobei R der kleinste Teilungswert der
 Anzeigeeinrichtung ist.
 Bedingung 2
 Emin wird nach folgender Gleichung errechnet: Emin = (2×MMQ)×(A/100),
@@ -535,17 +541,18 @@ Auf Rechenwerke anwendbare positive oder negative Fehlergrenzen für
 die Anzeigen von Flüssigkeitsmengen betragen ein Zehntel der Fehlergrenzen nach Tabelle 2 Buchstabe A.
 b. Verbundene Messgeräte:
 Die Genauigkeit verbundener Messgeräte muss mindestens die Werte in
-Tabelle 4 ereichen:
+Tabelle 4 erreichen:
 Tabelle 4
 Fehlergrenzen
 für die Messung von
 
+Genauigkeitsklassen der Messanlagen
+
 Temperatur
 
-Genauigkeitsklassen der Messanlagen
-0,3
-
 ± 0,3 °C
+
+0,3
 
 Druck
 
@@ -644,8 +651,7 @@ gleich sein, und die Messergebnisse dürfen nicht voneinander abweichen.
 
 5.2
 
-Es darf nicht möglich sein, die gemessene Menge unter normalen Einsatzbedingungen umzuleiten, sofern diese Umleitung nicht ohne weiteres
-ersichtlich ist.
+Es darf nicht möglich sein, die gemessene Menge unter normalen Einsatzbedingungen umzuleiten, sofern diese Umleitung nicht ohne weiteres ersichtlich ist.
 
 5.3
 
@@ -726,7 +732,8 @@ Arten von Messanlagen
 
 0,3
 
-Messanlagen in Fernleitungen
+Messanlagen in Fernleitungen;
+Messanlagen für die Alkoholmengenbestimmung
 
 0,5
 
@@ -736,7 +743,7 @@ genannt werden, insbesondere:
 – Messanlagen auf Strassentankwagen für Flüssigkeiten mit
 niedriger Viskosität (≤ 20 mPa·s);
 – Messanlagen zur Be- oder Entladung von Schiffen,
-Kesselwagen und Tankwagen1;
+Kesselwagen und Tankwagena;
 – Messanlagen für Milch;
 – Messanlagen zur Betankung von Flugzeugen.
 
@@ -756,8 +763,9 @@ Messanlagen für verflüssigtes unter Druck stehendes Gas für
 Messungen bei Temperaturen gleich oder grösser –10 °C;
 Messanlagen, die üblicherweise zur Klasse 0,3 oder 0,5 gehören,
 jedoch für Flüssigkeiten verwendet werden:
-– deren Temperatur kleiner als –10 °C oder grösser als +50 °C;
-– deren Viskosität höher als 1000 mPa·s;
+– deren Temperatur kleiner als –10 °C oder grösser als +50 °C
+ist;
+– deren Viskosität höher als 1000 mPa·s ist;
 – deren maximaler Volumendurchfluss nicht höher als 20 L/h
 ist.
 
@@ -773,7 +781,7 @@ gemessen bei einer Temperatur unter –10 °C
 Messanlagen für kryogene Flüssigkeiten
 (Temperaturen unter –153 °C).
 
-1
+a
 
 Messanlagen zur Be- oder Entladung von Schiffen, Kesselwagen und Tankwagen,
 die zur Erhebung von Verbrauchsteuern auf Mineralöle verwendet werden, dürfen

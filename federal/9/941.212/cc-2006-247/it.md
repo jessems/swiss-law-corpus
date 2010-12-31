@@ -5,15 +5,15 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/247"
 title: "Ordinanza del DFGP del 19 marzo 2006 sugli impianti di misurazione e gli strumenti di misurazione di liquidi diversi dall'acqua (OLDDA)"
 short: "OLDDA"
 lang: "it"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20061030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20061030-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.212
 Ordinanza del DFGP
 sugli impianti di misurazione di liquidi diversi dall’acqua
-del 19 marzo 2006 (Stato 2 maggio 2006)
+del 19 marzo 2006 (Stato 1° gennaio 2011)
 
 Il Dipartimento federale di giustizia e polizia,
 visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
@@ -295,7 +295,7 @@ OIML: Organisation Internationale de Métrologie Légale. L’Ufficio federale d
 metrologia (METAS), 3003 Berna-Wabern, fornisce informazioni sulle raccomandazioni
 dell’OIML.
 L’Associazione Svizzera di Normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur,
-fornisce informazioni sulle norme menzionate nel presente allegato.
+fornisce informazioni sulle norme menzionate nel presente all..
 
 5
 
@@ -303,7 +303,7 @@ fornisce informazioni sulle norme menzionate nel presente allegato.
 
 Commercio
 
-Allegato 2
+Allegato 27
 (art. 6)
 
 Requisiti specifici degli impianti destinati alla misurazione
@@ -333,7 +333,12 @@ Impianto di misurazione nel quale il flusso del liquido può essere interrotto f
 Campo di portata
 Il campo tra la portata minima Qmin e la portata massima Qmax.
 
+7
+
 6
+
+Aggiornato dall'art. 14 dell'O del DFGP del 5 ott. 2010 sulla determinazione del tenore
+alcolico, in vigore dal 1° gen. 2011 (RU 2010 4595).
 
 941.212
 
@@ -469,19 +474,19 @@ Errori massimi tollerati
 
 V < 0,1 L
 
-4 × il valore indicato nella tabella 2, riferito a 0,1 L
+4  il valore indicato nella tabella 2, riferito a 0,1 L
 
 0,1 L ≤ V < 0,2 L
 
-4 × il valore indicato nella tabella 2
+4  il valore indicato nella tabella 2
 
 0,2 L ≤ V < 0,4 L
 
-2 × il valore indicato nella tabella 2, riferito a 0,4 L
+2  il valore indicato nella tabella 2, riferito a 0,4 L
 
 0,4 L ≤ V < 1 L
 
-2 × il valore indicato nella tabella 2
+2  il valore indicato nella tabella 2
 
 1L≤V<2L
 
@@ -501,10 +506,10 @@ misurata Emin.
 Per le quantità minime misurate pari o superiori a 2 L, valgono le seguenti
 condizioni:
 Condizione 1
-Emin soddisfa la condizione: Emin ≥ 2×R, dove R è la più piccola divisione di
+Emin soddisfa la condizione: Emin  2R, dove R è la più piccola divisione di
 scala del dispositivo indicatore.
 Condizione 2
-Emin è dato dall’equazione: Emin = (2×QMM)×(A/100), dove:
+Emin è dato dall’equazione: Emin = (2QMM)×(A/100), dove:
 – QMM è la quantità minima misurata;
 – A è il valore numerico specificato nella tabella 2 lettera A.
 
@@ -543,12 +548,13 @@ Tabella 4
 Errori massimi tollerati
 per la misurazione della
 
+Classe di accuratezza dell’impianto di misurazione
+
 temperatura
 
-Classe di accuratezza dell’impianto di misurazione
-0,3
-
 ± 0,3 °C
+
+0,3
 
 pressione
 
@@ -729,42 +735,42 @@ Tipo di impianto di misurazione
 
 0,3
 
-impianti di misurazione su condotta
+Impianti di misurazione su condotta
+Impianti di misurazione per determinare la quantità di alcol
 
 0,5
 
-tutti gli impianti di misurazione non indicati specificamente in
+Tutti gli impianti di misurazione non indicati specificamente in
 altra parte della presente tabella, in particolare:
 – distributori di carburante (tranne gas liquefatti);
-– impianti di misurazione su autobotti per liquidi a bassa
-viscosità (≤ 20 mPa·s);
+– impianti di misurazione su autobotti per liquidi a bassa viscosità (≤ 20 mPa·s);
 – impianti di misurazione per caricare o scaricare navi cisterna,
-autocisterne e vagoni cisterna1;
+autocisterne e vagone cisterna a;
 – impianti di misurazione per il latte;
 – impianti di misurazione per il rifornimento di aeromobili.
 
 1,0
 
-impianti di misurazione per gas liquefatti a pressione misurati
-a temperature ≥ –10 °C;
-impianti di misurazione di norma classificati nella classe 0,3 o
-0,5, ma utilizzati per liquidi:
+Impianti di misurazione per gas liquefatti a pressione misurati a
+temperature ≥ –10 °C;
+Impianti di misurazione di norma classificati nella classe 0,3 o
+0,5, ma utilizzati per liquidi :
 – la cui temperatura è inferiore a –10 °C o superiore a +50 °C;
 – la cui viscosità è superiore a 1000 mPa·s;
 – la cui portata volumetrica massima non è superiore a 20 L/h.
 
 1,5
 
-impianti di misurazione per biossido di carbonio liquefatto;
-impianti di misurazione per gas liquefatti a pressione misurati
-a temperature inferiori a –10 °C (tranne liquidi criogenici).
+Impianti di misurazione per biossido di carbonio liquefatto;
+Impianti di misurazione per gas liquefatti a pressione misurati a
+temperature inferiori a –10 °C (tranne liquidi criogenici).
 
 2,5
 
-impianti di misurazione per liquidi criogenici (temperature
-inferiori a –153 °C).
+Impianti di misurazione per liquidi criogenici
+(temperature inferiori a –153 °C).
 
-1
+a
 
 Gli impianti di misurazione per caricare o scaricare navi cisterna, autocisterne e
 vagoni cisterna possono appartenere alla classe di accuratezza 0,3, se utilizzati per

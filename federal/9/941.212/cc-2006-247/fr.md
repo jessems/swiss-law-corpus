@@ -5,17 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/247"
 title: "Ordonnance du DFJP du 19 mars 2006 sur les ensembles de mesurage et sur les instruments de mesure de liquides autres que l'eau (OILAE)"
 short: "OILAE"
 lang: "fr"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20061030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20061030-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/247/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-247-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.212
 Ordonnance du DFJP
 sur les ensembles de mesurage de liquides autres que l’eau
-du 19 mars 2006 (Etat le 2 mai 2006)
+du 19 mars 2006 (Etat le 1er janvier 2011)
 
-Le Département fédéral de justice et police,
+Le Département fédéral de justice et police (DFJP),
 vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1,
 vu les art. 5, al. 2, 7, al. 1, 11, al. 2, 24, al. 3, et 33 de l’ordonnance du
 15 février 2006 sur les instruments de mesure2 (ordonnance sur les instruments
@@ -121,15 +121,12 @@ b.
 température
 
 20 °C en règle générale,
-15 °C pour les combustibles et les
-carburants;
+15 °C pour les combustibles et les carburants;
 
 c.
 
-masse volumique de référence
-des poids-étalons
-
-8000 kg/m3.
+masse volumique de
+référence des poids-étalons 8000 kg/m3.
 
 Art. 5
 
@@ -318,7 +315,7 @@ suisse de normalisation (ASN), Bürglistrasse 29, 8400 Winterthour.
 
 Commerce
 
-Annexe 2
+Annexe 27
 (art. 6)
 
 Exigences spécifiques afférentes aux ensembles
@@ -352,7 +349,12 @@ Ensemble de mesurage qui permet d’arrêter le flux de liquide facilement et ra
 Etendue de débit
 Etendue entre le débit minimal (Qmin) et le débit maximal (Qmax).
 
+7
+
 6
+
+Mise à jour selon l'art. 14 de l'O du 5 oct. 2010 sur la détermination d'alcool, en vigueur
+depuis le 1er janv. 2011 (RO 2010 4595).
 
 941.212
 
@@ -519,10 +521,10 @@ deux valeurs suivantes:
 Pour des quantités mesurées minimales supérieures ou égales à 2 L, les
 conditions suivantes s’appliquent:
 Condition 1
-Emin doit satisfaire à la condition: Emin ≥ 2×R, où R est l’échelon le plus petit
+Emin doit satisfaire à la condition: Emin  2R, où R est l’échelon le plus petit
 du dispositif indicateur.
 Condition 2
-Emin est donné par la formule: Emin = (2×MMQ)×(A/100), où:
+Emin est donné par la formule: Emin = (2MMQ)×(A/100), où:
 – MMQ est la quantité mesurée minimale;
 – A est la valeur numérique indiquée au tableau 2, let. A.
 
@@ -748,48 +750,49 @@ Types d’ensembles de mesurage
 
 0,3
 
-Ensembles de mesurage sur pipeline
+Ensembles de mesurage sur pipeline;
+Ensembles de mesurage destinés à la détermination de la quantité d’alcool.
 
 0,5
 
-Tous ensembles de mesurage, sauf indication contraire dans ce
-tableau, notamment:
-– ensembles de mesurage routiers (autres que gaz liquéfiés);
-– ensembles de mesurage sur camions-citernes pour liquides de
-faible viscosité (≤ 20 mPa·s);
+Tous les ensembles de mesurage, sauf indication contraire dans
+ce tableau, notamment:
+– ensembles de mesurage routiers (autres que gaz liquéfiés),
+– ensembles de mesurage sur camions-citernes pour liquides
+de faible viscosité (≤ 20 mPa·s),
 – ensembles de mesurage pour le (dé)chargement des citernes
-de navires, des wagons-citernes et des camions-citernes1;
-– ensembles de mesurage pour le lait;
-– ensembles de mesurage pour le ravitaillement d’aéronefs en
-carburant.
+de navires, des wagons-citernes et des camions-citernesa,
+– ensembles de mesurage pour le lait,
 
 11
 
 941.212
 
-Commerce
-
 Classe
 d’exactitude
 
+Commerce
+
 Types d’ensembles de mesurage
 
+– ensembles de mesurage pour le ravitaillement d’aéronefs
+en carburant.
 1,0
 
 Ensembles de mesurage de gaz liquéfiés sous pression mesurés
 à une température supérieure ou égale à –10 °C;
-Ensembles de mesurage entrant normalement dans la classe
-0,3 ou 0,5 mais utilisés pour des liquides:
-– dont la température est inférieure à –10 °C ou supérieure
-à +50 °C;
-– dont la viscosité est supérieure à 1000 mPa·s;
+Ensembles de mesurage entrant normalement dans la classe 0,3
+ou 0,5 mais utilisés pour des liquides:
+– dont la température est inférieure à –10 °C ou supérieure à
++50 °C,
+– dont la viscosité est supérieure à 1000 mPa·s,
 – dont le débit volumétrique maximal ne dépasse pas 20 L/h.
 
 1,5
 
 Ensembles de mesurage du dioxyde de carbone liquéfié;
-Ensembles de mesurage de gaz liquéfiés sous pression
-mesurés à une température inférieure à –10 °C
+Ensembles de mesurage de gaz liquéfiés sous pression mesurés
+à une température inférieure à –10 °C
 (autres que liquides cryogéniques).
 
 2,5
@@ -797,7 +800,7 @@ mesurés à une température inférieure à –10 °C
 Ensembles de mesurage de liquides cryogéniques
 (température inférieure à –153 °C).
 
-1
+a
 
 Les ensembles de mesurage utilisés pour le recouvrement des droits sur les huiles
 minérales lors du (dé)chargement des navires, des wagons-citernes et des camionsciternes peuvent appartenir aussi à la classe d’exactitude 0,3.
