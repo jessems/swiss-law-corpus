@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "822.11"
 title: "Loi portant introduction de la loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisanat et le commerce"
 lang: "fr"
-version: "1993-03-01"
-source: "https://www.lexfind.ch/tolv/47806/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/47808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8999"
 format: "pdf"
 ---
@@ -40,13 +40,11 @@ Art. 2 1 L’application de la loi fédérale, ainsi que de ses dispositions
 fédérales et cantonales d’exécution, est assurée par le Département de
 I’Economie3) (dénommé ci-après : ”Département”), à moins qu’elle ne
 soit confiée à un autre organe.
-2
+2 L’inspection de l’industrie, du commerce et de l’artisanat est assumée
 
-L’inspection de l’industrie, du commerce et de l’artisanat est assumée
 par le Service des arts et métiers et du travail.
-3
+3 Le Département peut également avoir recours aux organes de la police
 
-Le Département peut également avoir recours aux organes de la police
 cantonale, de la police des constructions, de la police sanitaire, de la
 police du feu, ainsi qu’aux communes.
 Grandes
@@ -61,18 +59,15 @@ pour tout ou partie de leur territoire.
 
 822.11
 
-2
+2 Le Département surveille l’application des dispositions mentionnées à
 
-Le Département surveille l’application des dispositions mentionnées à
 I’alinéa 1 du présent article. II a la faculté d’édicter des instructions à
 l’intention des communes en cause.
-3
+3 Les communes font rapport au Département tous les deux ans, en fin
 
-Les communes font rapport au Département tous les deux ans, en fin
 d’année, sur l’application de ces dispositions.
-4
+4 Les décisions prises par les autorités communales en application de la
 
-Les décisions prises par les autorités communales en application de la
 loi peuvent être attaquées auprès du juge administratif, conformément
 aux dispositions du Code de procédure administrative4).
 Autorité de
@@ -83,11 +78,10 @@ et métiers et du travail en application de la loi fédérale, ainsi que de ses
 dispositions fédérales et cantonales d’exécution, peuvent être attaquées
 auprès de la Cour administrative, conformément aux dispositions du
 Code de procédure administrative.
-2
+2 Pour les décisions rendues dans le cadre d’une procédure d’octroi du
 
-Pour les décisions rendues dans le cadre d’une procédure d’octroi du
-permis de construire, les articles 22 et 23 de la loi sur les constructions et
-l’aménagement du territoire5) sont seuls applicables.6)
+permis de construire, les articles 22 et 23 de la loi sur les constructions
+et l’aménagement du territoire5) sont seuls applicables.6)
 Compétences du
 Département de
 l'Economie
@@ -126,7 +120,6 @@ assujettissement;
 2
 
 822.11
-
 c) délivrer les différents permis concernant la durée du travail, pour
 autant que cette compétence n’appartienne pas à l’Office fédéral de
 l’industrie, des arts et métiers et du travail;
@@ -144,9 +137,8 @@ professionnelles, les entreprises et les autres intéressés;
 h) veiller à l’observation de la loi fédérale et de ses dispositions
 d’application par les communes;
 i) assurer les relations avec la police locale et les entreprises.
-2
+2 Demeure réservée l’attribution de ces tâches aux grandes communes
 
-Demeure réservée l’attribution de ces tâches aux grandes communes
 qui possèdent leur propre police des industries (art. 3).
 Décision à
 l'égard de
@@ -154,28 +146,26 @@ contrevenants
 
 Art. 7 1 Le Service des arts et métiers et du travail examine les
 dénonciations qui lui sont adressées.
-2
-
 En cas d’inobservation de la loi fédérale, d’une de ses dispositions
 fédérales ou cantonales d’application, ou d’une décision fondée sur ces
 prescriptions, le Service des arts et métiers et du travail ou la commune
 signale à l’intéressé la faute commise et l’invite à observer la prescription
 ou décision qu’il a enfreinte.
-3
+2
 
-Si le contrevenant ne donne pas suite à cette intervention, le Service
+3 Si le contrevenant ne donne pas suite à cette intervention, le Service
+
 des arts et métiers et du travail prend la décision voulue, sous
-commination de la peine prévue à l’article 292 du Code pénal suisse7).
+commination de la peine prévue à l’article 292 du Code pénal suisse 7).
 La commune avertit le Service des arts et métiers et du travail s’il n’est
 pas donné suite à son intervention.
-4
+4 Lorsqu’une telle décision du Service des arts et métiers et du
 
-Lorsqu’une telle décision du Service des arts et métiers et du travail
+travail
 n’est pas observée, celui-ci prend les mesures nécessaires pour rétablir
 l’ordre légal et porte plainte pénale.
-5
+5 Le Département est compétent pour le retrait du permis concernant la
 
-Le Département est compétent pour le retrait du permis concernant la
 durée du travail et son refus pendant un temps déterminé.
 Compétences de
 la commune
@@ -190,29 +180,29 @@ dispositions d’exécution incombe à la police locale.
 2
 
 La commune tient un registre des entreprises industrielles et des
-entreprises non industrielles assujetties à la loi fédérale. Une ordonnance
-du Gouvernement règle les détails. La commune établit quelles sont les
-entreprises ou parties d’entreprises qui doivent être assujetties aux
-prescriptions spéciales, ainsi que les modifications à porter dans les
-registres et fait rapport à ce sujet au Service des arts et métiers et du
-travail.
-3
-
+entreprises non industrielles assujetties à la loi fédérale. Une
+ordonnance du Gouvernement règle les détails. La commune établit
+quelles sont les entreprises ou parties d’entreprises qui doivent être
+assujetties aux prescriptions spéciales, ainsi que les modifications à
+porter dans les registres et fait rapport à ce sujet au Service des arts et
+métiers et du travail.
 La commune surveille l’observation de la loi fédérale et de ses
 dispositions d’application et communique sans délai toute contravention
 au Service des arts et métiers et du travail.
+3
+
 4
 
 Pour autant que les horaires de travail doivent être affichés et
 communiqués aux autorités, ils sont soumis à la commune. Celle-ci veille
 à ce que ces horaires concordent avec la loi fédérale et ses dispositions
 d’exécution.
-5
+5 La commune exécute les instructions du Département et du Service
 
-La commune exécute les instructions du Département et du Service des
-arts et métiers et du travail. Elle transmet sans délai au Service des arts
-et métiers et du travail, accompagnées de son rapport, les dénonciations
-pour inobservation de la loi ou de ses dispositions d’application.
+des arts et métiers et du travail. Elle transmet sans délai au Service des
+arts et métiers et du travail, accompagnées de son rapport, les
+dénonciations pour inobservation de la loi ou de ses dispositions
+d’application.
 CHAPITRE I BIS : Médecine et hygiène du travail8)
 Définitions
 a) Médecine du
@@ -245,6 +235,10 @@ Art. 8d
 Le médecin et I’hygiéniste du travail sont rattachés
 administrativement au Service des arts et métiers et du travail.
 
+4
+
+822.11
+
 Tâches et
 compétences
 a) En général
@@ -253,11 +247,6 @@ Art. 8e 1 Les tâches du médecin et de I’hygiéniste du travail sont celles
 qui incombent à l’inspection du travail dans le cadre de la loi fédérale sur
 le travail et de la présente loi; ils exercent les compétences que leur
 confère la législation précitée.
-
-4
-
-822.11
-
 2
 
 Le médecin du travail occupe un poste à temps partiel dont
@@ -269,13 +258,11 @@ travail et de santé sont respectées.
 Art. 8g 1 Le médecin du travail exerce une action prophylactique en
 recherchant les causes des troubles de la santé et les moyens de les
 prévenir; il n’assume, en revanche, aucun traitement de maladie.
-2
+2 S’ils le souhaitent, les travailleurs peuvent se soumettre à l’examen du
 
-S’ils le souhaitent, les travailleurs peuvent se soumettre à l’examen du
 médecin du travail.
-3
+3 Les médecins traitants peuvent demander des conseils au médecin du
 
-Les médecins traitants peuvent demander des conseils au médecin du
 travail.
 Art. 8h Dans le cadre de la loi fédérale du 20 mars 1981 sur
 I’assurance-accidents9) et de l’ordonnance fédérale du 19 décembre
@@ -293,13 +280,16 @@ pas seulement de courses hors de l’entreprise, de services en
 matière de sport ou de travaux légers dans des magasins de vente;
 b) pour l’emploi régulier d’un adolescent libéré de l’école, qui n’a pas
 encore quinze ans révolus.
-2
+2 L’autorisation ne peut être délivrée que dans les limites fixées par la loi
 
-L’autorisation ne peut être délivrée que dans les limites fixées par la loi
 fédérale et ses dispositions d’exécution.
-3
 
-Si le bien des jeunes gens l’exige, le Service des arts et métiers et du
+5
+
+822.11
+
+3 Si le bien des jeunes gens l’exige, le Service des arts et métiers et du
+
 travail peut en tout temps retirer l’autorisation. II peut en outre refuser à
 une entreprise, temporairement ou pour une durée illimitée, selon la
 gravité des faits, l’emploi de jeunes gens libérés de l’école et n’ayant pas
@@ -309,10 +299,6 @@ b) Vacances
 Art. 10 Les jeunes travailleurs jusqu’à l’âge de dix-neuf ans révolus et
 les apprentis jusqu’à l’âge de vingt ans révolus ont droit à quatre
 semaines de vacances payées par année.
-
-5
-
-822.11
 
 c) Attestations
 d'âge
@@ -339,15 +325,9 @@ CHAPITRE Ill : Emoluments et protection juridique
 Emoluments
 a) Montant
 
-Art. 14 1 Le Gouvernement édicte un tarif des émoluments frappant
-I’octroi, le renouvellement, la révocation et le retrait d’un permis
-conformément aux dispositions de la loi sur les émoluments13). Ces
-émoluments n’excèdent pas les dépenses occasionnées par ces
-mesures à I’Etat et à la commune.
-2
+Art. 1416) Les décisions prises en application de la présente loi sont
+soumises à un émolument fixé par la législation sur les émoluments.
 
-L’autorité appelée à délivrer le permis fixe dans chaque cas le montant
-de I’émolument.
 b) Emoluments
 éludés
 
@@ -369,6 +349,10 @@ d'exécution
 Art. 17 Le Gouvernement édicte l’ordonnance d’exécution nécessaire à
 l’application de la présente loi.
 
+6
+
+822.11
+
 Disposition
 transitoire
 
@@ -376,14 +360,10 @@ Art. 1814) Le Gouvernement fixe, pour la première année suivant l’entrée
 en vigueur de la présente loi, les huit jours fériés officiels prévus à
 l’article 12.
 
-6
-
-822.11
-
 Entrée en
 vigueur
 
-Art. 19 Le Gouvernement fixe la date de l’entrée en vigueur15) de la
+Art. 19 Le Gouvernement fixe la date de l’entrée en vigueur 15) de la
 présente loi.
 Delémont, le 9 novembre 1978
 
@@ -396,37 +376,29 @@ Le secrétaire général : Joseph Boinay
 
 RS 822.11
 RSJU 101
-3)
-Nouvelle dénomination selon le décret d’organisation du Gouvernement et de
+3) Nouvelle dénomination selon le décret d’organisation du Gouvernement et de
 l’administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
 (RSJU 172.111)
-4)
-RSJU 175.1
-5)
-RSJU 701.1
-6)
-Nouvelle teneur selon le ch. IV de la loi du 11 décembre 1992, en vigueur depuis le
-er
-1 mars 1993
-7)
-RS 311.0
-8)
-er
-Introduit par le ch. I de la loi du 25 juin 1987, en vigueur depuis le 1 janvier 1988
-9)
-RS 832.20
-10)
-RS 832.30
-11)
-Teneur du 30 novembre 1978
-12)
-RSJU 555.1
-13)
-RSJU 176.11
-14)
-Introduit le 30 novembre 1978. L’ancien article 18 est devenu l’article 19.
-15) er
-1 janvier 1979
+4) RSJU 175.1
+5) RSJU 701.1
+6) Nouvelle teneur selon le ch. IV de la loi du 11 décembre 1992, en vigueur depuis le
+1er mars 1993
+7) RS 311.0
+8) Introduit par le ch. I de la loi du 25 juin 1987, en vigueur depuis le 1 er janvier 1988
+9) RS 832.20
+10) RS 832.30
+11) Teneur du 30 novembre 1978
+12) RSJU 555.1
+13) RSJU 176.11
+14) Introduit le 30 novembre 1978. L’ancien article 18 est devenu l’article 19.
+15) 1er janvier 1979
+16) Nouvelle teneur selon le ch. VIII de la loi du 24 mars 2010 modifiant des actes
+législatifs liés à la révision de la législation sur les émoluments, en vigueur depuis le
+1er janvier 2011
 2)
 
 7
+
+822.11
+
+8
