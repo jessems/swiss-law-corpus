@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "393.111"
 title: "Verordnung über den Vollzug der eidgenössischen Tierschutzgesetzgebung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/3276/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/3279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1004"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug der eidgenössischen
 Tierschutzgesetzgebung
-Vom 7. Juni 1982 (Stand 1. Januar 2009)
+Vom 7. Juni 1982 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 36 des eidgenössischen Tierschutzgesetzes vom 9. März 1978 1)
@@ -57,24 +57,33 @@ AGS Bd. 10 S. 703
 Vollzugsorgane sind, soweit diese Verordnung nicht ausdrücklich etwas anderes
 bestimmt, der kantonale Veterinärdienst, die kantonale Kommission für
 Tierversuche, die Bezirkstierärzte, die Fleischkontrolleure und die Gemeinderäte.
-§ 2a 2) ...
-§ 2b 3) ...
+§ 2a 2) …
+§ 2b 2) …
 § 3
-Kantonaler Veterinärdienst 4)
+Kantonaler Veterinärdienst 1)
 1
 Der kantonale Veterinärdienst ist für die Erteilung der in der Tierschutzgesetzgebung vorgesehenen Bewilligungen zuständig, soweit nichts anderes
-bestimmt ist. 5)
+bestimmt ist. 1)
 2
 Es vollzieht die Tierschutzgesetzgebung und trifft in diesem Bereich insbesondere
-die erforderlichen Massnahmen nach Art. 24 und 25 TSchG. 6)
+die erforderlichen Massnahmen nach Art. 24 und 25 TSchG. 3)
 3
 Es übt die unmittelbare Aufsicht über die Gemeinderäte aus, soweit diese
-Aufgaben des Tierschutzes erfüllen. 7)
+Aufgaben des Tierschutzes erfüllen. 4)
 4
-... 8)
+… 2)
 5
 Es kann in Fällen, die eine besondere Sachkenntnis erfordern, auf Kosten des
-Tierhalters eine Fachperson beiziehen. 9)
+Tierhalters eine Fachperson beiziehen. 5)
+§ 3a 6) Departement Gesundheit und Soziales 7)
+1
+… 2)
+2
+… 2)
+3
+Das Departement Gesundheit und Soziales kann mit dem Aargauischen
+Tierschutzverein bezüglich dessen Beratung von Privaten in Tierschutzfragen eine
+Leistungsvereinbarung abschliessen. 7)
 
 1)
 
@@ -90,116 +99,54 @@ Tierhalters eine Fachperson beiziehen. 9)
 
 7)
 
-8)
-
-9)
-
 2
 
 Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
 23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 755).
 Aufgehoben durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003
 (AGS 2003 S. 98).
-Aufgehoben durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003
-(AGS 2003 S. 98).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 755).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 755).
 Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
 S. 98).
 Eingefügt durch Verordnung vom 1. Oktober 1990, in Kraft seit 29. November 1990
 (AGS Bd. 13 S. 385).
-Aufgehoben durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003
-(AGS 2003 S. 98).
 Eingefügt durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
 S. 98).
+Eingefügt durch Verordnung vom 25. März 1998, in Kraft seit 1. Mai 1998 (AGS 1998
+S. 151).
+Fassung gemäss Ziff. 53 der Verordnung 1 über die Umsetzung der Regierungsreform vom
+10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 404).
 
 393.111
-§ 3a 1) Departement Gesundheit und Soziales 2)
-1
-... 3)
-2
-... 4)
-3
-Das Departement Gesundheit und Soziales kann mit dem Aargauischen
-Tierschutzverein bezüglich dessen Beratung von Privaten in Tierschutzfragen eine
-Leistungsvereinbarung abschliessen. 5)
-§ 4 6) Koordination des Verfahrens
+§ 4 1) Koordination des Verfahrens
 1
 Dem kantonalen Veterinärdienst obliegt die Koordination unter den im Tierschutz
 tätigen Vollzugsorganen.
-§ 4a 7) Meldepflicht
+§ 4a 1) Meldepflicht
 1
 Die Strafverfolgungsbehörden bzw. die strafrichterlichen Behörden orientieren den
 kantonalen Veterinärdienst über Strafanzeigen bzw. Urteile betreffend Verletzung
 tierschutzrechtlicher Vorschriften.
-§ 5 8) Bezirkstierärzte
+§ 5 1) Bezirkstierärzte
 Die Bezirkstierärzte erfüllen die ihnen vom kantonalen Veterinärdienst
 zugewiesenen Aufgaben.
 
 1
 
-§ 6 9) Fleischkontrolleure
-Die
-Fleischkontrolleure
-vollziehen
-die
-Tierschutzgesetzgebung
-Schlachtbetrieben im Sinne von Art. 64c bis 64i TSchV.
+§ 6 2) Fleischkontrolleure
+Die Fleischkontrolleure vollziehen die Tierschutzgesetzgebung in Schlachtbetrieben im Sinne von Art. 64c bis 64i TSchV.
 
 1
 
-in
-
-1)
-
-Eingefügt durch Verordnung vom 25. März 1998, in Kraft seit 1. Mai 1998 (AGS 1998
-S. 151).
-Fassung gemäss Ziff. 53 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 404).
-Aufgehoben durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003
-(AGS 2003 S. 98).
-Aufgehoben durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003
-(AGS 2003 S. 98).
-Fassung gemäss Ziff. 53 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 404).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 755).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 755).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 755).
-Fassung gemäss Verordnung vom 25. März 1998, in Kraft seit 1. Mai 1998 (AGS 1998
-S. 151).
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-9)
-
-3
-
-393.111
 § 7 1) Gemeinderäte
-1
 Der kantonale Veterinärdienst kann den Gemeinderäten einzelne Aufgaben des
 Tierschutzes übertragen.
+
+1
+
 § 8
 Kantonale Kommission für Tierversuche
 Das Departement Gesundheit und Soziales kann eine kantonale Kommission für
-Tierversuche bestellen. 2)
+Tierversuche bestellen. 3)
 2
 Die kantonale Kommission für Tierversuche zählt sieben Mitglieder. Sie steht
 unter der Aufsicht des Departements Gesundheit und Soziales und setzt sich
@@ -211,10 +158,26 @@ benachbarter Kantone zusammen, welche die Aufgaben der kantonalen Kommission
 auch gänzlich übernehmen können.
 1
 
-§ 8a 4) Massnahmen gegen gefährliche Hunde
+1)
+
+2)
+
+3)
+
+Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 755).
+Fassung gemäss Verordnung vom 25. März 1998, in Kraft seit 1. Mai 1998 (AGS 1998
+S. 151).
+Fassung gemäss Ziff. 53 der Verordnung 1 über die Umsetzung der Regierungsreform vom
+10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 404).
+
+3
+
+393.111
+§ 8a 1) Massnahmen gegen gefährliche Hunde
 1
 Die Meldepflicht gemäss Art. 34a Abs. 1 der Tierschutzverordnung (TSchV) vom
-27. Mai 1981 5) gilt auch für die Polizeiorgane der Gemeinden und die
+27. Mai 1981 2) gilt auch für die Polizeiorgane der Gemeinden und die
 Gemeinderäte.
 2
 Zuständig für die Kontrollen sowie die Anordnung von Massnahmen im Sinne von
@@ -241,30 +204,7 @@ h)
 Entzug des Hundes zur Neuplatzierung,
 i)
 Sterilisation, Kastration oder Euthanasie des Hundes,
-
-1)
-
-2)
-
-3)
-
-4)
-5)
-
-4
-
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 755).
-Fassung gemäss Ziff. 53 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 404).
-Fassung gemäss Ziff. 53 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 404).
-Eingefügt durch Verordnung vom 5. Juli 2006, in Kraft seit 1. Juli 2006 (AGS 2006 S. 47).
-AS 1981 572; aufgehoben (AS 2008 2985)
-
-393.111
 k)
-
 befristetes oder unbefristetes Verbot zur Haltung von Hunden bestimmter
 Hunderassen (eingeschlossen Mischlingen).
 
@@ -272,65 +212,51 @@ Hunderassen (eingeschlossen Mischlingen).
 § 9
 Gesuche und Fähigkeitsausweise
 1
-Der kantonale Veterinärdienst entscheidet über: 1)
-a) 2) die Anerkennung als Ausbildungsbetrieb und von Ausbildungskursen für
+Der kantonale Veterinärdienst entscheidet über: 3)
+a) 4) die Anerkennung als Ausbildungsbetrieb und von Ausbildungskursen für
 Tierpfleger (Art. 8 Abs. 2 und 3 TSchV);
-b) 3) die Zulassung zur Fähigkeitsprüfung für Tierpfleger (Art. 9 Abs. 1 TSchV);
+b) 4) die Zulassung zur Fähigkeitsprüfung für Tierpfleger (Art. 9 Abs. 1 TSchV);
 c)
 die Ausnahmebewilligung für Personen ohne Fähigkeitsausweis (Art. 11 Abs.
 3 TSchV).
 2
 Der kantonale Veterinärdienst erteilt den Fähigkeitsausweis für Tierpfleger (Art. 9
-Abs. 3 TSchV). 4)
-
-3. Ausbildung von Jagdhunden (Art. 33 TSchV) 5)
-§ 10 6) Kunstbaue
-1
-Das für die Jagd zuständige Departement bewilligt, nach Anhörung des kantonalen
-Veterinärdienstes, die Kunstbaue zum Abrichten und Prüfen von Bodenhunden
-(Art. 33 Abs. 1 TSchV). 7)
-2
-Der kantonalen Jagdverwaltung ist spätestens 4 Wochen vor Durchführung jede
-Veranstaltung zu melden, bei der Bodenhunde am Bau abgerichtet oder geprüft
-werden (Art. 33 Abs. 3 TSchV).
-
+Abs. 3 TSchV). 5)
 1)
-
 2)
-
 3)
 
 4)
 
 5)
 
-6)
+4
 
-7)
-
+Eingefügt durch Verordnung vom 5. Juli 2006, in Kraft seit 1. Juli 2006 (AGS 2006 S. 47).
+AS 1981 572; aufgehoben (AS 2008 2985)
 Fassung des Einleitungssatzes gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 755).
 Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
 S. 98).
-Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
-S. 98).
 Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
 23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 755).
-Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
-S. 98).
-Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
-S. 98).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 756).
-
-5
 
 393.111
+3. Ausbildung von Jagdhunden (Art. 33 TSchV) 1)
+§ 10 1) Kunstbaue
+1
+Das für die Jagd zuständige Departement bewilligt, nach Anhörung des kantonalen
+Veterinärdienstes, die Kunstbaue zum Abrichten und Prüfen von Bodenhunden
+(Art. 33 Abs. 1 TSchV). 2)
+2
+Der kantonalen Jagdverwaltung ist spätestens 4 Wochen vor Durchführung jede
+Veranstaltung zu melden, bei der Bodenhunde am Bau abgerichtet oder geprüft
+werden (Art. 33 Abs. 3 TSchV).
+
 4. Bewilligung von Wildtierhaltungen (Art. 38–44 TSchV)
 § 11
 Gesuche, Meldung von Änderungen, Überprüfung von Betrieben 1)
-1
 Sämtliche Gesuche zur Bewilligung von gewerbsmässigen und privaten
 Wildtierhaltungen sind auf besonderem Formular beim kantonalen Veterinärdienst
 einzureichen (Art. 41 Abs. 1 und 2 TSchV). 2)
@@ -339,19 +265,21 @@ Bewilligungen zum Halten von Wildtieren werden durch den kantonalen
 Veterinärdienst erteilt. Vor Erteilung der Bewilligung zum Halten von jagdbaren
 und geschützten Säugetieren und Vögeln im Sinne des eidgenössischen und
 kantonalen Jagdrechts holt der kantonale Veterinärdienst die Zustimmung des für
-die Jagd zuständigen Departements ein. 3)
+die Jagd zuständigen Departements ein. 2)
 3
 Wesentliche Änderungen am Tierbestand oder an Bauten sind dem kantonalen
 Veterinärdienst im Voraus zu melden. Er entscheidet, ob eine neue Bewilligung
-erforderlich ist (Art. 44 Abs. 2 TSchV). 4)
+erforderlich ist (Art. 44 Abs. 2 TSchV). 2)
 4
 Der kantonale Veterinärdienst überprüft die gewerbsmässigen Wildtierhaltungen
-mindestens einmal jährlich (Art. 44 Abs. 3 TSchV). 5)
+mindestens einmal jährlich (Art. 44 Abs. 3 TSchV). 2)
 5
-... 6)
+… 3)
 6
 Der kantonale Veterinärdienst kann mit der Bewilligung gemäss Absatz 1 und 2
-sicherheitspolizeiliche Auflagen anordnen. 7)
+sicherheitspolizeiliche Auflagen anordnen. 2)
+1
+
 § 12
 Tierbestandeskontrolle
 1
@@ -361,6 +289,22 @@ a)
 Art und Zahl der gehaltenen Tiere,
 b)
 das Datum des Erwerbs oder der Geburt der Tiere,
+1)
+
+2)
+
+3)
+
+Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
+S. 98).
+Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 756).
+Aufgehoben durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003
+(AGS 2003 S. 98).
+
+5
+
+393.111
 c)
 das Datum der Abgabe oder des Todes der Tiere,
 d)
@@ -368,40 +312,7 @@ Herkunft und Abnehmer der Tiere,
 e)
 Todesursache, wenn bekannt.
 Über Süsswasserfische und Futtertiere muss keine Kontrolle geführt werden.
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-6
-
-Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
-S. 98).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 756).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 756).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 756).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 756).
-Aufgehoben durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003
-(AGS 2003 S. 98).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 756).
-
-393.111
 2
-
 Die Tierbestandeskontrolle ist zwei Jahre über das Datum der Abgabe oder des
 Todes der darin aufgeführten Tiere hinaus aufzubewahren. Die Aufsichtsorgane
 können jederzeit Einsicht nehmen.
@@ -423,7 +334,7 @@ die Anerkennung von zoologischen Gärten und Tierparks für den Handel mit
 Affen, Halbaffen und Raubkatzen (Art. 50 TSchV).
 2
 Der kantonale Veterinärdienst überprüft die bewilligten Tierhandlungen
-mindestens alle zwei Jahre (Art. 49 Abs. 1 TSchV). 3)
+mindestens alle zwei Jahre (Art. 49 Abs. 1 TSchV). 1)
 § 14
 Tierbestandeskontrolle
 1
@@ -433,8 +344,8 @@ die Wildtiere, deren Haltung nach den Art. 39 und 40 TSchV einer
 Bewilligung bedarf;
 b)
 Hunde und Katzen;
-c) 4) Papageien und Sittiche (Art. 9 Abs. 1 Tierseuchenverordnung vom 27. Juni
-1995 5)).
+c) 3) Papageien und Sittiche (Art. 9 Abs. 1 Tierseuchenverordnung vom 27. Juni
+1995 4)).
 2
 Für die Führung der Tierbestandeskontrolle in Tierhandlungen gelten die
 Bestimmungen von § 12 dieser Verordnung (Art. 49 Abs. 2 TSchV).
@@ -447,20 +358,16 @@ Bestimmungen von § 12 dieser Verordnung (Art. 49 Abs. 2 TSchV).
 
 4)
 
-5)
+6
 
 Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
 23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 756).
 Fassung des Einleitungssatzes gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 756).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 756).
 Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
 S. 98).
 SR 916.401
-
-7
 
 393.111
 3
@@ -476,7 +383,7 @@ Meldung, Gesuche
 1
 Wer Versuche mit Tieren durchführen will, hat dies dem kantonalen
 Veterinärdienst unter Angabe des Versuchszwecks und einer kurzen Schilderung der
-Art der Versuche schriftlich mitzuteilen. 2)
+Art der Versuche schriftlich mitzuteilen. 1)
 2
 Gesuche für die Bewilligung von Tierversuchen, die dem Versuchstier Schmerzen
 bereiten, es in schwere Angst versetzen oder sein Allgemeinbefinden erheblich
@@ -484,41 +391,16 @@ beeinträchtigen, sind auf besonderem Formular einzureichen.
 § 16
 Bewilligung, Abschluss der Versuche
 Der kantonale Veterinärdienst prüft die eingegangenen Gesuche und entscheidet
-über die Bewilligung. 3)
+über die Bewilligung. 1)
 2
 Es legt Art und Dauer allfälliger Abweichungen von den Haltungsvorschriften fest
-(Art. 61a Abs. 3 TSchV). 4)
+(Art. 61a Abs. 3 TSchV). 2)
 3
 Jede Bewilligung ist zeitlich auf das unerlässliche Mass zu beschränken.
 4
 Der kantonale Veterinärdienst erstattet dem Bundesamt die in Art. 63a Abs. 2
-TSchV vorgesehenen Meldungen. 5)
+TSchV vorgesehenen Meldungen. 1)
 1
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-8
-
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 756).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 757).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 757).
-Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
-S. 98).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 757).
-
-393.111
 
 § 17
 Aufgaben der kantonalen Kommission für Tierversuche
@@ -534,23 +416,38 @@ haben das Recht, Betriebe, Institute und Laboratorien, die Versuchstiere halten 
 in denen Tierversuche durchgeführt werden, zu besuchen und der Durchführung von
 Versuchen beizuwohnen. Die Leiter der Betriebe, Institute und Laboratorien sind
 von der Kommission bei Beginn der Kontrolle zu orientieren.
+
+1)
+
+2)
+
+Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 756).
+Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
+S. 98).
+
+7
+
+393.111
 3
+
 Der kantonale Veterinärdienst kann Versuchstierhaltungen und die Durchführung
 von Tierversuchen unabhängig von der kantonalen Kommission auch selbst
-kontrollieren. 2)
+kontrollieren. 1)
+
 § 18
 
 Überprüfung von Instituten, Protokolle, Berichterstattung an den
 Regierungsrat
 1
 Die kantonale Kommission kontrolliert mindestens einmal im Jahr jene Betriebe,
-die bewilligte Tierversuche durchführen (Art. 63 Abs. 3 TSchV). 3)
+die bewilligte Tierversuche durchführen (Art. 63 Abs. 3 TSchV). 2)
 2
 Sie überprüft insbesondere, ob:
 a)
 die Versuchstiere gemäss den Vorschriften der Tierschutzgesetzgebung
 gehalten werden (Art. 15 Abs. 3 TSchG, Art. 58 und 59 TSchV);
-b) 4) die Tierversuche entsprechend der Bewilligung durchgeführt werden (Art. 61a
+b) 2) die Tierversuche entsprechend der Bewilligung durchgeführt werden (Art. 61a
 TSchV);
 c)
 die Tierversuche vom Versuchsleiter vorschriftsgemäss beaufsichtigt werden
@@ -559,36 +456,14 @@ d)
 die Tierbestandeskontrolle (Art. 63 Abs. 1 TSchV und § 20 dieser
 Verordnung) und das Protokoll über den Tierversuch (Art. 17 TSchG)
 vorschriftsgemäss geführt werden.
-
-1)
-
-2)
-
-3)
-
-4)
-
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 757).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 757).
-Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
-S. 98).
-Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
-S. 98).
-
-9
-
-393.111
 3
-
 Sie erstellt über jede Kontrolle zuhanden des kantonalen Veterinärdiensts ein
 Protokoll. Beanstandungen, die Massnahmen oder den Widerruf von Bewilligungen
 nach sich ziehen könnten, werden dem betreffenden Betrieb vom kantonalen
 Veterinärdienst mitgeteilt. 1)
 4
 Die kantonale Kommission erstattet dem kantonalen Veterinärdienst zuhanden des
-Departements Gesundheit und Soziales jährlich Bericht über ihre Tätigkeit. 2)
+Departements Gesundheit und Soziales jährlich Bericht über ihre Tätigkeit. 1)
 § 19
 Geheimniswahrung
 1
@@ -602,8 +477,20 @@ Bestimmungen von § 12 dieser Verordnung (Art. 63 Abs. 1 TSchV).
 
 1
 
+1)
+
+2)
+
+8
+
+Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 757).
+Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
+S. 98).
+
+393.111
 7. Dopingkontrollen bei Tieren (Art. 66 TSchV)
-§ 21 3) Kontrolle bei Wettkämpfen
+§ 21 1) Kontrolle bei Wettkämpfen
 1
 Der kantonale Veterinärdienst kann die Veranstalter von sportlichen Wettkämpfen
 verpflichten, Dopingkontrollen bei den Tieren durchzuführen (Art. 66 Abs. 2
@@ -617,26 +504,8 @@ Die Vollzugsorgane erheben für die Prüfung von Bewilligungsgesuchen, für
 Augenscheine sowie für andere Verfügungen und für die Durchführung der
 vorgeschriebenen Kontrollen eine Gebühr. Bei ausserordentlichem Aufwand kann
 die Gebühr bis auf das Dreifache der ordentlichen Maximalhöhe erhöht werden.
-
-1)
-
-2)
-
-3)
-
-10
-
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 757).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 757).
-Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 757).
-
-393.111
 2
-
-Die Gebühren des kantonalen Veterinärdienstes betragen: 1)
+Die Gebühren des kantonalen Veterinärdienstes betragen: 2)
 a)
 Tierversuche
 1.
@@ -656,7 +525,7 @@ Fr. 50.– bis 400.–
 2.
 Fähigkeitsausweis
 Fr. 50.– bis 100.–
-c) 2) Bewilligung von Wildtierhaltungen; Durchführung von
+c) 3) Bewilligung von Wildtierhaltungen; Durchführung von
 Kontrollen bei privaten und gewerbsmässigen
 Wildtierhaltungen
 Fr. 50.– bis 300.–
@@ -676,56 +545,38 @@ Fr. 30.– bis 300.–
 3.
 Durchführung von Kontrollen bei Tierhandlungen
 Fr. 50.– bis 250.–
-Fr. 200.– bis 1'500.–
-f) 3) Beizug einer Fachperson im Sinne von § 3 Abs. 5
-g) 4) Tierschutzkontrollen, die zu einer Beanstandung führen Fr. 50.– bis 1'500.–
-Fr. 25.– bis 100.–
-h) 5) Bewilligung im Sinne von Art. 76 Abs. 1ter TschV
-i) 6) Massnahmen im Sinne von § 8a Abs. 2
-Fr. 150.– bis 1'500.–
-3
-Die Gebühren des für die Landwirtschaft und die Jagd zuständigen Departementes
-betragen: 7)
-a) 8) ...
-
 1)
 
 2)
 
 3)
 
-4)
-5)
-
-6)
-7)
-
-8)
-
+Fassung gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der Regierungsreform vom
+23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 757).
 Fassung des Einleitungssatzes gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 757).
 Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
 S. 98).
-Eingefügt durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
-S. 98).
-Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. Juli 2006 (AGS 2006 S. 47).
-Eingefügt durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
-S. 98).
-Eingefügt durch Verordnung vom 5. Juli 2006, in Kraft seit 1. Juli 2006 (AGS 2006 S. 47).
-Fassung gemäss Verordnung vom 30. Juni 1993, in Kraft seit 1. August 1993 (AGS Bd. 14
-S. 378).
-Aufgehoben durch Verordnung vom 25. März 1998, in Kraft seit 1. Mai 1998 (AGS 1998
-S. 151).
 
-11
+9
 
 393.111
-b) 1) Bewilligung von Kunstbauen zum Abrichten und Prüfen
+f) 1) Beizug einer Fachperson im Sinne von § 3 Abs. 5
+Fr. 200.– bis 1'500.–
+g) 2) Tierschutzkontrollen, die zu einer Beanstandung führen Fr. 50.– bis 1'500.–
+h) 1) Bewilligung im Sinne von Art. 76 Abs. 1ter TschV
+Fr. 25.– bis 100.–
+Fr. 150.– bis 1'500.–
+i) 3) Massnahmen im Sinne von § 8a Abs. 2
+3
+Die Gebühren des für die Landwirtschaft und die Jagd zuständigen Departementes
+betragen: 4)
+a) 5) …
+b) 6) Bewilligung von Kunstbauen zum Abrichten und Prüfen
 von Bodenhunden
-c) 2) ...
-
 Fr. 50.– bis 200.–
+c) 7) …
 
 9. Verfahrensvorschriften
 § 23
@@ -733,70 +584,98 @@ Beschwerdeverfahren
 1
 Gegen Entscheide des für die Jagd zuständigen Departements und des kantonalen
 Veterinärdiensts kann innert 30 Tagen beim Regierungsrat Beschwerde geführt
-werden. 3)
+werden. 8)
 2
-... 4)
+… 9)
 § 24
 Zutritt der Vollzugsorgane
 1
 Die Vollzugsorgane haben den erforderlichen Zutritt zu den Räumen,
-Einrichtungen, Fahrzeugen, Gegenständen und Tieren (Art. 34 TSchG).
+Einrichtungen, Fahrzeugen, Gegenständen und Tieren (Art. 39 TSchG). 10)
+
+1)
+
+Eingefügt durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
+S. 98).
+2)
+Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. Juli 2006 (AGS 2006 S. 47).
+3)
+Eingefügt durch Verordnung vom 5. Juli 2006, in Kraft seit 1. Juli 2006 (AGS 2006 S. 47).
+4)
+Fassung gemäss Verordnung vom 30. Juni 1993, in Kraft seit 1. August 1993 (AGS Bd. 14
+S. 378).
+5)
+Aufgehoben durch Verordnung vom 25. März 1998, in Kraft seit 1. Mai 1998 (AGS 1998
+S. 151).
+6)
+Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
+S. 98).
+7)
+Aufgehoben durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003
+(AGS 2003 S. 98).
+8)
+Fassung gemäss Ziff. 22. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit
+1. Januar 2009 (AGS 2008 S. 462).
+9)
+Aufgehoben durch Ziff. 22. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit
+1. Januar 2009 (AGS 2008 S. 462).
+10)
+Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
+
+10
+
+393.111
 2
-Wird der Zutritt nicht gewährt, so finden die Bestimmungen der Strafprozessordnung (§§ 89 f. StPO) 5) über die Hausdurchsuchung Anwendung.
+
+Wird der Zutritt nicht gewährt, finden die Bestimmungen der Schweizerischen
+Strafprozessordnung 1) über die Hausdurchsuchung Anwendung. 2)
 
 10. Übergangs- und Schlussbestimmungen
-§ 24a 6) Übergangsrecht zur Änderung vom 5. Juli 2006
+§ 24a 3) Übergangsrecht zur Änderung vom 5. Juli 2006
 1
 Die im Zeitpunkt des Inkrafttretens dieser Änderung gestützt auf die
 Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom
-19. März 1915 7) bei den Gemeinden hängigen Verfahren werden dem kantonalen
+19. März 1915 4) bei den Gemeinden hängigen Verfahren werden dem kantonalen
 Veterinärdienst zur weiteren Bearbeitung nach neuem Recht überwiesen.
 2
 Zuständig für die Vollstreckung von Verfügungen, die gestützt auf die
 Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom
 19. März 1915 erlassen wurden, ist die nach bisherigem Recht zuständige Behörde.
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-6)
-7)
-
-12
-
-Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003 (AGS 2003
-S. 98).
-Aufgehoben durch Verordnung vom 26. Februar 2003, in Kraft seit 27. April 2003
-(AGS 2003 S. 98).
-Fassung gemäss Ziff. 22. der Verordnung über die Anpassung der kantonalen
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit
-1. Januar 2009 (AGS 2008 S. 462).
-Aufgehoben durch Ziff. 22. der Verordnung über die Anpassung der kantonalen
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit
-1. Januar 2009 (AGS 2008 S. 462).
-SAR 251.100
-Eingefügt durch Verordnung vom 5. Juli 2006, in Kraft seit 1. Juli 2006 (AGS 2006 S. 47).
-SAR 393.311
-
-393.111
 § 25
 
 Anpassung bestehender Haus- und Wildtierhaltungen, Gesuch betreffend
 Fähigkeitsausweis
 1
-Beim kantonalen Veterinärdienst sind bis zum 31. Dezember 1986 einzureichen: 1)
+Beim kantonalen Veterinärdienst sind bis zum 31. Dezember 1986 einzureichen: 5)
 a)
+b)
+
+1)
+2)
+3)
+4)
+5)
+
 der Zeitplan mit beabsichtigten Massnahmen zur Anpassung bestehen der
 Haus- und Wildtierhaltungen (Art. 73 Abs. 2 TSchV);
-b)
 das Gesuch um Abgabe eines Fähigkeitsausweises nach Art. 75 Abs. 2 TSchV
 an Inhaber eines Zoofachgeschäftes, einer gewerbsmässigen Wildtierhaltung
 oder an Personen, die seit mehr als fünf Jahren als Tierpfleger tätig sind.
+
+SR 312.0
+Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
+Eingefügt durch Verordnung vom 5. Juli 2006, in Kraft seit 1. Juli 2006 (AGS 2006 S. 47).
+SAR 393.311
+Fassung des Einleitungssatzes gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 758).
+
+11
+
+393.111
+
 § 26
 Inkrafttreten
 1
@@ -814,10 +693,4 @@ SIEBER
 Vom Bundesrat genehmigt am 14. September 1982.
 Veröffentlichung: 6. November 1982
 
-1)
-
-Fassung des Einleitungssatzes gemäss Ziff. 16 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 758).
-
-13
+12
