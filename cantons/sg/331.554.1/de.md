@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.554.1"
-title: "Regierungsbeschluss über den Vertrag zwischen dem Gesundheitsdepartement des Kantons St.Gallen und santésuisse – Die Schweizer Krankenversicherer betreffend stationäre Behandlungen in der allgemeinen Abteilung der kantonalen psychiatrischen Kliniken Wil und St.Pirminsberg"
+title: "Regierungsbeschluss über den Vertrag zwischen dem Gesundheitsdepartement des Kantons St.Gallen und santésuisse – Die Schweizer Krankenversicherer betreffend stationäre Behandlungen in der allgemeinen Abteilung der Psychiatrischen Dienste des Kantons St.Gallen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/83622/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16932"
 format: "pdf"
 ---
@@ -14,34 +14,42 @@ format: "pdf"
 Regierungsbeschluss
 über den Vertrag zwischen dem Gesundheitsdepartement des
 Kantons St.Gallen und santésuisse – Die Schweizer
-Krankenversicherer betreffend stationäre Behandlugen in der
-allgemeinen Abteilung der kantonalen psychiatrischen Kliniken Wil
-und St.Pirminsberg
-vom 22. Dezember 2009 1
+Krankenversicherer betreffend stationäre Behandlungen in der
+allgemeinen Abteilung der Psychiatrischen Dienste des Kantons
+St.Gallen
+vom 1. Februar 2011 1
 Die Regierung des Kantons St.Gallen
 erlässt
-in Anwendung von Art. 4 Abs. 4 des Bundesgesetzes über die
+in Anwendung von Art. 46 Abs. 4 des Bundesgesetzes über die
 Krankenversicherung vom 18. März 19942
 als Beschluss:
 
 Art. 1.
 1 Der zwischen dem Gesundheitsdepartement des Kantons St.Gallen und
 santésuisse – Die Schweizer Krankenversicherer abgeschlossene Vertrag vom
-25. November 2009 betreffend stationäre Behandlungen in der allgemeinen
-Abteilung der kantonalen psychiatrischen Kliniken Wil (Sektor Nord) und
-St.Pirminsberg (Sektor Süd) wird genehmigt.
+2. Dezember 2010 betreffend Behandlungen, welche stationär in der
+allgemeinen Abteilung der Psychiatrischen Dienste des Kantons St.Gallen
+erfolgen, wird genehmigt.
 Art. 2.
-1 Dieser Beschluss wird ab 1. Januar 2010 angewendet.
+1 Der Regierungsbeschluss über den Vertrag zwischen dem
+Gesundheitsdepartement des Kantons St.Gallen und santésuisse – Die
+Schweizer Krankenversicherer betreffend stationäre Behandlungen in der
+allgemeinen Abteilung der kantonalen Psychiatrischen Kliniken Wil und
+St.Pirminsberg vom 22. Dezember 20093 wird aufgehoben.
 Art. 3.
+1 Dieser Beschluss wird ab 1. Januar 2011 bis 31. Dezember 2011
+angewendet.
+Art. 4.
 1 Gegen diesen Beschluss kann nach Art. 53 des Bundesgesetzes über die
-Krankenversicherung vom 18. März 19943 Beschwerde beim
+Krankenversicherung vom 18. März 19944 Beschwerde beim
 Bundesverwaltungsgericht geführt werden.
 Der Präsident der Regierung:
-Josef Keller
-Der Staatssekretär:
+Willi Haag
+Der Staatssekrektär:
 Canisius Braun
 
-1 Im Amtsblatt veröffentlicht am 4. Januar 2010, ABl 2010, 74; in Vollzug
-ab 1. Januar2010.
+1 Im Amtsblatt veröffentlicht am 14. Februar 2011, ABl 2011, 425; in
+Vollzug ab 1. Januar 2011.
 2 SR 832.10.
-3 SR 832.10.
+3 nGS 45–26 (sGS 331.554.1).
+4 SR 832.10.
