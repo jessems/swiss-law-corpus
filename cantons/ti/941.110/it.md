@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.110"
 title: "Regolamento d’applicazione della legge sul turismo"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121380/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121383/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21945"
 format: "pdf"
 ---
@@ -116,7 +116,8 @@ Il proprietario e l’ospite di appartamenti e di case di vacanze sottoposti all
 a versare la tassa agli ETL entro il 30 aprile dell’anno di tassazione.
 Capitolo secondo
 Tassa di promozione
-Obblighi per i datori d’alloggio (Ltur art. 18)
+Obblighi per i datori d’alloggio
+(Ltur art. 18)
 1
 Art. 9
 I datori d’alloggio sono tenuti a versare la tassa di promozione agli ETL:
@@ -125,12 +126,14 @@ b) entro la fine dell’anno per i pernottamenti di cui all’art. 5 cpv. 1 lett
 2
 I pernottamenti gratuiti, di cui all’art. 5 cpv. 1, sono esenti del pagamento della tassa di promozione.
 Obblighi per gli ETL
-(Ltur art. 5 lett. f, art. 11 lett. b e art. 13 cpv. 2)
+[5]
+(Ltur art. 5 lett f, art. 11 lett. b)
+[6]
 Art. 10
-Gli ETL sono tenuti a riversare mensilmente all’ETT l’80% della tassa di promozione incassata.
+Gli ETL sono tenuti a riversare mensilmente all’ETT la tassa di promozione incassata.
 Esercizi pubblici
 (Ltur art. 19 cpv. 2)
-[5]
+[7]
 Art. 11
 L’uﬃcio dei permessi competente per il prelevamento delle tasse annue di patente sugli
 esercizi pubblici ne riversa il 45% all’ETT in 2 rate: la prima entro ﬁne giugno e la seconda entro ﬁne
@@ -144,11 +147,11 @@ tenuto al pagamento annuale di un importo pari all’1o/oo del sussidio, ritenut
 massimo di fr. 3000.--, fino al raggiungimento del 3% del sussidio ricevuto.
 2
 L’ETT provvede all’incasso della tassa.
-Case da gioco
 
-[6]
+Case da gioco
+[8]
 (Ltur art. 11 cpv. 1 lett. d)
-[7]
+[9]
 1
 Art. 13
 Dalla tassa cantonale sulle case da gioco viene riversato all’ETT, a titolo di tasse di
@@ -172,7 +175,7 @@ Sussidi cantonali
 Richiesta di sussidio (Ltur art. 33)
 Art. 15
 Chi intende beneﬁciare dei sussidi nelle forme previste dalla legge è tenuto a presentare alla
-[8]
+[10]
 Sezione una richiesta motivata e corredata dalla seguente documentazione di base:
 a) descrizione del progetto con piano d’attuazione;
 b) forma della proprietà e modalità di gestione del progetto;
@@ -181,7 +184,7 @@ d) piano di finanziamento;
 e) previsioni sulla gestione;
 f) preavviso dell’ETL.
 Decisione (Ltur art. 24 ss.)
-[9]
+[11]
 1
 Art. 16
 I sussidi vengono concessi mediante decisione della Sezione che, nei limiti delle proprie
@@ -198,7 +201,7 @@ l’inizio anticipato della realizzazione del progetto, impregiudicata la decisi
 pubblici. Restano impregiudicate le decisioni di altre istanze chiamate a decidere in questioni di loro
 competenza.
 Versamento (Ltur art. 24 e ss.)
-[10] 1
+[12] 1
 Art. 17
 Il sussidio viene versato dopo l’approvazione dei consuntivi di spesa da parte della Sezione e
 dell’istanza preposta al collaudo.
@@ -208,7 +211,7 @@ ad un ammontare massimo pari all’80% dell’importo del sussidio concesso.
 3
 Il diritto al versamento del sussidio si prescrive in 5 anni dalla data della decisione della Sezione.
 Obbligo d’informazione (Ltur art. 33)
-[11]
+[13]
 Art. 18
 I beneﬁciari dei sussidi sono tenuti ad informare immediatamente la Sezione di ogni eventuale
 cambiamento del progetto e a trasmetterle tutte le informazioni richieste.
@@ -216,7 +219,7 @@ Garanzia di restituzione (Ltur art. 28 e 34)
 1
 Art. 19
 I beneﬁciari di mutui agevolati sono tenuti a trasmettere alla Sezione un titolo al portatore, a
-[12]
+[14]
 garanzia esclusiva del rimborso del mutuo concesso.
 2
 Di regola, questo titolo, che potrà essere iscritto a registro fondiario, deve essere coperto dal valore di
@@ -228,7 +231,7 @@ Contributo alla fusione (Ltur art. 36)
 1
 Art. 20
 La Sezione può concedere un sussidio che varia da un minimo del 10% ad un massimo del
-[13]
+[15]
 30% dei costi computabili preventivati dell’operazione di fusione.
 2
 La richiesta di aiuto pubblico, corredata dal preventivo, deve essere inoltrata prima dell’inizio
@@ -246,7 +249,7 @@ Art. 22
 1
 
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi del
-[14]
+[16]
 Cantone Ticino ed entra immediatamente in vigore.
 2
 Esso abroga il regolamento d’applicazione della legge sul turismo del 27 marzo 1979.
@@ -264,23 +267,27 @@ Frase modificata dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
 [4]
 Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
 [5]
-Art. modificato dal R 9.12.2008; in vigore dal 1.1.2009 - BU 2008, 695.
+Nota marginale modificata dal R 14.12.2010; in vigore dal 1.1.2011 - BU 2010, 535.
 [6]
-Nota marginale modificata dal R 9.12.2008; in vigore dal 1.1.2009 - BU 2008, 695.
+Art. modificato dal R 14.12.2010; in vigore dal 1.1.2011 - BU 2010, 535.
 [7]
 Art. modificato dal R 9.12.2008; in vigore dal 1.1.2009 - BU 2008, 695.
 [8]
-Frase modificata dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
+Nota marginale modificata dal R 9.12.2008; in vigore dal 1.1.2009 - BU 2008, 695.
 [9]
+Art. modificato dal R 9.12.2008; in vigore dal 1.1.2009 - BU 2008, 695.
+[10]
+Frase modificata dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
+[11]
 Art. modiﬁcato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400; precedente modiﬁca: BU 2003,
 231.
-[10]
-Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
-[11]
-Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
 [12]
-Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
+Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
 [13]
-Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
+Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
 [14]
+Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
+[15]
+Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
+[16]
 Entrata in vigore: 7 luglio 2000 - BU 2000, 231.
