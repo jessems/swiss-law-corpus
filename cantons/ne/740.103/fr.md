@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.103"
 title: "Arrêté relatif au contrôle périodique des installations de chauffage à air pulsé et atmosphérique de puissance effective inférieure à 1 MW"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/58416/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/58417/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11045"
 format: "pdf"
 ---
@@ -21,13 +21,14 @@ de puissance effective inférieure à 1 MW
 
 Etat au
 er
-1 mars 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de l'environnement (LPE), du 7 octobre
 19831);
 vu l'ordonnance fédérale sur la protection de l'air (OPair), du 16 décembre
-19852);
+2)
+1985 ;
 vu l'article 2, alinéa 2, de la loi sur l'organisation du Conseil d'Etat et de
 l'administration cantonale, du 22 mars 19833);
 vu le règlement d'organisation du Département de la gestion du territoire, du 5
@@ -47,8 +48,11 @@ l'huile de chauffage "extra-légère" ou au gaz.
 
 Département
 
-Art. 2 1Le Département de la gestion du territoire (ci-après: le département)
+Art. 2 Le Département de la gestion du territoire (ci-après: le département)
 est chargé de l'exécution du présent arrêté.
+
+1
+
 2
 
 Il peut émettre des directives.
@@ -62,6 +66,10 @@ qui peut, en tout temps, procéder au contrôle d'une installation.
 
 Il exerce la haute surveillance sur l'organisation des contrôles.
 
+3
+
+Il peut être consulté, à titre d'expert, sur toutes les questions posées par
+l'application du présent arrêté.
 o
 
 FO 1999 N 90
@@ -79,10 +87,6 @@ Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 1
 
 740.103
-3
-
-Il peut être consulté, à titre d'expert, sur toutes les questions posées par
-l'application du présent arrêté.
 Communes
 
 Art. 4 1A sa demande, le Conseil d'Etat peut attribuer à la commune (ciaprès: la commune compétente) qui dispose d'un personnel spécialisé,
@@ -96,9 +100,7 @@ CHAPITRE 2
 Contrôles, réglages et assainissements des installations
 Principe
 
-1
-
-Art. 5 Tout propriétaire d'une installation, au sens de l'article premier, est
+Art. 5 1Tout propriétaire d'une installation, au sens de l'article premier, est
 responsable de sa conformité aux normes en matière de protection de l'air.
 2
 
@@ -150,29 +152,29 @@ procéder aux contrôles.
 
 Sur demande du service, les entreprises devront fournir toutes les
 informations utiles concernant les contrôles qu'elles ont effectués.
+1
+
 Contrôles
 périodiques:
 1. Fréquence
 
-2
-
 Art. 8
-2
 
-1
+2. Nature
+
+Art. 9 1Les contrôles portent sur les installations et les paramètres définis par
+l'OPair.
+
+2
 
 Le nombre des contrôles est d'un tous les deux ans.
+
+2
 
 En cas de nécessité, des contrôles plus fréquents peuvent être ordonnés par
 le service ou la commune compétente.
 
 740.103
-2. Nature
-
-1
-
-Art. 9 Les contrôles portent sur les installations et les paramètres définis par
-l'OPair.
 2
 
 D'autres contrôles, liés à la modification de la législation fédérale sur la
@@ -247,21 +249,21 @@ Inexécution
 
 Art. 15 Lorsque le propriétaire d'une installation ne fait pas exécuter les
 contrôles, les réglages ou les assainissements nécessaires, le service ou la
+commune compétente peut ordonner la mise hors service de toute installation
+qui présente des défectuosités graves, tant qu'elles ne sont pas éliminées.
 
 3
 
 740.103
-commune compétente peut ordonner la mise hors service de toute installation
-qui présente des défectuosités graves, tant qu'elles ne sont pas éliminées.
 
 CHAPITRE 3
 Recours et pénalités
 Voies de recours
 
-Art. 16 Les décisions rendues par le service ou la commune compétente
-peuvent faire l'objet d'un recours au département, puis au Tribunal
-administratif, conformément aux dispositions de la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19796).
+Art. 166) Les décisions rendues par le service ou la commune compétente
+peuvent faire l'objet d'un recours au département, puis au Tribunal cantonal,
+conformément aux dispositions de la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19797).
 
 Pénalités
 
@@ -275,8 +277,7 @@ Abrogation
 
 Art. 18 L'arrêté relatif au contrôle périodique des installations de chauffage à
 air pulsé et atmosphérique de puissance nominale inférieure à 900 kW, du 22
-7)
-janvier 1997 , est abrogé.
+janvier 19978), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -285,7 +286,9 @@ Art. 19
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2000.
+er
+
+Le présent arrêté entre en vigueur le 1 janvier 2000.
 
 2
 
@@ -294,8 +297,12 @@ neuchâteloise.
 
 6)
 7)
+8)
 
 4
 
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 152.130
 FO 1997 N° 8
