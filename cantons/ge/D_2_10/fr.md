@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 2 10"
 title: "Loi sur la caisse publique de prêts sur gages"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/178355/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178356/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31697"
 format: "pdf"
 ---
@@ -52,8 +52,9 @@ d) le bétail, en application de l’article 885 du code civil et de l’ordonna
 dépréciation éventuelle.
 5 Les reconnaissances sont nominatives; elles ne peuvent être cédées qu’avec l’autorisation de la caisse et pour des cas nettement motivés.
 Art. 7 Vente aux enchères
-1 La vente des gages non retirés dans les délais indiqués sur les reconnaissances se fait aux enchères publiques, en conformité avec les dispositions spéciales de la loi de procédure
-civile du canton de Genève et d’après un état sommaire rendu exécutoire sans frais par une simple ordonnance du président ou d’un juge du Tribunal de première instance.
+1 La vente des gages non retirés dans les délais indiqués sur les reconnaissances se fait aux enchères publiques, en conformité avec les dispositions spéciales de la loi d'application
+du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, et d'après un état sommaire rendu exécutoire sans frais par une simple ordonnance du président du
+Tribunal civil.(2)
 2 Cette ordonnance et les numéros des reconnaissances sont publiés à deux reprises dans la Feuille d’avis officielle.
 3 La vente ne peut avoir lieu que huit jours après la seconde de ces publications.
 4 Les valeurs cotées (pièces, lingots, papiers-valeurs) peuvent être réalisées en banque; les bijoux détériorés ou de faible valeur peuvent être vendus à la fonte. Ces opérations ne
@@ -92,8 +93,8 @@ Art. 12 Bureau
 1 A chaque début de législature, le conseil d'administration désigne son bureau.
 2 Le règlement interne précise les charges des membres du conseil d’administration.
 Art. 13 Administrateurs : responsabilité et incompatibilité
-1 Les administrateurs sont personnellement responsables envers l’Etat de Genève et la caisse des dommages qu’ils leur causent en violant ou négligeant les devoirs que leur imposent
 
+1 Les administrateurs sont personnellement responsables envers l’Etat de Genève et la caisse des dommages qu’ils leur causent en violant ou négligeant les devoirs que leur imposent
 leurs fonctions respectives.
 2 Ils peuvent, pour de justes motifs, être révoqués par le Conseil d’Etat.
 3 Après leur entrée en fonction, aucun des administrateurs ne peut être débiteur de la caisse.
@@ -148,8 +149,11 @@ Entrée en vigueur
 01.01.2006
 
 17.11.2006
+28.11.2010
 
 27.01.2007
+01.01.2011
 
-Modification :
+Modifications :
 1. n.t. : 20
+2. n.t. : 7/1
