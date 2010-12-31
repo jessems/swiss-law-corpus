@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12"
 title: "Loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179589/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31837"
 format: "pdf"
 ---
@@ -102,8 +102,8 @@ f) 1 représentant professionnel des institutions de pédagogie spécialisée pr
 
 g) 1 représentant pour l'intégration professionnelle des enfants et des jeunes handicapés ou à besoins éducatifs particuliers.
 Art. 10 Voies de recours
-1 Les décisions rendues par le secrétariat à la pédagogie spécialisée peuvent faire l'objet d'un recours auprès du Tribunal administratif, dans un délai de 30 jours à compter de leur
-notification.
+1 Les décisions rendues par le secrétariat à la pédagogie spécialisée peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice (2), dans un délai de
+30 jours à compter de leur notification.
 2 Toutes décisions du département relatives au projet d'intégration des enfants et des jeunes peuvent faire l'objet d'un recours conformément aux dispositions de la loi sur l'instruction
 publique, du 6 novembre 1940.
 Art. 11 Concept cantonal
@@ -138,8 +138,11 @@ Entrée en vigueur
 01.01.2010
 
 18.05.2010
+01.01.2011
 
 18.05.2010
+01.01.2011
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/1a)
+2. n.t. : rectification selon 7C/1, B 2 05 (10/1)
