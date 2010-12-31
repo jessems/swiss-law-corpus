@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/700.1-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/700.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -510,9 +510,8 @@ Die Bau- und Zonenordnung kann für das Bauen an die Grundstückgrenze unter Wah
 
 <sup>1</sup> Unter Vorbehalt von Absatz 4 steht der Gemeinde oder dem Kanton an Grundstücken und Grundstückteilen in der Freihalte- oder Erholungszone zu den Bedingungen des jeweiligen Käufers ein unbefristetes, in jedem Verkaufsfall gültiges gesetzliches Vorkaufsrecht zu, das vertraglichen Vorkaufsrechten vorgeht. Es ist im Grundbuch anzumerken.[^3]
 
-<sup>2</sup> Das Vorkaufsrecht kann nicht ausgeübt werden, wenn
+<sup>2</sup> Das Vorkaufsrecht kann nicht ausgeübt werden, wenn a.[^3] der Grundstückteil in der Freihalte- oder Erholungszone zum Umschwung eines überbauten Grundstücks gehört und zusammen mit diesem erworben wird;
 
-- a. [^3] der Grundstückteil in der Freihalte- oder Erholungszone zum Umschwung eines überbauten Grundstücks gehört und zusammen mit diesem erworben wird;
 - b. der Erwerber das Grundstück selbst landwirtschaftlich bewirtschaften will. Der Gemeinde steht jedoch ein auf zehn Jahre seit Übertragung des Eigentums befristetes Kaufsrecht zu den Bedingungen des seinerzeitigen Kaufvertrags zu, das ausgeübt werden kann, wenn der Erwerber oder seine Erben die landwirtschaftliche Bewirtschaftung nicht weiterführen; es ist im Grundbuch anzumerken.
 
 <sup>3</sup> Das Vorkaufsrecht ist innert drei Monaten seit der dem Grundbuchverwalter obliegenden Mitteilung des Verkaufs auszuüben.
@@ -1480,7 +1479,7 @@ Der Schutz erfolgt durch:
 
 ###### § 209 D. Vorsorgliche Schutzmassnahmen – I. Mit Inventar
 
-1 . . . 23
+<sup>1</sup> . . .[^5]
 
 <sup>2</sup> Die schriftliche Mitteilung an den Grundeigentümer über die Aufnahme seines Grundstücks in ein Inventar bewirkt das Verbot, am bezeichneten Objekt ohne Bewilligung der anordnenden Behörde tatsächliche Veränderungen vorzunehmen.
 
@@ -1904,7 +1903,7 @@ Gebäude dürfen politische Grenzen nicht überstellen.
 
 <sup>2</sup> . . .[^5]
 
-<sup>3</sup> Über den Abstand von Mauern, Einfriedigungen und Pflanzen erlässt der Regierungsrat Vorschriften[^20]. In den Städten Zürich und Winterthur liegt diese Zuständigkeit bei den Gemeinden.
+<sup>3</sup> Über den Abstand von Mauern, Einfriedigungen und Pflanzen erlässt der Regierungsrat Vorschriften. In den Städten Zürich und Winterthur liegt diese Zuständigkeit bei den Gemeinden.
 
 ###### § 266[^3] 2. Vorplätze
 
@@ -2098,7 +2097,7 @@ Wo nichts anderes bestimmt ist, dürfen Dachaufbauten, ausgenommen Kamine, Anlag
 
 <sup>1</sup> Werden Heizungen mit Brennstoffen betrieben, die Luftverschmutzungen bewirken, so sind die Überbauungen mit standortgerechten Heizzentralen auszurüsten, die auch Abwärme und Energie aus erneuerbaren Quellen nutzen können.
 
-<sup>2</sup> Wenn eine öffentliche Fernwärmeversorgung lokale Abwärme oder erneuerbare Energien nutzt und die Wärme zu technisch und wirtschaftlich gleichwertigen Bedingungen wie aus konventionellen Anlagen anbietet, kann der Staat oder die Gemeinde Grundeigentümer verpflichten, ihr Gebäude innert angemessener Frist an das Leitungsnetz anzuschliessen und Durchleitungsrechte zu gewähren.[^21]
+<sup>2</sup> Wenn eine öffentliche Fernwärmeversorgung lokale Abwärme oder erneuerbare Energien nutzt und die Wärme zu technisch und wirtschaftlich gleichwertigen Bedingungen wie aus konventionellen Anlagen anbietet, kann der Staat oder die Gemeinde Grundeigentümer verpflichten, ihr Gebäude innert angemessener Frist an das Leitungsnetz anzuschliessen und Durchleitungsrechte zu gewähren.[^20]
 
 ###### § 296 Beförderungsanlagen
 
@@ -2248,7 +2247,7 @@ Baugesuche und Gesuche um Erteilung weiterer für die Ausführung des Bauvorhabe
 
 <sup>2</sup> Die örtliche Baubehörde gibt dem Bauherrn nach Fristablauf und weiteren Instanzen, die eine baurechtliche Bewilligung zu erteilen haben, von solchen Begehren samt den darin vorgebrachten Einwendungen Kenntnis.
 
-<sup>3</sup> Ein Einspracheverfahren wird nicht durchgeführt.[^22]
+<sup>3</sup> Ein Einspracheverfahren wird nicht durchgeführt.[^21]
 
 ###### § 316 II. Verwirkung
 
@@ -2258,7 +2257,7 @@ Baugesuche und Gesuche um Erteilung weiterer für die Ausführung des Bauvorhabe
 
 ###### § 317 B. Privatrecht
 
-Die Wahrung anderer Ansprüche richtet sich inhaltlich nach dem Privatrecht und für das Verfahren nach dem Zivilprozessrecht[^23].
+Die Wahrung anderer Ansprüche richtet sich inhaltlich nach dem Privatrecht und für das Verfahren nach dem Zivilprozessrecht[^22].
 
 ### C. Der baurechtliche Entscheid
 
@@ -2347,11 +2346,11 @@ Mit der Ausführung eines Vorhabens darf ohne schriftliche Erlaubnis der zustän
 
 # V. Titel: Der Rechtsschutz
 
-###### § 329[^24] A. Rekurs- und Beschwerdeinstanzen – I. Grundsatz
+###### § 329[^23] A. Rekurs- und Beschwerdeinstanzen – I. Grundsatz
 
-<sup>1</sup> Wo das Gesetz nichts anderes bestimmt, werden Streitigkeiten in erster Instanz durch die Baurekurskommission entschieden.
+<sup>1</sup> Wo das Gesetz nichts anderes bestimmt, werden Streitigkeiten in erster Instanz durch das Baurekursgericht (BRG) entschieden.
 
-<sup>2</sup> An Stelle der Baurekurskommission ist der Regierungsrat Rekursinstanz, sofern angefochten sind:
+<sup>2</sup> An Stelle des Baurekursgerichts ist der Regierungsrat Rekursinstanz, sofern angefochten sind:
 
 - a. staatliche Anordnungen für Objekte des Natur- und Heimatschutzes,
 - b. Anordnungen im Zusammenhang mit Sanierungen, die von staatlichen Behörden in Anwendung von Umweltschutz- oder Gewässerschutzrecht eingeleitet werden,
@@ -2361,11 +2360,9 @@ Mit der Ausführung eines Vorhabens darf ohne schriftliche Erlaubnis der zustän
 
 <sup>4</sup> Vor der Behandlung von Beschwerden gegen Entscheide über Bau- und Zonenordnungen, Sonderbauvorschriften, Gestaltungspläne oder Erschliessungspläne veranlasst das Verwaltungsgericht die Baudirektion, für den Genehmigungsentscheid zu sorgen.
 
-<sup>5</sup> Die Baurekurskommissionen sind ausserdem zuständig für landwirtschaftliche Streitigkeiten gemäss den §§ 68 ff. des Landwirtschaftsgesetzes[^11].[^25]
+###### § 330[^23] II. Abweichungen – 1. Baurekursgericht als einzige Instanz
 
-###### § 330 II. Abweichungen – 1. Baurekurskommission als einzige Instanz
-
-Die Baurekurskommission entscheidet als einzige Instanz Streitigkeiten über
+Das Baurekursgericht entscheidet als einzige Instanz Streitigkeiten über
 
 - a. die Bewertungsmethode im Quartierplanverfahren,
 - b. die Stundung von Leistungen eines Privaten, die beim Vollzug eines Quartierplans fällig werden,
@@ -2377,7 +2374,7 @@ Die Baudirektion entscheidet als einzige Instanz Streitigkeiten über
 
 - a. die Vergebung der Arbeiten und Lieferungen für den Bau von Erschliessungsanlagen, Ausstattungen und Ausrüstungen, welche im Quartierplanverfahren festgesetzt wurden,
 - b. die Inanspruchnahme privater Grundstücke, Bauten und Anlagen für im öffentlichen Interesse liegende nicht staatliche Einrichtungen von geringfügiger Einwirkung auf die Grundstücknutzung,
-- c. [^22] die Einleitung von Quartierplanverfahren.
+- c. [^21] die Einleitung von Quartierplanverfahren.
 
 ###### § 332 3. Regierungsrat als einzige Instanz
 
@@ -2387,56 +2384,71 @@ Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
 - b. die Pflicht der Baudirektion zur Festsetzung von Bau- und Niveaulinien für andere als kommunale Anlagen,
 - c. die Inanspruchnahme privater Grundstücke, Bauten und Anlagen für im öffentlichen Interesse liegende staatliche Einrichtungen von geringfügiger Einwirkung auf die Grundstücknutzung.
 
-###### § 333 B. Baurekurskommissionen – I. Zahl und örtliche Zuständigkeit
+###### § 333[^23] B. Baurekursgericht – I. Sitz und Organisation
 
-<sup>1</sup> Der Kanton wird in folgende vier Baurekurskreise aufgeteilt:[^3]
+<sup>1</sup> Der Kantonsrat bestimmt den Sitz des Baurekursgerichts.
 
-- I. Kreis: Bezirke Zürich, Dielsdorf und Dietikon,
-- II. Kreis: Bezirke Affoltern, Horgen und Meilen,
-- III. Kreis: Bezirke Hinwil, Uster und Pfäffikon,
-- IV. Kreis: Bezirke Winterthur, Andelfingen und Bülach.
+<sup>2</sup> Das Baurekursgericht regelt im Rahmen der Konstituierung die Verteilung der Geschäfte auf die einzelnen Abteilungen.
 
-<sup>2</sup> Für jeden Baurekurskreis ist eine Baurekurskommission örtlich zuständig.
+<sup>3</sup> Landwirtschaftliche Streitigkeiten gemäss den §§ 68 ff. des Landwirtschaftsgesetzes vom 2. September 1979[^11] werden stets derselben Abteilung zugewiesen. Die Abteilung wird hierfür mit den nach § 334 Abs. 1 gewählten Fachleuten der Land- und Forstwirtschaft besetzt.
 
-<sup>3</sup> Zudem besteht eine Abteilung für landwirtschaftliche Streitigkeiten.[^25]
+###### § 334[^23] II. Zusammensetzung und Wahl
 
-###### § 334 II. Zusammensetzung und Wahl
+<sup>1</sup> Der Kantonsrat legt nach Anhörung des Verwaltungsgerichts die Zahl der Mitglieder und deren Beschäftigungsgrad sowie die Zahl der Ersatzmitglieder einschliesslich der Fachleute der Land- und Forstwirtschaft fest.
 
-<sup>1</sup> Die Baurekurskommissionen bestehen aus je vier Mitgliedern sowie aus insgesamt zwölf in allen Kommissionen einsetzbaren Ersatzmitgliedern.[^26]
+<sup>2</sup> Er wählt die Abteilungspräsidenten, die weiteren Mitglieder und die Ersatzmitglieder. Für einen Drittel der Ersatzmitglieder steht dem Baurekursgericht ein Vorschlagsrecht zu.
 
-<sup>2</sup> Der Kantonsrat wählt die Präsidenten, die weiteren Mitglieder und die Ersatzmitglieder der Baurekurskommissionen sowie die Mitglieder der Abteilung für landwirtschaftliche Streitigkeiten auf eine Amtsdauer von vier Jahren. Bei der Wahl der Mitglieder der Abteilung für landwirtschaftliche Streitigkeiten achtet er auf eine gleichmässige Vertretung der Regionen des Kantons.[^26]
+<sup>3</sup> Als Mitglied oder Ersatzmitglied ist wählbar, wer im Kanton Zürich stimmberechtigt ist.
 
-<sup>3</sup> Der Regierungsrat kann vollamtliche Stellen schaffen.
+###### § 334a[^24] III. Unvereinbarkeit; Offenlegung von Interessenbindungen
 
-<sup>4</sup> Für das Verfahren und die Wählbarkeit gilt das Gesetz über die politischen Rechte[^27][^28], für den Ausstand das Gerichtsverfassungsgesetz[^29].
+<sup>1</sup> Das Amt eines Mitglieds des Baurekursgerichts ist mit der berufsmässigen Vertretung Dritter vor dem Baurekursgericht und dem Verwaltungsgericht unvereinbar.
 
-###### § 335[^30] III. Besetzung
+<sup>2</sup> Für die Offenlegung von Interessenbindungen gilt § 7 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010[^25] sinngemäss.
 
-<sup>1</sup> Die Baurekurskommissionen treffen ihren Entscheid in Dreierbesetzung.
+<sup>3</sup> Der Ausstand richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^26].
 
-<sup>2</sup> In einfachen Fällen kann der Präsident oder der für das betreffende Geschäft bestimmte Referent den Entscheid treffen und ihn im Dispositiv eröffnen. Solche Entscheide erwachsen in Rechtskraft, wenn keine Partei innert 20 Tagen schriftlich einen begründeten Kommissionsentscheid verlangt.[^10]
+###### § 335[^23] IV. Besetzung
 
-###### § 336 IV. Rechtsprechung
+<sup>1</sup> Das Baurekursgericht trifft seinen Entscheid in Dreierbesetzung.
 
-<sup>1</sup> Die Baurekurskommissionen sind in ihrer rechtsprechenden Tätigkeit unabhängig; bei Rückweisung sind sie an die Rechtsauffassung des Rückweisungsentscheids gebunden.
+<sup>2</sup> Der Einzelrichter entscheidet
 
-<sup>2</sup> Erachtet die Baurekurskommission im Zusammenhang mit hängigen Rekursverfahren aufsichtsrechtliche Massnahmen als angezeigt, gibt sie der zuständigen Direktion[^4] davon Kenntnis.
+- a. über Rekurse, die offensichtlich unzulässig, zurückgezogen oder sonstwie gegenstandslos geworden sind,
+- b. in Fällen, in denen der Streitwert Fr. 20 000 nicht übersteigt.
 
-###### § 337 V. Kanzleiwesen
+<sup>3</sup> In Fällen von grundsätzlicher Bedeutung kann die Sache einer Dreierbesetzung zum Entscheid unterbreitet werden.
 
-<sup>1</sup> Die Kanzleigeschäfte der Baurekurskommissionen werden durch eine zentrale Kanzlei geführt.
+###### § 336[^23] V. Unabhängigkeit und Aufsicht
 
-<sup>2</sup> Der Sitz der Baurekurskommissionen befindet sich am Ort der zentralen Kanzlei.
+<sup>1</sup> Das Baurekursgericht ist in seiner rechtsprechenden Tätigkeit unabhängig.
 
-<sup>3</sup> Das juristische und administrative Personal wird vom Regierungsrat oder von der von diesem bezeichneten nachgeordneten Instanz angestellt.[^31]
+<sup>2</sup> Es ist administrativ dem Verwaltungsgericht unterstellt.
 
-###### § 338 VI. Geschäftsgang und Aufsicht
+###### § 337[^23] VI. Juristisches und administratives Personal
 
-Der Regierungsrat ordnet und überwacht den Geschäftsgang der Baurekurskommissionen.
+<sup>1</sup> Das Verwaltungsgericht bestimmt nach Anhörung des Baurekursgerichts die Zahl der Stellen des juristischen und administrativen Personals.
+
+<sup>2</sup> Das Baurekursgericht stellt das Personal an. Die Wahl des Kanzleichefs bedarf der Genehmigung durch das Verwaltungsgericht.
+
+###### § 337a[^24] VII. Verordnungen und Geschäftsordnung
+
+<sup>1</sup> Das Verwaltungsgericht regelt nach Anhörung des Baurekursgerichts durch Verordnung
+
+- a. die Organisation und den Geschäftsgang,
+- b. die Gebühren, Kosten und Entschädigungen.
+
+<sup>2</sup> Das Baurekursgericht erlässt eine Geschäftsordnung. Diese bedarf der Genehmigung durch das Verwaltungsgericht.
+
+###### § 338[^23] VIII. Gebühren
+
+<sup>1</sup> Das Baurekursgericht legt die Gerichtsgebühr nach seinem Zeitaufwand, nach der Schwierigkeit des Falls und nach dem Streitwert oder dem tatsächlichen Streitinteresse fest.
+
+<sup>2</sup> Die Gerichtsgebühr beträgt in der Regel Fr. 500 bis Fr. 50 000.
 
 ###### § 338a C. Rekurs- und Beschwerdelegitimation
 
-<sup>1</sup> Zum Rekurs und zur Beschwerde ist berechtigt, wer durch die angefochtene Anordnung berührt ist und ein schutzwürdiges Interesse an ihrer Aufhebung oder Änderung hat. Dasselbe gilt für die Anfechtung von Erlassen.[^32]
+<sup>1</sup> Zum Rekurs und zur Beschwerde ist berechtigt, wer durch die angefochtene Anordnung berührt ist und ein schutzwürdiges Interesse an ihrer Aufhebung oder Änderung hat. Dasselbe gilt für die Anfechtung von Erlassen.[^27]
 
 <sup>2</sup> Zum Rekurs und zur Beschwerde gegen Anordnungen und Erlasse, soweit sie sich auf den III. Titel oder § 238 Abs. 2 stützen, sowie gegen Bewilligungen für Bauten und Anlagen ausserhalb der Bauzonen sind auch gesamtkantonal tätige Vereinigungen berechtigt, die sich seit wenigstens zehn Jahren im Kanton statutengemäss dem Natur- und Heimatschutz oder verwandten, rein ideellen Zielen widmen. Die nämliche Befugnis steht diesen Vereinigungen zu gegen die Festsetzung von überkommunalen Gestaltungsplänen ausserhalb der Bauzonen.[^3]
 
@@ -2446,7 +2458,7 @@ Der Regierungsrat ordnet und überwacht den Geschäftsgang der Baurekurskommissi
 
 <sup>2</sup> Über den Umfang der aufschiebenden Wirkung entscheidet auf Gesuch einer Partei oder von Amtes wegen der Präsident der Rekurs- oder Beschwerdeinstanz endgültig.
 
-###### § 339a[^33] E. Behandlungsfristen
+###### § 339a[^28] E. Behandlungsfristen
 
 <sup>1</sup> Die kantonalen Behörden entscheiden über ein Rechtsmittel innert sechs Monaten nach dessen Eingang.
 
@@ -2456,7 +2468,7 @@ Der Regierungsrat ordnet und überwacht den Geschäftsgang der Baurekurskommissi
 
 ###### § 340 Strafen
 
-<sup>1</sup> Wer gegen dieses Gesetz oder ausführende Verfügungen vorsätzlich verstösst, wird unter Vorbehalt des gemeinen Strafrechts[^34] mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe bestraft.[^35]
+<sup>1</sup> Wer gegen dieses Gesetz oder ausführende Verfügungen vorsätzlich verstösst, wird unter Vorbehalt des gemeinen Strafrechts[^29] mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe bestraft.[^30]
 
 <sup>2</sup> Handelt der Täter fahrlässig, ist die Strafe Busse bis zu Fr. 5000.
 
@@ -2518,7 +2530,7 @@ Das Baugesetz für Ortschaften mit städtischen Verhältnissen vom 23. April 189
 
 ###### § 349 2. Änderungen
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^36]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^31]
 
 ###### § 350[^5] B. Ausnahmen
 
@@ -2560,17 +2572,17 @@ Nach den bisherigen Vorschriften nicht bewilligungsbedürftige Vorhaben unterlie
 
 <sup>2</sup> . . .[^5]
 
-<sup>3</sup> <sup>. . .34</sup>
+<sup>3</sup> . . .[^32]
 
 <sup>4</sup> Die baurechtliche Bewilligung kann verlangen, dass Verbesserungen gegenüber dem bestehenden Zustand vorgenommen werden, die im öffentlichen Interesse liegen und nach den Umständen zumutbar sind.
 
-<sup>5</sup> Bauvorschriften, die eine zweckmässige Anpassung bestehender Bauten und Anlagen an Vorschriften im überwiegenden öffentlichen Interesse nicht zulassen, können durch Verordnung entsprechend gemildert werden. Nachbarn dürfen nicht unzumutbar benachteiligt werden. Solange keine Verordnung darüber besteht, sind Anpassungen im Einzelfall zulässig.[^37]
+<sup>5</sup> Bauvorschriften, die eine zweckmässige Anpassung bestehender Bauten und Anlagen an Vorschriften im überwiegenden öffentlichen Interesse nicht zulassen, können durch Verordnung entsprechend gemildert werden. Nachbarn dürfen nicht unzumutbar benachteiligt werden. Solange keine Verordnung darüber besteht, sind Anpassungen im Einzelfall zulässig.[^33]
 
 ###### § 358 II. Von Amtes wegen
 
 Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers angeordnet werden, wenn dadurch erhebliche polizeiliche Missstände beseitigt werden.
 
-###### § 358a[^38] E. Bauten und Anlagen ausserhalb der Bauzonen
+###### § 358a[^34] E. Bauten und Anlagen ausserhalb der Bauzonen
 
 <sup>1</sup> Ausserhalb der Bauzonen dürfen Bauten und Anlagen nach Massgabe des Bundesrechts errichtet, geändert, erweitert oder wieder aufgebaut werden.
 
@@ -2581,7 +2593,7 @@ Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers 
 
 ## 4. Abschnitt: Vollziehungsbestimmungen
 
-###### § 359 Verordnungen
+###### § 359[^23] Verordnungen
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Verordnungen, insbesondere über
 
@@ -2596,11 +2608,10 @@ Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers 
 - i. die Anforderungen an die Verkehrssicherheit und die Sicherheit von Strassenkörpern,
 - k. den Abstand von Mauern, Einfriedigungen und Pflanzungen von Strassen,
 - l. das baurechtliche Verfahren,
-- m. den Geschäftsgang der Baurekurskommissionen,
-- n. die kommunalen Erholungsflächen,
-- o. den Natur- und Heimatschutz.
+- m. die kommunalen Erholungsflächen,
+- n. den Natur- und Heimatschutz.
 
-<sup>2</sup> Die Bestimmungen über die in lit. d, e, k, n und o genannten Sachverhalte bedürfen der Genehmigung durch den Kantonsrat.
+<sup>2</sup> Die Bestimmungen über die in lit. d, e, k, m und n genannten Sachverhalte bedürfen der Genehmigung durch den Kantonsrat.
 
 ###### § 360 Richtlinien und Normalien
 
@@ -2614,7 +2625,7 @@ Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers 
 
 ###### § 361 Inkraftsetzung
 
-Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft. Dabei ist der Regierungsrat befugt, die Bestimmungen des Gesetzes örtlich und sachlich stufenweise in Kraft zu setzen[^39].
+Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^35]. Dabei ist der Regierungsrat befugt, die Bestimmungen des Gesetzes örtlich und sachlich stufenweise in Kraft zu setzen.
 
 ## Übergangsbestimmungen G vom 1. September 1991 (OS 51, 817)
 
@@ -2632,50 +2643,19 @@ Art. III[^10]
 
 ## G vom 8. Juni 1997 (OS 54, 268)
 
-Art. XV Abs. 3[^22]
+Art. XV Abs. 3[^21]
 
 Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittelverfahren bestimmt sich nach bisherigem Recht. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
 
-## Anhang
+## G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010
 
-§§ 255, 265, 273, 286 und 288 in der Fassung vom 7. September 1975 bzw. 20. Mai 1984 lauten wie folgt:
+(OS 65, 960)
 
-###### § 255 B. Anrechenbare Flächen und anrechenbarer Raum – I. Ausnützungsziffer
+###### § 2 Bisherige Mitglieder der Baurekurskommissionen
 
-<sup>1</sup> Die für die Ausnützungsziffer anrechenbare Fläche entspricht der Summe der Bruttomasse aller ober- und unterirdischen Geschossflächen.
+<sup>1</sup> Die bisherigen Mitglieder und Ersatzmitglieder der Baurekurskommissionen bleiben bis zum Ablauf der Amtsdauer nach bisherigem Recht im Amt.
 
-<sup>2</sup> Ausser Ansatz fallen alle dem Wohnen oder dem Gewerbe sowie dem dauernden Aufenthalt nicht dienenden oder hiefür nicht verwendbaren Räume.
-
-<sup>3</sup> Durch Verordnung können der Wohnlichkeit oder der Arbeitsplatzgestaltung dienende Nebenräume als nicht anrechenbar erklärt werden.
-
-###### § 265 II. Von Strassen im Besondern – 1. Bei fehlenden Baulinien
-
-<sup>1</sup> Fehlen Baulinien für öffentliche und private Strassen und Plätze sowie für öffentliche Wege und erscheint eine Festsetzung nicht nötig, so haben oberirdische Gebäude den gleichen Abstand wie von Nachbargrundstücken einzuhalten, mindestens jedoch 6 m gegenüber Strassen und Plätzen und 3,5 m gegenüber Wegen. Die Mindestabstände gelten auch für unterirdische Gebäude.
-
-<sup>2</sup> Absatz 1 findet keine Anwendung, wo die Bau- und Zonenordnung das Bauen auf die Strassen-, Platz- oder Weggrenze vorschreibt oder gestattet.
-
-<sup>3</sup> Über den Abstand von Mauern, Einfriedungen und Pflanzen erlässt der Regierungsrat Vorschriften. In den Städten Zürich und Winterthur liegt diese Zuständigkeit bei den Gemeinden.
-
-###### § 273 C. Erleichterungen – I. Besondere Gebäude
-
-Gebäude, die nicht für den dauernden Aufenthalt von Menschen bestimmt sind und deren grösste Höhe 4 m nicht übersteigt, können in einem Abstand von 3,5 m von andern Gebäuden errichtet werden.
-
-###### § 286 A. Grund-ordnung
-
-<sup>1</sup> Gebäude sind in offener Überbauung zu erstellen, soweit nicht die geschlossene Überbauung vorgeschrieben oder erlaubt ist.
-
-<sup>2</sup> Die geschlossene Überbauung kann samt der dabei zulässigen Bautiefe und Gesamtlänge durch die Bau- und Zonenordnung, durch Sonderbauvorschriften und Gestaltungspläne, durch den Quartierplan oder durch den Baulinienplan vorgeschrieben werden.
-
-<sup>3</sup> Die geschlossene Überbauung ist erlaubt, wo die Bau- und Zonenordnung sie zulässt. Fehlt darüber eine Regelung, so ist sie innerhalb bestehender Häuserzeilen, längs Strassen und Plätzen, in Kern- und Zentrumszonen und beim Anbauen an ein bestehendes Gebäude gestattet. Voraussetzung ist in allen Fällen, dass keine andern planungsrechtlichen Bestimmungen entgegenstehen.
-
-###### § 288 II. Besondere Gebäude
-
-<sup>1</sup> Wo nichts anderes bestimmt ist, dürfen Gebäude und Gebäudeteile, die nicht für den dauernden Aufenthalt von Menschen bestimmt sind und deren grösste Höhe 4 m nicht übersteigt, seitlich wie rückwärtig an die Grenze gestellt werden, wenn sie
-
-- a. gleichzeitig gebaut werden oder an ein bestehendes Gebäude anlehnen oder nicht mehr als einen Drittel der nachbarlichen Grenze beanspruchen und
-- b. überdies den Mindestgebäudeabstand wahren.
-
-<sup>2</sup> Nachbarliche Vereinbarungen dürfen den Grenzbau erleichtern, doch bleiben die öffentlichen Interessen, insbesondere des Brandschutzes, vorbehalten.
+<sup>2</sup> Der Lohn und die übrigen Anstellungsbedingungen richten sich nach bisherigem Recht.
 
 [^1]: OS 45, 554 und GS V, 6.
 [^2]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
@@ -2696,25 +2676,28 @@ Gebäude, die nicht für den dauernden Aufenthalt von Menschen bestimmt sind und
 [^17]: LS 700.5.
 [^18]: Fassung gemäss Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Juli 1986 (OS 49, 589).
 [^19]: Aufgehoben durch das Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Februar 1993 (OS 52, 255).
-[^20]: LS 700.4.
-[^21]: Eingefügt durch Energiegesetz vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
-[^22]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^23]: LS 271.
-[^24]: Fassung gemäss Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR) vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit 1. Januar 2006 (OS 60, 344).
-[^25]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^26]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^27]: LS 161.
-[^28]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^29]: LS 211.1.
-[^30]: Fassung gemäss G vom 28. September 1997 (OS 54, 372). In Kraft seit 1. Januar 1998 (OS 54, 417).
-[^31]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^32]: Eingefügt durch G vom 20. Mai 1984 (OS 49, 113). In Kraft seit 1. Januar 1985 (OS 49, 193).
-[^33]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 161; ABl 2008, 486). In Kraft seit 1. Juli 2009.
-[^34]: SR 311.0.
-[^35]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^36]: Text siehe OS 45, 643 ff. und OS 51, 848.
-[^37]: Eingefügt durch Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Januar 1984 (OS 48, 844).
-[^38]: Eingefügt durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
-[^39]: Vgl. auch OS 46, 41 und 833.
-[^40]: LS 131.1.
-[^41]: Aufgehoben durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
+[^20]: Eingefügt durch Energiegesetz vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
+[^21]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^22]: SR 272.
+[^23]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^24]: Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^25]: LS 211.1.
+[^26]: LS 175.2.
+[^27]: Eingefügt durch G vom 20. Mai 1984 (OS 49, 113). In Kraft seit 1. Januar 1985 (OS 49, 193).
+[^28]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 161; ABl 2008, 486). In Kraft seit 1. Juli 2009.
+[^29]: SR 311.0.
+[^30]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^31]: Text siehe OS 45, 643 ff. und OS 51, 848.
+[^32]: Aufgehoben durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
+[^33]: Eingefügt durch Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Januar 1984 (OS 48, 844).
+[^34]: Eingefügt durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
+[^35]: Inkrafttreten: 1. April 1976 (OS 46, 41) und 1. Juli 1978 (OS 46, 833).
+[^36]: LS 131.1.
+[^37]: LS 161.
+[^38]: Fassung gemäss G vom 28. September 1997 (OS 54, 372). In Kraft seit 1. Januar 1998 (OS 54, 417).
+[^39]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^40]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^41]: Fassung gemäss Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR) vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit 1. Januar 2006 (OS 60, 344).
+[^42]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^43]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^44]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
