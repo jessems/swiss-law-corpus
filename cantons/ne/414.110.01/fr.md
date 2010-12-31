@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.01"
 title: "Règlement général des établissements de la formation professionnelle"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/63204/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63205/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12036"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des établissements de la formation professionnelle
 
 Etat au
 er
-1 mars 2008
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
@@ -65,7 +65,9 @@ Buts
 Art. 4 1Les établissements ont pour but d'offrir des prestations en matière de
 formation professionnelle, de formation générale du niveau secondaire 2, de
 formation professionnelle supérieure et de formation continue.
-FO 2007 No 50
+o
+
+FO 2007 N 50
 1)
 RSN 414.10
 2)
@@ -346,7 +348,6 @@ En principe, seules les personnes en formation régulière à plein temps
 engagées dans une formation professionnelle initiale sont assurées contre le
 risque d'accidents professionnels par l'établissement; ses obligations en la
 matière sont assimilées à celles qui incombent à un formateur en entreprise.
-
 3
 
 Les autres personnes en formation, ainsi que les auditeurs ou externes,
@@ -526,20 +527,24 @@ respectées.
 Recours
 
 Art. 357) Les décisions de la direction de l'établissement peuvent faire l'objet
-d'un recours au DECS, puis auprès du Tribunal administratif, conformément à
-la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19798).
+d'un recours au DECS, puis auprès du Tribunal cantonal, conformément à la
+loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19798).
+
+TITRE VIII
+Dispositions finales
 
 7)
+
 8)
 
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N°51) avec effet au 1 janvier 2011
 RSN 152.130
 
 7
 
 414.110.01
-TITRE VIII
-Dispositions finales
 Entrée en vigueur
 
 Art. 36
