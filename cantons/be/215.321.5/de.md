@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/121037/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -2460,10 +2460,10 @@ Produktion (ASP) + Inforama
 X
 
 1.1.3 Naturschutzinspektorat (NSI)
-1.2 Amt für Wald (KAWA)
 
 X
-X
+
+1.2 Amt für Wald (KAWA)
 
 X
 
@@ -2667,7 +2667,9 @@ Kantons Bern [Artikel 1 des Gesetzes
 X
 
 vom 1. Juni 1971 über die
-Gebäudeversicherung (BSG 873.11)]
+Gebäudeversicherung (Aufgehoben
+durch G vom 9. 6. 2010 über die
+Gebäudeversicherung; BSG 873.11)]
 
 12. Nachführungsgeometerinnen
 und Nachführungsgeometer
@@ -2709,14 +2711,13 @@ Bodenverbesserungskommission
 
 X
 
-15.7 Gerichtskreise
+15.7 Regionalgerichte [Fassung vom
 
 X
 
-15.8 Untersuchungsrichterämter
+27. 10. 2010]
 
-X
-
+15.8 ... [Aufgehoben am 27. 10. 2010]
 16. Vorsorgeeinrichtungen des
 bernischen öffentlichen Rechts
 (Bernische Pensionskasse,
@@ -2772,3 +2773,6 @@ BAG 09–108 (Art. 35), in Kraft am 1. 1. 2010
 BAG 09–118, in Kraft am 1. 1. 2010
 24.3.2010 V
 BAG 10–31, in Kraft am 1. 6. 2010
+
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011
