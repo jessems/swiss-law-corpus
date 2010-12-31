@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/49062/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ oder der Mutter, die in einem richterlichen Entscheid oder in einem Unterhaltsve
 Bevorschusst werden nur Unterhaltsbeiträge, die nicht länger als zwei
 Monate vor der Einreichung des Gesuches fällig geworden sind, frühestens aber ab dem Datum der Wohnsitznahme.
 Art. 3 8)
-Die Unterhaltsbeiträge werden höchstens bis zum Betrage von 742 Fran- Begrenzung
+Die Unterhaltsbeiträge werden höchstens bis zum Betrage von 744 Fran- Begrenzung
 a) Leistungen
 ken je Kind und Monat bevorschusst.
 
@@ -46,10 +46,9 @@ GRP 1995/96, 399, 488
 
 GRP 1995/96, 399, 488
 7) SR 210
-8) Fassung gemäss RB vom 16. Dezember 2008; am 1. Januar 2009 in Kraft
+8) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft getreten
 
-getreten.
-1.01.2010
+1.01.2011
 
 1
 
@@ -66,26 +65,26 @@ Art. 4
 Der Anspruch auf Bevorschussung von Unterhaltsbeiträgen besteht nur
 soweit, als zusammen mit den bevorschussten Unterhaltsbeiträgen folgende Einkommensgrenzen nicht überschritten werden:
 a) beim nicht verpflichteten alleinstehenden Elternteil ein jährliches
-Einkommen von 44 505 Franken zuzüglich 7 427 Franken für jedes
+Einkommen von 44 616 Franken zuzüglich 7 445 Franken für jedes
 weitere unterhaltsberechtigte Kind;
 b) beim nicht verpflichteten verheirateten oder in eheähnlichem Verhältnis lebenden Elternteil ein unter Einschluss des Einkommens des
-Partners jährliches Nettoeinkommen von 59 359 Franken zuzüglich
-7 427 Franken für jedes weitere unterhaltsberechtigte Kind;
-c) beim Halbwaisenkind ein jährliches Nettoeinkommen von 14 854
+Partners jährliches Nettoeinkommen von 59 507 Franken zuzüglich
+7 445 Franken für jedes weitere unterhaltsberechtigte Kind;
+c) beim Halbwaisenkind ein jährliches Nettoeinkommen von 14 891
 Franken.
 2
 Hat der nichtverpflichtete Elternteil oder sein Partner den Unterhalt für
 Kinder zu erbringen, die sich nicht unter seiner Obhut befinden, so erhöht
 sich die Einkommensgrenze um den Betrag der effektiven Unterhaltszahlungen.
 3 2)
-Der den Freibetrag von 74 215 Franken übersteigende Teil des gesamten Nettovermögens wird zu einem Zehntel dem Einkommen zugerechnet.
+Der den Freibetrag von 74 400 Franken übersteigende Teil des gesamten Nettovermögens wird zu einem Zehntel dem Einkommen zugerechnet.
 Art. 5 3)
 1
 Als massgebendes Nettoeinkommen gelten sämtliche einmaligen und
 wiederkehrenden Einkünfte mit Ausnahme des Mietwertes, der am Wohnsitz selbst bewohnten Liegenschaft, vermindert um die Aufwendungen,
 die mit der Einkommenserzielung in direktem Zusammenhang stehen
 (Gewinnungskosten, Kinderbetreuungskosten, Berufsauslagen im Rahmen
-des Steuerrechts etc.) sowie um alle gemäss kantonalem Steuerrecht 4) abzugsfähigen Leistungen an Sozialversicherungen.
+des Steuerrechts etc.) sowie um alle gemäss kantonalem Steuerrecht 4) ababzugsfähigen Leistungen an Sozialversicherungen.
 2
 Als massgebendes Nettovermögen gilt das gesamte bewegliche und unbewegliche Vermögen nach Abzug der Schulden.
 3
@@ -94,8 +93,8 @@ Einkommen und Vermögen des Kindes werden demjenigen des nichtverpflichteten Elt
 Für die Auslegung strittiger Fragen gemäss Absatz 1 findet im übrigen
 das kantonale Steuerrecht sinngemäss Anwendung.
 
-1) Fassung gemäss RB vom 16. Dezember 2008; am 1. Januar 2009 in Kraft getreten.
-2) Fassung gemäss RB vom 16. Dezember 2008; am 1. Januar 2009 in Kraft getreten.
+1) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft getreten
+2) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft getreten
 3) Fassung gemäss GRB vom 29. November 1995; B vom 22 August 1993, 269;
 
 GRP 1995/96, 399, 488
@@ -103,7 +102,7 @@ GRP 1995/96, 399, 488
 
 2
 
-1.01.2010
+1.01.2011
 
 Bevorschussung Unterhaltsbeiträge für unterhaltsberechtigte Kinder
 
@@ -150,8 +149,8 @@ GRP 1995/96, 399, 488
 2) Fassung gemäss Verordnung über die Anpassung grossrätlicher Verordnungen
 
 an das Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
-Paare Art. 1, Ziff. 1, AGS 2007, KA 1028; am 1. April 2007 in Kraft getreten.
-1.01.2010
+Paare Art. 1, Ziff. 1, AGS 2007, KA 1028; am 1. April 2007 in Kraft getreten
+1.01.2011
 
 3
 
@@ -200,4 +199,4 @@ AGS 2006, KA 4266; am 1. Januar 2007 in Kraft getreten
 
 4
 
-1.01.2010
+1.01.2011
