@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)"
 short: "LPA"
 lang: "fr"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20080901-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des animaux
 455
 
 (LPA)
-du 16 décembre 2005 (Etat le 1er septembre 2008)
+du 16 décembre 2005 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 80, al. 1 et 2, et 120, al. 2, de la Constitution1,
@@ -576,7 +576,7 @@ contrevient aux dispositions concernant l’élevage ou la production d’animau
 
 A partir du 1er janv. 2007, les peines doivent être interprétées selon la clé de conversion
 de l’art. 333, al. 2 à 5 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002
-(RO 2006 3459).
+(RO 2006 3459; FF 1999 1787).
 RS 0.453
 
 9
@@ -630,12 +630,7 @@ Art. 31
 
 Action pénale
 
-1 La
-
-poursuite et le jugement des actes punissables incombent aux cantons.
-L’autorité fédérale compétente peut déposer une plainte d’office au sens de l’art. 258
-de la loi fédérale du 15 juin 1934 sur la procédure pénale12.
-
+1 La poursuite et le jugement des actes punissables incombent aux cantons. ...12
 2 L’autorité fédérale compétente poursuit et juge les infractions visées à l’art. 27.
 
 S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes13,
@@ -649,7 +644,8 @@ mandat de répression.
 10
 
 RS 313.0
-RS 312.0
+Abrogé par le ch. II 12 de l'annexe à la loi du 19 mars 2010 sur l’organisation des
+autorités pénales, avec effet au 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
 RS 631.0
 
 Protection des animaux. LF
@@ -876,4 +872,4 @@ Date de l’entrée en vigueur: 1er septembre 200821
 14
 
 L’initiative populaire a été retirée (voir FF 2006 377).
-ACF du 23 avril 2008 (RO 2008 2978)
+ACF du 23 avril 2008
