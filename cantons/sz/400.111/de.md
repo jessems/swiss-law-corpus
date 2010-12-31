@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.111"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/85681/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17415"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ befassen.
 Das Volkswirtschaftsdepartement erlässt für alle Planungs- und Baubewilligungsverfahren generelle Weisungen, die für alle Verfahrensbeteiligten verbindlich sind. Im Einzelfall kann das Amt für Raumentwicklung die erforderlichen
 Anordnungen treffen (Art. 25a RPG).
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 1
 
@@ -183,7 +183,7 @@ Die zuständige Behörde erarbeitet den Richtplanentwurf und zieht die Versorgun
 Der Richtplanentwurf ist während mindestens 30 Tagen öffentlich bekannt zu
 machen. Jedermann kann sich dazu schriftlich äussern.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 3
 
@@ -309,7 +309,7 @@ Enteignungswirkung
 Für Land, das im Erschliessungsplan für Anlagen der Groberschliessung bestimmt ist, gelten die Abtretungspflicht und Eigentumsbeschränkungen gemäss
 § 32 ff. PBG.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 5
 
@@ -429,7 +429,7 @@ b) Konzessionsverträge, die sich nicht auf ein Reglement stützen.
 Reglemente und Konzessionsverträge gemäss Abs. 1 Bst. b bedürfen zu ihrer
 Verbindlichkeit der Genehmigung des Regierungsrates.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 7
 
@@ -548,7 +548,7 @@ Inventar der geschützten Bauten und Objekte (KIGBO) aufgeführt sind
 (Art. 24d Abs. 2 RPG).
 2
 Bewilligungen nach Absatz 1 dürfen nur erteilt werden, wenn die Voraussetzungen gemäss Art. 24d Abs. 3 RPG kumulativ erfüllt sind.
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 9
 
@@ -674,7 +674,7 @@ und das Amt für Wasserbau für Bauvorhaben in und an fliessenden Gewässern.
 Das Amt für Raumentwicklung ist zuständig für alle übrigen Bauvorhaben.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 11
 
@@ -699,7 +699,6 @@ zu den übrigen Ausnahmen das Amt für Raumentwicklung Stellung.
 
 Ausnahmen nach dem Natur- und Heimatschutzgesetz
 
-1
 Der Bezirksrat ist zuständige Bewilligungsbehörde für die Beseitigung von
 Ufervegetation an fliessenden Gewässern.
 2
@@ -708,46 +707,55 @@ Die Baugesuchszentrale stellt das Gesuch dem Bezirksrat zu, der seinen Entscheid
 Im Übrigen beurteilt das Amt für Natur, Jagd und Fischerei Gesuche nach
 Art. 22 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli
 1966.41
+1
+
+D. Bauabnahme 42
+§ 48a 43
+Die Bauabnahme (§ 88 Abs. 1 PBG) hat innert sechs Monaten nach Bauvollendung stattzufinden.
+2
+Die Frist wird mit dem Bezug der Baute ausgelöst.
+3
+Die Gemeinden sind für eine koordinierte Bauabnahme besorgt.
+1
 
 VII. Schlussbestimmungen
-§ 49 42
+§ 49 44
 
 Übergangsbestimmungen
 
-1
 Bestehende Reglemente zur Erteilung von Konzessionsverträgen und Konzessionsverträge, die vor dem 26. April 1994 erlassen und vom Regierungsrat noch
 nicht genehmigt wurden, bleiben bis zu ihrer nachträglichen Genehmigung in
 Rechtskraft.
 2
 Sie sind spätestens innert zwei Jahren nach Inkrafttreten dieser Verordnung
 dem Regierungsrat zur Genehmigung einzureichen.
+1
 
-§ 50 43
+§ 50 45
 
 Aufhebung von Erlassen
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a) Regierungsratsbeschluss über die Errichtung einer kantonalen Baukontrolle
-vom 18. September 1972;44
+vom 18. September 1972;46
+12
+
+400.111
 b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August
-1978.45
-§ 51 46
+1978.47
+§ 51 48
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.47
+Diese Verordnung tritt am 1. Januar 1998 in Kraft.49
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
 
-12
-
-400.111
-
 Übergangsbestimmung zur Änderung vom 18. Juni 2008
 Die beim Inkrafttreten dieser Änderung hängigen kantonalen Nutzungsplanverfahren werden von den neu zuständigen Departementen gemäss § 6 fortgeführt.
 
-Anhang 48
+Anhang 50
 
 Aufteilung der Zuständigkeiten für die Stellungnahme zu Baugesuchen ausserhalb der Bauzonen gemäss § 46, insbesondere zwischen Amt für Landwirtschaft
 (AFL), Amt für Raumentwicklung (ARE) und Amt für Wasserbau
@@ -756,7 +764,7 @@ AFL
 ARE
 
 Wohnhaus
-- Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obstoder Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB49
+- Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obstoder Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB51
 - Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obstoder Rebbau) mit tieferem Arbeitsaufkommen
 - Land verpachtet
 
@@ -776,10 +784,18 @@ Nutzung (Wohnraum, Tierhaltung usw.)
 - Landwirtschaftliche Gebäude zu teilweise nichtlandwirtschaftlicher Nutzung (innere Aufstockung)
 - Landwirtschaftliche Gebäude zu vollständig
 nichtlandwirtschaftlicher Nutzung
+SRSZ 1.2.2011
 
 x
 x
 x
+
+13
+
+400.111
+AFL
+
+ARE
 
 Weitere Bauten
 - Alpgebäude (landwirtschaftliche Nutzung/innere Aufstockung)
@@ -791,7 +807,6 @@ Weitere Bauten
 - Nichtlandwirtschaftliche Bauten (Wohn- und Ferienhäuser,
 Gewerbebauten usw.)
 - Bauten und Anlagen im Waldareal
-SRSZ 1.2.2009
 
 x
 x
@@ -801,12 +816,6 @@ x
 x
 x
 x
-13
-
-400.111
-AFL
-
-ARE
 
 Anlagen
 - Güterwege, Alpwege, Bewirtschaftungswege
@@ -832,6 +841,7 @@ Vorabklärungen
 um ein landwirtschaftliches oder nichtlandwirtschaftliches Bauvorhaben handelt. Der Gesuchsteller kann somit eindeutig der
 zuständigen Amtsstelle zugewiesen werden, damit eine effiziente
 Beratung erfolgen kann.
+
 Eingriffe in Gewässer
 Amt für
 Wasserbau
@@ -841,12 +851,16 @@ Wasserbau
 Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur
 Grundwasserentnahme.
 
+14
+
 x
 
+400.111
 1
 GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002
 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS
-20-424, vom 21. Dezember 2004 (GS 20-625) und vom 18. Juni 2008 (GS 22-19).
+20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19) und vom 31.
+August 2010 (GS 22-113).
 2
 Ingress in der Fassung vom 18. Juni 2008.
 3
@@ -871,13 +885,9 @@ Abs. 3 in der Fassung vom 18. Juni 2008.
 Abs. 2 in der Fassung vom 18. Juni 2008.
 13
 Abs. 1 und 2 in der Fassung vom 18. Juni 2008.
-
 14
-
-400.111
-14
-
 SR 700.1.
+15
 Abs. 1 und 3 in der Fassung vom 18. Juni 2008.
 16
 Abs. 1 in der Fassung vom 18. Juni 2008.
@@ -932,26 +942,35 @@ Fassung vom 18. Juni 2008.
 41
 Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
 42
-Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
+Neu eingefügt am 31. August 2010.
 43
-Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
+Neu eingefügt am 31. August 2010.
 44
-GS 16-161.
+Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
 45
-GS 17-72, 788, 18-124, 256.
+Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
 46
-Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
+GS 16-161.
+
+SRSZ 1.2.2011
+
+15
+
+400.111
 47
+
+GS 17-72, 788, 18-124, 256.
+Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
+49
 Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002
 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003
-1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194) und vom 18. Juni 2008
-am 1. Juli 2008 (Abl 2008 1323) in Kraft getreten.
-48
+1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am
+1. Juli 2008 (Abl 2008 1323) und vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034)
+in Kraft getreten.
+50
 Fassung vom 18. Juni 2008.
-49
+51
 Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
-15
+48
 
-SRSZ 1.2.2009
-
-15
+16
