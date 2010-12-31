@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.031"
 title: "Arrêté relatif aux contributions pour des prestations de caractère écologique dans l'agriculture"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59447/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59449/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11252"
 format: "pdf"
 ---
@@ -19,15 +19,17 @@ relatif aux contributions pour des prestations
 de caractère écologique dans l'agriculture
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de la nature et du paysage, du 1er juillet
-19661);
+1)
+1966 ;
 vu la loi instituant un fonds cantonal pour la promotion de l'environnement
 naturel, du 11 février 19922);
-vu l'arrêté d'exécution de la loi instituant le fonds cantonal pour la promotion de
-l'environnement naturel, du 10 juin 1992;
+vu l'arrêté d'exécution de la loi instituant le fonds cantonal pour la promotion
+de l'environnement naturel, du 10 juin 1992;
 sur la proposition du conseiller d'Etat, chef du département de l'Agriculture,
 arrête:
 
@@ -87,7 +89,9 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 461.031
 Montant maximal
 
-Art. 6 1Le montant maximal de la contribution annuelle s'élève, par hectare, à
+1
+
+Art. 6 Le montant maximal de la contribution annuelle s'élève, par hectare, à
 1200 francs pour les biens-fonds isolés et à 1500 francs pour les biens-fonds
 en contact avec:
 a) l'un des biotopes mentionnés dans le décret concernant la protection de
@@ -113,8 +117,8 @@ unique pour le
 débroussaillement
 
 Art. 8 Le département peut participer, par une participation unique, à la
-remise en état de surface anciennement exploitées et laissées à l'abandon et à
-l'embroussaillement.
+remise en état de surface anciennement exploitées et laissées à l'abandon et
+à l'embroussaillement.
 
 Délégation
 
@@ -138,7 +142,7 @@ Il peut confier certaines tâches à des institutions ou organisations privées.
 
 Dénonciation
 
-Art. 12
+Art. 126)
 
 1
 
@@ -153,8 +157,20 @@ Il exige le remboursement des contributions indûment perçues.
 
 3
 
-Ses décisions sont susceptibles d'un recours au Tribunal administratif.
+Ses décisions sont susceptibles d'un recours au Tribunal cantonal.
 
+4)
+5)
+6)
+
+2
+
+RSN 461.21
+RS 910.17
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+
+461.031
 Entrée en vigueur
 
 Art. 13
@@ -167,10 +183,5 @@ Le présent arrêté entre immédiatement en vigueur.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-4)
-5)
 
-2
-
-RSN 461.21
-RS 910.17
+3
