@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.150"
 title: "Kantonale Fischereiverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/42444/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8001"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ gesehenen Formular persönlich und schriftlich zu bestätigen.
 7) Aufgehoben gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
 8) Fassung gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
 
-1.01.2010
+1.01.2011
 
 1
 
@@ -117,7 +117,7 @@ mäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
 
 2
 
-1.01.2010
+1.01.2011
 
 Fischereiverordnung
 
@@ -158,7 +158,7 @@ nicht einem Verfahren gemäss Artikel 11 dieser Verordnung unterliegt.
 
 1) SR 814.20
 
-1.01.2010
+1.01.2011
 
 3
 
@@ -218,7 +218,7 @@ kehr, Energie und Kommunikation genehmigt.
 
 4
 
-1.01.2010
+1.01.2011
 
 Fischereiverordnung
 
@@ -229,10 +229,10 @@ V.
 Fischereiaufsicht
 
 Art. 18
-1
-Die Aufgaben und Befugnisse des Vorstehers des Amtes für Jagd und Fi- Stellung der amtFischereischerei, der kantonalen Fischereiaufseherinnen und Fischereiaufseher, der lichen
+1 1)
+Die Aufgaben und Befugnisse des Vorstehers des Amtes für Jagd und Stellung der amtFischereiFischerei, der kantonalen Fischereiaufseherinnen und Fischereiaufseher, lichen
 aufsichtsorgane
-kantonalen Wildhut, der Kantonspolizei und der Nationalparkwächterinnen und Nationalparkwächter richten sich nach der kantonalen Strafprozessordnung.
+der kantonalen Wildhut, der Kantonspolizei und der Nationalparkwächterinnen und Nationalparkwächter richten sich nach der Strafprozessordnung 2) und der kantonalen Einführungsgesetzgebung 3).
 2
 Sie haben namentlich alle ihnen zur Kenntnis gelangenden Widerhandlungen gegen die Fischereigesetzgebung anzuzeigen, bei Verdacht einer
 strafbaren Handlung die ersten Erhebungen vorzunehmen, die Spuren der
@@ -241,7 +241,7 @@ treffen, um die Täterin oder den Täter zu ermitteln. Dazu sind sie insbesonder
 Behälter, Taschen und Transportmittel zu untersuchen sowie widerrechtlich gefangene Fische und widerrechtlich verwendete Fang- und Hilfsgeräte sicherzustellen.
 Art.
 
-19 1)
+19 4)
 
 VI.
 
@@ -250,24 +250,29 @@ Schlussbestimmungen
 Art. 20
 Die Ausführungsbestimmungen zum kantonalen Fischereigesetz vom 28. Aufhebung
 bisherigen Rechts
-Februar 1994 2) werden aufgehoben.
+Februar 1994 5) werden aufgehoben.
 Art.
 
-21 3)
+21 6)
 
-Art. 22 4)
+Art. 22 7)
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
 In-Kraft-Treten
 
-1) Aufgehoben gemäss RB vom 17. November 2009; am 1. Januar 2010 in Kraft
+1) Fassung gemäss Anhang Ziffer 9 RVzEGzStPO, KA 2010, S. 4816; am 1. Janu-
+
+ar 2011 in Kraft getreten
+2) SR 312.0
+3) BR 550.100
+4) Aufgehoben gemäss RB vom 17. November 2009; am 1. Januar 2010 in Kraft
 
 getreten.
-2) AGS 1994, 2919; AGS 1996, 3773; AGS 1998,4293 und AGS 1999, 4482
-3) Aufgehoben gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
-4) Am 28. Dezember 2001 vom eidgenössischen Departement für Umwelt, Ver-
+5) AGS 1994, 2919; AGS 1996, 3773; AGS 1998,4293 und AGS 1999, 4482
+6) Aufgehoben gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+7) Am 28. Dezember 2001 vom eidgenössischen Departement für Umwelt, Ver-
 
 kehr, Energie und Kommunikation genehmigt.
-1.01.2010
+1.01.2011
 
 5
