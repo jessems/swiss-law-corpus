@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 12"
 title: "Loi instituant une Cour des comptes"
 lang: "fr"
-version: "2010-10-19"
-source: "https://www.lexfind.ch/tolv/178642/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31726"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ décrète ce qui suit :
 Chapitre I Objectifs
 Art. 1 Buts
 1 La Cour des comptes a pour but d’assurer un contrôle indépendant et autonome de l’administration cantonale, des institutions cantonales de droit public, des organismes
-subventionnés, ainsi que du secrétariat général de l’Assemblée constituante.(3) La Cour des comptes effectue les contrôles de sa propre initiative, indépendamment des contrôles
+subventionnés, ainsi que du secrétariat général de l’Assemblée constituante.(4) La Cour des comptes effectue les contrôles de sa propre initiative, indépendamment des contrôles
 effectués, en vertu de la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995, par l’inspection cantonale des
 finances, par le Conseil d’Etat, par le Grand Conseil et par la commission externe d’évaluation des politiques publiques.
 2 La Cour des comptes vérifie d’office et selon son libre choix la légalité des activités et la régularité des recettes et des dépenses décrites dans les comptes et s’assure du bon emploi
@@ -47,7 +47,7 @@ e) les autorités communales, les services et les institutions qui en dépendent
 f) les institutions privées dans lesquelles l’Etat possède une participation financière majoritaire ou une représentation majoritaire au sein des organes supérieurs de l’institution;
 g) les organismes privés bénéficiant d’une subvention de l’Etat, au sens de l’article 35 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre
 1993;(1)
-h) le secrétariat général de l’Assemblée constituante. (3)
+h) le secrétariat général de l’Assemblée constituante. (4)
 
 Chapitre II Organisation
 Art. 4 Composition
@@ -71,6 +71,9 @@ a) tout autre mandat public électif;
 b) toute autre fonction publique salariée;
 c) tout emploi rémunéré ou avec l’exercice régulier d’une activité lucrative.
 4 Les magistrats doivent se récuser dans toute affaire où ils ont un lien d’intérêt.
+Art. 4A (3) Immunité et poursuite sur autorisation
+1 En matière d’immunité et de poursuite sur autorisation, les magistrats de la Cour des comptes sont assimilés aux magistrats du pouvoir judiciaire.
+2 Les articles 9 et 10 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, s’appliquent par analogie.
 Art. 5 Fonctionnement
 1 La Cour des comptes est présidée, à tour de rôle, par les magistrats qui la composent, en commençant, lors de son installation, par le doyen d’âge.
 2 La Cour des comptes fixe son organisation interne, y compris sa surveillance interne, dans le cadre d’un règlement et peut déléguer des tâches d’instruction à l’un de ses membres.
@@ -82,24 +85,24 @@ Art. 6 Personnel
 2 La Cour des comptes choisit librement son personnel dans le cadre de son budget de fonctionnement approuvé par le Grand Conseil.
 3 Le personnel de la Cour est géré administrativement par l’office du personnel de l’Etat, sur délégation de la Cour des comptes.
 4 Lors de l’engagement de son personnel, la Cour des comptes détermine son statut, lequel peut être :
-a) un statut de droit public, régi par la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (4), du 4
+a) un statut de droit public, régi par la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (5), du 4
 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements
-hospitaliers(4), du 21 décembre 1973. L’acte formel de nomination du personnel de la Cour est effectué par le Conseil d’Etat, sur préavis de la Cour des comptes;
+hospitaliers(5), du 21 décembre 1973. L’acte formel de nomination du personnel de la Cour est effectué par le Conseil d’Etat, sur préavis de la Cour des comptes;
 b) un statut de droit privé régi par le code des obligations, du 30 mars 1911, sous réserve des dérogations prévues par la présente loi.
 5 Le personnel de la Cour des comptes est soumis au secret de fonction, au sens de l’article 9A de la loi générale relative au personnel de l’administration cantonale, du pouvoir
-judiciaire et des établissements publics médicaux(4), du 4 décembre 1997, et assermenté par la Cour des comptes, conformément à l’article 4, alinéa 1, de la loi sur la prestation des
+judiciaire et des établissements publics médicaux(5), du 4 décembre 1997, et assermenté par la Cour des comptes, conformément à l’article 4, alinéa 1, de la loi sur la prestation des
 serments, du 24 septembre 1965.
 
 Chapitre III Moyens
 Art. 7 Moyens d’investigation
 1 La Cour des comptes organise librement son travail et dispose de tous les moyens d’investigation nécessaires pour établir les faits. Elle dispose au surplus des mêmes moyens
 d’investigation que ceux dont dispose l’inspection cantonale des finances en vertu de la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques
+
 publiques, du 19 janvier 1995. Elle peut notamment :
 a) requérir la production de tous documents utiles;
 b) procéder à des auditions;
 c) faire procéder à des expertises;
 d) procéder à des auditions de témoins;
-
 e) se rendre dans les locaux de l’entité contrôlée pour procéder à des investigations, en avisant celle-ci au préalable, sauf circonstance particulière.
 2 La Cour des comptes informe le conseiller d’Etat, en tant qu’autorité hiérarchique ou de surveillance de l’une des entités mentionnées à l’article 3, de l’ouverture d’une procédure de
 contrôle au sein de celle-ci.
@@ -124,7 +127,7 @@ d) la liste de rapports restés sans effets.
 4 Elle détermine l’étendue des informations contenues dans sesrapports en tenant compte des intérêts publics et privés susceptibles de s’opposer à la divulgation de certaines
 informations.
 Art. 10 Dénonciation aux autorités compétentes
-1 La Cour des comptes dénonce au procureur général les infractions relevant du droit pénal.
+1 La Cour des comptes dénonce au Ministère public les infractions relevant du droit pénal. (6)
 2 Les autres abus et irrégularités constatés sont signalés aux autorités compétentes.
 3 Les déficiences relevées dans le cadre de contrôles de gestion font l’objet de recommandations émises par la Cour des comptes aux autorités compétentes.
 4 Dans la mesure compatible avec les garanties constitutionnelles des justiciables et les exigences de la procédure appliquée, le pouvoir judiciaire peut informer la Cour des comptes
@@ -152,18 +155,24 @@ Entrée en vigueur
 15.12.2005
 —
 26.06.2008
+27.08.2009
 29.01.2010
 31.08.2010
+26.09.2010
 
 01.01.2006
 —
 02.09.2008
+01.01.2011
 19.10.2010
 31.08.2010
+01.01.2011
 
 Modifications et commentaire :
 1. n.t. : 3/g
 a. ad 4/2a : refus de la garantie par l’Assemblée fédérale, selon arrêté du 15.03.2007
 2. n.t. : 3/c
-3. n. : 3/h; n.t. : 1/1 phr. 1
-4. n.t. : rectification selon 7C/1, B 2 05 (6/4a, 6/5)
+3. n. : 4A
+4. n. : 3/h; n.t. : 1/1 phr. 1
+5. n.t. : rectification selon 7C/1, B 2 05 (6/4a, 6/5)
+6. n.t. : 10/1
