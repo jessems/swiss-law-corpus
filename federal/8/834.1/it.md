@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG)"
 short: "LIPG"
 lang: "it"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090601-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ per chi presta servizio e in caso di maternità
 
 (Legge sulle indennità di perdita di guadagno)
 (LIPG)1
-del 25 settembre 1952 (Stato 1° giugno 2009)
+del 25 settembre 1952 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 59 capoverso 42, 61 capoverso 43, 116 capoversi 3 e 4, 1224 e 1235
@@ -36,24 +36,25 @@ deroga alla LPGA.
 RU 1952 1050
 1
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 2
 Questa disp. corrisponde all’art. 34ter cpv. 1 lett. d della Cost. federale del 29 mag. 1874
-[CS 1 3].
+(CS 1 3).
 3
-Questa disp. corrisponde all’art. 22bis cpv. 6 della Cost. federale del 29 mag. 1874 [CS 1 3].
+Questa disp. corrisponde all’art. 22bis cpv. 6 della Cost. federale del 29 mag. 1874 (CS 1 3).
 4
-Questa disp. corrisponde all’art. 64 della Cost. federale del 29 mag. 1874 [CS 1 3].
+Questa disp. corrisponde all’art. 64 della Cost. federale del 29 mag. 1874 (CS 1 3).
 5
-Questa disp. corrisponde all’art. 64bis della Cost. federale del 29 mag. 1874 [CS 1 3].
+Questa disp. corrisponde all’art. 64bis della Cost. federale del 29 mag. 1874 (CS 1 3).
 6
 RS 101
 7
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 8
 Nuovo testo giusta il n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 9
 RS 830.1
 
@@ -93,8 +94,10 @@ prestanti servizio».
 Art. 2 e 319
 
 10
+
 11
 12
+
 13
 14
 15
@@ -107,22 +110,24 @@ Art. 2 e 319
 2
 
 Introdotto dal n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994
+V 897, 1999 3896).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 Introdotto dal n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Abrogata dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2005 (RU 2005 1429 1437;
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994
+V 897, 1999 3896).
+Abrogata dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
 RS 824.0
-Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429 1437;
+Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
 [RU 1994 2626, 1995 1227 all. n. 9, 1996 1445 all. n. 14. RU 2003 4187 art. 76 n. 1].
 Vedi ora l’art. 22 cpv. 1 della LF del 4 ott. 2002 sulla protezione della popolazione e sulla
 protezione civile (RS 520.1).
 RS 415.0
 RS 510.10
-Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2005 (RU 2005 1429 1437;
+Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
 
 834.1
@@ -186,13 +191,13 @@ quanto non conseguano un reddito superiore da un’attività dipendente.
 25
 
 Nuovo testo giusta il n. I della LF del 18 dic. 1998, in vigore dal 1° lug. 1999
-(RU 1999 1571 1576; FF 1998 2695).
+(RU 1999 1571; FF 1998 2695).
 Abrogato dal n. I della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695).
 Nuovo testo giusta il n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
 Nuovo testo giusta il n. III dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20; RU 1982 1724 art. 1 cpv. 1).
+infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
 Nuovo testo giusta il n. I della LF del 18 dic. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1571 1576; FF 1998 2695).
+(RU 1999 1571; FF 1998 2695).
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
 (RU 1959 565; FF 1958 975).
 
@@ -250,12 +255,12 @@ capoversi 1–3.
 
 4
 
-Introdotto dal n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976 (RU 1976 57 62;
+Introdotto dal n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976 (RU 1976 57;
 FF 1975 I 1185).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 
 834.1
 
@@ -323,16 +328,16 @@ c.
 
 70 per cento per le persone con almeno due figli.
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 RS 831.10
 Abrogato dal n. I della LF del 6 mar. 1959 (RU 1959 565; FF 1958 975).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 Abrogato dal n. I della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695).
 Nuovo testo giusta il n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976
-(RU 1976 57 62; FF 1975 I 1185).
+(RU 1976 57; FF 1975 I 1185).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 
 5
 
@@ -400,11 +405,11 @@ determinante per l’ultimo adeguamento si è nel frattempo modificato di almeno
 
 6
 
-Introdotto dal n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976 (RU 1976 57 62;
+Introdotto dal n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976 (RU 1976 57;
 FF 1975 I 1195).
-Ora: 245 fr. (art. 7 cpv. 1 dell’O 09 del 26 set. 2008 – RS 831.108).
+Ora: 245 fr. (art. 7 cpv. 1 dell’O 11 del 24 set. 2010 – RS 831.108).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 
 834.1
 
@@ -476,11 +481,11 @@ prima dell’inizio del diritto all’indennità. All’accertamento di tale red
 41
 42
 
-Introdotta dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429 1437;
+Introdotta dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
 RS 831.10
 RS 830.1
-Vedi anche le disp. trans. della modifica del 3 ott. 2003, alla fine del presente testo.
+Vedi anche le disp. trans. della mod. del 3 ott. 2003 alla fine del presente testo.
 
 7
 
@@ -573,7 +578,7 @@ Se non esercita tale diritto, hanno veste per agire in sua vece:
 
 8
 
-Ora: 196 fr. (art. 7 cpv. 2 dell’O 09 del 26 set. 2008 – RS 831.108).
+Ora: 196 fr. (art. 7 cpv. 2 dell’O 11 del 24 set. 2010 – RS 831.108).
 RS 831.20
 RS 832.10
 RS 832.20
@@ -638,25 +643,28 @@ rendano necessario il pagamento ad opera della cassa di compensazione.
 3 L’indennità è pagata soltanto se è fatta valere conformemente alle prescrizioni legali
 
 ed è addotta la prova che sono soddisfatte le relative condizioni.
-
 49
 50
 51
+
 52
 53
+
 54
 55
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 RS 830.1
 Per. introdotto dal n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994
+V 897, 1999 3896).
 RS 830.1
 Nuovo testo giusta il n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 RS 830.1
 
 9
@@ -721,23 +729,21 @@ protezione civile l’applicazione avviene con la collaborazione dei contabili d
 58
 59
 60
-
 61
 62
 63
 
 10
 
-Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988
-(RU 1987 1393 1396; FF 1985 I 653).
+Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988 (RU 1987 1393;
+FF 1985 I 653).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+(RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 RS 836.1
-Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429 1437;
+Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
-Abrogato dal n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RS 830.1). Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore
-dal 1° lug. 2005 (RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
+FF 2002 6713, 2003 1014 2529).
 RS 830.1
 RS 831.10
 RS 836.1
@@ -780,27 +786,29 @@ sull’AVS73.
 69
 
 70
+
 71
 72
 73
 
 Per. introdotto dall’art. 93 della LF del 23 mar. 1962 sulla protezione civile, in vigore dal
-1° gen. 1963 [RU 1962 1131]. Nuovo testo giusta il n. II 2 della LF del 3 ott. 2008, in vigore
-dal 1° apr. 2009 (RU 2009 1093 1100; FF 2008 2255).
+1° gen. 1963 (RU 1962 1131; FF 1961 1417). Nuovo testo giusta il n. II 2 della LF del 3 ott.
+2008, in vigore dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255).
 RS 831.10
 RS 830.1
-Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal
-1° gen. 2003 (RU 2002 3453 3470; FF 2002 715).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
 RS 510.10
 [RU 1994 2626, 1995 1227 all. n. 9, 1996 1445 all. n. 14. RU 2003 4187 art. 76 n. 1].
 Vedi ora la LF del 4 ott. 2002 sulla protezione della popolazione e sulla protezione civile
 (RS 520.1).
 Introdotto dal n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
 (RU 1959 565; FF 1958 975).
 Nuova denominazione giusta il n. II lett. a della LF del 18 dic. 1968 (RU 1969 319;
-FF 1968 II 109). Di tale modifica è tenuto conto in tutto il presente testo.
+FF 1968 II 109). Di detta mod. è tenuto conto in tutto il presente testo.
 RS 831.10
 
 11
@@ -844,11 +852,14 @@ prescrizioni della presente legge in uno dei modi specificati da detti articoli.
 
 74
 75
+
 76
 77
+
 78
 79
 80
+
 81
 82
 83
@@ -858,19 +869,22 @@ prescrizioni della presente legge in uno dei modi specificati da detti articoli.
 
 RS 830.1
 Nuovo testo giusta il n.14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 RS 831.10
 Nuovo testo giusta il n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 Nuova denominazione giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988
-(RU 1987 1393 1396; FF 1985 I 653).
+(RU 1987 1393; FF 1985 I 653).
 Parte di per. abrogata dal n. I della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695).
 Nuovo testo giusta il n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
 RS 830.1
 RS 831.10
 Nuovo testo giusta il n. 113 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 RS 831.10
 
 834.1
@@ -930,15 +944,15 @@ RS 831.10
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
 (RU 1959 565; FF 1958 975).
 RS 831.10
-Ora: 14 fr. (art. 9 dell’O 09 del 26 set. 2008 – RS 831.108).
+Fino al 31 dic. 2015 : 23 fr. (art. 9 dell’O 11 del 24 set. 2010 – RS 831.108).
 Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988
-(RU 1987 1393 1396; FF 1985 I 653).
+(RU 1987 1393; FF 1985 I 653).
 RS 831.10
 RS 830.1
 Nuovo testo del per. giusta il n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale
-del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1). Introdotto
-dal n. VII della LF del 4 ott. 1968 che modifica quella sull’AVS (RU 1969 120;
-FF 1968 I 671).
+del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371;
+FF 1991 II 178 766, 1994 V 897, 1999 3896). Introdotto dal n. VII della LF del 4 ott. 1968
+che modifica quella sull’AVS (RU 1969 120; FF 1968 I 671).
 
 13
 
@@ -950,24 +964,26 @@ Indennità per perdita di guadagno
 Fondo di compensazione dell’ordinamento delle indennità
 per perdita di guadagno
 
-Sotto la designazione «Fondo di compensazione dell’ordinamento delle indennità per
-perdita di guadagno» è costituito un fondo indipendente nel quale sono conteggiate
-tutte le entrate e prestazioni a norma della presente legge. Per norma, tale fondo non
-deve essere inferiore alla metà dell’importo delle uscite annuali. Esso è amministrato
-dagli stessi organi che amministrano il Fondo di compensazione dell’assicurato per la
-vecchiaia e per i superstiti ed è impiegato nello stesso modo. È applicabile l’articolo
-110 della legge sull’AVS95.
+1 Sotto la designazione «Fondo di compensazione dell’ordinamento delle indennità
+
+per perdita di guadagno» è costituito un fondo indipendente al quale sono accreditate
+o addebitate tutte le entrate e prestazioni a norma della presente legge.
+2 Le entrate e le uscite dell’ordinamento delle indennità per perdita di guadagno sono
+registrate in un conto separato e presentate in un bilancio separato.
+3 Le liquidità e gli investimenti del Fondo di compensazione non devono, di regola,
+
+scendere sotto un importo pari al 50 per cento delle uscite di un anno.
+4 Il Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno
+
+è amministrato dagli stessi organi che amministrano il Fondo di compensazione
+dell’assicurazione per la vecchiaia e per i superstiti. L’articolo 110 LAVS95 si applica
+per analogia.
 
 Capo quinto:96 Rapporto con il diritto europeo
 Art. 28a97
 1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7198 e in relazione
 
 con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
-a.99 l’Accordo del 21 giugno 1999100 tra la Confederazione Svizzera, da una parte,
-e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione dei Protocolli del 26 ottobre 2004101 e
-del 27 maggio 2008 102 relativi all’estensione dell’Accordo ai nuovi Stati
-membri della Comunità europea, il suo allegato II e i regolamenti n. 1408/71 e
-n. 574/72103 nella loro versione aggiornata;
 
 94
 95
@@ -976,44 +992,29 @@ n. 574/72103 nella loro versione aggiornata;
 
 98
 
-99
-
-100
-101
-102
-103
-
 14
 
-Nuovo testo giusta il n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976
-(RU 1976 57 62; FF 1975 I 1185).
+Nuovo testo giusta il n. 2 dell'all. alla LF del 13 giu. 2010 sul risanamento dell'assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
 RS 831.10
-Introdotto dal il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+Introdotto dal il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
+FF 2002 6713, 2003 1014 2529).
 Nuovo testo giusta l’art. 2 n. 13 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera
 circolazione delle persone ai nuovi Stati membri della CE e misure collaterali), in vigore
-dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
+dal 1° apr. 2006 (RU 2006 979; FF 2004 5203 5863).
 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
 dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
-familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
-sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS
-riveduto.
-Nuovo testo giusta l’art. 3 n. 8 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
-circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
-1° giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
-RS 0.142.112.681
-RU 2006 995
-RS 0.142.112.681.1
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di
-applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
-sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
-circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
+familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Acc. sulla
+libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Acc. AELS riveduto.
 
 834.1
 
 LF
 
+a.99 l’Accordo del 21 giugno 1999100 tra la Confederazione Svizzera, da una parte,
+e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione dei Protocolli del 26 ottobre 2004101 e
+del 27 maggio 2008 102 relativi all’estensione dell’Accordo ai nuovi Stati
+membri della Comunità europea, il suo allegato II e i regolamenti n. 1408/71 e
+n. 574/72103 nella loro versione aggiornata;
 b.104 la Convenzione del 4 gennaio 1960105 istitutiva dell’Associazione europea di
 libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la
 Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti
@@ -1038,13 +1039,12 @@ Comunicazione di dati
 
 richiesta scritta e motivata, i dati possono essere comunicati, in deroga all’articolo 33
 LPGA110, alle autorità incaricate di applicare la legge federale del 12 giugno 1959111
-sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale
-legge.
-2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS112, incluse
-le deroghe alla LPGA.
+99
 
-Art. 30113
-Art. 31114
+100
+101
+102
+103
 
 104
 105
@@ -1055,25 +1055,28 @@ Art. 31114
 
 110
 111
-112
-113
-114
 
+Nuovo testo giusta l’art. 3 n. 8 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
+1° giu. 2009 (RU 2009 2411; FF 2008 1823).
+RS 0.142.112.681
+RU 2006 995
+RS 0.142.112.681.1
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di
+applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
+sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
+spostano all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera circolazione delle persone (RS 0.831.109.268.11), risp. dell’Acc. AELS riveduto.
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 RS 0.632.31
 Originario Capo quinto.
-Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453 3470; FF 2002 715).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
 RS 831.10
 Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2770; FF 2000 205). Nuovo
-testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453 3470; FF 2002 715).
+testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
 RS 830.1
 RS 661
-RS 831.10
-Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
-Abrogato dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 
 15
 
@@ -1081,6 +1084,13 @@ diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575
 
 Indennità per perdita di guadagno
 
+sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale
+legge.
+2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS112, incluse
+le deroghe alla LPGA.
+
+Art. 30113
+Art. 31114
 Art. 32115
 Art. 33
 
@@ -1103,6 +1113,34 @@ Disposizioni finali della modifica del 3 ottobre 2003118
 1. Indennità per chi presta servizio
 1 Le nuove disposizioni si applicano a tutti i servizi prestati dopo l’entrata in vigore
 della presente modifica.
+
+112
+113
+114
+115
+116
+117
+
+118
+
+16
+
+RS 831.10
+Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
+Abrogato dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+Abrogato dal n. II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del
+CO (Contratto di lavoro) (RU 1971 1461; FF 1967 II 249).
+Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 177).
+RU 1982 1676 all. n. 3; FF 1976 III 155. Abrogate dal n. II 45 della LF del 20 mar. 2008
+concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008
+(RU 2008 3437; FF 2007 5575).
+RU 2005 1429; FF 2002 6998, 2003 1032 2595
+
+LF
+
+834.1
+
 2 Se il servizio attestato sul questionario inizia prima dell’entrata in vigore della
 presente modifica e termina successivamente, si applicano esclusivamente le nuove
 aliquote delle indennità. È determinante il periodo di servizio attestato dal contabile.
@@ -1113,23 +1151,6 @@ Le nuove disposizioni si applicano anche nei casi in cui il parto avviene durant
 giorni precedenti l’entrata in vigore della presente modifica. In questi casi tuttavia le
 indennità sono pagate soltanto a partire dall’entrata in vigore e soltanto per il periodo
 restante del diritto all’indennità secondo l’articolo 16d.
-
-115
-
-Abrogato dal n. II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del
-CO (Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X).
-116 Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
-117 RS 832.20 all. n. 3. Abrogate dal n. II 45 della LF del 20 mar. 2008 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008
-(RU 2008 3437 3453; FF 2007 5575).
-118 RU 2005 1429
-
-16
-
-LF
-
-834.1
-
 3. Contratti d’assicurazione
 1 Le clausole di contratti d’assicurazione che prevedono indennità giornaliere in caso
 di maternità decadono con l’entrata in vigore dell’ordinamento relativo alle indennità
