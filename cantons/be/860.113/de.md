@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/102536/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/102541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -609,7 +609,7 @@ Verpflegung festgesetzt.
 Art. 51
 Normkosten
 1. Betreuung
-1 Die Normkosten für die Betreuung je Kind und Stunde betragen für [Absatz 1 Fassung vom 26. 2. 2010]
+1 Die Normkosten für die Betreuung je Kind und Stunde betragen für [Absatz 1 Fassung vom 23. 3. 2011]
 
 CHF
 a
@@ -626,9 +626,9 @@ e
 
 die Betreuung bei Tageseltern
 
-11.20
+11.40
 
-8.60
+8.75
 
 2 Die vollen Normkosten können nur geltend gemacht werden, sofern die Öffnungszeit des Angebots bei
 
@@ -853,38 +853,34 @@ BAG 09–45, in Kraft am 1. 1. 2009, bzw. 1. 8. 2009
 die während der Übergangszeit bis spätestens 31. Juli 2010 gemäss Artikel 19 der
 Tagesschulverordnung vom 28. Mai 2008 (TSV [BSG 432.211.2]) noch nach den Bestimmungen
 der Sozialhilfegesetzgebung geführt werden:
-Tagesschulen und
-Tageshorte
-Nachmittagshorte
-Mittagstische
+CHF
+Tagesschulen und Tageshorte
 
 11.20
 
-CHF
+Nachmittagshorte
 
 5.35
-4.35
 
-CHF
-CHF
+Mittagstische
+
+4.35
 
 2. Die Normkosten für die Betreuung je Kind und Stunde betragen für folgende
 Betreuungsangebote, die während der Übergangszeit bis spätestens 31. Juli 2010 gemäss
 Artikel 19 TSV noch nach den Bestimmungen der Sozialhilfegesetzgebung geführt werden:
-Tagesschulen und
-Tageshorte
-Nachmittagshorte
-Mittagstische
+CHF
+Tagesschulen und Tageshorte
 
 11.20
 
-CHF
+Nachmittagshorte
 
 5.35
-4.35
 
-CHF
-CHF
+Mittagstische
+
+4.35
 
 26.2.2010 V
 BAG 10–26, in Kraft am 1. 1. 2010
@@ -893,17 +889,18 @@ Die Normkosten für die Betreuung je Kind und Stunde betragen für folgende Betr
 während der Übergangzeit bis spätestens 31. Juli 2010 gemäss Artikel 19 der Tagesschulverordnung vom
 28. Mai 2008 (TSV [BSG 432.211.2]) noch nach den Bestimmungen der Sozialhilfegesetzgebung geführt
 werden:
-Tagesschulen und
-Tageshorte
-Nachmittagshorte
-Mittagstische
+CHF
+Tagesschulen und Tageshorte
 
 11.30
 
-CHF
+Nachmittagshorte
 
 5.40
+
+Mittagstische
+
 4.40
 
-CHF
-CHF
+23.3.2011 V
+BAG 11–36, in Kraft am 1. 1. 2011
