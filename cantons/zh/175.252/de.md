@@ -1,143 +1,133 @@
 ---
 jurisdiction: "ZH"
 number: "175.252"
-title: "Verordnung über Gebühren, Kosten und Entschädigungen im Verfahren vor Verwaltungsgericht"
+title: "Gebührenverordnung des Verwaltungsgerichts"
 lang: "de"
-version: "2004-08-01"
-source: "https://zh.odat.ch/cc/175.252-070.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/175.252-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22304"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über Gebühren, Kosten und Entschädigungen im Verfahren vor Verwaltungsgericht (Gebührenverordnung des Verwaltungsgerichts; GebV VGr)
+Gebührenverordnung des Verwaltungsgerichts (GebV VGr)
 
-(vom 26. Juni 1997)[^1]
+(vom 23. August 2010)[^1][^2]
 
 Das Verwaltungsgericht,
 
-gestützt auf § 40 Abs. 1 lit. b des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^2],
+gestützt auf § 40 Abs. 1 lit. b des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^3],
 
-verordnet:
+beschliesst:
 
-# I. Verfahrenskosten
+# A. Gegenstand und Geltungsbereich
 
 ###### § 1
 
-Zu den Verfahrenskosten gehören
+<sup>1</sup> Die Verordnung regelt die vom Verwaltungsgericht sowie vom Bau- und vom Steuerrekursgericht festzusetzenden Verfahrenskosten und Parteientschädigungen.
 
-- a. die Gerichtsgebühr;
-- b. die Zustellungskosten;
-- c. die Barauslagen, wie Zeugen-, Sachverständigen-, Übersetzungs- und Augenscheinskosten.
+<sup>2</sup> Zu den Verfahrenskosten gehören die Gerichtsgebühren und die Kosten.
 
-## 1. Gerichtsgebühr
+# B. Gerichtsgebühr
 
-###### § 2
+###### § 2 Faktoren
 
-Die Gerichtsgebühr bemisst sich nach den folgenden Bestimmungen und berücksichtigt insbesondere den Zeitaufwand des Gerichts, die Schwierigkeit des Falles und das tatsächliche Streitinteresse.
+Die Gerichtsgebühr bemisst sich nach dem Zeitaufwand des Gerichts, der Schwierigkeit des Falles und dem Streitwert oder dem tatsächlichen Streitinteresse.
 
-###### § 3
+###### § 3 Grundgebühr
 
-<sup>1</sup> Die Gerichtsgebühr beträgt in der Regel bei Streitwerten bis Fr. 10 000 Fr. 500 bis Fr. 1 000
+<sup>1</sup> Bei Verfahren mit bestimmbarem Streitwert richtet sich die Gerichtsgebühr nach dem Streitwert und beträgt in der Regel:
 
-| » | » | 20 000 | bis | » | 2 000 |
-|---|---|---|---|---|---|
-| » | » | 50 000 | » | » | 4 000 |
-| » | » | 100 000 | » | » | 6 000 |
-| » | » | 250 000 | » | » | 10 000 |
-| » | » | 500 000 | » | » | 15 000 |
-| » | » | 1 000 000 | » | » | 20 000 |
-| über | » | 1 000 000 | » | » | 50 000 |
+| Streitwert (in Franken) |  |  |  | Gerichtsgebühr (in Franken) |
+|---|---|---|---|---|
+|  |  | bis | 5 000 | 500 |
+| von | 5 000 | bis | 10 000 | 500 bis 1 000 |
+| von | 10 000 | bis | 20 000 | 1 000 bis 2 000 |
+| von | 20 000 | bis | 50 000 | 2 000 bis 4 000 |
+| von | 50 000 | bis | 100 000 | 4 000 bis 6 000 |
+| von | 100 000 | bis | 250 000 | 6 000 bis 10 000 |
+| von | 250 000 | bis | 500 000 | 10 000 bis 15 000 |
+| von | 500 000 | bis | 1 Mio. | 15 000 bis 20 000 |
+| über | 1 Mio. |  |  | 20 000 bis 50 000 |
 
 <sup>2</sup> In Steuersachen wird der bei der einfachen Staatssteuer streitige Betrag mit dem Faktor 2,5 vervielfacht.
 
-###### § 4
+<sup>3</sup> Bei Verfahren ohne bestimmbaren Streitwert und im Steuerstrafverfahren beträgt die Gerichtsgebühr in der Regel Fr. 1000 bis Fr. 50 000.
 
-Bei Verfahren ohne bestimmbaren Streitwert und im Hinterziehungsverfahren beträgt die Gerichtsgebühr in der Regel Fr. 1000 bis höchstens Fr. 50 000.
+###### § 4 Erhöhung und Herabsetzung
 
-###### § 5
+<sup>1</sup> In besonders aufwendigen Verfahren vor Verwaltungsgericht kann die Gerichtsgebühr verdoppelt werden.
 
-Bei besonders aufwendigen Verfahren kann die Gerichtsgebühr bis auf den doppelten Betrag erhöht werden.
+<sup>2</sup> Wird ohne materielle Prüfung der Begehren entschieden, kann die Gebühr bis auf einen Fünftel herabgesetzt werden.
 
-###### § 6
+<sup>3</sup> Wird der Entscheid nicht schriftlich begründet oder wird er summarisch begründet, kann die Gebühr bis auf die Hälfte herabgesetzt werden.
 
-Bei summarischer Begründung kann die Gerichtsgebühr auf die Hälfte und bei formellen Erledigungen bis auf einen Fünftel der Ansätze gemäss §§ 3 und 4 herabgesetzt werden.
+# C. Kosten
 
-## 2. Zustellungskosten
+###### § 5 Zustellkosten
 
-###### § 7
+<sup>1</sup> Für jede am Verfahren beteiligte Partei wird eine Portopauschale von Fr. 30 in Rechnung gestellt. Mehrere Parteien mit einer gemeinsamen Zustelladresse gelten als eine Partei.
 
-Für jede am Verfahren beteiligte Partei wird eine Portopauschale von Fr. 30 in Rechnung gestellt, wobei mehrere Parteien mit einer gemeinsamen Zustelladresse als eine Partei gelten. Bei Verfahren mit mehr als einem Schriftenwechsel und mit anderen infolge Weiterungen erforderlichen fristauslösenden Zustellungen erhöht sich die Portopauschale um je Fr. 20. Kosten öffentlicher Bekanntmachungen und amtlicher Zustellungen werden gesondert verrechnet.
+<sup>2</sup> Bei Verfahren mit mehr als einem Schriftenwechsel oder mit anderen fristauslösenden Zustellungen erhöht sich die Portopauschale um je Fr. 20.
 
-## 3. Barauslagen
+<sup>3</sup> Kosten öffentlicher Bekanntmachungen und amtlicher Zustellungen werden gesondert verrechnet.
 
-###### § 8
+###### § 6 Barauslagen
 
-Barauslagen wie Zeugen-, Sachverständigen-, Übersetzungs- und Augenscheinskosten sowie andere Barauslagen werden gesondert verrechnet.
+<sup>1</sup> Barauslagen wie Zeugen-, Sachverständigen-, Übersetzungs- und Augenscheinskosten sowie andere Barauslagen werden gesondert verrechnet.
 
-§§ 9 und 10.[^3]
+<sup>2</sup> Die Entschädigung von Zeugen, Sachverständigen und Auskunftspersonen richtet sich nach der Entschädigungsverordnung der obersten Gerichte vom 11. Juni 2002[^4].
 
-# II. Übrige Gebühren
+###### § 7 Weitere Kosten
 
-###### § 11[^4]
+<sup>1</sup> Für Kopien aus Entscheiden und aus Akten wird eine Gebühr von Fr. 1 pro Seite erhoben.
 
-<sup>1</sup> Für Kopien aus Entscheiden und aus Akten wird eine Gebühr von Fr. 1 für jede Seite erhoben.
+<sup>2</sup> Für Kopien ausserhalb von hängigen Verfahren und für die Anonymisierung von Akten gilt die Gebührenregelung gemäss der Verordnung über die Information und den Datenschutz vom 28. Mai 2008[^5].
 
-<sup>2</sup> Für die Anonymisierung von Entscheiden wird eine Gebühr von Fr. 5 für jede Seite erhoben, jedoch maximal von Fr. 100 für jeden Entscheid.
+<sup>3</sup> Für jede Rechtskraftbescheinigung wird eine Gebührenpauschale von Fr. 50 erhoben.
 
-<sup>3</sup> Für jede Rechtskraftbescheinigung wird eine Gebührenpauschale von Fr. 20 erhoben. Bei Verfahren mit mehr als einem Anfechtungsberechtigten erhöht sich die Gebühr um je Fr. 10 für jeden weiteren Anfechtungsberechtigten, maximal auf insgesamt Fr. 500.
+# D. Parteientschädigung
 
-# III. Parteientschädigung
-
-###### § 12
+###### § 8 Bemessung
 
 <sup>1</sup> Die Parteientschädigung wird nach der Bedeutung der Streitsache, der Schwierigkeit des Prozesses, dem Zeitaufwand und den Barauslagen bemessen.
 
 <sup>2</sup> Ein unnötiger oder geringfügiger Aufwand wird nicht ersetzt.
 
-###### § 13
+###### § 9 Unentgeltlicher Rechtsbeistand
 
-<sup>1</sup> Dem unentgeltlichen Rechtsbeistand wird der notwendige Zeitaufwand nach den Ansätzen des Obergerichts entschädigt. Dabei wird die Bedeutung der Streitsache und die Schwierigkeit des Prozesses berücksichtigt. Barauslagen werden separat entschädigt.
+<sup>1</sup> Der unentgeltlichen Rechtsbeiständin oder dem unentgeltlichen Rechtsbeistand wird der notwendige Zeitaufwand nach den Stundenansätzen des Obergerichts für die amtliche Verteidigung entschädigt. Dabei werden die Bedeutung der Streitsache und die Schwierigkeit des Prozesses berücksichtigt. Barauslagen werden separat entschädigt.
 
-<sup>2</sup> Der unentgeltliche Rechtsbeistand hat dem Gericht eine detaillierte Zusammenstellung über den Zeitaufwand und die Barauslagen einzureichen. Reicht er die Zusammenstellung nach Aufforderung des Gerichts nicht rechtzeitig ein, so wird die Entschädigung von Amtes wegen und nach Ermessen festgesetzt.[^4]
+<sup>2</sup> Sie oder er hat dem Gericht eine detaillierte Zusammenstellung über den Zeitaufwand und die Barauslagen einzureichen. Wird die Zusammenstellung nach Aufforderung des Gerichts nicht rechtzeitig eingereicht, wird die Entschädigung von Amtes wegen und nach Ermessen festgesetzt.
 
-<sup>3</sup> Die Höhe der Entschädigung setzt der oder die Kammervorsitzende beziehungsweise der Einzelrichter oder die Einzelrichterin fest.[^5]
+<sup>3</sup> Die Höhe der Entschädigung setzt die oder der Kammervorsitzende beziehungsweise die Einzelrichterin oder der Einzelrichter fest.
 
-# IV. Verzinsung von Kautionen und Verfahrenskosten, Mahngebühr
+# E. Zahlungsfrist und Kautionen
 
-###### § 14
+###### § 10 Zahlungsfrist, Mahnung
+
+<sup>1</sup> Verfahrenskosten sind innert 30 Tagen nach Zustellung der Rechnung zu bezahlen. Für verspätete Zahlungen werden Verzugszinsen zu 5% pro Jahr berechnet.
+
+<sup>2</sup> Nach Ablauf der Zahlungsfrist werden die Säumigen gemahnt, die Gerichtsgebühren und Kosten innert 30 Tagen zu bezahlen. Die Mahngebühr beträgt Fr. 20.
+
+###### § 11 Kautionen
 
 Auf Kautionen wird kein Zins vergütet.
 
-###### § 15
-
-<sup>1</sup> Verfahrenskosten sind binnen 30 Tagen nach Zustellung der Rechnung zu bezahlen. Für verspätet bezahlte Verfahrenskosten werden Verzugszinsen berechnet.
-
-<sup>2</sup> Der Zinssatz beträgt 5%.
-
-###### § 16
-
-<sup>1</sup> Nach Ablauf der Zahlungsfrist werden die Säumigen gemahnt, die Verfahrenskosten binnen 30 Tagen zu bezahlen.
-
-<sup>2</sup> Für Mahnungen wird eine Mahngebühr von Fr. 10 berechnet.
-
-# V. Schlussbestimmungen
-
-###### § 17
+###### § 12 Anwendungsbereich in Steuersachen
 
 <sup>1</sup> Diese Verordnung ist auch in Steuersachen anwendbar.
 
-<sup>2</sup> Die §§ 15 und 16 des Verwaltungsrechtspflegegesetzes sind sinngemäss anwendbar.
+<sup>2</sup> Die §§ 15 und 16 des Verwaltungsrechtspflegegesetzes[^3] sind sinngemäss anwendbar.
 
-###### § 18
+# F. Schlussbestimmung
 
-<sup>1</sup> Diese Verordnung tritt gleichzeitig mit der Änderung des Verwaltungsrechtspflegegesetzes vom 8. Juni 1997 in Kraft[^6] und ist in die Gesetzessammlung aufzunehmen.
+###### § 13 Aufhebung bisherigen Rechts
 
-<sup>2</sup> Auf diesen Zeitpunkt werden die Verordnungen über die verwaltungsgerichtlichen Gebühren und die Verordnung über die Verfahrenskosten und die Entschädigung der Zeugen und Sachverständigen vor Verwaltungsgericht vom 18. Juni 1976 aufgehoben.
+Die Verordnung über Gebühren, Kosten und Entschädigungen im Verfahren vor Verwaltungsgericht vom 26. Juni 1997 wird aufgehoben.
 
-[^1]: OS 54, 381.
-[^2]: LS 175.2.
-[^3]: Aufgehoben durch die Entschädigungsverordnung der obersten Gerichte vom 11. Juni 2002 (OS 57, 243). In Kraft seit 1. Juli 2002.
-[^4]: Fassung gemäss B des Verwaltungsgerichts vom 11. Dezember 2003 (OS 59, 178). In Kraft seit 1. August 2004.
-[^5]: Eingefügt durch B des Verwaltungsgerichts vom 11. Dezember 2003 (OS 59, 178). In Kraft seit 1. August 2004.
-[^6]: In Kraft seit 1. Januar 1998.
+[^1]: OS 65, 991; Begründung siehe ABl 2010, 2039.
+[^2]: Inkrafttreten: 1. Januar 2011.
+[^3]: LS 175.2.
+[^4]: LS 211.12.
+[^5]: LS 170.41.
