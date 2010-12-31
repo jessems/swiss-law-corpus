@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordonnance du 27 juin 1990 relative à la désignation des organisations habilitées à recourir dans les domaines de la protection de l'environnement ainsi que de la protection de la nature et du paysage (ODO)"
 short: "ODO"
 lang: "fr"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20081201-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ relative à la désignation des organisations habilitées à recourir
 dans les domaines de la protection de l’environnement
 ainsi que de la protection de la nature et du paysage
 (ODO)1
-du 27 juin 1990 (Etat le 1er décembre 2008)
+du 27 juin 1990 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 55, al. 3, et 55f, al. 2, de la loi du 7 octobre 1983 sur la protection de
@@ -58,10 +58,10 @@ RS 814.91
 RS 451
 5
 Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 6
 Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 7
 Nouvelle teneur selon le ch. I de l’O du 15 juin 1998 (RO 1998 1570).
 8
@@ -147,7 +147,7 @@ La présente ordonnance entre en vigueur le 1er août 1990.
 2
 
 Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4635).
 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er juillet 2010
@@ -180,6 +180,47 @@ Liste des organisations habilitées à recourir conformément à la
 LPE, à la LGG ou à la LPN
 Organisations
 
+1. Rheinaubund (Schweizerische Arbeitsgemeinschaft für
+Natur und Heimat)
+2. Association suisse pour l’aménagement national
+(VLP-ASPAN)
+3. WWF Suisse
+4. Association Suisse pour la Protection des Oiseaux ASPO /
+BirdLife Suisse
+5. Ligue suisse du patrimoine national (LSP)
+6. Pro Natura
+7. Club alpin suisse (CAS)
+8. Equiterre, Partenaire pour le développement durable
+9. Helvetia Nostra
+10. Association Suisse pour la protection de santé et
+de technique de l’environnement (ASTE)
+11. ...
+12. Fondation pour la pratique environnementale en Suisse
+13. Fondation suisse pour la protection et l’aménagement du
+paysage (FP)
+14. Fondation suisse pour l’énergie (FSE)
+15. Fédération suisse des amis de la nature (FSAN)
+16. Association suisse des professionnels de la protection
+des eaux (VSA)
+17. Aqua Viva (Communauté suisse d’action
+pour la protection des cours d’eau et des lacs)
+18. Fédération suisse de pêche et de pisciculture (FSPP)
+19. ...
+20. Association transports et environnement (ATE)
+21. Fédération suisse de tourisme pédestre
+22. Archéologie Suisse
+23. Greenpeace Suisse
+24. ...
+25. Fondation suisse de la Greina (FSG)
+26. ChasseSuisse
+27. Société suisse de spéléologie (SSS)
+28. Société d’histoire de l’art en Suisse (SHAS)
+29. Médecins en faveur de l’environnement
+
+14
+
+4
+
 Organisations
 habilitées à
 recourir au sens
@@ -190,43 +231,6 @@ habilitées à
 recourir au sens
 de la LPNb
 
-1. Rheinaubund (Schweizerische Arbeitsgemeinschaft für
-Natur und Heimat)
-2. Association suisse pour l’aménagement national
-(ASPAN)
-3. WWF Suisse
-4. Association suisse pour la protection des oiseaux
-(ASPO)
-5. Ligue suisse du patrimoine national (LSP)
-6. Pro Natura
-7. Club alpin suisse (CAS)
-8. Equiterre, Partenaire pour le développement durable
-9. Helvetia Nostra
-10. Association suisse de technique pour l’environnement
-(ASTE)
-11. Ligue suisse contre le bruit
-12. Fondation pour la pratique environnementale en Suisse
-13. Fondation suisse pour la protection et l’aménagement du
-paysage (FP)
-14. Fondation suisse pour l’énergie (FSE)
-15. Fédération suisse des amis de la nature (FSAN)
-16. Association suisse des professionnels de la protection
-des eaux (VSA)
-17. Aqua Viva (Communauté nationale d’action
-pour la protection des cours d’eau et des lacs)
-18. Fédération suisse de pêche et de pisciculture (FSPP)
-19. Fondation suisse des transports (FST)
-20. Association transports et environnement (ATE)
-21. Fédération suisse de tourisme pédestre
-22. Société suisse de préhistoire et d’archéologie (SSPA)
-23. Greenpeace Suisse
-24. Pro Campagna, Association pour la sauvegarde
-de l’habitat rural suisse
-25. Fondation suisse de la Greina (FSG)
-26. Fédération des associations suisses de chasseurs
-(FACH)15
-27. Société suisse de spéléologie (SSS)
-
 x
 
 x
@@ -256,7 +260,6 @@ x
 
 x
 x
-x
 
 x
 x
@@ -273,17 +276,11 @@ x
 x
 
 x
-x
-x
 
 x
 
-14
-
-15
-
-4
-
+x
+x
 x
 x
 x
@@ -297,16 +294,21 @@ x
 x
 
 Nouvelle teneur selon le ch. II de l’O du 15 juin 1998 (RO 1998 1570). Mise à jour selon
-le ch. I des O du 18 oct. 2000 (RO 2000 2671), du 16 avril 2003 (RO 2003 1142) et le
+le ch. I des O du 18 oct. 2000 (RO 2000 2671), du 16 avril 2003 (RO 2003 1142), le
 ch. 5 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement,
-en vigueur depuis le 1er oct. 2008 (RS 814.911).
-Actuellement «ChasseSuisse».
+(RO 2008 4377) et le ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5077).
 
 814.076
 
 Organisations de protection de l'environnement habilitées à recourir
 
 Organisations
+
+30. Initiative des Alpes
+31. Mountain Wilderness
+a
+b
 
 Organisations
 habilitées à
@@ -318,31 +320,15 @@ habilitées à
 recourir au sens
 de la LPNb
 
-28.
-29.
-30.
-31.
+x
+x
 
-Société d’histoire de l’art en Suisse (SHAS)
-Médecins en faveur de l’environnement
-Initiative des Alpes
-Mountain Wilderness
-
-a
+x
+x
 
 Les organisations signalées par x sont habilitées à recourir conformément aux art. 55, 55f
 LPE et 28 LGG.
 Les organisations signalées par x sont habilitées à recourir conformément à l’art. 12 LPN.
-
-b
-
-x
-x
-x
-
-x
-x
-x
 
 5
 
