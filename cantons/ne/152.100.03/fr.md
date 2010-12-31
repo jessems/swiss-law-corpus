@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.03"
 title: "Règlement d'organisation du Département de la gestion du territoire"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/55556/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10470"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'organisation du Département de la gestion du territoire
 
 Etat au
 er
-1 mars 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’Etat et de l'administration cantonale
@@ -114,11 +114,11 @@ département en matière de gestion du personnel.
 Office des
 transports
 
-Art. 6
+Art. 64)
 
 1
 
-L’office des transports est rattaché au secrétariat général.
+Le service des transports est rattaché au secrétariat général.
 
 2
 
@@ -128,7 +128,7 @@ prestations des entreprises de transports.
 
 Il gère en outre l'indemnisation de ces entreprises.
 
-Office du logement Art. 74)
+Office du logement Art. 75)
 
 1
 
@@ -171,11 +171,14 @@ trafic, bruit, signalisation, informatique, géologie, planification, permis de
 construire);
 b) l’office des routes cantonales;
 c) l’office de construction de la route nationale;
-
 4)
+5)
 
 2
 
+er
+
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
 Teneur selon A du 13 août 2008 (FO 2008 N° 39)
 
 152.100.03
@@ -188,7 +191,7 @@ Service de
 l'énergie et de
 l'environnement
 
-Art. 95) 1Le service de l'énergie et de l'environnement est chargé d'accomplir
+Art. 96) 1Le service de l'énergie et de l'environnement est chargé d'accomplir
 les tâches que lui confèrent la législation sur l'énergie et sur
 l'approvisionnement en énergie électrique, d'une part, la législation sur la
 protection de l'environnement, d'autre part.
@@ -233,7 +236,7 @@ e) prévenir les événements accidentels qui peuvent conduire à des pollutions
 aiguës de l'air, des eaux et du sol; assurer une permanence en vue
 d'assister le chef d'intervention en cas d'événements avec pollution ou
 risque de pollution;
-5)
+6)
 
 Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 
@@ -249,7 +252,7 @@ l'environnement.
 Service de
 l’énergie
 
-Art. 106)
+Art. 107)
 
 Service de
 l’aménagement du
@@ -278,7 +281,7 @@ Service de la
 géomatique et du
 registre foncier
 
-Art. 127) Le service de la géomatique et du registre foncier est chargé de:
+Art. 128) Le service de la géomatique et du registre foncier est chargé de:
 a) gérer et vérifier les éléments de la mensuration officielle et d’en assurer la
 mise à jour;
 b) veiller à leur amélioration et à leur renouvellement, conformément aux
@@ -298,8 +301,8 @@ pièces justificatives, conformément aux prescriptions légales;
 i) exercer la surveillance des offices du registre foncier;
 j) diriger l’introduction du registre foncier fédéral;
 
-6)
 7)
+8)
 
 4
 
@@ -318,7 +321,7 @@ Service de la
 faune, des forêts
 et de la nature
 
-Art.138)
+Art.139)
 
 1
 
@@ -363,7 +366,7 @@ l'indemnisation y relative, la protection contre les dangers naturels
 géologiques, la promotion de l'utilisation du bois indigène et de la filière
 forêts-bois, la gestion des catastrophes forestières et l'établissement de
 recensements et de statistiques.
-8)
+9)
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
@@ -373,7 +376,7 @@ Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 Service de la
 faune
 
-Art. 149)
+Art. 1410)
 
 Service des
 bâtiments
@@ -400,16 +403,16 @@ la navigation
 Art. 16 Le service des automobiles et de la navigation accomplit les tâches
 qui lui sont attribuées:
 a) par la loi d’introduction des prescriptions fédérales sur la circulation routière,
-du 1er octobre 196810);
+du 1er octobre 196811);
 b) par la loi d’introduction de la législation fédérale en matière de navigation
-intérieure, du 14 octobre 198611).
+intérieure, du 14 octobre 198612).
 
-Service du registre Art. 1712)
+Service du registre Art. 1713)
 foncier
 Abrogation
 
 Art. 18 Le règlement d’organisation du Département de la gestion du
-territoire, du 5 juillet 199313), est abrogé.
+territoire, du 5 juillet 199314), est abrogé.
 
 Dispositions
 finales
@@ -421,16 +424,16 @@ entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
+10)
 
 Abrogé par A du 12 août 2009 (FO 2009 N° 32)
 RSN 761.10
-11)
-RSN 766.10
 12)
-Abrogé par A du 2 juillet 2008 (FO 2008 N° 33)
+RSN 766.10
 13)
+Abrogé par A du 2 juillet 2008 (FO 2008 N° 33)
+14)
 FO 1993 N° 53
-10)
+11)
 
 6
