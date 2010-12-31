@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "171.100"
 title: "Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato"
 lang: "it"
-version: "2010-04-20"
-source: "https://www.lexfind.ch/tolv/105066/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/105069/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20102"
 format: "pdf"
 ---
@@ -716,14 +716,22 @@ privati, segnatamente per la protezione dei dati personali o per riguardo a un p
 2
 L’autorità che comunica un’informazione o un documento coperto dal segreto d’uﬃcio lo deve indicare
 esplicitamente.
+Obbligo di denuncia
+[11]
+Art. 65a
+Il deputato che, nell’esercizio delle sue funzioni, ha notizia di un reato di azione pubblica, è
+tenuto a farne immediato rapporto all’Uﬃcio presidenziale o al Ministero pubblico e a trasmettergli i verbali e
+gli atti relativi; qualora ne informi l’Uﬃcio presidenziale, esso è tenuto a trasmettere immediatamente la
+segnalazione al Ministero pubblico.
 Capitolo 2
 Interventi
 Principi
-[11]
+[12]
 1. Ordine di intervento
 1
 Art. 66
 La parola dev’essere chiesta al Presidente, che l’accorda secondo l’ordine d’iscrizione, dando la
+
 precedenza a chi non l’abbia ancora ottenuta sull’oggetto, di regola nel seguente ordine: i portavoce dei
 gruppi e dei partiti non formanti gruppo, gli altri deputati, i Consiglieri di Stato, i relatori.
 2
@@ -731,10 +739,9 @@ In caso di discussione di una proposta che non sia rinviata a una Commissione, i
 primo la parola.
 3
 Il Presidente non può partecipare alle discussioni del Gran Consiglio.
-
-[12]
+[13]
 2. Regole varie
-[13] 1
+[14] 1
 Art. 67
 Ad eccezione dei Consiglieri di Stato, dei relatori o dell’autore di una proposta, nessuno può
 parlare più di 2 volte sulla stessa questione.
@@ -754,18 +761,18 @@ Il Presidente può concedere dei tempi supplementari ai Consiglieri di Stato e a
 7
 Il rappresentante del Consiglio di Stato, i relatori di rapporti commissionali e gli autori di un’iniziativa,
 un’interpellanza e una mozione possono chiedere la parola sull’oggetto in deliberazione.
-[14]
+[15]
 3. Modalità dell’intervento
-[15] 1
+[16] 1
 Art. 68
 L’oratore deve attenersi all’argomento in discussione e astenersi da manifeste ripetizioni.
 2
 In caso di inosservanza di questa norma, il Presidente lo richiama all’ordine. Se il deputato non vi dà
 seguito, il Presidente gli toglie la parola.
 Forme di deliberazione
-[16]
-1. Forme previste
 [17]
+1. Forme previste
+[18]
 Art. 69
 Gli oggetti sono deliberati in una delle seguenti forme, indicate nell’ordine del giorno allestito
 dall’Ufficio presidenziale:
@@ -774,7 +781,7 @@ dall’Ufficio presidenziale:
 3. dibattito ridotto;
 4. procedura scritta.
 2. Dibattito libero
-[18]
+[19]
 Art. 69a
 Nel dibattito libero ogni intervento, riservato il caso delle interpellanze, è limitato a un massimo
 di:
@@ -783,7 +790,7 @@ di:
 15 minuti per i relatori;
 30 minuti per i Consiglieri di Stato.
 3. Dibattito organizzato
-[19] 1
+[20] 1
 Art. 69b
 Nel dibattito organizzato, il tempo di parola è limitato ed è ripartito complessivamente
 dall’Uﬃcio presidenziale tra i gruppi parlamentari, i deputati non appartenenti ad un gruppo, il
@@ -794,22 +801,20 @@ parola che loro spetta.
 3
 Si procede ad un dibattito organizzato in particolare per quello d’entrata in materia.
 4. Dibattito ridotto
-[20]
+[21]
 Art. 69c
 Nel dibattito ridotto hanno diritto di parola soltanto i portavoce dei gruppi parlamentari e dei
 partiti non facenti gruppo, il rappresentante del Consiglio di Stato e i relatori dei rapporti commissionali.
 5. Procedura scritta
-[21]
+[22]
 Art. 69d
 Nella procedura scritta il Gran Consiglio decide senza dibattito.
+
 Capitolo 3
 Votazioni
 Decisioni
 1. In generale
 1
-
-1
-
 Art. 70
 Il Gran Consiglio decide a maggioranza assoluta dei votanti, salvo disposizione contraria della
 Costituzione o della legge.
@@ -839,7 +844,7 @@ La maggioranza assoluta equivale alla metà più uno dei membri del Gran Consigl
 La maggioranza assoluta dei votanti equivale al numero di voti che, raddoppiato, dà un totale superiore di
 almeno un’unità a quello dei voti computabili.
 Votazione eventuale
-[22] 1
+[23] 1
 Art. 72a
 Quando vi sono più proposte, si procede per votazione eventuale.
 2
@@ -856,7 +861,7 @@ Art. 73
 Il deputato non è obbligato a giustificare la propria astensione dal voto.
 
 Emendamento
-[23]
+[24]
 1
 Art. 74
 L’emendamento, cioè la proposta intesa a modiﬁcare la proposta principale, deve essere
@@ -866,7 +871,7 @@ Su decisione dell’Uﬃcio presidenziale ed eventualmente su richiesta della Co
 emendamenti devono essere presentati 3 giorni prima dell’inizio della seduta. Gli stessi sono subito
 trasmessi alla Commissione competente e ai gruppi. Il termine non vale per emendamenti derivanti da quelli
 presentati entro il suddetto termine.
-3 [24]
+3 [25]
 ...
 4
 Sorgendo contestazioni sull’ordine di voto proposto dal Presidente o sulla formulazione di un quesito, il
@@ -886,6 +891,7 @@ TITOLO IV
 Leggi, decreti, regolamenti
 Capitolo 1
 Definizioni
+
 In generale
 1
 Art. 76
@@ -894,13 +900,8 @@ a) la legge;
 b) il decreto legislativo.
 2
 Sono di competenza del Consiglio di Stato:
-
-a)
-b)
-
-il regolamento;
-il decreto esecutivo.
-
+a) il regolamento;
+b) il decreto esecutivo.
 Legge
 1
 Art. 77
@@ -916,7 +917,7 @@ La legge è munita della clausola referendaria, se non è giudicata di natura ur
 Costituzione cantonale.
 Legislazione cantonale d’applicazione
 al diritto federale
-[25] 1
+[26] 1
 Art. 77a
 La competenza di emanare il diritto cantonale di applicazione alla legislazione federale spetta
 al Gran Consiglio.
@@ -955,7 +956,7 @@ Art. 81
 Le leggi, i regolamenti e i decreti possono essere modiﬁcati solo rispettando la competenza e la
 procedura applicabili per la loro adozione.
 Concordati
-[26] 1
+[27] 1
 Art. 81a
 Il Consiglio di Stato informa tempestivamente il Gran Consiglio, tramite l’Uﬃcio presidenziale,
 dell’apertura di trattative con altri Cantoni in vista della conclusione o della modiﬁca di un concordato
@@ -967,6 +968,9 @@ tramite l’Ufficio presidenziale.
 Pubblicazione e entrata in vigore
 1. Leggi e decreti legislativi
 1
+
+1
+
 Art. 82
 Le leggi e i decreti legislativi soggetti a referendum, trascorso il relativo termine, sono pubblicati
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
@@ -976,7 +980,6 @@ Essi entrano in vigore alla data fissata dal Gran Consiglio.
 La competenza di stabilire l’entrata in vigore può essere delegata di volta in volta al Consiglio di Stato.
 4
 Le modalità particolari relative all’entrata in vigore devono essere disciplinate nell’atto legislativo stesso.
-
 2. Clausola d’urgenza
 1
 Art. 83
@@ -1049,12 +1052,15 @@ progetto come elaborato dal Gran Consiglio.
 2
 Ogni deputato può proporre il riesame di singoli articoli o capitoli.
 3
+
+3
+
 Il Gran Consiglio decide sulla proposta di riesame.
-4
 Chiusa la discussione, si vota sul complesso e l’oggetto è accolto o respinto nel testo uscito dalle
 deliberazioni.
-Rinvio del voto sul complesso:
+4
 
+Rinvio del voto sul complesso:
 1. In generale
 Art. 91
 La votazione sul complesso è rinviata a una seduta successiva se la Commissione che ha
@@ -1126,6 +1132,9 @@ massimo di 9 mesi dalla presentazione dell’iniziativa.
 Il Gran Consiglio in ogni caso deve decidere al più tardi entro 18 mesi dalla presentazione dell’iniziativa.
 Iniziativa in forma generica
 1
+
+1
+
 Art. 98
 L’iniziativa in forma generica deve essere presentata per iscritto.
 2
@@ -1134,7 +1143,6 @@ proponendo:
 a)
 di dare seguito all’iniziativa, trasmettendola al Consiglio di Stato o a una Commissione per
 l’elaborazione del progetto previsto dall’iniziativa;
-
 b) di approvare un progetto elaborato dalla Commissione stessa;
 c) di non accettare l’iniziativa.
 3
@@ -1208,18 +1216,18 @@ di voto di un controprogetto
 Art. 106
 Un controprogetto può essere messo in votazione dopo che è stata respinta l’iniziativa.
 2
+
+2
+
 Possono essere presentati emendamenti al controprogetto.
+
 Stralcio
 1
 Art. 107
 Le iniziative e le mozioni i cui ﬁrmatari non sono più membri del Gran Consiglio sono stralciate,
 salvo che esse siano riprese da altri deputati.
 2
-
-2
-
 La segreteria informa il Gran Consiglio dell’avvenuto stralcio.
-
 Messaggio al Paese
 Art. 108 Di fronte a problemi di particolare rilevanza politica o che suscitano particolare tensione etica nel
 Cantone, sentiti i capi gruppo, il Presidente può proporre un progetto di risoluzione avente il carattere di
@@ -1282,6 +1290,9 @@ Se nel terzo scrutinio si verifica nuovamente parità di voto, decide la sorte.
 Il sorteggio è eseguito dal Presidente.
 Proposte di candidati
 1
+
+1
+
 Art. 115
 I candidati devono essere proposti all’Uﬃcio presidenziale all’apertura della seduta in cui ha
 luogo l’elezione.
@@ -1289,7 +1300,6 @@ luogo l’elezione.
 L’Ufficio presidenziale verifica le condizioni di eleggibilità e ne riferisce al Gran Consiglio.
 3
 Se un candidato non risulta eletto al primo scrutinio, possono essere formulate nuove proposte prima di
-
 ogni scrutinio successivo. I singoli candidati hanno parimenti il diritto di ritirare la loro candidatura.
 4
 Prima di ogni scrutinio, il Presidente comunica al Gran Consiglio i nomi dei candidati.
@@ -1326,8 +1336,8 @@ Art. 118-122
 
 …
 
-[27]
 [28]
+[29]
 Capitolo 3
 Elezione degli assessori-giurati
 
@@ -1335,28 +1345,28 @@ Art. 123-129
 
 …
 
-[29]
 [30]
+[31]
 Capitolo 4
 Destituzione dei Consiglieri di Stato
 
 Principio
-[31]
+[32]
 Art. 130
 La procedura di destituzione di un Consigliere di Stato è promossa dall’Uﬃcio presidenziale
 nei casi previsti dalla Costituzione.
 Inizio della procedura
-[32] 1
+[33] 1
 Art. 131
 L’Uﬃcio presidenziale veriﬁca se siano date le condizioni di apertura di una procedura di
 destituzione a seguito della comunicazione di una sentenza deﬁnitiva di condanna alla pena detentiva o
-[33]
+[34]
 pecuniaria pronunciata contro un Consigliere di Stato.
 2
 L’uﬃcio giudiziario cantonale che ha pronunciato la sentenza in ultima istanza è tenuto a comunicarla
 all’Ufficio presidenziale non appena cresciuta in giudicato.
 Verifica delle condizioni
-[34] 1
+[35] 1
 Art. 132
 L’Uﬃcio presidenziale può decidere all’unanimità di non dar seguito alla procedura quando
 accerta che la condanna non si riferisce a crimini o delitti contrari alla dignità della carica.
@@ -1365,28 +1375,29 @@ In caso contrario, comunica al Gran Consiglio l’apertura della procedura di de
 3
 Le decisioni dell’Ufficio presidenziale sono definitive.
 Preavviso della Commissione speciale
-[35] 1
+1
+
+[36] 1
 Art. 133
 Il Gran Consiglio nomina una Commissione speciale di 7 membri incaricata di formulare un
 preavviso motivato.
 2
 Il Consigliere di Stato interessato ha il diritto di essere sentito e assistito da un avvocato.
-
 Decisione del Gran Consiglio
-[36] 1
+[37] 1
 Art. 134
 Il Gran Consiglio decide sulla destituzione di un Consigliere di Stato a scrutinio segreto e a
 maggioranza assoluta dei suoi membri.
 2
 Contro la decisione del Gran Consiglio è ammesso il ricorso al Tribunale cantonale amministrativo entro
-[37]
+[38]
 quindici giorni; è applicabile la legge del 19 aprile 1966 di procedura per le cause amministrative.
 TITOLO VIII
 Rapporti con il Consiglio di Stato
 Capitolo 1
 Principi generali
 Competenze
-[38] 1
+[39] 1
 Art. 135
 L’Uﬃcio presidenziale o, nei casi di loro competenza, i Presidenti delle Commissioni tengono
 i rapporti tra il Gran Consiglio e il Consiglio di Stato.
@@ -1396,7 +1407,7 @@ Dipartimento competente, rispettivamente al competente funzionario dirigente.
 Capitolo 2
 Interventi del Consiglio di Stato nei lavori del Gran Consiglio
 Messaggi
-[39] 1
+[40] 1
 Art. 136
 Le proposte del Consiglio di Stato al Gran Consiglio devono essere presentate per iscritto
 nella forma di un messaggio.
@@ -1410,12 +1421,12 @@ suo inserimento nella pianificazione cantonale.
 Il Gran Consiglio si pronuncia sul messaggio entro 2 anni.
 Partecipazione del Consiglio di Stato
 ai lavori del Gran Consiglio
-[40]
+[41]
 Art. 137
 Il Consiglio di Stato assiste al completo o per delegazione alle sedute del Gran Consiglio e
 può intervenire su ogni oggetto.
 Presenza di funzionari ai dibattiti
-[41] 1
+[42] 1
 Art. 138
 I funzionari cantonali, o eventuali esperti, la cui presenza sia espressamente richiesta dal
 direttore del Dipartimento, assistono in aula ai lavori parlamentari.
@@ -1423,7 +1434,7 @@ direttore del Dipartimento, assistono in aula ai lavori parlamentari.
 Il relatore può pure richiedere la presenza di funzionari dei servizi parlamentari o di esperti o, in accordo
 con il direttore del Dipartimento di funzionari cantonali.
 Interventi nei lavori commissionali
-[42] 1
+[43] 1
 Art. 139
 Nei rapporti con le Commissioni del Gran Consiglio il Consiglio di Stato è rappresentato dal
 direttore del Dipartimento competente, a meno che il Consiglio di Stato stesso decida diversamente.
@@ -1436,9 +1447,13 @@ consenso o su richiesta della Commissione, funzionari ad assistere ai lavori com
 Capitolo 3
 Interpellanze, interrogazioni, audizioni
 Interpellanza
-[43] 1
+[44]
 Art. 140
+
+1
+
 L’interpellanza è la domanda formulata per iscritto da uno o più deputati, rivolta al Consiglio
+
 di Stato, su un oggetto d’interesse pubblico generale, che deve essere indicato nel testo.
 2
 L’interpellante può sviluppare oralmente la sua domanda per un massimo di 5 minuti.
@@ -1446,9 +1461,6 @@ L’interpellante può sviluppare oralmente la sua domanda per un massimo di 5 m
 Il Consiglio di Stato risponde pubblicamente per un massimo di 10 minuti, seduta stante o nella seduta
 successiva.
 4
-
-4
-
 Se l’interpellanza è presentata almeno 10 giorni prima della seduta, è tenuto a rispondere nella seduta
 stessa.
 5
@@ -1458,12 +1470,12 @@ risposta scritta.
 L’interpellante si dichiara soddisfatto o non soddisfatto; sono consentite una breve replica dell’interpellante
 e la breve duplica del rappresentante del Consiglio di Stato.
 Discussione generale
-[44]
+[45]
 Art. 141
 Dopo la risposta a un’interpellanza, vi può essere una discussione generale, se il Gran
 Consiglio lo decide.
 Interrogazione
-[45]
+[46]
 1
 Art. 142
 L’interrogazione è la domanda formulata per iscritto, da uno o più deputati, rivolta al
@@ -1475,7 +1487,7 @@ tutti i deputati.
 Il Consiglio di Stato risponde all’interrogazione per iscritto entro 60 giorni. La risposta scritta è inviata in
 copia a tutti i deputati dalla segreteria ed è inserita nei verbali del Gran Consiglio.
 Audizione commissionale
-[46] 1
+[47] 1
 Art. 143
 Nell’ambito degli oggetti di sua competenza una Commissione può procedere all’audizione di
 un Consigliere di Stato, anche se non vi sono messaggi o iniziative pendenti.
@@ -1489,7 +1501,7 @@ posizione per iscritto entro un mese dall’audizione.
 Se la Commissione lo ritiene opportuno, riferisce al Gran Consiglio con un rapporto, non soggetto a
 discussione da parte del plenum, allegando l’eventuale presa di posizione scritta del Consiglio di Stato.
 Procedura
-[47] 1
+[48] 1
 Art. 144
 Se un’interpellanza o un’interrogazione sono ﬁrmate da più deputati, il primo di essi è
 considerato come unico proponente ai fini procedurali della presente legge.
@@ -1499,12 +1511,12 @@ sono stralciate.
 TITOLO IX
 Alta vigilanza
 Obbligo costituzionale
-[48]
+[49]
 Art. 145
 Il Gran Consiglio esercita l’alta vigilanza sul Consiglio di Stato e sui tribunali e esercita gli
 attributi della sovranità che la Costituzione non riserva esplicitamente ad altra autorità.
 Criteri
-[49]
+[50]
 Art. 146
 Il Gran Consiglio esercita l’alta vigilanza attenendosi ai seguenti criteri:
 a) legalità;
@@ -1513,34 +1525,34 @@ c) adeguatezza;
 d) efficacia;
 e) economicità.
 Limiti
-[50] 1
+[51] 1
 Art. 147
 L’alta vigilanza non include la competenza di abrogare o modiﬁcare decisioni e di dare
 istruzioni per una singola decisione.
 2
 È escluso il controllo di merito delle singole decisioni giudiziarie e amministrative.
+
 In materia amministrativa
-[51]
+[52]
 1
 Art. 148
 La Commissione della gestione e delle ﬁnanze esercita l’alta vigilanza in materia
-
 amministrativa e presenta annualmente un rapporto, che deve essere discusso unitamente al consuntivo.
 2
 Essa può presentare dei rapporti su temi specifici ogni qual volta lo ritiene necessario.
 3
 La Commissione si avvale del servizio parlamentare di controllo dell’amministrazione e collabora con il
-[52]
+[53]
 Controllo cantonale delle finanze.
 4
 La Commissione, sentito il Consiglio di Stato, stabilisce annualmente il suo programma.
 In materia finanziaria
-[53]
+[54]
 Art. 149
 L’alta sorveglianza in materia ﬁnanziaria è organizzata secondo le norme previste dalla
 legislazione sulla gestione finanziaria dello Stato.
 Diritto d’informazione
-[54] 1
+[55] 1
 Art. 150
 La Commissione della gestione e delle ﬁnanze ha diritto di essere informata dal Consiglio di
 Stato, dall’amministrazione e da ogni ente di diritto pubblico o diritto privato in cui lo Stato detiene la
@@ -1557,7 +1569,7 @@ Se la Commissione mantiene la sua richiesta, decide il Gran Consiglio a maggiora
 5
 La Commissione prende provvedimenti appropriati a tutela del segreto d’ufficio e dei dati personali.
 Obbligo di informazione
-[55] 1
+[56] 1
 Art. 151
 Le persone al servizio del Cantone sono tenute a dare qualsiasi informazione in maniera
 veridica e completa, nonché a indicare qualsiasi documento utile.
@@ -1571,12 +1583,12 @@ loro fatte alla Commissione soltanto su parere conforme della Commissione medesi
 Sono persone al servizio del Cantone a tenore della presente legge tutte le persone che assolvono compiti
 di diritto pubblico per incarico di un ente sottoposto all’alta vigilanza, limitatamente ad essi.
 Parere dell’autorità interessata
-[56]
+[57]
 Art. 152
 All’autorità interessata è data la possibilità di esprimersi prima che la Commissione riferisca
 su lacune nella gestione generale o finanziaria.
 Raccomandazioni all’autorità responsabile
-[57] 1
+[58] 1
 Art. 153
 Nell’ambito dell’alta vigilanza, la Commissione della gestione e delle ﬁnanze può rivolgere
 raccomandazioni all’autorità politicamente responsabile.
@@ -1589,7 +1601,7 @@ non vi si oppongono interessi degni di protezione.
 TITOLO X
 Documentazione
 Elenco dei registri e atti
-[58]
+[59]
 Art. 154
 Devono essere tenuti i seguenti registri e atti:
 a)
@@ -1598,20 +1610,23 @@ quest’ultimo alle autorità e ai privati;
 b) il verbale delle sedute del Gran Consiglio;
 c) l’elenco e la raccolta dei messaggi del Consiglio di Stato e dei rapporti delle Commissioni, dei ricorsi,
 delle petizioni, delle proposte d’iniziativa e di risoluzione, delle mozioni, delle interpellanze e delle
-interrogazioni;
-d) ogni altro atto presentato al Gran Consiglio;
-e) il registro dei deputati e l’elenco delle Commissioni;
-f) i verbali delle Commissioni, i documenti e le informazioni raccolte per l’esame dei singoli oggetti;
 
+d)
+e)
+f)
 g)
 h)
 
+interrogazioni;
+ogni altro atto presentato al Gran Consiglio;
+il registro dei deputati e l’elenco delle Commissioni;
+i verbali delle Commissioni, i documenti e le informazioni raccolte per l’esame dei singoli oggetti;
 gli atti e la corrispondenza diretta al Gran Consiglio;
 la corrispondenza tenuta dall’Ufficio presidenziale, dalle Commissioni e dalla segreteria.
 
 Verbale:
 1. Contenuto
-[59] 1
+[60] 1
 Art. 155
 Il segretario generale tiene il verbale che deve contenere:
 a) l’elenco dei deputati presenti e degli assenti con o senza giustificazione;
@@ -1626,7 +1641,7 @@ g) il testo delle mozioni, delle interpellanze e delle interrogazioni e delle re
 2
 Le discussioni del Gran Consiglio sono registrate e riportate nel verbale.
 2. Pubblicazione, reclami e rettificazioni
-[60] 1
+[61] 1
 Art. 156
 Il verbale è stampato e inviato dalla segreteria ai deputati entro 6 mesi dalla chiusura della
 seduta.
@@ -1641,7 +1656,7 @@ decisione del Gran Consiglio può essere modificata.
 5
 Le eventuali rettifiche devono essere riprese nel verbale della seduta successiva.
 3. Firma
-[61] 1
+[62] 1
 Art. 157
 Decorso il termine di reclamo, il verbale si ritiene approvato; esso è ﬁrmato dal Presidente e
 dal segretario generale.
@@ -1650,7 +1665,7 @@ L’incisione delle discussioni può essere cancellata 3 anni dopo l’approvazi
 3
 I verbali approvati dal Gran Consiglio sono pubblici.
 Accesso alla documentazione del Gran Consiglio
-[62] 1
+[63] 1
 Art. 158
 Alla documentazione hanno accesso i deputati, i membri del Consiglio di Stato e i funzionari
 da quest’ultimo autorizzati.
@@ -1669,7 +1684,7 @@ Amministrazione del Gran Consiglio
 Capitolo 1
 Servizi del Gran Consiglio
 Organizzazione
-[63] 1
+[64] 1
 Art. 159
 L’Ufficio presidenziale dirige i servizi del Gran Consiglio che comprendono in particolare:
 il segretario generale;
@@ -1679,12 +1694,13 @@ il servizio di documentazione.
 2
 I servizi del Gran Consiglio sono attribuiti alla Cancelleria dello Stato.
 3
+
+3
+
 Il segretario generale è nominato dal Gran Consiglio. Gli altri funzionari, su proposta dell’Uﬃcio
 presidenziale, sono nominati dal Consiglio di Stato.
 Compiti dell’Ufficio presidenziale
-1
-
-[64] 1
+[65] 1
 Art. 160
 L’Uﬃcio presidenziale esercita la direzione suprema degli aﬀari amministrativi del Gran
 Consiglio e vigila sulla gestione e sull’amministrazione finanziaria dei suoi servizi.
@@ -1698,42 +1714,42 @@ riservati o delegati ad altri organi.
 L’Uﬃcio presidenziale costituisce al suo interno la delegazione amministrativa e ne determina i compiti per
 ordinanza.
 Il segretario generale
-[65]
+[66]
 Art. 161
 Il segretario generale dirige i servizi del Gran Consiglio e ne coordina le attività.
 I segretari delle Commissioni
-[66] 1
+[67] 1
 Art. 162
 I segretari delle Commissioni coadiuvano le medesime, in particolare i loro Presidenti,
 nell’espletamento dei compiti ad esse assegnati.
 2
 Se necessario, i segretari delle Commissioni, d’intesa con i Presidenti delle Commissioni e il Dipartimento
 interessato, possono far capo al servizio materialmente competente dell’amministrazione cantonale.
-[67]
-Il controllo cantonale delle finanze
 [68]
+Il controllo cantonale delle finanze
+[69]
 Art. 163
 Il Controllo cantonale delle ﬁnanze è organizzato dalla legislazione sulla gestione ﬁnanziaria
 dello Stato.
 Il servizio parlamentare di controllo
 dell’amministrazione
-[69]
+[70]
 Art. 164
 Il servizio parlamentare di controllo dell’amministrazione assiste la Commissione della
 gestione delle finanze nell’esercizio dell’alta vigilanza.
 Il servizio di documentazione
-[70] 1
-[71]
+[71] 1
+[72]
 Art. 165
 Il Centro di legislazione e di documentazione
 della Cancelleria dello Stato collabora con i
 servizi del Gran Consiglio per la tenuta dei registri e della documentazione.
-[72]
+[73]
 2
 Per le necessità dell’attività parlamentare i deputati possono far capo al Centro.
 Collaborazione dei servizi del Gran Consiglio
 con l’amministrazione cantonale e con terzi
-[73]
+[74]
 1
 Art. 166
 I servizi del Gran Consiglio hanno relazioni dirette con i servizi dell’amministrazione
@@ -1751,26 +1767,26 @@ Consiglio o dei suoi organi, ai servizi dell’amministrazione cantonale.
 5
 I servizi del Gran Consiglio possono concludere contratti inerenti allo svolgimento di tali mansioni.
 Contatti con i mezzi di informazione
-[74]
+[75]
 Art. 167
 I contatti con i mezzi di informazione sono tenuti dal Presidente, per il tramite della segreteria
 e, per oggetti di competenza delle singole Commissioni, dai Presidenti delle stesse.
 Capitolo 2
 Rapporti di servizio dei funzionari
+
 Competenze di nomina del Gran Consiglio
-[75]
+[76]
 Art. 168
 Il Gran Consiglio nomina il segretario generale su proposta dell’Ufficio presidenziale.
 Capitolo 3
-
 Finanziamento del Gran Consiglio, dei gruppi parlamentari e indennità ai deputati
 Finanziamento del Gran Consiglio
-[76]
+[77]
 Art. 169
 L’Uﬃcio presidenziale, su proposta del segretario generale, allestisce le bozze di preventivo e
 consuntivo e le trasmette al Consiglio di Stato che le inserisce nei conti generali dello Stato.
 Contributi ai gruppi parlamentari
-[77] 1
+[78] 1
 Art. 170
 I gruppi parlamentari ricevono un contributo annuo di fr. 40'000.-- per ogni gruppo e un
 supplemento di fr. 3000.-- per ogni deputato, versati secondo le modalità indicate da ogni gruppo.
@@ -1778,11 +1794,11 @@ supplemento di fr. 3000.-- per ogni deputato, versati secondo le modalità indic
 I deputati che non costituiscono gruppo ricevono l’indennità annua pari al supplemento previsto per ogni
 deputato.
 Indennità ai deputati
-[78] 1
+[79] 1
 Art. 171
 Ai deputati è versata un’indennità di seduta di fr. 200.-- per le riunioni del Gran Consiglio e
 delle Commissioni e dei gruppi parlamentari.
-[79]
+[80]
 2
 Per le riunioni commissionali di durata superiore alle 2 ore è dovuta un’indennità aggiuntiva pro rata.
 3
@@ -1792,36 +1808,36 @@ spostamenti in auto.
 4
 Per i viaggi fuori Cantone l’indennità è pari al costo del biglietto di I a classe in ferrovia.
 Indennità per rapporti e attività speciali
-[80]
+[81]
 Art. 172
 Per attività speciali e per la compilazione di rapporti commissionali verrà assegnata un’equa
 indennità da fissare dal Presidente della Commissione, d’accordo con il Presidente del Gran Consiglio.
 Indennità per i Presidenti
-[81]
+[82]
 Art. 173
 Al Presidente del Gran Consiglio è dovuta una indennità di fr. 5000.-- all’anno.
 Ai Presidenti delle Commissioni è dovuta una indennità di fr. 1000.-- all’anno, aumentata a fr. 2000.-- se il
 numero di riunioni è superiore a 20 all’anno.
 Rincaro
-[82]
+[83]
 Art. 174
 I contributi e le indennità sono adeguati al rincaro nella medesima misura degli onorari dei
 Consiglieri di Stato.
 Disposizioni esecutive
-[83]
+[84]
 Art. 175
 L’Uﬃcio presidenziale stabilisce per ordinanza le norme di applicazione circa gli orari di
 lavoro, le modalità di assegnazione delle diarie e delle indennità, stabilisce il numero delle riunioni di gruppo
 indennizzabili e vigila sulla corretta applicazione di queste norme.
 Altri diritti dei deputati
-[84]
+[85]
 Art. 176
 L’Uﬃcio presidenziale stabilisce per ordinanza la documentazione e il materiale che deve
 essere distribuito ai deputati.
 TITOLO XII
 Disposizioni finali e abrogative
 Abrogazioni
-[85]
+[86]
 Art. 177
 Sono abrogati:
 la Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato del 7 novembre 1984;
@@ -1829,18 +1845,18 @@ il Regolamento del Gran Consiglio del 17 febbraio 1986;
 il Decreto legislativo concernente il finanziamento dei Gruppi parlamentari del 25 marzo 1985;
 il Decreto legislativo concernente le indennità dovute ai deputati al Gran Consiglio del 17 dicembre
 1985.
+
 Riordino numerazione
-[86]
+[87]
 Art. 178
 Prima della pubblicazione sul Foglio Uﬃciale la segreteria procede al riordino della
 numerazione degli articoli.
-
 Entrata in vigore
-[87] 1
+[88] 1
 Art. 179
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-[88]
+[89]
 2
 L’Ufficio presidenziale del Gran Consiglio ne fissa la data di entrata in vigore.
 
@@ -1872,8 +1888,8 @@ Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 576.
 [13]
 [14]
 [15]
-203.
 [16]
+203.
 [17]
 [18]
 [19]
@@ -1886,11 +1902,9 @@ Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 576.
 [26]
 [27]
 [28]
-[29]
-[30]
-[31]
 
 Art. modificato dalla L 25.1.2010; in vigore dal 23.3.2010 - BU 2010, 117.
+Art. introdotto dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 252.
 Nota marginale modificata dalla L 25.1.2010; in vigore dal 30.3.2010 - BU 2010, 127.
 Nota marginale modificata dalla L 25.1.2010; in vigore dal 30.3.2010 - BU 2010, 127.
 Art. modificato dalla L 25.1.2010; in vigore dal 30.3.2010 - BU 2010, 127.
@@ -1908,11 +1922,10 @@ Cpv. abrogato dalla L 24.2.2010; in vigore dal 20.4.2010 - BU 2010, 143.
 Art. introdotto dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 513.
 Art. introdotto dalla L 14.12.2005; in vigore dal 10.2.2006 - BU 2006, 43.
 Art. abrogati dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 232.
-Nuovo capitolo introdotto dalla L 23.6.2003 (art. da 123 a 129); in vigore dal 19.8.2003 - BU 2003, 241.
-Art. abrogati dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 232.
-Numero del capitolo modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
-Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
 
+[29]
+[30]
+[31]
 [32]
 [33]
 [34]
@@ -1950,10 +1963,11 @@ Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 20
 [66]
 [67]
 [68]
-[69]
-[70]
-[71]
 
+Nuovo capitolo introdotto dalla L 23.6.2003 (art. da 123 a 129); in vigore dal 19.8.2003 - BU 2003, 241.
+Art. abrogati dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 232.
+Numero del capitolo modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
+Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
 Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
 Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
@@ -1990,17 +2004,21 @@ Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 20
 Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
 Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
 Nota marginale modificata dalla L 20.4.2004; in vigore dal 1.9.2004; BU 2004, 256.
+
+[69]
+[70]
+[71]
+[72]
+
 Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 256; precedente modifica: BU 2003, 241.
 Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
 Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
-Denominazione modiﬁcata in Uﬃcio della legislazione e delle pari opportunità e Uﬃcio della documentazione
 
-del 29.11.2005; in vigore dal 1.1.2006 - BU 2005, 400.
-[72]
 Denominazione modiﬁcata in Uﬃcio della legislazione e delle pari opportunità e Uﬃcio della documentazione
 del 29.11.2005; in vigore dal 1.1.2006 - BU 2005, 400.
 [73]
-Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
+Denominazione modiﬁcata in Uﬃcio della legislazione e delle pari opportunità e Uﬃcio della documentazione
+del 29.11.2005; in vigore dal 1.1.2006 - BU 2005, 400.
 [74]
 Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
 [75]
@@ -2012,9 +2030,9 @@ Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 20
 [78]
 Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
 [79]
-Cpv. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 49.
-[80]
 Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
+[80]
+Cpv. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 49.
 [81]
 Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
 [82]
@@ -2030,4 +2048,6 @@ Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 20
 [87]
 Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
 [88]
+Numero dell’art. modificato dalla L 23.6.2003; in vigore dal 19.8.2003 - BU 2003, 241.
+[89]
 Entrata in vigore: 1° aprile 2003 - BU 2003, 112.
