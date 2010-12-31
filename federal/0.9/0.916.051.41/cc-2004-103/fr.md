@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/103"
 title: "Arrangement sous forme d'échange de notes du 31 janvier 2003 entre la Confédération suisse et la Principauté de Liechtenstein concernant les modalités de la participation du Liechtenstein aux mesures de soutien du marché et des prix prises dans le cadre de la politique agricole (avec appendice et annexes)"
 lang: "fr"
-version: "2003-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20031223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20031223-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ de la politique agricole
 Approuvé par l’Assemblée fédérale le 11 décembre 20032
 Entré en vigueur par échange de notes le 23 décembre 2003
 
-(Etat le 17 février 2004)
+(Etat le 1er janvier 2011)
 
 Ambassade
 de la Principauté du Liechtenstein
@@ -39,15 +39,16 @@ En se référant à la législation agricole suisse, applicable en vertu du Trai
 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion
 de la Principauté de Liechtenstein au territoire douanier suisse3 (traité douanier), et
 compte tenu notamment de l’art. 4, al. 2, du traité douanier, le département propose
-la conclusion d’un accord entre la Suisse et la Principauté de Liechtenstein pour réglementer la participation de cette dernière aux mesures de la politique agricole
+la conclusion d’un accord entre la Suisse et la Principauté de Liechtenstein pour
+réglementer la participation de cette dernière aux mesures de la politique agricole
 suisse.
 1. But/généralités
-L’accord vise à réglementer la participation du Liechtenstein aux mesures de la politique agricole suisse qui sont destinées au soutien du marché et des prix, y
-compris l’application uniforme de mesures d’accompagnement servant à garantir des
+L’accord vise à réglementer la participation du Liechtenstein aux mesures de la politique agricole suisse qui sont destinées au soutien du marché et des prix, y compris
+l’application uniforme de mesures d’accompagnement servant à garantir des condi-
 
 RO 2004 905; FF 2003 5728
 1
-Le texte original allemand est publié, sous le même chiffre, dans l'édition allemande du
+Le texte original allemand est publié, sous le même chiffre, dans l’édition allemande du
 présent recueil.
 2
 RO 2004 903
@@ -60,8 +61,8 @@ RS 0.631.112.514
 
 Agriculture
 
-conditions de concurrence comparables dans l’espace économique commun de la
-Suisse et de la Principauté.
+tions de concurrence comparables dans l’espace économique commun de la Suisse et
+de la Principauté.
 La participation du Liechtenstein porte, d’une part, sur des mesures liées à la production et la vente de produits agricoles et à l’élevage ainsi que, d’autre part, sur des
 dépenses de l’Office fédéral de l’agriculture (OFAG) en matière d’améliorations
 structurelles.
@@ -74,15 +75,14 @@ mesures de la politique agricole suisse se fonde sur les textes légaux mentionn
 dans l’appendice, qui ont été publiés dans le «Landesgesetzblatt» du Liechtenstein.
 L’appendice fait partie intégrante de l’accord.
 2.2 Mesures
-Les mesures et les rubriques budgétaires auxquelles participe le Liechtenstein
-ressortent de l’annexe.
+Les mesures et les rubriques budgétaires auxquelles participe le Liechtenstein ressortent de l’annexe.
 L’annexe fait partie intégrante de l’accord.
 2.3 Egalité
 Concernant les mesures en question, les personnes et les produits du Liechtenstein
 sont mis sur un pied d’égalité avec les personnes et produits suisses.
 2.4 Déroulement administratif
-Le déroulement administratif des mesures (procédures), notamment la saisie de données au Liechtenstein et leur transmission aux autorités suisses, de même que le traitement de décisions rendues par les autorités suisses et leur application aux destinataires liechtensteinois, est régi par une entente écrite entre les autorités
-compétentes. Les principes applicables sont les suivants:
+Le déroulement administratif des mesures (procédures), notamment la saisie de données au Liechtenstein et leur transmission aux autorités suisses, de même que le
+traitement de décisions rendues par les autorités suisses et leur application aux destinataires liechtensteinois, est régi par une entente écrite entre les autorités compétentes. Les principes applicables sont les suivants:
 a)
 
 la documentation et la saisie des données requises pour les décisions
@@ -97,8 +97,7 @@ directement par l’OFAG;
 c)
 
 les autorités compétentes et les services mandatés s’accordent mutuellement
-l’accès aux données, dans la mesure où il est nécessaire à l’exécution du
-présent Accord.
+l’accès aux données, dans la mesure où il est nécessaire à l’exécution du présent Accord.
 
 Les décisions des autorités suisses qui sont rendues en vertu de l’échange de notes et
 des prescriptions légales applicables conformément à l’appendice de cet échange,
@@ -107,7 +106,7 @@ sont reconnues et exécutées au Liechtenstein.
 2
 
 Mesures de soutien du marché et des prix prises dans le cadre
-de la politique agricole - Ar. avec le Liechtenstein
+de la politique agricole. Ar. avec le Liechtenstein
 
 0.916.051.41
 
@@ -129,7 +128,7 @@ paiements de la Confédération approuvés chaque année. La base de calcul est 
 dans les domaines où les moyens financiers sont destinés à la promotion, directe ou
 indirecte, de l’exportation de produits suisses exclusivement.
 La part du Liechtenstein aux diverses rubriques budgétaires est indiquée à l’annexe.
-2.7 Mesures propres au Liechtenstein
+2.75 Mesures propres au Liechtenstein
 La participation du Liechtenstein aux mesures suisses n’exclut pas que la Principauté prenne des mesures supplémentaires pour garantir des conditions de concurrence identiques.
 Le Liechtenstein prend des mesures de soutien supplémentaires dans le domaine de
 l’économie laitière
@@ -142,18 +141,18 @@ b)
 
 pour promouvoir l’intégration en aval de son économie laitière.
 
-Le programme de promotion visé à la let. b dure six ans au plus à compter de son
-entrée en vigueur. S’il devait être prorogé, des négociations bilatérales devront être
-entamées à temps.
-Après la suppression du contingentement laitier en Suisse, le programme ne devra,
-le cas échéant, plus comprendre de mesures fondées sur les quantités, telles que des
-primes de transformation.
+Le programme de promotion visé à la let. b est prolongé jusqu’à fin 2017. Il peut
+être prorogé d’entente avec les deux Parties contractantes après examen de la nécessité de cette mesure et d’éventuelles distorsions de la concurrence.
 2.8 Contingentement laitier
-Les mesures de soutien du Liechtenstein et l’exemption de ce pays des coûts du soutien axé sur les exportations présupposent qu’à l’avenir aussi, le contingent global
-corresponde au volume de la consommation liechtensteinoise.
+Les mesures de soutien du Liechtenstein et l’exemption de ce pays des coûts du
+soutien axé sur les exportations présupposent qu’à l’avenir aussi, le contingent global corresponde au volume de la consommation liechtensteinoise.
+
 4
+5
 
 RS 910.1
+Nouvelle teneur selon l’échange de notes du 30 nov. 2011, en vigueur depuis le
+1er janv. 2011 (RO 2011 6541).
 
 3
 
@@ -173,8 +172,11 @@ paiements de la Confédération approuvés chaque année. A cet effet, l’OFAG 
 disposition les données relatives au budget et aux décomptes, en veillant qu’elles
 soient aussi détaillées que possible.
 La part du Liechtenstein aux divers postes budgétaires est indiquée à l’annexe.
-3.3 Forfait pour frais administratifs
-Le Liechtenstein verse, en rapport avec la mise en œuvre du présent Accord, un forfait pour frais administratifs se montant à 3 % de la quote-part effective de la Principauté définie aux ch. 5.1 et 5.2.
+3.36 Forfait pour frais administratifs
+Le Liechtenstein verse, en rapport avec la mise en œuvre du présent Accord, un
+forfait annuel pour frais administratifs, qui est mentionné à l’annexe.
+Le montant du forfait pour frais administratifs est périodiquement examiné, en règle
+générale tous les quatre ans, par les autorités suisses et liechtensteinoises compétentes et fixé d’après les charges réelles. Il sera confirmé par l’échange de notes diplomatiques.
 4. Participation du Liechtenstein à certaines recettes de l’Office fédéral
 de l’agriculture
 4.1 Principe
@@ -185,22 +187,28 @@ de la Confédération approuvés chaque année. A cet effet, l’OFAG met à dis
 les données relatives au budget et aux décomptes, en veillant qu’elles soient aussi
 détaillées que possible.
 La part du Liechtenstein aux divers postes budgétaires est indiquée à l’annexe.
+
+6
+
+4
+
+Nouvelle teneur selon l’échange de notes du 30 nov. 2011, en vigueur depuis le
+1er janv. 2011 (RO 2011 6541).
+
+Mesures de soutien du marché et des prix prises dans le cadre
+de la politique agricole. Ar. avec le Liechtenstein
+
+0.916.051.41
+
 5. Quote-part, modalités de paiement
 5.1 Quote part
 La quote-part du Liechtenstein au solde résultant du bilan des dépenses visées aux
 ch. 2 et 3 et des recettes visées au ch. 4 correspond au rapport entre le nombre de ses
 habitants et le nombre total d’habitants des deux pays, selon le recensement de la
 population le plus récent.
-
-4
-
-Mesures de soutien du marché et des prix prises dans le cadre
-de la politique agricole - Ar. avec le Liechtenstein
-
-0.916.051.41
-
 5.2 Modalités de paiement
-Le Liechtenstein verse les contributions prévues au ch. 5.1 au milieu de chaque année sur la base des crédits de paiements approuvés; l’année suivante, ces contributions sont ajustées conformément aux résultats effectifs de l’exercice.
+Le Liechtenstein verse les contributions prévues au ch. 5.1 au milieu de chaque
+année sur la base des crédits de paiements approuvés; l’année suivante, ces contributions sont ajustées conformément aux résultats effectifs de l’exercice.
 6. Modifications et évolution
 6.1 Modifications de l’appendice
 Les compléments et modifications concernant la législation agricole pertinente pour
@@ -226,13 +234,6 @@ Le Liechtenstein participera en principe aussi aux futures mesures de la politiq
 agricole suisse. Les Parties contractantes conviennent d’examiner périodiquement,
 dans le cadre de l’évolution de cette politique, les modalités et l’ampleur d’une
 éventuelle participation du Liechtenstein.
-7.2 Echange d’informations
-Les Parties contractantes entretiennent, en relation avec les dispositions du présent
-Echange de notes, un échange régulier d’informations, notamment sur les mesures
-que prend chacune d’entre elles pour l’intégration en aval.
-8. Résiliation
-Le présent Accord peut être résilié en tout temps par chacune des Parties avec un
-délai d’un an.
 
 5
 
@@ -240,30 +241,41 @@ délai d’un an.
 
 Agriculture
 
+7.2 Echange d’informations
+Les Parties contractantes entretiennent, en relation avec les dispositions du présent
+Echange de notes, un échange régulier d’informations, notamment sur les mesures
+que prend chacune d’entre elles pour l’intégration en aval.
+8. Résiliation
+Le présent Accord peut être résilié en tout temps par chacune des Parties avec un
+délai d’un an.
 9. Disposition transitoire
-La participation en ce qui concerne le domaine de l’économie laitière entre en vigueur rétroactivement au 1er janvier 2000. Les prestations dont le Liechtenstein a
+La participation en ce qui concerne le domaine de l’économie laitière entre en
+vigueur rétroactivement au 1er janvier 2000. Les prestations dont le Liechtenstein a
 déjà bénéficié, ou auxquelles il a droit avec effet rétroactif, sont déduites de ses
 contributions.
 Pour 2000, la participation du Liechtenstein s’élève à CHF 298 595.–.
 Pour 2001, la participation du Liechtenstein s’élève à CHF 328 441.–.
 Pour 2002, la participation du Liechtenstein s’élève à CHF 48 100.–. La contribution
-définitive du Liechtenstein sera versée après l’entrée en vigueur de l’échange de notes, en application du ch. 5.2 sur la base des montants budgétaires; elle sera par la
+définitive du Liechtenstein sera versée après l’entrée en vigueur de l’échange de
+notes, en application du ch. 5.2 sur la base des montants budgétaires; elle sera par la
 suite ajustée conformément aux résultats de l’exercice 2002.
 Si le Gouvernement de la Principauté de Liechtenstein approuve ce qui précède, le
 présent Echange de notes et la note de réponse de l’ambassade sont considérés
 comme accord entre la Suisse et la Principauté de Liechtenstein.
-L’accord est appliqué provisoirement depuis le 1er février 2003. Il entrera en vigueur dès que les Parties contractantes auront annoncé l’aboutissement des procédures dans les deux pays.
+L’accord est appliqué provisoirement depuis le 1er février 2003. Il entrera en
+vigueur dès que les Parties contractantes auront annoncé l’aboutissement des procédures dans les deux pays.
 Le département saisit volontiers l’occasion pour assurer l’ambassade de la Principauté de Liechtenstein de sa haute considération.»
 L’ambassade de la Principauté de Liechtenstein a l’honneur d’annoncer au Département fédéral des affaires étrangères l’approbation du Gouvernement de la Principauté de Liechtenstein. La note du département et la présente note de réponse constituent un accord entre la Suisse et la Principauté de Liechtenstein, qui est appliqué
 provisoirement depuis le 1er février 2003. L’accord entrera en vigueur dès que les
 Parties contractantes auront annoncé l’aboutissement des procédures dans les deux
 pays.
-L’ambassade de la Principauté de Liechtenstein saisit volontiers l’occasion pour assurer le Département fédéral des affaires étrangères de sa haute considération.
+L’ambassade de la Principauté de Liechtenstein saisit volontiers l’occasion pour
+assurer le Département fédéral des affaires étrangères de sa haute considération.
 
 6
 
 Mesures de soutien du marché et des prix prises dans le cadre
-de la politique agricole - Ar. avec le Liechtenstein
+de la politique agricole. Ar. avec le Liechtenstein
 
 0.916.051.41
 
@@ -388,11 +400,13 @@ le domaine du lait
 916.350.21
 
 Ordonnance du DFE du 7 décembre 1998
-1999 1220
-concernant le montant des aides pour les produits lai- 2002 1100
-tiers et les dispositions relatives au secteur
-2002 1793
+concernant le montant des aides pour les produits
+laitiers et les dispositions relatives au secteur
 beurrier et à la poudre de lait entier
+
+1999 1220
+2002 1100
+2002 1793
 
 916.350.3
 
@@ -430,11 +444,11 @@ al. 1 et 2, 183 et 187, al. 2 et 3
 2001 1539
 
 Mesures de soutien du marché et des prix prises dans le cadre
-de la politique agricole - Ar. avec le Liechtenstein
+de la politique agricole. Ar. avec le Liechtenstein
 
 0.916.051.41
 
-Annexe
+Annexe7
 Rubrique/ désignation
 
 Taux
@@ -483,6 +497,8 @@ Economie animale
 708.3600.230 Aides à l’exportation pour du bétail d’élevage
 et de rente
 
+7
+
 30
 50
 50
@@ -492,6 +508,9 @@ et de rente
 100
 100
 100
+
+Mise à jour selon l’échange de notes du 30 nov. 2011, en vigueur depuis le 1er janv. 2011
+(RO 2011 6541).
 
 9
 
@@ -543,5 +562,12 @@ Recettes
 100
 84
 100
+
+Forfait pour frais administratifs conformément au ch. 3.3 de l’Accord
+Le Liechtenstein versera un forfait annuel pour frais administratifs, en rapport avec
+la mise en œuvre du présent Accord, d’un montant de CHF 50 000 à partir de
+l’année civile 2012.
+Le prochain examen du forfait pour frais administratifs par les autorités suisses et
+liechtensteinoises compétentes sera effectué pour l’année civile 2016.
 
 10
