@@ -4,8 +4,8 @@ sr: "363"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 title: "Loi fédérale du 20 juin 2003 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Loi sur les profils d'ADN)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-811-20050101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-811-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de personnes inconnues ou disparues
 363
 
 (Loi sur les profils d’ADN)
-du 20 juin 2003 (Etat le 28 décembre 2004)
+du 20 juin 2003 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 119 et 123, al. 1, de la Constitution1,
@@ -32,15 +32,19 @@ Art. 1
 
 Objet et but
 
-1 La présente loi fixe les conditions auxquelles les profils d’ADN:
+1 La présente loi règle:
 
 a.
 
-peuvent être utilisés dans des procédures pénales;
+l’utilisation des profils d’ADN dans des procédures pénales;
 
 b.
 
-peuvent être saisis dans un système d’information fédéral.
+le traitement des profils d’ADN dans un système d’information fédéral;
+
+c.
+
+l’identification, par la comparaison de profils d’ADN, de personnes inconnues, disparues ou décédées, hors d’une procédure pénale. 3
 
 2 Elle vise notamment à accroître l’efficacité des poursuites pénales en permettant:
 
@@ -54,20 +58,15 @@ repérer les groupes de délinquants opérant de manière organisée, les
 criminels en série et les récidivistes,
 3. de contribuer à l’administration des preuves;
 
-b.
-
-la comparaison de profils d’ADN dans le cadre de l’entraide judiciaire et de
-l’entraide administrative en matière de police.
-
-3 La loi règle en outre l’identification par la comparaison de profils d’ADN des per-
-
-sonnes inconnues, disparues ou décédées, hors d’une procédure pénale.
-
 RO 2004 5269
 1
 RS 101
 2
 FF 2001 19
+3
+Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
 
 1
 
@@ -75,6 +74,19 @@ FF 2001 19
 
 Coordination et prestation de service de la police
 
+b.
+
+la comparaison de profils d’ADN dans le cadre de l’entraide judiciaire et de
+l’entraide administrative en matière de police.
+
+3 ...4
+
+Art. 1a5
+
+Champ d’application
+
+Lorsque la poursuite ou le jugement d’une infraction est régi par le code de procédure pénale du 5 octobre 20076, les dispositions de la section 2 de la présente loi
+concernant les procédures pénales ne sont pas applicables.
 Art. 2
 
 Profil d’ADN et but de son utilisation
@@ -119,6 +131,23 @@ lèvement, par exemple un frottis de la muqueuse jugale, peut être effectué au
 d’analyse de l’ADN sur des personnes présentant des caractéristiques spécifiques
 constatées en rapport avec la commission de l’acte, afin d’exclure qu’elles aient pu
 en être les auteurs ou afin de les confondre.
+
+4
+5
+6
+
+2
+
+Abrogé par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars
+2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+Introduit par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs du 20 mars
+2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+RS 312.0
+
+Loi sur les profils d'ADN
+
+363
+
 3 Sous réserve d’une enquête de grande envergure, aucune analyse de l’échantillon
 
 n’est effectuée avant qu’il soit établi que les conditions requises pour la saisie du
@@ -132,33 +161,22 @@ Un profil d’ADN est établi à partir du matériel biologique qui a un rapport
 infraction (traces) ou à partir d’échantillons provenant de personnes décédées si des
 éléments concrets laissent supposer que cette mesure est utile à l’élucidation du
 crime ou du délit.
-
-2
-
-Loi sur les profils d'ADN
-
 Art. 5
-
-363
 
 Prélèvement des échantillons et analyse de l’ADN
 des personnes condamnées
 
 Immédiatement après l’entrée en force du jugement, un échantillon peut être prélevé
 et un profil d’ADN établi sur les personnes:
-a.
-
-qui ont été condamnées pour la commission intentionnelle d’un crime à une
-peine privative de liberté de plus d’une année;
-
+a.7 qui ont été condamnées à une peine privative de liberté ou à une privation de
+liberté de plus d’une année pour un crime commis intentionnellement;
 b.
 
 qui ont été condamnées pour un crime ou un délit commis intentionnellement contre la vie et l’intégrité corporelle ou contre l’intégrité sexuelle;
 
-c.
-
-contre lesquelles une mesure ou l’internement a été prononcé.
-
+c.8 contre lesquelles une mesure thérapeutique (art. 59 à 63 CP9), l’internement
+(art. 64 CP) ou le placement (art. 15 du droit pénal des mineurs du 20 juin
+2003, DPMin10) a été prononcé.
 Art. 6
 
 Identification en dehors d’une procédure pénale
@@ -180,6 +198,28 @@ trouble psychique ou d’une altération de la conscience.
 3 Le matériel biologique de personnes disparues peut être analysé en prévision de
 
 leur identification.
+7
+
+8
+
+9
+10
+
+Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+RS 311.0
+RS 311.1
+
+3
+
+363
+
+Coordination et prestation de service de la police
+
 4 Les profils d’ADN de parents présumés d’une personne à identifier ne peuvent être
 
 établis à des fins de comparaison qu’avec leur consentement écrit.
@@ -215,12 +255,6 @@ b.
 le prélèvement invasif d’échantillons et leur analyse pour l’établissement
 d’un profil d’ADN.
 
-3
-
-363
-
-Coordination et prestation de service de la police
-
 4 L’autorité de jugement décide du prélèvement d’échantillons et de leur analyse
 pour l’établissement d’un profil d’ADN de personnes condamnées (art. 5).
 5 Si une autre autorité est compétente pour une identification au sens de l’art. 6,
@@ -251,7 +285,14 @@ digitales).
 
 res à l’établissement du profil d’ADN et à la détermination de sa valeur probante,
 comme celles qui concernent la race de la personne en cause, le lieu où a été commise l’infraction ou celui où les traces ont été trouvées.
+
+4
+
+Loi sur les profils d'ADN
+
 Art. 9
+
+363
 
 Destruction des échantillons
 
@@ -282,10 +323,6 @@ d’ADN remplit les exigences de qualité nécessaires à sa saisie dans le syst
 d’information fondé sur les profils d’ADN (art. 10 à 13), mais au plus tard trois mois
 après l’avoir réceptionné.
 
-4
-
-Loi sur les profils d'ADN
-
 Section 4
 
 Système d’information fondé sur les profils d’ADN
@@ -293,8 +330,6 @@ Système d’information fondé sur les profils d’ADN
 Art. 10
 
 Principe
-
-363
 
 1 Le système d’information fondé sur les profils d’ADN permet d’effectuer la com-
 
@@ -342,6 +377,12 @@ réalisée, les profils d’ADN transmis de l’étranger dans le cadre de la co
 internationale et utilisés dans des procédures en Suisse (art. 13).
 4 Ne sont pas saisis dans le système d’information les profils d’ADN:
 
+5
+
+363
+
+Coordination et prestation de service de la police
+
 a.
 
 des victimes identifiées (art. 3, al. 1, let. b);
@@ -366,19 +407,13 @@ e.
 
 des personnes impliquées dans une procédure qui s’est conclue par un nonlieu.
 
-5
-
-363
-
-Coordination et prestation de service de la police
-
 Art. 12
 
 Autorités fédérales responsables
 
 1 Le Conseil fédéral désigne l’office fédéral responsable du système d’information
 
-(office) selon la loi fédérale du 19 juin 1992 sur la protection des données3.
+(office) selon la loi fédérale du 19 juin 1992 sur la protection des données11.
 2 Les laboratoires reconnus peuvent être raccordés en ligne au système d’infor-
 
 mation. Le département décide du raccordement.
@@ -389,7 +424,7 @@ Collaboration internationale
 1 L’office
 
 peut, dans les limites de la collaboration avec Interpol prévue aux
-art. 351ter et 351quinquies du code pénal (CP)4, transmettre les demandes de comparaison de profils d’ADN émanant de l’étranger et présenter les requêtes suisses à des
+art. 351ter et 351quinquies du code pénal (CP)12, transmettre les demandes de comparaison de profils d’ADN émanant de l’étranger et présenter les requêtes suisses à des
 autorités étrangères.
 2 La collaboration internationale est subordonnée au respect des principes applica-
 
@@ -412,24 +447,8 @@ d’information fondé sur les profils d’ADN.
 
 processus. L’office est seul autorisé à effectuer ce lien.
 
-Section 6
-
-Protection des données
-
-Art. 15
-
-Droit d’être renseigné
-
-1 L’autorité qui ordonne la mesure informe la personne en cause, avant le prélève-
-
-ment, de la saisie de son profil d’ADN dans le système d’information, de son droit
-d’être renseignée et des conditions requises pour que les données soient effacées.
-2 Toute personne a le droit de demander à l’office si un profil d’ADN a été saisi sous
-
-son nom dans le système d’information.
-
-3
-4
+11
+12
 
 6
 
@@ -438,17 +457,32 @@ RS 311.0
 
 Loi sur les profils d'ADN
 
+Section 6
+
+Protection des données
+
+Art. 15
+
+Droit d’être renseigné
+
 363
 
+1 L’autorité qui ordonne la mesure informe la personne en cause, avant le prélève-
+
+ment, de la saisie de son profil d’ADN dans le système d’information, de son droit
+d’être renseignée et des conditions requises pour que les données soient effacées.
+2 Toute personne a le droit de demander à l’office si un profil d’ADN a été saisi sous
+
+son nom dans le système d’information.
 3 Le droit d’être renseigné de même que les cas dans lesquels la communication de
 
 renseignements peut être refusée, restreinte ou différée sont régis par les art. 8 et 9
-de la loi fédérale du 19 juin 1992 sur la protection des données5.
+de la loi fédérale du 19 juin 1992 sur la protection des données13.
 Art. 16
 
 Effacement des profils d’ADN de personnes
 
-1 L’office efface les profils d’ADN de personnes établis en vertu des art. 3 et 5:
+1 L’office efface les profils d’ADN établis en vertu des art. 3 et 5: 14
 
 a.
 
@@ -467,16 +501,52 @@ d.
 
 un an après le non-lieu;
 
-e.
+e.15 cinq ans après l’expiration du délai d’épreuve en cas de sursis ou de sursis
+partiel à l’exécution de la peine;
+f.16 cinq ans après le paiement d’une peine pécuniaire ou la cessation d’un travail d’intérêt général ou cinq ans après l’exécution d’une peine de substitution;
+g.17 cinq ans après une réprimande, le paiement d’une amende ou la fin d’une
+prestation personnelle au sens des art. 22 à 24 DPMin18;
 
-cinq ans après l’expiration du délai d’épreuve en cas de sursis à l’exécution
-de la peine;
+13
+14
 
-f.
+15
 
-cinq ans après le paiement d’une peine pécuniaire ou après la cessation d’un
-travail d’intérêt général.
+16
 
+17
+
+18
+
+RS 235.1
+Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+RS 311.1
+
+7
+
+363
+
+Coordination et prestation de service de la police
+
+h.19 cinq ans après l’expiration du délai d’épreuve en cas de sursis à l’exécution
+d’une amende, d’une prestation personnelle ou d’une privation de liberté au
+sens de l’art. 35 DPMin;
+i.20 cinq ans après l’exécution d’une mesure de protection au sens des art. 12
+à 14 DPMin;
+j.21 dix ans après l’exécution d’une privation de liberté au sens de l’art. 25
+DPMin;
+k.22 dix ans après la cessation d’un placement au sens de l’art. 15 DPMin.
 2 Dans les cas visés à l’al. 1, let. c et d, le profil d’ADN n’est pas effacé lorsque
 
 l’acquittement ou le non-lieu a été décidé pour cause d’irresponsabilité de l’auteur.
@@ -492,22 +562,12 @@ Art. 17
 
 Effacement soumis à autorisation
 
-1 Dans les cas visés à l’art. 16, al. 1, let. e et f, et 4, l’office soumet l’effacement à
+1 Dans les cas visés à l’art. 16, al. 1, let. e à k, et 4, l’office soumet l’effacement à
 
-l’approbation de l’autorité judiciaire compétente. Celle-ci peut refuser s’il subsiste
+l’approbation de l’autorité judiciaire compétente.23 Celle-ci peut refuser s’il subsiste
 un soupçon concret relatif à un crime ou à un délit non prescrit ou s’il y a lieu de
 craindre une récidive.
 2 L’office peut renoncer à demander l’approbation d’une autorité étrangère.
-
-5
-
-RS 235.1
-
-7
-
-363
-
-Coordination et prestation de service de la police
 
 Art. 18
 
@@ -516,6 +576,39 @@ d’échantillons prélevés sur des personnes décédées
 
 L’office efface les profils d’ADN établis en vertu de l’art. 4 à partir de traces et
 d’échantillons prélevés sur des personnes décédées:
+
+19
+
+20
+
+21
+
+22
+
+23
+
+8
+
+Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+Introduite par le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+Nouvelle teneur selon le ch. 3 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+
+Loi sur les profils d'ADN
+
+363
+
 a.
 
 à la demande de l’autorité qui a ordonné la mesure; celle-ci exige
@@ -557,9 +650,6 @@ Art. 22
 Exécution par la Confédération
 
 Le Conseil fédéral édicte les dispositions d’exécution réglant notamment:
-
-8
-
 a.
 
 le traitement des données conformément à la présente loi, notamment la
@@ -585,17 +675,19 @@ f.
 
 la saisie des profils d’ADN établis à l’étranger.
 
-Loi sur les profils d'ADN
-
-Art. 23
+9
 
 363
+
+Coordination et prestation de service de la police
+
+Art. 23
 
 Dispositions transitoires
 
 1 La présente loi s’applique également aux profils d’ADN déjà saisis dans le système
 
-d’information conformément à l’ordonnance du 31 mai 2000 sur le système d’information fondé sur les profils d’ADN (ordonnance ADNS)6.
+d’information conformément à l’ordonnance du 31 mai 2000 sur le système d’information fondé sur les profils d’ADN (ordonnance ADNS)24.
 2 La reconnaissance provisoire des laboratoires accordée en vertu de l’art. 20 de
 
 l’ordonnance ADNS a effet pendant deux ans à compter de l’entrée en vigueur de la
@@ -603,8 +695,8 @@ présente loi.
 3 Un échantillon peut être prélevé ainsi qu’une analyse de l’ADN établie et saisie
 
 dans le système d’information de personnes qui, avant l’entrée en vigueur de la présente loi, ont été condamnées à une peine privative de liberté sans sursis de plus
-d’une année, ou contre lesquelles une mesure privative de liberté prévue aux art. 42,
-43 ou 100bis CP7 a été prononcée, tant que dure la peine privative de liberté ou la
+d’une année, ou contre lesquelles une mesure privative de liberté prévue aux art. 59,
+61 ou 64 CP25 a été prononcée, tant que dure la peine privative de liberté ou la
 mesure privative de liberté, mais au plus tard jusqu’à un an après l’entrée en vigueur
 de la présente loi.
 Art. 24
@@ -614,21 +706,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 20058
+Date de l’entrée en vigueur: 1er janvier 200526
 
-6
-7
-8
-
-RS 361.1
-RS 311.0; à l’entrée en vigueur de la mod. du 13 déc. 2002 du CP
-(FF 2002 7658), «art. 42, 43 ou 100bis» est remplacé par «art. 59, 61 ou 64».
-ACF du 3 déc. 2004 (RO 2004 5277).
-
-9
-
-363
+24
+25
+26
 
 10
 
-Coordination et prestation de service de la police
+RS 361.1
+RS 311.0
+ACF du 3 déc. 2004
