@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.13"
 title: "Arrêté concernant les dispositifs d'alarme contre les agressions, l'effraction et le vol"
 lang: "fr"
-version: "2007-03-14"
-source: "https://www.lexfind.ch/tolv/59221/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59223/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11209"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les dispositifs d'alarme
 contre les agressions, l'effraction et le vol
 
 Etat au
-14 mars 2007
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police cantonale, du 23 mars 19881);
@@ -72,7 +73,9 @@ extérieure
 Art. 5 1Les dispositifs acoustiques et optiques sont montés sur des
 installations fixes placées à l'extérieur des bâtiments.
 
-FO 2004 No 21
+o
+
+FO 2004 N 21
 1)
 RLN XII 373; actuellement L du 20 février 2007 (RSN 561.1)
 2)
@@ -258,8 +261,7 @@ police locale d'une des deux villes énumérées à l'article 9, alinéa 1.
 2
 
 Les décisions du Département de la justice, de la sécurité et des finances et
-du Conseil communal peuvent faire l'objet d'un recours au Tribunal
-administratif.
+du Conseil communal peuvent faire l'objet d'un recours au Tribunal cantonal.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
@@ -304,7 +306,10 @@ neuchâteloise.
 
 6)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 14 mars 2007 (FO 2007 N° 21)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 14 mars 2007 (FO 2007 N° 21) et A
+er
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+7)
 RSN 152.130
 8)
 RSN 164.11
@@ -312,6 +317,5 @@ RSN 164.11
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 14 mars 2007 (FO 2007 N° 21)
 10)
 RLN XV 165
-7)
 
 4
