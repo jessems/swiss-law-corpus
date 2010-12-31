@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 43"
 title: "Loi d’application de la loi fédérale sur l’acquisition d’immeubles par des personnes à l’étranger"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/176957/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176958/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31556"
 format: "pdf"
 ---
@@ -65,12 +65,12 @@ Art. 8 Autorité de première instance
 l’autorisation, ainsi que sur la révocation d’une autorisation ou d’une charge.
 2 L’autorité cantonale compétente est également chargée de contrôler régulièrement l’affectation de l’immeuble, ainsi que le respect des conditions et des charges, postérieurement à
 l’octroi de l’autorisation.
-Art. 9 Autorité habilitée à recourir
-Le procureur général est l’autorité habilitée à recourir, à requérir la révocation d’une autorisation, à ordonner l’ouverture d’une procédure pénale et à agir en cessation de l’état illicite.
+Art. 9 (6) Autorité habilitée à recourir
+Le Ministère public est l’autorité habilitée à recourir, à requérir la révocation d’une autorisation, à ordonner l’ouverture d’une procédure pénale et à agir en cessation de l’état illicite.
 Art. 10 Autorité de recours
-1 Le Tribunal administratif est l’autorité cantonale de recours.
-2 Il constate d’office les faits.
-3 Il connaît de la violation du droit, y compris l’excès et l’abus de pouvoir d’appréciation. Le grief tiré de l’inopportunité de la décision attaquée est irrecevable.
+1 La chambre administrative de la Cour de justice (7) est l’autorité cantonale de recours.
+2 Elle constate d’office les faits.
+3 Elle connaît de la violation du droit, y compris l’excès et l’abus de pouvoir d’appréciation. Le grief tiré de l’inopportunité de la décision attaquée est irrecevable.
 
 Chapitre IV Procédure
 Section 1 Dispositions générales
@@ -196,9 +196,13 @@ Entrée en vigueur
 
 17.11.2006
 18.09.2008
+26.09.2010
+01.01.2011
 
 27.01.2007
 01.01.2009
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : 27
@@ -209,3 +213,5 @@ a. : 4/1d
 a. : 2/b, section 2 du chap. II, 5-7
 4. a. : 26
 5. a. : 22
+6. n.t. : 9
+7. n.t. : rectification selon 7C/1, B 2 05 (10/1)
