@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/121634/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121641/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -335,8 +335,8 @@ Burgergemeinde Bern werden von der Oberwaisenkammer beurteilt.
 3 Beschwerdeentscheide des Regierungsstatthalters oder der Regierungsstatthalterin oder der
 
 Oberwaisenkammer können von der betroffenen oder einer ihr nahestehenden Person innert zehn Tagen
-an den Appellationshof des Obergerichts weitergezogen werden. Für das Verfahren gilt Artikel 23a des
-Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches [BSG
+an das Obergericht [Fassung vom 27. 10. 2010] weitergezogen werden. Für das Verfahren gilt Artikel 23a
+des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches [BSG
 211.1] sinngemäss. [Fassung vom 14. 3. 1995]
 4. Rechtsschutz bei fürsorgerischer Freiheitsentziehung
 4.1 Rekurs
@@ -362,24 +362,7 @@ Präsidium
 Das Obergericht bezeichnet aus seinen Mitgliedern und Ersatzmitgliedern den Präsidenten oder die
 Präsidentin und die Vizepräsidenten oder Vizepräsidentinnen der Rekurskommission.
 Art. 38
-Fachrichter und Fachrichterinnen
-1 Die Fachrichter und Fachrichterinnen werden vom Grossen Rat für eine Amtsdauer von vier Jahren
-
-gewählt. Die Ersatzwahlen werden für den Rest der Amtsdauer vorgenommen.
-2 Wenigstens drei Fachrichter oder Fachrichterinnen müssen im Kanton Bern zur Berufsausübung
-
-zugelassene Ärzte oder Ärztinnen sein, wovon wenigstens zwei Spezialärzte oder Spezialärztinnen für
-Psychiatrie und Psychotherapie.
-3 Wenigstens zwei Fachrichter oder Fachrichterinnen müssen über eine anerkannte Ausbildung in
-
-Sozialarbeit verfügen, wovon mindestens eine oder einer mit Erfahrung in der Behandlung und Beratung
-Suchtkranker.
-4 Wenigstens ein Fachrichter oder eine Fachrichterin muss über eine besondere Ausbildung und
-
-Erfahrung in der Behandlung oder Betreuung psychisch kranker oder verhaltensschwieriger Kinder und
-Jugendlicher verfügen.
-5 ... [Aufgehoben am 28. 3. 2006]
-
+... [Aufgehoben am 11. 6. 2009]
 Art. 39
 Wählbarkeit als Fachrichter oder Fachrichterin
 1 Wählbar als Fachrichter oder Fachrichterin sind die im Kantonsgebiet wohnhaften, stimmberechtigten
@@ -390,31 +373,12 @@ Suchtkranker, Verwahrloster oder verhaltensschwieriger Kinder und Jugendlicher v
 2 Die Mitglieder der Rekurskommission sollen sowohl die deutsche wie auch die französische Sprache
 
 kennen. Im Präsidium der Rekurskommission sind beide Sprachen als Muttersprache vertreten.
-Art. 40
-Spruchbehörde
-1 Als Spruchbehörde besteht die Rekurskommission aus einem Mitglied des Präsidiums, das den Vorsitz
-
-führt, sowie zwei Fachrichtern oder Fachrichterinnen.
-2 Die Bezeichnung des oder der Vorsitzenden richtet sich nach der in der Sache zur Anwendung
-
-gelangenden Gerichtssprache. Die Mitglieder des Präsidiums vertreten sich gegenseitig.
-3 Bei den Beratungen und Abstimmungen haben sämtliche Mitglieder der Spruchbehörde mitzuwirken.
-
-Art. 41
-Sekretariat, Geschäftsreglement
-1 Das Sekretariat der Rekurskommission wird durch das Obergericht besorgt.
-2 Die Rekurskommission ordnet ihren Geschäftsgang in einem Reglement.
-
-Art. 42
-Taggelder und Entschädigungen
-Die Fachrichter und Fachrichterinnen sowie die dem Präsidium der Rekurskommission angehörenden
-Ersatzmitglieder des Obergerichts beziehen Taggelder und Reiseentschädigungen, welche durch Dekret
-des Grossen Rates bestimmt werden.
+Art. 40 bis Art. 42
+... [Aufgehoben am 11. 6. 2009]
 4.3 Verfahren vor der Rekurskommission
 Art. 43
 Dringliche Behandlung, Erledigung durch den Vorsitzenden oder die Vorsitzende
 1 Die Rekurse sind dringlich zu behandeln.
-
 2 Der oder die Vorsitzende erledigt als Einzelrichter oder als Einzelrichterin Rekurse, die zurückgezogen
 
 oder gegenstandslos werden oder auf die offensichtlich nicht eingetreten werden kann.
@@ -532,7 +496,6 @@ Inkrafttreten
 Dieses Gesetz tritt nach seiner Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu
 bestimmenden Zeitpunkt in Kraft.
 Bern, 22. November 1989
-
 Im Namen des Grossen Rates
 Der Präsident: Krebs
 Der Staatsschreiber: Nuspliger
@@ -561,9 +524,15 @@ Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
 28.3.2006 G
 über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
 2010
+
 11.3.2007 G
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
 22.11.2007 G
 BAG 08–48, in Kraft am 1. 7. 2008
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+11.6.2009 G
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
+am 1. 1. 2011
+27.10.2010 V
+BAG 10–109, in Kraft am 1. 1. 2011

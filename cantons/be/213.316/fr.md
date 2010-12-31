@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/121634/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -333,9 +333,9 @@ recours devant le préfet contre les décisions rendues par l'autorité tutélai
 des autorités tutélaires de la commune bourgeoise de Berne.
 3 La personne en cause ou une personne qui lui est proche dispose d'un délai de dix jours pour attaquer
 
-les décisions sur recours rendues par le préfet ou la Chambre des orphelins devant la Cour d'appel de la
-Cour suprême. L'article 23a de la loi du 28 mai 1911 sur l'introduction du Code civil suisse [RSB 211.1] est
-applicable par analogie à la procédure. [Teneur du 14. 3. 1995]
+les décisions sur recours rendues par le préfet ou la Chambre des orphelins devant la Cour suprême
+[Teneur du 27. 10. 2010] . L'article 23a de la loi du 28 mai 1911 sur l'introduction du Code civil suisse [RSB
+211.1] est applicable par analogie à la procédure. [Teneur du 14. 3. 1995]
 4. Voies de recours en cas de privation de liberté à des fins d'assistance
 4.1 Recours
 Art. 34
@@ -360,23 +360,7 @@ Présidence
 La Cour suprême désigne parmi ses membres et membres suppléants le président ou la présidente ainsi
 que les vice-présidents ou vice-présidentes.
 Art. 38
-Juges spécialisés
-1 Les juges spécialisés, hommes ou femmes, sont élus par le Grand Conseil pour une période de fonction
-
-de quatre ans. Des élections complémentaires sont organisées pour le reste de la période de fonction.
-2 Trois juges spécialisés au moins doivent être des médecins autorisés à exercer dans le canton de
-
-Berne, deux d'entre eux au moins devant être spécialisés en psychiatrie et psychothérapie.
-3 Deux juges spécialisés au moins doivent disposer d'une formation reconnue en matière d'assistance
-
-sociale; l'un des deux au moins doit avoir de l'expérience quant au traitement à faire suivre à des
-personnes alcooliques ou toxicomanes et quant aux conseils à leur donner.
-4 Un juge spécialisé au moins doit disposer d'une formation et d'une expérience particulières en matière
-
-de traitement ou d'encadrement d'enfants et adolescents malades psychiquement ou présentant des
-troubles du comportement.
-5 ... [Abrogé le 28. 3. 2006]
-
+... [Abrogé le 11. 6. 2009]
 Art. 39
 Eligibilité en qualité de juges spécialisés
 1 Est éligible comme juge spécialisé, tout citoyen ou toute citoyenne suisse ayant le droit de vote, dont le
@@ -389,31 +373,12 @@ comportement.
 
 présidence de la commission de recours doit compter des membres francophones et des membres
 germanophones.
-Art. 40
-Autorité de jugement
-1 Pour statuer, la commission de recours se compose d'un membre de la présidence qui dirige les débats
-
-et de deux juges spécialisés.
-2 La désignation du juge dirigeant les débats est fonction de la langue utilisée dans la cause. Les
-
-membres de la présidence se suppléent.
-3 Tous les membres de l'autorité de jugement doivent participer aux délibérations et au vote.
-
-Art. 41
-Secrétariat, règlement des affaires
-1 Le secrétariat de la commission de recours est assuré par la Cour suprême.
-2 La commission de recours fixe le déroulement de ses affaires dans un règlement.
-
-Art. 42
-Indemnités journalières et de déplacement
-Les juges spécialisés ainsi que les membres suppléants de la Cour suprême faisant partie de la
-présidence de la commission de recours perçoivent des indemnités journalières et de déplacement fixées
-par décret du Grand Conseil.
+Art. 40 à 42
+... [Abrogés le 11. 6. 2009]
 4.3 Procédure devant la commission de recours
 Art. 43
 Traitement d'urgence, liquidation par le juge dirigeant les débats
 1 Les recours doivent être traités d'urgence.
-
 2 Le juge dirigeant les débats liquide en qualité de juge unique les recours retirés, devenus sans objet ou
 
 manifestement irrecevables.
@@ -442,6 +407,7 @@ Attribution d'une assistance juridique
 1 La commission de recours ou le juge dirigeant les débats attribue d'office ou sur requête un avocat ou
 
 une avocate à la personne en cause si celle-ci est mineure ou incapable de défendre ses droits.
+
 2 Il n'est pas attribué d'assistance juridique à la personne en cause s'il est établi que sa défense est
 
 assurée d'une manière suffisante par son représentant légal ou sa représentante légale ou par la
@@ -470,7 +436,6 @@ Art. 50
 2 Si elle n'est pas en mesure de les payer, ils sont pris en charge par la collectivité publique tenue de
 
 verser l'aide sociale. [Teneur du 11. 6. 2001]
-
 3 Les frais qu'assume la collectivité publique en application de l'alinéa 2 sont assimilés à de l'aide
 
 matérielle et admis en tant que tels à la compensation des charges au sens de la législation sur l'aide
@@ -500,6 +465,7 @@ Disposition transitoire
 1 Lors de l'entrée en vigueur de la présente loi, toute mesure existante ayant été ordonnée en vertu de
 
 l'ancien droit reste en vigueur pour autant que la présente loi connaisse également la mesure en question.
+
 2 La modification et la levée des mesures sont régies par le nouveau droit.
 
 Art. 54
@@ -535,7 +501,6 @@ Au nom du Grand Conseil,
 le président: Krebs
 le chancelier: Nuspliger
 Approuvée par le Conseil fédéral le 25 juin 1990.
-
 ACE no 3269 du 12 septembre 1990: entrée en vigueur le 1er janvier 1991
 Appendice
 22.11.1989 L
@@ -560,9 +525,16 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 [ACE no 1248 du 1. 7. 2009]
 
 11.3.2007 L
+
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
 22.11.2007 L
 ROB 08–48; en vigueur dès le 1. 7. 2008
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+11.6.2009 L
+ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
+vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
+27.10.2010 O
+ROB 10–109; O sur les adaptations de lois relevant de la technique législative dans le cadre de la
+réorganisation de l'administration de la justice et des tribunaux; en vigueur dès le 1. 1. 2011
