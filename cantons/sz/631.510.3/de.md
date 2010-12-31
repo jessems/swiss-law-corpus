@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.3"
 title: "Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2009-04-02"
-source: "https://www.lexfind.ch/tolv/82619/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16753"
 format: "pdf"
 ---
@@ -25,57 +25,50 @@ Art. 1
 
 Geltungsbereich
 
-1
 Dieses Reglement regelt das Verfahren für die Aufnahme von Bewerberinnen
 und Bewerbern in die Grundausbildungen an der Pädagogischen Hochschule
 Zentralschweiz.
 2
 Ein Aufnahmeentscheid berechtigt grundsätzlich zum Studium an allen Teilschulen der PHZ.
+1
 
-Art. 2
+Art. 2 2
 
 Aufnahmekommission
 
-1
-Die Direktionskonferenz setzt eine Aufnahmekommission ein, die sich aus
-Dozierenden der Teilschulen der PHZ und einer angemessenen Vertretung der
-Abgeberschulen zusammensetzt.
-2
-Die Aufnahmekommission
-a) ist zuständig für die gemeinsame Planung und Durchführung des Aufnahmeverfahrens an allen Teilschulen der PHZ,
-b) steht der Direktion PHZ in Fragen der Aufnahmepraxis beratend zur Seite
-und
-c) kann der Direktion PHZ bezüglich konkreter Aufnahmen Anträge stellen.
-3
-Die Direktionskonferenz regelt die Organisation und die Zusammensetzung der
-Aufnahmekommission in einem Geschäftsreglement.
-
-Art. 3
+Die Verantwortlichen für die Aufnahmeverfahren an den Teilschulen treffen sich
+mindestens einmal pro Jahr oder nach Bedarf mit dem Ziel der Koordination von
+Aufnahmeverfahren bezüglich Termine und Fristen sowie der Festlegung einer
+möglichst einheitlichen Aufnahmepraxis.
+Art. 3 3
 
 Termine und Fristen
 
-Die Direktion legt die Termine für die Anmeldung zum Studium, für die Anmeldung zur Eintrittsprüfung sowie für die Durchführung der Eintrittsprüfung fest
-und publiziert sie in allen Konkordatskantonen.
-Art. 4
+Die Direktionskonferenz legt die Termine für die Anmeldung zum Studium, für
+die Anmeldung zur Eintrittsprüfung sowie für die Durchführung der Eintrittsprüfung fest und sorgt für die Publikation in allen Konkordatskantonen.
+Art. 4 4
 
 Information der Öffentlichkeit
 
-Die Direktion ist verantwortlich für die Information der Öffentlichkeit über die
-Aufnahmevoraussetzungen und das Aufnahmeverfahren.
+Die Teilschulen sind in koordinierender Absprache in der Direktionskonferenz
+verantwortlich für die Information der Öffentlichkeit über die Aufnahmevoraussetzungen und das Aufnahmeverfahren.
 2
-Sie sorgt für eine angemessene Information der Abgeberschulen.
+Sie sorgen für eine angemessene Information der Abgeberschulen.
 1
 
-SRSZ 1.2.2010
+Art. 5 5
+
+Anmeldung
+
+Die Anmeldung zum PHZ-Studium ist an diejenige Teilschule zu richten, an
+welcher man das Studium zu absolvieren beabsichtigt.
+1
+
+SRSZ 1.2.2011
 
 1
 
 631.510.3
-Art. 5
-
-Anmeldung
-
-Die Anmeldung zum PHZ-Studium ist an die Direktion zu richten.
 Die Anmeldung erfolgt mit dem ordentlichen Anmeldeformular. Beizulegen
 sind:
 a) ein Lebenslauf mit vollständiger Darstellung des bisherigen Bildungsgangs
@@ -83,7 +76,6 @@ und der beruflichen Tätigkeiten und
 b) ein Dossier mit den Nachweisen über erworbene Qualifikationen.
 3
 In begründeten Fällen kann ein ärztliches Zeugnis angefordert werden.
-1
 2
 
 Art. 6
@@ -92,14 +84,14 @@ Aufnahme mit Karenzfrist
 
 Wer an einer anderen Pädagogischen Hochschule oder vergleichbaren Lehrerbildungsinstitution infolge Nichtbestehens von Prüfungen endgültig vom Weiterstudium ausgeschlossen worden ist, wird erst nach einer zweijährigen Karenzfrist
 zu einem PHZ-Studium zugelassen.
-Art. 7
+Art. 7 6
 
 Aufnahmeentscheid
 
-Die Direktorin oder der Direktor entscheidet über die Aufnahme in eine Grundausbildung an der PHZ. Die Aufnahmekommission kann der Direktion PHZ
-bezüglich konkreter Aufnahmen Anträge stellen.
+Die Rektorin oder der Rektor der Teilschule entscheidet über die Aufnahme in
+eine Grundausbildung.
 II. Aufnahmevoraussetzungen
-Art. 8 2
+Art. 8 7
 
 Aufnahmevoraussetzungen Studiengang Kindergarten/Unterstufe
 und Primarstufe
@@ -120,19 +112,20 @@ Arbeitserfahrung,
 - ein Diplom einer anerkannten Handelsmittelschule mit mindestens dreijähriger Berufserfahrung,
 - ein EDK-anerkanntes Lehrdiplom für den Kindergarten oder ein EDKanerkanntes Fachlehrdiplom,
 - einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
+werden zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die
+Primarstufe zugelassen, sofern sie vor Studienbeginn ein erweitertes Aufnahmeverfahren gemäss Art. 14 bis 18 mit einer Eintrittsprüfung als Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik bestehen.
 1
 
 2
 
 631.510.3
-werden zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die
-Primarstufe zugelassen, sofern sie vor Studienbeginn ein erweitertes Aufnahmeverfahren gemäss Art. 14 bis 18 mit einer Eintrittsprüfung als Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik bestehen.
-3
 Die Aufnahme in ein Diplomerweiterungsstudium für die Primarstufe setzt ein
 von der EDK anerkanntes Lehrdiplom für die Primarstufe (Bachelor-Abschluss)
 voraus. Für die Erweiterungsfächer Französisch, Englisch sowie Ethik und Religion werden auch Lehrpersonen mit einem EDK-anerkannten seminaristischen
 Lehrdiplom für die Primarstufe zugelassen.
-Art. 9 3
+3
+
+Art. 9 8
 
 Aufnahmevoraussetzungen Studiengang Sekundarstufe I
 
@@ -160,25 +153,17 @@ Die Aufnahme in ein Diplomerweiterungsstudium für die Sekundarstufe I setzt
 ein von der EDK anerkanntes Lehrdiplom für die Sekundarstufe I oder ein Fachlehrdiplom für die Sekundarstufe II mit Unterrichtsberechtigung für die Sekundarstufe I voraus.
 1
 
-Art. 10
+Art. 10 9
 
 Aufnahmevoraussetzungen Studiengang Schulische Heilpädagogik
 
 Die Aufnahme in die Ausbildung zur Lehrperson in Schulischer Heilpädagogik
 setzt voraus:
-a) ein anerkanntes Diplom für den Unterricht an Regelklassen der Vor- oder
+a) ein anerkanntes Diplom für den Unterricht in die Regelklassen der Vor- oder
 Volksschulstufe,
 b) mindestens zwei Jahre unterrichtspraktische Erfahrung im Umfang von
-jährlich mindestens 50 Prozent Beschäftigungsgrad an Regelklassen der Voroder Volksschulstufe,
-SRSZ 1.2.2010
-
-3
-
-631.510.3
-c) im Teilzeitstudium in der Regel ein bei Studienbeginn bestehendes Anstellungsverhältnis im heilpädagogischen Bereich und
-d) das erfolgreiche Durchlaufen eines von der Leiterin oder dem Leiter des
-Studiengangs durchgeführten Aufnahmeverfahrens, insbesondere bestehend
-aus einem Bewerbungsschreiben gemäss den Vorgaben der Studiengangleitung und einem Aufnahmegespräch.
+jährlich mindestens 50 Prozent Beschäftigungsgrad an Regelklassen der Voroder Volksschulstufe und
+c) im Teilzeitstudium in der Regel ein bei Studienbeginn bestehendes Anstellungsverhältnis im heilpädagogischen Bereich.
 Art. 11
 
 Arbeits- und Berufserfahrung
@@ -186,6 +171,11 @@ Arbeits- und Berufserfahrung
 Die Arbeits- und Berufserfahrung gemäss Art. 8 Abs. 2 und 9 Abs. 2 wird auf
 der Basis einer Vollzeitanstellung berechnet. Ausgewiesene kontinuierliche
 Familienarbeit wird zur Hälfte angerechnet.
+SRSZ 1.2.2011
+
+3
+
+631.510.3
 Art. 12
 
 Ausländische Vorbildung
@@ -214,10 +204,7 @@ ist,
 c) den Besuch der festgelegten Module im Rahmen des Vorbereitungskurses
 und
 d) das erfolgreiche Absolvieren einer Eintrittsprüfung.
-4
-
-631.510.3
-Art. 15
+Art. 15 10
 
 Beratungs- und Zuweisungsgespräch
 
@@ -231,10 +218,12 @@ a) in welchen Fachbereichen die aufgrund der Vorbildung ausgewiesenen Kompetenze
 b) in welchen Fachbereichen eine Eintrittsprüfung zu absolvieren ist und
 c) welcher Vorbereitungskurs zu besuchen ist.
 3
-Der Direktor/die Direktorin erlässt unter Einbezug der Teilschulen und der
-Abgeberschulen verbindliche Richtlinien über die Anerkennung der Vorleistungen in einzelnen Fachbereichen.
+Die Direktionskonferenz erlässt unter Einbezug der Abgeberschulen verbindliche Richtlinien über die Anerkennung der Vorleistungen in einzelnen Fachbereichen.
 
-Art. 16
+4
+
+631.510.3
+Art. 16 11
 
 Vorbereitungskurse
 
@@ -242,14 +231,13 @@ Der Vorbereitungskurs dient der Vorbereitung auf die Eintrittsprüfung.
 Der Besuch des Vorbereitungskurses und das Ablegen der im Kurs verlangten
 Leistungsnachweise ist in denjenigen Fachbereichen, in denen eine Eintrittsprüfung absolviert werden muss, zwingend.
 3
-Der Direktor/die Direktorin ist verantwortlich für die Durchführung der Vorbereitungskurse.
+Die Teilschulen sind verantwortlich für die Durchführung der Vorbereitungskurse.
 4
 Ein Vorbereitungskurs, der bis zu einem Monat nach Beginn abgebrochen wird,
 gilt als nicht besucht und kann wiederholt werden. Wird ein Vorbereitungskurs
 zu einem späteren Zeitpunkt abgebrochen, gilt er als nicht bestanden und kann
-nicht mehr wiederholt werden. Bei wichtigen Gründen (z. B. Mutterschaft oder
-Krankheit) kann die Direktorin oder der Direktor Ausnahmen bewilligen. Die
-Kursgebühr wird in keinem Fall zurückerstattet.
+nicht mehr wiederholt werden. Bei wichtigen Gründen (z.B. Mutterschaft oder
+Krankheit) kann die Rektorin oder der Rektor der Teilschule Ausnahmen bewilligen. Die Kursgebühr wird in keinem Fall zurückerstattet.
 5
 Ein nicht bestandener Vorbereitungskurs kann nicht wiederholt werden.
 1
@@ -270,25 +258,16 @@ a) in jedem Fall: die Überprüfung der Kenntnisse in den Fachbereichen
 Deutsch und Mathematik und
 b) abhängig von den nach Art. 15 anerkannten Vorleistungen die Überprüfung
 der Kenntnisse
-1
-
-SRSZ 1.2.2010
-
-5
-
-631.510.3
-ba)
-bb)
-bc)
-
-in einer Fremdsprache: Französisch oder Englisch,
-in zwei Fächern aus dem Fachbereich Naturwissenschaften,
-in zwei Fächern aus dem Fachbereich Gesellschaftswissenschaften sowie
+ba) in einer Fremdsprache: Französisch oder Englisch,
+bb) in zwei Fächern aus dem Fachbereich Naturwissenschaften,
+bc) in zwei Fächern aus dem Fachbereich Gesellschaftswissenschaften sowie
 bd) in zwei Fächern aus den Fachbereichen Gestaltung, Musik, Bewegung
 und Sport.
 4
 Die Eintrittsprüfung ist innerhalb eines Jahres zu absolvieren. Vorbehalten
 bleibt die Wiederholung einer nicht bestandenen Teilprüfung.
+1
+
 Art. 18
 
 Bestehen des erweiterten Aufnahmeverfahrens
@@ -301,15 +280,21 @@ Die Eintrittsprüfung kann wiederholen, wer in den Fächern gemäss Art. 17
 Abs. 3 Bst. a sowie Bst. ba und bb maximal zwei Fächer beziehungsweise von
 der Gesamtprüfung maximal drei Fächer nicht bestanden hat. Die Wiederholung
 muss spätestens im darauf folgenden Jahr absolviert werden. Eine zweite Wiederholung ist nicht möglich.
-3
+
+SRSZ 1.2.2011
+
+5
+
+631.510.3
 Eine allfällige Prüfungsabmeldung muss begründet und bis spätestens vier
 Wochen vor der Prüfung erfolgen. Bleibt eine Bewerberin oder ein Bewerber
 ohne rechtzeitige Angabe wichtiger Gründe einem Prüfungstermin fern, gilt die
 ganze Prüfung als nicht bestanden. Wird die Abmeldung mit einer Krankheit
 begründet, ist ein Arztzeugnis vorzulegen.
+3
 
 IV. Immatrikulation
-Art. 19
+Art. 19 12
 
 Immatrikulation an einer Teilschule
 
@@ -317,8 +302,7 @@ Immatrikulation an einer Teilschule
 Der Aufnahmeentscheid berechtigt grundsätzlich zur Immatrikulation an allen
 Teilschulen der PHZ.
 2
-Mit der Anmeldung zum Studium an der PHZ geben die Studierenden an, an
-welcher Teilschule sie sich immatrikulieren wollen.
+…
 3
 Melden sich an einer Teilschule mehr Studierende an, als dort Studienplätze
 zur Verfügung stehen, kann die Direktorin oder der Direktor auf Antrag der betroffenen Teilschule eine Zuweisung zu einer anderen Teilschule verfügen. Die
@@ -329,44 +313,70 @@ Wechsel aufgefordert.
 - Melden sich nicht genügend Freiwillige, werden jene einer andern Teilschule
 zugeteilt, für die eine Umverteilung verkehrstechnisch zumutbar ist.
 
-6
-
-631.510.3
 V. Rechtsmittel
-Art. 20 4
+Art. 20 13
 
 Rechtsmittel
 
-1
 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den
 Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern
 vom 3. Juli 1972 (VRG) beim Bildungsdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 2
 Die Beschwerdefrist beträgt 30 Tage.
+1
 
 VI. Schlussbestimmungen
 Art. 21
 
 Inkrafttreten
 
-Dieses Reglement tritt auf den 1. Juni 2008 in Kraft.5 Es ist zu veröffentlichen.
+Dieses Reglement tritt auf den 1. Juni 2008 in Kraft.14 Es ist zu veröffentlichen.
 2
 Mit dem Inkrafttreten dieses Reglements wird das Aufnahmereglement der
 Pädagogischen Hochschule Zentralschweiz vom 13. September 2002 aufgehoben.
 1
 
+6
+
+631.510.3
+Art. 22 15
+
+Übergangsbestimmung für die Änderung vom 16. Dezember 2010
+
+Am 1. Januar 2011 bereits laufende Aufnahmeverfahren werden nach altem
+Recht durchgeführt.
 1
-
-GS 22-10 mit Änderung vom 2. April 2009 (GS 22-63).
-Abs. 3 neu eingefügt am 2. April 2009.
-3
-Abs. 3 neu eingefügt am 2. April 2009.
-4
-Abs. 2 in der Fassung vom 2. April 2009.
-5
-Änderung vom 2. April 2009 ist am 2. April 2009 (Abl 2009 1143) in Kraft getreten.
+GS 22-10 mit Änderungen vom 2. April 2009 (GS 22-63) und vom 16. Dezember 2010 (GS
+22-135).
 2
+Fassung vom 16. Dezember 2010.
+3
+Fassung vom 16. Dezember 2010.
+4
+Abs. 1 und 2 in der Fassung vom 16. Dezember 2010.
+5
+Abs. 1 in der Fassung vom 16. Dezember 2010.
+6
+Fassung vom 16. Dezember 2010.
+7
+Abs. 3 neu eingefügt am 2. April 2009.
+8
+Abs. 3 neu eingefügt am 2. April 2009.
+9
+Fassung vom 16. Dezember 2010.
+10
+Abs. 3 in der Fassung vom 16. Dezember 2010.
+11
+Abs. 3 und 4 in der Fassung vom 16. Dezember 2010.
+12
+Abs. 2 aufgehoben am 16. Dezember 2010.
+13
+Abs. 2 in der Fassung vom 2. April 2009.
+14
+Änderungen vom 2. April 2009 sind am 2. April 2009 (Abl 2009 1143) und vom 16. Dezember 2010 am 1. Januar 2011 in Kraft getreten.
+15
+Neu eingefügt am 16. Dezember 2010.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 7
