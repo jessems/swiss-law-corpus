@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2010-08-05"
-source: "https://www.lexfind.ch/tolv/173509/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -226,7 +226,7 @@ Art. 15E (14)
 2 Toute modification proposée par la commune ou le Conseil d’Etat est soumise à la même procédure que celle prévue à l’article 15D.
 Art. 15F(15)
 1 Les plans d’utilisation du sol et leurs règlements d’application sont susceptibles d’un recours dans les 30 jours, dès la publication de l’arrêté d’approbation du Conseil d’Etat dans la
-Feuille d’avis officielle, auprès du Tribunal administratif. (19)
+Feuille d’avis officielle, auprès de la chambre administrative de la Cour de justice (37).(19)
 2 A qualité pour recourir quiconque est atteint par le plan ou le règlement d’application et a un intérêt digne de protection à ce qu’il soit annulé ou modifié. Les communes et les
 associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de
 l’environnement, des monuments, de la nature et des sites ont qualité pour recourir. Ont également qualité pour recourir les associations qui, aux termes de leurs statuts, se vouent par
@@ -241,8 +241,7 @@ Chapitre III Exécution des travaux
 Art. 16(15)
 Les rues et les routes prévues par les plans localisés de quartier et d’extension sont classées en conformité des dispositions légales sur les routes, au fur et à mesure que leur
 exécution est décrétée.
-Art. 17(28)
-Art. 18(28)
+[Art. 17, 18] (28)
 Art. 19
 1 Lorsque l’Etat ou les communes décident l’exécution de partie des travaux prévus par les plans localisés de quartier ou d’extension, les propriétaires qui bénéficient de ces travaux
 sont appelés à contribuer à leur exécution.(15)
@@ -261,8 +260,8 @@ tableau de contribution de plus-value dans les mairies des communes respectives 
 de recours.
 Art. 21
 1 L’Etat est au bénéfice d’une hypothèque légale grevant jusqu’à entier paiement les immeubles astreints à contribution en vertu des articles 19 et 20.
-2 L’inscription de cette hypothèque légale au registre foncier est requise par le département (33). Cette hypothèque est en premier rang, conformément à l’article 80 de la loi
-d’application du code civil et du code des obligations, du 7 mai 1981.(12)
+2 L’inscription de cette hypothèque légale au registre foncier est requise par le département. Cette hypothèque est en premier rang conformément à l’article 160 de la loi d’application
+du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.(36)
 Art. 22
 Il y a compensation à due concurrence entre l’indemnité d’expropriation et la contribution de plus-value due par le propriétaire exproprié.
 Art. 23(16)
@@ -280,8 +279,8 @@ b) pour les immeubles non bâtis :
 2 Le Conseil d’Etat peut, suivant le cas, étendre les délais de paiement.
 
 Chapitre IV Etendue de l’expropriation
-
 Art. 25
+
 1 Le Conseil d’Etat a le droit de poursuivre l’expropriation des immeubles situés à une distance inférieure à 25 mètres des alignements prévus.
 2 Il a en outre le droit d’exproprier, dans leur totalité, les parcelles atteintes, s’il n’en reste qu’une partie ne permettant pas d’y élever des constructions salubres ou d’un aspect
 convenable.
@@ -421,10 +420,14 @@ Entrée en vigueur
 30.05.2006
 07.03.2010
 18.05.2010
+28.11.2010
+01.01.2011
 
 30.05.2006
 05.08.2010
 18.05.2010
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
@@ -468,3 +471,5 @@ n.t. : 3/3, 3/11-12
 33. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 12, 21, 31)
 34. n. : 3/1f; n.t. : 3/5
 35. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+36. n.t. : 21/2
+37. n.t. : rectification selon 7C/1, B 2 05 (15F/1)
