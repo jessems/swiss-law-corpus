@@ -1,607 +1,578 @@
 ---
 jurisdiction: "VD"
 number: "811.03.1"
-title: "RÈGLEMENT sur le médiateur, sur l'organisation des Commissions d'examen des plaintes de patients, sur le fonctionnement du Conseil de santé et sur la procédure en matière de sanctions et de retrait d'autorisation"
+title: "RÈGLEMENT sur le Bureau cantonal de la médiation et les Commissions d'examen des plaintes des patients et des résidents"
 lang: "fr"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/123859/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22272"
 format: "pdf"
 ---
 
-Adopté le 17.03.2004, entrée en vigueur le 01.04.2004 - Etat au 01.04.2004 (en vigueur)
+Adopté le 26.01.2011, entrée en vigueur le 01.01.2011 - Etat au 01.01.2011 (en vigueur)
 
 RÈGLEMENT
 811.03.1
-sur le médiateur, sur l'organisation des Commissions d'examen des plaintes de patients,
-sur le fonctionnement du Conseil de santé et sur la procédure en matière de sanctions et
-de retrait d'autorisation
-(RMCP)
-du 17 mars 2004
+sur le Bureau cantonal de la médiation et les Commissions d'examen des plaintes des
+patients et des résidents
+(RMéCOP)
+du 26 janvier 2011
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 13,15a à 15h, 18a, 23e, 73b, 79, 151, 151a, 151b, 191 et 192 de la loi du 29 mai 1985 sur la santé publique A
-vu le préavis du Département de la santé et de l'action sociale (ci-après : le département)
+vu les articles 15a à 15h de la loi du 29 mai 1985 sur la santé publique (LSP) A
+vu les articles 6j et 6k de la loi du 10 février 2004 sur les mesures d'aide et d'intégration pour personnes handicapées
+(LAIH) B
+vu le préavis du Département de la santé et de l'action sociale
 arrête
 
-Chapitre I
+TITRE I
 
-Disposition générale
+DISPOSITIONS GÉNÉRALES
 
 Art. 1
 But
 1
-Le présent règlement régit le médiateur, l'organisation des Commissions d'examen des plaintes et du Conseil de santé, la
-procédure applicable aux causes relevant de leur compétence et celle en matière de sanctions et de retrait d'autorisation.
-2
+Le présent règlement précise l'organisation ainsi que la procédure applicable aux causes relevant de la compétence :
+a.
+b.
+c.
 
-Les compétences des Commissions d'examen des plaintes, du médiateur et du Conseil de santé sont définies par la loi du
-29 mai 1985 sur la santé publique A.
-
-Chapitre II
-
-Médiateur
+du Bureau cantonal de la médiation des patients et des résidents ou usagers d'établissements sanitaires et
+d'établissements socio-éducatifs (ci-après : Bureau de la médiation) ;
+de la Commission d'examen des plaintes des patients ;
+de la Commission d'examen des plaintes des résidents ou usagers d'EMS, de divisions C d'hôpitaux et
+d'établissements socio-éducatifs définis dans la LAIH (ci-après : Commission d'examen des plaintes des
+résidents).
 
 Art. 2
-Compétences
+Terminologie
 1
-Le médiateur est compétent pour traiter toute plainte en relation avec les droits des patients. En revanche, il ne peut
-examiner les plaintes qui concernent d'autres domaines, notamment les questions financières.
+Toute désignation de personne, de statut ou de fonction dans le présent règlement vise indifféremment une femme ou un
+homme.
+Art. 3
+Missions
+1
+Dans les limites des tâches qui leur sont confiées par la LSP A, la LAIH B et le présent règlement, le Bureau de la
+médiation et les Commissions d'examen des plaintes des patients et des résidents veillent aux droits :
+a.
+b.
+c.
+
+des patients ;
+des résidents d'établissements sanitaires (ci-après : les résidents) ;
+des personnes handicapées ou en grandes difficultés sociales placées en établissements socio-éducatifs
+(ci-après : les personnes handicapées ou en grandes difficultés sociales).
+2
+Ils exercent cette mission en ce qui concerne la relation des personnes susmentionnées avec :
+a.
+b.
+c.
+d.
+
+les professionnels de la santé au sens de la LSP ;
+les établissements sanitaires au sens de la LSP ;
+les professionnels du domaine socio-éducatif au sens de la LAIH ;
+les établissements socio-éducatifs au sens de la LAIH.
+
+Art. 4
+Récusation
+1
+Les demandes de récusation visant le médiateur ou les Commissions d'examen des plaintes des patients ou des résidents,
+lorsque celles-ci interviennent en qualité d'autorité de préavis, sont tranchées :
+–
+
+par les présidents des Commissions d'examen des plaintes des patients et des résidents lorsqu'elles concernent
+le médiateur ;
+– par le président de la commission en cause lorsqu'elles concernent d'autres membres ou un expert ;
+– par le chef du département lorsqu'elles concernent un président.
+2
+Pour le surplus, les articles 9, 10 et 12 de la loi sur la procédure administrative (LPA) A sont applicables par analogie.
+Art. 5
+Modalités de procédure
+1
+La procédure devant le Bureau de la médiation et les Commissions d'examen des plaintes est simple, rapide et gratuite.
+
+811.03.1
+
+R. médiation, plaintes patients et résidents
+
+Art. 6
+Délai
+1
+Le droit de saisir le médiateur ou les Commissions d'examen des plaintes se prescrit par cinq ans dès la survenance des
+faits reprochés, sous réserve des prescriptions civiles ou pénales de plus longue durée.
+Art. 7
+Rattachement
+1
+Le Bureau de la médiation et les Commissions d'examen des plaintes des patients et des résidents sont rattachés
+administrativement au département en charge de la santé et de l'action sociale.
+Art. 8
+Indemnisation
+1
+L'Etat assure le financement du Bureau de la médiation et des Commissions d'examen des plaintes.
+2
+
+Les membres des Commissions d'examen des plaintes sont indemnisés selon les règles applicables aux Commissions
+cantonales.
+
+TITRE II
+
+BUREAU DE LA MÉDIATION ET COMMISSIONS D'EXAMEN DES PLAINTES DES
+PATIENTS ET DES RÉSIDENTS
+
+Chapitre I
+
+Le Bureau de la médiation
+
+Art. 9
+Composition du Bureau de la médiation
+1
+Le Bureau de la médiation est composé :
+a. d'un médiateur compétent dans le domaine de la santé ;
+b. d'un médiateur compétent dans le domaine socio-éducatif ;
+c. du personnel administratif.
+2
+Le personnel du bureau ne peut être membre des Commissions d'examen des plaintes.
+Art. 10
+Formation
+1
+Les médiateurs doivent être titulaires d'un diplôme de médiateur reconnu en Suisse ou jugé équivalent.
+Art. 11
+Activités
+1
+Le Bureau de la médiation est compétent pour traiter de toute plainte en relation avec une violation des droits des patients,
+résidents ou usagers consacrés par la LSP A et la LAIH B ou relative à la prise en charge par les professionnels de la santé,
+ceux du domaine socio-éducatif, ainsi que par les établissements sanitaires ou socio-éducatifs, touchant aux violations des
+droits de la personne.
+2
+
+Le Bureau de la médiation ne peut examiner les plaintes qui font l'objet de procédures séparées et qui concernent,
+notamment, les questions financières ou les réclamations en dommages et intérêts.
+3
+
+Le Bureau de la médiation informe et organise la promotion des droits des patients, des résidents ou usagers concernés par
+la LSP et la LAIH auprès des personnes ou établissements décrits à l'article 3. Cette information est gratuite et se fait sur
+demande des personnes susmentionnées ou à l'initiative du médiateur.
+Art. 12
+Saisine
+1
+Toute personne qui souhaite obtenir des informations sur les droits reconnus par la LSP A ou la LAIH B aux patients,
+résidents, personnes handicapées ou en grandes difficultés sociales ou qui a un motif de se plaindre d'une violation d'un tel
+droit peut s'adresser en tout temps au Bureau de la médiation.
 2
 
 Lorsque la plainte concerne le représentant d'une profession ou d'une institution disposant de son propre médiateur, le
 plaignant est informé que son dossier sera transmis à ce médiateur à moins qu'il ne déclare s'y opposer dans un délai de
 quinze jours.
-Art. 3
-Récusation
+Art. 13
+Forme de la demande
 1
-Le médiateur doit se récuser lorsqu'il existe des circonstances importantes de nature à compromettre son impartialité,
-notamment s'il a été impliqué dans le litige auparavant ou s'il existe un rapport de dépendance, de parenté ou d'alliance avec
-une partie ou son mandataire.
-Art. 4
-Saisine
-1
-La demande de médiation doit être adressée par écrit au médiateur.
+La demande de médiation peut être faite oralement ou par écrit. Au besoin, le médiateur peut requérir qu'une demande
+orale soit précisée par écrit.
 2
 
-Elle peut être rédigée au nom d'un patient par ses proches; les personnes en institution peuvent demander l'aide du
-personnel de l'établissement sanitaire dans cette démarche.
+La demande peut être formulée au nom de la personne concernée par son représentant légal, son accompagnant, l'un de
+ses proches ou une personne de confiance. Le personnel de l'établissement sanitaire ou socio-éducatif peut apporter son
+aide dans cette démarche.
 3
 
-En cas de décès du patient, le droit de saisir le médiateur passe à ses proches. Ce droit se prescrit par cinq ans a compter
-du décès.
-Art. 5
-Conclusion
+En cas de décès d'un patient, d'un résident ou d'une personne handicapée ou en grandes difficultés sociales, le droit de
+saisir le médiateur passe à ses proches. Les dispositions relatives au secret professionnel sont réservées.
+Art. 14
+Déroulement
 1
-Si la médiation aboutit, les parties signent un document qui l'atteste.
-2
+La médiation se tient dans les locaux du Bureau de la médiation, sauf exception due notamment à l'état de santé du
+patient, du résident ou de l'usager.
 
-Lorsque le médiateur ne parvient pas à résoudre le différend, il remet aux intéressés un document constatant l'échec de la
-médiation et attire l'attention du plaignant sur la possibilité de saisir la commission compétente ou une autre instance.
-Art. 6
-Révocation
-1
-Lorsque le médiateur ne donne pas satisfaction, les Commissions de plaintes peuvent décider sa révocation. Elles
-informent le département dès l'ouverture de la procédure et jusqu'à son terme.
+Professions de la santé en général
 
 811.03.1
 
-R. médiateur, plaintes patients et Conseil de santé
+2
 
-Chapitre III
+Les personnes impliquées dans une médiation se présentent personnellement et ne sont pas assistées par un mandataire
+professionnel. Le patient, le résident ou la personne handicapée ou en grandes difficultés sociales peut se faire
+accompagner par une personne de confiance, de son choix.
+3
 
-Commissions d'examen des plaintes de patients
+La médiation doit permettre à chaque partie de s'expliquer en présence d'un tiers ; elle contribue à dissiper tout
+malentendu afin de trouver des solutions permettant la conclusion d'un accord amiable. La médiation a également pour but
+de prévenir la répétition des incidents dénoncés.
+Art. 15
+Conclusion
+1
+Si la médiation aboutit, les parties en attestent par écrit.
+2
+
+Lorsque la médiation ne permet pas de concilier les parties, le médiateur leur remet un document constatant l'échec de la
+procédure. Il attire l'attention du plaignant sur sa faculté de saisir la Commission d'examen des plaintes compétente ou une
+autre instance.
+
+Chapitre II
+
+Les Commissions d'examen des plaintes des patients et des résidents
 
 SECTION I
 
-ORGANISATION ET FONCTIONNEMENT
+COMPOSITION ET ORGANISATION
 
-Art. 7
-Statut
+Art. 16
+Nomination
 1
-La Commission d'examen des plaintes de patients et la Commission d'examen des plaintes concernant les EMS et les
-divisions C d'hôpitaux (ci-après : les commissions) sont des commissions permanentes au sens de la loi du 11 février 1970
-sur l'organisation du Conseil d'Etat A.
-Art. 8
-Compétences
-1
-Les Commissions d'examen des plaintes de patients instruisent toute plainte en relation avec les droits reconnus aux
-patients par la loi du 29 mai 1985 sur la santé publique Aet adressent au chef du département un préavis sur les éventuelles
-mesures à prendre.
+Les membres des Commissions d'examen des plaintes des patients et des résidents sont désignés par le Conseil d'Etat, qui
+nomme le président de chacune d'elles.
 2
 
-Elles sont également compétentes pour interdire ou faire lever toute mesure de contrainte, ou encore constater le caractère
-illicite d'une telle mesure.
-Art. 9
+Chaque commission désigne l'un de ses membres en qualité de vice-président. Celui-ci supplée le président en cas de
+récusation ou d'indisponibilité.
+3
+
+Les décisions sont prises à la majorité des membres présents.
+
+Art. 17
 Organisation
 1
-Les commissions sont nommées par le Conseil d'Etat qui désigne le président. Chaque commission choisit en son sein un
-vice-président, appelé à suppléer le président en cas d'indisponibilité ou de récusation.
+Les Commissions d'examen des plaintes disposent d'un secrétariat commun rattaché administrativement au département
+en charge de la santé et de l'action sociale.
 2
 
-Les commissions disposent d'un secrétariat commun qui est rattaché administrativement au département.
-
-3
-
-Sous réserve des dispositions de la loi du 29 mai 1985 sur la santé publique Aet du présent règlement, les commissions
-s'organisent elles-mêmes en harmonisant leur procédure.
-4
-
-Elles veillent à coordonner leurs activités avec celles du Conseil de santé, notamment en matière disciplinaire.
-
-Art. 10
+Sous réserve des dispositions de la LSP A, de la LAIH B et du présent règlement, les commissions s'organisent
+elles-mêmes, en harmonisant leur procédure.
+Art. 18
 Séances
 1
-En principe, chaque commission se réunit mensuellement selon un calendrier qu'elle établit en début d'année civile; le
-calendrier est public.
+Chaque commission tient les séances nécessaires à l'accomplissement de sa mission.
 2
 
-Les commissions siègent ensemble une fois par année pour coordonner leurs activités et examiner toute question relative
-aux droits des patients et à la surveillance des professionnels de la santé et des institutions sanitaires. Elles peuvent
-notamment convier à cette séance une délégation du Conseil de santé.
-Art. 11
-Récusation
-1
-Les membres peuvent être récusés ou se récuser spontanément lorsqu'il existe des circonstances importantes de nature à
-compromettre leur impartialité, notamment s'ils ont été impliqué dans le litige auparavant ou s'il existe un rapport de
-dépendance, de parenté ou d'alliance avec une partie ou son mandataire.
-2
-
-Le président prend acte des récusations spontanées et statue sur les demandes de récusation. Sa décision est communiquée
-au membre ainsi qu'à la personne qui a demandé la récusation.
-3
-
-Le chef du département statue sur les demandes de récusation qui concernent le président. La commission prend acte de la
-récusation spontanée du président.
-4
-
-Les décisions rendues sur les demandes de récusation ne sont pas sujettes à recours.
-
-Art. 12
-Indemnités
-1
-Les membres des commissions sont indemnisés selon les règles applicables aux commissions cantonales.
+Les Commissions d'examen des plaintes siègent ensemble une fois l'an pour coordonner leurs activités et examiner toute
+question relative aux droits des patients, résidents, personnes handicapées ou en grandes difficultés sociales, et à la
+surveillance des professionnels de la santé et des établissements sanitaires et socio-éducatifs. Elles peuvent convier des tiers
+à cette séance.
 
 SECTION II
 
 PROCÉDURE DE PLAINTE
 
-Art. 13
+Art. 19
 Saisine
 1
-La commission intervient d'office, sur requête du département, sur plainte ou dénonciation écrites et signées.
+Toute personne qui souhaite se plaindre de la violation d'un droit reconnu par la LSP A ou la LAIH B aux patients,
+résidents, personnes handicapées ou en grandes difficultés sociales, ou de la violation d'un droit relatif à la prise en charge
+par les professionnels de la santé, les professionnels socio-éducatifs, les établissements sanitaires ou socio-éducatifs, peut
+déposer une plainte ou une dénonciation auprès de la commission compétente.
 2
 
-L'anonymat est garanti au plaignant qui le demande, auquel cas celui-ci perd sa qualité de partie et les droits qui y sont
-attachés.
-Art. 14
-Délai
+Lorsqu'une plainte est présentée directement à la commission sans que le Bureau de médiation n'ait été précédemment
+saisi, celle-ci propose au plaignant de transmettre sa requête au médiateur et l'invite à prendre position dans un délai de
+quinze jours. L'article 29 est réservé.
+3
+
+En cas d'urgence ou si les faits graves qui sont allégués pourraient justifier la prise de mesures provisionnelles par le chef
+du département, ce dernier est immédiatement informé. L'article 28 du présent règlement précise la procédure.
+Art. 20
+Relations entre les commissions ou avec le Conseil de santé
 1
-Le droit de porter plainte se prescrit par cinq ans dès la survenance des faits reprochés lorsque le droit civil ou pénal n'en
-dispose pas autrement.
+La commission saisie examine d'office sa compétence et, le cas échéant, transmet le dossier à l'autre commission ou au
+département en vue de saisir le Conseil de santé. Elle en informe la partie plaignante.
 2
 
-Lorsqu'elle agit d'office ou à la demande du département, la commission peut intervenir en tout temps.
-
-Art. 15
-Plainte ou dénonciation manifestement abusive
+En cas de conflit de compétence entre le Conseil de santé , la Commission d'examen des plaintes des patients ou la
+Commission d'examen des plaintes des résidents, pour rendre un préavis, le département tranche. En cas d'urgence, le
+dossier est traité par la commission saisie qui prend les mesures d'instruction nécessaires pour préserver les droits des
+parties.
+Art. 21
+Parties et anonymat
 1
-La procédure est en principe gratuite. En cas de plainte ou de dénonciation s'avérant manifestement abusive, la
-commission avise la partie concernée que les frais d'instruction pourraient être mis en tout ou partie à sa charge.
-
-Professions de la santé en général
+Seul le plaignant, et non le dénonciateur, a qualité de partie.
 
 811.03.1
 
-Art. 16
-Relations avec le médiateur
-1
-Lorsqu'une plainte est présentée directement à la commission sans que le médiateur n'ait été préalablement saisi, celle-ci
-propose au plaignant de transmettre sa requête au médiateur et l'invite à prendre position dans un délai de quinze jours. Elle
-l'informe également de l'existence d'autres instances de médiation.
+R. médiation, plaintes patients et résidents
+
 2
 
-Si le plaignant accepte la voie de la médiation, la plainte est transmise au médiateur.
-
+Lorsque la cause est portée devant une Commission d'examen de plaintes, l'autorité saisie veille à garantir l'anonymat du
+dénonciateur ou du plaignant qui le demande. Dans ce cas, ce dernier perd sa qualité de partie et les droits qui y sont
+attachés.
 3
 
-Si le plaignant refuse la médiation, la commission se saisit de la plainte et la traite.
+Lorsque la plainte est jugée manifestement abusive, l'anonymat est levé.
 
-Art. 17
-Relations entre les commissions ou avec le Conseil de santé
+Art. 22
+Assistance
 1
-Chaque commission examine d'office sa compétence et, le cas échéant, transmet le dossier à l'autre commission. Elle en
-informe la partie plaignante.
+Les parties peuvent être assistées d'un mandataire.
+Art. 23
+Information des parties
+1
+Dès l'ouverture du dossier, la Commission d'examen des plaintes informe la partie visée par la plainte des faits qui lui sont
+reprochés, sous réserve d'un intérêt privé ou public prépondérant.
 2
 
-En cas de conflit de compétence, le chef du département tranche. En cas d'urgence, le dossier est traité par la commission
-saisie qui prend les mesures d'instruction nécessaires pour préserver les droits des parties.
+Les parties ont le droit de consulter le dossier en tout temps, sous réserve d'un refus motivé par un intérêt public ou privé
+prépondérant. Aussitôt ce motif disparu, le droit de consulter le dossier dans son entier renaît, ce dont l'autorité informe les
+parties sans délai.
 3
 
-Le président de la commission saisie peut aussi demander au chef du département que le dossier soit transmis au Conseil
-de santé.
-Art. 18
-Consultation du dossier
-1
-La personne ou l'institution qui fait l'objet d'une plainte en est informée. Elle ou son mandataire a le droit de consulter le
-dossier en tout temps.
-Art. 19
+Le dossier est mis à disposition des parties. Il peut être envoyé pour 48 heures aux mandataires professionnels.
+
+Art. 24
 Instruction
 1
 L'instruction est menée par une délégation de la commission. Le président décide de la composition de la délégation en
-fonction des circonstances.
-Art. 20
+fonction des circonstances. La délégation peut confier à un seul de ses membres le soin de procéder à certains actes
+d'instruction.
+2
+
+La délégation réunit tous les renseignements et documents nécessaires au traitement de la cause, notamment auprès des
+professionnels de la santé et des établissements sanitaires et socio-éducatifs. Ceux-ci sont tenus de coopérer.
+3
+
+La délégation peut, sous réserve du secret professionnel, recourir notamment aux moyens d'investigation suivants :
+
+a. entendre les parties ;
+b. prendre connaissance de documents et rapports officiels ;
+c. auditionner des témoins ;
+d. procéder à des expertises.
+4
+La délégation décide d'administrer les moyens de preuve requis par les parties.
+Art. 25
+Clôture de l'instruction
+1
+Au terme de l'instruction, la délégation rédige un rapport de synthèse et le verse au dossier.
+2
+
+Un avis de clôture est adressé aux parties, qui peuvent consulter le dossier complet et faire part de leurs éventuelles
+déterminations dans le délai imparti.
+3
+
+A l'issue de la consultation, la délégation transmet le rapport de synthèse au président de la commission.
+
+Art. 26
 Délibération
 1
-La commission délibère valablement si cinq de ses membres sont présents.
+A réception du rapport de synthèse de la délégation, la commission délibère valablement si cinq de ses membres sont
+présents.
 2
 
-La commission délibère à huis clos. Elle se prononce sur la base du dossier; elle peut demander des actes d'instruction
-complémentaires ou procéder elle-même à de tels actes.
-Art. 21
-Préavis
-1
-Dans les trois mois qui suivent le dépôt de la requête, la commission adresse au chef du département un préavis sur les
-éventuelles mesures à prendre. Le préavis est adopté à la majorité des membres présents; en cas d'égalité des voix, le
-président tranche.
-2
+La commission peut, avant de se prononcer, décider de mesures d'instructions complémentaires à effectuer par la
+délégation ou par elle-même. Les parties doivent à nouveau pouvoir se déterminer.
+3
 
-La commission renseigne les parties sur les suites données à l'affaire dans le respect du secret professionnel et des droits
-de la personne.
-Art. 22
-Mesures d'urgence
-1
-En cas d'urgence et à n'importe quel stade de la procédure, le président peut adresser un préavis au chef du département,
-en vue d'une décision provisionnelle.
-Art. 23
-Décisions ultérieures
-1
-Dans les affaires où la commission a une compétence de préavis, les décisions rendues par le chef du département lui sont
-adressées pour information. Un exemplaire reste au dossier de la commission.
-Art. 24
-Archivage et consultation des dossiers
-1
-Dès qu'ils sont clos, les dossiers sont archivés au secrétariat de la commission. Sur requête motivée et justifiant d'un
-intérêt légitime (notamment scientifique), le président peut autoriser la consultation d'un dossier archivé, les règles sur la
-protection des données étant réservées.
-
-SECTION III
-
-MESURES DE CONTRAINTE
-
-Art. 25
-Instruction
-1
-Lorsqu'elle statue sur une requête visant à obtenir l'interdiction ou la levée d'une mesure de contrainte ou encore la
-constatation du caractère illicite d'une telle mesure, la commission siège à trois membres, dont en principe un juriste, un
-professionnel de la santé et une personne représentant les associations de patients.
-Art. 26
-Mesures provisoires
-1
-A réception de la requête, la commission examine d'office si la mesure doit être provisoirement interdite ou levée.
-
-811.03.1
-
-R. médiateur, plaintes patients et Conseil de santé
+A l'issue de l'audience de délibération, la commission préavise immédiatement à huis clos.
 
 Art. 27
-Décision
+Préavis
 1
-Si la mesure contestée n'a pas cessé lors du dépôt de la requête, la commission statue dans un délai de cinq jours à
-compter de la réception de la demande.
+La commission transmet son préavis au chef du département dans les quatre mois suivant le dépôt de la requête. Le
+préavis est adopté à la majorité des membres présents ; en cas d'égalité des voix, le président décide.
 2
 
-Dans le cas contraire, la commission rend sa décision dans les trois mois.
-
-3
-
-La décision de la commission doit être motivée. Elle est communiquée par écrit requérant, ainsi qu'au patient et à
-l'établissement sanitaire concerné.
+Le préavis porte sur les mesures à envisager en application de l'article 191 LSP A et des articles 24f, 55 et 55a LAIH B
+ainsi que sur d'éventuelles recommandations.
 Art. 28
-Voie de droit
+Mesures d'urgences
 1
-La décision de la commission peut faire l'objet d'un recours au Tribunal administratif.
-
-Chapitre IV
-
-Conseil de santé
-
-SECTION I
-
-ORGANISATION
-
-Art. 29
-Statut
-1
-Le Conseil de santé est une commission permanente au sens de la loi du 11 février 1970 sur l'organisation du Conseil
-d'Etat A.
-Art. 30
-Compétences
-1
-Ses compétences sont fixées à l'article 13 de la loi du 29 mai 1985 sur la santé publique A.
-Art. 31
-Récusation
-1
-Lorsqu'ils interviennent dans une procédure de retrait de l'autorisation de pratiquer ou dans une procédure disciplinaire,
-les membres du Conseil de santé et les experts peuvent être récusés ou se récuser spontanément lorsqu'il existe des
-circonstances importantes de nature à compromettre leur impartialité, telles que participation antérieure au litige, rapport de
-dépendance, de parenté ou d'alliance avec une partie ou un mandataire.
+En cas d'urgence, le chef du département peut, préalablement à toute mesure d'instruction, décider d'une mesure
+provisionnelle, conformément aux articles 191a LSP A et 57 LAIH B.
 2
 
-Les demandes de récusation sont jugées, sans recours :
-a. par le Conseil d'Etat, lorsqu'elle émane du chef du département ou est dirigée contre lui;
-b. par la délégation du Conseil de santé en charge de l'instruction du dossier, lorsqu'elle est dirigée contre un
-expert;
-c. par le chef du département dans tous les autres cas.
+Sa décision doit être motivée et communiquée par écrit aux personnes concernées.
 
-SECTION II
-
-SECRET PROFESSIONNEL
-
-Art. 32
-Délégation
-1
-Les demandes de levée du secret professionnel sont confiées à une délégation du Conseil de santé de deux membres
-composée du Médecin cantonal et du Procureur général.
-2
-
-En cas d'absence, ils sont remplacés respectivement par un autre médecin et par un autre juriste.
-
-SECTION III
-
-RETRAIT DE L'AUTORISATION DE PRATIQUER SANS FAUTE DU TITULAIRE
-
-Art. 33
-Procédure
-1
-Conformément à l'article 79 LSP A, l'autorisation peut être retirée en tout temps lorsque les conditions de son octroi ne
-sont plus remplies.
-2
-
-Après avoir procédé à une brève enquête et avoir pris l'avis du Conseil de santé, le département décide le retrait dans les
-cas prévus à l'article 78, lettres a) et d) LSP.
 3
 
-Toutefois, lorsque le département envisage de prononcer une telle mesure, il en avise préalablement l'intéressé en lui
-donnant un délai raisonnable pour consulter le dossier et se déterminer oralement ou par écrit.
+Une procédure ordinaire est introduite sans délai.
 
-SECTION IV
+4
 
-ENQUÊTE DISCIPLINAIRE
-
-Art. 34
-Saisine
-1
-Lorsqu'il apprend des faits de nature à justifier une sanction disciplinaire, le département saisit le Conseil de santé.
-Art. 35
-Consultation du dossier
-1
-La personne qui fait l'objet d'une procédure devant le Conseil de santé en est informée. Elle ou son mandataire a le droit
-de consulter le dossier en tout temps.
+Pour le surplus, la loi sur la procédure administrative C est applicable.
 
 Professions de la santé en général
 
-811.03.1
-
-Art. 36
-Instruction
-1
-L'instruction est menée par une délégation du Conseil de santé. Le président décide de la composition de la délégation en
-fonction des circonstances.
-2
-
-La délégation délibère à huis clos. Lorsque l'affaire a déjà été traitée par une des Commissions d'examen des plaintes des
-patients, elle se fonde sur le dossier ainsi établi.
-3
-
-La délégation entend l'intéressé et prend toute autre mesure utile à la recherche de la vérité. Elle peut notamment entendre
-des témoins, procéder à des inspections locales et ordonner la production de pièces ou l'administration d'expertises.
-4
-
-Elle tranche sans recours toute difficulté relative à l'instruction.
-
-Art. 37
-1
-
-Si l'enquête révèle qu'un retrait de l'autorisation ou une sanction disciplinaire ne se justifie pas, la délégation informe le
-président qui peut classer l'affaire.
-Art. 38
-1
-
-Lorsque l'enquête paraît devoir déboucher sur un retrait temporaire, partiel ou définitif de l'autorisation, la délégation doit
-comprendre trois membres, dont au moins un juriste.
-2
-
-La délégation désigne son président. Elle statue toujours au complet, à la majorité. Elle peut confier à un seul de ses
-membres le soin de procéder à certaines auditions.
-Art. 39
-1
-
-Lorsqu'elle estime que le dossier est complet, la délégation fixe à l'intéressé un délai pour en prendre connaissance et, le
-cas échéant, pour requérir un complément d'instruction.
-2
-
-A partir de ce stade, l'intéressé a le droit de se faire assister.
-
-Art. 40
-1
-
-Au terme de l'enquête, la délégation transmet le dossier accompagné de son rapport au Conseil de santé.
-
-Art. 41
-Procédure devant le Conseil de santé
-1
-Le président du Conseil de santé cite l'intéressé à comparaître personnellement. La liste des autres personnes assignées à
-cette audience lui est communiquée; un délai lui est imparti pour formuler des réquisitions éventuelles.
-2
-
-L'intéressé peut renouveler devant le Conseil de santé des réquisitions écartées par la délégation.
-
-3
-
-Le Conseil de santé connaît sans recours de telles réquisitions.
-
-4
-
-Le Conseil de santé peut aussi ordonner un complément d'instruction, demander un complément d'expertise ou réentendre
-des témoins.
-5
-
-Le Conseil de santé délibère et rend son préavis à huis clos.
-
-Art. 42
-Procédure en cas d'absence
-1
-Lorsque, bien que régulièrement cité, l'intéressé ne comparaît pas, le Conseil de santé peut procéder nonobstant son
-absence.
-2
-
-La citation adressée à l'intéressé doit attirer son attention sur la disposition de l'alinéa 1 ci-dessus.
-
-Chapitre V
-
-Procédure en matière de sanctions et de retrait d'autorisation
-
-Art. 43
-Champ d'application
-1
-Les dispositions du présent chapitre s'appliquent notamment aux mesures prises par le département en application des
-articles 73b, 79, 151, 151a, 151b et 191 de la loi du 29 mai 1985 sur la santé publique A.
-2
-
-Sont réservées les dispositions des chapitres III et IV du présent règlement qui régissent la procédure à suivre devant les
-Commissions d'examen des plaintes de patients et devant le Conseil de santé.
-Art. 44
-Mesures d'urgence
-1
-En cas d'urgence et lorsque l'existence d'un motif de retrait d'autorisation de pratiquer ou d'exploiter paraît vraisemblable,
-le chef du département peut, préalablement à toute mesure d'instruction ou à toute audition des personnes concernées,
-retirer provisoirement l'autorisation accordée. Sa décision doit être motivée. Elle est communiquée par écrit aux personnes
-concernées.
-2
-
-Une procédure régulière est dans ce cas immédiatement introduite et doit être poursuivie sans discontinuer jusqu'à une
-décision au fond.
+SECTION III
 
 811.03.1
 
-R. médiateur, plaintes patients et Conseil de santé
+MESURES DE CONTRAINTE
 
-Art. 45
-Forme
+Art. 29
+Décision sur mesures de contrainte
 1
-La décision portant retrait d'autorisation ou infligeant une sanction disciplinaire doit être motivée. Elle est communiquée
-par écrit à l'intéressé. Elle indique le délai et l'autorité de recours.
-Art. 46
-Frais
+Lorsqu'elle statue sur une requête visant à obtenir l'interdiction ou la levée d'une mesure de contrainte ou encore la
+constatation du caractère illicite d'une telle mesure, la commission siège à trois membres désignés par le président. Elle est
+alors composée d'un juriste, d'un professionnel de la santé ou du domaine socio-éducatif et d'un représentant d'associations
+de patients ou d'usagers.
+2
+
+A réception de la requête, la commission examine d'office si la mesure doit être suspendue.
+
+3
+
+Si la mesure contestée n'a pas cessé lors du dépôt de la requête, la commission rend une décision dans les cinq jours dès
+réception de la plainte. La procédure prévue aux articles 23 et suivants est introduite sans délai.
+4
+
+Les décisions rendues sont susceptibles d'un recours de droit administratif au Tribunal cantonal. Elles sont communiquées
+au chef du département.
+
+SECTION IV
+
+DÉCISION FINALE ET CLÔTURE
+
+Art. 30
+Décisions finales
 1
-Les frais d'instruction peuvent être mis en tout ou en partie à la charge de celui à qui l'autorisation a été retirée ou qui a été
-frappé d'une sanction disciplinaire.
-Art. 47
-Autres règles de procédure
+A réception du préavis d'une commission, le chef du département prend une décision.
+2
+
+Les décisions rendues par le chef du département sont transmises pour information à la commission compétente afin d'être
+versées au dossier.
+Art. 31
+Information à des tiers
 1
-Pour le surplus, la loi sur la juridiction et la procédure administratives A s'applique par analogie.
+Les décisions définitives et exécutoires doivent être transmises au Conseil de santé (LSP) A ou à l'instance de surveillance
+du domaine concerné (LAIH) B par le département.
+2
 
-Chapitre VI
+Le dénonciateur est informé de manière appropriée du traitement de sa dénonciation par le département. Il est tenu compte
+à cet égard de tous les intérêts publics et privés en présence, notamment du secret médical.
+3
 
-Dispositions finales
+Si un intérêt public le justifie, la direction de l'établissement sanitaire ou socio-éducatif concernée est informée dans la
+mesure utile et de manière appropriée de l'issue de la procédure concernant l'un de ses employés.
+Art. 32
+Archivage et consultation des dossiers
+1
+Les dossiers sont archivés au secrétariat de la commission durant dix ans. A l'expiration de ce délai, les dossiers
+présentant un caractère scientifique ou historique sont remis aux archives cantonales ; les autres sont détruits.
+2
 
-Art. 48
+Le chef de département, sur requête motivée justifiant d'un intérêt légitime notamment scientifique ou historique, peut
+autorisé la consultation d'un dossier archivé. Les dispositions relatives au secret professionnel, au secret de fonction et à la
+protection des données sont réservées.
+
+TITRE III
+
+DISPOSITIONS TRANSITOIRES ET FINALES
+
+Art. 33
+Dispositions transitoires
+1
+Les dispositions du présent règlement s'appliquent dès son entrée en vigueur aux causes pendantes devant le Bureau de la
+médiation et les Commissions d'examen des plaintes.
+Art. 34
 Abrogation
 1
-Le règlement du 26 août 1987 sur la procédure en matière de retrait d'autorisation de pratiquer et de mesures disciplinaires
-prévues par la loi du 29 mai 1985 sur la santé publique est abrogé.
-Art. 49
-Entrée en vigueur
+Le règlement du 17 mars 2004 sur le médiateur, sur l'organisation des Commissions d'examen des plaintes de patients, sur
+le fonctionnement du Conseil de santé et sur la procédure en matière de sanctions et de retrait d'autorisation est abrogé.
+Art. 35
+Exécution et entrée en vigueur
 1
 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
-avril 2004.
-
-Tableau des modifications ( RMCP )
+janvier 2011.
 
 811.03.1
+
+Tableau des modifications ( RMéCOP )
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2011
 
-Règlement sur le médiateur, sur l'organisation des Commissions
-d'examen des plaintes de patients, sur le fonctionnement du Conseil
-de santé et sur la procédure en matière de sanctions et de retrait
-d'autorisation (RMCP)
-du 17.03.2004
+Règlement sur le Bureau cantonal de la médiation et les
+Commissions d'examen des plaintes des patients et des
+résidents (RMéCOP)
+du 26.01.2011
 
-(RA/FAO 2004 227)
+(RA/FAO 04.02.2011)
 
-ev le 01.04.2004
+ev le 01.01.2011
 
-(RA/FAO 2004 227)
-
-Tableau des commentaires (RMCP)
+(RA/FAO 04.02.2011)
 
 811.03.1
+
+Tableau des commentaires (RMéCOP)
 
 en vigueur
 
 lien vers acte en vigueur
 
-Règlement sur le médiateur, sur l'organisation des Commissions d'examen des
-plaintes de patients, sur le fonctionnement du Conseil de santé et sur la
-procédure en matière de sanctions et de retrait d'autorisation (RMCP)
-du 17.03.2004
+Règlement sur le Bureau cantonal de la médiation et les Commissions
+d'examen des plaintes des patients et des résidents (RMéCOP)
+du 26.01.2011
 Préambule
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
+Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+RSV 850.61)
 
-Art. 1
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 7
+Art. 3
 
 lien vers article
 
-Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
+Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+RSV 850.61)
 
-Art. 8
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 9
+Art. 4
 
 lien vers article
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
-Art. 29
-
-lien vers article
-
-Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
-
-Art. 30
+Art. 11
 
 lien vers article
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
+Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+RSV 850.61)
 
-Art. 33
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 43
+Art. 12
 
 lien vers article
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
+Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+RSV 850.61)
 
-Art. 47
+Art. 17
 
 lien vers article
 
-Comm. A : Actuellement loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
+Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+RSV 850.61)
+
+Art. 19
+
+lien vers article
+
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
+Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+RSV 850.61)
+
+Art. 27
+
+lien vers article
+
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
+Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+RSV 850.61)
+
+Art. 28
+
+lien vers article
+
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
+Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+RSV 850.61)
+Comm. C : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+
+Art. 31
+
+lien vers article
+
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
+Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+RSV 850.61)
