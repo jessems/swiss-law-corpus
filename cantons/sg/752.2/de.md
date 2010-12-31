@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "752.2"
 title: "Vollzugsgesetz zur eidgenössischen Gewässerschutzgesetzgebung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/73665/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/73667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14583"
 format: "pdf"
 ---
@@ -27,97 +27,94 @@ Art. 1.
 1 Dieses Gesetz regelt den Vollzug der eidgenössischen
 Gewässerschutzgesetzgebung.
 Übertragung von Befugnissen
-Art. 2.
-1 Die Regierung kann Befugnisse staatlicher Stellen der politischen Gemeinde
+Art. 2.4
+1 Die Regierung kann Befugnisse kantonaler Stellen der politischen Gemeinde
 übertragen, wenn diese es beantragt.
 
 II. Reinhaltung der Gewässer
 1. Einleiten, Einbringen und Versickernlassen von Stoffen
-Abwasserbeseitigung4
+Abwasserbeseitigung5
 a) Grundsatz
-Art. 3.5
-1 Die zuständige Stelle des Staates bewilligt die Beseitigung von Abwasser
+Art. 3.6
+1 Die zuständige Stelle des Kantons bewilligt die Beseitigung von Abwasser
 durch:
 a) Einleiten in ein Gewässer;
 b) Versickernlassen.
 b) Versickernlassen von nicht verschmutztem Abwasser
-Art. 3bis.6
+Art. 3bis.7
 1 Das Versickernlassen von nicht verschmutztem Abwasser bewilligt die
 politische Gemeinde, ausgenommen:
 a) bei Betrieben und Überbauungen, in denen zum überwiegenden Teil
 nichthäusliches verschmutztes Abwasser anfällt oder in denen
 wassergefährdende Flüssigkeiten gelagert, befördert oder umgeschlagen
-werden und dafür eine Bewilligung nach der eidgenössischen Verordnung
-über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten vom
-1. Juli 19987 der zuständigen Stelle des Staates erforderlich ist8;
-b) bei Staatsstrassen;
-c) bei der Ausbeutung von Kies, Sand und anderem Material 9;
+werden und dafür eine Bewilligung nach der eidgenössischen
+Gewässerschutzverordnung vom 28. Oktober 19988 der zuständigen Stelle
+des Kantons erforderlich ist;9
+b) bei Kantonsstrassen;
+c) bei der Ausbeutung von Kies, Sand und anderem Material; 10
 d) wenn für erhebliche Mengen nicht verschmutzten Abwassers eine
 Versickerung vorgesehen ist;
 e) innerhalb von rechtskräftigen und zur Ausscheidung vorgesehenen
-Grundwasserschutzzonen und -arealen sowie in Zuströmbereichen Zu10;
+Grundwasserschutzzonen und -arealen sowie in Zuströmbereichen Zu;11
 f) bei Vorhaben in besonders gefährdeten Bereichen, die einer
 gewässerschutzrechtlichen Bewilligung der zuständigen Stelle des
-Staates11 bedürfen.
+Kantons12 bedürfen.
 c) Einleiten von nicht verschmutztem Abwasser in ein Gewässer
-Art. 3ter. 12
-1
-Das unmittelbare und mittelbare Einleiten von nicht verschmutztem
+Art. 3ter. 13
+1 Das unmittelbare und mittelbare Einleiten von nicht verschmutztem
 Abwasser in ein Gewässer bewilligt die politische Gemeinde nach den
-Vorgaben der zuständigen Stelle des Staates, ausgenommen:
-a) wenn das Vorhaben auf Grund anderer Bestimmungen dieses Gesetzes13
+Vorgaben der zuständigen Stelle des Kantons, ausgenommen:
+a) wenn das Vorhaben auf Grund anderer Bestimmungen dieses Gesetzes14
 einer gewässerschutzrechtlichen Bewilligung der zuständigen Stelle des
-Staates bedarf;
+Kantons bedarf;
 
 b) wenn die unmittelbar in das Gewässer einzuleitende Abwassermenge
 erheblich ist;
-c) wenn es sich um Abwasser von Staatsstrassen handelt;
-d) wenn es sich um Drainagewasser aus Untertagebauten 14 handelt;
-e) in Zuströmbereichen Z o15.
+c) wenn es sich um Abwasser von Kantonsstrassen handelt;
+d) wenn es sich um Drainagewasser aus Untertagebauten 15 handelt;
+e) in Zuströmbereichen Z o.16
 
-Sickerwasser aus Deponien16
-Art. 4.
-1
-Die politische Gemeinde sorgt für die Behebung von
+Sickerwasser aus Deponien17
+Art. 4.18
+1 Die politische Gemeinde sorgt für die Behebung von
 Gewässerverunreinigungen durch Sickerwasser aus Deponien.
-2 Die zuständige Stelle des Staates sorgt für die Behebung von
-Gewässerverunreinigungen durch Sickerwasser aus vom Staat bewilligten
+2
+Die zuständige Stelle des Kantons sorgt für die Behebung von
+Gewässerverunreinigungen durch Sickerwasser aus vom Kanton bewilligten
 Deponien.
-3 Die zuständige Stelle des Staates erstellt unter Mitwirkung der politischen
+3 Die zuständige Stelle des Kantons erstellt unter Mitwirkung der politischen
 Gemeinden den Kataster der stillgelegten Deponien.
 
 2. Entwässerungsplanung, Behandlung des Abwassers und Verwertung
-des Hofdüngers17
+des Hofdüngers19
 Entwässerungsplanung
-a) regionaler Entwässerungsplan 18
-Art. 4bis.19
+a) regionaler Entwässerungsplan 20
+Art. 4bis.21
 1 Die Regierung erlässt bei Bedarf nach Anhören des Rates der betroffenen
 politischen Gemeinden regionale Entwässerungspläne.
-b) kommunaler Entwässerungsplan und Abwasserkataster 20
-Art. 5.21
+b) kommunaler Entwässerungsplan und Abwasserkataster 22
+Art. 5.23
 1
 Die politische Gemeinde erstellt den generellen Entwässerungsplan und
 führt einen Abwasserkataster.
-2
-Der generelle Entwässerungsplan bedarf der Genehmigung des zuständigen
+2 Der generelle Entwässerungsplan bedarf der Genehmigung des zuständigen
 Departementes.
-c) Klärschlammentsorgung22
-Art. 6.23
+c) Klärschlammentsorgung24
+Art. 6.25
 1
 Die Regierung erlässt den Klärschlamm-Entsorgungsplan.
 2
-Die zuständige Stelle des Staates erteilt die Zustimmung für eine vom
+Die zuständige Stelle des Kantons erteilt die Zustimmung für eine vom
 Klärschlamm-Entsorgungsplan abweichende Entsorgung. Sie hört die
 Behörde des Empfängerkantons an, wenn der Klärschlamm in einem anderen
-Kanton entsorgt werden soll24.
-Abwasseranlagen25
+Kanton entsorgt werden soll26.
+Abwasseranlagen27
 a) Erstellung und Betrieb
 Art. 7.
 1
 Die politische Gemeinde sorgt für Erstellung und Betrieb öffentlicher
 Kanalisationen und zentraler Abwasserreinigungsanlagen.
-2
-Öffentliche und private Abwasseranlagen werden in Übereinstimmung mit
+2 Öffentliche und private Abwasseranlagen werden in Übereinstimmung mit
 dem generellen Entwässerungsplan erstellt.
 b) gemeinsame Anlagen
 Art. 8.
@@ -129,12 +126,12 @@ Die Regierung kann politische Gemeinden verpflichten, öffentliche
 Abwasseranlagen gemeinsam zu erstellen, wenn der Gewässerschutz,
 erhebliche wirtschaftliche Vorteile oder ein gerechter Lastenausgleich dies
 erfordern.
-3
-Können sich die politischen Gemeinden über die Kostenanteile nicht
+3 Können sich die politischen Gemeinden über die Kostenanteile nicht
 verständigen, entscheidet das zuständige Departement.
 c) Mitbenützung
-Art. 9.26
-1 Die politische Gemeinde kann den Inhaber einer Abwasseranlage
+Art. 9.28
+1
+Die politische Gemeinde kann den Inhaber einer Abwasseranlage
 verpflichten, die Mitbenützung zu gestatten.
 2
 Das zuständige Departement kann die Mitbenützung über die
@@ -147,33 +144,34 @@ angemessen. Im Streitfall entscheidet der Zivilrichter.
 ausserhalb des Gemeinde- oder Verbandsgebietes werden Art. 8 Abs. 1 und 3
 dieses Gesetzes sachgemäss angewendet.
 
-d) Überwachung27 und Fachpersonal
-Art. 10.
-1 Die zuständige Stelle des Staates sorgt für die Überwachung von
+d) Überwachung29 und Fachpersonal
+Art. 10.30
+1
+Die zuständige Stelle des Kantons sorgt für die Überwachung von
 Abwasseranlagen und die Ausbildung des Personals.
-e) ausserordentliche Ereignisse 28
-Art. 11.
+e) ausserordentliche Ereignisse 31
+Art. 11.32
 1
-Die zuständige Stelle des Staates sorgt für Meldung und Information bei
+Die zuständige Stelle des Kantons sorgt für Meldung und Information bei
 ausserordentlichen Ereignissen beim Betrieb von Abwasseranlagen.
-Klärschlamm29
-Art. 12.
-1 Die zuständige Stelle des Staates vollzieht die Vorschriften über Lagerung
-und Untersuchung von Klärschlamm.
-2 Sie trifft Massnahmen bei zu hohem Schadstoffgehalt.
-Anschlusspflicht30
-Art. 13. 31
+Klärschlamm33
+Art. 12.34
 1
-Über die Einleitung von kommunalem Abwasser 32 und Abwasser von
-Baustellen in die Schmutzwasserkanalisation entscheidet die politische
-Gemeinde, wenn es sich nicht um Abwasser von Staatsstrassen oder von
-Überbauungen mit überwiegendem Anteil an Industrieabwasser 33 oder
-anderem verschmutztem Abwasser nach der eidgenössischen
-Gewässerschutzverordnung vom 28. Oktober 199834 handelt.
+Die zuständige Stelle des Kantons vollzieht die Vorschriften über Lagerung
+und Untersuchung von Klärschlamm.
 2
-Die zuständige Stelle des Staates entscheidet über andere Einleitungen.
+Sie trifft Massnahmen bei zu hohem Schadstoffgehalt.
+Anschlusspflicht35
+Art. 13.36
+1 Über die Einleitung von kommunalem Abwasser 37 und Abwasser von
+Baustellen in die Schmutzwasserkanalisation entscheidet die politische
+Gemeinde, wenn es sich nicht um Abwasser von Kantonsstrassen oder von
+Überbauungen mit überwiegendem Anteil an Industrieabwasser 38 oder
+anderem verschmutztem Abwasser nach der eidgenössischen
+Gewässerschutzverordnung vom 28. Oktober 199839 handelt.
+2 Die zuständige Stelle des Kantons entscheidet über andere Einleitungen.
 Abwasserreglement
-Art. 14.
+Art. 14.40
 1
 Die politische Gemeinde regelt durch Reglement:
 a) Erstellung und Betrieb öffentlicher Kanalisationen und zentraler
@@ -182,17 +180,15 @@ b) das Verfahren betreffend Anschlusspflicht;
 c) die Deckung der Erstellungs- und Betriebskosten.
 Abgaben
 a) Grundsatz
-Art. 15. 35
-1
-Die politische Gemeinde erhebt für Erstellung und Betrieb öffentlicher
+Art. 15. 41
+1 Die politische Gemeinde erhebt für Erstellung und Betrieb öffentlicher
 Abwasseranlagen Abgaben nach diesem Gesetz.
-2
-Die Abgaben decken die nach Abzug von Abgeltungen von Bund und
+2 Die Abgaben decken die nach Abzug von Abgeltungen von Bund und
 Kanton verbleibenden Kosten.
 3
 Die Regierung kann die politische Gemeinde auf ihren Antrag
 ausnahmsweise ermächtigen, Mittel aus dem Gemeindehaushalt
-einzusetzen36.
+einzusetzen42.
 b) Gebühren
 1. allgemein
 Art. 16.
@@ -203,11 +199,12 @@ Grundeigentümer Gebühren.
 Die Gebühren entsprechen der Belastung der Abwasseranlagen durch den
 Verursacher.
 2. Grundgebühr
-Art. 17. 37
+Art. 17. 43
 1
 Eine Grundgebühr kann insbesondere zur Deckung der Kosten erhoben
 werden, die unabhängig von der Belastung der Abwasseranlagen anfallen.
-2 Die Kosten für die Beseitigung von nicht verschmutztem Abwasser können
+2
+Die Kosten für die Beseitigung von nicht verschmutztem Abwasser können
 in die Grundgebühr eingeschlossen werden.
 3. verschmutztes Abwasser
 Art. 18.
@@ -256,11 +253,11 @@ Die Bemessungsgrundlagen können miteinander verbunden werden.
 3 Die Höhe der Beiträge für Bauten und Anlagen mit ausserordentlich
 grossem oder kleinem Abwasseranfall oder frachtmässiger Belastung kann
 besonders geregelt werden.
-Sonderfälle und besondere Verfahren 38
-a) Staat
-Art. 22. 39
+Sonderfälle und besondere Verfahren 44
+a) Kanton 45
+Art. 22.46
 1
-Die zuständige Stelle des Staates:
+Die zuständige Stelle des Kantons:
 a) regelt Vorbehandlung und zweckmässige Beseitigung von Abwasser, das
 für die Behandlung in einer zentralen Abwasserreinigungsanlage nicht
 geeignet ist;
@@ -273,106 +270,107 @@ d) entscheidet über die landwirtschaftliche Verwertung von häuslichem
 Abwasser in Landwirtschaftsbetrieben mit erheblichem Rindvieh- und
 Schweinebestand.
 b) politische Gemeinde
-Art. 23. 40
+Art. 23. 47
 1
 Die politische Gemeinde sorgt für die Trennung von verschmutztem und
 stetig anfallendem nicht verschmutztem Abwasser.
-Betriebe mit Nutztierhaltung 41
-Art. 24.42
-1 Die zuständige Stelle des Staates vollzieht die Vorschriften über Betriebe
+Betriebe mit Nutztierhaltung 48
+Art. 24.49
+1
+Die zuständige Stelle des Kantons vollzieht die Vorschriften über Betriebe
 mit Nutztierhaltung.
 2
 Art. 4 des Grossratsbeschlusses über umweltgefährdende Stoffe und
-Anlagen vom 6. April 198943 bleibt vorbehalten.
-Kontrolle von Anlagen 44
-Art. 25.
+Anlagen vom 6. April 198950 bleibt vorbehalten.
+Kontrolle von Anlagen 51
+Art. 25.52
 1
-Die zuständige Stelle des Staates kann die politische Gemeinde für die
+Die zuständige Stelle des Kantons kann die politische Gemeinde für die
 periodische Kontrolle von Abwasseranlagen, von Anlagen für Hofdünger und
 von Rauhfuttersilos beiziehen.
 Massnahmen der Landwirtschaft
-Art. 25bis.45
+Art. 25bis.53
 1
-Die zuständige Stelle des Staates vollzieht die Bestimmungen über
-Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und
+Die zuständige Stelle des Kantons vollzieht die Bestimmungen über
 
-Auswaschung von Stoffen46.
+Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und
+Auswaschung von Stoffen.54
 
 3. Abwassertechnische Voraussetzungen für die Erteilung von
-Baubewilligungen47
+Baubewilligungen55
 Prüfung
-Art. 26.
+Art. 26.56
 1
 Die politische Gemeinde prüft bei der Erteilung von Baubewilligungen, ob
 die abwassertechnischen Voraussetzungen erfüllt sind.
 2
-Sie hört die zuständige Stelle des Staates vor der Erteilung von
+Sie hört die zuständige Stelle des Kantons vor der Erteilung von
 Baubewilligungen an für:
 a) Neu- und Umbauten ausserhalb des Bereiches öffentlicher Kanalisationen;
 b) kleinere Gebäude und Anlagen im Bereich öffentlicher Kanalisationen, die
 noch nicht angeschlossen werden können.
 
 4. Planerischer Schutz
-Gewässerschutzbereiche48
+Gewässerschutzbereiche57
 a) Einteilung
-Art. 27. 49
+Art. 27. 58
 1
 Das zuständige Departement teilt nach Anhören des Gemeinderates das
 Gemeindegebiet in Gewässerschutzbereiche ein, bezeichnet die besonders
-gefährdeten Bereiche50 und stellt diese in der Gewässerschutzkarte 51 dar.
+gefährdeten Bereiche59 und stellt diese in der Gewässerschutzkarte 60 dar.
 2
 Die Gewässerschutzkarte kann angepasst werden, wenn sie den
 tatsächlichen Verhältnissen nicht mehr entspricht.
-3 Wer ein eigenes schutzwürdiges Interesse dartut, kann die Anpassung der
+3
+Wer ein eigenes schutzwürdiges Interesse dartut, kann die Anpassung der
 Gewässerschutzkarte beantragen.
-b) Bewilligungen in besonders gefährdeten Bereichen 52
-Art. 28.53
-1
-Die zuständige Stelle des Staates erteilt Bewilligungen in besonders
+b) Bewilligungen in besonders gefährdeten Bereichen 61
+Art. 28.62
+1 Die zuständige Stelle des Kantons erteilt Bewilligungen in besonders
 gefährdeten Bereichen für Erstellung und Änderung von Bauten und Anlagen,
 die eine Gefahr für die Gewässer darstellen, für Bohrungen, Grabungen,
 Erdbewegungen und ähnliche Arbeiten sowie für dauernde Bewässerungen
 und Entwässerungen.
-2 In den Gewässerschutzbereichen A und Z erteilt die politische Gemeinde
-u
-u
-die Bewilligung nach den Vorgaben der zuständigen Stelle des Staates für:
+2
+In den Gewässerschutzbereichen A u und Z u erteilt die politische Gemeinde
+die Bewilligung nach den Vorgaben der zuständigen Stelle des Kantons für:
 a) Grabungen, Erdbewegungen und ähnliche Arbeiten über dem mittleren
 Grundwasserspiegel, ausgenommen bei der Ausbeutung von Kies, Sand
-und anderem Material54;
+und anderem Material; 63
 b) Erstellung und Änderung von Bauten und Anlagen, ausgenommen
-Staatsstrassen und Lageranlagen für flüssige Hofdünger, über dem
+Kantonsstrassen und Lageranlagen für flüssige Hofdünger, über dem
 mittleren Grundwasserspiegel, wenn:
 1. kein, nur nicht verschmutztes oder zum überwiegenden Teil häusliches
 Abwasser anfällt;
 2. keine wassergefährdenden Flüssigkeiten gelagert oder umgeschlagen
-werden, keine Bewilligung nach der eidgenössischen Verordnung über den
-Schutz der Gewässer vor wassergefährdenden Flüssigkeiten vom 1. Juli
-199855 erforderlich ist oder die politische Gemeinde nach Art. 35 Abs. 2
-dieses Gesetzes für die Erteilung der Bewilligung zuständig ist.
+werden, keine Bewilligung nach der eidgenössischen
+Gewässerschutzverordnung vom 28. Oktober 199864 erforderlich ist oder
+die politische Gemeinde nach Art. 35 Abs. 2 dieses Gesetzes für die
+Erteilung der Bewilligung zuständig ist.
 3
 In den Gewässerschutzbereichen A o und Z o erteilt die politische Gemeinde
 die Bewilligung nach Massgabe von Abs. 2 dieser Bestimmung. Dabei
 entfällt die Einschränkung bezüglich des mittleren Grundwasserspiegels.
 4
-Die zuständige Stelle des Staates erteilt Bewilligungen in den zur
+Die zuständige Stelle des Kantons erteilt Bewilligungen in den zur
 Ausscheidung vorgesehenen Grundwasserschutzzonen und -arealen nach
 Massgabe von Art. 19 Abs. 2 des eidgenössischen Gewässerschutzgesetzes
-vom 24. Januar 199156.
+vom 24. Januar 199165.
 c) Bewilligungen ausserhalb besonders gefährdeter Bereiche
-Art. 28bis.57
-1 Bohrungen und erhebliche Grabungen bedürfen einer Bewilligung der
-zuständigen Stelle des Staates.
-d) besondere Massnahmen in Zuströmbereichen
-Art. 28ter.58
+Art. 28bis.66
 1
-Sind in Zuströmbereichen 59 besondere Massnahmen 60 erforderlich, werden
+Bohrungen und erhebliche Grabungen bedürfen einer Bewilligung der
+zuständigen Stelle des Kantons.
+d) besondere Massnahmen in Zuströmbereichen
+Art. 28ter.67
+1
+Sind in Zuströmbereichen 68 besondere Massnahmen 69 erforderlich, werden
 sie in sachgemässer Anwendung von Art. 39bis Abs. 1 und 2, Art. 39ter,
 Art. 39quater Abs. 2 und Art. 39quinquies dieses Gesetzes festgelegt.
 2
 Sie können befristet werden.
 
-Grundwasserschutzzonen und -areale 61
+Grundwasserschutzzonen und -areale 70
 a) Zuständigkeit
 Art. 29.
 1
@@ -418,211 +416,238 @@ Anreicherungsanlagen überwälzen.
 2 Der Gemeinderat erlässt die Verfügungen, wenn nicht das zuständige
 Departement die Ausscheidung vorgenommen hat.
 Zuständigkeiten in der Zone S
-Art. 34.62
+Art. 34.71
 1 Die politische Gemeinde erlässt in den rechtskräftig ausgeschiedenen
 Grundwasserschutzzonen und -arealen (Zonen S) die in den
 Schutzzonenreglementen vorgesehenen Verfügungen, wenn für die
-Bewilligung der Massnahme nicht eine Stelle des Staates zuständig ist.
-2 Die zuständige Stelle des Staates erteilt Ausnahmebewilligungen und ordnet
-weiter gehende Schutzmassnahmen an.
+Bewilligung der Massnahme nicht eine Stelle des Kantons zuständig ist.
+2 Die zuständige Stelle des Kantons erteilt Ausnahmebewilligungen und
+ordnet weiter gehende Schutzmassnahmen an.
 
 5. Umgang mit wassergefährdenden Flüssigkeiten
-Anlagen mit wassergefährdenden Flüssigkeiten 63
-Art. 35. 64
-1 Die zuständige Stelle des Staates:
+Anlagen mit wassergefährdenden Flüssigkeiten 72
+Art. 35.73
+1 Die zuständige Stelle des Kantons:
 a) bewilligt Errichtung, Änderung und Erweiterung von Anlagen mit
 wassergefährdenden Flüssigkeiten und nimmt diese ab;
 b) erteilt Ausnahmebewilligungen bei Überschreitung der für die
-Gewässerschutzbereiche Au und A o zulässigen Höchstmenge65.
+Gewässerschutzbereiche Au und A o zulässigen Höchstmenge74.
 2
 
 Die politische Gemeinde ist zuständig für Bewilligung und Abnahme von
 Brennstofftanks im Gebäudeinnern und vorübergehend stationierten
-Tankanlagen, ausgenommen bei Betrieben, in denen Industrieabwasser66 oder
+Tankanlagen, ausgenommen bei Betrieben, in denen Industrieabwasser75 oder
 anderes verschmutztes Abwasser nach der eidgenössischen
-Gewässerschutzverordnung vom 28. Oktober 199867 anfällt.
+Gewässerschutzverordnung vom 28. Oktober 199876 anfällt.
 
 3
 
 Art. 28 dieses Gesetzes bleibt vorbehalten.
 
-Sammelstellen68
-Art. 36.
-1 Errichtung und Betrieb von Sammelstellen für wassergefährdende
-Flüssigkeiten richten sich nach den Vorschriften für Sonder- und Giftabfälle
-in der Gesetzgebung über umweltgefährdende Stoffe und Anlagen.
-Revision von Lageranlagen 69
-Art. 37. 70
+Meldepflichtige Anlagen
+Art. 35bis.77
+1 Der Inhaber meldet der politischen Gemeinde:
+a) das Ausserbetriebnehmen von bewilligungspflichtigen Lageranlagen mit
+wassergefährdenden Flüssigkeiten;
+b) das Errichten, Ändern oder Ausserbetriebnehmen von:
+1. nicht bewilligungspflichtigen Lageranlagen mit wassergefährdenden
+Flüssigkeiten, die in kleinen Mengen Wasser verunreinigen können, mit
+einem Fassungsvermögen von mehr als 450 Litern je Lagerbehälter;
+2. nicht bewilligungspflichtigen Gebindelagern in den besonders gefährdeten
+Bereichen78 mit insgesamt mehr als 450 Litern wassergefährdenden
+Flüssigkeiten, die in kleinen Mengen Wasser verunreinigen können.
+2 Die Regierung regelt die Einzelheiten durch Verordnung 79.
+Pflichten der zuständigen Stellen
+Art. 35ter.80
 1
-Die zuständige Stelle des Staates vollzieht die Vorschriften über die
-Revision von Lageranlagen.
-Lagerbehälter
-a) Tankkataster
-Art. 37bis.71
-1
-Die zuständige Stelle des Staates führt einen Kataster der
-bewilligungspflichtigen und der meldepflichtigen Lagerbehälter
-(Tankkataster)72.
-b) Vignette
-Art. 37ter.73
-1 Bewilligungs- und meldepflichtige Lagerbehälter werden mit je einer
-Vignette versehen.
+Die nach Art. 35 dieses Gesetzes für die Anlage zuständige Stelle
+überwacht die Einhaltung der Vorschriften über die periodischen Kontrollen
+der bewilligungspflichtigen Lageranlagen und der Leckanzeigesysteme81.
 2
-Die Vignette wird abgegeben, wenn:
-a) der bewilligungspflichtige Lagerbehälter 74:
-1. durch die zuständige Stelle bewilligt und von dieser abgenommen wurde;
-2. revidiert wurde und festgestellte Mängel behoben wurden;
-b) der meldepflichtige Lagerbehälter75:
-1. ordnungsgemäss erstellt oder geändert wurde;
-2. der zuständigen Stelle gemeldet wurde.
-3 Die Regierung regelt die Einzelheiten durch Verordnung 76, insbesondere die
-verschiedenen Vignettenarten und die Abgabe der Vignette. Sie kann
-Revisionsunternehmen Vollzugsaufgaben, insbesondere die Abgabe der
-Vignette, übertragen.
-c) Befüllen 77
-Art. 37quater.78
+Der Inhaber einer der in Abs. 1 dieser Bestimmung genannten Anlagen
+weist der zuständigen Stelle auf deren Verlangen nach, dass:
+a) die vorgeschriebenen Kontrollen durch eine Fachperson 82 vorgenommen
+wurden;
+b) die aufgrund des Kontrollergebnisses erforderlichen
+Instandstellungsarbeiten durch eine Fachperson ausgeführt wurden.
+3
+Die Regierung regelt die Einzelheiten durch Verordnung 83.
+Fachpersonen
+a) Qualifikationen
+Art. 35quater.84
 1
-Inhaber und Dritte dürfen einen Lagerbehälter nur befüllen, wenn dieser mit
-einer gültigen Vignette versehen ist.
-2 Der Nachweis, dass ein Lagerbehälter befüllt werden darf, kann
-ausnahmsweise auf andere Weise erbracht werden.
-d) Gebühren
-Art. 37quinquies. 79
-1 Für die Vignette wird vom Inhaber des Lagerbehälters eine Gebühr erhoben.
-2
-Die Gebühren decken den Aufwand des Staates für den Vollzug der
-Vorschriften über die Revisionsarbeiten und die Führung des Tankkatasters.
-3 Die Regierung legt die Gebühren durch Verordnung80 fest.
+Personen, die Anlagen mit wassergefährdenden Flüssigkeiten erstellen,
+ändern, kontrollieren, befüllen, warten, entleeren und ausser Betrieb setzen
+dürfen85, informieren die zuständige Stelle des Kantons nach deren
+Anordnung über Art und Umfang ihrer Tätigkeit auf diesem Gebiet und
+weisen die dafür erforderlichen Qualifikationen86 nach.
+2 Die Regierung legt die Anforderungen und deren Nachweis durch
+Verordnung87 fest.
+b) Meldepflichten
+Art. 35quinquies. 88
+1 Die Fachpersonen melden der politischen Gemeinde:
+a) die bei der Ausübung ihrer beruflichen Tätigkeit festgestellten
+gesetzwidrigen Zustände, die eine konkrete Gefahr für die Gewässer
+darstellen;
+b) die Weigerung des Inhabers einer Anlage, die anlässlich einer
+vorgeschriebenen periodischen Kontrolle festgestellten Mängel innert
+angemessener Frist beheben zu lassen.
+2 Die politische Gemeinde übermittelt Meldungen nach Abs. 1 dieser
+Bestimmung der zuständigen Stelle des Kantons, wenn der Kanton für die
+Anlage zuständig ist.
+Art. 36.89
+Kontrollen von Lageranlagen mit wassergefährdenden Flüssigkeiten
+Art. 37.90
+1 Die ausführende Fachperson stellt dem Inhaber der Anlage einen
+schriftlichen Rapport aus über:
+a) die vorgenommene Kontrolle;
+b) das Ergebnis der Kontrolle;
+c) die ausgeführten Instandstellungs- oder Stilllegungsarbeiten;
+d) die verbleibenden Mängel der Anlage.
+2 Die zuständige Stelle des Kantons sorgt für die Einhaltung der Vorschriften
+über die Anforderungen an Fachpersonen, die Anlagen mit
+wassergefährdenden Flüssigkeiten erstellen, ändern, kontrollieren, befüllen,
+warten, entleeren und ausser Betrieb setzen dürfen und über den bei der
+Herstellung von Anlageteilen einzuhaltenden Stand der Technik91.
+3
+Die Regierung legt die Anforderungen durch Verordnung 92 fest.
 
-6. Massnahmen am Gewässer81
+Register der Lageranlagen mit wassergefährdenden Flüssigkeiten
+Art. 37bis.93
+1 Die nach Art. 35 dieses Gesetzes zuständigen Stellen führen ein Register
+der bewilligungspflichtigen und der meldepflichtigen Lagerbehälter mit
+wassergefährdenden Flüssigkeiten in ihrem Zuständigkeitsbereich.
+2
+Die Regierung regelt die Einzelheiten durch Verordnung 94.
+Art. 37ter.95
+Art. 37quater.96
+Art. 37quinquies. 97
+
+6. Massnahmen am Gewässer98
 Zusätzliche Massnahmen
-Art. 38.
+Art. 38.99
 1
-Die zuständige Stelle des Staates ordnet zusätzliche Massnahmen am
+Die zuständige Stelle des Kantons ordnet zusätzliche Massnahmen am
 Gewässer an, wenn die Anforderungen an die Wasserqualität nicht erfüllt
 sind.
 
 III. Sicherung angemessener Restwassermengen und Verhinderung
 anderer nachteiliger Einwirkungen auf Gewässer
-Wasserentnahmen82
-Art. 39.
-1 Die zuständige Stelle des Staates vollzieht die Vorschriften über die
+Wasserentnahmen100
+Art. 39.101
+1 Die zuständige Stelle des Kantons vollzieht die Vorschriften über die
 Wasserentnahmen.
-Schutz- und Nutzungsplanung 83
+Schutz- und Nutzungsplanung 102
 a) Instrumentarium und Grundlagen
-Art. 39bis.84
-
-1 Die Schutz- und Nutzungsplanung nach dem eidgenössischen
-
-Gewässerschutzgesetz vom 24. Januar 199185 wird umgesetzt durch:
+Art. 39bis.103
+1
+Die Schutz- und Nutzungsplanung nach dem eidgenössischen
+Gewässerschutzgesetz vom 24. Januar 1991104 wird umgesetzt durch:
 a) Schutz- und Nutzungspläne;
 b) Schutzverfügungen;
 c) andere Massnahmen, einschliesslich Leistungsvereinbarungen, die einen
 angemessenen Schutz gewährleisten.
-2 Schutz- und Nutzungspläne bestehen aus dem Plan 1:10 000 und dem
+2
+Schutz- und Nutzungspläne bestehen aus dem Plan 1:10 000 und dem
 Reglement.
-3
-Der Gesuchsteller erstellt die Grundlagen für die Schutz- und
+3 Der Gesuchsteller erstellt die Grundlagen für die Schutz- und
 Nutzungsplanung nach den Vorgaben des Bundesrechts und den
 Anordnungen des zuständigen Departementes.
-
 b) Erlass und Verfahren
-Art. 39ter.86
-1
-Das zuständige Departement erlässt nach Anhören des Gemeinderates die
+Art. 39ter.105
+1 Das zuständige Departement erlässt nach Anhören des Gemeinderates die
 Schutz- und Nutzungspläne, die Schutzverfügungen sowie die Verfügungen
 über Leistungspflichten und schliesst Leistungsvereinbarungen ab.
-2
-Auf das Verfahren zum Erlass, zur Änderung und zur Aufhebung der
+2 Auf das Verfahren zum Erlass, zur Änderung und zur Aufhebung der
 Schutz- und Nutzungspläne werden Art. 29, 29bis und 32 des Baugesetzes
-vom 6. Juni 197287 sachgemäss angewendet.
+vom 6. Juni 1972106 sachgemäss angewendet.
 c) Wirkung
-Art. 39quater.88
-1 Schutz- und Nutzungspläne, Schutzverfügungen, Verfügungen über
+Art. 39quater.107
+1
+Schutz- und Nutzungspläne, Schutzverfügungen, Verfügungen über
 Leistungspflichten und Leistungsvereinbarungen gelten während der Laufzeit
 der mit der Bewilligung für die Wasserentnahme zusammenhängenden
 Wasserrechtskonzession oder Nutzungsbewilligung nach dem Gesetz über die
-Gewässernutzung vom 5. Dezember 196089, für welche die
+Gewässernutzung vom 5. Dezember 1960108, für welche die
 Schutzmassnahmen vereinbart oder verfügt worden sind.
 2 Schutz- und Nutzungspläne gehen kommunalen Nutzungsplänen vor und
 sind für jedermann verbindlich.
 d) Rechtschutz
-Art. 39quinquies. 90
-1
-Schutz- und Nutzungspläne, Schutzverfügungen, Verfügungen über
+Art. 39quinquies. 109
+1 Schutz- und Nutzungspläne, Schutzverfügungen, Verfügungen über
 Leistungspflichten und Leistungsvereinbarungen können mit Rekurs bei der
 Regierung angefochten werden.
+
 Sanierungsvorbericht
-Art. 40.91
-1 Der zur Wasserentnahme Berechtigte erstellt nach den Weisungen der
-zuständigen Stelle des Staates einen Vorbericht über die Sanierung seiner
+Art. 40.110
+1
+Der zur Wasserentnahme Berechtigte erstellt nach den Weisungen der
+zuständigen Stelle des Kantons einen Vorbericht über die Sanierung seiner
 Anlage.
-Ausnahmebewilligungen bei Fliessgewässern92
-Art. 41.
-1 Die zuständige Stelle des Staates erteilt Ausnahmebewilligungen für:
+Ausnahmebewilligungen bei Fliessgewässern111
+Art. 41.112
+1 Die zuständige Stelle des Kantons erteilt Ausnahmebewilligungen für:
 a) Verbauung und Korrektion von Fliessgewässern in überbauten Gebieten;
 b) Überdecken und Eindolen von Fliessgewässern.
-Schüttungen93
-Art. 42.
-1 Die zuständige Stelle des Staates bewilligt Schüttungen in Seen.
-Stauräume und Stauanlagen 94
-Art. 43.
-1 Die zuständige Stelle des Staates:
+Schüttungen113
+Art. 42.114
+1 Die zuständige Stelle des Kantons bewilligt Schüttungen in Seen.
+Stauräume und Stauanlagen 115
+Art. 43.116
+1 Die zuständige Stelle des Kantons:
 a) bewilligt Spülungen und Entleerungen des Stauraumes bei Stauanlagen;
 b) bewilligt Ausnahmen für die Rückgabe von Treibgut in ein Gewässer;
 c) ordnet bauliche Vorkehren für das Einsammeln von Treibgut an.
 2 Die politische Gemeinde erlässt die Anordnungen für das periodische
 Einsammeln von Treibgut.
-Erhaltung von Grundwasservorkommen 95
-Art. 44.
-1 Die zuständige Stelle des Staates vollzieht die Vorschriften über die
+Erhaltung von Grundwasservorkommen 117
+Art. 44.118
+1 Die zuständige Stelle des Kantons vollzieht die Vorschriften über die
 Erhaltung von Grundwasservorkommen.
-Ausbeutung von Kies, Sand und anderem Material 96
-Art. 45.
-
-1 Die zuständige Stelle des Staates vollzieht die Vorschriften über die
-
+Ausbeutung von Kies, Sand und anderem Material 119
+Art. 45.120
+1
+Die zuständige Stelle des Kantons vollzieht die Vorschriften über die
 Ausbeutung von Kies, Sand und anderem Material.
-2
-Vorbehalten bleibt die Zuständigkeit für den Materialbezug aus den
+2 Vorbehalten bleibt die Zuständigkeit für den Materialbezug aus den
 Binnenkanälen und dem alten Rheinlauf nach der Gesetzgebung über die
-Gewässernutzung 97.
-
+Gewässernutzung 121.
 Markierversuche
 Art. 46.
-1
-Wer Markierversuche in einem Gewässer durchführt, teilt dies der
+1 Wer Markierversuche in einem Gewässer durchführt, teilt dies der
 kantonalen Gewässerschutzfachstelle vorgängig mit.
 
-IV. Vollzug, Grundlagenbeschaffung und Information98
+IV. Vollzug, Grundlagenbeschaffung und Information122
 1. Vollzug
-Gewässerschutzfachstelle99
+Gewässerschutzfachstelle123
 Art. 47.
-1
-Die Regierung bezeichnet die kantonale Gewässerschutzfachstelle.
-2 Die kantonale Gewässerschutzfachstelle vollzieht die eidgenössische
+1 Die Regierung bezeichnet die kantonale Gewässerschutzfachstelle.
+2
+Die kantonale Gewässerschutzfachstelle vollzieht die eidgenössische
 Gewässerschutzgesetzgebung, soweit nicht Bundesrecht oder kantonales
 Recht etwas anderes bestimmen.
 Aufsicht
-Art. 48.
+Art. 48.124
 1 Die Regierung bestimmt durch Verordnung, unter welchen
-Voraussetzungen die politische Gemeinde den staatlichen Stellen
+Voraussetzungen die politische Gemeinde den kantonalen Stellen
 Verfügungen zustellt.
-2 Die zuständigen Stellen des Staates können der politischen Gemeinde in
+2
+Die zuständigen Stellen des Kantons können der politischen Gemeinde in
 besonderen Fällen beim Erlass von Verfügungen Kontrollaufgaben
 übertragen, wenn der Aufwand zumutbar ist.
-Gewässerschutzpolizei100
-Art. 49.
+Gewässerschutzpolizei125
+Art. 49.126
 1 Die Gewässerschutzpolizei ist Aufgabe der politischen Gemeinde.
 2
-Die Regierung bestimmt durch Verordnung, inwieweit Stellen des Staates
+Die Regierung bestimmt durch Verordnung, inwieweit Stellen des Kantons
 diese Aufgabe erfüllen.
-Schadenwehr101
-Art. 50.
+
+Schadenwehr127
+Art. 50.128
 1
-Für die Schadenwehr wird die Feuerschutzgesetzgebung 102 sachgemäss
+Für die Schadenwehr wird die Feuerschutzgesetzgebung 129 sachgemäss
 angewendet.
-2 Die Regierung bezeichnet die für die Aufgaben des Staates bei der
+2 Die Regierung bezeichnet die für die Aufgaben des Kantons bei der
 Schadenwehr zuständige Stelle.
 Weitergehende Massnahmen
 a) Massnahmen
@@ -631,28 +656,27 @@ Art. 51.
 drohenden Gefahr für die Gewässer hinausgehenden Massnahmen zur
 Feststellung und zur Behebung eines Schadens.
 b) Kosten
-Art. 52.
+Art. 52.130
 1 Können die Kosten nicht dem Verursacher überbunden werden, trägt die
 politische Gemeinde die Kosten, auf deren Gebiet der Schaden eingetreten ist.
-2
-Der Staat leistet angemessene Beiträge an diese Kosten, wenn der
+2 Der Kanton leistet angemessene Beiträge an diese Kosten, wenn der
 politischen Gemeinde die volle Kostentragung nicht zugemutet werden kann.
 Die Regierung legt die Höhe der Beiträge im Einzelfall fest.
-Düngerberatung103
-Art. 53.104
+Düngerberatung131
+Art. 53.132
 1 Die Regierung bezeichnet die für die Düngerberatung zuständige Stelle des
-Staates.
-2
-Diese überwacht und koordiniert auch Verwertung und Entsorgung von
+Kantons.
+2 Diese überwacht und koordiniert auch Verwertung und Entsorgung von
 Klärschlamm.
-Beizug Dritter105
-Art. 54.
-1
-Staat und politische Gemeinde können für die Erfüllung ihrer Aufgaben
+Beizug Dritter133
+Art. 54.134
+1 Kanton und politische Gemeinde können für die Erfüllung ihrer Aufgaben
 öffentlich-rechtliche Körperschaften und Anstalten sowie Private beiziehen
-
 oder ihnen einzelne Aufgaben übertragen.
-
+Normen, Richtlinien und Empfehlungen von Fachorganisationen
+Art. 54bis.135
+1 Die Regierung kann Normen, Richtlinien und Empfehlungen von
+Fachorganisationen durch Verordnung verbindlich erklären.
 Interkantonale oder internationale Vereinbarungen
 Art. 55.
 1
@@ -660,78 +684,102 @@ Die Regierung kann mit anderen Kantonen und Staaten gemeinsame
 Gewässerschutzmassnahmen vereinbaren.
 
 2. Grundlagenbeschaffung
-Aufgaben106
-Art. 56.
-1 Die zuständigen Stellen des Staates:
+Aufgaben136
+Art. 56.137
+1
+Die zuständigen Stellen des Kantons:
 a) führen die für den Vollzug der Gewässerschutzgesetzgebung
 erforderlichen Erhebungen durch;
 b) erstellen das Inventar über die Wasserversorgungsanlagen und
 Grundwasservorkommen.
 
-3. Information107
-Aufgaben108
-Art. 56bis.109
-1 Die zuständige Stelle des Staates informiert über den Zustand der Gewässer,
-den Gewässerschutz und die getroffenen Massnahmen.
+3. Information138
+Aufgaben139
+Art. 56bis.140
+1 Die zuständige Stelle des Kantons informiert über den Zustand der
+Gewässer, den Gewässerschutz und die getroffenen Massnahmen.
 
-IVbis. Strafbestimmungen und Herausgabe amtlicher Akten110
+IVbis. Strafbestimmungen und Herausgabe amtlicher Akten141
 Strafbestimmungen
-Art. 56ter.111
+Art. 56ter.142
 1
-Mit Haft oder Busse wird bestraft, wer:
+Mit Busse wird bestraft, wer:
 a) in besonders gefährdeten Bereichen bewilligungspflichtige Tätigkeiten
-ohne Bewilligung vornimmt112;
+ohne Bewilligung vornimmt143;
 b) ohne Bewilligung nach Art. 28bis dieses Gesetzes Bohrungen und
+
 erhebliche Grabungen vornimmt;
-c) Lagerbehälter befüllt, die nicht bewilligt und abgenommen oder gemeldet
-sind, oder wer revisionspflichtige Lagerbehälter befüllt, die nicht revidiert
-sind oder bei denen die bei der letzten Revision festgestellten Mängel
-nicht behoben worden sind113.
+c) Anlagen mit wassergefährdenden Flüssigkeiten erstellt, ändert,
+kontrolliert, befüllt, wartet, entleert oder ausser Betrieb setzt, ohne über
+die hierfür erforderlichen Qualifikationen144 zu verfügen;
+d) als Fachperson, die Anlagen mit wassergefährdenden Flüssigkeiten
+erstellt, ändert, kontrolliert, befüllt, wartet, entleert und ausser Betrieb
+setzt, die vorgeschriebenen Auskünfte über Art und Umfang seiner
+Tätigkeit auf diesem Gebiet und Nachweise der dafür erforderlichen
+Qualifikationen an die zuständige Stelle des Kantons unterlässt.
+
 Herausgabe amtlicher Akten
-Art. 56quater.114
+Art. 56quater.145
 1
 Im Rahmen von Strafuntersuchungsverfahren wegen möglicher Verstösse
 gegen die eidgenössische oder kantonale Gewässerschutzgesetzgebung
-entscheidet die zuständige Stelle des Staates über die Herausgabe amtlicher
-Akten an die Behörden der Strafrechtspflege115.
+entscheidet die zuständige Stelle des Kantons über die Herausgabe amtlicher
+Akten an die Behörden der Strafrechtspflege146.
+
+IVter. Kantonsbeiträge147
+Ausrichtung
+Art. 56quinquies. 148
+1 Kantonsbeiträge an die Finanzierung von Gewässerschutzanlagen oder massnahmen werden in der Höhe und entsprechend den Bedingungen
+ausgerichtet, wie sie in den Programmvereinbarungen mit dem Bund
+festgelegt sind.
+Rückerstattung
+Art. 56sexies.149
+1 Kantonsbeiträge sind zurückzuerstatten, wenn:
+a) sie zu Unrecht bezogen worden sind;
+b) eine Anlage oder Einrichtung ihrem Zweck entfremdet wird;
+c) beitragsberechtigte Massnahmen zum Schutz der Gewässer nicht
+vollständig umgesetzt worden sind.
+2 Die Verjährung richtet sich sachgemäss nach dem eidgenössischen
+Gewässerschutzgesetz150.
 
 V. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) Wasserbaugesetz
 Art. 57.
-Das Wasserbaugesetz vom 23. März 1969 116 wird wie folgt geändert:
+Das Wasserbaugesetz vom 23. März 1969 151 wird wie folgt geändert:
 
 Art. 51 Abs. 2 wird aufgehoben.
 b) G über die Gewässernutzung
 Art. 58.
-Das Gesetz über die Gewässernutzung vom 5. Dezember 1960 117 wird wie
+Das Gesetz über die Gewässernutzung vom 5. Dezember 1960 152 wird wie
 folgt geändert:
 
 Art. 6 Abs. 2 und 3.
-1 Ferner ist der Wasserbezug für den häuslichen,
+1
+Ferner ist der Wasserbezug für den häuslichen,
 landwirtschaftlichen oder gewerblichen Eigengebrauch bis zu 50
 Minutenlitern frei.
 2 Der Ersteller meldet geplante neue Fassungen der zuständigen
 Stelle des Staates.
 Art. 9 Ziff. 2.
-1
-Einer Bewilligung des zuständigen Departementes bedürfen
+1 Einer Bewilligung des zuständigen Departementes bedürfen
 alle Nutzungen, die den Gemeingebrauch überschreiten,
-
 insbesondere:
 2.der Wasserbezug aus einem oberirdischen Gewässer oder aus
 einem öffentlichen Grundwasservorkommen im Umfang von
 50 bis 300 Minutenlitern zum häuslichen,
 landwirtschaftlichen oder gewerblichen Eigengebrauch,
-
 Art. 13 Abs. 3 (neu).
-1 Bedarf ein Vorhaben einer Bewilligung für die Absenkung des
+1
+Bedarf ein Vorhaben einer Bewilligung für die Absenkung des
 Grundwassers, wird die Baubewilligung in der Regel erst erteilt,
+
 wenn die Bewilligung für die vorübergehende Absenkung des
 Grundwassers erlassen ist.
+
 c) EG zum eidgenössischen Gewässerschutzgesetz
 Art. 59.
-Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz 118 vom 2.
+Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz 153 vom 2.
 Dezember 1973 wird wie folgt geändert:
 
 Art. 1 bis 19, 26, 28 bis 46, 51 bis 55 sowie 58 und 59 werden
@@ -739,11 +787,9 @@ aufgehoben.
 Übergangsbestimmungen
 a) Schutzzonenreglement
 Art. 60.
-1
-Diesem Gesetz widersprechende Bestimmungen in Schutzzonenreglementen
+1 Diesem Gesetz widersprechende Bestimmungen in Schutzzonenreglementen
 werden mit dem Vollzugsbeginn dieses Gesetzes nicht mehr angewendet.
-2
-Schutzzonenreglemente werden innert fünf Jahren seit Vollzugsbeginn
+2 Schutzzonenreglemente werden innert fünf Jahren seit Vollzugsbeginn
 dieses Gesetzes angepasst.
 b) Abwasserreglement
 Art. 61.
@@ -751,9 +797,10 @@ Art. 61.
 werden innert fünf Jahren seit Vollzugsbeginn dieses Gesetzes angepasst.
 Vollzugsbeginn
 Art. 62.
-1 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes. 119
+1
+Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes. 154
 
-Schlussbestimmungen des Nachtragsgesetzes vom 4. April 2002120
+Schlussbestimmungen des Nachtragsgesetzes vom 4. April 2002155
 III.
 Dem Nachtragsgesetz widersprechende Bestimmungen in
 Schutzzonenreglementen werden mit Vollzugsbeginn dieses
@@ -767,198 +814,225 @@ nicht mehr angewendet.
 Abwasserreglemente werden innert zwei Jahren seit Vollzugsbeginn des
 Nachtragsgesetzes angepasst.
 
-1 Vom Grossen Rat erlassen am 21. Februar 1996; nach unbenützter
-Referendumsfrist rechtsgültig geworden am 11. April 1996; in Vollzug ab 1.
-März 1997. Geändert durch NG vom 4. April 2002, nGS 37-96 (der
-Vollzugsbeginn der Art. 37bis, 37ter, 37quater, 37quinquies und 56ter Bst. c
-wird später festgelegt, übrige Bestimmungen in Vollzug ab 1. Januar2003).
+1 nGS 32-22. Vom Grossen Rat erlassen am 21. Februar 1996; nach
+unbenützter Referendumsfrist rechtsgültig geworden am 11. April 1996; in
+Vollzug ab 1. März 1997. Geändert durch NG vom 4. April 2002, nGS 37-96
+(der Vollzugsbeginn der Art. 37bis, 37ter, 37quater, 37quinquies und 56ter
+Bst. c wird später festgelegt, übrige Bestimmungen in Vollzug ab 1. Januar
+2003); II. Nachtrag vom 20. April 2010, nGS 45-96.
 2 ABl 1995, 525.
 3 SR 814.2.
-4 Art. 7 und 19 des BG über den Schutz der Gewässer vom 24. Januar 1991,
+4 Fassung gemäss II. Nachtrag.
+5 Art. 7 und 19 des BG über den Schutz der Gewässer vom 24. Januar 1991,
 SR 814.20, und Art. 3, 6, 8 und 29 der eidg Gewässerschutzverordnung vom
 28. Oktober 1998, SR 814.201.
-5 Fassung gemäss NG.
-6 Eingefügt durch NG.
-7 SR 814.202.
+6 Fassung gemäss II. Nachtrag.
+7 Fassung gemäss II. Nachtrag.
+8 SR 814.201, abgekürzt GSchV.
+9 Art. 32 Abs. 2 Bst. h, i und j GSchV, SR 814.201.
+10 Art. 45 Abs. 1 dieses Gesetzes in Verbindung mit Art. 44 GSchG, SR
+814.20, und Art. 44 GSchV, SR 814.201.
+11 Art. 29 Abs. 1 Bst. c GSchV, SR 814.201.
+12 Art. 28 dieses Gesetzes.
+13 Fassung gemäss II. Nachtrag.
+14 Art. 3, 3bis, 13, 28, 35 und 45 Abs. 1.
 
-8 Art. 35 dieses Gesetzes in Verbindung mit Art. 10 der eidgV über den
-Schutz der Gewässer vor wassergefährdenden Flüssigkeiten vom 1. Juli 1998,
-SR 814.202.
-9 Art. 45 Abs. 1 dieses Gesetzes in Verbindung mit Art. 44 des BG über
-den Schutz der Gewässer vom 24. Januar 1991, SR 814.20, und Art. 43 der
-eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
-10 Art. 29 Abs. 1 Bst. c der eidg Gewässerschutzverordnung vom
-28. Oktober 1998, SR 814.201.
-11 Art. 28 dieses Gesetzes.
-12 Eingefügt durch NG.
-13 Art. 3, 3bis, 13, 28, 35 und 45 Abs. 1.
-14 Art. 44 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR
+15 Art. 44 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR
 814.201.
-15 Art. 29 Abs. 1 Bst. d der eidg Gewässerschutzverordnung vom
+16 Art. 29 Abs. 1 Bst. d der eidg Gewässerschutzverordnung vom
 28. Oktober 1998, SR 814.201.
-16 Art. 8 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+17 Art. 8 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
 vom 24. Januar 1991, SR 814.20.
-17 Fassung gemäss NG.
-18 Art. 7 Abs. 3 des BG über den Schutz der Gewässer vom 24. Januar
+18 Fassung gemäss II. Nachtrag.
+19 Fassung gemäss NG.
+20 Art. 7 Abs. 3 des BG über den Schutz der Gewässer vom 24. Januar
 1991, SR 814.20, und Art. 4 der eidg Gewässerschutzverordnung vom
 28. Oktober 1998, SR 814.201.
-19 Eingefügt durch NG.
-20 Art. 10 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
+21 Eingefügt durch NG.
+22 Art. 10 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
 814.20, und Art. 5 der eidg Gewässerschutzverordnung vom 28. Oktober
 1998, SR 814.201.
-21 Fassung gemäss NG.
-22 Art. 18 bis 21 der eidg Gewässerschutzverordnung vom 28. Oktober
-1998, SR 814.201.
 23 Fassung gemäss NG.
-24 Art. 21 Abs. 4 der eidg Gewässerschutzverordnung vom 28. Oktober
+24 Art. 18 bis 21 der eidg Gewässerschutzverordnung vom 28. Oktober
 1998, SR 814.201.
-25 Art. 10 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+25 Fassung gemäss II. Nachtrag.
+26 Art. 21 Abs. 4 der eidg Gewässerschutzverordnung vom 28. Oktober
+1998, SR 814.201.
+27 Art. 10 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
 vom 24. Januar 1991, SR 814.20.
-26 Fassung gemäss NG.
-27 Siehe eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR
-814.201.
-28 Siehe eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR
-814.201.
+28 Fassung gemäss NG.
 29 Siehe eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR
 814.201.
-30 Art. 11 f. des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
+30 Fassung gemäss II. Nachtrag.
+31 Siehe eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR
+814.201.
+32 Fassung gemäss II. Nachtrag.
+33 Siehe eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR
+814.201.
+34 Fassung gemäss II. Nachtrag.
+35 Art. 11 f. des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
 814.20, und Art. 12 der eidg Gewässerschutzverordnung vom 28. Oktober
 1998, SR 814.201.
-31 Fassung gemäss NG.
-32 Anhang 3.1 Ziff. 1 Abs. 1 der eidg Gewässerschutzverordnung vom
+36 Fassung gemäss II. Nachtrag.
+37 Anhang 3.1 Ziff. 1 Abs. 1 der eidg Gewässerschutzverordnung vom
 28. Oktober 1998, SR 814.201.
-33 Anhang 3.2 Ziff. 1 Abs. 1 der eidg Gewässerschutzverordnung vom
+38 Anhang 3.2 Ziff. 1 Abs. 1 der eidg Gewässerschutzverordnung vom
 28. Oktober 1998, SR 814.201.
-34 Anhang 3.3, SR 814.201.
-35 Fassung gemäss NG.
-36 Art. 60 a Abs. 2 des BG über den Schutz der Gewässer vom 24. Januar
+39 Anhang 3.3, SR 814.201.
+40 Fassung gemäss II. Nachtrag.
+41 Fassung gemäss NG.
+42 Art. 60 a Abs. 2 des BG über den Schutz der Gewässer vom 24. Januar
 1991, SR 814.20.
-37 Fassung gemäss NG.
-38 Art. 12, 13 und 76 des BG über den Schutz der Gewässer vom 24. Januar
+43 Fassung gemäss NG.
+44 Art. 12, 13 und 76 des BG über den Schutz der Gewässer vom 24. Januar
 1991, SR 814.20.
-39 Fassung gemäss NG.
-40 Fassung gemäss NG.
-41 Art. 14, 77 und 78 des BG über den Schutz der Gewässer vom 24. Januar
+45 Fassung gemäss II. Nachtrag.
+46 Fassung gemäss II. Nachtrag.
+47 Fassung gemäss NG.
+48 Art. 14, 77 und 78 des BG über den Schutz der Gewässer vom 24. Januar
 1991, SR 814.20, und Art. 22 ff. der eidg Gewässerschutzverordnung vom
 28. Oktober 1998, SR 814.201.
-42 Fassung gemäss NG.
-43 sGS 672.53.
-44 Art. 15 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+49 Fassung gemäss II. Nachtrag.
+50 sGS 672.53.
+51 Art. 15 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
 vom 24. Januar 1991, SR 814.20.
-45 Eingefügt durch NG.
-46 Art. 62 a des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
+52 Fassung gemäss II. Nachtrag.
+53 Fassung gemäss II. Nachtrag.
+54 Art. 62 a des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
 814.20.
-47 Art. 17 f. des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+55 Art. 17 f. des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
 vom 24. Januar 1991, SR 814.20.
-48 Art. 19 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
+56 Fassung gemäss II. Nachtrag.
+57 Art. 19 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
 814.20.
-49 Fassung gemäss NG.
-
-50 Art. 29 Abs. 1 und Anhang 4 Ziff. 11 der eidg
+58 Fassung gemäss NG.
+59 Art. 29 Abs. 1 und Anhang 4 Ziff. 11 der eidg
 Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
-51 Art. 30 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR
+60 Art. 30 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR
+
 814.201.
-52 Art. 19 Abs. 2 des BG über den Schutz der Gewässer vom 24. Januar
-1991, SR 814.20, und Art. 32 der eidg Gewässerschutzverordnung vom
+61 Art. 19 Abs. 2 GSchG, SR 814.20, und Art. 32 GSchV, SR 814.201.
+62 Fassung gemäss II. Nachtrag.
+63 Art. 45 Abs. 1 dieses Gesetzes.
+64 GSchV, SR 814.201.
+65 SR 814.20.
+66 Fassung gemäss II. Nachtrag.
+67 Eingefügt durch NG.
+68 Art. 29 Abs. 1 Bst. c und d der eidg Gewässerschutzverordnung vom
 28. Oktober 1998, SR 814.201.
-53 Fassung gemäss NG.
-54 Art. 45 Abs. 1 dieses Gesetzes.
-55 SR 814.202.
-56 SR 814.20.
-57 Eingefügt durch NG.
-58 Eingefügt durch NG.
-59 Art. 29 Abs. 1 Bst. c und d der eidg Gewässerschutzverordnung vom
-28. Oktober 1998, SR 814.201.
-60 Anhang 4 Ziff. 212 in Verbindung mit Art. 47 der eidg
+69 Anhang 4 Ziff. 212 in Verbindung mit Art. 47 der eidg
 Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
-61 Art. 20 f. des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+70 Art. 20 f. des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
 vom 24. Januar 1991, SR 814.20.
-62 Fassung gemäss NG.
-63 Art. 22 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
-814.20, und eidgV über den Schutz der Gewässer vor wassergefährdenden
-Flüssigkeiten vom 1. Juli 1998, SR 814.202.
-64 Fassung gemäss NG.
-65 Art. 9 Abs. 1 der eidgV über den Schutz der Gewässer vor
-wassergefährdenden Flüssigkeiten vom 1. Juli 1998, SR 814.202.
-66 Anhang 3.2 Ziff. 1 der eidg Gewässerschutzverordnung vom 28. Oktober
+71 Fassung gemäss II. Nachtrag.
+72 Art. 22 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
+814.20, und eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR
+814.201.
+73 Fassung gemäss II. Nachtrag.
+74 Anhang 4 Ziff. 211 Abs. 1 der eidg Gewässerschutzverordnung vom
+28. Oktober 1998, SR 814.201.
+75 Anhang 3.2 Ziff. 1 der eidg Gewässerschutzverordnung vom 28. Oktober
 1998, SR 814.201.
-67 Anhang 3.3, SR 814.201.
-68 Art. 22 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
-vom 24. Januar 1991, SR 814.20.
-69 Art. 23 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
-814.20, und Art. 16 ff. der eidgV über den Schutz der Gewässer vor
-wassergefährdenden Flüssigkeiten vom 1. Juli 1998, SR 814.202.
-70 Fassung gemäss NG.
-71 Eingefügt durch NG.
-72 Art. 12 der eidgV über den Schutz der Gewässer vor wassergefährdenden
-Flüssigkeiten vom 1. Juli 1998, SR 814.202.
-73 Eingefügt durch NG.
-74 Art. 2 Abs. 2 in Verbindung mit Art. 10 der eidgV über den Schutz der
-Gewässer vor wassergefährdenden Flüssigkeiten vom 1. Juli 1998, SR
-814.202.
-75 Art. 11 Abs. 2 in Verbindung mit Art. 10 Abs. 2 Bst. d der eidgV über
-den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten vom 1. Juli
-1998, SR 814.202.
-76 sGS 752.21.
-77 Art. 14 der eidgV über den Schutz der Gewässer vor wassergefährdenden
-Flüssigkeiten vom 1. Juli 1998, SR 814.202.
-78 Eingefügt durch NG.
-79 Eingefügt durch NG.
-80 sGS 752.21.
-81 Art. 28 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
-vom 24. Januar 1991, SR 814.20.
-82 Art. 29 ff. und 80 ff. des BG über den Schutz der Gewässer
-(Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-83 Art. 32 Bst. c des BG über den Schutz der Gewässer vom 24. Januar
+76 Anhang 3.3, SR 814.201.
+77 Eingefügt durch II. Nachtrag.
+78 Art. 29 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR
+814.201.
+79 sGS 752.21.
+80 Eingefügt durch II. Nachtrag.
+81 Art. 22 Abs. 1 GSchG, SR 814.20; Art. 32 a der eidg
+Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
+82 Art. 22 Abs. 3 GSchG, SR 814.20.
+83 sGS 752.21.
+84 Eingefügt durch II. Nachtrag.
+85 Art. 22 Abs. 3 des BG über den Schutz der Gewässer vom 24. Januar
 1991, SR 814.20.
-84 Eingefügt durch NG.
-85 SR 814.20.
-86 Eingefügt durch NG.
-87 sGS 731.1.
-88 Eingefügt durch NG.
-89 sGS 751.1.
-90 Eingefügt durch NG.
-91 Fassung gemäss NG.
-92 Art. 37 f. des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+86 Art. 22 Abs. 3 des BG über den Schutz der Gewässer vom 24. Januar
+1991, SR 814.20, und Art. 16bis GSchVV, sGS 752.21.
+87 sGS 752.21.
+88 Eingefügt durch II. Nachtrag.
+89 Aufgehoben durch II. Nachtrag.
+90 Fassung gemäss II. Nachtrag.
+91 Art. 22 Abs. 3 und 4 des BG über den Schutz der Gewässer vom
+24. Januar 1991, SR 814.20.
+92 sGS 752.21.
+93 Fassung gemäss II. Nachtrag.
+94 sGS 752.21.
+95 Aufgehoben durch II. Nachtrag.
+96 Aufgehoben durch II. Nachtrag.
+97 Aufgehoben durch II. Nachtrag.
+98 Art. 28 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
 vom 24. Januar 1991, SR 814.20.
-93 Art. 39 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
-vom 24. Januar 1991, SR 814.20.
-94 Art. 40 f. und 79 des BG über den Schutz der Gewässer
+99 Fassung gemäss II. Nachtrag.
+100 Art. 29 ff. und 80 ff. des BG über den Schutz der Gewässer
 (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-95 Art. 43 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
-
-vom 24. Januar 1991, SR 814.20.
-96 Art. 44 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
-vom 24. Januar 1991, SR 814.20.
-97 sGS 751.
-98 Fassung gemäss NG.
-99 Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
-vom 24. Januar 1991, SR 814.20.
-100 Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
-vom 24. Januar 1991, SR 814.20.
-101 Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
-vom 24. Januar 1991, SR 814.20.
-102 sGS 87.
-103 Art. 51 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
-814.20.
-104 Fassung gemäss NG.
-105 Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
-vom 24. Januar 1991, SR 814.20.
-106 Art. 58 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
-vom 24. Januar 1991, SR 814.20.
+101 Fassung gemäss II. Nachtrag.
+102 Art. 32 Bst. c des BG über den Schutz der Gewässer vom 24. Januar
+1991, SR 814.20.
+103 Eingefügt durch NG.
+104 SR 814.20.
+105 Eingefügt durch NG.
+106 sGS 731.1.
 107 Eingefügt durch NG.
-108 Art. 50 Abs. 1 des BG über den Schutz der Gewässer vom 24. Januar
+108 sGS 751.1.
+109 Eingefügt durch NG.
+110 Fassung gemäss II. Nachtrag.
+111 Art. 37 f. des BG über den Schutz der Gewässer
+(Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
+112 Fassung gemäss II. Nachtrag.
+113 Art. 39 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+vom 24. Januar 1991, SR 814.20.
+114 Fassung gemäss II. Nachtrag.
+
+115 Art. 40 f. und 79 des BG über den Schutz der Gewässer
+(Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
+116 Fassung gemäss II. Nachtrag.
+117 Art. 43 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+vom 24. Januar 1991, SR 814.20.
+118 Fassung gemäss II. Nachtrag.
+119 Art. 44 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+vom 24. Januar 1991, SR 814.20.
+120 Fassung gemäss II. Nachtrag.
+121 sGS 751.
+122 Fassung gemäss NG.
+123 Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+vom 24. Januar 1991, SR 814.20.
+124 Fassung gemäss II. Nachtrag.
+125 Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+vom 24. Januar 1991, SR 814.20.
+126 Fassung gemäss II. Nachtrag.
+127 Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+vom 24. Januar 1991, SR 814.20.
+128 Fassung gemäss II. Nachtrag.
+129 sGS 87.
+130 Fassung gemäss II. Nachtrag.
+131 Art. 51 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR
+814.20.
+132 Fassung gemäss II. Nachtrag.
+133 Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+vom 24. Januar 1991, SR 814.20.
+134 Fassung gemäss II. Nachtrag.
+135 Eingefügt durch II. Nachtrag.
+136 Art. 58 des BG über den Schutz der Gewässer (Gewässerschutzgesetz)
+vom 24. Januar 1991, SR 814.20.
+137 Fassung gemäss II. Nachtrag.
+138 Eingefügt durch NG.
+139 Art. 50 Abs. 1 des BG über den Schutz der Gewässer vom 24. Januar
 1991, SR 814.20, und Art. 49 Abs. 2 der eidg Gewässerschutzverordnung
 vom 28. Oktober 1998, SR 814.201.
-109 Eingefügt durch NG.
-110 Eingefügt durch NG.
-111 Eingefügt durch NG.
-112 Art. 28 dieses Gesetzes.
-113 Art. 37quater dieses Gesetzes.
-114 Eingefügt durch NG.
-115 Art. 68 Abs. 1 zweiter Satz des Strafprozessgesetzes, sGS 962.1.
-116 sGS 734.11.
-117 sGS 751.1.
-118 sGS 752.1.
-119 1. März 1997.
-120 nGS 37-96.
+140 Fassung gemäss II. Nachtrag.
+141 Eingefügt durch NG.
+142 Fassung gemäss II. Nachtrag.
+143 Art. 28 dieses Gesetzes.
+144 Art. 22 Abs. 3 des BG über den Schutz der Gewässer vom 24. Januar
+1991, SR 814.20, und Art. 16bis GSchVV, sGS 752.21.
+145 Fassung gemäss II. Nachtrag.
+146 Art. 68 Abs. 1 zweiter Satz des Strafprozessgesetzes, sGS 962.1.
+147 Eingefügt durch II. Nachtrag.
+148 Eingefügt durch II. Nachtrag.
+149 Eingefügt durch II. Nachtrag.
+150 Art. 66 Abs. 2 GSchG, SR 814.20.
+151 sGS 734.11.
+152 sGS 751.1.
+153 sGS 752.1.
+154 1. März 1997.
+155 nGS 37-96.
