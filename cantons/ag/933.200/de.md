@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.200"
 title: "Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.200/versions/598/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.200/versions/887/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1424"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender S
 
 (Jagdgesetz des Kantons Aargau, AJSG)
 
-Vom 24.02.2009 (Stand 01.01.2010)
+Vom 24.02.2009 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
