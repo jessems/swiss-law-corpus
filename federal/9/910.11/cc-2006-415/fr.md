@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments perçus par l'Office fédéral de l'agriculture (OEmol-OFAG)"
 short: "OEmol-OFAG"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20100701-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par l’Office fédéral de l’agriculture
 910.11
 
 (OEmol-OFAG)
-du 16 juin 2006 (Etat le 1er juillet 2010)
+du 16 juin 2006 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -64,14 +64,14 @@ RO 2006 2689
 1
 RS 172.010
 2
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
 3
 RS 910.1
 4
 RS 431.01
 5
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
 6
 RS 172.041.1
@@ -84,12 +84,8 @@ RS 916.01
 
 Agriculture
 
-2 Les émoluments pour les contrôles effectués en rapport avec l’établissement d’un
-
-passeport phytosanitaire de remplacement ou d’un certificat phytosanitaire pour
-l’exportation et les contrôles phytosanitaires à la frontière sont régis par l’art. 48 de
-l’ordonnance du 28 février 2001 sur la protection des végétaux8.
-3 ... 9
+2 ...8
+3 ...9
 
 Art. 3a10
 
@@ -131,6 +127,7 @@ Art. 7
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2006.
+
 8
 9
 10
@@ -140,13 +137,14 @@ La présente ordonnance entre en vigueur le 1er août 2006.
 
 2
 
-RS 916.20
-Abrogé par le ch. I de l'O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2315).
-Introduit par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Abrogé par l'art. 61 ch. 2 de l'O du 27 oct. 2010 sur la protection des végétaux, avec effet
+au 1er janv. 2011 (RO 2010 6167, 2011 1197).
+Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2315).
+Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
-Introduit par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
 [RO 2000 2698, 2001 1191 art. 51 ch. 5, 2003 152 ch. II 5319, 2005 3035 art. 69 ch. 1]
 
@@ -154,7 +152,7 @@ Introduit par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2
 
 Emoluments perçus par l'Office fédéral de l'agriculture
 
-Annexe 1
+Annexe 114
 (art. 4, al. 1)
 
 Emoluments perçus pour des prestations et décisions
@@ -163,7 +161,7 @@ Francs
 
 1
 
-Ordonnance du 22 septembre 1997 sur l’agriculture biologique14:
+Ordonnance du 22 septembre 1997 sur l’agriculture biologique15:
 
 1.1
 
@@ -192,7 +190,7 @@ Examen d’une demande de prolongation d’autorisation
 
 Etablissement d’un justificatif visé à l’art. 16b, al. 2, let. b, de
 l’ordonnance du DFE du 22 septembre 1997 sur l’agriculture
-biologique15
+biologique16
 
 50
 
@@ -200,7 +198,7 @@ biologique15
 
 2
 
-Ordonnance du 7 décembre 1998 sur les zones agricoles16:
+Ordonnance du 7 décembre 1998 sur les zones agricoles17:
 
 2.1
 
@@ -225,7 +223,7 @@ des limites de zones (art. 6); plusieurs requérants
 
 Ordonnance de l’OFAG du 7 décembre 1998 concernant
 le contrôle des moûts de raisin, jus de raisin et vins destinés
-à l’exportation17:
+à l’exportation18:
 
 3.1
 
@@ -241,20 +239,14 @@ de raisin partiellement fermentés (art. 2, al. 1, let. b)
 
 250
 
-3.3
-
-Analyses supplémentaires (art. 2, al. 2)
-a. acide sorbique, CLHP
-b. cendre seule, gravimétrie
-
-150
-80
-
 14
 15
 16
 17
+18
 
+Mise à jour selon l'art. 61 ch. 2 de l'O du 27 oct. 2010 sur la protection des végétaux, en
+vigueur depuis le 1er janv. 2011 (RO 2010 6167).
 RS 910.18
 RS 910.181
 RS 912.1
@@ -268,9 +260,18 @@ Agriculture
 
 Francs
 
+3.3
+
+Analyses supplémentaires (art. 2, al. 2)
+a. acide sorbique, CLHP
+b. cendre seule, gravimétrie
+
+150
+80
+
 4
 
-Ordonnance du 7 décembre 1998 sur les semences18:
+Ordonnance du 7 décembre 1998 sur les semences19:
 
 4.1
 
@@ -298,7 +299,7 @@ b. espèces de trèfles et de graminées
 5
 
 Ordonnance du DFE du 7 décembre 1998 sur les semences et
-plants19:
+plants20:
 
 5.1
 
@@ -338,7 +339,7 @@ Contrôle cultural, par échantillon
 
 6
 
-Ordonnance du 18 mai 2005 sur les produits phytosanitaires20:
+Ordonnance du 18 mai 2005 sur les produits phytosanitaires21:
 
 6.1
 
@@ -348,25 +349,17 @@ et 3 doivent être produits (art. 11, al. 3 et 4)
 
 2500
 
-6.2
-
 Traitement d’une demande d’autorisation d’un produit
 phytosanitaire pour laquelle tous les documents visés
 à l’annexe 3 doivent être produits
 
 1400
 
-Traitement d’une demande d’autorisation d’un produit
-phytosanitaire pour laquelle seulement une partie
-des documents visés à l’annexe 3 doit être produite
+6.2
 
-400–1000
-
-6.3
-
-18
 19
 20
+21
 
 4
 
@@ -380,11 +373,21 @@ Emoluments perçus par l'Office fédéral de l'agriculture
 
 Francs
 
+6.3
+
+Traitement d’une demande d’autorisation d’un produit
+phytosanitaire pour laquelle seulement une partie
+des documents visés à l’annexe 3 doit être produite
+
 6.4
 
 Octroi d’une autorisation pour laquelle des informations
 concernant un produit phytosanitaire identique, provenant d’un
 précédent requérant, ont été utilisées avec son consentement
+
+400–1000
+
+400
 
 6.5
 
@@ -409,14 +412,12 @@ Etablissement d’une permission de vente (art. 30)
 
 7
 
-Ordonnance du 10 janvier 2001 sur les engrais21:
+Ordonnance du 10 janvier 2001 sur les engrais22:
 
 7.1
 
 Traitement d’une demande d’inscription d’un type d’engrais
 dans la liste des engrais (art. 7)
-
-400
 
 200
 
@@ -440,8 +441,8 @@ MS, MO, conductibilité, N, P, K, Ca,
 Mg, Cd, Cr, Cu, Hg, Ni, Pb, Zn
 Analyse de boues
 MS, MO, N, NH4+, P, Ca, Mg, Cd, Co,
-d’épuration
 Cr, Cu, Hg, Mo, Ni, Pb, Zn
+d’épuration
 
 570
 590
@@ -449,7 +450,7 @@ Cr, Cu, Hg, Mo, Ni, Pb, Zn
 8
 
 Ordonnance du 26 mai 1999 sur la production et la mise dans
-le commerce des aliments pour animaux22:
+le commerce des aliments pour animaux23:
 
 8.1
 
@@ -459,39 +460,36 @@ aliments diététiques homologués (art. 5 et 7)
 
 100
 
+8.2
+
 Traitement d’une demande d’inscription dans la liste des
 aliments pour animaux génétiquement modifiés (art. 6)
 
 1400
+
+8.3
 
 Traitement d’une demande d’autorisation d’un aliment pour
 animaux (art. 8)
 
 1400
 
+8.4
+
 Octroi d’une deuxième autorisation avec l’assentiment du
 premier titulaire (art. 9)
 
 700
+
+8.5
 
 Traitement d’une demande de deuxième autorisation sans
 l’assentiment du premier titulaire (art. 9)
 
 1400
 
-8.2
-8.3
-8.4
-8.5
-8.6
-
-21
 22
-
-Contrôle d’un aliment pour animaux (art. 25) si le produit est
-conforme; sinon, l’émolument est calculé selon l’art. 4, al. 2
-
-70
+23
 
 RS 916.171
 RS 916.307
@@ -502,13 +500,54 @@ RS 916.307
 
 Agriculture
 
-Annexe 223
+Francs
+
+8.6
+
+Contrôle d’un aliment pour animaux (art. 25) si le produit est
+conforme; sinon, l’émolument est calculé selon l’art. 4, al. 2
+
+70
+
+9
+
+Ordonnance du 27 octobre 2010 sur la protection des végétaux24:
+
+9.1
+
+Etablissement d’un passeport phytosanitaire
+
+50
+
+9.2
+
+Etablissement d’un certificat phytosanitaire
+
+50
+
+9.3
+
+Traitement d’un permis d’importation
+
+50
+
+24
+
+6
+
+RS 916.20
+
+910.11
+
+Emoluments perçus par l'Office fédéral de l'agriculture
+
+Annexe 225
 (art. 4, al. 1, et art. 5a)
 
 Emoluments pour l’acquisition de données laitières
 et d’évaluations
 Francs
-y compris 7,6 % de TVA
+y compris la TVA
 
 1
 1.1
@@ -517,10 +556,8 @@ y compris 7,6 % de TVA
 
 1.3
 
-23
-24
-
-6
+25
+26
 
 Données laitières des exploitations individuelles
 Données portant sur la production laitière des exploitations
@@ -554,7 +591,7 @@ Aucun émolument n’est prélevé
 a. de personnes soumises à annonce qui acquièrent les
 données annoncées par elles;
 b. pour l’acquisition de données laitières selon les annexes 1
-et 2 de l’ordonnance du 30 octobre 2002 sur les interprofessions et les organisations de producteurs24.
+et 2 de l’ordonnance du 30 octobre 2002 sur les interprofessions et les organisations de producteurs26.
 
 0.20 par producteur
 de lait
@@ -577,20 +614,24 @@ de lait; au maximum
 5 par utilisateur de
 lait
 
-Introduite par le ch. II al. 1 de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
-(RO 2010 2315).
+Introduite par le ch. II al. 1 de l’O du 12 mai 2010 (RO 2010 2315). Mise à jour selon le
+ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5853).
 RS 919.117.72
 
-Emoluments perçus par l'Office fédéral de l'agriculture
+7
 
 910.11
 
+Agriculture
+
 Francs
-y compris 7,6 % de TVA
+y compris la TVA
 
 2
 
 3
+
+8
 
 Evaluations standard
 Abonnement annuel pour l’accès à la plateforme d’évaluation
@@ -618,11 +659,3 @@ personnes physiques):
 Selon le temps
 consacré tarif horaire
 de 100
-
-7
-
-910.11
-
-8
-
-Agriculture

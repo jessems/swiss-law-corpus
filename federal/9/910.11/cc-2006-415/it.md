@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordinanza del 16 giugno 2006 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20100701-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente le tasse dell’Ufficio federale dell’agricoltura
 (Ordinanza sulle tasse UFAG)
-del 16 giugno 2006 (Stato 1° luglio 2010)
+del 16 giugno 2006 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge federale del 21 marzo 19971 sull’organizzazione
@@ -56,14 +56,14 @@ RU 2006 2689
 1
 RS 172.010
 2
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2315).
 3
 RS 910.1
 4
 RS 431.01
 5
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2315).
 6
 RS 172.041.1
@@ -76,11 +76,7 @@ RS 916.01
 
 Agricoltura
 
-2 Le tasse per i controlli legati al rilascio di un passaporto delle piante sostitutivo o
-
-di un certificato fitosanitario per l’esportazione e per i controlli fitosanitari alla
-frontiera sono disciplinate dall’articolo 48 dell’ordinanza del 28 febbraio 20018 sulla
-protezione dei vegetali.
+2 ...8
 3 ...9
 
 Art. 3a10
@@ -134,19 +130,20 @@ La presente ordinanza entra in vigore il 1° agosto 2006.
 
 2
 
-RS 916.20
-Abrogato dal n. I dell'O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2315).
-Introdotto dal n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+Abrogato dall’art. 61 n. 2 dell’O del 27 ott. 2010 sulla protezione dei vegetali, con effetto
+dal 1° gen. 2011 (RU 2010 6167, 2011 1197).
+Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2315).
+Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2315).
-Introdott0 dal n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
+Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
 [RU 2000 2698, 2001 1191 art. 51 n. 5, 2003 152 n. II 5319, 2005 3035 art. 69 n. 1]
 
 910.11
 
 Ordinanza sulle tasse UFAG
 
-Allegato 1
+Allegato 114
 (art. 4 cpv. 1)
 
 Tasse per particolari prestazioni e decisioni in applicazione
@@ -155,7 +152,7 @@ Franchi
 
 1
 
-Ordinanza del 22 settembre 199714 sull’agricoltura biologica:
+Ordinanza del 22 settembre 199715 sull’agricoltura biologica:
 
 1.1
 
@@ -184,14 +181,14 @@ Esame per la proroga di autorizzazioni concesse
 1.4
 
 Rilascio di una prova giusta l’articolo 16b capoverso 2 lettera b
-dell’ordinanza del DFE del 22 settembre 199715
+dell’ordinanza del DFE del 22 settembre 199716
 sull’agricoltura biologica
 
 50
 
 2
 
-Ordinanza del 7 dicembre 199816 sulle zone agricole:
+Ordinanza del 7 dicembre 199817 sulle zone agricole:
 
 2.1
 
@@ -216,7 +213,7 @@ dei limiti delle zone (art. 6); più richiedenti
 
 3
 
-Ordinanza dell’UFAG del 7 dicembre 199817 concernente il
+Ordinanza dell’UFAG del 7 dicembre 199818 concernente il
 controllo dei mosti d’uva, dei succhi d’uva e dei vini destinati
 all’esportazione:
 
@@ -246,7 +243,10 @@ b. cenere sola, gravimetria.
 15
 16
 17
+18
 
+Aggiornato dall’art. 61 n. 2 dell’O del 27 ott. 2010 sulla protezione dei vegetali, in vigore
+dal 1° gen. 2011 (RU 2010 6167).
 RS 910.18
 RS 910.181
 RS 912.1
@@ -262,7 +262,7 @@ Franchi
 
 4
 
-Ordinanza del 7 dicembre 199818 sulle sementi:
+Ordinanza del 7 dicembre 199819 sulle sementi:
 
 4.1
 
@@ -289,7 +289,7 @@ b. specie di trifogli e di graminacee.
 
 5
 
-Ordinanza del DFE del 7 dicembre 199819 sulle sementi
+Ordinanza del DFE del 7 dicembre 199820 sulle sementi
 e i tuberi-seme:
 
 5.1
@@ -330,7 +330,7 @@ Controllo colturale, per campione
 
 6
 
-Ordinanza del 18 maggio 200520 sui prodotti fitosanitari:
+Ordinanza del 18 maggio 200521 sui prodotti fitosanitari:
 
 6.1
 
@@ -355,9 +355,9 @@ dei documenti secondo l’allegato 3
 
 6.3
 
-18
 19
 20
+21
 
 4
 
@@ -403,7 +403,7 @@ Concessione di un permesso di vendita (art. 30)
 
 7
 
-Ordinanza del 10 gennaio 200121 sui concimi:
+Ordinanza del 10 gennaio 200122 sui concimi:
 
 7.1
 
@@ -444,7 +444,7 @@ Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
 8
 
-Ordinanza del 26 maggio 199922 sugli alimenti per animali:
+Ordinanza del 26 maggio 199923 sugli alimenti per animali:
 
 8.1
 
@@ -486,8 +486,8 @@ secondo l’articolo 4 capoverso 2
 8.5
 8.6
 
-21
 22
+23
 
 RS 916.171
 RS 916.307
@@ -498,11 +498,45 @@ RS 916.307
 
 Agricoltura
 
-Allegato 223
+Franchi
+
+9
+
+Ordinanza del 27 ottobre 201024 sulla protezione dei vegetali:
+
+9.1
+
+Rilascio di un passaporto fitosanitario
+
+50
+
+9.2
+
+Rilascio di un certificato fitosanitario
+
+50
+
+9.3
+
+Trattamento di una domanda d’importazione
+
+50
+
+24
+
+6
+
+RS 916.20
+
+910.11
+
+Ordinanza sulle tasse UFAG
+
+Allegato 225
 (art. 4 cpv. 1 e 5a)
 
 Tasse per l’acquisizione di dati sul latte e valutazioni:
-Franchi incl. IVA (7,6%)
+Franchi incl. IVA
 
 1
 1.1
@@ -513,10 +547,8 @@ Franchi incl. IVA (7,6%)
 
 2
 
-23
-24
-
-6
+25
+26
 
 Dati sul latte di singole aziende
 Dati di singole aziende sulla produzione lattiera
@@ -551,12 +583,8 @@ Non sono riscosse tasse
 a. da aziende soggette all’obbligo di comunicare i dati che
 esse stesse acquisiscono dati sul latte;
 b. per l’acquisizione di dati sul latte di cui agli allegati 1 e 2
-dell’ordinanza del 30 ottobre 200224 sulle organizzazioni
+dell’ordinanza del 30 ottobre 200226 sulle organizzazioni
 di categoria e sulle organizzazioni di produttori.
-
-Al massimo 0.30 per
-produttore di latte
-
 Valutazioni standard
 Abbonamento annuale per l’accesso alla piattaforma di
 valutazione dell’UFAG per poter accedere a valutazioni
@@ -565,12 +593,6 @@ standard dei seguenti ambiti:
 – Valorizzazione
 – Mercato
 – Uscite della Confederazione
-
-Abbonamento
-per 1 persona fisica
-300 all’anno; abbonamento aziendale
-(2–5 persone fisiche)
-600 all’anno
 
 0.20 per produttore di
 latte
@@ -584,7 +606,8 @@ singole aziende
 (lett. a, c) 0.25;
 (lett. a, b, c) 0.30 per
 produttore di latte
-
+Al massimo 0.30 per
+produttore di latte
 0.50 per prodotto
 trasformato in base
 alla lista dei prodotti
@@ -593,17 +616,27 @@ valorizzatore del
 latte, al massimo
 però 5 per valorizzatore del latte
 
-Introdotto dal n. II cpv. 1 dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2315).
+Abbonamento
+per 1 persona fisica
+300 all’anno; abbonamento aziendale
+(2–5 persone fisiche)
+600 all’anno
+
+Introdotto dal n. II cpv. 1 dell’O del 12 mag. 2010 (RU 2010 2315). Aggiornato dal n. I
+dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5853).
 RS 919.117.72
 
-Ordinanza sulle tasse UFAG
+7
 
 910.11
 
-Franchi incl. IVA (7,6%)
+Agricoltura
+
+Franchi incl. IVA
 
 3
+
+8
 
 Valutazioni individuali su richiesta e acquisizione di
 singole valutazioni standard
@@ -615,11 +648,3 @@ persona interessata non ha sottoscritto un abbonamento.
 In base al dispendio:
 a una tariffa oraria
 di 100
-
-7
-
-910.11
-
-8
-
-Agricoltura
