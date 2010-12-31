@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.072"
 title: "Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/128048/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128061/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22841"
 format: "pdf"
 ---
@@ -16,203 +16,52 @@ Einführungsgesetz
 zum Bundesgesetz über die Gleichstellung von Frau und Mann (EG
 GlG)
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 11, 12 und 13 des Bundesgesetzes vom 24. März 1995 über die Gleichstellung
-von Frau und Mann (Gleichstellungsgesetz, GlG [SR 151]) und Artikel 10 Absätze 2 und 3 der
-Kantonsverfassung [BSG 101.1],
+in Ausführung von Artikel 13 des Bundesgesetzes vom 24. März 1995 über die Gleichstellung von Frau
+und Mann (Gleichstellungsgesetz, GlG [SR 151]) und Artikel 10 Absätze 2 und 3 der Kantonsverfassung
+[BSG 101.1], [Ingress Fassung vom 11. 6. 2009]
 auf Antrag des Regierungsrates,
 beschliesst:
 1. Zweck
 Art. 1
 Dieses Gesetz bezweckt in Ergänzung des Gleichstellungsgesetzes die Förderung der tatsächlichen
 Gleichstellung von Frauen und Männern im Erwerbsleben.
-2. Kantonale Schlichtungsstelle
-2.1 Kantonale Schlichtungskommission
-Art. 2
-Begriff
-Die Schlichtungskommission gegen Diskriminierungen im Erwerbsleben ist die kantonale
-Schlichtungsstelle im Sinne des Gleichstellungsgesetzes.
-Art. 3
-Zuständigkeit
-Das Verfahren vor der Schlichtungskommission gilt sowohl für privatrechtliche Arbeitsverhältnisse als
-auch für öffentlichrechtliche Dienstverhältnisse des Kantons und der Gemeinden.
-Art. 4
+2. Öffentlich-rechtliche Arbeitsverhältnisse [Fassung vom 11. 6. 2009]
+2.1 ... [Aufgehoben am 11. 6. 2009]
+Art. 2 [Fassung vom 11. 6. 2009]
+Kantonale Schlichtungsstelle
+Die regionale Schlichtungsbehörde Bern-Mittelland ist die kantonale Schlichtungsstelle für die
+Mitarbeiterinnen und Mitarbeiter des Kantons und der Gemeinden.
+Art. 3 [Fassung vom 11. 6. 2009]
 Aufgaben
-1 Die Schlichtungskommission nimmt die folgenden, ihr vom Bundesrecht übertragenen Aufgaben wahr:
+1 Die kantonale Schlichtungsstelle informiert und berät die Parteien und wirkt auf eine gütliche Einigung
 
-a
-
-sie informiert und berät die Parteien;
-
-b
-
-sie wirkt auf eine gütliche Einigung der Parteien hin.
-
+hin.
 2 Sie informiert die Öffentlichkeit über ihre Tätigkeit und erstattet dem Regierungsrat jährlich Bericht.
 
+Art. 4 [Fassung vom 11. 6. 2009]
+Verfahren
+1 Das Schlichtungsbegehren ist vor Ergreifen eines Rechtsmittels oder Rechtsbehelfs zu stellen.
+2 Das Einreichen eines Schlichtungsbegehrens wahrt die Rechtsmittelfrist. Misslingt der
+
+Schlichtungsversuch, so beginnt mit der Zustellung des Protokolls die ordentliche Rechtsmittelfrist neu.
+3 Im Übrigen richtet sich das Verfahren sinngemäss nach den Bestimmungen des Gesetzes vom 23. Mai
+
+1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21].
 Art. 5
-Unabhängigkeit
-Die Schlichtungskommission ist fachlich unabhängig.
-2.2 Organisation
-Art. 6
-Wahl
-1 Der Regierungsrat wählt die Präsidentin oder den Präsidenten und die acht Mitglieder der
+... [Aufgehoben am 11. 6. 2009]
+2.2 ... [Aufgehoben am 11. 6. 2009]
+Art. 6 bis 9
+... [Aufgehoben am 11. 6. 2009]
+2.3 ... [Aufgehoben am 11. 6. 2009]
+Art. 10 bis 18
+... [Aufgehoben am 11. 6. 2009]
 
-Schlichtungskommission für eine Amtsdauer von jeweils vier Jahren.
-2 Die Schlichtungskommission wählt aus ihrer Mitte eine Stellvertretung der Präsidentin oder des
-
-Präsidenten.
-
-Art. 7
-Zusammensetzung
-1 Neben der Präsidentin oder dem Präsidenten setzt sich die Schlichtungskommission paritätisch
-
-zusammen aus
-a
-
-Vertreterinnen und Vertretern der Arbeitnehmer- und Arbeitgeberseite,
-
-b
-
-Frauen und Männern sowie
-
-c
-
-Vertreterinnen und Vertretern des privatrechtlichen und öffentlichrechtlichen Bereichs.
-
-2 Die Präsidentin oder der Präsident muss über eine juristische Ausbildung und über Fachkenntnisse in
-
-Gleichstellungsfragen verfügen.
-Art. 8
-Arbeitsweise, Entschädigung
-1 Die Schlichtungskommission trifft sich bei Bedarf, mindestens aber zweimal im Jahr.
-2 Die Präsidentin oder der Präsident und die Mitglieder der Schlichtungskommission werden gemäss der
-
-Regelung für die Gerichts- und Justizverwaltung entschädigt.
-3 Mitarbeiterinnen und Mitarbeiter der Kantonsverwaltung haben keinen Anspruch auf Entschädigung,
-
-wenn ihre Tätigkeit als bezahlte Arbeitszeit angerechnet wird.
-Art. 9
-Präsidentin oder Präsident
-Die Präsidentin oder der Präsident erfüllt die Beratungs- und Informationsaufgaben. Sie oder er bereitet
-die Schlichtungsverhandlung vor.
-2.3 Verfahren
-Art. 10
-Freiwilligkeit
-Das Schlichtungsverfahren ist für die Parteien freiwillig.
-Art. 11
-Einleitung
-1 Das Schlichtungsverfahren ist bei der Präsidentin oder dem Präsidenten schriftlich unter Angabe der
-
-Begehren zu beantragen.
-2 Bei privatrechtlichen Arbeitsverhältnissen ist das Schlichtungsbegehren vor Anhebung einer
-
-gerichtlichen Klage zu stellen, bei öffentlichrechtlichen Dienstverhältnissen vor Ergreifen eines
-Rechtsmittels oder eines Rechtsbehelfs.
-3 Das Einreichen eines Schlichtungsbegehrens wahrt die Klage- bzw. Rechtsmittelfrist. Misslingt der
-
-Schlichtungsversuch, so beginnt mit der Zustellung des Protokolls
-a
-
-in zivilrechtlichen Fällen die Klagefrist gemäss Artikel 11 Absatz 3 GlG [SR 151] zu laufen;
-
-b
-
-in Fällen des öffentlichrechtlichen Dienstrechts die ordentliche Rechtsmittelfrist neu.
-
-Art. 12
-Einigungsversuch
-1 Nach Eingang eines Begehrens um Durchführung eines Schlichtungsverfahrens orientiert die
-
-Präsidentin oder der Präsident die Gegenpartei unverzüglich und versucht, eine gütliche Einigung der
-Parteien herbeizuführen.
-2 Erscheint eine rasche Einigung nicht möglich oder ist keine Einigung zustandegekommen, beruft die
-
-Präsidentin oder der Präsident die Schlichtungskommission ein und lädt die Parteien zu einer
-Schlichtungsverhandlung ein.
-Art. 13
-Schlichtungsverhandlung
-
-An der Schlichtungsverhandlung nehmen unter Wahrung der doppelten Parität nach Artikel 7 Absatz 1
-Buchstaben a und b neben der Präsidentin oder dem Präsidenten vier Mitglieder teil. In Fällen von
-grundlegender Bedeutung beruft die Präsidentin oder der Präsident das Plenum der
-Schlichtungskommission ein.
-Art. 14
-Mündlichkeit, Öffentlichkeit der Verhandlung
-1 Das Verfahren vor der Schlichtungskommission ist mündlich und im Rahmen von Artikel 91 des
-
-Gesetzes vom 7. Juli 1918 betreffend die Zivilprozessordnung für den Kanton Bern [BSG 271.1] (ZPO)
-öffentlich.
-2 Über die Parteiausführungen wird kein Protokoll geführt.
-
-Art. 15
-Parteivertretung, persönliches Erscheinen
-1 Zur Parteivertretung zugelassen sind:
-
-a
-
-Familienangehörige,
-
-b
-
-Berufskolleginnen und Berufskollegen,
-
-c
-
-Organisationen gemäss Artikel 7 GlG [SR 151] sowie
-
-d
-
-Anwältinnen und Anwälte.
-
-2 Die Präsidentin oder der Präsident kann auch bei vertretenen Parteien persönliches Erscheinen
-
-empfehlen.
-Art. 16
-Abschluss
-1 Am Ende der Schlichtungsverhandlung wird protokollarisch festgehalten, ob eine Einigung zustande
-
-gekommen ist oder nicht. Zudem ist auf Antrag einer Partei ein Vergleichsvorschlag ins Protokoll
-aufzunehmen.
-2 Ein von den Parteien unterzeichneter und von der Schlichtungskommission genehmigter Vergleich ist
-
-wie ein rechtskräftiges Urteil vollstreckbar.
-3 Das Schlichtungsverfahren wird in der Regel innerhalb von 60 Tagen seit Eingang des Begehrens
-
-abgeschlossen.
-Art. 17
-Unentgeltlichkeit
-Das Schlichtungsverfahren ist unentgeltlich.
-Art. 18
-Subsidiäres Recht
-Soweit dieses Gesetz keine besonderen Vorschriften enthält, richtet sich das Schlichtungsverfahren für
-privatrechtliche Arbeitsverhältnisse nach der ZPO [BSG 271.1] und für öffentlichrechtliche
-Dienstverhältnisse nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege [BSG 155.21]
-(VRPG).
-3. Verfahren bei privatrechtlichen Arbeitsverhältnissen
+3. ... [Aufgehoben am 11. 6. 2009]
 Art. 19
-Einfaches und rasches Verfahren, Prozessgrundsätze
-1 Bei Streitigkeiten gegen Diskriminierungen im Erwerbsleben ist das einfache und rasche Verfahren
-
-gemäss Artikel 299 ZPO [BSG 271.1] vorgesehen.
-2 Es gelten folgende Prozessgrundsätze:
-
-a
-
-die Prozessvertretung ist zulässig;
-
-b
-
-die Parteien können ein schriftliches Verfahren verlangen;
-
-c
-
-die Richterin oder der Richter stellt den Sachverhalt von Amtes wegen fest und würdigt die
-Beweise nach freiem Ermessen.
-
+... [Aufgehoben am 11. 6. 2009]
 Art. 20
-Verfahrenskosten
-Das Verfahren ist kostenlos. Ausgenommen sind Fälle mutwilliger Prozessführung.
-4. Rechtsschutz in öffentlichrechtlichen Dienstverhältnissen
+... [Aufgehoben am 11. 6. 2009]
+4. Rechtsschutz [Fassung vom 11. 6. 2009]
 Art. 21 [Fassung vom 16. 9. 2004]
 Rechtspflege
 Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten für den Rechtsschutz die
@@ -256,16 +105,16 @@ Art. 28
 2 Sie informieren die Öffentlichkeit in geeigneter Weise über Fragen der Gleichstellung von Frauen und
 
 Männern und über den Rechtsschutz gemäss Gleichstellungsgesetz [SR 151].
-
 6. Vollzugs-, Übergangs- und Schlussbestimmung
 Art. 29
-Mitteilungspflicht gemäss Artikel 201 des Gesetzes über das Strafverfahren
-Folgende Behörden, Amtsstellen und deren Mitarbeitende sind von der Mitteilungspflicht für von Amtes
-wegen zu verfolgende Verbrechen an die Untersuchungsbehörde gemäss Artikel 201 des Gesetzes vom
-15. März 1995 über das Strafverfahren [BSG 321.1] befreit:
+Anzeigepflicht [Fassung vom 11. 6. 2009]
+Folgende Behörden, Amtsstellen und deren Mitarbeiterinnen und Mitarbeiter sind von der Anzeigepflicht
+für von Amtes wegen zu verfolgende Verbrechen gemäss Artikel 48 des Einführungsgesetzes vom 11.
+Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG
+ZSJ) [BSG 271.1] befreit: [Fassung vom 11. 6. 2009]
 a
 
-die Schlichtungskommission,
+die kantonale Schlichtungsstelle, [Fassung vom 11. 6. 2009]
 
 b
 
@@ -280,7 +129,8 @@ Art. 30
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Gesetz vom 7. Juli 1918 betreffend die Zivilprozessordnung für den Kanton Bern (ZPO)
-[BSG 271.1]
+[Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
+Jugendstrafprozessordnung; BSG 271.1]
 
 2. Gesetz vom 2. November 1992 über das öffentliche Dienstrecht (Personalgesetz, PG)
 [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01]
@@ -304,3 +154,6 @@ BAG 99–61, in Kraft am 1. 9. 1999
 Änderung
 16.9.2004 G
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
+11.6.2009 EG
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
+97), in Kraft am 1. 1. 2011
