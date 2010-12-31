@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "J 7 10.01"
-title: "Règlement d’application de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
+title: "Règlement d’application de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité --> J 4 20.01"
 lang: "fr"
-version: "2010-10-01"
-source: "https://www.lexfind.ch/tolv/170292/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30928"
 format: "pdf"
 ---
@@ -109,7 +109,8 @@ et les PC.
 a) la démarche ne paraît pas vouée à l'échec;
 b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
-3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès du Tribunal cantonal des assurances sociales.
+3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès de la chambre des assurances sociales de la Cour de
+justice(13).
 
 Chapitre IV(4) Dispositions finales et transitoires
 Art. 17(4) Clause abrogatoire
@@ -164,12 +165,14 @@ survivants et à l’assurance-invalidité
 17.06.2009
 16.03.2010
 15.09.2010
+01.01.2011
 
 11.11.2008
 01.01.2009
 01.07.2009
 01.04.2010
 01.10.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 2, 3/1, 4/2, 11
@@ -188,3 +191,4 @@ a. : 2, 3
 10. n.t. : 4/2
 11. n.t. : 4/1
 12. n. : 4/3
+13. n.t. : rectification selon 7C/1, B 2 05 (16/3)
