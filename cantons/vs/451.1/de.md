@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/94614/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/94616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18760"
 format: "pdf"
 ---
@@ -107,11 +107,11 @@ a) gefährdete Tier-, Pflanzen- und Pilzarten und deren Lebensräume;
 b) seltene oder gefährdete Mineralien;
 c) durch biologische Vielfalt, Flora und Fauna sowie spezielle geologische
 Formationen geprägte und erhaltenswerte Gebiete;
+d) Flächen des ökologischen Ausgleichs in intensiv genutzten Gebieten;
+e) künstlich entstandene Lebensräume von besonderer biologischer Bedeu-
 
 451.1
--3d) Flächen des ökologischen Ausgleichs in intensiv genutzten Gebieten;
-e) künstlich entstandene Lebensräume von besonderer biologischer Bedeutung wie Kanäle, Gruben, Steinbrüche und Böschungen.
-2
+-3tung wie Kanäle, Gruben, Steinbrüche und Böschungen.
 Objekte des Landschaftsschutzes sind vor allem:
 a) Landschaften, welche sich durch ihre Schönheit, topographische, geologische Besonderheit oder durch natürliche Vielfalt auszeichnen;
 b) wertvolle Kulturlandschaften und Landschaftselemente wie Rebberge,
@@ -132,6 +132,8 @@ sind;
 e) Objekte des archäologischen Erbes sowie dessen Standorte mit bekannten
 oder vermuteten Überresten und Fundgegenständen inklusive ihre nähere
 Umgebung.
+2
+
 Art. 8
 Inventar der Schutzobjekte
 1
@@ -152,12 +154,12 @@ Staatsrat regelt das Verfahren in Anwendung von Artikel 3.
 3
 Die Gemeinden bestimmen die Schutzobjekte von kommunaler Bedeutung
 im Rahmen ihrer Raumplanung und gemäss der Baugesetzgebung. Sie koordinieren die Klassierung der Objekte, welche mehrere Gemeinden betreffen.
+4
+Das Klassierungsdossier präzisiert die Gründe für die kantonale oder kommunale Bedeutung der Inventarobjekte, sowie die voraussichtlichen finanziellen Auswirkungen der Klassierung.
 
 451.1
--44
+-45
 
-Das Klassierungsdossier präzisiert die Gründe für die kantonale oder kommunale Bedeutung der Inventarobjekte, sowie die voraussichtlichen finanziellen Auswirkungen der Klassierung.
-5
 Die Unterlagen der Inventare sind für die zur Klassierung vorgesehenen Objekte öffentlich zugänglich mit dem Beginn des Verfahrens der Klassierung.
 6
 In dringlichen Fällen stellt das Departement oder der Gemeinderat bedrohte
@@ -196,14 +198,15 @@ Der Staatsrat regelt den Schutz bedrohter Tiere und Pflanzen auf dem Verordnungs
 Arten und regelt die Erteilung von Ausnahmebewilligungen.
 2
 Die Gemeinden können strengere Vorschriften erlassen.
-
-451.1
--5Art. 14
+Art. 14
 Pilze
 1
 Der Staatsrat kann auf dem Verordnungswege Schutzbestimmungen für Pilze
 erlassen.
-2
+
+451.1
+-52
+
 Er kann für bedrohte Arten ein dauerndes oder zeitlich begrenztes umfassendes oder in der Menge limitiertes Sammelverbot im Kanton oder Teilen davon
 beschliessen. Für räumlich begrenzte Massnahmen sind die betroffenen Gemeinden anzuhören.
 3
@@ -219,7 +222,7 @@ werden.
 Die Verwendung von Sprengstoffen oder Bohrmaschinen ist ohne spezielle
 Bewilligung des Departements verboten.
 3
-Alle wertvollen Funde müssen der Territorialgemeinde gemeldet werden.
+Alle wertvollen Funde müssen der Territorialgemeinde ge meldet werden.
 Verzichtet diese auf den Erwerb, benachrichtigt sie das Departement, welches
 die Funde gegen Entschädigung erwerben kann. Die Objekte von besonderem
 wissenschaftlichem Wert werden gemäss Artikel 724 ZGB Eigentum des
@@ -249,14 +252,13 @@ Die Gemeinden regeln den Schutz der Hecken sowie wertvoller Gebüsche,
 Einzelbäume und Alleen.
 2
 Die Entfernung der geschützten Objekte erfordert eine Bewilligung der Gemeinde. Sie konsultiert den zuständigen Kreisinspektor für Wald und Landschaft.
-
-451.1
--63
-
+3
 Die Vorschriften der kantonalen Gesetzgebung über das Bauwesen bleiben
 vorbehalten. Die Entfernung von Feldgehölzen in nationalen und kantonalen
 Schutzgebieten erfordert eine Bewilligung der kantonalen Dienststelle.
-Art. 18
+
+451.1
+-6Art. 18
 Vernetzung und ökologischer Ausgleich
 Der Kanton und die Gemeinden sorgen im Rahmen der Raumplanung und
 ihrer Projekte für die Erhaltung der Vielfalt und Mobilität der Arten.
@@ -301,33 +303,34 @@ Er kann sich an der Erstellung und am Betrieb entsprechender Ausbildungsstätten
 3
 Der Kanton fördert die Forschung und Öffentlichkeitsarbeit in den Belangen
 des Natur- und Heimatschutzes.
-
-451.1
--74
-
+4
 Er kann im Rahmen seiner Aufgaben Studien unterstützen, in Auftrag geben
 oder selber durchführen.
-Art. 231,2 Entschädigungen der Eigentumsbeschränkung
+Art. 23
+Entschädigungen der Eigentumsbeschränkung
 1
 Die öffentlich-rechtlichen Eigentumsbeschränkungen, die sich aus diesem
-Gesetz und den sich darauf stützenden Verordnungen und Verfügungen ergeben, begründen einen Anspruch auf volle Entschädigung:
+Gesetz und den sich darauf stützenden Verordnungen und Verfügungen erge-
+
+451.1
+-7ben, begründen einen Anspruch auf volle Entschädigung:
 a) wenn sie in ihrer Wirkung einer Enteignung gleichkommen oder
 b) wenn ein solcher Anspruch im Gesetz ausdrücklich vorgesehen ist.
 2
-Für die Festsetzung des massgebenden Zeitpunkts der Verzinsung, der Verjährung der Ansprüche und der Rückerstattungspflicht gilt das Enteignungsgesetz.
+Für die Festsetzung des massgebenden Zeitpunkts der Verzinsung, der Verjährung der Ansprüche und der Rückerstattungspflicht gilt das Enteignungsgesetz.1
 3
 Der Kanton trägt die Kosten für Objekte von nationaler und kantonaler Bedeutung. Er kann die Gemeinden zu einer Beteiligung bis 40 Prozent der anerkannten Kosten verpflichten unter Berücksichtigung der Bedeutung und der
 Qualität der Projekte, ihrer Gesamtbelastung durch Massnahmen des Naturund Heimatschutzes, des Denkmalschutzes und der Archäologie sowie des
-konkreten Kostenbetrages.
+konkreten Kostenbetrages.2
 4
 Die Gemeinden tragen die Kosten für Objekte von kommunaler Bedeutung.
 Der Kanton kann sich gemäss den in Absatz 3 genannten Bedingungen an den
-Restkosten bis höchstens 70 Prozent der anerkannten Kosten beteiligen.
+Restkosten bis zu höchstens 70 Prozent der anerkannten Kosten beteiligen. 3
 5
 Die kantonale Subvention enthält die Beteiligungen des Bundes und wird auf
 der Grundlage eines Leistungsauftrags oder einer Verfügung gewährt. Sie
-kann als Pauschalsubvention aus gesprochen werden.
-Art. 241
+kann als Pauschalsubvention aus gesprochen werden. 4
+Art. 24
 Subventionen
 1
 Der Kanton gewährt Abgeltungen bis maximal 100 Prozent der anerkannten
@@ -337,24 +340,43 @@ b) für die Schaffung, Erhaltung, den Unterhalt, die Instandstellung und Wiederh
 c) für die Aufsichts- und Kontrollkosten in Schutzgebieten;
 d) für die Erarbeitung von Studien und Schutzplänen;
 e) für die Erforschung und Dokumentierung der nach diesem Gesetz geschützten oder schutzwürdigen Objekte;
-f) für andere vom Bund mit Abgeltung unterstützte und diesem Gesetz entsprechende Massnahmen.
+f) für andere vom Bund mit Abgeltung unterstützte und diesem Gesetz entsprechende Massnahmen.5
 2
 Der Kanton kann Finanzhilfen bis maximal 100 Prozent der anerkannten
-Kosten gewähren:
+1
+
+Fassung gemäss Art. 72 Ziff. 1 des Enteignungsgesetzes vom 8. Mai 2008. In Kraft
+seit 1. Jan. 2009 (GS/VS 2008, 46 und 482)
+2
+Fassung gemäss Ziff II/4 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+3
+Fassung gemäss Ziff II/4 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+4
+Fassung gemäss Ziff II/4 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+5
+Fassung gemäss Ziff II/4 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+
+451.1
+-8Kosten gewähren:
 a) für die Öffentlichkeitsarbeit und für wichtige Publikationen;
 b) für notwendige Einrichtungen und Ausstattungen zur Erhaltung geschützter oder schutzwürdiger Stätten und Bauten;
 c) für andere vom Bund mit Finanzhilfen unterstützte und den Zielen dieses
-Gesetzes entsprechende Massnahmen.
+Gesetzes entsprechende Massnahmen.6
 3
 Die Ausrichtung von Kantonsbeiträgen kann von der Bedingung abhängig
-gemacht werden, dass die Gemeinden bis zu 40 Prozent der anerkannten Kos-
-
-451.1
--8ten und interessierte Dritte bis zu 20 Prozent der anerkannten Kosten übernehmen.
+gemacht werden, dass die Gemeinden bis zu 40 Prozent der anerkannten Kosten und interessierte Dritte bis zu 20 Prozent der anerkannten Kosten übernehmen.
 4
 Die kantonale Subvention enthält die Beteiligungen des Bundes und wird auf
 der Grundlage eines Leistungsauftrags oder einer Verfügung gewährt. Sie
-kann als Pauschalsubvention aus gesprochen werden.
+kann als Pauschalsubvention aus gesprochen werden. 7
 5
 Die Beiträge können mit der Anmerkung der Schutz- und Unterhaltspflichten
 im Grundbuch oder anderen Garantien verbunden werden.
@@ -385,7 +407,19 @@ Projekte, die diesem Gesetz entsprechen. Die Gemeinden werden vor der
 Subventionierung der Projekte auf ihrem Territorium angehört.
 2
 Der Kanton kann diesen Organisationen Aufgaben des Natur- und Heimatschutzes gegen Entschädigung übertragen.
-Art. 27
+
+6
+
+Fassung gemäss Ziff II/4 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+7
+Fassung gemäss Ziff II/4 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+
+451.1
+-9Art. 27
 Einstellung und Rückerstattung
 Subventionszahlungen können ganz oder teilweise eingestellt oder zurückgefordert werden, wenn sie nicht dem Zweck entsprechend verwendet oder Auflagen und Bedingungen nicht eingehalten werden, oder wenn die Schutzwürdigkeit des Objektes dahingefallen ist.
 Art. 28
@@ -397,9 +431,6 @@ solchen für Heimatschutz.
 Darin einzulegen sind namentlich Ersatzzahlungen, Bussen, Rückerstattungen von Subventionen sowie Beiträge Dritter.
 3
 Die Fondsmittel und deren Zinsen zu den gängigen Ansätzen sind zweckgebunden.
-
-451.1
--9-
 
 6. Abschnitt: Pflichten bei der Erfüllung öffentlicher Aufgaben
 Art. 29
@@ -434,7 +465,9 @@ Die zuständigen Behörden oder Dienststellen erfüllen ihre Pflichten namentlic
 a) ab Beginn der Planungs- und Projektarbeiten die Natur- und Heimatschutzprobleme abklären und bearbeiten lassen;
 b) Gesuche für Bewilligungen, Konzessionen oder Beiträge den Fachstellen
 zur Stellungnahme unterbreiten und soweit es die Schutzziele erfordern,
-ablehnen oder nur mit Bedingungen oder Auflagen erteilen. Diese können
+
+451.1
+- 10 ablehnen oder nur mit Bedingungen oder Auflagen erteilen. Diese können
 im Grundbuch angemerkt werden;
 c) Garantien verlangen für die Finanzierung der auferlegten Pflichten.
 2
@@ -450,9 +483,7 @@ durch die Einleitung der entsprechenden Verfahren zu sichern.
 2
 Das öffentliche Personal, das mit Aufgaben dieses Gesetzes betraut ist, hat
 die Pflicht, Verstösse gegen die Natur- und Heimatzschutzgesetzgebung der
-
-451.1
-- 10 zuständigen Dienststelle anzuzeigen.
+zuständigen Dienststelle anzuzeigen.
 3
 Der Kanton und die Gemeinden können für die Aufsicht in bestimmten Gebieten Hilfsaufseher ernennen.
 Art. 33
@@ -488,7 +519,10 @@ Die Artikel 6 und 7 des Bundesgesetzes betreffend Verwaltungsstrafrecht
 sind anwendbar. Juristische Personen oder Unternehmungen haften solidarisch
 für Bussen und Kosten, welche im Zusammenhang mit Widerhandlungen im
 Geschäftsbetrieb auferlegt werden.
-6
+
+451.1
+- 11 6
+
 Widerrechtliche Gewinne sind gemäss Artikel 59 des Schweizerischen Strafgesetzbuches einzuziehen.
 Art. 35
 Strafverfahren
@@ -503,9 +537,7 @@ Rechtsmittel
 Verwaltungsentscheide des Departements und der Gemeinden können beim
 Staatsrat angefochten werden. Die Entscheide des Staatsrates können mittels
 Beschwerde an das Kantonsgericht weitergezogen werden. Das Verfahren
-
-451.1
-- 11 wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
+wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 2
 Der Staatsrat, bzw. die Gemeinden, haben in den sie betreffenden Angelegenheiten Parteirechte. Die zuständigen Dienststellen sind anzuhören.
 Art. 37
@@ -536,7 +568,9 @@ sowie namentlich:
 a) Artikel 167 bis 169 des Einführungsgesetzes zum Zivilgesetzbuch vom
 24 März 1998;
 b) das Gesetz vom 28. November 1906 über die Erhaltung von Kunstgegenständen und historischen Denkmälern;
-c) das Dekret vom 13. November 1992 betreffend Bewirtschaftungsbeiträge
+
+451.1
+- 12 c) das Dekret vom 13. November 1992 betreffend Bewirtschaftungsbeiträge
 an die Landwirtschaft für ökologische Leistungen.
 2
 Das Dekret vom 21. Juni 1990 betreffend die Anwendung des Bundesgesetzes über Umweltschutz wird wie folgt geändert:
@@ -550,32 +584,11 @@ Volksabstimmung und Inkrafttreten
 1
 Das vorliegende Gesetz wird dem fakultativen Referendum unterstellt.
 2
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-451.1
-- 12 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 13. November 1998.
+Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.8
+So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 13. November 1998.
 Der Präsident des Grossen Rates: François Gay
 Die Schriftführer: Hans-Peter Constantin, Grégoire Dayer
-Titel und Änderungen
-G über den Natur- und Heimatschutz vom 13.
-November 1998
-1
-Änderung vom 13. September 2007: n.W.: Art.
-23, 24 (gültig bis 31.12.2010)
-2
-Änderung vom 8. Mai 2008: n.W.: Art. 23
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Publikation
+8
 
-In Kraft
-
-GS/VS 2000, 3
-
-1.10.2000
-
-GS/VS 2007, 170
-Abl. Nr. 23/2008
-
-1.1.2008
-1.1.2009
+Inkrafttreten am 1. Okt. 2000 (GS/VS 2000, 3)
