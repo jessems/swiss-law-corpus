@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "9.3.1.7"
 title: "Legge cantonale sulla protezione della natura"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/106422/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/106426/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20240"
 format: "pdf"
 ---
@@ -399,9 +399,10 @@ paesaggio sono perseguiti dall’autorità giudiziaria.
 2
 Le contravvenzioni punite a norma dell’articolo 24a della Legge federale sulla protezione della natura e del
 paesaggio e le contravvenzioni al diritto cantonale sono perseguite dal Dipartimento competente secondo la
-Legge di procedura per le contravvenzioni del 19 dicembre 1994.
-Confisca
 [1]
+legge del 20 aprile 2010 di procedura per le contravvenzioni.
+Confisca
+[2]
 Art. 42
 Oggetti costituenti il prodotto o il proﬁtto di un reato punibile a norma degli articoli 24 e 24a
 della Legge federale sulla protezione della natura e del paesaggio e 40 di questa legge sono soggetti a
@@ -435,7 +436,7 @@ a) istanze ricorsuali
 1
 Art. 45
 Contro le decisioni dei Municipi è dato ricorso al Consiglio di Stato.
-[2]
+[3]
 Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 3
 Ove la decisione non venga pubblicata, il termine di ricorso di 30 giorni decorre dalla notiﬁca. II ricorso non
@@ -457,7 +458,7 @@ cantonali contro decisioni prese in sede di pianificazione dell’utilizzazione.
 4
 Sono altresì legittimate a ricorrere le associazioni d’importanza cantonale che esistono da più di dieci anni
 e che si occupano per statuto della protezione della natura e del paesaggio, della conservazione dei
-[3]
+[4]
 monumenti storici o di scopi affini puramente ideali.
 TITOLO VII
 Disposizioni transitorie e finali
@@ -489,7 +490,7 @@ Entrata in vigore
 Art. 49
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge e il suo allegato
 sono pubblicati nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-[4]
+[5]
 2
 ll Consiglio di Stato ne fissa la data di entrata in vigore.
 
@@ -499,7 +500,9 @@ Pubblicato nel BU 2002, 61.
 [2]
 [3]
 [4]
+[5]
 
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
 Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19.
 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 40; precedente modifica: BU 2006, 234.
 Errata corrige: articolo 46 cpv. 4 - BU 2007, 683.
