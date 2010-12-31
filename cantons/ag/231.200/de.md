@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "231.200"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/449/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/95"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über
 Schuldbetreibung und Konkurs (EG SchKG)
-Vom 22. Februar 2005 (Stand 1. März 2010)
+Vom 22. Februar 2005 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 1 der Schlussbestimmungen des Bundesgesetzes über
@@ -124,7 +124,7 @@ Oberrichter, der Betreibungsinspektorin oder dem Betreibungsinspektor und einer
 Betreibungsbeamtin oder einem Betreibungsbeamten sowie zwei Ersatzmitgliedern
 mit entsprechender beruflicher Tätigkeit beziehungsweise Fähigkeitsausweis.
 3
-... 1)
+… 1)
 1
 
 § 9
@@ -149,12 +149,8 @@ Betreibungskreises als ausserordentliche Stellvertretung.
 1. Anstellung
 1
 Die Schuldbetreibungs- und Konkurskommission des Obergerichts stellt die
-leitende
-Konkursbeamtin oder
-den
-leitenden Konkursbeamten, die
-Konkursbeamtinnen oder die Konkursbeamten, die Stellvertreterinnen oder die
-Stellvertreter an.
+leitende Konkursbeamtin oder den leitenden Konkursbeamten, die Konkursbeamtinnen oder die Konkursbeamten, die Stellvertreterinnen oder die Stellvertreter
+an.
 2
 Die leitende Konkursbeamtin oder der leitende Konkursbeamte stellt das
 erforderliche Personal an.
@@ -219,17 +215,17 @@ Obergerichts als einzige kantonale Aufsichtsbehörde
 1
 Für die administrative Aufsicht und die in Art. 14 SchKG genannten
 Disziplinarbefugnisse ist ausschliesslich die obere Aufsichtsbehörde zuständig.
-
-4
-
-231.200
 2
-
 Die administrative Aufsicht umfasst insbesondere:
 a)
 die Durchführung von Inspektionen im Bereich der Betreibungsämter,
+4
+
+231.200
 b)
+
 den Erlass von Weisungen.
+
 § 18
 
 3. Betreibungsinspektorat
@@ -259,70 +255,28 @@ Weiterbildung zuständig.
 § 20
 1. Gerichtspräsidentin oder Gerichtspräsident
 1
-Die Präsidentin oder der Präsident des Bezirksgerichts entscheidet über:
-a)
-Zulassung des nachträglichen Rechtsvorschlags (Art. 77 SchKG),
-b)
-Erteilung der Rechtsöffnung (Art. 80–84 und 279 Abs. 2 SchKG),
-c)
-Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG),
-d)
-Aufnahme des Güterverzeichnisses und Anordnung vorsorglicher
-Massnahmen (Art. 162 und 170 SchKG),
-e)
-Konkursbegehren nach durchgeführter ordentlicher Betreibung (Art. 166
-SchKG),
-f)
-Zulassung des Rechtsvorschlags bei der Wechselbetreibung (Art. 181–184
-SchKG),
-g)
-Konkursbegehren nach durchgeführter Wechselbetreibung (Art. 188 und 189
-SchKG),
-h)
-Konkursbegehren ohne vorgängige Betreibung (Art. 190–192 und 309
-SchKG),
-i)
-Anordnung der konkursamtlichen Liquidation einer ausgeschlagenen oder
-überschuldeten Erbschaft (Art. 193 SchKG),
-
-5
-
-231.200
-k)
-l)
-
-Widerruf des Konkurses (Art. 195 und 332 Abs. 3 SchKG),
-Einstellung der konkursamtlichen Liquidation einer ausgeschlagenen
-Erbschaft (Art. 196 SchKG),
-m) Einstellung des Konkursverfahrens (Art. 230 SchKG),
-n)
-Anordnung des summarischen Konkursverfahrens (Art. 231 SchKG),
-o)
-die Frage, ob eine Schuldnerin oder ein Schuldner wieder zu Vermögen
-gekommen sei (Art. 265a Abs. 1–3 SchKG),
-p)
-Schluss des Konkursverfahrens (Art. 268 SchKG),
-q)
-Bewilligung von Arresten (Art. 271–277 SchKG),
-r)
-Arresteinsprache (Art. 278 SchKG).
+1)
+…
 2
 Die Gerichtspräsidentin oder der Gerichtspräsident ist Nachlassrichterin
 beziehungsweise Nachlassrichter (Art. 293–350 SchKG) erster Instanz.
-§ 21
-2. Obergericht
-Die Entscheide der Gerichtspräsidentin oder des Gerichtspräsidenten und des
-Bezirksgerichts sind an das Obergericht weiterziehbar, mit Ausnahme der Fälle
-gemäss § 20 Abs. 1 lit. d, g, l, m, n und p.
-
-1
+§ 21 1) …
 
 2.5. Verfahren
 § 22
 1. Verfahren vor den Aufsichtsbehörden
 1
 Beschwerden und Gesuche sind schriftlich einzureichen.
+
+1)
+
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+
+5
+
+231.200
 2
+
 Das Verfahren richtet sich nach den einschlägigen Vorschriften des Bundesrechts
 über das Schuldbetreibungs- und Konkurswesen sowie über die Bundesrechtspflege.
 Die Aufsichtsbehörde holt die Vernehmlassung der Amtsstelle, gegen die sich die
@@ -332,17 +286,12 @@ Erhebungen vor.
 § 23
 2. Gerichtsverfahren
 1
-Die in § 20 Abs. 1 und 2 genannten betreibungsrechtlichen Streitigkeiten werden
-im summarischen Verfahren erledigt.
+Das Verfahren richtet sich bei zivilrechtlichen Streitigkeiten aus dem Betreibungsund Konkursrecht nach den Vorschriften des Zivilprozessrechts. 1)
 2
-Im Übrigen richtet sich das Verfahren bei zivilrechtlichen Streitigkeiten aus dem
-Betreibungs- und Konkursrecht nach den Vorschriften der Zivilprozessordnung.
+… 2)
 
-6
-
-231.200
 2.6. Haftung und Rückgriff
-§ 24 1) ...
+§ 24 3) …
 § 25
 2. Haftpflichtversicherung
 1
@@ -376,35 +325,38 @@ i)
 1. August
 k)
 Maria Himmelfahrt
+1)
+2)
+3)
+
+6
+
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+Aufgehoben durch Ziff. II./4. des Haftungsgesetzes (HG) vom 24. März 2009, in Kraft seit
+1. März 2010 (AGS 2010 S. 17).
+
+231.200
 l)
-Allerheiligen
-m) Maria Empfängnis
+m)
 n)
-Weihnachtstag
 o)
+
+Allerheiligen
+Maria Empfängnis
+Weihnachtstag
 Stephanstag.
+
 § 27
 2. Depositenanstalten
 1
 Depositenanstalten im Sinne von Art. 24 SchKG sind neben der Aargauischen
 Kantonalbank die übrigen dem Bundesgesetz über die Banken und Sparkassen
-(Bankengesetz, BankG) vom 8. November 1934 2) unterstellten Institute.
-
-1)
-
-2)
-
-Aufgehoben durch Ziff. II./4. des Haftungsgesetzes (HG) vom 24. März 2009, in Kraft seit
-1. März 2010 (AGS 2010 S. 17).
-SR 952.0
-
-7
-
-231.200
+(Bankengesetz, BankG) vom 8. November 1934 1) unterstellten Institute.
 § 28
 3. Nach Art. 230a Abs. 3 SchKG zuständige Behörde
 1
-Das Finanzdepartement 1) ist die nach Art. 230a Abs. 3 SchKG zuständige
+Das Finanzdepartement 2) ist die nach Art. 230a Abs. 3 SchKG zuständige
 kantonale Behörde.
 
 4. Schluss- und Übergangsbestimmungen
@@ -428,34 +380,32 @@ ihr Amt seit mindestens fünf Jahren ausgeübt und dabei insgesamt mindestens
 § 30
 2. Aufhebung und Änderung bisherigen Rechts
 Das Ausführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
-(AGScHKG) vom 13. Oktober 1964 2) ist aufgehoben.
+(AGScHKG) vom 13. Oktober 1964 3) ist aufgehoben.
 2
 Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember
-1984 3) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-3
-Das Einführungsgesetz zum Schweizerischen Obligationenrecht (EG OR) vom
-27. Dezember 1911 4) wird wie folgt geändert:
+1984 4) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 1
 
 1)
 2)
 3)
-
 4)
 
-8
-
+SR 952.0
 Heute: Departement Finanzen und Ressourcen
 AGS Bd. 6 S. 269; Bd. 8 S. 779; Bd. 12 S. 394; 1997 S. 363; 2002 S. 387
 AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378; 2003
 S. 170; 2005 S. 174 (SAR 221.100)
-AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387; 2003
-S. 171 (SAR 210.200)
+
+7
 
 231.200
+3
 
+Das Einführungsgesetz zum Schweizerischen Obligationenrecht (EG OR) vom
+27. Dezember 1911 1) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt. 2)
 § 31
 3. Inkrafttreten
 1
@@ -473,10 +423,16 @@ DR. GRÜNENFELDER
 Datum der Veröffentlichung: 21. März 2005
 Ablauf der Referendumsfrist: 20. Juni 2005
 Vom Bund genehmigt am: 28. November 2005
-Inkrafttreten: 1. Januar 2006 1)
+Inkrafttreten: 1. Januar 2006 3)
 
 1)
 
-RRB vom 10. August 2005 (AGS 2005 S. 564)
+2)
+3)
 
-9
+8
+
+AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387; 2003
+S. 171 (SAR 210.200)
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+RRB vom 10. August 2005 (AGS 2005 S. 564)
