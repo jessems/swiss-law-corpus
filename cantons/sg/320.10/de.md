@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.10"
 title: "Kantonsratsbeschluss über das Globalkreditsystem im Spitalbereich"
 lang: "de"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/78741/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/78742/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15818"
 format: "pdf"
 ---
@@ -50,10 +50,8 @@ Diensten die Hälfte.
 Art. 5.7
 Vollzug
 Art. 6.8
-1 Dieser Beschluss wird vom 1. Januar 2000 bis 31. Dezember 2009
+1 Dieser Beschluss wird vom 1. Januar 2008 bis 31. Dezember 2011
 angewendet.
-2
-Der Kantonsrat kann die Anwendung um ein Jahr verlängern.
 Referendum
 Art. 7.
 1 Dieser Beschluss untersteht dem fakultativen Gesetzesreferendum 9.
@@ -69,18 +67,19 @@ vom 26. November 2002, nGS 38-6 (sGS 320.102); Nachtrag vom 8. Januar
 2004, nGS 39-35; für die Kantonalen Psychiatrischen Kliniken und das
 Bürgerspital St.Gallen verlängert bis 31. Dezember 2007 durch
 Kantonsratsbeschluss vom 29. November 2006 (in der Gesetzessammlung
-
 nicht veröffentlicht); für die Kantonalen Psychiatrischen Kliniken verlängert
+
 bis 31. Dezember 2008 durch Kantonsratsbeschluss vom 27. November 2007
 (in der Gesetzessammlung nicht veröffentlicht, ABl 2007, 3532); II. Nachtrag
 vom 25. November 2008, nGS 44-39; verlängert bis 31. Dezember 2010
 durch Kantonsratsbeschluss vom 1. Dezember 2009 (in der
-Gesetzessammlung nicht veröffentlicht, ABl 2009, 3420).
+Gesetzessammlung nicht veröffentlicht, ABl 2009, 3420); III. Nachtrag vom
+1. Dezember 2010, nGS 46-53.
 3 Fassung gemäss II. Nachtrag.
 4 Fassung gemäss II. Nachtrag.
 5 Fassung gemäss II. Nachtrag.
 6 Fassung gemäss II. Nachtrag.
 7 Überholt durch Abschnnitt II des VIII. Nachtrags zum GesG vom
 22. Januar 2008, nGS 43-57 (sGS 311.1).
-8 Fassung gemäss II. Nachtrag.
+8 Fassung gemäss III. Nachtrag.
 9 Art. 5 RIG, sGS 125.1.
