@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 05"
 title: "Loi sur l’office de la jeunesse"
 lang: "fr"
-version: "2009-07-14"
-source: "https://www.lexfind.ch/tolv/173242/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31222"
 format: "pdf"
 ---
@@ -88,14 +88,16 @@ vestiaire.
 Art. 12(15) Service de protection des mineurs
 1 Le service de protection des mineurs assiste la famille dans sa tâche éducative, veille aux intérêts des mineurs et, s'il y a lieu, intervient pour assurer leur sauvegarde. Il assume la
 surveillance des mineurs placés hors du domicile de leurs parents.
-2 L'autorité tutélaire peut charger le service de protection des mineurs des mesures qu'elle ordonne en application des articles 307 et suivants du code civil.
+2 Lorsqu’il y a lieu de prendre des mesures de protection de l’enfant ou de statuer sur le sort d’enfants mineurs dans le cadre de procédures relevant du droit matrimonial, le service de
+protection des mineurs, à la demande du Tribunal tutélaire ou du Tribunal civil :
+a) procède à l’audition de l’enfant;
+
+b) établit un rapport d’évaluation qui comprend notamment les solutions proposées par les parents au sujet de l’enfant, de même que l’opinion de ce dernier à leur sujet. (18)
 3 Les personnes désignées par l'autorité tutélaire au sein du service de protection des mineurs pour exécuter les mandats n'ont pas le droit d'invoquer les motifs de dispense prévus par
 l'article 383, chiffres 1, 3 et 4, du code civil.
-
 4 Leur responsabilité, sous réserve des règles administratives, est régie par le code civil.
-5 Le directeur du service de protection des mineurs ou l'un de ses adjoints exerce les compétences qui lui sont confiées par la loi sur les juridictions pour enfants et adolescents, du 21
-septembre 1973.
-6 Le tribunal de la jeunesse peut nommer une personne du service de protection des mineurs pour l’assister dans l’application de ses décisions.
+5 (17)
+6 Le Tribunal des mineurs peut nommer une personne du service de protection des mineurs pour l’assister dans l’application de ses décisions. (17)
 7 Le directeur du service de protection des mineurs ou son suppléant ordonne, en cas de péril, le déplacement immédiat du mineur ou s'oppose à son enlèvement. Il peut ordonner le
 retrait de la garde et la suspension d'un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des dispositions prises. Le service de protection
 des mineurs reste compétent pour toute autre mesure à prendre en ce domaine jusqu'à la décision du Tribunal tutélaire.
@@ -127,7 +129,7 @@ Pour compléter leur action, les services sociaux peuvent faire appel à des org
 Art. 17(11) Amende
 1 Celui qui, intentionnellement ou par négligence, entrave l’action des fonctionnaires de l’office dans l’exercice de leur mandat sera puni de l'amende.
 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
-3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (16)
 Art. 18 Règlement d’application
 Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi.
 Art. 19 Clause abrogatoire
@@ -164,6 +166,9 @@ Entrée en vigueur
 24.01.2008
 11.11.2008
 15.05.2009
+27.08.2009
+26.09.2010
+28.11.2010
 
 14.08.1959
 22.01.1965
@@ -180,6 +185,9 @@ Entrée en vigueur
 01.07.2008
 11.11.2008
 14.07.2009
+01.01.2011
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : 2, 4/2; a. : 10
@@ -197,3 +205,6 @@ Modifications :
 13. a. : 12/2
 14. n.t. : rectification selon 7C/1, B 2 05 (1A, 2/1f, 13A (note), 13A/1)
 15. n.t. : 2/1, 3/2, 5/1, 12; a. : 13
+16. n.t. : 17/3
+17. n.t. : 12/6; a. : 12/5
+18. n.t. :12/2
