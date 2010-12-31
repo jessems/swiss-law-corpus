@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.160"
 title: "Règlement d'application du concordat instituant des mesures contre la violence lors de manifestations sportives"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/63671/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12151"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ lors de manifestations sportives (RE-CVMS)
 
 Etat au
 er
-1 janvier 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret portant ratification au concordat instituant les mesures contre la
@@ -49,11 +49,11 @@ Art. 22) 1La décision de l'officier de police peut faire l'objet d'un recours a
 DJSF dans les trente jours qui suivent sa notification.
 2
 
-La décision du DJSF peut faire l'objet d'un recours au Tribunal administratif.
+La décision du DJSF peut faire l'objet d'un recours au Tribunal cantonal.
 
 3
 
-Le recours au DJSF ou au Tribunal administratif n'a pas d'effet suspensif, sauf
+Le recours au DJSF ou au Tribunal cantonal n'a pas d'effet suspensif, sauf
 décision contraire de l'autorité de recours (art. 12 du concordat).
 4
 
@@ -77,7 +77,6 @@ Le présent règlement entre en vigueur le 1er janvier 2010.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
 o
 
 FO 2009 N 51
@@ -85,7 +84,9 @@ FO 2009 N 51
 RSN 560.160.0
 2)
 er
-Teneur selon R du 24 mars 2010 (FO 2010 N° 12) avec effet au 1 janvier 2010
+Teneur selon R du 24 mars 2010 (FO 2010 N° 12) avec effet au 1 janvier 2010 et A du 22
+er
+décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 3)
 RSN 152.130
 4)
