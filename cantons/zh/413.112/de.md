@@ -3,16 +3,16 @@ jurisdiction: "ZH"
 number: "413.112"
 title: "Mittel- und Berufsschullehrervollzugsverordnung"
 lang: "de"
-version: "2003-08-01"
-source: "https://zh.odat.ch/cc/413.112-041.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/413.112-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22028"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Mittel- und Berufsschullehrervollzugsverordnung
+Mittel- und Berufsschullehrervollzugsverordnung (MBVVO)[^1]
 
-(vom 26. Mai 1999)[^1]
+(vom 26. Mai 1999)[^2]
 
 Der Regierungsrat beschliesst:
 
@@ -20,11 +20,11 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Geltungsbereich
 
-Diese Verordnung regelt den Vollzug des Personalgesetzes[^2] sowie der Mittel- und Berufsschullehrerverordnung[^3] für die Lehrpersonen der kantonalen Mittel- und Berufsschulen sowie der Lehrwerkstätten.
+Diese Verordnung regelt den Vollzug des Personalgesetzes[^3] sowie der Mittel- und Berufsschullehrerverordnung[^4] für die Lehrpersonen der kantonalen Mittel- und Berufsschulen sowie der Lehrwerkstätten.
 
 ###### § 2 Anwendbarkeit des allgemeinen Personalrechts
 
-Soweit diese Verordnung nichts anderes bestimmt, gilt die Vollzugsverordnung[^4] zum Personalgesetz[^2].
+Soweit diese Verordnung nichts anderes bestimmt, gilt die Vollzugsverordnung[^5] zum Personalgesetz[^3].
 
 ###### § 3 Zuständigkeit
 
@@ -40,8 +40,8 @@ Die Bildungsdirektion setzt für jede Schule einen Stellenplan für die Schullei
 
 Die Bildungsdirektion ist zuständig für die:
 
-- a) Festsetzung des Lohnes,
-- b) Gewährung der Zulagen gemäss §§ 13 und 14 Mittel- und Berufsschullehrerverordnung[^3].
+- a. Festsetzung des Lohnes,
+- b. Gewährung der Zulagen gemäss §§ 13 und 14 Mittel- und Berufsschullehrerverordnung[^4].
 
 ###### § 6 Stellenantritt
 
@@ -59,21 +59,25 @@ Der Altersrücktritt erfolgt auf Ende eines Semesters.
 
 ###### § 9 Lohnzahlung
 
-Bei Stellenantritt auf Beginn eines Semesters wird der Lohn ab 1. September oder 1. März ausgerichtet. Bei Rücktritt auf Ende eines Semesters wird der Lohn bis 31. August oder Ende Februar ausbezahlt.
+<sup>1</sup> Bei Stellenantritt auf Beginn eines Semesters wird der Lohn ab 1. September oder 1. März ausgerichtet. Bei Rücktritt auf Ende eines Semesters wird der Lohn bis 31. August oder Ende Februar ausbezahlt.
 
-Vorbehalten bleiben abweichende Bestimmungen für die Lehrpersonen in der beruflichen Weiterbildung.
+<sup>2</sup> Vorbehalten bleiben abweichende Bestimmungen für die Lehrpersonen in der beruflichen Weiterbildung.
 
 ###### § 10 Schulpraktika
 
 Praktika an den Schulen zur Erlangung des Diploms für das Höhere Lehramt werden nicht vergütet.
 
-###### § 11 Stufenaufstieg
+###### § 11[^1] Lohnerhöhung
 
-Lehrpersonen, die mit «Gut» qualifiziert sind, wird der Lohn jeweils auf Beginn des folgenden Kalenderjahres um die nächste Stufe erhöht. Vorbehalten bleiben die Einschränkungen gemäss § 21 Personalverordnung[^5].
+<sup>1</sup> In den Lohnstufen 3, 5, 7, 9, 11 und 12 wird der Lohn auf Beginn des folgenden Kalenderjahres um eine Stufe erhöht, sofern die Lehrperson in der Mitarbeiterbeurteilung mit «Gut» qualifiziert worden ist. Mit der Qualifikation «Sehr gut» kann zudem eine Individuelle Lohnerhöhung um eine weitere Stufe gewährt werden.
 
-###### § 12 Beförderung
+<sup>2</sup> In den Lohnstufen 4, 6, 8, 10 und 13–22 kann die Bildungsdirektion Lehrpersonen mit der Qualifikation «Gut» eine Individuelle Lohnerhöhung um eine Stufe, mit der Qualifikation «Sehr gut» eine solche um eine oder um zwei Stufen gewähren.
 
-Lehrpersonen, die mit «Sehr gut» qualifiziert werden, können durch die Bildungsdirektion auf Antrag der Schulleitung um eine zusätzliche Stufe befördert werden.
+<sup>3</sup> Ab Lohnstufe 23 kann die Bildungsdirektion Lehrpersonen mit der Qualifikation «Sehr gut» eine Individuelle Lohnerhöhung um eine Stufe gewähren.
+
+<sup>4</sup> Die Bildungsdirektion regelt die Einzelheiten.
+
+###### § 12[^6]
 
 ###### § 13 Rückstufung
 
@@ -83,36 +87,39 @@ Lehrpersonen, die mit «Ungenügend» qualifiziert werden, können durch die Bil
 
 ###### § 14 Lektionenverpflichtung
 
-Im Rahmen ihres Berufsauftrags sind die vollbeschäftigten Lehrpersonen verpflichtet, folgende Lektionen zu erteilen:
+<sup>1</sup> Im Rahmen ihres Berufsauftrags sind die vollbeschäftigten Lehrpersonen verpflichtet, folgende Lektionen zu erteilen:
 
 |  | Normallektion | Kurz-lektion |
 |---|---|---|
-| a) an Mittelschulen: |  |  |
+| a. an Mittelschulen: |  |  |
 | – Deutsch, Moderne Fremdsprachen; | 22 | 24 |
-| – Alte Sprachen, Mathematik/Angewandte Mathematik, Informatik, Naturwissenschaften, Geschichte/Staatskunde, Geografie, Wirtschaft und Recht sowie alle nicht in einer andern Kategorie aufgeführten Fächer; – Musik (Klassenunterricht), Chor, Orchester; | 23 25 | 25 28 |
-| – Sport (Rhythmik, Ausdruck und Gestaltung), Musik (Individualunterricht), Bildnerisches Gestalten, Handarbeit/Werken, Tastaturschreiben, Textverarbeitung/Bürokommunikation. | 26 | 29 |
-| b) an Berufsmittelschulen und Kaufmännischen Berufsschulen: |  |  |
-| – Deutsch, Moderne Fremdsprachen, Mathematik, Informatik, Naturwissenschaften, Geschichte/Staatskunde, Geografie/Wirt-schaftsgeografie, Wirtschaft und Recht sowie alle nicht in einer andern Kategorie aufgeführten Fächer. | 25 |  |
-| c) an Gewerblich-Industriellen und Kaufmännischen Berufsschulen: |  |  |
-| – Berufskundliche Fächer, Technisches Englisch, Allgemeinbildung, Textverarbeitung und Bürokommunikation, Korrespondenz, Turnen und Sport. Die §§ 116–134 der Vollzugsverordnung<sup>[^4]</sup> zum betreffend die Arbeitszeit sind nicht anwendbar. | 26 Personalgesetz | 2 |
+| – Alte Sprachen, Mathematik/Angewandte Mathematik, Informatik, Naturwissenschaften, Geschichte/Staatskunde, Geografie, Wirtschaft und Recht sowie alle nicht in einer andern Kategorie aufgeführten Fächer; | 23 | 25 |
+| – Musik (Klassenunterricht), Chor, Orchester; | 25 | 28 |
+| – Sport (Rhythmik, Ausdruck und Gestaltung), Musik (Individualunterricht), Bildnerisches Gestalten, Handarbeit/Werken, Tastaturschreiben, Textverarbeitung/Bürokommunikation. b. an Berufsmittelschulen und Kaufmännischen Berufsschulen: | 26 | 29 |
 
-###### § 15[^6] Pensenreduktion
+- Deutsch, Moderne Fremdsprachen, Mathe- 25 matik, Informatik, Naturwissenschaften, Geschichte/Staatskunde, Geografie/Wirt-schaftsgeografie, Wirtschaft und Recht sowie alle nicht in einer andern Kategorie aufgeführten Fächer.
+  - c. an Gewerblich-Industriellen und Kaufmännischen Berufsschulen:
+- Berufskundliche Fächer, Technisches 26 Englisch, Allgemeinbildung, Textverarbeitung und Bürokommunikation, Korrespondenz, Turnen und Sport.
+
+<sup>2</sup> Die §§ 116–134 der Vollzugsverordnung[^5] zum Personalgesetz[^3] betreffend die Arbeitszeit sind nicht anwendbar.
+
+###### § 15[^7] Pensenreduktion
 
 Vollbeschäftigte Lehrpersonen haben auf Beginn des Schuljahres, in dem sie das 57. Altersjahr vollenden, einen Anspruch auf Reduktion der Pflichtlektionenzahl um zwei Lektionen pro Woche ohne Besoldungskürzung. Bei einem Teilpensum erfolgt die Reduktion anteilmässig.
 
 ###### § 16 Unterricht und Ferien
 
-Das Schuljahr umfasst 39 Wochen Unterricht. Die Lehrpersonen sind verpflichtet, ihre Ferien in der unterrichtsfreien Zeit zu beziehen. Die §§ 79–83 der Vollzugsverordnung[^4] zum Personalgesetz[^2] sind nicht anwendbar.
+<sup>1</sup> Das Schuljahr umfasst 39 Wochen Unterricht. Die Lehrpersonen sind verpflichtet, ihre Ferien in der unterrichtsfreien Zeit zu beziehen. Die §§ 79–83 der Vollzugsverordnung[^5] zum Personalgesetz[^3] sind nicht anwendbar.
 
-Den Lehrpersonen der Lehrwerkstätten steht im Kalenderjahr ein Ferienanspruch von sieben Wochen zu.
+<sup>2</sup> Den Lehrpersonen der Lehrwerkstätten steht im Kalenderjahr ein Ferienanspruch von sieben Wochen zu.
 
 ###### § 17 Stundenkonto
 
-Lektionen, die während eines Semesters gegenüber dem entlöhnten Pensum fehlten oder zu einem vollen Pensum zusätzlich zugewiesen wurden, sind mittelfristig auszugleichen.
+<sup>1</sup> Lektionen, die während eines Semesters gegenüber dem entlöhnten Pensum fehlten oder zu einem vollen Pensum zusätzlich zugewiesen wurden, sind mittelfristig auszugleichen.
 
-Zu Beginn jedes Schuljahres erstellt die Schulleitung eine Bilanz der Stundenkonti des vergangenen Schuljahres.
+<sup>2</sup> Zu Beginn jedes Schuljahres erstellt die Schulleitung eine Bilanz der Stundenkonti des vergangenen Schuljahres.
 
-In besonderen Fällen, insbesondere bei Auflösung des Arbeitsverhältnisses, sind die zusätzlichen oder fehlenden Stunden zu vergüten oder der Lohn ist entsprechend zu kürzen. Die Bildungsdirektion regelt die Einzelheiten.
+<sup>3</sup> In besonderen Fällen, insbesondere bei Auflösung des Arbeitsverhältnisses, sind die zusätzlichen oder fehlenden Stunden zu vergüten oder der Lohn ist entsprechend zu kürzen. Die Bildungsdirektion regelt die Einzelheiten.
 
 ###### § 18 Zusatzlektionen
 
@@ -126,25 +133,25 @@ Für Stellvertretung kann jede unbefristet angestellte Lehrperson in Anspruch ge
 
 ###### § 20 Weiterbildung
 
-Weiterbildungskurse sind nach Möglichkeit in den Schulferien und der übrigen unterrichtsfreien Zeit zu besuchen.
+<sup>1</sup> Weiterbildungskurse sind nach Möglichkeit in den Schulferien und der übrigen unterrichtsfreien Zeit zu besuchen.
 
-Die Schulleitung kann während der Unterrichtszeit Urlaube zur Weiterbildung bis zu zwei Wochen bewilligen.
+<sup>2</sup> Die Schulleitung kann während der Unterrichtszeit Urlaube zur Weiterbildung bis zu zwei Wochen bewilligen.
 
-Die Bildungsdirektion kann nach sechs Jahren seit Beginn der unbefristeten Anstellung auf Antrag der Schulleitung einen Urlaub bis zu einem Semester zur Weiterbildung bewilligen. Die Bildungsdirektion setzt den Lohnanteil fest. Innerhalb von sechs Jahren wird nur ein Urlaub bewilligt.
+<sup>3</sup> Die Bildungsdirektion kann nach sechs Jahren seit Beginn der unbefristeten Anstellung auf Antrag der Schulleitung einen Urlaub bis zu einem Semester zur Weiterbildung bewilligen. Die Bildungsdirektion setzt den Lohnanteil fest. Innerhalb von sechs Jahren wird nur ein Urlaub bewilligt.
 
-Jede unbefristet angestellte Lehrperson ist grundsätzlich verpflichtet, zwischen dem vollendeten 12. und 20. Dienstjahr seit Beginn der unbefristeten Anstellung einen bezahlten fachbezogenen Weiterbildungsurlaub von in der Regel 10 Schulwochen zu absolvieren. Basis für die Berechnung des Lohns ist der durchschnittliche Beschäftigungsumfang der letzten fünf Jahre. Die Bildungsdirektion bewilligt den Weiterbildungsurlaub gestützt auf ein ausführliches Programm. Die Schulleitung bestimmt den Zeitpunkt.
+<sup>4</sup> Jede unbefristet angestellte Lehrperson ist grundsätzlich verpflichtet, zwischen dem vollendeten 12. und 20. Dienstjahr seit Beginn der unbefristeten Anstellung einen bezahlten fachbezogenen Weiterbildungsurlaub von in der Regel 10 Schulwochen zu absolvieren. Basis für die Berechnung des Lohns ist der durchschnittliche Beschäftigungsumfang der letzten fünf Jahre. Die Bildungsdirektion bewilligt den Weiterbildungsurlaub gestützt auf ein ausführliches Programm. Die Schulleitung bestimmt den Zeitpunkt.
 
-Urlaube gemäss Abs. 3 und 4 werden längstens bis zum Erreichen des 58. Altersjahres gewährt.
+<sup>5</sup> Urlaube gemäss Abs. 3 und 4 werden längstens bis zum Erreichen des 58. Altersjahres gewährt.
 
 ###### § 21 Unbezahlter Urlaub
 
-Die Schulleitung entscheidet über die Gewährung von unbezahltem Urlaub.
+<sup>1</sup> Die Schulleitung entscheidet über die Gewährung von unbezahltem Urlaub.
 
-Die Lohnkürzung erfolgt nach Massgabe der tatsächlichen Ausfallwochen gemäss § 9 Abs. 1 der Mittel- und Berufsschullehrerverordnung[^3]. Diese entfällt bei entsprechender Belastung der Stundenbuchhaltung.
+<sup>2</sup> Die Lohnkürzung erfolgt nach Massgabe der tatsächlichen Ausfallwochen gemäss § 9 Abs. 1 der Mittel- und Berufsschullehrerverordnung[^4]. Diese entfällt bei entsprechender Belastung der Stundenbuchhaltung.
 
 ###### § 22 Persönliche Angelegenheiten
 
-Die gemäss §§ 85–90 der Vollzugsverordnung[^4] zum Personalgesetz[^2] vorgesehenen Urlaube können nicht kompensiert werden, falls sie nicht in die Unterrichtszeit fallen.
+Die gemäss §§ 85–90 der Vollzugsverordnung[^5] zum Personalgesetz[^3] vorgesehenen Urlaube können nicht kompensiert werden, falls sie nicht in die Unterrichtszeit fallen.
 
 ###### § 23 Tätigkeit an andern Schulen und Institutionen
 
@@ -154,8 +161,8 @@ Die Bildungsdirektion kann für Tätigkeiten von Lehrpersonen an anderen öffent
 
 Zur Erteilung einer Bewilligung sind zuständig:
 
-- a) für die Lehrpersonen die Schulleitung,
-- b) für die Mitglieder der Schulleitung die Schulkommission oder die Aufsichtskommission.
+- a. für die Lehrpersonen die Schulleitung,
+- b. für die Mitglieder der Schulleitung die Schulkommission oder die Aufsichtskommission.
 
 ###### § 25 Dienstliche Auslagen
 
@@ -174,7 +181,7 @@ Die Mitglieder der Schulleitungen und die Abteilungsleiterinnen und Abteilungsle
 | Rektorin und Rektor | 6 |
 |---|---|
 | Prorektorin und Prorektor | 10 |
-| Abteilungsleiterin und Abteilungsleiter Stellvertreterin und Stellvertreter der Abteilungsleitungen an Gewerblich-Industriellen Berufsschulen | 10 12 |
+| Abteilungsleiterin und Abteilungsleiter Stellvertreterin und Stellvertreter der Abteilungsleitungen an Gewerblich- Industriellen Berufsschulen | 10 12 |
 
 ###### § 28 Entlastungen für Präsidien und Aktuariate
 
@@ -182,15 +189,15 @@ Für die Präsidien der Schulleiterkonferenzen und der Lehrerinnen- und Lehrerko
 
 # VII. Übergangs- und Schlussbestimmungen
 
-###### § 29[^7]
+###### § 29[^8]
 
 ###### § 30 Überführung
 
-Die Schulkommission oder die Aufsichtskommission legt bei einer unbefristeten Anstellung die auf den Zeitpunkt der Überführung gültigen Pensen der bisherigen Lehrbeauftragten fest.
+<sup>1</sup> Die Schulkommission oder die Aufsichtskommission legt bei einer unbefristeten Anstellung die auf den Zeitpunkt der Überführung gültigen Pensen der bisherigen Lehrbeauftragten fest.
 
-Die Lehrpersonen, die in der gleichen Lohnklasse verbleiben, werden in der frankenmässig gleichen Stufe eingereiht.
+<sup>2</sup> Die Lehrpersonen, die in der gleichen Lohnklasse verbleiben, werden in der frankenmässig gleichen Stufe eingereiht.
 
-Die Lehrpersonen, die in eine höhere Lohnklasse aufsteigen, werden in die frankenmässig nächst höhere Stufe eingereiht.
+<sup>3</sup> Die Lehrpersonen, die in eine höhere Lohnklasse aufsteigen, werden in die frankenmässig nächst höhere Stufe eingereiht.
 
 ###### § 31 Mitarbeiterbeurteilung
 
@@ -198,13 +205,15 @@ Die Bildungsdirektion regelt für die Schuljahre 1999/2000 bis 2001/2002 das Ver
 
 ###### § 32 Inkrafttreten
 
-Diese Verordnung tritt unter Vorbehalt der Genehmigung der Mittel- und Berufsschullehrerverordnung vom 7. April 1999[^3] durch den Kantonsrat[^8] auf Beginn des Herbstsemesters 1999/2000 in Kraft.
+Diese Verordnung tritt unter Vorbehalt der Genehmigung der Mittel- und Berufsschullehrerverordnung vom 7. April 1999[^4] durch den Kantonsrat[^9] auf Beginn des Herbstsemesters 1999/2000 in Kraft.
 
-[^1]: OS 55, 327.
-[^2]: 177.10.
-[^3]: 413.111.
-[^4]: 177.111.
-[^5]: 177.11.
-[^6]: Fassung gemäss RRB vom 29. Januar 2003 (OS 58, 19). In Kraft seit Beginn des Schuljahres 2003/2004.
-[^7]: Aufgehoben durch RRB vom 5. Juli 2000 (OS 56, 186). In Kraft seit Beginn des Schuljahres 2000/2001.
-[^8]: Genehmigt am 7. Juni 1999.
+[^1]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 890; ABl 2010, 2623). In Kraft seit 1. Januar 2011.
+[^2]: OS 55, 327.
+[^3]: LS 177.10.
+[^4]: LS 413.111.
+[^5]: LS 177.111.
+[^6]: Aufgehoben durch RRB vom 5. Mai 2010 (OS 65, 890; ABl 2010, 2623). In Kraft seit 1. Januar 2011.
+[^7]: Fassung gemäss RRB vom 29. Januar 2003 (OS 58, 19). In Kraft seit Beginn des Schuljahres 2003/2004.
+[^8]: Aufgehoben durch RRB vom 5. Juli 2000 (OS 56, 186). In Kraft seit Beginn des Schuljahres 2000/2001.
+[^9]: Genehmigt am 7. Juni 1999.
+[^10]: LS 177.11.
