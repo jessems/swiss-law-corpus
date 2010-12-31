@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.315.2"
 title: "RÈGLEMENT relatif au système de rétribution des collaborateurs de l’Etat de Vaud"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/135308/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/135309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24198"
 format: "pdf"
 ---
 
-Adopté le 28.11.2008, entrée en vigueur le 01.12.2008 - Etat au 01.04.2010 (en vigueur)
+Adopté le 28.11.2008, entrée en vigueur le 01.12.2008 - Etat au 01.01.2011 (en vigueur)
 
 RÈGLEMENT
 relatif au système de rétribution des collaborateurs de l’Etat de Vaud
@@ -212,7 +212,6 @@ vigueur le 1er décembre 2008.
 
 Annexe 1
 Fonctions hors périmètre DECFO-SYSREM
-
 Fonctions formation
 Préapprentissage
 Apprenti
@@ -238,11 +237,9 @@ Médecin chef de Service
 Magistrats judiciaires
 Juge cantonal
 Président de tribunal
-Juge d’instruction
 Juge de paix
 Juge des assurances
 Procureur général
-Substitut du Procureur général
 Magistrats politiques
 Conseiller d’Etat
 Préfet
@@ -252,17 +249,11 @@ Nettoyeur*
 Intervenant
 Traducteur
 Expert
-Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes es conditions de rémunération de
-tt
-l é
-l’Et t f
-t l’ bj t d’ b è
-i
-é
-ié lté i
-t( f
-t 17 d l
-é
+Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes conditions de rémunération des
+nettoyeurs employés par l’Etat feront l’objet d’un barème, qui sera négocié ultérieurement (cf. art. 17 de la présente
+Convention)
+
+2
 
 Annexe 2
 Echelle des salaires
@@ -335,7 +326,7 @@ Tableau des modifications ( RSRC )
 172.315.2
 
 en vigueur
-Etat au 01.04.2010
+Etat au 01.01.2011
 
 Règlement relatif au système de rétribution des collaborateurs de
 l’Etat de Vaud (RSRC)
@@ -452,7 +443,6 @@ Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
 
 Annexe 1
 Fonctions hors périmètre DECFO-SYSREM
-
 Fonctions formation
 Préapprentissage
 Apprenti
@@ -478,11 +468,9 @@ Médecin chef de Service
 Magistrats judiciaires
 Juge cantonal
 Président de tribunal
-Juge d’instruction
 Juge de paix
 Juge des assurances
 Procureur général
-Substitut du Procureur général
 Magistrats politiques
 Conseiller d’Etat
 Préfet
@@ -492,17 +480,11 @@ Nettoyeur*
 Intervenant
 Traducteur
 Expert
-Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes es conditions de rémunération de
-tt
-l é
-l’Et t f
-t l’ bj t d’ b è
-i
-é
-ié lté i
-t( f
-t 17 d l
-é
+Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes conditions de rémunération des
+nettoyeurs employés par l’Etat feront l’objet d’un barème, qui sera négocié ultérieurement (cf. art. 17 de la présente
+Convention)
+
+2
 
 Annexe 2
 Echelle des salaires
