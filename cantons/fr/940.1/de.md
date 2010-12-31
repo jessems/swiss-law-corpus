@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.1"
 title: "Gesetz über die Ausübung des Handels"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/21481/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/21484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4905"
 format: "pdf"
 ---
@@ -28,8 +28,11 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Grundsatz
+
 1 Geschäftliche Tätigkeiten dürfen frei ausgeübt werden, soweit nicht in
+
 diesem Gesetz oder in der Spezialgesetzgebung ausdrücklich
 Einschränkungen vorgesehen sind.
 2 Sie sind aber vorgängig bei der Gemeindebehörde am Ort, wo sie
@@ -41,6 +44,8 @@ Ordnung, Sicherheit, Ruhe und Gesundheit sowie Treu und Glauben im
 Geschäftsverkehr zu wahren.
 2 Es regelt namentlich folgende Bereiche und Tätigkeiten:
 a) die Öffnungszeiten für Geschäfte;
+b) die Eichung und die Kontrollen im Messwesen;
+c) den Vollzug der Bundesgesetzgebung über das Gewerbe der Reisenden;
 1
 
 1
@@ -49,9 +54,6 @@ Ausübung des Handels – G
 
 940.1
 
-b) die Eichung und die Kontrollen im Messwesen;
-c) den Vollzug der Bundesgesetzgebung über das Gewerbe der
-Reisenden;
 d) den Handel mit alkoholhaltigen Getränken;
 e) den Konsumkredit.
 Art. 3
@@ -83,6 +85,17 @@ innert dreissig Tagen bei der Entscheidbehörde Einsprache erhoben
 werden.
 3 Die Entscheide über Einsprachen können mit Beschwerde nach Absatz 1
 angefochten werden.
+2. KAPITEL
+Öffnungszeiten der Geschäfte
+Art. 6
+
+Anwendungsbereich
+
+1
+
+Dieses Kapitel gilt für alle Detailhandelsunternehmen, deren
+Räumlichkeiten und Einrichtungen der Öffentlichkeit zugänglich sind und
+deren Tätigkeit darin besteht, dauerhaft oder gelegenheitsmässig Waren
 
 2
 
@@ -90,14 +103,6 @@ Ausübung des Handels – G
 
 940.1
 
-2. KAPITEL
-Öffnungszeiten der Geschäfte
-Art. 6
-Anwendungsbereich
-1 Dieses
-Kapitel gilt für alle Detailhandelsunternehmen, deren
-Räumlichkeiten und Einrichtungen der Öffentlichkeit zugänglich sind und
-deren Tätigkeit darin besteht, dauerhaft oder gelegenheitsmässig Waren
 jeglicher Art zu verkaufen, zu vermieten oder Bestellungen dafür
 entgegenzunehmen oder Dienstleistungen zu erbringen.
 2 Die Bestimmungen des Bundesrechts und der Spezialgesetzgebung
@@ -112,27 +117,44 @@ Samstag von 6 bis 16 Uhr geöffnet werden. Geschäfte, die einer Käserei
 angegliedert sind, können insbesondere während der Milchlieferungszeit
 auch an Samstagen bis 19 Uhr geöffnet werden.
 2 In den touristischen Gebieten können die Gemeinden während der Saison
-die Schliessungszeiten von Montag bis Samstag bis 22 Uhr
-hinausschieben.
+die Schliessungszeiten von Montag bis Samstag bis 22 Uhr hinausschieben.
 Art. 7a
+
 Kioske
+
 1 Die Kioske dürfen von Montag bis Samstag bis 21 Uhr geöffnet werden.
-2 Als Kioske gelten kleinere Verkaufsstände oder Verkaufsstellen, die
-hauptsächlich Presseerzeugnisse, Süssigkeiten, Tabakwaren, Souvenirs
-und kleine Verpflegung anbieten.
+2
+
+Als Kioske gelten kleinere Verkaufsstände oder Verkaufsstellen, die
+hauptsächlich Presseerzeugnisse, Süssigkeiten, Tabakwaren, Souvenirs und
+kleine Verpflegung anbieten.
 3 In diesen Geschäften ist jeglicher Verkauf von gebrannten Wassern
 untersagt.
 Art. 7b
+
 Tankstellenshops
-Die Tankstellenshops dürfen von Montag bis Samstag bis 21 Uhr
-geöffnet werden.
-2 Tankstellenshops sind Lokalitäten, die auf einer Verkaufsfläche von
-höchstens 100 m2 vor allem ein Waren- und Dienstleistungsangebot
-führen, das überwiegend auf die spezifischen Bedürfnisse der Reisenden
+
+1 Die Tankstellenshops dürfen von Montag bis Samstag bis 21 Uhr geöffnet
+
+werden.
+Tankstellenshops sind Lokalitäten, die auf einer Verkaufsfläche von
+höchstens 100 m2 vor allem ein Waren- und Dienstleistungsangebot führen,
+das überwiegend auf die spezifischen Bedürfnisse der Reisenden
 ausgerichtet ist.
 3 In diesen Geschäften ist jeglicher Verkauf von gebrannten Wassern
 untersagt.
-1
+2
+
+Art. 8
+
+Nächtliche Öffnungszeit
+
+1 Die Gemeinden können die Schliessung an einem Tag pro Woche, ausser
+
+am Samstag, für alle Geschäfte auf 21 Uhr verlegen.
+2 Sie können für besondere Veranstaltungen oder für bestimmte dauerhaft
+betriebene Geschäfte, die Speisen und Getränke zum Mitnehmen anbieten,
+ausnahmsweise weitere Abendverkäufe bewilligen.
 
 3
 
@@ -140,13 +162,6 @@ Ausübung des Handels – G
 
 940.1
 
-Art. 8
-Nächtliche Öffnungszeit
-1 Die Gemeinden können die Schliessung an einem Tag pro Woche, ausser
-am Samstag, für alle Geschäfte auf 21 Uhr verlegen.
-2 Sie können für besondere Veranstaltungen oder für bestimmte dauerhaft
-betriebene Geschäfte, die Speisen und Getränke zum Mitnehmen anbieten,
-ausnahmsweise weitere Abendverkäufe bewilligen.
 Art. 9
 
 Schliessung an Sonn- und Feiertagen
@@ -172,27 +187,32 @@ Absatzes 1 massgebend.
 3 Im Ausführungsreglement können weitere Geschäfte vorgesehen werden,
 die in den Genuss dieser Bewilligung gelangen können.
 Art. 11
+
 c) Ausnahmen für die touristischen Gebiete
+
 In den touristischen Gebieten können die Gemeinden vorsehen, dass die
 Geschäfte während der Saison an Sonn- und Feiertagen von 6 bis 20 Uhr
 geöffnet werden.
 Art. 12
 Ständige Öffnung
 1 Es dürfen ständig geöffnet sein:
+a) Standorte für den Verkauf aus automatischen Warenverteilern;
+b) Autovermietagenturen.
+2 Im Ausführungsreglement können weitere Geschäfte bestimmt werden,
+die in den Genuss dieser Öffnungsregelung gelangen können.
 
 4
 
 Ausübung des Handels – G
 
+Art. 13
+
 940.1
 
-a) Standorte für den Verkauf aus automatischen Warenverteilern;
-b) Autovermietagenturen.
-2 Im Ausführungsreglement können weitere Geschäfte bestimmt werden,
-die in den Genuss dieser Öffnungsregelung gelangen können.
-Art. 13
 Zuständigkeit der Gemeinden
+
 1 Die Gemeinden sorgen für die Einhaltung der Bestimmungen über die
+
 Öffnungszeiten für Geschäfte und treffen die Sanktionen bei
 Zuwiderhandlungen.
 2 Sie können im Rahmen dieses Gesetzes in einem allgemeinverbindlichen
@@ -205,23 +225,28 @@ Beschwerderecht gegen diese Bewilligung.
 3. KAPITEL
 Eichung und Kontrolle der Masse und Gewichte
 Art. 14
+
 Eichkreise
+
+1 Das
+
 Kantonsgebiet wird für die Eichung der in Handel und Verkehr
 benützten Messmittel in Eichkreise aufgeteilt.
 2 Zahl und Gebiet der Eichkreise werden im Ausführungsreglement
 festgesetzt.
-1 Das
-
 Art. 15
+
 Aufsicht und Kontrollen
-Die Direktion wird mit der Aufsicht und den
-Bundesgesetzgebung geforderten Kontrollen beauftragt.
+
+1 Die Direktion wird mit der Aufsicht und den von der Bundesgesetzgebung
+
+geforderten Kontrollen beauftragt.
 2 Sie bezeichnet für jeden Kreis einen amtlichen Eichmeister.
-1
-
-von
-
-der
+4. KAPITEL
+Besondere Vorschriften für bestimmte Geschäfte
+A. Patent
+Art. 16–19
+…
 
 5
 
@@ -229,18 +254,16 @@ Ausübung des Handels – G
 
 940.1
 
-4. KAPITEL
-Besondere Vorschriften für bestimmte Geschäfte
-A. Patent
-Art. 16–19
-…
 B. Wander- oder zeitweiliges Gewerbe
 Art. 20–23
 …
 C. Handel mit alkoholhaltigen Getränken
 Art. 24
+
 Definition
+
 1 Der Handel mit alkoholhaltigen Getränken besteht im Detailhandel mit
+
 solchen Getränken zum Mitnehmen oder zum Ausliefern auf Bestellung.
 2 Die Bestimmungen über den in öffentlichen Gaststätten vorgenommenen
 Verkauf alkoholhaltiger Getränke zum Mitnehmen und jene der
@@ -252,7 +275,10 @@ Patent
 a) Grundsatz
 Wer Handel mit alkoholhaltigen Getränken betreibt, muss im Besitz einer
 Bewilligung sein. Diese hat die Form eines Patentes.
-Art. 24b b) Persönliche Anforderungen
+Art. 24b
+
+b) Persönliche Anforderungen
+
 1 Das Patent ist persönlich und nicht übertragbar.
 2 Es kann einer juristischen oder einer natürlichen Person erteilt werden.
 Die natürliche Person muss das 18. Altersjahr vollendet haben und durch
@@ -260,59 +286,60 @@ ihr Vorleben und Verhalten die nötige Sicherheit dafür bieten, dass die
 geschäftliche Tätigkeit nach den Bestimmungen dieses Gesetzes und seines
 Ausführungsreglementes ausgeübt wird.
 
+Art. 24c
+
+c) Gültigkeitsdauer
+
+1 Das Patent wird für eine Dauer von 2 Jahren erteilt.
+2 Die Gültigkeitsdauer kann gekürzt werden, wenn besondere Umstände es
+
+erfordern.
+Das Patent wird von Amtes wegen zu den im Ausführungsreglement
+festgelegten Bedingungen erneuert.
+
+3
+
+Art. 24d d) Entzug
+Das Patent wird entzogen, wenn:
+a) der Inhaber die ihm durch dieses Gesetz oder
+Ausführungsreglement auferlegten Pflichten nicht beachtet;
+
+das
+
 6
 
 Ausübung des Handels – G
 
 940.1
 
-Art. 24c c) Gültigkeitsdauer
-1 Das Patent wird für eine Dauer von 2 Jahren erteilt.
-2 Die Gültigkeitsdauer kann gekürzt werden, wenn besondere Umstände es
-erfordern.
-3 Das Patent wird von Amtes wegen zu den im Ausführungsreglement
-festgelegten Bedingungen erneuert.
-Art. 24d d) Entzug
-Das Patent wird entzogen, wenn:
-a) der Inhaber die ihm durch dieses Gesetz oder
-Ausführungsreglement auferlegten Pflichten nicht beachtet;
 b) eine der Bedingungen für die Erteilung nicht mehr erfüllt ist;
 c) der Inhaber geschuldete Gebühren und Abgaben nicht bezahlt.
-
-das
-
 Art. 25
 Verkaufslokal
-Das Patent wird dem Händler erteilt, der über ein eigens für
-alkoholhaltige Getränke oder unter anderem für den Handel mit
-Lebensmitteln bestimmtes, dauerhaft angelegtes Verkaufslokal verfügt.
+1 Das Patent wird dem Händler erteilt, der über ein eigens für alkoholhaltige
+Getränke oder unter anderem für den Handel mit Lebensmitteln
+bestimmtes, dauerhaft angelegtes Verkaufslokal verfügt.
 2 Wer über mehrere Verkaufslokale verfügt, muss für jedes einzelne ein
 Patent beantragen.
-1
-
 Art. 26
+
 Pflichten des Verkäufers
+
 Dem Verkäufer ist es untersagt:
 a) gegen Entgelt alkoholhaltige Getränke anzubieten, die im
-Verkaufslokal oder in dessen Nebenräumen konsumiert werden
-müssen;
+Verkaufslokal oder in dessen Nebenräumen konsumiert werden müssen;
 b) alkoholhaltige Getränke zu verkaufen an:
 – Personen, die offensichtlich angetrunken sind;
 – Jugendliche, die das 16. Altersjahr noch nicht vollendet haben;
 – Jugendliche, die das 18. Altersjahr noch nicht vollendet haben,
 wenn es sich um gebrannte Getränke handelt;
-c) für den Verkauf von alkoholhaltigen Getränken Begriffe zu
-verwenden, die geeignet sind, die Kundschaft über die Natur der
-Getränke zu täuschen.
-
-7
-
-Ausübung des Handels – G
-
-940.1
-
+c) für den Verkauf von alkoholhaltigen Getränken Begriffe zu verwenden,
+die geeignet sind, die Kundschaft über die Natur der Getränke zu
+täuschen.
 Art. 27
+
 Gelegentliche Verkäufe
+
 Gruppen und Vereine können gelegenheitsmässigen Handel mit
 alkoholhaltigen Getränken frei und unentgeltlich ausüben, sofern sie
 soziale, kulturelle oder sportliche Ziele verfolgen.
@@ -327,18 +354,28 @@ alkoholhaltiger Getränke erzielt wurde.
 2 Die Abgabe wird jährlich erhoben; sie beträgt pro Jahr mindestens
 100 Franken.
 Art. 29
+
 Sonderstatus
+
 Die Weinproduzenten im Kanton brauchen für den Verkauf ihres eigenen
 Ernteertrags kein Patent und müssen auch keine Betriebsabgabe bezahlen.
+
+7
+
+Ausübung des Handels – G
+
+940.1
+
 D. Andere Tätigkeiten
 Art. 30
+
 Konsumkredit
-Die Gewährung und die Vermittlung von Konsumkrediten werden
-gemäss Artikel 39 Abs. 1 des Bundesgesetzes vom 23. März 2001 über den
+
+1 Die Gewährung und die Vermittlung von Konsumkrediten werden gemäss
+
+Artikel 39 Abs. 1 des Bundesgesetzes vom 23. März 2001 über den
 Konsumkredit einer Bewilligungspflicht unterstellt.
 2 Die Ausführungsbestimmungen werden im Reglement festgelegt.
-1
-
 Art. 31
 Tabakverkauf
 Der Verkauf von Tabak und Tabakerzeugnissen an Personen unter 16
@@ -346,76 +383,71 @@ Jahren ist verboten.
 Art. 32
 Gewerbe der Reisenden
 Das Gewerbe der Reisenden ist in der Bundesgesetzgebung geregelt. Die
-notwendigen
-Ausführungsbestimmungen
-werden
-im
-Ausführungsreglement erlassen.
+notwendigen Ausführungsbestimmungen werden im Ausführungsreglement
+erlassen.
 Art. 33
 
 Prostitution
-a) Kompetenz der Gemeinden
-Die Gemeinden können Bestimmungen über Ort, Zeit und Art der
-Ausübung der Prostitution erlassen, um deren belästigende
-Begleiterscheinungen zu verhindern.
 
-8
-
-Ausübung des Handels – G
-
-940.1
-
+Die Ausübung der Prostitution wird in der Spezialgesetzgebung geregelt.
 Art. 34
+…
+
 b) Kontrolle
-1 Die Kantonspolizei kontrolliert im Bereich der Prostitution die
-Anwendung der Bestimmungen über den Aufenthalt und die Niederlassung
-von Ausländern. Zu diesem Zweck hat sie jederzeit Zugang zu den Orten
-und Räumlichkeiten, wo Prostitution ausgeübt wird.
-2 Das Ausführungsreglement setzt die Modalitäten dieser Haussuchungen
-fest.
+
 Art. 35
+
 Besondere Gegenstände
+
 Das Ausführungsreglement verbietet den Handel mit gefährlichen oder
 sittenwidrigen Gegenständen oder unterwirft ihn besonderen Bedingungen.
 5. KAPITEL
 Strafbestimmungen
 Art. 36
 Strafen
-Mit einer Busse bis zu 20 000 Franken, bei Rückfall innert zweier Jahre
-seit der letzten Widerhandlung bis zu 50 000 Franken, wird bestraft, wer:
-a) eine Tätigkeit nach Artikel 2 Abs. 2 Bst. d dieses Gesetzes ausübt,
-ohne im Besitz der erforderlichen Bewilligung zu sein;
+Mit einer Busse bis zu 20 000 Franken, bei Rückfall innert zweier Jahre seit
+der letzten Widerhandlung bis zu 50 000 Franken, wird bestraft, wer:
+a) eine Tätigkeit nach Artikel 2 Abs. 2 Bst. d dieses Gesetzes ausübt, ohne
+im Besitz der erforderlichen Bewilligung zu sein;
 b) gegen die Pflichten nach den Artikeln 26, 27, 30 Abs. 1, 31 und 35
 dieses Gesetzes verstösst;
 c) gegen die Bestimmungen des Kapitels 2 dieses Gesetzes über die
 Öffnungszeiten für Geschäfte oder eines Gemeindereglementes
 verstösst.
-Art. 37
-Verfahren
-1 Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
-verhängt.
-2 In den Fällen nach den Artikeln 33 und 36 Bst. c ist jedoch der
-Gemeinderat Strafbehörde; er entscheidet gemäss dem Gesetz über die
-Gemeinden.
-
-9
+8
 
 Ausübung des Handels – G
 
+Art. 37
+
 940.1
 
+Verfahren
+
+1 Die Busse wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
+2
+
+In den Fällen nach den Artikeln 33 und 36 Bst. c ist jedoch der
+Gemeinderat Strafbehörde; er entscheidet gemäss dem Gesetz über die
+Gemeinden.
 6. KAPITEL
 Schlussbestimmungen
 Art. 38
+
 Handel mit alkoholhaltigen Getränken
+
 1 Die unter der bisherigen Gesetzgebung erteilten Patente für den Handel
+
 mit alkoholhaltigen Getränken bleiben gültig bis zu ihrem Ablauf.
 2 Ab Inkrafttreten dieses Gesetzes wird der für diesen Handel geschuldete
 Betrag der Betriebsabgabe jedoch gemäss dem neuen Recht festgesetzt und
 erhoben.
 Art. 39
+
 Änderung bisherigen Rechts
+
 1 Das Gesetz vom 10. Mai 1963 über die Gemeinde- und Pfarreisteuern
+
 (SGF 632.1) wird wie folgt geändert:
 ...
 2 Das Ausführungsgesetz vom 8. Februar 1966 zum Bundesgesetz vom
@@ -433,19 +465,19 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a) das Gesetz vom 25. Februar 1959 betreffend Regelung des
 Mäklergeschäftes in Grundstücken und Geschäftsfonds (SGF 222.6.1);
+
+9
+
+Ausübung des Handels – G
+
+940.1
+
 b) das Gesetz vom 29. November 1900 über die Handelspolizei (SGF
 940.1);
 c) die Vollziehungsverordnung vom 17. Februar 1959 zum Gesetz über
 die Handelspolizei (SGF 940.11);
 d) das Gesetz vom 10. Mai 1876 betreffend Einführung der metrischen
 Masse und Gewichte (SGF 943.1);
-
-10
-
-Ausübung des Handels – G
-
-940.1
-
 e) der Vollziehungsbeschluss vom 3. Juni 1876 zum Bundesgesetz vom
 3. Juli 1875 und zum kantonalen Gesetz vom 10. Mai 1876 betreffend
 die obligatorische Einführung der metrischen Masse und Gewichte
@@ -453,9 +485,11 @@ die obligatorische Einführung der metrischen Masse und Gewichte
 f) das Gesetz vom 21. November 1972 über die öffentlichen Gaststätten,
 den Tanz und den Getränkehandel (SGF 947.1.1).
 Art. 41
+
 Vollzug und Inkrafttreten
+
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 1999 (StRB 27.1.1998).
 
-11
+10
