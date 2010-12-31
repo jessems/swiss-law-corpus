@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.20"
 title: "Règlement sur les émoluments du service de protection de l'air"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/179036/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31760"
 format: "pdf"
 ---
@@ -99,8 +99,8 @@ L'émolument relatif au contrôle des émissions de chantiers est calculé selon
 Art. 15 Emoluments de décisions d’assainissement
 1 L'émolument relatif à la décision ordonnant l'assainissement d’une installation ou d'un chantier est de 115 F.
 2 L'application du tarif horaire de l'article 12 est cependant réservée en cas de dossiers nécessitant des investigations complémentaires ou comportant plusieurs installations sur un
-même site.
 
+même site.
 Art 16 Emoluments divers
 1 La fourniture de données, d’extraits de cadastres ou de cartes donne lieu à la perception d’un émolument forfaitaire de 20 F par extrait ou carte.
 2 L’analyse de la qualité de l’air par la méthode des capteurs passifs donne lieu à la perception d’un émolument de 15 F par capteur et par période de 14 jours.
@@ -110,7 +110,7 @@ contrôle ou à l’enregistrement continu, un émolument peut être perçu pour
 
 Chapitre III Voies de recours
 Art. 18 Recours
-1 Les décisions prises en vertu du présent règlement peuvent faire l’objet d'un recours auprès du Tribunal administratif.
+1 Les décisions prises en vertu du présent règlement peuvent faire l’objet d'un recours auprès de la chambre administrative de la Cour de justice (2).
 2 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables.
 
 Chapitre IV Dispositions finales et transitoires
@@ -134,8 +134,11 @@ Entrée en vigueur
 31.05.2007
 
 11.11.2008
+01.01.2011
 
 11.11.2008
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1)
+2. n.t. : rectification selon 7C/1, B 2 05 (18/1)
