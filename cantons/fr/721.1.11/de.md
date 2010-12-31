@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.11"
 title: "Beschluss betreffend den Schutz der freiburgischen Tier- und Pflanzenwelt"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/22715/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5173"
 format: "pdf"
 ---
@@ -42,12 +42,15 @@ auf den Antrag der Landwirtschafts-, Polizei- und Militärdirektion,
 
 beschliesst:
 Art. 1
+
 Geschützte Tiere
+
 Die nachstehenden Tierarten sind geschützt:
 a) kraft der eidgenössischen Jagdgesetzgebung:
 – das Steinwild;
 – die Hirschkälber, die Reh- und die Gemskitzen, die WildschweinFrischlinge (solange sie saugen) und die sie begleitenden
 Muttertiere (solange sie säugen);
+– die Murmeltierkätzchen;
 1
 
 Schutz der Tier- und Pflanzenwelt – B
@@ -56,9 +59,7 @@ Schutz der Tier- und Pflanzenwelt – B
 
 –
 –
-–
 
-die Murmeltierkätzchen;
 das Auerwild;
 der Bär, der Luchs, die Wildkatze, der Fischotter, der Biber und der
 Igel;
@@ -80,7 +81,9 @@ Birkhahns, das Rackelhuhn, der Wachtelkönig;
 Jagdverordnung entweder im ganzen Kanton oder in bestimmten
 Gegenden geschützt sind.
 Art. 2
+
 Vollständig geschützte Pflanzen
+
 Die Pflanzen folgender Arten dürfen weder ausgerissen noch gepflückt
 werden (einschliesslich Knospen, Blüten, Früchte oder Samen):
 * Alpenmannstreu
@@ -99,6 +102,8 @@ Primula auricula
 * Edelraute, SilberArtemisia Murtellina
 Edelweiss (1 Exemplar erlaubt)
 Leontopodium alpinum
+Herzblatthahnenfuss
+Ranunculus parnassifolius
 
 2
 
@@ -106,7 +111,6 @@ Leontopodium alpinum
 
 Schutz der Tier- und Pflanzenwelt – B
 
-Herzblatthahnenfuss
 * Hirschzunge
 Kreuzkraut, orangerotes
 * Mannsschild (alle Arten)
@@ -130,7 +134,6 @@ Stiefmütterchen, Mont-Cenis
 * Teichrose, kleine
 * Türkenbund
 
-Ranunculus parnassifolius
 Phyllitis scolopendium
 Senecio capitatus
 Androsace
@@ -152,8 +155,8 @@ Nuphar luteum
 Nuphar pumilum
 Lilium martagon
 
-* Die mit einem Stern bezeichneten Pflanzen sind gemäss Bundesgesetz
-auf dem ganzen Gebiete der Schweiz geschützt (siehe Anhang).
+* Die mit einem Stern bezeichneten Pflanzen sind gemäss Bundesgesetz auf
+dem ganzen Gebiete der Schweiz geschützt (siehe Anhang).
 Art. 3
 Geschützte Bäume
 Das Fällen der Arven (Pinus cembra) und Bergföhren (Pinus mugo) ist
@@ -162,68 +165,77 @@ Art. 4
 Naturschutzgebiete
 Das Ausreissen, Pflücken oder Zerstören wildwachsender Pflanzen in den
 Naturschutzgebieten ist vollständig untersagt.
-
-3
-
-Schutz der Tier- und Pflanzenwelt – B
-
-721.1.11
-
 Art. 5
 Teilweise geschützte Pflanzen
 Das Ausgraben der unten aufgezählten Pflanzen ist verboten. Das Pflücken
 ist auf 10 Exemplare beschränkt.
+3
+
+721.1.11
+
+Schutz der Tier- und Pflanzenwelt – B
+
 Alpenanemone
-Pulsatilla alpina
 Alpenaster
-Aster alpinus
 Alpensoldanelle
-Soldanella alpina
 Arnika
-Arnica montana
 Eisenhut (alle Arten)
-Aconitum
 Enzian (alle Arten)
-Gentiana
 Fettblatt (alle Arten)
-Pinguicula
 Fieberklee
-Menyanthes trifoliata
 Gemswurz, grossblumiger
-Doronicum grandiflorum
 Gemswurzkreuzkraut
-Senecio doronicum
 Graslilie, astlose
-Anthericum liliago
 Haselstrauch
-Corylus avellana
 Hauswurz (alle Arten)
-Sempervivum
 Märzenglöckchen
-Leucojum vernum
 Mehlprimel
-Primula farinosa
 Moorenzian
-Swertia perennis
 Narzissenwindröschen
-Anemone narcissiflora
 Orchideen (soweit nicht
-Orchidaceae
 vollständig geschützt. Vgl. Art. 2)
-Paradieslilie, TrichterParadisia liliastrum
-Seidelbast
-Daphne Mezereum
+Paradieslilie, TrichterSeidelbast
 Sonnentau (alle Arten)
-Drosera
 Steinbrech (alle Arten)
-Saxifraga
 Steinnelke
-Dianthus silvester
 Weiden (alle Arten)
-Salix
 Alle polsterbildenden
-Silene, Draba und Petrocallis
 Alpenpflanzen
+Art. 6
+
+Pulsatilla alpina
+Aster alpinus
+Soldanella alpina
+Arnica montana
+Aconitum
+Gentiana
+Pinguicula
+Menyanthes trifoliata
+Doronicum grandiflorum
+Senecio doronicum
+Anthericum liliago
+Corylus avellana
+Sempervivum
+Leucojum vernum
+Primula farinosa
+Swertia perennis
+Anemone narcissiflora
+Orchidaceae
+Paradisia liliastrum
+Daphne Mezereum
+Drosera
+Saxifraga
+Dianthus silvester
+Salix
+Silene, Draba und Petrocallis
+
+Weitere wild wachsende Pflanzen
+
+1 Von jeglicher Art wild wachsender Pflanzen, soweit sie nicht auf Grund
+
+der obigen Artikel speziell geschützt sind, dürfen nur so viele gepflückt
+oder ausgerissen werden, als in einer Hand gehalten werden können. Der
+Verkauf dieser Pflanzen ist verboten.
 
 4
 
@@ -231,16 +243,14 @@ Schutz der Tier- und Pflanzenwelt – B
 
 721.1.11
 
-Art. 6
-Weitere wild wachsende Pflanzen
-1 Von jeglicher Art wild wachsender Pflanzen, soweit sie nicht auf Grund
-der obigen Artikel speziell geschützt sind, dürfen nur so viele gepflückt
-oder ausgerissen werden, als in einer Hand gehalten werden können. Der
-Verkauf dieser Pflanzen ist verboten.
 2 Diese Verfügung gilt nicht für das Pflücken von Pilzen und Beeren.
+
 Art. 7
+
 Schutz der natürlichen Lebensräume (Biotope)
+
 1 Um dem Aussterben einheimischer Tier- und Pflanzenarten vorzubeugen,
+
 müssen die natürlichen Lebensräume (Biotope) wie See- und Flussufer,
 Wasserlachen, Sümpfe, Moore, Teiche, Baumgruppen, Hecken sowie
 Einzelbäume, insbesondere Eichen, Linden, Ahorne und Buchen, welche
@@ -271,39 +281,48 @@ ist
 in
 Naturschutzgebieten untersagt.
 Art. 8
-...
 
 Ausnahmebewilligungen
 
+...
 Art. 9
+
 Aufsicht
-1 Das Forstpersonal und die Wildhüter-Fischereiaufseher sind dienstlich
+
+1
+
+Das Forstpersonal und die Wildhüter-Fischereiaufseher sind dienstlich
 verpflichtet, dem Oberamtmann jede Zuwiderhandlung gegen die
 Vorschriften dieses Beschlusses anzuzeigen.
-
-5
-
-Schutz der Tier- und Pflanzenwelt – B
-
-721.1.11
-
 2 Die Raumplanungs-, Umwelt- und Baudirektion kann dieses Recht an
-
 besonders geeignete Personen (Mitglieder von Naturschutzvereinen, des
 Alpenklubs usw.) übertragen und ihnen einen entsprechenden Ausweis
 ausstellen.
 3 Die besonderen Vorschriften der Gesetzgebung über Jagd und Fischerei
 bleiben vorbehalten.
+
+5
+
+Schutz der Tier- und Pflanzenwelt – B
+
 Art. 10
+
+721.1.11
+
 Strafbestimmungen
+
 1 Wer gegen ein Verbot nach den Artikeln 2–7 verstösst, wird mit Busse
-bestraft. Die Strafe wird vom Oberamtmann nach der Strafprozessordnung
+
+bestraft. Die Strafe wird vom Oberamtmann nach dem Justizgesetz
 ausgesprochen.
 2 Die Strafbestimmungen des Bundesgesetzes über den Natur- und
 Heimatschutz bleiben vorbehalten.
 Art. 11
+
 Inkrafttreten
+
 1 Der vorliegende Beschluss tritt sofort in Kraft und ersetzt die Beschlüsse
+
 vom 1. Juli 1938 und 9. April 1946 betreffend den Schutz der
 freiburgischen Pflanzenwelt.
 2
@@ -331,20 +350,25 @@ Alpenmohn, rhätischer
 Papaver aurantiacum
 Alpenseidelbast
 Daphne alpina
-
+Diptam
+Dictamnus albus
+Drachenkopf (beide Arten)
+Dracocephalum
+Drachenwurz
+Calla palustris
+Edelrauten (alle kleinen alpinen
+Artemisia
+Arten)
+Feuerlilie (beide Unterarten)
+Lilium bulbiferum
+Flühröschen
+Daphne Cneorum
 6
 
 721.1.11
 
 Schutz der Tier- und Pflanzenwelt – B
 
-Diptam
-Drachenkopf (beide Arten)
-Drachenwurz
-Edelrauten (alle kleinen alpinen
-Arten)
-Feuerlilie (beide Unterarten)
-Flühröschen
 Gladiole (alle Arten)
 Gletscher-Nelke
 Grenoblernelke
@@ -372,13 +396,13 @@ Mückennacktdrüse
 Pfingstrose
 Rittersporn, hoher
 Schachblume
+Schwertlilie, sibirische
+Seerose
+Sommerknotenblume
+Straussfarn
+Streifenfarn, borstiger
+Streifenfarn, Braunscher
 
-Dictamnus albus
-Dracocephalum
-Calla palustris
-Artemisia
-Lilium bulbiferum
-Daphne Cneorum
 Gladiolus
 Dianthus glacialis
 Dianthus gratianopolitanus
@@ -404,28 +428,23 @@ Gymnadenia conopea
 Paeonia officinalis
 Delphinium elatum
 Fritillaria Meleagris
-7
-
-721.1.11
-
-Schutz der Tier- und Pflanzenwelt – B
-
-Schwertlilie, sibirische
-Seerose
-Sommerknotenblume
-Straussfarn
-Streifenfarn, borstiger
-Streifenfarn, Braunscher
-Teichrose (alle Arten)
-Türkenbund
-Tulpe (alle Arten)
-
 Iris sibirica
 Nymphea alba
 Leucojum aestivum
 Matteucia Struthiopteris
 Polystichium setiferum
 Polystichium Braunii
+
+7
+
+721.1.11
+
+Schutz der Tier- und Pflanzenwelt – B
+
+Teichrose (alle Arten)
+Türkenbund
+Tulpe (alle Arten)
+
 Nuphar
 Lilium Martagon
 Tulipa
