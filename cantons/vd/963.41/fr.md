@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "963.41"
 title: "LOI concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/181528/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/181531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32161"
 format: "pdf"
 ---
 
-Adopté le 17.11.1952, entrée en vigueur le 01.07.1953 - Etat au 01.04.2004 (en vigueur)
+Adopté le 17.11.1952, entrée en vigueur le 01.07.1953 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 963.41
@@ -785,7 +785,7 @@ La prime échoit le jour de l'entrée en vigueur de l'assurance, puis le 1er jan
 
 2
 
-L'Etablissement fixe le mode et la date de perception des primes; il peut ordonner le paiement d'un intérêt de retard dès la
+L'Etablissement fixe le mode et la date de perception des primes ; il peut ordonner le paiement d'un intérêt de retard dès la
 date de perception.
 3
 
@@ -810,7 +810,7 @@ responsables envers l'Etablissement du paiement de la prime de l'année d'assura
 
 Dans l'assurance pour compte d'autrui, l'Etablissement peut réclamer le paiement de la prime à l'assuré ou à celui qui
 revendique la propriété du mobilier, lorsque le titulaire de la police est devenu insolvable.
-Art. 47 4, 7
+Art. 47 4, 7, 13
 1
 
 Les bordereaux de perception des primes ont force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour
@@ -818,7 +818,7 @@ dettes et la faillite A.
 2
 
 Pour le recouvrement des primes d'assurance immobilière, l'Etablissement est au bénéfice d'une hypothèque légale
-privilégiée, conformément aux articles 188 à 190 de la loi d'introduction du Code civil B.
+privilégiée, conformément au code de droit privé judiciaire vaudois B.
 3
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur la réquisition de l'Etablissement
@@ -826,7 +826,7 @@ indiquant le nom du débiteur, l'immeuble grevé et la durée de la garantie. La
 bordereau certifiée conforme à l'original.
 4
 
-Le droit de l'Etablissement à la perception d'une prime se prescrit par cinq ans dès la date de son exigibilité; le droit d'un
+Le droit de l'Etablissement à la perception d'une prime se prescrit par cinq ans dès la date de son exigibilité ; le droit d'un
 assuré à la restitution d'une prime payée en trop se prescrit par cinq ans dès le paiement.
 
 TITRE VI
@@ -1179,12 +1179,12 @@ TITRE XI
 
 CONTESTATIONS
 
-Art. 68
+Art. 68 13
 1
 
 L'assuré qui conteste une décision prise à son égard, indépendamment de tout sinistre, par l'Etablissement ou par une
 commission de taxe, peut recourir contre cette décision, par acte motivé adressé à l'Etablissement, dans les dix jours dès sa
-notification par avis reproduisant le présent alinéa; ce délai peut être prolongé par convention. Dans le cas de l'article 21, le
+notification par avis reproduisant le présent alinéa ; ce délai peut être prolongé par convention. Dans le cas de l'article 21, le
 même droit appartient aux créanciers hypothécaires.
 2
 
@@ -1197,8 +1197,7 @@ Le recours de l'Etablissement doit être notifié à l'assuré.
 4
 
 Le recours est instruit et jugé par un ou trois arbitres choisis d'entente entre les parties ou, à ce défaut, par le président du
-tribunal d'arrondissement où se trouvent les biens de l'assuré, en application des articles 503 à 509 du Code de procédure
-civile A.
+tribunal d'arrondissement de l'emplacement ordinaire des biens mentionnés dans la police.
 5
 
 Les arbitres instruisent librement le litige; ils peuvent entendre des experts. Ils statuent sur le fond et sur les frais; ils
@@ -1212,6 +1211,10 @@ de moyens de preuve nouveaux n'est pas admise en seconde instance.
 
 La procédure de recours fixée au présent article a effet suspensif; elle est dispensée du timbre en première instance.
 
+8
+
+Pour le surplus, les règles sur l'arbitrage du Code de procédure civile suisse Asont applicables à titre de droit cantonal
+supplétif.
 Art. 69
 1
 
@@ -1446,14 +1449,14 @@ Conseil d'Etat la convention collective de travail et le règlement d'organisati
 
 Jusqu'à l'entrée en vigueur, après approbation par le Conseil d'Etat, de la convention collective de travail, le personnel de
 l'Etablissement conservera son statut actuel.
-Entrée en vigueur: 01.07.1953.
+Entrée en vigueur : 01.07.1953.
 
 Tableau des modifications ( LAIEN )
 
 963.41
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2011
 
 Loi concernant l'assurance des bâtiments et du mobilier contre
 l'incendie et les éléments naturels (LAIEN)
@@ -2178,13 +2181,68 @@ Alinéa(s)
 4
 8
 
+963.41-14
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 Modification
 Introduction
 
+(RA/FAO 06.09.2011)
+
+historique
+historique
+historique
+
+ev le 01.12.2011
+
+(RA/FAO 08.11.2011)
+
+bloc le 23.08.2011
+Actes liés
+Art.
+40
+41
+42
+42
+44
+46
+47
+68
+68a
+
+Alinéa(s)
+1
+2
+1,3
+1bis
+
+1,2,4
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
 historique
 historique
 historique
@@ -2225,16 +2283,16 @@ Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la failli
 
 Art. 47 lien vers article
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-Comm. B : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
+Comm. B : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
 
 Art. 67 lien vers article
 Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 68 lien vers article
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. A : Code de procédure civile suisse du 19.12.2008 (RS 272)
 
 Art. 71 lien vers article
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
 
 Art. 72 lien vers article
 
