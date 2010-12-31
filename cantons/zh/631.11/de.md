@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/124542/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22362"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ festgelegt.
 bei der direkten Bundessteuer vom 15. März 19935 sinngemässe Anwendung.
 3 Das dem Aufwand entsprechende Vermögen wird unter Berücksichtigung des dem Aufwand entsprechenden Einkommens festgelegt;
 es entspricht mindestens dem Gesamtbetrag, der sich aus den in § 13
-Abs. 3 Steuergesetz (StG3) erwähnten Vermögenswerten ergibt.
+Abs. 3 Steuergesetz (StG2) erwähnten Vermögenswerten ergibt.
 
 Zweiter Abschnitt: Verfahrensgrundsätze
 A. Allgemeine Bestimmungen
@@ -45,7 +45,7 @@ Erklärungen des Steuerpflichtigen oder eines Dritten festgehalten
 werden.
 2 Eingaben und Kopien der ausgehenden Mitteilungen an den
 Steuerpflichtigen werden geordnet aufbewahrt.
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 1
 
@@ -66,17 +66,15 @@ B. Beweismittel
 von Zeugen
 
 § 6. 1 Zeugen werden zur Wahrheit ermahnt und auf die Straffolgen des falschen Zeugnisses aufmerksam gemacht.
-2 Zeugen werden unter sinngemässer Anwendung der §§ 157–168
-Zivilprozessordnung (ZPO2) einvernommen. Vorbehalten bleibt § 249
-StG3.
+2 Sie werden unter sinngemässer Anwendung der Bestimmungen
+der ZPO4 einvernommen. Vorbehalten bleibt § 249 StG2.11
 3 Den Parteien ist Gelegenheit zu geben, der Zeugeneinvernahme
 beizuwohnen.
 
 2. Beizug
 von Sachverständigen
 
-§ 7. Soweit die Steuerbehörden Sachverständige beiziehen, finden die §§ 171–182 ZPO2 sinngemässe Anwendung. Für den Ausstand
-ist § 119 StG3 zu beachten.
+§ 7.11 Soweit die Steuerbehörden Sachverständige beiziehen, finden die Art. 183–188 ZPO4 sinngemässe Anwendung. Für den Ausstand ist § 119 StG2 zu beachten.
 
 C. Form und Zustellung von Verfügungen und Entscheiden
 1. Formelle
@@ -95,8 +93,7 @@ Beamten oder Behördemitglied oder vom Sekretär oder Protokollführer der Behö
 § 9. 1 Die Zustellung von Verfügungen und Entscheiden gilt als
 vollzogen, wenn sie an den Adressaten selbst oder an ein zu seiner
 Haushaltung gehörendes erwachsenes Familienmitglied oder an eine
-Person mit Postvollmacht erfolgt und von diesen Personen für den
-Adressaten entgegengenommen wird.
+Person mit Postvollmacht erfolgt und von diesen Personen für den Adressaten entgegengenommen wird.
 
 2
 
@@ -132,9 +129,9 @@ den Ablauf der Frist folgenden Tages, ist die Frist verwirkt, sofern der
 Einsender nicht nachweist, dass er die Eingabe vor 24 Uhr des vorhergehenden Tages der Post übergeben hat.
 § 13. In der Zeit vom 10. Juli bis und mit 20. August sowie vom 2. Stillstand
 20. Dezember bis und mit 8. Januar stehen die im Steuergesetz genann- der Rechtsten Rechtsmittelfristen mit Ausnahme der Revisionsfrist gemäss § 156 mittelfristen
-StG3 still.
+StG2 still.
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 3
 
@@ -178,7 +175,7 @@ Einschätzungsverfahren
 § 17. Ist es für die Beurteilung eines bestimmten Sachverhaltes,
 wie etwa für eine Bewertung, unerlässlich, dass ein Gutachten eines
 Sachverständigen eingeholt wird, und unterlässt es der Steuerpflichtige trotz Mahnung, ein solches Gutachten einzureichen, können ihm
-ausnahmsweise gestützt auf § 132 Abs. 2 Satz 2 StG3 die Kosten für
+ausnahmsweise gestützt auf § 132 Abs. 2 Satz 2 StG2 die Kosten für
 einen Sachverständigen auferlegt werden.
 
 3. Einsprache
@@ -186,7 +183,7 @@ gegen eine Einschätzung nach
 pflichtgemässem
 Ermessen
 
-§ 18. Gestützt auf § 142 Abs. 2 Satz 2 StG3 werden insbesondere
+§ 18. Gestützt auf § 142 Abs. 2 Satz 2 StG2 werden insbesondere
 die Kosten des Einspracheverfahrens dem Steuerpflichtigen auferlegt,
 wenn sich die Einsprache gegen eine Einschätzung oder Schätzung
 nach pflichtgemässem Ermessen richtet, die wegen schuldhafter Verletzung von Verfahrenspflichten vorgenommen werden musste.
@@ -197,7 +194,7 @@ Verordnung zum Steuergesetz
 
 631.11
 
-§ 19. In den Rekursverfahren gemäss §§ 178 Abs. 1 und 185 Abs. 1 4. RekursStG3 können dem unterliegenden Rekurrenten die Kosten auferlegt verfahren
+§ 19. In den Rekursverfahren gemäss §§ 178 Abs. 1 und 185 Abs. 1 4. RekursStG2 können dem unterliegenden Rekurrenten die Kosten auferlegt verfahren
 betreffend
 werden.
 Schlussrechnung, Zahlungserleichterung
@@ -211,7 +208,7 @@ Kosten
 hältlich von Abs. 3, eine Staatsgebühr sowie die Barauslagen.
 2 Die Staatsgebühr beträgt, vorbehältlich von § 22, zwischen Fr. 100 a. Allgemein
 und Fr. 3500. Sie richtet sich nach Umfang und Bedeutung des Verfahrens.
-3 Soweit gestützt auf § 132 Abs. 2 Satz 2 StG3 Kosten auferlegt werden können, werden nur die Barauslagen berechnet.
+3 Soweit gestützt auf § 132 Abs. 2 Satz 2 StG2 Kosten auferlegt werden können, werden nur die Barauslagen berechnet.
 § 22. 1 Für Strafbescheide beträgt die Staatsgebühr in der Regel b. Staatsgebühr
 für
 bei Bussen
@@ -265,7 +262,7 @@ werden, soweit sie diese nicht durch offensichtlich unbegründete Be- wegen
 Bedürftigkeit
 gehren verursacht haben.
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 5
 
@@ -344,14 +341,14 @@ Regel
 laufenden Kalenderjahr die kantonale Steuerpflicht endet. Das Steuererklärungsformular bezieht sich diesfalls auf die laufende Steuerperiode bis zur Beendigung der kantonalen Steuerpflicht.
 § 34. Steuerpflichtigen natürlichen Personen wird erstmals bis b. Mündigkeit
 Ende Januar des Kalenderjahres, in dem sie das 19. Altersjahr zurücklegen, ein Steuererklärungsformular für die vergangene Steuerperiode
-zugestellt. Vorbehalten bleibt § 52 Abs. 1 Satz 2 StG3.
+zugestellt. Vorbehalten bleibt § 52 Abs. 1 Satz 2 StG2.
 § 35. Zur Vornahme der ersten gemeinsamen Einschätzung nach c. Heirat
 der Heirat für die auf diese folgende Steuerperiode wird den Ehegatten erstmals im übernächsten Kalenderjahr ein gemeinsames Steuererklärungsformular zugestellt.
 § 36. Zur Vornahme der getrennten Einschätzungen für die Steuer- d. Scheidung
 periode, in der eine Scheidung oder eine Trennung erfolgte, werden oder Trennung
 den Ehegatten im folgenden Kalenderjahr getrennte Steuererklärungen zugestellt.
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 7
 
@@ -442,7 +439,7 @@ nungen fest.
 2 Will ein Gemeindesteueramt eigene Formulare verwenden, bedarf
 es hiefür der Genehmigung des kantonalen Steueramtes.
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 9
 
@@ -453,7 +450,7 @@ Verordnung zum Steuergesetz
 B. Periodische Steuern
 1. Verfalltag
 
-§ 49. 1 Als Verfalltag im Sinn von § 174 Abs. 1 lit. b StG3 gilt für
+§ 49. 1 Als Verfalltag im Sinn von § 174 Abs. 1 lit. b StG2 gilt für
 die Staatssteuer:
 a. wenn die Steuerpflicht schon vor dem 1. Januar bestanden hat, der
 30. September in der Steuerperiode, bei vom Kalenderjahr abweichenden Steuerperioden der 30. September im Kalenderjahr, in
@@ -474,7 +471,7 @@ in Raten
 § 50. 1 Der Bezug des in der provisorischen Rechnung ausgewiesenen Betrags erfolgt in drei Raten per 30. Juni, 30. September und
 31. Dezember.
 2 Die Gemeinden können den in der provisorischen Rechnung ausgewiesenen Betrag auch in sieben Raten per 30. Juni, 31. Juli, 31. August, 30. September, 31. Oktober, 30. November und 31. Dezember beziehen.
-3 Soweit die Bezahlung des gesamten, in der provisorischen Rechnung ausgewiesenen Betrags bis zum 30. Juni erfolgt, kann in Anwendung der Zinsregelung gemäss § 174 Abs. 1 StG3 ein Skonto gewährt
+3 Soweit die Bezahlung des gesamten, in der provisorischen Rechnung ausgewiesenen Betrags bis zum 30. Juni erfolgt, kann in Anwendung der Zinsregelung gemäss § 174 Abs. 1 StG2 ein Skonto gewährt
 werden.
 
 3. Schlussrechnung mit Einschluss der Abrechnung über
@@ -484,7 +481,7 @@ die Zinsen
 2 Wird die Einschätzung in einem Rechtsmittelverfahren geändert,
 erfolgt eine neue Schlussrechnung, wobei auch die Zinsen neu berechnet werden.
 3 Die Schlussrechnung ist innert 30 Tagen nach Zustellung zu begleichen. Bei verspäteten Zahlungen können in Anwendung von § 174
-Abs. 1 StG3 Zinsen nachbezogen werden.
+Abs. 1 StG2 Zinsen nachbezogen werden.
 
 4. Nachsteuern
 
@@ -528,9 +525,9 @@ E. Vereinfachtes Abrechnungsverfahren für kleine Arbeitsentgelte8
 einfachten Abrechnungsverfahren für kleine Arbeitsentgelte nach den der Steuern
 Art. 2 und 3 des Bundesgesetzes vom 17. Juni 2005 gegen die Schwarzarbeit6 bezogen und an das kantonale Steueramt abgeliefert werden,
 werden gemäss §§ 36 und 37 der Verordnung über die Quellensteuer für
-ausländische Arbeitnehmer (Quellensteuerverordnung I) vom 2. Februar 19944 auf Kanton und Gemeinden aufgeteilt.
+ausländische Arbeitnehmer (Quellensteuerverordnung I) vom 2. Februar 19943 auf Kanton und Gemeinden aufgeteilt.
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 11
 
@@ -636,7 +633,7 @@ bezahlten Grundsteuern verlangen kann.
 3 Die Tatsache, dass die Hinweise erfolgt sind, muss in der Urkunde
 festgehalten werden.
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 13
 
@@ -662,7 +659,7 @@ die Grundstückgewinnsteuer
 § 71. 1 Die Grundstückgewinnsteuer verfällt am 90. Tag nach der
 zivilrechtlichen oder wirtschaftlichen Handänderung. Ab dem 91. Tag
 werden Zinsen erhoben.
-2 Im Übrigen gilt § 54 sinngemäss. Rückerstattungen aus Verlustverrechnungen gemäss § 224 Abs. 3 StG3 sind jedoch nicht zu verzinsen.
+2 Im Übrigen gilt § 54 sinngemäss. Rückerstattungen aus Verlustverrechnungen gemäss § 224 Abs. 3 StG2 sind jedoch nicht zu verzinsen.
 § 72.10
 
 6. Mitteilungspflicht der
@@ -710,8 +707,8 @@ Vierter Teil: Schlussbestimmungen
 Erster Abschnitt: Wechsel der zeitlichen Bemessung
 § 77. Der Bezug der separaten Jahressteuer gemäss §§ 275 und 1. Separate
 Jahressteuer
-278 StG3 richtet sich nach den §§ 53 und 54.
-§ 78. Die Anrechnung in den Fällen, in denen die Übergangs- 2. Steueranrechperiode in das Steuerjahr 1998 zurückreicht, gemäss § 276 Abs. 2 StG3 nung im Falle
+278 StG2 richtet sich nach den §§ 53 und 54.
+§ 78. Die Anrechnung in den Fällen, in denen die Übergangs- 2. Steueranrechperiode in das Steuerjahr 1998 zurückreicht, gemäss § 276 Abs. 2 StG2 nung im Falle
 Überlapsetzt voraus, dass die Einschätzung für dieses Steuerjahr rechtskräftig einer
 pung bei juristiist; sie erfolgt in der Regel ohne Verzinsung in der Schlussrechnung. schen Personen
 
@@ -719,7 +716,7 @@ Zweiter Abschnitt: Übergangsbestimmungen
 § 79. Die im Zeitpunkt des Inkrafttretens des neuen Rechts hän- 1. Übergangsgigen Verfahren werden verfahrensrechtlich nach den Bestimmungen recht
 des neuen Rechts fortgeführt, jedoch materiell nach den Bestimmungen des bisherigen Rechts erledigt. Im Übrigen gelten die Übergangsbestimmungen des Steuergesetzes sinngemäss.
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 15
 
@@ -734,9 +731,9 @@ gleichen Zeitpunkt wird die Vollziehungsverordnung zum Steuergesetz vom 26. Nove
 1
 
 OS 54, 526.
-LS 271.
-3 LS 631.1.
-4 LS 631.41.
+LS 631.1.
+3 LS 631.41.
+4 SR 272.
 5 SR 642.123.
 6 SR 822.41.
 7 Fassung gemäss RRB vom 1. November 2000 (OS 56, 339). In Kraft seit
@@ -747,6 +744,8 @@ Kraft seit 1. August 2010.
 seit 1. August 2010.
 10 Aufgehoben durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In
 Kraft seit 1. August 2010.
+11 Fassung gemäss RRB vom 3. November 2010 (OS 65, 805; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
 2
 
 16
