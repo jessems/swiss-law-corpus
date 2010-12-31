@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "951.11"
 title: "Organisationsreglement der Zürcher Kantonalbank"
 lang: "de"
-version: "2009-06-08"
-source: "https://zh.odat.ch/cc/951.11-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/951.11-072.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32993"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -123,8 +123,8 @@ Der Betrieb der Pfandleihkasse wird durch ein Spezialreglement des Bankrates geo
 - 6. die Abfassung des jährlichen Geschäftsberichts,
 - 7. . . .[^3]
 - 8. der Erlass von Bestimmungen über die Ausgabe von Partizipationsscheinen und die Rechtsstellung der Partizipanten,
-- 9. der Erlass von Richtlinien zur Personalpolitik im Rahmen der Gesamtbankstrategie,
-- 10. der Erlass der Dienst- und Gehaltsordnung,
+- 9. . . .[^4]
+- 10. [^5] der Erlass des Reglementes über das Personal und die Vergütungen der Zürcher Kantonalbank,
 - 11. die Behandlung und Kenntnisnahme von den Berichten des Inspektorates, der bankengesetzlichen Revisionsstelle sowie der Compliance,
 - 12. der Erlass einer Kompetenzordnung für
   - a. die Genehmigung von Darlehen und Krediten, die Übernahme von Emissionen und Privatplatzierungen sowie die Mitwirkung bei Syndikaten,
@@ -235,7 +235,7 @@ Ausser den im Gesetz über die Zürcher Kantonalbank[^2] erwähnten Aufgaben und
 - 7. die Ausarbeitung der Mittelfrist- und Jahresplanung sowie der Budgetierung,
 - 8. die Aufstellung der Jahresrechnung,
 - 9. die Genehmigung der Verpfändung von Vermögenswerten der Bank,
-- 10. [^4] die Festlegung von Richtlinien für Zinssätze für Hypotheken (inkl. variable Hypotheken) und andere Hypothekarmodelle,
+- 10. [^6] die Festlegung von Richtlinien für Zinssätze für Hypotheken (inkl. variable Hypotheken) und andere Hypothekarmodelle,
 - 11. die Festlegung der Zinssätze für Kassenobligationen und des Sparsortimentes sowie der Richtlinien im Hypothekargeschäft im Rahmen des bankrätlichen Richtsatzes,
 - 12. die Errichtung und Leitung von Anlagefonds sowie die Übernahme von weiteren Funktionen im Zusammenhang mit dem Anlagefondsgeschäft gemäss § 5 Ziff. 12 dieses Reglementes,
 - 13. die Festlegung der nicht vom Bankpräsidium festgelegten Gehälter, mit Ausnahme des Personals des Inspektorates,
@@ -253,7 +253,7 @@ Die Organisation der Generaldirektion und die Verteilung der Aufgaben und Kompet
 
 ###### § 28 Revisionsstelle
 
-<sup>1</sup> Als Revisionsstelle nach kantonalem Recht ist sie bei der Erfüllung ihrer Aufgaben gegenüber dem Kanton und dessen Organen zur strikten Wahrung des Bankgeheimnisses nach Art. 47 des Bundesgesetzes über die Banken und Sparkassen[^5] verpflichtet.
+<sup>1</sup> Als Revisionsstelle nach kantonalem Recht ist sie bei der Erfüllung ihrer Aufgaben gegenüber dem Kanton und dessen Organen zur strikten Wahrung des Bankgeheimnisses nach Art. 47 des Bundesgesetzes über die Banken und Sparkassen[^7] verpflichtet.
 
 <sup>2</sup> Als bankengesetzliche Revisionsstelle nimmt sie die ihr vom Bundesgesetz über die Banken und Sparkassen vorgeschriebenen Aufgaben nach Massgabe des Bundesrechtes wahr.
 
@@ -303,7 +303,7 @@ Mit dem Inkrafttreten dieses Reglementes wird das Geschäftsreglement vom 23. Ok
 
 ###### § 37 Inkrafttreten/ Ausführungsbestimmungen
 
-<sup>1</sup> Dieses Organisationsreglement tritt nach der Genehmigung[^6] durch die Eidgenössische Bankenkommission am 1. Januar 2005 in Kraft.
+<sup>1</sup> Dieses Organisationsreglement tritt nach der Genehmigung[^8] durch die Eidgenössische Bankenkommission am 1. Januar 2005 in Kraft.
 
 <sup>2</sup> Der Bankrat, das Bankpräsidium und die Generaldirektion erlassen die für den Vollzug dieses Organisationsreglementes notwendigen Ausführungsbestimmungen.
 
@@ -312,6 +312,8 @@ Mit dem Inkrafttreten dieses Reglementes wird das Geschäftsreglement vom 23. Ok
 [^1]: OS 60, 16.
 [^2]: LS 951.1.
 [^3]: Aufgehoben durch B des Bankrates vom 28. August 2008 (OS 65, 160). In Kraft seit 8. Juni 2009.
-[^4]: Fassung gemäss B des Bankrates vom 28. August 2008 (OS 65, 160). In Kraft seit 8. Juni 2009.
-[^5]: SR 952.0.
-[^6]: Von der Eidgenössischen Bankenkommission genehmigt am 17. Dezember 2004.
+[^4]: Aufgehoben durch B des Bankrates vom 25. November 2010 (OS 66, 58). In Kraft seit 1. Januar 2011.
+[^5]: Fassung gemäss B des Bankrates vom 25. November 2010 (OS 66, 58). In Kraft seit 1. Januar 2011.
+[^6]: Fassung gemäss B des Bankrates vom 28. August 2008 (OS 65, 160). In Kraft seit 8. Juni 2009.
+[^7]: SR 952.0.
+[^8]: Von der Eidgenössischen Bankenkommission genehmigt am 17. Dezember 2004.
