@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "768.1"
 title: "Kantonale Luftfahrtverordnung"
 lang: "de"
-version: "2000-03-01"
-source: "https://www.lexfind.ch/tolv/106014/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/106017/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20198"
 format: "pdf"
 ---
@@ -18,6 +18,7 @@ gestützt auf das Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt [SR 748
 LFG),
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
+
 Art. 1
 Zweck
 Diese Verordnung regelt die kantonalen Zuständigkeiten und Aufgaben in der Luftfahrt.
@@ -26,42 +27,55 @@ Zuständigkeiten zum Vollzug des Luftfahrtrechts des Bundes
 1. Regierungsrat
 Der Regierungsrat ist zuständig für Stellungnahmen zu
 a
-b
 
 Vorschriften des Bundesrates zur Verhinderung von Anschlägen auf Flugplätzen (Art. 12 Abs. 3
-LFG [SR 748.0] ),
+LFG [SR 748.0]),
+
+b
+
 Gesuchen für die Plangenehmigung für einen neuen Flugplatz (Art. 37d Abs. 1 LFG), Konzepten
 und Sachplänen des Bundes.
 
 Art. 3
 2. Bau-, Verkehrs- und Energiedirektion
-1 Die Bau-, Verkehrs- und Energiedirektion ist unter Vorbehalt der Zuständigkeit des Regierungsrates nach
+1 Die Bau-, Verkehrs- und Energiedirektion ist unter Vorbehalt der Zuständigkeit des Regierungsrates
 
-Absatz 2 zuständig für
+nach Absatz 2 zuständig für
 a
-b
-
-c
-d
-e
-f
-g
 
 den Antrag auf Ernennung der Vertretung in der eidgenössischen Luftfahrtkommission (Art. 5
-LFG [SR 748.0] ),
+LFG [SR 748.0]),
+
+b
+
 die Stellungnahme zu Sicherheits- und Lärmzonen (Art. 42 Abs. 3 LFG) und für das Weiterleiten
 von Einsprachen gegen solche Zonen (Art. 43 Abs. 2 LFG) sowie für die Stellung-nahme zu
 Projektierungszonen (Art. 37n Abs. 1 LFG) und zu Baulinien (Art. 37q Abs. 1 LFG),
+
+c
+
 die Stellungnahme zu Plangenehmigungsgesuchen, auf die das ordentliche Verfahren
 angewendet wird (Art. 37d Abs. 1 LFG),
+
+d
+
 die Stellungnahme zu Flugräumen und Flugwegen (Art. 8 Abs. 7 LFG),
+
+e
+
 die Stellungnahme zu Streckenkonzessionen (Art. 28 Abs. 6 LFG) für den ganzjährigen
 Linienverkehr,
+
+f
+
 die Stellungnahme zu Gesuchen für Änderungen des Betriebsreglements, die wesentliche
 Auswirkungen auf die Fluglärmbelastung haben (LFG 36d Abs. 1),
+
+g
+
 die Stellungnahme zu Betriebsreglementen für die zivile Benützung von Militärflugplätzen (Art. 30
 Abs. 3 der Verordnung des Bundesrates vom 23. November 1994 über die Infrastruktur der
-Luftfahrt, VIL [SR 748.131.1] ).
+Luftfahrt, VIL [SR 748.131.1]).
 
 2 In wichtigen Einzelfällen kann der Regierungsrat die Zuständigkeit der Bau-, Verkehrs- und
 
@@ -71,29 +85,38 @@ Art. 4
 1 Das Amt für öffentlichen Verkehr ist zuständig für
 
 a
-b
 
 die Stellungnahme zu allen übrigen Geschäften, zu denen der Kanton vom Bund angehört wird,
+
+b
+
 alle übrigen Massnahmen im Rahmen des Vollzugs des Luftfahrtrechts des Bundes.
 
 2 Das Amt für öffentlichen Verkehr ist als Fachstelle für Fluglärm zuständig für die Behandlung von
 
 Fluglärmklagen aus der Bevölkerung.
-
 Art. 5
 Anhörung
 Die zuständige Behörde hört betroffene Körperschaften und Vereinigungen wie Gemeinden, UmweltWirtschafts- und Tourismusvereinigungen insbesondere zu folgenden Geschäften an:
 a
-b
-c
-d
-e
 
 Plangenehmigungsverfahren, auf die das ordentliche Verfahren angewendet wird,
+
+b
+
 Streckenkonzessionsgesuche für den ganzjährigen Linienverkehr,
+
+c
+
 Flugräume und Flugwege,
+
+d
+
 Änderungen des Betriebsreglementes, die wesentliche Auswirkungen auf die Fluglärmbelastung
 haben,
+
+e
+
 Erlass oder Änderung von Betriebsreglementen für die zivile Benützung von Militärflugplätzen.
 
 Art. 6
@@ -101,26 +124,16 @@ Gemeindevorschriften
 Die Gemeinden sind ermächtigt, für unbemannte Luftfahrzeuge mit einem Gewicht von weniger als 30
 Kilogramm, insbesondere für Modellluftfahrzeuge, Vorschriften zur Verminderung der Umweltbelastung
 und der Gefährdung von Personen und Sachen auf der Erde (im Sinne von Art. 2a Abs. 2 der Verordnung
-des Bundesrates vom 14. November 1973 über die Luftfahrt, Luftfahrtverordnung, LFV [SR 748.01] und Art.
-19 der Verordnung des EVED vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien, VLK
-[SR 748.941] ) zu erlassen.
+des Bundesrates vom 14. November 1973 über die Luftfahrt, Luftfahrtverordnung, LFV [SR 748.01] und
+Art. 19 der Verordnung des EVED vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien,
+VLK [SR 748.941]) zu erlassen.
 Art. 7
-Sicherungsbeschlagnahme
-1 Über die Aufhebung der Sicherungsbeschlagnahme eines Luftfahrzeuges (im Sinne von Art. 83 LFG [SR
-
-748.0] ) entscheidet die Gerichtspräsidentin oder der Gerichtspräsident am Ort, wo dieses beschlagnahmt
-
-worden ist.
-2 Das Verfahren richtet sich nach den Vorschriften über das summarische Verfahren des Gesetzes vom 7.
-
-Juli 1918 betreffend die Zivilprozessordnung für den Kanton Bern (ZPO; Art. 305ff. ZPO [BSG 271.1] ).
-3 Der Entscheid über die Aufhebung kann mit Beschwerde an den Appellationshof weitergezogen werden.
-
+... [Aufgehoben am 27. 10. 2010]
 Art. 8
 Flugunfalluntersuchungen
 Zuständig zum Stellen von Anträgen auf Untersuchungshandlungen (Art. 16 der Verordnung des
 Bundesrates vom 23. November 1994 über die Untersuchung von Flugunfällen und schweren Vorfällen,
-VFU [SR 748.126.3] ) ist die Regierungsstatthalterin oder der Regierungsstatthalter am Ort des
+VFU [SR 748.126.3]) ist die Regierungsstatthalterin oder der Regierungsstatthalter am Ort des
 Geschehens.
 Art. 9
 Leitbild
@@ -150,19 +163,31 @@ Art. 11
 1 Die Kommission ist wie folgt zusammengesetzt:
 
 a
-b
-c
-d
-e
-f
-g
 
 eine Person der Flughafenkommission Bern-Belp,
+
+b
+
 zwei bis vier Personen der Umweltorganisationen,
+
+c
+
 eine Person der kantonalen Wirtschaftsverbände,
+
+d
+
 eine Person der kantonalen Tourismusverbände,
+
+e
+
 eine Person des Betriebs des Flughafens Bern-Belp,
+
+f
+
 eine Person des Linienflugverkehrs des Flughafens Bern-Belp,
+
+g
+
 eine Person der general-aviation.
 
 2 Die Direktion der Bau-, Verkehrs- und Energiedirektion präsidiert die Kommission.
@@ -189,9 +214,10 @@ Folgende Erlasse werden aufgehoben:
 
 die Verordnung vom 3. Oktober 1950 betreffend Aufhebung der Sicherungsbeschlagnahme von
 Luftfahrzeugen,
+
 2. die Verordnung vom 26. Januar 1951 zum Bundesgesetz über die Luftfahrt vom 21. Dezember
 1948 und
-3. die Verordnung vom 17. Juli 1987 über die kantonale Fluglärmkommission.
+3. die Verordnung vom 17. Juni 1987 über die kantonale Fluglärmkommission.
 Art. 14
 Inkrafttreten
 Diese Verordnung tritt am 1. März 2000 in Kraft.
@@ -200,4 +226,8 @@ Im Namen des Regierungsrates
 Der Präsident: Bhend
 Der Staatsschreiber: Nuspliger
 Anhang
-1. 12. 1999 V BAG 00-7, in Kraft am 1. 3. 2000
+1.12.1999 V
+BAG 00–7, in Kraft am 1. 3. 2000
+Änderungen
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011
