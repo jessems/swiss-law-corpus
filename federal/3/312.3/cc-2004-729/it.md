@@ -4,23 +4,21 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20100701-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
 concernente la comunicazione di decisioni
-penali cantonali
+penali cantonali1
 
 312.3
 
-(Ordinanza sulla comunicazione)
-del 10 novembre 2004 (Stato 1° luglio 2010)
+del 10 novembre 2004 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
-visto l’articolo 265 capoverso 1 della legge federale del 15 giugno 19341 sulla
-procedura penale (PP),
+visto l’articolo 445 del Codice di diritto processuale penale svizzero2 (CPP),3
 ordina:
 Art. 1
 
@@ -28,11 +26,10 @@ Disposizioni del Codice penale
 
 Le autorità cantonali comunicano tutte le sentenze, decisioni amministrative di
 carattere penale e dichiarazioni di non doversi procedere emanate in applicazione
-delle seguenti disposizioni del Codice penale (CP)2:
+delle seguenti disposizioni del Codice penale (CP)4:
 1.
 
-articoli 111 e seguenti (reati contro la vita e l’integrità della persona, se
-attengono ai trasporti pubblici): comunicazione all’Ufficio federale dei trasporti;
+articoli 111 e seguenti (reati contro la vita e l’integrità della persona, se attengono ai trasporti pubblici): comunicazione all’Ufficio federale dei trasporti;
 
 2.
 
@@ -41,7 +38,7 @@ comunicazione al Ministero pubblico della Confederazione;
 
 3.
 
-articoli 195, 1963 e 197 (promovimento della prostituzione, tratta di esseri
+articoli 195, 1965 e 197 (promovimento della prostituzione, tratta di esseri
 umani e pornografia): comunicazione all’Ufficio federale di polizia;
 
 4.
@@ -51,8 +48,7 @@ acque potabili): comunicazione all’Ufficio federale della sanità pubblica;
 
 5.
 
-articolo 237 (soltanto perturbamento della circolazione aerea pubblica):
-comunicazione all’Ufficio federale dell’aviazione civile;
+articolo 237 (soltanto perturbamento della circolazione aerea pubblica): comunicazione all’Ufficio federale dell’aviazione civile;
 
 6.
 
@@ -66,17 +62,18 @@ di imprese di trasporto): comunicazione all’Ufficio federale dei trasporti e
 all’Ufficio d’inchiesta conformemente all’articolo 15 della legge federale del
 20 dicembre 1957 sulle ferrovie;
 
-8.
-
-articoli 240, 241, 242, 243, 244 e 247 (contraffazione di monete, alterazione
-di monete, messa in circolazione di monete false, imitazione di biglietti di
-
 RU 2004 4865
 1
-RS 312.0
+Tit. abbreviato abrogato dal n. II 1 dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011
+(RU 2010 5999).
 2
-RS 311.0
+RS 312.0
 3
+Nuovo testo giusta il n. II 1 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5999).
+4
+RS 311.0
+5
 Ora: art. 182
 
 1
@@ -85,12 +82,16 @@ Ora: art. 182
 
 Procedura penale federale
 
+8.
+
+articoli 240, 241, 242, 243, 244 e 247 (contraffazione di monete, alterazione
+di monete, messa in circolazione di monete false, imitazione di biglietti di
 banca, monete o valori di bollo ufficiali senza fine di falsificazione, importazione, acquisto e deposito di monete false, strumenti per la falsificazione e
 uso illegittimo di strumenti): comunicazione all’Ufficio federale di polizia;
-9.4 articoli 259, 260, 261, 261bis e 285 (pubblica istigazione a un crimine o alla
-violenza, sommossa, perturbamento della libertà di credenza e di culto,
-discriminazione razziale, violenza o minaccia contro le autorità e i funzionari): comunicazione all’Ufficio federale di polizia e al Servizio delle attività
-informative della Confederazione;
+
+9.6 articoli 259, 260, 261, 261bis e 285 (pubblica istigazione a un crimine o alla
+violenza, sommossa, perturbamento della libertà di credenza e di culto, discriminazione razziale, violenza o minaccia contro le autorità e i funzionari):
+comunicazione all’Ufficio federale di polizia e al Servizio delle attività informative della Confederazione;
 10. articoli 322ter–322septies (corruzione attiva, corruzione passiva, concessione di
 vantaggi, accettazione di vantaggi, corruzione di pubblici ufficiali stranieri):
 comunicazione all’Ufficio federale di polizia.
@@ -101,8 +102,8 @@ Cause soggette a un’autorizzazione
 Le autorità cantonali comunicano al Ministero pubblico della Confederazione tutte le
 sentenze, decisioni amministrative di carattere penale e dichiarazioni di non doversi
 procedere relative a reati commessi da rappresentanti della Confederazione ai sensi
-dell’articolo 17 della legge del 13 dicembre 20025 sul Parlamento e degli articoli 14 e
-15 della legge del 14 marzo 19586 sulla responsabilità.
+dell’articolo 17 della legge del 13 dicembre 20027 sul Parlamento e degli articoli 14 e
+15 della legge del 14 marzo 19588 sulla responsabilità.
 Art. 3
 
 Altre leggi federali
@@ -111,17 +112,17 @@ Le autorità cantonali comunicano tutte le sentenze, decisioni amministrative di
 carattere penale e dichiarazioni di non doversi procedere emanate in applicazione
 delle seguenti leggi federali:
 
-4
-5
 6
 7
+8
+9
 
 2
 
 1.
 
 legge federale del 26 marzo 1931 concernente la dimora e il domicilio degli
-stranieri [CS 1 117]7: comunicazione all’Ufficio federale della migrazione;
+stranieri [CS 1 117]9: comunicazione all’Ufficio federale della migrazione;
 
 2.
 
@@ -175,9 +176,9 @@ legge federale del 17 marzo 1972 che promuove la ginnastica e lo sport
 10. legge del 20 giugno 2003 sul trasferimento dei beni culturali (RS 444.1):
 comunicazione all’Ufficio federale della cultura;
 11. legge federale del 1° luglio 1966 sulla protezione della natura e del paesaggio
-(RS 451): comunicazione all’Ufficio federale dell’ambiente8;
+(RS 451): comunicazione all’Ufficio federale dell’ambiente10;
 12. legge federale del 9 marzo 1978 sulla protezione degli animali [RU 1981
-562]9: comunicazione all’Ufficio federale di veterinaria;
+562]11: comunicazione all’Ufficio federale di veterinaria;
 13. legge del 20 giugno 1997 sulle armi (RS 514.54): comunicazione all’Ufficio
 federale di polizia;
 14. legge federale del 21 giugno 1932 sull’alcool (RS 680), per quanto concernano i divieti di commercio al minuto di cui all’articolo 41: comunicazione
@@ -192,17 +193,15 @@ all’Ufficio federale della sanità pubblica;
 20. legge del 18 dicembre 1970 sulle epidemie (RS 818.101): comunicazione
 all’Ufficio federale della sanità pubblica;
 21. legge del 13 marzo 1964 sul lavoro (RS 822.11): comunicazione al Segretariato di Stato dell’economia;
-22. legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40): comunicazione all’Ufficio
-federale delle assicurazioni sociali;
-23. legge forestale del 4 ottobre 1991 (RS 921.0): comunicazione all’Ufficio
-federale dell’ambiente;
-8
+22. legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40): comunicazione all’Ufficio federale delle assicurazioni sociali;
+23. legge forestale del 4 ottobre 1991 (RS 921.0): comunicazione all’Ufficio federale dell’ambiente;
+10
 
-9
+11
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto
-conto in tutto il presente testo.
+dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in
+tutto il presente testo.
 Vedi ora la LF del 16 dic. 2005 (RS 455).
 
 3
@@ -215,16 +214,15 @@ Procedura penale federale
 federale dell’ambiente;
 25. legge federale del 21 giugno 1991 sulla pesca (RS 923.0): comunicazione
 all’Ufficio federale dell’ambiente;
-25bis. 10 legge del 16 dicembre 2005 sui revisori (RS 221.302): comunicazione
+25bis. 12 legge del 16 dicembre 2005 sui revisori (RS 221.302): comunicazione
 all’Autorità federale di sorveglianza dei revisori;
-26. legge federale del 9 giugno 1977 sulla metrologia (RS 941.20): comunicazione all'Ufficio federale di metrologia (METAS)11;
-27. legge del 20 giugno 1933 sul controllo dei metalli preziosi (RS 941.31):
-comunicazione all’Amministrazione federale delle dogane;
+26. legge federale del 9 giugno 1977 sulla metrologia (RS 941.20): comunicazione all'Ufficio federale di metrologia (METAS)13;
+27. legge del 20 giugno 1933 sul controllo dei metalli preziosi (RS 941.31): comunicazione all’Amministrazione federale delle dogane;
 28. legge del 25 marzo 1977 sugli esplosivi (RS 941.41): comunicazione all’Ufficio federale di polizia;
-28bis. 12 legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio
+28bis. 14 legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio
 (RS 946.51): comunicazione al Segretariato di Stato dell’economia.
 29. legge dell’8 novembre 1934 sulle banche (RS 952.0): comunicazione
-all’Autorità di vigilanza dei mercati finanziari13;
+all’Autorità di vigilanza dei mercati finanziari15;
 30. legge del 24 marzo 1995 sulle borse (RS 954.1): comunicazione all’Autorità
 di vigilanza dei mercati finanziari.
 Art. 4
@@ -239,10 +237,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
-10
-11
 12
 13
+14
+15
 
 4
 
@@ -252,14 +250,14 @@ dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Introdotto dal n. 1 dell'all. all'O del 19 mag. 2010 sull’immissione in commercio di prodotti
 conformi a prescrizioni tecniche estere, in vigore dal 1° lug. 2010 (RU 2010 2631).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-stato tenuto conto in tutto il presente testo.
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
 
 312.3
 
 Ordinanza sulla comunicazione
 
-Allegato14
+Allegato16
 
 Compendio delle norme federali che prevedono esse stesse
 l’obbligo di comunicazione
@@ -319,7 +317,7 @@ i superstiti, articolo 90 capoverso 2 LAVS (RS 831.10);
 15. Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità, articolo
 70 (RS 831.20), in combinazione con l’articolo 90 capoverso 2 LAVS;
 
-14
+16
 
 Aggiornato dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989).
 
@@ -330,7 +328,7 @@ Aggiornato dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RU 200
 Procedura penale federale
 
 16. Legge federale del 19 marzo 1965 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, articolo 16 capoverso 3
-[RU 1965 535]15, in combinazione con l’articolo 90 capoverso 2 LAVS;
+[RU 1965 535]17, in combinazione con l’articolo 90 capoverso 2 LAVS;
 17. Legge del 25 settembre 1952 sulle indennità di perdita di guadagno, articolo 25 (RS 834.1), in combinazione con l’articolo 90 capoverso 2 LAVS;
 18. Legge federale del 20 giugno 1952 sugli assegni familiari nell’agricoltura,
 articolo 23 (RS 836.1), in combinazione con l’articolo 90 capoverso 2 LAVS;
@@ -341,13 +339,13 @@ articolo 23 (RS 836.1), in combinazione con l’articolo 90 capoverso 2 LAVS;
 professionalmente organizzate, articolo 52 capoverso 1 (RS 935.51);
 21bis. Legge del 16 dicembre 2005 sui revisori, articolo 24 (RS 221.302);
 22. Legge federale del 26 settembre 1958 concernente la garanzia dei rischi delle
-esportazioni, articolo 16 capoverso 5 [RU 1959 385]16;
-23. Legge del 10 ottobre 1997 sul riciclaggio di denaro, articolo 29 capoverso 217
+esportazioni, articolo 16 capoverso 5 [RU 1959 385]18;
+23. Legge del 10 ottobre 1997 sul riciclaggio di denaro, articolo 29 capoverso 219
 (RS 955.0).
 
-15
-16
 17
+18
+19
 
 6
 

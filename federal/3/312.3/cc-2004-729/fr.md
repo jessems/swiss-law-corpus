@@ -4,22 +4,21 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordonnance du 10 novembre 2004 réglant la communication des décisions pénales prises par les autorités cantonales"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20100701-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 réglant la communication des décisions pénales
-prises par les autorités cantonales
+prises par les autorités cantonales1
 
 312.3
 
-(Ordonnance sur la communication)
-du 10 novembre 2004 (Etat le 1er juillet 2010)
+du 10 novembre 2004 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
-vu l’art. 265, al. 1, de la loi fédérale du 15 juin 1934 sur la procédure pénale (PPF)1,
+vu l’art. 445 du code de procédure pénale (CPP)2, 3
 arrête:
 Art. 1
 
@@ -27,7 +26,7 @@ Dispositions du code pénal
 
 Les autorités cantonales sont tenues de communiquer tous les jugements, prononcés
 administratifs et ordonnances de non-lieu rendus en application des dispositions
-ci-après du code pénal (CP)2:
+ci-après du code pénal (CP)4:
 1.
 
 art. 111 et suivants (infractions contre la vie et l’intégrité corporelle, dans la
@@ -41,7 +40,7 @@ Confédération): communication au Ministère public de la Confédération;
 
 3.
 
-art. 195, 1963 et 197 (encouragement à la prostitution, traite d’êtres humains
+art. 195, 1965 et 197 (encouragement à la prostitution, traite d’êtres humains
 et pornographie): communication à l’Office fédéral de la police;
 
 4.
@@ -68,17 +67,18 @@ avec des entreprises de transport): communication à l’Office fédéral des
 transports et au Service d’enquête en cas d’accidents en vertu de l’art. 15 de
 la loi fédérale du 20 décembre 1957 sur les chemins de fer;
 
-8.
-
-art. 240, 241, 242, 243, 244 et 247 (fabrication de fausse monnaie, falsification de la monnaie, mise en circulation de fausse monnaie, imitation de
-billets de banque, de pièces de monnaies ou de timbres officiels de valeur
-
 RO 2004 4865
 1
-RS 312.0
+Tit. court abrogé par le ch. II 1 de l'O du 3 déc. 2010, avec effet au 1er janv. 2011
+(RO 2010 5999).
 2
-RS 311.0
+RS 312.0
 3
+Nouvelle teneur selon le ch. II 1 de l'O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5999).
+4
+RS 311.0
+5
 Actuellement «art. 182».
 
 1
@@ -87,9 +87,14 @@ Actuellement «art. 182».
 
 Procédure pénale fédérale
 
+8.
+
+art. 240, 241, 242, 243, 244 et 247 (fabrication de fausse monnaie, falsification de la monnaie, mise en circulation de fausse monnaie, imitation de
+billets de banque, de pièces de monnaies ou de timbres officiels de valeur
 sans dessein de faux, importation, acquisition et prise en dépôt de fausse
 monnaie, appareils de falsification et emploi illicite d’appareils): communication à l’Office fédéral de la police;
-9. 4 art. 259, 260, 261, 261bis et 285 (provocation publique au crime ou à la violence, émeute, atteinte à la liberté de croyance et des cultes, discrimination
+
+9. 6 art. 259, 260, 261, 261bis et 285 (provocation publique au crime ou à la violence, émeute, atteinte à la liberté de croyance et des cultes, discrimination
 raciale, violence ou menace contre les autorités et les fonctionnaires): communication à l’Office fédéral de la police et au Service de renseignement de
 la Confédération;
 10. art. 322ter à 322septies (corruption active, corruption passive, octroi d’un avantage, acceptation d’un avantage, corruption active d’agents publics étrangers): communication à l’Office fédéral de la police.
@@ -99,8 +104,8 @@ Poursuites pénales subordonnées à une autorisation
 
 Les autorités cantonales sont tenues de communiquer au Ministère public de la
 Confédération tous les jugements, prononcés administratifs et ordonnances de nonlieu relatifs aux infractions commises par des représentants de la Confédération
-visées par l’art. 17 de la loi du 13 décembre 2002 sur le Parlement5 et par les art. 14
-et 15 de la loi du 14 mars 1958 sur la responsabilité6.
+visées par l’art. 17 de la loi du 13 décembre 2002 sur le Parlement7 et par les art. 14
+et 15 de la loi du 14 mars 1958 sur la responsabilité8.
 Art. 3
 
 Autres lois fédérales
@@ -109,17 +114,17 @@ Les autorités cantonales sont tenues de communiquer tous les jugements, prononc
 administratifs et ordonnances de non-lieu rendus en application des lois fédérales
 suivantes:
 
-4
-5
 6
 7
+8
+9
 
 2
 
 1.
 
 loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers
-[RS 1 113]7: communication à l’Office fédéral des migrations;
+[RS 1 113]9: communication à l’Office fédéral des migrations;
 
 2.
 
@@ -140,11 +145,6 @@ l’Institut fédéral de la propriété intellectuelle;
 
 loi du 28 août 1992 sur la protection des marques (RS 232.11): communication à l’Institut fédéral de la propriété intellectuelle;
 
-6.
-
-loi du 5 octobre 2001 sur les designs (RS 232.12): communication à
-l’Institut fédéral de la propriété intellectuelle;
-
 Nouvelle teneur selon le ch. II 12 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
 renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 RS 171.10
@@ -154,6 +154,11 @@ Actuellement «LF du 16 déc. 2005 sur les étrangers (RS 142.20)».
 Ordonnance sur la communication
 
 312.3
+
+6.
+
+loi du 5 octobre 2001 sur les designs (RS 232.12): communication à
+l’Institut fédéral de la propriété intellectuelle;
 
 7.
 
@@ -173,8 +178,8 @@ loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports
 
 10. loi du 20 juin 2003 sur le transfert des biens culturels (RS 444.1): communication à l’Office fédéral de la culture;
 11. loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage
-(RS 451): communication à l’Office fédéral de l’environnement8;
-12. loi fédérale du 9 mars 1978 sur la protection des animaux [RO 1981 562]9:
+(RS 451): communication à l’Office fédéral de l’environnement10;
+12. loi fédérale du 9 mars 1978 sur la protection des animaux [RO 1981 562]11:
 communication à l’Office vétérinaire fédéral;
 13. loi du 20 juin 1997 sur les armes (RS 514.54): communication à l’Office
 fédéral de la police;
@@ -194,11 +199,9 @@ l’Office fédéral de la santé publique;
 21. loi du 13 mars 1964 sur le travail (RS 822.11): communication au Secrétariat
 d’Etat à l’économie;
 22. loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40): communication à l’Office fédéral des assurances sociales;
-23. loi du 4 octobre 1991 sur les forêts (RS 921.0): communication à l’Office
-fédéral de l’environnement;
-8
+10
 
-9
+11
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
@@ -211,21 +214,23 @@ Actuellement «LF du 16 déc. 2005 (RS 455)».
 
 Procédure pénale fédérale
 
+23. loi du 4 octobre 1991 sur les forêts (RS 921.0): communication à l’Office
+fédéral de l’environnement;
 24. loi du 20 juin 1986 sur la chasse (RS 922.0): communication à l’Office fédéral de l’environnement;
 25. loi fédérale du 21 juin 1991 sur la pêche (RS 923.0): communication à
 l’Office fédéral de l’environnement;
-25bis.10 loi fédérale du 16 décembre 2005 sur la surveillance de la révision
+25bis.12 loi fédérale du 16 décembre 2005 sur la surveillance de la révision
 (RS 221.302): communication à l’Autorité fédérale de surveillance en
 matière de révision;
 26. loi fédérale du 9 juin 1977 sur la métrologie (RS 941.20): communication à
-l’Office fédéral de métrologie11;
+l’Office fédéral de métrologie13;
 27. loi du 20 juin 1933 sur le contrôle des métaux précieux (RS 941.31): communication à l’Administration fédérale des douanes;
 28. loi du 25 mars 1977 sur les explosifs (RS 941.41): communication à l’Office
 fédéral de la police;
-28bis.12 loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
+28bis.14 loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
 (RS 946.51): communication au Secrétariat d’Etat à l’économie;
 29. loi du 8 novembre 1934 sur les banques (RS 952.0): communication à
-l’Autorité fédérale de surveillance des marchés financiers13;
+l’Autorité fédérale de surveillance des marchés financiers15;
 30. loi du 24 mars 1995 sur les bourses (RS 954.1): communication à l’Autorité
 fédérale de surveillance des marchés financiers.
 Art. 4
@@ -240,11 +245,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-10
-11
 12
-
 13
+14
+
+15
 
 4
 
@@ -263,7 +268,7 @@ de cette modification dans tout le présent texte.
 
 Ordonnance sur la communication
 
-Annexe14
+Annexe16
 
 Vue d’ensemble des dispositions du droit fédéral énonçant
 l’obligation de communiquer les décisions
@@ -325,7 +330,7 @@ art. 90, al. 2, LAVS (RS 831.10);
 15. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité, art. 70 en relation
 avec l’art. 90, al. 2, LAVS (RS 831.20);
 
-14
+16
 
 Mise à jour selon le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de la
 révision (RO 2007 3989).
@@ -337,7 +342,7 @@ révision (RO 2007 3989).
 Procédure pénale fédérale
 
 16. Loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, art. 16, al. 3, en relation avec
-l’art. 90, al. 2, LAVS [RO 1965 541]15;
+l’art. 90, al. 2, LAVS [RO 1965 541]17;
 17. Loi du 25 septembre 1952 sur les allocations pour perte de gain, art. 25 en
 relation avec l’art. 90, al. 2, LAVS (RS 834.1);
 18. Loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture,
@@ -349,13 +354,13 @@ al. 1 (RS 935.51);
 21bis. loi fédérale du 16 décembre 2005 sur la surveillance de la révision, art. 24
 (RS 221.302);
 22. Loi fédérale du 26 septembre 1958 sur la garantie contre les risques à
-l’exportation, art. 16, al. 5 [RO 1959 409]16;
-23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 217 (RS
+l’exportation, art. 16, al. 5 [RO 1959 409]18;
+23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 219 (RS
 955.0).
 
-15
-16
 17
+18
+19
 
 6
 
