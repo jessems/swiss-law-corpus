@@ -3,14 +3,16 @@ jurisdiction: "NE"
 number: "710.1"
 title: "Arrêté fixant l'indemnisation des membres de la commission cantonale d'estimation en matière d'expropriation pour cause d'utilité publique"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54154/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10180"
 format: "pdf"
 ---
 
 710.1
-1er
+er
+
+1
 avril
 1987
 
@@ -20,7 +22,8 @@ cantonale d'estimation en matière d'expropriation
 pour cause d'utilité publique
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 40 de la loi sur l'expropriation pour cause d'utilité publique, du 26
@@ -31,8 +34,8 @@ arrête:
 
 Article premier 1Les membres de la commission cantonale d'estimation en
 matière d'expropriation pour cause d'utilité publique reçoivent pour chaque
-demi-journée de séance de la commission, l'indemnité de présence fixée par la
-loi pour une séance du Grand Conseil.
+demi-journée de séance de la commission, l'indemnité de présence fixée par
+la loi pour une séance du Grand Conseil.
 2
 
 Le temps consacré à l'étude des dossiers est inclus dans cette indemnité.
@@ -55,22 +58,27 @@ Art. 4 Le secrétaire de la commission reçoit une indemnité de 75 francs par
 séance d'une demi-journée.
 Art. 52) Les contestations relatives à l'application du présent arrêté peuvent
 faire l'objet d'un recours au Département de la gestion du territoire, puis au
-Tribunal administratif conformément à la loi sur la procédure et la juridiction
+Tribunal cantonal conformément à la loi sur la procédure et la juridiction
 administratives.
-Art. 6 L'arrêté concernant la rétribution des membres de la commission
-d'expropriation, du 11 janvier 19633), est abrogé.
+
 RLN XII 334
 1)
 RSN 710
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-3)
-RLN III 267
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 
 1
 
 710.1
+Art. 6 L'arrêté concernant la rétribution des membres de la commission
+d'expropriation, du 11 janvier 19633), est abrogé.
 Art. 7 Le présent arrêté, qui entre immédiatement en vigueur, sera publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
+3)
+
 2
+
+RLN III 267
