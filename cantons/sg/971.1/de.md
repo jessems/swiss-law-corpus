@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "971.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/74559/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/74560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14772"
 format: "pdf"
 ---
@@ -107,89 +107,77 @@ Ersatzmitglieder.
 Betreibungsämter und einzige Aufsichtsbehörde über das Konkursamt.
 Aufgaben
 a) untere Aufsichtsbehörde
-Art. 14.
-1 Die untere Aufsichtsbehörde:
+Art. 14.17
+1
+Die untere Aufsichtsbehörde:
 a) prüft die Geschäftsführung der Betreibungsämter und berichtet der
 kantonalen Aufsichtsbehörde;
 b) erteilt den Betreibungsämtern Weisungen;
-c) erledigt Beschwerden im Betreibungsverfahren 17;
-d) bestimmt das Verfahren gemäss Art. 132 des Bundesgesetzes über
-Schuldbetreibung und Konkurs (SchKG)18;
+c) erledigt Beschwerden im Betreibungsverfahren;
+d) bestimmt das Verfahren nach Art. 132 des Bundesgesetzes über
+Schuldbetreibung und Konkurs (SchKG);
 e) ordnet Disziplinarmassnahmen gegenüber Beamten und Angestellten der
-Betreibungsämter gemäss Art. 14 Abs. 2 Ziff. 1 und 2 SchKG19 an;
-f) beantragt der kantonalen Aufsichtsbehörde die Anordnung von
-Disziplinarmassnahmen gegenüber Beamten und Angestellten der
-Betreibungsämter gemäss Art. 14 Abs. 2 Ziff. 3 und 4 SchKG20.
+Betreibungsämter nach Art. 14 Abs. 2 SchKG an.
 b) kantonale Aufsichtsbehörde
-Art. 15.
-1
-Die kantonale Aufsichtsbehörde:
+Art. 15.18
+1 Die kantonale Aufsichtsbehörde:
 a) prüft die Geschäftsführung des Konkursamtes;
 b) hat die Oberaufsicht über die Geschäftsführung der Betreibungsämter;
-c) berichtet dem zuständigen Departement 21, wenn die ordentliche Führung
+c) berichtet dem zuständigen Departement, wenn die ordentliche Führung
 eines Betreibungsamtes nicht mehr gewährleistet ist;
 d) erteilt dem Konkursamt und den Betreibungsämtern Weisungen;
-e) erledigt Beschwerden im Konkurs- und im Nachlassverfahren 22;
-f) erledigt Beschwerden gegen Entscheide der unteren Aufsichtsbehörden 23;
+e) erledigt Beschwerden im Konkurs- und im Nachlassverfahren;
+f) erledigt Beschwerden gegen Entscheide der unteren Aufsichtsbehörden;
 g) ordnet Disziplinarmassnahmen gegenüber Beamten und Angestellten des
-Konkursamtes an;
-h) ordnet Disziplinarmassnahmen gegenüber Beamten und Angestellten der
-Betreibungsämter gemäss Art. 14 Abs. 2 Ziff. 3 und 4 SchKG24 an.
+Konkursamtes an.
 
 IV. Arrest
-Art. 16 bis 19. 25
+Art. 16 bis 19. 19
 1
 
 V. Ausweisung von Mietern und Pächtern
-Art. 20 bis 23. 26
+Art. 20 bis 23. 20
 1
 
 VI. Nachlassbehörden
-Art. 24. 27
+Art. 24. 21
 1
 
-VII. Depositenanstalt28
+VII. Depositenanstalt22
 Banken
-Art. 25. 29
+Art. 25. 23
 1
 Depositenanstalten sind die Banken nach dem Bundesgesetz über die
-Banken und Sparkassen30.
+Banken und Sparkassen24.
 
 VIII. Verfahren
-Art. 26. 31
+Art. 26. 25
 1
 
 Beschwerdeverfahren
-Art. 27. 32
-1
-Die Beschwerde 33 wird schriftlich eingereicht. Sie enthält einen Antrag,
+Art. 27. 26
+1 Die Beschwerde 27 wird schriftlich eingereicht. Sie enthält einen Antrag,
 eine Darstellung des Sachverhalts und eine Begründung sowie die
 Unterschrift des Beschwerdeführers.
-2 Fehlt die Unterschrift, wird zur Behebung des Mangels Frist gesetzt mit der
+2
+Fehlt die Unterschrift, wird zur Behebung des Mangels Frist gesetzt mit der
 Androhung, dass bei nichtbenützter Frist die Beschwerde nicht behandelt
 werde.
 3
 Im übrigen werden die Vorschriften des Gesetzes über die
-Verwaltungsrechtspflege über den Rekurs34 sachgemäss angewendet.
+Verwaltungsrechtspflege über den Rekurs28 sachgemäss angewendet.
 
 IX. Rechtsöffnungstitel
 Definitive Rechtsöffnung
-Art. 28.
-1
-Vollstreckbaren gerichtlichen Urteilen sind gemäss Art. 80 Abs. 2 Ziff. 3
-SchKG35 gleichgestellt:36
-a)37
-b) die über öffentlich-rechtliche Forderungen ergangenen rechtskräftigen
-Verfügungen und Entscheide von Verwaltungsbehörden des Staates, der
-Gemeinden und anderer öffentlich-rechtlicher Körperschaften sowie
-selbständiger öffentlich-rechtlicher Anstalten;
-c) die über öffentlich-rechtliche Forderungen ergangenen rechtskräftigen
-Verfügungen und Entscheide von Privaten und privater Organisationen,
-soweit sie öffentliche Verwaltungsbefugnisse ausüben;
-d) Verfügungen und Entscheide ausserkantonaler Behörden über öffentlichrechtliche Forderungen, soweit es interkantonale Abkommen vorsehen.38
+Art. 28.29
+1 Vollstreckbaren Verwaltungsverfügungen nach Art. 80 Abs. 2 Ziff. 2
+SchKG gleichgestellt sind die über öffentlich-rechtliche Forderungen
+ergangenen rechtskräftigen Verfügungen und Entscheide von Privaten und
+privater Organisationen, soweit sie öffentliche Verwaltungsbefugnisse
+ausüben.
 
 X. Schuldbetreibung gegen öffentlich-rechtliche Körperschaften und
-Anstalten39
+Anstalten30
 Zuständigkeit
 Art. 29.
 1
@@ -202,59 +190,59 @@ Art. 30.
 Einzige Aufsichtsbehörde ist die kantonale Aufsichtsbehörde.
 
 X. bis Haftung der ausseramtlichen Konkursverwaltungen,
-Sachwalter und Liquidatoren4041
+Sachwalter und Liquidatoren3132
 Rückgriff und Sicherheitsleistung
-Art. 30bis.42
+Art. 30bis.33
 1
 Die Vorschriften des Verantwortlichkeitsgesetzes über den Rückgriff und
-die Sicherheitsleistung43 finden auf die ausseramtlichen
+die Sicherheitsleistung34 finden auf die ausseramtlichen
 Konkursverwaltungen, Sachwalter und Liquidatoren sachgemässe
 Anwendung.
 
 XI. Betreibungs- und Konkursdelikte
+
 Anzeigepflicht
-Art. 31.
-1
-Die Betreibungs- und die Konkursbeamten haben Betreibungs- und
-Konkursdelikte dem zuständigen Untersuchungsrichter anzuzeigen.
+Art. 31.35
+1 Die Betreibungs- und die Konkursbeamten haben Betreibungs- und
+Konkursdelikte der Staatsanwaltschaft anzuzeigen.
 
 XII. Schlussbestimmungen
 Änderung bisherigen Rechts
-Art. 32. 44
+Art. 32. 36
 1
 
 Aufhebung bisherigen Rechts
 Art. 33.
 1
 Das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
-Konkurs vom 30. Oktober 191145 wird aufgehoben.
+Konkurs vom 30. Oktober 191137 wird aufgehoben.
 Vollzugsbeginn
 Art. 34.
 1
-Die Regierung 46 bestimmt den Vollzugsbeginn dieses Gesetzes.47
+Die Regierung 38 bestimmt den Vollzugsbeginn dieses Gesetzes.39
 
-Schlussbestimmungen des Nachtragsgesetzes vom 7. November 199648
+Schlussbestimmungen des Nachtragsgesetzes vom 7. November 199640
 II.
 
-1.49
+1.41
 2.
 Das Einführungsgesetz zum Bundesgesetz über den Erwerb von
-Grundstücken durch Personen im Ausland50 vom 7. Januar 1988 wird wie
+Grundstücken durch Personen im Ausland42 vom 7. Januar 1988 wird wie
 folgt geändert:
 
 Art. 8 Abs. 2.
 1
 Die Vorschriften des Zivilprozessgesetzes über den
-Instruktionsprozess 51 werden angewendet.
+Instruktionsprozess 43 werden angewendet.
 3.
-Das Gerichtsgesetz vom 2. April 1987 52 wird wie folgt geändert:
+Das Gerichtsgesetz vom 2. April 1987 44 wird wie folgt geändert:
 
 Art. 91 Abs. 1 zweiter Satz.
 1
 Ausgenommen bleiben Fristen, die zwei Monate und mehr
 betragen.
 4.
-Das Zivilprozessgesetz vom 20. Dezember 1990 53 wird wie folgt geändert:
+Das Zivilprozessgesetz vom 20. Dezember 1990 45 wird wie folgt geändert:
 
 Art. 12 Abs. 1 lit. c, Art. 13 lit. d, Art. 135 lit. c und Art. 184
 Abs. 2 werden aufgehoben.
@@ -277,6 +265,7 @@ III.
 Die Zuständigkeit der Instanz, bei der ein Verfahren im Zeitpunkt des
 Vollzugsbeginns dieses Nachtragsgesetzes anhängig ist, dauert nach
 bisherigem Recht weiter.
+
 Rechtsmittel und Rechtsmittelinstanz richten sich nach dem neuen Recht.
 
 1 nGS 15-79; nGS 26-77. Vom Grossen Rat erlassen am 27. Februar 1980;
@@ -286,7 +275,9 @@ VG vom 4. Dezember 1980, nGS 15-60 (sGS 161.1); Art. 316 ZPG vom
 20. Dezember 1990, nGS 26-39 (sGS 961.2); NG vom 7. November 1996,
 nGS 31-140; Abschnitt XII des III. Nachtrags zum GerG vom 7. November
 2002, nGS 38-54 (sGS 941.1); Abschnitt II Ziff. 9 des IV. Nachtrags zum
-GerG vom 1. Juni 2008, nGS 44-52 (sGS 941.1).
+GerG vom 1. Juni 2008, nGS 44-52 (sGS 941.1); Art. 27 EG-ZPO vom
+15. Juni 2010, nGS 45-99 (sGS 961.2); Art 81 EG-StPO vom 3. August 2010,
+nGS 45-102 (sGS 962.1).
 2 ABl 1979, 791.
 3 SR 28.
 4 Art. 1 und 2 des BG über Schuldbetreibung und Konkurs vom 11. April
@@ -305,51 +296,38 @@ GerG vom 1. Juni 2008, nGS 44-52 (sGS 941.1).
 15 Art. 13 und 14 des BG über Schuldbetreibung und Konkurs vom 11.
 April 1889, SR 281.1.
 16 Geändert durch IV. Nachtrag zum GerG.
-17 Art. 17 des BG über Schuldbetreibung und Konkurs vom 11. April 1889,
+17 Geändert durch EG-ZPO, sGS 961.2.
+18 Geändert durch EG-ZPO, sGS 961.2.
+19 Aufgehoben durch Art. 316 ZPG.
+20 Aufgehoben durch Art. 316 ZPG.
+21 Aufgehoben durch Art. 316 ZPG.
+22 Art. 24 des BG über Schuldbetreibung und Konkurs vom 11. April 1889,
 SR 281.1.
-18 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
-19 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
-20 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
-21 Justiz- und Polizeidepartement; Art. 26 GeschR, sGS 141.3.
-22 Art. 17, 294 und 307 des BG über Schuldbetreibung und Konkurs vom
-11. April 1889, SR 281.1.
-23 Art. 18 des BG über Schuldbetreibung und Konkurs vom 11. April 1889,
-SR 281.1.
-24 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
-25 Aufgehoben durch Art. 316 ZPG.
-26 Aufgehoben durch Art. 316 ZPG.
-27 Aufgehoben durch Art. 316 ZPG.
-28 Art. 24 des BG über Schuldbetreibung und Konkurs vom 11. April 1889,
-SR 281.1.
-29 Fassung gemäss NG.
-30 BG über die Banken und Sparkassen (Bankengesetz) vom 8. November
+23 Fassung gemäss NG.
+24 BG über die Banken und Sparkassen (Bankengesetz) vom 8. November
 1934, SR 952.0.
-31 Aufgehoben durch NG.
-32 Fassung gemäss NG.
-33 Art. 17 f. des BG über Schuldbetreibung und Konkurs vom 11. April
+25 Aufgehoben durch NG.
+26 Fassung gemäss NG.
+27 Art. 17 f. des BG über Schuldbetreibung und Konkurs vom 11. April
 1889, SR 281.1.
-34 Art. 40 ff. VRP, sGS 951.1.
-35 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
-36 Fassung gemäss NG.
-37 Aufgehoben durch NG.
-38 Art. 2 ff. des Konkordates über die Gewährung gegenseitiger Rechtshilfe
-zur Vollstreckung öffentlich-rechtlicher Ansprüche, sGS 971.31.
-39 BG über die Schuldbetreibung gegen Gemeinden und andere
-
+28 Art. 40 ff. VRP, sGS 951.1.
+29 Geändert durch EG-ZPO, sGS 961.2.
+30 BG über die Schuldbetreibung gegen Gemeinden und andere
 Körperschaften des kantonalen öffentlichen Rechts vom 4. Dezember 1947,
 SR 282.11.
-40 Art. 5 Abs. 3 des BG über Schuldbetreibung und Konkurs vom 11. April
+31 Art. 5 Abs. 3 des BG über Schuldbetreibung und Konkurs vom 11. April
 1889, SR 281.1.
-41 Eingefügt durch NG.
-42 Eingefügt durch NG.
-43 Art. 8 ff. und 14bis ff. VG, sGS 161.1.
-44 Aufgehoben durch Abschnitt II Ziff. 2 des NG zum VG.
-45 bGS 5, 603.
-46 Fassung gemäss NG.
-47 1. Januar 1981.
-48 nGS 31-140.
-49 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
-50 sGS 914.1.
-51 Art. 184 ff. ZPG, sGS 961.2.
-52 sGS 941.1.
-53 sGS 961.2.
+32 Eingefügt durch NG.
+33 Eingefügt durch NG.
+34 Art. 8 ff. und 14bis ff. VG, sGS 161.1.
+35 Geändert durch EG-StPO, sGS 962.1.
+36 Aufgehoben durch Abschnitt II Ziff. 2 des NG zum VG.
+37 bGS 5, 603.
+38 Fassung gemäss NG.
+39 1. Januar 1981.
+40 nGS 31-140.
+41 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
+42 sGS 914.1.
+43 Art. 184 ff. ZPG, sGS 961.2.
+44 sGS 941.1.
+45 sGS 961.2.
