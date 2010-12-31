@@ -3,161 +3,577 @@ jurisdiction: "BE"
 number: "817.0"
 title: "Einführungsverordnung zum eidgenössischen Lebensmittelgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/105000/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/105010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20096"
 format: "pdf"
 ---
 
+1
+
 817.0
-21. September 1994
 
-Einführungsverordnung
-zum eidgenössischen Lebensmittelgesetz
-(EV LMG)
+Einführungsverordnung zum eidgenössischen Lebensmittelgesetz (EV
+LMG)
+vom 21.09.1994 (Stand 01.01.2011)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 39 ff., 50 und 53 des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und
-Gebrauchsgegenstände (Lebensmittelgesetz, LMG [SR 817.0]), Artikel 178 des Bundesgesetzes vom 29.
-April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LWG [SR 910.1]) sowie Artikel 5 Absatz 2
-Buchstabe d des Gesundheitsgesetzes vom 2. Dezember 1984 (GesG [BSG 811.01]), [Ingress Fassung
-vom 5. 9. 2001]
-
-auf Antrag der Gesundheits- und Fürsorgedirektion,
+gestützt auf Artikel 39 ff., 50 und 53 des Bundesgesetzes vom 9. Oktober 1992
+über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG 1)),
+Artikel 178 des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft
+(Landwirtschaftsgesetz, LWG2)) sowie Artikel 5 Absatz 2 Buchstabe d des Gesundheitsgesetzes vom 2. Dezember 1984 (GesG3)),
+auf Antrag der Gesundheits- und Fürsorgedirektion, *
 beschliesst:
-I. Geltungsbereich
+
+1 Geltungsbereich
 Art. 1
-1 Diese Verordnung regelt den Vollzug der Lebensmittelgesetzgebung und der Verordnung des
+1
+Diese Verordnung regelt den Vollzug der Lebensmittelgesetzgebung und der
+Verordnung des Bundesrates vom 26. November 2003 über die Deklaration für
+landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion
+(Landwirtschaftliche Deklarationsverordnung, LDV4)). *
+2
 
-Bundesrates vom 26. November 2003 [Fassung vom 26. 10. 2005] über die Deklaration für
-landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion (Landwirtschaftliche
-Deklarationsverordnung, LDV [SR 916.51]). [Fassung vom 5. 9. 2001]
-2 Ausgenommen sind die Bereiche Tierhaltung in Schlachtbetrieben, Schlachtung sowie Schlachttier- und
+Ausgenommen sind die Bereiche Tierhaltung in Schlachtbetrieben, Schlachtung sowie Schlachttier- und Fleischuntersuchung; in diesen Bereichen richtet
+sich der Vollzug nach der Fleischkontrollverordnung vom 23. Oktober 1996
+(FlKV5)). *
 
-Fleischuntersuchung; in diesen Bereichen richtet sich der Vollzug nach der Fleischkontrollverordnung vom
-23. Oktober 1996 (FlKV [BSG 817.191]). [Fassung vom 21. 10. 2009]
-II. Organisation
-Art. 2 [Fassung vom 5. 9. 2001]
+2 Organisation
+Art. 2 *
 Kantonales Laboratorium
-1 Das Kantonale Laboratorium vollzieht diese Verordnung unter Aufsicht der Gesundheits- und
+1
+Das Kantonale Laboratorium vollzieht diese Verordnung unter Aufsicht der Gesundheits- und Fürsorgedirektion.
 
-Fürsorgedirektion.
-2 Es ernennt die kantonalen Lebensmittelinspektorinnen und -inspektoren sowie die kantonalen
+1)
 
-Lebensmittelkontrolleurinnen und -kontrolleure. [Fassung vom 21. 3. 2007]
-3 Die Kantonschemikerin oder der Kantonschemiker leitet das Kantonale Laboratorium und koordiniert die
+SR 817.0
+SR 910.1
+3)
+BSG 811.01
+4)
+SR 916.51
+5)
+BSG 817.191
+* Änderungstabellen am Schluss des Erlasses
+94-96
+2)
 
-Tätigkeit der unterstellten Laboratorien, Lebensmittelinspektorinnen und Lebensmittelinspektoren sowie
-der Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure.
-4 Das Kantonale Laboratorium hat im zugeordneten Bereich insbesondere folgende Aufgaben und
+2
 
-Befugnisse: [Absatz 4 entspricht dem bisherigen Absatz 3]
+817.0
+
+2
+
+Es ernennt die kantonalen Lebensmittelinspektorinnen und -inspektoren sowie
+die kantonalen Lebensmittelkontrolleurinnen und -kontrolleure. *
+3
+
+Die Kantonschemikerin oder der Kantonschemiker leitet das Kantonale Laboratorium und koordiniert die Tätigkeit der unterstellten Laboratorien, Lebensmittelinspektorinnen und Lebensmittelinspektoren sowie der Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure.
+4
+
+Das Kantonale Laboratorium hat im zugeordneten Bereich insbesondere folgende Aufgaben und Befugnisse:
 a
-
-Durchführung der Kontrolle (Inspektionen, Probenerhebungen, Untersuchungen und
-Beanstandungen) im Sinne der Artikel 24 ff. LMG [SR 817.0],
-
 b
-
-Anordnung von Massnahmen im Sinne von Artikel 28 bis 31 LMG,
-
 c
-
-Zusammenarbeit mit dem Bund,
-
 d
-
-Aus- und Weiterbildung der mit der Kontrolle betrauten Personen,
-
 e
-
-Information der Öffentlichkeit gemäss Artikel 43 LMG,
-
 f
 
+Durchführung der Kontrolle (Inspektionen, Probenerhebungen, Untersuchungen und Beanstandungen) im Sinne der Artikel 24 ff. LMG 1),
+Anordnung von Massnahmen im Sinne von Artikel 28 bis 31 LMG,
+Zusammenarbeit mit dem Bund,
+Aus- und Weiterbildung der mit der Kontrolle betrauten Personen,
+Information der Öffentlichkeit gemäss Artikel 43 LMG,
 Erteilen von Bewilligungen.
 
 Art. 3
 Koordination
-1 Das Kantonale Laboratorium, das Amt für Landwirtschaft und Natur [Fassung vom 22. 10. 2003]
+1
+Das Kantonale Laboratorium, das Amt für Landwirtschaft und Natur (Veterinärdienst) und das Kantonsarztamt koordinieren ihre Vollzugstätigkeit. *
+2
 
-(Veterinärdienst) und das Kantonsarztamt koordinieren ihre Vollzugstätigkeit.
+…*
 
-2 ... [Aufgehoben am 21. 10. 2009]
-3 Das Kantonale Laboratorium kann weitere kantonale Behörden für besondere Kontrollaufgaben
+3
 
-beiziehen.
-4 Das Kantonale Laboratorium führt die vom Veterinärdienst des Amtes für Landwirtschaft und Natur
+Das Kantonale Laboratorium kann weitere kantonale Behörden für besondere
+Kontrollaufgaben beiziehen.
+4
 
-[Fassung vom 22. 10. 2003] beantragten chemischen und mikrobiologischen Untersuchungen von Proben
-aus dem Bereich Schlachtung [Fassung vom 21. 10. 2009] durch, soweit es dazu in der Lage ist.
+Das Kantonale Laboratorium führt die vom Veterinärdienst des Amtes für
+Landwirtschaft und Natur beantragten chemischen und mikrobiologischen Untersuchungen von Proben aus dem Bereich Schlachtung durch, soweit es dazu
+in der Lage ist. *
+Art. 4 *
 
-Art. 4 bis 8
-... [Aufgehoben am 21. 3. 2007]
-III. Rechtspflege [Titel Fassung vom 21. 3. 2007]
-Art. 9
-... [Aufgehoben am 21. 3. 2007]
+…*
+
+Art. 5 *
+
+…
+
+Art. 6 *
+
+…
+
+Art. 7 *
+
+…
+
+Art. 8 *
+
+…
+
+1)
+
+SR 817.0
+
+3
+
+817.0
+
+3 Rechtspflege *
+Art. 9 *
+
+…
+
 Art. 10
 Rechtsschutz
-1 Verfügungen über Massnahmen im Rahmen der Lebensmittelkontrolle können nach den Vorschriften
+1
+Verfügungen über Massnahmen im Rahmen der Lebensmittelkontrolle können
+nach den Vorschriften des LMG mit Einsprache angefochten werden. *
+2
 
-des LMG mit Einsprache angefochten werden. [Fassung vom 21. 3. 2007]
-2 Das Beschwerdeverfahren richtet sich unter Vorbehalt der Spezialgesetzgebung nach dem Gesetz vom
+Das Beschwerdeverfahren richtet sich unter Vorbehalt der Spezialgesetzgebung nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
+(VRPG1)). *
+3
 
-23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]). [Fassung vom 5. 9. 2001]
-3 ... [Aufgehoben am 5. 9. 2001]
+…*
 
 Art. 11
 Strafverfolgung
-1 Die für die Lebensmittelkontrolle zuständigen Organe des Kantonalen Laboratoriums üben im Bereich
+1
+Die für die Lebensmittelkontrolle zuständigen Organe des Kantonalen Laboratoriums üben im Bereich der Lebensmittelgesetzgebung die Befugnisse von Organen der gerichtlichen Polizei im Sinne von Artikel 22 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung (EG ZSJ2)) aus. *
+2
 
-der Lebensmittelgesetzgebung die Befugnisse von Organen der gerichtlichen Polizei im Sinne von Artikel
-26 des Gesetzes vom 15. März 1995 über das Strafverfahren (StrV [ BSG 321.1] ) aus. [Fassung vom 21. 3.
-2007]
-2 Das Kantonale Laboratorium zeigt Widerhandlungen gegen Vorschriften des Lebensmittelrechts der
+Das Kantonale Laboratorium zeigt Widerhandlungen gegen Vorschriften des
+Lebensmittelrechts der Strafverfolgungsbehörde an. In besonders leichten Fällen können die Kontrollorgane die Verantwortlichen verwarnen.
 
-Strafverfolgungsbehörde an. In besonders leichten Fällen können die Kontrollorgane die Verantwortlichen
-verwarnen.
-IV. Übergangs- und Schlussbestimmungen
+4 Übergangs- und Schlussbestimmungen
 Art. 12
 Ortsexpertinnen und Ortsexperten
-Das Kantonale Laboratorium stellt nach altem Recht ausgebildeten Ortsexpertinnen und Ortsexperten ein
-Attest für die Zulassung als Lebensmittelkontrolleurin oder Lebensmittelkontrolleur aus, falls sie den
-Einführungskurs zur neuen Lebensmittelgesetzgebung absolviert und eine entsprechende Prüfung
-bestanden haben.
+1
+Das Kantonale Laboratorium stellt nach altem Recht ausgebildeten Ortsexpertinnen und Ortsexperten ein Attest für die Zulassung als Lebensmittelkontrolleurin oder Lebensmittelkontrolleur aus, falls sie den Einführungskurs zur neuen
+Lebensmittelgesetzgebung absolviert und eine entsprechende Prüfung bestanden haben.
 Art. 13
 Aufhebung von Erlassen
+1
 Die folgenden Erlasse werden aufgehoben:
-1. Verordnung vom 22. Mai 1974 über den Verkehr mit Lebensmitteln und
+1.
+
+1)
+2)
+
+Verordnung vom 22. Mai 1974 über den Verkehr mit Lebensmitteln und
 Gebrauchsgegenständen,
-2. Verordnung vom 11. März 1969 über das Inverkehrbringen und die Anwendung von
-Schädlingsbekämpfungsmitteln, insbesondere von persistenten chlorierten Kohlenwasserstoffen,
-3. Verordnung vom 1. Dezember 1982 über den Handel mit Wein.
+
+BSG 155.21
+BSG 271.1
+
+4
+
+817.0
+
+2.
+
+Verordnung vom 11. März 1969 über das Inverkehrbringen und die Anwendung von Schädlingsbekämpfungsmitteln, insbesondere von persistenten
+chlorierten Kohlenwasserstoffen,
+Verordnung vom 1. Dezember 1982 über den Handel mit Wein.
+
+3.
+
 Art. 14
 Inkrafttreten
-Diese Verordnung tritt zusammen mit dem Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und
+1
+Diese Verordnung tritt zusammen mit dem Bundesgesetz vom 9. Oktober
+1992 über Lebensmittel und Gebrauchsgegenstände in Kraft. 1)
 
-Gebrauchsgegenstände in Kraft. [1. 7. 1995]
 Bern, 21. September 1994
+
+1)
+
+1. 7. 1995
+
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-Anhang
-21.9.1994 EV
-BAG 94–96, in Kraft am 1. 7. 1995
-Änderungen
-25.1.1995 V
-BAG 95–17, in Kraft am 1. 7. 1995
-22.2.1995 V
-über die Gebühren der Kantonsverwaltung, BAG 95–24 (Art. 37), in Kraft am 1. 5. 1995
-23.10.1996 V
-Fleischkontrollverordnung, BAG 96–96 (Art. 15), in Kraft am 1. 1. 1997
-5.9.2001 EV
-BAG 01–67, in Kraft am 1. 1. 2002
-22.10.2003 V
-BAG 03–97, in Kraft am 1. 1. 2004
-26.10.2005 V
-über die beruflichen Tätigkeiten im Gesundheitswesen, BAG 05–124 (II.), in Kraft am 1. 1. 2006
-21.3.2007 EV
-BAG 07–40, in Kraft am 1. 1. 2008
-21.10.2009 V
-Fleischkontrollverordnung, BAG 09–125 (II.), in Kraft am 1. 1. 2010
+
+5
+
+817.0
+
+Änderungstabelle - nach Beschluss
+Beschluss
+21.09.1994
+25.01.1995
+22.02.1995
+23.10.1996
+05.09.2001
+05.09.2001
+05.09.2001
+05.09.2001
+05.09.2001
+05.09.2001
+05.09.2001
+05.09.2001
+05.09.2001
+05.09.2001
+05.09.2001
+05.09.2001
+22.10.2003
+22.10.2003
+22.10.2003
+26.10.2005
+21.03.2007
+21.03.2007
+21.03.2007
+21.03.2007
+21.03.2007
+21.03.2007
+21.03.2007
+21.03.2007
+21.03.2007
+21.03.2007
+21.10.2009
+21.10.2009
+21.10.2009
+27.10.2010
+
+Inkrafttreten
+01.07.1995
+01.07.1995
+01.05.1995
+01.01.1997
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2006
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+
+Element
+Erlass
+Art. 9
+Art. 9
+Art. 1 Abs. 2
+Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2
+Art. 4
+Art. 4
+Art. 5
+Art. 6
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 4
+Art. 1 Abs. 1
+Art. 2 Abs. 2
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Titel 3
+Art. 9
+Art. 10 Abs. 1
+Art. 11 Abs. 1
+Art. 1 Abs. 2
+Art. 3 Abs. 2
+Art. 3 Abs. 4
+Art. 11 Abs. 1
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+94-96
+95-17
+95-24
+96-96
+01-67
+01-67
+01-67
+01-67
+01-67
+01-67
+01-67
+01-67
+01-67
+01-67
+01-67
+01-67
+03-97
+03-97
+03-97
+05-124
+07-40
+07-40
+07-40
+07-40
+07-40
+07-40
+07-40
+07-40
+07-40
+07-40
+09-125
+09-125
+09-125
+10-108
+
+6
+
+817.0
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 2
+Art. 1 Abs. 2
+Art. 2
+Art. 2 Abs. 2
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 2
+Art. 3 Abs. 4
+Art. 3 Abs. 4
+Art. 4
+Art. 4
+Art. 4
+Art. 5
+Art. 5
+Art. 6
+Art. 6
+Art. 7
+Art. 8
+Titel 3
+Art. 9
+Art. 9
+Art. 9
+Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 1
+
+Beschluss
+21.09.1994
+05.09.2001
+05.09.2001
+26.10.2005
+23.10.1996
+05.09.2001
+21.10.2009
+05.09.2001
+21.03.2007
+22.10.2003
+22.10.2003
+21.10.2009
+22.10.2003
+21.10.2009
+05.09.2001
+05.09.2001
+21.03.2007
+05.09.2001
+21.03.2007
+05.09.2001
+21.03.2007
+21.03.2007
+21.03.2007
+21.03.2007
+25.01.1995
+22.02.1995
+21.03.2007
+05.09.2001
+21.03.2007
+05.09.2001
+05.09.2001
+05.09.2001
+21.03.2007
+27.10.2010
+
+Inkrafttreten
+01.07.1995
+01.01.2002
+01.01.2002
+01.01.2006
+01.01.1997
+01.01.2002
+01.01.2010
+01.01.2002
+01.01.2008
+01.01.2004
+01.01.2004
+01.01.2010
+01.01.2004
+01.01.2010
+01.01.2002
+01.01.2002
+01.01.2008
+01.01.2002
+01.01.2008
+01.01.2002
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.07.1995
+01.05.1995
+01.01.2008
+01.01.2002
+01.01.2008
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2008
+01.01.2011
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+94-96
+01-67
+01-67
+05-124
+96-96
+01-67
+09-125
+01-67
+07-40
+03-97
+03-97
+09-125
+03-97
+09-125
+01-67
+01-67
+07-40
+01-67
+07-40
+01-67
+07-40
+07-40
+07-40
+07-40
+95-17
+95-24
+07-40
+01-67
+07-40
+01-67
+01-67
+01-67
+07-40
+10-108
