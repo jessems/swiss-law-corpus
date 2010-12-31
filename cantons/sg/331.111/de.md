@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/72381/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/72382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "pdf"
 ---
@@ -145,7 +145,7 @@ b) definitiv veranlagte Personen gemäss Veranlagung.
 1. zuzüglich einen Zehntel des steuerbaren Vermögens;
 2. zuzüglich die Beiträge an die Gebundene Selbstvorsorge Säule 3a;
 3. zuzüglich die Leistungen und Einkaufsbeiträge an Einrichtungen der
-beruflichen Vorsorge, soweit diese den Betrag von Fr. 25 000.übersteigen;
+beruflichen Vorsorge;
 4. zuzüglich den Liegenschaftsaufwand, soweit dieser den Pauschalabzug
 von 20 Prozent der Mieteinnahmen übersteigt;
 5. zuzüglich den Vorjahresverlusten nach Art. 42 des Steuergesetzes vom
@@ -163,7 +163,7 @@ Abgestellt wird auf die Steuererklärung bzw. auf die die Steuerperiode
 betreffende definitive Veranlagung des vorletzten Jahres. Vorbehalten bleibt
 Abs. 5 dieser Bestimmung und Art. 12a dieses Erlasses.
 5 Ist die Veranlagung rechtskräftig, kann die anspruchsberechtigte Person
-innert 30 Tagen die Neuberechnung der Prämienverbilligung verlangen.
+innert dreissig Tagen die Neuberechnung der Prämienverbilligung verlangen.
 
 bb) Sonderfälle
 Art. 12a.27
@@ -186,9 +186,9 @@ liegende definitive Brutto-Einkommen des vorletzten Jahres.
 2
 Ist kein solches bekannt, wird auf das voraussichtliche Brutto-Einkommen
 des Jahres der Prämienverbilligung abgestellt.
-3
-Das Brutto-Einkommen wird zu 75 Prozent angerechnet.
-4 Die Steuerbehörde stellt die für die Berechnung der Anspruchsberechtigung
+3 Das Brutto-Einkommen wird zu 75 Prozent angerechnet.
+4
+Die Steuerbehörde stellt die für die Berechnung der Anspruchsberechtigung
 notwendigen Steuerdaten zur Verfügung.
 3. Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der
 Europäischen Gemeinschaft
@@ -200,7 +200,8 @@ versicherten Familienangehörigen mit zivilrechtlichem Wohnsitz in einem
 Mitgliedstaat der Europäischen Gemeinschaft.
 2
 Das der Quellensteuer zu Grunde liegende letzte definitive BruttoEinkommen wird zu 75 Prozent angerechnet.
-3 Das ermittelte Einkommen wird in die Kaufkraft des Wohnlandes
+3
+Das ermittelte Einkommen wird in die Kaufkraft des Wohnlandes
 umgerechnet. Massgebend ist der vom Bundesamt für Sozialversicherung
 veröffentlichte Index30.
 4. Abweichung des massgebenden Einkommens von der wirtschaftlichen
@@ -215,22 +216,22 @@ abgestellt, wenn sich die Einkommensgrundlagen dauerhaft verändert haben.
 Die Abweichung muss im Bezugsjahr wenigstens einen Viertel des
 massgebenden Einkommens des vorletzten Jahres betragen.
 b) Neugeborene
-
 Art. 13.
+
 1
+
 Bei Geburt eines Kindes wird das massgebende Einkommen ab dem
 Geburtsmonat neu festgelegt.
-2
-Die Neuberechnung des massgebenden Einkommens kann bis 30. Juni des
+2 Die Neuberechnung des massgebenden Einkommens kann bis 30. Juni des
 Jahres nach der Geburt rückwirkend geltend gemacht werden.
+
 c) Kinderabzug
 Art. 14.33
 1
 Für jedes in der Schweiz wohnhafte Kind, für das ein Abzug nach Art. 48
 des Steuergesetzes vom 9. April 199834 gewährt wird, vermindert sich das
 massgebende Einkommen um Fr. 9000.-.
-2
-Der Abzug wird auch Eltern eines in Ausbildung stehenden Kindes bis zum
+2 Der Abzug wird auch Eltern eines in Ausbildung stehenden Kindes bis zum
 vollendeten 25. Altersjahr gewährt, wenn
 a) die Eltern unselbständig oder nicht erwerbstätig sind und ein Anspruch auf
 Ausbildungszulage besteht;
@@ -277,8 +278,7 @@ b) Einrichtungen, wenn diese nach Art. 80 ff. des Asylgesetzes vom 26. Juni
 199842 Sozialhilfe leisten.
 Belastungsgrenze
 Art. 18.43
-1
-Die Belastungsgrenze einer Person bzw. eines Haushaltes für Prämien der
+1 Die Belastungsgrenze einer Person bzw. eines Haushaltes für Prämien der
 Krankenpflege-Grundversicherung entspricht der Eigenleistung, die nicht
 durch Prämienverbilligung ausgeglichen wird.
 Referenzprämien, Belastungsgrenze, Obergrenze des mittleren Einkommens
@@ -290,8 +290,8 @@ a) die Referenzprämien;
 b) die Belastungsgrenze;
 c) die Obergrenze des Einkommens zur Verbilligung der Referenzprämien
 nach Art. 65 Abs. 1bis des Bundesgesetzes über die Krankenversicherung
-
 vom 18. März 199445;
+
 d) den Selbstbehalt für die Krankenpflege-Grundversicherung.
 
 Mindestbetrag der Prämienverbilligung
@@ -305,7 +305,8 @@ Art. 21.46
 Erhalten mehrere Personen eines Haushalts Prämienverbilligung, entspricht
 der Anteil einer Person dem Prozentsatz der Verbilligung der
 Referenzprämien.
-2 Der monatliche Teilbetrag der Prämienverbilligung wird auf den nächsten
+2
+Der monatliche Teilbetrag der Prämienverbilligung wird auf den nächsten
 Franken gerundet.
 3
 Eltern einer in Ausbildung stehenden Person bis zum vollendeten
@@ -328,9 +329,9 @@ Aufenthaltsdauer ab einem Jahr und Personen, die nach Art. 177 des
 Steuergesetzes vom 9. April 199848 nach Ermessen veranlagt werden sowie
 noch nicht definitiv veranlagte Personen mit Einkommen und Vermögen Null
 erhalten den Berechtigungsschein auf Antrag.
-3 Der Berechtigungsschein ist für das Jahr der Prämienverbilligung gültig.
-4
-Personen, die keinen Berechtigungsschein erhalten haben, können einen
+3
+Der Berechtigungsschein ist für das Jahr der Prämienverbilligung gültig.
+4 Personen, die keinen Berechtigungsschein erhalten haben, können einen
 solchen bei der Durchführungsstelle beantragen.
 Geltendmachung der Prämienverbilligung
 Art. 23.49
@@ -339,11 +340,11 @@ Personen nach Art. 22 Abs. 1 dieser Verordnung reichen den
 Berechtigungsschein mit Angabe des Versicherers bis 31. März des Jahres der
 Prämienverbilligung der Durchführungsstelle ein. Aus wichtigen Gründen
 kann diese Frist bis 31. Dezember verlängert werden.
-2 Grenzgänger reichen den Berechtigungsschein mit Angabe des Versicherers
+2
+Grenzgänger reichen den Berechtigungsschein mit Angabe des Versicherers
 innerhalb von vier Monaten nach Eintritt der Versicherungspflicht der
 Durchführungsstelle ein.
-3
-Die am 1. Januar voraussichtlich anspruchsberechtigten Personen nach Art.
+3 Die am 1. Januar voraussichtlich anspruchsberechtigten Personen nach Art.
 22 Abs. 2 dieser Verordnung reichen den Berechtigungsschein mit Angabe
 des Versicherers bis 31. März des Jahres der Prämienverbilligung der
 Durchführungsstelle ein. Aus wichtigen Gründen kann diese Frist bis
@@ -351,7 +352,8 @@ Durchführungsstelle ein. Aus wichtigen Gründen kann diese Frist bis
 Art. 24.50
 Anrechenbarkeit der Ersatzleistungen an die Prämienverbilligung
 Art. 24bis.51
-1 Die von der politischen Gemeinde, der Ortsgemeinde oder von
+1
+Die von der politischen Gemeinde, der Ortsgemeinde oder von
 Einrichtungen nach Art. 17bis Abs. 2 Bst. b dieser Verordnung bezahlten
 Prämien der obligatorischen Krankenpflegeversicherung und Verzugszinsen
 werden an die Prämienverbilligung vollständig angerechnet.
@@ -363,9 +365,9 @@ Der Anspruch wird bis 15. Dezember des Jahres der Auszahlung bei der
 Sozialversicherungsanstalt geltend gemacht.
 Vorprüfung
 Art. 25.
-1 Die Durchführungsstelle prüft die eingereichten Unterlagen für die
+1
+Die Durchführungsstelle prüft die eingereichten Unterlagen für die
 Geltendmachung der Prämienverbilligung auf Vollständigkeit, kontrolliert die
-
 Personenangaben und nimmt die notwendigen Ergänzungen und Abklärungen
 vor.
 
@@ -391,7 +393,8 @@ Mitteilung an die anspruchsberechtigte Person
 Art. 28. 53
 1 Die Sozialversicherungsanstalt teilt der anspruchsberechtigten Person den
 Betrag der Prämienverbilligung mit.
-2 Sie weist auf die Einsprachemöglichkeit hin.
+2
+Sie weist auf die Einsprachemöglichkeit hin.
 Datenübermittlung
 Art. 29.54
 1
@@ -438,15 +441,13 @@ Abrechnungen dem Gesundheitsdepartement.
 2
 Die Versicherer sind verpflichtet, auf Verlangen über die Verwendung der
 Prämienverbilligung Auskunft zu geben und der Sozialversicherungsanstalt
-
 sowie dem Gesundheitsdepartement Einsicht in die Akten und die
 Rechnungen zu gewähren.
 
 Verwaltungskostenbeitrag
 a) Höhe
 Art. 34. 60
-1
-Der Staat vergütet der Sozialversicherungsanstalt die für den Vollzug der
+1 Der Staat vergütet der Sozialversicherungsanstalt die für den Vollzug der
 Prämienverbilligung entstandenen Kosten.
 b) Geltendmachung
 Art. 35.61
@@ -505,11 +506,9 @@ vom 10. Januar 198968 wird wie folgt geändert:
 In Art. 5 lit. a wird «öffentliche» ersetzt durch «behördlich
 angeordnete».
 Art. 5 lit. b.
-
-1 Impfungen werden nach Taxpunkten des UV/MV/IV-
-
-Arzttarifs69 wie folgt bewertet bzw. entschädigt:
+1 Impfungen werden nach Taxpunkten des UV/MV/IVArzttarifs69 wie folgt bewertet bzw. entschädigt:
 b)behördlich empfohlene Einzelimpfung gegen Tuberkulose
+
 (BCG) einschliesslich Impfstoff 3 Taxpunkte.
 
 Art. 5 lit. b Ziff. 1 bis 3 werden aufgehoben.
@@ -571,10 +570,11 @@ b) Fr. 950.- für eine in Ausbildung stehende Person bis zum vollendeten 25.
 Altersjahr;
 c) Fr. 450.- für ein Kind.
 e) Selbstbehalt
-
 Art. 46.
-1 Der Selbstbehalt einer anspruchsberechtigten Person beträgt für das Jahr
+1
+Der Selbstbehalt einer anspruchsberechtigten Person beträgt für das Jahr
 1996:
+
 a) für Erwachsene wenigstens Fr. 300.-;
 b) für in Ausbildung stehende Personen bis zum vollendeten 25. Altersjahr
 wenigstens Fr. 190.-;
@@ -582,14 +582,17 @@ c) für Kinder wenigstens Fr. 90.-.
 2
 Liegt der Selbstbehalt über dem Betrag der Belastungsgrenze, wird der
 Selbstbehalt angewendet.
+
 f) Verwaltungskostenbeitrag
 Art. 47.
-1 Grundlage für die Berechnung der Akontozahlungen des
+1
+Grundlage für die Berechnung der Akontozahlungen des
 Verwaltungskostenbeitrags für das Jahr 1996 bilden die Beiträge des Bundes
 und des Kantons für die Prämienverbilligung für das Jahr 1996.
 g) Fristen
 Art. 48.
-1 Das Gesundheitsdepartement kann im Jahr 1996 die in Art. 18, 19, 22, 23,
+1
+Das Gesundheitsdepartement kann im Jahr 1996 die in Art. 18, 19, 22, 23,
 24, 32 und 42 dieser Verordnung aufgeführten Fristen erstrecken.
 Vollzugsbeginn
 Art. 49.
@@ -607,7 +610,7 @@ XI. Nachtrag vom 6. Dezember 2004, nGS 40-9; XII. Nachtrag vom
 13. Dezember 2005, nGS 41-9; XIII. Nachtrag vom 12. Dezember 2006, nGS
 42-11; XIV. Nachtrag vom 6. Februar 2007, nGS 42-67; XV. Nachtrag vom
 11. Dezember 2007, nGS 43-10; XVI. Nachtrag vom 8. Dezember 2009, nGS
-45-10.
+45-10; XVII. Nachtrag vom 7. Dezember 2010, nGS 46-6.
 2 sGS 331.11.
 3 Fassung gemäss XV. Nachtrag.
 4 Art. 6 Abs. 1 des BG über die Krankenversicherung vom 18. März 1994,
@@ -638,12 +641,12 @@ SR 832.10; Art. 2 der eidgV über die Krankenversicherung vom 27. Juni
 20 Eingefügt durch XIII. Nachtrag.
 21 Eidg Partnerschaftsgesetz vom 18. Juni 2004, SR 211.231.
 22 Fassung gemäss XV. Nachtrag.
-23 Fassung gemäss XVI. Nachtrag.
-
+23 Fassung gemäss XVII. Nachtrag.
 24 Art. 13, Art. 18 Abs. 1 und Art. 30 bis 46 StG, sGS 811.1.
 25 sGS 811.1.
 26 SR 822.41.
 27 Eingefügt durch XV. Nachtrag.
+
 28 Fassung gemäss XI. Nachtrag.
 29 Eingefügt durch VII. Nachtrag.
 30 Das Eidgenössische Departement des Innern bestimmt jährlich den
