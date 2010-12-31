@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.12"
 title: "Reglement über die Ausübung der Patentfischerei in den Jahren 2010, 2011 und 2012"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/22943/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5218"
 format: "pdf"
 ---
@@ -35,27 +35,29 @@ beschliesst:
 1. KAPITEL
 Geltungsbereich
 Art. 1
+
 Gewässer und Fischereimethoden
-1 Dieses Reglement regelt die Ausübung der Angelfischerei in den
+
+1
+
+Dieses Reglement regelt die Ausübung der Angelfischerei in den
 kantonalen Gewässern sowie in den Grenzgewässern, mit Ausnahme der
 privaten Gewässer, der verpachteten Wasserläufe, der Wasserläufe, die der
 Aufzucht dienen, der Wasserläufe, die nicht für die Fischerei bestimmt
 sind, sowie des Murten- und des Neuenburgersees.
-
+2 Es regelt ebenfalls den Fang von Köderfischen und von Krebsen in diesen
+Gewässern.
 1
 
 Ausübung der Patentfischerei – R
 
 923.12
 
-2
+3 Die für die Fischerei namentlich aus Gründen der öffentlichen Gesundheit
 
-Es regelt ebenfalls den Fang von Köderfischen und von Krebsen in
-diesen Gewässern.
-3 Die für die Fischerei namentlich aus Gründen der öffentlichen
-Gesundheit nicht offenen Gewässer gelten als nicht für die Fischerei
-bestimmte Gewässer. Die Nutzung dieser Gewässer untersteht
-insbesondere dem Gesetz über die öffentlichen Sachen.
+nicht offenen Gewässer gelten als nicht für die Fischerei bestimmte
+Gewässer. Die Nutzung dieser Gewässer untersteht insbesondere dem
+Gesetz über die öffentlichen Sachen.
 2. KAPITEL
 Verleihung des Fischereirechts
 Art. 2
@@ -72,31 +74,30 @@ ist, oder einer anderen Aufsichtsperson (vollendetes 18. Altersjahr), die
 ebenfalls ein Fischereipatent besitzt,
 – der Erwachsene darf gleichzeitig nicht mehr als drei Minderjährige
 unter 14 Jahren unter seiner Aufsicht haben,
-– die Minderjährigen und ihre Aufsichtsperson dürfen zusammen pro
-Tag nicht mehr Fische fangen als ein einziger Fischer (Art. 23 dieses
+– die Minderjährigen und ihre Aufsichtsperson dürfen zusammen pro Tag
+nicht mehr Fische fangen als ein einziger Fischer (Art. 23 dieses
 Reglements),
-– die Minderjährigen und ihre Aufsichtsperson dürfen nur mit der
-Anzahl Fanggeräte fischen, für die der Patentinhaber am Ort, wo sie
-fischen, eine Zulassung hat, jedoch mit höchstens drei Angeln; eine
-Ausnahme bilden die Fliessgewässer, in denen die Minderjährigen und
-ihre Aufsichtsperson mit höchstens zwei Angeln fischen dürfen,
+– die Minderjährigen und ihre Aufsichtsperson dürfen nur mit der Anzahl
+Fanggeräte fischen, für die der Patentinhaber am Ort, wo sie fischen,
+eine Zulassung hat, jedoch mit höchstens drei Angeln; eine Ausnahme
+bilden die Fliessgewässer, in denen die Minderjährigen und ihre
+Aufsichtsperson mit höchstens zwei Angeln fischen dürfen,
 – für die Fischerei mit der Gambe dürfen die Minderjährigen und ihre
 Aufsichtsperson höchstens 3 Gamben verwenden, wobei pro Person
 nicht mehr als eine Gambe verwendet werden darf.
 2 Im Übrigen bleiben die Bestimmungen des 6., 7. und 9. Kapitels dieses
 Reglements vorbehalten.
+3 Personen, die vom Fischereirecht ausgeschlossen sind, werden auch von
+dieser Angelfischerei ohne Patent ausgeschlossen.
 1
 
 2
 
 Ausübung der Patentfischerei – R
 
-923.12
-
-3 Personen, die vom Fischereirecht ausgeschlossen sind, werden auch von
-
-dieser Angelfischerei ohne Patent ausgeschlossen.
 Art. 3
+
+923.12
 
 Patentfischerei
 
@@ -118,8 +119,8 @@ berechtigt.
 berechtigt den Inhaber des Patents A oder C, mit der
 Schleppangel und mit der Angel von einem absichtlich
 oder nicht absichtlich getriebenen Wasserfahrzeug aus
-im Greyerzer-, im Montsalvens-, im Schiffenen- und
-im Schwarzsee zu fischen;
+im Greyerzer-, im Montsalvens-, im Schiffenen- und im
+Schwarzsee zu fischen;
 – Patent E,
 berechtigt den Inhaber des Patentes A oder C, mit der
 Angel von einem nicht absichtlich getriebenen
@@ -133,7 +134,11 @@ der Strecke zwischen La Monnaie und dem Murtensee.
 3 Das Amt für Wald, Wild und Fischerei (das Amt) kann Kollektivpatente
 ausstellen und ist berechtigt, diese an Bedingungen zu knüpfen.
 Art. 4
+
 Dauer und Gültigkeit der Patente
+
+1
+
 Das Jahrespatent ist für die Fischfangperioden des laufenden
 Kalenderjahres gültig.
 2 Die Halbjahrespatente gelten 6 Monate. Das erste Halbjahrespatent ist
@@ -143,17 +148,19 @@ Juli bis 31. Dezember gültig.
 folgenden Tagen in der Zeit vom 16. Juni bis 30. September.
 4 Das Tagespatent ist ein Patent A, D oder E, dessen Dauer auf einen Tag
 beschränkt ist. Für die ersten 15 Tage der Fangzeiten der Forelle (Bachund Seeforelle) und der Äsche kann es nicht ausgestellt werden.
-1
 
 3
 
 Ausübung der Patentfischerei – R
 
+Art. 5
+
 923.12
 
-Art. 5
 Sachkundenachweis (SaNa)
+
 1 Alle Bezüger eines Jahres- oder Halbjahrespatents müssen gemäss den
+
 Bestimmungen von Artikel 5a der Verordnung vom 24. November 1993
 zum Bundesgesetz über die Fischerei (VBGF) ausreichende Kenntnisse
 über Fische und Krebse und die tierschutzgerechte Ausübung der Fischerei
@@ -168,12 +175,16 @@ zusammen mit dem Fischereipatent ein Faltblatt über ein
 tierschutzgerechtes Verhalten beim Fischen abgegeben. Der Besuch eines
 Ausbildungskurses wird dennoch empfohlen.
 Art. 6
+
 Patentpreise
+
+1
+
 Die Patentpreise für im Kanton Freiburg wohnhafte Fischer sind in
 Anhang 1 festgehalten.
 2 Personen, die am Tag, an dem sie das Patent lösen, eine AHV-Rente oder
-eine volle IV-Rente beziehen und im Kanton Freiburg wohnen, erhalten
-das Patent A, B oder C zum halben Preis unter der Bedingung, dass sie die
+eine volle IV-Rente beziehen und im Kanton Freiburg wohnen, erhalten das
+Patent A, B oder C zum halben Preis unter der Bedingung, dass sie die
 Zusatzpatente D oder E nicht lösen. Die entsprechenden Preise sind in
 Anhang 2 festgehalten.
 3 Für ausserhalb des Kantons wohnhafte Fischer, mit Ausnahme der
@@ -186,17 +197,16 @@ entsprechenden Preise sind in Anhang 4 festgehalten.
 5 Fischer, die am Tag, an dem sie das Patent lösen, das 18. Altersjahr noch
 nicht vollendet haben, erhalten bestimmte Patente zum halben Preis. Diese
 Vorzugspreise sind in den Anhängen 1, 3 und 4 festgehalten.
+Art. 7
+
+Wiederbevölkerungstaxe
+
 1
 
-Art. 7
-Wiederbevölkerungstaxe
 Wer ein Jahres- oder Halbjahrespatent A, B, C und F oder ein
 Wochenpatent A löst, aber nicht durch eine für das laufende Jahr gültige
 Mitgliederkarte nachweisen kann, dass er Mitglied eines Vereins des
 Freiburgischen Fischerverbandes, der bei der Bewirtschaftung der
-
-1
-
 4
 
 Ausübung der Patentfischerei – R
@@ -226,9 +236,9 @@ ein Kontrollheft gegen Hinterlegung eines Depots von 50 Franken.
 
 vorschriftsgemäss ausgefüllt dem Amt, das das Patent ausgestellt hat,
 spätestens bis zum 31. März des folgenden Jahres zurückgibt.
-4 Die Bezüger eines Tages- oder Wochenpatents A sowie die Bezüger
-eines Patents F erhalten kein Kontrollheft. Sie sind aber verpflichtet, ihre
-Fänge in den Statistikbogen einzutragen.
+4 Die Bezüger eines Tages- oder Wochenpatents A sowie die Bezüger eines
+Patents F erhalten kein Kontrollheft. Sie sind aber verpflichtet, ihre Fänge
+in den Statistikbogen einzutragen.
 Art. 9
 
 Ausstellung der Patente
@@ -275,7 +285,6 @@ n) Châtel-Vivisbach
 o) Saane
 
 923.12
-
 von der Einmündung in den Broyekanal bis
 zur Brücke der Kantonsstrasse Sugiez–Ins
 flussabwärts;
@@ -292,9 +301,8 @@ Semsales);
 von der Kantonsgrenze bei Nuvilly bis zur
 Kantonsgrenze bei der Strasse Payerne–
 Grandcour;
-von der Einmündung des Creux-de-laChetta-Bachs bis zum grossen Wasserfall
-unterhalb des Zusammenflusses mit dem
-Pelons-Bach;
+von der Einmündung des Creux-de-la-ChettaBachs bis zum grossen Wasserfall unterhalb
+des Zusammenflusses mit dem Pelons-Bach;
 in Promasens;
 von seiner Einmündung in die Broye bis zur
 Kantonsgrenze;
@@ -314,9 +322,9 @@ Rathvel;
 
 6
 
-Ausübung der Patentfischerei – R
-
 923.12
+
+Ausübung der Patentfischerei – R
 
 –
 
@@ -346,9 +354,9 @@ Lessoc-See,
 Kantonsgrenze bei Montbovon,
 unter Vorbehalt von Artikel 19 Abs. 3 dieses
 Reglements;
-Von der Brücke der Kantonsstrasse
-Freiburg–Murten in Pensier bis zur Brücke
-der Strasse Belfaux–Lossy;
+Von der Brücke der Kantonsstrasse Freiburg–
+Murten in Pensier bis zur Brücke der Strasse
+Belfaux–Lossy;
 Vom Stauwehr von Matelec (SainteApolline) bis zur Raffour-Brücke in Prezvers-Siviriez, ohne ihre Zuflüsse;
 Von ihrer Einmündung in die Glane bis zur
 Brücke bei der Mühle Affamaz (Berlens), die
@@ -358,8 +366,8 @@ Von ihrer Einmündung in die Glane bis
 Villaranon ohne ihre Zuflüsse;
 Vom höchsten Punkt des letzten Wasserfalls
 vor der Einmündung in die Saane (Ilford) bis
-zur Roggelibrücke in Plasselb, mit
-Ausnahme ihrer Zuflüsse und der Kanäle;
+zur Roggelibrücke in Plasselb, mit Ausnahme
+ihrer Zuflüsse und der Kanäle;
 Von der letzten Brücke (Vuippens) vor ihrer
 Einmündung in den Greyerzersee bis zur
 Einmündung des Diron in Vuadens;
@@ -391,9 +399,9 @@ bernischen
 Kantonsgrenze, mit seinen Zuflüssen mit
 Ausnahme des Klein-Mont-Baches und des
 Rio du Gros-Mont, des sogenannten
-«Pisciculture-Baches», vom Pont-du-Roc
-und Eichbach an abwärts, unter Vorbehalt
-der Artikel 15 Bst. d und 19 Abs. 4 dieses
+«Pisciculture-Baches», vom Pont-du-Roc und
+Eichbach an abwärts, unter Vorbehalt der
+Artikel 15 Bst. d und 19 Abs. 4 dieses
 Reglements;
 y) Javroz
 von seiner Einmündung in den MontsalvensSee bis zum alten Steg, der das
@@ -403,8 +411,8 @@ Grosse-Grange
 mit
 dem
 Bauernhof des Rocs verbindet, unter
-Vorbehalt der Artikel 15 Bst. d und 19 Abs.
-4 dieses Reglements;
+Vorbehalt der Artikel 15 Bst. d und 19 Abs. 4
+dieses Reglements;
 z) Warme Sense
 vom Zusammenfluss mit der Kalten Sense in
 Zollhaus bis zum Schwarzsee.
@@ -416,7 +424,9 @@ b) Bibera
 von ihrer Einmündung in den Broyekanal bis
 unterhalb der Brücke der Strasse Sugiez–Ins.
 Art. 11
+
 Grenzflüsse mit dem Kanton Bern
+
 Die Patente A und B berechtigen ihren Inhaber, von beiden Ufern aus in
 folgenden Flussabschnitten zu fischen:
 a) Saane
@@ -431,11 +441,11 @@ Gebiet der Berner Gemeinde Albligen;
 
 8
 
+923.12
+
 Ausübung der Patentfischerei – R
 
 c) Kalte Sense
-
-923.12
 
 von der Einmündung in die Sense bei
 Zollhaus bis zum Zusammenfluss mit der
@@ -448,14 +458,16 @@ mit dem Kanton Bern anwendbares Recht
 1 Der Fischer, der in einem Grenzfluss zwischen den Kantonen Freiburg
 und Bern fischt, ist den gesetzlichen Vorschriften und Reglementen
 desjenigen Kantons unterstellt, der ihm das Patent ausgestellt hat.
-2 Diese Regelung ist anwendbar, ungeachtet von welchem Ufer aus
-gefischt wird.
+2 Diese Regelung ist anwendbar, ungeachtet von welchem Ufer aus gefischt
+wird.
 Art. 13
+
 Grenzflüsse mit dem Kanton Waadt
+
 Die Patente A und B berechtigen ihren Inhaber, von beiden Ufern aus in
 folgenden Flussabschnitten zu fischen:
-a) Chandon
 – von der Kantonsgrenze ungefähr 500
+a) Chandon
 Meter unterhalb der Brücke der Strasse
 Faoug–Chandossel bei «Bayse» bis zur
 genannten Brücke der Strasse FaougChandossel,
@@ -480,6 +492,8 @@ Exklave Vuissens in «Vers-le-Moulin»;
 
 9
 
+923.12
+
 Ausübung der Patentfischerei – R
 
 d) Arbogne
@@ -492,8 +506,6 @@ h) Corbéron
 i) Châtel-Vivisbach
 j) Fégire-Vivisbach
 
-923.12
-
 Von der Brücke der Strasse Avenches–
 Villars-le-Grand bis zur Einmündung des
 Creux-de-la-Chetta-Baches (Kantonsgrenze),
@@ -503,9 +515,8 @@ Strasse Payerne–Dompierre in Corcellesprès-Payerne sowie mit Ausnahme des
 Kanals, der dort einmündet;
 auf seiner Grenzstrecke in Auboranges;
 auf seiner Grenzstrecke in Oron;
-von ihrem Zusammenfluss mit dem
-Corbéron bis zur Strassenbrücke Granges–
-Palézieux-Village;
+von ihrem Zusammenfluss mit dem Corbéron
+bis zur Strassenbrücke Granges–PalézieuxVillage;
 auf seiner Grenzstrecke in Granges;
 auf seiner Grenzstrecke;
 auf seiner Grenzstrecke.
@@ -523,8 +534,8 @@ gefischt wird.
 Für die Patentfischerei offene Freiburger Seen
 Art. 15
 Seen
-Folgende Freiburger Seen stehen den Inhabern eines Patentes A, C, D,
-oder E für die Angelfischerei offen:
+Folgende Freiburger Seen stehen den Inhabern eines Patentes A, C, D, oder
+E für die Angelfischerei offen:
 a) Schiffenensee
 unterhalb der Neiglen-Hängebrücke;
 b) Greyerzersee
@@ -533,7 +544,10 @@ unterhalb der Brücke, die zum
 Wasserkraftwerk in Broc führt,
 – unterhalb der letzten Brücke über die
 Sionge in Vuippens;
+
 10
+
+923.12
 
 Ausübung der Patentfischerei – R
 
@@ -542,8 +556,7 @@ d) Montsalvens-See
 
 e) der Schwarzsee;
 f) Lussy-See
-
-923.12
+Art. 16
 
 für die übrigen Zuflüsse: bis zum höchsten
 Pegelstand des Sees;
@@ -555,9 +568,10 @@ gelten;
 nur vom Ufer aus, an den bezeichneten
 Stellen.
 
-Art. 16
 Das Fischen vom Boot aus
+
 1 Der Inhaber des Zusatzpatentes D (Schleppangel und Fischen von einem
+
 absichtlich oder nicht absichtlich getriebenen Wasserfahrzeug aus) und E
 (Fischen von einem nicht absichtlich getriebenen Wasserfahrzeug aus) ist
 berechtigt, in folgenden Seen von einem Wasserfahrzeug aus zu fischen:
@@ -577,31 +591,33 @@ Art. 17
 Verbot bei vereisten Seen
 Es ist verboten, sich zum Fischen auf die vereisten Seen zu begeben und
 Löcher ins Eis zu schlagen.
-
+5. KAPITEL
+Fischereiverbot und Schongebiete
+Art. 18
+Fischereiverbot
+Die Fischerei ist verboten:
 11
 
 Ausübung der Patentfischerei – R
 
 923.12
 
-5. KAPITEL
-Fischereiverbot und Schongebiete
-Art. 18
-Fischereiverbot
-Die Fischerei ist verboten:
 a) von Brücken und Stegen aus;
 b) von den Staumauern von Lessoc, von Montsalvens, von Rossens und
 von Schiffenen sowie von den jeweils dazugehörigen Bauten aus;
-c) in den Kanälen, mit Ausnahme derjenigen, die gemäss Artikel 10
-dieses Reglements der Patentfischerei offen stehen;
+c) in den Kanälen, mit Ausnahme derjenigen, die gemäss Artikel 10 dieses
+Reglements der Patentfischerei offen stehen;
 d) in den Geschiebesammlern und den Turbinenkammern der
 Elektrizitätswerke;
 e) bei Fischleitern, die mit einer Anschlagtafel versehen sind, von beiden
 Ufern aus bis 20 m flussaufwärts und flussabwärts;
 f) von den Anlagen der Bootshäfen aus oder innerhalb der Bootshäfen.
 Art. 19
+
 Schongebiete
+
 1 Jegliche Fischerei im Lessoc-See und in den Wasserläufen mit Ausnahme
+
 des Broyekanals, der Abschnitte der Sense und der Saane, die an den
 Kanton Bern grenzen, ist vom 1. Sonntag im Oktober bis zum Samstag vor
 dem 1. Sonntag im März verboten, mit Ausnahme des Fangs von Elritzen,
@@ -628,6 +644,13 @@ offenen Strecke;
 c) Hongrin
 vom Lessoc-See bis zur Brücke unterhalb
 Allières;
+d) Saane
+von der Einmündung in den Lessoc-See bis
+zum Steg, der zum Scheibenstand des
+Schiessplatzes in Montbovon führt;
+e) Glane
+von der Einmündung des Autigny-Baches
+(Schiessstand) bis zur Moulin-Brücke;
 
 12
 
@@ -635,15 +658,8 @@ Ausübung der Patentfischerei – R
 
 923.12
 
-d) Saane
-
-von der Einmündung in den Lessoc-See bis
-zum Steg, der zum Scheibenstand des
-Schiessplatzes in Montbovon führt;
-e) Glane
-von der Einmündung des Autigny-Baches
-(Schiessstand) bis zur Moulin-Brücke;
 f) Neirigue
+
 von ihrer Einmündung in de Glane bis zur
 Brücke von Chavannes-sous-Orsonnens.
 4 Jegliche Fischerei in der Kalten Sense und im Abschnitt der Sense, der an
@@ -673,6 +689,11 @@ Kalten Sense und des an den Kanton Bern angrenzenden Abschnitts
 der Sense: jedes Jahr vom 1. Oktober bis 15. März;
 b) Äsche: vom Montag nach dem 1. Sonntag im Oktober bis zum 31. Mai,
 d.h.:
+– vom 1. Januar 2010 bis 31. Mai 2010,
+– vom 4. Oktober 2010 bis 31. Mai 2011,
+– vom 3. Oktober 2011 bis 31. Mai 2012,
+– vom 8. Oktober 2012 bis 31. Dezember 2012,
+
 13
 
 Ausübung der Patentfischerei – R
@@ -685,12 +706,10 @@ e)
 
 f)
 
+g)
+
 923.12
 
-– vom 1. Januar 2010 bis 31. Mai 2010,
-– vom 4. Oktober 2010 bis 31. Mai 2011,
-– vom 3. Oktober 2011 bis 31. Mai 2012,
-– vom 8. Oktober 2012 bis 31. Dezember 2012,
 mit Ausnahme
 – der an den Kanton Bern angrenzenden Gewässer: jedes Jahr vom 1.
 Januar bis 15. Mai,
@@ -719,25 +738,26 @@ Mai,
 – im Schiffenensee und im Broyekanal: jedes Jahr vom 15. März bis
 15. Mai;
 Barbe: jedes Jahr vom 1. Mai bis 31. Juli, mit Ausnahme
+– der Kalten Sense und der an den Kanton Bern angrenzenden
+Abschnitte der Sense und der Saane;
+Elritze: jedes Jahr vom 15. April bis 15. Juni, mit Ausnahme
+– der Kalten Sense und der an den Kanton Bern angrenzenden
+Abschnitte der Sense und der Saane,
 
 14
 
-Ausübung der Patentfischerei – R
-
 923.12
 
-–
+Ausübung der Patentfischerei – R
 
-der Kalten Sense und der an den Kanton Bern angrenzenden
-Abschnitte der Sense und der Saane;
-g) Elritze: jedes Jahr vom 15. April bis 15. Juni, mit Ausnahme
-– der Kalten Sense und der an den Kanton Bern angrenzenden
-Abschnitte der Sense und der Saane,
 – der Grenzflüsse mit dem Kanton Waadt;
 h) Wels im Broyekanal: jedes Jahr vom 15. Mai bis 15. Juni.
 Art. 21
+
 Fischfangzeiten
+
 1 Das Fischen ist während der folgenden Tageszeiten gestattet:
+
 Monate
 Zeit (MEZ)
 Sommerzeit
@@ -781,41 +801,57 @@ b) während der Winterzeit: von 6 bis 20 Uhr.
 3 Eine halbe Stunde nach Ende bis eine halbe Stunde vor Beginn der
 Fischfangzeiten ist es verboten, Fanggeräte auf dem Wasserfahrzeug oder
 am Ufer montiert zu haben.
+7. KAPITEL
+Fangmindestmasse und Höchstfangzahl
+Art. 22
+Fangmindestmasse
+Die Fangmindestmasse, von der Kopfspitze bis
+ausgebreiteten Schwanzende gemessen, sind die folgenden:
+Forelle:
+24 cm, ausgenommen:
+1
+
+zum
+
+normal
 
 15
 
 Ausübung der Patentfischerei – R
 
+–
+
+Bereich zwischen
+24 und 32 cm
+
+–
+
+45 cm
+
+Äsche:
+– 35 cm
+
+–
+
+36 cm
+
 923.12
 
-7. KAPITEL
-Fangmindestmasse und Höchstfangzahl
-Art. 22
-Fangmindestmasse
-1 Die Fangmindestmasse, von der Kopfspitze bis zum normal
-ausgebreiteten Schwanzende gemessen, sind die folgenden:
-Forelle:
-24 cm, ausgenommen:
-– Bereich zwischen in der Saane oberhalb der Neiglen-Hängebrücke
-24 und 32 cm
+in der Saane oberhalb der Neiglen-Hängebrücke
 bis unterhalb des Absturzes der Schleusen des
 Stauwehrs der Magerau am linken Ufer und bis
 zum Tennisplatz der Magerau am rechten Ufer;
 in der Kleinen Saane von der Brücke «Pont de
 l’Hôtel» bis zur Staumauer von Rossens;
-– 45 cm
 im Greyerzersee;
 im Schiffenensee;
 im Broyekanal;
 in der Bibera.
-Äsche:
 38 cm, ausgenommen:
-– 35 cm
 in den Grenzflüssen mit dem Kanton Waadt
 (gemäss Art. 13),
 mit Ausnahme der Broye, wo der Fang von
 Äschen das ganze Jahr verboten ist;
-– 36 cm
 in der Kalten Sense;
 in dem an den Kanton Bern angrenzenden
 Abschnitt der Saane;
@@ -878,14 +914,14 @@ Edelfische (Bachforellen und Äschen) pro Tag fangen.
 4 Ein Fischer darf pro Tag höchstens 30 Elritzen fangen. Diese sind nur für
 den Eigengebrauch bestimmt.
 5 Ein Fischer darf pro Jahr nicht mehr als insgesamt 150 Fische der
-folgenden Arten fangen: Forelle, Äsche, Hecht und Zander. Pro Jahr
+folgenden Arten fangen: Forelle, Äsche, Hecht und Zander. Pro Jahr dürfen
 17
 
 Ausübung der Patentfischerei – R
 
 923.12
 
-dürfen jedoch höchstens 5 Äschen gefangen werden. Die Inhaber eines
+jedoch höchstens 5 Äschen gefangen werden. Die Inhaber eines
 Halbjahrespatents dürfen insgesamt 75 Fische (Forelle, Äsche, Hecht und
 Zander), davon jedoch höchstens 2 Äschen, fangen.
 6 Der Fang von Nasen ist verboten.
@@ -900,9 +936,8 @@ Verbotene Fanggeräte und Fischereimethoden
 
 1 Zur Ausübung der Fischerei ist es verboten:
 
-a) Fische mit im Wasser verteilten Substanzen anzulocken (Ködern),
-unter Vorbehalt von Sonderbewilligungen, die vom Amt ausgestellt
-werden;
+a) Fische mit im Wasser verteilten Substanzen anzulocken (Ködern), unter
+Vorbehalt von Sonderbewilligungen, die vom Amt ausgestellt werden;
 b) Fische mit einer Lampe oder einem Scheinwerfer anzulocken, unter
 Vorbehalt von Sonderbewilligungen, die vom Amt ausgestellt werden;
 c) die Fische anders als mithilfe einer Angel zu fangen (ausgenommen für
@@ -918,21 +953,23 @@ g) den Wasserhaushalt, den Zustand der Ufer oder des Flussbettes zu
 verändern.
 2 Das Amt kann Laichfischfänge organisieren.
 Art. 25
+
 Angeln
+
+1
+
 Einzig die Fischerei mit einer Angel ist erlaubt, unter Vorbehalt der
 Verwendung anderer Geräte zum Fang von Köderfischen (Art. 32 dieses
 Reglements).
 2 Folgende Angeln sind erlaubt:
-1
-
+a) die Schwebangel mit oder ohne Schwimmer und Beschwerung,
+inklusive die Angel zum Fang mit der Fliege;
 18
 
 Ausübung der Patentfischerei – R
 
 923.12
 
-a) die Schwebangel mit oder ohne Schwimmer und Beschwerung,
-inklusive die Angel zum Fang mit der Fliege;
 b) die Senkangel mit Beschwerung, ohne Schwimmer oder mit einem
 Laufzapfen;
 c) die Gambe, d.h. eine Senkangel, die von Hand auf und ab bewegt wird;
@@ -966,66 +1003,81 @@ der folgenden Bestimmungen:
 a) Die Verwendung von lebenden Köderfischen ist gestattet.
 b) Im April und Mai ist die Fischerei mit der Gambe verboten.
 Art. 27
+
 Erlaubte Angeln im See
+
 In den kantonalen Seen und im Broyekanal darf jeder Inhaber des Patentes
 A, C oder F sowie des Patentes D oder E für die Fischerei von einem
 Wasserfahrzeug aus folgende Geräte gebrauchen:
+a) vom Ufer oder vom nicht absichtlich getriebenen Wasserfahrzeug aus
+(mit Ausnahme des Broyekanals, in dem die Fischerei von einem
+Wasserfahrzeug aus verboten ist): drei einfache Angeln (Schweb-,
+Senk-, Setz- oder Wurfangel mit Ausnahme der Gambe), die mit der
 
 19
 
 Ausübung der Patentfischerei – R
 
+b)
+
+c)
+
+d)
+e)
+f)
+
+g)
+
 923.12
 
-a) vom Ufer oder vom nicht absichtlich getriebenen Wasserfahrzeug aus
-(mit Ausnahme des Broyekanals, in dem die Fischerei von einem
-Wasserfahrzeug aus verboten ist): drei einfache Angeln (Schweb-,
-Senk-, Setz- oder Wurfangel mit Ausnahme der Gambe), die mit der
 Hand gehalten oder in der Nähe des Fischers aufgestellt werden und je
 mit höchstens drei einfachen, doppelten oder dreifachen Angelhaken
 versehen sind;
-b) vom Ufer oder von einem nicht absichtlich getriebenen
-Wasserfahrzeug aus: eine einzige Gambe mit höchstens fünf einfachen
-Angelhaken. Die Person, die mit der Gambe fischt, hat das Recht,
-zusätzlich zwei weitere Angeln zu gebrauchen (Schweb-, Senk- oder
-Setzangel);
-c) für den Fischfang mit Köderfischen oder Fischteilen vom Ufer oder
-von einem nicht absichtlich getriebenen Wasserfahrzeug aus: drei
-Schweb-, Setz- oder Senkangeln mit je einem Köder;
-d) höchstens sechs Angeln, wenn mehrere Personen vom selben nicht
+vom Ufer oder von einem nicht absichtlich getriebenen Wasserfahrzeug
+aus: eine einzige Gambe mit höchstens fünf einfachen Angelhaken. Die
+Person, die mit der Gambe fischt, hat das Recht, zusätzlich zwei weitere
+Angeln zu gebrauchen (Schweb-, Senk- oder Setzangel);
+für den Fischfang mit Köderfischen oder Fischteilen vom Ufer oder von
+einem nicht absichtlich getriebenen Wasserfahrzeug aus: drei Schweb-,
+Setz- oder Senkangeln mit je einem Köder;
+höchstens sechs Angeln, wenn mehrere Personen vom selben nicht
 absichtlich getriebenen Wasserfahrzeug aus fischen;
-e) die Schleppangel, ausgenommen vom 1. Januar bis 15. Januar und vom
+die Schleppangel, ausgenommen vom 1. Januar bis 15. Januar und vom
 1. Dezember bis 31. Dezember;
-f) für das Fischen mit der Schleppangel: fünf Köder pro Wasserfahrzeug,
+für das Fischen mit der Schleppangel: fünf Köder pro Wasserfahrzeug,
 mit Ausnahme des Montsalvens-Sees und des Schwarzsees, wo nur
 zwei Köder pro Boot gestattet sind.
 Jeder Köderfisch darf höchstens mit drei einfachen, doppelten oder
 dreifachen Angelhaken versehen sein. Nach der Beendigung des
 Fischens mit der Schleppangel muss die Kennzeichnung (weisser
 Ballon oder ähnliche Vorrichtung) eingezogen werden;
-g) im Greyerzer- und im Schiffenensee ist während der Schonzeit des
+im Greyerzer- und im Schiffenensee ist während der Schonzeit des
 Zanders und des Hechts jegliches Fischen verboten, abgesehen vom
 Fischen mit einer Angel, die mit einem Schwimmer und einem
 einfachen Angelhaken mit natürlichen Ködern (Fische, Fischeier oder
 Amphibienlaich ausgeschlossen) versehen ist.
+
 Art. 28
 Angeln mit Widerhaken
 Fischer ohne Sachkundeausweis dürfen keine Angeln mit Widerhaken
-verwenden; Inhaber eines Sachkundenachweises dürfen für die Fischerei
-im See Angeln mit Widerhaken verwenden, und zwar für:
+verwenden; Inhaber eines Sachkundenachweises dürfen für die Fischerei im
+See Angeln mit Widerhaken verwenden, und zwar für:
 – die Hegenenfischerei;
 – die Schleppangelfischerei;
 – die Fischerei mit lebenden Köderfischen.
+Art. 29
+
+Hilfsgerät
+
+Nur der Feumer oder Kescher darf als Hilfsgerät für die Fischerei gebraucht
+werden.
+
 20
 
 Ausübung der Patentfischerei – R
 
 923.12
 
-Art. 29
-Hilfsgerät
-Nur der Feumer oder Kescher darf als Hilfsgerät für die Fischerei
-gebraucht werden.
 Art. 30
 
 Köder
@@ -1043,8 +1095,12 @@ Fischarten, insbesondere Karauschen, Goldfische und Sonnenbarsche,
 sowie echte und künstliche Fisch- oder Amphibieneier als Köder zu
 verwenden.
 Art. 31
+
 b) Lebende Köder
-1 Die Verwendung von lebenden Köderfischen für den Fang von
+
+1
+
+Die Verwendung von lebenden Köderfischen für den Fang von
 Raubfischen ist nur Inhabern eines Sachkundenachweises erlaubt.
 2 Die Verwendung von lebenden Köderfischen ist nur im Broyekanal, im
 Schiffenen-, im Greyerzer-, im Lussy- und im Schwarzsee erlaubt.
@@ -1061,6 +1117,14 @@ a) mit einer Schweb-, Senk- oder Setzangel,
 b) von einem Ufer oder von einem nicht absichtlich getriebenen
 Wasserfahrzeug aus,
 c) wenn sie am Oberkiefer befestigt werden.
+Art. 32
+
+Köderfischfang
+
+1 Die Inhaber der Patente A, B, C oder F sind berechtigt, Köderfische in
+
+den Gewässern zu fangen, in denen das Fischen und der Köderfischfang
+erlaubt sind. Sie müssen über einen Sachkundenachweis verfügen.
 
 21
 
@@ -1068,18 +1132,15 @@ Ausübung der Patentfischerei – R
 
 923.12
 
-Art. 32
-Köderfischfang
-1 Die Inhaber der Patente A, B, C oder F sind berechtigt, Köderfische in
-den Gewässern zu fangen, in denen das Fischen und der Köderfischfang
-erlaubt sind. Sie müssen über einen Sachkundenachweis verfügen.
 2 Die Köderfische können mit einer Falle gefangen werden.
 3 Die Fallen müssen mit dem Namen und dem Vornamen des Eigentümers
+
 versehen sein.
 4 Jeder Fischer darf nur eine Köderfischfalle verwenden.
 5 Die Köderfischfalle kann:
-a) eine durchsichtige Flasche mit durchbohrtem Boden sein, deren Inhalt
-3 l nicht überschreitet,
+
+a) eine durchsichtige Flasche mit durchbohrtem Boden sein, deren Inhalt 3
+l nicht überschreitet,
 b) oder eine kleine Reuse von höchstens 50 cm Länge und höchstens 25
 cm Höhe und Breite oder Durchmesser.
 6 Im Greyerzer- und im Schiffenensee sowie im Broyekanal ist der
@@ -1105,6 +1166,12 @@ dem Verzehr in frischem Wasser gehältert werden müssen.
 4 Gehälterte Fisch dürfen nicht wieder ins Wasser ausgesetzt werden.
 5 Die Bestimmungen der Absätze 2–4 gelten nicht für lebende Köderfische.
 Diese dürfen durch die Hälterung jedoch nicht leiden.
+6 Fische müssen gemäss den Anforderungen der eidgenössischen
+Tierschutzverordnung vom 23. April 2008 (TSchV) (Art. 177 ff.) getötet
+werden.
+7 Der gemeinsame Gebrauch von tragbaren Behältern (Körbe, Melchtern
+usw.) zur Aufbewahrung der Fänge auf dem Fangplatz durch zwei oder
+mehrere Fischer ist verboten. Die gemeinsame Verwendung eines
 
 22
 
@@ -1112,19 +1179,11 @@ Ausübung der Patentfischerei – R
 
 923.12
 
-6
-
-Fische müssen gemäss den Anforderungen der eidgenössischen
-Tierschutzverordnung vom 23. April 2008 (TSchV) (Art. 177 ff.) getötet
-werden.
-7 Der gemeinsame Gebrauch von tragbaren Behältern (Körbe, Melchtern
-usw.) zur Aufbewahrung der Fänge auf dem Fangplatz durch zwei oder
-mehrere Fischer ist verboten. Die gemeinsame Verwendung eines
 Fischkastens ist jedoch für die Fischerei vom Wasserfahrzeug aus gestattet,
 sofern die Fischer vom selben Wasserfahrzeug aus fischen.
-8 Die von einem Wasserfahrzeug aus gefangenen Fische dürfen, solange
-sie sich darauf befinden, nicht so verstümmelt werden, dass ihre Grösse
-und Anzahl nicht mehr ermittelt werden kann.
+8 Die von einem Wasserfahrzeug aus gefangenen Fische dürfen, solange sie
+sich darauf befinden, nicht so verstümmelt werden, dass ihre Grösse und
+Anzahl nicht mehr ermittelt werden kann.
 Art. 34
 
 Fische, die wieder ins Wasser ausgesetzt werden
@@ -1149,6 +1208,7 @@ Patent und Kontrollheft
 
 das Patent und das Kontrollheft auf sich tragen.
 2 Der Inhaber des Kontrollheftes ist verpflichtet:
+
 a) jeden gefangenen Fisch sofort ins Heft einzutragen;
 b) vom ersten Fang an das Datum und den Wasserlauf, in dem er fischt,
 einzutragen;
@@ -1156,21 +1216,21 @@ c) vor Verlassen des Wasserlaufes oder des Sees, in dem die Fische
 gefangen wurden, die Gesamtzahl pro Fischart einzutragen;
 d) den Fischereiertrag der Minderjährigen, die unter seiner Aufsicht
 fischen, ins Heft einzutragen;
-
+e) dieses Heft auf Verlangen jederzeit den mit der Fischereiaufsicht
+beauftragten Personen vorzuweisen.
+3 Die Eintragungen müssen unauslöschlich und gemäss den im Kontrollheft
+enthaltenen Vorschriften ausgeführt werden.
+4 Bei Verlust des Kontrollheftes kann ein Duplikat gegen Bezahlung einer
+Gebühr von 50 Franken bezogen werden. Das neue Kontrollheft trägt den
+Aufdruck «Duplikat». Der Ersatz wird auf dem Fischereipatent vermerkt.
 23
 
 Ausübung der Patentfischerei – R
 
 923.12
 
-e) dieses Heft auf Verlangen jederzeit den mit der Fischereiaufsicht
-beauftragten Personen vorzuweisen.
-3 Die Eintragungen müssen unauslöschlich und gemäss den im
-Kontrollheft enthaltenen Vorschriften ausgeführt werden.
-4 Bei Verlust des Kontrollheftes kann ein Duplikat gegen Bezahlung einer
-Gebühr von 50 Franken bezogen werden. Das neue Kontrollheft trägt den
-Aufdruck «Duplikat». Der Ersatz wird auf dem Fischereipatent vermerkt.
 5 Ist das Kontrollheft voll, so kann der Inhaber beim Amt, das das Heft
+
 ausgestellt hat, gegen Abgabe des alten Kontrollheftes ein neues beziehen.
 Die Abgabe des neuen Kontrollheftes wird auf dem Fischereipatent
 vermerkt.
@@ -1180,26 +1240,25 @@ Fischereiwettbewerbe sind verboten, mit Ausnahme von internen
 Wettbewerben örtlicher Fischervereine. Artikel 29 des Gesetzes vom 15.
 Mai 1979 über die Fischerei bleibt vorbehalten.
 Art. 37
+
 Identitätsausweis
+
 Der Inhaber eines Fischereipatents muss bei der Ausübung der Fischerei
 einen amtlichen Identitätsausweis mit Foto auf sich tragen.
 Art. 38
+
 Massstab mit Skala
+
 Jeder Fischer ist verpflichtet, einen mit einer Skala versehenen Massstab,
 der mindestens in Zentimeter unterteilt ist, auf sich zu tragen.
 11. KAPITEL
 Strafurteile
 Art. 39
+
 Übermittlung der Strafbefehle und Urteile
-Der Untersuchungsrichter bzw. der Strafrichter übermittelt dem Amt eine
-Kopie des erlassenen Strafbefehls oder Strafurteils.
 
-24
-
-Ausübung der Patentfischerei – R
-
-923.12
-
+Die zuständige Strafbehörde übermittelt dem Amt eine Kopie des
+erlassenen Strafbefehls oder Strafurteils.
 12. KAPITEL
 Delegation der Rechtsetzung
 Art. 40
@@ -1207,14 +1266,21 @@ Art. 40
 Erneute Zulassung der Fischerei auf gewissen Abschnitten von
 Wasserläufen und Seen
 1 Wenn für die öffentliche Gesundheit keine Gefahr mehr besteht und der
-Stand der Sanierungsarbeiten der ehemaligen Deponie «La Pila» es
-erlaubt, kann die Direktion der Institutionen und der Land- und
-Forstwirtschaft anordnen, dass die Fischerei in den folgenden
-Wasserläufen und Seen wieder zugelassen ist:
+Stand der Sanierungsarbeiten der ehemaligen Deponie «La Pila» es erlaubt,
+kann die Direktion der Institutionen und der Land- und Forstwirtschaft
+anordnen, dass die Fischerei in den folgenden Wasserläufen und Seen
+wieder zugelassen ist:
 a) in der Saane, von ihrer Einmündung in den Pérolles-See bis zur Brücke
 «Pont de l’Hôtel» in Altenryf;
 b) in der Glane, unterhalb des Stauwehrs von Matelec (Sainte-Apolline);
 c) in der unteren Ärgera;
+
+24
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 d) im Pérolles-See.
 2 Gleichzeitig legt sie die Einzelheiten für die erneute Zulassung fest.
 3 Bevor sie die Fischerei in gewissen Abschnitten von Wasserläufen oder
@@ -1237,16 +1303,7 @@ Forstwirtschaft zur Abgabe von Fischen an Dritte und zum Verzehr von
 Fischen bleiben für Fische, die in den folgenden Gewässern gefangen
 wurden, vorbehalten:
 – in der Saane unterhalb des Schiffenensees,
-
-25
-
-Ausübung der Patentfischerei – R
-
-923.12
-
-–
-
-in der Saane oberhalb der Neiglen-Hängebrücke bis unterhalb des
+– in der Saane oberhalb der Neiglen-Hängebrücke bis unterhalb des
 Absturzes der Schleusen des Stauwehrs der Magerau am linken Ufer
 und bis zum Tennisplatz der Magerau am rechten Ufer,
 – in der Saane oberhalb der Brücke «Pont de l’Hôtel» in Altenryf bis zur
@@ -1258,6 +1315,12 @@ Beauregard,
 2 Sie werden allen Bezügern eines Patents abgegeben.
 Art. 43 Inkrafttreten
 Dieses Reglement tritt am 1. Januar 2010 in Kraft.
+
+25
+
+Ausübung der Patentfischerei – R
+
+923.12
 
 Genehmigung
 Die Artikel 5, 20, 22, 23 Abs. 6 und 24–34 dieses Reglements sind vom
