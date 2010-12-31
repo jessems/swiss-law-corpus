@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.7"
 title: "RÈGLEMENT relatif à la perception échelonnée des impôts des personnes physiques"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/102715/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/102724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19872"
 format: "pdf"
 ---
 
-Adopté le 22.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2007 (en vigueur)
+Adopté le 22.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2013 (en vigueur)
 
 RÈGLEMENT
 relatif à la perception échelonnée des impôts des personnes physiques
@@ -22,59 +22,42 @@ du 22 novembre 2006
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu les articles 217, 217a, 218, 222, 223, 224, 225, 226, 227, 230, 239 et 240 de la loi du 4 juillet 2000 sur les impôts directs
-A
-cantonaux (LI)
+cantonaux (LI) A
 vu le préavis du Département des finances
 arrête
 
 Art. 1
-
 Objet de la perception échelonnée
-
 1
-
 La perception échelonnée a pour objet l'impôt sur le revenu et l'impôt sur la fortune des personnes physiques (ci-après :
 l'impôt).
 Art. 2
-
 Contribuables
-
 1
-
 Les personnes physiques qui sont imposables dans le canton - y compris les contribuables imposés d'après la dépense (art.
-A
-15 LI ) - sont soumises à la perception échelonnée de l'impôt.
+15 LI A) - sont soumises à la perception échelonnée de l'impôt.
 2
 
 Font exception à la perception échelonnée de l'impôt les contribuables imposés à la source ou sur le salaire desquels une
 retenue à la source est opérée. Ils peuvent être soumis à la perception échelonnée de l'impôt pour la part de leur revenu qui
 ne fait pas l'objet d'une retenue à la source.
 Art. 3
-
 Autorité compétente
-
 1
-
-La perception définitive de l'impôt est de la compétence de l'Office d'impôt de district du for fiscal du contribuable (art. 18
-A
-LI ) au 31 décembre de l'année pour laquelle l'impôt est dû ou à la date de fin d'assujettissement.
+La perception définitive de l'impôt est de la compétence de l'Office d'impôt de district du for fiscal du contribuable (art.
+18 LI A) au 31 décembre de l'année pour laquelle l'impôt est dû ou à la date de fin d'assujettissement.
 Art. 4
-1
-
 Tranches : échéances
-
+1
 Dès la période fiscale 2007, douze tranches égales sont dues et échues le 1er de chaque mois de janvier à décembre.
-
 2
 
 Pour les neuf tranches des années 2004 à 2006, les échéances ressortant du règlement du 16 mars 2005 relatif à la
-A
-perception échelonnée des impôts des personnes physiques demeurent applicables.
+perception échelonnée des impôts des personnes physiques Ademeurent applicables.
 3
 
 Pour les trois tranches des années antérieures à 2004, les échéances ressortant du règlement du 28 janvier 2004 relatif à la
-B
-perception échelonnée des impôts des personnes physiques demeurent applicables.
+perception échelonnée des impôts des personnes physiques Bdemeurent applicables.
 4
 
 Les contribuables domiciliés à l'étranger, qui ne sont que partiellement assujettis à l'impôt dans le canton (art. 4, al. 1 LI
@@ -83,33 +66,25 @@ de l'article 6.
 C
 
 5
-6
 
 Les tranches doivent être payées dans les trente jours dès leur échéance.
+
+6
+
 Les tranches non échues à la date de fin d'assujettissement sont annulées; l'impôt est alors échu.
 
 Art. 5
-1
-
 Terme général d'échéance
-A
-
-Le terme général d'échéance est fixé par la loi annuelle d'impôt . A cette date, la différence entre le montant d'impôt
+1
+Le terme général d'échéance est fixé par la loi annuelle d'impôt A. A cette date, la différence entre le montant d'impôt
 arrêté selon la taxation, déjà notifiée ou non, et celui facturé au titre des tranches est échue.
 2
 
 En cas de fin d'assujettissement, le terme d'échéance est fixé à la date de notification du décompte final lorsqu'il est établi
 avant la date retenue à l'alinéa 1.
-
-642.11.7
 Art. 6
-
-R. perception échelonnée des personnes physiques
-
 Fixation des tranches
-
 1
-
 Les tranches sont fixées sur la base de la dernière taxation ou du montant probable de l'impôt dû pour l'année fiscale en
 cours. Le Conseil d'Etat peut décider d'adapter, dans leur ensemble, le montant des tranches de l'année en cours à
 l'évolution des revenus ou aux incidences de modifications législatives sur la charge fiscale.
@@ -125,35 +100,31 @@ revenu présumé et de la fortune estimée.
 
 A défaut d'indications suffisantes, l'autorité fiscale peut procéder d'office à une estimation du montant des tranches.
 
+642.11.7
+
+R. perception échelonnée des personnes physiques
+
 Art. 7
-
 Impôt anticipé supputé
-
 1
-
 Le contribuable est libéré du paiement des tranches jusqu'à concurrence de 80 % de l'impôt fédéral anticipé sur les
 rendements ordinaires dont il a obtenu l'imputation l'année fiscale précédente. Ce montant est réparti de manière égale sur
 les tranches.
 2
 
-Pour la prise en compte provisoire de l'impôt anticipé dans le calcul des tranches 2003 et 2004, les dispositions transitoires
+Pour la prise en compte provisoire de l'impôt anticipé dans le calcul des tranches 2003 et 2004, les dispositions
+transitoires du règlement du 28 janvier 2004 relatif à la perception échelonnée des impôts des personnes physiques
 A
-du règlement du 28 janvier 2004 relatif à la perception échelonnée des impôts des personnes physiques demeurent
-applicables.
+demeurent applicables.
 Art. 8
-1
-
 Facturation des tranches
-
+1
 Les tranches sont facturées en un lot avant l'échéance de la première tranche (art. 4).
-
 2
 
 Pour les tranches 2005, la facturation s'effectue sitôt connue l'issue des référendums déposés contre l'un, l'autre ou les
 deux décrets suivants : le décret du 22 décembre 2004 modifiant pour l'année 2005 la loi du 4 juillet 2000 sur les impôts
-A
-B
-directs cantonaux et le décret du 21 décembre 2004 relatif à un impôt extraordinaire sur la fortune .
+directs cantonaux Aet le décret du 21 décembre 2004 relatif à un impôt extraordinaire sur la fortune B.
 3
 
 Pour le nouveau contribuable, la facturation s'effectue sitôt que l'autorité fiscale fixe l'impôt probable. L'impôt probable
@@ -165,11 +136,8 @@ acompte unique doit être payé dans les trente jours.
 Il n'est pas facturé de tranche dont le montant, après déduction d'un éventuel impôt anticipé supputé, est inférieur à celui
 correspondant au minimum de perception fixé par le Conseil d'Etat.
 Art. 9
-
 Demande de modification des tranches
-
 1
-
 L'autorité fiscale peut modifier une ou plusieurs tranches sur demande du contribuable établissant au moyen de la formule
 officielle que le montant d'impôt de la période fiscale en cours sera sensiblement inférieur ou supérieur à celui des tranches.
 2
@@ -177,11 +145,8 @@ officielle que le montant d'impôt de la période fiscale en cours sera sensible
 Si la diminution des tranches ne se révèle pas justifiée après taxation, le calcul d'intérêts moratoires sur la différence
 impayée, mais au maximum jusqu'à concurrence des tranches facturées initialement, est réservé.
 Art. 10
-
 Relevé de compte/ versement volontaire
-
 1
-
 Un relevé de compte à caractère purement informatif peut être envoyé au contribuable soumis à la perception échelonnée
 de l'impôt au début de l'année civile suivant la période fiscale. Ce relevé fait état des tranches facturées pour cette période
 fiscale et des versements enregistrés au jour de son établissement; il ne contient pas de décompte d'intérêts.
@@ -190,11 +155,8 @@ fiscale et des versements enregistrés au jour de son établissement; il ne cont
 Un moyen de paiement permettant d'effectuer un versement volontaire en vue du règlement de la différence entre le
 montant d'impôt qui sera arrêté selon la taxation et celui facturé au titre des tranches lui est joint.
 Art. 11
-
 Intérêts moratoires sur tranches
-
 1
-
 Après taxation, un intérêt moratoire au taux fixé par le Conseil d'Etat est calculé, sur les tranches impayées, dès la fin du
 délai de paiement de la tranche jusqu'au décompte final et, sur les tranches payées tardivement, dès la fin du délai de
 paiement de la tranche jusqu'au paiement.
@@ -207,19 +169,11 @@ décision de taxation.
 
 Le relevé des intérêts moratoires sur tranches est établi par le décompte final.
 
-Impôts cantonaux sur le revenu et la fortune
-
 Art. 12
-
-642.11.7
-
 Intérêts rémunératoires
-
 1
-
 Les tranches acquittées par des versements effectués avant les échéances fixées à l'article 4 portent intérêt au taux fixé par
-A
-le Conseil d'Etat (art. 223, al. 2 LI ).
+le Conseil d'Etat (art. 223, al. 2 LI A).
 2
 
 Les versements supplémentaires effectués volontairement par le contribuable avant le terme d'échéance (art. 5) bénéficient
@@ -233,11 +187,8 @@ Conseil d'Etat est calculé sur le montant excédentaire, du paiement au terme g
 Le relevé des intérêts rémunératoires est établi par le décompte final.
 
 Art. 13
-
 Intérêts compensatoires
-
 1
-
 Les intérêts compensatoires en faveur de l'Etat sont calculés sur la différence entre le montant d'impôt arrêté selon la
 taxation et celui facturé au titre des tranches. Ces intérêts courent du terme général d'échéance au décompte final. Les
 versements et les transferts de crédits sont pris en compte.
@@ -246,20 +197,22 @@ versements et les transferts de crédits sont pris en compte.
 Les intérêts compensatoires en faveur du contribuable sont calculés sur le montant payé en trop. Ces intérêts courent du
 terme général d'échéance, ou du paiement si ce dernier intervient après le terme général d'échéance, au décompte final. Les
 versements et les transferts de crédits sont pris en compte.
+
+Impôts cantonaux sur le revenu et la fortune
+
+642.11.7
+
 3
 
-Le Conseil d'Etat arrête les seuils au-dessous desquels les intérêts compensatoires ne sont pas réclamés respectivement pas
-versés.
+Le Conseil d'Etat arrête les seuils au-dessous desquels les intérêts compensatoires ne sont pas réclamés respectivement
+pas versés.
 4
 
 Le relevé des intérêts compensatoires est établi par le décompte final.
 
 Art. 14
-
 Imputation de l'impôt anticipé
-
 1
-
 La mise en compte définitive de l'impôt fédéral anticipé, dont la demande de remboursement a été déposée dans les délais
 prescrits, s'opère dans le décompte final notifié au contribuable pour la période fiscale correspondant à l'année civile au
 cours de laquelle le rendement assujetti à l'impôt fédéral anticipé est échu.
@@ -268,43 +221,34 @@ cours de laquelle le rendement assujetti à l'impôt fédéral anticipé est éc
 L'impôt anticipé pris en compte provisoirement dans le calcul des tranches est déterminé conformément à l'article 7.
 
 Art. 15
-1
-
 Notification du décompte final
-
+1
 En règle générale, le décompte final est notifié au contribuable au cours de l'année civile qui suit la période fiscale.
-
 2
 
 Le décompte final est établi sur la base de la décision de taxation, des versements et transferts de crédits enregistrés, des
 intérêts compensatoires, des intérêts rémunératoires ou moratoires et fixe le solde en faveur du contribuable ou de l'Etat,
 compte tenu de l'imputation de l'impôt anticipé.
 Art. 16
-
 Solde en faveur de l'Etat établi par le décompte final
-
 1
-
 Le solde des créances fiscales, établi par le décompte final, doit être payé dans les trente jours dès sa notification, mais au
 plus tôt dans les trente jours dès le terme général d'échéance.
 2
 
 En cas de non-paiement ou de paiement tardif, un intérêt moratoire est calculé sur le solde en capital au taux fixé par le
-A
-Conseil d'Etat (art. 223, al. 1 LI ).
+Conseil d'Etat (art. 223, al. 1 LI A).
 3
 
 En cas de fin d'assujettissement (art. 5, al. 2), le solde des créances fiscales doit être payé dans les trente jours dès la
 notification du décompte final.
+Solde en faveur du contribuable établi par le décompte final 1
+a) Mise en compte
+1
+Le solde en capital et intérêts en faveur du contribuable établi par le décompte final est porté en diminution de toute
+facture impayée échue, à défaut des tranches de l'année en cours. L'alinéa 3 s'applique pour le surplus.
 Art. 17
 
-Solde en faveur du contribuable établi par le décompte final
-a) Mise en compte
-
-1
-
-Le solde en capital et intérêts en faveur du contribuable établi par le décompte final est porté en diminution du prochain
-décompte final ou des tranches de l'année en cours et, si nécessaire, de l'année suivante.
 2
 
 Seul le solde en capital porte intérêt.
@@ -322,66 +266,58 @@ d'impôt fédéral direct.
 
 Le Conseil d'Etat arrête le seuil de remboursement. Les alinéas 1 et 2 s'appliquent à tout montant inférieur à ce seuil.
 
-642.11.7
 Art. 18
+Remboursement d'avances
 1
+Le contribuable peut demander en tout temps le remboursement de ses avances.
 2
+
+L'article 17, alinéas 4 et 5 est applicable.
+
 3
+
+Le montant en capital à rembourser porte intérêt au taux fixé par le Conseil d'Etat.
+
 4
 
-R. perception échelonnée des personnes physiques
-
-Remboursement d'avances
-
-Le contribuable peut demander en tout temps le remboursement de ses avances.
-L'article 17, alinéas 4 et 5 est applicable.
-Le montant en capital à rembourser porte intérêt au taux fixé par le Conseil d'Etat.
 Lorsqu'elle procède au remboursement, l'autorité compétente l'effectue dans les trente jours.
 
 Art. 19
-
 Restitution des tranches en cas de transfert du domicile en Suisse
-
 1
-
 En cas de transfert du domicile au regard du droit fiscal à l'intérieur de la Suisse en cours de période fiscale, l'autorité
 compétente ne rembourse au contribuable le montant des tranches payées qu'après remise par ce dernier d'une attestation
 selon laquelle il est inscrit au rôle des contribuables du canton du nouveau domicile. Le maintien d'un assujettissement
-A
-limité (art. 4, al. 1 LI ) est réservé.
+limité (art. 4, al. 1 LI A) est réservé.
 2
 
 Les articles 17, alinéa 4 et 18, alinéa 3 sont applicables.
 
 Art. 20
-1
-
 Montants à restituer à des époux vivant en ménage commun
-
+1
 Les montants à restituer peuvent être remboursés à l'un ou l'autre des époux vivant en ménage commun.
-
 2
 
 Le remboursement n'intervient qu'à défaut de compensation possible avec une créance fiscale cantonale, communale ou
 d'impôt fédéral direct des deux époux.
 Art. 21
-
 Epoux séparés ou divorcés : répartition des tranches payées
-
 1
-
 En cas de divorce ou de séparation durable, les tranches qui ont été perçues auprès d'époux vivant en ménage commun
 sont créditées par moitié au compte de chaque époux au titre des tranches nouvellement calculées (art. 6, al. 2).
+
+642.11.7
+
+R. perception échelonnée des personnes physiques
+
 2
 
 L'autorité fiscale peut procéder à une répartition différente si les époux présentent conjointement une demande dans le
 délai imparti.
 Art. 22
-
 Autres montants à restituer à des époux séparés ou divorcés
-
 1
-
 Les montants à restituer, qui ont été perçus auprès d'époux vivant en ménage commun, sont remboursés par moitié à
 chacun des époux en cas de divorce ou de séparation durable. L'autorité fiscale peut procéder à un remboursement différent
 si les époux présentent conjointement une demande dans le délai imparti.
@@ -396,24 +332,16 @@ Les créances qui ne concernent qu'un époux ne peuvent être compensées qu'ave
 4
 
 En cas de compensation avec une créance d'impôt fédéral direct, les règles sur la responsabilité des époux ne vivant pas en
-A
-ménage commun (art. 13, al. 2 de la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct, LIFD ) sont réservées.
+ménage commun (art. 13, al. 2 de la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct, LIFD A) sont réservées.
 Art. 23
-
 Partenaires enregistrés
-
 1
-
-Les dispositions des articles 6, alinéa 2, 20, alinéas 1 et 2, 21, alinéas 1 et 2, et 22 s'appliquent par analogie aux partenaires
-enregistrés.
+Les dispositions des articles 6, alinéa 2, 20, alinéas 1 et 2, 21, alinéas 1 et 2, et 22 s'appliquent par analogie aux
+partenaires enregistrés.
 Art. 24
-1
-
 Décompte intermédiaire
-A
-
-Il peut être établi un décompte intermédiaire sur la base d'un calcul provisoire de l'impôt (art. 217a, al. 6 LI ).
-
+1
+Il peut être établi un décompte intermédiaire sur la base d'un calcul provisoire de l'impôt (art. 217a, al. 6 LI A).
 2
 
 Le décompte intermédiaire est antérieur à la décision de taxation et au décompte final. Il informe le contribuable sur sa
@@ -423,60 +351,44 @@ situation fiscale provisoire pour la période fiscale en cause et ne contient pa
 Les voies de droit ne sont pas ouvertes contre le décompte intermédiaire.
 
 Art. 25
-1
-
 Facilités de paiement
-
+1
 A la demande du contribuable établissant que le recouvrement des tranches dans les délais prévus doit entraîner de réelles
 difficultés pour lui, l'autorité fiscale peut prolonger le délai de paiement ou autoriser un paiement échelonné d'une ou
-A
-plusieurs tranches. Elle peut également renoncer à l'intérêt de retard et à l'intérêt compensatoire (art. 230 LI ).
-
-642.11.7
-
-Impôts cantonaux sur le revenu et la fortune
-
+plusieurs tranches. Elle peut également renoncer à l'intérêt de retard et à l'intérêt compensatoire (art. 230 LI A).
 Art. 26
+Perception par l'Etat de l'impôt communal
 1
+Lorsque l'Etat perçoit l'impôt communal, l'autorité compétente est celle définie à l'article 3.
 2
 
-Lorsque l'Etat perçoit l'impôt communal, l'autorité compétente est celle définie à l'article 3.
 Les impôts cantonaux et communaux sont perçus globalement.
 
 Art. 27
-1
-
-A
-
-Abrogation
-
-Le règlement du 16 mars 2005 relatif à la perception échelonnée des impôts des personnes physiques est abrogé.
-
-Art. 29
-1
-
 Recours
-
-Les recours formés conformément à l'article 239 LI sont adressés à l'autorité fiscale qui a pris la décision attaquée.
-
-Art. 28
 1
-
-Perception par l'Etat de l'impôt communal
-
+Les recours formés conformément à l'article 239 LI Asont adressés à l'autorité fiscale qui a pris la décision attaquée.
+Art. 28
+Abrogation
+1
+Le règlement du 16 mars 2005 relatif à la perception échelonnée des impôts des personnes physiques est abrogé.
+Art. 29
 Entrée en vigueur
-
+1
 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2007.
-
-642.11.7
 
 Tableau des modifications ( RPEPP )
 
+642.11.7
+
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2013
 
 Règlement relatif à la perception échelonnée des impôts des
 personnes physiques (RPEPP)
+
+642.11.7-01
+
 du 22.11.2006
 
 (RA/FAO 08.12.2006)
@@ -484,6 +396,54 @@ du 22.11.2006
 ev le 01.01.2007
 
 (RA/FAO 08.12.2006)
+
+modif. en
+
+(RA/FAO 28.01.2011)
+
+ev le 01.01.2011
+
+(RA/FAO 28.01.2011)
+
+bloc le 19.01.2011
+Actes liés
+Art.
+17
+
+Alinéa(s)
+1
+
+642.11.7-02
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 14.12.2012)
+
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 14.12.2012)
+
+bloc le 05.12.2012
+Actes liés
+Art.
+17
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 642.11.7
 
