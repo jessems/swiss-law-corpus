@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.0"
 title: "Loi d'application de la loi fédérale sur les denrées alimentaires et les objets usuels"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/53879/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10131"
 format: "pdf"
 ---
@@ -16,15 +16,16 @@ juin
 
 Loi
 d'application de la loi fédérale
-sur les denrées alimentaires et les objets usuels
+sur les denrées alimentaires et les objets usuels (LA-LDAI)
 
 Etat au
 er
-1 juin 2005
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 9 octobre
-19921);
+vu la loi fédérale sur les denrées alimentaires et les objets usuels, du
+1)
+9 octobre 1992 ;
 vu les ordonnances d'exécution de ladite loi, du 1er mars 19952);
 sur la proposition du Conseil d'Etat, du 10 mai 1995,
 décrète:
@@ -33,9 +34,9 @@ CHAPITRE PREMIER
 But
 But
 
-Article premier La présente loi a pour but de déterminer les modalités
+Article premier3) La présente loi a pour but de déterminer les modalités
 d'application dans le canton de la loi fédérale sur les denrées alimentaires et
-les objets usuels (ci-après: loi fédérale ou LDA).
+les objets usuels (ci-après: loi fédérale ou LDAI).
 
 CHAPITRE 2
 Organisation
@@ -43,7 +44,9 @@ Section 1: Autorités
 Compétences
 I. Conseil d'Etat
 
-Art. 2 1Le Conseil d'Etat prend les mesures d'exécution qu'implique la
+1
+
+Art. 2 Le Conseil d'Etat prend les mesures d'exécution qu'implique la
 présente loi ainsi que celles que la loi fédérale confère aux cantons.
 2
 
@@ -52,40 +55,52 @@ Il exerce la haute surveillance, sous réserve du droit fédéral.
 Organes
 d'exécution
 
-Art. 33) Le contrôle des denrées alimentaires et des objets usuels est exercé
+Art. 34) Le contrôle des denrées alimentaires et des objets usuels est exercé
 par:
 a) le département désigné par le Conseil d'Etat (ci-après: le département);
-b) le service de la consommation et le service vétérinaire cantonal.
+b) le service de la consommation et des affaires vétérinaires (ci-après: le
+service).
 2
 
 Les organes d'exécution mentionnés à l'alinéa 1 peuvent déléguer l'exécution
 de certaines tâches d'inspection à des contrôleurs rattachés à d'autres
 collectivités publiques.
-II. Département
 
-Art. 4 1Le département veille à l'exécution par ses services de la législation
-fédérale et cantonale.
+o
 
-FO 1995 No 51
+FO 1995 N 51
 1)
 RS 817.0
 2)
 RS 817.02
 3)
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+4)
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005 et L du 2
+er
+novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
 1
 
 806.0
+II. Département
+
+1
+
+Art. 4 Le département veille à l'exécution par ses services de la législation
+fédérale et cantonale.
 2
 
 Il exerce toutes les tâches de compétence cantonale qui ne sont pas
 attribuées à une autre autorité.
 Principes
 
-Art. 54)
+5)
 
 1
+
+Art. 5
 
 Incombent au service de la consommation:
 
@@ -118,7 +133,12 @@ organes d'exécution.
 Service de la
 consommation
 
-Art. 65) 1Le service de la consommation est placé sous la direction du
+6)
+
+1
+
+Art. 6
+Le service de la consommation est placé sous la direction du
 chimiste cantonal.
 2
 
@@ -152,20 +172,23 @@ cantonal
 Le service vétérinaire cantonal est placé sous la direction du
 vétérinaire cantonal.
 
+5)
+6)
+
+2
+
+er
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+
+806.0
 2
 
 Avec le concours du vétérinaire cantonal et des contrôleurs des viandes, le
 vétérinaire dirigeant assure:
 – l'inspection et le contrôle de la détention et de l'abattage du bétail;
-4)
-5)
-
-2
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-
-806.0
 – le contrôle des viandes;
 – la coordination de l'activité des contrôleurs.
 3
@@ -180,7 +203,7 @@ technique ou d'organisation.
 Délégation de
 compétences
 
-Art. 86) 1La délégation de tâches conformément à l'article 3, alinéa 2, se fait
+Art. 87) 1La délégation de tâches conformément à l'article 3, alinéa 2, se fait
 sur la base de mandats de prestations.
 2
 
@@ -191,14 +214,16 @@ décisions en application de ces législations.
 Contrôleurs-euses
 des viandes
 
-Art. 97) Le département désigne un nombre suffisant de contrôleurs-euses
+Art. 98) Le département désigne un nombre suffisant de contrôleurs-euses
 des viandes.
 
 Section 2: Mesures
 Mise en garde du
 public
 
-Art. 10 1Lorsque le chimiste cantonal ou le vétérinaire cantonal constatent
+1
+
+Art. 10 Lorsque le chimiste cantonal ou le vétérinaire cantonal constatent
 que des denrées alimentaires, des objets usuels ou des viandes présentant un
 danger pour la santé ont été distribuées à un nombre indéterminé de
 consommateurs et si les circonstances l'exigent, ils en informent le public et le
@@ -219,8 +244,8 @@ d'entreprises
 Art. 11 1Les personnes chargées du contrôle des denrées alimentaires et des
 objets usuels ainsi que des viandes sont compétentes pour ordonner la
 fermeture immédiate de commerces et entreprises de denrées alimentaires et
-d'objets usuels ou d'établissements publics, lorsque les conditions qui y règlent
-présentent un danger direct et important pour la santé publique.
+d'objets usuels ou d'établissements publics, lorsque les conditions qui y
+règlent présentent un danger direct et important pour la santé publique.
 2
 
 Le vétérinaire dirigeant est compétent pour ordonner, aux conditions définies
@@ -234,37 +259,42 @@ vétérinaire cantonal.
 
 L'autorisation d'exploiter un abattoir est délivrée par le Conseil d'Etat.
 
+7)
+8)
+
+er
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 juin 2005
+
+3
+
+806.0
 3
 
 Sous réserve du droit fédéral, le Conseil d'Etat arrête les conditions
 auxquelles l'autorisation d'exploiter est subordonnée.
 
-6)
-7)
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1er juin 2005
-
-3
-
-806.0
 Section 3: Dispositions diverses
 Formation du
 personnel de
 contrôle
 
-Art. 13 1Le département détermine, sous réserve du droit fédéral, la formation
-dont doivent jouir les personnes chargées du contrôle des denrées
+1
+
+Art. 13 Le département détermine, sous réserve du droit fédéral, la
+formation dont doivent jouir les personnes chargées du contrôle des denrées
 alimentaires, des objets usuels et des viandes.
 2
 
 Il organise leur formation initiale et leur formation continue. Il définit la nature
 et la durée des cours de formation continue et peut en rendre la fréquentation
 obligatoire.
-Analyses pour des
+Analyses pour des Art. 149)
 tiers
 
-Art. 148) Le service de la consommation et le service vétérinaire cantonal
+Le service de la consommation et le service vétérinaire cantonal
 peuvent effectuer des analyses à la demande de tiers ou de collectivités
 publiques.
 
@@ -272,9 +302,14 @@ Qualité du
 personnel de
 contrôle
 
-Art. 15 1Dans l'exercice de leurs fonctions, les personnes chargées de
+10)
+
+1
+
+Art. 15
+Dans l'exercice de leurs fonctions, les personnes chargées de
 l'exécution du contrôle des denrées alimentaires, des objets usuels et des
-viandes ont la qualité de fonctionnaires de la police judiciaire.
+viandes ont la qualité d'agents ou d'agentes de la police judiciaire.
 2
 
 Elles sont assermentées par le chef du département.
@@ -294,7 +329,7 @@ CHAPITRE 3
 Financement
 Frais
 
-Art. 189) 1L'Etat supporte les frais engendrés par le contrôle des denrées
+Art. 1811) 1L'Etat supporte les frais engendrés par le contrôle des denrées
 alimentaires, des objets usuels et des viandes.
 2
 
@@ -313,18 +348,23 @@ Sont toutefois soumis à la perception d'un émolument:
 – les contrôles ayant donné lieu à contestation;
 – les prestations et les contrôles spéciaux, non effectués d'office et ayant
 occasionné plus de travail que les contrôles habituels;
-– les autorisations;
-– les analyses effectuées à la demande de tiers.
-
-8)
 9)
+
+er
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+11)
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+10)
 
 4
 
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-
 806.0
+– les autorisations;
+– les analyses effectuées à la demande de tiers.
 3
 
 Le Conseil d'Etat fixe les émoluments dans les limites du cadre tarifaire arrêté
@@ -332,60 +372,23 @@ par la Confédération.
 
 CHAPITRE 4
 Dispositions pénales
-Dénonciations et
-avertissement
+Art. 2012)
+Ordonnances
+pénales
 
-Art. 20 1Les organes d'exécution dénoncent au ministère public les
-infractions aux prescriptions du droit sur les denrées alimentaires et objets
-usuels qu'ils sont amenés à constater.
+13)
+
+1
+
+Art. 21
+Lorsqu'il constate une infraction prévue à l'article 48 LDAl, le
+service notifie au contrevenant une ordonnance pénale condamnant celui-ci à
+une amende de 40.000 francs au plus.
 2
 
-Dans les cas de peu de gravité, les organes d'exécution peuvent renoncer à
-dénoncer le responsable et lui infliger un avertissement.
-Amende
-administrative
-I. Principe
-
-Art. 21 1Lorsqu'il constate une infraction à l'article 48 LDA et s'il estime que
-les faits sont suffisamment établis, le chimiste cantonal peut, au lieu de le
-dénoncer, notifier au contrevenant une ordonnance pénale condamnant celuici à une amende de 20.000 francs au plus.
-2
-
-Sauf disposition contraire de la présente loi, les articles 11 à 15 du code de
-procédure pénale sont alors applicables par analogie.
-II. Forme
-
-Art. 22 1L'ordonnance pénale mentionne l'identité du contrevenant, les faits
-de la prévention, leur qualification légale, le montant de l'amende, le montant
-et la répartition des frais.
-2
-
-Elle indique les voies et délai d'opposition, en précisant que l'ordonnance
-devient exécutoire à défaut d'opposition.
-3
-
-Elle est signifiée au contrevenant sous pli recommandé avec accusé de
-réception.
-III. Opposition
-
-Art. 2310) 1Dans les vingt jours à compter de la signification, le contrevenant
-peut faire opposition à l'ordonnance pénale par une déclaration écrite.
-2
-
-L'opposition doit être adressée au service de la consommation.
-
-IV. Transmission
-
-Art. 24 1En cas d'opposition à une ordonnance pénale, le chimiste cantonal
-transmet le dossier de la cause au ministère public.
-2
-
-Si l'opposition est tardive ou irrégulière, le ministère public la déclare
-irrecevable.
-3
-
-Si l'opposition est recevable, il procède conformément aux articles 7 et
-suivants du code de procédure pénale.
+Dans les cas de peu de gravité, le service peut renoncer à la poursuite
+pénale.
+Art. 22 à 2414)
 
 CHAPITRE 5
 Voies de droit
@@ -395,19 +398,12 @@ Art. 25 Les décisions rendues par les organes d'exécution en application des
 législations fédérale et cantonale peuvent faire l'objet d'une opposition, puis
 d'un recours.
 
-10)
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-
-5
-
-806.0
 Opposition
 
-Art. 26 1Les décisions de contestation d'une marchandise (art. 28 LDA),
-d'autres contestations (art. 29 LDA) ou ordonnant des mesures provisionnelles
-(art. 30 LDA) peuvent faire l'objet d'une opposition écrite auprès de l'autorité
-qui a rendu la décision.
+Art. 26 1Les décisions de contestation d'une marchandise (art. 28 LDAI),
+d'autres contestations (art. 29 LDAI) ou ordonnant des mesures
+provisionnelles (art. 30 LDAI) peuvent faire l'objet d'une opposition écrite
+auprès de l'autorité qui a rendu la décision.
 2
 
 Le délai d'opposition est de cinq jours.
@@ -418,18 +414,43 @@ L'opposant supportera les frais de la procédure de réexamen si son résultat
 lui est défavorable.
 Recours
 
-Art. 27 1Les décisions des organes d'exécution rendues sur opposition
-peuvent faire l'objet d'un recours au département puis au Tribunal administratif,
+Art. 2715) 1Les décisions des organes d'exécution rendues sur opposition
+peuvent faire l'objet d'un recours au département puis au Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 197911).
+du 27 juin 197916).
 2
 
 En dérogation à l'article 34 LPJA, le délai de recours est de:
 
 – cinq jours s'il s'agit d'une décision prise dans le cadre de l'inspection des
-animaux avant ou après abattage (art. 26, 28 et 30 LDA);
+animaux avant ou après abattage (art. 26, 28 et 30 LDAI);
 – dix jours s'il s'agit d'une décision prise dans le cadre du contrôle des
-denrées alimentaires (art. 24 et 28 à 30 LDA).
+denrées alimentaires (art. 24 et 28 à 30 LDAI).
+12)
+
+er
+
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+14)
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+15)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+16)
+RSN 152.130
+13)
+
+5
+
+806.0
+3
+
+Les décisions prises par le Conseil d'Etat en application de l'article 12, alinéa
+2 peuvent faire l'objet d'un recours au Tribunal cantonal, conformément à la
+LPJA.
 
 CHAPITRE 6
 Dispositions finales
@@ -456,8 +477,4 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 23 août 1995.
 L'entrée en vigueur est fixée avec effet au 1er septembre 1995.
 
-11)
-
 6
-
-RSN 152.130
