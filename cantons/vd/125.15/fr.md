@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "125.15"
 title: "LOI d'application du concordat du 15 novembre 2007 instituant des mesures contre la violence lors de manifestations sportives"
 lang: "fr"
-version: "2010-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c009e57f-642a-4da4-b581-c7d61c4c55d1/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d2c7d4a2-fa6c-495d-8286-52b739cea9cb/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24234"
 format: "portal-html"
 ---
@@ -65,9 +65,9 @@ décrète
 
 <sup>5</sup> Le Conseil d'Etat édicte la procédure de saisie et les règles concernant la confiscation et la destruction du matériel séquestré.
 
-###### Art. 5 Juge d'instruction[^4]
+###### Art. 5 Tribunal des mesures de contrainte[^4]
 
-<sup>1</sup> Le juge d'instruction de l'arrondissement où la personne est gardée à vue est compétent pour vérifier si la garde à vue est conforme à la loi (art. 8, al. 5 du concordat[^1] ).
+<sup>1</sup> Le Tribunal des mesures de contrainte est compétent pour vérifier si la garde à vue est conforme à la loi (art. 8, al. 5 du concordat).
 
 ###### Art. 6 Procédure applicable aux mineurs
 
