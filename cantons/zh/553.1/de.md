@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "553.1"
 title: "Kantonale Lotterieverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/553.1-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/553.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21834"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -147,7 +147,7 @@ Ausgenommen von diesen Vorschriften sind die von der Interkantonalen Landeslotte
 
 ###### § 23
 
-Übertretungen von Vorschriften dieser Verordnung und von Verfügungen der ausführenden Organe, für welche die Bundeserlasse keine Strafen vorsehen, werden mit Polizeibusse bis zu Fr. 1000 bestraft.
+Übertretungen von Vorschriften dieser Verordnung und von Verfügungen der ausführenden Organe, für welche die Bundeserlasse keine Strafen vorsehen, werden mit Busse[^10] bis zu Fr. 1000 bestraft.
 
 ###### § 24
 
@@ -159,7 +159,7 @@ Die Sicherheitsdirektion[^5] wird mit dem Vollzug beauftragt.
 
 ###### § 26
 
-<sup>1</sup> Diese Verordnung tritt mit ihrer Bekanntmachung im Amtsblatt[^10] in Kraft.
+<sup>1</sup> Diese Verordnung tritt mit ihrer Bekanntmachung im Amtsblatt[^11] in Kraft.
 
 <sup>2</sup> Die Verordnung betreffend das Lotteriewesen, das Spielen und die gewerbsmässigen Wetten vom 14. Juni 1924 wird dadurch aufgehoben.
 
@@ -172,4 +172,5 @@ Die Sicherheitsdirektion[^5] wird mit dem Vollzug beauftragt.
 [^7]: Fassung gemäss RRB vom 2. Februar 2000 (OS 56, 73). In Kraft seit 1. April 2000.
 [^8]: Aufgehoben durch RRB vom 2. Februar 2000 (OS 56, 73). In Kraft seit 1. April 2000.
 [^9]: Erster Satz aufgehoben durch RRB vom 7. Mai 1986 (OS 49, 614). In Kraft seit 1. Juni 1986.
-[^10]: 28. Juni 1932.
+[^10]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 802; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^11]: 28. Juni 1932.
