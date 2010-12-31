@@ -3,13 +3,12 @@ jurisdiction: "BL"
 number: "934.12"
 title: "Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kantons Basel-Landschaft"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/13601/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/13602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3298"
 format: "pdf"
 ---
 
-1
 Erlasstitel
 
 Vereinbarung
@@ -35,9 +34,11 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2009
+1. Januar 2011 (rückwirkend)
 
-Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+
+1
 
 934.12
 
@@ -81,7 +82,7 @@ GS 33.1122
 Fassung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
 GS 33.1122, SGS 934.11
 
-83 - 1.9.2009
+87 - 1.9.2011
 
 2
 
@@ -123,7 +124,6 @@ gemäss ihrer Gebietszuteilung.
 
 §5
 Tarifierung
-1
 Die Rechnungsstellung für alle durchgeführten Transporte, behördlich angeordnete Anlässe sowie Katastropheneinsätze erfolgt gemäss den zwischen der
 Sanität Basel und den Versicherern jeweils geltenden Tarifverträgen oder - bei
 Fehlen eines Vertrages - gemäss den durch den Regierungsrat des Kantons
@@ -132,8 +132,17 @@ Sanität Basel erlassenen Tarifen.
 2
 Die Pikettstellungen werden den Auftraggebern auf dem Gebiet des Kantons
 Basel-Landschaft zu den Vollkostentarifen verrechnet.
+1
+
 § 5a1
 Die Kantone Basel-Landschaft und Basel-Stadt streben an, die Tarifverhandlungen mit den Versicherern ab dem Tarifjahr 2011 zu koordinieren.
+§ 5b2
+
+1
+2
+
+Ergänzung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
+Aufgehoben am 21. Juni 2011 (GS 37.579), rückwirkend ab 1. Januar 2011.
 
 934.12
 
@@ -151,13 +160,12 @@ Leistungseinkauf zwischen Basel-Landschaft und Basel-Stadt festgelegt.2
 4
 Die Vertragspartner sind übereingekommen, dass der Kanton Basel-Landschaft
 folgende pauschale Abgeltungsbeiträge an den Kanton Basel-Stadt leistet: für
-das Jahr 2007 CHF 450'000, für das Jahr 2008 CHF 390'000, für das Jahr 2009
-CHF 230'000 und für das Jahr 2010 CHF 200'000. Der jährliche Beitrag ist per
-30. Juni des betreffenden Jahres fällig.3
+das Jahr 2011 200'000 Fr., für das Jahr 2012 200'000 Fr. Der jährliche Beitrag ist
+per 30. Juni des betreffenden Jahres fällig.3
 5
 Einigen sich die Vertragsparteien für die folgenden Jahre nicht vorgängig auf
 die Beiträge im Rahmen der BL/BS-Standards gemäss Abs. 3, leistet der Kanton
-Basel-Landschaft eine Akonto-Zahlung in der Höhe von CHF 100'000 pro Semester. Nach der gegenseitigen Einigung der Vertragspartner über die Abgeltung
+Basel-Landschaft eine Akonto-Zahlung in der Höhe von 100'000 Fr. pro Semester. Nach der gegenseitigen Einigung der Vertragspartner über die Abgeltung
 wird eine Ausgleichszahlung zu Gunsten oder zu Lasten des Kantons BaselLandschaft geleistet.4
 §7
 Haftung
@@ -174,30 +182,19 @@ Basel-Landschaft und das Sicherheitsdepartement des Kantons Basel-Stadt um
 eine Verständigung bemühen. Kommt keine Einigung zustande, entscheiden die
 beiden Kantonsregierungen über die weiteren Schritte.
 
-§ 5b2
-Die Vertragspartner streben an, bis Ende 2010 Grundsätze für die Zuweisung
-von Notfallpatientinnen und -patienten an die Spitäler im Versorgungsgebiet der
-Sanität Basel auszuarbeiten.
-
 1
 2
 3
 4
 5
 
-1
-2
-
-83 - 1.9.2009
-
-Ergänzung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
-Ergänzung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
-
 Aufgehoben am 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), mit Wirkung ab 1. Januar 2009.
 Fassung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
-Fassung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
+Fassung vom 21. Juni 2011 (GS 37.579), rückwirkend in Kraft seit 1. Januar 2011.
 Ergänzung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
 Fassung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
+
+87 - 1.9.2011
 
 4
 
