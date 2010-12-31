@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "614.05"
 title: "LOI sur la Cour des comptes"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/134626/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/134628/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24149"
 format: "pdf"
 ---
 
-Adopté le 21.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2008 (en vigueur)
+Adopté le 21.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur la Cour des comptes
@@ -139,7 +139,7 @@ SECTION II
 STATUT DES MEMBRES DE LA COUR DES COMPTES
 
 Art. 12
-Traitement et prévoyance professionnelle 2
+Traitement et prévoyance professionnelle
 1
 Le traitement des membres de la Cour des comptes est fixé par décret A.
 2
@@ -411,7 +411,7 @@ Si la Cour des comptes découvre des indices d'irrégularités lors de ses contr
 l'autorité ou à l'organe responsable de l'entité contrôlée.
 2
 
-La Cour des comptes peut en outre, lorsqu'elle est unanime, saisir le juge pénal.
+La Cour des comptes peut en outre, lorsqu'elle est unanime, saisir le Ministère public.
 
 Chapitre IV
 
@@ -426,7 +426,7 @@ présente loi est effectuée par le Conseil d'Etat.
 
 Le rapport d'évaluation est remis au Grand Conseil. Le cas échéant, le Conseil d'Etat propose au Grand Conseil les
 mesures nécessaires.
-Art. 39 2
+Art. 39
 
 …
 
@@ -442,7 +442,7 @@ Tableau des modifications ( LCComptes )
 614.05
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2011
 
 Loi sur la Cour des comptes (LCComptes)
 du 21.11.2006
@@ -531,14 +531,14 @@ lien vers acte en vigueur
 Loi sur la Cour des comptes (LCComptes)
 du 21.11.2006
 Préambule
-Comm. A : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 
 Art. 10
 
 lien vers article
 
 Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. B : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 
 Art. 12
 
@@ -558,4 +558,4 @@ Art. 20
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
