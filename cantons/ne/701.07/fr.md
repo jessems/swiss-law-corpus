@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.07"
 title: "Arrêté portant sur les émoluments perçus par le service de l'aménagement du territoire en cas de traitement de données informatiques et d'impression de plans et de documents"
 lang: "fr"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/58212/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/58213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11012"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ portant sur les émoluments perçus par le service de
 l'aménagement du territoire en cas de traitement de
 données informatiques et d'impression de plans et
 de documents
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les émoluments, du 10 novembre 19201);
@@ -43,11 +47,11 @@ b) d'impression sur papier de données informatiques.
 
 Les frais effectifs d'envoi sont perçus en sus lorsque les documents ou les
 plans ne sont pas retirés au service de l'aménagement du territoire.
-Art. 2 Toute décision prise en application de cet arrêté est susceptible d'un
+Art. 22) Toute décision prise en application de cet arrêté est susceptible d'un
 recours auprès du Département de la gestion du territoire conformément à la
 loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-22 mars 19832), puis au Tribunal administratif, selon la loi sur la procédure et la
-juridiction administratives, du 27 juin 19793).
+22 mars 19833), puis au Tribunal cantonal, selon la loi sur la procédure et la
+juridiction administratives, du 27 juin 19794).
 
 CHAPITRE 2
 Emoluments de traitement des données et d'impression des
@@ -59,13 +63,17 @@ données
 Art. 3 Le traitement des données informatiques (sélection, symbologie,
 graphisme, analyse thématique, création de légende, mise en page, etc.) est
 facturé selon le temps consacré au tarif horaire de 65 francs.
+o
 
-FO 2006 No 10
+FO 2006 N 10
 1)
 RSN 152.150
 2)
-RSN 152.100
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 3)
+RSN 152.100
+4)
 RSN 152.130
 
 1
@@ -78,23 +86,23 @@ papier
 Art. 4 1Pour l'impression sur papier, l'émolument est en fonction des formats
 ISO précités ou de celui qui s'en rapproche le plus, à savoir:
 Fr.
-a) format ISO A0 ...............................................................................
+a) format ISO A0 ..............................................................................
 
 30.–
 
-b) format ISO A1 ...............................................................................
+b) format ISO A1 ..............................................................................
 
 20.–
 
-c) format ISO A2 ...............................................................................
+c) format ISO A2 ..............................................................................
 
 12.–
 
-d) format ISO A3 ...............................................................................
+d) format ISO A3 ..............................................................................
 
 6.–
 
-e) format ISO A4 ...............................................................................
+e) format ISO A4 ..............................................................................
 
 3.–
 
