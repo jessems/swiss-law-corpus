@@ -3,464 +3,437 @@ jurisdiction: "SG"
 number: "963.70"
 title: "Anwaltsgesetz"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/75181/de"
+version: "2011-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/963.70/versions/3881/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14946"
-format: "pdf"
+format: "lexwork"
 ---
 
 963.70
 
 Anwaltsgesetz
-vom 11. November 1993 1
+
+(AnwG)
+
+vom 11.11.1993 (Stand 01.01.2011)
+
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 2. März 1992 2 Kenntnis
-genommen und
+
+hat von der Botschaft des Regierungsrates vom 2. März 1992[^1] Kenntnis genommen und
+
 erlässt
-in Ausführung und Ergänzung des Bundesgesetzes über die Freizügigkeit der
-Anwältinnen und Anwälte vom 23. Juni 2000 34
-als Gesetz:
 
-I. Allgemeine Bestimmungen
-Geltungsbereich
-Art. 1.5
-1 Dieses Gesetz regelt den Beruf des Rechtsanwalts und des Rechtsagenten.
-2 Die Bestimmungen dieses Erlasses über den Rechtsanwalt werden auf den
-Rechtsagenten sachgemäss angewendet, soweit es für diesen keine
-besonderen Bestimmungen enthält.
-3 Die Bestimmungen des Bundesgesetzes über die Freizügigkeit der
-Anwältinnen und Anwälte vom 23. Juni 2000 6 über die Berufsregeln und die
-Disziplinaraufsicht werden auf den Rechtsagenten und die Beratungs- und
-Beurkundungstätigkeit 7 des Rechtsanwalts sachgemäss angewendet.
-Schutz der Bezeichnung
-Art. 2.
-1 Die Verwendung der Bezeichnungen Rechtsanwalt und Rechtsagent sowie
-entsprechender Bezeichnungen ist Unberechtigten verwehrt.
-Behörden
-a) Prüfungskommissionen
-Art. 3.
-1 Die Prüfungskommission für Rechtsanwälte hat neun bis elf Mitglieder,
-davon wenigstens je vier Richter und berufstätige Rechtsanwälte, und die
-erforderlichen Ersatzmitglieder.
-2 Die Prüfungskommission für Rechtsagenten hat fünf Mitglieder, davon
-wenigstens zwei Richter und einen berufstätigen Rechtsagenten, und die
-erforderlichen Ersatzmitglieder.
-b) Anwaltskammer
-1. Zusammensetzung
-Art. 4.8
-1 Der Anwaltskammer gehören an:
-a) ein Mitglied des Kantonsgerichtes als Präsident;
-b) ...
-c) ein berufstätiger Rechtsanwalt. In Angelegenheiten, die Rechtsagenten
-betreffen, wirkt ein Rechtsagent anstelle des Rechtsanwalts mit;
-d) ein Jurist der öffentlichen Verwaltung;
-e) die erforderlichen Ersatzmitglieder.
-2. Sekretariat
-Art. 4bis.9
-1
-Ein Kantonsgerichtsschreiber:
-a) leitet das Sekretariat;
-b) hat beratende Stimme an den Verhandlungen, führt das Protokoll und
-verfasst die Entscheide;
-c) wirkt auf Verlangen des Präsidenten bei Präsidialentscheiden mit.
-3. Aufgaben
-Art. 5.10
-1 Die Anwaltskammer wacht über die Anwendung dieses Erlasses.
-2 Sie kann dem Präsidenten übertragen:
-a) die Führung des Anwaltsregisters und der öffentlichen Anwaltsliste;11
-b) den Entscheid über die Zulassung zur Prüfung;
+in Ausführung und Ergänzung des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000[^2],\*
 
-c) die Erteilung des Anwaltspatents;
-d) die Erteilung der Praktikantenbewilligung;
-e) die Entbindung vom Berufsgeheimnis;
-f) die Leitung des Disziplinarverfahrens.
+als Gesetz:[^3]
 
-c) Kantonsgericht
-Art. 6.
-1 Das Kantonsgericht wählt auf Amtsdauer seiner Mitglieder
-Prüfungskommissionen und Anwaltskammer. Die Berufsverbände können für
-die zu wählenden Rechtsanwälte und Rechtsagenten Wahlvorschläge
-einreichen.
-2 Das Kantonsgericht beurteilt Beschwerden gegen Verfügungen der
-Anwaltskammer.
-Anwaltsregister
-Art. 7.12
-1
-Die Anwaltskammer teilt den Entscheid über die Eintragung oder Löschung
-im Anwaltsregister dem Betroffenen und dem kantonalen Anwaltsverband
-mit.
-2
-Die Eintragung wird nach Eintritt der Rechtskraft im kantonalen Amtsblatt
-veröffentlicht.
+# (1.) I. Allgemeine Bestimmungen
 
-II. Berufsausübung
-1. Inhalt
-Tätigkeiten
-Art. 8.
-1
-Der Rechtsanwalt:
-a) vertritt den Auftraggeber in Verfahren vor Gerichten und anderen
-Behörden;
-b) berät den Auftraggeber in Rechtsfragen;
-c) errichtet öffentliche Beurkundungen und Beglaubigungen, wenn
-besondere Bestimmungen ihn dazu ermächtigen.13
-Unvereinbarkeit
-Art. 9.
-1
-Der Rechtsanwalt unterlässt Tätigkeiten, welche die Einhaltung der
-Berufsregeln beeinträchtigen.
+###### Art. 1\* Geltungsbereich
 
-2. Vorbehaltene Tätigkeit
-Rechtsanwalt
-Art. 10.14
-1
-Die berufsmässige Vertretung vor Strafuntersuchungsbehörde und Gericht
-ist dem Rechtsanwalt mit Anwaltspatent vorbehalten, soweit dieser Erlass
-nichts anderes bestimmt.
-2 Berufsmässig ist die Tätigkeit mit der Bereitschaft, von unbestimmt vielen
-Personen Aufträge zu übernehmen. Berufsmässigkeit wird vermutet, wenn ein
-Entgelt verlangt oder entgegengenommen wird.
-Rechtsagent
-Art. 11.15
-1
-Der Rechtsagent mit Bewilligung zur Berufsausübung ist zugelassen als
-Vertreter:
-a) im Zivilprozess vor dem Einzelrichter des Kreisgerichtes sowie im
-zugehörigen Schlichtungs-, summarischen und Rechtsmittelverfahren;
-b) im Strafprozess:
-1. wenn ein Strafbescheid zulässig ist;
-2. für Zivilansprüche, für die er im Zivilprozess zugelassen ist;
-c) vor Verwaltungsbehörden, Verwaltungsrekurskommission und in
-Rekursfällen vor Versicherungsgericht sowie in den zugehörigen
-Rechtsmittelverfahren.
-Ausnahmen
-Art. 12.16
-1
-Als Vertreter sind zugelassen:
-a) Verbands- und Berufssekretäre in Streitigkeiten aus dem Arbeitsverhältnis
-vor dem Einzelrichter des Kreisgerichtes sowie im entsprechenden
-Schlichtungs- und Rechtsmittelverfahren;
-b) Vertreter von Selbsthilfe- und gemeinnützigen Organisationen im
-Rekursfall vor Versicherungsgericht;
+<sup>1</sup> Dieses Gesetz regelt den Beruf des Rechtsanwalts und des Rechtsagenten.
 
-c) Vermögensverwalter im Rechtsöffnungs-, Arrest- und
-Besitzesschutzverfahren;
-d) handlungsfähige Personen vor Verwaltungsbehörden sowie in
-Streitigkeiten über Schätzungen und öffentliche Abgaben.
+<sup>2</sup> Die Bestimmungen dieses Erlasses über den Rechtsanwalt werden auf den Rechtsagenten sachgemäss angewendet, soweit es für diesen keine besonderen Bestimmungen enthält.
 
-3. Bewilligung
-Allgemeine Voraussetzungen
-Art. 13.17
-1 Die Anwaltskammer erteilt das Anwaltspatent, wenn der Bewerber:
-a) die Prüfung bestanden hat;
-b) die persönlichen Voraussetzungen nach Art. 8 Abs. 1 Bst. a bis c des
-Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom
-23. Juni 200018 erfüllt.
-Zulassung zur Prüfung
-Art. 14.19
-1 Zur Prüfung zugelassen wird, wer:
-a) die fachlichen Voraussetzungen nach Art. 7 Abs. 1 des Bundesgesetzes
-über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 200020
-erfüllt;
-b) die persönlichen Voraussetzungen nach Art. 8 Abs. 1 Bst. a bis c des
-Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom
-23. Juni 200021 erfüllt;
-c) sich über praktische Tätigkeit in der st.gallischen Rechtspflege ausweist.
-Art. 15.22
-Art. 16.23
-Rechtsanwalt im Ausland
-Art. 17.24
-1 Die Anwaltskammer erteilt dem im Ausland niedergelassenen Angehörigen
-eines Staates, der nicht Mitglied der Europäischen Union oder der
-Europäischen Freihandelsassoziation ist, das Anwaltspatent, wenn ein
-Staatsvertrag es vorschreibt.
-2
-Sie kann das Anwaltspatent erteilen, wenn der Niederlassungsstaat
-Gegenrecht übt.
-3
-Zur Anwendung schweizerischen Rechts kann die Zusammenarbeit mit
-einem in der Schweiz niedergelassenen Rechtsanwalt verlangt werden.
-Praktikant
-Art. 18.25
-1
-Die Anwaltskammer kann einem Praktikanten eine auf längstens drei Jahre
-befristete Bewilligung erteilen.
-2
-Der Praktikant steht unter Leitung und Verantwortung eines in einem
-kantonalen Anwaltsregister eingetragenen Rechtsanwalts, der im Kanton
-St.Gallen oder in einem Nachbarkanton einen Geschäftssitz hat.
+<sup>3</sup> Die Bestimmungen des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000[^4] über die Berufsregeln und die Disziplinaraufsicht werden auf den Rechtsagenten und die Beratungs- und Beurkundungstätigkeit[^5] des Rechtsanwalts sachgemäss angewendet.
 
-III. Berufsregeln
-Art. 19.26
-Art. 20.27
-Art. 21.28
-Art. 22.29
-Art. 23.30
-Art. 24.31
-Art. 25.32
-Vollmacht
-Art. 26.
-1 Der Rechtsanwalt gilt als Inhaber einer Vertretungsvollmacht dessen, für
-den er handelt.
-2
-Die verfahrensleitende Behörde kann die Vollmacht verlangen.
-Aktenübergabe
+###### Art. 2\* Schutz der Bezeichnung
 
-Art. 27.
-1
-Rechtsanwälte dürfen einander Verfahrensakten übergeben.
-2 Bei Anständen erteilt die verfahrensleitende Behörde Weisungen.
-Aktenaufbewahrung
-Art. 28.
-1 Der Rechtsanwalt bewahrt Akten zehn Jahre auf. Anvertraute Akten gibt er
-Berechtigten auf Verlangen zurück.
+<sup>1</sup> Die Verwendung der Bezeichnung Rechtsanwalt, Rechtsagent und Notar sowie entsprechender Bezeichnungen ist Unberechtigten verwehrt.
 
-IV. Honorar
-Art. 29.33
-Honorarordnung
-a) Anwendungsbereich
-Art. 30.
-1
-Die staatliche Honorarordnung wird angewendet für Vorbereitung und
-Durchführung eines Verfahrens:
-a) des Zivil- oder des Strafprozesses;
-b) der Verwaltungsrechtspflege, wenn:
-1. ein Gericht zuständig ist oder wenn ein gesetzlicher Anspruch auf Ersatz
-der ausseramtlichen Kosten besteht;
-2. die unentgeltliche Verbeiständung bewilligt ist.
-b) Bemessung
-Art. 31.
-1
-Das Honorar bemisst sich nach Art und Umfang der Bemühungen, nach der
-Schwierigkeit des Falles und nach dem Streitwert.
-2
-Es berücksichtigt die wirtschaftlichen Verhältnisse der Beteiligten.
-3
-Das Honorar nach Abs. 1 dieser Bestimmung wird bei unentgeltlicher
-Prozessführung34 oder amtlicher Verteidigung um einen Fünftel
-herabgesetzt.35
-c) Anstände
-Art. 32.36
-1
-Der Präsident der Anwaltskammer begutachtet Honorarforderungen auf
-Verlangen.
-2
-Die Schiedsgerichtsbarkeit ist ausgeschlossen.
-3
-Der Rechtsanwalt ist zur Begründung der Honorarforderung vom
-Berufsgeheimnis befreit.
-d) Pfandrecht
-Art. 33.
-1
-Der Rechtsanwalt hat ein Pfandrecht an der Forderung des Auftraggebers
-auf die Parteientschädigung.
-2
-Beansprucht er das Pfandrecht, werden die Zahlungen zu seinen Gunsten an
-die verfahrensleitende Behörde geleistet.
+###### Art. 3 Behörden a) Prüfungskommissionen
 
-V. Aufsicht
-Art. 34.37
-Art. 35.38
-Entzug des Anwaltspatents
-Art. 36.39
-1 Die Anwaltskammer entzieht das Anwaltspatent, wenn die Voraussetzungen
-nicht erfüllt waren oder dahingefallen sind.
-2
-Sie kann das Anwaltspatent auf Gesuch wiedererteilen, wenn der
-Entzugsgrund weggefallen ist.
-Massnahmen gegen Dritte
-Art. 37.40
-1
-Die Anwaltskammer verfügt gegen Personen oder Unternehmen, die ohne
-Berechtigung den Beruf des Rechtsanwalts ausüben oder ausüben lassen oder
-sonstwie Bestimmungen dieses Gesetzes verletzen, als Massnahmen:
-a) Verwarnung;
-b) Verweis;
-c) Busse bis Fr. 20 000.-;
-d) Androhung der Ungehorsamsstrafe nach Art. 292 des Schweizerischen
+<sup>1</sup> Die Prüfungskommission für Rechtsanwälte hat neun bis elf Mitglieder, davon wenigstens je vier Richter und berufstätige Rechtsanwälte, und die erforderlichen Ersatzmitglieder.
 
-Strafgesetzbuches41 und Strafanzeige.
+<sup>2</sup> Die Prüfungskommission für Rechtsagenten hat fünf Mitglieder, davon wenigstens zwei Richter und einen berufstätigen Rechtsagenten, und die erforderlichen Ersatzmitglieder.
 
-Art. 38.42
-Veröffentlichung
-Art. 39.43
-1
-Die Anwaltskammer veröffentlicht eine Mitteilung über eine
-Disziplinarmassnahme oder eine Massnahme gegen Dritte im kantonalen
-Amtsblatt, wenn ein überwiegendes öffentliches Interesse es erfordert.
-2
-Ein dauerndes Berufsausübungsverbot wird in der Regel veröffentlicht.
-Verjährung
-Art. 40.44
-1
-Auf Massnahmen gegen Dritte werden die Bestimmungen des
-Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom
-23. Juni 200045 über die Verjährung sachgemäss angewendet.
-2
-Die Vollstreckung einer Massnahme verjährt ein Jahr nach Eintritt der
-Rechtskraft. Für Bussen beträgt die Frist fünf Jahre.
+###### Art. 4\* b) Anwaltskammer 1. Zusammensetzung
 
-VI. Schlussbestimmungen
-Ergänzendes Recht
-a) G über die Verwaltungsrechtspflege
-Art. 41.
-1
-Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 46
-werden, namentlich für Beschwerden gegen Verfügungen der
-Anwaltskammer, sachgemäss angewendet, soweit dieses Gesetz nichts
-anderes bestimmt.
-b) Reglemente
-Art. 42.
-1
-Das Kantonsgericht erlässt nach Anhören der Anwaltskammer durch
-Reglement nähere Bestimmungen über:
-a) Prüfung und Bewilligung zur Berufsausübung;
-b) Honorar.
-2
-Die Reglemente bedürfen der Genehmigung der Regierung 47.
-Änderung bisherigen Rechts
-a) EG zum Schweizerischen Zivilgesetzbuch
-Art. 43.
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 194248 wird wie folgt geändert:
+<sup>1</sup> Der Anwaltskammer gehören an:
 
-Art. 5.49
-Art. 15 Ziff. 5. 50
-Art. 35ter Abs. 3 (neu). 51
-III. Letztwillige Verfügung und Erbvertrag
-1. Zuständigkeit (ZGB 499 und 512)
+- a) ein Mitglied des Kantonsgerichtes als Präsident;
+- b) …
+- c) ein berufstätiger Rechtsanwalt. In Angelegenheiten, die Rechtsagenten betreffen, wirkt ein Rechtsagent anstelle des Rechtsanwalts mit;
+- d) ein Jurist der öffentlichen Verwaltung;
+- e) die erforderlichen Ersatzmitglieder.
 
-Art. 78.
-1
-Die öffentlichen letztwilligen Verfügungen und Erbverträge
-können ohne Rücksicht auf den Wohnsitz des Verfügenden vor
-dem Bezirksammann, Gemeindammann, Gemeinderatsschreiber
-oder Rechtsanwalt mit Bewilligung zur Berufsausübung
-errichtet werden.
-Werbung für Rechtsberatung
+###### Art. 4<sup>bis</sup>\* 2. Sekretariat
 
-Art. 189 c (neu).
-1
-Für berufsmässige Beratung in Rechtsfragen darf nicht
-aufdringlich geworben werden.
-2
-Art. 10 Abs. 2, Art. 22 Abs. 2 und Art. 37 bis 40 des
-Anwaltsgesetzes werden sachgemäss angewendet.
-b) G über die Verwaltungsrechtspflege
-Art. 44.
+<sup>1</sup> Ein Kantonsgerichtsschreiber:
 
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 52 wird wie
-folgt geändert:
+- a) leitet das Sekretariat;
+- b) hat beratende Stimme an den Verhandlungen, führt das Protokoll und verfasst die Entscheide;
+- c) wirkt auf Verlangen des Präsidenten bei Präsidialentscheiden mit.
 
-Art. 10 Abs. 3, Art. 64 Abs. 2 und Art. 70 werden aufgehoben.
-c) G über die Strafrechtspflege
-Art. 45.
-Das Gesetz über die Strafrechtspflege vom 9. August 1954 53 wird wie folgt
-geändert:
+###### Art. 5\* 3. Aufgaben
 
-Art. 38 wird aufgehoben.
-Aufhebung bisherigen Rechts
-Art. 46.
-1
-Das Gesetz über die Zivilrechtspflege vom 20. März 1939 54 wird
-aufgehoben.
-Übergangsbestimmung
-Art. 47.
-1
-Wer bei Vollzugsbeginn dieses Gesetzes nach bisherigem Recht zur
-Berufsausübung berechtigt ist, wird ohne neue Bewilligung in das
-Berufsregister eingetragen.
-Vollzugsbeginn
-Art. 48.
-1
-Die Regierung 55 bestimmt den Vollzugsbeginn dieses Gesetzes. 56
+<sup>1</sup> Die Anwaltskammer wacht über die Anwendung dieses Erlasses.
 
-Schlussbestimmung des Nachtragsgesetzes vom 18. Juni 199857
-II.
-Das Honorar bei unentgeltlicher Prozessführung und amtlicher Verteidigung
-wird nach bisherigem Recht bemessen, wenn die Bewilligung vor
-Vollzugsbeginn dieses Nachtragsgesetzes erteilt wurde.
+<sup>2</sup> Sie kann dem Präsidenten übertragen:
 
-Schlussbestimmungen des II. Nachtrags vom 7. November 200258
+- a) die Führung des Anwaltsregisters und der öffentlichen Anwaltsliste;
+- a<sup>bis</sup>) die Führung des Registers der Notare;
+- b) den Entscheid über die Zulassung zur Prüfung;
+- c) die Erteilung des Anwaltspatents;
+- d) die Erteilung der Praktikantenbewilligung;
+- e) die Entbindung vom Berufsgeheimnis;
+- f) die Leitung des Disziplinarverfahrens.
+
+###### Art. 6\* c) Kantonsgericht und Verwaltungsgericht
+
+<sup>1</sup> Das Kantonsgericht wählt auf Amtsdauer seiner Mitglieder Prüfungskommissionen und Anwaltskammer. Die Berufsverbände können für die zu wählenden Rechtsanwälte und Rechtsagenten Wahlvorschläge einreichen.
+
+<sup>2</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen Verfügungen der Anwaltskammer.
+
+###### Art. 7\* Anwaltsregister
+
+<sup>1</sup> Die Anwaltskammer teilt den Entscheid über die Eintragung oder Löschung im Anwaltsregister dem Betroffenen und dem kantonalen Anwaltsverband mit.
+
+<sup>2</sup> Die Eintragung wird nach Eintritt der Rechtskraft im kantonalen Amtsblatt veröffentlicht.
+
+# (2.) II. Berufsausübung
+
+## (2.1.) 1. Inhalt
+
+###### Art. 8 Tätigkeiten
+
+<sup>1</sup> Der Rechtsanwalt:
+
+- a) vertritt den Auftraggeber in Verfahren vor Gerichten und anderen Behörden;
+- b) berät den Auftraggeber in Rechtsfragen;
+- c) errichtet öffentliche Beurkundungen und Beglaubigungen, wenn besondere Bestimmungen ihn dazu ermächtigen.[^6]
+
+###### Art. 9 Unvereinbarkeit
+
+<sup>1</sup> Der Rechtsanwalt unterlässt Tätigkeiten, welche die Einhaltung der Berufsregeln beeinträchtigen.
+
+## (2.2.) 2. Vorbehaltene Tätigkeit
+
+###### Art. 10\* Rechtsanwalt
+
+<sup>1</sup> Die berufsmässige Vertretung vor Strafuntersuchungsbehörde und Gericht ist dem in einem kantonalen Anwaltsregister[^7] eingetragenen Rechtsanwalt vorbehalten, soweit dieser Erlass nichts anderes bestimmt.
+
+<sup>2</sup> Berufsmässig ist die Tätigkeit mit der Bereitschaft, von unbestimmt vielen Personen Aufträge zu übernehmen. Berufsmässigkeit wird vermutet, wenn ein Entgelt verlangt oder entgegengenommen wird.
+
+###### Art. 11\* Rechtsagent
+
+<sup>1</sup> Der Rechtsagent mit Bewilligung zur Berufsausübung ist zugelassen als Vertreter:
+
+- a) im Zivilprozess vor dem Einzelrichter des Kreisgerichtes in vermögensrechtlichen Streitigkeiten des vereinfachten Verfahrens und im summarischen Verfahren, einschliesslich zugehörige Schlichtungs-und Rechtsmittelverfahren;
+- b) im Strafprozess:
+  -  wenn ein Strafbefehl zulässig ist;
+  -  für Zivilansprüche, für die er im Zivilprozess zugelassen ist;
+- c) vor Verwaltungsbehörden, Verwaltungsrekurskommission und in Rekursfällen vor Versicherungsgericht sowie in den zugehörigen Rechtsmittelverfahren.
+
+###### Art. 12\* Ausnahmen
+
+<sup>1</sup> Als Vertreter sind zugelassen:
+
+- a) Verbands- und Berufssekretäre in Streitigkeiten aus dem Arbeitsverhältnis vor dem Einzelrichter des Kreisgerichtes sowie im entsprechenden Schlichtungs- und Rechtsmittelverfahren;
+- b) Vertreter von Selbsthilfe- und gemeinnützigen Organisationen im Rekursfall vor Versicherungsgericht;
+- c) …
+- d) handlungsfähige Personen vor Verwaltungsbehörden sowie in Streitigkeiten über Schätzungen und öffentliche Abgaben.
+
+## (2.3.) 3. Bewilligung
+
+###### Art. 13\* Allgemeine Voraussetzungen
+
+<sup>1</sup> Die Anwaltskammer erteilt das Anwaltspatent, wenn der Bewerber:
+
+- a) die Prüfung bestanden hat;
+- b) die persönlichen Voraussetzungen nach Art. 8 Abs. 1 Bst. a bis c des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000[^8] erfüllt.
+
+###### Art. 14\* Zulassung zur Prüfung
+
+<sup>1</sup> Zur Prüfung zugelassen wird, wer:
+
+- a) die fachlichen Voraussetzungen nach Art. 7 Abs. 1 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000[^9] erfüllt;
+- b) die persönlichen Voraussetzungen nach Art. 8 Abs. 1 Bst. a bis c des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000[^10] erfüllt;
+- c) sich über praktische Tätigkeit in der st.gallischen Rechtspflege ausweist.
+
+###### Art. 15\* …
+
+###### Art. 16\* …
+
+###### Art. 17\* Rechtsanwalt im Ausland
+
+<sup>1</sup> Die Anwaltskammer erteilt dem im Ausland niedergelassenen Angehörigen eines Staates, der nicht Mitglied der Europäischen Union oder der Europäischen Freihandelsassoziation ist, das Anwaltspatent, wenn ein Staatsvertrag es vorschreibt.
+
+<sup>2</sup> Sie kann das Anwaltspatent erteilen, wenn der Niederlassungsstaat Gegenrecht übt.
+
+<sup>3</sup> Zur Anwendung schweizerischen Rechts kann die Zusammenarbeit mit einem in der Schweiz niedergelassenen Rechtsanwalt verlangt werden.
+
+###### Art. 18\* Praktikant
+
+<sup>1</sup> Die Anwaltskammer kann einem Praktikanten eine auf längstens drei Jahre befristete Bewilligung erteilen.
+
+<sup>2</sup> Der Praktikant steht unter Leitung und Verantwortung eines in einem kantonalen Anwaltsregister eingetragenen Rechtsanwalts, der im Kanton St.Gallen oder in einem Nachbarkanton einen Geschäftssitz hat.
+
+## (2.4.) 4. Notarielle Tätigkeit\*
+
+###### Art. 18<sup>bis</sup>\* Register der Notare
+
+<sup>1</sup> Der Rechtsanwalt, der öffentliche Urkunden errichten will, lässt sich in das Register der Notare eintragen.
+
+<sup>2</sup> Solange der Eintrag besteht, darf er sich als öffentlicher Notar bezeichnen.
+
+<sup>3</sup> Die Anwaltskammer führt das Register.
+
+###### Art. 18<sup>ter</sup>\* Voraussetzungen der Eintragung
+
+<sup>1</sup> In das Register wird auf schriftliches Gesuch der Rechtsanwalt eingetragen, der im Anwaltsregister des Kantons St.Gallen eingetragen ist und:
+
+- a) über das st.gallische Anwaltspatent verfügt oder
+- b) die Prüfung über das Beurkundungsrecht bestanden hat. Die Prüfung muss nicht abgelegt werden, wenn eine Gegenrechtserklärung des Kantons besteht, der das Anwaltspatent erteilt hat.
+
+<sup>2</sup> Die Prüfungskommission für Rechtsanwälte nimmt die Prüfung ab.
+
+###### Art. 18<sup>quater</sup>\* Löschung im Register
+
+<sup>1</sup> Die Anwaltskammer löscht den Eintrag im Register, wenn die Voraussetzungen für die Eintragung nicht mehr gegeben sind.
+
+# (3.) III. Berufsregeln
+
+###### Art. 19\* …
+
+###### Art. 20\* …
+
+###### Art. 21\* …
+
+###### Art. 22\* …
+
+###### Art. 23\* …
+
+###### Art. 24\* …
+
+###### Art. 25\* …
+
+###### Art. 26 Vollmacht
+
+<sup>1</sup> Der Rechtsanwalt gilt als Inhaber einer Vertretungsvollmacht dessen, für den er handelt.
+
+<sup>2</sup> Die verfahrensleitende Behörde kann die Vollmacht verlangen.
+
+###### Art. 27 Aktenübergabe
+
+<sup>1</sup> Rechtsanwälte dürfen einander Verfahrensakten übergeben.
+
+<sup>2</sup> Bei Anständen erteilt die verfahrensleitende Behörde Weisungen.
+
+###### Art. 28 Aktenaufbewahrung
+
+<sup>1</sup> Der Rechtsanwalt bewahrt Akten zehn Jahre auf. Anvertraute Akten gibt er Berechtigten auf Verlangen zurück.
+
+# (4.) IV. Honorar
+
+###### Art. 29\* …
+
+###### Art. 30 Honorarordnung a) Anwendungsbereich
+
+<sup>1</sup> Die staatliche Honorarordnung wird angewendet für Vorbereitung und Durchführung eines Verfahrens:
+
+- a) des Zivil- oder des Strafprozesses;
+- b) der Verwaltungsrechtspflege, wenn:
+  -  ein Gericht zuständig ist oder wenn ein gesetzlicher Anspruch auf Ersatz der ausseramtlichen Kosten besteht;
+  -  die unentgeltliche Verbeiständung bewilligt ist.
+
+###### Art. 31 b) Bemessung
+
+<sup>1</sup> Das Honorar bemisst sich nach Art und Umfang der Bemühungen, nach der Schwierigkeit des Falles und nach dem Streitwert.
+
+<sup>2</sup> Es berücksichtigt die wirtschaftlichen Verhältnisse der Beteiligten.
+
+<sup>3</sup> Das Honorar nach Abs. 1 dieser Bestimmung wird bei unentgeltlicher Prozessführung[^11] oder amtlicher Verteidigung um einen Fünftel herabgesetzt.\*
+
+###### Art. 32\* c) Anstände
+
+<sup>1</sup> Der Präsident der Anwaltskammer begutachtet Honorarforderungen auf Verlangen.
+
+<sup>2</sup> Die Schiedsgerichtsbarkeit ist ausgeschlossen.
+
+<sup>3</sup> Der Rechtsanwalt ist zur Begründung der Honorarforderung vom Berufsgeheimnis befreit.
+
+###### Art. 33 d) Pfandrecht
+
+<sup>1</sup> Der Rechtsanwalt hat ein Pfandrecht an der Forderung des Auftraggebers auf die Parteientschädigung.
+
+<sup>2</sup> Beansprucht er das Pfandrecht, werden die Zahlungen zu seinen Gunsten an die verfahrensleitende Behörde geleistet.
+
+# (5.) V. Aufsicht
+
+###### Art. 34\* …
+
+###### Art. 35\* …
+
+###### Art. 36\* Entzug des Anwaltspatents
+
+<sup>1</sup> Die Anwaltskammer entzieht das Anwaltspatent, wenn die Voraussetzungen nicht erfüllt waren oder dahingefallen sind.
+
+<sup>2</sup> Sie kann das Anwaltspatent auf Gesuch wiedererteilen, wenn der Entzugsgrund weggefallen ist.
+
+###### Art. 37\* Massnahmen gegen Dritte
+
+<sup>1</sup> Die Anwaltskammer verfügt gegen Personen oder Unternehmen, die ohne Berechtigung den Beruf des Rechtsanwalts ausüben oder ausüben lassen oder sonstwie Bestimmungen dieses Gesetzes verletzen, als Massnahmen:
+
+- a) Verwarnung;
+- b) Verweis;
+- c) Busse bis Fr. 20 000.–;
+- d) Androhung der Ungehorsamsstrafe nach Art. 292 des Schweizerischen Strafgesetzbuches[^12] und Strafanzeige.
+
+###### Art. 38\* …
+
+###### Art. 39\* Veröffentlichung
+
+<sup>1</sup> Die Anwaltskammer veröffentlicht eine Mitteilung über eine Disziplinarmassnahme oder eine Massnahme gegen Dritte im kantonalen Amtsblatt, wenn ein überwiegendes öffentliches Interesse es erfordert.
+
+<sup>2</sup> Ein dauerndes Berufsausübungsverbot wird in der Regel veröffentlicht.
+
+###### Art. 40\* Verjährung
+
+<sup>1</sup> Auf Massnahmen gegen Dritte werden die Bestimmungen des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000[^13] über die Verjährung sachgemäss angewendet.
+
+<sup>2</sup> Die Vollstreckung einer Massnahme verjährt ein Jahr nach Eintritt der Rechtskraft. Für Bussen beträgt die Frist fünf Jahre.
+
+# (6.) VI. Schlussbestimmungen
+
+###### Art. 41 Ergänzendes Recht a) G über die Verwaltungsrechtspflege
+
+<sup>1</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^14] werden, namentlich für Beschwerden gegen Verfügungen der Anwaltskammer, sachgemäss angewendet, soweit dieses Gesetz nichts anderes bestimmt.
+
+###### Art. 42\* b) Reglemente
+
+<sup>1</sup> Das Kantonsgericht erlässt nach Anhören der Anwaltskammer durch Reglement nähere Bestimmungen über:
+
+- a) Prüfung und Bewilligung zur Berufsausübung;
+- b) Honorar;
+- c) Register der Notare.
+
+###### Art. 46 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz über die Zivilrechtspflege vom 20. März 1939[^15] wird aufgehoben.
+
+###### Art. 47 Übergangsbestimmung
+
+<sup>1</sup> Wer bei Vollzugsbeginn dieses Gesetzes nach bisherigem Recht zur Berufsausübung berechtigt ist, wird ohne neue Bewilligung in das Berufsregister eingetragen.
+
+###### Art. 48 Vollzugsbeginn
+
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^16]\*
+
+**Übergangsbestimmung des III. Nachtrags vom 15. Juni 2010**[^17]
+
 III.
-1. Der Rechtsanwalt, der bei Vollzugsbeginn dieses Erlasses nach bisherigem
-Recht zur berufsmässigen Vertretung von Parteien vor Gericht im Kanton
-berechtigt ist, wird auf schriftliches Gesuch hin in das Anwaltsregister
-eingetragen.59. Die bisherige Berechtigung erlischt, wenn das Gesuch nicht
-innert sechs Monaten seit Vollzugsbeginn dieses Erlasses eingereicht wird.
-2. Verfahren, die bei Vollzugsbeginn dieses Erlasses hängig sind, werden
-nach neuem Recht abgeschlossen.
 
-1 nGS 29-44. Vom Grossen Rat erlassen am 29. September 1993; nach
-unbenützter Referendumsfrist rechtsgültig geworden am 11. November 1993;
-in Vollzug ab 1. Juli 1994. Geändert durch NG vom 18. Juni 1998, nGS 3375; Abschnitt III des II. NG zum ZPG vom 1. April 1999, nGS 34-55 (sGS
-961.2); II. Nachtrag vom 7. November 2002, nGS 37-102; Abschnitt XI des
-III. Nachtrags zum GerG vom 7. November 2002, nGS 38-54 (sGS 941.1);
-Abschntt II Ziff. 8 des IV. Nachtrags zum GerG vom 1. Juni 2008, nGS 44-52
-(sGS 941.1).
-2 ABl 1992, 839.
-3 SR 935.61.
-4 Ingress Abs. 4 Fassung gemäss II. Nachtrag.
-5 Fassung gemäss II. Nachtrag.
-6 SR 935.61.
-7 Art. 8 Bst. b und c AnwG, sGS 963.70.
-8 Fassung gemäss II. Nachtrag.
-9 Eingefügt durch II. Nachtrag.
-10 Fassung gemäss II. Nachtrag.
-11 Art. 5 und 28 des BG über die Freizügigkeit der Anwältinnen und
-Anwälte vom 23. Juni 2000, SR 935.61.
-12 Fassung gemäss II. Nachtrag.
-13 Art. 15 Ziff. 5 und Art. 78 des EG zum Schweizerischen Zivilgesetzbuch,
+Die Anwaltskammer trägt auf schriftliches Gesuch den Inhaber eines ausserkantonalen Anwaltspatents prüfungsfrei in das Register der Notare ein, wenn er bei Vollzugsbeginn dieses Erlasses entweder im Anwaltsregister des Kantons St.Gallen eingetragen ist oder seinen Wohn- oder Geschäftssitz im Kanton St.Gallen hat und innert sechs Monaten nach Vollzugsbeginn dieses Erlasses in das Anwaltsregister des Kantons St.Gallen eingetragen wird.
 
-sGS 911.1, in der Fassung nach Art. 43 dieses G.
-14 Fassung gemäss II. Nachtrag.
-15 Geändert durch IV. Nachtrag zum GerG.
-16 Geändert durch VI. Nachtrag zum GerG.
-17 Fassung gemäss II. Nachtrag.
-18 SR 935.61.
-19 Fassung gemäss II. Nachtrag.
-20 SR 935.61.
-21 SR 935.61.
-22 Aufgehoben durch II. Nachtrag.
-23 Aufgehoben durch II. Nachtrag.
-24 Fassung gemäss II. Nachtrag.
-25 Fassung gemäss II. Nachtrag.
-26 Aufgehoben durch II. Nachtrag.
-27 Aufgehoben durch II. Nachtrag.
-28 Aufgehoben durch II. Nachtrag.
-29 Aufgehoben durch II. Nachtrag.
-30 Aufgehoben durch II. Nachtrag.
-31 Aufgehoben durch II. Nachtrag.
-32 Aufgehoben durch II. Nachtrag.
-33 Aufgehoben durch II. Nachtrag.
-34 Art. 281 ff. ZPG, sGS 961.2; Art. 99 VRP, sGS 951.1.
-35 Abs. 3 eingefügt durch NG.
-36 Fassung gemäss II. Nachtrag.
-37 Aufgehoben durch II. Nachtrag.
-38 Aufgehoben durch II. Nachtrag.
-39 Fassung gemäss II. Nachtrag.
-40 Fassung gemäss II. Nachtrag.
-41 SR 311.0.
-42 Aufgehoben durch II. Nachtrag.
-43 Fassung gemäss II. Nachtrag.
-44 Fassung gemäss II. Nachtrag.
-45 Art. 19 des BG über die Freizügigkeit der Anwältinnen und Anwälte vom
-23. Juni 2000, SR 935.61.
-46 sGS 951.1.
-47 Fassung gemäss NG.
-48 sGS 911.1.
-49 Überholt durch Abschnitt II Ziff. 16 des NG zum GG, nGS 35-49 (sGS
-151.2).
-50 Überholt durch Abschnitt II des II. NG zum AnwG, nGS 37-102 (sGS
-963.70).
-51 Überholt durch Abschnitt II des II. NG zum AnwG, nGS 37-102 (sGS
-963.70).
-52 sGS 951.1.
-53 sGS 962.1.
-54 nGS 22-56 (sGS 961.1).
-55 Fassung gemäss NG.
-56 1. Juli 1994.
-57 nGS 33-75.
-58 nGS 37-102
-59 Art. 36 des BG über die Freizügigkeit der Anwälte und Anwältinnen vom
-23. Juni 2000, SR 935.61.
+nGS 38–38
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 38–38 | 11.11.1993 | 01.07.1994 |
+| Ingress | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 1 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 2 | geändert | 45–103 | 15.06.2010 | *keine Angabe* |
+| Art. 4 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 4<sup>bis</sup> | eingefügt | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 5 | geändert | 45–103 | 15.06.2010 | *keine Angabe* |
+| Art. 6 | geändert | 45–103 | 15.06.2010 | *keine Angabe* |
+| Art. 7 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 10 | geändert | 45–103 | 15.06.2010 | *keine Angabe* |
+| Art. 11 | geändert | 45–99 | 15.06.2010 | *keine Angabe* |
+| Art. 12 | geändert | 45–99 | 15.06.2010 | *keine Angabe* |
+| Art. 13 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 14 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 15 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 16 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 17 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 18 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Gliederungstitel 2.4. | eingefügt | 45–103 | 15.06.2010 | *keine Angabe* |
+| Art. 18<sup>bis</sup> | eingefügt | 45–103 | 15.06.2010 | *keine Angabe* |
+| Art. 18<sup>ter</sup> | eingefügt | 45–103 | 15.06.2010 | *keine Angabe* |
+| Art. 18<sup>quater</sup> | eingefügt | 45–103 | 15.06.2010 | *keine Angabe* |
+| Art. 19 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 20 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 21 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 22 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 23 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 24 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 25 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 29 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 31, Abs. 3 | eingefügt | 33–75 | 18.06.1998 | *keine Angabe* |
+| Art. 32 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 34 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 35 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 36 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 37 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 38 | aufgehoben | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 39 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 40 | geändert | 37–102 | 07.11.2002 | *keine Angabe* |
+| Art. 42 | geändert | 45–103 | 15.06.2010 | *keine Angabe* |
+| Art. 48, Abs. 1 | geändert | 33–75 | 18.06.1998 | *keine Angabe* |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 11.11.1993 | 01.07.1994 | Erlass | Grunderlass | 38–38 |
+| 18.06.1998 | *keine Angabe* | Art. 31, Abs. 3 | eingefügt | 33–75 |
+| 18.06.1998 | *keine Angabe* | Art. 48, Abs. 1 | geändert | 33–75 |
+| 07.11.2002 | *keine Angabe* | Ingress | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 1 | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 4 | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 4<sup>bis</sup> | eingefügt | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 7 | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 13 | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 14 | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 15 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 16 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 17 | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 18 | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 19 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 20 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 21 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 22 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 23 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 24 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 25 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 29 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 32 | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 34 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 35 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 36 | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 37 | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 38 | aufgehoben | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 39 | geändert | 37–102 |
+| 07.11.2002 | *keine Angabe* | Art. 40 | geändert | 37–102 |
+| 15.06.2010 | *keine Angabe* | Art. 2 | geändert | 45–103 |
+| 15.06.2010 | *keine Angabe* | Art. 5 | geändert | 45–103 |
+| 15.06.2010 | *keine Angabe* | Art. 6 | geändert | 45–103 |
+| 15.06.2010 | *keine Angabe* | Art. 10 | geändert | 45–103 |
+| 15.06.2010 | *keine Angabe* | Art. 11 | geändert | 45–99 |
+| 15.06.2010 | *keine Angabe* | Art. 12 | geändert | 45–99 |
+| 15.06.2010 | *keine Angabe* | Gliederungstitel 2.4. | eingefügt | 45–103 |
+| 15.06.2010 | *keine Angabe* | Art. 18<sup>bis</sup> | eingefügt | 45–103 |
+| 15.06.2010 | *keine Angabe* | Art. 18<sup>ter</sup> | eingefügt | 45–103 |
+| 15.06.2010 | *keine Angabe* | Art. 18<sup>quater</sup> | eingefügt | 45–103 |
+| 15.06.2010 | *keine Angabe* | Art. 42 | geändert | 45–103 |
+
+[^1]: ABl 1992, 839.
+[^2]: SR 935.61.
+[^3]: Abgekürzt AnwG. nGS 29–44. Vom Grossen Rat erlassen am 29. September 1993; nach unbenützter Referendumsfrist rechtsgültig geworden am 11. November 1993; in Vollzug ab 1. Juli 1994.
+[^4]: SR 935.61.
+[^5]: Art. 8 Bst. b und c AnwG, sGS 963.70.
+[^6]: Art. 15 Ziff. 5 und Art. 78 des EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1, in der Fassung nach Art. 43 dieses G.
+[^7]: Art. 4 ff. des BG über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000, SR 935.61.
+[^8]: SR 935.61.
+[^9]: SR 935.61.
+[^10]: SR 935.61.
+[^11]: Art. 281 ff. ZPG, sGS 961.2; Art. 99 VRP, sGS 951.1.
+[^12]: SR 311.0.
+[^13]: Art. 19 des BG über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000, SR 935.61.
+[^14]: sGS 951.1.
+[^15]: nGS 22–56 (sGS 961.1).
+[^16]: 1. Juli 1994.
+[^17]: nGS 45–103.
