@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 18.03"
 title: "Règlement concernant la remise en matière d'impôts directs"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/179403/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31809"
 format: "pdf"
 ---
@@ -153,7 +153,7 @@ Art. 24 Décision sur réclamation
 1 Le département prend, après instruction, une décision sur réclamation. Il peut déterminer à nouveau tous les éléments constitutifs de sa décision initiale et, après avoir entendu le
 requérant, modifier celle-ci au désavantage de celui-ci.
 2 La décision doit être motivée, notifiée par écrit au contribuable et indiquer les voies de droit.
-Art. 25 Recours à la commission cantonale de recours en matière administrative et au Tribunal administratif
+Art. 25 Recours au Tribunal administratif de première instance (1) et à la chambre administrative de la Cour de justice (1)
 Les articles 44 et suivants de la loi de procédure fiscale, du 4 octobre 2001, sont applicables par analogie.
 
 Chapitre VIII Intérêts moratoires et rémunératoires
@@ -181,10 +181,17 @@ D 3 18.03
 
 R concernant la remise en matière d’impôts directs
 
-Modification : néant
-
 Date d'adoption
-08.12.2008
 
 Entrée en vigueur
+
+08.12.2008
+
 01.01.2009
+
+01.01.2011
+
+01.01.2011
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (25 (note))
