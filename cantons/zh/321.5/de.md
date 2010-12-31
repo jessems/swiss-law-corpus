@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.5"
 title: "DNA-Verordnung"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/130798/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23248"
 format: "pdf"
 ---
@@ -21,33 +21,30 @@ oder vermissten Personen vom 20. Juni 2003 (DNA-Profil-Gesetz)2 und
 auf Art. 20 der Verordnung über die Verwendung von DNA-Profilen
 im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen vom 3. Dezember 2004 (DNA-Profil-Verordnung)3,
 beschliesst:
-§ 1. Hat eine Behörde in einem Strafverfahren das DNA-Profil Behandlung von
+§ 1. 1 Hat eine Behörde in einem Strafverfahren das DNA-Profil Behandlung von
 einer Person erstellen lassen, gibt sie dies bei einer Verfahrensüber- DNA-Profilen
 und DNAgabe der übernehmenden Behörde bekannt.
-Proben im StrafFür die Behandlung von Proben und DNA-Analysedaten, die im verfahren
-Rahmen einer Verfahrensübergabe nicht weitergegeben werden,
-bleibt die besitzende Behörde verantwortlich.
-§ 2. Als Polizei im Sinne von Art. 7 Abs. 1 DNA-Profil-Gesetz2 Anordnung von
+Proben im Straf2 Für die Behandlung von Proben und DNA-Analysedaten, die im verfahren
+Rahmen einer Verfahrensübergabe nicht weitergegeben werden, bleibt
+die besitzende Behörde verantwortlich.
+§ 2. 1 Als Polizei im Sinne von Art. 7 Abs. 1 DNA-Profil-Gesetz2 Anordnung von
 gelten die Kantonspolizei Zürich sowie die Stadtpolizeien Zürich und Probenahmen
 durch die Polizei
 Winterthur.
-Wird eine Probenahme angeordnet, erfolgt die Information der
+2 Wird eine Probenahme angeordnet, erfolgt die Information der
 betroffenen Person gemäss Art. 15 Abs. 1 DNA-Profil-Gesetz2 im Auftrag der anordnenden Behörde durch die Behörde, welche die Probe
 nimmt.
-§ 3.4 Richterliche Behörde im Sinne von Art. 7 Abs. 3 DNA-Profil- Richterliche
-Behörde
-Gesetz2 ist die Präsidentin oder der Präsident der Anklagekammer.
-§ 4. Die Oberstaatsanwaltschaft entscheidet über die Probenahme Zuständige
-und die Erstellung eines DNA-Profils gemäss Art. 23 Abs. 3 DNA- Behörde bei
-Straf- und MassProfil-Gesetz2.
-nahmenvollzug
+§§ 3 und 4.6
 § 5. Als tatortberechtigte Mitarbeiterinnen und Mitarbeiter im Profile von
 TatortSinne von Art. 11 Abs. 1 DNA-Profil-Verordnung3 gelten
 berechtigten
-a) die von der Leitung des Instituts für Rechtsmedizin der Universität
+a. die von der Leitung des Instituts für Rechtsmedizin der Universität
 Zürich bezeichneten Personen,
+b. die von den jeweiligen Kommandos bezeichneten Angehörigen der
+Kantonspolizei sowie der Stadtpolizeien Zürich und Winterthur,
+c. die von der Oberstaatsanwaltschaft und der Oberjugendanwaltschaft5 bezeichneten Angehörigen der Strafuntersuchungsbehörden.
 
-1. 1. 06 - 51
+1. 1. 11 - 71
 
 1
 
@@ -55,9 +52,6 @@ Zürich bezeichneten Personen,
 
 DNA-Verordnung
 
-b) die von den jeweiligen Kommandos bezeichneten Angehörigen der
-Kantonspolizei sowie der Stadtpolizeien Zürich und Winterthur,
-c) die von der Oberstaatsanwaltschaft und der Jugendstaatsanwaltschaft bezeichneten Angehörigen der Strafuntersuchungsbehörden.
 Löschung von
 Daten ausserhalb des DNAProfil-Informationssystems
 
@@ -73,14 +67,13 @@ Löschungen
 Meldung von
 Löschungsereignissen
 
-§ 8. Die im Anhang zu dieser Verordnung genannten Behörden
+§ 8. 1 Die im Anhang zu dieser Verordnung genannten Behörden
 melden Löschungsereignisse mit dem Löschungsdatum und die Annullierung von Löschungsterminen innert 20 Tagen nach Eintritt des für
 die Löschung oder Annullierung massgeblichen Ereignisses an die in
 § 7 bezeichnete Stelle.
-Behörden, die gestützt auf die EDNA-Verordnung vom 31. Mai
-2000 die Erstellung von im Informationssystem aufgenommenen
-DNA-Profilen angeordnet haben, melden der in § 7 bezeichneten
-Stelle bis 31. Juli 2009 die entsprechenden Löschungsdaten.
+2 Behörden, die gestützt auf die EDNA-Verordnung vom 31. Mai
+2000 die Erstellung von im Informationssystem aufgenommenen DNAProfilen angeordnet haben, melden der in § 7 bezeichneten Stelle bis
+31. Juli 2009 die entsprechenden Löschungsdaten.
 
 Vernichtung von
 Proben
@@ -100,6 +93,10 @@ OS 60, 229.
 SR 363.
 3 SR 363.1.
 4 In Kraft seit 1. November 2005 (OS 60, 329).
+5 Fassung gemäss RRB vom 3. November 2010 (OS 65, 779; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
+6 Aufgehoben durch RRB vom 3. November 2010 (OS 65, 779; ABl 2010, 2429).
+In Kraft seit 1. Januar 2011.
 2
 
 2
@@ -173,6 +170,6 @@ Staatsanwaltschaft, Gericht
 
 Polizei
 
-1. 1. 06 - 51
+1. 1. 11 - 71
 
 3
