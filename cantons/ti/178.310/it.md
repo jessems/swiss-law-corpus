@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "178.310"
 title: "Regolamento sulla tariffa per i casi di patrocinio d’ufficio e di assistenza giudiziaria e per la fissazione delle ripetibili"
 lang: "it"
-version: "2009-05-08"
-source: "https://www.lexfind.ch/tolv/127177/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/127180/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22722"
 format: "pdf"
 ---
@@ -66,19 +66,28 @@ Art. 5
 Salvo diversa decisione del giudice, nelle cause di protezione dell’unione coniugale e in quelle di
 divorzio su richiesta comune o su richiesta unilaterale, è riconosciuto un onorario massimo, calcolato sulla
 base dell’art. precedente, di fr. 5000.--.
+c. Al di fuori dell’orario di lavoro usuale
+[1]
+1
+Art. 5a
+L’onorario dell’avvocato per la partecipazione a interrogatori al di fuori dell’orario di lavoro
+usuale è fissato a fr. 250.-- l’ora; quello del praticante legale a fr. 110.-- l’ora.
+2
+È considerato al di fuori dell’orario di lavoro usuale l’intervento eﬀettuato tra le ore 20.00 e le ore 08.00 dei
+giorni feriali e quello nei giorni festivi ufficiali e di sabato.
 4. Spese
 1
 Art. 6
 Al patrocinatore può essere riconosciuto un importo forfetario in per cento dell’onorario quale
 rimborso per le spese di cancelleria, come quelle di spedizione, di comunicazione, delle fotocopie e di
-[1]
+[2]
 apertura e archiviazione dell’incarto; il rimborso è calcolato secondo la tariffa seguente:
+
 onorario
 rimborso spese
 sino a fr. 5’000.-10%
 oltre i fr. 5’000.-- sino a fr. 10’000.-6%, ma almeno fr. 500.-oltre i fr. 10’000.-- sino a fr. 20’000.-5%, ma almeno fr. 600.-oltre i fr. 20’000.-4%, ma almeno fr. 1000.-2
 Il patrocinatore ha diritto al rimborso delle altre spese sopportate nell’interesse del cliente o da questi
-
 cagionate, quali, in particolare, le note e fatture pagate a terzi ed a uﬃci pubblici per il cliente, le spese di
 trasferta e le spese di pernottamento e vitto fuori domicilio.
 3
@@ -154,6 +163,7 @@ Art. 12
 Nelle pratiche il cui valore non è determinato o determinabile, le ripetibili sono stabilite in base al
 tempo di lavoro applicando la tariﬀa di fr. 280.-- l’ora per l’avvocato e di fr. 120.-- l’ora per il praticante; è
 applicabile per analogia l’art. 11 cpv. 5.
+
 4. Eccezioni
 1
 Art. 13
@@ -163,7 +173,6 @@ causa lo giustifichino, l’autorità competente può derogare alle disposizioni
 2
 Se la causa non termina con un giudizio di merito, in particolare in caso di ritiro del rimedio giuridico, di
 desistenza o di irricevibilità, le ripetibili possono essere ridotte in misura adeguata.
-
 5. Determinazione delle ripetibili
 1
 Art 14
@@ -183,7 +192,7 @@ Nel caso in cui la decisione sul patrocinio d’uﬃcio o sull’assistenza giud
 prima dell’entrata in vigore del presente regolamento, si applicano le disposizioni previgenti.
 2
 Per i procedimenti aperti prima dell’entrata in vigore del regolamento, le ripetibili sono ﬁssate secondo il
-[2]
+[3]
 diritto previgente.
 V. Entrata in vigore
 Art. 17
@@ -194,6 +203,8 @@ Pubblicato nel BU 2007, 727.
 
 [1]
 [2]
+[3]
 
+Art. introdotto dal R 28.9.2010; in vigore dal 1.1.2011 - BU 2010, 403.
 Cpv. modificato dal R 5.5.2009; in vigore dall’8.5.2009 - BU 2009, 199.
 Cpv. introdotto dal R 18.3.2008; in vigore dal 21.3.2008 - BU 2008, 144.
