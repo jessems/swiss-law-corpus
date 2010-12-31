@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2010-08-01"
-source: "https://zh.odat.ch/cc/631.11-070.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/631.11-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22362"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -57,19 +57,19 @@ Bei Verfügungen treten die gesetzlich mit ihrer Nichtbeachtung verbundenen Rech
 
 <sup>1</sup> Zeugen werden zur Wahrheit ermahnt und auf die Straffolgen des falschen Zeugnisses aufmerksam gemacht.
 
-<sup>2</sup> Zeugen werden unter sinngemässer Anwendung der §§ 157–168 Zivilprozessordnung (ZPO[^4]) einvernommen. Vorbehalten bleibt § 249 StG[^3].
+<sup>2</sup> Sie werden unter sinngemässer Anwendung der Bestimmungen der ZPO[^4] einvernommen. Vorbehalten bleibt § 249 StG[^3].[^5]
 
 <sup>3</sup> Den Parteien ist Gelegenheit zu geben, der Zeugeneinvernahme beizuwohnen.
 
-###### § 7 2. Beizug von Sachverständigen
+###### § 7[^5] 2. Beizug von Sachverständigen
 
-Soweit die Steuerbehörden Sachverständige beiziehen, finden die §§ 171–182 ZPO[^4] sinngemässe Anwendung. Für den Ausstand ist § 119 StG[^3] zu beachten.
+Soweit die Steuerbehörden Sachverständige beiziehen, finden die Art. 183–188 ZPO[^4] sinngemässe Anwendung. Für den Ausstand ist § 119 StG[^3] zu beachten.
 
 ### C. Form und Zustellung von Verfügungen und Entscheiden
 
 ###### § 8 1. Formelle Anforderungen
 
-<sup>1</sup> Aufforderungen und Mahnungen zur Einreichung einer Steuererklärung sowie Steuerrechnungen und Zahlungsaufforderungen können durch Formular erfolgen und bedürfen keiner Unterschrift. Auflagen, Einschätzungs- und Einspracheentscheide sowie Entscheide über die Festsetzung der interkommunalen Ausscheidungsgrundlagen können ebenfalls ohne Unterschrift eröffnet werden.[^5]
+<sup>1</sup> Aufforderungen und Mahnungen zur Einreichung einer Steuererklärung sowie Steuerrechnungen und Zahlungsaufforderungen können durch Formular erfolgen und bedürfen keiner Unterschrift. Auflagen, Einschätzungs- und Einspracheentscheide sowie Entscheide über die Festsetzung der interkommunalen Ausscheidungsgrundlagen können ebenfalls ohne Unterschrift eröffnet werden.[^6]
 
 <sup>2</sup> Andere Verfügungen sowie Entscheide werden vom handelnden Beamten oder Behördemitglied oder vom Sekretär oder Protokollführer der Behörde unterzeichnet.
 
@@ -381,11 +381,11 @@ Zahlungen für Staats- und Gemeindesteuern werden anteilmässig auf Staat und Ge
 
 Missachtet eine Gemeinde trotz Mahnung die Bezugsvorschriften, kann die Finanzdirektion rückständige Arbeiten auf Kosten der Gemeinde durch das kantonale Steueramt ausführen lassen.
 
-### E. Vereinfachtes Abrechnungsverfahren für kleine Arbeitsentgelte[^6]
+### E. Vereinfachtes Abrechnungsverfahren für kleine Arbeitsentgelte[^7]
 
-###### § 57a[^6] Verteilung der Steuern
+###### § 57a[^7] Verteilung der Steuern
 
-Die Steuern, die von den AHV-Ausgleichskassen im vereinfachten Abrechnungsverfahren für kleine Arbeitsentgelte nach den Art. 2 und 3 des Bundesgesetzes vom 17. Juni 2005 gegen die Schwarzarbeit[^7] bezogen und an das kantonale Steueramt abgeliefert werden, werden gemäss §§ 36 und 37 der Verordnung über die Quellensteuer für ausländische Arbeitnehmer (Quellensteuerverordnung I) vom 2. Februar 1994[^8]
+Die Steuern, die von den AHV-Ausgleichskassen im vereinfachten Abrechnungsverfahren für kleine Arbeitsentgelte nach den Art. 2 und 3 des Bundesgesetzes vom 17. Juni 2005 gegen die Schwarzarbeit[^8] bezogen und an das kantonale Steueramt abgeliefert werden, werden gemäss §§ 36 und 37 der Verordnung über die Quellensteuer für ausländische Arbeitnehmer (Quellensteuerverordnung I) vom 2. Februar 1994[^9]
 
 auf Kanton und Gemeinden aufgeteilt.
 
@@ -449,7 +449,7 @@ Die Kirchensteuern werden in der Steuerrechnung gesondert ausgewiesen.
 
 Das gesetzliche Pfandrecht für die Grundsteuern erstreckt sich auch auf die Zinsen gemäss §§ 71 und 72.
 
-###### § 69[^5] 3. Pflicht zur Information über das gesetzliche Grundpfandrecht
+###### § 69[^6] 3. Pflicht zur Information über das gesetzliche Grundpfandrecht
 
 <sup>1</sup> Die Notariate und Grundbuchämter machen die Parteien ausdrücklich auf das Bestehen und die Tragweite des gesetzlichen Grundpfandrechts für die Grundsteuern aufmerksam. Insbesondere erwähnen sie, dass das Grundstück des Erwerbers allenfalls für sämtliche Grundsteuern haftet
 
@@ -474,13 +474,13 @@ Die Notariate und Grundbuchämter übergeben bei einer Handänderung oder einem 
 
 <sup>2</sup> Im Übrigen gilt § 54 sinngemäss. Rückerstattungen aus Verlustverrechnungen gemäss § 224 Abs. 3 StG[^3] sind jedoch nicht zu verzinsen.
 
-###### § 72[^9]
+###### § 72[^10]
 
 ###### § 73 6. Mitteilungspflicht der Grundsteuerbehörden
 
 Die für die Einschätzung zuständige Behörde stellt dem kantonalen Steueramt von allen Entscheiden, einschliesslich der Einspracheentscheide und Strafbescheide, für jeden Steuerpflichtigen je eine Ausfertigung zu.
 
-###### § 74[^9]
+###### § 74[^10]
 
 # Dritter Teil: Steuerstrafrecht
 
@@ -490,7 +490,7 @@ Die für die Einschätzung zuständige Behörde stellt dem kantonalen Steueramt 
 
 <sup>2</sup> Alle übrigen Bussen wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung werden durch das kantonale Steueramt bezogen und fallen in die Staatskasse.
 
-<sup>3</sup> Die Bussen sind innert 30 Tagen nach Zustellung des Strafbescheids zu entrichten. Das Ergreifen eines ordentlichen Rechtsmittels hemmt die Zahlungsfrist.[^10]
+<sup>3</sup> Die Bussen sind innert 30 Tagen nach Zustellung des Strafbescheids zu entrichten. Das Ergreifen eines ordentlichen Rechtsmittels hemmt die Zahlungsfrist.[^11]
 
 <sup>4</sup> Für verspätete Zahlungen werden Verzugszinsen erhoben. Auf vorzeitige Zahlungen sowie auf Rückerstattungen werden Vergütungszinsen berechnet.
 
@@ -527,10 +527,11 @@ Die Verordnung tritt am 1. Januar 1999 in Kraft. Auf den gleichen Zeitpunkt wird
 [^1]: OS 54, 526.
 [^2]: SR 642.123.
 [^3]: LS 631.1.
-[^4]: LS 271.
-[^5]: Fassung gemäss RRB vom 1. November 2000 (OS 56, 339). In Kraft seit 1. Januar 2001.
-[^6]: Eingefügt durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^7]: SR 822.41.
-[^8]: LS 631.41.
-[^9]: Aufgehoben durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^10]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^4]: SR 272.
+[^5]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 805; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^6]: Fassung gemäss RRB vom 1. November 2000 (OS 56, 339). In Kraft seit 1. Januar 2001.
+[^7]: Eingefügt durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^8]: SR 822.41.
+[^9]: LS 631.41.
+[^10]: Aufgehoben durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^11]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
