@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2010-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/339/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/924/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.03.2010)
+Vom 25.06.1980 (Stand 01.01.2011)
 
 Das Aargauer Volk,
 
@@ -555,6 +555,10 @@ gibt sich nachstehende Verfassung:
 
 <sup>1</sup> Der Sitz des Grossen Rates, des Regierungsrates und des Obergerichtes ist Aarau.
 
+###### § 71a \* Amtssprache
+
+<sup>1</sup> Die Amtssprache ist Deutsch. Behörden und Amtsstellen können auch in anderen Landessprachen oder in englischer Sprache verkehren, wenn anderen Verfahrensbeteiligten daraus keine Nachteile erwachsen.
+
 ###### § 72 Öffentlichkeit
 
 <sup>1</sup> Jede Person ist befugt, Einsicht in amtliche Akten zu nehmen. \*
@@ -764,7 +768,7 @@ gibt sich nachstehende Verfassung:
 
 ###### § 97 3. Gerichtsorganisation und Verfahrensrecht a) Allgemeines
 
-<sup>1</sup> Die Gerichte und ihre Verfahren sind durch Gesetz übersichtlich und einfach einzurichten. Es soll verlässlich und rasch Recht gesprochen werden können.
+<sup>1</sup> Die Gerichte sind durch Gesetz übersichtlich und einfach einzurichten. Es soll verlässlich und rasch Recht gesprochen werden können. \*
 
 <sup>2</sup> Der Kanton sorgt für unentgeltliche Rechtsauskunftsstellen.
 
@@ -778,18 +782,19 @@ gibt sich nachstehende Verfassung:
 
 <sup>1</sup> Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
-- a) die Friedensrichter,
+- a) \* die Schlichtungsbehörden,
 - b) die Bezirksgerichtspräsidenten,
-- c) die Bezirksgerichte,
+- c) \* die Bezirksgerichte
+- c<sup>bis</sup>) \* die Einzelrichterinnen und Einzelrichter am Obergericht,
 - d) das Obergericht.
 
-<sup>2</sup> Arbeitsrechtliche, handelsrechtliche und mietrechtliche Streitigkeiten können besonderen Gerichten zugewiesen werden.
+<sup>2</sup> Arbeitsrechtliche, handelsrechtliche, mietrechtliche und versicherungsrechtliche Streitigkeiten können besonderen Gerichten zugewiesen werden. \*
 
 ###### § 99 c) Strafgerichte
 
 <sup>1</sup> Die Strafgerichtsbarkeit wird ausgeübt durch:
 
-- a) die Strafbefehlsrichter,
+- a) \* das Zwangsmassnahmengericht,
 - a<sup>bis</sup>) \* die Bezirksgerichtspräsidenten,
 - b) die Bezirksgerichte,
 - c) die Jugendgerichte,
@@ -1141,6 +1146,13 @@ Bd. 10 S. 561
 | 24.03.2009 | 01.03.2010 | § 75 Abs. 2 | geändert | 2010 S. 9 |
 | 24.03.2009 | 01.03.2010 | § 75 Abs. 3 | geändert | 2010 S. 9 |
 | 24.03.2009 | 01.03.2010 | § 100 Abs. 3 | eingefügt | 2010 S. 9 |
+| 16.03.2010 | 01.01.2011 | § 71a | eingefügt | 2010/5-06 |
+| 16.03.2010 | 01.01.2011 | § 99 Abs. 1, lit. a) | geändert | 2010/5-06 |
+| 23.03.2010 | 01.01.2011 | § 97 Abs. 1 | geändert | 2010/5-06 |
+| 23.03.2010 | 01.01.2011 | § 98 Abs. 1, lit. a) | geändert | 2010/5-06 |
+| 23.03.2010 | 01.01.2011 | § 98 Abs. 1, lit. c) | geändert | 2010/5-06 |
+| 23.03.2010 | 01.01.2011 | § 98 Abs. 1, lit. c<sup>bis</sup>) | eingefügt | 2010/5-06 |
+| 23.03.2010 | 01.01.2011 | § 98 Abs. 2 | geändert | 2010/5-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1169,6 +1181,7 @@ Bd. 10 S. 561
 | § 63 Abs. 3 | 18.12.2001 | 01.01.2003 | geändert | 2002 S. 335 |
 | § 70 | 16.05.2000 | 01.07.2002 | Titel geändert | 2002 S. 137 |
 | § 70 Abs. 2 | 16.05.2000 | 01.07.2002 | eingefügt | 2002 S. 137 |
+| § 71a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-06 |
 | § 72 Abs. 1 | 24.10.2006 | 01.07.2008 | geändert | 2008 S. 45 |
 | § 72 Abs. 2 | 24.10.2006 | 01.07.2008 | geändert | 2008 S. 45 |
 | § 75 Abs. 1 | 24.03.2009 | 01.03.2010 | geändert | 2010 S. 9 |
@@ -1192,7 +1205,13 @@ Bd. 10 S. 561
 | § 91 Abs. 2<sup>bis</sup>, lit. b) | 18.12.2001 | 01.01.2003 | eingefügt | 2002 S. 335 |
 | § 96 | 11.01.2005 | 01.08.2005 | Titel geändert | 2005 S. 195 |
 | § 96 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 195 |
+| § 97 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-06 |
 | § 97 Abs. 5 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 195 |
+| § 98 Abs. 1, lit. a) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-06 |
+| § 98 Abs. 1, lit. c) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-06 |
+| § 98 Abs. 1, lit. c<sup>bis</sup>) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-06 |
+| § 98 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-06 |
+| § 99 Abs. 1, lit. a) | 16.03.2010 | 01.01.2011 | geändert | 2010/5-06 |
 | § 99 Abs. 1, lit. a<sup>bis</sup>) | 25.06.2002 | 01.01.2003 | eingefügt | 2002 S. 353 |
 | § 99 Abs. 3 | 22.12.1998 | 01.01.2001 | eingefügt | 2000 S. 279 |
 | § 100 Abs. 3 | 24.03.2009 | 01.03.2010 | eingefügt | 2010 S. 9 |
