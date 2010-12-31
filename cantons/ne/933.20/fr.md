@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.20"
 title: "Loi sur le tourisme"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/58011/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/58012/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10976"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ juin
 1986
 
 Loi
-sur le tourisme
-§
+sur le tourisme (LTour)1)
 
 Etat au
 er
-1 juillet 2009
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 14 novembre 1984, et d'une
@@ -80,7 +79,12 @@ a) Au niveau cantonal:
 b) Au niveau communal:
 – les autorités communales, selon la loi sur les communes.
 
-§RLN XII 210
+1)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RLN XII 210
 
 1
 
@@ -137,7 +141,6 @@ différentes associations spécialisées.
 
 Le département peut déléguer certaines tâches à la Fédération neuchâteloise
 du tourisme ou à d'autres organes disposant d'un secrétariat permanent.
-
 Communes
 
 Art. 7 Les communes participent à l'élaboration et à la mise en oeuvre de la
@@ -147,7 +150,7 @@ politique définie par le Conseil d'Etat.
 neuchâtelois"
 a) statut
 
-Art. 81) 1"Tourisme neuchâtelois" est une association de droit privé reconnue
+Art. 82) 1"Tourisme neuchâtelois" est une association de droit privé reconnue
 d'utilité publique après approbation de ses statuts par le Conseil d'Etat.
 2
 
@@ -155,7 +158,7 @@ Il est l'organisation faîtière du tourisme neuchâtelois.
 
 b) tâches
 
-Art. 92) 1"Tourisme neuchâtelois" est chargé de promouvoir le tourisme
+Art. 93) 1"Tourisme neuchâtelois" est chargé de promouvoir le tourisme
 neuchâtelois.
 2
 
@@ -163,8 +166,8 @@ Il a notamment pour tâches:
 
 a) la promotion touristique à l'extérieur du canton;
 b) l'accueil touristique dans le canton;
-1)
 2)
+3)
 
 2
 
@@ -183,12 +186,7 @@ Il est l'organe de consultation du Conseil d'Etat et du département en matière
 touristique.
 c) organisation
 
-3)
-
-1
-
-Art. 10
-Tourisme neuchâtelois comprend des représentants de tous les
+Art. 104) 1Tourisme neuchâtelois comprend des représentants de tous les
 milieux touristiques du canton.
 2
 
@@ -196,7 +194,6 @@ Il est organisé de manière à répondre aux besoins du tourisme neuchâtelois,
 sur le plan cantonal et sur le plan régional, en garantissant notamment la
 coordination, la collaboration et l'efficacité entre les professionnels du
 tourisme.
-
 3
 
 La nomination de son président est soumise à la ratification du Conseil d'Etat.
@@ -204,13 +201,13 @@ La nomination de son président est soumise à la ratification du Conseil d'Etat
 Office des vins de
 Neuchâtel
 
-Art. 114)
+Art. 115)
 
 Groupements
 d'importance
 cantonale
 
-Art. 125) Les groupements d'importance cantonale dont le but est en relation
+Art. 126) Les groupements d'importance cantonale dont le but est en relation
 étroite avec le tourisme, spécialement les associations professionnelles et
 celles qui ont pour objet le développement des infrastructures touristiques,
 peuvent être sollicités par Tourisme neuchâtelois pour collaborer à l'exécution
@@ -220,9 +217,15 @@ Associations
 locales à but
 touristique
 
-Art. 136) 1Les associations locales qui poursuivent un but touristique
+Art. 13
+Les associations locales qui poursuivent un but touristique
 (associations de développement, syndicats d'initiative, etc.) peuvent être
 reconnues par le Conseil d'Etat.
+
+7)
+
+1
+
 2
 
 Constituent notamment des buts touristiques:
@@ -235,17 +238,16 @@ c) l'accueil des hôtes.
 La reconnaissance suppose en outre que le but poursuivi soit conforme à
 l'intérêt général et que l'activité prévue corresponde à un besoin pour la région
 ou la localité concernée.
-
 4
 
 Pour autant que leurs objectifs ne se confondent pas avec ceux de Tourisme
 neuchâtelois, les associations locales à but touristique reconnues par le
 Conseil d'Etat peuvent bénéficier d'une part du produit de la taxe de séjour.
 
-3)
 4)
 5)
 6)
+7)
 
 Teneur selon L du 8 février 1995 (FO 1995 N° 14)
 er
@@ -263,7 +265,12 @@ Section 1
 Généralités
 Moyens financiers
 
-Art. 147) Les moyens financiers destinés au développement du tourisme sont:
+8)
+
+Art. 14
+
+Les moyens financiers destinés au développement du tourisme sont:
+
 a) les subventions des pouvoirs publics;
 b) la part du produit des patentes;
 c) le produit de la taxe de séjour;
@@ -277,7 +284,7 @@ Subvention et produit des patentes
 Subventions des
 pouvoirs publics
 
-Art. 158) 1L'Etat participe au financement de Tourisme neuchâtelois par le
+Art. 159) 1L'Etat participe au financement de Tourisme neuchâtelois par le
 versement d'une part du produit des patentes.
 2
 
@@ -287,12 +294,13 @@ Il peut lui accorder d'autres prestations.
 
 Chaque commune verse à Tourisme neuchâtelois une contribution annuelle
 fixée par le Conseil d'Etat proportionnellement au nombre de ses habitants.
-
 Part du produit
 des patentes
 
-Art. 169) La part du produit des patentes destinée à Tourisme neuchâtelois
-est fixée par la loi sur les établissements publics (LEP), du 1er février 199310).
+Art. 1610) La part du produit des patentes destinée à Tourisme neuchâtelois
+er
+11)
+est fixée par la loi sur les établissements publics (LEP), du 1 février 1993 .
 Section 3
 
 Taxe de séjour
@@ -312,15 +320,15 @@ Sont exonérés de la taxe de séjour calculée par nuitée ou par installation:
 
 a) les personnes de moins de 18 ans révolus;
 
-7)
+8)
 
 Teneur selon L du 8 février 1995 (FO 1995 N° 14)
 Teneur selon L du 8 février 1995 (FO 1995 N° 14)
-9)
-Teneur selon L du 8 février 1995 (FO 1995 N° 14)
 10)
+Teneur selon L du 8 février 1995 (FO 1995 N° 14)
+11)
 RSN 933.10
-8)
+9)
 
 4
 
@@ -339,11 +347,10 @@ Art. 18
 1
 
 La taxe de séjour s'élève à un montant de:
-er
 
 a) Fr.
 
-2.– par nuit passée dans un hôtel de 1 rang;
+2.– par nuit passée dans un hôtel de 1er rang;
 
 b) Fr.
 
@@ -358,8 +365,8 @@ d) Fr.
 2.– par installation d'hébergement et par nuit passée dans un
 campement,
 
-40.– par mois ou
 Fr.
+40.– par mois ou
 Fr. 100.– par année à forfait, lorsqu'une installation stationne pendant
 une durée prolongée;
 e) Fr.
@@ -374,12 +381,10 @@ Fr. 100.– à Fr. 300.– par année à forfait.
 
 Le Conseil d'Etat est autorisé à doubler, au maximum, les montants indiqués
 ci-devant.
-
 3
 
 La taxe de séjour est encaissée selon les prescriptions édictées par le
 Conseil d'Etat.
-
 Statistiques
 cantonales des
 arrivées et des
@@ -403,7 +408,7 @@ prévues aux articles 17 et 19.
 
 Attributions
 
-Art. 2111) 1Le produit de la taxe de séjour est réparti entre Tourisme
+Art. 2112) 1Le produit de la taxe de séjour est réparti entre Tourisme
 neuchâtelois, d'une part, et, d'autre part, les associations locales à but
 touristique reconnues par le Conseil d'Etat, dont les objectifs ne se confondent
 pas avec ceux de Tourisme neuchâtelois.
@@ -411,7 +416,7 @@ pas avec ceux de Tourisme neuchâtelois.
 
 Le Conseil d'Etat arrête les critères de répartition.
 
-11)
+12)
 
 Teneur selon L du 8 février 1995 (FO 1995 N° 14)
 
@@ -426,9 +431,7 @@ leur rayon d'activité.
 
 A défaut d'association locale, le produit de la taxe de séjour est entièrement
 acquis à Tourisme neuchâtelois.
-12)
-
-Art. 22 et 23
+Art. 22 et 2313)
 Section 4
 
 Taxe de tourisme
@@ -452,7 +455,6 @@ recevoir des tentes, caravanes et maisons mobiles.
 
 Le Conseil d'Etat est habilité à étendre l'assujettissement à la taxe à certains
 commerces bénéficiant du tourisme de manière évidente.
-
 Taux
 
 Art. 26 1Le Conseil d'Etat arrête les taux de la taxe de tourisme dans les
@@ -467,7 +469,9 @@ encaissement.
 Section 5
 
 Fonds cantonal du tourisme
-Art. 27 à 3013)
+Art. 27 à 30
+
+14)
 
 CHAPITRE 4
 Dispositions diverses et finales
@@ -486,14 +490,14 @@ Art. 32 1Lorsque le département détermine les équipements de base
 favorisant le tourisme, il fixe la répartition des frais d'investissement et
 d'entretien qui en résultent en tenant compte de l'intérêt des différentes
 
-12)
 13)
+14)
 
 6
 
 Abrogés par L du 8 février 1995 (FO 1995 N° 14)
 er
-Abrogé par L du 22 mai 1996 (FO 1996 N° 39) avec ef fet au 1 janvier 1996
+Abrogé par L du 22 mai 1996 (FO 1996 N° 39) avec effet au 1 janvier 1996
 
 933.20
 personnes, associations, sociétés ou communes qui en retirent des
@@ -502,14 +506,20 @@ avantages.
 
 A titre exceptionnel, la répartition peut être allégée en fonction de l'intérêt
 restreint que l'équipement présente pour certaines personnes.
+Procédure –voies
+de droit
 
-Recours
+Art. 3315) 1La procédure et les voies de droit sont régies par la loi sur la
+16)
+procédure et la juridiction administratives (LPJA), du 27 juin 1979 .
+2
 
-Art. 33 Les décisions des autorités communales peuvent faire l'objet d'un
-recours au département compétent et celles de ce dernier peuvent être
-portées devant le Tribunal administratif, conformément à la loi sur la procédure
-et la juridiction administratives (LPJA)14).
+Les décisions prises par les communes peuvent faire l'objet d'un recours au
+département.
+3
 
+Les décisions du département peuvent faire l'objet de recours au Tribunal
+cantonal.
 Frais
 
 Art. 34 Les autres frais que ceux prévus sous chapitre troisième et
@@ -539,19 +549,24 @@ Dispositions
 abrogées et
 modifiées
 
-Art. 38 1Les articles 61 à 64 de la loi sur les établissements publics, les
+Art. 38 Les articles 61 à 64 de la loi sur les établissements publics, les
 cercles, les débits de boissons alcooliques et autres établissements
-analogues, du 2 juillet 196215), sont abrogés.
+analogues, du 2 juillet 196217), sont abrogés.
+
+1
+
 2
 
 L'article 23 de ladite loi est abrogé et remplacé par la disposition suivante:
-Art.2316)
 
 Répartition
 
 Entrée en vigueur
 
+Art.23
 Art. 39
+
+18)
 
 1
 
@@ -567,13 +582,15 @@ L'entrée en vigueur est fixée avec effet au 1er janvier 1987, sous réserve de
 articles 24, 25 et 26. Le Conseil d'Etat déterminera la date d'entrée en vigueur
 des dispositions relatives à la taxe de tourisme (art. 24 à 26).
 
-14)
+15)
 
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 RSN 152.130
+17)
 er
 RLN III 146; actuellement L du 1 février 1993 (RSN 933.10)
-16)
+18)
 Texte inséré dans ladite loi.
-15)
+16)
 
 7
