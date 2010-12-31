@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/178105/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31674"
 format: "pdf"
 ---
@@ -171,8 +171,8 @@ Art. 36 Fixation
 1 Les émoluments des notaires sont fixés conformément à un règlement édicté par le Conseil d’Etat.
 2 Les honoraires, s’il y a lieu, sont fixés à l’amiable, compte tenu de la complexité, de l’importance de l’activité déployée, de la responsabilité assumée, ainsi que de la situation du
 client.
-3 Tout litige relatif aux émoluments et honoraires est, sur requête de la partie la plus diligente, tranché par le président du Tribunal de première instance, siégeant en Chambre du
-conseil.
+3 Tout litige relatif aux émoluments et honoraires est, sur requête de la partie la plus diligente, tranché par le président du Tribunal civil. Le président de la Cour de justice est
+compétent pour connaître des recours.(12)
 Art. 37 Dépôt préalable
 Les notaires peuvent exiger des parties le dépôt préalable d’une somme suffisante pour couvrir les droits, émoluments, frais et honoraires auxquels donnent lieu les actes qu’ils sont
 appelés à recevoir.
@@ -330,8 +330,10 @@ Entrée en vigueur
 31.08.2010
 
 02.07.2010
+28.11.2010
 
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n.t. : dénomination du département (49/1)
@@ -346,3 +348,4 @@ Modifications :
 10. n. : 38/2, 50/4, 56/2;
 n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
 11. n. : 41A; n.t. : 51/3
+12. n.t. : 36/3
