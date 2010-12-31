@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26.01"
 title: "Règlement cantonal sur les Hautes écoles spécialisées"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177834/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177835/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31644"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 2 novembre 2005
 (Entrée en vigueur : 15 octobre 2005)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
@@ -137,7 +137,7 @@ prix.
 4 Des dispositions internes fixent les modalités relatives à la gestion des prix.
 Art. 17 Règlements d'études
 1 Chaque filière élabore un règlement d'études qui est approuvé par la direction générale de la Haute école de Genève, par délégation du département de l'instruction publique, de la
-culture et du sport(2) (ci-après : département).
+culture et du sport(2).
 2 Chaque règlement d'études comprend notamment le programme de formation, la description des unités de cours, des modules et le plan d'études. Il fixe par ailleurs les modalités et
 conditions d'évaluation des unités de cours et du travail de fin d'études, de la remédiation ou de la répétition, d'obtention des notes et d'attribution des crédits ECTS ainsi que du titre.
 
@@ -238,9 +238,9 @@ Genève dans les limites de l’alinéa 2 du présent article.
 2 Le recours dirigé contre une évaluation ou une appréciation selon un système de notes ou par toute autre méthode ne peut être formé que pour violation du droit. L'établissement
 arbitraire des faits est assimilé à la violation du droit.
 3 Le délai de recours est de 30 jours dès la communication de la décision attaquée.
-Art. 28 Recours au Tribunal administratif
+Art. 28 Recours à la chambre administrative de la Cour de justice (3)
 1 La décision de la direction générale de la Haute école de Genève prise à l'encontre d'une candidate ou d'un candidat, d'une étudiante ou d'un étudiant de la HES-SO est susceptible
-de recours dans les limites de l'article 27 devant le Tribunal administratif.(1)
+de recours dans les limites de l'article 27 devant la chambre administrative de la Cour de justice(3).(1)
 2 Le délai de recours est de 30 jours dès la communication de la décision attaquée.
 Art. 29 Recours à la commission de recours HES-S2
 1 La décision de la direction générale de la Haute école de Genève prise à l'encontre d'une candidate ou d'un candidat, d'une étudiante ou d'un étudiant de la HES-S2 est susceptible
@@ -261,7 +261,8 @@ majorité des suffrages par école; ceux du corps intermédiaire et du corps adm
 les conditions et modalités d'élections.
 6 Le scrutin peut être organisé par correspondance ou par voie électronique; les dates de scrutin sont fixées par la direction générale de la Haute école de Genève.
 7 Les décisions prises par les écoles en matière d’élection peuvent faire l’objet d’un recours devant la direction générale dans un délai de 6 jours. (1)
-8 Les décisions prises par la direction générale en matière d'élection peuvent faire l’objet d’un recours devant le Tribunal administratif dans un délai de 6 jours. (1)
+8 Les décisions prises par la direction générale en matière d'élection peuvent faire l’objet d’un recours devant la chambre administrative de la Cour de justice (3) dans un délai de
+6 jours.(1)
 Art. 31 Conseil de direction de la Haute école de Genève
 1 En application de l'article 12 de la loi sur les Hautes écoles spécialisées, du 19 mars 1998, les membres du conseil de direction de la Haute école de Genève se réunissent
 régulièrement.
@@ -283,11 +284,12 @@ e) deux représentantes ou représentants élus des étudiants.
 5 Pour chaque corps, il est constitué un collège électoral distinct. Nul ne peut être électrice, électeur ou éligible dans plus d’un collège électoral.
 6 Sont élus les candidates et les candidats qui ont obtenu la majorité des suffrages.
 7 Les décisions prises par les écoles en matière d’élection peuvent faire l’objet d’un recours devant la direction générale dans un délai de 6 jours. (1)
-8 Les décisions prises par la direction générale en matière d’élection peuvent faire l’objet d’un recours devant le Tribunal administratif dans un délai de 6 jours. (1)
+8 Les décisions prises par la direction générale en matière d’élection peuvent faire l’objet d’un recours devant la chambre administrative de la Cour de justice (3) dans un délai de
+6 jours.(1)
+
 9 La direction de l’école assume le secrétariat de la commission mixte. (1)
 10 Des dispositions internes précisent les modalités de fonctionnement de la commission mixte. (1)
 Art. 33 Evaluation interne
-
 Conformément à l'article 10 de l'ordonnance sur les Hautes écoles spécialisées (OHES), du 11 septembre 1996, les étudiantes et étudiants participent au contrôle de qualité et
 d'évaluation interne de leurs conditions de formation.
 Art. 34 Stages de pratique professionnelle
@@ -335,11 +337,14 @@ Entrée en vigueur
 11.03.2010
 
 18.05.2010
+01.01.2011
 
 18.05.2010
+01.01.2011
 
 Modifications :
 1 n. : 22/3, 30/8, (d. : 32/8-9 >> 32/9-10) 32/8;
 n.t. : 1, 12/1, 15/3, 15/5, 22/1, 26/1, 27, 28/1, 29/1, 29/3, 30/1, 30/7, 32/7;
 a. : chap. V (d. : chap. VI >> chap. V), 36 ( d. : 37-39 >> 36-38)
 2 n.t. : rectification selon 7C/1, B 2 05 (17/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (28 (note), 28/1, 30/8, 32/8)
