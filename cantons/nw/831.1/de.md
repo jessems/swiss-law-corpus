@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "831.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63694/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12155"
 format: "pdf"
 ---
@@ -131,10 +131,9 @@ Kosten des Rodungsersatzes und einer allfälligen Ersatzabgabe;
 2.
 
 voraussichtliche Kosten der Rekultivierung (Wiederaufforstung).
-3 Der Wert der mit der Rodung ermöglichten neuen Bodennutzung wird von der gemäss Güterschatzungsverordnung
-
-4 zuständigen Güterschatzungskommission festgesetzt.
+3 Der Wert der mit der Rodung ermöglichten neuen Bodennutzung wird vom kantonalen Steueramt festgesetzt. 24
 4 Massgebend für die Bemessung der Ausgleichsabgabe ist der Zeitpunkt der Erteilung der Rodungsbewilligung.
+
 5 Die Ausgleichsabgabe ist mit der Rodungsbewilligung zu eröffnen. Ist für die Rodungsbewilligung der Bund
 zuständig, wird die Ausgleichsabgabe durch die zuständige Direktion mit besonderer Verfügung eröffnet.
 6 Die Ausgleichsabgabe wird mit dem Rodungsbeginn beziehungsweise mit der Freigabe einer Rodungsetappe fällig.
@@ -183,8 +182,8 @@ Art. 11
 Zugänglichkeit
 
 1 Der ganze Wald ist der Allgemeinheit zugänglich. Vorrichtungen, welche die Zugänglichkeit des Waldes
-
 einschränken, sind verboten.
+
 2 Ausnahmen sind zulässig für die im öffentlichen Interesse notwendigen Einzäunungen und anderen
 Zutrittsbeschränkungen zu bestimmten Waldflächen, insbesondere zum Schutz von:
 
@@ -279,6 +278,7 @@ Sportpfade
 
 1 Das Oberforstamt kann mit Zustimmung der betroffenen Waldeigentümerinnen und Waldeigentümer und den
 Organen der Kantonspolizei besondere Sportpfade bewilligen.
+
 2 Der Regierungsrat regelt Installation, Betrieb, Unterhalt und Beseitigung der Anlagen sowie die Entschädigung der
 Waldeigentümerinnen und Waldeigentümer.
 
@@ -355,9 +355,9 @@ Massnahmen
 1 Die Gemeinden sind zuständig für vorsorgliche Massnahmen zur Abwehr von Naturereignissen im Sinne von Art. 22
 Abs. 1, die das Siedlungsgebiet bedrohen und die Sicherheit der Bevölkerung gefährden.
 2 Die Betreiberinnen und Betreiber von Anlagen wie Strassen, Bahnen, anderen Transportanlagen oder Kraftwerken
-
 sind dafür zuständig, dass vorsorgliche Massnahmen für die Sicherheit der Benützerinnen und Benützer vor
 Naturereignissen im Sinne von Art. 22 Abs. 1 getroffen werden.
+
 3 Bei Walderschliessungs- und Wanderwegen müssen diese Massnahmen nicht getroffen werden.
 4 Die Waldeigentümerinnen und Waldeigentümer treffen die erforderlichen Massnahmen im Rahmen ihrer
 Bewirtschaftungspflicht gemäss Art. 30.
@@ -445,6 +445,7 @@ Holznutzung
 
 1 Holzschläge im Wald bedürfen einer Bewilligung. Diese kann verweigert oder an Auflagen und Bedingungen geknüpft
 werden, wenn der vorgesehene Schlag die Schutz- oder Wohlfahrtsfunktionen des Waldes beeinträchtigt oder gefährdet.
+
 2 Nicht bewilligungspflichtig sind:
 
 1.
@@ -505,7 +506,6 @@ Art. 37
 Wildschäden
 
 1 Die Regelung des Wildbestandes erfolgt über die Jagdgesetzgebung 12 . Das Oberforstamt beantragt zuhanden der
-
 Jagdkommission den erforderlichen Wildabschuss.
 2 Kann die Erhaltung des Waldes, insbesondere seine natürliche Verjüngung, trotz Regulierung der Wildbestände nicht
 gesichert werden, erlässt der Regierungsrat ein Schadenverhütungskonzept, ordnet die zu treffenden Massnahmen an
@@ -530,8 +530,8 @@ forstlichen Lehrstätten 13 treffen.
 3 Das Oberforstamt stellt die Ausbildung der Waldarbeiterinnen und Waldarbeiter insbesondere mittels Kursen sicher.
 4 Für Personen, die im Wald gewerbsmässig Holzernte- und Motorsägearbeiten ausführen, ist die Grundausbildung
 nach den Richtlinien der Eidgenössischen forstlichen Ausbildungskommission oder eine gleichwertige Ausbildung
-
 obligatorisch. Für Personen mit beruflicher Erfahrung kann das Oberforstamt Ausnahmen bewilligen.
+
 Art. 39
 
 Beratung und Information
@@ -642,6 +642,7 @@ der Bedeutung, der Kosten und des Schwierigkeitsgrades der Projekte.
 3.
 
 der Wirtschaftlichkeit und der Wirksamkeit der Massnahme.
+
 5 Der Regierungsrat kann Beiträge unabhängig von den Leistungen des Bundes leisten.
 
 Art. 42
@@ -740,7 +741,6 @@ Gebühren 22
 1 Die Gebühren werden nach der Gebührengesetzgebung 20 festgesetzt.
 2 Für Arbeiten des Oberforstamtes im ausschliesslichen oder vorwiegenden Interesse der Waldeigentümerinnen oder
 Waldeigentümer beziehungsweise Dritter kann der Kanton nach Aufwand Rechnung stellen.
-
 3 Für die Gewährung von forstlichen Investitionskrediten werden Gebühren erhoben.
 
 Art. 49
@@ -778,8 +778,8 @@ Art. 52
 Strafbestimmung
 
 1 Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42–45 WaG 2 ) wird mit Busse 21 bestraft, wer
-vorsätzlich oder fahrlässig und ohne Berechtigung:
 
+vorsätzlich oder fahrlässig und ohne Berechtigung:
 1.
 
 im Wald bewilligungspflichtige Veranstaltungen im Sinne von Art. 12 durchführt;
@@ -830,8 +830,8 @@ Hängige Verfahren
 Die Gesuche sind von der nach neuem Recht zuständigen Behörde zu behandeln.
 2 Die beim Inkrafttreten dieses Gesetzes beim Regierungsrat oder beim Verwaltungsgericht hängigen
 Beschwerdeverfahren sind nach dem bisherigen Recht zu entscheiden. Der Rechtsschutz gegen Entscheide des
-
 Regierungsrates richtet sich nach Art. 49.
+
 Art. 56
 
 Waldbaufonds
@@ -843,7 +843,7 @@ Art. 57
 Änderung des Baugesetzes
 
 Das Gesetz vom 24. April 1988 über die Raumplanung und das öffentliche Baurecht (Baugesetz) 5 wird wie folgt
-geändert: ...
+geändert: …
 Art. 58
 
 Referendum und Inkrafttreten
@@ -947,3 +947,7 @@ Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in
 23
 
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
+
+24
+
+Fassung gemäss Landratsbeschluss vom 17. März 2010, A 2010, 501, 1348; in Kraft seit 1. Januar 2011
