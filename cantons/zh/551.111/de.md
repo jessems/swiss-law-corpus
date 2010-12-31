@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.111"
 title: "Dienstreglement für das kantonale Polizeikorps"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/551.111-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/551.111-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22224"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -371,11 +371,9 @@ Die Ausübung der Kriminalpolizei in den Städten Zürich und Winterthur erfolgt
 
 ## 2. Verhaftung, Hausdurchsuchung und Leibesvisitation
 
-###### § 62
+###### § 62[^10]
 
-Bei Verhaftungen und Hausdurchsuchungen sind die Bestimmungen des Gesetzes betreffend den Strafprozess[^10] zu beachten. Vorbehalten bleiben Untersuchungen, welche in Anwendung des Bundesgesetzes über die Bundesstrafrechtspflege[^11]
-
-durchzuführen sind.
+Bei Verhaftungen und Hausdurchsuchungen sind die Bestimmungen der Schweizerischen Strafprozessordnung[^11] zu beachten.
 
 ###### § 63
 
@@ -559,7 +557,7 @@ Dieses Reglement hebt das Dienstreglement vom 15. März 1911 auf. Es tritt am 1.
 [^7]: Heute zweite Wagenklasse.
 [^8]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 470). In Kraft seit 1. Januar 2005.
 [^9]: LS 551.151.
-[^10]: LS 321.
+[^10]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 800; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 [^11]: SR 312.0.
 [^12]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 373; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
 [^13]: LS 551.137.
