@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/128757/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ les membres des autorités judiciaires cantonales,
 
 c
 
-le personnel de l’administration centrale et de l’administration décentralisée du canton, [Teneur
+le personnel de l'administration centrale et de l'administration décentralisée du canton, [Teneur
 du 28. 3. 2006]
 
 d
@@ -566,23 +566,23 @@ crédits supplémentaires, le rapport de gestion et les autres affaires financi�
 du Ministère public. [Introduit le 19. 1. 2009]
 Art. 22 [Teneur du 19. 1. 2009]
 Commission de haute surveillance [Teneur du 9. 2. 2004]
-1 La Commission de haute surveillance se compose de 17 membres.
-2 Dans l’exercice de la haute surveillance, elle remplit en particulier les tâches suivantes:
+1 La Commission de haute surveillance se compose de 17 membres. []
+2 Dans l'exercice de la haute surveillance, elle remplit en particulier les tâches suivantes:
 
 a
 
-elle exerce la haute surveillance sur le Conseil-exécutif, l’administration et d’autres organismes
+elle exerce la haute surveillance sur le Conseil-exécutif, l'administration et d'autres organismes
 chargés de tâches publiques;
 
 b
 
-elle examine les rapports présentés par le Conseil-exécutif qui revêtent de l’importance pour
-l’exercice de la haute surveillance au sens de la lettre a;
+elle examine les rapports présentés par le Conseil-exécutif qui revêtent de l'importance pour
+l'exercice de la haute surveillance au sens de la lettre a;
 
 c
 
 elle examine les recherches systématiques et les études concernant les tâches et les mesures
-menées sur mandat du Conseil-exécutif, de l’administration ou d’autres organismes chargés de
+menées sur mandat du Conseil-exécutif, de l'administration ou d'autres organismes chargés de
 tâches publiques;
 
 d
@@ -592,8 +592,8 @@ relevant du domaine de compétence du canton;
 
 e
 
-elle exerce la surveillance de la mise en oeuvre des ordonnances exploratoires édictées par le
-Conseil-exécutif en vertu de l’article 44 de la loi du 20 juin 1995 sur l’organisation du Conseilexécutif et de l’administration (loi d’organisation, LOCA) [RSB 152.01];
+elle exerce la surveillance de la mise en œuvre des ordonnances exploratoires édictées par le
+Conseil-exécutif en vertu de l'article 44 de la loi du 20 juin 1995 sur l'organisation du Conseilexécutif et de l'administration (loi d'organisation, LOCA) [RSB 152.01];
 
 f
 
@@ -620,7 +620,7 @@ mesures et décisions concernant les relations extérieures qui sont importants 
 d
 
 elle examine les traités (art. 88, al. 4 ConstC) et les affaires ressortissant exclusivement au
-Conseil-exécutif qui entrent dans l’exercice de la haute surveillance au sens de l’alinéa 2, lettre a.
+Conseil-exécutif qui entrent dans l'exercice de la haute surveillance au sens de l'alinéa 2, lettre a.
 
 4 Elle peut donner son avis à la commission consultative et présenter une proposition au Grand Conseil
 
@@ -628,37 +628,51 @@ au sujet des affaires du Grand Conseil qui ont des incidences significatives sur
 les relations extérieures. [Anciens alinéas 3 et 4]
 5 En ce qui concerne les consultations fédérales, le Grand Conseil peut prendre ses décisions sans le
 
-préavis de la commission s’il y a urgence. [Anciens alinéas 3 et 4]
-Art. 23
+préavis de la commission s'il y a urgence. [Anciens alinéas 3 et 4]
+Art. 23 [Teneur du 19. 1. 2009]
 Commission de justice [Teneur du 9. 2. 2004]
-1 La Commission de justice se compose de 15 membres. Elle contrôle, dans le cadre de la haute
+1 La Commission de justice se compose de 15 membres.
+2 Elle remplit en particulier les tâches suivantes:
 
-surveillance, la gestion des tribunaux cantonaux suprêmes, des commissions d'estimation en matière
-d'expropriation, de la Commission des recours en matière fiscale, de la Commission des améliorations
-foncières, de la Commission de recours en matière de mesures à l'égard des conducteurs de véhicules
-ainsi que du procureur général ou de la procureure générale. Elle préavise leurs rapports de gestion.
-[Teneur du 17. 6. 1996]
-2 Elle préavise les recours en grâce, les demandes de naturalisation et les demandes de poursuites
+a
 
-pénales adressées au Grand Conseil et formule une proposition à l'intention de ce dernier.
+elle exerce la haute surveillance sur la Cour suprême, le Tribunal administratif et le Parquet
+général;
 
-3 Elle préavise les pétitions et les requêtes, dans la mesure où elles ne relèvent pas du domaine d'autres
+b
 
-commissions et adresse une proposition au Grand Conseil.
-4 Elle a la compétence de préparer l’élection des juges. A cet effet, elle est élargie d’un membre de
+elle traite le budget, le plan intégré «mission-financement», les crédits supplémentaires, le
+rapport de gestion ainsi que les autres affaires financières des autorités judiciaires et du
+Ministère public;
 
-chacun des groupes parlementaires qui ne sont pas représentés au sein de la Commission de justice (art.
-20, al. 2). [Teneur du 9. 2. 2004]
-5 Elle autorise les membres des tribunaux cantonaux suprêmes à exercer des activités annexes ou des
+c
 
-charges publiques sur proposition desdits tribunaux. Elle informe le Grand Conseil de ces autorisations.
-[Introduit le 1. 11. 1993]
-6 ... [Abrogé le 10. 4. 2008]
-7 Elle décide, sous réserve du droit d'évocation du Grand Conseil, de la création, de la suppression et de
+elle assure la préparation de l'élection des juges ainsi que des présidents et présidentes et des
+membres des autorités de conciliation régionales, du procureur général ou de la procureure
+générale et de ses suppléants ou suppléantes, et elle émet des recommandations à ce sujet;
 
-la modification du territoire de communes selon les prescriptions de la législation sur les communes.
-[Introduit le 23. 6. 2004]
+d
 
+elle délivre les autorisations aux membres de la Cour suprême, du Tribunal administratif et du
+Parquet général d'exercer des activités annexes ou des charges publiques;
+
+e
+
+elle préavise les recours en grâce et les demandes de poursuites pénales;
+
+f
+
+elle décide, sous réserve du droit d'évocation du Grand Conseil, de la création, de la suppression
+et de la modification du territoire de communes selon les prescriptions de la législation sur les
+communes;
+
+g
+
+elle préavise les pétitions et requêtes de son ressort.
+
+3 Pour la préparation des élections, la Commission de justice est élargie d'un membre de chacun des
+
+groupes parlementaires qui ne sont pas représentés en son sein (art. 17, al. 2).
 Art. 23a [Teneur du 9. 2. 2004]
 Coordination entre les commissions permanentes [Teneur du 9. 2. 2004]
 1 Les présidences coordonnent de manière utile les activités des commissions permanentes.
@@ -702,10 +716,11 @@ Procédure
 par ses recherches.
 2 Les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB
 
-155.21] sont applicables par analogie à la constatation des faits et à l’obtention de preuves. L’application
+155.21] sont applicables par analogie à la constatation des faits et à l'obtention de preuves. L'application
 
 par analogie du Code suisse de procédure pénale du 5 octobre 2007 (Code de procédure pénale, CPP)
-[RS 312.0] à l’administration des preuves dans des cas déterminés est réservée. L'article 292 du Code
+[RS 312.0] à l'administration des preuves dans des cas déterminés est réservée. L'article 292 du Code
+
 pénal suisse du 21 décembre 1937 (CP) [RS 311.0] est également applicable. [Teneur du 19. 1. 2009]
 3 Si l'enquête concerne uniquement ou principalement une personne déterminée, celle-ci peut seulement
 
@@ -766,6 +781,7 @@ Mission
 1 Les délégations des relations extérieures représentent le Grand Conseil dans les institutions
 
 parlementaires intercantonales
+
 a
 
 qui sont chargées de prendre position sur les négociations devant aboutir à des traités
@@ -824,6 +840,7 @@ Art. 33
 Le président ou la présidente peut en tout temps prendre connaissance des délibérations du Conseilexécutif.
 4. Commissions
 Art. 34
+
 En général
 1 Dans l’exercice de leurs activités, les commissions et les sections qu’elles ont instituées peuvent
 
@@ -860,26 +877,28 @@ entendre les représentants des milieux intéressés.
 
 d'assister aux séances de la commission ainsi que de participer aux visites, de poser des questions et de
 fournir des renseignements complémentaires.
-Art. 35 [Teneur du 9. 2. 2004]
-Commission de pilotage [Teneur du 9. 2. 2004]
-1 Dans l’exercice de ses activités, la Commission de pilotage peut en outre
+Art. 35 [Teneur du 19. 1. 2009]
+Commission des finances [Teneur du 19. 1. 2009]
+1 Dans l'exercice de ses activités, la Commission des finances peut en outre
 
 a
 
-traiter directement avec le Conseil-exécutif, l’administration, les autres organismes investis de
-tâches publiques ainsi qu’avec les organisations et personnes bénéficiaires de prestations
-publiques cantonales, et leur demander des renseignements et des documents;
+avoir des contacts directs avec le Conseil-exécutif, la Direction de la magistrature,
+l'administration, les autres organismes chargés de tâches publiques ainsi qu'avec les
+organisations et les personnes qui reçoivent des prestations publiques, et requérir de leur part
+des renseignements et des documents;
 
 b
 
-procéder à des inspections, à des visites et à des contrôles dans l’administration cantonale par
-l’intermédiaire de l’une de ses sections;
+procéder à des inspections, à des visites et à des contrôles dans l'administration cantonale et
+l'administration de la justice par l'intermédiaire de l'une de ses sections;
 
 c
 
-entendre, elle-même ou par l’intermédiaire de l’une de ses sections, tout collaborateur ou toute
-collaboratrice de l’administration cantonale, sur demande hors la présence du supérieur ou de la
-supérieure hiérarchique ou du conseiller d’Etat ou de la conseillère d’Etat;
+entendre, elle-même ou par l'intermédiaire de l'une de ses sections, tout collaborateur ou toute
+collaboratrice de l'administration cantonale et l'administration de la justice, sur demande hors la
+présence du supérieur ou de la supérieure hiérarchique ou du conseiller d'Etat ou de la
+conseillère d'Etat;
 
 d
 
@@ -888,13 +907,15 @@ confier des mandats de contrôle spéciaux;
 
 e
 
-consulter les arrêtés du Conseil-exécutif, à moins que le maintien du secret ne soit imposé par la
-loi.
+consulter les décisions du Conseil-exécutif et de la Direction de la magistrature à moins que le
+maintien du secret ne soit imposé par la loi.
 
-2 Elle informe le Conseil-exécutif avant de prendre les dispositions prévues à l’alinéa 1.
-3 Avant de procéder à des auditions ou de consulter des documents, elle entend le Conseil-exécutif s’il en
+2 Elle informe le Conseil-exécutif et la Direction de la magistrature avant de prendre les mesures prévues
 
-fait la demande.
+à l'alinéa 1.
+3 Elle entend le Conseil-exécutif et la Direction de la magistrature, à leur demande, avant d'auditionner les
+
+personnes ou de produire des documents.
 Art. 36 [Teneur du 19. 1. 2009]
 Commission de haute surveillance [Teneur du 9. 2. 2004]
 1 Dans l’exercice de ses activités, la Commission de haute surveillance peut exercer les droits prévus à
@@ -918,19 +939,22 @@ relations extérieures.
 2 Le Conseil-exécutif consulte la Commission de haute surveillance sur les questions de principe et les
 
 décisions importantes relevant des relations extérieures.
-Art. 37 [Teneur du 9. 2. 2004]
-Commission de justice
-Dans l’exercice de ses activités, la Commission de justice peut exercer les droits prévus à l’article 35 et,
-en outre,
+Art. 37 [Teneur du 19. 1. 2009]
 
+Commission de justice
+Dans l'exercice de ses activités, la Commission de justice peut exercer les droits prévus à l'article 35 et,
+en outre,,
 a
 
-convoquer à ses séances les présidents ou présidentes des autorités de justice suprêmes ainsi
-que le procureur général et les interroger au sujet des rapports d’activité et
+entretenir des contacts directs avec les directoires compétents des tribunaux cantonaux
+suprêmes et le procureur général ou la procureure générale, exiger des informations et la
+production de dossiers administratifs des autorités judiciaires et les consulter;
 
 b
 
-exiger la production des dossiers administratifs des autorités judiciaires et les consulter.
+entretenir des contacts directs avec les directoires des autres autorités judiciaires et du Ministère
+public après en avoir informé les organes de surveillance, exiger des informations et la
+production de dossiers administratifs des autorités judiciaires et les consulter.
 
 Art. 38
 Commission d'enquête parlementaire
@@ -996,6 +1020,7 @@ Procédure applicable à la consultation de documents
 9. 2. 2004]et les sections qu'elles ont instituées peuvent consulter des dossiers soumis au secret de
 
 fonction, après que le rapport au sens de l'article 40, 2e alinéa a été présenté et après que le Conseilexécutif ou l'autorité judiciaire supérieure compétente ont été entendus.
+
 2 Les autorités ne peuvent pas invoquer le secret de fonction pour refuser la consultation de ces dossiers.
 
 Art. 42
@@ -1061,6 +1086,7 @@ Art. 47 à 49
 ... [Abrogés le 1. 12. 1999]
 3. Chancellerie d'Etat
 Art. 50 [Teneur du 1. 11. 1993]
+
 La Chancellerie d'Etat remplit en particulier les tâches suivantes pour le Grand Conseil: [Teneur du 19. 1.
 2009]
 
@@ -1136,6 +1162,7 @@ directive.
 
 du Conseil-exécutif, de la commission, d’un groupe parlementaire, d’un député ou d’une députée.
 6 Le Conseil-exécutif peut prendre position à l’intention de la commission et du Grand Conseil.
+
 7 S’il émane d’une commission, le mandat n’est pas examiné par une autre commission.
 
 Art. 53 [Teneur du 17. 6. 1996]
@@ -1254,6 +1281,7 @@ prévoit qu’il les approuve. [Teneur du 19. 1. 2009]
 3 ... [Abrogé le 19. 1. 2009]
 
 Art. 61 [Teneur du 19. 1. 2009]
+
 Traitement des rapports [Teneur du 19. 1. 2009]
 1 Le Grand Conseil peut renvoyer un rapport au Conseil-exécutif. Dans ce cas, il précise la nature du
 
@@ -1261,7 +1289,6 @@ remaniement qu’il juge nécessaire.
 2 Il prend connaissance d’un rapport en présentant une déclaration de planification ou en s’abstenant d’en
 
 présenter une. Il peut modifier les déclarations de planification.
-
 3 Si la loi prévoit une telle modalité, le Grand Conseil peut voter l’approbation entière ou partielle d’un
 
 rapport, ou son rejet.
@@ -1335,7 +1362,6 @@ escompté de l’acte législatif, du traité international ou intercantonal ou 
 4 Les alinéas 1 à 3 s’appliquent par analogie aux rapports présentés par le Conseil-exécutif et les
 
 commissions concernant une initiative, un contre-projet et un projet populaire. [Introduit le 19. 1. 2009]
-
 Art. 65a [Teneur du 26. 3. 2002]
 Evaluation [Teneur du 26. 3. 2002]
 Le Grand Conseil peut prévoir une évaluation rétrospective directement dans l’acte législatif ou dans
@@ -1403,6 +1429,7 @@ du 9. 2. 2004]
 
 session.
 3 Le Grand Conseil peut charger le Conseil-exécutif de prononcer une déclaration. [Teneur du 1. 11. 1993]
+
 4 Le Grand Conseil peut décider d'engager la discussion. [Ancien alinéa 3]
 
 Art. 67
@@ -1470,7 +1497,6 @@ non-réélection d’un membre, par une élection complémentaire.
 Art. 68d [Introduit le 19. 1. 2009]
 Réélection
 1 Une liste des membres sortants, par ordre d’ancienneté, tient lieu de bulletin de vote.
-
 2 Les députés et députées peuvent biffer les noms de certains candidats et candidates. Les noms ajoutés
 
 ne sont pas pris en compte. Les bulletins sur lesquels tous les noms ont été biffés restent valables et
@@ -1525,11 +1551,11 @@ Modification de textes législatifs
 Les textes législatifs ci-après sont modifiés comme suit:
 1. Loi du 7 février 1954 sur les rapports de service des membres des autorités et du personnel de
 l'administration de l'Etat de Berne (Loi sur les fonctionnaires) [RSB 153.01]:
+
 2. Loi du 19 février 1986 sur la protection des données [RSB 152.04]:
 3. Loi du 10 novembre 1987 sur les finances de l'Etat de Berne (Loi sur les finances) [Abrogée par L
 du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0]:
 Art. 72
-
 Entrée en vigueur
 1 La présente loi entre en vigueur le 1er juin 1990.
 2 Le premier compte d'Etat à être révisé conformément aux dispositions de la présente loi sera celui de
@@ -1563,11 +1589,11 @@ ROB 03–115 (art. 91); L sur le pilotage des finances et des prestations (LFP);
 ROB 04–48; en vigueur dès le 1. 9. 2004 et le 1. 6. 2006
 Dispositions transitoires
 1. Le Grand Conseil élit à la session de novembre 2004 les présidents ou les présidentes ainsi que
-les membres de la Commission de pilotage et de la Commission de haute surveillance. A l’issue
+les membres de la Commission de pilotage et de la Commission de haute surveillance. A l'issue
 de la session de novembre 2004, les nouvelles commissions se constituent et commencent leur
 travail.
 2. Les présidents ou les présidentes ainsi que les membres de la Commission des finances et de la
-Commission de gestion exercent leur mandat jusqu’à la fin de la session de novembre 2004. Lors
+Commission de gestion exercent leur mandat jusqu'à la fin de la session de novembre 2004. Lors
 de la session de novembre 2004, la Commission des finances et la Commission de gestion
 défendent leurs dossiers.
 ACE no 1999 du 23 juin 2004:
@@ -1576,6 +1602,7 @@ Conseil (LGC) entrera en vigueur comme suit:
 a au 1er septembre 2004:
 tous les articles de l'acte législatif soumis à la modification, à l'exception des articles mentionnés
 ci-après aux lettres b et c,
+
 b
 
 au 1er janvier 2005:
@@ -1601,4 +1628,4 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 19.1.2009 L
-ROB 09–86; en vigueur dès le 1. 6. 2010
+ROB 09–86; en vigueur dès le 1. 6. 2010 et le 1. 1. 2011 (art. 23, 35, 37 et 68f)

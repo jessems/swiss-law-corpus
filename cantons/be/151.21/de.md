@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/128757/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -638,33 +638,52 @@ auf die Aussenbeziehungen hat. [Absätze 4 und 5 entsprechen den bisherigen Abs�
 Vorberatung durch die Kommission entscheiden. [Absätze 4 und 5 entsprechen den bisherigen Absätzen 3
 und 4]
 
-Art. 23
-Justizkommission [Fassung vom 9. 2. 2004]
-1 Die Justizkommission besteht aus 15 Mitgliedern. Sie kontrolliert im Rahmen der Oberaufsicht die
+Art. 23 [Fassung vom 19. 1. 2009]
+Justizkommission
+1 Die Justizkommission besteht aus 15 Mitgliedern.
 
-Geschäftsführung der obersten kantonalen Gerichte, der Enteignungsschätzungskommissionen, der
-Steuerrekurskommission, der Bodenverbesserungskommission, der Rekurskommission für Massnahmen
-gegenüber Fahrzeugführern sowie der Generalprokuratorin oder des Generalprokurators. Sie berät deren
-Geschäftsberichte. [Fassung vom 9. 2. 2004]
-2 Sie berät die beim Grossen Rat eingehenden Straferlassgesuche, Einbürgerungsanträge sowie
+2 Sie hat insbesondere folgende Aufgaben:
 
-Gesuche um strafrechtliche Verfolgung und stellt dem Grossen Rat Antrag.
-3 Sie berät Petitionen und Eingaben, soweit diese nicht in den Sachbereich anderer Kommissionen fallen,
+a
 
-und stellt dem Grossen Rat Antrag.
-4 Sie ist zuständig für die Vorbereitung von Richterwahlen. Dazu wird sie um je ein Mitglied der Fraktionen
+Oberaufsicht über das Obergericht, das Verwaltungsgericht und die Generalstaatsanwaltschaft,
 
-erweitert, die nicht in der Justizkommission vertreten sind (Art. 20 Abs. 2). [Fassung vom 9. 2. 2004]
-5 Sie bewilligt auf Antrag der obersten kantonalen Gerichte die Nebenbeschäftigungen und öffentlichen
+b
 
-Ämter der Mitglieder dieser Behörden. Sie orientiert den Grossen Rat über die Bewilligungen. [Eingefügt
-am 1. 11. 1993]
-6 ... [Aufgehoben am 10. 4. 2008]
-7 Sie beschliesst, vorbehältlich des Zugrechts des Grossen Rates, über die Bildung, Aufhebung oder
+Beratung des Voranschlags, des Aufgaben- und Finanzplans, der Nachkredite, des
+Geschäftsberichts sowie der übrigen Finanzgeschäfte der Gerichtsbehörden und der
+Staatsanwaltschaft,
 
-Gebietsveränderung von Gemeinden nach den Vorschriften der Gemeindegesetzgebung. [Eingefügt am
-23. 6. 2004]
+c
 
+Vorbereitung der Wahlen und Wiederwahlen aller Richterinnen und Richter, der Vorsitzenden
+und Mitglieder der regionalen Schlichtungsbehörden, der Generalstaatsanwältin oder des
+Generalstaatsanwalts sowie der stellvertretenden Generalstaatsanwältinnen oder
+Generalstaatsanwälte und Unterbreitung von Wahlempfehlungen,
+
+d
+
+Bewilligungen von Gesuchen der Mitglieder des Obergerichts, des Verwaltungsgerichts und der
+Generalstaatsanwaltschaft für die Ausübung von Nebenbeschäftigungen und öffentlichen
+Ämtern,
+
+e
+
+Beratung der Gesuche um Straferlass und um strafrechtliche Verfolgung,
+
+f
+
+Beschlussfassung, vorbehältlich des Zugsrechts des Grossen Rates, über die Bildung,
+Aufhebung oder Gebietsveränderung von Gemeinden nach den Vorschriften der
+Gemeindegesetzgebung,
+
+g
+
+Beratung von Petitionen und anderen Eingaben in ihrem Zuständigkeitsbereich.
+
+3 Für die Vorbereitung der Wahlgeschäfte wird die Justizkommission um je ein Mitglied der in ihr nicht
+
+vertretenen Fraktionen erweitert (Art. 17 Abs. 2).
 Art. 23a [Fassung vom 9. 2. 2004]
 Koordination zwischen den ständigen Kommissionen
 1 Die Präsidien stimmen die Tätigkeiten der ständigen Kommissionen zweckmässig aufeinander ab.
@@ -702,13 +721,13 @@ oder den Präsidenten auf Vorschlag der Fraktionen.
 Rates. Die Durchführung rechtlich geordneter Verfahren hindert sie nicht.
 Art. 26
 Verfahren
+
 1 Die Untersuchungskommission bestimmt die für ihre Ermittlung erforderlichen verfahrensmässigen und
 
 personellen Vorkehren.
 2 Für die Ermittlung des Sachverhaltes und die Beweiserhebung gelten sinngemäss die Bestimmungen
 
 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21]. Die
-
 sinngemässe Anwendung der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
 (Strafprozessordnung, StPO) [SR 312.0] für einzelne Beweisverfahren bleibt vorbehalten. Anwendbar ist
 ebenfalls Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB) [SR 311.0].
@@ -767,10 +786,10 @@ Art. 30
 Auflösung
 Die Einstellung der Untersuchung und die Auflösung der Untersuchungskommission erfolgen durch einen
 Grossratsbeschluss.
+
 3. Delegationen für Aussenbeziehungen [Eingefügt am 9. 2. 2004]
 Art. 30a [Fassung vom 19. 1. 2009]
 Aufgaben
-
 Die Delegationen für Aussenbeziehungen vertreten den Grossen Rat in interkantonalen
 parlamentarischen Einrichtungen,
 a
@@ -826,10 +845,10 @@ kann der Grosse Rat angerufen werden.
 Art. 33
 Die Ratspräsidentin oder der Ratspräsident kann jederzeit Einsicht in die Verhandlungen des
 Regierungsrates nehmen.
+
 4. Kommissionen
 Art. 34
 Allgemein
-
 1 Die Kommissionen und von ihnen beauftragte Ausschüsse können im Rahmen ihrer Tätigkeit [Fassung
 
 vom 9. 2. 2004]
@@ -866,26 +885,26 @@ Vertreterinnen oder Vertreter interessierter Kreise anhören.
 
 berechtigt, an Kommissionssitzungen sowie Besichtigungen teilzunehmen, Fragen zu stellen und
 ergänzende Auskünfte zu erteilen.
-Art. 35 [Fassung vom 9. 2. 2004]
-Steuerungskommission
-1 Die Steuerungskommission kann im Rahmen ihrer Tätigkeit überdies
+Art. 35 [Fassung vom 19. 1. 2009]
+Finanzkommission
+1 Die Finanzkommission kann im Rahmen ihrer Tätigkeiten überdies
 
 a
 
-mit dem Regierungsrat, der Verwaltung, den übrigen Trägern öffentlicher Aufgaben sowie mit
-Organisationen und Personen, die kantonale Leistungen empfangen, direkt verkehren und von
-ihnen Auskünfte und Unterlagen verlangen;
+mit dem Regierungsrat, der Justizleitung, der Verwaltung, den übrigen Trägern öffentlicher
+Aufgaben sowie mit Organisationen und Personen, die kantonale Leistungen empfangen, direkt
+verkehren und von ihnen Auskünfte und Unterlagen erhalten;
 
 b
 
 durch einen Kommissionsausschuss Inspektionen, Besichtigungen und Prüfungen in der
-Kantonsverwaltung vornehmen;
+Kantons- und Justizverwaltung vornehmen;
 
 c
 
-jede Mitarbeiterin oder jeden Mitarbeiter der Kantonsverwaltung selber oder durch einen
-Kommissionsausschuss anhören, auf Verlangen ohne Beisein einer oder eines Vorgesetzten
-oder eines Mitglieds des Regierungsrats;
+jede Mitarbeiterin oder jeden Mitarbeiter der Kantons- und Justizverwaltung selber oder durch
+einen Kommissionsausschuss anhören, auf Verlangen ohne Beisein einer oder eines
+Vorgesetzten oder eines Mitglieds des Regierungsrats;
 
 d
 
@@ -894,13 +913,13 @@ vornehmen und sich beraten lassen;
 
 e
 
-Einsicht in die Beschlüsse des Regierungsrats nehmen, soweit keine gesetzlichen
-Geheimhaltungsgründe entgegenstehen.
+Einsicht in die Beschlüsse des Regierungsrates und der Justizleitung nehmen, soweit keine
+gesetzlichen Geheimhaltungsgründe entgegenstehen.
 
-2 Sie orientiert den Regierungsrat vorgängig über Massnahmen gemäss Absatz 1.
-3 Sie hört den Regierungsrat auf sein Verlangen vor der Auskunftserteilung von Personen oder der
+2 Sie orientiert den Regierungsrat und die Justizleitung vorgängig über Massnahmen gemäss Absatz 1.
+3 Sie hört den Regierungsrat und die Justizleitung auf ihr Verlangen vor der Auskunftserteilung von
 
-Herausgabe von Unterlagen an.
+Personen oder der Herausgabe von Unterlagen an.
 Art. 36 [Fassung vom 19. 1. 2009]
 Oberaufsichtskommission
 1 Die Oberaufsichtskommission hat im Rahmen ihrer Tätigkeit neben den Rechten gemäss Artikel 35
@@ -925,20 +944,21 @@ Aussenbeziehungen zu verlangen.
 2 Der Regierungsrat konsultiert die Oberaufsichtskommission zu aussenpolitischen Grundsatzfragen und
 
 zu wichtigen Beschlüssen.
-Art. 37 [Fassung vom 9. 2. 2004]
+Art. 37 [Fassung vom 19. 1. 2009]
 Justizkommission
-
 Die Justizkommission hat im Rahmen ihrer Tätigkeit neben den Rechten gemäss Artikel 35 überdies das
 Recht,
 a
 
-die Präsidentinnen oder Präsidenten der obersten Justizbehörden sowie die Generalprokuratorin
-oder den Generalprokurator zu den Beratungen beizuziehen und zu den Rechenschaftsberichten
-zu befragen;
+mit den zuständigen Gerichtsleitungen der obersten Gerichte sowie der Generalstaatsanwältin
+oder dem Generalstaatsanwalt direkt zu verkehren, Auskünfte, Unterlagen sowie die Herausgabe
+von Akten der Justizverwaltung zu verlangen und in solche Akten Einsicht zu nehmen,
 
 b
 
-die Herausgabe von Akten der Justizverwaltung zu verlangen und in solche Akten Einsicht zu
+mit den Geschäftsleitungen der übrigen Gerichtsbehörden und der Staatsanwaltschaft nach
+Orientierung der Aufsichtsorgane direkt zu verkehren, Auskünfte, Unterlagen sowie die
+Herausgabe von Akten der Justizverwaltung zu verlangen und in solche Akten Einsicht zu
 nehmen.
 
 Art. 38
@@ -1000,6 +1020,7 @@ wenn dies zur Wahrung eines Amtsgeheimnisses unerlässlich ist.
 Justizbehörde zu.
 Art. 41
 Verfahren bei Einsichtnahme
+
 1 Soweit es im Rahmen der Oberaufsicht notwendig ist, können die ständigen Kommissionen [Fassung
 
 vom 9. 2. 2004] oder von ihnen beauftragte Kommissionsausschüsse nach Vorliegen eines allfälligen
@@ -1009,7 +1030,6 @@ obersten Justizbehörden in die dem Amtsgeheimnis unterstellten Akten Einsicht n
 2 Die Einsicht in solche Akten können die Behörden nicht mit dem Hinweis auf das Amtsgeheimnis
 
 verweigern.
-
 Art. 42
 Parlamentarische Untersuchungskommission
 1 Eine Entbindung vom Amtsgeheimnis nach Artikel 40 entfällt bei Begehren um Auskunft und
@@ -1069,11 +1089,11 @@ Der Regierungsrat regelt die personalrechtlichen Folgen der Wahl. [Fassung vom 9
 
 vorgängig das Büro an.
 Art. 47–49
+
 ... [Aufgehoben am 1. 12. 1999]
 3. Staatskanzlei
 Art. 50 [Fassung vom 1. 11. 1993]
 Die Staatskanzlei erfüllt für den Grossen Rat insbesondere die folgenden Aufgaben:
-
 a
 
 die Kanzleigeschäfte,
@@ -1149,7 +1169,6 @@ Kommission, einer Fraktion oder eines Ratsmitglieds vom Grossen Rat abgeändert 
 
 Kommission.
 Art. 53 [ Fassung vom 17. 6. 1996]
-
 Motion [Fassung vom 17. 6. 1996]
 1 Die Motion beauftragt den Regierungsrat, einen rechtsetzenden Erlass oder einen Beschluss
 
@@ -1198,6 +1217,7 @@ Behörde weitergeleitet. Der Grosse Rat wird über diese Fälle orientiert.
 
 Ratspräsidenten zur direkten Beantwortung weitergeleitet.
 Art. 57a [Eingefügt am 9. 2. 2004]
+
 Prüfung [Fassung vom 19. 1. 2009]
 1 Petitionen an den Grossen Rat werden von der sachlich zuständigen Kommission geprüft. [Fassung vom
 
@@ -1206,7 +1226,6 @@ Prüfung [Fassung vom 19. 1. 2009]
 
 sie dem Grossen Rat vor der Beratung des Traktandums zur Kenntnis gebracht. Die Prüfung dieser
 Petitionen kann zu einem späteren Zeitpunkt erfolgen.
-
 3 Die zuständige Kommission kann Stellungnahmen des Regierungsrates, der obersten Justizbehörden
 
 oder anderer Kommissionen einholen.
@@ -1262,6 +1281,7 @@ Berichte zu einzelnen Sachbereichen.
 2 Der Regierungsrat unterbreitet dem Grossen Rat die Berichte zur Kenntnisnahme, sofern das Gesetz
 
 nicht die Genehmigung vorsieht.
+
 3 ... [Aufgehoben am 19 .1. 2009]
 
 Art. 61 [Fassung vom 19. 1. 2009]
@@ -1269,7 +1289,6 @@ Behandlung von Berichten
 1 Der Grosse Rat kann einen Bericht an den Regierungsrat zurückweisen. Dabei gibt er an, in welchem
 
 Sinn eine Überarbeitung erfolgen soll.
-
 2 Er nimmt einen Bericht mit oder ohne Planungserklärungen zur Kenntnis. Er kann Planungserklärungen
 
 abändern.
@@ -1406,6 +1425,7 @@ Auswirkungen.
 6. Stellungnahmen des Regierungsrates
 Art. 66
 Erklärungen [Fassung vom 9. 2. 2004]
+
 1 Der Regierungsrat kann dem Grossen Rat Erklärungen zu wichtigen Ereignissen oder Problemen, die
 
 den Kanton Bern oder die Kantonsverwaltung [Fassung vom 9. 2. 2004] betreffen, abgeben.
@@ -1417,7 +1437,6 @@ den Kanton Bern oder die Kantonsverwaltung [Fassung vom 9. 2. 2004] betreffen, a
 
 Art. 67
 Mitwirkung im Grossen Rat [Fassung vom 9. 2. 2004]
-
 1 Der Regierungsrat nimmt zu allen Gegenständen Stellung, die er zur Behandlung bringt oder über die er
 
 zur Berichterstattung aufgefordert wird, und hat das Recht, Anträge auf Beratung jeden Gegenstandes zu
@@ -1470,6 +1489,7 @@ vom Ende der Liste her gestrichen.
 
 und wird wiederholt.
 Art. 68c [Eingefügt am 19. 1. 2009]
+
 Gesamterneuerung
 1 Wahlen finden zu Beginn der neuen Amtsdauer getrennt für die verschiedenen Behörden und
 
@@ -1532,13 +1552,13 @@ Geschäftsordnung
 Der Grosse Rat erlässt eine Geschäftsordnung für den Ratsbetrieb und zur näheren Ausführung der
 Bestimmungen dieses Gesetzes.
 Art. 71
+
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Gesetz vom 7. Februar 1954 über das Dienstverhältnis der Behördemitglieder und des Personals
 der bernischen Staatsverwaltung (Beamtengesetz) [Aufgehoben, jetzt Personalgesetz vom 16. 9.
 2004; BSG 153.01]:
 2. Datenschutzgesetz vom 19. Februar 1986 [BSG 152.04]:
-
 3. Gesetz vom 10. November 1987 über den Finanzhaushalt des Staates Bern
 (Finanzhaushaltgesetz) [Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und
 Leistungen, BSG 620.0]:
@@ -1583,6 +1603,7 @@ gewählt. Nach der Novembersession 2004 konstituieren sich die neuen Kommissione
 Geschäftsprüfungskommission bleiben bis und mit der Novembersession 2004 gewählt. Die
 Finanzkommission und die Geschäftsprüfungskommission vertreten in der Novembersession
 2004 ihre jeweiligen Geschäfte.
+
 RRB Nr. 1999 vom 23. Juni 2004:
 Die Teilrevision des Gesetzes über den Grossen Rat (GRG) vom 9. Februar 2004 wird nach Anhörung des
 Büros des Grossen Rates wie folgt in Kraft gesetzt:
@@ -1615,4 +1636,8 @@ BAG 05–137, in Kraft am 1. 6. 2006
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 19.1.2009 G
-BAG 09–86, in Kraft am 1. 6. 2010
+BAG 09–86, in Kraft am 1. 6. 2010 bzw. 1. 1. 2011
+III.
+1. Diese Änderung tritt vorbehältlich Ziffer 2 am 1. Juni 2010 in Kraft.
+2. Die Artikel 23, 35, 37 und 68f GRG treten gleichzeitig mit dem Gesetz vom 11. Juni 2009 über die
+Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG) in Kraft [1. 1. 2011].
