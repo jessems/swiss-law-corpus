@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.100.1"
 title: "Arrêté concernant l'attribution aux villes de Neuchâtel, du Locle et de La Chaux-de-Fonds, de la compétence de prendre des décisions en matière d'entreposage de liquides pouvant altérer les eaux"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62574/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62575/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11836"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ de prendre des décisions en matière d'entreposage
 de liquides pouvant altérer les eaux
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection des eaux contre leur pollution (LPEP), du 8
@@ -39,11 +40,12 @@ protection des eaux et à en fixer les délais d'exécution.
 
 Le service cantonal de la protection de l'environnement est l'autorité de
 surveillance.
-Art. 2 Les décisions des villes concernées par le présent arrêté peuvent faire
-l'objet d'un recours au département des Travaux publics, puis au Tribunal
-administratif, conformément à l'article 37, alinéa 1, de la loi cantonale sur la
-protection des eaux et à la loi sur la procédure et la juridiction administratives.
-Art. 36) 1Le Département de la gestion du territoire est chargé de l'application
+Art. 26) Les décisions des villes concernées par le présent arrêté peuvent
+faire l'objet d'un recours au Département de la gestion du territoire, puis au
+Tribunal cantonal, conformément à l'article 37, alinéa 1, de la loi cantonale sur
+la protection des eaux et à la loi sur la procédure et la juridiction
+administratives.
+Art. 37) 1Le Département de la gestion du territoire est chargé de l'application
 du présent arrêté qui entre immédiatement en vigueur.
 2
 
@@ -62,6 +64,10 @@ RSN 805.100
 5)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 6)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N°51)
+er
+avec effet au 1 janvier 2011
+7)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
