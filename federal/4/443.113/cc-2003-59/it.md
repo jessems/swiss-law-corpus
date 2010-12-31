@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/59"
 title: "Ordinanza del DFI del 20 dicembre 2002 sulla promozione cinematografica (OPCin)"
 short: "OPCin"
 lang: "it"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20091001-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del DFI sulla promozione cinematografica
 443.113
 
 (OPCin)
-del 20 dicembre 2002 (Stato 1° ottobre 2009)
+del 20 dicembre 2002 (Stato 1° gennaio 2011)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 8, 11 capoverso 1 e 12 capoverso 3 della legge federale del
@@ -673,7 +673,7 @@ una decisione motivata e impugnabile entro 30 giorni dal ricevimento della comun
 qualità di esperta.27
 3 Se una richiesta è stata respinta, può essere presentata una seconda volta a con-
 
-dizione che il progetto e segnatamente i punti criticati siano stati rielaborati sostanzialmente. La richiesta deve essere inoltrata entro dodici mesi dalla notifica.28
+dizione che il progetto e segnatamente i punti criticati siano stati rielaborati sostanzialmente. La richiesta deve essere inoltrata entro 12 mesi dalla notifica.28
 
 Sezione 4: Contratti di prestazione
 Art. 29
@@ -1428,7 +1428,7 @@ Entrata in vigore
 
 1 La presente ordinanza entra in vigore il 1° gennaio 2003.
 2 L’allegato vige fino al 31 dicembre 2010.74
-3 La durata di validità dell’allegato è prolungata fino al 30 giugno 2006.75
+3 La durata di validità dell’allegato è prorogata fino al 31 dicembre 2011.75
 
 72
 73
@@ -1438,7 +1438,8 @@ Entrata in vigore
 [RU 1997 1598, 1628, 2002 2766]
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Introdotto dal n. I dell’O del DFI dell’8 dic. 2005 (RU 2005 5725).
+Introdotto dal n. I dell’O del DFI dell’8 dic. 2005 (RU 2005 5725). Nuovo testo giusta il
+n. I dell'O del DFI del 30 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 4015).
 
 21
 

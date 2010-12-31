@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/59"
 title: "Ordonnance du DFI du 20 décembre 2002 sur l'encouragement du cinéma (OECin)"
 short: "OECin"
 lang: "fr"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20091001-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’encouragement du cinéma
 443.113
 
 (OECin)
-du 20 décembre 2002 (Etat le 1er octobre 2009)
+du 20 décembre 2002 (Etat le 1er janvier 2011)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 8, 11, al. 1, et 12, al. 3, de la loi fédérale du 14 décembre 2001
@@ -1526,7 +1526,7 @@ Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2003.
 2 L’annexe est valable jusqu’au 31 décembre 2010.73
-3 La durée de validité de l’annexe est prolongée jusqu’au 30 juin 2006.74
+3 La durée de validité de l’annexe est prolongée jusqu’au 31 décembre 2011.74
 
 72
 73
@@ -1536,7 +1536,9 @@ Entrée en vigueur
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l’O du DFI du 8 déc. 2005 (RO 2005 5725).
+Introduit par le ch. I de l’O du DFI du 8 déc. 2005 (RO 2005 5725). Nouvelle teneur selon
+le ch. I de l'O du DFI du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4015).
 
 Encouragement du cinéma
 

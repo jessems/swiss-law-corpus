@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/59"
 title: "Verordnung des EDI vom 20. Dezember 2002 über die Filmförderung (FiFV)"
 short: "FiFV"
 lang: "de"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20091001-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 443.113
 
 (FiFV)
-vom 20. Dezember 2002 (Stand am 1. Oktober 2009)
+vom 20. Dezember 2002 (Stand am 1. Januar 2011)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 8, 11 Absatz 1 und 12 Absatz 3 des Filmgesetzes
@@ -288,7 +288,6 @@ Gesuch rechtzeitig vor Drehbeginn gestellt worden ist.
 4 Für Dokumentarfilme braucht es keine vorzeitige Drehbewilligung nach Absatz 3,
 
 wenn die Dreharbeiten erforderlich sind, um:
-a.
 
 7
 8
@@ -296,8 +295,6 @@ a.
 
 4
 
-einmalige, unwiederbringliche Ereignisse festzuhalten, die wichtiger
-Bestandteil des Projektes sind;
 Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Jan. 2007
@@ -306,6 +303,10 @@ Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Jan. 
 443.113
 
 Filmförderung
+
+a.
+
+einmalige, unwiederbringliche Ereignisse festzuhalten, die wichtiger Bestandteil des Projektes sind;
 
 b.
 
@@ -350,6 +351,10 @@ Fernsehanstalt koproduziert werden.
 2 Fernsehfilme unter 50 Minuten Länge gelten als Kurzfilme.
 3 Die koproduzierenden Fernsehanstalten haben sicherzustellen, dass:
 
+10
+11
+12
+
 a.
 
 der Film künstlerisch und wirtschaftlich unabhängig hergestellt werden
@@ -363,21 +368,9 @@ c.
 
 die Rechte und Beteiligungen, die den gesuchstellenden Personen verbleiben, eine aktive Auswertung ausserhalb der Nutzung durch die koproduzierenden Fernsehanstalten ermöglichen.
 
-4 Fernsehserien (Spiel- und Dokumentarfilme) können gefördert werden, wenn sie
-
-als Gesamtheit konzipiert und hergestellt werden, so dass sie im Hinblick auf die
-Kriterien nach Artikel 4 und den Förderungskonzepten im Anhang als Einheit
-beurteilt werden können.13
-10
-11
-12
-13
-
 Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Eingefügt durch Ziff. I der V des EDI vom 8. Sept. 2009, in Kraft seit 1. Okt. 2009
-(AS 2009 4719).
 
 5
 
@@ -385,6 +378,10 @@ Eingefügt durch Ziff. I der V des EDI vom 8. Sept. 2009, in Kraft seit 1. Okt. 
 
 Filmwesen
 
+4 Fernsehserien (Spiel- und Dokumentarfilme) können gefördert werden, wenn sie
+
+als Gesamtheit konzipiert und hergestellt werden, so dass sie im Hinblick auf die
+Kriterien nach Artikel 4 und den Förderungskonzepten im Anhang als Einheit beurteilt werden können.13
 5 Gefördert wird eine Fernsehserie nur, wenn sichergestellt ist, dass:
 
 a.
@@ -428,16 +425,7 @@ eines Films geleistet werden.
 motionsmassnahmen sowie sonstiger Massnahmen für die Auswertung eines Films
 ausserhalb des Kinos geleistet werden.
 
-3. Kapitel: Gesuchsverfahren
-1. Abschnitt: Gesuch und formelle Prüfung
-Art. 17
-
-Gesuch
-
-1 Gesuche um Förderungsbeiträge sind beim Bundesamt einzureichen. Sofern vor-
-
-handen, sind die Gesuchsformulare des Bundesamtes zu verwenden.
-
+13
 14
 15
 16
@@ -445,6 +433,8 @@ handen, sind die Gesuchsformulare des Bundesamtes zu verwenden.
 
 6
 
+Eingefügt durch Ziff. I der V des EDI vom 8. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4719).
 Eingefügt durch Ziff. I der V des EDI vom 8. Sept. 2009, in Kraft seit 1. Okt. 2009
 (AS 2009 4719).
 Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
@@ -455,6 +445,15 @@ Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 
 Filmförderung
 
+3. Kapitel: Gesuchsverfahren
+1. Abschnitt: Gesuch und formelle Prüfung
+Art. 17
+
+Gesuch
+
+1 Gesuche um Förderungsbeiträge sind beim Bundesamt einzureichen. Sofern vor-
+
+handen, sind die Gesuchsformulare des Bundesamtes zu verwenden.
 2 Die
 
 Gesuche müssen alle zur Beurteilung notwendigen Angaben und Belege
@@ -504,10 +503,6 @@ die gesuchstellende Person die formellen Voraussetzungen für eine Förderung er
 c.19 die gesuchstellende Person ihren Verpflichtungen aus früheren Verfahren
 nach den Artikeln 33–35 nachgekommen ist.
 3 Das Bundesamt kann zusätzliche Auskünfte oder Belege verlangen.
-4 Stellt das Bundesamt grössere Mängel fest oder sind die Voraussetzungen nach
-
-Absatz 2 nicht erfüllt, so kann es das Gesuch ohne Eintreten auf die Sache an die
-gesuchstellende Person zurückweisen. Die gesuchstellende Person kann eine formelle Nicht-Eintretensverfügung verlangen.
 
 18
 19
@@ -520,6 +515,11 @@ Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 443.113
 
 Filmwesen
+
+4 Stellt das Bundesamt grössere Mängel fest oder sind die Voraussetzungen nach
+
+Absatz 2 nicht erfüllt, so kann es das Gesuch ohne Eintreten auf die Sache an die
+gesuchstellende Person zurückweisen. Die gesuchstellende Person kann eine formelle Nicht-Eintretensverfügung verlangen.
 
 2. Abschnitt: Begutachtung
 Art. 2120
@@ -569,27 +569,25 @@ zu und organisiert wenn nötig eine Visionierung.
 3 Die Kommissionen können die gesuchstellenden Personen zur Auskunftserteilung
 
 einladen. Sie können in Absprache mit dem Bundesamt zusätzlich schriftliche Gutachten einholen.
+
+20
+21
+
+8
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
+
 4 Die Kommissionen geben nach Beratung und Abstimmung eine Empfehlung an
 
 das Bundesamt. Neben der Zustimmung oder Ablehnung können die Kommissionen
 vorschlagen, dass ein Gesuch zurückgestellt wird, damit das Projekt überarbeitet
 werden kann. Die Kommissionen können für die Überarbeitung Finanzhilfen beantragen.
 5 Die Sitzungen werden protokolliert.22
-
-20
-21
-22
-
-8
-
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-
-443.113
-
-Filmförderung
-
 6 Die Kommissionsmitglieder bewahren über den Gang der Beratungen Stillschwei-
 
 gen.
@@ -640,20 +638,13 @@ Absichtserklärung
 
 gibt das Bundesamt eine Absichtserklärung ab, welche die Bedingungen nennt und
 deren Gültigkeit befristet ist.
-2 Das Bundesamt teilt den gesuchstellenden Personen gleichzeitig den Antrag der
-
-Kommission mit. ...25
-3 Das Bundesamt legt die Höhe des Förderungsbeitrages definitiv fest, wenn die
-
-gesuchstellende Person den Nachweis erbringt, dass die Bedingungen erfüllt sind.
-
+22
 23
 24
-25
 
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 SR 172.021
 Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Satz aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 
 9
 
@@ -661,6 +652,12 @@ Satz aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 
 Filmwesen
 
+2 Das Bundesamt teilt den gesuchstellenden Personen gleichzeitig den Antrag der
+
+Kommission mit. …25
+3 Das Bundesamt legt die Höhe des Förderungsbeitrages definitiv fest, wenn die
+
+gesuchstellende Person den Nachweis erbringt, dass die Bedingungen erfüllt sind.
 4 Werden die Bedingungen nicht innert der Frist erfüllt, so verfällt ein allfälliger
 
 Anspruch auf Förderung. Die berechtigte Person kann vor Fristablauf schriftlich und
@@ -701,15 +698,14 @@ Art. 29
 1 Die Leistungsvereinbarungen nach Artikel 10 des FiG enthalten die Zielsetzungen
 
 der geförderten Organisationen, ihre Tätigkeiten, ihre Zusammenarbeit mit andern
-Organisationen, die Mittel, den Förderungsbeitrag unter Vorbehalt der Budgetkompetenz der eidgenössischen Räte, die Pflicht der Berichterstattung, die Evaluationskriterien und die Pflicht zur Rechnungsablage.
-2 Sie werden in der Regel für drei Jahre abgeschlossen.
-
+25
 26
 27
 28
 
 10
 
+Satz aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 SR 172.021
 Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
@@ -717,6 +713,9 @@ Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 443.113
 
 Filmförderung
+
+Organisationen, die Mittel, den Förderungsbeitrag unter Vorbehalt der Budgetkompetenz der eidgenössischen Räte, die Pflicht der Berichterstattung, die Evaluationskriterien und die Pflicht zur Rechnungsablage.
+2 Sie werden in der Regel für drei Jahre abgeschlossen.
 
 4. Kapitel: Leistung des Förderungsbeitrags
 1. Abschnitt: Auszahlung
@@ -762,26 +761,23 @@ empfänger oder der Finanzhilfeempfängerin nach Abschluss des geförderten Proj
 3 Unterbleibt die Berichterstattung trotz schriftlicher Mahnung, so kann die Verfü-
 
 gung widerrufen und die Finanzhilfe ganz oder teilweise zurückgefordert werden.
+
+29
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+11
+
+443.113
 Art. 34
+
+Filmwesen
 
 Hinweis auf die Förderung und Belegexemplar30
 
 1 Der Finanzhilfeempfänger und die Finanzhilfeempfängerin haben deutlich sichtbar
 
 auf die Finanzhilfe des Bundesamtes hinzuweisen. Das Bundesamt regelt die Einzelheiten.
-
-29
-30
-
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-
-11
-
-443.113
-
-Filmwesen
-
 2 Der Finanzhilfeempfänger oder die Finanzhilfeempfängerin übergibt dem Bundes-
 
 amt zusammen mit der Abrechnung nach Artikel 35 ein Belegexemplar des geförderten Films auf DVD oder Video.31
@@ -795,8 +791,7 @@ tung oder des Geschäftsjahrs ist dem Bundesamt eine vollständige Abrechnung
 einzureichen.
 2 Das Bundesamt prüft die Abrechnungen stichprobenweise. Stellt es Unstimmig-
 
-keiten fest, so kann es die vollständige Revision der Abrechnung veranlassen.
-Erweist sich die Abrechnung als falsch, so hat der Finanzhilfeempfänger oder die
+keiten fest, so kann es die vollständige Revision der Abrechnung veranlassen. Erweist sich die Abrechnung als falsch, so hat der Finanzhilfeempfänger oder die
 Finanzhilfeempfängerin die Kosten für die Revision zu übernehmen.
 2bis Übersteigt der Förderungsbeitrag 100 000 Franken, so ist eine von einer unabhängigen Treuhandfirma geprüfte Abrechnung einzureichen.32
 3 Wird die Abrechnung trotz Mahnung nicht oder nur unvollständig geliefert, so
@@ -813,6 +808,13 @@ Förderungsberechtigte Filme
 1 Zur erfolgsabhängigen Filmförderung sind folgende Schweizer Filme und Gemein-
 
 schaftsproduktionen zugelassen:
+
+30
+31
+32
+
+12
+
 a.
 
 Filme von mindestens 60 Minuten Abspieldauer;
@@ -828,6 +830,14 @@ c.
 Programme von mindestens 60 Minuten Abspieldauer, die sich aus mehreren
 Filmen zusammensetzen und als Programmeinheit verliehen werden;
 
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
+
 d.
 
 Programme von mindestens 60 Minuten Abspieldauer, die sich aus einem
@@ -838,19 +848,6 @@ zusammensetzen und als Programmeinheit verliehen werden.
 
 innerhalb der entsprechenden Sprachregion unverändert verliehen und vorgeführt
 werden.
-
-31
-32
-
-12
-
-Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-
-443.113
-
-Filmförderung
-
 Art. 36a33
 
 Filmanmeldung
@@ -904,15 +901,6 @@ Anmeldung der Förderungsberechtigten35
 
 bis zum Ende des Kalenderjahres, in dem der Filmstart erfolgte. Spätere Anmeldungen werden nicht berücksichtigt.36
 2 …37
-3 Das Bundesamt eröffnet für jede angemeldete berechtigte Person ein individuelles
-
-Gutschriftenkonto.
-4 Jede Kontoinhaberin und jeder Kontoinhaber hat dem Bundesamt die für die Gut-
-
-schriften nötigen Angaben zu liefern.
-5 Auf Grund dieser Angaben schreibt das Bundesamt die Beiträge auf den individu-
-
-ellen Konten gut.
 
 33
 34
@@ -931,6 +919,16 @@ Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 443.113
 
 Filmwesen
+
+3 Das Bundesamt eröffnet für jede angemeldete berechtigte Person ein individuelles
+
+Gutschriftenkonto.
+4 Jede Kontoinhaberin und jeder Kontoinhaber hat dem Bundesamt die für die Gut-
+
+schriften nötigen Angaben zu liefern.
+5 Auf Grund dieser Angaben schreibt das Bundesamt die Beiträge auf den individu-
+
+ellen Konten gut.
 
 2. Abschnitt:
 Referenzeintritte und Berechnung der Förderungsbeiträge38
@@ -968,6 +966,20 @@ Begrenzung der Referenzeintritte
 1 Pro Film werden insgesamt höchstens 100 000 Referenzeintritte oder 70 000 Refe-
 
 renzeintritte pro Sprachregion angerechnet.
+
+38
+39
+
+14
+
+Ursprünglich Abschn. 3. Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006
+(AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
+
 2 Werden diese Höchstzahlen überschritten, so wird der dem Vorführunternehmen
 
 zustehende Förderungsbeitrag anteilsmässig auf alle Vorführunternehmen verteilt,
@@ -980,22 +992,6 @@ Mindestzahl der Referenzeintritte
 
 Spielzeit nicht mindestens 10 000 Referenzeintritte und ein Dokumentarfilm nicht
 mindestens 5000 Referenzeintritte, so werden keine Beiträge gutgeschrieben.40
-
-38
-39
-40
-
-14
-
-Ursprünglich Abschn. 3. Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006
-(AS 2006 2643).
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-
-443.113
-
-Filmförderung
-
 2 Keine Mindestzahl der Eintritte muss nachgewiesen werden:
 
 a.
@@ -1037,6 +1033,23 @@ mit 0,50, wenn der Regisseur oder die Regisseurin Ausländer oder Ausländerin i
 mit einer Abspieldauer von mindestens 60 Minuten, so sind die Koeffizienten
 gemäss Absatz 1 Buchstaben a und b mit 1,5 zu multiplizieren.
 3 …43
+
+40
+41
+42
+43
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+15
+
+443.113
+
+Filmwesen
+
 4 Der höhere Koeffizient nach Absatz 2 gilt nur bis zu 15 000 Referenzeintritten pro
 
 Sprachregion.44
@@ -1051,22 +1064,6 @@ stabe c berechnet sich nach der Abspieldauer der einzelnen Filme.
 Förderungsbeitrag für Programme nach Artikel 36 Absatz 2 Buchstabe d
 bezieht sich auf den Schweizer Anteil an der Programmeinheit und berechnet sich
 im Verhältnis von dessen Länge zur Gesamtlänge der Programmeinheit.
-
-41
-42
-43
-44
-
-Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-
-15
-
-443.113
-
-Filmwesen
 
 3. Abschnitt: Förderungsbeiträge45
 Art. 43
@@ -1108,9 +1105,27 @@ Art. 44
 
 Höchstbeiträge
 
-Die Höchstgutschrift pro Film, Vorführunternehmen und Kinoregion beträgt 7500
-Franken.48 Vorführunternehmen, die miteinander wirtschaftlich verbunden sind,
-werden als ein Unternehmen behandelt.
+Die Höchstgutschrift pro Film, Vorführunternehmen und Kinoregion beträgt
+7500 Franken.48 Vorführunternehmen, die miteinander wirtschaftlich verbunden
+sind, werden als ein Unternehmen behandelt.
+44
+45
+46
+47
+48
+
+16
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Ursprünglich Abschn. 4. Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006
+(AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
 
 4. Abschnitt: Verwendung der Gutschriften49
 Art. 4550
@@ -1122,27 +1137,6 @@ Allgemeines
 Gutschriften sind für das Drehbuchschreiben, die Projektentwicklung, die
 Herstellung oder den Verleih und die Promotion von neuen Schweizer Filmen oder
 neuen Gemeinschaftsproduktionen zu verwenden.
-
-45
-46
-47
-48
-49
-50
-
-16
-
-Ursprünglich Abschn. 4. Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006
-(AS 2006 2643).
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-
-443.113
-
-Filmförderung
 
 2 Die pro Person 50 000 Franken übersteigenden Gutschriften für Drehbuch und
 
@@ -1186,6 +1180,26 @@ Verleih und Promotion
 1 Gutschriften können für den Verleih und die Promotion von Schweizer Filmen und
 
 Gemeinschaftsproduktionen verwendet werden. Massgebend für die Auszahlung
+49
+50
+51
+52
+53
+54
+
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+17
+
+443.113
+
+Filmwesen
+
 sind die Belege für die Vorkosten und Filmkopien. Für Minimumgarantien können
 bis zu 75 % der Garantiesumme abgerufen werden.
 2 Gutschriften können für den Verleih von Filmen verwendet werden, die aus Mit-
@@ -1195,23 +1209,7 @@ gliedstaaten des Europarates stammen, wenn das Herstellungsbudget weniger als
 werden kann. Der Verleiher oder die Verleiherin muss ein begründetes Gesuch
 stellen und darf nicht mehr als 25 % seiner Jahresgutschrift für den Verleih solcher
 Filme verwenden.
-
-51
-52
-53
-54
-
-Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-
-17
-
-443.113
 Art. 45e55
-
-Filmwesen
 
 Kinoauswertung
 
@@ -1253,7 +1251,6 @@ Verfall
 2 Die Frist gilt als eingehalten, wenn das Gesuch um Bezug der Gutschriften vor
 
 Ablauf der Verfallsfrist eintrifft. Artikel 19 Absatz 3 gilt sinngemäss.
-
 55
 56
 57
@@ -1322,9 +1319,6 @@ Ende des übernächsten Jahres nach dem Start des Films gezählt.
 2 Ein Film muss mindestens 2000 Eintritte erzielen und kann bis zur Höchstgrenze
 
 von 30 000 Eintritten Förderungsbeiträge erhalten.66
-3 Pro Kinoeintritt werden im Rahmen der zur Verfügung stehenden Mittel mindes-
-
-tens 80 Rappen ausbezahlt.
 
 61
 62
@@ -1346,6 +1340,9 @@ Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 
 Filmwesen
 
+3 Pro Kinoeintritt werden im Rahmen der zur Verfügung stehenden Mittel mindes-
+
+tens 80 Rappen ausbezahlt.
 4 Handelt es sich um einen Dokumentarfilm, einen Kinderfilm oder einen Film aus
 
 den Ländern Afrikas, Asiens oder Lateinamerikas, so werden die zur Ermittlung des
@@ -1486,7 +1483,7 @@ Inkrafttreten
 
 1 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 2 Der Anhang gilt bis zum 31. Dezember 2010.72
-3 Die Geltungsdauer des Anhangs wird bis zum 30. Juni 2006 verlängert.73
+3 Die Geltungsdauer des Anhangs wird bis zum 31. Dezember 2011 verlängert.73
 
 72
 73
@@ -1494,7 +1491,7 @@ Inkrafttreten
 22
 
 Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
-Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2005 (AS 2005 5725).
+Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2005 (AS 2005 5725). Fassung gemäss Ziff. I der V des EDI vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4015).
 
 443.113
 
@@ -2148,7 +2145,9 @@ Leistungsvereinbarungen abgeschlossen (Art. 10 FiG).
 
 b.
 
-Beim Abschluss von Leistungsvereinbarungen mit Fachstellen für die Promotion der Filmkultur in der Gesellschaft ist insbesondere auf folgende Kriterien zu achten:
+Beim Abschluss von Leistungsvereinbarungen mit Fachstellen für die
+Promotion der Filmkultur in der Gesellschaft ist insbesondere auf folgende
+Kriterien zu achten:
 1. Projekte zur Sensibilisierung von Kindern und Jugendlichen für das
 Medium Film, die hohen Ansprüchen genügen, an das Alter angepasst
 sind und auf einem medienpädagogischen Konzept beruhen;
@@ -2177,7 +2176,8 @@ Förderungsinstrumente und massgebliche Kriterien
 
 a.
 
-Der Bund fördert die Filmzeitschriften. In der Regel werden mit den geförderten Organisationen Leistungsvereinbarungen abgeschlossen (Art. 10
+Der Bund fördert die Filmzeitschriften. In der Regel werden mit den
+geförderten Organisationen Leistungsvereinbarungen abgeschlossen (Art. 10
 FiG).
 
 b.
@@ -2264,7 +2264,7 @@ d.
 Der Bund fördert die qualitativ hoch stehende Aus- und Weiterbildung für
 die in der Filmbranche Beschäftigten im Rahmen der europäischen MEDIAProgramme.
 
-Ziff. 6.2 Bst. c tritt am 1. Jan. 2007 in Kraft ( AS 2006 2643 Ziff. III Abs. 2).
+Ziff. 6.2 Bst. c tritt am 1. Jan. 2007 in Kraft (AS 2006 2643 Ziff. III Abs. 2).
 
 35
 
