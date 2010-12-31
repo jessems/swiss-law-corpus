@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "281.1"
 title: "Loi portant introduction de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/48469/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9139"
 format: "pdf"
 ---
@@ -73,6 +73,7 @@ Le Parlement arrête le nombre des fonctionnaires des offices.
 Le Gouvernement peut, sur préavis de l'Autorité cantonale de
 surveillance, autoriser les offices des poursuites et des faillites à engager
 des employés en cas de surcroît de travail.
+
 Siège
 
 Art. 58) L'office des poursuites et des faillites est implanté dans le cheflieu du district.
@@ -81,16 +82,20 @@ Election,
 nomination et
 engagement
 
-Art. 6 1 Le préposé est élu par le Parlement pour une période de quatre
-ans; il a le statut de magistrat.
+Art. 6 1 Le préposé est élu par le Parlement pour la législature; il a le
+statut de magistrat.11)
 2
 
-Le Gouvernement nomme le substitut ainsi que les autres fonctionnaires
-des offices pour une période de quatre ans.
+Le Gouvernement nomme le substitut ainsi que les
+fonctionnaires des offices pour une période de quatre ans.
+
+autres
+
 3
 
 Les employés sont engagés sur la base d'un contrat de droit
 administratif.
+
 Récusation et
 actes interdits
 
@@ -191,6 +196,7 @@ déterminée.
 
 Le contrat relève du droit public et respecte les conditions minimales
 garanties par le droit du contrat de travail5).
+
 3
 
 Les agents de poursuites sont rémunérés à l'acte ou à l'heure pour les
@@ -202,6 +208,7 @@ rémunération fixe.
 La rémunération annuelle fixée par contrat comprend les vacances et le
 treizième salaire. Elle ne peut dépasser le maximum déterminé par le
 Gouvernement.
+
 5
 
 Le Parlement règle par voie de décret les droits et obligations des
@@ -226,6 +233,7 @@ cantonale de surveillance.8)
 Le juge civil du Tribunal de première instance10), en sa qualité d'autorité
 inférieure de surveillance, traite certaines plaintes dirigées contre les
 offices des poursuites et des faillites.
+
 3
 
 L'Autorité cantonale de surveillance est une section du Tribunal
@@ -311,8 +319,8 @@ l'autorité compétente en matière de plainte (art. 18 ss). Elles peuvent
 civil du Tribunal de première instance et sont alors consignées au procèsverbal.
 2
 
-Si l'autorité saisie est incompétente, elle transmet d'office la plainte ou la
-requête à l'autorité qu'elle estime compétente.
+Si l'autorité saisie est incompétente, elle transmet d'office la plainte ou
+la requête à l'autorité qu'elle estime compétente.
 
 5
 
@@ -341,6 +349,7 @@ examen de la décision attaquée.
 Si l'organe de poursuite prend une nouvelle mesure, il la notifie sans
 délai aux intéressés et en donne connaissance à l'autorité saisie de la
 plainte.
+
 3
 
 L'autorité saisie de la plainte peut ordonner une instruction, notamment
@@ -384,10 +393,12 @@ Tribunal de
 première
 instance
 
-Art. 28 Le juge civil du Tribunal de première instance est le juge
-compétent dans tous les autres cas que la loi fédérale défère aux
-tribunaux à moins que la présente loi ou le Code de procédure civile n'en
-dispose autrement.
+Art. 2812) Le juge civil du Tribunal de première instance est compétent
+dans tous les cas que la loi fédérale défère aux tribunaux, sous réserve
+des dispositions de la présente loi et d'autres dispositions spéciales, en
+particulier celles contenues dans la loi instituant le Conseil de
+prud'hommes13) et la loi instituant le Tribunal des baux à loyer et à
+ferme14).
 
 Droit applicable
 
@@ -423,12 +434,13 @@ Article 119, alinéa 1
 …7)
 Article 318, chiffres 6, 14 et 15
 …7)
-Article 346, alinéa 2
-…7)
 
 7
 
 281.1
+
+Article 346, alinéa 2
+…7)
 Article 346a
 …7)
 Article 349, deuxième phrase
@@ -440,8 +452,8 @@ Article 365
 Abrogation
 
 Art. 32 La loi du 9 novembre 1978 portant introduction dans le canton du
-Jura de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite
-est abrogée.
+Jura de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
+faillite est abrogée.
 
 Référendum
 
@@ -456,17 +468,23 @@ Delémont, le 11 décembre 1996
 AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Hubert Ackermann
-Le vice-chancelier : Jean-Claude Montavon
+Le vice-chancelier : Jean-Claude
+Montavon
+
+8
+
+281.1
+
 1)
 
 RS 281.1
 RSJU 175.1
 3)
-Art. 28 et 29 de la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires et
-employés de la République et Canton du Jura (RSJU 173.11)
+Art. 28 et 29 de la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires
+et employés de la République et Canton du Jura (RSJU 173.11)
 4)
-Décret du 6 décembre 1978 concernant le traitement des magistrats, fonctionnaires et
-employés de la République et Canton du Jura (RSJU 173.411)
+Décret du 6 décembre 1978 concernant le traitement des magistrats, fonctionnaires
+et employés de la République et Canton du Jura (RSJU 173.411)
 5)
 Art. 361 et 362 du Code des obligations (RS 220)
 6)
@@ -474,14 +492,30 @@ RSJU 271.1
 7)
 Texte inséré dans ledit Code
 8)
-Nouvelle teneur selon le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1er septembre
-2009
+Nouvelle teneur selon le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1er
+septembre 2009
 9)
 Abrogé par le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1er septembre 2009
 10)
 Nouvelle dénomination selon la loi d'organisation judiciaire du 23 février 2000 (RSJU
-181.1), en vigueur depuis le 1er janvier 2001. Il a été tenu compte de cette modification
-dans toute la présente loi.
+181.1), en vigueur depuis le 1er janvier 2001. Il a été tenu compte de cette
+modification dans toute la présente loi.
+11)
+Nouvelle teneur selon le ch. XVIII de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre
+2010
+12)
+Nouvelle teneur selon l'article 17, chiffre 4, de la loi d'introduction du Code de
+procédure civile suisse du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier
+2011
+13)
+RSJU 182.34
+14)
+RSJU 182.35
 2)
 
-8
+9
+
+281.1
+
+10
