@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/117/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Aargau
-Vom 25. Juni 1980 (Stand 1. März 2010)
+Vom 25. Juni 1980 (Stand 1. Januar 2011)
 
 Das Aargauer Volk,
 in der Absicht,
@@ -140,11 +140,8 @@ nicht beeinträchtigen.
 1
 
 § 13
-
-d) Meinungsund Informationsfreiheit
-
+d) Meinungs- und Informationsfreiheit
 1
-
 Jedermann hat das Recht, sich seine Meinung frei zu bilden und sie in Wort,
 Schrift, Bild oder in anderer Weise ungehindert zu äussern und zu verbreiten sowie
 die Meinungsäusserung anderer frei zu empfangen.
@@ -827,16 +824,16 @@ Fakultative Volksabstimmungen
 Auf Begehren von 3'000 Stimmberechtigten werden der Volksabstimmung
 unterbreitet:
 a) 2) Gesetze,
-b) 3) die vom Gesetz bezeichneten grundlegenden Pläne der staatlichen Tätigkeit,
+b) 2) die vom Gesetz bezeichneten grundlegenden Pläne der staatlichen Tätigkeit,
 wenn sie verbindlich sind,
-c) 4) die vom Grossen Rat genehmigten internationalen und interkantonalen
+c) 2) die vom Grossen Rat genehmigten internationalen und interkantonalen
 Verträge,
-d) 5) Beschlüsse des Grossen Rates über neue einmalige Ausgaben von mehr als
+d) 2) Beschlüsse des Grossen Rates über neue einmalige Ausgaben von mehr als
 fünf Millionen Franken oder über neue jährlich wiederkehrende Ausgaben
 von mehr als 500'000 Franken,
-e) 6) Beschlüsse des Grossen Rates über die Aufnahme fremder Gelder, die zu
+e) 2) Beschlüsse des Grossen Rates über die Aufnahme fremder Gelder, die zu
 einer Höherverschuldung des Kantons führen,
-f) 7) weitere durch Gesetz bezeichnete Beschlüsse des Grossen Rates.
+f) 1) weitere durch Gesetz bezeichnete Beschlüsse des Grossen Rates.
 2
 Die Volksabstimmung über neue Ausgaben betreffend Bauten und Baubeiträge
 darf nur ausgeschlossen und die endgültige Zuständigkeit der Behörden angeordnet
@@ -844,43 +841,9 @@ werden, sofern durch Gesetz oder durch einen Beschluss des Grossen Rates, welche
 der Volksabstimmung untersteht,
 a)
 die Kosten bestimmt oder
-1
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-14
-
-Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 335).
-Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 335).
-Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 335).
-Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 335).
-Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 335).
-Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 335).
-Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 335).
-
-110.000
 b)
 bei kantonalen Bauten Objekt und Standort festgelegt oder
-c) 1) bei Baubeiträgen die Objekte bezeichnet sind.
+c) 2) bei Baubeiträgen die Objekte bezeichnet sind.
 3
 Der Grosse Rat darf ermächtigt werden, für einen besonderen Zweck fremde
 Gelder aufzunehmen, sofern deren Höhe durch Gesetz oder durch einen Beschluss
@@ -888,8 +851,23 @@ des Grossen Rates, welcher der Volksabstimmung untersteht, festgelegt ist. 2)
 4
 Beschlüsse der Gemeindeversammlung oder des Einwohnerrates unterliegen nach
 Massgabe von Gesetz und Gemeindeordnung der fakultativen Volksabstimmung.
+1
+
+1)
+
+2)
+
+14
+
+Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 335).
+Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 335).
+
+110.000
 § 64
 Einreichung von Volksinitiativbegehren
+1
 3'000 Stimmberechtigte können das Begehren auf Totalrevision der Verfassung
 oder auf Erlass, Änderung und Aufhebung einzelner Verfassungsbestimmungen
 oder eines Gesetzes stellen.
@@ -898,8 +876,6 @@ Volksinitiativbegehren werden als allgemeine Anregung oder, sofern sie nicht die
 Totalrevision der Verfassung verlangen, als ausgearbeitete Vorlagen eingereicht.
 Volksinitiativbegehren auf Teilrevision der Verfassung müssen sich auf einen
 einheitlichen Regelungsbereich beschränken.
-1
-
 § 65
 Behandlung von Volksinitiativbegehren
 Der Grosse Rat prüft vorweg, ob ein Volksinitiativbegehren den Formvorschriften
@@ -927,27 +903,18 @@ die politischen Kantonalparteien und interessierte Organisationen anhören.
 Unterliegen Vorlagen der obligatorischen oder fakultativen Volksabstimmung, darf
 auf eine Anhörung nicht verzichtet werden. Jedermann kann Vorschläge
 unterbreiten.
-1)
-
-2)
-
-Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 335).
-Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 335).
-
-15
-
-110.000
 § 67
 Politische Parteien
-1
 Politische Parteien wirken bei der Meinungs- und Willensbildung der
 Stimmberechtigten mit.
 2
 Kantonalparteien, deren Ziele und innere Ordnung demokratischen Grundsätzen
 entsprechen, können durch Gesetz Beiträge zugesprochen werden.
+1
 
+15
+
+110.000
 5. Die Behörden und ihre Funktionen
 5.1. Allgemeines
 § 68
@@ -979,22 +946,30 @@ unmittelbar betreffen, in den Ausstand zu begeben.
 
 § 70
 Amtsdauer und Anstellungsverhältnisse 1)
-1
 Die Amtsdauer der Behörden beträgt vier Jahre.
 2
 Das Gesetz legt unter Beachtung von § 61 fest, welche Mitarbeiterinnen und
-Mitarbeiter auf Amtsdauer gewählt und welche vertraglich angestellt werden. 2)
+Mitarbeiter auf Amtsdauer gewählt und welche vertraglich angestellt werden. 1)
+
+1
+
 § 71
 Amtssitz
 1
 Der Sitz des Grossen Rates, des Regierungsrates und des Obergerichtes ist Aarau.
+§ 71a 2) Amtssprache
+1
+Die Amtssprache ist Deutsch. Behörden und Amtsstellen können auch in anderen
+Landessprachen oder in englischer Sprache verkehren, wenn anderen
+Verfahrensbeteiligten daraus keine Nachteile erwachsen.
+
 1)
 2)
 
 16
 
 Fassung gemäss Änderung vom 16. Mai 2000, in Kraft seit 1. Juli 2002 (AGS 2002 S. 137).
-Eingefügt durch Änderung vom 16. Mai 2000, in Kraft seit 1. Juli 2002 (AGS 2002 S. 137).
+Eingefügt am 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-2)
 
 110.000
 § 72
@@ -1002,7 +977,7 @@ Eingefügt durch Änderung vom 16. Mai 2000, in Kraft seit 1. Juli 2002 (AGS 200
 1
 Jede Person ist befugt, Einsicht in amtliche Akten zu nehmen. 1)
 2
-Die Verhandlungen des Grossen Rates und der Gerichte sind öffentlich. 2)
+Die Verhandlungen des Grossen Rates und der Gerichte sind öffentlich. 1)
 3
 Das Gesetz bezeichnet die durch die öffentlichen und privaten Interessen
 gebotenen Ausnahmen.
@@ -1028,49 +1003,35 @@ Beamten und übrigen Mitarbeitenden in Ausübung der amtlichen Tätigkeit Dritte
 widerrechtlich verursachen. Sie haften auch für rechtmässig verursachte Schäden,
 wenn Einzelne davon schwer betroffen sind und ihnen nicht zugemutet werden
 kann, den Schaden selbst zu tragen. Das Gesetz kann Ausnahmen vorsehen und
-regelt die Geltendmachung des Haftungsanspruchs. 3)
+regelt die Geltendmachung des Haftungsanspruchs. 2)
 2
 Organisationen und Personen, die übertragene öffentliche Aufgaben erfüllen,
 haften für den von ihnen widerrechtlich verursachten Schaden mit ihrem Vermögen;
 reicht dieses zur Deckung des Schadens nicht aus, haftet das auftraggebende
 Gemeinwesen für den Ausfall. Das Gesetz kann Ausnahmen vorsehen und regelt die
-Geltendmachung des Haftungsanspruchs. 4)
+Geltendmachung des Haftungsanspruchs. 2)
 3
 Das Gesetz regelt den Rückgriff von Kanton und Gemeinden auf die Person, die
-den Schaden gemäss Absatz 1 und 2 verursacht hat. 5)
+den Schaden gemäss Absatz 1 und 2 verursacht hat. 2)
+4
+Für Äusserungen im Grossen Rat und in seinen Kommissionen sind die Mitglieder
+des Grossen Rates rechtlich nicht verantwortlich. Der Grosse Rat ist jedoch befugt,
+hinsichtlich einer Äusserung die Straffreiheit aufzuheben, wenn diese offensichtlich
+missbraucht wird.
 1
 
 1)
 
 2)
 
-3)
-
-4)
-
-5)
-
 Fassung gemäss Änderung vom 24. Oktober 2006, in Kraft seit 1. Juli 2008 (AGS 2008
 S. 45).
-Fassung gemäss Änderung vom 24. Oktober 2006, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 45).
-Fassung gemäss Änderung vom 24. März 2009, in Kraft seit 1. März 2010 (AGS 2010
-S. 9).
-Fassung gemäss Änderung vom 24. März 2009, in Kraft seit 1. März 2010 (AGS 2010
-S. 9).
 Fassung gemäss Änderung vom 24. März 2009, in Kraft seit 1. März 2010 (AGS 2010
 S. 9).
 
 17
 
 110.000
-4
-
-Für Äusserungen im Grossen Rat und in seinen Kommissionen sind die Mitglieder
-des Grossen Rates rechtlich nicht verantwortlich. Der Grosse Rat ist jedoch befugt,
-hinsichtlich einer Äusserung die Straffreiheit aufzuheben, wenn diese offensichtlich
-missbraucht wird.
-
 5.2. Der Grosse Rat
 § 76
 1. Stellung und Zusammensetzung
@@ -1088,7 +1049,7 @@ Wahlkreise sind die Bezirke. Die Zuteilung der Sitze an die politischen
 Gruppierungen erfolgt entsprechend deren Wählerstärke im Kanton. 2)
 3
 Die Mandate werden nach Massgabe der Wohnbevölkerung auf die Wahlkreise
-verteilt. 3)
+verteilt. 2)
 § 78
 
 3. Die Zuständigkeiten des Grossen Rates
@@ -1098,12 +1059,21 @@ Der Grosse Rat erlässt in der Form des Gesetzes alle wichtigen Bestimmungen,
 insbesondere diejenigen, welche die Rechte und Pflichten der Bürger oder
 Grundzüge der Organisation des Kantons und der Gemeinden festlegen. Er regelt
 den Vollzug des Bundesrechts durch Gesetz, soweit das Bundesrecht, diese
-Verfassung oder Gesetze nichts anderes bestimmen. 4)
+Verfassung oder Gesetze nichts anderes bestimmen. 3)
 2
 Er kann für ausführende Bestimmungen Dekrete erlassen, soweit die Gesetze ihn
 dazu ausdrücklich ermächtigen. Dekrete unterliegen keiner Volksabstimmung.
 3
 Gesetze bedürfen der zweimaligen Beratung.
+4
+Gesetze, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft
+gesetzt werden, wenn die absolute Mehrheit aller Mitglieder des Grossen Rates die
+Dringlichkeit beschliesst. Diese Gesetze unterstehen der nachträglichen
+Volksabstimmung gemäss § 62 Abs. 1 lit. b oder § 63 Abs. 1 lit. a dieser
+Verfassung. 3)
+5
+Das Gesetz kann die Anwendbarkeit privater Ausführungsbestimmungen vorsehen.
+Es regelt die Voraussetzungen und Grenzen der Anwendbarkeit. 4)
 
 1)
 
@@ -1119,23 +1089,13 @@ Fassung gemäss Änderung vom 18. Mai 2003, in Kraft seit 1. September 2004 (AGS
 S. 107).
 Fassung gemäss Änderung vom 18. September 2007, in Kraft seit 1. Juli 2008 (AGS 2008
 S. 69).
-Fassung gemäss Änderung vom 18. September 2007, in Kraft seit 1. Juli 2008 (AGS 2008
-S. 69).
 Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 335).
+Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 195).
 
 110.000
-4
-
-Gesetze, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft
-gesetzt werden, wenn die absolute Mehrheit aller Mitglieder des Grossen Rates die
-Dringlichkeit beschliesst. Diese Gesetze unterstehen der nachträglichen
-Volksabstimmung gemäss § 62 Abs. 1 lit. b oder § 63 Abs. 1 lit. a dieser
-Verfassung. 1)
-5
-Das Gesetz kann die Anwendbarkeit privater Ausführungsbestimmungen vorsehen.
-Es regelt die Voraussetzungen und Grenzen der Anwendbarkeit. 2)
-§ 79 3) b) Planung
+§ 79 1) b) Planung
 1
 Der Grosse Rat genehmigt die vom Gesetz bezeichneten Pläne der staatlichen
 Tätigkeiten.
@@ -1150,13 +1110,12 @@ kantonale Aufgaben wahrnehmen.
 1
 
 § 81
-d) Budgetierung und Berichterstattung 4)
+d) Budgetierung und Berichterstattung 1)
 Der Grosse Rat setzt das Budget fest und genehmigt den Jahresbericht mit der
-Jahresrechnung. 5)
+Jahresrechnung. 1)
 2
 Er beschliesst unter Vorbehalt der Zuständigkeiten des Volkes über neue Ausgaben
 und die Aufnahme fremder Gelder.
-
 1
 
 § 82
@@ -1169,35 +1128,7 @@ wird,
 b)
 übt die den Kantonen in der Bundesverfassung eingeräumten
 bundesstaatlichen Mitwirkungsrechte aus (Art. 45, 141 und 160),
-
-1
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 335).
-Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-
-19
-
-110.000
 c)
-
 kann zu den Vernehmlassungen, die der Regierungsrat an Bundesbehörden
 richtet, Stellung nehmen,
 d)
@@ -1216,14 +1147,29 @@ i)
 verleiht das Kantonsbürgerrecht an Ausländer,
 k)
 übt das Begnadigungsrecht aus.
-l) 1) regelt durch Dekret das öffentliche Beschaffungswesen.
+l) 2) regelt durch Dekret das öffentliche Beschaffungswesen.
 2
 Weitere Zuständigkeiten können dem Grossen Rat durch Gesetz eingeräumt
 werden, sofern sie nicht Recht setzender Natur sind.
+1
+
+1)
+
+2)
+
+Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 195).
+Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 195).
+
+19
+
+110.000
 3
+
 Erfordern internationale oder interkantonale Verträge Verfassungsänderungen, sind
 diese vor der Genehmigung oder dem endgültigen Abschluss vorzunehmen.
-§ 83 2) 4. Verfahrensordnung
+§ 83 1) 4. Verfahrensordnung
 a) Konstituierung
 1
 Das Präsidium des Grossen Rates besteht aus dem Präsidenten und zwei
@@ -1243,18 +1189,6 @@ Die Mitglieder des Grossen Rates können Fraktionen bilden. Diesen werden
 Beiträge ausgerichtet.
 1
 
-1)
-
-2)
-
-20
-
-Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-
-110.000
 § 85 1) c) Vorschlagsrecht
 1
 Das Recht, dem Grossen Rat neue Gegenstände zur Beratung zu unterbreiten,
@@ -1277,14 +1211,22 @@ einer Geschäftsordnung.
 Der Regierungsrat ist die leitende und oberste vollziehende Behörde des Kantons.
 2
 Er besteht aus fünf Mitgliedern.
+
+1)
+
+20
+
+Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 195).
+
+110.000
 § 88
 2. Wahl
+1
 Der Regierungsrat wird vom Volk nach dem Mehrheitswahlverfahren bestellt.
 2
 Es darf nicht mehr als ein Mitglied des Regierungsrates der Bundesversammlung
 angehören.
-1
-
 § 89
 
 3. Die Zuständigkeiten des Regierungsrates
@@ -1309,17 +1251,8 @@ e)
 die Vornahme von Wahlen, soweit diese nicht anderen Organen übertragen
 sind.
 
-1)
-
-Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-
-21
-
-110.000
 § 90
 b) Leitung der Verwaltung
-1
 Der Regierungsrat steht der kantonalen Verwaltung vor. Er beaufsichtigt die
 andern Träger von öffentlichen Aufgaben.
 2
@@ -1329,9 +1262,11 @@ bestimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisation.
 Im Rahmen der Budgets der grossrätlichen Steuerungsbereiche setzt er die Budgets
 der ihm zugewiesenen Steuerungsbereiche fest. 1)
 4
-Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden. 2)
+Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden. 1)
 5
-Er versagt Erlassen die Anwendung, die Bundesrecht, kantonalem Verfassungsoder Gesetzesrecht widersprechen. 3)
+Er versagt Erlassen die Anwendung, die Bundesrecht, kantonalem Verfassungsoder Gesetzesrecht widersprechen. 2)
+1
+
 § 91
 c) Rechtssetzung
 1
@@ -1341,13 +1276,26 @@ Gesetzen und Dekreten vor.
 Er kann Recht setzende Bestimmungen in der Form der Verordnung erlassen. Der
 Zweck und die Grundsätze der inhaltlichen Gestaltung der Verordnung müssen im
 Gesetz oder im Dekret festgelegt sein.
+1)
+
+2)
+
+Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 195).
+Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 195).
+
+21
+
+110.000
 2bis
+
 Der Regierungsrat kann die zum Vollzug des Bundesrechts notwendigen
 Bestimmungen erlassen,
 a)
 soweit das Bundesrecht den Inhalt des Ausführungsrechts im Sinne von
 Absatz 2 festlegt,
-b) 4) in den übrigen Fällen sofern zeitliche Dringlichkeit besteht; die
+b) 1) in den übrigen Fällen sofern zeitliche Dringlichkeit besteht; die
 Verordnungsbestimmungen verlieren spätestens zwei Jahre nach ihrem
 Inkrafttreten die Gültigkeit.
 3
@@ -1361,30 +1309,8 @@ ihrem Inkrafttreten dahin.
 5
 Die Zuständigkeit des Regierungsrates zur Rechtssetzung darf nicht übertragen
 werden.
-
-1)
-
-2)
-
-3)
-
-4)
-
-22
-
-Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 335).
-
-110.000
 § 92
 4. Kollegialsystem
-1
 Der Regierungsrat fasst seine Beschlüsse als Kollegialbehörde.
 2
 Er wählt den Landammann und den Landstatthalter auf die Dauer eines Jahres.
@@ -1392,6 +1318,8 @@ Eine Wiederwahl für das nächstfolgende Jahr ist ausgeschlossen.
 3
 Der Staatsschreiber leitet die Staatskanzlei, die dem Regierungsrat als allgemeine
 Stabsstelle dient.
+1
+
 § 93
 5. Kantonale Verwaltung
 Die kantonale Verwaltung wird in Departemente gegliedert. Es können
@@ -1412,14 +1340,24 @@ Regierungsrat sichergestellt sind.
 Soweit die Verfassung keine Bestimmungen enthält, werden die Grundzüge der
 Organisation des Regierungsrates, der kantonalen Verwaltung und des
 Beamtenrechts durch Gesetz geregelt.
+1
+
+1)
+
+22
+
+Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 335).
+
+110.000
 2
+
 Unselbstständige Anstalten können unter den Voraussetzungen, die für das
 Verordnungsrecht des Regierungsrates massgebend sind, Bestimmungen über ihre
 Organisation und die Benützung ihrer Einrichtungen erlassen.
 3
 Selbstständige Anstalten legen im Rahmen des Gesetzes ihre Organisation und die
 ihnen zukommenden Gebühren fest.
-1
 
 5.4. Die Gerichte
 § 95
@@ -1429,26 +1367,23 @@ Die Gerichte sind unabhängig und nur Gesetz und Recht unterworfen.
 2
 Sie sind gehalten, Erlassen die Anwendung zu versagen, die Bundesrecht oder
 kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
-
-23
-
-110.000
 § 96
 2. Justizverwaltung und Leitung der Gerichte 1)
-1
 Die Justizverwaltung ist Sache der Gerichte. Unter Vorbehalt der Zuständigkeit
 anderer Behörden plant das Leitungsorgan der Gerichte die Tätigkeiten der Gerichte
 und setzt deren Budgets fest. Es vertritt die Gerichte im Verkehr mit anderen
-Behörden. 2)
+Behörden. 1)
 2
 Es dürfen nicht mehr als zwei Mitglieder des Obergerichtes der Bundesversammlung angehören.
+1
+
 § 97
 
 3. Gerichtsorganisation und Verfahrensrecht
 a) Allgemeines
 1
-Die Gerichte und ihre Verfahren sind durch Gesetz übersichtlich und einfach
-einzurichten. Es soll verlässlich und rasch Recht gesprochen werden können.
+Die Gerichte sind durch Gesetz übersichtlich und einfach einzurichten. Es soll
+verlässlich und rasch Recht gesprochen werden können. 2)
 2
 Der Kanton sorgt für unentgeltliche Rechtsauskunftsstellen.
 3
@@ -1463,46 +1398,40 @@ Das Leitungsorgan der Gerichte kann in der Form des Reglements Bestimmungen
 über die betriebliche Organisation der Gerichte erlassen. Der Zweck und die
 Grundsätze der inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im
 Dekret festgelegt sein. 3)
+1)
+
+2)
+3)
+
+Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 195).
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-6)
+Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 195).
+
+23
+
+110.000
 § 98
 b) Zivilgerichte
 1
 Die Zivilgerichtsbarkeit wird ausgeübt durch:
-a)
-die Friedensrichter,
+a) 1) die Schlichtungsbehörden,
 b)
 die Bezirksgerichtspräsidenten,
-c)
-die Bezirksgerichte,
+c) 1) die Bezirksgerichte
+cbis) 2) die Einzelrichterinnen und Einzelrichter am Obergericht,
 d)
 das Obergericht.
 2
-Arbeitsrechtliche, handelsrechtliche und mietrechtliche Streitigkeiten können
-besonderen Gerichten zugewiesen werden.
+Arbeitsrechtliche, handelsrechtliche, mietrechtliche und versicherungsrechtliche
+Streitigkeiten können besonderen Gerichten zugewiesen werden. 1)
 § 99
 c) Strafgerichte
-Die Strafgerichtsbarkeit wird ausgeübt durch:
-a)
-die Strafbefehlsrichter,
-
 1
-
-1)
-
-2)
-
-3)
-
-24
-
-Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-
-110.000
-abis) 1) die Bezirksgerichtspräsidenten,
+Die Strafgerichtsbarkeit wird ausgeübt durch:
+a) 3) das Zwangsmassnahmengericht,
+abis) 4) die Bezirksgerichtspräsidenten,
 b)
 die Bezirksgerichte,
 c)
@@ -1515,7 +1444,7 @@ ermächtigen, geringfügige Bussen auszufällen.
 3
 Die Strafkompetenz für die vom Bundesrecht vorgesehenen Bussen des
 Steuerstrafrechts wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung kann durch das Gesetz den Steuerbehörden und den
-Verwaltungsgerichten zugewiesen werden. 2)
+Verwaltungsgerichten zugewiesen werden. 5)
 § 100 d) Verwaltungsgerichte
 1
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
@@ -1528,32 +1457,36 @@ das Verwaltungsgericht.
 2
 Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Verwaltungsgerichten
 entscheidet das Verwaltungsgericht.
+
+1)
+2)
+3)
+4)
+
+5)
+
+24
+
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-6)
+Eingefügt am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-6)
+Fassung vom 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-2)
+Eingefügt durch Änderung vom 25. Juni 2002, in Kraft seit 1. Januar 2003 (AGS 2002
+S. 353).
+Eingefügt durch Änderung vom 22. Dezember 1998, in Kraft seit 1. Januar 2001
+(AGS 2000 S. 279).
+
+110.000
 3
+
 Streitigkeiten über die Haftung von Kanton und Gemeinden sowie von
 Organisationen und Personen, die übertragene öffentliche Aufgaben erfüllen,
-entscheidet das Verwaltungsgericht. Das Gesetz kann Ausnahmen vorsehen. 3)
+entscheidet das Verwaltungsgericht. Das Gesetz kann Ausnahmen vorsehen. 1)
 
 5.5. Ombudsmann
 § 101 Ombudsmann
 1
 Durch Gesetz kann das Amt des kantonalen Ombudsmannes geschaffen werden.
 
-1)
-
-2)
-
-3)
-
-Eingefügt durch Änderung vom 25. Juni 2002, in Kraft seit 1. Januar 2003 (AGS 2002
-S. 353).
-Eingefügt durch Änderung vom 22. Dezember 1998, in Kraft seit 1. Januar 2001
-(AGS 2000 S. 279).
-Eingefügt durch Änderung vom 24. März 2009, in Kraft seit 1. März 2010 (AGS 2010
-S. 9).
-
-25
-
-110.000
 6. Die Gliederung des Kantons
 6.1. Die Bezirke
 § 102 Stellung und Aufgaben
@@ -1580,6 +1513,15 @@ diese nicht in die Zuständigkeit anderer Organisationen fallen.
 3
 Die Ortsbürgergemeinden verwalten das Ortsbürgergut, unterstützen die
 Einwohnergemeinden und fördern das Kulturleben.
+
+1)
+
+Eingefügt durch Änderung vom 24. März 2009, in Kraft seit 1. März 2010 (AGS 2010
+S. 9).
+
+25
+
+110.000
 § 105 Bestand
 1
 Für den Zusammenschluss, die Aufteilung und die Neueinteilung der
@@ -1597,21 +1539,18 @@ Ermessen zu erfüllen und ihre öffentlichen Sachen selbstständig zu verwalten.
 Der Gesetzgeber gewährt den Gemeinden möglichst weiten Handlungsspielraum.
 1
 
-26
-
-110.000
 § 107 Organisation
-1
 Notwendige Organe jeder Gemeinde sind die Gesamtheit der Stimmberechtigten
 an der Urne, die Gemeindeversammlung oder der Einwohnerrat, der Gemeinderat
 und der Gemeindeammann.
 2
 Die Gemeinden legen im Rahmen von Verfassung und Gesetz ihre Organisation in
 einer Gemeindeordnung fest.
-§ 108 Zusammenarbeit der Gemeinden; Zusammenschlüsse 1)
 1
+
+§ 108 Zusammenarbeit der Gemeinden; Zusammenschlüsse 1)
 Der Kanton fördert und regelt die Zusammenarbeit unter den Gemeinden. Er kann
-Gemeindezusammenschlüsse unterstützen. 2)
+Gemeindezusammenschlüsse unterstützen. 1)
 2
 Mehrere Gemeinden können sich zur Erfüllung bestimmter Aufgaben zu
 Gemeindeverbänden zusammenschliessen. Die Organisation wird in Satzungen
@@ -1623,7 +1562,16 @@ bilden oder einem Gemeindeverband beizutreten.
 Die Stimmberechtigten der angeschlossenen Gemeinden haben in den
 Gemeindeverbänden nach Massgabe des Gesetzes Wahl-, Antrags- und
 Entscheidungsrechte.
+1
 
+1)
+
+26
+
+Fassung gemäss Änderung vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS 2003
+S. 288).
+
+110.000
 7. Staat und Kirche
 § 109 Religionsgemeinschaften
 1
@@ -1641,21 +1589,7 @@ lassen.
 1
 Die Landeskirchen organisieren sich im Rahmen dieser Verfassung nach
 demokratischen Grundsätzen selbstständig.
-
-1)
-
-2)
-
-Fassung gemäss Änderung vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS 2003
-S. 288).
-Fassung gemäss Änderung vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS 2003
-S. 288).
-
-27
-
-110.000
 2
-
 Sie geben sich ein Organisationsstatut, dessen Erlass und Änderung der
 Genehmigung des Grossen Rates unterliegt. Diese ist zu erteilen, wenn das
 Organisationsstatut weder Bundesrecht noch kantonalem Recht widerspricht.
@@ -1684,7 +1618,12 @@ vollziehendes Organ, ihre Abgeordneten in die Synode und ihre Pfarrer.
 1
 Für die Erfüllung kirchlicher Aufgaben, die im Organisationsstatut aufgezählt sind,
 können die Kirchgemeinden von ihren Angehörigen Steuern erheben.
+
+27
+
+110.000
 2
+
 Die Steuerpflicht richtet sich nach der staatlichen Steuergesetzgebung und
 Veranlagung. Das Organisationsstatut hat für die Beschlüsse der Kirchgemeinden
 über Steuerfuss und Ausgaben ein Referendumsrecht vorzusehen.
@@ -1706,16 +1645,12 @@ Letztinstanzliche Entscheide der landeskirchlichen Behörden sind nach Massgabe
 der Gesetzgebung an staatliche Organe weiterziehbar. Diesen steht die Kontrolle
 hinsichtlich der Übereinstimmung der Entscheide mit der Verfassung und dem
 Organisationsstatut zu.
-
-28
-
-110.000
 § 115 Verhältnis zum Bistum Basel
-1
 Die Bistumsverhältnisse der römisch-katholischen Landeskirche richten sich nach
 den Übereinkommen der Diözesanstände unter sich und mit der Kurie. Die
 Vertretung des Kantons in der Diözesankonferenz des Bistums Basel wird durch
 Abgeordnete der römisch-katholischen Landeskirche besorgt.
+1
 
 8. Finanzordnung
 § 116 Finanzhaushalt und Finanzplanung
@@ -1734,10 +1669,16 @@ hin zu überprüfen.
 Der kantonale Finanzhaushalt, die Erhebung von kantonalen Abgaben und der
 Finanzausgleich sind durch Gesetz zu regeln. Der Grosse Rat ist ermächtigt, den
 Steuerfuss innerhalb eines durch das Gesetz begrenzten Rahmens festzusetzen.
+
+1
+
+28
+
+110.000
 2
+
 Die Gemeinden beziehen ihre Steuern nach kantonalem Recht. Sie setzen den
 Steuerfuss fest.
-1
 
 § 118 Beschaffung der Mittel
 Der Kanton und die Gemeinden beschaffen ihre Mittel durch:
@@ -1759,12 +1700,7 @@ aus Gebühren und Beiträgen.
 1
 Bei der Ausgestaltung der Steuern sind die Grundsätze der Solidarität und der
 Leistungsfähigkeit der Steuerpflichtigen zu beachten.
-
-29
-
-110.000
 2
-
 Die Steuern sind so zu bemessen, dass die gesamte Belastung der Steuerpflichtigen
 mit Abgaben nach sozialen Grundsätzen tragbar ist, die Leistungsfähigkeit der
 Wirtschaft nicht überfordert, der Wille zur Einkommens- und Vermögenserzielung
@@ -1790,15 +1726,19 @@ Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
 § 122 2. Teilrevisionen
 Die Teilrevisionen der Verfassung werden auf dem Wege der Gesetzgebung mit
 obligatorischer Volksabstimmung vorgenommen.
+1
+
+29
+
+110.000
 2
+
 Gegenstand einer Teilrevision können sein:
 a)
 eine einzelne Verfassungsbestimmung oder
 b)
 eine Mehrzahl von Verfassungsbestimmungen, die einen einheitlichen
 Regelungsbereich ausmachen.
-1
-
 § 123
 
 3. Totalrevisionen
@@ -1817,12 +1757,10 @@ Grosse Rat gewählt.
 Der Verfassungsrat erlässt eine Geschäftsordnung und bestimmt sein Verfahren.
 1
 
-30
-
-110.000
 § 125 c) Volksabstimmung
-1
 Die revidierte Verfassung unterliegt der Volksabstimmung.
+
+1
 
 10. Übergangsordnung
 § 126 Inkrafttreten
@@ -1834,16 +1772,32 @@ Auf diesen Zeitpunkt ist die Staatsverfassung vom 23. April 1885 des Kantons
 Aargau 2) aufgehoben.
 Personen- und Funktionsbezeichnungen
 § 126a 3)
+1
 Die in der Kantonsverfassung genannten Personen- und Funktionsbezeichnungen
 beziehen sich auf beide Geschlechter.
 
-1
+1)
+2)
+3)
 
+30
+
+Inkrafttreten: 1. Januar 1982
+AGS Bd. 1 S. 1; Bd. 5 S. 325; Bd. 7 S. 107, 197, 681, 804; Bd. 9 S. 248, 487; Bd. 10 S. 167
+Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 195).
+
+110.000
 § 127 Aufhebung bisherigen Rechts
-Bestimmungen im bisherigen Recht, welche dieser Verfassung widersprechen, sind
-aufgehoben. Vorbehalten bleiben besondere Bestimmungen dieser Übergangsordnung.
 1
-
+Bestimmungen im bisherigen Recht, welche dieser Verfassung widersprechen, sind
+aufgehoben.
+Vorbehalten
+bleiben
+besondere
+Bestimmungen
+dieser
+Übergangsordnung.
 § 128 Beschränkte Weitergeltung bisherigen Rechts
 1
 Erlasse, die in einem nach dieser Verfassung nicht mehr vorgesehenen Verfahren
@@ -1857,28 +1811,13 @@ Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer
 verfassungsmässigen Grundlage im Sinne von § 26 Abs. 1 dieser Verfassung
 entbehren, bleiben bis zu ihrer Änderung in Kraft.
 4
-Auf die Änderung bisheriger internationaler und interkantonaler Verträge findet
-§ 82 Abs. 3 dieser Verfassung Anwendung.
+Auf die Änderung bisheriger internationaler und interkantonaler Verträge findet §
+82 Abs. 3 dieser Verfassung Anwendung.
 5
 Dem Grossen Rat unterbreitete Anträge auf Erlass gesetzlicher Bestimmungen
 oder zur Fassung von Beschlüssen nach § 63 dieser Verfassung werden nach
 bisherigem Recht behandelt, wenn sie im Zeitpunkt des Inkrafttretens der
-Verfassungsänderung vom 18. Dezember 2001 beim Grossen Rat hängig waren. 4)
-1)
-2)
-3)
-
-4)
-
-Inkrafttreten: 1. Januar 1982
-AGS Bd. 1 S. 1; Bd. 5 S. 325; Bd. 7 S. 107, 197, 681, 804; Bd. 9 S. 248, 487; Bd. 10 S. 167
-Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 195).
-Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-
-31
-
-110.000
+Verfassungsänderung vom 18. Dezember 2001 beim Grossen Rat hängig waren. 1)
 § 129 Übergangsfristen für behördliche Ermächtigungen
 1
 Spätestens fünf Jahre nach Inkrafttreten dieser Verfassung fallen Ermächtigungen
@@ -1887,9 +1826,9 @@ Anleihensaufnahme und Rechtssetzung dahin, soweit sie § 63 Abs. 1, 2 und 3, § 
 Abs. 1 und 2 oder § 91 Abs. 2 dieser Verfassung nicht entsprechen.
 2
 Der Grosse Rat kann innert fünf Jahren, vom Inkrafttreten dieser Verfassung an
-gerechnet, solche Ermächtigungen der Behörden den Bestimmungen von § 63
-Abs. 2 und 3, § 78 Abs. 2 und § 91 Abs. 2 anpassen. Soweit diese Beschlüsse nicht
-als Dekrete und Verordnungen gemäss § 78 Abs. 2 und § 91 Abs. 2 ergehen können,
+gerechnet, solche Ermächtigungen der Behörden den Bestimmungen von § 63 Abs.
+2 und 3, § 78 Abs. 2 und § 91 Abs. 2 anpassen. Soweit diese Beschlüsse nicht als
+Dekrete und Verordnungen gemäss § 78 Abs. 2 und § 91 Abs. 2 ergehen können,
 unterliegen sie der Volksabstimmung gemäss § 63 Abs. 1 und § 131 dieser
 Verfassung.
 § 130 Erlass neuen Rechts
@@ -1897,11 +1836,21 @@ Ist neues Recht zu erlassen, so haben es die Behörden beförderlich auszuarbeit
 2
 Die Gesetzgebung zu § 69 Abs. 3 und 4 ist spätestens bis ein Jahr vor Beginn der
 Amtsperiode 1985/89 der Volksabstimmung zu unterbreiten.
+1
+
+1)
+
+Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 335).
+
+31
+
+110.000
 3
+
 Die Landeskirchen haben ihre Organisationsstatute innert drei Jahren, vom
 Inkrafttreten dieser Verfassung an gerechnet, dem Grossen Rat zur Genehmigung zu
 unterbreiten.
-1
 
 § 131 Begehren um fakultative Volksabstimmungen
 Bis zum Erlass gesetzlicher Bestimmungen gelten für das Recht, fakultative
@@ -1925,46 +1874,40 @@ Der Stimmberechtigte muss seinen Namen handschriftlich und leserlich auf
 die Unterschriftenliste schreiben und alle weitern zur Feststellung der Identität
 nötigen Angaben, wie Vornamen, Jahrgang und Adresse, machen. Er darf das
 gleiche Referendumsbegehren nur einmal unterschreiben.
-1
-
-(AGS 2002 S. 335).
-
-32
-
-110.000
 e)
-
-f)
-
-g)
-
-h)
-i)
-
-k)
-
-l)
-
 Die Unterschriftenlisten sind rechtzeitig vor Ablauf der Referendumsfrist der
 Gemeindekanzlei der Einwohnergemeinde, in welcher die Unterzeichner
 stimmberechtigt sind, zuzustellen. Der Gemeindeschreiber bescheinigt
 kostenlos das Stimmrecht der in der Einwohnergemeinde stimmberechtigten
 Unterzeichner, worauf die Unterschriftenlisten umgehend den Absendern
 zurückzugeben sind.
+f)
 Die Stimmrechtsbescheinigung muss in Worten oder Ziffern die Zahl der
 bescheinigten Unterschriften angeben, datiert sein, die eigenhändige
 Unterschrift des Gemeindeschreibers sowie den Stempel des Bescheinigenden
 aufweisen.
+g)
 Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in litera
 c und d dieses Paragrafen genannten Voraussetzungen nicht erfüllt sind. Der
 Verweigerungsgrund ist auf der Unterschriftenliste anzugeben. Hat der
 Stimmberechtigte mehrfach unterschrieben, so wird nur eine Unterschrift
 bescheinigt.
+h)
 Das Referendumsbegehren ist innerhalb der Referendumsfrist der
 Staatskanzlei einzureichen.
+i)
 Die Staatskanzlei kann Mängel der Bescheinigung vor und nach Ablauf der
 Referendumsfrist beheben lassen, soweit das Zustandekommen des
 Referendums davon abhängt.
+1
+
+32
+
+110.000
+k)
+
+l)
+
 Ungültig sind Unterschriften auf Listen, welche die gestellten Erfordernisse
 nicht erfüllen oder nach Ablauf der Referendumsfrist eingereicht worden sind,
 sowie Unterschriften von Unterzeichnern, deren Stimmrecht nicht, ungültig
@@ -1982,12 +1925,7 @@ laufende Amtsperiode nach bisherigem Recht.
 Bis zum Erlass der Gesetzgebung gemäss § 69 Abs. 3 und 4 sowie § 130 Abs. 2
 dieser Verfassung gelten für den Verwandtenausschluss in Behörden und für die
 Wählbarkeit in den Grossen Rat die Bestimmungen der bisherigen Verfassung.
-
-33
-
-110.000
 3
-
 Die Bezirksamtmann-Stellvertreter, die beim Inkrafttreten dieser Verfassung
 bereits im Amte stehen, unterliegen für ihre Wiederwahlen nicht § 61 Abs. 1 lit. g
 dieser Verfassung.
@@ -2004,4 +1942,4 @@ Angenommen in der Volksabstimmung vom 28. September 1980.
 Gewährleistung durch die Bundesversammlung: 15. Dezember 1981.
 Inkrafttreten: 1. Januar 1982
 
-34
+33
