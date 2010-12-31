@@ -1,732 +1,749 @@
 ---
 jurisdiction: "BE"
 number: "162.621"
-title: "Geschäftsreglement des Verwaltungsgerichts des Kantons Bern"
+title: "Organisationsreglement des Verwaltungsgerichts"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123701/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22255"
 format: "pdf"
 ---
 
 162.621
-6 novembre 2003
+22 septembre 2010
 
-Règlement
-du Tribunal administratif du canton de Berne
-Le Tribunal administratif,
-en application de l'article 129, alinéa 2, lettre f de la loi du 23 mai 1989 sur la procédure et la juridiction
-administratives (LPJA) [RSB 155.21], ainsi que des articles 33 et 36, alinéa 3, de la loi du 2 novembre
-1993 sur l'information du public (loi sur l'information; LIn) [RSB 107.1],
+Règlement d'organisation du Tribunal administratif (ROr TA)
+Le Tribunal administratif du canton de Berne,
+en application de l'article 12 et de l'article 51, alinéa 2, lettre b de la loi du 11 juin 2009 sur l'organisation
+des autorités judiciaires et du Ministère public (LOJM) [RSB 161.1], ainsi que de l'article 36, alinéa 3 de la
+loi du 2 novembre 1993 sur l'information du public (loi sur l'information, LIn) [RSB 107.1],
 arrête:
-I. Dispositions générales
+1. Statut et conduite
 Art. 1
-Cour plénière
-1 La Cour plénière du Tribunal administratif fonctionne comme autorité de jugement (art. 124 LPJA) et
+1 Dans l'exercice de ses compétences juridictionnelles, le Tribunal administratif est indépendant et n'est
 
-traite les affaires relatives à l'administration du Tribunal qui lui sont dévolues par les articles 120, alinéa 4,
-et 129 LPJA [RSB 155.21].
-2 Elle est par ailleurs compétente pour
+soumis qu'au droit.
+2 Dans les limites définies par la loi et sous réserve des tâches et des attributions de la Direction de la
 
-a
+magistrature, il s'administre lui-même. Les organes de direction respectent par analogie les principes
+visant à mettre l'accent sur la direction stratégique, les prestations et les coûts selon l'article 3, alinéas 2, 4
+et 5 de la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP) [RSB 620.0].
+3 Lorsque cela semble opportun, les organes de direction du Tribunal administratif coopèrent avec ceux
 
-élire le président ou la présidente de la Commission de bibliothèque et de la Commission
-d'informatique, ainsi que d'autres commissions permanentes instituées par ses soins. L'élection
-intervient pour une période de trois ans, à l'issue de laquelle elle peut être reconduite;
+de la Cour suprême et du Parquet général.
+4 Le Tribunal administratif applique à l'interne comme à l'extérieur le principe de la transparence et du
 
-b
-
-statuer sur la participation des membres du Tribunal à une autre cour que celle dans laquelle ils
-ont été élus, dans la mesure où cette participation s'étend à plus d'une affaire;
-
-c
-
-formuler les préavis à l'attention de la Commission de justice du Grand Conseil concernant les
-élections et réélections.
-
-3 Le président ou la présidente du Tribunal administratif convoque la Cour plénière en tant que besoin, ou
-
-si un tiers de ses membres ou une des cours le requiert. Les membres suppléants extraordinaires
-nommés par la Commission de justice du Grand Conseil, au sens de l'article 120, alinéa 6, 1ère phrase
-LPJA font partie de la Cour plénière.
+droit à l'information, sous respect du secret de fonction et de la protection des données.
+2. Organes de direction
+2.1 Présidence
 Art. 2
-Présidence du Tribunal administratif
-1 Le président ou la présidente du Tribunal administratif dirige la Cour plénière et la Commission
-
-administrative, et représente le Tribunal envers les tiers.
-2 Il ou elle assume les tâches qui lui sont dévolues par la loi ou le règlement.
-3 Il ou elle est en particulier compétente pour
+Président ou présidente
+1 Le président ou la présidente du Tribunal administratif
 
 a
 
-désigner un ou une juge suppléante extraordinaire dans une seule affaire, au sens de l'article
-120, alinéa 6, 2e phrase LPJA [RSB 155.21];
+accomplit les tâches selon l'article 50 LOJM,
 
 b
 
-accuser réception de la résiliation écrite des rapports de service du greffier ou de la greffière du
-Tribunal, des greffiers et des greffières de chambre, ainsi que du personnel de chancellerie;
+représente le Tribunal administratif et la juridiction administrative vis-à-vis des tiers,
 
 c
 
-rédiger le rapport de gestion;
+représente la juridiction administrative dans la Direction de la magistrature,
 
 d
 
-formuler les préavis sur des projets de loi, en se fondant sur la proposition de la cour concernée.
-
-4 Il ou elle est seule compétente pour décider des dépenses jusqu'à concurrence d'un montant de Fr.
-
-10'000.-.
-5 Il ou elle est déchargée des tâches lui incombant au sein de sa cour dans une mesure appropriée à sa
-
-fonction présidentielle.
-Art. 3
-Vice-président/vice-présidente
-
-1 La Cour plénière élit son vice-président ou sa vice-présidente pour une période de fonction de trois ans,
-
-en choisissant parmi les juges.
-2 Le vice-président ou la vice-présidente représente le président ou la présidente du Tribunal administratif.
-3 En règle générale, le vice-président ou la vice-présidente ne peut être reconduite dans cette fonction
-
-immédiatement après l'exercice d'une période complète de trois ans.
-Art. 4
-Commission administrative
-1 La Commission administrative tient ses séances sur convocation du président ou de la présidente du
-
-Tribunal administratif; chaque membre de la Commission peut exiger la convocation d'une séance.
-2 En cas d'absence d'un membre, son suppléant ou sa suppléante ordinaire assume ses fonctions au sein
-
-de la Commission administrative.
-3 La Commission administrative peut déléguer la préparation des dossiers de sa compétence à des
-
-commissions spéciales.
-4 Elle est en particulier compétente pour
-
-a
-
-élire le suppléant ou la suppléante du greffier ou de la greffière du Tribunal;
-
-b
-
-nommer le personnel de chancellerie;
-
-c
-
-élire les membres de la Commission de bibliothèque et de la Commission d'informatique ainsi
-que d'autres commissions instituées par la Cour plénière;
-
-d
-
-répartir les greffiers et les greffières de chambre ainsi que le personnel de chancellerie entre les
-cours;
+dirige le secrétaire général ou la secrétaire générale ainsi que le ou la responsable du controlling,
 
 e
 
-déterminer le budget et l'utilisation des crédits, sous réserve de l'article 2, alinéa 4, de l'article 5,
-alinéa 2, de l'article 6, alinéa 2 et de l'article 7, alinéa 3; [Teneur du 9. 11. 2006]
+convoque les séances du plénum et du directoire et les préside.
+
+2 Il ou elle peut exiger des rapports des présidents et des présidentes des cours et leur donner des
+
+directives concernant le fonctionnement interne.
+3 Il ou elle rédige chaque année à l'intention du plénum un rapport sur son activité.
+4 Il ou elle est déchargée des tâches juridictionnelles lui incombant dans la mesure où sa fonction
+
+présidentielle l'exige.
+Art. 3
+Vice-président ou vice-présidente
+1 Le vice-président ou la vice-présidente du Tribunal administratif représente et assiste le président ou la
+
+présidente dans l'accomplissement de ses tâches.
+2 Il ou elle est déchargée des tâches juridictionnelles lui incombant dans la mesure où sa fonction vice-
+
+présidentielle l'exige.
+2.2 Plénum
+Art. 4
+
+Tâches
+1 Le plénum accomplit les tâches selon l'article 51, alinéa 2 LOJM.
+2 Il détermine la décharge du président ou de la présidente et du vice-président ou de la vice-présidente
+
+du Tribunal administratif des tâches juridictionnelles leur incombant.
+3 Il propose à la Commission de justice du Grand Conseil l'ouverture d'une procédure de révocation à
+
+l'encontre de membres du Tribunal administratif.
+Art. 5
+Convocation
+1 Le plénum est convoqué par le président ou la présidente.
+2 La convocation peut également être exigée par
+
+a
+
+le directoire,
+
+b
+
+une cour,
+
+c
+
+au moins six membres du tribunal.
+
+3 Les membres du tribunal sont convoqués aux séances par écrit.
+4 La convocation doit en règle générale leur être adressée avec l'ordre du jour au moins cinq jours avant
+
+la séance. La documentation éventuelle doit y être jointe ou mise à disposition pour consultation.
+Art. 6
+Propositions d'élection
+1 La proposition faite au Grand Conseil concernant l'élection du président ou de la présidente du Tribunal
+
+administratif présuppose en général que la personne concernée a exercé la fonction de président ou de
+présidente de cour.
+2 La procédure se base sur l'article 7 du présent règlement.
+
+Art. 7
+Procédure d'élection
+1 Le plénum procède à ses élections selon l'article 58 LOJM.
+2 Lorsqu'il y a plusieurs propositions pour une élection, le vote a lieu à bulletin secret.
+3 Les abstentions, les suffrages blancs ou nuls ne sont pas compris dans la détermination de la majorité
+
+absolue.
+4 Lorsqu'aucun des candidats ou candidates n'obtient la majorité absolue, le ou la candidate ayant rallié le
+
+moins de suffrages est éliminée pour le prochain tour de scrutin.
+5 En cas d'égalité des voix lors du dernier tour, le sort départage.
+
+Art. 8
+Prise de décisions
+1 Le plénum prend ses décisions selon l'article 58 LOJM.
+2 Les abstentions, les suffrages blancs ou nuls ne sont pas pris compris dans la détermination de la
+
+majorité absolue.
+3 Le président ou la présidente prend la décision d'appliquer la procédure de circulation. Les décisions par
+
+voie de circulation sont exclues lorsqu'une cour ou au moins six membres du tribunal dans son ensemble
+exigent la discussion d'une affaire.
+4 En vue de l'engagement du secrétaire général ou de la secrétaire générale, le directoire fait une
+
+proposition à l'intention du plénum. Celui-ci décide d'accepter ou de refuser la proposition.
+2.3 Directoire
+Art. 9
+Tâches
+1 Le directoire est responsable de l'administration du Tribunal administratif et compétent pour toutes les
+
+affaires qui ne sont pas attribuées à un autre organe, en particulier pour les affaires selon l'article 52,
+alinéa 2 LOJM. De plus, il est compétent pour
+a
+
+autoriser les activités annexes et les charges publiques du personnel du Tribunal administratif
+ainsi que des membres des autorités placées sous la surveillance du Tribunal administratif,
+
+b
+
+proposer à la Direction de la magistrature d'autoriser l'exercice d'activités annexes et de charges
+publiques des membres du Tribunal administratif,
+
+c
+
+décider ou proposer dans la procédure de mesures d'assistance entre cours,
+
+d
+
+édicter des directives et des circulaires et contrôler leur mise en œuvre,
+
+e
+
+adopter la stratégie du Tribunal administratif et le concept de surveillance et de controlling à
+l'intention du plénum,
 
 f
 
-attribuer les salles de conférence et d'audience, les chancelleries et les bureaux;
+définir les principes concernant l'enregistrement, la gestion et l'archivage des dossiers,
 
 g
 
-aménager les locaux;
+garantir une formation continue adaptée aux besoins,
 
 h
 
-régler l'utilisation des places de stationnement;
+proposer à la Commission de justice du Grand Conseil l'ouverture d'une procédure de révocation
+à l'encontre de membres des autorités placées sous surveillance,
 
 i
 
-fixer l'indemnité pour l'utilisation de locaux par des tiers;
-
-j
-
-proposer l'élection d'un juge suppléant extraordinaire au sens de l'article 20, alinéa 6, 1ère phrase
-LPJA [RSB 155.21] à la Commission de justice du Grand Conseil, sur proposition de la cour
-concernée;
+adopter un concept de sécurité et le règlement interne,
 
 k
 
-décider des modifications importantes de la présence du Tribunal sur internet;
+accorder, suspendre ou révoquer l'accréditation de journalistes.
+
+2 Il peut déléguer la préparation d'affaires et l'exécution de décisions au secrétariat général ou à des
+
+commissions particulières.
+Art. 10
+Convocation et vote
+1 Le président ou la présidente du Tribunal administratif convoque les séances du directoire et les
+
+préside.
+2 Chaque membre du directoire peut exiger de la présidence la convocation d'une séance ou l'inscription
+
+d'une affaire à l'ordre du jour.
+3 Les membres sont convoqués aux séances par écrit, avec mention de l'ordre du jour. La documentation
+
+éventuelle doit y être jointe ou mise à disposition.
+4 Si nécessaire, d'autres personnes internes ou externes peuvent être invitées à participer aux séances
+
+du directoire avec voix consultative.
+5 Le directoire prend ses décisions et arrêtés et procède aux nominations selon l'article 58 LOJM. Les
+
+articles 7 et 8 du présent règlement sont applicables par analogie.
+2.4 Secrétariat général
+Art. 11
+Tâches
+1 Le secrétaire général ou la secrétaire générale organise et dirige le secrétariat général.
+2 Il ou elle soutient avec ses collaborateurs et collaboratrices les autres organes du directoire dans
+
+l'accomplissement de leurs tâches. Il ou elle prépare les affaires de la présidence, du plénum et du
+directoire et met en œuvre leurs décisions.
+3 Il ou elle est responsable, dans les limites des consignes de l'état-major des ressources de la Direction
+
+de la magistrature, du personnel, du développement du personnel, des finances et de la comptabilité, de
+l'infrastructure ainsi que de la sécurité dans la juridiction administrative.
+4 Il ou elle
+
+a
+
+exécute les affaires administratives courantes des autres organes du directoire et assure son
+secrétariat,
+
+b
+
+est responsable du procès-verbal des séances du plénum et du directoire,
+
+c
+
+coordonne les rapports de la juridiction administrative,
+
+d
+
+rédige le rapport de gestion du Tribunal administratif,
+
+e
+
+élabore les avis en procédure de consultation, les corapports et les prises de position du Tribunal
+administratif, dans la mesure où cela concerne des questions relatives à la gestion du Tribunal,
+
+f
+
+gère et surveille des projets de la juridiction administrative,
+
+g
+
+rédige des circulaires et des directives et organise leur traduction et leur publication,
+
+h
+
+coordonne et se charge de la communication du Tribunal administratif à l'interne comme à
+l'externe (présentation graphique, site internet, publications, etc.),
+
+i
+
+assiste les membres du Tribunal administratif dans les cas de communication spécifique,
+
+k
+
+participe à la mise en œuvre de mesures de surveillance administrative et de controlling,
 
 l
 
-autoriser les activités accessoires des greffiers et greffières de chambre et du personnel de
-chancellerie;
+conseille les autorités judiciaires placées sous la surveillance du Tribunal administratif dans le
+domaine administratif et veille à la coordination et au flux d'informations,
 
-m traiter de toutes les autres affaires qui lui sont attribuées par le président ou la présidente du
-Tribunal administratif.
-5 Elle statue, sur proposition des cours, sur les augmentations de salaire du personnel du Tribunal
+m tient un registre des activités annexes et des charges publiques autorisées des juges de la
+juridiction administrative ainsi que des collaborateurs et des collaboratrices du Tribunal
+administratif,
+n
 
-administratif.
-6 Elle est compétente pour formuler une proposition à la Direction de la justice, des affaires communales
+est compétente pour l'informatique et la bibliothèque, en collaboration avec les cours et selon
+leurs besoins,
 
-et des affaires ecclésiastiques et à la Direction des finances concernant la classification des nouveaux
-juges dans l'échelle de traitement.
-Art. 5
-Commission de bibliothèque
-1 La Commission de bibliothèque est composée d'un ou d'une juge qui la préside, ainsi que de trois
+o
 
-greffiers et greffières de chambre (membres) représentant chacun ou chacune l'une des trois cours.
-2 La Commission de bibliothèque gère le crédit consacré aux livres et revues, règle et surveille l'utilisation
+est responsable de la documentation de la jurisprudence de la juridiction administrative,
 
-de la bibliothèque et veille à ce que les revues soient reliées. Elle est seule compétente pour décider des
-dépenses, dans le cadre du budget qui lui est attribué.
-3 Pour l'accomplissement de ses tâches, la Commission de bibliothèque peut s'attacher les services des
+p
 
-membres du personnel de chancellerie désignés par le greffier ou la greffière du Tribunal.
+est responsable de la surveillance du personnel, dans la mesure où la surveillance n'est pas
+assumée par les présidences des cours,
 
-Art. 6
-Commission d'informatique
-1 La Commission d'informatique est composée d'un ou d'une juge qui la préside, du greffier ou de la
+q
 
-greffière du Tribunal, ainsi que de trois greffiers et greffières de chambre représentant chacun ou chacune
-l'une des trois cours (membres).
-2 La Commission d'informatique gère le crédit consacré à l'informatique, prépare en collaboration avec la
+accomplit des tâches particulières sur mandat de la présidence, du plénum et du directoire.
 
-personne chargée de l'entretien du réseau l'achat de matériel et de programmes informatiques, règle et
-surveille l'utilisation des installations informatiques et veille à l'actualisation de la présence du Tribunal
-administratif sur internet. Elle est seule compétente pour décider des dépenses, jusqu'à concurrence d'un
-montant de Fr. 5'000.-.
-3 Pour l'accomplissement de ses tâches, la Commission d'informatique peut s'attacher les services des
+5 Il ou elle peut représenter le Tribunal administratif et la juridiction administrative dans les organismes
 
-membres du personnel de chancellerie désignés par le greffier ou la greffière du Tribunal.
-Art. 7
-Greffier/greffière du Tribunal
-1 Le greffier ou la greffière du Tribunal tient le procès-verbal des séances plénières et est membre de la
-
-Commission administrative.
-2 Sous réserve d'autres dispositions du présent règlement, il ou elle est en particulier compétent en
-
-matière de personnel, de finances et d'infrastructure du Tribunal administratif. Dans ces domaines, il ou
-elle assure les relations avec l'administration centrale et de district.
-Il ou elle est compétent pour décider des dépenses liées jusqu'à concurrence d'un montant de 10 000
-francs, dans la mesure où une autorisation est requise pour ces dépenses en application de l'article 49,
-alinéa 4 de l'ordonnance du 24 août 1994 sur les finances (OF) [Abrogée par O du 3. 12. 2003 sur le pilotage
-des finances et des prestations (OFP); RSB 621.1]. [Teneur du 16. 9. 2004]
-4 Il ou elle veille à l'exécution régulière du travail de chancellerie. [Anciens alinéas 3 à 5]
-5 Il ou elle peut être appelée par le président ou la présidente du Tribunal administratif à préparer ou
-
-exécuter des tâches relevant de l'administration du Tribunal. [Anciens alinéas 3 à 5]
-6 Il ou elle règle les relations avec son suppléant ou sa suppléante. La délégation permanente de tâches
-
-de son ressort est soumise à l'approbation de la Commission administrative. [Anciens alinéas 3 à 5]
-Art. 8
-Cours
-1 Dans la mesure où les tâches et l'organisation des cours ne sont pas prescrites par la LPJA et le
-
-présent règlement, les cours s'organisent elles-mêmes.
-2 Le président ou la présidente de chaque cour est compétente pour remplir les tâches attribuées au chef
-
-ou à la cheffe d'office par la législation sur le personnel.
-3 Les présidents et les présidentes des cours peuvent déléguer des tâches permanentes des cours à des
-
-greffiers ou greffières de chambre. Ils ou elles peuvent notamment désigner un greffier ou une greffière de
-chambre comme secrétaire présidentiel.
-4 La délégation de tâches permanentes et de compétences a lieu par un cahier des charges. La période
-
-de fonction du ou de la secrétaire présidentielle prend fin au plus tard avec celle du président ou de la
-présidente de la cour concernée.
-Art. 9
-Préparation de l'élection des juges
-En vue de l'évaluation des candidatures à une nouvelle élection et de sa proposition à la Cour plénière
-(art. 1, al. 2, let. c), la cour concernée entend, avec voix consultative,
-–
-
-le président ou la présidente du Tribunal,
-
-–
-
-les présidents ou les présidentes des autres cours, dans la mesure où une cour n'est pas déjà
-représentée par le président ou la présidente du Tribunal.
-
-Art. 10
-Votations et nominations; dispositions communes
-
-1 Les juges ainsi que les membres des commissions et des directions de cours disposent d'une voix, quel
-
-que soit leur degré d'occupation.
-2 Les décisions sont prises à la majorité de tous les membres. Sont réservés les articles 129, alinéas 3 et
-
-4 LPJA [RSB 155.21] et 11 du présent règlement.
-3 Sous réserve d'autres dispositions du présent règlement, la voix du président ou de la présidente
-
-départage en cas d'égalité des voix.
-4 Les décisions par voie de circulation sont admises.
-
-Art. 11
-Elections
-1 Lorsqu'il y a plusieurs propositions pour une élection à laquelle doivent procéder la Cour plénière, les
-
-cours ou la Commission administrative, le vote a lieu à bulletin secret.
-2 Le président ou la présidente participe au vote.
-3 Est nommé le candidat ou la candidate qui obtient la majorité absolue des suffrages valables.
-4 Les suffrages blancs ou nuls ne sont pas compris dans la détermination de la majorité absolue.
-5 Lorsqu'aucun des candidats ou candidates n'obtient la majorité absolue, le ou la candidate ayant rallié le
-
-moins de suffrages est éliminée pour le prochain tour de scrutin.
-6 En cas d'égalité des voix, le sort départage.
-
+étatiques et devant les institutions et autorités.
 Art. 12
-Taux d'occupation des juges
-1 Le taux d'occupation des juges est déterminé lors de l'élection par le Grand Conseil. En cas de
+Suppléance
+1 Le secrétaire général suppléant ou la secrétaire générale suppléante représente et assiste le secrétaire
 
-modification du taux d'occupation pendant la période de fonction, la Cour plénière du Tribunal est
-compétente pour fixer ce taux.
-2 La demande de modification du taux d'occupation pendant la période de fonction doit être présentée à la
+général ou la secrétaire générale dans l'accomplissement de ses tâches.
+2 La délégation permanente de tâches du secrétaire général ou de la secrétaire générale nécessite
 
-cour concernée. Cette dernière transmet la demande à la Commission administrative à l'attention de la
-Cour plénière, avec son préavis.
-3 Il n'existe aucun droit à la modification du taux d'occupation.
-
+l'autorisation du directoire.
+2.5 Signature et procès-verbaux
 Art. 13
-Greffiers et greffières de chambre
-1 Les greffiers et greffières de chambre tiennent le procès-verbal aux séances et aux audiences.
-2 Ils et elles rédigent les projets de jugements et peuvent être appelés à participer à des mesures
+Signature
+1 Pour les affaires ressortissant au tribunal dans son ensemble ou au directoire, le président ou la
 
-d'instruction ainsi qu'à l'exécution d'autres tâches. Ils et elles assurent la rédaction finale des jugements.
-3 Ils et elles peuvent être invités par le président ou la présidente de la chambre, respectivement du
+présidente du Tribunal administratif et le secrétaire général ou la secrétaire générale signent
+collectivement.
+2 Au surplus, la compétence en matière de signature dépend des tâches attribuées. Une délégation est
 
-Tribunal arbitral des assurances sociales, à s'exprimer au cours des délibérations.
-4 Pour le surplus, les tâches des greffiers et greffières de chambre sont définies dans un cahier des
+possible.
+3 D'autres dispositions applicables sont réservées.
 
-charges.
 Art. 14
-Comptes rendus judiciaires; accréditation de journalistes
-1 Les journalistes qui ont l'intention d'être chroniqueurs judiciaires à titre régulier auprès du Tribunal
-
-administratif pour des organes ou des agences de presse bernois de même que pour des médias
-électroniques diffusant sur le territoire bernois, et desquels l'on peut attendre un compte rendu objectif,
-seront, sur demande, accrédités pour la durée de la fonction présidentielle (art. 120, al. 3 LPJA [RSB
-155.21]) ou jusqu'à la fin de celle-ci. [Teneur du 9. 11. 2006]
-2 Les détails relatifs à la chronique judiciaire et à l'accréditation figurent en annexe. L'accréditation peut
-
-être retirée aux journalistes qui enfreignent gravement ces règles. [Teneur du 9. 11. 2006]
-3 La Commission administrative est compétente pour accréditer les journalistes, ainsi que pour prononcer
-
-le retrait de l'accréditation.
-4 Le compte rendu d'audiences judiciaires au moyen de prises de son ou de vues effectuées pendant
-
-l'audience n'est pas autorisé.
-
+Procès-verbaux
+Un procès-verbal est établi lors des séances du plénum et du directoire.
+2.6 Compétences en matière de dépenses
 Art. 15
-Publicité des jugements
-1 Les cours veillent de manière appropriée à la publicité de leur jugement (art. 6, al. 1 CEDH [RS 0.101] ).
-2 Elles publient leurs jugements les plus importants (art. 24 LIn [RSB 107.1] ).
-3 Elles règlent les modalités.
+1 Le secrétaire général ou la secrétaire générale autorise des dépenses jusqu'à concurrence de 5000
 
+francs.
+2 Le président ou la présidente du Tribunal administratif autorise des dépenses jusqu'à concurrence de 10
+
+000 francs.
+3 Le directoire autorise toutes les autres dépenses.
+
+2.7 Information
 Art. 16
-Information et consultation des dossiers; demandes de tiers
-1 Le président ou la présidente de cour, respectivement le juge instructeur ou la juge instructrice, donnent,
+Principes
+1 Les organes du directoire informent de manière appropriée les membres du tribunal et le personnel sur
 
-dans le cadre des dispositions légales applicables, des renseignements sur les affaires pendantes ou
-liquidées.
-2 Sont compétents pour statuer sur les demandes de consultation des dossiers:
+leur activité.
+2 Les procès-verbaux des séances du plénum et du directoire sont portés à la connaissance des
 
-a
-
-pour les affaires pendantes, le juge instructeur ou la juge instructrice;
-
-b
-
-pour les affaires liquidées, le président ou la présidente de cour. Leur décision est définitive.
+membres du Tribunal administratif. Pour garantir la protection de la personnalité ou pour des motifs
+internes importants, il est possible de déroger à cette règle dans certains cas particuliers.
+3 Des extraits de procès-verbaux peuvent être remis au personnel.
 
 Art. 17
-Remise de jugements à des tiers
-Sur demande et contre paiement d'un émolument, les jugements rendus par le Tribunal administratif sont,
-dès leur entrée en force de chose jugée, remis en règle générale sous forme anonymisée aux tiers
-intéressés; l'existence d'intérêts prépondérants s'opposant à la remise de jugements à des tiers reste
-réservée.
-II. Cour de droit administratif
+Consultation des dossiers
+1 Les membres du directoire ont accès à tous les dossiers du plénum et du directoire.
+2 Les autres membres du Tribunal administratif et le personnel ont le droit de consulter les dossiers dans
+
+la mesure où ils sont personnellement concernés ou si cela est nécessaire à l'exercice de leurs tâches.
+3. Cours
 Art. 18
-Conférence des juges
-1 Les membres de la Cour de droit administratif forment, sous la conduite du président ou de la présidente
+Tâches et organisation
+1 La Cour des assurances sociales et la Cour de droit administratif, ainsi que la Cour des affaires de
 
-de la cour, la Conférence des juges.
-2 La Conférence des juges est compétente pour élire le président ou la présidente de la cour et son
+langue française connaissent des litiges qui leur sont attribués et accomplissent d'autres tâches.
+2 Dans la mesure où l'organisation n'est pas prescrite par la LOJM et par le présent règlement, les cours
 
-suppléant ou sa suppléante, le membre de la cour participant en permanence aux jugements de la Cour
-des affaires de langue française, ainsi que pour présenter une proposition à la Commission administrative
-et à la Cour plénière lors d'élections et de réélections. Elle peut désigner un premier greffier de chambre
-ou une première greffière de chambre.
-3 En règle générale, le président ou la présidente de la cour ne peut être reconduite dans cette fonction
+s'organisent elles-mêmes.
+3 Les organes des cours sont leur président ou présidente, la Conférence des juges et l'autorité de
 
-immédiatement après l'exercice d'une période complète de trois ans.
-4 La Conférence des juges décide des affaires d'organisation de la cour, ainsi que des projets de préavis
+jugement. Les cours peuvent se diviser en chambres.
+4 Les cours veillent à l'attribution correcte des nouvelles affaires aux juges instructeurs et à la composition
 
-sur des projets de loi, et organise les remplacements.
-5 Elle associe les juges à plein temps et à temps partiel de la Cour des affaires de langue française aux
+correcte de l'autorité de jugement.
+5 Pour la composition de l'autorité de jugement, il est possible d'avoir recours à des juges d'autres cours.
 
-décisions qui concernent également cette dernière (conférence élargie des juges).
 Art. 19
-Conduite des affaires par le président ou la présidente de la cour
-1 Le président ou la présidente de la cour veille à l'enregistrement régulier des affaires nouvellement
+Présidence de cour
+1 Le président ou la présidente dirige la cour et veille à la bonne marche des affaires et à l'unité de la
 
-introduites.
-2 Il ou elle engage l'échange des mémoires et attribue l'affaire à un ou une juge en vue de l'instruction et
+jurisprudence au sein de la cour.
+2 Le président ou la présidente de la Cour des assurances sociales coordonne l'activité et la jurisprudence
 
-la rédaction d'un rapport, respectivement afin qu'il ou elle la traite comme juge unique.
-3 Il ou elle détermine, sur proposition du juge instructeur ou de la juge instructrice et sous réserve d'une
+du Tribunal arbitral des assurances sociales.
+3 Le président ou la présidente de la cour désigne les juges appelés à participer à certaines affaires dans
 
-décision de chambre contraire, si une affaire est jugée dans une composition de cinq juges.
-4 Il ou elle désigne les juges de la cour appelés à participer dans des cas isolés à des jugements de droit
+d'autres cours.
+4 Il ou elle, avec le secrétaire général ou la secrétaire générale, propose au directoire l'engagement ou
 
-administratif rendus par une chambre de la Cour des affaires de langue française.
-5 Il ou elle signe les jugements de chambre et, dans ces cas, les préavis dans les procédures de recours
+l'attribution du personnel administratif.
+5 Il ou elle est représentée par le président ou la présidente suppléante ou par un autre membre de la
 
-de droit fédéral.
-
-6 Il ou elle veille à ce que les dossiers soient correctement archivés.
-
+cour.
 Art. 20
-Répartition des affaires
-1 Le président ou la présidente de la cour répartit les affaires entre les membres de la cour, en tenant
-
-compte de leur degré d'occupation, et désigne les membres appelés à participer à un jugement.
-2 Le président ou la présidente de la cour est déchargée de manière appropriée en fonction de ses tâches
-
-relatives à la conduite des affaires; au surplus, il ou elle veille à équilibrer au mieux la charge de travail des
-membres de la cour.
-Art. 21
-Séances de chambre
-1 Si une affaire n'est pas jugée par voie de circulation, le président ou la présidente de la cour, après avoir
-
-consulté le juge instructeur ou la juge instructrice, fixe la date du jugement.
-2 Le président ou la présidente de la cour assume la présidence des chambres.
-3 Il ou elle désigne les juges qui siègent dans les chambres et la personne appelée à tenir le procès-
-
-verbal; en règle générale, un ou une juge de la Cour des affaires de langue française participe à la
-chambre statuant dans une composition de cinq juges.
-4 Il ou elle pourvoit à temps à la convocation des séances de chambres au moyen de listes d'audiences.
-5 Le dossier et le rapport sur la cause doivent en règle générale être déposés pour consultation,
-
-respectivement être communiqués aux juges appelés à statuer, au moins dix jours avant l'audience de la
-chambre.
-Art. 22
-Considérants des jugements
-1 Avant l'expédition, les considérants du jugement sont soumis par voie de circulation à l'approbation du
-
-président ou de la présidente de la cour, du juge rapporteur ou de la juge rapporteuse et finalement des
-autres juges ayant participé au jugement.
-2 Exceptionnellement, le président ou la présidente de la cour peut ordonner des délibérations
-
-complémentaires sur les considérants du jugement.
-III. Cour des assurances sociales
-Art. 23
 Conférence des juges
-1 Les juges de la Cour des assurances sociales forment, sous la conduite du président ou de la
+1 Les membres de la cour et les juges extraordinaires nommés par la Commission de justice du Grand
 
-présidente de la cour, la Conférence des juges; les représentants et représentantes des assureurs et des
-fournisseurs de prestations siégeant au Tribunal arbitral des assurances sociales n'en font pas partie.
-2 La Conférence des juges est en particulier compétente pour
+Conseil forment, sous la conduite du président ou de la présidente de la cour, la conférence des juges. Les
+juges suppléants ou suppléantes ainsi que les représentants et représentantes des assureurs et des
+fournisseurs de prestations ne sont pas membres de la conférence des juges.
+2 La conférence des juges traite les questions d'organisation de la cour et du Tribunal arbitral des
+
+assurances sociales. Elle est compétente pour
 
 a
 
-élire le président ou la présidente de la cour. En règle générale, il ou elle ne peut être reconduite
-dans la même fonction immédiatement après l'exercice d'une période complète de trois ans;
+édicter un règlement concernant l'organisation des compétences juridictionnelles (répartition et
+déroulement des affaires, désignation de l'autorité de jugement, équilibre de la charge au sein de
+la cour),
 
 b
 
-désigner la direction de la cour;
+élire le président ou la présidente suppléante de la cour,
 
 c
 
-présenter une proposition à la Commission administrative et à la Cour plénière lors d'élections et
-de réélections ainsi que de nominations et de reconduction de nominations;
+désigner le premier greffier ou la première greffière sur proposition du président ou de la
+présidente de la cour,
 
 d
 
-désigner le premier greffier de chambre ou la première greffière de chambre et établir son cahier
-des charges;
+déléguer certaines tâches durables aux greffiers et greffières,
 
 e
-
-désigner les représentants et les représentantes de la cour à la Commission de bibliothèque et à
-la Commission d'informatique;
-
-f
-
-déléguer certaines tâches durables aux greffiers et greffières de chambre;
-
-g
 
 déterminer la décharge du président ou de la présidente de la cour ainsi que des juges et des
-greffiers et greffières de chambre à qui des tâches durables ont été déléguées.
+greffiers et greffières à qui des tâches durables ont été déléguées.
 
-3 Le premier greffier de chambre ou la première greffière de chambre tient un procès-verbal des
+3 De plus, elle soumet des propositions au directoire dans les cas suivants:
 
-décisions.
-4 La Conférence des juges traite des affaires d'organisation de la cour et du Tribunal arbitral des
+a
 
-assurances sociales, ainsi que des préavis sur des projets de loi. Elle peut déléguer ces tâches à la
-direction de la cour.
-Art. 24
-Direction de la cour
-1 La direction de la cour se compose du président ou de la présidente de la cour, de deux autres juges et
+approbation de son règlement d'organisation,
 
-du premier greffier de chambre ou de la première greffière de chambre.
-2 La direction de la cour traite des affaires d'organisation de la cour et du Tribunal arbitral des assurances
+b
 
-sociales qui lui sont déléguées par la Conférence des juges, ainsi que des affaires qui lui sont attribuées
-par le président ou la présidente de la cour.
-Art. 25
-Présidence de la cour et du Tribunal arbitral des assurances sociales
-1 Le président ou la présidente assume les tâches qui lui sont dévolues par la loi ou par le règlement. Il ou
+élection du président ou de la présidente de la cour à l'intention du plénum,
 
-elle veille à ce que les juges et le personnel de la cour soient informés en temps voulu.
-2 Il ou elle désigne les juges de la cour appelés à participer aux jugements rendus par une chambre de la
+c
 
-Cour des affaires de langue française.
-3 Il ou elle désigne la chambre dans sa composition de cinq membres, conformément à l'article 28,
+désignation du président neutre du Tribunal arbitral des assurances sociales et de la
+représentation du Tribunal administratif dans d'autres autorités judiciaires à l'intention du plénum,
 
-alinéas 3 et 4, et en assume la présidence.
-4 Il ou elle veille en particulier à l'unité de jurisprudence des juges uniques et des chambres.
-5 Il ou elle assume la coordination des activités et de la jurisprudence du Tribunal arbitral des assurances
+d
 
-sociales.
-6 Le président ou la présidente est déchargée de manière appropriée en fonction de ses tâches relatives
+désignation des juges appelés à participer dans d'autres cours ou groupes de travail,
 
-à la conduite des affaires.
-Art. 26
-Répartition des affaires
-1 Les affaires sont réparties de manière égale entre les juges, en fonction de leur date d'enregistrement et
+e
 
-du taux d'occupation des juges.
-2 Le président ou la présidente de la cour statue sur les divergences qui pourraient surgir à propos de la
+engagement et attribution de greffiers et greffières.
 
-répartition des affaires.
-Art. 27
+4 La conférence des juges peut constituer des délégations permanentes ou ad hoc et leur transférer des
+
+tâches relevant de son domaine de compétences.
+5 Un procès-verbal est établi lors des séances de la conférence des juges.
+
+Art. 21
+Délimitation des compétences
+1 Les compétences des cours sont définies par l'article 54, alinéa 1 LOJM.
+2 En cas de divergences entre les cours, le président ou la présidente du Tribunal administratif tranche.
+
+Art. 22
 Conférence élargie des juges
-1 La Conférence des juges, complétée par les juges à plein temps et à temps partiel de la Cour des
+1 En cas d'affaires concernant plusieurs cours, les juges de ces cours constituent la conférence élargie
 
-affaires de langue française, forme la Conférence élargie des juges. Elle traite des questions de droit
-revêtant une importance de principe.
-2 Si les membres n'adhèrent pas à l'unanimité à une proposition qui leur est soumise par voie de
+des juges.
+2 La conférence élargie des juges
 
-circulation, le président ou la présidente de la cour convoque une séance.
-3 Les décisions de la Conférence élargie des juges lient tous ses membres; les compétences du Tribunal
+a
 
-arbitral des assurances sociales restent réservées.
-4 Le président ou la présidente de la cour veille à la tenue du procès-verbal.
+peut adopter des règles jurisprudentielles pour unifier la jurisprudence,
 
+b
+
+décide des projets d'avis sur des projets de loi relevant de son domaine.
+
+Art. 23
+Entraide entre juges
+Si la charge des affaires d'une cour, une fois toutes les mesures internes épuisées, ne peut plus être
+maîtrisée dans un délai raisonnable, les juges des autres cours sont tenus de prêter main-forte. Dans le
+cadre de la répartition des affaires, ils doivent être déchargés dans une mesure appropriée.
+Art. 24
+Secrétariat de cour
+1 Chaque cour dispose d'un secrétariat qui exécute les travaux de secrétariat de la cour.
+2 Chaque secrétariat de cour a un chef ou une cheffe. Il ou elle est responsable de l'organisation du
+
+secrétariat, de la gestion du personnel et de l'exécution des travaux en bonne et due forme.
+3 Les secrétariats de cour sont subordonnés d'un point de vue administratif au secrétariat général. Du
+
+point de vue juridique, ils sont subordonnés à la présidence de la cour.
+4 Les secrétariats de cour sont tenus de se prêter main-forte.
+
+Art. 25
+
+Consultation des dossiers
+1 Les membres de la cour ont accès à tous les dossiers de la conférence des juges.
+2 Les autres membres du Tribunal administratif et le personnel ont le droit de consulter les dossiers dans
+
+la mesure où ils sont personnellement concernés ou si cela est nécessaire à l'exercice de leurs tâches.
+4. Juges
+Art. 26
+Activité au Tribunal administratif
+Fonctionnent au Tribunal administratif
+a
+
+les juges ordinaires élus dans les cours,
+
+b
+
+les membres du Tribunal arbitral des assurances sociales,
+
+c
+
+les juges suppléants élus à la Cour des affaires de langue française,
+
+d
+
+les juges extraordinaires nommés par la Commission de justice du Grand Conseil,
+
+e
+
+les juges extraordinaires nommés par le président ou la présidente du Tribunal administratif.
+
+Art. 27
+Tâches
+1 Les juges veillent à une jurisprudence efficace et de haute qualité.
+2 Ils ou elles accomplissent les autres tâches qui leur sont attribuées par la législation, notamment dans le
+
+domaine de l'administration judiciaire et de la surveillance.
 Art. 28
-Autorités de jugement
-1 Tous les juges de la Cour des assurances sociales fonctionnent comme juges uniques.
-2 Dans la mesure où le juge instructeur ou la juge instructrice ne statue pas comme juge unique, il ou elle
+Taux d'occupation
+1 Le taux d'occupation des juges est déterminé lors de l'élection par le Grand Conseil. En cas de
 
-assume la présidence de la chambre appelée à juger la cause en question. Lorsqu'il ou elle met un projet
-de jugement en circulation, il ou elle propose dans les cas selon l'article 126, alinéa 3 LPJA [RSB 155.21]
-que la cause soit jugée dans une composition de deux juges.
-3 Dans les cas de la compétence d'une chambre, l'autorité de jugement est composée de juges
+modification du taux d'occupation pendant la période de fonction, le plénum du Tribunal administratif est
+compétent pour fixer ce taux.
+2 La demande de modification du taux d'occupation pendant la période de fonction doit être présentée au
 
-appartenant à la Cour des assurances sociales, en tenant compte de l'alinéa 2. L'article 26, alinéa 1,
-s'applique par analogie.
-4 Dans les cas où la chambre est appelée à statuer dans une composition de cinq juges, un ou une juge
+directoire à l'intention du plénum.
+3 Il n'existe aucun droit à la modification du taux d'occupation.
 
-de la Cour des affaires de langue française y participe en règle générale.
-5 Les juges organisent leur remplacement en cas d'absence.
-6 Le ou la juge unique, respectivement le président ou la présidente de la chambre signe les jugements,
-
-ainsi que les préavis dans les procédures de recours de droit fédéral.
 Art. 29
-Affaires de la compétence des chambres
-1 Si une affaire de la compétence de la chambre n'est pas jugée par voie de circulation (art. 126, al. 4
+Activités annexes et charges publiques
+1 La demande d'autorisation pour l'exercice d'une activité annexe ou d'une charge publique doit être
 
-LPJA [RSB 155.21]), le président ou la présidente de la chambre convoque une séance au moyen de listes
-d'audiences.
-2 Le dossier et le rapport sur la cause doivent en règle générale être déposés pour consultation,
+remise au directoire.
+2 La demande contient les informations nécessaires concernant le type et l'objet de l'activité annexe ou de
 
-respectivement être communiqués aux juges appelés à statuer, au moins dix jours avant l'audience de la
-chambre.
+la charge publique, ainsi que le temps probablement nécessaire à son exercice.
+5. Greffiers et greffières
 Art. 30
-La Cour en tant que Tribunal arbitral des assurances sociales
-1 Les causes relevant de la compétence du Tribunal arbitral des assurances sociales sont réparties
-
-conformément à l'article 26, alinéa 1, entre les présidents et les présidentes neutres.
-2 Les présidents et les présidentes neutres mènent la procédure de conciliation, dirigent la procédure
-
-d'action et l'instruction, statuent en qualité de juge unique dans les cas prévus par la loi, désignent les
-représentants ou représentantes des assureurs et des fournisseurs de prestations concernés et président
-le Tribunal arbitral des assurances sociales dans sa composition de trois juges.
-3 L'article 29 s'applique par analogie aux jugements du Tribunal arbitral des assurances sociales dans sa
-
-composition de trois membres.
-IV. Cour des affaires de langue française
-Art. 31
-Conférence des juges
-1 Les juges à plein temps et à temps partiel de la Cour des affaires de langue française forment la
-
-Conférence des juges. Les juges suppléants et suppléantes et les représentants et représentantes des
-assureurs et des fournisseurs de prestations siégeant au Tribunal arbitral des assurances sociales n'en
-font pas partie.
-2 La Conférence des juges traite des affaires d'organisation de la cour et est notamment compétente pour
+Tâches et statut
+1 Les greffiers et les greffières
 
 a
 
-élire le président ou la présidente de la cour et son suppléant ou sa suppléante;
+rédigent les projets de jugement, sous la responsabilité d'un ou d'une juge,
 
 b
 
-présenter une proposition à la Commission administrative et à la Cour plénière lors d'élections et
-de réélections ainsi que de nominations et de reconductions de nominations;
+tiennent le procès-verbal lors des audiences et des délibérations,
 
 c
 
-déléguer certaines tâches durables aux greffiers et greffières de chambre;
+communiquent le dispositif du jugement par écrit en cas de délibération publique,
 
 d
 
-élaborer un concept de composition de la chambre tenant compte d'une participation adéquate
-des juges suppléants et suppléantes et garantissant une majorité de juges de langue française;
+établissent sur requête l'attestation d'entrée en force,
 
 e
 
-désigner les juges appelés à siéger dans les autres cours (art. 35);
+participent si nécessaire à l'instruction des cas,
 
 f
 
-organiser les remplacements au sein de la cour.
-
-Art. 32
-Présidence de la cour
-1 Le président ou la présidente assume les tâches qui lui sont dévolues par la loi ou par le règlement.
-2 Il ou elle a en particulier les attributions suivantes:
-
-a
-
-Il ou elle détermine, sur proposition du juge instructeur ou de la juge instructrice, les affaires de la
-compétence de la chambre dans sa composition de cinq juges et veille à la composition de cette
-chambre;
-
-b
-
-Il ou elle veille à la coordination des activités et de la jurisprudence au sein de la cour, avec les
-autres cours et avec le Tribunal arbitral des assurances sociales;
-
-c
-
-Il ou elle veille à une répartition équitable des affaires, d'une part, entre les juges et, d'autre part,
-entre les greffiers et greffières de chambre, en tenant compte de leur taux d'occupation;
-
-d
-
-Il ou elle préside la conférence des juges;
-
-e
-
-Il ou elle veille à ce que les dossiers soient correctement enregistrés et archivés;
-
-f
-
-Il ou elle informe les présidents et présidentes des autres cours des causes de langue française
-nécessitant la désignation de juges de langue allemande (art. 19, al. 4 et 28, al. 4);
+s'occupent de la rédaction finale des jugements,
 
 g
 
-Il ou elle désigne un ou une juge suppléante comme rapporteur ou rapporteuse dans une affaire.
+se représentent mutuellement et se prêtent main-forte,
 
-3 Il ou elle peut consulter les juges suppléants au sujet de questions importantes concernant la Cour des
+h
 
-affaires de langue française, en particulier en ce qui concerne les questions d'organisation, en cas de
-nomination de greffiers et greffières de chambre ou de préavis sur des projets de loi.
-4 Le président ou la présidente est déchargée de manière appropriée en fonction de ses tâches relatives
+accomplissent d'autres tâches.
 
-à la conduite des affaires.
+2 Le juge instructeur ou la juge instructrice peut autoriser un greffier ou une greffière à signer une
+
+ordonnance d'instruction en son nom.
+3 Les cours réglent les interventions des greffiers et des greffières et leur subordination sur le plan
+
+juridique. Ceux-ci sont administrativement subordonnés au secrétaire général ou à la secrétaire générale.
+Art. 31
+Premier greffier ou première greffière
+1 Le premier greffier ou la première greffière assiste le président ou la présidente de la cour et tient le
+
+procès-verbal lors de la conférence des juges ainsi que de la conférence élargie des juges.
+2 Sa fonction prend fin au plus tard en même temps que celle du président ou de la présidente de la cour.
+
+Art. 32
+Voix consultative
+Les greffiers et les greffières ont une voix consultative dans l'autorité de jugement.
+6. Compétences en matière de personnel
 Art. 33
-Répartition des affaires et autorité de jugement
-1 Lors de leur enregistrement, les causes sont réparties de manière égale entre les juges à plein temps et
+1 Le Tribunal administratif fixe dans un règlement du personnel les compétences pour les décisions en
 
-à temps partiel, en fonction de leur taux d'occupation; chaque juge assume l'instruction des causes qui lui
-ont été attribuées.
-2 Dans la mesure où le juge instructeur ou la juge instructrice ne statue pas comme juge unique dans une
+matière de personnel, la formation continue des collaborateurs et des collaboratrices, ainsi que d'autres
+questions en matière de personnel.
+2 Pour le traitement de questions internes liées au personnel, le directoire peut instituer par règlement une
 
-cause de droit des assurances sociales, il ou elle assume la présidence de la chambre appelée à juger la
-cause en question.
-3 Dans les causes de droit administratif et dans les causes qui doivent être jugées dans une composition
-
-de cinq juges, le président ou la présidente de la cour assume la présidence de la chambre.
-4 Si une affaire de la compétence de la chambre n'est pas jugée par voie de circulation (art. 126, al. 4
-
-LPJA [RSB 155.21]), le président ou la présidente de la chambre convoque une séance au moyen de listes
-d'audiences.
-5 Le dossier et le rapport sur la cause doivent en règle générale être déposés pour consultation,
-
-respectivement être communiqués aux juges appelés à statuer, au moins dix jours avant l'audience de la
-chambre.
-6 Le ou la juge unique, respectivement le président ou la présidente de la chambre signe les jugements,
-
-ainsi que les préavis dans les procédures de recours de droit fédéral.
+commission de division administrative. Elle est également instituée lorsqu'au moins la moitié de tous les
+collaborateurs et collaboratrices l'exige.
+7. Fonctionnement du tribunal
 Art. 34
-Tribunal arbitral des assurances sociales
-Un juge à plein temps ou à temps partiel de la cour assume les tâches de président ou présidente neutre
-du Tribunal arbitral des assurances sociales dans les causes de langue française. Cette fonction peut être
-exercée par plusieurs membres de la cour.
+Sécurité et protection des données
+1 Le directoire est autorisé à ordonner des mesures pour protéger des personnes et des valeurs
+
+matérielles, en particulier des contrôles généraux d'accès au bâtiment et aux salles du tribunal, des
+contrôles de personnes et d'effets, ainsi qu'à expulser des personnes du bâtiment.
+2 Dans un cas particulier, des mesures de sécurité peuvent également être ordonnées par le président ou
+
+la présidente responsable du dossier, si possible en accord avec le secrétariat général.
+3 Le directoire veille à la mise en œuvre des dispositions de la législation sur la protection des données,
+
+dans la mesure où celle-ci est applicable. Afin de garantir la sécurité des données électroniques, il est
+autorisé à délivrer des autorisations d'accès et à édicter des directives.
 Art. 35
-Rapports avec les autres cours
-1 En règle générale, un ou une juge participe aux jugements des autres cours, lorsque les chambres
+Secret de fonction
+1 Tous les collaborateurs et collaboratrices du Tribunal administratif sont tenus de taire les faits dont ils
 
-siègent dans une composition de cinq membres (art. 21, al. 3 et 28, al. 4).
-2 Les juges à plein temps et à temps partiel participent aux conférences élargies des juges des autres
+ont eu connaissance dans l'exercice de leur fonction au Tribunal administratif.
+2 Le secret de fonction est également valable pour les experts et expertes, les interprètes, ainsi que
 
-cours (art. 18, al. 5 et 27, al. 1).
-V. Dispositions finales
+d'autres intervenants ou intervenantes. Ceux-ci doivent être rendus attentifs par le président ou la
+présidente responsable du dossier à l'obligation de secret, ainsi qu'aux conséquences pénales en cas de
+violation de celle-ci.
+3 Le directoire est compétent pour décider de lever le secret de fonction en vue d'un témoignage devant
+
+un tribunal.
 Art. 36
-1 Sous réserve de l'article 28, alinéa 2, dernière phrase, le présent règlement entre en vigueur le 1er
+Habillement
+1 Lors de séances publiques, les juges, et les greffiers et greffières, ainsi qu'en cas de débats les
 
-janvier 2004 et sera inséré dans le Recueil officiel des lois bernoises. L'article 28, alinéa 2, dernière
-phrase entre en vigueur [1. 4. 2004] avec la modification du 17 septembre 2003 de la LPJA.
-2 Le règlement du Tribunal administratif du canton de Berne du 28 novembre 2000 est abrogé.
+représentants et représentantes des parties se présentent en tenue foncée et décente.
 
-Berne, le 6 novembre 2003
-Au nom du Tribunal administratif,
-le président: Ludwig
-le greffier: Gruner
-Annexe [Introduite le 9. 11. 2006]
-Chronique judiciaire et accréditation des journalistes (art. 14, al. 2)
-1. Les journalistes qui remplissent les conditions de l'article 14, alinéa 1 du présent règlement sont
-accrédités sur demande écrite.
-La preuve de la capacité de rédiger des comptes rendus objectifs est réputée établie si le ou la
-journaliste peut justifier de connaissances juridiques suffisantes sur la base de ses études ou de
-son activité antérieure.
-2. La demande doit contenir les indications nécessaires en vue de l'examen des conditions
-d'accréditation. Un curriculum vitae détaillé accompagné d'une photo doit, dans tous les cas, être
-joint à la demande. La demande doit être présentée par l'organe de presse pour le compte
-duquel la personne intéressée travaille ou, si celle-ci est indépendante, par elle-même.
-3. Les journalistes présenteront leur demande de renouvellement de l'accréditation en temps voulu
-avant la fin de la période de fonction présidentielle (art. 14, al. 1).
-4. Les journalistes accrédités qui ne remplissent plus les conditions d'accréditation doivent le
-communiquer au Tribunal administratif.
-La Commission administrative révoque l'accréditation si le ou la journaliste ne remplit plus les
-conditions requises.
-5. Les journalistes accrédités sont informés par la chancellerie des cours concernées des dates des
-audiences et délibérations publiques et de leur ordre du jour. Ils reçoivent un résumé de l'état de
-fait des cas figurant à l'ordre du jour.
-Sur demande écrite, le président ou la présidente de cour peut aussi exceptionnellement
-transmettre ces documents à des journalistes non accrédités.
-6. Le président ou la présidente de cour peut communiquer aux journalistes accrédités une
-sélection de jugements n'ayant pas fait l'objet d'une audience ou délibération publique.
-7. En outre, si aucun intérêt prépondérant ne s'y oppose, les jugements n'ayant pas fait l'objet d'une
-audience ou délibération publique peuvent être consultés auprès de la chancellerie du Tribunal
-par les journalistes accrédités pendant trois jours ouvrables à partir du dixième jour de chaque
-mois. Ces jugements peuvent être rendus anonymes.
-8. Dans leurs comptes rendus judiciaires, les journalistes sont tenus de veiller au respect des
-intérêts dignes de protection relatifs à la vie privée des parties. En particulier, les noms des
-personnes apparaissant dans les jugements qui n'ont pas fait l'objet d'une audience ou
-délibération publique ne peuvent apparaître dans les comptes rendus.
-Le président ou la présidente de cour peut autoriser des exceptions, notamment lorsque la
+2 Les décisions divergentes des responsables du dossier sont réservées.
+
+8. Réglementation des conflits
+Art. 37
+1 Les conflits entre juges doivent si possible se régler à l'interne.
+2 Les intéressés doivent d'abord chercher le dialogue entre eux puis, si nécessaire, au sein de la cour
+
+concernée.
+3 Si ces discussions ne conduisent pas à un accord, l'affaire est soumise au président ou à la présidente
+
+du Tribunal administratif, ou si celui-ci ou celle-ci est empêchée ou prévenue, à son suppléant ou sa
+suppléante. Il ou elle fait au besoin appel au directoire. Celui-ci prend les mesures appropriées. Il peut
+faire appel à la Direction de la magistrature.
+4 Si toutes les tentatives internes de règlement du conflit ont échoué et qu'il s'agit d'une affaire importante,
+
+qui peut avoir une incidence au niveau de la haute surveillance, le directoire informe la Direction de la
+magistrature à l'intention de la Commission de justice du Grand Conseil.
+9. Information et compte rendu judiciaire
+Art. 38
+Information du public
+1 Les jugements présentant un intérêt particulier sont publiés. Les cours réglent la procédure de choix des
+
+jugements.
+2 Le président ou la présidente de la cour est responsable de l'information du public concernant les cas
+
+pendants et liquidés.
+3 Le secrétaire général ou la secrétaire générale informe le public d'autres affaires et activités du Tribunal
+
+administratif.
+Art. 39
+Compte rendu judiciaire
+1 Quiconque rédige un compte rendu de la jurisprudence du Tribunal administratif est tenu de veiller au
+
+respect des intérêts dignes de protection des parties à la procédure, en particulier de leur sphère privée.
+2 Dans les comptes rendus relatifs à des jugements qui n'ont pas fait l'objet de débats ou d'une
+
+délibération publics, des noms de personnes ne peuvent être cités sans le consentement de la personne
+concernée. Le président ou la présidente de la cour peut autoriser des exceptions, notamment lorsque la
 personne et la procédure en cause sont déjà connues du public.
-Les journalistes accrédités auprès du Tribunal administratif demeurent responsables du respect
-des présentes dispositions également dans les cas où des tiers, eux-mêmes non accrédités, sont
-chargés de comptes rendus à leur place.
+Art. 40
+Accréditation
+1 Les personnes actives dans les médias qui ont l'intention d'être chroniqueurs judiciaires à titre régulier
+
+auprès du Tribunal administratif pour des médias paraissant ou établis en Suisse peuvent déposer une
+requête écrite d'accréditation.
+2 Le directoire accorde l'accréditation lorsque
+
+a
+
+le requérant ou la requérante remplit les conditions d'inscription au registre professionnel; un
+curriculum vitae accompagné d'une photo doit être joint à la demande, ainsi que tout document
+utile comme la carte de presse et la confirmation de l'employeur ou l'employeuse ou autre; ou
+
+b
+
+le requérant ou la requérante est déjà accréditée à la Cour suprême; une confirmation de
+l'accréditation et un curriculum vitae accompagné d'une photo doivent être joints à la demande.
+
+3 L'accréditation est refusée lorsqu'il existe un doute fondé concernant la crédibilité du requérant ou de la
+
+requérante.
+Art. 41
+Prestations de service du Tribunal administratif
+1 Les personnes accréditées sont informées par le Tribunal administratif des dates des délibérations et
+
+débats publics. En vue des délibérations, ils reçoivent en général un résumé de l'état de fait.
+
+2 Si aucun intérêt prépondérant ne s'y oppose, les jugements rendus peuvent être consultés auprès du
+
+secrétariat du Tribunal par les journalistes accrédités pendant trois jours ouvrables à partir du premier et
+du quinzième jour de chaque mois. Ces jugements peuvent avoir été rendus anonymes.
+3 Le président ou la présidente de cour peut communiquer aux journalistes accrédités une sélection de
+
+jugements.
+4 Le Tribunal administratif peut prévoir un embargo pour les comptes rendus judiciaires.
+
+Art. 42
+Durée et révocation de l'accréditation, sanctions
+1 L'accréditation vaut pour la durée de la fonction présidentielle, ou pour le reste de celle-ci si elle est
+
+octroyée en cours de période. Les personnes actives dans les médias doivent présenter leur requête de
+renouvellement de l'accréditation en temps voulu.
+2 Le directoire révoque l'accréditation si les conditions posées à son octroi ne sont plus données.
+3 Les personnes accréditées qui enfreignent les dispositions du présent règlement peuvent recevoir un
+
+avertissement. Dans des cas graves, l'accréditation sera provisoirement ou durablement retirée.
+4 Les personnes accréditées sont également responsables du respect des dispositions du présent
+
+règlement lorsque des tiers non accrédités collaborent à la couverture des jugements à leur place.
+Art. 43
+Prises de vue et de son
+Les prises de vue et de son dans le bâtiment du tribunal ou aux abords de ses entrées, de même que lors
+d'actes de procédure en dehors du bâtiment ne sont pas autorisées.
+10. Dispositions finales et transitoires
+Art. 44
+Dispositions transitoires
+Les personnes actives dans les médias qui ont été accréditées pour la période présidentielle 2010 sont
+également accréditées pour la période suivante 2011 à 2013.
+Art. 45
+Abrogation d'un acte législatif
+Le règlement du Tribunal administratif du canton de Berne du 6 novembre 2003 est abrogé (RSB
+162.621).
+Art. 46
+Entrée en vigueur et publication
+1 Le présent règlement entre en vigueur le 1er janvier 2011.
+2 Il est publié dans le recueil officiel des lois bernoises.
+
+Berne, le 22 septembre 2010
+Au nom du Tribunal administratif,
+le président: Scheidegger
+le secrétaire général: Bloesch
 Appendice
-6.11.2003 R
-ROB 03–109; en vigueur dès le 1. 1. 2004
-Modifications
-16.9.2004 R
-ROB 04–65; en vigueur dès le 1. 11. 2004
-9.11.2006 R
-ROB 07–9; en vigueur dès le 1. 1. 2007
+22.9.2010 R
+ROB 10–79; en vigueur dès le 1. 1. 2011
