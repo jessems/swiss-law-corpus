@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/130850/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130857/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur les conférences régionales (OCR)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 139, alinéa 1 de la loi du 16 mars 1998 sur les communes (LCo [RSB 170.11]),
+vu l'article 139, alinéa 1 de la loi du 16 mars 1998 sur les communes (LCo [RSB 170.11]),
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 
@@ -222,7 +222,7 @@ Communes de la conférence régionale de Biel/Bienne-Seeland-Jura bernois
 
 72. Plagne
 
-15. Busswil bei Büren
+15. ... [Abrogé le 22. 12. 2010]
 
 73. Pontenet
 
@@ -397,8 +397,8 @@ Communes de la conférence régionale de Biel/Bienne-Seeland-Jura bernois
 58. Monible
 2. Conférence régionale de la Haute-Argovie
 Périmètre
-La conférence régionale de la Haute-Argovie englobe le territoire de l’arrondissement administratif de la
-Haute-Argovie (faisant partie de la région administrative de l’Emmental-Haute-Argovie) qui comprend les
+La conférence régionale de la Haute-Argovie englobe le territoire de l'arrondissement administratif de la
+Haute-Argovie (faisant partie de la région administrative de l'Emmental-Haute-Argovie) qui comprend les
 communes énumérées ci-dessous.
 Communes de la conférence régionale de la Haute-Argovie
 1. Aarwangen
@@ -429,7 +429,7 @@ Communes de la conférence régionale de la Haute-Argovie
 
 34. Rohrbachgraben
 
-8. Bollodingen
+8. ... [Abrogé le 1. 12. 2010]
 
 35. ... [Abrogé le 15. 10. 2008]
 
@@ -473,7 +473,7 @@ Communes de la conférence régionale de la Haute-Argovie
 
 45. Walliswil bei Wangen
 
-19. Kleindietwil
+19. ... [Abrogé le 1. 12. 2010]
 
 46. Walterswil (BE)
 
@@ -481,7 +481,7 @@ Communes de la conférence régionale de la Haute-Argovie
 
 47. Wangen an der Aare
 
-21. Leimiswil
+21. ... [Abrogé le 1. 12. 2010]
 
 48. Wangenried
 
@@ -506,13 +506,13 @@ Communes de la conférence régionale de la Haute-Argovie
 53. Wyssachen
 
 27. Oberbipp
-3. Conférence régionale de l’Emmental
+3. Conférence régionale de l'Emmental
 Périmètre
-La conférence régionale de l’Emmental englobe le territoire de l’arrondissement administratif de
-l’Emmental (faisant partie de la région administrative de l’Emmental-Haute-Argovie) qui comprend les
+La conférence régionale de l'Emmental englobe le territoire de l'arrondissement administratif de
+l'Emmental (faisant partie de la région administrative de l'Emmental-Haute-Argovie) qui comprend les
 communes énumérées ci-dessous.
 
-Communes de la conférence régionale de l’Emmental
+Communes de la conférence régionale de l'Emmental
 1. Aefligen
 
 22. Mötschwil
@@ -599,14 +599,14 @@ Communes de la conférence régionale de l’Emmental
 
 4. Conférence régionale de Berne-Mittelland
 Périmètre
-La conférence régionale de Berne-Mittelland englobe le territoire de l’arrondissement administratif de
+La conférence régionale de Berne-Mittelland englobe le territoire de l'arrondissement administratif de
 Berne-Mittelland (région administrative de Berne-Mittelland) qui comprend les communes énumérées cidessous.
 Communes de la conférence régionale de Berne-Mittelland
 1. ... [Abrogé le 15. 10. 2008]
 
 52. Mattstetten
 
-2. Albligen
+2. ... [Abrogé le 1. 12. 2010]
 
 53. Meikirch
 
@@ -729,6 +729,7 @@ Communes de la conférence régionale de Berne-Mittelland
 32. Häutligen
 
 83. Schlosswil
+83a. Schlwarzenburg [Introduit le 1. 12. 2010]
 
 33. Herbligen
 
@@ -756,7 +757,7 @@ Communes de la conférence régionale de Berne-Mittelland
 
 39. Kehrsatz
 
-90. Wahlern
+90. ... [Abrogé le 1. 12. 2010]
 
 40. Kiesen
 
@@ -804,11 +805,11 @@ Communes de la conférence régionale de Berne-Mittelland
 
 51. Lohnstorf
 5. Conférence régionale de Thoune-Oberland occidental
-Périmètre
 
+Périmètre
 La conférence régionale de Thoune-Oberland occidental englobe le territoire des arrondissements
 administratifs de Thoune, de Frutigen- Bas-Simmental et du Haut-Simmental-Gessenay (faisant partie de
-la région administrative de l’Oberland) qui comprennent les communes énumérées ci-dessous.
+la région administrative de l'Oberland) qui comprennent les communes énumérées ci-dessous.
 Communes de la conférence régionale de Thoune-Oberland occidental
 1. Adelboden
 
@@ -919,12 +920,12 @@ Communes de la conférence régionale de Thoune-Oberland occidental
 55. Zwieselberg
 
 28. Lenk
-6. Conférence régionale de l’Oberland oriental
+6. Conférence régionale de l'Oberland oriental
 Périmètre
-La conférence régionale de l’Oberland oriental englobe le territoire de l’arrondissement administratif
-d’Interlaken-Oberhasli (faisant partie de la région administrative de l’Oberland) qui comprend les
+La conférence régionale de l'Oberland oriental englobe le territoire de l'arrondissement administratif
+d'Interlaken-Oberhasli (faisant partie de la région administrative de l'Oberland) qui comprend les
 communes énumérées ci-dessous.
-Communes de la conférence régionale de l’Oberland oriental
+Communes de la conférence régionale de l'Oberland oriental
 1. Beatenberg
 
 16. Iseltwald
@@ -988,7 +989,7 @@ Plan comptable des conférences régionales
 I. Compte administratif classé par tâches
 0 Administration de la conférence régionale
 
-7 Protection de l’environnement et aménagement
+7 Protection de l'environnement et aménagement
 
 01 Organes de la conférence régionale
 
@@ -997,7 +998,7 @@ I. Compte administratif classé par tâches
 013 Assemblée régionale
 
 793 Conception régionale des transports et de
-l’urbanisation (CRTU)
+l'urbanisation (CRTU)
 
 014 Commissions
 
@@ -1041,7 +1042,7 @@ l’urbanisation (CRTU)
 
 5 Affaires sociales
 
-863 Conseil en matière d’énergie à l’échelle
+863 Conseil en matière d'énergie à l'échelle
 régionale
 
 58 Aide sociale
@@ -1102,7 +1103,7 @@ II. Compte de fonctionnement classé par natures
 372 Communes
 
 300 Indemnités, jetons de présence pour
-l’assemblée régionale, le directoire et les
+l'assemblée régionale, le directoire et les
 commissions
 
 374 Entreprises semi-publiques
@@ -1151,17 +1152,17 @@ commissions
 
 421 Disponibilités et créances
 
-314 Prestations de tiers pour l’entretien des
+314 Prestations de tiers pour l'entretien des
 immeubles
 
 422 Placements du patrimoine financier
 
-315 Prestations de tiers pour l’entretien d’objets
+315 Prestations de tiers pour l'entretien d'objets
 mobiliers
 
 429 Autres revenus des biens
 
-316 Loyers, fermages, redevances d’utilisation
+316 Loyers, fermages, redevances d'utilisation
 
 43 Dédommagements
 
@@ -1336,7 +1337,7 @@ dette
 
 11 Patrimoine administratif
 
-2049 Comptes correctifs d’actifs
+2049 Comptes correctifs d'actifs
 
 114 Investissements propres
 
@@ -1375,8 +1376,12 @@ Appendice
 ROB 07–119; en vigueur dès le 1. 1. 2008
 Modifications
 15.10.2008 O
-ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009 et le 1. 1.
 2010
 11.11.2009 O
 ROB 09–142; en vigueur dès le 1. 10. 2009
+1.12.2010 O
+ROB 10–105; en vigueur dès le 1. 1. 2011
+22.12.2010 O
+ROB 11–6; en vigueur dès le 1. 1. 2011
