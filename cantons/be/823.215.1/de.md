@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.215.1"
 title: "Verordnung über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und Gas"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/104331/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/104343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20031"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ und Gas (VKF)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Buchstabe d des Gesetzes vom 16. November 1989 zur Reinhaltung der Luft
 (Lufthygienegesetz) [BSG 823.1] sowie Artikel 17 und 33 Absatz 1 des Energiegesetzes vom 14. Mai 1981
-(EnG) [BSG 741.1],
+(EnG) [Aufgehoben durch Kantonales Energiegesetz vom 15. 5. 2011, BSG 741.1],
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 1. Allgemeine Bestimmungen
@@ -29,12 +29,9 @@ Feuerungswärmeleistung (FWL) bis zu einem Megawatt, die mit Heizöl «Extra lei
 werden.
 Art. 2
 Emissionsbegrenzung
-1 Anlagen dürfen die Werte für Emissionen und Abgasverluste gemäss der eidgenössischen Luftreinhalte-
+Anlagen dürfen die Werte für Emissionen und Abgasverluste gemäss der eidgenössischen LuftreinhalteVerordnung vom 16. Dezember 1985 (LRV) [SR 814.318.142.1] nicht überschreiten. [Fassung vom 27. 10.
+2010]
 
-Verordnung vom 16. Dezember 1985 (LRV) [SR 814.318.142.1] nicht überschreiten.
-2 Vorbehalten bleiben ergänzende Bestimmungen der kantonalen Energiegesetzgebung und die im
-
-Rahmen der Massnahmenpläne festgelegten verkürzten Sanierungsfristen.
 Art. 3
 Zutritt zu den Anlagen
 Den für die Feuerungskontrolle zuständigen Personen ist Zutritt zu den Anlagen und Unterstützung zu
@@ -48,21 +45,17 @@ Messergebnisse und Kontrollen eingetragen werden.
 
 Art. 5
 Messgeräte
-1 Für die Messungen sind Messgeräte zu verwenden, die vom Bundesamt für Metrologie und
-
-Akkreditierung (metas) zugelassen sind.
-2 Die Erst- und die jährliche Nacheichung sind in der Regel bei der Eichstelle für Abgasmessgeräte des
-
-Amts für Berner Wirtschaft (beco) durchzuführen.
+Für die Messungen sind Messgeräte zu verwenden, die vom Bundesamt für Metrologie und
+Akkreditierung (metas) zugelassen sind. [Fassung vom 27. 10. 2010]
 Art. 6 [Fassung vom 25. 6. 2008]
 Mindesthöhe von Kaminen
 Soweit die LRV die Mindesthöhe von Kaminen nicht festlegt, sind die Empfehlungen des Bundes
 (Empfehlungen über die Mindesthöhe von Kaminen über Dach vom 15. Dezember 1989, Stand 2001)
 verbindlich.
 2. Vollzug der Feuerungskontrolle
-
 Art. 7
 Aufgaben der Gemeinden
+
 1 Die Gemeinden vollziehen die Feuerungskontrolle nach den Richtlinien des beco.
 2 Sie übermitteln deren Ergebnisse dem beco und melden ihm besondere Vorfälle.
 
@@ -74,9 +67,7 @@ allgemeinen Vollzugsfragen.
 2 Es liefert den Gemeinden die Formulare für die Durchführung der Kontrollen und die jährliche
 
 Auswertung der Kontrollergebnisse.
-3 Das beco oder eine von ihm anerkannte Firma kontrolliert Anlagen mit einer FWL über 350 Kilowatt, die
-
-nach dem 31. Dezember 1992 in Verkehr gebracht worden sind.
+3 ... [Aufgehoben am 27. 10. 2010]
 4 Es erhebt für seine Leistungen Gebühren gemäss der Verordnung vom 22. Februar 1995 über die
 
 Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV [BSG 154.21]).
@@ -117,13 +108,13 @@ Neue Anlagen
 1 Nach der Inbetriebnahme einer neuen Anlage ist der Inbetriebnahmerapport unverzüglich der Gemeinde
 
 zuzustellen.
-
 2 Er gilt als Abnahmekontrolle, sofern daraus ersichtlich ist, dass die lufthygienischen und energetischen
 
 Vorschriften eingehalten sind.
 3 Wird er nicht eingereicht oder ist die Einhaltung der Vorschriften nicht nachgewiesen, führt die
 
 Gemeinde eine Abnahmekontrolle durch.
+
 Art. 14
 Gebühren der Gemeinde
 1 Für die Kontrollen und Nachkontrollen der Anlagen sowie für den Verwaltungsaufwand der
@@ -155,7 +146,8 @@ Art. 17
 1 Abnahme- und Nachmessungen durch Installations- und Servicefirmen gelten nur dann als nach den
 
 Vorschriften dieser Verordnung ausgeführt, wenn das dafür eingesetzte Personal die vom Bundesamt für
-Umwelt, Wald und Landschaft (BUWAL) vorgesehenen Ausbildungsmodule erfolgreich abgeschlossen hat.
+Umwelt (BAFU) [Fassung vom 27. 10. 2010] vorgesehenen Ausbildungsmodule erfolgreich abgeschlossen
+hat.
 2 Die für Messungen im Sinne von Absatz 1 eingesetzten Personen sind dem beco schriftlich zu melden.
 3 Das beco führt eine Liste dieser Personen.
 4 Erfüllt eine Person ihre Aufgaben nicht oder nur mangelhaft, so kann das beco sie von Messungen im
@@ -170,15 +162,17 @@ Art. 19
 Inkrafttreten
 Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 Bern, 14. Juli 2004
-
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 13.
 Juli 2004
 Anhang
+
 14.7.2004 V
 BAG 04–28, in Kraft am 1. 7. 2004
 Änderungen
 25.6.2008 V
 zur Reinhaltung der Luft, BAG 08–80 (Art. 17), in Kraft am 1. 9. 2008
+27.10.2010 V
+BAG 10–98, in Kraft am 1. 1. 2011
