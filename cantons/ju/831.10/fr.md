@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.10"
 title: "Loi portant introduction de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/45335/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45336/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8451"
 format: "pdf"
 ---
@@ -258,13 +258,10 @@ de compensation au sens de l'article 52 de cette loi.
 
 II. Dispositions
 pénales
-1. Délits,
-contraventions et
-infractions
+1. Infractions
 
-Art. 16 Les délits, contraventions et infractions spécifiés aux articles 87
-à 89 de la loi fédérale sont liquides par le juge ordinaire conformément
-au Code de procédure pénale jurassien6).
+Art. 16 Les infractions prévues par la loi fédérale sont liquidées
+conformément au Code de procédure pénale suisse6).13)
 
 2. Manquements
 aux prescriptions
@@ -382,7 +379,7 @@ RSJU 190.11
 Nouvelle teneur selon le ch. I de la loi du 19 juin 1991, en vigueur depuis le
 1er novembre 1991
 6)
-RSJU 321.1
+RS 312.0
 7)
 1er janvier 1979
 8)
@@ -402,6 +399,14 @@ Titre abrogé par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
 12)
 Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1er janvier
 2008
+13)
+Nouvelle teneur selon l'article 58, alinéa 6, de la loi d'introduction du Code de
+procédure pénale suisse du 16 juin 2010 (RSJU 321.1), en vigueur depuis le
+1er janvier 2011
 2)
 
 7
+
+831.10
+
+8
