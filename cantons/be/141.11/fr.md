@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.11"
 title: "Dekret über die politischen Rechte"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129016/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/129025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22981"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ décrète:
 Art. 1 [Teneur du 28. 3. 2006]
 Champ d'application
 Le décret sur les droits politiques définit la procédure applicable aux élections des membres du Grand
-Conseil, du Conseil-exécutif, du Conseil des Etats, du Conseil du Jura bernois ainsi qu’aux élections des
-autorités régionales et des autorités d’arrondissement.
+Conseil, du Conseil-exécutif, du Conseil des Etats, du Conseil du Jura bernois ainsi qu'aux élections des
+autorités d'arrondissement [Teneur du 8. 9. 2009] .
 I. Election du Grand Conseil
 Art. 2
 Contenu des listes de candidats
@@ -310,7 +310,7 @@ La Chancellerie d’Etat publie les noms des candidates et candidats dans la Feu
 bernois et dans les feuilles officielles d’avis.
 Art. 20 [Teneur du 17. 11. 2008]
 Impression des bulletins électoraux [Teneur du 18. 4. 2005]
-La Chancellerie d’Etat fait imprimer les bulletins électoraux officiels (sans impression).
+La Chancellerie d'Etat fait imprimer les bulletins électoraux officiels (sans impression).
 Art. 20a [Introduit le 17. 11. 2008]
 Présentation de la liste des candidatures
 1 Les personnes dont la candidature est proposée sont inscrites dans l’ordre suivant sur la liste, qui est
@@ -572,159 +572,20 @@ l'arrondissement administratif [Teneur du 28. 3. 2006] .
 Art. 32d [Introduit le 1. 9. 1998]
 4. Election tacite
 Lorsqu'une seule candidature valable a été déposée pour chacun des mandats à pourvoir, le Conseilexécutif déclare les candidats élus.
-IIIa. Election des présidents de tribunal des juges et des membres-suppléants des tribunaux
-d'arrondissement [Titre indroduit le 16. 3. 1995]
-Art. 33 [Teneur du 16. 3. 1995]
-Compétence
-Le préfet de l’arrondissement administratif [Teneur du 28. 3. 2006] dans lequel le tribunal d'arrondissement
-a son siège est compétent pour organiser l'élection des présidents de tribunal, des juges et des membressuppléants du tribunal d'arrondissement.
-Art. 34 [Teneur du 16. 3. 1995]
-Fixation de la date des élections
-1 Les élections de renouvellement général sont fixées par le Conseil-exécutif conformément à l'article 45
-
-de la loi sur les droits politiques.
-2 Le préfet ordonne les élections complémentaires.
-3 La date du scrutin et les prescriptions y relatives sont publiées dans la Feuille officielle ainsi que dans
-
-les feuilles officielles d'avis ou d'une manière conforme à l'usage local.
-4 Pour les présidents du tribunal, les élections doivent être distinctes pour les postes à plein temps et pour
-
-les postes à temps partiel, et le taux d'occupation prévu pour chaque poste doit être indiqué. [Introduit le 6.
-6. 2000]
-
-Art. 35 [Teneur du 16. 3. 1995]
-Dépôt des candidatures
-1 Toutes les candidatures doivent avoir été déposées à la préfecture de l’arrondissement administratif
-
-dans lequel le tribunal d’arrondissement a son siège [Teneur du 28. 3. 2006] au plus tard le soixantedeuxième jour (le neuvième lundi) précédant le scrutin. [Teneur du 1. 9. 1998]
-2 La candidature de président du tribunal doit porter la mention «à plein temps» ou «à temps partiel» et, le
-
-cas échéant, le taux d'occupation. Il n'est pas possible de se porter candidat en même temps pour un
-poste à plein temps et pour un poste à temps partiel, ni pour plusieurs postes à temps partiel ayant des
-taux d'occupation différents. [Teneur du 6. 6. 2000]
-
-3 Les candidats doivent confirmer par écrit qu'ils acceptent de se présenter à l'élection, exception faite des
-
-candidats sortants qui se représentent avec un taux d'occupation inchangé. [Teneur du 6. 6. 2000]
-4 Les articles 2, 4e alinéa et 3 s'appliquent par analogie; chaque candidature doit toutefois être signée par
-
-au moins dix électeurs domiciliés dans le district. [Anciens alinéas 3 à 5]
-5 Une candidature est réputée porter sur le district duquel elle émane. [Anciens alinéas 3 à 5]
-6 Un candidat ne peut être proposé que par les électeurs d'un seul district et ne figurer que sur une seule
-
-liste. [Anciens alinéas 3 à 5]
-Art. 36 [Teneur du 16. 3. 1995]
-Mise au point des candidatures
-1 Le préfet examine et met au point les candidatures déposées. L'article 6, 1er et 2e alinéas s'applique par
-
-analogie.
-2 Les candidats qui figurent sur plus d'une liste dans un district ou sont proposés dans plus d'un district
-
-sont immédiatement invités par le préfet à indiquer au moins 58 jours [Teneur du 1. 9. 1998] avant le scrutin
-la liste sur laquelle leur nom doit figurer.
-3 Si aucune déclaration n'est déposée avant l'expiration du délai fixé, les noms des candidats proposés
-
-plusieurs fois sont biffés de toutes les listes.
-4 Les candidats à un poste de président du tribunal qui se présentent en même temps pour un poste à
-
-plein temps et pour un poste à temps partiel, ou pour plusieurs postes à temps partiel ayant des taux
-d'occupation différents, sont immédiatement invités par le préfet à indiquer au moins 58 jours avant le
-scrutin pour quel poste leur candidature est valable. Si aucune déclaration n'est déposée avant l'expiration
-du délai fixé, aucune des candidatures n'est valable.* [*Rectifié par la Commission de rédaction le 8 décembre
-2000 en application de l'article 25 de la loi sur les publications officielles] [Introduit le 6. 6. 2000]
-
-Art. 36a [Introduit le 16. 3. 1995]
-Elections tacites
-1 Lorsqu'il n'y a qu'une candidature valable pour chacun des postes à pourvoir, les élections ont lieu de
-
-manière tacite.
-2 Lorsqu'un district ne présente qu'une candidature valable, le siège qui lui est garanti (art. 45a, 1er al.
-
-LDP [RSB 141.1]) est pourvu de manière tacite.
-3 Lorsqu'il y a moins de candidats que de postes à pourvoir, les personnes valablement présentées sont
-
-déclarées élues; les postes restants sont pourvus en application de l'article 30.
-Art. 36b [Introduit le 16. 3. 1995]
-Retrait de candidatures
-1 Les retraits de candidatures doivent avoir été annoncés à la préfecture au plus tard le cinquante-
-
-huitième jour (le neuvième vendredi) précédant le scrutin. [Teneur du 1. 9. 1998]
-2 Le candidat doit consentir par écrit au retrait.
-
-Art. 36c [Introduit le 16. 3. 1995]
-Scrutin
-1. Conditions
-1 Un scrutin a lieu lorsque le nombre des candidatures valables est supérieur à celui des postes à
-
-pourvoir.
-2 Les élections à des postes de président du tribunal à plein temps et celles à des postes de président du
-
-tribunal à temps partiel doivent faire l'objet de scrutins séparés; de même, pour les postes à temps partiel,
-chaque taux d'occupation doit faire l'objet d'un scrutin séparé. [Teneur du 6. 6. 2000]
-3 Seules sont éligibles les personnes qui ont valablement déposé leur candidature et qui remplissent les
-
-conditions prévues par la législation sur l'organisation judiciaire. [Anciens alinéas 2 et 3]
-4 Un district qui a renoncé à sa garantie minimale lors de la procédure de dépôt des candidatures au sens
-
-de l'article 35 ne peut plus s'en prévaloir au moment du scrutin. [Anciens alinéas 2 et 3]
-Art. 36d [Introduit le 16. 3. 1995]
-2. Publication
-
-1 La préfecture publie les noms des personnes éligibles dans la Feuille officielle ainsi que dans les feuilles
-
-officielles d'avis ou d'une manière conforme à l'usage local. [Teneur du 1. 9. 1998]
-2 Il informe la Chancellerie d'Etat ainsi que la Direction de la justice, des affaires communales et des
-
-affaires ecclésiastiques de ce qu'un scrutin public aura lieu au moins 54 jours [Teneur du 1. 9. 1998] avant
-celui-ci.
-Art. 36e [Introduit le 16. 3. 1995]
-3. Impression et expédition des bulletins, manière de remplir ces derniers
-1 L’article 32 s’applique par analogie, sous réserve de dispositions divergentes, [Teneur du 17. 11. 2008] à
-
-l'impression et à l'expédition des bulletins ainsi qu'à la manière de les remplir. [Teneur du 6. 6. 2000]
-2 Pour l'élection des présidents du tribunal, des bulletins officiels distincts indiquant le taux d'occupation
-
-prévu seront utilisés pour les postes à plein temps et pour les postes à temps partiel. Les bulletins non
-officiels comportant des noms de candidats imprimés indiqueront le taux d'occupation prévu. [Introduit le 6.
-6. 2000]
-
-Art. 36f [Introduit le 16. 3. 1995]
-4. Résultats des élections
-1 Lors de la détermination des résultats des élections, les bulletins blancs, les bulletins nuls et les
-
-suffrages blancs ne sont pas pris en considération. Leur nombre doit toutefois être indiqué.
-2 Les candidats qui ont obtenu le plus de voix sont élus à la majorité simple, les sièges garantis étant
-
-attribués en premier (art. 45a 1er al. LDP [RSB 141.1]).
-3 En cas d'égalité, il est procédé à un tirage au sort.
-
-Art. 36g [Introduit le 16. 3. 1995]
-5. Confirmation de l'élection
-1 Le préfet communique les résultats du scrutin à la Direction de la justice, des affaires communales et
-
-des affaires ecclésiastiques.
-2 Le Conseil-exécutif déclare les candidats élus sur proposition de la Direction de la justice, des affaires
-
-communales et des affaires ecclésiastiques.
-3 Le préfet notifie le résultat aux personnes élues.
-
+IIIa. ... [Abrogé le 9. 6. 2010]
+Art. 33 à 36 g
+... [Abrogés le 9. 6. 2010]
 IV. Dispositions communes
 Art. 36h [Teneur du 18. 4. 2005]
 Délais
 Les délais fixés aux articles 4, alinéa 1, 5, 6, alinéa 5, 7, alinéa 1, 19c, alinéa 1, 25b, alinéa 1, 25c, alinéa
-1, 27, alinéa 1, 30a, alinéa 1, 32b, alinéa 1, 32c, alinéa 1, 35, alinéa 1, 36, alinéa 2 et 36b, alinéa 1 du
-présent décret ne sont considérés comme observés que si les actes écrits parviennent en originaux le
-dernier jour du délai, jusqu’à 16 heures, à l’autorité concernée. Au surplus, les articles 80 et 81 LDP [RSB
-141.1] s’appliquent.
-Art. 37 [Teneur du 16. 3. 1995]
+1, 27, alinéa 1, 30a, alinéa 1, 32b, alinéa 1 et 32c, alinéa 1 [Teneur du 9. 6. 2010] du présent décret ne sont
+considérés comme observés que si les actes écrits parviennent en originaux le dernier jour du délai,
+jusqu'à 16 heures, à l'autorité concernée. Au surplus, les articles 80 et 81 LDP [RSB 141.1] s'appliquent.
+Art. 37 [Teneur du 9. 6. 2010]
 Tirage au sort
-1 Dans le cas d'élections aux fonctions de conseiller d'Etat, de conseiller aux Etats ou de préfet (art. 24, 3e
-
-al. et 25, 2e al.), le tirage au sort est effectué en séance du Conseil-exécutif par son président.
-2 Dans le cas d'élections aux fonctions de président du tribunal, de juge ou de membre-suppléant du
-
-tribunal d'arrondissement (art. 36f, 3e al.), ou d'officier de l'état civil, le tirage au sort est effectué par le
-préfet.
+Dans le cas d'élections aux fonctions de conseiller d'Etat, de conseiller aux Etats ou de préfet (art. 24, al.
+3 et 25, al. 2), le tirage au sort est effectué en séance du Conseil-exécutif par son président.
 Art. 38
 Survenance de motifs d'incompatibilité et d'exclusion
 1 Lorsqu'une même personne est élue à des charges s'excluant mutuellement, ou bien lorsqu'une
@@ -732,7 +593,6 @@ Survenance de motifs d'incompatibilité et d'exclusion
 personne est élue alors qu'elle exerce déjà une charge incompatible avec la nouvelle, le Conseil-exécutif
 lui fixe un délai pour qu'elle déclare quelle élection elle accepte ou quelle charge elle entend exercer.
 Faute d'une telle déclaration, il est procédé à un tirage au sort.
-
 2 Lorsque plusieurs personnes sont simultanément élues membres d'une autorité de l'Etat où elles ne
 
 peuvent siéger conjointement, le Conseil-exécutif leur fixe un délai pour démissionner; si plus d'une de ces
@@ -740,6 +600,7 @@ personnes ne peut s'y décider, le nom de celle qui sera élue sera déterminé 
 3 Lorsque, en raison de l'élection d'un tiers, un motif d'exclusion survient pour une personne déjà élue,
 
 l'élection la plus récente est invalidée, à moins que l'un des deux élus ne se désiste.
+
 4 Le tirage au sort (1er et 2e al.) est effectué en séance du Conseil-exécutif par les soins de son président.
 
 V. Dispositions finales
@@ -780,3 +641,8 @@ ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; e
 [ACE no 2008 du 3. 12. 2008] et le 1. 1. 2010 (ROB 09–90) [ACE no 1248 du 1. 7. 2009]
 17.11.2008 D
 ROB 09–89; en vigueur dès le 1. 1. 2010
+8.9.2009 D
+ROB 10–54 (art. 17); D sur l'attribution des postes de juges et de procureurs et procureures (DPJP); en
+vigueur dès le 1. 1. 2011
+9.6.2010 D
+ROB 10–53 (art. 15); D sur l'indemnisation des juges à titre accessoire (DInJ); en vigueur dès le 1. 1. 2011
