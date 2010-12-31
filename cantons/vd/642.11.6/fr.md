@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/130069/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2010 (en vigueur)
+Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2011 (en vigueur)
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -73,7 +73,7 @@ la loi annuelle d'impôt.
 
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs par période fiscale ne
 sont pas perçus. La compensation est réservée entre les intérêts en faveur du contribuable et de la collectivité créancière.
-Art. 4 3, 4, 5
+Art. 4 3, 4, 5, 6
 1
 
 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 60ème jour suivant l'aliénation d'un
@@ -87,9 +87,14 @@ immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance 
 1 % l'an dès le 1er janvier 2010.
 
 642.11.6
-2
 
 R. perception des contributions
+
+1bis
+
+L'alinéa 1 s'applique dès le 1er janvier 2011 à l'impôt sur les gains immobiliers des personnes morales (art. 221,
+al. 3 LI).
+2
 
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs ne sont pas perçus.
 
@@ -128,7 +133,7 @@ Art. 9
 
 L'escompte en cas de remboursement d'avances (art. 226, al. 1 LI A) est égal à la moitié de l'intérêt rémunératoire versé sur
 les avances remboursées. Il est au minimum de 20 francs.
-Art. 10 1, 2, 3, 4, 5
+Art. 10 1, 2, 3, 4, 5, 6
 1
 
 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8 % pour l'impôt sur le
@@ -161,6 +166,10 @@ des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 
 Pour le calcul des tranches 2010, il n'y a pas d'indexation se rapportant à la période fiscale 2010 pour l'impôt sur le revenu
 et la fortune.
+9
+
+Pour le calcul des tranches 2011, l'indexation se rapportant à la période fiscale 2011 est de 1% pour l'impôt sur le revenu
+des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 Art. 11 1
 
 …
@@ -172,17 +181,17 @@ Il n'est pas effectué de remboursement inférieur à 20 francs.
 
 Art. 13
 1
-2
 
 La procédure de remise est gratuite.
-
-En cas de demandes manifestement infondées (art. 231, al. 4 LI A), un émolument d'arrêté et d'écritures de 50 à 1'000
-francs peut être mis à la charge du requérant.
 
 Impôts cantonaux sur le revenu et la fortune
 
 642.11.6
 
+2
+
+En cas de demandes manifestement infondées (art. 231, al. 4 LI A), un émolument d'arrêté et d'écritures de 50 à 1'000
+francs peut être mis à la charge du requérant.
 Art. 14
 1
 
@@ -237,7 +246,7 @@ Tableau des modifications ( RPerc )
 642.11.6
 
 en vigueur
-Etat au 01.01.2010
+Etat au 01.01.2011
 
 Règlement concernant la perception des contributions (RPerc)
 
@@ -407,7 +416,11 @@ Alinéa(s)
 1
 8
 
+642.11.6-06
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
@@ -416,10 +429,39 @@ Modification
 Modification
 Introduction
 
+(RA/FAO 28.01.2011)
+
 historique
 historique
 historique
 historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 28.01.2011)
+
+bloc le 19.01.2011
+Actes liés
+Art.
+4
+
+Alinéa(s)
+1bis
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
+10
+
+9
+
+Introduction
+
 historique
 
 642.11.6
