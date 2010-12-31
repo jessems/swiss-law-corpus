@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.100"
 title: "Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41287/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7899"
 format: "pdf"
 ---
@@ -12,693 +12,630 @@ format: "pdf"
 830.100
 
 Gesetz über die Gebäudeversicherung im Kanton
-Graubünden
-Vom Volke angenommen am 12. April 1970 1)
+Graubünden (Gebäudeversicherungsgesetz; GebVG)
+Vom 15. Juni 2010 (Stand 1. Januar 2011)
 
-I.
+Der Grosse Rat des Kantons Graubünden1),
+gestützt auf Art. 31 und 85 Abs. 4 der Kantonsverfassung2),
+nach Einsicht in die Botschaft der Regierung vom 2. März 20103),
+beschliesst:
 
-Gebäudeversicherungsanstalt
-
+1. Allgemeine Bestimmungen
 Art. 1
-Die Gebäudeversicherungsanstalt des Kantons Graubünden ist eine öffent- Rechtsstellung
-lich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Chur.
+Gebäudeversicherung Graubünden
+1
+Die "Gebäudeversicherung Graubünden" (Gebäudeversicherung) ist eine selbständige öffentlich-rechtliche Anstalt mit Sitz in Chur.
 Art. 2
-Die Anstalt versichert die im Kanton gelegenen Gebäude gegen Feuer- Zweck
-und Elementarschaden sowie gegen weitere in diesem Gesetz erwähnte
-Gefahren.
+Zweck und Aufgaben
+1
+Die Gebäude im Kanton sollen umfassend und für eine möglichst günstige Prämie
+gegen Feuer- und Elementarschäden sowie gegen weitere in diesem Gesetz erwähnte
+Gefahren versichert sein.
+2
+Die Versicherungsleistung soll ausreichen, um ein Gebäude nach einem Schadenfall instand zu stellen oder wieder aufzubauen.
+3
+Neben der Versicherungstätigkeit obliegen der Gebäudeversicherung die ihr durch
+Gesetz übertragenen Aufgaben der Verhütung und Bekämpfung von Feuer- und Elementarschäden.
+
+1)
+2)
+3)
+
+GRP 2009/2010, 834
+BR 110.100
+Seite 471
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+830.100
 Art. 3
-1 2)
-Die Regierung übt die Aufsicht über die Anstalt aus. Sie wählt die Or- Organisation
-gane der Anstalt:
-a) die Verwaltungskommission
-b) die Direktion
-c) die Kontrollstelle.
-2 3)
-Die Regierung umschreibt die Befugnisse der Anstaltsorgane, soweit
-sie nicht im Gesetz festgelegt sind. 4)
-3
-Dem Grossen Rat ist jährlich über die Geschäftsführung und die Rechnung der Anstalt Bericht zu erstatten.
-Art. 3a 5)
-Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz bezie- Gleichstellung
-hen sich auf beide Geschlechter, soweit sich aus dem Sinn des Gesetzes der Geschlechter
-nicht etwas anderes ergibt.
-
-1) B vom 8. Juli 1969, 121; GRP 1969/70, 217, 226, 273
-2) Fassung gemäss Volksbeschluss vom 26. November 2000; B vom 14. Dezember
-
-1999, 413; GRP 1999/2000, 939
-3) Fassung gemäss Volksbeschluss vom 26. November 2000; B vom 14. Dezember
-
-1999, 413; GRP 1999/2000, 939
-4) Vgl. RAB zum Gebäudeversicherungsgesetz, BR 830.120
-5) Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-
-1.01.2007
-
+Obligatorium und Monopol
 1
+Alle Gebäude im Kanton sind für die nach diesem Gesetz versicherten Gefahren
+bei der Gebäudeversicherung versichert und dürfen hierfür nicht anderweitig versichert werden.
 
-830.100
-
-Gebäudeversicherungsgesetz
-
-II.
-Obligatorische
-Versicherung
-
-Freiwillige
-Versicherung
-
-Ausschluss von
-der Versicherung
-
-Versicherungspflicht
-
+2. Organisation
 Art. 4
+Aufsicht
 1
-Sämtliche Gebäude im Kanton Graubünden sind bei der Anstalt gemäss
-Artikel 26 zu versichern und dürfen hiefür nicht anderweitig versichert
-werden.
-2 1)
-Die Regierung kann bestimmte Gebäudearten von der Versicherungspflicht ausnehmen. 2)
-3 3)
-Die Regierung umschreibt den Begriff des Gebäudes. 4)
+Die Regierung ist insbesondere zuständig für:
+a)
+Wahl der Mitglieder der Verwaltungskommission und Bezeichnung des Präsidiums;
+b)
+Wahl der Revisionsstelle;
+c)
+Festlegung der Prämien und der Präventionsabgabe der Versicherten an die
+Kosten der Gebäudeversicherung für Massnahmen zur Verhütung und
+Bekämpfung von Schäden auf Antrag der Verwaltungskommission;
+d)
+Festlegung der Grundsätze der Rechnungslegung;
+e)
+Genehmigung des Jahresberichtes und der Jahresrechnung;
+f)
+Genehmigung der Entschädigung der Verwaltungskommission.
+2
+Der Jahresbericht und die Jahresrechnung sind dem Grossen Rat zur Kenntnis zu
+bringen.
 Art. 5
+Organe
 1
-Der Eigentümer kann Gebäude, die von der Versicherungspflicht ausgenommen sind, sowie gebäudeähnliche Objekte bei der Anstalt versichern.
-2 5)
-Das Versicherungsverhältnis kann mit einer Kündigungsfrist von drei
-Monaten auf das Ende eines Monats aufgelöst werden.
-Absatz 3 unverändert.
-3
-Die Bestimmungen dieses Gesetzes gelten sinngemäss auch für die freiwillige Versicherung.
-4 6)
-Die Regierung umschreibt den Begriff der gebäudeähnlichen Objekte. 7)
+Die Organe der Gebäudeversicherung sind:
+a)
+die Verwaltungskommission;
+b)
+die Direktion;
+c)
+die Revisionsstelle.
 Art. 6
+Verwaltungskommission
 1
-Die Anstalt kann Gebäude, die einer besonders grossen Feuer-, Explosions- oder Rauchgefahr oder einer besonders grossen Gefährdung durch
-ein Elementarereignis ausgesetzt sind, solange die Gefährdung besteht,
-ganz oder für einzelne Schadenereignisse von der Versicherung ausschliessen oder nicht in die Versicherung aufnehmen.
+Die Verwaltungskommission besteht aus einer Präsidentin oder einem Präsidenten
+und vier bis sechs weiteren Mitgliedern.
 2
-Ist dem Eigentümer die Beseitigung der besonders grossen Gefahr nicht
-zuzumuten, so versichert die Anstalt das Gebäude auf sein Begehren, jedoch zu höheren Prämienansätzen. Aus wichtigen Gründen kann die Anstalt die Versicherung ablehnen.
-
-1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-2) Siehe Art. 6 RAB zu diesem Gesetz, BR 830.120
-3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-4) Siehe Art. 5 RAB zu diesem Gesetz, BR 830.120
-5) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-6) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-7) Siehe Art. 7 RAB zu diesem Gesetz, BR 830.120
-
+Ihr obliegen insbesondere folgende Geschäfte:
+a)
+strategische Ausrichtung der Gebäudeversicherung;
+b)
+Wahl der Direktorin oder des Direktors, der Stellvertretung und der Abteilungsleitenden;
+c)
+Beaufsichtigung der Geschäftsführung der Direktion;
+d)
+Genehmigung des Budgets und Verabschiedung des Geschäftsberichts und der
+Jahresrechnung zuhanden der Regierung;
+e)
+Erlass von Richtlinien über die Bildung von versicherungstechnischen Rückstellungen und von Rückstellungen für Anlagerisiken;
+f)
+Erlass von Richtlinien über die Ziele und Grundsätze sowie das Verfahren der
+Anlage der Rückstellungen und der Reserven;
 2
-
-1.01.2007
-
-Gebäudeversicherungsgesetz
 
 830.100
+g)
+h)
+i)
 
-Art. 7 1)
-Neubauten, wesentliche Um- und Erneuerungsbauten und der Wiederauf- Beginn der Verbau nach einem erheblichen Teilschaden sind vom Beginn der Bauarbei- sicherungspflicht
-ten an durch den Eigentümer zu versichern.
+Erlass ergänzender Bestimmungen zum Personalgesetz;
+Erlass von ergänzenden Bestimmungen über die Organisation und den Betrieb
+der Gebäudeversicherung;
+Erlass ergänzender Bestimmungen zur Verordnung zum Gebäudeversicherungsgesetz.
+
+Art. 7
+Direktion
+1
+Die Direktion besorgt die laufenden Geschäfte und vollzieht die Beschlüsse der
+übergeordneten Organe.
+2
+Sie vertritt die Gebäudeversicherung nach aussen und ist für alle Geschäfte zuständig, die keinem anderen Organ übertragen sind.
 Art. 8
+Revisionsstelle
 1
-Die Versicherung beginnt, sobald der Antrag für eine Bauzeitversiche- Beginn der
-rung oder die Schätzungsanmeldung bei der Anstalt eingereicht oder der Versicherung
-Post übergeben worden ist.
+Die Revisionsstelle kann aus einer oder mehreren Personen oder aus einer juristi schen Person bestehen.
 2
-Dem Antrag gleichgestellt ist die Eröffnung einer Unterstellungsverfügung der Anstalt.
+Sie prüft, ob die Buchführung und die Jahresrechnung den gesetzlichen Anforderungen entsprechen, und erstattet der Verwaltungskommission und der Regierung
+Bericht.
 Art. 9
+Haftung
 1
-Versicherungspflicht und Versicherung erlöschen im Fall eines Total- Erlöschen von
-Versicherungsschadens oder mit dem Abbruch des Gebäudes.
-pflicht und
-2
-Hat sich der Wert des Gebäudes nach der Schätzung infolge Teilschadens Versicherung
-wesentlich vermindert, so tritt eine verhältnismässige Herabsetzung der
-Versicherungswerte ein.
-3
-Vorbehalten bleibt das Erlöschen der Versicherung wegen Ausschlusses.
+Der Kanton haftet nicht für Verbindlichkeiten der Gebäudeversicherung.
 
-III.
-
-Versicherungswerte
-
+3. Versicherte Gefahren
 Art. 10
-Die Gebäude sind zum Neuwert versichert.
 
-Grundsatz
-
-Art. 11
+Versicherte Gefahren
+1. Feuerversicherung
 1
-Gebäude mit einem Zeitwert von weniger als 50 Prozent des Neuwertes Ausnahmen
-sind zum Zeitwert versichert.
+Die Gebäude sind gegen Schäden versichert, die entstehen durch:
+a)
+Feuer, Rauch, Hitze;
+b)
+Blitzschlag;
+c)
+Explosion;
+d)
+herabstürzende Luftfahrzeuge, Luftfracht und andere Flugkörper, sofern nicht
+Dritte für den Schaden ersatzpflichtig sind; die Rechte der Geschädigten werden in diesem Fall von der Gebäudeversicherung auf eigene Kosten geltend
+gemacht.
 2
-Die Anstalt kann Gebäude von der Neuwertversicherung ausschliessen
-und zum Zeitwert versichern oder in besonderen Fällen mit dem Eigentümer eine anders bemessene feste Versicherung vereinbaren, solange hiefür wichtige Gründe vorliegen.
-3
-Abbruchobjekte sind zum Abbruchwert versichert.
-Art. 12
-1
-Der Eigentümer hat ein Gebäude unverzüglich nach der Vollendung zur Anmeldung zur
-Schätzung
-Schätzung anzumelden.
-2
-Die Eigentümer und die Anstalt können jederzeit auf eigene Kosten die
-Neuschätzung eines Gebäudes verlangen.
-
-1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-
-1.01.2007
-
+Nicht versichert sind Schäden,
+a)
+die durch bestimmungsgemässen Gebrauch oder durch Abnützung der versicherten Gebäude oder Gebäudeteile entstehen;
+b)
+die durch Schleuderbrüche und andere mechanische Betriebseinwirkungen
+verursacht werden;
+c)
+die durch Sprengungen verursacht werden und für die ein Dritter ersatzpflichtig ist.
 3
 
 830.100
+Art. 11
+2. Elementarschadenversicherung
+1
+Die Gebäude sind gegen Schäden versichert, die entstehen durch:
+a)
+Sturmwind;
+b)
+Hagel;
+c)
+Hochwasser und Überschwemmung;
+d)
+Lawinen;
+e)
+Schneedruck;
+f)
+Steinschlag, Erdrutsch und Rüfen.
+2
+Nicht versichert sind Schäden,
+a)
+die nicht auf eine Einwirkung von aussergewöhnlicher Heftigkeit oder die auf
+fortgesetztes Einwirken zurückzuführen sind;
+b)
+die voraussehbar waren und deren Entstehung durch rechtzeitige, zumutbare
+Massnahmen hätten verhindert werden können.
+Art. 12
+Ausgeschlossene Gefahren
+1
+Von der Versicherungsdeckung ausgeschlossen sind Schäden an Gebäuden, die mittelbar oder unmittelbar entstehen durch:
+a)
+Massnahmen oder Übungen der Armee oder des Zivilschutzes;
+b)
+innere Unruhen oder kriegerische Ereignisse;
+c)
+Erdbeben;
+d)
+Meteore;
+e)
+Veränderung der Atomkernstruktur;
+f)
+Wasser aus Stauanlagen.
+2
+Die Regierung kann die Gebäudeversicherung ermächtigen, Verträge oder interkantonale Vereinbarungen abzuschliessen oder andere geeignete Massnahmen zu ergreifen, die es ermöglichen, Schäden infolge von Ereignissen gemäss Absatz 1 gegen
+angemessene Prämie ganz oder teilweise in die Versicherungsdeckung einzubeziehen.
 
-Schätzung
-
-Änderung der
-Baukosten
-
-Gebäudeversicherungsgesetz
-
+4. Gegenstand und Umfang der Versicherung
 Art. 13
+Versicherte Gebäude
 1
-Die Versicherungswerte werden im Schätzungsverfahren ermittelt.
+Gebäude im Sinne dieses Gesetzes sind gedeckte und auf Dauer erstellte Bauwerke
+mit benützbarem Raum.
 2
-Das Verfahren für die Gebäudeschätzungen wird durch eine besondere
-Verordnung des Grossen Rates geregelt. 1)
+Die Regierung bestimmt, welche Gebäudeteile und -einrichtungen mit dem Gebäude versichert sind.
 3
-Die Regierung bestimmt, welche Gebäudeteile und -einrichtungen mit
-dem Gebäude zu versichern sind. 2)
-Art. 14 3)
-Ändern sich die Baukosten seit der letzten Anpassung um mehr als 5 Prozent, so passt die Anstalt den Neuwert und den Zeitwert ohne Schätzung
-für alle Gebäude dem neuen Stand an.
-
-IV.
-Grundsatz
-
-Finanzierung 4)
-
-Art. 15
-1
-Die Anstalt beschafft sich die notwendigen Mittel durch Erhebung von
-Prämien.
-2
-Die Mittel der Anstalt dürfen nur zur Erfüllung ihres Zweckes verwendet
-werden.
-Art. 16
-Die Regierung teilt die Gebäude in Klassen ein und setzt die Prämienansätze fest. 5)
-2
-Die Prämienansätze sind so festzulegen, dass die Prämieneinnahmen unter Berücksichtigung der übrigen Erträge ausreichen, um die Aufwendungen, einschliesslich der notwendigen Abschreibungen und Reservestellungen zu decken und den Reservefonds angemessen zu äufnen.
-
-Prämienansätze
-
-1
-
-Prämienzuschlag
-
-1
-
-Art. 17
-Ist ein Gebäude einer erhöhten Feuer-, Explosions- oder Elementarschadengefahr ausgesetzt, so ist ein Prämienzuschlag zu entrichten.
-2
-Wirkt sich die erhöhte Feuergefahr auf das Nachbargebäude eines Dritten aus, so ist sie im Ansatz der Zuschlagsprämie des Gebäudes zu berücksichtigen, das den Zuschlag begründet.
-1) Siehe GrV über die amtlichen Schätzungen, BR 850.100
-2) Siehe RV über die Abgrenzung zwischen Gebäude- und Mobiliarversicherung,
-
-BR 830.400
-3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-4) Siehe RV über die Finanzierung der Gebäudeversicherung, BR 830.200 sowie
-
-Art. 21 ff RAB zu diesem Gesetz, BR 830.120
-5) Siehe RV über die Finanzierung der Gebäudeversicherung, BR 830.200
+Nicht versichert sind:
+a)
+Alpgebäude, Ställe und Hütten, die ausserhalb von Ortschaften stehen und
+mehr als 100 Meter vom nächsten versicherungspflichtigen Gebäude entfernt
+sind;
 
 4
 
-1.01.2007
-
-Gebäudeversicherungsgesetz
-
-3
-
 830.100
+b)
 
-Der Tarif der Prämienzuschläge wird von der Regierung erlassen. 1)
+Gebäude, die einen von der Regierung festgelegten Mindestwert nicht erreichen.
 
-Art. 18
+Art. 14
+Vereinbarungen
 1
-Der Eigentümer hat der Anstalt jede Gefahrerhöhung, die für die Fest- Gefahrerhöhung
-und -vermindesetzung der Prämie von Bedeutung ist, innert Monatsfrist zu melden.
-rung
+Die Gebäudeversicherung kann gebäudeähnliche Objekte und gemäss Artikel 13 Absatz 3 von der Versicherungspflicht ausgenommene Gebäude gegen die
+Folgen von Feuer- und Elementarschäden versichern.
 2
-Hat der Eigentümer die Gefahrerhöhung nicht angezeigt, so fordert die
-Anstalt die ihr entgangenen Prämien und Prämienzuschläge nach.
+Die Versicherten können mit der Gebäudeversicherung einen Selbstbehalt je Gebäude von maximal zwei Prozent des Gebäudewertes, höchstens jedoch bis zu einem
+von der Regierung bestimmten Betrag, mit Prämienreduktion vereinbaren. Ausgenommen sind Bauzeitversicherungen.
 3
-Bei Gefahrverminderung werden die Prämien und der Prämienzuschlag
-von dem Zeitpunkt an berichtigt, in dem der Eigentümer der Anstalt die
-Änderung schriftlich mitgeteilt hat.
-Art. 19
-Der teilweise Ausschluss von der Versicherung entbindet den Eigentümer Prämien bei
-nicht von der Entrichtung der Prämien. Bei vollem Ausschluss ist die Prä- Ausschluss
-mie noch für ein Jahr zu entrichten, wenn Grundpfandschulden bestehen.
-Art. 20
+Die Gebäudeversicherung kann überdies die Feuerwehreinsatzkosten der Gemeinden versichern und einen Anteil bis zu einem Drittel der Gesamtprämie übernehmen.
+4
+Die Vereinbarungen gemäss den Absätzen 1 bis 3 sind beidseitig kündbar. Im Übrigen gelten für diese die Bestimmungen dieses Gesetzes sinngemäss.
+Art. 15
+Massnahmen bei besonderer Gefährdung
 1
-Besteht die Versicherung nur während eines Teils des Jahres, so sind die Teilprämie
-Prämien nur für diese Zeit geschuldet. Angebrochene Monate werden voll
-berechnet.
+Die Gebäudeversicherung kann bei Neu- und Erweiterungsbauten, bei umfassenden Umbauten sowie bei beträchtlichen Schäden verlangen, dass die betreffenden
+Gebäude mit geeigneten und zumutbaren Massnahmen vor wahrscheinlichen Elementarschadengefahren geschützt werden.
+Art. 16
+Ausschluss von der Versicherung
+1
+Gebäude und Gebäudeteile, die wegen ihres Standortes, ihrer Konstruktion, ihres
+baulichen Zustandes oder der Art ihrer Benützung besonders gefährdet sind, können
+ganz oder für einzelne Gefahren von der Versicherungsdeckung ausgeschlossen werden, solange die Gefährdung besteht.
 2
-Im Schadenfall sind die Prämie und der Prämienzuschlag für das laufende Jahr voll geschuldet.
-Art. 21
-Der Anstalt entgangene oder von ihr zu Unrecht bezogene Prämien und Verjährung der
-Prämienzuschläge werden für das laufende und die vorangegangenen fünf Prämien
-Jahre nachgefordert oder erstattet.
-Art.
-
-22 2)
-
-Art.
-
-23 3)
-
-Art. 24 4)
-Die Anstalt kann Rückversicherungsverträge abschliessen oder sich an ei- Rückversicherung
-ner entsprechenden Institution beteiligen.
-
-1) Siehe RV über die Finanzierung der Gebäudeversicherung, BR 830.200
-2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-
-1.01.2007
+Ist die Beseitigung einer besonderen Gefährdung nicht zumutbar, versichert die Gebäudeversicherung das Gebäude zu höheren Prämienansätzen.
+3
+Wenn sich der Zeitwert eines Gebäudes auf 30 Prozent oder weniger des Neuwerts
+vermindert hat, wird es von einzelnen Elementarschadengefahren ausgeschlossen.
+4
+Bei vollständigem oder teilweisem Ausschluss bleiben die Rechte der Grundpfandgläubigerinnen und Grundpfandgläubiger gemäss Artikel 43 während längstens eines Jahres seit dem Ausschluss gewahrt.
 
 5
 
 830.100
-
-Gebäudeversicherungsgesetz
-
-Reserven
-
-Art. 25 1)
-Die Anstalt hat einen Reservefonds zu äufnen, bis dieser 5 Promille des
-Ersatzwertkapitals erreicht hat.
-
-V.
-Versicherungsfälle
-
-Ausschluss der
-Leistungspflicht
-
-Versicherungsleistungen
-
-Art. 26
+5. Versicherungsverhältnis
+Art. 17
+Beginn und Ende der Versicherung
 1
-Die Anstalt erbringt Versicherungsleistungen, wenn Gebäudeschäden
-entstanden sind durch:
-a) Feuer, Rauch oder Hitze;
-ausgeschlossen sind durch Feuer, Rauch, Hitze und sonstige Energie
-verursachte Schäden, wenn sie bei ordentlichem Gebrauch der versicherten Sache, zur Erfüllung ihres Zweckes oder durch Abnützung
-entstanden sind;
-b) Blitzschlag;
-c) Explosion;
-ausgeschlossen sind Schleuderbrüche und andere kräftemechanische
-Betriebseinwirkungen;
-d) herabstürzende Luftfahrzeuge und andere Flugkörper oder Luftfracht,
-soweit eine gesetzliche oder vertragliche Haftpflicht nicht in Anspruch genommen werden kann;
-die Rechte der Geschädigten gegenüber dem Verursacher werden von
-der Anstalt auf eigene Kosten geltend gemacht;
-e) Sturmwind, Hagel, Hochwasser, Überschwemmung, Lawinen,
-Schneedruck, Steinschlag, Erdrutsch und Rüfen.
-2 2)
-Ausgeschlossen sind Schäden:
-a) die nicht auf eine Einwirkung von aussergewöhnlicher Heftigkeit zurückgehen oder die auf ein abwendbares Einwirken zurückzuführen
-sind;
-b) die voraussehbar waren und deren Entstehen durch rechtzeitige zumutbare Abwehrmassnahmen hätten verhindert werden können.
+Neubauten, wesentliche An-, Aus- und Umbauten von obligatorisch bei der Gebäudeversicherung versicherten Gebäuden sowie wesentliche Erneuerungen solcher Gebäude sind mit der Erteilung der Baubewilligung von Beginn der Bauarbeiten an zu
+steigendem Wert versichert. Gebäudeähnliche Objekte und von der Versicherung
+ausgenommene Gebäude sind mit der Deckungszusage der Gebäudeversicherung
+versichert. Die Gemeinden orientieren die Gebäudeversicherung umgehend über die
+erteilte Baubewilligung.
+2
+Nicht bewilligungspflichtige oder ohne Baubewilligung erstellte Bauten sind mit
+der Deckungszusage der Gebäudeversicherung oder mit der Anmeldung zur amtlichen Schätzung versichert.
 3
-Geht der Schaden sowohl auf das versicherte Ereignis als auch in erheblichem Umfang auf andere Ursachen zurück, so wird er dem versicherten
-Ereignis anteilmässig zugerechnet.
-Art. 27 3)
+Die Versicherung erlischt mit dem Abbruch des Gebäudes oder nach einem Totalschaden.
+4
+Hat sich der Wert des Gebäudes nach der Schätzung infolge Teilschadens wesent lich vermindert, so tritt eine verhältnismässige Herabsetzung des Versicherungswerts
+ein.
+Art. 18
+
+Versicherungswert
+1. Neuwert, Zeitwert, Abbruchwert und feste Versicherungssumme
 1
-Von der Leistungspflicht ausgeschlossen sind:
-a) Schäden an Gebäuden, die unmittelbar oder mittelbar durch Veränderung der Atomkernstruktur, Erdbeben, Meteore, Wasser aus Stauseen,
-1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
+Die Gebäude sind zum Neuwert versichert. Der Neuwert entspricht dem Kostenaufwand, der für die Erstellung eines Gebäudes gleicher Art, gleicher Grösse und
+gleichen Ausbaus am gleichen Standort erforderlich ist.
+2
+Wenn sich der Zeitwert eines Gebäudes um mehr als die Hälfte des Neuwertes ver mindert hat, wird es zum Zeitwert versichert. Der Zeitwert entspricht dem Neuwert,
+abzüglich der technischen Altersentwertung, die zufolge Alter, Abnützung, Witterungseinflüssen, Bauschäden, Baumängel oder anderer Gründe eingetreten ist.
+3
+Gebäude, die zum Abbruch bestimmt oder die wegen Zerfalls nicht mehr benützbar
+sind, werden zum Abbruchwert versichert. Der Abbruchwert entspricht dem Verkaufswert des Baumaterials, soweit dieser die Kosten des Abbruchs übersteigt.
+4
+Die Gebäudeversicherung kann aus wichtigen Gründen ein Gebäude von der Neuwertversicherung ausschliessen und zum Zeitwert versichern oder mit der Eigentümerin beziehungsweise dem Eigentümer eine feste Versicherungssumme vereinbaren.
+Art. 19
+2. Ermittlung
+1
+Das Amt für Schätzungswesen ermittelt im Auftrag der Gebäudeversicherung die
+für die Versicherung massgebenden Daten.
+2
+Die Gebäudeversicherung entschädigt das Amt für Schätzungswesen für die Datenermittlung nach leistungsbezogenen Ansätzen.
 
 6
 
-1.01.2007
-
-Gebäudeversicherungsgesetz
-
 830.100
+3
 
-Massnahmen oder Übungen des Militärs oder von Zivilschutzorganisationen, innere Unruhen oder kriegerische Ereignisse entstanden
-sind;
-b) für die Wiederherstellung verwendbare Gebäudeteile;
-c) Mehrkosten wegen beschleunigter Wiederherstellung aus betrieblichen oder sonstigen Gründen.
-2
-Die Regierung kann die Anstalt ermächtigen, ein Konkordat oder ein Abkommen abzuschliessen oder andere geeignete Massnahmen zu ergreifen,
-die es ermöglichen, Schäden gemäss Absatz 1 ganz oder teilweise in die
-Versicherungsdeckung einzubeziehen oder den Versicherungsbereich der
-Feuer- oder Elementarschadenversicherung gemäss Artikel 26 dieses
-Gesetzes zu verbessern.
-Art. 28
+Die Gebäudeversicherung kann ohne amtliche Schätzung Kleinbauten in die Versicherung aufnehmen sowie bei wertvermehrenden Um- und Erneuerungsbauten bis
+15 Prozent des Neuwertes der letzten amtlichen Schätzung, höchstens jedoch bis zu
+einem von der Regierung bestimmten Betrag, den Versicherungswert neu festlegen.
+Art. 20
+3. Indexierung
 1
-Soweit dieses Gesetz nichts anderes bestimmt, vergütet die Anstalt einen Grundsatz für die
-der
-Gebäudeschaden bei Wiederherstellung auf Grund der letzten Schätzung Bemessung
-Leistungen
-des Gebäudes nach den Grundsätzen der Neuwertversicherung.
+Die Versicherungswerte werden ohne Schätzung jährlich der Entwicklung der Baukosten angepasst.
 2
-Die Versicherungsleistung darf in keinem Fall die wirklichen Kosten der
-Wiederherstellung übersteigen.
-Art. 29
-Bei Schäden an unvollendeten Gebäuden ist die Entschädigungsleistung Unvollendete
-beschränkt auf die zur Zeit des Schadenereignisses vorhandenen Werte, Gebäude
-soweit sie bei der Einschätzung zu berücksichtigen sind.
-Art. 30
+Von der Indexierung ausgenommen sind vereinbarte feste Versicherungssummen
+und Abbruchwerte.
+Art. 21
+Weitergabe von Daten
 1
-Für Gebäude, die zum Zeitwert versichert sind, beschränkt sich die Ent- Sonderfälle
-a) Zeitwertschädigung auf den Zeitwert.
-versicherung
+Die Gemeinden, Grundbuchämter, sowie die kantonalen Amtsstellen sind verpflichtet, der Gebäudeversicherung kostenlos diejenigen gebäudebezogenen Personen-, Grundstücks- und Vermessungsdaten zur Verfügung zu stellen, welche sie für
+die Erfüllung ihrer Aufgaben benötigt.
 2
-Wertverminderungen seit der letzten Schätzung sind zu berücksichtigen.
-Art. 31
-Bei Gebäuden, für die eine andere Versicherungssumme vereinbart wor- b) Vereinbarte
-den ist, beschränkt sich die Entschädigung bei Totalschaden auf die ver- Versicherungssumme
-einbarte Versicherungssumme.
-Art. 32
+Die Gebäudeversicherung teilt den Gemeinden und Grundbuchämtern sowie den
+kantonalen Amtsstellen kostenlos die Daten mit, welche diese für die Erfüllung ihrer
+Aufgaben benötigen.
+3
+Die Gebäudeversicherung macht dem Amt für Schätzungswesen die für die Erfül lung des Auftrags notwendigen Daten mittels Abrufverfahren zugänglich.
+Art. 22
+Obliegenheiten der Versicherten
 1
-Bei Gebäuden, die zum Abbruch bestimmt oder wegen Zerfalls nicht c) Abbruchmehr benützbar sind, beschränkt sich die Entschädigung auf den Abbruch- objekte
-wert.
+Die Versicherten haben der Gebäudeversicherung innert eines Monats jede wesentliche Nutzungsänderung mitzuteilen, die eine Veränderung der Schadengefahr bewirkt.
 2
-Bei Teilschaden an solchen Objekten vergütet die Anstalt höchstens die
-Kosten für eine behelfsmässige Reparatur, wenn sich eine solche lohnt,
-höchstens jedoch den Abbruchwert.
+Sie haben die ihnen zumutbaren Vorkehrungen zur Verhütung von Schäden zu tref fen.
 
-1.01.2007
+6. Finanzierung
+Art. 23
+Grundsatz
+1
+Die Gebäudeversicherung beschafft sich die notwendigen Mittel durch Prämien
+und Präventionsabgaben der Versicherten und sichert ihre Leistungsfähigkeit durch
+Rückstellungen, Reserven und Rückversicherung langfristig ab.
+2
+Die Mittel der Gebäudeversicherung dürfen nur zur Erfüllung ihres Zwecks ver wendet werden.
 
 7
 
 830.100
+Art. 24
 
-Wiederherstellung
-
-Nebenleistungen
-
-Selbstbehalt
-
-Kürzung
-
-Gebäudeversicherungsgesetz
-
-Art. 33
+Prämien und Präventionsabgaben
+1. Bemessungsgrundsätze
 1
-Wird ein Gebäude nicht innerhalb von drei Jahren nach einem Schadenfall ungefähr gleich gross oder für den gleichen Zweck wiederhergestellt,
-so darf die Entschädigung den Zeitwert nicht übersteigen. In begründeten
-Fällen kann die Direktion die Wiederaufbaufrist verlängern.
-2 1)
-Die Regierung umschreibt den Begriff der Wiederherstellung. 2)
-Art. 34
-Die Anstalt vergütet:
-a) 3) notwendige Abbruch- und Räumungskosten, soweit sie das Gebäude
-betreffen, höchstens jedoch 20 Prozent des Versicherungswertes;
-b) die Kosten von Vorkehren, die zum Schutze noch vorhandener Gebäudeteile erforderlich sind; dienen die Vorkehren nicht nur dem
-Schutz der Überreste des Gebäudes oder eines Gebäudeteiles, so vergütet die Anstalt nur die diesem Interesse entsprechenden Kosten;
-c) den Schaden, der bei der Bekämpfung eines Schadenereignisses entstanden ist, soweit er ein versichertes Gebäude betrifft;
-d) den Schaden an anderen Liegenschaftsbestandteilen wie Bäumen,
-Kulturen und Einfriedungen, wenn er bei der Bekämpfung eines
-Schadenereignisses entstanden ist, höchstens jedoch fünf Prozent der
-Entschädigung für das Gebäude.
-Art. 35 4)
-Die Regierung kann Selbstbehalte festsetzen und die Prämien entsprechend ermässigen. 5)
-Art. 36
-1
-Der Eigentümer verliert jeglichen Entschädigungsanspruch, wenn er das
-Schadenereignis vorsätzlich herbeigeführt hat.
+Die Regierung setzt Prämien und Präventionsabgaben nach versicherungstechnischen Grundsätzen und unter Berücksichtigung der Solidarität unter den Versicherten fest.
 2
-Hat der Eigentümer das Ereignis grobfahrlässig herbeigeführt, ist die Anstalt berechtigt, die Entschädigung nach dem Verschulden zu kürzen.
+Prämieneinnahmen und Präventionsabgaben müssen ausreichen, um:
+a)
+die Schäden zu vergüten;
+b)
+die Betriebsaufwendungen einschliesslich der notwendigen Abschreibungen
+und Rückstellungen zu decken;
+c)
+die Kosten der Massnahmen zur Verhütung und Bekämpfung von Schäden zu
+finanzieren;
+d)
+Reserven gemäss Artikel 30 zu äufnen.
 3
-Ist das Ereignis vorsätzlich oder grobfahrlässig von einer Person herbeigeführt worden, die mit dem Eigentümer in häuslicher Gemeinschaft lebt
-oder für deren Handlungen er einstehen muss, und hat sich der Eigentümer in der Beaufsichtigung, durch die Anstellung oder durch die Aufnahme jener Person einer groben Fahrlässigkeit schuldig gemacht, so
-
-1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-2) Siehe Art. 26 - 29 RAB zu diesem Gesetz, BR 830.120
-3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-5) Siehe Art. 31 RAB zu diesem Gesetz, BR 830.120
+Bei gutem Geschäftsgang kann die Regierung Rabatte auf den Prämien gewähren.
+Art. 25
+2. Teilprämien
+1
+Ändert der Versicherungswert eines Gebäudes oder der Prämiensatz oder besteht
+das Versicherungsverhältnis nur während eines Teils des Jahres, sind die Prämie und
+die Präventionsabgabe anteilmässig zu entrichten.
+2
+Im Schadenfall sind die Prämie und die Präventionsabgabe für das ganze laufende
+Jahr geschuldet.
+Art. 26
+3. Prämien bei Ausschluss
+1
+Wird ein Gebäude teilweise nicht versichert oder teilweise oder vollständig von der
+Versicherung ausgeschlossen, ist dennoch die ganze Prämie zu entrichten.
+2
+Beim vollständigen Ausschluss aus der Versicherung sind die Prämie und die Präventionsabgabe noch für ein Jahr ab dem Ausschluss ganz zu entrichten, wenn
+Grundpfandschulden bestehen.
+Art. 27
+4. Sicherung der Prämien
+1
+Die Prämienrechnungen (Prämie und Präventionsabgabe) sind einem vollstreckbaren Urteil im Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
+2
+Für die Prämien und Präventionsabgaben besteht am Grundstück ein gesetzliches
+Pfandrecht im Sinne des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch.
+3
+Die Erwerberin beziehungsweise der Erwerber eines Gebäudes haftet der Gebäudeversicherung für die noch ausstehenden Prämien und Präventionsabgaben solidarisch mit der Veräusserin beziehungsweise dem Veräusserer.
 
 8
 
-1.01.2007
-
-Gebäudeversicherungsgesetz
-
 830.100
-
-kann die Anstalt die Entschädigung nach dem Verschulden des Eigentümers kürzen.
-Art. 37
-Die Regierung setzt die Höhe der Verzinsung der Versicherungsentschä- Verzinsung
-digung fest. 1)
-Art. 38
-Entschädigungsansprüche, die nicht innerhalb von zwei Jahren seit Eintritt Verwirkung
-des Schadenereignisses geltend gemacht werden, sind verwirkt.
-
-VI.
-
-Verfahren im Schadenfall
-
-Art. 39
-Der Eintritt eines Schadens ist unverzüglich zu melden.
-
-Schadenmeldung
-
-Art. 40
+Art. 28
+5. Verjährung
 1
-Der Eigentümer ist verpflichtet, nach Eintritt eines Schadenereignisses Pflicht zur Schadenminderung
-für die Minderung des Schadens zu sorgen.
+Der Gebäudeversicherung entgangene oder von ihr zu Unrecht bezogene Prämien
+und Präventionsabgaben können für das laufende und die vorangegangenen fünf
+Jahre nach- oder zurückgefordert werden.
 2
-Verletzt er diese Pflicht, ist die Anstalt berechtigt, die Entschädigung um
-den Betrag zu kürzen, um den sie sich bei Erfüllung dieser Verpflichtung
-vermindert hätte.
-3
-Die Anstalt hat dem Eigentümer die zur Schadenminderung nicht offenbar unzweckmässig aufgewendeten Kosten auch dann zu vergüten, wenn
-die getroffenen Massnahmen ohne Erfolg geblieben sind.
-Art. 41
+Die Verjährungsfrist beginnt mit der Mitteilung über den Baubeginn, mit der Neuschätzung oder mit der Nutzungsänderung zu laufen.
+Art. 29
+Rückstellungen
 1
-Zur Ermittlung der Schadenursache und der Verantwortlichkeit ist eine Ermittlung der
-Schadenursache
-amtliche Untersuchung durchzuführen.
+Die Gebäudeversicherung bildet für ihre Tätigkeit versicherungstechnische Rückstellungen und für die angelegten Mittel Rückstellungen für Anlagerisiken.
+Art. 30
+Reserven
+1
+Die Gebäudeversicherung äufnet einen Reservefonds, bis dieser fünf Promille des
+versicherten Kapitals erreicht hat.
 2
-Der Anstalt steht das Recht zu, die Untersuchungsakten einzusehen. Das
-Recht auf Einsichtnahme richtet sich nach den Bestimmungen des Gesetzes über die Strafrechtspflege. 2)
-Art. 42
-Die Anstalt schätzt den Schaden auf ihre Kosten.
-Art. 43
-Die Anstalt kann eine Entschädigung ganz oder teilweise ablehnen, wenn
+Sie ist für Anlageinvestitionen dem öffentlichen Submissionsrecht nicht unterstellt.
+Art. 31
+Rückversicherung
+1
+Die Gebäudeversicherung schliesst Rückversicherungsverträge ab, die einen ausreichenden Risikoausgleich bewirken.
+2
+Sie kann sich an entsprechenden Institutionen und an Gefahrengemeinschaften für
+Katastrophenrisiken beteiligen.
+Art. 32
+Berichterstattung
+1
+Die Gebäudeversicherung informiert im Anhang zur Jahresrechnung über die ver sicherungstechnischen Rückstellungen, die Rückstellungen für die Anlagerisiken,
+die Reserven und die Rückversicherungen.
 
-Schadenschätzung
-
-Ablehnungsgründe
-
-1) Vgl. Art. 15 Abs. 2 des Reglementes über die Schadenschätzung und die Verzin-
-
-sung der Versicherungsentschädigung, BR 830.500
-2) BR 350.000
-
-1.01.2007
+7. Schadenfall
+Art. 33
+Obliegenheiten der Geschädigten
+1
+Schäden sind der Gebäudeversicherung unverzüglich nach der Entdeckung zu melden. Verspätet angemeldete Ansprüche werden verweigert oder gekürzt, soweit dadurch die Feststellung des Schadens beeinträchtigt wird. Nicht innert zwei Jahren
+angemeldete Ansprüche sind verwirkt.
+2
+Die Geschädigten sind verpflichtet, für die Minderung des Schadens zu sorgen.
+Wird diese Pflicht schuldhaft verletzt, kann die Gebäudeversicherung ihre Versicherungsleistung kürzen.
 
 9
 
 830.100
-
-Gebäudeversicherungsgesetz
-a)
-b)
-c)
-
-die Schadenmeldung ohne stichhaltige Gründe verspätet oder erst
-nach Behebung des Schadens erfolgt;
-die rechtzeitige Schadenmeldung unterbleibt, um die Feststellung der
-Schadenursache oder der Schadenhöhe zu erschweren oder zu verunmöglichen;
-der Eigentümer ohne Zustimmung der Anstalt am beschädigten Gebäude Veränderungen vornimmt, die nicht zur Schadenminderung
-oder aus polizeilichen Gründen geboten waren.
-
-VII.
-Rückgriff
-
-Rückgriffsrecht
-
-Art. 44
-1
-Schadenersatzansprüche des Eigentümers aus Verschulden Dritter gehen
-auf die Anstalt über, soweit sie Entschädigung leistet.
-2
-Der Eigentümer ist für jede Handlung, durch die er dieses Recht der Anstalt schuldhaft verkürzt, verantwortlich.
 3
-Gegen Personen, die mit dem Eigentümer in häuslicher Gemeinschaft leben oder für deren Handlungen er einstehen muss, besteht kein Rückgriffsrecht, wenn sie den Schaden fahrlässig verursacht haben.
 
-VIII. Rechte der Grundpfandgläubiger
-Sicherung der
-Grundpfandgläubiger
-
-Art. 45
+Am beschädigten Gebäude dürfen ohne Zustimmung der Gebäudeversicherung
+keine wesentlichen Veränderungen vorgenommen werden. Die Entschädigung wird
+verweigert oder gekürzt, soweit dadurch die Feststellung des Schadens beeinträchtigt wird.
+Art. 34
+Ermittlung des Schadens und der Schadenursache
 1
-Gegenüber Grundpfandgläubigern, deren Pfandrecht im Grundbuch eingetragen ist und die nachweisen, dass ihre Forderungen aus dem Vermögen des Eigentümers nicht gedeckt sind, haftet die Anstalt bis zur Höhe
-der Entschädigung.
+Die Gebäudeversicherung ermittelt den Schaden auf eigene Kosten.
 2
-Sie haftet auch, wenn der Eigentümer den Entschädigungsanspruch verliert. Die Leistungen der Anstalt an die Grundpfandgläubiger sind ihr vom
-Eigentümer zu erstatten.
-3
-Bei Ausschluss eines Gebäudes von der Versicherung bleiben die Rechte
-der Grundpfandgläubiger noch während eines Jahres seit Eröffnung des
-Ausschlusses gewahrt.
-4
-Die Rechte der Grundpfandgläubiger nach Artikel 822 des Schweizerischen Zivilgesetzbuches 1) bleiben gewahrt.
+Zur Ermittlung der Brandursache und der Täterschaft ist eine polizeiliche Untersuchung durchzuführen. Der Gebäudeversicherung steht das Recht auf Einsicht in die
+Strafakten zu.
+Art. 35
 
-1) SR 210
+Entschädigung
+1. Grundsätze
+1
+Die Entschädigung darf nicht zu einer Bereicherung der Geschädigten führen.
+2
+Geht ein Schaden sowohl auf ein nach diesem Gesetz versichertes Ereignis als
+auch in erheblichem Umfang auf andere Ursachen zurück, wird er dem versicherten
+Ereignis anteilmässig zugerechnet.
+Art. 36
+2. Wiederherstellung
+1
+Wird ein Gebäude wiederhergestellt, bezahlt die Gebäudeversicherung die tatsächlichen Wiederherstellungskosten, höchstens aber den ermittelten Schadensbetrag bis
+zur Höhe des Versicherungswerts. Wertverminderungen seit der letzten amtlichen
+Schätzung sind zu berücksichtigen.
+Art. 37
+3. Nichtwiederherstellung
+1
+Wird ein Gebäude nicht innert drei Jahren ab dem Schadenereignis am gleichen Ort
+wiederhergestellt, wird der Zeitwert entschädigt; die Gebäudeversicherung kann die
+Frist auf begründetes Gesuch hin verlängern oder einen Wiederaufbau an einem andern Ort innerhalb des Kantons bewilligen.
+2
+Wird ein Gebäude nach einem Schadenfall nicht ungefähr gleich gross und für den
+gleichen Zweck wiederhergestellt, darf die Entschädigung den Zeitwert nicht übersteigen.
+3
+Wenn ein beschädigter Gebäudeteil noch gebrauchstauglich ist, dessen Reparatur
+oder Ersatz aber unverhältnismässig wäre, wird ein Minderwert entschädigt.
+Art. 38
+4. Abbruchobjekte
+1
+Zum Abbruch bestimmte Gebäude werden höchstens zum Abbruchwert entschädigt, auch wenn sie zu einem anderen Wert versichert sind und wiederhergestellt
+werden.
 
 10
 
-1.01.2007
-
-Gebäudeversicherungsgesetz
-
-IX.
-
 830.100
-
-Verhütung und Bekämpfung von Schäden
-
-Art. 46
-Neben der Versicherungstätigkeit obliegen der Anstalt die Feuerpolizei Grundsatz
-und die Massnahmen zur Verhütung und Bekämpfung von Schäden.
-Art. 47 1)
-Der Grosse Rat erlässt Bestimmungen über die Feuerpolizei und das Feu- Brandschutzvorschriften
-erwehrwesen. 2)
-Art. 48
+Art. 39
+5. Nebenleistungen
 1
-An die Verhütung und die Bekämpfung von Schäden leisten jährliche Löschbeitrag
-Beiträge:
-a) der Kanton;
-b) die Anstalt;
-c) die privaten Versicherungsgesellschaften, die im Kanton Fahrnis gegen Feuerschäden versichern.
-2 3)
-Die Regierung setzt den Löschbeitrag des Kantons und der privaten
-Versicherungsgesellschaften, die Verwaltungskommission jenen der Anstalt fest.
-Art. 48a 4)
+Die Gebäudeversicherung vergütet zusätzlich zu den Wiederherstellungskosten:
+a)
+die Abbruch-, Räumungs- und Entsorgungskosten für das Gebäude, höchstens
+jedoch 20 Prozent des Versicherungswertes;
+b)
+die Kosten für Massnahmen zur Schadenminderung, soweit diese nicht offensichtlich unzweckmässig waren;
+c)
+die Kosten der Massnahmen, die zum Schutz noch vorhandener Gebäudeteile
+erforderlich sind;
+d)
+den bei der Bekämpfung eines Schadenereignisses entstandenen Schaden, soweit er ein anderes versichertes Gebäude betrifft;
+e)
+den bei der Bekämpfung eines Schadenereignisses entstandenen Schaden an
+anderen Liegenschaftsbestandteilen wie Bäumen, Kulturen und Einfriedungen, höchstens jedoch 20 Prozent des Versicherungswertes.
+Art. 40
+Allgemeiner Selbstbehalt
 1
-Für die Erteilung feuerpolizeilicher Bewilligungen hat der Bewilligungs- Gebühren und
-Kosten
-nehmer eine kostendeckende Gebühr zu entrichten.
+Bei Elementarschäden tragen die Versicherten einen allgemeinen Selbstbehalt in einem von der Regierung bestimmten Betrag, höchstens jedoch 1000 Franken.
+Art. 41
+Auszahlung
+1
+Die Entschädigung wird bis zur Höhe des Zeitwerts spätestens ausbezahlt, sobald
+der Schaden behoben oder, falls das Gebäude nicht wieder aufgebaut wird, der Schadenplatz geräumt oder eine Strafuntersuchung abgeschlossen ist.
 2
-Die Kosten von anderen Amtshandlungen und von besonderen Leistungen gemäss Feuerpolizeiverordnung 5) und den Ausführungsbestimmungen 6) dazu werden dem Verursacher oder Nutzniesser überbunden.
-
-X.
-
-Rechtspflege
-
-Art.
-
-49 7)
-
-1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-2) BR 838.100
-3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-4) Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-5) BR 838.100
-6) BR 838.150
-7) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-
-1.01.2007
+Weitere Zahlungen erfolgen nach Massgabe des Baufortschrittes.
+3
+Die Regierung bestimmt die zu verzinsende Entschädigung sowie die Höhe und die
+Dauer der Verzinsung der Entschädigung.
+Art. 42
+Verwirkung und Kürzung
+1
+Versicherte, die ein Schadenereignis absichtlich herbeigeführt haben, verlieren jeglichen Entschädigungsanspruch.
+2
+Bei grober Fahrlässigkeit kann die Entschädigung nach Massgabe des Verschuldens um höchstens einen Drittel gekürzt werden.
+Art. 43
+Rechte der Grundpfandgläubigerinnen und Grundpfandgläubiger
+1
+Die Gebäudeversicherung haftet den Grundpfandgläubigerinnen und Grundpfandgläubigern im Schadenfall bis zur Höhe der Entschädigung auch dann, wenn die
+Eigentümerin beziehungsweise der Eigentümer gemäss Artikel 42 des Entschädigungsanspruchs verlustig geht.
+2
+Die Eigentümerin beziehungsweise der Eigentümer hat der Gebäudeversicherung
+die Leistung zurückzuerstatten, die sie den Grundpfandgläubigerinnen beziehungsweise Grundpfandgläubigern gemäss Absatz 1 erbracht hat.
 
 11
 
 830.100
-
-Einsprache
-
-Beschwerde
-
-Strafbestimmungen
-
-Gebäudeversicherungsgesetz
-
-Art. 50 1)
-Gegen Verfügungen der Anstalt kann innert 30 Tagen schriftlich Einsprache erhoben werden. Die Einsprache hat einen Antrag zu enthalten. Die
-Anstalt entscheidet über die Einsprache und teilt den Entscheid dem Einsprecher mit kurzer Begründung schriftlich mit.
-Art. 51 2)
-Einspracheentscheide der Anstalt können innert 30 Tagen seit der Eröffnung an das Verwaltungsgericht weitergezogen werden.
-Art. 51a 3)
+Art. 44
+Regress
 1
-Widerhandlungen gegen dieses Gesetzes werden durch das Departement
-mit Busse bis zu 10 000 Franken geahndet.
+Sind Dritte für den Schaden haftbar, gehen die Schadenersatzansprüche der Versicherten auf die Gebäudeversicherung über, soweit sie Entschädigung geleistet hat.
 2
-Aufgehoben.
-3
-Widerhandlungen gegen die Feuerpolizeiverordnung 4) und gestützt darauf erlassene Vorschriften, Weisungen und Verfügungen werden vom Gemeindevorstand mit Busse bis zu 5000 Franken bestraft.
+Die Versicherten sind der Gebäudeversicherung für jede Handlung verantwortlich,
+welche dieses Regressrecht schmälert.
 
-XI.
-Vollzug 5)
+8. Rechtspflege
+Art. 45
+Einsprache
+1
+Gegen die Verfügungen der Gebäudeversicherung kann innert 30 Tagen seit der
+Mitteilung bei ihr Einsprache erhoben werden.
 
-Schluss- und Übergangsbestimmungen
-
-Art. 52
-1 6)
-Die Regierung erlässt die nötigen Vollzugsbestimmungen zu diesem
-Gesetz. 7)
+9. Schlussbestimmungen
+Art. 46
+Vollzug
+1
+Die Gebäudeversicherung kann in den Bereichen Finanzierung, Abgrenzung zwischen Gebäude- und Fahrhabeversicherung sowie Schadenverhütung und Schadenerledigung ergänzende Bestimmungen zur Verordnung der Regierung erlassen.
+Art. 47
+Übergangsbestimmung
+1
+Die Verpflichtungen der Gebäudeversicherung und der Versicherten richten sich
+nach dem Recht, unter dem sie entstanden sind. Schadenfälle, die sich vor dem Inkrafttreten dieses Gesetzes ereignet haben, werden nach bisherigem Recht erledigt.
 2
-... 8)
-3
-Die Gemeindevorstände können zur Mitwirkung beim Vollzug herangezogen werden.
-Art.
+Das Verfahren richtet sich nach dem neuen Recht.
+Art. 48
 
-53 9)
+Änderung von Erlassen1)
 
-1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-
-(VRG),
-AGS 2006, KA 3326, am 1. Januar 2007 in Kraft getreten.
-2) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
-AGS 2006, KA 3327, am 1. Januar 2007 in Kraft getreten.
-3) Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-4) BR 838.100
-5) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-6) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-7) Siehe RAB zu diesem Gesetz, BR 830.120
-8) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-9) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
+Art. 49
+Aufhebung von Erlassen
+1
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Gebäudeversicherung im Kanton Graubünden vom 12. April 19702) aufgehoben.
+Art. 50
+Referendum, Inkrafttreten
+1
+Dieses Gesetz untersteht dem fakultativen Referendum.
+2
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 3) dieses Gesetzes.
+1)
+2)
+3)
 
 12
 
-1.01.2007
-
-Gebäudeversicherungsgesetz
-
-Art.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+AGS 1970, 374
+Die Referendumsfrist ist am 22. September 2010 unbenutzt abgelaufen. Mit RB vom
+26. Oktober 2010 auf den 1. Januar 2011 in Kraft gesetzt.
 
 830.100
 
-54 1)
+Änderungstabelle - Nach Beschluss
+Beschluss
+15.06.2010
 
-Art. 55
-Vor Inkrafttreten dieses Gesetzes bestehende Gebäude, die nicht schon auf Ausschluss von
-Grund des bisherigen Gesetzes von einzelnen Schadenereignissen ausge- der Versicherung
-schlossen sind, dürfen erst nach Eintritt eines grösseren Schadenereignisses gemäss Artikel 6 von der Elementarschadenversicherung ausgeschlossen werden.
-Art.
+Inkrafttreten
+01.01.2011
 
-56 2)
+Element
+Erlass
 
-Art. 57
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Geset- Inkrafttreten
-zes. 3)
+Änderung
+Erstfassung
 
-1) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 3
-3) Mit RB vom 26. Oktober 1970 auf den 1. Januar 1972 in Kraft gesetzt
-
-1.01.2007
+AGS Fundstelle
+-
 
 13
+
+830.100
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+14
+
+Beschluss
+15.06.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
