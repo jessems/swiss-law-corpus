@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordinanza del 13 novembre 1962 sulle norme della circolazione stradale (ONC)"
 short: "ONC"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20100401-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle norme della circolazione stradale
 741.11
 
 (ONC)1
-del 13 novembre 1962 (Stato 1° aprile 2010)
+del 13 novembre 1962 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoversi 6bis e 7 lettera a, 57 e 106 capoverso 1 della legge
@@ -137,10 +137,6 @@ e.
 
 metamfetamina;
 
-f.
-
-MDEA (metilendiossietilamfetamina); o
-
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 410).
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
@@ -153,13 +149,18 @@ Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 200
 
 Norme di circolazione. O
 
-g.
+f.
 
-741.11
+MDEA (metilendiossietilamfetamina); o
+
+g.
 
 MDMA (metilendiossimetilamfetamina).15
 
+741.11
+
 2bis L’Ufficio federale delle strade (USTRA) emana, d’intesa con gli esperti, direttive
+
 concernenti la prova della presenza delle sostanze di cui al capoverso 2.16
 2ter La presenza attestata di una delle sostanze di cui al capoverso 2 non è sufficiente
 
@@ -205,7 +206,6 @@ a.
 se il veicolo è equipaggiato con un odocronografo analogico, durante il viaggio il conducente può aprirlo per controllarlo e deve farlo se la polizia lo
 richiede. Il detentore mette a disposizione i dischi e le chiavi. Ogni disco è
 adoperato una sola volta; le iscrizioni facoltative non devono rendere difficile la lettura del disco. Il conducente deve portare con sé un numero sufficiente di dischi nuovi;
-
 Nuovo testo giusta il n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005
 (RU 2004 2851).
 Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2851).
@@ -379,7 +379,7 @@ Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5701).
 Introdotto dal n. I dell’O del 20 mag. 1981 (RU 1981 507). Nuovo testo giusta il n. I
 dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
-RS 741.41, allegato 2
+RS 741.41, all. 2
 Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5701).
 Introdotta dal n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
@@ -494,6 +494,12 @@ Velocità massima per certi generi di veicoli
 
 1 La velocità massima è di:
 
+36
+37
+38
+39
+40
+
 a.
 
 80 km/h per:
@@ -525,13 +531,6 @@ d.
 licenza di circolazione non sia ammessa una velocità superiore,
 3. veicoli con ruote metalliche o con gomme piene.40
 
-2 Sulle autostrade e semiautostrade la velocità massima è limitata a 100 km/h per:
-36
-37
-38
-39
-40
-
 Nuovo testo giusta il n. I dell’O del 20 dic. 1989 (RU 1990 66).
 Introdotto dal n. I dell’O del 20 dic. 1989 (RU 1990 66).
 Nuovo testo giusta il n. I dell’O del 20 dic. 1989 (RU 1990 66).
@@ -544,6 +543,8 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 200
 741.11
 
 Circolazione stradale
+
+2 Sulle autostrade e semiautostrade la velocità massima è limitata a 100 km/h per:
 
 a.41 autobus, esclusi gli autobus snodati nonché gli autobus del servizio di linea
 in concessione con posti in piedi autorizzati;
@@ -582,9 +583,7 @@ veicoli aspettino di attraversare la carreggiata.48
 4 Ai pedoni ciechi non accompagnati, che, alzando il bastone bianco, indicano di
 
 voler attraversare la carreggiata, deve sempre essere accordata la precedenza.
-5 Se uno scuolabus, contrassegnato come tale, è fermo con le luci di avvertimento
-
-lampeggianti accese (art. 23 cpv. 3 lett. a), i conducenti possono sorpassarlo sola41
+41
 42
 43
 
@@ -618,7 +617,9 @@ Norme di circolazione. O
 
 741.11
 
-mente ad andatura ridotta e con particolare prudenza; all’occorrenza devono fermarsi.49
+5 Se uno scuolabus, contrassegnato come tale, è fermo con le luci di avvertimento
+
+lampeggianti accese (art. 23 cpv. 3 lett. a), i conducenti possono sorpassarlo solamente ad andatura ridotta e con particolare prudenza; all’occorrenza devono fermarsi.49
 
 Capo secondo: Singole manovre
 Art. 7
@@ -657,7 +658,6 @@ colonna più a destra.
 corsie per una medesima direzione è permesso passare sulla destra di altri veicoli,
 purché questi non si fermino per dare la precedenza ai pedoni o agli utenti di mezzi
 simili a veicoli. 52 È vietato sorpassare a destra con manovre di uscita e di rientro.53
-4 Se veicoli a motore a ruote simmetriche e velocipedi si trovano sulla medesima corsia, i veicoli a motore devono circolare a sinistra e i velocipedi a destra. Sulle corsie
 
 49
 50
@@ -681,6 +681,9 @@ Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 198
 
 Circolazione stradale
 
+4 Se veicoli a motore a ruote simmetriche e velocipedi si trovano sulla medesima cor-
+
+sia, i veicoli a motore devono circolare a sinistra e i velocipedi a destra. Sulle corsie
 che permettono di svoltare a sinistra i ciclisti possono derogare all’obbligo di circolare a destra.54 55
 5 ...56
 
@@ -3655,11 +3658,6 @@ essere rifiutato, salvo qualora, per la natura della merce o per l’urgenza del
 per la lunghezza del percorso o per difficoltà di trasbordo e simili, non si possa
 ragionevolmente pretendere l’uso di un altro mezzo di trasporto.272
 
-3 Entro i limiti del territorio cantonale, l’autorità cantonale può permettere viaggi con
-
-veicoli più larghi, su strade segnalate per una determinata larghezza massima, se le
-condizioni della strada lo permettono.273
-
 265
 266
 
@@ -3669,7 +3667,6 @@ condizioni della strada lo permettono.273
 270
 271
 272
-273
 
 52
 
@@ -3687,13 +3684,15 @@ Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
 Introdotta dal n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5701).
 Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
 (RU 1989 410).
-Nuovo testo giusta il n. I dell’O del 3 dic. 1990, in vigore dal 1° feb. 1991
-(RU 1991 78).
 
 Norme di circolazione. O
 
 741.11
 
+3 Entro i limiti del territorio cantonale, l’autorità cantonale può permettere viaggi con
+
+veicoli più larghi, su strade segnalate per una determinata larghezza massima, se le
+condizioni della strada lo permettono.273
 4 ... 274
 
 Art. 81275
@@ -3734,25 +3733,23 @@ Comportamento nella circolazione
 1 I conducenti devono circolare in modo che gli altri utenti della strada siano distur-
 
 bati il meno possibile. Agli altri veicoli deve essere agevolato l’incrocio e il sorpasso, se necessario fermandosi fuori della carreggiata.
-2 ...280
-3 Per motivi impellenti e alla condizione di prendere le misure di sicurezza suffi-
-
-cienti, i conducenti di veicoli speciali e di trasporti speciali possono derogare alle
-norme della circolazione, come anche agli obblighi indicati mediante segnali o
+273
 274
 275
 276
 277
 278
+279
 
+Nuovo testo giusta il n. I dell’O del 3 dic. 1990, in vigore dal 1° feb. 1991
+(RU 1991 78).
 Abrogato dal n. I dell’O del 30 giu. 2004, con effetto dal 1° gen. 2005 (RU 2004 3519).
 Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2404).
 Nuovo testo della frase giusta il n. II 4 dell’all. 1 dell’O del 19 giu. 1995 concernente le
 esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-279 Abrogato dal n. I dell’O del 30 giu. 2004, con effetto dal 1° gen. 2005 (RU 2004 3519).
-280 Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2101).
+Abrogato dal n. I dell’O del 30 giu. 2004, con effetto dal 1° gen. 2005 (RU 2004 3519).
 
 53
 
@@ -3760,6 +3757,11 @@ esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4
 
 Circolazione stradale
 
+2 ...280
+3 Per motivi impellenti e alla condizione di prendere le misure di sicurezza suffi-
+
+cienti, i conducenti di veicoli speciali e di trasporti speciali possono derogare alle
+norme della circolazione, come anche agli obblighi indicati mediante segnali o
 demarcazioni. La disposizione è applicabile per analogia ai veicoli adibiti alla costruzione, alla manutenzione e alla pulitura della strada.
 
 Capo terzo: Veicoli agricoli
@@ -3813,17 +3815,11 @@ Trasporti per l’esercizio di una azienda agricola
 1 Sono considerati in relazione con l’esercizio di un’azienda agricola i trasporti fra le
 
 diverse parti dell’azienda, segnatamente fra la fattoria e i campi o la foresta.
-2 Sono parimente considerati in relazione con l’esercizio di un’azienda agricola i
 
-seguenti trasporti, se non avvengono per un fornitore o compratore che fa commercio
-di tali merci, le fabbrica e le trasforma a titolo professionale:
-a.
-
+280
 281
 
-i trasporti di merci necessarie per l’esercizio dell’azienda, come i foraggi, lo
-strame, i concimi, le sementi, le macchine e gli apparecchi agricoli o domestici, di mobili e di materiali da costruzione;
-
+Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2101).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4487).
 282 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
@@ -3836,6 +3832,15 @@ Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 200
 Norme di circolazione. O
 
 741.11
+
+2 Sono parimente considerati in relazione con l’esercizio di un’azienda agricola i
+
+seguenti trasporti, se non avvengono per un fornitore o compratore che fa commercio
+di tali merci, le fabbrica e le trasforma a titolo professionale:
+a.
+
+i trasporti di merci necessarie per l’esercizio dell’azienda, come i foraggi, lo
+strame, i concimi, le sementi, le macchine e gli apparecchi agricoli o domestici, di mobili e di materiali da costruzione;
 
 b.
 
@@ -3892,11 +3897,6 @@ i trasporti per aziende non agricole, come la raccolta del latte o di altri prod
 centro, il trasporto di legna per segherie o altri commercianti, il trasporto di
 cereali dal cliente al mulino e la riconsegna dei prodotti macinati;
 
-c.
-
-i trasporti eseguiti per aggiudicazione o in relazione con compiti industriali
-spettanti alle amministrazioni pubbliche, eccettuati i casi previsti nell’articolo 87 capoverso 3.
-
 285
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
@@ -3908,8 +3908,12 @@ dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
 55
 
 741.11
+c.
 
 Circolazione stradale
+
+i trasporti eseguiti per aggiudicazione o in relazione con compiti industriali
+spettanti alle amministrazioni pubbliche, eccettuati i casi previsti nell’articolo 87 capoverso 3.
 
 Art. 89
 
@@ -3950,52 +3954,69 @@ Capo primo: Divieto di circolare la notte e la domenica*
 
 *
 
-...291
-
-Art. 91
-
-Norma
-
-1 È vietato circolare la domenica e i seguenti giorni festivi: Capodanno, Venerdì
-
-Santo, Lunedì di Pasqua, Ascensione, Lunedì di Pentecoste, 1° agosto, Natale e il 26
-di dicembre, se Natale non cade di lunedì o venerdì. Se in un Cantone, o in parte di
-esso, una di queste feste non è osservata, il divieto di circolare non è applicabile.292
 288
 289
 290
+
+...291
 
 Nuovo testo giusta il n. I dell’O del 7 apr. 1982 (RU 1982 531).
 RS 741.31
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4487).
 291 Abrogata dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
-292 Nuovo testo giusta l’art. 4 dell’O del 30 mag. 1994 sulla festa nazionale, in vigore dal
-1° lug. 1994 (RU 1994 1340).
 
 56
 
 Norme di circolazione. O
 
+Art. 91292
+
 741.11
 
-2 È vietato circolare la notte dalle ore 22.00 alle 05.00.293
+Norma
+
+1 È vietato circolare la domenica e i seguenti giorni festivi: Capodanno, Venerdì
+
+Santo, Lunedì di Pasqua, Ascensione, Lunedì di Pentecoste, 1° agosto, Natale e il
+26 di dicembre, se Natale non cade di lunedì o venerdì. Se in un Cantone, o in una
+parte di esso, una di queste feste non è osservata, il divieto di circolare non è applicabile.
+2 È vietato circolare la notte dalle ore 22.00 alle 05.00.
 3 Sono assoggettati al divieto di circolare la notte e la domenica:
-
-a.294 gli autoveicoli pesanti (art. 10 cpv. 2 OETV);
-b.
-
-le trattrici industriali e gli autoveicoli di lavoro;
-
-c.295 gli autoarticolati con un peso autorizzato del convoglio (art. 7 cpv. 6 OETV)
-superiore alle 5 t;
-d.296 i veicoli che trainano un rimorchio con un peso totale autorizzato (art. 7
-cpv. 4 OETV) superiore alle 3,5 t.297
-4 Non sono assoggettati al divieto di circolare la notte e la domenica:
 
 a.
 
-i veicoli adibiti al trasporto delle persone;
+gli autoveicoli pesanti (art. 10 cpv. 2 OETV293);
+
+b.
+
+i trattori industriali e gli autoveicoli di lavoro;
+
+c.
+
+gli autoarticolati con un peso autorizzato del convoglio (art. 7 cpv. 6 OETV)
+superiore a 5 t;
+
+d.
+
+i veicoli che trainano un rimorchio con un peso totale autorizzato (art. 7
+cpv. 4 OETV) superiore a 3,5 t.
+
+Art. 91a294
+
+Eccezioni al divieto
+
+1 Non sono assoggettati al divieto di circolare la notte e la domenica:
+
+292
+293
+294
+295
+296
+
+a.
+
+i veicoli adibiti al trasporto di persone;
 
 b.
 
@@ -4005,147 +4026,121 @@ c.
 
 i veicoli che trainano un semirimorchio il cui interno è adibito ad abitazione;
 
-d.298 i viaggi effettuati dal servizio antincendio, dai servizi della protezione civile,
+d.
+
+i viaggi effettuati dal servizio antincendio, dai servizi della protezione civile,
 dal servizio sanitario, dalla polizia e dall’esercito, nonché i viaggi per azioni
 di soccorso in caso di catastrofe;
-e.299 i trattori industriali, i carri con motore e i carri di lavoro come anche i loro
-rimorchi, nella misura in cui i veicoli siano utilizzati esclusivamente per trasporti agricoli durante le ore di divieto di circolare (art. 86 segg.);300
-f.301 i viaggi effettuati dalla Posta Svizzera nell’ambito del servizio universale che
-le incombe (art. 2 della L del 30 apr. 1997302 sulle poste, LPO); in tali viaggi
-un quarto del volume di carico può essere occupato da merci da trasportare
-che rientrano nel settore dei servizi liberi (art. 9 LPO).
-5 Sono inoltre permessi i viaggi per soccorso in caso di infortuni o panne o in caso di
 
-guasti d’esercizio, segnatamente nelle aziende pubbliche di trasporto e nel traffico
-aereo, nonché i viaggi per interventi nel servizio invernale.303
-6 ...304
+e.
 
-293
-294
-295
-296
-297
-298
-299
-300
-301
-302
-303
-304
+i trattori industriali, i carri con motore e i carri di lavoro, come anche i loro
+rimorchi, nella misura in cui i veicoli siano utilizzati esclusivamente per trasporti agricoli (art. 86–90) durante le ore di divieto di circolare;
 
-Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
-(RU 1989 410).
-Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2404).
-Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2404).
-Introdotto dal n. I dell’O del 22 ott. 1997 (RU 1997 2404).
-Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989
-(RU 1989 410).
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° feb. 2005
-(RU 2004 5055).
-Introdotta dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
-Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2404).
-Introdotta dal n. I dell’O del 27 ott. 2004, in vigore dal 1° feb. 2005 (RU 2004 5055).
+f.
+
+i viaggi effettuati dalla Posta Svizzera nell’ambito del servizio universale che
+le incombe (art. 2 della L del 30 apr. 1997295 sulle poste, LPO);
+
+g.
+
+i trasporti di derrate alimentari (art. 3 della L del 9 ott. 1992296 sulle derrate
+alimentari, LDerr) che non sono surgelate, riscaldate a temperatura ultra alta
+o sterilizzate e la cui data di consumo non supera i 30 giorni;
+
+h.
+
+i trasporti di animali da macello e cavalli da competizione;
+
+i.
+
+i trasporti di fiori recisi;
+
+Nuovo testo giusta il n. I dell'O del 1° ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4569).
+RS 741.41
+Introdotto dal n. I dell'O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
 RS 783.0
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2101).
-Abrogato dal n. I dell’O del 15 nov. 2000 (RU 2000 2883).
+RS 817.0
 
 57
 
 741.11
+j.
 
 Circolazione stradale
 
-7 Chiunque può circolare durante le ore di divieto deve evitare qualsiasi turbamento
+i trasporti di quotidiani con contenuto redazionale e i viaggi riguardanti servizi televisivi d’attualità.
 
-del riposo, ad esempio le manovre inutili.
-Art. 92
+2 Sono inoltre esclusi dal divieto di circolare la notte e la domenica i viaggi per
 
-Eccezioni
+soccorso in caso di infortuni o panne di veicoli o in caso di guasti d’esercizio, segnatamente nelle aziende pubbliche di trasporto e nel traffico aereo, nonché i viaggi per
+interventi del servizio invernale.
+3 Nel caso dei viaggi di cui al capoverso 1 lettere f–j, un quarto del volume di carico
 
-1 Il permesso di circolare la notte e la domenica è concesso solamente per viaggi
+del veicolo può essere occupato da altre merci. Il trasporto può essere preceduto o
+seguito da un viaggio a vuoto della durata di 30 minuti al massimo. Per viaggi a
+vuoto più lunghi e indispensabili è necessario un permesso conformemente
+all’articolo 92 capoverso 1.
+4 Nel caso dei viaggi effettuati durante il divieto di circolare la notte o la domenica è
 
-urgenti che non possono essere evitati mediante altri provvedimenti organizzativi o
-altri mezzi di locomozione.
-2 Il Cantone di stanza del veicolo oppure quello nel quale il viaggio inizia rilascia il
+necessario evitare qualsiasi turbamento del riposo.
+Art. 92297
 
-permesso che è valido in tutta la Svizzera. Tuttavia, la competenza del Cantone di
-stanza decade, se il viaggio non tocca il suo territorio. Per i veicoli della Confederazione, il permesso è rilasciato dall’Ufficio federale; questo può decidere, inoltre,
-circa le domande provenienti dall’estero.
-3 I permessi di circolare la notte, alle condizioni menzionate al capoverso 1, sono
+Trasporti con permessi
 
-rilasciati:
-a.305 per il trasporto di derrate alimentari (art. 3 della L del 9 ott. 1992306 sulle
-derrate alimentari, LDerr), che non sono surgelate, riscaldate a temperatura
-ultra alta o sterilizzate (art. 26 e 27 dell’O del DFI del 23 nov. 2005307 sui
-requisiti igienici, ORI) e la cui data di consumo (art. 11–14 dell’O del DFI
-del 23 nov. 2005308 sulla caratterizzazione e la pubblicità delle derrate alimentari, OCDerr) non supera i 30 giorni;
+1 Per viaggi notturni o domenicali urgenti che non possono essere evitati mediante
+
+altri provvedimenti organizzativi o altri mezzi di locomozione sono rilasciati permessi di circolare la notte e la domenica. Il permesso è rilasciato per il trasporto
+lungo la via più corta e per un viaggio a vuoto, se questo è indispensabile.
+2 I permessi sono rilasciati per le seguenti corse:
+
+a.
+
+per il trasporto di invii postali su mandato della Posta Svizzera e nell’ambito
+del servizio universale che le incombe (art. 2 LPO298);
+
 b.
-
-per il trasporto di animali da macello e cavalli da competizione;
-
-c.
-
-per il trasporto di fiori recisi;
-
-d.
 
 per il trasporto di materiale da circo, materiale per fiere e mercati, strumenti
 d’orchestra, scenari di teatro e simili;
 
-e.309 per il trasporto di quotidiani con contenuto redazionale e di invii postali su
-mandato della Posta Svizzera e nell’ambito del servizio universale che le
-incombe (art. 2 LPO310) come anche per viaggi riguardanti servizi televisivi
-d’attualità;
+c.
 
-305
-306
-307
-308
-309
-310
-311
+per corse destinate a lavori di costruzione e manutenzione di strade e ferrovie, come pure di linee industriali come linee elettriche, idriche, di telecomunicazione;
+
+d.
+
+per spostamenti di veicoli speciali e trasporti speciali che ostacolano la circolazione;
+
+e.
+
+in caso di viaggi per manifestazioni, segnatamente per il trasporto di viveri e
+bevande.
+
+3 Per altri viaggi oltre a quelli di cui al capoverso 2, i permessi sono rilasciati sola-
+
+mente con il consenso dell’USTRA. Se vi è urgenza, il Cantone può permettere, da
+sé, un viaggio indispensabile, informandone l’USTRA.
+4 Il Cantone di stanza oppure quello nel quale il viaggio assoggettato al permesso
+
+inizia rilascia il permesso, che è valido in tutta la Svizzera. La competenza del Cantone di stanza decade se il viaggio non tocca il suo territorio. Per i veicoli della
+Confederazione, il permesso è rilasciato dall’USTRA.
+297
+
+Nuovo testo giusta il n. I dell'O del 1° ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4569).
+298 RS 783.0
 
 58
-
-f.
-
-per corse destinate a lavori di costruzione e manutenzione di strade e ferrovie
-come anche di linee industriali (ad es. linee elettriche, idriche, di telecomunicazione);
-
-g.
-
-per spostamenti di veicoli e trasporti speciali che ostacolano la circolazione.311
-
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2101).
-RS 817.0
-RS 817.024.1
-RS 817.022.21
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° feb. 2005
-(RU 2004 5055).
-RS 783.0
-Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2883).
 
 Norme di circolazione. O
 
 741.11
 
-4 I permessi per circolare la domenica possono essere rilasciati per validi motivi nei
+5 Per ciascun trasporto autorizzato, un quarto del volume di carico del veicolo può
+essere occupato da altre merci.
 
-casi indicati nel capoverso precedente e, inoltre, in caso di viaggi urgenti per manifestazioni, segnatamente per il trasporto di viveri e bevande. Se due giorni consecutivi
-cadono sotto il divieto di circolare la domenica (art. 91 cpv. 1), può essere rilasciato
-un permesso per il trasporto di derrate alimentari il secondo giorno (cpv. 3 lett. a).312
-5 Per altri viaggi, il permesso è rilasciato solamente con il consenso dell’Ufficio
-
-federale. Se vi è urgenza, il Cantone può permettere, da sè, un viaggio indispensabile, informandone l’Ufficio federale.
-6 Il permesso è rilasciato per il trasporto lungo la via più corta e per un viaggio a
-
-vuoto, se questo è indispensabile.313
-7 Per ciascun trasporto autorizzato, un quarto del volume di carico può essere occu-
-
-pato da altre merci.314
 Art. 93
 
 Procedura
@@ -4153,7 +4148,7 @@ Procedura
 1 Possono essere rilasciati permessi unici per uno o più viaggi determinati e permessi
 
 duraturi per un numero indeterminato di viaggi. I permessi duraturi devono essere
-limitati al massimo a 12 mesi.315
+limitati al massimo a 12 mesi.299
 2 Il permesso deve contenere le seguenti indicazioni:
 
 a.
@@ -4164,38 +4159,12 @@ trasporto e l’itinerario;
 b.
 
 nel caso dei permessi duraturi: la natura della merce trasportata, la regione
-interessata e i giorni dei trasporti.316
+interessata e i giorni dei trasporti.300
 
-3 ...317
+3 ...301
 4 Il permesso può essere revocato in ogni momento, segnatamente in caso di abuso o
 
 se il motivo, per il quale è stato rilasciato, decade.
-
-312
-313
-314
-315
-316
-317
-
-Per . introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2883).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2101).
-Introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2101).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2101).
-Abrogato dal n. II 62 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-
-59
-
-741.11
-
-Circolazione stradale
 
 Capo secondo: Manifestazioni sportive
 (art. 52 LCStr)
@@ -4213,9 +4182,26 @@ di eliminare gli avversari danneggiando il loro veicolo (corse di stock-car e si
 le gare d’inseguimento degli aerostati con classificazione in base al tempo impiegato.
 3 L’autorità cantonale può, tuttavia, permettere le gare di velocità con motoveicoli su
 prato, le gare d’abilità su terreno accidentato, le gare di velocità con veicoli speciali
-di 250 cm3 di cilindrata al massimo (ad es. go-kart) e gli slalom automobilistici.318
+di 250 cm3 di cilindrata al massimo (ad es. go-kart) e gli slalom automobilistici.302
 
+299
+
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2101).
+300 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2101).
+301 Abrogato dal n. II 62 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+302 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
+(RU 2005 4487).
+
+59
+
+741.11
 Art. 95
+
+Circolazione stradale
 
 Permessi
 
@@ -4241,23 +4227,12 @@ approntare controlli segreti; eccessi di velocità devono essere adeguatamente c
 Circa l’attestato di assicurazione, cfr. art. 30 e 31 dell’O del 20 nov. 1959
 sull’assicurazione dei veicoli (RS 741.31).
 
-318
-
-Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
-(RU 2005 4487).
-
-60
-
-Norme di circolazione. O
-
-741.11
-
 Capo terzo: Disposizioni penali
 Art. 96
 
 (art. 103 cpv. 1 LCStr)
 
-Chiunque viola le disposizioni della presente ordinanza è punito con la multa319, se
+Chiunque viola le disposizioni della presente ordinanza è punito con la multa303, se
 non è applicabile alcun’altra disposizione penale.
 
 Capo quarto: Disposizioni transitorie e finali
@@ -4269,16 +4244,31 @@ Permessi
 1 Il DATEC può regolamentare dettagli tecnici e emanare istruzioni concernenti
 
 l’esecuzione della presente ordinanza. In casi speciali, l’USTRA può permettere
-deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.320 321
+deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.304 305
 2 Sono riservate le prescrizioni speciali concernenti la circolazione dei veicoli mili-
 
 tari.
-Art. 98322
+303
+
+Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2101).
+304 Nuovo testo del per. giusta il n. 6 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
+(RU 2000 243).
+305 Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
+
+60
+
+Norme di circolazione. O
+
+Art. 98306
+
+741.11
 
 Disposizione transitoria della modifica del 15 maggio 2002
 
 I veicoli già in circolazione che corrispondono alla definizione vigente prima del
-1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV323 e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali
+1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV307 e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali
 fino al 31 dicembre 2003 se provvisti di un contrassegno per velocipedi.
 Art. 99
 
@@ -4288,29 +4278,46 @@ Entrata in vigore; abrogazioni
 1 La presente ordinanza entra in vigore il 1° gennaio 1963.
 2 Alla stessa data entrano in vigore le disposizioni non ancora applicabili della LCStr
 
-e la legge federale del 23 giugno 1961324 che modifica quella sulla circolazione
+e la legge federale del 23 giugno 1961308 che modifica quella sulla circolazione
 stradale. L’articolo 12 della LCStr, è, tuttavia, applicabile ai veicoli a motore e ai
 rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie
 prescrizioni esecutive.
+3 Sono abrogati: la legge federale del 15 marzo 1932309 sulla circolazione degli
 
-319
-320
+autoveicoli e dei velocipedi, tutte le norme della circolazione sinora vigenti e il
+decreto del Consiglio federale del 14 febbraio 1939310 concernente gli autoveicoli
+impiegati pel trasporto di animali vivi.
+4 Le ordinanze ed i decreti emanati dal Consiglio federale in esecuzione della legge
 
-321
-322
-323
-324
+federale del 15 marzo 1932311 sulla circolazione degli autoveicoli e dei velocipedi
+restano in vigore, eccettuate le norme di circolazione ivi contenute, se non sono
+contrarie alla LCStr o alle sue prescrizioni d’esecuzione. Il DATEC allestisce un
+elenco delle disposizioni ancora in vigore.
 
-Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2101).
-Nuovo testo del per. giusta il n. 6 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
-(RU 2000 243).
-Nuovo testo giusta il n. I dell’O del 7 mar. 1994 (RU 1994 816).
+Disposizioni finali della modifica del 25 gennaio 1989312
+Ad art. 3b cpv. 3
+L’obbligo per i ciclomotoristi di portare il casco vige a contare dal 1° gennaio 1990.
+Ad art. 41 cpv. 1 e 1bis
+L’articolo 41 capoversi 1 e 1bis è applicabile dal 1° luglio 1989
+
+306
+307
+308
+309
+310
+311
+312
+
 Abrogato dal n. I dell’O del 10 lug. 1972 (RU 1972 1777). Nuovo testo giusta il n. I
 dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
 RS 741.41
 RS 741.01 art. 33 cpv. 1. e 2 e 49 cpv. 2.
+[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
+1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
+[CS 9 363]
+[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
+1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
+RU 1989 410
 
 61
 
@@ -4318,25 +4325,7 @@ RS 741.01 art. 33 cpv. 1. e 2 e 49 cpv. 2.
 
 Circolazione stradale
 
-3 Sono abrogati: la legge federale del 15 marzo 1932325 sulla circolazione degli
-
-autoveicoli e dei velocipedi, tutte le norme della circolazione sinora vigenti e il
-decreto del Consiglio federale del 14 febbraio 1939326 concernente gli autoveicoli
-impiegati pel trasporto di animali vivi.
-4 Le ordinanze ed i decreti emanati dal Consiglio federale in esecuzione della legge
-
-federale del 15 marzo 1932327 sulla circolazione degli autoveicoli e dei velocipedi
-restano in vigore, eccettuate le norme di circolazione ivi contenute, se non sono
-contrarie alla LCStr o alle sue prescrizioni d’esecuzione. Il DATEC allestisce un
-elenco delle disposizioni ancora in vigore.
-
-Disposizioni finali della modifica del 25 gennaio 1989328
-Ad art. 3b cpv. 3
-L’obbligo per i ciclomotoristi di portare il casco vige a contare dal 1° gennaio 1990.
-Ad art. 41 cpv. 1 e 1bis
-L’articolo 41 capoversi 1 e 1bis è applicabile dal 1° luglio 1989
-
-Disposizioni finali della modifica del 22 dicembre 1993329
+Disposizioni finali della modifica del 22 dicembre 1993313
 Ad art. 59a
 1 Il detentore di ogni autoveicolo immatricolato innanzi il 1° luglio 1994 ed equi-
 
@@ -4351,47 +4340,38 @@ fare effettuare il primo servizio di manutenzione del sistema antinquinamento en
 1° luglio 1995.
 3 Per i veicoli esonerati dall’omologazione e immatricolati innanzi il 1° marzo 1995
 
-in virtù dell’esame singolo, la misurazione del fumo può essere effettuata conforme-
-
-325
-326
-327
-328
-329
-
-62
-
-[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
-1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
-[CS 9 363]
-[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
-1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
-RU 1989 410
-RU 1994 167
-
-Norme di circolazione. O
-
-741.11
-
-mente all’allegato 3 dell’O del 27 agosto 1969 concernente la costruzione e
-l’equipaggiamento dei veicoli stradali330 previgente.
+in virtù dell’esame singolo, la misurazione del fumo può essere effettuata conformemente all’allegato 3 dell’O del 27 agosto 1969 concernente la costruzione e
+l’equipaggiamento dei veicoli stradali314 previgente.
 4 Per i veicoli messi in circolazione la prima volta tra il 1° luglio 1994 e il 28 feb-
 
 braio 1995 è possibile rinunciare a una misurazione del fumo in occasione dei controlli successivi dei gas di scarico innanzi la prima messa in circolazione.
 
-Disposizione finale della modifica del 22 ottobre 1997331
+Disposizione finale della modifica del 22 ottobre 1997315
 Gli abiti, giusta l’articolo 48 capoverso 3 ONC, che non sono conformi alla norma
 svizzera SN 640 710 possono ancora essere usati fino al 31 dicembre 2000.
 
-330
+313
+314
 
+RU 1994 167
 [RU 1969 839, 1972 1781, 1975 541 n. II 2, 1976 2611 2867, 1979 1922,
 1981 572 art. 72 n. 3, 1982 495 531 n. II 1107, 1983 627 art. 88 n. 1, 1984 1338,
 1985 608 620 art. 36 cpv. 1, 1986 1833, 1988 876, 1989 410 n. II 2 1195, 1991 78 n. III,
 1992 536, 1993 2062, 1994 167 n. II 214 n. I, II 816 n. II 3 1326. RU 1995 4425 all. 1 n. I
 lett. a]. Vedi ora l’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli
 stradali (RS 741.41).
-331 RU 1997 2404
+315 RU 1997 2404
+
+62
+
+Norme di circolazione. O
+
+741.11
+Allegato I316
+
+316
+
+Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
 
 63
 
@@ -4399,29 +4379,11 @@ stradali (RS 741.41).
 
 Circolazione stradale
 
-Allegato I332
+Allegato II317
 
-332
+317
 
 64
 
-Abrogato dal n. I dell’O del 7 mar. 1994 (RU 1994 816).
-
-741.11
-
-Norme di circolazione. O
-
-Allegato II333
-
-333
-
 Abrogato dall’art. 72 n. 2 dell’O del 27 mag. 1981 sulla protezione degli animali
 [RU 1981 572].
-
-65
-
-741.11
-
-66
-
-Circolazione stradale
