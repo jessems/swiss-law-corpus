@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20081212-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 3
 142.314
 
 (Asylverordnung 3, AsylV 3)
-vom 11. August 1999 (Stand am 12. Dezember 2008)
+vom 11. August 1999 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -33,44 +33,42 @@ chenden Bestimmungen vorsehen.
 Art. 1a3
 
 Informationssysteme
-(Art. 96 AsylG; Art. 31 AuG4 und Art. 9 Abs. 2 Bst. a BGIAA5)
+(Art. 96 und 99a–102 AsylG; Art. 2 BGIAA4)
 
-Das Bundesamt für Migration (BFM) betreibt zur Erfüllung seiner gesetzlichen Aufgaben folgende Informationssysteme:
+Das Bundesamt für Migration (BFM) betreibt zur Erfüllung seiner gesetzlichen
+Aufgaben folgende Informationssysteme:
 a.
 
-Datenbank Artis;
+Zentrales Migrationsinformationssystem (ZEMIS) nach der ZEMIS-Verordnung vom 12. April 20065;
 
 b.
 
-Geschäftsverwaltung Darlehen;
+Datenbank Artis;
 
 c.
 
-Gerichtsdokumentation Türkei;
+Geschäftsverwaltung Darlehen;
 
 d.
 
-Datenbank Finanzierung Asyl (Finasi);
+Gerichtsdokumentation Türkei;
 
 e.
 
-Datenbank Medizinalfälle;
+Datenbank Finanzierung Asyl (Finasi);
 
 f.
 
-Datenbank individuelle Rückkehrhilfe;
+Datenbank Medizinalfälle;
 
 g.
 
-Datenbank LINGUA.
+Datenbank individuelle Rückkehrhilfe;
 
-Art. 1b6
+h.
 
-Datenbank Artis
+Datenbank LINGUA;
 
-1 In der Datenbank Artis werden Dokumente mit Informationen über die Herkunfts-
-
-länder der Asylsuchenden erfasst.
 AS 1999 2351
 1
 SR 142.31
@@ -78,15 +76,13 @@ SR 142.31
 Fassung gemäss Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
 3
-Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
+Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin)
+(AS 2008 5421). Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit
+1. Jan. 2011 (AS 2010 5775).
 4
-BG vom 16. Dez. 2005 über die Ausländerinnen und Ausländer (SR 142.20).
+BG vom 20. Juni 2003 über das Informationssystem für den Ausländer- und den Asylbereich (SR 142.51)
 5
-BG vom 20. Juni 2003 über das Informationssystem für den Ausländer- und den Asylbereich (SR 142.51).
-6
-Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
+SR 142.513
 
 1
 
@@ -94,6 +90,22 @@ Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kra
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+i.
+
+Informationssystem der Empfangs- und Verfahrenszentren und der Unterkünfte an den Flughäfen (MIDES);
+
+j.
+
+Informationssystem AURORA nach Artikel 12 der Verordnung vom
+11. August 19996 über den Vollzug der Weg- und Ausweisung von ausländischen Personen.
+
+Art. 1b7
+
+Datenbank Artis
+
+1 In der Datenbank Artis werden Dokumente mit Informationen über die Herkunfts-
+
+länder der Asylsuchenden erfasst.
 2 Es werden keine besonders schützenswerten Personendaten und Persönlichkeits-
 
 profile gespeichert. Enthält ein nicht aus öffentlicher Quelle stammendes Dokument
@@ -118,7 +130,7 @@ c.
 
 Partnerbehörden ausländischer Staaten sowie internationalen Organisationen, mit denen die Schweiz einen institutionalisierten Austausch von Länderinformationen pflegt.
 
-Art. 1c7
+Art. 1c8
 
 Geschäftsverwaltung Darlehen
 
@@ -130,7 +142,7 @@ gewährten Darlehen verwaltet.
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des BFM, die mit
 der Darlehensverwaltung befasst sind.
 
-Art. 1d8
+Art. 1d9
 
 Gerichtsdokumentation Türkei
 
@@ -140,38 +152,35 @@ suchenden eingereichten und als echt befundenen türkischen Gerichtsdokumenten.
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des BFM, die auf
 
 die Analyse von Gerichtsdokumenten spezialisiert sind.
-Art. 1e9
+6
+7
+8
+9
+
+2
+
+SR 142.281
+Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+
+Asylverordnung 3
+
+Art. 1e10
+
+142.314
 
 Datenbank Finanzierung Asyl (Finasi)
 
 1 In der Datenbank Finasi werden die Daten erfasst, die zur Auszahlung der Pau-
 
 schalen nach den Artikeln 20, 22, 24, 26, 28 und 31 der Asylverordnung 2 vom
-11. August 199910 (AsylV 2) und Artikel 18 der Verordnung vom 24. Oktober
-200711 über die Integration von Ausländerinnen und Ausländern (VIntA) benötigt
+11. August 199911 (AsylV 2) und Artikel 18 der Verordnung vom 24. Oktober
+200712 über die Integration von Ausländerinnen und Ausländern (VIntA) benötigt
 werden.
-
-7
-8
-9
-10
-11
-
-2
-
-Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-SR 142.312
-SR 142.205
-
-Asylverordnung 3
-
-142.314
-
 2 Sie enthält folgende Personendaten von Flüchtlingen, vorläufig aufgenommenen
 
 Flüchtlingen und Staatenlosen: Name, Vorname, Geburtsdatum, Staatsangehörigkeit, Erwerbstätigkeit und Personennummer.
@@ -181,18 +190,17 @@ werden die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten gelöscht
 4 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des BFM, die mit
 
 der Auszahlung der Pauschalen befasst sind.
-Art. 1f12
+Art. 1f13
 
 Datenbank Medizinalfälle
 
 1 In der Datenbank Medizinalfälle werden Sachverhalt und Entscheid bei Medizinal-
 
-fällen gesammelt. Dadurch soll ein einheitlicher Umgang mit Medizinalfällen
-erleichtert werden.
+fällen gesammelt. Dadurch soll ein einheitlicher Umgang mit Medizinalfällen erleichtert werden.
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des BFM, die mit
 Medizinalfällen befasst sind.
 
-Art. 1g13
+Art. 1g14
 
 Datenbank individuelle Rückkehrhilfe
 
@@ -202,7 +210,7 @@ Asylsuchende ausbezahlten individuellen Rückkehrhilfe erfasst.
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des BFM, die mit
 
 der Kontrolle und der Auswertung der individuellen Rückkehrhilfe befasst sind.
-Art. 1h14
+Art. 1h15
 
 Datenbank LINGUA
 
@@ -212,15 +220,8 @@ sowie der Asylsuchenden, von denen ein LINGUA-Gutachten erstellt wird, gespeiche
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des BFM, die in
 
 der Fachstelle LINGUA beschäftigt sind.
-Art. 215
-
-Verbot der Datenbekanntgabe
-(Art. 97 Abs. 1 und 2 AsylG)
-
-Behörden des Bundes und der Kantone, die Daten von sich in der Schweiz befindenden Asylsuchenden, anerkannten Flüchtlingen und Schutzbedürftigen an deren
-Heimat- oder Herkunftsstaat bekannt zu geben beabsichtigen, haben sich vorgängig
-beim BFM zu vergewissern, dass in erster Instanz das Asylgesuch abgelehnt oder
-
+10
+11
 12
 13
 14
@@ -228,19 +229,43 @@ beim BFM zu vergewissern, dass in erster Instanz das Asylgesuch abgelehnt oder
 
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
+SR 142.312
+SR 142.205
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5611).
+Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
 
 3
 
 142.314
+Art. 1i16
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+Informationssystem MIDES
+(Art. 99a Abs. 3, 99b, 99c und 99d Abs. 1 AsylG)
+
+1 MIDES dient der Bearbeitung von Personendaten von Asylsuchenden und Schutz-
+
+bedürftigen.
+2 Im Anhang 5 werden die in MIDES enthaltenen Daten abschliessend aufgeführt
+
+und der Umfang des Zugriffs sowie die Berechtigung zur Datenbearbeitung festgelegt.
+3 Das BFM legt in einem Bearbeitungsreglement insbesondere die organisatorischen
+
+und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten fest und regelt
+die automatische Protokollierung der Datenbearbeitung und die Datensicherheit.
+Art. 217
+
+Verbot der Datenbekanntgabe
+(Art. 97 Abs. 1 und 2 AsylG)
+
+Behörden des Bundes und der Kantone, die Daten von sich in der Schweiz befindenden Asylsuchenden, anerkannten Flüchtlingen und Schutzbedürftigen an deren
+Heimat- oder Herkunftsstaat bekannt zu geben beabsichtigen, haben sich vorgängig
+beim BFM zu vergewissern, dass in erster Instanz das Asylgesuch abgelehnt oder
 ein Nichteintretensentscheid verfügt wurde oder dass durch die Bekanntgabe weder
 die betroffene Person noch deren Angehörige gefährdet werden.
 Art. 3
@@ -251,16 +276,36 @@ Datenbekanntgabe zwecks Beschaffung von Reisepapieren
 Ist es für den Vollzug einer Wegweisung notwendig, dem Heimat- oder Herkunftsstaat die Fingerabdrücke der betroffenen Person weiterzugeben, so darf aus dieser
 Weitergabe nicht erkenntlich sein, dass die betroffene Person in der Schweiz ein
 Asylgesuch eingereicht hat.
-Art. 416
+Art. 418
 
 Zusammenarbeit mit Strafverfolgungsbehörden
 (Art. 98a AsylG)
 
 Das BFM übermittelt den zuständigen Strafverfolgungsbehörden Informationen und
 Beweismittel, wenn ernsthafte Gründe für den Verdacht auf ein Verbrechen nach
-Artikel 1 Abschnitt F Buchstaben a und c des Abkommens vom 28. Juli 195117 über
+Artikel 1 Abschnitt F Buchstaben a und c des Abkommens vom 28. Juli 195119 über
 die Rechtsstellung der Flüchtlinge bestehen.
-Art. 518
+
+16
+17
+18
+19
+
+4
+
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5775).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5611).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5611).
+SR 0.142.30
+
+142.314
+
+Asylverordnung 3
+
+Art. 520
 
 Biometrische Daten
 (Art. 98b AsylG)
@@ -278,12 +323,12 @@ Fotos.
 
 2 Der Zugriff auf die Daten nach Absatz 1 ist in Anhang 1 der Verordnung vom
 
-12. April 200619 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) geregelt. Die biometrischen Daten sind im AFIS-System gespeichert. Dieses
+12. April 200621 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) geregelt. Die biometrischen Daten sind im AFIS-System gespeichert. Dieses
 enthält keine Angaben zur Person der Betroffenen.
-Art. 620
+Art. 622
 
 Abnahme und Auswertung von biometrischen Daten
-(Art. 99 AsylG und Art. 13 Abs. 2 BGIAA21)
+(Art. 99 AsylG und Art. 13 Abs. 2 BGIAA23)
 
 1 Von Kindern unter 14 Jahren in Begleitung eines Elternteils werden keine bio-
 
@@ -291,31 +336,6 @@ metrischen Daten erhoben.
 2 Von unbegleiteten Kindern unter 14 Jahren werden nur biometrische Daten erho-
 
 ben, wenn deren Auswertung Rückschlüsse auf ihre Identität zulässt.
-16
-17
-18
-19
-20
-
-21
-
-4
-
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5611).
-SR 0.142.30
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5611).
-SR 142.513
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem (SR 142.513). Fassung gemäss Ziff. I der V vom
-24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5611).
-SR 142.51
-
-Asylverordnung 3
-
-142.314
-
 3 Bei Gesuchen aus dem Ausland, an der Grenze, an den Flughäfen und in den
 
 Kantonen sind die biometrische Daten von den dort zuständigen Behörden zu erstellen.
@@ -338,19 +358,32 @@ dürfen von den Polizeistellen nur mit Zustimmung des BFM an ausländische Behö
 
 denjenigen des BFM überein, so entscheidet dieses nach Artikel 97 Absatz 1 des
 AsylG, ob die Weiterleitung der Ergebnisse an ausländische Behörden zulässig ist.
-Art. 6a22
+
+20
+21
+22
+23
+
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5611).
+SR 142.513
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5611).
+SR 142.51
+
+5
+
+142.314
+Art. 6a24
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Bekanntgabe von Personendaten an einen Staat, der durch
 keines der Dublin-Assoziierungsabkommen gebunden ist
 (Art. 102c Abs. 3 und 4 AsylG)
 
-Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 102c
-Absatz 3 AsylG liegt vor, wenn hinreichende Garantien sich insbesondere aus
-entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten
-und ihrer Bearbeitung Folgendes gewährleisten:
-
-22
-
+Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 102c Absatz 3 AsylG liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und ihrer
+Bearbeitung Folgendes gewährleisten:
 a.
 
 Die Grundsätze der Rechtmässigkeit, von Treu und Glauben der Datenbearbeitung sowie der Richtigkeit der Daten werden beachtet.
@@ -388,14 +421,6 @@ i.
 
 Die betroffene Person hat ein Recht auf Auskunft über die sie betreffenden
 Daten.
-Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-
-5
-
-142.314
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 j.
 
@@ -406,7 +431,7 @@ k.
 Die betroffene Person hat das Recht, eine unabhängige Behörde anzurufen,
 wenn sie der Auffassung ist, die Bearbeitung ihrer Daten sei unzulässig.
 
-Art. 7–823
+Art. 7–825
 Art. 9
 
 Bekanntgabe im Einzelfall
@@ -420,7 +445,22 @@ zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 nahmsweise kann die Adresse bekannt gegeben werden, wenn die um Auskunft
 ersuchende Person nachweist, dass sie diese zur Durchsetzung von bestehenden
 Rechtsansprüchen oder zur Wahrnehmung anderer schutzwürdiger Interessen benötigt.
+
+24
+25
+
+6
+
+Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
+
+Asylverordnung 3
+
 Art. 10
+
+142.314
 
 Bekanntgabe von Listen
 
@@ -431,7 +471,7 @@ Erfüllung ihrer gesetzlichen Aufgaben benötigen und die Bearbeitung durch die
 ersuchende Behörde mit dem Bearbeitungszweck nach dem Gesetz vereinbar ist.
 2 Die Abgabe von Listen mit Personendaten an Privatpersonen ist nicht zulässig.
 
-Art. 1124
+Art. 1126
 Art. 12
 
 Datensicherheit
@@ -440,33 +480,13 @@ Datensicherheit
 
 organisatorischen und technischen Massnahmen gegen Verlust, Verfälschung,
 Zerstörung und unbefugtes Bearbeiten der Daten.
-2 …25
+2 …27
 3 Beim Transport oder bei der Weitergabe von Personendaten ist sicherzustellen,
 
 dass diese nicht unbefugt gelesen, kopiert, verändert oder gelöscht werden können.
-4–5 …26
-
-23
-24
-25
-26
-
-6
-
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
-
-Asylverordnung 3
+4–5 …28
 
 Art. 13
-
-142.314
 
 Archivierung
 
@@ -477,7 +497,7 @@ Art. 14
 
 Statistik, Planung und Forschung
 
-1 …27
+1 …29
 2 Das BFM kann Personendaten zu Forschungs- oder Planungszwecken Behörden,
 
 Universitäten und deren Instituten sowie privaten Organisationen bekannt geben.
@@ -490,11 +510,19 @@ Art. 15
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
-
+26
 27
+28
+29
 
 Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
 
 7
 
@@ -502,14 +530,14 @@ Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Anhänge 1 und 228
+Anhänge 1 und 230
 
-28
+30
 
 8
 
 Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
 
 Asylverordnung 3
 
@@ -517,83 +545,54 @@ Asylverordnung 3
 Anhang 3
 
 Änderung bisherigen Rechts
-Die AUPER-Verordnung vom 18. November 199229 wird wie folgt
-geändert:
-Ingress
-…
-Art. 2 Abs. 2
-…
-Art. 3
-…
-Art. 5
-…
-Art. 6 Abs. 2
-…
-Art. 7 Bst. a und f
-Aufgehoben
-Art. 8 Abs. 1 zweiter Satz, 2 erster Satz, 3 und 4
-…
-4 Aufgehoben
+…31
 
-Art. 9 Abs. 2, 10 und 15–17
-Aufgehoben
-Art. 18
-…
+31
 
-29
-
-[AS 1992 2425, 1994 2880, 1999 2351 Anhang 3, 2000 1227 Anhang Ziff. II 2 2937,
-2003 4333, 2004 4813 Anhang 3 Ziff. 6, 2006 1945 Anhang 3 Ziff. 6]
+Die Änderungen können unter AS 1999 2351 konsultiert werden.
 
 9
 
 142.314
-Anhang 1
-…
-Anhang 2
-Aufgehoben
-
-10
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Asylverordnung 3
-
-142.314
-Anhang 430
+Anhang 432
 (Art. 1 Abs. 2)
 
 Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-30
-31
 32
 33
 34
+35
+36
+
+10
 
 a.
 
-Abkommen vom 26. Oktober 200431 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 200433 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 200432 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200434 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 200833 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
+Protokoll vom 28. Februar 200835 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
 und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
 Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 200834 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
+Protokoll vom 28. Februar 200836 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
@@ -605,10 +604,1576 @@ SR 0.360.598.1
 SR 0.142.393.141
 SR 0.142.395.141; noch nicht publiziert.
 
+Asylverordnung 3
+
+142.314
+Anhang 537
+(Art. 1i)
+
+Umfang des Zugriffs und Berechtigung zur Datenbearbeitung
+im Informationssystem MIDES
+Zeichenerklärung
+Zugriffsstufen:
+A:
+
+Anfragen online
+
+B:
+
+Bearbeiten
+
+Leer:
+
+kein Zugriff
+
+Organisationseinheiten:
+AFIS:
+
+Externe Mitarbeitende, die mit AFIS-Lifescan arbeiten
+
+Betreuung:
+
+Externe Mitarbeitende Bereich Betreuung
+
+BFM:
+
+Bundesamt für Migration
+
+– I:
+
+Superuser
+
+– II:
+
+Sekretariat
+
+– III:
+
+Leitung Empfangs- und Verfahrenszentren (EVZ)
+
+– IV:
+
+Verteilbüro
+
+– V:
+
+Zentrale EVZ
+
+– VI:
+
+Sachbearbeiter/innen im Asylbereich
+
+– VII:
+
+Bereich Datenaustausch und Identifikation
+
+– VIII:
+
+Bereich Sachdatenerfassung und Datenpflege
+
+– IX:
+
+Bereich Sprachanalysen
+
+Flupo:
+
+Flughafenpolizei
+
+Sicherheit:
+
+Externe Mitarbeitende Bereich Sicherheit
+
+37
+
+Eingefügt durch Ziff. II der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5775).
+
 11
+
+12
+
+1. Stammdaten
+Name
+Vorname
+ZEMIS-Nummer
+MIDES-Personennummer
+Asyl-Dossiernummer
+Asylkategorie - Status
+Persönliche Kontrollnummer (PCN)
+Identifikationsart
+Dublin-Code
+Geburtsdatum
+Geschlecht
+Nationalität
+Sprache
+zweite Sprache
+Zivilstand
+Rechtsvertreter/in
+Vertrauensperson
+
+MIDES-Datenfelder
+
+Datenkatalog MIDES
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII IX
+
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+A
+A
+A
+B
+A
+B
+A
+B
+B
+B
+B
+B
+B
+A
+A
+
+B
+B
+A
+A
+A
+B
+A
+A
+A
+B
+B
+B
+B
+B
+B
+A
+A
+
+Sicherheit
+
+Flupo
+
+III
+
+I
+
+II
+
+BFM-Partner
+
+BFM
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+Betreuung
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+AFIS
 
 142.314
 
-12
+B
+B
+B
+B
+B
+B
+B
+
+Eintritt
+Eintrittsdatum EVZ
+Datum des Asylgesuchs (Eröffnung Verfahren)
+Provisorischer Eintritt
+
+Transfer
+Vorgesehen für Transfer
+Transfer erfolgt
+Standort vor Transfer
+Transferdatum
+
+B
+B
+B
+B
+B
+
+B
+B
+
+13
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII IX
+
+B
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+
+B
+B
+A
+B
+B
+
+Sicherheit
+
+BFM-Partner
+III
+
+Flupo
+
+II
+
+BFM
+I
+
+Voreintritt
+Voreintrittsdatum
+Rückmeldedatum bei Voreintritt
+
+2. Unterbringung
+
+Personenart (Hauptperson/Nebenperson)
+Beziehungsart
+Personenstatus
+Status Daktyloskopierung
+Status Grenzsanitarische Massnahmen
+
+MIDES-Datenfelder
+
+Asylverordnung 3
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+B
+
+Betreuung
+
+A
+A
+A
+B
+A
+
+AFIS
+
+142.314
+
+14
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+Austritt
+Austrittsdatum
+Bemerkung an Kanton
+Austrittskanton
+Ankunftszeit Kanton
+
+B
+
+B
+
+B
+
+Verschwinden
+Datum des Verschwindens
+
+B
+B
+
+B
+
+B
+B
+
+3. Geschäfte
+Erfassender Sachbearbeiter/erfassende Sachbearbeiterin
+(Angabe Identifikationsnummer/Kürzel)
+Zuständiger Sachbearbeiter/zuständige Sachbearbeiterin
+Geschäftsart
+Datum Eröffnung des Geschäfts
+Statistik-Datum des Geschäfts
+Synchronisierung ZEMIS
+Mögliches ZEMIS-Geschäft
+Ereignisdatum (Interview)
+Erledigungsart
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII IX
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+
+B
+B
+B
+B
+
+B
+
+B
+B
+
+Sicherheit
+
+BFM-Partner
+III
+
+Flupo
+
+II
+
+BFM
+I
+
+Ankunftsdatum Transfer
+Bemerkung Transfer
+
+MIDES-Datenfelder
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+
+Betreuung
+
+AFIS
+
+142.314
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+4. Referenzdaten
+Referenzdaten
+
+5. Ausgangsverwaltung
+Ausgangshistory
+Ausgangssperre
+Sonderausgang
+
+6. Nichteintretensentscheide/Fristenverwaltung
+Eröffnungsdatum Nichteintretensentscheid
+Letzter Beschwerdetermin
+Datum des Verschwindens
+Beschwerdeeingang beim Bundesverwaltungsgericht (BVGer)
+
+15
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII IX
+
+B
+B
+B
+B
+
+B
+B
+B
+
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+
+Sicherheit
+
+BFM-Partner
+III
+
+Flupo
+
+II
+
+BFM
+I
+
+Erledigungsdatum
+Aufhebungsart
+Aufhebungsdatum
+Inaktivierung der Aufhebung
+Inaktivierungsdatum
+Bemerkungstext zu Geschäft
+Bemerkungsdatum
+Bemerkungstitel
+
+MIDES-Datenfelder
+
+Asylverordnung 3
+
+B
+B
+B
+
+Betreuung
+
+AFIS
+
+142.314
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+7. Protokoll Befragung zur Person
+Befrager/in
+Datum der Befragung
+Sprache der Befragung
+Angaben zum Merkblatt
+Angaben zur Rechtsvertretung
+Angaben zum/zur Dolmetscher/in
+
+1. Identität
+Sippe/Stamm/Kaste
+Ledigname
+Geburtsort
+Ethnie
+zweite Staatsangehörigkeit
+Staatsangehörigkeit bei Geburt
+Herkunftscode
+Zivilstand seit:
+Angaben zum Partner/zur Partnerin
+Religion
+
+16
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII IX
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+
+Sicherheit
+
+BFM-Partner
+III
+
+Flupo
+
+II
+
+BFM
+I
+
+Termin für Urteil BVGer
+Rechtskraft Urteil BVGer
+
+MIDES-Datenfelder
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+Betreuung
+
+AFIS
+
+142.314
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+2. Aufenthalte
+Letzter Wohnort im Heimatstaat
+Letzte offizielle Adresse im Heimatstaat
+Früherer Aufenthalt in der Schweiz
+Früherer Aufenthalt im Ausland (ausser Schweiz)
+Früheres Asylgesuch in Drittstaat/Vertretung Drittstaat
+Früheres Asylgesuch in Schweiz/Schweizer Vertretung
+
+17
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII IX
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+Sicherheit
+
+BFM-Partner
+III
+
+Flupo
+
+II
+
+BFM
+I
+
+Nebenidentität
+Angaben zum Vater
+Angaben zur Mutter
+Weitere Sprachen genügend für die Anhörung
+Übrige Sprachkenntnisse
+Sprachen des Vaters
+Sprachen der Mutter
+Schul-/Ausbildung, Beruf
+Letzte ausgeübte Tätigkeit
+Vorhandene Mittel in Schweizer Franken
+Vorhandene Mittel in ausländischen Währungen
+
+MIDES-Datenfelder
+
+Asylverordnung 3
+
+Betreuung
+
+AFIS
+
+142.314
+
+B
+B
+B
+
+Ort der Einreichung des Gesuchs
+
+Herkunfts- und Länderfragen
+
+B
+
+Datum der Einreise in die Schweiz
+
+Einreiseart
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+B
+B
+
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+Reise vom Heimatstaat bis in die Schweiz
+
+18
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII IX
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+B
+B
+B
+B
+
+Sicherheit
+
+BFM-Partner
+III
+
+Flupo
+
+II
+
+BFM
+I
+
+Datum der Ausreise aus dem Heimatstaat
+
+4. Reiseweg
+
+3. Beziehungen
+Im Heimatstaat
+In der Schweiz
+Angaben zu Beziehungen in der Schweiz
+Beziehungen in Drittstaaten
+Angaben zu minderjährigen Kindern, die im Asylgesuch
+eingeschlossen sind
+Angaben zu den Nebenidentitäten der Kinder
+Ausweispapiere der Kinder
+
+MIDES-Datenfelder
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+Betreuung
+
+AFIS
+
+142.314
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+6. weitere Fragen
+Zusatzbemerkungen des Gesuchstellers/der Gesuchstellerin
+Dolmetscher/in
+Dauer der Befragung
+Identitätskategorie
+Rückübersetzung des Protokolls, Sprache der Befragung
+
+19
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII IX
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+
+Sicherheit
+
+BFM-Partner
+III
+
+Flupo
+
+II
+
+BFM
+I
+
+5. Gesuchsgründe
+Ausreise/Gesuchsgründe
+Beweismittel
+Weitere Unterlagen
+
+MIDES-Datenfelder
+
+Asylverordnung 3
+
+Betreuung
+
+AFIS
+
+142.314
+
+142.314
+
+20
 
 Bürgerrecht. Niederlassung. Aufenthalt
