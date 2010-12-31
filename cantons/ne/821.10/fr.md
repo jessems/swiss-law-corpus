@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.10"
 title: "Loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/56625/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10693"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi fédérale sur l'assurance-maladie (LILAMal)
 
 Etat au
 er
-1 janvier 2009
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941), et ses
@@ -35,22 +35,28 @@ a) personnes
 domiciliées
 dans le canton
 
-Article premier2) 1Sont soumises à la présente loi les personnes assujetties
-à l'assurance obligatoire des soins selon la loi fédérale sur l'assurance-maladie
-(LAMal), du 18 mars 1994, et qui sont domiciliées dans le canton.
+2)
+
+1
+
+Article premier
+Sont soumises à la présente loi les personnes assujetties
+à l'assurance obligatoire des soins selon la loi fédérale sur l'assurancemaladie (LAMal), du 18 mars 1994, et qui sont domiciliées dans le canton.
 2
 
 Sont réservées les exceptions prévues par le droit fédéral.
 
+3) 1
 b) personnes
-Art. 1a3) 1Sont soumises à la présente loi par analogie, les personnes qui
+Art. 1a
+Sont soumises à la présente loi par analogie, les personnes qui
 domiciliées
 résident dans un Etat membre de la Communauté européenne, en Islande ou
 dans un Etat
 en Norvège, assujetties à la loi fédérale sur l'assurance-maladie en vertu de
 membre de la
-l'article 6a LAMal.
 Communauté
+l'article 6a LAMal.
 européenne, en 2
 Le Conseil d'Etat édicte les dispositions d'exécution en matière d'information,
 Islande ou en
@@ -76,14 +82,17 @@ Contrôle de
 l'affiliation
 a) département
 
-Art. 3 1Le département désigné par le Conseil d'Etat (ci-après: le
+1
+
+Art. 3 Le département désigné par le Conseil d'Etat (ci-après: le
 département) veille à ce que les personnes soumises à l'assurance obligatoire
 soient affiliées auprès d'un assureur.
 2
 
 Il ne peut y avoir ni double affiliation, ni interruption de l'affiliation.
+o
 
-FO 1995 No 77
+FO 1995 N 77
 1)
 RS 832.10
 2)
@@ -98,10 +107,16 @@ Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 
 Sont réservées les conditions auxquelles le droit fédéral permet à l'assureur
 de mettre fin au rapport d'assurance, conformément à l’article 9, alinéa 4, de
-l’ordonnance sur l’assurance-maladie (OAMal), du 27 juin 19954).
+4)
+l’ordonnance sur l’assurance-maladie (OAMal), du 27 juin 1995 .
 b) service
 
-Art. 45) 1Le service chargé de l'assurance-maladie (ci-après: le service) est
+5)
+
+1
+
+Art. 4
+Le service chargé de l'assurance-maladie (ci-après: le service) est
 l'organe d'exécution du département.
 2
 
@@ -143,7 +158,9 @@ Réduction des primes par les subsides des pouvoirs publics
 Section 1: Principes généraux
 Subsides
 
-Art. 9 1Le canton participe, par des subsides, au paiement des primes dues
+1
+
+Art. 9 Le canton participe, par des subsides, au paiement des primes dues
 par les assurés de condition économique modeste.
 2
 
@@ -172,7 +189,9 @@ Teneur selon L du 2 septembre 2003 (FO 2003 N° 69)
 Revenu
 déterminant
 
-Art. 11 1Le revenu déterminant comprend le revenu effectif et une part de la
+1
+
+Art. 11 Le revenu déterminant comprend le revenu effectif et une part de la
 fortune effective.
 2
 
@@ -199,8 +218,8 @@ Les subsides sont alors portés en déduction de la prime due par le
 bénéficiaire.
 3
 
-Aux conditions fixées par le Conseil d'Etat, ils peuvent être versés directement
-aux assurés.
+Aux conditions fixées par le Conseil d'Etat, ils peuvent être versés
+directement aux assurés.
 
 Section 2: Classification
 En général
@@ -220,29 +239,36 @@ Tous les subsides sont diminués dans la même mesure que les réductions
 accordées par les assureurs pour les formes particulières d'assurance.
 4
 
-Le montant du subside ne peut être supérieur à la prime exigée par l'assureur.
+Le montant du subside ne peut être supérieur à la prime exigée par
+l'assureur.
+7)
+
+1
 
 Personnes
-Art. 157) 1Les primes des personnes bénéficiaires de prestations
 bénéficiaires de
-complémentaires à l'assurance-vieillesse, survivants et invalidité sont en
-l'aide sociale ou de
-principe subsidiées intégralement, mais au maximum à concurrence du
-prestations
-complémentaires à montant fixé chaque année par le Département fédéral de l'intérieur.
-l'AVS/AI
-2
+l'aide sociale ou
+de prestations
+complémentaires
+à l'AVS/AI
 
-Les primes des personnes bénéficiaires de l'aide sociale matérielle sont en
-principe subsidiées intégralement. Le Conseil d'Etat peut toutefois limiter l'aide
-de l'Etat à un montant maximum, indépendant de la prime exigée par
-l'assureur.
+Art. 15
+Les primes des personnes bénéficiaires de prestations
+complémentaires à l'assurance-vieillesse, survivants et invalidité sont en
+principe subsidiées intégralement, mais au maximum à concurrence du
+montant fixé chaque année par le Département fédéral de l'intérieur.
 
 Classification
 initiale
 
 Art. 16
 
+2
+
+Les primes des personnes bénéficiaires de l'aide sociale matérielle sont en
+principe subsidiées intégralement. Le Conseil d'Etat peut toutefois limiter l'aide
+de l'Etat à un montant maximum, indépendant de la prime exigée par
+l'assureur.
 1
 
 Les assurés sont classifiés d'office.
@@ -265,7 +291,12 @@ Classification
 annuelle
 a) principe
 
-Art. 178) 1La classification est revue d'office sur la base de la décision de
+8)
+
+1
+
+Art. 17
+La classification est revue d'office sur la base de la décision de
 taxation fiscale postnumerando de l'année courante, selon les critères définis
 par le Conseil d'Etat. Celui-ci peut prévoir que le droit de certains bénéficiaires
 soit subordonné à une déclaration formelle de revendication.
@@ -288,7 +319,9 @@ compétent pour la taxation.
 Classification
 intermédiaire
 
-Art. 18 1La classification peut, en outre, être revue, d'office ou sur demande,
+1
+
+Art. 18 La classification peut, en outre, être revue, d'office ou sur demande,
 lorsque les circonstances l'exigent, en particulier en cas de modification
 notable de la situation familiale ou financière de l'assuré.
 2
@@ -324,7 +357,12 @@ Classification
 familiale
 a) en général
 
-Art. 2011) 1Les assurés mariés, liés par un partenariat enregistré fédéral ou
+11)
+
+1
+
+Art. 20
+Les assurés mariés, liés par un partenariat enregistré fédéral ou
 cantonal, le cas échéant leurs enfants mineurs qui dépendent d’eux, ainsi que
 les familles monoparentales, font l’objet d’une classification globale.
 2
@@ -343,8 +381,9 @@ Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 10)
 Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 11)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 21 février 2006 (FO 2006 N° 18)
-avec effet rétroactif au 1er janvier 2006 et L du 31 octobre 2006 (FO 2006 N° 85)
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 21 février 2006 (FO 2006 N°
+er
+18) avec effet rétroactif au 1 janvier 2006 et L du 31 octobre 2006 (FO 2006 N° 85)
 
 4
 
@@ -372,10 +411,6 @@ domestique
 
 Art. 21 1Lorsque les assurés vivent en communauté domestique, ils sont
 classifiés selon les règles de la classification familiale.
-2
-
-La classification prend en compte les revenus et la fortune de tous les
-membres de la communauté domestique.
 
 Classification des
 autres assurés
@@ -389,8 +424,14 @@ adultes
 
 Art. 23 1L'assuré majeur célibataire âgé de moins de 25 ans ainsi que
 l'assuré majeur dont le revenu effectif n'atteint pas la limite fixée par le Conseil
-d'Etat et qui ne reçoit pas de secours de l'aide sociale, sont présumés disposer
-d'un revenu déterminant dépassant les normes de classification.
+d'Etat et qui ne reçoit pas de secours de l'aide sociale, sont présumés
+disposer d'un revenu déterminant dépassant les normes de classification.
+
+2
+
+La classification prend en compte les revenus et la fortune de tous les
+membres de la communauté domestique.
+
 2
 
 Il sont classifiés dans le groupe des assurés non bénéficiaires à moins qu'ils
@@ -408,7 +449,12 @@ formation initiale,
 âgés de 19 à 25
 ans
 
-Art. 2514) 1Les jeunes adultes en formation initiale, âgés de 19 à 25 ans, ont
+14)
+
+1
+
+Art. 25
+Les jeunes adultes en formation initiale, âgés de 19 à 25 ans, ont
 droit, sur demande, à un subside correspondant, au minimum, aux 50% de la
 prime moyenne cantonale de ce groupe d'âge déterminée par l'autorité
 fédérale compétente. Le Conseil d'Etat peut fixer un montant supérieur.
@@ -427,21 +473,26 @@ Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
 14)
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 21 février 2006 (FO 2006 N°
-18) avec effet rétroactif au 1er janvier 2006
+er
+18) avec effet rétroactif au 1 janvier 2006
 13)
 
 5
 
 821.10
-Classification des Art. 25a15) 1Les jeunes adultes en formation initiale, âgés de plus de 25 ans,
-jeunes adultes en
-ont droit, sur demande, à un subside fixé par le Conseil d'Etat.
-formation initiale,
-âgés de plus de 25 2Le droit au subside est établi en fonction du revenu déterminant des parents
-ans
+15)
 
-et tient compte, cas échéant, d'éventuels revenu et fortune propres de la
-personne en formation.
+1
+
+Classification des
+jeunes adultes en
+formation initiale,
+âgés de plus de
+25 ans
+
+Art. 25a
+Les jeunes adultes en formation initiale, âgés de plus de 25 ans,
+ont droit, sur demande, à un subside fixé par le Conseil d'Etat.
 
 Classification
 extraordinaire
@@ -460,6 +511,12 @@ Art. 26a16) Sous réserve de l'accord du département, le service peut délégue
 à l'organe cantonal désigné, en tout ou partie, la compétence en matière de
 contrôle de l'obligation d'assurance et de réduction des primes des personnes
 concernées, soumises à la loi fédérale sur l'asile, du 26 juin 1998.
+
+2
+
+Le droit au subside est établi en fonction du revenu déterminant des parents
+et tient compte, cas échéant, d'éventuels revenu et fortune propres de la
+personne en formation.
 
 Section 3: Contrôle
 Contrôle de la
@@ -502,8 +559,8 @@ difficile.
 3
 
 Le droit de demander la restitution se prescrit par une année à compter du
-moment où le service a eu connaissance du fait, mais au plus tard par cinq ans
-après l'octroi du subside.
+moment où le service a eu connaissance du fait, mais au plus tard par cinq
+ans après l'octroi du subside.
 4
 
 Si le droit naît d'un acte punissable pour lequel la loi pénale prévoit un délai
@@ -526,7 +583,9 @@ présente loi.
 
 6
 
-Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1er janvier 2006
+er
+
+Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1 janvier 2006
 Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 
 821.10
@@ -535,7 +594,9 @@ l'assuré
 a) devoir
 d'information
 
-Art. 31 1Lorsque l'assuré est en demeure pour le paiement de primes ou de
+1
+
+Art. 31 Lorsque l'assuré est en demeure pour le paiement de primes ou de
 participations aux coûts échues et que la procédure de poursuite engagée
 contre lui n'aboutit pas au recouvrement des montants dus, l'assureur qui
 entend mettre fin au rapport d'assurance, conformément à l'article 9, alinéa 4,
@@ -556,7 +617,6 @@ d'exécution forcée, obtenir de l'Etat le remboursement des primes, sous
 déduction des éventuels subsides versés, et des participations aux coûts
 échues, y compris les intérêts moratoires et les frais de poursuites, qui ne
 peuvent plus être recouvrés.
-
 2
 
 Le département peut fixer les conditions auxquelles les assureurs sont
@@ -568,7 +628,10 @@ remboursées aux assureurs sont imputées sur les subsides au sens de l'article
 66 LAMal.
 Exécution
 
-Art. 3318) Le Conseil d'Etat arrête, pour le surplus, les dispositions
+18)
+
+Art. 33
+Le Conseil d'Etat arrête, pour le surplus, les dispositions
 d'exécution nécessaires.
 
 CHAPITRE 4
@@ -591,22 +654,23 @@ b) procédure de
 recours
 
 Art. 3520) 1Les décisions sur opposition rendues par le service peuvent faire
-l'objet d'un recours auprès du département, puis au Tribunal administratif, à
+l'objet d'un recours auprès du département, puis au Tribunal cantonal, à
 l’exception:
 a) des décisions sur opposition au sens de l’article 7;
 b) des décisions contre lesquelles la voie de l’opposition n’est pas ouverte
-qui font directement l’objet d’un recours auprès du Tribunal administratif.
+qui font directement l’objet d’un recours auprès du Tribunal cantonal.
 
 17)
 
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69)
 Teneur selon L du 2 décembre 2008 (FO 2008 N° 56)
 19)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007 N°
-86)
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007
+N° 86)
 20)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007 N°
-86)
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 7 novembre 2007 (FO 2007 N°
+er
+86) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 18)
 
 7
@@ -616,7 +680,8 @@ Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 
 
 La procédure de recours est régie par la loi sur la partie générale du droit des
 assurances sociales (LPGA), du 6 octobre 200021), et la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197922).
+22)
+la juridiction administratives (LPJA), du 27 juin 1979 .
 Décisions sur
 opposition des
 assureurs et
@@ -624,10 +689,15 @@ décisions
 Tribunal cantonal
 des assurances
 
-Art. 3623) 1Les décisions sur opposition rendues par les assureurs, au sens
+23)
+
+1
+
+Art. 36
+Les décisions sur opposition rendues par les assureurs, au sens
 de l'article 52 LPGA, et celles contre lesquelles la voie de l'opposition n'est pas
-ouverte, peuvent faire l'objet d'un recours au Tribunal administratif (art. 56 et
-57 LPGA).
+ouverte, peuvent faire l'objet d'un recours au Tribunal cantonal (art. 56 et 57
+LPGA).
 2
 
 Le recours peut aussi être formé lorsque l'assureur n'a pas rendu de décision
@@ -638,15 +708,15 @@ Tribunal arbitral
 cantonal
 a) composition
 
-Art. 38 1Le Tribunal arbitral cantonal prévu à l'article 89 de la loi fédérale sur
-l'assurance-maladie se compose:
-a) d'un président désigné en son sein par le Tribunal administratif à chaque
+Art. 3825) 1Le Tribunal arbitral cantonal prévu à l'article 89 de la loi fédérale
+sur l'assurance-maladie se compose:
+a) d'un président désigné en son sein par le Tribunal cantonal à chaque
 renouvellement des autorités judiciaires;
 b) de deux arbitres représentant les assureurs et les fournisseurs de
 prestations désignés de cas en cas par les parties.
 2
 
-Le président a pour suppléants les autres membres du Tribunal administratif.
+Le président a pour suppléants les autres membres du Tribunal cantonal.
 
 b) secrétariat
 
@@ -655,21 +725,23 @@ cantonal.
 
 c) procédure
 
-Art. 40 1Le Tribunal arbitral est saisi par la voie de l'action de droit
+Art. 40 Le Tribunal arbitral est saisi par la voie de l'action de droit
 administratif.
+
+1
+
 2
 
 Les dispositions de la loi sur la procédure et la juridiction administratives,
 notamment l'article 60 et, par renvoi, les articles 51 à 56, sont applicables par
 analogie.
-d) désignation des Art. 41
+d) désignation des Art. 4126)
 arbitres
 
 1
 
 Dès que l'échange des écritures est terminé, le président invite les
 parties à désigner leur arbitre.
-
 2
 
 Si l'une des parties ne s'exécute pas, le président lui fixe un délai péremptoire
@@ -677,45 +749,57 @@ pour le faire.
 3
 
 Si elle n'agit pas dans le délai fixé, l'arbitre est désigné par le Tribunal
-administratif.
+cantonal.
 e) rémunération
 
 Art. 42 Le Conseil d'Etat arrête la rémunération des membres du Tribunal
 arbitral.
 
+21)
+
+RS 830.1
+RSN 152.130
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007
+er
+N° 86) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+24)
+Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
+25)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+26)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+22)
+23)
+
+8
+
+821.10
 Contestations
 relatives aux
 assurances
 complémentaires
 
-Art. 43 1Les contestations relatives aux assurances complémentaires à
+27)
+
+1
+
+Art. 43
+Les contestations relatives aux assurances complémentaires à
 l'assurance-maladie sociale, au sens de l'article 12, alinéa 2, LAMal, sont
-tranchées par le tribunal de district, quelle que soit la valeur litigieuse.
-21)
-
-RS 830.1
-RSN 152.130
-23)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007 N°
-86)
-24)
-Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
-22)
-
-8
-
-821.10
+tranchées par le Tribunal d'instance, quelle que soit la valeur litigieuse.
 2
 
 La procédure est arrêtée par le Conseil d'Etat, conformément à l'article 47,
 alinéas 2 et 3, de la loi fédérale sur la surveillance des institutions
-d'assurances privées (LSA), du 23 juin 197825).
+d'assurances privées (LSA), du 23 juin 197828).
 
 CHAPITRE 5
 Dispositions transitoires et finales
 En général
 
-Art. 44 1Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les
+1
+
+Art. 44 Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les
 arrêtés et règlements édictés par le Conseil d'Etat dans le domaine de
 l'assurance-maladie obligatoire demeurent en vigueur jusqu'à leur
 remplacement par de nouvelles dispositions.
@@ -728,12 +812,13 @@ abrogées
 
 Art. 45 Sont abrogées dès l'entrée en vigueur de la présente loi:
 a) la loi sur l'assurance-maladie obligatoire pour la couverture des frais
-médicaux et pharmaceutiques, du 26 juin 197926);
-b) la loi sur l'assurance-maladie des personnes âgées, du 25 mars 198627);
+médicaux et pharmaceutiques, du 26 juin 197929);
+30)
+
+b) la loi sur l'assurance-maladie des personnes âgées, du 25 mars 1986 ;
 c) la loi concernant l'organisation du Tribunal arbitral prévu à l'article 25 de la
 loi fédérale sur l'assurance en cas de maladie et d'accidents, du 20 octobre
-198028).
-
+198031).
 Référendum
 
 Art. 46 La présente loi est soumise au référendum facultatif.
@@ -741,19 +826,24 @@ Art. 46 La présente loi est soumise au référendum facultatif.
 Promulgation
 
 Art. 47 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi, laquelle entre en vigueur le 1er janvier 1996.
+er
+l'exécution de la présente loi, laquelle entre en vigueur le 1 janvier 1996.
 
 Loi promulguée par le Conseil d'Etat le 29 novembre 1995.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 
-25)
-
-RS 961.01
-RLN VII 318
 27)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RS 961.01
+29)
+RLN VII 318
+30)
 RLN XI 386
-28)
+31)
 RLN VII 835
-26)
+28)
 
 9
