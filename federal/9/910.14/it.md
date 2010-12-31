@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/179"
 title: "Ordinanza del 4 aprile 2001 sul promovimento regionale della qualità e dell'interconnessione delle superfici di compensazione ecologica nell'agricoltura (Ordinanza sulla qualità ecologica, OQE)"
 short: "OQE"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul promovimento regionale della qualità
 e dell’interconnessione delle superfici di compensazione
 ecologica nell’agricoltura
 (Ordinanza sulla qualità ecologica, OQE)
-del 4 aprile 2001 (Stato 1° gennaio 2010)
+del 4 aprile 2001 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 76 capoverso 3 e 177 della legge del 29 aprile 19981 sull’agricoltura
@@ -181,6 +181,9 @@ Art. 718
 1 L’entità degli aiuti finanziari della Confederazione destinati ai contributi per la
 
 qualità ecologica versati dai Cantoni ammonta all’80 per cento dei contributi computabili.
+2 Sono computabili i contributi versati ai gestori sino a concorrenza dei seguenti
+
+importi:
 
 14
 15
@@ -205,9 +208,6 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 
 Agricoltura
 
-2 Sono computabili i contributi versati ai gestori sino a concorrenza dei seguenti
-
-importi:
 Per la qualità biologica
 (fr. per ha e anno o per albero
 e anno)
@@ -313,6 +313,32 @@ Presentazione della domanda
 1 I gestori devono inoltrare le domande di contributi per la qualità ecologica per
 
 scritto, tra il 15 aprile e il 15 maggio, al Cantone.
+1bis Il Cantone decide:
+
+19
+20
+
+4
+
+a.
+
+se la domanda deve essere presentata in forma cartacea o via Internet;
+
+b.
+
+quali moduli devono essere firmati;
+
+c.
+
+se le domande presentate via Internet possono essere munite di firma elettronica qualificata secondo l’articolo 2 lettera c della legge federale del
+19 dicembre 200319 sulla firma elettronica.20
+RS 943.03
+Introdotto dal n. II 3 dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5855).
+
+O sulla qualità ecologica
+
+910.14
+
 2 Il Cantone stabilisce le esigenze dal profilo della prova della qualità biologica e
 
 dell’interconnessione delle superfici.
@@ -323,15 +349,8 @@ Esame del diritto ai contributi
 1 Il Cantone esamina il diritto del richiedente ai contributi e la qualità biologica o
 
 l’interconnessione delle singole superfici e determina il contributo in base alle condizioni nel giorno di riferimento.
-
-4
-
-O sulla qualità ecologica
-
-910.14
-
 2 Il giorno di riferimento è la data della rilevazione conformemente all’articolo 5
-dell’ordinanza del 7 dicembre 199819 sui dati agricoli.
+dell’ordinanza del 7 dicembre 199821 sui dati agricoli.
 
 Art. 10
 
@@ -345,7 +364,7 @@ Versamento dei contributi
 
 Il Cantone paga i contributi ai beneficiari al più tardi entro il 31 dicembre dell’anno
 di contribuzione.
-Art. 1220
+Art. 1222
 
 Controlli
 
@@ -376,9 +395,18 @@ parziali per l’attestazione della qualità e per controlli.
 Sezione 5: Riduzione e diniego dei contributi
 Art. 14
 1 I Cantoni riducono o negano i contributi se il richiedente:
+21
+22
 
-19
-20
+RS 919.117.71
+Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6313).
+
+5
+
+910.14
+
+Agricoltura
 
 a.
 
@@ -398,18 +426,9 @@ d.
 non ha adempiuto le condizioni e gli oneri previsti dalla presente ordinanza
 o che gli sono stati imposti sulla base della presente ordinanza;
 
-RS 919.117.71
-Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6313).
-
-5
-
-910.14
 e.
 
-Agricoltura
-
-non ha osservato le prescrizioni rilevanti per l’agricoltura previste dalla legge del 24 gennaio 199121 sulla protezione delle acque, dalla legge del 7 ottobre 198322 sulla protezione dell’ambiente o dalla LPN.
+non ha osservato le prescrizioni rilevanti per l’agricoltura previste dalla legge del 24 gennaio 199123 sulla protezione delle acque, dalla legge del 7 ottobre 198324 sulla protezione dell’ambiente o dalla LPN.
 
 2 L’inosservanza di prescrizioni giusta il capoverso 1 lettera e dev’essere constatata
 
@@ -425,7 +444,7 @@ Art. 15
 
 Presentazione della domanda
 
-1 Il Cantone inoltra la domanda per l’ottenimento di aiuti federali all’UFAG.23
+1 Il Cantone inoltra la domanda per l’ottenimento di aiuti federali all’UFAG.25
 2 La domanda deve contenere almeno le seguenti informazioni:
 
 a.
@@ -445,12 +464,31 @@ Art. 16
 Esame della domanda
 
 1 L’UFAG esamina la domanda del Cantone.
-2 Collabora con l’Ufficio federale dell’ambiente (UFAM)24 nell’esame delle doman-
+2 Collabora con l’Ufficio federale dell’ambiente (UFAM)26 nell’esame delle doman-
 
 de.
 3 Per esaminare le domande può ricorrere a periti esterni.
 
+23
+24
+25
+26
+
+6
+
+RS 814.20
+RS 814.01
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6157).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Di detta mod. è tenuto conto in tutto il presente testo.
+
+O sulla qualità ecologica
+
 Art. 17
+
+910.14
 
 Approvazione della domanda e determinazione degli aiuti finanziari
 
@@ -465,29 +503,10 @@ l’importo totale.
 2 Il Cantone deve restituire i contributi che non possono essere versati entro cinque
 
 anni agli aventi diritto.
-21
-22
-23
-24
-
-6
-
-RS 814.20
-RS 814.01
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6157).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
-
-O sulla qualità ecologica
-
-910.14
-
 3 Il Cantone inoltra all’UFAG entro il 1° dicembre dell’anno di contribuzione il
+
 conteggio principale unitamente alla lista riassuntiva ed entro il 1° marzo dell’anno
 seguente il conteggio finale.
-
 Art. 19
 
 Notificazione di decisioni, rapporto
@@ -498,10 +517,10 @@ contributi sono trasmesse solo su richiesta.
 2 Esso
 
 riferisce periodicamente in merito all’esecuzione secondo le disposizioni
-dell’UFAG e dell’UFAM. Invia all’UFAG entro il 1° dicembre dell’anno di contribuzione una lista dei progetti di interconnessione autorizzati.25
+dell’UFAG e dell’UFAM. Invia all’UFAG entro il 1° dicembre dell’anno di contribuzione una lista dei progetti di interconnessione autorizzati.27
 
 Sezione 7: Disposizioni finali
-Art. 2026
+Art. 2028
 
 Direttive
 
@@ -528,26 +547,14 @@ Esecuzione
 1 L’UFAG esegue la presente ordinanza, nella misura in cui non ne siano stati inca-
 
 ricati i Cantoni.
-2 A tal fine, si avvale della collaborazione dell’UFAM e, se necessario, di altri uffici
 
-federali interessati.
-3 In collaborazione con l’UFAM, vigila sull’esecuzione a livello cantonale.
-
-Art. 21a27
-
-Disposizioni transitorie relative alla modifica del 14 novembre 2007
-
-Per le superfici di cui all’articolo 3, che sono state annunciate entro il giorno di
-riferimento nel 2007, e per i progetti di interconnessione regionale di cui all’articolo 4, che sono stati approvati dal Cantone entro la fine del 2007, valgono durante
-25
-26
 27
+28
 
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6157).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6157).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6157).
 
 7
 
@@ -555,9 +562,20 @@ Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2
 
 Agricoltura
 
+2 A tal fine, si avvale della collaborazione dell’UFAM e, se necessario, di altri uffici
+
+federali interessati.
+3 In collaborazione con l’UFAM, vigila sull’esecuzione a livello cantonale.
+
+Art. 21a29
+
+Disposizioni transitorie relative alla modifica del 14 novembre 2007
+
+Per le superfici di cui all’articolo 3, che sono state annunciate entro il giorno di
+riferimento nel 2007, e per i progetti di interconnessione regionale di cui all’articolo 4, che sono stati approvati dal Cantone entro la fine del 2007, valgono durante
 il periodo obbligatorio corrente le esigenze in vigore di cui agli allegati 1 e 2. Il
 Cantone può fissare un termine transitorio più breve.
-Art. 21b28
+Art. 21b30
 
 Disposizione transitoria relativa alla modifica del 18 novembre 2009
 
@@ -569,35 +587,28 @@ Art. 22
 Modifica del diritto vigente
 
 I seguenti atti legislativi sono modificati come segue:
-1. Ordinanza del 7 dicembre 1998 29 sui pagamenti diretti
-Art. 41 cpv. 1
-...
-Art. 45 cpv. 2 frasi introduttive e 3bis
-...
-2. Ordinanza del 16 gennaio 199130 sulla protezione della natura e del paesaggio
-Art. 19
-...
+...31
 Art. 23
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2001.
 
-28
 29
 30
+31
 
 8
 
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6157).
 Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6313).
-RS 910.13. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 451.1. La modifica qui appresso è inserita nell’O menzionata.
+Le modifiche possono essere consultate alla RU 2001 1310.
 
 910.14
 
 O sulla qualità ecologica
 
-Allegato 131
+Allegato 132
 (art. 3)
 
 Qualità biologica: Esigenze minime in materia di qualità,
@@ -651,7 +662,7 @@ Esigenze minime in materia di qualità
 Sulla particella sono presenti le piante indicatrici o le strutture necessarie per il
 raggiungimento della qualità minima.
 
-31
+32
 
 Nuovo testo giusta il n. II dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6157).
@@ -712,7 +723,7 @@ fusto a 1,5 m di altezza deve essere di almeno 170 cm.
 
 3.2
 
-32
+33
 
 10
 
@@ -727,7 +738,7 @@ b.
 
 La fascia inerbita può essere utilizzata al massimo una volta all’anno. La
 prima metà di tale fascia può essere utilizzata al più presto alle date stabilite
-nell’articolo 45 capoversi 2 o 3 OPD32. La seconda metà può essere utilizzata al più presto 6 settimane dopo l’utilizzazione della prima metà.
+nell’articolo 45 capoversi 2 o 3 OPD33. La seconda metà può essere utilizzata al più presto 6 settimane dopo l’utilizzazione della prima metà.
 
 RS 910.13
 
@@ -755,9 +766,9 @@ ettaro. La distanza fra gli alberi è al massimo di 30 m.
 c.
 
 Il frutteto ad alto fusto deve essere combinato localmente con un’altra superficie di compensazione ecologica (superficie computabile) situata nell’area
-sottostante oppure ad una distanza di almeno 50 m. Per quanto non sia stato
-concordato altrimenti con il servizio cantonale per la protezione della natura,
-sono considerate superfici computabili per i frutteti:
+sottostante oppure a una distanza di al massimo 50 m.34 Per quanto non sia
+stato concordato altrimenti con il servizio cantonale per la protezione della
+natura, sono considerate superfici computabili per i frutteti:
 – i prati sfruttati in modo estensivo;
 – i prati sfruttati in modo poco intensivo che beneficiano dei contributi
 per la qualità di cui all’articolo 3;
@@ -779,6 +790,8 @@ oltre 200
 
 4.2
 
+34
+
 Grandezza della superficie computabile
 di cui alla lettera c
 0,5 are per albero
@@ -799,6 +812,8 @@ c.
 
 Gli alberi che adempiono le esigenze minime per la qualità e quelli che non
 le adempiono, come pure le superfici computabili sono determinati in un piano corografico.
+
+RU 2010 4089
 
 11
 
@@ -824,7 +839,7 @@ Il numero di alberi rimane almeno costante durante il periodo obbligatorio.
 
 O sulla qualità ecologica
 
-Allegato 233
+Allegato 235
 (art. 4)
 
 Esigenze minime per l’interconnessione
@@ -871,7 +886,7 @@ pubblicati, su basi scientifiche, su scopi prefissati o linee direttive. Tengono
 del potenziale di sviluppo specifico per la flora e la fauna del terreno designato.
 Negli obiettivi devono figurare le seguenti indicazioni:
 
-33
+35
 
 a.
 
@@ -916,7 +931,7 @@ riguarda lo spazio vitale;
 d.
 
 occorre definire obiettivi d’attuazione qualitativi (misure). Se le specie bersaglio e le specie faro selezionate presentano esigenze per quanto riguarda lo
-spazio vitale, che non sono considerate nelle prescrizioni relative alla gestione delle SCE conformemente all’OPD34, occorre definire le misure di gestione e le valorizzazioni corrispondenti. Le specie bersaglio e le specie faro
+spazio vitale, che non sono considerate nelle prescrizioni relative alla gestione delle SCE conformemente all’OPD36, occorre definire le misure di gestione e le valorizzazioni corrispondenti. Le specie bersaglio e le specie faro
 si rifanno in gran parte alle prescrizioni relative alla gestione che vanno al di
 là di quelle richieste nell’OPD;
 
@@ -948,7 +963,7 @@ Sistemazione auspicata
 L’auspicata sistemazione territoriale delle SCE deve essere rappresentata su un
 piano.
 
-34
+36
 
 14
 

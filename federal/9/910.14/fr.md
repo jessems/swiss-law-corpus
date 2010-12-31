@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/179"
 title: "Ordonnance du 4 avril 2001 sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture (Ordonnance sur la qualité écologique, OQE)"
 short: "OQE"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la mise en réseau des surfaces de compensation
 910.14
 
 (Ordonnance sur la qualité écologique, OQE)
-du 4 avril 2001 (Etat le 1er janvier 2010)
+du 4 avril 2001 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 76, al. 3, et 177 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -313,6 +313,34 @@ Dépôt des demandes
 1 Les exploitants déposent leur demande de contributions à la qualité écologique par
 
 écrit au canton entre le 15 avril et le 15 mai.
+1bis Le canton décide:
+
+19
+20
+
+4
+
+a.
+
+si la requête doit être déposée sur support papier ou via Internet;
+
+b.
+
+quels documents doivent être signés;
+
+c.
+
+si les requêtes qui sont déposées via Internet peuvent être munies d’une
+signature électronique qualifiée au sens de l’art. 2, let. c, de la loi du
+19 décembre 2003 sur la signature électronique19.20
+RS 943.03
+Introduit par le ch. II 3 de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5855).
+
+O sur la qualité écologique
+
+910.14
+
 2 Le canton fixe les exigences requises pour la preuve de la qualité biologique et de
 
 la mise en réseau des surfaces.
@@ -323,17 +351,10 @@ Examen du droit aux contributions
 1 Le canton vérifie le droit des requérants aux contributions ainsi que la qualité bio-
 
 logique ou la mise en réseau des différentes surfaces; il fixe le montant des contributions en fonction de la situation au jour de référence.
-
-4
-
-O sur la qualité écologique
-
-910.14
-
 2 Le
 
 jour de référence est la date de relevé selon l’art. 5 de l’ordonnance du
-7 décembre 1998 sur les données agricoles19.
+7 décembre 1998 sur les données agricoles21.
 
 Art. 10
 
@@ -348,7 +369,7 @@ Versement des contributions
 
 Le canton verse les contributions aux bénéficiaires d’ici au 31 décembre de l’année
 de contributions.
-Art. 1220
+Art. 1222
 
 Contrôles
 
@@ -376,15 +397,25 @@ Recours à des organisations
 socier des organisations présentant toutes garanties de compétence et d’indépendance.
 2 Il vérifie par sondage l’activité desdites organisations.
 
+21
+22
+
+RS 919.117.71
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6313).
+
+5
+
+910.14
+
+Agriculture
+
 Section 5
 
 Réduction et refus des contributions
 
 Art. 14
 1 Les cantons réduisent ou refusent les contributions lorsque les requérants:
-
-19
-20
 
 a.
 
@@ -398,16 +429,6 @@ c.
 
 omettent d’annoncer à temps les mesures qu’ils entendent appliquer;
 
-RS 919.117.71
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6313).
-
-5
-
-910.14
-
-Agriculture
-
 d.
 
 ne respectent pas les conditions et les charges de la présente ordonnance ni
@@ -416,8 +437,8 @@ d’autres qui leur ont été imposées en vertu de celle-ci;
 e.
 
 ne respectent pas les dispositions applicables à l’agriculture de la loi du
-24 janvier 1991 sur la protection des eaux21, de la loi du 7 octobre 1983 sur
-la protection de l’environnement22, ou de la LPN.
+24 janvier 1991 sur la protection des eaux23, de la loi du 7 octobre 1983 sur
+la protection de l’environnement24, ou de la LPN.
 
 2 La violation des prescriptions visées à l’al. 1, let. e, doit être constatée par la voie
 
@@ -432,7 +453,7 @@ Art. 15
 
 Dépôt de la demande par le canton
 
-1 Le canton transmet sa demande d’aides financières à l’OFAG.23
+1 Le canton transmet sa demande d’aides financières à l’OFAG.25
 2 Cette demande doit contenir les renseignements minimaux suivants:
 
 a.
@@ -452,26 +473,13 @@ Art. 16
 Examen de la demande
 
 1 L’OFAG examine la demande du canton.
-2 Il associe l’Office fédéral de l’environnement (OFEV)24 à cet examen.
+2 Il associe l’Office fédéral de l’environnement (OFEV)26 à cet examen.
 3 Pour ce faire, il peut aussi avoir recours à des experts externes.
 
-Art. 17
-
-Approbation de la demande et détermination des aides financières
-
-L’OFAG approuve la demande et fixe le montant des aides financières.
-Art. 18
-
-Versement des aides financières et transmission des décomptes
-
-1 L’OFAG contrôle la liste des paiements établie par le canton et lui verse l’inté-
-
-gralité de la somme.
-
-21
-22
 23
 24
+25
+26
 
 6
 
@@ -485,8 +493,20 @@ de cette modification dans tout le présent texte.
 
 O sur la qualité écologique
 
+Art. 17
+
 910.14
 
+Approbation de la demande et détermination des aides financières
+
+L’OFAG approuve la demande et fixe le montant des aides financières.
+Art. 18
+
+Versement des aides financières et transmission des décomptes
+
+1 L’OFAG contrôle la liste des paiements établie par le canton et lui verse l’inté-
+
+gralité de la somme.
 2 Le canton est tenu de rembourser les contributions qui n’ont pu être versées aux
 
 bénéficiaires dans les cinq ans.
@@ -505,13 +525,13 @@ l’octroi de contributions sont communiquées sur demande uniquement.
 2 Il établit, selon les instructions de l’OFAG et de l’OFEV, un rapport périodique sur
 
 l’exécution des mesures. Il fournit à l’OFAG, avant le 1er décembre de l’année de
-contributions, une liste des projets de mise en réseau approuvés.25
+contributions, une liste des projets de mise en réseau approuvés.27
 
 Section 7
 
 Dispositions finales
 
-Art. 2026
+Art. 2028
 
 Instructions
 
@@ -536,13 +556,9 @@ Exécution
 1 L’OFAG est chargé d’exécuter la présente ordonnance dans la mesure où cette tâ-
 
 che n’incombe pas aux cantons.
-2 A cet effet, il recourt à l’OFEV et, si nécessaire, à d’autres offices fédéraux con-
 
-cernés.
-3 En collaboration avec l’OFEV, il supervise l’exécution dans les cantons.
-
-25
-26
+27
+28
 
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6157).
@@ -552,9 +568,15 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 7
 
 910.14
-Art. 21a27
 
 Agriculture
+
+2 A cet effet, il recourt à l’OFEV et, si nécessaire, à d’autres offices fédéraux con-
+
+cernés.
+3 En collaboration avec l’OFEV, il supervise l’exécution dans les cantons.
+
+Art. 21a29
 
 Dispositions transitoires de la modification du 14 novembre 2007
 
@@ -562,7 +584,7 @@ Les exigences en vigueur des annexes 1 et 2 sont applicables pendant la période
 d’utilisation obligatoire en cours pour les surfaces visées à l’art. 3 qui ont été annoncées avant le jour de référence en 2007 et pour les projets régionaux de mise en
 réseau visés à l’art. 4 qui ont été autorisés par le canton avant la fin 2007. Le canton
 peut fixer un délai transitoire plus court.
-Art. 21b28
+Art. 21b30
 
 Disposition transitoire relative à la modification
 du 18 novembre 2009
@@ -575,24 +597,16 @@ Art. 22
 Modification du droit en vigueur
 
 Le droit en vigueur est modifié comme suit:
-1. Ordonnance du 7 décembre 1998 sur les paiements directs29
-Art. 41, al. 1
-...
-Art. 45, al. 2, introduction et 3bis
-...
-2. Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage30
-Art. 19
-...
+...31
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2001.
 
-27
-28
 29
 30
+31
 
 8
 
@@ -600,13 +614,12 @@ Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 
 (RO 2007 6157).
 Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6313).
-RS 910.13. Les modifications mentionnées ci-dessus sont insérées dans ladite ordonnance.
-RS 451.1. La modification mentionnée ci-dessus est insérée dans ladite ordonnance.
+Les modifications peuvent être consultées au RO 2001 1310.
 
 O sur la qualité écologique
 
 910.14
-Annexe 131
+Annexe 132
 (art. 3)
 
 Qualité biologique: exigences minimales en matière de qualité,
@@ -655,7 +668,7 @@ Exigences minimales en matière de qualité
 
 Pour atteindre la qualité minimale requise, la parcelle doit abriter les espèces végétales indicatrices ou les éléments de structure nécessaires.
 
-31
+32
 
 Nouvelle teneur selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6157). Mise à jour selon
 le ch. II de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6313).
@@ -716,7 +729,7 @@ moins 1 arbre caractéristique du paysage rural par 30 m courants. La circonfér
 
 3.2
 
-32
+33
 
 10
 
@@ -732,7 +745,7 @@ b.
 
 La bande herbeuse peut être exploitée une fois par année au maximum. La
 première moitié de cette bande herbeuse peut être exploitée au plus tôt à la
-date indiquée à l’art. 45, al. 2 ou 3, OPD32. La seconde moitié peut être
+date indiquée à l’art. 45, al. 2 ou 3, OPD33. La seconde moitié peut être
 exploitée au plus tôt 6 semaines après l’exploitation de la première moitié.
 
 RS 910.13
@@ -826,7 +839,7 @@ obligatoire.
 O sur la qualité écologique
 
 910.14
-Annexe 233
+Annexe 234
 (art. 4)
 
 Exigences minimales en matière de mise en réseau
@@ -875,7 +888,7 @@ de la faune dans la région concernée.
 Les objectifs doivent être établis sur la base des critères suivants:
 a.
 
-33
+34
 
 Les espèces-cibles et les espèces caractéristiques doivent être spécifiées. Les
 espèces-cibles sont des espèces menacées envers lesquelles la zone du projet
@@ -920,7 +933,7 @@ des espèces-cibles et espèces caractéristiques sélectionnées.
 d.
 
 Des objectifs qualitatifs de mise en œuvre (mesures) doivent être fixés.
-Lorsque les espèces-cibles et les espèces caractéristiques présentent des exigences relatives à l’espace vital dont les prescriptions en matière d’exploitation des SCE prévues dans l’OPD34 ne peuvent pas tenir compte, des prescriptions particulières en matière d’exploitation et de revalorisation doivent
+Lorsque les espèces-cibles et les espèces caractéristiques présentent des exigences relatives à l’espace vital dont les prescriptions en matière d’exploitation des SCE prévues dans l’OPD35 ne peuvent pas tenir compte, des prescriptions particulières en matière d’exploitation et de revalorisation doivent
 être établies. Les espèces-cibles et les espèces caractéristiques sont en grande partie tributaires d’exigences en matière d’exploitation, allant au-delà de
 celles requises dans l’OPD.
 
@@ -951,7 +964,7 @@ naturelles, de promotion des espèces et d’aménagement du paysage.
 Etat souhaité
 
 L’aménagement en état final des SCE doit être reporté sur un plan.
-34
+35
 
 14
 
