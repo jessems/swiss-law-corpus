@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.212"
 title: "Kantonsratsbeschluss betreffend Bewilligung von Personalstellen in den Jahren 2009 - 2011"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/111385/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/111388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20726"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung2),
 beschliesst:
 §1
-Der kantonalen Verwaltung werden für den Zeitraum 2009 – 2011 maximal 988.05 Personalstellen bewilligt.3)
+Der kantonalen Verwaltung werden für den Zeitraum 2009 – 2011 maximal 992.05 Personalstellen bewilligt.3)
 2
 Für die Dauer des Projektes Pragma werden zwei Personalstellen bewilligt.4)
 a) Zusätzlich 1 Personaleinheit für eine für 4 Jahre befristete Stelle für
@@ -36,7 +36,7 @@ dem Vollzug kantonaler Aufgaben dienen;
 GS 29, 917
 BGS 111.1
 3)
-Fassung gemäss Änderung vom 24. Sept. 2009 (GS 30, 333); in Kraft am 5. Dez. 2009.
+Fassung gemäss § 128 GOG vom 26. Aug. 2010 (GS 30, 619); in Kraft am 1. Jan. 2011.
 4)
 Fassung gemäss Änderung des Wohnraumförderungsgesetzes vom 6. Mai 2010 (GS 30, 537); in Kraft am
 1. Aug. 2010.
@@ -44,19 +44,22 @@ Fassung gemäss Änderung des Wohnraumförderungsgesetzes vom 6. Mai 2010 (GS 30
 2)
 
 1
-2. A. – 1. 8. 2010 – 11
+2. A. – 1. 1. 2011 – 12
 
 154.212
 e) alle Personen, welche gemäss § 2 Abs. 2 des Personalgesetzes1) durch
 zivilrechtlichen Arbeitsvertrag angestellt werden (Lehrlinge, Aushilfspersonal, Hilfskräfte);
 f) die Aspirantinnen und Aspiranten der Zuger Polizei;
 g) das gesamte Personal der sich am Pilotprojekt zur Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget «Pragma» beteiligenden Ämter und Abteilungen (Stand 1. Januar 2008: 85.75 Stellen2));
-h) das Personal der Datenschutzstelle;3)
+h) das Personal der Datenschutzstelle3);
 i) 0.1 Personaleinheiten für den Betreuungsaufwand pro Lernende bzw. pro
-Lernender.
+Lernender;
+j) der Sozialstellenpool im Umfang von 8 Personaleinheiten für Menschen,
+die aus gesundheitlichen Gründen in ihrer Leistungsfähigkeit eingeschränkt sind4);
+k) das Personal der Ombudsstelle5).
 §2
 Der Kantonsratbeschluss betreffend Bewilligung von Personalstellen in
-den Jahren 2005 bis 2008 vom 16. Dezember 20054) ist aufgehoben.
+den Jahren 2005 bis 2008 vom 16. Dezember 20056) ist aufgehoben.
 §3
 Dieser Beschluss tritt am 1. Januar 2009 in Kraft.
 
@@ -65,6 +68,10 @@ Gemäss RRB’s vom 11. Nov. 2008 (Amt für Verbraucherschutz); vom 28. Nov. 200
 3)
 Fassung gemäss Ziff. II. Änderung DSG vom 28. Aug. 2008 (GS 29, 919).
 4)
+Fassung gemäss Änderung vom 26. Aug. 2010 (GS 30, 575); in Kraft am 4. Sept. 2010.
+5)
+Fassung gemäss § 19 Ombudsgesetz vom 27. Mai 2010 (GS 30, 551); in Kraft am 4. Aug. 2010.
+6)
 GS 28, 241
 1)
 2)
