@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.07"
 title: "LOI sur l'exécution de la détention avant jugement"
 lang: "fr"
-version: "2010-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9e8c09eb-fda2-4426-b933-7a87e97662af/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e85493f7-31fe-4420-879a-3233786e4271/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24138"
 format: "portal-html"
 ---
@@ -29,33 +29,29 @@ décrète
 
 ###### Art. 1 Objet[^1]
 
-<sup>1</sup> La présente loi régit l'exécution de la détention avant jugement.
+<sup>1</sup> L'exécution de la détention avant jugement est régie par le Code de procédure pénale suisse ainsi que par la présente loi.
 
-<sup>2</sup> Elle a pour but d'organiser la détention de manière à répondre aux besoins de la procédure dont les détenus avant jugement font l'objet et de favoriser la réintégration desdits détenus dans la société libre.
+<sup>2</sup> La présente loi a pour but d'organiser la détention de manière à répondre aux besoins de la procédure dont les détenus avant jugement font l'objet et de favoriser la réintégration desdits détenus dans la société libre.
 
 ###### Art. 2 Champ d'application[^2]
 
-<sup>1</sup> La présente loi est applicable aux détenus avant jugement placés dans les établissements du canton de Vaud.
+<sup>1</sup> La présente loi est applicable aux détenus avant jugement placés dans les établissements du Canton de Vaud. Elle s'applique également aux détenus placés dans les établissements du Canton de Vaud en vue de l'extradition.
 
 <sup>2</sup> Elle n'est pas applicable aux détenus mineurs.
 
 ## Chapitre II Définition
 
-###### Art. 3 Détenus avant jugement[^3]
-
-<sup>1</sup> Sont des détenus avant jugement (ci-après : les détenus), au sens de la présente loi, les personnes à l'encontre desquelles une détention est ordonnée au cours d'une procédure pénale, en particulier dans les cas prévus par l'article 59 du Code de procédure pénale ou en vue de l'extradition.
+###### Art. 3 …[^3]
 
 ## Chapitre III Principes
 
 ###### Art. 4 Titre à la détention[^4]
 
-<sup>1</sup> Nul ne peut être admis ou retenu dans un établissement en qualité de détenu sans un mandat décerné par l'autorité cantonale ou fédérale compétente.
+<sup>1</sup> Nul ne peut être admis ou retenu dans un établissement en qualité de détenu sans une décision délivrée par le Tribunal des mesures de contrainte ou par un magistrat du Ministère public.
 
-<sup>2</sup> La détention liée à un flagrant délit est réservée. Elle s'effectue dans les locaux de détention et aux conditions décrits à l'article 8 de la présente loi.
+<sup>2</sup> …
 
-###### Art. 5 Proportionnalité[^5]
-
-<sup>1</sup> La liberté des détenus ne doit pas être restreinte au-delà de ce qu'exige le but de la détention ou l'ordre dans l'établissement.
+###### Art. 5 …[^5]
 
 # Titre II Organisation de l'execution de la detention avant jugement
 
@@ -123,15 +119,7 @@ décrète
 
 <sup>3</sup> Un règlement[^14] précise le statut des détenus et le régime de détention qui leur est applicable.
 
-###### Art. 8 Autres locaux de détention[^15]
-
-<sup>1</sup> Les cellules des postes de gendarmerie ou de police peuvent accueillir provisoirement des détenus.
-
-<sup>2</sup> La détention dans de tels locaux est limitée à vingt-quatre heures. Une fois ce délai écoulé, les détenus doivent être transférés dans un établissement de détention avant jugement.
-
-<sup>3</sup> Les responsables de ces locaux assurent la garde, l'hébergement et le traitement des détenus qui leur sont confiés.
-
-<sup>4</sup> Dans le cadre de leur mission, ils veillent au respect de la dignité des détenus.
+###### Art. 8 …[^15]
 
 ###### Art. 9 Comité des visiteurs[^16]
 
@@ -167,7 +155,7 @@ décrète
 
 ###### Art. 12 Conseils juridiques[^19]
 
-<sup>1</sup> Les détenus sont informés sans délai de leur droit de solliciter l'assistance d'un avocat.
+<sup>1</sup> …
 
 <sup>2</sup> L'établissement pénitentiaire fournit aux détenus les facilités nécessaires pour préparer leur défense et rencontrer leur avocat.
 
@@ -177,23 +165,23 @@ décrète
 
 <sup>2</sup> Sauf autorisation expresse de l'autorité dont les détenus dépendent, le personnel pénitentiaire ne peut laisser parvenir aucun objet ou message auxdits détenus, ni se charger pour eux d'aucune démarche.
 
-<sup>3</sup> Le règlement sur le statut des détenus et le régime de détention[^14] qui leur est applicable peut prévoir des dispositions dérogeant à l'alinéa précédent.
+<sup>3</sup> Le règlement sur le statut des détenus et le régime de détention qui leur est applicable peut prévoir des dispositions dérogeant à l'alinéa précédent.
 
 ###### Art. 14 Relations avec le monde extérieur[^21]
 
 <sup>1</sup> A moins que l'autorité dont ils dépendent n'ait prescrit des mesures particulières plus restrictives, les détenus ont accès aux livres, aux journaux et à d'autres moyens d'information. Les restrictions infligées à titre de sanction disciplinaire sont réservées.
 
-<sup>2</sup> A moins qu'après examen, l'autorité dont ils dépendent n'ait prescrit des mesures particulières plus restrictives, les détenus peuvent communiquer avec leur famille et d'autres personnes ainsi que recevoir des visites.
+<sup>2</sup> …
 
-<sup>3</sup> Sauf décision contraire de l'autorité précitée, les visites ne sont admises qu'à raison d'une personne à la fois et en présence d'un membre du personnel pénitentiaire ou d'un agent de police judiciaire.
+<sup>3</sup> Sauf décision contraire de la direction de la procédure, les visites ne sont admises qu'à raison d'une personne à la fois.
 
-<sup>4</sup> Les alinéas 2 et 3 du présent article ne sont pas applicables aux avocats des détenus.
+<sup>4</sup> …
 
 ###### Art. 15 Activités[^22]
 
 <sup>1</sup> En principe, les détenus disposent chaque jour d'un nombre d'heures suffisant pour exercer des activités hors cellule.
 
-<sup>2</sup> A ce titre, et sous réserve de mesures particulières plus restrictives prescrites par l'autorité dont ils dépendent, les détenus peuvent prendre part aux activités physiques, récréatives, ou de formation, proposées par les établissements de détention avant jugement. Les restrictions infligées à titre de sanction disciplinaire sont réservées.
+<sup>2</sup> Avec l'accord de la direction de la procédure, les détenus peuvent prendre part aux activités physiques, récréatives, ou de formation, proposées par les établissements de détention avant jugement. Les restrictions infligées à titre de sanction disciplinaires sont réservées.
 
 <sup>3</sup> Dans tous les cas, ils bénéficient quotidiennement d'une heure de promenade en plein air.
 
@@ -225,13 +213,13 @@ décrète
 
 ###### Art. 20 Recours auprès du Juge d'application des peines[^26]
 
-<sup>1</sup> Pour autant qu'elles concernent une sanction disciplinaire d'une durée supérieure à vingt jours, les décisions rendues sur recours par le Service pénitentiaire peuvent faire l'objet d'un recours auprès du juge d'application des peines.
+<sup>1</sup> Les décisions rendues sur recours par le Service pénitentiaire peuvent faire l'objet d'un recours auprès du juge d'application des peines.
 
 <sup>2</sup> Le recours auprès du juge d'application des peines s'exerce par écrit dans les trente jours dès la notification de la décision attaquée.
 
 <sup>3</sup> Les articles 3, 9 à 12, 18, 19, 20, alinéa 1, 21, 26, 27, alinéa 3, 29, 30, 34, 47, alinéas 2 et 3, 49, alinéa 1, 51, 55, 56, alinéa 2, 57, 63, 74, 75, 78, 79, alinéa 1, 80, 81, 86 et 89 à 91 de la loi sur la procédure administrative sont applicables par analogie.
 
-<sup>4</sup> Le juge d'application des peines statue en tant que dernière instance cantonale.
+<sup>4</sup> …
 
 ## Chapitre IV Du transfert dans un autre établissement
 
