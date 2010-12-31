@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "615.110"
 title: "Dekret über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.110/versions/656/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.110/versions/902/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über den Finanz- und Lastenausgleich \*
 
 (FLAD)
 
-Vom 29.05.1984 (Stand 01.01.2008)
+Vom 29.05.1984 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -78,7 +78,7 @@ beschliesst:
 
 - a) bis zum Kantonsmittel der Nettoverschuldung je Einwohnerin oder Einwohner jeder Gemeinde,
 - b) sofern die Gemeinden auf Grund ihrer finanziellen Perspektiven darauf angewiesen sind und
-- c) soweit der Finanzausgleichsfonds nach Ausschüttung der Ausgleichsbeiträge, der Übergangsbeiträge und der zusätzlichen Beiträge über die notwendigen Mittel verfügt.
+- c) \* soweit der Finanzausgleichsfonds nach Ausschüttung der Ausgleichsbeiträge und der zusätzlichen Beiträge über die notwendigen Mittel verfügt.
 
 ###### § 5 \* …
 
@@ -96,9 +96,11 @@ beschliesst:
 - d) Ausgaben und Einnahmen, die dem laufenden Rechnungsverkehr oder dem Investitionsbereich zuzuordnen sind (Investitionsbegriff),
 - e) die zusätzlichen Abschreibungen und die Reservebildung.
 
-###### § 9 Inkrafttreten
+###### § 9 Inkrafttreten und befristete Regelung \*
 
 <sup>1</sup> Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar 1984 in Kraft.
+
+<sup>2</sup> Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag gemäss § 2b wird für die Zahlungsjahre 2011 und 2012 auf einen Steuerfuss umgerechnet, der 5 Prozentpunkte über dem Kantonsmittel liegt. \*
 
 Aarau, den 29. Mai 1984
 
@@ -130,6 +132,9 @@ Bd. 11 S. 218
 | 22.02.2005 | 01.01.2006 | § 8 Abs. 1, lit. b) | geändert | 2005 S. 588 |
 | 22.02.2005 | 01.01.2006 | § 8 Abs. 1, lit. c) | aufgehoben | 2005 S. 588 |
 | 20.11.2007 | 01.01.2008 | § 2a | totalrevidiert | 2007 S. 542 |
+| 21.09.2010 | 01.01.2011 | § 4a Abs. 3, lit. c) | geändert | 2010/5-21 |
+| 21.09.2010 | 01.01.2011 | § 9 | Titel geändert | 2010/5-21 |
+| 21.09.2010 | 01.01.2011 | § 9 Abs. 2 | eingefügt | 2010/5-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -143,11 +148,14 @@ Bd. 11 S. 218
 | § 2b | 22.02.2005 | 01.01.2006 | eingefügt | 2005 S. 587 |
 | § 4 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 587 |
 | § 4a | 22.02.2005 | 01.01.2006 | eingefügt | 2005 S. 587 |
+| § 4a Abs. 3, lit. c) | 21.09.2010 | 01.01.2011 | geändert | 2010/5-21 |
 | § 5 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
 | § 6 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
 | § 7 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
 | § 8 Abs. 1, lit. a) | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 588 |
 | § 8 Abs. 1, lit. b) | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 588 |
 | § 8 Abs. 1, lit. c) | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
+| § 9 | 21.09.2010 | 01.01.2011 | Titel geändert | 2010/5-21 |
+| § 9 Abs. 2 | 21.09.2010 | 01.01.2011 | eingefügt | 2010/5-21 |
 
 [^1]: SAR 615.100
