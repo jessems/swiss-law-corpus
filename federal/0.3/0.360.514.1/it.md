@@ -4,12 +4,12 @@ sr: "0.360.514.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/322"
 title: "Trattato del 15 dicembre 2004 tra la Confederazione Svizzera e il Principato del Liechtenstein sulla cooperazione nell'ambito dei sistemi d'informazione svizzeri per le impronte digitali e per i profili del DNA (con all.)"
 lang: "it"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20060501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-322-20060501-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-322-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.363.514.1
+0.360.514.1
 
 Traduzione1
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 16 dicembre 20052
 Ratificato con strumenti scambiati il 30 aprile 2006
 Entrato in vigore il 1° maggio 2006
 
-(Stato 30 maggio 2006)
+(Stato 1° gennaio 2011)
 
 La Confederazione Svizzera
 e
@@ -60,7 +60,7 @@ RS 0.360.163.1
 
 1
 
-0.363.514.1
+0.360.514.1
 
 Cooperazione tra le autorità di polizia
 
@@ -118,7 +118,7 @@ e per i profili del DNA. Acc. con il Liechtenstein
 
 Art. 7
 
-0.363.514.1
+0.360.514.1
 
 Inoltro a Stati terzi
 
@@ -152,34 +152,38 @@ d)
 le informazioni compromettono lo scopo di un’istruttoria penale o di un’altra
 procedura istruttoria.
 
-Art. 9
+Art. 94
 
 Trattamento dei dati in altri sistemi
 
 I dati trasmessi dalle autorità del Liechtenstein nel quadro del presente Trattato
 possono essere trattati, in riferimento al loro numero di controllo e ai dati personali
-corrispondenti oppure alle informazioni sul luogo del reato, nel sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli (IPAS), nel
-sistema automatizzato di registrazione delle persone (AUPER) o nel Registro centrale degli stranieri (RCS).
+corrispondenti oppure alle informazioni sul luogo del reato, nel sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli (IPAS) o nel
+sistema d’informazione centrale sulla migrazione (SIMIC).
 Art. 10
 
 Archiviazione dei dati
 
 Se le autorità svizzere competenti mettono a disposizione e consegnano all’Archivio
 federale svizzero dati prelevati e trasmessi dalle autorità del Liechtenstein nel quadro del presente Trattato, esse chiedono preventivamente l’autorizzazione del governo del Principato del Liechtenstein.
+
+4
+
+Nuovo testo giusta lo scambio di note del 10 mar. 2011, in vigore dal 1° gen. 2011
+(RU 2011 2293).
+
+3
+
+0.360.514.1
 Art. 11
+
+Cooperazione tra le autorità di polizia
 
 Responsabilità
 
 (1) Se una persona subisce illecitamente un danno a causa dell’esecuzione del
 presente Trattato, gli Stati contraenti sono responsabili in conformità della loro
 legislazione nazionale.
-
-3
-
-0.363.514.1
-
-Cooperazione tra le autorità di polizia
-
 (2) Per il risarcimento versato ai danneggiati o ai loro successori in diritto, lo Stato
 contraente richiesto può, in base alle responsabilità dell’altro Stato contraente,
 esercitare parzialmente o totalmente regresso contro quest’ultimo.
@@ -217,7 +221,7 @@ legislazione federale svizzera.
 
 4
 
-0.363.514.1
+0.360.514.1
 
 Sistemi d’informazione svizzeri per le impronte digitali
 e per i profili del DNA. Acc. con il Liechtenstein
@@ -233,7 +237,7 @@ allo scambio degli strumenti di ratifica.
 può denunciarlo mediante notificazione scritta per via diplomatica. La denuncia ha
 effetto sei mesi dopo la ricezione della notificazione.
 (3) La registrazione del presente Trattato presso il Segretariato generale delle
-Nazioni Unite secondo l’articolo 102 dello Statuto delle Nazioni Unite4 è assicurata
+Nazioni Unite secondo l’articolo 102 dello Statuto delle Nazioni Unite5 è assicurata
 dalla Svizzera.
 In fede di che, i plenipotenziari hanno firmato il presente Trattato.
 Fatto a Vaduz, in due esemplari in lingua tedesca, il 15 dicembre 2004.
@@ -248,58 +252,81 @@ Jean-Luc Vez
 
 Adrian Hasler
 
-4
+5
 
 RS 0.120
 
 5
 
-0.363.514.1
+0.360.514.1
 
 Cooperazione tra le autorità di polizia
 
-Allegato
+Allegato6
 
 Lista delle disposizioni della legislazione federale svizzera
 applicabili nel Principato del Liechtenstein in virtù
 dell’articolo 2 del presente Trattato:
 n. RS
 
-Atto normativo
+Testo
 
 RU
 
+312.0
+
+Codice di diritto processuale penale svizzero del 5 ottobre
+2007 (Codice di procedura penale, CPP)
+
+2010 1881
+
+Sono applicabili gli art. 255–259 concernenti l’analisi
+del DNA, in particolare il prelievo di campioni e l’allestimento
+di profili nel contesto di un procedimento penale al fine della
+trasmissione alle autorità svizzere per l’ulteriore trattamento
 363
 
-Legge federale del 20 giugno 2003 sull’utilizzo di profili del
-DNA nel procedimento penale e per l’identificazione di
-persone sconosciute o scomparse (Legge sui profili del DNA)
+Legge federale del 20 giugno 2003 sull’utilizzo di profili
+del DNA nel procedimento penale e per l’identificazione
+di persone sconosciute o scomparse (Legge sui profili
+del DNA)
 
 2004 5269
+2010 1573
 
-sono applicabili gli art. 2, 8, 9, 11 cpv. 1, 2 e 4, 13 cpv. 2,
-14, 15 cpv. 1, 16, 17 cpv. 1, 18, 19, 20 cpv. 2, 23 cpv. 1; gli
-art. 3–7 e 23 cpv. 3 sono applicabili in relazione ai campioni
-del DNA trasmessi per il trattamento alle autorità svizzere
+Sono applicabili gli art. 1a, 2, 6, 8, 9, 11 cpv. 1, 2 e 4, l’art. 13
+cpv. 2, gli art. 14 e 15 cpv. 1, l’art. 16 cpv. 1 lett. a–f e
+cpv. 2–4, l’art. 17 cpv. 1, gli art. 18, 19, 20 cpv. 2 e l’art. 23
+cpv. 1
 363.1
 
-Ordinanza del 3 dicembre 2004 sull’utilizzo dei profili del
-DNA nel procedimento penale e per l’identificazione di
-persone sconosciute o scomparse (Ordinanza sui profili del
-DNA)
+Ordinanza del 3 dicembre 2004 sull’utilizzo di profili
+del DNA nel procedimento penale e per l’identificazione di
+persone sconosciute o scomparse (Ordinanza sui profili
+del DNA)
 
 2004 5279
+2005 3337
+2008 4943
 
-sono applicabili gli art. 1, 2 cpv. 1, 6, 8–11, 12 cpv. 1
-e 2, 14, 15, 19 e 22
+Sono applicabili gli art. 1, 2 cpv. 1, gli art. 6, 8–11, 12 cpv. 1
+e 2 e gli art. 14, 15 e 19
 361.3
 
 Ordinanza del 21 novembre 2001 sul trattamento dei dati
-segnaletici
-sono applicabili gli art. 2, 8 lett. a–c ed e, 13 cpv. 1, 14–16
-e 17 cpv. 2
+segnaletici di natura biometrica
+Sono applicabili gli art. 2, 8 lett. a–c ed e, gli art. 8a, 13
+cpv. 1, gli art. 14–16 e l’art. 17 cpv. 2
+
+6
 
 6
 
 2002 171
 2004 2577
+2006 957
+2006 1945
+2008 4943
+
+Nuovo testo giusta lo scambio di note del 10 mar. 2011, in vigore dal 1° gen. 2011
+(RU 2011 2293).
