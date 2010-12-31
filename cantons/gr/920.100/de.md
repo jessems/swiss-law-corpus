@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.100"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40081/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7781"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ Abs. 1
 5) Absatznummer gemäss Volksbeschluss vom 26. November 2000; siehe FN zu
 
 Art. 2 Abs. 1
-1.01.2008
+1.01.2011
 
 1
 
@@ -129,18 +129,19 @@ Abs. 1
 
 2
 
-1.01.2008
+1.01.2011
 
 Kantonales Waldgesetz
 
 920.100
 
 Art. 7
-1 1)
-Zuständige kantonale Behörde für die Erteilung von Ausnahmebewilli- Zuständigkeit
+1)Zuständige kantonale Behörde für die Erteilung von Ausnahmebewilli- Zuständigkeit
 gungen ist das Departement.
 2 2)
 Rodungsgesuche sind dem regionalen Amt für Wald einzureichen.
+1
+
 Art. 8
 1 3)
 Rodungsgesuche werden im Kantonsamtsblatt publiziert und liegen Auflage, Publikation,
@@ -159,7 +160,6 @@ Art.
 9 5)
 
 Art. 10
-1
 Rodungsersatz
 ... 6)
 2
@@ -167,6 +167,8 @@ Rodungsersatz
 3
 Vor Inangriffnahme der Rodung kann eine Sicherstellung des Ersatzes
 verlangt werden.
+1
+
 Art. 11
 Wird ausnahmsweise auf gleichwertigen Realersatz verzichtet, ist eine Ersatzabgabe
 Ersatzabgabe in Geld zu leisten.
@@ -190,7 +192,7 @@ Abs. 1
 Abs. 1
 7) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 Abs. 1
-1.01.2008
+1.01.2011
 
 3
 
@@ -254,7 +256,7 @@ gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 
 4
 
-1.01.2008
+1.01.2011
 
 Kantonales Waldgesetz
 
@@ -308,7 +310,7 @@ Januar 2008 in Kraft getreten.
 Abs. 1
 6) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1630; am 1.
 Januar 2008 in Kraft getreten.
-1.01.2008
+1.01.2011
 
 5
 
@@ -386,7 +388,7 @@ Januar 2008 in Kraft getreten.
 
 6
 
-1.01.2008
+1.01.2011
 
 Kantonales Waldgesetz
 
@@ -442,7 +444,7 @@ Abs. 1
 2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
 Abs. 1
-1.01.2008
+1.01.2011
 
 7
 
@@ -510,7 +512,7 @@ der Gemeinden ausgearbeitet.
 
 8
 
-1.01.2008
+1.01.2011
 
 Kantonales Waldgesetz
 
@@ -559,7 +561,7 @@ Januar 2008 in Kraft getreten.
 Januar 2008 in Kraft getreten.
 3) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1630; am 1.
 Januar 2008 in Kraft getreten.
-1.01.2008
+1.01.2011
 
 9
 
@@ -627,7 +629,7 @@ Januar 2008 in Kraft getreten.
 
 10
 
-1.01.2008
+1.01.2011
 
 Kantonales Waldgesetz
 
@@ -686,7 +688,7 @@ sofern diese im öffentlichen Interesse liegt.
 4
 Der Kanton fördert die Ausbildung und Übungen zur Waldbrandbekämpfung.
 
-1.01.2008
+1.01.2011
 
 11
 
@@ -727,12 +729,12 @@ FINANZIERUNG
 Art. 41 1)
 Der Kanton kann nach Massgabe des Bundesrechtes Beiträge für Förderungsmassnahmen in den Bereichen Schutz vor Naturereignissen, Schutzwald, biologische Vielfalt des Waldes und Waldwirtschaft gewähren.
 Art. 41a 2)
-1
 An Massnahmen zum Schutz vor Naturgefahren und zur Erfüllung der
 Funktion des Schutzwaldes leisten Bund und Kanton Beiträge von höchstens 80 Prozent der anerkannten Kosten.
 2
 An Massnahmen zur Erhaltung und Verbesserung der biologischen Vielfalt im Wald und zur Verbesserung der Wirtschaftlichkeit der Waldbewirtschaftung leisten Bund und Kanton Beiträge von höchstens 70 Prozent der
 anerkannten Kosten.
+1
 
 1) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
 
@@ -743,7 +745,7 @@ am 1. Januar 2008 in Kraft getreten.
 
 12
 
-1.01.2008
+1.01.2011
 
 Kantonales Waldgesetz
 
@@ -763,19 +765,16 @@ Art. 42a 3)
 Der Kanton übernimmt höchstens 35 Prozent der anerkannten Kosten für Forstpersonal
 die Aus- und Weiterbildung des Forstpersonals.
 Art. 42b 4)
-1
 Die Kosten für die Erarbeitung der Waldentwicklungspläne trägt der Forstliche
 Planung
 Kanton.
 2
 Die Aufwendungen für die Erstellung der forstlichen Betriebspläne gehen zu Lasten der Waldeigentümer.
-Art.
-
-43 5)
+1
 
 Art.
 
-44 6)
+43 – 45 5)
 
 1) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
 
@@ -791,38 +790,31 @@ Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
 1630; am 1. Januar 2008 in Kraft getreten.
 5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 Abs. 1
-6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
-Abs. 1
-1.01.2008
+1.01.2011
 
 13
 
 920.100
 
-Kantonales Waldgesetz
-
-Art.
-
 Kredite
+
+Kantonales Waldgesetz
 
 Art. 46
 1
-... 2)
-2 3)
+... 1)
+2 2)
 Die Investitionskredite werden durch den Kanton ausgelöst, welcher
 für die Sicherstellung der Rückzahlung haftet.
 3
-... 4)
+... 3)
 
 VI.
 Übertretungen
 
 Strafverfolgung:
 Zuständige
-Behörde,
-Strafanzeige
-
-45 1)
+Behörde
 
 Strafbestimmungen
 
@@ -834,51 +826,54 @@ sofern die Übertretung nicht bereits nach Bundesrecht geahndet wird.
 2
 Handelt der Täter fahrlässig, beträgt die Busse bis zu 5000 Franken.
 3
-Übertretungen der Vorschriften von Artikel 20 dieses Gesetzes werden
-durch die Gemeinden mit Busse bis zu 5000 Franken geahndet.
+... 4)
 4 5)
-Die Gemeinden können sodann Widerhandlungen gegen kommunales
-Recht als Übertretungen ahnden, sofern diese nicht bereits nach eidgenössischem oder kantonalem Recht unter Strafe gestellt sind.
-Art. 48
-1
-Vergehen gemäss Artikel 42 WaG 6) werden durch den Strafrichter beurteilt.
+In leichten Fällen kann von einer Strafe abgesehen werden.
+5 6)
+Die Gemeinden können Widerhandlungen gegen kommunales Recht
+als Übertretungen ahnden, sofern diese nicht bereits nach eidgenös-sischem oder kantonalem Recht unter Strafe gestellt sind.
+Art. 48 7)
+Übertretungen der Vorschriften von Artikel 20 dieses Gesetzes werden
+von den Gemeinden beurteilt, soweit das bundesrechtliche Ordnungsbussenverfahren Anwendung findet.
 2
-Übertretungen gemäss Artikel 43 WaG und Übertretungen des kantonalen Forstrechtes werden durch das Departement beurteilt.
+Die Verfolgung und Beurteilung der übrigen forstrechtlichen Verstösse
+obliegt den ordentlichen Strafbehörden.
+1
 
 1) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
 Abs. 1
-2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
+2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
 Abs. 1
-3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
+3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
 Abs. 1
-4) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
+4) Aufgehoben gemäss Anhang Ziffer 30 EGzStPO, KA 2010, 2415; am 1. Januar
 
-Abs. 1
-5) Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
+2011 in Kraft getreten
+5) Fassung gemäss Anhang Ziffer 30 EGzStPO, KA 2010, 2415; am 1. Januar
 
-Abs. 1
-6) SR 921.0
+2011 in Kraft getreten
+6) Einfügung gemäss Anhang Ziffer 30 EGzStPO, KA 2010, 2415; am 1. Januar
+
+2011 in Kraft getreten
+7) Fassung gemäss Anhang Ziffer 30 EGzStPO, KA 2010, 2415; am 1. Januar
+
+2011 in Kraft getreten
 
 14
 
-1.01.2008
+1.01.2011
 
 Kantonales Waldgesetz
 
+Art.
+
 920.100
 
-1)Vergehen sind der Staatsanwaltschaft, Übertretungen dem regionalen
-Amt für Wald oder dem zuständigen Amt anzuzeigen. Die Kreisämter und
-die Kantonspolizei sind jedoch zur Entgegennahme aller
-Strafanzeigen verpflichtet.
-3
+49 1)
 
-Art. 49
-Das Verfahren richtet sich nach den Bestimmungen der Strafprozessord- Verfahren
-nung 2) über das Strafverfahren vor Verwaltungsbehörden.
 Art. 50
 Kommt ein Pflichtiger einer angeordneten Massnahme im Sinne dieses Ersatzvornahme
 Gesetzes innert der angesetzten Frist nicht nach, erfolgt die Ersatzvornahme durch den kantonalen Forstdienst auf Kosten des Pflichtigen.
@@ -893,101 +888,103 @@ VERFAHREN
 
 Art.
 
-51 3)
+51 2)
 
 Art. 52
-1
 Wenn Massnahmen zur Walderhaltung oder die Erstellung von Bauten Enteignung
-und Anlagen zur Walderschliessung sowie zum Schutze vor
-Naturereignissen es erfordern, können Kanton, Gemeinden und öffentlichrechtliche Körperschaften das kantonale Enteignungsrecht beanspruchen.
+und Anlagen zur Walderschliessung sowie zum Schutze vor Naturereignissen es erfordern, können Kanton, Gemeinden und öffentlich-rechtliche
+Körperschaften das kantonale Enteignungsrecht beanspruchen.
 2
 Sofern nicht der Kanton Bauherr ist, wird die Enteignungsbewilligung
 durch das Departement erteilt.
 3Erstreckt sich der Gegenstand der Enteignung auf Gebiet mehrerer Kantone, ist das Enteignungsrecht des Bundes anwendbar.
+1
 
-1) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
+2.
 
-zung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1630; am 1.
-Januar 2008 in Kraft getreten.
-2) BR 350.000
-3) Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+VOLLZUG
+
+Art. 53 3)
+Der Grosse Rat regelt das Nähere in einer Verordnung. Er erlässt insbe- Zuständigkeiten
+sondere Bestimmungen über den Schutz des Waldes, den Schutz vor Naturereignissen, die Pflege und Nutzung des Waldes, die Finanzierung von
+Förderungsmassnahmen sowie die Ahndung von Widerhandlungen gegen
+die Waldgesetzgebung bei Bagatellfällen.
+
+1) Aufgehoben gemäss Anhang Ziffer 30 EGzStPO, KA 2010, 2415; am 1. Januar
+
+2011 in Kraft getreten
+gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 (VRG), AGS 2006, KA 3331, am 1. Januar 2007 in Kraft getreten.
-1.01.2008
+3) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1630; am 1.
+Januar 2008 in Kraft getreten.
+2) Aufgehoben
+
+1.01.2011
 
 15
 
 920.100
-
-Kantonales Waldgesetz
-
-2.
-Zuständigkeiten
 
 Zuständigkeit der
 Gemeinden
 
 Forstorganisation
 
-VOLLZUG
+Kantonales Waldgesetz
 
-Art. 53 1)
-Der Grosse Rat regelt das Nähere in einer Verordnung. Er erlässt insbesondere Bestimmungen über den Schutz des Waldes, den Schutz vor
-Naturereignissen, die Pflege und Nutzung des Waldes, die Finanzierung
-von Förderungsmassnahmen sowie die Ahndung von Widerhandlungen
-gegen die Waldgesetzgebung bei Bagatellfällen.
 Art. 54
-1 2)
+1 1)
 Die Gemeinden können in Übereinstimmung mit dem übergeordneten
 Recht eine Gemeindewaldordnung erlassen. Diese bedarf der Zustimmung
 des zuständigen Amtes.
 2
 Sofern eine Gemeinde keine Waldordnung erlässt, gilt die Normalwaldordnung des Kantons.
 Art. 55
-1 3)
+1 2)
 Organe des Forstdienstes sind das zuständige Amt sowie die regionalen Ämter für Wald und Revierforstämter.
 2
 Innerhalb der Forstkreise sind die Waldflächen in Forstreviere eingeteilt.
-3 4)
+3 3)
 Der Vorsteher des zuständigen Amtes leitet und beaufsichtigt den
 Forstdienst.
-4 5)
+4 4)
 Als Leiter eines regionalen Amtes für Wald können nur Forstingenieure gewählt werden, die im Besitze des eidgenössischen Wählbarkeitsausweises für eine höhere Forstbeamtung sind.
 5
 Als Leiter eines Forstrevieres können nur diplomierte Förster eingestellt
 werden.
 
+VIII. Schlussbestimmungen
+Aufhebung
+bisherigen Rechts
+
+Art. 56
+Diesem Gesetze widersprechende Bestimmungen sind aufgehoben, insbesondere:
+1. das Forstgesetz des Kantons Graubünden vom 6. Oktober 1963; 5)
+2. Artikel 3 Buchstabe a Ziffer 7 des Wirtschaftsförderungsgesetzes
+vom 23. September 1990. 6)
+
 1) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
 
-zung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1630; am 1.
+zung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 200, 1630; am 1.
 Januar 2008 in Kraft getreten.
-2) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 200, 1630; am 1.
+2) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1630; am 1.
 Januar 2008 in Kraft getreten.
 3) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1630; am 1.
 Januar 2008 in Kraft getreten.
 4) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1630; am 1.
 Januar 2008 in Kraft getreten.
-5) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1630; am 1.
-Januar 2008 in Kraft getreten.
+5) AGS 1964, 410
+6) BR 932.100
 
 16
 
-1.01.2008
+1.01.2011
 
 Kantonales Waldgesetz
 
 920.100
 
-VIII. Schlussbestimmungen
-Art. 56
-Diesem Gesetze widersprechende Bestimmungen sind aufgehoben, insbe- Aufhebung
-bisherigen Rechts
-sondere:
-1)
-1. das Forstgesetz des Kantons Graubünden vom 6. Oktober 1963;
-2. Artikel 3 Buchstabe a Ziffer 7 des Wirtschaftsförderungsgesetzes
-vom 23. September 1990. 2)
 Art. 57
-1
 Für die beim Inkrafttreten dieses Gesetzes hängigen Verfahren gilt das Übergangsneue Recht. Die nach altem Recht zuständige Behörde erledigt die hängi- bestimmungen
 gen Verfahren.
 2
@@ -1002,15 +999,15 @@ Umstrittene Weiderechte sind innert 20 Jahren nach Inkrafttreten des Gesetzes zu
 5
 Die bestehenden Waldordnungen der Gemeinden sind innert fünf Jahren
 dem neuen Recht anzupassen.
+1
+
 Art. 58
 Dieses Gesetz wird nach Annahme durch das Volk und der Genehmigung Inkrafttreten
-durch den Bund 3) von der Regierung in Kraft 4) gesetzt.
+durch den Bund 1) von der Regierung in Kraft 2) gesetzt.
 
-1) AGS 1964, 410
-2) BR 932.100
-3) Mit Entscheid vom 17. März 1995 vom EDI genehmigt
-4) Mit RB vom 26. September 1995 auf den 1. Januar 1996 in Kraft gesetzt
+1) Mit Entscheid vom 17. März 1995 vom EDI genehmigt
+2) Mit RB vom 26. September 1995 auf den 1. Januar 1996 in Kraft gesetzt
 
-1.01.2008
+1.01.2011
 
 17
