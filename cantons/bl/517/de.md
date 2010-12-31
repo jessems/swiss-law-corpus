@@ -3,341 +3,205 @@ jurisdiction: "BL"
 number: "517"
 title: "Gesetz über den Anbau und die Abgabe von Hanf und Hanfprodukten"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/8255/de"
+version: "2011-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/517/versions/532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2274"
-format: "pdf"
+format: "lexwork"
 ---
 
-Erlasstitel
-
-Gesetz über den Anbau und die Abgabe von Hanf und
-Hanfprodukten
-
-1
-
-SGS-Nr.
-
 517
 
-GS-Nr.
+Gesetz<br>über den Anbau und die Abgabe von Hanf und Hanfprodukten
 
-35.681
+Vom 12.05.2005 (Stand 01.01.2011)
 
-Gesetz
-über den Anbau und die Abgabe von Hanf und
-Hanfprodukten
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], beschliesst:[^2]
 
-Erlassdatum 12. Mai 2005 (LRV 2004-185)
-In Kraft seit
+###### § 1 Geltungsbereich, Grundsatz
 
-517
+<sup>1</sup> Dieses Gesetz regelt den Anbau und die Abgabe von Hanf und Hanfprodukten.
 
-1. Januar 2006
+<sup>2</sup> Es dürfen nur Hanf und Hanfprodukte angebaut beziehungsweise abgegeben werden, welche nicht als Betäubungsmittel gelten. Die Bestimmungen des Bundesrechts bleiben vorbehalten.
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+# 1 Anbau
 
-Vom 12. Mai 2005 1
+###### § 2 Meldepflicht
 
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+<sup>1</sup> Der Anbau von Hanf ist meldepflichtig.
+
+<sup>2</sup> Hanfanpflanzungen sind vor der Aussaat der zuständigen Behörde zu melden.
+
+<sup>3</sup> Davon ausgenommen sind Anpflanzungen von weniger als 10 Pflanzen, sofern nach den Umständen jegliche kommerzielle Absicht ausgeschlossen werden kann.
+
+###### § 3 Zweck und Inhalt der Meldung
+
+<sup>1</sup> Die Meldepflicht bezweckt die Kontrolle des Saatgutes und der zu erwartenden Hanfernte hinsichtlich deren Verwendungsmöglichkeit.
+
+<sup>2</sup> Die Meldung enthält Angaben über
+
+- a. die anzubauende Sorte,
+- b. die Herkunft des Saatgutes,
+- c. den zu erwartenden THC-Gehalt,
+- d. die genaue Örtlichkeit und Grösse der Anbaufläche,
+- e. die verantwortlichen Produzentinnen oder Produzenten,
+- f. den vorgesehenen Verwendungszweck,
+- g. die bekannten Abnehmerinnen oder Abnehmer sowie allfällige Verträge mit diesen.
+
+<sup>3</sup> Der Nachweis, dass der Anbau nicht zum Zweck der Betäubungsmittelgewinnung erfolgt, obliegt der anpflanzenden Person. Der Regierungsrat regelt die näheren Anforderungen an diesen Nachweis.
+
+###### § 4 Ernte und Verwendung
+
+<sup>1</sup> Der voraussichtliche Erntezeitpunkt ist der zuständigen Behörde mindestens 15 Tage im Voraus schriftlich unter Angabe der konkreten Verwendungsart sowie des Lagerungs- und Verarbeitungsortes zu melden.
+
+<sup>2</sup> Sofern die Ernte nicht selbst verarbeitet wird, ist deren Abnehmerin oder Abnehmer bekannt zu geben.
+
+# 2 Abgabe
+
+###### § 5 Bewilligungspflicht
+
+<sup>1</sup> Die Abgabe von Hanf und Hanfprodukten gemäss § 1 Absatz 2 ist bewilligungspflichtig.
+
+<sup>2</sup> Der Nachweis, dass die abzugebenden Produkte nicht Betäubungsmittel im Sinne des Bundesrechts sind, obliegt der gesuchstellenden Person. Der Regierungsrat regelt die näheren Anforderungen an diesen Nachweis.
+
+###### § 6 Ausnahmen von der Bewilligungspflicht
+
+<sup>1</sup> Von der Bewilligungspflicht gemäss § 5 sind ausgenommen:
+
+- a. Hanfprodukte, die gemäss den Bestimmungen des Bundesrechts als Lebensmittel gelten;
+- b. Hanfprodukte, die weder gegessen, getrunken, inhaliert, geraucht oder auf andere Weise konsumiert noch durch Verarbeitung oder Zubereitung dafür geeignet gemacht werden können;
+- c. die Abgabe durch Personen oder Stellen gemäss Artikel 9 - 14 des Betäubungsmittelgesetzes[^3];
+- d. die Abgabe durch Inhaberinnen oder Inhaber von Bewilligungen gemäss Artikel 4 des Betäubungsmittelgesetzes.
+
+###### § 7 Verbotene Abgabe
+
+<sup>1</sup> Die Abgabe von Hanf und Hanfprodukten ist verboten:
+
+- a. in Schulen;
+- b. in unmittelbarer Nähe von Schulen oder anderer für Jugendliche bestimmten Einrichtungen wie Heime, Jugendhäuser, Jugendclubwirtschaften, Sportanlagen und dergleichen.
+
+Dieses Verbot gilt nicht für Hanfprodukte gemäss § 6 Buchstaben a und b.
+
+###### § 8 Bewilligung
+
+<sup>1</sup> Die Bewilligung lautet auf einen bestimmten Betrieb und eine bestimmte natürliche, volljährige und handlungsfähige Person, die für die Führung dieses Betriebs verantwortlich ist. Eine Person kann nicht mehrere Betriebe führen, die gleichzeitig geöffnet sind.
+
+<sup>2</sup> Die Bewilligung ist nicht auf Dritte übertragbar.
+
+###### § 9 Persönliche Voraussetzungen
+
+<sup>1</sup> Die Bewilligung wird erteilt, wenn die verantwortliche Person Gewähr für eine gesetzmässige Führung des Betriebs bietet.
+
+<sup>2</sup> Diese Gewähr ist insbesondere nicht gegeben, wenn die gesuchstellende Person
+
+- a. persönlich oder mit einer durch sie geführten Firma aus betrieblichen Gründen in Konkurs geraten ist oder gerät oder entsprechende Verlustscheine vorliegen, oder
+- b. Verstösse gegen straf- oder verwaltungsrechtliche Bestimmungen aufweist, die für die Betriebsführung relevant sind.
+
+###### § 10 Verantwortliche Person
+
+<sup>1</sup> Die verantwortliche Person im Sinne von § 8 Absatz 1 sowie die anderen im Betrieb arbeitenden Personen gewährleisten nach Massgabe ihres Aufgabenbereichs gegenüber den Behörden, Kunden und Dritten die Einhaltung der gesetzlichen Bestimmungen.
+
+<sup>2</sup> Sie melden bewilligungsrelevante Änderungen ihrer Verhältnisse unaufgefordert und umgehend der Bewilligungsbehörde.
+
+###### § 11 Verfahren
+
+<sup>1</sup> Gesuche um Bewilligungen nach § 5 müssen enthalten:
+
+- a. die genaue Bezeichnung der verantwortlichen Person sowie einen Betreibungsregisterauszug und einen Strafregisterauszug, die nicht älter als einen Monat sein dürfen;
+- b. die genaue Bezeichnung der Geschäftslokale;
+- c. genaue Angaben über die zur Abgabe vorgesehenen Hanfprodukte einschliesslich deren THC-Gehalt.
+
+# 3 Weitere Bestimmungen
+
+###### § 12 Zuständigkeit
+
+<sup>1</sup> Der Regierungsrat bestimmt, welche Behörden für den Vollzug dieses Gesetzes zuständig sind.
+
+###### § 13 Gebühren
+
+<sup>1</sup> Gebühren werden erhoben für:
+
+- a. die Bearbeitung eines Bewilligungsgesuchs: 250 Fr. bis 1'000 Fr.
+- b. Bewilligungsänderungen: 100 Fr. bis 500 Fr. pro Fall
+- c. andere Verfügungen und Dienstleistungen im Zusammenhang mit dem Vollzug dieses Gesetzes: 100 Fr. bis 2'000 Fr. pro Fall
+
+<sup>2</sup> Die Gebühr wird nach dem Betriebscharakter, der Betriebsgrösse und dem administrativen Aufwand bemessen. Auslagen werden zusätzlich in Rechnung gestellt.
+
+<sup>3</sup> Die Bewilligungsgebühren nach Absatz 1 sind bis spätestens 30 Tage nach Erhalt der Rechnung zu begleichen. Wird der vorgeschriebene Zahlungstermin trotz eingeschriebener Mahnung nicht eingehalten, gilt dies als Verzicht auf die entsprechende Bewilligung.
+
+###### § 14 Vollzug
+
+<sup>1</sup> Kontrollen der anbauenden oder abgebenden Personen sowie Kontrollen der Anpflanzungen und Betriebe können jederzeit und ohne Vorankündigung erfolgen.
+
+<sup>2</sup> Die verantwortlichen Personen gemäss § 10 sind verpflichtet, den zuständigen Behörden jederzeit Zutritt zu allen Flächen und Räumlichkeiten des Betriebs sowie Einsicht in die Vorräte und Unterlagen zu gewähren. Die Geschäftsunterlagen sind mindestens 10 Jahre aufzubewahren.
+
+<sup>3</sup> Die zuständigen Behörden können jederzeit Proben entnehmen und THC-Analysen vornehmen lassen. Übersteigen die ermittelten Werte jene, welche bei der Anmeldung nach § 3 oder dem Bewilligungsgesuch nach § 5 deklariert wurden, werden die Kosten der Analysen der anbauenden oder abgebenden Personen auferlegt.
+
+<sup>4</sup> Die Bewilligungsbehörde kann verdeckte Testkäufe vornehmen. Nach deren Durchführung werden die verantwortlichen Personen oder die Betriebe über das Ergebnis informiert.
+
+###### § 15 Information
+
+<sup>1</sup> Die Gerichte teilen den zuständigen Behörden sämtliche bewilligungsrelevanten Urteile sowie die Staatsanwaltschaft die entsprechenden Strafbefehle gegen Personen mit, die Hanf oder Hanfprodukte anbauen oder abgeben. Auf Verlangen stellen sie den zuständigen Behörden die Verfahrensakten zur Einsicht zur Verfügung. \*
+
+<sup>2</sup> Die Verwaltungsstellen informieren sich gegenseitig über alle ihre Entscheide, soweit sie bewilligungsrelevante Aspekte über hanfanbauende oder -abgebende Personen oder Betriebe betreffen.
+
+###### § 16 Verwaltungsmassnahmen
+
+<sup>1</sup> Werden Verstösse gegen dieses Gesetz festgestellt oder ist in anderer Weise keine Gewähr für eine einwandfreie Betriebsführung gegeben, kann die zuständige Behörde jederzeit und unabhängig vom Ausgang eines allfälligen Strafverfahrens Verwaltungsmassnahmen anordnen, namentlich
+
+- a. persönliche oder betriebliche Auflagen;
+- b. zeitliche oder andere Einschränkungen;
+- c. Beschlagnahmung der Anpflanzung oder des im Betrieb befindlichen Hanfs oder der Hanfprodukte sowie deren Vernichtung, wenn keine oder keine sofortige gesetzeskonforme und wirtschaftlich sinnvolle Verwertung möglich ist;
+- d. Entzug der Bewilligung sowie die vorübergehende oder dauernde Schliessung des Betriebs.
+
+<sup>2</sup> Die Bestimmungen der Schweizerischen Strafprozessordnung[^4] bleiben vorbehalten. \*
+
+###### § 17 Strafen
+
+<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
+
+- a. der Meldepflicht gemäss § 2 oder § 4 nicht nachkommt;
+- b. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im Besitz der entsprechenden Bewilligung zu sein;
+- c. den übrigen Verpflichtungen nach diesem Gesetz nicht nachkommt;
+- d. die in einer Bewilligung eingeräumten Rechte überschreitet;
+- e. die gestützt auf dieses Gesetz getroffenen Anordnungen missachtet;
+- f. wissentlich Flächen oder Räume zur Verfügung stellt, auf denen oder in denen Widerhandlungen gegen dieses Gesetz ausgeübt werden.
+
+<sup>2</sup> Ist die Widerhandlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch für Bussen und Kosten. Im Verfahren stehen ihr die Rechte einer Partei zu.
+
+###### § 18 Übergangsrecht
+
+<sup>1</sup> Personen und Betriebe, die unter die Bewilligungspflicht fallen, müssen innert 2 Monaten seit Inkrafttreten dieses Gesetzes um eine entsprechende Bewilligung ersuchen oder die Abgabe von Hanf und Hanfprodukten einstellen.
+
+<sup>2</sup> Bestehende Anpflanzungen und Ernten müssen im selben Zeitraum der zuständigen Behörde gemeldet oder vernichtet werden.
+
+###### § 19 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^5].
 
 GS 35.0681
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 2 , beschliesst:
+# Anhänge
 
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/145)
 
-GS-Nr.
+# Änderungstabelle - Nach Beschlussdatum
 
-In Kraft seit
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 12.05.2005 | 01.01.2006 | Erlass | Erstfassung | GS 35.0681 |
+| 12.03.2009 | 01.01.2011 | § 15 Abs. 1 | geändert | GS 37.108 |
+| 12.03.2009 | 01.01.2011 | § 16 Abs. 2 | geändert | GS 37.108 |
 
-Bemerkungen
+# Änderungstabelle - Nach Paragraf
 
-§1
-Geltungsbereich, Grundsatz
-Dieses Gesetz regelt den Anbau und die Abgabe von Hanf und Hanfprodukten.
-2
-Es dürfen nur Hanf und Hanfprodukte angebaut beziehungsweise abgegeben
-werden, welche nicht als Betäubungsmittel gelten. Die Bestimmungen des
-Bundesrechts bleiben vorbehalten.
-1
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 12.05.2005 | 01.01.2006 | Erstfassung | GS 35.0681 |
+| § 15 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.108 |
+| § 16 Abs. 2 | 12.03.2009 | 01.01.2011 | geändert | GS 37.108 |
 
-A.
-
-Anbau
-
-§2
-Meldepflicht
-1
-Der Anbau von Hanf ist meldepflichtig.
-2
-Hanfanpflanzungen sind vor der Aussaat der zuständigen Behörde zu melden.
-3
-Davon ausgenommen sind Anpflanzungen von weniger als 10 Pflanzen, sofern
-nach den Umständen jegliche kommerzielle Absicht ausgeschlossen werden
-kann.
-§3
-Zweck und Inhalt der Meldung
-1
-Die Meldepflicht bezweckt die Kontrolle des Saatgutes und der zu erwartenden
-Hanfernte hinsichtlich deren Verwendungsmöglichkeit.
-2
-Die Meldung enthält Angaben über
-a. die anzubauende Sorte,
-b. die Herkunft des Saatgutes,
-c. den zu erwartenden THC-Gehalt,
-d. die genaue Örtlichkeit und Grösse der Anbaufläche,
-1
-2
-
-In der Volksabstimmung vom 25. September 2005 angenommen.
-GS 29.276, SGS 100
-
-76 - 1.1.2006
-
-2
-
-517
-
-3
-
-517
-
-e.
-f.
-g.
-
-die verantwortlichen Produzentinnen oder Produzenten,
-den vorgesehenen Verwendungszweck,
-die bekannten Abnehmerinnen oder Abnehmer sowie allfällige Verträge mit
-diesen.
-
-a.
-b.
-
-in Schulen;
-in unmittelbarer Nähe von Schulen oder anderer für Jugendliche bestimmten
-Einrichtungen wie Heime, Jugendhäuser, Jugendclubwirtschaften, Sportanlagen und dergleichen.
-
-3
-
-Der Nachweis, dass der Anbau nicht zum Zweck der Betäubungsmittelgewinnung erfolgt, obliegt der anpflanzenden Person. Der Regierungsrat regelt die
-näheren Anforderungen an diesen Nachweis.
-§4
-Ernte und Verwendung
-Der voraussichtliche Erntezeitpunkt ist der zuständigen Behörde mindestens 15
-Tage im Voraus schriftlich unter Angabe der konkreten Verwendungsart sowie
-des Lagerungs- und Verarbeitungsortes zu melden.
-2
-Sofern die Ernte nicht selbst verarbeitet wird, ist deren Abnehmerin oder Abnehmer bekannt zu geben.
-1
-
-Dieses Verbot gilt nicht für Hanfprodukte gemäss § 6 Buchstaben a und b.
-§8
-Bewilligung
-1
-Die Bewilligung lautet auf einen bestimmten Betrieb und eine bestimmte natürliche, volljährige und handlungsfähige Person, die für die Führung dieses Betriebs
-verantwortlich ist. Eine Person kann nicht mehrere Betriebe führen, die gleichzeitig geöffnet sind.
-2
-Die Bewilligung ist nicht auf Dritte übertragbar.
-§9
-Persönliche Voraussetzungen
-Die Bewilligung wird erteilt, wenn die verantwortliche Person Gewähr für eine
-gesetzmässige Führung des Betriebs bietet.
-2
-Diese Gewähr ist insbesondere nicht gegeben, wenn die gesuchstellende
-Person
-a. persönlich oder mit einer durch sie geführten Firma aus betrieblichen Gründen in Konkurs geraten ist oder gerät oder entsprechende Verlustscheine
-vorliegen, oder
-b. Verstösse gegen straf- oder verwaltungsrechtliche Bestimmungen aufweist,
-die für die Betriebsführung relevant sind.
-
-1
-
-B.
-
-Abgabe
-
-§5
-Bewilligungspflicht
-1
-Die Abgabe von Hanf und Hanfprodukten gemäss § 1 Absatz 2 ist bewilligungspflichtig.
-2
-Der Nachweis, dass die abzugebenden Produkte nicht Betäubungsmittel im
-Sinne des Bundesrechts sind, obliegt der gesuchstellenden Person. Der Regierungsrat regelt die näheren Anforderungen an diesen Nachweis.
-§6
-Ausnahmen von der Bewilligungspflicht
-Von der Bewilligungspflicht gemäss § 5 sind ausgenommen:
-a. Hanfprodukte, die gemäss den Bestimmungen des Bundesrechts als Lebensmittel gelten;
-b. Hanfprodukte, die weder gegessen, getrunken, inhaliert, geraucht oder auf
-andere W eise konsumiert noch durch Verarbeitung oder Zubereitung dafür
-geeignet gemacht werden können;
-c. die Abgabe durch Personen oder Stellen gemäss Artikel 9 - 14 des Betäubungsmittelgesetzes 1 ;
-d. die Abgabe durch Inhaberinnen oder Inhaber von Bewilligungen gemäss
-Artikel 4 des Betäubungsmittelgesetzes.
-§7
-Verbotene Abgabe
-Die Abgabe von Hanf und Hanfprodukten ist verboten:
-1
-
-§ 10
-Verantwortliche Person
-Die verantwortliche Person im Sinne von § 8 Absatz 1 sowie die anderen im
-Betrieb arbeitenden Personen gewährleisten nach Massgabe ihres Aufgabenbereichs gegenüber den Behörden, Kunden und Dritten die Einhaltung der
-gesetzlichen Bestimmungen.
-2
-Sie melden bewilligungsrelevante Änderungen ihrer Verhältnisse unaufgefordert
-und umgehend der Bewilligungsbehörde.
-
-1
-
-§ 11
-Verfahren
-Gesuche um Bewilligungen nach § 5 müssen enthalten:
-a. die genaue Bezeichnung der verantwortlichen Person sowie einen Betreibungsregisterauszug und einen Strafregisterauszug, die nicht älter als einen
-Monat sein dürfen;
-b. die genaue Bezeichnung der Geschäftslokale;
-c. genaue Angaben über die zur Abgabe vorgesehenen Hanfprodukte einschliesslich deren THC-Gehalt.
-
-Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz,
-BetmG, SR 812.121)
-
-76 - 1.1.2006
-
-4
-C.
-
-517
-W eitere Bestimmungen
-
-§ 12
-Zuständigkeit
-Der Regierungsrat bestimmt, welche Behörden für den Vollzug dieses Gesetzes
-zuständig sind.
-§ 13
-Gebühren
-Gebühren werden erhoben für:
-a. die Bearbeitung eines Bewilligungsgesuchs
-250 Fr. bis 1'000 Fr.
-b. Bewilligungsänderungen
-100 Fr. bis 500 Fr. pro Fall
-c. andere Verfügungen und Dienstleistungen im 100 Fr. bis 2'000 Fr. pro Fall
-Zusammenhang mit dem Vollzug dieses Gesetzes
-
-1
-
-2
-
-Die Gebühr wird nach dem Betriebscharakter, der Betriebsgrösse und dem
-administrativen Aufwand bemessen. Auslagen werden zusätzlich in Rechnung
-gestellt.
-3
-Die Bewilligungsgebühren nach Absatz 1 sind bis spätestens 30 Tage nach
-Erhalt der Rechnung zu begleichen. W ird der vorgeschriebene Zahlungstermin
-trotz eingeschriebener Mahnung nicht eingehalten, gilt dies als Verzicht auf die
-entsprechende Bewilligung.
-§ 14
-Vollzug
-1
-Kontrollen der anbauenden oder abgebenden Personen sowie Kontrollen der
-Anpflanzungen und Betriebe können jederzeit und ohne Vorankündigung erfolgen.
-2
-Die verantwortlichen Personen gemäss § 10 sind verpflichtet, den zuständigen
-Behörden jederzeit Zutritt zu allen Flächen und Räumlichkeiten des Betriebs
-sowie Einsicht in die Vorräte und Unterlagen zu gewähren. Die Geschäftsunterlagen sind mindestens 10 Jahre aufzubewahren.
-3
-Die zuständigen Behörden können jederzeit Proben entnehmen und THCAnalysen vornehmen lassen. Übersteigen die ermittelten W erte jene, welche bei
-der Anmeldung nach § 3 oder dem Bewilligungsgesuch nach § 5 deklariert
-wurden, werden die Kosten der Analysen der anbauenden oder abgebenden
-Personen auferlegt.
-4
-Die Bewilligungsbehörde kann verdeckte Testkäufe vornehmen. Nach deren
-Durchführung werden die verantwortlichen Personen oder die Betriebe über das
-Ergebnis informiert.
-§ 15
-Information
-Die Gerichte teilen den zuständigen Behörden sämtliche bewilligungsrelevanten
-Urteile gegen Personen mit, die Hanf oder Hanfprodukte anbauen oder abgeben.
-Auf Verlangen stellen sie den zuständigen Behörden die Verfahrensakten zur
-
-1
-
-5
-
-517
-
-Einsicht zur Verfügung.
-2
-Die Verwaltungsstellen informieren sich gegenseitig über alle ihre Entscheide,
-soweit sie bewilligungsrelevante Aspekte über hanfanbauende oder -abgebende
-Personen oder Betriebe betreffen.
-§ 16
-Verwaltungsmassnahmen
-1
-W erden Verstösse gegen dieses Gesetz festgestellt oder ist in anderer W eise
-keine Gewähr für eine einwandfreie Betriebsführung gegeben, kann die zuständige Behörde jederzeit und unabhängig vom Ausgang eines allfälligen
-Strafverfahrens Verwaltungsmassnahmen anordnen, namentlich
-a. persönliche oder betriebliche Auflagen;
-b. zeitliche oder andere Einschränkungen;
-c. Beschlagnahmung der Anpflanzung oder des im Betrieb befindlichen Hanfs
-oder der Hanfprodukte sowie deren Vernichtung, wenn keine oder keine
-sofortige gesetzeskonforme und wirtschaftlich sinnvolle Verwertung möglich
-ist;
-d. Entzug der Bewilligung sowie die vorübergehende oder dauernde Schliessung des Betriebs.
-2
-
-Die Bestimmungen der Strafprozessordnung1 bleiben vorbehalten.
-
-§ 17
-Strafen
-1
-Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
-a. der Meldepflicht gemäss § 2 oder § 4 nicht nachkommt;
-b. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im
-Besitz der entsprechenden Bewilligung zu sein;
-c. den übrigen Verpflichtungen nach diesem Gesetz nicht nachkommt;
-d. die in einer Bewilligung eingeräumten Rechte überschreitet;
-e. die gestützt auf dieses Gesetz getroffenen Anordnungen missachtet;
-f. wissentlich Flächen oder Räume zur Verfügung stellt, auf denen oder in
-denen W iderhandlungen gegen dieses Gesetz ausgeübt werden.
-2
-
-Ist die W iderhandlung im Geschäftsbetrieb einer juristischen Person oder einer
-Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch
-für Bussen und Kosten. Im Verfahren stehen ihr die Rechte einer Partei zu.
-§ 18
-Übergangsrecht
-1
-Personen und Betriebe, die unter die Bewilligungspflicht fallen, müssen innert
-2 Monaten seit Inkrafttreten dieses Gesetzes um eine entsprechende Bewilligung
-ersuchen oder die Abgabe von Hanf und Hanfprodukten einstellen.
-2
-Bestehende Anpflanzungen und Ernten müssen im selben Zeitraum der zuständigen Behörde gemeldet oder vernichtet werden.
-1
-
-GS 33.825, SGS 251
-
-76 - 1.1.2006
-
-6
-
-517
-
-§ 19
-Inkrafttreten
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 1 .
-
-1
-
-7
-www.bl.ch/lex
-
-Vom Regierungsrat am 18. Oktober 2005 auf den 1. Januar 2006 in Kraft gesetzt.
-
-76 - 1.1.2006
-
-517
+[^1]: GS 29.276, SGS 100
+[^2]: In der Volksabstimmung vom 25. September 2005 angenommen.
+[^3]: Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG, SR 812.121)
+[^4]: SR 312.0
+[^5]: Vom Regierungsrat am 18. Oktober 2005 auf den 1. Januar 2006 in Kraft gesetzt.
