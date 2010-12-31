@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "630.100"
 title: "Gesetz über die Katastrophenhilfe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43797/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/43800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8154"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ d) 4) den Zivilschutz zu erfüllen,
 3) Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 
-1.01.2007
+1.01.2011
 
 1
 
@@ -100,11 +100,11 @@ Kantonale Leitungsorganisation
 6 4)
 
 Art. 7
-1 5)
-Die Regierung legt die Führungsstruktur des Kantonalen Führungsstabes fest und ernennt den Stabschef und dessen Stellvertreter. Das Departement ernennt die Stabsmitglieder.
+5)Die Regierung legt die Führungsstruktur des Kantonalen Führungsstabes fest und ernennt den Stabschef und dessen Stellvertreter. Das Departement ernennt die Stabsmitglieder.
 2
 Der Kantonale Führungsstab informiert und berät die Regierung oder andere kantonale Entscheidungsträger, schlägt Massnahmen vor und sorgt
 dafür, dass deren Beschlüsse vollzogen werden.
+1
 
 1) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
@@ -114,7 +114,7 @@ dafür, dass deren Beschlüsse vollzogen werden.
 
 2
 
-1.01.2007
+1.01.2011
 
 Gesetz über die Katastrophenhilfe
 
@@ -129,7 +129,6 @@ Die Gemeinden ernennen Gemeindeführungsstäbe und umschreiben deren GemeindeAuf
 (GFS)
 rigen dieser Stäbe fest und tragen die Kosten.
 Art. 10
-1
 Die Regierung setzt die Kantonale Leitungsorganisation oder Teile da- Einsatz
 von ein.
 2
@@ -138,17 +137,20 @@ Stabschef des Kantonalen Führungsstabes dieses Recht.
 3
 Die Gemeinden können ihre Gemeindeführungsstäbe auch selbständig
 einsetzen.
+1
+
 Art. 10a 3)
 Erfordert ein Unfall oder Notfallereignis den Einsatz von Polizei, Feuer- Einsatzleitung
 wehr und weiteren Organisationen, stellt die Kantonspolizei die Gesamteinsatzleitung sicher.
 Art. 11 4)
-1
 Die volljährigen männlichen Kantonseinwohner können zur Mitarbeit in Rekrutierung
 den verschiedenen Führungsstäben verpflichtet werden.
 2
 ...
 3
 ...
+1
+
 Art. 12
 1
 Ausbildung
@@ -166,7 +168,7 @@ Art.
 4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 
-1.01.2007
+1.01.2011
 
 3
 
@@ -183,6 +185,10 @@ und Unterhalt von Bauten und Einrichtungen des Kantonalen Führungsstabes.
 
 IV.
 Gemeinden
+
+Regierung
+
+Kosten
 
 Einsatz der Mittel
 
@@ -209,19 +215,13 @@ schweizerische Rettungsflugwacht.
 2)
 3
 ...
-
-Regierung
-
-1
-
-Kosten
-
 1
 
 Art. 17
 Die Kosten für die Bewältigung von Katastrophen werden nach den Spezialgesetzen von Bund und Kanton verteilt.
 2 3)
 Hat der Kanton zugunsten Dritter Mittel eingesetzt, kann er die dadurch entstandenen Kosten zinsfrei vorfinanzieren.
+1
 
 1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
@@ -229,7 +229,7 @@ Hat der Kanton zugunsten Dritter Mittel eingesetzt, kann er die dadurch entstand
 
 4
 
-1.01.2007
+1.01.2011
 
 Gesetz über die Katastrophenhilfe
 
@@ -264,15 +264,7 @@ Schutzraumkontrollen sowie für administrative Verfahren.
 Das Departement beaufsichtigt den Vollzug des Zivilschutzrechtes.
 Art.
 
-19 5)
-
-Art.
-
-20 6)
-
-Art.
-
-21 7)
+19 – 21 5)
 
 2.
 
@@ -280,7 +272,16 @@ AUSBILDUNG
 
 Art.
 
-22 8)
+22 6)
+
+Art. 23
+7)Die gemäss Bundesrecht den Gemeinden obliegende Ausbildung wird Ausbildungskurse
+durch den Kanton sichergestellt.
+2
+... 8)
+3
+Die Zivilschutzübungen finden in der Regel in den Gemeinden statt.
+1
 
 1) SR 519.7
 2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
@@ -288,10 +289,10 @@ Art.
 4) SR 520.2
 5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-7) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
+7) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 8) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
 
-1.01.2007
+1.01.2011
 
 5
 
@@ -299,17 +300,9 @@ Art.
 
 Gesetz über die Katastrophenhilfe
 
-Art. 23
-Ausbildungskurse 1 1)Die gemäss Bundesrecht den Gemeinden obliegende Ausbildung wird
-durch den Kanton sichergestellt.
-2
-... 2)
-3
-Die Zivilschutzübungen finden in der Regel in den Gemeinden statt.
-
 Aufgebot
 
-Art. 24 3)
+Art. 24 1)
 Das öffentlich angeschlagene Aufgebotsplakat des Kantons oder die
 Dienstvoranzeigen sind dem persönlichen Aufgebot gleichgestellt.
 
@@ -338,45 +331,46 @@ BAULICHE MASSNAHMEN
 
 KOSTEN UND BEITRÄGE
 
-Art. 26 4)
-1 5)
+Art. 26 2)
+1 3)
 Der Kanton übernimmt, je nach Finanzkraft der Gemeinde, 15 bis 35
 Prozent des Personal- und Sachaufwandes für die Ausbildung. Der den
 Gemeinden verbleibende Kostenanteil wird diesen im Verhältnis zu ihrer
 Einwohnerzahl belastet.
 2
 Für Einsätze bei Katastrophen und Notlagen gelten die gleichen Ansätze.
+Art. 27 4)
+1
+Der Einzug und die Verwaltung der Ersatzbeiträge erfolgt durch den
+Kanton. Die Regierung beschliesst jährlich im Rahmen der bewilligten
+Budgetkredite über die Verwendung dieser Beiträge.
 
 1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-5) Fassung gemäss GRB vom 20. April 2004, 743; B
+2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
+3) Fassung gemäss GRB vom 20. April 2004, 743; B
 
 zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004, 586;
+GRP 2003/2004, 761; Mit RB vom 10. August 2004 auf den 1. September 2004
+in Kraft gesetzt
+4) Fassung gemäss GRB vom 20. April 2004, 743; B zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004, 586;
 GRP 2003/2004, 761; Mit RB vom 10. August 2004 auf den 1. September 2004
 in Kraft gesetzt
 
 6
 
-1.01.2007
+1.01.2011
 
 Gesetz über die Katastrophenhilfe
 
 630.100
 
-Art. 27 1)
-Der Einzug und die Verwaltung der Ersatzbeiträge erfolgt durch den
-Kanton. Die Regierung beschliesst jährlich im Rahmen der bewilligten
-Budgetkredite über die Verwendung dieser Beiträge.
-2
 Für die Erstellung und Erneuerung von öffentlichen Schutzräumen leistet
 der Kanton, je nach Finanzkraft der Gemeinde, Ersatzbeiträge von 75 bis
 85 Prozent.
 3
 Die in den Gemeinden ausgewiesenen Ersatzbeiträge sind gemäss
 Bundesrecht zu verwenden.
-1
+2
 
 VI.
 
@@ -409,37 +403,30 @@ Sie kann zu diesem Zweck das in Krankenanstalten, Arzt- und Zahnarztpraxen sowie
 Pflegepersonal aufbieten.
 3
 Spesenersatz, Versicherung und Vergütung eines allfälligen Lohnausfalles richten sich sinngemäss nach Artikel 13.
-
-1) Fassung gemäss GRB vom 20. April 2004, 743; B
-
-zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004, 586;
-GRP 2003/2004, 761; Mit RB vom 10. August 2004 auf den 1. September 2004
-in Kraft gesetzt
-
-1.01.2007
-
-7
-
-630.100
-
-Patienten
-
-Besondere
-Pflichten der
-Krankenanstalten
-
-Gesetz über die Katastrophenhilfe
-
 Art. 30
+Patienten
 Im Rahmen des koordinierten Sanitätsdienstes
 a) gelten alle kranken und verwundeten Zivil- und Militärpersonen als
 Patienten,
 b) ist die freie Arzt- und Spitalwahl aufgehoben.
 Art. 31
-Die Krankenanstalten sind verpflichtet, im Rahmen des koordinierten Sanitätsdienstes
+Die Krankenanstalten sind verpflichtet, im Rahmen des koordinierten Sa- Besondere
+Pflichten der
+nitätsdienstes
+Krankenanstalten
 a) Notfallorganisationen vorzubereiten,
-b) die ihnen zugewiesenen Patienten aufzunehmen und zu pflegen,
-c) Vorräte an Medikamenten und Sanitätsmaterial zu halten.
+1.01.2011
+
+7
+
+630.100
+
+Gesetz über die Katastrophenhilfe
+b)
+c)
+
+die ihnen zugewiesenen Patienten aufzunehmen und zu pflegen,
+Vorräte an Medikamenten und Sanitätsmaterial zu halten.
 
 VII.
 Pflicht zur
@@ -471,32 +458,32 @@ Für den Vollzug der vom Bund übertragenen Aufgaben der wirtschaftlichen Landes
 2
 Jede Gemeinde bezeichnet einen Verantwortlichen für den ihr übertragenen Vollzug der wirtschaftlichen Landesversorgung.
 
-1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-
-8
-
-1.01.2007
-
-Gesetz über die Katastrophenhilfe
-
 IX.
-
-630.100
+Verantwortung
+und Zuständigkeit
 
 Kulturgüterschutz
 
 Art. 34
 1
-Der Schutz der Kulturgüter durch bauliche, dokumentarische und organi- Verantwortung
-satorische Massnahmen ist für die eigenen und die anvertrauten Güter Sa- und Zuständigkeit
-che des Besitzers.
+Der Schutz der Kulturgüter durch bauliche, dokumentarische und organisatorische Massnahmen ist für die eigenen und die anvertrauten Güter Sache des Besitzers.
 2
 Zuständige Stelle im Sinne des Bundesrechts ist das kantonale Amt für
 Denkmalpflege.
 3
 Dieses überwacht den Vollzug des Bundesrechts und beantragt den zuständigen Instanzen die notwendigen Massnahmen.
+
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
+
+8
+
+1.01.2011
+
+Gesetz über die Katastrophenhilfe
+
+630.100
+
 Art. 35
-1
 Die Ausbildung des erforderlichen Personals richtet sich nach Artikel 23 Ausbildung, Bauten und Beiträge
 und 26.
 2
@@ -506,6 +493,7 @@ Bauen Gemeinden gemeinsam Schutzräume, ist Artikel 25 anwendbar.
 4
 An die vom Bund anerkannten Kosten für Massnahmen zum Schutze der
 Kulturgüter leistet der Kanton Beiträge von 20 Prozent. Für dokumentarische Massnahmen kann der Beitrag um höchstens weitere 20 Prozent erhöht werden.
+1
 
 X.
 
@@ -527,7 +515,22 @@ Rücksprache den Gemeinden zuteilen.
 2
 Die Kosten werden nach Bundesrecht verteilt.
 
-1.01.2007
+XI.
+
+Rechtsmittel, Straf- und Schlussbestimmungen 1)
+
+Art. 38
+1 2)
+Wer Weisungen und Anordnungen der gemäss diesem Gesetz oder Strafseiner Ausführungserlasse zuständigen Instanzen nicht befolgt, wird vom bestimmungen
+Amt mit Busse bestraft.
+2
+Vorbehalten bleiben die Strafbestimmungen der einschlägigen Bundesgesetze.
+
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
+2) Fassung gemäss Anhang Ziffer 14 EGzStPO, KA 2010, 2409; am 1. Januar
+
+2011 in Kraft getreten
+1.01.2011
 
 9
 
@@ -535,16 +538,6 @@ Die Kosten werden nach Bundesrecht verteilt.
 
 Gesetz über die Katastrophenhilfe
 
-XI.
-Strafbestimmungen
-
-Art. 38
-1
-Wer Weisungen und Anordnungen der gemäss diesem Gesetz oder seiner
-Ausführungserlasse zuständigen Instanzen nicht befolgt, wird mit Haft
-oder Busse bestraft.
-2
-Vorbehalten bleiben die Strafbestimmungen der einschlägigen Bundesgesetze.
 Art.
 
 Ausführungsbestimmungen
@@ -552,45 +545,42 @@ Ausführungsbestimmungen
 Aufhebung
 bisherigen Rechts
 
-Rechtsmittel, Straf- und Schlussbestimmungen 1)
+38 a 1)
 
-38 a 2)
-
-Art. 39 3)
-Die Regierung erlässt die zum Vollzug des Gesetzes notwendigen Ausführungsbestimmungen. 4)
+Art. 39 2)
+Die Regierung erlässt die zum Vollzug des Gesetzes notwendigen Ausführungsbestimmungen. 3)
 Art. 40
+1
 Es werden aufgehoben
 a) das Einführungsgesetz vom 25. Oktober 1964 zum Bundesgesetz
 über den Zivilschutz vom 23. März 1962 und zum Bundesgesetz über
 die baulichen Massnahmen im Zivilschutz vom 4. Oktober 1963
-(kantonales Zivilschutzgesetz) 5),
-b) das Gesetz über die Beschaffung von Verbandmaterial für die Zivilbevölkerung im Kriegsfall, vom 6. Oktober l963. 6)
-2 7)
-Das Gesetz über die Förderung der Krankenpflege vom 2. Dezember 1979 8) wird wie folgt geändert:
-1
-
+(kantonales Zivilschutzgesetz) 4),
+b) das Gesetz über die Beschaffung von Verbandmaterial für die Zivilbevölkerung im Kriegsfall, vom 6. Oktober l963. 5)
+2 6)
+Das Gesetz über die Förderung der Krankenpflege vom 2. Dezember 1979 7) wird wie folgt geändert:
 Art. 35
 Aufgehoben.
 
 Inkrafttreten
 
 Art. 41
-Die Regierung setzt dieses Gesetz in Kraft 9), wenn die gleichzeitig zur
+Die Regierung setzt dieses Gesetz in Kraft 8), wenn die gleichzeitig zur
 Abstimmung gelangende Ergänzung der Kantonsverfassung mit einem
 neuen Artikel 43 angenommen wird.
-1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-2) Aufgehoben
+
+1) Aufgehoben
 
 gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 (VRG), AGS 2006, KA 3319, am 1. Januar 2007 in Kraft getreten.
-3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-4) BR 630.120
-5) AGS 1964, 548; AGS 1982, 1041
-6) AGS 1964, 372
-7) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
-8) BR 506.000
-9) Mit RB vom 19. Juni 1989 auf den 1. Januar 1990 in Kraft gesetzt.
+2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
+3) BR 630.120
+4) AGS 1964, 548; AGS 1982, 1041
+5) AGS 1964, 372
+6) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 1
+7) BR 506.000
+8) Mit RB vom 19. Juni 1989 auf den 1. Januar 1990 in Kraft gesetzt.
 
 10
 
-1.01.2007
+1.01.2011

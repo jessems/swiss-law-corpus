@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "630.100"
 title: "Gesetz über die Katastrophenhilfe"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43797/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/43800/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8154"
 format: "pdf"
 ---
@@ -44,14 +44,16 @@ temp:
 a) garantir la lavur da la regenza e da l'administraziun;
 b) mantegnair l'urden public e la segirezza publica;
 c) alarmar ed infurmar las vischnancas e la populaziun;
-d) 1)ademplir la protecziun civila;
-1) M dals 14 da november 1988, 315; PCG 1988/89, 757
-2)
+d) 4)ademplir la protecziun civila;
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da december 1999, 413; PCG 1999/2000, 939
-3) integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar
-l'art. 1
-1-7-2007
+1) M dals 14 da november 1988, 315; PCG 1988/89, 757
+2) versiun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da de-
+
+cember 1999, 413; PCG 1999/2000, 939
+3) integrà tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+
+1-1-2011
 
 1
 
@@ -68,7 +70,7 @@ h) mantegnair vias da traffic ed indrizs publics;
 i) garantir la collavuraziun cun l'armada;
 k) proveder la populaziun cun rauba e cun prestaziuns da servetsch
 d'impurtanza existenziala;
-l) ... 2)
+l) ... 1)
 m) liquidar incumbensas federalas delegadas.
 
 Vischnancas
@@ -82,11 +84,11 @@ III.
 Intent
 
 Art. 5
-1 3)
+1 2)
 Per preparar la superaziun da catastrofas e da situaziuns d'urgenza e
 per realisar mesiras vegn l'organisaziun cumplettada, en il cas normal, cun
 l'organisaziun directiva chantunala (ODC).
-2 4)
+2 3)
 Ella consista dal stab directiv chantunal e dals stabs directivs communals.
 3
 L'organisaziun directiva chantunala è la colliaziun tar l'armada.
@@ -97,26 +99,26 @@ chantunal (SDC)
 
 Organisaziun directiva chantunala
 
-6 5)
+6 4)
 
 Art. 7
-1 6)
+1 5)
 La regenza fixescha la structura da direcziun dal stab directiv
 chantunal e nominescha il schef dal stab e ses substitut. Il departament
 nominescha ils commembers dal stab.
 2
 Il stab directiv chantunal infurmescha e cusseglia la regenza u autras persunas che prendan decisiuns chantunalas, propona mesiras e procura che
 lur conclus vegnian exequids.
-1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-2) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+
+1) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 3) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-5) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-6) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+5) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 
 2
 
-1-7-2007
+1-1-2011
 
 Lescha davart l'agid en cas da catastrofas
 
@@ -161,16 +163,15 @@ Art.
 Art. 14 6)
 En il preventiv metta il cussegl grond a disposiziun ils meds per construir, Edifizis ed indrizs
 per manar e per mantegnair ils edifizis ed indrizs dal stab directiv chantunal.
+
 1) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-3) integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar
-
-l'art. 1
+3) integrà tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 5) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 6) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 
-1-7-2007
+1-1-2011
 
 3
 
@@ -228,7 +229,7 @@ Sch'i ston vegnir requirids meds, valan las prescripziuns da la confederaziun da
 
 4
 
-1-7-2007
+1-1-2011
 
 Lescha davart l'agid en cas da catastrofas
 
@@ -258,15 +259,7 @@ sco er per proceduras administrativas.
 Il departament surveglia l'execuziun dal dretg davart la protecziun civila.
 Art.
 
-19 4)
-
-Art.
-
-20 5)
-
-Art.
-
-21 6)
+19 – 21 4)
 
 2.
 
@@ -274,41 +267,36 @@ SCOLAZIUN
 
 Art.
 
-22 7)
+22 5)
 
 Art. 23
-1 8)
+1 6)
 La scolaziun ch'è – tenor il dretg federal – chaussa da las vischnancas, Curs da scolaziun
 vegn garantida dal chantun.
 2
-... 9)
+... 7)
 3
 Ils exercizis da protecziun civila han per regla lieu en las vischnancas.
+Art. 24 8)
+L'affischa da clamada dal chantun che vegn exponida publicamain u las Clamada en
+preannunzias da servetsch han il medem status sco la clamada persunala. acziun
 
 1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 2) CS 520.1
 3) CS 520.2
 4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 5) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-6) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+6) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 7) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 8) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-9) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 
-1-7-2007
+1-1-2011
 
 5
 
 630.100
 
-Clamada en
-acziun
-
 Lescha davart l'agid en cas da catastrofas
-
-Art. 24 1)
-L'affischa da clamada dal chantun che vegn exponida publicamain u las
-preannunzias da servetsch han il medem status sco la clamada persunala.
 
 3.
 Stabiliments
@@ -334,8 +322,8 @@ MESIRAS ARCHITECTONICAS
 
 CUSTS E CONTRIBUZIUNS
 
-Art. 26 2)
-1 3)
+Art. 26 1)
+1 2)
 Il chantun surpiglia – tut tenor la forza finanziala da la vischnanca – 15
 15 fin 35 pertschient dals custs da persunal e dals custs reals per la
 scolaziun. La part dals custs che resta per las vischnancas vegn adossada a
@@ -344,8 +332,7 @@ quellas en proporziun cun lur dumber d'abitants.
 Per acziuns en cas da catastrofas e da situaziuns d'urgenza valan las medemas tariffas.
 
 1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-3) versiun tenor CCG dals 20 d'avrigl 2004, 743; M pertutgant l'examinaziun da
+2) versiun tenor CCG dals 20 d'avrigl 2004, 743; M pertutgant l'examinaziun da
 
 las structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13 da
 schaner 2004, 586; PCG 2003/2004, 761; mess en vigur cun CR dals 10 d'avust
@@ -353,7 +340,7 @@ schaner 2004, 586; PCG 2003/2004, 761; mess en vigur cun CR dals 10 d'avust
 
 6
 
-1-7-2007
+1-1-2011
 
 Lescha davart l'agid en cas da catastrofas
 
@@ -409,7 +396,7 @@ eventuala perdita da salari sa drizzan confurm al senn tenor l'artitgel 13.
 las structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13 da
 schaner 2004, 586; PCG 2003/2004, 761; mess en vigur cun CR dals 10 d'avust
 2004 per il 1. da settember 2004
-1-7-2007
+1-1-2011
 
 7
 
@@ -471,7 +458,7 @@ Mintga vischnanca designescha in responsabel per l'execuziun dal provediment eco
 
 8
 
-1-7-2007
+1-1-2011
 
 Lescha davart l'agid en cas da catastrofas
 
@@ -528,7 +515,7 @@ vischnancas.
 2
 Ils custs vegnan repartids tenor il dretg federal.
 
-1-7-2007
+1-1-2011
 
 9
 
@@ -541,10 +528,10 @@ Disposiziuns
 penalas
 
 Art. 38
-1
+1 2)
 Tgi che n'observa betg las directivas e las ordinaziuns da las instanzas
 ch'èn cumpetentas tenor questa lescha u tenor ses relaschs executivs, vegn
-chastià cun arrest u cun multa 2).
+chastià da l'uffizi cun multa.
 2
 Resalvadas restan las disposiziuns penalas da las leschas federalas respectivas.
 Art.
@@ -575,7 +562,9 @@ Art. 35
 abolì
 
 1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-2) il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000 (mo pli multa)
+2) versiun tenor la cifra 14 da l'agiunta tar la LItCPP, FUC 2010, 2438; entrà en
+
+vigur il 1. da schaner 2011
 3) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
 
 CUL 2006, FUC 3319; entrà en vigur il 1. da schaner 2007
@@ -588,7 +577,7 @@ CUL 2006, FUC 3319; entrà en vigur il 1. da schaner 2007
 
 10
 
-1-7-2007
+1-1-2011
 
 Lescha davart l'agid en cas da catastrofas
 
@@ -601,6 +590,6 @@ a medem temp – vegn acceptada.
 
 1) messa en vigur cun CR dals 19 da zercladur 1989 per il 1. da schaner 1990
 
-1-7-2007
+1-1-2011
 
 11
