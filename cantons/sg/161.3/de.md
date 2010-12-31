@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "161.3"
 title: "Gesetz über die disziplinarische Verantwortlichkeit der Behördemitglieder, Beamten und öffentlichen Angestellten"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/73085/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/73088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14459"
 format: "pdf"
 ---
@@ -126,7 +126,7 @@ Art. 12.8
 1 Zur Verfügung von Disziplinarmassnahmen ist die Wahlbehörde zuständig.
 2
 Die Disziplinargewalt steht jedoch zu:
-a) der Regierung über die vom Volk, vom Grossen Rat oder von der
+a) der Regierung über die vom Volk, vom Kantonsrat oder von der
 Bürgerschaft einer Gemeinde oder einer öffentlich-rechtlichen
 Korporation gewählten Behördemitglieder und Beamten;
 b) dem Kantonsgericht über die Mitglieder der richterlichen Behörden und
@@ -138,9 +138,8 @@ d) dem Verwaltungsgericht über die Mitglieder, Beamten und Angestellten
 der Verwaltungsrekurskommission und des Versicherungsgerichtes.
 3
 Die Disziplinargewalt über die Mitglieder der Regierung, des
-Kassationsgerichtes, des Kantonsgerichtes, des Verwaltungsgerichtes und der
-Anklagekammer sowie über den Staatssekretär wird vom Grossen Rat
-ausgeübt.
+Kantonsgerichtes, des Verwaltungsgerichtes und der Anklagekammer sowie
+über den Staatssekretär wird vom Kantonsrat ausgeübt.
 
 Disziplinarkommission
 a) des Grossen Rates
@@ -225,15 +224,11 @@ Scheidet der Betroffene aus dem Amt oder dem Dienst aus, so wird das
 Disziplinarverfahren eingestellt, wenn nicht wichtige öffentliche oder private
 Interessen entgegenstehen oder der Betroffene die Fortsetzung des Verfahrens
 verlangt.
-Beschwerde gegen Anklagekammer und Kantonsgericht
-Art. 23.
-1 Gegen Disziplinarmassnahmen der Anklagekammer und des
-Kantonsgerichtes ist die Beschwerde an das Kassationsgericht zulässig.
+Art. 23.10
 Ergänzendes Recht
 Art. 24.
-1
-Soweit dieses Gesetz nichts anderes bestimmt, wird das Gesetz über die
-Verwaltungsrechtspflege10 sachgemäss angewendet.
+1 Soweit dieses Gesetz nichts anderes bestimmt, wird das Gesetz über die
+Verwaltungsrechtspflege11 sachgemäss angewendet.
 
 IV. Schlussbestimmungen
 Änderung bisherigen Rechts
@@ -242,12 +237,12 @@ Art. 25.
 1
 
 b) Gesetz über die Kantonspolizei
-Art. 26. 11
+Art. 26. 12
 1
 
 c) Feuerschutzgesetz
 Art. 27.
-Das Gesetz über den Feuerschutz vom 18. Juni 1968 12 wird wie folgt
+Das Gesetz über den Feuerschutz vom 18. Juni 1968 13 wird wie folgt
 geändert:
 a)Die Überschrift vor Art. 52 erhält folgende Fassung: «IV.
 Straf- und Disziplinarbestimmungen»
@@ -267,7 +262,7 @@ ist die Feuerschutzkommission zu ständig. Im übrigen wird das
 Disziplinargesetz sachgemäss angewendet.
 d) Verwaltungsrechtspflegegesetz
 Art. 28.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 13 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 14 wird wie
 folgt geändert:
 
 Art. 59 Abs. 1 lit. c Ziff. 13bis (neu).
@@ -277,7 +272,7 @@ Angelegenheiten:
 13bis.Disziplinarmassnahmen;
 e) Zivilrechtspflegegesetz
 Art. 29.
-Das Gesetz über die Zivilrechtspflege vom 20. März 1939 14 wird wie folgt
+Das Gesetz über die Zivilrechtspflege vom 20. März 1939 15 wird wie folgt
 geändert:
 
 Art. 454 Abs. 2.
@@ -286,22 +281,21 @@ Vorbehalten bleibt die Einleitung eines Disziplinar- oder eines
 Strafverfahrens.
 f) Strafrechtspflegegesetz
 Art. 30.
-
-Das Gesetz über die Strafrechtspflege vom 9. August 1954 15 wird wie folgt
+Das Gesetz über die Strafrechtspflege vom 9. August 1954 16 wird wie folgt
 geändert:
+
 a)In Art. 1 Abs. 2 wird das Wort «Disziplinar-» durch
 «Disziplinarmassnahmen» ersetzt.
 b)Art. 207 Abs. 2 wird aufgehoben.
 
 Aufhebung bisherigen Rechts
 Art. 31.
-1
-Art. 7 bis 16 des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch
-vom 24. März 194116 werden aufgehoben.
+1 Art. 7 bis 16 des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch
+vom 24. März 194117 werden aufgehoben.
 Vollzugsbeginn
 Art. 32.
 1
-Der Regierungsrat bestimmt, wann dieses Gesetz in Vollzug tritt. 17
+Der Regierungsrat bestimmt, wann dieses Gesetz in Vollzug tritt. 18
 
 1 nGS 9, 569. Vom Grossen Rat erlassen am 13. Februar 1974; nach
 unbenützter Referendumsfrist rechtsgültig geworden am 28. März 1974; in
@@ -309,7 +303,8 @@ Vollzug ab 1. Mai 1974. Geändert durch Art. 62 EntG vom 31. Mai 1984,
 nGS 19-91 (sGS 735.1); Art. 100 GerG vom 2. April 1987, nGS 22-32 (sGS
 941.1); Art. 343 des Strafprozessgesetzes vom 1. Juli 1999, nGS 35-34 (sGS
 962.1); Abschnitt IV des III. Nachtrags zum GerG vom 7. November 2002,
-nGS 38-54 (sGS 941.1).
+nGS 38-54 (sGS 941.1); Abschnitt II Ziff. 2 des IV. Nachtrags zum GerG
+vom 1. Juni 2008, nGS 44-52 (sGS 941.1).
 2 ABl 1972, 1396.
 3 Art. 43 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
 4 Art. 51 bis 53 des Erziehungsgesetzes, sGS 211.1 (in Revision); Art. 17
@@ -319,13 +314,18 @@ Abs. 2 PG, sGS 451.1; Art. 53 FSG, sGS 871.1.
 Kantons St.Gallen, sGS 175.11.
 7 Art. 70 ff. des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937,
 SR 311.0.
-8 Geändert durch III. Nachtrag zum GerG.
+8 Geändert durch IV. Nachtrag zum GerG; in Vollzug ab Vollzugsbeginn
+(1. Januar 2011) der Schweizerischen Zivilprozessordnung, SR 272
+(Referendumsvorlage BBl 2009, 21 ff.).
 9 Art. 10 Abs. 2, Art. 19 Abs. 2 und Art. 53 StP, sGS 962.1.
-10 sGS 951.1.
-11 Überholt durch Art. 58 lit. a PG, sGS 451.1.
-12 sGS 871.1.
-13 sGS 951.1.
-14 sGS 961.1.
-15 sGS 962.1.
-16 sGS 921.1.
-17 In Vollzug ab 1. Mai 1974, ABl 1974, 432.
+10 Aufgehoben durch IV. Nachtrag zum GerG; in Vollzug ab
+Vollzugsbeginn (1. Januar 2011) der Schweizerischen Zivilprozessordnung,
+SR 272 (Referendumsvorlage BBl 2009, 21 ff.).
+11 sGS 951.1.
+12 Überholt durch Art. 58 lit. a PG, sGS 451.1.
+13 sGS 871.1.
+14 sGS 951.1.
+15 sGS 961.1.
+16 sGS 962.1.
+17 sGS 921.1.
+18 In Vollzug ab 1. Mai 1974, ABl 1974, 432.
