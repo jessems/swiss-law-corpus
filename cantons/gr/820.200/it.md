@@ -3,335 +3,512 @@ jurisdiction: "GR"
 number: "820.200"
 title: "Energiegesetz des Kantons Graubünden"
 lang: "it"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/41412/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41428/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7911"
 format: "pdf"
 ---
 
 820.200
 
-Legge sull'energia del Cantone dei Grigioni
-(Legge grigione sull'energia, LGE) 1)
-accettata dal Popolo il 7 marzo 1993 2)
-giusta l'art. 42 cpv. 3 della Costituzione cantonale 3)
+Legge sull'energia del Cantone dei Grigioni (LGE)
+del 20 aprile 2010 (stato 1 gennaio 2011)
 
-I.
+Il Gran Consiglio del Cantone dei Grigioni 1),
+visti l'art. 9 della legge federale sull'energia 2), nonché l'art. 31 cpv. 1 e l'art. 82 cpv. 2
+della Costituzione cantonale3), visto il messaggio del Governo del 12 gennaio 20104),
+decide:
 
-Generalità
-
+1. Disposizioni generali
 Art. 1
-La presente legge disciplina le attività e le competenze del Cantone nel Campo di validità
-campo della propria politica energetica.
+Campo d'applicazione
+1
+La presente legge disciplina i compiti e le attività che competono al Cantone nel
+campo della politica energetica.
+2
+Regolamentazioni di leggi specifiche nel settore dell'approvvigionamento elettrico 5)
+e dell'utilizzazione delle forze idriche6) hanno la precedenza sulla presente legge.
+3
+Nel loro agire, Cantone e comuni considerano il raggiungimento degli obiettivi della presente legge. Essi adottano a questo scopo anche provvedimenti secondo altre
+legislazioni, segnatamente nei settori della pianificazione del territorio, dell'edilizia,
+dell'ambiente, dei trasporti e delle tasse.
 Art. 2
+Scopo
 1
-La presente legge promuove l'approvvigionamento energetico razionale, Scopo
-sufficiente ed economico nonché l'uso parsimonioso dell'energia allo scopo di garantire una sufficiente protezione dell'uomo e dell'ambiente.
-2
-Si devono promuovere in modo particolare le fonti energetiche indigene
-e rinnovabili.
-Art. 2a 4)
-Le designazioni di persone, funzioni e professioni contenute nella Parificazione dei
-presente legge e nella relativa ordinanza si riferiscono ad ambedue i sessi, sessi
-per quanto dal senso di questo atto legislativo non risulti altrimenti.
-Art. 3 5)
-Il Cantone, i comuni e le organizzazioni regionali tengono conto in tutta la Compiti
-loro attività delle esigenze dell'approvvigionamento energetico e dell'uso a) In genere
-dell'energia ai sensi dell'articolo 2 della presente legge, segnatamente per
-quanto concerne la realizzazione e l'esercizio di impianti ed edifici propri,
-il rilascio di concessioni e di autorizzazioni.
+La presente legge mira:
+a)
+a un impiego dell'energia efficiente e sostenibile;
+b)
+a un approvvigionamento energetico parsimonioso e rispettoso dell'ambiente;
+c)
+alla sostituzione di vettori energetici fossili;
+1)
+2)
+3)
+4)
+5)
+6)
 
-1) Testo giusta decreto popolare del 24 set. 2000; M del 14 dic. 1999, 793; PGC
+PGC 2009/2010, 498
+RS 730.0
+CSC 110.100
+pagina 283
+Legge sull'approvvigionamento elettrico del Cantone dei Grigioni, CSC 812.100
+Legge sui diritti d'acqua del Cantone dei Grigioni, CSC 810.100
 
-1999/2000, 1068
-2) M del 16 giu. 1992, 243; PGC 1992/93, 382
-3) Nella nuova Cost. cant. art. 82 cpv. 2; CSC 110.100
-4) Introduzione giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-5) Testo giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-
-1.7.2007
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 820.200
-
-b) Del Gran
-Consiglio
-
-c) Dei comuni
-
-Legge grigione sull’energia
-
+d)
+a un maggiore impiego di energie indigene e rinnovabili.
+2
+Essa disciplina la ripartizione dei compiti tra Cantone, comuni e terzi.
+Art. 3
+Obiettivi
+1
+Il Cantone fornisce un contributo agli obiettivi di riduzione e sostituzione a lungo
+termine di una "società a 2000 watt", nell'intento di ridurre le emissioni di CO2 a
+una tonnellata per abitante e anno.
+2
+Questi obiettivi vanno raggiunti a tappe intermedie, segnatamente facendo in modo
+che, rispetto allo stato nel 2008, il consumo di energie fossili per il riscaldamento di
+edifici e per la produzione di acqua calda:
+a)
+per i nuovi edifici
+1.
+venga ridotto dell'40 percento a partire dal 2011;
+2.
+venga ridotto dell'50 percento a partire dal 2015;
+3.
+venga ridotto dell'60 percento a partire dal 2020;
+4.
+venga ridotto dell'80 percento a partire dal 2035;
+b)
+per tutti gli edifici abitativi
+1.
+venga ridotto del 5 percento e sostituito inoltre con un 5 percento da
+energie rinnovabili entro il 2015;
+2.
+venga ridotto del 10 percento e sostituito inoltre con un 10 percento da
+energie rinnovabili entro il 2020;
+3.
+venga ridotto del 25 percento e sostituito inoltre con un 40 percento da
+energie rinnovabili entro il 2035.
 Art. 4
-Il Gran Consiglio emana norme di minima relative al fabbisogno energetico, all'indice di utilizzazione, alla misurazione del consumo di energia
-degli edifici nonché al rilevamento e al computo delle spese termiche dei
-singoli utenti.
+Eccezioni
+1
+In presenza di situazioni straordinarie, e se il rispetto delle disposizioni della presente legge rappresenta un onere sproporzionato, l'autorità competente può concedere delle eccezioni, se non vi si contrappongono interessi pubblici preponderanti.
+2
+Le autorizzazioni d'eccezione possono essere vincolate a condizioni e oneri, nonché limitate nel tempo. Dai richiedenti può essere richiesto in particolare l'inoltro di
+prove specifiche.
+
+2. Piani energetici
 Art. 5
+Piano energetico cantonale
 1
-Nell'evadere domande di costruzione i comuni devono osservare le norme di minima stabilite dal Gran Consiglio.
+Il Governo provvede al raggiungimento degli obiettivi della presente legge. A questo scopo elabora un piano energetico ogni quattro anni.
 2
-Ai fini dell'uso parsimonioso dell'energia i comuni possono emanare
-prescrizioni più estese.
-Art.
-
-Partecipazione
-del Cantone a
-impianti energetici
-
-Produttori
-indipendenti
-
-6 1)
-
-Art. 7
-1
-Nell'interesse dell'approvvigionamento energetico e nei limiti delle competenze finanziarie accordategli dalla Costituzione cantonale, il Cantone
-può acquistare, erigere e gestire impianti per la produzione, la trasformazione, l'accumulazione, il trasporto e la distribuzione di energia nonché
-partecipare agli stessi. A tal fine esso cerca un'adeguata collaborazione
-con privati, comuni e organizzazioni regionali.
-2 2)
-Resta riservato l'articolo 22 della legge sui diritti d'acqua del Cantone
-dei Grigioni del 12 marzo 1995 3).
-Art. 8 4)
-Le aziende dell'approvvigionamento energetico pubblico sono tenute ad
-accettare l'energia offerta da produttori indipendenti in osservanza alle
-disposizioni federali 5).
-2
-Il Dipartimento decide, riservata l'impugnazione presso il Tribunale
-amministrativo, in caso di controversie sull'obbligo di collaudo nonché su
-un'eventuale riduzione della remunerazione ai sensi delle disposizioni
-federali 6).
-1
-
-1) Abrogazione giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-2) Testo giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-3) CSC 810.100
-4) Testo giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-5) Art. 7 LEne (RS 730.0) e art. 2 sgg. OEn (RS 730.1)
-6) Art. 7 cpv. 4 LEne
+Il piano energetico determina quali misure vanno prese affinché vengano raggiunti
+gli obiettivi della presente legge e quantifica i mezzi statali necessari.
 
 2
-
-1.7.2007
-
-Legge grigione sull’energia
-
-II.
 
 820.200
+Art. 6
+Contenuto e misure
+1
+Il piano energetico rispecchia lo stato attuale del raggiungimento degli obiettivi.
+Esso comprende una valutazione del fabbisogno futuro e dell'offerta di energia nel
+Cantone e fissa lo sviluppo dell'approvvigionamento energetico e dell'impiego
+dell'energia a cui si deve mirare.
+2
+Se sulla base del controllo dei risultati emerge che l'obiettivo viene mancato, il Governo può adeguare i requisiti energetici e la promozione nei settori che gli sono sta ti delegati.
+3
+Il Governo sottopone il piano energetico al Gran Consiglio sotto forma di rapporto.
+Art. 7
+Dati di base
+1
+Le autorità e i privati mettono a disposizione del Cantone i dati necessari all'elabo razione del piano energetico, in particolare quelli relativi al consumo energetico e al
+parco immobiliare.
+Art. 8
+Piano energetico comunale
+1
+Secondo le direttive del Governo i comuni possono allestire piani energetici propri.
+Questi servono ai comuni quale base per attuare a livello comunale gli obiettivi della
+legge.
+2
+I piani energetici comunali stabiliscono in particolare:
+a)
+obiettivi;
+b)
+competenze;
+c)
+misure differenziate per quanto riguarda luoghi e tempi;
+d)
+impiego di mezzi.
+3
+Nel quadro dei loro piani energetici, per un impiego efficiente dell'energia i comuni
+possono emanare delle disposizioni che vanno oltre le misure cantonali.
 
-Misure cantonali
-
+3. Misure cantonali
+3.1. REQUISITI ENERGETICI
 Art. 9
-Il Cantone in collaborazione con i comuni, le organizzazioni regionali, la Informazione,
-e
-Confederazione, le imprese dell'approvvigionamento energetico e con pri- consulenza
-formazione
-vati promuove l'informazione e la consulenza del pubblico come pure la
-formazione e il perfezionamento di specialisti.
-Art.
-
-10 1)
-
-Art.
-
-11 2)
-
-Art. 12
-Il Cantone accorda sussidi a impianti per la ricerca, lo sfruttamento e la Sussidi
-sperimentazione di energie rinnovabili o sistemi che risparmiano energia, a) Impianti pilota
-e di dimostrain modo particolare per quanto riguarda il legno.
-zione
+Quota massima di energie non rinnovabili
+1
+Nei nuovi edifici o in caso di ampliamento di edifici esistenti, solo una parte
+dell'approvvigionamento termico complessivo ammesso può essere coperto con
+energie non rinnovabili.
 2
-Vengono concessi sussidi solo se:
-a) l'impianto serve ad assolvere compiti oppure a realizzare progetti di
-particolare interesse per il Cantone dei Grigioni;
-b) il finanziamento dell'impianto è garantito per lo meno nella misura
-del 60 percento da parte di terzi e
-c) 3)il finanziamento dell'esercizio dell'impianto è garantito senza sussidi
-cantonali.
-1
-
-Art. 13
-Il Cantone può accordare sussidi a ricerche, se dalle spese delle stesse ci b) Studi e
-si possono attendere nuove cognizioni ai sensi degli obiettivi della presen- ricerche
-te legge.
-2
-... 4)
-1
-
-Art. 14 5)
-1
-Il Cantone accorda sussidi per misure applicate ad edifici ed impianti c) Sussidi 6)
-tecnico-abitativi esistenti, se in tal modo si ottiene un fabbisogno energeti-
-
-1) Abrogazione giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-2) Abrogazione giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-3) Testo giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-4) Abrogazione giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-5) Testo giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-6) Testo giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC 2006/2007,
-
-692; posto in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-1.7.2007
+Il Governo fissa la quota massima di energie non rinnovabili.
 
 3
 
 820.200
-
-Legge grigione sull’energia
-co notevolmente inferiore oppure un indice di utilizzazione sensibilmente
-più elevato rispetto alle norme di minima emanate dal Gran Consiglio. 1)
-2 2)
-Se in edifici vengono installati impianti per la produzione di energia da
-fonti energetiche rinnovabili, il Cantone può partecipare alle spese anche
-indipendentemente da un risanamento della superficie di tamponamento
-dell'edificio.
-3 3)
-Sussidi a misure energetiche attinti da mezzi finanziari della
-Confederazione o da un programma di promozione nazionale vengono
-concessi in base ai relativi presupposti per la concessione di sussidi.
-
-d) Calcolo
-
-Art. 15 4)
+Art. 10
+Riscaldamenti fissi a resistenza elettrica
 1
-I sussidi ai sensi dell'articolo 14 LGE vengono calcolati in funzione del
-progetto e in base ai seguenti criteri:
-a) fabbisogno energetico;
-b) entità dell'utilizzazione di fonti energetiche indigene e rinnovabili;
-c) misura del rispetto dell'ambiente;
-d) indice di copertura con mezzi propri;
-e) indice di utilizzazione;
-f) tipo e dimensioni dell'edificio;
-g) tipo e dimensioni dell'impianto;
-h) costi d'investimento ed energetici;
-i) efficienza energetica complessiva.
+Non sono ammessi:
+a)
+l'installazione di nuovi riscaldamenti fissi a resistenza elettrica destinati al riscaldamento degli edifici e la sostituzione della parte elettrica di un riscaldamento fisso a resistenza elettrica con circuito idraulico;
+b)
+l'utilizzo di un riscaldamento fisso a resistenza elettrica come sistema di appoggio al riscaldamento;
+c)
+l'installazione di un nuovo sistema elettrico diretto per il riscaldamento
+dell'acqua calda sanitaria in edifici abitativi.
 2
-La ponderazione dei criteri applicabili può risultare diversa a seconda
-della categoria delle misure promozionali.
+Il Governo fissa le eccezioni.
+Art. 11
+Riscaldamenti all'aperto
+1
+L'installazione di nuovi riscaldamenti fissi all'aperto, in particolare per terrazze,
+rampe, canali e panchine e la sostituzione di impianti esistenti sono ammesse unica mente se sono alimentati da energie rinnovabili o da calore residuo non altrimenti
+utilizzabile.
+2
+L'utilizzo di riscaldamenti mobili all'aperto per scopi commerciali, in particolare di
+diffusori di calore, è ammesso se le emissioni di CO2 provocate in tal modo vengono compensate. La relativa prova è considerata data se l'utilizzatore può dimostrare
+l'impiego di energie rinnovabili o presenta l'acquisizione di un certificato per la compensazione delle emissioni di CO2.
+3
+Il Governo fissa le eccezioni.
+Art. 12
+Piscine riscaldate all'aperto
+1
+La costruzione di nuove piscine riscaldate all'aperto o il risanamento di impianti
+esistenti, nonché la sostituzione e la modifica sostanziale degli impianti tecnici necessari per il loro riscaldamento sono ammessi unicamente se sono alimentati da
+energie rinnovabili o da calore residuo non altrimenti utilizzabile.
+2
+Il Governo fissa le eccezioni.
+Art. 13
 
-e) Decadenza del
-diritto a sussidio
-
-Art. 16
-Il richiedente, che dà inizio al progetto oppure fa degli acquisti prima che
-nei suoi confronti sia stato emanato un decreto di sussidio, non ha più diritto a tali sussidi.
-
-Sussidi edilizi
-
-Art. 16a 5)
-In caso di inosservanza di disposizioni concernenti l'edilizia rispettosa
-dell'energia e dell'ambiente il Governo può decurtare o sopprimere i sussidi cantonali a favore di progetti edilizi.
-
-1) Art. 8, 15 e 16 OGE (CSC 820.210)
-2) Testo giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC 2006/2007,
-
-692; posto in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-3) Testo giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC 2006/2007,
-
-692; posto in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-4) Testo giusta DGC del 6 dic. 2006; M del 5 set. 2006, 1469; PGC 2006/2007,
-
-692; posto in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-5) Introduzione giusta decreto popolare del 24 set. 2000; vedi nota al titolo
+Conteggio individuale delle spese di riscaldamento e dell'acqua calda (CISR)
+1
+I nuovi edifici e gruppi d'edifici dotati di una centrale termica per dieci o più unità
+d'uso, devono essere equipaggiati con i necessari apparecchi per la determinazione
+del consumo individuale di energia termica per il riscaldamento e per l'acqua calda.
+Lo stesso vale in caso di importanti rinnovi di edifici esistenti.
+2
+Il Governo fissa le eccezioni.
 
 4
 
-1.7.2007
-
-Legge grigione sull’energia
-
 820.200
-
-Art. 17
-Il Gran Consiglio ogni anno fissa di propria competenza i crediti per le Determinazione
-dei crediti
-spese che sono in relazione con l'esecuzione della presente legge.
-
-III.
-
-Esecuzione 1)
-
-Art. 18 2)
+Art. 14
+Grandi consumatori
 1
-Il Governo decide i sussidi e altre misure promozionali nei limiti della Esecuzione
-presente legge e dei crediti preventivati.
+I grandi consumatori il cui fabbisogno termico annuo supera i 5 GWh o il cui fab bisogno annuo di elettricità supera 0,5 GWh, possono venire obbligati ad analizzare
+il proprio consumo energetico e a prendere delle ragionevoli misure per ottimizzare i
+loro fabbisogni energetici.
 2
-Il Governo può delegare decisioni concernenti i sussidi al Dipartimento
-competente.
+In sostituzione degli obblighi conformemente al capoverso 1, con i grandi consumatori è possibile convenire obiettivi di consumo. Tali consumatori possono essere
+esonerati dal rispetto delle disposizioni energetiche se procedono a un'ottimizzazione
+globale.
 3
-... 3
-Art.
-
-19 4)
-
-Art. 20
-Il Governo può delegare anche a privati compiti esecutivi del Cantone Delega di compiti
-giusta la presente legge.
-Art. 21
-Il Cantone riscuote tasse a copertura dei lavori (perizie, esami di progetti Tasse
-ecc.) eseguiti nell'interesse di terzi, ove queste attività superino i limiti di
-un'informazione generale.
-
-IV.
-
-Disposizioni penali 5)
-
-Art. 22
+Il Governo può fissare eccezioni e obiettivi.
+Art. 15
+Settori affidati
 1
-Le contravvenzioni alle disposizioni della presente legge e della relativa Infrazioni 6)
-ordinanza d'esecuzione 7) nonché segnatamente la destinazione ad altro
-scopo dei sussidi promozionali vengono punite con arresto o con multa
-fino a 40 000 franchi. 8)
+Il Governo stabilisce di propria competenza i requisiti energetici nei settori seguenti:
+a)
+protezione termica degli edifici (protezione termica invernale ed estiva, nonché fabbisogno termico di nuovi edifici, trasformazioni e cambiamenti di destinazione, locali frigoriferi e di congelazione, serre e spazi coperti con strutture pressostatiche);
+b)
+installazioni tecniche (installazioni di produzione del calore, scaldacqua e accumulatori termici, distribuzione e resa del calore, recupero del calore residuo,
+installazioni di ventilazione, raffreddamento, umidificazione e deumidificazione);
+c)
+recupero del calore residuo nelle installazioni per la produzione di energia
+elettrica;
+d)
+energia elettrica negli edifici;
+e)
+edifici e abitazioni occupati saltuariamente.
+Art. 16
+Cantone quale modello
+1
+Gli edifici di proprietà del Cantone devono contraddistinguersi per un impiego
+esemplare ed efficiente dell'energia.
+2
+Il Governo stabilisce i requisiti energetici.
+Art. 17
+Emanazione e adeguamento dei requisiti energetici
+1
+Nella determinazione dei requisiti energetici vanno considerati in particolare il modello di prescrizioni energetiche 1) armonizzato tra i Cantoni e lo stato della tecnica.
 
-1) Testo giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-2) Testo giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-3) Abrogazione giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-4) Abrogazione giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-5) Introduzione giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-6) Testo giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-7) CSC 820.210
-8) La pena ammessa si conforma all'art. 4 cpv. 1 LGP, CSC 350.000 (soltanto
+1)
 
-multa)
-1.7.2007
+Modello di prescrizioni energetiche dei Cantoni (MoPEC), stato: 4 aprile 2008
 
 5
 
 820.200
-
-Legge grigione sull’energia
-
+3.2. PROMOZIONE
+Art. 18
+Nuovi edifici con carattere esemplare
+1
+Il Cantone può concedere sussidi per nuovi edifici ed edifici sostitutivi con carattere esemplare.
 2
-
-Restano riservate le disposizioni penali federali 1) e comunali.
-
-V.
-Disposizioni
-transitorie
-
-Entrata in vigore
-
-Disposizioni finali 2)
-
+Il carattere esemplare presuppone segnatamente che si rimanga nettamente al di
+sotto dei rispettivi requisiti energetici.
+Art. 19
+Superficie di tamponamento
+1
+Il Cantone può accordare sussidi per provvedimenti a edifici esistenti, se in tal
+modo si ottiene un fabbisogno energetico inferiore rispetto ai requisiti energetici.
+Art. 20
+Installazioni tecniche in edifici esistenti
+1
+Se in edifici esistenti vengono installati impianti per la produzione di energia da
+vettori energetici rinnovabili o se vengono adottate misure volte ad aumentare l'effi cienza energetica, il Cantone può partecipare alle spese.
+Art. 21
+Miglioramenti dell'indice di utilizzazione
+1
+Il Cantone può accordare sussidi per provvedimenti a impianti in processi artigianali e industriali, se in tal modo si ottiene un indice di utilizzazione sensibilmente
+più elevato rispetto a quanto richiesto dai requisiti energetici.
+Art. 22
+Sostituzione di riscaldamenti elettrici
+1
+Se in edifici esistenti i riscaldamenti elettrici a resistenza vengono sostituiti da impianti per la produzione di energia da vettori energetici rinnovabili, il Cantone può
+partecipare alle spese.
 Art. 23
-1 3)
-Il Gran Consiglio emana disposizioni transitorie. 4)
-2
-... 5)
+Impianti pilota e dimostrativi
+1
+Il Cantone può accordare sussidi a impianti per la ricerca, lo sfruttamento e la spe rimentazione di energie rinnovabili o di sistemi che risparmiano energia.
 Art. 24
-Il Governo stabilisce la data dell'entrata in vigore 6) della presente revisiorevisione di legge.
-
-1) Art. 28 LEne (RS 730.0) nonché art. 31 OEn (RS 730.01)
-2) Abrogazione giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-3) Testo giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-4) Art. 29 OEn (RS 730.1)
-5) Abrogazione giusta decreto popolare del 24 set. 2000; vedi nota al titolo
-6) Art. 14 cpv. 2 e art. 16 LEn dichiarati in vigore per il 1° lug. 1993 con DG
-
-dell‘8 giu. 1993, le rimanenti disposizione per il 1° gen. 1994.
-
+Calcolo
+1
+I sussidi conformemente agli articoli 18 – 23 vengono calcolati in funzione del progetto e in base ai seguenti criteri:
+a)
+efficienza energetica complessiva
+b)
+fabbisogno energetico;
+c)
+sostenibilità;
+d)
+entità dell'utilizzazione di vettori energetici indigeni e rinnovabili;
+e)
+indice di copertura con mezzi propri;
+f)
+tipo e dimensioni dell'edificio;
 6
 
-1.7.2007
+820.200
+g)
+tipo e dimensioni dell'impianto;
+h)
+indice di utilizzazione;
+i)
+costi d'investimento ed energetici.
+2
+Vengono versati sussidi da 1000 a 200 000 franchi. Il Governo stabilisce i dettagli.
+Art. 25
+Grandi impianti
+1
+Nell'interesse dell'approvvigionamento energetico sostenibile e dell'impiego efficiente dell'energia, il Cantone può, nei limiti delle competenze finanziarie accordate gli dalla Costituzione cantonale, acquistare, realizzare o gestire grandi impianti di
+importanza cantonale o regionale per la produzione, la trasformazione, l'accumulazione, il trasporto e la distribuzione di energia.
+2
+Esso può anche partecipare a tali impianti o stanziare sussidi per tali impianti.
+Art. 26
+Studi
+1
+Il Cantone può accordare sussidi fino a 50 000 franchi a studi, se da essi ci si possono attendere nuove cognizioni ai sensi degli obiettivi della presente legge.
+Art. 27
+Rapporto tra i diversi sussidi promozionali
+1
+Sussidi a misure energetiche attinti da mezzi finanziari della Confederazione o da
+un programma di promozione nazionale vengono concessi in base ai relativi presupposti per la concessione di sussidi.
+2
+Il diritto a sussidi da programmi di promozione secondo il capoverso 1 non è vincolante per la promozione cantonale.
+3
+I sussidi promozionali secondo la presente legge possono essere cumulati. Essi non
+possono superare complessivamente, nonché sommati ad altri sussidi dell'ente pubblico o di programmi di promozione nazionali, il 50 percento dei costi del singolo
+progetto.
+Art. 28
+Prescrizione del diritto a sussidio
+1
+Qualora un richiedente inizi la realizzazione del progetto o proceda ad acquisti prima che gli sia stato garantito il sussidio, non gli vengono concessi sussidi, se l'inizio
+anticipato dei lavori non è stato autorizzato. L'autorizzazione anticipata non garantisce un diritto alla concessione di sussidi.
+2
+I sussidi promozionali sono validi due anni a contare dalla data in cui sono stati garantiti, con possibilità di proroga per al massimo un anno.
+Art. 29
+Divergenze dal progetto
+1
+Se l'edificio o l'impianto realizzato diverge dal progetto inoltrato, alla base della
+decisione di sussidio, il Governo può ridurre, revocare o pretendere il rimborso dei
+sussidi versati per il progetto.
+
+7
+
+820.200
+3.3. MISURE VOLONTARIE
+Art. 30
+Certificato energetico cantonale degli edifici (CECE)
+1
+Il Cantone introduce su base volontaria il Certificato energetico cantonale degli
+edifici (CECE).
+2
+Il Cantone può versare sussidi fino al 50 percento dei costi per il CECE.
+Art. 31
+Promozione di misure volontarie
+1
+Il Cantone può promuovere o partecipare a misure volontarie, segnatamente
+nell'ambito di campagne di risparmio energetico limitate nel tempo.
+
+3.4. INFORMAZIONE, CONSULENZA, PERFEZIONAMENTO
+PROFESSIONALE
+Art. 32
+Collaborazione
+1
+In collaborazione con la Confederazione e i comuni, nonché con le imprese di ap provvigionamento energetico e con privati, il Cantone promuove l'informazione e la
+consulenza dell'opinione pubblica, nonché la formazione e il perfezionamento professionale degli specialisti.
+
+4. Esecuzione
+Art. 33
+Competenze
+1
+Se non vengono dichiarati responsabili i comuni, l'esecuzione della presente legge
+spetta al Governo.
+Art. 34
+Esecuzione delle prescrizioni edilizie
+1
+Nell'evasione delle domande di costruzione i comuni devono eseguire segnatamente i seguenti compiti:
+a)
+verificare il rispetto dei requisiti energetici;
+b)
+effettuare controlli dei lavori e collaudi finali;
+c)
+rilevare i dati energetici rilevanti per determinare il fabbisogno energetico atteso e la sua variazione;
+d)
+svolgere procedure secondo il titolo 5. della presente legge in questioni comu nali.
+
+8
+
+820.200
+Art. 35
+Delega di compiti esecutivi a privati
+1
+Il Cantone e i comuni possono ricorrere a privati per l'esecuzione e delegare loro
+segnatamente compiti di verifica, di controllo, di sorveglianza, di informazione e di
+consulenza.
+2
+Essi attribuiscono i relativi incarichi in base ad accordi di prestazioni.
+
+5. Disposizioni penali ed esecuzione
+Art. 36
+Disposizioni penali
+1
+Chi viola intenzionalmente la presente legge è punito con la multa fino a 40 000
+franchi. Se l'atto viene commesso per negligenza, la pena è una multa fino a 10 000
+franchi.
+2
+Nei casi di lieve entità si può prescindere da ogni pena.
+3
+I rapporti di rappresentanza vengono giudicati secondo l'articolo 29 del Codice penale svizzero1).
+4
+La procedura si conforma alle disposizioni concernenti la procedura penale dinanzi
+ad autorità amministrative.
+Art. 37
+Esecuzione
+1
+Per imporre gli obblighi derivanti dalla presente legge o da atti normativi e decisio ni basati su di essa è possibile disporre sanzioni di diritto amministrativo, in particolare la sistemazione da parte della persona responsabile stessa, l'esecuzione sostitutiva a carico della persona responsabile e il ripristino dello stato di legalità.
+
+6. Disposizioni finali
+Art. 38
+Abrogazione del diritto previgente
+1
+La legge sull'energia del Cantone dei Grigioni del 7 marzo 1993 è abrogata.
+Art. 39
+Disposizioni transitorie
+1
+Le procedure pendenti al momento dell'entrata in vigore della presente legge ven gono portate a termine secondo il diritto previgente.
+2
+Le procedure non ancora passate in giudicato quattro anni dopo l'entrata in vigore
+della presente legge vanno giudicate secondo il nuovo diritto.
+
+1)
+
+RS 311.0
+
+9
+
+820.200
+3
+
+Le controversie relative alle condizioni di raccordo per produttori indipendenti secondo l'articolo 7 della legge federale sull'energia 1) nella versione del 26 giugno
+19982) sono decise dal Dipartimento, fatta salva l'impugnazione al Tribunale amministrativo.
+Art. 40
+Referendum, entrata in vigore
+1
+La presente legge è soggetta a referendum facoltativo 3).
+2
+Il Governo stabilisce la data dell'entrata in vigore della presente legge 4).
+
+1)
+2)
+3)
+4)
+
+10
+
+RS 730.0
+RU 1999 197
+Il termine di referendum è scaduto inutilizzato il 28 luglio 2010
+Posta in vigore il 1° gennaio 2011 con DG del 12 ottobre 2010
+
+820.200
+
+Tabella modifiche - Secondo decisione
+Decisione
+20.04.2010
+
+Entrata in vigore
+01.01.2011
+
+Elemento
+atto normativo
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
+
+11
+
+820.200
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
+12
+
+Decisione
+20.04.2010
+
+Entrata in vigore
+01.01.2011
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
