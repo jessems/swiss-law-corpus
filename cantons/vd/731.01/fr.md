@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "731.01"
 title: "LOI sur l'utilisation des lacs et cours d'eau dépendant du domaine public"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104269/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/104288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20023"
 format: "pdf"
 ---
 
-Adopté le 05.09.1944, entrée en vigueur le 12.09.1944 - Etat au 01.01.2009 (en vigueur)
+Adopté le 05.09.1944, entrée en vigueur le 12.09.1944 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur l'utilisation des lacs et cours d'eau dépendant du domaine public
@@ -21,47 +21,29 @@ du 5 septembre 1944
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale sur l'utilisation des forces hydrauliques du 22 décembre 1916
-
-A
-
-B
-
-vu l'article 664 du Code civil suisse et l'article 138 de la loi d'introduction de celui-ci dans le Canton de Vaud
-vu les articles 45 et 56 du code rural
-
-C
-
-D
-
+vu la loi fédérale sur l'utilisation des forces hydrauliques du 22 décembre 1916 A
+vu l'article 664 du Code civil suisse Bet l'article 138 de la loi d'introduction de celui-ci dans le Canton de Vaud C
+vu les articles 45 et 56 du code rural D
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Chapitre I
-Art. 1
-1
 
 Dispositions générales
+
+Art. 1
 Droit de disposer
-
-Le droit de disposer des eaux dépendant du domaine public appartient à l'Etat.
-
-Art. 2
-
-Autorisation d'utiliser
-
-12
-
 1
-
+Le droit de disposer des eaux dépendant du domaine public appartient à l'Etat.
+Art. 2
+Autorisation d'utiliser 12
+1
 Nul ne peut détourner les eaux du domaine public, ni les utiliser, sans l'autorisation préalable du département en charge de
-A
-la gestion des eaux du domaine public (ci-après : le département) .
+la gestion des eaux du domaine public (ci-après : le département) A.
 2
 
 Sont réservés les droits anciens reconnus par l'Etat avant la promulgation de la présente loi, ainsi que les dispositions du
-A
-Code rural sur les eaux .
+Code rural sur les eaux A.
 3
 
 Ces droits pourront, à la demande des bénéficiaires et à leurs frais, être immatriculés au registre foncier à titre de droits
@@ -72,57 +54,35 @@ Art. 3
 Une même autorisation est nécessaire pour toute modification à l'utilisation de l'eau par des établissements déjà existants,
 à quelque titre qu'ils aient été créés ou maintenus.
 Art. 4
+Durée de la concession 12
 1
-
-Durée de la concession
-
-12
-
 L'autorisation du département est accordée sous la forme d'une concession ; sa durée est de huitante ans au maximum.
-
 2
 
 Toutefois, pour des installations provisoires ou de très faible importance, le département peut accorder des autorisations à
 bien plaire, révocables en tout temps.
 
 Chapitre II
-Art. 5
-1
 
 Utilisation de l'eau comme force motrice
-Demande de concession
 
-2, 12
-
-La demande de concession est adressée au département elle est accompagnée des pièces prévues par le règlement.
-
-Art. 6
-
-Refus pour motifs d'intérêt public
-
-2, 12
-
+Art. 5
+Demande de concession 2, 12
 1
-
+La demande de concession est adressée au département elle est accompagnée des pièces prévues par le règlement.
+Art. 6
+Refus pour motifs d'intérêt public 2, 12
+1
 Le département refuse la concession si des motifs d'intérêt public l'imposent ; si tel n'est pas le cas, il transmet la demande
 à l'autorité fédérale compétente.
 Art. 7
-
-Enquête
-
-2, 12
-
+Enquête 2, 12
 1
-
 Si l'autorité fédérale ne s'oppose pas à l'octroi de la concession, le département soumet la demande à une enquête
 publique.
 2
 
 La durée de l'enquête est de 30 à 60 jours.
-
-731.01
-
-L. utilisation des lacs et cours d'eau
 
 3
 
@@ -132,10 +92,11 @@ département lui fixe un délai de 30 jours pour formuler une demande définitiv
 
 Celle-ci est examinée concurremment avec les autres demandes.
 
-Art. 8
+731.01
 
-12
+L. utilisation des lacs et cours d'eau
 
+Art. 8 12
 1
 
 Le délai d'enquête expiré, le département examine les oppositions et les observations ; il peut s'entourer des avis d'experts
@@ -145,13 +106,8 @@ de son choix.
 Il statue sur les oppositions qui ne relèvent pas des tribunaux.
 
 Art. 9
-
-Décision
-
-4, 10, 12
-
+Décision 4, 10, 12
 1
-
 Quant aux oppositions qui relèvent des tribunaux, il peut selon les circonstances, accorder la concession sous réserve des
 droits des opposants, ou ajourner sa décision jusqu'à liquidation des oppositions.
 2
@@ -163,49 +119,38 @@ et des intérêts existants. Les droits des tiers sont en tout cas réservés.
 La décision octroyant la concession est soumise au peuple si la demande en est faite par 12 000 citoyens actifs, dans le
 délai de trois mois dès la date de la publication dans la «Feuille des avis officiels du Canton de Vaud».
 Art. 10
-
 Frais d'enquête
-
 1
-
 Tous les frais occasionnés par la procédure (enquête, expertises, etc.) sont à la charge de celui qui demande la concession,
 que celle-ci soit accordée ou refusée; il peut être tenu à en faire l'avance.
 Art. 11
+
+Projet définitif 12
+a) enquête
+
 1
-2
-
-2
-
-12
 
 Le projet définitif est, après une enquête publique de 30 jours, soumis à l'approbation du département.
+
+2
+
 Les dispositions des articles 9 et 10 sont applicables par analogie.
 
 Art. 12
+
+b) mise en service 12
+
 1
-
-Projet définitif
-a) enquête
-
-b) mise en service
-
-12
 
 Il est interdit au concessionnaire de mettre ses ouvrages en service avant d'avoir obtenu l'autorisation du département.
+
+2
+
 En sollicitant cette autorisation, le concessionnaire remet au département les plans conformes à l'exécution.
 
-731.01
-
-Forces hydrauliques
-
 Art. 13
-
-Obligations du concessionnaire - Taxe de concession
-
-1, 3, 6, 7, 8, 9, 11
-
+Obligations du concessionnaire - Taxe de concession 1, 3, 6, 7, 8, 9, 11
 1
-
 Le concessionnaire est astreint à payer à l'Etat :
 1. Lors de l'octroi ou du renouvellement de la concession, une taxe de
 concession calculée à raison de 80 francs par kilowatt théorique dès le 1er
@@ -215,8 +160,7 @@ forfaitaire de 100 francs.
 Contribution annuelle a) en général
 2. Une contribution annuelle de 80 francs par kilowatt théorique dès le 1er
 janvier 1998, sous réserve du délai prévu par l'article 50, alinéa 2 de la loi
-A
-fédérale du 22 décembre 1916 sur l'utilisation des forces hydrauliques , pour
+fédérale du 22 décembre 1916 sur l'utilisation des forces hydrauliques A, pour
 les aménagements hydroélectriques dont la puissance est supérieure
 à 2 mégawatts.
 Les aménagements hydroélectriques dont la puissance est supérieure
@@ -231,10 +175,14 @@ spécial sur l'énergie hydraulique.
 réalisés, il a toutefois la faculté de se libérer de cette participation et des
 contrôles qu'elle entraîne, moyennant le versement à l'Etat d'une contribution
 proportionnelle à la quantité d'énergie produite par l'usine. Le règlement
-B
-d'exécution déterminera le mode de calcul des bénéfices et de la contribution
+d'exécution Bdéterminera le mode de calcul des bénéfices et de la contribution
 proportionnelle.
+
+Forces hydrauliques
+
 Art. 14
+
+731.01
 
 b) en cas d'utilisation temporaire
 
@@ -256,9 +204,7 @@ Il peut également réduire la redevance annuelle d'un concessionnaire mis, sans
 concession, lorsque l'interruption d'exploitation dépasse un trimestre.
 Art. 16
 
-d) usines établies en vertu de droits privés
-
-3, 6, 7
+d) usines établies en vertu de droits privés 3, 6, 7
 
 1
 
@@ -266,48 +212,33 @@ Les usines établies en vertu de droits privés, reconnus par l'Etat avant la pr
 du paiement de toute redevance annuelle. En revanche, elles sont astreintes à payer un impôt annuel fixé à Fr. 7.50 par
 kilowatt théorique et à Fr. 7.50 au minimum.
 Art. 17
-
 Entretien
-
 1
-
 Le concessionnaire est tenu d'entretenir en parfait état tous ses ouvrages pendant toute la durée de sa concession. Il
 demeure seul responsable de tous dommages causés à des tiers ou au domaine public du fait de l'inobservation de cette
 prescription.
 Art. 18
-1
-
 Fourniture d'eau en cas d'incendie
-
+1
 Les communes dont le territoire est traversé par des ouvrages hydrauliques ont le droit de les mettre en communication
 avec leurs propres installations et de disposer de l'eau en cas d'incendie.
-
-731.01
 Art. 19
-
-L. utilisation des lacs et cours d'eau
-
-Travaux à la fin de la concession
-
-3, 12
-
+Travaux à la fin de la concession 3, 12
 1
-
 Le concessionnaire dont la concession s'éteint ou devient caduque est tenu de canceler sa prise d'eau, de faire disparaître
 celles de ses installations sises sur le domaine public qui ont perdu toute utilité, et de remettre en bon état celles utiles à la
 conservation du cours d'eau qui doivent subsister, le tout conformément aux directions du département.
 2
-3
 
 Il demeure astreint au paiement de la contribution de l'année courante.
+
+3
+
 Les installations maintenues sur le domaine public deviennent partie intégrante de celui-ci.
 
 Art. 20
-
 Obligations des usines entre elles et avec les fonds riverains
-
 1
-
 Lorsque, par le reflux des eaux, par des changements apportés dans leur cours ou de toute autre manière, une usine
 occasionne des dommages à d'autres usines ou constructions précédemment établies, ou à des fonds, le bénéficiaire du droit
 d'eau est tenu de les réparer.
@@ -331,13 +262,8 @@ concession accordée au propriétaire de l'usine inférieure.
 Si l'usine supérieure est moins ancienne, l'exploitant ne peut pas retenir les eaux nécessaires à l'usine inférieure.
 
 Art. 23
-
-Renouvellement de la concession
-
-12
-
+Renouvellement de la concession 12
 1
-
 Le renouvellement de la concession doit être demandé cinq ans avant son extinction ; la décision du département
 intervient dans les deux années qui suivent la demande.
 2
@@ -345,17 +271,16 @@ intervient dans les deux années qui suivent la demande.
 Si le renouvellement est accordé, le concessionnaire est tenu de fournir, avant l'extinction de la concession primitive, les
 plans et tous autres documents nécessaires établissant l'état exact des ouvrages et de toutes les installations accessoires.
 
+731.01
 Chapitre III
-Art. 24
+
+L. utilisation des lacs et cours d'eau
 
 Utilisation de l'eau pour usages divers
 
-Demande d'autorisation
-
-12
-
+Art. 24
+Demande d'autorisation 12
 1
-
 La demande d'autorisation d'utiliser les eaux publiques à des usages autres que la force motrice, tels que l'alimentation en
 eau potable ou industrielle, les pompages d'eau d'arrosage, l'alimentation de ports, de piscicultures, le déversement d'égouts,
 etc., est adressée au département.
@@ -364,13 +289,8 @@ etc., est adressée au département.
 La demande indique les noms, prénoms, filiation et domicile du demandeur et est accompagnée des plans et descriptions
 nécessaires à l'intelligence du projet.
 Art. 25
-
-Enquête et octroi
-
-12
-
+Enquête et octroi 12
 1
-
 S'il n'existe pas de motifs d'intérêt général de refuser l'autorisation, le département soumet la demande à une enquête
 publique de dix à trente jours.
 2
@@ -378,109 +298,81 @@ publique de dix à trente jours.
 Le département peut dispenser de l'enquête les demandes de minime importance.
 
 Art. 26
-
-Ports, jetées et enrochements
-
-12
-
+Ports, jetées et enrochements 12
 1
-
 Toutes les autorisations à bien plaire pour ports, jetées et enrochements seront retirées et remplacées par des concessions à
 durée limitée, dans les délais qui seront fixés par le département.
 Art. 27
-1
-
 Taxes et redevances
-
+1
 Le bénéficiaire d'une concession ou d'une autorisation paie à l'Etat une taxe fixe ainsi qu'une redevance annuelle arrêtées
-A
-par un règlement du Conseil d'Etat .
-
-731.01
-
-Forces hydrauliques
+par un règlement du Conseil d'Etat A.
 2
 
 Les dispositions de l'article 10 sont applicables.
 
 Art. 27a
-
-Droit de manifestation
-
-12
-
+Droit de manifestation 12
 1
-
 Toute manifestation, au sens de l'article 21 de la Constitution, organisée sur le domaine public des eaux doit faire l'objet
 d'une autorisation préalable du département.
 
 Chapitre IV
-Art. 28
 
 Des contraventions
 
+Art. 28
 Peines applicables
-
 1
-
-A
-
-Celui qui contrevient à la présente loi, au règlement d'application ou aux décisions fondées sur ces lois et règlements, est
-passible d'une amende de 5 francs à 10'000 francs; la poursuite a lieu conformément à la loi sur la répression des
-B
-contraventions .
+Celui qui contrevient à la présente loi, au règlement d'application Aou aux décisions fondées sur ces lois et règlements, est
+passible d'une amende de 5 francs à 10'000 francs ; la poursuite a lieu conformément à la loi sur la répression des
+contraventions B.
 2
-3
 
 Le règlement cantonal peut déterminer le maximum applicable à chaque cas.
+
+3
+
 Toutes autres dispositions pénales, tant fédérales que cantonales, demeurent réservées.
 
 Art. 29
-
-Exécution des travaux
-
-5
-
+Exécution des travaux 5
 1
-
 Les condamnations prononcées le sont sans préjudice de l'obligation du contrevenant d'exécuter les travaux nécessaires
-pour conformer ses installations aux prescriptions applicables, et en cas d'inexécution, du droit de l'Etat de les faire exécuter
-à ses frais.
+pour conformer ses installations aux prescriptions applicables, et en cas d'inexécution, du droit de l'Etat de les faire
+exécuter à ses frais.
 
 Chapitre V
-Art. 30
 
 Dispositions finales et abrogatoires
-Recouvrement des redevances et des frais
 
-3, 5, 12
-
+Art. 30
+Recouvrement des redevances et des frais 3, 5, 12, 13
 1
-
-Les taxes et redevances prévues aux articles 13, 16 et 27 et le remboursement des frais avancés par l'Etat en vertu de
+Les taxes et redevances prévues aux articles 13, 16 et 27 et le remboursement des frais assurés par l'Etat en vertu de
 l'article 29 sont garantis par une hypothèque légale privilégiée grevant les fonds où se trouvent les installations utilisées en
-vertu de la concession, conformément aux articles 188 à 190 de la loi d'introduction du Code civil.
+vertu de la concession, conformément au code de droit privé judiciaire vaudois A.
 2
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition du département
 indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie
 de l'avis de perception certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 Art. 31
-1
-
 Règlement d'exécution
-A
+1
+L'application de la présente loi fait l'objet d'un règlement du Conseil d'Etat A.
 
-L'application de la présente loi fait l'objet d'un règlement du Conseil d'Etat .
+Forces hydrauliques
+
+731.01
 
 Art. 32
 1
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
- la loi du 18 février 1901 sur l'utilisation des lacs et cours d'eau dépendant du domaine public; sont également
+1. la loi du 18 février 1901 sur l'utilisation des lacs et cours d'eau dépendant du domaine public; sont également
 abrogées toutes les dispositions des lois, décrets, arrêtés et règlements contraires à ces dispositions,
-A
- le chapitre VI (art. 74, 75 et 76) du Code rural du 22 novembre 1911 .
+2. le chapitre VI (art. 74, 75 et 76) du Code rural du 22 novembre 1911 A.
 
 Art. 33
 1
@@ -488,12 +380,12 @@ Art. 33
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi qui entrera en vigueur le 12 septembre
 1944.
 
+en vigueur
+Etat au 01.01.2011
+
 Tableau des modifications ( LLC )
 
 731.01
-
-en vigueur
-Etat au 01.01.2009
 
 Loi sur l'utilisation des lacs et cours d'eau dépendant du domaine
 public (LLC)
@@ -523,6 +415,11 @@ modif. en
 
 ev le 01.01.1952
 
+(RA/FAO 1944 193)
+
+(RA/FAO 1951 202)
+
+bloc le 27.11.1951
 EMPL :
 21.11.1951 pm 446
 
@@ -540,20 +437,21 @@ En vigueur le
 Etat
 Modification
 
-(RA/FAO 1944 193)
-
-(RA/FAO 1951 202)
-
-bloc le 27.11.1951
-
 Alinéa(s)
-
-(RA/FAO 1954 243)
 
 731.01-02
 
 modif. en
 
+(RA/FAO 1954 243)
+
+historique
+
+ev le 24.09.1954
+
+(RA/FAO 1954 243)
+
+bloc le 08.09.1954
 EMPL :
 06.09.1954 pm 1146, 1157,
 1196
@@ -566,23 +464,25 @@ EMPL :
 
 Art.
 5
-6
-7
 
 En vigueur le
 
 Etat
 Modification
-Modification
+
+historique
+
+6
+
 Modification
 
 historique
 
-ev le 24.09.1954
+7
 
-(RA/FAO 1954 243)
+Modification
 
-bloc le 08.09.1954
+historique
 
 Alinéa(s)
 
@@ -591,10 +491,6 @@ Alinéa(s)
 modif. en
 
 (RA/FAO 1959 359)
-
-historique
-historique
-historique
 
 ev le 01.01.1960
 
@@ -612,36 +508,39 @@ EMPL :
 
 Art.
 13
-16
-19
-30
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Modification
+
+historique
+
 Modification
+
+historique
+
 Modification
+
+historique
 
 Alinéa(s)
 1 ch.1-2
+
+16
+19
+
 2
+
+30
 
 731.01-04
 
 modif. en
-
-EMPL :
-30.08.1961 pm 1366
-
-1er débat :
-30.08.1961 pm 1424, 1425
-
-historique
-historique
-historique
-historique
 
 (RA/FAO 1961 422)
 
@@ -656,25 +555,27 @@ ev le 24.11.1961
 (RA/FAO 1961 422)
 
 bloc le 22.10.1961
+EMPL :
+30.08.1961 pm 1366
+
+1er débat :
+30.08.1961 pm 1424, 1425
 
 Cette modification a été introduite suite à une votation populaire
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-3
-Introduction
 9
+
+Alinéa(s)
+3
 
 731.01-05
 
+En vigueur le
+
 modif. en
 
-EMPL :
-18.02.1963 pm 925, 944
-
-1er débat :
-18.02.1963 pm 952, 953
+Etat
+Introduction
 
 historique
 
@@ -691,19 +592,33 @@ ev le 01.04.1963
 (RA/FAO 1963 128)
 
 bloc le 27.02.1963
+EMPL :
+18.02.1963 pm 925, 944
+
+1er débat :
+18.02.1963 pm 952, 953
 
 Modiﬁés par la loi du 27.02.1963 révisant la loi d'introduction du Code civil et diverses lois en ce qui concerne les hypothèques légales du droit public
 cantonal
 Art.
+
 Alinéa(s)
+
 En vigueur le
+
 Etat
-Modification
-historique
+
 29
+
 Modification
+
 historique
+
 30
+
+Modification
+
+historique
 
 731.01-06
 
@@ -727,24 +642,27 @@ EMPL :
 
 Art.
 13
-16
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Modification
 
+historique
+
 Alinéa(s)
+
+16
 
 731.01-07
 
 modif. en
 
 (RA/FAO 1986 133)
-
-historique
-historique
 
 ev le 01.01.1987
 
@@ -762,24 +680,27 @@ EMPL :
 
 Art.
 13
-16
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Modification
 
+historique
+
 Alinéa(s)
+
+16
 
 731.01-08
 
 modif. en
 
 (RA/FAO 1989 566)
-
-historique
-historique
 
 ev le 01.01.1990
 
@@ -810,15 +731,6 @@ Alinéa(s)
 
 modif. en
 
-(RA/FAO 1993 33)
-
-historique
-
-ev le 01.01.1993
-
-(RA/FAO 1993 33)
-
-bloc le 01.02.1993
 EMPL :
 25.01.1993 pm 3362
 
@@ -835,6 +747,16 @@ En vigueur le
 
 Etat
 Modification
+
+(RA/FAO 1993 33)
+
+historique
+
+ev le 01.01.1993
+
+(RA/FAO 1993 33)
+
+bloc le 01.02.1993
 
 Alinéa(s)
 1 ch.1
@@ -920,64 +842,122 @@ bloc le 06.05.2008
 Actes liés
 Art.
 2
-4
-5
-6
-7
-8
-9
 
 Alinéa(s)
 1
-1
-1,3
-2
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
+
+historique
+
+4
+5
+
+1
+
+6
+7
+
+1,3
+
+8
+
 Modification
 
 historique
+
+Modification
+
 historique
+
+Modification
+
 historique
+
+Modification
+
 historique
+
+Modification
+
 historique
-historique
+
+9
+
+2
+
+Modification
+
 historique
 
 11
-12
-19
-23
-24
-25
-26
-27a
-30
 
 1
+
+Modification
+
+historique
+
+12
+
 1-3
+
+Modification
+
+historique
+
+19
+
 1
+
+Modification
+
+historique
+
+23
+
 1
+
+Modification
+
+historique
+
+24
+
 1
+
+Modification
+
+historique
+
+25
+
 1-2
 
 Modification
+
+historique
+
+26
+
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
+
+historique
+
+27a
+
 Introduction
+
+historique
+
 Modification
+
+historique
+
+30
 
 2
 
@@ -986,16 +966,6 @@ Modification
 modif. en
 
 (RA/FAO 26.01.2010)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2011
 
@@ -1008,6 +978,30 @@ Art.
 
 Alinéa(s)
 1
+
+731.01-14
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 27.05.2014)
+
+historique
+
+ev le 01.09.2014
+
+(RA/FAO 26.08.2014)
+
+bloc le 13.05.2014
+Actes liés
+Art.
+26
+
+Alinéa(s)
 
 En vigueur le
 
@@ -1026,18 +1020,19 @@ lien vers acte en vigueur
 
 Loi sur l'utilisation des lacs et cours d'eau dépendant du domaine public (LLC)
 du 05.09.1944
+
 Préambule
 Comm. A : Loi fédérale du 22.12.1916 sur l'utilisation des forces hydrauliques (RS 721.80)
 Comm. B : Code civil suisse du 10.12.1907 (RS 210)
-Comm. C : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
-Comm. D : Actuellement art. 103 ss Code rural et foncier du 07.12.1987 ( RSV 211.41)
+Comm. C : Actuellement Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
+Comm. D : Actuellement art. 103 ss Code rural et foncier du 07.12.1987 (RSV 211.41)
 
 Art. 2
 
 lien vers article
 
 Comm. A : Voir art. 83 ss Code rural et foncier du 08.12.1987 ( RSV 211.41)
-Comm. A : Actuellement Département de la sécurité et de l'envrionnement
+Comm. A : Actuellement Département du territoire et de l'envrionnement
 
 Art. 13
 
@@ -1046,14 +1041,14 @@ lien vers article
 Comm. A : Loi fédérale du 22.12.1916 sur l'utilisation des forces hydrauliques (RS 721.80)
 Comm. B : Règlement du 17.07.1953 d'application de la loi du 05.09.1944 sur l'utilisation des lacs et cours
 d'eau dépendant du domaine public et de la loi du 12.05.1948 réglant l'occupation et
-l'exploitaion des eaux souterraines dépendant du domaine public cantonal ( RSV 731.01.1)
+l'exploitaion des eaux souterraines dépendant du domaine public cantonal (RSV 731.01.1)
 
 Art. 27
 
 lien vers article
 
 Comm. A : Tarif du 18.11.1983 pour les concessions et autorisations d'utilisation des eaux publiques à
-d'autres usages que la force motrice ( RSV 721.07.1)
+d'autres usages que la force motrice (RSV 721.07.1)
 
 Art. 28
 
@@ -1061,14 +1056,14 @@ lien vers article
 
 Comm. A : Règlement du 17.07.1953 d'application de la loi du 05.09.1944 sur l'utilisation des lacs et cours
 d'eau dépendant du domaine public et de la loi du 12.05.1948 réglant l'occupation et
-l'exploitaion des eaux souterraines dépendant du domaine public cantonal ( RSV 731.01.1)
-Comm. B : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+l'exploitaion des eaux souterraines dépendant du domaine public cantonal (RSV 731.01.1)
+Comm. B : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
 
 Art. 30
 
 lien vers article
 
-Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 
 Art. 31
 
@@ -1076,10 +1071,10 @@ lien vers article
 
 Comm. A : Règlement du 17.07.1953 d'application de la loi du 05.09.1944 sur l'utilisation des lacs et cours
 d'eau dépendant du domaine public et de la loi du 12.05.1948 réglant l'occupation et
-l'exploitaion des eaux souterraines dépendant du domaine public cantonal ( RSV 731.01.1)
+l'exploitaion des eaux souterraines dépendant du domaine public cantonal (RSV 731.01.1)
 
 Art. 32
 
 lien vers article
 
-Comm. A : Actuellement Code rural et foncier du 08.12.1987 ( RSV 211.41)
+Comm. A : Actuellement Code rural et foncier du 08.12.1987 (RSV 211.41)
