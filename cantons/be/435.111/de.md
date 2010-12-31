@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/114677/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/114686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -2183,7 +2183,7 @@ Art. 144
 Höhere Berufsbildung
 Anbieter von Bildungsgängen der höheren Berufsbildung ohne eidgenössische oder gleichwertige
 Anerkennung, die vom Kanton nach bisherigem Recht unterstützt worden sind, haben bis spätestens 31.
-Dezember 2010 ein Gesuch um Anerkennung einzureichen.
+Dezember 2013 [Fassung vom 20. 6. 2012] ein Gesuch um Anerkennung einzureichen.
 Art. 145
 Leistungsvereinbarungen
 Die nach bisherigem Recht abgeschlossenen Leistungsvereinbarungen sind bis spätestens 1. Januar
@@ -2334,3 +2334,5 @@ BAG 09–119, in Kraft am 1. 1. 2010
 BAG 10–20, in Kraft am 1. 1. 2010
 Übergangsbestimmung
 Die laufenden Übertragungsverträge gelten bis zum Ablauf der Vertragsdauer.
+20.6.2012 V
+BAG 12–56, in Kraft am 1. 1. 2011 (Art. 144)
