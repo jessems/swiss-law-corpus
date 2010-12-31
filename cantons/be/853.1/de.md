@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "853.1"
 title: "Gesetz über die Erhaltung von Wohnraum"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/103129/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/103133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19917"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ auf Antrag des Regierungsrates,
 beschliesst:
 Art. 1
 Örtlicher Geltungsbereich
-1 Dieses Gesetz gilt in den Gemeinden, die sich ihm unterstellen.
+1 Dieses Gesetz gilt nur für die Gemeinde Bern. [Fassung vom 9. 12. 2009]
 2 Den Unterstellungsbeschluss fasst die Gemeindebehörde, die nach der Zuständigkeitsordnung der
 
 Gemeinde zur Übernahme selbstgewählter Aufgaben zuständig ist. [Fassung vom 16. 3. 1998]
@@ -27,9 +27,10 @@ Gemeinde zur Übernahme selbstgewählter Aufgaben zuständig ist. [Fassung vom 1
 
 Art. 2 [Fassung vom 16. 3. 1998]
 Zeitlicher Geltungsbereich, Verfahren
-1 Die Gemeinden können sich ganz oder nur für ein Teilgebiet dem Gesetz unterstellen, wenn im
+1 Die Gemeinde Bern kann sich ganz oder nur für ein Teilgebiet dem Gesetz unterstellen, wenn im
 
-Verhältnis zur Nachfrage und zur Zahl der Arbeitsplätze kein ausgewogenes Wohnungsangebot besteht.
+Verhältnis zur Nachfrage und zur Anzahl der Arbeitsplätze kein ausgewogenes Wohnungsangebot
+besteht. [Fassung vom 9. 12. 2009]
 2 Die Unterstellung gilt für die Dauer von längstens fünf Jahren und kann jeweils um zwei Jahre verlängert
 
 werden.
@@ -150,9 +151,9 @@ Frist zur Durchführung des Abbruchs beginnt in diesem Fall mit der Rechtskraft 
 4 Vorbehalten bleibt die baupolizeiliche Abbruchbewilligung.
 
 Art. 13
-Inkrafttreten; Vollzug
+Inkrafttreten, Vollzug, Befristung [Fassung vom 9. 12. 2009]
 1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens [1. 1. 1976] dieses Gesetzes.
-2 Er wird mit dem Vollzug beauftragt und erlässt die nötigen Ausführungsvorschriften.
+2 Dieses Gesetz gilt bis zum 31. Dezember 2011. [Fassung vom 9. 12. 2009]
 
 Bern, 9. September 1975
 Im Namen des Grossen Rates
@@ -168,3 +169,5 @@ Gemeindegesetz, BAG 98–57 (Art. 140), in Kraft am 1. 1. 1999
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+9.12.2009 V
+BAG 10–73, in Kraft am 1. 1. 2011
