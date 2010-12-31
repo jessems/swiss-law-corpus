@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.2"
 title: "Gesetz über die Abfallbewirtschaftung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23762/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23763/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5375"
 format: "pdf"
 ---
@@ -102,11 +102,8 @@ fixe son organisation.
 4 Il prend les mesures appropriées visant à encourager la prévention de la
 production des déchets.
 Art. 8
-
 Direction
-
 1 La Direction en charge de la protection de l’environnement 1) (ci-après : la
-
 Direction) est l’organe d’exécution de la présente loi.
 2 Elle accomplit toutes les tâches relatives à la gestion des déchets qui ne
 sont pas attribuées expressément à un autre organe par la présente loi ou
@@ -116,9 +113,9 @@ actions conformes au plan cantonal de gestion des déchets.
 4 Elle dispose à cet effet du Service de l’environnement.
 1) Actuellement :
 
-constructions.
-
 Direction de l’aménagement, de l’environnement et des
+
+constructions.
 
 Art. 9
 Commission de coordination pour la gestion des déchets
@@ -128,11 +125,8 @@ déchets (ci-après : la Commission).
 déchets et les milieux intéressés à la gestion des déchets doivent y être
 représentés.
 Art. 10
-
 Communes
-
 1 Afin d’accomplir les tâches qui leur incombent en vertu de la présente loi,
-
 les communes établissent un règlement relatif à la gestion des déchets
 prévoyant au moins :
 
@@ -388,7 +382,7 @@ les installations correspondantes.
 d’une sanction administrative en application de l’article 34.
 3…
 4 La poursuite et le jugement des infractions ont lieu conformément à la loi
-d’organisation judiciaire et au code de procédure pénale.
+sur la justice.
 5 Les dispositions pénales fédérales sont réservées.
 CHAPITRE 6
 Dispositions transitoires et finales
