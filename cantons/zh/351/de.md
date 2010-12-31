@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "351"
 title: "Gewaltschutzgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/351-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/351-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23422"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -132,13 +132,13 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 - a. die Gefährdung gemäss § 2 Abs. 1 schwer wiegend und unmittelbar ist und nicht auf andere Weise abgewendet werden kann oder
 - b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig ist.
 
-<sup>2</sup> Die Polizei darf eine Person nicht länger als notwendig, längstens aber 24 Stunden in Gewahrsam behalten.
+<sup>2</sup> Die Polizei darf eine Person nicht länger als notwendig, längstens aber 24 Stunden in Gewahrsam behalten. Die Rechtmässigkeit des Gewahrsams wird auf Gesuch der betroffenen Person durch das zuständige Gericht überprüft. Dem Begehren kommt keine aufschiebende Wirkung zu.[^6]
 
 ###### § 14 Verlängerung
 
 <sup>1</sup> Ist ein Gewahrsam von mehr als 24 Stunden notwendig, so stellt die Polizei innert 24 Stunden ab Beginn des Gewahrsams dem zuständigen Gericht gemäss § 8 Abs. 2 einen begründeten Antrag auf Verlängerung.
 
-<sup>2</sup> Das Gericht hört die gefährdende Person an und entscheidet innert zwei Arbeitstagen ab Antragseingang. Die Verlängerung erfolgt für längstens vier Tage. Die §§ 60 ff. StPO[^6] sind sinngemäss anzuwenden.
+<sup>2</sup> Das Gericht hört die gefährdende Person an und entscheidet innert zweier Arbeitstage ab Antragseingang. Die Verlängerung erfolgt für längstens vier Tage. Art. 224 ff. StPO[^7] sind sinngemäss anzuwenden.[^6]
 
 <sup>3</sup> Der Entscheid ist mit Beschwerde beim Verwaltungsgericht anfechtbar. § 11 a gilt sinngemäss.[^4]
 
@@ -178,14 +178,14 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 Das
 
-Gerichtsverfassungsgesetz vom 13. Juni 1976[^7] wird wie folgt geändert: . . .[^8]
+Gerichtsverfassungsgesetz vom 13. Juni 1976[^8] wird wie folgt geändert: . . .[^9]
 
 [^1]: OS 61, 445. Inkrafttreten: 1. April 2007.
 [^2]: ABl 2005, 762.
 [^3]: SR 311.0.
 [^4]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^5]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^6]: LS 321.
-[^7]: LS 211.1.
-[^8]: Text siehe OS 61, 445.
-[^9]: SR 312.
+[^6]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^7]: SR 312.0.
+[^8]: LS 211.1.
+[^9]: Text siehe OS 61, 445.
