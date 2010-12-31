@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/11469/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/11471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2976"
 format: "pdf"
 ---
@@ -20,12 +20,17 @@ Vom 13. Juni 1988 2
 GS 29.677 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 81 Absatz 1 Buchstabe c der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 3 , beschliesst:
+
 A.
+
+Geltungsbereich
+
+2
 
 175
 
+scheide im Rahmen einer W iedererwägung oder Revision (§ 39) und die Erläuterung (§ 44).
 3
-
 Als Behörden im Sinne dieses Gesetzes gelten:
 a. der Regierungsrat, die Direktionen, die Landeskanzlei und die Dienststellen
 sowie die ihnen unterstellten Ämter der kantonalen Verwaltung;
@@ -38,9 +43,17 @@ f.1 Gemeindebehörden und die ihnen unterstellten Amtsstellen,
 g.2 Zweckverbandsorgane,
 h.3 Burgerkorporationsorgane.
 
-Geltungsbereich
+B.
 
-§ 14
+Verfahrensgrundsätze
+
+I.
+
+Allgemeine Bestimmungen
+
+4
+
+§1
 Grundsatz
 1
 Dieses Gesetz ordnet das Verfahren für den Erlass, die Änderung oder die
@@ -61,28 +74,17 @@ oder Pflichten;
 c. Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder Feststellung von Rechten oder Pflichten oder Nichteintreten auf solche Begehren.
 2
 
-Als Verfügungen gelten auch Vollzugsverfügungen (§ 45), Zwischenverfügungen (§ 28), Einspracheentscheide (§ 41), Beschwerdeentscheide (§ 37), Entscheide im Rahmen einer W iedererwägung oder Revision (§ 39) und die Erläuterung (§ 44).
-1
+Als Verfügungen gelten auch Vollzugsverfügungen (§ 45), Zwischenverfügungen (§ 28), Einspracheentscheide (§ 41), Beschwerdeentscheide (§ 37), Ent1
 2
 3
 4
-
-2
 
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 In der Volksabstimmung vom 25. September 1988 angenommen.
 GS 29.276, SGS 100
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-85 - 1.9.2010
-
-B.
-
-Verfahrensgrundsätze
-
-I.
-
-Allgemeine Bestimmungen
+86 - 1.1.2011
 
 §3
 Eingaben
@@ -125,8 +127,7 @@ Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
 §5
 Fristen
-Für die Berechnung der Fristen gilt das Gesetz vom 22. Februar 2001 1 über die
-Organisation der Gerichte und der Strafverfolgungsbehörden.2
+Für die Berechnung der Fristen gilt das Gerichtsorganisationsgesetz (GOG)1 .2
 2
 Gesetzliche Fristen können nicht erstreckt werden; im Versäumnisfall tritt die
 Behörde auf die Eingabe nicht ein.
@@ -141,13 +142,47 @@ als gewahrt.
 Ist eine Partei unverschuldet verhindert gewesen, fristgemäss zu handeln, kann
 sie innert 10 Tagen seit W egfall des Hindernisses die W iederherstellung der Frist
 verlangen.
-
 1
 
 II.
 1.
 
 Pflichten der Behörden vor Erlass einer Verfügung
+Grundlagen
+
+§6
+Zuständigkeit
+1
+Die Behörde prüft ihre Zuständigkeit von Amtes wegen.
+2
+Erachtet sich eine Behörde zur Behandlung einer Eingabe als unzuständig, so
+leitet sie diese an die zuständige Instanz weiter. Sie teilt dies den Parteien mit.
+3
+Teilt eine Partei der weiterleitenden Behörde schriftlich mit, dass sie mit der
+W eiterleitung ihrer Eingabe nicht einverstanden ist, so erlässt diese Behörde eine
+Nichteintretensverfügung.3
+4
+Zuständigkeitskonflikte zwischen Behörden entscheidet der Regierungsrat.
+§7
+Vorsorgliche Massnahmen
+Kann die Behörde nicht sofort verfügen, weil das Verfahren voraussichtlich längere Zeit dauert, so kann sie vorsorgliche Massnahmen ergreifen, um einen bestimmten tatsächlichen oder rechtlichen Zustand für die Dauer des Verfahrens
+zu schaffen oder zu erhalten.
+§8
+Ausstand
+1
+W er eine Verfügung zu treffen oder diese vorzubereiten hat, tritt in den Ausstand, wenn er:
+
+1
+2
+3
+
+GS 34.161, SGS 170
+Fassung vom 12. März 2009 (GS 37.103), in Kraft seit 1. Januar 2011.
+Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
+
+86 - 1.1.2011
+
+4
 
 175
 
@@ -172,43 +207,6 @@ Die verfahrensleitende Instanz kann gemeinsam eingereichte Beschwerden und
 Klagen trennen, wenn sich aus der gemeinsamen Durchführung des Verfahrens
 Schwierigkeiten ergeben.
 
-Grundlagen
-
-§6
-Zuständigkeit
-1
-Die Behörde prüft ihre Zuständigkeit von Amtes wegen.
-2
-Erachtet sich eine Behörde zur Behandlung einer Eingabe als unzuständig, so
-leitet sie diese an die zuständige Instanz weiter. Sie teilt dies den Parteien mit.
-3
-Teilt eine Partei der weiterleitenden Behörde schriftlich mit, dass sie mit der
-W eiterleitung ihrer Eingabe nicht einverstanden ist, so erlässt diese Behörde eine
-Nichteintretensverfügung.3
-4
-Zuständigkeitskonflikte zwischen Behörden entscheidet der Regierungsrat.
-§7
-Vorsorgliche Massnahmen
-Kann die Behörde nicht sofort verfügen, weil das Verfahren voraussichtlich längere Zeit dauert, so kann sie vorsorgliche Massnahmen ergreifen, um einen bestimmten tatsächlichen oder rechtlichen Zustand für die Dauer des Verfahrens
-zu schaffen oder zu erhalten.
-§8
-Ausstand
-W er eine Verfügung zu treffen oder diese vorzubereiten hat, tritt in den Ausstand, wenn er:
-
-1
-
-1
-2
-3
-
-4
-
-SGS 170
-Fassung vom 22. Februar 2001 (GS 34.186), in Kraft seit 1. April 2002.
-Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
-
-85 - 1.9.2010
-
 2.
 
 Feststellung des Sachverhalts und der Rechtslage
@@ -229,13 +227,11 @@ d. Augenschein,
 e. Gutachten.
 § 10
 Herausgabe von Akten, Auskunfterteilung4
-Die Behörden sind im Rahmen der Datenschutzvorschriften zur gegenseitigen Rechtshilfe (Herausgabe von Akten, Auskunfterteilung) verpflichtet.
+1
+Die Behörden sind im Rahmen der Datenschutzvorschriften zur gegenseitigen
+Rechtshilfe (Herausgabe von Akten, Auskunfterteilung) verpflichtet.
 2
-In Verfahren betreffend Diskriminierungsstreitigkeiten dürfen der verfahrens-
-
-1
-
-1
+In Verfahren betreffend Diskriminierungsstreitigkeiten dürfen der verfahrens1
 2
 3
 4
@@ -307,7 +303,7 @@ Vertreters enthalten.
 Fassung vom 27. November 1997 (GS 33.96), in Kraft seit 1. Juli 1998.
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 175
 
@@ -455,7 +451,7 @@ Berichtigung vom 16. November 2004 (GS 35.313), in Kraft seit 1. Januar 2005.
 GS 32.1008, SGS 150
 GS 33.289, SGS 400
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 § 21
 Kostenvorschuss
@@ -548,6 +544,16 @@ unter W ürdigung der gesamten Umstände als zu hoch erscheinen.2
 Das Gesuch muss innert 60 Tagen seit Erlass der Verfügung, bei W eiterzug
 innert 30 Tagen seit Rechtskraft der Verfügung gestellt werden.3
 
+1
+2
+3
+
+Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
+Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
+Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
+
+86 - 1.1.2011
+
 175
 Erstinstanzliches Verfahren
 
@@ -598,16 +604,6 @@ Ist eine Verfügung durch Einsprache anfechtbar, unterliegt erst der Einsprachee
 
 1
 2
-3
-
-Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
-Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
-Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
-
-85 - 1.9.2010
-
-1
-2
 
 Fassung vom 6. Juni 2002 (GS 34.666), in Kraft seit 1. August 2003.
 Aufgehoben am 16. Dezember 1993 (GS 31.868), mit Wirkung ab 1. Januar 1995.
@@ -632,13 +628,13 @@ g. die Verweigerung der unentgeltlichen Rechtspflege.
 
 Andere Zwischenverfügungen können nur selbständig angefochten werden,
 wenn sie einen nichtwiedergutzumachenden Nachteil bewirken können.
+
 § 29
 Beschwerdeinstanz
 Beschwerdeinstanz ist der Regierungsrat. Er beurteilt Beschwerden gegen:
 a.
 Verfügungen letztinstanzlicher Gemeindebehörden,
-bis 1
-a . Verfügungen letztinstanzlicher Zweckverbandsorgane,
+a bis .1 Verfügungen letztinstanzlicher Zweckverbandsorgane,
 a ter .2 Verfügungen letztinstanzlicher Burgerkorporationsorgane
 b.
 Verfügungen der Bezirksbehörden,
@@ -650,6 +646,27 @@ e.
 Verfügungen kantonaler Dienststellen und ihrer Ämter,
 f.
 Verfügungen der übrigen Verwaltungsbehörden.
+
+12
+
+175
+
+§ 301
+Sprungbeschwerde an das Kantonsgericht
+Der Regierungsrat ist befugt, eine Verwaltungsbeschwerde dem Kantonsgericht
+(Abteilung Verfassungs- und Verwaltungsrecht) zum Entscheid zu überweisen,
+sofern dieses zuständig ist, und die beschwerdeführende Person nur die vor
+Kantonsgericht zulässigen Rügen erhebt.
+§ 31
+Beschwerdebefugnis
+Zur Beschwerde ist berechtigt:
+a. wer durch die angefochtene Verfügung berührt ist und ein schutzwürdiges
+Interesse an deren Änderung oder Aufhebung hat;
+b. jede andere Person, Organisation oder Behörde, die durch besondere Vorschrift zur Beschwerde ermächtigt ist.
+
+II.
+
+Beschwerdeerhebung
 
 1
 
@@ -678,28 +695,7 @@ Fassung vom 22. Februar 2001 (GS 34.186), in Kraft seit 1. April 2002.
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 Fassung vom 7. Februar 2002 (GS 34.511), in Kraft seit 1. Januar 2003.
 
-85 - 1.9.2010
-
-12
-
-175
-
-§ 301
-Sprungbeschwerde an das Kantonsgericht
-Der Regierungsrat ist befugt, eine Verwaltungsbeschwerde dem Kantonsgericht
-(Abteilung Verfassungs- und Verwaltungsrecht) zum Entscheid zu überweisen,
-sofern dieses zuständig ist, und die beschwerdeführende Person nur die vor
-Kantonsgericht zulässigen Rügen erhebt.
-§ 31
-Beschwerdebefugnis
-Zur Beschwerde ist berechtigt:
-a. wer durch die angefochtene Verfügung berührt ist und ein schutzwürdiges
-Interesse an deren Änderung oder Aufhebung hat;
-b. jede andere Person, Organisation oder Behörde, die durch besondere Vorschrift zur Beschwerde ermächtigt ist.
-
-II.
-
-Beschwerdeerhebung
+86 - 1.1.2011
 
 § 32
 Beschwerdegründe
@@ -862,7 +858,7 @@ Das W iedererwägungsverfahren vor der erstinstanzlich zuständigen Behörde
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
@@ -982,7 +978,7 @@ Rechtsverzögerung
 W ird der Erlass einer Verfügung zu Unrecht verweigert oder verzögert, so kann
 dagegen Beschwerde geführt werden.
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 1
 2
@@ -1076,7 +1072,7 @@ Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 Ergänzung vom 11. Februar 2010 (GS 37.172), in Kraft seit 1. August 2010.
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 § 51
 
@@ -1162,7 +1158,7 @@ Das Gesetz vom 29. April 1965 15 betreffend das Fürsorgewesen für Alkoholgefä
 15 GS 23.164, SGS 852
 16 GS 29.699
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 20
 
@@ -1215,39 +1211,17 @@ Das Gesetz vom 10. Juni 1985 13 über die Berufsbildung wird wie folgt geändert
 
 175
 
-22
-
-175
-
 § 70
 Änderung des Abwasserbeseitigungsgesetzes
 Das Gesetz vom 22. April 1971 1 über die Abwasserbeseitigung wird wie folgt
 geändert: ...2
-
-Vademekum
-Erlasstitel
-
-Verwaltungsverfahrensgesetz (VwVG BL)
-
 § 71
 Änderung des Abfallgesetzes
 Das Gesetz vom 5. Dezember 1974 3 über die Verwertung und Beseitigung von
 Abfällen (Abfallgesetz) wird wie folgt geändert: ...4
-
-SGS-Nr.
-
-175
-
-GS-Nr.
-
-29.677
-
 § 72
 Änderung des Ladenschlussgesetzes
 Das Ladenschlussgesetz vom 6. September 1976 5 wird wie folgt geändert: ...6
-
-In Kraft seit
-
 § 73
 Änderung des Einführungsgesetzes zum StGB
 Das Gesetz vom 30. Oktober 1941 7 betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...8
@@ -1269,9 +1243,24 @@ Der Regierungsrat beschliesst das Inkrafttreten10 dieses Gesetzes.
 9 GS 21.303
 10 Vom Regierungsrat am 4. Oktober 1988 auf den 1. Januar 1989 in Kraft gesetzt.
 
-85 - 1.9.2010
+86 - 1.1.2011
+
+Vademekum
+Erlasstitel
+
+Verwaltungsverfahrensgesetz (VwVG BL)
+
+SGS-Nr.
+
+175
+
+GS-Nr.
+
+29.677
 
 Erlassdatum 13. Juni 1988 (LRV 1986-119)
+In Kraft seit
+
 1. Januar 1989
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
