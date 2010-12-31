@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/32/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/33/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die öffentliche Sozialhilfe und die soziale Prävention
 (Sozialhilfe- und Präventionsgesetz, SPG)
-Vom 6. März 2001 (Stand 1. Juli 2009)
+Vom 6. März 2001 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 25 und 39 der Kantonsverfassung,
@@ -317,43 +317,33 @@ Entschädigungen an die Gemeinden fest. 2)
 1
 
 § 19
-Verteilschlüssel und Ersatzabgabe 3)
-1
+Verteilschlüssel und Ersatzabgabe 1)
 Der Regierungsrat bestimmt nach Anhörung der Gemeinden den Verteilschlüssel.
 2
 Gemeinden, die ihre Aufnahmepflicht nicht oder nur teilweise erfüllen, entrichten
 dem Kanton eine Ersatzabgabe. Diese beträgt maximal Fr. 10.– pro Tag und pro
-nicht aufgenommene Person. 4)
+nicht aufgenommene Person. 2)
 3
 Die Aufnahmepflicht der einzelnen Gemeinde erstreckt sich auf die dem Kanton
-zugewiesenen Personen, verteilt auf die Gemeinden gemäss Einwohnerzahl. 5)
+zugewiesenen Personen, verteilt auf die Gemeinden gemäss Einwohnerzahl. 2)
 4
 Mehrere Gemeinden können mittels Vertrag die gemeinsame Erfüllung der
 Aufnahmepflicht vereinbaren. Für die Ersatzabgabe haften sie dem Kanton
-solidarisch. 6)
+solidarisch. 2)
+5
+Der Regierungsrat legt die Ersatzabgabe im Detail fest und regelt die Modalitäten
+für die Abrechnung. 2)
+1
 
 1)
 2)
-3)
-4)
-5)
-6)
 
 6
 
-Fassung gemäss Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 189).
-Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 189).
 Fassung gemäss Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 190).
-Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 190).
-Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 190).
 Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 190).
 
 851.200
-5
-
-Der Regierungsrat legt die Ersatzabgabe im Detail fest und regelt die Modalitäten
-für die Abrechnung. 1)
-
 2.2. Rückerstattung
 § 20
 Grundsatz
@@ -394,13 +384,6 @@ vorliegt oder die Gemeinde beziehungsweise der Kanton eine Verfügung über die
 Rückerstattung erlässt.
 1
 
-1)
-
-Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 190).
-
-7
-
-851.200
 3. Massnahmen der sozialen Prävention
 3.1. Allgemeines
 § 23
@@ -410,6 +393,9 @@ Unter den Begriff der sozialen Prävention fallen Massnahmen, die geeignet sind,
 Sozialhilfebedürftigkeit zu verhindern oder unterstützte Personen aus der
 Sozialhilfebedürftigkeit zu führen.
 
+7
+
+851.200
 3.2. Massnahmen zur wirtschaftlichen Verselbstständigung
 § 24
 Nichtanrechnung von Einkommen; Beiträge
@@ -446,14 +432,7 @@ Anspruchsberechtigung
 Mit der Geburt eines Kindes entsteht ein Anspruch auf Elternschaftsbeihilfe, sofern
 a)
 ein Elternteil sich zur Hauptsache der Betreuung des Kindes widmet,
-
-1
-
-8
-
-851.200
 b)
-
 der betreuende Elternteil seit mindestens einem Jahr vor der Geburt und
 während der Bezugsdauer im Kanton zivilrechtlichen Wohnsitz hat,
 c)
@@ -470,8 +449,14 @@ erziehender Elternteil.
 Im gleichen Haushalt lebende, nicht miteinander verheiratete Eltern werden bei der
 Berechnung der voraussichtlichen Jahreseinkünfte und des steuerbaren Vermögens
 den Ehepaaren gleichgestellt.
+1
+
+8
+
+851.200
 § 28
 Höhe und Dauer der Elternschaftsbeihilfe
+1
 Die Elternschaftsbeihilfe entspricht der Differenz zwischen dem Grenzbetrag und
 den Jahreseinkünften gemäss § 27 Abs. 1 lit. d. Sie wird im Voraus in monatlichen
 Raten ausgerichtet.
@@ -480,8 +465,6 @@ Sie wird ab Gesuchstellung mit dreimonatiger Rückwirkung, frühestens ab Geburt
 bis zur Vollendung der ersten 6 Lebensmonate des Kindes gewährt. In Härtefällen
 kann Elternschaftsbeihilfe bis zur Vollendung des 24. Lebensmonats ausgerichtet
 werden.
-1
-
 § 29
 Zuständigkeit und Informationspflichten
 Zuständig für die Elternschaftsbeihilfe ist die Gemeinde am zivilrechtlichen
@@ -506,12 +489,7 @@ der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten Person.
 2
 Die Gemeinde kann diese Aufgabe an eine geeignete Amtsstelle oder private
 Institution übertragen.
-
-9
-
-851.200
 3
-
 Unter Vorbehalt von Art. 290 ZGB erheben die Gemeinden jährlich für ihre
 Aufwändungen im Rahmen der Inkassohilfe bei guten finanziellen Verhältnissen der
 anspruchsberechtigten Person eine Gebühr. Der Regierungsrat regelt die
@@ -524,8 +502,13 @@ Grundsatz
 Die Bevorschussung von Unterhaltsbeiträgen dient dem Kindeswohl und soll die
 nachteiligen Folgen bei Säumnis des zu Unterhaltsbeiträgen verpflichteten
 Elternteils mindern.
+
+9
+
+851.200
 § 33
 Anspruchsvoraussetzungen
+1
 Unmündige und Personen in Ausbildung bis zum vollendeten 20. Altersjahr haben
 unter Vorbehalt von § 34 Anspruch auf Bevorschussung der Unterhaltsbeiträge,
 wenn
@@ -542,9 +525,6 @@ Elternteils und des Kindes unter den vom Regierungsrat festzulegenden
 Grenzbeträgen liegen. Einkünfte und Vermögen des Stiefelternteils oder
 derjenigen Person, mit welcher der Elternteil in stabiler eheähnlicher
 Beziehung lebt, sind anzurechnen.
-
-1
-
 § 34
 Ausnahmen
 Kein Anspruch auf Bevorschussung der Unterhaltsbeiträge besteht, wenn
@@ -564,21 +544,11 @@ Die Höhe der Bevorschussung richtet sich nach dem massgeblichen Rechtstitel. Si
 darf den Betrag der maximalen einfachen Waisenrente nach der
 Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung nicht
 überschreiten.
-
-1
-
-1)
-
-10
-
-Fassung gemäss Gesetz vom 9. Mai 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 148).
-
-851.200
 2
-
 DieBevorschussung und die voraussichtlichen Jahreseinkünfte dürfen zusammen
 den vom Regierungsrat gemäss § 33 lit. d festgesetzten Einkommensgrenzbetrag
 nicht überschreiten. Andernfalls wird die Bevorschussung entsprechend gekürzt.
+1
 
 § 36
 Zuständigkeit und Verfahren
@@ -593,8 +563,16 @@ Die Durchführung der Bevorschussung kann privaten Organisationen übertragen
 werden.
 1
 
+1)
+
+10
+
+Fassung gemäss Gesetz vom 9. Mai 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 148).
+
+851.200
 § 37
 Rückforderung
+1
 Die Gemeinde fordert die ausgerichtete Bevorschussung beim unterhaltsbeitragspflichtigen Elternteil zurück.
 2
 Bevorschusste Unterhaltsbeiträge, die vom pflichtigen Elternteil nicht erhältlich
@@ -605,8 +583,6 @@ zurückgefordert werden.
 Das Kind ist zur Rückerstattung verpflichtet, wenn es den pflichtigen Elternteil
 beerbt. Die Rückerstattungspflicht besteht höchstens im Umfang der empfangenen
 Erbschaft und soweit dadurch eine Bereicherung vorliegt. § 22 gilt sinngemäss.
-1
-
 § 38
 Vernachlässigung von Unterhaltspflichten
 Das Antragsrecht bei Vernachlässigung von Unterhaltspflichten gemäss Art. 217
@@ -624,20 +600,14 @@ Gemeinden, für eine bedarfsgerechte Bereitstellung von Einrichtungen der
 familienergänzenden Kinderbetreuung, wie zum Beispiel Tagespflegeplätze,
 Kinderkrippen und Tagesschulen, sorgen. Sie regelt die Kostenbeteiligung der
 Benützenden unter Berücksichtigung sozialer Aspekte.
-
-1)
-
-SR 311.0
-
-11
-
-851.200
 § 40
 Notunterkünfte für Obdachlose
-1
 Die Gemeinde erstellt und betreibt bei Bedarf selbst oder gemeinsam mit andern
 Gemeinden Notunterkünfte für Obdachlose. Sie kann diese Aufgaben Dritten
 übertragen und regelt die Kostenbeteiligung der Benützenden.
+
+1
+
 § 41
 Beschäftigungsprogramme
 Die Gemeinden können Arbeitslosen, die ihre Ansprüche auf Taggelder der
@@ -648,6 +618,13 @@ Die Kosten der Teilnahme an einem Beschäftigungsprogramm sind nicht
 rückerstattungspflichtig.
 1
 
+1)
+
+SR 311.0
+
+11
+
+851.200
 § 41a 1) Massnahmen gegen häusliche Gewalt
 1
 Kanton und Gemeinden treffen Massnahmen gegen häusliche Gewalt. Diese
@@ -686,14 +663,6 @@ Tätigkeiten im Kanton;
 d)
 Weiterbildung der in der Sozialhilfe tätigen Personen sowie der Mitglieder der
 Sozialbehörden;
-1)
-
-12
-
-Eingefügt durch Ziff. 1. des Gesetzes über die Massnahmen gegen häusliche Gewalt vom
-8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 99).
-
-851.200
 e)
 Führung von Statistiken in Zusammenarbeit mit den Gemeinden.
 2
@@ -711,6 +680,14 @@ Sie kann ihre Aufgaben nach diesem Gesetz an Dritte übertragen. Sie stellt dabe
 den Datenschutz sicher.
 1
 
+1)
+
+12
+
+Eingefügt durch Ziff. 1. des Gesetzes über die Massnahmen gegen häusliche Gewalt vom
+8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 99).
+
+851.200
 § 44
 Sozialbehörde
 1
@@ -741,22 +718,8 @@ Auskünfte nicht gemäss § 2 Abs. 1 erhältlich gemacht werden können. 1)
 2
 Andere Behörden sind verpflichtet, die zur Aufgabenerfüllung notwendigen
 Auskünfte an Behörden und Dritte im Sinne der §§ 42 Abs. 2 und 43 Abs. 4 sowie
-an Fachstellen gemäss § 41a Abs. 2 zu erteilen. 2)
-
-1)
-
-2)
-
-Fassung gemäss Ziff. 1. des Gesetzes über die Massnahmen gegen häusliche Gewalt vom
-8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 99).
-Fassung gemäss Ziff. 1. des Gesetzes über die Massnahmen gegen häusliche Gewalt vom
-8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 99).
-
-13
-
-851.200
+an Fachstellen gemäss § 41a Abs. 2 zu erteilen. 1)
 3
-
 Daten von Personen, die Leistungen nach diesem Gesetz geltend machen, beziehen
 oder erhalten haben, können von zuständigen Stellen weitergegeben werden. Die
 Weitergabe ist nur zulässig, wenn die Aufgabe der weitergebenden Stelle oder der
@@ -768,7 +731,25 @@ Im Streitfall entscheidet die zuständige kantonale Instanz.
 5
 Die Weitergabe personenbezogener Daten durch die Gemeinde an den Kanton zu
 Statistikzwecken erfolgt in anonymisierter Form.
+§ 46a 2) Datenbank im Bereich häuslicher Gewalt
+1
+Die im Bereich häuslicher Gewalt tätigen Fachstellen gemäss § 41a betreiben
+gemeinsam eine Datenbank und können untereinander die für die Aufgabenerfüllung
+notwendigen Daten austauschen.
+2
+Der Regierungsrat regelt die Einzelheiten zum Betrieb der Datenbank durch
+Verordnung.
+1)
 
+2)
+
+Fassung gemäss Ziff. 1. des Gesetzes über die Massnahmen gegen häusliche Gewalt vom
+8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 99).
+Eingefügt am 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-3)
+
+13
+
+851.200
 5. Kostentragung und Kostenteilung
 § 47
 Kanton und Gemeinde; Grundsätze
@@ -797,8 +778,9 @@ den pro Einwohnerin und Einwohner der Gemeinde entstandenen
 Nettoaufwändungen im Vergleich zum Kantonsmittel.
 4
 Massgebend ist die Bevölkerungszahl am 31. Dezember des Beitragsjahres gemäss
-den Erhebungen des Statistischen Amtes.
-§ 47a 1) Massnahmen gegen häusliche Gewalt
+den Erhebungen des Statistischen Amtes. 1) 2)
+§ 47a 3) Massnahmen gegen häusliche Gewalt
+1
 Die Kosten der Anlaufstelle gegen häusliche Gewalt gemäss § 41a Abs. 1 lit. a
 werden vom Kanton getragen.
 2
@@ -808,19 +790,8 @@ andere Erlasse besondere Finanzierungen vorsehen.
 3
 Der Regierungsrat legt den Anteil der einzelnen Gemeinden jährlich nach
 Massgabe der jeweiligen Einwohnerzahl fest. § 47 Abs. 4 ist sinngemäss anwendbar.
-1
-
-1)
-
-14
-
-Eingefügt durch Ziff. 1. des Gesetzes über die Massnahmen gegen häusliche Gewalt vom
-8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 99).
-
-851.200
 § 48
 Begriffe
-1
 Als Fall im Sinne von § 47 Abs. 3 lit. a gilt die Ausrichtung von Leistungen
 gemäss § 47 Abs. 1 an eine Person oder Personengemeinschaft
 (Unterstützungseinheit) innerhalb eines Kalenderjahres.
@@ -829,15 +800,28 @@ Als Nettoaufwändungen im Sinne von § 47 Abs. 3 lit. b gelten die innerhalb ein
 Kalenderjahres ausgerichteten Leistungen gemäss § 47 Abs. 1 abzüglich der im
 gleichen Zeitraum eingegangenen Zahlungen, insbesondere Rückerstattungen,
 Rückzahlungen oder Kostenersatz.
+1
+
+1)
+2)
+3)
+
+14
+
+Heute: Statistik Aargau
+Fassung vom 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-3)
+Eingefügt durch Ziff. 1. des Gesetzes über die Massnahmen gegen häusliche Gewalt vom
+8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 99).
+
+851.200
 § 49
 Beitragshöhe
+1
 Der kantonale Beitrag gemäss § 47 Abs. 3 lit. a beträgt zwischen 5 % und 30 %,
 jener gemäss § 47 Abs. 3 lit. b zwischen 5 % und 35 % der Nettoaufwendungen. 1)
 2
 Der Regierungsrat legt jährlich die Beitragsstufen so fest, dass die Gemeinden
-72 % und der Kanton 28 % der Kosten tragen. 2)
-1
-
+72 % und der Kanton 28 % der Kosten tragen. 1)
 § 50
 Verfahren
 1
@@ -872,23 +856,9 @@ Er beteiligt sich auf der Grundlage von Leistungsvereinbarungen an privaten
 Institutionen der Tagesbetreuung von Kindern gemäss § 39 im Umfang von
 maximal 20 % der anrechenbaren Betriebskosten, sofern sich die Gemeinde
 angemessen beteiligt.
-1
-
-1)
-
-2)
-
-Fassung gemäss § 1 Ziff. 1 des Gesetzes II zur Aufgabenteilung zwischen Kanton und
-Gemeinden (GAT II) vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS 2003 S. 290).
-Fassung gemäss § 1 Ziff. 1 des Gesetzes II zur Aufgabenteilung zwischen Kanton und
-Gemeinden (GAT II) vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS 2003 S. 290).
-
-15
-
-851.200
 3
-
-... 1)
+… 2)
+1
 
 § 52
 Gemeinde
@@ -901,18 +871,33 @@ b)
 die immaterielle Hilfe,
 c)
 die Inkassohilfe,
+
+1)
+
+2)
+
+Fassung gemäss § 1 Ziff. 1 des Gesetzes II zur Aufgabenteilung zwischen Kanton und
+Gemeinden (GAT II) vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS 2003 S. 290).
+Aufgehoben durch § 3 Ziff. 15 des Gesetzes I zur Aufgabenteilung zwischen Kanton und
+Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 392).
+
+15
+
+851.200
 d)
+
 die weiteren Massnahmen der sozialen Prävention gemäss den §§ 39 und 40
 vorbehältlich der Leistungen des Kantons gemäss § 51 Abs. 2.
+
 § 53
 Kostenersatz
+1
 Die Wohnsitzgemeinde ersetzt der Aufenthaltsgemeinde die Kosten der
 Notfallhilfe.
 2
 Bei Abschiebung richtet sich die Kostenersatzpflicht der abschiebenden Gemeinde
 nach Art. 10 ZUG. Über das Vorliegen einer Abschiebung sowie über die Höhe des
 Kostenersatzes entscheidet im Streitfall die zuständige kantonale Behörde.
-1
 
 6. Weitere Bestimmungen
 § 54
@@ -930,16 +915,8 @@ der Kanton Schulgelder ganz oder teilweise übernehmen.
 
 1
 
-1)
-
-16
-
-Aufgehoben durch § 3 Ziff. 15 des Gesetzes I zur Aufgabenteilung zwischen Kanton und
-Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 392).
-
-851.200
-§ 56 1) ...
-§ 57 2) ...
+§ 56 1) …
+§ 57 2) …
 
 7. Rechtsschutz
 § 58
@@ -950,44 +927,28 @@ Bezirksamt angefochten werden.
 2
 Die Entscheide des Bezirksamtes können an das Verwaltungsgericht
 weitergezogen werden.
-2bis
-Im Verfahren vor Verwaltungsgericht gelten keine Rechtsstillstandsfristen. 3)
-3
-Die Beschwerdefrist beträgt 30 Tage. 4)
-4
-Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember
-2007 5). 6)
 
 1)
 
 2)
 
-3)
-
-4)
-
-5)
-6)
+16
 
 Aufgehoben durch § 38 AbS. 3 des Gesetzes über die Einrichtungen für Menschen mit
 besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006, in Kraft seit
 1. Januar 2007 (AGS 2006 S. 133).
 Aufgehoben durch Ziff. II./2. des Pflegegesetzes (PflG) vom 26. Juni 2007, in Kraft seit
 1. Januar 2008 (AGS 2007 S. 356).
-Eingefügt durch Ziff. II./29. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 373).
-Fassung gemäss Ziff. II./29. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 373).
-SAR 271.200
-Fassung gemäss Ziff. II./29. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 373).
-
-17
 
 851.200
+2bis
+
+Im Verfahren vor Verwaltungsgericht gelten keine Rechtsstillstandsfristen. 1)
+Die Beschwerdefrist beträgt 30 Tage. 2)
+4
+Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember
+2007 3). 2)
+3
 
 8. Strafbestimmungen
 § 59
@@ -996,7 +957,7 @@ Unrechtmässiges Erwirken von Leistungen
 Mit Busse wird bestraft, wer durch unwahre oder unvollständige Angaben, durch
 Verschweigen von veränderten Verhältnissen oder in anderer Weise für sich oder
 andere Leistungen nach diesem Gesetz unrechtmässig erwirkt. Gehilfenschaft und
-Versuch sind strafbar. 1)
+Versuch sind strafbar. 4)
 2
 Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches (StGB)
 betreffend Übertretungen.
@@ -1008,7 +969,7 @@ Besondere Strafbestimmungen bleiben vorbehalten.
 Übergangsrecht
 1
 Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die
-Armenfürsorge vom 12. März 1936 2) dauernd durch ihn unterstützten Personen mit
+Armenfürsorge vom 12. März 1936 5) dauernd durch ihn unterstützten Personen mit
 Aargauer Bürgerrecht.
 2
 Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Gesuche und
@@ -1017,7 +978,33 @@ um Ansprüche oder Leistungen für die Zeit vor dem Inkrafttreten geht.
 3
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes beim Regierungsrat hängigen
 Beschwerdeverfahren werden durch diesen zu Ende geführt.
+
+1)
+
+2)
+
+3)
+4)
+
+5)
+
+Eingefügt durch Ziff. II./29. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
+2009 (AGS 2008 S. 373).
+Fassung gemäss Ziff. II./29. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
+2009 (AGS 2008 S. 373).
+SAR 271.200
+Fassung gemäss Ziff. 15. des Gesetzes über die Umsetzung der neuen Bundesgesetzgebung
+im Strafrecht und Strafprozessrecht vom 18. März 2008, in Kraft seit 1. Januar 2009
+(AGS 2008 S. 419).
+AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
+
+17
+
+851.200
 4
+
 Die Zuständigkeit zur Geltendmachung von Ansprüchen auf Rückerstattung,
 Unterhalt und Verwandtenunterstützung sowie die Vereinnahmung der daraus
 resultierenden Geldbeträge verbleiben bezüglich jener Leistungen, deren Kosten der
@@ -1030,21 +1017,7 @@ hat oder
 b)
 der Kanton eine schriftliche Rückerstattungsverpflichtung, eine
 pfandrechtliche Sicherstellung oder eine Forderungsabtretung besitzt.
-
-1)
-
-2)
-
-18
-
-Fassung gemäss Ziff. 15. des Gesetzes über die Umsetzung der neuen Bundesgesetzgebung
-im Strafrecht und Strafprozessrecht vom 18. März 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 419).
-AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
-
-851.200
 5
-
 Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben innert
 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung
 einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes 1) als
@@ -1076,18 +1049,7 @@ Text im betreffenden Erlass eingefügt.
 Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
 VRPG) vom 9. Juli 1968 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-4
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom
-27. März 1911 7) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
 1
-
-§ 62
-Änderung von bundesrechtlichen Bestimmungen
-1
-Der Grosse Rat ist ermächtigt, durch Dekret Bestimmungen dieses Gesetzes zu
-ändern oder zu ergänzen, soweit dies zur Ausführung von Bundesrecht erforderlich
-ist und dabei keine erhebliche Entscheidungsfreiheit besteht.
 
 1)
 2)
@@ -1095,7 +1057,8 @@ ist und dabei keine erhebliche Entscheidungsfreiheit besteht.
 4)
 5)
 6)
-7)
+
+18
 
 Heute: Departement Gesundheit und Soziales
 AGS Bd. 11 S. 13; 1995 S. 146
@@ -1103,13 +1066,19 @@ AGS Bd. 3 S. 479; Bd. 5 S. 303
 AGS Bd. 2 S. 128; Bd. 10 S. 310
 AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
 AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497,
-596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367
-(SAR 210.100)
-
-19
 
 851.200
+4
+
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom
+27. März 1911 1) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+§ 62
+Änderung von bundesrechtlichen Bestimmungen
+1
+Der Grosse Rat ist ermächtigt, durch Dekret Bestimmungen dieses Gesetzes zu
+ändern oder zu ergänzen, soweit dies zur Ausführung von Bundesrecht erforderlich
+ist und dabei keine erhebliche Entscheidungsfreiheit besteht.
 § 63
 Vollzug
 1
@@ -1129,10 +1098,15 @@ Staatsschreiber
 i.V. MEIER
 
 Angenommen in der Volksabstimmung vom 10. Juni 2001.
-Inkrafttreten: 1. Januar 2003 1)
+Inkrafttreten: 1. Januar 2003 2)
 
 1)
 
-20
+2)
 
+AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497,
+596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367
+(SAR 210.100)
 RRB vom 6. März 2002 (AGS 2002 S. 275)
+
+19
