@@ -1,20 +1,20 @@
 ---
 jurisdiction: "VD"
 number: "400.15.1"
-title: "ARRÊTÉ réglant durant les années 2008 à 2010 l’octroi et le financement par le Canton de Vaud des prestations de logopédie dispensées par des logopédistes indépendants"
+title: "ARRÊTÉ réglant jusqu'à fin 2013 l’octroi et le financement par le Canton de Vaud des prestations de logopédie dispensées par des logopédistes indépendants"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/134967/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/134969/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24171"
 format: "pdf"
 ---
 
-Adopté le 05.12.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2008 (en vigueur)
+Adopté le 05.12.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2011 (en vigueur)
 
 ARRÊTÉ
 400.15.1
-réglant durant les années 2008 à 2010 l’octroi et le financement par le Canton de Vaud
-des prestations de logopédie dispensées par des logopédistes indépendants
+réglant jusqu'à fin 2013 l’octroi et le financement par le Canton de Vaud des prestations
+de logopédie dispensées par des logopédistes indépendants1
 (ALogo)
 du 5 décembre 2007
 
@@ -36,12 +36,12 @@ Chapitre I
 Dispositions générales
 
 Art. 1
-Champ d’application
+Champ d’application 1
 1
-Les dispositions du présent arrêté régissent, pour les années 2008 à 2010, les modalités d’octroi et de financement des
-prestations de logopédie dispensées par des logopédistes indépendants, à la suite de l’entrée en vigueur de la réforme de la
-péréquation financière et la répartition des tâches entre la Confédération et les cantons (RPT) et, en particulier, de
-l’article 197, chiffre 2, de la Constitution fédérale A.
+Les dispositions du présent arrêté régissent, jusqu'au 31 décembre 2013 au plus tard, les modalités d'octroi et de
+financement des prestations de logopédie dispensées par des logopédistes indépendants, à la suite de l'entrée en vigueur de
+la réforme de la péréquation financière et la répartition des tâches entre la Confédération et les cantons (RPT) et, en
+particulier, de l'article 197, chiffre 2, de la Constitution fédérale A.
 2
 
 Sont exclues du champ d’application les mesures médicales ainsi que celles dispensées par des employés de l’Etat de
@@ -344,23 +344,50 @@ Exécution
 Le Département de la formation, de la jeunesse et de la culture est chargé de l’exécution du présent arrêté qui entre en
 vigueur le 1er janvier 2008.
 
-400.15.1
-
 Tableau des modifications ( ALogo )
 
-en vigueur
-Etat au 01.01.2008
+400.15.1
 
-Arrêté réglant durant les années 2008 à 2010 l’octroi et le
-financement par le Canton de Vaud des prestations de logopédie
-dispensées par des logopédistes indépendants (ALogo)
+en vigueur
+Etat au 01.01.2011
+
+Arrêté réglant jusqu'à fin 2013 l’octroi et le financement par le
+Canton de Vaud des prestations de logopédie dispensées par des
+logopédistes indépendants (ALogo)
+
+400.15.1-01
+
 du 05.12.2007
 
 (RA/FAO 14.12.2007)
 
+modif. en
+
+(RA/FAO 24/28/31.12.2010) ev le 01.01.2011
+
 ev le 01.01.2008
 
 (RA/FAO 14.12.2007)
+
+(RA/FAO 24/28/31.12.2010)
+
+bloc le 15.12.2010
+Actes liés
+Art.
+Titre
+1
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+
+historique
+historique
 
 400.15.1
 
@@ -370,9 +397,9 @@ en vigueur
 
 lien vers acte en vigueur
 
-Arrêté réglant durant les années 2008 à 2010 l’octroi et le financement par le
-Canton de Vaud des prestations de logopédie dispensées par des logopédistes
-indépendants (ALogo)
+Arrêté réglant jusqu'à fin 2013 l’octroi et le financement par le Canton de Vaud
+des prestations de logopédie dispensées par des logopédistes indépendants
+(ALogo)
 du 05.12.2007
 Préambule
 Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
