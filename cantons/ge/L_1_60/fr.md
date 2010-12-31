@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 60"
 title: "Loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172336/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31136"
 format: "pdf"
 ---
@@ -108,7 +108,7 @@ par analogie.
 2 Les associations au sens des articles 5, alinéa 6, de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et 35, alinéa 3, de
 la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, de même que les organisations spécialisées d’importance nationale au sens de l’article 14, alinéa 1,
 lettre b, de la loi fédérale sur les chemins pour piétons et de randonnée pédestre, du 4 octobre 1985, ou leurs sections cantonales, ont qualité pour former opposition contre ces plans
-et, le cas échéant, recourir au Tribunal administratif.
+et, le cas échéant, recourir à la chambre administrative de la Cour de justice(4).
 Art. 14 Effets juridiques
 1 Les plans localisés de chemin pédestre, fixant le tracé d’un chemin pour piétons ou de randonnée pédestre, ont force obligatoire pour chacun.
 2 Les chemins pour piétons ou de randonnée pédestre, à créer ou dont l’accès n’est pas garanti au public, figurant dans un plan localisé de chemin pédestre ou un autre plan
@@ -166,12 +166,15 @@ Entrée en vigueur
 01.04.2004
 30.05.2006
 18.05.2010
+01.01.2011
 
 29.05.2004
 30.05.2006
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 14/3
 2. n.t. : rectification selon 7C/1, B 2 05 (2, 14, 16)
 3. n.t. : rectification selon 7C/1, B 2 05 (2)
+4. n.t. : rectification selon 7C/1, B 2 05 (13/2)
