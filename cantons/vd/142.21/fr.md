@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "142.21"
 title: "LOI sur l'aide aux requérants d'asile et à certaines catégories d'étrangers"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/133599/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/133618/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23805"
 format: "pdf"
 ---
 
-Adopté le 07.03.2006, entrée en vigueur le 01.09.2006 - Etat au 01.01.2009 (en vigueur)
+Adopté le 07.03.2006, entrée en vigueur le 01.09.2006 - Etat au 01.01.2013 (en vigueur)
 
 LOI
 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers
@@ -21,7 +21,7 @@ du 7 mars 2006
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale sur l'asile et ses ordonnances d'application A
+vu la loi fédérale sur l'asile Aet ses ordonnances d'application
 vu la législation fédérale en matière d'étrangers B
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
@@ -34,11 +34,17 @@ Art. 1
 Objet
 1
 La présente loi règle
-– les compétences cantonales en matière d'exécution de la loi fédérale sur l'asile (LAsi) A;
-– l'octroi de l'aide aux personnes visées à l'article 2, de manière à satisfaire leurs besoins indispensables pour
-mener une existence conforme à la dignité humaine;
-– la création et le financement de l'organisme chargé d'octroyer cette aide;
-– la transmission de données entre les autorités et organismes d'application de la LAsi.
+–
+–
+–
+–
+
+les compétences cantonales en matière d'exécution de la loi fédérale sur l'asile (LAsi) A ;
+l'octroi de l'aide aux personnes visées à l'article 2, de manière à satisfaire leurs besoins indispensables pour
+mener une existence conforme à la dignité humaine ;
+la création et le financement de l'organisme chargé d'octroyer cette aide ;
+la transmission de données entre les autorités et organismes d'application de la LAsi.
+
 Art. 2
 Chanp d'application personnel
 1
@@ -56,13 +62,19 @@ Art. 3
 Définitions
 1
 Au sens de la présente loi, on entend par :
-– Demandeurs d'asile : les personnes désignées à l'article 2, chiffres 1 à 3 de la présente loi;
-– Mineur non accompagné : demandeur d'asile n'ayant pas atteint l'âge de la majorité et dont le représentant légal
-ne se trouve pas sur territoire suisse;
-– Assistance : aide ordinaire prodiguée conformément à l'article 80 LAsi Aet aux dispositions de la présente loi;
-– Normes d'assistance : Principes de base sur lesquels se fonde l'octroi de l'assistance aux personnes qui y ont
-droit en vertu de la LAsi et de la présente loi;
-– Aide d'urgence : aide minimale au sens des articles 12 de la Constitution fédérale B, 33 et 34 de la Constitution
+–
+–
+–
+–
+–
+
+Demandeurs d'asile : les personnes désignées à l'article 2, chiffres 1 à 3 de la présente loi ;
+Mineur non accompagné : demandeur d'asile n'ayant pas atteint l'âge de la majorité et dont le représentant légal
+ne se trouve pas sur territoire suisse ;
+Assistance : aide ordinaire prodiguée conformément à l'article 80 LAsi Aet aux dispositions de la présente loi ;
+Normes d'assistance : Principes de base sur lesquels se fonde l'octroi de l'assistance aux personnes qui y ont
+droit en vertu de la LAsi et de la présente loi ;
+Aide d'urgence : aide minimale au sens des articles 12 de la Constitution fédérale B, 33 et 34 de la Constitution
 du 14 avril 2003 C, dont le contenu est défini par la loi sur l'action sociale vaudoise D.
 
 TITRE II
@@ -741,11 +753,11 @@ l'Etat.
 Le déficit du fonds est supporté par l'Etat, en sus de la subvention annuelle.
 
 Art. 63
-Participation des communes
+Participation des communes 3
 1
-La répartition entre l'Etat et les communes des dépenses et revenus engagés en vertu du présent titre ainsi que des
-articles 7 et 34 à 37 de la présente loi s'effectue selon les principes établis dans la loi sur l'organisation et le financement de
-la politique sociale A.
+Les dépenses et revenus engagés pour l'hospitalisation des personnes qui bénéficient de l'aide d'urgence au titre de la
+présente loi sont répartis entre l'Etat et les communes selon les principes établis dans la loi sur l'organisation et le
+financement de la politique sociale A.
 
 TITRE VIII
 
@@ -912,7 +924,7 @@ du 07.03.2006
 ev le 01.09.2006
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2013
 Actes liés
 
 (RA/FAO 15.08.2006)
@@ -948,18 +960,19 @@ Introduction
 Introduction
 Introduction
 
-30.11.0002
+Inconnue
 
 Cet article a été annulé par
 arrêt du 14.09.2006 de la
-Cour constitutionnelle (FAO
-19.09.2006)
+Cour constitutionnelle
+(FAO 19.09.2006)
 
 Introduction
 Introduction
 Introduction
 Introduction
 
+1
 1
 
 142.21-01
@@ -1045,11 +1058,43 @@ Art.
 
 Alinéa(s)
 
+142.21-04
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
+(RA/FAO 26.06.2012)
+
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 21.08.2012)
+
+bloc le 29.05.2012
+Actes liés
+Art.
+45
+46
+47
+
+Alinéa(s)
+1
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+
+historique
+historique
 historique
 
 Tableau des commentaires (LARA)
@@ -1064,20 +1109,20 @@ Loi sur l'aide aux requérants d'asile et à certaines catégories
 d'étrangers (LARA)
 du 07.03.2006
 Préambule
-Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
+Comm. A : Loi sur l’asile du 26.06.1998 (RS 142.31)
 Comm. B : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
 
 Art. 1
 
 lien vers article
 
-Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
+Comm. A : Loi sur l’asile du 26.06.1998 (RS 142.31)
 
 Art. 3
 
 lien vers article
 
-Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
+Comm. A : Loi sur l’asile du 26.06.1998 (RS 142.31)
 Comm. B : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
 Comm. C : Constitution du canton de Vaud du 14.03.2003 ( RSV 101.01)
 Comm. D : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
@@ -1106,7 +1151,7 @@ Art. 19
 
 lien vers article
 
-Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
+Comm. A : Loi sur l’asile du 26.06.1998 (RS 142.31)
 
 Art. 24
 
@@ -1133,6 +1178,18 @@ lien vers article
 
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
+Art. 45
+
+lien vers article
+
+Comm. A : Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)
+
+Art. 46
+
+lien vers article
+
+Comm. A : Département de la jeunesse, de la formation et de la culture
+
 Art. 48
 
 lien vers article
@@ -1143,7 +1200,7 @@ Art. 54
 
 lien vers article
 
-Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
+Comm. A : Loi sur l’asile du 26.06.1998 (RS 142.31)
 
 Art. 63
 
@@ -1167,13 +1224,13 @@ Art. 69
 
 lien vers article
 
-Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
+Comm. A : Loi sur l’asile du 26.06.1998 (RS 142.31)
 
 Art. 71
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
 
 Art. 74
 
