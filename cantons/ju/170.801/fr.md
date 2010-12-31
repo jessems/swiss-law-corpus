@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "170.801"
 title: "Loi sur l'information et l'accès aux documents officiels"
 lang: "fr"
-version: "2003-03-01"
-source: "https://www.lexfind.ch/tolv/46985/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8831"
 format: "pdf"
 ---
@@ -27,8 +27,8 @@ institue un droit d'accès aux documents officiels.
 
 Buts
 
-Art. 2 La loi a pour buts de permettre la formation autonome des opinions, de
-favoriser la participation des citoyens à la vie publique et de garantir le
+Art. 2 La loi a pour buts de permettre la formation autonome des opinions,
+de favoriser la participation des citoyens à la vie publique et de garantir le
 principe de la transparence.
 
 Champs
@@ -39,13 +39,13 @@ Art. 3 1 La présente loi s'applique :
 a) à l'Etat et à ses services administratifs;
 b) aux autorités judiciaires;
 c) aux communes et autres collectivités et établissements de droit public;
-d) aux personnes physiques, aux personnes morales et aux groupements de
-personnes de droit privé qui accomplissent des tâches d'intérêt public ou
-déléguées par l'Etat ou les communes;
-e) aux institutions, établissements ou sociétés de droit privé ou de droit public
-cantonal dont l'Etat ou les communes sont propriétaires ou dans lesquels
-ils disposent d'une participation majoritaire, dans la mesure où ils
-accomplissent des tâches publiques.
+d) aux personnes physiques, aux personnes morales et aux groupements
+de personnes de droit privé qui accomplissent des tâches d'intérêt public
+ou déléguées par l'Etat ou les communes;
+e) aux institutions, établissements ou sociétés de droit privé ou de droit
+public cantonal dont l'Etat ou les communes sont propriétaires ou dans
+lesquels ils disposent d'une participation majoritaire, dans la mesure où
+ils accomplissent des tâches publiques.
 2
 
 Les termes utilisés dans la présente loi pour désigner des personnes
@@ -69,13 +69,14 @@ aux informations détenues par les autorités et à leurs sources.
 
 On entend par document officiel toute information enregistrée sur quelque
 support que ce soit détenue par une autorité et se rattachant à
-l'accomplissement d'une tâche publique, à l'exclusion des documents n'ayant
-pas atteint leur stade définitif d'élaboration ou destinés à un usage personnel
-ou encore des rapports et notes internes échangés entre services.
+l'accomplissement d'une tâche publique, à l'exclusion des documents
+n'ayant pas atteint leur stade définitif d'élaboration ou destinés à un usage
+personnel ou encore des rapports et notes internes échangés entre
+services.
 Restrictions
 
-Art. 5 1 Le devoir d'informer, le droit à l'information et l'accès aux documents
-officiels peuvent être limités par la loi.
+Art. 5 1 Le devoir d'informer, le droit à l'information et l'accès aux
+documents officiels peuvent être limités par la loi.
 2
 
 Ils peuvent l'être aussi par des intérêts publics ou privés prépondérants,
@@ -89,20 +90,22 @@ administrative en cours;
 e) d'entraîner des recherches manifestement disproportionnées.
 3
 
-Les parties de documents qui ne sont pas touchées par ces restrictions sont
-accessibles au public. L'autorité rend alors indéchiffrables les passages
-concernés par l'alinéa 2.
+Les parties de documents qui ne sont pas touchées par ces restrictions
+sont accessibles au public. L'autorité rend alors indéchiffrables les
+passages concernés par l'alinéa 2.
 4
 
 L'accès aux documents officiels contenant des données à caractère
 personnel peut être autorisé exceptionnellement lorsque la publication
-intégrale présente un intérêt public particulièrement prépondérant. En ce cas,
-les personnes concernées sont consultées. Elles peuvent s'opposer à la
-divulgation des éléments du dossier révélant leur identité.
+intégrale présente un intérêt public particulièrement prépondérant. En ce
+cas, les personnes concernées sont consultées. Elles peuvent s'opposer à
+la divulgation des éléments du dossier révélant leur identité.
+
 Qualité de
 l'information
 
-Art. 6 L'information délivrée est conforme aux faits, claire, complète et rapide.
+Art. 6 L'information délivrée est conforme aux faits, claire, complète et
+rapide.
 
 Egalité de
 traitement
@@ -110,17 +113,18 @@ traitement
 Art. 7 Les autorités respectent le principe de l'égalité de traitement dans la
 diffusion des informations et l'accès aux documents.
 
-Gratuité
-
-Art. 8 L'information est en principe gratuite. Lorsque la demande entraîne
-des recherches importantes, un émolument de chancellerie peut être prélevé.
-
 2
 
 170.801
 
+Gratuité
+
+Art. 87) L'information est en principe gratuite. Lorsque la demande entraîne
+des recherches importantes, un émolument peut être prélevé conformément
+à la législation sur les émoluments.
 TITRE DEUXIEME : Devoir d'informer
 CHAPITRE PREMIER : Modalités
+
 Information
 d'office
 
@@ -143,8 +147,8 @@ demande orale ou écrite.
 2
 
 Lorsque la demande est complexe et nécessite des recherches
-supplémentaires, la forme écrite peut être exigée. Les besoins particuliers des
-médias sont réservés.
+supplémentaires, la forme écrite peut être exigée. Les besoins particuliers
+des médias sont réservés.
 Consultation des
 documents
 
@@ -156,9 +160,9 @@ Refus
 
 Il y est répondu dans les meilleurs délais.
 
-Art. 12 1 Lorsque l'autorité refuse de communiquer une information ou refuse
-l'accès à un document officiel, elle motive brièvement sa décision par écrit sur
-demande du requérant.
+Art. 12 1 Lorsque l'autorité refuse de communiquer une information ou
+refuse l'accès à un document officiel, elle motive brièvement sa décision par
+écrit sur demande du requérant.
 2
 
 Les décisions sont susceptibles d'opposition dans un délai de dix jours dès
@@ -181,17 +185,19 @@ publié dans le Journal des débats.
 2
 
 Les prises de vue et de son ainsi que les retransmissions sont autorisées.
-Les documents de séance sont envoyés aux journalistes accrédités en même
-temps qu'aux députés. Des places de travail sont prévues pour la presse.
+Les documents de séance sont envoyés aux journalistes accrédités en
+même temps qu'aux députés. Des places de travail sont prévues pour la
+presse.
+
 3
 
 Les séances de commissions ne sont pas publiques. Les travaux et les
-décisions des commissions donnent lieu à une information publique, selon les
-modalités que les commissions définissent.
+décisions des commissions donnent lieu à une information publique, selon
+les modalités que les commissions définissent.
 Gouvernement
 
-Art. 15 Les séances du Gouvernement et les procès-verbaux de séances ne
-sont pas publics. Les résultats des délibérations font d'office l'objet d'une
+Art. 15 Les séances du Gouvernement et les procès-verbaux de séances
+ne sont pas publics. Les résultats des délibérations font d'office l'objet d'une
 information.
 
 Autorités
@@ -202,19 +208,20 @@ Art. 16 1 Les autorités judiciaires informent conformément aux principes
 judiciaires ne sont pas accessibles au public.
 2
 
-Sauf dispositions de droit supérieur et prescriptions des codes de procédure,
-les audiences tenues par les autorités judiciaires sont publiques.
+Sauf dispositions de droit supérieur et prescriptions des codes de
+procédure, les audiences tenues par les autorités judiciaires sont publiques.
 3
 
-L'agenda des audiences publiques des tribunaux est accessible à la presse
-accréditée. Il est anonyme. Il indique la nature de l'affaire. Sous réserve des
-dispositions de l'article 5, alinéa 2, lettre a, le juge peut renseigner les
-journalistes sur l'affaire.
+L'agenda des audiences publiques des tribunaux est accessible à la
+presse accréditée. Il est anonyme. Il indique la nature de l'affaire. Sous
+réserve des dispositions de l'article 5, alinéa 2, lettre a, le juge peut
+renseigner les journalistes sur l'affaire.
+
 4
 
-Les autorités judiciaires informent sans retard les journalistes accrédités des
-affaires qui présentent un intérêt public prépondérant, notamment en raison
-de l'importance, du caractère exceptionnel, de la notoriété de celles-ci.
+Les autorités judiciaires informent sans retard les journalistes accrédités
+des affaires qui présentent un intérêt public prépondérant, notamment en
+raison de l'importance, du caractère exceptionnel, de la notoriété de cellesci.
 5
 
 Un règlement spécial du Tribunal cantonal détermine la manière dont les
@@ -241,24 +248,22 @@ information du président.
 Exécutifs
 communaux
 
-1
-Art. 18
-Les séances des conseils exécutifs des communes, des
+Art. 18 1 Les séances des conseils exécutifs des communes, des
 commissions permanentes et spéciales ainsi que les procès-verbaux de
 séances ne sont pas publics. Les décisions font l'objet d'une information
 publique, selon les modalités par eux définies.
 2
 
-Les autorités communales veillent à ce que les documents nécessaires aux
-décisions des assemblées communales et des conseils législatifs soient
+Les autorités communales veillent à ce que les documents nécessaires
+aux décisions des assemblées communales et des conseils législatifs soient
 accessibles. Sur demande, ces documents sont remis à la presse.
 CHAPITRE III : Délégué à l'information
 Délégué à
 l'information
 
 Art. 19 1 La personne déléguée à l'information et aux relations publiques au
-sein de l'administration cantonale veille au respect du devoir d'informer et du
-principe de transparence au sein de cette administration. Elle coordonne
+sein de l'administration cantonale veille au respect du devoir d'informer et
+du principe de transparence au sein de cette administration. Elle coordonne
 l'information émanant des autres autorités cantonales.
 2
 
@@ -266,10 +271,10 @@ Accréditation
 
 Elle informe d'office ou sur demande des médias et du public.
 
-Art. 20 1 Les journalistes qui suivent régulièrement les activités des autorités
-et de l'administration cantonale et qui sont détenteurs d'une carte de presse
-valable bénéficient sur demande d'une accréditation et de l'information
-d'office.
+Art. 20 1 Les journalistes qui suivent régulièrement les activités des
+autorités et de l'administration cantonale et qui sont détenteurs d'une carte
+de presse valable bénéficient sur demande d'une accréditation et de
+l'information d'office.
 2
 
 La "Déclaration des devoirs et droits du/de la journaliste" de la Fondation
@@ -291,20 +296,21 @@ des journalistes accrédités auprès du Gouvernement.
 TITRE TROISIEME : Voies de droit
 Recours
 
-Art. 21 1 Les décisions rendues sur opposition par les autorités désignées à
-l'article 3 sont susceptibles de recours dans un délai de trente jours auprès de
-la commission cantonale de la protection des données.
+Art. 21 1 Les décisions rendues sur opposition par les autorités désignées
+à l'article 3 sont susceptibles de recours dans un délai de trente jours
+auprès de la commission cantonale de la protection des données.
 2
 
-Les décisions de la commission cantonale de la protection des données sont
-sujettes à recours dans un délai de trente jours auprès de la Chambre
+Les décisions de la commission cantonale de la protection des données
+sont sujettes à recours dans un délai de trente jours auprès de la Chambre
 administrative du Tribunal cantonal.
 Qualité pour
 recourir
 
-Art. 22 La qualité pour recourir contre une décision de l'autorité est reconnue
-à toute personne qui a requis une information, ainsi qu'à celle qui est atteinte
-par la décision attaquée et qui a un intérêt digne de protection à ce que celleci soit annulée ou modifiée.
+Art. 22 La qualité pour recourir contre une décision de l'autorité est
+reconnue à toute personne qui a requis une information, ainsi qu'à celle qui
+est atteinte par la décision attaquée et qui a un intérêt digne de protection à
+ce que celle-ci soit annulée ou modifiée.
 TITRE QUATRIEME : Dispositions finales
 
 Modification du
@@ -318,8 +324,8 @@ Article 108, alinéa 3
 …3)
 2
 
-La loi d'organisation du Parlement de la République et Canton du Jura du 9
-décembre 1998 (LOP)4) est modifiée comme il suit :
+La loi d'organisation du Parlement de la République et Canton du Jura du
+9 décembre 1998 (LOP)4) est modifiée comme il suit :
 Article 48, alinéa 2
 …5)
 Article 48, alinéa 3
@@ -349,13 +355,20 @@ Le vice-chancelier : Jean-Claude Montavon
 4)
 5)
 6)
+7)
 
 RSJU 101
 RSJU 321.1
 Texte inséré dans ledit Code
 RSJU 171.21
 Texte inséré dans ladite loi
-er
-1 mars 2003
+1er mars 2003
+Nouvelle teneur selon le ch. II de la loi du 24 mars 2010 modifiant des actes législatifs
+liés à la révision de la législation sur les émoluments, en vigueur depuis le 1er janvier
+2011
 
 7
+
+170.801
+
+8
