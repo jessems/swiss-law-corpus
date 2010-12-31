@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.300"
 title: "Submissionsgesetz"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/41969/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7961"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ nicht etwas anderes ergibt.
 3) Seite 279
 4) GRP 2003/2004, 596
 
-1.07.2007
+1.01.2011
 
 1
 
@@ -107,7 +107,7 @@ Beschaffung von Waffen oder Munition.
 2
 Aufträge müssen nicht nach diesem Gesetz vergeben werden, wenn:
 a) die öffentliche Ordnung oder Sicherheit gefährdet sind;
-1.07.2007
+1.01.2011
 
 Submissionsgesetz (SubG)
 b)
@@ -155,7 +155,7 @@ nachzuweisen und den Auftraggeber zur Nachprüfung zu bevollmächtigen.
 3
 Der Auftraggeber kann von einem Anbieter, der sich in einem Nachlassverfahren befindet, vor der Zuschlagserteilung eine angemessene Sicherheit verlangen.
 
-1.07.2007
+1.01.2011
 
 3
 
@@ -213,7 +213,7 @@ AGS 2006, KA 4887; am 1. April 2007 in Kraft getreten.
 
 4
 
-1.07.2007
+1.01.2011
 
 Submissionsgesetz (SubG)
 
@@ -260,7 +260,7 @@ In Beachtung des übergeordneten Rechts kann die Regierung Anpassungen der Schwe
 Die Regierung regelt die Einzelheiten, namentlich die Ausnahmen und
 die Berechnung des Auftragswertes.
 
-1.07.2007
+1.01.2011
 
 5
 
@@ -323,7 +323,7 @@ Dauer der Verbindlichkeit der Angebote, so bleiben diese während sechs
 Monaten, vom Eingabetermin an gerechnet, verbindlich.
 1
 
-1.07.2007
+1.01.2011
 
 Submissionsgesetz (SubG)
 
@@ -371,7 +371,7 @@ c) ein Angebot einreicht, das unvollständig ist oder den Anforderungen
 der Ausschreibung nicht entspricht;
 d) die geforderten Eignungskriterien nicht oder nicht mehr erfüllt;
 
-1.07.2007
+1.01.2011
 
 7
 
@@ -410,8 +410,7 @@ gleichzeitig allen Anbietern zu eröffnen.
 Der Auftraggeber kann die Mitteilungsbefugnis intern delegieren.
 3
 Im Staatsvertragsbereich veröffentlicht der Auftraggeber spätestens 72
-Tage nach dem Zuschlag eine Bekanntmachung, die mindestens im kantonalen Amtsblatt zu erscheinen hat. Diese Mitteilung enthält folgende
-Angaben:
+Tage nach dem Zuschlag eine Bekanntmachung, die mindestens im kantonalen Amtsblatt zu erscheinen hat. Diese Mitteilung enthält folgende Angaben:
 a) Art des angewandten Verfahrens;
 b) Gegenstand und Umfang des Auftrages;
 c) Name und Adresse des Auftraggebers;
@@ -430,7 +429,7 @@ b) aufgrund veränderter Rahmenbedingungen günstigere Angebote zu
 erwarten sind;
 1
 
-1.07.2007
+1.01.2011
 
 Submissionsgesetz (SubG)
 
@@ -467,9 +466,9 @@ Art. 26
 1
 Beschwerden sind schriftlich und begründet innert zehn Tagen seit Eröff- Beschwerdeverfahren
 nung der Verfügung einzureichen.
-2
-Das Verfahren soll möglichst rasch durchgeführt werden. Die richterlichen Fristen dürfen nur aus triftigen Gründen und in der Regel nur einmal
-erstreckt werden. Im Übrigen gelten die Bestimmungen des beschleunigten Verfahrens gemäss Zivilprozessordnung 1) sinngemäss.
+2 1)
+Das Verfahren soll möglichst rasch durchgeführt werden. Die richterlichen Fristen dürfen nur aus triftigen Gründen und in der Regel nur
+einmal erstreckt werden.
 3
 Die Vorschriften über die Gerichtsferien finden keine Anwendung.
 Art. 27
@@ -483,9 +482,10 @@ Sachverhalts.
 2
 Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-1) BR 320.000
+1) Fassung gemäss Anhang Ziffer 7 EGzZPO, KA 2010, 2492; am 1. Januar 2011
 
-1.07.2007
+in Kraft getreten
+1.01.2011
 
 9
 
@@ -531,15 +531,18 @@ dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
 3
 Das Schadenersatzbegehren ist spätestens ein Jahr nach Feststellung der
 Rechtswidrigkeit einzureichen.
-4
-Die Zuständigkeit und das Verfahren richten sich nach den Bestimmungen der Zivilprozessordnung 1).
+4 1)
+Die Zuständigkeit und das Verfahren richten sich nach den Bestimmungen des kantonalen Staatshaftungsgesetzes 2).
 1
 
-1) BR 320.000
+1) Fassung gemäss Anhang Ziffer 7 EGzZPO, KA 2010, 2492; am 1. Januar 2011
+
+in Kraft getreten
+2) BR 170.050
 
 10
 
-1.07.2007
+1.01.2011
 
 803.300
 
@@ -585,7 +588,7 @@ Weitere rechtliche Schritte gegen die fehlbaren Anbieter bleiben vorbehalten.
 (VRG),
 
 AGS 2006, KA 3324, am 1. Januar 2007 in Kraft getreten.
-1.07.2007
+1.01.2011
 
 11
 
@@ -621,8 +624,7 @@ e) Name, Adresse und Herkunft des berücksichtigten Anbieters;
 f) Preis des berücksichtigten Angebotes;
 g) Datum des Zuschlages.
 4
-Das Departement erstellt jährlich eine Statistik und leitet diese den
-interessierten Kreisen weiter.
+Das Departement erstellt jährlich eine Statistik und leitet diese den interessierten Kreisen weiter.
 
 IX.
 Vollzug
@@ -638,7 +640,7 @@ Die Regierung erlässt die Ausführungsbestimmungen.
 Sie bezeichnet das Departement, welches für die Aus- und Weiterbildung
 von Submissionsverantwortlichen im Kanton, das Führen der Statistik sowie für die Erarbeitung einheitlicher Grundlagen und für die Auskunftserteilung zuständig ist.
 
-1.07.2007
+1.01.2011
 
 Submissionsgesetz (SubG)
 
@@ -674,6 +676,6 @@ Gesetzes.
 3) Die Referendumsfrist ist am 19. Mai 2004 unbenutzt abgelaufen. Mit RB vom
 
 25. Mai 2004 auf den 1. Juli 2004 in Kraft gesetzt.
-1.07.2007
+1.01.2011
 
 13
