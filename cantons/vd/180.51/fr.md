@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "180.51"
 title: "LOI sur la reconnaissance des communautés religieuses et sur les relations entre l'Etat et les communautés religieuses reconnues d'intérêt public"
 lang: "fr"
-version: "2010-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ee79ba12-c6c8-452f-90c5-d9b96672c12f/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/180.51?id=619f5bb6-26c5-4f24-a013-a6d7f17f3d32"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24156"
 format: "portal-html"
 ---
@@ -131,7 +131,7 @@ décrète
 
 ###### Art. 18 Documents joints à la requête
 
-<sup>1</sup> La communauté joint à sa requête un exemplaire de ses statuts ainsi que les documents requis par le département en charge des affaires religieuses (ci-après : le département) .
+<sup>1</sup> La communauté joint à sa requête un exemplaire de ses statuts ainsi que les documents requis par le département en charge des affaires religieuses (ci-après : le département)[^12] .
 
 ###### Art. 19 Examen
 
@@ -139,15 +139,25 @@ décrète
 
 <sup>2</sup> Il peut procéder à des mesures d'instruction complémentaire, et notamment s'adjoindre le concours d'experts, et/ou de membres de communautés religieuses déjà reconnues, et/ou solliciter des renseignements auprès de la communauté requérante.
 
-###### Art. 20 Préavis à l'intention du Conseil d'Etat[^12]
+###### Art. 19a[^13]
 
-<sup>1</sup> Si le département estime que les conditions de la reconnaissance sont remplies, il propose au Conseil d'Etat un projet de loi reconnaissant la communauté et fixant ses relations avec l'Etat.
+<sup>1</sup> Le département peut déléguer l'examen de la demande de reconnaissance à une commission nommée par le Conseil d'Etat.
+
+<sup>2</sup> Cette commission rend un préavis qui ne lie pas le département.
+
+###### Art. 20 Préavis à l'intention du Conseil d'Etat[^14]
+
+<sup>1</sup> Si les conditions de la reconnaissance sont remplies, le département propose au Conseil d'Etat un projet de loi reconnaissant la communauté et fixant ses relations avec l'Etat.
+
+<sup>1bis</sup> Si les conditions de la reconnaissance ne sont pas remplies, le département soumet au Conseil d'Etat un projet de décret proposant le rejet de la demande de reconnaissance par le Grand Conseil.
 
 <sup>2</sup> La communauté est informée du suivi donné à la procédure avant toute communication publique.
 
-###### Art. 21 Procédure législative[^13]
+###### Art. 21 Procédure législative[^15]
 
-<sup>1</sup> Une fois le projet de loi adopté par le Conseil d'Etat, la procédure législative se poursuit conformément à la loi sur le Grand Conseil[^14] .
+<sup>1</sup> Une fois le projet de loi ou de décret adopté par le Conseil d'Etat, la procédure législative se poursuit conformément à la loi sur le Grand Conseil[^16].
+
+<sup>2</sup> La loi ou le décret adopté par le Grand Conseil est susceptible de recours à la Cour constitutionnelle.
 
 # Chapitre V Suivi et contrôle des conditions d'octroi
 
@@ -197,6 +207,30 @@ décrète
 
 <sup>1</sup> Une prérogative est retirée pour une durée d'un an au minimum.
 
+# Chapitre VIbis Divers
+
+###### Art. 30a[^17]
+
+<sup>1</sup> Le Conseil d'Etat nomme une commission consultative en matière religieuse au début de chaque législature.
+
+<sup>2</sup> Son fonctionnement fait l'objet d'un règlement du Conseil d'Etat.
+
+###### Art. 30b[^18]
+
+<sup>1</sup> Le département peut octroyer une subvention, à titre d'aide financière, sous forme de prestation pécuniaire, aux personnes morales dont le but consiste à renseigner le public et les autorités communales et cantonales sur les mouvements religieux actifs notamment dans le Canton de Vaud.
+
+<sup>2</sup> Les demandes de subvention sont adressées par écrit au département, accompagnées de tous les documents utiles ou requis. En particulier, l'organisme demandeur doit joindre à sa demande ses budgets et ses comptes, le rapport d'activités de l'année écoulée ainsi qu'un document énumérant toutes les subventions, aides et crédits requis ou obtenus.
+
+<sup>3</sup> La subvention est octroyée pour cinq ans au maximum par convention spécifique ou décision du chef du département, qui en arrête le montant sur la base du budget détaillé de l'activité du bénéficiaire. Elle peut faire l'objet d'un renouvellement, moyennant réexamen du dossier.
+
+<sup>4</sup> La convention spécifique ou la décision fixe notamment les buts de l'octroi de la subvention, les activités pour lesquelles elle est déployée ainsi que les charges et conditions auxquelles la subvention est subordonnée.
+
+<sup>5</sup> Le département, par le service en charge des affaires religieuses, effectue la procédure de suivi et de contrôle des subventions de façon annuelle. Il s'assure que la subvention est utilisée de façon conforme à son affectation et que le bénéficiaire respecte les modalités de la convention spécifique ou de la décision. A cet effet, il examine les comptes annuels ainsi que le rapport d'activités.
+
+<sup>6</sup> L'organisme subventionné est soumis à l'obligation de renseignement conformément à l'article 19 de la loi sur les subventions[^19].
+
+<sup>7</sup> Le département supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux conditions de l'article 29 de la loi sur les subventions.
+
 # Chapitre VII Dispositions finales
 
 ###### Art. 31 Entrée en vigueur
@@ -209,7 +243,7 @@ décrète
 
 [^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [^2]: Historique: Modif. 1 du 09.01.2007 (Introduction Al. 2; entrée en vigueur au 01.01.2007)
-[^3]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^3]: Code des obligations du 30 mars 1911, RS 220
 [^4]: Pas encore adopté par le Conseil d'Etat
 [^5]: Loi du 09.01.2007 sur les relations entre l’Etat et les Eglises reconnues de droit public (BLV 180.05)
 [^6]: Loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
@@ -218,10 +252,13 @@ décrète
 [^9]: Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes ( BLV 431.02)
 [^10]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
 [^11]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^12]: Historique: Modif. 3 du 12.10.2010 (Introduction Art. 19a; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 1bis; entrée en vigueur au 01.01.2011; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2011; Introduction Art. 30a; entrée en vigueur au 01.01.2011; Introduction Art. 30b; entrée en vigueur au 01.01.2011)
-[^13]: Historique: Modif. 3 du 12.10.2010 (Introduction Art. 19a; entrée en vigueur au 01.01.2011; Introduction Art. 20, Al. 1bis; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 2; entrée en vigueur au 01.01.2011; Introduction Art. 30a; entrée en vigueur au 01.01.2011; Introduction Art. 30b; entrée en vigueur au 01.01.2011)
-[^14]: Loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
-[^15]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^12]: Voir l'organigramme de l'Etat de Vaud
+[^13]: Historique: Modif. 3 du 12.10.2010 (Introduction Art. 19a; entrée en vigueur au 01.01.2011)
+[^14]: Historique: Modif. 3 du 12.10.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 1bis; entrée en vigueur au 01.01.2011)
+[^15]: Historique: Modif. 3 du 12.10.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 2; entrée en vigueur au 01.01.2011)
 [^16]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
-[^17]: Code des obligations du 30 mars 1911, RS 220
-[^18]: Voir l'organigramme de l'Etat de Vaud
+[^17]: Historique: Modif. 3 du 12.10.2010 (Introduction Art. 30a; entrée en vigueur au 01.01.2011)
+[^18]: Historique: Modif. 3 du 12.10.2010 (Introduction Art. 30b; entrée en vigueur au 01.01.2011)
+[^19]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^20]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^21]: Loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
