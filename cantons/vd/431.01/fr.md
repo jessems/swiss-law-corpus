@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "431.01"
 title: "LOI sur la statistique cantonale"
 lang: "fr"
-version: "2010-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/54890bc3-c764-4a38-987e-caa0cbd3ba25/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/431.01?id=a671dc1d-18ee-4cdd-9229-56639c1429ad"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19627"
 format: "portal-html"
 ---
@@ -212,9 +212,9 @@ décrète
 
 ###### Art. 20
 
-<sup>1</sup> La loi cantonale sur les fichiers informatiques et la protection des données personnelles du 25 mai 1981 et les directives du Conseil d'Etat qui en découlent de même que la loi sur les dossiers de police judiciaire du 1er décembre 1980[^4] sont, pour le surplus, applicables.
+<sup>1</sup> La loi cantonale sur les fichiers informatiques et la protection des données personnelles du 25 mai 1981[^4] et les directives du Conseil d'Etat qui en découlent de même que la loi sur les dossiers de police judiciaire du 1er décembre 1980[^5] sont, pour le surplus, applicables.
 
-<sup>2</sup> Lorsque l'autorité compétente ou un organisme mentionné à l'article 2 de la présente loi exécute ou participe à un relevé statistique fédéral, elle respecte les dispositions fédérales prévues à l'article 17 de la loi sur la statistique fédérale[^5] .
+<sup>2</sup> Lorsque l'autorité compétente ou un organisme mentionné à l'article 2 de la présente loi exécute ou participe à un relevé statistique fédéral, elle respecte les dispositions fédérales prévues à l'article 17 de la loi sur la statistique fédérale[^6] .
 
 ###### Art. 21 Sécurité et conservation des données
 
@@ -248,15 +248,15 @@ décrète
 
 <sup>1</sup> Quiconque aura, intentionnellement, fourni des indications fausses ou trompeuses lors d'un relevé exécuté sur la base de la présente loi ou qui, malgré un rappel et un avertissement écrit, ne se sera pas acquitté de l'obligation de renseigner ou l'aura fait de manière insatisfaisante, sera puni de l'amende.
 
-###### Art. 25 Violation du secret statistique[^6]
+###### Art. 25 Violation du secret statistique[^7]
 
 <sup>1</sup> Quiconque aura, intentionnellement ou par négligence, violé les dispositions relatives au secret statistique, prévues à l'article 19 de la présente loi, sera puni de l'amende.
 
-<sup>2</sup> L'article 320 du Code pénal suisse est réservé.
+<sup>2</sup> L'article 320 du Code pénal suisse[^8] est réservé.
 
-###### Art. 26 Poursuite pénale[^7]
+###### Art. 26 Poursuite pénale[^9]
 
-<sup>1</sup> La poursuite des infractions mentionnées aux articles 24 et 25 de la présente loi a lieu conformément à la loi du 18 novembre 1969 sur les contraventions.
+<sup>1</sup> La poursuite des infractions mentionnées aux articles 24 et 25 de la présente loi a lieu conformément à la loi sur les contraventions[^10] .
 
 # Titre VII Dispositions finales
 
@@ -267,10 +267,10 @@ décrète
 [^1]: Règlement du 07.02.2000 d'application de la loi du 15.09.1999 sur la statistique cantonale (BLV 431.01.1)
 [^2]: Historique: Modif. 2 du 11.09.2007 (Introduction Art. 19a; entrée en vigueur au 01.11.2008)
 [^3]: Historique: Modif. 4 du 02.02.2010 (Introduction Art. 19b; entrée en vigueur au 01.05.2010)
-[^4]: Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
-[^5]: Loi fédérale du 09.10.1992 sur la statistique fédérale (RS 431.01)
-[^6]: Historique: Modif. 1 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^7]: Historique: Modif. 3 du 19.05.2009 (Modification Art. 26; entrée en vigueur au 01.01.2011)
+[^4]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^5]: Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
+[^6]: Loi fédérale du 09.10.1992 sur la statistique fédérale (RS 431.01)
+[^7]: Historique: Modif. 1 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
 [^8]: Code pénal suisse du 21.12.1937, RS 311.0
-[^9]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^10]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^9]: Historique: Modif. 3 du 19.05.2009 (Modification Art. 26; entrée en vigueur au 01.01.2011)
+[^10]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
