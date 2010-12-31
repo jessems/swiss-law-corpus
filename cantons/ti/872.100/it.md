@@ -3,28 +3,25 @@ jurisdiction: "TI"
 number: "872.100"
 title: "Legge sull'assistenza e cura a domicilio"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/122313/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122317/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22065"
 format: "pdf"
 ---
 
-6.4.5.5: L sull’assistenza e cura a domicilio - 16 dicembre 1997
-
 6.4.5.5
 Legge
-sull’assistenza e cura a domicilio
-(del 16 dicembre 1997)
+sull'assistenza e cura a domicilio
+(LACD)
+(del 30 novembre 2010)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 -
 
-vista l’iniziativa popolare generica per il promovimento delle cure extraospedaliere e dei servizi a
-domicilio (iniziativa Spitex) del 28 gennaio 1991,
-visti il messaggio 31 agosto 1994 n. 4287 del Consiglio di Stato e il rapporto 11 novembre 1997 n.
-4287 R1 della maggioranza della Commissione speciale in materia sanitaria,
-richiamati la Costituzione cantonale e la legge sull’iniziativa popolare, sul referendum e sulla revoca del
-Consiglio di Stato del 22 febbraio 1954,
+visto il messaggio 24 agosto 2010 n. 6390 del Consiglio di Stato;
+visto il rapporto 16 novembre 2010 n. 6390 della Commissione della gestione e delle
+finanze;
+visto l'art. 25a della Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal);
 d e c r e t a :
 TITOLO I
 Parte generale
@@ -33,549 +30,525 @@ A. Scopo
 1La presente legge ha lo scopo di:
 Art. 1
 a)
-permettere ad ogni persona domiciliata o dimorante nel Cantone di ricevere cure e assistenza a
-domicilio;
+permettere ad ogni persona domiciliata o dimorante nel Cantone di ricevere cure e
+assistenza a domicilio;
 b) coordinare le risorse disponibili sul territorio.
-2L’offerta di cure e assistenza a domicilio è sussidiaria rispetto alle risorse personali e familiari degli utenti.
-B. Beneficiari
-1La persona singolarmente, o le comunità domestiche per un loro membro, compatibilmente con
+2L'oﬀerta di cure e assistenza a domicilio è sussidiaria rispetto alle risorse personali e familiari
+degli utenti.
+B. Utenti
+1Ogni persona che a causa di malattia, infortunio, disabilità, maternità, vecchiaia o
 Art. 2
-le risorse esistenti sul territorio, possono beneﬁciare dell’assistenza e della cura a domicilio ai sensi di
-questa legge per malattia, infortunio, disabilità, maternità, vecchiaia o difficoltà socio-familiari.
-2Le prestazioni avvengono nel rispetto dei diritti individuali sanciti dagli art. 5 e segg. della Legge sulla
-promozione della salute e il coordinamento sanitario, del 18 aprile 1989.
+diﬃcoltà sociofamigliari necessita di aiuto può beneﬁciare delle prestazioni di assistenza e
+cura a domicilio ai sensi della presente legge, compatibilmente con le risorse esistenti sul
+territorio.
+2Le prestazioni sono erogate nel rispetto dei diritti individuali sanciti dall'art. 5 e seguenti della
+Legge sanitaria del 18 aprile 1989.
+Capitolo primo
+Definizioni
 C. Definizioni
-I. Prestazioni:
-1. di assistenza e cura a domicilio
-1L’assistenza e la cura a domicilio consistono nelle prestazioni temporanee o durature,
+1. Prestazioni di assistenza e cura a domicilio
+1L'assistenza e la cura a domicilio includono prestazioni temporanee o durature,
 Art. 3
-preventive o riabilitative, eseguite presso l’abitazione dell’utente e finalizzate a mantenervelo.
+preventive o riabilitative, eseguite presso l'abitazione dell'utente e ﬁnalizzate a mantenervelo.
 2In particolare, sono considerate prestazioni di assistenza e cura a domicilio:
-a) le cure medico-terapeutiche;
-b) le cure di base;
-c) gli aiuti di economia domestica;
-d) la consulenza igienica, sanitaria e sociale;
-e) l’informazione e l’attivazione delle risorse disponibili sul territorio;
-f) l’educazione e la prevenzione sanitaria.
-2. di supporto all’assistenza e cura a domicilio
+a) le prestazioni definite all'art. 7 cpv. 2 dell'Ordinanza sulle prestazioni (OPre);
+b) gli aiuti di economia domestica;
+c) la consulenza igienica, sanitaria e sociale;
+d) l'informazione e l'attivazione delle risorse disponibili sul territorio;
+e) l'educazione e la prevenzione sanitaria.
+2. Prestazioni di supporto all'assistenza e
+cura a domicilio
 Art. 4
-Sono considerate prestazioni di supporto dell’assistenza e cura a domicilio (di seguito:
-prestazioni di supporto) quelle che, pur non essendo eseguite direttamente presso l’abitazione dell’utente,
-ne favoriscono la permanenza a domicilio.
-3. Aiuti diretti
+Sono considerate prestazioni di supporto all'assistenza e cura a domicilio quelle
+che, pur non essendo eseguite direttamente presso l'abitazione dell'utente, ne favoriscono la
+permanenza a domicilio.
+3. Aiuto diretto
 Art. 5
-È considerato aiuto diretto il contributo ﬁnanziario versato all’utente e destinato
-all’organizzazione di soluzioni individuali di sostegno o d’abitazione.
-II. Fornitori di prestazioni
-1Sono considerati Servizi di assistenza e cura a domicilio (in seguito: SACD) gli enti che oﬀrono
+È considerato aiuto diretto il contributo ﬁnanziario versato all'utente e destinato
+all'organizzazione di soluzioni individuali di sostegno al mantenimento a domicilio o per la
+rimozione di barriere architettoniche.
+4. Fornitori di prestazioni
+1Sono considerati servizi di assistenza e cura a domicilio (SACD) le organizzazioni e
 Art. 6
-prevalentemente le prestazioni di assistenza e cura a domicilio previste dall’art. 3.
-2Sono considerati Servizi d’appoggio gli enti che offrono prevalentemente prestazioni di supporto.
-3È considerata volontario ai sensi di questa legge la persona che di propria volontà partecipa, direttamente
+gli operatori che offrono prestazioni di assistenza e cura a domicilio.
+2
 
-o per il tramite di un’associazione, all’oﬀerta delle prestazioni previste dagli art. 3 e 4, senza ricavarne alcun
-profitto.
-D. Competenze
-I. Cantone
-[1]
-1
+2Sono
+
+considerati servizi d'appoggio gli enti che oﬀrono prevalentemente prestazioni di
+supporto.
+3È considerato volontario ai sensi della presente legge la persona che di propria volontà
+partecipa, direttamente o per il tramite di un'associazione, all'oﬀerta delle prestazioni previste
+dagli art. 3 e 4 della presente legge, senza ricavarne alcun profitto.
+5. Pianificazione cantonale
+1Al ﬁne di garantire un'adeguata risposta ai diﬀerenti bisogni ed un'equa
 Art. 7
+distribuzione dell'oﬀerta, il Consiglio di Stato, sentiti i Comuni e gli enti interessati, pubblici e
+privati, rileva i bisogni esistenti e ﬁssa l'ordine di priorità degli interventi da sostenere con una
+pianificazione cantonale.
+2Tale pianificazione è sottoposta per approvazione al Gran Consiglio.
+Capitolo secondo
+Competenze
+Sezione I
+Cantone
+A. Gran Consiglio
+Art. 8
 Il Gran Consiglio:
 a)
-discute, ogni 4 anni, i principi generali della pianiﬁcazione degli interventi di assistenza e cura a
-domicilio e li approva oppure li rinvia totalmente o parzialmente al Consiglio di Stato; la presentazione
-per il voto di emendamenti è esclusa;
-b) in caso di rinvio totale o parziale, il Consiglio di Stato deve modiﬁcare la pianiﬁcazione degli interventi
-nel senso indicato dalla discussione parlamentare;
-c) decide sui ricorsi dei Comuni in materia di pianificazione;
-d) concede i sussidi per le spese di investimento per importi superiori ai 500’000 franchi.
-2
-Il Consiglio di Stato, tenuto conto delle specifiche realtà locali:
+discute, ogni 4 anni, i principi della pianiﬁcazione degli interventi di assistenza e cura a
+domicilio e li approva oppure li rinvia totalmente o parzialmente al Consiglio di Stato; la
+presentazione per il voto di emendamenti è esclusa;
+b) concede i contributi per le spese d'investimento per importi superiori a fr. 500'000.-.
+B. Consiglio di Stato
+1Il Consiglio di Stato, tenuto conto delle specifiche realtà locali:
+Art. 9
 a)
-elabora in collaborazione con i Comuni e gli enti interessati una pianiﬁcazione degli interventi di
-assistenza e cura a domicilio e la sottopone al Gran Consiglio;
-b) coordina le attività di assistenza e cura a domicilio, comprese quelle erogate da enti istituiti sulla base
-di altre leggi;
-c) riconosce gli Enti e le prestazioni ai sensi di questa legge e stipula o ratifica le relative convenzioni;
-d) decide, in caso di divergenze tra i Comuni, la forma istituzionale del SACD;
-e) concede i sussidi per le spese di investimento inferiori ai fr. 500’000.--, per le spese d’esercizio e quelle
-di cui all’art. 39;
-f) concede gli aiuti diretti previsti dagli art. 5 e 40;
-g) può promuovere, sussidiare e partecipare alla gestione di servizi e programmi di assistenza e cura a
-domicilio sperimentali;
-h) assicura, in collaborazione con gli enti interessati, la formazione del personale necessario e sostiene
-quella dei volontari;
+elabora in collaborazione con i Comuni e gli enti interessati, pubblici e privati, una
+pianiﬁcazione degli interventi di assistenza e cura a domicilio e la sottopone al Gran
+Consiglio;
+b)
+modiﬁca la pianiﬁcazione degli interventi nel senso indicato dalla discussione
+parlamentare in caso di rinvio totale o parziale da parte del Gran Consiglio;
+c)
+coordina le attività di assistenza e cura a domicilio, comprese quelle erogate da enti
+istituiti sulla base di altre leggi;
+d)
+riconosce gli enti e le prestazioni ai sensi della presente legge e stipula o ratiﬁca le
+relative convenzioni;
+e)
+decide, in caso di divergenze tra i Comuni, la forma istituzionale del SACD d'interesse
+pubblico;
+f)
+concede i contributi per le spese d'investimento inferiori a fr. 500'000.-, per le spese
+d'esercizio e quelle di cui all'art. 43 della presente legge;
+g) concede gli aiuti diretti previsti dagli art. 5 e 44 della presente legge;
+h)
+può promuovere, ﬁnanziare e partecipare alla gestione di servizi e programmi di
+assistenza e cura a domicilio sperimentali;
 i)
-esegue a intervalli regolari una valutazione dei risultati dell’attività degli enti sussidiati, sia dal proﬁlo
-sociosanitario che dal profilo economico;
-l) vigila sulla corretta applicazione della presente legge;
-m) esercita qualsiasi altra competenza non espressamente delegata ad altro ente;
-n) presenta al Gran Consiglio, nell’ambito dei rendiconti annuali, un conto dettagliato della spesa "conto
-spitex".
-3Il Consiglio di Stato designa le unità amministrative a lui subordinate, competenti per l’esecuzione e la
-vigilanza sulla corretta applicazione della presente legge, alle quali può anche delegare propri compiti.
-4Il compito di coordinamento di cui al cpv. 2 lett. b) può essere delegato ad enti esterni attivi nel settore
-dell’assistenza e cura a domicilio.
-II. Comuni
-Art. 8
+assicura, in collaborazione con gli enti interessati, la formazione del personale necessario
+e sostiene quella dei volontari;
+l)
+esegue a intervalli regolari una valutazione dei risultati dell'attività degli enti ﬁnanziati,
+sia dal profilo sociosanitario che dal profilo economico;
+m) vigila sulla corretta applicazione della presente legge;
+n) esercita qualsiasi altra competenza non espressamente delegata ad altro ente;
+o)
+presenta al Gran Consiglio, nell'ambito dei rendiconti annuali, un conto dettagliato della
+spesa delle prestazioni di assistenza e cura a domicilio.
+2Il Consiglio di Stato designa le unità amministrative a lui subordinate, competenti per
+l'esecuzione e la vigilanza sulla corretta applicazione della presente legge, alle quali può
+anche delegare propri compiti.
+3Il compito di coordinamento di cui al cpv. 1 lett. c) può essere delegato ad enti attivi nel
+settore dell'assistenza e cura a domicilio.
+Sezione II
+Comuni
+A. Comuni
+Art. 10
 I Comuni:
 a)
-partecipano all’elaborazione della pianiﬁcazione dell’assistenza e cura a domicilio al ﬁne di adattarla
-alla realtà locale;
-b)
-all’interno del proprio comprensorio garantiscono l’oﬀerta delle prestazioni di assistenza e cura a
-domicilio e dei servizi d’appoggio secondo una delle forme istituzionali previste dalla presente legge;
+partecipano all'elaborazione della pianiﬁcazione dell'assistenza e cura a domicilio al ﬁne
+di adattarla alla realtà locale;
+b) all'interno del proprio comprensorio garantiscono l'oﬀerta delle prestazioni di assistenza e
+
 c)
-possono deﬁnire eventuali progetti speciﬁci o supplementari per il proprio comprensorio, il cui
-finanziamento avviene in modo distinto;
 d)
-partecipano alla copertura del fabbisogno ﬁnanziario dei SACD e dei servizi d’appoggio nei limiti
-previsti dalla presente legge.
+
+cura a domicilio e dei servizi d'appoggio secondo una delle forme istituzionali previste
+dalla presente legge;
+possono definire eventuali progetti speciﬁci o supplementari per il proprio comprensorio, il
+cui finanziamento avviene in modo distinto;
+partecipano alla copertura del fabbisogno finanziario dei SACD e dei servizi d'appoggio nei
+limiti previsti dalla presente legge.
 TITOLO II
-Caratteristiche e organizzazione dei servizi
-A. Definizione dei comprensori
-Art. 9
-Il Consiglio di Stato, nell’ambito della pianiﬁcazione e in collaborazione con gli enti interessati,
-per garantire un intervento eﬃcace, eﬃciente e coordinato, stabilisce i comprensori dei SACD (di seguito
-comprensori).
-B. Requisiti per il riconoscimento dei SACD
-I. Forma istituzionale
-1. In generale
-1I SACD possono essere organizzati nella forma:
-Art. 10
-dell’associazione ai sensi degli art. 60 e ss. del Codice civile svizzero;
-della convenzione tra un Comune che gestisce direttamente un SACD e altri Comuni;
+Caratteristiche e organizzazione di servizi
+Capitolo primo
+Riconoscimento dei SACD e dei servizi d'appoggio
 
--
-
-del consorzio di Comuni.
-
-2Per ogni comprensorio viene riconosciuto un solo SACD, che deve assumersi il servizio per l’intera zona.
-
-2. Requisiti particolari
-a) Associazioni
-1Per essere riconosciute ai sensi della presente legge, le associazioni gerenti un SACD devono
+A. Requisiti
+1Ogni SACD può essere riconosciuto se soddisfa cumulativamente i seguenti
 Art. 11
-soddisfare i seguenti requisiti:
-a) non avere scopo di lucro;
-b) partecipare al coordinamento delle attività di assistenza e cura a domicilio e dei servizi d’appoggio;
-c) assicurare ai Comuni un’adeguata rappresentanza in seno ai propri organi;
-d) avere stipulato una convenzione con la maggioranza dei Comuni del comprensorio.
-2L’associazione perde il riconoscimento al momento in cui non sono più soddisfatte le condizioni previste da
-questo articolo o più della metà dei Comuni del relativo comprensorio hanno disdetto la convenzione.
-3La decisione con la quale viene revocato il riconoscimento interviene non appena sia stato riconosciuto un
-nuovo ente.
-b) Comune polo
-1La stipulazione e la disdetta della convenzione con un Comune polo è retta dalla Legge
+requisiti:
+a)
+è in possesso dell'autorizzazione d'esercizio ai sensi degli art. 54, 79 e 80 della Legge
+sanitaria del 18 aprile 1989;
+b)
+risponde ad un bisogno ai sensi della pianiﬁcazione cantonale prevista all'art. 7 della
+presente legge;
+c) garantisce prestazioni di qualità secondo parametri stabiliti dall'autorità competente;
+d)
+opera nel rispetto dei principi di economicità secondo criteri di adeguatezza ritenuti
+dall'autorità competente.
+2Ogni servizio d'appoggio può essere riconosciuto se soddisfa cumulativamente i seguenti
+requisiti:
+a) risponde ad un bisogno esistente sul territorio;
+b) garantisce prestazioni di qualità secondo parametri stabiliti dall'autorità competente;
+c)
+opera nel rispetto dei principi di economicità secondo criteri di adeguatezza deﬁniti
+dall'autorità competente;
+d) non persegue scopo di lucro.
+3Il Consiglio di Stato stabilisce la procedura e le competenze in ambito di riconoscimento; il
+riconoscimento può essere revocato in ogni momento se i requisiti non sono più adempiuti.
+Capitolo secondo
+SACD d'interesse pubblico
+A. Definizione dei comprensori
 Art. 12
-organica comunale.
-2La convenzione e l’eventuale disdetta deve essere ratiﬁcata dal Consiglio di Stato, sentito l’avviso del
-Dipartimento competente per l’applicazione della presente legge.
-3In caso di disdetta della convenzione da parte di più della metà dei Comuni del comprensorio, valgono, per
-analogia, le norme dell’art. 11 cpv. 2 e 3.
-c) Consorzi di Comuni
-1L’istituzione, la gestione e lo scioglimento di un consorzio di Comuni sono regolati dalla Legge
+Il Consiglio di Stato, nell'ambito della pianiﬁcazione e in collaborazione con gli enti
+interessati, per garantire un intervento eﬃcace, eﬃciente e coordinato stabilisce i
+comprensori dei SACD d'interesse pubblico.
+B. Definizione di SACD d'interesse pubblico
+1Ai sensi della presente legge, per ogni comprensorio il Consiglio di Stato riconosce
 Art. 13
-sul consorziamento dei comuni.
-2Per l’approvazione dello Statuto e la ratiﬁca della decisione di scioglimento deve essere sentito anche
-l’avviso del Dipartimento competente per l’applicazione della presente legge.
-3. Rappresentanza del Cantone
+un solo SACD d'interesse pubblico che si assume il servizio per l'intera zona.
+2È considerato SACD d'interesse pubblico il servizio che oﬀre tutte le prestazioni di assistenza
+e cura a domicilio, garantisce un accesso indiscriminato a tali prestazioni e non ha scopo di
+lucro.
+C. Forma istituzionale
 Art. 14
-Al Cantone deve essere assicurata la possibilità di essere rappresentato nell’organo
-amministrativo dei SACD.
-II. Campo di intervento
-1. In generale
-1Per essere riconosciuto, il SACD deve oﬀrire almeno le prestazioni di cui all’art. 3; esso deve
+Ogni SACD d'interesse pubblico può essere organizzato nella forma:
+dell'associazione ai sensi degli art. 60 e seguenti del Codice civile svizzero;
+della convenzione tra un Comune che gestisce direttamente un SACD e altri Comuni;
+del consorzio di Comuni.
+D. Requisiti per le associazioni
+1L'associazione gerente un SACD d'interesse pubblico deve soddisfare
 Art. 15
-inoltre offrire un numero adeguato di posti di pratica per la formazione del personale.
-2Esso rende operativi i progetti specifici e supplementari di cui all’art. 8 lett. c).
-3Previa stipulazione della relativa convenzione, il SACD può delegare l’esecuzione di determinati servizi ad
-enti esterni.
-2. Rapporti con altri enti
-1Nell’ambito della pianiﬁcazione cantonale, per ottimare i rapporti con altri enti operanti sul
+cumulativamente i seguenti requisiti:
+a) non avere scopo di lucro;
+b)
+partecipare al coordinamento delle attività di assistenza e cura a domicilio e dei servizi
+d'appoggio;
+c) assicurare ai Comuni un'adeguata rappresentanza in seno ai propri organi;
+d) avere stipulato una convenzione con la maggioranza dei Comuni del comprensorio;
+e)
+assicurare un'adeguata rappresentanza di Comuni e persone ﬁsiche in seno ai propri
+organi. È escluso il cumulo di voti da parte di rappresentanti dei Comuni.
+2L'associazione perde la facoltà di gestire un SACD d'interesse pubblico se non soddisfa più le
+condizioni previste dal capoverso 1.
+3
+
+3La
+
+decisione con cui l'associazione perde tale facoltà interviene non appena sia stata
+individuata un'altra associazione che soddisﬁ i requisiti necessari per gestire un SACD
+d'interesse pubblico.
+E. Comune polo
+1La stipulazione e la disdetta della convenzione con un Comune polo in ambito di
 Art. 16
-territorio, il SACD conclude le convenzioni necessarie per deﬁnire la distribuzione dei compiti e degli oneri
-finanziari.
-2Resta salva la legislazione in materia di assicurazione malattia.
-III. Organizzazione
-1. Rapporto d’impiego
+assistenza e cura a domicilio è retta dalla Legge organica comunale del 10 marzo 1987.
+2La convenzione e l'eventuale disdetta deve essere ratiﬁcata dal Consiglio di Stato, sentito
+l'avviso dell'autorità competente per l'applicazione della presente legge.
+3In caso di disdetta della convenzione da parte di più della metà dei Comuni del comprensorio,
+valgono, per analogia, le norme dell'art. 15 cpv. 2 e 3 della presente legge.
+F. Consorzi di Comuni
+1L'istituzione, la gestione e lo scioglimento di un consorzio di Comuni in ambito di
 Art. 17
-Nei SACD il rapporto d’impiego con il personale è retto dal diritto privato.
-2. Direzione
+assistenza e cura a domicilio sono regolati dalla Legge sul consorziamento dei comuni del 21
+febbraio 1974.
+2Per l'approvazione dello statuto consortile e la ratiﬁca della decisione di scioglimento deve
+essere sentito anche l'avviso dell'autorità competente.
+G. Rappresentanza del Cantone
 Art. 18
-
-Ogni SACD nomina un/a responsabile qualificato/a e ne determina i compiti.
-
-3. Zone di intervento
-1I SACD suddividono il proprio comprensorio in zone di intervento tenendo conto della situazione
+Il Cantone deve essere rappresentato nell'organo amministrativo di ogni SACD
+d'interesse pubblico.
+H. Posti per la formazione
 Art. 19
-geograﬁca, demograﬁca e dell’ubicazione di infrastrutture sanitarie. Le eccezioni devono essere approvate
-dal Consiglio di Stato.
-2Ogni zona di intervento è dotata di un’unità operativa.
-
-4. Unità operativa
-a) Principio
-1L’unità operativa è costituita da un’équipe polivalente composta almeno da operatori/trici
+Ogni SACD d'interesse pubblico oﬀre un numero adeguato di posti di pratica per la
+formazione del personale.
+I. Rapporti con altri enti
+1Conformemente alla pianiﬁcazione cantonale, per ottimizzare i rapporti con altri
 Art. 20
-appartenenti ad ognuna delle seguenti categorie professionali:
-infermiere/a;
-aiuto familiare;
-ausiliario/a dell’assistenza a domicilio.
-2Allo scopo di favorire l’impiego ottimale delle risorse e dei servizi sul territorio, il SACD può concludere
-convenzioni o accordi con altri operatori sanitari, enti o associazioni allo scopo di assicurarsi il loro
-intervento al domicilio dell’utente e/o l’accesso alle strutture ambulatoriali.
-b) Funzionamento
+enti operanti sul territorio, ogni SACD d'interesse pubblico conclude le convenzioni necessarie
+per definire la distribuzione dei compiti e degli oneri finanziari.
+2Esso rende operativi i progetti speciﬁci e supplementari deﬁniti dai Comuni ai sensi dell'art.
+10 lett. c) della presente legge.
+J. Organizzazione
+1Ogni SACD d'interesse pubblico nomina un/a direttore/trice amministrativo/a e
 Art. 21
-L’unità operativa è diretta da un/a capo-équipe che vigila aﬃnché gli interventi dei vari operatori
-avvengano in modo coordinato e razionale.
-5. Modalità di intervento
-1Il/La capo-équipe, tenuto conto dei bisogni e delle richieste dell’utenza e delle priorità di
+un/a direttore/trice sanitario/a.
+2Allo scopo di favorire l'impiego ottimale di risorse e dei servizi sul territorio, ogni SACD
+d'interesse pubblico può concludere convenzioni con altri operatori sanitari, enti o associazioni
+allo scopo di:
+a) assicurarsi il loro intervento al domicilio dell'utente;
+b) assicurarsi l'accesso a strutture sociosanitarie;
+c) delegare l'esecuzione di determinate prestazioni.
+K. Unità operativa
+1Ogni unità operativa è costituita da un'équipe polivalente composta almeno da un
 Art. 22
-intervento, decide sulla presa a carico degli utenti.
-2Egli/Ella sovrintende aﬃnché sia concluso un accordo con l’utente, che preveda una presa a carico globale
-e affinché questa venga costantemente aggiornata.
-3L’unità operativa deve garantire le prestazioni essenziali e le possibilità di intervento in caso di
-complicazioni o di emergenza.
-6. Coinvolgimento del volontariato
-1L’unità operativa associa, dove possibile, il volontariato nella distribuzione delle prestazioni di
+operatore/trice appartenente ad ognuna delle seguenti categorie professionali:
+infermiere/a;
+operatore sociosanitario o aiuto familiare;
+ausiliario/a dell'assistenza a domicilio.
+2Ogni unità operativa è diretta da un/a capo-équipe che vigila aﬃnché gli interventi dei vari
+operatori avvengano in modo coordinato e razionale.
+L. Zone d'intervento
+1Ogni SACD d'interesse pubblico suddivide il proprio comprensorio in zone di
 Art. 23
-assistenza e cura a domicilio e di appoggio. Deve essere assicurata la qualità dell’intervento.
-2A questo scopo il SACD conclude con il/la volontario/a direttamente o per il tramite di un’organizzazione,
-un accordo che deﬁnisca i compiti, le modalità e la durata dell’intervento e il rimborso delle spese vive
-sostenute.
-C. Requisiti per il riconoscimento dei
-servizi d’appoggio
-1I servizi d’appoggio, per essere riconosciuti, non devono avere scopo di lucro e devono
+intervento tenendo conto della situazione geograﬁca, demograﬁca e dell'ubicazione di
+infrastrutture sanitarie.
+Le eccezioni devono essere approvate dal Consiglio di Stato.
+2Ogni zona di intervento è dotata di un'unità operativa.
+M. Modalità di intervento
+1Il/La capo-équipe, tenuto conto dei bisogni e delle richieste dell'utenza e delle
 Art. 24
-partecipare al coordinamento delle attività di assistenza e cura a domicilio e dei servizi d’appoggio.
-2I servizi d’appoggio possono pure essere gestiti direttamente da uno o più Comuni, rispettivamente da un
-SACD.
-D. Revoca del riconoscimento
+priorità di intervento, decide sulla presa a carico degli utenti.
+2Egli/Ella sovrintende aﬃnché sia concluso un accordo con l'utente, che preveda una sua
+presa a carico globale e affinché questa venga costantemente aggiornata.
+3
+
+3L'unità operativa deve garantire le prestazioni essenziali e le possibilità di intervento in caso
+
+di complicazioni o di emergenza.
+4L'unità operativa deve garantire un approccio interdisciplinare.
+L'unità operativa è riunita regolarmente dal/la capo-équipe per il necessario scambio di
+informazioni sui casi trattati.
+N. Coinvolgimento del volontariato
+1L'unità operativa associa, dove possibile, il volontariato nella distribuzione delle
 Art. 25
-Il Consiglio di Stato può revocare il riconoscimento qualora venissero a mancare le condizioni
-stabilite dalla presente legge, dalla decisione di riconoscimento o dalla convenzione oppure in caso di gravi
-irregolarità nella gestione.
-TITOLO III
-Finanziamento e sussidi
-Capitolo I
-Disposizioni comuni
-A. In generale
-1. Principio della sussidiarietà
-1
+prestazioni di assistenza e cura a domicilio e di supporto. Deve essere assicurata la qualità
+dell'intervento.
+2A questo scopo il SACD d'interesse pubblico conclude con il/la volontario/a direttamente o per
+il tramite di un'organizzazione che lo rappresenta, un accordo che deﬁnisce i compiti, le
+modalità e la durata dell'intervento e il rimborso delle spese vive sostenute.
+Capitolo terzo
+Servizi d'appoggio
+A. Condizioni
+1I servizi d'appoggio riconosciuti sono tenuti a partecipare al coordinamento delle
 Art. 26
-Per il ﬁnanziamento delle prestazioni di assistenza e cura a domicilio e dei servizi d’appoggio,
-possono essere concessi:
-[2] [3]
-a) contributi al fabbisogno d’esercizio;
-b) sussidi per progetti specifici o supplementari (art 8. lett. c);
-c) sussidi per gli investimenti e per casi particolari;
-d) aiuti diretti.
-2
-Le sovvenzioni possibili secondo la presente legge sono sussidiarie rispetto a quelle previste da altre leggi
-cantonali e federali. Per lo stesso beneﬁciario, il totale dei sussidi comunali, cantonali e federali non può
-superare il limite massimo previsto dalla presente legge.
-2. Principi di sussidio
-1
+attività di assistenza e cura a domicilio e di supporto.
+2I servizi d'appoggio riconosciuti possono essere gestiti direttamente da uno o più Comuni,
+rispettivamente da un SACD.
+TITOLO III
+Finanziamento
+Capitolo primo
+Disposizioni comuni
+A. Principio della sussidiarietà e tipo di contributi
+1Per il ﬁnanziamento delle prestazioni di assistenza e cura a domicilio e di supporto
 Art. 27
-Fatta eccezione per gli aiuti diretti, i sussidi possono essere concessi unicamente a persone
-
-giuridiche.
-2
-Per i SACD, prestazioni eccedenti quelle previste dall’art. 3 sono sussidiate solo se conformi alla
-pianificazione o nell’ambito di quanto statuito dagli art. 8 lett. c) e 36.
-3
-Il Consiglio di Stato stabilisce i requisiti, i criteri determinanti per la commisurazione del sussidio e per
-l’adeguamento della spesa preventivata all’evoluzione del rincaro.
-B. Requisiti per il sussidiamento
-1
+possono essere concessi:
+a) contributi al fabbisogno d'esercizio;
+b) contributi per progetti specifici o supplementari (art. 10 lett. c della presente legge);
+c) contributi per gli investimenti e per casi particolari.
+2Per il ﬁnanziamento delle prestazioni di assistenza e cura a domicilio e di supporto possono
+inoltre essere concessi agli utenti degli aiuti diretti ai sensi dell'art. 5 della presente legge.
+3I contributi e gli aiuti diretti previsti dalla presente legge sono sussidiari rispetto a quelli
+previsti a livello comunale, cantonale o federale. Per lo stesso utente, il totale dei contributi
+comunali, cantonali e federali non può superare il limite massimo previsto dalla presente
+legge.
+B. Prestazioni finanziate
+1I SACD d'interesse pubblico percepiscono contributi per tutte le prestazioni di
 Art. 28
-I contributi al fabbisogno d’esercizio e i sussidi sono concessi a Comuni, Consorzi, associazioni
-[4] [5]
-o altri enti riconosciuti ai sensi della presente legge (in seguito: enti sussidiati).
-2
-Contributi e sussidi sono concessi unicamente se l’ente sussidiato oﬀre prestazioni conformi alla legge e a
-quanto stabilito dalla pianificazione e collabora alla realizzazione degli scopi della presente legge.
-3
-L’ente sussidiato deve mettere a disposizione del Dipartimento i dati per l’elaborazione della pianiﬁcazione
-e per le verifiche necessarie.
-C. Contributi degli utenti
-1
+assistenza e cura a domicilio elencate all'art. 3 cpv. 2 della presente legge.
+2Gli altri percepiscono contributi unicamente per le prestazioni di cure deﬁnite all'art. 3 cpv. 2
+lett. a della presente legge.
+3I servizi d'appoggio riconosciuti percepiscono contributi per tutte le prestazioni di supporto di
+cui all'art. 4 della presente legge.
+4Il Consiglio di Stato stabilisce i requisiti e i criteri determinanti per la commisurazione del
+contributo.
+C. Requisiti per il finanziamento
+1Un contributo è concesso unicamente se le seguenti condizioni sono
 Art. 29
-Gli enti sussidiati sono tenuti a prelevare un contributo dall’utente.
-2
-Per le prestazioni di assistenza e cura a domicilio, il contributo è commisurato alle condizioni ﬁnanziarie
-(reddito e sostanza) dell’utente e delle persone viventi nella stessa comunità domestica ed è stabilito da un
-tariffario elaborato dagli enti sussidiati ed approvato dal Consiglio di Stato.
-3
-Per i redditi e la sostanza più elevati, il contributo può essere pari al costo della prestazione.
-4
-Al SACD è riservato il diritto di regresso nei confronti dei parenti tenuti all’obbligo di assistenza ai sensi del
-CCS.
-5
-La consulenza igienica, sanitaria e sociale in materia di maternità e infanzia in età prescolastica è gratuita.
-D. Verifica dei bilanci e preventivi
-1
+cumulativamente soddisfatte:
+a) il servizio è riconosciuto ai sensi dell'art. 11 della presente legge;
+b)
+il servizio oﬀre prestazioni conformi alla legge e a quanto stabilito dalla pianiﬁcazione e
+collabora alla realizzazione degli scopi della presente legge.
+2Il servizio ﬁnanziato mette a disposizione dell'autorità competente i dati per l'elaborazione
+della pianificazione e per le verifiche necessarie.
+D. Contributi degli utenti per i SACD
+1I SACD non prelevano alcun contributo dall'utente per le prestazioni ai sensi
 Art. 30
-Gli enti sussidiati devono sottoporre ogni anno al Consiglio di Stato, i conti d’esercizio, i bilanci
-patrimoniali e il preventivo d’esercizio dell’anno successivo.
-2
-Il Consiglio di Stato deﬁnisce le modalità e la documentazione richiesta e può ordinare le opportune
-verifiche e revisioni e dare istruzioni contabili.
-E. Restituzione del sussidio
+dell'art. 3 cpv. 2 lett. a della presente legge.
+2I SACD d'interesse pubblico prelevano un contributo dall'utente per gli aiuti di economia
+domestica (art. 3 cpv. 2 lett. b della presente legge).
+3
+
+3Il contributo è commisurato alle condizioni ﬁnanziarie (reddito e sostanza) dell'utente e delle
+
+persone viventi nella stessa comunità domestica ed è stabilito da un tariﬀario elaborato dai
+SACD ed approvato dal Consiglio di Stato; nel caso di aiuti di minima entità può essere
+prelevato un contributo minimo fisso.
+4Al SACD è riservato il diritto di regresso nei confronti dei parenti tenuti all'obbligo di
+assistenza ai sensi del CCS.
+5La consulenza igienica, sanitaria e sociale in materia di maternità e infanzia in età
+prescolastica è gratuita.
+E. Contributi degli utenti per i servizi d'appoggio
+1I servizi d'appoggio riconosciuti prelevano un contributo dall'utente per le
 Art. 31
-Per la restituzione del sussidio si applicano le norme previste dalla legge sui sussidi cantonali,
-del 22 giugno 1994.
-Capitolo II
-Spese per investimenti
-Ammontare dei sussidi
-[6] [7]
-Art. 32
-Per la costruzione, la ricostruzione, l’ampliamento, la ristrutturazione e l’acquisto di locali
-necessari per l’oﬀerta delle prestazioni di cui agli art. 3 e 4 il Cantone concede un sussidio ﬁno ad un
-massimo del 70%.
-Capitolo III
-Spese d’esercizio e di acquisto di attrezzature
-
-[8]
-
-I. SACD
-1. Principio
-[9] [10] 1
-Art. 33
-Il ﬁnanziamento del fabbisogno dei SACD riconosciuti ai sensi della legge è assicurato da
-tutte le entrate d’esercizio e dal contributo globale composto dalla partecipazione dello Stato da una parte e
-da quella dei Comuni dall’altra.
-2
-Il contributo globale è calcolato annualmente sulla base dei compiti attribuiti all’ente sussidiato mediante
-contratto di prestazione e della relativa attività e nel rispetto delle disposizioni legali e degli accordi tariﬀali
-vigenti.
-3
-Il contributo globale è fisso e rimane acquisito all’ente sussidiato. Esso viene versato a rate.
-4
-La determinazione del contributo globale e la stipulazione del contratto di prestazione è di competenza del
+prestazioni di supporto.
+2Il contributo è stabilito da un tariﬀario elaborato dal servizio d'appoggio ed è approvato dal
 Consiglio di Stato.
-2. Istanza di compensazione
-1
-
-[11] [12]
-1
-Art. 33a
-Il Consiglio di Stato, sentito il parere dei SACD, designa un’istanza di compensazione
-che riceve in pagamento i contributi del Cantone e dei Comuni e versa al SACD l’importo corrispondente al
-contributo globale stabilito dal Consiglio di Stato.
-2
-Ulteriori modalità di pagamento, in particolare quelle relative al versamento di acconti, sono stabilite dal
-regolamento.
-[13]
-3. Determinazione del contributo globale
-[14] [15] 1
+3Al servizio d'appoggio è riservato il diritto di regresso nei confronti dei parenti tenuti
+all'obbligo di assistenza ai sensi del CC.
+F. Verifica dei bilanci e preventivi
+1I servizi ﬁnanziati devono sottoporre ogni anno al Consiglio di Stato i conti
+Art. 32
+d'esercizio, i bilanci patrimoniali e il preventivo d'esercizio dell'anno successivo.
+2Il Consiglio di Stato stabilisce la documentazione necessaria e può ordinare le opportune
+verifiche e revisioni e dare istruzioni contabili.
+G. Restituzione del finanziamento
+Art. 33
+Per la restituzione del contributo e dell'aiuto diretto si applicano le norme previste
+dalla Legge sui sussidi cantonali del 22 giugno 1994.
+Capitolo secondo
+Spese per investimenti
+A. Servizi finanziati
 Art. 34
-Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto delle
-seguenti entrate:
-a) i contributi corrisposti dagli utenti secondo l’art. 29;
-b) le partecipazioni degli assicuratori malattia;
-c) le prestazioni assicurative particolari, quali quelle previste dalle leggi sull’AVS, sull’AI e sulle PC;
-[16]
-d) …
-e) ogni altro ricavo stabilito dal Regolamento.
-2 [17]
-…
-[18]
-4. Ripartizione del contributo globale
-[19] [20] 1
+Possono beneﬁciare di contributi per spese di investimenti unicamente i SACD
+d'interesse pubblico e i servizi d'appoggio riconosciuti.
+B. Ammontare dei finanziamenti
 Art. 35
-I Comuni si assumono complessivamente i quattro quinti della somma dei contributi
-globali di cui all’art. 34, ripartiti nella misura corrispondente ad una percentuale uniforme del loro gettito
-d’imposta cantonale.
-2
-Il quinto rimanente viene assunto dal Cantone.
-3 [21]
-…
-4 [22]
-…
-5
-I Comuni del comprensorio si ripartiscono inoltre l’eventuale disavanzo del SACD non coperto dalle
-riserve, se le spese che lo hanno determinato sono state approvate nell’ambito dei preventivi.
-II. Progetti specifici secondo l’art. 8 lett. c)
-[23] [24] 1
+Per la costruzione, la ricostruzione, l'ampliamento, la ristrutturazione e l'acquisto di
+locali necessari per l'oﬀerta delle prestazioni di cui agli art. 3 e 4 il Cantone concede un
+contributo fino ad un massimo del 70% delle spese riconosciute e documentabili.
+Capitolo terzo
+Spese d'esercizio e di acquisto di attrezzature
+Sezione I
+SACD
+A. Principio
+1Il ﬁnanziamento del fabbisogno dei SACD è assicurato da tutte le entrate
 Art. 36
-Il Cantone può partecipare al ﬁnanziamento di progetti speciﬁci o supplementari decisi da
-singoli enti per il proprio comprensorio in base all’art. 8 lett. c) con un contributo ﬁsso stabilito annualmente
-a preventivo dal Consiglio di Stato.
-2
-Il contributo ﬁsso non può superare il 25% dell’importo stanziato dai Comuni del comprensorio interessato
-per il progetto specifico; il Cantone sussidia unicamente progetti autorizzati nell’ambito della pianificazione.
-3
-Il ﬁnanziamento di questi progetti non può essere accollato ai servizi di altri comprensori senza il loro
-accordo.
-III. Servizi d’appoggio
-1. Principio
-[25] [26] 1
+d'esercizio e dal contributo globale composto dalla partecipazione dello Stato da una parte e
+da quella dei Comuni dall'altra.
+2Il contributo globale è calcolato annualmente sulla base dei compiti attribuiti al servizio
+finanziato e della relativa attività mediante contratto di prestazione.
+3La determinazione del contributo globale e la stipulazione del contratto di prestazione è di
+competenza del Consiglio di Stato.
+B. Istanza di compensazione
+1Il Consiglio di Stato designa un'istanza di compensazione che riceve in pagamento
 Art. 37
-Il ﬁnanziamento dei servizi d’appoggio necessari al conseguimento degli scopi della legge
-e coerenti con gli indirizzi della pianiﬁcazione cantonale è assicurato da tutte le entrate d’esercizio e dal
-contributo fisso composto dalla partecipazione dello Stato da una parte e da quella dei Comuni dall’altra.
-2
-Il contributo fisso è stabilito annualmente a preventivo mediante decisione del Consiglio di Stato.
-[27]
-2. Determinazione e ripartizione
-[28] [29] 1
+i contributi del Cantone e dei Comuni e versa ai SACD l'importo corrispondente al contributo
+globale stabilito dal Consiglio di Stato.
+2Ulteriori modalità di pagamento, in particolare quelle relative al versamento di acconti, sono
+stabilite dal Consiglio di Stato.
+C. Determinazione del contributo globale
 Art. 38
-Alla determinazione del contributo ﬁsso e alla ripartizione dello stesso tra Cantone e
-Comuni si applicano per analogia gli articoli 34 e 35.
-2
-Nel calcolare il contributo fisso il Consiglio di Stato tiene in particolare conto delle seguenti entrate:
-a) i contributi corrisposti dagli utenti secondo l’art. 29;
-b) eventuali sussidi federali;
-c) ogni altro ricavo stabilito dal Regolamento.
-Capitolo IV
-Sussidi particolari
-Sussidi particolari
-1
-Art. 39
-Il Cantone può sussidiare, nell’ambito dell’assistenza e cura a domicilio e nei limiti posti dall’art.
+Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto
+delle seguenti entrate:
+a) i contributi corrisposti dagli utenti secondo l'art. 30 della presente legge;
+b) le partecipazioni degli assicuratori malattia;
 
-26, le attività conformi alla pianiﬁcazione distribuite da enti pubblici o privati di interesse generale e senza
-scopo di lucro.
-2
-È comunque escluso un sussidiamento dell’attività individuale di assistenza e cura prestate direttamente
-presso l’abitazione dell’utente da parte di membri e operatori/trici di detti enti, oltre a quanto previsto agli art.
-15 cpv. 3 e 34 cpv. 3.
-3
-Il sussidio viene erogato nella forma del contributo ﬁsso e stabilito annualmente a preventivo dal Consiglio
-[30] [31]
-di Stato. Il contributo fisso non può superare il 75% delle spese preventivate.
-4
-Il regolamento d’applicazione stabilisce i requisiti e la procedura per l’ottenimento del sussidio.
-Capitolo V
-Aiuti diretti
-Aiuti diretti
-1Il Cantone concede gli aiuti diretti di cui all’art. 5.
+c)
+d)
+
+le prestazioni assicurative particolari;
+ogni altro ricavo stabilito dal Regolamento d'applicazione della presente legge.
+
+D. Ripartizione del contributo globale
+1I Comuni si assumono complessivamente i quattro quinti della somma dei
+Art. 39
+contributi globali di cui all'art. 38 della presente legge, ripartiti nella misura corrispondente ad
+una percentuale uniforme del loro gettito d'imposta cantonale.
+2Il quinto rimanente viene assunto dal Cantone.
+3Nel caso in cui si tratti di un SACD d'interesse pubblico, i Comuni del comprensorio si
+ripartiscono un eventuale disavanzo se questo deriva da prestazioni non contemplate dal
+contratto di prestazione e se le spese che l'hanno determinato sono state approvate
+nell'ambito del suo preventivo.
+Sezione II
+Progetti specifici
+A. Principio
+1Il Cantone può partecipare al ﬁnanziamento di progetti speciﬁci o supplementari
 Art. 40
-2Il sussidio ammonta ad un massimo del 75% delle spese riconosciute e documentabili.
+decisi da singoli enti per il proprio comprensorio in base all'art. 10 lett. c) della presente legge
+con un contributo fisso stabilito annualmente a preventivo dal Consiglio di Stato.
+2Il contributo ﬁsso non può superare il 25% dell'importo stanziato dai Comuni del
+comprensorio interessato per il progetto speciﬁco; il Cantone ﬁnanzia unicamente progetti
+conformi alla pianificazione.
+3Il ﬁnanziamento di questi progetti non può essere accollato ai servizi di altri comprensori
+senza il loro accordo.
+Sezione III
+Servizi d'appoggio
+A. Principio
+1Il ﬁnanziamento dei servizi d'appoggio necessari al conseguimento degli scopi
+Art. 41
+della legge e coerenti con gli indirizzi della pianiﬁcazione cantonale è assicurato da tutte le
+entrate d'esercizio e dal contributo ﬁsso composto dalla partecipazione del Cantone da una
+parte e da quella dei Comuni dall'altra.
+2Il contributo ﬁsso è stabilito annualmente a preventivo mediante decisione del Consiglio di
+Stato.
+B. Determinazione e ripartizione
+1Alla determinazione del contributo ﬁsso e alla ripartizione dello stesso tra Cantone
+Art. 42
+e Comuni si applicano per analogia gli art. 38 e 39 della presente legge.
+2Nel calcolare il contributo ﬁsso il Consiglio di Stato tiene in particolare conto delle seguenti
+entrate:
+a) i contributi corrisposti dagli utenti secondo l'art. 31 della presente legge;
+b) eventuali finanziamenti federali;
+c)
+i costi funzionali al perseguimento degli scopi previsti dalle disposizioni della presente
+legge e del suo regolamento d'applicazione, secondo criteri ritenuti dall'autorità
+competente.
+Capitolo quarto
+Finanziamenti particolari
+Finanziamenti particolari
+1Il Cantone può ﬁnanziare, nell'ambito dell'assistenza e cura a domicilio e nei limiti
+Art. 43
+posti dall'art. 27 della presente legge, le attività conformi alla pianiﬁcazione erogate da enti
+pubblici o privati d'interesse pubblico e senza scopo di lucro.
+2È comunque escluso un ﬁnanziamento dell'attività individuale di assistenza e cura prestate
+direttamente presso l'abitazione dell'utente da parte di membri e operatori/trici di detti enti,
+oltre a quanto previsto all'art. 21 cpv. 2 della presente legge.
+3Il ﬁnanziamento viene erogato nella forma del contributo ﬁsso e stabilito annualmente a
+preventivo dal Consiglio di Stato. Il contributo ﬁsso non può superare il 75% delle spese
+preventivate.
+4Il Consiglio di Stato stabilisce i requisiti necessari per l'ottenimento del ﬁnanziamento e la
+procedura da seguire.
+Capitolo quinto
+
+Aiuti diretti
+Aiuti diretti
+1L'aiuto diretto è concesso unicamente alle persone domiciliate o dimoranti nel
+Art. 44
+Cantone da almeno tre anni che adempiono precisi requisiti inerenti alla loro situazione
+ﬁnanziaria. Tale aiuto è commisurato alla situazione ﬁnanziaria degli utenti e al loro grado di
+dipendenza.
+2L'aiuto diretto per la rimozione di barriere architettoniche può essere concesso per spese
+superiori a fr. 3'000.-. Tale aiuto ammonta ad un importo massimo di fr. 40'000.-.
+3L'aiuto diretto di sostegno al mantenimento a domicilio e per la rimozione di barriere
+architettoniche ammonta al massimo al 75% delle spese riconosciute e documentabili.
+4Il Consiglio di Stato stabilisce l'inizio, la sospensione, la ﬁne, le modalità di commisurazione
+nonché la restituzione dell'aiuto diretto; deﬁnisce inoltre i criteri per la valutazione del grado
+di dipendenza.
 TITOLO IV
 Rimedi di diritto
-A. In materia di pianificazione
-1La pianiﬁcazione degli interventi di assistenza e cura a domicilio è adottata dal Consiglio di
-Art. 41
-Stato e intimata a tutti i Comuni del Cantone.
-2Contro i contenuti e le modalità di adozione della pianiﬁcazione, i Comuni, singolarmente o collettivamente,
-hanno facoltà di ricorso al Gran Consiglio nel termine di 30 giorni. Le decisioni del Gran Consiglio sono
-definitive.
-3La procedura è regolata dalla Legge di procedura per le cause amministrative del 19 aprile 1966.
-B. Contro le decisioni del Dipartimento e dei SACD
-[32]
-Art. 42
-Contro le decisioni del Dipartimento e del SACD è dato ricorso al Consiglio di Stato, le cui
-decisioni sono impugnabili davanti al Tribunale cantonale amministrativo.
+A. In ambito di riconoscimento
+Art. 45
+Contro le decisioni concernenti il riconoscimento dei servizi ambulatoriali e dei
+servizi d'appoggio è data facoltà di ricorso al Tribunale cantonale amministrativo secondo
+quanto previsto dalla Legge di procedura per le cause amministrative del 19 aprile 1966.
+B. In ambito di finanziamento
+1Contro le decisioni concernenti il ﬁnanziamento è data facoltà di reclamo
+Art. 46
+all'autorità che ha emesso la decisione nel termine di 30 giorni; il reclamo deve essere
+presentato per iscritto e motivato. La procedura di reclamo è gratuita.
+2Contro le decisioni su reclamo è dato ricorso al Consiglio di Stato nel termine di 15 giorni, le
+cui decisioni sono impugnabili davanti al Tribunale cantonale amministrativo nel termine di 15
+giorni, secondo quanto previsto dalla Legge di procedura per le cause amministrative del 19
+aprile 1966.
+C. In ambito di prestazioni
+1Contro le decisioni concernenti l'erogazione delle prestazioni di assistenza e cura
+Art. 47
+a domicilio ﬁnanziate ai sensi della presente legge è dato ricorso al Dipartimento nel termine
+di 15 giorni.
+2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato nel termine di 15
+giorni, le cui decisioni sono impugnabili davanti al Tribunale cantonale amministrativo nel
+termine di 15 giorni, secondo quanto previsto dalla Legge di procedura per le cause
+amministrative.
 TITOLO V
 Disposizioni transitorie e finali
-A. Disposizioni abrogate
-Art. 43
-Con l’entrata in vigore di questa legge sono abrogate le seguenti norme:
-gli articoli 12 e 13 della Legge per la protezione della maternità, dell’infanzia, della fanciullezza e
-dell’adolescenza del 15 gennaio 1963;
-gli articoli 7 cpv. 1 lett. e), 7 cpv. 2 e 14 della Legge sull’integrazione sociale e professionale degli
-invalidi del 14 marzo 1979;
-gli art. 2 lett. d) e f), 3 e 7 della Legge concernente il promovimento, il coordinamento ed il
-sussidiamento delle attività sociali a favore delle persone anziane del 25 giugno 1973.
-B. Disposizioni transitorie
-1Il Consiglio di Stato stabilisce il termine entro il quale i Servizi di aiuto domiciliare attualmente
-Art. 44
-esistenti devono conformarsi alla nuova legge per potere beneficiare del sussidiamento.
-2In deroga alla Legge sul consorziamento dei Comuni, il Consiglio di Stato può sciogliere con decreto
-governativo i Consorzi esistenti al momento dell’entrata in vigore della presente legge.
-3In caso di scioglimento del rapporto di impiego per mancata conferma o soppressione della funzione dovuti
-alla riorganizzazione dei Servizi secondo i comprensori stabiliti in base all’art. 9 della presente legge e di
-conseguente riassunzione presso uno dei SACD costituiti, decade il diritto del personale a indennità
-d’uscita o rendite dovute alla mancata conferma o alla soppressione della funzione. Ciò vale anche in caso
-di ingiustiﬁcato riﬁuto di un posto di lavoro oﬀerto dai nuovi SACD o di ingiustiﬁcata mancata partecipazione
-al relativo concorso.
-C. Valutazione legislativa
-[33]
-Art. 45
-Ogni quattro anni, il Consiglio di Stato sottopone al Gran Consiglio un rapporto di valutazione
-dei risultati dell’attività degli enti sussidiati e delle conseguenze sulle finanze comunali.
-D. Entrata in vigore
+A. Norma transitoria
+Art. 48
+I SACD che beneﬁciano per la prima volta di un ﬁnanziamento delle prestazioni
+enunciate all'art. 3 cpv. 2 lettera a della presente legge devono adeguarsi entro un termine
+stabilito dal Consiglio di Stato ai requisiti per ottenere il ﬁnanziamento (art. 29 della presente
+legge).
+B. Norma abrogativa
+Art. 49
+La Legge sull'assistenza e cura a domicilio del 16 dicembre 1997 è abrogata.
+C. Entrata in vigore
+1Decorsi i termini per l'esercizio del diritto di referendum, la presente legge è
+Art. 50
+pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne stabilisce l'entrata in vigore.[1]
+Pubblicata nel BU 2011, 60.
 
-1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge, unitamente al suo
-Art. 46
-allegato, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore. [34]
-
-Pubblicata nel BU 1999, 25.
-
-[1]
-[2]
-[3]
-[4]
-[5]
-[6]
-[7]
-[8]
-[9]
-
-Art. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 574.
-Lett. modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-Cpv. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-Titolo modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-
-[10]
-[11]
-[12]
-[13]
-[14]
-[15]
-[16]
-[17]
-[18]
-[19]
-257.
-[20]
-[21]
-[22]
-[23]
-[24]
-[25]
-[26]
-[27]
-[28]
-[29]
-[30]
-[31]
-[32]
-
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-Art. introdotto dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-Lett. abrogata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-Cpv. abrogato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Art. modiﬁcato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedente modiﬁca: BU 2001,
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-Cpv. abrogato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-Cpv. abrogato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-Cpv. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
-
-[33]
-[34]
-
-Errata corrige: BU 2000, 76.
-Entrata in vigore: 5 febbraio 1999 - BU 1999, 25; BU 1999, 35.
+[1] Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
