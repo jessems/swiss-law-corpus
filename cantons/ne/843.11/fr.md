@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "843.11"
 title: "Décret concernant l'encouragement à la transformation et à la modernisation de logements anciens (deuxième action)"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/62759/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11892"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ et à la modernisation de logements anciens
 (deuxième action)
 
 Etat au
-31 mai 2005
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat
@@ -37,7 +38,9 @@ Cette deuxième action a également pour but de maintenir les loyers à un
 montant raisonnable.
 Crédit
 
-Art. 2 1Pour cette deuxième action, qui fait suite à celle du décret du 23
+1
+
+Art. 2 Pour cette deuxième action, qui fait suite à celle du décret du 23
 février 19761), l'Etat met à disposition un crédit de 180.000 francs par an,
 inscrit au budget.
 2
@@ -47,7 +50,9 @@ mais seules les demandes d'aide présentées dans les cinq ans qui suivent
 l'entrée en vigueur du présent décret seront prises en considération.
 Participations
 
-Art. 3 1La participation de l'Etat correspond au tiers de l'intérêt du capital
+1
+
+Art. 3 La participation de l'Etat correspond au tiers de l'intérêt du capital
 investi.
 2
 
@@ -63,7 +68,9 @@ L'action ne peut avoir lieu qu'avec l'accord des trois parties.
 
 Transformations
 
-Art. 4 1Les transformations doivent répondre aux critères d'hygiène et de
+1
+
+Art. 4 Les transformations doivent répondre aux critères d'hygiène et de
 confort d'aujourd'hui. En revanche, l'entretien des immeubles est exclu de
 l'action. Les travaux devront commencer dans le délai fixé par la commission
 et seront achevés dans un temps convenable.
@@ -83,7 +90,9 @@ RSN 843.10
 1
 
 843.11
-alinéa 3, de la loi sur les constructions du 12 février 19572), le coût maximum
+2)
+
+alinéa 3, de la loi sur les constructions du 12 février 1957 , le coût maximum
 par logement pourra s'élever à 60.000 francs si l'augmentation du coût est due
 à cette protection.
 Maisons locatives
@@ -128,10 +137,13 @@ travaux de la commission par deux représentants.
 
 Recours
 
-Art. 104) Les décisions prises par le département peuvent faire l'objet d'un
-recours au Tribunal administratif, conformément à la loi sur la procédure et la
-juridiction administratives.
+Art. 104) 1La procédure est régie par la loi sur la procédure et la juridiction
+5).
+administratives (LPJA), du 27 juin 1979
+2
 
+Les décisions du département peuvent faire l'objet d'un recours au Tribunal
+cantonal, conformément à la LPJA.
 Exécution
 
 Art. 11 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
@@ -143,9 +155,15 @@ Décret promulgué par le Conseil d'Etat le 6 décembre 1977.
 3)
 4)
 
+5)
+
 2
 
 RLN II 638; actuellement L du 25 mars 1996 (RSN 720.0)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Teneur selon L du 27 juin 1979, avec effet au 1er juillet 1980 (RLN VII 356) et L du 25 janvier
-2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+er
+Teneur selon L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VII 356), L du 25 janvier
+2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 2 novembre 2010 (FO 2010 N° 45)
+er
+avec effet au 1 janvier 2011
+RSN 152.130
