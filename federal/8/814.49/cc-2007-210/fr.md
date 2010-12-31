@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/210"
 title: "Ordonnance du 28 février 2007 sur la protection contre les nuisances sonores et les rayons laser lors de manifestations (Ordonnance son et laser, OSLa)"
 short: "OSLa"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/210/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-210-20070501-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/210/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-210-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et les rayons laser lors de manifestations
 814.49
 
 (Ordonnance son et laser, OSLa)
-du 28 février 2007 (Etat le 1er mai 2007)
+du 28 février 2007 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 13, al. 1, et 39, al. 1, de la loi du 7 octobre 1983 sur la protection
@@ -448,8 +448,8 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 
 Son et laser
 
-Annexe
-(art. 6, let. e, 7, al. 2, art. 9, 14, al. 2)
+Annexe9
+(art. 6, let. e, 7, al. 2, 9 et 14, al. 2)
 
 Méthodes de mesure et de calcul et exigences relatives
 aux instruments de mesure
@@ -492,6 +492,9 @@ Enregistrement du niveau sonore
 
 L’enregistrement du niveau sonore au sens de l’art. 7, al. 2, let. b, doit respecter les
 exigences suivantes:
+
+9
+
 a.
 
 le niveau Leq doit être enregistré toutes les cinq minutes au moins pendant
@@ -501,6 +504,10 @@ b.
 
 les données de la surveillance sonore doivent être enregistrées sous forme
 électronique.
+
+Mise à jour selon le ch. I 2 de l'O du 8 sept. 2010 portant modification de certaines
+dispositions concernant les instruments de mesure des émissions sonores, en vigueur
+depuis le 1er janv. 2011 (RO 2010 4489).
 
 7
 
@@ -535,7 +542,7 @@ d.
 la différence de niveau sonore entre la table de mixage (lieu de mesure) et le
 lieu de détermination selon le ch. 1.1, al. 1, est établie à l’aide d’un signal
 défini à bande large (bruit rose/simulation de bruit à l’aide d’un programme
-selon la norme CEI-60268-19) ou d’une autre méthode de calcul équivalente;
+selon la norme CEI-60268-110) ou d’une autre méthode de calcul équivalente;
 
 e.
 
@@ -560,7 +567,7 @@ Instruments de mesure des organisateurs
 
 Les instruments de mesure des organisateurs doivent respecter les conditions suivantes:
 
-9
+10
 
 8
 
@@ -587,10 +594,11 @@ Son et laser
 
 Instruments de mesure des autorités d’exécution
 
-1 Pour mesurer les immissions sonores (art. 14. al. 2), les autorités d’exécution font
+1 Les instruments de mesure utilisés par les autorités d’exécution pour mesurer les
 
-usage d’instruments de mesure et d’étalonnage attestés par l’Office fédéral de métrologie (METAS) au sens de l’annexe 5, ch. 1, de l’ordonnance du 15 février 2006 sur
-les instruments de mesure10 et approuvés par un organisme habilité par cet office.
+immissions sonores (art. 14, al. 2) sont soumis aux dispositions de l’ordonnance du
+15 février 2006 sur les instruments de mesure11 et aux dispositions d’exécution
+correspondantes du Département fédéral de justice et police.
 2 Les instruments de mesure sont attestés lorsqu’ils:
 
 a.
@@ -605,7 +613,7 @@ c.
 
 correspondent à l’état actuel de la technique, en particulier tel que précisé
 dans les recommandations de la Commission Electrotechnique Internationale
-(CEI) 11 pour les appareils de la classe 1.
+(CEI) 12 pour les appareils de la classe 1.
 
 3 Pour être approuvés, les instruments d’étalonnage doivent correspondre à l’état
 actuel de la technique, en particulier tel que précisé dans les recommandations de la
@@ -616,8 +624,8 @@ appareils de mesure et d’étalonnage doivent être vérifiés par le METAS ou 
 organisme de vérification habilité.
 5 Avant chaque série de mesures, les instruments seront étalonnés.
 
-10
 11
+12
 
 RS 941.210
 CEI 61672-1, édition 2002, Electroacoustique – Sonomètres. Partie 1: Spécifications.
