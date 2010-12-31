@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Loi du 26 juin 1998 sur l'énergie (LEne)"
 short: "LEne"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20090101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’énergie
 730.0
 
 (LEne)
-du 26 juin 1998 (Etat le 1er janvier 2009)
+du 26 juin 1998 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24septies et 24octies de la constitution1,
@@ -58,9 +58,6 @@ hauteur de 10 %.3
 
 être augmentée, d’ici à 2030, de 2000 GWh au moins par rapport à la production de
 l’an 2000.4
-5 La consommation finale d’énergie des ménages doit être stabilisée d’ici à 2030 au
-
-niveau qu’elle aura lors de l’entrée en vigueur de la présente disposition.5
 
 RO 1999 197
 1
@@ -69,13 +66,12 @@ RO 1999 197
 FF 1996 IV 1012
 3
 Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775;
+FF 2005 1493).
 4
 Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
-5
-Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775;
+FF 2005 1493).
 
 1
 
@@ -83,6 +79,9 @@ Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisi
 
 Energie
 
+5 La consommation finale d’énergie des ménages doit être stabilisée d’ici à 2030 au
+
+niveau qu’elle aura lors de l’entrée en vigueur de la présente disposition.5
 Art. 2
 
 Collaboration avec les cantons, les milieux économiques et d’autres
@@ -145,11 +144,16 @@ les consommateurs auxquels ils sont imputables.
 de la technique et de l’exploitation et si elles sont économiquement supportables.
 Les intérêts publics prépondérants doivent être préservés.
 
+5
+
 6
 7
 
 2
 
+Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775;
+FF 2005 1493).
 RS 251
 RS 946.51
 
@@ -217,9 +221,8 @@ b.
 les possibilités d’utiliser judicieusement les rejets de chaleur.
 
 Anciennement art. 5bis. Introduit par le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur
-l’énergie nucléaire (RS 732.1). Nouvelle teneur selon le ch. 2 de l’annexe à la loi du
-23 mars 2007 sur l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009
-(RS 734.7).
+l’énergie nucléaire (RO 2004 4719; FF 2001 2529). Nouvelle teneur selon le ch. 2 de
+l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775; FF 2005 1493).
 
 3
 
@@ -280,20 +283,23 @@ réseau et de rétribuer toute l’électricité produite dans des installations
 situées dans leur zone de desserte, adaptées au site concerné et utilisant l’énergie
 solaire, l’énergie géothermique, l’énergie éolienne, l’énergie hydraulique jusqu’à
 une puissance de 10 MW, ainsi que la biomasse et les déchets provenant de la biomasse. Sont considérées comme nouvelles les installations mises en service, notablement agrandies ou rénovées après le 1er janvier 2006.
-
 9
+
 10
+
 11
 
 4
 
 Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775;
+FF 2005 1493).
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 mars 2007 sur
-l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
+l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425
+6827, 2008 45 775; FF 2005 1493).
 Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009, à l’exception des al. 2 et 3 qui entrent en
-vigueur le 1er mai 2008 (RS 734.7).
+vigueur le 1er mai 2008 (RO 2007 3425 6827, 2008 45 775; FF 2005 1493).
 
 730.0
 
@@ -373,7 +379,8 @@ de la plus-value écologique de cette électricité.
 12
 
 Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775;
+FF 2005 1493).
 
 5
 
@@ -443,7 +450,8 @@ ont été convenues ne sont pas respectées, le Conseil fédéral peut prescrire
 6
 
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 mars 2007 sur
-l’approvisionnement en électricité, en vigueur depuis le 1er avril 2008 (RS 734.7)
+l’approvisionnement en électricité, en vigueur depuis le 1er avril 2008 (RO 2007 3425
+6827, 2008 45 775; FF 2005 1493)
 
 730.0
 
@@ -478,10 +486,6 @@ normes de consommation. Ils tiennent compte de l’état de la technique et évi
 créer des entraves techniques au commerce non justifiées.15
 3 Les cantons édictent notamment des dispositions concernant:
 
-14
-15
-16
-
 a.
 
 la part maximale d’énergies non renouvelables destinée au chauffage et à
@@ -500,12 +504,30 @@ d.
 
 le décompte individuel des frais de chauffage et d’eau chaude pour les nouvelles constructions et les rénovations d’envergure.16
 
+4 Les cantons édictent des prescriptions uniformes sur l’indication de la consomma-
+
+tion d’énergie des bâtiments (certificat énergétique des bâtiments). Ils peuvent
+décider que le certificat énergétique des bâtiments est obligatoire sur leur territoire
+et, le cas échéant, dans quelles circonstances.17
+14
+
+15
+
+16
+
+17
+
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 mars 2007 sur
-l’approvisionnement en électricité, en vigueur depuis le 1er avril 2008 (RS 734.7)
+l’approvisionnement en électricité, en vigueur depuis le 1er avril 2008 (RO 2007 3425
+6827, 2008 45 775; FF 2005 1493)
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 mars 2007 sur
-l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7)
+l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425
+6827, 2008 45 775; FF 2005 1493)
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 mars 2007 sur
-l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7)
+l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425
+6827, 2008 45 775; FF 2005 1493)
+Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5065; FF 2009 4781).
 
 7
 
@@ -602,24 +624,63 @@ financière destinée à un objet spécifique, celle-ci revêt en général la f
 bénéfice est réalisé, elles seront remboursées en fonction du montant du produit.
 3 Pour les aides financières au titre des art. 12, al. 2, et 13, sont réputés coûts pris en
 
-compte les frais non amortis qui dépassent les coûts des techniques conventionnelles. Sont prises en compte pour les autres aides financières les dépenses
-effectives absolument nécessaires à l’exécution correcte de la tâche correspondante.
+compte les frais non amortis qui dépassent les coûts des techniques conventionnelles
+et, en cas d’assainissement énergétique des bâtiments, les investissements qui dépassent les coûts des techniques conventionnelles.18 Sont prises en compte pour les
+autres aides financières les dépenses effectives absolument nécessaires à l’exécution
+correcte de la tâche correspondante.
 4 A titre exceptionnel, les aides financières prévues à l’al. 2 peuvent atteindre 60 %
 
 des coûts pris en compte. La dérogation est fonction de la qualité du projet concerné,
 des intérêts particuliers de la Confédération et de la situation financière du bénéficiaire de l’aide.
-5 Lorsqu’elle établit le budget, l’Assemblée fédérale fixe le montant maximal des
+5 ...19
 
-contributions au titre des art. 10, al. 2, et 11 à 13 qui peuvent être allouées pendant
-l’exercice.
+Art. 14a20
+
+Contributions globales pour les programmes relevant
+des art. 10 et 11
+
+1 La Confédération peut verser des contributions globales annuelles aux cantons
+
+pour les programmes relevant des art. 10 et 11, en particulier si ceux-ci sont destinés
+à promouvoir l’utilisation économe et rationnelle de l’énergie.
+2 Le Conseil fédéral fixe en particulier:
+
+a.
+
+les mesures pouvant faire l’objet d’une contribution globale;
+
+b.
+
+les conditions de versement et les critères d’octroi de la contribution.
+
 Art. 15
 
-Contributions globales
+Contributions globales pour les programmes relevant de l'art. 1321
 
 1 En vue d’agir sur l’utilisation de l’énergie ainsi que sur la récupération des rejets
 
 de chaleur (art. 13), la Confédération peut allouer aux cantons un montant global
 annuel. Elle ne soutient des projets isolés dans ce domaine qu’à titre exceptionnel.
+18
+19
+20
+21
+
+Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5065; FF 2009 4781).
+Abrogé par le ch. I de la LF du 18 juin 2010, avec effet au 1er janv. 2011
+(RO 2010 5065; FF 2009 4781).
+Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5065; FF 2009 4781).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5065; FF 2009 4781).
+
+9
+
+730.0
+
+Energie
+
 2 Des montants globaux sont accordés aux cantons qui ont mis sur pied leurs propres
 
 programmes d’encouragement des mesures favorisant l’utilisation économe et
@@ -636,14 +697,7 @@ de l’efficacité du programme et de ses effets, ainsi que de l’usage fait de
 
 fédération. L’office peut toutefois accepter leur report sur le programme de l’année
 suivante.
-
-9
-
-730.0
-
-Energie
-
-Art. 15a17
+Art. 15a22
 
 Couverture des risques
 
@@ -654,13 +708,48 @@ des cautions à hauteur de 50 % au plus des frais d’investissement de ces inst
 2 Le Conseil fédéral règle les modalités. Il peut notamment fixer des exigences
 
 minimales auxquelles doivent répondre les installations visées à l’al. 1.
-Art. 15b18
+Art. 15abis23
+
+Indemnisation du concessionnaire
+
+1 En accord avec l’Office fédéral de l’environnement et le canton concerné et après
+
+consultation du concessionnaire, la société nationale du réseau de transport rembourse au concessionnaire la totalité des coûts des mesures prises en vertu de
+l’art. 83a de la loi fédérale du 24 janvier 1991 sur la protection des eaux24 ou selon
+l’art. 10 de la loi fédérale du 21 juin 1991 sur la pêche25.
+2 Le Conseil fédéral règle les modalités.
+
+Art. 15b26
 
 Supplément sur les coûts de transport des réseaux à haute tension
 
 1 La société nationale du réseau de transport perçoit un supplément sur les coûts de
 
 transport des réseaux à haute tension pour financer:
+22
+
+23
+24
+25
+26
+
+10
+
+Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775;
+FF 2005 1493).
+Introduit par le ch. II 2 de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le
+1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+RS 814.20
+RS 923.0
+Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775;
+FF 2005 1493).
+
+730.0
+
+Loi
+
 a.
 
 les coûts non couverts par les prix du marché qui sont supportés par les gestionnaires de réseau pour la prise en charge d’électricité au sens des art. 7a,
@@ -674,8 +763,9 @@ les coûts des appels d’offres publics concernant les mesures d’efficacité
 c.
 
 les pertes éventuelles résultant de cautions accordées en vertu de l’art. 15a,
-al. 1.
+al. 1;
 
+d.27 l’indemnisation du concessionnaire au sens de l’art. 15abis.
 2 La société nationale peut reporter le supplément sur les gestionnaires de réseau
 
 situés en aval, qui peuvent eux-mêmes le reporter sur les consommateurs finaux.
@@ -685,38 +775,46 @@ finaux dont ces coûts représentent plus de 10 % de la valeur ajoutée brute. L
 Conseil fédéral peut aussi, dans les cas de rigueur, prévoir un taux maximal pour les
 autres consommateurs finaux, si leur compétitivité devait être fortement entravée par
 ce supplément.
-4 Le
+4 Le produit du supplément ne doit pas dépasser 1 centime par kWh de la consom-
 
-produit du supplément ne doit pas dépasser 0,6 centime par kWh de la
-consommation finale annuelle, dont 0,5 centime au moins est affecté aux énergies
-renouvelables visées à l’art. 7a. La somme des cautions en cours et des pertes résultant de cautions reportées sur les coûts de transport des réseaux à haute tension ne
-doit pas dépasser 150 millions de francs.
-
+mation finale annuelle, dont 0,1 centime au plus est affecté à l’indemnisation du
+concessionnaire au sens de l’art. 15abis. La somme des cautions en cours et des
+pertes résultant de cautions reportées sur les coûts de transport des réseaux à haute
+tension ne doit pas dépasser 150 millions de francs. Le Conseil fédéral adapte graduellement le montant du supplément en tenant compte de la rentabilité et du potentiel des technologies.28
 5 La société nationale peut constituer un fonds alimenté en fonction des besoins par
 
 le supplément sur les coûts de transport des réseaux à haute tension.
 
-17
-18
-
-10
-
-Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
-Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
-
-730.0
-
-Loi
-
-Chapitre 4a19
+Chapitre 4a29
 
 Conventions internationales
 
 Art. 15c
 Sous réserve de l’art. 7a, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration20, le Conseil fédéral peut passer des conventions internationales entrant dans le champ d’application de la présente loi.
+du gouvernement et de l’administration30, le Conseil fédéral peut passer des conventions internationales entrant dans le champ d’application de la présente loi.
+
+27
+28
+
+29
+
+30
+
+Introduite par le ch. II 2 de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le
+1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5061; FF 2009 1019 1045, 2010 321). Voir l'art. 28c de la
+présente loi.
+Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775;
+FF 2005 1493).
+RS 172.010
+
+11
+
+730.0
+
+Energie
 
 Chapitre 5
 
@@ -742,10 +840,6 @@ Tâches confiées à des organisations économiques
 1 Le Conseil fédéral peut confier à des organisations économiques notamment les
 
 tâches suivantes:
-
-19
-20
-
 a.
 
 convenir des indications relatives à la consommation d’énergie des installations, véhicules et appareils produits en série, dont la formulation doit être
@@ -777,16 +871,6 @@ servir d’intermédiaire, notamment par l’information, les conseils et le cau
 production peu polluante ainsi qu’à l’utilisation économe et rationnelle
 d’énergie;
 
-Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
-RS 172.010
-
-11
-
-730.0
-
-Energie
-
 g.
 
 convenir des objectifs concernant l’évolution de la consommation d’énergie
@@ -805,6 +889,13 @@ Mandat de prestation et surveillance exercée par les pouvoirs publics
 1 Après avoir entendu les cantons, le département convient notamment des points
 
 suivants avec les organisations concernées:
+
+12
+
+730.0
+
+Loi
+
 a.
 
 les objectifs des tâches et les principes qui les régissent;
@@ -829,7 +920,7 @@ Exécution par les cantons
 
 1 Les cantons exécutent les art. 6 et 9; la Confédération les soutient dans cette
 
-tâche.21 Dans la mesure où une loi fédérale confie la mise en œuvre d’un domaine à
+tâche.31 Dans la mesure où une loi fédérale confie la mise en œuvre d’un domaine à
 une autorité fédérale, celle-ci applique également les dispositions de la présente loi
 qui s’y rapportent.
 2 Les cantons informent régulièrement le département des mesures prises.
@@ -847,22 +938,7 @@ sente loi et leur contribution aux objectifs fixés à l’art. 1.
 présente loi et fait rapport à l’Assemblée fédérale sur les résultats obtenus et sur la
 situation dans l’optique des objectifs mentionnés à l’art. 1. S’il apparaît que ceux-ci
 ne peuvent pas être atteints, il propose simultanément les mesures supplémentaires
-requises.22
-
-21
-22
-
-12
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 mars 2007 sur
-l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 mars 2007 sur
-l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
-
-730.0
-
-Loi
-
+requises.32
 Art. 21
 
 Obligation de renseigner
@@ -874,7 +950,24 @@ renseignements requis pour préparer et réaliser les mesures ainsi que pour en 
 2 Les personnes concernées fournissent les documents nécessaires aux autorités et
 
 leur garantissent l’accès à leurs installations pendant les heures de travail normales.
+
+31
+
+32
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 mars 2007 sur
+l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425
+6827, 2008 45 775; FF 2005 1493).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 23 mars 2007 sur
+l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425
+6827, 2008 45 775; FF 2005 1493).
+
+13
+
+730.0
 Art. 22
+
+Energie
 
 Traitement de données personnelles
 
@@ -913,27 +1006,14 @@ Voies de recours
 
 1 La procédure et les voies de recours sont régies par les dispositions générales de la
 
-procédure fédérale.23
+procédure fédérale.33
 1bis Les litiges portant sur les conditions de raccordement des installations productri-
 
 ces d’énergie et les suppléments sur les coûts de transport (art. 7, 7a, 15b et 28a)
-relèvent de la Commission de l’électricité.24
+relèvent de la Commission de l’électricité.34
 2 Les litiges portant sur le décompte des frais de chauffage et d’eau chaude (art. 9,
 al. 3) relèvent des tribunaux civils. Dans les litiges entre bailleurs et locataires, la
 procédure de contestation est régie par le droit du bail.
-23
-24
-
-Nouvelle teneur selon le ch. 69 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
-
-13
-
-730.0
-
-Energie
 
 Art. 26
 
@@ -942,6 +1022,24 @@ Recours des autorités
 L’office est habilité à faire usage des voies de recours prévues par le droit fédéral
 pour s’opposer à des décisions des autorités cantonales prises en exécution de la
 présente loi et de ses dispositions d’application.
+
+33
+
+34
+
+14
+
+Nouvelle teneur selon le ch. 69 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
+FF 2001 4000).
+Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775;
+FF 2005 1493).
+
+730.0
+
+Loi
+
 Art. 27
 
 Expropriation
@@ -956,7 +1054,7 @@ tiers.
 2 Les
 
 cantons peuvent déclarer applicable la loi fédérale du 20 juin 1930 sur
-l’expropriation25. Ils prévoient que:
+l’expropriation35. Ils prévoient que:
 a.
 
 le gouvernement cantonal tranche les points litigieux qui n’ont pas été réglés
@@ -972,44 +1070,30 @@ cantons, le droit fédéral en matière d’expropriation est applicable.
 
 Chapitre 7
 
-Disposition pénale26
+Disposition pénale36
 
 Art. 28
 1 Sera puni de l’emprisonnement ou d’une amende de 40 000 francs au plus qui-
 
-conque aura, intentionnellement:27
+conque aura, intentionnellement:37
 a.
 
 enfreint les dispositions relatives aux installations, aux véhicules et aux
 appareils prévues à l’art. 8;
 
-abis.28 enfreint les dispositions relatives au marquage distinctif de l’électricité
+abis.38 enfreint les dispositions relatives au marquage distinctif de l’électricité
 (art. 5a);
+
+35
+36
+
+37
+38
+
 b.
-
-25
-26
-
-27
-28
-
-14
 
 refusé de donner les informations demandées par l’autorité en vertu de
 l’art. 21 ou aura fourni des renseignements erronés;
-
-RS 711
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie
-nucléaire, en vigueur depuis le 1er janv. 2005 (RS 732.1).
-Introduite par le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire,
-en vigueur depuis le 1er janv. 2005 (RS 732.1).
-
-730.0
-
-Loi
 
 c.
 
@@ -1017,17 +1101,33 @@ enfreint une disposition d’exécution dont la violation est déclarée punissa
 ou aura contrevenu à une décision à lui signifiée sous la menace de la peine
 prévue dans le présent art.
 
+RS 711
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999
+1787).
+Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er janv. 2005 (RO 2004 4719; FF 2001 2529).
+Introduite par le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire,
+en vigueur depuis le 1er janv. 2005 (RO 2004 4719; FF 2001 2529).
+
+15
+
+730.0
+
+Energie
+
 2 Si l’auteur agit par négligence, il sera puni d’une amende jusqu’à 10 000 francs.
 3 Les infractions commises contre la présente loi sont poursuivies et jugées confor-
 
-mément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif29.
+mément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif39.
 L’autorité compétente est l’office.
 
 Chapitre 8
 
 Dispositions finales
 
-Art. 28a30
+Art. 28a40
 
 Dispositions transitoires relatives à la modification du 23 mars 2007
 
@@ -1035,7 +1135,7 @@ Dispositions transitoires relatives à la modification du 23 mars 2007
 
 pendants pour la reprise d’électricité produite par des installations utilisant des
 énergies renouvelables, les conditions de raccordement au sens de l’art. 7 dans sa
-version du 26 juin 199831 sont applicables jusqu’au 31 décembre 2035 pour les
+version du 26 juin 199841 sont applicables jusqu’au 31 décembre 2035 pour les
 installations hydroélectriques et jusqu’au 31 décembre 2025 pour toutes les autres
 installations.
 2 S’agissant des contrats au sens de l’al. 1 qui portent sur la reprise de l’électricité
@@ -1043,12 +1143,56 @@ produite par les centrales hydrauliques, la Commission de l’électricité peut
 dans certains cas la rétribution de manière appropriée lorsqu’il existe un décalage
 manifeste entre le prix de reprise et les coûts de production.
 
+Art. 28b42
+
+Dispositions transitoires relatives à la modification du 18 juin 2010
+
+1 Le produit du supplément visé à l’art. 15b, al. 4, est fixé à 0,7 centime au plus par
+
+kWh jusqu’à la fin de l’année 2012.43
+2 Le Conseil fédéral soumet à l’Assemblée fédérale d’ici au 30 juin 2012 un rapport
+
+présentant le potentiel actuel et à venir des différents domaines de la production
+d’électricité issue des énergies renouvelables.
+
+39
+40
+
+41
+42
+43
+
+16
+
+RS 313.0
+Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775;
+FF 2005 1493).
+RO 1999 197
+Introduit par le ch. I 2 de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5061; FF 2009 1019 1045, 2010 321).
+Voir l'art. 28c de la présente loi.
+
+730.0
+
+Loi
+
+Art. 28c44
+
+Coordination avec la modification du 11 décembre 2009
+de la loi 24 janvier 1991 sur la protection des eaux, ch. II/2
+
+Quel que soit l’ordre dans lequel la présente loi et la modification du 11 décembre
+200945 de la loi du 24 janvier 1991 sur la protection des eaux46, ch. II/2, entrent en
+vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur
+simultanée, les articles mentionnés ci-après ont la teneur suivante:
+...47
 Art. 29
 
 Abrogation du droit en vigueur
 
-L’arrêté fédéral du 14 décembre 199032 pour une utilisation économe et rationnelle
-de l’énergie est abrogé.
+L’arrêté fédéral du 14 décembre 1990 pour une utilisation économe et rationnelle de
+l’énergie48 est abrogé.
 Art. 30
 
 Référendum et entrée en vigueur
@@ -1056,26 +1200,28 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:33 1er janvier 1999
+Date de l’entrée en vigueur:49 1er janvier 1999
 Art. 15: 1er janvier 2000
 
-29
-30
-31
-32
-33
+44
+45
+46
+47
+48
+49
 
-RS 313.0
-Introduit par le ch. 2 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RS 734.7).
-RO 1999 197
+Introduit par le ch. I 2 de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5061; FF 2009 1019 1045, 2010 321).
+RO 2010 4285
+RS 814.20
+Ces articles peuvent être consultés au RO 2010 5061 ch. I 2.
 [RO 1991 1018]
-ACF du 7 décembre 1998 (RO 1999 206)
+ACF du 7 décembre 1998
 
-15
+17
 
 730.0
 
-16
+18
 
 Energie
