@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.20"
 title: "Règlement concernant les commissions de salubrité publique et la police sanitaire"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/59247/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11213"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les commissions de salubrité publique
 et la police sanitaire
 
 Etat au
-1er mars 2008
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -63,7 +64,9 @@ La commission, nommée au début de chaque période administrative, se
 compose d'au moins trois membres dont un conseiller communal qui la
 préside.
 
-FO 2001 No 33
+o
+
+FO 2001 N 33
 1)
 RSN 800.1
 2)
@@ -351,8 +354,8 @@ Recours
 
 Art. 249) Les décisions rendues par la commission en application des articles
 19, 21 et 22 du présent règlement peuvent faire l'objet d'un recours auprès du
-département, puis au Tribunal administratif conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 197910).
+département, puis au Tribunal cantonal conformément à la loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 197910).
 
 Dispositions
 pénales
@@ -378,10 +381,12 @@ neuchâteloise.
 
 9)
 
-Teneur selon A du 18 juin 2001 (FO 2001 N° 45) et A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 juin 2001 (FO 2001 N° 45), A du 18 février 2008 (FO 2008 N° 14) et A
+er
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+10)
 RSN 152.130
 11)
 RLN II 828
-10)
 
 5
