@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 05.03"
 title: "Règlement relatif aux documents d'identité"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176367/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176368/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31506"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 5 février 2003
 (Entrée en vigueur : 1 er janvier 2003)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les documents d’identité des ressortissants suisses, du 22 juin 2001;
 vu l'ordonnance sur les documents d'identité des ressortissants suisses, du 20 septembre 2002 (ci-après : l’ordonnance),
 arrête :
@@ -100,7 +100,7 @@ Art. 12 Exonération
 1 Les personnes indigentes sont exonérées du paiement des taxes, moyennant la présentation d’une justification.
 2 Les cas non prévus par le présent règlement sont tranchés par le département de la sécurité, de la police et de l’environnement (4).
 Art. 13 Recours
-Toute décision prise en application du présent règlement peut faire l’objet d’un recours au Tribunal administratif dans les 30 jours dès son prononcé.
+Toute décision prise en application du présent règlement peut faire l’objet d’un recours à la chambre administrative de la Cour de justice (5) dans les 30 jours dès son prononcé.
 Art. 14 Clause abrogatoire
 
 Le règlement relatif aux passeports et cartes d’identité, du 27 mars 1985, est abrogé.
@@ -127,14 +127,17 @@ Entrée en vigueur
 13.12.2006
 23.11.2009
 18.05.2010
+01.01.2011
 
 28.02.2006
 01.01.2007
 01.03.2010
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12)
 2. n. : 10/4, 11/1 ch. 4
 3. n.t. : 2, 3, 7, 10/1, 10/2, 11
 4. n.t. : rectification selon 7C/1, B 2 05 (12/2)
+5. n.t. : rectification selon 7C/1, B 2 05 (13)
