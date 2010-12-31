@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "122.121"
 title: "Vorläufige Verordnung über die Einwohnerregister"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/9398/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/9401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2616"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 
 Vorläufige Verordnung
 über die Einwohnerregister
-vom 15. Dezember 2009 (Stand 1. Januar 2010)
+vom 15. Dezember 2009 (Stand 1. Januar 2011)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 21 Abs. 2 des Bundesgesetzes vom 23. Juni 2006 über die
 Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister1) sowie Art. 87 Abs. 4 der Verfassung des Kantons Appenzell A.Rh.
-vom 30. April 19952),
+vom 30. April 19952), *
 verordnet:
 
 I. Allgemeine Bestimmungen
@@ -47,7 +47,7 @@ Hauptwohnsitz haben.
 1)
 2)
 
-Registerharmonisierungsgesetz (RHG, SR 431.02)
+Registerharmonisierungsgesetz (RHG; SR 431.02)
 KV (bGS 111.1)
 
 1143
@@ -86,14 +86,13 @@ a)
 b)
 c)
 d)
-e)
-2
 
 Führung des Einwohnerregister;
 Entgegennahme von An- und Abmeldungen;
 Aufbewahrung der Schriften;
 Ausstellung von Bescheinigungen über den Hauptwohnsitz (Wohnsitzbescheinigung) auf Verlangen;
-Lieferung von Daten an das Bundesamt für Statistik nach den Bestimmungen des Bundesrechts1).
+e) * Lieferung von Daten an das Bundesamt für Statistik nach den Bestimmungen des Bundesrechts1).
+2
 
 Das Einwohnerregister dient als Stimmregister.
 
@@ -118,7 +117,7 @@ Personen mit Haupt- und Nebenwohnsitz in der Gemeinde;
 Personen, die in einer Gemeinde ohne Begründung eines Wohnsitzes
 eine selbständige Erwerbstätigkeit aufnehmen oder aufgeben.
 
-Vgl. Art. 14 RHG, SR 431.02
+Vgl. Art. 14 RHG
 
 Ausserrhodische Gesetzessammlung
 
@@ -130,7 +129,7 @@ Die Einwohnerregister werden nach einheitlichen Kriterien elektronisch geführt.
 3
 
 Die Einwohnerregister enthalten von den Personen gemäss Abs. 1 die Daten zu den Identifikatoren und Merkmalen gemäss den Bestimmungen des
-Bundesrechtes.1)
+Bundesrechtes.1) *
 4
 
 Zusätzlich können die Einwohnerregister von den Personen gemäss Abs. 1
@@ -164,16 +163,15 @@ Datenaustausch
 1
 
 Die Gemeinden tauschen die Daten bei Weg- und Zuzügen von Einwohnerinnen und Einwohnern gemäss den Vorgaben des Bundes3) unentgeltlich
-aus.
+aus. *
 
 1)
-
-Vgl. Art. 6 RHG, SR 431.02
-bGS 146.1, vgl. insbesondere Art. 4 Abs. 2 Datenschutzgesetz
-3)
-Vgl. Art. 10 RHG, SR 431.02, Art. 6 Registerharmonisierungsverordnung (RHV,
-SR 431.021)
 2)
+3)
+
+Vgl. Art. 6 RHG
+bGS 146.1, vgl. insbesondere Art. 4 Abs. 2 Datenschutzgesetz
+Vgl. Art. 10 RHG, Art. 6 Registerharmonisierungsverordnung (RHV; SR 431.021)
 
 3
 
@@ -211,59 +209,10 @@ hat sich innert 14 Tagen bei der Einwohnerkontrolle zu melden.
 
 Vorbehalten bleiben die besonderen Vorschriften für die Ausländerinnen
 und Ausländer.
-Art. 11
+Art. 11 *
 
-Kollektivhaushalte
+…
 
-1
-
-Leiterinnen und Leiter von Kollektivhaushalten im Sinne des Bundesrechts1) melden der Einwohnerkontrolle jährlich alle Bewohnerinnen und Bewohner, die sich am 31. Dezember seit mindestens drei Monaten in ihrem
-Kollektivhaushalt aufhalten. Die Meldung erfolgt bis spätestens 15. Januar
-des Folgejahres. Dies gilt für Kollektivhaushalte, die noch nicht im Einwohnerregister geführt werden.
-2
-
-Die von Kollektivhaushalten zu meldenden Bewohnerdaten werden in einem separaten Register geführt und umfassen die folgenden Angaben:
-a)
-b)
-c)
-d)
-e)
-1)
-
-4
-
-AHV-Versichertennummer;
-Amtlicher Name;
-Vorname;
-Geburtsdatum;
-Geschlecht;
-
-Art. 2 lit. a Registerharmonisierungsverordnung (RHV, SR 431.021)
-
-Ausserrhodische Gesetzessammlung
-
-f)
-g)
-h)
-i)
-j)
-
-122.121
-
-Zivilstand;
-Staatsangehörigkeit;
-Zuzugsdatum (Datum des Einzugs in den Kollektivhaushalt);
-Gemeinde des Hauptwohnsitzes;
-Wohnadresse.
-
-3
-
-Die Meldungen sowie die registrierten Daten von Kollektivhaushalten sind
-mindestens bis zum 30. April des auf den Stichtag folgenden Jahres aufzubewahren.
-4
-
-Für Personen mit Hauptwohnsitz am Ort des Kollektivhaushaltes gilt die
-persönliche Meldepflicht gemäss Art. 9.
 Art. 12
 
 Auskunfts- und Hinterlegungspflicht
@@ -285,10 +234,17 @@ Auskunftspflicht Dritter
 Kommen meldepflichtige Personen ihrer Meldepflicht nach Art. 9 nicht
 nach, geben der Einwohnerkontrolle auf Anfrage hin unentgeltlich Auskunft:
 a)
+4
+
+Arbeitgebende über die bei ihnen beschäftigten Personen;
+
+Ausserrhodische Gesetzessammlung
+
 b)
 c)
 
-Arbeitgebende über die bei ihnen beschäftigten Personen;
+122.121
+
 Vermieterinnen und Vermieter und Liegenschaftenverwaltungen über
 einziehende, ausziehende und wohnhafte Mieterinnen und Mieter;
 Logisgebende über die in ihrem Haushalt wohnhaften Personen.
@@ -296,18 +252,8 @@ Logisgebende über die in ihrem Haushalt wohnhaften Personen.
 2
 
 Die Auskunftspflicht ist auf Daten zu den Identifikatoren und Merkmalen
-gemäss den Bestimmungen des Bundesrechts1) beschränkt.
-
-1)
-
-Vgl. Art. 6 RHG, SR 431.02
-
-5
-
-122.121
+gemäss den Bestimmungen des Bundesrechts1) beschränkt. *
 Art. 14
-
-Ausserrhodische Gesetzessammlung
 
 Vollzug
 
@@ -319,8 +265,154 @@ oder des Antragstellers eine gebührenpflichtige Verfügung.
 IV. Inkrafttreten
 Art. 15
 
-6
+1)
+
+(4.)
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-(4.)
+Vgl. Art. 6 RHG
+
+5
+
+122.121
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+04.01.2011
+
+Inkrafttreten
+01.01.2011
+
+Element
+Ingress
+
+04.01.2011
+
+01.01.2011
+
+Art. 4 Abs. 1, e) geändert
+
+04.01.2011
+
+01.01.2011
+
+Art. 5 Abs. 3
+
+geändert
+
+04.01.2011
+
+01.01.2011
+
+Art. 8 Abs. 1
+
+geändert
+
+04.01.2011
+
+01.01.2011
+
+Art. 11
+
+aufgehoben
+
+04.01.2011
+
+01.01.2011
+
+Art. 13 Abs. 2
+
+geändert
+
+6
+
+Änderung
+geändert
+
+Fundstelle
+1184 / Abl.
+2011, S. 6
+1184 / Abl.
+2011, S. 6
+1184 / Abl.
+2011, S. 6
+1184 / Abl.
+2011, S. 6
+1184 / Abl.
+2011, S. 6
+1184 / Abl.
+2011, S. 6
+
+Ausserrhodische Gesetzessammlung
+
+122.121
+
+Änderungstabelle - Nach Artikel
+Element
+Ingress
+
+Beschluss
+04.01.2011
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+geändert
+
+Art. 4 Abs. 1, e) 04.01.2011
+
+01.01.2011
+
+geändert
+
+Art. 5 Abs. 3
+
+04.01.2011
+
+01.01.2011
+
+geändert
+
+Art. 8 Abs. 1
+
+04.01.2011
+
+01.01.2011
+
+geändert
+
+Art. 11
+
+04.01.2011
+
+01.01.2011
+
+aufgehoben
+
+Art. 13 Abs. 2
+
+04.01.2011
+
+01.01.2011
+
+geändert
+
+Fundstelle
+1184 / Abl.
+2011, S. 6
+1184 / Abl.
+2011, S. 6
+1184 / Abl.
+2011, S. 6
+1184 / Abl.
+2011, S. 6
+1184 / Abl.
+2011, S. 6
+1184 / Abl.
+2011, S. 6
+
+7
