@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/122157/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -20,184 +20,14 @@ in Vollziehung des Artikels 52 des Schlusstitels des schweizerischen Zivilgesetz
 auf Antrag des Regierungsrates,
 beschliesst:
 Erster Titel: Zuständige Behörden
-Art. 1
-A. Gerichtsbehörden
-I. Im allgemeinen
-Die Zuständigkeit der richterlichen Behörden bestimmt sich in allen Fällen, wo das Zivilgesetzbuch (ZGB),
-das Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des schweizerischen Zivilgesetzbuches
-(Fünfter Teil: Obligationenrecht [SR 220]) oder dieses Gesetz (EG) dem Richter eine Entscheidung
-zuweisen, oder wo eine solche notwendig wird und dieses Gesetz nicht etwas anderes vorsieht, nach den
-gesetzlichen Vorschriften über das Zivilprozessverfahren.
-Art. 2 [Fassung vom 20. 11. 2002]
-II. Gerichtspräsident
-1. Zuständigkeit im summarischen Verfahren [Fassung vom 22. 11. 1989]
-1 Der Gerichtspräsident ist unter Vorbehalt gesetzlicher Ausnahmebestimmungen zuständig zur
-
-Anordnung von Massnahmen und zum Erlass von Verfügungen, die im summarischen Verfahren zu
-entscheiden sind.
-2 Es betrifft dies namentlich folgende Bestimmungen des Zivilgesetzbuchs, des Obligationenrechts, des
-
-Bundesgesetzes vom 18. Juni 2004 über die eingetragene Partnerschaft gleichgeschlechtlicher Paare
-(Partnerschaftsgesetz, PartG [SR 211.231]) und dieses Gesetzes: [Einleitungssatz Fassung vom 8. 9. 2005]
-ZGB [Fassung vom 19. 2. 2004]
-Art. 28l. Gegendarstellung in Medien;
-Art. 35. Verschollenerklärung;
-Art. 42. Bereinigung betreffend Personenstand;
-Art. 132. Anweisungen an die Schuldner und Sicherstellung;
-Art. 166 Abs. 2 Ziff. 1. Erweiterung der Vertretungsbefugnis eines Ehegatten;
-Art. 169 Abs. 2. Ermächtigung eines Ehegatten bei Rechtsgeschäften über die Wohnung der Familie;
-Art. 170 Abs. 2. Verpflichtung zur Auskunftserteilung und Vorlegung von Urkunden;
-Art. 172, 173, 174 Abs. 1 und 3, 176, 177, 178, 179 Abs. 1. Massnahmen zum Schutze der ehelichen
-Gemeinschaft;
-Art. 185 und 187 Abs. 2. Anordnung und Aufhebung der Gütertrennung auf Begehren eines Ehegatten;
-Art. 189 und 191 Abs. 1. Anordnung der Gütertrennung bei Pfändung des Anteils eines Ehegatten am
-Gesamtgut und Aufhebung dieser Massnahme;
-Art. 195a Abs. 1. Durchsetzung des Anspruchs auf Inventaraufnahme;
-Art. 203 Abs. 2, 218, 235 Abs. 2, 250 Abs. 2, 11 Schlusstitel. Einräumung von Zahlungsfristen bei
-Schulden unter Ehegatten oder bei güterrechtlicher Auseinandersetzung. Liegt die Schuld an sich oder die
-ganze güterrechtliche Auseinandersetzung im Streit, so ist der Richter dieses Streites zuständig;
-Art. 230. Ermächtigung eines Ehegatten zur Ausschlagung oder Annahme einer Erbschaft;
-Art. 291. Anweisung an den Schuldner der Eltern, an den gesetzlichen Vertreter des Kindes zu zahlen;
-[Eingefügt am 8. 2. 1978]
-
-Art. 292. Sicherstellung künftiger Unterhaltsbeiträge;
-Art. 410 Abs. 2. Fristansetzung zur Genehmigung von Rechtsgeschäften Bevormundeter;
-Art. 507 Abs. 1 und 2. Niederlegung und Protokollierung mündlicher letztwilliger Verfügungen;
-Art. 604 Abs. 2. Anordnung betreffend Verschiebung der Erbschaftsteilung;
-Art. 604 Abs. 3. Anordnung vorsorglicher Massnahmen zum Schutz der Miterben eines zahlungsunfähigen
-Erben;
-Art. 611 Abs. 2. Losbildung bei der Erbteilung;
-
-Art. 612 Abs. 3. Anordnung der Art der Versteigerung von Erbschaftssachen;
-Art. 647 Abs. 2 Ziff. 1. Anordnung notwendiger Verwaltungshandlungen bei Miteigentum;
-Art. 662 Abs. 3. Grundbucheintragung bei der ausserordentlichen Ersitzung;
-Art. 699 Abs. 1. Verbot des Betretens von Wald und Weide und der Aneignung wildwachsender Beeren,
-Pilze und dgl.;
-Art. 712c Abs. 3, 712i Abs. 2, 712q, 712r Abs. 2. Verfügungen bei Stockwerkeigentum;
-Art. 760. Anordnung der Sicherheitsleistung bei der Nutzniessung;
-Art. 763. Anordnung der Inventaraufnahme bei der Nutzniessung;
-Art. 808 Abs. 1 und 2. Verbot weiterer schädlicher Einwirkungen und Ermächtigung zu zweckdienlichen
-Vorkehrungen bei Wertverminderung eines Grundpfandes;
-Art. 809 Abs. 3. Fristansetzung an den Grundpfandschuldner zur Sicherung oder Wiederherstellung bei
-Wertverminderung eines Grundpfandes;
-Art. 811. Verfügung betreffend Entlassung kleiner Stücke eines Grundpfandes aus der Pfandhaft;
-Art. 839 Abs. 3. Prüfung der Hinlänglichkeit der Sicherheit für Forderungen der Handwerker oder
-Unternehmer;
-Art. 860 Abs. 3. Anordnung betreffend Ersetzung des Stellvertreters eines Schuldbrief- oder
-Gültgläubigers;
-Art. 861 Abs. 2. Hinterlegung von geschuldeten Beträgen durch den Grundpfandschuldner;
-Art. 870 und 871 (864). Kraftloserklärung von Schuldbrief und Gült;
-Art. 961 und 966 Abs. 2. Anordnung vorläufiger Eintragungen in das Grundbuch;
-Art. 977. Berichtigung von Grundbucheintragungen.
-OR
-Art. 83 Abs. 2. Fristansetzung betreffend Sicherheitsleistung;
-Art. 92 Abs. 2. Bestimmung des Ortes der Hinterlegung der geschuldeten Sache;
-Art. 93. Anordnung betreffend den Verkauf der geschuldeten Sache;
-Art. 107 Abs. 1. Fristansetzung beim Verzug des Schuldners;
-Art. 175 Abs. 3. Sicherheitsleistung bei der Schuldübernahme;
-Art. 202 Abs. 1. Anordnung der Untersuchung des Tieres bei Gewährsmängeln;
-Art. 204 Abs. 2 und 3. Feststellung des Tatbestandes und Anordnung betreffend den Verkauf bei
-Bemängelung übersandter Sachen;
-Art. 226k. Stundung bei Verzug des Käufers beim Abzahlungskaufvertrag;
-Art. 266m Abs. 2. Ermächtigung eines Ehegatten zur Wohnungskündigung;
-Art. 322a Abs. 2. Bezeichnung des Sachverständigen bei Arbeitsverhältnissen mit Gewinn- oder
-Umsatzbeteiligung;
-Art. 337a. Sicherheitsleistung wegen Lohngefährdung;
-Art. 366 Abs. 2. Fristansetzung beim Verzug des Unternehmers;
-Art. 367 Abs. 2. Ernennung von Sachverständigen und Beurkundung des Befundes bei Mängeln des
-abgelieferten Werkes;
-Art. 383 Abs. 3. Fristansetzung zur Herstellung einer neuen Auflage;
-Art. 427 Abs. 1 und 3. Anordnung betreffend Feststellung des Tatbestandes und den Verkauf von
-Kommissionsgütern;
-Art. 435. Anordnung betreffend die Versteigerung von Kommissionsgütern;
-Art. 444 Abs. 2, 445 und 453 Abs. 1. Anordnung betreffend Festsetzung des Tatbestandes, den Verkauf
-und die Hinterlegung von Frachtgütern;
-Art. 496 Abs. 2. Belangbarkeit eines Solidarbürgen bei Faust- und Forderungspfandrechten;
-Art. 501 Abs. 2. Einstellung der Betreibung gegen einen Bürgen bei Leistung von Realsicherheit;
-Art. 565 Abs. 2, 603. Vorläufige Entziehung der Vertretungsbefugnis eines Kollektivgesellschafters oder
-eines unbeschränkt haftenden Gesellschafters einer Kommanditgesellschaft;
-Art. 583 Abs. 2, 585 Abs. 3, 619 Abs. 1. Ernennung und Abberufung von Liquidatoren, Art der
-Veräusserung von Grundstücken bei der Liquidation der Kollektiv- oder Kommanditgesellschaft;
-Art. 600 Abs. 3. Prüfungsrecht des Kommanditärs;
-Art. 697 Abs. 4. Kontrollrecht der Aktionärin oder des Aktionärs;
-Art. 697a bis 697g. Einsetzung einer Sonderprüferin oder eines Sonderprüfers und Verfügungen im
-Sonderprüfungsverfahren einer Aktiengesellschaft;
-Art. 697h Abs. 2. Gewährung des Einsichtsrechtes in die Jahres- und Konzernrechnung sowie in
-Revisionsberichte an die Gläubigerinnen und Gläubiger;
-Art. 699 Abs. 4. Einberufung der Generalversammlung auf Begehren von Aktionärinnen und Aktionären;
-Art. 706a Abs. 2. Bestellung einer Vertreterin oder eines Vertreters der Aktiengesellschaft bei Anfechtung
-eines Beschlusses der Generalversammlung durch den Verwaltungsrat;
-Art. 727e Abs. 3. Abberufung einer Revisorin oder eines Revisors einer Aktiengesellschaft;
-Art. 727f Abs. 2 und 4. Ernennung einer Revisionsstelle einer Aktiengesellschaft auf Antrag der
-Handelsregisterführerin oder des Handelsregisterführers und Abberufung derselben;
-Art. 740 Abs. 3, 741 Abs. 2, 823 und 913 Abs. 1. Bestellung und Abberufung von Liquidatorinnen oder
-Liquidatoren der Aktiengesellschaft, der Gesellschaft mit beschränkter Haftung oder der Genossenschaft;
-
-Art. 809 Abs. 3. Einberufung der Gesellschafterversammlung der Gesellschaft mit beschränkter Haftung
-auf Begehren von Gesellschaftern;
-Art. 857 Abs. 3. Kontrollrecht des Genossenschafters;
-Art. 881 Abs. 3. Einberufung der Generalversammlung auf Begehren von Genossenschaftern;
-Art. 971, 972, 977, 981 bis 988, 1072 bis 1080, 1098, 1143 Ziff. 19. Kraftloserklärung von Wertpapieren;
-Art. 1165 Abs. 3. Einberufung der Gläubigerversammlung bei Anleihensobligationen auf Begehren von
-Gläubigern;
-Art. 2 Abs. 2 Schlussbestimmungen. Auflösung der Aktiengesellschaft infolge Nichtanpassung an das
-neue Recht.
-PartG [Eingefügt am 8. 9. 2005]
-Art. 13 Abs. 2 und 3. Verfügungen über die Unterhaltspflicht;
-Art. 14 Abs. 2. Ermächtigung eines eingetragenen Partners bei Rechtsgeschäften über die gemeinsame
-Wohnung;
-Art. 15 Abs. 2 und 4. Erweiterung und Entzug der Vertretungsbefugnis eines eingetragenen Partners;
-Art. 16 Abs. 2. Verpflichtung zur Auskunfterteilung;
-Art. 17 Abs. 2 und 4. Massnahmen bei der Aufhebung des Zusammenlebens;
-Art. 20, 22, 23, 24. Massnahmen zum Schutz des Vermögens eines eingetragenen Partners;
-EG
-Art. 118. Bewilligung von Verboten.
-3 ... [Aufgehoben am 22. 11. 1989]
-
-Art. 3 [Fassung vom 14. 3. 1995]
-2. Zuständigkeit im ordentlichen Verfahren [Fassung vom 22. 11. 1989]
-1 Der Gerichtspräsident ist der zuständige Richter in allen im ordentlichen Verfahren zu beurteilenden
-
-Fällen des Zivilgesetzbuchs, des Obligationenrechts, des Partnerschaftsgesetzes und dieses Gesetzes,
-soweit diese nicht einem anderen Gericht zugewiesen sind. [Fassung vom 8. 9. 2005]
-2 Er ist in jedem Fall der zuständige Richter in folgenden vom Zivilgesetzbuch vorgesehenen Fällen:
-
-[Absatz 2 Fassung vom 19. 2. 2004]
-
-Art. 104 bis 110. Ungültigerklärung der Ehe;
-Art. 111 bis 149. Ehescheidung und Ehetrennung;
-Art. 256, 258. Anfechtung der Vermutung der Vaterschaft;
-Art. 259 Abs. 2, 260a. Anfechtung der Anerkennung der Vaterschaft;
-Art. 261. Vaterschaftsklage;
-Art. 279. Unterhaltsklage des Kindes gegen die Eltern;
-Art. 286 Abs. 2. Neufestsetzung oder Aufhebung des Unterhaltsbeitrages bei erheblicher Veränderung der
-Verhältnisse;
-Art. 295. Ansprüche der unverheirateten Mutter;
-Art. 329. Festsetzung der Leistung unterstützungspflichtiger Verwandter;
-Art. 373. Entmündigung;
-Art. 12a Schlusstitel. Aufhebung von Kindesannahmen, die vor Inkrafttreten der neuen Bestimmungen des
-Bundesgesetzes vom 30. Juni 1972 über die Änderung des Zivilgesetzbuches errichtet und nicht dem
-neuen Recht unterstellt worden sind.
-3 Er ist in jedem Fall der zuständige Richter in folgenden vom Partnerschaftsgesetz vorgesehenen Fällen:
-
-[Eingefügt am 8. 9. 2005]
-
-Art. 3 Abs. 2. Verweigerung der Zustimmung zur Eintragung der Partnerschaft;
-Art. 9 und 10. Ungültigkeitserklärung der eingetragenen Partnerschaft;
-Art. 29 bis 34. Auflösung der eingetragenen Partnerschaft.
-Art. 4 [Fassung vom 14. 3. 1995]
-III. Mietamt [Fassung vom 14. 3. 1995]
-1 Das Mietamt ist die nach Artikel 274a Absatz 1 und 301 OR zuständige Schlichtungsbehörde in Miet-
-
-und nichtlandwirtschaftlichen Pachtsachen.
-Art. 5 [Absatz 1 Fassung vom 22. 11. 1989 ]
+Art. 1 bis 4
+... [Aufgehoben am 11. 6. 2009]
+Art. 5 [Fassung vom 11. 6. 2009]
 B. Verwaltungsbehörden
 I. Präsident des Einwohnergemeinderates
 Der Präsident des Einwohnergemeinderates oder die von der Gemeinde hierfür bezeichnete Amtsstelle ist
 die zuständige Behörde in folgenden vom Zivilgesetzbuch vorgesehenen Fällen:
-Art. 46 Abs. 2. Entgegennahme der Anzeige von Findelkindern und Mitteilung an den Zivilstandsbeamten;
 Art. 333 Abs. 3. Anordnung der erforderlichen Vorkehren betreffend geistesschwache oder geisteskranke
-
 Hausgenossen;
 Art. 720 und 721 Abs. 2. Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung
 gefundener Sachen.
@@ -233,6 +63,7 @@ III. Regierungsstatthalter
 Der Regierungsstatthalter ist die zuständige Behörde in folgenden vom Zivilgesetzbuch und vom
 Obligationenrecht vorgesehenen Fällen:
 ZGB Art. 330. Feststellung der zu ersetzenden Auslagen für den Unterhalt eines Findelkindes;
+
 Art. 371. Mitteilung der Freiheitsstrafen an die Vormundschaftsbehörde zum Zwecke der Bevormundung;
 Art. 397b. Anordnung der fürsorgerischen Freiheitsentziehung;
 Art. 518. Aufsicht über Willensvollstrecker;
@@ -248,21 +79,15 @@ Art. 246 Abs. 2. Begehren um Vollziehung von im Interesse des Verwaltungskreises
 Gemeinden desselben liegenden Auflagen gegenüber einem Beschenkten.
 Art. 8 [Fassung vom 26. 11. 1998]
 IV. Staatsanwaltschaft [Fassung vom 26. 11. 1998]
-1 Die Staatsanwaltschaft ist die zuständige Behörde in folgenden vom Zivilgesetzbuch und vom
-
-Partnerschaftsgesetz vorgesehenen Fällen: [Fassung vom 8. 9. 2005]
-ZGB Art.106. Klage auf Ungültigerklärung einer Ehe;
-PartG Art. 9 Abs. 2. Klage auf Ungültigerklärung der eingetragenen Partnerschaft.
+1 ... [Aufgehoben am 11. 6. 2009]
 2 Die Zuständigkeit der Staatsanwaltschaft nach Massgabe der bestehenden Vorschriften bleibt
 
 vorbehalten.
-Art. 9 [Fassung vom 14. 3. 1995]
+Art. 9 [Fassung vom 11. 6. 2009]
 V. Regierungsrat
 Der Regierungsrat oder die von ihm bezeichnete Direktion ist die zuständige Behörde in folgenden vom
 Zivilgesetzbuch und vom Obligationenrecht vorgesehenen Fällen:
-
 ZGB [Fassung vom 19. 2. 2004]
-Art. 15 und 431. Mündigerklärung;
 Art. 30. Bewilligung der Namensänderung;
 Art. 78. Anhebung der Klage auf Auflösung eines Vereins wegen widerrechtlichen oder unsittlichen
 Zwecken;
@@ -289,17 +114,18 @@ VI. Verfahren und Rechtsmittel [Fassung vom 22. 11. 1989 ]
 
 nach den Bestimmungen des Zivilprozessrechtes und der Verwaltungsrechtspflege [BSG 155.21], soweit
 dieses Gesetz keine besondere Regelung enthält.
-2 Der Appellationshof des Obergerichts beurteilt im Weiterziehungsverfahren als letzte kantonale Instanz
+2 Das Obergericht [Fassung vom 11. 6. 2009] beurteilt im Weiterziehungsverfahren als letzte kantonale
 
-Angelegenheiten nach Artikel 72 Absatz 2 Buchstabe b des Bundesgesetzes vom 17. Juni 2005 über das
-Bundesgericht (Bundesgerichtsgesetz, BGG) [SR 173.110], soweit das Gesetz sie nicht einer anderen
-Behörde zuweist. [Fassung vom 10. 4. 2008]
+Instanz Angelegenheiten nach Artikel 72 Absatz 2 Buchstabe b des Bundesgesetzes vom 17. Juni 2005
+über das Bundesgericht (Bundesgerichtsgesetz, BGG) [SR 173.110], soweit das Gesetz sie nicht einer
+anderen Behörde zuweist. [Fassung vom 10. 4. 2008]
 3 Das Verfahren vor den Verwaltungs- und Verwaltungsjustizbehörden, die als Vorinstanzen des
 
-Appellationshofes des Obergerichts entscheiden, richtet sich nach den Bestimmungen des Gesetzes vom
-23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21]. Die Weiterziehung an den
-Appellationshof des Obergerichts ist binnen 30 Tagen zu erheben. Abweichende Vorschriften dieses
-Gesetzes und der besonderen Gesetzgebung bleiben vorbehalten. [Fassung vom 10. 4. 2008]
+Obergerichts entscheiden, richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
+Verwaltungsrechtspflege (VRPG) [BSG 155.21]. Die Weiterziehung an das Obergericht ist binnen 30
+Tagen zu erheben. Abweichende Vorschriften dieses Gesetzes und der besonderen Gesetzgebung
+bleiben vorbehalten. [Fassung vom 11. 6. 2009]
+
 4 ... [Aufgehoben am 22. 11. 1989]
 
 Zweiter Titel: Organisatorische Bestimmungen und kantonales Zivilrecht
@@ -321,17 +147,17 @@ Art. 12
 II. Durch den Zivilstandsbeamten
 ... [Aufgehoben am 8. 2. 1978]
 Art. 13 [Fassung vom 24. 3. 2010]
-
 B. Veröffentlichung
 I. Im allgemeinen
 Die durch das Bundeszivilrecht und die kantonalen Ausführungsbestimmungen vorgeschriebenen
 Veröffentlichungen und die amtlichen Mitteilungen der Behörden erfolgen in den amtlichen Anzeigern.
-Art. 14 [Fassung vom 8. 2. 1978]
+Art. 14
 II. Besondere Bekanntmachung
 1. Im Amtsblatt
-In den Fällen der Art. 36, 140, 167, 248, 351, 353, 358, 375, 377, 386, 397, 431, 435, 440, 555, 558, 582,
-662, 43 Schlusstitel ZGB, 359 a OR und 68, 141 Abs. 1, 142 Abs. 2 und 143 Abs. 3 EG hat die
-Veröffentlichung ausserdem stets im kantonalen Amtsblatt zu erfolgen.
+In den Fällen der Artikel 36, 375, 377, 386, 397, 435, 440, 555, 558, 582, 662 ZGB, 43 Schlusstitel ZGB,
+359a OR und 68 EG ZGB hat die Veröffentlichung ausserdem stets im kantonalen Amtsblatt zu erfolgen.
+[Fassung vom 11. 6. 2009]
+
 Art. 15
 2. Dreimalige Bekanntmachung
 In den Fällen der Artikel 36, 555, 558, 582, 662, 43 Schlusstitel ZGB und des Artikels 68 EG muss die
@@ -353,12 +179,14 @@ Zweiter Abschnitt: Personenrecht
 Art. 17 [Fassung vom 26. 11. 1998]
 Zivilstandsdienst
 1. Zuständigkeit und Rechtsschutz [Fassung vom 10. 4. 2008]
+
 1 Der Zivilstandsdienst ist Aufgabe des Kantons.
 2 Die Zivilstandsämter unterstehen dem zuständigen Amt der Polizei- und Militärdirektion.
 3 Aufsichtsbehörde in Zivilstandssachen ist die Polizei- und Militärdirektion.
-4 Beschwerdeentscheide der Polizei- und Militärdirektion können binnen 30 Tagen an den Appellationshof
+4 Beschwerdeentscheide der Polizei- und Militärdirektion können binnen 30 Tagen an das Obergericht
 
-des Obergerichts weitergezogen werden. [Eingefügt am 10. 4. 2008]
+[Fassung vom 11. 6. 2009] weitergezogen werden. [Eingefügt am 10. 4. 2008]
+
 Art. 18 [Fassung vom 26. 11. 1998]
 2. Dienstrecht [Fassung vom 26. 11. 1998]
 1 Die Zivilstandsbeamtinnen und Zivilstandsbeamten sind öffentlichrechtliche Angestellte des Kantons.
@@ -372,7 +200,6 @@ Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) [SR 210] an die f�
 Einwohnerregisterführung zuständigen Gemeinden weiter. Die Meldung kann auf elektronischem Weg
 erfolgen.
 Art. 19 [Fassung vom 26. 11. 1998]
-
 4. Vorschriften des Regierungsrates [Fassung vom 28. 11. 2006]
 1 Der Regierungsrat erlässt die zum Vollzug des Bundesrechts und des kantonalen Rechts nötigen
 
@@ -440,6 +267,7 @@ Gemeindegesetzes.
 Statuten und Reglemente der zuständigen Verwaltungseinheit zur Genehmigung vorlegen. Diese kann
 ihnen hierfür unter Strafandrohung eine Frist ansetzen.
 Art. 20a [Fassung vom 10. 4. 2008]
+
 Rechtsschutz bei der Aufsicht über die Stiftungen
 1 Bei Stiftungen im Sinne von Artikel 80 ff. ZGB können die Betroffenen gegen Verfügungen der
 
@@ -455,9 +283,10 @@ b
 
 Einsprache erheben, wenn die Justiz-, Gemeinde- und Kirchendirektion verfügt hat.
 
-3 Der Beschwerdeentscheid oder die neue Verfügung kann binnen 30 Tagen an den Appellationshof des
+3 Der Beschwerdeentscheid oder die neue Verfügung kann binnen 30 Tagen an das Obergericht [Fassung
 
-Obergerichts weitergezogen werden.
+vom 11. 6. 2009] weitergezogen werden.
+
 Dritter Abschnitt: Familienrecht
 Art. 20b [Eingefügt am 10. 4. 2008]
 A. Beratungsstellen
@@ -468,7 +297,6 @@ zur Verfügung stehen.
 2 Er kann entweder eigene Beratungsstellen schaffen oder kommunale, kirchliche oder private Träger
 
 durch Verträge und finanzielle Unterstützung dazu veranlassen, diese kantonale Aufgabe wahrzunehmen.
-
 3 Partnerschaftsberatungsstellen gemäss Absatz 2 gelten als institutionelle Leistungsangebote nach dem
 
 Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) [BSG 860.1]. Die
@@ -507,6 +335,7 @@ II. Wiederherstellung
 
 Gründe dem Regierungsstatthalter einzureichen, der, wenn der Antrag nicht von der
 Vormundschaftsbehörde herrührt, diese darüber einvernimmt, allfällige Erhebungen macht, seinen
+
 Entscheid fällt und den Eltern und der Vormundschaftsbehörde eröffnet.
 2 Die Wiederherstellung der elterlichen Sorge [Fassung vom 19. 2. 2004] von Amtes wegen erfolgt nach
 
@@ -515,36 +344,35 @@ Art. 23a [Eingefügt am 8. 2. 1978]
 III. Weiterziehung [Fassung vom 22. 11. 1989]
 1 Den Entscheid des Regierungsstatthalters gemäss den Artikeln 22 und 23 können sowohl die Eltern als
 
-auch die antragstellende Behörde binnen zehn Tagen an den Appellationshof des Obergerichtes
+auch die antragstellende Behörde binnen zehn Tagen an das Obergericht [Fassung vom 11. 6. 2009]
 weiterziehen. Die Weiterziehung kann schriftlich begründet werden. Der Gegenpartei ist diesfalls
 Gelegenheit zur schriftlichen Stellungnahme zu geben.
 2 Diese Bestimmungen gelten auch für Beschwerdeentscheide des Regierungsstatthalters bei Entzug der
 
 elterlichen Sorge [Fassung vom 19. 2. 2004] durch die Vormundschaftsbehörde gemäss Artikel 312 ZGB.
-3 Der Appellationshof hat von Amtes wegen die zur Feststellung der Tatsachen erforderlichen
+3 Das Obergericht [Fassung vom 11. 6. 2009] hat von Amtes wegen die zur Feststellung der Tatsachen
 
-Erhebungen vorzunehmen und die geeignet erscheinenden Beweismassnahmen zu treffen; den Parteien
-ist Gelegenheit zur Stellungnahme zu geben. Werden die Akten als vollständig erachtet, entscheidet der
-Appellationshof und eröffnet sein Urteil den Beteiligten und dem Regierungsstatthalter. [Fassung vom 14. 3.
-1995]
-
+erforderlichen Erhebungen vorzunehmen und die geeignet erscheinenden Beweismassnahmen zu treffen;
+den Parteien ist Gelegenheit zur Stellungnahme zu geben. Werden die Akten als vollständig erachtet,
+entscheidet das Obergericht [Fassung vom 11. 6. 2009] und eröffnet sein Urteil den Beteiligten und dem
+Regierungsstatthalter. [Fassung vom 14. 3. 1995]
 Art. 24
 E. Kinderfürsorge
 I. Im allgemeinen [Fassung vom 22. 11. 1989]
-
 Die Vormundschaftsbehörde ist unter ihrer Verantwortlichkeit (Art. 31 Abs. 2 EG) verpflichtet, jeder
 unmündigen Person, die sich nicht unter der elterlichen Sorge [Fassung vom 19. 2. 2004] befindet, einen
 Vormund zu bestellen.
 Art. 25
 II. Anzeigepflicht
-1 Jeder Beamte, der in Ausübung seines Amtes Kenntnis von einem Fall erhält, der das Einschreiten
+1 Jeder Angestellte [Fassung vom 11. 6. 2009] , der in Ausübung seines Amtes Kenntnis von einem Fall
 
-gegen pflichtvergessene Eltern rechtfertigt, ist verpflichtet und jedermann, der diese Kenntnis erhält, ist
-berechtigt, der Vormundschaftsbehörde Anzeige zu machen.
-2 Die Vormundschaftsbehörden und die von ihnen beauftragten Personen sind von der Mitteilungspflicht
+erhält, der das Einschreiten gegen pflichtvergessene Eltern rechtfertigt, ist verpflichtet und jedermann, der
+diese Kenntnis erhält, ist berechtigt, der Vormundschaftsbehörde Anzeige zu machen.
+2 Die Vormundschaftsbehörden und die von ihnen beauftragten Personen sind von der Anzeigepflicht an
 
-an die Untersuchungsbehörde für von Amtes wegen zu verfolgende Verbrechen gemäss Artikel 201 des
-Gesetzes vom 15. März 1995 über das Strafverfahren [BSG 321.1] (StrV) befreit. [Eingefügt am 9. 9. 1997]
+die Staatsanwaltschaft für von Amtes wegen zu verfolgende Verbrechen gemäss Artikel 48 des
+Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
+Jugendstrafprozessordnung (EG ZSJ) [BSG 271.1] befreit. [Fassung vom 11. 6. 2009]
 Art. 26 [Fassung vom 22. 11. 1989]
 III. Pflegekinderwesen
 1. Bewilligungspflicht; Bewilligungsbehörden für die Familien- und Heimpflege [Fassung vom 29. 10. 1997]
@@ -596,29 +424,33 @@ Sozialdienste) unterliegen der Beschwerde an die Vormundschaftsbehörde.
 
 der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] unterliegen der Beschwerde an die
 Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] .
-3 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können binnen 30 Tagen an den
+3 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können binnen 30 Tagen an das
 
-Appellationshof des Obergerichts weitergezogen werden. Für das Verfahren gelten die Bestimmungen von
-Artikel 23a Absatz 3 sinngemäss. [Fassung vom 14. 3. 1995]
-Art. 26d [Fassung vom 14. 3. 1995]
+Obergericht [Fassung vom 11. 6. 2009] weitergezogen werden. Für das Verfahren gelten die Bestimmungen
+von Artikel 23a Absatz 3 sinngemäss. [Fassung vom 14. 3. 1995]
+Art. 26d [Fassung vom 11. 6. 2009]
 b Anwendbares Verfahrensrecht [Fassung vom 14. 3. 1995]
-Der Rechtsschutz im Pflegekinderwesen richtet sich in Bezug auf Zuständigkeit und Verfahren nach
-diesem Gesetz, nach dem Gesetz über die Verwaltungsrechtspflege [BSG 155.21] und nach dem Gesetz
-betreffend die Zivilprozessordnung für den Kanton Bern [BSG 271.1].
+1 Der Rechtsschutz im Pflegekinderwesen richtet sich in Bezug auf Zuständigkeit nach diesem Gesetz,
+
+nach der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO) [SR 272] und dem Gesetz
+vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21].
+2 In Rechtsmittelverfahren vor dem Obergericht in öffentlich-rechtlichen Angelegenheiten, die in engem
+
+Zusammenhang mit dem Zivilrecht stehen, ist das VRPG anwendbares Verfahrensrecht.
 Art. 26e [Eingefügt am 14. 3. 1995]
 IV. Adoptionsverfahren
 1 Verfügungen und Entscheide der Justiz-, Gemeinde- und Kirchendirektion in Adoptionssachen gemäss
 
-Artikel 264 bis 268b ZGB können binnen 30 Tagen an den Appellationshof des Obergerichts
+Artikel 264 bis 268b ZGB können binnen 30 Tagen an das Obergericht [Fassung vom 11. 6. 2009]
 weitergezogen werden.
 2 Für das Verfahren gelten die Bestimmungen von Artikel 23a Absatz 3 sinngemäss.
-3 Der Appellationshof teilt seine Entscheide dem Regierungsrat mit.
+3 Das Obergericht [Fassung vom 11. 6. 2009] teilt seine Entscheide dem Regierungsrat mit.
 
 Art. 26f [Eingefügt am 19. 2. 2004]
 V. Anhörung von Kindern bei Anordnungen betreffend Kinderbelange
 Treffen die vormundschaftlichen Behörden Anordnungen, welche Kinderbelange betreffen (Art. 134, 298f.
-und 314 Ziffer 1 ZGB), so sind die Bestimmungen über die Anhörung von Kindern gemäss Artikel 304e
-des Gesetzes vom 7. Juli 1918 über die Zivilprozessordnung (ZPO [BSG 271.1]) sinngemäss anwendbar.
+und 314 Ziffer 1 ZGB), so sind die Bestimmungen über die Anhörung von Kindern gemäss Artikel 298 ZPO
+[Fassung vom 11. 6. 2009] sinngemäss anwendbar.
 Art. 27 [Fassung vom 23. 6. 1993]
 F. Vormundschaftsordnung
 I. Vormundschaftliche Behörden
@@ -653,7 +485,6 @@ Eheschliessung im Sinne von Artikel 94 Absatz 2 ZGB; [Fassung vom 19. 2. 2004]
 2. ... [Aufgehoben am 8. 2. 1978]
 3. für die Entgegennahme von Anzeigen betreffend Eintritt eines Bevormundungsfalles (Art. 368,
 369 und 371 ZGB);
-
 4. für die Veröffentlichung der vorläufigen Entziehung der Handlungsfähigkeit (Art. 386 Abs. 2
 ZGB);
 5. für die Entlassung des Beistandes aus der Vermögensverwaltung (Art. 439 Abs. 2 ZGB);
@@ -689,6 +520,7 @@ Art. 32 [Fassung vom 14. 3. 1995]
 1 Der Regierungsstatthalter hat den zu Bevormundenden persönlich anzuhören und sich einen
 
 unmittelbaren Eindruck von ihm zu verschaffen. Den unmittelbaren Eindruck soll er sich in der üblichen
+
 Umgebung des Betroffenen verschaffen, wenn dieser es verlangt oder wenn es der Sachaufklärung dient
 und der Betroffene nicht widerspricht.
 2 Die persönliche Anhörung des Betroffenen kann unterbleiben, wenn nach ärztlichem Gutachten hiervon
@@ -710,18 +542,19 @@ Vormundschaftsbehörde die Entmündigung.
 Art. 34
 4. Bei widersprochenem Antrag
 a Untersuchung
-1 In allen andern Fällen übermacht der Regierungsstatthalter die Akten dem Gerichtspräsidenten.
-2 Der Gerichtspräsident verfährt gemäss Artikel 32 Absätze 1 und 2. Ausserdem holt er die nach Artikel
+1 In allen andern Fällen übermacht der Regierungsstatthalter die Akten dem Einzelgericht des
 
-374 ZGB erforderlichen Gutachten ein. [Fassung vom 14. 3. 1995]
+Regionalgerichts [Fassung vom 11. 6. 2009] .
+2 Das Einzelgericht des Regionalgerichts verfährt gemäss Artikel 32 Absatz 1 und 2. Ausserdem holt es
 
+die nach Artikel 374 ZGB erforderlichen Gutachten ein. [Fassung vom 11. 6. 2009]
 3 ... [Aufgehoben am 14. 3. 1995]
 
 Art. 35
 b Entscheid
-1 Nach Schluss der Untersuchung bestimmt der Gerichtspräsident den Beteiligten zur Behandlung der
+1 Nach Schluss der Untersuchung bestimmt das Einzelgericht des Regionalgerichts den Beteiligten zur
 
-Sache einen Termin. [Fassung vom 14. 3. 1995]
+Behandlung der Sache einen Termin. [Fassung vom 11. 6. 2009]
 2 Am Urteilstermine können die Beteiligten ihre Gründe dem Gerichte mündlich vortragen.
 3 In Verfahren vormundschaftlicher Massnahmen für geistig Behinderte ist bezüglich des persönlichen
 
@@ -730,18 +563,19 @@ Erscheinens auf ihre besondere Situation Rücksicht zu nehmen. [Fassung vom 14. 
 
 über den Entmündigungsantrag, eröffnet den Entscheid allen Beteiligten und stellt ihn dem
 Regierungsstatthalter zu, sobald er rechtskräftig geworden ist. [Eingefügt am 14. 3. 1995]
-Art. 36 [Fassung vom 14. 3. 1995]
+Art. 36
 c Weiterziehung
-1 Den Entscheid des Gerichtspräsidenten können sowohl der zu Bevormundende als der Antragsteller
+1 Den Entscheid des Einzelgerichts des Regionalgerichts können sowohl der zu Bevormundende als der
 
-binnen zehn Tagen an den Appellationshof des Obergerichts weiterziehen. Die Weiterziehung kann
-schriftlich begründet werden. Der Gegenpartei ist diesfalls Gelegenheit zur schriftlichen Stellungnahme zu
-geben.
-2 Der Appellationshof hat von Amtes wegen die zur Feststellung der Tatsachen erforderlichen
+Antragsteller binnen zehn Tagen an das Obergericht weiterziehen. Die Weiterziehung kann schriftlich
+begründet werden. Der Gegenpartei ist diesfalls Gelegenheit zur schriftlichen Stellungnahme zu geben.
+[Fassung vom 11. 6. 2009]
+2 Das Obergericht nimmt von Amtes wegen die zur Feststellung der Tatsachen erforderlichen Erhebungen
 
-Erhebungen vorzunehmen und die geeignet erscheinenden Beweismassnahmen zu treffen; den Parteien
-ist Gelegenheit zur Stellungnahme zu geben. Werden die Akten als vollständig erachtet, entscheidet der
-Appellationshof und eröffnet sein Urteil den Beteiligten und dem Regierungsstatthalter.
+vor und trifft die geeignet erscheinenden Beweismassnahmen; den Parteien ist Gelegenheit zur
+Stellungnahme zu geben. Werden die Akten als vollständig erachtet, entscheidet das Obergericht und
+eröffnet sein Urteil den Beteiligten und dem zuständigen Regierungsstatthalteramt [Fassung vom 11. 6.
+2009].
 Art. 37 [Fassung vom 22. 10. 1961]
 5. Kostentragung
 1 Die Kosten des Verfahrens trägt der zu Bevormundende, wenn dem Antrag ganz oder teilweise
@@ -750,6 +584,7 @@ entsprochen wird.
 2 Wird dem Antrag nicht entsprochen, so werden die Kosten einem antragsstellenden
 
 Familienangehörigen, in den übrigen Fällen dem Staat auferlegt. [Fassung vom 22. 11. 1989]
+
 3 Die Kosten im Entmündigungsverfahren für geistig Behinderte trägt der Staat, sofern die finanziellen
 
 Verhältnisse des zu Bevormundenden nicht etwas anderes gebieten. [Fassung vom 14. 3. 1995]
@@ -773,7 +608,6 @@ und die Aufhebung der Beistandschaft des Beirates (Art. 433 und 439 Abs. 3 ZGB) 
 der Artikel 31 bis 38 EG sinngemässe Anwendung.
 Art. 40a [Fassung vom 19. 2. 2004]
 IIa. Beschwerde bei Verweigerung der Zustimmung zur Eheschliessung
-
 Die Frist für Beschwerden bei der Vormundschaftsbehörde gegen die Verweigerung der Zustimmung zur
 Eheschliessung im Sinne von Artikel 94 Absatz 2 ZGB beträgt zehn Tage. Auf das weitere Verfahren findet
 Artikel 40b Anwendung.
@@ -787,8 +621,8 @@ unterliegen innert zehn Tagen der Beschwerde an den Regierungsstatthalter.
 Burgergemeinde Bern werden von der Oberwaisenkammer beurteilt.
 3 Verfügungen und Entscheide des Regierungsstatthalters oder der Oberwaisenkammer können innert
 
-zehn Tagen an den Appellationshof des Obergerichts weitergezogen werden. Für das Verfahren gilt Artikel
-23a sinngemäss.
+zehn Tagen an das Obergericht [Fassung vom 11. 6. 2009] weitergezogen werden. Für das Verfahren gilt
+Artikel 23a sinngemäss.
 Art. 41
 IV. Amtsvormund [Fassung vom 14. 3. 1995]
 Die Führung von Vormundschaften, für die keine geeigneten Vormünder vorhanden sind, und von
@@ -800,10 +634,12 @@ Art. 42
 V. Ablehnung des Amtes des Vormundes [Fassung vom 14. 3. 1995]
 Ausser den in Artikel 383 ZGB, 1 bis 5, genannten Fällen können die Übernahme des
 vormundschaftlichen Amtes ablehnen: die Mitglieder des Regierungsrates und des Obergerichts, die
-Staatsanwälte, Regierungsstatthalter und Gerichtspräsidenten.
+Staatsanwälte, Regierungsstatthalter und Gerichtspräsidenten des Regionalgerichts [Fassung vom 11. 6.
+2009].
 Art. 43
 VI. Inventaraufnahme [Fassung vom 14. 3. 1995]
 Die Aufnahme eines öffentlichen Inventars im Sinne des Artikels 398 Absatz 3 ZGB erfolgt nach den
+
 Vorschriften über das öffentliche Inventar des Erbrechtes; an Stelle des Massaverwalters tritt der
 Vormund, der Beirat [Fassung vom 22. 11. 1989] oder der Beistand.
 Art. 44
@@ -863,6 +699,7 @@ der Zweckmässigkeit der einzelnen Verhandlungen und der Richtigkeit.
 3 Das Ergebnis der Prüfung ist in der Rechnungsschrift einzutragen und darauf die Rechnung mit Belegen
 
 dem Regierungsstatthalter zur Passation vorzulegen.
+
 Art. 50
 b Durch den Regierungsstatthalter
 1 Der Regierungsstatthalter macht den Tag der Passation der Vormundschaftsbehörde für sich und
@@ -881,16 +718,15 @@ Art. 51 [Fassung vom 10. 4. 2008]
 1 Die Vormundschaftsbehörde, der Vormund und der Bevormundete können bei der Justiz-, Gemeinde-
 
 und Kirchendirektion gegen die Rechnungspassation Beschwerde führen.
-2 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können binnen 30 Tagen an den
+2 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können binnen 30 Tagen an das
 
-Appellationshof des Obergerichts weitergezogen werden.
+Obergericht [Fassung vom 11. 6. 2009] weitergezogen werden.
 Art. 52
 6. Aufbewahrung der vormundschaftlichen Rechnungen
 1 Die genehmigten Vormundschaftsrechnungen und die ihnen zugrunde liegenden Inventarien werden auf
 
 dem Regierungsstatthalteramte aufbewahrt.
 2 Die letzte Rechnung bleibt bis zur nächsten Rechnungsablage beim Vormund.
-
 3 Schlussrechnungen sind binnen drei Monaten vom Tage der Passation an dem Regierungsstatthalter
 
 abzuliefern.
@@ -922,11 +758,9 @@ Art. 54
 G. Ertragsgemeinderschaft [Fassung vom 22. 11. 1989]
 Die Festsetzung des Anteils am Reingewinn einer Ertragsgemeinderschaft nach Artikel 347 ZGB findet
 bei Grundstücken durch die in Artikel 113 Ziffer 1 EG genannten ständigen Kommissionen statt.
-Art. 55
-H. Heimstätten [Fassung vom 22. 11. 1989]
-1 Die Begründung von Heimstätten nach Artikel 349 bis 358 ZGB ist gestattet.
-2 Die notwendigen Vorschriften werden durch Verordnung des Regierungsrates erlassen.
 
+Art. 55
+... [Aufgehoben am 11. 6. 2009]
 Vierter Abschnitt: Erbrecht
 Art. 56
 A. Pflichtteilsrecht der Geschwister
@@ -941,7 +775,6 @@ I. Siegelung
 1. Fälle
 Die Erbschaft ist ohne Verzug unter Siegel zu legen:
 1. wenn sich eine letztwillige Verfügung vorfindet;
-
 2. wenn die bekannten Erben nicht alle anwesend oder vertreten oder wenn sie nicht alle mündig
 sind;
 3. wenn ein Erbe ein öffentliches Inventar verlangt;
@@ -994,7 +827,6 @@ II. Verfahren
 1 Der Regierungsstatthalter ernennt auf den unverbindlichen Vorschlag der Erben zur Durchführung des
 
 Inventars einen Massaverwalter, der die Rechte und Pflichten eines Beistandes hat.
-
 2 Er führt die Aufsicht über die Durchführung des Inventars und entscheidet unter Vorbehalt der
 
 Weiterziehung über Beschwerden der Erben.
@@ -1036,6 +868,7 @@ Regierungsstatthalters, der, wenn die Miterben es verlangen, auch die Sicherstel
 585 ZGB).
 Art. 68
 III. Rechnungsruf
+
 1 Der Rechnungsruf (Art. 582 ZGB) ist am Wohnsitze des Erblassers öffentlich bekannt zu machen und,
 
 wo der Massaverwalter es für nötig findet, auch in denjenigen Blättern zu veröffentlichen, durch welche die
@@ -1055,7 +888,6 @@ V. Gebühren des Staates
 ... [Aufgehoben am 21. 5. 2000]
 Art. 71
 VI. Andere Fälle des öffentlichen Inventars
-
 Die Bestimmungen über das öffentliche Inventar (Art. 63 bis 70 EG) finden sinngemässe Anwendung auf
 den Rechnungsruf beim Anfalle einer Erbschaft an das Gemeinwesen (Art. 592 ZGB).
 Art. 72 [Fassung vom 21. 5. 2000]
@@ -1092,12 +924,13 @@ Art. 74 [Fassung vom 21. 6. 1995]
 III. Schätzung von Grundstücken bei Erbteilungen
 Bei Erbteilungen erfolgt die Feststellung des Verkehrswertes nach den Artikeln 617, 618 und 619 ZGB
 durch die Gültschätzungskommission.
+
 Art. 74a [Eingefügt am 10. 4. 2008]
 F. Rechtsschutz
 Verfügungen und Beschwerdeentscheide der Regierungstatthalterin oder des Regierungsstatthalters
 betreffend die Aufsicht über Willensvollstreckerinnen und Willensvollstrecker und andere erbrechtliche
 Vertreterinnen und Vertreter, Massregeln für die Sicherung der Erbschaft sowie das öffentliche Inventar
-können binnen 30 Tagen an den Appellationshof des Obergerichts weitergezogen werden.
+können binnen 30 Tagen an das Obergericht [Fassung vom 11. 6. 2009] weitergezogen werden.
 Fünfter Abschnitt: Sachenrecht
 Art. 75
 A. Zugehör
@@ -1110,7 +943,6 @@ und können als solche mit den Gebäuden mitverpfändet werden.
 Kraft und gilt nach Inkrafttreten des Zivilgesetzbuches als Ausdruck bisheriger Übung.
 Art. 76
 B. Neues Land, herrenlose und öffentliche Sachen, dauernde Bodenverschiebung
-
 I. Neues Land [Fassung vom 21. 6. 1995]
 1 Entsteht durch Anschwemmung, Anschüttung, Bodenverschiebung, Veränderung im Laufe oder Stand
 
@@ -1152,6 +984,7 @@ III. Dauernde Bodenverschiebung
 Die Gemeinden bezeichnen im Rahmen der amtlichen Vermessung die Gebiete mit dauernder
 Bodenverschiebung gemäss Artikel 660a ZGB [SR 210].
 Art. 79 [Fassung vom 7. 6. 1970]
+
 C. Nachbarrecht
 I. Bauten und Pflanzungen
 1. Grenzabstände
@@ -1172,7 +1005,6 @@ Für eingeschossige An- und Nebenbauten, die nicht für den dauernden Aufenthalt
 Tieren bestimmt sind, genügt ein Grenzabstand von 2 m, sofern die mittlere Fassadenhöhe dieser Bauten
 4 m und ihre Grundfläche 60 m2 nicht übersteigen.
 Art. 79b [Eingefügt am 7. 6. 1970]
-
 3. Vorspringende Bauteile
 Vorspringende offene Bauteile, wie Vordächer, Vortreppen, Balkone, dürfen von der Umfassungsmauer
 aus gemessen höchstens 1,20 m in den Grenzabstand hineinragen.
@@ -1211,6 +1043,7 @@ der beteiligten Nachbarn an der Brandmauer festzulegen ist.
 können im Grundbuch angemerkt werden.
 Art. 79g [Eingefügt am 7. 6. 1970]
 c Erhöhung
+
 Jeder Miteigentümer ist berechtigt, die Brandmauer auf seine Kosten zu erhöhen oder tiefer in den Boden
 hinunterzuführen. Baut der Nachbar an das neuerstellte Mauerstück an, so hat er sich gemäss Artikel 79f
 Absatz 2 einzukaufen.
@@ -1231,7 +1064,6 @@ b Eigentum
 1 Eine Stützmauer, welche auf der Grenze steht, gilt als Bestandteil des Grundstücks, dessen Eigentümer
 
 sie erstellt hat. Kann dies nicht festgestellt werden, so wird Miteigentum beider Nachbarn angenommen.
-
 2 Im übrigen sind die Vorschriften über die Brandmauern sinngemäss anwendbar.
 
 Art. 79k [Eingefügt am 7. 6. 1970]
@@ -1272,6 +1104,7 @@ Art. 79n [Eingefügt am 7. 6. 1970]
 11. Benützung von Mauern an der Grenze
 An Mauern und Wänden, die sich an oder auf der Grenze befinden, darf der Nachbar unentgeltlich
 unschädliche Vorrichtungen, namentlich Spaliere, anbringen.
+
 Art. 79o [Eingefügt am 7. 6. 1970]
 12. Betreten des nachbarlichen Grundes
 Der Nachbar hat das Betreten oder die vorübergehende Benützung seines Grundstückes zu gestatten,
@@ -1290,7 +1123,6 @@ zurückgenommen werden. Führt ein Weg oder ein Graben längs der Marche, so dar
 in diesen Abstand einbezogen werden.
 Art. 81
 III. Holztransportanlagen
-
 Waldeigentümer, die zur Holzabfuhr keine genügende Verbindung mit einer öffentlichen Strasse haben,
 sind berechtigt, gegen volle Entschädigung die Einräumung des Rechtes auf Erstellung von
 Holztransportanlagen, wie Holzlasse, Holzriesen aller Art, Rollbahnen und dergleichen zu verlangen.
@@ -1331,6 +1163,7 @@ Dem Staat und den Gemeinden steht das Recht zu, behufs Erstellung von Schutzvorr
 Naturereignisse wie Lawinen, Schneewehen, Erdrutsche, Überschwemmungen und dergleichen die
 Abtretung des nötigen Grund und Bodens oder die Einräumung dinglicher Rechte gegen volle
 Entschädigung zu verlangen. Schon bestehende derartige Schutzvorrichtungen dürfen ohne Zustimmung
+
 des Gemeinderates nicht beseitigt werden.
 Art. 85
 III. Sicherung durch Einfriedigung
@@ -1345,7 +1178,6 @@ V. Bodenverbesserungen
 Art. 101 [Fassung vom 11. 6. 2009]
 E. Fortleitung von Quellen
 In Bezug auf die Fortleitung von Quell- und Grundwasser findet das Wassernutzungsgesetz vom 23.
-
 November 1997 (WNG [BSG 752.41]) Anwendung.
 Art. 102
 F. Gemeinschaftliche Alpen, Wälder, Weiden u. a. Ausschluss der Teilung
@@ -1385,6 +1217,7 @@ Seybuch.
 2 Kuhrechte können veräussert und verpfändet werden, doch ist eine Verteilung unter einem Viertel
 
 Kuhrecht untersagt und darf nicht in das Seybuch eingetragen werden.
+
 3 Die Veräusserungs- und Verpfändungsverträge bedürfen der öffentlichen Beurkundung, soweit dies das
 
 Bundesrecht im Zusammenhang mit Grundstücksgeschäften vorschreibt. [Fassung vom 21. 6. 1995]
@@ -1440,6 +1273,7 @@ geordneten Beiträge der Grundeigentümer an den Kosten der Erstellung und des U
 Strasse, Trottoirs, Abzugskanälen, Beleuchtungs- und Wasserleitungsanlagen und dergleichen
 auf den betreffenden Grundstücken. Die Gemeinden sind berechtigt, dieses Pfandrecht in das
 Grundbuch eintragen zu lassen;
+
 7. zu Gunsten der Gemeinde, allen übrigen Pfandrechten nachgehend, zur Sicherung ihres
 Rückforderungsanspruchs für die dem Grundeigentümer auf Grund des Sozialhilfegesetzes
 gewährte wirtschaftliche Hilfe auf den Grundstücken des Hilfeempfängers. [Eingefügt am 11. 6.
@@ -1459,7 +1293,6 @@ Art. 112
 3. Schuldenabzug
 ... [Aufgehoben am 14. 3. 1995]
 Art. 113 [Fassung vom 21. 6. 1995]
-
 4. Amtliche Schätzung
 1 Die Gültschätzungskommissionen sind zuständig für die amtliche Schätzung
 
@@ -1496,63 +1329,10 @@ III. Pfandbriefe
 Die Bezeichnung der Pfandbriefanstalten, die Vorschriften über deren Ermächtigung und die Bedingungen
 für die Ausgabe von Pfandbriefen erfolgt bis zum Inkrafttreten der bundesrechtlichen Ordnung durch
 Dekret des Grossen Rates.
-Art. 117 [Fassung vom 10. 2. 1952]
-IV. Retentionsrecht des Staates
-1 Dem Staate steht an den Effekten und dem baren Gelde, die eine verhaftete Person bei ihrer Verhaftung
-
-in den Händen hat, sowie an den im Strafverfahren beschlagnahmten Gegenständen, Waren und Geldern,
-soweit diese dem Angeschuldigten zurückzuerstatten wären, ein gesetzliches Retentionsrecht öffentlichrechtlicher Natur zur Deckung der Staatskosten und allfälliger Bussen zu, zu denen der Angeschuldigte
-rechtskräftig verurteilt wird. Von diesem Retentionsrecht sind Gegenstände befreit, die gemäss Artikel 92
-SchKG [SR 281.1] der Pfändung nicht unterliegen.
-2 Im Rahmen der Voruntersuchung hat der Untersuchungsrichter die zur Sicherstellung des
-
-Retentionsrechtes notwendigen Verfügungen zu treffen. Über die Ausübung des Retentionsrechtes und
-seinen Umfang befindet im Falle einer strafrechtlichen Überweisung das urteilende Gericht, in den übrigen
-Fällen die Überweisungsbehörde. [Fassung vom 22. 11. 1989]
-3 Werden Gegenstände oder Waren nicht binnen drei Monaten nach rechtskräftiger Verurteilung
-
-ausgelöst, so ordnet der Regierungsstatthalter deren Verwertung durch freihändigen Verkauf oder
-Versteigerung an. Die Verwertung ist öffentlich auszuschreiben, wobei allfällige Dritteigentümer zur
-Anmeldung ihrer Rechte aufzufordern sind. Der Erlös wird zur Deckung von Bussen und Kosten
-verwendet. [Fassung vom 22. 11. 1989; Abs. 3–5 entsprechen den bisherigen Abs. 2–4]
-4 Weist ein Dritter nach, dass Gegenstände, Waren oder Gelder sein Eigentum sind, so sind sie dem
-
-Berechtigten herauszugeben. Wird dieser Nachweis erst nach der Verwertung erbracht, so wird der Erlös
-unter Abzug der Verwertungskosten dem Eigentümer ausgehändigt. [Fassung vom 22. 11. 1989; Abs. 3–5
-entsprechen den bisherigen Abs. 2–4]
-5 Bleibt zufolge Ausübung des staatlichen Retentionsrechtes eine vom Verletzten für den gerichtlich oder
-
-durch Vergleich festgesetzten Schadenersatz angehobene Betreibung erfolglos, oder ist von einer solchen
-Betreibung kein Ergebnis zu erwarten, so kann der Richter, welcher das rechtskräftige Urteil gefällt hat,
-dem Verletzten auf dessen Begehren den Verwertungserlös ganz oder zum Teil zuerkennen. [Fassung
-vom 22. 11. 1989; Abs. 3–5 entsprechen den bisherigen Abs. 2–4]
-6 Das Begehren ist binnen sechs Monaten nach der Rechtskraft des Urteils schriftlich und kurz begründet
-
-einzureichen. Der Entscheid ist appellabel, wenn der Verwertungserlös oder die geltend gemachte
-Forderung 8000 Franken erreicht. [Fassung vom 14. 3. 1995]
-Art. 118 [Fassung vom 22. 11. 1989]
-K. Strafrechtlicher Besitzesschutz
-I. Verbot
-Der Richter hat dem Besitzer eines Grundstückes auf sein Begehren ein Verbot zu bewilligen, durch das
-jede Störung des Besitzes mit einer auf Antrag auszufällenden Busse bis zu 1000 Franken bedroht wird.
-Art. 119
-II. Zustellung
-Richtet sich das Verbot gegen bestimmte Personen, so ist es ihnen durch den Betreibungsgehilfen
-zuzustellen, geht es gegen unbestimmte Personen, so ist es öffentlich bekannt zu machen und an
-demjenigen Orte des Grundstückes, wo die Besitzesstörung befürchtet wird, und wenn dieser Ort nicht gut
-zu bestimmen ist, an einem in die Augen fallenden Orte anzuschlagen.
-Art. 120 [Fassung vom 22. 11. 1989]
-III. Rechtsvorschlag
-1 Will ein Beteiligter das Verbot nicht anerkennen, so muss er innert 30 Tagen nach Zustellung oder seit
-
-Kenntnis des Verbotes gegen dasselbe durch mündliche oder schriftliche Erklärung beim Richter
-Rechtsvorschlag erheben. Der Richter gibt dem Verbotnehmer von einem Rechtsvorschlag amtlich
-Kenntnis.
-2 Durch den Rechtsvorschlag wird das Verbot gegenüber dem bestreitenden Beteiligten unwirksam. Zur
-
-Beseitigung des Rechtsvorschlages hat der Verbotnehmer den Weg eines ordentlichen Zivilprozesses zu
-betreten.
+Art. 117 bis 120
+... [Aufgehoben am 11. 6. 2009]
 Art. 121
+
 L. Grundbuch
 I. Anlage [Fassung vom 14. 3. 1995]
 Die Anlage des Grundbuches erfolgt nach Einwohnergemeinden.
@@ -1580,7 +1360,6 @@ Art. 122a
 Art. 123
 ... [Aufgehoben am 28. 3. 2006]
 Art. 124 [Fassung vom 11. 6. 2009]
-
 4. Aufsichtsbehörde und Rechtsschutz
 1 Die Justiz-, Gemeinde- und Kirchendirektion ist die kantonale Aufsichtsbehörde über die
 
@@ -1606,6 +1385,7 @@ Art. 128
 3. Anmeldung der Eintragung durch den Notar
 Der Notar hat die von ihm beurkundeten Geschäfte binnen 30 Tagen nach der Beurkundung von Amtes
 wegen zur Eintragung in das Grundbuch anzumelden.
+
 Art. 129
 ... [Aufgehoben am 14. 12. 2004]
 Art. 130
@@ -1631,7 +1411,6 @@ geeignete Person [Fassung vom 28. 3. 2006] .
 ortsübliche Bekanntmachung und die Mitwirkung eines Betreibungsweibels oder eines Gemeindebeamten.
 Art. 133
 II. Andere Versteigerungen
-
 Versteigerungen, bei denen die Vorschriften des Artikels 132 EG nicht beobachtet werden, stehen unter
 den Vorschriften des gewöhnlichen Kaufvertrages.
 Art. 134
@@ -1647,24 +1426,15 @@ B. Verbot der Güterschlächterei
 ... [Aufgehoben am 5. 12. 1986]
 Art. 136 [Fassung vom 14. 3. 1995]
 C. Hinterlegung von Miet- und Pachtzinsen [Fassung vom 14. 3. 1995]
-Die Hinterlegung von Miet- und Pachtzinsen nach Artikel 259 g und 288 Absatz 1 OR hat beim Mietamt
-am Ort der Miet- oder Pachtsache zu erfolgen.
+Die Hinterlegung von Miet- und Pachtzinsen nach Artikel 259 g und 288 Absatz 1 OR hat bei der
+regionalen Schlichtungsbehörde [Fassung vom 11. 6. 2009] am Ort der Miet- oder Pachtsache zu erfolgen.
 Art. 137
 D. Ferienordnung für Arbeitnehmer und Lehrlinge
 ... [Aufgehoben am 22. 11. 1989]
 Art. 138
-E. Darlehens- und Stellenvermittler
-Hinsichtlich der Darlehensvermittler kommen die Bestimmungen des Gesetzes vom 26. Februar 1888
-betreffend den Gewerbebetrieb der Gelddarleiher und Darlehensvermittler, Pfandleiher und Trödler sowie
-betreffend den Wucher [Aufgehoben, jetzt G vom 4. 11. 1992 über Handel und Gewerbe; BSG 930.1] und
-hinsichtlich der Stellenvermittler diejenigen des Konkordats vom 8. Januar 1887 zum Schutze junger Leute
-in der Fremde [Durch G vom 5. 10. 1952 über die Arbeitsvermittlung und die Arbeitslosenversicherung ist der
-Kanton Bern von diesen Bestimmungen zurückgetreten.] und der Vollziehungsverordnung vom 13. Februar
-1892 über die Stellenvermittlung von Dienstboten im Inlande [Durch G vom 5. 10. 1952 über die
-Arbeitsvermittlung und die Arbeitslosenversicherung ist der Kanton Bern von diesen Bestimmungen
-zurückgetreten.] zur Anwendung.
-
+... [Aufgehoben am 11. 6. 2009]
 Art. 138a
+
 F. Hinterlegung der Einzahlungen auf das Aktienkapital
 ... [Aufgehoben am 14. 3. 1995]
 Art. 139 [Fassung vom 28. 3. 2006]
@@ -1686,7 +1456,6 @@ Führung aus und legt mit ihm die Leistungsvereinbarung fest. [Fassung vom 11. 6
 6 Der Regierungsrat regelt die Aufsicht und Steuerung durch Verordnung. [Eingefügt am 11. 6. 2009]
 
 Art. 140
-
 ... [Aufgehoben am 11. 6. 2009]
 Art. 140a [Eingefügt am 22. 11. 1989]
 III. Veröffentlichung der Eintragung eines Gemeinderschaftsvertreters
@@ -1739,7 +1508,6 @@ EG untersagt.
 der Vormerkung von Amtes wegen durch besonderes Sendschreiben auf diese Vorschriften aufmerksam
 zu machen.
 Art. 163
-
 4. Vorbehaltene Pfandrechte
 Die Beteiligten können auf Grund einer schriftlichen Vereinbarung verlangen, dass auch in den Fällen des
 vorbehaltenen Pfandrechtes an Stelle der alten Pfandtitel Schuldbriefe des neuen Rechts mit Beibehaltung
@@ -1769,11 +1537,13 @@ hypothécaires» des neuen Kantonsteils.
 Ziffern 1, 3 und 4 des französischen Zivilgesetzbuches vorgesehenen Vorzugsrechte der
 Verkäufer, der Miterben und Miteigentümer und der Baumeister, Bauunternehmer, Maurer und
 anderer Arbeiter.
+
 Art. 166
 III. Nachrücken bei amortisationsweiser Rückzahlung
 Hat nach dem Grundpfandtitel des bisherigen Rechtes die Rückzahlung durch jährliche Amortisationen
 stattzufinden, so werden die nachfolgenden Pfandgläubiger als zum Nachrücken berechtigt betrachtet.
 Sowohl der Gläubiger als der Schuldner kann dieses Recht auf das Nachrücken im Sinne des Artikels 814
+
 ZGB im Grundbuch vormerken lassen.
 Art. 167
 C. Grundbuch
@@ -1781,8 +1551,8 @@ I. Einführung
 1 Das Grundbuch wird auf Grundlage der Vermessungswerke der Gemeinden und der Grundbuchblätter
 
 des kantonalen Grundbuches (Gesetz vom 27. Juni 1909 über die Bereinigung der Grundbücher im
-Kanton Bern [Aufgehoben durch G vom 14. 3. 1995 über die Organisation der Gerichtsbehörden in Zivil- und
-Strafsachen; BSG 161.1]) eingeführt.
+Kanton Bern [Aufgehoben, jetzt G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft; BSG 161.1] ) eingeführt.
 2 Es kann gleichzeitig für den ganzen Kanton oder nacheinander für einzelne Bezirke oder Gemeinden
 
 eingeführt werden.
@@ -1834,6 +1604,7 @@ Art. 172
 A. Zivilgesetzbuch als ergänzendes Recht
 Für diejenigen zivilrechtlichen Verhältnisse, deren Ordnung dem kantonalen Recht überlassen bleibt,
 gelten das schweizerische Zivilgesetzbuch und das Bundesgesetz vom 30. März 1911 betreffend die
+
 Ergänzung desselben (fünfter Teil: Obligationenrecht) als ergänzendes Recht.
 Art. 173
 B. Innerkantonales Recht
@@ -1847,11 +1618,11 @@ C. Abänderung des Artikels 36 des Gemeindegesetzes
 Art. 175
 D. Ordnung des gerichtlichen Verfahrens
 1. Im allgemeinen
-... [Hinfällig durch ZPO vom 7. 7. 1918; BSG 271.1]
+... [Hinfällig, jetzt EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
+Jugendstrafprozessordnung; BSG 271.1]
 Art. 176
 ... [Aufgehoben am 28. 3. 2006]
 Art. 177
-
 E. Aufhebung des kantonalen Zivilrechtes
 1 Die zivilrechtlichen Bestimmungen der kantonalen Gesetzgebung sind mit dem Inkrafttreten dieses
 
@@ -1888,6 +1659,7 @@ hier weggelassen; sie befinden sich im Band II der GS, Seiten 515 ff.
 Anhang III
 21.3.1911 G
 GS II/457, in Kraft am 1. 1. 1912
+
 Änderungen
 3. 9. 1939 G
 über die Regierungsstatthalter, GS V/447 (Art. 24), in Kraft am 1. 1. 1940
@@ -1907,7 +1679,6 @@ GS II/457, in Kraft am 1. 1. 1912
 7. 6. 1970 G
 Baugesetz, GS 1970/203 (Art. 118), in Kraft am 1. 1. 1971
 7. 6. 1970 G
-
 über Grundsätze des verwaltungsinternen Verfahrens sowie die Delegation von Verwaltungsbefugnissen
 des Regierungsrates, GS 1970/210 (Art. 18), in Kraft am 1. 1. 1971
 7. 6. 1970 G
@@ -1939,6 +1710,7 @@ GS 1993/425, in Kraft am 1. 1. 1994
 10. 11. 1993 V
 GS 1993/696, in Kraft am 1. 1. 1994
 24. 3. 1994 G
+
 über den Finanzhaushalt, BAG 94–89 (II.), in Kraft am 1. 1. 1995
 21. 6. 1995 G
 über das bäuerliche Boden- und Pachtrecht, BAG 95–109 (Art. 21), in Kraft am 1. 1. 1996
@@ -1959,7 +1731,6 @@ Steuergesetz, BAG 00–124 (Art. 290), in Kraft am 1. 1. 2001
 über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
 20.11.2002 G
 BAG 03–44, in Kraft am 1. 8. 2003
-
 19.2.2004 G
 über die Zivilprozessordnung; BAG 04–70 (II.), in Kraft am 1. 1. 2005
 14.12.2004 G
@@ -1981,6 +1752,6 @@ BAG 07–73, in Kraft am 1. 9. 2007
 BAG 08–123, in Kraft am 1. 1. 2009
 11.6.2009 EG
 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
-97),[BAG 10–5], in Kraft am 1. 1. 2010
+97),[BAG 10–5], in Kraft am 1. 1. 2010 bzw. 1. 1. 2011
 24.3.2010 G
 Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
