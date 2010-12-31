@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/158"
 title: "Ordonnance du DDPS du 16 avril 2002 sur le recrutement (OREC-DDPS)"
 short: "OREC-DDPS"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/158/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-158-20020501-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/158/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-158-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,11 @@ sur le recrutement
 511.110
 
 (OREC-DDPS)
-du 16 avril 2002 (Etat le 14 mai 2002)
+du 16 avril 2002 (Etat le 1er janvier 2011)
 
 Le Département fédéral de la défense, de la protection de la population et
-des sports,
-vu les art. 4, al. 3, 5, al. 2, 7, al. 4, 9, al. 2, 11, al. 3, 13, al. 4, 28, al. 2, 29, al. 2 et 31
-de l’ordonnance du 10 avril 2002 sur le recrutement1,
+des sports (DDPS),
+vu l'art. 28, al. 1, de l’ordonnance du 10 avril 2002 sur le recrutement1,2
 arrête:
 
 Section 1
@@ -34,9 +33,10 @@ Commandement du recrutement
 
 l’organisation, des finances et du personnel, dans le cadre des tâches qui incombent
 à la Confédération.
-2 Il prend toutes les décisions en relation avec le recrutement qui n’ont pas été attribuées à une autre unité administrative.
-3 Il est subordonné au Groupe du personnel de l’armée de l’Etat-major général
-(Grpa).
+2 Il prend toutes les décisions en relation avec le recrutement qui n’ont pas été attri-
+
+buées à une autre unité administrative.
+3 Il est subordonné à l’Etat-major de conduite de l'armée (EM cond A)3.
 
 Art. 2
 
@@ -49,9 +49,9 @@ Art. 3
 
 Gestion de la première instruction dans l’armée
 
-1 Chaque année, le Grpa fixe, dans le livre des contingents, le nombre de recrues à
+1 Chaque année, l’EM cond A fixe, dans le livre des contingents, le nombre de
 
-instruire pour chaque fonction.
+recrues à instruire pour chaque fonction.
 2 Les unités administratives responsables de l’instruction fixent la date et le lieu de
 
 l’instruction pour ces fonctions.
@@ -62,11 +62,17 @@ compte des possibilités d’instruction disponibles.
 RO 2002 892
 1
 RS 511.11
+2
+Nouvelle teneur selon le ch. I 2 de l’O du DDPS du 14 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6099).
+3
+La désignation de l'unité administrative a été adaptée en application de l'art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
+de cette mod. dans tout le texte.
 
 1
 
 511.110
-
 Art. 4
 
 Obligations militaires
@@ -76,7 +82,9 @@ Cantons
 1 La compétence cantonale est établie en fonction du domicile des conscrits; le
 
 commandement du recrutement peut admettre des exceptions.
-2 Les commandants d’arrondissements sont les interlocuteurs qualifiés de la Confédération, des conscrits et des militaires pour les questions liées au recrutement et
+2 Les commandants d’arrondissements sont les interlocuteurs qualifiés de la Confé-
+
+dération, des conscrits et des militaires pour les questions liées au recrutement et
 relevant de la responsabilité des cantons.
 
 Section 2
@@ -128,8 +136,8 @@ Convocation ou invitation à la journée d’information
 née d’information revêt la forme d’une lettre du commandement d’arrondissement,
 dans laquelle il donne des informations succinctes sur le but, l’obligation ou la possibilité de participer à cette journée ainsi que sur son déroulement.
 2 Les destinataires de la convocation ou de l’invitation à la journée d’information
-reçoivent simultanément:
 
+reçoivent simultanément:
 a.
 
 le programme de la journée d’information;
@@ -153,7 +161,7 @@ ministratives compétentes de la Confédération et des cantons:
 
 2
 
-Recrutement - O du DDPS
+Recrutement. O du DDPS
 
 a.
 
@@ -192,7 +200,9 @@ cantons peuvent convoquer leurs conscrits. Il veille à répartir ces périodes 
 
 disponibles. Dans la mesure du possible, ils veillent à ce que les conscrits accomplissent les journées de recrutement au plus tôt douze mois et au plus tard trois mois
 avant la date souhaitée pour le début de l’école de recrues.
-4 La convocation doit être envoyée aux conscrits aussi tôt que possible, mais six semaines au plus tard avant le début des journées de recrutement Un délai plus court
+4 La convocation doit être envoyée aux conscrits aussi tôt que possible, mais six se-
+
+maines au plus tard avant le début des journées de recrutement Un délai plus court
 sera accordé seulement à la demande de la personne concernée.
 5 La lettre d’information du commandant du centre de recrutement compétent sur le
 
@@ -205,10 +215,12 @@ Durée
 
 que la majorité des conscrits puissent, le même jour, se rendre de leur domicile au
 centre de recrutement et vice-versa avec les transports publics.
-2 Les conscrits qui sont obligés d’arriver au centre de recrutement la veille des journées de recrutement ou qui ne peuvent rentrer chez eux que le jour suivant le recrutement ont droit à la subsistance nécessaire ainsi qu’au logement.
-3 Les conscrits mentionnés à l’al. 2 se voient imputer un jour à titre de service
-d’instruction, de service de protection ou de service civil:
+2 Les conscrits qui sont obligés d’arriver au centre de recrutement la veille des jour-
 
+nées de recrutement ou qui ne peuvent rentrer chez eux que le jour suivant le recrutement ont droit à la subsistance nécessaire ainsi qu’au logement.
+3 Les conscrits mentionnés à l’al. 2 se voient imputer un jour à titre de service
+
+d’instruction, de service de protection ou de service civil:
 a.
 
 pour le voyage aller, si celui-ci doit commencer la veille avant 12.00 h;
@@ -251,7 +263,6 @@ Evaluation de l’aptitude physique
 
 conscrits, avec ses composantes que sont l’endurance, la force, la rapidité et la mobilité, ainsi que leurs capacités de coordination.
 2 Le commandement du recrutement détermine les disciplines faisant l’objet du test
-
 ainsi que les tableaux d’évaluation, en accord avec l’Office fédéral du sport.
 3 Les conscrits qui reçoivent la mention «très bien» ont le droit de recevoir la dis-
 
@@ -266,8 +277,8 @@ gence générale, l’aptitude à résoudre des problèmes, la concentration et 
 la flexibilité, l’application et le sentiment de sa propre valeur, ainsi que de connaître
 les intérêts et les hobbies des conscrits.
 2 Le commandement du recrutement détermine les examens à effectuer ainsi que les
-tableaux d’évaluation en collaboration avec des services spécialisés.
 
+tableaux d’évaluation en collaboration avec des services spécialisés.
 Art. 13
 
 Evaluation du psychisme
@@ -285,15 +296,14 @@ Evaluation de la compétence sociale
 
 1 L’évaluation de la compétence sociale permet de déterminer le comportement et la
 
-sensibilité des conscrits dans la société, au sein de la communauté et dans un
-groupe.
+sensibilité des conscrits dans la société, au sein de la communauté et dans un groupe.
 2 Le commandement du recrutement détermine les examens à effectuer et les ta-
 
 bleaux d’évaluation en collaboration avec des services spécialisés.
 
 4
 
-Recrutement - O du DDPS
+Recrutement. O du DDPS
 
 Art. 15
 
@@ -304,7 +314,9 @@ Examens d’aptitude
 1 Les examens d’aptitude permettent de savoir si les personnes concernées sont aptes
 
 à exercer certaines fonctions.
-2 Les examens d’aptitude ont lieu pendant les journées de recrutement dans la mesure où les conditions locales et le temps à disposition le permettent.
+2 Les examens d’aptitude ont lieu pendant les journées de recrutement dans la me-
+
+sure où les conditions locales et le temps à disposition le permettent.
 3 En collaboration avec les services spécialisés correspondants, le commandement
 
 du recrutement détermine:
@@ -327,8 +339,8 @@ tent les aptitudes techniques requises pour exercer certaines fonctions.
 
 sure où les conditions locales et le temps disponible le permettent.
 3 En collaboration avec les services spécialisés correspondants, les Forces terrestres
-et les Forces aériennes, le commandement du recrutement détermine:
 
+et les Forces aériennes, le commandement du recrutement détermine:
 a.
 
 les fonctions pour lesquelles un examen technique est nécessaire;
@@ -350,10 +362,11 @@ Profil des exigences
 commandement du recrutement en collaboration avec les Forces terrestres, les Forces aériennes et le Groupe des affaires sanitaires.
 2 Le profil des exigences pour les différentes fonctions de la protection civile est
 
-établi par l’Office fédéral de la protection civile, en collaboration avec le commandement du recrutement et les cantons.
+établi par l’Office fédéral de la protection de la population4, en collaboration avec le
+commandement du recrutement et les cantons.
 3 Le même profil des exigences s’applique aux hommes et aux femmes pour une
-fonction donnée.
 
+fonction donnée.
 Art. 18
 
 Affectation à une fonction militaire
@@ -361,10 +374,11 @@ Affectation à une fonction militaire
 1 L’affectation des conscrits à une fonction militaire est définitive, sous réserve des
 
 dispositions figurant aux al. 2 à 4.
-2 Les fonctions qui requièrent des examens ultérieurs d’aptitude spéciaux, des exa-
 
-mens techniques ou un contrôle de sécurité relatif aux personnes seront attribuées à
-titre provisoire jusqu’à ce que le conscrit ait passé avec succès ces examens.
+4
+
+La désignation de l'unité administrative a été adaptée en application de l'art. 16 al. 3 de l'O
+du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
 5
 
@@ -372,9 +386,13 @@ titre provisoire jusqu’à ce que le conscrit ait passé avec succès ces exame
 
 Obligations militaires
 
-3 Dans des cas dûment justifiés, le commandement du recrutement peut procéder à
-une nouvelle affectation:
+2 Les fonctions qui requièrent des examens ultérieurs d’aptitude spéciaux, des exa-
 
+mens techniques ou un contrôle de sécurité relatif aux personnes seront attribuées à
+titre provisoire jusqu’à ce que le conscrit ait passé avec succès ces examens.
+3 Dans des cas dûment justifiés, le commandement du recrutement peut procéder à
+
+une nouvelle affectation:
 a.
 
 jusqu’au début de l’école de recrues: de manière indépendante;
@@ -407,6 +425,7 @@ Début de l’école de recrues
 
 mois et au plus tard douze mois après les journées de recrutement.
 2 Il est possible de déroger à ces délais dans l’intérêt de la personne concernée, à
+
 condition toutefois que les besoins de l’armée n’en soient pas affectés.
 
 Section 6
@@ -434,6 +453,7 @@ l’aptitude fondamentale de certains cadres à assumer la fonction de cadre
 contractuel.
 
 2 Le contenu de l’examen correspond à celui de l’examen du profil de prestations
+
 des conscrits, compte tenu des exigences particulières requises des cadres.
 3 En collaboration avec les services spécialisés correspondants, le commandement
 
@@ -454,13 +474,13 @@ b.
 
 niveau II: potentiel de sous-officier supérieur ou d’officier;
 
+Recrutement. O du DDPS
+
+511.110
+
 c.
 
 niveau III: potentiel de commandant d’unité;
-
-Recrutement - O du DDPS
-
-511.110
 
 d.
 
@@ -502,48 +522,39 @@ Abrogation et modification du droit en vigueur
 
 1 Les dispositions légales suivantes sont abrogées:
 
-2
-3
-4
-
 a.
 
-l’ordonnance du DDPS du 26 août 1994 concernant le recrutement des
-conscrits2;
+l’ordonnance du DDPS du 26 août 1994 concernant le recrutement des conscrits5;
 
 b.
 
-l’ordonnance du DDPS du 10 novembre 1981 concernant l’examen des aptitudes physiques des conscrits3;
+l’ordonnance du DDPS du 10 novembre 1981 concernant l’examen des aptitudes physiques des conscrits6;
 
 c.
 
 l’ordonnance du DDPS du 26 août 1994 concernant les examens d’aptitude
-et les examens techniques pour les conscrits4.
+et les examens techniques pour les conscrits7.
+
+2 Les textes législatifs suivants sont modifiés comme suit:
+
+…8
+
+5
+6
+7
+8
 
 [RO 1994 2457, 1996 3025]
 [RO 1982 64, 1983 1055 art. 15 al. 2 let. g, 1990 264, 1994 2738]
 Non publiée au RO
+Les mod. peuvent être consultées au RO 2002 892.
 
 7
 
 511.110
+Art. 25
 
 Obligations militaires
-
-2 Les textes législatifs suivants sont modifiés comme suit:
-
-1. Ordonnance du DDPS du 12 février 1991 concernant la justice pénale militaire5
-Art. 1, let. a et b
-...
-b.
-
-abrogée
-
-2. Ordonnance du DDPS du 19 décembre 1994 sur l’organisation de l’armée
-(OOA-DDPS)6
-Art. 24, al. 2, phrase introductive et let. a
-...
-Art. 25
 
 Disposition transitoire
 
@@ -553,22 +564,17 @@ opérationnel, le commandement du recrutement règle, par le biais de directives
 transition entre l’actuel système de recrutement et le nouveau système avec information préalable, journée d’information et journées de recrutement.
 2 En vertu de l’art. 148, al. 1, de l’ordonnance du 7 décembre 1998 sur les contrôles
 
-militaires (OcoM)7, les unités administratives en charge du recrutement reçoivent
-tous les accès aux données nécessaires en vue de l’introduction du nouveau droit du
-recrutement jusqu’à la révision correspondante de l’OcoM, mais au plus tard
-jusqu’au 1er mai 2003.
+militaires9, les unités administratives en charge du recrutement reçoivent tous les
+accès aux données nécessaires en vue de l’introduction du nouveau droit du recrutement jusqu’à la révision correspondante de l’OcoM, mais au plus tard jusqu’au 1er
+mai 2003.
 Art. 26
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2002.
 
-5
-6
-7
+9
 
 8
 
-RS 322.21. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 513.111. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 511.22
+[RO 1999 941 2903 art. 121 ch. 1, 2001 190 ch. I 1. RO 2004 5299 art. 43]
