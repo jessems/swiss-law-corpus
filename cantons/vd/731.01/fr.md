@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "731.01"
 title: "LOI sur l'utilisation des lacs et cours d'eau dépendant du domaine public"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/14095e66-9e9f-4748-b996-105dd878efc8/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8bcc0cab-2460-4849-a2ff-6d9226ffff6d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20023"
 format: "portal-html"
 ---
@@ -217,7 +217,7 @@ décrète
 
 ###### Art. 30 Recouvrement des redevances et des frais[^24]
 
-<sup>1</sup> Les taxes et redevances prévues aux articles 13, 16 et 27 et le remboursement des frais avancés par l'Etat en vertu de l'article 29 sont garantis par une hypothèque légale privilégiée grevant les fonds où se trouvent les installations utilisées en vertu de la concession, conformément aux articles 188 à 190 de la loi d'introduction du Code civil.
+<sup>1</sup> Les taxes et redevances prévues aux articles 13, 16 et 27 et le remboursement des frais assurés par l'Etat en vertu de l'article 29 sont garantis par une hypothèque légale privilégiée grevant les fonds où se trouvent les installations utilisées en vertu de la concession, conformément au code de droit privé judiciaire vaudois[^25] .
 
 <sup>2</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition du département indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie de l'avis de perception certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 
@@ -260,8 +260,8 @@ décrète
 [^22]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 [^23]: Historique: Modif. 5 du 27.02.1963 (Modification Art. 29; entrée en vigueur au 01.04.1963)
 [^24]: Historique: Modif. 3 du 23.11.1959 (Modification Art. 30; entrée en vigueur au 01.01.1960) / Modif. 5 du 27.02.1963 (Modification Art. 30; entrée en vigueur au 01.04.1963) / Modif. 12 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 13 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^25]: Voir l'organigramme de l'Etat de Vaud
-[^26]: Code civil suisse du 10 décembre 1907, RS 210
-[^27]: Code rural et foncier du 07.12.1987 (BLV 211.41)
-[^28]: Code rural et foncier du 08.12.1987 (BLV 211.41)
-[^29]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^25]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^26]: Voir l'organigramme de l'Etat de Vaud
+[^27]: Code civil suisse du 10 décembre 1907, RS 210
+[^28]: Code rural et foncier du 07.12.1987 (BLV 211.41)
+[^29]: Code rural et foncier du 08.12.1987 (BLV 211.41)
