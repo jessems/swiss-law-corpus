@@ -1,58 +1,64 @@
 ---
 jurisdiction: "NE"
 number: "322.001"
-title: "Arrêté désignant le service de l'administration cantonale compétent pour décerner les mandats de répression"
+title: "Arrêté désignant le service de l'administration chargé de réprimer les infractions à la LAO"
 lang: "fr"
-version: "2008-08-15"
-source: "https://www.lexfind.ch/tolv/55620/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10482"
 format: "pdf"
 ---
 
 322.001
-13
-août
-2008
+22
+décembre
+2010
 
 Arrêté
-désignant le service de l'administration cantonale
-compétent pour décerner les mandats de répression
+désignant le service de l'administration chargé de
+réprimer les infractions à la LAO
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu le code de procédure pénale neuchâtelois (CPPN), du 19 avril 19451);
+vu la loi d'introduction du Code de procédure pénale suisse (LI-CPP), du 27
+janvier 2010)1;
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
 sécurité et des finances,
 arrête:
 
-Article premier Le bureau des frais de justice ainsi que le bureau des
-créances judiciaires, dépendants du service de la justice de l'Etat, sont les
-entités de l'administration cantonale compétentes pour recevoir l'avis et
-décerner les mandats de répression en cas de contraventions figurant dans
-l'annexe 1 de l'ordonnance sur les amendes d'ordre, du 4 mars 19962), et qui
-peuvent être réprimées par une amende d'ordre, et en cas d'infractions
-pouvant donner lieu à transaction selon la liste établie par le procureur général,
-du 1er février 20083).
-Art. 2 L'arrêté désignant le service de l'administration cantonale compétent
-pour décerner les mandats de répression, du 20 octobre 20044), est abrogé.
+Service de la
+justice
+
+Article premier Le service de la justice est chargé de réprimer les
+contraventions aux prescriptions fédérales sur la circulation routière prévues
+dans la loi sur les amendes d'ordre (LAO), du 24 juin 1970, et ses dispositions
+d'exécution, lorsque la contravention n'a pas pu être réprimée par la procédure
+relative aux amendes d'ordre.
+
+Abrogation du droit Art. 2 L'arrêté désignant le service de l'administration cantonale compétent
+en vigueur
+pour décerner les mandats de répression, du 13 août 2008, est abrogé.
+Entrée en vigueur
+et publication
+
 Art. 3
 
 1
 
-Le présent arrêté entre en vigueur le 15 août 2008.
+Le présent arrêté entre en vigueur le 1er janvier 2011.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2008 No 39
+o
+
+FO 2010 N 51
 1)
 RSN 322.0
-2)
-RS 741.031
-3)
-RSN 322,00
-4)
-FO 2004 N° 83
 
 1
