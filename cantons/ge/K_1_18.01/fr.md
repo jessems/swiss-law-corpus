@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18.01"
 title: "Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2009-10-31"
-source: "https://www.lexfind.ch/tolv/179294/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179295/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31795"
 format: "pdf"
 ---
@@ -46,8 +46,9 @@ c) être maintenus en dépression continue d'au moins 5 pascals par rapport aux 
 ventilation, certifiant que l'installation est conforme aux dispositions du présent article.
 3 Les locaux fumeurs doivent être signalés, de manière visible, notamment à leur entrée .
 Art. 4 Voies de droit
-Les décisions administratives prises dans le cadre de la loi et du présent règlement peuvent faire l'objet d'un recours au Tribunal administratif conformément aux articles 56A et suivants
-de la loi sur l'organisation judiciaire, du 22 novembre 1941, et de la loi sur la procédure administrative, du 12 septembre 1985, dans un délai de 30 jours dès leur notification.
+Les décisions administratives prises dans le cadre de la loi et du présent règlement peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (1) conformément
+à l’article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010(1), et à la loi sur la procédure administrative, du 12 septembre 1985, dans un délai de 30 jours dès leur
+notification.
 Art. 5 Entrée en vigueur
 Le présent règlement entre en vigueur simultanément à la loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, soit le 31 octobre 2009.
 Art. 6 Dispositions transitoires
@@ -80,10 +81,17 @@ K 1 18.01
 
 R d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics
 
-Modification : néant
-
 Date d'adoption
-07.10.2009
 
 Entrée en vigueur
+
+07.10.2009
+
 31.10.2009
+
+01.01.2011
+
+01.01.2011
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (4)
