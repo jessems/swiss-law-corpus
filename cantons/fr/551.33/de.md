@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.33"
 title: "Reglement betreffend die Pensionierung der Beamten der Kantonspolizei"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/24533/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/24535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5497"
 format: "pdf"
 ---
@@ -17,17 +17,20 @@ betreffend die Pensionierung der Beamten der
 Kantonspolizei
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 51 Abs. 2 des Gesetzes vom 17. Oktober 2001
-über das Staatspersonal (StPG);
+gestützt auf den Artikel 51 Abs. 2 des Gesetzes vom 17. Oktober 2001 über
+das Staatspersonal (StPG);
 auf Antrag der Finanzdirektion und der Justiz-, Polizei- und
 Militärdirektion,
 
 beschliesst:
 Art. 1
+
 Pensionierungsalter
+
 1 Das Pensionierungsalter für die Mitglieder des Kantonspolizeikorps und
-die Mitglieder des Sicherheitspolizeikorps (nachstehend: Polizeibeamte)
-wird auf 60 Jahre festgelegt.
+
+die Mitglieder des Kriminalpolizeikorps (nachstehend: Polizeibeamte) wird
+auf 60 Jahre festgelegt.
 2 Das Dienstverhältnis endet von Rechts wegen am Ende des Monats, in
 dem der Polizeibeamte das Alter von 60 Jahren erreicht hat.
 Art. 2 und 3
@@ -38,8 +41,8 @@ Befristete Zusatzrente
 a) Anspruch auf die Rente
 1 Zusätzlich zu der von der Pensionskasse des Staatspersonals (die
 Pensionskasse) ausbezahlten Alterspension hat der Polizeibeamte ab seiner
-Pensionierung Anrecht auf die Auszahlung einer Monatsrente, die
-befristete Zusatzrente genannt wird.
+Pensionierung Anrecht auf die Auszahlung einer Monatsrente, die befristete
+Zusatzrente genannt wird.
 2 Die Auszahlung dieser Rente erfolgt Ende jeden Monats.
 3 Die Höhe der Rente entspricht einer einfachen AHV-Höchstrente.
 4 Der Rentenanspruch kann weder abgetreten noch verpfändet werden.
@@ -48,27 +51,35 @@ befristete Zusatzrente genannt wird.
 
 Kantonspolizei, Pensionierung der Beamten – R
 
+Art. 5
+
 551.33
 
-Art. 5
 b) Erlöschen des Rentenanspruchs
+
 1 Das Anrecht auf die befristete Zusatzrente erlischt Ende des Monats, in
+
 dem der pensionierte Polizeibeamte das Alter erreicht hat, das ihn zum
 Bezug einer AHV-Rente berechtigt.
-2 Stirbt der pensionierte Polizeibeamte, bevor er dieses Alter erreicht hat,
-so erlischt der Anspruch auf die befristete Zusatzrente am Ende des
-Monats, in dem sein Tod erfolgt ist.
+2 Stirbt der pensionierte Polizeibeamte, bevor er dieses Alter erreicht hat, so
+erlischt der Anspruch auf die befristete Zusatzrente am Ende des Monats, in
+dem sein Tod erfolgt ist.
 3 Gelangt der pensionierte Polizeibeamte in den Genuss einer vollständigen
 Rente der eidgenössischen Invalidenversicherung (nachstehend: IV), so
 erlischt der Anspruch auf die befristete Zusatzrente am Ende des Monats,
 der der ersten Auszahlung der IV-Rente vorausgeht.
 4 Gelangt der pensionierte Polizeibeamte in den Genuss einer IV-Teilrente,
-so wird die befristete Zusatzrente um den Betrag der einfachen IVTeilrente gekürzt.
+so wird die befristete Zusatzrente um den Betrag der einfachen IV-Teilrente
+gekürzt.
 5 Wird eine IV-Rente rückwirkend ausbezahlt, so hat der pensionierte
 Polizeibeamte die zu viel erhaltenen befristeten Zusatzrenten
 zurückzuzahlen.
 Art. 6
+
 c) Beiträge
+
+1
+
 Die befristete Zusatzrente wird durch paritätisch auf Staat und
 Polizeibeamten verteilte Beiträge finanziert.
 2 Der Gesamtansatz der paritätischen Beiträge beträgt 1,9 % des
@@ -78,8 +89,6 @@ zu Lasten des Staates, 0,95 % zu Lasten des Beamten).
 Staatsdienst bis zur Auflösung des Dienstverhältnisses. Bezieht der Beamte
 jedoch kein Gehalt (beispielsweise im Falle unbezahlten Urlaubs), so
 schuldet er keine Beiträge.
-1
-
 Art. 7
 
 d) Rückzahlung der persönlichen Beiträge
@@ -90,7 +99,6 @@ verlässt, hat Anrecht auf die zinslose Rückzahlung seiner persönlichen
 Beiträge.
 2 Keine Rückzahlung erfolgt bei Auflösung des Dienstverhältnisses infolge
 Invalidität oder Tod.
-
 Art. 7a
 e) Obligatorischer Einkauf
 Neu eintretende Beamte sind verpflichtet, die fehlenden Beitragsjahre
@@ -148,27 +156,31 @@ Beitragsrückzahlungen noch verfügt.
 
 3
 
-551.33
-
 Kantonspolizei, Pensionierung der Beamten – R
 
 Art. 10
+
+551.33
+
 c) Finanzielles Gleichgewicht
-Das finanzielle Gleichgewicht des Zusatzrenten-Fonds ist nach dem
-System der Ausgabenverteilung, gerechnet auf eine Zeitspanne von zehn
-Jahren, zu wahren.
+
+Das finanzielle Gleichgewicht des Zusatzrenten-Fonds ist nach dem System
+der Ausgabenverteilung, gerechnet auf eine Zeitspanne von zehn Jahren, zu
+wahren.
 Art. 11
 
 d) Organe
 aa) Pensionskasse
-1
-Die Verwaltung des Zusatzrenten-Fonds wird, gemäss einer
-Vereinbarung zwischen Staat und Pensionskasse, der Pensionskasse
-übertragen.
+1 Die Verwaltung des Zusatzrenten-Fonds wird, gemäss einer Vereinbarung
+zwischen Staat und Pensionskasse, der Pensionskasse übertragen.
 2 Die Pensionskasse erstellt auf den 31. Dezember jeden Jahres die
 Rechnung des Zusatzrenten-Fonds und verfasst einen Verwaltungsbericht.
 Art. 12
+
 bb) Vorstand des Zusatzrenten-Fonds
+
+1
+
 Die Rechnung und der Verwaltungsbericht werden einem
 Überwachungsorgan vorgelegt, das sich aus dem Vorsteher der
 Finanzdirektion als Präsident, einem Vertreter der Sicherheits- und
@@ -177,50 +189,42 @@ und zwei Vertretern der Polizeibeamtenverbände zusammensetzt.
 2 Wird eine Anpassung der Beitragssätze erforderlich, so schlägt das
 Überwachungsorgan dem Staatsrat auf der Grundlage einer
 versicherungstechnischen Expertise eine Änderung der Ansätze vor.
-1
-
 Art. 13
 cc) Finanzinspektorat
-Die
-Rechnung
-des
-Zusatzrenten-Fonds
-Finanzinspektorat revidiert.
-
-wird
-
-jährlich
-
-vom
-
+Die Rechnung des Zusatzrenten-Fonds wird jährlich vom Finanzinspektorat
+revidiert.
 Art. 14
 Beschwerde
 Streitigkeiten über Ansprüche, die aus diesem Reglement abgeleitet
 werden, werden vom Kantonsgericht entschieden.
 2 Der Artikel 133 des Gesetzes über das Staatspersonal ist anwendbar.
+
 1
 
 Art. 15
 
 Übergangsbestimmungen
 a) Rückerstattung der vor 1975 einbezahlten Beiträge
-1 Ausser der in Artikel 7 vorgesehenen Rückzahlung hat der
-Polizeibeamte, dessen Dienstantritt vor dem 1. Juli 1975 erfolgt ist,
-Anrecht auf die zinslose Rückerstattung der bis zu diesem Datum
-geleisteten persönlichen Beiträge, falls er die Kantonspolizei vor dem Alter
-
+1 Ausser der in Artikel 7 vorgesehenen Rückzahlung hat der Polizeibeamte,
+dessen Dienstantritt vor dem 1. Juli 1975 erfolgt ist, Anrecht auf die
+zinslose Rückerstattung der bis zu diesem Datum geleisteten persönlichen
+Beiträge, falls er die Kantonspolizei vor dem Alter von 60 Jahren verlässt.
+Keine Rückerstattung erfolgt bei Auflösung des Dienstverhältnisses infolge
+Invalidität oder Tod.
+2 Die Rückerstattung erfolgt durch die Finanzverwaltung, zu Lasten der
+allgemeinen Staatsrechnung.
 4
 
 Kantonspolizei, Pensionierung der Beamten – R
 
+Art. 16
+
 551.33
 
-von 60 Jahren verlässt. Keine Rückerstattung erfolgt bei Auflösung des
-Dienstverhältnisses infolge Invalidität oder Tod.
-2 Die Rückerstattung erfolgt durch die Finanzverwaltung, zu Lasten der
-allgemeinen Staatsrechnung.
-Art. 16
 b) Unterbrechung des freiwilligen Einkaufs
+
+1
+
 Die Polizeibeamten, die im Zeitpunkt des Inkrafttretens dieses
 Reglements noch Abzahlungen der Einkaufssumme zu leisten haben,
 können diese unterbrechen, sobald sie gemäss Artikel 2 rückwirkend vier
@@ -229,9 +233,10 @@ Mitgliedschaftsjahre zurückgekauft haben.
 Pensionskasse zur richten.
 3 Die Unterbrechung erfolgt mit Wirkung auf den Zeitpunkt, in dem die
 Pensionskasse dem Betroffenen ihren Entscheid mitteilt.
-1
+Art. 16a
 
-Art. 16a c) Paritätischer Einkauf
+c) Paritätischer Einkauf
+
 Der paritätische Einkauf, den die Polizeiaspiranten und Polizeibeamten in
 Anwendung des Artikels 2 dieses Reglements in seiner bisherigen Fassung
 vornehmen mussten, bleibt für die Vorsorge des Versicherten erhalten.
@@ -241,28 +246,32 @@ Polizei nach dem 1. Januar 2005 beitreten. Die zu diesem Zeitpunkt bereits
 beim Staat angestellten Beamtinnen und Beamten sind von dieser
 Einkaufspflicht nicht betroffen.
 Art. 17
+
 Aufhebung
+
 Es werden aufgehoben:
 a) der Beschluss vom 15. Juli 1975 betreffend das Pensionsalter und die
 befristete Zusatzrente der Polizeibeamten;
 b) der Beschluss vom 8. Februar 1977 zur Ausführung des Artikels 51 des
 Gesetzes über die Pensionskasse des Staatspersonals;
 c) der Beschluss vom 8. Februar 1983 zur Änderung des Beschlusses vom
-15. Juli 1975 betreffend das Pensionsalter und die befristete
-Zusatzrente der Polizeibeamten.
+15. Juli 1975 betreffend das Pensionsalter und die befristete Zusatzrente
+der Polizeibeamten.
 Art. 18
+
 Inkrafttreten und Veröffentlichung
+
 1 Dieses Reglement tritt am 1. Januar 1984 in Kraft.
-5
-
-Kantonspolizei, Pensionierung der Beamten – R
-
-551.33
-
 2 Die Artikel 2, 3, 6 und 7 treten rückwirkend auf den 1. Juli 1983 in Kraft.
 3
 
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+5
+
+Kantonspolizei, Pensionierung der Beamten – R
+
+551.33
 
 6
