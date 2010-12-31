@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "825.3"
 title: "Einführungsverordnung zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/63815/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63817/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12191"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Regierungsrat
 Der Regierungsrat übt die Aufsicht betreffend den Vollzug der Gesetzgebung über die landwirtschaftliche Pacht aus.
 § 2
 
-... 8
+… 8
 
 § 3
 
@@ -50,12 +50,12 @@ Bewilligungen der Vereinbarung einer Fortsetzung der Pacht auf kürzere Zeit als
 
 3.
 
-Bewilligungen der parzellenweisen Verpachtung landwirtschaftlicher Gewerbe (Art. 30-32 des Bundesgesetzes);
+Bewilligungen der parzellenweisen Verpachtung landwirtschaftlicher Gewerbe (Art. 30–32 des Bundesgesetzes);
 
 4.
 
 Entscheide über die Einsprache gegen die Zupacht eines landwirtschaftlichen Gewerbes oder einer Parzelle (Art.
-33-35 des Bundesgesetzes);
+33–35 des Bundesgesetzes);
 
 5.
 
@@ -94,30 +94,16 @@ Zivilrechtspflege
 
 § 5
 
-Zuständigkeit
-1. Kleine Kammer des Kantonsgerichts 8
-
-Die Kleine Kammer des Kantonsgerichts beurteilt die folgenden zivilrechtlichen Streitigkeiten aus dem Pachtvertrag:
-1.
-
-Klagen auf Erstreckung des Pachtverhältnisses gemäss Art. 15 und Art. 26 des Bundesgesetzes;
-
-2.
-
-Klagen auf Anpassung der Vertragsbestimmungen gemäss Art. 28 des Bundesgesetzes.
+… 9
 
 § 6
 
-2. weitere Gerichtsbehörden 8
-
-Für alle übrigen zivilrechtlichen Streitigkeiten aus dem Pachtvertrag richtet sich die Zuständigkeit des Zivilrichters nach
-Art. 13-16a des Gerichtsgesetzes 4 .
-Verfahren 8
+… 9
 
 § 7
 
-Für das Verfahren vor den beiden Kammern des Kantonsgerichts sind die Bestimmungen über das beschleunigte
-Verfahren gemäss der Zivilprozessordnung 5 anwendbar.
+… 9
+
 2.
 
 Verwaltungsrechtspflege
@@ -126,7 +112,8 @@ Verwaltungsrechtspflege
 
 Einspracheverfahren 8
 
-Für das Einspracheverfahren vor dem Landwirtschaftsamt sind die Paragraphen 73-77 sowie § 79 der
+Für das Einspracheverfahren vor dem Landwirtschaftsamt sind die Paragraphen 73–77 sowie § 79 der
+
 Verwaltungsrechtspflegeverordnung 6 sinngemäss anwendbar.
 Beschwerde 8
 
@@ -220,3 +207,7 @@ NG 151.1 (heute aufgehoben)
 
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2001, A 2001 1459, A 2002, 6; vom Bund genehmigt am 28.
 Januar 2002; in Kraft seit 1. Januar 2002
+
+9
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
