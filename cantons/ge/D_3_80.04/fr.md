@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 80.04"
 title: "Règlement d’application de diverses dispositions fiscales fédérales"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172778/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31175"
 format: "pdf"
 ---
@@ -42,10 +42,10 @@ direct une liste détaillée des sommes reçues.
 publiés dans la Feuille d’avis officielle.
 4 La perception des impôts par acomptes est réservée (art. 161, al. 1, et 163, al. 1, de la loi fédérale).
 Art. 5 (21) Commission cantonale de recours
-1 La commission cantonale de recours en matière administrative, régie par la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi de procédure fiscale, du 4 octobre 2001,
-est chargée de connaître des recours en matière d'impôt fédéral direct.(27)
-2 La procédure est réglée par les articles 140 à 144 de la loi fédérale. Le montant des frais de la procédure devant la commission cantonale de recours (art. 144, al. 5, de la loi
-fédérale) est fixé en application des articles de la loi sur la procédure administrative, du 12 septembre 1985.
+1 Le Tribunal administratif de première instance (29), régi par la loi sur l'organisation judiciaire, du 26 septembre 2010 (29), et par la loi de procédure fiscale, du 4 octobre 2001, est
+chargé de connaître des recours en matière d'impôt fédéral direct.(27)
+2 La procédure est réglée par les articles 140 à 144 de la loi fédérale. Le montant des frais de la procédure devant le Tribunal administratif de première instance (29) (art. 144, al. 5, de
+la loi fédérale) est fixé en application des articles de la loi sur la procédure administrative, du 12 septembre 1985.
 Art. 6 (21) Impôt à la source, voies de droit
 1 Pour les retenues d’impôt à la source aussi bien en vertu du droit fédéral que du droit cantonal, la procédure de réclamation et celle de recours sont régies par les articles 23 et 24 de
 la loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994.
@@ -62,12 +62,12 @@ remise (art. 102, al. 4, et art. 167, al. 3, de la loi fédérale).
 l’impôt fédéral direct (art. 102, al. 4, de la loi fédérale).
 Art. 8 (21) Inventaire au décès
 L’autorité fiscale compétente au sens de l’article 159 de la loi fédérale est l’administration fiscale cantonale. L’apposition des scellés (art. 156, al. 2, de la loi fédérale) est du ressort de
-la Justice de paix (titre XIX, chapitre 1, de la loi de procédure civile, du 10 avril 1987).
+la Justice de paix (art. 58 à 69 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010(29)).
 Art. 9 (21) Soustractions d’impôt, violation des règles de procédure
 1 L’administration fiscale cantonale est chargée de la poursuite des soustractions d’impôt et des violations des règles de procédure (art. 182, al. 4, de la loi fédérale).
 Poursuite des délits fiscaux
 
-2 Le parquet du procureur général est l’autorité compétente pour la poursuite des délits fiscaux au vu des articles 186 et 187 de la loi fédérale (art. 188 de la loi fédérale).
+2 Le Ministère public (29) est l’autorité compétente pour la poursuite des délits fiscaux au vu des articles 186 et 187 de la loi fédérale (art. 188 de la loi fédérale).
 Art. 10(21) Récusation
 La direction de l’administration fiscale cantonale est désignée pour trancher les litiges en matière de récusation concernant un fonctionnaire cantonal (art. 109, al. 3, de la loi fédérale).
 
@@ -101,7 +101,7 @@ cantonal de l’impôt anticipé.
 Art. 14(4) Paiement aux contribuables
 La caisse de l’Etat effectue les remboursements en espèces sur l’ordre de l’office cantonal de l’impôt anticipé.
 Art. 15(4) Commission de recours
-1 La commission cantonale de recours en matière administrative, régie par la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi de procédure fiscale, du 4 octobre 2001,
+1 Le Tribunal administratif de première instance (29), régi par la loi sur l'organisation judiciaire, du 26 septembre 2010 (29), et par la loi de procédure fiscale, du 4 octobre 2001,
 fonctionne comme commission cantonale de recours, au sens de l'article 35, alinéa 2, LIA.(27)
 2 La procédure et les voies de recours sont régies par les articles 54 à 56 LIA et, à titre complémentaire, par la loi de procédure fiscale, du 4 octobre 2001. (27)
 Art. 16(4) Imputation sur les impôts cantonaux et communaux
@@ -242,12 +242,14 @@ Entrée en vigueur
 08.12.2008
 15.12.2008
 18.05.2010
+01.01.2011
 
 28.02.2006
 11.11.2008
 01.01.2009
 01.01.2009
 18.05.2010
+01.01.2011
 
 a. approuvé par le département fédéral des finances et des douanes le 24.09.1959
 Modifications :
@@ -282,3 +284,4 @@ n.t. : chap. IIA, 17A-17D
 26. n.t. : 7/1
 27. n. : 15/2; n.t. : 5/1, 15/1
 28. n.t. : rectification selon 7C/1, B 2 05 (17A)
+29. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2, 8, 9/2, 15/1)
