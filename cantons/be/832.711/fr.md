@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "832.711"
 title: "Verordnung über die Familienzulagen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104015/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/104020/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19996"
 format: "pdf"
 ---
@@ -161,10 +161,10 @@ Art. 9
 Fusion ou dissolution de caisses
 1 Dans le cas où une caisse de compensation pour allocations familiales doit être dissoute, l'Office des
 
-assurances sociales et de la surveillance des fondations exige de la part des organes responsables de
-cette caisse une déclaration de garantie écrite ou, de la part de la caisse elle-même, l'assurance qu'une
-partie appropriée de ses réserves pourra couvrir, le cas échéant, les créances en matière d'allocations
-familiales jusqu'à ce que les prétentions à des allocations familiales soient prescrites.
+assurances sociales et de la surveillance des fondations exige de la part des organismes responsables
+[Teneur du 1. 12. 2010] de cette caisse une déclaration de garantie écrite ou, de la part de la caisse ellemême, l'assurance qu'une partie appropriée de ses réserves pourra couvrir, le cas échéant, les créances
+en matière d'allocations familiales jusqu'à ce que les prétentions à des allocations familiales soient
+prescrites.
 2 Si la caisse de compensation pour allocations familiales qui reprend les obligations financières ainsi que
 
 les employeurs et les personnes indépendantes affiliés à la caisse devant être dissoute fournit une
@@ -276,8 +276,8 @@ stable.
 l'alinéa 1 seront affiliés à la Caisse d'allocations familiales du canton de Berne rétroactivement au 1er
 janvier 2009.
 Art. 17
-Caisses de compensation pour allocations familiales existantes
 
+Caisses de compensation pour allocations familiales existantes
 Les caisses de compensation pour allocations familiales au sens de l'article 14, lettre a LAFam existant
 sous le régime de l'ancien droit conservent leur reconnaissance. Les caisses de compensation pour
 allocations familiales au sens de l'article 14, lettre c LAFam sont autorisées à poursuivre l'exécution du
@@ -338,3 +338,6 @@ Le Département fédéral de l'intérieur a pris acte de la présente ordonnance
 Appendice
 17.9.2008 O
 ROB 08–107; en vigueur dès le 1. 1. 2009
+Modification
+1.12.2010 O
+ROB 10–107; en vigueur dès le 1. 1. 2011
