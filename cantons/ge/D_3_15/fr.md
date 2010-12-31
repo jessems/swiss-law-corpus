@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/173999/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31293"
 format: "pdf"
 ---
@@ -169,9 +169,12 @@ ou cession d’entreprise selon l’article 181, CO);
 c) en cas de scission d’une entreprise par transfert de parties distinctes de celle-ci à d’autres sociétés de capitaux ou sociétés coopératives, lorsque l’exploitation de ces parties se
 poursuit sans changement.
 2 L’imposition des réévaluations comptables et des prestations complémentaires est réservée.
-Art. 17 Remploi
-Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés, les réserves latentes inhérentes à ces biens peuvent être reportées, dans un délai raisonnable, sur des
-éléments acquis en remploi qui remplissent la même fonction; le report de réserves latentes sur des éléments de fortune sis hors de Suisse est exclu.
+Art. 17(9) Remploi
+1 Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés, les réserves latentes de ces biens peuvent être reportées, dans un délai raisonnable, sur les biens
+immobilisés acquis en remploi, si ces biens sont également nécessaires à l’exploitation et se trouvent en Suisse. L’imposition en cas de remplacement d’immeubles par des biens
+mobiliers est réservée.
+2 En cas de remplacement de participations, les réserves latentes peuvent être reportées sur une nouvelle participation si la participation aliénée était égale à 10% au moins du capitalactions ou du capital social ou à 10% au moins du bénéfice et des réserves de l’autre société et si la société de capitaux ou la société coopérative a détenu cette participation pendant
+un an au moins.
 Art. 18 Règles particulières pour les associations, fondations et fonds de placement
 1 Les cotisations versées aux associations par leurs membres et les apports à la fortune des fondations ne font pas partie du bénéfice imposable.
 2 Les dépenses liées à l’acquisition des recettes imposables des associations peuvent être entièrement déduites de ces recettes; les autres dépenses ne peuvent l’être que dans la
@@ -186,11 +189,11 @@ déficitaire dans le cadre d’un assainissement, à condition que celles-ci ne 
 
 Section 2 Calcul de l’impôt
 Art. 20 Sociétés de capitaux et coopératives
-
 Le taux d’impôt sur le bénéfice net est fixé à 10%. (2)
 Art. 21 Réduction pour participations ayant une influence déterminante
-1 Lorsqu’une société de capitaux ou une société coopérative possède 20% au moins du capital-actions ou du capital social d’une autre société ou une participation représentant une
-valeur vénale d’au moins 2 millions de francs, l’impôt sur le bénéfice est réduit proportionnellement au rapport entre le rendement net de ces participations et le bénéfice net total.
+1 Lorsqu’une société de capitaux ou une société coopérative possède 10% au moins du capital-actions ou du capital social d’une autre société ou participe pour 10% au moins au
+bénéfice et aux réserves d’une autre société ou possède une participation représentant une valeur vénale d’au moins un million de francs, l’impôt sur le bénéfice est réduit
+proportionnellement au rapport entre le rendement net des participations et le bénéfice net total.(9)
 2 Le rendement net des participations correspond au revenu de ces participations, diminué des frais de financement y relatifs et d'une contribution de 5% destinée à la couverture des
 frais d'administration, sous réserve de la preuve de frais d'administration effectifs inférieurs ou supérieurs à ce taux. Sont réputés frais de financement les intérêts passifs ainsi que les
 autres frais qui sont économiquement assimilables à des intérêts passifs. Font également partie du revenu des participations les bénéfices en capital provenant de participations ainsi
@@ -203,10 +206,12 @@ c) les bénéfices de réévaluation provenant de participations. (5)
 bénéfice et porté en diminution du bénéfice net imposable.
 5 Les bénéfices en capital n’entrent dans le calcul de la réduction que :
 a) dans la mesure où le produit de l’aliénation est supérieur au coût d’investissement;
-b) si la participation aliénée était égale à 20% au moins du capital-actions ou du capital social de l’autre société et si la société de capitaux ou la société coopérative l’a détenue
-pendant un an au moins.(5)
-6 Les corrections de valeur ainsi que les amortissements effectués sur le coût d’investissement des participations d’au moins 20% sont ajoutés au bénéfice imposable dans la mesure
-où ils ne sont plus justifiés. (5)
+b) si la participation aliénée était égale à 10% au moins du capital-actions ou du capital social d’une autre société ou si elle avait un droit fondé sur 10% au moins du bénéfice et
+des réserves d’une autre société et que la société de capitaux ou la société coopérative l’a détenue pendant un an au moins; si la participation tombe au-dessous de 10% à la
+suite d’une aliénation partielle, la réduction ne peut être accordée sur chaque bénéfice d’aliénation ultérieur que si la valeur vénale des droits de participation à la fin de l’année
+fiscale précédant l’aliénation s’élevait à un million de francs au moins.(9)
+6 Les corrections de valeur et les amortissements effectués sur le coût d’investissement des participations qui remplissent les conditions prévues à l'alinéa 5, lettre b, sont ajoutés au
+bénéfice imposable dans la mesure où ils ne sont plus justifiés.(9)
 Art. 22 Holding
 1 Les sociétés de capitaux et les sociétés coopératives dont le but statutaire principal consiste à gérer durablement des participations et qui n’ont pas d’activité commerciale en Suisse
 ne paient pas d’impôt sur le bénéfice, sous réserve de l’alinéa 2, lorsque ces participations ou leur rendement représentent au moins deux tiers du total des actifs ou des recettes.
@@ -308,12 +313,12 @@ Art. 29 Holding et sociétés auxiliaires
 Le capital propre imposable des sociétés définies aux articles 22 et 23 comprend le capital-actions et le capital-participation ou le capital social libéré, les réserves ouvertes et la part
 des réserves latentes qui aurait été constituée au moyen de bénéfices imposés, si l’impôt sur le bénéfice était prélevé.
 Art. 30(1) Capital propre dissimulé
+
 Le capital propre imposable de sociétés de capitaux et des sociétés coopératives est augmenté de la part de leurs fonds étrangers qui est économiquement assimilable au capital
 propre.
 Art. 31 Sociétés de capitaux et coopératives en liquidation
 1 Le capital propre imposable des sociétés de capitaux et des sociétés coopératives qui sont en liquidation à la fin d’une période fiscale correspond à leur fortune nette.
 2 La fortune nette est déterminée conformément aux dispositions applicables aux personnes physiques.
-
 Art. 32 Associations, fondations, fonds de placement et autres personnes morales
 1 Le capital propre imposable des associations, fondations, fonds de placement et autres personnes morales correspond à leur fortune nette, déterminée conformément aux
 dispositions applicables aux personnes physiques.
@@ -417,7 +422,7 @@ au-dessus de 2 000 000
 
 4,25
 
-Art. 36A(9) Réduction de l’impôt sur le capital
+Art. 36A(10) Réduction de l’impôt sur le capital
 L’impôt sur le capital, calculé selon les dispositions des articles 33 à 36, est réduit du montant de l’impôt sur le bénéfice calculé selon les articles 20 à 25. La réduction ne peut toutefois
 excéder 8 500 F.
 
@@ -456,13 +461,13 @@ l’usage est lié aux droits cédés, l’impôt sur le bénéfice en capital r
 l’immeuble à l’actionnaire doit être inscrit au Registre foncier au plus tard le 31 décembre 2003. A ces conditions, l’impôt dû par l’actionnaire sur l’excédent de liquidation constitué par la
 réserve sur l’immeuble et les réserves ouvertes comptabilisées au 31 décembre 1999 est réduit dans la même proportion. L’impôt dû par l’actionnaire sur l’excédent de liquidation
 constitué par les bénéfices d’exploitation non distribués des exercices 2000 à 2003 n’est pas réduit.(4)
+
 Art. 43 Sociétés auxiliaires et de participations financières
 Les sociétés taxées avant le 1 er janvier 1995 conformément à l’article 65 (ancienne teneur) de la loi générale sur les contributions publiques, du 9 novembre 1887, restent soumises
 aux règles de détermination du bénéfice net imposable et aux taux d’imposition résultant de cette disposition jusqu’au 31 décembre 2000; elles peuvent toutefois y renoncer et
 demander l’application du nouveau droit.
 Art. 44 Sociétés coopératives immobilières
 Jusqu’au 31 décembre 2000, les sociétés coopératives immobilières que la Confédération soutient selon les articles 51 et 52 de la loi fédérale encourageant la construction et
-
 l’accession à la propriété de logements, du 4 octobre 1974, sont imposées selon les taux d’impôt applicables aux associations, fondations, fonds de placement et autres personnes
 morales.
 Art. 45(1) Clauses de réciprocité
@@ -516,11 +521,13 @@ Entrée en vigueur
 23.03.2007
 01.06.2008
 18.09.2008
+17.05.2009
 27.09.2009
 
 22.05.2007
 01.01.2009
 01.01.2009
+01.01.2011
 01.01.2009
 
 Modifications :
@@ -534,4 +541,5 @@ a. : 21/3a
 6. n.t. : 42/4
 7. n.t. : 13/c
 8. n.t. : 9/3, 10/2
-9. n. : 36A
+9. n.t. : 17, 21/1, 21/5b, 21/6
+10. n. : 36A
