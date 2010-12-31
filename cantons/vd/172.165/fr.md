@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.165"
 title: "LOI sur les préfets et les préfectures"
 lang: "fr"
-version: "2009-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a060530d-e4e5-457d-8c3c-6a488e5cd63c/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/76949e1e-ecf5-4b93-83ec-72758d723bd0/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22286"
 format: "portal-html"
 ---
@@ -169,8 +169,8 @@ décrète
 <sup>1</sup> Le préfet statue sur toute cause que la législation pénale place dans sa compétence. Il pourvoit notamment :
 
 - a. à la répression des contraventions ;
-- b. à la répression de certains délits, fixés dans un règlement du Tribunal cantonal ; il prononce des amendes, des peines pécuniaires jusqu'à 90 jours-amende ou des travaux d'intérêt général jusqu'à 360 heures ;
-- c. à l'encaissement des amendes qu'il prononce.
+- b. ...
+- c. à l'encaissement des amendes qu'il prononce. Il peut déléguer les tâches de recouvrement à un service de l'administration.
 
 ###### Art. 19 Compétences en matière de baux
 
