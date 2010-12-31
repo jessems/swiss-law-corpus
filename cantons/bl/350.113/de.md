@@ -3,248 +3,362 @@ jurisdiction: "BL"
 number: "350.113"
 title: "Reglement für die Gebäudeeinschätzung"
 lang: "de"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/9686/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/9693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2713"
 format: "pdf"
 ---
 
-350.113
-
 1
-
-Reglement
-für die Gebäudeeinschätzung
 
 350.113
 
-2
-1
-
-Jedes Objekt, das in baulicher Hinsicht eine Einheit bildet, wird grundsätzlich
-als Gebäude einzeln geschätzt und versichert.
-2
-Liegenschaften mit Stockwerkeigentum werden als Ganzes eingeschätzt und
-als ein Gebäude versichert.
-
-Vom 2. Dezember 1988
-§4
-Gebäudeähnliche Objekte
-Gebäudeähnliche Objekte werden gesondert geschätzt und auf freiwilliger Basis
-versichert.
-GS 29.755
-
+Reglement für die Gebäudeeinschätzung
+Vom 2. Dezember 1988 (Stand 1. Januar 2011)
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung
-(BGV), gestützt auf § 6 Absatz 3 Buchstabe k des Sachversicherungsgesetzes
-vom 12. Januar 1981 1 und § 2 Absatz 3 der Regierungsratsverordnung vom 1.
-Dezember 19812 , zum Sachversicherungsgesetz, beschliesst:
+(BGV),
+gestützt auf § 6 Absatz 3 Buchstabe k des Sachversicherungsgesetzes vom
+12. Januar 19811) und § 2 Absatz 3 der Regierungsratsverordnung vom 1. Dezember 19812) zum Sachversicherungsgesetz,
+beschliesst:
 
-§5
-Teile und Einrichtungen
-1
-Das "Merkblatt zur Abgrenzung Gebäude-/Fahrhabeversicherung" beschreibt
-diejenigen Teile und Einrichtungen, die mit dem Gebäude versichert sind.
-2
-Es bildet als Anhang 1 einen integrierenden Bestandteil dieses Reglementes.
-C.
-
-A.
-
-§1
+1 Grundsätze
+§ 1
 Zweck
 1
 Dieses Reglement legt die wesentlichen Schätzungsgrundlagen fest.
 2
 Die Direktion wird ermächtigt, ergänzende Einschätzungsrichtlinien zu erlassen.
-§2
+§ 2
 Begriffe
 1
-Als Neuwert gilt die Kostensumme, die für die Neuerstellung des Gebäudes in
-gleicher Art, gleicher Grösse und gleichem Ausbau erforderlich ist.
+Als «Neuwert» gilt die Kostensumme, die für die Neuerstellung des Gebäudes
+in gleicher Art, gleicher Grösse und gleichem Ausbau erforderlich ist.
 2
-Als Zeitwert gilt der Neuwert abzüglich der Wertverminderung, die seit der Erstellung zufolge Alters, Abnutzung oder aus andern Gründen eingetreten ist.
+Als «Zeitwert» gilt der Neuwert abzüglich der Wertverminderung, die seit der
+Erstellung zufolge Alters, Abnutzung oder aus andern Gründen eingetreten ist.
 3
-Als Brandlagerschätzung gilt der Versicherungsneuwert abzüglich Altersentwertung, Basiswert 1939 = Index 100 Punkte.
+Als «Brandlagerschätzung» gilt der Versicherungsneuwert abzüglich Altersentwertung, Basiswert 1939 = Index 100 Punkte.
 4
-Als effektive Baukosten gelten die Aufwendungen, die für die Erstellung des
-Gebäudes erforderlich waren.
+Als «effektive Baukosten» gelten die Aufwendungen, die für die Erstellung
+des Gebäudes erforderlich waren.
 5
-Als Investitionsmehrwert gilt der Mehrwert, den ein Gebäude als Folge einer
-Investition erhält. Renovationen und Unterhalt stellen keine Investitionsmehrwerte
-dar.
+Als «Investitionsmehrwert» gilt der Mehrwert, den ein Gebäude als Folge einer Investition erhält. Renovationen und Unterhalt stellen keine Investitionsmehrwerte dar.
 
-§6
-Relevante Kosten
-Die Neuwertversicherung umfasst die Kosten für:
-a. Aushub, Rohbau, Installationen und Endausbau des Gebäudes zu handelsüblichen Preisen;
-b. Architekten- und Ingenieurhonorare;
-c. Bewilligungen;
-d. Bauzeitversicherungen;
-e. Finanzierung ab Baubeginn.
-§7
-Ausschluss von der Neuwertversicherung
-Wenn der Zeitwert eines Gebäudes nicht mindestens 50% des Neuwertes erreicht, kann es die Direktion nur zum Zeitwert oder mit einer festen Versicherungssumme versichern.
-D.
+1) GS 27.690, SGS 350
+2) GS 27.847, SGS 350.11
 
-B.
+* Änderungstabellen am Schluss des Erlasses
 
-Schätzungsobjekte
+GS 29.755
 
-§3
+2
 
+350.113
+
+2 Schätzungsobjekte
+§ 3
 Gebäude
+1
+Jedes Objekt, das in baulicher Hinsicht eine Einheit bildet, wird grundsätzlich
+als Gebäude einzeln geschätzt und versichert.
+2
+Liegenschaften mit Stockwerkeigentum werden als Ganzes eingeschätzt und
+als 1 Gebäude versichert.
+§ 4
+Gebäudeähnliche Objekte
+1
+Gebäudeähnliche Objekte werden gesondert geschätzt und auf freiwilliger
+Basis versichert.
+§ 5
+Teile und Einrichtungen
+1
+Das «Merkblatt zur Abgrenzung Gebäude-/Fahrhabeversicherung» beschreibt
+diejenigen Teile und Einrichtungen, die mit dem Gebäude versichert sind.
+2
+Es bildet als Anhang 1 einen integrierenden Bestandteil dieses Reglementes.
 
-GS 27.690, SGS 350
-GS 27.847, SGS 350.11
+3 Versicherungswerte
+§ 6
+Relevante Kosten
+1
+Die Neuwertversicherung umfasst die Kosten für:
+a.
+Aushub, Rohbau, Installationen und Endausbau des Gebäudes zu handelsüblichen Preisen;
+b.
+Architekten- und Ingenieurhonorare;
+c.
+Bewilligungen;
+d.
+Bauzeitversicherungen;
+e.
+Finanzierung ab Baubeginn.
+§ 7
+Ausschluss von der Neuwertversicherung
+1
+Wenn der Zeitwert eines Gebäudes nicht mindestens 50% des Neuwertes erreicht, kann es die Direktion nur zum Zeitwert oder mit einer festen Versiche rungssumme versichern.
 
-40 - 1.1.1989
+* Änderungstabellen am Schluss des Erlasses
 
-Schätzungsverfahren
+GS 29.755
 
-§8
+3
+
+350.113
+
+4 Schätzungsverfahren
+§ 8
 Durchführung
+1
 Die BGV oder die Gemeinde zeigt dem Eigentümer den Zeitpunkt der Schätzung vorgängig schriftlich an.
 2
-Die Schätzung wird durch einen oder zwei Schätzer vorgenommen.
+Die Schätzung wird durch 1 oder 2 Schätzer vorgenommen.
 3
 Die BGV stellt dem Eigentümer aufgrund der Schätzung eine Versicherungspolice aus.
-
-1
-
-1
-2
-
-Versicherungswerte
-
-Grundsätze
-
-350.113
-
-3
-§9
+§ 9
 Gegenstand der Schätzung
+1
 Die Schätzung besteht aus:
-a. Gebäudebescheibung,
-b. Detailaufnahme,
-c. Gebäudeklassierung,
-d. Gebäudebewertung,
-e. Altersentwertung,
-f. Erfassung von Risiken,
-g. Ausschluss und Deckungsvorbehalt,
-h. Aufnahme von gebäudeähnlichen Objekten.
-
-350.113
-
-4
-Punkte.
-
-§ 13
-Altersentwertung
-1
-Bei jeder Schätzung ist die Entwertung, die seit der Erstellung des Gebäudes
-zufolge Alters, Abnutzung oder aus andern Gründen eingetreten ist, in Prozenten
-festzuhalten.
-2
-Die BGV gibt der Gemeinde die Brandlagerschätzung bekannt.
-3
-Die "Tabelle zur Altersentwertung" bildet als Anhang 3 einen integrierenden
-Bestandteil dieses Reglementes.
-§ 14
-Ausschluss und Deckungsvorbehalt
-Kann ein Gebäude oder ein Gebäudeteil wegen seiner Konstruktion oder seines
-Zustandes überhaupt nicht oder gegen bestimmte Gefahren nicht versichert
-werden, so vermerkt dies der Schätzer auf dem Einschätzungsprotokoll.
-2
-Die Direktion verfügt gestützt auf diese Angaben einen entsprechenden Ausschluss oder Deckungsvorbehalt.
-3
-In Zweifelsfällen sind Gebäudeteile und Einrichtungen, die nicht in die Versicherung aufgenommen werden, im Einschätzungsprotokoll unter der Rubrik
-"ausgeschlossen" aufzuführen.
-1
-
+a.
+Gebäudebescheibung,
+b.
+Detailaufnahme,
+c.
+Gebäudeklassierung,
+d.
+Gebäudebewertung,
+e.
+Altersentwertung,
+f.
+Erfassung von Risiken,
+g.
+Ausschluss und Deckungsvorbehalt,
+h.
+Aufnahme von gebäudeähnlichen Objekten.
 § 10
 Gebäudebeschreibung und Detailaufnahme
-Im Formular "Einschätzungsprotokoll" wird bei jeder Schätzung festgehalten:
-a. eine Beschreibung des Gebäudes mit Angaben über den Gebäudeausbau
-und den Verwendungszweck;
-b. die Situation des Objektes mit einer massstäblichen Skizze;
-c. das Raumprogramm, aufgegliedert nach Untergeschossen, Obergeschossen, Dachgeschossen und allfälligen Anbauten, mit dem entsprechenden Volumen.
-
 1
-
+Im Formular «Einschätzungsprotokoll» wird bei jeder Schätzung festgehalten:
+a.
+eine Beschreibung des Gebäudes mit Angaben über den Gebäudeausbau und den Verwendungszweck;
+b.
+die Situation des Objektes mit einer massstäblichen Skizze;
+c.
+das Raumprogramm, aufgegliedert nach Untergeschossen, Obergeschossen, Dachgeschossen und allfälligen Anbauten, mit dem entsprechenden Volumen.
 2
-
-Das "Merkblatt zur Volumenberechnung" bildet als Anhang 2 einen integrierenden Bestandteil dieses Reglementes.
-§ 11
+Das «Merkblatt zur Volumenberechnung» bildet als Anhang 2 einen integrierenden Bestandteil dieses Reglementes.
+§ 11 *
 Gebäudeklassierung und Risiken
 1
-Der Schätzer ordnet das Gebäude der entsprechenden Prämienklasse gemäss
-den §§ 5, 6 und 7 des Reglementes zum Sachversicherungsgesetz 1 zu.
+Der Schätzer ordnet das Gebäude der entsprechenden Gebäudeklasse gemäss den §§ 5, 6 und 7 des Reglementes zum Sachversicherungsesetz 1) zu.
 2
-Wenn das Gebäude aufgrund der Nutzung besonderen Risiken ausgesetzt ist,
-so vermerkt dies der Schätzer auf dem Einschätzungsprotokoll. Ein Prämienzuschlag wird durch die Direktion festgelegt.
-3
+Wenn das Gebäude aufgrund der Nutzung besonderen Risiken ausgesetzt
+ist, so vermerkt dies der Schätzer auf dem Einschätzungsprotokoll. Allfällige
+Zuschläge zu Versicherungsprämien und Brandschutzabgaben werden von der
+Verwaltung festgelegt.
+1) GS 29.723, SGS 350.111
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.755
+
+4
+
+350.113
+
 Bemerkt der Schätzer bei der Schätzungstätigkeit offensichtliche Mängel bezüglich Brand-, Explosions- und Elementarschadengefahr, meldet er dies unverzüglich der Verwaltung.
+3
+
 § 12
 Gebäudebewertung
 1
 Die Bewertung erfolgt auf der Preisbasis 1939 = Index 100 Punkte.
 2
 Zur Ermittlung der Einzelwerte gemäss Raumprogramm wird das Gebäudevolumen mit entsprechendem Einheitspreis pro Kubikmeter bewertet und auf die
-nächsten hundert Franken auf- oder abgerundet.
+nächsten CHF 100 auf- oder abgerundet.
 3
 Die Summe aller Einzelwerte ergibt den Neuwert, Basis 1939 = Index 100
+Punkte.
+§ 13
+Altersentwertung
 1
-
-GS 29.722, SGS 350.111
-
-40 - 1.1.1989
-
-§ 15
+Bei jeder Schätzung ist die Entwertung, die seit der Erstellung des Gebäudes
+zufolge Alters, Abnutzung oder aus andern Gründen eingetreten ist, in Prozenten festzuhalten.
+2
+Die BGV gibt der Gemeinde die Brandlagerschätzung bekannt.
+3
+Die «Tabelle zur Altersentwertung» bildet als Anhang 3 einen integrierenden
+Bestandteil dieses Reglementes.
+§ 14
+Ausschluss und Deckungsvorbehalt
+1
+Kann ein Gebäude oder ein Gebäudeteil wegen seiner Konstruktion oder seines Zustandes überhaupt nicht oder gegen bestimmte Gefahren nicht versichert werden, so vermerkt dies der Schätzer auf dem Einschätzungsprotokoll.
+2
+Die Direktion verfügt gestützt auf diese Angaben einen entsprechenden Ausschluss oder Deckungsvorbehalt.
+3
+In Zweifelsfällen sind Gebäudeteile und Einrichtungen, die nicht in die Versicherung aufgenommen werden, im Einschätzungsprotokoll unter der Rubrik
+«ausgeschlossen» aufzuführen.
+§ 15 *
 Baubeginn und Bauvollendung
-Sind wesentliche Bauarbeiten erfolgt, werden bei der Schätzung Monat und Jahr
-des Baubeginns und der Bezugsbereitschaft ins Einschätzungsprotokoll eingetragen. Die Direktion berechnet aufgrund dieser Daten die Prämien für die Bauzeit.
+1
+Sind wesentliche Bauarbeiten erfolgt, werden bei der Schätzung Monat und
+Jahr des Baubeginns und der Bezugsbereitschaft ins Einschätzungsprotokoll
+eingetragen. Die Verwaltung berechnet aufgrund dieser Daten die Versicherungsprämien und Brandschutzabgaben für die Bauzeit.
 § 16
 Investitionsmehrwerte
-Werden Investitionsmehrwerte festgestellt, so hat der Schätzer diese auf einem
-besonderen Formular auszuscheiden.
+1
+Werden Investitionsmehrwerte festgestellt, so hat der Schätzer diese auf einem besonderen Formular auszuscheiden.
 2
 Die BGV teilt der Gemeinde die Investitionsmehrwerte mit.
-1
+* Änderungstabellen am Schluss des Erlasses
 
-E.
-
-Schlussbestimmungen
-
-§ 17
-Aufhebung bisherigen Rechts
-Die Weisungen für die Gebäudeeinschätzung vom 30. Oktober 1968 1 werden
-aufgehoben.
-§ 18
-Inkrafttreten
-Dieses Reglement tritt am 1. Januar 1989 in Kraft.
-1
-
-GS 23.734
+GS 29.755
 
 5
 
-Merkblatt zur Abgrenzung
-Gebäude-/ Fahrhabeversicherung
+350.113
+
+5 Schlussbestimmungen
+§ 17
+Aufhebung bisherigen Rechts
+1
+Die Weisungen für die Gebäudeeinschätzung vom 30. Oktober 1968 1) werden
+aufgehoben.
+§ 18
+Inkrafttreten
+1
+Dieses Reglement tritt am 1. Januar 1989 in Kraft.
+
+1) GS 23.734
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.755
 
 350.113
 
 6
 
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+02.12.1988
+
+01.01.1989
+
+Erlass
+
+Erstfassung
+
+GS 29.755
+
+08.02.2011
+
+01.01.2011
+
+§ 11
+
+totalrevidiert
+
+GS 37.464
+
+08.02.2011
+
+01.01.2011
+
+§ 15
+
+totalrevidiert
+
+GS 37.464
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.755
+
+350.113
+
+7
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+02.12.1988
+
+01.01.1989
+
+Erstfassung
+
+GS 29.755
+
+§ 11
+
+08.02.2011
+
+01.01.2011
+
+totalrevidiert
+
+GS 37.464
+
+§ 15
+
+08.02.2011
+
+01.01.2011
+
+totalrevidiert
+
+GS 37.464
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.755
+
+1
+
+Anhang zu SGS 350.113, Stand 01.09.2011
+
+Merkblatt zur Abgrenzung
+Gebäude-/ Fahrhabeversicherung
+
 Anhang 1
+
+(§ 5 Absatz 2)
+
+2
+
+Anhang zu SGS 350.113, Stand 01.09.2011
 
 A.
 
-(§ 5 Absatz 2)
+Allgemeine Abgrenzung
+
+G = Gebäudeversicherung
+F = Fahrhabeversicherung
+1.
 
 1.
 Versicherte Einrichtungen
 Mit dem Gebäude sind versichert:
-a. im Wohnhaus alle Einrichtungen, mit Ausnahme der Möblierung und der
+a. im W ohnhaus alle Einrichtungen, mit Ausnahme der Möblierung und der
 beweglichen Haushaltapparate;
 b. in allen anderen Gebäuden die gebäudevollendenden, ortsgebundenen Teile
 sowie alle dem Eigentümer gehörenden Einrichtungen, die dem Gebäude
@@ -255,7 +369,7 @@ Freiwillige Versicherung
 wenn sie den anerkannten Regeln der Baukunde entsprechen.
 2.2 Als gebäudeähnliche Objekte gelten:
 a. selbständige bauliche Anlagen, die aus dauerhaftem Material erstellt
-sind, wie private Brücken, Wasserzisternen, Brunnen, Treppen, Landungsstege, Schwimmbassins, Stützmauern und dergleichen;
+sind, wie private Brücken, W asserzisternen, Brunnen, Treppen, Landungsstege, Schwimmbassins, Stützmauern und dergleichen;
 b. Kleinbauten (Objekte mit einem Wert unter 1000 Fr., Basis 1. Januar
 1940);
 c. Gartenzäune und Einfriedungen aller Art.
@@ -264,7 +378,7 @@ Nicht mit dem Gebäude versicherbare Einrichtungen
 3.1 In Gewerbe- und Industriegebäuden können ausschliesslich betrieblichen
 Zwecken dienende Anlagen, wie Maschinen und Apparate inklusive
 dazugehörender baulicher Einrichtungen (Sockel, Fundamente usw.), nicht
-mit dem Gebäude versichert werden. Für Wohnungen in derartigen Gebäuden gilt Ziffer 1 sinngemäss.
+mit dem Gebäude versichert werden. Für W ohnungen in derartigen Gebäuden gilt Ziffer 1 sinngemäss.
 3.2 Mit dem Gebäude nicht versichert sind auch Einrichtungen, die vom Mieter
 oder Pächter installiert und die voraussichtlich nicht Bestandteil des Gebäudes werden.
 4.
@@ -272,14 +386,6 @@ Abgrenzungsbeispiele
 Die nachfolgende Aufstellung enthält eine Aufzählung einzelner Einrichtungsteile
 mit deren Zuordnung zur Gebäude- oder Fahrhabeversicherung. Diese nicht
 abschliessende Aufzählung dient der Veranschaulichung der allgemeinen Bestimmungen.
-40 - 1.1.1989
-
-350.113
-Allgemeine Abgrenzung
-
-G = Gebäudeversicherung
-F = Fahrhabeversicherung
-1.
 
 Elektrische Installationen
 1.1 Elektrische Leitungen
@@ -297,7 +403,7 @@ F
 – Elektrozähler
 F
 1.2 Verteilanlagen
-– im Wohnhaus
+– im W ohnhaus
 – in Industrie- und Gewerbegebäuden
 –
 –
@@ -310,8 +416,8 @@ für Betriebseinrichtungen
 dazugehörenden Steuerungen, Steuer-, Schalt-, Verteiltafeln und -pulte
 zu versicherten Einrichtungen
 – Pumpen und Motoren zu Hauswasserversorgungen und Abwasseranlagen
-1.4 Beleuchtungskörper im Wohnhaus
-– in Böden, Wänden, Decken u. dgl. eingebaut
+1.4 Beleuchtungskörper im W ohnhaus
+– in Böden, W änden, Decken u. dgl. eingebaut
 – aufgesetzte Beleuchtungskörper und Stromschienen, die üblicherweise
 beim Erstellen des Baues installiert werden für Keller-, Treppenhaus-,
 Küchen-, Badezimmer- und Garagenbeleuchtung
@@ -330,9 +436,9 @@ G
 
 F
 
-350.113
+3
 
-7
+Anhang zu SGS 350.113, Stand 01.09.2011
 
 1.5 Beleuchtungskörper in Gewerbe-, Industrie- und öffentlichen Gebäuden F
 2.
@@ -342,31 +448,65 @@ zugehörigen Teilen
 2.2 Sanitäre Einrichtungen
 – Schüttsteine, Ausgüsse und Spültröge
 – Sanitäre Apparate, Armaturen und Garnituren
-– Waschfontänen und -rinnen
+– W aschfontänen und -rinnen
 – Abteilwände und Badeinbauten
-– Wasseruhren, Gaszähler
+– W asseruhren, Gaszähler
 3.
 Heizungs-, Lüftungs- und Klimaanlagen
 – Kachel-, Eisen-, Cheminée- und Gasöfen samt Rauchrohren und
-Warmluftkanälen, Cheminiées
+W armluftkanälen, Cheminiées
 – Einrichtungen, die der Raumheizung dienen, wie Zentralheizkessel, Elektrospeicheranlagen, u. dgl. samt Tableau, Leitungen, Umwälzpumpen,
 Expansionsgefässen und Radiatoren
 – Transportable Lufterhitzer und Öfen, einschliesslich Öfen ohne Kaminanschluss
 – Heizöltanks im Gebäude
 – Tankinhalt
-– Wasser- und Festspeicher
+– W asser- und Festspeicher
 – Alternativ-Energieanlagen, wie Sonnenkollektoranlagen, Biogasanlagen,
-Massiv-Absorberanlagen, u. dgl. samt Wärmepumpen, Leitungen,
+Massiv-Absorberanlagen, u. dgl. samt W ärmepumpen, Leitungen,
 Steuerungen etc., soweit sie nicht betrieblichen Zwecken dienen
 – Blockheizkraftwerke
 – Erdkollektoren
 – Raum-Klima- und Lüftungsanlagen
-– Wärme-Verbrauchs-Messgeräte u. dgl.
+– W ärme-Verbrauchs-Messgeräte u. dgl.
 4.
 4.1
 4.2
 4.3
 4.4
+
+G
+
+G
+G
+G
+G
+
+Anhang zu SGS 350.113, Stand 01.09.2011
+
+4.5 Materialtransportanlagen, wie Krane, Hängebahnen, mechanische und F
+pneumatische Förderanlagen, Schrägaufzüge, Flaschen- und Elektrozüge, W inden, Elevatoren, Spänetransportanlagen, Rohrpostanlagen
+u. dgl., mit allen dazugehörenden Laufbahnen, Führungen, Befestigungsmitteln, Verschalungen, Gehäusen, Fundamenten und Geleisen
+5.
+Schutzeinrichtungen
+5.1 Meldeanlagen
+– Brand-, Rauch- und Gasmeldeanlagen
+– Eingebaute Alarmanlagen im W ohnhaus
+
+F
+
+G
+G
+
+F
+G
+F
+G
+G
+
+G
+F
+G
+G
 
 Transportanlagen
 Lifte
@@ -374,47 +514,13 @@ Rolltreppen
 Fassadenreinigungsanlagen
 Hebebühnen, Anpassrampen u. dgl.
 
-40 - 1.1.1989
-
-G
-
-G
-G
-G
-G
-F
-
-G
-G
-
-F
-G
-F
-G
-G
-
-G
-F
-G
-G
+4
 
 G
 G
 G
 F
 
-8
-
-350.113
-
-4.5 Materialtransportanlagen, wie Krane, Hängebahnen, mechanische und F
-pneumatische Förderanlagen, Schrägaufzüge, Flaschen- und Elektrozüge, Winden, Elevatoren, Spänetransportanlagen, Rohrpostanlagen
-u. dgl., mit allen dazugehörenden Laufbahnen, Führungen, Befestigungsmitteln, Verschalungen, Gehäusen, Fundamenten und Geleisen
-5.
-Schutzeinrichtungen
-5.1 Meldeanlagen
-– Brand-, Rauch- und Gasmeldeanlagen
-– Eingebaute Alarmanlagen im Wohnhaus
 5.2 Löschanlagen
 –
 Berieselungs-, Kohlensäure-, Halon-, Schaumlösch-, Sprinkleranlagen u. dgl.
@@ -443,13 +549,14 @@ G = Gebäudeversicherung
 F = Fahrhabeversicherung
 1.
 WohnhausG
-Im Wohnhaus sind insbesondere mit dem Gebäude versichert:
+Im W ohnhaus sind insbesondere mit dem Gebäude versichert:
 – Alarmanlagen
 – Alternativenergieanlagen (vgl. Ziffer A. 3)
 – Antennen für Radio- und Fernsehempfang inklusive Verstärker (exklusive
 Parabolspiegel)
 – Beleuchtungskörper (vgl. Ziffer A. 1.4)
 – Bassinfilter
+– Beläge (gebäudevollendende Boden- W and- und Deckenbeläge)
 
 G
 G
@@ -464,11 +571,10 @@ G
 F
 G
 
-9
+5
 
-350.113
+Anhang zu SGS 350.113, Stand 01.09.2011
 
-– Beläge (gebäudevollendende Boden- Wand- und Deckenbeläge)
 – Boiler
 – Briefkastenanlagen
 – Dunstabzugshauben
@@ -481,7 +587,7 @@ G
 – Küchenkombinationen
 – Küchenventilatoren
 – Kühlschränke
-– Leitungen (Gas, Wasser, Telefon, Fernseh, elektrische)
+– Leitungen (Gas, W asser, Telefon, Fernseh, elektrische)
 – Liftanlagen
 – Saunaanlagen
 – Sanitäre Installationen (vgl. Ziffer A.2)
@@ -489,37 +595,17 @@ G
 – Sonnenstoren
 – Tiefkühlschränke und -Truhen
 – Tresore (eingebaut)
-– Waschmaschinen, Wäschetrockner und -schwingen
-– Wasseraufbereitungsanlagen
+– W aschmaschinen, W äschetrockner und -schwingen
+– W asseraufbereitungsanlagen
 – Zivilschutzräume (inklusive Lüftungs- und Notstromanlagen)
-Nicht mit dem Gebäude versichert sind die Möblierung sowie die beweglichen
-Haushaltapparate.
-Mit dem Gebäude nicht versichert sind auch Einrichtungen, die vom Mieter oder
-Pächter installiert und voraussichtlich nicht Bestandteil des Gebäudes werden.
-2.
-Gewerbe und Industrie
-Für Gewerbe- und Industriegebäude gilt für den Wohnteil Ziffer B.1 sinngemäss.
-– Alarm- und Überwachungsanlagen
-F
-– Alternativenergieanlagen (vgl. Ziffer A.3)
-– Apparate aller Art
-F
-– Aufzüge (vgl. Ziffer A.4)
-– Ausstellungskästen
-F
-– Autolifte
-40 - 1.1.1989
 
-350.113
+Anhang zu SGS 350.113, Stand 01.09.2011
 
-10
-– baulicher Teil (Grube)
-– maschineller Teil
 – Backöfen
 – Behälter
 –
 
-massive Silos, Tanks, Wannen u. dgl.
+massive Silos, Tanks, W annen u. dgl.
 
 – Beleuchtungskörper
 – Bestuhlungen
@@ -536,27 +622,50 @@ massive Silos, Tanks, Wannen u. dgl.
 baulicher Teil (Grube)
 mechanischer Teil
 
+F
+G
+F
+F
+F
+G
+G
+F
+F
+G
+F
+
 – Buffets und übrige Möblierung in Restaurants, Kantinen usw.
 – Dampfkessel
 –
 –
 
+Nicht mit dem Gebäude versichert sind die Möblierung sowie die beweglichen
+Haushaltapparate.
+Mit dem Gebäude nicht versichert sind auch Einrichtungen, die vom Mieter oder
+Pächter installiert und voraussichtlich nicht Bestandteil des Gebäudes werden.
+2.
+Gewerbe und Industrie
+Für Gewerbe- und Industriegebäude gilt für den W ohnteil Ziffer B.1 sinngemäss.
+– Alarm- und Überwachungsanlagen
+F
+– Alternativenergieanlagen (vgl. Ziffer A.3)
+– Apparate aller Art
+F
+– Aufzüge (vgl. Ziffer A.4)
+– Ausstellungskästen
+F
+– Autolifte
+– baulicher Teil (Grube)
+– maschineller Teil
+
+6
+
 G
-F
-F
-G
-F
-F
-F
-G
-G
-F
-F
-G
-F
 F
 
-für Raumheizung und Warmwasseraufbereitung
+F
+
+für Raumheizung und W armwasseraufbereitung
 nur für Fabrikationszwecke
 
 G
@@ -581,43 +690,38 @@ F
 – dem Betrieb dienend
 – Hebebühnen
 – baulicher Teil
-
-F
-
-F
-F
-F
-F
-F
-F
-G
-F
-G
-
-350.113
-
-11
-–
-
-mechanischer Teil
-
-F
-
+– mechanischer Teil
 – Hochkamine
 – Kälteanlagen und -Leitungen
-– Kantineneinrichtungen
-– Kegelbahnen
 
+F
+
+F
+F
+F
+F
+F
+F
 G
 F
+G
+F
+G
 F
 
+7
+
+Anhang zu SGS 350.113, Stand 01.09.2011
+
+– Kantineneinrichtungen
+– Kegelbahnen
 –
 –
 
 baulicher Teil
 mechanischer Teil und Automatik
 
+F
 G
 F
 
@@ -628,8 +732,15 @@ F
 – Klimaanlagen
 – der Raumbelüftung und -kühlung dienend
 – nur für Betriebszwecke
+
+G
+F
+
 – Kompaktusanlagen
 – Kompressoren samt Druckleitungen
+
+F
+
 –
 –
 
@@ -659,41 +770,41 @@ mechanischer Teil
 – Rauchkammern
 – Reklamen
 – Rohrpostanlagen
-40 - 1.1.1989
-
-G
-F
-
-G
-F
-F
-G
-F
-F
-F
-G
-F
-F
-F
-F
-F
-F
-F
-
-F
-G
-F
-F
-F
-
-350.113
-
-12
 – Sanitäre Installationen (vgl. Ziffer A.2)
 – Saunaanlagen
 – Schalteranlagen
 – Schmelzöfen
-– Schränke, Tablare, Warengestelle
+
+G
+F
+
+G
+F
+F
+F
+G
+F
+F
+F
+F
+F
+F
+F
+
+F
+G
+F
+F
+F
+F
+F
+F
+
+8
+
+Anhang zu SGS 350.113, Stand 01.09.2011
+
+– Schränke, Tablare, W arengestelle
 – Signalanlagen
 – Silo (siehe Behälter)
 – Spänetransportanlagen
@@ -733,15 +844,12 @@ der Raumventilation dienend
 dem Betrieb dienend
 
 – Verpflegungsautomaten und -einrichtungen
-– Wascheinrichtungen
-– Wasseraufbereitungsanlagen, betrieblichen Zwecken dienend
-– Werkbänke
-– Windmessanlagen
+– W ascheinrichtungen
+– W asseraufbereitungsanlagen, betrieblichen Zwecken dienend
+– W erkbänke
+– W indmessanlagen
 – Zivilschutzräume, inklusive Lüftungs- und Notstromanlagen
 
-F
-F
-F
 F
 F
 F
@@ -769,16 +877,20 @@ G
 
 3.
 Landwirtschaftliche Gebäude
-In landwirtschaftlichen Gebäuden gilt für den Wohnteil Ziffer B. 1, für den Landwirtschaftsteil Ziffer B.2 sinngemäss.
-
-350.113
-
-13
+In landwirtschaftlichen Gebäuden gilt für den W ohnteil Ziffer B. 1, für den Landwirtschaftsteil Ziffer B.2 sinngemäss.
 – Anbindevorrichtungen
+G
 – Absperrgitter
+G
 – Apparate aller Art
+F
 – Boiler und Durchlauferhitzer
+G
 – Entmistungsanlagen
+
+9
+
+Anhang zu SGS 350.113, Stand 01.09.2011
 –
 –
 
@@ -794,12 +906,8 @@ mechanischer Teil
 – Melkapparate samt zugehörigen Leitungen
 – Milchzentrifugen, Milchkühler
 – Rauchkammern
-– Tränkeanlagen samt Wasserleitungen
+– Tränkeanlagen samt W asserleitungen
 
-G
-G
-F
-G
 G
 F
 F
@@ -815,7 +923,7 @@ G
 
 4.
 Öffentliche Gebäude
-In öffentlichen Gebäuden gilt Ziffer B.2 sinngemäss; für Wohnungen darin ist
+In öffentlichen Gebäuden gilt Ziffer B.2 sinngemäss; für W ohnungen darin ist
 Ziffer B.1 massgebend.
 4.1
 Alters-und Pflegeheime
@@ -826,38 +934,9 @@ Alters-und Pflegeheime
 – Pflegebäder
 – Postfächer
 
-F
-F
-F
-F
-F
-F
+Anhang zu SGS 350.113, Stand 01.09.2011
 
-4.2
-Anlagen des öffentlichen Verkehrs (vgl. Ziffer B.2)
-– Billettautomaten u. dgl.
-F
-– Fahrleitungen samt Trägern sowie Geleise, Weichen und sämtliche
-F
-betriebstechnischen Installationen im Gebäudeinnern
-– Perronvordächer
-G
-– Schalterkorpusse / Bänke
-F
-– Bei Stand- und Luftseilbahnen, Sessel- und Skiliften Bahnbetriebliche An- F
-lagen
-40 - 1.1.1989
-
-350.113
-
-14
-
-4.3
-Hallenbäder / Freibäder
-– Restaurations-, Kioskanlagen u. dgl.
-– Sauna, Solarium, Fitnessgeräte
-– Schwimmbecken, Sprungturm und Rutschbahn im Freien
-– Wasseraufbereitungs-, Filter-, Hallensprungturm- und Hallenrutschanlagen
+– W asseraufbereitungs-, Filter-, Hallensprungturm- und Hallenrutschanlagen
 – Garderobeneinrichtungen
 4.4
 Kirchen und Friedhofgebäude
@@ -870,13 +949,22 @@ verbunden
 Kläranlagen
 – Baulicher Teil samt geschlossenen und offenen Klärkammern, Klärbecken und Faulräumen
 – Mechanischer und maschineller Teil samt Steuerungen sowie zugehörigen Leitungen, beweglichen oder demontablen Behältern
+
+F
+F
+F
+F
+F
+F
+
+F
+F
+
 Kraftwerke (elektrische Zentralen, Unterwerke,
 Transformatorenstationen)
 – Baulicher Teil
 – Anlagen für die Stromerzeugung, maschinelle Betriebseinrichtungen
 
-F
-F
 G
 F
 
@@ -889,6 +977,27 @@ G
 F
 
 4.6
+
+4.2
+Anlagen des öffentlichen Verkehrs (vgl. Ziffer B.2)
+– Billettautomaten u. dgl.
+F
+– Fahrleitungen samt Trägern sowie Geleise, W eichen und sämtliche
+F
+betriebstechnischen Installationen im Gebäudeinnern
+– Perronvordächer
+G
+– Schalterkorpusse / Bänke
+F
+– Bei Stand- und Luftseilbahnen, Sessel- und Skiliften Bahnbetriebliche An- F
+lagen
+4.3
+Hallenbäder / Freibäder
+– Restaurations-, Kioskanlagen u. dgl.
+– Sauna, Solarium, Fitnessgeräte
+– Schwimmbecken, Sprungturm und Rutschbahn im Freien
+
+10
 
 4.7
 
@@ -904,42 +1013,41 @@ Schiessanlagen
 4.9
 Schulhäuser und Turnhallen
 – Bühnen-Beleuchtungsanlagen, Vorhänge, Requisiten und Kulissen
-– Eingebaute Schulküchen, Turngeräte, Wandtafeln, Kartenzüge, Bühneneinrichtungen, Labortische
+– Eingebaute Schulküchen, Turngeräte, W andtafeln, Kartenzüge, Bühneneinrichtungen, Labortische
 – Uhrenanlagen
 – Verdunkelungsvorhänge
 
-G
-F
-
-F
-G
-F
-F
-
-350.113
-
-15
-
-350.113
-
-16
-
-Merkblatt zur Volumenberechnung
 4.10
 
 Spitäler (vgl. Ziffer B.2)
 
 4.11
-Sportzenter (Fitness, Tennis u. dgl.)
-(vergleiche Ziffern B.2, B.4.3 und B.4.9)
-– Traglufthallen
 
+Sportzenter (Fitness, Tennis u. dgl.)
+
+G
 F
 
+F
+G
+F
+F
+
+11
+
+Anhang zu SGS 350.113, Stand 01.09.2011
+
+(vergleiche Ziffern B.2, B.4.3 und B.4.9)
+– Traglufthallen
 4.12
 Wasserversorgung und Pumpwerke
 – Baulicher Teil
 – Mechanischer und maschineller Teil
+
+12
+
+Merkblatt zur Volumenberechnung
+F
 
 G
 F
@@ -948,20 +1056,16 @@ F
 Zivilschutzanlagen
 – Alarmsirenen
 G
-– Eingebaute Einrichtungen wie Notstrom- und Lüftungsanlagen, Wassertanks,
+– Eingebaute Einrichtungen wie Notstrom- und Lüftungsanlagen, W assertanks,
 Kücheneinrichtungen
 G
 – Telefonzentralen und -Apparate, Sende- und Empfangsgeräte, Bettgestelle,
 Tablare, medizinische Einrichtungen aller Art
 F
-4.14
 
 Anhang 2
 
 (§ 10 Absatz 2)
-
-Museen (vgl. Ziffer B.2)
-
 1.
 Zweck
 Dieses Merkblatt bezweckt eine einheitliche Ausmessung der Gebäude zur
@@ -972,7 +1076,21 @@ Gebäudeteile
 Bei ungleicher Bauweise eines Gebäudes (wie An-, Vor- und Aufbauten) mit verschiedener Länge, Breite und Höhe werden die einzelnen Gebäudeteile gesondert ausgemessen.
 3.
 
+4.14
+
+Anhang zu SGS 350.113, Stand 01.09.2011
+
 Volumen
+
+Museen (vgl. Ziffer B.2)
+
+4.15
+
+Kasernen und Zeughäuser (vgl. Ziffern B.2, B.4.9 und B.4.13)
+
+4.16
+
+Verwaltungsgebäude (vgl. Ziffer B.2)
 
 3.1 Begriff
 Als Volumen gilt grundsätzlich der umbaute Raum eines Gebäudes. Dieser ergibt
@@ -984,14 +1102,6 @@ dessen Breite.
 Länge und Breite sind von Aussenkante bis Aussenkante zu messen.
 
 1
-
-4.15
-
-Kasernen und Zeughäuser (vgl. Ziffern B.2, B.4.9 und B.4.13)
-
-4.16
-
-Verwaltungsgebäude (vgl. Ziffer B.2)
 
 4.17
 
@@ -1005,12 +1115,12 @@ Einstellhallen (vgl. Ziffern B.2 und B.4.2)
 – Parkuhren
 – Schranken inklusive Steuerungen
 
-3.3
-
 F
 G
 F
 F
+
+3.3
 
 Gebäudehöhe
 
@@ -1026,24 +1136,21 @@ Die Gebäudehöhe wird je nach Dachart verschieden gemessen.
 2
 Die nachfolgenden Schemen dienen als Grundlage für die Berechnung:
 
-40 - 1.1.1989
-
-17
-
 Ausmass-Schemen
 
-350.113
+13
 
-18
+Anhang zu SGS 350.113, Stand 01.09.2011
+
+14
+
+Anhang zu SGS 350.113, Stand 01.09.2011
 
 Tabelle zur
 Altersentwertung von Gebäuden
 
-350.113
 Anhang 3
 
 (§ 13 Absatz 3)
 Verteilung der Gebäudekosten in Prozent nach Züricher Baukostenindex
 Honorare und Bauzinsen sind anteilmässig auf alle Arbeiten verteilt
-
-40 - 1.1.1989
