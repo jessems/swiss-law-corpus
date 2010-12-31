@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA)"
 short: "BGFA"
 lang: "de"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20090601-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 935.61
 
 (Anwaltsgesetz, BGFA)
-vom 23. Juni 2000 (Stand am 1. Juni 2009)
+vom 23. Juni 2000 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 95 der Bundesverfassung1,
@@ -58,10 +58,10 @@ SR 0.142.112.681
 BBl 1999 6013
 4
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 2134 2135; BBl 2002 2637).
+(AS 2002 2134; BBl 2002 2637).
 5
 Ausdruck beigefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 2134 2135; BBl 2002 2637). Diese Änd. ist im ganzen Erlass berücksichtigt.
+(AS 2002 2134; BBl 2002 2637). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 1
 
@@ -205,16 +205,17 @@ angestellt sind, können sich ins Register eintragen lassen, sofern die Vorausse
 7
 
 Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4399 4401; BBl 2005 6621).
+(AS 2006 4399; BBl 2005 6621).
 Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4399 4401; BBl 2005 6621).
+(AS 2006 4399; BBl 2005 6621).
 
 3
 
 935.61
-Art. 9
 
 Dienstleistungsgewerbe
+
+Art. 9
 
 Löschung des Registereintrags
 
@@ -248,6 +249,13 @@ die Anwältinnen und Anwälte in Bezug auf ihren Eintrag.
 2 Jede Person hat ein Recht auf Auskunft, ob eine Anwältin oder ein Anwalt im
 
 Register eingetragen ist und ob gegen sie oder ihn ein Berufsausübungsverbot verhängt ist.
+Art. 10a8
+
+Meldung
+
+Die Daten des Registers, die für die Zuweisung und Verwendung der Unternehmens-Identifikationsnummer nach dem Bundesgesetz vom 18. Juni 20109 über die
+Unternehmens-Identifikationsnummer erforderlich sind, werden dem Bundesamt für
+Statistik mitgeteilt.
 Art. 11
 
 Berufsbezeichnung
@@ -265,6 +273,9 @@ Berufsregeln
 
 Für Anwältinnen und Anwälte gelten folgende Berufsregeln:
 
+8
+9
+
 4
 
 a.
@@ -274,6 +285,13 @@ Sie üben ihren Beruf sorgfältig und gewissenhaft aus.
 b.
 
 Sie üben ihren Beruf unabhängig, in eigenem Namen und auf eigene Verantwortung aus.
+
+Eingefügt durch Anhang Ziff. 3 des BG vom 18. Juni 2010 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
+SR 431.03
+
+935.61
+
+Anwaltsgesetz
 
 c.
 
@@ -292,17 +310,10 @@ Klienten keine Vereinbarung über die Beteiligung am Prozessgewinn als
 Ersatz für das Honorar abschliessen; sie dürfen sich auch nicht dazu verpflichten, im Falle eines ungünstigen Abschlusses des Verfahrens auf das
 Honorar zu verzichten.
 
-935.61
-
-Anwaltsgesetz
-
-f.8
-
-Sie haben eine Berufshaftpflichtversicherung nach Massgabe der Art und
+f.10 Sie haben eine Berufshaftpflichtversicherung nach Massgabe der Art und
 des Umfangs der Risiken, die mit ihrer Tätigkeit verbunden sind, abzuschliessen; die Versicherungssumme muss mindestens eine Million Franken
 pro Jahr betragen; anstelle der Haftpflichtversicherung können andere,
 gleichwertige Sicherheiten erbracht werden.
-
 g.
 
 Sie sind verpflichtet, in dem Kanton, in dessen Register sie eingetragen sind,
@@ -338,7 +349,19 @@ Art. 14
 Kantonale Aufsichtsbehörde über die Anwältinnen und Anwälte
 
 Jeder Kanton bezeichnet eine Behörde, welche die Anwältinnen und Anwälte beaufsichtigt, die auf seinem Gebiet Parteien vor Gerichtsbehörden vertreten.
-Art. 159
+
+10
+
+Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4399; BBl 2005 6621).
+
+5
+
+935.61
+
+Dienstleistungsgewerbe
+
+Art. 1511
 
 Meldepflicht
 
@@ -350,21 +373,6 @@ sowie Vorfälle, welche die Berufsregeln verletzen könnten.
 
 behörde des Kantons, in dem eine Anwältin oder ein Anwalt eingetragen ist, unverzüglich das Fehlen persönlicher Voraussetzungen nach Artikel 8 sowie Vorfälle,
 welche die Berufsregeln verletzen könnten.
-
-8
-9
-
-Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4399 4401; BBl 2005 6621).
-Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4399 4401; BBl 2005 6621).
-
-5
-
-935.61
-
-Dienstleistungsgewerbe
-
 Art. 16
 
 Disziplinarverfahren in einem anderen Kanton
@@ -417,6 +425,17 @@ Geltung des Berufsausübungsverbots
 1 Ein Berufsausübungsverbot gilt auf dem gesamten Gebiet der Schweiz.
 2 Es wird den Aufsichtsbehörden der übrigen Kantone mitgeteilt.
 
+11
+
+6
+
+Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4399; BBl 2005 6621).
+
+935.61
+
+Anwaltsgesetz
+
 Art. 19
 
 Verjährung
@@ -440,12 +459,6 @@ Löschung der Disziplinarmassnahmen
 1 Verwarnungen, Verweise und Bussen werden fünf Jahre nach ihrer Anordnung im
 
 Register gelöscht.
-6
-
-935.61
-
-Anwaltsgesetz
-
 2 Ein befristetes Berufsausübungsverbot wird zehn Jahre nach seiner Aufhebung im
 
 Register gelöscht.
@@ -479,7 +492,12 @@ eingetragenen Anwältin oder einem eingetragenen Anwalt
 Besteht für ein Verfahren Anwaltszwang, so sind die dienstleistungserbringenden
 Anwältinnen und Anwälte verpflichtet, im Einvernehmen mit einer Anwältin oder
 einem Anwalt zu handeln, die oder der in einem kantonalen Anwaltsregister eingetragen ist.
+7
+
+935.61
 Art. 24
+
+Dienstleistungsgewerbe
 
 Berufsbezeichnung
 
@@ -494,13 +512,7 @@ Berufsregeln
 Für die dienstleistungserbringenden Anwältinnen und Anwälte gelten die Berufsregeln nach Artikel 12 mit Ausnahme der Bestimmungen betreffend die amtliche
 Pflichtverteidigung und die unentgeltliche Rechtsvertretung (Bst. g) sowie den
 Registereintrag (Bst. j).
-
-7
-
-935.61
 Art. 26
-
-Dienstleistungsgewerbe
 
 Information über Disziplinarmassnahmen
 
@@ -539,6 +551,13 @@ mit einer Bescheinigung über ihre Eintragung bei der zuständigen Stelle des He
 3 Die Aufsichtsbehörde informiert die zuständige Stelle des Herkunftsstaats über die
 
 Eintragung in die Liste.
+
+8
+
+935.61
+
+Anwaltsgesetz
+
 Art. 29
 
 Zusammenarbeit mit der zuständigen Stelle des Herkunftsstaats
@@ -551,12 +570,6 @@ Gerichtsbehörden vertreten, informiert sie die zuständige Stelle des Herkunfts
 
 Aufsichtsbehörde arbeitet mit der zuständigen Stelle des Herkunftsstaats
 während des Disziplinarverfahrens zusammen und gibt ihr insbesondere die Möglichkeit zur Stellungnahme.
-
-8
-
-935.61
-
-Anwaltsgesetz
 
 6. Abschnitt:
 Eintragung von Anwältinnen und Anwälten aus Mitgliedstaaten
@@ -610,19 +623,22 @@ Mitgliedstaat der EU oder der EFTA berechtigt.
 
 fungskommission des Kantons ablegen, in dessen Register sie sich eintragen lassen
 wollen.
-3 Die Eignungsprüfung erstreckt sich über Sachgebiete, die Gegenstand der kantona-
-
-len Anwaltsprüfung sind und die sich wesentlich von denjenigen unterscheiden, die
-im Rahmen der Ausbildung in ihrem Herkunftsstaat bereits geprüft worden sind. Ihr
-Inhalt bestimmt sich auch nach der Berufserfahrung der Anwältinnen und Anwälte.
-4 Die Eignungsprüfung kann zweimal wiederholt werden.
 
 9
 
 935.61
-Art. 32
 
 Dienstleistungsgewerbe
+
+3 Die Eignungsprüfung erstreckt sich über Sachgebiete, die Gegenstand der kanto-
+
+nalen Anwaltsprüfung sind und die sich wesentlich von denjenigen unterscheiden,
+die im Rahmen der Ausbildung in ihrem Herkunftsstaat bereits geprüft worden sind.
+Ihr Inhalt bestimmt sich auch nach der Berufserfahrung der Anwältinnen und
+Anwälte.
+4 Die Eignungsprüfung kann zweimal wiederholt werden.
+
+Art. 32
 
 Gespräch zur Prüfung der beruflichen Fähigkeiten
 
@@ -652,30 +668,28 @@ Art. 34
 
 Anwaltsregister ein einfaches und rasches Verfahren vor.
 
-10
-
-935.61
-
-Anwaltsgesetz
-
 8. Abschnitt: Schlussbestimmungen
 Art. 35
 
 Änderung bisherigen Rechts
 
-Das Bundesrechtspflegegesetz vom 16. Dezember 194310 wird wie folgt geändert:
-Ingress
-…
-Art. 29 Abs. 2
-…
-Art. 29 Abs. 3
-Aufgehoben
+…12
 Art. 36
 
 Übergangsrecht
 
 Personen, die auf Grund bisherigen kantonalen Rechts über ein Anwaltspatent
 verfügen, sind ins kantonale Anwaltsregister einzutragen, sofern sie in den anderen
+12
+
+10
+
+Die Änderung kann unter AS 2002 863 konsultiert werden.
+
+935.61
+
+Anwaltsgesetz
+
 Kantonen nach Artikel 196 Ziffer 5 der Bundesverfassung eine Berufsausübungsbewilligung erhalten hätten.
 Art. 37
 
@@ -685,33 +699,24 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten. Artikel 2 Absätze 2 und 3 und Arti-
 
 kel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 treten nur im Falle des
-Inkrafttretens des Abkommens vom 21. Juni 199911 zwischen der Schweizerischen
+Inkrafttretens des Abkommens vom 21. Juni 199913 zwischen der Schweizerischen
 Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft.
 3 Für die Angehörigen von Mitgliedstaaten der EFTA treten die Artikel 2 Absätze 2
 und 3 und Artikel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 nur im
-Falle des Inkrafttretens des Bundesgesetzes vom 14. Dezember 200112 bezüglich der
+Falle des Inkrafttretens des Bundesgesetzes vom 14. Dezember 200114 bezüglich der
+Bestimmungen über die Personenfreizügigkeit im Abkommen vom 21. Juni 2001
+zur Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) in Kraft.15
 
-10
+Datum des Inkrafttretens: 1. Juni 2002
 
-11
-12
+13
+14
+15
 
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
-767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
-1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
-Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
-1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
-Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
-1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
-Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
-505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
-Art. 11 Abs. 2, 2002 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133
-Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang
-Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131
-Abs. 1]
 SR 0.142.112.681
 AS 2002 685. Dieses BG ist am 1. Juni 2002 in Kraft getreten.
+Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2134; BBl 2002 2637).
 
 11
 
@@ -719,24 +724,7 @@ AS 2002 685. Dieses BG ist am 1. Juni 2002 in Kraft getreten.
 
 Dienstleistungsgewerbe
 
-Bestimmungen über die Personenfreizügigkeit im Abkommen vom 21. Juni 2001
-zur Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) in Kraft.13
-Datum des Inkrafttretens: 1. Juni 200214
-
-13
-14
-
-12
-
-Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 2134 2135; BBl 2002 2637).
-BRB vom 24. April 2002 (AS 2002 872)
-
-935.61
-
-Anwaltsgesetz
-
-Anhang15
+Anhang16
 (Art. 21 Abs. 1 und 27 Abs. 1)
 
 Liste der Berufsbezeichnungen in den Mitgliedstaaten der EU
@@ -772,7 +760,9 @@ Ungarn
 Vereinigtes Königreich:
 Zypern
 
-15
+16
+
+12
 
 Avocat/Advocaat/Rechtsanwalt
 Aдвокат
@@ -781,7 +771,7 @@ Rechtsanwalt
 Vandeadvokaat
 Asianajaja/Advokat
 Avocat
-Δικηγορος
+
 Barrister, Solicitor
 Lögmaur
 Avvocato
@@ -803,20 +793,12 @@ Abogado/Advocat/Avogado/Abokatu
 Advokát
 Ügyvéd
 Advocate/Barrister/Solicitor
-Δικηγόρος
+ό
 
-Bereinigt gemäss Ziff. I des BG vom 22. März 2002 (AS 2002 2134 2135;
+Bereinigt gemäss Ziff. I des BG vom 22. März 2002 (AS 2002 2134;
 BBl 2002 2637), Art. 2 Ziff. 16 des BB vom 17. Dez. 2004 (Ausdehnung des
 Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten sowie Revision der
 flankierenden Massnahmen)(AS 2006 979; BBl 2004 5891 6565), sowie Art. 3 Ziff. 12
 des BB vom 13. Juni 2008 (Weiterführung des Freizügigkeitsabkommens sowie
 Ausdehnung auf Bulgarien und Rumänien), in Kraft seit 1. Juni 2009
 (AS 2009 2411 2420; BBl 2008 2135).
-
-13
-
-935.61
-
-14
-
-Dienstleistungsgewerbe

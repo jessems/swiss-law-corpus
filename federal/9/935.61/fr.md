@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Loi fédérale du 23 juin 2000 sur la libre circulation des avocats (Loi sur les avocats, LLCA)"
 short: "LLCA"
 lang: "fr"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20090601-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la libre circulation des avocats
 935.61
 
 (Loi sur les avocats, LLCA)
-du 23 juin 2000 (Etat le 1er juin 2009)
+du 23 juin 2000 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 95 de la Constitution1,
@@ -51,7 +51,7 @@ membres de l’Union européenne (UE) ou de l’Association européenne de libre
 la profession d’avocat dans un Etat membre de l’UE ou de l’AELE5 sous un titre
 figurant en annexe.
 
-RO 2002 2133
+RO 2002 863
 1
 RS 101
 2
@@ -60,10 +60,10 @@ RS 0.142.112.681
 FF 1999 5331
 4
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er août 2002 (RO 2002 2134 2135; FF 2002 2477).
+1er août 2002 (RO 2002 2134; FF 2002 2477).
 5
 Nouvelle expression selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er août 2002 (RO 2002 2134 2135; FF 2002 2477). Il a été tenu compte de cette
+1er août 2002 (RO 2002 2134; FF 2002 2477). Il a été tenu compte de cette
 modification dans tout le présent texte.
 
 1
@@ -213,9 +213,9 @@ a.
 les autorités judiciaires et administratives fédérales et cantonales devant lesquelles l’avocat exerce son activité;
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4399 4401; FF 2005 6207).
+1er janv. 2007 (RO 2006 4399; FF 2005 6207).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4399 4401; FF 2005 6207).
+1er janv. 2007 (RO 2006 4399; FF 2005 6207).
 
 3
 
@@ -238,6 +238,14 @@ l’avocat, pour les indications qui le concernent.
 2 Toute personne a le droit de demander si un avocat est inscrit au registre et s’il fait
 
 l’objet d’une interdiction de pratiquer.
+Art. 10a8
+
+Communication
+
+Les données du registre nécessaires à l’attribution et à l’utilisation du numéro
+d’identification des entreprises au sens de la loi fédérale du 18 juin 2010 sur le
+numéro d’identification des entreprises9, sont communiquées à l’Office fédéral de la
+statistique.
 Art. 11
 
 Titre professionnel
@@ -260,6 +268,7 @@ Règles professionnelles
 L’avocat est soumis aux règles professionnelles suivantes:
 
 8
+9
 
 4
 
@@ -278,23 +287,25 @@ lesquelles il est en relation sur le plan professionnel ou privé;
 
 d.
 
-il peut faire de la publicité, pour autant que celle-ci se limite à des faits
-objectifs et qu’elle satisfasse à l’intérêt général;
+il peut faire de la publicité, pour autant que celle-ci se limite à des faits objectifs et qu’elle satisfasse à l’intérêt général;
 
 e.
 
 il ne peut pas, avant la conclusion d’une affaire, passer une convention avec
 son client par laquelle ce dernier accepterait de faire dépendre les honoraires
-du résultat de l’affaire; il ne peut pas non plus s’engager à renoncer à ses
-honoraires en cas d’issue défavorable du procès;
+du résultat de l’affaire; il ne peut pas non plus s’engager à renoncer à ses honoraires en cas d’issue défavorable du procès;
 
-f.8
+Introduit par le ch. 3 de l’annexe à la LF du 18 juin 2010 sur le numéro d’identification
+des entreprises, en vigueur depuis le 1er janv. 2011 (RO 2010 4989; FF 2009 7093).
+RS 431.03
 
-il doit être au bénéfice d’une assurance responsabilité civile professionnelle
+Loi sur les avocats
+
+935.61
+
+f.10 il doit être au bénéfice d’une assurance responsabilité civile professionnelle
 offrant une couverture adaptée à la nature et à l’étendue des risques liés à
-son activité; la somme couvrant les événements dommageables pour une
-année doit s’élever au minimum à un million de francs; des sûretés équivalentes peuvent remplacer l’assurance responsabilité civile;
-
+son activité; la somme couvrant les événements dommageables pour une année doit s’élever au minimum à un million de francs; des sûretés équivalentes peuvent remplacer l’assurance responsabilité civile;
 g.
 
 il est tenu d’accepter les défenses d’office et les mandats d’assistance judiciaire dans le canton au registre duquel il est inscrit;
@@ -303,17 +314,9 @@ h.
 
 il conserve séparément les avoirs qui lui sont confiés et son patrimoine;
 
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4399 4401; FF 2005 6207).
-
-Loi sur les avocats
-
-935.61
-
 i.
 
-lorsqu’il accepte un mandat, il informe son client des modalités de facturation et le renseigne périodiquement ou à sa demande sur le montant des
-honoraires dus;
+lorsqu’il accepte un mandat, il informe son client des modalités de facturation et le renseigne périodiquement ou à sa demande sur le montant des honoraires dus;
 
 j.
 
@@ -337,7 +340,7 @@ Art. 14
 Autorité cantonale de surveillance
 
 Chaque canton désigne une autorité chargée de la surveillance des avocats qui pratiquent la représentation en justice sur son territoire.
-Art. 159
+Art. 1511
 
 Devoir de communication
 
@@ -353,6 +356,21 @@ autorités judiciaires et administratives fédérales annoncent sans retard à
 l’autorité de surveillance du canton au registre duquel l’avocat est inscrit le défaut
 d’une condition personnelle au sens de l’art. 8, ou les faits susceptibles de constituer
 une violation des règles professionnelles.
+
+10
+11
+
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4399; FF 2005 6207).
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4399; FF 2005 6207).
+
+5
+
+935.61
+
+Services
+
 Art. 16
 
 Procédure disciplinaire dans un autre canton
@@ -367,17 +385,6 @@ surveillance du canton au registre duquel l’avocat est inscrit la possibilité
 ses observations sur le résultat de l’enquête.
 3 Le résultat de la procédure doit être communiqué à l’autorité de surveillance du
 canton au registre duquel l’avocat est inscrit.
-
-9
-
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4399 4401; FF 2005 6207).
-
-5
-
-935.61
-
-Services
 
 Art. 17
 
@@ -438,15 +445,15 @@ Radiation des mesures disciplinaires
 1 L’avertissement, le blâme et l’amende sont radiés du registre cinq ans après leur
 
 prononcé.
-2 L’interdiction temporaire de pratiquer est radiée du registre dix ans après la fin de
-
-ses effets.
-
 6
 
 Loi sur les avocats
 
 935.61
+
+2 L’interdiction temporaire de pratiquer est radiée du registre dix ans après la fin de
+
+ses effets.
 
 Section 4
 Prestation de services par les avocats des Etats membres de l’UE ou de
@@ -478,9 +485,8 @@ Art. 24
 
 Titre professionnel
 
-L’avocat prestataire de services fait usage de son titre professionnel d’origine
-exprimé dans la ou l’une des langues officielles de l’Etat de provenance, accompagné du nom de l’organisme professionnel dont il relève ou de celui de la juridiction
-auprès de laquelle il est habilité à exercer en application de la législation de cet Etat.
+L’avocat prestataire de services fait usage de son titre professionnel d’origine exprimé dans la ou l’une des langues officielles de l’Etat de provenance, accompagné
+du nom de l’organisme professionnel dont il relève ou de celui de la juridiction auprès de laquelle il est habilité à exercer en application de la législation de cet Etat.
 Art. 25
 
 Règles professionnelles
@@ -658,44 +664,14 @@ Art. 35
 
 Modification du droit en vigueur
 
-La loi fédérale du 16 décembre 1943 d’organisation judiciaire10 est modifiée comme
-suit:
-Préambule
-…
-Art. 29, al. 2
-…
-Art. 29, al. 3
-Abrogé
+…12
 Art. 36
 
 Droit transitoire
 
 Les titulaires de brevets d’avocat délivrés conformément à l’ancien droit cantonal
 sont inscrits à un registre cantonal s’ils pouvaient obtenir une autorisation de pratiquer dans les autres cantons en vertu de l’art. 196, ch. 5, de la Constitution.
-
-10
-
-10
-
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
-ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
-2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
-894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
-annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
-2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
-ch. III. RO 2006 1205 art. 131 al. 1].
-
-Loi sur les avocats
-
 Art. 37
-
-935.61
 
 Référendum et entrée en vigueur
 
@@ -704,32 +680,34 @@ Référendum et entrée en vigueur
 
 let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si l’Accord du 21 juin
 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté
-européenne et ses Etats membres sur la libre circulation des personnes11 entre luimême en vigueur.
+européenne et ses Etats membres sur la libre circulation des personnes13 entre luimême en vigueur.
 3 Pour les ressortissants des Etats membres de l’AELE, les art. 2, al. 2 et 3, 10, al. 1,
 
 let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si la loi fédérale du
-14 décembre 2001 relative aux dispositions concernant la libre circulation des personnes de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)12 entre elle-même en
-vigueur.13
-Date de l’entrée en vigueur: 1er juin 200214
+14 décembre 2001 relative aux dispositions concernant la libre circulation des personnes de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)14 entre elle-même en
+vigueur.15
+Date de l’entrée en vigueur: 1er juin 200216
 
-11
 12
 13
 14
+15
+16
 
+10
+
+La modification peut être consultée au RO 2002 863.
 RS 0.142.112.681
 RO 2002 685. Cette loi est entrée en vigueur le 1er juin 2002.
 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er août 2002
-(RO 2002 2134 2135; FF 2002 2477).
-ACF du 24 avril 2002 (RO 2002 872)
-
-11
+(RO 2002 2134; FF 2002 2477).
+ACF du 24 avril 2002
 
 935.61
 
-Services
+Loi sur les avocats
 
-Annexe15
+Annexe17
 (art. 21, al. 1, et 27, al. 1)
 
 Liste des titres professionnels dans les Etats membres de l’UE et
@@ -760,23 +738,20 @@ Pologne
 Portugal:
 République tchèque
 Roumanie
-Royaume-Uni
 
-15
-
-12
+17
 
 Rechtsanwalt
 Rechtsanwalt
 Aдвокат
 Avocat/Advocaat/Rechtsanwalt
-Δικηγόρος
+ό
 Advokat
 Abogado/Advocat/Avogado/Abokatu
 Vandeadvokaat
 Asianajaja/Advokat
 Avocat
-Δικηγορος
+
 Ügyvéd
 Barrister, Solicitor
 Lögmaur
@@ -792,31 +767,28 @@ Adwokat/Radca prawny
 Advogado
 Advokát
 Avocat
-Advocate/Barrister/Solicitor
 
 Mise à jour selon le ch. I de la LF du 22 mars 2002 (RO 2002 2134; FF 2002 2477),
 l’art. 2 ch. 16 de l’AF du 17 déc. 2004 (extension de l’ac. sur la libre circulation des
 personnes aux nouveaux Etats membres de la CE et mesures d’accompagnement)
 (RO 2006 979; FF 2004 5523 6187) et l’art. 3 ch. 12 de l’AF du 13 juin 2008
 (reconduction et extension de l’ac. sur la libre circulation des personnes à la Bulgarie et à
-la Roumanie), en vigueur depuis le 1er juin 2009 (RO 2009 2411 2420; FF 2008 1927).
+la Roumanie), en vigueur depuis le 1er juin 2009 (RO 2009 2411; FF 2008 1927).
+
+11
 
 935.61
 
-Loi sur les avocats
-
+Royaume-Uni
 Slovaquie
 Slovénie
 Suède
 
+12
+
+Services
+
+Advocate/Barrister/Solicitor
 Advokát/Komerčný právnik
 Odvetnik/Odvetnica
 Advokat
-
-13
-
-935.61
-
-14
-
-Services
