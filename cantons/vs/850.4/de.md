@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/95445/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/95446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "pdf"
 ---
@@ -49,11 +49,16 @@ Jede aufgrund des vorliegenden Gesetzes gefällte Entscheidung muss im
 höherliegenden Interesse des Kindes unter Achtung der Grundrechte aller
 Beteiligten und unter Einhaltung des Subsidiaritätsprinzips erfolgen.
 3
-Das Kind hat das Recht, sich zu allen Fragen, die es betreffen, frei zu äussern; seine Meinung wird unter Beachtung seines Alters und seiner geistigen
-Reife berücksichtigt.
+Das Kind hat das Recht, sich zu allen Fragen, die es betreffen, frei zu äus1
+
+Fassung gemäss Art. 32 Ziff. 3 des Einführungsgesetzes zum Bundesgesetz über das
+Jugendstrafrecht (EGJStG) vom 14. Sept. 2006. In Kraft seit 1. Jan. 2007 (GS/VS 2006,
+48 und 327)
 
 850.4
--2Art. 3
+-2sern; seine Meinung wird unter Beachtung seines Alters und seiner geistigen
+Reife berücksichtigt.
+Art. 3
 Ziele
 Dieses Gesetz bezweckt:
 a) die Förderung von Rahmenbedingungen, die zu einer harmonischen Entwicklung der Kinder und der jungen Menschen beitragen;
@@ -94,11 +99,12 @@ Jugendförderung bedeutet:
 a) die Bezeichnung der Bedürfnisse der Jugend, die Bestimmung von konkreten Zielen und das Bereitstellen von geeigneten Mitteln zur Förderung der
 Jugendpolitik;
 b) das Unterstützen von ausserschulischen Aktivitäten unter Förderung der
-Verantwortung, der Sozialisierung, der Autonomie und des Wohlbefindens;
-c) die Förderung des Dialogs zwischen der Jugend und den öffentlichen Gemeinschaften.
+Verantwortung, der Sozialisierung, der Autonomie und des Wohlbefin-
 
 850.4
--3Art. 8
+-3dens;
+c) die Förderung des Dialogs zwischen der Jugend und den öffentlichen Gemeinschaften.
+Art. 8
 Jugendkommission
 1
 Es wird eine Jugendkommission eingesetzt.
@@ -150,15 +156,14 @@ c) eine Unterstützung, insbesondere finanzieller Art, bei gewissen Projekten.
 2
 Der Staatsrat legt mittels Verordnung die Kriterien zur Bewilligung und
 Verwendung der gesprochenen Beträge fest.
-Art. 12
+
+850.4
+-4Art. 12
 Jugenddelegierter
 1
 Das Departement überträgt die in Artikel 10 erwähnten Aufgaben einem
 Jugenddelegierten.
-
-850.4
--42
-
+2
 Letzterem obliegt die Aufgabe die Förderung, Unterstützung und Prävention
 in der Jugendpolitik voranzutreiben. Die verschiedenen Jugend- und Jugendhilfsorganisationen sollen motiviert werden, bei der Verwirklichung dieser
 Aufgabe mitzuwirken. Im Hinblick auf dieses Ziel unterstützt der Jugenddelegierte die Zusammenarbeit und die Projekte obgenannter Organisationen.
@@ -201,13 +206,13 @@ Es unterstützt Programme zur Verhütung der verschiedenen Formen der Gewalt, vo
 3
 Es arbeitet mit den verschiedenen Jugend- und Jugendhilfsorganisationen
 sowie mit den vom Staat bezeichneten und anerkannten Kommissionen und
-Vereinigungen auf eidgenössischer, kantonaler oder regionaler Ebene zusammen.
+
+850.4
+-5Vereinigungen auf eidgenössischer, kantonaler oder regionaler Ebene zusammen.
 4
 Das Departement ist in den obengenannten Bereichen das Aufsichtsorgan;
 vorbehalten bleiben die Bestimmungen des Gesundheitsgesetzes.
-
-850.4
--5Art. 15
+Art. 15
 Information
 Das Departement informiert die Bevölkerung über die privaten und öffentlichen Organisationen und deren Angebote im Bereich der Entwicklungsförderung von Kindern sowie in den Bereichen der spezialisierten Leistungen für
 Kinder mit besonderen Bedürfnissen.
@@ -244,23 +249,23 @@ c) Abklärungen;
 d) Gutachten;
 e) Überwachung der Platzierungen;
 f) Beratung der Eltern, der Kinder und der jungen Menschen und gegebenenfalls der gesetzlichen Vertreter.
-Art. 19
+
+850.4
+-6Art. 19
 Zusammenarbeit mit der Vormundschaftsbehörde
 1
 Das zuständige Amt arbeitet mit der Vormundschaftsbehörde zusammen und
 kann beauftragt werden:
 a) die Lebensbedingungen eines Kindes zu überprüfen und eine Sozialabklärung vorzunehmen;
-
-850.4
--6b) den Vormundschaftsbehörden jene Fälle zu melden, die deren Einschreiten
+b) den Vormundschaftsbehörden jene Fälle zu melden, die deren Einschreiten
 erfordern;
 c) die Befragung des Kindes vorzunehmen.
 2
 Vorbehalten bleiben die bundesrechtlichen und kantonalen Sonderbestimmungen.
-Art. 201
+Art. 20
 Zusammenarbeit mit den gerichtlichen Behörden
 Bei der Anwendung der besonderen Bestimmungen betreffend Kinder, arbeitet die zuständige Amtsstelle mit den Gerichten zusammen. Sie kann angehalten werden:
-a) bei Anwendung der Strafbestimmungen des Bundesgesetzes über das Jugendstrafrecht mit dem Jugendgericht zusammenzuarbeiten;
+a) bei Anwendung der Strafbestimmungen des Bundesgesetzes über das Jugendstrafrecht mit dem Jugendgericht zusammenzuarbeiten; 2
 b) im Rahmen von Eheschutzmassnahmen bei Trennung oder Scheidung die
 erzieherische Fähigkeit der Eltern abzuklären und Vorschläge über die Zuteilung der elterlichen Sorge, die Obhut und die Beibehaltung des persönlichen Verkehrs zu unterbreiten;
 c) im Rahmen eines gerichtlichen Verfahrens Befragungen von Kindern vorzunehmen.
@@ -281,7 +286,14 @@ Art. 23
 Dringliche Massnahmen
 1
 Wenn Gefahr im Verzug ist, kann das zuständige Amt das Kind unverzüglich
-an einem anderen Ort unterbringen oder gegen seine Unterbringung einschreiten. Es sorgt sodann innert fünf Tagen für das Einschreiten der Vormundschaftsbehörde.
+an einem anderen Ort unterbringen oder gegen seine Unterbringung einschreiten. Es sorgt sodann innert fünf Tagen für das Einschreiten der Vormund2
+
+Fassung gemäss Art. 32 Ziff. 3 des Einführungsgesetzes zum Bundesgesetz über das
+Jugendstrafrecht (EGJStG) vom 14. Sept. 2006. In Kraft seit 1. Jan. 2007 (GS/VS 2006,
+48 und 327)
+
+850.4
+-7schaftsbehörde.
 2
 In diesen Fällen ist das Einverständnis der Inhaber der elterlichen Sorge
 nicht erforderlich.
@@ -290,12 +302,8 @@ Vertretungsbeistand
 1
 Die Gerichts- oder Vormundschaftsbehörde kann in einer dringenden Angelegenheit oder für bestimmte Aufgaben das zuständige Amt damit beauftragen, das Kind mittels eines Vertretungsbeistandes zu vertreten, sofern die
 gesetzlichen Vertreter verhindert sind oder ein Interessenkonflikt vorliegt.
-
-850.4
--72
-
+2
 Das zuständige Amt bezeichnet hierfür einen seiner Mitarbeiter.
-
 Art. 25
 Delegation
 1
@@ -332,7 +340,9 @@ Ausbildung
 Unter Berücksichtigung der entsprechenden Bundesgesetzgebung trifft das
 Departement die notwendigen Massnahmen, um die Aus- und Weiterbildung
 des Personals der verschiedenen bewilligungspflichtigen Einrichtungen zu
-fördern und zu verbessern.
+
+850.4
+-8fördern und zu verbessern.
 2
 Im übrigen wacht es darüber, dass die obenerwähnten Einrichtungen über
 ausgebildetes Personal verfügen.
@@ -343,10 +353,7 @@ Aufgaben des Departements
 1
 Unter Berücksichtigung der entsprechenden Bundesgesetzgebung bewilligt
 und beaufsichtigt das Departement die Tagesbetreuungsstätten für Kinder.
-
-850.4
--82
-
+2
 Es erbringt unterstützende und beraterische Leistungen zugunsten dieser
 Einrichtungen.
 3
@@ -383,7 +390,9 @@ Bewilligung und Aufsicht
 1
 Falls ein Kind, welches das 15. Altersjahr noch nicht vollendet hat oder noch
 die obligatorische Schule besucht, bei Pflegeeltern untergebracht ist, untersteht diese Platzierung der Bewilligung und Aufsicht des Departements. Dies
-gilt, sofern die Platzierung auf unbestimmte Dauer festgelegt ist oder länger
+
+850.4
+-9gilt, sofern die Platzierung auf unbestimmte Dauer festgelegt ist oder länger
 als drei Monate dauert.
 2
 Die Voraussetzungen der Bewilligungserteilung, die Aufsicht über die platzierten Kinder sowie die Kontrolle dieser Platzierungen werden mittels einer
@@ -393,9 +402,7 @@ Ausnahme von einer Bewilligung
 1
 Die Aufnahme eines Enkels oder einer Enkelin, eines Bruders oder einer
 Schwester, eines Neffen oder einer Nichte, eines Schwiegersohnes oder einer
-
-850.4
--9Schwiegertochter bei sich ist nicht meldepflichtig und untersteht nicht der
+Schwiegertochter bei sich ist nicht meldepflichtig und untersteht nicht der
 Aufsicht.
 2
 Die Platzierung kann jedoch untersagt werden, falls das Kindeswohl es erfordert.
@@ -433,7 +440,9 @@ den Schulferien oder für eine kurze Dauer beherbergen, bedarf der Bewilligung u
 Erneuerung der Bewilligung kann den Gemeinden übertragen werden.
 2
 Die Aufsicht über die Organisation von Ferienlagern kann vom Departement
-übernommen werden.
+
+850.4
+- 10 übernommen werden.
 3
 Das Departement erstellt ein Register der bewilligten Einrichtungen, das alle
 erforderlichen Informationen enthält. Dieses Register wird einmal pro Jahr
@@ -442,9 +451,7 @@ Art. 40
 Kinderheime und Internate
 Internate und Heime, die Kinder während kurzer oder längerer Zeit aufnehmen und keine sozialpädagogischen Leistungen erbringen, unterliegen der
 Bewilligungspflicht und der Aufsicht des Departementes.
-
-850.4
-- 10 Art. 41
+Art. 41
 Bewilligung
 1
 Der Staatsrat regelt mittels Verordnung die Bewilligung und die Aufsicht
@@ -478,7 +485,9 @@ Jede Platzierung in einer unter Artikel 42 dieses Gesetzes aufgeführten Einrich
 bleiben Platzierungen, die durch die Gerichtsbehörden angeordnet werden.
 2
 Der Staatsrat regelt mittels Verordnung die Voraussetzungen der Platzierungsbewilligung sowie die Art der Aufsicht über die plazierten Kinder.
-Art. 46
+
+850.4
+- 11 Art. 46
 Platzierungskosten
 1
 Die Platzierungskosten, bestehend aus Pensionspreis und persönlichem Budget, werden in erster Linie von den Eltern getragen und subsidiär von den
@@ -491,10 +500,7 @@ Budgets, welche in erster Linie von den Eltern getragen werden und subsidiär
 von den zuständigen Körperschaften gemäss der kantonalen Gesetzgebung
 über die Eingliederung und die Sozialhilfe übernommen werden - zu einem
 Drittel vom Kanton und zu zwei Dritteln von den Gemeinden finanziert.
-
-850.4
-- 11 3
-
+3
 Der Beitrag der Gemeinden wird im Verhältnis zu ihrer Bevölkerungszahl
 festgelegt.
 Art. 47
@@ -508,27 +514,34 @@ Die Beteiligung des Kantons an den Betriebs- und Investitionskosten sowie
 die Aufteilung der Kosten für die Unterbringung von Kindern in sozialpädagogischen Einrichtungen werden mittels Verordnung des Staatsrates geregelt.
 
 6. Kapitel: Spezialisierte Leistungen
-Art. 482
+Art. 48
 Aufgaben des Departements
 1
 Wenn die psychosoziale Entwicklung eines Kindes gestört oder gefährdet ist,
-bietet das Departement entweder selbst oder über private, halbprivate oder
-öffentliche Organisationen oder Leistungsträger ambulante spezialisierte Leistungen in Form von Erziehungsberatung, Schulpsychologie, Logopädie, Psychomotorik oder Kinder-/Jugendpsychiatrie an. Diese Aufgaben werden im
-Rahmen der Finanzkompetenzen des Departements mittels Leistungsaufträgen
-erfüllt.
+bietet das Departement ambulante spezialisierte Leistungen in Form von Erziehungsberatung, Schulpsychologie, Logopädie, Psychomotorik oder Kinder/Jugendpsychiatrie an. Es kann im Rahmen seiner Finanzkompetenzen für
+gewisse Aufgaben Leistungsverträge mit privaten, halbprivaten oder öffentlichen Organisationen oder Leistungsanbietern abschliessen. 3
 2
 Wenn die frühkindliche Entwicklung durch eine Behinderung beeinträchtigt
-ist oder die Gefahr dazu besteht, bietet das Departement entweder selbst oder
-über private, halbprivate oder öffentliche Organisationen oder Leistungsträger
-heilpädagogische Leistungen im Rahmen der Frühberatung an. Diese Aufgaben werden im Rahmen der Finanzkompetenzen des Departements mittels
-Leistungsaufträgen erfüllt.
+ist oder die Gefahr dazu besteht, bietet das Departement heilpädagogische
+Leistungen im Rahmen der Frühberatung an. Es kann im Rahmen seiner Finanzkompetenzen für gewisse Aufgaben Leistungsverträge mit privaten, halbprivaten oder öffentlichen Organisationen abschliessen. 4
 3
 In enger Zusammenarbeit mit den Eltern richten sich diese Leistungen an die
 Kinder und / oder ihr Umfeld.
 4
 Den öffentlichen Diensten obliegen insbesondere präventive Aufgaben sowie
 diejenigen, welche den Einsatz eines interdisziplinären Teams erfordern oder
-nicht durch die Sozialversicherung abgedeckt sind.
+3
+
+Fassung gemäss Ziff II/15 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+4
+Fassung gemäss Ziff II/15 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+
+850.4
+- 12 nicht durch die Sozialversicherung abgedeckt sind.
 5
 Die spezialisierten Leistungen der Gesundheitsfachleute unterstehen den
 Bestimmungen des Gesundheitsgesetzes, im besonderen was die Beziehungen
@@ -548,10 +561,7 @@ Der zuständige Dienst befasst sich mit der Erziehungsberatung, Schulpsychologie
 2
 Sein Auftrag beinhaltet Prävention, Abklärungen, Behandlungen und das
 Erstellen von Gutachten.
-
-850.4
-- 12 3
-
+3
 Er kann Leistungen auch über das Mündigkeitsalter hinaus erbringen, sofern
 die jungen Menschen noch in Ausbildung sind.
 4
@@ -581,8 +591,9 @@ Das zuständige Amt bietet heilpädagogische Früherziehung an. Darunter versteh
 erbracht werden, deren Entwicklung aufgrund einer Behinderung eingeschränkt oder gefährdet ist. Diese Massnahmen können von der Geburt bis zur
 Integration des Kindes in eine angemessene Schulstufe erfolgen. Die heilpädagogische Frühberatung beinhaltet ebenfalls die Beratung und Unterstützung
 der Eltern sowie anderer Erziehungsverantwortlicher, denen das Kind anvertraut wurde.
-Art. 522
-Organisation
+
+850.4
+- 13 Art. 52 5 Organisation
 Der Staatsrat legt die Organisation der heilpädagogischen Frühberatung im Kanton auf dem Verordnungswege fest.
 
 7. Kapitel: Verschiedene Bestimmungen
@@ -597,9 +608,7 @@ Meldepflicht
 Jede Person, die in Ausübung ihres Berufs, aufgrund eines Auftrags oder
 einer Funktion in Verbindung mit Kindern, sei es hauptberuflich, nebenberuflich oder aushilfsweise, Kenntnis hat von einer Situation, welche die Entwicklung eines Kindes gefährdet und nicht selber Abhilfe schaffen kann, muss
 ihren Vorgesetzten oder bei dessen Abwesenheit die Vormundschaftsbehörde
-
-850.4
-- 13 benachrichtigen.
+benachrichtigen.
 2
 Falls eine Meldung beim Vorgesetzten erfolgt, ist dieser gehalten, unverzüglich zu handeln, insbesondere um die Gefahrensituation zu beenden, um alle
 notwendigen Massnahmen im Interesse des Kindes zu treffen und um Beweise
@@ -626,7 +635,14 @@ Mediation
 1
 Wer der Ansicht ist, dass die ihm durch dieses Gesetz zugestandenen Rechte
 nicht gewahrt wurden, kann sich an einen vom Staatsrat ernannten Mediator
-wenden. Dieser hört die Personen an und versucht, zwischen den Parteien eine
+5
+
+Fassung gemäss Ziff II/15 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+
+850.4
+- 14 wenden. Dieser hört die Personen an und versucht, zwischen den Parteien eine
 Einigung zu finden.
 2
 Die Unabhängigkeit des Mediators muss gewährleistet sein.
@@ -647,9 +663,7 @@ und anderen Medienerzeugnissen festzulegen;
 c) die Koordination mit den Verfügungen anderer Kantone.
 2
 Der Staatsrat hält in einem Reglement die Befugnisse und die Funktionsweise dieser Kommission sowie die Durchführung der Kontrollen fest.
-
-850.4
-- 14 Art. 58
+Art. 58
 Mitwirkung der Behörde
 1
 Das zuständige Amt kann im Rahmen der Ausübung seiner Aufgaben, und
@@ -672,29 +686,29 @@ Gebühren
 Das Departement kann für seine Leistungen Gebühren verlangen. Der Staatsrat legt in einem Beschluss die Beträge fest.
 
 8. Kapitel: Schlussbestimmungen
-Art. 612
+Art. 61
 Übergangsbestimmungen
 1
 Die im Zeitpunkt der Inkrafttretung des vorliegenden Gesetzes hängigen
 Verfahren werden nach neuem Recht weitergeführt.
-2
+
+850.4
+- 15 2
+
 Auf der Grundlage von Artikel 197 Ziffer 2 der Bundesverfassung (Übergangsbestimmungen zur NFA) übernimmt der Kanton ab Inkrafttreten des
-Bundesbeschlusses vom 3. Oktober 2003 über die NFA die bisherigen Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich der heilpädagogischen Früherziehung gemäss Art. 19 IVG), bis das kantonale Sonderschulkonzept nach Anhörung der betroffenen Berufskreise genehmigt sein wird,
-mindestens jedoch während drei Jahren.
+Bundesbeschlusses vom 3. Oktober 2003 über die NFA die bisherigen Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich der heilpädagogischen Früherziehung gemäss Artikel 19 IVG, bis das kantonale Sonderschulkonzept genehmigt sein wird, mindestens jedoch während drei Jahren, ab
+dem 1. Januar 2008. 6
 3
 Diese Übergangsbestimmung ist anwendbar auf die konkreten Bestimmungen des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 in
 seiner am 31. Dezember 2007 in Kraft stehenden Fassung (Art. 19, 73 Abs. 1
 und 2 Bst. a IVG). Was die Modalitäten betrifft, ist der Anspruch auf das
 Grundangebot im Bereich der Spezialpädagogie in Bezug auf Quantität und
-Qualität der Leistungen analog zum Bundesrecht, das bis zur Einführung der
-vorliegenden Übergangsbestimmung galt, garantiert.
+Qualität der Leistungen garantiert analog zum Bundesrecht, das bis zur Einführung der vorliegenden Übergangsbestimmung galt.7
 Art. 62
 Vollstreckungsbestimmungen
 Der Staatsrat erlässt alle notwendigen Bestimmungen, um eine einheitliche
 Anwendung des vorliegenden Gesetzes zu gewährleisten.
-
-850.4
-- 15 Art. 63
+Art. 63
 Aufhebung und Änderung von Gesetzen
 Alle im Widerspruch zum vorliegenden Gesetz stehenden Bestimmungen sind
 aufgehoben, namentlich:
@@ -706,27 +720,20 @@ Volksabstimmung und Inkrafttreten
 1
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
-Der Staatsrat legt das Datum des Inkrafttretens dieses Gesetzes fest.
+Der Staatsrat legt das Datum des Inkrafttretens dieses Gesetzes fest.8
 So angenommen in zweiter Lesung im Grossen Rate, zu Sitten, den 11. Mai
 2000.
 Der Präsident des Grossen Rates: Yves-Gérard Rebord
 Die Schriftführer: Hans-Peter Constantin, Madeleine Mayor
-Titel und Änderungen
-Jugendgesetz vom 11. Mai 2000
-1
-Änderung vom 14. September 2006: n.W.: Präambel; Art. 20
-2
-Änderung vom 13. September 2007: n.W.: Art. 48,
-52, 61, (gültig bis 31.12.2010)
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Publikation
-In Kraft
-GS/VS 2000, 1 1.1.2001
-GS/VS 2006, 48
+6
 
-1.1.2007
-
-Abl. Nr. 52/2007
-
-1.1.2008
+Fassung gemäss Ziff II/15 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+7
+Fassung gemäss Ziff II/15 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+8
+Inkrafttreten am 1. Juni 2001 (GS/VS 2001, 1)
