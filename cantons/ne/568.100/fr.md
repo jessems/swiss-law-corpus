@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "568.100"
 title: "Arrêté d'exécution du concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/61294/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11584"
 format: "pdf"
 ---
@@ -18,12 +18,16 @@ Arrêté
 d'exécution du concordat sur les entreprises de sécurité
 
 Etat au
-1er février 2009
+er
+1 janvier 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu le concordat du 18 octobre 1996 sur les entreprises de sécurité1);
+1)
+
+vu le concordat du 18 octobre 1996 sur les entreprises de sécurité ;
 vu le décret du 3 février 1998, portant adhésion au concordat du 18 octobre
-19962) sur les entreprises de sécurité;
+2)
+1996 sur les entreprises de sécurité;
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
 de la santé et de la sécurité,
 arrête:
@@ -36,31 +40,39 @@ Article premier3) 1Le présent arrêté règle l'exécution du concordat du
 2
 
 Il soumet en outre à autorisation, conformément à l'article 5, alinéa 2, du
-concordat, l'engagement des personnes chargées de maintenir l'ordre dans les
-établissements publics.
+concordat, l'engagement des personnes chargées de maintenir l'ordre dans
+les établissements publics.
 Autorités
 compétentes
 
-Art. 24) 1Le Département de la justice, de la sécurité et des finances est
+4)
+
+1
+
+Art. 2
+Le Département de la justice, de la sécurité et des finances est
 chargé de l'application du concordat.
 2
 
-La police cantonale est l'autorité compétente pour exécuter les dispositions du
-concordat.
+La police cantonale est l'autorité compétente pour exécuter les dispositions
+du concordat.
 Compétences
 
 Art. 35) La police cantonale est notamment compétente pour:
 a) délivrer les autorisations régies par le concordat;
 b) approuver les matériels utilisés par les agents de sécurité, conformément
 aux directives émises par la Commission concordataire;
-c) contrôler l'activité des entreprises et agents de sécurité et des chiens soumis
-à autorisation, en particulier le respect des dispositions relatives au matériel
-ainsi que le port d'armes;
-d) organiser l'examen, conformément aux directives émises par la Commission
-concordataire, sur la connaissance de la profession et de la législation en la
-matière et statuer sur les résultats de celui-ci;
+c) contrôler l'activité des entreprises et agents de sécurité et des chiens
+soumis à autorisation, en particulier le respect des dispositions relatives au
+matériel ainsi que le port d'armes;
+d) organiser l'examen, conformément aux directives émises par la
+Commission concordataire, sur la connaissance de la profession et de la
+législation en la matière et statuer sur les résultats de celui-ci;
+e) reconnaître les autorisations ou les certificats de capacité délivrés par les
+cantons non concordataires;
+o
 
-FO 1998 No 97
+FO 1998 N 97
 1)
 RSN 568.10
 2)
@@ -75,12 +87,11 @@ Teneur selon A du 30 août 2004 (FO 2004 N° 68)
 1
 
 568.100
-e) reconnaître les autorisations ou les certificats de capacité délivrés par les
-cantons non concordataires;
-f) tenir un registre concernant l'état du personnel et des chiens des entreprises
-de sécurité et transmettre aux entreprises de sécurité d'éventuels
-renseignements de police concernant leurs agents, dans les limites de la loi
-cantonale sur la protection de la personnalité, du 14 décembre 19826);
+f) tenir un registre concernant l'état du personnel et des chiens des
+entreprises de sécurité et transmettre aux entreprises de sécurité
+d'éventuels renseignements de police concernant leurs agents, dans les
+limites de la loi cantonale sur la protection de la personnalité, du
+14 décembre 19826);
 g) organiser, conformément aux directives émises par la Commission
 concordataire, les tests d'aptitude et de contrôle pour des chiens destinés à
 être utilisés pour exercer des activités régies par le concordat et statuer sur
@@ -111,18 +122,20 @@ cours de sensibilisation à la profession en cours d'emploi, conformément aux
 directives émises par la Commission concordataire.
 2
 
-Elles organisent au moins annuellement des séances d'instruction appropriées
-et tiennent à jour un registre de contrôle nominatif.
+Elles organisent au moins annuellement des séances
+appropriées et tiennent à jour un registre de contrôle nominatif.
 Personnel de
 surveillance
 d'établissements
 publics
 
+d'instruction
+
 Art. 4c10) 1Les personnes chargées du maintien de l'ordre dans les
-établissements publics, notamment dans les dancings et les restaurants de nuit,
-ne peuvent exercer cette activité que si l'exploitant a obtenu, en application du
-présent arrêté, une autorisation d'engager ce personnel conformément à l'article
-9, alinéa 1, du concordat.
+établissements publics, notamment dans les dancings et les restaurants de
+nuit, ne peuvent exercer cette activité que si l'exploitant a obtenu, en
+application du présent arrêté, une autorisation d'engager ce personnel
+conformément à l'article 9, alinéa 1, du concordat.
 2
 
 Les dispositions des articles 4b, 10a, 10b, 11, alinéa 1, 12, alinéa 1, 13, 15,
@@ -138,6 +151,10 @@ par la police cantonale.
 
 La perte, le vol, la détérioration ou la destruction de la carte de légitimation
 délivrée par l'autorité compétente sont annoncées sans délai à celle-ci.
+3
+
+Les frais d'établissement d'une nouvelle carte sont à la charge de l'entreprise.
+
 6)
 
 RSN 150.30
@@ -155,10 +172,6 @@ Introduit par A du 30 août 2004 (FO 2004 N° 68)
 2
 
 568.100
-3
-
-Les frais d'établissement d'une nouvelle carte sont à la charge de l'entreprise.
-
 4
 
 Lors de la cessation d'activité, les cartes de légitimation concordataires ainsi
@@ -171,33 +184,39 @@ Généralités
 
 Art. 512) Les demandes d'autorisation d'exploiter, d'engager du personnel,
 d'exercer et d'utiliser un chien doivent être adressées par écrit, par l'entreprise
-de sécurité ou par l'exploitant de l'établissement public, à la police cantonale au
-moyen des formules prévues à cet effet, en joignant en annexe les documents
-et attestations requis par les directives de la Commission concordataire.
+de sécurité ou par l'exploitant de l'établissement public, à la police cantonale
+au moyen des formules prévues à cet effet, en joignant en annexe les
+documents et attestations requis par les directives de la Commission
+concordataire.
 
 Documents à
 produire
 
 Art. 613)
 
-Pièces officielles
-à produire
-
-Art. 714)
+Pièces officielles à Art. 714)
+produire
+15)
 
 Cas particuliers
 
-Art. 815)
+Art. 8
 
 Examen
 
-Art. 916) 1L'examen pour responsable d'entreprise ou chef de succursale est
+Art. 9
+L'examen pour responsable d'entreprise ou chef de succursale est
 organisé par la police cantonale au moins une fois par année. Si nécessaire, le
 candidat peut être inscrit à la session d'un autre canton concordataire.
+
+16)
+
+1
+
 2
 
-Le contenu, le barème et les conditions de réussite de l'examen sont réglés par
-des directives de la Commission concordataire.
+Le contenu, le barème et les conditions de réussite de l'examen sont réglés
+par des directives de la Commission concordataire.
 3
 
 Le test d’aptitude ou de contrôle requis pour l’obtention de l’autorisation
@@ -207,13 +226,18 @@ concordataires.
 Renouvellement
 des autorisations
 
-Art. 1017) 1Lors du renouvellement des autorisations, le titulaire doit fournir à
+17)
+
+1
+
+Art. 10
+Lors du renouvellement des autorisations, le titulaire doit fournir à
 l'autorité les renseignements et documents actualisés au moyen des formules
 spécifiques établies par la Commission concordataire.
 2
 
-La Commission concordataire détermine si et dans quelle mesure l'examen doit
-être à nouveau effectué.
+La Commission concordataire détermine si et dans quelle mesure l'examen
+doit être à nouveau effectué.
 3
 
 La demande de renouvellement doit être présentée à l'autorité compétente au
@@ -221,14 +245,18 @@ moins 4 mois avant l'échéance de l'autorisation.
 Cessation
 d'activité
 
-Art. 10a18) Les responsables d'entreprises de sécurité et les exploitants
+18)
+
+Art. 10a
+Les responsables d'entreprises de sécurité et les exploitants
 d'établissements publics doivent annoncer à la police cantonale, sur les
 formules prévues à cet effet, la cessation d'activité du responsable de
+l'entreprise, du chef de succursale, d'un agent de sécurité, d'un maître-chien
+ou d'un chien.
 12)
 
 Teneur selon A du 30 août 2004 (FO 2004 N° 68)
 Abrogé par A du 30 août 2004 (FO 2004 N° 68)
-14)
 Abrogé par A du 30 août 2004 (FO 2004 N° 68)
 15)
 Abrogé par A du 30 août 2004 (FO 2004 N° 68)
@@ -239,12 +267,11 @@ Teneur selon A du 30 août 2004 (FO 2004 N° 68)
 18)
 Introduit par A du 30 août 2004 (FO 2004 N° 68)
 13)
+14)
 
 3
 
 568.100
-l'entreprise, du chef de succursale, d'un agent de sécurité, d'un maître-chien ou
-d'un chien.
 Traitement des
 données
 concernant les
@@ -261,8 +288,8 @@ personnes et des chiens soumis au concordat et autorisés dans le canton.
 
 La police cantonale communique aux autorités compétentes des cantons
 concordataires tout fait pouvant entraîner le retrait d'une autorisation ainsi que
-toute autre décision prise à leur égard, conformément à l'article 14, alinéa 1, du
-concordat.
+toute autre décision prise à leur égard, conformément à l'article 14, alinéa 1,
+du concordat.
 3
 
 L'inventaire des chiens est remis à la police cantonale par le responsable de
@@ -274,74 +301,80 @@ Emoluments
 Art. 1220) Les émoluments spécifiques suivants sont perçus:
 Fr.
 a) octroi d'une autorisation:
-– d'exploiter ...............................................................................
-– d'engager ou d'exercer ..........................................................
-– temporaire (forfait par agent) ................................................
+– d'exploiter .........................................................................
+– d'engager ou d'exercer .....................................................
+– temporaire (forfait par agent) ............................................
 
 500.–
 300.–
 100.–
 
 b) renouvellement d'autorisation:
-– d'exploiter ..............................................................................
-– d'engager ou d'exercer ..........................................................
+– d'exploiter ........................................................................
+– d'engager ou d'exercer .....................................................
 
 200.–
 100.–
 
 c) reconnaissance d'autorisation ou de certificat de capacité
-émanant d'autres cantons ..........................................................
-– s'il existe une législation équivalente au concordat .............
+émanant d'autres cantons .....................................................
+– s'il existe une législation équivalente au concordat ...........
 
 2.– à 300.–
 0.–
 
 d) retrait d'autorisation:
-– d'exploiter ...............................................................................
-– d'engager un chef de succursale ..........................................
-– d'engager ou d'exercer ..........................................................
+– d'exploiter .........................................................................
+– d'engager un chef de succursale ......................................
+– d'engager ou d'exercer .....................................................
 
 200.–
 100.–
 100.–
 
-e) approbation des matériels utilisés .............................................
+e) approbation des matériels utilisés .........................................
 
 100.–
 
-f) autorisation d'engagement d'un chien ........................................
+f) autorisation d'engagement d'un chien ....................................
 
 50.– à 100.–
 
-g) duplicata de carte concordataire de légitimation ......................
+g) duplicata de carte concordataire de légitimation ....................
 
 20.–
 
 h) frais d'examens:
-– oral ..........................................................................................
+– oral ...................................................................................
 
 0.–
 
 i) décisions administratives (art. 13, al. 3, CES):
 avertissement / suspension
-– chef d'entreprise .................................................................... 200.– à 500.–
+– chef d'entreprise ............................................................... 200.– à 500.–
+– agent de sécurité .............................................................. 200.– à 300.–
+
 19)
 20)
 
 4
 
 Teneur selon A du 30 août 2004 (FO 2004 N° 68)
-Teneur selon A du 30 août 2004 (FO 2004 N° 68), A du 15 novembre 2006 (FO 2006 N°
-88) et A du 14 janvier 2009 (FO 2009 N° 2)
+Teneur selon A du 30 août 2004 (FO 2004 N° 68), A du 15 novembre 2006 (FO 2006 N° 88)
+et A du 14 janvier 2009 (FO 2009 N° 2)
 
 568.100
-– agent de sécurité ................................................................... 200.– à 300.–
 Voies de droit
 
-Art. 1321) 1Les décisions prises en application du concordat et du présent
+21)
+
+1
+
+Art. 13
+Les décisions prises en application du concordat et du présent
 arrêté peuvent faire l'objet d'un recours au Département de la justice, de la
-sécurité et des finances, puis au Tribunal administratif, conformément à la loi
-sur la procédure et la juridiction administratives, du 27 juin 197922).
+sécurité et des finances, puis au Tribunal cantonal, conformément à la loi sur
+la procédure et la juridiction administratives, du 27 juin 197922).
 2
 
 Les décisions concernant le résultat d'examens sont sujettes à réclamation
@@ -356,9 +389,9 @@ l'entrée en vigueur du concordat peuvent être dispensés en tout ou partie de
 l'examen concordataire par décision de l'autorité compétente.
 2
 
-A l'appui de sa demande, le requérant doit produire une copie de l'examen écrit
-déjà subi ou, le cas échéant, une attestation indiquant les matières examinées
-et le résultat de l'examen.
+A l'appui de sa demande, le requérant doit produire une copie de l'examen
+écrit déjà subi ou, le cas échéant, une attestation indiquant les matières
+examinées et le résultat de l'examen.
 Dispositions
 finales
 
@@ -366,7 +399,9 @@ Art. 15
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 1999.
+er
+
+Le présent arrêté entre en vigueur le 1 janvier 1999.
 
 2
 
@@ -374,9 +409,11 @@ Il est publié dans la Feuille officielle et inséré au Recueil de la législat
 neuchâteloise.
 
 21)
-22)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
+22)
 RSN 152.130
 
 5
