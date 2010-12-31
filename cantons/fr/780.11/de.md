@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.11"
 title: "Ausführungsreglement zum Verkehrsgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26100/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/26103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5720"
 format: "pdf"
 ---
@@ -24,13 +24,17 @@ beschliesst:
 Allgemeine Bestimmungen
 Art. 1
 Überprüfung der Planungsmassnahmen (Art. 9, 13 und 15 VG)
-Um die Vereinbarkeit der verschiedenen Planungen zu erhalten, werden
-der kantonale Verkehrsplan, die regionalen Verkehrspläne und die
+Um die Vereinbarkeit der verschiedenen Planungen zu erhalten, werden der
+kantonale Verkehrsplan, die regionalen Verkehrspläne und die
 Strassenrichtpläne der Gemeinden höchstens alle zehn Jahre überprüft und
 wenn nötig geändert.
 Art. 2
+
 Informationssystem (Art. 5, 13 VG)
-1 Das Amt für Verkehr und Energie (das Amt) unterhält ein
+
+1
+
+Das Amt für Verkehr und Energie (das Amt) unterhält ein
 Informationssystem über den Verkehr; dieses umfasst:
 a) den kantonalen Verkehrsplan;
 b) die Gesamtverkehrskonzeptionen;
@@ -42,12 +46,12 @@ f) die Konzessionen und die Transportbewilligungen.
 Das Amt verfügt über ein Informatiksystem zur Nachführung und
 Erhaltung der Konsistenz des Informationssystems. Dieses erfasst alle den
 Verkehr betreffenden Elemente.
-1
 
-Verkehr – R
+1
 
 780.11
 
+Verkehr – R
 3
 
 Die
@@ -60,14 +64,8 @@ Transportunternehmen übermitteln dem Amt alle Informationen zur
 Verkehrsplanung.
 4 Die Koordinationsgruppe für Verkehr überwacht die Ausführung des
 kantonalen Verkehrsplans im Rahmen der gesetzlich festgelegten Ziele mit
-Hilfe
-des
-Informationssystems.
-Sie
-hört
-die
-beratende
-Verkehrskommission an.
+Hilfe des Informationssystems. Sie hört die beratende Verkehrskommission
+an.
 2. KAPITEL
 Koordinationsinstrumente auf regionaler Ebene
 Art. 3
@@ -82,8 +80,12 @@ c) die Anforderungen des Umweltschutzes.
 2 Die Gesamtverkehrskonzeption wird vom Amt in Zusammenarbeit mit
 den Oberamtmännern und den betroffenen Organisationen erstellt.
 Art. 4
+
 b) Vorstudien
-1 Die Gesamtverkehrskonzeption kann besondere Vorstudien umfassen;
+
+1
+
+Die Gesamtverkehrskonzeption kann besondere Vorstudien umfassen;
 diese behandeln insbesondere:
 a) die Festlegung des Perimeters;
 b) die Grundlagen und die Diagnose;
@@ -98,27 +100,30 @@ eingesehen werden.
 
 2
 
-Verkehr – R
-
 780.11
 
+Verkehr – R
+
 Art. 5
+
 Regionaler Verkehrsplan (Art. 12 VG)
-1 Der regionale Verkehrsplan (Regionalplan) ist ein regionaler Richtplan
-im Sinne der Artikel 28 ff. des Raumplanungs- und Baugesetzes vom 9.
-Mai 1983.
+
+1 Der regionale Verkehrsplan (Regionalplan) ist ein regionaler Richtplan im
+
+Sinne der Artikel 28 ff. des Raumplanungs- und Baugesetzes vom 9. Mai
+1983.
 2 Der Regionalplan wird vom entsprechenden Regionalverbund aufgrund
 der Gesamtverkehrskonzeption ausgearbeitet.
 3 Der Regionalplan legt für jeden Teilbereich die Ziele sowie die
 Grundzüge der Verkehrsmassnahmen fest. Diese können nicht losgelöst
-voneinander betrachtet werden und bilden den Hauptteil des
-Regionalplans.
+voneinander betrachtet werden und bilden den Hauptteil des Regionalplans.
 Art. 6
+
 Rahmenentwurf (Art. 28 VG)
-1
-Der Rahmenentwurf wird vom Regionalverbund in enger
-Zusammenarbeit mit den betroffenen Bundes-, Kantons- und
-Gemeindebehörden erstellt.
+
+1 Der Rahmenentwurf wird vom Regionalverbund in enger Zusammenarbeit
+
+mit den betroffenen Bundes-, Kantons- und Gemeindebehörden erstellt.
 2 Der Rahmenentwurf bestimmt die Einzelstudien, in denen die technischen
 Merkmale, die Einzelheiten der Finanzierung sowie der Zeitpunkt und die
 Bedingungen für die Verwirklichung der Massnahmen festgelegt werden.
@@ -140,38 +145,38 @@ Personenverkehr
 a) Regional
 1 Das Amt verfasst zuhanden des Staatsrats die Dekrets- und
 Botschaftsentwürfe zu den Rahmenkrediten für Investitionen im
-3
+Zusammenhang mit dem regionalen Personenverkehr gemäss der
+eidgenössischen und kantonalen Gesetzgebung.
 
-Verkehr – R
+3
 
 780.11
 
-Zusammenhang mit dem regionalen Personenverkehr gemäss der
-eidgenössischen und kantonalen Gesetzgebung.
+Verkehr – R
+
 2 Die Beträge werden erst ausbezahlt, wenn das Investitionsvorhaben in
+
 einen vom Grossen Rat angenommenen Rahmenkredit und in eine
 Finanzierungsvereinbarung aufgenommen worden ist. Die Beträge werden
 in den Staatsvoranschlag eingetragen.
 Art. 8
+
 b) Agglomeration
-1 Das Amt verfasst Dekrets- und Botschaftsentwürfe zu Rahmenkrediten
-für Investitionen in den Agglomerationsverkehr gemäss der
-eidgenössischen und kantonalen Gesetzgebung sowie den Anforderungen
-der
-Gesamtverkehrskonzeption,
-des
-Regionalplans
-und
-des
-Rahmenentwurfs.
+
+1 Das Amt verfasst Dekrets- und Botschaftsentwürfe zu Rahmenkrediten für
+
+Investitionen in den Agglomerationsverkehr gemäss der eidgenössischen
+und kantonalen Gesetzgebung sowie den Anforderungen der
+Gesamtverkehrskonzeption, des Regionalplans und des Rahmenentwurfs.
 2 Die Beträge werden erst ausbezahlt, wenn das Investitionsvorhaben in
 einen vom Grossen Rat angenommenen Rahmenkredit und in eine
 Finanzierungsvereinbarung aufgenommen worden ist. Die Beträge werden
 in den Staatsvoranschlag und den Voranschlag der betroffenen
 Regionalverbunde eingetragen.
 Art. 9
+
 Behindertentransport (Art. 43 VG)
-1 Die Liste der Institutionen, die im Dienste des Behindertentransports
+Liste der Institutionen, die im Dienste des Behindertentransports
 stehen, wird vom Staatsrat durch Beschluss festgelegt.
 2 Die antragstellenden Institutionen müssen einen Finanzierungsplan für
 fünf Jahre vorlegen, der insbesondere den zur Verfügung stehenden
@@ -182,20 +187,26 @@ Berücksichtigung des verfügbaren Wagenparks freigegeben.
 4 Die
 Beteiligung des Kantons beträgt höchstens 50 % der
 Anschaffungskosten.
+1 Die
+
 Art. 10
+
 Bahngüterverkehr
+
 1 Anlagen für den Bahnverkehr, wie Anschlussgleise und Umladeanlagen
+
 für den kombinierten Verkehr, können finanziell unterstützt werden.
 2 Der Beitrag des Kantons beträgt 5 % der Projektkosten, aber höchstens
 100 000 Franken.
 3 Die Beiträge werden nach Vollendung des Projekts aufgrund eines
 formellen Entscheids der zuständigen Behörden und nach Annahme der
 Voranschläge ausbezahlt.
+
 4
 
-Verkehr – R
-
 780.11
+
+Verkehr – R
 
 2. Unterstützung des Betriebs (Art. 38–42 VG)
 Art. 11
@@ -211,8 +222,11 @@ Bundesgesetzgebung durch Beiträge unterstützt.
 2 Die Beiträge werden in den Finanzplan und den Voranschlag des Staates
 aufgenommen.
 Art. 12
+
 b) Neue Linien und Leistungen
+
 1 Im Fall von neuen Linien oder versuchsweise eingeführten Leistungen
+
 darf der Beitrag des Kantons 30 % der Kosten abzüglich der Einnahmen
 nicht überschreiten. Nach Ablauf der Versuchsperiode und falls die Linien
 oder Leistungen von Bund und Kanton als Teil des Grundangebots
@@ -221,13 +235,15 @@ Artikel 11 Abs. 1 festgelegt.
 2 Nimmt der Bund diese Linien oder Leistungen nicht in das Grundangebot
 auf, so finanzieren die Besteller die Gesamtkosten der bestellten Leistung.
 Art. 13
-1 Bevor das Amt Massnahmen zur Finanzierung der Regionalverbunde
+1
+
+Bevor das Amt Massnahmen zur Finanzierung der Regionalverbunde
 ergreift, überprüft es die Gesamtverkehrskonzeption, den regionalen
 Verkehrsplan und den Rahmenentwurf.
-2 Das Amt prüft, ob die Regionalverbunde vertraglich genügend
-abgesichert sind; sie müssen ihre Partner verpflichten können, zur
-Erreichung der Ziele der Gesamtverkehrskonzeption ihren Anteil an der
-Finanzierung bereitzustellen.
+2 Das Amt prüft, ob die Regionalverbunde vertraglich genügend abgesichert
+sind; sie müssen ihre Partner verpflichten können, zur Erreichung der Ziele
+der Gesamtverkehrskonzeption ihren Anteil an der Finanzierung
+bereitzustellen.
 3 Die Regionalverbunde erstellen regelmässig einen Leistungsbericht
 zuhanden des Amts.
 4 Leistungen des öffentlichen Verkehrs, die von einem regionalen
@@ -240,21 +256,21 @@ Auslastung (Personen pro Kurs)
 Kostendeckungsgrad
 40 %
 b) Minimalanforderungen:
+Auslastung (Personen pro Kurs)
+11 Personen
 5
 
 780.11
 
 Verkehr – R
 
-Auslastung (Personen pro Kurs)
-11 Personen
 Kostendeckungsgrad
 20 %
 c) Die Auslastung wird auf dem meistbelasteten Teilstück der
 entsprechenden Linie gemessen.
 d) Auslastung und Kostendeckungsgrad gelten nur für Bus- und
-Trolleybuslinien; andere Verkehrsmittel (Standseilbahnen usw.)
-müssen nur die Anforderungen an den Kostendeckungsgrad erfüllen.
+Trolleybuslinien; andere Verkehrsmittel (Standseilbahnen usw.) müssen
+nur die Anforderungen an den Kostendeckungsgrad erfüllen.
 5 Das Amt prüft die Angebote der Unternehmen, bei denen die regionalen
 Verkehrsverbunde Leistungen bestellen, und setzt den Gesamtbetrag fest,
 der zu einer Beteiligung des Kantons berechtigt.
@@ -272,12 +288,15 @@ Regionalverkehr, die von den Gemeinden gemeinsam übernommen werden
 müssen, setzt sich wie folgt zusammen: 80 % werden im Verhältnis zu der
 mit einem Gewichtungsfaktor für das Verkehrsangebot multiplizierten
 zivilrechtlichen Bevölkerung der Gemeinde und 20 % im Verhältnis zu der
-mit dem Finanzkraftindex der Gemeinde multiplizierten zivilrechtlichen
-Bevölkerung berechnet.
+zivilrechtlichen Bevölkerung berechnet.
 2 Zur Aufteilung der Betriebsabgeltungen werden die Daten verwendet, die
 am 1. Januar des entsprechenden Jahrs vorliegen.
-Art. 13b b) Festlegung des massgebenden Verkehrsangebots
+Art. 13b
+
+b) Festlegung des massgebenden Verkehrsangebots
+
 1 Der Gewichtungsfaktor für das massgebende Verkehrsangebot wird wie
+
 folgt berechnet:
 Durchschnittliche Zahl der Abfahrten pro
 
@@ -286,31 +305,22 @@ Gewichtungsfaktor (G)
 Tag (A / T) einer Gemeinde
 
 0 bis 40
-
-G = A/T
-
 41 bis 80
 
 G = 40 + ( A / T − 40) × 0.8
 
 81 bis 120
-
-G = 72 + ( A / T − 80) × 0.6
-
 Mehr als 121
-
-G = 96 + ( A / T − 120) × 0.4
-
-6
-
-Verkehr – R
-
-780.11
-
 2 Die durchschnittliche Zahl der Abfahrten pro Tag (A / T) wird auf Grund
 
 des offiziellen Fahrplans bestimmt. Sie wird für jedes Gebäude gemäss der
 letzten verfügbaren eidgenössischen Volkszählung elektronisch berechnet.
+6
+
+780.11
+
+Verkehr – R
+
 Die durchschnittliche Zahl der Abfahrten pro Tag in den einzelnen
 Gemeinden wird dann auf Grund der A / T und der zivilrechtlichen
 Bevölkerung jedes einzelnen Gebäudes berechnet. Bei der Berechnung der
@@ -332,28 +342,37 @@ berechnet.
 f) Die von Gemeinden oder regionalen Verkehrsverbunden bestellten
 Leistungen werden bei der Festlegung des massgebenden
 Verkehrsangebots nicht berücksichtigt.
-Art. 13c c) Abrechnung und Zahlung
+Art. 13c
+
+c) Abrechnung und Zahlung
+
 1 Das Amt berechnet den Verteilschlüssel für die Gemeinden. Es teilt ihnen
+
 jeweils vor dem 30. September mit, welche Beträge sie in ihrem
 Voranschlag dafür einsetzen müssen.
 2 Die Gemeindebeiträge werden auf Anweisung des Amts dem
 Kontokorrent der Gemeinden bei der Staatsbuchhaltung vierteljährlich
 belastet und den Gemeinden gemeldet.
 Art. 14
+
 Interkantonale Tarifverbunde
-1 Im Hinblick auf die Genehmigung eines Zusammenarbeitsvertrags im
+
+1 Im
+
+Hinblick auf die Genehmigung eines Zusammenarbeitsvertrags im
 Rahmen eines interkantonalen Tarifverbundes durch den Staatsrat erstellt
 das Amt einen Bericht über:
 a) die Art der Verpflichtung der betroffenen freiburgischen Gemeinden;
 b) die finanziellen Folgen;
-7
+c) die Möglichkeiten anderer öffentlicher Körperschaften, sich zu
+engagieren;
 
-Verkehr – R
+7
 
 780.11
 
-c) die Möglichkeiten anderer öffentlicher Körperschaften, sich zu
-engagieren;
+Verkehr – R
+
 d) die Vereinbarkeit des Projekts mit den Zielen der kantonalen
 Verkehrspolitik.
 2 Je nach der Höhe des Beitrags bleibt die Kompetenz des Grossen Rates
@@ -368,15 +387,18 @@ eidgenössischer und kantonaler Gesetzgebung abgeschlossen.
 2 Die Beiträge werden nach einem formellen Entscheid der zuständigen
 Behörden und der Annahme des Voranschlages ausbezahlt.
 Art. 16
+
 b) Agglomerationsverkehr
+
 1 Für den Verkehr im Zusammenhang mit einem Regionalverbund werden
-Angebotsvereinbarungen gemäss dem Rahmenentwurf und den Statuten
-des betroffenen Verbundes abgeschlossen.
+
+Angebotsvereinbarungen gemäss dem Rahmenentwurf und den Statuten des
+betroffenen Verbundes abgeschlossen.
 2 Die Beiträge werden nach einem formellen Entscheid der zuständigen
 Behörden und der Annahme des Voranschlags ausbezahlt.
 Art. 17
 Beförderung von Schülern
-1 Der Schülerverkehr wird soweit wie möglich in das Angebot der
+Der Schülerverkehr wird soweit wie möglich in das Angebot der
 konzessionierten
 Transportunternehmen
 integriert,
@@ -389,6 +411,19 @@ Verkehrs an.
 3 Die nach Artikel 19 dieses Reglements bewilligten Transportkosten
 werden im Sinne des Schulgesetzes von der Direktion für Erziehung,
 Kultur und Sport und den Gemeinden übernommen.
+1
+
+4. KAPITEL
+Verschiedene Bestimmungen
+Art. 18
+Fahrplangruppe (Art. 6 Abs. 3 VG)
+Im Rahmen der Überprüfung der Fahrpläne der öffentlichen
+Transportunternehmen kann die Fahrplangruppe selbständig die Wünsche
+der Benützer erfassen und Änderungen der Fahrplanentwürfe beantragen.
+2
+Die Fahrplangruppe nimmt auch an der Ausarbeitung der
+Angebotsvereinbarungen für den Regionalverkehr teil.
+1
 
 8
 
@@ -396,27 +431,22 @@ Kultur und Sport und den Gemeinden übernommen.
 
 Verkehr – R
 
-4. KAPITEL
-Verschiedene Bestimmungen
-Art. 18
-Fahrplangruppe (Art. 6 Abs. 3 VG)
-1 Im Rahmen der Überprüfung der Fahrpläne der öffentlichen
-Transportunternehmen kann die Fahrplangruppe selbständig die Wünsche
-der Benützer erfassen und Änderungen der Fahrplanentwürfe beantragen.
-2
-Die Fahrplangruppe nimmt auch an der Ausarbeitung der
-Angebotsvereinbarungen für den Regionalverkehr teil.
 3 Sie lädt die Vertreter der Direktion für Erziehung, Kultur und Sport sowie
+
 der öffentlichen Transportunternehmen und der betroffenen Regionen zu
 ihren Sitzungen ein.
 Art. 19
-...
 
 Bewilligung der Beförderung von Schulkindern
 
+...
 Art. 20
+
 Koordination des Güterverkehrs der Bahn
-1 Das Amt erstellt in Zusammenarbeit mit den Schweizerischen
+
+1
+
+Das Amt erstellt in Zusammenarbeit mit den Schweizerischen
 Bundesbahnen und den konzessionierten Transportunternehmen zuhanden
 des Staatsrats regelmässig einen Bericht über den Güterverkehr der Bahn
 und über Möglichkeiten auf kantonaler Ebene für leistungsfähige
@@ -436,20 +466,25 @@ Art. 21
 Aufhebung bisherigen Rechts
 Der Beschluss vom 9. Juni 1981 betreffend die Einsetzung einer
 Fahrplankommission (SGF 780.52) wird aufgehoben.
+Art. 22
+
+Änderung bisherigen Rechts
+
+Das Ausführungsreglement vom 18. Dezember 1984 zum Raumplanungsund Baugesetz vom 9. Mai 1983 (SGF 710.11) wird wie folgt geändert:
+...
+Art. 23
+
+Inkrafttreten
+
+1 Dieses Reglement tritt am 1. Januar 1997 in Kraft.
+2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+
+aufgenommen und im Sonderdruck herausgegeben.
+
 9
 
 Verkehr – R
 
 780.11
-
-Art. 22
-Änderung bisherigen Rechts
-Das Ausführungsreglement vom 18. Dezember 1984 zum Raumplanungsund Baugesetz vom 9. Mai 1983 (SGF 710.11) wird wie folgt geändert:
-...
-Art. 23
-Inkrafttreten
-1 Dieses Reglement tritt am 1. Januar 1997 in Kraft.
-2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
 
 10
