@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.538.1"
-title: "Regierungsbeschluss über die Prämienverbilligung in der Krankenpflege-Grundversicherung für in der Schweiz obligatorisch versicherte Personen mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft für das Jahr 2010"
+title: "Regierungsbeschluss über die Prämienverbilligung 2011 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/79815/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/79816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16110"
 format: "pdf"
 ---
@@ -12,152 +12,169 @@ format: "pdf"
 331.538.1
 
 Regierungsbeschluss
-über die Prämienverbilligung in der KrankenpflegeGrundversicherung für in der Schweiz obligatorisch versicherte
-Personen mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der
-Europäischen Gemeinschaft für das Jahr 2010
-vom 8. Dezember 2009 1
+über die Prämienverbilligung 2011 für in der Schweiz obligatorisch
+versicherten Personen in einem EU-Mitgliedstaat
+vom 7. Dezember 2010 1
 Die Regierung des Kantons St.Gallen
 erlässt
 gestützt auf Art. 19 der Verordnung zum Einführungsgesetz zur
 Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19952
 als Beschluss:
 
-Referenzprämien
+I. Referenzprämien
+Prämienregionen
+a) Grundsatz
 Art. 1.
-1 Es werden regionale Referenzprämien angewendet.
-2 Massgebend ist die regionale Referenzprämie am Arbeitsort zum Zeitpunkt
-der Antragstellung. Eine Änderung der Prämienregion wird im Folgejahr
-berücksichtigt.
-3 Die regionalen Referenzprämien betragen für:
-a) eine erwachsene Person: Region I Fr. 2619.-, Region II Fr. 2405.-,
-Region III Fr. 2302.-;
-b) eine erwachsene Person bis zum vollendeten 25. Altersjahr, wenn deren
-Versicherer eine Ermässigung nach Art. 61 Abs. 3 des Bundesgesetzes
-über die Krankenversicherung vom 18. März 19943 gewährt: Region I
-Fr. 2448.-, Region II Fr. 2226.-, Region III Fr. 2130.-;
-c) ein Kind: Region I Fr. 652.-, Region II Fr. 594.-, Region III Fr. 568.-.
-Belastungsgrenzen
+1
+Für Prämienverbilligung werden regionale Referenzprämien nach Massgabe
+der vom Bundesamt für Gesundheit festgelegten Prämienregionen
+angewendet.
+b) Zugehörigkeit
 Art. 2.
-1 Für folgende Personengruppen gelten nachstehende Belastungsgrenzen:
+1 Die Zugehörigkeit zur Prämienregion richtet sich nach dem Arbeitsort zum
+Zeitpunkt der Antragstellung. Eine Änderung in der Zugehörigkeit zur
+Prämienregion wird im Folgejahr berücksichtigt.
+Höhe
+Art. 3.
+1 Die regionalen Referenzprämien betragen:
+a) für eine erwachsene Person: Region I Fr. 3356.-, Region II Fr. 3064.-,
+Region III Fr. 2936.-;
+b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr, wenn
+deren Versicherer eine Ermässigung nach Art. 61 Abs. 3 des
+Bundesgesetzes über die Krankenversicherung vom 18. März 19943
+gewährt: Region I Fr. 3002.-, Region II Fr. 2706.-, Region III Fr. 2607.-;
+c) für ein Kind: Region I Fr. 792.-, Region II Fr. 709.-, Region III Fr. 687.-.
+
+II. Belastungsgrenzen
+Massgebendes Einkommen
+Art. 4.
+1
+Das massgebende Einkommen wird nach Art. 12 bis 14 der Verordnung
+zum Einführungsgesetz zur Bundesgesetzgebung über die
+Krankenversicherung vom 12. Dezember 19954 bestimmt.
+Höhe
+Art. 5.
+1
+Die Belastungsgrenzen in Prozent betragen:
 massgebendes
 Einkommen
 (in Franken)
 
-Belastungsgrenze
-(in Prozent)
+a) für für erwerbstätige Personen
 
-a)
+b) für erwerbstätige Personen und
+mitversicherte Ehepartnerinnen oder partner
 
-bis 7500.- 6
-7501.- bis 12 500.- 8
-ab 12501.- 9
-b)
-bis 10 000.- 6
-Erwerbstätige Personen und 10 001.- bis 15 000.- 8
-mitversicherte Ehepartner
-ab 15 001.- 9
-c)
-bis 10 000.- 6
-Erwerbstätige Personen und 10 001.- bis 15 000.- 8
+c) für erwerbstätige Personen und
 mitversicherte Kinder
-ab 15 001.- 10
-d)
-bis 15 000.- 6
-Erwerbstätige Personen und 15 001.- bis 20 000.- 8
-mitversicherte Ehepartner
-ab 20 001.- 10
-mit Kindern
-Erwerbstätige Personen
 
-2 Das massgebende Einkommen wird nach Art. 12ter ff. der Verordnung zum
+(in
+Prozent)
 
-Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung
-vom 12. Dezember 19954 unter Berücksichtigung von Art. 4 dieses Erlasses
-bestimmt.
+bis 7 500.7 501.- bis 12 500.ab 12 501.bis 10 000.10 001.- bis 15 000.-
 
-Obergrenze des Einkommens
-Art. 3.
-1 Für folgende Personengruppen gelten die nachstehenden Obergrenzen des
-Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65
-Abs. 1bis des Bundesgesetzes über die Krankenversicherung vom 18. März
-19945:
+9
+11
+12
+9
+11
+
+ab 15 001.bis 10 000.10 001.- bis 15 000.-
+
+12
+9
+11
+
+ab 15 001.bis 15 000.-
+
+13
+9
+
+d) für erwerbstätige Personen und
+15 001.- bis 20 000.mitversicherte Ehepartnerinnen oder partner mit Kindern
+
+11
+
+ab 20 001.-
+
+13
+
+III. Obergrenze des Einkommens
+Betrag
+Art. 6.
+1
+Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der
+Referenzprämien nach Art. 65 Abs. 1bis des Bundesgesetzes über die
+Krankenversicherung vom 18. März 19945 beträgt:
 Fr.
 
-1.
-2.
-3.
-4.
-5.
-6.
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)
 
-Alleinstehende ohne Kinder
-Alleinstehende mit 1 Kind
-Alleinstehende mit 2 Kindern
-Alleinstehende mit 3 Kindern
-Alleinstehende mit 4 Kindern
-Alleinstehende mit 5 und mehr Kindern
+für Alleinstehende ohne Kinder
+für Alleinstehende mit einem Kind
+für Alleinstehende mit zwei Kindern
+für Alleinstehende mit drei Kindern
+für Alleinstehende mit vier Kindern
+für Alleinstehende mit fünf und mehr Kindern
+für Verheiratete ohne Kinder
+für Verheiratete mit einem Kind
+für Verheiratete mit zwei Kindern
+für Verheiratete mit drei Kindern
+für Verheiratete mit vier Kindern
+für Verheiratete mit fünf und mehr Kindern
 
-33 400.53 400.56 700.60 000.63 400.66 700.-
-
-7.
-
-Verheiratete ohne Kinder
-
-46 700.-
-
-8.
-9.
-10.
-11.
-12.
-
-Verheiratete mit 1 Kind
-Verheiratete mit 2 Kindern
-Verheiratete mit 3 Kindern
-Verheiratete mit 4 Kindern
-Verheiratete mit 5 und mehr Kindern
-
-93 400.96 700.100 000.103 400.106 700.-
+33 400.53 400.56 700.60 000.63 400.66 700.46 700.93 400.96 700.100 000.103 400.106 700.-
 
 2
 
 Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur
 Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19956
-werden angewendet.
+werden sachgemäss angewendet.
 
 Kaufkraftindex
-Art. 4.
-1 Für die Umrechnung des anrechenbaren Einkommens in die Kaufkraft im
-Wohnland der anspruchsberechtigten Person nach Art. 12ter Abs. 3 der
-Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die
-Krankenversicherung vom 12. Dezember 19957 werden die
+Art. 7.
+1
+Für die Umrechnung des anrechenbaren Einkommens in die Kaufkraft im
+Wohnsitzstaat der anspruchsberechtigten Person werden die
 Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen
 Departementes des Innern über die Preisniveauindizes und die
-Minimalprämien 2010 für den Anspruch auf Prämienverbilligung in der
-Europäischen Gemeinschaft, in Island und in Norwegen8 angewendet.
+Minimalprämien 2011 für den Anspruch auf Prämienverbilligung in der
+Europäischen Gemeinschaft, in Island und in Norwegen7 angewendet.
+
+IV. Schlussbestimmungen
 Aufhebung bisherigen Rechts
-Art. 5.
+Art. 8.
 1 Der Regierungsbeschluss über die Prämienverbilligung in der
 Krankenpflege-Grundversicherung für in der Schweiz obligatorisch
 versicherte Personen mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat
-der Europäischen Gemeinschaft für das Jahr 2009 vom 2. Dezember 20089
+der Europäischen Gemeinschaft für das Jahr 2010 vom 8. Dezember 20098
 wird aufgehoben.
 Vollzugsbeginn
-Art. 6.
+Art. 9.
 1
-Dieser Erlass wird ab 1. Januar 2010 angewendet.
+Dieser Erlass wird ab 1. Januar 2011 angewendet.
 Der Präsident der Regierung:
-Josef Keller
+Willi Haag
 Der Staatssekretär:
 Canisius Braun
 
-1 Im Amtsblatt veröffentlicht am 21. Dezember 2009, ABl 2009, 3486; in
-Vollzug ab 1. Januar2010.
+1 Im Amtsblatt veröffentlicht am 20. Dezember 2010, ABl 2010, 3952 ff.; in
+Vollzug ab 1. Januar2011.
 2 sGS 331.111.
 3 SR 832.10.
 4 sGS 331.111.
 5 SR 832.10.
 6 sGS 331.111.
-7 sGS 331.111.
-8 SR 832.112.51.
-9 nGS 44-13 (sGS 331.538.1).
+7 SR 832.112.51.
+8 nGS 45-13 (sGS 331.538.1).
