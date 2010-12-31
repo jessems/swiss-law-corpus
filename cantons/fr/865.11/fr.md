@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "865.11"
 title: "Beschluss betreffend Anwendung der verschiedenen Gesetze über die Heiligung der Sonn- und Festtage"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25985/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/25987/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5706"
 format: "pdf"
 ---
@@ -40,15 +40,17 @@ Noël, la Circoncision, soit le Nouvel-An, le Vendredi-Saint et
 l’Ascension (loi du 24 novembre 1859, art. 1).
 Art. 2
 1 Il est défendu les dits jours de vaquer aux travaux ordinaires des champs,
+
 des ateliers, des usines et des fabriques, d’exercer un métier d’une manière
 ostensible ou bruyante.
+2…
+
 1
 
 Sanctification des dimanches et fêtes – A
 
 865.11
 
-2 …
 3 Sont exceptés de ces dispositions :
 
 a) …
@@ -65,32 +67,33 @@ Art. 3
 d’urgence ou de péril imminent, être autorisés, dans la partie catholique du
 canton, par le révérend curé de la paroisse, ou par le syndic de la commune
 du domicile.
-2 Dans les paroisses du culte évangélique réformé, l’autorité compétente
-est le syndic de la commune du domicile (loi du 15 février 1868, art. 1).
+2 Dans les paroisses du culte évangélique réformé, l’autorité compétente est
+le syndic de la commune du domicile (loi du 15 février 1868, art. 1).
 Art. 4
 1 Les jours de fêtes spéciales à l’une des confessions, les habitants de la
+
 paroisse professant un culte différent pourront, lors même qu’il n’y aurait
 ni urgence, ni péril imminent, vaquer soit aux travaux de l’agriculture dans
 les champs, moyennant qu’aucun transport n’ait lieu par les chemins
 publics, soit dans l’intérieur des habitations et bâtiments, à toute espèce de
 travaux, pourvu qu’ils ne soient pas bruyants.
-2 En tous cas, les travaux extérieurs aussi bien que les travaux intérieurs,
-ne sont autorisés qu’autant qu’ils ne troublent en quoi que ce soit
-l’exercice du culte ou l’ordre public (même loi, art. 2).
+2 En tous cas, les travaux extérieurs aussi bien que les travaux intérieurs, ne
+sont autorisés qu’autant qu’ils ne troublent en quoi que ce soit l’exercice du
+culte ou l’ordre public (même loi, art. 2).
 Art. 5
 Les ouvriers et domestiques, professant une religion différente de celle de
 leurs maîtres, ne peuvent être tenus de vaquer aux travaux dont il s’agit les
 jours de fêtes spéciales à leur religion (même loi, art. 3).
 Art. 6
 …
+Art. 7
+Sont particulièrement en contravention :
 2
 
 Sanctification des dimanches et fêtes – A
 
 865.11
 
-Art. 7
-Sont particulièrement en contravention :
 a) …
 b) …
 c) celui qui dans une boutique, magasin ou atelier, se livre à un travail
@@ -101,31 +104,24 @@ Art. 8
 Il est interdit aux professionnistes mentionnés à l’article 2 let. d de la loi du
 13 mai 1878 (comédiens, chanteurs, musiciens, photographes, écuyers,
 acrobates, exhibiteurs d’objets d’art, de curiosités naturelles, panoramas,
-ménageries), de faire leurs exercices ou leurs exhibitions avant la clôture
-du service religieux paroissial de l’après-midi et aux heures réservées dans
-la permission délivrée par la police locale.
+ménageries), de faire leurs exercices ou leurs exhibitions avant la clôture du
+service religieux paroissial de l’après-midi et aux heures réservées dans la
+permission délivrée par la police locale.
 Art. 9
 Les contraventions à l’article 2 seront punies d’une amende de 20 à
 50 francs.
 Art. 10 et 11
 ...
 Art. 12
-Les contraventions sont dénoncées au préfet qui prononce l’application de
-la peine encourue. La procédure pénale est applicable.
+L’amende est prononcée par le préfet, conformément à la loi sur la justice.
 Art. 13
 Il sera inséré dans le cahier des charges de toute adjudication de travaux
-publics par une administration de l’Etat, d’une commune ou d’une
-paroisse, une clause formelle pour interdire aux entrepreneurs de faire
-travailler les dimanches et les fêtes.
+publics par une administration de l’Etat, d’une commune ou d’une paroisse,
+une clause formelle pour interdire aux entrepreneurs de faire travailler les
+dimanches et les fêtes.
 Art. 14
 La Direction de l’économie et de l’emploi est chargée de veiller à
 l’exécution du présent arrêté, qui entre immédiatement en vigueur et sera
 publié par insertion dans la Feuille officielle et au Bulletin des lois.
 
 3
-
-Sanctification des dimanches et fêtes – A
-
-865.11
-
-4
