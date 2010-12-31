@@ -3,21 +3,13 @@ jurisdiction: "BL"
 number: "520.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/8210/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/8212/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2261"
 format: "pdf"
 ---
 
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-
-1
-
 Erlasstitel
-
-Verordnung
-über die Jagd und den Schutz wildlebender Säugetiere
-und Vögel (Jagdverordnung)
 
 Verordnung
 über die Jagd und den Schutz wildlebender Säugetiere
@@ -42,10 +34,17 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Oktober 2009
+1. Januar 2011
+
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+
+1
 
 520.11
 
+Verordnung
+über die Jagd und den Schutz wildlebender Säugetiere
+und Vögel (Jagdverordnung)
 Vom 30. Oktober 2007
 GS 36.0358
 
@@ -84,7 +83,7 @@ f. einer Person die Landwirtschaft;
 g. einer Person das Forstamt;
 h. einer Person die Fachstelle.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 2
 
@@ -102,40 +101,9 @@ Basel-Landschaft pachtberechtigt oder berechtigt, einen Jahresjagdpass zu
 lösen.
 4
 W er eine nicht anerkannte ausländische Jagdprüfung absolviert hat, ist berechtigt, im Kanton Basel-Landschaft Tagesjagdpässe zu lösen.
-
-3
-
-520.11
-
-d. 430 Joule bei Dachs, Fuchs, Feldhase, W ildkaninchen, W aschbär, Marderhund und verwilderte Hauskatze;
-e. 100 Joule bei den übrigen jagdbaren Tieren.
-2
-
-Bei Schrotpatronen haben die Schrote folgende Durchmesser aufzuweisen:
-a. 2.0 bis 3.0 mm für Jagd auf Flugwild;
-b. 3.0 bis 4.0 mm für die Jagd auf Hase, Fuchs und Reh;
-c.1 4.0 mm für die Jagd auf den Dachs und das Schwarzwild.
-§8
-Einschränkungen in der Verwendung der Munition
-Für die Jagd auf Rotwild und Gamswild sind Patronen mit Schrot und Posten
-verboten.2
-2
-Die Verwendung von Flintenlaufgeschossen ist nur für die Jagd auf Schwarzwild erlaubt.
-3
-Beim Rehwild dürfen Patronen mit Schrot nur auf der lauten Jagd eingesetzt
-werden.
-4
-Beim Erlegen von Fallwild und für die Anbringung des Fangschusses dürfen
-Schrot- und Kugelpatronen eingesetzt werden, wenn sichergestellt ist, dass
-damit das W ild zuverlässig erlegt werden kann.
-5 3
-Für die Jagd auf Schwarzwild sind erlaubt:
-a. Kugel- und Flintenlaufgeschosse für alle Altersklassen;
-b. Schrot für Schwarzwild bis 30 kg Körpergewicht aufgebrochen auf der lauten
-Jagd und bei Drückjagden.
 1
 
-§ 51
+§5
 Anerkennung ausserkantonaler Jagdpässe
 Als Tagesjagdpass für Gastjägerinnen und Gastjäger sind persönliche, gültige
 Jagdpässe aller Kantone anerkannt.
@@ -174,8 +142,39 @@ c. 1000 Joule bei Rehwild;
 
 Fassung vom 22. September 2009 (GS 36.1191), in Kraft seit 1. Oktober 2009.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
+3
+
+520.11
+
+d. 430 Joule bei Dachs, Fuchs, Feldhase, W ildkaninchen, W aschbär, Marderhund und verwilderte Hauskatze;
+e. 100 Joule bei den übrigen jagdbaren Tieren.
+2
+
+Bei Schrotpatronen haben die Schrote folgende Durchmesser aufzuweisen:
+a. 2.0 bis 3.0 mm für Jagd auf Flugwild;
+b. 3.0 bis 4.0 mm für die Jagd auf Hase, Fuchs und Reh;
+c.1 4.0 mm für die Jagd auf den Dachs und das Schwarzwild.
+§8
+Einschränkungen in der Verwendung der Munition
+1
+Für die Jagd auf Rotwild und Gamswild sind Patronen mit Schrot und Posten
+verboten.2
+2
+Die Verwendung von Flintenlaufgeschossen ist nur für die Jagd auf Schwarzwild erlaubt.
+3
+Beim Rehwild dürfen Patronen mit Schrot nur auf der lauten Jagd eingesetzt
+werden.
+4
+Beim Erlegen von Fallwild und für die Anbringung des Fangschusses dürfen
+Schrot- und Kugelpatronen eingesetzt werden, wenn sichergestellt ist, dass
+damit das W ild zuverlässig erlegt werden kann.
+5 3
+Für die Jagd auf Schwarzwild sind erlaubt:
+a. Kugel- und Flintenlaufgeschosse für alle Altersklassen;
+b. Schrot für Schwarzwild bis 30 kg Körpergewicht aufgebrochen auf der lauten
+Jagd und bei Drückjagden.
 § 94
 Schussdistanzen
 Die maximalen Schussdistanzen betragen:
@@ -185,12 +184,6 @@ c. 200 m für den Kugelschuss.
 § 10
 Verwendung von Motorfahrzeugen
 Die Jagd aus dem stehenden oder fahrenden Motorfahrzeug sowie die Verwendung des Motorfahrzeuges als Deckung oder Auflage ist verboten.
-§ 11
-Ausnahmen vom Verbot der Sonntags- und Nachtjagd
-Die Einzeljagd ist am 1. Mai, am 1. August, am Oster- und Pfingstmontag sowie
-am Stephanstag erlaubt.
-
-1
 
 1
 2
@@ -202,16 +195,21 @@ Fassung vom 21. Oktober 2008 (GS 36.793), in Kraft seit 15. November 2008.
 Fassung vom 21. Oktober 2008 (GS 36.793), in Kraft seit 15. November 2008.
 Fassung vom 21. Oktober 2008 (GS 36.793), in Kraft seit 15. November 2008.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 4
 
 520.11
 
+§ 11
+Ausnahmen vom Verbot der Sonntags- und Nachtjagd
+1
+Die Einzeljagd ist am 1. Mai, am 1. August, am Oster- und Pfingstmontag sowie
+am Stephanstag erlaubt.
 2
-
-Das Verfolgen und Erlegen kranker oder verletzter Tiere ist auch an Sonntagen
-und an staatlich anerkannten Feiertagen gestattet.
+Das Verfolgen und Erlegen kranker oder verletzter Tiere ist auch an öffentlichen
+Ruhetagen gemäss Gesetz vom 10. Juni 20101 über die öffentlichen Ruhetage
+und den Sonntagsverkauf gestattet.2
 3
 Schwarzwild, Fuchs und Dachs dürfen auch nachts bejagt werden. Schwarzwild
 darüber hinaus in der Nacht von Samstag auf Sonntag bis zum Anbruch der
@@ -237,6 +235,13 @@ e. Galtgeissen 1. Januar bis 14. August.
 
 520.11
 
+§ 16
+Verbot bestimmter Hunde
+1
+Auf der Jagd dürfen keine Hunde verwendet werden, die das W ild anhaltend
+verfolgen oder hetzen.
+2
+Auf der lauten Jagd dürfen ausser Stöberhunden, Laufhunden, Erdhunden und
 Bracken nur Jagdhunde mit einer W iderristhöhe bis 42 cm verwendet werden.
 3
 Für die Apportier- und Vorsteharbeit dürfen alle geeigneten Jagdhunderassen
@@ -268,6 +273,7 @@ Fachstelle festgelegt.
 4
 Mit Ausnahme der zusätzlich geschützten Tiere gemäss § 22 gelten für die
 übrigen jagdbaren Tiere die Schonzeiten gemäss der Bundesgesetzgebung.
+
 3
 
 C.
@@ -304,27 +310,19 @@ stehen kommen.
 § 15
 Einsatz verbotener Hilfsmittel
 Die Fachstelle kann den Einsatz verbotener Hilfsmittel erlauben.
-
-2
-
-§ 16
-Verbot bestimmter Hunde
 1
-Auf der Jagd dürfen keine Hunde verwendet werden, die das W ild anhaltend
-verfolgen oder hetzen.
 2
-Auf der lauten Jagd dürfen ausser Stöberhunden, Laufhunden, Erdhunden und
+
+GS 37.198, SGS 547
+Fassung vom 14. Dezember 2010 (GS 37.316), in Kraft seit 1. Januar 2011.
+
+86 - 1.1.2011
+
+2
 
 Die Jagdaufsicht ist verpflichtet, von allen ihnen zur Kenntnis gelangenden
 Jagdvergehen der Fachstelle Anzeige zu machen und diejenigen Massnahmen
-zu ergreifen, die zur Feststellung des Täters oder der Täterin und des Tatbestandes sowie zur Abwehr weiteren Schadens dienlich sind.
-3
-Die Fachstelle kann die Jagdaufsicht bei Bedarf mit besonderen Aufgaben
-beauftragen.
-
-84 - 1.1.2010
-
-84 - 1.1.2010
+86 - 1.1.2011
 
 6
 
@@ -332,15 +330,23 @@ beauftragen.
 
 7
 
+zu ergreifen, die zur Feststellung des Täters oder der Täterin und des Tatbestandes sowie zur Abwehr weiteren Schadens dienlich sind.
+3
+Die Fachstelle kann die Jagdaufsicht bei Bedarf mit besonderen Aufgaben
+beauftragen.
+4
 Die Direktion entscheidet, welche besonderen Aufgaben der Jagdaufsicht
 vergütet werden.
 
+a.
+b.
+c.
+d.
+e.
 f.
 g.
 h.
 i.
-
-4
 
 § 19
 Schutz und Strafbarkeit der Jagdaufsicht
@@ -349,6 +355,11 @@ strafrechtliche Handlungen verzeigen, dürfen von der Jagdgesellschaft nicht
 ausgeschlossen werden.
 
 520.11
+Edelmarder;
+Birkhuhn;
+Rebhuhn;
+Kolkrabe;
+W aldschnepfe;
 Haubentaucher;
 Blässhuhn;
 Kormoran;
@@ -375,7 +386,6 @@ jagdliche Einrichtungen bewilligen.
 7
 Die Fachstelle gibt den Gemeinden die Schilder für die Kennzeichnung der
 W ildruhegebiete zum Selbstkostenpreis ab.
-
 1
 
 § 20
@@ -384,7 +394,7 @@ Befugnisse der Jagdaufsicht
 Die Jagdaufsicht darf:
 a. das ganze Jahr das Revier mit der W affe begehen und wenn nötig kranke
 oder verletzte Tiere erlegen;
-b. zivile Transportfahrzeuge, Rucksäcke, Waidtaschen oder andere Behältnisse
+b. zivile Transportfahrzeuge, Rucksäcke, W aidtaschen oder andere Behältnisse
 bei Verdacht auf eine strafbare Handlung untersuchen sowie verwendete
 Jagdgeräte sicherstellen;
 c. getroffene W ildschadenverhütungsmassnahmen überprüfen.
@@ -409,12 +419,8 @@ Schutz des Wildes vor Störung
 Geschützte Tiere
 Zusätzlich zu den bundesrechtlich geschützten Tieren sind im Kanton folgende
 Tiere geschützt:
-a. Edelmarder;
-b. Birkhuhn;
-c. Rebhuhn;
-d. Kolkrabe;
-e. W aldschnepfe;
-84 - 1.1.2010
+
+86 - 1.1.2011
 
 § 24
 Schutz des Wildes vor Hunden
@@ -431,21 +437,24 @@ orientieren.
 Hunde können bis zur Klärung der Besitzverhältnisse oder Klärung des Tatbestandes vorübergehend auf Kosten der Hundehalterin bzw. des Hundehalters
 verwahrt werden.
 4
-Hunde, die nicht eingefangen werden können und deren Besitzerin oder Besitzer trotz Bemühungen nicht ausfindig gemacht werden kann, dürfen von der
-Jagdaufsicht abgeschossen werden.
+Hunde, die nicht eingefangen werden können und deren Besitzerin oder Besit-
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 8
-E.
 
 520.11
+
+zer trotz Bemühungen nicht ausfindig gemacht werden kann, dürfen von der
+Jagdaufsicht abgeschossen werden.
+
+E.
+
 Wildschadenverhütungsmassnahmen im Wald und
 landwirtschaftlichen Kulturen
 
 § 25
 Beiträge für Massnahmen im Wald
-1
 Massgebend für die Beitragsleistungen sind die Zaunlänge bei Einzäunungen
 und die Stückzahl beim Einzelschutz.
 2
@@ -457,9 +466,11 @@ Der diesen Betrag übersteigende Aufwand geht zu Lasten der W aldeigentümerin o
 5
 Für Zäune, die innerhalb von 10 Jahren auf gleicher Fläche ein zweites Mal
 erstellt werden, reduzieren sich die Ansätze um die Hälfte.
+
+1
+
 § 26
 Pflichten der Waldeigentümerin oder des Waldeigentümers
-1
 Die W aldeigentümerin bzw. der W aldeigentümer orientiert vor der Ausführung
 von W ildschadenverhütungsmassnahmen das Forstamt beider Basel und die
 Jagdgesellschaft über Grösse, Ort und Dringlichkeit der vorgesehenen Massnahmen.
@@ -468,38 +479,42 @@ Mit dem Bezug von Beiträgen verpflichtet sich die W aldeigentümerin oder der
 W aldeigentümer, die getätigten W ildschadenverhütungsmassnahmen sachgemäss zu unterhalten und zu pflegen.
 3
 Einzäunungen, die nicht mehr notwendig sind, müssen entfernt werden.
+
+1
+
 § 27
 Verfahren
 1
 Beitragsgesuche sind der Fachstelle einzureichen.
 2
 Gestützt auf die Verfügung der Fachstelle leisten die Gemeinden und die
-Jagdgesellschaften ihre anteilsmässigen Beiträge den Waldeigentümern, die die
+Jagdgesellschaften ihre anteilsmässigen Beiträge den W aldeigentümern, die die
 W ildschadenverhütungsmassnahmen getroffen haben.
 § 28
 Beiträge für Massnahmen in landwirtschaftlichen Kulturen
 1
 Der Kanton leistet einmalige Beiträge an Wildschadenverhütungsmassnahmen
 in neu erstellten Halb- und Niederstammanlagen, Rebanlagen und Spezialkulturen wie zum Beispiel Strauchbeeren wenn:
+
+86 - 1.1.2011
+
+9
+
+520.11
+
 a. beim Flächenschutz die Anlagen bei Steinobst mindestens 40 Aren, bei
 Kernobst mindestens 60 Aren, bei Rebanlagen mindestens 20 Aren und bei
 Spezialkulturen mindestens 20 Aren Fläche aufweisen;
 b. beim Einzelschutz die Anpflanzungen bei Halb- und Niederstammanlagen
 mindestens 100 Bäume und bei Hochstammanlagen mindestens 50 Bäume
 umfassen;
-84 - 1.1.2010
-
-9
-
-520.11
-
 c. die Zaunanlage der Baugesetzgebung entspricht;
 d. die Anlage vom Landwirtschaftlichen Zentrum Ebenrain in empfehlendem
 Sinne begutachtet worden ist.
 2
+
 Der Beitrag beträgt pro Laufmeter 3 Fr. für den Flächenschutz und 2 Fr. pro
 Baum für den Einzelschutz.
-
 § 29
 
 Pflichten der Beitragsempfängerin bzw. des
@@ -520,7 +535,6 @@ e. die Anlage sachgemäss zu unterhalten und zu pflegen.
 Die Einzäunung bzw. die Anlage darf in den ersten 15 Jahren nur auf Antrag
 des Landwirtschaftlichen Zentrums Ebenrain und im Einverständnis mit der
 Fachstelle entfernt werden.
-
 § 30
 
 Angemessene Wildschadenverhütungsmassnahmen in
@@ -534,17 +548,20 @@ c. auf Anordnung der Fachstelle.
 
 Angemessene Verhütungsmassnahmen sind:
 a. Einzäunungen mit einem ersten Draht zwischen 15 - 25 cm und einem zweiten Draht zwischen 45 - 50 cm über Boden und mindestens 4000 Volt Spannung;
-b. anderweitige Einzäunungen, die das Eindringen von W ild wirksam verhindern.
+
+86 - 1.1.2011
+
+10
+
+520.11
+
+b. anderweitige Einzäunungen, die das Eindringen von Wild wirksam verhindern.
 3
 
 Die Einzäunungen müssen fachgerecht unterhalten werden.
 
-84 - 1.1.2010
-
-10
 F.
 
-520.11
 Selbsthilfemassnahmen
 
 § 31
@@ -565,6 +582,13 @@ Personen und Eigentum nicht gefährden.
 
 520.11
 
+4
+
+Die Vergütung entfällt:
+a. bei Schäden in Kulturen, die nicht oder nur teilweise geerntet oder eingebracht wurden;
+b. bei Feldern und W iesen, für die eine Schadenvergütung geltend gemacht
+wird, die aber vor der Abschätzung innert der gesetzlichen Frist von drei
+Arbeitstagen wieder hergerichtet oder geerntet wurden;
 c. bei Nachfolgekulturen auf einem nicht sauber abgeräumten Maisfeld, wenn
 die Nachfolgekultur nicht angemessen eingezäunt wurde;
 d. ab dem dritten Schaden bei derselben Kultur, wenn die angeordneten Verhütungsmassnahmen nicht getroffen worden sind.
@@ -578,6 +602,33 @@ zum mittleren Ertragswert vergütet. Bei ertragsschwachen Kulturen bleibt ein
 entsprechender Abzug vorbehalten.
 
 1
+
+§ 33
+Berechtigte Personen
+1
+Die Eigentümerin oder der Eigentümer, bei landwirtschaftlichen Betrieben die
+Pächterin oder der Pächter, sind berechtigt, Selbsthilfemassnahmen zu treffen,
+wenn dies zum Schutz seiner Tiere, Liegenschaft oder landwirtschaftlichen
+Kulturen erforderlich ist.
+
+G.
+
+Vergütung von Wildschäden
+
+§ 34
+Schadenvergütung
+1
+Die Abschätzung von Schäden, welche durch jagdbare Tiere an W ald, landwirtschaftlichen Kulturen und Nutztieren angerichtet werden, erfolgt nach anerkannten Richtlinien der Verbände der Land- und Forstwirtschaft. In besonderen Fällen
+kann die Fachstelle Sachverständige beiziehen.
+2
+Für die Instandstellung von Kulturen setzt sich die Vergütung aus 30 Franken
+pro Person und Stunde und den Maschinenkosten gemäss FAT-Tarif zusammen.
+3
+Sind die Verhütungsmassnahmen nicht, unvollständig oder nur unzweckmässig
+getroffen worden, oder wurde die periodische W artung unterlassen, so wird der
+angerichtete Schaden zur Hälfte vergütet.
+
+86 - 1.1.2011
 
 H.
 
@@ -593,23 +644,10 @@ b. solche in deren Schonzeit versehentlich erlegt worden sind.
 
 1
 
-§ 33
-Berechtigte Personen
-Die Eigentümerin oder der Eigentümer, bei landwirtschaftlichen Betrieben die
-Pächterin oder der Pächter, sind berechtigt, Selbsthilfemassnahmen zu treffen,
-wenn dies zum Schutz seiner Tiere, Liegenschaft oder landwirtschaftlichen
-Kulturen erforderlich ist.
-
-1
-
-G.
-
 2
 
 Der Abschuss von geschützten Tieren gilt nicht als Fehlabschuss und muss zur
 Anzeige gebracht werden.
-
-Vergütung von Wildschäden
 § 36
 Gebühren
 1
@@ -621,45 +659,34 @@ weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind;
 c. 20% des Verwertungserlöses, wenn innerhalb der letzten 24 Monate keine
 weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind.
 
-§ 34
-Schadenvergütung
-1
-Die Abschätzung von Schäden, welche durch jagdbare Tiere an W ald, landwirtschaftlichen Kulturen und Nutztieren angerichtet werden, erfolgt nach anerkannten Richtlinien der Verbände der Land- und Forstwirtschaft. In besonderen Fällen
-kann die Fachstelle Sachverständige beiziehen.
 2
-Für die Instandstellung von Kulturen setzt sich die Vergütung aus 30 Franken
-pro Person und Stunde und den Maschinenkosten gemäss FAT-Tarif zusammen.
-3
-Sind die Verhütungsmassnahmen nicht, unvollständig oder nur unzweckmässig
-getroffen worden, oder wurde die periodische W artung unterlassen, so wird der
-angerichtete Schaden zur Hälfte vergütet.
-4
-Die Vergütung entfällt:
-a. bei Schäden in Kulturen, die nicht oder nur teilweise geerntet oder eingebracht wurden;
-b. bei Feldern und W iesen, für die eine Schadenvergütung geltend gemacht
-wird, die aber vor der Abschätzung innert der gesetzlichen Frist von drei
-Arbeitstagen wieder hergerichtet oder geerntet wurden;
-
-2
-
-84 - 1.1.2010
-
-84 - 1.1.2010
 
 Zwei und mehr Fehlabschüsse innerhalb von 12 Monaten werden zur Anzeige
 gebracht.
+
+86 - 1.1.2011
+
+12
+
+520.11
+
 3
+
+13
+
+520.11
+
 Keine Gebühr wird erhoben, wenn glaubhaft dargelegt werden kann, dass die
 allgemein üblichen jagdlichen Vorsichtsmassnahmen getroffen worden sind.1
 
-1
+b. die Verordnung vom 26. Februar 2002 3 über die Jagdpassgebühren, W ildschadenzuschläge sowie Gebühren von Jagdfähigkeitsausweisen, Abschussund Haltebewilligungen (Jagdgebührenverordnung).
 
-Ergänzung vom 21. Oktober 2008 (GS 36.793), in Kraft seit 15. November 2008.
-
-12
 I.
 
-520.11
+§ 40
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+
 Gebühren
 
 § 37
@@ -708,15 +735,18 @@ Schlussbestimmungen
 § 39
 Aufhebung bisherigen Rechts
 Aufgehoben werden:
-a. die Jagdverordnung vom 30. März 1993 1 ;
-b. die Verordnung vom 26. Februar 2002 2 über die Jagdpassgebühren, W ildschadenzuschläge sowie Gebühren von Jagdfähigkeitsausweisen, Abschussund Haltebewilligungen (Jagdgebührenverordnung).
-§ 40
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+a. die Jagdverordnung vom 30. März 1993 2 ;
+
 1
 2
 
+Ergänzung vom 21. Oktober 2008 (GS 36.793), in Kraft seit 15. November 2008.
 GS 31.211, SGS 520.11
+
+86 - 1.1.2011
+
+1
+
 GS 34.435, SGS 521.21
 
-84 - 1.1.2010
+86 - 1.1.2011
