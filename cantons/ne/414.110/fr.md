@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/53617/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’application de la loi sur la formation professionnelle
 
 Etat au
 er
-1 janvier 2010
+1 janvier 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -1953,7 +1953,7 @@ Dispositions transitoires et finales
 Voies de droit
 
 Art. 1048) 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours au département, puis auprès du Tribunal administratif.
+faire l'objet d'un recours au département, puis auprès du Tribunal cantonal.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
@@ -1988,10 +1988,12 @@ en apprentissage dans les professions de cuisinier, cuisinière ou de
 sommelier, sommelière, du 11 avril 198415), est modifié comme suit:
 Art. 3, al. 216)
 Art. 417)
-
 8)
 
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N°45) avec effet au 1 janvier 2011
+9)
 RSN 152.130
 10)
 RLN VIII 299
@@ -2009,7 +2011,6 @@ RSN 414.301.2
 Texte inséré dans ledit A
 17)
 Texte inséré dans ledit A
-9)
 
 25
 
