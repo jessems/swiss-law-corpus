@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/101581/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -484,6 +484,10 @@ Kantons Bern. [Fassung vom 28. 3. 2006]
 verwarnen oder ins Provisorium versetzen. Bei groben Amtspflichtverletzungen kann sie die vorzeitige
 
 Entlassung verfügen.
+3 Der Regierungsrat regelt die Aufgaben nach Absatz 1 sowie deren Abgeltung durch Verordnung. Die
+
+Volkswirtschaftsdirektion schliesst mit der GVB eine Leistungsvereinbarung mit entsprechenden
+Zielvorgaben ab. [Eingefügt am 9. 6. 2010]
 Art. 42
 Rechtspflege
 1 Die Regierungsstatthalterin oder der Regierungsstatthalter beurteilt auf Klage hin vermögensrechtliche
@@ -507,13 +511,14 @@ Aufgaben der Gebäudeversicherung
 
 2002]aus.
 2 Sie sorgt für die Ausbildung der Feuerwehren [Fassung vom 25. 3. 2002] , insbesondere ihrer Kader.
-3 Der Regierungsrat überträgt der Gebäudeversicherung die kantonalen Aufgaben betreffend Öl-,
+3 Der Regierungsrat überträgt der Gebäudeversicherung durch Verordnung die kantonalen Aufgaben
 
-Chemie- und Strahlenwehr sowie betreffend Einsätze bei Unfällen auf Strassen, Bahnanlagen und in
-Tunneln. [Eingefügt am 25. 3. 2002]
-4 Er kann ihr weitere Aufgaben im Fachbereich der Feuerwehr übertragen. Die Einzelheiten sind mittels
+betreffend die Öl-, Gas-, Chemie- und Strahlenwehr sowie betreffend die Bekämpfung biologischer
+Wirkstoffe und die Einsätze bei Unfällen auf Strassen, Bahnanlagen, Schiffen und in Tunneln. [Fassung
+vom 9. 6. 2010]
+4 Er kann ihr durch Verordnung weitere Aufgaben im Fachbereich der Feuerwehr übertragen. Die
 
-Leistungsvereinbarung zu regeln. [Eingefügt am 25. 3. 2002]
+Einzelheiten sind mittels Leistungsvereinbarung zu regeln. [Fassung vom 9. 6. 2010]
 Art. 45
 Rechtspflege
 1 Gegen Verfügungen der Regierungsstatthalterinnen und Regierungsstatthalter gemäss Artikel 43 Absatz
@@ -525,8 +530,8 @@ Pflichtersatzabgabe, Einforderung von Einsatzkosten und Löschbeitrag unterliege
 [Fassung vom 29. 10. 2008] an die Regierungsstatthalterin oder den Regierungsstatthalter.
 3 Verfügungen, welche die Gebäudeversicherung im Rahmen von Aufgaben erlässt, die ihr gestützt auf
 
-Artikel 44 Absatz 3 übertragen worden sind, unterliegen der Beschwerde [Fassung vom 29. 10. 2008] an die
-sachlich zuständige Direktion. [Fassung vom 25. 3. 2002]
+Artikel 44 Absätze 3 und 4 übertragen worden sind, unterliegen der Beschwerde an die sachlich
+zuständige Direktion. [Fassung vom 9. 6. 2010]
 4 Im übrigen richtet sich das Verfahren nach den Vorschriften des VRPG [Fassung vom 29. 10. 2008] .
 
 5. Ausführungsbestimmungen
@@ -537,6 +542,7 @@ Art. 46
 V. Strafen
 Art. 47
 Strafbestimmungen
+
 1 Mit Busse von 20 bis 20 000 Franken wird bestraft, wer
 
 a
@@ -589,7 +595,8 @@ anzupassen.
 Art. 52
 Änderungen von Erlassen
 Folgende Erlasse werden geändert:
-1. Gesetz vom 6. Juni 1971 über die Gebäudeversicherung [BSG 873.11]:
+1. Gesetz vom 6. Juni 1971 über die Gebäudeversicherung [Aufgehoben durch G vom 9. 6. 2010 über
+die Gebäudeversicherung, BSG 873.11]:
 2. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege [BSG 155.21]:
 Art. 53
 Aufhebung von Erlassen
@@ -597,10 +604,10 @@ Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 6. Juli 1952 über die Wehrdienste
 2. Dekret vom 26. Mai 1953 über das Feuerwehrwesen und die Abwehr von Elementarschäden
 3. Dekret vom 13. November 1986 über die Feuerpolizei
+
 Art. 54
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
 Bern, 20. Januar 1994
 Im Namen des Grossen Rates
 Der Präsident: Bieri
@@ -626,3 +633,5 @@ Kantonales Bevölkerungsschutz- und Zivilschutzgesetz, BAG 04–100 (Art. 82), i
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+09.06.2010 G
+Gebäudeversicherungsgesetz, BAG 10–114 (Art. 62), in Kraft am 1. 1. 2011
