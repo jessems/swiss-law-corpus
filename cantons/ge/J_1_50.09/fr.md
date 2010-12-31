@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.09"
 title: "Contrat-type de travail réglant les conditions de travail entre les employeurs agricoles du canton de Genève et les travailleurs agricoles"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/176516/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31520"
 format: "pdf"
 ---
@@ -670,6 +670,10 @@ vigueur
 01.01.2008
 01.01.2010
 
+01.01.2011
+
+01.01.2011
+
 a. acte normatif de la Chambre des relations collectives de travail
 b. ad 15/1g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -681,3 +685,4 @@ Modifications :
 5. n. : 17/9;
 n.t. : 15/3, 17/2, 17/5, 17/8, 19/2, 19/3;
 a. : 12/3, 28
+6. n.t. : rectification selon 7C/1, B 2 05 (36)
