@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers)"
 short: "O-OPers"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 del DFF concernente l’ordinanza sul personale federale
 (O-OPers)
-del 6 dicembre 2001 (Stato 1° gennaio 2010)
+del 6 dicembre 2001 (Stato 1° gennaio 2011)
 
 Il Dipartimento federale delle finanze
 visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 20011
@@ -473,7 +473,7 @@ a.
 
 per l’impiegato divenuto invalido a causa di un infortunio professionale
 1. l’ultimo stipendio da esso percepito prima dell’infortunio (inclusi
-indennità di residenza, assegni di custodia e compensazione del rincaro);
+indennità di residenza, assegni di custodia e compensazione del rincaro),
 
 RS 832.202
 RS 833.11
@@ -487,12 +487,12 @@ Personale federale
 2.17 le indennità di funzione e i premi di prestazione versati in virtù degli
 articoli 46 e 49 OPers nell’anno precedente all’infortunio nonché le
 indennità percepite ai sensi dell’articolo 45 capoverso 1 lettera a e
-dell’articolo 70 capoverso 2 OPers;
+dell’articolo 70 capoverso 2 OPers,
 3.18 gli aumenti di stipendio corrispondenti al livello di valutazione 3 che
 l’impiegato poteva aspettarsi nei successivi tre anni, ma non superiori
-all’importo massimo della classe di stipendio stabilita nel contratto;
+all’importo massimo della classe di stipendio stabilita nel contratto,
 4. le indennità in funzione del mercato del lavoro ai sensi dell’articolo 50
-OPers;
+OPers,
 5. le indennità speciali ai sensi dell’articolo 48 OPers.
 b.
 
@@ -500,9 +500,9 @@ per il coniuge superstite oppure per il convivente
 1. con diritto alle rendite per superstiti ai sensi della legge del 20 dicembre
 194619 su l’assicurazione per la vecchiaia e i superstiti (LAVS) e
 dell’INSAI con figli: 100 per cento del guadagno determinante ai sensi
-della lettera a;
+della lettera a,
 2. con diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI
-senza figli: 85 per cento del guadagno determinante ai sensi della lettera a;
+senza figli: 85 per cento del guadagno determinante ai sensi della lettera a,
 3. senza diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI
 senza figli: 65 per cento del guadagno determinante ai sensi della lettera a;
 
@@ -837,8 +837,8 @@ b.
 
 attività in un’associazione professionale del personale della Confederazione:
 1. per il presidente centrale: il tempo necessario fino a un massimo di
-40 giorni lavorativi all’anno;
-2. per i membri della direzione o del Comitato centrale: il tempo necessario fino a un massimo di 20 giorni lavorativi all’anno;
+40 giorni lavorativi all’anno,
+2. per i membri della direzione o del Comitato centrale: il tempo necessario fino a un massimo di 20 giorni lavorativi all’anno,
 3. per gli altri impiegati: il tempo necessario per l’attività in organi
 dell’associazione fino a un massimo di otto giorni lavorativi all’anno;
 
@@ -1149,6 +1149,72 @@ c.
 
 di rappresentanza della Confederazione.
 
+Art. 51a37
+
+Sostegno di strutture destinate alla custodia di bambini
+complementare alla famiglia da parte dei dipartimenti
+(art. 75a cpv. 1 lett. a OPers)
+
+1 Il datore di lavoro partecipa ai costi per la custodia di bambini complementare alla
+
+famiglia.
+2 I dipartimenti possono:
+
+a.
+
+gestire strutture proprie destinate alla custodia di bambini per i loro impiegati;
+
+b.
+
+finanziare posti in strutture di custodia esterne e riservarli per i bambini dei
+loro impiegati.
+
+Art. 51b38
+
+Rimborso dei costi della custodia di bambini complementare
+alla famiglia
+(art. 75a cpv. 2 OPers)
+
+1 L’importo del rimborso dei costi per la custodia di bambini complementare alla
+
+famiglia è calcolato in base all’allegato 2.
+2 Per la custodia di un bambino di età inferiore a 18 mesi il rimborso non può supe-
+
+rare i 3600 franchi mensili, mentre per quella di un bambino di età maggiore il
+rimborso non può superare i 2400 franchi mensili.
+3 Dal rimborso sono dedotti:
+
+a.
+
+37
+38
+
+gli sconti concessi dalle strutture di custodia, dai genitori diurni o dalle persone private cui è affidata la custodia;
+
+Introdotto dal n. I dell'O del DFF dell'8 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5967).
+Introdotto dal n. I dell'O del DFF dell'8 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5967).
+
+17
+
+172.220.111.31
+
+Personale federale
+
+b.
+
+i rimborsi di altri datori di lavoro; e
+
+c.
+
+i risparmi fiscali calcolati su base forfettaria dall’Amministrazione federale
+delle contribuzioni a seguito di deduzioni per la custodia dei bambini
+nell’ambito dell’imposta federale diretta.
+
+4 Se entrambi i genitori svolgono un’attività lucrativa e vivono nella stessa economia
+domestica, il rimborso proporzionale corrisponde alla somma dei tassi d’occupazione, diminuita di 100 punti percentuali.
+
 Art. 52
 
 Premi di fedeltà
@@ -1164,7 +1230,7 @@ rati, percepito dall’impiegato il giorno dell’esigibilità.
 di fedeltà è versato corrispondentemente al tasso di occupazione medio degli ultimi
 cinque anni. Determinante per il calcolo dell’importo in contanti è lo stipendio
 annuale computato al 100 per cento al momento della esigibilità del premio.
-Art. 5337
+Art. 5339
 
 Abbonamento generale e abbonamento metà-prezzo delle FFS
 (art. 76 OPers)
@@ -1183,7 +1249,9 @@ un abbonamento generale «adulti» a prezzo ridotto delle FFS.
 
 che, con questo abbonamento:
 
-37
+39
+
+18
 
 a.
 
@@ -1204,11 +1272,9 @@ viaggiano per ragioni di servizio almeno 90 giorni all’anno: al 100 per cento.
 Nuovo testo giusta il n. I dell'O del DFF dell'11 dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6575).
 
-17
+Personale federale. O del DFF
 
 172.220.111.31
-
-Personale federale
 
 3 In luogo di abbonamenti generali ai sensi del capoverso 2 lettere b–d, possono
 
@@ -1264,13 +1330,12 @@ sibile raddoppiare l’importo massimo di cui al capoverso 4.
 
 sono a carico dell’unità organizzativa che trae beneficio dall’idea.
 
-18
-
-Personale federale. O del DFF
-
-Art. 5738
+19
 
 172.220.111.31
+Art. 5740
+
+Personale federale
 
 Competenze
 (art. 74 OPers)
@@ -1289,7 +1354,7 @@ Computo di redditi provenienti da un’attività lucrativa
 capoverso 1 OPers insieme al reddito da attività lucrativa che l’interessato percepisce dopo la sua uscita dall’Amministrazione federale, ma prima del raggiungimento del 65° anno di età, superano lo stipendio, l’indennità di residenza e gli assegni assicurati di un impiegato paragonabile, le prestazioni della Cassa pensioni sono
 ridotte.
 2 Il reddito da attività lucrativa ai sensi del capoverso 1 è ridotto dell’importo delle
-deduzioni ammesse in virtù dell’ordinanza del DFF del 10 febbraio 199339 sulla
+deduzioni ammesse in virtù dell’ordinanza del DFF del 10 febbraio 199341 sulla
 deduzione delle spese professionali delle persone esercitanti un’attività lucrativa
 dipendente ai fini dell’imposta federale diretta. È possibile rendere forfettario
 l’importo, specialmente in caso di attività lucrativa indipendente.
@@ -1318,18 +1383,18 @@ di terzi
 1 Il reddito proveniente da attività a favore di terzi determinante per il calcolo
 
 dell’importo da versare è stabilito una volta all’anno.
-38
-39
+40
+41
+
+20
 
 Nuovo testo giusta il n. I dell'O del DFF dell'11 dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6575).
 RS 642.118.1
 
-19
+Personale federale. O del DFF
 
 172.220.111.31
-
-Personale federale
 
 2 Esso corrisponde alle prestazioni in denaro, uniche o periodiche, provenienti da
 
@@ -1351,7 +1416,7 @@ medico al servizio competente. In caso di assenze ripetute per malattia tale ter
 può essere ridotto.
 2bis In caso di pandemie che costituiscono una minaccia per la salute pubblica, il
 termine di cui al capoverso 2 è prorogato a dieci giorni di lavoro. Il DFF stabilisce
-l’inizio e la fine della misura.40
+l’inizio e la fine della misura.42
 3 Se il ritorno da un viaggio all’estero è reso impossibile da una malattia o da un
 
 infortunio un medico deve certificare la durata dell’incapacità di viaggiare.
@@ -1370,16 +1435,14 @@ necessari per la determinazione e il versamento delle prestazioni del datore di 
 favore di terzi.
 2 Se ha sciolto il rapporto di lavoro e riceve prestazioni in virtù degli articoli 63 e 79
 
-capoverso 5 OPers, l’impiegato annuncia in modo veritiero alla sua unità organizzativa gli altri redditi da attività lucrativa e rendite.41
+capoverso 5 OPers, l’impiegato annuncia in modo veritiero alla sua unità organizzativa gli altri redditi da attività lucrativa e rendite.43
 3 Gli
 
 impiegati devono essere informati in maniera appropriata dell’obbligo di
 annuncio in virtù dei capoversi 1 e 2.
 
-40
-41
-
-20
+42
+43
 
 Introdotto dal n. I dell'O del DFF del 22 set. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4771).
@@ -1387,9 +1450,11 @@ Nuovo testo giusta il n. I1 dell’O del DFF del 16 giu. 2008 concernente modifi
 diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
 1° lug. 2008 (RU 2008 2739).
 
-Personale federale. O del DFF
+21
 
 172.220.111.31
+
+Personale federale
 
 Capitolo 6: Partecipazione e collaborazione con le parti sociali
 Art. 63
@@ -1429,40 +1494,42 @@ Diritto previgente: abrogazione
 I seguenti atti legislativi sono abrogati:
 1.
 
-Ordinanza del DFF del 5 dicembre 198642 sul computo del tempo di viaggio;
+Ordinanza del DFF del 5 dicembre 198644 sul computo del tempo di viaggio;
 
 2.
 
-Ordinanza del DFF del 18 dicembre 198743 sui giorni di riposo del personale
+Ordinanza del DFF del 18 dicembre 198745 sui giorni di riposo del personale
 dell’Amministrazione generale della Confederazione;
-Ordinanza del DFF del 30 giugno 198744 concernente il reddito determinante e l’obbligo di cessione nel campo di occupazioni accessorie;
+Ordinanza del DFF del 30 giugno 198746 concernente il reddito determinante e l’obbligo di cessione nel campo di occupazioni accessorie;
 
 3.
 
-42
-43
 44
 45
 46
 47
 48
+49
+50
+
+22
 
 4.
 
-Ordinanza del DFF del 21 dicembre 197245 concernente l’indennità di residenza prevista nella legge sull’ordinamento del funzionari federali;
+Ordinanza del DFF del 21 dicembre 197247 concernente l’indennità di residenza prevista nella legge sull’ordinamento del funzionari federali;
 
 5.
 
-Ordinanza del DFF del 5 maggio 198946 concernente la Commissione peritale incaricata di valutare le funzioni nell’amministrazione generale della
+Ordinanza del DFF del 5 maggio 198948 concernente la Commissione peritale incaricata di valutare le funzioni nell’amministrazione generale della
 Confederazione (O Commissione I);
 
 6.
 
-Ordinanza del DFF del 1 settembre 198947 della Commissione peritale incaricata di valutare le funzioni superiori (O CFS II);
+Ordinanza del DFF del 1 settembre 198949 della Commissione peritale incaricata di valutare le funzioni superiori (O CFS II);
 
 7.
 
-Ordinanza del DFF del 18 dicembre 198748 sull’indennità per servizio
+Ordinanza del DFF del 18 dicembre 198750 sull’indennità per servizio
 domenicale nei giorni festivi;
 
 [RU 1987 25, 1995 5128]
@@ -1474,37 +1541,35 @@ domenicale nei giorni festivi;
 [RU 1989 2344]
 [RU 1988 399, 1995 5137]
 
-21
+Personale federale. O del DFF
 
 172.220.111.31
 
-Personale federale
-
 8.
 
-Ordinanza del DFF del 4 novembre 199149 concernente il servizio di picchetto nell’amministrazione generale della Confederazione
+Ordinanza del DFF del 4 novembre 199151 concernente il servizio di picchetto nell’amministrazione generale della Confederazione
 
 9.
 
-Ordinanza del DFF del 30 giugno 198750 concernente la gratificazione per
+Ordinanza del DFF del 30 giugno 198752 concernente la gratificazione per
 anzianità di servizio;
 
-10. Ordinanza del DFF del 18 dicembre 198751 concernente le vacanze del personale dell’amministrazione generale della Confederazione
-11. Regolamento del DFF del 3 febbraio 199752 dell’istanza paritetica di ricorso
+10. Ordinanza del DFF del 18 dicembre 198753 concernente le vacanze del personale dell’amministrazione generale della Confederazione
+11. Regolamento del DFF del 3 febbraio 199754 dell’istanza paritetica di ricorso
 conformemente all’ordinamento dei funzionari;
-12. Ordinanza del DFF del 13 settembre 199353 sull’assunzione temporanea di
+12. Ordinanza del DFF del 13 settembre 199355 sull’assunzione temporanea di
 ex apprendisti;
-13. Ordinanza del DFF del 17 febbraio 196054 concernente il servizio medico
+13. Ordinanza del DFF del 17 febbraio 196056 concernente il servizio medico
 dell’amministrazione generale della Confederazione;
-14. Ordinanza del DFF del 14 novembre 198955 sul lavoro allo schermo visualizzatore;
-15. Ordinanza del DFF del 5 giugno 199156 sull’aumento del salario reale del
+14. Ordinanza del DFF del 14 novembre 198957 sul lavoro allo schermo visualizzatore;
+15. Ordinanza del DFF del 5 giugno 199158 sull’aumento del salario reale del
 personale federale nel 1991;
-16. Ordinanza del DFF del 20 dicembre 199557 concernenti differenti forme di
+16. Ordinanza del DFF del 20 dicembre 199559 concernenti differenti forme di
 durata del lavoro nell’Amministrazione generale della Confederazione
 (OFDL);
-17. Ordinanza del DFF del 18 aprile 199158 concernente le indennità per assenze
+17. Ordinanza del DFF del 18 aprile 199160 concernente le indennità per assenze
 di servizio;
-18. Ordinanza del DFF del 26 agosto 196859 concernente il guadagno determinante per il calcolo delle prestazioni assistenziali della Confederazione in
+18. Ordinanza del DFF del 26 agosto 196861 concernente il guadagno determinante per il calcolo delle prestazioni assistenziali della Confederazione in
 caso d’infortunio di servizio.
 Art. 65
 
@@ -1514,8 +1579,6 @@ Disposizioni transitorie per la valutazione delle funzioni
 La valutazione delle funzioni secondo l’articolo 52 capoverso 4 OPers si basa per
 analogia sui numeri tra 2001 e 5024 delle prescrizioni del 1° gennaio 1989 concernenti le promozioni del DFF, purché l’OPers e la presente ordinanza non stabiliscano diversamente.
 
-49
-50
 51
 52
 53
@@ -1525,8 +1588,8 @@ analogia sui numeri tra 2001 e 5024 delle prescrizioni del 1° gennaio 1989 conc
 57
 58
 59
-
-22
+60
+61
 
 [RU 1992 7]
 [RU 1987 936, 1995 5138]
@@ -1540,11 +1603,13 @@ analogia sui numeri tra 2001 e 5024 delle prescrizioni del 1° gennaio 1989 conc
 [RU 1991 1091, 1995 5136]
 [RU 1968 1043]
 
-Personale federale. O del DFF
+23
 
 172.220.111.31
 
-Art. 6660
+Personale federale
+
+Art. 6662
 Art. 67
 
 Disposizioni transitorie per il versamento proporzionale
@@ -1563,18 +1628,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-60
+62
+
+24
 
 Abrogato dal n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del diritto
 federale in seguito al cambiamento di primato presso PUBLICA, con effetto dal
 1° lug. 2008 (RU 2008 2739).
 
-23
+Personale federale. O del DFF
 
 172.220.111.31
-
-Personale federale
-
 Allegato 1
 (art. 11)
 
@@ -1621,21 +1685,20 @@ per motivi geografici od organizzativi.
 4. Indennità di soggiorno all’estero per i comuni delle zone di confine all’estero
 1.
 
-24
-
 Gli impiegati di nazionalità svizzera che lavorano all’estero in una zona di
 confine ricevono un’indennità di soggiorno all’estero. Questa è composta da:
 a. l’indennità di residenza secondo i principi vigenti in Svizzera. La classificazione dei luoghi di lavoro nelle zone di indennità di residenza è
-indicata nella terza parte;
+indicata nella terza parte,
 b. un supplemento per le spese particolari di soggiorno all’estero in tutti i
 comuni della zona di confine all’estero. L’importo del supplemento è
-indicato nella terza parte;
+indicato nella terza parte,
 c. un supplemento per ogni figlio dall’inizio alla conclusione delle scuole
 obbligatorie. L’importo del supplemento è indicato nella terza parte.
+25
 
 172.220.111.31
 
-Personale federale. O del DFF
+Personale federale
 
 2.
 
@@ -1872,11 +1935,13 @@ Arbedo-Castione
 0
 4
 
+26
+
 *
 
-25
-
 172.220.111.31
+
+Personale federale. O del DFF
 
 N. Comune
 
@@ -1921,8 +1986,6 @@ N. Comune
 5302
 5451
 3681
-
-26
 
 Luogo di lavoro
 
@@ -1970,8 +2033,6 @@ Avegno
 Avenches
 *
 Avers
-
-Personale federale
 
 Zona
 1989
@@ -2153,9 +2214,11 @@ Bassins
 Bätterkinden
 3
 
+27
+
 172.220.111.31
 
-Personale federale. O del DFF
+Personale federale
 
 N. Comune
 
@@ -2423,7 +2486,7 @@ Bivio
 1
 2
 
-*
+28
 
 *
 
@@ -2431,11 +2494,11 @@ Bivio
 
 *
 
-27
+*
 
 172.220.111.31
 
-Personale federale
+Personale federale. O del DFF
 
 N. Comune
 
@@ -2614,8 +2677,6 @@ Bovernier
 2823
 112
 
-28
-
 *
 
 *
@@ -2718,9 +2779,11 @@ Zona
 1
 1
 
+29
+
 172.220.111.31
 
-Personale federale. O del DFF
+Personale federale
 
 N. Comune
 
@@ -2871,6 +2934,8 @@ Buus
 0
 0
 
+30
+
 5161
 5162
 5003
@@ -2996,9 +3061,9 @@ Cernier
 0
 0
 
-29
-
 172.220.111.31
+
+Personale federale. O del DFF
 
 N. Comune
 
@@ -3044,11 +3109,7 @@ N. Comune
 2010
 6473
 
-30
-
 Luogo di lavoro
-
-Personale federale
 
 Zona
 1989
@@ -3266,9 +3327,9 @@ Cornaux
 Zona
 1989
 
-172.220.111.31
+31
 
-Personale federale. O del DFF
+172.220.111.31
 
 N. Comune
 
@@ -3314,6 +3375,8 @@ N. Comune
 2011
 5516
 
+32
+
 Luogo di lavoro
 
 Cornol
@@ -3358,6 +3421,8 @@ Cudrefin
 Cugnasco
 Cugy (FR)
 Cugy (VD)
+
+Personale federale
 
 Zona
 1989
@@ -3539,9 +3604,9 @@ Dietlikon
 
 *
 
-31
-
 172.220.111.31
+
+Personale federale. O del DFF
 
 N. Comune
 
@@ -3786,11 +3851,7 @@ Eriswil
 6475
 6475
 
-32
-
 Luogo di lavoro
-
-Personale federale
 
 2
 0
@@ -3813,9 +3874,9 @@ Personale federale
 0
 1
 
-172.220.111.31
+33
 
-Personale federale. O del DFF
+172.220.111.31
 
 N. Comune
 
@@ -3860,7 +3921,11 @@ N. Comune
 6789
 5072
 
+34
+
 Luogo di lavoro
+
+Personale federale
 
 Zona
 1989
@@ -4082,9 +4147,9 @@ Zona
 2
 0
 
-33
-
 172.220.111.31
+
+Personale federale. O del DFF
 
 N. Comune
 
@@ -4128,8 +4193,6 @@ N. Comune
 1342
 2259
 494
-
-34
 
 Luogo di lavoro
 
@@ -4177,8 +4240,6 @@ Gaiserwald
 Galgenen
 Galmiz
 Gals
-
-Personale federale
 
 Zona
 1989
@@ -4362,9 +4423,11 @@ A
 Zona
 1989
 
+35
+
 172.220.111.31
 
-Personale federale. O del DFF
+Personale federale
 
 N. Comune
 
@@ -4627,6 +4690,8 @@ Güttingen
 Gy
 4
 
+36
+
 *
 
 *
@@ -4642,9 +4707,9 @@ Gy
 Zona
 1989
 
-35
-
 172.220.111.31
+
+Personale federale. O del DFF
 
 N. Comune
 
@@ -4690,8 +4755,6 @@ N. Comune
 4811
 6084
 
-36
-
 Luogo di lavoro
 
 Habkern
@@ -4735,8 +4798,6 @@ Herbetswil
 Herbligen
 Herdern
 Hérémence
-
-Personale federale
 
 Zona
 1989
@@ -4920,9 +4981,11 @@ A
 
 *
 
+37
+
 172.220.111.31
 
-Personale federale. O del DFF
+Personale federale
 
 N. Comune
 
@@ -5137,6 +5200,8 @@ Kirchberg (BE)
 5486
 5009
 
+38
+
 *
 
 Icogne
@@ -5191,11 +5256,9 @@ Isone
 0
 0
 
-37
-
 172.220.111.31
 
-Personale federale
+Personale federale. O del DFF
 
 N. Comune
 
@@ -5371,8 +5434,6 @@ Kyburg-Buchegg
 5406
 5637
 
-38
-
 A
 B
 C
@@ -5473,9 +5534,9 @@ Zona
 5
 0
 
-172.220.111.31
+39
 
-Personale federale. O del DFF
+172.220.111.31
 
 N. Comune
 
@@ -5521,9 +5582,13 @@ N. Comune
 2917
 2526
 
+40
+
 *
 
 Luogo di lavoro
+
+Personale federale
 
 Zona
 1989
@@ -5743,11 +5808,9 @@ Zona
 6
 0
 
-39
-
 172.220.111.31
 
-Personale federale
+Personale federale. O del DFF
 
 N. Comune
 
@@ -5926,8 +5989,6 @@ Matten bei Interlaken
 6630
 2087
 
-40
-
 *
 
 *
@@ -6023,9 +6084,11 @@ Meyrin
 Mézières (FR)
 0
 
+41
+
 172.220.111.31
 
-Personale federale. O del DFF
+Personale federale
 
 N. Comune
 
@@ -6153,6 +6216,8 @@ Morbio Inferiore
 4
 Morbio Superiore
 1
+
+42
 
 *
 
@@ -6305,11 +6370,9 @@ A
 1
 1
 
-41
-
 172.220.111.31
 
-Personale federale
+Personale federale. O del DFF
 
 N. Comune
 
@@ -6563,8 +6626,6 @@ Nyon
 2904
 723
 
-42
-
 A
 
 *
@@ -6591,9 +6652,11 @@ Zona
 1
 1
 
+43
+
 172.220.111.31
 
-Personale federale. O del DFF
+Personale federale
 
 N. Comune
 
@@ -6721,6 +6784,8 @@ Obersiggenthal
 5
 Oberstammheim
 0
+
+44
 
 *
 
@@ -6870,11 +6935,9 @@ A
 2
 3
 
-43
-
 172.220.111.31
 
-Personale federale
+Personale federale. O del DFF
 
 N. Comune
 
@@ -6956,8 +7019,6 @@ Oulens-sous-Echallens 0
 3294
 
 *
-
-44
 
 A
 
@@ -7158,9 +7219,11 @@ Zona
 1
 2
 
+45
+
 172.220.111.31
 
-Personale federale. O del DFF
+Personale federale
 
 N. Comune
 
@@ -7293,6 +7356,8 @@ Réclère
 2301
 6067
 6801
+
+46
 
 0
 5
@@ -7428,9 +7493,9 @@ Zona
 11
 2
 
-45
-
 172.220.111.31
+
+Personale federale. O del DFF
 
 N. Comune
 
@@ -7475,8 +7540,6 @@ N. Comune
 68
 3215
 3216
-
-46
 
 *
 
@@ -7526,8 +7589,6 @@ Ropraz
 Rorbas
 Rorschach
 Rorschacherberg
-
-Personale federale
 
 Zona
 1989
@@ -7707,9 +7768,11 @@ Rüte
 2
 0
 
+47
+
 172.220.111.31
 
-Personale federale. O del DFF
+Personale federale
 
 N. Comune
 
@@ -7888,6 +7951,8 @@ Sant’Antonino
 3338
 4143
 
+48
+
 Luogo di lavoro
 
 A * Sant’Antonio/Carena
@@ -7978,11 +8043,9 @@ Zona
 0
 0
 
-47
-
 172.220.111.31
 
-Personale federale
+Personale federale. O del DFF
 
 N. Comune
 
@@ -8161,8 +8224,6 @@ Selzach
 444
 5129
 
-48
-
 *
 
 *
@@ -8263,9 +8324,9 @@ Zona
 0
 1
 
-172.220.111.31
+49
 
-Personale federale. O del DFF
+172.220.111.31
 
 N. Comune
 
@@ -8310,6 +8371,8 @@ N. Comune
 6246
 5435
 6247
+
+50
 
 Luogo di lavoro
 
@@ -8360,6 +8423,8 @@ St-Léonard
 St-Livres
 *
 St-Luc
+
+Personale federale
 
 Zona
 1989
@@ -8539,11 +8604,9 @@ Stetten (AG)
 Stetten (SH)
 0
 
-49
-
 172.220.111.31
 
-Personale federale
+Personale federale. O del DFF
 
 N. Comune
 
@@ -8811,8 +8874,6 @@ Troinex
 3024
 4145
 
-50
-
 *
 
 *
@@ -8830,10 +8891,10 @@ Troinex
 *
 
 *
+
+51
 
 172.220.111.31
-
-Personale federale. O del DFF
 
 N. Comune
 
@@ -9052,9 +9113,13 @@ Uzwil
 3986
 3986
 
+52
+
 *
 
 Luogo di lavoro
+
+Personale federale
 
 0
 4
@@ -9110,9 +9175,9 @@ Le Vaud
 Vauffelin
 1
 
-51
-
 172.220.111.31
+
+Personale federale. O del DFF
 
 N. Comune
 
@@ -9157,8 +9222,6 @@ N. Comune
 5537
 5651
 2228
-
-52
 
 Luogo di lavoro
 
@@ -9206,8 +9269,6 @@ Villars-Burquin
 Villars-le-Terroir
 Villars-Ste-Croix
 Villars-sur-Glâne
-
-Personale federale
 
 Zona
 1989
@@ -9387,9 +9448,11 @@ Zona
 1
 0
 
+53
+
 172.220.111.31
 
-Personale federale. O del DFF
+Personale federale
 
 N. Comune
 
@@ -9657,6 +9720,8 @@ Wolfhalden
 0
 0
 
+54
+
 *
 
 A
@@ -9664,11 +9729,9 @@ B
 C
 D
 
-53
-
 172.220.111.31
 
-Personale federale
+Personale federale. O del DFF
 
 N. Comune
 
@@ -9790,8 +9853,6 @@ Zermatt
 6299
 6300
 
-54
-
 A
 
 *
@@ -9856,9 +9917,11 @@ Zwischbergen
 1
 5
 
+55
+
 172.220.111.31
 
-Personale federale. O del DFF
+Personale federale
 
 Seconda parte
 Indennità di residenza per centri d’esercizio o parti di esercizi trasferiti
@@ -9886,11 +9949,11 @@ Zimmerwald, UFTRM
 5
 13
 
-55
+56
 
 172.220.111.31
 
-Personale federale
+Personale federale. O del DFF
 
 Terza parte
 Indennità di residenza ai sensi del numero 4 capoverso 1 lettera a
@@ -9938,4 +10001,49 @@ Supplemento ai sensi del numero 4 capoverso 1 lettera c
 Il supplemento ammonta a 1099 franchi all’anno per i figli fino ai 12 anni. Per quelli
 oltre i 12 anni esso ammonta a 1275 franchi (stato dell’indice del 2001).
 
-56
+57
+
+172.220.111.31
+
+Personale federale
+
+Allegato 263
+(art. 51b cpv. 1)
+
+Tariffe per il rimborso dei costi per la custodia di bambini
+complementare alla famiglia
+Reddito lordo dell’economia domestica al mese
+(in franchi)
+
+Rimborso dei costi in %
+
+10 000–20 000
+9 400– 9 999
+8 800– 9 399
+8 200– 8 799
+7 600– 8 199
+7 000– 7 599
+6 400– 6 999
+5 800– 6 399
+5 200– 5 799
+4 600– 5 199
+meno di 4 600
+
+50
+55
+60
+65
+70
+75
+80
+85
+90
+95
+100
+
+63
+
+58
+
+Introdotto dal n. II dell'O del DFF dell'8 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5967).
