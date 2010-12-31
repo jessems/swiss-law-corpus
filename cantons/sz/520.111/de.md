@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.111"
 title: "Dienstreglement der Kantonspolizei"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/85021/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17233"
 format: "pdf-layout"
 ---
@@ -91,8 +91,6 @@ Dem Polizeikommandanten sind die Polizeioffiziere, die eine Abteilung führen, u
 
 Die Stabsabteilung erledigt die personellen, administrativen und finanziellen Belange der Kantonspolizei, besorgt die Aus- und Weiterbildung und bearbeitet die zugewiesenen Projekte und Planungen der Kantonspolizei.
 
-Abs. 2 wird aufgehoben.
-
 ###### § 10[^13] Betrieb und Recht
 
 Die Abteilung Betrieb und Recht stellt die rechtliche Beratung und Führungsunterstützung des Polizeikommandos sicher und bearbeitet die zugewiesenen Geschäfte.
@@ -119,7 +117,9 @@ Die Einsatzzentrale der Kantonspolizei stellt durchgehend die Erreichbarkeit, da
 
 Die Kriminalpolizei bearbeitet diejenigen Fälle, welche von besonderer strafrechtlicher Relevanz sind, deren Sachverhalt besonders komplex erscheint oder welche besondere Anforderungen an die Ermittlungstätigkeit stellen.
 
-###### § 25[^21]
+###### § 25[^21] Besondere Aufgaben
+
+Die Befugnis, im Auftrag der zuständigen Staatsanwaltschaft Zeugen einzuvernehmen, ist den Polizisten des Ermittlungsdienstes sowie des Dienstes Wirtschaftsdelikte der Kriminalpolizei vorbehalten.
 
 ## D. Sonderformationen[^22]
 
@@ -297,7 +297,11 @@ Die Angehörigen des Polizeikorps dürfen nicht streiken.
 
 <sup>2</sup> Sie werden in der Regel in Form von Anzeigen und Berichten oder als Ordnungsbussen dokumentiert.
 
-###### § 59[^45]
+###### § 59[^45] Zwangsmassnahmen
+
+<sup>1</sup> Alle Angehörigen des Polizeikorps sind befugt, Zwangsmassnahmen anzuordnen oder durchzuführen.
+
+<sup>2</sup> Zur Anordnung einer länger als drei Stunden dauernden vorläufigen Festnahme bei Übertretungen sind alle Angehörigen des Polizeikorps, welche einen Funktionsdienstgrad bekleiden, ermächtigt.
 
 ###### § 60[^46] Ausserkantonale Unterstützungseinsätze
 
@@ -315,9 +319,9 @@ Die Kantonspolizei kann polizeiliche Handlungen in einem Drittkanton vornehmen, 
 
 <sup>1</sup> Erhebungen im Ausland bedürfen der Zustimmung des Polizeikommandanten sowie der zuständigen ausländischen Behörde.
 
-<sup>2</sup> Eine Bewilligung der Staatsanwaltschaft ist notwendig, wenn ausländische Untersuchungsrichter oder in deren Auftrag ausländische Polizisten auf Kantonsgebiet tätig werden.
+<sup>2</sup> Eine Bewilligung der Oberstaatsanwaltschaft ist notwendig, wenn eine ausländische Justizbehörde oder in deren Auftrag ausländische Polizisten auf Kantonsgebiet tätig werden.
 
-<sup>3</sup> Der Staatsanwalt orientiert die Polizei, wenn ausländische Untersuchungsrichter oder Polizisten in seinem Auftrag auf Kantonsgebiet tätig werden.
+<sup>3</sup> Der Oberstaatsanwalt orientiert die Polizei, wenn eine ausländische Justizbehörde oder ausländische Polizisten in seinem Auftrag auf Kantonsgebiet tätig werden.
 
 # VIII. Rekrutierung und Ausbildung[^49]
 
@@ -346,7 +350,7 @@ Die Angehörigen des Polizeikorps werden vom Departementsvorsteher mit folgender
 
 ###### § 66[^51] Austritt
 
-<sup>1</sup> Aus dem Polizeikorps Austretende haben den Kanton den Aufwand für die Polizeischule oder für aufwändige intensive Spezialausbildungen anteilsmässig zurückzuerstatten, sofern sie nach Abschluss der Ausbildung nicht mindestens drei Jahre Polizeidienst verrichtet haben.
+<sup>1</sup> Aus dem Polizeikorps Austretende haben dem Kanton den Aufwand für die Polizeischule oder für aufwändige intensive Spezialausbildungen anteilsmässig zurückzuerstatten, sofern sie nach Abschluss der Ausbildung nicht mindestens drei Jahre Polizeidienst verrichtet haben.
 
 <sup>2</sup> Während der Ausbildungszeit austretende Polizeianwärter haben dem Kanton in der Regel den Aufwand für die Polizeischule anteilsmässig zurückzuerstatten.
 
@@ -404,7 +408,7 @@ Mit dem Inkrafttreten dieses Erlasses wird das Dienstreglement für das Polizeik
 
 Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001 in Kraft.[^59]
 
-[^1]: GS 20-22 mit Änderungen vom 14. Oktober 2003 (GS 20-426), vom 24. August 2004 (GS 20-581) und vom 21. August 2007 (GS 21-140).
+[^1]: GS 20-22 mit Änderungen vom 14. Oktober 2003 (GS 20-426), vom 24. August 2004 (GS 20-581), vom 21. August 2007 (GS 21-140) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131t).
 [^2]: SRSZ 520.110.
 [^3]: Bst. a in der Fassung vom 21. August 2007.
 [^4]: Fassung vom 21. August 2007.
@@ -424,7 +428,7 @@ Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001 i
 [^18]: SRSZ 520.110.
 [^19]: Aufgehoben am 21. August 2007.
 [^20]: Fassung vom 21. August 2007; bisherige Abs. 2 und 3 aufgehoben.
-[^21]: Aufgehoben am 21. August 2007.
+[^21]: Neu eingefügt am 7. Dezember 2010.
 [^22]: Fassung vom 21. August 2007; bisherige Abschnittstitel D bis G aufgehoben.
 [^23]: Fassung vom 21. August 2007.
 [^24]: Aufgehoben am 21. August 2007.
@@ -448,10 +452,10 @@ Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001 i
 [^42]: Fassung vom 21. August 2007.
 [^43]: Abs. 2 in der Fassung vom 21. August 2007.
 [^44]: Fassung vom 21. August 2007.
-[^45]: Aufgehoben am 21. August 2007.
+[^45]: Neu eingefügt am 7. Dezember 2010.
 [^46]: Fassung vom 21. August 2007.
 [^47]: Fassung vom 21. August 2007.
-[^48]: Abs. 1 in der Fassung vom 21. August 2007.
+[^48]: Abs. 1 in der Fassung vom 21. August 2007 und Abs. 2 und 3 in der Fassung vom 7. Dezember 2010.
 [^49]: Fassung vom 21. August 2007.
 [^50]: Abs. 1 Bst. d in der Fassung vom 24. August 2004.
 [^51]: Abs. 2 neu eingefügt am 14. Oktober 2003.
@@ -462,4 +466,4 @@ Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001 i
 [^56]: Abs. 1 in der Fassung vom 21. August 2007.
 [^57]: Fassung vom 21. August 2007.
 [^58]: GS 4-731.
-[^59]: Am 1. Januar 2001 (Abl 2001 157) in Kraft getreten; Änderungen vom 14. Oktober 2003 am 1. April 2004 (Abl 2003 1666), vom 24. August 2004 am 1. September 2004 (Abl 2004 1499) und vom 21. August 2007 am 1. September 2007 (Abl 2007 1568).
+[^59]: Am 1. Januar 2001 (Abl 2001 157) in Kraft getreten. Änderungen vom 14. Oktober 2003 sind am 1. April 2004 (Abl 2003 1666), vom 24. August 2004 am 1. September 2004 (Abl 2004 1499), vom 21. August 2007 am 1. September 2007 (Abl 2007 1568) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
