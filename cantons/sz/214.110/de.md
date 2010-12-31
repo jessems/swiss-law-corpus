@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.110"
 title: "Verordnung über die amtliche Vermessung im Kanton Schwyz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85281/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17304"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ Arbeitsvergebung
 Arbeiten der Vermarkung, Ersterhebung, Neuerhebung, Erneuerung, provisorischen Numerisierung und periodischen Nachführung sowie Arbeiten in hohem
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 1
 
@@ -200,7 +200,7 @@ a) den Gemeinden für die Informationsebene Liegenschaften sowie die Information
 b) dem Kanton für alle andern Informationsebenen des Datenmodells der amtlichen Vermessung.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 3
 
@@ -241,7 +241,7 @@ Ersterhebung und der Neuerhebung nach Abzug der Abgeltung des Bundes
 verbleiben, zu übernehmen. Die Kostentragung richtet sich im Einzelfall nach
 der Fläche und der raumplanerischen Überbaubarkeit der Liegenschaft.
 
-§ 17
+§ 17 11
 
 Auflage- und Einspracheverfahren
 
@@ -255,28 +255,28 @@ Angabe der betroffenen Parzellennummern und deren Flächen mit eingeschriebenem 
 3
 Wer in seinen Rechten berührt ist, kann während der Auflagefrist beim Gemeinderat Einsprache erheben.
 4
-Gegen den Einspracheentscheid ist unabhängig vom Streitwert der Rekurs an
-das Kantonsgericht zulässig.
+Gegen den Einspracheentscheid ist unabhängig vom Streitwert die Beschwerde gemäss der Schweizerischen Zivilprozessordnung an das Kantonsgericht
+zulässig.
 1
 
-§ 18 11
+§ 18 12
 
 Durchführungszeitpunkt
 
 1
 Der Regierungsrat bestimmt im Rahmen der Programmvereinbarungen den
 Zeitpunkt der Durchführung der einzelnen Vermessungen.
-2
-Der Regierungsrat kann zu Lasten einer säumigen Gemeinde die Ersatzvornahme beschliessen.
 
 4
 
 214.110
-§ 19 12
+Der Regierungsrat kann zu Lasten einer säumigen Gemeinde die Ersatzvornahme beschliessen.
+2
+
+§ 19 13
 
 Vorzeitige Ausführung
 
-1
 Der Regierungsrat kann die Durchführung von Vermessungen vor dem in den
 kantonalen Realisierungsprogrammen oder Programmvereinbarungen mit dem
 Bund vorgesehenen Zeitpunkt anordnen, wenn die Kosten auf Grund eines
@@ -289,6 +289,7 @@ Das zuständige Gemeinwesen erstattet den Vorschuss, vermindert um die
 verwirkte Abgeltung des Bundes und ohne Zins, bis spätestens zehn Jahre nach
 Abschluss der Arbeiten zurück, sofern vertraglich nichts anderes bestimmt
 wurde.
+1
 
 V. Laufende Nachführung und Unterhalt
 § 20
@@ -319,13 +320,13 @@ Der Regierungsrat kann das Meldewesen näher ordnen.
 
 Kostentragung
 
-1
 Die Kosten der laufenden Nachführung trägt der Verursacher. Der Nachführungsgeometer stellt mittels Verfügung Rechnung.
 2
 Die Kosten von Nachführungen, die von Amtes wegen vorzunehmen sind und
 keinem Verursacher zugerechnet werden können, sowie die Kosten des Unterhalts, trägt die Gemeinde.
+1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 5
 
@@ -374,10 +375,10 @@ Gewerbliche Nutzung
 
 Das zuständige Amt bewilligt die gewerbliche Nutzung von Auszügen und Auswertungen der amtlichen Vermessung und erhebt die dafür nach Bundesrecht
 geschuldeten Gebühren (Verordnung über die gewerbliche Nutzung der Daten
-der amtlichen Vermessung 13).
+der amtlichen Vermessung 14).
 
 Vll. Übergangs- und Schlussbestimmungen
-§ 27 14
+§ 27 15
 
 Provisorische Numerisierung
 
@@ -416,7 +417,7 @@ stehen.
 Die Kosten der Nachführung trägt der Kanton.
 1
 
-§ 30
+§ 30 16
 
 Rechtspflege
 
@@ -424,14 +425,14 @@ Gegen Kostenverfügungen nach dieser Verordnung kann innert 20 Tagen seit
 der Zustellung Beschwerde an den Regierungsrat erhoben werden.
 2
 Im Übrigen finden die Verordnung über die Verwaltungsrechtspflege sowie auf
-das Verfahren gemäss § 17 Abs. 4 der vorliegenden Verordnung die Zivilprozessordnung Anwendung.
+das Verfahren gemäss § 17 Abs. 4 der vorliegenden Verordnung die Schweizerische Zivilprozessordnung Anwendung.
 1
 
 § 31
 
 Änderung bisherigen Rechts
 
-Das Planungs- und Baugesetz vom 14. Mai 1987 15 wird wie folgt geändert:
+Das Planungs- und Baugesetz vom 14. Mai 1987 17 wird wie folgt geändert:
 
 § 17 Abs. 3 (neu)
 Im Zonenplan können auch Gebiete mit dauernden Bodenverschiebungen (Art.
@@ -441,7 +442,7 @@ Im Zonenplan können auch Gebiete mit dauernden Bodenverschiebungen (Art.
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 13. Januar
-1972 über die Vermarkung und Grundbuchvermessung im Kanton Schwyz 16
+1972 über die Vermarkung und Grundbuchvermessung im Kanton Schwyz 18
 aufgehoben.
 2
 Sie bleibt gültig für laufende Arbeiten nach § 28 Abs. 2.
@@ -458,15 +459,15 @@ Kantonsverfassung unterstellt.
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens. 17
+des Inkrafttretens. 19
 
 1
+GS 19-109 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115b) und vom 18.
+November 2009 (JV, GS 22-82t)..
 2
-
-GS 19-109 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115b).
 SR 210.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 7
 
@@ -488,21 +489,26 @@ Fassung vom 28. März 2007; Abs. 3 neu.
 10
 Abs. 1 und 3 in der Fassung vom 28. März 2007.
 11
-Abs. 1 in der Fassung vom 28. März 2007.
+Abs. 4 in der Fassung vom 18. November 2009.
 12
 Abs. 1 in der Fassung vom 28. März 2007.
 13
+Abs. 1 in der Fassung vom 28. März 2007.
+14
 SR 510.622.2 (Seit 1. Oktober 1998: Verordnung über die Reproduktion von Daten der
 amtlichen Vermessung).
-14
-Abs. 3 und 4 neu eingefügt am 28. März 2007.
 15
-SRSZ 400.100.
+Abs. 3 und 4 neu eingefügt am 28. März 2007.
 16
-GS 16-113.
+Abs. 2 in der Fassung vom 18. November 2009.
 17
-In Kraft getreten am 1. Juni 1996 (Abl 1996 730); Änderung vom 28. März 2007 am 1.
-Januar 2008 (Abl 2007 2398).
+SRSZ 400.100.
+18
+GS 16-113.
+19
+In Kraft getreten am 1. Juni 1996 (Abl 1996 730); Änderungen vom 28. März 2007 am 1.
+Januar 2008 (Abl 2007 2398) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010
+1508).
 4
 
 8
