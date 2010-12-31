@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.22"
 title: "Règlement sur les émoluments du service de toxicologie de l’environnement bâti"
 lang: "fr"
-version: "2008-09-18"
-source: "https://www.lexfind.ch/tolv/179060/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31762"
 format: "pdf"
 ---
@@ -166,7 +166,7 @@ pour les appareils de catégorie II (Niton, B&K, HAP).
 
 Chapitre III Voies de recours
 Art. 16 Recours
-1 Les décisions prises en vertu du présent règlement peuvent faire l’objet d'un recours auprès du Tribunal administratif.
+1 Les décisions prises en vertu du présent règlement peuvent faire l’objet d'un recours auprès de la chambre administrative de la Cour de justice (2).
 2 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables.
 
 Chapitre IV Dispositions finales et transitoires
@@ -190,8 +190,11 @@ Entrée en vigueur
 31.05.2007
 
 10.09.2008
+01.01.2011
 
 18.09.2008
+01.01.2011
 
 Modifications :
 1. n. : 14A; n.t. : intitulé du règlement
+2. n.t. : rectification selon 7C/1, B 2 05 (16/1)
