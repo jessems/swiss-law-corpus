@@ -1,23 +1,23 @@
 ---
 jurisdiction: "AG"
 number: "253.331"
-title: "Verordnung über die Organisation der Strafanstalt Lenzburg"
+title: "Verordnung über die Organisation der Justizvollzugsanstalt Lenzburg"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.331/versions/556/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.331/versions/1298/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/124"
 format: "lexwork"
 ---
 
 253.331
 
-Verordnung<br>über die Organisation der Strafanstalt Lenzburg
+Verordnung<br>über die Organisation der Justizvollzugsanstalt Lenzburg \*
 
-Vom 21.01.2004 (Stand 01.01.2009)
+Vom 21.01.2004 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf §§ 20 und 241 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^1] und § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^2], \*
+gestützt auf § 16 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^1] und § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^2], \*
 
 beschliesst:
 
@@ -25,16 +25,26 @@ beschliesst:
 
 ###### § 1 Strafrechtlicher Freiheitsentzug
 
-<sup>1</sup> Der Kanton Aargau betreibt in Lenzburg eine geschlossene Konkordatsanstalt für den Vollzug von Strafen und Massnahmen gegenüber männlichen Erwachsenen.
+<sup>1</sup> Der Kanton Aargau betreibt in Lenzburg die geschlossene Justizvollzugsanstalt. Sie besteht aus einer Strafanstalt für männliche Erwachsene und einem Zentralgefängnis für verschiedene Vollzugsformen gegenüber Frauen, Männern und Jugendlichen. \*
 
-<sup>2</sup> In der Anstalt werden vollzogen:
+<sup>2</sup> In der Strafanstalt werden vollzogen: \*
 
-- a) Freiheitsstrafen und stationäre Massnahmen von mehr als einem Monat;
+- a) \* Freiheitsstrafen und stationäre Massnahmen;
 - b) ambulante Massnahmen während des Vollzugs einer Freiheitsstrafe;
-- c) vorzeitiger Sanktionsantritt, sofern dies von der zuständigen Behörde bewilligt worden ist;
-- d) Untersuchungs- und Sicherheitshaft, sofern dies von der zuständigen Behörde bewilligt oder angeordnet worden ist;
-- e) Auslieferungshaft mit Zustimmung des Gefangenen;
+- c) \* vorzeitiger Sanktionsantritt;
+- d) \* Untersuchungs- und Sicherheitshaft;
+- e) \* …
 - f) andere freiheitsentziehende Sanktionen bis zum Übertritt in die geeignete Anstalt, höchstens aber für drei Monate.
+
+<sup>3</sup> Im Zentralgefängnis werden vollzogen: \*
+
+- a) Untersuchungs- und Sicherheitshaft;
+- b) Kurzstrafen;
+- c) Halbgefangenschaft;
+- d) Auslieferungshaft mit Zustimmung der gefangenen Person;
+- e) andere freiheitsentziehende Sanktionen bis zum Übertritt in die geeignete Vollzugsanstalt;
+- f) Freiheitsentzug gemäss Jugendstrafgesetz;
+- g) Sanktionen, die insbesondere aus zeitlichen Gründen nicht in einer Vollzugs- und Massnahmenanstalt vollzogen werden können.
 
 # 2. Vollzugsziele
 
@@ -56,56 +66,68 @@ beschliesst:
 
 # 3. Organisation
 
-###### § 4 1. Direktor
+###### § 4 1. Direktorin oder Direktor \*
 
-<sup>1</sup> Der Direktor
+<sup>1</sup> Die Direktorin oder der Direktor \*
 
-- a) leitet die Anstalt und führt das Personal;
-- b) führt den Vorsitz in der Leitungskonferenz und vertritt die Anstalt nach aussen;
+- a) \* leitet die Justizvollzugsanstalt und führt das Personal;
+- b) \* führt den Vorsitz der Leitungskonferenz und vertritt die Justizvollzugsanstalt nach aussen;
 - c) entscheidet über den Erlass, die Änderung und die Aufhebung der Hausordnungen und Reglemente und legt sie der Aufsichtsbehörde zur Genehmigung vor;
 - d) \* bestimmt seine Stellvertretung mit Genehmigung des Departements Volkswirtschaft und Inneres;
-- e) ist für den richtigen Vollzug der ausgesprochenen Sanktionen und für die Aufrechterhaltung von Ordnung und Sicherheit in der Anstalt verantwortlich;
+- e) \* ist für einen den gesetzlichen Vorschriften entsprechenden Vollzug der ausgesprochenen Sanktionen und für die Aufrechterhaltung von Ordnung und Sicherheit in der Justizvollzugsanstalt verantwortlich;
 - f) sorgt für die Umsetzung des betreuungsorientierten Freiheitsentzuges sowie für effiziente und kostengünstige Betriebsabläufe;
 - g) beantragt die Aufhebung bestehender und die Einführung neuer Gewerbe;
 - h) koordiniert und überwacht die Aufgabenerfüllung der Mitarbeitenden, leitet deren Einsatz und sorgt für die berufliche Aus- und Weiterbildung des Personals;
 - i) \* ist Anstellungsbehörde gemäss § 2 der Personal- und Lohnverordnung[^4] unter Vorbehalt der Genehmigung durch das Departement Volkswirtschaft und Inneres bei Anstellung der Mitglieder der Leitungskonferenz;
-- k) \* erstellt die Budgets und die Jahresberichte;
-- l) \* erstattet die Monatsberichte zuhanden der Aufsichtsbehörde.
+- k) \* erstellt die Budgets, die Jahresberichte und die alle zwei Jahre erscheinenden Jahrbücher zuhanden des Departements Volkswirtschaft und Inneres;
+- l) \* erstattet die Monatsberichte zuhanden des Amts für Justizvollzug.
 
-###### § 5 2. Verwalter
+###### § 5 2. Verwalterin oder Verwalter \*
 
-<sup>1</sup> Der Verwalter
+<sup>1</sup> Die Verwalterin oder der Verwalter \*
 
-- a) ist verantwortlich für die kommerziellen, finanziellen und baulichen Belange der Strafanstalt;
-- b) leitet insbesondere das Rechnungs-, Bau- und Unterhaltswesen, die Hauswirtschaft sowie die Gewerbebetriebe und die Landwirtschaft;
-- c) wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in seinem Zuständigkeitsbereich betrifft.
+- a) \* ist verantwortlich für die kommerziellen, finanziellen und baulichen Belange der Justizvollzugsanstalt;
+- b) \* leitet insbesondere das Finanz-, Bau- und Unterhaltswesen, die Hauswirtschaft sowie die Gewerbebetriebe und die Landwirtschaft;
+- c) \* wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in ihrem oder seinem Zuständigkeitsbereich betrifft.
 
-###### § 6 3. Leiter Vollzug
+###### § 6 3. Leiterin oder Leiter Vollzug \*
 
-<sup>1</sup> Der Leiter Vollzug
+<sup>1</sup> Die Leiterin oder der Leiter Vollzug \*
 
 - a) ist für die vollzugstechnischen Belange verantwortlich und sorgt in Zusammenarbeit mit dem Chef Sicherheitsdienst insbesondere für einen den gesetzlichen Vorschriften entsprechenden Vollzug der Sanktionen;
-- b) leitet die Bereiche Gesundheitsdienst, Sozialdienst, Kanzlei sowie Bildung und Freizeit;
-- c) bearbeitet Disziplinarfälle, prüft Vergünstigungen und stellt hierzu Anträge beim Direktor beziehungsweise entscheidet bei Abwesenheit des Direktors selber darüber;
-- d) wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in seinem Zuständigkeitsbereich betrifft.
+- b) \* leitet die Bereiche Gesundheitsdienst, Sozialdienst, Kanzlei sowie Bildung und Freizeit der Justizvollzugsanstalt und ist für die laufende Schulung des im Betreuungsdienst tätigen Personals verantwortlich;
+- c) \* bearbeitet Disziplinarfälle, prüft Vollzugsöffnungen und stellt hierzu Anträge bei der Direktorin oder dem Direktor beziehungsweise entscheidet bei deren oder dessen Abwesenheit selber darüber;
+- d) \* wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in ihrem oder seinem Zuständigkeitsbereich betrifft.
 
-###### § 7 4. Chef Sicherheitsdienst
+###### § 7 4. Chefin oder Chef Sicherheitsdienst \*
 
-<sup>1</sup> Der Chef Sicherheitsdienst
+<sup>1</sup> Die Chefin oder der Chef Sicherheitsdienst \*
 
-- a) leitet das für die Bewachung und Überwachung zuständige Vollzugspersonal;
-- b) sorgt zusammen mit dem Leiter Vollzug für die Gewährleistung der Anstaltssicherheit;
-- c) beaufsichtigt den Vollzug im Sicherheitstrakt;
+- a) \* leitet das für die Bewachung und Betreuung zuständige Vollzugspersonal in der Strafanstalt;
+- b) \* sorgt zusammen mit der Leiterin oder dem Leiter Vollzug und der Leiterin oder dem Leiter Zentralgefängnis für die Gewährleistung der Anstaltssicherheit;
+- c) \* beaufsichtigt den Vollzug im Sicherheitstrakt der Strafanstalt und in der Abteilung für erhöhte Sicherheit im Zentralgefängnis;
 - d) ist zuständig für den Unterhalt aller Sicherheitseinrichtungen und der Sicherheitstechnik sowie für die laufende Schulung des im Sicherheitsdienst tätigen Personals;
-- e) wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in seinem Zuständigkeitsbereich betrifft.
+- e) \* wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in ihrem oder seinem Zuständigkeitsbereich betrifft.
+
+###### § 7a \* 4<sup>bis</sup>. Leiterin oder Leiter Zentralgefängnis
+
+<sup>1</sup> Die Leiterin oder der Leiter Zentralgefängnis
+
+- a) führt das für die Bewachung und Betreuung zuständige Vollzugspersonal im Zentralgefängnis;
+- b) gewährleistet zusammen mit der Chefin oder dem Chef Sicherheitsdienst die Sicherheit im Zentralgefängnis;
+- c) ist für die vollzugstechnischen Belange im Zentralgefängnis und in Zusammenarbeit mit der Leiterin oder dem Leiter Vollzug und der Chefin oder dem Chef Sicherheitsdienst für einen den gesetzlichen Vorschriften entsprechenden Vollzug der freiheitsentziehenden Sanktionen verantwortlich;
+- d) ist zuständig für die Bearbeitung der Disziplinarfälle im Zentralgefängnis (Ausnahmen: Sicherheitsabteilung II und Abteilung 60plus) und legt diese der Direktorin oder dem Direktor zum Entscheid vor;
+- e) entscheidet selbständig über erzieherische Massnahmen;
+- f) koordiniert und überwacht die Aufgabenerfüllung der Mitarbeitenden im Zentralgefängnis und ist für die laufende Schulung des im Zentralgefängnis tätigen Personals verantwortlich;
+- g) wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in ihrem oder seinem Zuständigkeitsbereich betrifft.
 
 ###### § 8 5. Leitungskonferenz
 
-<sup>1</sup> Die Leitungskonferenz setzt sich zusammen aus dem Direktor, dem Verwalter, dem Leiter Vollzug und dem Chef Sicherheitsdienst. Der Direktor führt den Vorsitz.
+<sup>1</sup> Die Leitungskonferenz setzt sich zusammen aus der Direktorin oder dem Direktor, der Verwalterin oder dem Verwalter, der Leiterin oder dem Leiter Vollzug, der Chefin oder dem Chef Sicherheitsdienst und der Leiterin oder dem Leiter Zentralgefängnis. Die Direktorin oder der Direktor führt den Vorsitz. \*
 
-<sup>2</sup> Die Mitglieder der Leitungskonferenz beraten und unterstützen den Direktor in kommerziellen und finanziellen Belangen und in Fragen des richtigen Vollzugs der ausgesprochenen Sanktionen sowie der Aufrechterhaltung von Ordnung und Sicherheit in der Anstalt.
+<sup>2</sup> Die Mitglieder der Leitungskonferenz beraten und unterstützen die Direktorin oder den Direktor in kommerziellen und finanziellen Belangen, in Fragen des richtigen Vollzugs der ausgesprochenen Sanktionen sowie in der Aufrechterhaltung von Ordnung und Sicherheit in der Justizvollzugsanstalt. \*
 
-<sup>3</sup> Bei Bedarf können weitere vom Direktor bestimmte Mitarbeitende mit beratender Stimme an den Sitzungen der Leitungskonferenz teilnehmen.
+<sup>3</sup> Bei Bedarf können weitere von der Direktorin oder dem Direktor bestimmte Mitarbeitende mit beratender Stimme an den Sitzungen der Leitungskonferenz teilnehmen. \*
 
 ###### § 9 6. Übrige Angestellte
 
@@ -119,7 +141,7 @@ beschliesst:
 
 <sup>3</sup> Sie sind durch ihr Verhalten und ihre korrekte Pflichterfüllung den Gefangenen ein Vorbild. Sie begegnen den Gefangenen mit Respekt und vermeiden jede unangemessene Vertraulichkeit. Jede Misshandlung der Gefangenen oder rohe Redensart ihnen gegenüber ist untersagt.
 
-<sup>4</sup> Zur Aufrechterhaltung der Ordnung und Sicherheit, insbesondere zum Schutz Dritter, sowie zur Selbstverteidigung dürfen sie notfalls von der Waffe Gebrauch machen. Der Einsatz der Waffe ist in einer Weisung des Direktors geregelt.
+<sup>4</sup> Zur Aufrechterhaltung der Ordnung und Sicherheit, insbesondere zum Schutz Dritter sowie zur Selbstverteidigung dürfen sie notfalls von der Waffe Gebrauch machen. Der Einsatz der Waffe ist in einer Weisung der Direktorin oder des Direktors geregelt. \*
 
 <sup>5</sup> Die Angestellten haben über die Gefangenen und den Anstaltsbetrieb Verschwiegenheit zu wahren (Art. 320 StGB[^5]).
 
@@ -127,13 +149,13 @@ beschliesst:
 
 ###### § 11 8. Aufsichtsbehörde
 
-<sup>1</sup> Die Strafanstalt Lenzburg ist eine unselbstständige Anstalt. Sie ist im Departement Volkswirtschaft und Inneres eingegliedert, welches die Aufsicht wahrnimmt. \*
+<sup>1</sup> Die Justizvollzugsanstalt Lenzburg ist eine unselbständige Anstalt. Sie ist dem Departement Volkswirtschaft und Inneres zugeteilt, welches die Aufsicht wahrnimmt. \*
 
 <sup>2</sup> Dem Departement Volkswirtschaft und Inneres obliegen insbesondere: \*
 
 - a) die Genehmigung des Erlasses neuer oder der Änderung bestehender Hausordnungen und sich auf die Strafvollzugsverordnung oder Hausordnungen stützender Reglemente;
-- b) die Genehmigung der Bestimmung der Stellvertretung des Direktors und der Anstellung der Mitglieder der Leitungskonferenz;
-- c) der Entscheid über Anträge des Direktors betreffend die Aufhebung bestehender oder die Einführung neuer Gewerbe;
+- b) \* die Genehmigung der Bestimmung der Stellvertretung der Direktorin oder des Direktors und der Anstellung der Mitglieder der Leitungskonferenz;
+- c) \* der Entscheid über Anträge der Direktorin oder des Direktors betreffend die Aufhebung bestehender oder die Einführung neuer Gewerbe;
 - d) \* die Prüfung der Budgets und der Jahresberichte;
 - e) die Behandlung der Beschwerden von Gefangenen.
 
@@ -141,15 +163,16 @@ beschliesst:
 
 ###### § 12 1. Zuständigkeiten und Sanktionen
 
-<sup>1</sup> Die Disziplinarbefugnis gegenüber Gefangenen steht dem Direktor zu. In seiner Abwesenheit übernimmt der Leiter Vollzug diese Aufgabe.
+<sup>1</sup> Die Disziplinarbefugnis gegenüber Gefangenen steht der Direktorin oder dem Direktor zu. In deren oder dessen Abwesenheit übernimmt die Leiterin oder der Leiter Vollzug diese Aufgabe. \*
 
-<sup>2</sup> Dem Direktor stehen folgende Disziplinarsanktionen zur Verfügung:
+<sup>2</sup> Der Direktorin oder dem Direktor stehen folgende Disziplinarsanktionen zur Verfügung: \*
 
 - a) mündlicher oder schriftlicher Verweis;
-- b) Entzug, Einschränkung oder Verweigerung von Vergünstigungen;
-- c) ganzer oder teilweiser Entzug des Verdienstanteils;
-- d) Einschliessung auf der Wohnzelle;
-- e) bedingter oder unbedingter Arrest bis 20 Tage.
+- b) \* Entzug, Verweigerung oder Einschränkung von Vergünstigungen, insbesondere durch Beschränkung der Freizeit und der Aussenkontakte sowie durch den Entzug von Radio und Fernsehen für eine bestimmte Zeit;
+- c) \* Beschränkung der Verfügung über das Arbeitsentgelt oder die Ausbildungsvergütung;
+- d) \* Busse;
+- e) \* Einschliessung auf der Wohnzelle;
+- f) \* bedingter oder unbedingter Arrest bis 20 Tage.
 
 <sup>3</sup> Aus Sicherheitsgründen und bei Verdunklungsgefahr kann vor Erlass der Disziplinarverfügung Sicherheitshaft bis höchstens 24 Stunden angeordnet werden.
 
@@ -161,9 +184,9 @@ beschliesst:
 
 <sup>1</sup> Die Gefangenen können innert drei Tagen seit Eröffnung der Disziplinarverfügung schriftlich und begründet Beschwerde beim Departement Volkswirtschaft und Inneres erheben. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Vollzugspersonal übergeben wird. \*
 
-<sup>2</sup> Der Direktor überweist dem Departement Volkswirtschaft und Inneres Beschwerden der Gefangenen gegen Disziplinarverfügungen umgehend zusammen mit einer Stellungnahme. \*
+<sup>2</sup> Die Direktorin oder der Direktor überweist dem Departement Volkswirtschaft und Inneres Beschwerden der Gefangenen gegen Disziplinarverfügungen umgehend zusammen mit einer Stellungnahme. \*
 
-<sup>3</sup> Dem Departement Volkswirtschaft und Inneres stehen die gleichen Disziplinarsanktionen zu wie dem Direktor. \*
+<sup>3</sup> Bei Gutheissung der Beschwerde kann das Departement Volkswirtschaft und Inneres eine andere Disziplinarsanktion gemäss § 12 Abs. 2 anordnen. \*
 
 <sup>4</sup> Beschwerdeentscheide des Departements Volkswirtschaft und Inneres in Disziplinarsachen können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
 
@@ -173,9 +196,9 @@ beschliesst:
 
 ###### § 14 1. Rechtsschutz für Gefangene
 
-<sup>1</sup> Gegen Anordnungen und Verfügungen von Angestellten können die Gefangenen Beschwerde beim Direktor erheben.
+<sup>1</sup> Gegen Anordnungen und Verfügungen von Angestellten können die Gefangenen Beschwerde bei der Direktorin oder dem Direktor erheben. \*
 
-<sup>2</sup> Gegen Verfügungen und Beschwerdeentscheide des Direktors kann beim Departement Volkswirtschaft und Inneres Beschwerde erhoben werden. Dessen Entscheide können mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
+<sup>2</sup> Gegen Verfügungen und Beschwerdeentscheide der Direktorin oder des Direktors kann beim Departement Volkswirtschaft und Inneres Beschwerde erhoben werden. Dessen Entscheide können mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
 
 <sup>3</sup> Es gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. Vorbehalten bleiben die abweichenden Bestimmungen im Disziplinarwesen.
 
@@ -228,28 +251,130 @@ Pfirter
 | 21.05.2008 | 01.01.2009 | Ingress | geändert | 2008 S. 454 |
 | 21.05.2008 | 01.01.2009 | § 13 Abs. 4 | geändert | 2008 S. 454 |
 | 21.05.2008 | 01.01.2009 | § 14 Abs. 2 | geändert | 2008 S. 454 |
+| 23.06.2010 | 01.01.2011 | Erlasstitel | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | Ingress | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 2, lit. a) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 2, lit. c) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 2, lit. d) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 2, lit. e) | aufgehoben | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 3 | eingefügt | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 4 | Titel geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 4 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 4 Abs. 1, lit. a) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 4 Abs. 1, lit. b) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 4 Abs. 1, lit. e) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 4 Abs. 1, lit. k) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 4 Abs. 1, lit. l) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 5 | Titel geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 5 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 5 Abs. 1, lit. a) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 5 Abs. 1, lit. b) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 5 Abs. 1, lit. c) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 6 | Titel geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 6 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 6 Abs. 1, lit. b) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 6 Abs. 1, lit. c) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 6 Abs. 1, lit. d) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 7 | Titel geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 7 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 7 Abs. 1, lit. a) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 7 Abs. 1, lit. b) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 7 Abs. 1, lit. c) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 7 Abs. 1, lit. e) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 7a | eingefügt | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 8 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 8 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 8 Abs. 3 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 10 Abs. 4 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 11 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 11 Abs. 2, lit. b) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 11 Abs. 2, lit. c) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 Abs. 2, lit. b) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 Abs. 2, lit. c) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 Abs. 2, lit. d) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 Abs. 2, lit. e) | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 12 Abs. 2, lit. f) | eingefügt | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 13 Abs. 2 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 13 Abs. 3 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 14 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 14 Abs. 2 | geändert | 2010/5-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.01.2004 | 01.03.2004 | Erstfassung | 2004 S. 1 |
+| Erlasstitel | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | Ingress | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 454 |
+| Ingress | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 2, lit. a) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 2, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 2, lit. d) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 2, lit. e) | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
+| § 1 Abs. 3 | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 3 Abs. 2 | 02.05.2007 | 01.07.2007 | eingefügt | 2007 S. 65 |
+| § 4 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
+| § 4 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 4 Abs. 1, lit. a) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 4 Abs. 1, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 4 Abs. 1, lit. d) | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 367 |
+| § 4 Abs. 1, lit. e) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 4 Abs. 1, lit. i) | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 367 |
 | § 4 Abs. 1, lit. k) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 333 |
+| § 4 Abs. 1, lit. k) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 4 Abs. 1, lit. l) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 333 |
+| § 4 Abs. 1, lit. l) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 5 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
+| § 5 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 5 Abs. 1, lit. a) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 5 Abs. 1, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 5 Abs. 1, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 6 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
+| § 6 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 6 Abs. 1, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 6 Abs. 1, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 6 Abs. 1, lit. d) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 7 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
+| § 7 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 7 Abs. 1, lit. a) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 7 Abs. 1, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 7 Abs. 1, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 7 Abs. 1, lit. e) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 7a | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
+| § 8 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 8 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 8 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 10 Abs. 4 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 11 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 367 |
+| § 11 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 11 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 367 |
+| § 11 Abs. 2, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 11 Abs. 2, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 11 Abs. 2, lit. d) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 334 |
+| § 12 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 12 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 12 Abs. 2, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 12 Abs. 2, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 12 Abs. 2, lit. d) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 12 Abs. 2, lit. e) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 12 Abs. 2, lit. f) | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 13 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 368 |
 | § 13 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 368 |
+| § 13 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 13 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 368 |
+| § 13 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 13 Abs. 4 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 454 |
+| § 14 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 14 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 454 |
+| § 14 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 
-[^1]: SAR 251.100
+[^1]: SAR 251.200
 [^2]: SAR 271.200
 [^3]: SR 143.1
 [^4]: Personal- und Lohnverordnung (PLV) vom 25. September 2000 (SAR 165.111)
