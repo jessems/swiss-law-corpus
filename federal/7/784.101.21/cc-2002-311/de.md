@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100901-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. September 2010)
+vom 14. Juni 2002 (Stand am 1. Januar 2011)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -528,12 +528,12 @@ RIR0703
 RIR0705
 RIR0806
 RIR0808
+RIR0809
 RIR1001
 RIR1002
 RIR1003
 RIR1004
 RIR1005
-RIR1006
 
 Technische Schnittstellenanforderungen: Basisdokument
 Flugfunk
@@ -558,27 +558,27 @@ Wetterradar
 Wind-Profiler
 Terrestrische stationäre Satellitenfunkanlagen (FSS)
 Terrestrische bewegliche Satellitenfunkanlagen (MSS)
+Satellitennavigationssysteme (RNSS)
 Alarmanlagen
 Eisenbahnanwendungen
 Suchen, Verfolgen und Erfassen von Daten
 Funkortung
 Induktive Anwendungen
-Drahtlose Anwendungen im Gesundheitswesen
 
 4
 5
 4
 4
 1
-7
-9
+8
+10
 6
-11
-7
+12
+8
 4
 5
 3
-6
+7
 2
 6
 5
@@ -588,12 +588,12 @@ Drahtlose Anwendungen im Gesundheitswesen
 3
 5
 7
+1
 6
 6
-5
-8
+6
+9
 7
-6
 
 25
 
@@ -603,12 +603,12 @@ Drahtlose Anwendungen im Gesundheitswesen
 
 Fassung gemäss Ziff. I der V des BAKOM vom 5. Dez 2008 (AS 2008 6471). Bereinigt
 gemäss Ziff. II der V des BAKOM vom 17. Aug. 2009 (AS 2009 4229), Ziff. I der V des
-BAKOM vom 30. Nov. 2009 (AS 2009 6543), vom 15. März 2010 (AS 2010 959) und
-vom 16. Aug. 2010, in Kraft seit 1. Sept. 2010 (AS 2010 3549).
+BAKOM vom 30. Nov. 2009 (AS 2009 6543), vom 15. März 2010 (AS 2010 959), vom
+16. Aug. 2010 (AS 2010 3549) und vom 1. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5067).
 Die vorgeschriebene Schnittstellen können beim Bundesamt für Kommunikation,
-Zukunftstrasse 44, Postfach, 2501 Biel oder unter der Adresse www.bakom.ch,
-«Das BAKOM», «Rechtliche Grundlagen», «Vollzugspraxis», «Geräte & Anlagen»,
-«Technische Schnittstellenanforderungen (RIR)» bezogen werden.
+Zukunftstrasse 44, Postfach, 2501 Biel oder unter www.bakom.ch, «Das BAKOM»,
+«Rechtliche Grundlagen», «Vollzugspraxis», «Geräte & Anlagen», «Technische Schnittstellenanforderungen (RIR)» bezogen werden.
 
 Fernmeldeanlagen. V des BAKOM
 
@@ -620,6 +620,7 @@ Titel der technischen Anforderung
 
 Ausgabe
 
+RIR1006
 RIR1007
 RIR1008
 RIR1009
@@ -629,6 +630,7 @@ RIR1012
 RIR1013
 RIR1021
 
+Drahtlose Anwendungen im Gesundheitswesen
 Modell-Fernsteuerungen
 Allgemeiner Kurzstreckenfunk
 Drahtlose Mikrofonanlagen
@@ -644,10 +646,11 @@ Amateurfunkanlagen
 CB-Funkanlagen
 Funkortung (zivil)
 
+6
 4
 8
-11
-8
+12
+9
 7
 5
 8
