@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.313"
 title: "Arrêté concernant les mesures propres à résorber la pénurie de maîtres de mathématiques dans l'enseignement secondaire inférieur"
 lang: "fr"
-version: "1991-08-19"
-source: "https://www.lexfind.ch/tolv/53396/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10044"
 format: "pdf"
 ---
@@ -19,8 +19,14 @@ concernant les mesures propres à résorber
 la pénurie de maîtres de mathématiques
 dans l'enseignement secondaire inférieur
 
+Etat au
+er
+1 janvier 2011
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation scolaire, du 28 mars 19841);
+1)
+
+vu la loi sur l'organisation scolaire, du 28 mars 1984 ;
 vu la situation de pénurie de maîtres de mathématiques dans l'enseignement
 secondaire;
 sur la proposition du conseiller d'Etat, chef du département de l'Instruction
@@ -56,7 +62,9 @@ l'enseignement secondaire.
 Organisation de la
 formation
 
-Art. 3 1Le département de l'Instruction publique (ci-après: le département),
+1
+
+Art. 3 Le département de l'Instruction publique (ci-après: le département),
 responsable de la formation, se prononce sur l'admissibilité des candidats.
 2
 
@@ -96,7 +104,9 @@ hebdomadaires
 2
 14
 
-2e semestre
+e
+
+2 semestre
 Mathématiques générales I .................................................
 exercices .............................................................................
 
@@ -107,7 +117,7 @@ exercices ......................................................................
 3e et 4e semestres
 Mathématiques générales II ................................................
 exercices .............................................................................
-Probabilités ..........................................................................
+Probabilités .........................................................................
 exercices .............................................................................
 
 Conditions de
@@ -199,20 +209,23 @@ formation. Il n'est pas soumis à l'impôt sur le revenu.
 Dispositions
 particulières
 
-Art. 12 1La formation décrite dans le présent arrêté a un caractère provisoire.
+Art. 12 La formation décrite dans le présent arrêté a un caractère provisoire.
 Le dernier cycle commencera en octobre 1993.
+
+1
+
 2
 
 En fonction des besoins, le département se réserve le droit de limiter le
 nombre de candidats à la formation.
 Recours
 
-Art. 13 1Les décisions prises en application du présent arrêté peuvent faire
+Art. 132) 1Les décisions prises en application du présent arrêté peuvent faire
 l'objet d'un recours au département.
 2
 
 Les décisions du département peuvent elles-mêmes faire l'objet d'un recours
-au Tribunal administratif.
+au Tribunal cantonal.
 Dispositions
 finales
 
@@ -226,5 +239,11 @@ Le présent arrêté entre en vigueur le 19 août 1991.
 
 Il sera inséré au Recueil de la législation neuchâteloise et fera l'objet d'un avis
 dans la Feuille officielle.
+
+2)
+
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 
 3
