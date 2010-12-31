@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "340.01"
 title: "LOI sur l'exécution des condamnations pénales"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/92096/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/92106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18439"
 format: "pdf"
 ---
 
-Adopté le 04.07.2006, entrée en vigueur le 01.01.2007 - Etat au 01.06.2010 (en vigueur)
+Adopté le 04.07.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur l'exécution des condamnations pénales
@@ -111,31 +111,21 @@ Les autorités communales pourvoient, dans les limites de leurs compétences, au
 
 2
 
-Lorsque les amendes qu'elles ont prononcées ne sont pas payées et sont inexécutables par la voie de la poursuite pour
-dettes, les autorités communales saisissent le juge d'application des peines afin qu'il statue sur la peine privative de liberté
-de substitution.
+…
+
 3
 
 Elles peuvent mettre en place une organisation permettant au travail d'intérêt général qu'elles ont ordonné d'être exécuté à
 leur profit.
 Art. 6
-1
-
-Les préfets
 
 2
 
-Les préfets pourvoient, dans les limites de leurs compétences, au recouvrement des amendes et des peines pécuniaires.
-
-2
-
-Lorsque les amendes ou les peines pécuniaires qu'ils ont prononcées ne sont pas payées et sont inexécutables par la voie
-de la poursuite pour dettes, ils saisissent le juge d'application des peines afin qu'il statue sur la peine privative de liberté de
-substitution.
 Art. 7
 1
 2
 
+…
 Le Service pénitentiaire
 
 Le Service pénitentiaire élabore et met en oeuvre une politique pénitentiaire.
@@ -203,10 +193,6 @@ A
 
 Sont définis dans un règlement le statut des condamnés et le régime de détention qui leur est applicable.
 
-340.01
-
-Exécution des peines et des mesures
-
 Chapitre II
 Art. 11
 1
@@ -218,6 +204,9 @@ Le juge d'application des peines
 
 Le juge d'application des peines prend les décisions postérieures à l'entrée en force du jugement pénal.
 
+340.01
+
+Exécution des peines et des mesures
 2
 
 Sont réservées les compétences que le droit fédéral attribue expressément au juge qui a rendu le jugement ou qui connaît
@@ -233,20 +222,29 @@ Il est l'autorité de recours contre les décisions rendues par les autorités a
 peines et des mesures.
 5
 
+A
+
+Dans la mesure prévue par l'article 356 du Code de procédure pénale suisse (ci-après : CPP) , il connaît des oppositions
+contre les ordonnances postérieures à une ordonnance pénale rendues par le Ministère public ou par les autorités
+compétentes en matière de contraventions.
+6
+
 Lorsque la présente loi le prévoit, le juge d'application des peines statue en collège. Le collège est formé de trois juges
 d'application des peines.
-6
+7
 
 L'Office du juge d'application des peines et son activité sont organisés par un règlement adopté par le Tribunal cantonal.
 L'Office du juge d'application des peines peut être associé à l'élaboration de ce règlement. Il est consulté avant l'adoption ou
 la modification de celui-ci.
 Art. 12
 
-Le juge d'instruction, le Tribunal d'arrondissement et le président du Tribunal d'arrondissement
+Le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement
+
+2
 
 1
 
-Le juge d'instruction, le Tribunal d'arrondissement et le président du Tribunal d'arrondissement prennent les décisions
+Le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement prennent les décisions
 postérieures à l'entrée en force du jugement pénal qui, aux termes du droit fédéral, relèvent expressément de la compétence
 du juge qui a rendu le jugement ou qui connaît de la commission d'une nouvelle infraction.
 2
@@ -305,28 +303,23 @@ Un règlement désigne l'entité publique ou privée fonctionnant comme autorit�
 ainsi que son fonctionnement.
 Art. 14a
 1
+2
 
 Subventionnement
 
-3
-
 L'Etat subventionne l'autorité de probation.
-
-340.01
-
-L.exécution des condamnations pénales
-
-2
 
 La subvention correspond à la différence entre les charges reconnues indispensables par l'Etat que l'autorité de probation
 supporte pour accomplir les tâches lui incombant en vertu de la présente loi et les ressources propres dont cette autorité
 dispose.
+
+340.01
 Art. 14b
 1
 
-Forme et compétence
+L.exécution des condamnations pénales
 
-3
+Forme et compétence
 
 La subvention est octroyée par convention ou, à défaut d'accord, par décision.
 
@@ -341,8 +334,6 @@ Art. 14c
 
 Conditions et durée
 
-3
-
 A l'appui de sa demande de subvention, l'autorité de probation présente un budget analytique.
 
 2
@@ -356,8 +347,6 @@ La subvention est accordée pour une période d'un an. Elle peut être renouvel�
 Art. 14d
 
 Contrôle
-
-3
 
 1
 
@@ -376,8 +365,6 @@ L'autorité de probation est tenue de fournir toutes informations utiles à cet 
 Art. 14e
 
 Révocation
-
-3
 
 1
 
@@ -410,8 +397,6 @@ Sa composition, son organisation et son fonctionnement sont précisés dans un r
 Art. 16
 
 Le Comité des visiteurs
-
-3
 
 1
 
@@ -592,10 +577,10 @@ forme de travail et de logement externe;
  saisir l'autorité compétente de la levée de la mesure (art. 62b, al. 1 CP);
  proposer d'interrompre l'exécution de la mesure (art. 92 CP).
 
+340.01
+
 Exécution des peines et des mesures
 3
-
-340.01
 
 Dans le cas où le condamné fait l'objet d'un internement, l'Office d'exécution des peines est compétent notamment pour :
  désigner l'établissement dans lequel le condamné sera placé (art. 64, al. 4 CP);
@@ -622,8 +607,17 @@ ou de son contenu (art. 67a, al. 3 CP);
 
 L'Office d'exécution des peines exerce les compétences décrites aux lettres e) à j) de l'alinéa 1, e) à h) de l'alinéa 2, d) et e)
 de l'alinéa 3 ainsi qu'à l'alinéa 5 du présent article en adressant à l'autorité judiciaire compétente un rapport écrit.
+Art. 21a
+1
+
+2
+
+L'Office d'exécution des peines examine d'office si la peine est prescrite.
+
 Art. 22
 1
+
+De la prescription de la peine
 
 De la libération conditionnelle
 
@@ -781,8 +775,9 @@ lorsqu'un internement a été ordonné à l'endroit dudit condamné, le collège
 compétent pour prendre une quelconque décision relative à la libération conditionnelle.
 3
 
-La procédure applicable devant le juge d'application des peines et le collège des juges d'application des peines est réglée
-par le code de procédure pénale.
+La procédure applicable devant le juge d'application des peines et le collège des juges d'application des peines est régie
+B
+par le CPP et notamment ses articles 364 et 365.
 Art. 27
 
 En tant que juge de la peine privative de liberté de substitution
@@ -791,20 +786,23 @@ En tant que juge de la peine privative de liberté de substitution
 
 1
 
-Le juge d'application des peines est compétent pour statuer sur la peine privative de liberté de substitution lorsque
-l'amende ou la peine pécuniaire est restée impayée et qu'elle est inexécutable par la voie de la poursuite pour dettes.
+Le juge d'application des peines est compétent pour statuer sur la peine privative de liberté de substitution, lorsque
+l'amende ou la peine pécuniaire a été prononcée par un tribunal.
 2
 
-Il est saisi d'office lorsque la peine a été prononcée par une autorité administrative ; il est saisi sur requête du condamné
-lorsque la peine a été prononcée par un juge.
+A
+
+Il connaît des oppositions aux ordonnances pénales rendues en application de l'article 36, alinéa 3 CP par le Ministère
+public ou l'autorité compétente en matière de contraventions.
 3
 
-Il appartient au juge d'application des peines saisi de déterminer si le défaut de paiement de l'amende ou de la peine
-pécuniaire est ou non consécutif à une faute du condamné, et à faire usage, dans l'hypothèse où cette absence de paiement
-n'est pas imputable à ce dernier, des facultés que lui confère l'article 36, alinéa 3 CP.
+…
+
 4
 
-La procédure applicable devant le juge d'application des peines est réglée par le code de procédure pénale.
+B
+
+La procédure applicable devant le juge d'application des peines est réglée par les articles 364 et suivants CPP .
 
 Art. 28
 
@@ -870,13 +868,17 @@ Dans le cadre de l'exécution de l'interdiction d'exercer une profession, le jug
 ordonner la levée de l'interdiction, de même que pour limiter sa durée ou son contenu (art. 67a, al. 3 à 5 CP).
 7
 
-8
-
 S'agissant de l'exécution d'une peine assortie du sursis, le juge d'application des peines est compétent notamment pour :
  prolonger le délai d'épreuve, lever l'assistance de probation ou en ordonner une nouvelle, modifier les règles de
 conduite imposées, les révoquer ou en imposer de nouvelles (art. 95, al. 4 CP);
  ordonner la révocation du sursis (art. 95, al. 5 CP).
-La procédure applicable devant le juge d'application des peines est réglée par le code de procédure pénale.
+
+8
+
+B
+
+La procédure applicable devant le juge d'application des peines est réglée par le CPP et notamment ses articles 364 et
+suivants.
 
 Chapitre V
 Art. 29
@@ -889,13 +891,14 @@ De l'exécution des peines privatives de liberté
 
 1
 
-Lors de l'exécution d'une peine privative de liberté, le juge d'instruction, le Tribunal d'arrondissement et le président du
-Tribunal d'arrondissement sont compétents pour :
+Lors de l'exécution d'une peine privative de liberté, le Ministère public, le tribunal d'arrondissement et le président du
+tribunal d'arrondissement sont compétents pour :
 
 
 
 
 
+2
 
 ordonner la réintégration du condamné qui a commis un crime ou un délit durant le délai d'épreuve assortissant
 A
@@ -908,24 +911,24 @@ prolonger le délai d'épreuve, lever l'assistance de probation ou en imposer un
 conduite imposées, les révoquer ou en imposer de nouvelles (art. 95, al. 4 CP) ;
 ordonner la réintégration du condamné dans l'exécution de la peine (art. 95, al. 5 CP).
 
-2
-
-La procédure applicable devant le juge d'instruction, le Tribunal d'arrondissement et le président du Tribunal
-d'arrondissement est réglée par le code de procédure pénale.
-Art. 30
-1
-
-De l'exécution des mesures
-
-2
-
-Dans le cas où un traitement ambulatoire a été ordonné à l'endroit d'un condamné, le juge d'instruction, le Tribunal
-d'arrondissement et le président du Tribunal d'arrondissement sont compétents pour :
+La procédure applicable devant le Ministère public, le tribunal d'arrondissement, le président du tribunal d'arrondissement
+B
+et le juge d'application des peines est réglée par le CPP et notamment ses articles 364 et suivants.
 
 340.01
 
 Exécution des peines et des mesures
 
+Art. 30
+
+De l'exécution des mesures
+
+2
+
+1
+
+Dans le cas où un traitement ambulatoire a été ordonné à l'endroit d'un condamné, le Ministère public, le tribunal
+d'arrondissement et le président du tribunal d'arrondissement sont compétents pour :
 
 
 
@@ -960,8 +963,9 @@ de sa peine (art. 64, al. 3 CP);
  ordonner un traitement institutionnel en lieu et place de l'internement (art. 65 CP).
 4
 
-La procédure applicable devant le juge d'instruction, le Tribunal d'arrondissement et le président du Tribunal
-d'arrondissement est réglée par le code de procédure pénale.
+La procédure applicable devant le Ministère public, le tribunal d'arrondissement, le président du tribunal d'arrondissement
+B
+et le juge d'application des peines est réglée par le CPP .
 Art. 31
 
 De l'exécution des peines prononcées avec sursis
@@ -970,8 +974,8 @@ De l'exécution des peines prononcées avec sursis
 
 1
 
-Dans le cadre de l'exécution d'une peine assortie du sursis, le juge d'instruction, le Tribunal d'arrondissement et le
-président du Tribunal d'arrondissement sont compétents pour :
+Dans le cadre de l'exécution d'une peine assortie du sursis, le Ministère public, le tribunal d'arrondissement et le président
+du tribunal d'arrondissement sont compétents pour :
 
 
 
@@ -989,9 +993,9 @@ prolonger le délai d'épreuve, lever l'assistance de probation ou en imposer un
 conduite imposées, les révoquer ou en imposer de nouvelles (art. 95, al. 4 CP) ;
 ordonner la révocation du sursis (art. 95, al. 5 CP).
 
-La procédure applicable devant le juge d'instruction, le Tribunal d'arrondissement et le président du Tribunal
+La procédure applicable devant le Ministère public, le tribunal d'arrondissement et le président du tribunal
 B
-d'arrondissement est réglée par le code de procédure pénale .
+d'arrondissement est réglée par le CPP .
 
 340.01
 
@@ -1077,8 +1081,8 @@ Des décisions susceptibles de recours
 1
 
 Les décisions rendues par l'Office d'exécution des peines et les établissements pénitentiaires, ainsi que celles rendues sur
-recours par le Service pénitentiaire en matière de sanctions disciplinaires au-delà de vingt jours peuvent faire l'objet d'un
-recours auprès du juge d'application des peines.
+recours par le Service pénitentiaire en matière de sanctions disciplinaires peuvent faire l'objet d'un recours auprès du juge
+d'application des peines.
 Art. 37
 1
 
@@ -1088,10 +1092,9 @@ Des règles de procédure
 
 Le recours s'exerce par écrit dans les trente jours dès la notification de la décision attaquée.
 
-Exécution des peines et des mesures
-
 340.01
 
+Exécution des peines et des mesures
 2
 
 Les articles 3, 9 à 12, 18, 19, 20, alinéa 1, 21, 26, 27, alinéa 3, 29, 30, 34, 47, alinéas 2 et 3, 49, alinéa 1, 51, 55, 56,
@@ -1100,35 +1103,43 @@ alinéa 2, 57, 63, 74, 75, 78, 79, alinéa 1, 80, 81, 86 et 89 à 91 de la loi s
 analogie.
 3
 
-Le juge d'application des peines statue en tant que dernière instance cantonale.
+…
 
 Chapitre III
 Art. 38
 
-Auprès de la cour de cassation du Tribunal cantonal
+Auprès de la Chambre des recours pénale
 
 Des décisions susceptibles de recours
 
-1
-
-Les décisions rendues par le juge d'application des peines, à l'exception de celles rendues sur recours, et par le collège des
-juges d'application des peines, ainsi que les décisions rendues postérieurement au jugement par le juge d'instruction, le
-Tribunal d'arrondissement et le président du Tribunal d'arrondissement peuvent faire l'objet d'un recours auprès de la cour
-de cassation.
 2
 
-Dans les cas visés aux articles 26, 27, 28, alinéa 2, lettre a), alinéa 3, lettres b) à e), alinéa 4, lettres a), c), d), e), g) et h),
-alinéas 5, 6 et 7, 29, alinéa 1, 30, alinéas 1 et 3 et 31, alinéa 1 de la présente loi, le droit de recours appartient, outre au
-condamné, au Ministère public.
-Art. 39
+2
+
 1
 
-Des règles de procédure
+Les décisions rendues par le juge d'application des peines et par le collège des juges d'application des peines, ainsi que les
+décisions judiciaires indépendantes rendues postérieurement au jugement par le tribunal d'arrondissement et le président du
+tribunal d'arrondissement peuvent faire l'objet d'un recours auprès de la Chambre des recours pénale.
+2
 
-La procédure applicable devant la cour de cassation est réglée par le code de procédure pénale.
+A
+
+La procédure est régie par les dispositions prévues aux articles 393 et suivants du CPP .
+
+3
+
+En matière de sanctions disciplinaires, les motifs de recours sont limités à ceux fixés aux articles 95 et 97 de la loi fédérale
+B
+du 17 juin 2005 sur le Tribunal fédéral (LTF) .
+Art. 39
+
+2
 
 TITRE V
 Art. 40
+
+…
 
 DISPOSITIONS FINALES
 Abrogation
@@ -1152,12 +1163,12 @@ Tableau des modifications ( LEP )
 340.01
 
 en vigueur
-Etat au 01.06.2010
+Etat au 01.01.2011
 
 Loi sur l'exécution des condamnations pénales (LEP)
 du 04.07.2006
 EMPL :
-20.06.2006 am 1266
+20.06.2006 am 1349
 
 (RA/FAO 25.07.2006)
 
@@ -1312,9 +1323,13 @@ Art.
 
 Alinéa(s)
 
+En vigueur le
+
 1bis
 
-En vigueur le
+340.01-04
+
+modif. en
 
 Etat
 Introduction
@@ -1324,11 +1339,40 @@ Introduction
 Introduction
 Introduction
 
+(RA/FAO 21.02.2012)
+
 historique
 historique
 historique
 historique
 historique
+historique
+
+ev le 01.07.2012
+
+(RA/FAO 27.04.2012)
+
+bloc le 07.02.2012
+Actes liés
+Art.
+16
+
+Alinéa(s)
+1bis
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+16
+
+1,2-4
+
+Abrogation
+
 historique
 
 Tableau des commentaires (LEP)
@@ -1367,7 +1411,8 @@ Art. 11
 
 lien vers article
 
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 
 Art. 14b
 
@@ -1391,7 +1436,8 @@ Art. 16
 
 lien vers article
 
-Comm. A : Loi du 11.09.2007 sur la protection des données personnelles ( RSV 172.65)
+Comm. A : Il s'agit en fait de la loi du 11.09.2007 sur la protection des données personnelles (
+RSV 172.65)
 
 Art. 17
 
@@ -1452,43 +1498,48 @@ Art. 26
 lien vers article
 
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 
 Art. 27
 
 lien vers article
 
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 
 Art. 28
 
 lien vers article
 
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 
 Art. 29
 
 lien vers article
 
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 
 Art. 30
 
 lien vers article
 
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 
 Art. 31
 
 lien vers article
 
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-
-Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 
 Art. 32
 
@@ -1512,5 +1563,6 @@ Art. 38
 
 lien vers article
 
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 Comm. B : Actuellement loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
