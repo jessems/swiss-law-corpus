@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04"
 title: "Loi sur l'aide sociale individuelle"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/179020/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179021/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31759"
 format: "pdf"
 ---
@@ -386,7 +386,8 @@ Art. 51 Opposition
 2 Les décisions sur opposition doivent être rendues dans un délai de 60 jours. Elles sont écrites et motivées. Elles mentionnent le délai de recours et l'autorité auprès de laquelle il peut
 être formé recours.
 Art. 52 Recours
-Les décisions sur opposition de la direction de l'Hospice général peuvent faire l'objet d'un recours au Tribunal administratif dans un délai de 30 jours à partir de leur notification.
+Les décisions sur opposition de la direction de l'Hospice général peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (5) dans un délai de 30 jours à partir
+de leur notification.
 Art. 53 Force exécutoire
 Est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, toute décision de l'Hospice général ou d'une
 autorité de recours quand elle n'est plus ou pas susceptible d'opposition ou de recours.
@@ -442,9 +443,14 @@ Entrée en vigueur
 01.03.2009
 01.07.2009
 
+01.01.2011
+
+01.01.2011
+
 Modifications :
 1. n. : 4/4; a. : 5°cons.
 2. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 3. n. : 10/4; n.t. : 10/2, 10/3
 4. n. : (d. : 21/3 >> 21/4) 21/3;
 n.t. : 22, 25 (note), 25/1
+5. n.t. : rectification selon 7C/1, B 2 05 (52)
