@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/818"
 title: "Verordnung vom 14. November 2007 über Sömmerungsbeiträge (Sömmerungsbeitragsverordnung, SöBV)"
 short: "SöBV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.133
 
 (Sömmerungsbeitragsverordnung, SöBV)
-vom 14. November 2007 (Stand am 1. Januar 2010)
+vom 14. November 2007 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 77 Absätze 2 und 3, 168, 170 Absatz 3 und 177 Absatz 1
@@ -347,7 +347,7 @@ Anpassung des Normalbesatzes
 schaftsweidebetriebs an, wenn:
 a.
 
-der Gesuchssteller oder die Gesuchstellerin einen Bewirtschaftungsplan einreicht, der einen höheren Besatz rechtfertigt;
+der Gesuchsteller oder die Gesuchstellerin einen Bewirtschaftungsplan einreicht, der einen höheren Besatz rechtfertigt;
 
 b.
 
@@ -524,10 +524,6 @@ Zufuhr von Futter
 50 kg Dürrfutter oder 140 kg Silage pro NST und Sömmerungsperiode zugeführt
 werden.
 
-2 Für gemolkene Kühe, Milchziegen und Milchschafe ist zusätzlich die Zufuhr von
-
-100 kg Dürrfutter und 100 kg Kraftfutter pro NST und Sömmerungsperiode zulässig.
-
 3
 
 SR 814.81
@@ -538,6 +534,9 @@ SR 814.81
 
 Landwirtschaft
 
+2 Für gemolkene Kühe, Milchziegen und Milchschafe ist zusätzlich die Zufuhr von
+
+100 kg Dürrfutter und 100 kg Kraftfutter pro NST und Sömmerungsperiode zulässig.
 3 Schweinen darf Kraftfutter nur als Ergänzung der alpeigenen Milchnebenprodukte
 
 verfüttert werden.
@@ -566,7 +565,28 @@ Gesuch
 1 Die Sömmerungsbeiträge werden auf Gesuch hin ausgerichtet. Das Gesuch ist
 
 jährlich bis zum 31. Juli bei der vom Wohnsitzkanton bezeichneten Behörde einzureichen.
+1bis Der Kanton bestimmt:
+
+a.
+
+ob das Gesuch in Papierform oder über Internet einzureichen ist;
+
+b.
+
+welche Formulare zu unterzeichnen sind;
+
+c.
+
+ob Gesuche, die über Internet eingereicht werden, mit einer qualifizierten
+elektronischen Signatur nach Artikel 2 Buchstabe c des Bundesgesetzes vom
+19. Dezember 20034 über die elektronische Signatur versehen werden können.5
+
 2 Das Gesuch muss folgende Angaben enthalten:
+
+4
+5
+
+8
 
 a.
 
@@ -580,13 +600,21 @@ c.
 
 das voraussichtliche Abfahrtsdatum;
 
+SR 943.03
+Eingefügt durch Ziff. II 1 der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5855).
+
+Sömmerungsbeitragsverordnung
+
 d.
 
 allfällige Veränderungen bei der nutzbaren Weidefläche;
 
 e.
 
-die Bestätigung der Richtigkeit der Angaben durch die zuständige Gemeindekontrollstelle.
+…6
+
+910.133
 
 3 Für die Sömmerungs- und die Hirtenbetriebe sind die Verhältnisse am 25. Juli
 
@@ -598,18 +626,13 @@ Behandlung des Gesuchs
 Der Kanton überprüft die Beitragsberechtigung, berechnet die Sömmerungsbeiträge
 und eröffnet diese den Beitragsberechtigten.
 Art. 22
-1 Der
 
 Auszahlung der Beiträge
 
+1 Der
+
 Kanton zahlt den Beitragsberechtigten die Sömmerungsbeiträge bis zum
 31. Dezember des Beitragsjahres aus.
-
-8
-
-Sömmerungsbeitragsverordnung
-
-910.133
 
 2 Bilden die Beitragsberechtigten Alpkorporationen oder Alpgenossenschaften, so
 
@@ -647,6 +670,17 @@ Kanton erstellt ein nach Gemeinden geordnetes Verzeichnis, woraus der
 Standort der Betriebe, die Bewirtschafter und Bewirtschafterinnen, die Normalstösse, aufgegliedert nach gemolkenen Tieren, übrigen Tieren, Schafen und der
 entsprechenden Sömmerungsdauer hervorgehen.
 
+6
+
+Aufgehoben durch Ziff. II 1 der V vom 27. Okt. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5855).
+
+9
+
+910.133
+
+Landwirtschaft
+
 6. Abschnitt: Kontrolle
 Art. 24
 1 Der Kanton kann für den Vollzug Organisationen beiziehen, die für eine sach-
@@ -662,16 +696,9 @@ und stellt die Daten den Kantonen und dem BLW jeweils bis am 15. August des
 Beitragsjahres zu Kontrollzwecken zur Verfügung. Das BLW legt den Inhalt der
 Daten in Zusammenarbeit mit dem Betreiber der Tierverkehr-Datenbank und den
 Kantonen fest.
-
-9
-
-910.133
-
-Landwirtschaft
-
 4 Für die Kontrolle sind die Bestimmungen der Inspektionskoordinationsverordnung
 
-vom 14. November 20074 massgebend.
+vom 14. November 20077 massgebend.
 
 7. Abschnitt: Verwaltungssanktionen und Eröffnung von Verfügungen
 Art. 25
@@ -681,6 +708,16 @@ Kürzung oder Verweigerung der Beiträge
 1 Der Kanton kürzt oder verweigert den Beitrag, wenn der Gesuchsteller oder die
 
 Gesuchstellerin:
+
+7
+8
+9
+10
+11
+12
+
+10
+
 a.
 
 vorsätzlich oder fahrlässig falsche Angaben macht;
@@ -696,7 +733,7 @@ das Beitragsgesuch nicht rechtzeitig einreicht;
 d.
 
 die Dokumente über den Tierverkehr nach der TVD-Verordnung vom
-23. November 20055 nicht vorlegen kann;
+23. November 20058 nicht vorlegen kann;
 
 e.
 
@@ -707,11 +744,21 @@ teilweise einhält;
 f.
 
 landwirtschaftsrelevante Vorschriften des Waldgesetzes vom 4. Oktober
-19916, des Gewässerschutzgesetzes vom 24. Januar 19917, des Umweltschutzgesetzes vom 7. Oktober 19838, des Bundesgesetzes vom 1. Juli 19669
-über den Natur- und Heimatschutz oder des Tierschutzgesetzes vom 9. März
-197810 nicht einhält und die Nichteinhaltung dieser Vorschriften mit einem
-rechtskräftigen Entscheid festgestellt worden sind;
+19919, des Gewässerschutzgesetzes vom 24. Januar 199110, des Umweltschutzgesetzes vom 7. Oktober 198311, des Bundesgesetzes vom 1. Juli
+196612 über den Natur- und Heimatschutz oder des Tierschutzgesetzes vom
+SR 910.15
+SR 916.404
+SR 921.0
+SR 814.20
+SR 814.01
+SR 451
 
+Sömmerungsbeitragsverordnung
+
+910.133
+
+9. März 197813 nicht einhält und die Nichteinhaltung dieser Vorschriften mit
+einem rechtskräftigen Entscheid festgestellt worden sind;
 g.
 
 allfällige kantonale oder kommunale Vorschriften für eine nachhaltige Bewirtschaftung verletzt.
@@ -723,32 +770,7 @@ die Gewährung von Beiträgen während höchstens fünf Jahren verweigern.
 4 Zu Unrecht ausgerichtete Beiträge müssen nach Artikel 171 LwG zurückerstattet
 
 werden.
-
-4
-5
-6
-7
-8
-9
-10
-
-10
-
-SR 910.15
-SR 916.404
-SR 921.0
-SR 814.20
-SR 814.01
-SR 451
-[AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
-2003 4181, 2006 2197 Anhang Ziff. 45. AS 2008 2965 Art. 43]. Siehe heute: das BG vom
-16. Dez. 2005 (SR 455).
-
-Sömmerungsbeitragsverordnung
-
 Art. 26
-
-910.133
 
 Höhere Gewalt
 
@@ -801,6 +823,17 @@ Eröffnung von Verfügungen
 
 Der Kanton eröffnet dem BLW die Beschwerdeentscheide. Beitragsverfügungen
 stellt er auf Verlangen zu.
+13
+
+[AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
+2003 4181, 2006 2197 Anhang Ziff. 45. AS 2008 2965 Art. 43]. Siehe heute: das BG vom
+16. Dez. 2005 (SR 455).
+
+11
+
+910.133
+
+Landwirtschaft
 
 8. Abschnitt: Schlussbestimmungen
 Art. 28
@@ -816,42 +849,34 @@ Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. März 200011 über Sömmerungsbeiträge wird aufgehoben.
-
-11
-
-[AS 2000 1105, 2002 1140, 2005 2695 Ziff. II 17]
-
-11
-
-910.133
+Die Verordnung vom 29. März 200014 über Sömmerungsbeiträge wird aufgehoben.
 Art. 30
-
-Landwirtschaft
 
 Änderung bisherigen Rechts
 
-…12
+…15
 Art. 31
 
 Übergangsbestimmung
 
-Der aufgrund der Sömmerungsbeitragsverordnung vom 29. März 200013 festgelegte
+Der aufgrund der Sömmerungsbeitragsverordnung vom 29. März 200016 festgelegte
 Normalbesatz gilt, solange keine Anpassung nach Artikel 9 erfolgt.
-Art. 31a14
+Art. 31a17
 Art. 32
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-12
-13
 14
+15
+16
+17
 
 12
 
-Die Änderungen können unter AS 2007 6139 konsultiert werden.
+[AS 2000 1105, 2002 1140, 2005 2695 Ziff. II 17]
+Die Änderung kann unter AS 2007 6139 konsultiert werden.
 [AS 2000 1105, 2002 1140, 2005 2695 Ziff. II 17]
 Eingefügt durch Ziff. II 1 der V vom 25. Juni 2008 (AS 2008 3777). Aufgehoben durch
 Ziff. II 1 der V vom 6. Mai 2009, mit Wirkung seit 1. Jan. 2009 (AS 2009 2575).
