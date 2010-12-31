@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/84875/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/84877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Fr. 250 000.-- verursachen, sind vom Nachweis der energetischen Anforderungen be
 (Stand April 2009) angepasst.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -174,7 +174,7 @@ Die Anforderungen gemäss Absatz 1 gelten nicht für Kühlräume mit weniger als
 höchstens 0.15 W/m2K einhalten.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 3
 
@@ -288,7 +288,7 @@ regeln.
 
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 5
 
@@ -322,21 +322,21 @@ abweichenden Nutzungen oder Betriebszeiten sind mit Einrichtungen auszurüsten, 
 4
 Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche,
 2 m/s und im massgebenden Strang der Kanäle folgende Werte nicht überschreiten:
-3 m/s,
 bis
 1000 m3/h
-4 m/s,
+3 m/s,
 bis
 2000 m3/h
+4 m/s,
 bis
 4000 m3/h
 5 m/s,
-6 m/s,
 bis
 10 000 m3/h
-7 m/s.
+6 m/s,
 über
 10 000 m3/h
+7 m/s.
 5
 Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten
 Energieverbrauchsrechnung nachgewiesen wird, dass:
@@ -415,7 +415,7 @@ b) die den Minergie-Standard einhalten.
 Gebäudeenergieausweis
 
 Hauseigentümer können die Gesamtenergieeffizienz ihres Gebäudes zu Informationszwecken mit dem Gebäudeenergieausweis der Kantone (GEAK) darstellen.
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 7
 
@@ -466,6 +466,7 @@ Der Regierungsrat kann die Gesuchsprüfung Dritten übertragen.
 Beitragsarten
 a) Erneuerbare Energie und Abwärme
 
+1
 Der Kanton fördert die Umstellung bestehender, mit nichterneuerbaren Energien betriebene Wärmeerzeugungsanlagen auf erneuerbare Energie oder Abwärme und die Nutzung erneuerbarer Energien bei bestehenden Warmwasserzeugungsanlagen mit einem Pauschalbeitrag gemäss Anhang 11.
 2
 Die Anlagen müssen dem Stand der Technik entsprechen. Für Heizungsanlagen
@@ -475,7 +476,6 @@ Pro Gebäude wird ein Förderbeitrag von maximal Fr. 20 000.-- gewährt.
 4
 Der Regierungsrat kann im Einzelfall Beiträge für andere Massnahmen im
 Sinne von § 14 Abs. 1 des Gesetzes sprechen.
-1
 
 8
 
@@ -534,7 +534,7 @@ Aufhebung bisherigen Rechts
 
 Die Vollzugsverordnung zur Verordnung über das Energiesparen bei Bauten und
 Anlagen vom 1. April 20033 wird aufgehoben.
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 9
 
@@ -717,7 +717,7 @@ Bauteil gegen Bauteil
 opake Bauteile
 Dach, Decke,
 Wand, Boden
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 Aussenklima oder
 weniger als 2 m im
@@ -877,7 +877,7 @@ ganzjährig (z.B. Pelletheizung).
 6) Wärmepumpe mit Erdsonde oder Wasser:
 - Elektrisch angetriebene Sole-Wasser-Wärmepumpe mit Erdwärmesonde oder Wasser-Wasser-Wärmepumpe mit Grund- oder Oberflächenwasser als Wärmequelle, für Heizung und Wassererwärmung
 ganzjährig.
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 13
 
@@ -1024,7 +1024,7 @@ Temperaturdifferenz in K im Auslegungsfall
 Dämmstärke in mm
 bei λ > 0,03 W/mK bis λ ≤ 0,05 W/mK
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 5
 
@@ -1041,24 +1041,32 @@ SRSZ 1.2.2011
 15
 
 420.111
-Anhang 11
+Anhang 11 5
 
 Förderbeiträge erneuerbare Energie und Abwärme gemäss § 32
 Solarthermische Anlagen (Sonnenkollektoren)
-Fr. 2000.-- Grundpauschale
-+ Fr. 200.--/m2 für Flachkollektoren
-+ Fr. 260.--/m2 für Röhrenkollektoren
+Fr. 2 000.-- Grundpauschale
++ Fr. 200.-- /m2 für Flachkollektoren
++ Fr. 260.-- /m2 für Röhrenkollektoren
 Beitragberechtigt ist die Neuinstallation von Sonnenkollektorenanlagen in bestehenden Gebäuden für Warmwasser oder für Warmwasser und Heizungsunterstützung. Gebäude gelten als bestehend, wenn sie mindestens 5 Jahre alt sind (ab
 Datum rechtskräftige Baubewilligung).
 Holzheizungen
 Fr. 2000.-- Grundpauschale
-+ Fr. 30.--/m2 beheizte Energiebezugsfläche (EBF)
++ Fr. 20.-- /m2 beheizte Energiebezugsfläche (EBF)
 Energie aus Umgebungswärme oder Abwärme (Wärmepumpen)
+Erdsonden- und Grundwasserwärmepumpen
 Fr. 2000.-- Grundpauschale
-+ Fr. 20.--/m2 beheizte Energiebezugsfläche (EBF)
++ Fr. 10.-- /m2 beheizte Energiebezugsfläche (EBF)
+Luft-Wasserwärmepumpen für EFH/DEFH oder Gewerbebauten bis maximal
+200 m2
+EBF
+Fr. 1500.-- Grundpauschale
+Luft-Wasserwärmepumpen für MFH oder Gewerbebauten mit mehr als 200 m2
+EBF
+Fr. 2500.-- Grundpauschale
 Fernwärme
 Fr. 2000.-- Grundpauschale
-+ Fr. 20.--/m2 beheizte Energiebezugsfläche (EBF)
++ Fr. 10.--/m2 beheizte Energiebezugsfläche (EBF)
 Anhang 12
 
 Förderbeiträge Energieberatung gemäss § 33
@@ -1066,21 +1074,30 @@ Gebäude-Analysen und Gebäudeenergieausweis (GEAK)
 Beitrag an die Energieberatung mit Bericht und Begehung vor Ort:
 Alle Gebäudekategorien
 Fr. 300.-Bei gleichzeitiger Erstellung eines GEAK (GEAK plus)
-Fr. 500.-Inhalt Bericht:
+Fr. 500.-16
+
+420.111
+Inhalt Bericht:
 Erfassung Ist-Zustand (Gebäudehülle + Haustechnik), energetische
 Einstufung Gebäude (wahlweise GEAK);
 Aufzeigen der Energieeinsparpotenziale mit den entsprechenden Sanierungsmassnahmen;
 Priorisierung der Sanierungsmassnahmen;
 Information über Fördermöglichkeiten und Förderbeiträge;
 Empfehlung zum weiteren Vorgehen.
+
 1
 
-GS 22-94.
+GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128).
 SRSZ 420.100.
 3
 SRSZ 420.111.
 4
-Abl 2010 443.
+Abl 2010 443. Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2720) in
+Kraft getreten.
+5
+Fassung vom 7. Dezember 2010.
 2
 
-16
+SRSZ 1.1.2015
+
+17
