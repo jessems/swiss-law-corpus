@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.101"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59291/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11222"
 format: "pdf"
 ---
@@ -19,11 +19,13 @@ de la loi d'introduction de la loi fédérale sur le travail
 dans l'industrie, l'artisanat et le commerce
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13
-mars 19641), (appelée ci-après: loi fédérale) et ses ordonnances d'application;
+1)
+mars 1964 , (appelée ci-après: loi fédérale) et ses ordonnances d'application;
 vu la loi cantonale d'introduction de la loi fédérale sur le travail dans l'industrie,
 l'artisanat et le commerce, du 22 février 19662);
 sur la proposition du conseiller d'Etat, chef du département de l'Industrie,
@@ -116,11 +118,7 @@ doivent être adressées au service.
 L'autorisation est délivrée par le service après consultation de l'Inspection
 fédérale du travail; un double de cette décision est communiqué au Conseil
 communal, à la Suva et à l'Inspection fédérale du travail.
-3
 
-Tant et aussi longtemps que cette décision n'a pas été prise, aucun permis
-d'occupation ne peut être délivré par le Conseil communal, en vertu de la
-législation cantonale sur les constructions.
 7)
 
 Teneur selon A du 8 octobre 1990 (RLN XV 184) et A du 24 mai 2006 (FO 2006 N° 39)
@@ -134,13 +132,20 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 2
 
 811.101
+3
+
+Tant et aussi longtemps que cette décision n'a pas été prise, aucun permis
+d'occupation ne peut être délivré par le Conseil communal, en vertu de la
+législation cantonale sur les constructions.
+
 IV. Installations des entreprises non industrielles
 Art. 711) 1Toute demande de permis de construction formulée par une
 entreprise non industrielle qui est assujettie à la loi fédérale doit être transmise
 pour préavis au service:
 a) par le Conseil communal si ce dernier a été dispensé par le Conseil d'Etat
 de la procédure d'approbation des plans par la loi cantonale sur les
-constructions, du 12 février 195712);
+12)
+constructions, du 12 février 1957 ;
 b) par le Département de la gestion du territoire, dans les autres cas.
 2
 
@@ -150,7 +155,12 @@ remarques formulées par le service feront partie intégrante du permis de
 construire délivré par le Conseil communal.
 
 V. Emploi de jeunes gens âgés de moins de 15 ans
-Art. 813) 1Les entreprises soumises à la loi fédérale ne peuvent employer des
+13)
+
+1
+
+Art. 8
+Les entreprises soumises à la loi fédérale ne peuvent employer des
 jeunes gens ou des jeunes filles âgés de moins de quinze ans sans
 l'autorisation du service.
 2
@@ -172,14 +182,14 @@ Art. 1015) 1Les décisions du service peuvent faire l'objet d'un recours au
 Département de l'économie.
 2
 
-Les décisions du Département de l'économie peuvent faire l'objet d'un recours
-au Tribunal administratif.
+Les décisions du Département de l'économie peuvent faire l'objet d'un
+recours au Tribunal cantonal.
 3
 
 La loi sur la procédure et la juridiction administratives est applicable sous
 réserve de l'article 56 de la loi fédérale sur le travail dans l'industrie, l'artisanat
-et le commerce16).
-
+16)
+et le commerce .
 11)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
@@ -189,16 +199,19 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 14)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 15)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-16)
-RS 822.11
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 12)
 
 3
 
 811.101
+
 VIII. Emoluments
-Art. 1117)
+17)
+
+Art. 11
 
 1
 
@@ -218,8 +231,8 @@ Fr.
 approbation des plans de construction ou de
 transformation d'une entreprise industrielle
 (les expertises techniques, les examens
-supplémentaires sont en principe facturés en
-sus) .................................................................
+supplémentaires sont en principe facturés
+en sus) ..........................................................
 
 de
 
@@ -230,7 +243,7 @@ de
 autorisation d'exploiter une entreprise
 industrielle (si plusieurs inspections sont
 nécessaires, l'émolument peut être majoré
-en conséquence) ............................................
+en conséquence) ..........................................
 
 de
 
@@ -239,7 +252,7 @@ de
 600.–
 
 autorisation de prolonger la durée du travail
-et d'observer un horaire spécial .....................
+et d'observer un horaire spécial ....................
 
 de
 
@@ -248,7 +261,7 @@ de
 200.–
 
 autorisation d'installer et d'exploiter des
-récipients soumis au contrôle obligatoire .......
+récipients soumis au contrôle obligatoire ......
 
 de
 
@@ -258,7 +271,7 @@ de
 
 autres cas, expertises, préparation de
 dossiers, selon l'importance des travaux
-demandés .......................................................
+demandés .....................................................
 
 de
 
@@ -282,18 +295,23 @@ Art. 1319)
 
 3. Texte abrogé
 Art. 14 Le règlement d'exécution de la loi fédérale sur le travail dans
-l'industrie, l'artisanat et le commerce, du 22 avril 196620), est abrogé.
+20)
+l'industrie, l'artisanat et le commerce, du 22 avril 1966 , est abrogé.
 
 4. Exécution
-Art. 1521) 1Le Département de l'économie est chargé de l'application du
+21)
+
+1
+
+Art. 15
+Le Département de l'économie est chargé de l'application du
 présent règlement, qui entre en vigueur le 1er avril 1983.
-2
+16)
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-17)
-
-Teneur selon A du 1er février 1999 (FO 1999 N° 10)
+RS 822.11
+er
+Teneur selon A du 1 février 1999 (FO 1999 N° 10)
+18)
 Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
 19)
 Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
@@ -301,6 +319,14 @@ Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
 RLN III 706
 21)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-18)
+17)
 
 4
+
+811.101
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+5
