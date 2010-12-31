@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.22"
 title: "Verordnung des Grossen Rates über die Besoldung des Staatspersonals"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/91363/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/91365/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18370"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Regierungsrates
 
 2004.
 
-1/2009
+1/2011
 
 1
 
@@ -112,7 +112,7 @@ Die Besoldung des Staatspersonals besteht aus:
 
 2
 
-1/2009
+1/2011
 
 Besoldungsverordnung - GRV
 
@@ -165,7 +165,7 @@ Besoldungsklassen
 
 1) Jetzt Familienzulagen; SR 836.2.
 
-1/2009
+1/2011
 
 3
 
@@ -222,7 +222,7 @@ höheren Prozentsatz.
 
 4
 
-1/2009
+1/2011
 
 Besoldungsverordnung - GRV
 
@@ -271,7 +271,7 @@ Leistungsprämien
 
 2) In Kraft gesetzt auf den 1. Januar 1999 gemäss RRB vom 8. Dezember 1998.
 
-1/2009
+1/2011
 
 5
 
@@ -332,7 +332,7 @@ Der Regierungsrat regelt die Einzelheiten.
 
 2006, in Kraft gesetzt auf den
 
-1/2009
+1/2011
 
 Besoldungsverordnung - GRV
 
@@ -382,7 +382,7 @@ gemäss GRV vom 13. September 2006, in Kraft gesetzt auf den
 2) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
 2004.
 
-1/2009
+1/2011
 
 7
 
@@ -439,7 +439,7 @@ werden.
 
 8
 
-1/2009
+1/2011
 
 Besoldungsverordnung - GRV
 
@@ -493,7 +493,7 @@ abgezogen.
 
 1
 
-1/2009
+1/2011
 
 Auszahlung
 
@@ -555,7 +555,7 @@ betreffen, zur Vernehmlassung eingeladen.
 
 10
 
-1/2009
+1/2011
 
 Besoldungsverordnung - GRV
 
@@ -610,7 +610,7 @@ Gerichte
 
 2008.
 
-1/2009
+1/2011
 
 11
 
@@ -619,23 +619,23 @@ Gerichte
 Besoldungsverordnung - GRV
 
 2. Zentrale Justizinstanzen, Rekurskommissionen,
-Bezirksbehörden, Kreisämter
+Bezirksgerichte und Kreisämter 1)
 Grundbesoldungen
 
 Besoldungshöhe
 
 Weiteres Personal
 
-§ 34
+§ 34 1)
 1
 Die Funktionen der zentralen Justizinstanzen, soweit es sich nicht um
-Magistratsfunktionen handelt, der Rekurskommissionen, der Bezirksbehörden und der Kreisämter werden einer Richtposition oder einer
-Richtpositionskette zugeordnet.
+Magistratsfunktionen handelt, der Rekurskommissionen, der Bezirksgerichte und der Kreisämter werden einer Richtposition oder einer Richtpositionskette zugeordnet.
 2
 Der Regierungsrat regelt die Besoldungen der Amtsinhaberinnen und
 Amtsinhaber entsprechend ihrer Beanspruchung unter Berücksichtigung
-der Geschäftslast oder nach festen Stundenansätzen. Für die Bezirksgerichte sowie die Friedensrichter- und Betreibungsämter stellt das Obergericht Antrag, für die Rekurskommissionen das Verwaltungsgericht.
+der Geschäftslast oder nach festen Stundenansätzen. Für die Bezirksgerichte und das Zwangsmassnahmengericht sowie die Friedensrichterund Betreibungsämter stellt das Obergericht Antrag, für die Rekurskommissionen das Verwaltungsgericht.
 § 35
+1
 Der Regierungsrat regelt die Anfangsbesoldung unter Beachtung von
 Ausbildung, Berufs- und Lebenserfahrung sowie besonderen Kenntnissen.
 2
@@ -644,11 +644,7 @@ wird unter Berücksichtigung der jährlichen Richtlinien des Regierungsrates fü
 3
 Funktionen mit erfahrungsbezogener Besoldungsanpassung dürfen
 145 % des massgebenden Klassenminimums nicht überschreiten.
-4
-Die Präsidentinnen und Präsidenten, Vizepräsidentinnen und Vizepräsidenten, Mitglieder und Ersatzmitglieder der Gerichte, der Anklagekammer und der Rekurskommissionen werden auf der Basis von 145 %
-des Minimums der massgebenden Besoldungsklasse entschädigt.
-1
-
+1)4 Die Präsidentinnen und Präsidenten, Vizepräsidentinnen und Vizepräsidenten, Mitglieder und Ersatzmitglieder der Gerichte und der Rekurskommissionen werden auf der Basis von 145 % des Minimums der massgebenden Besoldungsklasse entschädigt.
 § 36
 1
 Der Regierungsrat regelt unter Berücksichtigung der Geschäftslast den
@@ -659,18 +655,22 @@ von der leitenden Amtsperson angestellt.
 3
 Das weitere Personal wird nach den für das übrige Staatspersonal
 geltenden Vorschriften angestellt und besoldet.
-1)4 Die Anfangsbesoldungen für das weitere Personal der Bezirksgerichte
-werden mit Zustimmung des zuständigen Departementes festgelegt.
 
-1) Fassung gemäss GRV vom 28. März 2001, in Kraft gesetzt auf den 1. Mai 2001.
+1) Fassung gemäss GRV vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar
+
+2011.
 
 12
 
-1/2009
+1/2011
 
 Besoldungsverordnung - GRV
 
 177.22
+
+1)4 Die Anfangsbesoldungen für das weitere Personal der Bezirksgerichte
+und des Zwangsmassnahmengerichtes werden mit Zustimmung des
+zuständigen Departementes festgelegt.
 
 3. Ständeräte
 § 37
@@ -686,7 +686,7 @@ Der Regierungsrat regelt die Überführung der bisherigen Besoldung in
 das Besoldungssystem dieser Verordnung.
 2
 Er kann den Besitzstand gewähren.
-§ 39 1)
+§ 39 2)
 Die Verordnung des Grossen Rates über den Teuerungsausgleich für das
 Staatspersonal und die Lehrkräfte an Volksschule und Kindergärten vom
 4. Juni 1993 wird aufgehoben.
@@ -697,31 +697,30 @@ Aufhebung
 bisherigen
 Rechtes
 
-§ 39a 2)
-§ 39b 1)
+§ 39a 3)
+§ 39b 2)
 1
 Im Zusammenhang mit dem Wechsel vom Teuerungsausgleich zur
 generellen Besoldungsanpassung gemäss § 10a dieser Verordnung werden
 die Grundbesoldung per 1. Januar 2004 zur anteiligen Ausgleichung des
 Rückstandes beim Teuerungsausgleich um 0.5 % und die Beträge der
 Lohnklassen um 1 % erhöht.
-2
-Die als Inspektorinnen und Inspektoren angestellten Personen werden
-per 1. Januar 2004 als Fachexpertinnen und Fachexperten des Funktionsbereiches Erziehung eingereiht. Die bisherige Grundbesoldung wird
-als Besitzstand per 1. Januar 2004 gewährleistet. Die künftige Anpassung
-der Besoldung richtet sich nach den Grundsätzen dieser Verordnung.
 
 Übergangsrecht
 
-1) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss GRV vom 19. Juni 2009, in Kraft gesetzt auf den 1. Januar
 
-2004.
+2011.
 
 2) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
 
+2004.
+
+3) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
+
 2004; Änderung bisherigen Rechtes, ABl. 2003, Seite 2281.
 
-1/2009
+1/2011
 
 13
 
@@ -729,6 +728,11 @@ der Besoldung richtet sich nach den Grundsätzen dieser Verordnung.
 
 Besoldungsverordnung - GRV
 
+2
+Die als Inspektorinnen und Inspektoren angestellten Personen werden
+per 1. Januar 2004 als Fachexpertinnen und Fachexperten des Funktionsbereiches Erziehung eingereiht. Die bisherige Grundbesoldung wird
+als Besitzstand per 1. Januar 2004 gewährleistet. Die künftige Anpassung
+der Besoldung richtet sich nach den Grundsätzen dieser Verordnung.
 1)3 Für Mitarbeiterinnen, welche den Urlaub bei Schwangerschaft und
 Niederkunft vor dem 1. Juli 2005 antreten, richtet sich der Anspruch
 während der ganzen Dauer des Urlaubes nach bisherigem Recht.
@@ -742,7 +746,7 @@ Diese Verordnung tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpun
 
 14
 
-1/2009
+1/2011
 
 177.22
 
@@ -824,7 +828,7 @@ Hauspersonal
 
 2004.
 
-1/2009
+1/2011
 
 15
 
@@ -866,9 +870,6 @@ Landwirtschaftliches Hilfspersonal
 1– 5
 
 Gesundheit und Soziales
-
-1)
-
 Hauptabteilungsleiter und Hauptabteilungsleiterinnen
 Abteilungsleiter und Abteilungsleiterinnen
 Ressortleiter und Ressortleiterinnen
@@ -886,9 +887,6 @@ Hilfspersonal
 1– 8
 
 Erziehung (ohne Lehrkräfte; vgl. § 3 LBV)
-
-1)
-
 Hauptabteilungsleiter und Hauptabteilungsleiterinnen
 Abteilungsleiter und Abteilungsleiterinnen
 Landwirtschaftsschullehrkräfte
@@ -898,6 +896,8 @@ Pädagogische Therapeuten und Therapeutinnen
 Ressortleiter und Ressortleiterinnen
 Sozialpädagogen und Sozialpädagoginnen
 Erziehungspersonal
+
+16
 
 22–27
 19–25
@@ -909,34 +909,42 @@ Erziehungspersonal
 15–19
 12–15
 
-1) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
-
-2004.
-
-16
-
-1/2009
+1/2011
 
 177.22
 
 Besoldungsverordnung - GRV
 
 Justiz und Polizei
+
+1)
+
+Generalstaatsanwalt oder Generalstaatsanwältin
 Polizei-Kommandant
 Hauptabteilungsleiter und Hauptabteilungsleiterinnen
-Präsident oder Präsidentin der Anklagekammer
-Strafverfolgungsbehörden
-Mitglieder und Ersatzmitglieder der Anklagekammer
+Präsidenten und Präsidentinnen der Bezirksgerichte
+Präsident oder Präsidentin des Zwangsmassnahmengerichtes
+Stv. Generalstaatsanwalt oder stv. Generalstaatsanwältin
 Ersatzmitglieder des Obergerichtes und des Verwaltungsgerichtes
-Bezirksgerichtspräsidenten und Bezirksgerichtspräsidentinnen
-Bezirksgerichtsvizepräsidenten und Bezirksgerichtsvizepräsidentinnen
+Vizepräsidenten und Vizepräsidentinnen der Bezirksgerichte
+Berufsrichter und Berufsrichterinnen der Bezirksgerichte
+Nebenamtliche Mitglieder des Zwangsmassnahmengerichtes
+Oberstaatsanwalt oder Oberstaatsanwältin
+Leitender Jugendanwalt oder leitende Jugendanwältin
 Polizei-Hauptmann
 Abteilungsleiter und Abteilungsleiterinnen
 Wissenschaftliche Sachbearbeiter und Sachbearbeiterinnen
 Präsidenten und Präsidentinnen der Rekurskommissionen
 Präsident oder Präsidentin der Enteignungskommission
+Jugendanwälte oder Jugendanwältinnen
+Staatsanwälte oder Staatsanwältinnen
 Polizei-Oberleutnant
-Mitglieder und Ersatzmitglieder der Bezirksgerichte
+Nebenamtliche
+Mitglieder
+und
+Ersatzmitglieder
+der
+Bezirksgerichte
 Mitglieder und Ersatzmitglieder der Rekurskommissionen
 Polizei-Leutnant
 Polizei-Adjutant
@@ -946,25 +954,30 @@ Polizei-Wachtmeister
 Polizei-Korporal
 Polizei-Gefreiter
 Polizei-Beamter und Polizei-Beamtin
-(*)
 
-26–27
-22–27
+26-27
+26-27
+22-27
 26(*)
-21–26
+26(*)
+25-26
 25(*)
 25(*)
 25(*)
 25(*)
-24–25
-19–25
-19–25
+24-25
+24-25
+24-25
+19-25
+19-25
 24(*)
 24(*)
-22–23
+23-24
+20-24
+22-23
 22(*)
 22(*)
-20–21
+20-21
 19
 18
 17
@@ -973,9 +986,15 @@ Polizei-Beamter und Polizei-Beamtin
 14
 13
 
+(*)
+
 Feste Besoldung (145 % des Minimums)
 
-1/2009
+1) Fassung gemäss GRV vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar
+
+2011.
+
+1/2011
 
 17
 
@@ -1081,4 +1100,4 @@ sind, teilbar durch 13, auf ganze Franken gerundet.
 
 18
 
-1/2009
+1/2011
