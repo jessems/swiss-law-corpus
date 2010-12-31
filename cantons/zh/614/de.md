@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "614"
 title: "Finanzkontrollgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/614-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/614-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22023"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -62,7 +62,7 @@ Finanzkontrollgesetz (FKG)[^1]
 - d. einer Vertretung der obersten kantonalen Gerichte,
 - e. zwei von den übrigen Mitgliedern gewählten Fachpersonen.
 
-<sup>2</sup> Die Geschäftsleitung, die Finanzkommission und der Regierungsrat bezeichnen ihre Vertreterin oder ihren Vertreter, die Vertretung der obersten kantonalen Gerichte wird durch den Plenarausschuss der obersten kantonalen Gerichte gemäss § 212 GVG[^7] gewählt.
+<sup>2</sup> Die Geschäftsleitung, die Finanzkommission und der Regierungsrat bezeichnen ihre Vertreterin oder ihren Vertreter. Die Vertretung der obersten kantonalen Gerichte wird durch den Plenarausschuss der obersten kantonalen Gerichte gemäss § 70 GOG[^7] gewählt.[^8]
 
 <sup>3</sup> Der Ausschuss konstituiert sich selbst; er überträgt einer der beiden Fachpersonen den Vorsitz. Bei Abstimmungen stimmt die oder der Vorsitzende mit. Bei gleichgeteilten Stimmen gilt derjenige Antrag als angenommen, für den die oder der Vorsitzende gestimmt hat.
 
@@ -82,19 +82,19 @@ Finanzkontrollgesetz (FKG)[^1]
 
 <sup>1</sup> Das Personalrecht des Kantons findet auf die Leiterin oder den Leiter sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die Bestimmungen dieses Gesetzes und vom Kantonsrat erlassene abweichende Regelungen aufgrund der besonderen Stellung der Finanzkontrolle.
 
-<sup>2</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist für die Einstellungen und Beförderungen des Personals der Finanzkontrolle im Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Sie oder er hat im Übrigen die personalrechtliche Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.[^8]
+<sup>2</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist für die Einstellungen und Beförderungen des Personals der Finanzkontrolle im Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Sie oder er hat im Übrigen die personalrechtliche Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.[^9]
 
 ###### § 7 Beizug von Sachverständigen
 
 Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem ordentlichen Personal nicht gewährleistet werden kann.
 
-###### § 8[^8] Haushaltführung
+###### § 8[^9] Haushaltführung
 
-<sup>1</sup> Die Finanzkontrolle ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^9] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die Finanzkontrolle ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^10] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
-<sup>2</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^9] gelten sinngemäss.
+<sup>2</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^10] gelten sinngemäss.
 
-###### § 9[^8] Controlling und Rechnungslegung
+###### § 9[^9] Controlling und Rechnungslegung
 
 Die Finanzkontrolle führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie die Rechnung.
 
@@ -124,7 +124,7 @@ Die Prüfung durch die Finanzkontrolle erfolgt nach allgemein anerkannten Revisi
 
 # III. Aufgaben
 
-###### § 15[^8] Allgemeine Aufgaben
+###### § 15[^9] Allgemeine Aufgaben
 
 <sup>1</sup> Die Finanzkontrolle ist insbesondere zuständig für:
 
@@ -182,7 +182,7 @@ Wird der festgestellte Mangel durch die geprüfte Stelle nicht behoben, werden k
 
 <sup>2</sup> Für geprüfte Stellen der Verwaltung erhebt die betroffene Direktion Beschwerde beim Regierungsrat. Der Rechtsdienst der Staatskanzlei ist für die Behandlung der Beschwerden zuständig. Betrifft der Entscheid die Staatskanzlei, so wird die Beschwerde durch die Direktion der Justiz und des Innern behandelt.
 
-<sup>3</sup> Für geprüfte Stellen der Rechtspflege erhebt das betroffene oberste kantonale Gericht Beschwerde beim Plenarausschuss der Gerichte gemäss § 212 GVG[^7]. Die Beschwerde wird durch die Präsidentin oder den Präsidenten behandelt. Betrifft die Beschwerde deren oder dessen Gericht, durch die Vizepräsidentin oder den Vizepräsidenten.
+<sup>3</sup> Für geprüfte Stellen der Rechtspflege erhebt das betroffene oberste kantonale Gericht Beschwerde beim Plenarausschuss der Gerichte gemäss § 212 GVG[^11]. Die Beschwerde wird durch die Präsidentin oder den Präsidenten behandelt. Betrifft die Beschwerde deren oder dessen Gericht, durch die Vizepräsidentin oder den Vizepräsidenten.
 
 <sup>4</sup> Für geprüfte Stellen selbstständiger öffentlichrechtlicher Anstalten erhebt deren operative Gesamtleitung Beschwerde beim obersten Organ der Anstalt.
 
@@ -214,7 +214,7 @@ Bis zur endgültigen Erledigung einer Beanstandung und solange eine Untersuchung
 
 <sup>1</sup> Beschlüsse und Verfügungen des Kantonsrates, des Regierungsrates, der Rechtspflege, der Direktionen, der Staatskanzlei und der Amtsstellen sowie der selbstständigen öffentlichrechtlichen Anstalten, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle unaufgefordert verfügbar zu halten.
 
-<sup>2</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Direktionen und Amtsstellen, der Gerichte sowie der selbstständigen öffentlichrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besondere Personendaten[^10]. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
+<sup>2</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Direktionen und Amtsstellen, der Gerichte sowie der selbstständigen öffentlichrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besondere Personendaten[^12]. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
 
 ###### § 26 Mitwirkungspflicht
 
@@ -230,13 +230,13 @@ Mängel von wesentlicher finanzieller Bedeutung sind auf dem Dienstweg unverzüg
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Staatsbeitragsgesetz vom 1. April 1990: . . . 7
-- b. Das Wahlgesetz vom 4. September 1983: . . . 7
-- c. Das Haftungsgesetz vom 14. September 1969: . . . 7
-- d. Das Kantonsratsgesetz vom 5. April 1981: . . .7
-- e. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . . 7
-- f. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^11]
-- g. Das Finanzhaushaltsgesetz vom 2. September 1979: . . .[^11]
+- a. Das Staatsbeitragsgesetz vom 1. April 1990: . . .[^13]
+- b. Das Wahlgesetz vom 4. September 1983: . . .[^13]
+- c. Das Haftungsgesetz vom 14. September 1969: . . .[^13]
+- d. Das Kantonsratsgesetz vom 5. April 1981: . . .[^13]
+- e. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^13]
+- f. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^13]
+- g. Das Finanzhaushaltsgesetz vom 2. September 1979: . . .[^13]
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 56, 465.
@@ -245,7 +245,9 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^5]: LS 131.1.
 [^6]: Fassung gemäss G vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
 [^7]: LS 211.1.
-[^8]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^9]: LS 611.
-[^10]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^11]: Text siehe OS 56, 472 ff.
+[^8]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^9]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^10]: LS 611.
+[^11]: Heute: §§ 69 f. GOG.
+[^12]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^13]: Text siehe OS 56, 472 ff.
