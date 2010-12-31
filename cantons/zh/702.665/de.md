@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.665"
 title: "Verordnung zum Schutze des Orts- und Landschaftsbildes von Regensberg"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/123981/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22290"
 format: "pdf"
 ---
@@ -24,23 +24,22 @@ verordnet:
 I. Geltungsbereich
 § 1. Das Städtchen Regensberg und seine Umgebung werden als
 geschütztes Gebiet erklärt. Dieses wird in drei Zonen eingeteilt.
-§ 2. Die Grenzen des Geltungsbereiches und der einzelnen
-Zonen sind in dem der Verordnung beigegebenen Zonenplan vom
-17. Oktober 1946 / 25. August 1966 dargestellt.
-Der Plan ist Bestandteil der Verordnung.
+§ 2. 1 Die Grenzen des Geltungsbereiches und der einzelnen Zonen
+sind in dem der Verordnung beigegebenen Zonenplan vom 17. Oktober 1946 / 25. August 1966 dargestellt.
+2 Der Plan ist Bestandteil der Verordnung.
 
 II. Allgemeine Vorschriften
-§ 3. Für alle Massnahmen, welche auf das Orts-, Strassen- oder
+§ 3. 1 Für alle Massnahmen, welche auf das Orts-, Strassen- oder
 Landschaftsbild von Einfluss sind, ist eine Bewilligung der Direktion
 der öffentlichen Bauten einzuholen. Dies gilt insbesondere für Hochbauten, das Erstellen von Einfriedigungen, Reklamevorrichtungen,
 Freileitungen, Kiesgruben, Steinbrüche, Bodenverbesserungen, Bachverbauungen, Aufforstungen usw.
-Von der Bewilligungspflicht sind die für die Bestellung von Wald,
+2 Von der Bewilligungspflicht sind die für die Bestellung von Wald,
 Feld und Garten nötigen Vorkehrungen ausgenommen.
-Die Bewilligung ist, sofern nicht die Vorschriften über die einzelnen Zonen etwas anderes bestimmen, zu verweigern, wenn eine nachteilige Beeinflussung des Orts-, Strassen- oder Landschaftsbildes oder
+3 Die Bewilligung ist, sofern nicht die Vorschriften über die einzelnen Zonen etwas anderes bestimmen, zu verweigern, wenn eine nachteilige Beeinflussung des Orts-, Strassen- oder Landschaftsbildes oder
 eines im Interesse des Natur- und Heimatschutzes erhaltungswürdigen
 Objektes zu befürchten ist.
 
-1.5.98 - 21
+1. 1. 11 - 71
 
 1
 
@@ -62,12 +61,11 @@ III. Vorschriften für die I. Zone
 § 7. In dieser Zone gelten die in Abschnitt II «Allgemeine Vorschriften» aufgestellten Bestimmungen ohne Zusatz.
 
 IV. Vorschriften für die II. Zone
-§ 8. In der II. Zone sind alle baulichen Massnahmen, die nach
+§ 8. 1 In der II. Zone sind alle baulichen Massnahmen, die nach
 aussen in Erscheinung treten, verboten.
-Diesen Massnahmen werden das Erstellen von Mauern, Freileitungen, Reklametafeln, das Aufstapeln von grösseren Gegenständen, wie
-Brettern, sowie Abgrabungen gleichgestellt.
-Bauten und Einrichtungen für landwirtschaftliche Nutzung werden
-bewilligt, sofern sie sich gut in die Landschaft einfügen.
+2 Diesen Massnahmen werden das Erstellen von Mauern, Freileitungen, Reklametafeln, das Aufstapeln von grösseren Gegenständen,
+wie Brettern, sowie Abgrabungen gleichgestellt.
+3 Bauten und Einrichtungen für landwirtschaftliche Nutzung werden bewilligt, sofern sie sich gut in die Landschaft einfügen.
 
 V. Vorschriften für die III. Zone
 § 9. In diese Zone fallen alle Waldparzellen, gleichgültig, in wessen Eigentum sie stehen.
@@ -86,26 +84,28 @@ eintritt.
 
 VI. Ausnahmen, Rekurse, Strafbestimmungen
 § 11. Der Regierungsrat ist berechtigt, unter sichernden Bedingungen Ausnahmen von den Bestimmungen dieser Verordnung zuzulassen, wenn besondere Verhältnisse, insbesondere öffentliche Interessen, es rechtfertigen.
-§ 12. Gegen alle gestützt auf diese Verordnung erlassenen Verfügungen der Direktion der öffentlichen Bauten kann Rekurs an den
+§ 12. 1 Gegen alle gestützt auf diese Verordnung erlassenen Verfügungen der Direktion der öffentlichen Bauten kann Rekurs an den
 Regierungsrat erhoben werden.
-Die Rekursfrist beträgt 30 Tage4.
-§ 13. Bei Übertretung der Vorschriften dieser Verordnung kann
+2 Die Rekursfrist beträgt 30 Tage4.
+§ 13. 1 Bei Übertretung der Vorschriften dieser Verordnung kann
 die Direktion der öffentlichen Bauten Wiederherstellung des früheren
 Zustandes verlangen. Wird einem solchen Befehl keine Folge gegeben,
 so ist die Direktion der öffentlichen Bauten berechtigt, die notwendigen Massnahmen auf Kosten des Fehlbaren durchführen zu lassen.
-Daneben können Übertretungen der Vorschriften dieser Verordnung mit Polizeibusse bis zu Fr. 1000 bestraft werden, sofern nicht die
-Bestimmungen des Strafgesetzbuches3 zur Anwendung gelangen.
+2 Daneben können Übertretungen der Vorschriften dieser Verordnung mit Busse5 bis zu Fr. 1000 bestraft werden, sofern nicht die Bestimmungen des Strafgesetzbuches3 zur Anwendung gelangen.
 § 14. Diese Verordnung tritt sofort in Kraft.
 
 1
 
 OS 37, 616 und GS V, 271.
-230.
+LS 230.
 3 SR 311.0.
-4 Fassung gemäss RRB vom 22. April 1998 (OS 54, 553).
+4 Fassung gemäss RRB vom 22. April 1998 (OS 54, 553). In Kraft seit 1. Januar
+1998.
+5 Fassung gemäss RRB vom 3. November 2010 (OS 65, 816; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
 2
 
-1.5.98 - 21
+1. 1. 11 - 71
 
 3
 
