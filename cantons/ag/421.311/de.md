@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.311"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/152/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 29. April 1985 (Stand 1. August 2010)
+Vom 29. April 1985 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2, 16 Abs. 3, 38 Abs. 3, 38e Abs. 4,
@@ -34,81 +34,55 @@ Aufenthaltsort bei der Schulpflege einschreiben zu lassen. Einzuschreiben sind a
 jene Kinder, die in einer Privatschule oder Sonderschule unterrichtet werden sollen,
 sowie die im Vorjahr zurückgestellten. Die Schulpflege trifft rechtzeitig die dazu
 erforderlichen Massnahmen.
+§ 2 3)
 
 1)
 2)
 
+3)
+
+…
+
 SAR 401.100
 Fassung gemäss Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom 4. November
 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
+Aufgehoben durch Ziff. II./1. der Verordnung über die Laufbahnentscheide an der
+Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
+(AGS 2010 S. 53).
 
 AGS Bd. 11 S. 489
 
 1
 
 421.311
-§ 2 1)
-
-...
-
-§ 3 2) Zuzug
+§ 3 1) Zuzug
 1
 Der Gemeinderat stellt über die Gemeindeverwaltung sicher, dass zuziehende
 Schülerinnen und Schüler durch ihre Eltern bei der Schulleitung oder beim
 Schulsekretariat angemeldet werden.
-§ 4 3) Wegzug
+§ 4 1) Wegzug
 Bei einem Schulortswechsel sind der Schulleitung des neuen Schulorts die
 Unterlagen der Schülerin beziehungsweise des Schülers zuzustellen, für welche die
 Schulen zur Führung und Aufbewahrung verpflichtet sind.
 
 1
 
-§ 4a 4) Meldepflicht der Eltern
+§ 4a 2) Meldepflicht der Eltern
+1
 Die Eltern beziehungsweise Pflegeeltern des Kinds haben der zuständigen
 Schulpflege dessen Eintritt in eine und dessen Austritt aus einer Privatschule oder
 die Aufnahme und die Beendigung der privaten Schulung schriftlich und mindestens
 14 Tage im Voraus zu melden.
-1
-
-§ 5 5) Schülerausweis
+§ 5 1) Schülerausweis
 1
 Die Schulleitung stellt den Schülerinnen und Schülern den von den öffentlichen
 Verkehrsbetrieben anerkannten Schülerausweis aus.
-§ 5a 6) Funktions-, Berufs- und Personenbezeichnungen
+§ 5a 3) Funktions-, Berufs- und Personenbezeichnungen
 1
 Die in dieser Verordnung verwendeten Funktions-, Berufs- und Personenbezeichnungen beziehen sich auf beide Geschlechter.
 
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-2
-
-Aufgehoben durch Ziff. II./1. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 53).
-Fassung gemäss § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Fassung gemäss § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-Fassung gemäss § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Eingefügt durch Verordnung vom 24. Juni 1998, in Kraft seit 1. August 1998 (AGS 1998
-S. 181).
-
-421.311
 2. Organisatorische Bestimmungen
-§ 6 1) Unterrichtszeiten und Stundenplangestaltung generell
+§ 6 4) Unterrichtszeiten und Stundenplangestaltung generell
 1
 Die Stundenplangestaltung hat sich auf der Grundlage des Bildungsauftrages nach
 den Bedürfnissen der Kinder zu richten. Die Bedürfnisse des Familienalltages sind
@@ -116,31 +90,6 @@ sinnvoll zu berücksichtigen.
 2
 Die Unterrichtszeit ist ausgewogen zu gestalten. Die Fächer sowie die freien
 Nachmittage sind pädagogisch sinnvoll auf die Schultage zu verteilen.
-3
-Pausen sind so festzulegen, dass sie den Bedürfnissen der Kinder gerecht werden.
-4
-Stundenplanänderungen sind den Eltern rechtzeitig mitzuteilen.
-§ 7
-Unterrichtszeiten im Speziellen
-In der Regel beginnt der Unterricht frühestens um 07.30 Uhr und endet spätestens
-um 18.00 Uhr, beim freiwilligen Schulsport ausnahmsweise spätestens um
-19.00 Uhr. 2)
-2
-Ausnahmsweise kann von den in Absatz 1 genannten Zeiten zur Abstimmung auf
-die Fahrpläne des öffentlichen Verkehrs um bis zu 20 Minuten abgewichen werden.
-Die vorgeschriebene Unterrichtszeit muss insgesamt aber erteilt werden. 3)
-3
-Die Lektionen dauern am Vormittag 45 Minuten, am Nachmittag 50 Minuten.
-Lektionen können zu Unterrichtseinheiten zusammengelegt werden. Zur
-Abstimmung auf die Fahrpläne des öffentlichen Verkehrs können
-45-Minutenlektionen des Vormittags mit 50-Minutenlektionen des Nachmittags
-abgetauscht werden. 4)
-4
-Eine angemessene Mittagspause für die Schülerinnen und Schüler ist
-sicherzustellen. Die an den Hauswirtschaftsunterricht anschliessende Pause kann auf
-eine Mindestdauer von 20 Minuten gekürzt werden. 5)
-1
-
 1)
 
 2)
@@ -149,36 +98,56 @@ eine Mindestdauer von 20 Minuten gekürzt werden. 5)
 
 4)
 
-5)
+2
 
+Fassung gemäss § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
+2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 270).
+Eingefügt durch Verordnung vom 24. Juni 1998, in Kraft seit 1. August 1998 (AGS 1998
+S. 181).
 Fassung gemäss Verordnung vom 24. Juni 1998, in Kraft seit 1. August 1998 (AGS 1998
 S. 181).
-Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-
-3
 
 421.311
-5
+3
+4
 
+Pausen sind so festzulegen, dass sie den Bedürfnissen der Kinder gerecht werden.
+Stundenplanänderungen sind den Eltern rechtzeitig mitzuteilen.
+
+§ 7
+Unterrichtszeiten im Speziellen
+In der Regel beginnt der Unterricht frühestens um 07.30 Uhr und endet spätestens
+um 18.00 Uhr, beim freiwilligen Schulsport ausnahmsweise spätestens um 19.00
+Uhr. 1)
+2
+Ausnahmsweise kann von den in Absatz 1 genannten Zeiten zur Abstimmung auf
+die Fahrpläne des öffentlichen Verkehrs um bis zu 20 Minuten abgewichen werden.
+Die vorgeschriebene Unterrichtszeit muss insgesamt aber erteilt werden. 1)
+3
+Die Lektionen dauern am Vormittag 45 Minuten, am Nachmittag 50 Minuten.
+Lektionen können zu Unterrichtseinheiten zusammengelegt werden. Zur
+Abstimmung auf die Fahrpläne des öffentlichen Verkehrs können 45Minutenlektionen des Vormittags mit 50-Minutenlektionen des Nachmittags
+abgetauscht werden. 1)
+4
+Eine angemessene Mittagspause für die Schülerinnen und Schüler ist
+sicherzustellen. Die an den Hauswirtschaftsunterricht anschliessende Pause kann auf
+eine Mindestdauer von 20 Minuten gekürzt werden. 1)
+5
 Den Schülerinnen und Schülern ist mindestens ein schulfreier Nachmittag zu
-gewähren. 1)
+gewähren. 2)
 6
-Die generellen Stundenplanpositionen sind vom Inspektorat bewilligen zu
-lassen. 2)
+Die generellen Stundenplanpositionen sind vom Inspektorat bewilligen zu lassen. 2)
+1
+
 § 8 3)
 
-...
+…
 
-§ 9 4)
+§ 9 3)
 
-...
+…
 
 § 10
 Hausaufgaben
@@ -188,23 +157,6 @@ selbstständig erreichen können.
 2
 Klassenlehrer und Fachlehrer haben sich über Umfang und Verteilung der
 Hausaufgaben zu verständigen.
-3
-Über das Schulwochenende sowie vom Vortag eines Feiertages auf den nächsten
-Schultag und über die Ferien dürfen, besondere Gründe vorbehalten, keine
-Hausaufgaben erteilt werden. 5)
-§ 11
-Probearbeiten
-Probearbeiten sind sinnvoll über das ganze Semester zu verteilen. Klassen- und
-Fachlehrer haben das Ansetzen von Probearbeiten zu koordinieren.
-
-1
-
-§ 12
-Dispensationen
-1
-Über eine länger dauernde, teilweise oder gänzliche Befreiung von Pflichtfächern
-und Wahlpflichtfächern entscheidet das Departement Bildung, Kultur und Sport.
-Vorbehalten bleiben Abs. 2 und 3. 6)
 
 1)
 
@@ -212,34 +164,38 @@ Vorbehalten bleiben Abs. 2 und 3. 6)
 
 3)
 
-4)
-
-5)
-
-6)
-
-4
-
-Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-Aufgehoben durch Verordnung vom 24. Juni 1998, in Kraft seit 1. August 1998 (AGS 1998
-S. 181).
-Aufgehoben durch Verordnung vom 24. Juni 1998, in Kraft seit 1. August 1998 (AGS 1998
-S. 181).
-Fassung gemäss Verordnung vom 3. Mai 2000, in Kraft seit 1. August 2000 (AGS 2000
-S. 81).
 Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 270).
+Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 270).
+Aufgehoben durch Verordnung vom 24. Juni 1998, in Kraft seit 1. August 1998 (AGS 1998
+S. 181).
+
+3
 
 421.311
-2
+3
 
+Über das Schulwochenende sowie vom Vortag eines Feiertages auf den nächsten
+Schultag und über die Ferien dürfen, besondere Gründe vorbehalten, keine
+Hausaufgaben erteilt werden. 1)
+
+§ 11
+Probearbeiten
+1
+Probearbeiten sind sinnvoll über das ganze Semester zu verteilen. Klassen- und
+Fachlehrer haben das Ansetzen von Probearbeiten zu koordinieren.
+§ 12
+Dispensationen
+1
+Über eine länger dauernde, teilweise oder gänzliche Befreiung von Pflichtfächern
+und Wahlpflichtfächern entscheidet das Departement Bildung, Kultur und Sport.
+Vorbehalten bleiben Abs. 2 und 3. 2)
+2
 Über eine länger dauernde, teilweise oder gänzliche Befreiung vom obligatorischen
 Turnunterricht entscheidet auf Grund eines Arztzeugnisses die Schulpflege. Das
 privatärztliche Zeugnis kann von der Schulärztin oder vom Schularzt begutachtet
-werden. 1)
+werden. 2)
 3
 Schüler, deren Eltern als Angehörige einer Religionsgemeinschaft besondere
 Feiertage achten, werden auf schriftliches Gesuch des Inhabers der elterlichen
@@ -258,55 +214,47 @@ Lehrers nach Rücksprache mit den Eltern, den Schüler vorzeitig aus Wahlfächer
 und fakultativen Kursen.
 1
 
-§ 14 2) Mitteilung über die Schulferien
+§ 14 3) Mitteilung über die Schulferien
 1
 Die Eltern sind mindestens zwei Jahre im Voraus über die Ferienpläne zu
 orientieren.
-§ 15
-Schulfreie Tage
-Die in der kantonalen Vollziehungsverordnung zum Bundesgesetz über die Arbeit
-in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 18. August 1966 3)
-erwähnten Feiertage sind am betreffenden Schulort schulfrei.
-2
-Der Ostermontag, der Pfingstmontag, der Nachmittag des 1. Mai, der Freitag nach
-Auffahrt und der Bundesfeiertag sind schulfrei. 4)
-3
-Die Schulpflege kann während eines Schuljahrs zusätzlich bis zu fünf Halbtage
-schulfrei erklären. 5)
-1
 
 1)
 
 2)
 
 3)
-4)
 
-5)
+4
 
+Fassung gemäss Verordnung vom 3. Mai 2000, in Kraft seit 1. August 2000 (AGS 2000
+S. 81).
 Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 270).
 Fassung gemäss Verordnung vom 15. Oktober 2003, in Kraft seit 1. Dezember 2003
 (AGS 2003 S. 251).
-SAR 961.111
-Fassung gemäss Verordnung vom 15. Oktober 2003, in Kraft seit 1. Dezember 2003
-(AGS 2003 S. 251).
-Fassung gemäss Verordnung vom 15. Oktober 2003, in Kraft seit 1. Dezember 2003
-(AGS 2003 S. 251).
-
-5
 
 421.311
+§ 15
+Schulfreie Tage
+1
+Die in der kantonalen Vollziehungsverordnung zum Bundesgesetz über die Arbeit
+in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 18. August 1966 1)
+erwähnten Feiertage sind am betreffenden Schulort schulfrei.
+2
+Der Ostermontag, der Pfingstmontag, der Nachmittag des 1. Mai, der Freitag nach
+Auffahrt und der Bundesfeiertag sind schulfrei. 2)
+3
+Die Schulpflege kann während eines Schuljahrs zusätzlich bis zu fünf Halbtage
+schulfrei erklären. 2)
 3bis
-
 Im Rahmen der Fortbildungsvorgaben des Departements Bildung, Kultur und
 Sport kann die Schulpflege für schulinterne Fortbildung der Lehrkräfte pro
 Schuljahr bis zu vier Halbtage zusätzlich frei erklären, soweit der Fortbildungszweck die Teilnahme sämtlicher oder eines Grossteils der Lehrkräfte
 erfordert und die Stellvertretung nicht gewährleistet werden kann. Den Eltern sind
-die Daten spätestens zu Beginn des betreffenden Semesters mitzuteilen. 1)
+die Daten spätestens zu Beginn des betreffenden Semesters mitzuteilen. 3)
 4
 Andere schulfreie Tage sind nicht zulässig.
-
 § 16
 Schulanlässe
 Schulreisen und Lagerwochen, Jugendfeste, Sport- und Heimattage während der
@@ -335,10 +283,26 @@ die Abwesenheit des Kindes infolge Krankheit mindestens zwei Wochen dauert.
 3
 Der Klassenlehrer ist befugt, im Schulhalbjahr aus wichtigen Gründen zusätzlich
 einen Urlaub bis zu einem Tag zu gewähren.
+1
+
+1)
+2)
+
+3)
+
+SAR 961.111
+Fassung gemäss Verordnung vom 15. Oktober 2003, in Kraft seit 1. Dezember 2003
+(AGS 2003 S. 251).
+Eingefügt durch Verordnung vom 5. Juni 1996, in Kraft seit 1. August 1996 (AGS 1996
+S. 119).
+
+5
+
+421.311
 4
+
 Für andere voraussehbare Urlaubstage ist im Voraus bei der Schulpflege schriftlich
 die Bewilligung einzuholen. Sie darf nur aus wichtigen Gründen erteilt werden.
-1
 
 § 18
 Absenzenkontrolle
@@ -352,14 +316,6 @@ Alle Absenzen ohne zureichende Begründung sind unverzüglich der Schulpflege
 zu melden.
 1
 
-1)
-
-6
-
-Eingefügt durch Verordnung vom 5. Juni 1996, in Kraft seit 1. August 1996 (AGS 1996
-S. 119).
-
-421.311
 § 19 1) Absenzen der Lehrperson
 1
 Bei unvorhersehbaren Absenzen der Lehrpersonen dürfen die Schülerinnen und
@@ -384,42 +340,49 @@ Versicherungsbestimmungen.
 1
 
 § 20a 2) Schulabgängerbefragung
-Das Statistische Amt führt im Auftrag des Departements Bildung, Kultur und Sport
-im Rahmen der Schulstatistik jedes Jahr eine Schulabgängerbefragung bei den
-Lehrpersonen durch.
+Statistik Aargau führt im Auftrag des Departements Bildung, Kultur und Sport im
+Rahmen der Schulstatistik jedes Jahr eine Schulabgängerbefragung bei den
+Lehrpersonen durch. 3)
 2
 Die als Individualerhebung konzipierte Schulstatistik wird um das zusätzliche
 schulische Merkmal «Anschlusslösung» erweitert mit dem Zweck, zeitgerecht über
 die nötigen Grundlagen für die Beantwortung wichtiger bildungspolitischer Fragen
 im Übergang von der Sekundarstufe I in die Sekundarstufe II zu verfügen.
-3
-Die Lehrpersonen sind verpflichtet, dem Statistischen Amt die verlangten Angaben
-zu machen.
-4
-Das Statistische Amt trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs auf Daten durch Dritte.
+
 1
 
 1)
 
 2)
 
+3)
+
+6
+
 Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen (VALL)
 vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 260).
 Eingefügt durch Verordnung vom 14. Februar 2007, in Kraft seit 1. Mai 2007 (AGS 2007
 S. 20).
-
-7
+Fassung vom 8. September 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-16)
 
 421.311
-3. Schülerinnen, Schüler und Eltern 1)
+3
+
+Die Lehrpersonen sind verpflichtet, Statistik Aargau die verlangten Angaben zu
+machen. 1)
+4
+Statistik Aargau trifft die geeigneten und notwendigen Sicherungsmassnahmen zur
+Vermeidung eines unbefugten Zugriffs auf Daten durch Dritte. 1)
+
+3. Schülerinnen, Schüler und Eltern 2)
 3.1. Schüler
-§ 21 2) Schulbesuch nach der Schulpflicht
+§ 21 3) Schulbesuch nach der Schulpflicht
 1
 Besucht ein Schüler nach Erfüllung der Schulpflicht den Unterricht an der
 Volksschule weiter, so ist ein vorzeitiger Austritt nur auf Gesuch seiner gesetzlichen
 Vertreter und in der Regel nur auf Semesterende möglich.
 2
-... 3)
+… 4)
 § 22
 Rechte
 1
@@ -440,18 +403,15 @@ Rechte
 Die Eltern haben das Recht, Schulprobleme ihrer Kinder mit dem Lehrer zu
 besprechen. Kommt keine Verständigung zu Stande, so können sie sich an die
 Schulleitung oder an die Schulpflege wenden.
-2
-Die Eltern haben Anspruch auf eine Begründung der Entscheide, die ihr Kind
-betreffen, sowie das Recht auf Einsicht in die betreffenden Akten.
 
 1)
-
 2)
 
 3)
 
-8
+4)
 
+Fassung vom 8. September 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-16)
 Fassung gemäss § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 Fassung gemäss Verordnung vom 24. Juni 1998, in Kraft seit 1. August 1998 (AGS 1998
@@ -460,10 +420,15 @@ Aufgehoben durch Ziff. II./1. der Verordnung über die Laufbahnentscheide an der
 Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
 (AGS 2010 S. 53).
 
+7
+
 421.311
+2
+
+Die Eltern haben Anspruch auf eine Begründung der Entscheide, die ihr Kind
+betreffen, sowie das Recht auf Einsicht in die betreffenden Akten.
 
 § 25 1) Pflichten
-1
 Die Eltern beziehungsweise Pflegeeltern
 a)
 arbeiten mit den Lehrpersonen und der Schule zusammen und verhalten sich
@@ -482,25 +447,34 @@ unterstützen und verstärken die Erziehungsbemühungen der Schule.
 Bei Nichtbefolgung dieser Pflichten können die Eltern beziehungsweise
 Pflegeeltern von einer Lehrperson, der Schulleitung oder der Schulpflege
 verbindlich zu einem Gespräch eingeladen werden.
+1
+
+3.3. … 2)
+§ 26 3) …
+§ 27 3) …
+§ 28 3) …
+
+3.4. … 2)
+§ 29 2) …
 
 1)
 
+2)
+
+3)
+
+8
+
 Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 270).
-
-9
+Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
+2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 735).
+Aufgehoben durch Verordnung über die Anstellung und Löhne der Lehrpersonen (VALL)
+vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 260).
 
 421.311
-3.3. ... 1)
-§ 26 2) ...
-§ 27 3) ...
-§ 28 4) ...
-
-3.4. ... 5)
-§ 29 6) ...
-
-3bis. Schulsozialarbeit 7)
-§ 29a 8) Fachliche Unterstützung
+3bis. Schulsozialarbeit 1)
+§ 29a 1) Fachliche Unterstützung
 1
 Das Departement Bildung, Kultur und Sport, beraten durch eine Fachkommission,
 unterstützt die Schulsozialarbeiterinnen und Schulsozialarbeiter sowie die
@@ -511,151 +485,67 @@ wird, besteht aus 5–7 Mitgliedern. Sie wird durch die Leiterin beziehungsweise
 Leiter des Inspektorats Volksschule präsidiert; die Leiterin beziehungsweise der
 Leiter der Sektion Schulpsychologie gehört ihr von Amts wegen an.
 
+4. … 2)
+4.1. … 2)
+§ 30 2) …
+
+4.1bis. … 3)
+§ 31 2) …
+§ 32 2) …
+
+4.2. … 3)
+§ 33 2) …
+§ 34 2) …
+§ 35 2) …
+
 1)
 
 2)
 
 3)
 
-4)
+Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 270).
+Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
+2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
+Aufgehoben durch Verordnung vom 19. Juni 2002, in Kraft seit 1. August 2002 (AGS 2002
+S. 188).
 
-5)
+9
 
-6)
+421.311
+§ 36 1) …
 
-7)
+4.2bis. … 1)
+§ 37 1) …
+§ 38 1) …
+§ 39 1) …
 
-8)
+4.3. … 1)
+§ 40 1) …
+§ 40a 1) …
+§ 40b 1) …
+
+4.4. … 1)
+§ 41 2) …
+§ 42 1) …
+§ 43 1) …
+§ 44 1) …
+
+1)
+
+2)
 
 10
 
 Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 735).
-Aufgehoben durch Verordnung über die Anstellung und Löhne der Lehrpersonen (VALL)
-vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 260).
-Aufgehoben durch Verordnung über die Anstellung und Löhne der Lehrpersonen (VALL)
-vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 260).
-Aufgehoben durch Verordnung über die Anstellung und Löhne der Lehrpersonen (VALL)
-vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 260).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 735).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
+Aufgehoben durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 270).
 
 421.311
-4. ... 1)
-4.1. ... 2)
-§ 30 3) ...
-
-4.1bis. ... 4)
-§ 31 5) ...
-§ 32 6) ...
-
-4.2. ... 7)
-§ 33 8) ...
-§ 34 9) ...
-§ 35 10) ...
-
-1)
-
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-2)
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-3)
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-4)
-Aufgehoben durch Verordnung vom 19. Juni 2002, in Kraft seit 1. August 2002 (AGS 2002
-S. 188).
-5)
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-6)
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-7)
-Aufgehoben durch Verordnung vom 19. Juni 2002, in Kraft seit 1. August 2002 (AGS 2002
-S. 188).
-8)
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-9)
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-10)
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-
-11
-
-421.311
-§ 36 1) ...
-
-4.2bis. ... 2)
-§ 37 3) ...
-§ 38 4) ...
-§ 39 5) ...
-
-4.3. ... 6)
-§ 40 7) ...
-§ 40a 8) ...
-§ 40b 9) ...
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-9)
-
-12
-
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734)
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-
-421.311
-
-4.4. ... 1)
-§ 41 2) ...
-§ 42 3) ...
-§ 43 4) ...
-§ 44 5) ...
-
-4.5. Privatschulen und private Schulung 6)
-§ 44a 7) Privatschulen: Bewilligungsvoraussetzungen
+4.5. Privatschulen und private Schulung 1)
+§ 44a 1) Privatschulen: Bewilligungsvoraussetzungen
 1
 Für die Erteilung einer Bewilligung zur Errichtung einer Privatschule gelten
 folgende Voraussetzungen:
@@ -669,41 +559,7 @@ mindestens einmal jährlich seitens der Schule eine mündliche oder schriftliche
 Leistungsbeurteilung ihres Kinds abgegeben werden. Bei Austritt oder
 Übertritt muss den Eltern beziehungsweise Pflegeeltern des Kinds auf
 Verlangen eine schriftliche Leistungsbeurteilung abgegeben werden.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Aufgehoben durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Aufgehoben durch § 30 AbS. 1 der Verordnung zur geleiteten Schule vom 23. November
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
-Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-
-13
-
-421.311
 § 44b 1) Private Schulung: Nachweis des genügenden Unterrichts
-1
 Der Nachweis des genügenden Unterrichts wird seitens der Eltern beziehungsweise
 Pflegeeltern gegenüber der zuständigen Schulpflege erbracht, sofern folgende
 Bedingungen erfüllt werden:
@@ -737,35 +593,26 @@ Eine vom Departement Bildung, Kultur und Sport beauftragte Person überprüft de
 Leistungsstand des Kinds mindestens einmal jährlich. Erweist sich der Unterricht als
 ungenügend, beantragt die beauftragte Person der zuständigen Schulpflege die
 Zuweisung des Kinds in die öffentliche Schule.
-
-5. Disziplinarmassnahmen
-§ 45
-Schulausschluss 2)
 1
-Die Schulpflege hat dem Inspektorat im Zeitpunkt eines geplanten
-Schulausschlusses Meldung zu erstatten und demselben die Akten über die
-Schülerin oder den Schüler zur Einsichtnahme zur Verfügung zu stellen. 3)
 
 1)
 
-2)
-
-3)
-
-14
-
 Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 270).
-Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
-Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 270).
+
+11
 
 421.311
+5. Disziplinarmassnahmen
+§ 45
+Schulausschluss 1)
+1
+Die Schulpflege hat dem Inspektorat im Zeitpunkt eines geplanten
+Schulausschlusses Meldung zu erstatten und demselben die Akten über die
+Schülerin oder den Schüler zur Einsichtnahme zur Verfügung zu stellen. 1)
 2
-
 Die Verfügung betreffend den Schulausschluss muss zusätzlich zu den sich aus
-dem Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 1) ergebenden
+dem Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 2) ergebenden
 Vorgaben Folgendes enthalten:
 a)
 die Vorkommnisse;
@@ -773,13 +620,13 @@ b)
 die Zeitdauer des Schulausschlusses;
 c)
 die Art der Beschäftigung während des Schulausschlusses;
-d) 2) die Regelung hinsichtlich des Lernens.
+d) 1) die Regelung hinsichtlich des Lernens.
 3
 Im Übrigen gelten die Vorschriften des in Abs. 2 erwähnten Gesetzes. 3)
-§ 46 4) ...
+§ 46 4) …
 
 5bis. Ausserschulische Jugendarbeit 5)
-§ 46a 6) Beitragsberechtigte Strukturen
+§ 46a 5) Beitragsberechtigte Strukturen
 1
 Als beitragsberechtigte Strukturen der ausserschulischen Jugendarbeit gemäss
 § 67b des Schulgesetzes gelten folgende Bereiche:
@@ -796,11 +643,6 @@ kommunale und regionale Kurse und Veranstaltungen.
 2
 Die subventionsberechtigten Ausgaben und die Förderkriterien sind in Anhang 4
 geregelt.
-§ 46b 7) Beitragsgesuche
-Gemeinden und Kirchgemeinden können pro Kalenderjahr ein Beitragsgesuch
-einreichen.
-
-1
 
 1)
 
@@ -812,30 +654,25 @@ einreichen.
 
 5)
 
-6)
+12
 
-7)
-
-Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 4. Dezember 2008, SAR 271.200
 Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 270).
+Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
+vom 4. Dezember 2008, SAR 271.200
 Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 270).
 Aufgehoben durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 270).
 Eingefügt durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom 4. November
 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
-Eingefügt durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom 4. November
-2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
-Eingefügt durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom 4. November
-2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
-
-15
 
 421.311
+§ 46b 1) Beitragsgesuche
+1
+Gemeinden und Kirchgemeinden können pro Kalenderjahr ein Beitragsgesuch
+einreichen.
 2
-
 Nach der Beitragszusicherung für ein Konzept, ein Leitbild oder die Infrastruktur
 einer Jugendeinrichtung kann für dasselbe ein neues Gesuch frühestens nach vier
 beziehungsweise acht Jahren (Leitbild) eingereicht werden.
@@ -864,7 +701,7 @@ Beiträge können mit Auflagen und Bedingungen versehen werden.
 5
 Bei grösseren Vorhaben können Beiträge über mehrere Jahre verteilt zugesichert
 werden.
-§ 46d 2) Auszahlung
+§ 46d 1) Auszahlung
 1
 Die Auszahlung der zugesicherten Beiträge erfolgt in der Regel in einer einmaligen
 Zahlung nach Vorlage der Abrechnung (auf Basis des eingereichten
@@ -872,21 +709,23 @@ Kostenvoranschlags) und der Quittungsbelege.
 2
 Bei ausgewiesenem Bedarf können Akontozahlungen geleistet werden.
 
+6. Übergangsbestimmungen
+§ 47 2) …
+
 1)
 
 2)
 
-16
+Eingefügt durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom 4. November
+2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
+Aufgehoben durch Ziff. II./1. der Verordnung über die Laufbahnentscheide an der
+Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
+(AGS 2010 S. 53).
 
-Eingefügt durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom 4. November
-2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
-Eingefügt durch Ziff. II./2. der Verordnung zum Kulturgesetz (VKG) vom 4. November
-2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 379).
+13
 
 421.311
-6. Übergangsbestimmungen
-§ 47 1) ...
-§ 48 2) ...
+§ 48 1) …
 
 7. Inkrafttreten
 § 49
@@ -897,58 +736,51 @@ Vorbehalt von Absatz 3, mit Beginn des Schuljahres 1985/86 in Kraft.
 2
 Die folgenden Erlasse sind aufgehoben:
 a)
-Reglement für die Primarschulen vom 20. Februar 1964 3),
+Reglement für die Primarschulen vom 20. Februar 1964 2),
 b)
-Reglement für die Sekundarschulen vom 20. Februar 1964 4),
+Reglement für die Sekundarschulen vom 20. Februar 1964 3),
 c)
-Reglement für die Bezirksschulen vom 20. Februar 1964 5),
+Reglement für die Bezirksschulen vom 20. Februar 1964 4),
 d)
-Schulordnung für die Volksschulen vom 20. Februar 1964 6),
+Schulordnung für die Volksschulen vom 20. Februar 1964 5),
 e)
 Absenzenordnung für die Volks- und Fortbildungsschule vom 15. März
-1965 7),
+1965 6),
 f)
 Verordnung über die Schulferien und die schulfreien Tage vom 17. Dezember
-1971, soweit sie die Volksschule betrifft 8),
+1971, soweit sie die Volksschule betrifft 7),
 g)
-Verordnung über die Schulaufsicht vom 14. August 1978 9),
+Verordnung über die Schulaufsicht vom 14. August 1978 8),
 h)
 Verordnung über Schulbeginn und Unterrichtsdauer an der Volksschule vom
-24. September 1979 10).
+24. September 1979 9).
 2bis
-... 11)
+… 1)
 
 1)
 
-Aufgehoben durch Ziff. II./1. der Verordnung über die Laufbahnentscheide an der
-Volksschule (Promotionsverordnung) vom 19. August 2009, in Kraft seit 1. August 2010
-(AGS 2010 S. 53).
 2)
-Aufgehoben durch Verordnung über die Übertrittsprüfungen in die Sekundar- und
-Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004, in Kraft seit
-1. Januar 2005 (AGS 2004 S. 306).
 3)
-AGS Bd. 6 S. 42
 4)
-AGS Bd. 6 S. 50
 5)
-AGS Bd. 6 S. 59
 6)
-AGS Bd. 6 S. 35
 7)
-Nicht in der AGS publiziert.
 8)
-AGS Bd. 7 S. 783
 9)
-AGS Bd. 9 S. 596
-10)
-AGS Bd. 10 S. 91, 142
-11)
+
+14
+
 Aufgehoben durch Verordnung über die Übertrittsprüfungen in die Sekundar- und
 Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004, in Kraft seit
 1. Januar 2005 (AGS 2004 S. 306).
-
-17
+AGS Bd. 6 S. 42
+AGS Bd. 6 S. 50
+AGS Bd. 6 S. 59
+AGS Bd. 6 S. 35
+Nicht in der AGS publiziert.
+AGS Bd. 7 S. 783
+AGS Bd. 9 S. 596
+AGS Bd. 10 S. 91, 142
 
 421.311
 3
@@ -956,7 +788,7 @@ Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004, in Kraft s
 Der Regierungsrat setzt die §§ 6 und 8 der vorliegenden Verordnung nach Erlass
 der neuen Lehrpläne gesondert in Kraft. Bis dahin gelten die entsprechenden
 Bestimmungen der Verordnung über Schulbeginn und Unterrichtsdauer an der
-Volksschule vom 24. September 1979 1).
+Volksschule vom 24. September 1979 9).
 
 Aarau, den 29. April 1985
 
@@ -966,11 +798,7 @@ HUBER
 Staatsschreiber
 SIEBER
 
-1)
-
-18
-
-AGS Bd. 10 S. 91, 142
+15
 
 Anhang 1
 
