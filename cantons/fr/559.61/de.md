@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "559.61"
 title: "Ausführungsbeschluss zum Konkordat über die Sicherheitsunternehmen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/20882/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/20884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4776"
 format: "pdf"
 ---
@@ -25,14 +25,17 @@ auf Antrag der Justiz-, Polizei- und Militärdirektion,
 beschliesst:
 1. Zweck und Organisation
 Art. 1
+
 Gegenstand
+
 1 Dieser Beschluss regelt den Vollzug des Konkordats vom 18. Oktober
 1996 über die Sicherheitsunternehmen.
 2 Er unterstellt der Bewilligungspflicht nach Artikel 2 Abs. 2 des Dekrets
 ferner die Anstellung von Personen, die mit der Aufrechterhaltung der
 Ordnung in öffentlichen Gaststätten beauftragt werden.
-3 Die kantonalen Vorschriften über den Betrieb von Alarmzentralen
-bleiben vorbehalten.
+3 Die kantonalen Vorschriften über den Betrieb von Alarmzentralen bleiben
+vorbehalten.
+
 Art. 2
 
 Vollzugsorgane
@@ -44,20 +47,23 @@ ernennt die Mitglieder der Prüfungskommission für die
 Sicherheitsunternehmen.
 3 Sie trifft die Verwaltungsmassnahmen nach Artikel 13 des Konkordats.
 
+Art. 3
+…
+
+b) Amt
+
 1
 
 Sicherheitsunternehmen – B
 
-Art. 3
-…
+Art. 4
 
 559.61
 
-b) Amt
-
-Art. 4
 c) Prüfungskommission
+
 1
+
 Die Prüfungskommission für die Sicherheitsunternehmen (die
 Prüfungskommission) setzt sich aus drei Mitgliedern zusammen: dem
 Präsidenten, der die Sicherheits- und Justizdirektion vertritt, und zwei
@@ -75,8 +81,12 @@ Sicherheitsunternehmen
 (die
 Konkordatskommission) ab.
 Art. 5
+
 d) Kantonspolizei
-1 Die Kantonspolizei ist das Ausführungsorgan der Sicherheits- und
+
+1
+
+Die Kantonspolizei ist das Ausführungsorgan der Sicherheits- und
 Justizdirektion.
 2 Sie hat folgende Befugnisse:
 a) Sie erteilt die Bewilligungen gemäss Konkordat (Art. 7–10a des
@@ -98,19 +108,24 @@ unterstellte Person getroffen wurde (Art. 14 Abs. 1 des Konkordats).
 f) Sie nimmt Meldungen der Sicherheitsunternehmen (Art. 11 des
 Konkordats) und der Gerichtsbehörden (Art. 11a des Konkordats)
 entgegen.
+g) Sie organisiert den Eignungstest für die Hunde und die Hundeführer.
+h) Sie überprüft die Anwendung des Konkordats, namentlich, ob die dem
+Konkordat unterstellten Personen über eine Bewilligung verfügen.
 2
 
 Sicherheitsunternehmen – B
 
 559.61
 
-g) Sie organisiert den Eignungstest für die Hunde und die Hundeführer.
-h) Sie überprüft die Anwendung des Konkordats, namentlich, ob die dem
-Konkordat unterstellten Personen über eine Bewilligung verfügen.
-3 Sie trifft ausserdem alle Entscheide und Massnahmen, die dieser
+3
+
+Sie trifft ausserdem alle Entscheide und Massnahmen, die dieser
 Beschluss nicht in die Zuständigkeit einer anderen Behörde legt.
 2. Sicherheitspersonal in öffentlichen Gaststätten
 Art. 6
+
+1
+
 Die Personen, die mit der Aufrechterhaltung der Ordnung in den
 öffentlichen Gaststätten, insbesondere in Dancings und Nachtrestaurants,
 beauftragt sind, dürfen diese Tätigkeit nur ausüben, wenn der
@@ -119,8 +134,6 @@ Anstellung dieses Personals nach Artikel 9 Abs. 1 des Konkordats erhalten
 hat.
 2 Die Bestimmungen der Artikel 10a, 10b, 11 Abs. 1, 12 Abs. 1, 1. Satz,
 Abs. 2 und 4, 13, 15, 16 und 22 des Konkordats gelten sinngemäss.
-1
-
 Art. 7
 …
 
@@ -130,34 +143,40 @@ Einsatz von Hunden
 Art. 8
 Allgemeines
 Die Gesuche für eine Betriebsbewilligung, für eine Bewilligung zur
-Anstellung von Personal, zur Berufsausübung und zum Einsatz von
-Hunden müssen vom Sicherheitsunternehmen oder vom Betriebsführer der
+Anstellung von Personal, zur Berufsausübung und zum Einsatz von Hunden
+müssen vom Sicherheitsunternehmen oder vom Betriebsführer der
 öffentlichen Gaststätte mit dem dafür vorgesehenen Formular bei der
 Kantonspolizei eingereicht werden.
 Art. 9-10
 …
 Art. 11
+
 Prüfung für Unternehmens- und Zweigstellenleiter
-1 Die Prüfung wird nach Bedarf, in der Regel aber mindestens einmal
+
+1 Die
+
+Prüfung wird nach Bedarf, in der Regel aber mindestens einmal
 jährlich organisiert.
-
-3
-
-Sicherheitsunternehmen – B
-
-559.61
-
-2
-
-Die für das Sicherheitsunternehmen verantwortliche Person oder der
+2 Die für das Sicherheitsunternehmen verantwortliche Person oder der
 Leiter einer Zweigstelle muss vom Sicherheitsunternehmen zur Prüfung
 angemeldet werden.
 3 Der Prüfungsstoff, die Notenskala und die Bedingungen für den
 erfolgreichen Abschluss der Prüfung werden in Richtlinien der
 Konkordatskommission geregelt (Art. 8 Abs. 2 des Konkordats).
+
+3
+
+Sicherheitsunternehmen – B
+
 Art. 12
+
+559.61
+
 Erneuerung einer Bewilligung
-1 Die Gesuche um Erneuerung der Bewilligungen müssen vom
+
+1
+
+Die Gesuche um Erneuerung der Bewilligungen müssen vom
 Sicherheitsunternehmen oder vom Betriebsführer der öffentlichen
 Gaststätte mit dem dafür vorgesehenen Formular bei der Kantonspolizei
 eingereicht werden.
@@ -190,12 +209,23 @@ eine Bewilligung erteilt hat und gegen die eine Verwaltungsmassnahme im
 Sinne von Artikel 13 des Konkordats angeordnet wurde; der Zugang zu
 diesen Daten kann über ein Abrufverfahren gewährt werden.
 3 Im übrigen gilt das Gesetz über den Datenschutz.
+
 4. Gebühren und Rechtsmittel
 Art. 14
 Gebühren
 1 Folgende Gebühren werden erhoben:
+a) Erteilung, Erneuerung, Verweigerung oder Entzug der
+Betriebsbewilligung oder der Bewilligung zur
+Anstellung eines Zweigstellenleiters
+b) Erteilung, Erneuerung, Verweigerung oder Entzug der
+Bewilligung für die Anstellung von Sicherheitspersonal
+oder für die Berufsausübung
 
 Fr.
+
+500.–
+
+300.–
 
 4
 
@@ -203,14 +233,6 @@ Sicherheitsunternehmen – B
 
 559.61
 
-a) Erteilung, Erneuerung, Verweigerung oder Entzug der
-Betriebsbewilligung oder der Bewilligung zur
-Anstellung eines Zweigstellenleiters
-500.–
-b) Erteilung, Erneuerung, Verweigerung oder Entzug der
-Bewilligung für die Anstellung von Sicherheitspersonal
-oder für die Berufsausübung
-300.–
 c) Anerkennung
 von
 Bewilligungen
@@ -250,24 +272,28 @@ Auslagen berücksichtigt.
 3 Für negative Stellungnahmen, denen keine Verfügung folgt, werden 100
 Franken in Rechnung gestellt.
 Art. 15
+
 Rechtsmittel
+
 Die in Anwendung des Konkordats und dieses Beschlusses getroffenen
 Entscheide sind mit Beschwerde gemäss dem Gesetz über die
 Verwaltungsrechtspflege anfechtbar.
 Art. 16
 Strafverfolgung
-Die Verfolgung und die Beurteilung von Übertretungen gegen das
-Konkordat erfolgen gemäss der Strafprozessordnung.
+Übertretungen des Konkordats werden nach dem Justizgesetz verfolgt und
+beurteilt.
+5. Schlussbestimmung
+Art. 17
+1 Dieser Beschluss tritt am 1. Januar 1999 in Kraft.
+
 5
 
 Sicherheitsunternehmen – B
 
 559.61
 
-5. Schlussbestimmung
-Art. 17
-1 Dieser Beschluss tritt am 1. Januar 1999 in Kraft.
 2 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+
 aufgenommen und im Sonderdruck herausgegeben.
 
 6
