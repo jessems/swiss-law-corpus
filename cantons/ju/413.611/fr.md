@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "413.611"
 title: "Décret concernant le financement de la formation professionnelle"
 lang: "fr"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/45183/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45184/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8421"
 format: "pdf"
 ---
@@ -33,13 +33,13 @@ entre I’Etat et les communes.
 
 Pour la répartition entre I’Etat et les communes, seuls les frais nets des
 écoles reconnues suivantes sont pris en considération :
-− dans le Canton :
-− écoles professionnelles;
-− écoles de métiers ou d’arts appliqués;
-− écoles d’enseignement professionnel supérieur ou enseignement
+dans le Canton :
+écoles professionnelles;
+écoles de métiers ou d’arts appliqués;
+écoles d’enseignement professionnel supérieur ou enseignement
 technique supérieur;
-− hors Canton :
-− écoles professionnelles.
+hors Canton :
+écoles professionnelles.
 3
 
 L’Etat assume seul les autres charges de la formation professionnelle
@@ -84,6 +84,11 @@ commune-siège
 
 2
 
+Le Gouvernement peut à titre exceptionnel signer une convention avec
+la commune-siège d’une école professionnelle d’entreprise pour assurer
+la couverture financière relative aux frais d’enseignement professionnel
+pour les apprentis de ladite entreprise domiciliés dans le canton du Jura.
+
 Apprenti ou
 étudiant non
 domicilié dans le
@@ -95,14 +100,9 @@ de métiers ou d’arts appliqués jurassienne ou une école jurassienne
 d’enseignement professionnel supérieur assume lui-même la
 participation financière qui lui échoit. La garantie du paiement est exigée
 avant l’admission du requérant.
-
-Le Gouvernement peut à titre exceptionnel signer une convention avec
-la commune-siège d’une école professionnelle d’entreprise pour assurer
-la couverture financière relative aux frais d’enseignement professionnel
-pour les apprentis de ladite entreprise domiciliés dans le canton du Jura.
-
 CHAPITRE II : Subventions cantonales pour les cours, autres
 mesures et pour les constructions
+
 Principe
 
 Art. 6 1 L’Etat subventionne les cours et autres mesures reconnues
@@ -115,16 +115,15 @@ l’ordonnance fédérale sur la formation professionnelle2).
 3
 
 Elle s’élève à :
-
-− 18 % pour la création d’ateliers privés de préapprentissage;
-− 30 % des frais d’exploitation nets d’ateliers privés de préapprentissage;
-− 25 % pour des cours destinés à la formation des maîtres
+18 % pour la création d’ateliers privés de préapprentissage;
+30 % des frais d’exploitation nets d’ateliers privés de préapprentissage;
+25 % pour des cours destinés à la formation des maîtres
 d’apprentissage organisés par des tiers;
-− 30 % pour les cours d’introduction;
-− 35 % pour les cours de perfectionnement;
-− 18 % des frais de constructions subventionnables destinées à des
+30 % pour les cours d’introduction;
+35 % pour les cours de perfectionnement;
+18 % des frais de constructions subventionnables destinées à des
 cours d’introduction;
-− 25 % pour d’autres cours ou d’autres mesures reconnus d’intérêt public
+25 % pour d’autres cours ou d’autres mesures reconnus d’intérêt public
 visant la formation professionnelle.
 
 2
@@ -139,18 +138,13 @@ cantonales
 Art. 73) L’Etat prend en charge les frais d’exploitation nets, après
 déduction de la subvention fédérale, des écoles cantonales reconnues
 suivantes :
-−
-−
-−
-−
-
-Ecoles sises
-hors du Canton
-
 écoles professionnelles;
 écoles de métiers ou d’arts appliqués;
 écoles d’enseignement professionnel supérieur;
 autres écoles supérieures reconnues par la Confédération.
+
+Ecoles sises
+hors du Canton
 
 Art. 83) L’Etat supporte la totalité des frais facturés par les écoles sises
 hors Canton.
@@ -187,12 +181,8 @@ Cette disposition sera également applicable en cas d’ouverture d’une
 école d’enseignement professionnel supérieur dans le Canton.
 Emolument
 
-Art. 16 1 L’émolument d’enregistrement du contrat d’apprentissage est
-fixé à 50 francs.
-2
+Art. 166)
 
-L’émolument pour l’établissement d’un avenant au contrat est fixé à 20
-francs.
 Organisation de
 cours
 d'introduction par
@@ -243,11 +233,8 @@ vigueur
 
 Art. 22 Le Gouvernement fixe l’entrée en vigueur5) du présent décret.
 Delémont, le 13 décembre 1990
-
 AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-La présidente : Mathilde Jolidon
-Le secrétaire : Jean-Claude Montavon
 
 1)
 2)
@@ -256,18 +243,21 @@ Le secrétaire : Jean-Claude Montavon
 4)
 
 5)
+6)
 
+La présidente : Mathilde Jolidon
+Le secrétaire : Jean-Claude Montavon
 RSJU 413.11
 RS 412.101
 Nouvelle teneur selon la section 4 du décret du 14 décembre 1994 modifiant la
 répartition des tâches et des charges entre I’Etat et les communes, en vigueur
-er
-depuis le 1 janvier 1995
+depuis le 1er janvier 1995
 Abrogés par la section 4 du décret du 14 décembre 1994 modifiant la répartition des
-er
-tâches et des charges entre I’Etat et les communes, en vigueur depuis le 1 janvier
+tâches et des charges entre I’Etat et les communes, en vigueur depuis le 1er janvier
 1995
-er
-1 janvier 1992
+1er janvier 1992
+Abrogé par l'article 30, alinéa 2, lettre g, du décret du 24 mars 2010 fixant les
+émoluments de l'administration cantonale (RSJU 176.21), en vigueur depuis le
+1er janvier 2011
 
 4
