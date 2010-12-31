@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 10"
 title: "Loi d’application de la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2009-02-10"
-source: "https://www.lexfind.ch/tolv/173181/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173183/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31215"
 format: "pdf"
 ---
@@ -62,12 +62,12 @@ Le morcellement d’immeubles situés partiellement en zone à bâtir doit tenir
 
 Chapitre II Autorités compétentes
 Art. 9 Commission foncière agricole
-1 Le Conseil d’Etat nomme une commission foncière agricole, composée de 7 membres siégeant valablement à 5 (ci-après : commission).
+1 Le Conseil d’Etat nomme une commission foncière agricole, composée de 7 membres siégeant valablement à 5 (ci-après : la commission).
 2 Elle organise elle-même son bureau et élit son domicile.
 3 Elle applique les règles générales fixées dans la loi sur la procédure administrative, du 12 septembre 1985.
 4 Elle peut mandater des experts, notamment pour procéder aux expertises des immeubles à la valeur de rendement.
-Art. 10 Compétences de la commission foncière agricole
-La commission foncière agricole est compétente pour :
+Art. 10 Compétences de la commission
+La commission est compétente pour :
 a) accorder les exceptions aux interdictions de partage matériel et de morcellement (art. 60 de la loi fédérale);
 b) autoriser l’acquisition d’une entreprise ou d’un immeuble agricole (art. 61 à 65 de la loi fédérale);
 c) fixer la charge maximale et requérir son inscription au registre foncier;
@@ -82,7 +82,7 @@ Art. 12 Autorité de surveillance
 1 Le Conseil d’Etat désigne le département qui exerce l’autorité de surveillance.
 2 Le département, avant de prendre sa décision au sens des articles 83, alinéa 2, et 90, lettre b, de la loi fédérale peut demander un complément d’enquête à la commission.
 Art. 13 Voie de recours
-Le Tribunal administratif est compétent pour connaître des recours formés contre les décisions de la commission foncière agricole.
+La chambre administrative de la Cour de justice (3) est compétente pour connaître des recours formés contre les décisions de la commission.
 Art. 14 Frais et émoluments
 Les frais et émoluments à percevoir sont fixés dans le règlement édicté par le Conseil d’Etat.
 
@@ -110,10 +110,13 @@ Entrée en vigueur
 
 18.03.2005
 05.12.2008
+01.01.2011
 
 14.05.2005
 10.02.2009
+01.01.2011
 
 Modifications :
 1. n. : 3A; n.t. : 7/1
 2. n.t. : 3A
+3. n.t. : rectification selon 7C/1, B 2 05 (13)
