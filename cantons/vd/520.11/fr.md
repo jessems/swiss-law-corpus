@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "520.11"
 title: "LOI d'exécution de la législation fédérale sur la protection civile"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f4b9515c-bcaa-4818-9648-1d27cbe884ef/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/be9db85e-b719-4fed-b08a-c13165811bd9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18666"
 format: "portal-html"
 ---
@@ -241,9 +241,7 @@ décrète
 
 ###### Art. 28 …[^32]
 
-###### Art. 29 Poursuites pénales[^33]
-
-<sup>1</sup> En matière de protection civile, les infractions prévues par les législations fédérale et cantonale sont poursuivies conformément à la loi sur les contraventions et au code de procédure pénale.
+###### Art. 29 …[^33]
 
 # Chapitre VI ...[^34]
 
