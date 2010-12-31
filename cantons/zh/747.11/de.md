@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "747.11"
 title: "Schifffahrtsverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/120144/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/120149/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21752"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Wellenschlag geschützt werden müssen,
 h. die Festsetzung des Bestandes der Besatzung auf Güterschiffen,
 schwimmenden Geräten, Schleppern und Schubbooten,
 i. die Führung des Schiffsregisters.
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
@@ -135,7 +135,7 @@ Signale und Anzeigen sind Sache der Kantonspolizei18, soweit dies Anzeigen
 nicht gemäss § 1 des Einführungsgesetzes zum Bundesgesetz über die
 Binnenschifffahrt5 den Ufergemeinden, den öffentlichen Schifffahrtsunternehmen oder anderen Interessierten obliegt.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
 
@@ -226,7 +226,7 @@ mit Ausnahme des Zürichsees und des Rheins
 § 28. 1 Die Geschwindigkeit der Schiffe mit Maschinenantrieb ist Geschwindigunter Vorbehalt der Bundesvorschriften über die Häfen und die Ufer- keitsbeschränzone auf 20 km/h beschränkt. Auf fliessenden Gewässern ist dabei die kung
 Geschwindigkeit gegenüber dem Ufer massgebend.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 5
 
@@ -332,7 +332,7 @@ nicht typengeprüfter Schiffe
 Fr. 30 bis Fr. 140
 Nachkontrollen oder Teilprüfungen
 Fr. 20 bis Fr. 140
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 7
 
@@ -384,8 +384,7 @@ eidgenössischen, interkantonalen und kantonalen Vorschriften über
 die Schifffahrt auf zürcherischen Gewässern sind zuständig:
 a. für das Gebiet der Stadt Zürich das Stadtrichteramt18 im Rahmen
 seiner Strafbefugnis,
-b. in allen übrigen Fällen die Statthalterämter unter Vorbehalt von
-§ 335 der Strafprozessordnung3.
+b.20 in den übrigen Fällen die Statthalterämter.
 
 8
 
@@ -418,7 +417,7 @@ Diese Verordnung tritt mit Ausnahme der §§ 21 bis 25 am Inkrafttreten
 
 OS 47, 401 und GS V, 638.
 LS 131.1.
-3 LS 321.
+3 Obsolet.
 4 LS 700.1.
 5 LS 747.1.
 6 LS 747.2.
@@ -436,7 +435,7 @@ Uetzikerried, die Weiher im Eigental, die Altläufe der Glatt. Weitere Kleinseen
 1997.
 2
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 9
 
@@ -460,5 +459,7 @@ seit 15. Mai 2006.
 seit 1. Juli 2010.
 19 Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 381; ABl 2010, 1242). In
 Kraft seit 1. Juli 2010.
+20 Fassung gemäss RRB vom 3. November 2010 (OS 65, 817; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
 
 10
