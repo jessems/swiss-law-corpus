@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29"
 title: "Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178139/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31676"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Art. 6 Participation des parents
 1 La participation financière des parents, pour la garde dans les crèches, est fixée en fonction de leur capacité économique.
 2 Les structures d'accueil travaillent en étroite collaboration avec les parents et encouragent leur participation active.
 Art. 7 Autorisation d'ouverture et surveillance des structures d'accueil
-1 Le département de l'instruction publique, de la culture et du sport (3) (ci‑après : département) autorise et surveille les structures d'accueil et les structures de coordination de l'accueil
+1 Le département de l'instruction publique, de la culture et du sport (4) (ci‑après : département) autorise et surveille les structures d'accueil et les structures de coordination de l'accueil
 familial à la journée sur tout le territoire cantonal en application des dispositions fédérales et cantonales relatives aux mineurs placés hors du foyer familial.
 2 Le département peut déléguer l'instruction des requêtes d'ouverture d'une nouvelle institution aux communes. La délivrance de l'autorisation reste du ressort du département.
 3 Le règlement détermine la procédure.
@@ -96,14 +96,13 @@ Art. 14 Suspension ou révocation des autorisations
 Art. 15(1) Amende
 1 Celui qui, intentionnellement ou par négligence, aura enfreint la présente loi ou ses dispositions d'application sera puni de l'amende.
 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
-3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (3)
 Art. 16 Commission cantonale
 1 Une Commission cantonale de la petite enfance est instituée.
 2 Organe consultatif, elle a pour but d'assister le département et les communes dans la mise en œuvre de la présente loi et dans leurs réflexions sur tous les aspects de la politique de
 la petite enfance.
 3 Elle est composée entres autre autres de représentants de l'Etat, des communes, des professionnels concernés, des milieux de la petite enfance, des syndicats et des parents.
-Art. 17 Voies de recours
-Les décisions prises en application de la présente loi ou de son règlement d'application peuvent faire l'objet d'un recours auprès de la Cour de justice.
+Art. 17(5)
 Art. 18 Rapport d’évaluation
 Le Conseil d'Etat présente un rapport d’évaluation en termes qualitatif et quantitatif tous les 4 ans. Le premier rapport intervient fin 2005.
 Art. 19 Dispositions d'application
@@ -129,13 +128,19 @@ Entrée en vigueur
 
 17.11.2006
 13.12.2007
+27.08.2009
 18.05.2010
+26.09.2010
 
 27.01.2007
 12.02.2008
+01.01.2011
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 15
 2. n.t. : 4/2; a. : 3/2, 12
-3. n.t. : rectification selon 7C/1, B 2 05 (7/1)
+3. n.t. : 15/3
+4. n.t. : rectification selon 7C/1, B 2 05 (7/1)
+5. a. : 17
