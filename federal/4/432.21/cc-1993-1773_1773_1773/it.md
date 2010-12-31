@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773"
 title: "Legge federale del 18 dicembre 1992 sulla Biblioteca nazionale svizzera (Legge sulla Biblioteca nazionale, LBNS)"
 short: "LBNS"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20080801-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla Biblioteca nazionale svizzera
 432.21
 
 (Legge sulla Biblioteca nazionale, LBNS)
-del 18 dicembre 1992 (Stato 1° agosto 2008)
+del 18 dicembre 1992 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto il messaggio del Consiglio federale del 19 febbraio 19921,
@@ -131,19 +131,43 @@ Art. 8
 Servizi
 
 La Biblioteca nazionale fornisce prestazioni nell’ambito della diffusione dell’informazione. Può accettare mandati di documentazione o di ricerca in biblioteconomia.
+
+2
+
+Legge sulla Biblioteca nazionale
+
+Art. 8a2
+
+432.21
+
+Prestazioni commerciali
+
+1 La Biblioteca nazionale può fornire a terzi prestazioni commerciali se queste:
+
+a.
+
+sono strettamente correlate ai compiti principali;
+
+b.
+
+non pregiudicano l’adempimento dei compiti principali; e
+
+c.
+
+non richiedono considerevoli risorse materiali o di personale supplementari.
+
+2 Le prestazioni commerciali sono fornite sulla base di una contabilità analitica, a
+
+prezzi che consentano almeno di coprire i costi. Il Dipartimento federale dell’interno
+può concedere deroghe per singole prestazioni, a condizione di non entrare in tal
+modo in concorrenza con l’economia privata.
 Art. 9
 
 Altri compiti
 
 Il Consiglio federale può incaricare la Biblioteca nazionale di svolgere altre attività
 nell’ambito dei compiti di cui all’articolo 2.
-2
-
-Legge sulla Biblioteca nazionale
-
 Art. 10
-
-432.21
 
 Collaborazione e coordinamento
 
@@ -170,6 +194,18 @@ Aiuti finanziari
 1 La Confederazione può accordare aiuti finanziari a istituzioni pubbliche dei Can-
 
 toni e dei Comuni se collaborano con la Biblioteca nazionale e se:
+
+2
+
+Introdotto dal n. 2 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+
+3
+
+432.21
+
+Archivi. Biblioteca. Musei
+
 a.
 
 forniscono prestazioni nell’ambito dell’informazione o della biblioteconomia oppure
@@ -192,12 +228,6 @@ Biblioteca nazionale le istituzioni che possiedono importanti collezioni di stam
 di altri supporti d’informazione che rientrano nell’incarico di collezione.
 2 Il Consiglio federale decide in merito alla rilevazione.
 
-3
-
-432.21
-
-Archivi. Biblioteca. Musei
-
 Sezione 5: Commissione
 Art. 14
 1 Il Consiglio federale nomina una commissione della Biblioteca nazionale svizzera
@@ -207,7 +237,7 @@ Art. 14
 
 a.
 
-…2
+…3
 
 b.
 
@@ -238,6 +268,18 @@ Esecuzione
 1 Il Consiglio federale esegue la presente legge. Esso emana le disposizioni d’ese-
 
 cuzione.
+
+3
+
+4
+
+Abrogata dal n. II 21 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+
+Legge sulla Biblioteca nazionale
+
+432.21
+
 2 Può concludere accordi di collaborazione internazionale relativi alle attività della
 
 Biblioteca nazionale.
@@ -245,7 +287,7 @@ Art. 16
 
 Diritto vigente: abrogazione
 
-La legge federale del 29 settembre 19113 sulla Biblioteca nazionale svizzera è abrogata.
+La legge federale del 29 settembre 19114 sulla Biblioteca nazionale svizzera è abrogata.
 Art. 17
 
 Referendum ed entrata in vigore
@@ -253,15 +295,18 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1°giugno 19934
-
-2
-3
-4
+Data dell’entrata in vigore: 1°giugno 19935
 
 4
+5
 
-Abgrogata dal n. II 21 della LF del 20 mar. 2008 concernente l’aggiornamento formale
-del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 [CS 4 187 197 art. 3 cpv. 2]
-DCF del 21 mag. 1993 (RU 1993 1777).
+DCF del 21 mag. 1993.
+
+5
+
+432.21
+
+6
+
+Archivi. Biblioteca. Musei
