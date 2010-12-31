@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/111071/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/111078/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ format: "pdf"
 Verordnung
 über die Steuerung von Finanzen und Leistungen (FLV)
 
+Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 77 des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG [BSG 620.0]
 Artikel 50 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz
 [BSG 152.01]),
@@ -56,8 +57,8 @@ Art. 7
 Sollverbuchung
 
 Aufwand und Ertrag, Ausgaben und Einnahmen bzw. Kosten und Erlöse sind in der Regel zu verbuchen, wenn sie geschuldet sin
-
 oder wenn sie in Rechnung gestellt werden.
+
 Art. 8
 Detailprinzip
 
@@ -126,8 +127,8 @@ Leitsystem das Finanzinformationssystem (FIS). Sie koordiniert die Umsysteme.
 verbindlichen Leistungsumfang und regelt die Qualitätssicherung der Produktionsverfahren.
 Art. 15
 Nebenbücher und Objektklassen
-
 Die Finanzverwaltung ist zuständig für die Anordnung und Bewilligung von Nebenbüchern und Objektklassen.
+
 Art. 16
 Managementinformationssystem
 
@@ -207,6 +208,7 @@ Spezialfinanzierungen und internen Verrechnungen.
 3 Der Ertrag setzt sich zusammen aus Steuern, Einnahmen aus Regalien und Konzessionen, Vermögenserträgen, Entgelten, An
 
 und Beiträgen ohne Zweckbindung, Rückerstattungen von Gemeinwesen, Beiträgen für eigene Rechnung, durchlaufenden Beiträ
+
 Entnahmen aus Spezialfinanzierungen sowie internen Verrechnungen.
 Art. 22
 Rückstellungen: Grundsatz
@@ -265,8 +267,8 @@ Begriff
 Die Investitionsrechnung enthält die Ausgaben und Einnahmen zur Schaffung oder Auflösung von Verwaltungsvermögen.
 Art. 29
 Investitionsausgaben
-
 Als Investitionsausgaben gelten insbesondere:
+
 a
 
 der Erwerb, die Erstellung sowie die Verbesserung von Vermögenswerten im Verwaltungsvermögen, die eine mehrjährige
@@ -361,9 +363,9 @@ bewilligen.
 Art. 36
 Begriffe
 1 Die Mittelflussrechnung gibt auf Stufe Gesamtstaat Auskunft über die Liquiditätsentwicklung und deren Ursachen.
-2 Sie stellt die Zu- und Abgänge des Fonds "Flüssige Mittel" dar.
+2 Sie stellt die Zu- und Abgänge des Fonds 'Flüssige Mittel' dar.
 
-3 Der Fonds "Flüssige Mittel" beinhaltet die Geldmittel und die hochliquiden kurzfristigen Geldforderungen (Fälligkeit innert 90 Ta
+3 Der Fonds 'Flüssige Mittel' beinhaltet die Geldmittel und die hochliquiden kurzfristigen Geldforderungen (Fälligkeit innert 90 Tag
 
 Art. 37
 Gliederung
@@ -1664,7 +1666,7 @@ d
 
 gebundene wiederkehrende Ausgaben bis 200 000 Franken.
 
-2 Das Obergericht, das Verwaltungsgericht, die Steuerrekurskommission und die Finanzkontrolle bewilligen Ausgaben wie folgt:
+2 Die Finanzkontrolle [Fassung vom 27. 10. 2010] bewilligt Ausgaben wie folgt:
 
 a
 
@@ -2187,6 +2189,155 @@ Anhang Deckungsbeitragsausweis
 Anhang Ausgabenbefugnisse
 3
 
+Anhang 2
+zu Artikel 104
+Deckungsbeitragsausweis
+Erlöse
+Direkte Personalkosten
+Übrige direkte Kosten
+Deckungsbeitrag I
+Personalgemeinkosten
+Übrige Gemeinkosten
+Deckungsbeitrag II
+Kosten aus Pflichtkonsum (kantonsintern)
+Deckungsbeitrag III
+Erlöse Staatsbeiträge
+Kosten Staatsbeiträge
+Fiskalische Erlöse und Bussen
+Deckungsbeitrag IV
+STATISTISCHER NACHWEIS
+Durchlaufende Beiträge
+Kosten
+
+Erlöse
+Direkt zuteilbare Investitionen
+Ausgaben
+Einnahmen
+Saldo
+Drittmittel
+Kosten
+Erlöse
+Anhang 3
+zu Artikel 152
+Ausgabenbefugnisse
+Betrag in Franken
+
+zuständiges Organ
+
+Bemerkungen
+
+Neue einmalige Ausgaben
+bis 250 000
+
+Finanzkontrolle [Fassung vom 27. 10. 2010] mit Ausnahme mehrjähriger
+Verpflichtungskredite über 100 000
+
+bis 500 000
+
+Direktionen, Staatskanzlei
+
+mit Ausnahme mehrjähriger
+Verpflichtungskredite über 100 000
+
+über 500 000 bis 1 Million
+
+Regierungsrat
+
+-
+
+über 1 Million bis 2 Millionen
+
+Grosser Rat
+
+unter Vorbehalt ausserordentlicher
+Volksabstimmungen
+
+über 2 Millionen
+
+Grosser Rat
+
+unter Vorbehalt fakultativer
+Volksabstimmungen
+
+Neue wiederkehrende Ausgaben
+bis 50 000
+
+Finanzkontrolle [Fassung vom 27. 10. 2010] -
+
+bis 100 000
+
+Direktionen, Staatskanzlei
+
+-
+
+über 100 000 bis 200 000
+
+Regierungsrat
+
+-
+
+über 200 000 bis 400 000
+
+Grosser Rat
+
+unter Vorbehalt ausserordentlicher
+Volksabstimmungen
+
+über 400 000
+
+Grosser Rat
+
+unter Vorbehalt fakultativer
+Volksabstimmungen
+
+Gebundene einmalige Ausgaben
+bis 500 000
+
+Finanzkontrolle [Fassung vom 27. 10. 2010] mit Ausnahme mehrjähriger
+Verpflichtungskredite über 100 000
+
+bis 1 Million
+
+Direktionen, Staatskanzlei
+
+mit Ausnahme mehrjähriger
+Verpflichtungskredite über 100 000
+
+über 1 Million
+
+Regierungsrat
+
+Finanzkommission, Finanzkontrolle und
+Finanzdirektion erhalten den Beschluss
+zur Kenntnisnahme.
+
+Gebundene wiederkehrende Ausgaben
+bis 100 000
+
+Finanzkontrolle [Fassung vom 27. 10. 2010] -
+
+bis 200 000
+
+Direktionen, Staatskanzlei
+
+mit Ausnahme mehrjähriger
+Verpflichtungskredite über 100 000
+
+über 200 000
+
+Regierungsrat
+
+Finanzkommission, Finanzkontrolle und
+Finanzdirektion erhalten den Beschluss
+zur Kenntnisnahme.
+
+Subdelegation von
+Ausgabenbefugnissen
+
+Die Direktionen und die Staatskanzlei können die ihnen gemäss Artikel 152 Absatz 1 oder durch spezialrechtliche Bestimmungen
+übertragenen Ausgabenbefugnisse ganz oder teilweise an die ihnen unterstellten Ämter, Anstalten, Abteilungen und weitere in de
+Organisationsverordnungen angeführte Organisationseinheiten weiter delegieren (Art. 153). Delegierte Ausgabenbefugnisse sind
+umgehend der Finanzkontrolle zu melden.
 Anhang 4
 3.12.2003 V
 BAG 04–33, in Kraft am 1. 1. 2005
@@ -2199,8 +2350,9 @@ BAG 04–86, in Kraft am 1. 1. 2005
 BAG 06–15, in Kraft am 1. 1. 2006
 15.10.2008 V
 Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
-
 29.10.2008 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), im Kraft am 1. 1. 2009
 20.5.2009 V
 BAG 09–53, in Kraft am 1. 8. 2009
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011
