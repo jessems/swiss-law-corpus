@@ -3,119 +3,92 @@ jurisdiction: "ZG"
 number: "841.12"
 title: "Verfügung über die Verwaltungskostenbeiträge der Ausgleichskasse Zug"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/113074/de"
+version: "2011-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/841.12/versions/353/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20918"
-format: "pdf"
+format: "lexwork"
 ---
 
 841.12
 
-Verfügung über die
-Verwaltungskostenbeiträge der Ausgleichskasse Zug
-vom 15. November 20021)
+Verfügung über die Verwaltungskostenbeiträge der Ausgleichskasse Zug
+
+Vom 25. August 2010 (Stand 1. Januar 2011)
+
 Die Volkswirtschaftsdirektion des Kantons Zug,
-gestützt auf Art. 69 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 19462) und auf § 4 Bst. e des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 28. Januar 19933),
+
+gestützt auf Art. 69 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^1] und auf § 4 Bst. e des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 28. Januar 1993[^2],
+
 verfügt:
-§1
-Grundsatz
-1
-Die Ausgleichskasse Zug erhebt im Rahmen der bundesrechtlichen Bestimmungen von den angeschlossenen Arbeitgebenden, Selbstständigerwerbenden und Nichterwerbstätigen besondere Beiträge zur Deckung der aus
-dem Vollzug der Sozialversicherungswerke des Bundes entstehenden Verwaltungskosten.
-2
-Von Mitgliedern, welche ihrer Beitragspflicht nicht ordnungs- und fristgemäss nachkommen oder sie nicht gemäss den Vorschriften der Ausgleichskasse erfüllen, kann die Ausgleichskasse einen von den nachstehenden Bestimmungen abweichenden Verwaltungskostenbeitrag, höchstens jedoch 3 %
-der massgebenden Versicherungsbeiträge, erheben.
-3
-In speziellen Fällen kann die Ausgleichskasse tiefere Verwaltungskostenansätze festlegen.
 
-GS 27, 567
-SR 831.10
-3)
-BGS 841.1
-1)
-2)
+###### § 1 Grundsatz
 
-1
-2. A. – 1. 1. 2007 – 0
+<sup>1</sup> Die Ausgleichskasse Zug erhebt im Rahmen der bundesrechtlichen Bestimmungen von den angeschlossenen Arbeitgebenden, Selbstständigerwerbenden und Nichterwerbstätigen besondere Beiträge zur Deckung der aus dem Vollzug der Sozialversicherungswerke des Bundes entstehenden Verwaltungskosten.
 
-841.12
-§2
-Beiträge der Arbeitgebenden
-1
-Arbeitgebende schulden einen Verwaltungskostenbeitrag, der nach der
-beitragspflichtigen Lohnsumme (LS) wie folgt abgestuft ist:
-%-Anteile
-Lohnsummen
-der Versicherungsbeiträge
-bis Fr.
-99 999.–
-3,0
-von Fr.
-100 000.– bis Fr.
-199 999.–
-2,5
-von Fr.
-200 000.– bis Fr.
-299 999.–
-2,0
-von Fr.
-300 000.– bis Fr.
-499 999.–
-1,5
-von Fr.
-500 000.– bis Fr. 3 999 999.–
-1,0
-ab Fr. 4 000 000.–
-0,8
-2
-Sofern die jährliche Lohnabrechnung für alle Mitarbeitenden mittels
-elektronischem Datenträger erfolgt, gelten für Arbeitgebende mit Lohnsummen über Fr. 6 000 000.– folgende Ansätze:
-%-Anteile
-Lohnsummen
-der Versicherungsbeiträge
-von Fr. 6 000 000.– bis Fr. 9 999 999.–
-0,7
-von Fr. 10 000 000.– bis Fr. 19 999 999.–
-0,6
-von Fr. 20 000 000.– bis Fr. 29 999 999.–
-0,5
-von Fr. 30 000 000.– bis Fr. 39 999 999.–
-0,4
-ab Fr. 40 000 000.–
-0,3
+<sup>2</sup> Von Mitgliedern, welche ihrer Beitragspflicht nicht ordnungs- und fristgemäss nachkommen oder sie nicht gemäss den Vorschriften der Ausgleichskasse erfüllen, kann die Ausgleichskasse einen von den nachstehenden Bestimmungen abweichenden Verwaltungskostenbeitrag, höchstens jedoch 5 % der massgebenden Versicherungsbeiträge, erheben.
 
-§3
-Beiträge der Selbstständigerwerbenden und Nichterwerbstätigen
-Selbstständigerwerbende und Nichterwerbstätige schulden einen Verwaltungskostenbeitrag, der nach der Höhe des AHV/IV/EO-Beitrags abgestuft
-ist:
-%-Anteile
-Beitragssummen
-der Versicherungsbeiträge
-bis Fr. 9 999.–
-3,0
-von Fr. 10 000.– bis Fr. 19 999.–
-2,5
-von Fr. 20 000.– bis Fr. 29 999.–
-2,0
-von Fr. 30 000.– bis Fr. 49 999.–
-1,5
-von Fr. 50 000.– bis Fr. 79 999.–
-1,0
-ab Fr. 80 000.–
-0,8
-2
+<sup>3</sup> In besonderen Fällen kann die Ausgleichskasse tiefere Verwaltungskostenansätze festlegen.
 
-841.12
-§4
-Schlussbestimmungen
-Diese Verfügung tritt am 1. Januar 2003 in Kraft. Sie ist im Amtsblatt zu
-veröffentlichen und in die Gesetzessammlung aufzunehmen. Gleichzeitig
-wird die Verfügung der Volkswirtschaftsdirektion vom 18. September 20001)
-betreffend Verwaltungskostenbeiträge der Ausgleichskasse Zug aufgehoben.
+###### § 2 Beiträge der Arbeitgebenden
 
-1)
+<sup>1</sup> Arbeitgebende schulden einen Verwaltungskostenbeitrag, der nach der beitragspflichtigen Lohnsumme wie folgt abgestuft ist:
 
-nicht in GS
+| Lohnsummen | %-Anteile der Versicherungsbeiträge |
+|---|---|
+| bis Fr. 100 000.– | 5,00 |
+| von Fr. 100 001.– bis Fr. 250 000.– | 3,00 |
+| von Fr. 250 001.– bis Fr. 500 000.– | 1,50 |
+| von Fr. 500 001.– bis Fr. 1 000 000.– | 1,00 |
+| von Fr. 1 000 001.– bis Fr. 5 000 000.– | 0,70 |
+| von Fr. 5 000 001.– bis Fr. 10 000 000.– | 0,50 |
+| von Fr. 10 000 001.– bis Fr. 25 000 000.– | 0,40 |
+| ab Fr. 25 000 001.– | 0,25 |
 
-3
-2. A. – 1. 1. 2007 – 0
+<sup>2</sup> Sofern die jährliche Lohnabrechnung für alle Arbeitnehmerinnen und Arbeitnehmer mittels elektronischem Datenaustausch erfolgt, gelten für Arbeitgebende mit Lohnsummen über Fr. 1 000 000.– folgende Ansätze:
+
+| Lohnsummen | %-Anteile der Versicherungsbeiträge |
+|---|---|
+| von Fr. 1 000 001.– bis Fr. 5 000 000.– | 0,60 |
+| von Fr. 5 000 001.– bis Fr. 10 000 000.– | 0,40 |
+| von Fr. 10 000 001.– bis Fr. 25 000 000.– | 0,30 |
+| ab Fr. 25 000 001.– | 0,20 |
+
+###### § 3 Beiträge der Selbstständigerwerbenden und Nichterwerbstätigen
+
+<sup>1</sup> Selbstständigerwerbende und Nichterwerbstätige schulden einen Verwaltungskostenbeitrag, der nach der Höhe des AHV/IV/EO-Beitrages abgestuft ist. Versicherte, die lediglich den Mindestbeitrag entrichten, bezahlen einen Verwaltungskostenbeitrag von 5 % der Versicherungsbeiträge.
+
+<sup>2</sup> Versicherte, die mehr als den Mindestbeitrag entrichten, leisten folgende Verwaltungskostenbeiträge:
+
+| Beitragssummen | %-Anteile der Versicherungsbeiträge |
+|---|---|
+| bis Fr. 5’000.– | 4,0 |
+| von Fr. 5’001.– bis Fr. 10’000.– | 3,0 |
+| von Fr. 10’001.– bis Fr. 25’000.– | 2,0 |
+| von Fr. 25’001.– bis Fr. 50’000.– | 1,0 |
+| ab Fr. 50’001.– | 0,8 |
+
+###### § 4 Schlussbestimmungen
+
+<sup>1</sup> Diese Verfügung tritt auf den 1. Januar 2011 in Kraft. Für die Verwaltungskostenansätze für die Beitragsjahre 2010 und früher gelten die bisherigen Ansätze.
+
+<sup>2</sup> Die Verfügung ist im Amtsblatt zu veröffentlichen und in der Bereinigten Gesetzessammlung aufzunehmen.
+
+<sup>3</sup> Gleichzeitig wird die Verfügung der Volkswirtschaftsdirektion vom 15. November 2002[^3] betreffend Verwaltungskostenbeiträge der Ausgleichskasse Zug aufgehoben, soweit sie die Beiträge ab 2011 betreffen.
+
+GS 30, 581
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 25.08.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 581 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.08.2010 | 01.01.2011 | Erstfassung | GS 30, 581 |
+
+[^1]: SR 831.10
+[^2]: BGS 841.1
+[^3]: GS 27, 567
