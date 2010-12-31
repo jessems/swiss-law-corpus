@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU)"
 short: "GebV-BAFU"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20081001-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.014
 
 (Gebührenverordnung BAFU; GebV-BAFU)1
-vom 3. Juni 2005 (Stand am 1. Oktober 2008)
+vom 3. Juni 2005 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19832,
@@ -57,7 +57,7 @@ AS 2005 2603
 1
 Fassung gemäss Anhang 2 Ziff. 5 der V vom 22. Nov. 2006 über die Gebühren und
 Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007
-(SR 730.05).
+(AS 2006 4889).
 2
 SR 814.01
 3
@@ -69,11 +69,11 @@ SR 172.010
 6
 Fassung gemäss Anhang 2 Ziff. 5 der V vom 22. Nov. 2006 über die Gebühren und
 Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007
-(SR 730.05).
+(AS 2006 4889).
 7
 Bezeichnung gemäss Anhang 2 Ziff. 5 der V vom 22. Nov. 2006 über die Gebühren und
 Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007
-(SR 730.05). Diese Änd. ist im ganzen Erlass berücksichtigt.
+(AS 2006 4889). Diese Änd. ist im ganzen Erlass berücksichtigt.
 8
 SR 172.041.1
 
@@ -165,13 +165,8 @@ Art. 8
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Freisetzungsverordnung vom 25. August 199911
-6. Abschnitt (Art. 36–39)
-Aufgehoben
-2. Pflanzenschutzverordnung vom 28. Februar 200112
-Art. 48 Abs. 6
-…
-Art. 8a13
+…11
+Art. 8a12
 
 Übergangsbestimmung zur Änderung vom 22. November 2006
 
@@ -187,19 +182,14 @@ Diese Verordnung tritt am 1. August 2005 in Kraft.
 9
 10
 11
-
 12
-13
 
 [AS 1996 272, 2000 548]
 [AS 2001 2877]
-[1999 2748, 2001 522 Anhang Ziff. 4 1191 Art 51 Ziff. 2 3294 Ziff. II 9, 2003 4793
-Ziff. I 2, 2004 4801 Art. 14, 2005 973 Ziff. II 2603 Art. 8 Ziff. 1 2695 Ziff. II 14 3035
-Art. 69 Ziff. 1, 2006 4705 Ziff. II 81. AS 2008 4377 Art. 60]
-SR 916.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2005 2603 konsultiert werden.
 Eingefügt durch Anhang 2 Ziff. 5 der V vom 22. Nov. 2006 über die Gebühren und
 Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007
-(SR 730.05).
+(AS 2006 4889).
 
 3
 
@@ -207,7 +197,7 @@ Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang14
+Anhang13
 (Art. 4 Abs. 1 Bst. a und b)
 
 Feste Gebührenansätze und Gebührenrahmen
@@ -232,39 +222,38 @@ höchstens aber
 
 20°000
 
-– Bundesgesetz vom 1. Juli 196615 über den Naturund Heimatschutz (Art. 3 Abs. 4)
-– Luftfahrtgesetz vom 21. Dezember 194816
+– Bundesgesetz vom 1. Juli 196614 über den Naturund Heimatschutz (Art. 3 Abs. 4)
+– Luftfahrtgesetz vom 21. Dezember 194815
 (Art. 42 Abs. 3)
-– Luftfahrtverordnung vom 14. November 197317
+– Luftfahrtverordnung vom 14. November 197316
 (Art. 86 Abs. 1)
-– Umweltschutzgesetz vom 7. Oktober 198318
+– Umweltschutzgesetz vom 7. Oktober 198317
 (Art. 41 Abs. 2)
-– Verordnung vom 19. Oktober 198819 über
+– Verordnung vom 19. Oktober 198818 über
 die Umweltverträglichkeitsprüfung (Art. 12 Abs. 2)
-– Gewässerschutzgesetz vom 24. Januar 199120
+– Gewässerschutzgesetz vom 24. Januar 199119
 (Art. 35 Abs. 3 und 48 Abs. 1)
-– Gentechnikgesetz vom 21. März 200321
+– Gentechnikgesetz vom 21. März 200320
 (Art. 21 Abs. 1)
-– Freisetzungsverordnung vom 10. September 200822
+– Freisetzungsverordnung vom 10. September 200821
 (Art. 44 Abs. 1)
+13
 
 14
-
 15
 16
 17
 18
 19
 20
-21
-22
 
 4
 
-Bereinigt gemäss Anhang 3 Ziff. II 3 der V vom 22. Juni 2005 über den Verkehr mit
-Abfällen (SR 814.610),Anhang 2 Ziff. II 5 der V vom 22. Nov. 2006 über die Gebühren
-und Aufsichtsabgaben des Bundesamtes für Energie (SR 730.05) und Anhang 5 Ziff. 4
-der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (SR 814.911).
+Bereinigt gemäss Anhang 3 Ziff. II 3 der V vom 22. Juni 2005 über den Verkehr mit Abfällen (AS 2005 4199), Anhang 2 Ziff. II 5 der V vom 22. Nov. 2006 über die Gebühren
+und Aufsichtsabgaben des Bundesamtes für Energie (AS 2006 4889), Anhang 5 Ziff. 4
+der Freisetzungsverordnung vom 10. Sept. 2008 (AS 2008 4377) und gemäss Art. 61
+Ziff. 1 der Pflanzenschutzverordnung vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6167).
 SR 451
 SR 748.0
 SR 748.01
@@ -272,7 +261,6 @@ SR 814.01
 SR 814.011
 SR 814.20
 SR 814.91
-SR 814.911
 
 Gebührenverordnung BAFU
 
@@ -282,24 +270,24 @@ Franken
 
 –
 
-Einschliessungsverordnung 25. August 199923
+Einschliessungsverordnung 25. August 199922
 (Art. 17 Abs. 1 und 3 sowie Art. 18 Abs. 1)
 
-– Pflanzenschutzmittelverordnung vom 18. Mai 200524
+– Pflanzenschutzmittelverordnung vom 18. Mai 200523
 (Art. 56 Abs. 1–4)
-– Dünger-Verordnung vom 10. Januar 200125
+– Dünger-Verordnung vom 10. Januar 200124
 (Art. 18 Abs. 3 und 30 Abs. 1 und 2)
-– Pflanzenschutzverordnung vom 28. Februar 200126
+– Pflanzenschutzverordnung vom 28. Februar 200125
 (Art. 7 Abs. 2)
-– Futtermittel-Verordnung vom 26. Mai 199927
+– Futtermittel-Verordnung vom 26. Mai 199926
 (Art. 26 Abs. 2 und 3)
-– Tierseuchenverordnung vom 27. Juni 199528
+– Tierseuchenverordnung vom 27. Juni 199527
 (Art. 279 Abs. 1)
-– Verordnung vom 20. April 198829 über die Ein-,
+– Verordnung vom 20. April 198828 über die Ein-,
 Durch- und Ausfuhr von Tieren und Tierprodukten
 (Art. 25 Abs. 3 Bst. e und 50 Abs. 2 Bst. c)
-– Waldgesetz vom 4. Oktober 199130 (Art. 49 Abs. 2)
-– Fischereigesetz vom 21. Juni 199131 (Art. 21 Abs. 4)
+– Waldgesetz vom 4. Oktober 199129 (Art. 49 Abs. 2)
+– Fischereigesetz vom 21. Juni 199130 (Art. 21 Abs. 4)
 2.
 
 Widerruf von Verfügungen über Bundesbeiträge
@@ -307,7 +295,24 @@ Widerruf von Verfügungen über Bundesbeiträge
 2a.
 
 Verwaltungshandlungen nach der Verordnung vom
-22. Juni 200532 über den Verkehr mit Abfällen:
+22. Juni 200531 über den Verkehr mit Abfällen:
+
+21
+22
+23
+24
+25
+
+26
+27
+28
+
+29
+30
+31
+
+500
+
 a. Bewilligung für die Ausfuhr von Abfällen
 
 350–2 500
@@ -316,31 +321,23 @@ b. Zustimmung zur Einfuhr von Abfällen
 
 350–2 500
 
-c. Bezug von 50 oder mehr elektronischen Begleitscheinen
-pro Kalenderjahr, pro Begleitschein
-
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-
-500
-
-0.40
-
+SR 814.911
 SR 814.912
 SR 916.161
 SR 916.171
-SR 916.20
+[AS 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201, 2005 1103 1443 2603
+Art. 8 Ziff. 2, 2006 2531, 2007 1469 Anhang 4 Ziff. 55 2369 4477 Ziff. IV 69 4723 5823
+Ziff. 20, 2008 4377 Anhang 5 Ziff. 13 5865, 2009 2593 5435, 2010 1057. AS 2010 6167
+Art. 60 Ziff. 1]. Siehe heute die Pflanzenschutzverordnung vom 27. Okt. 2010
+(SR 916.20).
 SR 916.307
 SR 916.401
-SR 916.443.11
+[AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
+Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303
+Ziff. I 19, 2001 1337 Anhang Ziff. 5 3294 Ziff. II 16, 2002 1411 4065 Ziff. III 2, 2003
+1598, 2004 3113, 2005 5493 Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II 104,
+2007 1469 Anhang 4 Ziff. 60 1847 Art. 53 Abs. 3. AS 2007 1847 Art. 50]. Siehe heute:
+die V vom 18. April 2007 (SR 916.443.10).
 SR 921.0
 SR 923.0
 SR 814.610
@@ -353,11 +350,17 @@ Schutz des ökologischen Gleichgewichts
 
 Franken
 
+c. Bezug von 50 oder mehr elektronischen Begleitscheinen
+pro Kalenderjahr, pro Begleitschein
 3.
 
 Verwaltungshandlungen nach der Freisetzungsverordnung
 vom 10. September 2008:
 a. Bewilligung von Freisetzungsversuchen
+
+3a.
+
+0.40
 
 1000–20 000
 
@@ -374,13 +377,27 @@ d. Verfügung weiterer Massnahmen
 
 1000– 5 000
 
+900
+
+Verwaltungshandlungen nach der Pflanzenschutzverordnung
+vom 27. Oktober 201032:
+a. Ausstellen eines Pflanzenpasses
+
+50
+
+b. Ausstellen eines Pflanzenschutzzeugnisses
+
+50
+
+c. Behandlung einer Einfuhrbewilligung
+
+50
+
 4.
 
 Kontrolle der Betriebsführung im Bereich des forstlichen
 Vermehrungsguts nach der Waldverordnung
 vom 30. November 199233
-
-200– 1 000
 
 5.
 
@@ -392,17 +409,40 @@ Bewilligungen nach der Jagdverordnung vom
 Bewilligung für das Einsetzen von landes- und standortfremden Fischen und Krebsen nach der Verordnung vom
 24. November 199335 zum Bundesgesetz über die Fischerei
 
-7.
+500
 
 Informations- und Weiterbildungsveranstaltungen
 je Person und Tag
 
-900
-
-500
-
-500
 200
+
+7.
+
+32
+
+33
+34
+35
+
+6
+
+200– 1 000
+
+500
+
+[AS 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201, 2005 1103 1443 2603
+Art. 8 Ziff. 2, 2006 2531, 2007 1469 Anhang 4 Ziff. 55 2369 4477 Ziff. IV 69 4723 5823
+Ziff. 20, 2008 4377 Anhang 5 Ziff. 13 5865, 2009 2593 5435, 2010 1057. AS 2010 6167
+Art. 60 Ziff. 1]. Siehe heute die Pflanzenschutzverordnung vom 27. Okt. 2010
+(SR 916.20).
+SR 921.01
+SR 922.01
+SR 923.01
+
+814.014
+
+Gebührenverordnung BAFU
+
 Franken pro Station
 und Jahr
 
@@ -428,41 +468,16 @@ Monatliche Zustellung
 – Grundgebühr
 zusätzlich für
 – Limnigramme, Thermogramm- oder NADUF-Plots
-
-33
-34
-35
-36
-37
-38
-
-6
-
-SR 921.01
-SR 922.01
-SR 923.01
-SR 814.20
-SR 721.100
-SR 721.100.1
-
-540
-24
-140
-96
-
-814.014
-
-Gebührenverordnung BAFU
-
-Franken pro Station
-und Jahr
-
 – weitere Exemplare
 – tägliche oder stündliche Mittelwerte oder Ganglinienwerte in digitaler Form
 Zustellung jeweils nach Erscheinen von Wassermessergebnissen
 – Grundgebühr
 zusätzlich pro Wassermessung
 
+540
+24
+140
+96
 24
 12
 70
@@ -473,7 +488,9 @@ Franken
 
 8.1.3
 
-8.2
+36
+37
+38
 
 Einzelbezug ohne Abonnement
 Behandlungsgebühr pro Bestellung
@@ -509,32 +526,12 @@ je Grafik
 Bezug von Daten in digitaler Form oder als grafische
 Darstellung
 Bearbeitungsgebühr pro Bestellung
-zusätzlich pro Station, Messparameter und Jahr
-– für Tagesmittel, monatliche Mittel- oder Extremwerte, je
-zusätzlich pro Station, Messparameter und Monat
-– für stündliche Mittelwerte oder Ganglinienwerte, je
-zusätzlich für Extremwertstatistiken nach Standardverfahren,
-– je Zeitreihe
-zusätzlich für spezielle Auswertungen, Grafiken und
-Zusammenstellungen
-Bezug von Daten ab Messstation
-Anschluss an den Hochwasseralarm
-Abonnement pro Station und Jahr
-Bewilligung zur telefonischen Abfrage von Messwerten
-– digital (mit Modem), pro Station und Jahr
-Mitbenutzung von Messstationen mit Geräten des Kunden
-und Abgabe des Messsignals
-– pro Station und Jahr
 
 100
-1
-1
-15
-Zeitaufwand
-Zeitaufwand
-800
-540
-1100
+
+SR 814.20
+SR 721.100
+SR 721.100.1
 
 7
 
@@ -544,10 +541,28 @@ Schutz des ökologischen Gleichgewichts
 
 Franken
 
+zusätzlich pro Station, Messparameter und Jahr
+– für Tagesmittel, monatliche Mittel- oder Extremwerte, je
+zusätzlich pro Station, Messparameter und Monat
+– für stündliche Mittelwerte oder Ganglinienwerte, je
+zusätzlich für Extremwertstatistiken nach Standardverfahren,
+– je Zeitreihe
+zusätzlich für spezielle Auswertungen, Grafiken und
+Zusammenstellungen
+8.2
+
 8.3
 
 8.4
 
+Bezug von Daten ab Messstation
+Anschluss an den Hochwasseralarm
+Abonnement pro Station und Jahr
+Bewilligung zur telefonischen Abfrage von Messwerten
+– digital (mit Modem), pro Station und Jahr
+Mitbenutzung von Messstationen mit Geräten des Kunden
+und Abgabe des Messsignals
+– pro Station und Jahr
 Lieferung von Wasserstands- und Abflussvorhersagen
 Jahresabonnement für die tägliche Vorhersage per Fax
 – für die Übermittlung im Inland
@@ -574,7 +589,17 @@ Benützung der Kalibrierstelle
 8.5.1
 
 Kalibrierung hydrometrischer Flügel
-Befestigungsart der Flügel
+
+8
+
+1
+1
+15
+Zeitaufwand
+Zeitaufwand
+800
+540
+1100
 
 3980
 4160
@@ -585,6 +610,12 @@ Zeitaufwand
 130–800
 160–450
 200
+
+814.014
+
+Gebührenverordnung BAFU
+
+Befestigungsart der Flügel
 
 in Franken, Kalibrierung bis Geschwindigkeiten von
 1,0 m/s
@@ -635,29 +666,20 @@ Franken
 
 8.5.2
 
-8
+8.5.3
 
 Kalibrierung induktiver Messgeräte
 v = 3,5 m/s
 v < 3,5 m/s
 Für jedes zusätzliche Zertifikat
-
-325
-140–325
-9
-
-Gebührenverordnung BAFU
-
-814.014
-
-Franken
-
-8.5.3
-
 Benützung der Kalibrierstelle für andere Zwecke
 Benützung der Kalibrierstelle und der Einrichtungen,
 inklusive Unterstützung durch einen Mitarbeiter des
 Amtes, pro Tag (max. 9 Stunden)
+
+325
+140–325
+9
 
 1280
 
