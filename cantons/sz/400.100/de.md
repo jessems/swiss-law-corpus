@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.100"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/83554/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16917"
 format: "pdf-layout"
 ---
@@ -712,11 +712,11 @@ Bei Einhaltung des Gebäudeabstandes können die Grenzabstände durch einen Dien
 
 <sup>1</sup> Während der Auflagefrist kann gegen das Bauvorhaben Einsprache erhoben werden.
 
-<sup>2</sup> Öffentlich-rechtliche Einsprachen sind nach Massgabe der Verordnung über die Verwaltungsrechtspflege bei der Bewilligungsbehörde, privatrechtliche Einsprachen nach Massgabe der Zivilprozessordnung beim zuständigen Einzelrichter für den Ort der gelegenen Sache einzureichen.
+<sup>2</sup> Öffentlich-rechtliche Einsprachen sind nach Massgabe der Verordnung über die Verwaltungsrechtspflege bei der Bewilligungsbehörde, privatrechtliche Einsprachen nach Massgabe der Justizverordnung beim zuständigen Einzelrichter für den Ort der gelegenen Sache einzureichen.
 
 <sup>3</sup> Spätere Einsprachen sind zulässig, wenn die baulichen Vorkehren aus dem Baugespann und den aufgelegten Plänen nicht deutlich ersichtlich waren oder ihnen widersprechen.
 
-<sup>4</sup> Die Bewilligungsbehörde beurteilt öffentlich-rechtliche, der Einzelrichter im beschleunigten Verfahren privatrechtliche Einsprachen. Beide Verfahren sind in der Regel unabhängig voneinander und ohne Verzug zu Ende zu führen.
+<sup>4</sup> Die Bewilligungsbehörde beurteilt öffentlich-rechtliche, der Einzelrichter im summarischen Verfahren privatrechtliche Einsprachen. Beide Verfahren sind in der Regel unabhängig voneinander und ohne Verzug zu Ende zu führen.
 
 ###### § 81[^53] e) Entscheide
 
@@ -806,7 +806,7 @@ Der Kantonsrat ist ermächtigt, unter Vorbehalt des fakultativen Referendums Vor
 
 ###### § 92[^63] 3. Strafbestimmungen
 
-<sup>1</sup> Wer Bauten und Anlagen ohne Baubewilligung oder in Abweichung einer Baubewilligung errichtet, ändert oder umnutzt, wird nach den Vorschriften der Verordnung über den Strafprozess im Kanton Schwyz mit Busse bis Fr. 50 000.-- bestraft. Bei Gewinnsucht ist die Strafbehörde an den Höchstbetrag der Busse nicht gebunden.
+<sup>1</sup> Wer Bauten und Anlagen ohne Baubewilligung oder in Abweichung einer Baubewilligung errichtet, ändert oder umnutzt, wird nach den Vorschriften der Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bis Fr. 50 000.-- bestraft. Bei Gewinnsucht ist die Strafbehörde an den Höchstbetrag der Busse nicht gebunden.
 
 <sup>2</sup> Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen durch Bauherren, Eigentümer, sonstige Berechtigte, Projektverfasser, Unternehmer und Bauleiter. Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -936,7 +936,7 @@ Mai 2000:[^67]
 
 <sup>3</sup> Die beim Inkrafttreten dieser Änderung bei kantonalen Amtsstellen hängigen Baugesuche sind durch diese zu Ende zu führen.
 
-[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146) und vom 16. September 2009 (Energiegesetz, GS 22-77b).
+[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146), vom 16. September 2009 (Energiegesetz, GS 22-77b) und vom 18. November 2009 (JV, GS 22-82ae).
 [^2]: Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113 Nein (Abl 1987 1193); Änderungen vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember 1996 mit 20 121 Ja gegen 10 108 Nein (Abl 1996 1671), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085) und vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4 429 Nein (Abl 2007 2188).
 [^3]: Abs. 1 in der Fassung vom 8. Mai 1996.
 [^4]: Abs. 3 in der Fassung vom 19. September 2007.
@@ -987,7 +987,7 @@ Mai 2000:[^67]
 [^49]: Abs. 3 in der Fassung vom 19. September 2007.
 [^50]: Abs. 2 und 3 in der Fassung vom 8. Mai 1996.
 [^51]: Abs. 1, 2 und 3 (neu) in der Fassung vom 19. September 2007.
-[^52]: Abs. 2 und 4 in der Fassung vom 8. Mai 1996.
+[^52]: Abs. 2 und 4 in der Fassung vom 18. November 2009.
 [^53]: Abs. 1 bis 3 in der Fassung vom 19. September 2007.
 [^54]: Überschrift und Abs. 2 (neu) in der Fassung vom 8. Mai 1996, Abs. 1 in der Fassung vom 19. September 2007.
 [^55]: Fassung vom 19. September 2007 (Abs. 3 neu).
@@ -998,7 +998,7 @@ Mai 2000:[^67]
 [^60]: SRSZ 173.111.
 [^61]: Überschrift, Abs. 1 Bst. c bis e und Abs. 2 (neu) in der Fassung vom 19. September 2007.
 [^62]: Abs. 1 in der Fassung vom und Abs. 2 bis 4 neu eingefügt am 19. September 2007.
-[^63]: Abs. 1 bis 3 in der Fassung vom und Abs. 4 neu eingefügt am 19. September 2007.
+[^63]: Abs. 1 in der Fassung vom 18. November 2009; Abs. 2 bis 3 in der Fassung vom und Abs. 4 neu eingefügt am 19. September 2007.
 [^64]: Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 in der Fassung vom 19. September 2007.
 [^65]: GS 16-59.
 [^66]: SRSZ 231.110; GS 16-427.
@@ -1012,4 +1012,4 @@ Mai 2000:[^67]
 [^74]: SRSZ 451.100; GS 16-313.
 [^75]: SRSZ 420.110; GS 18-363.
 [^76]: SRSZ 213.421; GS 17-376.
-[^77]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 16. September 2009 am 1. April 2010 (Abl 2010 450).
+[^77]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 16. September 2009 am 1. April 2010 (Abl 2010 450) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
