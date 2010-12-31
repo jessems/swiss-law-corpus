@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "914.000"
 title: "Veterinärgesetz"
 lang: "rm"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/40408/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40411/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7814"
 format: "pdf"
 ---
@@ -1151,6 +1151,9 @@ l'obligaziun da
 dumandar ina
 permissiun
 
+2. periclitaziun
+tras animals
+
 2. ulteriuras
 cuntravenziuns
 
@@ -1159,9 +1162,6 @@ giuridicas e
 societads
 
 Surannaziun
-
-Cumpetenza
-e procedura
 
 Disposiziuns penalas
 
@@ -1172,6 +1172,18 @@ las professiuns suttamessas a l'obligaziun da dumandar ina permissiun tenor ques
 cun multa fin 20 000 francs.
 2
 Indrizs, apparats e substanzas che servan a pratitgar ina professiun scumandada vegnan confiscads senza indemnisaziun.
+Art. 76a 1)
+1
+Cun ina multa vegn chastià, tgi che:
+a) na tegna betg a ferm en moda suffizienta in animal privlus;
+b) chaschuna in privel per umans u per chaussas cun provocar, cun
+spaventar u cun liberar senza dretg animals;
+c) chatscha in animal sin umans u sin auters animals;
+d) na retegna betg in animal che stat sut sia surveglianza d'attatgar
+umans u auters animals.
+2
+Sch'igl è avant maun ina cuntravenziun cunter l'alinea 1, po l'uffizi
+ordinar che l'animal vegnia mazzà.
 Art. 77
 Tgi che violescha sapientivamain u per negligientscha questa lescha u relaschs chantunals u communals che sa basan sin quella, vegn chastià cun
 multa fin 20 000 francs.
@@ -1184,15 +1196,10 @@ Art. 79
 Cuntravenziuns cunter questa lescha u cunter relaschs che sa basan sin
 quella suranneschan entaifer dus onns dapi che l'act chastiabel è vegnì terminà. La surannaziun absoluta entra en vigur suenter tschintg onns. Il
 chasti d'ina cuntravenziun surannescha en tschintg onns.
-Art. 80
-Surpassaments da questa lescha, da sias disposiziuns executivas 1) sco er
-da la legislaziun federala surordinada respectiva vegnan giuditgads da
-l'autoritad administrativa chantunala cumpetenta tenor las disposiziuns da
-la lescha davart la procedura penala 2) concernent la procedura penala
-davant autoritads administrativas.
 
-1) DG 914.100
-2) DG 350.100
+1) integrà tenor la cifra 29 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en
+
+vigur il 1. da schaner 2011
 
 20
 
@@ -1202,11 +1209,19 @@ Lescha davart ils fatgs veterinars (LVet)
 
 914.000
 
-XIII. Disposiziuns finalas
+Art. 80 1)
+Surpassaments da questa lescha, da sias disposiziuns executivas sco er da Cumpetenza
+la legislaziun federala surordinada respectiva vegnan giuditgads da e procedura
+l'autoritad administrativa chantunala cumpetenta tenor las disposiziuns
+davart la procedura penala davant autoritads administrativas.
+XIII.
+
+Disposiziuns finalas
+
 Art. 81
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart ils Aboliziun dal
 dretg vertent
-fatgs da veterinari dals 25 da settember 1994 1).
+fatgs da veterinari dals 25 da settember 1994 2).
 Art. 82
 1
 Disposiziuns
@@ -1227,18 +1242,21 @@ ina permissiun tenor ils artitgels 13 ss. da questa lescha, sch'ella cumenza
 puspè cun sia activitad.
 Art. 83
 1
-Questa lescha è suttamessa al referendum facultativ 2).
+Questa lescha è suttamessa al referendum facultativ 3).
 2
-La regenza fixescha il termin da l'entrada en vigur 3) da questa lescha.
+La regenza fixescha il termin da l'entrada en vigur 4) da questa lescha.
 
 Referendum,
 entrada en vigur
 
-1) CUL 1994, 3126
-2) Il termin da referendum è scadì ils 12 da december 2007 senza ch'i saja vegnì
+1) versiun tenor la cifra 29 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en
+
+vigur il 1. da schaner 2011
+2) CUL 1994, 3126
+3) Il termin da referendum è scadì ils 12 da december 2007 senza ch'i saja vegnì
 
 fatg in tal
-3) messa en vigur cun CR dals 11 da november 2008 per il 1. da december 2008
+4) messa en vigur cun CR dals 11 da november 2008 per il 1. da december 2008
 
 1-1-2011
 
