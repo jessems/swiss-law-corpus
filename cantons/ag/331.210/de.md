@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.210"
 title: "Dekret über das Verfahren gemäss § 18 Spitalgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.210/versions/465/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.210/versions/917/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über das Verfahren gemäss § 18 Spitalgesetz
 
 (VD-SpiG)
 
-Vom 02.12.2003 (Stand 01.01.2009)
+Vom 02.12.2003 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>2</sup> Richterlich bestimmte Fristen sind nur ausnahmsweise, aus wichtigen Gründen, zu erstrecken.
 
-<sup>3</sup> Die Vorschriften über die Gerichtsferien gelten nicht.
+<sup>3</sup> Die Vorschriften über den Stillstand der Fristen des Zivilprozessrechts gelten nicht. \*
 
 ###### § 5 Zweiter Schriftenwechsel
 
@@ -91,6 +91,8 @@ i.V. Meier
 | 11.12.2007 | 01.01.2009 | § 1 Abs. 2 | geändert | 2008 S. 392 |
 | 11.12.2007 | 01.01.2009 | § 4 Abs. 1 | geändert | 2008 S. 392 |
 | 11.12.2007 | 01.01.2009 | § 6 Abs. 2 | geändert | 2008 S. 392 |
+| 23.03.2010 | 01.01.2011 | § 4 Abs. 3 | geändert | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 6 Abs. 2 | geändert | 2010/5-08 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -99,7 +101,9 @@ i.V. Meier
 | Erlass | 02.12.2003 | 01.01.2004 | Erstfassung | 2003 S. 378 |
 | § 1 Abs. 2 | 11.12.2007 | 01.01.2009 | geändert | 2008 S. 392 |
 | § 4 Abs. 1 | 11.12.2007 | 01.01.2009 | geändert | 2008 S. 392 |
+| § 4 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
 | § 6 Abs. 2 | 11.12.2007 | 01.01.2009 | geändert | 2008 S. 392 |
+| § 6 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
 
 [^1]: SAR 331.200
 [^2]: SAR 271.200
