@@ -1,436 +1,260 @@
 ---
 jurisdiction: "ZH"
 number: "700.7"
-title: "Verordnung über die Organisation und den Geschäftsgang der Baurekurskommissionen"
+title: "Organisationsverordnung des Baurekursgerichts"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/123644/de"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/700.7-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22243"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Organisation/Geschäftsgang der Baurekurskommissionen – V
-
-700.7
-
-Verordnung
-über die Organisation und den Geschäftsgang
-der Baurekurskommissionen
-(vom 20. Juli 1977)1
-Der Regierungsrat beschliesst:
-
-A. Sitz, Wahl und Organisation
-§ 1. Die Baurekurskommissionen haben ihren Sitz in Zürich.
-
-Sitz
-
-§ 2. Die Mitglieder, die Ersatzmitglieder und die Präsidenten der Wahl und
-Anstellung
-Baurekurskommissionen werden durch den Kantonsrat gewählt.
-A. Mitglieder
-14
-...
-§ 3. Der Regierungsrat beschliesst auf Antrag der Direktion des B. Beamte und
-Innern den Stellenplan der zentralen Kanzlei der Baurekurskommis- Angestellte
-sionen.
-Die Beamten werden auf Antrag der Direktion des Innern durch
-den Regierungsrat gewählt, die Angestellten durch die Direktion des
-Innern ernannt.
-Im übrigen gelten für das Dienstverhältnis der Beamten und Angestellten der Baurekurskommissionen inhaltlich und verfahrensmässig
-die allgemeinen Vorschriften über das Dienstverhältnis von Beamten
-und Angestellten.
-§ 4. Die Präsidentenkonferenz setzt sich aus den Präsidenten und Organisation
-Vizepräsidenten der Baurekurskommissionen zusammen. Sie tagt un- A. Präsidententer der Leitung des Vorsitzenden der Konferenz; im Verhinderungsfall konferenz
-amtet sein Stellvertreter.
-Ihr obliegt
-a) die Wahl des Vorsitzenden und seines Stellvertreters;
-b) die Aufsicht über die Kanzlei;
-c) die Vorbereitung der Personalgeschäfte der Kanzlei;
-d) die Verabschiedung des zusammenfassenden jährlichen Geschäftsberichtes an die Direktion des Innern9 zuhanden des Regierungsrates;
-e) der Verkehr mit den Aufsichtsbehörden in Geschäften, welche die
-Kanzlei betreffen und nicht aufgrund ihrer untergeordneten Bedeutung vom Kanzleichef selbst erledigt werden;
-1.1.98 - 20
-
-1
-
-700.7
-
-Organisation/Geschäftsgang der Baurekurskommissionen – V
-
-f) die Beratung von grundsätzlichen Rechtsfragen auf Ersuchen eines
-Mitglieds der Präsidentenkonferenz, einer Baurekurskommission
-oder des Kanzleichefs;
-g) die Freigabe von grundsätzlichen Entscheiden einzelner Baurekurskommissionen zur Veröffentlichung.
-B. Baurekurskommission als
-Gesamtbehörde
-
-§ 5. Der einzelnen Baurekurskommission als Gesamtbehörde
-obliegt
-a) die Wahl ihres Vizepräsidenten aus den ordentlichen Mitgliedern;
-b) die Verabschiedung ihres Geschäftsberichtes über ihre Tätigkeit
-zuhanden der Präsidentenkonferenz;
-c) der Verkehr mit der Aufsichtsbehörde mit Ausnahme der Geschäfte, die der Präsidentenkonferenz vorbehalten sind oder aufgrund ihrer untergeordneten Bedeutung vom Präsidenten selbständig erledigt werden;
-d) die Beratung von grundsätzlichen Rechtsfragen auf Ersuchen eines
-Mitglieds oder des Kanzleichefs;
-e) die Behandlung anderer Geschäfte, die ihr vom Präsidenten oder
-von der Präsidentenkonferenz überwiesen worden sind.
-
-C. Präsident und
-Vizepräsident
-
-§ 6. Der Präsident der Baurekurskommission führt über seine
-Kommission den Vorsitz und vertritt diese nach aussen. Im Verhinderungsfall wird er durch den Vizepräsidenten vertreten.
-
-D. Kanzleichef
-
-§ 7. Der Kanzleichef beaufsichtigt und leitet die Kanzlei.
-An den Sitzungen der einzelnen Baurekurskommissionen als Gesamtbehörden und der Präsidentenkonferenz nimmt er mit beratender
-Stimme und dem Recht auf Antragstellung teil. Er oder sein Stellvertreter besorgt die jeweiligen Sekretariatsgeschäfte und bereitet zuhanden des Vorsitzenden die der Präsidentenkonferenz übertragenen Verwaltungsgeschäfte vor.
-Der Kanzleichef setzt die einzelnen Baurekurskommissionen über
-grundsätzliche Entscheide der andern in Kenntnis und unterbreitet
-wesentliche Abweichungen in der Praxis den betreffenden Baurekurskommissionen als Gesamtbehörden. Falls keine Einigung erzielt werden kann, legt er die Differenz der Präsidentenkonferenz zur Beratung
-vor. In dringlichen Fällen kann er die Einberufung ausserordentlicher
-Sitzungen verlangen.
-Soweit die Geschäftslast es erlaubt, übt er die Funktion eines Sekretärs aus.
-
-E. Aufsicht
-
-§ 8. Die Aufsicht über den Geschäftsgang der Baurekurskommissionen obliegt der Direktion des Innern, die Oberaufsicht dem Regierungsrat.
-2
-
-Organisation/Geschäftsgang der Baurekurskommissionen – V
-
-700.7
-
-B. Das Verfahren
-I. Grundsatz
-§ 9. Das Verfahren der Baurekurskommission richtet sich nach Grundsatz
-den Vorschriften des Verwaltungsrechtspflegegesetzes2 und des Planungs- und Baugesetzes6.
-
-II. Besetzung und Verhandlung
-§ 10. Nach Eingang eines Geschäftes bezeichnet der Präsident Besetzung
-den Referenten und den Koreferenten. Er trägt dabei der fachlichen A. Allgemein
-Eignung, der Geschäftslast und der Ortskenntnis der Mitglieder Rechnung.15
-Der Kanzleichef bezeichnet den für das Geschäft verantwortlichen
-Sekretär.8
-Die Bestellung fester Kammern ist unzulässig.
-§ 11.9 Der Präsident führt den Vorsitz und leitet die Kommis- B. Vorsitz
-sionsaugenscheine.
-Er trifft die erforderlichen Entscheide über die aufschiebende Wirkung eines Rekurses. Er stellt Antrag über vorsorgliche Massnahmen;
-in dringlichen Fällen entscheidet er selber.
-§ 12.9 Der Referent stellt der Kommission Antrag über die Vor-, C. Referent
-Zwischen- und Endentscheide.
-Er kann Referentenaudienzen und im Einverständnis mit den Parteien selbständig Augenscheine und sonstige mündlich durchzuführende Untersuchungshandlungen vornehmen.
-Bei Bedarf erstattet er einen schriftlichen Fachbericht.
-§ 13.9 Der Sekretär leitet namens des Referenten den Schriften- D. Sekretär
-wechsel; er kann Amtsberichte und schriftliche Auskünfte einholen.
-Er arbeitet die schriftlichen Anträge und Begründungen aus. Der
-Kanzleichef kann verlangen, dass sie ihm zum Visum vorgelegt werden.
-§ 14.9 Die Anträge und Begründungen sind mit den Akten wäh- E. Vorbereitung
-rend mindestens fünf Arbeitstagen vor der Sitzung am Sitz der Kanzlei der Verhandlung
-zur Einsichtnahme durch die Kommissionsmitglieder aufzulegen.
-§ 15.9 Die Baurekurskommission entscheidet nach mündlicher Verhandlung
-Beratung.
-A. Allgemein
-
-1.1.98 - 20
-
-3
-
-700.7
-
-Organisation/Geschäftsgang der Baurekurskommissionen – V
-
-Vor- und Zwischenentscheide, formelle Erledigungen und dringliche Sachentscheide können bei Einstimmigkeit auf dem Zirkulationsweg getroffen werden.
-B. Wortmeldung
-
-§ 16.9 Bei den Beratungen stellt der Referent seinen Antrag.
-Hierauf äussern sich der Koreferent und der Präsident. Anschliessend kann sich der Sekretär mit beratender Stimme äussern und Anträge stellen.
-
-C. Abstimmung
-und Minderheitsantrag
-
-§ 17.9 Die Kommissionsmitglieder sind verpflichtet, bei allen Abstimmungen ihre Stimme abzugeben.
-Die Minderheit ist mit Einschluss des Sekretärs berechtigt, ihre abweichende Ansicht zu Erledigungs-, Vor- oder weiterziehbaren Zwischenentscheiden mit Begründung in das Protokoll aufnehmen zu lassen. Den Parteien wird von der Aufnahme eines Minderheitsantrags in
-das Protokoll Kenntnis gegeben.
-
-Verbot
-des Berichtens
-
-§ 18. Den Parteien oder Aufsichtsbehörden ist untersagt, Mitglieder der Baurekurskommission oder Kanzleibeamte ausserhalb des
-Verfahrens von der Streitsache zu unterrichten oder sie in anderer
-Weise zu beeinflussen; vorbehalten bleiben Massnahmen, die in einem
-besonderen aufsichtsrechtlichen Verfahren angeordnet werden.
-
-III. Verfahrensablauf
-Schriftenwechsel
-
-§ 19. Erweist sich nicht zum vornherein, dass auf den Rekurs
-nicht eingetreten werden kann oder dieser unbegründet ist, so werden
-von der Vorinstanz die Akten beigezogen. Gleichzeitig wird unter Benachrichtigung des Rekurrenten den am Verfahren Beteiligten, den in
-der Sache zuständigen kantonalen Aufsichtsbehörden und allenfalls
-verpflichtend der Vorinstanz unter Ansetzung einer Frist Gelegenheit
-zur schriftlichen Vernehmlassung gegeben.
-Ein zweiter Schriftenwechsel oder eine mündliche Verhandlung
-findet nur statt, wenn der Anspruch auf rechtliches Gehör es erfordert
-oder die Feststellung des richtigen Rechts wesentlich erleichtert wird.
-
-Vorsorgliche
-Massnahmen
-und aufschiebende Wirkung
-
-§ 20. Unmittelbar nach durchgeführtem Schriftenwechsel wird
-über allfällige vorsorgliche Massnahmen und auf Antrag oder allenfalls von Amtes wegen über den Umfang der aufschiebenden Wirkung
-im Sinne von § 339 des Planungs- und Baugesetzes6 entschieden.
-In dringlichen Fällen können diese Entscheide in einem früheren
-Zeitpunkt getroffen werden, allenfalls nach Durchführung eines darauf beschränkten Schriftenwechsels mit verkürzten Fristen.
-
-4
-
-Organisation/Geschäftsgang der Baurekurskommissionen – V
-
-700.7
-
-§ 21. Die Baurekurskommission untersucht den Sachverhalt im Untersuchung
-Sinne von § 7 des Verwaltungsrechtspflegegesetzes2.
-A. Allgemein
-§ 22. Auskunftspersonen werden ermahnt, wahrheitsgetreu Aus- B. Auskunftskunft zu geben; das Recht zur förmlichen Zeugeneinvernahme steht personen
-den Baurekurskommissionen nicht zu.
-§ 23. Werden Sachverständige zugezogen, ist den am Verfahren C. SachBeteiligten eine kurze Frist anzusetzen, um allfällige Ausstands- oder verständige
-Ablehnungsgründe im Sinne des Gerichtsverfassungsgesetzes3 geltend I. Bestellung
-zu machen.
-§ 24. Dem Sachverständigen wird seine Aufgabe schriftlich oder II. Instruktion
-in mündlicher Verhandlung erläutert.
-Den am Verfahren Beteiligten kann Gelegenheit gegeben werden,
-sich zur Fragestellung an den Sachverständigen zu äussern und Änderungs- oder Ergänzungsanträge zu stellen.
-Dem Sachverständigen werden die zur Erfüllung seines Auftrages
-notwendigen Akten zur Verfügung gestellt.
-§ 25. Der Sachverständige hat nach bestem Wissen und Gewissen III. Ermahnung
-zu amten und ist zur Verschwiegenheit verpflichtet. Auf diese Pflichten
-wird er bei der Ernennung aufmerksam gemacht, unter Hinweis auf
-die strafrechtlichen Folgen eines wissentlich unrichtigen Gutachtens
-und der Verletzung des Amtsgeheimnisses.
-§ 26. Sind die Akten nach Durchführung des Schriftenwechsels D. Stellungdurch Untersuchungshandlungen wesentlich ergänzt worden, ist den nahme der
-Verfahren
-am Verfahren Beteiligten unter Anordnung einer Frist Gelegenheit am
-Beteiligten
-zur Stellungnahme zu geben.
-§ 27. Die Erledigungsentscheide enthalten
-Entscheide
-A. Anforderuna) als Einleitung
-gen
-1. die Bezeichnung der Baurekurskommission und die Namen der
-mitwirkenden Mitglieder sowie des Sekretärs;
-2. das Datum der Sitzung, in welcher der Entscheid gefällt worden
-ist, bei Zirkulationsentscheiden das Datum des Abschlusses der
-Zirkulation;
-3. die Bezeichnung der Parteien mit Namen oder Firmen und
-Adressen;
-4. Namen und Adressen der Parteivertreter;
-5. die Benennung der Streitsache;
-
-1.1.98 - 20
-
-5
-
-700.7
-
-Organisation/Geschäftsgang der Baurekurskommissionen – V
-
-b) als Begründung
-6. eine kurze Umschreibung des Sachverhalts und die Anträge
-der Parteien;
-7. eine Zusammenfassung der Parteivorbringen und die wesentlichen Gründe für den Entscheid;
-c) als Dispositiv
-8. den Erledigungsentscheid selbst, allenfalls von der ordentlichen gesetzlichen Regelung abweichende Anordnungen über
-die aufschiebende Wirkung eines Rechtsmittels, die Festsetzung der Gebühren sowie den Entscheid über die Kostenauflage und allfällige Umtriebsentschädigungen;
-9. die Rechtsmittelbelehrung;
-10. die Personen und Amtsstellen, denen der Entscheid mitzuteilen ist.
-Für die übrigen Entscheide gilt Absatz 1 sinngemäss; einer Begründung bedürfen sie nur, wenn sie weiterziehbar sind.
-B. Unterzeichnung und
-Genehmigung
-
-§ 28. Vorentscheide, weiterziehbare Zwischenentscheide und
-Endentscheide der Baurekurskommissionen werden vom Präsidenten
-und vom Sekretär unterzeichnet.11
-Mit der Unterzeichnung genehmigt der Präsident die Redaktion
-des Entscheides. Die Kommissionsbesetzung kann sich die Genehmigung vorbehalten.
-Endentscheide im Verfahren nach § 335 Abs. 3 PBG6 werden vom
-Präsidenten oder vom Referenten und vom Sekretär unterzeichnet.10
-Für andere Entscheide und Anordnungen genügt die Unterschrift
-des Sekretärs.
-
-C. Form
-der Mitteilung
-
-§ 29.9 Die Mitteilung der Entscheide erfolgt durch Fotokopien
-der Originale. Auf Verlangen beglaubigt der Sekretär die Übereinstimmung mit dem Original.
-
-IV. Sonstige Verfahrensvorschriften
-Aktenverzeichnis und Protokoll
-A. Aktenführung
-
-§ 30. Die Kanzlei registriert jedes Verfahren unter dem Eingangs- und dem Erledigungsdatum sowie dem Namen des Rekurrenten.9
-Sie führt für jedes Verfahren ein chronologisch geordnetes Aktenverzeichnis.9
-
-6
-
-Organisation/Geschäftsgang der Baurekurskommissionen – V
-
-700.7
-
-Für das Recht zur Akteneinsicht gilt das Verwaltungsrechtspflegegesetz2; in streitigen Fällen entscheidet der Präsident oder bei
-dessen Abwesenheit der Kanzleichef.
-§ 31. Der Sekretär führt für jedes Verfahren ein Protokoll, das B. Protokoll
-mit den Akten aufbewahrt wird.9
-Im Protokoll werden in chronologischer Reihenfolge und unter
-Angabe von Besetzung, Zeitpunkt und Ort die Prozesshandlungen
-festgehalten. Auf den Inhalt der Entscheide kann verwiesen werden.
-Mündlich durchgeführte Untersuchungshandlungen werden im wesentlichen Inhalt (auch als Zeichnung, fotografische Aufnahme und
-dergleichen), Referentenaudienzen im Ergebnis aufgenommen.9
-Die Richtigkeit der Protokolleinträge wird vom Sekretär durch
-Unterschrift beglaubigt.
-§ 32. Der Fristenlauf sowie die Erstreckung und Wiederherstel- Fristen
-lung gesetzlicher Fristen richten sich nach dem Verwaltungsrechtspflegegesetz2.
-Fristen, welche die Baurekurskommission zu bemessen hat, sollen
-in der Regel nicht weniger als sieben und nicht mehr als 20 Tage betragen.
-Setzen Gesetz oder Verordnung die Folgen der Versäumnis einer
-Frist nicht fest, sind sie zu bestimmen. Die Androhung darf nicht weitergehen, als es der gesetz- und ordnungsgemässe Fortgang des Verfahrens zulässt und erfordert.
-§ 33. Entscheide, Vorladungen und sonstige Anordnungen sind Zustellung
-den Beteiligten rechtzeitig schriftlich mitzuteilen.
-Die Zustellung erfolgt durch die Post, das Kanzleipersonal, den
-Gemeindeammann oder ausnahmsweise durch die Polizei.
-Erledigungs-, Zwischen- und anfechtbare Vorentscheide sowie
-Anordnungen von Fristen mit Versäumnisfolge werden gegen Empfangs-, Rückschein oder amtliche Bescheinigung zugestellt; in den übrigen Fällen genügt ein eingeschriebener Brief.
-
-C. Verfahrenskosten
-§ 34.13 Zu den Verfahrenskosten gehören:
-Verfahrenskosten
-a) die Spruchgebühr;
-b) die Schreibgebühren, Barauslagen und Zustellungskosten gemäss
-§ 7 der Gebührenordnung für die Verwaltungsbehörden vom
-30. Juni 19665, soweit nachfolgend nichts anderes bestimmt ist.
-1.1.98 - 20
-
-7
-
-700.7
-
-Organisation/Geschäftsgang der Baurekurskommissionen – V
-
-A. Spruchgebühr
-
-§ 35. Die Spruchgebühr beträgt je nach dem Zeitaufwand sowie
-der finanziellen und rechtlichen Tragweite, die dem Entscheid im Einzelfall zukommt, Fr. 100 bis Fr. 12 000.13
-In besonders aufwendigen Verfahren kann die Gebühr unter Angabe der Gründe bis auf das Doppelte des in Abs. 1 vorgesehenen
-Höchstansatzes erhöht werden.13
-Bei formellen Entscheiden, wie bei Ungültigkeit, Rückzug oder
-Gegenstandslosigkeit des Rechtsmittels, beträgt die Spruchgebühr in
-der Regel einen Fünftel des der Tragweite eines Endentscheides entsprechenden Ansatzes.
-
-B. Barauslagen
-I. Auskunftspersonen
-
-§ 36. Auskunftspersonen, die keinen Erwerbsausfall erleiden, erhalten eine Entschädigung von Fr. 30 je Stunde. Gegen Nachweis richtet sich deren Entschädigung nach der Höhe des Erwerbsausfalls.13
-Ausserdem werden den Auskunftspersonen die notwendigen Barauslagen ersetzt.
-Auswärtigen Auskunftspersonen kann für die mutmasslich notwendigen Barauslagen ein Vorschuss gewährt werden.
-
-II. Sachverständige
-
-§ 37. Sachverständige werden nach Art und Umfang der Bemühungen entschädigt.
-
-III. Augenscheine
-
-§ 38.9 Die Kosten der Augenscheine werden nach Möglichkeit
-aufgrund der tatsächlichen Barauslagen der Kommission berechnet.
-
-C. Zustellungskosten
-
-§ 39. Zustellungskosten sind namentlich die durch Brieffrankatur
-entstandenen und die durch Pauschalfrankatur abgelösten Porti oder
-die Kosten, die durch andere Zustellungsarten entstehen.
-§ 40.12
-
-D. Schreibgebühr
-
-D. Die Kanzlei
-Aufgabe
-A. Allgemein
-
-§ 41. Der Kanzlei obliegen alle Kanzleiarbeiten, namentlich die
-Kontrolle und Weiterleitung der eingehenden Post und Akten, die Anlegung und Führung der Aktenverzeichnisse, die Führung der Protokolle und Register, die Ausfertigung und der Versand, die Verwahrung
-der Akten und Spruchbücher sowie die Rechnungsführung.
-Die Originale der Entscheide samt Begründungen werden chronologisch in Spruchbüchern verwahrt.8
-§ 42.7
-
-B. Registratur
-
-8
-
-Organisation/Geschäftsgang der Baurekurskommissionen – V
-
-700.7
-
-§ 43. Als Leiter der Kanzlei ist der Kanzleichef für eine reibungs- Personal
-lose Abwicklung der Kanzleigeschäfte verantwortlich. Er verteilt un- A. Kanzleichef
-ter den Beamten und Angestellten die Arbeiten und besorgt gemäss
-den einschlägigen Reglementen die übrigen ihm zugewiesenen Personalund Verwaltungsgeschäfte.
-Er kann seine Obliegenheiten, insbesondere Verwaltungsgeschäfte, bewährten Stellvertretern zur selbständigen Erledigung übertragen.9
-§ 44. . . .7
-Die Sekretäre sind zur gegenseitigen Stellvertretung verpflichtet.
-
-B. Sekretäre
-A. Allgemein
-
-§ 45.9 Die Sekretäre sind bei den ihnen zugeteilten Fällen für II. Verantwortlichkeit
-richtiges und sorgfältiges Handeln der Kanzlei verantwortlich.
-§ 46. Für das Kassen- und Rechnungswesen ist der Rechnungs- C. Rechnungsführer
-führer verantwortlich.
-Für die Einzelheiten gelten die kantonalen Vorschriften über das
-Rechnungswesen.
-§ 47. Über die Rückgabe von Akten aus erledigten Verfahren D. Archivierung
-entscheidet im Zweifelsfall der Präsident.
-Die bei der Kommission verbleibenden Akten, Spruchbücher und
-Geschäftsregister der abgeschlossenen Jahrgänge werden im Archiv
-verwahrt.
-Der Kanzleichef sorgt für die periodische Revision des Archivs.
-Für die Einzelheiten der Archivierung gelten die Vorschriften der
-Verordnung über das Staatsarchiv4 sowie die Anweisungen der Direktion des Innern und des Staatsarchivariates.
-
-E. Inkraftsetzung
-§ 48. Diese Verordnung tritt nach der Veröffentlichung im Amts- Inkraftsetzung
-blatt auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
-
-1
-
-OS 46, 759 und GS V, 128.
-175.2.
-3 211.1.
-2
-
-1.1.98 - 20
-
-9
-
-700.7
-4
-
-Organisation/Geschäftsgang der Baurekurskommissionen – V
-
-432.11.
-682.
-6 700.1.
-7 Aufgehoben durch RRB vom 29. Februar 1984 (OS 49, 30).
-8 Eingefügt durch RRB vom 29. Februar 1984 (OS 49, 30).
-9 Fassung gemäss RRB vom 29. Februar 1984 (OS 49, 30).
-10 Eingefügt durch RRB vom 15. Janaur 1992 (OS 52, 32).
-11 Fassung gemäss RRB vom 15. Januar 1992 (OS 52, 32).
-12 Aufgehoben durch RRB vom 17. Februar 1993 (OS 52, 404).
-13 Fassung gemäss RRB vom 17. Februar 1993 (OS 52, 404).
-14 Aufgehoben durch RRB vom 26. November 1997 (OS 54, 434). In Kraft seit
-1. Januar 1998
-15 Fassung gemäss RRB vom 26. November 1997 (OS 54, 434). In Kraft seit
-1. Januar 1998
-5
-
-10
+Organisationsverordnung des Baurekursgerichts (OV BRG)
+
+(vom 12. November 2010)[^1][^2]
+
+Das Verwaltungsgericht,
+
+gestützt auf § 338 Abs. 1 lit. a des Planungs- und Baugesetzes (PBG) vom 7. September 1975[^3],
+
+beschliesst:
+
+# 1. Abschnitt: Zentrale Organe
+
+## A. Plenum
+
+###### § 1 Zusammensetzung und Beschlussfassung
+
+<sup>1</sup> Das Plenum besteht aus den Abteilungspräsidentinnen und Abteilungspräsidenten sowie den weiteren Mitgliedern des Baurekursgerichts.
+
+<sup>2</sup> Beschlüsse des Plenums sind gültig, wenn an der Sitzung oder am Zirkulationsverfahren mehr als die Hälfte der Mitglieder teilnehmen.
+
+<sup>3</sup> Jedes Mitglied ist verpflichtet, seine Stimme abzugeben. Bei Stimmengleichheit zählt die Stimme der oder des Vorsitzenden doppelt.
+
+<sup>4</sup> An den Sitzungen des Plenums nehmen die Kanzleichefin oder der Kanzleichef und deren oder dessen Stellvertreterinnen und Stellvertreter mit Antragsrecht und beratender Stimme teil.
+
+<sup>5</sup> Bei Einstimmigkeit kann auf dem Zirkulationsweg entschieden werden.
+
+###### § 2 Konstituierung
+
+<sup>1</sup> Das Plenum konstituiert sich jeweils bei Beginn und auf Mitte einer Amtsperiode. Bei Bedarf kann es sich auch in der Zwischenzeit neu konstituieren.
+
+<sup>2</sup> Bei der Konstituierung
+
+- a. weist es die Präsidentinnen und Präsidenten und die weiteren Mitglieder den Abteilungen zu,
+- b. verteilt es die Geschäftsbereiche auf die einzelnen Abteilungen.
+
+<sup>3</sup> Es wählt
+
+- a. die Gerichtspräsidentin oder den Gerichtspräsidenten und die Gerichtsvizepräsidentin oder den Gerichtsvizepräsidenten aus dem Kreis der Abteilungspräsidentinnen und Abteilungspräsidenten,
+- b. die Abteilungsvizepräsidentinnen und Abteilungsvizepräsidenten.
+
+###### § 3 Weitere Aufgaben
+
+<sup>1</sup> Das Plenum ernennt die Kanzleichefin oder den Kanzleichef.
+
+<sup>2</sup> Es erlässt die Geschäftsordnung.
+
+<sup>3</sup> Es beschliesst über Stellungnahmen an das Verwaltungsgericht und andere Behörden, soweit es um Angelegenheiten geht, welche für die Organisation und den Geschäftsgang des Gerichts von grundlegender Bedeutung sind.
+
+## B. Präsidentenkonferenz
+
+###### § 4 Zusammensetzung
+
+Die Präsidentenkonferenz besteht aus
+
+- a. der Gerichtspräsidentin oder dem Gerichtspräsidenten; sie oder er führt den Vorsitz,
+- b. den weiteren Abteilungspräsidentinnen und Abteilungspräsidenten sowie den Abteilungsvizepräsidentinnen und Abteilungsvizepräsidenten,
+- c. der Kanzleichefin oder dem Kanzleichef und deren oder dessen Stellvertreterinnen und Stellvertretern.
+
+###### § 5 Kompetenzen
+
+Die Präsidentenkonferenz
+
+- a. verabschiedet den Rechenschaftsbericht zuhanden des Verwaltungsgerichts,
+- b. bezeichnet die Personen, die dem Kantonsrat zur Wahl als Ersatzmitglieder vorgeschlagen werden,
+- c. nimmt zu Justizverwaltungsgeschäften Stellung, die ihr die Gerichtsleitung unterbreitet hat,
+- d. berät grundsätzliche Rechtsfragen auf Ersuchen eines ihrer Mitglieder.
+
+## C. Gerichtsleitung
+
+###### § 6 Zusammensetzung
+
+Die Gerichtsleitung besteht aus
+
+- a. der Gerichtspräsidentin oder dem Gerichtspräsidenten; sie oder er führt den Vorsitz,
+- b. der Gerichtsvizepräsidentin oder dem Gerichtsvizepräsidenten,
+- c. der Kanzleichefin oder dem Kanzleichef,
+- d. den Stellvertreterinnen und Stellvertretern der Kanzleichefin oder des Kanzleichefs; sie haben beratende Stimme und können Anträge stellen.
+
+###### § 7 Kompetenzen
+
+<sup>1</sup> Die Gerichtsleitung ist das zentrale Führungs- und Aufsichtsorgan.
+
+<sup>2</sup> Die Gerichtsleitung
+
+- a. behandelt alle Justizverwaltungsgeschäfte, soweit das Recht nichts Abweichendes bestimmt,
+- b. stellt das juristische und administrative Personal an,
+- c. beschliesst über Anträge an das Verwaltungsgericht betreffend den Stellenplan für das juristische und administrative Personal.
+
+<sup>3</sup> Geschäfte von besonderer Tragweite kann sie der Präsidentenkonferenz zur Stellungnahme unterbreiten.
+
+## D. Gerichtspräsidentin oder Gerichtspräsident
+
+###### § 8
+
+<sup>1</sup> Die Gerichtspräsidentin oder der Gerichtspräsident vertritt das Gericht gegen aussen und gewährleistet die Zusammenarbeit mit anderen Behörden.
+
+<sup>2</sup> Sie oder er kann diese Befugnisse fall- oder bereichsweise einer Abteilungspräsidentin oder einem Abteilungspräsidenten oder der Kanzleichefin oder dem Kanzleichef übertragen.
+
+## E. Kanzleichefin oder Kanzleichef
+
+###### § 9
+
+<sup>1</sup> Die Kanzleichefin oder der Kanzleichef bereitet alle Geschäfte des Plenums, der Präsidentenkonferenz und der Gerichtsleitung vor.
+
+<sup>2</sup> Sie oder er organisiert und leitet die Kanzlei und ist insbesondere verantwortlich für:
+
+- a. Personalrekrutierung und -administration,
+- b. Finanzplanung und Rechnungswesen,
+- c. EDV, Präjudiziensammlung, Bibliothek, Dokumentation und Archivierung,
+- d. Website und Publikation von Entscheiden.
+
+<sup>3</sup> Sie oder er koordiniert die Arbeit des juristischen Personals insbesondere im Bereich der Verfahrensleitung.
+
+<sup>4</sup> Sie oder er entscheidet über die Verwendung des Budgets.
+
+<sup>5</sup> Sie oder er kann einzelne Geschäftsbereiche ihren oder seinen Stellvertreterinnen und Stellvertretern, Gruppenleiterinnen und Gruppenleitern oder andern Gerichtsschreiberinnen und Gerichtsschreibern übertragen.
+
+# 2. Abschnitt: Abteilungen sowie Richterinnen und Richter
+
+###### § 10 Abteilungspräsidentinnen und Abteilungspräsidenten
+
+<sup>1</sup> Jeder Abteilung steht eine Abteilungspräsidentin oder ein Abteilungspräsident vor.
+
+<sup>2</sup> Sie oder er sorgt bei allen Geschäften für eine speditive Erledigung.
+
+###### § 11 Einzelrichterinnen und Einzelrichter
+
+Als Einzelrichterin oder Einzelrichter amtet die Abteilungspräsidentin oder der Abteilungspräsident oder ein von ihr oder ihm eingesetztes Mitglied oder Ersatzmitglied.
+
+###### § 12 Ersatzmitglieder
+
+<sup>1</sup> Ersatzmitglieder stehen für den Einsatz in allen Abteilungen zur Verfügung.
+
+<sup>2</sup> Die Abteilungspräsidentinnen und Abteilungspräsidenten sorgen für den regelmässigen Einsatz der Ersatzmitglieder.
+
+###### § 13 Gemeinsame Bestimmung
+
+<sup>1</sup> Die Abteilungspräsidentinnen und Abteilungspräsidenten, die weiteren Mitglieder und die Ersatzmitglieder sind am Sitz des Gerichts so oft anwesend, wie es für den reibungslosen Geschäftsgang erforderlich ist.
+
+<sup>2</sup> Bei Bedarf haben die Mitglieder auch in Abteilungen mitzuwirken, denen sie nicht fest zugewiesen sind.
+
+# 3. Abschnitt: Verfahren
+
+###### § 14 Verteilung der Geschäfte
+
+<sup>1</sup> Die Abteilungen behandeln die in ihren Zuständigkeitsbereich fallenden Geschäfte.
+
+<sup>2</sup> In Zweifelsfällen verständigen sich die Abteilungspräsidentinnen und Abteilungspräsidenten. Können sie sich nicht einigen, entscheidet die Gerichtspräsidentin oder der Gerichtspräsident.
+
+###### § 15 Spruchkörper
+
+<sup>1</sup> Die Abteilungspräsidentin oder der Abteilungspräsident bestimmt für jedes Geschäft den Spruchkörper.
+
+<sup>2</sup> Bei Kollegialgeschäften bestimmt sie oder er zudem die Referentin oder den Referenten und die Koreferentin oder den Koreferenten. Sie oder er führt in der Regel den Vorsitz.
+
+<sup>3</sup> Bei landwirtschaftlichen Streitigkeiten bestimmt sie oder er die Referentin oder den Referenten und die Koreferentin oder den Koreferenten oder die Einzelrichterin oder den Einzelrichter aus Ersatzmitgliedern, die als Fachleute der Land- und Forstwirtschaft gewählt worden sind.
+
+<sup>4</sup> Die Kanzleichefin oder der Kanzleichef bestimmt die Gerichtsschreiberin oder den Gerichtsschreiber.
+
+###### § 16 Prozessleitung
+
+<sup>1</sup> Die oder der Vorsitzende leitet bei Kollegialgeschäften den Prozess und erlässt die dazu erforderlichen prozessleitenden Verfügungen.
+
+<sup>2</sup> Sie oder er kann der Referentin oder dem Referenten oder der Gerichtsschreiberin oder dem Gerichtsschreiber die Prozessleitung ganz oder teilweise übertragen.
+
+<sup>3</sup> Bei Einzelrichtergeschäften wird der Prozess von der zuständigen Einzelrichterin oder dem zuständigen Einzelrichter geleitet. Sie oder er kann die Prozessleitung ganz oder teilweise der Gerichtsschreiberin oder dem Gerichtsschreiber übertragen.
+
+###### § 17 Beweiserhebung und Einigungsverhandlung
+
+Der Spruchkörper kann die Durchführung von Augenscheinen und weiteren Beweiserhebungen sowie von Einigungsverhandlungen der Referentin oder dem Referenten übertragen.
+
+###### § 18 Urteilsfindung
+
+<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber verfasst nach Absprache mit der Referentin oder dem Referenten einen schriftlichen Entscheidantrag.
+
+<sup>2</sup> Bei Bedarf erstattet die Referentin oder der Referent einen schriftlichen Fachbericht.
+
+<sup>3</sup> Der Spruchkörper entscheidet nach mündlicher Beratung. Vorbehalten bleiben Zirkulationsentscheide nach § 28 a Abs. 1 lit. a des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^4].
+
+<sup>4</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber wirkt mit beratender Stimme mit.
+
+<sup>5</sup> Die Minderheit des Spruchkörpers und die Gerichtsschreiberin oder der Gerichtsschreiber können ihre abweichende Ansicht samt Begründung in das Protokoll aufnehmen lassen. Den Parteien wird von der Aufnahme eines Minderheitsantrages in das Protokoll Kenntnis gegeben.
+
+<sup>6</sup> Bei Einzelrichtergeschäften gilt diese Bestimmung sinngemäss.
+
+###### § 19 Redaktion, Unterzeichnung und Mitteilung
+
+<sup>1</sup> Die Redaktion der Entscheide erfolgt durch die Gerichtsschreiberin oder den Gerichtsschreiber.
+
+<sup>2</sup> Endentscheide werden unterzeichnet:
+
+- a. von der oder dem Vorsitzenden bzw. von der Einzelrichterin oder dem Einzelrichter und
+- b. von der Gerichtsschreiberin oder dem Gerichtsschreiber.
+
+<sup>3</sup> Andere Entscheide unterzeichnet die Gerichtsschreiberin oder der Gerichtsschreiber.
+
+<sup>4</sup> Die Unterzeichnung bestimmter Anordnungen kann dem administrativen Personal übertragen werden.
+
+<sup>5</sup> Die Empfängerinnen und Empfänger erhalten Fotokopien der Originalentscheide.
+
+###### § 20 Protokoll
+
+<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber führt in der Regel das Protokoll.
+
+<sup>2</sup> Im Protokoll werden in chronologischer Reihenfolge und unter Angabe von Besetzung, Zeitpunkt und Ort die Prozesshandlungen festgehalten. Auf den Inhalt der Entscheide kann verwiesen werden. Von mündlich durchgeführten Untersuchungshandlungen werden der wesentliche Inhalt (auch als Zeichnung, fotografische Aufnahme und dergleichen) und von Referentenaudienzen das Ergebnis aufgenommen.
+
+<sup>3</sup> Die Richtigkeit der Protokolleinträge wird in der Regel von der Gerichtsschreiberin oder dem Gerichtsschreiber durch Unterschrift beglaubigt.
+
+# 4. Abschnitt: Behandlung von Ausstandsbegehren
+
+###### § 21
+
+Über Ausstandsbegehren entscheidet ohne Mitwirkung der oder des Betroffenen
+
+- a. das Plenum, wenn es sich richtet
+  - 1. gegen die Mitwirkung einzelner Mitglieder, der Kanzleichefin oder des Kanzleichefs oder deren oder dessen Stellvertreterinnen oder Stellvertreter im Plenum,
+  - 2. gegen alle Mitglieder einer Abteilung;
+- b. die Abteilung, wenn es sich richtet
+  - 1. gegen die Mitwirkung einzelner Mitglieder, Ersatzmitgliedern oder Gerichtsschreiberinnen oder Gerichtsschreibern in dieser Abteilung,
+  - 2. gegen eine Einzelrichterin oder einen Einzelrichter dieser Abteilung.
+
+# 5. Abschnitt: Justizverwaltung
+
+###### § 22
+
+<sup>1</sup> Das Baurekursgericht
+
+- a. entscheidet in eigener Kompetenz über die Verwendung des Budgets,
+- b. ändert und bearbeitet in eigener Kompetenz den Stellenplan der Kanzlei; es beachtet dabei die Richtlinien der Verwaltungskommission des Verwaltungsgerichts.
+
+<sup>2</sup> Die Verwaltungskommission des Verwaltungsgerichts kann dem Baurekursgericht weitere personalrechtliche Kompetenzen übertragen.
+
+# Übergangsbestimmung
+
+gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (
+
+OS 65, 960)
+
+###### § 2 Bisherige Mitglieder der Baurekurskommissionen
+
+<sup>1</sup> Die bisherigen Mitglieder und Ersatzmitglieder der Baurekurskommissionen bleiben bis zum Ablauf der Amtsdauer nach bisherigem Recht im Amt.
+
+<sup>2</sup> Der Lohn und die übrigen Anstellungsbedingungen richten sich nach bisherigem Recht.
+
+[^1]: OS 65, 929. Begründung siehe ABl 2010, 2694.
+[^2]: Inkrafttreten: 1. Januar 2011.
+[^3]: LS 700.1.
+[^4]: LS 175.2.
