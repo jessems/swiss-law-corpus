@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)"
 short: "BBV"
 lang: "de"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20090801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20090801-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 412.101
 
 (Berufsbildungsverordnung, BBV)
-vom 19. November 2003 (Stand am 1. August 2009)
+vom 19. November 2003 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 65 Absatz 1 des Berufsbildungsgesetzes
@@ -60,9 +60,7 @@ erreicht ist.
 2 Zehn Jahre nach Inkrafttreten dieser Verordnung prüft der Bund, ob die Berufsbil-
 
 dungsforschung als ein Bereich der ordentlichen Bildungsforschung in die bestehenden nationalen Strukturen der Forschungsförderung überführt werden kann.
-3 Die vom Bund geförderte Berufsbildungsforschung ist auf die allgemeine Bil-
 
-dungsforschung und das Programm der Bildungsstatistik sowie auf die Wirtschaftsund Arbeitswelt abgestimmt.
 AS 2003 5047
 1
 SR 412.10
@@ -70,15 +68,18 @@ SR 412.10
 1
 
 412.101
-Art. 3
 
 Berufsbildung
+
+3 Die vom Bund geförderte Berufsbildungsforschung ist auf die allgemeine Bil-
+
+dungsforschung und das Programm der Bildungsstatistik sowie auf die Wirtschaftsund Arbeitswelt abgestimmt.
+Art. 3
 
 Qualitätsentwicklung
 (Art. 8 BBG)
 
 1 Das Bundesamt erstellt eine Liste mit Methoden zur Qualitätsentwicklung in den
-
 einzelnen Bereichen der Berufsbildung. Diese Liste wird periodisch überprüft.
 2 Die Anbieter der Berufsbildung können unter den in der Liste aufgeführten Metho-
 
@@ -123,6 +124,12 @@ Die Kantone berücksichtigen bei der Festlegung eines bedarfsgerechten Angebots 
 Berufsfachschulen und überbetrieblichen Kursen insbesondere private Angebote,
 deren Besuch für Lernende unentgeltlich ist.
 
+2
+
+412.101
+
+Verordnung
+
 2. Kapitel: Berufliche Grundbildung
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 6
@@ -132,14 +139,8 @@ Begriffe
 In Ausführung des BBG oder in Ergänzung dazu bedeuten:
 a.
 
-2
-
 betrieblich organisierte Grundbildung: Grundbildung, die hauptsächlich in
 einem Lehrbetrieb oder in einem Lehrbetriebsverbund stattfindet;
-
-412.101
-
-Verordnung
 
 b.
 
@@ -191,6 +192,13 @@ Lehrvertrag. Wird ein Lehrvertrag nach Absatz 1 nur für einen Bildungsteil abge
 
 bildungen auch dann, wenn diese mit einem längeren schulischen Teil beginnen. Die
 kantonale Behörde kann Ausnahmen vorsehen, wenn sie der lernenden Person
+
+3
+
+412.101
+
+Berufsbildung
+
 garantiert, dass diese nach dem schulischen Teil eine vollständige Grundbildung
 absolvieren kann.
 5 Der Lehrbetrieb oder der Lehrbetriebsverbund reicht den unterzeichneten Lehrver-
@@ -200,13 +208,6 @@ trag der kantonalen Behörde vor Beginn der beruflichen Grundbildung zur Genehmi
 
 tragsformulare. Das Bundesamt stellt sicher, dass die Formulare in der ganzen
 Schweiz einheitlich sind.
-
-3
-
-412.101
-
-Berufsbildung
-
 7 Über eine vertraglich vereinbarte Verlängerung oder Verkürzung der Bildungs-
 
 dauer nach Artikel 18 Absatz 1 BBG entscheidet die kantonale Behörde nach Anhörung der Lehrvertragsparteien und der Berufsfachschule.
@@ -253,6 +254,13 @@ individuelle Begleitung.
 5 Die fachkundige individuelle Begleitung umfasst nicht nur schulische, sondern
 
 sämtliche bildungsrelevanten Aspekte im Umfeld der lernenden Person.
+
+4
+
+412.101
+
+Verordnung
+
 Art. 11
 
 Aufsicht
@@ -268,13 +276,6 @@ verletzen.
 nach Anhörung der Beteiligten die notwendigen Vorkehren, um der lernenden
 Person nach Möglichkeit eine Grundbildung entsprechend ihren Fähigkeiten und
 Neigungen zu vermitteln.
-
-4
-
-412.101
-
-Verordnung
-
 3 Die kantonale Behörde empfiehlt nötigenfalls den Vertragsparteien, den Lehrver-
 
 trag anzupassen, oder unterstützt die lernende Person bei der Suche nach einer
@@ -319,7 +320,9 @@ Buchstabe b;
 
 g.
 
-Organisation, Dauer und Lehrstoff der überbetrieblichen Kurse und vergleichbarer dritter Lernorte sowie ihre Koordination mit der schulischen Bildung.
+Organisation, Dauer und Lehrstoff der überbetrieblichen Kurse und
+vergleichbarer dritter Lernorte sowie ihre Koordination mit der schulischen
+Bildung.
 
 2 In der Regel ist eine zweite Sprache vorzusehen. Diese wird nach den Bedürfnissen
 
@@ -327,6 +330,16 @@ der jeweiligen Grundbildung geregelt.
 3 Bildungsvorschriften, die von den Artikeln 47, 48 Buchstabe b und 49 des Arbeits-
 
 gesetzes vom 13. März 19642 abweichen, bedürfen der Zustimmung des Staatssekretariats für Wirtschaft (SECO).
+2
+
+SR 822.11
+
+5
+
+412.101
+
+Berufsbildung
+
 4 Die Bildungsverordnungen können Promotionen vorsehen. Diese berücksichtigen
 
 die Bildung in beruflicher Praxis und die schulische Bildung.
@@ -335,20 +348,6 @@ die Bildung in beruflicher Praxis und die schulische Bildung.
 Sportunterricht ist Gegenstand der Verordnung vom 14. Juni 19763 über
 Turnen und Sport an Berufsschulen sowie der Verordnung des EVD vom 1. Juni
 19784 über Turnen und Sport an Berufsschulen.
-
-2
-3
-4
-
-SR 822.11
-SR 415.022
-SR 415.022.1
-
-5
-
-412.101
-
-Berufsbildung
 
 6 Bildungsvorschriften über Strahlenschutzausbildungen zur Erlangung der Sach-
 
@@ -388,6 +387,24 @@ abschliesst und den Verbund gegenüber aussen vertritt.
 3 Die Bildungsbewilligung für den Lehrbetriebsverbund wird dem Leitbetrieb oder
 
 der Leitorganisation erteilt.
+
+3
+4
+5
+6
+
+6
+
+SR 415.022
+SR 415.022.1
+SR 814.501
+Eingefügt durch Ziff. II 1 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5651).
+
+412.101
+
+Verordnung
+
 Art. 15
 
 Praktika
@@ -400,19 +417,6 @@ gegenüber der Aufsichtsbehörde nach.
 2 Die
 
 Verantwortung für die Qualität des Praktikums gegenüber den Aufsichtsbehörden liegt bei den Anbietern der schulisch organisierten Grundbildung.
-
-5
-6
-
-6
-
-SR 814.501
-Eingefügt durch Ziff. II 1 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5651).
-
-412.101
-
-Verordnung
 
 3 Der Anbieter der schulisch organisierten Grundbildung schliesst mit dem Anbieter
 
@@ -442,9 +446,9 @@ dabei dem inhaltlichen Zusammenhang der Berufstätigkeiten und den Besonderheite
 2 Die Berufsfachschule bezeichnet Ansprechpersonen für die Lernenden und, gege-
 
 benenfalls, für deren Lehrbetrieb.
-3 Bei schulischen Leistungen, die den Erfolg der betrieblich organisierten Grundbil-
+3 Bei schulischen Leistungen, die den Erfolg der betrieblich organisierten Grund-
 
-dung in Frage stellen, oder bei ungenügendem Verhalten der lernenden Person
+bildung in Frage stellen, oder bei ungenügendem Verhalten der lernenden Person
 nimmt die Berufsfachschule mit dem Lehrbetrieb Kontakt auf. Zuvor hört sie die
 lernende Person an.
 Art. 18
@@ -455,6 +459,13 @@ Obligatorische schulische Bildung
 1 Die obligatorische schulische Bildung ist für Lernende, die ihre Bildung in beruf-
 
 licher Praxis in einem Betrieb absolvieren, mindestens tageweise anzusetzen. Dauert
+
+7
+
+412.101
+
+Berufsbildung
+
 sie länger als einen Tag pro Woche, so ist auch der verbleibende Teil zusammenhängend zu erteilen.
 2 Ein Schultag darf neun Lektionen, einschliesslich der Frei- und Stützkurse, nicht
 
@@ -463,13 +474,7 @@ sie länger als einen Tag pro Woche, so ist auch der verbleibende Teil zusammenh
 
 Gesuche zur Dispensierung von der obligatorischen schulischen Bildung
 entscheidet die Berufsfachschule. Sofern sich die Dispensierung auch auf das Qualifikationsverfahren auswirkt, entscheidet die kantonale Behörde.
-
-7
-
-412.101
 Art. 19
-
-Berufsbildung
 
 Allgemeinbildung
 (Art. 15 Abs. 2 Bst. b BBG)
@@ -573,7 +578,7 @@ nur je eine eidgenössische Berufsprüfung und eine eidgenössische höhere Fach
 8
 
 Fassung gemäss Art. 35 Abs. 2 der Berufsmaturitätsverordnung vom 24. Juni 2009, in
-Kraft seit 1. Aug. 2009 (SR 412.103.1).
+Kraft seit 1. Aug. 2009 (AS 2009 3447).
 SR 412.103.1
 
 9
@@ -841,12 +846,12 @@ sind.
 2 Auf Antrag der Inhaberin oder des Inhabers des Titels stellt das Bundesamt ein
 
 Dokument mit einer Beschreibung des Inhalts der Bildung oder der fachlichen
-Qualifikation in Englisch aus. ...10
+Qualifikation in Englisch aus. …10
 
 10
 
 Satz aufgehoben durch Anhang Ziff. 2 der Gebührenverordnung BBT vom 16. Juni 2006,
-mit Wirkung seit 1. Aug. 2006 (SR 412.109.3).
+mit Wirkung seit 1. Aug. 2006 (AS 2006 2639).
 
 13
 
@@ -870,7 +875,8 @@ oder teilweise in Rechnung stellen.
 3 Die Regelung der Kostenbeteiligung für die Qualifikationsverfahren ausserhalb der
 
 Grundbildung bedarf der Zustimmung des Bundesamtes, sofern die Qualifikationsverfahren nicht kantonal durchgeführt werden.
-4 Die Einkünfte aus Entgelten für eidgenössische Berufsprüfungen und eidgenössischen höhere Fachprüfungen dürfen die Vollkosten der Trägerschaft im sechsjährigen Durchschnitt unter Berücksichtigung einer angemessenen Reservebildung nicht
+4 Die Einkünfte aus Entgelten für eidgenössische Berufsprüfungen und eidgenössische höhere Fachprüfungen dürfen die Vollkosten der Trägerschaft im sechsjährigen
+Durchschnitt unter Berücksichtigung einer angemessenen Reservebildung nicht
 übersteigen.
 
 6. Kapitel: Berufsbildungsverantwortliche
@@ -1337,13 +1343,14 @@ Durchschnitt der vier vorangegangenen Kalenderjahre.
 2 Die Nettokosten errechnen sich aus einer Vollkostenrechnung für die Ausgaben
 
 abzüglich der Einnahmen.
-3 Nicht zu den Nettokosten zählen:
 
 20
 
 412.101
 
 Verordnung
+
+3 Nicht zu den Nettokosten zählen:
 
 a.
 
@@ -1411,17 +1418,18 @@ ein Anteil für die übrigen Kosten der Berufsbildung.
 gabe der Anzahl Bildungsverhältnisse in der schulisch organisierten Grundbildung,
 der Anteil nach Absatz 1 Buchstabe b nach Massgabe der übrigen Bildungsverhältnisse in der beruflichen Grundbildung. Massgebend ist dabei der Durchschnitt der
 vorangegangenen vier Jahre.
-3 Nimmt
-
-ein Kanton Aufgaben im Bereich der höheren Berufsbildung und der
-berufsorientierten Weiterbildung nicht wahr, so wird ihm ein entsprechend kleinerer
-Pauschalbeitrag ausbezahlt.
 
 21
 
 412.101
 
 Berufsbildung
+
+3 Nimmt
+
+ein Kanton Aufgaben im Bereich der höheren Berufsbildung und der
+berufsorientierten Weiterbildung nicht wahr, so wird ihm ein entsprechend kleinerer
+Pauschalbeitrag ausbezahlt.
 
 4 …11
 5 Das Bundesamt richtet die Beiträge jährlich in zwei Tranchen aus.
@@ -1571,7 +1579,10 @@ Berufsbildung
 
 5. Abschnitt: Berufsbildungsfonds
 Art. 68
+
+Antrag auf Verbindlichkeit12
 (Art. 60 BBG)
+
 1 Anträge auf Verbindlichkeit eines Berufsbildungsfonds werden gestellt von:
 
 a.
@@ -1612,28 +1623,58 @@ Leistungsabgrenzung gegenüber anderen Berufsbildungsfonds.
 eine eigene Bildungsinstitution, wenn sie ein Angebot, das sich hauptsächlich mit
 der Aus- und Weiterbildung in der Branche beschäftigt, selber bereitstellt oder an
 einem solchen Angebot beteiligt ist.
-4 Wer bereits Leistungen nach Artikel 60 Absatz 6 BBG erbringt, bezahlt die Diffe-
+4–7 …13
+
+Art. 68a14
+
+Beitragserhebung
+(Art. 60 BBG)
+
+1 Die Organisation der Arbeitswelt stellt die Beiträge bei den unterstellten Betrieben
+
+in Rechnung.
+2 Wer bereits Leistungen nach Artikel 60 Absatz 6 BBG erbringt, bezahlt die Diffe-
 
 renz zwischen der bereits erbrachten Leistung und dem Betrag, der zur Äufnung des
-allgemein verbindlich erklärten Berufsbildungsfonds erhoben wird. Die Differenz
-berechnet sich auf Grund der anteilmässigen Beiträge für die gleiche Leistung.
-5 Die Verwendung der Gelder aus dem Fonds wird periodisch überprüft.
-6 Für die Buchführung der vom Bundesrat für verbindlich erklärten Berufsbildungs-
+allgemeinverbindlich erklärten Berufsbildungsfonds erhoben wird. Die Differenz
+berechnet sich aufgrund der anteilsmässigen Beiträge für die gleiche Leistung.
+3 Die Organisation der Arbeitswelt verfügt den Beitrag, wenn der Betrieb dies ver-
 
-fonds gelten die Bestimmungen nach den Artikeln 957–964 des Obligationenrechts12.
-7 Die Rechnungen der vom Bundesrat für verbindlich erklärten Fonds werden jähr-
-
-lich durch unabhängige Stellen revidiert. Die Revisionsberichte werden dem Bundesamt zur Kenntnisnahme eingereicht.
+langt oder nicht zahlt.
 
 12
+13
+14
 
 24
 
-SR 220
+Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6005).
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 6005).
+Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6005).
 
 412.101
 
 Verordnung
+
+4 Eine rechtskräftige Beitragsverfügung ist im Sinne von Artikel 80 des Bundes-
+
+gesetzes vom 11. April 188915 über Schuldbetreibung und Konkurs einem vollstreckbaren gerichtlichen Entscheid gleichgestellt.
+Art. 68b16
+
+Überprüfung der Verwendung der Gelder, Buchführung und
+Revision
+(Art. 60 BBG)
+
+1 Die Verwendung der Gelder aus dem Fonds wird periodisch überprüft.
+2 Für die Buchführung der vom Bundesrat für verbindlich erklärten Berufsbildungs-
+
+fonds gelten die Bestimmungen nach den Artikeln 957–964 des Obligationenrechts17.
+3 Die Rechnungen der vom Bundesrat für verbindlich erklärten Fonds werden jähr-
+
+lich durch unabhängige Stellen revidiert. Die Revisionsberichte werden dem Bundesamt zur Kenntnisnahme eingereicht.
 
 9. Kapitel: Ausländische Diplome und Ausweise
 Art. 69
@@ -1675,7 +1716,22 @@ der Bildungsgang neben theoretischen auch praktische Qualifikationen umfasst.
 oder Grenzgänger tätig ist.
 4 Völkerrechtliche Verträge bleiben vorbehalten.
 
-Art. 69a13
+15
+16
+17
+
+SR 281.1
+Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6005). Die bisherigen Art. 68 Abs. 5–7 wurden zu Abs. 1–3 dieses Artikels.
+SR 220
+
+25
+
+412.101
+
+Berufsbildung
+
+Art. 69a18
 Art. 70
 
 Ausgleichsmassnahmen
@@ -1697,18 +1753,6 @@ bestehen in ergänzenden Eignungsprüfungen, Anpassungslehrgängen oder anderen 
 
 venten in Rechnung gestellt.
 
-13
-
-Eingefügt durch Ziff. II der V vom 14. Sept. 2005 (AS 2005 4645). Aufgehoben durch
-Anhang Ziff. 2 der Gebührenverordnung BBT vom 16. Juni 2006, mit Wirkung seit
-1. Aug. 2006 (SR 412.109.3).
-
-25
-
-412.101
-
-Berufsbildung
-
 10. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 71
@@ -1723,21 +1767,39 @@ geregelt ist.
 
 ist Kontaktstelle für die gegenseitige Diplomanerkennung im Rahmen des
 Vollzugs folgender internationaler Verträge:
+
+18
+
+19
+20
+
+26
+
 a.
 
-Abkommen vom 21. Juni 199914 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit;
+Abkommen vom 21. Juni 199919 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit;
 
 b.
 
-Übereinkommen vom 4. Januar 196015 zur Errichtung einer Europäischen
+Übereinkommen vom 4. Januar 196020 zur Errichtung einer Europäischen
 Freihandelsassoziation (EFTA).
 
-Art. 71a16
+Eingefügt durch Ziff. II der V vom 14. Sept. 2005 (AS 2005 4645). Aufgehoben durch
+Anhang Ziff. 2 der Gebührenverordnung BBT vom 16. Juni 2006, mit Wirkung seit
+1. Aug. 2006 (AS 2006 2639).
+SR 0.142.112.681
+SR 0.632.31
+
+412.101
+
+Verordnung
+
+Art. 71a21
 
 Gebühren des Bundesamtes
 
 Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Aufgabenbereich des Bundesamtes richten sich nach der Gebührenverordnung BBT
-vom 16. Juni 200617.
+vom 16. Juni 200622.
 Art. 72
 
 Zutrittsrecht und Auskunftspflicht
@@ -1765,30 +1827,31 @@ wurden. Die strafrechtliche Verfolgung bleibt vorbehalten.
 rechtskräftige Entzug eines Ausweises wird den Kantonen mitgeteilt; ein
 allfälliger Eintrag im öffentlichen Register wird gelöscht.
 
-14
-15
-16
-17
-
-26
-
-SR 0.142.112.681
-SR 0.632.31
-Eingefügt durch Anhang Ziff. 2 der Gebührenverordnung BBT vom 16. Juni 2006,
-in Kraft seit 1. Aug. 2006 (SR 412.109.3).
-SR 412.109.3
-
-412.101
-
-Verordnung
-
 2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 74
 1 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 2 Für die Aufhebung von Ausbildungsreglementen, die gestützt auf Artikel 12 des
 
-Bundesgesetzes vom 19. April 197818 über die Berufsbildung vom Departement
+Bundesgesetzes vom 19. April 197823 über die Berufsbildung vom Departement
 erlassen wurden, ist das Bundesamt zuständig.
+
+21
+22
+23
+
+Eingefügt durch Anhang Ziff. 2 der Gebührenverordnung BBT vom 16. Juni 2006,
+in Kraft seit 1. Aug. 2006 (AS 2006 2639).
+SR 412.109.3
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
+Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
+AS 2003 4557 Anhang Ziff. I 1]
+
+27
+
+412.101
+
+Berufsbildung
 
 3. Abschnitt: Übergangsbestimmungen
 Art. 75
@@ -1821,35 +1884,17 @@ Geltungsbereichs
 
 1 Berufsbildnerinnen und Berufsbildner ausserhalb des Geltungsbereiches des Bun-
 
-desgesetzes vom 19. April 197819 über die Berufsbildung, die während mindestens
+desgesetzes vom 19. April 197824 über die Berufsbildung, die während mindestens
 fünf Jahren Lernende gebildet haben, gelten als qualifiziert im Sinne der Artikel 44
 und 45.
-
-18
-
-19
-
-[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
-1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
-Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
-AS 2003 4557 Anhang Ziff. I 1]
-[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
-1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
-Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
-AS 2003 4557 Anhang Ziff. I 1]
-
-27
-
-412.101
-
-Berufsbildung
-
 2 Die eidgenössische Kommission für Berufsbildungsverantwortliche überprüft die
 
 Gleichwertigkeit der Qualifikationen folgender Berufsbildungsverantwortlicher:
 a.
 
-Berufsbildnerinnen und Berufsbildner in überbetrieblichen Kursen und vergleichbaren dritten Lernorten, in Lehrwerkstätten und anderen für die Bildung in beruflicher Praxis anerkannten Institutionen;
+Berufsbildnerinnen und Berufsbildner in überbetrieblichen Kursen und
+vergleichbaren dritten Lernorten, in Lehrwerkstätten und anderen für die
+Bildung in beruflicher Praxis anerkannten Institutionen;
 
 b.
 
@@ -1861,6 +1906,20 @@ kationen allenfalls erforderlich sind. Das Bundesamt entscheidet über Gleichwer
 4 Allfällige Nachqualifikationen haben innerhalb von fünf Jahren nach dem Ent-
 
 scheid des Bundesamtes zu erfolgen.
+
+24
+
+28
+
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
+Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
+AS 2003 4557 Anhang Ziff. I 1]
+
+412.101
+
+Verordnung
+
 Art. 77
 
 Pauschalbeiträge
@@ -1876,10 +1935,10 @@ a.
 
 Aufgaben nach Artikel 53 Absatz 2 BBG, für die der Bund bisher gestützt
 auf eines der folgenden Gesetze Beiträge gewährt hat, unterstützt er weiterhin nach diesen Gesetzen:
-1. Bundesgesetz vom 19. April 197820 über die Berufsbildung,
-2. Landwirtschaftsgesetz vom 29. April 199821,
-3. Waldgesetz vom 4. Oktober 199122,
-4. Bundesgesetz vom 19. Juni 199223 über Finanzhilfen an die Höheren
+1. Bundesgesetz vom 19. April 197825 über die Berufsbildung,
+2. Landwirtschaftsgesetz vom 29. April 199826,
+3. Waldgesetz vom 4. Oktober 199127,
+4. Bundesgesetz vom 19. Juni 199228 über Finanzhilfen an die Höheren
 Fachschulen im Sozialbereich.
 
 b.
@@ -1895,27 +1954,6 @@ Bauvorhaben und Mieten
 1 Subventionsgesuche für Bauvorhaben, für die bis zum Inkrafttreten des BBG beim
 
 Bundesamt ein Raumprogramm mit Belegungsplan, ein Vorprojekt oder ein Bauprojekt eingereicht wurden, werden nach bisherigem Recht beurteilt.
-
-20
-
-21
-22
-23
-
-28
-
-[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
-1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
-Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
-AS 2003 4557 Anhang Ziff. I 1]
-SR 910.1
-SR 921.0
-[AS 1992 1973. AS 2003 4557 Anhang I 2]
-
-Verordnung
-
-412.101
-
 2 Wird ein Raumprogramm mit Belegungsplan oder ein Vorprojekt eingereicht, so
 
 werden Subventionen nach bisherigem Recht nur gewährt, wenn bis spätestens vier
@@ -1933,49 +1971,57 @@ gewährt.
 5 Der Zahlungskredit für Bauten und Mieten geht zu Lasten des Zahlungsrahmens
 
 nach Artikel 59 Absatz 1 Buchstabe a BBG.
+25
 
-4. Abschnitt: Inkrafttreten
-Art. 79
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+26
+27
+28
+
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
+Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
+AS 2003 4557 Anhang Ziff. I 1]
+SR 910.1
+SR 921.0
+[AS 1992 1973. AS 2003 4557 Anhang I 2]
 
 29
 
 412.101
 
+4. Abschnitt: Inkrafttreten
+Art. 79
+Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+
+30
+
 Berufsbildung
+
+412.101
+
+Verordnung
 
 Anhang
 (Art. 74)
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 7. November 197924 über die Berufsbildung (BBV) wird
+Die Verordnung vom 7. November 197929 über die Berufsbildung (BBV) wird
 aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
+…30
 
-1. Verordnung vom 14. Dezember 199825 über das
-Immobilienmanagement und die Logistik des Bundes (VILB)
-Art. 21 Abs. 1
-…
-
-2. Waldverordnung vom 30. November 199226
-Art. 33
-…
-Art. 51 Abs. 2 und 3
-2 Aufgehoben
-
-…
-
-24
-25
-
-26
-
+29
 30
 
 [AS 1979 1712, 1985 670 Ziff. I 1, 1993 7, 1998 1822 Art. 26, 2001 979 Ziff. II]
-[AS 1999 1167, 2000 1227 Anhang Ziff. II 3, 2002 2047, 2003 4501 Anhang 2 Ziff. 1,
-2004 305 Anhang Ziff. II 2, 2005 481, 2006 5613 Art. 30 Abs. 2 Ziff. 2, 2007 2819 5957
-Anhang 4 Ziff. II 1. AS 2008 6279 Art. 42].
-SR 921.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2003 5047 konsultiert werden.
+
+31
+
+412.101
+
+32
+
+Berufsbildung
