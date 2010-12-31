@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.210"
 title: "Verordnung über die Pensionskasse des Kantons Schwyz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/85768/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17441"
 format: "pdf-layout"
 ---
@@ -37,7 +37,7 @@ beschliesst:
 - b) Mitglieder: die aktiven Versicherten sowie die Alters- und Invalidenrentner,
 - c) BVG-Alter: Differenz zwischen dem laufenden Kalender- und dem Geburtsjahr.
 
-###### § 3 Versichertenkreis
+###### § 3[^3] Versichertenkreis
 
 <sup>1</sup> Die Mitgliedschaft bei der Pensionskasse ist obligatorisch für:
 
@@ -46,7 +46,7 @@ beschliesst:
 - c) die Lehrpersonen an der Volksschule,
 - d) die Mitglieder des Regierungsrates,
 - e) die Richter der kantonalen Gerichte,
-- f) den Staatsanwalt und dessen Vertreter.
+- f) den Oberstaatsanwalt und dessen Stellvertretung.
 
 <sup>2</sup> Bezirke und Gemeinden sowie andere öffentlich-rechtliche Körperschaften und Institutionen, die sich in den Dienst einer vom Kanton Schwyz durchzuführenden oder zu fördernden Aufgabe stellen, können ihr gesamtes Personal und die Behördenmitglieder bei der Pensionskasse versichern. Der Anschluss erfolgt auf Grund eines schriftlichen Anschlussvertrages.
 
@@ -309,11 +309,10 @@ Erfüllt der überlebende Ehegatte keine dieser Voraussetzungen, so hat er Anspr
 
 ###### § 27 Höhe der Beiträge
 
-<sup>1</sup> Die Beiträge der aktiven Versicherten in Prozenten des versicherten Jahresverdienstes betragen:
+<sup>1</sup> Die Beiträge der aktiven Versicherten in Prozenten des versicherten Jahresverdienstes betragen: im Risikobeiträge Sparbeiträge Total
 
-| im | Risikobeiträge | Sparbeiträge | Total |
-|---|---|---|---|
 | BVG-Alter | (§ 26 Abs. 1 Bst. a) | (§ 26 Abs. 1 Bst. b) | Beiträge |
+|---|---|---|---|
 | 18-22 | 0.7 % |  | 0.7 % |
 | 23-34 | 1.5 % | 3.5 % | 5.0 % |
 | 35-44 | 1.5 % | 5.0 % | 6.5 % |
@@ -453,7 +452,7 @@ Der gemäss § 10 Abs. 4 resultierende Umwandlungssatz wird beim Altersrentenbeg
 
 <sup>3</sup> Für die bisherigen temporären Invaliden- und Ehegattenrenten, die noch vor Inkrafttreten dieser Verordnung zu laufen begonnen haben, wird das Sparguthaben des invaliden bzw. verstorbenen Kassenmitgliedes weiterhin mit Zins und den bisher gültigen Spargutschriftensätzen weitergeführt. Konsequenterweise basieren die entsprechenden Spargutschriften auf den vor Inkrafttreten dieser Verordnung massgebenden koordinierten versicherten Verdiensten. Bei der Ablösung dieser temporär laufenden Invaliden- und Ehegattenrenten wird auch nach Inkrafttreten dieser Verordnung weiterhin der bisherige Umwandlungssatz von 7.2 % angewendet.
 
-<sup>4</sup> Beim Tod eines Invalidenrentners, dessen Anspruch auf eine lebenslängliche Invalidenrente bereits unter der Verordnung vom 24. Oktober 1979[^3] oder unter vorher gültigen Verordnungen entstanden ist, entsteht kein Anspruch auf ein Todesfallkapital nach § 17.
+<sup>4</sup> Beim Tod eines Invalidenrentners, dessen Anspruch auf eine lebenslängliche Invalidenrente bereits unter der Verordnung vom 24. Oktober 1979[^4] oder unter vorher gültigen Verordnungen entstanden ist, entsteht kein Anspruch auf ein Todesfallkapital nach § 17.
 
 ###### § 41 Eingetragene gleichgeschlechtliche Partnerschaften
 
@@ -465,13 +464,13 @@ Der gemäss § 10 Abs. 4 resultierende Umwandlungssatz wird beim Altersrentenbeg
 
 ###### § 42 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Versicherungskasse des Kantons Schwyz vom 11. Mai 1994[^4] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Versicherungskasse des Kantons Schwyz vom 11. Mai 1994[^5] aufgehoben.
 
 ###### § 43 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Personal- und Besoldungsverordnung vom 26. Juni 1991:[^5]
+- a) Personal- und Besoldungsverordnung vom 26. Juni 1991:[^6]
 
 § 21d Abs. 1
 
@@ -483,7 +482,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Die Höhe der Überbrückungsrente entspricht grundsätzlich der maximalen AHV-Altersrente, multipliziert mit dem durchschnittlichen Beschäftigungsgrad beim Kanton während der letzten zehn Jahre vor der Pensionierung. Besteht ein Anspruch auf eine Viertelrente, eine halbe Rente oder eine Dreiviertelrente der Eidg. Invalidenversicherung, entspricht die Höhe der Überbrückungsrente drei Vierteln, der Hälfte bzw. einem Viertel davon. Besteht ein Anspruch auf eine ganze Rente der Eidg. Invalidenversicherung, entfällt der Anspruch auf eine Überbrückungsrente.
 
-- b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002:[^6]
+- b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002:[^7]
 
 § 16 Abs. 1
 
@@ -501,7 +500,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^7]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^8]
 
 # Anhang
 
@@ -530,10 +529,11 @@ Entwicklung des modellmässigen Sparguthabens in Prozenten des versicherten Jahr
 | 41 | 189 % | 61 | 655 % |
 | 42 | 204 % | 62 63 | 688 % 722 % |
 
-[^1]: Abl 2004 858.
+[^1]: GS 20-551 mit Änderung vom 18. November 2009 (Justizverordnung, GS 22-82o).
 [^2]: SRSZ 100.000.
-[^3]: GS 17-163.
-[^4]: GS 18-415.
-[^5]: SRSZ 145.110.
-[^6]: SRSZ 612.110.
-[^7]: 1. Januar 2005 (Abl 2004 1418).
+[^3]: Abs. 1 Bst. f in der Fassung vom 18. November 2009.
+[^4]: GS 17-163.
+[^5]: GS 18-415.
+[^6]: SRSZ 145.110.
+[^7]: SRSZ 612.110.
+[^8]: 1. Januar 2005 (Abl 2004 1418). Änderung vom 18. November 2009 ist am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
