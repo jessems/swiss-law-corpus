@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/80005/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/80008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -96,14 +96,14 @@ k) Staats- und Stiftsarchiv sowie Bibliotheken;
 l) Kultur, Denkmalpflege und Archäologie;
 lbis) Lotteriefonds-Beitragswesen;
 m) Amtsbürgschaftsgenossenschaften;
-n) ...
-n bis) ...
-o) ...
-p) ...
-q) ...
-r) ...
-s) ...
-t) ...
+n) ...;
+n bis) ...;
+o) ...;
+p) ...;
+q) ...;
+r) ...;
+s) ...;
+t) ....
 
 Bildungsdepartement
 Art. 23.13
@@ -202,18 +202,19 @@ f) Motorfahrzeug- und Fahrradverkehr;
 g) Schifffahrt und Hafenverwaltung;
 h) ...
 h bis) Entschädigungen und Genugtuung nach Opferhilfegesetz;
-h ter) amtliche Verteidigung, unentgeltliche Rechtspflege vor Verwaltungsund Strafuntersuchungsbehörden;
-i) Anstalten für den Straf- und Massnahmenvollzug, Aufsicht über die
-Untersuchungsgefängnisse sowie Schutzaufsicht;
-k) Straf- und Massnahmenvollzug.
+h ter) unentgeltliche Rechtspflege vor Verwaltungsbehörden;
+i) Justizvollzug (Straf- und Massnahmenvollzug, Vollzugseinrichtungen und
+Gefängnisse, Bewährungshilfe);
+k) ...
 Gesundheitsdepartement
 Art. 26bis.18
-1 In den Geschäftskreis des Gesundheitsdepartementes fallen:
+1
+In den Geschäftskreis des Gesundheitsdepartementes fallen:
 a) Spitäler, psychiatrische Kliniken und Heilstätten für Suchtkranke;
 b) Kantonsapotheke, kantonale Laboratorien und medizinische Institute;
 c) medizinische Berufe und andere Berufe der Gesundheitspflege;
-
 d) Ausbildungsstätten für medizinische Berufe und andere Berufe der
+
 Gesundheitspflege;
 e) Hauspflege und Hauskrankenpflege;
 f) Gesundheitsvorsorge;
@@ -239,7 +240,8 @@ Art. 28.20
 Über die Zuweisung von Geschäften, die in Art. 21 bis 27 dieses Erlasses
 nicht aufgeführt sind, sowie über Zuständigkeitsstreitigkeiten zwischen
 Departementen entscheidet die Regierung.
-2 Der Regierung steht es jederzeit frei, in Abweichung von vorstehender
+2
+Der Regierung steht es jederzeit frei, in Abweichung von vorstehender
 Geschäftsverteilung zur Vorberatung eines Gegenstandes Ausschüsse aus
 ihrer Mitte zu bestellen.
 Art. 29 bis 33. 21
@@ -249,15 +251,15 @@ IV. Staatskanzlei
 Aufgaben
 a) im Allgemeinen
 Art. 34.22
-1
-Die Staatskanzlei unterstützt Regierung und Kantonsrat durch Erledigung
+1 Die Staatskanzlei unterstützt Regierung und Kantonsrat durch Erledigung
 der ihr durch Gesetz23 sowie ergänzende Anordnungen von Regierung und
 zuständigen Organen des Kantonsrates übertragenen Aufgaben.
 2
 Sie unterstützt den Regierungspräsidenten bei Erfüllung seiner Aufgaben.
 b) im Besonderen
 Art. 35.24
-1 Der Staatskanzlei obliegt insbesondere:
+1
+Der Staatskanzlei obliegt insbesondere:
 a) die Redaktion der Beschlüsse, Botschaften und Vorlagen der Regierung
 aufgrund der Departementalanträge;
 b) die Ausfertigung der Protokolle der Regierungssitzungen;
@@ -267,7 +269,8 @@ d) die Ausfertigung und der Versand der von der Regierung oder vom
 Regierungspräsidenten ausgehenden Schriftstücke;
 e) die Herausgabe der Gesetzessammlung, des Amtsblattes, des
 Staatskalenders und allfälliger weiterer Veröffentlichungen;
-ebis) die Leitung von und die Mitwirkung in Rechtsetzungsvorhaben im
+bis
+e ) die Leitung von und die Mitwirkung in Rechtsetzungsvorhaben im
 Auftrag der Regierung oder nach vereinbartem Leistungsauftrag mit dem
 zuständigen Departement;
 eter) die Vorprüfung von Erlassentwürfen der Departemente;
@@ -357,7 +360,10 @@ Betagten- und Pflegeheime vom 3. Februar 2004, nGS 39-41 (sGS 381.18);
 Art. 9 der V zum G über Ruhetag und Ladenöffnung vom 17. August 2004,
 nGS 39-89 (sGS 552.11); IV. Nachtrag vom 31. Mai 2005, nGS 40-48; V.
 Nachtrag vom 2. Mai 2007, nGS 42-59; VI. Nachtrag vom 30. Oktober 2007,
-nGS 42-101; VII. Nachtrag vom 25. August 2009, nGS 44-100.
+nGS 42-101; VII. Nachtrag vom 25. August 2009, nGS 44-100; Art. 13 BRV
+vom 19. Oktober 2010, nGS 45-82 (sGS 121.11); Art. 14 der V über die
+Pflegefinanzierung vom 14. Dezember 2010, nGS 46-8 (sGS 331.21); Art. 39
+der StPV vom 23. November 2010, nGS 46-46 (sGS 962.11).
 3 Fassung gemäss II. Nachtrag.
 4 Aufgehoben durch GeschO, sGS 141.2.
 5 Fassung gemäss II. Nachtrag.
@@ -367,13 +373,13 @@ nGS 42-101; VII. Nachtrag vom 25. August 2009, nGS 44-100.
 9 SR 943.1.
 10 SR 942.2.11.
 11 SR 221.214.1; sGS 556.11.
-12 Fassung gemäss VI. Nachtrag.
+12 Geändert durch V über die Pflegefinanzierung.
 13 Geändert durch VI. Nachtrag.
 14 Eingefügt durch RRB über Änderungen der Organisation und
 Zuständigkeit der Departemente; aufgehoben durch II. Nachtrag.
 15 Fassung gemäss VI. Nachtrag.
 16 Fassung gemäss VI. Nachtrag.
-17 Fassung gemäss VI. Nachtrag.
+17 Geändert durch StPV.
 18 Fassung gemäss VI. Nachtrag.
 19 Aufgehoben durch RRB über das Justiz- und Polizeidepartement.
 20 Fassung gemäss VI. Nachtrag.
