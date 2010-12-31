@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.111"
 title: "Vollzugsverordnung zur Gesundheitsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/81999/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16637"
 format: "pdf-layout"
 ---
@@ -51,7 +51,8 @@ Kantonale ambulante Dienste sind (§ 10 Abs. 1 GesV):
 - a) der Sozialpsychiatrische Dienst (SPD),
 - b) der Kinder- und Jugendpsychiatrische Dienst (KJPD),
 - c) die Frühberatungs- und Therapiestellen für Kinder (F+T);
-- d) das Care Team (CT).
+- d) das Care Team (CT);
+- e) Kinderspitex.
 
 ###### § 5 Rettungswesen und medizinische Katastrophenhilfe
 
@@ -87,7 +88,7 @@ Kantonale ambulante Dienste sind (§ 10 Abs. 1 GesV):
 
 ## A. Allgemeine Bestimmungen
 
-###### § 7 Bewilligungspflichtige Berufe
+###### § 7[^7] Bewilligungspflichtige Berufe
 
 Eine Berufsausübungsbewilligung benötigen folgende medizinische Fachpersonen, sofern sie ihre Tätigkeit in eigener fachlicher Verantwortung ausüben (§ 18 Abs. 2 GesV):
 
@@ -108,7 +109,8 @@ Eine Berufsausübungsbewilligung benötigen folgende medizinische Fachpersonen, 
 - o) Podologinnen und Podologen,
 - p) Psychotherapeutinnen und Psychotherapeuten,
 - q) Rettungssanitäterinnen und Rettungssanitäter,
-- r) Zahnärztinnen und Zahnärzte.
+- r) Zahnärztinnen und Zahnärzte,
+- s) Dentalhygienikerinnen und Dentalhygieniker.
 
 ###### § 8 Gesuch
 
@@ -152,18 +154,18 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 - a) eine dafür zuständige Fachperson beizuziehen, wenn der gesundheitliche Zustand der Patientin oder des Patienten eine spezifische Abklärung oder Behandlung erfordert,
 - b) die Patientinnen und Patienten insbesondere dann zu informieren, falls kein Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung besteht.
 
-###### § 13[^7] Geltungsdauer der Bewilligung
+###### § 13[^8] Geltungsdauer der Bewilligung
 
 <sup>1</sup> Die Berufsausübungsbewilligung erlischt, wenn die bewilligte selbstständige Tätigkeit
 
 - a) nicht innert einem Jahr seit Erteilung der Bewilligung aufgenommen wird; oder
 - b) während zwei Jahren nicht mehr ausgeübt wird.
 
-<sup>2</sup> Die Bewilligung zur selbstständigen Berufsausübung wird bis zum Ablauf des 65. Altersjahres befristet. Auf Gesuch hin wird die Bewilligung für jeweils zwei Jahre erneuert, wenn die Voraussetzungen nach § 22 GesV weiterhin erfüllt sind.
+<sup>2</sup> Die Bewilligung zur selbstständigen Berufsausübung wird bis zum Ablauf des 70. Altersjahres befristet. Auf Gesuch hin wird die Bewilligung für jeweils drei Jahre erneuert, wenn die Voraussetzungen nach § 22 GesV weiterhin erfüllt sind.
 
 ## B. Besondere Bestimmungen für einzelne bewilligungspflichtige Berufe
 
-###### § 14[^8] Ärztinnen und Ärzte
+###### § 14[^9] Ärztinnen und Ärzte
 
 <sup>1</sup> Ärztinnen und Ärzte sind berechtigt, Gesundheitsstörungen, ihre Ursachen und Erscheinungsformen festzustellen und zu behandeln sowie ihnen vorzubeugen.
 
@@ -188,7 +190,7 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 
 <sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines eidgenössischen Diploms sind.
 
-###### § 17[^9] Chiropraktorinnen und Chiropraktoren
+###### § 17[^10] Chiropraktorinnen und Chiropraktoren
 
 <sup>1</sup> Chiropraktorinnen und Chiropraktoren sind berechtigt:
 
@@ -220,7 +222,7 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 - d) Still- und Laktationsberatungen anzubieten,
 - e) bei entsprechendem Nachweis (SDK und SRK) die Versorgung von Geburtsverletzungen und Episiotomien zu erbringen.
 
-<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^10] genannten Bedingungen erfüllen.
+<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^11] genannten Bedingungen erfüllen.
 
 <sup>3</sup> Die Gemeinden können den Hebammen und Entbindungspflegern für Hausgeburten und für Wochenbettpflege bei ambulanten Geburten eine Entschädigung ausrichten.
 
@@ -232,19 +234,19 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 - b) die Behandlungspflege nach ärztlicher Anordnung sowie die Grundpflege auszuüben,
 - c) die Ausübung der Lebensaktivitäten zu unterstützen, Präventionsmassnahmen durchzuführen sowie die Patienten zu informieren und zu beraten.
 
-<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^11] genannten Bedingungen erfüllen.
+<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^12] genannten Bedingungen erfüllen.
 
 ###### § 21 Physiotherapeutinnen und Physiotherapeuten
 
 <sup>1</sup> Physiotherapeutinnen und Physiotherapeuten sind berechtigt, Kranke, Verletzte und Behinderte durch Techniken der aktiven und passiven Krankengymnastik, durch Massage oder durch anerkannte physikalische Behandlungsmethoden zu behandeln und ihre Bewegungsfunktion zu erhalten oder zu verbessern.
 
-<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^12] genannten Bedingungen erfüllen.
+<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^13] genannten Bedingungen erfüllen.
 
 ###### § 22 Ergotherapeutinnen und Ergotherapeuten
 
 <sup>1</sup> Ergotherapeutinnen und Ergotherapeuten sind berechtigt, physisch und psychisch Kranke oder Behinderte im Hinblick darauf zu behandeln, die Selbstständigkeit/Handlungsfähigkeit in persönlichen, sozialen und beruflichen Lebensbereichen wieder zu erlangen und zu erhalten.
 
-<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^13] genannten Bedingungen erfüllen.
+<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^14] genannten Bedingungen erfüllen.
 
 ###### § 23 Rettungssanitäterinnen und Rettungssanitäter
 
@@ -262,15 +264,15 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 
 <sup>1</sup> Logopädinnen und Logopäden sind berechtigt, Prävention, Abklärungen und Behandlungen von Patienten mit komplexen Sprach-, Sprech-, Stimm- oder Schluckstörungen unter Berücksichtigung des klinisch-medizinischen Zustandes sowie die Beratung der Angehörigen durchzuführen.
 
-<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^14] genannten Bedingungen erfüllen.
+<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^15] genannten Bedingungen erfüllen.
 
 ###### § 26 Ernährungsberaterinnen und Ernährungsberater
 
 <sup>1</sup> Ernährungsberaterinnen und Ernährungsberater sind berechtigt, Ernährungsberatungen im Bereiche der Gesundheitsvorsorge und der Gesundheitsförderung vorzunehmen sowie Patientinnen und Patienten zu beraten und Ernährungstherapien zu planen, durchzuführen und zu überwachen.
 
-<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^15] genannten Bedingungen erfüllen.
+<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^16] genannten Bedingungen erfüllen.
 
-###### § 27[^16] Medizinische Masseurinnen und medizinische Masseure
+###### § 27[^17] Medizinische Masseurinnen und medizinische Masseure
 
 <sup>1</sup> Medizinische Masseurinnen und medizinische Masseure sind berechtigt, selbstständig Massagen durchzuführen sowie Methoden der physikalischen Therapie mit Mitteln wie Wasser, Wärme, Licht und Strom anzuwenden.
 
@@ -283,7 +285,7 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 - a) manuellen und maschinellen unblutigen Entfernung von Hühneraugen oder Hornhaut an den Füssen,
 - b) mechanischen Behandlung von eingewachsenen Nägeln und krankhaften Nagelveränderungen,
 - c) Nagelprothetik und Spangentechnik,
-- d) Anbringung von Entlastungsorthesen und –verbänden,
+- d) Anbringung von Entlastungsorthesen und -verbänden,
 - e) Anwendung und Abgabe von Fussbandagen, -einlagen, -stützen und Kompressionsstrümpfen sowie Wundverbänden,
 - f) klassische Fuss- und Unterschenkelmassage.
 
@@ -298,7 +300,7 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 - a) Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, Psychologie und Psychosomatik, Notfallmedizin, System und Gesetzgebung des Gesundheitswesens sowie
 - b) Anamnese, Diagnosestellung, Meridiansysteme, Elementenlehre, Punktlokalisation und saubere Nadeltechnik nach den Regeln der Akupunktur.
 
-###### § 30[^17] Osteopathinnen und Osteopathen
+###### § 30[^18] Osteopathinnen und Osteopathen
 
 <sup>1</sup> Osteopathinnen und Osteopathen sind insbesondere berechtigt, Blockierungen und Einschränkungen der Körpersysteme durch manuelle Behandlung des Skeletts, der Gefässe, der Muskeln und der inneren Organe zu behandeln. Sie sind befugt, einen osteopathischen Befund zu erstellen. Weitergehende diagnostische Massnahmen bleiben Ärzten und Chiropraktoren vorbehalten. Insbesondere sind Osteopathinnen und Osteopathen nicht befugt, andere Interventionen, zum Beispiel Injektionen oder Manipulationen durch Impulse vorzunehmen.
 
@@ -308,11 +310,27 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 
 <sup>1</sup> Leiterinnen und Leiter von medizinischen Laboratorien sind zur Führung eines Labors zur Durchführung von medizinischen und pharmazeutischen Analysen berechtigt. Verboten sind diagnostische und therapeutische Tätigkeiten an Patientinnen und Patienten.
 
-<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^18] genannten Bedingungen erfüllen.
+<sup>2</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV[^19] genannten Bedingungen erfüllen.
+
+###### § 31a[^20] Dentalhygienikerinnen und Dentalhygieniker
+
+<sup>1</sup> Dentalhygienikerinnen und Dentalhygieniker sind berechtigt:
+
+- a) selbstständig Zahnreinigungen und Zahnsteinentfernungen vorzunehmen;
+- b) Patientinnen und Patienten über Mundhygiene und Zahnprophylaxe zu beraten und anzuleiten;
+- c) auf Verordnung einer Zahnärztin oder eines Zahnarztes bzw. einer Ärztin oder eines Arztes paradontaltherapeutische Leistungen zu erbringen, soweit diese Behandlung keine zahnärztlichen Fachkenntnisse voraussetzt;
+- d) die von der Kantonsapothekerin oder vom Kantonsapotheker bezeichneten Arzneimittel anzuwenden.
+
+<sup>2</sup> Dentalhygienikerinnen und Dentalhygieniker dürfen keine medizinischen Risikopatientinnen und -patienten behandeln und keine Diagnosen stellen. Bei Verdacht auf Komplikationen oder Erkrankungen der Zähne oder der Mundhöhle ist eine Zahnärztin oder ein Zahnarzt beizuziehen oder die Patientin oder der Patient an eine solche Medizinalperson zu verweisen.
+
+<sup>3</sup> Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden:
+
+- a) im Besitz eines eidgenössisch anerkannten Diploms oder eines als gleichwertig anerkannten Ausweises sind;
+- b) nach Erlangen des Diploms eine mindestens zweijährige praktische Tätigkeit unter fachlicher Aufsicht ausgeübt haben.
 
 ## C. Stellvertretung und unselbstständige Tätigkeiten
 
-###### § 32[^19] Stellvertretung
+###### § 32[^21] Stellvertretung
 
 <sup>1</sup> Für die Stellvertretung ist eine Bewilligung einzuholen:
 
@@ -331,7 +349,7 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 
 # IV. Medizinische Organisationen und Einrichtungen
 
-###### § 34[^20] Bewilligungspflichtige Betriebe
+###### § 34[^22] Bewilligungspflichtige Betriebe
 
 <sup>1</sup> Eine Betriebsbewilligung ist erforderlich für:
 
@@ -342,7 +360,7 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 - d) Organisationen der Krankenpflege und Hilfe zu Hause,
 - e) Einrichtungen, die der ambulanten Krankenpflege durch Ärztinnen und Ärzte dienen.
 
-<sup>2</sup> Für Spitäler und ähnliche Einrichtungen bleiben die besonderen Bestimmungen, insbesondere der Spitalverordnung,[^21] vorbehalten.
+<sup>2</sup> Für Spitäler und ähnliche Einrichtungen bleiben die besonderen Bestimmungen, insbesondere der Spitalverordnung,[^23] vorbehalten.
 
 ###### § 35 Bewilligungsvoraussetzungen
 
@@ -352,7 +370,7 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 - b) der Nachweis über die Eignung der Räumlichkeiten, Einrichtungen und Ausrüstung für die beabsichtigte Nutzung,
 - c) der Nachweis über den Einsatz von fachlich hinreichend ausgebildetem Personal,
 - d) die allfälligen Berufsausübungsbewilligungen oder Betriebsbewilligungen anderer Kantone,
-- e) der Nachweis, dass die Bestimmungen der KVV[^22] und der KLV[^23] erfüllt sind.
+- e) der Nachweis, dass die Bestimmungen der KVV[^24] und der KLV[^25] erfüllt sind.
 
 <sup>2</sup> Das Amt für Gesundheit und Soziales kann bei Bedarf weitere Unterlagen verlangen.
 
@@ -380,48 +398,50 @@ ist dem Amt für Gesundheit und Soziales innert 30 Tagen zu melden.
 
 ###### § 38 Änderung eines Erlasses
 
-Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften (Giftgesetz) vom 3. September 1973[^24] wird wie folgt geändert:
+Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften (Giftgesetz) vom 3. September 1973[^26] wird wie folgt geändert:
 
-§ 9 Mit der Bewilligung zur selbstständigen Berufsausübung an Ärzte, Zahnärzte und Tierärzte sowie mit der Bewilligung zur Führung einer Apotheke oder Drogerie wird gleichzeitig ohne besonderes Gesuch die allgemeine Bewilligung A bzw. B zum Verkehr mit allen Giften erteilt (Art. 31 und 32 der Giftverordnung[^25]).
+§ 9 Mit der Bewilligung zur selbstständigen Berufsausübung an Ärzte, Zahnärzte und Tierärzte sowie mit der Bewilligung zur Führung einer Apotheke oder Drogerie wird gleichzeitig ohne besonderes Gesuch die allgemeine Bewilligung A bzw. B zum Verkehr mit allen Giften erteilt (Art. 31 und 32 der Giftverordnung[^27]).
 
 ###### § 39 Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben:
 
-- a) Verordnung über die Zulassung medizinischer Fachpersonen und Organisationen vom 25. November 1997,[^26]
-- b) Verordnung über die Stellvertreter und Assistenten von Medizinalpersonen vom 17. Dezember 1979,[^27]
-- c) Verordnung über das Hebammenwesen vom 23. Mai 1989.[^28]
+- a) Verordnung über die Zulassung medizinischer Fachpersonen und Organisationen vom 25. November 1997,[^28]
+- b) Verordnung über die Stellvertreter und Assistenten von Medizinalpersonen vom 17. Dezember 1979,[^29]
+- c) Verordnung über das Hebammenwesen vom 23. Mai 1989.[^30]
 
 ###### § 40 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.[^29] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt am 1. Januar 2004 in Kraft.[^31] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-492 mit Änderungen vom 3. Juli 2007 (GS 21-135) und vom 12. Januar 2010 (GS 22-90).
+[^1]: GS 20-492 mit Änderungen vom 3. Juli 2007 (GS 21-135), vom 12. Januar 2010 (GS 22-90), vom 3. November 2010 (PflegefinanzierungsV, GS 22-123b) und vom 14. Dezember 2010 (HeilmittelV, GS 22-133a).
 [^2]: SRSZ 571.110.
 [^3]: Abs. 1 in der Fassung vom 12. Januar 2010.
-[^4]: Bst. d neu eingefügt am 3. Juli 2007.
+[^4]: Bst. d neu eingefügt am 3. Juli 2007 und Bst. e neu eingefügt am 3. November 2010.
 [^5]: Neu eingefügt am 12. Januar 2010.
 [^6]: Bundesgesetz über die Transplantation von Organen, Geweben und Zellen vom 8. Oktober 2004 (SR 810.21).
-[^7]: Abs. 1 in der Fassung vom 12. Januar 2010.
-[^8]: Abs. 3 Bst. b in der Fassung vom 12. Januar 2010.
-[^9]: Abs. 2 in der Fassung vom 12. Januar 2010.
-[^10]: Art. 45 KVV.
-[^11]: Art. 49 KVV.
-[^12]: Art. 47 KVV.
-[^13]: Art. 48 KVV.
-[^14]: Art. 50 KVV.
-[^15]: Art. 50a KVV.
-[^16]: Abs. 2 in der Fassung vom 12. Januar 2010.
+[^7]: Bst. s neu eingefügt am 14. Dezember 2010.
+[^8]: Abs. 1 in der Fassung vom 12. Januar 2010 und Abs. 2 in der Fassung vom 14. Dezember 2010.
+[^9]: Abs. 3 Bst. b in der Fassung vom 12. Januar 2010.
+[^10]: Abs. 2 in der Fassung vom 12. Januar 2010.
+[^11]: Art. 45 KVV.
+[^12]: Art. 49 KVV.
+[^13]: Art. 47 KVV.
+[^14]: Art. 48 KVV.
+[^15]: Art. 50 KVV.
+[^16]: Art. 50a KVV.
 [^17]: Abs. 2 in der Fassung vom 12. Januar 2010.
-[^18]: Art. 53 KVV.
-[^19]: Abs. 2 in der Fassung vom 12. Januar 2010.
-[^20]: Abs. 1 Bst. c in der Fassung vom 12. Januar 2010.
-[^21]: Abl 2003 1698.
-[^22]: Art. 51 ff. KVV;
-[^23]: Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV) vom 29. September 1995, SR 832.112.31.
-[^24]: SRSZ 573.311.
-[^25]: SR 813.01.
-[^26]: GS 19-247.
-[^27]: GS 17-191.
-[^28]: GS 17-838.
-[^29]: Abl 2003 2094. Inkrafttreten der Änderungen: vom 3. Juli 2007 am 1. Juli 2007 (Abl 2007 1259) und vom 12. Januar 2010 am 1. Januar 2010 sowie am 1. Mai 2010 (§ 2 Abs. 1 Satz 2) (Abl 2010 69).
+[^18]: Abs. 2 in der Fassung vom 12. Januar 2010.
+[^19]: Art. 53 KVV.
+[^20]: Neu eingefügt am 14. Dezember 2010.
+[^21]: Abs. 2 in der Fassung vom 12. Januar 2010.
+[^22]: Abs. 1 Bst. c in der Fassung vom 12. Januar 2010.
+[^23]: Abl 2003 1698.
+[^24]: Art. 51 ff. KVV;
+[^25]: Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV) vom 29. September 1995, SR 832.112.31.
+[^26]: SRSZ 573.311.
+[^27]: SR 813.01.
+[^28]: GS 19-247.
+[^29]: GS 17-191.
+[^30]: GS 17-838.
+[^31]: Abl 2003 2094. Inkrafttreten der Änderungen: vom 3. Juli 2007 am 1. Juli 2007 (Abl 2007 1259), vom 12. Januar 2010 am 1. Januar 2010 sowie am 1. Mai 2010 (§ 2 Abs. 1 Satz 2) (Abl 2010 69), vom 3. November 2010 am 1. Januar 2011 (Abl 2010 2425) und vom 14. Dezember 2010 am 1. Januar 2011 (Abl 2010 2777).
