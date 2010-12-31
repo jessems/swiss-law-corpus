@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "330.211"
 title: "Kantonale Vollzugsverordnung zum Messgesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/81741/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/81743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16585"
 format: "pdf-layout"
 ---
@@ -61,25 +61,25 @@ Das Volkswirtschaftsdepartement sorgt dafür, dass den Eichmeistern die zur Erf�
 
 <sup>2</sup> Das Volkswirtschaftsdepartement legt in einem Tarif die Benützungsgebühren für die öffentlichen Waagen sowie die Entschädigungsansätze für die Auslagen der Eichmeister nach der Eichgebührenverordnung fest.
 
-###### § 8 Strafverfahren
+###### § 8[^12] Strafverfahren
 
-Die Strafverfolgung von Widerhandlungen gegen die Vorschriften des gesetzlichen Messwesens richtet sich nach den Vorschriften über die Strafprozessordnung vom 28. August 1974.[^12]
+Die Strafverfolgung von Widerhandlungen gegen die Vorschriften des gesetzlichen Messwesens richtet sich nach den Vorschriften der Schweizerischen Strafprozessordnung.[^13]
 
 ###### § 9 Rechtsmittel
 
-Gegen Verfügungen des Eichamtes kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^13] Beschwerde beim Regierungsrat geführt werden.
+Gegen Verfügungen des Eichamtes kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^14] Beschwerde beim Regierungsrat geführt werden.
 
 ###### § 10 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Vorschriften, namentlich die Kantonale Vollziehungsverordnung über Mass und Gewicht vom 17. November 1975[^14] sowie der Gebühren-Tarif für Wägungen auf öffentlichen Brückenwaagen und Viehwaagen vom 21. April 1980,[^15] aufgehoben.
+Mit Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Vorschriften, namentlich die Kantonale Vollziehungsverordnung über Mass und Gewicht vom 17. November 1975[^15] sowie der Gebühren-Tarif für Wägungen auf öffentlichen Brückenwaagen und Viehwaagen vom 21. April 1980,[^16] aufgehoben.
 
 ###### § 11 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2007 in Kraft.[^16]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2007 in Kraft.[^17]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-103 mit Änderung vom 17. Juni 2008 (GS 22-22o).
+[^1]: GS 21-103 mit Änderungen vom 17. Juni 2008 (GS 22-22o) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131p).
 [^2]: SR 941.20.
 [^3]: SR 941.210.
 [^4]: SR 941.292.
@@ -90,8 +90,9 @@ Mit Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Vorschrifte
 [^9]: SRSZ 145.110.
 [^10]: Fassung vom 17. Juni 2008.
 [^11]: Abs. 2 in der Fassung vom 17. Juni 2008.
-[^12]: SRSZ 233.110.
-[^13]: SRSZ 234.110.
-[^14]: GS 16-703.
-[^15]: Abl 1980 359.
-[^16]: Abl 2006 2176; Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+[^12]: Fassung vom 7. Dezember 2010.
+[^13]: SR 312.
+[^14]: SRSZ 234.110.
+[^15]: GS 16-703.
+[^16]: Abl 1980 359.
+[^17]: Abl 2006 2176; Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
