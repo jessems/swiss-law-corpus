@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "178.11"
 title: "LOI sur le notariat"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/458c50f0-b504-446d-8295-336b4aba1da3/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/178.11?id=58f222d6-4993-495a-868c-c9b332436207"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18692"
 format: "portal-html"
 ---
@@ -31,17 +31,17 @@ décrète
 
 <sup>2</sup> Le terme de notaire désigne aussi bien les femmes que les hommes.
 
-<sup>3</sup> Il exerce cette tâche ministérielle librement et sous sa propre responsabilité, dans les limites de la législation et sous la surveillance du Département des institutions et des relations extérieures, compétent en matière notariale (ci-après : le département).
+<sup>3</sup> Il exerce cette tâche ministérielle librement et sous sa propre responsabilité, dans les limites de la législation et sous la surveillance du Département des institutions et des relations extérieures, compétent en matière notariale (ci-après : le département)[^1].
 
-###### Art. 2 Objet de la loi[^1]
+###### Art. 2 Objet de la loi[^2]
 
 <sup>1</sup> La présente loi régit les activités ministérielles du notaire.
 
 <sup>2</sup> Elle s'étend aux activités privées et professionnelles du notaire lorsque la loi le prévoit ou lorsque ces activités sont à ce point dépendantes des activités publiques ministérielles qu'un régime juridique uniforme s'impose.
 
-<sup>3</sup> Lorsque le notaire est désigné par le juge dans le cadre d'une liquidation de régime matrimonial ou du partage d'une succession ou autre indivision, ou lorsqu'il est désigné comme expert judiciaire, son statut est exclusivement régi par la loi de procédure civile[^2] .
+<sup>3</sup> Lorsque le notaire est désigné par le juge dans le cadre d'une liquidation de régime matrimonial ou du partage d'une succession ou autre indivision, ou lorsqu'il est désigné comme expert judiciaire, son statut est exclusivement régi par la loi de procédure civile[^3] .
 
-<sup>4</sup> Lorsque que le notaire est chargé de dresser un inventaire fiscal, son statut est exclusivement régi par la loi du 27 février 1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations[^3] .
+<sup>4</sup> Lorsque que le notaire est chargé de dresser un inventaire fiscal, son statut est exclusivement régi par la loi du 27 février 1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations[^4] .
 
 ###### Art. 3 Activités ministérielles
 
@@ -89,7 +89,7 @@ décrète
 
 <sup>2</sup> Chaque notaire exerce sa fonction en toute indépendance, en son nom personnel et sous sa propre responsabilité. Il ne peut confier la gestion de son étude à une société anonyme, à responsabilité limitée, coopérative ou en commandite par actions.
 
-###### Art. 10 Représentation des parties[^4]
+###### Art. 10 Représentation des parties[^5]
 
 <sup>1</sup> Le notaire représente ses clients sans procuration auprès des conservateurs du registre foncier, du préposé au registre du commerce, des justices de paix, des autorités administratives, notamment fiscales, ainsi que des tribunaux en matière non contentieuse et du Tribunal cantonal.
 
@@ -97,7 +97,7 @@ décrète
 
 ###### Art. 11 Dimanches et jours fériés
 
-<sup>1</sup> Le notaire n'est pas tenu d'exercer son ministère les dimanches et jours légalement fériés selon la procédure civile[^2] , cas d'urgence exceptés.
+<sup>1</sup> Le notaire n'est pas tenu d'exercer son ministère les dimanches et jours légalement fériés selon la procédure civile , cas d'urgence exceptés.
 
 ###### Art. 12 Etude
 
@@ -105,7 +105,7 @@ décrète
 
 <sup>2</sup> La patente indique la localité où le notaire doit ouvrir son étude principale.
 
-<sup>3</sup> Le département peut autoriser l'ouverture d'études secondaires aux conditions fixées par le règlement[^5] .
+<sup>3</sup> Le département peut autoriser l'ouverture d'études secondaires aux conditions fixées par le règlement[^6] .
 
 <sup>4</sup> Le notaire doit conserver ses livres de comptes et ses archives en son étude principale.
 
@@ -117,7 +117,7 @@ décrète
 
 <sup>1</sup> Le notaire peut instrumenter sur l'ensemble du territoire cantonal.
 
-###### Art. 14a Taxe de monopole[^6]
+###### Art. 14a Taxe de monopole[^7]
 
 <sup>1</sup> En contrepartie du monopole qu'il octroie par l'article premier de la présente loi, l'Etat perçoit une redevance auprès des notaires exerçant dans le Canton de Vaud.
 
@@ -133,11 +133,11 @@ décrète
 
 <sup>2</sup> Cette patente confère à son porteur le titre de notaire.
 
-###### Art. 16 Titre de notaire[^7]
+###### Art. 16 Titre de notaire[^8]
 
 <sup>1</sup> Seul peut se prévaloir du titre de notaire celui qui est au bénéfice d'une patente vaudoise en vigueur au sens de la présente loi; le titre de notaire honoraire peut être conféré par le Conseil d'Etat aux notaires qui ont renoncé à leur patente après vingt-cinq ans d'activité.
 
-<sup>2</sup> Toute personne faisant état du titre de notaire sans y être légitimée au sens de l'alinéa qui précède est passible de l'amende. La poursuite de cette infraction s'opère selon la loi sur les contraventions[^8] , sans préjudice des peines prévues par le droit fédéral pour usurpation de fonctions.
+<sup>2</sup> Toute personne faisant état du titre de notaire sans y être légitimée au sens de l'alinéa qui précède est passible de l'amende. La poursuite de cette infraction s'opère selon la loi sur les contraventions[^9] , sans préjudice des peines prévues par le droit fédéral pour usurpation de fonctions.
 
 ###### Art. 17 Conditions d'obtention
 
@@ -147,7 +147,7 @@ décrète
 - 2. à la nationalité suisse;
 - 3. à la titularité de l'acte de capacité prévu à l'article 18;
 - 4. à la jouissance d'une bonne réputation, ainsi qu'à l'absence de condamnation pénale pour crime ou délit grave, ou encore pour des infractions commises contre le patrimoine ou constituant des faux;
-- 5. à l'absence de faillite ou d'acte de défaut de biens, aux conditions de l'article 27 de la loi fédérale sur la poursuite pour dettes et la faillite[^9] ;
+- 5. à l'absence de faillite ou d'acte de défaut de biens, aux conditions de l'article 27 de la loi fédérale sur la poursuite pour dettes et la faillite[^10] ;
 - 6. au dépôt de la garantie et de l'attestation d'assurance prévu aux articles 109 et suivants.
 
 ###### Art. 18 Délivrance de l'acte de capacité
@@ -168,7 +168,7 @@ décrète
 
 <sup>1</sup> Sauf exception admise par le département, il n'y a qu'une session d'examens par année.
 
-<sup>2</sup> Le programme des examens est fixé par le règlement[^5] .
+<sup>2</sup> Le programme des examens est fixé par le règlement[^6] .
 
 ###### Art. 21 Entrée en stage
 
@@ -177,7 +177,7 @@ décrète
 - 1. production d'une pièce officielle établissant qu'il a soutenu ou obtenu l'autorisation de soutenir une thèse dans une faculté de droit suisse;
 - 2. exercice d'une activité juridique pendant deux ans dans les cinq ans précédant l'entrée en stage. Le département tient une liste des activités agréées.
 
-<sup>2</sup> Le règlement[^5] détermine les matières utiles à la profession ainsi que le minimum d'enseignement de ces matières et son contrôle.
+<sup>2</sup> Le règlement[^6] détermine les matières utiles à la profession ainsi que le minimum d'enseignement de ces matières et son contrôle.
 
 <sup>3</sup> Le candidat qui ne satisfait pas à ces exigences peut être astreint à une formation complémentaire aux conditions prévues par le règlement.
 
@@ -201,7 +201,7 @@ décrète
 
 <sup>1</sup> Le candidat, qui a réussi ses examens, requiert la délivrance de la patente par le Conseil d'Etat; le Conseil d'Etat délivre au candidat une patente pour la localité où il se propose d'ouvrir son étude principale.
 
-<sup>2</sup> La patente est délivrée après le paiement d'un émolument dont le montant est arrêté par le règlement[^5] .
+<sup>2</sup> La patente est délivrée après le paiement d'un émolument dont le montant est arrêté par le règlement[^6] .
 
 ###### Art. 25 Promesse
 
@@ -217,7 +217,7 @@ décrète
 
 <sup>2</sup> Le sceau est aux armes du Canton de Vaud; il porte le nom du notaire ainsi que la mention de cette fonction et est fixé sur un modèle arrêté par le département.
 
-<sup>3</sup> L'adoption d'une signature et d'un sceau électroniques selon l'article 83 est fixée par le règlement[^5] selon une procédure analogue.
+<sup>3</sup> L'adoption d'une signature et d'un sceau électroniques selon l'article 83 est fixée par le règlement[^6] selon une procédure analogue.
 
 <sup>4</sup> Le notaire ne peut changer de sceau ou de signature sans l'autorisation préalable du département.
 
@@ -237,7 +237,7 @@ décrète
 - 4. lorsque le notaire a atteint l'âge de septante ans révolus;
 - 5. par la renonciation volontaire, unilatérale et inconditionnelle à l'exercice du notariat.
 
-###### Art. 29 Motifs de retrait[^10]
+###### Art. 29 Motifs de retrait[^11]
 
 <sup>1</sup> Indépendamment de toute procédure disciplinaire et même sans faute du notaire, le département peut retirer une patente par décision lorsque :
 
@@ -308,7 +308,7 @@ décrète
 
 <sup>4</sup> S'il le juge opportun pour l'intérêt du public, le notaire suppléant inventorie également les documents relatifs à l'activité professionnelle du notaire suppléé; le département peut lui donner des instructions dans ce sens.
 
-<sup>5</sup> La procédure et les obligations touchant à la suppléance sont au surplus régies par le règlement[^5] .
+<sup>5</sup> La procédure et les obligations touchant à la suppléance sont au surplus régies par le règlement[^6] .
 
 ###### Art. 34 Responsabilité du notaire suppléant
 
@@ -318,7 +318,7 @@ décrète
 
 ###### Art. 35 Rapport
 
-<sup>1</sup> Le notaire suppléant ayant accompli sa mission fait rapport au département qui l'en relève selon une procédure fixée par le règlement[^5] .
+<sup>1</sup> Le notaire suppléant ayant accompli sa mission fait rapport au département qui l'en relève selon une procédure fixée par le règlement[^6] .
 
 ###### Art. 36 Frais
 
@@ -334,7 +334,7 @@ décrète
 
 <sup>4</sup> Il dépose aux Archives cantonales conformément aux articles 86 et suivants les minutes, registres, répertoires et sceau de son prédécesseur dans un délai de vingt ans dès sa prise de fonctions; il peut remettre aux Archives cantonales les actes à cause de mort en dépôt et leur répertoire.
 
-<sup>5</sup> La procédure de succession est fixée par le règlement[^5] .
+<sup>5</sup> La procédure de succession est fixée par le règlement[^6] .
 
 ###### Art. 38 Publication
 
@@ -372,13 +372,13 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>2</sup> Il doit, sur requête, accepter d'accomplir les opérations usuellement liées à l'instrumentation de l'acte, telles que l'avis d'instrumentation d'un gage ou la répartition des deniers.
 
-###### Art. 42 Secret professionnel[^11]
+###### Art. 42 Secret professionnel[^12]
 
 <sup>1</sup> Le notaire et ses auxiliaires, ainsi que les témoins et traducteurs intervenant à l'acte sont liés par le secret professionnel.
 
 <sup>2</sup> A ce titre, ils ne peuvent être obligés de révéler ce qu'une personne leur a confié en cette qualité, même si l'intéressé les délie de cette obligation.
 
-<sup>3</sup> Le droit à des expéditions ou à des redoublements d'actes notariés est régi par la procédure civile.
+<sup>3</sup> Le droit à des expéditions et à des redoublements d'actes notariés est régi par le code de droit privé judiciaire vaudois[^3].
 
 ###### Art. 43 Information et conseil
 
@@ -404,17 +404,17 @@ sont publiées dans la Feuille des avis officiels.
 
 ###### Art. 45 Comptabilité
 
-<sup>1</sup> Le notaire est astreint à tenir la comptabilité de son activité ministérielle et professionnelle conformément aux principes du code des obligations[^12] , ainsi que tous mouvements de fonds effectués pour le compte d'autrui.
+<sup>1</sup> Le notaire est astreint à tenir la comptabilité de son activité ministérielle et professionnelle conformément aux principes du code des obligations[^13] , ainsi que tous mouvements de fonds effectués pour le compte d'autrui.
 
 <sup>2</sup> La comptabilité doit être tenue à jour régulièrement, un bilan et un compte d'exploitation doivent être établis annuellement; des situations périodiques peuvent être exigées.
 
-<sup>3</sup> Le règlement[^5] contient d'autres dispositions sur la comptabilité du notaire.
+<sup>3</sup> Le règlement[^6] contient d'autres dispositions sur la comptabilité du notaire.
 
 ###### Art. 46 Formation continue
 
 <sup>1</sup> Le notaire est astreint à assurer régulièrement sa formation continue, notamment à suivre les programmes mis sur pied à cet effet par la profession.
 
-<sup>2</sup> Le règlement[^5] fixe le contenu de cette obligation et peut prévoir des mesures incitatives.
+<sup>2</sup> Le règlement[^6] fixe le contenu de cette obligation et peut prévoir des mesures incitatives.
 
 # Titre IV Des actes notariés
 
@@ -432,7 +432,7 @@ sont publiées dans la Feuille des avis officiels.
 
 - les actes pour lesquels la législation fédérale ou cantonale prévoit la forme authentique, ou auxquels les parties veulent donner cette forme;
 - les légalisations, les visas, les actes de notoriété, vidimus (certifications qu'une copie collationnée est conforme à l'original), certificats et constats authentiques, ainsi que les protêts d'effets de change;
-- les actes qui doivent être authentifiés selon les formalités de la législation étrangère en application de l'article 11 de la loi fédérale sur le droit international privé[^13] ; la preuve des formalités à suivre de la loi étrangère incombe s'il y a doute aux parties.
+- les actes qui doivent être authentifiés selon les formalités de la législation étrangère en application de l'article 11 de la loi fédérale sur le droit international privé[^14] ; la preuve des formalités à suivre de la loi étrangère incombe s'il y a doute aux parties.
 
 ###### Art. 49 Compétence
 
@@ -451,7 +451,7 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>2</sup> A la demande d'une partie, le refus d'instrumenter est notifié par écrit aux requérants, un recours étant ouvert contre lui dans les dix jours auprès du département. Si le refus est bien fondé et que l'acte envisagé n'apparaît pas clairement être nul, le département pourvoit le cas échéant à ce que les parties soient dotées d'un notaire apte à intervenir.
 
-###### Art. 51 Inhabilité[^14]
+###### Art. 51 Inhabilité[^15]
 
 <sup>1</sup> Le notaire ne peut instrumenter valablement :
 
@@ -555,13 +555,15 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>2</sup> Le notaire s'assure de la liberté d'expression et de la véracité des déclarations des personnes qui s'expriment par un tel support, le cas échéant en s'appuyant sur le constat d'un officier public compétent à cet effet au lieu de l'assemblée : deux témoins doivent attester que la présence des intervenants a été assurée de façon ininterrompue par le support audio-visuel.
 
-###### Art. 63 Règles spéciales[^15]
+###### Art. 63 Règles spéciales[^16]
 
 <sup>1</sup> L'acceptation du créancier-gagiste ou du donataire est valablement authentifiée même si elle n'intervient pas immédiatement en application de l'article 58, alinéa 2.
 
 <sup>2</sup> Dans le cadre des ventes aux enchères d'immeubles, le notaire lit chaque mention d'adjudication; le procès-verbal de l'enchère ne doit être signé que par l'adjudicataire.
 
 <sup>3</sup> Lorsqu'un plan ou un document graphique doit être couvert par la forme authentique, il ne l'est valablement que si mention est faite dans l'acte que les parties en ont pris connaissance par le notaire et qu'elles l'ont approuvé.
+
+<sup>4</sup> Lorsque l'acte authentique est exécutoire au sens du Code de procédure civile suisse (CPC) , il doit porter mention expresse du fait que le débiteur a vu son attention attirée sur les conséquences juridiques de sa reconnaissance du caractère exécutoire.
 
 ###### Art. 64 Légalisation de signatures olographes
 
@@ -601,21 +603,21 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>2</sup> Le recours à un interprète (art. 52) est nécessaire si le notaire ou un témoin maîtrisant cette langue ne peut assurer une traduction exacte de l'acte. La lecture de l'acte en français précède la traduction de l'acte dans l'autre langue; l'article 58 est au surplus applicable.
 
-<sup>3</sup> Une partie peut exiger une instrumentation authentique transcrite dans une autre langue que le français (art. 55, al. 2 du titre final du Code civil ); l'acte qui n'est pas rédigé en français est signé par l'interprète, qui atteste par là sa conformité au texte français, le notaire authentifiant cette formalité et la double lecture qui l'a précédée. Si la traduction est assurée par le notaire ou un témoin, ce fait est également authentifié sur l'acte.
+<sup>3</sup> Une partie peut exiger une instrumentation authentique transcrite dans une autre langue que le français (art. 55, al. 2 du titre final du Code civil[^17] ); l'acte qui n'est pas rédigé en français est signé par l'interprète, qui atteste par là sa conformité au texte français, le notaire authentifiant cette formalité et la double lecture qui l'a précédée. Si la traduction est assurée par le notaire ou un témoin, ce fait est également authentifié sur l'acte.
 
 <sup>4</sup> Les actes en langue française et ceux passés dans une autre langue ont la même force probante.
 
-###### Art. 69 Sanctions[^16]
+###### Art. 69 Sanctions[^18]
 
-<sup>1</sup> Est nul l'acte notarié dressé en violation des articles 47, alinéa 2, 49, 58, alinéas 2 et 3, 59, 60, 61, 62, alinéas 1 et 2, 63, alinéa 2, 64, alinéas 4 et 5, 65, alinéa 2, 66, alinéas 1 et 2, 67, alinéa 1 et 68, alinéas 2 et 3 de la présente loi.
+<sup>1</sup> Est nul l'acte notarié dressé en violation des articles 47, alinéa 2, 49, 58, alinéas 2 et 3, 59, 60, 61, 62, alinéas 1 et 2, 63, alinéas 2 et 4, 64, alinéas 4 et 5, 65, alinéa 2, 66, alinéas 1 et 2, 67, alinéa 1 et 68, alinéas 2 et 3 de la présente loi.
 
 <sup>2</sup> Les dispositions pour lesquelles les formes des articles 55, alinéa 3, 58, alinéa 4 et 63, alinéa 3 de la présente loi n'ont pas été suivies sont réputées n'avoir pas été valablement instrumentées; l'ensemble de l'acte est nul s'il est établi qu'il n'aurait pas été conclu sans elles.
 
 <sup>3</sup> L'acte qui n'aurait pas dû être instrumenté en application des articles 51, 52, alinéa 2, 53, alinéa 2 et 62, alinéa 2, ou pour lequel la procédure de traduction qui s'imposait en application de l'article 68, alinéa 1 de la présente loi n'a pas été suivie, peut être annulé judiciairement dans les deux ans qui suivent l'instrumentation par l'une des parties à l'acte ou ses successeurs.
 
-<sup>4</sup> Sans égard à la validité de l'acte, la violation d'une prescription de forme de la loi ou du règlement[^5] engage la responsabilité disciplinaire du notaire.
+<sup>4</sup> Sans égard à la validité de l'acte, la violation d'une prescription de forme de la loi ou du règlement[^6] engage la responsabilité disciplinaire du notaire.
 
-<sup>5</sup> Lorsque l'application d'une forme étrangère dictée par la loi fédérale sur le droit international privé[^13] emporte dérogation aux formes de la présente loi, les dispositions qui précèdent sont inapplicables.
+<sup>5</sup> Lorsque l'application d'une forme étrangère dictée par la loi fédérale sur le droit international privé[^14] emporte dérogation aux formes de la présente loi, les dispositions qui précèdent sont inapplicables.
 
 <sup>6</sup> Demeurent réservées les sanctions des règles du droit fédéral.
 
@@ -627,15 +629,15 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>3</sup> Peuvent être instrumentés en brevet, c'est-à-dire sans que le notaire en garde la minute, les visas, vidimus, procurations, autorisations, les actes de notoriété, les certificats de vie et autres constats authentiques, les légalisations et les cautionnements; la partie requérante peut toutefois requérir une instrumentation en minute.
 
-###### Art. 71 b) Obligation de conserver[^17]
+###### Art. 71 b) Obligation de conserver[^19]
 
 <sup>1</sup> Le notaire doit conserver les minutes propriété de l'Etat de Vaud.
 
-<sup>2</sup> Il ne peut s'en dessaisir, comme des documents qui lui sont annexés, qu'en vertu d'un ordre du juge pénal.
+<sup>2</sup> Il ne peut s'en dessaisir, comme des documents qui lui sont annexés, qu'en vertu d'un mandat délivré conformément au Code de procédure pénale suisse[^20] .
 
 <sup>3</sup> Dans ce cas, il établit avant de s'en dessaisir une copie qui est substituée à la minute jusqu'à réintégration de celle-ci; procès-verbal de cette opération est dressé.
 
-<sup>4</sup> Ces formalités sont inutiles si le notaire a été invité par le juge à présenter lui-même la minute pour la réintégrer aussitôt après à l'onglet.
+<sup>4</sup> Ces formalités sont inutiles si le notaire a été invité par le procureur à présenter lui-même la minute pour la réintégrer aussitôt après à l'onglet.
 
 ###### Art. 72 c) Annexes
 
@@ -646,7 +648,7 @@ sont publiées dans la Feuille des avis officiels.
 - 1. les procurations générales qui doivent être restituées au mandataire, le notaire ayant à charge d'en lever une copie totale ou partielle qui restera annexée à l'acte ;
 - 2. les procurations ou autorisations devant servir à plusieurs actes notariés, le premier notaire requis conservant alors l'original avec la minute et ayant à charge de délivrer les expéditions nécessaires aux actes subséquents ;
 - 3. les pièces d'état civil, les actes d'origine, les passeports, les pièces de légitimation, les plans spéciaux et les états descriptifs d'immeubles ;
-- 4. les autorisations et documents administratifs prévus par le règlement[^5] .
+- 4. les autorisations et documents administratifs prévus par le règlement[^6] .
 
 ###### Art. 73 d) Procédure en cas d'instrumentation par plusieurs notaires
 
@@ -664,11 +666,11 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>3</sup> Une autre expédition du procès-verbal est levée et adressée au département pour être annexée au registre des transcriptions des dispositions à cause de mort (art. 79).
 
-###### Art. 75 Dépôt d'un acte à cause de mort[^18]
+###### Art. 75 Dépôt d'un acte à cause de mort[^21]
 
 <sup>1</sup> Les actes de dernières volontés remis au notaire pour en assurer la garde sont inscrits dans un répertoire alphabétique indiquant la date du dépôt, du retrait ou de la remise à l'autorité compétente.
 
-<sup>2</sup> L'article 125, alinéas 2 et 3 de la loi d'introduction du Code civil est applicable par analogie au dépôt de ces actes.
+<sup>2</sup> L'article 31, alinéas 2 à 4 du code de droit privé judiciaire vaudois[^3] est applicable.
 
 <sup>3</sup> Lorsque le déposant retire l'acte, ce retrait est mentionné au répertoire. La justification en est donnée par la quittance, signée par le déposant, qui est annexée au répertoire; si le retrait est demandé par écrit, la demande ou le récépissé postal indiquant l'envoi est annexé au répertoire.
 
@@ -676,7 +678,7 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>1</sup> Les notaires veillent à ce que les actes à cause de mort instrumentés ou conservés par eux puissent être connus de l'autorité compétente lors de l'ouverture de la succession du disposant.
 
-<sup>2</sup> Ils procèdent notamment à l'annonce de la disposition à cause de mort au registre central des testaments dans le respect de la législation sur la protection des données.
+<sup>2</sup> Ils procèdent notamment à l'annonce de la disposition à cause de mort au registre central des testaments dans le respect de la législation sur la protection des données[^22].
 
 <sup>3</sup> Sitôt informé du décès du disposant, le notaire envoie l'acte de dernières volontés qu'il a reçu en dépôt ou une expédition de la minute qu'il a dressée à l'autorité compétente du for successoral et mentionne cet envoi dans le registre ou le répertoire.
 
@@ -712,11 +714,11 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>3</sup> Ce répertoire indique le numéro et la date de l'acte, les prénoms, noms et domicile des parties ainsi que la nature et l'objet de l'acte.
 
-###### Art. 81 Expéditions[^19]
+###### Art. 81 Expéditions[^23]
 
 <sup>1</sup> L'expédition est une copie, délivrée par le notaire, d'un acte instrumenté par lui.
 
-<sup>2</sup> Le droit à l'obtention d'une expédition est réglé par la procédure civile.
+<sup>2</sup> Le droit à l'obtention d'une expédition est réglé par le code de droit privé judiciaire vaudois[^3] .
 
 <sup>3</sup> Les documents annexés à l'acte, ainsi que ceux auxquels il se réfère mais qui sont annexés à un acte précédent, sont transcrits en entier au pied de l'expédition. S'il s'agit d'une procuration ou d'une autorisation données pour plusieurs objets, la reproduction peut être limitée au texte relatif à l'acte instrumenté.
 
@@ -754,11 +756,11 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>4</sup> Les documents inventoriés conformément au présent article sont restitués au notaire à qui une nouvelle patente a été octroyée.
 
-###### Art. 87 b) consultation[^20]
+###### Art. 87 b) consultation[^24]
 
 <sup>1</sup> Les actes et répertoires conservés aux Archives cantonales sont accessibles au public cinquante ans après leur instrumentation.
 
-<sup>2</sup> Pendant les cinquante premières années après l'instrumentation, le directeur des Archives cantonales, astreint comme ses auxiliaires au même secret que le notaire, décide de l'éventuelle délivrance de copies ou d'expéditions conformément aux dispositions de la procédure civile.
+<sup>2</sup> Pendant les cinquante premières années après l'instrumentation, le directeur des archives cantonales, astreint comme ses auxiliaires au même secret professionnel que le notaire, décide de l'éventuelle délivrance de copies ou d'expéditions conformément aux dispositions du code de droit privé judiciaire vaudois[^3] .
 
 ###### Art. 88 c) autres documents
 
@@ -780,13 +782,13 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>2</sup> La récusation des membres de ces autorités doit intervenir d'office chaque fois que des circonstances sont de nature à mettre en cause leur impartialité.
 
-###### Art. 91 Procédure[^21]
+###### Art. 91 Procédure[^25]
 
 <sup>1</sup> Les autorités de surveillance et disciplinaire, ainsi que leurs délégations, peuvent entendre des témoins ou saisir des documents à titre probatoire ou conservatoire; elles disposent si besoin est de la force publique.
 
 <sup>2</sup> Le notaire est tenu de fournir les renseignements et documents requis par une autorité et de répondre à sa convocation.
 
-<sup>3</sup> Les dispositions de la procédure pénale sont applicables par analogie aux tiers requis de témoigner ou de produire.
+<sup>3</sup> Les dispositions du Code de procédure pénale suisse[^20] sont applicables par analogie aux tiers requis de témoigner ou de produire.
 
 ###### Art. 92 Inspections par le préfet
 
@@ -816,7 +818,7 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>2</sup> Un préavis lui est toujours demandé pour les décisions relevant des articles 27, alinéa 1 et 29, chiffres 2 et 4 de la présente loi.
 
-###### Art. 96 d) saisine[^22]
+###### Art. 96 d) saisine[^26]
 
 <sup>1</sup> Les préfets font rapport au département des informalités ou irrégularités constatées lors de leurs inspections; le département les transmet à la Chambre des notaires.
 
@@ -824,7 +826,7 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>3</sup> La Chambre des notaires fait procéder à des inspections, de son propre chef ou à la demande du département, qui peuvent avoir lieu à l'improviste.
 
-<sup>4</sup> Le Juge d'instruction cantonal communique d'office à la Chambre des notaires les cas d'ouverture d'enquête pénale contre un notaire en fonction, ainsi que les décisions mettant fin à l'action pénale. Les préposés aux poursuites et aux faillites lui annoncent de même la délivrance d'actes de défaut de biens provisoires ou définitifs contre un notaire et les cas de faillite, de demande de sursis ou d'homologation d'un concordat d'un notaire. La Chambre transmet le cas échéant au département les cas qui relèvent de sa compétence (art. 29 et 30).
+<sup>4</sup> Le procureur général communique d'office à la Chambre des notaires les cas d'ouverture d'enquête pénale contre un notaire en fonction, ainsi que les décision mettant fin à l'action pénale. Les préposés aux poursuites et aux faillites lui annoncent de même la délivrance d'actes de défaut de biens provisoires ou définitifs contre un notaire et les cas de faillite, de demande de sursis ou d'homologation d'un concordat d'un notaire. La chambre transmet le cas échéant au département les cas qui relèvent de sa compétence (art. 29 et 30).
 
 ###### Art. 97 e) enquêtes et inspections
 
@@ -915,21 +917,21 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>4</sup> Le notaire qui s'est rendu compte, en instrumentant un acte, que les parties, ou l'une d'elles, commettaient un acte illicite, répond du dommage solidairement avec ses auteurs.
 
-###### Art. 108 Prescription, conditions, for[^23]
+###### Art. 108 Prescription, conditions, for[^27]
 
 <sup>1</sup> La prescription de la créance en responsabilité est de dix ans dès qu'elle est exigible; la prescription de l'action civile ne peut être acquise si la prescription pénale ou disciplinaire ne l'est pas.
 
 <sup>2</sup> Le notaire ne peut modifier par avance les conditions de sa responsabilité.
 
-<sup>3</sup> Les conditions de cette responsabilité sont au surplus régies par le Code des obligations[^12] , à l'exclusion des dispositions sur la responsabilité de l'Etat, des communes et de leurs agents[^24] .
+<sup>3</sup> Les conditions de cette responsabilité sont au surplus régies par le Code des obligations[^13] , à l'exclusion des dispositions sur la responsabilité de l'Etat, des communes et de leurs agents[^28] .
 
-<sup>4</sup> L'action est exercée devant les tribunaux civils du canton conformément à la procédure civile ; un for subsidiaire à Lausanne est reconnu lorsque le notaire est sans domicile dans le canton.
+<sup>4</sup> L'action est exercée devant les tribunaux civils du canton. Le Code de procédure civile suisse est applicable à titre supplétif.
 
 ###### Art. 109 Sûretés en général
 
 <sup>1</sup> Pour couvrir tout dommage causé dans l'exercice de ses activités ministérielles et professionnelles, le notaire ne peut être autorisé à pratiquer s'il n'a :
 
-- justifié de la conclusion d'une assurance de sa responsabilité civile au sens de la présente loi à concurrence d'un montant minimal fixé par le règlement[^5] ;
+- justifié de la conclusion d'une assurance de sa responsabilité civile au sens de la présente loi à concurrence d'un montant minimal fixé par le règlement[^6] ;
 - déposé une garantie en faveur de l'Etat, conforme aux dispositions de la présente loi et de son règlement.
 
 ###### Art. 110 Assurance de la responsabilité civile
@@ -938,13 +940,13 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>2</sup> Le notaire a l'obligation de notifier au département tout changement survenu quant à sa police d'assurance.
 
-<sup>3</sup> L'assurance doit couvrir également les sinistres causés par faute grave ou dol; le règlement[^5] peut déterminer les franchises admissibles.
+<sup>3</sup> L'assurance doit couvrir également les sinistres causés par faute grave ou dol; le règlement[^6] peut déterminer les franchises admissibles.
 
 <sup>4</sup> Le lésé a un droit direct contre l'assureur en paiement de l'indemnité prévue par le contrat.
 
 ###### Art. 111 Garantie – a) objet
 
-<sup>1</sup> La garantie au dépôt de laquelle le notaire est astreint peut avoir pour objet, aux conditions fixées par le règlement[^5] , une garantie bancaire non limitée dans le temps, un cautionnement donné par une société de cautionnement agréée, la remise en garantie d'un gage immobilier ou un dépôt de titres admis pour des placements pupillaires.
+<sup>1</sup> La garantie au dépôt de laquelle le notaire est astreint peut avoir pour objet, aux conditions fixées par le règlement[^6] , une garantie bancaire non limitée dans le temps, un cautionnement donné par une société de cautionnement agréée, la remise en garantie d'un gage immobilier ou un dépôt de titres admis pour des placements pupillaires.
 
 <sup>2</sup> Le département veille à ce que la garantie ne descende pas en deçà du minimum réglementaire. Lorsque la garantie est totalement ou partiellement réalisée, elle doit être reconstituée pour autoriser l'exercice du ministère.
 
@@ -954,7 +956,7 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>2</sup> Cette réalisation n'a lieu que pour les montants non couverts par l'assurance de la responsabilité civile.
 
-<sup>3</sup> En cas de pluralité de lésés, le département procède à une collocation de leurs prétentions conformément à une procédure fixée par le règlement[^5] .
+<sup>3</sup> En cas de pluralité de lésés, le département procède à une collocation de leurs prétentions conformément à une procédure fixée par le règlement[^6] .
 
 ###### Art. 113 c) restitution
 
@@ -966,7 +968,7 @@ sont publiées dans la Feuille des avis officiels.
 
 ###### Art. 114 Principes
 
-<sup>1</sup> La rémunération du notaire pour son activité ministérielle est un émolument de droit public fixé par un tarif établi par le Conseil d'Etat[^25] . L'émolument comprend notamment les honoraires dus pour la préparation de l'acte, son instrumentation ainsi que pour les formalités consécutives à l'instrumentation.
+<sup>1</sup> La rémunération du notaire pour son activité ministérielle est un émolument de droit public fixé par un tarif établi par le Conseil d'Etat[^29] . L'émolument comprend notamment les honoraires dus pour la préparation de l'acte, son instrumentation ainsi que pour les formalités consécutives à l'instrumentation.
 
 <sup>2</sup> Ce tarif ne peut être modifié par convention. La remise de tout ou partie de l'émolument est interdite sauf cas exceptionnels prévus par le tarif, notamment pour les actes instrumentés en vue de la réalisation d'un but idéal.
 
@@ -1002,17 +1004,17 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>1</sup> Pour ses opérations professionnelles, le notaire facture ses honoraires en fonction de l'importance et de la difficulté de l'affaire, du temps consacré ainsi que du résultat obtenu.
 
-<sup>2</sup> Le tarif[^25] n'a dans ce domaine qu'une valeur de référence d'usage.
+<sup>2</sup> Le tarif[^29] n'a dans ce domaine qu'une valeur de référence d'usage.
 
 ###### Art. 119 Note
 
-<sup>1</sup> Le notaire est tenu de fournir à son client la note de ses honoraires et débours. La note indique séparément la liste des débours et honoraires fixés par le tarif[^25] et le montant des autres honoraires.
+<sup>1</sup> Le notaire est tenu de fournir à son client la note de ses honoraires et débours. La note indique séparément la liste des débours et honoraires fixés par le tarif[^29] et le montant des autres honoraires.
 
-###### Art. 120 Procédure de modération[^26] – a) règles générales
+###### Art. 120 Procédure de modération[^30] – a) règles générales
 
 <sup>1</sup> Le notaire ou son client peut soumettre la note d'honoraires et de débours à la Chambre des notaires.
 
-<sup>2</sup> Les frais et l'émolument réglementaire de cette procédure sont mis à charge des parties selon les principes de la procédure civile ; l'instruction est régie par les articles 90 et 91 de la présente loi.
+<sup>2</sup> Les frais et l'émolument réglementaire de cette procédure sont mis à charge des parties selon les principes du Code de procédure civile suisse ; l'instruction est régie par les articles 90 et 91 de la présente loi.
 
 <sup>3</sup> La décision de modération est susceptible de recours au Tribunal cantonal dans un délai de dix jours dès sa communication. Les parties au recours ainsi que la Chambre des notaires sont appelées à se déterminer.
 
@@ -1040,7 +1042,7 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>4</sup> Les actes notariés dressés avant l'entrée en vigueur de la présente loi sont valables en la forme s'ils satisfont soit aux prescriptions de la loi ancienne, soit aux prescriptions de la présente loi.
 
-<sup>5</sup> Jusqu'à l'entrée en fonction du Tribunal cantonal prévu par l'article 130 de la Constitution du 14 avril 2003[^27] , un juge cantonal ou un juge administratif préside la Commission des examens prévue par l'article 19 de la présente loi.
+<sup>5</sup> Jusqu'à l'entrée en fonction du Tribunal cantonal prévu par l'article 130 de la Constitution du 14 avril 2003[^31] , un juge cantonal ou un juge administratif préside la Commission des examens prévue par l'article 19 de la présente loi.
 
 <sup>6</sup> Les délais de prescription de la présente loi s'appliquent aux affaires pour lesquelles la prescription de la loi ancienne n'était pas acquise lors de son entrée en vigueur.
 
@@ -1052,37 +1054,37 @@ sont publiées dans la Feuille des avis officiels.
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Historique: Modif. 1 du 21.12.2004 (Introduction Al. 4; entrée en vigueur au 01.01.2005)
-[^2]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^3]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
-[^4]: Historique: Modif. 5 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^5]: Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat (BLV 178.11.1)
-[^6]: Historique: Modif. 3 du 03.10.2006 (Introduction Art. 14a; entrée en vigueur au 01.01.2007)
-[^7]: Historique: Modif. 2 du 04.07.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
-[^8]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^9]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^10]: Historique: Modif. 3 du 03.10.2006 (Introduction Al. 1 ch.7; entrée en vigueur au 01.01.2007)
-[^11]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011; Introduction Art. 63, Al. 4; entrée en vigueur au 01.01.2011)
-[^12]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^13]: Loi fédérale du 18.12.1987 sur le droit international privé (RS 291)
-[^14]: Historique: Modif. 4 du 19.12.2006 (Modification Al. 1 ch.3; entrée en vigueur au 01.01.2007)
-[^15]: Historique: Modif. 8 du 16.12.2009 (Introduction Al. 4; entrée en vigueur au 01.01.2011)
-[^16]: Historique: Modif. 8 du 16.12.2009 (Introduction Art. 63, Al. 4; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^17]: Historique: Modif. 7 du 19.05.2009 (Modification Al. 2,4; entrée en vigueur au 01.01.2011)
-[^18]: Historique: Modif. 8 du 16.12.2009 (Introduction Art. 63, Al. 4; entrée en vigueur au 01.01.2011; Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^19]: Historique: Modif. 8 du 16.12.2009 (Introduction Art. 63, Al. 4; entrée en vigueur au 01.01.2011; Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^20]: Historique: Modif. 8 du 16.12.2009 (Introduction Art. 63, Al. 4; entrée en vigueur au 01.01.2011; Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^21]: Historique: Modif. 7 du 19.05.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^22]: Historique: Modif. 7 du 19.05.2009 (Modification Art. 96; entrée en vigueur au 01.01.2011)
-[^23]: Historique: Modif. 8 du 16.12.2009 (Introduction Art. 63, Al. 4; entrée en vigueur au 01.01.2011; Modification Al. 4; entrée en vigueur au 01.01.2011)
-[^24]: Loi du 16.05.1961 sur la responsabilité de l'Etat, des communes et de leurs agents (BLV 170.11)
-[^25]: Tarif du 11.12.1996 des honoraires dus aux notaires pour des opérations ministérielles (BLV 178.11.2)
-[^26]: Historique: Modif. 8 du 16.12.2009 (Introduction Art. 63, Al. 4; entrée en vigueur au 01.01.2011; Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^27]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^28]: Voir l'organigramme de l'Etat de Vaud
-[^29]: Code civil suisse du 10 décembre 1907, RS 210
-[^30]: Code des obligations du 30 mars 1911, RS 220
-[^31]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^32]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^33]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^34]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^1]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Historique: Modif. 1 du 21.12.2004 (Introduction Al. 4; entrée en vigueur au 01.01.2005)
+[^3]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^4]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
+[^5]: Historique: Modif. 5 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^6]: Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat (BLV 178.11.1)
+[^7]: Historique: Modif. 3 du 03.10.2006 (Introduction Art. 14a; entrée en vigueur au 01.01.2007)
+[^8]: Historique: Modif. 2 du 04.07.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
+[^9]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^10]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^11]: Historique: Modif. 3 du 03.10.2006 (Introduction Al. 1 ch.7; entrée en vigueur au 01.01.2007)
+[^12]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^13]: Code des obligations du 30 mars 1911, RS 220
+[^14]: Loi fédérale du 18.12.1987 sur le droit international privé (RS 291)
+[^15]: Historique: Modif. 4 du 19.12.2006 (Modification Al. 1 ch.3; entrée en vigueur au 01.01.2007)
+[^16]: Historique: Modif. 8 du 16.12.2009 (Introduction Al. 4; entrée en vigueur au 01.01.2011)
+[^17]: Code civil suisse du 10 décembre 1907, RS 210
+[^18]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^19]: Historique: Modif. 7 du 19.05.2009 (Modification Al. 2,4; entrée en vigueur au 01.01.2011)
+[^20]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^21]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^22]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^23]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^24]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^25]: Historique: Modif. 7 du 19.05.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^26]: Historique: Modif. 7 du 19.05.2009 (Modification Art. 96; entrée en vigueur au 01.01.2011)
+[^27]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 4; entrée en vigueur au 01.01.2011)
+[^28]: Loi du 16.05.1961 sur la responsabilité de l'Etat, des communes et de leurs agents (BLV 170.11)
+[^29]: Tarif du 11.12.1996 des honoraires dus aux notaires pour des opérations ministérielles (BLV 178.11.2)
+[^30]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^31]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^32]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^33]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^34]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
