@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/873"
 title: "Ordinanza del DDPS del 6 dicembre 2007 sul materiale dell'esercito (Ordinanza sul materiale dell'esercito, OMATEs)"
 short: "OMATEs"
 lang: "it"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/873/20090801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-873-20090801-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/873/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-873-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ sul materiale dell’esercito
 514.20
 
 (Ordinanza sul materiale dell’esercito, OMATEs)
-del 6 dicembre 2007 (Stato 1° agosto 2009)
+del 6 dicembre 2007 (Stato 1° gennaio 2011)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 sport (DDPS),
-visti gli articoli 37 capoverso 2 e 43 capoverso 4 della legge del 21 marzo 19971
-sull’organizzazione del Governo e dell’Amministrazione,
+visto l’articolo 4 capoverso 2 dell’ordinanza del 7 marzo 20031 sull’organizzazione
+del Dipartimento federale della difesa, della protezione della popolazione e
+dello sport,2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -56,7 +57,7 @@ presente ordinanza.
 a.
 
 alle ditte con mandati di lavoro nel quadro dell’ordinanza del 29 agosto
-19902 sulla tutela del segreto;
+19903 sulla tutela del segreto;
 
 b.
 
@@ -66,14 +67,13 @@ c.
 
 ad altre persone, sempre che ciò sia stato convenuto per scritto.
 
-3 È applicabile a tutto il materiale dell’esercito, come pure ai mezzi informatici che
-
-non fanno più parte del materiale dell’esercito.
-
 RU 2007 6801
 1
-RS 172.010
+RS 172.214.1
 2
+Nuovo testo giusta il n. I 3 dell'O del DDPS del 14 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6099).
+3
 RS 510.413
 
 1
@@ -82,9 +82,12 @@ RS 510.413
 
 Equipaggiamento
 
+3 È applicabile a tutto il materiale dell’esercito, come pure ai mezzi informatici che
+
+non fanno più parte del materiale dell’esercito.
 4 Del rimanente, per l’acquisto del materiale dell’esercito è applicabile l’ordinanza
 
-del 22 novembre 20063 concernente l’organizzazione degli acquisti pubblici della
+del 22 novembre 20064 concernente l’organizzazione degli acquisti pubblici della
 Confederazione.
 Art. 3
 
@@ -128,7 +131,7 @@ l’adeguatezza della prestazione nonché l’utilità militare e il valore tecn
 i requisiti militari ed è economicamente più vantaggiosa. Sono fatte salve decisioni
 politiche, segnatamente di politica strutturale.
 
-3
+4
 
 2
 
@@ -155,7 +158,7 @@ committente: l’Aggruppamento Difesa (D), rappresentato dallo Stato maggiore di
 b.
 
 mandatario: l’Aggruppamento armasuisse in qualità di servizio centrale
-d’acquisto giusta l’ordinanza del 22 novembre 20064 concernente l’organizzazione degli acquisti pubblici della Confederazione;
+d’acquisto giusta l’ordinanza del 22 novembre 20065 concernente l’organizzazione degli acquisti pubblici della Confederazione;
 
 c.
 
@@ -202,7 +205,7 @@ utilizzati possono essere conseguentemente adeguati.
 4 I progetti sono suddivisi in funzione della loro complessità in una delle seguenti
 categorie e conseguentemente realizzati:
 
-4
+5
 
 RS 172.056.15
 
@@ -284,9 +287,9 @@ alla futura versione di serie. I collaudi tecnici sono eseguiti, per quanto poss
 opportuno, unitamente alle prove presso la truppa.
 5 Il capo dell’armamento, d’intesa con il capo dell’esercito (CEs), procede alla scelta
 
-del tipo.5
+del tipo.6
 
-5
+6
 
 4
 
@@ -301,7 +304,7 @@ Ordinanza sul materiale dell’esercito
 
 dell’armamento, d’intesa con il CEs, presenta al capo del DDPS la proposta di scelta
 del tipo. Il capo dell’armamento esegue l’acquisto conformemente alla decisione
-adottata in merito al tipo.6
+adottata in merito al tipo.7
 Art. 9
 
 Maturità per l’acquisto
@@ -367,7 +370,7 @@ Introduzione
 piego e nell’istruzione.
 2 Armasuisse dirige l’introduzione del materiale dell’esercito nel quadro del GPI.
 
-6
+7
 
 Introdotto dal n. I dell'O del DDPS del 6 lug. 2009, in vigore dal 1° ago. 2009
 (RU 2009 3547).
@@ -618,10 +621,10 @@ dell’esercito degno di protezione soltanto le persone che necessitano assoluta
 di detto materiale per l’adempimento della missione. Se il materiale dell’esercito è
 numerato, esso può essere consegnato, trasmesso o restituito soltanto dopo il controllo del numero e contro firma.
 
-2 Il materiale dell’esercito classificato SEGRETO può inoltre essere reso accessibile
+2 Il materiale dell’esercito classificato SEGRETO o CONFIDENZIALE può inoltre
 
-soltanto a persone per le quali, dopo il controllo di sicurezza relativo alle persone, è
-stata emanata una decisione sui rischi positiva.
+essere reso accessibile soltanto a persone per le quali, dopo il controllo di sicurezza
+relativo alle persone, è stata emanata una decisione sui rischi positiva.8
 3 L’accesso dev’essere per quanto possibile limitato a parti del materiale. È concesso
 
 il più tardi possibile e dopo avere menzionato esplicitamente il grado di protezione.
@@ -663,6 +666,17 @@ Il SMPEs, in collaborazione con la PIO, le unità amministrative interessate
 dell’Aggruppamento D e armasuisse, emana prescrizioni di trattamento per il materiale dell’esercito classificato e il materiale dell’esercito degno di protezione tenendo
 conto degli oneri stabiliti dai fabbricanti, dal Paese d’origine e dal DDPS. Tali
 prescrizioni disciplinano:
+8
+
+Nuovo testo giusta il n. I 3 dell'O del DDPS del 14 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6099).
+
+9
+
+514.20
+
+Equipaggiamento
+
 a.
 
 l’acquisto;
@@ -671,11 +685,6 @@ b.
 
 il genere e la posizione del contrassegno di classificazione sul materiale
 classificato, nella misura in cui ciò è necessario;
-9
-
-514.20
-
-Equipaggiamento
 
 c.
 
@@ -762,17 +771,19 @@ Responsabilità del rispetto delle prescrizioni
 Chi ha accesso a materiale dell’esercito classificato è responsabile del rispetto delle
 prescrizioni di accesso e di trattamento. Ciò è applicabile segnatamente anche nel
 caso di ricorso a personale ausiliario.
+
+10
+
+Ordinanza sul materiale dell’esercito
+
 Art. 26
+
+514.20
 
 Annuncio della perdita, di abuso o di rischio
 
 Chi constata o presume che materiale dell’esercito classificato o degno di protezione
 è in pericolo o è stato perduto, è impiegato abusivamente oppure è stato reso accessibile a persone non autorizzate, ne informa senza indugio il superiore.
-10
-
-Ordinanza sul materiale dell’esercito
-
-514.20
 
 Sezione 7: Preventivazione
 Art. 27
@@ -832,6 +843,12 @@ c.
 il materiale dell’esercito acquistato per la prima volta, ma di importanza
 finanziaria secondaria.
 
+11
+
+514.20
+
+Equipaggiamento
+
 Art. 31
 
 Munizioni d’istruzione e gestione delle munizioni
@@ -844,12 +861,7 @@ a.
 le munizioni che devono essere acquistate o riacquistate per l’impiego e
 l’istruzione;
 
-11
-
-514.20
 b.
-
-Equipaggiamento
 
 le munizioni sorvegliate, revisionate o immagazzinate nel quadro dei concetti specifici alle armi;
 
@@ -860,7 +872,7 @@ il materiale dell’esercito messo fuori servizio;
 d.
 
 le munizioni per il tiro fuori del servizio che, quale eccezione al principio
-dell’espressione al lordo di cui all’articolo 31 della legge federale del 7 ottobre 20057 sulle finanze della Confederazione, sono messe a disposizione
+dell’espressione al lordo di cui all’articolo 31 della legge federale del 7 ottobre 20059 sulle finanze della Confederazione, sono messe a disposizione
 contro fattura e il cui ricavo è conteggiato nel BMIGM con effetto attenuativo delle spese.
 
 2 Le spese per l’eliminazione comprese nel BMIGM possono essere contabilizzate,
@@ -911,8 +923,7 @@ sono connessi con costi supplementari considerevoli.
 
 adeguamenti. Se gli adeguamenti sono di importanza secondaria, il SMPEs decide in
 merito previa consultazione di armasuisse.
-
-7
+9
 
 12
 
@@ -930,37 +941,35 @@ Esecuzione
 L’Aggruppamento D e armasuisse sono incaricati dell’esecuzione della presente
 ordinanza. Disciplinano la collaborazione e se necessario emanano disposizioni
 esecutive sotto forma di istruzioni.
-Art. 358
+Art. 3510
 
 Diritto previgente: abrogazione
 
 Sono abrogate:
 a.
 
-l’ordinanza del 25 aprile 19869 concernente l’acquisto di materiale dell’esercito;
+l’ordinanza del 25 aprile 198611 concernente l’acquisto di materiale
+dell’esercito;
 
 b.
 
-l’ordinanza del 1° maggio 199010 concernente la protezione di materiale
+l’ordinanza del 1° maggio 199012 concernente la protezione di materiale
 dell’esercito;
 
 c.
 
-le prescrizioni del Comitato dell’armamento del 30 agosto 198811 sulla liquidazione del materiale dell’esercito;
+le prescrizioni del Comitato dell’armamento del 30 agosto 198813 sulla liquidazione del materiale dell’esercito;
 
 d.
 
-l’ordinanza del Dipartimento militare federale del 30 settembre 198212 sulla
+l’ordinanza del Dipartimento militare federale del 30 settembre 198214 sulla
 pianificazione.
 
 Art. 36
 
 Modifica del diritto vigente
 
-L’ordinanza del DDPS del 9 dicembre 200313 sull’equipaggiamento personale dei
-militari è modificata come segue:
-Art. 1 cpv. 1 lett. c
-…
+…15
 Art. 37
 
 Disposizione transitoria
@@ -974,19 +983,19 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 dicembre 2007.
 
-8
-9
 10
 11
 12
 13
+14
+15
 
 RU 2008 547
 [RU 1986 910]
 [RU 1990 893, 1996 395]
 Non pubblicate nella RU.
 Non pubblicata nella RU.
-RS 514.101. La modifica qui appresso é inserita nell’O menzionata.
+La modifica può essere consultata alla RU 2007 6801.
 
 13
 

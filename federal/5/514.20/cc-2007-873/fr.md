@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/873"
 title: "Ordonnance du DDPS du 6 décembre 2007 sur le matériel de l'armée (OMat)"
 short: "OMat"
 lang: "fr"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/873/20090801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-873-20090801-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/873/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-873-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sur le matériel de l’armée
 514.20
 
 (OMat)
-du 6 décembre 2007 (Etat le 1er août 2009)
+du 6 décembre 2007 (Etat le 1er janvier 2011)
 
-Le Département fédéral de la défense, de la protection de la population et des sports
-(DDPS),
-vu les art. 37, al. 2, et 43, al. 4, de la loi du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration (LOGA)1,
+Le Département fédéral de la défense, de la protection de la population et
+des sports (DDPS),
+vu l’art. 4, al. 2, de l’ordonnance du 7 mars 2003 sur l’organisation du
+Département fédéral de la défense, de la protection de la population et des sports1,2
 arrête:
 
 Section 1
@@ -55,7 +55,7 @@ chargées de la procédure visée à l’art. 1, let. a, ainsi qu’à l’armé
 a.
 
 aux entreprises exécutant un mandat qui relève de l’ordonnance du 29 août
-1990 concernant la sauvegarde du secret2;
+1990 concernant la sauvegarde du secret3;
 
 b.
 
@@ -70,14 +70,15 @@ c.
 informatiques qui n’en font plus partie.
 4 La procédure d’acquisition du matériel de l’armée est réglée par l’ordonnance du
 
-22 novembre 2006 sur l’organisation des marchés publics de la Confédération3.
+22 novembre 2006 sur l’organisation des marchés publics de la Confédération4.
 RO 2007 6801
 1
-RS 172.010
+RS 172.214.1
 2
-RS 510.413
+Nouvelle teneur selon le ch. I 3 de l’O du DDPS du 14 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6099).
 3
-RS 172.056.15
+RS 510.413
 
 1
 
@@ -144,11 +145,14 @@ Fonctions
 leur participation à l’équipe de projet intégré, pour atteindre la disponibilité matérielle de l’armée. Dans les rapports internes au DDPS, exercent les fonctions de:
 a.
 
+4
+
 2
 
 mandant: le Groupement Défense, représenté par l’Etat-major de planification de l’armée (EM planif A) et la Base logistique de l’armée (BLA);
+RS 172.056.15
 
-Ordonnance sur le matériel d’armée
+Matériel d’armée. O du DDPS
 
 514.20
 
@@ -156,7 +160,7 @@ b.
 
 mandataire: le Groupement armasuisse, en qualité d’organe central
 d’acquisition, conformément à l’ordonnance du 22 novembre 2006 sur
-l’organisation des marchés publics de la Confédération4;
+l’organisation des marchés publics de la Confédération5;
 
 c.
 
@@ -225,7 +229,7 @@ Planification des projets
 
 matériels avec les unités administratives du Groupement Défense et avec le mandataire, approuve les exigences militaires et confie l’exécution du projet au mandataire
 par la voie d’un mandat de projet ou d’acquisition.
-4
+5
 
 RS 172.056.15
 
@@ -289,23 +293,23 @@ série. Les tests techniques sont effectués autant que possible parallèlement 
 essais auprès de la troupe, si cela semble judicieux.
 5 Le chef de l’armement (chef arm) choisit le type de matériel en accord avec le chef
 
-de l’armée (CdA).5
+de l’armée (CdA).6
 6 En ce qui concerne les acquisitions de matériel dans le programme d’armement, le
 
 chef arm propose au chef du DDPS le type de matériel choisi en accord avec le CdA.
-Le chef arm procède à l’acquisition selon la décision concernant le type de matériel.6
+Le chef arm procède à l’acquisition selon la décision concernant le type de matériel.7
 
-5
 6
+7
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du DDPS du 6 juillet 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 juillet 2009, en vigueur depuis le
 1er août 2009 (RO 2009 3547).
-Introduit par le ch. I de l'O du DDPS du 6 juillet 2009, en vigueur depuis le 1er août 2009
+Introduit par le ch. I de l’O du DDPS du 6 juillet 2009, en vigueur depuis le 1er août 2009
 (RO 2009 3547).
 
-Ordonnance sur le matériel d’armée
+Matériel d’armée. O du DDPS
 
 Art. 9
 
@@ -428,9 +432,9 @@ Art. 15
 
 Procédure
 
-1 La mise hors service consiste à retirer du matériel en fonction des besoins militai-
+1 La mise hors service consiste à retirer du matériel en fonction des besoins mili-
 
-res, des bases légales, des directives politiques et des conditions financières. La
+taires, des bases légales, des directives politiques et des conditions financières. La
 réutilisation par des tiers de matériel mis hors service doit tenir compte des conditions imposées par le fabricant.
 2 Doit être réglée avant le début de la procédure:
 
@@ -456,7 +460,7 @@ décident de la mise hors service du matériel qu’ils ont acquis avec leurs pr
 crédits d’exploitation.
 6
 
-Ordonnance sur le matériel d’armée
+Matériel d’armée. O du DDPS
 
 514.20
 
@@ -606,17 +610,18 @@ Principes de traitement
 sonnes qui en ont absolument besoin pour accomplir leur mission. Si le matériel est
 numéroté, il ne peut être remis, transmis ou rendu qu’après vérification du numéro et
 contre signature.
-2 N’ont accès au matériel classifié SECRET que les personnes qui ont subi un
-
-contrôle de sécurité avec succès.
 
 8
 
-Ordonnance sur le matériel d’armée
+Matériel d’armée. O du DDPS
 
 514.20
 
+2 N’ont accès au matériel classifié SECRET ou CONFIDENTIEL que les personnes
+
+qui ont subi un contrôle de sécurité avec succès. 8
 3 L’accès est, si possible, limité à des parties du matériel. Il est accordé le plus tard
+
 possible et après mention explicite du degré de protection.
 4 A moins que les règles de traitement ne prévoient une procédure différente, le
 
@@ -657,6 +662,9 @@ intéressées du Groupement Défense et le Groupement armasuisse, des règles de
 traitement pour le matériel classifié et le matériel qui doit être protégé, en tenant
 compte des conditions auxquelles les fabricants l’ont soumis, du pays d’origine et de
 l’avis du DDPS. Ces règles portent sur:
+
+8
+
 a.
 
 l’acquisition;
@@ -696,6 +704,15 @@ i.
 
 l’autorisation d’accès;
 
+Nouvelle teneur selon le ch. I 3 de l’O du DDPS du 14 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6099).
+
+9
+
+514.20
+
+Equipement
+
 j.
 
 la mise hors service;
@@ -707,12 +724,6 @@ la suppression de la classification;
 l.
 
 le contrôle.
-
-9
-
-514.20
-
-Equipement
 
 Art. 24
 
@@ -750,7 +761,8 @@ nom du responsable de la sécurité;
 
 g.
 
-mesures de protection et de sécurité prévues pendant le transport et sur place.
+mesures de protection et de sécurité prévues pendant le transport et sur
+place.
 
 Art. 25
 
@@ -782,22 +794,21 @@ Etude de projets, tests et préparation de l’acquisition
 
 Sont inscrits dans le budget au titre d’études de projets, d’essais et de préparatifs
 d’achats:
-a.
-
 10
+
+Matériel d’armée. O du DDPS
+
+514.20
+
+a.
 
 le matériel dont le chef arm a constaté la maturité du projet d’acquisition et
 qui doit être acquis au moyen des budgets décrits dans les articles
 ci-dessous;
 
-Ordonnance sur le matériel d’armée
-
 b.
 
-514.20
-
-les besoins en matériel qui sont fondés sur un plan, traduits dans des exigences militaires et présentés dans la planification générale et la planification de
-l’armement.
+les besoins en matériel qui sont fondés sur un plan, traduits dans des exigences militaires et présentés dans la planification générale et la planification de l’armement.
 
 Art. 29
 
@@ -855,7 +866,7 @@ d.
 
 les munitions pour les exercices de tir hors du service, qui sont mises à disposition contre facture et dont le produit est porté en compte en réduction
 des charges (exception au principe du produit brut, prévu à l’art. 31 de la loi
-du 7 oct. 2005 sur les finances7).
+du 7 oct. 2005 sur les finances9).
 
 2 Les
 
@@ -864,7 +875,7 @@ d’instruction peuvent être compensées avec les recettes provenant de la vent
 matériel de l’armée (exception au principe du produit brut, prévu à l’art. 31 de la loi
 sur les finances).
 
-7
+9
 
 RS 611.0
 
@@ -928,52 +939,47 @@ Exécution
 L’exécution de la présente ordonnance incombe au Groupement Défense et au
 Groupement armasuisse. Ils règlent leur collaboration et édictent si nécessaire des
 dispositions d’exécution sous la forme de directives.
-Art. 358
+Art. 3510
 
 Abrogation du droit en vigueur
 
 Sont abrogés:
 
-8
-9
 10
+11
+12
 
 12
 
 a.
 
 l’ordonnance du 25 avril 1986 concernant l’acquisition de matériel
-d’armée9;
+d’armée11;
 
 b.
 
 l’ordonnance du 1er mai 1990 concernant la protection du matériel de
-l’armée10;
+l’armée12;
 
+c.
+
+les prescriptions de la Délégation pour l’armement du 30 août 1988 concernant la liquidation de matériel de l’armée13;
 RO 2008 547
 [RO 1986 910]
 [RO 1990 893, 1996 395]
 
-Ordonnance sur le matériel d’armée
-
-514.20
-
-c.
-
-les prescriptions de la Délégation pour l’armement du 30 août 1988 concernant la liquidation de matériel de l’armée11;
+Matériel d’armée. O du DDPS
 
 d.
 
-l’ordonnance du Département militaire fédéral du 30 septembre 1982 concernant la planification12.
-
 Art. 36
 
+514.20
+
+l’ordonnance du Département militaire fédéral du 30 septembre 1982 concernant la planification14.
 Modification du droit en vigueur
 
-L’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des
-militaires13 est modifiée comme suit:
-Art. 1, al. 1, let. c
-…
+…15
 Art. 37
 
 Disposition transitoire
@@ -987,13 +993,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 décembre 2007.
 
-11
-12
 13
+14
+15
 
 Non publiées au RO.
 Non publiée au RO.
-514.101. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+La modification peut être consultée au RO 2007 6801.
 
 13
 
@@ -1004,8 +1010,7 @@ Equipement
 Annexe 1
 (art. 3, al. 4)
 
-1. Termes relatifs à la couverture des besoins matériels
-de l’armée
+1. Termes relatifs à la couverture des besoins matériels de l’armée
 
 14
 
@@ -1045,7 +1050,8 @@ Applications, plateformes ou réseaux des TIC.
 f.
 
 HERMES
-Méthode de conduite et de développement de projets des TIC, utilisée comme norme dans toute l’administration fédérale.
+Méthode de conduite et de développement de projets des TIC, utilisée
+comme norme dans toute l’administration fédérale.
 
 g.
 
@@ -1064,16 +1070,17 @@ i.
 Remise en état
 Ensemble des mesures visant à rétablir l’état normal du matériel.
 
-Ordonnance sur le matériel d’armée
-
-514.20
-
 j.
 
 Equipe de projet intégré
-Equipe réunissant des représentants du mandant, du mandataire, des utilisateurs et des fournisseurs de prestations, chargés de gérer un système tout au
-long de son développement et de son cycle de vie.
+Equipe réunissant des représentants du mandant, du mandataire, des utilisa-
 
+Matériel d’armée. O du DDPS
+
+514.20
+
+teurs et des fournisseurs de prestations, chargés de gérer un système tout au
+long de son développement et de son cycle de vie.
 k.
 
 Inventaire
@@ -1130,16 +1137,17 @@ des critères fonctionnels et ayant des relations entre eux. Un système se
 décompose en sous-systèmes, groupes d’assemblage principaux, groupes et
 sous-groupes d’assemblage, et pièces détachées.
 
-15
-
-514.20
 t.
-
-Equipement
 
 Réserve de circulation
 Base garantissant la disponibilité requise du matériel de l’armée pendant que
 les systèmes ou leurs sous-systèmes sont liés au processus de logistique.
+
+15
+
+514.20
+
+Equipement
 
 2. Termes relatifs à la protection du matériel de l’armée
 
@@ -1192,13 +1200,13 @@ Non accessible librement et verrouillé.
 
 514.20
 
-Ordonnance sur le matériel d’armée
+Matériel d’armée. O du DDPS
 
 Annexe 2
 (art. 5, al. 2)
 
-Tâches et compétences pour atteindre la disponibilité matérielle
-de l’armée
+Tâches et compétences pour atteindre la disponibilité
+matérielle de l’armée
 1. La Commission Conduite, engagement et armement (CCEA):
 a.
 
@@ -1246,19 +1254,19 @@ Défense et avec le Groupement armasuisse, les besoins en matériel de
 l’armée. Il s’appuie à cet effet sur les planifications des forces armées et du
 développement de l’entreprise à long terme ainsi que sur les plans d’engagement et d’instruction de l’armée.
 
+d.
+
+veille à une juste répartition des moyens, en collaboration avec les unités
+administratives du Groupement Défense et le Groupement armasuisse, dans
+
 17
 
 514.20
 
 Equipement
 
-d.
-
-veille à une juste répartition des moyens, en collaboration avec les unités
-administratives du Groupement Défense et le Groupement armasuisse, dans
 le cadre de la planification générale et en se fondant sur des considérations
 de coût et d’utilité.
-
 e.
 
 établit, dans le cadre du budget, la planification des coûts pour le matériel
@@ -1333,15 +1341,15 @@ confie au Groupement armasuisse, dans le cadre de la mise hors service et
 après entente avec l’EM planif A et les utilisateurs, le mandat de vente ou
 d’élimination.
 
-Ordonnance sur le matériel d’armée
-
-514.20
-
 h.
 
 fixe, dans le cadre de l’utilisation, les dispositions d’exécution pour la gestion et les modifications.
 
+Matériel d’armée. O du DDPS
+
 i.
+
+514.20
 
 assure l’application des directives relatives au matériel classifié ou qui doit
 être protégé.
@@ -1408,6 +1416,7 @@ des tiers, et les en informe régulièrement.
 
 Le chef arm peut, dans le cadre du processus d’acquisition, s’adjoindre les services
 de la Commission d’armement en qualité d’organe consultatif.
+
 19
 
 514.20
