@@ -1,224 +1,171 @@
 ---
 jurisdiction: "TG"
 number: "187.171"
-title: "Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen aus dem Zentralfonds zu Gunsten von finanzschwachen Kirchgemeinden"
+title: "Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/92588/de"
+version: "2011-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.171/versions/982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18488"
-format: "pdf"
+format: "lexwork"
 ---
 
 187.171
 
-Verordnung der Evangelischen Synode des Kantons
-Thurgau über Leistungen aus dem Zentralfonds zu
-Gunsten von finanzschwachen Kirchgemeinden
-vom 25. November 2002 1)
+Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden
 
-I. Allgemeines
-§ 1
-An finanzschwache Kirchgemeinden werden aus dem Zentralfonds Ausgleichsbeiträge zum Abbau der Steuerbelastungsunterschiede gegenüber
-anderen Kirchgemeinden ausgerichtet.
-§ 2
-1
-Anspruch auf Beiträge haben Kirchgemeinden, die nach der Verordnung
-des Kirchenrates über die Verwaltung und das Rechnungswesen 2) die
-Rechnungen führen, ihre Ertragsmöglichkeiten ausschöpfen und wirtschaftlich haushalten.
-2
-Bei Investitionsvorhaben sind die Planungsgrundlagen vor dem Gemeindeentscheid dem Kirchenrat zur Begutachtung einzureichen.
+vom 29.06.2009 (Stand 01.01.2011)
 
-Grundsatz
+# 1. Zweck und Gegenstand
 
-Voraussetzungen
+###### § 1 Zweck
 
-II. Beiträge
-§ 3
-1
-Finanzausgleichsbeiträge werden einer Kirchgemeinde nur ausgerichtet,
-sofern der Steuerfuss im Rechnungsjahr mindestens 32 % betrug, der
-anerkannte Aufwand jedoch einen höheren Steuerfuss erfordert hätte.
-2
-Die Synode kann diesen ausgleichsberechtigten Maximalsteuerfuss
-durch Beschluss veränderten Verhältnissen anpassen.
+<sup>1</sup> Der Finanzausgleich mildert die Unterschiede in der finanziellen Leistungsfähigkeit und in der Belastung der Evangelischen Kirchgemeinden des Kantons Thurgau und stellt den Erhalt der für das kirchliche Leben notwendigen oder erhaltenswerten Gebäude sicher.
 
-Finanzausgleich
+###### § 2 Ressourcen- und Lastenausgleich
 
-1) Von der Synode genehmigt am 25. November 2002.
-2) 187.19
+<sup>1</sup> Der Finanzausgleich der Kirchgemeinde umfasst:
 
-2/2008
+- 1. Gewährleistung einer Mindestausstattung aller Kirchgemeinden
+- 2. Beiträge an Kirchgemeinden mit deutlich überdurchschnittlicher Belastung für Gebäudeunterhalt
+- 3. Beiträge bei Gemeindereorganisationen
+- 4. Beiträge an unumgängliche ausserordentliche Aufwendungen
 
-1
+<sup>2</sup> Der Finanzausgleich wird aus den landeskirchlichen Steuereinnahmen finanziert.
 
-187.171
+# 2. Beiträge
 
-Härtefälle
+## 2.1. Mindestausstattung
 
-Berechnungsgrundlagen
+###### § 3 \* Anspruch
 
-Anerkannter
-Aufwand
+<sup>1</sup> Die von der Landeskirche gewährleistete Mindestausstattung einer Kirchgemeinde beträgt bei Inkrafttreten dieser Verordnung 75 Prozent der durchschnittlichen kantonalen landeskirchlichen Steuerkraft pro Mitglied.
 
-Anerkannte
-Abschreibungen
+<sup>2</sup> Die Synode kann diesen Prozentsatz durch Beschluss geänderten Verhältnissen anpassen. Ein allfälliger diesbezüglicher Beschluss ist bis spätestens 30. Juni mit Wirkung für das Folgejahr zu fällen.
 
-2
+###### § 4 Berechnung
 
-Leistungen aus dem Zentralfonds - V der Evang. Synode
+<sup>1</sup> Für die Berechnung der Steuerkraft einer Kirchgemeinde pro Mitglied wird der durchschnittliche gesamte Steuerertrag einer Kirchgemeinde in den dem Berechnungsjahr vorangehenden drei Jahren durch ihren durchschnittlichen Kirchensteuerfuss und ihre durchschnittliche Mitgliederzahl in denselben drei Jahren geteilt.
 
-§ 4
-Der Kirchenrat kann im Rahmen des von der Synode mit dem Voranschlag bewilligten Aufwandes für den Finanzausgleich an nicht ausgleichsberechtigte Kirchgemeinden mit einem hohen Gesamtsteuersatz
-bei grösseren Bauvorhaben Beiträge aus dem Zentralfonds oder der
-Sonderrechnung für Ausgleichsbeiträge ausrichten.
-§ 5
-Für die Berechnung der Finanzausgleichsbeiträge sowie von Beiträgen in
-Härtefällen sind massgebend:
-1. der anerkannte Aufwand, der vorausgesetzte Ertrag und der Steuerfuss des laufenden Rechnungsjahres;
-2. das Rechnungsergebnis des Vorjahres.
-§ 6
-Zum anerkannten Aufwand gehören alle durch Gesetz und Verordnungen
-vorgeschriebenen Aufwendungen und die zur Erfüllung des kirchlichen
-Auftrages notwendigen Ausgaben.
-2
-Nicht als Aufwand berücksichtigt werden insbesondere:
-1. Die Bildung von Reserven und Rückstellungen beziehungsweise
-Vorfinanzierungen,
-2. übersetzte Abschreibungen,
-3. Abschreibungen auf dem Finanzvermögen,
-4. ungenügende Aktivierungen.
-1
+<sup>2</sup> Für die Berechnung der durchschnittlichen Steuerkraft der Landeskirche pro Mitglied wird der durchschnittliche gesamte Steuerertrag der Landeskirche in den dem Berechnungsjahr vorangehenden drei Jahren durch den durchschnittlichen Kirchensteuerfuss und die durchschnittliche Mitgliederzahl in denselben drei Jahren geteilt.
 
-§ 7
-1
-Zum anerkannten Aufwand gehören auch folgende Mindestabschreibungen auf Verwaltungsvermögen und zu tilgenden Aufwendungen:
-1. Bei Abschreibungen vom Restbuchwert:
-a. 7 % bei Grundstücken, Tief- und Hochbauten sowie Investitionsbeiträgen wie zum Beispiel für Orgeln und Glocken;
-b. 15 % bei Mobilien, Maschinen und Fahrzeugen sowie übrigen
-Sachgütern;
-c. 35 % bei Informatikaufwendungen.
-2. Bei linearer Abschreibung der Investition:
-a. 4 % bei Grundstücken, Tief- und Hochbauten sowie Investitionsbeiträgen wie zum Beispiel für Orgeln und Glocken;
-b. 10 % bei Mobilien, Maschinen und Fahrzeugen sowie übrigen
-Sachgütern;
-c. 25 % bei Informatikaufwendungen.
+<sup>3</sup> Für die Berechnung der Mindestausstattung ist die Differenz zwischen dem Steuerertrag einer Kirchgemeinde pro Mitglied und Steuerprozent und dem gemäss § 3 gewährleisteten Mindeststeuerertrag pro Mitglied und Steuerprozent massgebend. Diese Differenz wird mit der durchschnittlichen Anzahl Mitglieder und dem durchschnittlichen Kirchensteuerfuss der vorangegangenen drei Jahre der betreffenden Kirchgemeinde multipliziert.
 
-2/2008
+## 2.2. Baubeiträge
 
-Leistungen aus dem Zentralfonds - V der Evang. Synode
+###### § 5 Anspruch
 
-187.171
+<sup>1</sup> Anspruch auf zusätzlich zur Mindestausstattung ausgerichtete Baubeiträge haben Kirchgemeinden, die eine deutlich überdurchschnittliche Belastung für Amortisation und Verzinsung der vom Kirchenrat genehmigten Bauten und Renovationen im Verhältnis zur Steuerkraft aufweisen.
 
-Mit dem Entscheid über die Finanzierung einer Neuinvestition ist die Art
-der Schuldentilgung festzulegen.
+<sup>2</sup> Der Kirchenrat legt einen Mindestquotienten für das Verhältnis von Bauaufwendungen zur Steuerkraft fest, der grundsätzlich zum Bezug von Baubeiträgen berechtigt.
 
-2
+###### § 6 Gesamtvolumen
 
-§ 8
-Aktivierungspflichtig sind Investitionsausgaben, die gemäss der entsprechenden Bestimmung der Verordnung des Evangelischen Kirchenrates
-über das Rechnungswesen 1) nicht der Laufenden Rechnung belastet
-werden können.
-§ 9
-Der vorausgesetzte Ertrag ergibt sich aus:
-1. den erhobenen Einkommens- und Vermögenssteuern der natürlichen
-Personen, den Ertrags- und Kapitalsteuern der juristischen Personen,
-aus den erhobenen Steuern früherer Jahre sowie aus den Nach- und
-Strafsteuern,
-2. den Kirchgemeindeanteilen an den Grundstückgewinnsteuern,
-3. ortsüblichen Mietzinseinnahmen, Vermögens- und Kapitalerträgen,
-4. weiteren Einnahmen der Kirchgemeinde.
-§ 10
-1
-Der Beitrag entspricht grundsätzlich der Differenz zwischen dem anerkannten Aufwand und dem vorausgesetzten Ertrag bei Anwendung des
-Maximalsteuerfusses unter Berücksichtigung des Vermögens der Kirchgemeinde.
-2
-Berechnung und Auszahlung erfolgen gestützt auf das Rechnungsergebnis des Vorjahres und das Budget des laufenden Rechnungsjahres.
-§ 11
-Fallen in einer beitragsberechtigten Kirchgemeinde ausserordentliche
-Kosten an, die nicht zum anerkannten Aufwand gehören, kann der
-Kirchenrat einen zusätzlichen Beitrag aus der von der Synode bewilligten
-Summe für den Finanzausgleich oder aus der Sonderrechnung für Ausgleichsbeiträge gewähren.
+<sup>1</sup> Das Gesamtvolumen, das für Baubeiträge eingesetzt wird, darf im Verhältnis zum Gesamtvolumen, das für die Mindestausstattung benötigt wird, einen bestimmten Prozentsatz nicht übersteigen. Bei Inkrafttreten der Verordnung liegt dieser Prozentsatz bei 50 %. Die Synode kann diesen Prozentsatz durch Beschluss geänderten Verhältnissen anpassen.
 
-Aktivierungen
+###### § 7 Höhe
 
-Vorausgesetzter
-Ertrag
+<sup>1</sup> Die massgeblichen Faktoren für die Berechnung der Höhe der Baubeiträge an die Gesuch stellende Kirchgemeinde sind insbesondere:
 
-Beitrag,
-Auszahlung
+- 1. Höhe der Bauaufwendungen im Verhältnis zur Steuerkraft
+- 2. voraussichtliche Dauer der überdurchschnittlichen Belastung für Bauaufwendungen
+- 3. Höhe der Schuldenlast der Kirchgemeinde
+- 4. Höhe des Kirchensteuerfusses und des Gesamtsteuersatzes in dem die Kirchgemeinde umfassenden Gebiet
 
-Ausserordentliche Beiträge
+<sup>2</sup> Eine kirchenrätliche Verordnung regelt die Einzelheiten.
 
-1) 187.19
+###### § 8 Genehmigung von Bau- und Renovationsvorhaben
 
-2/2008
+<sup>1</sup> Bei Bau- und Renovationsvorhaben, für die ein Anspruch auf Baubeiträge geltend gemacht wird, sind die Planungs- und Finanzierungsgrundlagen vor dem Gemeindeentscheid dem Kirchenrat zur Genehmigung einzureichen. Die Kirchgemeinden haben den Nachweis für die Notwendigkeit der Vorhaben zu erbringen.
 
-3
+<sup>2</sup> Der Kirchenrat entscheidet mit der Genehmigung über Notwendigkeit und anerkannten Umfang des Bau- oder Renovationsvorhabens.
 
-187.171
+<sup>3</sup> Der Kirchenrat setzt eine Kommission ein, die die eingereichten Planungs- und Finanzierungsgrundlagen von Bau und Renovationsvorhaben begutachtet und dem Kirchenrat Antrag stellt.
 
-Gemeindezusammenschlüsse
+## 2.3. Beiträge bei Gemeindereorganisationen
 
-Gesuch
+###### § 9 Anspruch
 
-Leistungen aus dem Zentralfonds - V der Evang. Synode
+<sup>1</sup> Bei Gemeindereorganisationen haben die betroffenen Kirchgemeinden Anspruch auf Beiträge, wenn die Reorganisation in kantonalkirchlichem Interesse liegt und wenn durch die Reorganisation der Finanzausgleichsbedarf nachhaltig vermindert wird.
 
-§ 12
-Nach dem Zusammenschluss von Kirchgemeinden können während
-längstens weiteren vier Jahren weitere Beiträge gewährt werden, wenn
-durch den Zusammenschluss der Finanzausgleich entlastet wird. Der jährliche Beitrag entspricht dem durchschnittlichen reinen Finanzausgleich
-der letzten fünf Jahre ohne Berücksichtigung von ausserordentlichen
-Beiträgen zur Schuldentilgung.
-2
-Ist der Förderungsbedarf oder die Förderungswürdigkeit nicht gegeben,
-werden keine Beiträge ausgerichtet.
-3
-Bei Förderungsbedarf und Förderungswürdigkeit können in besonderen
-Fällen Beiträge zur Entschuldung ausgerichtet werden, auch wenn der
-Zusammenschluss den Finanzausgleich nicht entlastet.
-1
+###### § 10 Gemeindezusammenschlüsse
 
-§ 13
-Kirchgemeinden, welche einen Finanzausgleichsbeitrag beanspruchen,
-reichen bis 31. Juli dem Kirchenrat ein Gesuch mit den folgenden Unterlagen ein:
-1. die von der Kirchgemeinde genehmigte Rechnung des Vorjahres,
-2. den von der Kirchgemeinde genehmigten Voranschlag des Rechnungsjahres.
+<sup>1</sup> Nach dem Zusammenschluss von Kirchgemeinden werden während längstens acht weiteren Jahren Beiträge gewährt, wenn durch den Zusammenschluss der Finanzausgleich entlastet wird.
 
-III. Finanzierung
-Zentralfonds
+<sup>2</sup> Die Höhe des jährlichen Beitrags entspricht der Summe von Beiträgen, die im Durchschnitt der dem Zusammenschluss vorangegangenen vier Jahre zur Mindestausstattung und als Baubeiträge ausgerichtet worden waren.
 
-Sonderrechnung
-für Ausgleichsbeiträge
+<sup>3</sup> Liegt ein Gemeindezusammenschluss in kantonalkirchlichem Interesse, kann der Kirchenrat einmalig oder maximal für drei aufeinander folgende Jahre Beiträge an die Entschuldung von beteiligten Kirchgemeinden sprechen, auch wenn durch den Zusammenschluss der Finanzausgleich nicht entlastet wird.
 
-4
+###### § 11 Weitere Reorganisationen
 
-§ 14
-Die Synode genehmigt mit dem Voranschlag die aus der Laufenden
-Rechnung des Zentralfonds für den Finanzausgleich notwendige Beitragssumme.
-§ 15
-1
-Der Zentralfonds unterhält eine Sonderrechnung, zur Ausrichtung von
-Beiträgen in Härtefällen gemäss § 4, für ausserordentliche Beitragsleistungen gemäss § 11 oder für Beitragsleistungen bei Gemeindezusammenschlüssen gemäss § 12.
-2
-Die Synode genehmigt mit dem Voranschlag oder aus positiven
-Rechnungsabschlüssen allfällige Einlagen in die Sonderrechnung für
-Ausgleichsbeiträge.
+<sup>1</sup> Zur Förderung weiterer Reorganisationen, die Kosteneinsparungen zur Folge haben, namentlich der Einführung von gemeinsamen Pfarrämtern und weiteren gemeinsamen Diensten, kann der Kirchenrat einmalig oder maximal für drei aufeinander folgende Jahre Beiträge sprechen.
 
-2/2008
+## 2.4. Unumgängliche ausserordentliche Aufwendungen
 
-Leistungen aus dem Zentralfonds - V der Evang. Synode
+###### § 12 Härtefälle
 
-187.171
+<sup>1</sup> An unumgängliche ausserordentliche Aufwendungen einer Kirchgemeinde kann der Kirchenrat einmalige oder wiederkehrende Beiträge leisten, sofern die Kirchgemeinde nachweisen kann, dass sie durch diese Aufwendungen unzumutbar belastet wird.
 
-IV. Schlussbestimmungen
-§ 16 1)
-§ 17
-Diese Verordnung tritt auf den 1. Januar 2003 in Kraft.
+# 3. Finanzierung
 
-Inkraftsetzung
+###### § 13 Gesamtbetrag
 
-1) Aufhebung bisherigen Rechtes, ABl. 2003, Seite 228.
+<sup>1</sup> Die Synode beschliesst mit dem Voranschlag der Landeskirche den für den Finanzausgleich notwendigen Gesamtbetrag.
 
-2/2008
+###### § 14 Sonderrechnung
 
-5
+<sup>1</sup> Die Landeskirche unterhält eine Sonderrechnung für Finanzausgleichsbeiträge.
+
+<sup>2</sup> Die Synode genehmigt mit dem Voranschlag oder aus positiven Rechnungsabschlüssen allfällige Einlagen in die Sonderrechnung.
+
+# 4. Verfahren
+
+###### § 15 Entscheid
+
+<sup>1</sup> Der Kirchenrat entscheidet über die Beitragsleistungen und legt die Zahlungsverfahren fest. Die kirchenrätliche Verordnung regelt die Einzelheiten.
+
+###### § 16 Kontrolle
+
+<sup>1</sup> Der Kirchenrat führt eine Statistik über die Mitgliederzahlen und die Finanzen der Kirchgemeinden. Die Kirchgemeinden liefern neben der vollständigen Jahresrechnung soweit nötig ergänzendes Zahlenmaterial.
+
+<sup>2</sup> Bei ungünstiger Entwicklung der Finanzlage einer Kirchgemeinde kann ihr der Kirchenrat nach vorheriger Anhörung und Beratung Auflagen erteilen. Werden diese nicht erfüllt, können Finanzausgleichsbeiträge gekürzt werden.
+
+###### § 17 Rückforderung
+
+<sup>1</sup> Unrechtmässig erhaltene Beiträge können zurückgefordert werden.
+
+###### § 18 Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide des Kirchenrates über Gesuche um Finanzausgleichsbeiträge können die Kirchenvorsteherschaften der betroffenen Gemeinden innert 20 Tagen bei der Rekurs- und Beschwerdekommission Rekurs einlegen. Eine allfällige Auszahlung erfolgt in diesem Fall erst nach dem Entscheid der Rekursinstanz.
+
+# 5. Übergangs- und Schlussbestimmungen
+
+###### § 19 Zusätzliche Beiträge bei der Umstellung
+
+<sup>1</sup> Wo durch die Umstellung vom alten zum neuen Recht Härtefälle entstehen, können Kirchgemeinden auf Gesuch hin während fünf Jahren nach Inkrafttreten dieser Verordnung zusätzliche Beiträge gewährt werden.
+
+###### § 20 Entschuldung
+
+<sup>1</sup> In den ersten zwei Jahren nach Inkrafttreten dieser Verordnung beschliesst die Synode über die einmalige Ausrichtung von Beiträgen zur Reduktion der Schuldenlast von überdurchschnittlich verschuldeten Kirchgemeinden, die im Zeitpunkt der Aufhebung des bisherigen Rechts finanzausgleichsberechtigt waren. Der Kirchenrat unterbreitet der Synode eine diesbezügliche Vorlage.
+
+###### § 21 Bereits beschlossene und ausgeführte Bauten und Renovationen
+
+<sup>1</sup> Bauten und Renovationen, die vor Inkraftsetzung dieser Verordnung unter Einhaltung der Bestimmungen des im Zeitpunkt des Beschlusses geltenden Rechts beschlossen und ausgeführt worden sind, gelten als genehmigt im Sinn von § 8 dieser Verordnung.
+
+###### § 22 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen aus dem Zentralfonds zu Gunsten von finanzschwachen Kirchgemeinden vom 25. Nov. 2002 wird aufgehoben.
+
+###### § 23 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf einen durch den Kirchenrat festzulegenden Zeitpunkt in Kraft[^1].
+
+09/2010
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 29.06.2009 | 29.06.2009 | Erstfassung | 09/2010 |
+| § 3 | 28.06.2010 | 01.01.2011 | geändert | 34/2010 |
+
+[^1]: In Kraft gesetzt auf den 1. Januar 2011.
