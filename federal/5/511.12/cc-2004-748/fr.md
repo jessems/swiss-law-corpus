@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordonnance du 24 novembre 2004 concernant l'appréciation médicale de l'aptitude au service militaire et de l'aptitude à faire du service militaire (OAMAS)"
 short: "OAMAS"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,13 @@ au service et de l’aptitude à faire service
 511.12
 
 (OAMAS)
-du 24 novembre 2004 (Etat le 1er janvier 2010)
+du 24 novembre 2004 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
-vu les art. 20, al. 3, 148h et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée
-et l’administration militaire (LAAM)1,
+vu les art. 20, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et
+l’administration militaire (LAAM)1,2
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection
-de la population et sur la protection civile2,
+de la population et sur la protection civile3,
 arrête:
 
 Section 1
@@ -61,12 +61,14 @@ a.
 
 est chargé de la surveillance de l’appréciation médicale:
 1. de l’aptitude au service et de l’aptitude à faire service dans l’armée,
-2. de l’aptitude au service de la protection civile;
 
 RO 2004 4955
 1
 RS 510.10
 2
+Nouvelle teneur selon le ch. I 7 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
+3
 RS 520.1
 
 1
@@ -74,6 +76,10 @@ RS 520.1
 511.12
 
 Obligations militaires
+
+2.
+
+de l’aptitude au service de la protection civile;
 
 b.
 
@@ -129,48 +135,31 @@ Section 3
 
 Procédure de la commission de visite sanitaire
 
-Art. 6
+Art. 64
 
 Demande d’appréciation médicale
 
-1 Peuvent faire une demande d’appréciation médicale par une CVS:
+1 Les personnes et les services habilités selon l’art. 20, al. 1, LAAM peuvent adres-
+
+ser aux Affaires sanitaires de la BLA une demande d’appréciation médicale par une
+CVS, formulée par écrit et motivée. Cette demande sera munie des moyens de
+preuve nécessaires.
+2 Les médecins compétents des Affaires sanitaires de la BLA désignent la CVS
+
+chargée de procéder à l’appréciation médicale.
+
+4
 
 2
 
-a.
-
-pour les militaires en service: les médecins responsables de l’assistance à la
-troupe;
-
-b.
-
-pour les membres de l’armée ou de la protection civile qui ne sont pas en
-service:
-1. la personne qui doit être examinée,
-2. le médecin civil traitant,
-3. les médecins du Service sanitaire de la BLA et l’assurance militaire,
-4. les autorités militaires de poursuite pénale,
-5. les autorités responsables de l’administration militaire,
-6. les commandants de la protection civile et les autorités responsables de
-la protection civile,
+Nouvelle teneur selon le ch. I 7 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
 
 Appréciation médicale de l'aptitude au service et à faire service
 
-7.
-8.
+Art. 7
 
 511.12
-
-la direction médicale des cliniques et des hôpitaux,
-l’organe d’exécution du service civil.
-
-2 La demande dûment motivée doit être adressée par écrit au Service sanitaire de la
-
-BLA et indiquer les motifs et les moyens de preuve requis.
-3 Les médecins responsables du Service sanitaire de la BLA désignent la CVS com-
-
-pétente.
-Art. 7
 
 Convocation
 
@@ -219,15 +208,9 @@ il peut demander l’inscription de ses objections au dossier.
 
 examinée et communiquée au requérant.
 
-3
-
-511.12
-
-Obligations militaires
-
 Section 4
 
-Protection de la personnalité3
+Protection de la personnalité5
 
 Art. 10
 
@@ -239,13 +222,31 @@ vice, la sphère privée de la personne qui doit être examinée doit être prot
 2 La présence de tiers n’est autorisée qu’avec l’accord de la personne qui doit être
 
 examinée.
+
+5
+
+Nouvelle teneur selon le ch. 4 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes
+d'information de l'armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6667).
+
+3
+
+511.12
 Art. 11
+
+Obligations militaires
 
 Secret de service, secret de fonction et secret professionnel
 
 Toutes les constatations faites durant l’appréciation médicale de l’aptitude au service
 et de l’aptitude à faire service sont soumises au secret de service, au secret de fonction et au secret professionnel.
-Art. 12 et 134
+Art. 126
+
+Traitement des données
+
+Les Affaires sanitaires de la BLA traitent les données personnelles selon les art. 6
+et 7 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de
+l’armée7.
+Art. 138
 
 Section 5
 
@@ -255,7 +256,7 @@ Art. 14
 
 Principe, droit de recours et droit de révision
 
-1 La loi fédérale du 20 décembre 1968 sur la procédure administrative5 est applica-
+1 La loi fédérale du 20 décembre 1968 sur la procédure administrative9 est applica-
 
 ble à la procédure de recours pour autant que l’art. 39 LAAM et les dispositions de
 la présente ordonnance n’en disposent autrement.
@@ -281,16 +282,19 @@ sports exécute la présente ordonnance.
 2 Le médecin en chef de l’armée est autorisé, dans le cadre de ses compétences, à
 
 édicter des directives.
-3
-4
-5
+
+6
+7
+8
+9
 
 4
 
-Nouvelle teneur selon le ch. 4 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes
-d'information de l'armée, en vigueur depuis le 1er janv. 2010 (RS 510.911).
-Abrogés par le ch. 4 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information
-de l'armée, avec effet au 1er janv. 2010 (RS 510.911).
+Nouvelle teneur selon le ch. I 7 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
+RS 510.911
+Abrogé par le ch. 4 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information de
+l'armée, avec effet au 1er janv. 2010 (RO 2009 6667).
 RS 172.021
 
 Appréciation médicale de l'aptitude au service et à faire service
@@ -304,19 +308,19 @@ Abrogation et modification du droit en vigueur
 1 L’ordonnance
 
 du 9 septembre 1998 concernant l’appréciation médicale de
-l’aptitude au service et de l’aptitude à faire service6 est abrogée.
+l’aptitude au service et de l’aptitude à faire service10 est abrogée.
 
-2 L’ordonnance du 10 avril 2002 sur le recrutement7 est modifiée conformément à
+2 L’ordonnance du 10 avril 2002 sur le recrutement11 est modifiée conformément à
+
 l’annexe 3.
-
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-6
-7
+10
+11
 
 [RO 1998 2656, 2002 723 appendice 2 ch. 3]
 RS 511.11
@@ -474,7 +478,7 @@ La personne examinée n’effectue plus de service militaire; elle quitte
 l’armée.
 
 Les ch. 2, 3 et 4 peuvent être combinés.
-D. Spécialistes8
+D. Spécialistes12
 Mêmes décisions que pour la lettre C. Décision supplémentaire:
 8.
 
@@ -483,22 +487,22 @@ L’aptitude à la marche, à porter et à soulever des charges est légèrement
 voire fortement diminuée. Par conséquent, la personne ne peut être instruite
 et engagée que dans des fonctions particulières.
 
-8
+12
 
 8
 
 Désignation selon l’art. 4 de l’O du 19 nov. 2003 concernant les obligations militaires
-(RS 512.21).
+(RO 2003 4609).
 
 Appréciation médicale de l'aptitude au service et à faire service
 
 511.12
-Annexe 29
+Annexe 213
 
-9
+13
 
 Abrogée par le ch. 4 de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information
-de l'armée, avec effet au 1er janv. 2010 (RS 510.911).
+de l'armée, avec effet au 1er janv. 2010 (RO 2009 6667).
 
 9
 
@@ -510,21 +514,10 @@ Annexe 3
 (art. 17, al. 2)
 
 Modifications du droit en vigueur
-L’ordonnance du 10 avril 2002 sur le recrutement10 est modifiée comme suit:
-Art. 12
-...
-Art. 12a
-...
-Art. 12b
-...
-Art. 27, titre
-...
-Art. 27a
-...
+...14
+
+14
 
 10
 
-10
-
-RS 511.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les modifications peuvent être consultées au RO 2004 4955.
