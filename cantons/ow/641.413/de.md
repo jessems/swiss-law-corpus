@@ -3,204 +3,134 @@ jurisdiction: "OW"
 number: "641.413"
 title: "Ausführungsbestimmungen über den steuerlichen Abzug der Kosten von Liegenschaften des Privatvermögens"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/68402/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.413/versions/198/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13341"
-format: "pdf"
+format: "lexwork"
 ---
 
 641.413
-Ausführungsbestimmungen
-über den steuerlichen Abzug der Kosten von
-Liegenschaften des Privatvermögens
-vom 3. Januar 19951
+
+Ausführungsbestimmungen<br>über den steuerlichen Abzug der Kosten von Liegenschaften des Privatvermögens
+
+vom 03.01.1995 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 15 Absatz 3 und 5 der Vollziehungsverordnung zum
-Steuergesetz vom 18. November 19942,
+
+gestützt auf Artikel 15 Absatz 3 und 5 der Vollziehungsverordnung zum Steuergesetz vom 18. November 1994[^1],
+
 beschliesst:
 
-I. Unterhaltskosten
-Art. 1
+# 1. Unterhaltskosten
 
-Tatsächliche Kosten
+###### Art. 1 Tatsächliche Kosten
 
-1
-Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die
-Versicherungsprämien und die Kosten der Verwaltung durch Dritte
-abgezogen werden (Art. 34 Abs. 2 StG). Vorbehalten bleiben die Kosten, die
-ein Steuerpflichtiger zur Instandstellung einer neuerworbenen, vom
-bisherigen Eigentümer vernachlässigten Liegenschaft in den ersten fünf
-Jahren aufwenden muss.
-2
+<sup>1</sup> Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden (Art. 34 Abs. 2 StG). \*
 
-Den Liegenschaften gleichgestellt sind
-Grundstücken (Art. 655 Abs. 2 Ziff. 4 ZGB).
-Art. 2
+<sup>2</sup> Den Liegenschaften gleichgestellt sind Miteigentumsanteile an Grundstücken (Art. 655 Abs. 2 Ziff. 4 ZGB[^2]).
 
-Miteigentumsanteile
+###### Art. 2 Abziehbare Kosten
 
-an
+<sup>1</sup> Abziehbar sind insbesondere die folgenden Kosten:
 
-Abziehbare Kosten
+- a. Unterhaltskosten:
+  -  Auslagen für Reparaturen und Renovationen, die nicht wertvermehrende Aufwendungen darstellen,
+  -  Einlagen in den Reparatur- oder Erneuerungsfonds (Art. 712 Bst. l ZGB) von Stockwerkeigentumsgemeinschaften, sofern diese Mittel nur zur Bestreitung von Unterhaltskosten für die Gemeinschaftsanlagen verwendet werden,
+  -  Betriebskosten: Gebühren für Strassenbeleuchtung und -reinigung; Strassenunterhaltskosten; Unterhaltsperimeter; Liegenschaftssteuern, die als Objektsteuern gelten; Entschädigungen an den Hauswart; Kosten der gemeinschaftlich genutzten Räume, des Lifts usw., soweit der Hauseigentümer hiefür aufzukommen hat;
+- b. Versicherungsprämien: Sachversicherungsprämien für die Liegenschaft (Brand-, Wasserschäden-, Glas- und Haftpflichtversicherungen);
+- c. Kosten der Verwaltung: Auslagen für Porti, Telefon, Inserate, Formulare, Betreibungen, Prozesse, Entschädigungen an Liegenschaftsverwalter usw. (nur die tatsächlichen Auslagen, keine Entschädigung für die eigene Arbeit des Hauseigentümers).
 
-1
+<sup>2</sup> Nicht abziehbar sind insbesondere die folgenden Unterhaltskosten:
 
-Abziehbar sind insbesondere die folgenden Kosten:
-a. Unterhaltskosten:
-1. Auslagen für Reparaturen und Renovationen, die nicht
-wertvermehrende Aufwendungen darstellen;
-2. Einlagen in den Reparatur- oder Erneuerungsfonds (Art. 712 Bst. l
-ZGB) von Stockwerkeigentumsgemeinschaften, sofern diese Mittel
-nur zur Bestreitung von Unterhaltskosten für die Gemeinschaftsanlagen verwendet werden;
-3. Betriebskosten: Gebühren für Strassenbeleuchtung und -reinigung;
-Strassenunterhaltskosten; Unterhaltsperimeter; Liegenschaftssteuern,
-die als Objektsteuern gelten; Entschädigungen an den Hauswart;
-Kosten der gemeinschaftlich genutzten Räume, des Lifts usw., soweit
-der Hauseigentümer hiefür aufzukommen hat.3
-b. Versicherungsprämien:
-Sachversicherungsprämien
-für
-die
-Liegenschaft
-(Brand-,
-Wasserschäden-, Glas- und Haftpflichtversicherungen).
-c. Kosten der Verwaltung:
-Auslagen für Porti, Telefon, Inserate, Formulare, Betreibungen,
-Prozesse, Entschädigungen an Liegenschaftsverwalter usw. (nur die
-tatsächlichen Auslagen, keine Entschädigung für die eigene Arbeit des
-Hauseigentümers).
-2
+- a. \* …
+- b. einmalige Beiträge des Grundeigentümers, wie Strassen-, Trottoir-, Perimeter-, Werkleitungsbeiträge, Anschlussgebühren für Kanalisation, Abwasserreinigung, Wasser, Gas, Strom, Fernseh- und Gemeinschaftsantennen usw.;
+- c. Heizungs- und Warmwasseraufbereitungskosten, die mit dem Betrieb der Heizanlage oder der zentralen Warmwasseraufbereitungsanlage direkt zusammenhängen, insbesondere Energiekosten;
+- d. Wasserzinsen, ausser diejenigen, die der Grundeigentümer für vermietete Objekte selber übernimmt und nicht auf die Mieter überwälzt.
 
-Nicht abziehbar sind insbesondere die folgenden Unterhaltskosten:
-a. Kosten, die ein Steuerpflichtiger zur Instandstellung einer
-neuerworbenen,
-vom
-bisherigen
-Eigentümer
-vernachlässigten
-Liegenschaft kurz nach Anschaffung, in der Regel während der ersten
-fünf Jahre, aufwenden muss;
+###### Art. 3 Pauschalabzug
 
-Ausführungsbestimmungen über den steuerlichen Abzug der
-Kosten von Liegenschaften des Privatvermögens
+<sup>1</sup> Anstelle der tatsächlichen Kosten und Prämien sowie der den Unterhaltskosten gleichgestellten energiesparenden Investitionen (Art. 6 ff. dieser Ausführungsbestimmungen) kann der Steuerpflichtige einen Pauschalabzug geltend machen (Art. 34 Abs. 4 StG).
 
-641.413
+<sup>2</sup> Dieser Pauschalabzug beträgt: \*
 
-b. einmalige Beiträge des Grundeigentümers, wie Strassen-, Trottoir-,
-Perimeter-, Werkleitungsbeiträge, Anschlussgebühren für Kanalisation,
-Abwasserreinigung, Wasser, Gas, Strom, Fernseh- und Gemeinschaftsantennen usw.;
-c. Heizungs- und Warmwasseraufbereitungskosten, die mit dem Betrieb der
-Heizanlage oder der zentralen Warmwasseraufbereitungsanlage direkt
-zusammenhängen, insbesondere Energiekosten;
-d. Wasserzinsen, ausser diejenigen, die der Grundeigentümer für
-vermietete Objekte selber übernimmt und nicht auf die Mieter überwälzt.
-Art. 3
+- a. wenn das Gebäude zu Beginn der Steuerperiode bis zehn Jahre alt ist: zehn Prozent vom Brutto-Mietertrag bzw. -Mietwert;
+- b. wenn das Gebäude in diesem Zeitpunkt älter ist als zehn Jahre: 20 Prozent vom Brutto-Mietertrag bzw. -Mietwert.
 
-Pauschalabzug
+###### Art. 4 Wahlmöglichkeit des Steuerpflichtigen
 
-1
+<sup>1</sup> Der Steuerpflichtige kann in jeder Steuerperiode und für jede Liegenschaft zwischen dem Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen.
 
-Anstelle der tatsächlichen Kosten und Prämien sowie der den
-Unterhaltskosten gleichgestellten energiesparenden Investitionen (Art. 6 ff.
-dieser Ausführungsbestimmungen) kann der Steuerpflichtige einen
-Pauschalabzug geltend machen (Art. 34 Abs. 4 StG).
-2
+###### Art. 5 Ausschluss des Pauschalabzugs
 
-Dieser Pauschalabzug beträgt:
-a. wenn das Gebäude zu Beginn der Steuerperiode bis zehn Jahre alt ist:
-zehn Prozent vom Brutto-Mietertrag bzw. -Mietwert;
-b. wenn das Gebäude in diesem Zeitpunkt älter ist als zehn Jahre:
-20 Prozent vom Brutto-Mietertrag bzw. -Mietwert.4
-Art. 4
+<sup>1</sup> Ein Pauschalabzug kommt nicht in Betracht für Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden.
 
-Wahlmöglichkeit des Steuerpflichtigen
+# 2. Energiesparende und dem Umweltschutz dienende Investitionen
 
-Der Steuerpflichtige kann in jeder Steuerperiode und für jede Liegenschaft
-zwischen dem Abzug der tatsächlichen Kosten und dem Pauschalabzug
-wählen.
-Art. 5
+###### Art. 6 Begriff der Investitionen
 
-Ausschluss des Pauschalabzugs
+<sup>1</sup> Als Investitionen, die dem Energiesparen und dem Umweltschutz dienen, gelten Aufwendungen für Massnahmen, welche zur rationellen Energieverwendung oder zur Nutzung erneuerbarer Energien beitragen. Diese Massnahmen beziehen sich auf den Ersatz von veralteten und die erstmalige Anbringung von neuen Bauteilen oder Installationen in bestehenden Gebäuden.
 
-Ein Pauschalabzug kommt nicht in Betracht für Liegenschaften, die von
-Dritten vorwiegend geschäftlich genutzt werden.
+###### Art. 7 Ausschluss subventionierter Investitionen
 
-II. Energiesparende und dem Umweltschutz dienende Investitionen
-Art. 6
+<sup>1</sup> Werden die in Art. 6 dieser Ausführungsbestimmungen erwähnten Massnahmen durch öffentliche Gemeinwesen subventioniert, so kann der Abzug nur auf dem Teil geltend gemacht werden, der vom Steuerpflichtigen selbst zu tragen ist.
 
-Begriff der Investitionen
+###### Art. 8 Festlegung der Investitionen im einzelnen
 
-Als Investitionen, die dem Energiesparen und dem Umweltschutz dienen,
-gelten Aufwendungen für Massnahmen, welche zur rationellen
-Energieverwendung oder zur Nutzung erneuerbarer Energien beitragen.
-Diese Massnahmen beziehen sich auf den Ersatz von veralteten und die
-erstmalige Anbringung von neuen Bauteilen oder Installationen in
-bestehenden Gebäuden.
-Art. 7
+<sup>1</sup> Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer Energien sind insbesondere:
 
-Ausschluss subventionierter Investitionen
+- a. Massnahmen zur Verminderung der Energieverluste der Gebäudehülle, wie:
+  -  Wärmedämmung von Böden, Wänden, Dächern und Decken gegen Aussenklima, unbeheizte Räume oder Erdreich,
+  -  Ersatz von Fenstern durch energetisch bessere Fenster als vorbestehend,
+  -  Anbringen von Fugendichtungen,
+  -  Einrichten von unbeheizten Windfängen,
+  -  Ersatz von Jalousieläden, Rollläden;
+- b. Massnahmen zur rationellen Energienutzung bei haustechnischen Anlagen, wie zum Beispiel:
+  -  Ersatz des Wärmeerzeugers,
+  -  Ersatz von Wassererwärmern, ausgenommen der Ersatz von Durchlauferhitzern durch zentrale Wassererwärmer,
+  -  Anschluss an eine Fernwärmeversorgung,
+  -  Einbau von Wärmepumpen, Wärme-Kraft-Kopplungsanlagen und Anlagen zur Nutzung erneuerbarer Energien. Als zu fördernde erneuerbare Energien gelten: Sonnenenergie, Geothermie, mit oder ohne Wärmepumpen nutzbare Umgebungswärme, Windenergie und Biomasse (eingeschlossen Holz oder Biogas).
 
-Werden die in Art. 6 dieser Ausführungsbestimmungen erwähnten
-Massnahmen durch öffentliche Gemeinwesen subventioniert, so kann der
-Abzug nur auf dem Teil geltend gemacht werden, der vom Steuerpflichtigen
-selbst zu tragen ist.
-Art. 8
+###### Art. 9 \* …
 
-Festlegung der Investitionen im einzelnen
+# 3. Schlussbestimmungen
 
-Massnahmen zur rationellen Energieverwendung und zur Nutzung
-erneuerbarer Energien sind insbesondere:
-a. Massnahmen zur Verminderung der Energieverluste der Gebäudehülle,
-wie:
+###### Art. 10 Inkrafttreten
 
-Ausführungsbestimmungen über den steuerlichen Abzug der
-Kosten von Liegenschaften des Privatvermögens
+<sup>1</sup> Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar 1995 in Kraft.
 
-641.413
+**Weitere Informationen zum Erlass**
 
-1. Wärmedämmung von Böden, Wänden, Dächern und Decken gegen
-Aussenklima, unbeheizte Räume oder Erdreich;
-2. Ersatz von Fenstern durch energetisch bessere Fenster als
-vorbestehend;
-3. Anbringen von Fugendichtungen;
-4. Einrichten von unbeheizten Windfängen;
-5. Ersatz von Jalousieläden, Rollläden.
-b. Massnahmen zur rationellen Energienutzung bei haustechnischen
-Anlagen, wie zum Beispiel:
-1. Ersatz des Wärmeerzeugers;
-2. Ersatz von Wassererwärmern, ausgenommen der Ersatz von
-Durchlauferhitzern durch zentrale Wassererwärmer;
-3. Anschluss an eine Fernwärmeversorgung;
-4. Einbau von Wärmepumpen, Wärme-Kraft-Kopplungsanlagen und
-Anlagen zur Nutzung erneuerbarer Energien. Als zu fördernde
-erneuerbare Energien gelten: Sonnenenergie, Geothermie, mit oder
-ohne Wärmepumpen nutzbare Umgebungswärme, Windenergie und
-Biomasse (eingeschlossen Holz oder Biogas).
-Art. 9
+Ursprüngliche Fundstelle: OGS 1995, 58
 
-Abzugsquote
+geändert durch:
 
-Die Abzugsquote für Massnahmen zur rationellen Energieverwendung und
-zur Nutzung erneuerbarer Energien beträgt 50 Prozent.
+- Nachtrag vom 20. März 2001, in Kraft rückwirkend seit 1. Januar 2001 (OGS 2001, 32),
+- Nachtrag vom 5. Dezember 2006, in Kraft seit 1. Januar 2007 (OGS 2006, 86),
+- Nachtrag vom 18. Oktober 2011, in Kraft rückwirkend ab 1. Januar 2011 (OGS 2011, 55)
 
-III. Schlussbestimmungen
-Art. 10
+OGS 1995, 58
 
-Inkrafttreten
+# Änderungstabelle - Nach Beschluss
 
-Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
-1995 in Kraft.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.01.1995 | 01.01.1995 | Erlass | Erstfassung | OGS 1995, 58 |
+| 20.03.2001 | 01.01.2001 | Art. 3 Abs. 2 | geändert | OGS 2001, 32 |
+| 05.12.2006 | 01.01.2007 | Art. 2 Abs. 1, a., 3. | geändert | OGS 2006, 86 |
+| 18.10.2011 | 01.01.2011 | Art. 1 Abs. 1 | geändert | OGS 2011, 55 |
+| 18.10.2011 | 01.01.2011 | Art. 2 Abs. 2, a. | aufgehoben | OGS 2011, 55 |
+| 18.10.2011 | 01.01.2011 | Art. 9 | aufgehoben | OGS 2011, 55 |
 
-1
+# Änderungstabelle - Nach Artikel
 
-2
-3
-4
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.01.1995 | 01.01.1995 | Erstfassung | OGS 1995, 58 |
+| Art. 1 Abs. 1 | 18.10.2011 | 01.01.2011 | geändert | OGS 2011, 55 |
+| Art. 2 Abs. 1, a., 3. | 05.12.2006 | 01.01.2007 | geändert | OGS 2006, 86 |
+| Art. 2 Abs. 2, a. | 18.10.2011 | 01.01.2011 | aufgehoben | OGS 2011, 55 |
+| Art. 3 Abs. 2 | 20.03.2001 | 01.01.2001 | geändert | OGS 2001, 32 |
+| Art. 9 | 18.10.2011 | 01.01.2011 | aufgehoben | OGS 2011, 55 |
 
-LB XXIII, 320; geändert durch Nachtrag vom 20. März 2001, in Kraft rückwirkend seit
-1. Januar 2001 (ABl 2001, 382), und Nachtrag vom 5. Dezember 2006, in Kraft seit
-1. Januar 2007 (ABl 2006, 1815)
-GDB 641.41
-Geändert durch Nachtrag vom 5. Dezember 2006
-Abs. 2 geändert durch Nachtrag vom 20. März 2001
+[^1]: GDB 641.41
+[^2]: SR 210
