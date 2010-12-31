@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "711.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/84938/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/84940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17214"
 format: "pdf-layout"
 ---
@@ -308,15 +308,23 @@ Abfallreglemente, die Bestimmungen dieser Verordnung, insbesondere dem Verursach
 
 Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Umweltschutz vom 18. September 1985[^8] aufgehoben.
 
-###### § 40 4. Inkrafttreten
+###### § 39a[^9] 4. Übergangsbestimmung
+
+<sup>1</sup> Der Kanton leistet in Abweichung von § 23 Abs. 3 Abgeltungen an die Untersuchung, Überwachung und Sanierung von belasteten Standorten bei Schiessanlagen, sofern der Bund seinerseits Abgeltungen gewährt.
+
+<sup>2</sup> Die Abgeltungen betragen 30% der anrechenbaren Kosten gemäss Bundesrecht.
+
+<sup>3</sup> Die Abgeltungen werden längstens für bis am 31. Dezember 2025 abgeschlossene Massnahmen gewährt. Sie werden rückwirkend für alle Schiessanlagen geleistet, die nach dem 1. Januar 2001 saniert worden sind.
+
+###### § 40[^10] 5. Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt nach der Genehmigung durch den Bund[^9] den Zeitpunkt des Inkrafttretens.[^10]
+<sup>3</sup> Der Regierungsrat bestimmt nach der Genehmigung durch den Bund[^11] den Zeitpunkt des Inkrafttretens.[^12]
 
-[^1]: GS 19-603 mit Änderungen vom 19. September 2007 (PBG, GS 21-146b) und vom 24. Oktober 2007 (VRP, GS 21-148h).
+[^1]: GS 19-603 mit Änderungen vom 19. September 2007 (PBG, GS 21-146b), vom 24. Oktober 2007 (VRP, GS 21-148h) und vom 15. September 2010 (GS 22-114).
 [^2]: SR 814.01.
 [^3]: SRSZ 100.000.
 [^4]: SR 814.49.
@@ -324,5 +332,7 @@ Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zu
 [^6]: SRSZ 210.100.
 [^7]: Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
 [^8]: GS 17-707.
-[^9]: Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September 2000 genehmigt
-[^10]: 1. Januar 2001 (Abl 2000 1900). Inkrafttreten der Änderungen: vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697).
+[^9]: Neu eingefügt am 15. September 2010.
+[^10]: Überschrift in der Fassung vom 15. September 2010.
+[^11]: Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September 2000 genehmigt
+[^12]: 1. Januar 2001 (Abl 2000 1900). Änderungen vom 19. September 2007 sind am 1. Juli 2008 (Abl 2008 1314), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) und vom 15. September 2010 am 1. Januar 2011 (Abl 2010 2705) in Kraft getreten.
