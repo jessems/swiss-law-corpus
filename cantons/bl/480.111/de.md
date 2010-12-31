@@ -3,23 +3,18 @@ jurisdiction: "BL"
 number: "480.111"
 title: "Vereinbarung über die Beitragsleistung an Fahrten von Behinderten"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/8693/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/8695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2405"
 format: "pdf"
 ---
-
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-
-1
 
 Erlasstitel
 
 Vereinbarung
 über die Beitragsleistung an Fahrten von Behinderten
 
-Vereinbarung
-über die Beitragsleistung an Fahrten von Behinderten1
+1
 
 SGS-Nr.
 
@@ -28,6 +23,9 @@ SGS-Nr.
 GS-Nr.
 
 33.0620
+
+Vereinbarung
+über die Beitragsleistung an Fahrten von Behinderten1
 
 Erlass-Datum
 
@@ -40,14 +38,14 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2009
+1. Januar 2011
 
 480.111
 
 Vom 13. Oktober 1998 2
 
 GS 33.0620
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Kanton Basel-Landschaft und der Kanton Basel-Stadt, beide vertreten durch
 den Regierungsrat, vereinbaren:
 §1
@@ -89,7 +87,7 @@ Fassung vom 5. Dezember 2000 (GS 34.253), in Kraft seit 1. Januar 2001.
 Fassung vom 5. Dezember 2000 (GS 34.253), in Kraft seit 1. Januar 2001.
 Fassung vom 5. Dezember 2000 (GS 34.253), in Kraft seit 1. Januar 2001.
 
-84 - 1.1.2010
+87 - 1.9.2011
 
 2
 4
@@ -131,9 +129,10 @@ Die Vereinbarung tritt unter Vorbehalt der Zustimmung der Parlamente 1 am
 Finanzierungsbeiträge
 Die Vertragsparteien leisten einen Beitrag in Höhe von maximal 2'100'000
 Franken jährlich.1
-1bis
+1 bis
 Die Vertragsparteien leisten abweichend von Absatz 1 im Jahr 2009 einen
-Beitrag in Höhe von maximal 2'500'000 Franken und im Jahr 2010 einen jährlichen Beitrag in Höhe von maximal 2'600'000 Franken.2
+Beitrag in Höhe von maximal 2'500'000 Franken und in den Jahren 2010 und
+2011 einen jährlichen Beitrag in Höhe von maximal 2'600'000 Franken.2
 2
 Die Koordinationsstelle erstattet der zuständigen Direktion/dem zuständigen
 Departement jährlich Bericht über die Menge und Qualität der durchgeführten
@@ -162,7 +161,7 @@ Die Koordinationsstelle untersteht dem W eisungsrecht der zuständigen Direktion
 3
 
 Fassung vom 5. Dezember 2000 (GS 34.253), in Kraft seit 1. Januar 2001.
-Ergänzung vom 23. Juni / 16. September 2009 (GS 36.1189), rückwirkend in Kraft seit 1. Januar 2009.
+Fassung vom 17. August 2010 / 12. Oktober 2010 (GS 37.338), in Kraft seit 1. Januar 2011.
 Berichtigung vom 19. Oktober 2000 (GS 33.1365).
 
 1
@@ -171,4 +170,4 @@ Berichtigung vom 19. Oktober 2000 (GS 33.1365).
 Vom Landrat genehmigt am 16. Dezember 1998; vom Grossen Rat genehmigt am 17. Dezember 1998.
 Frist für Finanzreferendum unbenutzt abgelaufen am 16. Februar 1999.
 
-84 - 1.1.2010
+87 - 1.9.2011
