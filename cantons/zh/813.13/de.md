@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.13"
 title: "Patientinnen- und Patientengesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/813.13-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/813.13-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23053"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -243,7 +243,7 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 <sup>3</sup> Die Beschreibung und der Ablauf der Zwangsmassnahmen werden separat dokumentiert und in die Patientendokumentation aufgenommen.
 
-<sup>4</sup> Gegen die Anordnung von Zwangsmassnahmen können die Patientinnen und Patienten sowie ihre Bezugspersonen innert zehn Tagen gerichtliche Beurteilung beim Einzelrichteramt verlangen. Für das Verfahren sind die Bestimmungen betreffend fürsorgerische Freiheitsentziehung analog anwendbar.
+<sup>4</sup> Gegen die Anordnung von Zwangsmassnahmen können die Patientinnen und Patienten sowie ihre Bezugspersonen innert zehn Tagen gerichtliche Beurteilung beim Einzelgericht gemäss § 30 GOG[^11] verlangen. Für das Verfahren sind die Bestimmungen betreffend fürsorgerische Freiheitsentziehung analog anwendbar.[^12]
 
 ## B. Lehrveranstaltungen und Forschung
 
@@ -304,7 +304,7 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 <sup>5</sup> Die gesetzliche Vertretung und die Bezugspersonen können Einsicht in den Obduktionsbefund verlangen.
 
-###### § 33[^11]
+###### § 33[^13]
 
 # 4. Abschnitt: Schlussbestimmungen
 
@@ -324,4 +324,6 @@ Dieses Gesetz tritt spätestens auf den 1. Januar 2005 in Kraft[^2].
 [^8]: Eingefügt durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
 [^9]: SR 810.21.
 [^10]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^11]: Aufgehoben durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
+[^11]: LS 211.1.
+[^12]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^13]: Aufgehoben durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
