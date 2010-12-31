@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.611"
 title: "Verordnung über das Archivwesen des Kantons Schwyz"
 lang: "de"
-version: "1994-07-01"
-source: "https://www.lexfind.ch/tolv/84057/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/84059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17021"
 format: "pdf-layout"
 ---
@@ -241,25 +241,29 @@ Ist ein Bezirk, eine Gemeinde oder ein Zweckverband nicht willens oder in der La
 
 # VI. Rechtsschutz
 
-###### § 27
+###### § 27[^6]
 
-Gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, sind die Rechtsmittel nach den Bestimmungen über die Verwaltungsrechtspflege bzw. der Gerichtsordnung zulässig.
+Gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, sind die Rechtsmittel nach der Verordnung über die Verwaltungsrechtspflege[^7] bzw. der Justizverordnung[^8] zulässig.
 
 # VII. Schlussbestimmungen
 
 ###### § 28
 
-Die Verordnung über das Staatsarchiv und die Archive der Bezirke und Gemeinden vom 27. November 1967[^6] und die Weisungen des Justizdepartementes für die Führung der Bezirks- und Gemeindearchive vom 12. Dezember 1978 werden aufgehoben.
+Die Verordnung über das Staatsarchiv und die Archive der Bezirke und Gemeinden vom 27. November 1967[^9] und die Weisungen des Justizdepartementes für die Führung der Bezirks- und Gemeindearchive vom 12. Dezember 1978 werden aufgehoben.
 
 ###### § 29
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 1994 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 1994 in Kraft.[^10]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-435.
+[^1]: GS 18-435 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131g).
 [^2]: SRSZ 100.000.
 [^3]: SRSZ 152.100.
 [^4]: SRSZ 140.410.
 [^5]: SRSZ 173.111.
-[^6]: GS 15-458.
+[^6]: Fassung vom 7. Dezember 2010.
+[^7]: SRSZ 234.110.
+[^8]: SRSZ 231.110.
+[^9]: GS 15-458.
+[^10]: Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
