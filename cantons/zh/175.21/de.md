@@ -1,263 +1,297 @@
 ---
 jurisdiction: "ZH"
 number: "175.21"
-title: "Verordnung über die Organisation und den Geschäftsgang des Verwaltungsgerichts"
+title: "Organisationsverordnung des Verwaltungsgerichts"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/127625/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/127627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22777"
 format: "pdf"
 ---
 
-Organisation und Geschäftsgang des Verwaltungsgerichts – V
+Organisationsverordnung des Verwaltungsgerichts – OV VGr
 
 175.21
 
-Verordnung
-über die Organisation und den Geschäftsgang
-des Verwaltungsgerichts
-(Geschäftsverordnung des Verwaltungsgerichts;
-GeschV VGr)
-(vom 26. Juni 1997)1
+Organisationsverordnung des Verwaltungsgerichts
+(OV VGr)
+(vom 23. August 2010)1, 2
 Das Verwaltungsgericht,
-gestützt auf § 40 Abs. 1 lit. a des Verwaltungsrechtspflegegesetzes vom
-24. Mai 19592,
-verordnet:
+gestützt auf § 40 Abs. 1 lit. a des Verwaltungsrechtspflegegesetzes (VRG)
+vom 24. Mai 19593 sowie §§ 3 und 7 der Vollzugsverordnung der obersten kantonalen Gerichte zum Personalgesetz vom 26. Oktober 19994,
+beschliesst:
 
-I. Zentrale Organe
-1. Plenum (Gesamtgericht)
-§ 1. 1 Das Gesamtgericht besteht aus den vollamtlichen und teil- a. Zusammensetzung und
-amtlichen Mitgliedern.
-Stimmabgabe
-2 Die Stimme der teilamtlichen Mitglieder beträgt einen Bruchteil
-der Stimme eines vollamtlichen Mitglieds entsprechend dem Beschäftigungsgrad. Jedes Mitglied ist verpflichtet, seine Stimme abzugeben.
-Bei Stimmengleichheit zählt die Stimme des Vorsitzenden doppelt.
-§ 2. 1 Das Gesamtgericht konstituiert sich jeweils bei Beginn und b. Kompetenzen
-auf Mitte einer Amtsperiode. Bei Bedarf kann eine Konstituierung aa. Konstituierung
-auch in der Zwischenzeit neu vorgenommen werden.
-2 Das Gesamtgericht beschliesst bei seiner Konstituierung über:
-a. die erforderliche Zahl von Abteilungen;
+A. Zentrale Organe
+§ 1. 1 Das Gesamtgericht (Plenum) besteht aus den vollamtlichen Gesamtgericht
+und teilamtlichen Mitgliedern des Verwaltungsgerichts.
+a. Zusammen2 Es hält so oft Sitzungen ab, als es die Geschäfte erfordern. Den setzung und
+Beschlussfassung
+Vorsitz führt die Gerichtspräsidentin oder der Gerichtspräsident, bei
+Verhinderung die erste Vizepräsidentin oder der erste Vizepräsident
+und bei deren Verhinderung die übrigen Vizepräsidentinnen und Vizepräsidenten in absteigender Reihenfolge.
+3 Das Plenum tritt auf Einladung der Präsidentin oder des Präsidenten zusammen, ferner wenn die Verwaltungskommission oder mindestens vier Mitglieder des Gerichts dies verlangen.
+4 Beschlüsse des Plenums sind gültig, wenn an der Sitzung oder am
+Zirkulationsverfahren mindestens zwei Drittel aller Mitglieder teilnehmen.
+5 Jedes Mitglied ist zur Stimmabgabe verpflichtet. Bei Stimmengleichheit zählt die Stimme der oder des Vorsitzenden doppelt.
+§ 2. 1 Das Gesamtgericht konstituiert sich jeweils zu Beginn und b. Konstituieauf Mitte einer Amtsperiode. Bei Bedarf kann es sich auch in der Zwi- rung
+schenzeit neu konstituieren.
+2 Es beschliesst bei der Konstituierung über
+a. die Zahl der Abteilungen,
 b. die Zuständigkeit für die Geschäftsbehandlung sowie den weiteren
-Aufgabenbereich der Abteilungen;
+Aufgabenbereich jeder Abteilung,
 c. die Zuteilung seiner Mitglieder an die Abteilungen.
-3 Bei dringendem Bedarf haben Mitglieder vorübergehend auch in
-Abteilungen mitzuwirken, denen sie nicht fest zugeteilt sind.
-§ 3. Das Gesamtgericht wählt:
-bb. Wahlen
-a. Den Präsidenten und die für die Bildung der Abteilungen erforderliche Zahl von Vizepräsidenten jeweils bei Beginn und auf Mitte
-jeder Amtsperiode;
-1. 10. 10 - 70
+
+1. 1. 11 - 71
 
 1
 
 175.21
-b.
-c.
-d.
-e.
 
-Organisation und Geschäftsgang des Verwaltungsgerichts – V
+Organisationsverordnung des Verwaltungsgerichts – OV VGr
 
-vier Mitglieder als Delegierte in den Plenarausschuss der Gerichte;
-die Hälfte der Ersatzmitglieder;
-den Generalsekretär und dessen Stellvertreter;
-die Vorsitzenden, Mitglieder und Ersatzmitglieder der Schätzungskommissionen.
+3
 
-cc. Verordnungen
+Es wählt
+a. die Gerichtspräsidentin oder den Gerichtspräsidenten,
+b. so viele Vizepräsidentinnen und Vizepräsidenten, wie für die Besetzung der Abteilungen mit Präsidentinnen und Präsidenten erforderlich sind,
+c. vier Mitglieder als Delegierte in den Plenarausschuss der Gerichte.
+c. Wahlen
 
-§ 4. Das Gesamtgericht erlässt Verordnungen über:
-a. seine Organisation und seinen Geschäftsgang;
-b. die Gebühren und Kosten;
-c. die Organisation und die Aufgaben des Sekretariates und der
-Kanzlei.
+§ 3. Das Gesamtgericht
+a. ernennt die Generalsekretärin oder den Generalsekretär sowie deren bzw. dessen Stellvertreterin oder Stellvertreter,
+b. wählt die Vorsitzenden, Mitglieder und Ersatzmitglieder der Schätzungskommissionen (§ 34 des Gesetzes betreffend die Abtretung
+von Privatrechten vom 30. November 18795).
 
-dd. Weitere
+d. Verordnungen
+
+§ 4. Das Gesamtgericht erlässt die Verordnungen gemäss § 40
+Abs. 1 VRG3, ferner solche über
+a. die Organisation und den Verfahrensgang des Bau- und des Steuerrekursgerichts,
+b. die Gebühren, Kosten und Entschädigungen des Bau- und des
+Steuerrekursgerichts.
+
+e. Weitere
 Kompetenzen
 
-§ 5. Das Gesamtgericht beschliesst über:
-a. die Verabschiedung des Rechenschaftsberichts an den Kantonsrat;
-b. Stellungnahmen im Verkehr mit dem Kantonsrat und dem Regierungsrat, soweit es um Angelegenheiten geht, welche für die Organisation und den Geschäftsgang des Gerichts von grundlegender
-Bedeutung sind;
+§ 5. 1 Das Gesamtgericht beschliesst über
+a. die Verabschiedung des Rechenschaftsberichts an den Kantonsrat,
+b. Stellungnahmen im Verkehr mit dem Kantonsrat und dem Regierungsrat, soweit es um Angelegenheiten geht, die für die Organisation und den Geschäftsgang des Gerichts von grundlegender Bedeutung sind,
 c. Urlaubsgesuche von Mitgliedern für mehr als drei Monate, sofern
-sie nicht wegen Krankheit oder Unfall gestellt werden;
-d. den Einsatz von Ersatzmitgliedern mit zeitlich bestimmtem Pensum;
-e. Justizverwaltungsgeschäfte, die dem Gesamtgericht von der Verwaltungskommission überwiesen werden;
-f. die Spesenentschädigung der teilamtlichen Richter und der Ersatzmitglieder.
-
-2. Verwaltungskommission
-a. Zusammensetzung
-
-§ 6. Die Verwaltungskommission besteht aus dem Präsidenten,
-der den Vorsitz führt, und den Vizepräsidenten. Ferner gehört ihr mit
-beratender Stimme der Genersalsekretär an, der das Sekretariat der
-Kommission führt. Bei Bedarf kann die Kommission zu ihren Sitzungen mit beratender Stimme weitere Mitglieder, Ersatzmitglieder und
-Mitarbeitende des Sekretariats und der Kanzlei sowie aussenstehende
-Fachleute beiziehen.
-
-b. Kompetenzen
-
-§ 7. 1 Die Verwaltungskommission behandelt als zentrales Führungs- und Aufsichtsorgan alle Justizverwaltungsgeschäfte, soweit sie
-nicht durch Gesetz anderen Behörden oder durch diese Verordnung
-anderen Organen des Gerichts vorbehalten sind.
+sie nicht wegen Krankheit oder Unfall gestellt werden,
+d. den Einsatz von Ersatzmitgliedern mit zeitlich bestimmtem Pensum,
+e. Justizverwaltungsgeschäfte, welche die Verwaltungskommission dem
+Gesamtgericht überwiesen hat,
+f. die Spesenentschädigung der teilamtlichen Richter und der Ersatzmitglieder,
+g. die Genehmigung der Geschäftsordnungen des Bau- und des
+Steuerrekursgerichts.
+2 Es bezeichnet die Personen, die es dem Kantonsrat zur Wahl als
+Ersatzmitglieder vorschlägt.
 
 2
 
-Organisation und Geschäftsgang des Verwaltungsgerichts – V
+Organisationsverordnung des Verwaltungsgerichts – OV VGr
 
 175.21
 
+§ 6. 1 Die Verwaltungskommission besteht aus der Gerichtspräsi- Verwaltungsdentin oder dem Gerichtspräsidenten und den Vizepräsidentinnen und kommission
+Vizepräsidenten. Die Präsidentin oder der Präsident führt den Vorsitz. a. Zusammensetzung und
+2 Die Generalsekretärin oder der Generalsekretär führt das SekreOrganisation
+tariat.
+3 Für die Bearbeitung der Geschäfte kann die Kommission Ressorts
+bilden. Diese stehen unter der Verantwortung einzelner ihrer Mitglieder.
+4 Bei Bedarf kann die Kommission zu ihren Sitzungen weitere Mitglieder und Ersatzmitglieder des Verwaltungsgerichts sowie Angestellte
+der Rechtspflege und aussenstehende Fachleute beiziehen. Diese haben
+beratende Stimme.
+§ 7. 1 Die Verwaltungskommission behandelt als zentrales Füh- b. Kompetenzen
+rungs- und Aufsichtsorgan alle Justizverwaltungsgeschäfte des Verwal- im Allgemeinen
+tungsgerichts und der ihm unterstellten Gerichte, soweit sie nicht
+durch Gesetz anderen Behörden oder durch diese Verordnung anderen Organen des Gerichts vorbehalten sind.
 2 Die Verwaltungskommission stellt auf Antrag der Abteilungen
 das Personal des Sekretariats und der Kanzlei an.
-3 Der Verwaltungskommission obliegt die Vorbereitung aller vom
-Gesamtgericht zu behandelnden Geschäfte mit dem Recht auf Antragstellung.
-4 Die Verwaltungskommission kann in ihre Kompetenz fallende
-Geschäfte von besonderer Tragweite dem Plenum unterbreiten.
-5 Für die Bearbeitung der Geschäfte kann die Verwaltungskommission Ressorts bilden, die unter der Verantwortung einzelner ihrer Mitglieder stehen.
+3 Ihr obliegt die Vorbereitung aller vom Gesamtgericht zu behandelnden Geschäfte. Sie kann dem Gesamtgericht Antrag stellen.
+4 Sie kann in ihre Kompetenz fallende Geschäfte von besonderer
+Tragweite dem Gesamtgericht überweisen.
+§ 8. 1 Die Verwaltungskommission übt die administrative Aufsicht c. Aufsicht
+über Bau- und
+über das Bau- und das Steuerrekursgericht aus.
+Steuerrekurs2 Sie setzt die Anfangseinreihungen der Mitglieder des Bau- und
+gericht
+des Steuergerichts in die Lohnklassen und die Lohnstufen fest.
+3 Sie genehmigt die Anstellung der Kanzleichefin oder des Kanzleichefs des Baurekursgerichts.
+§ 9. 1 Die Gerichtspräsidentin oder der Gerichtspräsident vertritt Gerichtspräsidas Gericht gegen aussen und gewährleistet die Zusammenarbeit mit dentin oder Geden anderen obersten kantonalen Gerichten. Sie oder er kann diese richtspräsident
+Befugnis fall- oder bereichsweise einer Vizepräsidentin oder einem Vizepräsidenten oder der Generalsekretärin oder dem Generalsekretär
+übertragen.
+2 Die Präsidentin oder der Präsident entscheidet in Einzelfällen bei
+Zuständigkeitskonflikten zwischen den Abteilungen.
+3 Ihr oder ihm unterstehen die Generalsekretärin oder der Generalsekretär und die Zentralkanzlei.
 
-3. Präsident
-§ 8. 1 Der Präsident vertritt das Gericht gegen aussen und gewährleistet die Zusammenarbeit mit den anderen obersten kantonalen
-Gerichten; er kann diese Befugnis fall- oder bereichsweise einem Vizepräsidenten oder dem Generalsekretär übertragen.
-2 Der Präsident entscheidet in Einzelfällen bei Zuständigkeitskonflikten zwischen den Abteilungen.
-3 Dem Präsidenten unterstehen der Generalsekretär und die Zentralkanzlei.
-4 Der Präsident entscheidet über Verwaltungsgeschäfte von geringer Bedeutung. Er kann diese Befugnis in Einzelfällen dem Generalsekretär übertragen.
-
-4. Generalsekretär
-§ 9. 1 Der Generalsekretär bereitet die Geschäfte des Präsidenten vor und unterstützt diesen bei der Vorbereitung der Geschäfte von
-Plenum und Verwaltungskommission. An den Sitzungen des Plenums
-und der Verwaltungskommission nimmt er mit Antragsrecht und beratender Stimme teil.
-2 Der Generalsekretär leitet die Zentralkanzlei; er ist dabei insbesondere verantwortlich für die Personaladministration, die Budgetierung, das Rechnungswesen, die EDV, die Dokumentation und die
-Archivierung.
-3 Der Generalsekretär koordiniert die Arbeit der den Abteilungen
-direkt unterstellten Sekretäre und Kanzleiangestellten. Er unterstützt
-die Abteilungspräsidenten bei der Personalrekrutierung und regelt die
-abteilungsübergreifenden personellen Belange.
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 3
 
 175.21
 
-Organisation und Geschäftsgang des Verwaltungsgerichts – V
+Organisationsverordnung des Verwaltungsgerichts – OV VGr
 
-4 Der Stellvertreter des Generalsekretärs vertritt diesen bei Abwesenheit. Mit Zustimmung der Verwaltungskommission kann ihm
-der Generalsekretär ganze Geschäftsbereiche sowie ohne deren Zustimmung in Ausnahmefällen einzelne Geschäfte übertragen.
+4 Sie oder er entscheidet über Justizverwaltungsgeschäfte von geringer Bedeutung. Sie oder er kann diese Befugnis in Einzelfällen der
+Generalsekretärin oder dem Generalsekretär übertragen.
+5 Sie oder er bestimmt die bei Fünferbesetzung mitwirkenden Mitglieder des Verwaltungsgerichts, die Referentin oder den Referenten
+und die Gerichtsschreiberin oder den Gerichtsschreiber bei Beschwerden gegen Erlasse aus den Bereichen des Privat-, Straf- oder Sozialversicherungsrechts. Sie oder er führt in der Regel den Vorsitz.
 
-II. Abteilungen, Spruchkörper und Richter
-1. Abteilungen
-§ 10. 1 Jede Abteilung behandelt die in ihrem Zuständigkeitsbereich in Dreierbesetzung zu erledigenden Geschäfte in einer Kammer.
-Soweit der Zuständigkeitsbereich der Abteilung Streitigkeiten mit
-Einzelrichterkompetenz umfasst, bestimmt sie selbstständig, welchem
-oder welchen ihrer Mitglieder sie diese Funktion überträgt.
-2 Die Abteilungen erledigen im weiteren die ihnen allenfalls ergänzend zu ihren administrativen Stammfunktionen übertragenen Aufgaben des Gesamtgerichts.
+Generalsekretärin oder
+Generalsekretär
 
-2. Abteilungspräsidenten
-§ 11. 1 Jeder Abteilung steht als Abteilungspräsident der Präsident oder ein Vizepräsident vor, der in der Regel den Vorsitz in der
-Kammer führt.
-2 Der Abteilungspräsident sorgt bei allen Kammergeschäften für
-eine speditive Erledigung und eine fachkundige Urteilsredaktion. Er
-ist unmittelbarer Vorgesetzter der juristischen Sekretäre sowie der
-Kanzleiangestellten seiner Abteilung.
+§ 10. 1 Die Generalsekretärin oder der Generalsekretär hat folgende Aufgaben:
+a. Vorbereitung der Geschäfte der Präsidentin oder des Präsidenten,
+b. Unterstützung der Präsidentin oder des Präsidenten bei der Vorbereitung der Geschäfte des Plenums und der Verwaltungskommission,
+c. Teilnahme an den Sitzungen des Plenums und der Verwaltungskommission mit Antragsrecht und beratender Stimme,
+d. Leitung der Zentralkanzlei, wobei sie oder er insbesondere für die
+Personaladministration, die Budgetierung, das Rechnungswesen,
+die EDV, die Dokumentation und die Archivierung verantwortlich
+ist,
+e. Koordination der Arbeit der Gerichtsschreiberinnen und Gerichtsschreiber und des administrativen Abteilungspersonals,
+f. Unterstützung der Abteilungspräsidentinnen und Abteilungspräsidenten bei der Personalrekrutierung,
+g. Regelung der abteilungsübergreifenden personellen Belange.
+2 Die Stellvertretung der Generalsekretärin oder des Generalsekretärs vertritt diese oder diesen bei Abwesenheit. Die Generalsekretärin
+oder der Generalsekretär kann der Stellvertretung übertragen:
+a. ausnahmsweise einzelne Geschäfte,
+b. mit Zustimmung der Verwaltungskommission ganze Geschäftsbereiche.
 
-3. Kammern
-§ 12. Die Kammern sind so zu konstituieren, dass sie grundsätzlich in ordentlicher Besetzung (ohne Beizug von Ersatzmitgliedern)
-tagen können. Eine Kammer kann über mehr als eine ordentliche
-Besetzung verfügen.
+B. Abteilungen, Spruchkörper, Richterinnen und Richter
+Abteilungen
+
+§ 11. 1 Die Abteilungen behandeln die in Dreierbesetzung zu erledigenden Geschäfte in einer Kammer.
+2 Sie bezeichnen die Mitglieder mit Einzelrichterkompetenz.
+3 Sie erledigen andere ihnen zugewiesene Aufgaben des Gesamtgerichts.
 
 4
 
-Organisation und Geschäftsgang des Verwaltungsgerichts – V
+Organisationsverordnung des Verwaltungsgerichts – OV VGr
 
 175.21
 
-4. Einzelrichter
-§ 13. 1 Der Einzelrichter ist bei den in eigener Kompetenz zu
-behandelnden Streitigkeiten verantwortlich für speditive Geschäftserledigung und fachkundige Urteilsredaktion. Der Einsatz von juristischen Sekretären und von Kanzleiangestellten für den Einzelrichter
-erfolgt in Absprache mit dem Abteilungspräsidenten.
-2 Der Einzelrichter wird nach Massgabe seines Einsatzes in dieser
-Funktion von den Kammergeschäften entlastet.
-
-5. Teilamtliche Mitglieder
-§ 14. Teilamtliche Mitglieder sind im Rahmen ihres Beschäftigungsgrades am Amtssitz des Gerichts so oft präsent, wie es für den
-reibungslosen Geschäftsgang erforderlich ist.
-
-6. Ersatzmitglieder
-§ 15. 1 Ersatzmitglieder stehen grundsätzlich für den Einsatz in
-allen Kammern zur Verfügung. Ausnahmsweise können sie einer oder
+§ 12. 1 Jeder Abteilung steht die Gerichtspräsidentin oder der AbteilungsGerichtspräsident oder eine Vizepräsidentin oder ein Vizepräsident vor. präsidentinnen
+und Abteilungs2 Sie oder er sorgt bei allen Kammergeschäften für eine speditive
+präsidenten
+Erledigung und eine fachkundige Urteilsredaktion.
+3 Sie oder er ist unmittelbare Vorgesetzte oder unmittelbarer Vorgesetzter der Gerichtsschreiberinnen und Gerichtsschreiber sowie des
+administrativen Personals der Abteilung.
+§ 13. 1 Die Abteilungspräsidentin oder der Abteilungspräsident Kammern
+bestimmt
+a. den Spruchkörper,
+b. die Gerichtsschreiberin oder den Gerichtsschreiber,
+c. aus dem Kreis von lit. a und b eine Referentin oder einen Referenten.
+2 Den Spruchkörper besetzt sie oder er
+a. bei in Dreierbesetzung zu erledigenden Geschäften (Kammergeschäfte) mit Mitgliedern der Abteilung,
+b. bei Einzelrichtergeschäften mit einem Mitglied der Abteilung.
+3 In begründeten Fällen kann sie oder er auch Mitglieder anderer
+Abteilungen oder Ersatzmitglieder beiziehen.
+4 Sie oder er führt in der Regel den Vorsitz.
+5 Sie oder er bestimmt die Referentin oder den Referenten und die
+Gerichtsschreiberin oder den Gerichtsschreiber bei Fünferbesetzung
+bei Beschwerden gegen Erlasse, die in den angestammten Bereich
+ihrer bzw. seiner Abteilung fallen. Sie oder er führt den Vorsitz.
+§ 14. 1 Die Einzelrichterin oder der Einzelrichter ist für eine spedi- Einzelrichterin
+tive Geschäftserledigung und eine fachkundige Urteilsredaktion ver- oder Einzelrichter
+antwortlich.
+2 Sie oder er setzt Gerichtsschreiberinnen, Gerichtsschreiber und
+administratives Personal in Absprache mit der Abteilungspräsidentin
+oder dem Abteilungspräsidenten ein.
+3 Sie oder er wird entsprechend der Belastung für Einzelrichtergeschäfte von den Kammergeschäften entlastet.
+§ 15. Teilamtliche Mitglieder sind im Rahmen ihres Beschäfti- Teilamtliche
+gungsgrades am Sitz des Gerichts so oft anwesend, wie es für den rei- Mitglieder
+bungslosen Geschäftsgang erforderlich ist.
+§ 16. 1 Ersatzmitglieder stehen grundsätzlich für den Einsatz in Ersatzallen Kammern zur Verfügung. Ausnahmsweise können sie einer oder mitglieder
 mehreren Abteilungen fest zugeteilt werden.
-2 Bei Bedarf können einzelne Ersatzmitglieder aufgrund eines zeitlich fest bestimmten Beschäftigungsgrads unter entsprechender Besoldung eingesetzt werden.
 
-III. Geschäftsgang
-1. Verteilung der Geschäfte
-§ 16. Die eingehenden Geschäfte werden von den Abteilungen
-nach Massgabe des Konstituierungsbeschlusses (§ 2 lit. b) entgegengenommen. In Zweifelsfällen verständigen sich die Abteilungspräsidenten mit Stichentscheid des Gerichtspräsidenten über die Zuteilung.
-2. Prozessleitung bei Kammergeschäften
-§ 17. 1 Der Vorsitzende leitet den Prozess und erlässt die zu
-diesem Zwecke erforderlichen prozessleitenden Anordnungen. Vorbehalten bleiben Anordnungen der Kammer im Beweisverfahren.
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 5
 
 175.21
 
-Organisation und Geschäftsgang des Verwaltungsgerichts – V
+Organisationsverordnung des Verwaltungsgerichts – OV VGr
 
-2 Der Vorsitzende bestimmt den Referenten. Er kann diesem die
-Prozessleitung ganz oder teilweise übertragen. Der Referent kann die
-Parteien zu einer Referentenaudienz vorladen.
-3 Der Vorsitzende leitet die vor der Kammer durchgeführten mündlichen Parteiverhandlungen. Er kann Teile der Verhandlungsleitung
-dem Referenten übertragen.
+2 Bei Bedarf können einzelne Ersatzmitglieder aufgrund eines zeitlich fest bestimmten Beschäftigungsgrads unter entsprechender Entlöhnung eingesetzt werden.
+
+C. Geschäftsgang
+Verteilung der
+Geschäfte
+
+§ 17. 1 Die Abteilungen behandeln die in ihren Zuständigkeitsbereich fallenden Geschäfte.
+2 In Zweifelsfällen verständigen sich die Abteilungspräsidentinnen
+und Abteilungspräsidenten. Können sie sich nicht einigen, entscheidet
+die Gerichtspräsidentin oder der Gerichtspräsident.
+
+Prozessleitung
+und Entscheid
+a. Kammergeschäfte
+
+§ 18. 1 Die oder der Kammervorsitzende leitet den Prozess und
+erlässt die dazu erforderlichen prozessleitenden Anordnungen. Vorbehalten bleiben Anordnungen der Kammer im Beweisverfahren.
+2 Sie oder er bestimmt die Referentin oder den Referenten. Sie
+oder er kann dieser oder diesem die Prozessleitung ganz oder teilweise
+übertragen. Die Referentin oder der Referent kann die Parteien zu
+einer Referentenaudienz vorladen.
+3 Sie oder er leitet die vor der Kammer durchzuführenden mündlichen Parteiverhandlungen. Sie oder er kann Teile der Verhandlungsleitung der Referentin oder dem Referenten übertragen.
 4 Die Kammer kann die Durchführung eines Beweisverfahrens
-ganz oder teilweise einer Abordnung, dem Vorsitzenden oder einem
-Mitglied übertragen.
+ganz oder teilweise einer Abordnung, der oder dem Vorsitzenden oder
+einem Mitglied übertragen.
+5 Die Referentin oder der Referent stellt ihren oder seinen Antrag
+auf Erledigung des Geschäfts in der Regel schriftlich und mit Begründung. Die oder der Vorsitzende kann ein anderes Mitglied der Kammer oder die Gerichtsschreiberin oder den Gerichtsschreiber mit der
+Ausarbeitung eines schriftlichen Koreferats beauftragen.
 
-3. Prozessleitung und Überweisung bei Einzelrichtergeschäften
-§ 18. 1 Der Einzelrichter trifft die nötigen prozessleitenden Anordnungen.
-2 Der Einzelrichter überweist einen Fall der Kammer, wenn er ihm
-grundsätzliche Bedeutung beimisst; diesfalls wirkt er bei dessen Behandlung in der Kammer mit.
+b. Einzelrichtergeschäfte
 
-4. Urteilsfindung bei Kammergeschäften
-§ 19. 1 Der Referent stellt seinen Antrag auf Erledigung des
-Geschäfts in der Regel schriftlich und mit Begründung. Der Vorsitzende kann ein anderes mitwirkendes Mitglied oder den Sekretär mit
-der Ausarbeitung eines schriftlichen Koreferats beauftragen.
-2 Die Kammer fasst ihre Beschlüsse und Entscheide nach mündlicher Beratung in einer Sitzung. Über offensichtlich unzulässige,
-offensichtlich unbegründete oder offensichtlich begründete Rechtsmittel kann die Kammer auf dem Zirkulationsweg entscheiden.
+§ 19. 1 Die Einzelrichterin oder der Einzelrichter trifft die nötigen
+prozessleitenden Anordnungen.
+2 Überweist sie oder er einen Fall von grundsätzlicher Bedeutung
+der Kammer, wirkt sie oder er bei dessen Behandlung mit.
 
-5. Urteilsredaktion bei Kammer- und Einzelrichtergeschäften
-§ 20. 1 Die Redaktion der Entscheide und Beschlüsse erfolgt
-durch den Generalsekretär oder einen Sekretär, bei Kammergeschäften auf Grundlage des Referates und der mündlichen Beratung.
-2 Bei offensichtlich unzulässigen, offensichtlich unbegründeten oder
-offensichtlich begründeten Rechtsmitteln ist der Beschluss oder Entscheid nur summarisch zu begründen.
-3 Entscheide und Erledigungsbeschlüsse werden durch den Kammervorsitzenden bzw. den Einzelrichter und den Generalsekretär oder
-einen Sekretär unterzeichnet.
+Urteilsredaktion
+
+§ 20. 1 Die Redaktion der Entscheide und Beschlüsse erfolgt durch
+die Generalsekretärin oder den Generalsekretär oder eine Gerichtsschreiberin oder einen Gerichtsschreiber. Bei Kammergeschäften stützen sie sich dabei auf das Referat und die mündliche Beratung ab.
+
 6
 
-Organisation und Geschäftsgang des Verwaltungsgerichts – V
+Organisationsverordnung des Verwaltungsgerichts – OV VGr
 
 175.21
 
-IV. Behandlung von Ausstandsbegehren
-§ 21. Über Ausstandsbegehren entscheidet ohne Mitwirkung des
-Betroffenen:
-a. das Gesamtgericht, wenn das Ausstandsbegehren sich gegen die
-Mitwirkung von Mitgliedern oder des Generalsekretärs in diesem
-Gremium oder gegen eine Kammer richtet;
-b. die Kammer, wenn das Ausstandsbegehren sich gegen die Mitwirkung von Mitgliedern, Ersatzmitgliedern und Sekretären in der
-Kammer oder gegen einen Einzelrichter der betreffenden Abteilung richtet.
+2
 
-V. Schlussbestimmungen
-§ 22. 1 Diese Verordnung tritt gleichzeitig mit der Änderung des
-Verwaltungsrechtspflegegesetzes vom 8. Juni 1997 in Kraft3.
-2 Auf diesen Zeitpunkt wird die Verordnung über die Organisation
-und den Geschäftsgang des Verwaltungsgerichts vom 14. September
-1961 aufgehoben.
+Entscheide und Erledigungsbeschlüsse werden unterzeichnet:
+a. durch die Vorsitzende oder den Vorsitzenden der Kammer bzw. die
+Einzelrichterin oder den Einzelrichter und
+b. durch die Generalsekretärin oder den Generalsekretär oder eine
+Gerichtsschreiberin oder einen Gerichtsschreiber.
+
+D. Behandlung von Ausstandsbegehren
+§ 21. Über Ausstandsbegehren entscheidet ohne Mitwirkung der
+oder des Betroffenen
+a. das Gesamtgericht, wenn es sich richtet
+1. gegen die Mitwirkung von Mitgliedern oder der Generalsekretärin oder des Generalsekretärs im Gesamtgericht,
+2. gegen alle Mitglieder einer Abteilung,
+3. gegen alle Mitglieder und Ersatzmitglieder einer Kammer;
+b. die Kammer, wenn es sich richtet gegen
+1. gegen die Mitwirkung von Mitgliedern, Ersatzmitgliedern und
+Gerichtsschreiberinnen oder Gerichtsschreibern in dieser
+Kammer,
+2. gegen eine Einzelrichterin oder einen Einzelrichter der betreffenden Abteilung.
+
+E. Schlussbestimmung
+§ 22. Die Verordnung über die Organisation und den Geschäftsgang des Verwaltungsgerichts vom 26. Juni 1997 wird aufgehoben.
 
 1
 
-OS 54, 345.
-LS 175.2.
-3 In Kraft seit 1. Januar 1998 (OS 54, 290).
+OS 65, 983; Begründung siehe ABl 2010, 2030.
+Inkrafttreten: 1. Januar 2011.
+3 LS 175.2.
+4 LS 211.21.
+5 LS 781.
 2
 
-1. 10. 10 - 70
+1. 1. 11 - 71
 
 7
