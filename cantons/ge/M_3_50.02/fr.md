@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d’application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/176056/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
@@ -230,14 +230,15 @@ régionales, de l'économie et de la santé(13) et ses services, du 22 août 200
 Art. 26(11) Assistance des agents publics
 Dans l'exécution de sa tâche, le service peut se faire assister de la police, des agents de sécurité municipaux et des agents de la direction générale de la nature et du paysage.
 Art. 27 Recours
-Les décisions prises en application de la législation sur la protection des animaux sont susceptibles de recours au Tribunal administratif, dans un délai de 30 jours.
+Les décisions prises en application de la législation sur la protection des animaux sont susceptibles de recours à la chambre administrative de la Cour de justice (14), dans un délai de
+30 jours.
 
 Chapitre VI Dispositions pénales et finales
 Art. 28 Dispositions pénales
 Les contrevenants à la législation fédérale sur la protection des animaux sont passibles de peines figurant aux articles 27 et suivants de la loi fédérale.
 Art. 29(11) Communication
 Les jugements pénaux, les prononcés administratifs et les ordonnances de non-lieu concernant les infractions aux prescriptions de la législation sur la protection des animaux doivent
-être communiqués à l'office vétérinaire fédéral, au ministère public de la Confédération et au service.
+être communiqués à l'office vétérinaire fédéral, au Ministère public de la Confédération et au service.
 Art. 30 Clause abrogatoire
 1 Le règlement concernant la protection des animaux, du 25 novembre 1969, est abrogé.
 2 Le règlement sur la détention d'animaux sauvages dangereux, du 25 juin 1986, est abrogé. (11)
@@ -278,6 +279,7 @@ n.t. : 2, 3 (note), 3/1, 4/2, 4/3 phr. 1, 4/3a, 4/3b, 4/3d, 4/3g, 5/2, 6/3, 6/4,
 a. : section 1 du chap. II, 7, 8, 9, section 2 du chap. II
 12. n. : 5/4
 13. n.t. : rectification selon 7C/1, B 2 05 (2/1, 4/2c, 25)
+14. n.t. : rectification selon 7C/1, B 2 05 (27)
 
 19.12.1984
 26.03.1986
@@ -307,3 +309,4 @@ a. : section 1 du chap. II, 7, 8, 9, section 2 du chap. II
 
 10.03.2010 01.06.2010
 18.05.2010 18.05.2010
+01.01.2011 01.01.2011
