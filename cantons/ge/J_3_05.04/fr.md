@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.04"
 title: "Règlement fixant le tarif des prestations fournies par les Hôpitaux universitaires de Genève aux assurés selon la loi fédérale sur l'assurance-maladie en cas d'hospitalisation en division commune (régime sans convention)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/170616/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170618/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30962"
 format: "pdf"
 ---
@@ -21,13 +21,13 @@ Tableau historique
 du 17 octobre 2007
 (Entrée en vigueur : 1 er janvier 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 3, 39, 41, alinéa 3, 42, 47, 49 et 57 de la loi fédérale sur l’assurance-maladie, du 18 mars 1994 (ci-après : la loi fédérale);
 vu l’article 37 de l’ordonnance sur l’assurance-maladie, du 27 juin 1995;
 vu les annexes 1 et 2 de l’ordonnance sur les prestations de l’assurance obligatoire des soins en cas de maladie, du 29 septembre 1995;
 vu l’article 15 de la loi sur les établissements publics médicaux, du 19 septembre 1980;
 vu l’article 3 du règlement concernant l’admission des malades dans les établissements publics médicaux, du 7 novembre 1984;
-vu la recommandation du surveillant des prix du 7 mai 2010, (3)
+vu la lettre du surveillant des prix du 10 mars 2011, (4)
 arrête :
 
 Chapitre I Dispositions générales
@@ -67,12 +67,12 @@ conditions fixées à l’article 31 de la loi fédérale. La facturation s’é
 3 Les médicaments qui sont remis au patient lorsqu’il quitte les Hôpitaux universitaires de Genève sont portés sur la facture d’hospitalisation au prix de la liste des spécialités et de la
 liste des médicaments avec tarif, selon l’article 52 de la loi fédérale.
 4 Le matériel remis au patient pour son usage personnel lorsqu’il quitte les Hôpitaux universitaires de Genève est porté sur la facture d’hospitalisation au prix de la liste des moyens et
-appareils, selon l’annexe 2 de l’ordonnance sur les prestations de l’assurance obligatoire des soins en cas de maladie, du 29 septembre 1995, ou, cas échéant, au prix d’achat plus
-10%.
+appareils, selon l’annexe 2 de l’ordonnance fédérale sur les prestations de l’assurance obligatoire des soins en cas de maladie, du 29 septembre 1995, ou, cas échéant, au prix d’achat
+plus 10%.
 5 Les frais et prestations qui ne sont pas à charge des assureurs maladie sont facturés et mis à la charge du patient.
 6 Les transports et transferts de patients ne sont pas couverts par le forfait journalier d’hospitalisation. La facture s’établit sur la base des tarifs appliqués par le tiers indépendant.
-7 L’assureur peut demander les renseignements nécessaires à la détermination du droit aux prestations, dans le respect des articles 42 de la loi fédérale et 59 de l’ordonnance sur
-l’assurance-maladie, du 27 juin 1995. Ces prestations ainsi que les expertises médicales sont facturées en plus du forfait aux tarifs en vigueur.
+7 L’assureur peut demander les renseignements nécessaires à la détermination du droit aux prestations, dans le respect des articles 42 de la loi fédérale et 59 de l’ordonnance fédérale
+sur l’assurance-maladie, du 27 juin 1995. Ces prestations ainsi que les expertises médicales sont facturées en plus du forfait aux tarifs en vigueur.
 Art. 8 Forfait d’examens
 Le forfait d’examens couvre les charges particulières en examens de laboratoire et en prestations médico-techniques effectuées lors de l’admission des assurés. Il se cumule avec le
 premier forfait journalier et n’est pas applicable aux assurés résidents.
@@ -85,7 +85,7 @@ Art. 10(2) Débiteur de la rémunération – facturation
 l’article 42, alinéa 2, de la loi fédérale en ce qui concerne :
 a) les patients résidents;
 b) les patients confédérés hospitalisés au sein des Hôpitaux universitaires de Genève dans le cadre de l'article 41 de la loi fédérale;
-c) les patients frontaliers au sens de l'article 37 de l'ordonnance sur l'assurance-maladie, du 27 juin 1995.
+c) les patients frontaliers au sens de l'article 37 de l'ordonnance fédérale sur l'assurance-maladie, du 27 juin 1995.
 3 La facture est payable dans les 30 jours qui suivent la date de sa réception.
 Art. 11 Facturation des jours d’entrée et de sortie – du jour de transfert – des sorties provisoires
 1 Les jours d’entrée et de sortie sont considérés comme des jours entiers d’hospitalisation.
@@ -98,16 +98,16 @@ Art. 12 Admission en division commune des assurés non domiciliés dans le canto
 médicaux, du 19 septembre 1980, et à l’article 3 du règlement concernant l’admission des malades dans les établissements publics médicaux, du 7 novembre 1984.
 2 Le canton de résidence de l’assuré prend en charge la différence entre le tarif appliqué aux Confédérés et le tarif que les Hôpitaux universitaires de Genève appliquent aux résidents
 du canton de Genève.
-Art. 13(3) Forfaits par APDRG
+Art. 13(4) Forfaits par APDRG
 Valeur du point
 
 Résidents Confédérés
 
 Soins somatiques aigus
 
-4 954 F
+5 005 F
 
-12 414 F
+12 587 F
 
 Art. 14 Forfait d’examens
 Forfait d’examens
@@ -121,7 +121,7 @@ Forfait d’examens applicable une fois par séjour
 630 F
 
 Lorsqu’une réadmission à date déterminée est fixée dans les 15 jours qui suivent une sortie des Hôpitaux universitaires de Genève, le forfait d’examens n’est pas facturé à nouveau.
-Art. 15(3) Forfaits journaliers
+Art. 15(4) Forfaits journaliers
 Forfaits
 
 Résidents
@@ -130,84 +130,70 @@ Forfaits
 
 Confédérés
 
-Soins subaigus (réadaptation)
-
 342 F
-
 Soins subaigus (réadaptation)
 
-Soins continus
+833 F
+Soins subaigus (réadaptation)
 
 297 F
-
 Soins continus
 
-655 F
-
-Soins palliatifs
+630 F
+Soins continus
 
 330 F
-
 Soins palliatifs
 
-1 204 F
-
-Psychiatrie
-
-808 F
+1 016 F
+Soins palliatifs
 
 398 F
-
 Psychiatrie
-
-903 F
-
 CTB/HDJ
 Du 1 er au 30 e jour
 
 252 F
 
 CTB/HDJ
-Dès le 1 er jour
-
-685 F
-
-CTB/HDJ
 Du 31 e au 180 e jour
 
 239 F
 
-Poliger
-
-521 F
-
 CTB/HDJ
-Dès le 181 e jour
 
 223 F
 
-Poliger
+Dès le 181 e jour
+
+850 F
+Psychiatrie
+CTB/HDJ
+Dès le 1 er jour
+
+685 F
 
 284 F
-
+Poliger
 HDJ
 Du 1 er au 30 e jour
-
-HDJ
-251 F
-
-dès le 1 er jour
-
-521 F
-
 HDJ
 Du 31 e au 180 e jour
-
-241 F
-
 HDJ
 Dès le 181 e jour
 
+521 F
+Poliger
+
+251 F
+
+HDJ
+
+521 F
+
+dès le 1 er jour
+
+241 F
 227 F
 
 Art. 16 Forfaits en cas de greffes et prestations spéciales
@@ -275,7 +261,9 @@ Modifications :
 1. n.t. : 6°cons., 5, 13, 15
 2. n.t. : 6°cons., 10, 13, 15; a. : 7°cons.
 3. n.t. : 6°cons., 13, 15
+4. n.t. : 6°cons., 13, 15
 
 08.12.2008 01.01.2008
 22.07.2009 01.01.2009
 23.06.2010 01.01.2010
+20.04.2011 01.01.2011
