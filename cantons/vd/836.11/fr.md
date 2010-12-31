@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "836.11"
 title: "LOI réglant le paiement des allocations familiales et encourageant d'autres mesures de prévoyance sociale dans l'agriculture et la viticulture (Charte sociale agricole)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1f50c7db-2281-4a28-85c1-ba69fc0222d4/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c0b4fa47-2deb-4b9e-aec1-0670b8afe5d2/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20261"
 format: "portal-html"
 ---
@@ -193,11 +193,7 @@ décrète
 
 ###### Art. 25 …[^25]
 
-###### Art. 26[^26]
-
-<sup>1</sup> Les infractions aux dispositions de droit fédéral ou cantonal en matière d'assurances et de prestations sociales sont réprimées, selon leur nature ou leur gravité, par l'autorité préfectorale ou judiciaire dans les limites de ses compétences.
-
-<sup>2</sup> La loi sur la répression des contraventions ou le Code de procédure pénale est applicable.
+###### Art. 26 …[^26]
 
 ###### Art. 27[^27]
 
