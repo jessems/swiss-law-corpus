@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.201"
 title: "Règlement concernant la protection des végétaux"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/58191/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/58193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11007"
 format: "pdf"
 ---
@@ -19,12 +19,11 @@ concernant la protection des végétaux
 
 Etat au
 er
-1 juillet 2009
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 20, 22 et 23 de la loi sur la promotion de l'agriculture, du 23 juin
-1)
-1997 ;
+19971);
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
 arrête:
@@ -42,12 +41,12 @@ Voies de droit
 
 Art. 2
 Les décisions de l'office phytosanitaire peuvent faire l'objet d'un
-recours au Département de l'économie, puis au Tribunal administratif,
+recours au Département de l'économie, puis au Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
 du 27 juin 19794).
 2
-Les arrêts rendus par le Tribunal administratif en matière d'indemnités (art. 6
-à 9) sont sans appel.
+Les arrêts rendus par le Tribunal cantonal en matière d'indemnités (art. 6 à 9)
+sont sans appel.
 
 3)
 
@@ -56,9 +55,11 @@ Les arrêts rendus par le Tribunal administratif en matière d'indemnités (art.
 CHAPITRE 2
 Lutte contre les maladies et les ravageurs présentant un danger
 général pour les végétaux
+1
+
 Compétence
 
-Art. 3 1Les mesures prescrites par le droit fédéral en vue de protéger les
+Art. 3 Les mesures prescrites par le droit fédéral en vue de protéger les
 cultures contre les maladies et les ravageurs présentant un danger général
 sont du ressort de l'office phytosanitaire.
 2
@@ -70,7 +71,6 @@ détection
 
 Art. 4 1L'office phytosanitaire est habilité à prendre toutes les mesures utiles
 prescrites par le droit fédéral pour détecter une contamination ou une
-
 o
 
 FO 1997 N 98
@@ -79,7 +79,9 @@ RSN 910.1
 2)
 Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 4)
 RSN 152.130
 5)
@@ -117,7 +119,7 @@ tard un an après l'exécution de la mesure en cause.
 
 b) instruction
 
-Art. 7 1Dès qu'il est saisi de la demande, l'office phytosanitaire procède aux
+Art. 7 Dès qu'il est saisi de la demande, l'office phytosanitaire procède aux
 investigations nécessaires.
 2
 Il requiert au besoin l'avis d'un expert.
@@ -130,6 +132,8 @@ fédérales.
 d) frais
 
 Art. 9 La procédure est gratuite.
+
+1
 
 CHAPITRE 3
 Lutte contre les taupes et les campagnols terrestres
@@ -145,9 +149,12 @@ qui en résultent ne prennent un caractère envahissant ou calamiteux.
 Information et
 surveillance
 
-Art. 11 1L'office phytosanitaire informe les exploitants sur les moyens de lutte
+Art. 11 L'office phytosanitaire informe les exploitants sur les moyens de lutte
 préventive contre le développement des populations de taupes et de
 campagnols terrestres.
+
+1
+
 2
 
 Il surveille l'évolution de ces populations et les moyens mis en œuvre pour les
@@ -192,11 +199,13 @@ respectées.
 
 Frais
 
-Art. 16 1Les frais résultant de la lutte contre les taupes et les campagnols
+Art. 16 Les frais résultant de la lutte contre les taupes et les campagnols
 terrestres sont à la charge des communes.
 2
 Celles-ci peuvent prévoir une participation des propriétaires intéressés jusqu'à
 50% des dépenses engagées.
+
+1
 
 CHAPITRE 4
 Dispositions finales
@@ -208,7 +217,8 @@ a) l'arrêté concernant les frais résultant de la lutte contre les taupes et l
 campagnols terrestres, du 7 septembre 19837);
 b) l'arrêté concernant la lutte contre le pou de San José, le feu bactérien et les
 viroses des arbres fruitiers présentant un danger général, du 11 août
-19828);
+8)
+1982 ;
 c) l'arrêté concernant la destruction des hannetons et des vers blancs, du 3
 avril 19519).
 
