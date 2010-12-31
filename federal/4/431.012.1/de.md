@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20101001-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Erhebungen des Bundes
 431.012.1
 
 (Statistikerhebungsverordnung)1
-vom 30. Juni 1993 (Stand am 1. Oktober 2010)
+vom 30. Juni 1993 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1, 6 Absatz 1 und 10 Absatz 3quinquies des
@@ -34,7 +34,6 @@ Zweck und Geltungsbereich
 
 schen Erhebungen zu beachten sind, und legt in einem Anhang fest, von wem und
 wie welche Erhebung durchgeführt wird.
-
 2 Sie gilt für die Voll-, Teil- und Stichprobeerhebungen des Bundes mit und ohne
 
 Befragungen sowie für die Auswertungen von administrativen Daten.
@@ -78,6 +77,7 @@ Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
 Statistik
 
 2 Das zuständige Departement regelt nötigenfalls die Erhebung und Lieferung der
+
 Daten in technischen Weisungen.
 3 Die Ausnahmen zu Absatz 1 sind im Anhang aufgeführt.
 
@@ -94,7 +94,6 @@ Beizug von privaten Befragungsinstitutionen und Organisationen
 1 Die Erhebungsorgane können private Befragungsinstitute und Organisationen für
 
 die Durchführung der Erhebungen beiziehen.
-
 2 Rechte und Pflichten dieser Institute und Organisationen werden in besonderen
 
 Verträgen geregelt. Bezüglich der Verwendung von personenbezogenen Daten verpflichten die Erhebungsorgane die Institute und Organisationen insbesondere:
@@ -123,8 +122,9 @@ Mitwirkung der Befragten
 
 und öffentlichen Rechts werden zur Teilnahme eingeladen. Die Auskunftspflicht
 richtet sich nach dem Anhang.
+2 Die ausgewählten natürlichen und juristischen Personen werden über den Charak-
 
-2 Die ausgewählten natürlichen und juristischen Personen werden über den Charakter, die Ziele und den Ablauf der Erhebung, die Rechtsgrundlage, die Verwendung
+ter, die Ziele und den Ablauf der Erhebung, die Rechtsgrundlage, die Verwendung
 der Daten, gegebenenfalls den Auftraggeber der Erhebung sowie die vorgesehenen
 Datenschutzmassnahmen orientiert.
 3 Zur Beantwortung von Fragen an eine ausgewählte Person, die aus gesundheit-
@@ -133,7 +133,6 @@ lichen Gründen nicht antworten kann, können geeignete Vertreter hinzugezogen w
 die in Anstalten, Heimen und ähnlichen Kollektivhaushaltungen wohnen und nicht
 selber antworten können, erfolgt die Befragung der Vertreter im Einverständnis mit
 der Leitung.
-
 8
 
 2
@@ -147,7 +146,6 @@ Durchführung von statistischen Erhebungen des Bundes
 4 Namen und Vornamen der nach Absatz 3 befragten Personen werden nicht erho-
 
 ben.
-
 Art. 7
 
 Geheimhaltungs- und Sorgfaltspflicht
@@ -155,8 +153,9 @@ Geheimhaltungs- und Sorgfaltspflicht
 1 Alle mit der Durchführung der Erhebungen betrauten Personen und Amtsstellen
 
 sind verpflichtet, die erhobenen Daten vertraulich zu behandeln.
+2 Sie sorgen dafür, dass die erhobenen Daten an einem sicheren Ort aufbewahrt wer-
 
-2 Sie sorgen dafür, dass die erhobenen Daten an einem sicheren Ort aufbewahrt werden.
+den.
 3 Die
 
 Geheimhaltungs- und Sorgfaltspflicht der privaten Befragungsinstitute und
@@ -168,7 +167,6 @@ Verwendung der Angaben
 1 Die Angaben aus den Erhebungen dürfen nur für statistische Zwecke verwendet
 
 werden. Die Ausnahmen sind im Anhang aufgeführt.
-
 2 Angaben, die nach der Verordnung vom 30. Juni 19939 über das Betriebs- und
 
 Unternehmensregister zur Nachführung dieses Registers notwendig sind, können
@@ -258,8 +256,8 @@ Kostenteilung
 Vorbereitung und Durchführung der Erhebungen, die Auswertung und die Veröffentlichung der Ergebnisse. Die Kantone und Gemeinden tragen je die aus ihrer
 Mitwirkung entstehenden Kosten.
 2 Die Kantone und Gemeinden tragen die Mehrkosten, die durch Zusatzerhebungen
-nach Artikel 4 entstehen. Davon abweichende Regelungen sind im Anhang aufgeführt.
 
+nach Artikel 4 entstehen. Davon abweichende Regelungen sind im Anhang aufgeführt.
 Art. 1314
 
 Posttaxen für eidgenössische Zählungen
@@ -295,7 +293,9 @@ b.
 Sendungen bis 5 kg im Verkehr zwischen den Behörden und Amtsstellen der
 Gemeinden und den von ihnen ernannten Zählkommissionen und Zählern.
 
-2 Die Kantone und Gemeinden können ihre Postauslagen für eidgenössische Zählungen dem BFS in Rechnung stellen.
+2 Die Kantone und Gemeinden können ihre Postauslagen für eidgenössische Zählun-
+
+gen dem BFS in Rechnung stellen.
 
 2. Abschnitt: 15 Stichprobenregister
 Art. 13a16
@@ -305,7 +305,6 @@ Stichprobenregister
 1 Für die Durchführung von Stichprobenerhebungen führt das BFS ein Stichproben-
 
 register.
-
 2 Das Stichprobenregister enthält:
 
 a.
@@ -333,7 +332,6 @@ Weitergabe von Stichproben
 1 Der Inhalt des Stichprobenregisters darf nicht gesamthaft Dritten weitergegeben
 
 werden.
-
 2 Aus dem Stichprobenregister dürfen die für die Befragung notwendigen Daten von
 
 Personen oder Haushalten nur weitergegeben werden für:
@@ -427,7 +425,6 @@ Dienstes zur Standortidentifikation bei Notrufen in unveränderter Form.
 2 Das BFS kann mit den Anbieterinnen von öffentlichen Telefondiensten (Anbiete-
 
 rinnen) vereinbaren, dass sie ihm die Korrespondenzsprache direkt liefern.
-
 3 Es prüft, ob die gelieferten Daten vollständig und aktuell sind.
 4 Es meldet festgestellte Mängel der betreffenden Anbieterin. Diese liefert ihm direkt
 
@@ -461,8 +458,8 @@ Durchführung von statistischen Erhebungen des Bundes
 431.012.1
 
 3 Ändern die Datenformate der Lieferungen an die Grundversorgungskonzessionärin,
-so informieren die Anbieterinnen unverzüglich das BFS.
 
+so informieren die Anbieterinnen unverzüglich das BFS.
 Art. 13g23
 
 Entschädigung für Datenlieferungen
@@ -470,8 +467,8 @@ Entschädigung für Datenlieferungen
 1 Das BFS entschädigt die Grundversorgungskonzessionärin für die tatsächlichen
 
 Kosten der Datenlieferungen, höchstens jedoch mit 8000 Franken pro Jahr.
-
 2 Es entschädigt eine Anbieterin für die tatsächlichen Kosten der Lieferungen der
+
 Korrespondenzsprache, höchstens jedoch mit 2000 Franken pro Jahr.
 
 3. Abschnitt: Schlussbestimmungen24
@@ -676,7 +673,8 @@ Besondere Bestimmungen:
 10
 
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009 (AS 2009 3967). Bereinigt gemäss
-Ziff. II der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
+Ziff. II der V vom 18. Aug. 2010 (AS 2010 3875) und gemäss Ziff. I der V vom
+14. April 2010, in Kraft seit 1. Jan. 2011 (AS 2010 1647).
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -3085,7 +3083,7 @@ Statistik
 50. Statistik der Strassenverkehrsunfälle
 Erhebungsorgan:
 
-Bundesamt für Statistik
+Bundesamt für Strassen
 
 Erhebungsgegenstand:
 
@@ -3115,12 +3113,13 @@ Laufend
 
 Mitwirkende bei der Durchführung:
 
-Bundesamt für Strassen, Kantone,
-Gemeinden
+Kantone, Gemeinden
 
 Besondere Bestimmungen:
 
-–
+Gemäss Verordnung vom
+14. April 2010 über das Strassenverkehrsunfall-Register (SURV;
+SR 741.57)
 
 60
 
@@ -3994,7 +3993,7 @@ Obligatorisch
 
 Zeitpunkt der Erhebung:
 
-−
+
 
 Periodizität der Berichterstattung:
 
