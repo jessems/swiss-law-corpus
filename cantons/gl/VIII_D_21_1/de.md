@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/35086/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/35088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7063"
 format: "pdf"
 ---
@@ -174,9 +174,11 @@ vorangehenden Jahres.
 
 Art. 13
 Gesamtanspruch
-1 Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch
+1
+Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch
 auf die Prämienverbilligung.
-2 Im Weiteren können Personen einen Gesamtanspruch auf Prämienverbilligung geltend machen:
+2
+Im Weiteren können Personen einen Gesamtanspruch auf Prämienverbilligung geltend machen:
 a. für sich und ihre unmündigen Kinder, soweit sie in Erfüllung der gesetzlichen Pflicht deren Prämien für die obligatorische Krankenpflege-Grundversicherung entrichtet haben;
 b. für sich und ihre volljährigen Kinder in Ausbildung, wenn sie in Erfüllung
 der gesetzlichen Unterstützungspflicht den Unterhalt zur Hauptsache
@@ -228,7 +230,7 @@ GS VIII D/21/3
 
 ** Aufgehoben LG 6. Mai 2007
 
-1. 7. 2007– 32
+1. 7. 2010 – 35
 
 5
 
@@ -258,11 +260,11 @@ Art. 21
 Personen, die wirtschaftliche Hilfe beziehen
 Personen, die nicht nur einmalig oder über wenige Monate wirtschaftliche
 Hilfe gestützt auf das Sozialhilfegesetz beziehen, erhalten die vollen Richtprämien.
-Art. 22
+Art. 22*
 Personen, die Ergänzungsleistungen zur AHV/IV beziehen
 Personen, die Ergänzungsleistungen zur AHV/IV beziehen, werden die vollen
-Richtprämien der obligatorischen Krankenpflege-Grundversicherung mit
-diesen Leistungen ausgerichtet.
+kantonalen Durchschnittsprämien der obligatorischen Krankenpflege-Grundversicherung gemäss der jährlichen Verordnung des EDI über die Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der
+Ergänzungsleistungen ausgerichtet.
 
 1) GS VIII D/21/6
 
@@ -306,7 +308,7 @@ stellen.
 4 Der Regierungsrat kann weiteren Personengruppen ein Antragsrecht
 zusprechen.
 
-1. 7. 2007– 32
+1. 7. 2010 – 35
 
 7
 
@@ -329,32 +331,30 @@ dass die ausbezahlte Prämienverbilligung nicht für die Begleichung der Prämie
 werden müssen.
 Art. 30*
 Abtretung, Übergang
-1 Behörden, Angehörige oder Dritte, welche die Prämie der Krankenpflege-
-
-Grundversicherung dem Versicherer bevorschussen, können sich den
+1 Behörden, Angehörige oder Dritte, welche die Prämie der KrankenpflegeGrundversicherung dem Versicherer bevorschussen, können sich den
 Anspruch auf die Prämienverbilligung abtreten lassen.
 2 Hat eine Sozialbehörde aufgrund von Artikel 29 die Prämien anstelle des
 Versicherten direkt dem Versicherer vergütet, so geht der Anspruch auf
 Prämienverbilligung auf diese über.
+
 Art. 31*
 Auszahlung; Gutschrift
-1
-Die anspruchsberechtigte Person kann die Auszahlung der vollen Prämienverbilligung an sich verlangen, wenn sie nachweist, dass sie der Zahlung
-der Prämien bis zum Zeitpunkt des Antrages auf Auszahlung der Prämienverbilligung lückenlos nachgekommen ist. Ein entsprechendes Gesuch ist
-mit den nötigen Belegen bei der zuständigen kantonalen Verwaltungsbehörde einzureichen. Im Regelungsbereich der Artikel 21 und 25 erfolgt
-keine Auszahlung an die anspruchsberechtigten Personen. Der Regierungsrat regelt die Einzelheiten, namentlich bis zu welchem Zeitpunkt die Auszahlung der vollen Prämienverbilligung verlangt werden kann.
-2
-Wird die Auszahlung der vollen Prämienverbilligung nicht verlangt oder
-sind die Voraussetzungen dafür gemäss Absatz 1 nicht erfüllt, so wird die
+1 Dem Anspruch auf Prämienverbilligung kann durch Verrechnung mit den
 
-8
+Kantons- und Gemeindesteuern, durch Auszahlung an den Versicherer oder
+durch Zahlung an den Versicherten entsprochen werden. Der Regierungsrat
+bestimmt das Verfahren.
+2
+Im Falle der Verrechnung kann die anspruchsberechtigte Person die Auszahlung der vollen Prämienverbilligung an sich verlangen, wenn sie nachweist, dass sie der Zahlung der Prämien bis zum Zeitpunkt des Antrages auf
+Auszahlung der Prämienverbilligung lückenlos nachgekommen ist. Ein entsprechendes Gesuch ist mit den nötigen Belegen bei der zuständigen kantonalen Verwaltungsbehörde bis Ende Februar des Bezugsjahres einzureichen. Im Regelungsbereich der Artikel 21 und 25 erfolgt keine Auszahlung
+an die anspruchsberechtigten Personen. Der Regierungsrat regelt die Ein8
 
 EG KVG
 
 VIII D/21/1
 
-Prämienverbilligung mit den geschuldeten Kantons- und Gemeindesteuern
-verrechnet.
+zelheiten, namentlich bis zu welchem Zeitpunkt die Auszahlung der vollen
+Prämienverbilligung verlangt werden kann.
 3 Die Auszahlung eines allfälligen Überschusses erfolgt bargeldlos und an
 eine schweizerische Zahladresse. Der Regierungsrat kann bestimmen, dass
 allfällige Überschüsse unter festgelegten Bedingungen an die Versicherer
@@ -370,23 +370,23 @@ im Umfang des Leistungsobligatoriums aus den Mitteln der Prämienverbilligung zu
 Zahlungen das Rückgriffsrecht auf die Pflichtigen zu.
 Art. 33
 Rückerstattung
-1 Eine zu Unrecht ausgerichtete Prämienverbilligung ist zurückzuerstatten.
-
+1
+Eine zu Unrecht ausgerichtete Prämienverbilligung ist zurückzuerstatten.
 Der Rückerstattungsanspruch verjährt nach einem Jahr seit dem Zeitpunkt,
 in dem die zuständige kantonale Verwaltungsbehörde vom Rückerstattungsanspruch Kenntnis erhalten hat, spätestens nach fünf Jahren seit der
 Ausrichtung der Prämienverbilligung.
 2 Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, besteht kein
 Anspruch auf Vergütungs- oder Verzugszinsen.
 
-IV. Datenerhebung und Datenschutz
-Art. 34
-1 Das zuständige Departement kann statistische Untersuchungen durchführen und die dafür notwendigen Daten erheben. Es kann insbesondere
-Daten zur Überprüfung der Kostenentwicklung, der Wirtschaftlichkeit sowie
-der Qualität, Angemessenheit und Zweckmässigkeit der Leistungen erheben.
-2
-Es kann von den Versicherern und den Leistungserbringern unter Berücksichtigung der massgebenden Gesetzgebung die erforderlichen Daten verlangen.
+IV. Pflegefinanzierung
+1. Pflegeleistungen gemäss Artikel 25a Absatz 1 KVG
+Art. 33 a
+Pflegetaxen
+1 Die Gemeinden können die anrechenbaren Pflegekosten (Pflegetaxen) zur
+Berechnung der Restfinanzierung für die ambulanten oder stationären Pflegeleistungen gemäss Artikel 7 der Verordnung über Leistungen der Krankenpflegeversicherung (KLV) festlegen oder vertraglich regeln. Sie hören die
+betroffenen Leistungserbringer vorher an.
 
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 9
 
@@ -394,7 +394,95 @@ VIII D/21/1
 
 EG KVG
 
-V. Rechtspflege
+2 Als Pflegetaxen sind im stationären Bereich Tagestarife und für den ambu-
+
+lanten Bereich Stundentarife zu verwenden.
+3 Die Pflegetaxen werden periodisch überprüft und bei Bedarf den veränderten Verhältnissen angepasst.
+Art. 33 b
+Finanzierung der stationären Pflegeleistungen
+1
+
+Die Kosten für die stationären Pflegeleistungen gemäss Artikel 7 KLV, die
+auf ärztliche Anordnung hin von Leistungserbringern gemäss Artikel 39
+Absatz 3 KVG erbracht werden, werden finanziert durch:
+a. den, nach dem Pflegebedarf abgestuften Beitrag der Krankenversicherung pro Tag (Art. 7a Abs. 3 KLV);
+b. die Kostenbeteiligung der versicherten Person;
+c. die Wohngemeinde durch die Übernahme der Restkosten.
+2 Die versicherte Person trägt im Rahmen der Kostenbeteiligung gemäss
+Artikel 25a Absatz 5 KVG die Pflegekosten mit.
+3
+Die verbleibenden Restkosten errechnen sich aus der Pflegetaxe gemäss
+Artikel 33 a, von der die Beiträge gemäss Absatz 1 Buchstaben a und b
+abzuziehen sind. Sie sind dem Pflegeheim von der Wohngemeinde direkt zu
+vergüten.
+4
+Die Kostenbeteiligung der versicherten Person ist dem Pflegeheim direkt
+geschuldet.
+5 Bei stationärer Pflege in Pflegeheimen, mit denen die Gemeinde einen
+Vertrag abgeschlossen hat, gelten die Bestimmungen der Absätze 1–3 sinngemäss.
+6 Bei stationärer Pflege in einem ausserkantonalen Pflegeheim gemäss Artikel 39 Absatz 3 KVG sind grundsätzlich die Tarif- respektive Finanzierungsvorgaben des Standortkantons massgebend. Verbleibt die versicherte Person auf eigenen Wunsch im ausserkantonalen Pflegeheim, obwohl ihr ein
+geeigneter Platz in einer innerkantonalen Institution angeboten wurde, kann
+die Wohngemeinde den Gemeindebeitrag an die Pflegeleistungen auf den
+Ansatz gemäss Absatz 3 begrenzen.
+Art. 33 c
+Finanzierung der ambulanten Pflegeleistungen
+1
+
+Die Kosten für die ambulanten Pflegeleistungen gemäss Artikel 7 KLV, die
+auf ärztliche Anordnung hin von Leistungserbringern gemäss Artikel 51 der
+Verordnung über die Krankenversicherung (KVV) mit Leistungsauftrag
+erbracht werden, werden finanziert durch:
+a. den Beitrag der Krankenversicherung pro Stunde (Art. 7a Abs. 1 KLV);
+b. Kostenbeteiligung der versicherten Person;
+c. die Wohngemeinde mit Übernahme allfälliger Restkosten.
+10
+
+EG KVG
+
+VIII D/21/1
+
+2 Die Kostenbeteiligung der Patienten entspricht dem Maximum gemäss
+Artikel 25a Absatz 5 KVG. Die Gemeinde kann für ambulante Pflegeleistungen tiefere Kostenbeteiligungen festlegen.
+3 Allfällige Restkosten errechnen sich aus der ambulanten Pflegetaxe
+gemäss Artikel 33 a, von der die Beiträge gemäss Absatz 1 Buchstaben a
+und b abzuziehen sind. Sie sind dem ambulanten Leistungserbringer von
+der Wohngemeinde direkt zu vergüten.
+4
+Für ambulante Leistungserbringer gemäss den Artikeln 49 oder 51 KVV, die
+über eine Bewilligung gemäss den Artikeln 23 oder 25 des Gesetzes über
+das Gesundheitswesen verfügen und mit denen die Gemeinde einen Vertrag
+abgeschlossen hat, gelten die Bestimmungen von Absatz 1 sinngemäss.
+
+2. Pflegeleistungen der Akut- und Übergangspflege gemäss Artikel 25a
+Absatz 2 KVG
+Art. 33 d
+Kostenanteil Kanton, Verfahren und Kostenermittlung
+1
+
+Der Anteil des Kantons an die anrechenbaren Kosten der Pflegeleistungen
+der Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 KVG beträgt
+55 Prozent.
+2 Der Regierungsrat regelt die Einzelheiten des Verfahrens der Vergütung,
+der Ermittlung von Kosten und Leistungen und erteilt gestützt auf Artikel 2
+Absatz 2 Buchstabe b Leistungsaufträge an ambulante und stationäre Leistungserbringer, die er von einem nachgewiesenen Bedarf abhängig macht.
+
+V. Datenerhebung und Datenschutz
+Art. 34
+1
+Das zuständige Departement kann statistische Untersuchungen durchführen und die dafür notwendigen Daten erheben. Es kann insbesondere
+Daten zur Überprüfung der Kostenentwicklung, der Wirtschaftlichkeit sowie
+der Qualität, Angemessenheit und Zweckmässigkeit der Leistungen erheben.
+2 Es kann von den Versicherern und den Leistungserbringern unter Berücksichtigung der massgebenden Gesetzgebung die erforderlichen Daten verlangen.
+
+1. 7. 2010 – 35
+
+11
+
+VIII D/21/1
+
+EG KVG
+
+VI. Rechtspflege
 Art. 35
 Im Allgemeinen
 Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz richtet
@@ -402,45 +490,43 @@ sich unter Vorbehalt der nachfolgenden Ausnahmen nach dem Verwaltungsrechtspfleg
 Art. 36
 Rechtsmittel gegen Prämienverbilligungsentscheide
 1
-
 Gegen Verfügungen der zuständigen kantonalen Verwaltungsbehörde kann
 binnen 30 Tagen seit Zustellung bei der verfügenden Instanz schriftlich und
 begründet Einsprache erhoben werden. Das Einspracheverfahren ist kostenlos.
 2 Gegen Einspracheentscheide der zuständigen kantonalen Verwaltungsbehörde kann binnen 30 Tagen seit Zustellung beim Verwaltungsgericht
 Beschwerde erhoben werden.
-Art. 37 *
-Verwaltungsgericht als Versicherungsgericht
-1 Das
 
-Verwaltungsgericht beurteilt als kantonales Versicherungsgericht
+Art. 37*
+Verwaltungsgericht als Versicherungsgericht
+1 Das Verwaltungsgericht beurteilt als kantonales Versicherungsgericht
 Streitigkeiten zwischen Krankenversicherern und Versicherten sowie alle
 übrigen Streitigkeiten aus der Anwendung des Bundesgesetzes über die
 Krankenversicherung, soweit dieses hiefür keine andere Behörde vorsieht.
 2 Das Verfahren richtet sich in erster Linie nach den besonderen Verfahrensbestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (Art. 56 ff. ATSG). Subsidiär sind die Bestimmungen des
 Verwaltungsrechtspflegegesetzes anwendbar.
-Art. 37a
-Zivilrichter
-Streitigkeiten aus Zusatzversicherung zur Krankenversicherung beurteilen
-die nach der Zivilprozessordnung des Kantons Glarus vom 6. Mai 2001
-zuständigen Instanzen unter Ausschluss des Vermittlungsverfahrens und im
-Übrigen nach Massgabe von Artikel 85 des Bundesgesetzes betreffend die
-Aufsicht über die privaten Versicherungseinrichtungen (Versicherungsaufsichtsgesetz) vom 23. Juni 1978.
 
-1) GS III G/1
-
-10
-
-EG KVG
-
-VIII D/21/1
-
+Art. 37 a**
+......
 Art. 38
 Kantonales Schiedsgericht
 1 Das Schiedsgericht beurteilt Streitigkeiten zwischen Versicherern und Leis-
 
 tungserbringern sowie über die Ablehnung von Vertrauensärzten (Art. 89
 KVG).
+
+1)
+
+GS III G/1
+** Aufgehoben LG 2. Mai 2010 per 1. Januar 2011
+
+12
+
+VIII D/21/1
+
+EG KVG
+
 2 Das Schiedsgericht besteht aus dem Verwaltungsgerichtspräsidenten als
+
 Vorsitzenden und je zwei Vertretern der Versicherer und der betroffenen
 Leistungserbringer als Schiedsrichter, die im Kanton nicht stimmberechtigt
 sein müssen.
@@ -451,13 +537,10 @@ Beschluss über die Taggelder und Reiseentschädigungen für Behördenund Kommis
 4 Das Verfahren vor dem Schiedsgericht richtet sich, unter Vorbehalt der
 besonderen Bestimmungen des Krankenversicherungsgesetzes (Art. 89
 Abs. 4 und 5 KVG), nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.
-Art. 39
-Strafverfolgung
-Die Strafverfolgung der nach Bundesgesetz mit Strafe bedachten Handlungen (Art. 92– 94 KVG) ist unter Vorbehalt abweichender Bundesvorschriften
-Sache der ordentlichen Untersuchungs- und Strafbehörden nach Massgabe
-der Bestimmungen der Strafprozessordnung2).
+Art. 39**
+......
 
-VI. Schlussbestimmungen
+VII. Schlussbestimmungen
 Art. 40
 Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Einführungsgesetzes wird dasjenige vom 5. Mai
@@ -467,37 +550,53 @@ Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses
 Gesetzes. Er kann es gestaffelt in Kraft setzen.
 Datum des Inkrafttretens: 1. Januar 2007 (Art. 27, 31 und 40 per 1. Januar
-2008)3)
-1)
-
-GS II C/1/2; ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
-
-2) GS III F/1
-3)
-
-B RR vom 19. Dezember 2006 und 27. November 2007
-
-1. 7. 2008 – 33
-
-11
-
-VIII D/21/1
-
-EG KVG
-
+2008)2)
 Änderungen des Einführungsgesetzes
 LG 6. Mai 2007
 
 LG 6. Mai 2007
-LG 4. Mai 2008
-
-12
 
 (SBE 10. Bd. Heft 5 S. 320)
 Art. 5 Abs. 2 und 3, 9 Abs. 3, 30 Abs. 2 in Kraft ab 1. Januar 2008;
 Übergangsbestimmungen s. SBE 10. Bd. Heft 5 S. 322 (Kantonalisierung Sozial- und Vormundschaftswesen)
 (SBE 10. Bd. Heft 5 S. 325)
-Art. 15 Abs. 3 (+), Art. 31 in Kraft ab 1. Januar 2008 (NFA)
+Art. 15 Abs. 3 (+), (31) in Kraft ab 1. Januar 2008 (NFA)
+
+1) GS II C/1/2; ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
+2)
+
+B RR vom 19. Dezember 2006 und 27. November 2007
+** Aufgehoben LG 2. Mai 2010 per 1. Januar 2011
+
+1. 7. 2010 – 35
+
+13
+
+VIII D/21/1
+LG 4. Mai 2008
+
+LG 2. Mai 2010
+
+EG KVG
 (SBE 10. Bd. Heft 7 S. 519)
 Art. 37 Abs. 2, 37a (n) in Kraft ab 1. Januar 2009 (Rechtsweggarantie;
 B über das Inkrafttreten: RR 16. Dezember 2008); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
+(SBE 11. Bd. Heft 5 S. 350)
+Art. 22, 31 Abs. 1 und 2, Titel IV. (n), Titel IV. bis VI. zu V. bis VII.,
+Art. 33 a (n), 33 b (n), 33 c (n), 33 d (n) in Kraft ab 1. Januar 2011;
+
+ergeben sich nachträglich zwingende Bedürfnisse zur
+Anpassung kantonaler Gesetze an die Neuordnung der
+Pflegefinanzierung, die in dieser Vorlage nicht berücksichtigt sind, so wird der Landrat ermächtigt, die Anpassungen
+vorläufig vorzunehmen; solche vorläufigen Anpassungen
+sind der Landsgemeinde zur definitiven Beschlussfassung
+vorzulegen.
+LG 2. Mai 2010
+LG 2. Mai 2010
+
+14
+
+(SBE 11. Bd. Heft 6 S. 407)
+Art. 39 (+) in Kraft ab 1. Januar 2011 (EG StPO)
+(SBE 11. Bd. Heft 6 S. 421)
+Art. 37a (+) in Kraft ab 1. Januar 2011 (EG ZPO)
