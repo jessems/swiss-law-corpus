@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'igiene nella produzione lattiera (OIgPL)"
 short: "OIgPL"
 lang: "it"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20080301-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,19 +16,24 @@ concernente l’igiene nella produzione lattiera
 916.351.021.1
 
 (OIgPL)
-del 23 novembre 2005 (Stato 1° marzo 2008)
+del 23 novembre 2005 (Stato 1° gennaio 2011)
 
 Il Dipartimento federale dell’economia,
-visto l’articolo 2 dell’ordinanza del 23 novembre 20051 concernente la qualità
-del latte;
+visto l’articolo 2 dell’ordinanza del 20 ottobre 20101 sul controllo del latte;
 visto l’articolo 7 capoverso 1 dell’ordinanza del 23 novembre 20052 concernente la
-produzione primaria,3
+produzione primaria;3
 ordina:
 
 Sezione 1: Campo d’applicazione
-Art. 1
-La presente ordinanza si applica alle aziende detentrici di animali che producono
-latte destinato ad essere fornito quale derrata alimentare.
+Art. 14
+La presente ordinanza è applicabile:
+a.
+
+alle aziende detentrici di animali che producono latte destinato a essere fornito quale derrata alimentare;
+
+b.
+
+al trasporto di latte.
 
 Sezione 2: Foraggiamento e tenuta degli animali
 Art. 2
@@ -48,6 +53,24 @@ Art. 3
 Tenuta e cura degli animali
 
 Per la tenuta degli animali fanno stato i seguenti principi:
+RU 2005 6667
+1
+RS 916.351.0
+2
+RS 916.020
+3
+Nuovo testo giusta il n. I dell'O del DFE del 20 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5025).
+4
+Nuovo testo giusta il n. I dell'O del DFE del 20 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5025).
+
+1
+
+916.351.021.1
+
+Agricoltura
+
 a.
 
 il bestiame da latte deve essere tenuto pulito e in buona salute;
@@ -57,20 +80,7 @@ b.
 gli animali affetti o sospettati di essere affetti da una malattia trasmissibile
 all’uomo vanno isolati in modo efficace;
 
-RU 2005 6667
-1
-RS 916.351.0
-2
-RS 916.020
-3
-Nuovo testo giusta il n. I dell'O del DFE del 13 feb. 2008 (RU 2008 567).
-
-1
-
-916.351.021.1
 c.
-
-Agricoltura
 
 è vietata la tenuta di animali da reddito che non siano delle specie bovina,
 equina, ovina e caprina nelle stalle e nelle corti del bestiame da latte.
@@ -93,7 +103,7 @@ Foraggiamento senza insilati
 1 Agli animali in lattazione non si possono somministrare insilati se il latte da essi
 
 prodotto è utilizzato per la fabbricazione di formaggio ai sensi dell’articolo 3
-dell’ordinanza del 7 dicembre 19984 sul sostegno del prezzo del latte. L’allegato 2
+dell’ordinanza del 7 dicembre 19985 sul sostegno del prezzo del latte. L’allegato 2
 numero 1 stabilisce le esigenze per il passaggio al foraggiamento senza insilati.
 2 Gli alimenti per animali di cui all’allegato 2 numero 2 sono vietati o soggetti a
 
@@ -116,25 +126,26 @@ prova di Schalm (++, +++) è considerato difettoso.
 2 Nelle aziende d’estivazione il primo controllo va eseguito al più tardi sette giorni
 
 dopo il carico dell’alpe.
+
+5
+
+2
+
+[RU 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
+2007 1469 all. 4 n. 57. RU 2008 3839 art. 15 n 1]. Vedi ora l'O del 25 giu. 2008
+(RS 916.350.2).
+
+916.351.021.1
+
+Igiene nella produzione lattiera
+
 3 La prova di Schalm può essere sostituita dalla determinazione, per ogni vacca, del
 
 numero di cellule in campioni di mungitura quotidiana dei 4/4, eseguita dalle federazioni d’allevamento, oppure dalla misurazione permanente della conduttività del
 latte di ogni quarto. Se il numero di cellule del latte di una vacca è superiore a
 150 000 o la conduttività del latte di un quarto diverge dalla norma nella misura del
 50 per cento, occorre sottoporre la vacca alla prova di Schalm.
-4 I risultati dei controlli devono essere registrati per scritto e conservati per tre anni.5
-
-4
-5
-
-2
-
-RS 916.350.2
-Nuovo testo giusta il n. I dell'O del DFE del 13 feb. 2008 (RU 2008 567).
-
-916.351.021.1
-
-Igiene nella produzione lattiera
+4 I risultati dei controlli devono essere registrati per scritto e conservati per tre anni.6
 
 Art. 7
 
@@ -142,7 +153,7 @@ Trattamento con medicamenti
 
 1 Per i trattamenti medicamentosi vanno osservate le esigenze dell’ordinanza del
 
-18 agosto 20046 sui medicamenti per uso veterinario.
+18 agosto 20047 sui medicamenti per uso veterinario.
 2 L’obbligo di tenere un registro è retto dagli articoli 25–29 dell’ordinanza del
 
 18 agosto 2004 sui medicamenti per uso veterinario.
@@ -150,20 +161,15 @@ Trattamento con medicamenti
 Sezione 4: Esigenze relative al latte
 Art. 8
 
-Valori di riferimento per il controllo della qualità
+Esigenze d’igiene concernenti il latte8
 
 1 Può essere fornito solo latte di qualità ineccepibile e dalla composizione inalterata
 
 proveniente da animali in buona salute.
-2 Il latte deve soddisfare i seguenti criteri che, salvo per il punto di congelamento,
+2 Il latte deve soddisfare le seguenti esigenze, che tengono conto della dispersione
 
-tengono conto della dispersione dovuta al metodo impiegato:
-a.
-
-Latte vaccino
-
-b.
-
+dovuta al metodo impiegato:9
+a.10 Latte vaccino
 Criterio
 
 Esigenza
@@ -171,14 +177,40 @@ Esigenza
 Numero di germi a 30 °C (al ml)
 Cellule somatiche (al ml)
 Sostanze inibitrici
-Punto di congelamento
 
-< 80 000
-< 350 000
+< 80 000a
+< 350 000b
 non accertabili
-≤ − 0,520 °C
 
-Latte di altre specie animali
+a
+
+Media geometrica mensile dei risultati di analisi di almeno due campioni per ogni
+mese civile
+b Media geometrica mensile dei risultati di analisi di almeno due campioni per ogni
+mese civile
+
+6
+7
+8
+9
+10
+
+Nuovo testo giusta il n. I dell'O del DFE del 13 feb. 2008 (RU 2008 567).
+RS 812.212.27
+Nuovo testo giusta il n. I dell'O del DFE del 20 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5025).
+Nuovo testo giusta il n. I dell'O del DFE del 20 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5025).
+Nuovo testo giusta il n. I dell'O del DFE del 20 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5025).
+
+3
+
+916.351.021.1
+
+Agricoltura
+
+b.11 Latte di altre specie animali
 Criterio
 
 Esigenza
@@ -189,9 +221,12 @@ Numero di germi a 30 °C (al ml)
 latte sia destinato alla fabbricazione di
 prodotti di latte crudo senza
 trattamento termico
-non accertabili. 7
+non accertabili
 
 Sostanze inibitrici
+
+3 In ogni mese di produzione, il latte deve essere analizzato almeno due volte al fine
+di verificare se soddisfa le esigenze di cui al capoverso 2.12
 
 Art. 9
 
@@ -199,23 +234,16 @@ Latte che non soddisfa le esigenze
 
 Se il latte non soddisfa le esigenze di cui all’articolo 8, i laboratori di prova informano l’autorità competente. I produttori devono adottare le necessarie misure di
 risanamento.
-
-6
-7
-
-RS 812.212.27
-Nuovo testo giusta il n. I dell'O del DFE del 13 feb. 2008 (RU 2008 567).
-
-3
-
-916.351.021.1
 Art. 10
-
-Agricoltura
 
 Divieto di fornire il latte
 
 1 È vietata la fornitura di:
+
+11
+12
+
+4
 
 a.
 
@@ -263,8 +291,15 @@ latte di vacche che producono meno di due litri di latte al giorno;
 j.
 
 latte non idoneo per l’utilizzazione prevista;
+Nuovo testo giusta il n. I dell'O del DFE del 13 feb. 2008 (RU 2008 567).
+Introdotto dal n. I dell'O del DFE del 20 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5025).
+
+Igiene nella produzione lattiera
 
 k.
+
+916.351.021.1
 
 latte della premungitura.
 
@@ -275,24 +310,12 @@ contenere sostanze estranee devono essere identificati.
 
 essere utilizzato quale derrata alimentare unicamente secondo le istruzioni di un
 veterinario.
-4 Il colostro ai sensi dell’articolo 66a dell’ordinanza del DFI del 23 novembre 20058
-
-sulle derrate alimentari di origine animale, munto nei cinque giorni dopo il parto,
-può essere commercializzato. Il colostro deve essere separato dal resto del latte e
-consegnato con la relativa designazione. È vietato mescolare il colostro con il latte.
-Le esigenze d’igiene per la produzione lattiera valgono analogamente per il colostro.9
-
-8
-9
-
-4
-
-RS 817.022.108
-Introdotto dal n. I dell'O del DFE del 13 feb. 2008 (RU 2008 567).
-
-Igiene nella produzione lattiera
-
-916.351.021.1
+4 Il colostro ai sensi dell’articolo 66a dell’ordinanza del DFI del 23 novembre
+200513 sulle derrate alimentari di origine animale, munto nei cinque giorni dopo il
+parto, può essere commercializzato. Il colostro deve essere separato dal resto del
+latte e consegnato con la relativa designazione. È vietato mescolare il colostro con il
+latte. Le esigenze d’igiene per la produzione lattiera valgono analogamente per il
+colostro.14
 
 Sezione 5: Produzione del latte
 Art. 11
@@ -327,6 +350,17 @@ rilevare anomalie organolettiche o fisico-chimiche. Il latte che presenta anomal
 organolettiche o fisico-chimiche non può essere utilizzato quale derrata alimentare.
 4 I trattamenti per immersione o per vaporizzazione dei capezzoli sono possibili solo
 se autorizzati dall’Istituto svizzero per gli agenti terapeutici.
+13
+14
+
+RS 817.022.108
+Introdotto dal n. I dell'O del DFE del 13 feb. 2008 (RU 2008 567).
+
+5
+
+916.351.021.1
+
+Agricoltura
 
 Sezione 6: Trattamento e immagazzinamento del latte
 Art. 13
@@ -340,13 +374,7 @@ che influiscono sul numero di cellule è proibita.
 2 Se il latte destinato alla fabbricazione del formaggio è fornito direttamente due
 
 volte al giorno, il produttore e l’addetto alla trasformazione del latte possono convenire che il latte venga filtrato nel caseificio.
-
-5
-
-916.351.021.1
 Art. 14
-
-Agricoltura
 
 Raffreddamento e immagazzinamento del latte
 
@@ -375,7 +403,7 @@ trasporto verso l’azienda di trasformazione.
 diverse per la fabbricazione di formaggi. La temperatura d’immagazzinamento non
 può però oltrepassare i 18 °C. Non appena la temperatura di immagazzinamento
 oltrepassa gli 8 °C la trasformazione deve effettuarsi al più tardi 24 ore dopo
-l’ultima mungitura. La sicurezza alimentare deve essere garantita in ogni momento.10
+l’ultima mungitura. La sicurezza alimentare deve essere garantita in ogni momento.15
 Art. 15
 
 Trasporto del latte
@@ -389,6 +417,16 @@ igienico.
 
 lo stabilimento di destinazione la temperatura del latte non deve superare i 10 °C.
 
+15
+
+6
+
+Nuovo testo giusta il n. I dell'O del DFE del 13 feb. 2008 (RU 2008 567).
+
+Igiene nella produzione lattiera
+
+916.351.021.1
+
 Sezione 7: Pulizia e disinfezione
 Art. 16
 
@@ -397,10 +435,6 @@ Principio
 1 Le superfici dei materiali che entrano in contatto con il latte devono essere:
 
 a.
-
-10
-
-6
 
 rivestite di materiale atossico che non alteri il latte;
 
@@ -416,13 +450,7 @@ d.
 
 facili da pulire e, se necessario, da disinfettare;
 
-Nuovo testo giusta il n. I dell'O del DFE del 13 feb. 2008 (RU 2008 567).
-
-Igiene nella produzione lattiera
-
 e.
-
-916.351.021.1
 
 mantenute in buone condizioni.
 
@@ -472,7 +500,13 @@ Qualità dell’acqua
 
 L’acqua usata per pulire e per risciacquare deve essere di qualità analoga all’acqua
 potabile.
+
+7
+
+916.351.021.1
 Art. 20
+
+Agricoltura
 
 Accessori per la pulizia
 
@@ -482,23 +516,13 @@ bili dal profilo igienico. È vietato l’uso di stracci e panni.
 2 Gli accessori utilizzati per pulire le attrezzature per il latte non possono essere
 destinati ad altri scopi.
 
-Art. 2111
+Art. 2116
 
 Manutenzione
 
 I produttori devono provvedere al funzionamento ineccepibile dell’impianto per la
 mungitura. La manutenzione dell’impianto di mungitura deve essere svolta da un
 esperto almeno una volta all’anno, e, se si tratta di un’azienda di estivazione, almeno
-11
-
-Nuovo testo giusta il n. I dell'O del DFE del 13 feb. 2008 (RU 2008 567).
-
-7
-
-916.351.021.1
-
-Agricoltura
-
 una volta ogni due anni, conformemente a norme internazionalmente riconosciute.
 Le schede relative alla manutenzione vanno conservate per tre anni.
 
@@ -534,15 +558,22 @@ Magazzini per il latte
 
 I locali destinati all’immagazzinamento del latte che non viene fornito due volte al
 giorno devono soddisfare le seguenti esigenze:
+a.
+
+16
 
 8
-
-a.
 
 essere separati dalla stalla del bestiame da latte e dal locale di mungitura. In
 caso di accesso diretto alla stalla, la porta deve chiudersi automaticamente.
 Sono inoltre necessari una soglia o una griglia nonché uno scolo lungo la
 stalla e una porta separata per uscire all’aperto;
+
+Nuovo testo giusta il n. I dell'O del DFE del 13 feb. 2008 (RU 2008 567).
+
+Igiene nella produzione lattiera
+
+916.351.021.1
 
 b.
 
@@ -572,10 +603,6 @@ g.
 non devono esservi installate pompe a vuoto lubrificate; altri tipi di pompa a
 vuoto devono evacuare l’aria di scarico verso l’esterno;
 
-Igiene nella produzione lattiera
-
-916.351.021.1
-
 h.
 
 disporre di uno spiazzo antistante solido e pulito;
@@ -599,7 +626,7 @@ Art. 26
 
 Diritto previdente: abrogazione
 
-L’ordinanza del DFE del 13 aprile 199912 sull’assicurazione della qualità nella
+L’ordinanza del DFE del 13 aprile 199917 sull’assicurazione della qualità nella
 produzione lattiera è abrogata.
 Art. 27
 
@@ -607,7 +634,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-12
+17
 
 [RU 1999 1930, 2000 2707, 2003 343, 2004 4093]
 
@@ -677,7 +704,7 @@ cipolle,
 
 –
 
-alimenti che non soddisfano i requisiti dell’ordinanza del 10 giugno 199913
+alimenti che non soddisfano i requisiti dell’ordinanza del 10 giugno 199918
 sul libro dei prodotti destinati all’alimentazione degli animali,
 
 –
@@ -686,7 +713,7 @@ alimenti composti non destinati al bestiame da latte.
 
 2 Alimenti per animali ammessi in quantità limitate
 
-13
+18
 
 10
 
@@ -812,7 +839,8 @@ occorre adottare i necessari provvedimenti per evitare che il latte venga contam
 
 –
 
-Gli alimenti per animali sottoposti a processi di conservazione mediante fermentazione lattica, i cereali e le leguminose a granelli nonché il foraggio
+Gli alimenti per animali sottoposti a processi di conservazione mediante
+fermentazione lattica, i cereali e le leguminose a granelli nonché il foraggio
 grezzo addizionato di sostanze ausiliarie sono equiparati agli insilati se contengono acqua per oltre il 18 per cento del peso.
 
 2 Alimenti per animali vietati o il cui impiego è soggetto a restrizioni
