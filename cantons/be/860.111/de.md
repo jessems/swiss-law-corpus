@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/102075/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/102091/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -127,48 +127,50 @@ Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richt
 bezogen werden.]) der Schweizerischen Konferenz für Sozialhilfe in der Fassung der vierten überarbeiteten
 Ausgabe vom April 2005 mit den Ergänzungen 12/05, 12/07 und 12/08 sind verbindlich, soweit das
 Sozialhilfegesetz und diese Verordnung keine andere Regelung vorsehen.
-Art. 8a [Fassung vom 17. 1. 2007]
+Art. 8a [Fassung vom 27. 10. 2010]
 Integrationszulagen
 1 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und
 
-nicht erwerbstätig ist, hat Anspruch auf eine Integrationszulage von
+nicht erwerbstätig ist, hat Anspruch auf eine minimale Integrationszulage (MIZ) von 100 Franken pro
+Monat, wenn sie nachweislich nicht in der Lage ist, eine Eigenleistung zu erbringen.
+2 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und
+
+nicht erwerbstätig ist, hat Anspruch auf eine Integrationszulage für Nicht-Erwerbstätige (IZU) von
 a
-
-100 Franken pro Monat, wenn sie nicht in der Lage ist, eine Eigenleistung zu erbringen (minimale
-Integrationszulage, MIZ),
-
-b
 
 100 Franken pro Monat, wenn sie sich nachweislich angemessen um ihre soziale und berufliche
 Integration bemüht oder im Rahmen einer Ehe oder einer Partnerschaft Betreuungsaufgaben
-übernimmt (Integrationszulage für Nicht-Erwerbstätige, IZU),
+übernimmt,
 
-c
+b
 
 200 bis 300 Franken pro Monat, wenn sie als Alleinerziehende ein Kind unter vier Jahren,
 mehrere Kinder oder ein Kind mit einer Behinderung über vier Jahre betreut und wenn sie wegen
 ihrer Betreuungsaufgaben keiner Erwerbstätigkeit nachgehen kann,
 
-d
+c
 
-150 bis 300 Franken pro Monat je nach Pensum oder Bedeutung der Leistung, wenn sie eine
+300 Franken pro Monat, wenn sie eine anerkannte Ausbildung auf Sekundar- oder Tertiärstufe
+absolviert.
+
+3 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat, aber
+
+unter 25 Jahre alt und nicht erwerbstätig ist, hat Anspruch auf eine IZU von 150 Franken pro Monat, wenn
+sie mit einem Pensum von mindestens 50 Prozent eine Integrationsleistung gemäss Kapitel C.2 der
+SKOS-Richtlinien erbringt.
+4 Jede bedürftige Person, welche mindestens 25 Jahre alt und nicht erwerbstätig ist, hat Anspruch auf
+
+eine IZU von 150 bis 300 Franken pro Monat je nach Pensum und Bedeutung der Leistung, wenn sie eine
 Integrationsleistung gemäss Kapitel C.2 der SKOS-Richtlinien erbringt.
+Art. 8b [Fassung vom 27. 10. 2010]
+Berücksichtigung von MIZ und IZU
+1 Sind die Voraussetzungen für eine Integrationszulage nach Artikel 8a erfüllt, werden die
 
-2 Sofern die Voraussetzungen von Absatz 1 gegeben sind, werden die Integrationszulagen bei der
+Integrationszulagen bei der Berechnung, ob eine Bedürftigkeit vorliegt, als anrechenbarer Aufwand
+berücksichtigt.
+2 Sind die Voraussetzungen mehrerer Integrationszulagen erfüllt, wird die höchste berücksichtigt.
+3 ... [Aufgehoben am 27. 10. 2010]
 
-Berechnung, ob eine Bedürftigkeit vorliegt, als anrechenbarer Aufwand berücksichtigt.
-Art. 8b [Eingefügt am 21. 9. 2005]
-Kürzung
-1 Der Sozialdienst entscheidet in der Regel innerhalb von drei Monaten, in begründeten Ausnahmefällen
-
-spätestens sechs Monate nach Beginn der Ausrichtung wirtschaftlicher Hilfe, ob die Voraussetzungen zur
-Gewährung einer Integrationszulage erfüllt sind.
-2 Er kürzt den Grundbedarf für den Lebensunterhalt, wenn die Voraussetzungen für die Gewährung einer
-
-Integrationszulage (MIZ oder IZU) nicht gegeben sind.
-3 Die Kürzung darf nur die fehlbare Person betreffen. Für Kinder bis zum Abschluss der Schulpflicht darf
-
-die wirtschaftliche Hilfe nicht gekürzt werden.
 Art. 8c [Eingefügt am 21. 9. 2005]
 Überprüfung der Voraussetzungen
 1 Die Voraussetzungen für die Gewährung einer Integrationszulage sind auf Gesuch hin, nach jeweils
@@ -186,7 +188,7 @@ eine Erwerbstätigkeit ausübt, aufnimmt oder ausweitet, hat Anspruch auf Anrech
 auf ihrem Erwerbseinkommen. [Fassung vom 17. 1. 2007]
 2 Personen, die in einem Ausbildungsverhältnis stehen, haben an Stelle eines Einkommensfreibetrags
 
-Anspruch auf eine Integrationszulage gemäss Artikel 8a Buchstabe d. [Fassung vom 21. 9. 2005]
+Anspruch auf eine Integrationszulage gemäss Artikel 8a Absatz 2 Buchstabe c. [Fassung vom 27. 10. 2010]
 3 Der Einkommensfreibetrag wird bei der Berechnung, ob eine Bedürftigkeit vorliegt, als Abzug vom
 
 anrechenbaren Einkommen berücksichtigt. [Eingefügt am 17. 1. 2007]
@@ -196,11 +198,22 @@ Art. 8e [Eingefügt am 21. 9. 2005]
 
 steigt bis zu einem Beschäftigungsgrad von 100 Prozent je weitere 10 Prozent Arbeitspensum um jeweils
 50 Franken bis auf 600 Franken pro Monat.
-2 Wenn die massgebende Erwerbsaufnahme vor Beginn der Ausrichtung der wirtschaftlichen Hilfe erfolgt
+2 Er beträgt bis zu einem Beschäftigungsgrad von 20 Prozent 200 Franken pro Monat und steigt je weitere
 
-ist, beträgt der Freibetrag bis zu einem Beschäftigungsgrad von 20 Prozent 200 Franken pro Monat und
-steigt bis zu einem Beschäftigungsgrad von 100 Prozent je weitere 10 Prozent um jeweils 25 Franken bis
-auf 400 Franken pro Monat.
+zehn Prozent um jeweils 25 Franken bis auf höchstens 400 Franken pro Monat, wenn [Absatz 2 Fassung
+vom 27. 10. 2010]
+
+a
+
+die massgebende Erwerbsaufnahme vor Beginn der Ausrichtung der wirtschaftlichen Hilfe erfolgt
+ist, oder
+
+b
+
+die anspruchsberechtigte Person die obligatorische Schulzeit oder das 16. Lebensjahr vollendet
+hat, unter 25 Jahre alt ist und keine Betreuungsaufgaben für unter ihrer Sorge stehende Kinder
+wahrnimmt.
+
 3 Bei Alleinerziehenden mit einem oder mehreren Kindern unter 16 Jahren liegt der Einkommensfreibetrag
 
 jeweils 100 Franken höher.
@@ -208,12 +221,12 @@ jeweils 100 Franken höher.
 
 Einkommensfreibetrag auf 200 bis 400 Franken pro Monat, entsprechend dem Beschäftigungsgrad,
 beschränkt.
+
 Art. 8f [Eingefügt am 21. 9. 2005]
 Höchstgrenze
 Integrationszulagen und Einkommensfreibeträge dürfen pro Haushalt bis zu fünf Personen 850 Franken
 und pro Haushalt mit sechs und mehr Personen 1000 Franken pro Monat nicht übersteigen.
 Art. 8g [Eingefügt am 21. 9. 2005]
-
 Zumutbare Arbeit
 1 Erwerbslose Personen, die wirtschaftliche Hilfe beanspruchen, sind verpflichtet, im Rahmen der
 
@@ -262,6 +275,7 @@ Aufenthaltsgemeinde
 1 Als Aufenthaltsgemeinde gemäss Artikel 46 Absatz 2 SHG [BSG 860.1] zuständig ist diejenige
 
 Gemeinde, in der die Bedürftigkeit aufgetreten ist.
+
 2 Die Zuständigkeit der Aufenthaltsgemeinde bleibt bestehen, bis ein Wohnsitz oder neuer Aufenthalt
 
 begründet wird oder bis die Wohnsitzgemeinde Hilfe zu gewähren imstande ist. Die Unterbringung in einer
@@ -270,7 +284,6 @@ Anstalt, in einem Heim oder in einem Spital begründet keinen neuen Aufenthalt.
 
 Massnahmenvollzugsanstalt keinen Aufenthalt im Sinne von Artikel 46 Absatz 2 SHG.
 Art. 13
-
 Vollzug ZUG
 1. Unterstützung
 Die wirtschaftliche Hilfe gemäss Artikel 30ff. SHG [BSG 860.1] gilt als Unterstützung im Sinne des ZUG.
@@ -323,13 +336,13 @@ burgerlichen Sozialhilfe nach vorgängiger Mahnung entziehen.
 2 Die Folgen des Entzugs sind die gleichen wie beim Rücktritt.
 
 Art. 20 [Fassung vom 21. 9. 2005]
+
 Burgergutsbeiträge
 1. Beitrags- und Bemessungsperiode
 1 Das SOA setzt die Burgergutsbeiträge jeweils für eine vierjährige Beitragsperiode fest.
 2 Die Bemessungsperiode umfasst jeweils das dritte bis und mit dem sechsten Jahr vor Beginn der
 
 Beitragsperiode.
-
 Art. 21 [Fassung vom 21. 9. 2005]
 2. Höhe der Beiträge
 1 Massgebend für die Festsetzung der Beiträge sind das durchschnittliche steuerbare Einkommen und
@@ -382,13 +395,13 @@ Beiträgen abgegolten.
 Staatsbeitragsgesetzes vom 16. September 1992 [BSG 641.1] (StBG) und der Staatsbeitragsverordnung
 vom 23. März 1994 [BSG 641.111] (StBV).
 Art. 26 [Fassung vom 21. 9. 2005]
+
 Ausgabenbefugnisse
 1 Die Bau- und Investitionsbeiträge des Kantons werden vom Regierungsrat bewilligt.
 2 Die GEF bewilligt die Bau- und Investitionsbeiträge des Kantons im Rahmen der ihr gemäss Artikel 152
 
 der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistungen (FLV [BSG
 621.1]) übertragenen Ausgabenbefugnisse.
-
 3 Sie bewilligt die Betriebsbeiträge des Kantons.
 4 Die Beiträge der Gemeinden werden von dem für die Bewilligung der Ausgabe zuständigen
 
@@ -447,6 +460,7 @@ Art. 32
 1 Die Beiträge des Kantons an die Leistungserbringer im Bereich der institutionellen Sozialhilfe sind
 
 lastenausgleichsberechtigt im Rahmen der vorstehenden Bestimmungen über die Leistungsabgeltung
+
 (Artikel 25ff.).
 2 Als lastenausgleichsberechtigte Aufwendungen für weitere Massnahmen gelten die Aufwendungen für
 
@@ -455,7 +469,6 @@ SHG.
 3 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die
 
 Aufwendungen im Rahmen der kantonalen Sozialhilfezuständigkeit gemäss Artikel 46 Absatz 4 SHG,
-
 abzüglich allfälliger Kostenvergütungen Dritter.
 4.2 Aufwand der Gemeinden
 Art. 33
@@ -521,23 +534,23 @@ Besoldungs- und Weiterbildungsaufwendungen
 
 Besoldung des Administrativpersonals der Sozialdienste werden mit Pauschalbeträgen in den
 Lastenausgleich einbezogen.
-2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 178 300 Franken [Fassung vom 27. 4. 2010] .
+2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 181 500 Franken [Fassung vom 1. 3. 2011] .
 
-Für das Fachpersonal in berufsbegleitender Ausbildung wird die Pauschale um 22 200 Franken [Fassung
-vom 18. 1. 2010] gekürzt.
+Für das Fachpersonal in berufsbegleitender Ausbildung wird die Pauschale um 22 600 Franken [Fassung
+vom 1. 3. 2011] gekürzt.
 3 Die GEF setzt die Pauschalen jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
 
 Kantonspersonal beschlossenen Anpassung der Gehälter neu fest. [Fassung vom 21. 9. 2005]
 4 Die Pauschale deckt die Besoldungs- und Weiterbildungsaufwendungen für die Fachpersonalstelle
 
 sowie die Besoldungsaufwendungen für das dem Fachpersonal zugeordnete Administrativpersonal ab.
+
 [Fassung vom 21. 9. 2005]
 5 Zusätzlich zu den Pauschalen sind die effektiv ausgerichteten Kinder- und Betreuungszulagen des
 
 Fachpersonals lastenausgleichsberechtigt.
 Art. 35
 Praktikantinnen und Praktikanten
-
 Lastenausgleichsberechtigt sind auch die effektiven Besoldungsaufwendungen für Personen, welche in
 einer Fachausbildung im Sozialbereich stehen und bei einem Sozialdienst ein Praktikum absolvieren.
 Art. 36
@@ -548,7 +561,16 @@ Fachpersonal
 Fachhochschule, Höheren Fachschule oder Fachschule verfügen, sowie Personen, die eine solche
 Ausbildung berufsbegleitend absolvieren. Dem Fachpersonal eines Sozialdienstes gleichgestellt ist das
 Fachpersonal eines Vormundschaftsdienstes.
-2 Ebenfalls als Fachpersonal gelten Personen ohne die erforderliche Fachausbildung, welche
+2 In begründeten Einzelfällen gelten auch Personen, welche eine andere Ausbildung auf Tertiärstufe mit
+
+einem klaren inhaltlichen Bezug zu sozialer Arbeit abgeschlossen haben, als Fachpersonen, wenn die
+Ausbildung vom SOA als gleichwertig anerkannt wird. Das SOA kann die Anerkennung mit Auflagen zur
+Weiterbildung verbinden. [Fassung vom 27. 10. 2010]
+3 Als Beurteilungskriterien gelten insbesondere Kenntnisse in der Methodik Sozialer Arbeit, im Sozialhilfe-,
+
+Sozialversicherungs-, Erwachsenen- und Kindesschutzrecht sowie absolvierte Ausbildungspraktika.
+[Fassung vom 27. 10. 2010]
+4 Ebenfalls als Fachpersonal gelten Personen ohne die erforderliche Fachausbildung, welche
 
 a
 
@@ -561,7 +583,7 @@ erfolgreiche praktische Tätigkeit in Beratung und Betreuung in einem Sozialdien
 mindestens 120 Lektionen fachliche Weiterbildung ausweisen können.
 
 Wer die Bedingungen von Buchstabe b erst nach dem 1. Januar 2005 erfüllt, wird nicht als Fachpersonal
-anerkannt.
+anerkannt. [Absatz 4 entspricht dem bisherigen Absatz 2]
 Art. 37
 Leitendes Personal
 1 Die Besoldungs- und Weiterbildungsaufwendungen der Gemeinden für das leitende Personal der
@@ -592,27 +614,24 @@ massgeblichen Stellenplanes vornehmen.
 
 genügend Administrativpersonal zugeordnet ist. Pro Stelle Fachpersonal werden mindestens 50
 Stellenprozente Administrativpersonal im Sozialdienst vorausgesetzt. [Fassung vom 4. 3. 2009]
+
 Art. 39
 ... [Aufgehoben am 20. 10. 2004]
-Art. 40
+Art. 40 [Fassung vom 27. 10. 2010]
 Streichung oder Kürzung der Pauschalen
-Die Pauschalen werden gestrichen oder gekürzt, sofern
+1 Die Pauschalen werden entsprechend dem Besoldungskostenanteil für das Fachpersonal oder für das
+
+Administrativpersonal in der Pauschale gekürzt, sofern die bewilligten oder die zugeordneten Stellen nicht
+oder nicht vollständig besetzt sind. Die Kürzungen erfolgen im Umfang der unbesetzten Stellenprozente.
+2 Die Pauschalen können weiter gekürzt werden, wenn
+
 a
 
-die bewilligten Stellen nicht besetzt sind,
+das Fachpersonal die erforderliche Qualifikation nicht aufweist oder
 
 b
 
-das Fachpersonal die erforderliche Qualifikation nicht aufweist,
-
-c
-
-die Stellen durch Drittmittel finanziert sind,
-
-d
-
-pro Fachpersonalstelle im Sozialdienst weniger als 50 Stellenprozente zugeordnetes
-Administrativpersonal beschäftigt wird. [Eingefügt am 4. 3. 2009]
+die Stellen durch Drittmittel finanziert werden.
 
 Art. 41
 Übrige Aufwendungen
@@ -640,21 +659,27 @@ Abrechnung mit dem Sozialamt
 1 Jede Gemeinde rechnet mit dem SOA den lastenausgleichsberechtigten Aufwand separat ab.
 2 Gemeinden mit einem gemeinsamen Sozialdienst können die Sitzgemeinde oder die Trägerschaft des
 
-Sozialdienstes als zuständig erklären, um die Aufwendungen für die individuelle Sozialhilfe, den
-lastenausgleichsberechtigten Besoldungsaufwand und die Aufwendungen gemäss besonderer
-Gesetzgebung für alle angeschlossenen Gemeinden mit dem SOA abzurechnen.
-3 Ist die Trägerschaft des Sozialdienstes ein Verein, haften die Mitgliedsgemeinden gegenüber der GEF
-
-für Verbindlichkeiten des Vereins aus der Lastenausgleichsabrechnung.
-4 Für die Abrechnung der Aufwendungen regionaler institutioneller Leistungsangebote haben die
+Sozialdienstes für allein zuständig erklären, um die Aufwendungen für die individuelle Sozialhilfe, den
+lastenausgleichsberechtigten Besoldungsaufwand oder Aufwendungen gemäss besonderer
+Gesetzgebung für alle angeschlossenen Gemeinden mit dem SOA abzurechnen. Wird die Sitzgemeinde
+oder die Trägerschaft des Sozialdienstes für die Abrechnung bestimmter Aufwendungen für allein
+zuständig erklärt, so werden die entsprechenden Aufwendungen ausschliesslich von der Sitzgemeinde
+oder der Trägerschaft abgerechnet. [Fassung vom 27. 10. 2010]
+3 Für die Abrechnung der Aufwendungen regionaler institutioneller Leistungsangebote haben die
 
 beteiligten Gemeinden in ihrem Gesuch um Ermächtigung eine einzige Abrechnungsstelle zu bezeichnen.
 Gemeinsame Abrechnungsstelle ist in der Regel die Sitzgemeinde der Trägerschaft des
 Leistungsangebotes. Sofern die beteiligten Gemeinden einen gemeinsamen Sozialdienst führen, kann die
 Abrechnung der Trägerschaft des Sozialdienstes übertragen werden, sofern die Aufgaben der beteiligten
-Organe klar geregelt sind.
+Organe klar geregelt sind. [Absatz 3 entspricht dem bisherigen Absatz 4]
+4 Ist die Trägerschaft des Sozialdienstes ein Verein, haften die Mitgliedsgemeinden gegenüber der GEF
+
+für Verbindlichkeiten des Vereins aus der Lastenausgleichsabrechnung. [Absatz 4 entspricht dem bisherigen
+Absatz 3]
+
 Art. 43
 Rechnungsführung
+
 1 Aufwand und Ertrag der Gemeinden im Bereich der Sozialhilfe werden nach den Weisungen des Amtes
 
 für Gemeinden und Raumordnung (AGR) über den Finanzhaushalt der Gemeinden einheitlich verbucht.
@@ -671,7 +696,6 @@ Abrechnung des Lastenausgleichs sowie für die Abfassung der Berichte an eidgen�
 2 Das SOA kann von den Gemeinden Budgets der Sozialhilfeaufwendungen und Halbjahresabschlüsse
 
 einfordern.
-
 3 Das SOA stellt den Gemeinden die nötigen Erhebungsbogen unentgeltlich zur Verfügung.
 4 Sozialhilfeaufwendungen von Gemeinden, welche ihre statistischen Angaben trotz Mahnung nicht
 
@@ -717,7 +741,9 @@ Art. 48
 Änderung eines Erlasses
 Die Verordnung vom 12. Mai 1999 über die staatlichen Schulheime und die Kantonale Sprachheilschule
 Münchenbuchsee [Aufgehoben durch V vom 8. 2. 2006 über die kantonalen Schulheime und die Kantonale
+
 Sprachheilschule Münchenbuchsee, BSG 862.61] (Schulheimverordnung, SHV) wird wie folgt geändert:
+
 Art. 49
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -727,7 +753,6 @@ Fürsorgebehörden (Ärztlicher Fürsorgetarif, AFT),
 Bedürftiger (ZUG-Verordnung, ZUGV),
 3. Verordnung vom 20. September 2000 über die Bemessung der fürsorgerechtlichen
 Unterstützung (Bemessungsverordnung, BemV),
-
 4. Verordnung vom 27. Oktober 1999 über die Zulassung von Besoldungskosten zur
 Lastenverteilung,
 5. Verordnung vom 23. Mai 1958 über die Hilfsstellen für kriegsgeschädigte Auslandschweizer und
@@ -766,6 +791,7 @@ Fassung festgesetzten Ansätzen für die Periode 2002-2005 erhoben.
 15.1.2007 V
 BAG 07–25, in Kraft am 1. 1. 2007
 17.1.2007 V
+
 BAG 07–26, in Kraft am 1. 4. 2007
 17.10.2007 V
 Kantonale Krankenversicherungsverordnung, BAG 07–106 (II.), in Kraft am 1. 1. 2008
@@ -777,7 +803,6 @@ BAG 08–68, in Kraft am 1. 7. 2008
 Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die sich seit mehr als sieben Jahren
 in der Schweiz aufhalten, von der Bemessung nach den Richtlinien gemäss Artikel 11 Absatz 1 zur
 ordentlichen Bemessung nach Artikel 8 ff. der Sozialhilfeverordnung erfolgt gestaffelt:
-
 a
 
 bis spätestens 31. Dezember 2008 für vorläufig Aufgenommene, die bis am 31. Dezember 1997
@@ -803,3 +828,7 @@ zum Ausländer- und zum Asylgesetz, BAG 09–123 (Art. 16), in Kraft am 1. 1. 20
 BAG 10–18, in Kraft am 1. 1. 2010
 27.4.2010 V
 BAG 10–37, in Kraft am 1. 1. 2010
+27.10.2010 V
+BAG 10–100, in Kraft am 1. 1. 2011
+1.3.2011 V
+BAG 11–26, in Kraft am 1. 1. 2011
