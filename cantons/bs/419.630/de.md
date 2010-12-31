@@ -1,267 +1,163 @@
 ---
 jurisdiction: "BS"
 number: "419.630"
-title: "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik"
+title: "Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik"
 lang: "de"
-version: "2010-06-24"
-source: "https://www.lexfind.ch/tolv/20735/de"
+version: "2011-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/419.630/versions/3501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4750"
-format: "pdf"
+format: "lexwork"
 ---
 
-Sonderpädagogik: Interkant. Vereinbarung
-
 419.630
 
-Grossratsbeschluss
-CS 2010-071
-betreffend
-Beitritt zur Interkantonalen Vereinbarung über
-die Zusammenarbeit im Bereich der Sonderpädagogik
-Vom 5. Mai 2010
-Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in
-den Ratschlag des Regierungsrates Nr. 09.2064.01/10.0413.01 vom
-15. Dezember 2009 sowie in den Bericht der Bildungs- und Kulturkommission Nr. 09.2064.02/10.0413.02 vom 24. März 2010, beschliesst:
-Der Grosse Rat genehmigt den Beitritt des Kantons Basel-Stadt zur
-Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich
-der Sonderpädagogik.
-Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum
-und wird nach Eintritt der Rechtskraft sofort wirksam.1)
-
-CS
-Interkantonale
-2010-072
-Vereinbarung über die Zusammenarbeit
-
-im Bereich der Sonderpädagogik
-Vom 25. Oktober 2007
-
-I. Zweck und Grundsätze der Vereinbarung
-Art. 1
-
-Zweck
-
-Die Vereinbarungskantone arbeiten im Bereich der Sonderpädagogik zusammen mit dem Ziel, den in der Bundesverfassung der Schweizerischen Eidgenossenschaft2), in der Interkantonalen Vereinbarung
-über die Harmonisierung der obligatorischen Schule3) und im Bundesgesetz über die Beseitigung von Benachteiligungen von Menschen mit
-Behinderungen4) statuierten Verpflichtungen nachzukommen. Insbesondere
-a) legen sie das Grundangebot fest, welches die Bildung und Betreuung von Kindern und Jugendlichen mit besonderem Bildungsbedarf garantiert,
-b) fördern sie die Integration dieser Kinder und Jugendlichen in der
-Regelschule,
-c) verpflichten sie sich zur Anwendung gemeinsamer Instrumente.
-1)
-
-Wirksam seit 24. 6. 2010.
-SR 101.
-3)
-Erlasssammlung der EDK, Ziffer 1.2.
-4)
-SR 151.3.
-2)
-
-1
-1. 10. 2010 85
-
-419.630
-Art. 2
-
-Schulgeld / Schulabkommen / Anerkennungsabkommen
-
-Grundsätze
-
-Die Bildung im Bereich der Sonderpädagogik basiert auf folgenden
-Grundsätzen:
-a) die Sonderpädagogik ist Teil des öffentlichen Bildungsauftrages;
-b) integrative Lösungen sind separierenden Lösungen vorzuziehen,
-unter Beachtung des Wohles und der Entwicklungsmöglichkeiten
-des Kindes oder des Jugendlichen sowie unter Berücksichtigung
-des schulischen Umfeldes und der Schulorganisation;
-c) für den Bereich der Sonderpädagogik gilt der Grundsatz der Unentgeltlichkeit; für Verpflegung und Betreuung kann von den Erziehungsberechtigten eine finanzielle Beteiligung verlangt werden;
-d) die Erziehungsberechtigten sind in den Prozess betreffend die Anordnung sonderpädagogischer Massnahmen mit einzubeziehen.
-
-II. Anspruch auf sonderpädagogische Massnahmen
-Art. 3
-
-Berechtigte
-
-Kinder und Jugendliche ab Geburt bis zum vollendeten 20. Lebensjahr, die in der Schweiz wohnen, haben unter folgenden Voraussetzungen ein Recht auf angemessene sonderpädagogische Massnahmen:
-a) vor der Einschulung: Wenn festgestellt wird, dass ihre Entwicklung eingeschränkt oder gefährdet ist oder sie dem Unterricht in
-der Regelschule ohne spezifische Unterstützung nicht werden folgen können,
-b) während der obligatorischen Schulzeit: Wenn festgestellt wird,
-dass sie in ihren Entwicklungs- und Bildungsmöglichkeiten so
-stark beeinträchtigt sind, dass sie dem Unterricht in der Regelschule ohne spezifische Unterstützung nicht beziehungsweise
-nicht mehr folgen können oder wenn ein anderer besonderer Bildungsbedarf festgestellt worden ist.
-
-III. Festlegung des sonderpädagogischen Grundangebots
-Art. 4
-1
-
-2
-
-Grundangebot
-
-Das sonderpädagogische Grundangebot umfasst
-a) Beratung und Unterstützung, heilpädagogische Früherziehung,
-Logopädie und Psychomotorik,
-b) sonderpädagogische Massnahmen in einer Regelschule oder in
-einer Sonderschule, sowie
-c) Betreuung in Tagesstrukturen oder stationäre Unterbringung in
-einer sonderpädagogischen Einrichtung.
-
-Sonderpädagogik: Interkant. Vereinbarung
-
-419.630
-
-2
-
-Die Kantone sorgen für die Organisation notwendiger Transporte
-und übernehmen deren Kosten für Kinder und Jugendliche, die aufgrund ihrer Behinderung den Weg zwischen Wohnort, Schule und/oder
-Therapiestelle nicht selbstständig bewältigen können.
-Art. 5
+Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik[^1]
 
-Verstärkte Massnahmen
+Vom 25. Oktober 2007 (Stand 1. Januar 2011)
 
-1
+# I. Zweck und Grundsätze der Vereinbarung
 
-Erweisen sich die vor der Einschulung oder die in der Regelschule getroffenen Massnahmen als ungenügend, ist aufgrund der Ermittlung
-des individuellen Bedarfs über die Anordnung verstärkter Massnahmen zu entscheiden.
-2
-Verstärkte Massnahmen zeichnen sich durch einzelne oder alle der
-folgenden Merkmale aus:
-a) lange Dauer,
-b) hohe Intensität,
-c) hoher Spezialisierungsgrad der Fachpersonen sowie
-d) einschneidende Konsequenzen auf den Alltag, das soziale Umfeld
-oder den Lebenslauf des Kindes oder des Jugendlichen.
-Art. 6
+###### Art. 1 Zweck
 
-Anordnung der Massnahmen
+<sup>1</sup> Die Vereinbarungskantone arbeiten im Bereich der Sonderpädagogik zusammen mit dem Ziel, den in der Bundesverfassung der Schweizerischen Eidgenossenschaft[^2], in der Interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule[^3] und im Bundesgesetz über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen[^4] statuierten Verpflichtungen nachzukommen. Insbesondere
 
-1
+- a) legen sie das Grundangebot fest, welches die Bildung und Betreuung von Kindern und Jugendlichen mit besonderem Bildungsbedarf garantiert,
+- b) fördern sie die Integration dieser Kinder und Jugendlichen in der Regelschule,
+- c) verpflichten sie sich zur Anwendung gemeinsamer Instrumente.
 
-Die Vereinbarungskantone bezeichnen die für die Anordnung sonderpädagogischer Massnahmen zuständigen Behörden.
-2
-Die für die Anordnung sonderpädagogischer Massnahmen zuständigen Behörden bestimmen die Leistungsanbieter.
-3
-Die Ermittlung des individuellen Bedarfs gemäss Art. 5 Abs. 1 erfolgt
-im Rahmen eines standardisierten Abklärungsverfahrens durch die
-von den zuständigen Behörden betrauten Abklärungsstellen, die nicht
-identisch sind mit den Leistungsanbietern.
-4
-Die Zweckmässigkeit der angeordneten Massnahmen ist periodisch
-zu überprüfen.
+###### Art. 2 Grundsätze
 
-IV.
+<sup>1</sup> Die Bildung im Bereich der Sonderpädagogik basiert auf folgenden Grundsätzen:
 
-Harmonisierungs- und Koordinationsinstrumente
+- a) die Sonderpädagogik ist Teil des öffentlichen Bildungsauftrages;
+- b) integrative Lösungen sind separierenden Lösungen vorzuziehen, unter Beachtung des Wohles und der Entwicklungsmöglichkeiten des Kindes oder des Jugendlichen sowie unter Berücksichtigung des schulischen Umfeldes und der Schulorganisation;
+- c) für den Bereich der Sonderpädagogik gilt der Grundsatz der Unentgeltlichkeit; für Verpflegung und Betreuung kann von den Erziehungsberechtigten eine finanzielle Beteiligung verlangt werden;
+- d) die Erziehungsberechtigten sind in den Prozess betreffend die Anordnung sonderpädagogischer Massnahmen mit einzubeziehen.
 
-Art. 7
+# II. Anspruch auf sonderpädagogische Massnahmen
 
-Gemeinsame Instrumente
+###### Art. 3 Berechtigte
 
-1
+<sup>1</sup> Kinder und Jugendliche ab Geburt bis zum vollendeten 20. Lebensjahr, die in der Schweiz wohnen, haben unter folgenden Voraussetzungen ein Recht auf angemessene sonderpädagogische Massnahmen:
 
-Die Vereinbarungskantone benutzen im kantonalen Recht, im kantonalen Konzept für den Bereich der Sonderpädagogik sowie in den
-entsprechenden Richtlinien
-a) eine einheitliche Terminologie,
-b) einheitliche Qualitätsstandards für die Anerkennung der Leistungsanbieter und
-c) ein standardisiertes Abklärungsverfahren zur Ermittlung des individuellen Bedarfs gemäss Art. 6 Abs. 3.
+- a) vor der Einschulung: Wenn festgestellt wird, dass ihre Entwicklung eingeschränkt oder gefährdet ist oder sie dem Unterricht in der Regelschule ohne spezifische Unterstützung nicht werden folgen können,
+- b) während der obligatorischen Schulzeit: Wenn festgestellt wird, dass sie in ihren Entwicklungs- und Bildungsmöglichkeiten so stark beeinträchtigt sind, dass sie dem Unterricht in der Regelschule ohne spezifische Unterstützung nicht beziehungsweise nicht mehr folgen können oder wenn ein anderer besonderer Bildungsbedarf festgestellt worden ist.
 
-3
-1. 10. 2010 85
+# III. Festlegung des sonderpädagogischen Grundangebots
 
-419.630
+###### Art. 4 Grundangebot
 
-Schulgeld / Schulabkommen / Anerkennungsabkommen
+<sup>1</sup> Das sonderpädagogische Grundangebot umfasst
 
-2
+- a) Beratung und Unterstützung, heilpädagogische Früherziehung, Logopädie und Psychomotorik,
+- b) sonderpädagogische Massnahmen in einer Regelschule oder in einer Sonderschule, sowie
+- c) Betreuung in Tagesstrukturen oder stationäre Unterbringung in einer sonderpädagogischen Einrichtung.
 
-Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK) ist verantwortlich für die wissenschaftliche Entwicklung
-und Validierung der gemeinsamen Instrumente gemäss Abs. 1. Sie konsultiert zu diesem Zweck die nationalen Dachverbände der Lehrpersonen, der Erziehungsberechtigten und der Institutionen für Kinder und
-Jugendliche mit einer Behinderung.
-3
-Die gemeinsamen Instrumente werden von der Plenarversammlung
-der EDK mit einer Mehrheit von zwei Dritteln ihrer Mitglieder verabschiedet. Die Revision erfolgt durch die Vereinbarungskantone in
-einem analogen Verfahren.
-4
-Das sonderpädagogische Grundangebot ist Gegenstand des nationalen Bildungsmonitorings.
-Art. 8
+<sup>2</sup> Die Kantone sorgen für die Organisation notwendiger Transporte und übernehmen deren Kosten für Kinder und Jugendliche, die aufgrund ihrer Behinderung den Weg zwischen Wohnort, Schule und/oder Therapiestelle nicht selbstständig bewältigen können.
 
-Lernziele
+###### Art. 5 Verstärkte Massnahmen
 
-Die Anforderungsniveaus für den Bereich der Sonderpädagogik
-werden auf der Basis der in den Lehrplänen festgelegten Lernziele und
-der Bildungsstandards der Regelschule angepasst; sie berücksichtigen
-die individuellen Bedürfnisse und Fähigkeiten des Kindes oder des Jugendlichen.
-Art. 9 Ausbildung der Lehrpersonen und des sonderpädagogischen
-Fachpersonals
-1
+<sup>1</sup> Erweisen sich die vor der Einschulung oder die in der Regelschule getroffenen Massnahmen als ungenügend, ist aufgrund der Ermittlung des individuellen Bedarfs über die Anordnung verstärkter Massnahmen zu entscheiden.
 
-Die Grundausbildung der Lehrpersonen in Schulischer Heilpädagogik und des sonderpädagogischen Fachpersonals für Kinder und Jugendliche wird in den Anerkennungsreglementen der EDK oder im
-Bundesrecht geregelt.
-2
-Die Vereinbarungskantone arbeiten in der Entwicklung eines geeigneten Weiterbildungsangebots zusammen.
+<sup>2</sup> Verstärkte Massnahmen zeichnen sich durch einzelne oder alle der folgenden Merkmale aus:
 
-Art. 10
+- a) lange Dauer,
+- b) hohe Intensität,
+- c) hoher Spezialisierungsgrad der Fachpersonen sowie
+- d) einschneidende Konsequenzen auf den Alltag, das soziale Umfeld oder den Lebenslauf des Kindes oder des Jugendlichen.
 
-Kantonale Kontaktstelle
+###### Art. 6 Anordnung der Massnahmen
 
-Jeder Vereinbarungskanton bezeichnet gegenüber der EDK eine
-kantonale Kontaktstelle, die für sämtliche den Bereich der Sonderpädagogik betreffenden Fragen zuständig ist.
-Art. 11
+<sup>1</sup> Die Vereinbarungskantone bezeichnen die für die Anordnung sonderpädagogischer Massnahmen zuständigen Behörden.
 
-Ausserkantonale Leistungen
+<sup>2</sup> Die für die Anordnung sonderpädagogischer Massnahmen zuständigen Behörden bestimmen die Leistungsanbieter.
 
-Die Finanzierung von Leistungen ausserkantonaler stationärer Einrichtungen und ausserkantonaler Einrichtungen der externen Sonderschulung richtet sich nach der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)5).
+<sup>3</sup> Die Ermittlung des individuellen Bedarfs gemäss Art. 5 Abs. 1 erfolgt im Rahmen eines standardisierten Abklärungsverfahrens durch die von den zuständigen Behörden betrauten Abklärungsstellen, die nicht identisch sind mit den Leistungsanbietern.
 
-5)
+<sup>4</sup> Die Zweckmässigkeit der angeordneten Massnahmen ist periodisch zu überprüfen.
 
-4
+# IV. Harmonisierungs- und Koordinationsinstrumente
 
-Erlasssammlung der EDK, Ziff. 3.2.
+###### Art. 7 Gemeinsame Instrumente
 
-Sonderpädagogik: Interkant. Vereinbarung
+<sup>1</sup> Die Vereinbarungskantone benutzen im kantonalen Recht, im kantonalen Konzept für den Bereich der Sonderpädagogik sowie in den entsprechenden Richtlinien
 
-419.630
+- a) eine einheitliche Terminologie,
+- b) einheitliche Qualitätsstandards für die Anerkennung der Leistungsanbieter und
+- c) ein standardisiertes Abklärungsverfahren zur Ermittlung des individuellen Bedarfs gemäss Art. 6 Abs. 3.
 
-V. Schlussbestimmungen
-Art. 12
+<sup>2</sup> Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK) ist verantwortlich für die wissenschaftliche Entwicklung und Validierung der gemeinsamen Instrumente gemäss Abs. 1. Sie konsultiert zu diesem Zweck die nationalen Dachverbände der Lehrpersonen, der Erziehungsberechtigten und der Institutionen für Kinder und Jugendliche mit einer Behinderung.
 
-Beitritt
+<sup>3</sup> Die gemeinsamen Instrumente werden von der Plenarversammlung der EDK mit einer Mehrheit von zwei Dritteln ihrer Mitglieder verabschiedet. Die Revision erfolgt durch die Vereinbarungskantone in einem analogen Verfahren.
 
-Der Beitritt zu dieser Vereinbarung wird dem Vorstand der EDK gegenüber erklärt.
-Art. 13
+<sup>4</sup> Das sonderpädagogische Grundangebot ist Gegenstand des nationalen Bildungsmonitorings.
 
-Austritt
+###### Art. 8 Lernziele
 
-Der Austritt aus der Vereinbarung muss dem Vorstand der EDK gegenüber erklärt werden. Er tritt auf Ende des dritten der Austrittserklärung folgenden Kalenderjahres in Kraft.
-Art. 14
+<sup>1</sup> Die Anforderungsniveaus für den Bereich der Sonderpädagogik werden auf der Basis der in den Lehrplänen festgelegten Lernziele und der Bildungsstandards der Regelschule angepasst; sie berücksichtigen die individuellen Bedürfnisse und Fähigkeiten des Kindes oder des Jugendlichen.
 
-Umsetzungsfrist
+###### Art. 9 Ausbildung der Lehrpersonen und des sonderpädagogischen Fachpersonals
 
-Die Kantone, die der Vereinbarung nach dem 1. Januar 2011 beitreten, müssen diese innerhalb von sechs Monaten nach dem Zeitpunkt
-der Ratifizierung umsetzen.
-Art. 15
+<sup>1</sup> Die Grundausbildung der Lehrpersonen in Schulischer Heilpädagogik und des sonderpädagogischen Fachpersonals für Kinder und Jugendliche wird in den Anerkennungsreglementen der EDK oder im Bundesrecht geregelt.
 
-Inkrafttreten
+<sup>2</sup> Die Vereinbarungskantone arbeiten in der Entwicklung eines geeigneten Weiterbildungsangebots zusammen.
 
-1
+###### Art. 10 Kantonale Kontaktstelle
 
-Der Vorstand der EDK setzt die Vereinbarung in Kraft, wenn ihr
-mindestens zehn Kantone beigetreten sind, jedoch frühestens auf den
-1. Januar 2011.
-2
-Das Inkrafttreten ist dem Bund zur Kenntnis zu geben.
-Art. 16
+<sup>1</sup> Jeder Vereinbarungskanton bezeichnet gegenüber der EDK eine kantonale Kontaktstelle, die für sämtliche den Bereich der Sonderpädagogik betreffenden Fragen zuständig ist.
 
-Fürstentum Liechtenstein
+###### Art. 11 Ausserkantonale Leistungen
 
-Das Fürstentum Liechtenstein kann der Vereinbarung beitreten.
-Ihm stehen alle Rechte und Pflichten eines Vereinbarungskantons zu.
-Heiden, 25. Oktober 2007
-Im Namen der Schweizerischen Konferenz
-der kantonalen Erziehungsdirektoren
+<sup>1</sup> Die Finanzierung von Leistungen ausserkantonaler stationärer Einrichtungen und ausserkantonaler Einrichtungen der externen Sonderschulung richtet sich nach der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)[^5].
+
+# V. Schlussbestimmungen
+
+###### Art. 12 Beitritt
+
+<sup>1</sup> Der Beitritt zu dieser Vereinbarung wird dem Vorstand der EDK gegenüber erklärt.
+
+###### Art. 13 Austritt
+
+<sup>1</sup> Der Austritt aus der Vereinbarung muss dem Vorstand der EDK gegenüber erklärt werden. Er tritt auf Ende des dritten der Austrittserklärung folgenden Kalenderjahres in Kraft.
+
+###### Art. 14 Umsetzungsfrist
+
+<sup>1</sup> Die Kantone, die der Vereinbarung nach dem 1. Januar 2011 beitreten, müssen diese innerhalb von sechs Monaten nach dem Zeitpunkt der Ratifizierung umsetzen.
+
+###### Art. 15 Inkrafttreten
+
+<sup>1</sup> Der Vorstand der EDK setzt die Vereinbarung in Kraft, wenn ihr mindestens zehn Kantone beigetreten sind, jedoch frühestens auf den 1. Januar 2011.
+
+<sup>2</sup> Das Inkrafttreten ist dem Bund zur Kenntnis zu geben.
+
+###### Art. 16 Fürstentum Liechtenstein
+
+<sup>1</sup> Das Fürstentum Liechtenstein kann der Vereinbarung beitreten. Ihm stehen alle Rechte und Pflichten eines Vereinbarungskantons zu.
+
+Heiden, den 25. Oktober 2007
+
+Im Namen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+
 Die Präsidentin: Isabelle Chassot
+
 Der Generalsekretär: Hans Ambühl
 
-5
-1. 10. 2010 85
+KB 05.05.2010
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.10.2007 | 01.01.2011 | Erlass | Erstfassung | KB 05.05.2010 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.10.2007 | 01.01.2011 | Erstfassung | KB 05.05.2010 |
+
+[^1]: Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 5. 5. 2010 (wirksam seit 24. 6. 2010; Geschäftsnummern 09.2064 und 10.0413).
+[^2]: SR 101.
+[^3]: Erlasssammlung der EDK, Ziff. 1.2.
+[^4]: SR 151.3.
+[^5]: Erlasssammlung der EDK, Ziff. 3.2.
