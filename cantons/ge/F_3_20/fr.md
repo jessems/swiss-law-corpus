@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 20"
 title: "Loi sur les procédés de réclame"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173333/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173335/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31230"
 format: "pdf"
 ---
@@ -224,12 +224,10 @@ avec les autres hypothèques légales de droit public et prime tout autre gage i
 
 Chapitre IV Recours
 Art. 38(4) Autorité de recours
-Toute décision ou sanction prise par l’autorité compétente, en application de la présente loi ou de ses règlements d’application, peut faire l’objet d’un recours auprès de la commission
-cantonale de recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988, dans les 30
-jours dès sa notification.
-Art. 39 Tribunal administratif
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure
-administrative, du 12 septembre 1985.
+Toute décision ou sanction prise par l’autorité compétente, en application de la présente loi ou de ses règlements d’application, peut faire l’objet d’un recours auprès du Tribunal
+administratif de première instance(8), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988, dans les 30 jours dès sa
+notification.
+Art. 39(7)
 
 Titre IV Dispositions finales et transitoires
 Art. 40 Règlements
@@ -269,11 +267,15 @@ Entrée en vigueur
 18.09.2008
 19.03.2010
 18.05.2010
+26.09.2010
+01.01.2011
 
 12.10.2007
 01.01.2009
 18.05.2010
 18.05.2010
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6, 7)
@@ -283,3 +285,5 @@ n.t. : 23/2, 32, 34/1, 35, 36
 4. n.t. : 38
 5. n.t. : 7/1 phr. 1
 6. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4)
+7. a. : 39
+8. n.t. : rectification selon 7C/1, B 2 05 (38)
