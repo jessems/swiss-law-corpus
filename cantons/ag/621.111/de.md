@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "621.111"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/4/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/5/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Bundesgesetz über die direkte Bundessteuer
-Vom 7. Dezember 1994 (Stand 1. Januar 2009)
+Vom 7. Dezember 1994 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 in Ausführung des Bundesgesetzes über die direkte Bundessteuer (DBG) vom
@@ -291,8 +291,8 @@ von
 
 § 25
 Steuervergehen
-Für die Verfolgung von Steuervergehen (Art. 186 und 187 DBG) sind die in der
-kantonalen Strafprozessordnung 1) bezeichneten Behörden zuständig.
+Für die Verfolgung von Steuervergehen (Art. 186 und 187 DBG) sind die
+kantonalen Strafbehörden zuständig. 1)
 
 1
 
@@ -328,5 +328,5 @@ GUT
 
 6
 
-SAR 251.100
+Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
 AGS Bd. 11 S. 89
