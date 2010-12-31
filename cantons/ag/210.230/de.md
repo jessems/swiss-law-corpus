@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.230"
 title: "Einführungsgesetz zum Bundesgesetz über die Revision des zwanzigsten Titels des Obligationenrechts: Die Bürgschaft"
 lang: "de"
-version: "1988-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.230/versions/494/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.230/versions/952/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz zum Bundesgesetz über die Revision des zwanzigsten Titels des Obligationenrechts: Die Bürgschaft
 
-Vom 08.03.1944 (Stand 01.01.1988)
+Vom 08.03.1944 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -29,9 +29,7 @@ beschliesst:
 
 <sup>1</sup> Zur öffentlichen Beurkundung einer Bürgschaft ist zuständig, wer befugt ist, den Beruf als Notar oder als urkundsberechtigter Gemeindeschreiber auszuüben.
 
-###### § 2
-
-<sup>1</sup> Über Begehren im Sinne der Art. 496 Abs. 2 und 501 Abs. 2 des revidierten Schweizerischen Obligationenrechts entscheidet der Gerichtspräsident im summarischen Verfahren (§§ 289 ff. der Zivilprozessordnung[^3]). \*
+###### § 2 \* …
 
 ###### § 3
 
@@ -57,14 +55,15 @@ Bd. 3 S. 287
 |---|---|---|---|---|
 | 08.03.1944 | 01.09.1944 | Erlass | Erstfassung | Bd. 3 S. 287 |
 | 18.12.1984 | 01.01.1988 | § 2 Abs. 1 | geändert | Bd. 12 S. 394 |
+| 23.03.2010 | 01.01.2011 | § 2 | aufgehoben | 2010/5-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.03.1944 | 01.09.1944 | Erstfassung | Bd. 3 S. 287 |
+| § 2 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 2 Abs. 1 | 18.12.1984 | 01.01.1988 | geändert | Bd. 12 S. 394 |
 
 [^1]: SR 220
 [^2]: SR 210
-[^3]: SAR 221.100
