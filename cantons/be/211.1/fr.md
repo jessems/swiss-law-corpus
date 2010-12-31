@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/122157/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -19,182 +19,13 @@ vu l'article 52 du titre final du Code civil suisse [RS 210],
 sur proposition du Conseil-exécutif,
 décrète:
 Titre premier: Des autorités compétentes
-Article premier
-A. Autorités judiciaires
-I. En général
-La compétence des autorités judiciaires se détermine d'après les règles de la procédure civile toutes les
-fois qu'une décision judiciaire est nécessaire ou prévue par le Code civil suisse (CCS), la loi fédérale du 30
-mars 1911 complétant le Code civil suisse (livre cinquième: Code des obligations [RS 220] ou la présente
-loi (Li) et que celle-ci n'en dispose pas autrement.
-Art. 2 [Teneur du 14. 3. 1995]
-II. Président du tribunal
-1. Compétence en procédure sommaire [Teneur du 22. 11. 1989]
-1 Sous réserve de dispositions légales dérogatoires, le président du tribunal est compétent en matière de
-
-mesures et d'ordonnances à prendre ou à rendre en procédure sommaire.
-2 Cela concerne notamment les dispositions suivantes du Code civil suisse, du Code des obligations, de
-
-la loi fédérale du 18 juin 2004 sur le partenariat enregistré entre personnes du même sexe (loi sur le
-partenariat enregistré, LPart) et de la présente loi: [Teneur du 8. 9. 2005]
-CCS [Teneur du 19. 2. 2004]
-Art. 28 l. Réponse dans les médias;
-Art. 35. Déclaration d'absence;
-Art. 42. Modifications relatives à l'état civil;
-Art. 132. Avis aux débiteurs et fourniture de sûretés;
-Art. 166, 2e al. ch. 1. Elargissement des pouvoirs d'un époux en matière de représentation;
-Art. 169, 2e al. Autorisation du conjoint pour les actes juridiques portant sur le logement de la famille;
-Art. 170, 2e al. Obligation de fournir des renseignements et de produire des pièces;
-Art. 172, 173, 174, 1er et 3e al., 176, 177, 178, 179, 1er al. Mesures protectrices de l'union conjugale;
-Art. 185 et 187, 2e al. Jugement et révocation de la séparation des biens à la demande d'un époux;
-Art. 189 et 191, 1er al. Jugement prononçant la séparation des biens lorsque la part d'un époux est saisie
-pour une dette propre et révocation de ladite mesure;
-Art. 195 a, 1er al. Droit d'imposer à son conjoint la confection d'un inventaire;
-Art. 203, 2e al., 218, 235, 2e al., 250, 2e al., 11 Titre final. Octroi de délais de paiement en cas de dettes
-entre époux ou de liquidation du régime matrimonial. En cas de conflit au sujet de la dette même ou de
-toute la liquidation du régime matrimonial, c'est le juge s'occupant de ce litige qui est compétent;
-Art. 230. Autorisation du conjoint pour la répudiation ou l'acquisition de successions;
-Art. 291. Avis au débiteurs des parents d'avoir à opérer leurs paiements entre les mains du représentant
-légal de l'enfant; [Introduit le 8. 2. 1978]
-Art. 292. Sûretés pour contributions d'entretien futures;
-Art. 410, 2e al. Fixation d'un délai pour la ratification d'actes conclus par un pupille;
-Art. 507, 1er et 2e al. Dépôt à recevoir et procès-verbal à dresser d'un testament oral;
-Art. 604, 2e al. Sursis à accorder pour le partage d'une succession;
-Art. 604, 3e al. Mesures conservatoires à ordonner pour la sauvegarde des droits des cohéritiers d'un
-insolvable;
-Art. 611, 2e al. Formation des lots dans les partages;
-Art. 612, 3e al. Décision quant au mode de la vente aux enchères de certains biens de la succession;
-
-Art. 647, 2e al., ch. 1. Décision ordonnant l'exécution d'actes d'administration indispensables en cas de
-copropriété;
-Art. 662, 3e al. Inscription au registre foncier à ordonner en cas de prescription extraordinaire;
-Art. 699, 1er al. Défense d'entrer dans les forêts et pâturages d'autrui et de s'approprier les baies,
-champignons, etc.;
-Art. 712 c, 3e al., 712 i, 2e al., 712 q, 712 r, 2e al. Actes de disposition en cas de propriété par étages;
-Art. 760. Décision ordonnant à l'usufruitier de fournir des sûretés;
-Art. 763. Décision ordonnant l'inventaire authentique des biens sujets à l'usufruit;
-Art. 808, 1er et 2e al. Ordre à donner au propriétaire qui diminue la valeur de l'immeuble grevé de cesser
-tous actes dommageables et autorisation à donner au créancier de prendre les mesures nécessaires;
-Art. 809, 3e al. Fixation d'un délai au débiteur, en cas de dépréciation de l'immeuble grevé, pour fournir
-des sûretés ou rétablir l'étant antérieur;
-Art. 811. Décision relative au dégrèvement de petites parcelles d'un immeuble;
-Art. 839, 3e al. Appréciation de la valeur des sûretés à fournir par le propriétaire pour les créances des
-artisans et des entrepreneurs;
-Art. 860, 3e al. Décision relative au remplacement d'un fondé de pouvoirs constitué pour une cédule
-hypothécaire ou une lettre de rente;
-Art. 861, 2e al. Consignation à recevoir des sommes dues en vertu d'une cédule hypothécaire ou d'une
-lettre de rente;
-Art. 870 et 871 (864). Annulation de lettres de rente et de cédules hypothécaires;
-Art. 961 et 966, 2e al. Décision permettant des inscriptions provisoires au registre foncier;
-Art. 977. Rectification d'inscriptions au registre foncier.
-CO
-Art. 83, 2e al. Fixation d'un délai pour fournir des sûretés;
-Art. 92, 2e al. Désignation du lieu où il faut consigner la chose due;
-Art. 93. Décision relative à la vente de la chose due;
-Art. 107, 1er al. Fixation d'un délai au débiteur qui est en demeure;
-Art. 175, 3e al. Fixation des sûretés en cas de reprise de dette;
-Art. 202, 1er al. Décision ordonnant l'examen de l'animal en cas de défauts;
-Art. 204, 2e et 3e al. Constatation de l'état de la chose et décision qui en ordonne la vente lorsque,
-expédiée d'un autre lieu, elle est prétendue défectueuse;
-Art. 226 k. Octroi de facilités de paiement à l'acheteur en demeure dans le cas de contrat de vente par
-acomptes;
-Art. 266 m, 2e al. Autorisation du conjoint de résilier le bail du logement;
-Art. 322 a, 2e al. Désignation de l'expert dans le cas d'un contrat de travail prévoyant une participation au
-bénéfice ou au chiffre d'affaires;
-Art. 337 a. Fourniture de sûretés en cas d'insolvabilité de l'employeur;
-Art. 366, 2e al. Fixation d'un délai à l'entrepreneur qui est en demeure;
-Art. 367, 2e al. Désignation d'experts et acte à dresser de leurs constatations lorsque l'ouvrage livré est
-prétendu défectueux;
-Art. 383, 3e al. Fixation d'un délai pour la publication d'une édition nouvelle;
-Art. 427, 1er et 3e al. Décisions relatives à la constatation de l'état de marchandises expédiées en
-commission et à leur vente;
-Art. 435. Décision relative à la vente aux enchères de marchandises expédiées en commission;
-Art. 444, 2e al., 445 et 453, 1er al. Décisions relatives à la constatation de l'état de marchandises
-transportées, à leur vente et à leur consignation;
-Art. 496, 2e al. Poursuite d'une caution solidaire avant réalisation de gages mobiliers et créances;
-Art. 501, 2e al. Suspension de la poursuite dirigée contre une caution dans le cas où celle-ci fournit des
-sûretés d'ordre réel;
-Art. 565, 2e al., 603. Retrait provisoire du droit de représentation à un associé en nom collectif ou à un
-associé indéfiniment responsable d'une société en commandite;
-Art. 583, 2e al., 585, 3e al., 619, 1er al. Désignation et révocation de liquidateurs, fixation du mode
-d'aliénation d'immeubles en cas de liquidation d'une société en nom collectif ou en commandite;
-Art. 600, 3e al. Droit de contrôle du commanditaire;
-Art. 697, 4e al. Droit de contrôle de l'actionnaire;
-Art. 697 a à 697 g. Désignation d'un contrôleur spécial ou d'une contrôleuse spéciale et décisions rendues
-en matière de procédure de contrôle spécial d'une société anonyme;
-Art. 697 h, 2e al. Octroi du droit de consulter les comptes annuels, les comptes de groupe et les rapports
-de révision aux créanciers et créancières;
-Art. 699, 4e al. Convocation de l'assemblée générale à la demande d'actionnaires;
-
-Art. 706 a, 2e al. Désignation d'un représentant ou d'une représentante de la société anonyme quand le
-conseil d'administration attaque une décision de l'assemblée générale;
-Art. 727 e, 3e al. Révocation du réviseur ou de la réviseuse d'une société anonyme;
-Art. 727 f, 2e et 4e al. Désignation d'un organe de révision d'une société anonyme à la requête du préposé
-ou de la préposée au registre du commerce, et révocation de celui-ci ou de celle-ci;
-Art. 740, 3e al., 741, 2e al., 823 et 913, 1er al. Nomination et révocation de liquidateurs ou liquidatrices
-d'une société anonyme, d'une société à responsabilité limitée ou d'une société coopérative;
-Art. 809, 3e al. Convocation, à la requête de sociétaires, de l'assemblée des associés de la société à
-responsabilité limitée;
-Art. 857, 3e al. Droit de contrôle des membres d'une société coopérative;
-Art. 881, 3e al. Convocation de l'assemblée générale à la demande de membres de la société coopérative;
-Art. 971, 972, 977, 981 à 988, 1072 à 1080, 1098, 1143 ch. 19. Annulation de papiers-valeurs;
-Art. 1165, 3e al. Convocation, à la requête de créanciers, de l'assemblée des créanciers dans les
-emprunts par obligation;
-Art. 2, 2e al. des dispositions finales. Dissolution d'une société anonyme qui n'adapte pas ses statuts au
-nouveau droit.
-LPart [Introduit le 8. 9. 2005]
-Art. 13, al. 2 et 3 Décisions relatives au devoir d'entretien;
-Art. 14, al. 2 Autorisation d’un partenaire enregistré lors d’actes juridiques concernant la demeure
-commune;
-Art. 15, al. 2 et 4 Extension et retrait du pouvoir de représentation d’un partenaire enregistré;
-Art. 16, al. 2 Obligation de fournir des renseignements;
-Art. 17, al. 2 et 4 Mesures lors de la suspension de la vie commune;
-Art. 20, 22, 23, 24 Mesures en vue de protéger les biens d’un partenaire enregistré.
-Li
-Art. 118. Autorisation de porter des défenses en matière possessoire;
-3 ... [Abrogé le 22. 11. 1989]
-
-Art. 3 [Teneur du 14. 3. 1995]
-2. Compétence en procédure ordinaire [Teneur du 22. 11. 1989]
-1 Le président du tribunal est compétent dans tous les cas devant être tranchés en procédure ordinaire
-
-qui relèvent du Code civil suisse, du Code des obligations, de la loi sur le partenariat enregistré et de la
-présente loi à moins qu'ils ne soient attribués à une autre juridiction. [Teneur du 8. 9. 2005]
-2 Il est toujours compétent dans les cas ci-après prévus par le Code civil suisse: [Alinéa 2 selon teneur du
-
-19. 2. 2004]
-
-Art. 104 à 110. En matière d’actions en annulation du mariage;
-Art. 111 à 149. En matière de divorce et de séparation de corps;
-Art. 256, 258. En matière de désaveu de paternité;
-Art. 259, 2e al., 260 a. En matière d'actions en contestation de la reconnaissance de paternité;
-Art. 261. En matière d'actions en paternité;
-Art. 279. En matière d'actions en obligation d'entretien intentée par l'enfant contre ses parents;
-Art. 286, 2e al. Pour modifier ou supprimer la contribution d'entretien si la situation change notablement;
-Art. 295. Pour statuer sur les prétentions de la mère non mariée;
-Art. 329. Pour fixer la prestation d'un parent débiteur;
-Art. 373. Pour prononcer l'interdiction;
-Art. 12 a du titre final. Pour prononcer la révocation des adoptions qui ont eu lieu avant l'entrée en vigueur
-des nouvelles dispositions de la loi fédérale du 30 juin 1972 modifiant le Code civil suisse, et qui ne sont
-pas soumises au nouveau droit.
-3 Il est toujours compétent dans les cas ci-après prévus par la loi sur le partenariat enregistré: [Introduit le
-
-8. 9. 2005]
-
-Art. 3, al. 2 Refus du consentement à l’enregistrement du partenariat
-Art. 9 et 10 Déclaration d’annulation du partenariat enregistré
-Art. 29 à 34 Dissolution du partenariat enregistré.
-Art. 4 [Teneur du 14. 3. 1995]
-III. Office des locations
-L'office des locations est l'autorité de conciliation compétente pour connaître des litiges ayant trait aux
-baux à loyer et aux baux à ferme non agricoles de choses immobilières conformément aux articles 274 a,
-1er alinéa et 301 CO.
-
-Art. 5 [Teneur du 22. 11. 1989]
+Art. 1 à 4
+... [Abrogés le 11. 6. 2009]
+Art. 5 [Teneur du 11. 6. 2009]
 B. Autorités administratives
 I. Président du conseil municipal (maire)
 Le président du conseil municipal, ou le fonctionnaire désigné par la commune, est compétent dans les
 cas ci-après prévus par le Code civil suisse:
-Art. 46, 2e al. Pour recevoir avis des enfants trouvés et en informer l'officier de l'état civil;
 Art. 333, 3e al. Pour prendre les mesures nécessaires à l'égard des personnes de la maison d'un chef de
 famille atteintes de maladie mentale ou faibles d'esprit;
 Art. 720 et 721, 2e al. Pour recevoir avis des choses trouvées et en permettre la vente aux enchères
@@ -231,6 +62,7 @@ obligations:
 CCS
 Art. 330. Pour ordonner le remboursement des dépenses faites pour l’entretien d’un enfant trouvé;
 Art. 371. Pour informer l’autorité tutélaire, en vue de la nomination d’un tuteur, de la mise à exécution
+
 d’une peine privative de liberté;
 Art. 397b. Pour ordonner la privation de liberté à des fins d’assistance;
 Art. 518. Pour surveiller les exécuteurs testamentaires;
@@ -244,24 +76,13 @@ Art. 609. Pour intervenir officiellement au partage de successions.
 CO
 Art. 246, al. 2. Pour poursuivre contre le donataire l’exécution d’une charge imposée en faveur de
 l’arrondissement administratif ou de plusieurs communes de ce dernier.
-Art. 8 [Teneur du 26. 11. 1998]
-IV. Ministère public
-1 Le Ministère public est compétent dans les cas ci-après pré-vus par le Code civil suisse et par la loi sur
-
-le partenariat enregistré: [Teneur du 8. 9. 2005]
-
-CCS [Teneur du 8. 9. 2005]
-Art. 106. Pour intenter l'action en annulation du mariage.
-LPart [Introduit le 8. 9. 2005]
-Art. 9, al. 2 Pour intenter l’action en annulation du partenariat enregistré.
-2 Les compétences attribuées aux magistrats du Ministère public par les lois en vigueur sont réservées.
-
+Art. 8
+... [Abrogé le 11. 6. 2009]
 Art. 9 [Teneur du 14. 3. 1995]
 V. Conseil-exécutif
 Le Conseil-exécutif ou la Direction désignée par lui est l'autorité compétente dans les cas ci-après prévus
 par le Code civil suisse ou le Code des obligations:
-CCS [Teneur du 19. 2. 2004]
-Art. 15 et 431. Pour prononcer l'émancipation;
+CCS [Teneur du 11. 6. 2009]
 Art. 30. Pour autoriser les changements de nom;
 Art. 78. Pour demander la dissolution d'une association dont le but est illicite ou contraire aux mours;
 Art. 84. Pour exercer la surveillance sur les fondations qui par leur destination relèvent du canton, d'un ou
@@ -288,20 +109,21 @@ VI. Procédure et recours [Teneur du 22. 11. 1989]
 
 dispositions de la procédure civile [RSB 271.1] et de la procédure administrative [RSB 155.21], pour autant
 que la présente loi ne contienne pas de dispositions particulières.
-2 La Cour d’appel de la Cour suprême connaît en tant que dernière instance cantonale, en procédure de
+2 La Cour suprême [Teneur du 11. 6. 2009] connaît en tant que dernière instance cantonale, en procédure
 
-recours, des affaires au sens de l’article 72, alinéa 2, lettre b de la loi fédérale du 17 juin 2005 sur le
+de recours, des affaires au sens de l'article 72, alinéa 2, lettre b de la loi fédérale du 17 juin 2005 sur le
 Tribunal fédéral (LTF) [RS 173.110] pour autant que la loi ne les attribue pas à une autre autorité. [Teneur
 du 10. 4. 2008]
 3 La procédure devant les autorités administratives et les autorités de justice administrative statuant avant
 
-la Cour d’appel de la Cour suprême est régie par les dispositions de la loi du 23 mai 1989 sur la procédure
-et la juridiction administratives (LPJA) [RSB 155.21]. Le recours devant la Cour d’appel de la Cour
-suprême doit être formé dans un délai de trente jours. Les dispositions dérogatoires de la présente loi et
-de la législation spéciale sont réservées. [Teneur du 10. 4. 2008]
+la Cour suprême [Teneur du 11. 6. 2009] est régie par les dispositions de la loi du 23 mai 1989 sur la
+procédure et la juridiction administratives (LPJA) [RSB 155.21]. Le recours devant la Cour suprême
+[Teneur du 11. 6. 2009] doit être formé dans un délai de trente jours. Les dispositions dérogatoires de la
+présente loi et de la législation spéciale sont réservées. [Teneur du 10. 4. 2008]
 4 ... [Abrogé le 22. 11. 1989]
 
 Titre deuxième: Dispositions organiques et droit civil cantonal
+
 Chapitre premier: Dispositions générales
 Art. 11
 A. Teneur du 8. 2. 1978
@@ -311,7 +133,6 @@ testaments publics. [Teneur du 22. 11. 2005]
 2 La compétence et les devoirs des notaires inscrits au registre des notaires du canton de Berne ainsi que
 
 la forme des actes notariés sont déterminés par les dispositions de la législation spéciale. [Teneur du 22.
-
 11. 2005]
 3 Les formes spéciales prescrites par le Code civil suisse et leurs effets quant à la validité de certains
 
@@ -323,12 +144,12 @@ B. Publication
 I. En général
 Les publications prévues par le droit civil fédéral et les dispositions cantonales d'application ainsi que les
 communications officielles des autorités ont lieu par insertion dans les feuilles officielles d'avis.
-Art. 14 [Teneur du 8. 2. 1978]
+Art. 14 [Teneur du 11. 6. 2009]
 II. Publication spéciale
 1. Dans la Feuille officielle
-Les publications prévues dans les articles 36, 140, 167, 248, 351, 353, 358, 375, 377, 386, 397, 431, 435,
-440, 555, 558, 582, 662, 43 Titre final du CCS, 359 a CO et 68, 141, 1er alinéa, 142, 2e alinéa, et 143, 3e
-alinéa Li, doivent en outre toujours s'effectuer par insertion dans la Feuille officielle.
+Les publications prévues aux articles 36, 375, 377, 386, 397, 435, 440, 555, 558, 582, 662 CCS, 43 Titre
+final du CCS, 359a CO et 68 LiCCS doivent en outre toujours s'effectuer par insertion dans la Feuille
+officielle cantonale.
 Art. 15
 2. Triple publication
 Dans les cas des articles 36, 555, 558, 582, 662 CCS, 43 du titre final de ce code et 68 Li, la publication
@@ -357,9 +178,12 @@ Service de l'état civil
 
 militaires.
 3 L'autorité de surveillance en matière d'état civil est la Direction de la police et des affaires militaires.
+
 4 Les décisions sur recours de la Direction de la police et des affaires militaires sont susceptibles de
 
-recours dans un délai de trente jours devant la Cour d’appel de la Cour suprême. [Introduit le 10. 4. 2008]
+recours dans un délai de trente jours devant la Cour suprême [Teneur du 11. 6. 2009] . [Introduit le 10. 4.
+2008]
+
 Art. 18 [Teneur du 26. 11. 1998]
 2. Droit du personnel [Teneur du 26. 11. 1998]
 1 Les officiers et les officières de l'état civil sont des employés et des employées publics du canton.
@@ -441,25 +265,27 @@ Art. 20a [Teneur du 10. 4. 2008]
 Protection juridique dans le cadre de la surveillance des fondations [Teneur du 10. 4. 2008]
 1 Dans le cas des fondations au sens des articles 80 ss CCS, les personnes concernées peuvent attaquer
 
-les décisions de l’autorité de surveillance au moyen d’un recours formé devant la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques.
-2 Les personnes concernées peuvent attaquer les décisions de l’autorité compétente pour modifier le but
+les décisions de l'autorité de surveillance au moyen d'un recours formé devant la Direction de la justice,
 
-ou l’organisation de la fondation au moyen
+des affaires communales et des affaires ecclésiastiques.
+2 Les personnes concernées peuvent attaquer les décisions de l'autorité compétente pour modifier le but
+
+ou l'organisation de la fondation au moyen
 a
 
-d’un recours formé devant la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques lorsque l’Office des assurances sociales et de la surveillance des fondations a
+d'un recours formé devant la Direction de la justice, des affaires communales et des affaires
+ecclésiastiques lorsque l'Office des assurances sociales et de la surveillance des fondations a
 statué, ou
 
 b
 
-d’une opposition lorsque la Direction de la justice, des affaires communales et des affaires
+d'une opposition lorsque la Direction de la justice, des affaires communales et des affaires
 ecclésiastiques a statué.
 
-3 La décision sur recours ou la nouvelle décision est susceptible de recours devant la Cour d’appel de la
+3 La décision sur recours ou la nouvelle décision est susceptible de recours devant la Cour suprême
 
-Cour suprême dans un délai de trente jours.
+[Teneur du 11. 6. 2009] dans un délai de trente jours.
+
 Chapitre III: De la famille [Teneur du 10. 4. 2008] []
 Art. 20b [Introduit le 10. 4. 2008]
 A. Offices de consultation
@@ -508,6 +334,7 @@ II. Son rétablissement
 présentée au préfet, qui statue après avoir entendu l'autorité tutélaire, si la demande n'émane pas d'elle, et
 pris les informations nécessaires; le préfet communique sa décision aux père et mère et à l'autorité
 tutélaire.
+
 2 Quant au rétablissement d'office de la puissance paternelle, il est prononcé les père et mère et l'autorité
 
 tutélaire entendus.
@@ -515,19 +342,17 @@ Art. 23a [Introduit le 8. 2. 1978]
 III. Recours
 1 Les père et mère ainsi que l'autorité requérante peuvent recourir contre la décision rendue par le préfet
 
-en vertu des articles 22 et 23 dans un délai de dix jours, devant la Cour d'appel de la Cour suprême. Le
-recours peut être motivé par écrit. La possibilité doit être donnée en pareil cas à la partie adverse de
+en vertu des articles 22 et 23 dans un délai de dix jours, devant la Cour suprême [Teneur du 11. 6. 2009] .
+Le recours peut être motivé par écrit. La possibilité doit être donnée en pareil cas à la partie adverse de
 déposer une défense écrite.
-
 2 Ces dispositions sont applicables aux décisions du préfet sur les recours dirigés contre le retrait de la
 
-puissance parentale par l'autorité tutélaire selon l'article 312 CCS. [RS 210]
-3 La Cour d'appel ordonne d'office les compléments d'enquête nécessaires à la constatation des faits et
+puissance parentale par l'autorité tutélaire selon l'article 312 CCS [RS 210] .
+3 La Cour suprême [Teneur du 11. 6. 2009] ordonne d'office les compléments d'enquête nécessaires à la
 
-les mesures d'administration des preuves qui lui paraissent opportunes; elle donne aux parties l'occasion
-de se déterminer. Dès que le dossier est complet, elle statue et notifie son arrêt aux parties et au préfet.
-[Teneur du 14. 3. 1995]
-
+constatation des faits et les mesures d'administration des preuves qui lui paraissent opportunes; elle
+donne aux parties l'occasion de se déterminer. Dès que le dossier est complet, elle statue et notifie son
+arrêt aux parties et au préfet. [Teneur du 14. 3. 1995]
 Art. 24
 E. Protection de l'enfance
 I. En général [Teneur du 22. 11. 1989]
@@ -535,14 +360,16 @@ L'autorité tutélaire est tenue, sous sa responsabilité (art. 31, 2e al., Li),
 personne mineure qui n'est pas sous puissance paternelle.
 Art. 25
 II. Obligation de dénoncer les parents négligents
-1 Lorsque des parents ne remplissent pas leurs devoirs envers leurs enfants, le fonctionnaire qui en
+1 Lorsque des parents ne remplissent pas leurs devoirs envers leurs enfants, l'employé [Teneur du 11. 6.
 
-acquiert connaissance dans l'exercice de ses fonctions est tenu d'en informer l'autorité tutélaire; de même,
-toute personne qui l'apprend a le droit de le faire.
-2 Les autorités tutélaires et les personnes mandatées par ces dernières sont libérées de l'obligation
+2009] qui en acquiert connaissance dans l'exercice de ses fonctions est tenu d'en informer l'autorité
 
-d'informer l'autorité d'instruction des crimes poursuivis d'office inscrite à l'article 201 du Code de procédure
-pénale du 15 mars 1995 (CPP) [RSB 321.1]. [Introduit le 9. 9. 1997]
+tutélaire; de même, toute personne qui l'apprend a le droit de le faire.
+2 Les autorités tutélaires et les personnes mandatées par ces dernières sont libérées de l'obligation de
+
+dénoncer au Ministère public les crimes poursuivis d'office qui est inscrite à l'article 48 de la loi du 11 juin
+2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la
+procédure pénale applicable aux mineurs (LiCPM) [RSB 271.1]. [Teneur du 11. 6. 2009]
 Art. 26 [Teneur du 22. 11. 1989]
 III. Placement d'enfants
 1. Régime de l'autorisation; autorités concédantes en matière de placement chez des parents nourriciers
@@ -571,6 +398,7 @@ recourir à l'aide d'associations et de citoyens qualifiés pour assumer ces fon
 2 Ces organes sont en droit de présenter au service compétent de la Direction de la justice, des affaires
 
 communales et des affaires ecclésiastiques [Teneur du 29. 10. 1997] des propositions concernant des
+
 enfants de nationalité étrangère placés chez des parents nourriciers et des enfants placés en institution.
 3 Ils prennent les mesures nécessaires en collaboration avec le titulaire du droit de garde de l'enfant placé
 
@@ -582,7 +410,6 @@ ecclésiastiques [Teneur du 29. 10. 1997]
 
 ecclésiastiques [Teneur du 29. 10. 1997] est chargé de surveiller le placement d'enfants dans des
 institutions.
-
 2 Il est en outre l'autorité de haute surveillance pour tout le domaine du placement d'enfants
 
 conformément à l'article 316 CCS [RS 210] et aux dispositions d'exécution en la matière.
@@ -600,30 +427,33 @@ ecclésiastiques [Teneur du 29. 10. 1997] peuvent faire l'objet d'un recours dev
 des affaires communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] .
 3 Les décisions sur recours rendues par la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques peuvent être attaquées dans un délai de 30 jours devant la Cour d'appel de la Cour
-suprême. Les dispositions de l'article 23 a, 3e alinéa sont applicables par analogie à la procédure. [Teneur
-du 14. 3. 1995]
+ecclésiastiques peuvent être attaquées dans un délai de 30 jours devant la Cour suprême [Teneur du 11. 6.
+2009]. Les dispositions de l'article 23 a, 3e alinéa sont applicables par analogie à la procédure. [Teneur du
+14. 3. 1995]
 
-Art. 26d [Teneur du 14. 3. 1995]
+Art. 26d [Teneur du 11. 6. 2009]
 b Droit procédural applicable [Teneur du 14. 3. 1995]
-Pour ce qui est de la compétence et de la procédure, la protection juridique [Teneur du 29. 10. 2008] en
-matière de placement d'enfants est régie [Teneur du 29. 10. 2008] par la présente loi, par la loi sur la
-procédure et la juridiction administratives [RSB 155.21] et par le Code de procédure civile du canton de
-Berne [RSB 271.1].
+1 Pour ce qui est de la compétence, les voies de recours en matière de placement d'enfants sont régies
+
+par la présente loi, par le code de procédure civile suisse du 19 décembre 2008 (CPC) [RS 272] et par la
+loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
+2 En procédure de recours devant la Cour suprême concernant des affaires de droit public dans des
+
+matières connexes au droit civil, la procédure est régie par la LPJA.
 Art. 26e [Introduit le 14. 3. 1995]
 IV. Procédure d'adoption
 1 Les décisions et décisions sur recours rendues par la Direction de la justice, des affaires communales et
 
 des affaires ecclésiastiques en matière d'adoption conformément aux articles 264 à 268b CCS peuvent
-être attaquées dans un délai de 30 jours devant la Cour d'appel de la Cour suprême.
+être attaquées dans un délai de 30 jours devant la Cour suprême [Teneur du 11. 6. 2009] .
 2 Les dispositions de l'article 23a, 3e alinéa sont applicables par analogie à la procédure.
-3 La Cour d'appel communique ses jugements au Conseil-exécutif.
+3 La Cour suprême [Teneur du 11. 6. 2009] communique ses jugements au Conseil-exécutif.
 
 Art. 26f [Introduit le 19. 2. 2004]
 V. Audition de l'enfant lors de décisions touchant ses intérêts
 Si l'autorité de tutelle modifie des décisions touchant les intérêts de l'enfant (art. 134, 298 s. et 314, ch. 1
-CCS [RS 210]), les dispositions relatives à l'audition de l'enfant au sens de l'article 304e du Code de
-procédure civile du 7 juillet 1918 (CPC) [RSB 271.1] s'appliquent par analogie.
+CCS [RS 210]), les dispositions relatives à l'audition de l'enfant au sens de l'article 298 CPC [Teneur du 11.
+6. 2009] s'appliquent par analogie.
 Art. 27 [Teneur du 23. 6. 1993]
 F. Organisation de la tutelle
 I. Autorités de tutelle
@@ -644,7 +474,6 @@ Art. 28 [Teneur du 22. 11. 1989]
 
 selon leur organisation particulière, la tutelle de leurs ressortissants habitant le canton tant qu'elles
 resteront chargées de l'assistance.
-
 2 La législation spéciale sur la privation de liberté à des fins d'assistance est réservée.
 
 Art. 29
@@ -686,6 +515,7 @@ Art. 32 [Teneur du 14. 3. 1995]
 
 L'audition a lieu dans l'environnement habituel de la personne en cause si cette dernière le demande ou si
 cette mesure permet une meilleure constatation des faits et que la personne en cause y consent.
+
 2 Il peut être renoncé à l'audition de la personne à interdire lorsqu'il y a lieu de craindre, selon une
 
 expertise médicale, qu'une telle mesure porte considérablement atteinte à sa santé et que cette personne
@@ -703,17 +533,19 @@ CCS [RS 210]), le préfet prononce l'interdiction après avoir entendu l'autorit
 Art. 34
 4. En cas d'opposition à la demande
 a Enquête
-1 Dans tous les autres cas le préfet transmet l'affaire au président du tribunal.
-2 Le président du tribunal procède conformément à l'article 32, 1er et 2e alinéas. Il fait en outre établir un
+1 Dans tous les autres cas le préfet transmet l'affaire au ou à la juge unique du tribunal régional [Teneur
 
-rapport d'expertise au sens de l'article 374 CCS [RS 210]. [Teneur du 14. 3. 1995]
+du 11. 6. 2009].
+2 Le ou la juge unique du tribunal régional procède conformément à l'article 32, alinéas 1 et 2, et fait en
+
+outre établir un rapport d'expertise au sens de l'article 374 CCS. [Teneur du 11. 6. 2009]
 3 ... [Abrogé le 14. 3. 1995]
 
 Art. 35
 b Prononcé
-1 L'instruction close, le président du tribunal fixe aux personnes en cause une date pour le traitement de
+1 L'instruction close, le ou la juge unique du tribunal régional [Teneur du 11. 6. 2009] fixe aux personnes en
 
-l'affaire. [Teneur du 14. 3. 1995]
+cause une date pour le traitement de l'affaire. [Teneur du 14. 3. 1995]
 2 A l'audience fixée, les intéressés peuvent exposer leurs motifs verbalement.
 3 Dans la procédure visant à instaurer des mesures tutélaires en faveur de malades mentaux, il convient
 
@@ -727,13 +559,14 @@ Art. 36 [Teneur du 14. 3. 1995]
 c Recours
 1 La personne à interdire et l'auteur de la demande d'interdiction peuvent former un recours devant la
 
-Cour d'appel de la Cour suprême dans un délai de dix jours contre le jugement du président du tribunal. Le
-recours peut être motivé par écrit. Il y a lieu dans ce cas de donner à la partie adverse la possibilité de se
-déterminer par écrit.
-2 La Cour d'appel ordonne d'office les compléments d'enquête nécessaires à la constatation des faits et
+Cour suprême [Teneur du 11. 6. 2009] dans un délai de dix jours contre le jugement du ou de la juge
+unique du tribunal régional [Teneur du 11. 6. 2009] . Le recours peut être motivé par écrit. Il y a lieu dans ce
+cas de donner à la partie adverse la possibilité de se déterminer par écrit.
+2 La Cour suprême procède d'office aux compléments d'enquête nécessaires à la constatation des faits et
 
-les mesures d'administration des preuves qui lui paraissent opportunes; elle donne aux parties l'occasion
-de se déterminer. Dès que le dossier est complet, elle statue et notifie son arrêt aux parties et au préfet.
+prend les mesures d'administration des preuves qui lui paraissent opportunes; elle donne aux parties
+l'occasion de se déterminer. Dès que le dossier est complet, elle statue et notifie son arrêt aux parties et à
+la préfecture compétente. [Teneur du 11. 6. 2009]
 Art. 37 [Teneur du 22. 10. 1961]
 5. Frais
 1 Les frais de la procédure d'interdiction sont à la charge de la personne à interdire si la requête est
@@ -748,6 +581,7 @@ qu'une autre solution ne s'impose au vu de la situation financière de la person
 3. 1995]
 
 Art. 38 [Teneur du 14. 3. 1995]
+
 6. Publication
 1 Le préfet pourvoit à l'exécution du jugement d'interdiction et à sa publication dans les formes légales.
 2 L'autorité de surveillance peut différer la publication lorsque l'incapacité de discernement est
@@ -759,7 +593,6 @@ Art. 39
 L'autorité tutélaire et l'autorité de surveillance tiennent registre de toutes les tutelles et curatelles de la
 commune ou de l’arrondissement administratif [Teneur du 28. 3. 2006] .
 Art. 40
-
 8. Privation partielle de la capacité civile, mainlevée de l'interdiction
 Les articles 31 à 38 de la présente loi sont applicables par analogie aux cas de privation partielle de
 l'exercice des droits civils (art. 395 CCS), ainsi qu'à la mainlevée de l'interdiction et de la curatelle du
@@ -771,7 +604,7 @@ sens de l'article 94, alinéa 2 CCS [RS 210] est de dix jours. L'article 40b s'a
 procédure.
 Art. 40b [Introduit le 19. 2. 2004]
 III. Autres affaires relevant de la tutelle
-1 Les décisions et décisions sur recours rendues par l’autorité tutélaire dans toutes les autres affaires
+1 Les décisions et décisions sur recours rendues par l'autorité tutélaire dans toutes les autres affaires
 
 relevant de la tutelle sont susceptibles de recours au préfet dans un délai de dix jours.
 2 La Chambre des orphelins connaît des recours [Teneur du 29. 10. 2008] contre les décisions rendues par
@@ -779,8 +612,8 @@ relevant de la tutelle sont susceptibles de recours au préfet dans un délai de
 les autorités tutélaires de la commune bourgeoise de Berne.
 3 Les décisions et décisions sur recours rendues par le préfet ou la Chambre des orphelins peuvent être
 
-attaqués dans un délai de dix jours devant la Cour d’appel de la Cour suprême. L’article 23a est applicable
-par analogie à la procédure.
+attaqués dans un délai de dix jours devant la Cour suprême [Teneur du 11. 6. 2009] . L'article 23a est
+applicable par analogie à la procédure.
 Art. 41
 IV. Tuteur officiel [Teneur du 14. 3. 1995]
 Un tuteur officiel permanent peut être institué par exercer la tutelle quand il n'y a pas de personne apte à
@@ -792,7 +625,7 @@ Art. 42
 V. Dispense d'accepter les fonctions de tuteur [Teneur du 14. 3. 1995]
 Indépendamment des cas de dispense spécifiés à l'article 383, chiffres 1 à 5, CCS, peuvent décliner les
 fonctions de tuteur les membres du Conseil-exécutif et de la Cour suprême, les magistrats du ministère
-public, les préfets et les présidents de tribunal.
+public, les préfets et présidents de tribunal des tribunaux régionaux [Teneur du 11. 6. 2009] .
 Art. 43
 VI. Inventaire [Teneur du 14. 3. 1995]
 L'inventaire public prévu à l'article 398, 3e alinéa, CCS sera dressé selon les formes prescrites pour
@@ -800,6 +633,7 @@ l'inventaire public du droit successoral; l'administrateur de la masse est alors
 conseil légal [Teneur du 22. 11. 1989] ou le curateur.
 Art. 44
 VII. Garde des titres et autres, placement des avoirs en liquide [Teneur du 14. 3. 1995]
+
 1 L'autorité tutélaire prendra en sa garde les titres, objets de prix, documents importants et autres choses
 
 semblables du pupille et les déposera en lieu sûr.
@@ -865,16 +699,15 @@ tuteur.
 possible.
 Art. 51 [Teneur du 10. 4. 2008]
 5. Protection juridique [Teneur du 10. 4. 2008]
-1 L’autorité tutélaire, le tuteur et le pupille peuvent recourir contre l’apurement devant la Direction de la
+1 L'autorité tutélaire, le tuteur et le pupille peuvent recourir contre l'apurement devant la Direction de la
 
 justice, des affaires communales et des affaires ecclésiastiques.
 2 Les décisions sur recours de la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques sont susceptibles de recours dans un délai de trente jours devant la Cour d’appel de la
-Cour suprême.
+ecclésiastiques sont susceptibles de recours dans un délai de trente jours devant la Cour suprême
+[Teneur du 11. 6. 2009] .
 Art. 52
 6. Garde des comptes de tutelle
-
 1 Les comptes de tutelle approuvés et les inventaires à l'appui seront conservés dans les archives de la
 
 préfecture.
@@ -908,15 +741,13 @@ La part du bénéfice net due à chacun des indivis en participation conforméme
 déterminée, en ce qui concerne les biens-fonds, par les commissions permanentes prévues à l'article 113,
 chiffre 1 Li.
 Art. 55
-H. Asile de famille [Teneur du 22. 11. 1989]
-1 Il est permis de fonder des asiles de famille suivant les règles posées dans les articles 349 à 358 CCS.
-2 L'organisation en sera réglée par une ordonnance du Conseil-exécutif.
-
+... [Abrogé le 11. 6. 2009]
 Chapitre IV: Des successions
 Art. 56
 ... [Abrogé le 22. 11. 1989]
 Art. 57 [Teneur du 20. 5. 1973]
 B. Successions en déshérence
+
 Les successions en deshérence sont dévolues à l'Etat. La moitié de la succession revient à la commune
 du dernier domicile du défunt.
 Art. 58
@@ -925,7 +756,6 @@ I. Apposition des scellés
 1. Dans quels cas elle a lieu
 La succession doit être mise sous scellés sans retard
 1. lorsqu'on trouve un testament;
-
 2. lorsque les héritiers connus ne sont pas tous présents ou représentés ou ne sont pas tous
 majeurs;
 3. lorsque l'un des héritiers demande le bénéfice d'inventaire;
@@ -981,7 +811,6 @@ administrateur, qui a les droits et les devoirs d'un curateur.
 2 Il exerce la surveillance sur les opérations de l'inventaire et vide, sous réserve de recours, les plaintes
 
 des héritiers.
-
 Art. 65
 2. Confection de l'inventaire
 1 L'administrateur se fait remettre les biens de la succession par le fonctionnaire qui a apposé les scellés,
@@ -1031,6 +860,7 @@ Art. 70
 ... [Abrogé le 21. 5. 2000]
 Art. 71
 VI. Autres cas d'inventaire public
+
 Les règles ci-dessus concernant le bénéfice d'inventaire (art. 63 à 70) s'appliquent par analogie aux
 successions en deshérence (art. 592 CCS).
 Art. 72 [Teneur du 21. 5. 2000]
@@ -1039,7 +869,6 @@ I. Principe
 1 Les frais d’établissement d’inventaires successoraux sont retenus sur l’héritage. S’il est insuffisant, ils
 
 sont à la charge des héritiers qui ont demandé l’inventaire. S’il est insuffisant et que la commune a
-
 ordonné l’inventaire de son propre chef (en cas d’héritiers mineurs ou sous tutelle ou en cas d’absence
 d’héritiers), les frais sont à la charge de la commune.
 2 Les frais d’établissement d’un inventaire public au sens de l’article 398, 3e alinéa CCS [RS 210] sont à
@@ -1072,8 +901,8 @@ Art. 74a [Introduit le 10. 4. 2008]
 F. Protection juridique
 Les décisions et décisions sur recours du préfet ou de la préfète concernant la surveillance des
 exécuteurs testamentaires et autres représentants successoraux, les mesures conservatoires en faveur de
-la succession ainsi que l’inventaire public sont susceptibles de recours dans un délai de trente jours
-devant la Cour d’appel de la Cour suprême.
+la succession ainsi que l'inventaire public sont susceptibles de recours dans un délai de trente jours
+devant la Cour suprême [Teneur du 11. 6. 2009] .
 Chapitre V: Des droits réels
 Art. 75
 A. Accessoires
@@ -1086,6 +915,7 @@ temps que ces derniers.
 
 peuple et sera considérée, lors de l'entrée en vigueur du Code civil suisse, comme l'expression de l'usage
 suivi jusque-là.
+
 Art. 76
 B. Terres nouvelles, choses sans maître et biens du domaine public, glissements permanents de terrain
 I. Terres nouvelles [Teneur du 21. 6. 1995]
@@ -1096,7 +926,6 @@ encore, appartiennent à l'Etat.
 2 L'Etat peut attribuer ces terres aux propriétaires des fonds contigus ou les destiner à l'entretien du cours
 
 d'eau.
-
 3 Si des terrains boisés ou incultes bordant les rives d'un cours d'eau ne servent pas encore à son
 
 entretien, le Conseil-exécutif peut les affecter à cette destination.
@@ -1148,6 +977,7 @@ Art. 79a [Introduit le 7. 6. 1970]
 Pour des constructions à un niveau, contiguës et annexes, qui ne sont pas affectées au séjour permanent
 d'hommes ou d'animaux, une distance de 2 m par rapport à la limite suffit, pour autant que, dans ces
 bâtiments, la hauteur moyenne de la façade ne dépasse pas 4 m et leur superficie ne dépasse pas 60 m2.
+
 Art. 79b [Introduit le 7. 6. 1970]
 3. Parties saillantes du bâtiment
 Les parties saillantes du bâtiment, telles qu'avant-toits, perrons et balcons, ne peuvent empiéter que de
@@ -1204,6 +1034,7 @@ b Propriété
 1 Le mur de soutènement placé sur la limite est considéré comme faisant partie intégrante du fonds du
 
 propriétaire qui l'a construit. Si cela ne peut être déterminé, le mur est réputé appartenir en copropriété aux
+
 deux voisins.
 2 Au surplus sont applicables les prescriptions relatives aux murs coupe-feu.
 
@@ -1215,7 +1046,6 @@ pas une hauteur de 1,20 m à compter du sol naturel du fonds le plus élevé.
 2 Les clôtures plus hautes seront éloignées de la limite d'une distance équivalant à l'excédent de leur
 
 hauteur, mais au maximum de 3 m.
-
 3 Pour les haies à feuillage persistant, les distances à observer sont augmentées de 50 cm et comptées
 
 jusqu'au milieu de l'endroit où se trouve la plantation.
@@ -1282,7 +1112,6 @@ Les propriétaires dont les bois et forêts ne sont pas reliés suffisamment à 
 exiger, contre pleine et entière indemnité, que leur soit concédé le droit d'établir les ouvrages nécessaires
 pour la vidange, telles que dévaloirs, glissoirs, etc.
 Art. 82
-
 IV. Droits de passage, de barre et d'irrigation et clôtures
 1 Demeurent en vigueur les usages suivis jusqu'à présent ainsi que les dispositions de police ou d'ordre
 
@@ -1330,6 +1159,7 @@ Art. 86
 Art. 87 à 100
 ... [Abrogés le 26. 5. 1963 ]
 Art. 101 [Teneur du 11. 6. 2009]
+
 E. Dérivation de sources
 La loi du 23 novembre 1997 sur l’utilisation des eaux (LUE) [RSB 752.41] est applicable au captage et à la
 dérivation des sources et des eaux souterraines.
@@ -1339,7 +1169,6 @@ On ne peut partager les forêts, alpages, pâturages, fontaines et ruisseaux qui
 corporation d'allmend ou à quelque autre association de ce genre, ou dont l'exploitation ou l'usage
 rationnels deviendrait impossible par le fait même.
 Art. 103 [Teneur du 21. 6. 1995]
-
 G. Alpes de corporations
 I. Actes de disposition
 1 Les alpages et les mayens appartenant aux corporations au sens de l'article 20 Li peuvent être aliénés,
@@ -1389,6 +1218,7 @@ Art. 107
 H. Gages immobiliers
 I. Purge hypothécaire
 1 La purge hypothécaire (art. 828 à 830 du CCS) est permise.
+
 2 Le montant de la purge peut être fixé par estimation officielle (art. 113 Li) si tous les créanciers en font la
 
 demande et que l'acquéreur y consent. [Teneur du 21. 6. 1995]
@@ -1398,7 +1228,6 @@ La loi sur la Caisse hypothécaire, du 18 juillet 1875 [Abrogée, actuellement L
 complétée comme il suit:
 Art. 109
 III. Hypothèques légales
-
 1 L'hypothèque légale que les associations syndicales d'améliorations foncières peuvent faire inscrire
 
 pour assurer le paiement des contributions des propriétaires aux frais des ouvrages (art. 93, 2e al. de la
@@ -1442,6 +1271,7 @@ L'inscription des titres de gage au porteur ou au nom du propriétaire sera requ
 l'est personnellement par le propriétaire.
 Art. 112
 ... [Abrogé le 14. 3. 1995]
+
 Art. 113 [Teneur du 21. 6. 1995]
 4. Estimation officielle
 1 Les commissions d'estimation officielle des lettres de rente sont compétentes pour procéder à
@@ -1480,62 +1310,8 @@ III. Lettres de gage
 Un décret du Grand Conseil désignera les établissements de crédit foncier admis à émettre des lettres de
 gage et déterminera les conditions qu'ils devront remplir pour être autorisés à le faire ainsi que celles de
 l'émission desdits titres, sauf la future législation fédérale sur la matière.
-Art. 117 [Teneur du 10. 2. 1952]
-IV. Droit de rétention de l'Etat
-1 L'Etat a, pour récupérer les frais et les amendes auxquels le prévenu a été condamné par jugement
-
-exécutoire, un droit légal de rétention, découlant du droit public, sur les effets et les espèces trouvés en sa
-possession lors de son arrestation, de même que sur les objets, marchandises et valeurs séquestrés au
-cours de la procédure pénale. Ce droit n'existe que dans la mesure où les objets en question devraient
-être restitués au prévenu. Les objets insaisissables au sens de l'article 92 de la loi sur la poursuite [RS
-281.1] ne sont pas soumis à ce droit de rétention.
-2 Le juge instructeur doit prendre en cours d'instruction les mesures nécessaires à garantir le droit de
-
-rétention. S'il y a renvoi au juge pénal, celui-ci statue dans son jugement sur l'exercice et l'étendue du droit
-de rétention. Dans les autres cas, c'est l'autorité de renvoi qui statue en la matière. [Teneur du 22. 11. 1989]
-3 Le préfet ordonne la réalisation par vente de gré à gré ou aux enchères des objets et marchandises qui
-
-ne sont pas dégagés dans les trois mois dès l'entrée en force de la condamnation. La réalisation doit être
-annoncée publiquement, avec avis aux tiers propriétaires éventuels d'avoir à faire valoir leurs droits. Le
-produit de la vente sert à couvrir les amendes et les frais. [Les alinéas 3 à 6 constituaient les anciens alinéas
-2 à 5, selon teneur du 22. 11. 1989]
-4 Lorsqu'un tiers établit que des objets, marchandises ou espèces sont sa propriété, ils lui seront
-
-restitués. Si la réalisation est déjà opérée au moment où il établit son droit de propriété, il en touche le
-produit, déduction faite des frais de réalisation. [Les alinéas 3 à 6 constituaient les anciens alinéas 2 à 5, selon
-teneur du 22. 11. 1989]
-5 Si, dans la poursuite intentée en vue du recouvrement des dommages-intérêts fixés judiciairement ou
-
-par accord avec le prévenu, le lésé n'obtient pas de résultat parce que l'Etat a exercé son droit de
-rétention, ou si une poursuite se révèle inutile, le juge qui a rendu la sentence peut, une fois qu'elle est
-exécutoire, attribuer au lésé qui en fait la demande tout ou partie du produit de la réalisation. [Les alinéas 3
-à 6 constituaient les anciens alinéas 2 à 5, selon teneur du 22. 11. 1989]
-6 Cette demande, brièvement motivée, est à présenter dans les six mois dès le jour où le jugement a
-
-acquis force de chose jugée. La décision est susceptible d'appel lorsque le produit de la réalisation ou le
-montant réclamé atteint 8000 francs. [Teneur du 14. 3. 1995]
-Art. 118 [Teneur du 22. 11. 1989]
-K. Protection de la possession par la voie pénale
-I. Défense comminatoire
-Si le possesseur d'un bien-fonds lui en fait la demande, le juge l'autorisera à porter une défense menaçant
-d'une amende de 1000 francs au plus tout trouble de la possession. L'amende sera prononcée sur plainte
-du possesseur du bien-fonds.
-Art. 119
-
-II. Notification
-Si la défense vise des personnes déterminées, elle leur sera notifiée par huissier; si elle s'adresse à des
-personnes indéterminées, elle sera publiée et affichée à l'endroit de l'immeuble où le trouble de
-possession est à craindre, et, si cet endroit ne se laisse pas facilement préciser, à une place bien en vue.
-Art. 120 [Teneur du 22. 11. 1989]
-III. Opposition
-1 Si un intéressé n'accepte pas la défense, il formera opposition contre elle auprès du juge en faisant une
-
-déclaration orale ou écrite. Le délai d'opposition est de 30 jours à compter du jour où l'intéressé a reçu
-notification de la défense ou en a eu connaissance. Le juge informe officiellement l'auteur de la défense de
-l'opposition formée.
-2 L'opposition rend la défense inopérante à l'égard de la partie l'ayant formée. En vue de lever
-
-l'opposition, l'auteur de la défense doit agir par la voie de la procédure civile ordinaire.
+Art. 117 à 120
+... [Abrogés le 11. 6. 2009]
 Art. 121
 L. Registre foncier
 I. Circonscription [Teneur du 14. 3. 1995]
@@ -1557,6 +1333,7 @@ compétence à la Direction de la justice, des affaires communales et des affair
 4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme un
 
 conservateur ou une conservatrice responsable de la direction des affaires dans chaque bureau du
+
 registre foncier.
 5 Toute personne titulaire du brevet de notaire bernois ou d’un brevet d’avocat peut être nommée
 
@@ -1565,19 +1342,18 @@ Art. 122a
 ... [Abrogé le 28. 3. 2006]
 Art. 123
 ... [Abrogé le 28. 3. 2006]
-Art. 124 [Teneur du 10. 4. 2008]
+Art. 124 [Teneur du 11. 6. 2009]
 4. Autorité de surveillance et protection juridique [Teneur du 10. 4. 2008]
-1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques est l’autorité
+1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques est l'autorité
 
 cantonale de surveillance des bureaux du registre foncier. Elle surveille leur conduite dans les domaines
-administratif, organisationnel et technique, et passe avec eux des conventions de prestations. [Teneur du
-11. 6. 2009]
+administratif, organisationnel et technique, et passe avec eux des conventions de prestations.
 2 Les décisions sur recours de la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques sont susceptibles de recours dans un délai de trente jours devant la Cour suprême
-[Teneur du 11. 6. 2009] .
-Art. 125 [Teneur du 14. 3. 1995]
+ecclésiastiques sont susceptibles de recours dans un délai de trente jours devant la Cour suprême.
+3 Le Conseil-exécutif règle la surveillance et le pilotage par voie d'ordonnance.
 
+Art. 125 [Teneur du 14. 3. 1995]
 III. Responsabilité [Teneur du 14. 3. 1995]
 La responsabilité des agents des bureaux du registre foncier [Teneur du 11. 6. 2009] est régie par les
 dispositions de la loi sur le personnel.
@@ -1627,27 +1403,17 @@ spiritueuses aux miseurs ou en leur en servant d'une façon abusive.
 3 Les infractions à ces dispositions seront punies d'une amende de 10 à 100 francs.
 
 Art. 135
-
 B. Défense de morceler
 ... [Abrogé le 5. 12. 1986]
 Art. 136 [Teneur du 14. 3. 1995]
 C. Consignation de loyers ou de fermages [Teneur du 14. 3. 1995]
-La consignation de loyers ou de fermages au sens des articles 259g et 288, 1er alinéa CO s'effectue à
-l'office des locations du lieu où est située la chose louée ou affermée.
+La consignation de loyers ou de fermages au sens des articles 259g et 288, 1er alinéa CO s'effectue
+auprès de l'autorité régionale de conciliation [Teneur du 11. 6. 2009] du lieu où est située la chose louée ou
+affermée.
 Art. 137
 ... [Abrogé le 22. 11. 1989]
 Art. 138
-E. Courtiers de prêts et bureaux de placement
-Sont applicables en ce qui concerne les courtiers de prêts, les dispositions de la loi du 26 février 1888
-réglementant l'exercice des professions de prêteurs d'argent, d'entremetteur de prêts, de prêteur sur
-gages et de fripier et relative à la répression de l'usure [Abrogée; actuellement L du 4. 11. 1992 sur le
-commerce et l'industrie; RSB 930.1], et en ce qui a trait aux bureaux de placement les dispositions du
-concordant du 8 janvier 1887 pour la protection des jeunes gens placés à l'étranger [Par la loi du 5. 10.
-1952 (RSB 836.31) sur le service de l'emploi et l'assurance-chômage, le canton de Berne s'est retiré de ces
-concordats] ainsi que celles du règlement d'exécution du 13 février 1892 relatif au placement des
-domestiques à l'intérieur de la Suisse [Par la loi du 5. 10. 1952 (RSB 836.31) sur le service de l'emploi et
-l'assurance-chômage, le canton de Berne s'est retiré de ces concordats].
-
+... [Abrogé le 11. 6. 2009]
 Art. 138a
 ... [Abrogé le 14. 3. 1995]
 Art. 139 [Teneur du 28. 3. 2006]
@@ -1679,7 +1445,6 @@ dans la Feuille officielle cantonale.
 Art. 141 à 156
 ... [Abrogés le 22. 11. 1989]
 Titre troisième: Dispositions transitoires
-
 Chapitre premier: De la famille
 Art. 157
 Biens de famille
@@ -1722,6 +1487,7 @@ foncier fédéral.
 3 Lorsqu'il fera l'annotation, le conservateur ou la conservatrice du registre foncier [Teneur du 28. 3. 2006]
 
 rendra d'office et par une missive spéciale les intéressés attentifs aux prescriptions qui précèdent.
+
 Art. 163
 4. Hypothèques réservées
 Dans les cas d'hypothèque réservée, les intéressés peuvent aussi demander, moyennant convention
@@ -1735,7 +1501,6 @@ articles 160 et 161 ci-dessus.
 2 Il ne sera pas perçu de droits proportionnels, mais un émolument fixe pour l'inscription et la confection
 
 des nouveaux titres prévus dans l'article 163; cet émolument sera fixé par un décret du Grand Conseil.
-
 3 Les frais de la réquisition d'inscription seront supportés conjointement par les intéressés.
 
 Art. 165
@@ -1763,8 +1528,8 @@ C. Registre foncier fédéral
 I. Introduction
 1 Le registre foncier fédéral sera introduit sur la base du cadastre des communes et des feuillets du
 
-registre foncier cantonal (loi du 27 juin 1909 [Abrogée par L du 14. 3. 1995 sur l'organisation des juridictions
-civile et pénale; RSB 161.1]).
+registre foncier cantonal (loi du 27 juin 1909 [Abrogée, actuellement L du 11. 6. 2009 sur l'organisation des
+autorités judiciaires et du Ministère public (LOJM); RSB 161.1]).
 2 Il peut l'être simultanément pour tout le canton ou successivement par districts ou par communes.
 3 La Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du 10. 11.
 
@@ -1781,6 +1546,7 @@ l'inscription au journal aura les effets conférés par le nouveau droit.
 3 Les propriétaires d'immeubles qui, au moment de l'introduction du registre foncier fédéral, n'auront pas
 
 fait inscrire leur droit de propriété dans le registre foncier cantonal conformément à la loi, seront tenus de
+
 le faire dans un délai qui sera fixé par le Conseil-exécutif.
 4 Ce délai expiré, le conseil municipal requerra d'office l'inscription, aux frais du propriétaire.
 
@@ -1792,7 +1558,6 @@ en servitudes foncières) et inscrits comme tels, ou bien ils doivent être ment
 convenable.
 Art. 170 [Teneur du 28. 3. 2006]
 IV. Direction des travaux de révision et d'introduction [Teneur du 14. 3.1995]
-
 1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme un
 
 conservateur ou une conservatrice du registre foncier spéciale chargée de diriger les travaux de révision
@@ -1822,7 +1587,7 @@ l'autre (art. 61 1er al. [Actuellement article 59, 1er alinéa] du Titre final C
 Art. 174
 ... [Abrogé]
 Art. 175
-... [Abrogé par le CPCB du 7. 7. 1918; RSB 271.1]
+... [Abrogé]
 Art. 176
 ... [Abrogé le 28. 3. 2006]
 Art. 177
@@ -1834,6 +1599,7 @@ ne soient réservées par le Code civil suisse.
 2 Il en sera de même des dispositions de droit civil en vigueur dans le Jura bernois et Laufonnais [Teneur
 
 du 21. 6. 1978], en particulier du Code civil français et du Code de procédure civile français.
+
 3 Seront notamment abrogés les actes législatifs mentionnés dans le second appendice de la présente loi.
 
 Art. 178
@@ -1887,6 +1653,7 @@ d'attributions administratives du Conseil-exécutif (art. 18); en vigueur dès l
 BL 1970/234; en vigueur dès le 1. 1. 1971
 5.3.1972 L
 BL 1972/87; en vigueur dès le 1. 4. 1972
+
 6.9.1972 L
 BL 1972/301; en vigueur dès le 1. 1. 1973
 6.2.1973 L
@@ -1898,7 +1665,6 @@ BL 1977/42; en vigueur dès le 1. 7. 1977
 8.2.1978 L
 BL 1978/47; en vigueur dès le 1. 1. 1979
 21.6.1978 O
-
 BL 1978/115; O sur l'adaptation de la législation du canton de Berne dans ses nouvelles frontières (ch. 8);
 en vigueur dès le 1. 1. 1979
 5.12.1986 L
@@ -1939,6 +1705,7 @@ ROB 04–70 (II.); Code de procédure civile du canton de Berne (CPC); en vigueu
 ROB 05–46; en vigueur dès le 1. 8. 2005
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 22.11.2005 L
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
@@ -1951,7 +1718,6 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 28.11.2006 L
 ROB 07–50 (art. 16); L sur l'harmonisation des registres officiels (LReg); en vigueur dès le 1. 7. 2007
 21.9.2007 L
-
 ROB 07–101; en vigueur dès le 1. 12. 2007
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
@@ -1961,7 +1727,6 @@ procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
 11.6.2009 L
 ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
 de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2010 [ACE no
-1885 du 28 octobre 2009; ROB 10–5]
-
+1885 du 28 octobre 2009; ROB 10–5] et le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
 24.3.2010 L
 ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
