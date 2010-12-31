@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 05"
 title: "Loi sur le service de l’emploi et la location de services"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/172287/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31129"
 format: "pdf"
 ---
@@ -26,15 +26,14 @@ Chapitre I Dispositions générales
 Art. 1 (3) Dispositions applicables
 Le service de l’emploi, la location de services, les licenciements collectifs et fermetures d’entreprises sont réglés par :
 a) la loi fédérale sur le service de l’emploi et la location de services, du 6 octobre 1989 (ci-après : la loi fédérale);
-b) les articles 335 d et suivants du code des obligations.
+b) les articles 335d et suivants du code des obligations.
 Art. 2 Compétence
 Le Conseil d’Etat désigne l’autorité cantonale compétente (ci-après : l’autorité compétente) au sens de la législation fédérale en matière de placement privé, de location de services et
 de service public de l’emploi.
 
 Chapitre II Placement privé et location de services
 Art. 3 Autorisation
-1 Une autorisation est nécessaire pour effectuer du placement privé ou de la location de services selon les prescriptions de la loi fédérale sur le service de l’emploi et la location de
-services, du 6 octobre 1989 (ci-après : loi fédérale).
+1 Une autorisation est nécessaire pour effectuer du placement privé ou de la location de services selon les prescriptions de la loi fédérale.
 2 L’autorisation est délivrée par l’autorité compétente pour une durée illimitée.
 Art. 4 Surveillance et contrôle
 1 Les activités de placement privé et de location de services sont soumises à la surveillance de l’autorité compétente.
@@ -49,12 +48,7 @@ Le bailleur de services dépose les sûretés prévues par la loi fédérale aup
 Art. 7 Emploi des sûretés
 Le Conseil d’Etat désigne l’autorité cantonale compétente pour régler le sort des sûretés en cas de faillite et précise les modalités d’exécution.
 Art. 8 (1)
-Art. 9 Litiges
-La procédure applicable aux litiges opposant le placeur au demandeur d’emploi ainsi qu’au sujet du contrat de placement est régie par les articles 337 à 346 de la loi de procédure civile
-genevoise, du 10 avril 1987.
-Art. 10(5)
-La procédure applicable aux litiges opposant le bailleur de services au travailleur ainsi qu'au sujet du contrat de travail est régie par la loi genevoise sur la juridiction des prud'hommes,
-du 25 février 1999.
+[Art. 9, 10](11)
 
 Chapitre III Service public de l’emploi
 Section 1 Organisation
@@ -86,14 +80,16 @@ Art. 16 Commissions et sous-commissions
 2 Les commissions suivantes, notamment, dépendent du conseil :
 a) la commission tripartite pour l'économie chargée de donner des préavis, notamment pour toutes les demandes d'octroi d'autorisation de travail pour étrangers;
 b) la commission de réinsertion professionnelle chargée de promouvoir les mesures propres à faciliter la réinsertion des chômeurs dans la vie professionnelle; (8)
-c) la commission des mesures d’accompagnement chargée d’instruire les plaintes ou questions qui lui sont transmises par le conseil de surveillance. (9)
+c) la commission des mesures d’accompagnement chargée d’instruire les plaintes ou questions qui lui sont transmises par le conseil de surveillance; (10)
+d) la commission pour la surveillance des marchés publics chargée de coordonner les actions à entreprendre en cas de violation importante des conditions de travail ou de salaire
+par des entreprises actives sur des marchés publics.(12)
 3 Le règlement d’exécution précise la composition et les compétences des commissions et des sous-commissions.
 Art. 17(2) Experts
 Les commissions et sous-commissions, au sens de l’article 16, avec l’agrément du conseil, peuvent faire appel à des experts. Elles peuvent entendre des représentants des
-
 groupements intéressés.
 Art. 18 Carte de contrôle
 1 L’autorité compétente délivre une carte de contrôle cantonale aux personnes sans travail qui sollicitent une aide pour leur placement.
+
 2 Le règlement d’exécution précise les modalités de remise et de retrait de la carte, ainsi que les voies de recours.
 Art. 19 Rapport annuel
 L’autorité compétente établit un rapport annuel sur son activité. Le conseil se prononce sur son contenu.
@@ -127,7 +123,7 @@ d) la date de la fin des rapports de service.
 
 Section 2(3) Obligations de l’employeur en vertu du code des obligations
 Art. 24(3) Obligation de notifier
-1 Dans les cas prévus aux articles 335 d et suivants du code des obligations, l’employeur doit en outre notifier par écrit à l’autorité compétente tout projet de licenciement collectif.
+1 Dans les cas prévus aux articles 335d et suivants du code des obligations, l’employeur doit en outre notifier par écrit à l’autorité compétente tout projet de licenciement collectif.
 Contenu
 
 2 Cette notification, dont une copie est transmise à la représentation des travailleurs ou, à défaut, aux travailleurs, comprend les résultats de la consultation des travailleurs et tous les
@@ -157,13 +153,13 @@ Chapitre IV(4) Sanctions pénales
 Art. 26(4)
 Art. 27(7) Infractions au droit fédéral
 1 L'autorité compétente prononce l'amende prévue à l'article 39 de la loi fédérale.
-2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (9)
 Art. 28 Infractions au droit cantonal
 1 Tout contrevenant à la présente loi ou à ses dispositions d’exécution est passible d’une amende de 5 000 F au maximum.
 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un
 établissement analogue.(7)
 3 L'autorité compétente prononce l'amende. (7)
-4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (7)
+4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (9)
 
 Chapitre V Dispositions finales et transitoires
 Art. 29 Règlement d’exécution
@@ -172,9 +168,9 @@ Art. 30 Clause abrogatoire
 La loi sur le service de l’emploi, du 30 avril 1955, est abrogée.
 Art. 31 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
-
 Art. 32 Dispositions transitoires
 1 Les autorisations délivrées aux entreprises de travail temporaire (entreprises de location de services) sous l’empire de l’ancien droit sont valables jusqu’au 1 er juillet 1992.
+
 2 Pour le surplus, l’article 43 de la loi fédérale est applicable.
 
 RSG
@@ -208,14 +204,18 @@ Entrée en vigueur
 12.03.2004
 17.11.2006
 25.01.2008
+27.08.2009
 02.07.2010
+28.11.2010
 
 01.01.2000
 01.06.2002
 15.05.2004
 27.01.2007
 08.04.2008
+01.01.2011
 31.08.2010
+01.01.2011
 
 Modifications :
 1. a. : 8 (ATF 120 Ia 89)
@@ -232,4 +232,6 @@ n.t. : 1, 23-24
 6. n.t. : 12
 7. n. : 28/3-4; n.t. : 27, 28/2
 8. n.t. : 16/2
-9. n. : 16/2c; a. : 12/4
+9. n.t. : 27/2, 28/4
+10. n. : 16/2c; a. : 12/4
+11. a. : 9, 10
