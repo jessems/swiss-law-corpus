@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "252"
 title: "Verordnung des Obergerichtes über die Geschäftsführung der Grundbuchämter und die Einführung des eidgenössischen Grundbuches"
 lang: "de"
-version: "2005-01-01"
-source: "https://zh.odat.ch/cc/252-049.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/252-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22408"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,9 +16,9 @@ Verordnung des Obergerichtes über die Geschäftsführung der Grundbuchämter un
 
 Das Obergericht,
 
-in Anwendung der §§ 218, 220 Abs. 3, 266, 273 und 274 des Einführungsgesetzes zum Zivilgesetzbuch[^2],
+in Anwendung der §§ 218, 220 Abs. 2, 266, 273 und 274 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911[^2][^3]
 
-verordnet:
+beschliesst:
 
 # Erster Abschnitt: Vorschriften über die Führung der Grundbucheinrichtungen
 
@@ -26,17 +26,17 @@ verordnet:
 
 ###### § 1 I. Im Allgemeinen
 
-Das Grundbuch wird nach den Vorschriften des eidgenössischen Grundbuchrechtes[^3] und den ergänzenden Bestimmungen dieser Verordnung geführt.
+<sup>1</sup> Das Grundbuch wird nach den Vorschriften des eidgenössischen Grundbuchrechtes[^4] und den ergänzenden Bestimmungen dieser Verordnung geführt.
 
-Soweit für die das Grundbuch ergänzenden Bücher, Verzeichnisse, Beschreibungen, Belege und Anzeigen nicht bundesrechtlich bestimmte Formen vorgeschrieben sind, ist das Obergericht zuständig zum Erlass weiterer Weisungen, verbindlicher Formulare und von Ausführungsmustern.
+<sup>2</sup> Soweit für die das Grundbuch ergänzenden Bücher, Verzeichnisse, Beschreibungen, Belege und Anzeigen nicht bundesrechtlich bestimmte Formen vorgeschrieben sind, ist das Obergericht zuständig zum Erlass weiterer Weisungen, verbindlicher Formulare und von Ausführungsmustern.
 
 ###### § 2 II. Besondere Weisungen
 
 Das Obergericht wird die Grundbuchverwalter durch Dienstanweisungen auf dem laufenden halten über:
 
-- a) die nach der jeweiligen Gesetzgebung bestehenden allgemeinen Verfügungsbeschränkungen (Veräusserungs- und Belastungsverbote und dergleichen);
-- b) die öffentlichrechtlichen Eigentumsbeschränkungen, die im Sinne von Art. 962 ZGB[^4] im Grundbuch angemerkt werden können;
-- c) die nach eidgenössischen oder kantonalen Vorschriften zu erlassenden Anzeigen.
+- a. die nach der jeweiligen Gesetzgebung bestehenden allgemeinen Verfügungsbeschränkungen (Veräusserungs- und Belastungsverbote und dergleichen),
+- b. die öffentlichrechtlichen Eigentumsbeschränkungen, die im Sinne von Art. 962 ZGB[^5] im Grundbuch angemerkt werden können,
+- c. die nach eidgenössischen oder kantonalen Vorschriften zu erlassenden Anzeigen.
 
 ## B. Haupt- und Hilfsbücher, Register und Verzeichnisse
 
@@ -48,27 +48,27 @@ Im Anschluss an den Vollzug der grundbuchlichen Eintragungen oder nach Eintritt 
 
 Bei allen Einträgen in den Haupt- und Hilfsbüchern, Registern und Verzeichnissen ist durch geeignete Hinweise der Zusammenhang mit den entsprechenden übrigen Einträgen, den Belegen und den früheren Buchungen herzustellen.
 
-###### § 5 3. Kartenregister – a) Im Allgemeinen
+###### § 5 3. Kartenregister – a. Im Allgemeinen
 
-Werden bei den in Kartenform geführten Registern und Verzeichnissen oder bei den auf losen Blättern geführten Hilfsbüchern (Servitutenprotokoll u. a.) einzelne Blätter herausgenommen, so sind deren Standorte zu markieren; die herausgenommenen Bestandteile sind in der Regel täglich vor Arbeitsschluss wieder einzureihen. Ausgeschiedene Karten und Blätter sind geordnet aufzubewahren.
+Werden bei den in Kartenform geführten Registern und Verzeichnissen oder bei den auf losen Blättern geführten Hilfsbüchern (Servitutenprotokoll u.a.) einzelne Blätter herausgenommen, so sind deren Standorte zu markieren; die herausgenommenen Bestandteile sind in der Regel täglich vor Arbeitsschluss wieder einzureihen. Ausgeschiedene Karten und Blätter sind geordnet aufzubewahren.
 
-###### § 5a b) Hauptbuch auf losen Blättern
+###### § 5a b. Hauptbuch auf losen Blättern
 
-Werden lose Hauptbuchblätter aus der Kartei genommen, so sind sie offen in eine Sichtmappe Format A3 zu legen und nach Gebrauch sofort, spätestens aber vor Arbeitsschluss wieder in die Kartei einzureihen. Vor jedem Arbeitsschluss ist die Vollständigkeit der Grundbuchblätter zu prüfen.
+<sup>1</sup> Werden lose Hauptbuchblätter aus der Kartei genommen, so sind sie offen in eine Sichtmappe Format A3 zu legen und nach Gebrauch sofort, spätestens aber vor Arbeitsschluss wieder in die Kartei einzureihen. Vor jedem Arbeitsschluss ist die Vollständigkeit der Grundbuchblätter zu prüfen.
 
-Die geschlossenen losen Blätter verbleiben in der Kartei. Das Obergericht kann für einzelne Ämter oder Gemeinden (Quartiere) periodisch die Ausscheidung anordnen.
+<sup>2</sup> Die geschlossenen losen Blätter verbleiben in der Kartei. Das Obergericht kann für einzelne Ämter oder Gemeinden (Quartiere) periodisch die Ausscheidung anordnen.
 
 ###### § 6 4. Nachprüfung
 
-Alle neuen Einträge in den Haupt- und Hilfsbüchern, Registern und Verzeichnissen sind in kurzen Zeitabständen genau nachzuprüfen und mit den Belegen zu vergleichen. Diese Prüfung nimmt der Grundbuchverwalter, ein Notar-Stellvertreter oder ein erfahrener Grundbuchbeamter gemeinsam mit einem anderen Angestellten vor.
+<sup>1</sup> Alle neuen Einträge in den Haupt- und Hilfsbüchern, Registern und Verzeichnissen sind in kurzen Zeitabständen genau nachzuprüfen und mit den Belegen zu vergleichen. Diese Prüfung nimmt der Grundbuchverwalter, ein Notar-Stellvertreter oder ein erfahrener Grundbuchbeamter gemeinsam mit einem anderen Angestellten vor.
 
-Der leitende Beamte bringt im Tagebuch bei den geprüften Eintragungen sein Revisionszeichen an.
+<sup>2</sup> Der leitende Beamte bringt im Tagebuch bei den geprüften Eintragungen sein Revisionszeichen an.
 
-###### § 7[^5] II. Vom Bundesrecht vorgeschriebene Register – 1. Eigentümerregister
+###### § 7[^6] II. Vom Bundesrecht vorgeschriebene Register – 1. Eigentümerregister
 
-Im Eigentümerregister sind für die natürlichen Personen die folgenden Personenangaben zu führen: Familienname, Doppelname (Art. 160 Abs. 2 ZGB[^4]), allenfalls Allianzname, Vornamen, Geburtsdatum, Bürgerort, Zivilstand, Güterstand, sofern durch ihn die Verfügungsbefugnis des Eigentümers beschränkt ist (Gütergemeinschaft, Güterverbindung), Wohnadresse und Zustelladresse.
+<sup>1</sup> Im Eigentümerregister sind für die natürlichen Personen die folgenden Personenangaben zu führen: Familienname, Doppelname (Art. 160 Abs. 2 ZGB[^5]), allenfalls Allianzname, Vornamen, Geburtsdatum, Bürgerort, Zivilstand, Güterstand, sofern durch ihn die Verfügungsbefugnis des Eigentümers beschränkt ist (Gütergemeinschaft, Güterverbindung), Wohnadresse und Zustelladresse.
 
-Es kann auf gesetzliche oder rechtsgeschäftliche Stellvertretungsverhältnisse hingewiesen werden.
+<sup>2</sup> Es kann auf gesetzliche oder rechtsgeschäftliche Stellvertretungsverhältnisse hingewiesen werden.
 
 ###### § 8 2. Gläubigerregister
 
@@ -76,7 +76,7 @@ Das Gläubigerregister besteht aus einer fortlaufend nummerierten Sammlung der G
 
 ###### § 9 3. Register der Verzeichnisse
 
-Das Archivbuch bildet das in der eidgenössischen Grundbuchverordnung[^6] vorgeschriebene Registerverzeichnis.
+Das Archivbuch bildet das in der eidgenössischen Grundbuchverordnung[^7] vorgeschriebene Registerverzeichnis.
 
 ###### § 10 III. Kantonale Register und Verzeichnisse – 1. Arten
 
@@ -84,127 +84,127 @@ Ausser den vom Bundesrecht vorgeschriebenen werden folgende kantonale Register u
 
 - 1. das Servitutenprotokoll (§ 11),
 - 2.
-- 3. [^7] der Kataster (§ 13),
-- 4. [^7] die Angaben der Gebäudeversicherung,
+- 3. [^8] der Kataster (§ 13),
+- 4. [^8] die Angaben der Gebäudeversicherung,
 - 5. das Verzeichnis der Korporationsteilrechte (§ 68),
 - 6. das Strassenverzeichnis (§ 66),
 - 7. das Verzeichnis der öffentlichen Gewässer (§ 66),
 - 8. das Flurwegverzeichnis (§ 67),
-- 9. [^7] das Schuldbriefregister (§ 14),
-- 10. [^8]
+- 9. [^8] das Schuldbriefregister (§ 14),
+- 10. [^9]
 - 11. die Sammlung der Doppel der Anzeigen an die Grundpfandgläubiger (§ 16).
 
 ###### § 11 2. Servitutenprotokoll
 
-Die Dienstbarkeiten und Grundlasten werden in ihrem vollständigen Wortlaut in das Servitutenprotokoll eingetragen. Jeder Eintrag erfolgt auf besonderem Blatt mit Nummer. Die Blätter sind nach Nummern geordnet aufzubewahren.[^5]
+<sup>1</sup> Die Dienstbarkeiten und Grundlasten werden in ihrem vollständigen Wortlaut in das Servitutenprotokoll eingetragen. Jeder Eintrag erfolgt auf besonderem Blatt mit Nummer. Die Blätter sind nach Nummern geordnet aufzubewahren.[^6]
 
-Das Servitutenprotokoll ist so nachzuführen, dass die beteiligten Grundstücke und der Geltungsbereich aus dem Eintrag jederzeit ersichtlich sind.
+<sup>2</sup> Das Servitutenprotokoll ist so nachzuführen, dass die beteiligten Grundstücke und der Geltungsbereich aus dem Eintrag jederzeit ersichtlich sind.
 
 ###### § 12
 
-###### § 13[^7] 4. Kataster
+###### § 13[^10]
 
-Der Kataster wird elektronisch, als Buch oder in Kartenform nachgeführt.
-
-###### § 14[^7] 5. Schuldbriefregister
+###### § 14[^8] 5. Schuldbriefregister
 
 Ins Schuldbriefregister sind alle neuen und beim Grundbuchamt eingehenden Pfandtitel einzutragen. Dieses dient zugleich als Kontrolle für die Schuldbriefformulare.
 
-###### § 15[^8]
+###### § 15[^9]
 
 ###### § 16 7. Anzeigen an die Grundpfandgläubiger
 
-Die von den Grundpfandgläubigern unterzeichneten Doppel – der Anzeigen der Schuldübernahme (Art. 834 und 846 ZGB[^4]) sowie
+<sup>1</sup> Die von den Grundpfandgläubigern unterzeichneten Doppel – der Anzeigen der Schuldübernahme (Art. 834 und 846 ZGB[^5]) sowie
 
-- der Anzeigen infolge Erbganges, Erbausscheidung, Änderung des ehelichen Güterstandes usw. sind, nach den Ordnungsnummern geordnet, aufzubewahren. Beim Geschäft (im Tagebuch oder auf der Urkunde) ist auf die Ordnungsnummer der Anzeigen hinzuweisen. Über die ausstehenden Anzeigendoppel ist Kontrolle zu führen. In den Anzeigen ist bei entgeltlicher Handänderung der Erwerbspreis anzugeben.
+- der Anzeigen infolge Erbganges, Erbausscheidung, Änderung des ehelichen Güterstandes usw. sind, nach den Ordnungsnummern geordnet, aufzubewahren. Beim Geschäft (im Tagebuch oder auf der Urkunde) ist auf die Ordnungsnummer der Anzeigen hinzuweisen. Über die ausstehenden Anzeigendoppel ist Kontrolle zu führen.
 
-###### § 17[^7] 8. Nummerierung
+<sup>2</sup> In den Anzeigen ist bei entgeltlicher Handänderung der Erwerbspreis anzugeben.
+
+###### § 17[^8] 8. Nummerierung
 
 Die Anzeigen an die Grundpfandgläubiger sind zu nummerieren; mit der Nummerierung ist jedes Kalenderjahr neu zu beginnen.
 
 ## C. Belege
 
-###### § 18 I. Hauptakten
+###### § 18[^3] I. Hauptakten
 
-Die öffentlichen Urkunden über die Begründung, Änderung und Aufhebung dinglicher Rechte an Grundstücken bilden zusammen mit den übrigen Belegen über den Rechtsgrundausweis und das Verfügungsrecht (wie vor allem schriftliche Verträge, Erbenbescheinigungen, Urteile, Anmeldungen) die Hauptakten und sind einzubinden (Urkundenbuch A).
+Die öffentlichen Urkunden über die Begründung, Änderung und Aufhebung dinglicher Rechte an Grundstücken bilden zusammen mit den übrigen Belegen über den Rechtsgrundausweis und das Verfügungsrecht (wie vor allem schriftliche Verträge, Erbenbescheinigungen, Urteile, Anmeldungen) die Hauptakten (Urkundenbuch A) und sind sicher aufzubewahren.
 
-###### § 18a[^9] I – a. Telefonische Anmeldung
+###### § 18a[^11] I – a. Telefonische Anmeldung
 
 Wird die Grundbuchanmeldung im Sinne von Art. 13 Abs. 4 GBV telefonisch übermittelt, so ist der Name der anrufenden Person, die Bezeichnung der Behörde oder des Gerichts, der Inhalt der Grundbuchanmeldung unverzüglich zu protokollieren. Dieses Protokoll, bei elektronischer Übermittlung der entsprechende Ausdruck, ist zu den Anmeldungsbelegen (Hauptbeleg) zu legen.
 
 ###### § 19 II. Nebenakten
 
-Nicht einzubinden sind die Nebenakten, z. B. Zivilstandsakten, behördliche Genehmigungen, Vollmachten, Zustimmungs- und Verzichtserklärungen und Korrespondenzen.
+<sup>1</sup> Die Nebenakten umfassen z.B. Zivilstandsakten, behördliche Genehmigungen, Vollmachten, Zustimmungs- und Verzichtserklärungen und Korrespondenzen.[^3]
 
-Die Nebenakten erhalten die gleichen Nummern wie die Hauptakten, zu denen sie gehören.
+<sup>2</sup> Die Nebenakten erhalten die gleichen Nummern wie die Hauptakten, zu denen sie gehören.
 
 ###### § 20 III. Empfangsscheine
 
-Die Aushändigung von Pfandtiteln darf nur gegen Empfangsbescheinigung erfolgen.
+<sup>1</sup> Die Aushändigung von Pfandtiteln darf nur gegen Empfangsbescheinigung erfolgen.
 
-Für die Rücksendung von Empfangsscheinen und der Doppel von Anzeigen an die Grundpfandgläubiger (§ 16) ist ein frankierter Briefumschlag beizulegen.
+<sup>2</sup> Für die Rücksendung von Empfangsscheinen und der Doppel von Anzeigen an die Grundpfandgläubiger (§ 16) ist ein frankierter Briefumschlag beizulegen.
 
-Die Empfangsscheine und Anzeigendoppel sind nach den Ordnungsnummern der Verzeichnisse geordnet abzulegen.
+<sup>3</sup> Die Empfangsscheine und Anzeigendoppel sind nach den Ordnungsnummern der Verzeichnisse geordnet abzulegen.
 
 ## D. Errichtung, Erhöhung und Löschung der Pfandtitel
 
 ###### § 21 I. Errichtung – 1. Formulare
 
-Neue Schuldbriefe sind auf vornummerierten Schuldbriefformularen auszustellen.
+<sup>1</sup> Neue Schuldbriefe sind auf vornummerierten Schuldbriefformularen auszustellen.
 
-Die Schuldbriefformulare sind vom Grundbuchverwalter am Ende jeden Monats zu kontrollieren. Unbrauchbar gewordene Formulare sind vor der Beseitigung dem Notariatsinspektorat vorzulegen.
+<sup>2</sup> Die Schuldbriefformulare sind vom Grundbuchverwalter am Ende jeden Monats zu kontrollieren. Unbrauchbar gewordene Formulare sind vor der Beseitigung dem Notariatsinspektorat vorzulegen.
 
-###### § 22[^10] 2. Prüfung und Unterzeichnung
+###### § 22[^12] 2. Prüfung und Unterzeichnung
 
 Bevor die Pfandtitel ausgehändigt werden, sind die Einträge zu revidieren (§ 6), die Pfandtitel zu prüfen und durch den Grundbuchverwalter zu unterzeichnen. Auf den Titeln ist das Kollationszeichen anzubringen.
 
 ###### § 23 3. Fristen
 
-Der Grundbuchverwalter sorgt für ungesäumte Auslieferung der Pfandtitel.
+<sup>1</sup> Der Grundbuchverwalter sorgt für ungesäumte Auslieferung der Pfandtitel.
 
-Begründeten Gesuchen um raschere Aushändigung eines Pfandtitels ist nach Möglichkeit zu entsprechen.[^10]
+<sup>2</sup> Begründeten Gesuchen um raschere Aushändigung eines Pfandtitels ist nach Möglichkeit zu entsprechen.[^12]
 
-...[^11]
+<sup>3</sup> ...[^13]
 
-###### § 24[^11]
+###### § 24[^13]
 
 ###### § 25 II. Erhöhung
 
-Bei Schuldbrieferhöhungen sind die §§ 22 und 23 anzuwenden.[^10]
+<sup>1</sup> Bei Schuldbrieferhöhungen sind die §§ 22 und 23 anzuwenden.[^12]
 
-Bei der Abgabe der Grundbuchanmeldung für die Erhöhung eines Schuldbriefs hat dieser dem Grundbuchamt vorzuliegen.[^9]
+<sup>2</sup> Bei der Abgabe der Grundbuchanmeldung für die Erhöhung eines Schuldbriefs hat dieser dem Grundbuchamt vorzuliegen.[^11]
 
-###### § 26[^7] III. Löschung – 1. Form
+###### § 26[^8] III. Löschung – 1. Form
 
-Die Entkräftung des Pfandtitels wird nach den Vorschriften der eidgenössischen Grundbuchverordnung[^6] vorgenommen. Im Löschungsvermerk ist die Ordnungsnummer des Schuldbriefregisters anzugeben.
+<sup>1</sup> Die Entkräftung des Pfandtitels wird nach den Vorschriften der eidgenössischen Grundbuchverordnung[^7] vorgenommen. Im Löschungsvermerk ist die Ordnungsnummer des Schuldbriefregisters anzugeben.
 
-Im Schuldbriefregister ist das Datum der Löschung einzutragen.
+<sup>2</sup> Im Schuldbriefregister ist das Datum der Löschung einzutragen.
 
 ###### § 27 2. Aufbewahrung und Beseitigung
 
-Die entkräfteten Pfandtitel werden aufbewahrt, bis der Revisor des Notariatsinspektorates im Schuldbriefregister die Bescheinigung über die Kontrolle der Löschung angebracht hat. Alsdann sind die Titel zu vernichten.[^7]
+<sup>1</sup> Die entkräfteten Pfandtitel werden aufbewahrt, bis der Revisor des Notariatsinspektorates im Schuldbriefregister die Bescheinigung über die Kontrolle der Löschung angebracht hat. Alsdann sind die Titel zu vernichten.[^8]
 
-Von Namenschuldbriefen werden jedoch die Bogen mit Übertragungsvermerken bei den Nebenakten aufbewahrt. Verlangt der Grundeigentümer die Aushändigung eines gelöschten Namentitels, der Übertragungsvermerke enthält, ist vom Bogen mit den Übertragungsvermerken eine durch den Grundbuchverwalter unterschriftlich bestätigte Kopie zu den Nebenakten zu legen.[^5]
+<sup>2</sup> Von Namenschuldbriefen werden jedoch die Bogen mit Übertragungsvermerken bei den Nebenakten aufbewahrt. Verlangt der Grundeigentümer die Aushändigung eines gelöschten Namentitels, der Übertragungsvermerke enthält, ist vom Bogen mit den Übertragungsvermerken eine durch den Grundbuchverwalter unterschriftlich bestätigte Kopie zu den Nebenakten zu legen.[^6]
 
-###### § 27a[^5] 3. Ausnahmen
+###### § 27a[^6] 3. Ausnahmen
 
-Verlangt der Grundeigentümer die Aushändigung des gelöschten Pfandtitels, so hat er dessen Empfang zu bescheinigen.
+<sup>1</sup> Verlangt der Grundeigentümer die Aushändigung des gelöschten Pfandtitels, so hat er dessen Empfang zu bescheinigen.
 
-Bei der Neuausstellung eines Pfandtitels darf der gelöschte Titel weder dem Gläubiger noch dem Grundeigentümer herausgegeben werden.
+<sup>2</sup> Bei der Neuausstellung eines Pfandtitels darf der gelöschte Titel weder dem Gläubiger noch dem Grundeigentümer herausgegeben werden.
 
 ## E. Besondere Rechtsverhältnisse
 
 ###### § 28 I. Prekaristische Verhältnisse
 
-Gestattet ein Grundeigentümer den Fortbestand eines tatsächlichen Zustandes auf Zusehen hin (z. B. Näherbaute, Leitung), so kann dieses prekaristische Verhältnis im Grundbuch angemerkt werden, sofern ein gutgläubiger Dritter ohne diesen Hinweis auf ein dingliches Recht schliessen könnte.
+Gestattet ein Grundeigentümer den Fortbestand eines tatsächlichen Zustandes auf Zusehen hin (z.B. Näherbaute, Leitung), so kann dieses prekaristische Verhältnis im Grundbuch angemerkt werden, sofern ein gutgläubiger Dritter ohne diesen Hinweis auf ein dingliches Recht schliessen könnte.
 
-###### § 29 II. Kanzleisperre
+###### § 29[^3] II. Kanzleisperre
 
-Von Strafverfolgungs- und Gerichtsbehörden erlassene Kanzleisperren nach kantonalem Prozessrecht sind im Grundbuch anzumerken und im Eigentümerverzeichnis zu erwähnen. Sie schliessen im Umfang der Anordnung jede Verfügung über das Grundstück aus.
+Von Strafverfolgungs- und Gerichtsbehörden erlassene prozessrechtliche Kanzleisperren sind im Grundbuch anzumerken. Im Umfang der Anordnung ist jede Verfügung über das Grundstück ausgeschlossen, es sei denn, es liege die erforderliche Zustimmung vor.
 
 ###### § 30 III. Gesetzliche Pfandrechte des kantonalen Rechtes
 
-Bei der Eintragung von gesetzlichen Pfandrechten des kantonalen Rechtes sind die Bestimmungen der eidgenössischen Grundbuchverordnung[^6] über die Eintragung der Pfandrechte für Bodenverbesserungen sinngemäss anzuwenden.
+Bei der Eintragung von gesetzlichen Pfandrechten des kantonalen Rechtes sind die Bestimmungen der eidgenössischen Grundbuchverordnung[^7] über die Eintragung der Pfandrechte für Bodenverbesserungen sinngemäss anzuwenden.
 
 ###### § 31 IV. Aufnahme neuer Gebäude
 
@@ -212,39 +212,73 @@ Vor der Aufnahme eines neuen Gebäudes in das Grundbuch hat sich der Grundbuchve
 
 ###### § 32 V. Miteintragung – 1. Anmeldung
 
-Bezieht sich ein Rechtsgeschäft auf verschiedene Grundstücke, die sich in mehreren Grundbuchamtskreisen des Kantons Zürich befinden, so kann die Anmeldung in jedem dieser Kreise abgegeben werden.
+<sup>1</sup> Bezieht sich ein Rechtsgeschäft auf verschiedene Grundstücke, die sich in mehreren Grundbuchamtskreisen des Kantons Zürich befinden, so kann die Anmeldung in jedem dieser Kreise abgegeben werden.
 
-Der Grundbuchverwalter veranlasst die Eintragung bei den anderen Grundbuchämtern durch Zustellung eines Auszuges mit Anmeldung.
+<sup>2</sup> Der Grundbuchverwalter veranlasst die Eintragung bei den anderen Grundbuchämtern durch Zustellung eines Auszuges mit Anmeldung.
 
 ###### § 33 2. Verfahren beim ersuchten Amt
 
-Steht der Miteintragung nichts entgegen, so ist dies vom ersuchten Amt mit der Bescheinigung über die Anmeldung zu bestätigen.
+<sup>1</sup> Steht der Miteintragung nichts entgegen, so ist dies vom ersuchten Amt mit der Bescheinigung über die Anmeldung zu bestätigen.
 
-Die Eintragung im Grundbuch erhält das Datum der Anmeldung beim ersuchenden Amt.
+<sup>2</sup> Die Eintragung im Grundbuch erhält das Datum der Anmeldung beim ersuchenden Amt.
 
-Kann die Miteintragung nicht erfolgen, so ist hievon dem ersuchenden Amt unter Angabe der Gründe schriftlich Kenntnis zu geben. Dieses weist die Anmeldung gegebenenfalls ab. Ergeben sich zwischen den beiden Ämtern Meinungsverschiedenheiten über die Zulässigkeit der Eintragung, so hat das ersuchende Amt Beschwerde zu erheben.
+<sup>3</sup> Kann die Miteintragung nicht erfolgen, so ist hievon dem ersuchenden Amt unter Angabe der Gründe schriftlich Kenntnis zu geben. Dieses weist die Anmeldung gegebenenfalls ab. Ergeben sich zwischen den beiden Ämtern Meinungsverschiedenheiten über die Zulässigkeit der Eintragung, so hat das ersuchende Amt Beschwerde zu erheben.
 
-###### § 34[^7] 3. Anzeigen und Gebühren
+###### § 34[^8] 3. Anzeigen und Gebühren
 
-Jedes der beteiligten Grundbuchämter erlässt die vorgeschriebenen Anzeigen für diejenigen Grundstücke, die in seinem Kreis liegen.
+<sup>1</sup> Jedes der beteiligten Grundbuchämter erlässt die vorgeschriebenen Anzeigen für diejenigen Grundstücke, die in seinem Kreis liegen.
 
-Das ersuchende Amt bezieht die Gebühren. Eine Überweisung an das ersuchte Amt findet nicht statt.
+<sup>2</sup> Das ersuchende Amt bezieht die Gebühren. Eine Überweisung an das ersuchte Amt findet nicht statt.
 
 ###### § 35 4. Titelausstellung und Mitunterzeichnung
 
-Das ersuchende Amt stellt die Pfandtitel aus und lässt sie von den andern Grundbuchverwaltern mitunterzeichnen.
+<sup>1</sup> Das ersuchende Amt stellt die Pfandtitel aus und lässt sie von den andern Grundbuchverwaltern mitunterzeichnen.
 
-...[^11]
+<sup>2</sup> ...[^13]
 
-§ 35 a.12
+###### § 35a[^13]
 
 ###### § 35b VII. Stockwerkeigentum. Amtliche Bestätigung über die Abgeschlossenheit der zu Sonderrecht ausgeschiedenen Räume
 
-Der Gemeinderat (Bauamt) am Orte der gelegenen Sache ist die zuständige Behörde zur Ausstellung der amtlichen Bestätigung, dass die zu Sonderrecht ausgeschiedenen Räume einer im Stockwerkeigentum stehenden Baute ganz in sich abgeschlossene Wohnungen oder geschäftlichen oder andern Zwecken dienende Raumeinheiten mit eigenem Zugange seien (Art. 33 b Abs. 2 und 33 c Abs. 3 der eidgenössischen Grundbuchverordnung[^6]).
+Der Gemeinderat (Bauamt) am Orte der gelegenen Sache ist die zuständige Behörde zur Ausstellung der amtlichen Bestätigung, dass die zu Sonderrecht ausgeschiedenen Räume einer im Stockwerkeigentum stehenden Baute ganz in sich abgeschlossene Wohnungen oder geschäftlichen oder andern Zwecken dienende Raumeinheiten mit eigenem Zugange seien (Art. 33 b Abs. 2 und 33 c Abs. 3 der eidgenössischen Grundbuchverordnung[^7]).
 
-## F. Veröffentlichung der Handänderungen[^12]
+## F. Veröffentlichung der Handänderungen[^14]
 
-§§ 35 c und 35 d.[^8]
+§§ 35 c und 35 d.[^9]
+
+## G. Führung des Grundbuches mittels Informatik[^15]
+
+###### § 35e[^15] Grundsatz, Datenschutz und Datensicherheit
+
+<sup>1</sup> Das Obergericht ordnet die Führung des Grundbuches mittels Informatik für die einzelnen Grundbuchamtskreise an (Art. 111ff. GBV[^7]).
+
+<sup>2</sup> Der Schutz und die Sicherung der Daten des informatisierten Grundbuches richten sich nach dem vom Obergericht erlassenen Kreisschreiben über das kantonale Konzept (Art. 111 i Abs. 2 GBV[^7]).
+
+###### § 35f[^15] Verhältnis zu den vorangehenden Abschnitten
+
+Soweit dieser Abschnitt G keine besonderen Bestimmungen über die Führung des Grundbuchs mit Informatikmitteln enthält, gelten die übrigen Bestimmungen in dieser Verordnung.
+
+## H. Elektronische Auskunft und Einsichtnahme[^15]
+
+###### § 35g[^15] I. Daten in öffentlichen Netzen
+
+Die rechtsgültigen Daten des Hauptbuches, über die jede Person ohne das Glaubhaftmachen eines Interesses Auskunft oder einen Auszug verlangen kann, können in öffentlichen Datennetzen zur Verfügung gestellt werden (Art. 106 a und 111 l GBV[^7]).
+
+###### § 35h[^15] II. Zugriff im Abrufverfahren, Datenzugriff
+
+<sup>1</sup> Das Notariatsinspektorat entscheidet über die Berechtigung zum Zugriff auf Daten des informatisierten Grundbuches.
+
+<sup>2</sup> Das Notariatsinspektorat schliesst mit den Zugriffsberechtigten eine Vereinbarung nach Art. 111m Abs. 4 GBV[^7] ab, in welcher die Verantwortlichkeiten im Umgang mit den übermittelten Daten geregelt werden.
+
+<sup>3</sup> Der Datenzugriff erfolgt im Rahmen des Art. 111 m GBV[^7].
+
+## I. Datenaustausch[^15]
+
+###### § 35i[^15] Datenaustausch
+
+<sup>1</sup> Der Datenaustausch zwischen den Grundbuchämtern und den Nachführungsgeometern erfolgt auf elektronischem Weg.
+
+<sup>2</sup> Dieser elektronische Datenaustausch kann bereits vor Einführung des informatisierten Grundbuches erfolgen.
 
 # Zweiter Abschnitt: Die kantonale Übergangsordnung bis zur Einführung des eidgenössischen Grundbuches
 
@@ -252,17 +286,17 @@ Der Gemeinderat (Bauamt) am Orte der gelegenen Sache ist die zuständige Behörd
 
 ###### § 36 I. Form und Wirkung
 
-Bis zur Einführung des eidgenössischen Grundbuches haben die Einträge im bisherigen Grundprotokoll Grundbuchwirkung mit Ausnahme der Wirkung zu Gunsten gutgläubiger Dritter (Art. 48 Schlusstitel zum ZGB[^4], § 274 EG zum ZGB[^2]).
+<sup>1</sup> Bis zur Einführung des eidgenössischen Grundbuches haben die Einträge im bisherigen Grundprotokoll Grundbuchwirkung mit Ausnahme der Wirkung zugunsten gutgläubiger Dritter (Art. 48 Schlusstitel zum ZGB<sup>6, § 274 EG zum ZGB</sup>[^2]).
 
-Das Grundprotokoll wird nach den Vorschriften des eidgenössischen Grundbuchrechtes geführt, soweit sich aus § 37 keine Abweichungen ergeben.
+<sup>2</sup> Das Grundprotokoll wird nach den Vorschriften des eidgenössischen Grundbuchrechtes geführt, soweit sich aus § 37 keine Abweichungen ergeben.
 
 ###### § 37 II. Nachführung
 
-Im Grundprotokoll werden die Eigentumsänderungen (ausgenommen Erbgänge) protokolliert.
+<sup>1</sup> Im Grundprotokoll werden die Eigentumsänderungen (ausgenommen Erbgänge) protokolliert.
 
-Erbgänge, beschränkte dingliche Rechte, Vormerkungen und Anmerkungen werden beim letzten Grundprotokolleintrag in gleicher Weise wie im Grundbuch (mit kurzem Text oder Titel mit Zitat) eingeschrieben. Zur Ergänzung wird das Servitutenprotokoll geführt.
+<sup>2</sup> Erbgänge, beschränkte dingliche Rechte, Vormerkungen und Anmerkungen werden beim letzten Grundprotokolleintrag in gleicher Weise wie im Grundbuch (mit kurzem Text oder Titel mit Zitat) eingeschrieben. Zur Ergänzung wird das Servitutenprotokoll geführt.
 
-In den Grundprotokolleinträgen ist genügend Raum freizuhalten, um später begründete Rechtsverhältnisse gemäss Abs. 2 nachtragen zu können. Wird ein Eintrag durch solche Nachträge unübersichtlich, so ist eine Neubeschreibung vorzunehmen.
+<sup>3</sup> In den Grundprotokolleinträgen ist genügend Raum freizuhalten, um später begründete Rechtsverhältnisse gemäss Abs. 2 nachtragen zu können. Wird ein Eintrag durch solche Nachträge unübersichtlich, so ist eine Neubeschreibung vorzunehmen.
 
 ## B. Vorbereitung der Grundbucheinführung
 
@@ -286,27 +320,27 @@ Ist rasche Bereinigung im Interesse der Rechtssicherheit geboten, so kann der Gr
 
 Die Dienstbarkeiten und Grundlasten, die keiner neuen Fassung bedürfen, sind nach und nach in das Servitutenprotokoll zu übertragen.
 
-###### § 43[^5] 5. Hinweise
+###### § 43[^3] 5. Hinweise
 
-Beginn und Abschluss einer Teilbereinigung werden im Grundprotokoll beziehungsweise im Grundregister vermerkt.
+Beginn, Verzicht auf die Mitwirkung des Grundeigentümers oder Abschluss einer Teilbereinigung werden im Grundregister vermerkt.
 
 ## C. Grundregister
 
 ###### § 44 Form und Wirkung
 
-An Stelle des Grundprotokolls kann der Grundbuchverwalter das Grundregister anlegen.
+<sup>1</sup> An Stelle des Grundprotokolls kann der Grundbuchverwalter das Grundregister anlegen.
 
-Dieses wird als kantonales, dem Grundbuch angeglichenes Realfolienregister mit Einzel- und Kollektivblättern nach den Vorschriften des eidgenössischen Grundbuchrechtes geführt. Die Einträge haben Grundbuchwirkung mit Ausnahme der Wirkung zu Gunsten gutgläubiger Dritter (§ 36).
+<sup>2</sup> Dieses wird als kantonales, dem Grundbuch angeglichenes Realfolienregister mit Einzel- und Kollektivblättern nach den Vorschriften des eidgenössischen Grundbuchrechtes geführt. Die Einträge haben Grundbuchwirkung mit Ausnahme der Wirkung zugunsten gutgläubiger Dritter (§ 36).
 
-Die Übertragung der Grundstücke aus dem Grundprotokoll kann nach und nach stattfinden.
+<sup>3</sup> Die Übertragung der Grundstücke aus dem Grundprotokoll kann nach und nach stattfinden.
 
 ## D. Gemeinsame Bestimmungen
 
 ###### § 45 I. Unterscheidung der Formen
 
-Bis zur Inkraftsetzung des Grundbuches dürfen die Übergangsregister nur als Grundprotokoll oder Grundregister bezeichnet werden.
+<sup>1</sup> Bis zur Inkraftsetzung des Grundbuches dürfen die Übergangsregister nur als Grundprotokoll oder Grundregister bezeichnet werden.
 
-In allen Urkunden, die auf einen Bucheintrag Bezug nehmen, ist deutlich erkennbar zu machen, dass ein Grundstück im kantonalen Grundprotokoll beziehungsweise Grundregister enthalten ist. Der Ausdruck «Grundbuch» darf nicht verwendet werden.
+<sup>2</sup> In allen Urkunden, die auf einen Bucheintrag Bezug nehmen, ist deutlich erkennbar zu machen, dass ein Grundstück im kantonalen Grundprotokoll beziehungsweise Grundregister enthalten ist. Der Ausdruck «Grundbuch» darf nicht verwendet werden.
 
 ###### § 46 II. Vermarkung beim Fehlen der Grundbuchvermessung
 
@@ -326,21 +360,21 @@ Voraussetzung ist das Vorhandensein eines eidgenössisch anerkannten Vermessungs
 
 ###### § 49 III. Umfang
 
-Die Einführung des Grundbuches erfolgt grundsätzlich für das gesamte Gebiet einer politischen Gemeinde, in den Städten Zürich und Winterthur nach Quartieren.
+<sup>1</sup> Die Einführung des Grundbuches erfolgt grundsätzlich für das gesamte Gebiet einer politischen Gemeinde, in den Städten Zürich und Winterthur nach Quartieren.
 
-Wo das Vermessungswerk nur über einen Teil des Gemeindegebietes vorliegt und der übrige Teil deutlich erkennbar abgegrenzt ist (z. B. Berggebiet, Waldpartie, Rebberggebiet usw.), kann das Obergericht anordnen, dass die Einführung des Grundbuches auf den vermessenen Gemeindeteil beschränkt und für den übrigen Teil die Übergangsordnung beibehalten wird.
+<sup>2</sup> Wo das Vermessungswerk nur über einen Teil des Gemeindegebietes vorliegt und der übrige Teil deutlich erkennbar abgegrenzt ist (z.B. Berggebiet, Waldpartie, Rebberggebiet usw.), kann das Obergericht anordnen, dass die Einführung des Grundbuches auf den vermessenen Gemeindeteil beschränkt und für den übrigen Teil die Übergangsordnung beibehalten wird.
 
-###### § 50[^7] IV. Bereinigung
+###### § 50[^8] IV. Bereinigung
 
-Die Bereinigung und Einführung des Grundbuches kann einer Person übertragen werden, die sich ausschliesslich oder vorwiegend dieser Aufgabe widmet.
+<sup>1</sup> Die Bereinigung und Einführung des Grundbuches kann einer Person übertragen werden, die sich ausschliesslich oder vorwiegend dieser Aufgabe widmet.
 
-Über den Stand der Bereinigung erstattet der Grundbuchverwalter dem Obergericht je auf Ende eines Kalenderjahres Bericht.
+<sup>2</sup> Über den Stand der Bereinigung erstattet der Grundbuchverwalter dem Obergericht je auf Ende eines Kalenderjahres Bericht.
 
 ###### § 51 V. Anzeigen
 
-Anordnung, Umfang und Abschluss der Grundbucheinführung werden vom Obergericht dem Regierungsrat, dem Bezirksgericht, dem Bundesamt für Justiz (Eidgenössisches Amt für Grundbuch- und Bodenrecht), dem Bundesamt für Landestopografie (Eidgenössisches Vermessungsamt) und der Baudirektion (Amt für Raumordnung) mitgeteilt.[^7]
+<sup>1</sup> Anordnung, Umfang und Abschluss der Grundbucheinführung werden vom Obergericht dem Regierungsrat, dem Bezirksgericht, dem Bundesamt für Justiz (Eidgenössisches Amt für Grundbuch- und Bodenrecht), dem Bundesamt für Landestopografie (Eidgenössisches Vermessungsamt) und der Baudirektion (Amt für Raumordnung) mitgeteilt.[^8]
 
-Der Grundbuchverwalter macht die gleiche Mitteilung an den Nachführungsgeometer.
+<sup>2</sup> Der Grundbuchverwalter macht die gleiche Mitteilung an den Nachführungsgeometer.
 
 ###### § 52 VI. Handänderungen
 
@@ -354,53 +388,53 @@ Der Anlegung des Grundbuches geht eine Bereinigung der Grundprotokolle und Grund
 
 ###### § 54 II. Umfang
 
-Die Bereinigung hat die im privaten und öffentlichen Eigentum stehenden Grundstücke zum Gegenstand.
+<sup>1</sup> Die Bereinigung hat die im privaten und öffentlichen Eigentum stehenden Grundstücke zum Gegenstand.
 
-Sie bezieht sich auf die vor dem 1. Januar 1912 entstandenen Rechtsverhältnisse. Wo es sich als wünschbar erweist, soll auch eine Neuordnung der später begründeten dinglichen Rechte durch Verständigung der Parteien angestrebt werden.
+<sup>2</sup> Sie bezieht sich auf die vor dem 1. Januar 1912 entstandenen Rechtsverhältnisse. Wo es sich als wünschbar erweist, soll auch eine Neuordnung der später begründeten dinglichen Rechte durch Verständigung der Parteien angestrebt werden.
 
-###### § 55 III. Merkblatt
+###### § 55[^10]
 
-Der Grundbuchverwalter unterrichtet die Grundeigentümer über die rechtlichen Wirkungen der Grundbucheinführung durch Zustellung eines Merkblattes, dessen Inhalt vom Obergericht bestimmt wird.
+###### § 56 IV. Mitwirkung der Grundeigentümer und Dritter – 1. Einvernahme der Grundeigentümer – a. Ort und Zeit
 
-###### § 56 IV. Mitwirkung der Grundeigentümer und Dritter – 1. Einvernahme-der Grundeigentümer – a) Ort und Zeit
+<sup>1</sup> Der Grundbuchverwalter lädt jeden Eigentümer oder dessen gesetzlichen Vertreter zur Einvernahme über die Rechtsverhältnisse an seinen Grundstücken vor, sofern dessen Grundstücke einer Bereinigung bedürfen. Er hat bei der Festsetzung der Einvernahmen auf die Bedürfnisse der Beteiligten gebührend Rücksicht zu nehmen.[^3]
 
-Der Grundbuchverwalter lädt jeden Eigentümer oder dessen gesetzlichen Vertreter zur Einvernahme über die Rechtsverhältnisse an seinen Grundstücken vor. Er hat bei der Festsetzung der Einvernahmen auf die Bedürfnisse der Beteiligten gebührend Rücksicht zu nehmen.
+<sup>2</sup> Wo es zur Klärung der Rechtsverhältnisse notwendig ist, soll die Einvernahme mit einem Augenschein auf dem Grundstück verbunden werden.
 
-Wo es zur Klärung der Rechtsverhältnisse notwendig ist, soll die Einvernahme mit einem Augenschein auf dem Grundstück verbunden werden.
-
-###### § 57 b) Gegenstand
+###### § 57 b. Gegenstand
 
 Durch die Einvernahme und den Augenschein wird der Übergang der alten Beschreibung in die neuen Katasternummern ermittelt, die Bedeutung der eingetragenen Servituten überprüft, und es werden die Rechtsverhältnisse an Grenzvorrichtungen, überragenden Bauten, Einfahrten, Wegen, Quellen, Leitungen usw. klargestellt; ferner wird festgestellt, ob dingliche Rechte, die bisher ohne Eintragung bestanden haben, eingetragen werden müssen.
 
-###### § 58 2. Einvernahmeprotokoll
+###### § 58[^3] c. Einvernahmeprotokoll
 
 Das Ergebnis der Einvernahme, die Erklärungen über Fortbestand, Änderung oder Löschung von Einträgen und die Bestätigung, dass keine weiteren eintragungsbedürftigen Rechtsverhältnisse bestehen, werden in einem vom Eigentümer zu unterzeichnenden Protokoll festgehalten.
 
-In dieses Protokoll ist auch die Einwilligung des Eigentümers zur Anlegung von Kollektivblättern aufzunehmen (Art. 947 ZGB[^4]).
+###### § 58a[^15] 2. Schriftliches Verfahren
 
-###### § 59 3. Vereinfachtes Verfahren
+<sup>1</sup> Der Grundbuchverwalter kann von einer mündlichen Einvernahme absehen und die Erklärung des Eigentümers im Sinne von § 58 schriftlich einholen.
 
-Der Grundbuchverwalter kann von einer mündlichen Einvernahme absehen und die Erklärung des Eigentümers im Sinne von § 58 schriftlich einholen, wenn die vorhandenen Einträge unverändert in das Grundbuch übernommen werden können und das Vorliegen von dinglichen Rechten, die bisher ohne Eintragung bestanden haben und nun der Eintragung bedürfen, unwahrscheinlich ist.
+<sup>2</sup> Dabei hat der Grundbuchverwalter den Grundeigentümer mit dem vom Obergericht genehmigten Merkblatt über die rechtlichen Wirkungen der Grundbucheinführung zu unterrichten.
+
+###### § 59[^3] 3. Verzicht auf die Mitwirkung
+
+Der Grundbuchverwalter kann von einer Mitwirkung des Grundeigentümers und Dritter absehen, wenn die vorhandenen Einträge unverändert in das Grundbuch übernommen und das Vorliegen von dinglichen Rechten, die bisher ohne Eintragung bestanden haben und nun der Eintragung bedürfen, nach seiner Ansicht ausgeschlossen werden kann.
 
 ###### § 60 4. Ermittlungen bei Dritten
 
-Soweit notwendig sind auch Dritte, wie frühere Eigentümer, Nachbarn, Architekten, Geometer, Bauunternehmer, Installateure usw., um Auskunft und um die Überlassung von Plankopien usw. anzugehen, z. B. für die Ermittlung des Verlaufes von Quellfassungen, Durchleitungen usw.
+<sup>1</sup> Soweit notwendig sind auch Dritte, wie frühere Eigentümer, Nachbarn, Architekten, Geometer, Bauunternehmer, Installateure usw., um Auskunft und um die Überlassung von Plankopien usw. anzugehen, z. B. für die Ermittlung des Verlaufes von Quellfassungen, Durchleitungen usw.
 
-Gegebenenfalls soll der Grundbuchverwalter gegen auskunftspflichtige Dritte vom Editionsrecht gemäss §§ 230 ff. EG zum ZGB[^2]
-
-Gebrauch machen und, wenn nötig, das Befehlsverfahren anwenden (§ 222 Ziffer 2 ZPO[^13]).
+<sup>2</sup> Kommen auskunftspflichtige Dritte ihren Pflichten nicht nach, ordnet der Grundbuchverwalter mittels Verfügung die Herausgabe der betreffenden Akten an oder lädt den auskunftspflichtigen Dritten zur Einvernahme vor.[^3]
 
 ###### § 61 5. Zwangsmittel
 
-Wer der Aufforderung zur Einvernahme oder Mitwirkung an der Bereinigung unentschuldigt keine Folge leistet und sich auch nicht gehörig vertreten lässt, kann nach Verwarnung vom Grundbuchverwalter nach den Bestimmungen des Gesetzes betreffend die Ordnungsstrafen vom 30. Oktober 1866[^14] mit Ordnungsbusse belegt werden.
+<sup>1</sup> Wer der Aufforderung zur Einvernahme oder Mitwirkung an der Bereinigung unentschuldigt keine Folge leistet und sich auch nicht gehörig vertreten lässt, kann nach Verwarnung vom Grundbuchverwalter nach den Bestimmungen des Gesetzes betreffend die Ordnungsstrafen vom 30. Oktober 1866[^16] mit Ordnungsbusse belegt werden.
 
-Bleibt auch diese erfolglos, so ist gegebenenfalls von den Verfahrensmitteln gemäss den §§ 74–78 Gebrauch zu machen und die Bereinigung im Übrigen in dem Masse durchzuführen, als dies ohne Mitwirkung des Eigentümers möglich ist. Diesem bleibt die Wahrung seiner Rechte im Aufrufs- und Einspracheverfahren anheimgestellt.
+<sup>2</sup> Bleibt auch diese erfolglos, so ist gegebenenfalls von den Verfahrensmitteln gemäss den §§ 74–78 Gebrauch zu machen und die Bereinigung im Übrigen in dem Masse durchzuführen, als dies ohne Mitwirkung des Eigentümers möglich ist. Diesem bleibt die Wahrung seiner Rechte im Aufrufs- und Einspracheverfahren anheimgestellt.
 
-###### § 62 V. Bereinigung der Eigentumsverhältnisse und der Grundstückbeschreibungen – 1. Im Allgemeinen
+###### § 62 IV. Bereinigung der Eigentumsverhältnisse und der Grundstückbeschreibungen – 1. Im Allgemeinen
 
-Die Bezeichnung der Eigentümer ist zu vervollständigen (§ 7).
+<sup>1</sup> Die Bezeichnung der Eigentümer ist zu vervollständigen (§ 7).
 
-Sind Grundstücke nicht auf den Namen des derzeitigen Eigentümers eingetragen (z. B. wegen Erbganges), so veranlasst der Grundbuchverwalter die Beteiligten zur Beschaffung der notwendigen Ausweise und zur Abgabe der erforderlichen Anmeldungen.
+<sup>2</sup> Sind Grundstücke nicht auf den Namen des derzeitigen Eigentümers eingetragen (z.B. wegen Erbganges), so veranlasst der Grundbuchverwalter die Beteiligten zur Beschaffung der notwendigen Ausweise und zur Abgabe der erforderlichen Anmeldungen.
 
 ###### § 63 2. In den Büchern nicht enthaltene Grundstücke
 
@@ -414,69 +448,69 @@ Sind im Grundprotokoll oder Grundregister Grundstücke enthalten, deren Vorhande
 
 Bei Miteigentum ist das Anteilsverhältnis, bei Gesamteigentum die Rechtsgrundlage (z. B. Erbengemeinschaft, einfache Gesellschaft) klarzustellen.
 
-###### § 66[^7] 5. Öffentliches Eigentum
+###### § 66[^8] 5. Öffentliches Eigentum
 
 Der Grundbuchverwalter veranlasst die zuständige Behörde zu einer genauen Ausscheidung der öffentlichen Strassen, Plätze, Wege und Gewässer sowie zur Erstellung entsprechender Verzeichnisse oder Pläne.
 
 ###### § 67 6. Flurwege
 
-Der Gemeinderat ist zu veranlassen, dem Grundbuchamt ein Verzeichnis der Flurwege einzureichen (§§ 108 Abs. 1 lit. b und 113 Abs. 1 des Gesetzes über die Förderung der Landwirtschaft – Landwirtschaftsgesetz – vom 2. September 1979[^15]).
+<sup>1</sup> Der Gemeinderat ist zu veranlassen, dem Grundbuchamt ein Verzeichnis der Flurwege einzureichen (§§ 108 Abs. 1 lit. b und 113 Abs. 1 des Gesetzes über die Förderung der Landwirtschaft – Landwirtschaftsgesetz – vom 2. September 1979[^17]).
 
-Die Anteilsberechtigung ist durch die Einvernahmen (§§ 56–60) zu ermitteln und nötigenfalls in dem für streitige Dienstbarkeiten vorgesehenen Verfahren zu bereinigen (§§ 74 ff.).
+<sup>2</sup> Die Anteilsberechtigung ist durch die Einvernahmen (§§ 56–60) zu ermitteln und nötigenfalls in dem für streitige Dienstbarkeiten vorgesehenen Verfahren zu bereinigen (§§ 74 ff.).
 
-Die Beteiligung wird bei den berechtigten Grundstücken angemerkt.
+<sup>3</sup> Die Beteiligung wird bei den berechtigten Grundstücken angemerkt.
 
 ###### § 67a 7. Genossenschaftswege
 
-Die Volkswirtschaftsdirektion des Kantons Zürich ist zu veranlassen, dem Grundbuchamt ein Verzeichnis der Genossenschaftswege einzureichen (§§ 108 Abs. 1 lit. a und 113 Abs. 2 des Gesetzes über die Förderung der Landwirtschaft – Landwirtschaftsgesetz – vom 2. September 1979[^15]).
+Die Volkswirtschaftsdirektion des Kantons Zürich ist zu veranlassen, dem Grundbuchamt ein Verzeichnis der Genossenschaftswege einzureichen (§§ 108 Abs. 1 lit. a und 113 Abs. 2 des Gesetzes über die Förderung der Landwirtschaft – Landwirtschaftsgesetz – vom 2. September 1979[^17]).
 
 ###### § 68 8. Korporationsteilrechte
 
-Das Verzeichnis der Korporationsteilrechte ist nach Massgabe der Verordnung des Obergerichtes über die Grundbuchführung betreffend die Korporationsteilrechte vom 19. April 1916[^16] zu bereinigen.
+Das Verzeichnis der Korporationsteilrechte ist nach Massgabe der Verordnung des Obergerichtes über die Grundbuchführung betreffend die Korporationsteilrechte vom 19. April 1916[^18] zu bereinigen.
 
 ###### § 69 9. Wasserrechte
 
-Die ehehaften und die bereits verliehenen selbstständigen und dauernden Wasserrechte, die bisher nicht im Grundprotokoll beziehungsweise Grundregister aufgenommen waren, werden von Amtes wegen als Grundstücke aufgenommen. Bestehen für ehehafte Wasserrechte noch keine Urkunden, so ist deren Ausstellung bei der Abteilung für Wasser- und Energiewirtschaft oder der Abteilung für Grundwasser der kantonalen Baudirektion in die Wege zu leiten.
+Die ehehaften und die bereits verliehenen selbstständigen und dauernden Wasserrechte, die bisher nicht im Grundprotokoll bzw. Grundregister aufgenommen waren, werden von Amtes wegen als Grundstücke aufgenommen. Bestehen für ehehafte Wasserrechte noch keine Urkunden, so ist deren Ausstellung bei der Abteilung für Wasser- und Energiewirtschaft oder der Abteilung für Grundwasser der kantonalen Baudirektion in die Wege zu leiten.
 
-###### § 70 VI. Neuordnung der Dienstbarkeiten, Grundlasten und Anmerkungen – 1. Im Allgemeinen
+###### § 70 V. Neuordnung der Dienstbarkeiten, Grundlasten und Anmerkungen – 1. Im Allgemeinen
 
 Anzustreben ist die Überführung der bisherigen Einträge in eine den tatsächlichen Verhältnissen und dem geltenden Sachenrecht entsprechende Form sowie die Streichung überflüssiger und bedeutungslos gewordener Einträge.
 
 ###### § 71 2. Übertragung, Neufassung und Datierung
 
-Dienstbarkeiten und Grundlasten, die keiner Änderung bedürfen, und solche, die ohne materielle Änderung neu gefasst werden, sind mit ihrem Entstehungsdatum zu übertragen.
+<sup>1</sup> Dienstbarkeiten und Grundlasten, die keiner Änderung bedürfen, und solche, die ohne materielle Änderung neu gefasst werden, sind mit ihrem Entstehungsdatum zu übertragen.
 
-Bei den auf Grund des früheren Rechtes ohne Eintragung bestehenden Dienstbarkeiten wird das ungefähre Entstehungsjahr angegeben oder, wenn dies nicht möglich ist, auf die Entstehung «vor 1912» hingewiesen.
+<sup>2</sup> Bei den aufgrund des früheren Rechtes ohne Eintragung bestehenden Dienstbarkeiten wird das ungefähre Entstehungsjahr angegeben oder, wenn dies nicht möglich ist, auf die Entstehung «vor 1912» hingewiesen.
 
 ###### § 72 3. Formulierung
 
-Der Formulierung der Dienstbarkeiten und Grundlasten ist grösste Sorgfalt zu widmen. Der Wortlaut ist daraufhin zu überprüfen, ob er den Willen der Parteien eindeutig wiedergibt.
+<sup>1</sup> Der Formulierung der Dienstbarkeiten und Grundlasten ist grösste Sorgfalt zu widmen. Der Wortlaut ist daraufhin zu überprüfen, ob er den Willen der Parteien eindeutig wiedergibt.
 
-Ortsangaben (vorn, hinten, oben, unten usw.) sind auf die ihnen auf dem Lokal zukommende Bedeutung, nötigenfalls durch Augenschein, zu überprüfen.
+<sup>2</sup> Ortsangaben (vorn, hinten, oben, unten usw.) sind auf die ihnen auf dem Lokal zukommende Bedeutung, nötigenfalls durch Augenschein, zu überprüfen.
 
-Im Dienstbarkeitsvertrag ist auch das im Grundbuch einzutragende Stichwort aufzuführen.
+<sup>3</sup> Im Dienstbarkeitsvertrag ist auch das im Grundbuch einzutragende Stichwort aufzuführen.
 
 ###### § 73 4. Pläne
 
-Lässt sich der Geltungsbereich einer Dienstbarkeit oder Grundlast mit Worten nicht eindeutig oder nicht anschaulich umschreiben, so sind ergänzende Pläne oder Skizzen zu erstellen und von den Parteien unterzeichnen zu lassen.
+<sup>1</sup> Lässt sich der Geltungsbereich einer Dienstbarkeit oder Grundlast mit Worten nicht eindeutig oder nicht anschaulich umschreiben, so sind ergänzende Pläne oder Skizzen zu erstellen und von den Parteien unterzeichnen zu lassen.
 
-Die Beschaffung solcher Pläne ist für alle unterirdischen Anlagen (Quellfassungen, Quelleinzugsgebiet, Durchleitungen aller Art usw.) anzustreben. Hiefür sind die bei den Beteiligten oder bei Dritten (Geometern, Bauunternehmern usw.) erhältlichen Unterlagen beizuziehen (§ 60).
+<sup>2</sup> Die Beschaffung solcher Pläne ist für alle unterirdischen Anlagen (Quellfassungen, Quelleinzugsgebiet, Durchleitungen aller Art usw.) anzustreben. Hiefür sind die bei den Beteiligten oder bei Dritten (Geometern, Bauunternehmern usw.) erhältlichen Unterlagen beizuziehen (§ 60).
 
-###### § 74 5. Bedeutungslose Einträge – a) Streitfälle
+###### § 74 5. Bedeutungslose Einträge – a. Streitfälle
 
 Wird ein altrechtlicher Protokolleintrag von einem Beteiligten als hinfällig bezeichnet oder vom Grundbuchverwalter selber als bedeutungslos erkannt und weigert sich der aus dem Protokoll ersichtliche Berechtigte, seine Zustimmung zur Löschung zu erteilen, so ist das Verfahren gemäss § 271 EG zum ZGB[^2] einzuleiten.
 
-###### § 75 b) Verfahren
+###### § 75[^3] b. Verfahren
 
-Der Grundbuchverwalter führt eine Sühnverhandlung durch, bei der die §§ 94 Abs. 2, 95, 96 und 97 Abs. 1 ZPO[^13] sinngemäss anzuwenden sind. Bleibt sie erfolglos, so leitet er die Weisung mit einem Bericht von Amtes wegen an den Einzelrichter im ordentlichen Verfahren beim Bezirksgericht der gelegenen Sache.
+<sup>1</sup> Der Grundbuchverwalter führt eine Sühnverhandlung durch, bei der die Art. 201, 202, 203, 204 und 205 Abs. 1 ZPO[^19] sinngemäss anzuwenden sind. Bleibt sie erfolglos, so leitet er die Streitigkeit mit einem Bericht von Amtes wegen an das Einzelgericht im ordentlichen Verfahren beim Bezirksgericht der gelegenen Sache weiter.
 
-Die Zuweisung der Parteirollen und die Umschreibung des Streitbegehrens hat der Grundbuchverwalter so vorzunehmen, dass auch bei einem Abstand von der Prozessführung ein für das Grundbuch eindeutiges Ergebnis eintritt (§§ 107 Ziffer 4, 129 und 130 ZPO[^13]).
+<sup>2</sup> Die Zuweisung der Parteirollen und die Umschreibung des Streitbegehrens hat der Grundbuchverwalter so vorzunehmen, dass auch bei einem Abstand von der Prozessführung ein für das Grundbuch eindeutiges Ergebnis eintritt (Art. 223, 234 ZPO[^19]).
 
-###### § 76 c) Bei unauffindbarem Berechtigten
+###### § 76 c. Bei unauffindbarem Berechtigten
 
-Kann der Berechtigte an Hand des Grundprotokolls nicht ausfindig gemacht werden und meldet er sich auch nicht innerhalb der Auflagefrist (§§ 90–91), so wird der als bedeutungslos erkannte Eintrag nicht in das Grundbuch übertragen.
+<sup>1</sup> Kann der Berechtigte an Hand des Grundprotokolls nicht ausfindig gemacht werden und meldet er sich auch nicht innerhalb der Auflagefrist (§§ 90–91), so wird der als bedeutungslos erkannte Eintrag nicht in das Grundbuch übertragen.
 
-Von dieser Verfügung des Grundbuchverwalters wird im Grundprotokoll (Grundregister) schon im Zeitpunkt der Bereinigung Vormerk genommen. Diese Verfügungen sind fortlaufend zu nummerieren, in einem Ordner aufzubewahren und bilden das Verzeichnis gemäss § 91. Sie sind auch in den auszustellenden Urkunden zu erwähnen.
+<sup>2</sup> Von dieser Verfügung des Grundbuchverwalters wird im Grundprotokoll (Grundregister) schon im Zeitpunkt der Bereinigung Vormerk genommen. Diese Verfügungen sind fortlaufend zu nummerieren, in einem Ordner aufzubewahren und bilden das Verzeichnis gemäss § 91. Sie sind auch in den auszustellenden Urkunden zu erwähnen.
 
 ###### § 77 6. Unklare Einträge
 
@@ -488,13 +522,13 @@ Wird ein bisher nicht eintragungsbedürftiges dingliches Recht zur Eintragung an
 
 ###### § 79 8. Vollzug von Änderungen
 
-Auf Grund der von allen Beteiligten unterzeichneten Erklärungen oder der richterlichen Entscheide sind die einzelnen Eintragungen, Änderungen oder Löschungen im Tagebuch einzutragen und zu vollziehen.
+Aufgrund der von allen Beteiligten unterzeichneten Erklärungen oder der richterlichen Entscheide sind die einzelnen Eintragungen, Änderungen oder Löschungen im Tagebuch einzutragen und zu vollziehen.
 
 ###### § 80 9. Hinweise auf streitige Rechte
 
-Streitfälle über eingetragene oder neu angemeldete Rechte sind bei den beteiligten Grundstücken durch Bemerkungen zu erwähnen.
+<sup>1</sup> Streitfälle über eingetragene oder neu angemeldete Rechte sind bei den beteiligten Grundstücken durch Bemerkungen zu erwähnen.
 
-Bei Handänderungen sind sie dem neuen Eigentümer zur Kenntnis zu bringen mit dem Hinweis, dass er am Prozess als Intervenient teilnehmen könne (§§ 43–45 ZPO[^13]).
+<sup>2</sup> Bei Handänderungen sind sie dem neuen Eigentümer zur Kenntnis zu bringen mit dem Hinweis, dass er am Prozess als Intervenient teilnehmen könne (Art. 73–77 ZPO[^19]).[^3]
 
 ###### § 81 10. Verzeichnis der Streitfälle
 
@@ -502,23 +536,23 @@ Der Grundbuchverwalter führt über die Streitfälle ein Verzeichnis, das enthal
 
 ###### § 82 11. Unter altem Recht verbleibende Rechtsverhältnisse
 
-In den Grundprotokollen eingetragene dingliche Rechte des kantonalen Rechtes, die nicht bedeutungslos, aber nach dem geltenden Grundbuchrecht nicht eintragungsfähig sind und nicht auf dem Wege der Verständigung in eine eintragungsfähige Form überführt werden können, sind im Grundbuch anzumerken (Art. 45 Schlusstitel zum ZGB[^4]).
+In den Grundprotokollen eingetragene dingliche Rechte des kantonalen Rechtes, die nicht bedeutungslos, aber nach dem geltenden Grundbuchrecht nicht eintragungsfähig sind und nicht auf dem Wege der Verständigung in eine eintragungsfähige Form überführt werden können, sind im Grundbuch anzumerken (Art. 45 Schlusstitel zum ZGB[^5]).
 
-###### § 83 VII. Bereinigung der Pfandrechte – 1. Im Allgemeinen
+###### § 83 VI. Bereinigung der Pfandrechte – 1. Im Allgemeinen
 
 Sind verpfändete Grundstücke mit Bezug auf Eigentum, Dienstbarkeiten und Grundlasten bereinigt, so sind laufend auch die Pfandrechte den neuen Verhältnissen anzupassen. Nötigenfalls ist deren Vereinfachung anzustreben.
 
 ###### § 84 2. Ablösung
 
-Die Bereinigung der Pfandbelastungen durch zwangsweise Ablösung der älteren Pfandrechte im Sinne von § 267 EG zum ZGB[^2] ist vom Grundbuchverwalter nur anzuordnen, wenn die Pfandrechtsverhältnisse der grundbuchlichen Neuordnung entgegenstehen (z. B. bei gesonderter Belastung verschiedener Teile des gleichen Grundstückes) und eine Verständigung unter den Beteiligten nicht erzielt werden kann.
+<sup>1</sup> Die Bereinigung der Pfandbelastungen durch zwangsweise Ablösung der älteren Pfandrechte im Sinne von § 267 EG zum ZGB[^2] ist vom Grundbuchverwalter nur anzuordnen, wenn die Pfandrechtsverhältnisse der grundbuchlichen Neuordnung entgegenstehen (z.B. bei gesonderter Belastung verschiedener Teile des gleichen Grundstückes) und eine Verständigung unter den Beteiligten nicht erzielt werden kann.
 
-Der Grundbuchverwalter kann im Einvernehmen mit dem Pfandschuldner und nötigenfalls ohne ihn für die Neuplatzierung der Hypotheken sorgen. Ist diese gesichert, so erlässt er die Kündigungen im Sinne von § 267 EG zum ZGB[^2].
+<sup>2</sup> Der Grundbuchverwalter kann im Einvernehmen mit dem Pfandschuldner und nötigenfalls ohne ihn für die Neuplatzierung der Hypotheken sorgen. Ist diese gesichert, so erlässt er die Kündigungen im Sinne von § 267 EG zum ZGB[^2].
 
 ###### § 85 3. Ausstellung neuer Pfandtitel
 
-Es ist die Neuerrichtung der alten Pfandrechte mit neuem Datum unter Inanspruchnahme der alten Pfandstelle anzustreben und hiefür die Zustimmung der am Rangverhältnis Beteiligten einzuholen.
+<sup>1</sup> Es ist die Neuerrichtung der alten Pfandrechte mit neuem Datum unter Inanspruchnahme der alten Pfandstelle anzustreben und hiefür die Zustimmung der am Rangverhältnis Beteiligten einzuholen.
 
-Andernfalls sind unübersichtliche oder schadhafte Pfandtitel mit altem Datum nach den Vorschriften der eidgenössischen Grundbuchverordnung[^6] neu auszustellen.
+<sup>2</sup> Andernfalls sind unübersichtliche oder schadhafte Pfandtitel mit altem Datum nach den Vorschriften der eidgenössischen Grundbuchverordnung[^7] neu auszustellen.
 
 ###### § 86 4. Ergänzung der übrigen Pfandtitel
 
@@ -528,17 +562,17 @@ In den übrigen Pfandtiteln sind die sich aus der Bereinigung ergebenden Änderu
 
 Bestreitet ein Grundpfandgläubiger den allfällig beanspruchten Vorrang von neu einzutragenden oder abzuändernden Lasten, so veranlasst der Grundbuchverwalter die gerichtliche Feststellung im Verfahren gemäss § 271 EG zum ZGB[^2] und § 75 dieser Verordnung.
 
-###### § 88 6. Zwangsmittel gegen säumige Pfandgläubiger
+###### § 88[^3] 6. Verfügung gegen säumige Pfandgläubiger
 
-Gegen Pfandgläubiger, die sich weigern, ihren Pfandtitel zur Neuerrichtung oder Änderung einzusenden, kann der Grundbuchverwalter nach Verwarnung eine Ordnungsbusse aussprechen und nötigenfalls das gerichtliche Editionsverfahren einleiten (§§ 230 ff. EG zum ZGB[^2] und §§ 222 ff. ZPO[^13]).
+Gegen Pfandgläubiger, die sich weigern, ihren Pfandtitel zur Neuerrichtung oder Änderung einzusenden, ordnet der Grundbuchverwalter mittels Verfügung die Herausgabe des Pfandtitels an.
 
 ###### § 89 7. Bedeutungslose und streitige Pfandrechtseinträge
 
-Altrechtliche Protokolleinträge über pfandrechtsähnliche Verhältnisse, wie z. B. Verschreibungsanhänge, Grundzinsen, Zehnten usw., werden von Amtes wegen gestrichen.
+<sup>1</sup> Altrechtliche Protokolleinträge über pfandrechtsähnliche Verhältnisse, wie z.B. Verschreibungsanhänge, Grundzinsen, Zehnten usw., werden von Amtes wegen gestrichen.
 
-Die gemäss § 259 Abs. 2 EG zum ZGB[^2] der Grundpfandverschreibung gleichgestellten altrechtlichen Grundpfandrechte sind, wenn der Pfandeigentümer den Untergang des Rechtsverhältnisses glaubhaft macht, wie bedeutungslose Servituten zu behandeln (§§ 74–76).
+<sup>2</sup> Die gemäss § 259 Abs. 2 EG zum ZGB[^2] der Grundpfandverschreibung gleichgestellten altrechtlichen Grundpfandrechte sind, wenn der Pfandeigentümer den Untergang des Rechtsverhältnisses glaubhaft macht, wie bedeutungslose Servituten zu behandeln (§§ 74–76).
 
-Für die als vermisst bezeichneten Titel mit Wertpapiercharakter (§ 259 Abs. 1 EG zum ZGB[^2]) ist ein Amortisationsverfahren gemäss Art. 870 beziehungsweise Art. 871 ZGB[^4] durch Erlass eines Sammelaufrufes anzustreben.
+<sup>3</sup> Für die als vermisst bezeichneten Titel mit Wertpapiercharakter (§ 259 Abs. 1 EG zum ZGB[^2]) ist ein Amortisationsverfahren gemäss Art. 870 beziehungsweise Art. 871 ZGB[^5] durch Erlass eines Sammelaufrufes anzustreben.
 
 ## C. Bekanntmachung und Fristansetzung
 
@@ -548,67 +582,57 @@ Sobald die Bereinigung abgeschlossen ist, für alle Grundstücke die neue Beschr
 
 ###### § 91 II. Inhalt
 
-Die öffentliche Bekanntmachung der Auflage und des Aufrufes hat wie folgt zu lauten:
+<sup>1</sup> Die öffentliche Bekanntmachung der Auflage und des Aufrufes hat wie folgt zu lauten: «Grundbucheinführung für die Gemeinde (Stadtquartier) . . . . . . . . . . Aufruf und Fristansetzung Das Obergericht des Kantons Zürich hat mit Beschluss vom . . . . . . . . für die politische Gemeinde (das Stadtquartier) . . . . . . . . . . die Einführung des eidgenössischen Grundbuches angeordnet. Die zu diesem Zwecke bereinigten kantonalen Grundprotokolle (Grundregister), die Hilfsbücher, Verzeichnisse und Belege liegen den Beteiligten während eines Monates (d. h. bis zum . . . . . . .) zur Einsicht auf. Einwendungen wegen Mangelhaftigkeit oder Unrichtigkeit sind innerhalb der Auflagefrist beim Grundbuchamt schriftlich zu erheben. Wer an privaten oder öffentlichen Grundstücken dingliche Rechte beansprucht, die vor dem 1. Januar 1912 ohne Eintragung entstanden sind, wird aufgefordert, diese Rechte während der Auflagefrist beim Grundbuchamt schriftlich anzumelden, sofern dies nicht schon im Bereinigungsverfahren geschehen ist. Dies gilt vor allem für Dienstbarkeiten, die sich in körperlichen Anstalten darstellen, wie überragende Bauten, ausgelegte Wege, Quellfassungen, Leitungen usw.»
 
-«Grundbucheinführung für die Gemeinde (Stadtquartier) . . . . . . . . . .
-
-Aufruf und Fristansetzung
-
-Das Obergericht des Kantons Zürich hat mit Beschluss vom . . . . . . . . für die politische Gemeinde (das Stadtquartier) . . . . . . . . . . die Einführung des eidgenössischen Grundbuches angeordnet.
-
-Die zu diesem Zwecke bereinigten kantonalen Grundprotokolle (Grundregister), die Hilfsbücher, Verzeichnisse und Belege liegen den Beteiligten während eines Monates (d. h.
-
-bis zum . . . . . . .) zur Einsicht auf.
-
-Einwendungen wegen Mangelhaftigkeit oder Unrichtigkeit sind innerhalb der Auflagefrist beim Grundbuchamt schriftlich zu erheben. Wer an privaten oder öffentlichen Grundstücken dingliche Rechte beansprucht, die vor dem 1. Januar 1912 ohne Eintragung entstanden sind, wird aufgefordert, diese Rechte während der Auflagefrist beim Grundbuchamt schriftlich anzumelden, sofern dies nicht schon im Bereinigungsverfahren geschehen ist. Dies gilt vor allem für Dienstbarkeiten, die sich in körperlichen Anstalten darstellen, wie überragende Bauten, ausgelegte Wege, Quellfassungen, Leitungen usw.»
-
-Sind Dienstbarkeiten oder altrechtliche Pfandrechte weggewiesen worden (gemäss den §§ 76 und 89), so ist diese Bekanntmachung wie folgt zu ergänzen:
-
-«Vor dem 1. Januar 1912 errichtete Grundpfandrechte ohne Wertpapiercharakter (Kredit-, Bürgschafts-, Frauengutsversicherungsbriefe, Kaufschuldbriefe) werden, wenn der Pfandeigentümer den Untergang des Rechtsverhältnisses glaubhaft gemacht hat und der Berechtigte an Hand des Protokolls nicht festgestellt werden kann, nicht in das Grundbuch aufgenommen, sofern sie innerhalb der Auflagefrist nicht angemeldet werden. Das gleiche gilt für Servituten, deren Berechtigte nicht ausfindig gemacht werden können. Das Verzeichnis der Wegweisungsverfügungen liegt zur Einsicht auf.»
+<sup>2</sup> Sind Dienstbarkeiten oder altrechtliche Pfandrechte weggewiesen worden (gemäss den §§ 76 und 89), so ist diese Bekanntmachung wie folgt zu ergänzen: «Vor dem 1. Januar 1912 errichtete Grundpfandrechte ohne Wertpapiercharakter (Kredit-, Bürgschafts-, Frauengutsversicherungsbriefe, Kaufschuldbriefe) werden, wenn der Pfandeigentümer den Untergang des Rechtsverhältnisses glaubhaft gemacht hat und der Berechtigte an Hand des Protokolls nicht festgestellt werden kann, nicht in das Grundbuch aufgenommen, sofern sie innerhalb der Auflagefrist nicht angemeldet werden. Das gleiche gilt für Servituten, deren Berechtigte nicht ausfindig gemacht werden können. Das Verzeichnis der Wegweisungsverfügungen liegt zur Einsicht auf.»
 
 ###### § 92 III. Erledigung der Anmeldungen und Einwendungen
 
-Erfolgen auf Grund des Aufrufes noch Anmeldungen oder Einwendungen, so behandelt sie der Grundbuchverwalter wie die anlässlich der Einvernahme geltend gemachten Rechte und Bestreitungen.
+Erfolgen aufgrund des Aufrufes noch Anmeldungen oder Einwendungen, so behandelt sie der Grundbuchverwalter wie die anlässlich der Einvernahme geltend gemachten Rechte und Bestreitungen.
 
 ## D. Anlegung des Grundbuches
 
 ###### § 93 I. Aufnahme der Grundstücke
 
-Die Aufnahme der Grundstücke im Grundbuch erfolgt nach den Vorschriften des eidgenössischen Rechtes.
+<sup>1</sup> Die Aufnahme der Grundstücke im Grundbuch erfolgt nach den Vorschriften des eidgenössischen Rechtes.
 
-Auch für die zum Verwaltungsvermögen und zu den öffentlichen Sachen im Gemeingebrauch gehörenden Grundstücke (Art. 944 ZGB[^4]) und für die Flurwege sind Grundbuchblätter anzulegen.
+<sup>2</sup> Auch für die zum Verwaltungsvermögen und zu den öffentlichen Sachen im Gemeingebrauch gehörenden Grundstücke (Art. 944 ZGB[^5]) und für die Flurwege sind Grundbuchblätter anzulegen.
 
-Auf dem Hauptbuchblatt von Eisenbahngrundstücken ist in der Abteilung «Grundpfandrechte» auf das Eidgenössische Eisenbahnpfandbuch zu verweisen.[^5]
+<sup>3</sup> Auf dem Hauptbuchblatt von Eisenbahngrundstücken ist in der Abteilung «Grundpfandrechte» auf das Eidgenössische Eisenbahnpfandbuch zu verweisen.[^6]
 
 ###### § 94 II. Anlegung der Grundbuchblätter – 1. Verfahren
 
-Das Grundbuch wird auf losen Blättern angelegt. Vorhandene lose Grundregisterblätter können mit Bewilligung des Obergerichtes, sofern sie keine Einträge aus dem früheren kantonalen Recht enthalten, unter entsprechender Änderung der Bezeichnung als Grundbuchblatt verwendet werden.
+<sup>1</sup> Das Grundbuch wird auf losen Blättern angelegt.
 
-###### § 94a[^9] <sup>1</sup> – a. Ausnahmen
+<sup>2</sup> Vorhandene lose Grundregisterblätter können mit Bewilligung des Obergerichtes, sofern sie keine Einträge aus dem früheren kantonalen Recht enthalten, unter entsprechender Änderung der Bezeichnung als Grundbuchblatt verwendet werden.
+
+###### § 94a[^11] <sup>1</sup> – a. Ausnahmen
 
 Enthalten die Hauptbuchblätter im gebundenen Grundregister keine Einträge aus dem früheren kantonalen Recht, so können die im gebundenen Hauptbuch enthaltenen Hauptbuchblätter mit Bewilligung des Obergerichts unter entsprechender Änderung der Bezeichnung als Grundbuch verwendet werden.
 
 ###### § 95 2. Form und Inhalt
 
-Für die Einschreibungen in den Grundbuchblättern sind die Vorschriften des eidgenössischen Grundbuchrechtes und die ergänzenden Bestimmungen dieser Verordnung massgebend.
+<sup>1</sup> Für die Einschreibungen in den Grundbuchblättern sind die Vorschriften des eidgenössischen Grundbuchrechtes und die ergänzenden Bestimmungen dieser Verordnung massgebend.
 
-Beim Entscheid darüber, ob Einzel- oder Kollektivblätter zu verwenden seien, hat der Grundbuchverwalter die örtlichen Verhältnisse und Bedürfnisse zu berücksichtigen.
+<sup>2</sup> Beim Entscheid darüber, ob Einzel- oder Kollektivblätter zu verwenden seien, hat der Grundbuchverwalter die örtlichen Verhältnisse und Bedürfnisse zu berücksichtigen.
 
 ###### § 96 3. Streitige dingliche Rechte
 
-Die noch streitigen dinglichen Rechte werden von Amtes wegen durch vorläufige Eintragungen (Art. 961 ZGB[^4]) gesichert.
+Die noch streitigen dinglichen Rechte werden von Amtes wegen durch vorläufige Eintragungen (Art. 961 ZGB[^5]) gesichert.
 
 ## E. Inkraftsetzung des Grundbuches
 
 ###### § 97 I. Zeitpunkt
 
-Ist das Grundbuch angelegt, so erstattet der Grundbuchverwalter Bericht an das Obergericht.
+<sup>1</sup> Ist das Grundbuch angelegt, so erstattet der Grundbuchverwalter Bericht an das Obergericht.
 
-Dieses setzt den Tag des Inkrafttretens fest und beauftragt den Grundbuchverwalter mit der Veröffentlichung in den in § 90 genannten Publikationsorganen.
+<sup>2</sup> Dieses setzt den Tag des Inkrafttretens fest und beauftragt den Grundbuchverwalter mit der Veröffentlichung in den in § 90 genannten Publikationsorganen.
 
 ###### § 98 II. Veröffentlichung
 
-Mit der Bekanntmachung ist die Anzeige zu verbinden, dass alle eintragungsbedürftigen, aber nicht eingetragenen dinglichen Rechte vom Zeitpunkt der Inkraftsetzung des Grundbuches an gegenüber gutgläubigen Dritten nicht mehr geltend gemacht werden können und dass sie, sofern sie nicht binnen zwei Jahren von dem genannten Zeitpunkt an zur Eintragung gelangen, ihre Wirkung auch unter den Parteien verlieren (§ 270 EG zum ZGB[^2]).
+Mit der Bekanntmachung ist die Anzeige zu verbinden, dass alle eintragungsbedürftigen, aber nicht eingetragenen dinglichen Rechte vom Zeitpunkt der Inkraftsetzung des Grundbuches an gegenüber gutgläubigen Dritten nicht mehr geltend gemacht werden können und dass sie, sofern sie nicht binnen zwei Jahren von dem genannten Zeitpunkt an zur Eintragung gelangen, ihre Wirkung auch unter den Parteien verlieren (
+
+§ 270 EG zum ZGB[^2]).
 
 # Vierter Abschnitt: Übergangs- und Schlussbestimmungen
 
@@ -616,52 +640,57 @@ Mit der Bekanntmachung ist die Anzeige zu verbinden, dass alle eintragungsbedür
 
 ###### § 99 I. Fortführung anhängiger Grundbucheinführungsverfahren
 
-Soweit die Grundeigentümer über Bestand und Umfang der eingetragenen und noch einzutragenden Rechtsverhältnisse befragt worden sind und das Ergebnis der Einvernahmen in den bisher geführten Grundstückverzeichnissen festgehalten ist, gelten diese als Einvernahmeprotokolle (§ 58). Im Übrigen werden die anhängigen Grundbucheinführungsverfahren nach den Vorschriften dieser Verordnung zu Ende geführt.
+Soweit die Grundeigentümer über Bestand und Umfang der eingetragenen und noch einzutragenden Rechtsverhältnisse befragt worden sind und das Ergebnis der Einvernahmen in den bisher geführten Grundstückverzeichnissen festgehalten ist, gelten diese als Einvernahmeprotokolle (
+
+§ 58). Im Übrigen werden die anhängigen Grundbucheinführungsverfahren nach den Vorschriften dieser Verordnung zu Ende geführt.
 
 ###### § 100 II. Ergänzung bestehender Grundbücher
 
-Wo das Grundbuch schon eingeführt ist, sind die öffentlichen Grundstücke und die Flurwege (§ 93) nach und nach in das Grundbuch aufzunehmen.
+Wo das Grundbuch schon eingeführt ist, sind die öffentlichen Grundstücke und die Flurwege (
+
+§ 93) nach und nach in das Grundbuch aufzunehmen.
 
 ###### § 100a III. Übertragung auf lose Hauptbuchblätter
 
-In Buchform angelegte Grundbücher und Grundregister können auf losen Blättern weitergeführt werden.
+<sup>1</sup> In Buchform angelegte Grundbücher und Grundregister können auf losen Blättern weitergeführt werden.
 
-In der Regel beschränkt sich diese Systemänderung auf die aus sachlichen Gründen (Grundstücksteilung, Unübersichtlichkeit) neu anzulegenden Blätter. Die Übertragung aller bestehenden Blätter bedarf der Bewilligung des Obergerichtes.
+<sup>2</sup> In der Regel beschränkt sich diese Systemänderung auf die aus sachlichen Gründen (Grundstücksteilung, Unübersichtlichkeit) neu anzulegenden Blätter. Die Übertragung aller bestehenden Blätter bedarf der Bewilligung des Obergerichtes.
 
-###### § 100b[^12] IV. Einsatz der EDV
+###### § 100b[^3] IV. Einsatz der EDV
 
-Die Verwaltungskommission des Obergerichtes ist ermächtigt, über die Ausgestaltung und Führung von Registern und Kontrollen mit Hilfe der EDV (EDV-unterstützte Grundbuchführung) von dieser Verordnung abweichende Bestimmungen zu erlassen.
+Die Verwaltungskommission des Obergerichts ist ermächtigt, bis zur Einführung des informatisierten Grundbuches über die Ausgestaltung und Führung von Registern und Kontrollen mittels Informatik von dieser Verordnung abweichende Bestimmungen zu erlassen.
 
-###### § 100c[^17] V. Elektronischer Datenaustausch
-
-Der Datenaustausch zwischen den Grundbuchämtern und anderen Ämtern, der Gebäudeversicherung des Kantons Zürich und den Nachführungsgeometern erfolgt, soweit die Realisierung technisch möglich und finanziell verhältnismässig ist, auf elektronischem Weg.
+###### § 100c[^10]
 
 ## B. Schlussbestimmungen
 
 ###### § 101 I. Ausserkraftsetzung früherer Erlasse
 
-Mit dem Inkrafttreten dieser Verordnung treten die folgenden Erlasse des Obergerichtes ausser Kraft: . . .[^18]
+Mit dem Inkrafttreten[^20] dieser Verordnung treten die folgenden Erlasse des Obergerichtes ausser Kraft: . . .[^21]
 
 ###### § 102 II. Inkraftsetzung
 
-Nach Genehmigung durch den Bundesrat (Art. 949 Abs. 2, Art. 953, Art. 962 Abs. 2 ZGB[^4] und Art. 108 GBV[^6]) setzt die Verwaltungskommission des Obergerichtes den Tag des Inkrafttretens[^19] dieser Verordnung fest.
+Nach Genehmigung durch den Bundesrat (Art. 949 Abs. 2, Art. 953, Art. 962 Abs. 2 ZGB[^5] und Art. 108 GBV[^7]) setzt die Verwaltungskommission des Obergerichtes den Tag des Inkrafttretens[^20] dieser Verordnung fest.
 
-[^1]: OS 40, 306 und GS II, 414.
-[^2]: 230.
-[^3]: SR 211.432.
-[^4]: SR 210.
-[^5]: Fassung gemäss V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
-[^6]: SR 211.432.1.
-[^7]: Fassung gemäss B vom 15. Dezember 2004 (OS 60, 127). In Kraft seit 1. Januar 2005.
-[^8]: Aufgehoben durch B vom 15. Dezember 2004 (OS 60, 127). In Kraft seit 1. Januar 2005.
-[^9]: Eingefügt durch V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
-[^10]: Fassung gemäss V vom 8. Dezember 1993 (OS 52, 640).
-[^11]: Aufgehoben durch V vom 8. Dezember 1993 (OS 52, 640).
-[^12]: Eingefügt durch V vom 8. Dezember 1993 (OS 52, 640).
-[^13]: 271.
-[^14]: 312.
-[^15]: 910.1.
-[^16]: 252.1.
-[^17]: Eingefügt durch B vom 15. Dezember 2004 (OS 60, 127). In Kraft seit 1. Januar 2005.
-[^18]: Text siehe ZG 6, 742.
-[^19]: Vom Bundesrat genehmigt am 28. April 1958. In Kraft gesetzt auf den 1. Juli 1958.
+[^1]: OS 40, 306 und GS II, 414. In Kraft seit 1. Juli 1958.
+[^2]: LS 230.
+[^3]: Fassung gemäss B vom 3. November 2010 (OS 65, 860; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
+[^4]: SR 211.432.
+[^5]: SR 210.
+[^6]: Fassung gemäss V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
+[^7]: SR 211.432.1.
+[^8]: Fassung gemäss B vom 15. Dezember 2004 (OS 60, 127). In Kraft seit 1. Januar 2005.
+[^9]: Aufgehoben durch B vom 15. Dezember 2004 (OS 60, 127). In Kraft seit 1. Januar 2005.
+[^10]: Aufgehoben durch B vom 3. November 2010 (OS 65, 860; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
+[^11]: Eingefügt durch V vom 6. Dezember 1995 (OS 53, 331). In Kraft seit 1. Januar 1996.
+[^12]: Fassung gemäss V vom 8. Dezember 1993 (OS 52, 640).
+[^13]: Aufgehoben durch V vom 8. Dezember 1993 (OS 52, 640).
+[^14]: Eingefügt durch V vom 8. Dezember 1993 (OS 52, 640).
+[^15]: Eingefügt durch B vom 3. November 2010 (OS 65, 860; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
+[^16]: LS 312.
+[^17]: LS 910.1.
+[^18]: LS 252.1.
+[^19]: SR 272.
+[^20]: Vom Bundesrat genehmigt am 28. April 1958. In Kraft gesetzt auf den 1. Juli 1958.
+[^21]: Text siehe ZG 6, 742.
+[^22]: Eingefügt durch B vom 15. Dezember 2004 (OS 60, 127). In Kraft seit 1. Januar 2005.
