@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "925.11"
 title: "Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104021/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/104025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19997"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
 5)
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 925.11
 §2
@@ -133,7 +133,7 @@ Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 20
 2)
 
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 925.11
 2
@@ -224,7 +224,7 @@ Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 873); in Kraft am 1. Jan. 20
 Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
 
 5
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 925.11
 § 19
@@ -306,7 +306,7 @@ Für die Impfungen im Zusammenhang mit der Alpung wird der Impfstoff (Einstandsp
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 7
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 925.11
 § 26
@@ -321,12 +321,10 @@ Strafbestimmungen
 Widerhandlungen gegen die Vorschriften der Tierseuchenbekämpfung
 werden nach den Strafbestimmungen der eidgenössischen Tierseuchengesetzgebung geahndet.
 2
-Die Zuständigkeit und das Verfahren richten sich nach den entsprechenden Bestimmungen des Gesetzes über die Organisation der Gerichtsbehörden
-vom 3. Oktober 19402) und der Strafprozessordnung für den Kanton Zug vom
-3. Oktober 19403).
+…2)
 § 28
 Zustellung der Urteile
-Sämtliche im Kanton Zug in Anwendung des Tierseuchengesetzes ergangenen Urteile, Strafentscheide der Gerichtsbehörde und Einstellungsbeschlüsse sind der Bundesanwaltschaft4) und der Sanitätsdirektion zuzustellen.
+Sämtliche im Kanton Zug in Anwendung des Tierseuchengesetzes ergangenen Urteile, Strafentscheide der Gerichtsbehörde und Einstellungsbeschlüsse sind der Bundesanwaltschaft3) und der Sanitätsdirektion zuzustellen.
 § 29
 Rechtsschutz
 1
@@ -334,15 +332,17 @@ Gegen Verfügungen der Organe der Tierseuchenbekämpfung kann innert
 20 Tagen seit der Zustellung bei der verfügenden Stelle schriftlich Einsprache
 erhoben werden.
 2
-Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz5).
-
+Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz4).
+§ 30
+Inkrafttreten, Aufhebung bisherigen Rechts
+1
+Diese Vollziehungsverordnung tritt nach Genehmigung durch den
+Bundesrat auf den 1. Januar 1990 in Kraft.
 BGS 925.16
-BGS 161.1
+Aufgehoben durch V zum GOG vom 14. Dez. 2010 (GS 30, 801); in Kraft am 1. Jan. 2011.
 3)
-BGS 321.1
-4)
 SR 312.3
-5)
+4)
 BGS 162.1
 1)
 2)
@@ -350,15 +350,11 @@ BGS 162.1
 8
 
 925.11
-§ 30
-Inkrafttreten, Aufhebung bisherigen Rechts
-1
-Diese Vollziehungsverordnung tritt nach Genehmigung durch den
-Bundesrat auf den 1. Januar 1990 in Kraft.
 2
 Auf diesen Zeitpunkt werden alle mit ihr in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die kantonale Vollziehungsverordnung über die Bekämpfung von Tierseuchen vom 6. Dezember 19681) mit den
 bisherigen Änderungen vom 1. März 19762), 3. Januar 19783) und 14. November 19784) sowie die Verordnung über die Bekämpfung von Bienenseuchen
 vom 10. Januar 19615).
+
 Vom Schweizerischen Bundesrat genehmigt am 29. Januar 1990
 
 GS 19, 523
@@ -373,7 +369,7 @@ GS 18, 157
 2)
 
 9
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 925.11
 Anhang 1
@@ -501,7 +497,7 @@ Die Gebühr für die Registrierung eines Hundes beträgt Fr. 25.– zuzüglich M
 Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 873); in Kraft am 1. Jan. 2007.
 
 11
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 925.11
 Keine Gebühren werden erhoben für:
@@ -572,4 +568,4 @@ BGS 925.21
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 13
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
