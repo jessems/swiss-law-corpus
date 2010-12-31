@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/148"
 title: "Legge federale dell' 8 ottobre 1999 sulla riduzione delle emissioni di CO<sub>2</sub> (Legge sul CO<sub>2</sub>)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.71
 
 (Legge sul CO2)
-dell’8 ottobre 1999 (Stato 1° gennaio 2010)
+dell’8 ottobre 1999 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 74 e 89 della Costituzione federale1;
@@ -70,7 +70,8 @@ Imposte
 
 7 Nel computo delle emissioni di CO2 ai sensi della presente legge, il Consiglio
 
-federale può tenere adeguatamente conto delle diminuzioni delle emissioni conseguite all’estero e finanziate dalla Svizzera o da imprese con sede in Svizzera. Definisce le esigenze e in tale ambito tiene conto dei criteri riconosciuti a livello internazionale.
+federale può tenere adeguatamente conto delle diminuzioni delle emissioni conseguite all’estero e finanziate dalla Svizzera o da imprese con sede in Svizzera. Definisce le esigenze e in tale ambito tiene conto dei criteri riconosciuti a livello internazionale. È fatto salvo l’articolo 11b capoverso 2.3
+
 Art. 3
 
 Mezzi
@@ -118,9 +119,19 @@ Introduzione della tassa
 
 non permetteranno di raggiungere l’obiettivo di riduzione, il Consiglio federale
 introduce la tassa CO2.
-2 In tale ambito il Consiglio federale tiene segnatamente conto:
+
+3
 
 2
+
+Per. introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2011 13; FF 2008 7579).
+
+641.71
+
+Legge sul CO2
+
+2 In tale ambito il Consiglio federale tiene segnatamente conto:
 
 a.
 
@@ -129,10 +140,6 @@ delle ripercussioni di altre tasse sull’energia;
 b.
 
 dei provvedimenti presi da altri Stati;
-
-641.71
-
-Legge sul CO2
 
 c.
 
@@ -153,7 +160,7 @@ Oggetto e aliquota della tassa
 1 Sono sottoposte alla tassa CO2 la produzione o l’estrazione e l’importazione di
 
 carbone nonché di combustibili e carburanti fossili ai sensi dell’articolo 2 della legge
-federale del 21 giugno 19963 sull’imposizione degli oli minerali, nella misura in cui
+federale del 21 giugno 19964 sull’imposizione degli oli minerali, nella misura in cui
 detti agenti energetici siano commercializzati a fini d’utilizzazione energetica.
 2 L’aliquota della tassa ammonta al massimo a 210 franchi per tonnellata di CO2.
 3 Il Consiglio federale può fissare aliquote differenziate per i combustibili e i carbu-
@@ -167,34 +174,25 @@ Art. 8
 Assoggettamento alla tassa
 
 Sono assoggettati alla tassa:
-a.4 per la tassa sul carbone: gli assoggettati all’obbligo di pagare il dazio
-all’importazione conformemente alla legge federale del 18 marzo 20055
+a.5 per la tassa sul carbone: gli assoggettati all’obbligo di pagare il dazio
+all’importazione conformemente alla legge federale del 18 marzo 20056
 sulle dogane, nonché gli estrattori e i produttori in Svizzera;
 b.
 
 Art. 9
 
 per la tassa sugli altri agenti energetici fossili: gli assoggettati all’obbligo di
-pagare l’imposta giusta la legge federale del 21 giugno 19966 sull’imposizione degli oli minerali.
+pagare l’imposta giusta la legge federale del 21 giugno 19967 sull’imposizione degli oli minerali.
 Esenzione dalla tassa
 
 1 Chi consuma grandi quantità di combustibili o carburanti fossili o chi, in seguito
 
 all’introduzione della tassa CO2, si trovi svantaggiato nella concorrenza internazionale, è esentato dalla tassa se si impegna formalmente nei confronti della Confederazione a limitare le emissioni di CO2.
-2 Possono impegnarsi formalmente a limitare le emissioni di CO2:
 
-3
 4
 5
 6
-
-a.
-
-le imprese di grandi dimensioni;
-
-b.
-
-diversi consumatori di combustibili e carburanti fossili insieme;
+7
 
 RS 641.61
 Nuovo testo giusta il n. 10 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
@@ -205,9 +203,20 @@ RS 641.61
 3
 
 641.71
-c.
 
 Imposte
+
+2 Possono impegnarsi formalmente a limitare le emissioni di CO2:
+
+a.
+
+le imprese di grandi dimensioni;
+
+b.
+
+diversi consumatori di combustibili e carburanti fossili insieme;
+
+c.
 
 le imprese a elevata intensità energetica quando l’onere derivante dalla tassa
 CO2 è superiore all’1 per cento del valore di produzione lordo.
@@ -274,37 +283,30 @@ CO2 previa detrazione dei costi di esecuzione e compresi gli interessi.
 
 utilizzato per provvedimenti di riduzione delle emissioni di CO2 negli edifici. Entro
 tale limite la Confederazione concede ai Cantoni aiuti finanziari globali per:
-
-7
+a.
 
 4
 
-a.
-
 il risanamento energetico di edifici esistenti abitativi e di servizi;
-
-b.
-
-la promozione delle energie rinnovabili, del recupero del calore residuo e
-della tecnica degli edifici per un importo massimo pari a un terzo del prodotto della tassa a destinazione vincolata l’anno.7
-
-Introdotto dal n. I della LF del 12 giu. 2009 (Incentivi per l’adozione di misure
-di efficienza energetica negli edifici), in vigore dal 1° gen. 2010 (RU 2010 951;
-FF 2009 945 965).
 
 641.71
 
 Legge sul CO2
 
+b.
+
+la promozione delle energie rinnovabili, del recupero del calore residuo e
+della tecnica degli edifici per un importo massimo pari a un terzo del prodotto della tassa a destinazione vincolata l’anno.8
+
 1ter L’ammontare degli aiuti finanziari di cui al capoverso 1bis dipende dall’efficacia
-dei provvedimenti.8
+dei provvedimenti.9
 1quater L’erogazione degli aiuti finanziari ai Cantoni è limitata a dieci anni dall’entrata in vigore della modifica del 12 giugno 2009 della presente legge. Cinque anni
 dopo l’entrata in vigore, il Consiglio federale presenta all’attenzione del Parlamento
-un rapporto sull’efficacia degli aiuti finanziari.9
+un rapporto sull’efficacia degli aiuti finanziari.10
 2 Il rimanente prodotto della tassa è distribuito in funzione degli importi versati dalla
 
-popolazione e dall’economia.10
-2bis Il prodotto della tassa previsto per il 2009 e il 2010 sarà distribuito nel 2010.11
+popolazione e dall’economia.11
+2bis Il prodotto della tassa previsto per il 2009 e il 2010 sarà distribuito nel 2010.12
 3 La quota destinata alla popolazione è distribuita in misura uguale a tutte le persone
 
 fisiche. Il Consiglio federale disciplina le modalità e la procedura di distribuzione.
@@ -312,12 +314,12 @@ Può incaricare della distribuzione i Cantoni, enti di diritto pubblico o privat
 adeguato indennizzo.
 4 La quota destinata all’economia è versata ai datori di lavoro in funzione della
 
-massa salariale determinante dei dipendenti (art. 5 della LF del 20 dic. 194612 su
+massa salariale determinante dei dipendenti (art. 5 della LF del 20 dic. 194613 su
 l’assicurazione per la vecchiaia e per i superstiti, LAVS) per il tramite delle Casse di
 compensazione AVS. Queste ultime vengono adeguatamente indennizzate.
-5 Chi è esentato dalla tassa sul CO2 in virtù dell’articolo 9 non ha diritto a restitu-
+5 Chi è esentato dalla tassa in virtù dell’articolo 9 o 11a non ha diritto alla quota del
+prodotto della tassa di cui al capoverso 4.14
 
-zioni ai sensi del capoverso 4.
 Art. 11
 
 Procedura
@@ -325,13 +327,6 @@ Procedura
 1 Il Consiglio federale disciplina la procedura per la riscossione e la restituzione
 
 della tassa sul carbone. Per l’importazione e l’esportazione si applicano le disposizioni procedurali della legislazione doganale.
-2 La riscossione e la restituzione della tassa sugli altri agenti energetici fossili sono
-disciplinate dalle disposizioni procedurali della legge federale del 21 giugno 199613
-sull’imposizione degli oli minerali.
-3 Il Consiglio federale può delegare a organizzazioni idonee compiti esecutivi in
-
-relazione con la procedura d’esenzione.
-
 8
 
 9
@@ -341,8 +336,13 @@ relazione con la procedura d’esenzione.
 11
 
 12
-13
 
+13
+14
+
+Introdotto dal n. I della LF del 12 giu. 2009 (Incentivi per l’adozione di misure
+di efficienza energetica negli edifici), in vigore dal 1° gen. 2010 (RU 2010 951;
+FF 2009 945 965).
 Introdotto dal n. I della LF del 12 giu. 2009 (Incentivi per l’adozione di misure
 di efficienza energetica negli edifici), in vigore dal 1° gen. 2010 (RU 2010 951;
 FF 2009 945 965).
@@ -357,7 +357,8 @@ congiunturale nei settori del mercato del lavoro, delle tecnologie dell’inform
 della comunicazione nonché del potere d’acquisto, in vigore dal 1° gen. 2010 fino al
 31 dic. 2011 (RU 2009 5043; FF 2009 4985).
 RS 831.10
-RS 641.61
+Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2011 13; FF 2008 7579).
 
 5
 
@@ -365,9 +366,83 @@ RS 641.61
 
 Imposte
 
+2 La riscossione e la restituzione della tassa sugli altri agenti energetici fossili sono
+disciplinate dalle disposizioni procedurali della legge federale del 21 giugno 199615
+sull’imposizione degli oli minerali.
+3 Il Consiglio federale può delegare a organizzazioni idonee compiti esecutivi in
+
+relazione con la procedura d’esenzione.
 4 I rimedi giuridici sono retti dagli articoli 34 segg. della legge federale del 21 giu-
 
 gno 1996 sull’imposizione degli oli minerali.
+
+Sezione 2a:16
+Esenzione dalla tassa per le centrali termiche a combustibili fossili
+Art. 11a
+
+Principio
+
+1 Le centrali termiche a combustibili fossili sono esentate dalla tassa.
+2 Sono considerati centrali termiche a combustibili fossili (centrali) gli impianti che
+producono soltanto corrente elettrica o contemporaneamente anche calore da agenti
+energetici fossili. Gli impianti della seconda categoria sono presi in considerazione
+se:
+
+a.
+
+sono concepiti essenzialmente per produrre corrente elettrica; o
+
+b.
+
+sono concepiti essenzialmente per produrre calore e hanno una potenza
+complessiva superiore a 100 MW.
+
+Art. 11b
+
+Condizioni di autorizzazione
+
+1 Le centrali possono essere costruite e gestite unicamente se i loro gestori si impe-
+
+gnano nei confronti della Confederazione a:
+a.
+
+compensare integralmente le emissioni di CO2 prodotte; e
+
+b.
+
+gestire la centrale in base allo stato attuale della tecnica; il Consiglio federale stabilisce il rendimento globale minimo che deve essere garantito.
+
+2 Le emissioni di CO2 possono essere compensate per il 30 per cento al massimo con
+
+misure di riduzione all’estero.
+Art. 11c
+
+Contratto di compensazione
+
+1 I dettagli dell’impegno di compensazione sono definiti in un contratto concluso tra
+
+il gestore della centrale e la Confederazione. Il contratto non può essere rivisto
+nell’ambito della procedura di autorizzazione per la centrale.
+2 Qualora non rispetti il proprio impegno, il gestore della centrale è punito con una
+
+pena convenzionale stabilita nel contratto. L’importo della pena è stabilito in base ai
+costi presumibili delle prestazioni di compensazione non fornite.
+15
+16
+
+6
+
+RS 641.61
+Introdotta dal n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2011 13;
+FF 2008 7579).
+
+641.71
+
+Legge sul CO2
+
+3 Il Consiglio federale può computare quali misure di compensazione gli investi-
+
+menti in energie rinnovabili effettuati in Svizzera.
 
 Sezione 3: Disposizioni penali e finali
 Art. 12
@@ -407,8 +482,8 @@ d.
 omette di dichiarare o dichiari in modo errato dati e oggetti determinanti per
 la riscossione della tassa,
 
-è punito con la multa sino a 100 000 franchi in quanto per il fatto non sia comminata
-una pena più severa da un’altra disposizione.
+è punito con la multa sino a 10 000 franchi in quanto per il fatto non sia comminata
+una pena più severa da un’altra disposizione.17
 2 In casi gravi o di recidiva può essere pronunciata la multa sino a 30 000 franchi o
 
 sino al valore della tassa messa in pericolo, purché ne risulti un importo più elevato.
@@ -418,23 +493,27 @@ Rapporto con la legge federale sul diritto penale amministrativo
 
 1 Le infrazioni sono perseguite e giudicate conformemente alla legge federale del 22
 
-marzo 197414 sul diritto penale amministrativo.
+marzo 197418 sul diritto penale amministrativo.
 2 L’Amministrazione federale delle dogane è l’autorità competente per il persegui-
 
 mento e il giudizio delle infrazioni.
-3 Se il fatto costituisce contemporaneamente un’infrazione giusta il capoverso 1 e
 
-un’infrazione doganale o un’infrazione per il cui perseguimento è competente l’Amministrazione federale delle dogane in base a un altro atto normativo federale in
-14
+17
+18
 
-6
-
+Nuovo testo della comminatoria giusta il n. I della LF del 18 giu. 2010, in vigore dal
+1° gen. 2011 (RU 2011 13; FF 2008 7579).
 RS 313.0
+
+7
 
 641.71
 
-Legge sul CO2
+Imposte
 
+3 Se il fatto costituisce contemporaneamente un’infrazione giusta il capoverso 1 e
+
+un’infrazione doganale o un’infrazione per il cui perseguimento è competente l’Amministrazione federale delle dogane in base a un altro atto normativo federale in
 materia di tasse, è pronunciata la pena prevista per l’infrazione più grave, aumentata
 proporzionalmente.
 Art. 15
@@ -449,7 +528,7 @@ i Cantoni e le cerchie interessate.
 3 Nella misura in cui la difesa integrata lo esiga, il Consiglio federale disciplina
 
 mediante ordinanza le deroghe alle disposizioni della presente legge.
-Art. 15bis15
+Art. 15bis19
 
 Versamento del prodotto della tassa a destinazione vincolata
 
@@ -459,7 +538,7 @@ lettera a avviene sulla base di un accordo programmatico con i Cantoni, i quali
 garantiscono un’attuazione armonizzata.
 2 Il versamento degli aiuti finanziari globali di cui all’articolo 10 capoverso 1bis
 
-lettera b avviene giusta l’articolo 15 della legge del 26 giugno 199816 sull’energia.
+lettera b avviene giusta l’articolo 15 della legge del 26 giugno 199820 sull’energia.
 Art. 16
 
 Disposizione transitoria
@@ -474,23 +553,17 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 200017
+Data dell’entrata in vigore: 1° maggio 200021
 
-15
+19
 
-16
-17
+20
+21
+
+8
 
 Introdotto dal n. I della LF del 12 giu. 2009 (Incentivi per l’adozione di misure
 di efficienza energetica negli edifici), in vigore dal 1° gen. 2010 (RU 2010 951;
 FF 2009 945 965).
 RS 730.0
 DCF del 5 apr. 2000.
-
-7
-
-641.71
-
-8
-
-Imposte
