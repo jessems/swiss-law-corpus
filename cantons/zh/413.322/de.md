@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.322"
 title: "Reglement über das Absenzenwesen und die Disziplinarordnung an den Berufsfach- und Berufsmaturitätsschulen sowie an Schulen, die Berufsvorbereitungsjahre anbieten"
 lang: "de"
-version: "2009-08-17"
-source: "https://www.lexfind.ch/tolv/124696/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22381"
 format: "pdf"
 ---
@@ -24,14 +24,14 @@ Die Bildungsdirektion verfügt:
 I. Allgemeines
 § 1.11 1 Dieses Reglement regelt das Absenzenwesen und die Dis- Geltungsbereich
 ziplinarordnung an den kantonalen Berufsfach- und Berufsmaturitätsschulen, den staatsbeitragsberechtigten Berufsfachschulen mit
-nicht staatlicher Trägerschaft sowie den Schulen, die Berufsvorbereitungsjahre gemäss § 6 EG BBG4 anbieten.
+nicht staatlicher Trägerschaft sowie den Schulen, die Berufsvorbereitungsjahre gemäss § 6 EG BBG3 anbieten.
 2 Dem Reglement unterstehen:
 a. Lernende, die den obligatorischen Unterricht, den Berufsmaturitätsunterricht, Freikurse oder Stützkurse besuchen,
 b. Berufsleute, die sich ausserhalb eines Lehrverhältnisses an einer
 Berufsfachschule auf die Lehrabschlussprüfung vorbereiten,
 c. Personen, die nach Abschluss einer beruflichen Grundbildung die
 Berufsmaturitätsschule besuchen, sowie
-d. Personen, die ein Berufsvorbereitungsjahr gemäss § 6 EG BBG4
+d. Personen, die ein Berufsvorbereitungsjahr gemäss § 6 EG BBG3
 besuchen.
 3 Die Disziplinargewalt steht den in diesem Disziplinarreglement
 genannten Instanzen zu.
@@ -44,7 +44,7 @@ zu besuchen und die Anordnungen der Schule zu befolgen.
 freizugeben. Lernende, die in Betrieb und Schule die Voraussetzungen
 erfüllen, können die Berufsmaturitätsschule oder Freikurse besuchen.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 1
 
@@ -96,7 +96,7 @@ Disziplinarreglement
 413.322
 
 h. der Urlaub für ausserschulische Jugendarbeit gemäss Art. 329 e des
-Obligationenrechts (OR) vom 30. März 19117 und die Teilnahme
+Obligationenrechts (OR) vom 30. März 19116 und die Teilnahme
 an der fliegerischen Vorschulung,
 i. andere von der Schulleiterin oder vom Schulleiter im Einzelfall
 anerkannte besondere Umstände. Die Schulleiterin oder der Schulleiter kann den versäumten Unterricht vor- oder nachholen lassen.
@@ -126,7 +126,7 @@ d. bei der dritten unentschuldigten Absenz im Berufsmaturitätsschul-,
 Freifach- oder Stützkursunterricht: Ausschluss vom Besuch des
 Berufsmaturitätsschul-, Freifach- oder Stützkursunterrichts.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 3
 
@@ -191,18 +191,13 @@ Disziplinarreglement
 
 413.322
 
-§ 16. 1 Schulleitungsmitglieder, Lehrpersonen und Hausdienst- Ergreifung von
-angestellte können gemäss §§ 55 und 56 der Strafprozessordnung vom Personen
-4. Mai 19193 eine Person im Schulhaus oder auf dem Schulareal ergreifen, die
-1. in ihrer Gegenwart ein Verbrechen oder ein Vergehen verübt hat
-oder
-2. nach ihrer eigenen unmittelbaren Wahrnehmung eines Verbrechens
-oder Vergehens dringend verdächtigt werden muss.
-2 Die ergriffene Person ist so bald als möglich der Polizei zur Festnahme zu übergeben.
-§ 17. Schulleitungsmitglieder, Lehrpersonen und Hausdienstan- Sicherstellung
-gestellte können gemäss § 96 der Strafprozessordnung3 im Schulhaus von Gegenoder auf dem Schulareal voraussichtlich der Beschlagnahmung unter- ständen
-liegende Gegenstände, insbesondere Waffen und Drogen, zuhanden
-der Untersuchungsbehörde einstweilen sicherstellen.
+§ 16.12 Schulleitungsmitglieder, Lehrpersonen und Hausdienst- Vorläufige
+angestellte sind zur vorläufigen Festnahme gemäss Art. 218 StPO7 Festnahme
+befugt.
+§ 17.12 Schulleitungsmitglieder, Lehrpersonen und Hausdienst- Vorläufige
+angestellte sind im Schulhaus oder auf dem Schulareal zur vorläufigen Sicherstellung
+Sicherstellung, insbesondere von Waffen und Drogen, gemäss Art. 263
+Abs. 3 StPO7 berechtigt.
 § 18. Gegen Lernende, die den Berufsfach- oder Berufsmaturi- Disziplinarmasstätsschulunterricht stören, die den Schulbetrieb beeinträchtigen, Lehr- nahmen
 Pflicht- oder
 personen oder Schulleitung verunglimpfen oder sonstwie gegen die im
@@ -223,8 +218,11 @@ c. durch die Schulleiterin bzw. den Schulleiter
 an das Mittelschul- und Berufsbildungsamt,
 – Antrag auf Versetzung in eine andere Berufsfachschule,
 – Antrag auf Ausschluss vom Besuch des Berufsmaturitätsschulunterrichts,
+– Wegweisung von der Schule längstens bis zum Abschluss eines
+Strafverfahrens oder bis zum Entscheid über die Aufhebung
+des Lehrvertrages im Sinne von Art. 24 Abs. 5 des Berufsbildungsgesetzes8;
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 5
 
@@ -232,11 +230,6 @@ an das Mittelschul- und Berufsbildungsamt,
 
 Disziplinarreglement
 
-–
-
-Wegweisung von der Schule längstens bis zum Abschluss eines
-Strafverfahrens oder bis zum Entscheid über die Aufhebung
-des Lehrvertrages im Sinne von Art. 24 Abs. 5 des Berufsbildungsgesetzes8;
 d. durch das Mittelschul- und Berufsbildungsamt:
 – Verwarnung und Androhung der Aufhebung des Lehrvertrages,
 – Aufhebung des Lehrvertrages im Sinne von Art. 24 Abs. 5 des
@@ -270,23 +263,26 @@ b. durch die Schulleitung:
 Wochen,
 – Ausschluss vom Berufsvorbereitungsjahr.
 
+Verstösse gegen
+§ 15 (Konsum
+von Alkohol
+und anderen
+psychoaktiven
+Substanzen)
+
+§ 20. 1 Bei Verstössen gegen das Verbot des Konsums von Alkohol
+und anderen psychoaktiven Substanzen gemäss § 15 treffen Lehrpersonen bzw. Schulleitung die erforderlichen pädagogischen Massnahmen gemäss den Richtlinien des Mittelschul- und Berufsbildungsamtes.
+
 6
 
 Disziplinarreglement
 
 413.322
 
-§ 20. 1 Bei Verstössen gegen das Verbot des Konsums von Alkohol Verstösse gegen
-und anderen psychoaktiven Substanzen gemäss § 15 treffen Lehr- § 15 (Konsum
-Alkohol
-personen bzw. Schulleitung die erforderlichen pädagogischen Mass- von
-und anderen
-nahmen gemäss den Richtlinien des Mittelschul- und Berufsbildungs- psychoaktiven
-Substanzen)
-amtes.
 2 Lernende, die unter Einwirkung von Alkohol oder anderen nicht
 ärztlich verordneten psychoaktiven Substanzen stehen, können vom
 Unterricht ausgeschlossen werden. Es können weitere Disziplinarmassnahmen gemäss §§ 18–19 a ergriffen werden.11
+
 § 21. Ist eine ordnungsgemässe Durchführung des Unterrichts Einstellung des
 nicht mehr gewährleistet, kann das Mittelschul- und Berufsbildungs- Unterrichts
 amt auf Antrag der Schulleiterin oder des Schulleiters den Unterricht
@@ -294,7 +290,7 @@ an der Schule vorübergehend einstellen.
 § 22. 1 Beim erstmaligen schriftlichen Verweis wird eine Staats- Gebühren
 gebühr von maximal Fr. 200 erhoben. Die Staatsgebühr für weitere
 Verweise sowie die Schreibgebühren werden nach Massgabe der
-Gebührenordnung für die Verwaltungsbehörden6 festgesetzt.
+Gebührenordnung für die Verwaltungsbehörden5 festgesetzt.
 2 Die nichtstaatlichen Berufsfachschulen und die Anbietenden der
 Berufsvorbereitungsjahre erheben eine analoge Gebühr für die entstandenen Umtriebe.11
 § 23.11 1 Massnahmen gemäss § 18 Abs. 1 lit. b–d, § 19 lit. b oder Mitteilung
@@ -305,34 +301,30 @@ Abteilungsleiterin oder vom Abteilungsleiter getroffen werden, der
 Schulleitung, solche gemäss § 18 Abs. 1 lit. c unverzüglich dem Mittelschul- und Berufsbildungsamt gemeldet.
 3 Der Ausschluss einer Person vom Berufsvorbereitungsjahr gemäss § 19 a lit. b wird der Gemeinde gemäss § 2 der Verordnung über
 die Berufsvorbereitungsjahre 2009/2010 und 2010/2011 vom 22. April
-20095 mitgeteilt.
+20094 mitgeteilt.
 
 IV. Verwaltungsrechtspflege
 § 24. Mit der Verfügung betreffend Wegweisung vom Unterricht Entzug der
 kann dem Lauf der Rekursfrist und der Einreichung des Rekurses die aufschiebenden
 aufschiebende Wirkung entzogen werden (§ 25 des Verwaltungsrechts- Wirkung
 pflegegesetzes vom 24. Mai 19592).
+§ 25.11
 
-1. 10. 09 - 66
-
-7
-
-Verfahren gegen
+Das Rechtsmittelverfahren richtet sich nach § 47 EG BBG3. Verfahren gegen
 Entscheide der
 Schulen und des
 Mittelschul- und
 Berufsbildungsamtes
 
+1. 1. 11 - 71
+
+7
+
 413.322
 
 Disziplinarreglement
 
-§ 25.11
-
-Das Rechtsmittelverfahren richtet sich nach § 47 EG BBG4.
-
 V. Schlussbestimmungen
-
 Vollzug
 
 § 26. 1 Der Vollzug dieses Reglements obliegt den Schulleitungen. Das Mittelschul- und Berufsbildungsamt erlässt Weisungen und
@@ -349,15 +341,17 @@ gleichen Zeitpunkt wird das Disziplinarreglement vom 29. September
 
 OS 59, 365.
 LS 175.2.
-3 LS 321.
-4 LS 413.31.
-5 LS 413.311.9.
-6 LS 682.
-7 SR 220.
+3 LS 413.31.
+4 LS 413.311.9.
+5 LS 682.
+6 SR 220.
+7 SR 312.0.
 8 SR 412.10.
 9 SR 412.101.
 10 Eingefügt durch Vfg. vom 14. August 2009 (OS 64, 541). In Kraft seit 17. August 2009.
 11 Fassung gemäss Vfg. vom 14. August 2009 (OS 64, 541). In Kraft seit 17. August 2009.
+12 Fassung gemäss RRB vom 3. November 2010 (OS 65, 798; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
 2
 
 8
