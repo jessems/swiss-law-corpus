@@ -1,25 +1,29 @@
 ---
 jurisdiction: "NE"
 number: "820.301.03"
-title: "Arrêté relatif aux taxes journalières maximales applicables aux pensionnaires bénéficiant de prestations complémentaires à l'AVS et à l'AI (PC) et séjournant en établissement spécialisé pour personnes âgées autorisé au sens de la loi de santé"
+title: "Arrêté relatif aux taxes journalières maximales reconnues pour les pensionnaires bénéficiant de prestations complémentaires à l'AVS et à l'AI (PC) et séjournant en établissement médico-social (EMS) autorisé au sens de la loi de santé"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/188608/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/188609/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32638"
 format: "pdf"
 ---
 
 820.301.03
-26
-mai
-2008
+15
+décembre
+2010
 
 Arrêté
-relatif aux taxes journalières maximales applicables
-aux pensionnaires bénéficiant de prestations
-complémentaires à l'AVS et à l'AI (PC) et séjournant
-en établissement spécialisé pour personnes âgées
-autorisé au sens de la loi de santé
+relatif aux taxes journalières maximales reconnues pour
+les pensionnaires bénéficiant de prestations
+complémentaires à l'AVS et à l'AI (PC) et séjournant en
+établissement médico-social (EMS) autorisé au sens de la
+loi de santé
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC),
@@ -36,17 +40,18 @@ vu la loi sur les établissements spécialisés pour personnes âgées (LESPA), 
 21 mars 19726);
 vu le règlement d'exécution de la loi sur les établissements spécialisés pour
 personnes âgées (RELESPA), du 21 août 20027);
-sur la proposition des conseillers d'Etat, chef du Département de la santé et
+sur la proposition des conseillers d'Etat, cheffe du Département de la santé et
 des affaires sociales et chef du Département de l'économie,
 arrête:
 
 Taxes journalières
 
-Article premier Conformément à l’article premier, alinéa 1, RLCPC, le
-Conseil d’Etat fixe, par arrêtés séparés, les taxes journalières maximales des
-établissements spécialisés pour personnes âgées (ci-après: les institutions)
-applicables à leurs pensionnaires au bénéfice de prestations complémentaires
-(PC) et qui sont déterminantes pour le calcul de ces dernières.
+Article premier Conformément à l’article premier, alinéa 1 RLCPC, le
+Conseil d’Etat fixe, par arrêtés séparés, les taxes journalières maximales
+reconnues, soit la limite maximale des frais à prendre en considération en
+raison du séjour dans un établissement médico-social (EMS) (ci-après:
+l'institution), pour les pensionnaires au bénéfice de prestations
+complémentaires à l'AVS et à l'AI (PC).
 
 Obligation
 d'annonce
@@ -55,8 +60,9 @@ a) CCNC
 Art. 2 La Caisse cantonale neuchâteloise de compensation (CCNC)
 communique régulièrement aux institutions la liste des pensionnaires au
 bénéfice de PC.
+o
 
-FO 2008 No 28
+FO 2010 N
 1)
 RS 831.30
 2)
@@ -85,14 +91,12 @@ Obligation de
 remettre les
 comptes
 
-Art. 4 1En application de l’article 4, alinéa 2, LCPC, les institutions doivent
-remettre leurs comptes au service cantonal de la santé publique.
+Art. 4 1En application de l’article 4, alinéa 2 LCPC, les institutions, à
+l'exception des familles d'accueil, doivent remettre leurs comptes au service
+cantonal de la santé publique conformément à la directive du département de
+la santé et des affaires sociales relative à la présentation des comptes
+d’exploitation des établissements spécialisés, du 22 janvier 2008.
 2
-
-La directive du département de la santé et des affaires sociales relative à la
-présentation des comptes d’exploitation des établissements spécialisés, du 22
-janvier 2008, est applicable aux homes et homes médicalisés.
-3
 
 La directive départementale relative aux organes de contrôle des institutions
 est applicable.
@@ -106,23 +110,18 @@ législation en matière de PC.
 Entrée en vigueur
 et publication
 
-Art. 6 1Le présent arrêté abroge et remplace l'arrêté provisoire fixant les
-montants déterminants pour le calcul des prestations complémentaires à l'AVS
-et à l'AI (PC) des pensionnaires séjournant en établissement spécialisé pour
-personnes âgées autorisé au sens de la loi de santé, du 10 décembre 20078).
-3
-
-Il entre en vigueur avec effet rétroactif au 1er janvier 2008.
-
+Art. 6 1Le présent arrêté abroge l'arrêté relatif aux taxes journalières
+maximales applicables aux pensionnaires bénéficiant de prestations
+complémentaires à l'AVS et à l'AI (PC) et séjournant en établissement
+spécialisé pour personnes âgées autorisé au sens de la loi de santé, du 26 mai
+2008.
 2
+
+Il entre en vigueur avec effet au 1er janvier 2011.
+
+3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Arrêté approuvé par le Département fédéral de l'intérieur le 22 janvier 2009.
-
-8)
-
 2
-
-non publié
