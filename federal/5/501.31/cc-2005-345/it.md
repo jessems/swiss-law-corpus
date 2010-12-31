@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/345"
 title: "Ordinanza del 27 aprile 2005 sul servizio sanitario coordinato (OSSC)"
 short: "OSSC"
 lang: "it"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-345-20050601-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-345-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ sul servizio sanitario coordinato
 501.31
 
 (OSSC)
-del 27 aprile 2005 (Stato 17 maggio 2005)
+del 27 aprile 2005 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
-visti gli articoli 148 lettere a–c ed e nonché 150 capoverso 1 della legge militare del
-3 febbraio 19951 (LM);
-visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20022 sulla
-protezione della popolazione e sulla protezione civile (LPPC),
+visto l’articolo 150 capoverso 1 della legge militare del 3 febbraio 19951;
+visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20022
+sulla protezione della popolazione e sulla protezione civile,3
 ordina:
 
 Sezione 1: Compiti del servizio sanitario coordinato
@@ -57,12 +56,14 @@ Incaricato del Consiglio federale per il SSC
 2 Il Consiglio federale nomina l’incaricato SSC. In tale funzione, egli è direttamente
 
 subordinato al Consiglio federale.
-
 RU 2005 2119
 1
 RS 510.10
 2
 RS 520.1
+3
+Nuovo testo giusta il n. I 3 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 
 1
 
@@ -122,36 +123,22 @@ Contatti con la Confederazione e i Cantoni
 
 L’incaricato SSC è autorizzato a trattare direttamente con gli organi civili e militari
 della Confederazione e dei Cantoni.
-Art. 6
+Art. 64
 
 Elaborazione dei dati
 
-1 L’incaricato
-
-SSC gestisce un sistema d’informazione automatizzato nel quale
-vengono memorizzati i dati per il SSC.
-
-2 È autorizzato a elaborare nel sistema d’informazione i dati personali messi a dispo-
-
-sizione dall’Ufficio federale della sanità pubblica, dai Cantoni, dal sistema di gestione
-del personale dell’esercito (PISA) e dalle associazioni professionali dei medici,
-medici dentisti e farmacisti, nella misura in cui tali dati sono necessari per
-l’assegnazione del personale nell’ambito del SSC.
-3 Può inoltre trasmettere dati personali agli organi designati dai Cantoni, sempreché
-
-siano necessari a detti organi per l’adempimento della missione del SSC.
-
-2
-
-Servizio sanitario coordinato
-
+L’incaricato SSC elabora dati personali per il SCC secondo l’articolo 35 dell’ordinanza del 16 dicembre 20095 sui sistemi d’informazione militari.
 Art. 7
-
-501.31
 
 Istituzioni interessate
 
 A livello federale l’incaricato SSC è appoggiato dalle istituzioni seguenti:
+
+4
+5
+
+2
+
 a.
 
 la Conferenza direttiva SSC;
@@ -163,8 +150,15 @@ l’OCSAN;
 c.
 
 i gruppi specialistici.
+Nuovo testo giusta il n. I 3 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+RS 510.911
+
+Servizio sanitario coordinato
 
 Art. 8
+
+501.31
 
 Conferenza direttiva SSC
 
@@ -213,20 +207,19 @@ Ufficio SSC
 3 L’Ufficio SSC dirige il segretariato dell’incaricato SSC, della Conferenza direttiva
 
 SSC, dell’OCSAN e dei gruppi specialistici.
+4 Nell’Ufficio SSC, l’incaricato SSC dispone delle risorse finanziarie e di personale
+
+attribuitegli dall’unità amministrativa superiore.
+
 3
 
 501.31
 
 Ordinamento generale
 
-4 Nell’Ufficio SSC, l’incaricato SSC dispone delle risorse finanziarie e di personale
-
-attribuitegli dall’unità amministrativa superiore.
-
 Sezione 3:
-Cooperazione in materia d’istruzione nell’ambito della medicina
-militare e della medicina in caso di catastrofe nonché misure di
-promovimento
+Centro di competenza per la medicina militare e la medicina in caso
+di catastrofe6
 Art. 12
 
 Cooperazione in materia d’istruzione nell’ambito della medicina
@@ -235,9 +228,9 @@ militare e della medicina in caso di catastrofe
 1 L’incaricato SSC promuove e coordina la cooperazione in materia d’istruzione
 
 nell’ambito della medicina militare e della medicina in caso di catastrofe.
-2 Il progetto «Accademia svizzera integrata per la medicina militare e la medicina in
+2 Il Centro di competenza per la medicina militare e la medicina in caso di catastrofe è
 
-caso di catastrofe (ASIMC)» è sostenuto:
+sostenuto:7
 a.
 
 per la formazione permanente e il perfezionamento del personale delle professioni mediche universitarie e del personale delle professioni sanitarie attivo
@@ -252,22 +245,34 @@ medicina in caso di catastrofe.
 3 Per la cooperazione con organi esterni all’Amministrazione federale l’incaricato
 
 SSC può concludere contratti di prestazioni.
-Art. 13
+Art. 138
 
-Segretariato dell’ASIMC
+Segretariato
 
-1 Per la direzione del progetto ASIMC, all’incaricato SSC è messo a disposizione un
+1 Per la direzione del Centro di competenza per la medicina militare e la medicina in
 
-segretariato. Il segretariato dell’ASIMC gli è direttamente subordinato.
-2 Il segretariato dell’ASIMC sbriga compiti e lavori assegnati dall’incaricato SSC e da
+caso di catastrofe è messo a disposizione dell’incaricato SSC un segretariato. Il
+segretariato gli è direttamente subordinato.
+2 Il segretariato sbriga compiti e lavori dell’incaricato SSC e di altri uffici del Centro
 
-altri organi dell’organizzazione di progetto ASIMC. Per tale scopo tratta direttamente
-con autorità e organi civili e militari nonché con organizzazioni e istituzioni private.
-3 Nel segretariato dell’ASIMC, l’incaricato SSC dispone delle risorse finanziarie e di
+di competenza. A tale scopo tratta direttamente con autorità e uffici civili e militari
+nonché con organizzazioni e istituzioni private.
+3 Nel segretariato, l’incaricato SSC dispone delle risorse finanziarie e di personale
 
-personale attribuitegli dall’unità amministrativa superiore.
+attribuitegli dall’unità amministrativa superiore.
+
+6
+7
+8
 
 4
+
+Nuovo testo giusta il n. I 3 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Nuovo testo giusta il n. I 3 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Nuovo testo giusta il n. I 3 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 
 Servizio sanitario coordinato
 
@@ -281,35 +286,32 @@ Diritto previgente: abrogazione
 Sono abrogate:
 1.
 
-l’ordinanza del 1° settembre 19763 concernente la preparazione del servizio
+l’ordinanza del 1° settembre 19769 concernente la preparazione del servizio
 sanitario coordinato;
 
 2.
 
-l’ordinanza del 18 giugno 1984 4 sull’organo federale di coordinamento
+l’ordinanza del 18 giugno 1984 10 sull’organo federale di coordinamento
 sanitario.
 
 Art. 15
 
 Modifica del diritto vigente
 
-L’ordinanza del 5 dicembre 20035 sulla protezione civile (OPCi) è modificata come
-segue:
-Art. 31 cpv. 3
-...
+...11
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2005.
 
-3
-4
-5
+9
+10
+11
 
 [RU 1976 1837, 1994 135]
 [RU 1984 689]
-RS 520.11. La modificazione qui appresso é stata inserita nell’O menzionata.
+La modifica può essere consultata alla RU 2005 2119.
 
 5
 
