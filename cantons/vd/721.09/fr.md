@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "721.09"
 title: "LOI sur le marchepied le long des lacs et sur les plans riverains"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/99473/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/99487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19460"
 format: "pdf"
 ---
 
-Adopté le 10.05.1926, entrée en vigueur le 01.07.1926 - Etat au 01.01.2009 (en vigueur)
+Adopté le 10.05.1926, entrée en vigueur le 01.07.1926 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur le marchepied le long des lacs et sur les plans riverains
@@ -41,9 +41,7 @@ Lorsqu'il y a une grève le long du fonds riverain, la distance de 2 mètres ser
 grève.
 3
 
-A
-
-Est réservé, pour le lac de Bret, le régime de la concession du 17 novembre 1915 , ce pour la durée de celle-ci.
+Est réservé, pour le lac de Bret, le régime de la concession du 17 novembre 1915 A, ce pour la durée de celle-ci.
 
 4
 
@@ -77,35 +75,32 @@ Si, par l'érosion, la totalité du fonds riverain assujetti au marchepied est e
 s'exercer le long de la nouvelle rive formée par l'érosion, sur le fonds devenu par là riverain et sur l'espace de 2 mètres de
 largeur qui devra y être affecté.
 
-721.09
 Chapitre II
-Art. 6
-
-L. marchepied
 
 Plans riverains
 
-6
-
+Art. 6 6
 1
 
-Il sera établi, par les soins du Service des eaux, sols et assainissement, pour chaque commune riveraine de l'un des lacs
-visés à l'article premier, un plan figurant:
- à titre d'indication, les chemins et passages publics existant sur les rives et la zone asservie au marchepied;
- les limites extrêmes des constructions et clôtures sur les terrains riverains.
-Art. 7
+Il sera établi, par les soins du Service des eaux, sols et assainissementA, pour chaque commune riveraine de l'un des lacs
+visés à l'article premier, un plan figurant :
+1.
 
-4
+à titre d'indication, les chemins et passages publics existant sur les rives et la zone asservie au marchepied ;
 
+721.09
+2.
+
+L. marchepied
+
+les limites extrêmes des constructions et clôtures sur les terrains riverains.
+
+Art. 7 4
 1
 
 Ce plan est soumis à une enquête publique de trente jours dans la ou les communes territoriales intéressées. Les articles 73
-A
-et 74 LATC sont applicables par analogie.
-Art. 8
-
-5, 6
-
+et 74 LATC Asont applicables par analogie.
+Art. 8 5, 6
 1
 
 L'approbation du plan par le Département de la sécurité et de l'environnement, ci-après : le département emporte la
@@ -116,12 +111,10 @@ Les propriétaires touchés par le plan riverain seront avisés, par lettre reco
 de l'aménagement et des transports.
 
 Chapitre III
-Art. 9
 
 Dispositions diverses
 
-6, 7
-
+Art. 9 6, 7
 1
 
 Le projet de construction ou de reconstruction sur une propriété riveraine d'un des lacs visés à l'article premier doit être
@@ -134,18 +127,12 @@ Si, lors de la communication par la municipalité au département d'un projet de
 riverain de la commune n'est pas encore établi et approuvé, le département le fera dresser et déposer à l'enquête dans
 les 30 jours, et l'examen du projet de construction ou de reconstruction par le département sera différé jusqu'après
 l'approbation du plan riverain.
-Art. 10
-
-6
-
+Art. 10 6
 1
 
 L'établissement de clôtures le long des lacs visés à l'article premier est de même subordonné à l'autorisation préalable du
 département, qui veillera à ce que les prescriptions des articles 1er, 6 alinéa 2, 8 alinéa 1 et 13, soient observées.
-Art. 11
-
-3
-
+Art. 11 3
 1
 
 Les constructions ou clôtures qui, depuis l'entrée en vigueur de la présente loi, seraient élevées en contravention aux
@@ -178,19 +165,18 @@ système de clôture dangereux.
 
 Sont aussi interdites les clôtures qui, par leur hauteur ou leur aspect, dépareraient le paysage.
 
-721.09
-
-Police des eaux, utilisation des eaux publiques
-
 Art. 14
 1
 
-A
-
-En application de la loi sur l'expropriation , le Conseil d'Etat est autorisé à conférer le droit d'expropriation à une ou
+En application de la loi sur l'expropriation A, le Conseil d'Etat est autorisé à conférer le droit d'expropriation à une ou
 plusieurs communes, à un ou plusieurs villages ou hameaux ayant une organisation autonome, pour l'établissement d'un
 chemin public sur la zone riveraine visée à l'article premier ou pour assurer au public, à titre de servitude, l'utilisation du
 passage sur cette zone.
+
+Police des eaux, utilisation des eaux publiques
+
+721.09
+
 Art. 15
 1
 
@@ -219,11 +205,8 @@ Art. 17
 1
 
 La prohibition découlant de l'article 8 ne porte pas atteinte aux droits des communes d'établir et de faire approuver des
-A
-plans d'alignement pour voies publiques, en conformité du titre II de la loi sur la police des constructions .
-Art. 18
-
-2
+plans d'alignement pour voies publiques, en conformité du titre II de la loi sur la police des constructions A.
+Art. 18 2
 
 …
 
@@ -233,21 +216,18 @@ Art. 19
 L'Etat peut subventionner les communes ou fractions de communes pour les expropriations prévues aux articles 14, 15 et
 18.
 2
-3
 
 Ces subventions sont fixées en tenant compte de la situation financière de la commune ou fraction de commune.
-A
 
-Les dispositions de la loi sur les routes concernant la participation de l'Etat sont au surplus applicables à ces subventions.
+3
 
-Art. 20
+Les dispositions de la loi sur les routes Aconcernant la participation de l'Etat sont au surplus applicables à ces subventions.
 
+Art. 20 1, 9
 1
 
-1
-
-La créance de la commune territoriale pour les frais prévus à l'article 11 est garantie par une hypothèque légale grevant les
-fonds riverains, conformément aux articles 188 à 190 de la loi d'introduction du Code civil.
+La créance de la commune territoriale pour les frais prévus à l'article 11 est garantie par une hypothèque légale grevant le
+fonds riverain, conformément au code de droit privé judiciaire vaudois A.
 2
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition de la municipalité
@@ -273,29 +253,26 @@ dépasseraient les limites extrêmes fixées par ce plan (art. 6, chiffre 2).
 
 Le passage prévu à l'article premier ne pourra s'exercer sur les fonds clôturés aussi longtemps que la clôture n'aura pas fait
 l'objet de la procédure d'expropriation fixée au premier alinéa du présent article.
-
-721.09
-
-L. marchepied
-
 Art. 22
 1
 
 Si ces constructions ou ouvrages viennent à tomber en ruines ou à être démolis, ils ne pourront être reconstruits qu'en
 tenant compte des prohibitions résultant des articles 1er et 6, chiffre 2, et en se conformant aux prescriptions des articles 9
 et 10.
-Art. 23
+Art. 23 8
 1
 
 Les contraventions aux dispositions de la présente loi sont, indépendamment des mesures d'exécution attribuées aux
 municipalités des communes territoriales, punies d'une amende qui ne peut dépasser 500 francs.
+
+721.09
 2
 
-Ces contraventions sont poursuivies conformément à la loi sur la répression des contraventions par voie administrative.
+L. marchepied
 
-Art. 24
+Ces contraventions sont poursuivies conformément à la loi sur les contraventions A.
 
-3
+Art. 24 3
 
 …
 
@@ -306,9 +283,7 @@ Le Conseil d'Etat est chargé de la publication et de l'exécution de la présen
 
 Chapitre V
 
-Dispositions transitoires de la loi du 11 février 2003
-
-6
+Dispositions transitoires de la loi du 11 février 2003 6
 
 Art. 3
 1
@@ -317,12 +292,12 @@ Les modifications liées à la procédure d'adoption des décisions et plans de 
 décisions et plans sur lesquels le Département de la sécurité et de l'environnement et le Département des infrastructures se
 sont déjà prononcés au moment de l'entrée en vigueur de la présente loi.
 
+en vigueur
+Etat au 01.01.2011
+
 Tableau des modifications ( LML )
 
 721.09
-
-en vigueur
-Etat au 01.01.2009
 
 Loi sur le marchepied le long des lacs et sur les plans
 riverains (LML)
@@ -372,48 +347,61 @@ EMPL :
 Modiﬁé par la loi du 27.02.1963 révisant la loi d'introduction du Code civil et diverses lois en ce qui concerne les hypothèques légales du droit public
 cantonal
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-Modification
-historique
 20
+
+Alinéa(s)
 
 721.09-02
 
+En vigueur le
+
 modif. en
 
-EMPL :
-19.11.1974 pm 196, 263
-
-1er débat :
-19.11.1974 pm 284, 289
+Etat
+Modification
 
 (RA/FAO 1974 241)
+
+historique
 
 ev le 01.01.1975
 
 (RA/FAO 1974 241)
 
 bloc le 25.11.1974
+EMPL :
+19.11.1974 pm 196, 263
+
+1er débat :
+19.11.1974 pm 284, 289
+
 2ème débat :
 25.11.1974 pm 313, 315
 
 Abrogé par la loi du 25.11.1974 sur l'expropriation
 Art.
-Alinéa(s)
-En vigueur le
 18
+
+Alinéa(s)
+
+721.09-03
+
+En vigueur le
+
+modif. en
 
 Etat
 Abrogation
 
-721.09-03
-
-modif. en
-
 (RA/FAO 1989 673)
 
+historique
+
+ev le 01.07.1991
+
+(RA/FAO 1991 162)
+
+bloc le 18.12.1989
 EMPL :
 21.11.1989 am 514, 636
 
@@ -426,33 +414,28 @@ EMPL :
 
 Art.
 11
-24
 
 En vigueur le
 
 Etat
 Abrogation
+
+historique
+
 Abrogation
 
 historique
 
-ev le 01.07.1991
-
-(RA/FAO 1991 162)
-
-bloc le 18.12.1989
-
 Alinéa(s)
 3
+
+24
 
 721.09-04
 
 modif. en
 
 (RA/FAO 1994 37)
-
-historique
-historique
 
 ev le 09.02.1994
 
@@ -462,18 +445,22 @@ bloc le 09.02.1994
 Il s'agit d'une modiﬁcation a titre transitoire et provisoire eﬀectuée par arrêté qui a pour but de rendre la procédure de requête conforme aux exigences
 de l'art.6 paragraphe 1 CEDH
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-Modification
-historique
 7
+
+Alinéa(s)
 
 721.09-05
 
+En vigueur le
+
 modif. en
 
+Etat
+Modification
+
 (RA/FAO 1996 30)
+
+historique
 
 ev le 30.04.1996
 
@@ -497,21 +484,21 @@ En vigueur le
 Etat
 Modification
 
-721.09-06
-
 Alinéa(s)
 
+historique
+
+721.09-06
+
 modif. en
-bloc le 11.02.2003
 
 (RA/FAO 2003 107)
-
-historique
 
 ev le 01.01.2004
 
 (RA/FAO 2003 107)
 
+bloc le 11.02.2003
 EMPL :
 04.02.2003 pm 6535
 
@@ -524,25 +511,43 @@ EMPL :
 Selon l'art.2 la dénomination "Département des travaux publics" est remplacée par "le Département de la sécurité et de l'environnement, ci-après : le
 département" à l'art.8 al.1 et par "le déaprtement" aux articles suivants
 Art.
+C5
+
 Alinéa(s)
+
 En vigueur le
+
+6
+
 Etat
 Introduction
+
 historique
-C5
+
 Modification
+
 historique
-6
-1,2
-Modification
-historique
+
 8
+
 1,2
+
 Modification
+
 historique
+
 9
+
+1,2
+
 Modification
+
 historique
+
+Modification
+
+historique
+
 10
 
 721.09-07
@@ -576,7 +581,7 @@ Modification
 
 historique
 
-ev le 01.01.2011
+ev le 31.12.2010
 
 (RA/FAO 27.04.2010)
 
@@ -591,11 +596,12 @@ Alinéa(s)
 721.09-09
 
 En vigueur le
-
-modif. en
+01.01.2011
 
 Etat
 Modification
+
+modif. en
 
 (RA/FAO 26.01.2010)
 
@@ -607,11 +613,38 @@ ev le 01.01.2011
 
 bloc le 16.12.2009
 Actes liés
+Les modiﬁcations 8 et 9 entrent en vigueur au 1er janvier 2011. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
 20
 
 Alinéa(s)
 1
+
+721.09-10
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 27.05.2014)
+
+historique
+
+ev le 01.09.2014
+
+(RA/FAO 26.08.2014)
+
+bloc le 13.05.2014
+Actes liés
+Art.
+16
+
+Alinéa(s)
+2
 
 En vigueur le
 
@@ -630,24 +663,28 @@ lien vers acte en vigueur
 
 Loi sur le marchepied le long des lacs et sur les plans riverains (LML)
 du 10.05.1926
+
 Art. 1 lien vers article
 Comm. A : Rendue caduque par acte de concession du 05.02.1957 de l'utilisation des eaux du lac de Bret à la
 commune de Lausanne, non publié au Recueil annuel
 
+Art. 6 lien vers article
+Comm. A : Actuellement Direction générale de l'environnement
+
 Art. 7 lien vers article
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 14 lien vers article
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 17 lien vers article
 Comm. A : Actuellement loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
 
 Art. 19 lien vers article
-Comm. A : Loi du 10.12.1991 sur les routes ( RSV 725.01)
+Comm. A : Loi du 10.12.1991 sur les routes (RSV 725.01)
 
 Art. 20 lien vers article
-Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 
 Art. 23 lien vers article
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
