@@ -1,796 +1,312 @@
 ---
 jurisdiction: "VD"
 number: "963.15.1"
-title: "RÈGLEMENT sur le service de défense contre l'incendie et de secours"
+title: "RÈGLEMENT d'application de la loi du 2 mars 2010 sur le service de défense contre l'incendie et de secours"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/116548/fr"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e6bef476-f4b2-4d26-b17e-29559966b77c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21260"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 19.05.1999, entrée en vigueur le 01.01.1999 - Etat au 01.01.2011 (en vigueur)
-
 RÈGLEMENT
-sur le service de défense contre l'incendie et de secours
+
+d'application de la loi du 2 mars 2010 sur le service de défense contre l'incendie et de secours
+
 (RLSDIS)
 
-963.15.1
-
-du 19 mai 1999
+du 15 décembre 2010
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 17 novembre 1993 sur le service de défense contre l'incendie et de secours
-
-A
+vu la loi du 2 mars 2010 sur le service de défense contre l'incendie et de secours (LSDIS)[^1]
 
 vu le préavis du Département de la sécurité et de l'environnement
+
 arrête
 
-TITRE I
-
-CHAMP D'APPLICATION
+# Chapitre I Champ d'application
 
-Art. 1
-1
+###### Art. 1
 
-Le présent règlement a pour objet l'application de la loi sur le service de défense contre l'incendie et de secours (LSDIS).
+<sup>1</sup> Le présent règlement a pour objet l'application de la loi sur le service de défense contre l'incendie et de secours (LSDIS)[^1] .
 
-TITRE II
-Art. 2
+# Chapitre II Standard de sécurité cantonal
 
-AUTORITÉS COMPÉTENTES
-Autorité cantonale
+###### Art. 2[^2]
 
-1
+<sup>1</sup> L'arrêté du Conseil d'Etat sur le standard de sécurité cantonal[^3] au sens de l'article 2, alinéa 3 LSDIS[^1] fixe pour tout le territoire cantonal les exigences minimales à respecter par les services de défense contre l'incendie et de secours (SDIS) en matière de première intervention, en fonction des critères suivants :
 
-Le Conseil d'Etat veille à une représentation proportionnée des communes, des sapeurs-pompiers et de l'Etablissement
-d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA) au sein de la commission consultative en
-matière de défense contre l'incendie.
-Art. 3
-1
+- a. moyens d'intervention ;
+- b. composition de l'effectif d'intervention ;
+- c. formation des intervenants ;
+- d. délais d'intervention ;
+- e. respect des objectifs de protection.
 
-L'ECA est représenté dans les districts, groupes de districts ou fractions de district par des inspecteurs du service de
-défense contre l'incendie et de secours (ISDIS).
-2
+###### Art. 3 Secteurs d'intervention[^4]
 
-Les ISDIS doivent notamment procéder au contrôle de l'instruction et de la préparation des corps de sapeurs-pompiers, du
-matériel de lutte contre le feu et des réseaux d'eau d'extinction. Ils veillent à ce que la coordination des moyens du SDIS
-soit assurée. Ils peuvent être appelés à participer ou à organiser des cours de formation ou d'instruction cantonaux. Ils sont
-habilités à conseiller les intervenants.
-Art. 4
-1
-
-Autorités communales
+<sup>1</sup> Sur la base des délais d'intervention fixés par le standard de sécurité cantonal, l'Etablissement cantonal d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA) délimite les périmètres des secteurs d'intervention en partenariat avec les communes.
 
-Le conseil général ou communal se prononce par voie réglementaire sur :
-
-
-
-
-
-
+# Chapitre III Autorités
 
-l'organisation générale du SDIS ;
-le principe de l'obligation de servir et cas échéant les limites d'âge du service ;
-le principe de la perception de la taxe annuelle d'exemption du service de sapeurs-pompiers et cas échéant le
-montant de celle-ci ;
-A
-les catégories de personnes dispensées de la taxe en application de l'article 22, alinéa 1er, LSDIS ;
-le tarif des prestations particulières au sens de l'article 23, alinéa 3, LSDIS ;
-le tarif des frais d'intervention résultant du déclenchement intempestif d'un système d'alarme prévu à
-l'article 23, alinéa 4, LSDIS.
+###### Art. 4 Commission consultative[^5]
 
-963.15.1
+<sup>1</sup> En nommant la commission consultative en matière de défense incendie et de secours (CCDIS) au sens de l'article 5 LSDIS[^1] , le Conseil d'Etat veille à une représentation proportionnée des communes, des sapeurs-pompiers et de l'ECA.
 
-R. service de défense contre l'incendie
+<sup>2</sup> La Fédération vaudoise des sapeurs-pompiers est membre de cette commission.
 
-Art. 5
-1
+###### Art. 5 Etablissement d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA)
 
-La municipalité est notamment compétente pour:
- procéder au recrutement des sapeurs-pompiers;
- veiller à l'instruction des sapeurs-pompiers;
- veiller à ce que l'alarme soit garantie conformément aux normes fixées par l'ECA;
- nommer la Commission du feu et les officiers du corps;
- prononcer la peine de l'amende, l'exclusion du corps et le retrait de fonction ou de commandement;
- fixer le montant de la solde et des indemnités dues à raison du service accompli;
- fixer l'effectif du corps de sapeurs-pompiers.
+<sup>1</sup> L'ECA comprend un Inspectorat cantonal composé notamment d'officiers sapeurs-pompiers.
 
-Art. 6
-1
+<sup>2</sup> L'Inspectorat cantonal est chargé de :
 
-La Commission du feu est formée de trois membres au moins, dont le commandant du corps de sapeurs-pompiers. Son
-président est désigné parmi les membres de la municipalité.
-2
+- a. veiller à l'application par les communes de la LSDIS[^1] et de ses dispositions, en particulier en matière de formation et d'exercices, d'organisation, ainsi que du respect des consignes d'intervention ;
+- b. contrôler les corps de sapeurs-pompiers d'entreprise ;
+- c. organiser la formation cantonale et de l'établissement des consignes d'intervention.
 
-Elle peut être chargée notamment de:
-veiller à ce que l'organisation et le fonctionnement du SDIS soient conformes aux normes en matière d'effectif,
-d'équipements, matériel et véhicules;
-se déterminer sur le budget préparé par l'état-major du corps de sapeurs-pompiers;
-proposer à la municipalité les mesures propres à améliorer la défense contre les incendies et à rendre plus
-efficace la mise en sécurité des personnes, des animaux et des biens;
-procéder à l'examen et préaviser sur les demandes d'autorisations de construire relatives à des immeubles
-présentant des risques particuliers d'incendie ou de dommage résultant des éléments naturels.
+<sup>3</sup> En matière d'intervention, les membres de l'Inspectorat cantonal formés à cette tâche sont habilités à conseiller les intervenants et à coordonner les moyens mis en oeuvre. Ils peuvent prendre toute disposition visant à renforcer la sécurité des personnes et à limiter les dégâts subséquents. Sur demande du chef d'intervention, ils peuvent se faire déléguer le commandement des opérations. En cas d'événements importants se déroulant sur le périmètre de plusieurs SDIS et en accord avec les chefs d'intervention, ils peuvent prendre le commandement des opérations.
 
-3
+###### Art. 6 Autorités communales et intercommunales[^6]
 
-A
+<sup>1</sup> Le conseil général, communal ou intercommunal se prononce par voie réglementaire sur :
 
-En cas de collaboration intercommunale ou de regroupement au sens de l'article 10 LSDIS , les communes concernées
-peuvent convenir d'organiser une commission intercommunale du feu.
+- a. l'organisation générale du SDIS ;
+- b. la structure et l'organisation de l'état-major du SDIS ;
+- c. les conditions et modalités d'incorporation, ainsi que les dispositions en matière disciplinaire, notamment en ce qui concerne l'exclusion du corps, le retrait d'une fonction ou d'un commandement ;
+- d. le tarif des prestations particulières au sens de l'article 22, alinéa 3 LSDIS[^1] et de l'article 34, alinéa 1 du présent règlement ;
+- e. le tarif des frais d'intervention résultant du déclenchement intempestif d'un système d'alarme prévu à l'article 22, alinéa 4 LSDIS et de l'article 33 du présent règlement.
 
-TITRE III
-Art. 7
-1
+###### Art. 7
 
-RÉSEAUX D'EAU
-Principes généraux
+<sup>1</sup> La municipalité, le comité de direction ou tout autre organe exécutif en charge du SDIS est notamment compétent pour :
 
-Les réseaux d'eau d'extinction doivent être équipés de «bornes hydrantes» accessibles et visibles en tout temps.
+- a. prendre toute mesure destinée à garantir les effectifs sapeurs-pompiers du secteur d'intervention auquel la commune est rattachée ;
+- b. veiller à l'instruction des sapeurs-pompiers ;
+- c. veiller à ce que la mise sur pied des sapeurs-pompiers soit garantie ;
+- d. nommer le commandant du SDIS (ci-après : le commandant) et les officiers du corps ;
+- e. exclure un sapeur-pompier de l'effectif ou retirer une fonction ou un commandement ;
+- f. fixer le montant des soldes, indemnités ou rémunérations dues à raison du service accompli ;
+- g. fixer l'effectif du corps de sapeurs-pompiers en respectant les critères minimums fixés par l'ECA pour chaque secteur d'intervention ;
+- h. à titre facultatif, nommer la commission consultative du feu, dont le rôle doit être précisé par la réglementation communale ou intercommunale.
 
-2
+<sup>2</sup> La municipalité, le comité de direction ou tout autre organe exécutif en charge du SDIS peut déléguer les compétences mentionnées ci-dessus à une ou plusieurs autres municipalités, ou à une entité intercommunale.
 
-Ils doivent également disposer de réserves incendie, maintenues en permanence, qui ne peuvent pas être utilisées pour un
-autre usage.
-3
+# Chapitre IV Réseaux d'eau
 
-Dans les endroits non équipés de conduites, des réservoirs couverts accessibles aux motopompes ou des aménagements
-sur lacs ou cours d'eau tels que barrages, retenues ou estacades, permettant de ravitailler en eau les moyens de lutte contre
-les incendies, doivent être préparés et répertoriés.
-Art. 8
-1
+###### Art. 8 Principes généraux
 
-Les réseaux d'eau doivent être prêts à fonctionner en tout temps et maintenus en permanence sous haute pression.
+<sup>1</sup> Les réseaux d'eau d'extinction doivent être équipés de bornes hydrantes accessibles et visibles en tout temps et alimentées en eau sous pression en permanence. Le nombre, le type et l'emplacement des bornes hydrantes sont fixés par le commandant en accord avec l'ECA.
 
-2
+<sup>2</sup> Ils doivent également disposer de réserves incendie, maintenues en permanence, qui ne peuvent pas être utilisées pour un autre usage.
 
-Des réseaux à basse pression peuvent être maintenus tant que la zone qu'ils desservent est limitée et ne présente que peu
-de risques. Toutefois, dans les zones industrielles, ils doivent toujours être sous haute pression.
-Art. 9
-1
+<sup>3</sup> Dans les endroits non équipés de conduites, des réservoirs couverts accessibles aux motopompes ou des aménagements sur lacs ou cours d'eau tels que barrages, retenues ou estacades, permettant de ravitailler en eau les moyens de lutte contre les incendies, doivent être préparés et répertoriés.
 
-Sont considérés comme réseaux à haute pression, ceux dont les «bornes hydrantes» ont un débit de 500 litres par minute
-avec une pression dynamique minimale de 6 bars (60 mCE) ou un débit de 1000 litres par minute avec une pression
-dynamique minimale de 3 bars (30 mCE).
-2
+###### Art. 9
 
-Sont considérés comme réseaux à basse pression, ceux dont les «bornes hydrantes» ont un débit de 500 litres par minute
-avec une pression dynamique minimale de 3 bars (30 mCE) ou un débit de 1000 litres par minute avec une pression
-dynamique nulle.
-3
-4
+<sup>1</sup> Les réseaux d'eau doivent être prêts à fonctionner en tout temps à haut débit.
 
-Lorsque la pression statique dépasse 10 bars, des réducteurs de pression peuvent être imposés.
+<sup>2</sup> Des réseaux à bas débit peuvent être maintenus tant que la zone qu'ils desservent est limitée et ne présente que peu de risques. Toutefois, dans les zones industrielles, ils doivent toujours être à haut débit.
 
-Pour le dimensionnement des réseaux et ouvrages importants, il faut tenir compte des débits d'alimentation qui devront
-s'ajouter aux débits incendie.
+###### Art. 10
 
-Lutte contre les incendies et les éléments naturels
+<sup>1</sup> Sont considérés comme réseaux à haut débit, ceux dont les bornes hydrantes ont un débit supérieur ou égal à 2000 litres par minute avec une pression dynamique de 2 bars.
 
-963.15.1
+<sup>2</sup> Sont considérés comme réseaux à bas débit, ceux dont les bornes hydrantes ont un débit inférieur à 2000 litres par minute avec une pression dynamique de 2 bars.
 
-Art. 10
-1
+<sup>3</sup> Lorsque la pression statique dépasse 10 bars, un marquage spécifique ou des réducteurs de pression peuvent être imposés.
 
-Lorsque les circonstances locales le justifient, notamment lorsque la densité des constructions est particulièrement élevée
-ou que des exploitations présentent des risques spéciaux, un débit supérieur à ceux mentionnés à l'article 9 ci-dessus peut
-être exigé en n'importe quel point d'une zone industrielle ou d'un groupe de bâtiments importants, afin notamment
-d'alimenter les installations d'extinction automatique et les équipements particuliers d'extinction utilisés par les
-sapeurs-pompiers.
-Art. 11
+<sup>4</sup> Pour le dimensionnement des réseaux et ouvrages importants, il faut tenir compte des débits d'alimentation qui devront s'ajouter aux débits incendie.
 
-«Bornes hydrantes»
+###### Art. 11
 
-1
+<sup>1</sup> Lorsque les circonstances locales le justifient, notamment lorsque la densité des constructions est élevée ou que des exploitations présentent des risques spéciaux, un débit et/ou une pression supérieurs à ceux mentionnés à l'article 10 peuvent être exigés en n'importe quel point d'une zone industrielle ou d'un groupe de bâtiments importants, afin notamment d'alimenter les installations d'extinction automatique et les équipements particuliers d'extinction utilisés par les sapeurs-pompiers.
 
-Les «bornes hydrantes» doivent être en permanence alimentées en eau sous pression. Leur accès immédiat doit être en
-outre garanti en tout temps.
-Art. 12
+###### Art. 12 Conduites
 
-Conduites
+<sup>1</sup> Le calibre des conduites de liaison et des conduites alimentant les bornes hydrantes doit être adapté aux conditions locales définies dans le plan directeur de la distribution de l'eau. Il ne doit pas être inférieur à 125 mm.
 
-1
+###### Art. 13 Réserves incendie et réservoirs
 
-Le calibre des conduites de liaison et des conduites alimentant les «bornes hydrantes» doit être adapté aux conditions
-locales définies dans le plan directeur de la distribution de l'eau. Il ne doit pas être inférieur à 125 mm.
-Art. 13
+<sup>1</sup> Le volume de la réserve incendie doit être proportionné au nombre et à l'importance des bâtiments et des risques à protéger. Il ne doit pas être inférieur à 150 m³.
 
-Réserves incendie et réservoirs
+<sup>2</sup> En plus de la réserve incendie, le réservoir doit contenir une réserve d'eau d'alimentation dont le volume ne doit pas être inférieur à celui de la réserve incendie.
 
-1
+###### Art. 14
 
-Le volume de la réserve incendie doit être proportionné au nombre et à l'importance des bâtiments et des risques à
-protéger. Il ne doit pas être inférieur à 150 m3.
-2
+<sup>1</sup> L'eau de la réserve incendie doit être maintenue en permanence. Elle ne doit pas être utilisée à d'autres fins que la lutte contre les incendies.
 
-En plus de la réserve incendie, le réservoir doit contenir une réserve d'eau d'alimentation dont le volume ne doit pas être
-inférieur à celui de la réserve incendie.
-Art. 14
-1
+<sup>2</sup> Pour les réseaux ou zones de pression ne disposant que d'un seul réservoir, les réserves d'eau prévues à l'article 13 doivent être réparties dans 2 cuves qui communiquent entre elles.
 
-L'eau de la réserve incendie doit être maintenue en permanence. Elle ne doit pas être utilisée à d'autres fins que la lutte
-contre les incendies.
-2
+<sup>3</sup> La libération de la réserve incendie doit être commandée à distance depuis un endroit accessible en tout temps au SDIS. Ce dispositif doit réserver toute possibilité de commande décentralisée par le centre de traitement des alarmes (CTA) de l'ECA mentionné à l'article15.
 
-Pour les réseaux ou zones de pression ne disposant que d'un seul réservoir, les réserves d'eau prévues à l'article 13, alinéa
-2, ci-dessus, doivent être réparties dans 2 cuves qui communiquent entre elles.
-3
+# Chapitre V Réseaux d'alarme et centre de traitement des alarmes
 
-La commande à distance de la vanne de libération de la réserve incendie peut être exigée.
+###### Art. 15
 
-TITRE IV
-Art. 15
+<sup>1</sup> L'ECA définit les réseaux d'alarme et de télécommunication nécessaires à la mise sur pied et à l'engagement des sapeurs-pompiers. Il exploite les réseaux de radiomessagerie et de radiocommunication y relatifs.
 
-ORGANISATION ET FONCTIONNEMENT DES CORPS DE SAPEURS -POMPIERS
-Organisation du corps
+<sup>2</sup> Le centre de traitement des alarmes (CTA) de l'ECA a notamment pour fonctions de réceptionner les appels demandant l'intervention des sapeurs-pompiers pour l'ensemble du territoire cantonal et d'alarmer les moyens en personnel et matériel nécessaires, ainsi que les moyens de renfort et d'appui.
 
-1
+<sup>3</sup> Lors de l'intervention, le CTA assure en permanence l'aide à l'engagement des sapeurs-pompiers.
 
-Chaque corps de sapeurs-pompiers est formé d'un état-major et d'un ou plusieurs détachements d'intervention constitués
-en bataillons, compagnies, sections ou groupes en fonction de l'effectif du corps.
-2
+<sup>4</sup> Le CTA traite également les alarmes provenant de systèmes de détection automatiques nécessitant l'intervention des sapeurs-pompiers.
 
-L'état-major est composé notamment du commandant du corps, de son remplaçant, du responsable de l'instruction, du
-quartier-maître ou fourrier et du responsable du matériel.
-3
+# Chapitre VI Organisation et fonctionnement des services de défense incendie et de secours (SDIS)
 
-Un membre de l'état-major peut remplir plusieurs fonctions si les circonstances le justifient.
+###### Art. 16 Détachements de premier secours[^7]
 
-Art. 16
-1
+<sup>1</sup> Les détachements de premier secours (DPS) au sens de l'article 11 LSDIS[^1] sont constitués de sapeurs-pompiers au bénéfice d'une formation de base adéquate et d'une formation complémentaire en matière de première intervention, choisis en fonction de leurs capacités, de leur motivation et de leur disponibilité à être engagés en cas d'intervention.
 
-Le corps de sapeurs-pompiers est organisé hiérarchiquement. Les cadres sont le commandant, les officiers, les
-sous-officiers supérieurs et les sous-officiers.
-Art. 17
-1
+<sup>2</sup> Les DPS sont organisés en un ou plusieurs sites opérationnels. L'ECA détermine le nombre et l'emplacement des sites opérationnels nécessaires au respect du standard de sécurité cantonal, en fonction des secteurs d'intervention des SDIS et des risques. Au minimum un site opérationnel est mis en place pour chaque secteur d'intervention.
 
-Le commandant répond de l'aptitude à l'engagement et de l'état de préparation de l'état-major et des membres du corps de
-sapeurs-pompiers. Il conduit le corps de sapeurs-pompiers, dirige l'instruction et l'organisation de celui-ci.
-2
+<sup>3</sup> Les sites opérationnels sont répartis en plusieurs catégories fixées par l'ECA, en fonction des missions attribuées.
 
-Les officiers sont les collaborateurs les plus proches du commandant à l'engagement et à l'instruction. Ils sont
-responsables de la conduite et de l'instruction des détachements et groupes du corps.
-3
+###### Art. 17 Détachements d'appui
 
-Les sous-officiers supérieurs et les sous-officiers conduisent les détachements ou groupes, fonctionnent comme
-instructeurs et remplissent des tâches techniques pour lesquelles ils sont directement subordonnés au commandant ou à
-l'état-major.
+<sup>1</sup> Les détachements d'appui (DAP) au sens de l'article 12 LSDIS[^1] sont constitués de sapeurs-pompiers qui disposent d'une formation de base adéquate.
 
-963.15.1
-Art. 18
+<sup>2</sup> Les DAP sont constitués en groupes alarmables et peuvent être répartis en plusieurs sections, localisées dans les secteurs d'intervention en fonction des besoins régionaux, d'entente entre l'ECA et la ou les communes concernées.
 
-R. service de défense contre l'incendie
+###### Art. 18 Conduite du SDIS
 
-Effectif
+<sup>1</sup> Chaque SDIS est placé sous la conduite d'un état-major, composé notamment du commandant, de son remplaçant, du chef du DPS et du chef du DAP, du responsable de l'instruction, du quartier-maître et du responsable matériel.
 
-1
+<sup>2</sup> Un chef est désigné pour chaque site opérationnel DPS, ainsi que pour chaque section DAP.
 
-L'effectif des corps de sapeurs-pompiers communaux est fixé sur la base du nombre d'habitants, des besoins d'efficacité,
-des risques, de la topographie, des dangers particuliers, des synergies intercommunales et de la proximité des centres de
-renfort (CR).
-Art. 19
+<sup>3</sup> Un membre du SDIS peut remplir plusieurs fonctions, pour autant qu'il soit au bénéfice de la formation adéquate.
 
-Equipements, matériel et véhicules
+###### Art. 19
 
-1
+<sup>1</sup> Le commandant dirige le SDIS et répond de l'aptitude à l'engagement et de l'état de préparation de l'état-major et des membres du SDIS. Il peut déléguer certaines de ses tâches.
 
-Les équipements, le matériel et les véhicules du SDIS doivent répondre aux exigences de sécurité imposées par les
-missions inhérentes au service.
-2
+###### Art. 20 Effectif
 
-Ils doivent être régulièrement entretenus et entreposés dans des locaux adéquats et affectés uniquement à ce service.
-L'accès à ces locaux doit être facile et maintenu libre en permanence.
-3
+<sup>1</sup> L'effectif des SDIS est fixé par l'ECA sur la base notamment du nombre d'habitants et de communes du secteur d'intervention, des risques et des types d'événements à traiter.
 
-Ils doivent en tout temps être prêts à être engagés et doivent notamment être rendus opérationnels sans retard après chaque
-exercice et chaque intervention.
-Art. 20
-1
+<sup>2</sup> L'ECA fixe également l'effectif maximum de chaque site opérationnel DPS, ainsi que les règles en matière de permanence. Les communes ou les entités intercommunales exploitant un SDIS sont tenues de garantir au moins l'effectif de première intervention apte à respecter les exigences du standard de sécurité cantonal.
 
-Chaque commune doit veiller au renouvellement des équipements, matériel et véhicules du SDIS et procéder aux
-démarches nécessaires en vue d'obtenir leur mise à disposition ou leur subventionnement par l'ECA.
-Art. 21
-1
+###### Art. 21 Equipements, matériel et véhicules
 
-Recrutement
+<sup>1</sup> Les équipements, le matériel et les véhicules du SDIS doivent répondre aux exigences imposées par les missions inhérentes au service, conformément aux normes établies par l'ECA.
 
-La municipalité doit procéder au recrutement des effectifs nécessaires en fonction des besoins.
+<sup>2</sup> Ils doivent être régulièrement entretenus, conformément aux directives établies par l'ECA.
 
-2
+<sup>3</sup> Ils doivent être entreposés dans des locaux adéquats et affectés uniquement au SDIS, dont l'accès doit être facile et maintenu libre en permanence.
 
-Elle convoque par écrit les classes d'âge ou personnes concernées. La convocation personnelle peut s'accompagner d'une
-communication dans la presse locale ou au pilier public.
-3
+<sup>4</sup> Ils doivent en tout temps être prêts à être engagés et doivent notamment être rendus opérationnels sans retard après chaque exercice et chaque intervention.
 
-Elle incorpore en priorité les personnes pouvant le mieux répondre aux besoins d'intervention.
+###### Art. 22[^8]
 
-Art. 22
+<sup>1</sup> L'ECA met à disposition du SDIS les équipements, matériel et véhicules nécessaires au respect du standard de sécurité cantonal. Il veille au renouvellement et à l'entretien des équipements, matériel et véhicules nécessaires. Il établit un plan de renouvellement et de maintenance en collaboration avec les communes.
 
-Formation, avancement et grades
+###### Art. 23 Incorporation et règles de service
 
-1
+<sup>1</sup> Les communes ou entités intercommunales exploitant un SDIS procèdent aux opérations nécessaires à l'incorporation.
 
-Les municipalités veillent à ce que les membres du SDIS reçoivent au minimum la formation de base dispensée par l'ECA
-en matière de lutte contre le feu.
-2
+<sup>2</sup> Elles prennent à cette fin toute mesure utile d'information et de promotion relative à l'engagement des sapeurs-pompiers.
 
-Pour pouvoir exercer un commandement ou une fonction de spécialiste, il faut avoir les qualifications nécessaires et la
-formation exigée. En outre, les cours d'instruction cantonaux et fédéraux prescrits doivent avoir été suivis avec succès.
-Art. 23
-1
+###### Art. 24
 
-La municipalité désigne les membres du SDIS qu'elle entend proposer pour participer aux cours cantonaux et fédéraux.
-Elle peut déléguer cette compétence à l'état-major.
-2
+<sup>1</sup> Les communes ou les entités intercommunales exploitant un SDIS tiennent compte des besoins d'intervention dans le cadre de l'incorporation, ainsi que de l'aptitude au service, de la disponibilité et de la moralité, au sens de l'article 18, alinéa 3 LSDIS[^1] .
 
-Seuls les candidats qui répondent aux exigences fixées pour les cours en question et qui sont disponibles rapidement pour
-l'intervention peuvent y être admis.
-Art. 24
-1
+###### Art. 25
 
-Le commandant d'un corps de sapeurs-pompiers communal a droit au grade de capitaine. Le commandant d'un corps de
-sapeurs-pompiers communal comprenant un CR est en principe major. Pour le surplus, l'ECA fixe les conditions
-d'avancement et les degrés de hiérarchie.
-2
+<sup>1</sup> Les membres du SDIS sont tenus:
 
-Pour pouvoir obtenir un grade, il faut avoir préalablement suivi les cours de formation correspondants.
+- a. de participer aux cours d'instruction, de formation et d'avancement ;
+- b. de participer aux exercices ;
+- c. d'assurer les services de permanence et de piquet pour les détachements de premier secours ;
+- d. de rejoindre, dans les meilleurs délais, le détachement en cas d'alarme.
 
-Art. 25
+<sup>2</sup> Un sapeur-pompier peut être incorporé dans plusieurs SDIS. Dans un tel cas, la participation aux exercices est réglée de manière particulière par les commandants concernés et l'ECA.
 
-Instruction et exercices du corps
+###### Art. 26 Formation, avancement et grades
 
-1
+<sup>1</sup> Les communes ou les entités intercommunales exploitant un SDIS veillent à ce que le niveau de formation de l'effectif soit conforme aux exigences de formation définies par l'ECA.
 
-Le nombre d'heures d'exercices doit être proportionnel au type et à la complexité des missions que le corps de
-sapeurs-pompiers est appelé à remplir usuellement, ainsi qu'à la densité de la population et des bâtiments à protéger.
-2
+<sup>2</sup> Pour pouvoir être nommés à une fonction, les membres du SDIS doivent avoir suivi les formations cantonales et/ou fédérales prescrites par l'ECA.
 
-D'entente entre le commandant et l'ECA, un exercice d'engagement sur alarme doit avoir lieu périodiquement, en principe
-tous les trois ans. Il est destiné à tester et à entraîner les capacités de mise sur pied et d'engagement des membres du corps,
-ainsi que la collaboration avec d'autres formations.
-Art. 26
-1
+###### Art. 27
 
-L'instruction doit être essentiellement pratique et limitée aux connaissances nécessaires pour remplir avec succès les
-missions confiées aux corps de sapeurs-pompiers.
+<sup>1</sup> L'état-major de chaque SDIS désigne les membres qu'il entend proposer pour participer aux formations cantonales et fédérales, dans la mesure où ces membres remplissent les conditions nécessaires pour suivre la formation envisagée.
 
-963.15.1
+###### Art. 28
 
-Lutte contre les incendies et les éléments naturels
+<sup>1</sup> Le grade de major est attribué au commandant d'un SDIS. Pour le surplus, l'ECA fixe les principes en matière de grades dans la hiérarchie.
 
-TITRE V
-Art. 27
+###### Art. 29 Exercices du SDIS
 
-COLLABORATION INTERCOMMUNALE ET INTERVENTIONS
-Détachements mixtes
+<sup>1</sup> Le nombre d'heures d'exercices minimum est fixé par l'ECA. Il est proportionnel aux types et à la complexité des missions que le ou les sites opérationnels DPS, ainsi que les sections DAP, sont habilités à remplir usuellement. Le nombre d'heures d'exercices doit être limité au temps nécessaire pour acquérir les connaissances indispensables à l'accomplissement avec succès des interventions sur les types d'événements confiés au SDIS.
 
-1
+<sup>2</sup> D'entente entre le commandant et l'ECA, un exercice d'engagement sur alarme peut avoir lieu périodiquement. Il est destiné à tester et à entraîner les capacités de mise sur pied et d'engagement des membres du corps, ainsi que la collaboration avec d'autres formations.
 
-A
+# Chapitre VII Collaboration intercommunale et interventions
 
-Les détachements d'intervention au sens de l'article 10, alinéa 1er, lettre a, LSDIS doivent être composés de volontaires
-et leur commandement être confié à un cadre choisi d'entente entre les communes concernées.
-Art. 28
+###### Art. 30
 
-Mise en commun de matériel et de véhicules
+<sup>1</sup> Les contrats, conventions ou statuts organisant la collaboration intercommunale en matière de SDIS doivent délimiter de manière précise les compétences et les responsabilités réciproques. Ils doivent notamment prévoir une participation de toutes les communes aux mesures nécessaires pour assurer l'effectif.
 
-1
+###### Art. 31
 
-A
+<sup>1</sup> Les DPS peuvent être appelés à intervenir en renfort ou en remplacement, hors du périmètre de leur secteur d'intervention.
 
-La mise en commun de matériel et de véhicules au sens de l'article 10, alinéa 1er, lettre b, LSDIS a pour but d'accroître
-l'efficacité des interventions tout en diminuant les coûts.
-2
+###### Art. 32 Conduite des interventions
 
-Le matériel et les véhicules mis en commun restent la propriété de la commune qui les a acquis sous réserve de
-conventions contraires. Leur lieu de stationnement est fixé d'entente entre les communes concernées.
-Art. 29
-1
+<sup>1</sup> Le commandement des opérations est en principe assuré par un chef d'intervention du SDIS sur le territoire duquel se produit le sinistre. Le chef d'intervention peut déléguer la conduite des opérations à un chef d'intervention d'un autre SDIS qui met à disposition des moyens supplémentaires nécessités par la gravité ou le type d'intervention. Le chef d'intervention peut en outre déléguer la conduite des opérations à un membre de l'Inspectorat cantonal selon l'article 5, alinéa 3.
 
-Lorsqu'elles entendent recourir à l'une des formes de collaboration intercommunale mentionnées aux articles 27 et 28
-ci-dessus, les communes concernées doivent en informer l'ECA dans les meilleurs délais.
-2
+<sup>2</sup> Le chef d'intervention veille à ce qu'il ne soit pas causé inutilement ou intentionnellement des dégâts et à éviter toute destruction ou démolition qui ne serait pas nécessaire. Il s'efforce en outre de préserver et de faire préserver toutes les preuves et les indices nécessaires aux besoins d'une éventuelle enquête ; il ordonne à cet effet toute mesure utile.
 
-La collaboration prévue ne peut pas entrer en vigueur avant que la convention qui en règle les modalités ait été adoptée
-par les municipalités de toutes les communes concernées et approuvée par l'ECA.
-Art. 30
+<sup>3</sup> En cas d'intervention, les services de défense incendie interne d'entreprise sont subordonnés au chef d'intervention du SDIS, dès l'arrivée de celui-ci sur les lieux du sinistre.
 
-Regroupement
+<sup>4</sup> Les dispositions cantonales en matière de protection de la population sont réservées.
 
-1
+# Chapitre VIII Frais d'intervention
 
-A
+###### Art. 33 Système d'alarme automatique[^9]
 
-Par regroupement au sens de l'article 10, alinéa 1er, lettre c, LSDIS , on entend la fusion en un seul corps des corps de
-sapeurs-pompiers de deux ou plusieurs communes à des fins d'efficacité et de rationalisation.
-2
+<sup>1</sup> Les montants suivants peuvent être facturés en application de l'article 22, alinéa 4 LSDIS[^1] :
 
-La convention de regroupement doit délimiter de manière précise les compétences et les responsabilités réciproques. Elle
-doit également respecter les conditions suivantes:
- le recrutement doit être assuré dans la mesure du possible dans toutes les communes parties;
- l'ensemble du corps doit être placé sous un commandement unique;
- les décisions relatives à l'exclusion du corps, au retrait de fonction ou de commandement et aux peines
-d'amende pour inobservation des prescriptions de service, insubordination et absence injustifiée doivent être
-prises par la municipalité de la commune de domicile de la personne concernée;
- les recours contre les décisions du commandant en matière disciplinaire doivent être adressés à la municipalité
-de la commune de domicile du membre concerné;
- chaque commune doit être représentée au sein de la Commission du feu.
-3
+- a. 400.00 fr. au maximum par alarme lorsqu'il s'agit de la première alarme survenue durant l'année civile en cours ;
+- b. 800.00 fr. au maximum par alarme pour la deuxième alarme survenue dans l'année civile en cours ;
+- c. 1'200.00 fr. au maximum par alarme dès la troisième alarme survenue dans l'année civile en cours.
 
-Les dispositions des règlements communaux sur le SDIS relatives à l'obligation de servir, aux dispenses de service, à la
-taxe d'exemption, aux frais d'intervention du corps et à la solde doivent être identiques dans toutes les communes.
-Art. 31
+###### Art. 34 Prestations particulières
 
-Centres de renfort
+<sup>1</sup> Les prestations particulières au sens de l'article 22, alinéa 3 LSDIS[^1] peuvent être facturées dans la mesure suivante :
 
-1
+- a. le sauvetage de personnes ou d'animaux en difficulté : 5'000.00 fr. au maximum ;
+- b. le dégagement de personnes bloquées dans un ascenseur : 2'500.00 fr. au maximum ;
+- c. recherches de personnes : 5'000.00 fr. au maximum ;
+- d. inondations pour cause technique ou résultant d'une négligence ou d'un défaut d'entretien : 5'000.00 fr. au maximum.
 
-Les CR sont constitués de volontaires particulièrement motivés et choisis en fonction de leur disponibilité à être engagés
-en cas d'intervention.
-2
+<sup>2</sup> D'autres prestations particulières peuvent être exercées et facturées selon accord avec le bénéficiaire ou d'autres instances.
 
-Lorsque le CR est intercommunal, une convention entre les communes concernées doit régler les questions de la
-désignation de son commandant et de son état-major, de la sélection de son personnel et des indemnités versées à celui-ci.
-3
+# Chapitre IX Dispositions finales et transitoires
 
-Sous réserve des sapeurs-pompiers professionnels, les membres du CR restent soumis à la compétence de leur commune
-de domicile pour ce qui concerne les sanctions disciplinaires et les amendes.
-Art. 32
-1
-2
+###### Art. 35
 
-Les CR peuvent être appelés à intervenir en appui ou en remplacement hors de leur rayon d'action.
+<sup>1</sup> Les communes ou entités intercommunales exploitant un SDIS peuvent autoriser que les grades acquis avant l'entrée en vigueur du présent règlement soient conservés pour la durée de la fonction.
 
-Hors des frontières communales, l'appui du CR consiste à se déplacer rapidement sur les lieux du sinistre comme organe
-de première intervention, de renfort ou de réserve en matière de lutte contre le feu et d'intervention dans ses autres
-domaines d'activité.
+###### Art. 36
 
-963.15.1
+<sup>1</sup> Jusqu'à leur remplacement ou rénovation, les réseaux d'eau existants lors de l'entrée en vigueur du présent règlement et qui respectaient les normes au moment de leur construction peuvent être maintenus.
 
-R. service de défense contre l'incendie
+###### Art. 37
 
-Art. 33
-1
+<sup>1</sup> Le règlement du 19 mai 1999 sur le service de défense contre l'incendie et de secours est abrogé.
 
-L'ECA édicte des instructions à l'attention des CR. Il en fixe les tâches, les effectifs et la dotation en véhicules, engins,
-matériel et équipement. Il peut conclure des conventions pour assurer l'intervention de CR étrangers au canton en faveur de
-communes vaudoises ou pour régler l'intervention de CR en dehors du canton; ces conventions sont ensuite soumises à la
-ratification du Conseil d'Etat. Rayon d'action des CR
-Art. 34
-1
+###### Art. 38
 
-L'ECA détermine le rayon d'action des CR en tenant compte des caractéristiques topographiques régionales, des voies de
-communication, de la densité de la population et de l'ampleur des risques spéciaux.
-2
+<sup>1</sup> Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2011.
 
-Par risques spéciaux, on entend notamment:
- les bâtiments administratifs, commerciaux ou industriels d'une certaine importance;
- les dépôts d'hydrocarbures et les conduites souterraines de fluides combustibles;
- les immeubles élevés;
- les garages souterrains, les tunnels et galeries techniques;
- les établissements à caractère hospitalier;
- les salles de spectacles, les halles ou terrains de sport pouvant accueillir un nombreux public.
-
-Art. 35
-1
-
-Missions des CR
-
-Les CR sont classés en fonction de leur équipement et de leurs possibilités d'intervention; leurs missions peuvent être:
- la lutte contre le feu (CR A ou B);
- l'intervention sur routes et autoroutes (CR pionniers);
- la défense contre les hydrocarbures (CR DCH);
- la défense chimique (CR chimique);
- la lutte contre la fermentation des fourrages (CR aérateurs à fourrage);
- la lutte contre les radiations ionisantes (CR radioactivité).
-
-Art. 36
-
-Conduite des interventions
-
-1
-
-Le commandement des opérations est en principe assuré par le commandant du corps de sapeurs-pompiers de la localité
-où se produit le sinistre. Le commandant local doit toutefois déléguer la conduite des opérations au commandant du CR
-engagé si l'intervention nécessite des moyens en personnel ou en matériel qui ne sont habituellement pas utilisés par le
-corps communal.
-2
-
-En matière d'intervention DCH, chimique ou pionnier, le commandement des opérations est assuré par le commandant du
-CR. Le commandant du corps local doit être informé rapidement.
-3
-
-En cas d'intervention, les corps de sapeurs-pompiers d'entreprise sont subordonnés dans l'action aux corps locaux et aux
-CR dès l'arrivée de ceux-ci sur les lieux du sinistre.
-4
-
-En cas d'accidents majeurs, les dispositions du plan catastrophe (ORCA) sont applicables.
-
-Art. 37
-1
-
-Rôle du chef d'intervention
-
-Le chef d'intervention dirige les travaux de sauvetage, d'extinction, de protection et assure la sécurité publique.
-
-2
-
-En cas de nécessité, il peut demander des renforts en personnel et matériel aux communes voisines ou à un autre CR; la
-demande doit être formulée par le canal de la centrale cantonale d'alarme et d'engagement.
-3
-
-Il veille à ce que l'on ne cause pas inutilement ou intentionnellement des dégâts et à ce que l'on évite toute destruction ou
-démolition qui ne serait pas nécessaire. En cas d'incendie, il s'efforcera en outre de préserver toutes les preuves et tous les
-indices nécessaires aux besoins de l'enquête et il ordonnera à cet effet toute mesure utile.
-Art. 38
-1
-
-Service de défense interne
-A
-
-Le service de défense interne au sens de l'article 14 LSDIS consiste en la création d'un corps de sapeurs-pompiers
-d'entreprise. Toutefois, il peut être limité à la mise à disposition par l'entreprise ou l'établissement concerné d'un matériel
-suffisant, adapté aux risques, ainsi que d'une réserve de produit d'extinction.
-2
-
-L'ECA détermine les entreprises et les établissements tenus de créer un service de défense interne et fixe les effectifs et le
-matériel minimums.
-
-Lutte contre les incendies et les éléments naturels
-
-TITRE VI
-
-DROITS ET OBLIGATIONS EN MATIÈRE DE SDIS
-
-Art. 39
-1
-
-963.15.1
-
-Obligation de servir
-
-Les membres du SDIS sont tenus:
- de participer aux cours d'instruction, de formation et d'avancement;
- de participer aux exercices;
- de rejoindre sans délai le corps en cas de sinistre ou d'alarme;
- d'assurer les services en cas de prévention.
-
-Art. 40
-1
-
-Sont notamment dispensés du service de défense contre l'incendie et de secours au sens de l'article 18, alinéa 1er, lettre a,
-A
-LSDIS :
-
-
-
-
-
-
-
-le juge d'instruction cantonal ;
-les juges d'instruction ;
-les inspecteurs de la police de sûreté, les gendarmes et les agents de police ;
-les sapeurs-pompiers professionnels ;
-les gardiens des établissements pénitentiaires ;
-le personnel soignant assurant la permanence du service d'urgence d'un hôpital.
-
-2
-
-Sont notamment dispensés du service de défense contre l'incendie et de secours au sens de l'article 18, alinéa 1er, lettre b,
-LSDIS:
- les membres du Conseil fédéral;
- les membres du Conseil d'Etat;
- les membres de la municipalité;
- les membres du Tribunal cantonal et du Tribunal administratif;
- le Procureur général.
-3
-
-Les communes peuvent dispenser, par la voie du règlement communal sur le SDIS, d'autres personnes, pour autant que les
-conditions posées par l'article 18 LSDIS soient respectées.
-Art. 41
-1
-
-Chaque commune est tenue d'équiper et d'habiller les personnes domiciliées sur son territoire et incorporées dans le corps
-de sapeurs-pompiers.
-Art. 42
-1
-
-Les membres du SDIS sont responsables des effets et du matériel qui leur sont confiés, dont l'utilisation en dehors du
-service n'est pas autorisée.
-2
-
-Ils sont tenus de les restituer à leur sortie du corps, propres et en bon état.
-
-Art. 43
-1
-
-Les membres du SDIS ont droit à une solde ou à une indemnité pour chaque service accompli.
-
-TITRE VII
-Art. 44
-1
-
-FINANCEMENT
-Taxe d'exemption
-
-Le montant maximum de la taxe annuelle d'exemption est fixé à 300 fr.
-
-2
-
-La taxe pour l'année en cours est due à la commune de domicile au 1er janvier de chaque année. Toutefois, si la personne
-assujettie quitte le canton en cours d'année, elle peut demander le remboursement de la taxe payée pour les mois qui suivent
-la date de son départ de la commune.
-3
-
-Pour les conjoints qui paient l'impôt cantonal dans une même commune, le montant dû correspond à la moitié des taxes
-qu'ils devraient normalement acquitter. Si les conjoints ont un domicile séparé dans deux communes différentes, ils paient
-chacun la moitié de la taxe due en vertu de la réglementation de leur commune de domicile respective.
-
-963.15.1
-
-R. service de défense contre l'incendie
-
-Art. 45
-1
-
-Celui qui entend se prévaloir de la taxe réduite ou de l'exemption de la taxe peut être tenu de démontrer qu'il remplit les
-A
-conditions posées aux articles 21, alinéa 2, ou 22, alinéa 1er, LSDIS .
-2
-
-En outre, les communes peuvent exiger qu'il s'annonce à la municipalité.
-
-TITRE VIII
-Art. 46
-
-FRAIS D'INTERVENTION
-Facturation des interventions
-
-1
-
-Lorsqu'un CR doit intervenir suite au déclenchement intempestif d'un système d'alarme, il peut demander le
-remboursement des frais de cette intervention à la commune sur le territoire de laquelle il est intervenu, à concurrence des
-montants suivants:
- 300 fr. au maximum lorsqu'il s'agit de la première alarme survenue durant l'année civile en cours;
- 600 fr. au maximum pour la deuxième alarme survenue dans l'année civile en cours;
- 800 fr. au maximum par alarme dès la troisième alarme survenue dans l'année civile en cours.
-2
-
-Si elle le juge utile, la commune concernée peut exiger le remboursement des frais d'intervention par le responsable de
-l'installation ou par le propriétaire du bâtiment dans lequel celle-ci se trouve.
-Art. 47
-1
-
-A
-
-Par prestation particulière au sens de l'article 23, alinéa 3, LSDIS , on entend notamment le sauvetage de personnes
-incarcérées ou bloquées dans un ascenseur ou le sauvetage d'animaux en difficulté.
-
-TITRE IX
-
-DISPOSITIONS TRANSITOIRES ET FINALES
-
-Art. 48
-1
-
-La municipalité peut autoriser que les grades acquis avant l'entrée en vigueur du présent règlement soient conservés pour
-la durée de la fonction.
-Art. 49
-1
-
-Le règlement du 9 novembre 1994 sur le service de défense contre l'incendie et de secours est abrogé.
-
-Art. 50
-1
-
-Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le
-1er janvier 1999.
-
-Tableau des modifications ( RLSDIS )
-
-963.15.1
-
-en vigueur
-Etat au 01.01.2011
-
-Règlement sur le service de défense contre l'incendie et de
-secours (RLSDIS)
-(RA/FAO 1999 201)
-
-du 19.05.1999
-
-ev le 01.01.1999
-
-(RA/FAO 1999 201)
-
-Abrogé et remplacé par règlement du 15.12.2010 d'application de la loi du 02.03.2010 sur le service de défense contre l'incendie et de secours
-(RSV 963.15.1)
-
-963.15.1-99
-
-(RA/FAO 21.12.2010)
-
-acte
-
-ev le 01.01.2011
-
-abrogé le 15.12.2010
-Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-
-(RA/FAO 21.12.2010)
-
-Tableau des commentaires (RLSDIS)
-
-963.15.1
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement sur le service de défense contre l'incendie et de secours (RLSDIS)
-du 19.05.1999
-Préambule
-Comm. A : Loi du 17.11.1993 sur le service de défense contre l'incendie et de secours ( RSV 963.15)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Loi du 17.11.1993 sur le service de défense contre l'incendie et de secours ( RSV 963.15)
-
-Art. 6
-
-lien vers article
-
-Comm. A : Loi du 17.11.1993 sur le service de défense contre l'incendie et de secours ( RSV 963.15)
-
-Art. 27
-
-lien vers article
-
-Comm. A : Loi du 17.11.1993 sur le service de défense contre l'incendie et de secours ( RSV 963.15)
-
-Art. 28
-
-lien vers article
-
-Comm. A : Loi du 17.11.1993 sur le service de défense contre l'incendie et de secours ( RSV 963.15)
-
-Art. 30
-
-lien vers article
-
-Comm. A : Loi du 17.11.1993 sur le service de défense contre l'incendie et de secours ( RSV 963.15)
-
-Art. 38
-
-lien vers article
-
-Comm. A : Loi du 17.11.1993 sur le service de défense contre l'incendie et de secours ( RSV 963.15)
-
-Art. 40
-
-lien vers article
-
-Comm. A : Loi du 17.11.1993 sur le service de défense contre l'incendie et de secours ( RSV 963.15)
-
-Art. 45
-
-lien vers article
-
-Comm. A : Loi du 17.11.1993 sur le service de défense contre l'incendie et de secours ( RSV 963.15)
-
-Art. 47
-
-lien vers article
-
-Comm. A : Loi du 17.11.1993 sur le service de défense contre l'incendie et de secours ( RSV 963.15)
+[^1]: Loi du 02.03.2010 sur le service de défense contre l'incendie et de secours (BLV 963.15)
+[^2]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.02.2020; Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
+[^3]: Arrêté du 15.12.2010 sur le standard de sécurité cantonal en matière de service de défense contre l'incendie et de secours (BLV 963.15.5)
+[^4]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.02.2020; Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
+[^5]: Historique: Modif. 1 du 14.11.2018 (Introduction Al. 3; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
+[^6]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Abrogation Al. 1, e; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
+[^7]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Modification Al. 2; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
+[^8]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Modification tArt; entrée en vigueur au 01.02.2020; Modification Al. 1; entrée en vigueur au 01.02.2020; Introduction Art. 33, Al. 2-3; entrée en vigueur au 01.02.2020)
+[^9]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 4, Al. 3; entrée en vigueur au 01.02.2020; Modification Al. 1; entrée en vigueur au 01.02.2020; Abrogation Al. 1, a-c; entrée en vigueur au 01.02.2020; Introduction Al. 2-3; entrée en vigueur au 01.02.2020)
+[^10]: Voir l'organigramme de l'Etat de Vaud
