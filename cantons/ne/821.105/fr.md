@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.105"
 title: "Arrêté fixant la procédure en matière de contestations relative à l'assurance-maladie sociale et aux assurances complémentaires"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57892/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57894/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10956"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ relative à l'assurance-maladie sociale et aux assurances
 complémentaires
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -54,7 +55,7 @@ recours
 
 Art. 25) 1Les décisions sur opposition rendues par le SAM peuvent faire l'objet
 d'un recours dans les trente jours auprès du Département de la santé et des
-affaires sociales, puis au Tribunal administratif.
+affaires sociales, puis à la Cour de droit public.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
@@ -63,8 +64,9 @@ administratives (LPJA), du 27 juin 19796).
 
 La procédure est en principe gratuite. Des frais peuvent toutefois être mis à la
 charge du recourant téméraire.
+o
 
-FO 2004 No 16
+FO 2004 N 16
 1)
 RS 832.10
 2)
@@ -74,7 +76,9 @@ RS 961.01
 4)
 RSN 821.10
 5)
-Teneur selon A du 13 avril 2005 (FO 2005 N° 29) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 13 avril 2005 (FO 2005 N° 29), A du 24 mai 2006 (FO 2006 N° 39) et A
+er
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 6)
 RSN 152.130
 
@@ -86,9 +90,9 @@ Décisions des assureurs
 Autorité de
 recours
 
-Art. 3 1Les décisions sur opposition rendues par les assureurs au sens de
+Art. 37) 1Les décisions sur opposition rendues par les assureurs au sens de
 l'article 52 LPGA et celles contre lesquelles la voie de l'opposition n'est pas
-ouverte peuvent faire l'objet d'un recours au Tribunal administratif en tant que
+ouverte peuvent faire l'objet d'un recours à la Cour de droit public en tant que
 Tribunal cantonal des assurances, dans les trente jours suivant leur
 notification.
 2
@@ -126,7 +130,7 @@ et, par renvoi, les articles 51 à 56, sont applicables par analogie.
 Désignation des
 arbitres
 
-Art. 7 1Dès que l'échange des écritures est terminé, le président invite les
+Art. 78) 1Dès que l'échange des écritures est terminé, le président invite les
 parties à désigner leur arbitre.
 2
 
@@ -134,8 +138,8 @@ Si l'une des parties ne s'exécute pas, le président lui fixe un délai péremp
 pour le faire.
 3
 
-Si elle n'agit pas dans le délai fixé, l'arbitre est désigné par le Tribunal
-administratif.
+Si elle n'agit pas dans le délai fixé, l'arbitre est désigné par la Cour de droit
+public.
 Maxime d'office
 
 Art. 8 1Le Tribunal arbitral cantonal établit, avec la collaboration des parties,
@@ -152,58 +156,42 @@ commissions du Grand Conseil.
 2
 
 Les arbitres ont droit à une indemnité dont le montant est fixé par le président
-du Tribunal arbitral cantonal à l'issue du jugement.
+
+7)
+8)
 
 2
 
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+
 821.105
+du Tribunal arbitral cantonal à l'issue du jugement.
+
 CHAPITRE 4
 Contestations relatives aux assurances complémentaires
 Autorité
 compétente
 
-Art. 10 Les contestations relatives aux assurances complémentaires à
-l'assurance-maladie sociale sont tranchées par le tribunal de district, quelle
-que soit la valeur litigieuse.
+Art. 109) Les contestations relatives aux assurances complémentaires à
+l'assurance-maladie sociale sont tranchées par le Tribunal civil.
 
 Procédure
-a) en général
 
-Art. 11 1Les dispositions du code de procédure civile (CPCN), du 30
-septembre 19917), concernant la procédure orale sont applicables.
+Art. 1110) 1Le code de procédure civile (CPC), du 19 décembre 200811), est
+applicable (art. 243, al. 2, lettre f CPC).
 2
 
-Le juge établit les faits d'office.
+Abrogé
 
 3
 
-Il apprécie librement les preuves.
+Abrogé
 
-b) lorsque la
-valeur litigieuse
-permet un
-recours en
-réforme
-
-Art. 12 Lorsque la valeur litigieuse permet un recours en réforme au Tribunal
-fédéral:
-a) la procédure devant le tribunal de district et la rédaction du jugement sont
-soumises aux exigences de l'article 51 de la loi fédérale d'organisation
-judiciaire, du 16 décembre 19438);
-b) saisie d'un recours recevable, la Cour de cassation civile statue avec plein
-pouvoir d'examen.
-
-Frais
-
-Art. 13
-
-1
-
-La procédure est en principe gratuite pour les parties.
-
-2
-
-Le juge peut toutefois mettre des frais à la charge de la partie téméraire.
+Art. 12 et 1312)
 
 CHAPITRE 5
 Dispositions finales
@@ -211,7 +199,7 @@ Abrogation
 
 Art. 14 Le présent arrêté abroge et remplace l'arrêté fixant la procédure en
 matière de contestations relative à l'assurance-maladie sociale et aux
-assurances complémentaires, du 14 février 19969).
+assurances complémentaires, du 14 février 199613).
 
 Entrée en vigueur
 
@@ -226,12 +214,20 @@ Le présent arrêté entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
-8)
 9)
 
-RSN 251.1
-RS 173.110
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+11)
+RS 272
+12)
+er
+Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+13)
 FO 1996 N° 13
+10)
 
 3
