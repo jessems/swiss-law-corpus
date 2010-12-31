@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "874.11"
 title: "Verordnung zum Gesetz über die Jugendhilfe"
 lang: "de"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/69115/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/69118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13507"
 format: "pdf"
 ---
@@ -58,15 +58,24 @@ Fernseherziehung mit besonderer Berücksichtigung der Medienkunde;
 e. Aufklärung der Jugend über Suchtgefahren in Zusammenarbeit mit den
 Fachinstanzen der kantonalen Schulgesundheitspflege;
 f. Fragen der Hilfeleistung für die arbeitende und studierende Jugend;
-g. Erziehungshilfe für Erwachsene durch die Förderung von Ehe- und
-Elternschulung sowie durch Beratung bei neu auftretenden Jugendfragen
-in Zusammenarbeit mit den übrigen Fachberatern der Dienststellen für
-Jugendhilfe und mit den Institutionen der Erwachsenenbildung;
+
+1
+
+2
+
+LB XIV, 338; geändert durch Nachtrag vom 10. November 1988, in Kraft seit 1. Januar
+1989 (LB XX, 255), und das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft
+seit 1. Januar 2011 (ABl 2010, 1030/1070 Ziff. III. 25. und 1327)
+LB XIV, 330
 
 Verordnung zum Gesetz über die Jugendhilfe
 
 874.11
 
+g. Erziehungshilfe für Erwachsene durch die Förderung von Ehe- und
+Elternschulung sowie durch Beratung bei neu auftretenden Jugendfragen
+in Zusammenarbeit mit den übrigen Fachberatern der Dienststellen für
+Jugendhilfe und mit den Institutionen der Erwachsenenbildung;
 h. Sammlung von Dokumentationen und Material für die gesamte
 Jugendhilfe in Zusammenarbeit mit bestehenden Institutionen.
 
@@ -124,7 +133,6 @@ b. Heraufsetzung des Filmmündigkeitsalters für bestimmte Filme auf das
 c. Vermittlung und Freigabe von Jugendfilmen, die das gesunde
 Filmerlebnis fördern und geeignet sind, zur seelischen, geistigen und
 sozialen Entwicklung des Jugendlichen beizutragen.
-
 2
 
 Im Rahmen der Medienkunde können mit Zustimmung der Kommission für
@@ -137,19 +145,20 @@ Förderung der Jugendliteratur
 
 Die Förderung der Jugendliteratur ist Aufgabe der Jugendberatungsstelle in
 Zusammenarbeit mit der Kommission für Medienfragen.
+
+Verordnung zum Gesetz über die Jugendhilfe
+
 Art. 7
-1
+
+874.11
 
 Verbreitungsverbot
+
+1
 
 Jede Art Verbreitung von Büchern, Schriften, Darstellungen, Bildern,
 Plakaten, Fotografien, Filmen oder anderen Gegenständen an Kinder und
 Jugendliche ist untersagt, wenn sie:
-
-Verordnung zum Gesetz über die Jugendhilfe
-
-874.11
-
 a. zu Verbrechen, Gewalt, Umsturz oder Rassenhass anreizen;
 b. unzüchtigen Charakter aufweisen.
 2
@@ -390,13 +399,13 @@ Weisungen
 Die zuständige Einwohnergemeinde kann nach erfolgloser Ermahnung dem
 Erziehungsberechtigten für die Person des Kindes bzw. Jugendlichen
 folgende Weisungen erteilen:
+a. eine bestimmte Arbeitsstelle anzutreten;
+b. bestimmte Orte und Beschäftigungen zu meiden;
 
 Verordnung zum Gesetz über die Jugendhilfe
 
 874.11
 
-a. eine bestimmte Arbeitsstelle anzutreten;
-b. bestimmte Orte und Beschäftigungen zu meiden;
 c. eine ärztliche, psychiatrische, psychologische
 Untersuchung und Beratung durchführen zu lassen;
 d. für eine alkoholfreie Lebensweise zu sorgen;
@@ -456,13 +465,12 @@ Verordnung);
 b. die Aufsicht über die Tagespflege (Art. 12 der eidgenössischen Verordnung);
 c. die Bewilligung zur Führung von Kinderkrippen und Kinderhorten (Art. 13
 Abs. 1 Bst. b und Art. 20 der eidgenössischen Verordnung).
-
 3
 
 Vor der Bewilligung der Aufnahme eines ausländischen Kindes zur
 späteren Adoption (Art. 6 Abs. 2 der eidgenössischen Verordnung) ist in der
 Regel zur Überprüfung der Eignung das Gutachten eines anerkannten
-Vermittlers gemäss Verordnung über die Adoptionsvermittlung 7 einzuholen.
+Vermittlers gemäss Verordnung über die Adoptionsvermittlung7 einzuholen.
 Art. 318
 
 Kinderkrippen und Kinderhorte
@@ -478,13 +486,29 @@ regelmässig aufgenommen werden.
 Die Aufsicht richtet sich nach den Vorschriften über die Heimpflege.
 
 Art. 32 bis 419
+2. Hilfe für Kinder und Jugendliche in Heimen und Heimaufsicht
+
+3
+4
+5
+6
+7
+8
+9
+
+SR 210
+Fassung gemäss Nachtrag vom 10. November 1988
+SR 211.222.338
+Fassung gemäss Nachtrag vom 10. November 1988
+SR 211.221.36
+Fassung gemäss Nachtrag vom 10. November 1988
+Aufgehoben durch Nachtrag vom 10. November 1988
 
 Verordnung zum Gesetz über die Jugendhilfe
 
-874.11
-
-2. Hilfe für Kinder und Jugendliche in Heimen und Heimaufsicht
 Art. 4210
+
+874.11
 
 Zuständigkeit und Verfahren
 
@@ -495,7 +519,6 @@ Pflegefamilien, Institutionen und Einrichtungen, die dazu bestimmt sind,
 mehrere Unmündige zur Erziehung, Betreuung, Ausbildung, Beobachtung
 oder Behandlung tags- und nachtsüber aufzunehmen (Art. 13 Abs. 1 Bst. a
 der eidgenössischen Verordnung), ist auf Antrag des Einwohnergemeinderates der Regierungsrat zuständig.
-
 2
 
 Bewilligungsgesuche sind beim Einwohnergemeinderat einzureichen, der
@@ -508,7 +531,7 @@ Art. 46
 Anwendbare Vorschriften
 
 Bezüglich der Jugendgerichtshilfe wird auf die einschlägigen Bestimmungen
-des Jugendstrafverfahrens (Art. 206 ff. der Strafprozessordnung12) verwiesen.
+des Jugendstrafverfahrens verwiesen.12
 
 IV. Rechtsmittel, Schlussbestimmungen
 A. Rechtsmittel
@@ -544,19 +567,29 @@ Einrichtungen, Kliniken und Heimen zur Gewährleistung der Jugendhilfe und
 schliesst nötigenfalls mit auswärtigen Institutionen und Behörden die hiefür
 erforderlichen Vereinbarungen ab.
 Art. 50
-1
 
 Referendum
 
-Diese Verordnung unterliegt dem fakultativen Referendum.
+1
 
-Verordnung zum Gesetz über die Jugendhilfe
+Diese Verordnung unterliegt dem fakultativen Referendum.
 
 2
 
-874.11
-
 Der Regierungsrat setzt das Inkrafttreten fest.13
+
+10
+11
+
+12
+13
+
+Fassung gemäss Nachtrag vom 10. November 1988
+Aufgehoben durch Nachtrag vom 10. November 1988
+Geändert durch das Gesetz über die Justizreform (Ziff. III. 25.)
+Vom Regierungsrat auf 1. Januar 1974 in Kraft gesetzt
+
+Verordnung zum Gesetz über die Jugendhilfe
 
 Art. 51
 
@@ -564,31 +597,4 @@ Vollzug
 
 Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-
-LB XIV, 338; geändert durch Nachtrag vom 10. November 1988, in Kraft seit 1. Januar
-1989 (LB XX, 255)
-LB XIV, 330
-SR 210
-Fassung gemäss Nachtrag vom 10. November 1988
-SR 211.222.338
-Fassung gemäss Nachtrag vom 10. November 1988
-SR 211.221.36
-Fassung gemäss Nachtrag vom 10. November 1988
-Aufgehoben durch Nachtrag vom 10. November 1988
-Fassung gemäss Nachtrag vom 10. November 1988
-Aufgehoben durch Nachtrag vom 10. November 1988
-LB XIII, 185
-Vom Regierungsrat auf 1. Januar 1974 in Kraft gesetzt
+874.11
