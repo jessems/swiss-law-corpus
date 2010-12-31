@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "310.200"
 title: "Anwaltsverordnung"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48555/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48560/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9164"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ capacità
 
 1) CSC 310.100
 
-1.1.2007
+1.1.2011
 
 1
 
@@ -76,6 +76,8 @@ Registro degli
 avvocati ed
 elenco pubblico
 
+Pubblicazioni
+
 Art. 5
 Il rilascio del certificato di capacità viene pubblicato nel Foglio ufficiale
 cantonale.
@@ -92,10 +94,6 @@ Registro delle
 misure
 disciplinari
 
-Tasse
-
-Misure disciplinari
-
 Art. 7
 1
 La Commissione di vigilanza tiene un registro delle misure disciplinari.
@@ -109,68 +107,70 @@ Indennità della
 Commissione di
 vigilanza
 
-Pubblicazioni
+Tasse
+
+Misure disciplinari
 
 Indennità e tasse
 
 Art. 8
-1
+1 1)
 I membri della Commissione di vigilanza ricevono una diaria di
-300 franchi. Se l'intervento, compreso il tempo di trasferta, dura meno di
+500 franchi. Se l'intervento, compreso il tempo di trasferta, dura meno di
 quattro ore, viene versata soltanto metà della diaria.
 2
 Per il resto si applicano per analogia le disposizioni dell'ordinanza per i
-dipendenti in servizio parziale del Cantone dei Grigioni 1).
+dipendenti in servizio parziale del Cantone dei Grigioni 2).
 Art. 9
-1
+1 3)
 Vengono riscosse le tasse seguenti:
 a) per l'esame secondo l'articolo 9 della legge sugli avvocati
-b) per l'esame attitudinale secondo l'articolo 31 LLCA 2)
-c) per il colloquio secondo l'articolo 32 LLCA
 
-fr. 800.–
-fr. 800.–
-fr. 600.–
+fr. 900.–
 
-1) CSC 170.420
-2) RS 935.61
+1) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+2) CSC 170.420
+3) Testo e abrogazioni delle lettere e, g - i giusta DG del 21 dicembre 2010; entrati
+
+in vigore il 1° gennaio 2011
 
 2
 
-1.1.2007
+1.1.2011
 
 Ordinanza sugli avvocati
 
 310.200
 
-d)
-e)
-
-per la compilazione del certificato di capacità
-fr. 30.–
-per la pubblicazione del rilascio
-del certificato di capacità
-fr. 30.–
-f) per l'iscrizione nel registro o nell'elenco pubblico
-fr. 30.–
-g) per la cancellazione dal registro o
-dall'elenco pubblico
-fr. 30.–
-h) per mutazioni nel registro o
-nell'elenco pubblico
-fr. 20.–
-i) per la pubblicazione dell'iscrizione nel registro o
-dell'iscrizione nell'elenco pubblico
-fr. 30.–
+fr. 900.–
+per l'esame attitudinale secondo l'articolo 31 LLCA 1)
+per il colloquio secondo l'articolo 32 LLCA
+fr. 650.–
+per la compilazione del certificato di capacità e la
+pubblicazione del rilascio
+fr. 100.–
+e) ...
+f) per le iscrizioni, le cancellazioni, le mutazioni
+nel registro o negli elenchi pubblici, nonché le
+loro pubblicazioni
+fr. 200.–
+g) ...
+h) ...
+i) ...
 k) per il certificato di praticantato
-fr. 40.–
+fr. 100.–
 l) per un'attestazione disciplinare
-Fr. 20.–
-2
-Se secondo l'articolo 3 capoverso 2 dell'ordinanza sugli avvocati un candidato non è ammesso all'esame orale, vengono rimborsati 250 franchi.
-3 1)
+fr. 50.–
+2 2)
+Se secondo l'articolo 3 capoverso 2 dell'ordinanza sugli avvocati un
+candidato non è ammesso all'esame orale, vengono rimborsati 300
+franchi.
+3 3)
 Le spese di procedura per altri atti ufficiali e decisioni della Commissione di vigilanza si conformano alle disposizioni generali vigenti per le
 autorità amministrative cantonali. L'importo massimo delle tasse si conforma alla legge sugli avvocati.
+b)
+c)
+d)
 
 V.
 
@@ -179,19 +179,20 @@ Disposizione finale
 Art. 10
 1
 Entrata in vigore,
-La presente ordinanza è posta in vigore 2) dal Governo.
+La presente ordinanza è posta in vigore 4) dal Governo.
 abrogazione del
 2
 A questa data viene abrogata l'ordinanza sulle tasse per l'avvocatura del diritto previgente
-3).
-24 settembre 1991
+24 settembre 1991 5).
 
-1) Introduzione giusta art. 18 n. 2 dell'ordinanza sulle spese nelle procedure ammi-
+1) RS 935.61
+2) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+3) Introduzione giusta art. 18 n. 2 dell'ordinanza sulle spese nelle procedure ammi-
 
 nistrative del 12 dic. 2006; entrata in vigore il 1° gen. 2007
-2) Posta in vigore il 1° lug. 2006 con DG del 20 giu. 2006.
-3) AGS 1991, 2532
+4) Posta in vigore il 1° lug. 2006 con DG del 20 giu. 2006.
+5) AGS 1991, 2532
 
-1.1.2007
+1.1.2011
 
 3
