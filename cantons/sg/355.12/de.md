@@ -3,280 +3,169 @@ jurisdiction: "SG"
 number: "355.12"
 title: "Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82682/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16760"
 format: "pdf"
 ---
 
 355.12
 
-Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht
-vom 19. April 2007 1
+Gesetzessammlung des Kantons St.Gallen
+
+Gebührentarif
+der Ostschweizer BVG- und Stiftungsaufsicht
+vom 26. November 2010 (Stand 1. Januar 2011)
+
 Die Verwaltungskommission der Ostschweizer BVG- und Stiftungsaufsicht
 erlässt
-in Ausführung von Art. 11 Bst. h der Interkantonalen Vereinbarung über die
-Ostschweizer BVG- und Stiftungsaufsicht vom 26. September 20052
-als Gebührentarif:
-I.
+in Anwendung von Art. 11 Bst. h der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht vom 26. September 20051
+als Tarif: 2
+Art. 1	Kostentragung der Vorsorgeeinrichtungen
+a) Gebührenansätze
+1
+
+Für Vorsorgeeinrichtungen gelten folgende Gebührenansätze:
+
 Nr.
 
 Fr.
 
-1. Kenntnisnahme der Jahresberichterstattung für
-300.- bis 5000.Vorsorgeeinrichtungen (VE, siehe Anhang)
-2. Registrierung der Vorsorgeeinrichtung, Unterstellung der
-300.- bis 5000.Vorsorgeeinrichtung unter die gesetzliche Aufsicht
-3. Änderung oder Löschung einer Vorsorgeeinrichtung im Register für 300.- bis 5000.berufliche Vorsorge; Abgabe eines Registerauszuges
-4. Änderung oder Neuschrift einer Stiftungsurkunde/Statuten einer
-300.- bis 5000.Vorsorgeeinrichtung
-5. Zusammenschluss oder Aufhebung von Vorsorgeeinrichtungen auf 300.- bis 5000.der Vermögensbasis der vorherigen abgenommenen
-Jahresberichterstattung
-6. Genehmigung von Vermögensübertragungen oder -aufteilungen
-300.- bis 5000.von Vorsorgeeinrichtungen
-7. Genehmigung von Reglementen für Gesamt- und Teilliquidationen 300.- bis 5000.von Vorsorgeeinrichtungen
-8. Verfügungen betreffend aufsichtsrechtliche Massnahmen von
-300.- bis 5000.Vorsorgeeinrichtungen im Sinn von Art. 62 BVG3
-9. Zusatzaufwendungen wie z.B. Mahnung einer Vorsorgeeinrichtung
-150.10. Kenntnisnahme der Jahresberichterstattung für klassische Stiftungen 150.- bis 2500.(kS, siehe Anhang)
-11. Unterstellung der klassischen Stiftung unter die gesetzliche Aufsicht 150.- bis 2500.12. Änderung oder Neuschrift der Stiftungsurkunde einer klassischen 150.- bis 2500.Stiftung
-13. Aufhebung einer klassischen Stiftung
-150.- bis 2500.14. Zusatzaufwendungen wie z.B. Mahnung einer klassischen Stiftung
-150.15. Grundgebühr für verursachte Amtshandlungen für die ersten beiden
-300.Stunden je Vorgang
-je angebrochene weitere Stunde
-200.-
+10 jährliche Berichterstattungen . . . . . . . . . . . . . . . . . . . .
+500.– bis 5000.–
+11	Registrierung oder Streichung im Register für beruf300.– bis 5000.–
+liche Vorsorge 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+300.– bis 5000.–
+12 Unterstellung unter die gesetzliche Aufsicht4  . . . . . . .
+13 Neuschrift der Stiftungsurkunde oder der Statuten
+300.– bis 5000.–
+14 Zusammenschluss (Fusion) oder Aufhebung . . . . . . . 1 ‰ des übertragenen
+Vermögens,
+
+wenigstens 300.– und
+
+höchstens 5000.–
+15 Vermögensübertragungen oder -aufhebungen . . . . . . 1 ‰ des übertragenen
+Vermögens,
+
+wenigstens 300.– und
+
+höchstens 5000.–
+Genehmigung von Reglementen über Teilliquidationen
+300.– bis 5000.–
+16	
+17 zusätzliche Amtshandlungen wie Mahnungen  . . . . .
+150.– bis 5000.–
+300.– bis 5000.–
+18 aufsichtsrechtliche Massnahmen5  . . . . . . . . . . . . . . . .
+1
+sGS 355.01.
+2	Im Amtsblatt veröffentlicht am 17. Januar 2011, ABl 2011, 181 ff.; in Vollzug ab 1. Januar 2011.
+3
+Art. 48 Abs. 1 BVG.
+4
+Art. 61 Abs. 1 BVG in Verbindung mit Art. 11 Bst. a der verfahrensrecht­lichen Bestimmungen.
+5
+Art. 62 BVG in Verbindung mit Art. 12 der verfahrensrechtlichen Bestimmungen.
 
-II.
-Der Anhang bildet integrierenden Bestandteil dieses Gebührentarifes.
-III.
-Dieser Erlass wird ab 1. Januar 2008 angewendet.
-St.Gallen, 19. April 2007
-Der Präsident der Verwaltungskommission:
-Regierungsrat lic. iur et lic. oec. HSG Jürg Wernli,
-Vorsteher des Departementes Inneres und Kultur des Kantons Appenzell
-Ausserrhoden
-Die Vizepräsidentin der Verwaltungskommission:
-Regierungsrätin lic. phil. Kathrin Hilber,
-Vorsteherin des Departementes des Innern des Kantons St.Gallen
+nGS 46–15
 
-Anhang
-Vermögen
-maximal mögliche Gebühr in
-Franken
-1 bis
-500'000
-500'001 bis
-600'000
-600'001 bis
-700'000
+355.12
+Art. 2
 
-VE
-ab 1. Januar
-2008
-150
-150
-354
-300
-387
-300
+b) Weiterbelastung von Kosten aus der Oberaufsicht
 
-kS
-ab 1. Januar
-2008
-0
-150
-177
-150
-194
-150
+1
 
-700'001 bis
+Die Vorsorgeeinrichtungen tragen die tatsächlichen Kosten, die der Ostschweizer
+BVG- und Stiftungsaufsicht nach den bundesrechtlichen Bestimmungen über die
+Oberaufsicht als jährliche Aufsichtsabgabe sowie als Gebühren für Verfügungen
+und Dienstleistungen in Rechnung gestellt werden.6
 
-800'000
+2
 
-418
+Für die Weiterbelastung von Aufsichtsabgabe und Gebühren werden die für die
+Bemessung der jährlichen Aufsichtsabgabe geltenden bundesrechtlichen Bestimmungen sachgemäss angewendet.7
 
-400
+Art. 3
+1
 
-209
+Kostentragung der klassischen Stiftungen
 
-200
+Für klassische Stiftungen gelten folgende Gebührenansätze:
 
-800'001 bis
-900'001 bis
-1'000'001 bis
-2'000'001 bis
-3'000'001 bis
-4'000'001 bis
-5'000'001 bis
-6'000'001 bis
-7'000'001 bis
-8'000'001 bis
-9'000'001 bis
-10'000'001 bis
-12'500'001 bis
-15'000'001 bis
-17'500'001 bis
-20'000'001 bis
-22'500'001 bis
-25'000'001 bis
-30'000'001 bis
-35'000'001 bis
-40'000'001 bis
-45'000'001 bis
-50'000'001 bis
-60'000'001 bis
-70'000'001 bis
-80'000'001 bis
-90'000'001 bis
-100'000'001 bis
+Nr.
 
-900'000
-1'000'000
-2'000'000
-3'000'000
-4'000'000
-5'000'000
-6'000'000
-7'000'000
-8'000'000
-9'000'000
-10'000'000
-12'500'000
-15'000'000
-17'500'000
-20'000'000
-22'500'000
-25'000'000
-30'000'000
-35'000'000
-40'000'000
-45'000'000
-50'000'000
-60'000'000
-70'000'000
-80'000'000
-90'000'000
-100'000'000
-unbegrenzt
+Fr.
 
-447
-474
-500
-707
-866
-1000
-1118
-1225
-1323
-1414
-1500
-1581
-1768
-1936
-2092
-2236
-2372
-2500
-2739
-2958
-3162
-3354
-3536
-3873
-4183
-4472
-4743
-5000
+20 jährliche Berichterstattungen . . . . . . . . . . . . . . . . . . . .
+250.– bis 2500.–
+150.– bis 2500.–
+21 Unterstellung unter die gesetzliche Aufsicht 8 . . . . . . .
+22 Neuschrift der Stiftungsurkunde . . . . . . . . . . . . . . . . .
+150.– bis 2500.–
+23 Zusammenschluss (Fusion) oder Aufhebung  . . . . . . 1 ‰ des übertragenen
+Vermögens,
+
+wenigstens 150.– und
+
+höchstens 2500.–
+24 Vermögensübertragungen oder -aufteilungen  . . . . . . 1 ‰ des übertragenen
+Vermögens,
+
+wenigstens 150.– und
+
+höchstens 2500.–
+25 zusätzliche Amtshandlungen wie Mahnungen  . . . . .
+150.– bis 2500.–
+150.– bis 2500.–
+26 aufsichtsrechtliche Massnahmen9  . . . . . . . . . . . . . . . .
+Art. 4
 
-400
-400
-500
-700
-800
-1000
-1100
-1200
-1300
-1400
-1500
-1500
-1700
-1900
-2000
-2200
-2300
-2500
-2799
-2900
-3100
-3300
-3500
-3800
-4100
-4400
-4700
-5000
+Erhöhte Gebührenansätze
 
-224
-237
-250
-354
-433
-500
-559
-612
-661
-707
-750
-791
-884
-968
-1046
-1118
-1186
-1250
-1369
-1479
-1581
-1677
-1768
-1936
-2092
-2236
-2372
-2500
+1
 
-200
-200
-250
-350
-400
-500
-550
-600
-650
-700
-750
-750
-850
-950
-1000
-1100
-1100
-1200
-1300
-1400
-1500
-1600
-1700
-1900
-2000
-2200
-2300
-2500
+Die Gebühren nach Art. 1 und 3 dieses Erlasses können für aussergewöhnlich
+komplizierte aufsichtsbehördliche Amtshandlungen bis auf das Doppelte des
+Höchstansatzes festgesetzt werden.
 
-1 In Vollzug ab 1. Januar 2008.
-2 sGS 355.01.
-3 SR 831.40
+6	Art. 64 ff., insbesondere Art. 64 c BVG in der Fassung gemäss Änderung vom 19. März 2010
+(BBl 2010, 2017 ff.).
+7	Art. 64 c Abs. 2 Bst. a und Abs. 3 BVG in der Fassung gemäss Änderung vom 19. März 2010
+(BBl 2010, 2017 ff.).
+8	Art. 84 Abs. 1 ZGB in Verbindung mit Art. 11 Bst. a der verfahrensrecht­lichen Bestimmungen.
+9
+Art. 80 ff. ZGB in Verbindung mit Art. 12 der verfahrensrechtlichen Bestimmungen.
+
+2
+
+355.12
+Art. 5
+
+Aufhebung bisherigen Rechts
+
+1
+
+Der Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht vom 19. April
+200710 wird aufgehoben.
+Art. 6
+
+1
+
+Vollzugsbeginn
+
+Dieser Erlass wird ab 1. Januar 2011 angewendet.
+
+2
+
+Dieser Erlass wird nach Art. 7 der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht vom 26. September 200511 in den Verein­
+barungskantonen publiziert.
+
+10
+11
+
+nGS 42–120 (sGS 355.12).
+sGS 355.01.
+
+3
