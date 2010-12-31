@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.1"
 title: "Polizeiorganisationsgesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/551.1-065.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/551.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23258"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -60,7 +60,7 @@ Die Polizei sorgt mit präventiven und repressiven Massnahmen sowie durch sichtb
 
 ###### § 8 Kriminalpolizeiliche Aufgaben
 
-<sup>1</sup> Die kriminalpolizeilichen Aufgaben umfassen die Verhütung strafbarer Handlungen, die Feststellung von Straftaten und deren Aufklärung nach Massgabe des Gerichtsverfassungsgesetzes[^5] und der Strafprozessordnung[^6].
+<sup>1</sup> Die kriminalpolizeilichen Aufgaben umfassen die Verhütung strafbarer Handlungen, die Feststellung von Straftaten und deren Aufklärung nach Massgabe der StPO[^5].[^6]
 
 <sup>2</sup> Diese Aufgaben werden unterteilt in Grundversorgung und Einsatz der Spezialdienste.
 
@@ -121,7 +121,8 @@ Die verkehrspolizeilichen Aufgaben umfassen:
 - a. Schutz der Personen und Gebäude, für welche der Bund völkerrechtliche Schutzpflichten übernehmen muss,
 - b. Schutz besonders gefährdeter eidgenössischer und kantonaler Magistratspersonen,
 - c. Schutz eidgenössischer sowie kantonaler Behörden und Einrichtungen,
-- d. Schutz gefährdeter Personen im Auftrag des Bundes.
+- d. Schutz gefährdeter Personen im Auftrag des Bundes,
+- e. Anordnung der Überwachung des Fernmeldeverkehrs gemäss Art. 3 Abs. 1 des Bundesgesetzes vom 6. Oktober 2000 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^7].[^8]
 
 ###### § 15 Verkehrspolizeiliche Aufgaben
 
@@ -143,7 +144,7 @@ Im Bereich des Flughafens Zürich sind die polizeilichen Aufgaben Sache der Kant
 
 Die Gemeindepolizei nimmt die sicherheitspolizeilichen Aufgaben wahr, soweit sie nicht in die Zuständigkeit der Kantonspolizei fallen. Sie ist insbesondere für die Aufrechterhaltung der öffentlichen Sicherheit, Ruhe und Ordnung besorgt und trifft Massnahmen bei Kundgebungen und anderen Veranstaltungen.
 
-###### § 18 Verkehrspolizeiliche Aufgaben
+###### § 18 Verkehrspolizeiliche Aufgaben – a. Im Allgemeinen
 
 <sup>1</sup> Die Gemeindepolizei nimmt folgende verkehrspolizeiliche Aufgaben wahr:
 
@@ -153,7 +154,15 @@ Die Gemeindepolizei nimmt die sicherheitspolizeilichen Aufgaben wahr, soweit sie
 - d. Verkehrsregelung bei Veranstaltungen,
 - e. Verkehrsunterricht an der Volksschule und am Kindergarten.
 
-<sup>2</sup> Vorbehalten bleiben die §§ 353 und 356 der Strafprozessordnung[^6].
+<sup>2</sup> Vorbehalten bleiben §§ 170 und 172 GOG[^9].[^6]
+
+###### § 18a[^10] b. Verkehrsunterricht
+
+<sup>1</sup> Die gemäss § 2 zuständige Direktion legt die Grundsätze für die Aus- und Weiterbildung der Instruktorinnen und Instruktoren des Verkehrsunterrichts fest.
+
+<sup>2</sup> Der Verkehrsunterricht vermittelt den Kindern das nötige Wissen, um sich im Verkehr zu bewegen und die Regeln einzuhalten.
+
+<sup>3</sup> Der Bildungsrat erlässt Empfehlungen zu Inhalten, Qualitätsanforderungen und Umfang des Verkehrsunterrichts.
 
 ###### § 19 Übertretungen
 
@@ -177,7 +186,7 @@ Gemeinden, die über eine eigene Gemeindepolizei verfügen, können mittels Vere
 - a. Bearbeiten von Antragsdelikten mit Ausnahme schwer wiegender Fälle,
 - b. Bearbeiten überschaubarer und untergeordneter Offizialdelikte.
 
-<sup>3</sup> Mittels Vereinbarung[^7] zwischen dem Regierungsrat und der Stadt Winterthur können der Stadtpolizei Winterthur weitere kriminalpolizeiliche Aufgaben im Rahmen der Grundversorgung übertragen werden.
+<sup>3</sup> Mittels Vereinbarung[^11] zwischen dem Regierungsrat und der Stadt Winterthur können der Stadtpolizei Winterthur weitere kriminalpolizeiliche Aufgaben im Rahmen der Grundversorgung übertragen werden.
 
 <sup>4</sup> Sobald die polizeilichen Erhebungen ergeben, dass ein Fall nach § 13 Abs. 2 vorliegt, ist das Verfahren umgehend an den zuständigen Spezialdienst der Kantonspolizei abzutreten.
 
@@ -192,7 +201,7 @@ Die Stadtpolizeien Zürich und Winterthur nehmen neben den Aufgaben nach § 17 f
 
 <sup>1</sup> Die Stadtpolizeien Zürich und Winterthur nehmen die verkehrspolizeilichen Aufgaben wahr, ausgenommen die Aufgaben gemäss § 15 Abs. 1.
 
-<sup>2</sup> Vorbehalten bleiben die kantonalen Signalisationsvorschriften[^8].
+<sup>2</sup> Vorbehalten bleiben die kantonalen Signalisationsvorschriften[^12].
 
 # IV. Zusammenarbeit
 
@@ -266,6 +275,12 @@ Der Regierungsrat regelt die Kostentragung bei ausserkantonalen Einsätzen. Er b
 
 <sup>2</sup> Die Kantonspolizei und die kommunalen Polizeien sind befugt, einander Zugriff auf ihre Datenbestände zu gewähren, soweit dies zur Erfüllung der polizeilichen Aufgaben notwendig ist.
 
+###### § 34a[^8] Nachführung von Datensystemen
+
+<sup>1</sup> Die Strafbehörden teilen der Polizei zur Nachführung der polizeilichen Datenbearbeitungssysteme Freisprüche sowie Einstellungen und Nichtanhandnahmen von Strafverfahren innert 14 Tagen seit Eintritt der Rechtskraft mit.
+
+<sup>2</sup> Die oder der Beauftragte für den Datenschutz überwacht die Aktualität und die Nachführung der in den Datenbearbeitungssystemen gespeicherten Daten in der Regel alle zwei Jahre und aus besonderem Anlass.
+
 # VII. Schluss- und Übergangsbestimmungen
 
 ###### § 35 Ausführungsbestimmungen
@@ -286,7 +301,7 @@ Das Gesetz betreffend das Kantonspolizeikorps vom 27. Juni 1897 wird aufgehoben.
 
 ###### § 37 Änderung geltenden Rechts
 
-Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .[^9]
+Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .[^13]
 
 ###### § 38 Übergangsbestimmung
 
@@ -296,10 +311,14 @@ An Stelle der Übernahme der ärztlichen Behandlungskosten durch den Staat wird 
 [^2]: OS 60, 463. Inkrafttreten: 1. Januar 2006 (OS 60, 472).
 [^3]: ABl 2003, 263.
 [^4]: Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
-[^5]: LS 211.1.
-[^6]: LS 321.
-[^7]: LS 551.151.
-[^8]: LS 741.2.
-[^9]: Text siehe OS 60, 471.
-[^10]: LS 552.1.
-[^11]: SR 514.54.
+[^5]: SR 312.0.
+[^6]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^7]: SR 780.1.
+[^8]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^9]: LS 211.1.
+[^10]: Eingefügt durch G vom 30. November 2010 (OS 65, 869; ABl 2008, 1408). In Kraft seit 1. Januar 2011.
+[^11]: LS 551.151.
+[^12]: LS 741.2.
+[^13]: Text siehe OS 60, 471.
+[^14]: LS 552.1.
+[^15]: SR 514.54.
