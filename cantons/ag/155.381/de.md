@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.381"
 title: "Verordnung über die Stellvertretung bei den Arbeitsgerichtspräsidien"
 lang: "de"
-version: "2002-12-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.381/versions/522/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.381/versions/929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/376"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Verordnung<br>über die Stellvertretung bei den Arbeitsgerichtspräsidien
 
-Vom 16.10.2002 (Stand 01.12.2002)
+Vom 16.10.2002 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 355 Abs. 2 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^1]
+gestützt auf § 39b Abs. 2 des Gesetzes über die Organisation der ordentlichen richterlichen Behörden (Gerichtsorganisationsgesetzes, GOG) vom 11. Dezember 1984[^1], \*
 
 beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Für die Arbeitsgerichte der Bezirke Kulm und Zurzach wird die Zahl der Stellvertretenden des Präsidiums auf zwei, für die Bezirke Aarau, Baden und Lenzburg auf drei erhöht.
+<sup>1</sup> Für die Arbeitsgerichte der Bezirke Bremgarten, Brugg, Kulm und Zurzach wird die Zahl der Stellvertretenden des Präsidiums auf zwei, für die Bezirke Rheinfelden und Zofingen auf drei und für die Bezirke Aarau, Baden und Lenzburg auf vier erhöht. \*
 
 ###### § 2
 
@@ -50,12 +50,16 @@ Pfirter
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 16.10.2002 | 01.12.2002 | Erlass | Erstfassung | 2002 S. 310 |
+| 23.06.2010 | 01.01.2011 | Ingress | geändert | 2010/5-11 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1 | geändert | 2010/5-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.10.2002 | 01.12.2002 | Erstfassung | 2002 S. 310 |
+| Ingress | 23.06.2010 | 01.01.2011 | geändert | 2010/5-11 |
+| § 1 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-11 |
 
-[^1]: SAR 221.100
+[^1]: SAR 155.100
 [^2]: AGS 1997 S. 149
