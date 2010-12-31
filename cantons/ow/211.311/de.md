@@ -1,219 +1,185 @@
 ---
 jurisdiction: "OW"
 number: "211.311"
-title: "Ausführungsbestimmungen zum Eherecht"
+title: "Ausführungsbestimmungen zum Personen- und Eherecht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/65530/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/65532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12692"
 format: "pdf"
 ---
 
 211.311
 Ausführungsbestimmungen
-zum Eherecht
-vom 25. August 19871
+zum Personen- und Eherecht
+vom 6. Dezember 20101
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung des Schweizerischen Zivilgesetzbuches (Wirkungen der Ehe
-im allgemeinen, Ehegüterrecht und Erbrecht), Fassung vom 5. Oktober
-19842,
 gestützt auf Artikel 52 des Schlusstitels des Schweizerischen
-Zivilgesetzbuches (SchlT ZGB) vom 10. Dezember 19073 und Artikel 75
-Ziffer 1 der Kantonsverfassung vom 19. Mai 19684,
+Zivilgesetzbuches (SchlT ZGB) vom 10. Dezember 19072, Artikel 75 Absatz
+1 der Kantonsverfassung vom 19. Mai 19683 und Artikel 12 des Allgemeinen
+Gebührengesetzes vom 21. April 20054,
 beschliesst:
 
-I. Namensänderung
+I. Personenrecht
 Art. 1
 
-Zuständigkeit
+Zuständigkeit und Verfahren
 
 1
-Das Sicherheits- und Justizdepartement5 ist für die Bewilligung von
-Namensänderungen zuständig (Art. 30 Abs. 1 ZGB).
+
+Das Amt für Justiz ist für die Bewilligung von Namensänderungen
+zuständig.
+
 2
 
-Gesuche von Brautleuten, den Namen der Ehefrau als Familiennamen zu
-führen, sind beim Zivilstandsamt einzureichen, das sie an das
-Justizdepartement weiterleitet (Art. 30 Abs. 2 ZGB).
+Das Verfahren richtet sich nach dem Staatsverwaltungsgesetz vom 8. Juni
+19975 und seinen Ausführungserlassen.
+Art. 2
 
-II. Eherecht
-Art. 26
-Art. 2a7
+Gesuche nach Art. 30 Abs. 1 ZGB
+a. Einreichung
 
-2. Kantonsgerichtspräsidium
+1
+Das Gesuch um Namensänderung ist schriftlich, begründet und mit den
+erforderlichen Belegen versehen dem Amt für Justiz einzureichen.
+2
 
-Das Kantonsgerichtspräsidium entscheidet im summarischen Verfahren über
-folgende Begehren:
-a. Art. 132 ZGB: Anweisung an die Schuldner und Sicherstellung;
-b. Art. 137 Abs. 2 ZGB: Vorsorgliche Massnahmen während Ehescheidungen;
-c. Art. 166 Abs. 2 Ziff. 1 ZGB: Ermächtigung zur ausserordentlichen
-Vertretung;
-d. Art. 169 Abs. 2 ZGB: Ermächtigung zur Kündigung oder Veräusserung
-der Familienwohnung;
-e. Art. 170 Abs. 2 ZGB: Verpflichtung zur Auskunfterteilung und Vorlegung
-von Urkunden;
-f. Art. 172 bis 180 ZGB: Eheschutzmassnahmen;
-g. Art. 185, 187 Abs. 2, 189, 191 Abs. 1 ZGB: Anordnung und Aufhebung
-der Gütertrennung;
-h. Art. 195a ZGB: Anspruch auf Aufnahme eines Güterverzeichnisses;
-i. Art. 203 Abs. 2, 218 Abs. 1, 235 Abs. 2, 250 Abs. 2 ZGB, Art. 11 SchlT
-ZGB: Ansetzung von Zahlungsfristen und Anordnung der Sicherstellung;
-j. Art. 230 Abs. 2 ZGB: Zustimmung zur Ausschlagung und Annahme einer
-Erbschaft.
+Das Gesuch muss die wichtigen Gründe aufführen, welche eine
+Namensänderung rechtfertigen.
 
-Ausführungsbestimmungen zum Eherecht
+3
 
+Folgende Belege sind stets einzureichen:
+a. Wohnsitzbescheinigung;
+b. zivilstandsamtlicher Ausweis über den Personenstand, soweit notwendig
+über die Ehe und die familienrechtliche Stellung;
+c. Nachweis der wichtigen Gründe.
 Art. 3
 
-211.311
+b. Behandlung
 
-Begehren
-
-Das Begehren ist schriftlich oder mündlich direkt beim Gerichtspräsidenten
-zu stellen. Die Gegenpartei erhält Gelegenheit zur Stellungnahme.
-Art. 4
 1
 
-Verhandlung
-
-Der Gerichtspräsident lädt die Parteien zur mündlichen Verhandlung vor.
+Das Amt für Justiz kann für die Abklärung der wichtigen Gründe und für die
+Betreuung der gesuchstellenden Person während des Verfahrens weitere
+Amtsstellen sowie die Psychiatrie Obwalden/Nidwalden beiziehen.
 
 2
 
-Die Parteien sind mit oder ohne Rechtsbeistand zu persönlichem
-Erscheinen verpflichtet.
+Werden als wichtige Gründe für eine Namensänderung physische oder
+psychische Beeinträchtigungen geltend gemacht, kann das Amt für Justiz
+zur Abklärung der Vorbringen ein entsprechendes Gutachten einholen; ein
+von der gesuchstellenden Person eingereichtes Gutachten steht dem nicht
+entgegen.
+
 3
 
-Bei Ausbleiben des Klägers wird Rückzug des Begehrens angenommen.
-Vorbehalten bleibt die Wiedereinsetzung nach Art. 79 ff. der Zivilprozessordung8.
+Ist die gesuchstellende Person unmündig oder entmündigt, muss die
+gesetzliche Vertretung angehört werden. Der nichtsorgeberechtigte Elternteil
+ist ebenfalls anzuhören (Art. 275a ZGB).
+
+1
+2
+3
+4
+5
+
+ABl 2010, 2404
+SR 210
+GDB 101
+GDB 643.1
+GDB 130.1
+
+AB zum Personen- und Eherecht
+
+Art. 4
+
+211.311
+
+Gesuche nach Art. 30 Abs. 2 ZGB
+
+1
+
+Das Gesuch von Brautleuten, von der Trauung an den Namen der Ehefrau
+als Familiennamen zu führen, ist beim Zivilstandsamt einzureichen.
+
+2
+
+Das Zivilstandsamt prüft, ob das Gesuch vollständig ist und die Angaben
+richtig sind, bevor es dieses an das Amt für Justiz weiterleitet.
+
+3
+
+Für die Behandlung der Gesuche ist Art. 3 dieser Ausführungsbestimmung
+sinngemäss anwendbar.
+Art. 5
+
+Kosten
+
+1
+
+Soweit die gesuchstellende Person die amtlichen Kosten nicht zu tragen
+vermag,
+kann
+die
+Bezahlung
+derselben
+gegebenenfalls
+den
+unterstützungspflichtigen Personen auferlegt werden.
+
+2
+
+Für die behördliche Tätigkeit werden folgende Gebühren erhoben:
+a. unbegründete Entscheide
+Fr. 250.─
+b. begründete Entscheide
+Fr. 250.─ bis Fr. 1 000.─
+c. Abklärungen, die zur Abschreibung
+des Verfahrens, jedenfalls aber
+zu keinem Entscheid führen
+Fr. 100.─ bis Fr. 500.─
+d. Entscheide und Abklärungen
+nach Art. 30 Abs. 2 ZGB
+keine
+
+3
+
+Für besonders umfangreiche Namenänderungsverfahren kann die Gebühr
+angemessen erhöht werden, jedoch höchstens bis Fr. 2 000.─.
+
 4
 
-Bei Ausbleiben des Beklagten wird aufgrund der klägerischen Vorbringen
-und allfälliger Erhebungen des Gerichtspräsidenten entschieden.
-Art. 5
-1
+Hinzu kommen die Kosten für die Beweisvorkehren, namentlich die Kosten
+für ein notwendiges Gutachten.
 
-Beweis
-
-Es sind alle Beweismittel zulässig.
-
-2
-
-Im Eheschutzverfahren (Art. 172 bis 180 ZGB) und im Verfahren nach
-Art. 185 ZGB sind die erheblichen Tatsachen glaubhaft zu machen.
-3
-
-Der Gerichtspräsident kann von Amtes wegen zusätzliche Erhebungen
-tätigen.
+II. Eherecht
 Art. 6
-
-Rechtsmittel
-
 1
 
-Gegen den Entscheid des Kantonsgerichtspräsidenten ist der Rekurs an
-die Obergerichtskommission zulässig.
-2
-
-Der Obergerichtspräsident kann von Amtes wegen zusätzliche Erhebungen
-tätigen.
-Art. 7
-
-Ergänzendes Recht
-
-Im übrigen
-insbesondere
-Anwendung.
-
-finden die Bestimmungen der Zivilprozessordnung9,
-jene über das summarische Verfahren, sinngemäss
-
-III. Bürgerrecht
-Art. 810
-
-Wiederannahmeerklärung
-
-1
-
-Für die Entgegennahme der Bürgerrechtserklärungen nach Art. 8b SchlT
-ZGB ist das Sicherheits- und Justizdepartement zuständig.
-2
-
-Die Bearbeitungsgebühr beträgt Fr. 75.–.
-
-IV. Güterrechtserklärung
-Art. 911
-
-Art. 10
-1
-
-Übergangsrecht
+Güterrechtserklärung
 
 Das Güterrechtsregister wird beim Handelsregisteramt archiviert.
-
-Ausführungsbestimmungen zum Eherecht
-
-211.311
 
 2
 
 Die Verzeichnisse nach Art. 9e Abs. 1 und Art. 10b Abs. 1 SchlT ZGB
 werden beim Handelsregisteramt geführt und aufbewahrt.
 
-V. Schlussbestimmungen
-Art. 11
+III. Schlussbestimmungen
+Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die diesen Ausführungsbestimmungen widersprechenden Vorschriften
-werden aufgehoben, insbesondere Art. 34 bis 38 und Art. 74 des Gesetzes
-betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom
-30. April 191112.
-Art. 12
+Die Ausführungsbestimmungen zum Eherecht vom 25. August 19876 werden
+aufgehoben.
+Art. 8
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung
-durch den Bundesrat, am 1. Januar 1988 in Kraft.13
-
-1
-
-2
-3
-4
-5
+Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
 
 6
-7
-8
-9
-10
-11
-12
-13
 
-LB XX, 56; geändert durch Nachtrag vom 1. Dezember 1987, vom Bundesrat
-genehmigt am 30. Dezember 1987, in Kraft seit 1. Januar 1988 (LB XX, 119), Nachtrag
-vom 23. November 1999, vom Eidgenössischen Justiz- und Polizeidepartement
-genehmigt am 13. Dezember 1999, in Kraft seit 1. Januar 2000 (LB XXV, 362), die
-Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des
-Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007 (ABl 2007, 810 und
-1003), und das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in
-Kraft seit 1. Januar 2008 (ABl 2007, 1755)
-SR 210
-SR 210
-GDB 101
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde
-im ganzen Erlass vorgenommen
-Aufgehoben durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
-Ziff. II. 4.)
-Eingefügt durch Nachtrag vom 23. November 1999
-GDB 240.11
-GDB 240.11
-Fassung gemäss Nachtrag vom 1. Dezember 1987
-Aufgehoben durch die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 2.)
-LB V, 17
-Vom Bundesrat genehmigt am 30. Dezember 1987
+LB XX, 56 und 119, XXV, 362, ABl 2007, 810, 1003 und 1755
