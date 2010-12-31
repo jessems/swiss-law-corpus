@@ -1,0 +1,43 @@
+---
+jurisdiction: "SG"
+number: "331.20"
+title: "Regierungsbeschluss über den Kantonsanteil für Leistungen der Akut- und Übergangspflege"
+lang: "de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83683/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16945"
+format: "pdf"
+---
+
+331.20
+
+Regierungsbeschluss
+über den Kantonsanteil für Leistungen der Akut- und
+Übergangspflege
+vom 30. März 2010 1
+Die Regierung des Kantons St.Gallen
+erlässt
+in Ausführung von Art. 7 b der Verordnung des EDI über Leistungen in der
+obligatorischen Krankenpflegeversicherung (KrankenpflegeLeistungsverordnung, KLV) vom 29. September 19952
+als Beschluss:
+
+Kantonsbeitrag
+Art. 1.
+1 Der Kantonsanteil für Leistungen der Akut- und Übergangspflege nach
+Art. 7 b der Verordnung des EDI über Leistungen in der obligatorischen
+Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)
+vom 29. September 19953 beträgt 55 Prozent.
+Vollzugsbeginn
+Art. 2.
+1 Dieser Erlass wird ab 1. Januar 2011 angewendet.
+Der Präsident der Regierung:
+Josef Keller
+Der Staatssekretär:
+Canisius Braun
+
+1 Im Amtsblatt veröffentlicht am 12. April 2010, ABl 2010, 1128; in
+Vollzug ab 1. Januar2011.
+2 SR 832.112.31 (Fassung gemäss Änderung vom 24. Juni 2009, AS 2009,
+3527).
+3 SR 832.112.31 (Fassung gemäss Änderung vom 24. Juni 2009, AS 2009,
+3527).
