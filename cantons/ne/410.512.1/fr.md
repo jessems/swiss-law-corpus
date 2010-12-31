@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.512.1"
 title: "Arrêté concernant le doublement volontaire de la sixième année de la scolarité obligatoire"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/54100/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54101/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10169"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ mai
 Arrêté
 concernant le doublement volontaire de la sixième année
 de la scolarité obligatoire
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires, du 18 octobre 19831);
@@ -54,16 +58,15 @@ début de la nouvelle année scolaire.
 
 Recours
 
-Art. 4 Les décisions du service peuvent faire l'objet d'un recours au
+Art. 44) Les décisions du service peuvent faire l'objet d'un recours au
 Département de l'éducation, de la culture et des sports, puis au Tribunal
-administratif, conformément à la loi sur la procédure et la juridiction
-administratives4).
+cantonal, conformément à la loi sur la procédure et la juridiction
+administratives5).
 
 Abrogation
 
-Art. 5 Le présent arrêté abroge l'arrêté du 5 novembre 19865), concernant le
+Art. 5 Le présent arrêté abroge l'arrêté du 5 novembre 19866), concernant le
 doublement volontaire de la sixième année de la scolarité obligatoire.
-
 o
 
 FO 2010 N 20
@@ -74,13 +77,17 @@ RSN 410.10
 3)
 RSN 410.515.1
 4)
-RSN 152.130
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 5)
+RSN 152.130
+6)
 RLN XII 132
 
 1
 
 410.512.1
+
 Entrée en vigueur
 
 Art. 6 1Le Département de l'éducation, de la culture et des sports est chargé
