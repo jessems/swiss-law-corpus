@@ -1,261 +1,234 @@
 ---
 jurisdiction: "GL"
 number: "V D/1/3"
-title: "Prämientarif für die Gebäudeversicherung"
+title: "Prämientarif für die Gebäudeversicherung im Monopol"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/33872/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/33874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6881"
 format: "pdf"
 ---
 
 Kanton Glarus
-1997
+1995
 
 V D/1/3
 
-Prämientarif für die Gebäudeversicherung
-(Vom 22. Oktober 1991)
+Prämientarif für die Gebäudeversicherung im Monopol
+(Erlassen am 19. Januar 2011)
+(Genehmigt vom Regierungsrat am 15. Februar 2011)
 
-Der Regierungsrat,
-gestützt auf die Artikel 38 und 41 des Sachversicherungsgesetzes vom
-21. Mai 19781),
+Der Verwaltungsrat der Glarnersach,
+gestützt auf Artikel 8 Absatz 2 Buchstabe b des Sachversicherungsgesetzes
+vom 2. Mai 2010,1)
 beschliesst:
-Art. 1*
-Grundtarif
-1 Der Grundtarif für die Gebäudefeuerversicherung der im Monopol versicherten Gebäude beträgt pro 1000 Franken Versicherungssumme:
+Art. 1
+Tarif
+1 Für die Versicherung der Gebäude gegen Feuer- und Elementarschäden
 
-Kategorien
-
-a.
-–
-–
-–
-
-Hydrant innerhalb 100 m
-Bauart
-Bauart
+gelten folgende Prämiensätze (pro tausend Franken Versicherungssumme):
+innerhalb 100 m
+nicht
 massiv
-nicht massiv
-Fr.
-Fr.
-
-Wohngebäude
-dauernd bewohnt
-–.35
-nicht dauernd bewohnt –.50
-Nebengebäude wie
-Garagen, Gartenhäuser,
-Schwimmbäder usw.
-–.60
-
-Hydrant über 100 m
-Bauart
-Bauart
 massiv
-nicht massiv
+
+Hydrant Bauart
+Gebäudekategorie
 Fr.
-Fr.
-
-–.45
-–.60
-
-–.55
-–.90
-
-–.60
-1.—
-
-–.70
-
-–.80
-
-–.90
-
+a. Wohngebäude
+– dauernd bewohnt
 –.35
-
-–.45
-
-–.55
-
+– nicht dauernd bewohnt –.50
+– Nebengebäude
 –.60
-
+b. landwirtsch. Gebäude –.65
+c. Gewerbe
+– Gefahrenklasse GK3
 –.65
-
-–.75
-
-–.85
-
-–.85
-
-Gewerbe
-Gefahrenklasse 3
-Gefahrenklasse 2
-Gefahrenklasse 1
-Gastgewerbe
-
-–.65
+– Gefahrenklasse GK2
 1.10
+– Gefahrenklasse GK1
 1.80
+d. Gastgewerbe
 –.75
+e. übrige Gebäude
+–.50
+f. Bauzeitversicherung
+–.90
+
+101–250 m
+
+über 250 m
+
+massiv
+
+nicht
+massiv
+
+massiv
+
+nicht
+massiv
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+–.45
+–.60
+–.70
+–.75
+
+–.495
+–.81
+–.720
+–.765
+
+–.54
+–.90
+–.81
+–.765
+
+–.55
+–.90
+–.80
+–.85
+
+–.60
+1.00
+–.90
+–.85
 
 –.85
 1.40
-2.—
+2.00
 –.95
+–.70
+–.90
+
+1.035
+1.62
+2.16
+1.125
+–.72
+–.90
+
+1.125
+1.80
+2.52
+1.215
+–.81
+–.90
 
 1.15
 1.80
 2.40
 1.25
+–.80
+–.90
 
 1.25
-2.—
+2.00
 2.80
 1.35
-
-d. Öffentliche Gebäude
-
-–.50
-
-–.70
-
-–.80
-
 –.90
-
-e. Bauzeitversicherung
-
 –.90
-
-–.90
-
-–.90
-
-–.90
-
-f. Transportkosten
-
-1.10
-
-1.10
-
-1.10
-
-1.10
-
-b. Landwirtschaft
-– Wohngebäude
-– Ställe, Silos, Jauchegruben usw.
-c.
-–
-–
-–
-–
 
 2
-
 Bei zusammengebauten Gebäuden oder Gebäudeteilen verschiedener
-Kategorien, welche keine separaten Brandabschnitte (mind. F60) bilden, gilt
-für alle Teile die höhere Prämienstufe.
-1) GS V D/1; Gesetz vom 2. Mai 1993 Art. 25 und 26
+Kategorien, welche keine separaten Brandabschnitte (mind. EI60) bilden, gilt
+für alle Teile der höhere Prämiensatz.
+3 Separat ausgewiesene Transportkosten für Gebäude ohne ordentliche
+Zufahrt werden zum entsprechenden Prämiensatz des versicherten Gebäudes verrechnet.
 
-7. 5. 2006 – 30/31
+1)
+
+V D/1/1
+
+1. 5. 2011– 35
 
 1
 
 V D/1/3
 
-Gebäudeversicherung – Prämientarif
+Gebäudeversicherung im Monopol – Prämientarif
 
 Art. 2
-Tarifermässigungen
-1 Für Gebäude oder Gebäudeteile, welche separate Brandabschnitte bilden
-und freiwillig mit einer von der KSV anerkannten automatischen Brandmelde- oder Löschanlage ausgerüstet sind, wird eine Tarifermässigung von
-30 Prozent gewährt.
-2 Für Gebäude der Kategorien a – d, welche innerhalb 101–250 m einen
-Hydranten aufweisen, gewährt die KSV eine Tarifermässigung von 10 Prozent.
-3 Tarifermässigungen können nur bis zum tiefsten gültigen Grundtarif vorgenommen werden.
-
+Tarifermässigung
+Für Gebäude oder Gebäudeteile, welche separate Brandabschnitte (EI60)
+bilden und freiwillig mit einer von der Glarnersach anerkannten automatischen Brandmelde- oder Löschanlage ausgerüstet sind, wird eine Tarifermässigung von 30 Prozent gewährt.
 Art. 3
-Tariferhöhungen
-1
-
-Ist der Brandschutz nicht oder nur ungenügend gewährleistet, wird ein
-Zuschlag von 50 –100 Prozent erhoben.
-2 Bei erhöhter Feuer- oder Elementarschadengefährdung kann ein Zuschlag
-von 50 –100 Prozent erhoben werden.
-Art. 4
-Risikobewertung
-Bei Gebäuden der Kategorie c mit einem Versicherungswert von über 4 Millionen Franken kann aufgrund der Risikobewertung der Fachstelle für
-Brandschutz und Feuerwehr der Tarif im Verhältnis zum Grundtarif berechnet werden.
-Art. 5
 Schutzwürdige Gebäude
 Gebäude, die mehrheitlich Wohnzwecken dienen und in einem Inventar
-gemäss Artikel 9 des Gesetzes über den Natur- und Heimatschutz1) enthalten sind, werden zum tiefsten Ansatz für Wohngebäude taxiert.
-Art. 6
-Bauzeitversicherung
-Die Prämienberechnung erfolgt auf dem durchschnittlichen Versicherungskapital für die gesamte Bauzeit.
-1) GS IV G/1/1
+gemäss Artikel 9 des Gesetzes über den Natur- und Heimatschutz enthalten
+sind, werden zum tiefsten Ansatz für Wohngebäude taxiert.
+Art. 4
+Prämienberechnung
+1
 
-2
-
-Gebäudeversicherung – Prämientarif
-
-V D/1/3
-
-Art. 7
-Transportkosten
-Für Gebäude ohne entsprechende Zufahrtsmöglichkeit sind die Transportkosten separat zu berechnen.
-Art. 8
-Minimalprämie
-Die Minimalprämie pro Prämienrechnung beträgt 30 Franken.
-Art. 9
-Inkrafttreten
-Dieser Prämientarif tritt auf den 1. Januar 1992 in Kraft und ersetzt denjenigen vom 13. März 1990.
-Änderungen des Prämientarifs:
-RR 14. Nov. 1994 (SBE 5. Bd. Heft 8 S. 458)
-(Art. 1 Abs. 1 Bst. a, b und c) in Kraft ab 1. Januar 1995
-RR 30. Okt. 1995 (SBE 6. Bd. Heft 2 S. 129)
-(Art. 1 Abs. 1 Bst. a, b, c und d) in Kraft ab 1. Januar 1996
-RR 4. Nov. 1996 (SBE 6. Bd. Heft 4 S. 344)
-Art. 1 Abs. 1 in Kraft ab 1. Januar 1997
+Für die Berechnung der Jahresprämie wird die aktuelle Versicherungssumme mit dem entsprechenden Prämiensatz multipliziert.
+2 Die Bauzeitprämie wird auf der durchschnittlichen Versicherungssumme
+für die gesamte Bauzeit erhoben.
+Art. 5
+Inkrafttreten und Aufhebung bisherigen Rechts
+Dieser Prämientarif tritt nach der Genehmigung durch den Regierungsrat
+auf den 1. Januar 2011 in Kraft und ersetzt den Prämientarif vom 22. Oktober 1991.
 
 Anhang zum Prämientarif
 Begriffsbestimmungen
 Bauart
 Die Bauart wird nach den Umfassungswänden des Gebäudes/Gebäudeteils
 bestimmt.
-Massiv:
-Wände aus:
+Massiv
+Wände aus
 – Mauerwerk aus natürlichen oder künstlichen Bausteinen
 – Beton
-– Holzfachwerk, ausgemauert und vollständig verputzt oder mit feuerhemmenden Bauteilen versehen
-– Stahl-, Beton-, Hetzerbinderkonstruktion mit feuerhemmenden oder nicht
-brennbaren Bauteilen versehen
-Anbauten und Wandbauteile aus übrigen Baustoffen bis 1/10 aller Umfassungswände werden toleriert.
-Nicht massiv:
-Übrige Bauarten
-1. 7. 1997– 22
+– Holzfachwerk, ausgemauert und vollständig verputzt
+oder mit feuerhemmenden Bauteilen versehen
+– Stahl-, Beton-, Hetzerbinderkonstruktion mit feuerhemmenden oder nicht brennbaren Bauteilen versehen
+Anbauten und Wandteile aus übrigen Baustoffen bis 1 ⁄ 10
+aller Umfassungswände werden toleriert.
+Nicht massiv
+übrige Bauarten
+2
 
-3
+Gebäudeversicherung im Monopol – Prämientarif
 
 V D/1/3
 
-Gebäudeversicherung – Prämientarif
+Gebäudekategorien
+Gemäss Artikel 1 werden die versicherten Gebäude wie folgt den Gebäudekategorien zugewiesen. Die Aufzählungen sind nicht abschliessend.
+Wohngebäude Einfamilienhaus; Mehrfamilienhaus, auch in Stockwerkeigentümergemeinschaft; Ferien- und Wochenendhaus,
+landwirtschaftliches Wohnhaus, alle Nebengebäude zu
+Wohngebäude, wie z. B. Garage, Gartenhaus und dergleichen.
+Landwirtschaft- Scheune; Stall; Silo; Remise; Kleintierstall; Gewächshaus;
+liche Gebäude Forsthaus; Alp- und Sennhütte; Bienenhaus; und dergleichen.
+Gewerbe
+Grundlage bildet die Brandrisikobewertung SIA Dokumentation 81. Der Tarif gilt sinngemäss für nicht genannte
+Gewerbebetriebe.
+GK3
+Verkaufsgeschäft, Elektro- und feinmechanische Werkstatt, Gärtnerei, Textilbetrieb, Arztpraxis, Bäckerei, Metallverarbeitungswerkstatt, separates Lager- und Ausstellungsgebäude/Gebäudeteil der Gefahrenklasse 2
+GK2
+Apotheke, Drogerie, Autogewerbe, Holzbearbeitungsbetrieb, Kunststoffbearbeitungsbetrieb, Malerwerkstatt,
+Tankstelle, separates Lager- und Ausstellungsgebäude/
+Gebäudeteil der Gefahrenklasse 1
+GK1
+Farbladen, Farbmischerei, Futter- und Getreidemühle,
+chemisches Laboratorium.
+Gastgewerbe
+Restaurant, Gasthof und Gaststätte, Beherbergungsbetrieb mit weniger als 30 Gästebetten, Pension, Lagerhaus
+und dergleichen.
+Übrige Gebäude Büro- und Verwaltungsgebäude; Schule und Heim; Vereinshaus; Kirche und Friedhofsbaute; Krankenhaus;
+Alters- und Pflegeheim; Kunst-, Kultur- und Sportgebäude; Truppenunterkunft; Feuerwehr- und Zivilschutzbaute; Bahnhof und bahnbetriebliche Baute; Ver- und
+Entsorgungsgebäude; Mehrzweckgebäude; Werkhof und
+dergleichen.
 
-Gefahrenklassen
-Gefahrenklasse 3:
-Verkaufsgeschäfte, Elektro- und feinmechanische Werkstätten, Gärtnereien,
-Gastgewerbe, Textilbetriebe, Arztpraxen, Bäckereien, Metallverarbeitungswerkstätten, separate Lager- und Ausstellungsgebäude/Gebäudeteile der
-Gefahrenklasse 2.
-Gefahrenklasse 2:
-Apotheken, Drogerien, Autogewerbe, Holzbearbeitungsbetriebe, Kunststoffbearbeitungsbetriebe, Malerwerkstätten, Tankstellen, separate Lager- und
-Ausstellungsgebäude/Gebäudeteile der Gefahrenklasse 1.
-Gefahrenklasse 1:
-Farbladen, Farbmischerei, Futter- und Getreidemühlen, chemische Laboratorien.
-Die Aufzählungen sind nicht abschliessend. Grundlage bildet die Brandrisikobewertung SIA Dokumentation 81. Der Tarif gilt sinngemäss für nichtgenannte Gewerbebetriebe.
-Öffentliche Gebäude
-Schulen, Kirchen, Heime, Spitäler, Verwaltungs- und Bürogebäude, Bahnhöfe, Kinos, Banken, Postgebäude, Theater, Museen, Galerien usw.
+1. 5. 2011– 35
 
-4
+3
