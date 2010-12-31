@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI)"
 short: "LAI"
 lang: "fr"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20090601-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-831.20
 Loi fédérale
 sur l’assurance-invalidité
+
+831.20
+
 (LAI)1
-du 19 juin 1959 (Etat le 1er juin 2009)
+du 19 juin 1959 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34quater de la constitution2,3
@@ -42,26 +44,27 @@ Les prestations prévues par la présente loi visent à:
 RO 1959 857
 1
 Abréviation introduite par le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS),
-en vigueur depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
+en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
 2
 [RS 1 3; RO 1973 429]. A la disposition mentionnée correspondent actuellement les
 art. 111 à 113 de la Constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
+1er janv. 2001 (RO 2000 2677; FF 1999 4601).
 4
 FF 1958 II 1161
 5
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 6
 RS 830.1
 7
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 8
 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
-1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 
 1
 
@@ -122,17 +125,16 @@ fixé à l’art. 8, al. 1, de la LAVS. Son art. 9bis est applicable par analogi
 
 Anciennement chap. 1a. Introduit par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la
 partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
-(RS 830.1).
+(RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 831.10
 Selon le ch. I de la LF du 9 oct. 1986, en vigueur depuis le 1er janv. 1988
-(RO 1987 447 455; FF 1985 I 21), les titres marginaux ont été remplacés par des titres
-médians dans la mesure où ils n’ont pas été modifiés ou abrogés.
+(RO 1987 447; FF 1985 I 21), les titres marginaux ont été remplacés par des titres médians dans la mesure où ils n’ont pas été modifiés ou abrogés.
 RS 831.10
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 RS 831.10
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
+1er janv. 2001 (RO 2000 2677; FF 1999 4601).
 
 831.20
 
@@ -176,6 +178,7 @@ médical d’incapacité de travail.
 18
 19
 20
+
 21
 22
 23
@@ -202,15 +205,16 @@ e.
 l’assureur d’indemnités journalières en cas de maladie au sens de l’art. 12 de
 la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)24;
 
-Actuellement 64 fr. (art. 6 de l’O 09 du 26 sept. 2008 – RS 831.108).
-Actuellement 128 fr. (art. 6 de l’O 09 du 26 sept. 2008 – RS 831.108).
+Actuellement 65 fr. (art. 6 de l’O 11 du 24 sept. 2010 – RS 831.108).
+Actuellement 130 fr. (art. 6 de l’O 11 du 24 sept. 2010 – RS 831.108).
 Introduit par le ch. 1 de l’annexe à la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
+1er janv. 2001 (RO 2000 2677; FF 1999 4601).
 RS 830.1
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 830.1
 RS 961.01
 RS 832.10
@@ -339,8 +343,10 @@ tions conformément aux dispositions ci-après. L’art. 39 est réservé.37
 29
 30
 31
+
 32
 33
+
 34
 35
 36
@@ -349,18 +355,20 @@ tions conformément aux dispositions ci-après. L’art. 39 est réservé.37
 RS 830.1
 RS 830.1
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Introduit par le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
+1er janv. 2001 (RO 2000 2677; FF 1999 4601).
 
 5
 
@@ -406,6 +414,7 @@ réduire la durée et l’étendue de l’incapacité de travail (art. 6 LPGA45)
 
 39
 40
+
 41
 42
 43
@@ -416,17 +425,18 @@ réduire la durée et l’étendue de l’incapacité de travail (art. 6 LPGA45)
 
 Introduit par le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS)
 (RO 1996 2466; FF 1990 II 1). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du
-23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2677 2681;
+23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2677;
 FF 1999 4601).Voir aussi l’al. 3 des disp. fin. 23 juin 2000, à la fin du présent texte.
 RS 830.1
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 830.1
 RS 832.10
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 830.1
 
 831.20
@@ -504,9 +514,9 @@ pour impotent ne peuvent être ni refusées, ni réduites.
 
 RS 832.10
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 830.1
 
 7
@@ -579,14 +589,14 @@ mesures de réadaptation pour autant:
 8
 
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 830.1
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 RS 830.1
 
 LAI
@@ -648,25 +658,26 @@ e.
 64
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
-1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Introduite par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Abrogée par le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Abrogée par le ch. I de la LF du 6 oct. 2006 (5e révision AI), avec effet au 1er janv. 2008
-(RO 2007 5129 5147; FF 2005 4215).
+(RO 2007 5129; FF 2005 4215).
 Introduit par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1). Abrogé par le ch. I de la LF du 6 oct. 2006
-(5e révision AI), avec effet au 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. I de la LF du 6 oct. 2006 (5e révision AI), avec effet au 1er janv. 2008
+(RO 2007 5129; FF 2005 4215).
 
 9
 
@@ -719,7 +730,7 @@ a.
 
 lors de la survenance de l’invalidité, leur père ou mère compte, s’il s’agit
 d’une personne étrangère, au moins une année entière de cotisations ou dix
-ans de résidence ininterrompue en Suisse et si
+ans de résidence ininterrompue en Suisse; et si
 
 b.
 
@@ -733,18 +744,18 @@ dans quelle mesure l’AI prend en charge les dépenses occasionnées à
 l’étranger par l’invalidité.71
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 831.10
 Abrogé par le ch. 1 de l’annexe à la LF du 23 juin 2000 (RO 2000 2677; FF 1999 4601).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 830.1
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
 
 831.20
 
@@ -818,14 +829,14 @@ tâches d’assistance au sens de l’art. 29septies LAVS77.
 77
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 830.1
 RS 831.10
 Nouvelle teneur selon le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS),
-en vigueur depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1). Voir aussi la let. e
-des disp. fin. mod. 24 juin 1977, à la fin du présent texte.
+en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1). Voir aussi la let. e des
+disp. fin. mod. 24 juin 1977, à la fin du présent texte.
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 831.10
 
 11
@@ -876,6 +887,7 @@ b.
 80
 81
 82
+
 83
 84
 
@@ -884,19 +896,20 @@ b.
 les médicaments ordonnés par le médecin.
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 RS 830.1
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1986, en vigueur depuis le 1er janv. 1988
-(RO 1987 447 455; FF 1985 I 21).
+(RO 1987 447; FF 1985 I 21).
 Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 831.20
 
@@ -951,11 +964,11 @@ montant, la durée ainsi que les modalités du versement.
 88
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 830.1
 
 13
@@ -1020,13 +1033,13 @@ réadapté a droit:
 14
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Introduit par le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 830.1
 
 831.20
@@ -1097,9 +1110,9 @@ prestation.
 95
 
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 
 15
 
@@ -1140,24 +1153,24 @@ sont plus remplies.102
 
 Abrogé par le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 97
 Abrogé par le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 98
 Abrogé par le ch. I de la LF du 21 mars 2003 (4e révision AI), avec effet le 1er janv. 2004
-(RO 2003 3837 3852; FF 2001 3045).
+(RO 2003 3837; FF 2001 3045).
 99
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 100 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 101 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 102 Introduit par le ch. II de la LF du 30 juin 1972 (RO 1972 2537; FF 1971 II 1057).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 
 16
 
@@ -1207,7 +1220,7 @@ assurés ont droit, et d’une prestation pour enfant.
 Pour les enfants qui font un apprentissage ou des études, le droit aux prestations est
 prolongé jusqu’à la fin de leur formation, mais au plus jusqu’à l’âge de 25 ans. Les
 enfants recueillis par l’assuré sont assimilés à ses propres enfants lorsqu’il assume
-gratuitement et durablement leur entretien et leur éducation. L’assuré n’a pas droit à
+
 103
 104
 105
@@ -1217,18 +1230,18 @@ gratuitement et durablement leur entretien et leur éducation. L’assuré n’a
 109
 
 Introduit par le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
-1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 RS 830.1
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 
 17
 
@@ -1236,6 +1249,7 @@ Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur dep
 
 Assurance-invalidité
 
+gratuitement et durablement leur entretien et leur éducation. L’assuré n’a pas droit à
 une prestation pour les enfants pour lesquels des allocations pour enfant ou des
 allocations de formation prévues par la loi sont déjà versées.110
 4 L’indemnité journalière est allouée au plus tôt le premier jour du mois qui suit le
@@ -1272,7 +1286,6 @@ invalide.116
 journalière fixée à l’art. 24, al. 1, pour l’assuré qui suit une formation professionnelle initiale, ainsi que pour l’assuré qui n’a pas encore atteint l’âge de 20 ans et n’a
 pas encore exercé d’activité lucrative. Le Conseil fédéral fixe le montant de
 l’indemnité de base.117
-
 110
 111
 112
@@ -1285,20 +1298,20 @@ l’indemnité de base.117
 18
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 831.10
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 
 831.20
 
@@ -1351,17 +1364,17 @@ arrondis au franc supérieur.
 RS 831.10
 Introduit par le ch. II de la LF du 18 déc. 1998 (RO 1999 1571; FF 1998 3013).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Introduits par le ch. II de la LF du 18 déc. 1998 (RO 1999 1571; FF 1998 3013). Abrogés
 par le ch. I de la LF du 21 mars 2003 (4e révision AI), avec effet le 1er janv. 2004
-(RO 2003 3837 3852; FF 2001 3045).
+(RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 RS 832.20
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Abrogé par le ch. I de la LF du 6 oct. 2006 (5e révision AI), avec effet au 1er janv. 2008
-(RO 2007 5129 5147; FF 2005 4215).
+(RO 2007 5129; FF 2005 4215).
 
 19
 
@@ -1426,19 +1439,19 @@ Art. 25ter 130
 
 Introduit par le ch. II al. 3 de la LF du 3 oct. 1975 (RO 1976 57; FF 1975 I 1209).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Introduits par le ch. II de la LF du 18 déc. 1998 (RO 1999 1571; FF 1998 3013).
 Abrogés par le ch. I de la LF du 21 mars 2003 (4e révision AI), avec effet le
-1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 RS 836.1
 Introduit par le ch. 4 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents
-(RS 832.20). Abrogé par le ch. I de la LF du 21 mars 2003 (4e révision AI), avec effet le
-1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+(RO 1982 1676; FF 1976 III 143). Abrogé par le ch. I de la LF du 21 mars 2003
+(4e révision AI), avec effet le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Introduit par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21). Abrogé
 par le ch. I de la LF du 21 mars 2003 (4e révision AI), avec effet le 1er janv. 2004
-(RO 2003 3837 3852; FF 2001 3045).
+(RO 2003 3837; FF 2001 3045).
 
 831.20
 
@@ -1493,15 +1506,15 @@ de moyens auxiliaires, afin de régler leur collaboration avec les organes de l�
 135
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Introduit par le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 
 21
 
@@ -1561,14 +1574,14 @@ pas être rétablie, maintenue ou améliorée par des mesures de réadaptation
 raisonnablement exigibles;
 
 Abrogé par le ch. I de la LF du 21 mars 2003 (4e révision AI), avec effet le 1er janv. 2004
-(RO 2003 3837 3852; FF 2001 3045).
+(RO 2003 3837; FF 2001 3045).
 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
-1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Anciennement let. C.
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 
 LAI
 
@@ -1637,10 +1650,10 @@ indemnité journalière au sens de l’art. 22.
 
 RS 830.1
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 143 RS 830.1
 144 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 145 RS 830.1
 
 23
@@ -1685,8 +1698,8 @@ rente d’orphelin de l’assurance-vieillesse et survivants.
 3 Les enfants recueillis après la survenance de l’invalidité n’ont pas droit à la rente,
 
 sauf s’il s’agit des enfants de l’autre conjoint.153
-
 146
+
 147
 
 148
@@ -1699,21 +1712,23 @@ sauf s’il s’agit des enfants de l’autre conjoint.153
 24
 
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Abrogé par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1). Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006
-(5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+assurances sociales (RO 2002 3371; FF 1991 II 888, 1995 V 897). Nouvelle teneur selon
+le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008
+(RO 2007 5129; FF 2005 4215).
 RS 830.1
 Abrogés par le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS)
 (RO 1996 2466; FF 1990 II 1).
 Abrogé par le ch. I de la LF du 21 mars 2003 (4e révision AI), avec effet le 1er janv. 2004
-(RO 2003 3837 3852; FF 2001 3045).
+(RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. II de la LF du 30 juin 1972, en vigueur depuis le
 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
 Abrogé par le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS)
 (RO 1996 2466; FF 1990 II 1).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS),
-en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 
 831.20
 
@@ -1760,6 +1775,7 @@ moins à 1331/3 % du montant minimum de la rente complète correspondante.163
 
 154
 155
+
 156
 157
 158
@@ -1771,19 +1787,20 @@ moins à 1331/3 % du montant minimum de la rente complète correspondante.163
 
 RS 830.1
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 888, 1995 V 897).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 831.10
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Abrogé par le ch. I de la LF du 6 oct. 2006 (5e révision AI), avec effet au 1er janv. 2008
-(RO 2007 5129 5147; FF 2005 4215).
+(RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS),
-en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 RS 831.10
 Introduit par le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS),
-en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 Introduit par le ch. II de la LF du 30 juin 1972 (RO 1972 2537; FF 1971 II 1057).
 Nouvelle teneur selon le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS),
 en vigueur depuis le 1er janv. 1980 (RO 1978 391, 1979 1365 art. 1er ; FF 1976 III 1).
@@ -1848,24 +1865,24 @@ dispositions de la LAVS174.175
 Nouvelle teneur selon le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS),
 en vigueur depuis le 1er janv. 1980 (RO 1978 391, 1979 1365 art. 1er ; FF 1976 III 1).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 RS 831.10
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS),
-en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 Introduit par le ch. II de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973
 (RO 1972 2537; FF 1971 II 1057).
 RS 830.1
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS),
 en vigueur depuis le 1er janv. 1980 (RO 1978 391, 1979 1365 art. 1er ; FF 1976 III 1).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 831.10
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS),
-en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 
 831.20
 
@@ -1904,12 +1921,12 @@ Droit
 
 tuelle (art. 13 LPGA) en Suisse ont droit à une allocation pour impotent. L’art. 42bis
 est réservé.
-2 L’impotence peut être grave, moyenne ou faible.
 176
 177
 178
 179
 180
+
 181
 182
 183
@@ -1919,20 +1936,21 @@ est réservé.
 Abrogé par le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS)
 (RO 1996 2466; FF 1990 II 1).
 Introduit par le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
+(RO 1968 29; FF 1967 I 677).
 Nouvelle teneur selon le ch. II de la LF du 30 juin 1972, en vigueur depuis le
 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
 RS 830.1
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS),
-en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
+en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 Abrogé par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 RS 830.1
 
 27
@@ -1941,6 +1959,7 @@ RS 830.1
 
 Assurance-invalidité
 
+2 L’impotence peut être grave, moyenne ou faible.
 3 Est aussi considérée comme impotente la personne vivant chez elle qui, en raison
 
 d’une atteinte à sa santé, a durablement besoin d’un accompagnement lui permettant
@@ -1983,10 +2002,8 @@ plissent les conditions prévues à l’art. 9, al. 3.
 naissance dès qu’il existe une impotence d’une durée probable de plus de douze
 mois.
 4 Les mineurs n’ont droit à l’allocation pour impotent que pour les jours qu’ils ne
-
 passent pas dans un établissement pour l’exécution de mesures de réadaptation au
-sens de l’art. 8, al. 3, ou, en dérogation à l’art. 67, al. 2, LPGA, pour les jours qu’ils
-ne passent pas dans un établissement hospitalier aux frais de l’assurance sociale.190
+
 186
 187
 188
@@ -1994,10 +2011,8 @@ ne passent pas dans un établissement hospitalier aux frais de l’assurance soc
 RS 831.10
 Actuellement «par l’art. 28 al. 1 let. b»
 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
-1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 189 RS 830.1
-190 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
 
 28
 
@@ -2005,6 +2020,8 @@ le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
 
 LAI
 
+sens de l’art. 8, al. 3, ou, en dérogation à l’art. 67, al. 2, LPGA, pour les jours qu’ils
+ne passent pas dans un établissement hospitalier aux frais de l’assurance sociale.190
 5 Les mineurs n’ont pas droit à l’allocation pour impotent s’ils ont uniquement
 
 besoin d’un accompagnement pour faire face aux nécessités de la vie.
@@ -2035,6 +2052,21 @@ lorsque le besoin de soins découlant de l’invalidité est de 8 heures par jou
 et à 20 % de ce montant maximum lorsque le besoin est de 4 heures par jour au
 moins. Le supplément est calculé par jour. Le Conseil fédéral règle les modalités.
 
+190
+
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+191 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
+1er janv. 2004 (RO 2003 3837; FF 2001 3045).
+192 RS 831.10
+193 Actuellement «art. 42, al. 5».
+
+29
+
+831.20
+
+Assurance-invalidité
+
 F. Cumul de prestations194
 Art. 43195
 
@@ -2044,34 +2076,6 @@ Prestations de l’assurance-vieillesse et survivants et de l’assuranceinvalid
 
 de l’assurance-vieillesse et survivants et à une rente de l’assurance-invalidité, ils
 bénéficieront d’une rente d’invalidité entière. La rente la plus élevée leur sera versée.197
-
-191
-192
-193
-194
-195
-196
-197
-
-Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
-1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
-RS 831.10
-Actuellement «art. 42, al. 5».
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
-(RO 1968 29 42; FF 1967 I 677).
-Nouvelle teneur selon le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS),
-en vigueur depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS),
-en vigueur depuis le 1er janv. 1997 (RO 1996 2466 2490; FF 1990 II 1).
-
-29
-
-831.20
-
-Assurance-invalidité
-
 2 Si les conditions dont dépend l’octroi d’indemnités journalières de l’assurance-
 
 invalidité sont remplies ou que cette assurance prenne en charge, de façon prépondérante ou complète, les frais de nourriture et de logement pendant la réadaptation,
@@ -2091,39 +2095,44 @@ l’assurance militaire ont droit à une indemnité journalière de l’assuranc
 Art. 45201
 Art. 45bis 202
 
-G.203 Dispositions diverses
-Art. 46204
-
+194
+195
+196
+197
 198
 199
 200
 201
 202
 
-203
-204
-
 30
 
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er janv. 1968
+(RO 1968 29; FF 1967 I 677).
+Nouvelle teneur selon le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS),
+en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 7 oct. 1994 (10e révision de l’AVS),
+en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 Introduit par le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
-le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
+le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
 Introduit par le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur depuis
-le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
+le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Abrogé par le ch. 4 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents
-(RS 832.20).
+(RO 1982 1676; FF 1976 III 143).
 Introduit par le ch. I de la LF du 5 oct. 1967 (RO 1968 29; FF 1967 I 677). Abrogé par le
 ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des assurances
-sociales (RS 830.1).
-Anciennement let. F.
-Abrogé par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
+sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 
 831.20
 
 LAI
 
+G.203 Dispositions diverses
+Art. 46204
 Art. 47205
 
 Paiement des indemnités journalières et des rentes
@@ -2157,14 +2166,10 @@ Mise en œuvre des mesures de réadaptation
 L’office AI décide de mettre en œuvre ou non des mesures de réadaptation (art. 28,
 al. 1, let. a), douze mois au plus tard après que l’assuré a fait valoir son droit aux
 prestations selon l’art. 29, al. 1, LPGA211.
-Art. 50212
-
-Exécution forcée et compensation
-
-1 Le droit à la rente est soustrait à l’exécution forcée.
-2 La compensation est régie par l’art. 20, al. 2, LAVS213.
-
+203
+204
 205
+
 206
 207
 
@@ -2173,31 +2178,38 @@ Exécution forcée et compensation
 210
 
 211
-212
-213
 
+Anciennement let. F.
+Abrogé par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 888, 1995 V 897).
 RS 830.1
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er
 janv. 2008
-(RO 2007 5129 5147; FF 2005 4215).
+(RO 2007 5129; FF 2005 4215).
 RS 830.1
 Abrogé par le ch. I de la LF du 6 oct. 2006 (5e révision AI), avec effet au 1er janv. 2008
-(RO 2007 5129 5147; FF 2005 4215).
+(RO 2007 5129; FF 2005 4215).
 Abrogé par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1). Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006
-(5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 830.1
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 831.10
 
 31
 
 831.20
 
 Assurance-invalidité
+
+Art. 50212
+
+Exécution forcée et compensation
+
+1 Le droit à la rente est soustrait à l’exécution forcée.
+2 La compensation est régie par l’art. 20, al. 2, LAVS213.
 
 Art. 51
 
@@ -2222,6 +2234,18 @@ de l’AVS et sous la surveillance de la Confédération (art. 76 LPGA217).
 2 Le Conseil fédéral peut déléguer à l’office des tâches d’exécution dans les domai-
 
 nes suivants:
+
+212
+
+213
+214
+
+215
+216
+217
+
+32
+
 a.
 
 collaboration et tarifs (art. 27);
@@ -2242,6 +2266,23 @@ e.
 
 encouragement de l’aide aux invalides (art. 73 à 75).
 
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+RS 831.10
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. I de la LF du 21 mars 2003 (4e révision AI), avec effet le 1er janv. 2004
+(RO 2003 3837; FF 2001 3045).
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+RS 830.1
+
+831.20
+
+LAI
+
 A. Les offices AI218
 Art. 54219
 
@@ -2254,31 +2295,6 @@ conclut des conventions avec les cantons.
 
 droit public doté de la personnalité juridique. Plusieurs cantons peuvent conclure
 ensemble une convention pour instituer un office AI commun ou pour déléguer à un
-214
-215
-216
-217
-218
-219
-
-32
-
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. I de la LF du 21 mars 2003 (4e révision AI), avec effet le 1er janv. 2004
-(RO 2003 3837 3852; FF 2001 3045).
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-RS 830.1
-Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
-depuis le 1er janv. 1992 (RO 1991 2377 2381; FF 1988 II 1293).
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-
-831.20
-
-LAI
-
 autre office AI certaines des tâches énumérées à l’art. 57. Les actes législatifs cantonaux ou les accords intercantonaux règlent notamment l’organisation interne des
 offices AI.
 3 Si dans un canton aucune convention ne peut être conclue, le Conseil fédéral peut
@@ -2305,17 +2321,39 @@ Art. 56223
 Office AI de la Confédération
 
 Le Conseil fédéral institue un office AI pour les assurés résidant à l’étranger.
+
+218
+219
+220
+221
+222
+
+223
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
+depuis le 1er janv. 1992 (RO 1991 2377; FF 1988 II 1293).
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
+depuis le 1er janv. 1992 (RO 1991 2377; FF 1988 II 1293).
+RS 830.1
+Introduit par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181
+888, 1994 V 897, 1999 4168.
+Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
+depuis le 1er janv. 1992 (RO 1991 2377; FF 1988 II 1293).
+
+33
+
+831.20
+
+Assurance-invalidité
+
 Art. 57224
 
 Attributions
 
 1 Les attributions des offices AI sont notamment les suivantes:
-
-220
-221
-222
-223
-224
 
 a.
 
@@ -2341,22 +2379,6 @@ l’assuré le suivi nécessaire durant la mise en œuvre des mesures;
 f.
 
 évaluer l’invalidité et l’impotence;
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
-depuis le 1er janv. 1992 (RO 1991 2377 2381; FF 1988 II 1293).
-RS 830.1
-Introduit par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
-depuis le 1er janv. 1992 (RO 1991 2377 2381; FF 1988 II 1293).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
-depuis le 1er janv. 1992 (RO 1991 2377 2381; FF 1988 II 1293).
-
-33
-
-831.20
-
-Assurance-invalidité
 
 g.
 
@@ -2388,6 +2410,36 @@ Octroi de prestations sans décision
 Le Conseil fédéral peut prescrire, en dérogation à l’art. 49, al. 1, LPGA230, que la
 procédure simplifiée prévue à l’art. 51 LPGA s’applique aussi à certaines prestations
 importantes.
+
+224
+225
+226
+227
+228
+229
+
+230
+
+34
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
+depuis le 1er janv. 1992 (RO 1991 2377; FF 1988 II 1293).
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
+(RO 2006 2003; FF 2005 2899).
+RS 830.1
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+RS 830.1
+
+831.20
+
+LAI
+
 Art. 59231
 
 Organisation et procédure, services médicaux régionaux232
@@ -2398,44 +2450,9 @@ l’art. 57 seront exécutées avec compétence et efficacité dans le respect d
 2 Les offices AI mettent en place des services médicaux régionaux interdisciplinai-
 
 res. Le Conseil fédéral délimite les régions après avoir consulté les cantons.234
+2bis Les services médicaux régionaux sont à la disposition des offices AI pour éva-
 
-225
-226
-227
-228
-229
-230
-231
-232
-233
-234
-
-34
-
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
-(RO 2006 2003 2006; FF 2005 2899).
-RS 830.1
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
-depuis le 1er janv. 1992 (RO 1991 2377 2381; FF 1988 II 1293).
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-
-831.20
-
-LAI
-
-2bis Les services médicaux régionaux sont à la disposition des offices AI pour évaluer les conditions médicales du droit aux prestations. Ils établissent les capacités
+luer les conditions médicales du droit aux prestations. Ils établissent les capacités
 fonctionnelles de l’assuré, déterminantes pour l’AI conformément à l’art. 6
 LPGA235, à exercer une activité lucrative ou à accomplir ses travaux habituels dans
 une mesure qui peut être raisonnablement exigée de lui. Ils sont indépendants dans
@@ -2457,6 +2474,48 @@ Responsabilité
 
 Les demandes en réparation selon l’art. 78 LPGA241 doivent être présentées à
 l’office AI, qui statue par décision.
+
+231
+232
+233
+234
+235
+236
+237
+238
+239
+240
+
+241
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
+depuis le 1er janv. 1992 (RO 1991 2377; FF 1988 II 1293).
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+RS 830.1
+Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
+1er janv. 2004 (RO 2003 3837; FF 2001 3045).
+Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+Introduit par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181
+888, 1994 V 897, 1999 4168).
+RS 830.1
+
+35
+
+831.20
+
+Assurance-invalidité
+
 Art. 59b242
 
 Révision des comptes
@@ -2466,38 +2525,6 @@ compensation compétentes pour les offices AI en vertu de l’art. 68, al. 1, LA
 examinée par des organes de révision externes, indépendants, spécialisés et reconnus
 par l’office. Celui-ci peut procéder lui-même aux révisions complémentaires nécessaires ou les faire exécuter par la Centrale de compensation ou par un organe de
 révision externe.
-
-235
-236
-237
-238
-239
-240
-241
-242
-243
-
-RS 830.1
-Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
-1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
-Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-Introduit par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-RS 831.10
-
-35
-
-831.20
-
-Assurance-invalidité
 
 B. Les caisses de compensation244
 Art. 60245
@@ -2523,8 +2550,9 @@ Art. 61251
 Collaboration
 
 Le Conseil fédéral règle la collaboration entre les offices AI et les organes de l’assurance-vieillesse et survivants.
-Art. 62 et 63252
 
+242
+243
 244
 
 245
@@ -2533,32 +2561,36 @@ Art. 62 et 63252
 248
 249
 250
+
 251
-252
 
 36
 
+Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+RS 831.10
 Anciennement avant l’art. 55. Nouvelle teneur selon le ch. I de la LF du 22 mars 1991
-(3e révision de l’AI), en vigueur depuis le 1er janv. 1992 (RO 1991 2377 2381;
+(3e révision de l’AI), en vigueur depuis le 1er janv. 1992 (RO 1991 2377;
 FF 1988 II 1293).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
-depuis le 1er janv. 1992 (RO 1991 2377 2381; FF 1988 II 1293).
+depuis le 1er janv. 1992 (RO 1991 2377; FF 1988 II 1293).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 831.10
 RS 830.1
 Introduit par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181
+888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991 (3e révision de l’AI), en vigueur
-depuis le 1er janv. 1992 (RO 1991 2377 2381; FF 1988 II 1293).
-Abrogé par le ch. I de la LF du 22 mars 1991 (3e révision de l’AI) (RO 1991 2377;
-FF 1988 II 1293).
+depuis le 1er janv. 1992 (RO 1991 2377; FF 1988 II 1293).
 
 831.20
 
 LAI
+
+Art. 62 et 63252
 
 C.253 La surveillance de la Confédération
 Art. 64254
@@ -2608,6 +2640,7 @@ compétente en matière d’assurance-invalidité dans les limites de l’art. 7
 LAVS258. Elle comprendra également des représentants des personnes handicapées
 et de l’aide aux invalides.
 
+252
 253
 254
 255
@@ -2615,14 +2648,16 @@ et de l’aide aux invalides.
 257
 258
 
+Abrogé par le ch. I de la LF du 22 mars 1991 (3e révision de l’AI) (RO 1991 2377;
+FF 1988 II 1293).
 Anciennement let. D.
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 831.10
 Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le
-1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1986, en vigueur depuis le 1er janv. 1988
-(RO 1987 447 455; FF 1985 I 21).
+(RO 1987 447; FF 1985 I 21).
 RS 831.10
 
 37
@@ -2690,12 +2725,12 @@ accéder par procédure d’appel à ce registre et à cette liste, pour les don
 
 Anciennement let. E.
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
 RS 831.10
 RS 830.1
 Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2685; FF 2000 219). Nouvelle
 teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
 RS 830.1
 RS 661
 RS 831.10
@@ -2770,14 +2805,14 @@ et par les cantons, les offices AI collaborent étroitement avec:
 269
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 270 Abrogé par le ch. 6 de l’annexe à la LF du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalides (RS 831.40). Nouvelle teneur selon le ch. I de la LF du
-21 mars 2003 (4e révision AI), en vigueur depuis le 1er janv. 2004 (RO 2003 3837 3852;
-FF 2001 3045).
+vieillesse, survivants et invalides (RO 1983 797; FF 1976 I 117). Nouvelle teneur selon le
+ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le 1er janv. 2004
+(RO 2003 3837; FF 2001 3045).
 271 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI) (RO 2003 3837;
 FF 2001 3045). Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 
 39
 
@@ -2904,30 +2939,31 @@ contestations portant sur l’octroi ou le refus de prestations de l’AI devant
 cantonal des assurances est soumise à des frais de justice. Le montant des frais est
 fixé en fonction de la charge liée à la procédure, indépendamment de la valeur
 litigieuse, et doit se situer entre 200 et 1000 francs.282
-
 276
 277
 
 278
+
 279
 280
 281
 282
 
 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
-1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI) (RO 2003 3837;
 FF 2001 3045). Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (5e révision AI),
-en vigueur depuis le 1er juillet 2007 (RO 2007 5129 5147; FF 2005 4215).
+en vigueur depuis le 1er juillet 2007 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 Nouvelle teneur selon le ch. IV 2 de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2007 (RO 2006 2003; FF 2005 2899).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er juillet 2006 (RO 2006 2003 2006; FF 2005 2899).
+1er juillet 2006 (RO 2006 2003; FF 2005 2899).
 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
-(RO 2006 2003 2006; FF 2005 2899).
+(RO 2006 2003; FF 2005 2899).
 
 41
 
@@ -2974,15 +3010,14 @@ RS 173.110
 Introduit par le ch. I de la LF du 21 mars 2003 (4e révision AI) (RO 2003 3837;
 FF 2001 3045). Nouvelle teneur selon le ch. II 40 de la LF du 20 mars 2008
 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008
-(RO 2008 3437 3452;
-FF 2007 5789).
+(RO 2008 3437; FF 2007 5789).
 RS 831.10
 Abrogé par le ch. I de la LF du 22 mars 1991 (3e révision de l’AI) (RO 1991 2377;
 FF 1988 II 1293).
 Abrogé par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21).
 Abrogé par le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641). Voir aussi les disp. trans. mod.
+1er janv. 2008 (RO 2007 5779; FF 2005 5641). Voir aussi les disp. trans. mod.
 6 oct. 2006, à la fin du présent texte.
 
 831.20
@@ -3047,25 +3082,26 @@ Art. 75bis 298
 
 Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Abrogée par le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Introduit par le ch. I de la LF du 9 oct. 1986, en vigueur depuis le 1er juillet 1987
-(RO 1987 447 455; FF 1985 I 21).
+(RO 1987 447; FF 1985 I 21).
 Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
-depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Introduit par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1). Abrogé par le ch. 108 de l’annexe à la loi du 17 juin 2005
-sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 108 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 43
 
@@ -3077,9 +3113,10 @@ III. …
 Art. 76299
 
 Troisième partie. Le financement
+Chapitre I Provenance des ressources300
 Art. 77
 
-Provenance des ressources
+Principe301
 
 1 Les prestations prévues par la présente loi sont couvertes par:
 
@@ -3087,165 +3124,160 @@ a.
 
 les cotisations des assurés et des employeurs, conformément aux art. 2 et 3;
 
-b.300 les contributions de la Confédération;
-bbis.301 les recettes qui résultent du relèvement, effectué pour l’assurance, des taux
+b.302 les contributions de la Confédération;
+bbis.303 les recettes qui résultent du relèvement, effectué pour l’assurance, des taux
 de la taxe sur la valeur ajoutée;
-c.302 les intérêts du fonds de compensation;
-d.303 les recettes provenant des actions récursoires contre le tiers responsable.
-2 L’allocation pour impotent est financée exclusivement par la Confédération.304
-
-Art. 78
-
-Contribution de la Confédération305
-
-1 La contribution de la Confédération s’élève à 37,7 % des dépenses annuelles de
-
-l’assurance; la contribution à l’allocation pour impotent visée à l’art. 77, al. 2, en est
-déduite.306
-2 L’art. 104 LAVS307 est applicable par analogie.
+c.304 les intérêts du Fonds de compensation de l’AI, conformément à la loi fédérale du 13 juin 2008 sur l’assainissement de l’assurance-invalidité305;
+d.306 les recettes provenant des actions récursoires contre le tiers responsable.
+2 L’allocation pour impotent est financée exclusivement par la Confédération.307
 
 299
 300
 
 301
+
 302
+
 303
 304
 
 305
-
 306
-
 307
 
 44
 
 Abrogé par le ch. 1 de l’annexe à la LF du 23 juin 2000 (RO 2000 2677; FF 1999 4601).
+Introduit par le ch. 1 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
+l’assurance-invalidité, en vigueur depuis le 1er janv. 2011 (RO 2010 3835;
+FF 2005 4377).
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
+l’assurance-invalidité, en vigueur depuis le 1er janv. 2011 (RO 2010 3835;
+FF 2005 4377).
 Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Introduite par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis le
-1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
-Introduite par le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS), en vigueur
-depuis le 1er janv. 1979 (RO 1978 391 418; FF 1976 III 1).
+1er janv. 2004 (RO 2003 3837; FF 2001 3045).
+Introduite par le ch. II 1 de la LF du 24 juin 1977 (9e révision de l’AVS) (RO 1978 391;
+FF 1976 III 1). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 13 juin 2008 sur
+l’assainissement de l’assurance-invalidité, en vigueur depuis le 1er janv. 2011
+(RO 2010 3835; FF 2005 4377).
+RS 831.27
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986
-(RO 1985 2002 2005; FF 1981 III 705).
+(RO 1985 2002; FF 1981 III 705).
 Abrogé par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21).
 Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. I 5 de la LF du 22 juin 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons,
-en vigueur depuis le 1er janv. 2008 (RO 2007 5953 5955; FF 2007 597). Voir aussi les
-disp. trans. mod. 6 oct. 2006, à la fin du présent texte.
-Nouvelle teneur selon le ch. I 5 de la LF du 22 juin 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons,
-en vigueur depuis le 1er janv. 2008 (RO 2007 5953 5955; FF 2007 597). Voir aussi les
-disp. trans. mod. 6 oct. 2006, à la fin du présent texte.
-RS 831.10
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 831.20
 
 LAI
 
-Art. 78bis308
-Art. 79
+Art. 78
+
+Contribution de la Confédération308
+
+1 La contribution de la Confédération s’élève à 37,7 % des dépenses annuelles de
+
+l’assurance; la contribution à l’allocation pour impotent visée à l’art. 77, al. 2, en est
+déduite.309
+2 L’art. 104 LAVS310 est applicable par analogie.
+3 La Confédération verse mensuellement sa contribution au Fonds de compensation
+
+de l’AI. 311
+Art. 78bis312
+
+Chapitre II Le Fonds de compensation de l’assurance-invalidité313
+Art. 79314
 
 Tenue des comptes
 
-1 Toutes les recettes prévues à l’art. 77 sont créditées au fonds de compensation
+1 Les recettes prévues à l’art. 77 sont créditées au Fonds de compensation de l’AI;
 
-prévu à l’art. 107 LAVS309; toutes les dépenses découlant des art. 4 à 51, 66 à 68 et
-74 à 76 de la présente loi ainsi que les dépenses liées au recours prévu aux art. 72 à
-75 LPGA310 sont débitées de ce fonds.311
-2 Les recettes et dépenses de l’assurance-invalidité feront l’objet d’un compte à
+les dépenses découlant des art. 4 à 51, 66 à 68quater et 73 à 75, ainsi que les dépenses
+liées au recours prévu aux art. 72 à 75 LPGA315 en sont débitées.
+2 Les recettes et les dépenses de l’AI doivent faire l’objet d’une comptabilité et d’un
 
-part.312
-Art. 80313
+bilan séparés.
+3 Les avoirs du Fonds de compensation de l’AI en liquidités et en placements ne
 
-Surveillance de l’équilibre financier
-
-Les dispositions de la LAVS314 relatives à la surveillance de l’équilibre financier
-sont applicables par analogie.
-
-Quatrième partie.315 Relation avec le droit européen
-Art. 80a316
-1 Sont
-
-également applicables aux personnes visées à l’art. 2 du règlement
-no 1408/71317 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
-tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+doivent pas, en principe, être inférieurs à 50 % des dépenses annuelles.
 
 308
 
 309
+
 310
 311
 
 312
+
 313
+
 314
+
 315
 
-316
-
-317
-
+Nouvelle teneur selon le ch. I 5 de la LF du 22 juin 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons,
+en vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597). Voir aussi les disp.
+trans. mod. 6 oct. 2006, à la fin du présent texte.
+Nouvelle teneur selon le ch. I 5 de la LF du 22 juin 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons,
+en vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597). Voir aussi les disp.
+trans. mod. 6 oct. 2006, à la fin du présent texte.
+RS 831.10
+Introduit par le ch. 1 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
+l’assurance-invalidité, en vigueur depuis le 1er janv. 2011 (RO 2010 3835;
+FF 2005 4377).
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986
 (RO 1985 2002; FF 1981 III 705). Abrogé par le ch. II 25 de la LF du 6 oct. 2006 sur la
 réforme de la péréquation financière et de la répartition des tâches entre la Confédération
-et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-RS 831.10
+et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Introduit par le ch. 1 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
+l’assurance-invalidité, en vigueur depuis le 1er janv. 2011 (RO 2010 3835;
+FF 2005 4377).
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
+l’assurance-invalidité, en vigueur depuis le 1er janv. 2011 (RO 2010 3835;
+FF 2005 4377).
 RS 830.1
-Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Voir aussi les disp. trans. mod. 6 oct. 2006, à la fin du présent texte.
-Nouvelle teneur selon le ch. I de la LF du 9 oct. 1986, en vigueur depuis le 1er janv. 1988
-(RO 1987 447 455; FF 1985 I 21).
-RS 831.10
-Introduite par le ch. I 5 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
-la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Nouvelle teneur selon l’art. 2 ch. 7 de l’AF du 17 déc. 2004 (extension de l’ac. sur
-la libre circulation des personnes aux nouveaux Etats membres de la CE et mesures
-d’accompagnement), en vigueur depuis le 1er avril 2006 (RO 2006 979 994;
-FF 2004 5523 6187).
-Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
-membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
-version en vigueur selon l’accord sur la libre circulation des personnes
-(RS 0.831.109.268.1) et la Convention AELE révisée.
 
 45
 
 831.20
+Art. 79a316
 
 Assurance-invalidité
 
-a.318 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+Administration
+
+Le Fonds de compensation de l’AI est administré par les mêmes organes que le
+Fonds de compensation de l’AVS. L’art. 110 LAVS317 est applicable par analogie.
+
+Chapitre III
+Art. 80319
+
+La surveillance de l’équilibre financier318
+… 320
+
+Les dispositions de la LAVS321 relatives à la surveillance de l’équilibre financier
+sont applicables par analogie.
+
+Quatrième partie.322 Relation avec le droit européen
+Art. 80a323
+1 Sont
+
+également applicables aux personnes visées à l’art. 2 du règlement
+no 1408/71324 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+a.325 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)319
-dans la version des protocoles du 26 octobre 2004320 et du 27 mai 2008321
-relatifs à l’extension de l’accord sur la libre circulation des personnes aux
-nouveaux Etats membres de la CE, son annexe II et les règlements
-nos 1408/71 et 574/72322 dans leur version adaptée;
-b.323 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange324 dans la version de l’Accord du 21 juin 2001 amendant la
-Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
-nos 1408/71 et 574/72 dans leur version adaptée.
-2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
+circulation des personnes (accord sur la libre circulation des personnes)326
+316
 
-de la Communauté européenne» figurent dans la présente loi, elles désignent les
-Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
-
-Cinquième partie.325 Dispositions finales et transitoires
-Art. 81326
-Art. 82327
-Art. 83
-1 …328
-2 …329
-
+317
 318
 
 319
@@ -3254,19 +3286,80 @@ Art. 83
 322
 
 323
+
 324
+
 325
+
 326
+
+46
+
+Introduit par le ch. 1 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
+l’assurance-invalidité, en vigueur depuis le 1er janv. 2011 (RO 2010 3835;
+FF 2005 4377).
+RS 831.10
+Introduit par le ch. 1 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
+l’assurance-invalidité, en vigueur depuis le 1er janv. 2011 (RO 2010 3835;
+FF 2005 4377).
+Nouvelle teneur selon le ch. I de la LF du 9 oct. 1986, en vigueur depuis le 1er janv. 1988
+(RO 1987 447; FF 1985 I 21).
+Abrogé par le ch. 1 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
+l’assurance-invalidité, avec effet au 1er janv. 2011 (RO 2010 3835; FF 2005 4377).
+RS 831.10
+Introduite par le ch. I 5 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
+la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
+Nouvelle teneur selon l’art. 2 ch. 7 de l’AF du 17 déc. 2004 (extension de l’ac. sur
+la libre circulation des personnes aux nouveaux Etats membres de la CE et mesures
+d’accompagnement), en vigueur depuis le 1er avril 2006 (RO 2006 979;
+FF 2004 5523 6187).
+Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
+membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
+version en vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.1) et la Convention AELE révisée.
+Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 13 juin 2008 (reconduction et extension de
+l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
+1er juin 2009 (RO 2009 2411; FF 2008 1927).
+RS 0.142.112.681
+
+831.20
+
+LAI
+
+dans la version des protocoles du 26 octobre 2004327 et du 27 mai 2008328
+relatifs à l’extension de l’accord sur la libre circulation des personnes aux
+nouveaux Etats membres de la CE, son annexe II et les règlements
+nos 1408/71 et 574/72329 dans leur version adaptée;
+b.330 la Convention du 4 janvier 1960 instituant l’Association européenne de
+libre-échange331 dans la version de l’Accord du 21 juin 2001 amendant la
+Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
+nos 1408/71 et 574/72 dans leur version adaptée.
+2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
+
+de la Communauté européenne» figurent dans la présente loi, elles désignent les
+Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
+
+Cinquième partie.332 Dispositions finales et transitoires
+Art. 81333
+Art. 82334
+Art. 83
+1 …335
+2 …336
+
 327
 328
 329
 
-46
+330
+331
+332
+333
+334
+335
+336
 
-Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 13 juin 2008 (reconduction et extension de
-l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
-1er juin 2009 (RO 2009 2411 2420; FF 2008 1927).
-RS 0.142.112.681
 RO 2006 995
 RS 0.142.112.681.1
 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
@@ -3279,17 +3372,19 @@ Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LPa
 RS 0.632.31
 Anciennement Quatrième partie.
 Abrogé par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Abrogé par le ch. II 40 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Abrogé par le ch. 14 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
 Abrogé par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21).
 
+47
+
 831.20
 
-LAI
+Assurance-invalidité
 
-Art. 84330
+Art. 84337
 Art. 85
 
 Disposition transitoire
@@ -3298,7 +3393,7 @@ Disposition transitoire
 
 eux aussi, aux prestations. L’invalidité sera réputée survenue au moment de l’entrée
 en vigueur de la loi.
-2 et 3 …331
+2 et 3 …338
 
 Art. 86
 
@@ -3308,45 +3403,40 @@ Entrée en vigueur et exécution
 
 autorisé à prendre toutes mesures propres à permettre l’institution rapide de l’assurance.
 2 Le Conseil fédéral est chargé de l’exécution de la présente loi; il édictera les dispositions nécessaires à cet effet. Il peut sous-déléguer à l’office la compétence
-d’édicter de telles dispositions.332
+d’édicter de telles dispositions.339
 
-Date de l’entrée en vigueur: 1er janvier 1960333
-Art. 27, al. 1 et 2, 53 à 59, 60, al. 2, 64, 66, 67, al. 1, 81, 84: 15 octobre 1959334
+Date de l’entrée en vigueur:340 1er janvier 1960
+Art. 27, al. 1 et 2, 53 à 59, 60, al. 2, 64, 66, 67, al. 1, 81, 84: 15 octobre 1959
 
-330
-331
-332
-333
-334
+337
 
 Abrogé par le ch. II 410 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
-Abrogé par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21).
-Phrase introduite par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis
-le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
-ACF du 28 sept. 1959 (RO 1959 883).
-ACF du 28 sept. 1959 (RO 1959 883).
+338 Abrogé par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21).
+339 Phrase introduite par le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur depuis
+le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
+340 ACF du 28 sept. 1959
 
-47
+48
 
 831.20
 
-Assurance-invalidité
+LAI
 
-Dispositions finales de la modification du 24 juin 1977335
+Dispositions finales de la modification du 24 juin 1977341
 (9e révision de l’AVS)
 a. …
-b. …336
+b. …342
 c. …
-d. …337
-e.338 Responsabilité de l’assurance et exercice du recours contre le tiers
+d. …343
+e.344 Responsabilité de l’assurance et exercice du recours contre le tiers
 responsable
-L’art. 11 LAI et les art. 72 à 75 LPGA339 s’appliquent aux cas dans lesquels
+L’art. 11 LAI et les art. 72 à 75 LPGA345 s’appliquent aux cas dans lesquels
 l’événement donnant lieu à réparation s’est produit après l’entrée en vigueur de la
 présente modification.
-f. …340
+f. …346
 
-Dispositions finales de la modification du 9 oct. 1986341
+Dispositions finales de la modification du 9 oct. 1986347
 (2e révision de l’AI)
 1 Dès l’entrée en vigueur de la présente loi, la nouvelle teneur de l’art. 28 est égale-
 
@@ -3357,38 +3447,40 @@ l’objet d’une révision (art. 41 LAI) dans l’année qui suit l’entrée e
 présente loi. Si la révision entraîne une évaluation du degré de l’invalidité à 331/3 %
 au moins, la rente continue à être versée à son ancien montant aussi longtemps que
 les conditions permettant d’admettre un cas pénible sont remplies.
-3 …342
+3 …348
 
-335
-336
-337
-338
-339
-340
 341
 342
+343
+344
 
-48
+345
+346
+347
+348
 
 RO 1978 391 ch. III 2; FF 1976 III 1
 Abrogée par le ch. II 40 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Abrogée par le ch. II 40 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 Abrogée par le ch. II 40 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 RO 1987 447 ch. III; FF 1985 I 21
 Abrogé par le ch. II 40 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+
+49
 
 831.20
 
-LAI
+Assurance-invalidité
 
-Dispositions finales de la modification du 22 mars 1991343
+Dispositions finales de la modification du 22 mars 1991349
 (3e révision de l’AI)
 1 Les cantons doivent réaliser la nouvelle organisation dans les trois ans qui suivent
 
@@ -3398,11 +3490,11 @@ l’entrée en vigueur de la présente loi.
 réorganisation seront soumis à l’approbation de la Confédération au plus tard deux
 ans à compter de l’entrée en vigueur de la présente loi.
 
-Dispositions finales de la modification du 7 octobre 1994344
+Dispositions finales de la modification du 7 octobre 1994350
 (10e révision de l’AVS)
 1 Les let. c, al. 1 à 9, f, al. 2, et g, al. 1, des dispositions transitoires relatives à
 
-LAVS345 sont applicables par analogie.
+LAVS351 sont applicables par analogie.
 2…
 3 L’art. 9, al. 3, s’applique également aux cas d’assurance survenus avant l’entrée en
 vigueur de la présente disposition. Cependant, le droit à des mesures de réadaptation
@@ -3411,30 +3503,32 @@ ne prend naissance qu’à son entrée en vigueur.
 
 cables par analogie.
 
-Dispositions finales de la modification du 23 juin 2000346
+Dispositions finales de la modification du 23 juin 2000352
 1 S’ils résident dans un Etat membre de la Communauté européenne, les ressortis-
 
 sants suisses qui sont soumis à l’assurance facultative au moment de l’entrée en
 vigueur de la présente loi peuvent le rester pendant six années consécutives au maximum à compter de l’entrée en vigueur de la présente loi. Ceux d’entre eux qui ont
 50 ans révolus au moment de l’entrée en vigueur de la présente loi peuvent rester
-assurés jusqu’à l’âge légal de la retraite.347
+assurés jusqu’à l’âge légal de la retraite.353
 2 S’ils résident dans un Etat non membre de la Communauté européenne, les ressor-
 
 tissants suisses qui sont soumis à l’assurance facultative au moment de l’entrée en
 vigueur de la présente loi peuvent le rester jusqu’à ce qu’ils ne remplissent plus les
-conditions d’assurance.348
+conditions d’assurance.354
 3 Les
 
 personnes qui, lors de la naissance du droit à la rente, sont soumises à
 l’assurance facultative ont également droit à une rente d’invalidité au cas où elles ne
 pourraient bénéficier d’une rente conformément à l’art. 6, al. 1bis.
 
-343
-344
-345
-346
-347
-348
+349
+350
+351
+352
+353
+354
+
+50
 
 RO 1991 2377 ch. III; FF 1988 II 1293
 RO 1996 2466 ch. II 2; FF 1990 II 1
@@ -3443,11 +3537,9 @@ RO 2000 2677 2681 annexe ch. 1; FF 1999 4601
 Entre en vigueur le 1er avril 2001.
 Entre en vigueur le 1er avril 2001.
 
-49
-
 831.20
 
-Assurance-invalidité
+LAI
 
 4 Les personnes qui n’avaient pas droit à la rente parce qu’elles n’étaient pas assu-
 
@@ -3460,11 +3552,11 @@ vivant à l’étranger continueront de l’être, après l’entrée en vigueur
 à concurrence du montant qu’ils recevaient jusqu’à présent, aussi longtemps qu’ils
 rempliront les conditions en matière de revenus.
 
-Dispositions finales de la modification du 14 décembre 2001349
+Dispositions finales de la modification du 14 décembre 2001355
 1 Si elles résident en Islande, au Liechtenstein ou en Norvège, les personnes qui sont
 
 soumises à l’assurance facultative au moment de l’entrée en vigueur de la loi fédérale relative aux dispositions concernant la libre circulation des personnes de
-l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange350 peuvent rester assurées pendant six années consécutives
+l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange356 peuvent rester assurées pendant six années consécutives
 au maximum à compter de l’entrée en vigueur de la modification du 14 décembre
 2001. Celles d’entre elles qui ont 50 ans révolus au moment de l’entrée en vigueur
 de ladite modification peuvent rester assurées jusqu’à l’âge légal de la retraite.
@@ -3474,7 +3566,7 @@ vivant en Islande, au Liechtenstein ou en Norvège continueront de l’être, ap
 l’entrée en vigueur de la modification du 14 décembre 2001, à concurrence du montant qu’ils recevaient jusqu’à présent, aussi longtemps qu’ils rempliront les conditions en matière de revenus.
 
 Dispositions finales de la modification du 21 mars 2003
-(4e révision de l’AI)351
+(4e révision de l’AI)357
 a. Relèvement des allocations pour impotent; transformation des contributions aux
 frais de soins spéciaux pour mineurs impotents et des contributions aux frais de
 soins à domicile en allocation pour impotent
@@ -3489,19 +3581,19 @@ vigueur de la présente modification. L’al. 4 est réservé.
 
 la nouvelle allocation pour impotent à compter de l’entrée en vigueur de la présente
 modification. Les al. 4 et 6 sont réservés.
-349
-350
-351
-
-50
+355
+356
+357
 
 RO 2002 685; FF 2001 4729
 RS 0.632.31
 RO 2003 3837 ch. II; FF 2001 3045
 
+51
+
 831.20
 
-LAI
+Assurance-invalidité
 
 4 Pour les assurés qui, en plus d’une contribution aux soins spéciaux pour mineurs
 
@@ -3553,18 +3645,18 @@ d. Garantie des droits acquis lors de la suppression des rentes pour cas pénibl
 vigueur, aux rentes d’invalidité allouées selon l’ancien droit. Sont réservés les al. 2
 et 3.
 
-51
+52
 
 831.20
 
-Assurance-invalidité
+LAI
 
 2 Si l’ayant droit à une rente n’a pas droit à une prestation complémentaire annuelle
 
 au cours du mois précédant l’entrée en vigueur de la présente modification, la demirente de l’assurance-invalidité continuera à être versée aussi longtemps que les conditions suivantes sont remplies:
 a.
 
-l’assuré invalide a son domicile et sa résidence habituelle (art. 13 LPGA352)
+l’assuré invalide a son domicile et sa résidence habituelle (art. 13 LPGA358)
 en Suisse; cette condition doit également être remplie par les proches pour
 lesquels une prestation est demandée;
 
@@ -3597,7 +3689,7 @@ droit est remplie.
 
 pour l’examen du cas pénible et le versement des rentes au sens de l’al. 2 et 3. Le
 Conseil fédéral règle les autres modalités de la procédure.
-e. …353
+e. …359
 f. Garantie des droits acquis pour les rentes entières en cours
 Les rentes entières en cours perçues au titre d’un taux d’invalidité égal ou supérieur
 à 662/3 % continuent d’être versées après l’entrée en vigueur de la présente modification à tous les rentiers qui, à ce moment là, auront atteint l’âge de 50 ans. Toutes
@@ -3605,21 +3697,21 @@ les autres rentes entières perçues au titre d’une invalidité inférieure à
 l’objet d’une révision dans le délai d’un an dès l’entrée en vigueur de la présente
 modification.
 
-352
-353
-
-52
+358
+359
 
 RS 830.1
 Abrogée par le ch. I de la LF du 6 oct. 2006 (5e révision AI), avec effet au 1er janv. 2008
-(RO 2007 5129 5147; FF 2005 4215).
+(RO 2007 5129; FF 2005 4215).
+
+53
 
 831.20
 
-LAI
+Assurance-invalidité
 
 Dispositions transitoires relatives à la modification du 16 décembre
-2005 (mesures de simplification de la procédure)354
+2005 (mesures de simplification de la procédure)360
 L’ancien droit s’applique:
 a.
 
@@ -3638,20 +3730,20 @@ en matière d’assurance-vieillesse, survivants et invalidité au moment de
 l’entrée en vigueur de la modification du 16 décembre 2005.
 
 Dispositions transitoires de la modification du 6 octobre 2006
-(5e révision de l’AI)355
+(5e révision de l’AI)361
 Garantie des droits acquis s’agissant des indemnités journalières versées pour
 des mesures de réadaptation en cours
 Les indemnités journalières versées selon l’ancien droit pour des mesures de réadaptation accordées selon l’ancien droit continueront d’être versées jusqu’à l’achèvement de ces mesures. Si d’autres mesures de réadaptation sont accordées immédiatement après l’achèvement des mesures de réadaptation accordées selon l’ancien
 droit, les indemnités journalières versées selon l’ancien droit continueront d’être
 versées jusqu’à l’achèvement de ces mesures supplémentaires.
 
-Dispositions transitoires de la modification du 6 octobre 2006356
+Dispositions transitoires de la modification du 6 octobre 2006362
 1 Si, avant l’expiration d’un délai de 25 ans à compter du dernier paiement de sub-
 
 ventions au sens de l’ancien art. 73, des établissements sont détournés de leurs buts
 ou transférés à un organisme responsable dont le caractère d’utilité publique n’est
 pas reconnu, les subventions doivent être remboursées au Fonds de compensation
-défini à l’art. 107 LAVS357, en faveur du compte de l’assurance-invalidité.
+défini à l’art. 107 LAVS363, en faveur du compte de l’assurance-invalidité.
 2 Le montant à rembourser est diminué de 4 % pour chaque année d’utilisation
 
 conforme à l’affectation prévue.
@@ -3659,21 +3751,21 @@ conforme à l’affectation prévue.
 
 moment où la subvention a été détournée de son but.
 
-354
-355
-356
-357
+360
+361
+362
+363
+
+54
 
 RO 2006 2003; FF 2005 2899
 RO 2007 5129; FF 2005 4215
 RO 2007 5779; FF 2005 5641
 RS 831.10
 
-53
+LAI
 
 831.20
-
-Assurance-invalidité
 
 4 Après l’entrée en vigueur de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), les paiements devant, en
 vertu de l’ancien droit, être effectués a posteriori à charge du compte spécial prévu à
@@ -3688,45 +3780,34 @@ francs en faveur du compte spécial;
 b.
 
 les cantons versent des contributions à fonds perdu d’un montant total de
-490 millions de francs en faveur du compte spécial.358
+490 millions de francs en faveur du compte spécial.364
 
 5 Les prestations financées conformément à l’al. 4, let. a, sont exclues de la contribution de la Confédération au sens de l’art. 78, al. 1. Les montants totaux au sens de
-l’al. 4, let. b, sont répartis entre les cantons selon la clé figurant en annexe.359
+l’al. 4, let. b, sont répartis entre les cantons selon la clé figurant en annexe.365
 
-358
+364
 
 Nouvelle teneur selon le ch. I 5 de la LF du 22 juin 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons,
-en vigueur depuis le 1er janv. 2008 (RO 2007 5953 5955; FF 2007 597).
-359 Introduit par le ch. I 5 de la LF du 22 juin 2007 sur la réforme de la péréquation financière
+en vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597).
+365 Introduit par le ch. I 5 de la LF du 22 juin 2007 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le
-1er janv. 2008 (RO 2007 5953 5955; FF 2007 597).
+1er janv. 2008 (RO 2007 5953; FF 2007 597).
 
-54
+55
 
 831.20
 
-LAI
+Assurance-invalidité
 
-Annexe360
+Annexe366
 
 Répartition des prestations des cantons
 Prestations 2005 selon le décompte définitif des montants versés par les cantons à
 l’AI pour 2005 en millions de francs.
 Capacité financière au sens de l’ordonnance du 9 novembre 2005 fixant la capacité
-financière des cantons pour les années 2006 et 2007361.
+financière des cantons pour les années 2006 et 2007367.
 Calcul de la clé de répartition
-Répartition
-en %
-
-Prestations
-des cantons
-
-Prestations de
-l’AI en 2005
-(en millions
-de francs)
-
 Capacité
 financière
 2006/2007
@@ -3947,19 +4028,24 @@ Total
 
 490 000 000
 
-(en francs)
+366
 
-360
+Répartition
+en %
+
+Prestations
+des cantons
+
+Prestations de
+l’AI en 2005
+(en millions
+de francs)
+
+(en francs)
 
 Introduite par le ch. II de la LF du 22 juin 2007 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le
-1er janv. 2008 (RO 2007 5953 5955; FF 2007 597).
-361 RS 613.11
-
-55
-
-831.20
+1er janv. 2008 (RO 2007 5953; FF 2007 597).
+367 RS 613.11
 
 56
-
-Assurance-invalidité
