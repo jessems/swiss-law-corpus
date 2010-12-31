@@ -3,137 +3,146 @@ jurisdiction: "FR"
 number: "412.2.13"
 title: "Verordnung über die Aufnahme in die Grundausbildung der Pädagogischen Hochschule Freiburg"
 lang: "fr"
-version: "2008-02-01"
-source: "https://www.lexfind.ch/tolv/22280/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5083"
 format: "pdf"
 ---
 
 412.2.13
 Ordonnance
-du 22 janvier 2008
+du 17 mai 2011
 
 concernant l’admission en formation initiale à la Haute
 Ecole pédagogique fribourgeoise
 
 Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 4 octobre 1999 sur la Haute Ecole pédagogique (LHEP) ;
+Vu l’article 10 de la loi du 4 octobre 1999 sur la Haute Ecole pédagogique
+(LHEP) ;
 Vu le règlement du 10 juin 1999 de la Conférence suisse des directeurs
 cantonaux de l’instruction publique (CDIP) concernant la reconnaissance
-des diplômes de hautes écoles pour les enseignantes et enseignants des
+des diplômes de hautes écoles pour les enseignants et enseignantes des
 degrés préscolaire et primaire ;
 Vu le règlement du 4 mars 2004 de la Conférence suisse des directeurs
 cantonaux de l’instruction publique (CDIP) concernant la reconnaissance
 des certificats de maturité professionnelle pour l’admission dans les hautes
-écoles universitaires (Règlement Passerelle) ;
+écoles universitaires (règlement Passerelle) ;
 Considérant :
 Conformément à l’article 10 de la loi du 4 octobre 1999 sur la Haute Ecole
-pédagogique, les personnes candidates à la formation initiale sont
-astreintes à une procédure d’admission. Le Conseil d’Etat a, le 16 avril
-2002, adopté une ordonnance concernant l’admission en formation initiale
-à la Haute Ecole pédagogique fribourgeoise (HEP FR).
-L’expérience a démontré que l’entretien avec les candidats et candidates en
-vue de la vérification de leurs aptitudes aux études pédagogiques (art. 2 al.
-1 et art. 5 al. 1) engendrait de nombreuses difficultés et que la procédure
-ainsi mise en place était très lourde et finalement peu sélective. Il est dès
-lors proposé de renoncer à cet entretien et de sélectionner les candidats et
-candidates sur la base des deux autres critères uniquement (art. 7).
-Un nombre important d’étudiants et étudiantes, pour des motifs divers,
-renoncent à la profession d’enseignant après la première année. Dès lors,
-l’introduction d'une « entrée en formation » afin de sensibiliser les
-étudiants et étudiantes au métier d’enseignant a été jugée préférable.
-Sur la proposition de la Direction de l’instruction publique, de la culture et
-du sport,
+pédagogique, les personnes candidates à la formation initiale sont astreintes
+à une procédure d’admission. Le Conseil d’Etat a, le 22 janvier 2008,
+adopté une ordonnance concernant l’admission en formation initiale à la
+Haute Ecole pédagogique fribourgeoise (HEP FR).
+Dès la rentrée académique 2010, le cours préparatoire de la Haute Ecole
+pédagogique a disparu au profit de la maturité spécialisée, orientation
+pédagogie, dont la formation est dispensée dans une Ecole de culture
+générale du canton, et d’un examen d’admission pour les candidats et
+candidates titulaires de diplômes ne donnant pas accès direct à la procédure
+d’admission à la HEP FR (art. 5). Ainsi, il convient que les conditions
+d’admission soient adaptées à cet état de fait et que les dispositions
+relatives au cours préparatoire soient abrogées.
+En outre, les conditions d’admission spécifiques (art. 6), comme la
+production d’un travail écrit en langue 1 sur une thématique liée à l’école
+et/ou à la profession d’enseignant ou d’enseignante ou encore les résultats
+scolaires en langue 2, ne seront appliquées que si une procédure de
+sélection doit avoir lieu en raison d’un dépassement de la capacité d’accueil
 1
 
 Haute Ecole pédagogique, admission en formation initiale – O
 
 412.2.13
 
+fixée par le Conseil d’Etat. En revanche, le niveau C1 en langue 2 est exigé
+à la fin de la première année de formation à la HEP FR.
+Sur la proposition de la Direction de l’instruction publique, de la culture et
+du sport,
+
 Arrête :
 Art. 1
 But
-La présente ordonnance fixe les dispositions régissant les conditions
-d’admissibilité et d’admission à la formation initiale à la Haute Ecole
-pédagogique fribourgeoise (ci-après : HEP FR).
+La présente ordonnance fixe les dispositions régissant les conditions et la
+procédure d’admission en formation initiale de la Haute Ecole pédagogique
+fribourgeoise (ci-après : HEP FR).
 Art. 2
-Principe
-1 Les personnes candidates à la formation initiale doivent suivre une
-procédure d’admission qui vise à vérifier les conditions formelles et leur
-motivation.
+
+Principes
+
+1 Les personnes candidates à la formation initiale doivent se soumettre à
+
+une procédure d’admission qui vise à vérifier les conditions d’admission
+générales et formelles liées au dossier ainsi que les conditions d’admission
+spécifiques.
 2 La procédure d’admission est organisée une fois par année.
-3 Un cours préparatoire à la HEP FR est organisé pour les personnes
-candidates non titulaires des certificats ou diplômes mentionnés à l’article
-4 al. 1 de la présente ordonnance. La Direction de l’instruction publique,
-de la culture et du sport (ci-après : la Direction) émet des directives
-concernant l’organisation, le contenu et l’évaluation du cours préparatoire.
-4 En cas de refus d’admission, la personne candidate ne peut se représenter
+3 En cas de refus d’admission, la personne candidate ne peut se représenter
 qu’une fois à la procédure d’admission à la formation initiale.
 Art. 3
+
 Organisation
-1 L’admission à la formation initiale est décidée par la commission
-d’admission à la formation initiale à la HEP FR (ci-après : la commission
+
+1
+
+L’admission en formation initiale est décidée par la commission
+d’admission en formation initiale de la HEP FR (ci-après : la commission
 d’admission).
 2 La commission d’admission se compose du doyen ou de la doyenne de la
 formation initiale de chaque section linguistique, de deux professeur-e-s
-issus de chaque section linguistique ainsi que d’un expert ou une experte
-externe, désigné-e par le recteur ou la rectrice de la HEP FR pour une
-durée de quatre ans.
+issus de chaque section linguistique ainsi que d’un expert ou d’une experte
+externe désigné-e par le recteur ou la rectrice de la HEP FR pour une durée
+de quatre ans.
 3 La commission d’admission est présidée alternativement par le doyen ou
 la doyenne de la formation initiale de chaque section linguistique.
-4 La commission d’admission :
-a) veille à la bonne organisation de la procédure d’admission ;
-b) décide des admissions ainsi que des admissions conditionnelles.
+4 La commission d’admission veille à la bonne organisation de la procédure
+d’admission.
 Art. 4
 
-Admissibilité
+Conditions d’admission générales
+a) Voie d’accès sans examen
+1 Sont admissibles en formation initiale à la HEP FR sans examen
+d’admission :
 
-1 Sont admissibles à la formation initiale à la HEP FR :
-
-a) les personnes titulaires d’un certificat fédéral de maturité gymnasiale ;
 2
 
 Haute Ecole pédagogique, admission en formation initiale – O
 
 412.2.13
 
+a) les personnes titulaires d’une maturité gymnasiale fédérale ou
+cantonale, reconnue sur le plan suisse ;
 b) les personnes titulaires d’un diplôme d’enseignement reconnu par la
 CDIP ;
 c) les personnes titulaires d’un titre de haute école spécialisée ;
-d) les personnes titulaires d’un certificat général de maturité
-professionnelle ayant réussi l’examen complémentaire défini dans le
-Règlement Passerelle.
-2 Sont également admissibles à la formation initiale à la HEP FR :
-a) les personnes titulaires du certificat délivré au terme du cours
-préparatoire à la HEP FR ;
-b) les personnes titulaires d’une maturité spécialisée, orientation
-pédagogie, reconnue ;
-c) les personnes ayant réussi un cours préparatoire ou un examen
-complémentaire permettant l’admission à une formation initiale
-d’enseignant ou enseignante aux degrés préscolaire et primaire dans
-une autre haute école pédagogique reconnue.
-3 Sont admissibles au cours préparatoire à la HEP FR les personnes qui ont
-obtenu, au terme d’une formation d’une durée d’au moins trois ans, l’un
-des diplômes ou certificats suivants :
-– certificat d’une école de culture générale (ECG) reconnue ;
-– diplôme d’une école de degré diplôme (EDD) reconnue ;
-– diplôme d’une école supérieure de commerce (ESC) reconnue ;
-– certificat fédéral de maturité professionnelle ;
-– diplôme obtenu après une formation professionnelle reconnue et suivie
-d’au moins trois années d’expérience professionnelle.
-4 Ne sont pas admissibles les personnes ayant subi un échec définitif dans
-une autre institution tertiaire de formation d’enseignant ou enseignante.
+d) les personnes titulaires d’un certificat de maturité professionnelle ayant
+réussi l’examen complémentaire défini dans l’ordonnance fédérale du 19
+décembre 2003 relative à la reconnaissance des certificats de maturité
+professionnelle pour l’admission aux hautes écoles universitaires ;
+e) les personnes titulaires d’une maturité spécialisée, orientation
+pédagogie, reconnue par la CDIP ;
+f) les titulaires de titres étrangers d’études secondaires de formation
+générale, reconnus comme admissibles à l’Université de Fribourg sur la
+base de l’évaluation annuelle des certificats étrangers de fin d’études
+établie par la Conférence des recteurs des universités suisses (CRUS) et
+des recommandations du 7 septembre 2007 de la CRUS relatives à
+l’évaluation des diplômes d’études secondaires supérieures étrangers.
+2 Sont réservées les conditions d’admission spécifiques prévues à l’article 6.
+3 Ne sont pas admissibles en formation initiale à la HEP FR les personnes
+qui ont été définitivement exclues de la poursuite de leurs études dans une
+filière de formation d’enseignant ou d’enseignante d’une autre haute école
+ou institution tertiaire de formation en raison d’un échec définitif ou pour
+des raisons disciplinaires.
 Art. 5
-
-Admission
-a) Procédure et taxe
-1 La procédure d’admission se compose des phases et éléments suivants :
-a) dépôt de la demande, au moyen de la formule officielle et de ses
-annexes ;
-b) prise de position écrite en langue 1 sur une thématique liée à l’école
-et/ou à la profession d'enseignant.
-2 La procédure d’admission peut être simplifiée par la commission
-d’admission pour les personnes qui peuvent justifier de leur admission
+b) Voie d’accès avec examen d’admission
+1 Sont également admissibles en formation initiale à la HEP FR, sous
+condition de réussite de l’examen d’admission :
+a) les personnes titulaires d’un diplôme d’une école de culture générale
+(ECG) reconnue par la CDIP, obtenu avant le 31 décembre 2009 ;
+b) les personnes titulaires d’un diplôme d’une école de degré diplôme
+(EDD) reconnue par la CDIP, obtenu après une formation de trois ans ;
+c) les personnes titulaires d’un diplôme d’une école supérieure de
+commerce (ESC) reconnue par la CDIP ;
+d) les personnes titulaires d’un certificat fédéral de maturité
+professionnelle reconnu par la Confédération ;
+e) les personnes titulaires d’un diplôme obtenu après une formation
+professionnelle reconnue d’au moins trois ans et suivie d’une activité
 
 3
 
@@ -141,74 +150,116 @@ Haute Ecole pédagogique, admission en formation initiale – O
 
 412.2.13
 
-dans une autre haute école pédagogique reconnue ou institution tertiaire de
-formation d’enseignants ou enseignantes.
-3 Une finance d’inscription, dont le montant est fixé par le Conseil d’Etat,
-est perçue lors du dépôt de la demande d’admission.
+professionnelle de plusieurs années, âgées de 30 ans révolus lors du
+dépôt de la demande d’admission ;
+f) les personnes titulaires d’un titre étranger d’études secondaires de
+formation générale, reconnu comme admissible à l’Université de
+Fribourg sur la base des critères précités à l’article 4 al. 1 let. f, sous
+condition de réussite d’un examen d’admission.
+2 Les personnes candidates citées aux lettres a à e doivent réussir ledit
+examen d’admission pour se présenter à la procédure d’admission en
+formation initiale à la HEP FR.
+3 L’examen d’admission est destiné à vérifier le niveau de compétences en
+culture générale tel qu’il est normalement acquis au terme de la maturité
+spécialisée, option pédagogique.
+4 La Direction de l’instruction publique, de la culture et du sport fixe les
+modalités de cet examen d’admission, en particulier les disciplines à
+examiner en fonction de la formation préalable de la personne candidate.
+Les examens d’admission effectués dans d’autres cantons suisses peuvent
+être reconnus.
+5 Sont réservées les conditions spécifiques d’admission prévues à l’article 6.
+6 Ne sont pas admissibles en formation initiale à la HEP FR les personnes
+qui ont été définitivement exclues de la poursuite de leurs études dans une
+filière de formation d’enseignant ou d’enseignante d’une autre haute école
+ou institution tertiaire de formation en raison d’un échec définitif ou pour
+des raisons disciplinaires.
 Art. 6
-b) Contenu de la demande
-La demande d’admission, sur formule officielle, doit contenir les
-documents suivants :
-a) certificats et diplômes ;
-b) extrait récent du casier judiciaire ;
-c) certificat médical ;
-d) coordonnées de deux personnes de référence, dont l’une au moins a
-exercé une fonction à responsabilité dans l’institution scolaire dans
-laquelle le dernier diplôme ou certificat a été obtenu.
+
+Conditions d’admission spécifiques
+
+Lorsque l’admission est exceptionnellement limitée par le Conseil d’Etat en
+raison de capacités d’accueil insuffisantes en formation initiale, la sélection
+des personnes candidates est opérée en fonction de leurs aptitudes aux
+études pédagogiques. Les critères du choix entre les personnes candidates
+sont fixés par le Conseil d’Etat, par voie d’ordonnance.
 Art. 7
 
-Décision d’admission
-
-1 Après évaluation des éléments fournis par les personnes candidates lors
-
-de la procédure d’admission et sur la base des résultats scolaires et/ou
-compétences en langue 1 et en langue 2, la commission d’admission décide
-de l’admission.
-2 L’admission peut être conditionnelle lorsque des compléments de
-formation requis, notamment en matière d’apprentissage des langues,
-peuvent être suivis et obtenus durant la première année de formation
-initiale.
-3 En cas d’admission conditionnelle, il revient à la commission
-d’admission de confirmer ou non l’admission définitive au terme de la
-période probatoire d'un ou deux semestres.
-4 Si les demandes d’admission dépassent la capacité d’accueil et si le
-nombre d’admissions est limité par décision du Conseil d’Etat, une liste
-d’attente peut être établie. Une personne admissible sur liste d’attente ne
-peut être définitivement admise qu’à la condition qu’une autre personne,
-admise avant elle, se désiste avant le début de la formation.
-5 La décision d’admission déploie ses effets pour une durée d’une année
-dès sa communication.
-
+Admission
+a) Procédure
+1 Les personnes candidates déposent une demande d’admission au moyen
+de la formule officielle d’admission en formation initiale à la HEP FR et de
+ses annexes.
+2 Les demandes d’admission doivent être déposées jusqu’au 31 mars de
+l’année académique qui précède l’entrée en formation.
+3 Toute demande d’admission déposée ultérieurement sera placée sur une
+liste d’attente.
 4
 
 Haute Ecole pédagogique, admission en formation initiale – O
 
 412.2.13
 
+4 Une finance d’inscription, dont le montant est fixé par le Conseil d’Etat,
+
+est perçue lors du dépôt de la demande d’admission.
 Art. 8
+
+b) Contenu de la demande
+
+La demande d’admission doit contenir les documents suivants :
+a) la formule officielle d’admission ;
+b) les certificats et diplômes de formations préalables ;
+c) un extrait récent du casier judiciaire ;
+d) un certificat médical (formule officielle de la HEP FR) ;
+e) les coordonnées de deux personnes de référence, dont l’une au moins a
+exercé une fonction à responsabilités dans l’institution scolaire dans
+laquelle le dernier diplôme ou certificat a été obtenu.
+Art. 9
+
+Décision d’admission
+
+1 Après analyse des documents fournis par les personnes candidates lors de
+
+la procédure et sur la base des conditions énumérées aux articles 4 à 6, la
+commission d’admission décide de l’admission.
+2 La décision d’admission n’est valable que pour l’année académique pour
+laquelle elle a été rendue.
+Art. 10
 
 Voies de droit
 a) Réclamation
-1 Toute décision de la commission d’admission qui affecte ou peut affecter
-le statut d’une personne candidate peut, dans les dix jours, faire l’objet
-d’une réclamation écrite auprès du conseil de direction de la HEP FR.
-2 La réclamation contient un exposé des faits, des motifs et moyens de
-preuve ainsi que l’énoncé des conclusions.
-3 Le conseil de direction établit les faits sans être limité par le contenu de
-la réclamation. Il statue à bref délai.
-4 La décision sur réclamation est rendue par écrit et elle est brièvement
-motivée.
-Art. 9
-b) Recours
-La décision sur réclamation peut, dans les dix jours, faire l’objet d’un
-recours à la Direction.
-Art. 10
-Abrogation
-L’ordonnance du 13 mars 2006 concernant l’admission en formation
-initiale à la Haute Ecole pédagogique fribourgeoise (RSF 412.2.13) est
-abrogée.
+1 La décision de non-admission rendue par la commission d’admission
+peut, dans les dix jours, faire l’objet d’une réclamation écrite auprès du
+conseil de direction de la HEP FR.
+2 Le réclamant ou la réclamante doit brièvement motiver sa réclamation et
+indiquer ses conclusions.
+3 Le conseil de direction établit les faits sans être limité par le contenu de la
+réclamation. Il statue à bref délai.
+4 La décision sur réclamation est rendue par écrit et est brièvement motivée.
 Art. 11
-Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er février 2008.
 
+b) Recours
+
+La décision sur réclamation peut, dans les dix jours, faire l’objet d’un
+recours à la Direction de l’instruction publique, de la culture et du sport.
+Art. 12 Abrogations
+Sont abrogées :
+a) l’ordonnance du 22 janvier 2008 concernant l’admission en formation
+initiale à la Haute Ecole pédagogique fribourgeoise (RSF 412.2.13) ;
 5
+
+Haute Ecole pédagogique, admission en formation initiale – O
+
+412.2.13
+
+b) l’ordonnance du 24 mai 2005 concernant les taxes d’examens finals et
+les indemnités pour le cours préparatoire à la Haute Ecole pédagogique
+(RSF 412.2.15).
+Art. 13
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier
+2011.
+
+6
