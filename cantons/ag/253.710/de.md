@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.710"
 title: "Dekret über die Begnadigung"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.710/versions/688/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.710/versions/3622/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/707"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über die Begnadigung
 
-Vom 17.03.1981 (Stand 01.01.2007)
+Vom 17.03.1981 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -79,7 +79,7 @@ beschliesst:
 
 <sup>1</sup> Der Präsident des Grossen Rates gibt in der Traktandenliste bekannt, dass das Beschlussprotokoll der Kommission für Justiz und die Akten ab sofort beim Parlamentsdienst zur Einsichtnahme aufliegen.
 
-<sup>2</sup> Am Tag der Verhandlung gibt der Präsident der Kommission für Justiz ohne weitere Angaben die Zahl der Entscheide bekannt, welche die Kommission in eigener Kompetenz gefällt hat (§ 19 Abs. 1<sup>bis</sup> der Strafprozessordnung, StPO), mit dem Hinweis, dass der Grosse Rat durch besonderen Beschluss den Entscheid über ein einzelnes oder mehrere dieser Gesuche an sich ziehen kann. Macht der Grosse Rat von diesem Recht keinen Gebrauch, bleibt es beim Entscheid der Kommission.
+<sup>2</sup> Am Tag der Verhandlung gibt der Präsident der Kommission für Justiz ohne weitere Angaben die Zahl der Entscheide bekannt, welche die Kommission in eigener Kompetenz gefällt hat, mit dem Hinweis, dass der Grosse Rat durch besonderen Beschluss den Entscheid über ein einzelnes Gesuch oder mehrere Gesuche an sich ziehen kann. Macht der Grosse Rat von diesem Recht keinen Gebrauch, bleibt es beim Entscheid der Kommission. \*
 
 <sup>3</sup> Hierauf eröffnet der Präsident der Kommission für Justiz in den Fällen, die in die ordentliche Entscheidungsbefugnis des Grossen Rates gehören, sowie in jenen, die der Grosse Rat gemäss Absatz 2 an sich gezogen hat, das Kommissionsprotokoll, indem er ohne Angaben der Personalien des Gesuchstellers die Delikte, die ausgefällte Strafe, die geltend gemachten Begnadigungsgründe sowie die Anträge des Departements Volkswirtschaft und Inneres und der Kommission für Justiz bekannt gibt.
 
@@ -135,6 +135,7 @@ Bd. 10 S. 556
 | 14.11.2006 | 01.01.2007 | § 10 | totalrevidiert | 2006 S. 256 |
 | 14.11.2006 | 01.01.2007 | § 11 Abs. 1, lit. a) | geändert | 2006 S. 256 |
 | 14.11.2006 | 01.01.2007 | § 12 Abs. 2 | geändert | 2006 S. 256 |
+| 16.03.2010 | 01.01.2011 | § 10 Abs. 2 | geändert | 2010/5-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -154,6 +155,7 @@ Bd. 10 S. 556
 | § 8 Abs. 1 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 255 |
 | § 9 | 14.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 255 |
 | § 10 | 14.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 256 |
+| § 10 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-05 |
 | § 11 Abs. 1, lit. a) | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 256 |
 | § 12 Abs. 2 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 256 |
 
