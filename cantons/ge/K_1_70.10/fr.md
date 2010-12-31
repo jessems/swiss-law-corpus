@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/174189/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -112,7 +112,7 @@ c) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités
 3 Elle est composée de représentants des services suivants, nommés par le Conseil d'Etat :
 a) le service de protection contre le bruit et les rayonnements non ionisants (5);
 b) l’office des autorisations de construire (5);
-c) l'office cantonal de l'inspection et des relations du travail;
+c) le service de l'environnement des entreprises; (8)
 d) le service du commerce;(4)
 e) le service de la consommation et des affaires vétérinaires; (4)
 f) le service de la sécurité civile (7);
@@ -137,9 +137,8 @@ Art. 10 Constructions et transformations des bâtiments dans les zones exposées
 1 L’office des autorisations de construire (5) prend toutes les décisions nécessaires à l'application des mesures de protection contre le bruit dans le cadre d'une demande en autorisation
 de construire.
 2 Il statue sur les dérogations prévues à l'article 31, alinéa 2, OPB.
-3 Il assure la coordination avec les décisions qui sont du ressort de l'office cantonal de l’inspection et des relations du travail, lorsque la requête porte sur une entreprise.
-4 Il effectue les contrôles et fait procéder aux expertises nécessaires à l'application de l'article 35 OPB, lesquelles peuvent être confiées au service de protection contre le bruit et les
-rayonnements non ionisants(5). Les frais de contrôle sont mis à la charge de celui qui est à l'origine du défaut constaté.
+3 Il effectue les contrôles et fait procéder aux expertises nécessaires à l'application de l'article 35 OPB, lesquelles peuvent être confiées au service de protection contre le bruit et les
+rayonnements non ionisants. Les frais de contrôle sont mis à la charge de celui qui est à l'origine du défaut constaté.(8)
 Art. 11 Obligations à charge du requérant
 1 Dans la demande en autorisation de construire, le requérant doit indiquer :
 a) le bruit extérieur, dans la mesure où les valeurs limites d'immissions sont dépassées;
@@ -162,8 +161,8 @@ par le trafic routier. La direction générale de la mobilité (5) est consulté
 d'assainissement et les communique à l'office fédéral des routes selon le calendrier fixé par l'ordonnance sur la protection contre le bruit.
 3 L'élaboration et la réalisation des projets d'assainissement incombent au détenteur de l'installation routière.
 Art. 15 Protection contre le bruit produit par les activités des entreprises
-1 L'office cantonal de l'inspection et des relations du travail est compétent pour l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de
-vibrations produites par les activités des entreprises, à l'exception des manifestations sportives et de loisirs en plein air.
+1 Le service de l'environnement des entreprises est compétent pour l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations
+produites par les activités des entreprises, à l'exception des manifestations sportives et de loisirs en plein air. (8)
 2 Dans le cas où d'autres autorités sont concernées, il veille à la bonne coordination des préavis et des autorisations, sous réserve des cas visés à l'article 10, alinéa 3, du présent
 règlement.
 3 Il statue sur l'octroi d'autorisation d'aménager et sur l'assainissement. Le cas échéant, il sollicite le préavis du service de protection contre le bruit et les rayonnements non
@@ -204,10 +203,12 @@ Art. 20 Emoluments
 1 Les autorités susmentionnées peuvent percevoir un émolument pour les décisions, prestations et mesures découlant de la législation fédérale sur la protection contre le bruit et les
 vibrations et du présent règlement.
 2 Le Conseil d'Etat arrête le tarif des émoluments par voie de règlement séparé.
+3 Les émoluments du service de l'environnement des entreprises découlant de l'application du présent règlement sont fixés par le règlement sur la protection de l'environnement des
+entreprises, du 7 décembre 2010.(8)
 
 Section 2 Voies de recours
-Art. 21 Recours au Tribunal administratif et auprès d'une commission cantonale
-1 Le recours est régi par les articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+Art. 21 Recours à la chambre administrative de la Cour de justice (9) et auprès d'une commission cantonale
+1 Le recours est régi par l’article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (9), et par la loi sur la procédure administrative, du 12 septembre 1985.
 2 Le recours préalable auprès d'une commission de recours demeure réservé, lorsque celui-ci est prévu par une loi cantonale.
 
 Chapitre VIII Dispositions finales et transitoires
@@ -246,9 +247,13 @@ vigueur
 
 18.05.2010
 31.08.2010
+07.12.2010
+01.01.2011
 
 18.05.2010
 31.08.2010
+16.12.2010
+01.01.2011
 
 Modifications :
 1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
@@ -259,3 +264,5 @@ Modifications :
 16/2, 16/3, 17/2, 17/3)
 6. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/2, 5, 12/2, 17/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (7/3f)
+8. n. : 20/3; n.t. : 7/3c, 10/3, 15/1; a. : 10/4
+9. n.t. : rectification selon 7C/1, B 2 05 (21 (note), 21/1)
