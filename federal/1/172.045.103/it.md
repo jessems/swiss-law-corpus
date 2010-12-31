@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/704"
 title: "Ordinanza dell' 8 novembre 2006 sugli emolumenti del DDPS (OEm-DDPS)"
 short: "OEm-DDPS"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-704-20070101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-704-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti del DDPS
 172.045.103
 
 (OEm-DDPS)
-dell’8 novembre 2006 (Stato 28 novembre 2006)
+dell’8 novembre 2006 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge federale del 21 marzo 19971 sull’organizzazione
@@ -84,6 +84,13 @@ Tasse e spese riscosse secondo il diritto federale
 
 vole impiego di personale o di materiale, prima del rilascio dell’autorizzazione essa
 deve ottenere l’approvazione della Segreteria generale del DDPS.
+Art. 4a3
+
+Costi per l’esercizio della Centrale nazionale d’allarme (CENAL)
+
+Gli esercenti d’impianti nucleari partecipano alla copertura dei costi d’esercizio
+della CENAL nell’Ufficio federale della protezione della popolazione UFPP nella
+misura in cui sono imputabili agli impianti nucleari.
 Art. 5
 
 Calcolo degli emolumenti
@@ -94,16 +101,24 @@ sempre che al riguardo nell’allegato non sia stabilito un importo forfettario.
 2 Se l’emolumento è calcolato in funzione degli oneri, sono applicabili le tariffe
 
 orarie di cui all’allegato. Esse comprendono i costi del materiale usualmente necessario.
-3 Nelle tariffe di volo orarie non sono compresi i costi per il personale di cabina
+3 Per le prestazioni fornite con aeromobili sono fatturati i costi integrali. I costi sono
 
-(Cabin Crew), l’alloggio dell’equipaggio, il catering, le assicurazioni speciali (per
-es. per impieghi in regioni di crisi) nonché per i lavori necessari prima e dopo
-l’impiego. Detti costi sono fatturati separatamente come esborsi.
-4 Le tariffe orarie per le prestazioni fornite con aeromobili delle Forze aeree che non
+composti dalle tariffe orarie per le prestazioni fornite con aeromobili delle Forze
+aeree secondo il numero 2 dell’allegato e dagli esborsi per:
+a.
 
-figurano nell’allegato sono stabilite nel quadro delle aliquote di cui al numero 2
-dell’allegato.
-5 Oltre agli esborsi di cui all’articolo 6 capoverso 2 OgeEm3, è considerata un esbor-
+la conclusione di assicurazioni speciali;
+
+b.
+
+le prestazioni non connesse al volo vero e proprio che, su richiesta del committente, sono fornite a titolo eccezionale per il tramite delle Forze aeree;
+
+c.
+
+maggiori o minori costi considerevoli dovuti al carburante.4
+
+4 …5
+5 Oltre agli esborsi di cui all’articolo 6 capoverso 2 OgeEm6, è considerata un esbor-
 
 so anche l’imposta sul valore aggiunto.
 Art. 6
@@ -111,6 +126,14 @@ Art. 6
 Supplemento
 
 È riscosso un supplemento del 50 per cento al massimo per:
+
+3
+4
+5
+6
+
+2
+
 a.
 
 prestazioni di lavoro fornite al di fuori dell’orario di lavoro normale o fornite
@@ -121,69 +144,51 @@ b.
 materiale supplementare che deve essere procurato per l’impiego desiderato
 oppure nel caso di un dispendio di materiale particolarmente elevato.
 
+Introdotto dall’art. 20 n. 1 dell’O del 20 ott. 2010 sulla protezione d’emergenza in prossimità degli impianti nucleari, in vigore dal 1° gen. 2011 (RU 2010 5191).
+Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5447).
+Abrogato dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5447).
+RS 172.041.1
+
+O sugli emolumenti del DDPS
+
 Art. 7
+
+172.045.103
 
 Rinuncia alla riscossione degli emolumenti, riduzione e condono di
 emolumenti
 
 1 La Segreteria generale del DDPS decide sulla rinuncia alla riscossione di emolu-
 
-menti giusta l’articolo 3 capoverso 2 OgeEm4 nonché sul differimento, sulla riduzione e sul condono giusta l’articolo 13 OgeEm.
+menti giusta l’articolo 3 capoverso 2 OgeEm7 nonché sul differimento, sulla riduzione e sul condono giusta l’articolo 13 OgeEm.
 2 I Cantoni, i Comuni e gli altri enti di diritto pubblico non pagano emolumenti se
 
 anch’essi non riscuotono alcun emolumento dalla Confederazione per prestazioni
 fornite contemporaneamente oppure se, invece dell’emolumento, forniscono un’adeguata controprestazione.
-
-3
-4
-
-2
-
-RS 172.041.1
-RS 172.041.1
-
-O sugli emolumenti del DDPS
-
 Art. 8
-
-172.045.103
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 21 dicembre 19905 sulle prestazioni fornite dal DPPS e la riscossione di emolumenti è abrogata.
+L’ordinanza del 21 dicembre 19908 sulle prestazioni fornite dal DPPS e la riscossione di emolumenti è abrogata.
 Art. 9
 
 Modifica del diritto vigente
 
-L’ordinanza dell’8 dicembre 19976 concernente l’impiego di mezzi militari a favore
-di attività civili e attività fuori del servizio è modificata come segue:
-Art. 1
-...
-Art. 6 cpv. 3
-...
-Art. 7 cpv. 4
-Abrogato
-Titolo che precede l’art. 10
-...
-Art. 10
-...
-Art. 11 e 12
-Abrogati
-Art. 13 cpv. 1
-...
-Art. 17 cpv. 3
-...
+…9
 Art. 10
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-5
-6
+7
+8
+9
 
+RS 172.041.1
 [RU 1991 91, 1997 2779 n. II 27, 1998 2653, 2002 127]
-RS 510.212. Le modifiche qui appresso sono inserite nell’O menzionata.
+Le modifiche possono essere consultate alla RU 2006 4647.
 
 3
 
@@ -191,10 +196,10 @@ RS 510.212. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Tasse e spese riscosse secondo il diritto federale
 
-Allegato
+Allegato10
 (art. 5)
 
-Tariffe degli emolumenti
+Tariffe orarie e importi forfettari
 1
 
 Tariffe orarie per il personale federale
@@ -209,7 +214,8 @@ del livello di funzione.
 
 90.– a 150.–
 
-Prestazioni fornite con aeromobili delle Forze aeree
+Tariffe orarie per le prestazioni fornite con aeromobili
+delle Forze aeree
 Tipo di aeromobile
 
 Tariffa oraria in franchi
@@ -218,42 +224,60 @@ Tariffa oraria in franchi
 
 Falcon 50
 
-8 000.–
+8 600.–
 
 2.2
 
 Excel Citation
 
-5 500.–
+6 200.–
 
 2.3
 
-Lear Jet
+Beech 1900D
 
-5 000.–
+4 650.–
 
 2.4
 
-Super Puma/Cougar
+Super King Air
 
-10 500.–
+4 500.–
 
 2.5
 
-Dauphin
+Porter PC-6
 
-6 200.–
+2 300.–
 
 2.6
 
-Alouette III
+PC-12
 
-2 600.–
+5 000.–
 
 2.7
 
+Twin Otter
+
+3 200.–
+
+2.8
+
+Super Puma/Cougar
+
+10 900.–
+
+2.9
+
+EC 635
+
+5 300.–
+
+2.10
+
 Ricognitore telecomandato ADS 95
-(senza accompagnamento da parte di un Alouette III)
+(senza aeromobile di scorta)
 
 7 300.–
 
@@ -266,6 +290,8 @@ Tasse d’esame e tassa d’iscrizione
 3.1
 3.2
 
+10
+
 4
 
 Tasse d’esame per studenti della SUFSM
@@ -277,3 +303,5 @@ Franchi
 
 100.–
 700.–
+
+Aggiornato dal n. II dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5447).
