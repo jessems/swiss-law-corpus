@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297"
 title: "Legge federale del 7 ottobre 1959 sul registro aeronautico"
 short: "LRA"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20070101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul registro aeronautico
 
 748.217.1
 
-del 7 ottobre 1959 (Stato 1° gennaio 2007)
+del 7 ottobre 1959 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto gli articoli 37ter e 64 della Costituzione federale1;
@@ -134,10 +134,10 @@ all’accertamento degli oneri.
 2
 
 Nuovo testo giusta il n. 21 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227 1307; FF 1991 III 1).
+(RU 1995 1227; FF 1991 III 1).
 RS 748.217.11
 
-Registro aeronautico – LF
+Registro aeronautico. LF
 
 748.217.1
 
@@ -268,9 +268,9 @@ costitutive
 Chi è proprietario di un aeromobile lo è di tutte le sue parti costitutive.
 
 Abrogato dal n. 83 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
-Registro aeronautico – LF
+Registro aeronautico. LF
 
 748.217.1
 
@@ -410,7 +410,7 @@ dita totale dell’aeromobile e con la qua radiazione dal registro aeronautico.
 
 6
 
-Registro aeronautico – LF
+Registro aeronautico. LF
 
 748.217.1
 
@@ -549,7 +549,7 @@ Se nel registro aeronautico è annotato un motivo di radiazione di un
 aeromobile costituito in pegno, il creditore può esigere il rimborso del
 debito.
 
-Registro aeronautico – LF
+Registro aeronautico. LF
 
 748.217.1
 
@@ -680,7 +680,7 @@ da assegnarsi al debitore è di un mese.
 
 RS 748.217.11
 
-Registro aeronautico – LF
+Registro aeronautico. LF
 
 748.217.1
 
@@ -754,77 +754,61 @@ sono riservati eventuali termini più lunghi imposti dagli accordi internazional
 
 Aviazione
 
-Capo V. Disposizioni giurisdizionali e penali
-Art. 61
-I. Giurisdizione
-civile
-1. Competenza
-locale
+Capo V. Disposizioni penali10
+Art. 61 e 6211
+I. ...
 
-1 Le azioni in materia di diritti reali agli aeromobili svizzeri devono
-
-essere portate davanti al giudice del luogo iscritto nel registro aeronautico come domicilio del proprietario.
-2 Le azioni in materia di diritti reali su aeromobili stranieri saranno
-intentate:
-
-a.
-
-davanti al giudice del domicilio legale svizzero del proprietario
-o dell’esercente se tale domicilio è stato annunciato all’Ufficio
-federale dell’aviazione civile;
-
-b.
-
-in tutti gli altri casi davanti al giudice del luogo nel quale si
-trova l’aeromobile al momento in cui l’azione è intentata.
-
-Art. 62
-2. Competenza
-materiale
-
-Mancando una espressa prescrizione di procedura cantonale, è competente in materia il giudice che sarebbe competente trattandosi di un
-immobile.
 Art. 63
-
 II. Disposizioni
 penali e giurisdizione penale
 
 1. Contravvenzione
 Chiunque contravviene al dovere imposto dall’ordinanza di esecuzione
-del 2 settembre 196010 della presente legge di fare una dichiarazione
+del 2 settembre 196012 della presente legge di fare una dichiarazione
 all’Ufficio federale dell’aviazione civile,
 chiunque, al momento dell’intavolazione di un aeromobile, o delle
 relative iscrizioni, nel registro aeronautico, dichiara in modo inesatto o
 sottace all’Ufficio federale dell’aviazione civile fatti essenziali,
 chiunque, indebitamente, rende irriconoscibile, toglie o sposta l’iscrizione apposta su un deposito di pezzi di ricambio costituiti in pegno,
-è punito con la multa.11
-Art. 6412
+è punito con la multa.13
+Art. 6414
 
 2. ...
 
-10
-11
-12
-
-12
-
-RS 748.217.11
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13
-dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Abrogato dal n. 16 dell’all. al DPA (RS 313.0).
-
-Registro aeronautico – LF
-
-748.217.1
-
-Art. 6513
+Art. 6515
 3. Diritto penale
 amministrativo;
 competenza
 
-La legge federale del 22 marzo 197414 sul diritto penale amministrativo è applicabile. L’autorità amministrativa incaricata del procedimento
+10
+11
+12
+13
+14
+15
+16
+
+12
+
+La legge federale del 22 marzo 197416 sul diritto penale amministrativo è applicabile. L’autorità amministrativa incaricata del procedimento
 e del giudizio a tenore di quella legge è l’Ufficio federale
 dell’aviazione civile.
+
+Nuovo testo giusta il n. II 26 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Abrogati dal n. II 26 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+RS 748.217.11
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+Abrogato dal n. 16 dell’all. al DPA (RU 1974 1857; FF 1971 I 727).
+Nuovo testo giusta il n. 16 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+RS 313.0
+
+Registro aeronautico. LF
+
+748.217.1
 
 Capo VI. Disposizione finale
 Art. 66
@@ -834,15 +818,11 @@ sente legge.
 
 2 Esso è incaricato di eseguirla.
 
-Data dell’entrata in vigore: 1° gennaio 196115
+Data dell’entrata in vigore: 1° gennaio 196117
 
-13
-14
-15
+17
 
-Nuovo testo giusta il n. 16 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-RS 313.0
-DCF del 2 set. 1960 (RU 1960 1310).
+DCF del 2 set. 1960
 
 13
 

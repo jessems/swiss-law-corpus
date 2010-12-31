@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297"
 title: "Bundesgesetz vom 7. Oktober 1959 über das Luftfahrzeugbuch"
 short: "LBG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20070101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 748.217.1
 
-vom 7. Oktober 1959 (Stand am 1. Januar 2007)
+vom 7. Oktober 1959 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 37ter und 64 der Bundesverfassung1,
@@ -133,7 +133,7 @@ bereinigung durch.
 2
 
 Fassung gemäss Anhang Ziff. 21 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
+(AS 1995 1227; BBl 1991 III 1).
 SR 748.217.11
 
 Luftfahrzeugbuch – BG
@@ -267,7 +267,7 @@ Wer Eigentümer eines Luftfahrzeugs ist, hat das Eigentum an allen
 seinen Bestandteilen.
 
 Aufgehoben durch Anhang Ziff. 83 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Luftfahrzeugbuch – BG
 
@@ -748,76 +748,59 @@ mit dem Begehren auf Aufhebung des Zuschlags angefochten werden.
 
 bleiben staatsvertraglich vereinbarte längere Fristen vorbehalten.
 
-Fünfter Abschnitt: Gerichtsbarkeit und
-Strafbestimmungen
-Art. 61
-I. Zivilrechtspflege
-1. Örtliche
-Zuständigkeit
+Fünfter Abschnitt: Strafbestimmungen10
+Art. 61–6211
+I. …
 
-1 Klagen
-
-über dingliche Rechte an schweizerischen Luftfahrzeugen
-sind beim Richter des Ortes zu erheben, der im Luftfahrzeugbuch als
-Wohnsitz des Eigentümers eingetragen ist.
-
-2 Klagen über dingliche Rechte an ausländischen Luftfahrzeugen sind
-
-zu erheben:
-a.
-
-beim Richter am schweizerischen Rechtsdomizil des Eigentümers oder Halters, sofern ein solches beim Eidgenössischen
-Luftamt verzeigt ist;
-
-b.
-
-in allen andern Fällen beim Richter des Ortes, wo sich das
-Luftfahrzeug zur Zeit der Klageanhebung befindet.
-
-Art. 62
-2. Sachliche
-Zuständigkeit
-
-Fehlt eine ausdrückliche Vorschrift des kantonalen Prozessrechts, so
-ist sachlich der Richter zuständig, der zu urteilen hätte, wenn der Streit
-ein Grundstück beträfe.
 Art. 63
-
 II. Strafbestimmungen
 und Strafrechtspflege
 1. Übertretungen
 
-10
-11
-
-12
-
 Wer eine ihm durch die Vollziehungsverordnung vom 2. September
-196010 zu diesem Gesetz auferlegte Pflicht zur Erstattung einer Meldung an das Eidgenössische Luftamt nicht erfüllt,
+196012 zu diesem Gesetz auferlegte Pflicht zur Erstattung einer Meldung an das Eidgenössische Luftamt nicht erfüllt,
 wer bei der Aufnahme eines Luftfahrzeugs oder anlässlich anderer
 Eintragungen in das Luftfahrzeugbuch dem Eidgenössischen Luftamt
 wesentliche Tatsachen unrichtig angibt oder verschweigt,
 wer die an einem verpfändeten Ersatzteillager angebrachte Aufschrift
 unbefugtermassen unkenntlich macht, entfernt oder versetzt,
-wird mit Busse bestraft.11
+wird mit Busse bestraft.13
 
+Art. 6414
+2. ...
+
+Art. 6515
+3. Verwaltungsstrafrecht:
+Zuständigkeit
+
+10
+11
+12
+13
+14
+15
+16
+
+12
+
+Das Verwaltungsstrafrechtsgesetz vom 22. März 197416 findet Anwendung. Verfolgende und urteilende Verwaltungsbehörde im Sinne jenes
+Gesetzes ist das Eidgenössische Luftamt.
+
+Fassung gemäss Anhang I Ziff. II 26 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft
+seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Aufgehoben gemäss Anhang 1 Ziff. II 26 der Zivilprozessordnung vom 19. Dez. 2008, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 SR 748.217.11
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez.
+2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Aufgehoben durch Ziff. 16 des Anhangs zum VStrR (SR 313.0).
+Fassung gemäss Ziff. 16 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974
+1857; BBl 1971 I 993).
+SR 313.0
 
 Luftfahrzeugbuch – BG
 
 748.217.1
-
-Art. 6412
-2. ...
-
-Art. 6513
-3. Verwaltungsstrafrecht:
-Zuständigkeit
-
-Das Verwaltungsstrafrechtsgesetz vom 22. März 197414 findet Anwendung. Verfolgende und urteilende Verwaltungsbehörde im Sinne jenes
-Gesetzes ist das Eidgenössische Luftamt.
 
 Sechster Abschnitt: Schlussbestimmung
 Art. 66
@@ -831,17 +814,11 @@ Gesetzes.
 
 2 Er ist mit dem Vollzug beauftragt.
 
-Datum des Inkrafttretens: 1. Januar 196115
+Datum des Inkrafttretens: 1. Januar 196117
 
-12
-13
-14
-15
+17
 
-Aufgehoben durch Ziff. 16 des Anhangs zum VStrR (SR 313.0).
-Fassung gemäss Ziff. 16 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-SR 313.0
-BRB vom 2. Sept. 1960 (AS 1960 1256).
+BRB vom 2. Sept. 1960
 
 13
 

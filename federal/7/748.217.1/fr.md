@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297"
 title: "Loi fédérale du 7 octobre 1959 sur le registre des aéronefs"
 short: "LRA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20070101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le registre des aéronefs
 
 748.217.1
 
-du 7 octobre 1959 (Etat le 1er janvier 2007)
+du 7 octobre 1959 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 37ter et 64 de la constitution fédérale1;
@@ -137,7 +137,7 @@ mise au net des charges.
 2
 
 Nouvelle teneur selon le ch. 21 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 RS 748.217.11
 
 Registre des aéronefs – LF
@@ -240,7 +240,7 @@ opérée malgré une inscription antérieure, la protection de la loi ne peut
 être invoquée contre le titulaire de bonne foi d’un droit réel fondé sur
 la première inscription.
 Art. 179
-VI. ...
+VI. …
 
 Art. 18
 VII. Responsabilité
@@ -259,7 +259,7 @@ L’Office fédéral l’aviation civile perçoit des émoluments pour les
 opérations officielles découlant de la tenue du registre des aéronefs.
 
 Abrogé par le ch. 83 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 Registre des aéronefs – LF
 
@@ -770,40 +770,11 @@ qu’au moyen d’une plainte tendant à l’annulation de l’adjudication.
 
 délais plus longs imposés par les accords internationaux sont réservés.
 
-Chapitre V. Juridiction et dispositions pénales
-Art. 61
-I. Juridiction
-civile
-1. Compétence
-locale
+Chapitre V. Dispositions pénales11
+Art. 61 et 6212
+I. …
 
-1 Les actions en matière de droits réels sur des aéronefs suisses doivent
-
-être portées devant le juge du lieu désigné dans le registre des aéronefs
-comme domicile du propriétaire.
-2 Les actions en matière de droits réels sur des aéronefs étrangers
-
-seront portées:
-a.
-
-Au lieu où le propriétaire ou l’exploitant a fait élection de
-domicile en Suisse, si une telle élection de domicile a été
-annoncée à l’Office fédéral l’aviation civile;
-
-b.
-
-Dans tous les autres cas, devant le juge du lieu de l’aéronef au
-moment où l’action est intentée.
-
-Art. 62
-2. Compétence
-matérielle
-
-En l’absence d’une prescription expresse de la procédure cantonale, le
-juge compétent pour juger sur le fond est le même que celui qui aurait
-à décider s’il s’agissait d’un immeuble.
-Art. 6311
-
+Art. 6313
 II. Dispositions
 pénales et
 juridiction
@@ -811,38 +782,44 @@ pénale
 1. Contraventions
 
 Quiconque contrevient au devoir imposé par le règlement d’exécution
-du 2 septembre 196012 de la présente loi de faire une déclaration à
+du 2 septembre 196014 de la présente loi de faire une déclaration à
 l’Office fédéral de l’aviation civile,
-
-11
-
-12
-
-12
-
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007
-(RO 2006 3459).
-RS 748.217.11
-
-Registre des aéronefs – LF
-
-748.217.1
-
 quiconque, au moment de l’inscription d’un aéronef ou d’autres annotations au registre des aéronefs, déclare de façon inexacte à l’Office
 fédéral de l’aviation civile ou passe sous silence des faits essentiels,
 quiconque, indûment, rend méconnaissable, enlève ou déplace
 l’inscription apposée sur une réserve de pièces de rechange hypothéquée,
 est puni de l’amende.
-Art. 6413
-2. ...
+Art. 6415
 
-Art. 6514
+2. …
+
+11
+12
+13
+14
+15
+
+12
+
+Nouvelle teneur selon le ch. II 26 de l'annexe 1 au code de procédure civile
+du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Abrogés par le ch. II 26 de l'annexe 1 au code de procédure civile du 19 déc. 2008,
+avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en
+vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+RS 748.217.11
+Abrogé par le ch. 16 de l’annexe au DPA (RO 1974 1857; FF 1971 I 1017).
+
+Registre des aéronefs – LF
+
+748.217.1
+
+Art. 6516
 3. Droit pénal
 administratif;
 compétence
 
-La loi fédérale du 22 mars 1974 sur le droit pénal administratif15 est
+La loi fédérale du 22 mars 1974 sur le droit pénal administratif17 est
 applicable. L’Office fédéral l’aviation civile est l’autorité administrative compétente pour poursuivre et juger.
 
 Chapitre VI. Dispositions finales
@@ -856,18 +833,16 @@ exécution
 loi.
 2 Il est chargé de l’exécution.
 
-Date de l’entrée en vigueur: 1er janvier 196116
+Date de l’entrée en vigueur: 1er janvier 196118
 
-13
-14
-15
 16
+17
+18
 
-Abrogé par le ch. 16 de l’annexe au DPA (RS 313.0).
 Nouvelle teneur selon le ch. 16 de l’annexe au DPA, en vigueur depuis le
-1er janv. 1975 (RS 313.0).
+1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
 RS 313.0
-ACF du 2 sept. 1960 (RO 1960 1313)
+ACF du 2 sept. 1960
 
 13
 
