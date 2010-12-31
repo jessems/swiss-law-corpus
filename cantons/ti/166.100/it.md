@@ -3,13 +3,11 @@ jurisdiction: "TI"
 number: "166.100"
 title: "Legge sulla responsabilità civile degli enti pubblici e degli agenti pubblici"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/108424/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/108438/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20435"
 format: "pdf"
 ---
-
-2.6.1.1: L sulla responsabilità civile degli enti pubblici e degli agenti pubblici - 24 ottobre 1988
 
 2.6.1.1
 Legge
@@ -19,141 +17,155 @@ e degli agenti pubblici
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE DEL TICINO
 visto il messaggio 14 ottobre 1986 n. 3092 del Consiglio di Stato,
-d e c r e t a :
+decreta:
 TITOLO I
 Campo di applicazione e oggetto
 a) Campo di applicazione
 1La legge si applica:
 Art. 1
-a)
-al Cantone, ai membri ed ai supplenti dei suoi organi legislativo, esecutivo e giudiziario, alle sue
+a) al Cantone, ai membri ed ai supplenti dei suoi organi legislativo, esecutivo e giudiziario, alle sue
 commissioni e delegazioni nonché ai suoi funzionari;
-b)
-ai Comuni e ai loro Consorzi, ai Patriziati, ai membri ed ai supplenti dei loro organi legislativo ed
-[1]
+b) ai Comuni e ai loro Consorzi, ai Patriziati, ai membri ed ai supplenti dei loro organi legislativo ed
+1
 esecutivo, alle loro commissioni e delegazioni, nonché ai loro funzionari;
-c) alle corporazioni ed istituti di diritto pubblico cantonale con personalità giuridica propria nell’esercizio di
-[2]
-una funzione pubblica, ai membri ed ai supplenti dei loro organi nonché ai loro dipendenti;
-[3]
+c) alle corporazioni ed istituti di diritto pubblico cantonale con personalità giuridica propria
+nell’esercizio di una funzione pubblica, ai membri ed ai supplenti dei loro organi nonché ai loro
+2
+dipendenti;
+3
 d) a tutte le altre persone cui sia direttamente affidato un compito di diritto pubblico.
-2Le persone giuridiche di diritto pubblico sopraelencate sono dette in seguito enti pubblici; le altre persone
-sono dette in seguito agenti pubblici.
+2Le persone giuridiche di diritto pubblico sopraelencate sono dette in seguito enti pubblici; le altre
+persone sono dette in seguito agenti pubblici.
 b) Eccezioni
 Art. 2
 La legge non si applica:
-a) nei casi in cui la responsabilità degli enti ed agenti pubblici sia già regolata dal diritto federale o da altre
-leggi cantonali;
+a) nei casi in cui la responsabilità degli enti ed agenti pubblici sia già regolata dal diritto federale o da
+altre leggi cantonali;
 b) alla Banca dello Stato del Cantone Ticino ed all’Azienda elettrica ticinese;
-c) alle persone giuridiche di carattere ecclesiastico istituite dal diritto pubblico cantonale ed ai loro organi e
-dipendenti;
+c) alle persone giuridiche di carattere ecclesiastico istituite dal diritto pubblico cantonale ed ai loro
+organi e dipendenti;
 d) ai notai.
 c) Oggetto
 Art. 3
 La legge regola:
-a) la responsabilità degli enti pubblici per il danno cagionato a terzi con atti od omissioni commessi da loro
-agenti;
+a) la responsabilità degli enti pubblici per il danno cagionato a terzi con atti od omissioni commessi
+da loro agenti;
 b) la responsabilità degli agenti pubblici per il danno cagionato agli enti pubblici.
 TITOLO II
 Responsabilità dell’ente pubblico
 a) Principio
 1L’ente pubblico risponde del danno cagionato illecitamente a terzi da un agente pubblico
-Art.
-4
+Art. 4
 nell’esercizio delle sue funzioni, senza riguardo alla colpa dell’agente.
 2Nel caso dell’art. 1 lett. d) l’ente pubblico risponde entro i limiti in cui l’agente pubblico sarebbe
-[4]
+4
 responsabile verso il danneggiato secondo il diritto a lui applicabile.
+1
+
+Lett. in vigore dal 1.7.1990 - BU 1989, 342.
+Lett. in vigore dal 1.7.1990 - BU 1989, 342.
+3
+Lett. in vigore dal 1.7.1990 - BU 1989, 342.
+2
+
+1
+
 3Il danneggiato non ha azione contro l’agente pubblico.
+
 b) Casi particolari
 I Decisione
-1In caso di decisione amministrativa o giudiziaria l’ente pubblico risponde del danno cagionato
+1In caso di decisione amministrativa o giudiziaria l’ente pubblico risponde del danno
 Art. 5
-solo per grave violazione di un dovere primordiale della funzione.
-2Non è dato risarcimento nel caso in cui il danno avrebbe potuto essere evitato se il danneggiato avesse
-
-fatto uso dei rimedi di diritto a sua disposizione.
+cagionato solo per grave violazione di un dovere primordiale della funzione.
+2Non è dato risarcimento nel caso in cui il danno avrebbe potuto essere evitato se il danneggiato
+avesse fatto uso dei rimedi di diritto a sua disposizione.
 II Informazione erronea
 Art. 6
-Per il danno a seguito di informazione erronea l’ente pubblico risponde solo in caso di dolo o di
-negligenza grave dell’agente pubblico e se l’incompetenza dell’agente non fosse riconoscibile.
+Per il danno a seguito di informazione erronea l’ente pubblico risponde solo in caso di dolo
+o di negligenza grave dell’agente pubblico e se l’incompetenza dell’agente non fosse riconoscibile.
 III Attività sanitaria
 1L’ente pubblico è responsabile del danno cagionato da un agente pubblico nell’esercizio di
 Art. 7
 un’attività sanitaria in violazione dei compiti assegnati alla sua funzione.
 2Quando tali compiti attengono all’esercizio diretto di un’attività terapeutica l’ente pubblico risponde del
-danno se vi è grave violazione delle regole dell’arte medica e se non prova che l’agente pubblico è esente
-da colpa.
+danno se vi è grave violazione delle regole dell’arte medica e se non prova che l’agente pubblico è
+esente da colpa.
 IV Atto lecito
 Art. 8
+legge.
 
-L’ente pubblico risponde del danno cagionato da un atto lecito solo nei casi previsti dalla legge.
+L’ente pubblico risponde del danno cagionato da un atto lecito solo nei casi previsti dalla
 
 V Stato di necessità
 1Se una persona singola o un numero ridotto di persone subiscono un grave danno in
-Art.
-9
+Art. 9
 conseguenza di una misura di polizia compiuta in stato di necessità, l’ente pubblico risponde secondo
 equità.
 2Il risarcimento è escluso quando il danneggiato abbia causato lo stato di necessità, quando abbia
-contribuito per sua colpa grave all’evento dannoso, quando l’atto dannoso abbia principalmente perseguito
-lo scopo di tutelarlo particolarmente.
+contribuito per sua colpa grave all’evento dannoso, quando l’atto dannoso abbia principalmente
+perseguito lo scopo di tutelarlo particolarmente.
 VI Torto morale
 Art. 10
 Nel caso di morte di una persona o di lesione corporale, l’ente pubblico, tenuto conto delle
-particolari circostanze, può essere obbligato a versare al danneggiato o ai suoi congiunti un’equa indennità
-pecuniaria a titolo di riparazione, in quanto l’agente pubblico abbia agito con colpa.
+particolari circostanze, può essere obbligato a versare al danneggiato o ai suoi congiunti un’equa
+indennità pecuniaria a titolo di riparazione, in quanto l’agente pubblico abbia agito con colpa.
 VII Lesione della personalità
 1Chi è illecitamente leso nella sua personalità può chiedere il risarcimento del danno.
 Art. 11
-2In caso di colpa dell’agente pubblico e quando la gravità della lesione lo giustiﬁchi, la persona lesa può
-chiedere inoltre il pagamento di una somma a titolo di riparazione morale, a meno che la lesione non sia
-stata riparata in altro modo.
+2In caso di colpa dell’agente pubblico e quando la gravità della lesione lo giustifichi, la persona lesa
+può chiedere inoltre il pagamento di una somma a titolo di riparazione morale, a meno che la lesione
+non sia stata riparata in altro modo.
 c) Motivi di riduzione
 Art. 12
-Il risarcimento può essere escluso o ridotto se il danneggiato ha consentito all’evento dannoso
-oppure se circostanze imputabili a lui, a terzi o a fattori esterni hanno cagionato o aggravato il danno.
+Il risarcimento può essere escluso o ridotto se il danneggiato ha consentito all’evento
+dannoso oppure se circostanze imputabili a lui, a terzi o a fattori esterni hanno cagionato o aggravato il
+danno.
 TITOLO III
 Responsabilità dell’agente pubblico
 a) I Responsabilità dell’agente pubblico
 Art. 13
-L’agente pubblico risponde verso l’ente pubblico del danno che gli ha cagionato mancando con
-intenzione o per colpa grave ai propri doveri di servizio.
+L’agente pubblico risponde verso l’ente pubblico del danno che gli ha cagionato mancando
+con intenzione o per colpa grave ai propri doveri di servizio.
+
+4
+
+Cpv. in vigore dal 1.7.1990 - BU 1989, 342.
+
+2
+
 II Regresso verso l’agente pubblico
 Art. 14
-L’ente pubblico che ha risarcito il danneggiato ha il diritto di regresso contro il proprio agente che
-ha cagionato il danno intenzionalmente o per colpa grave.
+L’ente pubblico che ha risarcito il danneggiato ha il diritto di regresso contro il proprio
+agente che ha cagionato il danno intenzionalmente o per colpa grave.
 III Responsabilità di più persone
-1Se il danno è stato cagionato da più agenti pubblici essi rispondono solidalmente in caso di
+1Se il danno è stato cagionato da più agenti pubblici essi rispondono solidalmente in caso
 Art. 15
-dolo, e proporzionalmente alla propria colpa in caso di colpa grave.
+di dolo, e proporzionalmente alla propria colpa in caso di colpa grave.
 2La decisione di un organo collegiale è ritenuta approvata da tutti i membri salvo prova del contrario.
 b) Risarcimento
 1L’ente pubblico decide inappellabilmente se ed eventualmente in quale misura far valere la
 Art. 16
-propria pretesa, tenuto conto del grado di colpa dell’agente pubblico e della sua situazione personale ed
-economica.
+propria pretesa, tenuto conto del grado di colpa dell’agente pubblico e della sua situazione personale
+ed economica.
 2L’agente pubblico ha il diritto di essere sentito.
 c) Assicurazione
-
 1L’ente pubblico ha facoltà di contrarre un’assicurazione generale o parziale a copertura del
 Art. 17
-rischio che gli deriva con la presente legge, ritenuto che l’azione di regresso verso l’agente pubblico spetta
-solo all’ente pubblico.
+rischio che gli deriva con la presente legge, ritenuto che l’azione di regresso verso l’agente pubblico
+spetta solo all’ente pubblico.
 2La competenza di contrarre questa polizza spetta all’organo esecutivo.
-
 TITOLO IV
 Procedura e competenza
 a) I Pretese verso l’ente pubblico
 1Le pretese di risarcimento del danno e di riparazione morale sono fatte valere contro l’ente
 Art. 18
 pubblico per il quale l’agente pubblico svolge la sua funzione.
-2Quando l’agente agisce per conto di più enti pubblici, l’azione deve essere promossa contro l’ente che l’ha
-eletto o nominato, il quale ha il diritto di regresso nei confronti degli altri enti pubblici.
+2Quando l’agente agisce per conto di più enti pubblici, l’azione deve essere promossa contro l’ente che
+l’ha eletto o nominato, il quale ha il diritto di regresso nei confronti degli altri enti pubblici.
 II Obbligo della notifica
-1Chi pretende il risarcimento del danno o la riparazione morale, prima di promuovere l’azione
+1Chi pretende il risarcimento del danno o la riparazione morale, prima di promuovere
 Art. 19
-deve notificare la propria pretesa, brevemente motivata.
+l’azione deve notificare la propria pretesa, brevemente motivata.
 2L’ente pubblico deve pronunciarsi entro tre mesi, ritenuto che il silenzio vale quale risposta negativa.
 b) Pretesa verso l’agente pubblico
 I Competenza decisionale
@@ -161,76 +173,93 @@ I Competenza decisionale
 Art. 20
 2Tuttavia tale competenza spetta:
 a) al Gran Consiglio contro i propri deputati, i Consiglieri di Stato e i membri dell’ordine giudiziario;
-b) al Consiglio di Stato contro i membri degli organi superiori degli enti cantonali, i membri degli organi
-[5]
-esecutivi e legislativi dei Comuni, Consorzi e Patriziati.
+b) al Consiglio di Stato contro i membri degli organi superiori degli enti cantonali, i membri degli
+5
+organi esecutivi e legislativi dei Comuni, Consorzi e Patriziati.
 3Il Gran Consiglio decide con la maggioranza assoluta dei membri e a scrutinio segreto.
 II Informazione
-1L’ente pubblico deve informare immediatamente e in forma scritta l’agente pubblico del fatto che
+1L’ente pubblico deve informare immediatamente e in forma scritta l’agente pubblico del
 Art. 21
-il danneggiato ha notificato una pretesa suscettibile di regresso, o ha introdotto l’azione.
+fatto che il danneggiato ha notificato una pretesa suscettibile di regresso, o ha introdotto l’azione.
 2L’ente pubblico informa pure l’agente sulle eventuali trattative con il danneggiato e con ogni altro
 interessato.
 c) Competenza giudiziaria
-1
+1Per le azioni contro l’ente pubblico è competente il giudice civile ordinario, che applica il
 Art. 22
-Per le azioni contro l’ente pubblico è competente il giudice civile ordinario, che applica il Codice
-di procedura civile; le azioni contro Stato si propongono al foro del capoluogo o a quello del domicilio nel
-Cantone dell’attore; le azioni contro gli altri enti pubblici si propongono al foro della sede dell’ente pubblico
-[6]
-convenuto.
-2Per le azioni contro l’agente pubblico e di regresso tra enti pubblici è competente il Tribunale cantonale
-amministrativo quale istanza unica, che applica la legge di procedura per le cause amministrative.
-3 [7] [8]
-…
+Codice di procedura civile; le azioni contro Stato si propongono al foro del capoluogo o a quello del
+
+5
+
+Lett. in vigore dal 1.7.1990 - BU 1989, 342.
+
+3
+
+domicilio nel Cantone dell’attore; le azioni contro gli altri enti pubblici si propongono al foro della sede
+6
+dell’ente pubblico convenuto.
+2Per le azioni contro l’agente pubblico e di regresso tra enti pubblici è competente il Tribunale
+cantonale amministrativo quale istanza unica, che applica la legge di procedura per le cause
+amministrative.
+3…7
 d) Procedimento penale
 1In caso di procedimento penale, l’ente pubblico può costituirsi parte civile.
 Art. 23
-2Contro la decisione sul risarcimento l’agente pubblico e l’ente pubblico hanno diritto di ricorso al Tribunale
-cantonale amministrativo.
-3I termini per il ricorso decorrono dalla scadenza del termine per il ricorso alla Corte di cassazione contro la
-sentenza penale o dalla intimazione della sentenza della Corte di cassazione.
+2Contro la decisione sul risarcimento l’agente pubblico e l’ente pubblico hanno diritto di ricorso al
+Tribunale cantonale amministrativo.
+3I termini per il ricorso decorrono dalla scadenza del termine per il ricorso alla Corte di appello e di
+8
+revisione penale o dall’intimazione della sentenza della Corte di appello e di revisione penale.
 e) Cognizione
 1In un procedimento per responsabilità non può essere riesaminata la legittimità di
-Art.
-24
+Art. 24
 provvedimenti, decisioni e sentenze cresciute in giudicato.
 2Nelle azioni di regresso dell’ente pubblico contro l’agente pubblico, il giudice non è vincolato dalla
-sentenza emanata nell’azione di risarcimento promossa dal danneggiato contro l’ente pubblico per quanto
-concerne l’apprezzamento della colpa.
+sentenza emanata nell’azione di risarcimento promossa dal danneggiato contro l’ente pubblico per
+quanto concerne l’apprezzamento della colpa.
 f) Perenzione dell’azione del danneggiato
-1La responsabilità dell’ente pubblico è perenta se il danneggiato non presenta la notiﬁca giusta
+1La responsabilità dell’ente pubblico è perenta se il danneggiato non presenta la notifica
 Art. 25
-
-l’art. 19 nel termine di un anno dal giorno in cui ha conosciuto il danno, in ogni caso nel termine di dieci anni
-dal giorno in cui l’agente pubblico ha commesso l’atto che l’ha cagionato.
-2L’azione del danneggiato è inoltre perenta se non è promossa entro sei mesi dalla risposta dell’autorità
-competente.
+giusta l’art. 19 nel termine di un anno dal giorno in cui ha conosciuto il danno, in ogni caso nel termine
+di dieci anni dal giorno in cui l’agente pubblico ha commesso l’atto che l’ha cagionato.
+2L’azione del danneggiato è inoltre perenta se non è promossa entro sei mesi dalla risposta
+dell’autorità competente.
 g) Prescrizione dell’azione di regresso
 Art. 26
-Il diritto di regresso dell’ente pubblico contro un agente pubblico o contro un altro ente pubblico si
-prescrive in un anno dal giorno in cui l’organo competente a promuovere l’azione ha conosciuto il danno e
-l’autore, in ogni caso nel termine di 10 anni dal giorno in cui l’agente pubblico ha commesso l’atto che ha
-cagionato il danno.
+Il diritto di regresso dell’ente pubblico contro un agente pubblico o contro un altro ente
+pubblico si prescrive in un anno dal giorno in cui l’organo competente a promuovere l’azione ha
+conosciuto il danno e l’autore, in ogni caso nel termine di 10 anni dal giorno in cui l’agente pubblico ha
+commesso l’atto che ha cagionato il danno.
 h) Prescrizione della pretesa di risarcimento
 Art. 27
-La pretesa di risarcimento dell’ente pubblico contro l’agente pubblico si prescrive in un anno dal
-giorno in cui l’organo competente a promuovere l’azione ha conosciuto il danno e l’autore, in ogni caso nel
-termine di 10 anni dal giorno in cui l’agente pubblico ha commesso l’atto che ha cagionato il danno.
+La pretesa di risarcimento dell’ente pubblico contro l’agente pubblico si prescrive in un anno
+dal giorno in cui l’organo competente a promuovere l’azione ha conosciuto il danno e l’autore, in ogni
+caso nel termine di 10 anni dal giorno in cui l’agente pubblico ha commesso l’atto che ha cagionato il
+danno.
 i) Sospensione
-1I termini di prescrizione sono sospesi in caso di procedimento disciplinare o penale per gli stessi
+1I termini di prescrizione sono sospesi in caso di procedimento disciplinare o penale per gli
 Art. 28
-fatti, a far tempo dell’apertura dell’inchiesta disciplinare, rispettivamente dalla costituzione di parte civile,
-sino alla conclusione del procedimento.
+stessi fatti, a far tempo dell’apertura dell’inchiesta disciplinare, rispettivamente dalla costituzione di
+parte civile, sino alla conclusione del procedimento.
 2Di tali atti l’ente pubblico dà comunicazione all’agente pubblico, salvo ragioni particolari.
 TITOLO V
 Diritto suppletivo, abrogato e temporale
 a) Diritto suppletivo
 Art. 29
 Il diritto privato federale si applica a titolo suppletivo.
+
+6
+
+Cpv. modificato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 81.
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24; precedente modifica: BU 1992, 218
+e 243.
+8
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 253.
+7
+
+4
+
 b) Modifiche di altre leggi
-Art.
-30
+Art. 30
 La legge di applicazione e complemento del Codice civile svizzero del 18 aprile 1911 è
 modificata come segue:
 Art. 195
@@ -239,56 +268,39 @@ c) Abrogazione di altre leggi
 Art. 31
 Con l’entrata in vigore della presente legge sono abrogati:
 a) gli art. 32, 33 cpv. 2 e 34 del Codice di procedura civile del 17 febbraio 1971;
-b)
-le norme della legge sulla responsabilità del Consiglio di Stato del 28 maggio 1841 in quanto in
+b) le norme della legge sulla responsabilità del Consiglio di Stato del 28 maggio 1841 in quanto in
 contrasto con la presente legge;
-[9]
+9
 c) ...
 d) Entrata in vigore
 1La presente legge si applica agli eventi dannosi verificatisi dopo la sua entrata in vigore.
 Art. 32
-2Decorsi i termini per l’esercizio del diritto di referendum, ottenuta l’approvazione dell’Assemblea federale
-per l’art. 22 cpv. 3, la presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Decorsi i termini per l’esercizio del diritto di referendum, ottenuta l’approvazione dell’Assemblea
+federale per l’art. 22 cpv. 3, la presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti
+esecutivi.
 3Il Consiglio di Stato ne fissa l’entrata in vigore.
 IL CONSIGLIO DI STATO, visto l’art. 32 della legge che precede
-d e c r e t a :
+decreta:
 1.
 
 2.
 3.
 
 La legge sulla responsabilità civile degli enti pubblici e degli agenti pubblici del 24 ottobre 1988 è
-pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra in vigore a contare dal 1°
+pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore a contare dal 1°
 gennaio 1990, riservato quanto disposto dal seguente punto 2.
 L’entrata in vigore dell’art. 1 cpv. 1 lett. b), c) e d), dell’art. 4 cpv. 2 e dell’art. 20 cpv. 2 lett. b) della
 legge sulla responsabilità civile degli enti pubblici e degli agenti pubblici è fissata al 1° luglio 1990.
 L’entrata in vigore dell’art. 22 cpv. 3 della legge sulla responsabilità civile degli enti pubblici e degli
-[10]
+10
 agenti pubblici viene differita a una data ancora da stabilire.
 
 Pubblicata nel BU 1989, 337.
 
-[1]
-[2]
-[3]
-[4]
-[5]
-[6]
-[7]
+9
+10
 
-Lett. in vigore dal 1.7.1990 - BU 1989, 342.
-Lett. in vigore dal 1.7.1990 - BU 1989, 342.
-Lett. in vigore dal 1.7.1990 - BU 1989, 342.
-Cpv. in vigore dal 1.7.1990 - BU 1989, 342.
-Lett. in vigore dal 1.7.1990 - BU 1989, 342.
-Cpv. modificato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 81.
-
-Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24; precedente modiﬁca: BU 1992, 218 e
-243.
-[8]
-Il Tribunale federale giudica le corrispondenti contestazioni secondo la procedura applicabile all’azione di
-diritto amministrativo - FF 1990 I 1231.
-[9]
 Lett. abrogata dalla L 2.2.1999; in vigore dal 1.5.2000 - BU 2000, 129.
-[10]
 Cpv. in vigore dal 26.6.1992 - BU 1992, 218 e 243.
+
+5
