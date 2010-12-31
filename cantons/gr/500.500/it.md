@@ -1,0 +1,458 @@
+---
+jurisdiction: "GR"
+number: "500.500"
+title: "Einführungsgesetz zum Bundesgesetz über Arzneimittel und Medizinprodukte"
+lang: "it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/52093/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9822"
+format: "pdf"
+---
+
+500.500
+
+Legge d'applicazione della legge federale sui medicamenti e
+i dispositivi medici (Legge d'applicazione della legge sugli
+agenti terapeutici; LAdLATer)
+del 27 agosto 2010 (stato 1 gennaio 2011)
+
+Il Gran Consiglio del Cantone dei Grigioni 1),
+visto l'art. 87 della Costituzione cantonale2),
+visto il messaggio del Governo del 25 maggio 20103)
+decide:
+
+1. Disposizioni generali
+Art. 1
+Campo d'applicazione
+1
+La presente legge disciplina l'esecuzione della legislazione federale sui medicamenti e i dispositivi medici 4) che rientra nella competenza del Cantone nel settore
+umano e, conformemente ai capoversi 2 e 3, nel settore animale.
+2
+Nell'esecuzione di prescrizioni di medicina veterinaria si applicano per analogia gli
+articoli 8 e 9.
+3
+Nel caso di aziende che consegnano, immagazzinano o producono medicamenti veterinari si applicano per analogia gli articoli 14, 16 e 17.
+Art. 2
+Concetti
+1
+Sono considerati operatori sanitari ai sensi della presente legge i medici e i dentisti.
+
+1)
+2)
+3)
+4)
+
+PGC 2010/2011, 130
+CSC 110.100
+pagina 3
+RS 812.21
+
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
+
+500.500
+2. Medicamenti
+Art. 3
+
+Fabbricazione
+1. Obbligo di autorizzazione
+1
+Alle farmacie ospedaliere, alle farmacie pubbliche e alle drogherie viene rilasciata,
+su richiesta, l'autorizzazione per la fabbricazione di medicamenti secondo formula
+magistralis, formula officinalis e formula propria, se:
+a)
+la persona responsabile per la fabbricazione dispone di un'autorizzazione
+all'esercizio della professione di farmacista o droghiere;
+b)
+è presente un sistema di garanzia della qualità conforme al tipo e all'entità del la fabbricazione.
+2
+L'autorizzazione di fabbricazione viene integrata nell'autorizzazione d'esercizio.
+Art. 4
+2. Notifica e immissione in commercio
+1
+I medicamenti fabbricati secondo una formula propria possono essere immessi in
+commercio soltanto quando l'Ufficio ne ha verificato la conformità alle disposizioni
+della legislazione federale.
+2
+A questo scopo, vanno notificati all'Ufficio, indicando la denominazione, la composizione, il dosaggio e la dicitura. Ad eccezione dell'indicazione dell'omologazione
+e della categoria di vendita, la dicitura deve contenere le stesse indicazioni che l'Isti tuto svizzero per gli agenti terapeutici richiede per i medicamenti da esso esaminati.
+3
+La conferma dell'Ufficio relativa alla conformità alle disposizioni della legislazione
+federale ha validità limitata.
+Art. 5
+Diritto di utilizzo
+1
+Il Governo designa gli specialisti autorizzati a utilizzare i medicamenti usuali nella
+loro professione.
+Art. 6
+Immagazzinamento di sangue e di suoi derivati
+1
+Le aziende che si limitano a immagazzinare sangue e suoi derivati necessitano di
+un'autorizzazione cantonale.
+2
+L'autorizzazione viene rilasciata se:
+a)
+viene applicato un sistema di garanzia della qualità adatto ad assicurare il trattamento del sangue e dei suoi derivati conforme alle prescrizioni;
+b)
+l'azienda è diretta da uno specialista che esercita la vigilanza e che dispone
+delle conoscenze e dell'esperienza specifiche necessarie;
+c)
+sono a disposizione locali e attrezzature idonei.
+3
+L'autorizzazione è limitata nel tempo.
+
+2
+
+500.500
+Art. 7
+
+Prescrizioni
+1. Validità
+1
+Per essere valide, le prescrizioni di un operatore sanitario devono contenere:
+a)
+il nome della persona che le ha rilasciate, nonché l'indirizzo del suo studio, in
+stampatello;
+b)
+la firma della persona che ha rilasciato la prescrizione;
+c)
+il nome e l'anno di nascita del paziente;
+d)
+la data di rilascio;
+e)
+il genere e la quantità del medicamento da dispensare.
+2
+Se non disposto diversamente, le prescrizioni sono valide al massimo un anno, le
+prescrizioni ripetibili due anni.
+Art. 8
+2. Esecuzione
+1
+Le prescrizioni di operatori sanitari possono essere eseguite soltanto da farmacie
+pubbliche, nonché da farmacie private di ospedali e cliniche che si trovano sotto la
+direzione specialistica di un farmacista.
+2
+Se la prescrizione è poco chiara o se pare contenere un errore, lo specialista responsabile deve prendere contatto con la persona che ha rilasciato la prescrizione, prima
+di eseguirla.
+Art. 9
+3. Trattenuta e riconsegna
+1
+Le prescrizioni di operatori sanitari per medicamenti della categoria di vendita A o
+per medicamenti che a seguito di un'annotazione sulla prescrizione non possono essere consegnati a più riprese vanno trattenute in farmacia oppure annullate.
+2
+Sulle altre prescrizioni di operatori sanitari, che vengono restituite per un uso ripetuto, vanno indicati il nome della farmacia e la data della consegna.
+3
+Le prescrizioni falsificate vanno inviate all'Ufficio.
+Art. 10
+4. Assenza di una prescrizione
+1
+La dispensazione senza prescrizione di un medicamento soggetto a prescrizione va
+documentata.
+Art. 11
+Obbligo di documentazione
+1
+Le farmacie pubbliche devono registrare costantemente e in modo chiaro la dispensazione di stupefacenti e di medicamenti fabbricati secondo formula magistralis.
+2
+Le registrazioni devono contenere le indicazioni seguenti:
+a)
+il nome del paziente;
+b)
+il genere e la quantità del medicamento;
+c)
+la data di dispensazione;
+d)
+eventuali istruzioni per l'uso, nonché
+e)
+il nome di chi ha rilasciato la prescrizione.
+3
+
+500.500
+3
+
+Le registrazioni vanno conservate per dieci anni. L'obbligo di conservazione va garantito anche in caso di chiusura dell'esercizio di medicamenti.
+4
+Il Governo può estendere ad altri medicamenti l'obbligo di documentazione.
+
+3. Esercizi di medicamenti nel commercio al dettaglio
+3.1. DISPOSIZIONI GENERALI
+Art. 12
+Definizione
+1
+Sono considerati esercizi di medicamenti nel commercio al dettaglio (esercizi di
+medicamenti) le farmacie pubbliche, le farmacie private di operatori sanitari, di
+ospedali, cliniche e case di cura, nonché le drogherie.
+Art. 13
+Obbligo di autorizzazione
+1
+La gestione di un esercizio di medicamenti è soggetta ad autorizzazione.
+2
+L'autorizzazione è limitata nel tempo.
+Art. 14
+Immagazzinamento
+1
+I medicamenti delle categorie di vendita da A a D vanno conservati separatamente
+dagli altri articoli. Non possono essere esposti a libero servizio.
+2
+Gli esercizi di medicamenti non possono immagazzinare agenti terapeutici alla cui
+dispensazione o preparazione essi non sono autorizzati. Fanno eccezione la ripresa
+di agenti terapeutici ai fini di un loro corretto smaltimento.
+Art. 15
+Limitazioni alla dispensazione
+1
+Di principio i medicamenti delle categorie di vendita da A a D non possono essere
+immessi in commercio al di fuori dell'esercizio autorizzato.
+2
+La dispensazione di medicamenti delle categorie di vendita C e D durante delle
+esposizioni necessita di un'autorizzazione.
+3
+Gli operatori sanitari possono dispensare medicamenti soltanto ai pazienti che si
+trovano in cura da loro.
+Art. 16
+Annuncio
+1
+Annunci come nomi commerciali, scritte della ditta e scritte pubblicitarie di esercizi di medicamenti non possono avere un contenuto illecito o ingannevole.
+
+4
+
+500.500
+Art. 17
+Garanzia della qualità
+1
+Ogni esercizio di medicamenti che fabbrica, smercia o immagazzina medicamenti
+deve gestire un sistema di garanzia della qualità adeguato alla tipologia, all'impor tanza e all'entità dei lavori e dei servizi da svolgere.
+
+3.2. FARMACIE PUBBLICHE
+Art. 18
+Presupposti per il rilascio dell'autorizzazione
+1
+L'autorizzazione d'esercizio viene rilasciata se:
+a)
+il gerente dispone dell'autorizzazione all'esercizio della professione di farmacista;
+b)
+i locali e le infrastrutture sono idonei all'attività commerciale e se le attrezzature necessarie sono presenti e funzionanti;
+c)
+è presente un laboratorio separato che consente la fabbricazione di medicamenti secondo formula magistralis nel rispetto delle norme della Buona prassi
+di fabbricazione.
+2
+Se il gerente non è proprietario dell'esercizio, va garantita la sua indipendenza
+nell'esercizio della professione.
+Art. 19
+Gerente
+1
+Il gerente può gestire una sola farmacia. Con il consenso dell'Ufficio è permessa la
+conduzione di un secondo esercizio, se è garantita l'apertura di un solo esercizio per
+volta.
+2
+Di norma egli deve essere presente in farmacia durante gli orari d'apertura.
+3
+In caso di assenza deve provvedere a una supplenza. Il supplente deve disporre di
+un'autorizzazione all'esercizio della professione di farmacista o di un'autorizzazione
+quale farmacista supplente.
+
+3.3. FARMACIE PRIVATE DI DENTISTI
+Art. 20
+Presupposti per il rilascio dell'autorizzazione
+1
+L'autorizzazione per la gestione di una farmacia privata di dentisti viene rilasciata
+se vi è garanzia dell'immagazzinamento e della dispensazione dei medicamenti a regola d'arte.
+2
+I dentisti sono autorizzati a dispensare i medicamenti usuali in medicina dentaria.
+3
+La libera vendita oppure la fornitura a rivenditori non è consentita.
+4
+La persona responsabile per la gestione di studi associati deve disporre di un'auto rizzazione all'esercizio della professione nel settore della medicina umana, della medicina dentaria o della farmacia.
+
+5
+
+500.500
+3.4. FARMACIE PRIVATE DI OSPEDALI, CLINICHE E CASE DI
+CURA
+Art. 21
+Presupposti per il rilascio dell'autorizzazione
+1
+L'autorizzazione per la gestione viene rilasciata se i locali e le infrastrutture sono
+idonei all'attività commerciale e se le attrezzature necessarie sono presenti e funzionanti.
+2
+Se lo specialista responsabile della farmacia privata non è in possesso di un diploma di farmacista riconosciuto, l'autorizzazione viene rilasciata soltanto se sono ga rantiti contrattualmente il regolare controllo della farmacia privata, nonché la consulenza farmaceutica da parte di un farmacista in possesso dell'autorizzazione all'esercizio della professione.
+Art. 22
+Dispensazione di medicamenti
+1
+Salvo in casi d'emergenza, i medicamenti possono essere dispensati soltanto a persone che si trovano in cura stazionaria presso la struttura. L'autorizzazione di dispen sazione si estende anche al giorno di dimissione e ai tre giorni seguenti.
+2
+Le farmacie private che si trovano sotto la direzione di un farmacista possono inoltre dispensare medicamenti al personale della propria struttura.
+
+3.5. DROGHERIE
+Art. 23
+Presupposti per il rilascio dell'autorizzazione
+1
+L'autorizzazione d'esercizio viene rilasciata se:
+a)
+il gerente dispone dell'autorizzazione all'esercizio della professione di droghiere;
+b)
+i locali e le infrastrutture sono idonei all'attività commerciale e se le attrezzature necessarie sono presenti e funzionanti.
+2
+Se il gerente non è proprietario dell'esercizio, va garantita la sua indipendenza
+nell'esercizio della professione.
+Art. 24
+Gerente
+1
+Il gerente può gestire una sola drogheria. Con il consenso dell'Ufficio è permessa la
+conduzione di un secondo esercizio, se è garantita l'apertura di un solo esercizio per
+volta.
+2
+Di norma egli deve essere presente in drogheria durante gli orari d'apertura.
+3
+In caso di assenza deve provvedere a una supplenza. Il supplente deve disporre di
+un diploma federale di droghiere o di un diploma estero di droghiere riconosciuto in
+tutta la Svizzera oppure di un attestato federale di capacità.
+
+6
+
+500.500
+4
+
+In caso di assenza superiore a 90 giorni di apertura in dodici mesi, all'Ufficio va
+notificato un supplente, che deve disporre dell'autorizzazione all'esercizio della professione di droghiere.
+
+4. Esperimenti clinici con agenti terapeutici
+Art. 25
+Consenso della Commissione etica
+1
+Esperimenti clinici con agenti terapeutici possono essere condotti sull'uomo solo se
+la Commissione etica incaricata dal Cantone di esaminare le relative domande li ha
+approvati.
+
+5. Esecuzione e disposizioni penali
+Art. 26
+Ispezioni
+1
+L'Ufficio effettua periodicamente ispezioni presso gli esercizi di medicamenti e
+controlla il rispetto delle prescrizioni di legge.
+2
+Esso procede inoltre a ispezioni in caso di passaggi di proprietà, cambiamenti nella
+direzione dell'esercizio, nonché in caso di importanti cambiamenti edilizi.
+Art. 27
+Provvedimenti amministrativi
+1
+All'Ufficio spettano le competenze indicate nell'articolo 66 capoverso 2 della legge
+federale.
+Art. 28
+Campioni
+1
+L'Ufficio può prelevare senza indennizzo campioni di agenti terapeutici.
+2
+Se i campioni esaminati non risultano conformi alle prescrizioni della legislazione
+oppure risultano essere pericolosi per la salute, può sequestrare, conservare d'ufficio
+o distruggere gli agenti terapeutici.
+3
+Le spese vengono addebitate al proprietario degli agenti terapeutici.
+Art. 29
+Controllo
+1
+Per applicare la legge sugli agenti terapeutici, l'Ufficio è autorizzato, in ogni mo mento, ovunque e senza preavviso oppure previo accordo, a effettuare controlli, nonché a prelevare mezzi di prova. A tale scopo esso può ispezionare i locali commerciali, dell'esercizio, del magazzino e dello studio medico, nonché la relativa documentazione.
+
+7
+
+500.500
+Art. 30
+Disposizioni penali
+1
+Infrazioni alla presente legge o a ordinanze e decisioni basate su di essa commesse
+con intenzione o per negligenza sono punite dall'Ufficio competente con la multa
+fino a 50 000 franchi.
+2
+La punizione di infrazioni a disposizioni della presente legge che riguardano la ge stione di medicamenti veterinari si conforma alla legge cantonale sulla veterinaria.
+3
+Fattispecie di contravvenzione del diritto federale vengono punite dall'Ufficio competente.
+
+6. Disposizioni transitorie
+Art. 31
+Autorizzazioni esistenti
+1
+Le autorizzazioni esistenti rimangono valide per non più di 60 giorni dopo la prima
+ispezione, tuttavia al massimo per due anni dopo l'entrata in vigore della presente
+legge.
+Art. 32
+Autorizzazione per la gestione di una farmacia privata
+1
+I dentisti che al momento dell'entrata in vigore della presente legge gestiscono una
+farmacia privata devono presentare la domanda di rilascio di un'autorizzazione entro
+sei mesi dall'entrata in vigore della presente legge.
+Art. 33
+Notifica dei medicamenti fabbricati secondo formula propria
+1
+Tutti i medicamenti fabbricati secondo formula propria vanno notificati all'Ufficio
+entro un anno dall'entrata in vigore della presente legge.
+Art. 34
+Domande di autorizzazione pendenti
+1
+Le domande di autorizzazione pendenti al momento dell'entrata in vigore della pre sente legge sono valutate secondo il nuovo diritto.
+
+7. Disposizioni finali
+Art. 35
+
+Modifica del diritto previgente1)
+
+Art. 36
+Entrata in vigore
+1
+La presente legge è soggetta a referendum facoltativo 2).
+
+1)
+2)
+
+8
+
+Le modifiche del diritto previgente non vengono indicate.
+Il termine di referendum è scaduto inutilizzato l'8 dicembre 2010
+
+500.500
+2
+
+3)
+
+Il Governo stabilisce la data dell'entrata in vigore 3).
+
+Posta in vigore il 1° gennaio 2011 con DG del 21 dicembre 2010
+
+9
+
+500.500
+
+Tabella modifiche - Secondo decisione
+Decisione
+27.08.2010
+
+10
+
+Entrata in vigore
+01.01.2011
+
+Elemento
+atto normativo
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
+
+500.500
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
+Decisione
+27.08.2010
+
+Entrata in vigore
+01.01.2011
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
+
+11
