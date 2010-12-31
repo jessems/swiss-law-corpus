@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.21"
 title: "Arrêté d'exécution de la loi sur les archives de l'Etat"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55578/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55582/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10473"
 format: "pdf"
 ---
@@ -18,20 +18,21 @@ Arrêté
 d'exécution de la loi sur les archives de l'Etat
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les archives de l'Etat, du 9 octobre 1989;
-sur la proposition des conseillers d'Etat, chefs des départements des
-Finances, de Justice et de l'Instruction publique,
+sur la proposition des conseillers d'Etat, chefs des départements des Finances,
+de Justice et de l'Instruction publique,
 arrête:
 
 CHAPITRE PREMIER
 Dispositions générales
 Organisation
 
-Article premier1) 1Les archives de l'Etat relèvent du Département de
-l'éducation, de la culture et des sports (ci-après: le département).
+Article premier1) 1Les archives de l'Etat relèvent du Département de la
+justice, de la sécurité et de la culture (ci-après: le département).
 2
 
 Elles sont conservées, administrées et mises en valeur par le service des
@@ -72,17 +73,21 @@ paraétatiques ainsi que celles des communes;
 d) publier des documents historiques concernant le canton de Neuchâtel;
 e) gérer une bibliothèque administrative et une bibliothèque consacrée à
 l'histoire.
-2
 
-Le service peut édicter des directives concernant le préarchivage, l'archivage,
-le tri et l'élimination de documents, ainsi que la consultation des archives.
 RLN XV 26
 1)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 442.21
+2
+
+Le service peut édicter des directives concernant le préarchivage, l'archivage,
+le tri et l'élimination de documents, ainsi que la consultation des archives.
 Archives parallèles Art. 4
 
 Il ne peut être constitué d'archives parallèles aux archives de l'Etat
@@ -139,20 +144,20 @@ conservation de documents.
 Elimination de
 documents
 
+2
+
 Art. 7 Le service des archives est l'autorité compétente pour autoriser
 l'élimination des documents importants.
 
+442.21
 CHAPITRE 3
 Archives
 Versement aux
 archives de l'Etat
 
-2
-
 Art. 8 Au terme de leur préarchivage, les documents conservés sont versés
 aux archives de l'Etat accompagnés d'un bordereau.
 
-442.21
 Destruction
 
 Art. 9 1Les documents qui ne présentent pas d'intérêt, selon l'avis du service
@@ -221,16 +226,15 @@ Droit de copie
 Art. 16 Les auteurs de publications faites à partir de documents des archives
 sont tenus d'en indiquer la source et d'en déposer un exemplaire auprès du
 service.
+3
 
+442.21
 CHAPITRE 5
 Dispositions spéciales
 Etat civil
 
 Art. 17 1En matière d'état civil, la délivrance d'extraits incombe aux officiers
 d'état civil des arrondissements concernés.
-3
-
-442.21
 2
 
 Pour le surplus, les archives de l'état civil sont soumises à l'ordonnance sur
@@ -254,21 +258,21 @@ Les travaux effectués pour d'autres collectivités publiques ou des particulier
 sont facturés sur les bases suivantes:
 Fr.
 
-a) heure .............................
+a) heure ............................
 
 40.–
 
-b) Copie de documents .....
+b) copie de documents .....
 
 20.– ou selon le tarif horaire lorsque le
 document présente des difficultés
 paléographiques ou linguistiques;
 
-c) photocopie A4 ...............
+c) photocopie A4 ..............
 
 1.– l'exemplaire
 
-d) photocopie A3 ...............
+d) photocopie A3 ..............
 
 3.– l'exemplaire
 
@@ -281,18 +285,12 @@ CHAPITRE 7
 Voies de recours
 Objet
 
-Art. 20 Les décisions du service peuvent faire l'objet d'un recours au
-département, puis au Tribunal administratif, conformément à la loi sur la
-procédure et la juridiction administratives, du 27 juin 19796).
+Art. 206) Les décisions du service peuvent faire l'objet d'un recours au
+département, puis au Tribunal cantonal, conformément à la loi sur la procédure
+et la juridiction administratives, du 27 juin 19797).
 
 CHAPITRE 8
 Dispositions finales
-Abrogation
-
-Art. 21 Les dispositions suivantes sont abrogées:
-a) règlement des archives de l'Etat, du 3 décembre 19657);
-b) règlement sur la conservation et l'élimination des documents judiciaires, du
-20 janvier 19708);
 
 2)
 3)
@@ -300,7 +298,6 @@ b) règlement sur la conservation et l'élimination des documents judiciaires, d
 5)
 6)
 7)
-8)
 
 4
 
@@ -308,13 +305,20 @@ RSN 211.112.1
 RSN 212.120; actuellement R du 5 juillet 2000 (FO 2000 N° 52)
 RLN IV 303; actuellement L du 26 août 1996 (RSN 166.10)
 RSN 166.101; actuellement R du 22 décembre 1997
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 152.130
-RLN III 624
-Non publié
 
 442.21
+Abrogation
+
+Art. 21 Les dispositions suivantes sont abrogées:
+a) règlement des archives de l'Etat, du 3 décembre 19658);
+b) règlement sur la conservation et l'élimination des documents judiciaires, du
+20 janvier 19709);
 c) règlement pour la conservation, le tri et l'élimination d'archives dans les
-services de l'Etat, du 9 septembre 19819).
+services de l'Etat, du 9 septembre 198110).
+
 Entrée en vigueur
 
 Art. 22
@@ -328,8 +332,12 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
+8)
 
+RLN III 624
 Non publié
+10)
+Non publié
+9)
 
 5
