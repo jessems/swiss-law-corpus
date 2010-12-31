@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/680"
 title: "Ordinanza del 19 novembre 2003 concernente l'obbligo di prestare servizio militare (OOPSM)"
 short: "OOPSM"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/680/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-680-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/680/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-680-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ concernente l’obbligo di prestare servizio militare
 512.21
 
 (OOPSM)
-del 19 novembre 2003 (Stato 1° gennaio 2010)
+del 19 novembre 2003 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 vista la legge militare del 3 febbraio 19951 (LM);
-visti gli articoli 11, 12 capoverso 2 e 13 capoverso 1 dell’ordinanza dell’Assemblea
-federale del 4 ottobre 20022 sull’organizzazione dell’esercito (Organizzazione
-dell’esercito, OEs),
+visti gli articoli 11 capoverso 1, 12 capoverso 2 e 13 dell’ordinanza dell’Assemblea
+federale del 4 ottobre 20022 sull’organizzazione dell’esercito (OEs),3
 ordina:
 
 Titolo primo: Oggetto e campo d’applicazione
@@ -44,8 +43,11 @@ c.
 
 la mutazione della funzione e del grado;
 
-d.3 l’esclusione dal servizio militare;
-e.4 l’esenzione dall’obbligo di prestare servizio militare.
+d.4
+
+l’esclusione dal servizio militare;
+
+e.5 l’esenzione dall’obbligo di prestare servizio militare.
 Art. 2
 
 Campo d’applicazione
@@ -86,8 +88,11 @@ RS 510.10
 2
 RS 513.1
 3
-Introdotta dal n. I dell’O del 10 dic. 2004 (RU 2004 5319).
+Nuovo testo del cma. giusta il n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 4
+Introdotta dal n. I dell’O del 10 dic. 2004 (RU 2004 5319).
+5
 Introdotta dal n. I dell’O del 10 dic. 2004 (RU 2004 5319).
 
 1
@@ -106,7 +111,7 @@ Art. 3
 Definizioni e abbreviazioni
 
 1 Le definizioni utilizzate nella presente ordinanza sono indicate negli allegati 1 e 3.
-1bis Lo Stato maggiore di condotta dell’esercito denomina i servizi d’istruzione.5
+1bis Lo Stato maggiore di condotta dell’esercito denomina i servizi d’istruzione.6
 2 Le forme maschili utilizzate nella presente ordinanza, quali «militare», «aspirante», «comandante», «superiore» ecc., si applicano tanto ai militari donne quanto ai
 militari uomini.
 
@@ -147,7 +152,7 @@ di prestare servizio militare, se sono d’accordo con tale misura.
 3 I militari comunicano il loro consenso per scritto.
 4 Essi sono prosciolti, se:
 
-5
+6
 
 2
 
@@ -249,8 +254,8 @@ aiutante sottufficiale: 620 giorni;
 
 Istruzione
 
-g.6 aiutante di stato maggiore: 630 giorni;
-h.7 aiutante maggiore e aiutante capo: 730 giorni.
+g.7 aiutante di stato maggiore: 630 giorni;
+h.8 aiutante maggiore e aiutante capo: 730 giorni.
 4 Gli ufficiali subalterni prestano 600 giorni di servizio d’istruzione.
 5 Per i militari che hanno assolto la scuola reclute prima del 31 dicembre 2003 sono
 
@@ -270,7 +275,7 @@ c.
 i furieri, i sergenti maggiori, i sergenti maggiori capi, gli aiutanti sottufficiali
 e gli ufficiali subalterni prestano 200 giorni al massimo in servizi di perfezionamento della truppa. Il totale obbligatorio di giorni di servizio d’istruzione non deve superare i 570 giorni complessivi per i furieri, i 590 giorni
 complessivi per i sergenti maggiori, i sergenti maggiori capi e gli aiutanti
-sottufficiali e i 770 giorni complessivi per gli ufficiali subalterni.8
+sottufficiali e i 770 giorni complessivi per gli ufficiali subalterni.9
 
 5bis Per i militari promossi prima del 1° gennaio 2008 ai gradi indicati di seguito
 sono applicabili le eccezioni seguenti:
@@ -282,7 +287,7 @@ gli aiutanti di stato maggiore prestano 670 giorni di servizio d’istruzione;
 b.
 
 gli aiutanti maggiori e gli aiutanti capi prestano 770 giorni di servizio
-d’istruzione.9
+d’istruzione.10
 
 6 Il totale obbligatorio di giorni di servizio d’istruzione dei capitani e degli ufficiali
 superiori si fonda sulla durata dell’esercizio di un comando o di una funzione conformemente all’articolo 50.
@@ -300,10 +305,10 @@ all’obbligo di prestare servizio militare incorporate nei distaccamenti d’es
 nonché le persone soggette all’obbligo di prestare servizio militare che non sono
 state incorporate in una formazione secondo l’articolo 60 LM sono chiamate ogni
 
-6
 7
 8
 9
+10
 
 4
 
@@ -313,8 +318,8 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 200
 (RU 2007 6751).
 Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4291 5887).
-Introdotto dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
+Introdotto dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291
+5887).
 
 Obbligo di prestare servizio militare
 
@@ -322,7 +327,7 @@ Obbligo di prestare servizio militare
 
 anno a prestare servizio per almeno 10 giorni. La chiamata in servizio ha luogo in
 funzione delle necessità di servizio. I giorni di servizio possono essere prestati anche
-singolarmente.10
+singolarmente.11
 Art. 10
 
 Militari in ferma continuata
@@ -334,9 +339,9 @@ a.
 
 militari con gradi di truppa: 300 giorni consecutivi;
 
-b.11 sergenti e sergenti capi: 430 giorni consecutivi;
-c.12 sergente maggiore, sergente maggiore capo e furiere: 500 giorni consecutivi;
-d.13 ufficiali subalterni: 600 giorni consecutivi.
+b.12 sergenti e sergenti capi: 430 giorni consecutivi;
+c.13 sergente maggiore, sergente maggiore capo e furiere: 500 giorni consecutivi;
+d.14 ufficiali subalterni: 600 giorni consecutivi.
 Art. 11
 
 Totale obbligatorio di giorni di servizio d’istruzione del personale
@@ -349,7 +354,7 @@ può essere chiamato a prestare alcun servizio d’istruzione delle formazioni, 
 
 servizi d’istruzione di base secondo l’allegato 4 sono prestati come servizi
 d’istruzione computabili.
-Art. 1214
+Art. 1215
 
 Computo dei giorni di servizio
 
@@ -374,14 +379,14 @@ licenziamento sono computati sul totale obbligatorio di giorni di servizio d’i
 
 in carcerazione preventiva durante un servizio d’istruzione su ordine dell’organo
 giudiziario militare competente sono computati sul totale obbligatorio di giorni di
-10
 11
 12
 13
 14
+15
 
-Introdotto dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
+Introdotto dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291
+5887).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6751).
 Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5319).
@@ -398,7 +403,7 @@ Istruzione
 servizio d’istruzione. In caso d’abbandono del procedimento o di assoluzione, sono
 computati sul totale obbligatorio di giorni di servizio d’istruzione anche i giorni di
 carcerazione sino al giorno del licenziamento, compreso, della rispettiva truppa.
-Art. 1315
+Art. 1316
 
 Computo dei fine settimana tra due servizi d’istruzione
 
@@ -445,7 +450,7 @@ d’istruzione.
 d’istruzione della loro formazione.
 4 I servizi d’istruzione degli ufficiali della riserva durano:
 
-15
+16
 
 6
 
@@ -464,9 +469,9 @@ Obbligo di prestare servizio militare
 
 512.21
 
-c.16 per i capitani e gli ufficiali superiori in seno agli stati maggiori di brigata: al
+c.17 per i capitani e gli ufficiali superiori in seno agli stati maggiori di brigata: al
 massimo 30 giorni nell’arco di due anni;
-d.17 per gli ufficiali di stato maggiore generale in seno agli stati maggiori di brigata: al massimo 40 giorni nell’arco di due anni.
+d.18 per gli ufficiali di stato maggiore generale in seno agli stati maggiori di brigata: al massimo 40 giorni nell’arco di due anni.
 5 Nell’ambito
 
 dei servizi d’istruzione delle formazioni, le persone soggette
@@ -487,9 +492,8 @@ assicurare la prontezza d’impiego.
 
 a.
 
-per corsi di ripetizione e corsi d’addestramento: di regola da mercoledì a
-venerdì, in caso di necessità d’istruzione particolari, al massimo cinque
-giorni feriali;
+per corsi di ripetizione e corsi d’addestramento: di regola da mercoledì a venerdì, in caso di necessità d’istruzione particolari, al massimo cinque giorni
+feriali;
 
 b.
 
@@ -518,27 +522,28 @@ d.
 
 gli alti ufficiali superiori: per sette giorni al massimo.
 
-Art. 15a18
+Art. 15a19
 
-Servizio nell’amministrazione militare e nelle sue aziende19
+Servizio nell’amministrazione militare 20
 
-Per la convocazione di militari destinati a prestare servizio nell’amministrazione
+1 Per la convocazione di militari destinati a prestare servizio nell’amministrazione
+
 militare e nelle sue aziende sono applicabili le seguenti definizioni:
-a.20 sovraccarico di lavoro straordinario: sovraccarico di lavoro che non è gestibile tempestivamente con il personale ordinario;
+a.21 sovraccarico di lavoro straordinario: sovraccarico di lavoro che non è gestibile tempestivamente con il personale ordinario;
 
-16
 17
 18
 19
 20
+21
 
-Introdotta dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
-Introdotta dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
+Introdotta dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291
+5887).
+Introdotta dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291
+5887).
 Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5319).
-Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5099).
+Nuovo testo giusta il n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6751).
 
@@ -555,6 +560,17 @@ conoscenze tecniche particolari: le conoscenze militari, tecniche o scientifiche
 un’assunzione a tempo pieno o parziale; o
 3. necessarie nell’ambito di un progetto classificato nel settore della sicurezza interna o esterna che includa l’accesso a informazioni, materiali o
 impianti classificati.
+
+2 Fanno parte dell’amministrazione militare secondo l’articolo 59 capoverso 2 LM:
+
+a.
+
+le unità amministrative dell’Aggruppamento Difesa; e
+
+b.
+
+le unità amministrative dei Cantoni incaricate dell’applicazione del diritto
+militare federale.22
 
 Art. 16
 
@@ -590,9 +606,10 @@ d’istruzione in casi di forza maggiore.
 
 2 Il capo dell’esercito, oltre alle ulteriori competenze attribuitegli dalla presente
 
-ordinanza, ha le competenze seguenti:21
+ordinanza, ha le competenze seguenti:23
 
-21
+22
+23
 
 8
 
@@ -611,16 +628,7 @@ c.
 ordina, in casi eccezionali, il frazionamento dei servizi d’istruzione di base,
 segnatamente nel caso di particolari esigenze concernenti l’istruzione o di
 riorganizzazioni;
-
-d.
-
-può esentare parzialmente o completamente gli ufficiali della riserva di
-determinati stati maggiori e funzioni dall’adempimento dei servizi d’istruzione;
-
-e.
-
-stabilisce chi dirige l’addestramento;
-
+Introdotto dal n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
 Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4291 5887).
 
@@ -628,12 +636,23 @@ Obbligo di prestare servizio militare
 
 512.21
 
-f.22 emana istruzioni sui dettagli amministrativi e riguardanti il servizio per i
+d.
+
+può esentare parzialmente o completamente gli ufficiali della riserva di determinati stati maggiori e funzioni dall’adempimento dei servizi d’istruzione;
+
+e.
+
+stabilisce chi dirige l’addestramento;
+
+f.24
+
+emana istruzioni sui dettagli amministrativi e riguardanti il servizio per i
 servizi di supporto all’istruzione.
+
 3 Lo Stato maggiore di condotta dell’esercito, oltre alle ulteriori competenze attribui-
 
-tegli dalla presente ordinanza, ha le competenze seguenti:23
-a.24 emana istruzioni sui dettagli amministrativi e riguardanti il servizio per i
+tegli dalla presente ordinanza, ha le competenze seguenti:25
+a.26 emana istruzioni sui dettagli amministrativi e riguardanti il servizio per i
 servizi di supporto all’istruzione;
 b.
 
@@ -681,13 +700,11 @@ informazione in merito alle assenze per servizio militare dei lavoratori.
 3 Esso impone ai militari di includere il servizio nella pianificazione delle loro
 
 attività civili.
-
-22
-23
 24
+25
+26
 
-Introdotta dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5099).
+Introdotta dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5099).
 Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4291 5887).
 Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
@@ -747,19 +764,18 @@ il militare deve compiere un altro servizio d’istruzione computato come serviz
 
 f.
 
-il militare è incorporato nella riserva, in formazioni d’istruzione e di supporto oppure non è incorporato in formazioni secondo l’articolo 3 dell’ordinanza del 26 novembre 200325 sull’organizzazione dell’esercito (OOE) e deve
+il militare è incorporato nella riserva, in formazioni d’istruzione e di supporto oppure non è incorporato in formazioni secondo l’articolo 3 dell’ordinanza del 26 novembre 200327 sull’organizzazione dell’esercito (OOE) e deve
 prestare servizio;
 
-g.26 per gestire catastrofi in Svizzera, oltre alle formazioni d’intervento sono
-necessarie ulteriori formazioni di aiuto in caso di catastrofe.
+g.28 per gestire catastrofi in Svizzera, oltre alle formazioni d’intervento sono necessarie ulteriori formazioni di aiuto in caso di catastrofe.
 2 I militari il cui servizio d’istruzione delle formazioni figura nell’affisso pubblico di
 
 chiamata in servizio militare ricevono un avviso di servizio 20 settimane prima
-dell’inizio di detto servizio.27
+dell’inizio di detto servizio.29
 
-25
-26
 27
+28
+29
 
 10
 
@@ -789,8 +805,9 @@ Chiamata in caso di procedura in corso
 decide sulla chiamata ai servizi d’istruzione delle formazioni.
 2 Le persone soggette all’obbligo di prestare servizio militare contro le quali è stata
 
-avviata una procedura di esclusione dal servizio militare personale secondo gli
-articoli 21 a 24 LM non vengono chiamate a prestare servizio fintanto che la procedura di esclusione è in corso.
+avviata una procedura di esclusione dall’esercito secondo l’articolo 22 capoverso 1
+LM o una procedura di degradazione secondo l’articolo 22a LM, non vengono
+chiamate a prestare servizio fintanto che la procedura è in corso.30
 Art. 23
 
 Chiamata di persone che hanno rifiutato di prestare servizio militare
@@ -813,10 +830,11 @@ all’adempimento del totale obbligatorio dei loro giorni di servizio.
 3 I militari che prestano servizi di supporto all’istruzione devono essere chiamati a
 
 prestare il medesimo numero di giorni di servizio previsto in caso di servizio nella
-propria formazione.28
+propria formazione.31
 4 I servizi d’istruzione possono essere prestati in parti quando:
 
-28
+30
+31
 
 a.
 
@@ -826,6 +844,8 @@ b.
 
 quando gli interessi privati delle persone soggette all’obbligo di prestare servizio militare o dei loro datori di lavoro prevalgono sull’interesse pubblico.
 
+Nuovo testo giusta il n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5099).
 
@@ -838,12 +858,12 @@ Istruzione
 5 I servizi d’istruzione sono considerati compiuti quando la somma dei singoli giorni
 
 di servizio non computabili ammonta al 20 per cento al massimo della durata totale
-del servizio d’istruzione.29
+del servizio d’istruzione.32
 6 Inoltre, nei servizi d’istruzione di base e nel servizio d’istruzione dei militari in
 
 ferma continuata, una successione ininterrotta di giorni non computabili sul totale
 obbligatorio di giorni di servizio d’istruzione può raggiungere il 10 per cento al
-massimo della durata totale del servizio d’istruzione.30
+massimo della durata totale del servizio d’istruzione.33
 7 Nell’anno in cui compiono i 34 anni, i militari con gradi di truppa e i sottufficiali,
 
 eccettuati i sottufficiali superiori, sono chiamati a servizi di perfezionamento della
@@ -854,7 +874,7 @@ vi è una necessità militare imperativa;
 
 b.
 
-ne fanno richiesta per scritto.31
+ne fanno richiesta per scritto.34
 
 Art. 25
 
@@ -868,11 +888,7 @@ a.
 
 nel caso di grave indizio di reato sottoposto alla giurisdizione militare o civile, la presenza della persona sospettata presso la truppa non è più tollerabile;
 
-b.
-
-durante il servizio è stata avviata una procedura per esclusione dal servizio
-militare secondo gli articoli 21–24 LM;
-
+b.35 durante il servizio è stata avviata una procedura di non reclutamento, di esclusione dall’esercito, di degradazione o di cambiamento di funzione secondo gli articoli 21, 22, 22a o 24 LM;
 c.
 
 è stata decisa una sospensione della chiamata secondo l’articolo 66;
@@ -893,9 +909,10 @@ di giorni di servizio computabili.
 
 2 Per la notifica scritta della decisione di licenziamento è competente:
 
-29
-30
-31
+32
+33
+34
+35
 
 12
 
@@ -913,10 +930,12 @@ Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4291 5887).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6751).
+Nuovo testo giusta il n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 
 Obbligo di prestare servizio militare
 
-Art. 25a32
+Art. 25a36
 
 512.21
 
@@ -928,12 +947,12 @@ i giorni festivi ufficiali per un numero importante di Cantoni che non cadono re
 2 Se un servizio d’istruzione inizia o finisce in un giorno festivo, il capo dell’esercito
 
 può stabilire nell’affisso di chiamata in servizio militare che la durata del servizio
-d’istruzione sia ridotta rispettivamente di uno o due giorni.33
+d’istruzione sia ridotta rispettivamente di uno o due giorni.37
 3 In questo caso, il giorno festivo non è computato sul totale obbligatorio di giorni di
 
 servizio d’istruzione e non dà diritto né al soldo né a un’indennità di perdita di
-guadagno.34
-4 ... 35
+guadagno.38
+4 ... 39
 
 Art. 26
 
@@ -957,8 +976,7 @@ necessità militare;
 
 b.
 
-una chiamata supplementare per il ricupero di 19 giorni per i militari in
-ritardo di oltre due corsi di ripetizione nell’adempimento del totale obbligatorio dei loro giorni di servizio d’istruzione.36
+una chiamata supplementare per il ricupero di 19 giorni per i militari in ritardo di oltre due corsi di ripetizione nell’adempimento del totale obbligatorio dei loro giorni di servizio d’istruzione.40
 
 Art. 27
 
@@ -967,22 +985,22 @@ Periodo della scuola reclute
 1 Le persone soggette all’obbligo di prestare servizio militare che hanno posticipato
 
 la scuola reclute fino all’esame di fine tirocinio o fino alla fine degli studi presso un
-istituto di formazione pedagogica o un liceo, assolvono la scuola reclute immediatamente successiva all’esame, alla fine degli studi o all’interruzione della formazione.37
-32
-33
-34
-35
+istituto di formazione pedagogica o un liceo, assolvono la scuola reclute immediatamente successiva all’esame, alla fine degli studi o all’interruzione della formazione.41
+
 36
 37
+38
+39
+40
+41
 
-Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
+Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6751).
 Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4291 5887).
 Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4291 5887).
-Abrogato dal n. I dell'O del 19 ago. 2009, con effetto dal 1° gen. 2010
-(RU 2009 4291 5887).
+Abrogato dal n. I dell'O del 19 ago. 2009, con effetto dal 1° gen. 2010 (RU 2009 4291
+5887).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6751).
 Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5319).
@@ -1031,14 +1049,14 @@ esami, comunque al più tardi nell’anno dopo aver superato l’esame federale.
 
 3 Il servizio pratico da compiere deve essere prestato in una scuola reclute o ecce-
 
-zionalmente:38
+zionalmente:42
 a.
 
 in un altro servizio d’istruzione di base;
 
 b.
 
-in servizi d’istruzione delle formazioni al di fuori della formazione d’incorporazione.39
+in servizi d’istruzione delle formazioni al di fuori della formazione d’incorporazione.43
 
 4 Lo Stato maggiore di condotta dell’esercito emana istruzioni, d’intesa con gli
 organi competenti per l’istruzione, i dettagli riguardanti l’adempimento del servizio
@@ -1049,13 +1067,11 @@ condotta I può aver luogo soltanto dopo l’adempimento del servizio pratico co
 tenente.
 6 Ai corsi di formazione di stato maggiore I e II possono essere chiamati soltanto gli
 
-ufficiali e i sottufficiali che hanno compiuto il corso di formazione tecnica; il
-comando dell’Istruzione superiore dei quadri dell’esercito decide in merito alle
-eccezioni.40
+ufficiali e i sottufficiali che hanno compiuto il corso di formazione tecnica; il comando dell’Istruzione superiore dei quadri dell’esercito decide in merito alle eccezioni.44
 
-38
-39
-40
+42
+43
+44
 
 14
 
@@ -1073,7 +1089,7 @@ Obbligo di prestare servizio militare
 7 I futuri comandanti compiono il corso di formazione tecnica al più tardi prima del
 
 pertinente servizio pratico. In merito a deroghe giustificate decide lo Stato maggiore
-di condotta dell’esercito.41
+di condotta dell’esercito.45
 
 Sezione 4: Spostamento del servizio
 Art. 29
@@ -1128,16 +1144,16 @@ personali.
 2 Le domande sono autorizzate soltanto quando gli interessi privati delle persone
 
 soggette all’obbligo di prestare servizio militare prevalgono sull’interesse pubblico
-al compimento del servizio d’istruzione.42
+al compimento del servizio d’istruzione.46
 3 Le domande sono respinte quando per le necessità del richiedente può bastare la
 
 concessione di un congedo personale, un’interruzione del servizio o l’adempimento
 di una parte del servizio.
-4 …43
+4 …47
 
-41
-42
-43
+45
+46
+47
 
 Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4291 5887).
@@ -1151,8 +1167,8 @@ Abrogato dal n. I dell’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2
 
 Istruzione
 
-Art. 3144
-Art. 3245
+Art. 3148
+Art. 3249
 
 Presentazione della domanda
 
@@ -1180,18 +1196,44 @@ Effetto della domanda e dello spostamento del servizio
 non è stato autorizzato.
 1bis Le domande insufficienti sotto il profilo formale o del contenuto sono rinviate ai
 
-richiedenti per rettifica entro un termine di 10 giorni. Non si entra nel merito di
-domande presentate tardivamente o che risultano insufficienti per la seconda volta.46
+richiedenti affinché provvedano alla rettifica entro un termine di dieci giorni. Non si
+entra nel merito di domande presentate tardivamente o che risultano carenti per la
+seconda volta.50
+1ter Le domande presentate meno di 14 giorni prima dell’inizio del servizio sono
+
+trasmesse dalle unità amministrative direttamente al comandante superiore sotto il
+quale il richiedente deve prestare servizio. Il comandante decide in merito alle
+domande. Può autorizzare il congedo personale, una prestazione parziale del servizio, un’interruzione del servizio o il licenziamento. Sono fatte salve le regolamentazioni particolari per la chiamata dei sottufficiali superiori e degli ufficiali nei servizi
+d’istruzione di base.51
 2 Se il motivo che ha portato all’autorizzazione di uno spostamento del servizio
 
 viene a mancare, il militare è tenuto a entrare in servizio conformemente alla chiamata originaria e a darne comunicazione senza indugio all’unità amministrativa che
 ha autorizzato il differimento.
-Art. 3447
+Art. 3452
 
 Competenze e procedura
 
 1 Le competenze per il trattamento delle domande sono disciplinate nell’allegato 5.
 2 Il capo dell’esercito stabilisce mediante istruzioni:
+
+48
+49
+50
+51
+52
+
+16
+
+Abrogato dal n. I dell’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6751).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+Introdotto dal n. I dell’O del 21 nov. 2007 (RU 2007 6751). Nuovo testo giusta il n. I 10
+dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+Introdotto dal n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+
+Obbligo di prestare servizio militare
 
 a.
 
@@ -1201,27 +1243,11 @@ b.
 
 il formato delle domande trasmesse per via elettronica.
 
+512.21
+
 3 Provvede a una prassi decisionale uniforme e può impartire istruzioni al riguardo
 
 agli organi cantonali interessati.
-
-44
-45
-46
-47
-
-16
-
-Abrogato dal n. I dell’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6751).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6751).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-
-Obbligo di prestare servizio militare
-
-512.21
 
 Sezione 5: Servizio volontario
 Art. 35
@@ -1259,7 +1285,7 @@ scritto la sua decisione al richiedente; il rifiuto va motivato e provvisto dell
 della formazione d’incorporazione.
 
 Sezione 6: Congedo
-Art. 3748
+Art. 3753
 
 Tipi di congedo
 
@@ -1269,26 +1295,23 @@ per la maggior parte dei militari che assolvono un servizio d’istruzione.
 1bis Il congedo generale lungo è il congedo generale della durata di più di tre giornate
 
 durante o tra i servizi d’istruzione di base. Il capo dell’esercito stabilisce le date e la
-durata dei congedi generali lunghi ed emana istruzioni sui dettagli amministrativi
-relativi a tali congedi.49
-2 Il congedo personale è il tempo libero concesso dal comandante competente su
-
-domanda personale.
-
-48
-49
+53
 
 Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5099).
-Introdotto dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
 
 17
 
 512.21
-Art. 38
 
 Istruzione
+
+durata dei congedi generali lunghi ed emana istruzioni sui dettagli amministrativi
+relativi a tali congedi.54
+2 Il congedo personale è il tempo libero concesso dal comandante competente su
+
+domanda personale.
+Art. 38
 
 Domanda di congedo personale
 
@@ -1306,38 +1329,34 @@ Concessione del congedo personale
 
 1 Il congedo personale è accordato:
 
-a.50 quando sussiste un motivo ai sensi dell’articolo 30 capoverso 2 per il quale
+a.55 quando sussiste un motivo ai sensi dell’articolo 30 capoverso 2 per il quale
 non è stata tuttavia presentata alcuna domanda di spostamento del servizio
 oppure la domanda è stata respinta in virtù dell’articolo 30 capoverso 3;
-b.51 quando gli interessi privati della persona soggetta all’obbligo di prestare servizio militare prevalgono sull’interesse pubblico al compimento del servizio.
+b.56 quando gli interessi privati della persona soggetta all’obbligo di prestare servizio militare prevalgono sull’interesse pubblico al compimento del servizio.
 2 In tutti gli altri casi, il comandante competente può concedere il congedo personale
-quando le prestazioni militari del richiedente e l’andamento del servizio lo consentono.52
+quando le prestazioni militari del richiedente e l’andamento del servizio lo consentono.57
 3 La decisione è comunicata per scritto ai richiedenti.
 4 Il capo dell’esercito provvede a una prassi unitaria per quanto concerne la conces-
 
 sione dei congedi.
 Art. 40
 
-Computo del congedo53
+Computo del congedo58
 
 1 I giorni del congedo generale nell’ambito del congedo per il fine settimana sono
 
 computati sul totale obbligatorio di giorni di servizio d’istruzione.
-2 I congedi generali lunghi ordinati durante o tra i servizi d’istruzione di base non
 
-sono computati sul totale obbligatorio di giorni di servizio d’istruzione.54
-3 In caso di congedo personale sono computati sul totale obbligatorio di giorni di
-servizio d’istruzione soltanto i giorni di viaggio.55
-
-50
-51
-52
-53
 54
 55
+56
+57
+58
 
 18
 
+Introdotto dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291
+5887).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6751).
 Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
@@ -1346,14 +1365,17 @@ Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5099).
 Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4291 5887).
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
 
 Obbligo di prestare servizio militare
 
 512.21
+
+2 I congedi generali lunghi ordinati durante o tra i servizi d’istruzione di base non
+
+sono computati sul totale obbligatorio di giorni di servizio d’istruzione.59
+3 In caso di congedo personale sono computati sul totale obbligatorio di giorni di
+
+servizio d’istruzione soltanto i giorni di viaggio.60
 
 Titolo quarto: Mutazione della funzione e del grado
 Capitolo 1: Qualificazione e proposta
@@ -1363,9 +1385,8 @@ Contenuto
 
 1 Con la qualificazione sono valutate le competenze personali, sociali, operative e
 
-tecniche dei militari.56
+tecniche dei militari.61
 2 Essa indica segnatamente se il militare interessato è idoneo ad assumere una nuova
-
 funzione.
 3 Costituisce il presupposto per l’assegnazione della pertinente proposta.
 
@@ -1376,10 +1397,9 @@ Persone da qualificare
 Ricevono una qualificazione:
 a.
 
-i partecipanti ai servizi d’istruzione di base, quando essi hanno prestato
-almeno dodici giorni di servizio computabili;
+i partecipanti ai servizi d’istruzione di base, quando essi hanno prestato almeno dodici giorni di servizio computabili;
 
-b.57 i quadri che nell’arco di un anno hanno prestato almeno 19 giorni di servizio
+b.62 i quadri che nell’arco di un anno hanno prestato almeno 19 giorni di servizio
 computabili in servizi d’istruzione delle formazioni, di cui almeno 5 giorni
 consecutivi nella medesima formazione;
 c.
@@ -1401,36 +1421,43 @@ proposta.
 3 Essa viene annullata se un aspirante non soddisfa più le condizioni per l’avanza-
 
 mento o l’assunzione di una funzione.
-Art. 44
 
-Procedura
-
-1 La qualificazione e la proposta sono notificate verbalmente e per scritto dopo
-
-l’approvazione da parte di un organo superiore. Se non è possibile una approvazione
-antecedente, le eventuali modifiche devono essere nuovamente notificate.58
-2 Una qualificazione approvata non può essere modificata a posteriori; è fatto salvo
-
-l’annullamento di una proposta.59
-3 Il capo dell’esercito emana istruzioni sui singoli elementi della procedura relativa
-
-alle qualificazioni e alle proposte per i militari, compreso il personale militare.
-56
-57
-58
 59
+60
+61
+62
 
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
 Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5319).
 Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5099).
-Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5319).
-Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5319).
 
 19
 
 512.21
 
 Istruzione
+
+Art. 44
+
+Procedura
+
+1 Le qualificazioni sono notificate verbalmente e per scritto dopo l’approvazione da
+
+parte di un organo superiore. Se non è possibile un’approvazione antecedente, le
+eventuali modifiche devono essere nuovamente notificate.63
+1bis Il comandante competente assegna una proposta soltanto se lo Stato maggiore
+dell’esercito, sulla base degli accertamenti secondo gli articoli 46, 57 e 66 capoverso
+1, ha confermato per scritto le condizioni da soddisfare.64
+2 Una qualificazione approvata non può essere modificata a posteriori; è fatto salvo
+
+l’annullamento di una proposta.65
+3 Il capo dell’esercito emana istruzioni sui singoli elementi della procedura relativa
+
+alle qualificazioni e alle proposte per i militari, compreso il personale militare.
 
 Capitolo 2: Incorporazione, nomina e rimozione
 Sezione 1: Incorporazione
@@ -1450,7 +1477,7 @@ ricoprire una funzione conformemente alle tabelle degli effettivi regolamentari.
 3 Le attribuzioni e le assegnazioni sono decise dal capo dell’esercito su proposta
 
 dell’organo competente.
-Art. 4660
+Art. 4666
 
 Incorporazione
 
@@ -1462,9 +1489,28 @@ a.
 
 deve essere dimostrato un corrispondente fabbisogno dell’esercito;
 
-b.
+b.67 il militare deve essere idoneo all’esercizio della funzione e beneficiare segnatamente delle necessarie conoscenze orali e scritte di una seconda lingua
+ufficiale. I superiori devono essere in grado di comunicare nelle lingue ufficiali dei subordinati;
+63
+64
+65
+66
+67
 
-il militare deve essere idoneo all’esercizio della funzione;
+20
+
+Nuovo testo giusta il n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Introdotto dal n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5319).
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+Nuovo testo giusta il n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+
+Obbligo di prestare servizio militare
+
+512.21
 
 c.
 
@@ -1496,21 +1542,10 @@ decide al riguardo su proposta del superiore competente.
 funzione per la quale nelle tabelle degli effettivi regolamentari è previsto un grado
 inferiore o superiore. Un’incorporazione in una funzione di un grado superiore può
 avvenire soltanto in sostituzione o ad interim.
-60
-
-20
-
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
-
-Obbligo di prestare servizio militare
-
-512.21
-
 7 L’incorporazione di alti ufficiali superiori può avvenire soltanto con l’approva-
 
 zione del capo del DDPS. Il capo dell’esercito emana istruzioni sui dettagli amministrativi della procedura d’incorporazione.
-Art. 4761
+Art. 4768
 
 Quadri che seguono un’istruzione
 
@@ -1525,8 +1560,7 @@ una necessità militare imperativa;
 
 b.
 
-la permanenza volontaria nel corpo di truppa o nella Grande Unità in cui
-erano incorporati in precedenza.
+la permanenza volontaria nel corpo di truppa o nella Grande Unità in cui erano incorporati in precedenza.
 
 Art. 48
 
@@ -1540,6 +1574,17 @@ l’organo competente designa il sostituto.
 2 L’esercizio di una funzione in sostituzione non dà diritto né a un conferimento
 
 definitivo, né alla chiamata al servizio d’istruzione per un grado superiore.
+68
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+
+21
+
+512.21
+
+Istruzione
+
 Art. 49
 
 Conferimento di un comando o di una funzione ad interim
@@ -1569,18 +1614,6 @@ seguono un’istruzione.
 
 obbligatoriamente compiere tutti i servizi d’avanzamento prima dell’assunzione del
 comando. Non può aver luogo alcuna incorporazione ad interim.
-
-61
-
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-
-21
-
-512.21
-
-Istruzione
-
 4 Il conferimento di un comando o di una funzione ad interim non dà diritto né al
 
 conferimento definitivo, né alla chiamata al servizio d’istruzione per un grado superiore o per una nuova funzione.
@@ -1599,9 +1632,9 @@ gli ufficiali di stato maggiore generale che hanno comandato un battaglione
 o un gruppo durante almeno tre anni possono essere incorporati come sottocapi di stato maggiore ad interim nello stato maggiore di una Grande Unità
 se si impegnano per scritto, nei confronti del comandante della Grande Unità
 o del superiore a lui equiparato, ad assolvere il corso di formazione di stato
-maggiore generale IV entro due anni dall’assunzione della funzione.62
+maggiore generale IV entro due anni dall’assunzione della funzione.69
 
-Art. 5063
+Art. 5070
 
 Durata dell’esercizio di una funzione
 
@@ -1609,15 +1642,31 @@ Durata dell’esercizio di una funzione
 
 a.
 
+69
+70
+
+22
+
 se è previsto un avanzamento:
 1. per i capitani e gli ufficiali superiori dei corpi di truppa, almeno tre corsi di ripetizione,
-2. per i comandanti d’unità ai fini dell’avanzamento ad aiuti di comando
-dei corpi di truppa, almeno tre corsi di ripetizione,
-3. per i capitani e gli ufficiali superiori delle Grandi Unità, almeno tre anni
-durante i quali sono prestati servizi di perfezionamento della truppa,
-4. per i sostituti dei comandanti, almeno due corsi di ripetizione;
+Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6751).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
 
+Obbligo di prestare servizio militare
+
+2.
+3.
+4.
 b.
+
+512.21
+
+per i comandanti d’unità ai fini dell’avanzamento ad aiuti di comando
+dei corpi di truppa, almeno tre corsi di ripetizione,
+per i capitani e gli ufficiali superiori delle Grandi Unità, almeno tre anni
+durante i quali sono prestati servizi di perfezionamento della truppa,
+per i sostituti dei comandanti, almeno due corsi di ripetizione;
 
 se non è previsto alcun avanzamento:
 1. per i capitani e gli ufficiali superiori delle Grandi Unità, da quattro a otto anni durante i quali sono prestati servizi di perfezionamento della
@@ -1632,19 +1681,6 @@ interessato.
 
 ciali di professione esercitano una funzione di milizia fino alla fine dell’anno in cui
 compiono i seguenti anni d’età:
-
-62
-63
-
-22
-
-Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-
-Obbligo di prestare servizio militare
-
 a.
 
 aiutanti: 32 anni;
@@ -1661,18 +1697,16 @@ d.
 
 aiutanti capi: 48 anni.
 
-512.21
-
 4 Tranne in caso di previo raggiungimento del limite d’età di cui all’articolo 13 LM
 
 o di reincorporazione nell’esercito attivo, per i capitani e gli ufficiali superiori
-l’esercizio di una funzione nella riserva dura almeno quattro anni.64
+l’esercizio di una funzione nella riserva dura almeno quattro anni.71
 5 Gli
 
 ufficiali incorporati nella riserva possono essere reincorporati nell’esercito
-attivo unicamente con il consenso scritto dell’interessato.65
+attivo unicamente con il consenso scritto dell’interessato.72
 
-6 Il presente articolo non è applicabile agli ufficiali specialisti.66
+6 Il presente articolo non è applicabile agli ufficiali specialisti.73
 
 Sezione 2: Nomina a ufficiale specialista
 Art. 51
@@ -1682,6 +1716,24 @@ Condizioni
 1 Le funzioni accessibili agli ufficiali specialisti sono stabilite nelle tabelle degli
 
 effettivi regolamentari.
+
+71
+72
+73
+
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+Introdotto dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291
+5887).
+Introdotto dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291
+5887).
+
+23
+
+512.21
+
+Istruzione
+
 2 Se nelle tabelle degli effettivi regolamentari sono indicati più gradi d’ufficiale, per
 
 quanto riguarda i diritti e gli obblighi dell’ufficiale specialista è determinante il
@@ -1700,50 +1752,28 @@ un corso di cinque giorni al massimo.
 2 Il corso d’introduzione è organizzato dai comandanti delle Grandi Unità nelle cui
 
 formazioni sono incorporati gli ufficiali specialisti.
-Art. 5367
+Art. 5374
 
 Revoca della nomina
 
 Qualora un ufficiale specialista non eserciti più la funzione d’ufficiale, la nomina di
 ufficiale specialista è revocata se tale nomina è avvenuta in base a un’attività professionale che non esercita più e:
-64
-65
-66
-67
-
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
-Introdotto dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
-Introdotto dal n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-
-23
-
-512.21
-
-Istruzione
-
 a.
 
-ha esercitato la funzione d’ufficiale per un periodo inferiore a sei anni;
-oppure
+ha esercitato la funzione d’ufficiale per un periodo inferiore a sei anni; oppure
 
 b.
 
 rinuncia volontariamente alla funzione d’ufficiale.
 
 Sezione 3: Nomina a cappellano militare
-Art. 5468
+Art. 5475
 
 Condizioni
 
-1 Per
+1 Per la nomina a cappellano militare devono essere soddisfatte le condizioni se-
 
-la nomina a cappellano militare devono essere soddisfatte le condizioni
-seguenti:
+guenti:
 a.
 
 idoneità al servizio militare;
@@ -1756,6 +1786,12 @@ d’istruzione di base specialistica.
 2 Per la nomina a cappellano militare evangelico-riformato devono inoltre essere
 
 soddisfatte le condizioni seguenti:
+
+74
+75
+
+24
+
 a.
 
 il riconoscimento come pastore oppure il riconoscimento della formazione
@@ -1764,6 +1800,15 @@ accademica o della formazione teologica equivalente e l’ordinazione da parte d
 b.
 
 la raccomandazione da parte dell’autorità ecclesiastica competente.
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+
+Obbligo di prestare servizio militare
+
+512.21
 
 3 Per la nomina a cappellano militare cattolico-romano devono inoltre essere soddi-
 
@@ -1793,17 +1838,6 @@ mil) di 19 giorni e un servizio pratico di cinque giorni al massimo.
 caposervizio dei cappellani militari assolve un corso di formazione tecnica
 (C tecn B capp mil capiservizio) di cinque giorni al massimo.
 
-68
-
-24
-
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
-
-Obbligo di prestare servizio militare
-
-512.21
-
 Sezione 4: Rimozione dal comando o dalla funzione
 Art. 56
 1 Gli ufficiali e i sottufficiali che nella loro funzione hanno ottenuto una qualifica-
@@ -1814,23 +1848,36 @@ servizio di prova in seno a un’altra formazione.
 
 comandante dell’altra formazione, tale servizio va indicato esplicitamente come
 servizio di prova.
-3
+3 Se il servizio di prova conferma l’incapacità o se nell’interesse della truppa si
 
-Se il servizio di prova conferma l’incapacità o se nell’interesse della truppa si
-impone la rimozione immediata dalla funzione, l’interessato va incorporato in una
-funzione del medesimo grado conforme alle sue attitudini.
-
-4 Se non esiste una simile funzione, l’organo competente propone l’esclusione dal
-servizio militare per incapacità conformemente all’articolo 69.
+impone la rimozione immediata dalla funzione, l’organo competente propone allo
+Stato maggiore di condotta dell’esercito di decidere una nuova funzione.76
+4 ...77
 
 Capitolo 3: Promozione
-Art. 5769
+Art. 5778
 
 Principi
 
 1 Non sussiste alcun diritto a un avanzamento o a una promozione a un determinato
 
 grado.
+76
+77
+78
+
+Nuovo testo giusta il n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Abrogato dal n. I 10 dell'O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5971).
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+
+25
+
+512.21
+
+Istruzione
+
 2 Per l’avanzamento o la promozione di un militare a un determinato grado devono
 
 essere soddisfatte le condizioni seguenti:
@@ -1838,11 +1885,9 @@ a.
 
 deve essere dimostrato un fabbisogno dell’esercito;
 
-b.
-
-il militare deve essere idoneo all’esercizio della funzione connessa con il
-grado più elevato;
-
+b.79 il militare deve essere idoneo all’esercizio della funzione connessa con il
+grado più elevato e beneficiare segnatamente delle necessarie conoscenze
+orali e scritte di una seconda lingua ufficiale;
 c.
 
 devono essere stati compiuti i servizi d’istruzione stabiliti per l’avanzamento
@@ -1865,17 +1910,6 @@ re nella vita civile e nell’esercito.
 base o hanno assolto singoli blocchi didattici durante la loro attività professionale
 non devono più assolvere i medesimi blocchi didattici per un avanzamento o una
 promozione.
-69
-
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
-
-25
-
-512.21
-
-Istruzione
-
 5 I servizi d’istruzione di cui all’allegato 4 sono considerati compiuti anche quando
 
 sono stati compiuti un altro servizio d’istruzione o un’altra istruzione aventi contenuti didattici identici o comparabili. Lo Stato maggiore di condotta dell’esercito
@@ -1908,13 +1942,25 @@ sostituto del capogruppo;
 
 a.
 
+79
+
+26
+
 per il grado di appuntato:
 1. nei servizi d’istruzione di base: cinque per cento dell’effettivo reale dei
 soldati;
-2. nei servizi d’istruzione delle formazioni: dieci per cento dell’effettivo
-reale dei soldati;
+Nuovo testo giusta il n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 
+Obbligo di prestare servizio militare
+
+2.
 b.
+
+512.21
+
+nei servizi d’istruzione delle formazioni: dieci per cento dell’effettivo
+reale dei soldati;
 
 per il grado di appuntato capo: il numero corrispondente all’effettivo reale di
 sergenti incorporati.
@@ -1928,35 +1974,23 @@ Promozione al grado di sergente capo
 
 1 Dopo aver assolto l’avanzamento, i sergenti che hanno ricevuto qualificazioni
 
-molto buone o ottime possono essere promossi al grado di sergente capo.70
+molto buone o ottime possono essere promossi al grado di sergente capo.80
 2 Per ogni formazione il numero di sergenti capi può corrispondere al massimo
 
 all’effettivo reale di capisezione incorporati.
 3 Nelle formazioni di professionisti è consentito superare i limiti massimi di cui al
 
 capoverso 2; le promozioni si fondano esclusivamente sull’allegato 4.
-
-70
-
-26
-
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-
-Obbligo di prestare servizio militare
-
 Art. 60
-
-512.21
 
 Promozione dei sottufficiali di professione ad aiutante sottufficiale
 
 1 I futuri sottufficiali di professione sono promossi al grado di aiutante sottufficiale
 
 dopo aver assolto il corso d’istruzione di base della Scuola per sottufficiali di professione dell’esercito, senza ulteriori condizioni.
-2 …71
+2 …81
 
-Art. 6172
+Art. 6182
 
 Promozione a ufficiale superiore
 
@@ -1975,7 +2009,22 @@ unicamente chi ha compiuto 38 anni.
 5 Può essere promosso colonnello unicamente chi ha compiuto 42 anni.
 6 In merito a deroghe giustificate decide il capo del DDPS.
 
+80
+81
+82
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+Abrogato dal n. I dell’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6751).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+
+27
+
+512.21
 Art. 62
+
+Istruzione
 
 Gradi multipli
 
@@ -1988,11 +2037,11 @@ dopo avere rivestito per quattro anni il grado precedente.
 è consentita soltanto al grado immediatamente superiore.
 3 Per le promozioni in virtù del presente articolo, prima dell’assegnazione della
 
-proposta per il grado superiore occorre il consenso scritto del militare interessato.73
+proposta per il grado superiore occorre il consenso scritto del militare interessato.83
 4 Gli ufficiali di stato maggiore generale, i quadri che seguono un’istruzione e gli
 
 ufficiali specialisti non possono essere promossi o nominati in virtù del presente
-articolo.74
+articolo.84
 Art. 63
 
 Conferimento di un grado a tempo determinato
@@ -2000,27 +2049,8 @@ Conferimento di un grado a tempo determinato
 1 Per la durata del loro soggiorno all’estero, il capo dell’esercito conferisce il grado
 
 militare imperativamente necessario per l’impiego, sino al grado di colonnello, alle
-
-71
-72
-73
-74
-
-Abrogato dal n. I dell’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6751).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5319).
-Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5319). Nuovo testo giusta il n. I
-dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291 5887).
-
-27
-
-512.21
-
-Istruzione
-
 persone che, per incarico della Confederazione, adempiono all’estero i mandati
-seguenti:75
+seguenti:85
 a.
 
 esercitano una carica particolare o una determinata funzione in rapporto con
@@ -2037,7 +2067,7 @@ sono impiegati nel quadro di un’operazione di mantenimento della pace.
 2 Il Consiglio federale può conferire a tempo determinato agli ufficiali un grado di
 
 alto ufficiale superiore se, in Svizzera e all’estero, esercitano una determinata funzione nell’esercito oppure sono impiegati per incarico della Confederazione per
-adempiere un compito speciale.76
+adempiere un compito speciale.86
 3 Alla fine dell’impiego i militari tornano a rivestire il loro grado originario.
 
 Art. 64
@@ -2050,6 +2080,25 @@ zione del capo del DDPS.
 2 Il capo dell’esercito emana istruzioni sui dettagli amministrativi relativi alla proce-
 
 dura di promozione.
+
+83
+84
+85
+86
+
+28
+
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5319).
+Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5319). Nuovo testo giusta il n. I
+dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291 5887).
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
+
+Obbligo di prestare servizio militare
+
+512.21
 
 Capitolo 4: Mutazioni illecite
 Art. 65
@@ -2078,22 +2127,7 @@ Principi
 1 I militari la cui situazione personale non è ordinata, possono, unicamente con
 
 l’approvazione dello Stato maggiore di condotta dell’esercito:
-
-75
-76
-
-28
-
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
-
-Obbligo di prestare servizio militare
-
-512.21
-
-a.77 compiere un servizio d’istruzione di base; non necessita di alcuna approvazione l’assolvimento del reclutamento;
+a.87 compiere un servizio d’istruzione di base;
 b.
 
 assumere una nuova funzione;
@@ -2118,8 +2152,8 @@ misure precauzionali.
 
 3 Sono considerate situazioni personali non ordinate:
 
-a.78 un procedimento penale in sospeso per un crimine o un delitto;
-b.79 una condanna per un crimine o un delitto, sempre che sia stata pronunciata
+a.88 un procedimento penale in sospeso per un crimine o un delitto;
+b.89 una condanna per un crimine o un delitto, sempre che sia stata pronunciata
 una pena detentiva, una pena pecuniaria, un lavoro di pubblica utilità oppure
 una misura detentiva;
 c.
@@ -2130,7 +2164,27 @@ d.
 
 una procedura di fallimento in sospeso;
 
+dbis.90i motivi d’impedimento per la cessione dell’arma personale;
+
+87
+88
+89
+90
+
+Nuovo testo giusta il n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+Introdotta dal n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+
+29
+
+512.21
 e.
+
+Istruzione
 
 altre situazioni che mettono in discussione l’idoneità del militare alla funzione attualmente esercitata o a quella prevista.
 
@@ -2138,51 +2192,48 @@ altre situazioni che mettono in discussione l’idoneità del militare alla funz
 
 accertamenti presso terzi; nei casi di cui al capoverso 3 lettera e, soltanto con il
 consenso del militare.
-Art. 6780
+Art. 6791
 
 Condanna
 
-1 In caso di sospensione condizionale o di sospensione condizionale parziale della
+1 A un militare condannato la cui condanna è passata in giudicato, l’approvazione
 
-pena, a un militare condannato la cui condanna è passata in giudicato, di regola
-l’approvazione secondo l’articolo 66 capoverso 1 può essere concessa soltanto dopo
-la scadenza del periodo di prova.
-2 Lo Stato maggiore dell’esercito può prorogare il differimento oppure, a richiesta,
+secondo l’articolo 66 capoverso 1 può essere concessa nel caso di:
+a.
 
-ridurne la durata, se ciò è indicato sulla base del comportamento del militare condannato.
-3 In caso di esecuzione di una pena senza condizionale o nel caso di una misura
-privativa della libertà, l’approvazione non può essere concessa finché la condanna
-figura ancora nel casellario giudiziale giusta l’articolo 369 del Codice penale81.
+una pena pecuniaria sino a 30 aliquote giornaliere o lavori di pubblica utilità
+sino a 120 ore;
 
-77
-78
-79
-80
-81
+b.
 
-Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4291 5887).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-RS 311.0
+una pena pecuniaria di più di 30 aliquote giornaliere, con la condizionale o
+con la condizionale parziale, oppure una pena detentiva, con la condizionale
+o con la condizionale parziale, oppure un lavoro di pubblica utilità di più di
+120 ore, con la condizionale o con la condizionale parziale: dopo la scadenza
+del periodo di prova; lo Stato maggiore dell’esercito può tuttavia prorogare il
+periodo d’attesa oppure, a richiesta, ridurne la durata, se ciò è indicato sulla
+base del comportamento del militare condannato;
 
-29
+c.
 
-512.21
+una pena pecuniaria di più di 30 aliquote giornaliere, senza condizionale,
+oppure una pena detentiva, senza condizionale, oppure un lavoro di pubblica
+utilità di più di 120 ore oppure una misura privativa della libertà: al più presto cinque anni dopo l’esecuzione della sanzione;
 
-Istruzione
+d.
 
+pene o misure secondo la legge federale del 20 giugno 200392 sul diritto penale minorile: a titolo eccezionale dopo una valutazione del singolo caso.
+
+2 Lo Stato maggiore di condotta dell’esercito provvede a una prassi decisionale
+
+uniforme.
 Art. 68
 
 Promozione con effetto retroattivo
 
 1 L’aspirante può essere promosso retroattivamente alla data prevista inizialmente:
 
-a.82 nell’ambito di un procedimento penale in sospeso per un crimine o un delitto: in caso di desistenza dal procedimento penale o di assoluzione;
+a.93 nell’ambito di un procedimento penale in sospeso per un crimine o un delitto: in caso di desistenza dal procedimento penale o di assoluzione;
 b.
 
 non esiste più alcun attestato di carenza di beni dopo pignoramento o alcun
@@ -2195,18 +2246,106 @@ il fallimento è stato revocato.
 2 Se la procedura di fallimento è sospesa per mancanza di attivi, egli può essere
 
 promosso al più presto soltanto dopo la pertinente sospensione.
+91
+92
+93
 
-Titolo sesto: Esclusione dal servizio militare
+30
+
+Nuovo testo giusta il n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+RS 311.1
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+
+Obbligo di prestare servizio militare
+
+512.21
+
+Titolo sesto:94
+Non reclutamento, esclusione dall’esercito e degradazione
 Art. 69
-1 Gli ufficiali e i sottufficiali non idonei a qualsiasi funzione del loro grado sono
-esclusi dal servizio militare.
-2 Lo Stato maggiore di condotta dell’esercito è competente per le decisioni concer-
 
-nenti le esclusioni dal servizio militare e le riammissioni conformemente agli articoli
-21–24 LM.
-3 La procedura è retta dalla legge federale del 20 dicembre 196883 sulla procedura
+Non reclutamento, esclusione dall’esercito
+
+1 Nella decisione in merito al non reclutamento secondo l’articolo 21 capoverso 1
+
+LM o l’esclusione dall’esercito secondo l’articolo 22 capoverso 1 LM lo Stato
+maggiore di condotta dell’esercito considera segnatamente:
+a.
+
+il reato, la reputazione, il grado e la funzione della persona interessata;
+
+b.
+
+i diritti di terzi;
+
+c.
+
+l’esigibilità per altri militari di prestare servizio con la persona interessata;
+
+d.
+
+l’immagine dell’esercito nell’opinione pubblica.
+
+2 Con la decisione in merito all’esclusione, lo Stato maggiore di condotta dell’eser-
+
+cito decide anche su una degradazione.
+3 Esso provvede a una prassi decisionale uniforme.
+4 La procedura è retta dalla legge federale del 20 dicembre 196895 sulla procedura
+amministrativa.
+
+Art. 69a
+
+Degradazione
+
+1 Lo
+
+Stato maggiore di condotta dell’esercito decide caso per caso in merito
+all’entità della degradazione di un militare. Esso considera segnatamente:
+a.
+
+il reato, la reputazione, il grado e la funzione della persona interessata;
+
+b.
+
+i diritti di terzi;
+
+c.
+
+l’esigibilità per altri militari di prestare servizio con la persona interessata;
+
+d.
+
+l’immagine dell’esercito nell’opinione pubblica.
+
+2 Se la persona interessata ha già raggiunto il limite d’età dell’obbligo di prestare
+servizio militare per il suo nuovo grado, è prosciolta dall’obbligo di prestare servizio
+militare.
+3 La persona che a causa di un reato si è resa indegna di rivestire qualsiasi grado, è
+
+esclusa senza onori dall’esercito e le viene revocato ogni grado.
+4 Lo Stato maggiore di condotta dell’esercito provvede a una prassi decisionale
+
+uniforme.
+5 La procedura è retta dalla legge federale del 20 dicembre 196896 sulla procedura
 
 amministrativa.
+
+94
+95
+96
+
+Nuovo testo giusta il n. I 10 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+RS 172.021
+RS 172.021
+
+31
+
+512.21
+
+Istruzione
 
 Titolo settimo: Esenzione dall’obbligo di prestare servizio militare
 Capitolo 1: Disposizioni generali
@@ -2229,21 +2368,7 @@ all’attività della persona esentata dal servizio.
 2 La persona esentata dal servizio che non viene reincorporata nell’esercito è pro-
 
 sciolta dall’obbligo di prestare servizio militare.
-
-82
-83
-
-30
-
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-RS 172.021
-
-Obbligo di prestare servizio militare
-
 Art. 72
-
-512.21
 
 Competenze
 
@@ -2257,7 +2382,8 @@ testimoni.
 4 Esso decide in merito alla reincorporazione nell’esercito al venir meno del motivo
 
 dell’esenzione dal servizio.
-5 La procedura è retta dalla legge federale del 20 dicembre 196884 sulla procedura
+5 La procedura è retta dalla legge federale del 20 dicembre 196897 sulla procedura
+
 amministrativa.
 
 Capitolo 2: Membri dell’Assemblea federale secondo l’articolo 17 LM
@@ -2267,6 +2393,16 @@ che, a causa di una sessione o di una seduta, non possono assolvere, o possono
 assolvere soltanto parzialmente, un servizio d’istruzione o un servizio d’appoggio, lo
 comunicano il più presto possibile per scritto allo Stato maggiore di condotta
 dell’esercito.
+
+97
+
+32
+
+RS 172.021
+
+Obbligo di prestare servizio militare
+
+512.21
 
 Capitolo 3: Esenzione dal servizio per attività indispensabili secondo gli
 articoli 18 e 19 LM
@@ -2282,27 +2418,16 @@ della durata di almeno un anno oppure di durata indeterminata e se l’attività
 
 esenzione dal servizio, eccettuato l’assolvimento della scuola reclute di polizia o del
 corso d’introduzione I delle guardie di confine.
-Art. 74a85
+Art. 74a98
 
 Assolvimento della scuola reclute
 
 Ai fini dell’applicazione dell’articolo 18 capoverso 5 LM, la scuola reclute è considerata assolta quando:
 a.
 
-84
-85
-
 sono adempiute le condizioni di cui all’articolo 24 capoverso 5; oppure
 
-RS 172.021
-Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6751).
-
-31
-
-512.21
 b.
-
-Istruzione
 
 è già iniziato un avanzamento militare e la conclusione della scuola reclute
 prima dei 26 anni può essere esclusa.
@@ -2312,6 +2437,9 @@ Art. 75
 Ecclesiastici
 
 Sono considerati ecclesiastici nel senso dell’articolo 18 capoverso 1 lettera b LM:
+
+98
+
 a.
 
 i teologi protestanti o di una Chiesa evangelica libera, ordinati o consacrati,
@@ -2338,10 +2466,23 @@ le persone appartenenti a una comunità religiosa cristiana o a una congregazion
 d.
 
 le persone appartenenti a una comunità religiosa o a una corporazione religiosa stabilmente organizzata, sempreché:
-1. abbiano ricevuto dalla loro comunità o corporazione religiosa un mandato spirituale, abbiano almeno 25 anni, abbiano ricevuto una pertinente formazione spirituale di almeno tre anni e la comunità religiosa o la
+
+Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6751).
+
+33
+
+512.21
+
+Istruzione
+
+1.
+
+2.
+
+abbiano ricevuto dalla loro comunità o corporazione religiosa un mandato spirituale, abbiano almeno 25 anni, abbiano ricevuto una pertinente formazione spirituale di almeno tre anni e la comunità religiosa o la
 corporazione conti almeno 2000 membri in Svizzera; un ulteriore operatore spirituale può essere esentato dal servizio per ogni 800 ulteriori
 aderenti; oppure
-2. vivano in una comunità con vita e regole comuni, abbiano pronunciato
+vivano in una comunità con vita e regole comuni, abbiano pronunciato
 un voto o una promessa e siano attivi per la comunità o per la corporazione.
 
 Art. 76
@@ -2351,20 +2492,9 @@ Sanità pubblica
 1 Sono considerate installazioni mediche della sanità pubblica nell’ambito del servi-
 
 zio sanitario conformemente all’articolo 18 capoverso 1 lettera c LM le installazioni
-ai sensi dell’articolo 39 capoverso 1 della legge federale del 18 marzo 199486
+ai sensi dell’articolo 39 capoverso 1 della legge federale del 18 marzo 199499
 sull’assicurazione malattie (LAMal) e quelle del servizio di emotrasfusione della
 Croce Rossa Svizzera.
-
-86
-
-32
-
-RS 832.10
-
-Obbligo di prestare servizio militare
-
-512.21
-
 2 Sono considerati personale indispensabile per garantire il funzionamento di tali
 
 installazioni:
@@ -2372,11 +2502,10 @@ a.
 
 i direttori, gli amministratori di ospedali e i dirigenti d’esercizio;
 
-b.87 i primari e i capi servizio, eccettuati i capiclinica e i medici assistenti, i dentisti (se sono formati in chirurgia mascellare) e i farmacisti.
+b.100 i primari e i capi servizio, eccettuati i capiclinica e i medici assistenti, i dentisti (se sono formati in chirurgia mascellare) e i farmacisti.
 c.
 
-gli infermieri in possesso di un diploma professionale rilasciato o riconosciuto dalla Croce Rossa Svizzera, dalla Società svizzera di psichiatria o
-dalle autorità sanitarie cantonali;
+gli infermieri in possesso di un diploma professionale rilasciato o riconosciuto dalla Croce Rossa Svizzera, dalla Società svizzera di psichiatria o dalle autorità sanitarie cantonali;
 
 d.
 
@@ -2388,30 +2517,42 @@ Servizi di salvataggio, servizi di polizia, corpi pompieri e servizi
 di difesa
 
 Sono esentati dal servizio militare:
+
+99
+100
+
 a.
 
 i membri di servizi di salvataggio ai sensi dell’articolo 56 dell’ordinanza del
-27 giugno 199588 sull’assicurazione malattie (OAMal) che esercitano una
+27 giugno 1995101 sull’assicurazione malattie (OAMal) che esercitano una
 funzione secondo l’articolo 76 o i sanitari di salvataggio in possesso di un
 diploma federale riconosciuto;
 
 b.
 
 i membri dei servizi di polizia della Confederazione, dei Cantoni, delle Città
-o dei Comuni necessari per adempiere i compiti di polizia giudiziaria, di
-sicurezza e della circolazione;
+o dei Comuni necessari per adempiere i compiti di polizia giudiziaria, di sicurezza e della circolazione;
+
+RS 832.10
+Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5099).
+101 RS 832.102
+
+34
+
+Obbligo di prestare servizio militare
 
 c.
+
+Art. 78
+
+512.21
 
 i membri dei corpi pompieri professionisti e delle basi di pompieri nonché le
 persone che esercitano la funzione di comandante dei pompieri, di sostituto
 del comandante dei pompieri, di ufficiale dei pompieri, di operatore di apparecchi, di capo delle divisioni speciali, di portatore di apparecchi per la protezione della respirazione, di custode di apparecchi per la protezione della
 respirazione, di specialista della difesa C e di specialista della difesa contro
-le radiazioni dei corpi pompieri e dei servizi di difesa riconosciuti dallo
-Stato.
-
-Art. 78
-
+le radiazioni dei corpi pompieri e dei servizi di difesa riconosciuti dallo Stato.
 Istituti, carceri e riformatori
 
 1 Sono considerati istituti, carceri e riformatori secondo l’articolo 18 capoverso 1
@@ -2422,21 +2563,10 @@ un’inchiesta penale o in stato di carcerazione preventiva.
 2 Sono esentati dall’obbligo di prestare servizio militare:
 
 a.
-87
-88
 
 i direttori responsabili e i loro sostituti;
 
-Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5099).
-RS 832.102
-
-33
-
-512.21
 b.
-
-Istruzione
 
 le persone impiegate nel servizio di sicurezza o incaricate della sorveglianza
 diretta di detenuti.
@@ -2457,19 +2587,28 @@ b.
 
 imprese di telecomunicazione: la Swisscom SA in quanto provider del servizio universale;
 
-c.89 imprese di trasporto titolari di una concessione federale: tutte le imprese di
-trasporto concessionarie comprendenti imprese ferroviarie, funiviarie, di
-filobus, di autobus e di navigazione nonché le imprese ferroviarie che, sulla
+c.102 imprese di trasporto titolari di una concessione federale: tutte le imprese di
+trasporto concessionarie comprendenti imprese ferroviarie, funiviarie, di filobus, di autobus e di navigazione nonché le imprese ferroviarie che, sulla
 base di un’autorizzazione di accesso alla rete di cui all’articolo 9a capoverso
-1 della legge federale del 20 dicembre 195790 sulle ferrovie eseguono regolarmente trasporti di merci;
+1 della legge federale del 20 dicembre 1957103 sulle ferrovie eseguono regolarmente trasporti di merci;
 d.
 
-impiegati indispensabili in situazioni straordinarie per la Cooperazione
-nazionale per la sicurezza: persone che adempiono compiti che anche in
-situazioni straordinarie devono essere svolti per provvedere al servizio
-postale, al servizio universale nell’ambito delle telecomunicazioni e per
-l’adempimento dei mandati di prestazione delle imprese di trasporto concessionarie; nella valutazione del mandato di prestazioni non è considerato il
-traffico escursionistico.
+impiegati indispensabili in situazioni straordinarie per la Cooperazione nazionale per la sicurezza: persone che adempiono compiti che anche in situazioni straordinarie devono essere svolti per provvedere al servizio postale, al
+servizio universale nell’ambito delle telecomunicazioni e per l’adempimento
+dei mandati di prestazione delle imprese di trasporto concessionarie; nella
+valutazione del mandato di prestazioni non è considerato il traffico escursionistico.
+
+102
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+103 RS 742.101
+
+35
+
+512.21
+
+Istruzione
 
 2 Il DDPS designa le persone di cui al capoverso 1 lettera d d’intesa con La Posta
 
@@ -2478,27 +2617,12 @@ dell’energia e delle comunicazioni.
 3 Le persone indispensabili dei servizi postali di cui al capoverso 1 lettera a sono
 
 esentate dal servizio al più presto nell’anno civile in cui compiono 31 anni.
-Art. 8091
-
-89
-90
-91
-
-34
-
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
-RS 742.101
-Abrogato dal n. I dell’O del 9 nov. 2005, con effetto dal 1° gen. 2006 (RU 2005 5099).
-
-Obbligo di prestare servizio militare
-
-512.21
+Art. 80104
 
 Capitolo 4:
 Impiego nella protezione civile o in altri settori della Cooperazione
-nazionale per la sicurezza92
-Sezione 1: Impiego conformemente all’articolo 61 LM93
+nazionale per la sicurezza105
+Sezione 1: Impiego conformemente all’articolo 61 LM106
 Art. 81
 
 Principio
@@ -2512,7 +2636,7 @@ a.
 
 abbiano almeno 30 anni;
 
-b.94 l’effettivo necessario per la funzione che esse esercitano nella formazione
+b.107 l’effettivo necessario per la funzione che esse esercitano nella formazione
 d’incorporazione sia coperto.
 2 Non sono messi a disposizione:
 
@@ -2532,40 +2656,39 @@ Condizioni
 
 Sono considerati superiori o specialisti conformemente all’articolo 61 LM:
 
-92
-93
-94
-95
+104
+105
+106
+107
 
 a.
 
 nel caso della protezione civile: le persone obbligate a prestare servizio di
-protezione civile secondo l’articolo 2 dell’ordinanza del 9 dicembre 200395
+protezione civile secondo l’articolo 2 dell’ordinanza del 9 dicembre 2003108
 sulle funzioni, i gradi e il soldo nella protezione civile (OFGS);
 
 b.
 
 nel caso degli organi di condotta civili: le persone che esercitano le pertinenti funzioni conformemente al diritto applicabile;
 
-c.
-
-nel caso delle basi di pompieri: le persone che esercitano una funzione
-secondo l’articolo 77 lettera c e che in tale funzione prestano annualmente
-almeno 20 giorni interi di servizio.
-
+Abrogato dal n. I dell’O del 9 nov. 2005, con effetto dal 1° gen. 2006 (RU 2005 5099).
 Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5319).
 Introdotta dal n. I dell’O del 10 dic. 2004 (RU 2004 5319).
 Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4291 5887).
-RS 520.112
+108 RS 520.112
 
-35
+36
+
+Obbligo di prestare servizio militare
+
+c.
 
 512.21
 
-Istruzione
+nel caso delle basi di pompieri: le persone che esercitano una funzione secondo l’articolo 77 lettera c e che in tale funzione prestano annualmente almeno 20 giorni interi di servizio.
 
-Sezione 2:96
+Sezione 2:109
 Dispensa e congedo dal servizio d’appoggio e dal servizio attivo
 conformemente all’articolo 145 LM
 Art. 82a
@@ -2609,17 +2732,14 @@ non è sufficiente o non è appropriato un congedo durante parti del servizio.
 rimanente sono applicabili per analogia gli articoli 37 capoverso 2, 38 e 39.
 5 In casi urgenti, lo Stato maggiore di condotta dell’esercito può, per ovviare a
 
-situazioni d’emergenza o di penuria, decidere dispense o congedi generali per
-determinati gruppi di persone che assumono compiti importanti.
+situazioni d’emergenza o di penuria, decidere dispense o congedi generali per determinati gruppi di persone che assumono compiti importanti.
 Art. 82b
 
 Compiti importanti
 
 Sono considerati compiti importanti le attività:
 
-96
-
-36
+109
 
 a.
 
@@ -2642,16 +2762,17 @@ delle installazioni mediche della sanità pubblica;
 e.
 
 dei servizi di salvataggio attivi nel salvataggio di persone;
+Introdotta dal n. I dell’O del 10 dic. 2004 (RU 2004 5319).
+
+37
+
+512.21
+
+Istruzione
 
 f.
 
 dei servizi d’intervento dei corpi di pompieri e dei servizi di difesa riconosciuti dallo Stato;
-
-Introdotta dal n. I dell’O del 10 dic. 2004 (RU 2004 5319).
-
-Obbligo di prestare servizio militare
-
-512.21
 
 g.
 
@@ -2712,12 +2833,11 @@ Capitolo 1: Esecuzione
 Art. 83
 Il DDPS emana gli atti legislativi esecutivi necessari ed è incaricato dell’esecuzione
 della presente ordinanza.
+38
 
-37
+Obbligo di prestare servizio militare
 
 512.21
-
-Istruzione
 
 Capitolo 2: Diritto previgente: abrogazione e modifica
 Art. 84
@@ -2727,36 +2847,31 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 20 settembre 199997 concernente la durata dell’obbligo di
-prestare servizio militare, i servizi d’istruzione nonché le promozioni e
-mutazioni nell’esercito;
+l’ordinanza del 20 settembre 1999110 concernente la durata dell’obbligo di
+prestare servizio militare, i servizi d’istruzione nonché le promozioni e mutazioni nell’esercito;
 
 b.
 
-l’ordinanza del 18 ottobre 199598 concernente l’esenzione dal servizio militare;
+l’ordinanza del 18 ottobre 1995111 concernente l’esenzione dal servizio militare;
 
 c.
 
-l’ordinanza del 25 ottobre 199599 concernente l’impiego di militari in settori
-civili della difesa integrata;
+l’ordinanza del 25 ottobre 1995112 concernente l’impiego di militari in settori civili della difesa integrata;
 
 d.
 
-l’ordinanza del 27 febbraio 1985100 concernente un corso d’introduzione al
+l’ordinanza del 27 febbraio 1985113 concernente un corso d’introduzione al
 sistema per la direzione del tiro d’artiglieria Fargo 83.
 
 Art. 85
 
 Modifica del diritto vigente
 
-L’ordinanza del 18 ottobre 1995101 concernente la dispensa e il congedo dal servizio
-d’appoggio e dal servizio attivo è modificata come segue:
-Art. 2 cpv. 2
-…
+…114
 
 Capitolo 3: Disposizioni transitorie
-Art. 86 a 88102
-Art. 88a103
+Art. 86 a 88115
+Art. 88a116
 Art. 89
 
 Esenzione dal servizio
@@ -2764,26 +2879,24 @@ Esenzione dal servizio
 Le esenzioni dal servizio militare decise in virtù del diritto anteriore mantengono la
 loro validità; sono fatti salvi gli articoli 71 e 87 della presente ordinanza.
 
-97
-98
-99
-100
-101
-102
+110
+111
+112
+113
+114
+115
 
 [RU 1999 2903, 2001 190 2197 all. n. II 7, 2002 723 all. 2 n. 4]
 [RU 1995 5302, 1997 2779 n. II 31, 1999 1545]
 [RU 1995 5190]
 [RU 1985 283]
-[RU 1995 5350, 2003 4609 art. 85. RU 2004 5319 n. III]
+La modifica può essere consultata alla RU 2003 4609.
 Abrogati dal n. I dell'O del 19 ago. 2009, con effetto dal 1° gen. 2010
 (RU 2009 4291 5887).
-103 Introdotto dal n. I dell’O del 21 nov. 2007 (RU 2007 6751). Abrogato dal n. I dell'O del
+116 Introdotto dal n. I dell’O del 21 nov. 2007 (RU 2007 6751). Abrogato dal n. I dell'O del
 19 ago. 2009, con effetto dal 1° gen. 2010 (RU 2009 4291 5887).
 
-38
-
-Obbligo di prestare servizio militare
+39
 
 512.21
 
@@ -2791,13 +2904,15 @@ Capitolo 4: Entrata in vigore
 Art. 90
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-39
-
-512.21
+40
 
 Istruzione
 
-Allegato 1104
+512.21
+
+Obbligo di prestare servizio militare
+
+Allegato 1117
 (art. 3)
 
 Definizioni e abbreviazioni
@@ -2870,16 +2985,16 @@ maggiore generale (Cfo SMG)
 Servizio d’istruzione di base e di avanzamento per
 ufficiali di stato maggiore generale.
 
-104
-
-40
+117
 
 Nuovo testo giusta il n. II dell’O del 21 nov. 2007 (RU 2007 6751). Aggiornato dal n. II
 dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291 5887).
 
+41
+
 512.21
 
-Obbligo di prestare servizio militare
+Istruzione
 
 Corso di formazione per
 ufficiali (Cfo uff)
@@ -2960,11 +3075,11 @@ Funzione la cui mancata occupazione compromette gravemente l’adempimento dei c
 una formazione. Sono considerate funzioni chiave
 le funzioni basilari di quadro e di specialista.
 
-41
+42
+
+Obbligo di prestare servizio militare
 
 512.21
-
-Istruzione
 
 Istruzione superiore dei quadri
 dell’esercito (ISQ)
@@ -3045,11 +3160,11 @@ preparazione del successivo servizio d’istruzione
 nell’ambito del totale obbligatorio di giorni di
 servizio d’istruzione.
 
-42
+43
 
 512.21
 
-Obbligo di prestare servizio militare
+Istruzione
 
 Scuola centrale (SC)
 
@@ -3117,11 +3232,11 @@ Servizi nell’ambito di uno stato maggiore o di
 un’unità, inclusi i lavori di preparazione e di
 licenziamento, nonché fuori della formazione.
 
-43
+44
 
 512.21
 
-Istruzione
+Obbligo di prestare servizio militare
 
 Servizi d’istruzione di base
 (SIB)
@@ -3182,11 +3297,11 @@ segnatamente secondo l’articolo 45 LM;
 c. secondo l’articolo 53 LM e l’allegato 3 della
 presente ordinanza.
 
-44
+45
 
 512.21
 
-Obbligo di prestare servizio militare
+Istruzione
 
 Servizio pratico (S prat)
 
@@ -3250,33 +3365,29 @@ D
 donne
 
 Del rimanente, si applicano le abbreviazioni conformemente al regolamento 52.2/II
-del 5 dicembre 1997105 «Documenti militari – Abbreviazioni».
+del 5 dicembre 1997118 «Documenti militari – Abbreviazioni».
 
-105
+118
+
+46
 
 Ottenibile presso: UFCL, Vendita di pubblicazioni federali, 3003 Berna.
 
-45
+Obbligo di prestare servizio militare
 
 512.21
-
-Istruzione
-
-Allegato 2106
+Allegato 2119
 (art. 4)
 
 Specialisti
 Sono specialisti:
 
-106
-
-46
+119
 
 a.
 
-il personale civile della Confederazione e dei suoi esercizi nonché delle
-autorità militari cantonali e dei loro esercizi incorporato nella pertinente
-formazione d’istruzione e di supporto, nell’unità amministrativa, nell’esercizio o nel quartiere generale dell’esercito (QG Es);
+il personale civile della Confederazione e dei suoi esercizi nonché delle autorità militari cantonali e dei loro esercizi incorporato nella pertinente formazione d’istruzione e di supporto, nell’unità amministrativa, nell’esercizio
+o nel quartiere generale dell’esercito (QG Es);
 
 b.
 
@@ -3287,8 +3398,7 @@ c.
 il personale di MeteoSvizzera, dell’Istituto federale per lo studio della neve e
 delle valanghe, del Servizio sismologico svizzero e dell’Istituto di ricerca
 sull’atmosfera e il clima del Politecnico federale di Zurigo (IACETH), della
-Centrale nazionale d’allarme, dell’Ispettorato federale della sicurezza nucleare, della RUAG e di Skyguide incorporato in formazioni che, in servizio
-attivo, assumono i compiti delle organizzazioni e istituzioni menzionate;
+Centrale nazionale d’allarme, dell’Ispettorato federale della sicurezza nucleare, della RUAG e di Skyguide incorporato in formazioni che, in servizio attivo, assumono i compiti delle organizzazioni e istituzioni menzionate;
 
 d.
 
@@ -3323,12 +3433,14 @@ esploratori paracadutisti,
 
 Nuovo testo giusta il n. II dell’O del 9 nov. 2005 (RU 2005 5099). Aggiornato dal
 n. 9 dell'all. all'O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare
-(RS 732.21) e dal n. II dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291
-5887).
+(RU 2008 5747) e dal n. II dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4291 5887).
 
-Obbligo di prestare servizio militare
+47
 
 512.21
+
+Istruzione
 
 6.
 
@@ -3337,6 +3449,9 @@ come medici, dentisti, farmacisti, biologi, ufficiali di laboratorio (biologia, 
 8. in funzioni del Servizio della Croce Rossa,
 9. come criptologi,
 10. ...;
+
+48
+
 i.
 
 i militari impiegati:
@@ -3356,13 +3471,10 @@ i militari con gradi di truppa e i sottufficiali, la cui funzione non può esser
 occupata da persone idonee soggette all’obbligo di prestare servizio militare,
 che acconsentono di prorogare su base volontaria l’obbligo di prestare servizio militare.
 
-47
+Obbligo di prestare servizio militare
 
 512.21
-
-Istruzione
-
-Allegato 3107
+Allegato 3120
 (art. 3 e 14)
 
 Compendio dei generi di servizio d’istruzione
@@ -3406,9 +3518,7 @@ Stage pratico (stage prat)
 Servizio pratico (S prat)
 Corso speciale (C spec)
 
-107
-
-48
+120
 
 Ricognizione (ric)
 Rapporto (rap)
@@ -3464,11 +3574,13 @@ com-plementare
 Nuovo testo giusta il n. II dell’O del 21 nov. 2007 (RU 2007 6751). Aggiornato dal n. II
 dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4291 5887).
 
+49
+
 512.21
 
-Obbligo di prestare servizio militare
+Istruzione
 
-Allegato 4108
+Allegato 4121
 (art. 11, 15, 46, 57, 58 e 59)
 
 Servizi d’istruzione
@@ -3547,16 +3659,16 @@ Carriera normale: cdt (col)
 Carriera normale: sost cdt GU (col)
 Carriera normale: alti uff sup (br, div o cdt C)
 
-108
+121
+
+50
 
 Nuovo testo giusta il n. II dell'O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4291 5887).
 
-49
+Obbligo di prestare servizio militare
 
 512.21
-
-Istruzione
 
 5
 
@@ -3630,13 +3742,13 @@ Funzioni di sottufficiale di professione
 8.3.3 Funzioni di sottufficiale di professione del gruppo d’impiego E3 (aiut SM)
 8.3.4 Funzioni di sottufficiale di professione del gruppo d’impiego E4 (aiut magg)
 8.3.5 Funzioni di sottufficiale di professione del gruppo d’impiego E5 (aiut capo)
-50
+51
 
-Obbligo di prestare servizio militare
+512.21
 
 9
 
-512.21
+Istruzione
 
 Istruzione degli ufficiali di professione specialisti (uff prof spec) e
 degli ufficiali di professione (uff prof)
@@ -3686,11 +3798,9 @@ II
 Servizi di perfezionamento della truppa (SPT);
 senza ric/CQ/CR/SSI e S part
 
-51
-
-512.21
-
 52
+
+53
 
 Personale militare
 Indipendentemente da un’eventuale funzione di milizia, le promozioni del personale militare si fondano esclusivamente sulla funzione professionale, cioè sui
@@ -3729,13 +3839,13 @@ Osservazioni fondamentali:
 
 Durata, partecipanti o aspiranti e competenze dei singoli servizi d’istruzione
 
-Istruzione
+Obbligo di prestare servizio militare
 
 Giorni
 
 Partecipanti o aspiranti
 
-53
+54
 
 54
 
@@ -3754,6 +3864,8 @@ Eccezioni:
 – recl
 
 I. Servizi d’istruzione di base
+
+Istruzione
 
 Org istr
 
@@ -3785,7 +3897,7 @@ SR
 
 Osservazioni
 
-Obbligo di prestare servizio militare
+512.21
 
 33
 
@@ -3807,9 +3919,7 @@ Osservazioni
 
 Competente
 
-512.21
-
-54
+55
 
 1.2 Corsi speciali
 Conformemente alle istruzioni del capo dell’esercito
@@ -3849,7 +3959,7 @@ I diretti subordinati del capo dell’esercito possono derogare a questa regolam
 
 I. Servizi d’istruzione di base
 
-Istruzione
+Obbligo di prestare servizio militare
 
 Giorni
 
@@ -3874,7 +3984,9 @@ Cdt U
 
 Competente
 
-55
+512.21
+
+56
 
 Ulteriori condizioni: almeno 2 CR come cpl/sgt
 Org istr
@@ -3926,7 +4038,7 @@ max. 54 – sgtm
 
 I. Servizi d’istruzione di base
 
-Obbligo di prestare servizio militare
+Istruzione
 
 Giorni
 
@@ -3936,9 +4048,7 @@ Osservazioni
 
 Competente
 
-512.21
-
-56
+57
 
 3 Carriera normale: istruzione degli ufficiali subalterni
 3.1 Istruzione dei tenenti (capisezione)
@@ -3960,17 +4070,17 @@ Org istr
 – S prat
 max. 89 – aiut suff
 2.5 Carriera normale: istruzione degli aiutanti di stato maggiore (aiuti di comando del livello di bat/gr/sq)
-Org istr
 – Cfo tecn per aiut SM
 19*
 – sgtm capo
+Org istr
 – aiut suff (ex sgtm capo)
 – Cfo SM I/1a parte
 12*
 Cdo ISQ
 – asp aiut SM
-Cdt U
 Ulteriori condizioni: almeno 3 CR come sgtm
+Cdt U
 capo
 – Per determinate funzioni, il CEs può ordinare un S prat di 26 giorni al massimo
 2.6 Carriera normale: istruzione degli aiutanti maggiori (aiuti di comando del livello di br/FOA, cdo aerod) e degli aiutanti capi (aiuti di comando
@@ -4004,13 +4114,13 @@ max. 46 – sgt, sgtm, fur, sgtm capo
 
 I. Servizi d’istruzione di base
 
-Istruzione
+Obbligo di prestare servizio militare
 
 168*
 
 – SU con stage prat
 
-57
+58
 
 – app capo/sgt capo
 
@@ -4019,6 +4129,8 @@ Partecipanti o aspiranti
 Osservazioni
 
 Competente
+
+512.21
 
 Org istr
 – (istr di 24 settimane + 1 settimana di congedo
@@ -4067,7 +4179,7 @@ Giorni
 
 I. Servizi d’istruzione di base
 
-Obbligo di prestare servizio militare
+Istruzione
 
 Giorni
 
@@ -4075,9 +4187,7 @@ Partecipanti o aspiranti
 
 Osservazioni
 
-58
-
-512.21
+59
 
 Org istr
 
@@ -4133,7 +4243,7 @@ S prat di 26 giorni al massimo
 
 I. Servizi d’istruzione di base
 
-Istruzione
+Obbligo di prestare servizio militare
 
 Giorni
 
@@ -4148,7 +4258,7 @@ spec mont)
 
 Partecipanti o aspiranti
 
-59
+60
 
 – Almeno 2 anni come sost cdt (senza uff SMG e cdt DPCF/SSPM)
 – Età minima per la promozione: 35 anni (art. 61)
@@ -4171,6 +4281,8 @@ Partecipanti o aspiranti
 38*
 
 I. Servizi d’istruzione di base
+
+Istruzione
 
 – prima dell’assunzione della funzione di sost cdt
 GU devono essere prestati in uno stato maggiore di una GU, in un periodo di almeno tre anni,
@@ -4199,7 +4311,7 @@ Cdo ISQ
 
 Competente
 
-Obbligo di prestare servizio militare
+512.21
 
 Giorni
 
@@ -4211,9 +4323,7 @@ Cdo ISQ
 
 Competente
 
-512.21
-
-60
+61
 
 5 Istruzione degli ufficiali di stato maggiore generale (applicabile per tutte le funzioni secondo le tabelle degli effettivi regolamentari)
 5.1 Istruzione di base degli uff SMG (cap SMG, magg SMG e ten col SMG)
@@ -4255,7 +4365,7 @@ l’avanzamento a cdt GU)
 
 I. Servizi d’istruzione di base
 
-Istruzione
+Obbligo di prestare servizio militare
 
 Giorni
 
@@ -4265,7 +4375,9 @@ Osservazioni
 
 Competente
 
-61
+512.21
+
+62
 
 5.2 Avanzamento degli uff SMG a cdt bat/gr/sq (ten col SMG)
 – Cfo tecn II
@@ -4308,7 +4420,7 @@ una funzione o per la promozione.
 
 I. Servizi d’istruzione di base
 
-Obbligo di prestare servizio militare
+Istruzione
 
 Giorni
 
@@ -4318,18 +4430,16 @@ Osservazioni
 
 Competente
 
-512.21
-
-62
+63
 
 6 Istruzione degli aiuti di comando
 6.1 Carriera normale: aiuti di comando dei corpi di truppa (cap/magg e magg/ten col) e aiuti di comando delle GU (compresi SM colg ter), quartiere
 generale dell’esercito, centri di competenza nonché formazioni d’istruzione e di supporto (cap/magg)
 – per funzioni speciali, il CEs decide in merito
+Org istr/
 – Cfo tecn
 max. 40
 – aiut suff (caposez log)
-Org istr/
 all’assolvimento di un Cfo tecn nelle pertinenti Cdo ISQ
 – uff sub
 istruzioni sui servizi d’istruzione necessari per
@@ -4346,10 +4456,10 @@ cond I non assolvono alcun Cfo SM I;
 eccezione: i cdt U che hanno prestato meno
 di 3 CR come cdt assolvono soltanto il Cfo SM
 I/1a parte
+Org istr
 – S prat
 *
 * Per determinate funz, il CEs può ordinare un S
-Org istr
 prat di 26 giorni al massimo
 – L’avanzamento è possibile soltanto dopo il 1° CR come uff sub (ten/I ten) o dopo il 3° CR come cdt U (senza Cfo SM I) oppure dopo il 4° CR come aiut suff
 (caposez log).
@@ -4359,7 +4469,7 @@ prat di 26 giorni al massimo
 
 I. Servizi d’istruzione di base
 
-Istruzione
+Obbligo di prestare servizio militare
 
 Giorni
 
@@ -4367,16 +4477,18 @@ Partecipanti o aspiranti
 
 Osservazioni
 
-Competente
+64
 
-63
+512.21
+
+Competente
 
 6.2 Carriera normale: aiuti di comando delle GU (compresi SM colg ter), quartiere generale dell’esercito, centri di competenza nonché formazioni
 d’istruzione e di supporto (magg/ten col e ten col/col)
-– Cfo tecn
-max. 40 – aiuto cdo cap/magg/ten col
 – per funzioni speciali, il CEs decide in merito
 Org istr/
+– Cfo tecn
+max. 40 – aiuto cdo cap/magg/ten col
 all’assolvimento di un Cfo tecn nelle pertinenti Cdo ISQ
 – sost cdt magg/ten col
 istruzioni sui servizi d’istruzione necessari per
@@ -4393,7 +4505,7 @@ alla funzione.
 
 I. Servizi d’istruzione di base
 
-Obbligo di prestare servizio militare
+Istruzione
 
 Giorni
 
@@ -4412,7 +4524,7 @@ parte A
 
 Osservazioni
 
-64
+65
 
 8 Istruzione dei sottufficiali di professione specialisti (suff prof spec) e dei sottufficiali di professione (suff prof)
 8.1 Sottufficiali di professione specialisti
@@ -4433,8 +4545,7 @@ Istruzione:
 – 3 anni come sgt
 8.1.4 Sottufficiale di professione specialista (sgt capo) DEE
 – sgt
-Esperienza
-professionale:
+Esperienza professionale:
 – 2 anni come sgt nel DEE
 
 7.2 Appuntati capi (app capo Sic mil)
@@ -4443,8 +4554,6 @@ professionale:
 7.1 Appuntati (app Sic mil)
 
 I. Servizi d’istruzione di base
-
-Istruzione
 
 Cdo gran
 
@@ -4460,13 +4569,13 @@ Sic mil
 
 Competente
 
-512.21
+Obbligo di prestare servizio militare
 
 Giorni
 
 Partecipanti o aspiranti
 
-65
+66
 
 8.2.3.1 Sottufficiale di professione specialista (sgtm capo) Sic mil (PM mob)
 – Cfo sgtm
@@ -4488,6 +4597,8 @@ sgt capo
 – sgt, sgt capo
 
 I. Servizi d’istruzione di base
+
+Istruzione
 
 Istruzione:
 
@@ -4533,13 +4644,13 @@ Cdo gran
 
 Competente
 
-Obbligo di prestare servizio militare
+512.21
 
 Giorni
 
 Partecipanti o aspiranti
 
-66
+67
 
 8.2.7 Sottufficiale di professione specialista (aiut suff) istr a favore FOA (livello sez)
 
@@ -4560,8 +4671,6 @@ Partecipanti o aspiranti
 – sgt, sgt capo, sgtm
 
 I. Servizi d’istruzione di base
-
-Istruzione
 
 Istruzione:
 Esperienza
@@ -4616,18 +4725,18 @@ FOA
 
 Competente
 
-512.21
+Obbligo di prestare servizio militare
 
 Giorni
 
 Partecipanti o aspiranti
 
-67
+68
 
 8.3.3 Funzioni di sottufficiale di professione del gruppo d’impiego E3 (aiut SM)
+– Cfo cond I o Cfo SM I
 26*/17
 – aiut suff
-– Cfo cond I o Cfo SM I
 (secondo la futura funzione)
 
 8.3 Funzioni di sottufficiale di professione
@@ -4647,11 +4756,14 @@ Partecipanti o aspiranti
 
 I. Servizi d’istruzione di base
 
+Istruzione
+
 il Cfo SM I è svolto in 2 parti
 
 Cdo ISQ
 
 Cdo FOA
+
 Esperienza
 professionale:
 
@@ -4686,13 +4798,13 @@ professionale:
 
 Osservazioni
 
-Obbligo di prestare servizio militare
+512.21
 
 Giorni
 
 Partecipanti o aspiranti
 
-68
+69
 
 8.3.5 Funzioni di sottufficiale di professione del gruppo d’impiego E5 (aiut capo)
 – aiut magg
@@ -4701,8 +4813,6 @@ Partecipanti o aspiranti
 – aiut SM
 
 I. Servizi d’istruzione di base
-
-Istruzione
 
 Istruzione:
 Esperienza
@@ -4732,8 +4842,7 @@ organico
 successo in funzioni E4
 
 – posto libero secondo il
-piano dei posti in
-organico
+piano dei posti in organico
 – Cfo suppl 2 SSPE
 – impiego pluriennale con
 successo in funzioni E3
@@ -4752,7 +4861,7 @@ superata
 
 Competente
 
-512.21
+Obbligo di prestare servizio militare
 
 Giorni
 
@@ -4766,7 +4875,7 @@ Contingente:
 
 Osservazioni
 
-69
+70
 
 9.1.2 Funzione di ufficiale di professione specialista (ten) Sic mil
 – Cfo uff
@@ -4787,6 +4896,8 @@ professionale:
 Istruzione:
 
 I. Servizi d’istruzione di base
+
+Istruzione
 
 – 400 giorni d’impiego
 nella PM
@@ -4812,13 +4923,13 @@ Sic mil
 
 Competente
 
-Obbligo di prestare servizio militare
+512.21
 
 Giorni
 
 Partecipanti o aspiranti
 
-70
+71
 
 9.1.5 Funzione di ufficiale di professione specialista (I ten) DEE
 – Secondo il numero 3.2
@@ -4836,8 +4947,6 @@ Partecipanti o aspiranti
 – ten
 
 I. Servizi d’istruzione di base
-
-Istruzione
 
 Esperienza
 professionale:
@@ -4875,13 +4984,13 @@ Competente
 
 Osservazioni
 
-512.21
+Obbligo di prestare servizio militare
 
 Giorni
 
 Partecipanti o aspiranti
 
-71
+72
 
 9.1.7 Funzione di ufficiale di professione specialista (magg/ten col e ten col/col)
 – SIB secondo il numero 4.4, 4.6,
@@ -4908,6 +5017,8 @@ risp. 6.1
 – cap
 
 I. Servizi d’istruzione di base
+
+Istruzione
 
 – istr tecn 1 uff PM
 – istr tecn 2 uff PM
@@ -4943,7 +5054,7 @@ mil
 
 Competente
 
-Obbligo di prestare servizio militare
+512.21
 
 Giorni
 
@@ -4971,7 +5082,7 @@ fino al grado di magg,
 ma non prima di aver
 compiuto 34 anni e 6 anni nel grado di cap
 
-72
+73
 
 – Gli uff SMG devono inoltre assolvere l’istruzione secondo il n. 5 per il rispettivo grado/la rispettiva funzione.
 9.2.3 Funzioni di ufficiale di professione del gruppo d’impiego E3 (ten col)
@@ -4991,8 +5102,6 @@ un S prat di 26 giorni al massimo
 
 I. Servizi d’istruzione di base
 
-Istruzione
-
 Cdo ISQ
 Org istr
 Org istr
@@ -5002,7 +5111,7 @@ Org istr
 
 Competente
 
-512.21
+Obbligo di prestare servizio militare
 
 Giorni
 
@@ -5027,7 +5136,7 @@ successo in funzioni E2
 – procedura di selezione
 superata
 
-73
+74
 
 Istruzione:
 Esperienza
@@ -5060,11 +5169,13 @@ il Cfo SMG III è svolto in due parti
 
 I. Servizi d’istruzione di base
 
+Istruzione
+
 Cdo ISQ
 
 Competente
 
-Obbligo di prestare servizio militare
+512.21
 
 Giorni
 
@@ -5074,9 +5185,7 @@ Osservazioni
 
 Competente
 
-512.21
-
-74
+75
 
 – Cfo cond II compiuto
 – Condotta di un cdo d’unità durante almeno 3 CR; pilota/uff op di bordo: 3 anni con il grado di cap.
@@ -5104,8 +5213,8 @@ Istruzione:
 –
 Cfo suppl 1 MILAK
 Esperienza
-professionale:
 – impiego pluriennale con
+professionale:
 successo in funzioni E2
 – età minima: 35 anni
 (art. 61)
@@ -5116,7 +5225,7 @@ superata
 
 I. Servizi d’istruzione di base
 
-Istruzione
+Obbligo di prestare servizio militare
 
 Giorni
 
@@ -5130,7 +5239,7 @@ Contingente:
 
 Osservazioni
 
-75
+76
 
 10 Istruzione dei militari a contratto temporaneo
 10.1 Sottufficiale a contratto temporaneo (sgtm)
@@ -5155,6 +5264,8 @@ Contingente:
 – cdt ten col
 
 I. Servizi d’istruzione di base
+
+Istruzione
 
 Cdo ISQ
 
@@ -5185,7 +5296,7 @@ superata
 
 Competente
 
-Obbligo di prestare servizio militare
+512.21
 
 Giorni
 
@@ -5199,7 +5310,7 @@ Partecipanti o aspiranti
 
 Osservazioni
 
-76
+77
 
 Conformemente alle istruzioni del capo dell’esercito
 
@@ -5251,8 +5362,6 @@ per aspiranti con SR di 18 settimane
 
 I. Servizi d’istruzione di base
 
-Istruzione
-
 Competente
 
 Cdo ISQ
@@ -5266,7 +5375,7 @@ Org istr
 
 Competente
 
-512.21
+Obbligo di prestare servizio militare
 
 Persona soggetta
 all’obbligo di leva
@@ -5275,13 +5384,14 @@ Genere del servizio
 
 1. Reclutamento
 
+3
 Organi interessati
 
 4
 
-Comando del recluComando di
+Comando di
+Comando del reclucircondario del
 tamento
-circondario del
 luogo di domicilio
 Autorità militare del
 Cantone di domicilio
@@ -5289,9 +5399,7 @@ Cantone di domicilio
 Destinatario della
 domanda
 
-3
-
-77
+78
 
 2. Servizi d’istruzione di Recl, mil con gradi di
 base
@@ -5321,6 +5429,7 @@ Richiedente
 1
 
 Colonna n.
+6
 
 Cdt della formazione
 d’incorporazione
@@ -5349,8 +5458,6 @@ avviso a PISA sulla
 decisione «spostamento del
 servizio»
 
-6
-
 SMCOEs
 
 Autorità militare
@@ -5363,6 +5470,9 @@ Decisione
 5
 
 Competenze per il differimento del servizio e l’anticipazione del servizio
+
+Istruzione
+
 7
 Osservazioni
 
@@ -5370,9 +5480,9 @@ Osservazioni
 
 Allegato 5
 
-Obbligo di prestare servizio militare
+512.21
 
-78
+79
 
 Autorità militare del Eventualmente cdt
 Cantone
@@ -5383,15 +5493,27 @@ d’incorporazione
 Suff (senza suff sup
 incorporati in SM)
 
+SMCOEs
+
 Cap (compresi uff sub e SMCOEs,
 per la via
 suff sup incorporati in
 SM o uff sub incorporati di servizio
 ad interim in una funz di
 cap) e uff sup
-
 Cdt superiore:
 proposta
+
+SMCOEs
+
+SMCOEs o
+autorità mil
+del Cantone
+di domicilio
+
+Decisione
+
+5
 
 Specialisti e mil con
 Autorità militare del Eventualmente cdt
@@ -5422,21 +5544,6 @@ Genere del servizio
 
 Colonna n.
 
-Istruzione
-
-SMCOEs
-
-SMCOEs
-
-SMCOEs o
-autorità mil
-del Cantone
-di domicilio
-
-Decisione
-
-5
-
 Cdt della formazione
 d’incorporazione o cdt
 della formazione con la
@@ -5465,4 +5572,10 @@ Osservazioni
 
 7
 
+Obbligo di prestare servizio militare
+
 512.21
+
+80
+
+Istruzione
