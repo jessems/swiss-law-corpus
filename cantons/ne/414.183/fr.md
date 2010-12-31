@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.183"
 title: "Règlement concernant la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/62635/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11852"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ mécapraticien-mécapraticienne et opérateur-opératrice
 selon un système modulaire
 
 Etat au
-1er mars 2008
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -69,7 +70,9 @@ dans l'industrie.
 La formation des niveaux I et II doit pouvoir s’achever au maximum dans une
 durée de 8 ans.
 
-FO 2007 No 46
+o
+
+FO 2007 N 46
 1)
 RS 412.10
 2)
@@ -538,16 +541,16 @@ double)
 Connaissances professionnelles
 spécifiques
 
-Enseignement professionnel
 Module "connaissances professionnelles, niv. I et II"
+Enseignement professionnel
 (moyenne des notes d'école)
 La note globale correspond à la somme des notes de
 Culture générale
-branches, divisée par 2; elle est arrondie à la première
+branches, divisées par 2; elle est arrondie à la première
 décimale. L'examen est réussi si la note globale est égale
 ou supérieure à 4,0
-Enseignement professionnel
 Module de "Culture générale 1 (CG1)"
+Enseignement professionnel
 (moyenne des notes d'école)
 La note globale correspond à la somme des notes de
 Culture générale
@@ -604,7 +607,8 @@ Tout examen de module dont les résultats sont insuffisants peut être répété
 deux fois au maximum.
 Certificat de
 Art. 21 1L'apprenant-e qui a réussi l'examen du module de "Base en
-module, certificat mécanique" reçoit un certificat de module "Base en mécanique" délivré par le
+module, certificat
+mécanique" reçoit un certificat de module "Base en mécanique" délivré par le
 cantonal de
 centre de formation.
 capacité et
@@ -639,7 +643,7 @@ Voies de droit
 
 Art. 223) Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours au Département de l'éducation, de la culture et des
-sports, puis auprès du Tribunal administratif, conformément à la loi sur la
+sports, puis auprès du Tribunal cantonal, conformément à la loi sur la
 procédure et la juridiction administratives (LPJA), du 27 juin 19794).
 
 TITRE III
@@ -679,10 +683,13 @@ Le Département de l'éducation, de la culture et des sports est chargé de
 l'application du présent règlement.
 
 3)
+
 4)
 5)
 
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N°51) avec effet au 1 janvier 2011
 RSN 152.130
 FO 2003 N° 45
 
