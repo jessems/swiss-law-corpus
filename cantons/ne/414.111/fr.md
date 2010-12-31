@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111"
 title: "Loi sur le fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/57948/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57950/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10964"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ août
 1999
 
 Loi
-sur le fonds pour la formation
-et le perfectionnement professionnels (LFFPP)1 )
+sur le fonds pour la formation et le perfectionnement
+professionnels (LFFPP)1)
 
 Etat au
 er
-1 août 2010
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -233,44 +233,28 @@ Voies de droit et
 force exécutoire
 
 Art. 911) 1Les décisions des caisses peuvent faire l'objet d'un recours auprès
-du département désigné par le Conseil d'Etat, puis du Tribunal administratif.
+du département désigné par le Conseil d'Etat, puis du Tribunal cantonal.
 2
 
-La loi sur la procédure et la juridiction administratives est applicable.
-
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+12)
+1979 , est applicable.
 3
 
 Les décisions des caisses passées en force sont assimilées à un jugement
 exécutoire au sens de l'article 80, alinéa 2 de la loi fédérale sur la poursuite
-12)
-pour dettes et faillite, du 11 avril 1889 .
+pour dettes et faillite, du 11 avril 188913).
 
 III. SUBVENTIONNEMENT
 Bénéficiaires
 potentiels
 
-1
-
-Art. 10 Les associations, groupements d'entreprises, commissions
+Art. 10 1Les associations, groupements d'entreprises, commissions
 paritaires, groupes d'intérêt constitués en vue d'actions spécifiques, ainsi que
 les collectivités publiques peuvent prioritairement demander l'intervention du
 fonds.
-2
-
-Le subventionnement
-également possible.
 
 9)
-
-direct
-
-d'actions
-
-individuelles
-
-d'entreprises
-
-est
 
 er
 
@@ -282,13 +266,32 @@ er
 Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
 2009
 11)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
+er
+5) avec effet au 1 janvier 2011
 12)
+RSN 152.130
+13)
 RS 281.1
 
 3
 
 414.111
+2
+
+Le subventionnement
+également possible.
+
+direct
+
+d'actions
+
+individuelles
+
+d'entreprises
+
+est
+
 Conditions d'octroi Art. 11
 
 Les conditions de subventionnement sont fixées par le règlement du
@@ -328,11 +331,8 @@ recours au Conseil d'Etat.
 
 Administration
 
-Art. 15 L'administration du fonds est assurée par un administrateur
+Art. 15 1L'administration du fonds est assurée par un administrateur
 animateur, rémunéré par les ressources du fonds.
-
-1
-
 2
 
 Il est engagé par le Conseil de direction et lui est subordonné
@@ -359,13 +359,19 @@ Art. 17 La présente loi est soumise au référendum facultatif.
 Promulgation et
 entrée en vigueur
 
-Art. 18 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
+Art. 18 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi.
+
+1
+
 2
 
 Il fixe la date de son entrée en vigueur.
 
+4
+
+414.111
 Loi promulguée par le Conseil d'Etat le 13 octobre 1999. L'entrée en vigueur
 est immédiate.
 
-4
+5
