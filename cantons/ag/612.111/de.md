@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.111"
 title: "Verordnung über die Steuerungsbereiche des Regierungsrats"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/1255/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/1256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/443"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 612.111
 
 Verordnung
-über die Steuerungsbereiche des Regierungsrats (VO
-Steuerungsbereiche)
-Vom 29. Juni 2005 (Stand 1. September 2009)
+über die Steuerungsbereiche des Regierungsrats
+(VO Steuerungsbereiche)
+Vom 29. Juni 2005 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 9 Abs. 1 und 2 des Gesetzes über die wirkungsorientierte Steuerung
@@ -36,18 +36,12 @@ Aufgabenbereichen:
 «Polizeiliche Sicherheit»,
 2.
 «Verkehrszulassung»,
-3.
-«Strafverfolgung und Strafvollzug»,
-4.
-«Migration»,
-5.
-«Arbeitssicherheit und arbeitsmarktliche Integration»,
-6.
-«Registerführung und Rechtsaufsicht»,
-7.
-«Gemeindeaufsicht und Finanzausgleich»,
-8.
-«Standortförderung»;
+3. 4) «Migration»,
+4. 4) «Arbeitssicherheit und arbeitsmarktliche Integration»,
+5. 4) «Registerführung und Rechtsaufsicht»,
+6. 4) «Gemeindeaufsicht und Finanzausgleich»,
+7. 4) «Standortförderung»,
+8. 4) «Strafverfolgung»,
 
 1
 
@@ -55,30 +49,34 @@ Aufgabenbereichen:
 2)
 3)
 
+4)
+
 SAR 612.100
 SAR 153.100
 Fassung gemäss Verordnung vom 26. September 2007, in Kraft seit 1. November 2007
 (AGS 2007 S. 252).
+Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
 
-AGS 2005 S. 322
+AGS 2000 S. 331
 
 1
 
 612.111
+
 c)
 
-d) 1)
+d) 2)
 
 e) 2)
 
 f)
 
 1)
-
 2)
 
 2
 
+9. 1) «Straf- und Massnahmenvollzug»;
 das Departement Bildung, Kultur und Sport (BKS) mit den
 Aufgabenbereichen:
 1.
@@ -145,8 +143,7 @@ Aufgabenbereichen:
 8.
 «Wald, Jagd und Fischerei».
 
-Fassung gemäss Verordnung vom 26. September 2007, in Kraft seit 1. November 2007
-(AGS 2007 S. 252).
+Eingefügt am 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
 Fassung gemäss Verordnung vom 26. September 2007, in Kraft seit 1. November 2007
 (AGS 2007 S. 252).
 
@@ -189,15 +186,10 @@ Anhang
 
 612.111
 
-Anhang 1)
+Anhang (Stand 1. Januar 2011)
 Dieser Anhang wird durch Verweisung publiziert. Er kann beim Departement
 Finanzen und Ressourcen oder bei der Staatskanzlei eingesehen beziehungsweise
 bezogen werden.
-
-1)
-
-Fassung gemäss Verordnung vom 17. Juni 2009, in Kraft seit 1. September 2009 (AGS
-2009 S. 182).
 
 1
 
