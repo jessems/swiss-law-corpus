@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.41"
 title: "CODE rural et foncier"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/dbd3200a-bc32-44f2-bf3f-9c8ddd665eed/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/211.41?id=68605b9f-f4c7-47d5-b9b4-3290dc02b013"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19517"
 format: "portal-html"
 ---
@@ -19,9 +19,9 @@ du 7 décembre 1987
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu les articles 5, 6, 664, 686, 688, 695, 697, 699, 702, 705, 709, 740 du Code civil suisse
+vu les articles 5, 6, 664, 686, 688, 695, 697, 699, 702, 705, 709, 740 du Code civil suisse[^1]
 
-vu l'article 335 du Code pénal suisse
+vu l'article 335 du Code pénal suisse[^2]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -119,7 +119,7 @@ décrète
 
 ###### Art. 18 f) Sanction
 
-<sup>1</sup> Faute d'être au bénéfice d'une servitude constituée conformément à l'article 3 du présent code, l'ouverture d'une vue à une distance inférieure à celle fixée par la loi est assimilée à un empiétement dans le sens des articles 674, alinéas 2 et 3, et 685, alinéa 2, du Code civil suisse .
+<sup>1</sup> Faute d'être au bénéfice d'une servitude constituée conformément à l'article 3 du présent code, l'ouverture d'une vue à une distance inférieure à celle fixée par la loi est assimilée à un empiétement dans le sens des articles 674, alinéas 2 et 3, et 685, alinéa 2, du Code civil suisse[^1] .
 
 ###### Art. 19 g) Vues et domaine public
 
@@ -137,7 +137,7 @@ décrète
 
 ###### Art. 22 Droit fédéral réservé
 
-<sup>1</sup> L'observation des dispositions prescrites par le présent code en matière de construction ne libère pas le propriétaire de la responsabilité qu'il peut encourir en vertu des articles 679 et 685 du Code civil suisse .
+<sup>1</sup> L'observation des dispositions prescrites par le présent code en matière de construction ne libère pas le propriétaire de la responsabilité qu'il peut encourir en vertu des articles 679 et 685 du Code civil suisse[^1] .
 
 ## Chapitre III Des clôtures
 
@@ -171,7 +171,7 @@ décrète
 
 ###### Art. 27 Obligation d'aménager un passage
 
-<sup>1</sup> Les propriétaires d'alpages et de pâturages ayant clos leurs propriétés sont tenus toutefois de garantir aux tiers le libre accès au bien-fonds, conformément au Code civil suisse , sur les sentiers et autres lieux de passage usuels.
+<sup>1</sup> Les propriétaires d'alpages et de pâturages ayant clos leurs propriétés sont tenus toutefois de garantir aux tiers le libre accès au bien-fonds, conformément au Code civil suisse[^1] , sur les sentiers et autres lieux de passage usuels.
 
 <sup>2</sup> Tout intéressé est fondé à requérir de la municipalité l'observation de cette règle.
 
@@ -225,7 +225,7 @@ décrète
 
 <sup>1</sup> Les distances prévues à l'article 34 sont également applicables à toute excavation susceptible de déchausser le fonds voisin.
 
-<sup>2</sup> Sont réservées les dispositions de la législation sur les mines[^1] et les carrières[^2] .
+<sup>2</sup> Sont réservées les dispositions de la législation sur les mines[^3] et les carrières[^4] .
 
 ###### Art. 36 Remblais et terrassements
 
@@ -275,7 +275,7 @@ décrète
 
 <sup>1</sup> La municipalité peut obliger un propriétaire à clôturer son fonds à ses frais pour des motifs de sécurité publique.
 
-###### Art. 44 c) Clôtures et pistes de ski[^3]
+###### Art. 44 c) Clôtures et pistes de ski[^5]
 
 <sup>1</sup> Lorsque des clôtures s'opposent à l'établissement d'une piste de ski d'un intérêt régional, la municipalité peut en ordonner l'enlèvement temporaire si un dommage important n'est pas à craindre pour les cultures. Il n'y a pas de féries.
 
@@ -283,7 +283,7 @@ décrète
 
 <sup>3</sup> La municipalité peut, pour le même motif et sous la même réserve, s'opposer à l'établissement de nouveaux murs, clôtures ou autres obstacles analogues, que ce soit ou non en bordure d'une voie publique. Le cas échéant, elle indemnise le propriétaire du préjudice que lui cause cette mesure. Celui qui estime insuffisante l'indemnité fixée peut actionner la commune devant le juge civil, selon la procédure de l'article 106 du présent code.
 
-<sup>4</sup> La loi sur l'aménagement du territoire et les constructions[^4] est, pour le surplus, réservée.
+<sup>4</sup> La loi sur l'aménagement du territoire et les constructions[^6] est, pour le surplus, réservée.
 
 ###### Art. 45 d) Compétences des communes
 
@@ -307,11 +307,11 @@ décrète
 
 <sup>1</sup> S'il existe une clôture entre deux fonds contigus, la distance légale n'est applicable qu'aux plantations dépassant la hauteur de la clôture.
 
-###### Art. 49 d) Règles spéciales sur les distances[^5]
+###### Art. 49 d) Règles spéciales sur les distances[^7]
 
-<sup>1</sup> Les distances imposées aux plantations par la législation sur les routes[^6] sont réservées.
+<sup>1</sup> Les distances imposées aux plantations par la législation sur les routes[^8] sont réservées.
 
-<sup>2</sup> Le département en charge des forêts peut déroger aux distances du présent code pour l'implantation de rideaux-abris destinés à protéger le sol de certaines régions contre les effets du vent.
+<sup>2</sup> Le département en charge des forêts[^9] peut déroger aux distances du présent code pour l'implantation de rideaux-abris destinés à protéger le sol de certaines régions contre les effets du vent.
 
 ###### Art. 50 Etendue de la propriété – a) Plantations mitoyennes
 
@@ -346,11 +346,11 @@ décrète
 
 <sup>1</sup> La vigne peut être plantée à une distance de quarante centimètres de la limite, pourvu qu'elle soit maintenue à une hauteur ne dépassant pas un mètre cinquante.
 
-<sup>2</sup> Entre les fonds viticoles, les distances sont prescrites par la loi sur la viticulture[^7] .
+<sup>2</sup> Entre les fonds viticoles, les distances sont prescrites par la loi sur la viticulture[^10] .
 
-###### Art. 55 d) Forêts[^8]
+###### Art. 55 d) Forêts[^11]
 
-<sup>1</sup> Le propriétaire d'un fonds qui est en nature de forêt depuis trente ans au moins a le droit d'y laisser subsister et d'y planter des arbres jusqu'à la limite, quelle que soit la nature du fonds attenant. L'article 6 de la loi forestière[^9] est réservé.
+<sup>1</sup> Le propriétaire d'un fonds qui est en nature de forêt depuis trente ans au moins a le droit d'y laisser subsister et d'y planter des arbres jusqu'à la limite, quelle que soit la nature du fonds attenant. L'article 42 de la loi forestière[^12] est réservé.
 
 <sup>2</sup> Le propriétaire d'un fonds voisin d'une forêt peut planter des arbres de toutes espèces jusqu'à la limite, alors même que le fonds attenant serait momentanément déboisé.
 
@@ -389,11 +389,11 @@ décrète
 
 ###### Art. 60 Plantations protégées – a) Principe
 
-<sup>1</sup> Les plantations protégées en vertu de la loi sur la protection de la nature, des monuments et des sites ou de ses dispositions d'exécution sont soustraites aux actions des articles 50 et 57 à 59.
+<sup>1</sup> Les plantations protégées en vertu de la loi sur la protection de la nature, des monuments et des sites[^13] ou de ses dispositions d'exécution sont soustraites aux actions des articles 50 et 57 à 59.
 
 <sup>2</sup> Les plantations effectuées en remplacement pour conserver un site ou un groupement d'arbres jouissent de la même protection.
 
-<sup>3</sup> Les plantations protégées ne peuvent être écimées ou enlevées qu'aux conditions fixées par la législation sur la protection de la nature, des monuments et des sites[^10] .
+<sup>3</sup> Les plantations protégées ne peuvent être écimées ou enlevées qu'aux conditions fixées par la législation sur la protection de la nature, des monuments et des sites[^13] .
 
 ###### Art. 61 b) Exception
 
@@ -405,19 +405,19 @@ décrète
 
 <sup>2</sup> Dans la mesure du possible, la taille et l'écimage seront ordonnés en lieu et place de l'enlèvement de la plante.
 
-###### Art. 62 Procédure[^11]
+###### Art. 62 Procédure[^14]
 
 <sup>1</sup> Saisi d'une requête en enlèvement ou en écimage fondée sur les articles 50 et 57 à 59, le juge de paix, sitôt après l'échec de la tentative de conciliation, transmet d'office la requête à la municipalité accompagnée le cas échéant des conclusions reconventionnelles du défendeur.
 
-<sup>2</sup> La municipalité ou sa délégation détermine s'il y a lieu de protéger la plantation ou, lorsqu'elle l'est déjà, s'il convient d'autoriser l'abattage ou la taille, conformément aux articles 60 et 61 ainsi qu'aux dispositions de la législation sur la protection de la nature, des monuments et des sites[^10] .
+<sup>2</sup> La municipalité ou sa délégation détermine s'il y a lieu de protéger la plantation ou, lorsqu'elle l'est déjà, s'il convient d'autoriser l'abattage ou la taille, conformément aux articles 60 et 61 ainsi qu'aux dispositions de la législation sur la protection de la nature, des monuments et des sites[^13] .
 
-<sup>3</sup> Une fois la décision municipale passée en force, le juge de paix statue le cas échéant sur l'application des articles 50 et 57 à 59, conformément aux dispositions de la procédure civile.
+<sup>3</sup> Une fois la décision municipale passée en force, le juge de paix statue le cas échéant sur l'application des articles 50 et 57 à 59, conformément aux dispositions du code de droit privé judiciaire vaudois, ainsi que du Code de procédure civile suisse[^15] .
 
 <sup>4</sup> La même procédure est applicable au département cantonal compétent lorsque le classement ou la protection relève des autorités cantonales.
 
-###### Art. 62a Action de droit fédéral[^12]
+###### Art. 62a Action de droit fédéral[^16]
 
-<sup>1</sup> L'action en enlèvement ou en écimage des plantations fondée sur le droit fédéral est soumise également aux articles 60 à 62 qui précèdent.
+<sup>1</sup> L'action en enlèvement ou en écimage des plantations fondées sur le droit fédéral et suivant les prescriptions du Code de procédure civile suisse[^15] est soumise également aux articles 60 à 62 qui précèdent.
 
 ###### Art. 63 Plantations avançant sur le fonds d'autrui – a) Fleurs et fruits
 
@@ -433,7 +433,7 @@ décrète
 
 <sup>2</sup> Ce droit ne peut être exercé qu'en saison morte pour les arbres fruitiers.
 
-<sup>3</sup> Ce droit est inapplicable aux forêts limitrophes l'une de l'autre. Si le fonds voisin n'est pas soumis à la loi forestière[^9] , son propriétaire ne peut exercer le droit prévu au premier alinéa sans une autorisation du Département de l'agriculture, de l'industrie et du commerce . Celui qui procédera à la coupe avant d'être au bénéfice d'une autorisation définitive est passible des peines prévues par la loi forestière.
+<sup>3</sup> Ce droit est inapplicable aux forêts limitrophes l'une de l'autre. Si le fonds voisin n'est pas soumis à la loi forestière[^12] , son propriétaire ne peut exercer le droit prévu au premier alinéa sans une autorisation du Département de l'agriculture, de l'industrie et du commerce . Celui qui procédera à la coupe avant d'être au bénéfice d'une autorisation définitive est passible des peines prévues par la loi forestière.
 
 ###### Art. 65 Plantations et domaine public – a) Plantations privées
 
@@ -459,11 +459,17 @@ décrète
 
 ## Chapitre V Des bornes
 
-###### Art. 68 Action en bornage[^13]
+###### Art. 68 Action en abornement[^17]
 
-<sup>1</sup> Lorsque des propriétaires ne peuvent s'entendre sur l'emplacement des limites, devenues incertaines, de leurs propriétés, le bornage s'opère sous autorité de justice à l'instance du plus diligent, comme il est prévu par les articles 411 et suivants du code de procédure civile, sans préjudice, en cas de renouvellement des plans, des dispositions de la loi sur le registre foncier.
+<sup>1</sup> Lorsque des propriétaires ne peuvent s'entendre sur l'emplacement des limites, demeurées incertaines, de leurs propriétés, l'abornement s'opère sous l'autorité du juge de paix assisté de deux ingénieurs géomètres brevetés inscrits au registre suisse des géomètres.
 
-<sup>2</sup> Lorsque seuls les frais d'abornement sont litigieux, la procédure des articles 411 et suivants du code de procédure civile est inapplicable.
+<sup>2</sup> L'article 109 du code de droit privé judiciaire vaudois[^18] étant applicable à la procédure.
+
+<sup>3</sup> Si une contestation s'élève sur la propriété d'une partie d'immeuble, le juge civil ordinaire est compétent.
+
+<sup>4</sup> Aucune fixation définitive de la limite ne peut intervenir par jugement ou transaction valant jugement sans le concours d'un ingénieur géomètre breveté. Si, sur appel ou recours, un tel jugement est modifié, le Tribunal cantonal désigne un tel ingénieur géomètre breveté.
+
+<sup>5</sup> Lorsque seuls les frais d'abornement sont litigieux (art. 69 et 70), le juge de paix statue sans le concours des ingénieurs géomètres brevetés en la forme de la procédure sommaire, sans égard à la valeur litigieuse.
 
 ###### Art. 69 Conservation des bornes – a) Entretien et frais à la charge d'un particulier
 
@@ -487,13 +493,13 @@ décrète
 
 <sup>1</sup> La protection conférée par le droit civil fédéral contre les nuisances des abeilles est réservée.
 
-<sup>2</sup> Sont de même réservées les dispositions des législations sur les routes[^6] et les constructions[^4] relatives à l'établissement des ruchers.
+<sup>2</sup> Sont de même réservées les dispositions des législations sur les routes[^8] et les constructions[^6] relatives à l'établissement des ruchers.
 
 ## Chapitre VII Des passages et des droits d'usage
 
 ###### Art. 73 Droits d'usage en général
 
-<sup>1</sup> Sauf dispositions spéciales, les droits de charrue, de dévalage, d'abreuvoir et autres semblables prévus par l'article 695 du Code civil suisse ont l'étendue que leur donne l'usage local.
+<sup>1</sup> Sauf dispositions spéciales, les droits de charrue, de dévalage, d'abreuvoir et autres semblables prévus par l'article 695 du Code civil suisse[^1] ont l'étendue que leur donne l'usage local.
 
 ###### Art. 74 Utilisation temporaire
 
@@ -503,13 +509,13 @@ décrète
 
 <sup>3</sup> Le propriétaire voisin a droit à une indemnité pour le dommage causé à son fonds.
 
-###### Art. 75 Passages publics[^14] – a) Régime des servitudes en général
+###### Art. 75 Passages publics[^19] – a) Régime des servitudes en général
 
-<sup>1</sup> Les servitudes de passages publics qui ne sont pas directement prévues par des lois spéciales ne peuvent être établies, modifiées ou supprimées sans l'enquête publique préalable prévue à l'article 4, alinéa 3, de la loi sur les routes.
+<sup>1</sup> Les servitudes de passages publics qui ne sont pas directement prévues par des lois spéciales ne peuvent être établies, modifiées ou supprimées sans que la procédure des articles 13 et 17 de la loi sur les routes[^8] ne soit respectée.
 
 <sup>2</sup> Cette loi règle par analogie l'aménagement et l'entretien desdites servitudes, dans les limites définies par leur titre et par le droit civil.
 
-<sup>3</sup> La législation sur les chemins pour piétons et les sentiers pédestres[^15] est au surplus réservée.
+<sup>3</sup> La législation sur les chemins pour piétons et les sentiers pédestres[^20] est au surplus réservée.
 
 ###### Art. 76 b) Spécialement en cas d'action judiciaire
 
@@ -521,7 +527,7 @@ décrète
 
 <sup>4</sup> L'instruction des conclusions qui ne sont pas devenues sans objet reprend ensuite.
 
-<sup>5</sup> Le propriétaire du fonds grevé est renvoyé à faire valoir, conformément à la procédure des articles 116 et suivants de la loi sur l'expropriation[^16] , une éventuelle indemnisation si et dans la mesure où la procédure administrative a fait obstacle à des conclusions civiles justifiées.
+<sup>5</sup> Le propriétaire du fonds grevé est renvoyé à faire valoir, conformément à la procédure des articles 116 et suivants de la loi sur l'expropriation[^21] , une éventuelle indemnisation si et dans la mesure où la procédure administrative a fait obstacle à des conclusions civiles justifiées.
 
 ###### Art. 77 Dévestitures publiques
 
@@ -543,7 +549,7 @@ décrète
 
 ###### Art. 79 b) Pâturages
 
-<sup>1</sup> Le libre accès à pied et à cheval aux pâturages est garanti conformément à l'article 699 du Code civil suisse .
+<sup>1</sup> Le libre accès à pied et à cheval aux pâturages est garanti conformément à l'article 699 du Code civil suisse[^1] .
 
 <sup>2</sup> La municipalité peut interdire, dans l'intérêt de l'exploitation, le passage de cavaliers sur une partie des pâturages sis sur son territoire.
 
@@ -557,19 +563,19 @@ décrète
 
 ###### Art. 81 Autres usages et passages
 
-<sup>1</sup> Les autres droits d'usage et de passage réservés par l'article 695 du Code civil suisse sont réglés aux articles 73, 74, 85 et 101 du présent code et dans la législation forestière[^9] .
+<sup>1</sup> Les autres droits d'usage et de passage réservés par l'article 695 du Code civil suisse[^1] sont réglés aux articles 73, 74, 85 et 101 du présent code et dans la législation forestière[^12] .
 
-<sup>2</sup> Le droit de pénétrer sur le fonds d'autrui pour la chasse[^17] et la pêche[^18] ainsi que le droit de marchepied[^19] font l'objet de dispositions spéciales. Sont réservées en outre les dispositions spéciales du droit public.
+<sup>2</sup> Le droit de pénétrer sur le fonds d'autrui pour la chasse[^22] et la pêche[^23] ainsi que le droit de marchepied[^24] font l'objet de dispositions spéciales. Sont réservées en outre les dispositions spéciales du droit public.
 
 ###### Art. 82 Sentiers pédestres
 
-<sup>1</sup> Le Conseil d'Etat est compétent pour édicter les prescriptions relatives à l'aménagement et à la consolidation du réseau des chemins pour piétons et sentiers pédestres du canton, il est chargé en collaboration avec les communes de l'exécution du droit fédéral y relatif[^15] et peut statuer des contraventions à ces dispositions.
+<sup>1</sup> Le Conseil d'Etat est compétent pour édicter les prescriptions relatives à l'aménagement et à la consolidation du réseau des chemins pour piétons et sentiers pédestres du canton, il est chargé en collaboration avec les communes de l'exécution du droit fédéral y relatif[^20] et peut statuer des contraventions à ces dispositions.
 
 ## Chapitre VIII Des sources et des passages d'eau
 
 ###### Art. 83 Principe
 
-<sup>1</sup> La propriété et l'usage des sources sont réglés par le Code civil suisse .
+<sup>1</sup> La propriété et l'usage des sources sont réglés par le Code civil suisse[^1] .
 
 <sup>2</sup> Sont assimilées aux sources au sens du présent code les eaux de surface demeurées en propriété privée.
 
@@ -585,13 +591,13 @@ décrète
 
 <sup>2</sup> Les propriétaires du bétail répondent solidairement de tout dommage.
 
-###### Art. 86 Dérivation et comblement[^20] – a) Principe
+###### Art. 86 Dérivation et comblement[^25] – a) Principe
 
 <sup>1</sup> La dérivation et le comblement d'une source sont soumis à l'autorisation de la municipalité.
 
 <sup>2</sup> Le département en charge de la gestion des eaux du domaine public statue dans les cas prévus aux articles 91 et 93, alinéa 2.
 
-<sup>3</sup> Les autorisations exigées par la législation sur la pêche[^21] demeurent réservées.
+<sup>3</sup> Les autorisations exigées par la législation sur la pêche[^26] demeurent réservées.
 
 <sup>4</sup> L'autorisation est accordée sans préjudice des prétentions de tiers sur les eaux de source fondées sur le droit civil.
 
@@ -607,7 +613,7 @@ décrète
 
 <sup>2</sup> Cette demande fait l'objet d'une enquête publique de 30 jours.
 
-###### Art. 89 d) Oppositions[^22]
+###### Art. 89 d) Oppositions[^27]
 
 <sup>1</sup> L'avis d'enquête est affiché au pilier public et publié dans la «Feuille des avis officiels»; il indique de façon précise le lieu d'exécution et le but des travaux projetés.
 
@@ -623,7 +629,7 @@ décrète
 
 <sup>3</sup> A l'expiration du délai d'enquête ou à l'issue de la procédure, la municipalité statue sur la demande et les oppositions et fixe, s'il y a lieu, les conditions d'octroi de l'autorisation.
 
-###### Art. 91 f) Compétence du département en charge de la gestion des eaux[^23]
+###### Art. 91 f) Compétence du département en charge de la gestion des eaux[^28]
 
 <sup>1</sup> Le département en charge de la gestion des eaux du domaine public est seul compétent pour accorder l'autorisation lorsque :
 
@@ -634,7 +640,7 @@ décrète
 
 <sup>2</sup> Il statue sur les oppositions et les conditions de l'autorisation.
 
-###### Art. 92 g) Expropriation par l'Etat[^24]
+###### Art. 92 g) Expropriation par l'Etat[^29]
 
 <sup>1</sup> Le département en charge de la gestion des eaux du domaine public peut, en vue de son utilisation dans l'intérêt public, s'opposer à la dérivation ou au comblement d'une source non encore utilisée pour un service public.
 
@@ -660,13 +666,13 @@ décrète
 
 ###### Art. 96 Passage d'eau
 
-<sup>1</sup> Lorsqu'un passage d'eau est indispensable aux habitants d'une localité ou d'une maison ou au propriétaire d'un fonds pour amener l'eau nécessaire à leur alimentation, à l'abreuvage du bétail, à l'irrigation de leur propriété ou à d'autres activités à exercer sur un bien-fonds, ils peuvent réclamer ce passage et le faire établir conformément aux articles 691, 692 et 693 du Code civil suisse et aux dispositions de la procédure civile[^25] .
+<sup>1</sup> Lorsqu'un passage d'eau est indispensable aux habitants d'une localité ou d'une maison ou au propriétaire d'un fonds pour amener l'eau nécessaire à leur alimentation, à l'abreuvage du bétail, à l'irrigation de leur propriété ou à d'autres activités à exercer sur un bien-fonds, ils peuvent réclamer ce passage et le faire établir conformément aux articles 691, 692 et 693 du Code civil suisse[^1] et aux dispositions de la procédure civile[^15] .
 
 <sup>2</sup> Lorsque cette dérivation n'est possible qu'en passant sur un ou plusieurs fonds, le passage ne peut être refusé; la procédure prévue au premier alinéa est applicable.
 
-<sup>3</sup> Les autorisations prévues par la législation sur la pêche[^21] doivent être réunies avant l'engagement d'une procédure civile.
+<sup>3</sup> Les autorisations prévues par la législation sur la pêche[^26] doivent être réunies avant l'engagement d'une procédure civile.
 
-###### Art. 97 Remise en l'état antérieur[^26]
+###### Art. 97 Remise en l'état antérieur[^30]
 
 <sup>1</sup> Le département en charge de la gestion des eaux du domaine public ou la municipalité peuvent ordonner le rétablissement en l'état antérieur aux frais de celui qui a fait procéder sans droit à des travaux soumis à autorisation, sans préjudice de l'amende prévue à l'article 116 du présent code.
 
@@ -680,7 +686,7 @@ décrète
 
 ###### Art. 99 b) Curage et entretien
 
-<sup>1</sup> Celui qui ne tient pas en bon état les fossés, conduites et coulisses d'écoulement des eaux prévues par l'article précédent et l'article 690 du Code civil suisse peut y être contraint par tout ayant droit dans les formes prévues à l'article 106.
+<sup>1</sup> Celui qui ne tient pas en bon état les fossés, conduites et coulisses d'écoulement des eaux prévues par l'article précédent et l'article 690 du Code civil suisse[^1] peut y être contraint par tout ayant droit dans les formes prévues à l'article 106.
 
 <sup>2</sup> Les propriétaires bordiers ou d'autres ayants droit peuvent également, après avis donné sous pli recommandé, faire curer s'il y a lieu des fossés, conduites ou coulisses solidairement aux frais de chaque propriétaire négligent et laisser sur les bords les vases et déblais du curage.
 
@@ -706,17 +712,17 @@ décrète
 
 ## Chapitre X Des eaux dépendant du domaine public
 
-###### Art. 103 Principe[^27]
+###### Art. 103 Principe[^31]
 
-<sup>1</sup> Les eaux dépendant du domaine public sont définies par la loi d'introduction du Code civil suisse.
+<sup>1</sup> Les eaux dépendant du domaine public sont définies par le code de droit privé judiciaire vaudois[^18] .
 
-<sup>2</sup> Leur utilisation est soumise à la législation sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^28] .
+<sup>2</sup> Leur utilisation est soumise à la législation sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^32] .
 
 ###### Art. 104 Usages mineurs
 
 <sup>1</sup> Chacun est libre, gratuitement et sans autorisation, de puiser l'eau manuellement ou de laisser abreuver son bétail dans les eaux dépendant du domaine public, sauf interdiction affichée sur place.
 
-<sup>2</sup> Les lois sur la police des eaux[^29] et sur la pêche[^21] demeurent réservées.
+<sup>2</sup> Les lois sur la police des eaux[^33] et sur la pêche[^26] demeurent réservées.
 
 ###### Art. 105 Contestations
 
@@ -724,9 +730,9 @@ décrète
 
 ## Chapitre XI De la compétence judiciaire
 
-###### Art. 106 Président du tribunal[^30]
+###### Art. 106 Président du tribunal[^34]
 
-<sup>1</sup> Le président du tribunal d'arrondissement statue dans les formes de la procédure accélérée et sans égard à la valeur litigieuse, conformément au code de procédure civile, sur les contestations relatives :
+<sup>1</sup> Le président du tribunal d'arrondissement statue selon les règles de procédure du code de droit privé judiciaire vaudois[^18] sur les contestations relatives :
 
 - 1. aux vues et aux jours (art. 13 à 18) ;
 - 2. aux dommages relevant de l'établissement de pistes de ski (art. 44) ;
@@ -736,31 +742,33 @@ décrète
 - 6. au captage des eaux publiques (art. 105) ;
 - 7. aux dispositions transitoires qui sont dans sa compétence en vertu des articles 161 et 162.
 
-###### Art. 107 Juge de paix[^31] – a) Procédure ordinaire
+###### Art. 107 Juge de paix[^35] – a) Procédure ordinaire
 
-<sup>1</sup> Le juge de paix statue sans égard à la valeur litigieuse et conformément au code de procédure civile sur les contestations relatives :
+<sup>1</sup> Le juge de paix statue sans égard à la valeur litigieuse sur les contestations relatives :
 
 - 1. aux murs mitoyens (art. 6 à 12) ;
 - 2. aux dispositions relatives à l'égout des toits et à la protection des murs limitrophes (art. 20 et 21) ;
 - 3. aux clôtures (art. 23 à 32 et 34 à 41) ;
 - 4. aux plantations (art. 50, 57 à 62, y compris l'action de droit fédéral ayant le même objet).
 
-###### Art. 108 b) Procédure sommaire[^32]
+<sup>2</sup> Les règles de procédure du code de droit privé judiciaire vaudois[^18] sont applicables.
 
-<sup>1</sup> Le juge de paix statue dans les formes de la procédure sommaire sans égard à la valeur litigieuse, conformément au code de procédure civile, sur les contestations relatives :
+###### Art. 108 b) Procédure sommaire[^36]
+
+<sup>1</sup> Le juge de paix statue dans les formes de la procédure sommaire sur les contestations relatives :
 
 - 1. aux plantes murales (art. 51) ;
 - 2. aux plantations avançant sur le fonds d'autrui et à la cueillette et au ramassage des produits des plantations avançant sur le domaine public (art. 63 à 65) ;
-- 3. à l'étendue et à l'exercice des droits de pénétrer sur le fonds d'autrui prévus aux articles 699 du Code civil suisse et 78 du présent code, ainsi qu'à l'étendue et à l'exercice des droits d'usage de la source d'autrui (art. 84 et 85) ;
+- 3. à l'étendue et à l'exercice des droits de pénétrer sur le fonds d'autrui prévus aux articles 699 du Code civil suisse[^1] et 78 du présent code, ainsi qu'à l'étendue et à l'exercice des droits d'usage de la source d'autrui (art. 84 et 85) ;
 - 4. à l'établissement des fossés, conduites et coulisses d'écoulement (art. 98), ainsi qu'à l'étendue et à l'exercice du chemin de berge et du droit de pelle le long des canaux (art. 101) ;
-- 5. aux abeilles (art. 700, 719 et 725, alinéa 2, du Code civil suisse, 71 du présent code) ;
+- 5. aux abeilles (art. 700, 719 et 725, alinéa 2, du Code civil suisse[^1] , 71 du présent code) ;
 - 6. aux frais de saisie et de garde du bétail en divagation (art. 117 du présent code), ainsi qu'aux frais de saisie et de garde des animaux domestiques, lorsque le droit communal en prévoit la saisie par l'autorité.
 
-<sup>2</sup> Il n'y a pas de recours au Tribunal cantonal, sauf déni de justice.
+<sup>2</sup> La procédure applicable est celle désignée par les articles 103 et suivants, notamment 109, du code de droit privé judiciaire vaudois[^18] .
 
-###### Art. 109 Autres contestations[^33]
+###### Art. 109 Autres contestations[^37]
 
-<sup>1</sup> Les contestations civiles relatives à des dispositions non visées par les articles qui précèdent sont dans la compétence des autorités désignées par la loi d'organisation judiciaire et le code de procédure civile.
+<sup>1</sup> Les contestations civiles relatives à des dispositions non visées par les articles qui précèdent sont dans la compétence des autorités désignées par la loi d'organisation judiciaire[^38] .
 
 # Titre III De la procédure rurale
 
@@ -776,7 +784,7 @@ décrète
 
 <sup>1</sup> Les municipalités sont chargées de l'application du droit relatif à la police rurale.
 
-<sup>2</sup> Les compétences attribuées par la loi aux municipalités peuvent être déléguées à l'administration communale, conformément à la loi sur les communes[^34] .
+<sup>2</sup> Les compétences attribuées par la loi aux municipalités peuvent être déléguées à l'administration communale, conformément à la loi sur les communes[^39] .
 
 <sup>3</sup> Les dispositions des lois spéciales sont réservées.
 
@@ -794,7 +802,7 @@ décrète
 
 ###### Art. 113 Police en général – a) Pâturage du bétail
 
-<sup>1</sup> Il est interdit de mettre en pâturage, en plaine ou en montagne, des taureaux en âge de se reproduire n'ayant pas été approuvés conformément à la législation fédérale sur l'élevage du bétail bovin[^35] .
+<sup>1</sup> Il est interdit de mettre en pâturage, en plaine ou en montagne, des taureaux en âge de se reproduire n'ayant pas été approuvés conformément à la législation fédérale sur l'élevage du bétail bovin[^40] .
 
 <sup>2</sup> Les municipalités peuvent édicter d'autres prescriptions de police sur le pâturage du bétail.
 
@@ -828,7 +836,7 @@ décrète
 
 <sup>1</sup> Les municipalités exercent, sous réserve des dispositions qui suivent, la surveillance des animaux dangereux.
 
-<sup>2</sup> Les législations sur la faune[^36] et sur les épizooties[^37] sont réservées.
+<sup>2</sup> Les législations sur la faune[^41] et sur les épizooties[^42] sont réservées.
 
 ###### Art. 119 b) Mesures à prendre
 
@@ -842,13 +850,13 @@ décrète
 
 ###### Art. 121 Compétence du Département ISP – a) Surveillance
 
-<sup>1</sup> Le Département de l'intérieur et de la santé publique exerce sa surveillance sur les parcs zoologiques et autres établissements professionnels de détention d'animaux au sens de la législation fédérale sur la protection des animaux[^38] .
+<sup>1</sup> Le Département de l'intérieur et de la santé publique exerce sa surveillance sur les parcs zoologiques et autres établissements professionnels de détention d'animaux au sens de la législation fédérale sur la protection des animaux[^43] .
 
 ###### Art. 122 b) Prescriptions et mesures
 
 <sup>1</sup> Le Département de l'intérieur et de la santé publique peut édicter des prescriptions sur le maintien d'animaux dangereux en cage et leur transport, sur les mesures de sécurité à respecter dans les cirques et sur la garde d'animaux venimeux.
 
-<sup>2</sup> Il refuse ou retire l'autorisation de détention prévue par la législation sur la protection des animaux[^38] si les mesures de sécurité n'apparaissent pas satisfaisantes.
+<sup>2</sup> Il refuse ou retire l'autorisation de détention prévue par la législation sur la protection des animaux[^43] si les mesures de sécurité n'apparaissent pas satisfaisantes.
 
 <sup>3</sup> Il peut également faire séquestrer ou transporter ailleurs les animaux détenus dans des conditions de sécurité insatisfaisantes, faire exécuter les mesures qui s'imposent aux frais du propriétaire récalcitrant, et s'il n'y a pas d'autre solution, faire abattre l'animal.
 
@@ -868,7 +876,7 @@ décrète
 
 <sup>2</sup> Le Département de l'agriculture, de l'industrie et du commerce désigne les fonds concernés, le mode de destruction ou de prévention, ainsi que les périodes où ces opérations doivent avoir lieu.
 
-<sup>3</sup> Est réservée la législation sur les forêts[^9] , la viticulture[^7] et l'arboriculture fruitière[^39] , en tant qu'elle déroge au présent code.
+<sup>3</sup> Est réservée la législation sur les forêts[^12] , la viticulture[^10] et l'arboriculture fruitière[^44] , en tant qu'elle déroge au présent code.
 
 ###### Art. 126 c) Communales
 
@@ -898,7 +906,7 @@ décrète
 
 ###### Art. 130 b) Droit fédéral et communal
 
-<sup>1</sup> Les dispositions cantonales sur la protection de la flore[^40] sont applicables aux espèces protégées par la législation fédérale, tant que cette législation n'en dispose pas autrement.
+<sup>1</sup> Les dispositions cantonales sur la protection de la flore[^45] sont applicables aux espèces protégées par la législation fédérale, tant que cette législation n'en dispose pas autrement.
 
 <sup>2</sup> Les communes peuvent adopter des prescriptions complémentaires.
 
@@ -906,7 +914,7 @@ décrète
 
 <sup>1</sup> Le commerce des végétaux protégés et que l'on s'est appropriés sans droit est interdit.
 
-<sup>2</sup> Le Conseil d'Etat édicte les dispositions pénales[^40] relatives à la protection de la flore.
+<sup>2</sup> Le Conseil d'Etat édicte les dispositions pénales[^45] relatives à la protection de la flore.
 
 ###### Art. 132 Récolte des minéraux
 
@@ -920,13 +928,13 @@ décrète
 
 ###### Art. 133 Droit applicable
 
-<sup>1</sup> Les infractions prévues par le présent chapitre sont réprimées conformément à la loi sur les contraventions[^41] .
+<sup>1</sup> Les infractions prévues par le présent chapitre sont réprimées conformément à la loi sur les contraventions[^46] .
 
 <sup>2</sup> Il en est de même des dispositions pénales que le Conseil d'Etat peut édicter en application du présent code.
 
 <sup>3</sup> La négligence est punissable.
 
-<sup>4</sup> Les infractions prévues par le Code pénal suisse ou par des lois spéciales sont réservées.
+<sup>4</sup> Les infractions prévues par le Code pénal suisse[^2] ou par des lois spéciales sont réservées.
 
 ###### Art. 134 Contraventions – a) Comblement et dérivation des sources
 
@@ -942,11 +950,11 @@ décrète
 
 ## Chapitre II Des sentences municipales
 
-###### Art. 137 Droit applicable[^42]
+###### Art. 137 Droit applicable[^47]
 
-<sup>1</sup> Les infractions prévues par le présent chapitre sont réprimées conformément à la loi sur les sentences municipales, sous réserve des dispositions qui suivent.
+<sup>1</sup> Les infractions prévues par le présent chapitre sont réprimées par les autorités municipales conformément à la loi sur les contraventions[^46] , sous réserve des dispositions qui suivent.
 
-<sup>2</sup> Les infractions prévues par le Code pénal suisse ou par des lois spéciales sont réservées.
+<sup>2</sup> Les infractions prévues par le Code pénal suisse[^2] ou par des lois spéciales sont réservées.
 
 ###### Art. 138 Droit communal
 
@@ -958,13 +966,13 @@ décrète
 
 <sup>2</sup> Celui qui reçoit dépôt de la plainte la transmet à l'autorité de répression, accompagnée le cas échéant de son rapport.
 
-<sup>3</sup> Les articles 28 à 31 du Code pénal suisse sont au surplus applicables.
+<sup>3</sup> Les articles 28 à 31 du Code pénal suisse[^2] sont au surplus applicables.
 
-###### Art. 140 b) Procédure[^43]
+###### Art. 140 b) Procédure[^48]
 
 <sup>1</sup> Le plaignant peut consulter le dossier et participer à l'instruction.
 
-<sup>2</sup> Une copie de la sentence est notifiée au plaignant, qui dispose du droit d'appel de l'article 41 de la loi sur les sentences municipales[^44] .
+<sup>2</sup> Une copie de la sentence est notifiée au plaignant, qui peut attaquer dans les dix jours l'ordonnance de classement devant la Chambre des recours pénale. Le Code de procédure pénale suisse[^2] s'applique par analogie.
 
 ###### Art. 141 Infractions – a) Poursuivies d'office
 
@@ -983,7 +991,7 @@ décrète
 - 11. celui qui contrevient aux prescriptions de police visées aux articles 113 et 114 du présent code;
 - 12. celui qui contrevient aux articles 115 et 116 du présent code.
 
-###### Art. 142 b) Poursuites sur plainte[^45]
+###### Art. 142 b) Procédure sur plainte[^49]
 
 <sup>1</sup> Commet une infraction passible, sur plainte, de sentence municipale :
 
@@ -995,7 +1003,7 @@ décrète
 - 6. celui qui, malicieusement, déplace ou cache des objets confiés à la foi publique, ou les accessoires de ces objets ;
 - 7. celui qui enlève du terrain d'autrui des pierres, des terres, du sable, du gravier, des herbages ou d'autres produits sans y avoir droit ;
 - 8. celui dont le fonds est laissé inculte et porte de ce fait préjudice au fonds voisin.
-- 9. celui qui utilise sans droit le fonds d'autrui frappé d'une défense publique conformément à l'article 420 du code de procédure civile.
+- 9. ...
 
 ## Chapitre III Des agents de la police rurale en général
 
@@ -1006,7 +1014,7 @@ décrète
 - a. les gardes champêtres;
 - b. les agents de la police cantonale et des polices communales;
 - c. les agents du service forestier;
-- d. les agents délégués au sens de l'article 11 bis de la loi sur la protection de la nature, des monuments et des sites[^10] , dans les limites de cette législation;
+- d. les agents délégués au sens de l'article 11 bis de la loi sur la protection de la nature, des monuments et des sites[^13] , dans les limites de cette législation;
 - e. les bénévoles délégués spécialement par le Département de l'agriculture, de l'industrie et du commerce .
 
 <sup>2</sup> Le syndic peut au besoin assumer lui-même les fonctions d'un agent de la police rurale.
@@ -1025,21 +1033,21 @@ décrète
 
 ###### Art. 146 b) Accès aux fonds privés
 
-<sup>1</sup> En cas de besoin, les agents de la police rurale ont accès aux fonds privés pour y constater des infractions, pour y rechercher les choses soustraites ou enlevées et veiller au respect des dispositions légales ou réglementaires. Ils jouissent de l'accès prévu par la loi sur le marchepied le long des lacs et plans riverains[^46] .
+<sup>1</sup> En cas de besoin, les agents de la police rurale ont accès aux fonds privés pour y constater des infractions, pour y rechercher les choses soustraites ou enlevées et veiller au respect des dispositions légales ou réglementaires. Ils jouissent de l'accès prévu par la loi sur le marchepied le long des lacs et plans riverains[^50] .
 
 <sup>2</sup> Ils n'ont accès aux bâtiments, cours, enclos et jardins fermés que dans les cas prévus par des lois spéciales. Sont réservés les cas où la clôture de tels fonds a été établie irrégulièrement.
 
 ###### Art. 147 c) Flagrant délit
 
-<sup>1</sup> En cas de flagrant délit, ils peuvent appréhender immédiatement le délinquant, au besoin avec l'appui de la force publique, dans les limites du code de procédure pénale .
+<sup>1</sup> En cas de flagrant délit, ils peuvent appréhender immédiatement le délinquant, au besoin avec l'appui de la force publique, dans les limites du code de procédure pénale[^51] .
 
 <sup>2</sup> En matière de contraventions rurales, ils ne conduisent au poste de gendarmerie le plus proche que les contrevenants qui refusent de décliner leur identité.
 
-###### Art. 148 d) Procès-verbaux et dénonciations[^47]
+###### Art. 148 d) Procès-verbaux et dénonciations[^52]
 
 <sup>1</sup> Les agents de la police rurale rédigent les rapports et procès-verbaux de toutes les contraventions commises dans l'étendue de leur garde.
 
-<sup>2</sup> Le contenu de leurs rapports et la procédure à suivre sont réglés selon l'infraction en cause, par la loi sur les sentences municipales ou par la loi sur les contraventions.
+<sup>2</sup> Le contenu de leurs rapports et la procédure à suivre sont réglés par la loi sur les contraventions[^46].
 
 <sup>3</sup> Les agents de la police rurale sont tenus de signaler immédiatement à l'autorité compétente toutes les infractions rurales dont ils ont connaissance dans l'exercice de leurs fonctions.
 
@@ -1047,7 +1055,7 @@ décrète
 
 <sup>1</sup> L'agent de la police rurale qui aura violé les obligations mises à sa charge par le présent code et ses dispositions d'exécution est passible de l'amende jusqu'à mille francs, sans préjudice d'éventuelles sanctions disciplinaires. S'il commet lui-même une infraction rurale, le maximum légal de l'amende est doublé.
 
-<sup>2</sup> La loi pénale vaudoise[^48] ainsi que les infractions prévues par des lois spéciales sont réservées.
+<sup>2</sup> La loi pénale vaudoise[^53] ainsi que les infractions prévues par des lois spéciales sont réservées.
 
 ## Chapitre IV Des gardes champêtres en particulier
 
@@ -1055,7 +1063,7 @@ décrète
 
 <sup>1</sup> Les gardes champêtres sont spécialement chargés de la police rurale et sont aux ordres du syndic pour tout ce qui la concerne.
 
-<sup>2</sup> Ils sont agents de la police rurale au sens de la loi sur la police judiciaire[^49] et sont soumis aux droits et obligations prévus à ce titre par cette loi.
+<sup>2</sup> Ils sont agents de la police rurale au sens de la loi sur la police judiciaire[^54] et sont soumis aux droits et obligations prévus à ce titre par cette loi.
 
 ###### Art. 151 b) Nomination
 
@@ -1099,7 +1107,7 @@ décrète
 
 ###### Art. 157 Gardes privés
 
-<sup>1</sup> Les gardiens de propriétés assumant des fonctions de gardes champêtres privés sont soumis à la loi instituant le contrôle des entreprises privées de surveillance[^50] .
+<sup>1</sup> Les gardiens de propriétés assumant des fonctions de gardes champêtres privés sont soumis à la loi instituant le contrôle des entreprises privées de surveillance[^55] .
 
 # Titre V Dispositions transitoires et finales
 
@@ -1131,27 +1139,27 @@ décrète
 
 ###### Art. 162 Prise des eaux et des égouts sur les voies publiques
 
-<sup>1</sup> Dans les communes où la récolte des eaux pluviales et des égouts sur les voies publiques est encore pratiquée, les articles 77 à 84 du code rural du 22 novembre 1911 demeurent applicables.
+<sup>1</sup> Dans les communes où la récolte des eaux pluviales et des égouts sur les voies publiques est encore pratiquée, les articles 77 à 84 du code rural du 22 novembre 1911[^56] demeurent applicables.
 
 <sup>2</sup> Lorsque la voie publique est assainie par l'autorité, les prises d'eau sont supprimées sans indemnité.
 
 ###### Art. 163 Prise d'eau pour irrigation
 
-<sup>1</sup> Les prises d'eau pour irrigation existantes lors de l'entrée en vigueur du présent code et établies conformément aux articles 57 à 71 du code rural du 22 novembre 1911 demeurent régies par ces dispositions.
+<sup>1</sup> Les prises d'eau pour irrigation existantes lors de l'entrée en vigueur du présent code et établies conformément aux articles 57 à 71 du code rural du 22 novembre 1911[^56] demeurent régies par ces dispositions.
 
-<sup>2</sup> La législation fédérale et cantonale sur la pêche[^51] est toutefois réservée.
+<sup>2</sup> La législation fédérale et cantonale sur la pêche[^57] est toutefois réservée.
 
 <sup>3</sup> Sauf droit acquis, la prise d'eau pour irrigation qui ne fait pas l'objet d'une concession doit être supprimée sans indemnité dès correction du cours d'eau, ou dès décision du Département des travaux publics lorsqu'elle n'est plus compatible avec la protection du milieu naturel ou la gestion du cours d'eau.
 
-<sup>4</sup> L'établissement de nouvelles prises d'eau pour irrigation est soumis à la législation sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^28] .
+<sup>4</sup> L'établissement de nouvelles prises d'eau pour irrigation est soumis à la législation sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^32] .
 
-###### Art. 164 Hypothèque légale[^52]
+###### Art. 164 Hypothèque légale[^58]
 
 <sup>1</sup> En garantie des frais résultant des mesures prises sur les immeubles des particuliers par les municipalités ou les départements cantonaux compétents en application des articles 43, 97, 102, alinéa 2, et 128, alinéa 1, du présent code, les communes et l'Etat disposent d'une hypothèque légale privilégiée.
 
 <sup>2</sup> Sa durée est de dix ans dès décision fixant le montant de la créance en remboursement des frais.
 
-<sup>3</sup> Elle est au surplus régie par la loi d'introduction du Code civil suisse.
+<sup>3</sup> Elle est au surplus régie par le code de droit privé judiciaire vaudois[^18] .
 
 ## Chapitre III Dispositions finales
 
@@ -1163,62 +1171,62 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution du présent code. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Loi du 06.02.1891 sur les mines (BLV 931.11)
-[^2]: Loi du 24.05.1988 sur les carrières (BLV 931.15)
-[^3]: Historique: Modif. 2 du 27.02.1991 (Modification Al. 1,3; entrée en vigueur au 01.07.1991) / Modif. 5 du 28.10.2008 (Modification Al. 1,3; entrée en vigueur au 01.01.2009)
-[^4]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[^5]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^6]: Loi du 10.12.1991 sur les routes (BLV 725.01)
-[^7]: Loi du 21.11.1973 sur la viticulture (BLV 916.125)
-[^8]: Historique: Modif. 7 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^9]: Loi forestière du 08.05.2012 (BLV 921.01)
-[^10]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
-[^11]: Historique: Modif. 7 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^12]: Historique: Modif. 3 du 05.12.2001 (Introduction Art. 62a; entrée en vigueur au 01.10.2004) / Modif. 7 du 16.12.2009 (Modification Art. 62a; entrée en vigueur au 01.01.2011)
-[^13]: Historique: Modif. 7 du 16.12.2009 (Modification Art. 68; entrée en vigueur au 01.01.2011)
-[^14]: Historique: Modif. 7 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^15]: Loi fédérale du 04.10.1985 sur les chemins pour piétons et les chemins de randonnée pédestre (RS 704)
-[^16]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-[^17]: Loi du 28.02.1989 sur la faune (BLV 922.03) et règlement du 07.07.2004 d'exécution de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
-[^18]: Loi du 29.11.1978 sur la pêche (BLV 923.01) et règlement du 16.02.1979 d'application de la loi du 29.11.1978 sur la pêche (BLV 923.01.1)
-[^19]: Loi du 10.05.1926 sur le marchepied le long des lacs et sur les plans riverains (BLV 721.09) et règlement du 11.06.1956 d'application de la loi du 10.05.1926 sur le marchepied le long des lacs et sur les plans riverains (BLV 721.09.1)
-[^20]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^21]: Loi du 29.11.1978 sur la pêche (BLV 923.01)
-[^22]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^23]: Historique: Modif. 4 du 06.05.2008 (Modification Art. 91; entrée en vigueur au 01.01.2009)
-[^24]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 1,3; entrée en vigueur au 01.01.2009)
-[^25]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^26]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^27]: Historique: Modif. 7 du 16.12.2009 (Modification Art. 103; entrée en vigueur au 01.01.2011)
-[^28]: Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (BLV 731.01)
-[^29]: Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
-[^30]: Historique: Modif. 7 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^31]: Historique: Modif. 3 du 05.12.2001 (Modification Al. 1 ch.4; entrée en vigueur au 01.10.2004) / Modif. 7 du 16.12.2009 (Modification Art. 107; entrée en vigueur au 01.01.2011)
-[^32]: Historique: Modif. 7 du 16.12.2009 (Modification Art. 108; entrée en vigueur au 01.01.2011)
-[^33]: Historique: Modif. 7 du 16.12.2009 (Modification Art. 109; entrée en vigueur au 01.01.2011)
-[^34]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^35]: Ordonnance du 07.12.1998 sur l’élevage (RS 916.310)
-[^36]: Loi du 28.02.1989 sur la faune (BLV 922.03)
-[^37]: Règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
-[^38]: Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455)
-[^39]: Loi du 23.11.1964 sur l’arboriculture fruitière (BLV 916.115)
-[^40]: Règlement du 02.03.2005 concernant la protection de la flore (BLV 453.11.1)
-[^41]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^42]: Historique: Modif. 6 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 8 du 09.11.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^43]: Historique: Modif. 1 du 01.03.1989 (Modification Al. 2; entrée en vigueur au 02.05.1989) / Modif. 6 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^44]: Loi du 17.11.1969 sur les sentences municipales ( BLV 312.15). Abrogé par loi du 19.05.2009 sur les contraventions
-[^45]: Historique: Modif. 3 du 05.12.2001 (Introduction Al. 1 ch.9; entrée en vigueur au 01.10.2004) / Modif. 7 du 16.12.2009 (Abrogation Al. 1 ch.9; entrée en vigueur au 01.01.2011)
-[^46]: Loi du 10.05.1926 sur le marchepied le long des lacs et sur les plans riverains (BLV 721.09)
-[^47]: Historique: Modif. 6 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^48]: Loi du 19.11.1940 pénale vaudoise (BLV 311.15)
-[^49]: Loi du 03.12.1940 sur la police judiciaire (BLV 133.15)
-[^50]: Loi du 22.09.1998 sur les entreprises de sécurité (BLV 935.27)
-[^51]: Loi fédérale du 21.06.1991 sur la pêche (RS 923.0) et loi du 29.11.1978 sur la pêche (BLV 923.01)
-[^52]: Historique: Modif. 7 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^53]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^54]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^55]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
-[^56]: Code civil suisse du 10 décembre 1907, RS 210
-[^57]: Voir l'organigramme de l'Etat de Vaud
-[^58]: Code pénal suisse du 21.12.1937, RS 311.0
-[^59]: Code rural et foncier du 08.12.1987 (BLV 211.41)
+[^1]: Code civil suisse du 10 décembre 1907, RS 210
+[^2]: Code pénal suisse du 21.12.1937, RS 311.0
+[^3]: Loi du 06.02.1891 sur les mines (BLV 931.11)
+[^4]: Loi du 24.05.1988 sur les carrières (BLV 931.15)
+[^5]: Historique: Modif. 2 du 27.02.1991 (Modification Al. 1,3; entrée en vigueur au 01.07.1991) / Modif. 5 du 28.10.2008 (Modification Al. 1,3; entrée en vigueur au 01.01.2009)
+[^6]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^7]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^8]: Loi du 10.12.1991 sur les routes (BLV 725.01)
+[^9]: Voir l'organigramme de l'Etat de Vaud
+[^10]: Loi du 21.11.1973 sur la viticulture (BLV 916.125)
+[^11]: Historique: Modif. 7 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^12]: Loi forestière du 08.05.2012 (BLV 921.01)
+[^13]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
+[^14]: Historique: Modif. 7 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^15]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^16]: Historique: Modif. 3 du 05.12.2001 (Introduction Art. 62a; entrée en vigueur au 01.10.2004) / Modif. 7 du 16.12.2009 (Modification Art. 62a; entrée en vigueur au 01.01.2011)
+[^17]: Historique: Modif. 7 du 16.12.2009 (Modification Art. 68; entrée en vigueur au 01.01.2011)
+[^18]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^19]: Historique: Modif. 7 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^20]: Loi fédérale du 04.10.1985 sur les chemins pour piétons et les chemins de randonnée pédestre (RS 704)
+[^21]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[^22]: Loi du 28.02.1989 sur la faune (BLV 922.03) et règlement du 07.07.2004 d'exécution de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
+[^23]: Loi du 29.11.1978 sur la pêche (BLV 923.01) et règlement du 16.02.1979 d'application de la loi du 29.11.1978 sur la pêche (BLV 923.01.1)
+[^24]: Loi du 10.05.1926 sur le marchepied le long des lacs et sur les plans riverains (BLV 721.09) et règlement du 11.06.1956 d'application de la loi du 10.05.1926 sur le marchepied le long des lacs et sur les plans riverains (BLV 721.09.1)
+[^25]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^26]: Loi du 29.11.1978 sur la pêche (BLV 923.01)
+[^27]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^28]: Historique: Modif. 4 du 06.05.2008 (Modification Art. 91; entrée en vigueur au 01.01.2009)
+[^29]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 1,3; entrée en vigueur au 01.01.2009)
+[^30]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^31]: Historique: Modif. 7 du 16.12.2009 (Modification Art. 103; entrée en vigueur au 01.01.2011)
+[^32]: Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (BLV 731.01)
+[^33]: Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
+[^34]: Historique: Modif. 7 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^35]: Historique: Modif. 3 du 05.12.2001 (Modification Al. 1 ch.4; entrée en vigueur au 01.10.2004) / Modif. 7 du 16.12.2009 (Modification Art. 107; entrée en vigueur au 01.01.2011)
+[^36]: Historique: Modif. 7 du 16.12.2009 (Modification Art. 108; entrée en vigueur au 01.01.2011)
+[^37]: Historique: Modif. 7 du 16.12.2009 (Modification Art. 109; entrée en vigueur au 01.01.2011)
+[^38]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[^39]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^40]: Ordonnance du 07.12.1998 sur l’élevage (RS 916.310)
+[^41]: Loi du 28.02.1989 sur la faune (BLV 922.03)
+[^42]: Règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
+[^43]: Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455)
+[^44]: Loi du 23.11.1964 sur l’arboriculture fruitière (BLV 916.115)
+[^45]: Règlement du 02.03.2005 concernant la protection de la flore (BLV 453.11.1)
+[^46]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^47]: Historique: Modif. 6 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 8 du 09.11.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^48]: Historique: Modif. 1 du 01.03.1989 (Modification Al. 2; entrée en vigueur au 02.05.1989) / Modif. 6 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^49]: Historique: Modif. 3 du 05.12.2001 (Introduction Al. 1 ch.9; entrée en vigueur au 01.10.2004) / Modif. 7 du 16.12.2009 (Abrogation Al. 1 ch.9; entrée en vigueur au 01.01.2011)
+[^50]: Loi du 10.05.1926 sur le marchepied le long des lacs et sur les plans riverains (BLV 721.09)
+[^51]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^52]: Historique: Modif. 6 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^53]: Loi du 19.11.1940 pénale vaudoise (BLV 311.15)
+[^54]: Loi du 03.12.1940 sur la police judiciaire (BLV 133.15)
+[^55]: Loi du 22.09.1998 sur les entreprises de sécurité (BLV 935.27)
+[^56]: Code rural et foncier du 08.12.1987 (BLV 211.41)
+[^57]: Loi fédérale du 21.06.1991 sur la pêche (RS 923.0) et loi du 29.11.1978 sur la pêche (BLV 923.01)
+[^58]: Historique: Modif. 7 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^59]: Loi du 17.11.1969 sur les sentences municipales ( BLV 312.15). Abrogé par loi du 19.05.2009 sur les contraventions
