@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "953.930"
 title: "Grossratsbeschluss betreffend Vereinbarung über die Beitragsleistung an Fahrten von Behinderten"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/16592/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/16593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3841"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Die Fahrtberechtigung ist durch Arztzeugnis auszuweisen.
 Wirksam seit 4. 3. 1999.
 
 1
-1. 1. 2009 81
+1. 1. 2011 86
 
 953.930
 
@@ -78,20 +78,26 @@ d) Überprüfung der Arztzeugnisse und Ausstellung eines Ausweises
 über die Fahrtberechtigung;
 e) Budgetierung der Kantonsbeiträge.
 Finanzierungsbeiträge
-§ 5.2) Die Vertragsparteien leisten im Jahr 2009 einen Beitrag in Höhe
-von maximal 2'500'000 Franken und im Jahr 2010 einen Beitrag in
-Höhe von maximal 2'600'000 Franken.
+§ 5. Die Vertragsparteien leisten einen Beitrag in der Höhe von maximal 2'100'000 Franken jährlich.2)
+1 bis
+Die Vertragsparteien leisten abweichend von Abs. 1 im Jahr 2009
+einen Beitrag in Höhe von maximal 2'500'000 Franken und in den Jahren 2010 und 2011 einen jährlichen Beitrag in Höhe von maximal
+2'600'000 Franken.3)
 2
 Die Koordinationsstelle erstattet der zuständigen Direktion/dem zuständigen Departement jährlich Bericht über die Menge und Qualität
 der durchgeführten Fahrten und die Jahresrechnung.
 
 2)
 
-2
-
 § 5 Abs. 1 in der Fassung der Beschlüsse der Regierungsräte der Kantone
-Basel-Landschaft und Basel-Stadt vom 27. 1. 2009 / 23. 6. 2009 (wirkdsam seit
-1. 1. 2009, publiziert am 27. 6. 2009).
+Basel-Landschaft und Basel-Stadt vom 17. 8. / 12. 10. 2010 (wirksam seit 1. 1.
+2011).
+3)
+§ 5 Abs. 1bis eingefügt durch die Beschlüsse der Regierungsräte der Kantone
+Basel-Landschaft und Basel-Stadt vom 17. 8. / 12. 10. 2010 (wirksam seit 1. 1.
+2011).
+
+2
 
 Fahrten von Behinderten: Vereinbarung mit BL
 
@@ -122,7 +128,7 @@ schriftlicher Form vorliegen.
 Einvernehmliche Anpassungen sind jederzeit möglich.
 
 3
-1. 1. 2009 81
+1. 1. 2011 86
 
 953.930
 
