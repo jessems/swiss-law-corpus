@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.211"
 title: "Ausführungsbestimmungen über die Rückerstattung der eidgenössischen Verrechnungssteuer"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/69417/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/69419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13581"
 format: "pdf"
 ---
@@ -14,11 +14,13 @@ Ausführungsbestimmungen
 über die Rückerstattung der eidgenössischen
 Verrechnungssteuer
 vom 20. März 20011
+
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 73 Absatz 1 des Bundesgesetzes über die
 Verrechnungssteuer vom 13. Oktober 19652,
 gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 19683,
 beschliesst:
+
 I. Organisation und Zuständigkeit
 Art. 1
 
@@ -67,8 +69,19 @@ i. die Zustellung der Formulare für den Rückerstattungsantrag an die
 Steuerpflichtigen;
 k. die Entgegennahme der Rückerstattungsanträge.
 
-AB über die Rückerstattung der eidg. Verrechnungssteuer
+1
 
+2
+3
+
+ABl 2001, 37; geändert durch Nachtrag vom 9. November 2010, vom Eidgenössischen
+Finanzdepartement genehmigt am 7. Januar 2011 (Art. 35 Abs. 4 Bundesgesetz über
+die Verrechnungssteuer), in Kraft seit 1. Januar 2011 (ABl 2010, 2171)
+SR 642.21
+LB XIII, 1
+
+AB über die Rückerstattung der eidgenössischen
+Verrechnungssteuer
 Art. 3
 
 641.211
@@ -83,6 +96,7 @@ sind oder auf die wegen Verspätung oder aus andern Gründen nicht
 eingetreten werden kann;
 b. über Beschwerden, bei denen der streitige Verrechnungssteuerbetrag
 Fr. 1 000.– nicht übersteigt.
+
 II. Ordentliche Rückerstattung
 Art. 4
 
@@ -90,12 +104,12 @@ Verrechnung und Rückerstattung
 
 1
 
-Gegenstand der Verrechnung bilden grundsätzlich die Kantons- und
-Gemeindesteuern gemäss Steuergesetz4 derjenigen Steuerperiode, die dem
-Fälligkeitsjahr der Erträge entsprechen. Verbleibt nach Verrechnung mit
-diesen Steuern ein Überschuss, so ist er mit Bussen, Nachsteuern,
-Ausgleichs- und Verzugszinsen oder ausstehenden Kantons- und
-Gemeindesteuern zu verrechnen.
+Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung
+gestellt, so wird er mit den im gleichen Jahr zu entrichtenden Kantons- und
+Gemeindesteuern verrechnet. Verbleibt nach Verrechnung mit diesen
+Steuern ein Überschuss, so ist er mit Bussen, Nachsteuern, Ausgleichs- und
+Verzugszinsen oder ausstehenden Kantons- und Gemeindesteuern zu
+verrechnen.4
 2
 
 Übersteigt der Verrechnungssteuerbetrag die verrechenbaren Steuern
@@ -114,6 +128,7 @@ der Steuererklärung bei der kantonalen Steuerverwaltung einzureichen.
 Für den Antrag auf Rückerstattung gilt die gleiche Einreichungsfrist wie für
 die Steuererklärung für die mit dem Fälligkeitsjahr übereinstimmende
 Steuerperiode.
+
 Art. 6
 
 Zuständigkeit
@@ -140,16 +155,13 @@ und entscheidet darüber nach Art. 52 VStG.
 
 2
 
-Der Rückerstattungsanspruch wird in der Regel im Einschätzungsverfahren
-für die mit dem Fälligkeitsjahr übereinstimmende Steuerperiode festgesetzt.
+...5
 
 3
 
 Der Rückerstattungsbetrag
 ersichtlich sein.
 Art. 8
-
-1
 
 muss
 
@@ -163,15 +175,23 @@ klar
 
 Entscheid und Einsprachemöglichkeit
 
-Wird dem Rückerstattungsantrag nicht oder nicht in vollem Umfang
-entsprochen, so trifft die Abteilung Innere Dienste (Verrechnungs-
+1
 
-AB über die Rückerstattung der eidg. Verrechnungssteuer
+Wird dem Rückerstattungsantrag nicht oder nicht in vollem Umfang
+entsprochen, so trifft die Abteilung Innere Dienste (Verrechnungssteuerstelle) einen Entscheid mit kurzer Begründung und mit dem Hinweis
+auf das Recht zur Einsprache.
+
+4
+5
+
+Geändert durch Nachtrag vom 9. November 2010
+Aufgehoben durch Nachtrag vom 9. November 2010
+
+AB über die Rückerstattung der eidgenössischen
+Verrechnungssteuer
 
 641.211
 
-steuerstelle) einen Entscheid mit kurzer Begründung und mit dem Hinweis
-auf das Recht zur Einsprache.
 2
 
 Die Einsprache ist innert 30 Tagen nach der Eröffnung bei der kantonalen
@@ -181,12 +201,14 @@ Steuerverwaltung schriftlich und begründet einzureichen.
 
 Gegen den Einspracheentscheid der kantonalen Steuerverwaltung kann
 innert 30 Tagen nach der Eröffnung bei der kantonalen Steuerrekurskommission Beschwerde erhoben werden.
+
 Art. 9
 
 Abgeänderte Rückerstattungsbeiträge
 
 Die im Einsprache- oder Beschwerdeverfahren abgeänderten Rückerstattungsbeträge werden gemäss Art. 4 dieser Ausführungsbestimmungen
 verrechnet.
+
 III. Vorzeitige Rückerstattung
 Art. 10
 
@@ -221,43 +243,31 @@ einzureichen.
 
 Im Übrigen finden die Bestimmungen von Art. 4 und 7 bis 9 dieser
 Ausführungsbestimmung sinngemäss Anwendung.
+
 Art. 11
 
 Register
 
 Über die vorzeitig bewilligten Rückerstattungen führt die Abteilung Innere
 Dienste (Verrechnungssteuerstelle) ein besonderes Register.
+
 IV. Schlussbestimmungen
 Art. 12
 
 Aufhebung bisherigen Rechts
 
 Die Verordnung betreffend die Rückerstattung der eidgenössischen
-Verrechnungssteuer im Kanton Obwalden vom 28. November 19665 wird
+Verrechnungssteuer im Kanton Obwalden vom 28. November 19666 wird
 aufgehoben.
 Art. 13
 
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
-2001 in Kraft.6
+2001 in Kraft.7
 
-1
-2
-
-ABl 2001, 371
-SR 642.21
-
-AB über die Rückerstattung der eidg. Verrechnungssteuer
-
-3
-4
-5
 6
+7
 
-LB XIII, 1
-LB XXIII, 155
 LB XI, 465
 Vom Eidgenössischen Finanzdepartement genehmigt am 8. Oktober 2001
-
-641.211
