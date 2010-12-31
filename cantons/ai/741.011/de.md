@@ -1,23 +1,23 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2010"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2011"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/4134/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/4135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 741.011
 
 Standeskommissionsbeschluss
 über die Höhe der Strassenverkehrsabgaben
-für das Jahr 2010
-vom 15. Dezember 2009
+für das Jahr 2011
+vom 19. Oktober 2010
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
@@ -59,7 +59,7 @@ Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den Sonderb
 Sind zur Erteilung einer Sonderbewilligung besondere Abklärungen (z.B. Streckenführung, Transportbegleitung etc.) notwendig, werden diese nach Aufwand
 berechnet.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 741.011
 
@@ -179,19 +179,19 @@ II. Strassenverkehrsamt
 1.3
 
 Lernfahrausweise
-Lernfahrausweis für alle Kategorien
-Ersatzlernfahrausweis
+Lernfahrbewilligung für alle Kategorien
+Ersatzausweis
 Bewilligung für Prüfung in anderem Kanton
 
 Fr.
 Fr.
 Fr.
 
-50.—
+60.—
+40.—
 25.—
-20.—
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 741.011
@@ -202,34 +202,34 @@ Umschreibung Kantonswechsel
 
 Fr.
 
-25.—
-
 2.
 2.1
 
 2.2
 2.3
 2.4
+2.5
 
 Führerausweise
 Führerausweise
 2.1.1 Neuausstellung
 2.1.2 Ersatz / Umtausch
-Anmeldekarte zur Führerprüfung der Kat. D und D1
 Umschreibung des ausländischen Führerausweises
 Internationaler Führerausweis
+Ausweis 95
+Parkkarte für Behinderte
 
 Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
 60.—
+Fr.
 40.—
+Fr. 110.—
+Fr.
+45.—
+Fr.
+35.—
+Fr.
 20.—
-80.—
-40.—
 
 3.
 3.1
@@ -240,18 +240,16 @@ Fr.
 3.6
 3.7
 3.8
-3.9
 
 Fahrzeugausweise
 Fahrzeugausweis
 Duplikat
-Interimsbewilligung
-Verlängerung Interimsausweis
-Fahrzeugausweis Ersatz
-Verlängerung befristeter Ausweise
+Ersatzfahrzeug
 Änderung von Daten
 Motorfahrrad - Fahrzeugausweis
-Eintrag Leasingfahrzeuge
+Eintrag Leasingfahrzeuge (inkl. Löschung)
+Tagesausweis 24 h (inkl. Fahrzeugsteuer, exkl. Versicherung)
+Tagesausweis je weitere 24 h (exkl. Versicherung)
 
 Fr.
 Fr.
@@ -261,75 +259,70 @@ Fr.
 Fr.
 Fr.
 Fr.
-Fr.
-
-50.—
-40.—
-40.—
-25.—
-20.—
-20.—
-20.—
-20.—
-40.—
 
 4.
+4.1
+4.2
+4.3
+4.4
+4.5
+4.6
+4.7
+4.8
+
 Kontrollschilder
-4.1 Kontrollschilder (Paar)
-4.2 Kontrollschild (Einzelschild)
-4.3 Ersatzschilder (Paar)
-4.4 Ersatzschild (Einzelschild)
-4.5 Schilderdeponierungsgebühr
-4.6 Wiedereinlösung
-4.7 Finderentschädigung für ein verlorenes Schild
-4.8 Schild für Motorfahrrad
-4.9 Reservationsgebühr pro Jahr
-4.10 Verlorenes vorderes Kontrollschild
+Kontrollschilder (Paar)
+Kontrollschild (Einzelschild)
+Schilderdeponierungsgebühr
+Wiedereinlösung
+Schild für Motorfahrrad
+Reservationsgebühr pro Jahr
+Verlorenes vorderes Schild
+Schilderübertragungen (exkl. Fahrzeugausweis)
 
 Fr.
+40.—
 Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
 30.—
-20.—
-30.—
-20.—
+Fr.
 10.—
-20.—
-15.—
-3.—
-50.—
-50.—
-
-5.
-5.1
-5.2
-
-Verschiedene Gebühren
-Mahngebühr
-Schilderübertragungen
-
 Fr.
 20.—
-Fr. 200.—
-
-6.
+Fr.
+5.—
+Fr.
+60.—
+Fr.
+50.—
+Fr. 180.—
 
 Führerprüfungen
 Kategorien
-Kat. A
-Kat. B
-Kat. C
-Kat. D
-Kat. BE
-Kat CE
+5.1 Kat. A
+5.2 Kat. B
+5.3 Kat. C
+5.4 Kat. D
+5.5 Kat. BE
+5.6 Kat CE
+5.7 Kat DE
+Unterkategorien
+5.8 Kat. A1
+5.9 Kat. B1
+5.10 Kat. C1
+5.11 Kat. D1
+
+40.—
+
+50.—
+40.—
+50.—
+20.—
+20.—
+50.—
+40.—
+20.—
+
+5.
 
 Fr.
 Fr.
@@ -337,197 +330,189 @@ Fr.
 Fr.
 Fr.
 Fr.
+Fr.
 
-6.1
-6.2
-6.3
-6.4
-6.5
-6.6
+85.—
+110.—
+180.—
+230.—
+110.—
+180.—
+180.—
 
-75.—
-100.—
-150.—
-200.—
-100.—
-150.—
+Fr.
+85.—
+Fr. 110.—
+Fr. 180.—
+Fr. 180.—
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 741.011
 
 4
 
-6.7
-
-Kat DE
-Unterkategorien
-6.8 Kat. A1
-6.9 Kat. B1
-6.10 Kat. C1
-6.11 Kat. D1
-6.12 Kat. C1E
+5.12 Kat. C1E
+5.13 Kat. D1E
 Spezialkategorien
-6.13 Kat. F
-6.14 Kat. M
-
-Fr. 150.—
-Fr.
-75.—
-Fr.
-75.—
-Fr. 150.—
-Fr. 150.—
-Fr. 150.—
-Fr.
-Fr.
-
-75.—
-25.—
-
-6.15 Basistheorie Gruppe
-Fr.
-30.—
-6.16 Basistheorie Einzel
-Fr.
-60.—
-6.17 Zusatztheorie
-Fr.
-40.—
-6.18 Theorie für Spezialkategorien
-Fr.
-20.—
-6.19 Ausbleibegebühr:
-Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende
-Prüfungsgebühr als Ausbleibegebühr zu entrichten.
-7. Fahrzeugprüfungen
-7.1 Personenwagen
-7.1.1. Abnahme
-7.1.2. periodische Kontrolle
-7.2 Lieferwagen, Kleinbus
-7.3 Lastwagen, Gesellschaftswagen, Sattelschlepper
-7.4 Gewerbliche Traktoren, gewerbliche Motorkarren
-7.5 Motorfahrräder
-7.6 Kleinmotorräder
-7.7 Motorräder
-7.8 Landw. Traktoren
-7.9 Landw. Motorkarren
-7.10 Landw. Motoreinachser
-7.11 Arbeitskarren
+5.14 Kat. F
+5.15 Kat. M
+5.16 Berufsmässiger Personentransport (BPT)
+5.17 Kontrollfahrt
+5.18 Basistheorie Gruppe
+5.19 Zusatztheorie
+5.20 Theorie für Spezialkategorien
+Fahrzeugprüfungen
+Personenwagen
+6.1.1. Abnahme
+6.1.2. periodische Kontrolle
+6.2 Lieferwagen, Kleinbus
+6.3 Lastwagen, Gesellschaftswagen, Sattelschlepper
+6.4 Gewerbliche Traktoren, gewerbliche Motorkarren
+6.5 Motorfahrräder
+6.6 Kleinmotorräder
+6.7 Motorräder
+6.8 Landw. Traktoren
+6.9 Landw. Motorkarren
+6.10 Landw. Motoreinachser
+6.11 Arbeitskarren
 < 3.5 t
 > 3.5 t
-7.12 Arbeitsmaschinen
+6.12 Arbeitsmaschinen
 < 3.5 t
 > 3.5 t
-7.13 Anhänger
+6.13 Anhänger
 < 2.0 t
 < 3.5 t
 > 3.5 t
+6.14 Zuschlag für nichttypengeprüfte Fahrzeuge
+6.15 Technische Änderungen
+6.16 Anhängervorrichtung inkl. Eintrag in Fahrzeugausweis
+6.17 Felgenänderung mit asa-Prüfbericht
+6.18 Felgenänderung ohne Eintrag in Fahrzeugausweis
+6.19 Felgenänderung mit Eintrag in Fahrzeugausweis
+6.20 Zuschlag für Eiltermine
+6.21 Nachprüfungen nach Aufwand
+6.22 Zuschlag für aufwändige Prüfungen
+6.23 Zuschlag für die Prüfung von ausserkantonalen Fahrzeugen
+6.24 Ausserordentliche Terminzuteilung resp. -verschiebung
 
+Fr. 180.—
+Fr. 180.—
 Fr.
-50.—
+85.—
 Fr.
 40.—
+Fr. 110.—
+Fr. 110.—
+Fr.
+35.—
+Fr.
+45.—
+Fr.
+20.—
+
+6.
+6.1
+
+Fr.
+60.—
+Fr.
+50.—
 Fr.
 50.—
 Fr. 150.—
 Fr.
-40.—
+50.—
 Fr.
 15.—
 Fr.
-30.—
+40.—
+Fr.
+40.—
+Fr.
+40.—
+Fr.
+40.—
 Fr.
 30.—
 Fr.
-30.—
+50.—
+Fr.
+75.—
+Fr.
+50.—
+Fr. 100.—
 Fr.
 30.—
+Fr.
+40.—
+Fr. 150.—
+100 %
+Fr. 120.—/h
+Fr.
+40.—
 Fr.
 20.—
 Fr.
 40.—
 Fr.
-75.—
-Fr.
-40.—
-Fr.
-75.—
-Fr.
-30.—
-Fr.
-40.—
-Fr. 100.—
-
-7.14 Zuschlag für nichttypengeprüfte Fahrzeuge
-nach Zeitaufwand siehe Punkt 7.18
-7.15 Formular bewilligte Änderungen, Anhang zum Fahrzeugausweis etc.
-nach Zeitaufwand siehe Punkt. 7.18
-7.16 Zuschlag für Eiltermine
+60.—
 100 %
+Fr. 120.—/h
+Fr. 120.—/h
+Fr.
+20.—
+Fr.
+10.—
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
-
-741.011
-
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
-7.17 Nachprüfungen
-nach Aufwand siehe Punkt 7.18
-7.18 Für Prüfungen von Neufahrzeugen sowie bei aufwändigen Prüfungen wird ein
-Zuschlag entsprechend der aufgewendeten Zeit erhoben. Der Tarif beträgt pro
-Stunde Fr. 100.— resp. Fr. 1.66 pro Minute.
-7.19 Ausbleibegebühr: Bei Nichterscheinen oder verspäteter Abmeldung ist die
-entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
-7.20 Zuschlag für die Prüfung von ausserkantonalen Fahrzeugen
-Fr. 10. — bis Fr.100. —
-7.21 Ausserordentliche Terminzuteilung respektive Terminverschiebung
-Fr. 10. — bis Fr. 50. —
+7.
+7.1
+7.2
 8.
 8.1
 8.2
 8.3
 8.4
 
+741.011
+
+Verschiedene Gebühren
+Ausbleibegebühr: Bei Nichterscheinen oder verspäteter Abmeldung ist die
+entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
+Mahngebühr
+Fr.
+20.—
 Spruchgebühren
 Anordnung von Administrativmassnahmen
+Fr. 50.— bis Fr. 500.—
 Schilderentzugsverfügung
-Verfügung polizeilicher Einzug der Kontrollschilder
-Entscheid des Justiz-, Polizei- und Militärdepartementes
-
-9.
-Ausnahmebewilligungen
-Gemäss separatem Tarif
-
-Fr. 20.— bis Fr. 400.—
-Fr. 50.—
 Fr. 100.—
+Verfügung polizeilicher Einzug der Kontrollschilder
+Fr. 200.—
+Entscheid des Justiz-, Polizei- und Militärdepartements
+oder Standeskommission
 Fr. 50.— bis Fr.2500.—
 
-Fr. 30.— bis Fr.1000.—
-
-10. Übrige Bewilligungen
-10.1 Jahresabgabe zur Selbstabnahme
+9.
+Übrige Bewilligungen
+9.1 Jahresabgabe zur Selbstabnahme
 von typgeprüften Fahrzeugen
 
-Personenwagen
+leichte Motorwagen Fr. 600.—
 Motorräder
-
-10.2 Fahrlehrerbewilligung
-10.3 Ausbildung von Lastwagenführerlehrlingen
-Erneuerung (alle 3 Jahre)
-10.4 Bescheinigungen aller Art
-10.5 Ausstellung einer Tagesbewilligung (Tagesschild)
-
-Fr. 600.—
 Fr. 300.—
+9.2 Fahrlehrerbewilligung
 Fr. 600.—
+9.3 Ausbildung von Lastwagenführerlehrlingen
 Fr. 150.—
-Fr. 80.—
-Fr. 5.— bis Fr. 100.—
-Fr. 20.— bis Fr. 60.—
+9.4 Bescheinigungen aller Art
+Fr. 5.— bis Fr. 200.—
 
 Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall zu Fall
 festgelegt.
 III. Inkrafttreten
-Dieser Beschluss tritt auf den 1. Januar 2010 in Kraft.
+Dieser Beschluss tritt auf den 1. Januar 2011 in Kraft.
