@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "rm"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/45909/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45915/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -329,12 +329,11 @@ betg fatg en localitads accessoricas separadas ch'èn marcadas
 correspundentamain per fimaders;
 b) a l'intern ed a l'extern d'areals da scola e d'implants da sport da scola
 sco er da lieus da scuntrada e da tgira per uffants e per giuvenils.
-2
-Il scumond da fimar tenor l'alinea 1 litera b po vegnir abolì da las vischnancas per arranschaments e per occurrenzas che sa drizzan per gronda
-part a persunas creschidas, u per stabiliments da scola che han sulettamain
-ina purschida da furmaziun postobligatorica, sch'i vegn fimà en localitads
-separadas che na servan betg al manaschi da scola u en lieus definids a
-l'extern dal stabiliment da scola.
+2 5)
+Las vischnancas pon abolir il scumond da fimar tenor l'alinea 1 litera b
+b per arranschaments e per occurrenzas che sa drizzan per gronda part a
+persunas creschidas ed – en cas da stabiliments da scola che han
+
 1) versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
 
 zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006
@@ -352,6 +351,8 @@ senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il
 referendum dal pievel è reussì; ils votants grischuns han acceptà questa lescha
 ils 25 da november 2007; mess en vigur cun CR dals 29 da schaner 2008 per il
 1. da mars 2008
+5) versiun tenor la cifra 8 da l'agiunta tar la LItCPP, FUC 2010, 2434; entrà en
+vigur il 1. da schaner 2011
 
 6
 
@@ -361,6 +362,8 @@ Lescha da sanadad
 
 500.000
 
+sulettamain ina purschida da furmaziun postobligatorica – en lieus
+definids a l'extern dal stabiliment da scola.
 Art. 15b 1)
 1
 La cultivaziun da spezias da chonv ch'èn destinadas al consum sco Cultivaziun da
@@ -391,8 +394,6 @@ bogns da cura che vegnan manads da persunas natiralas u giuridicas.
 Art. 19 4)
 Clinicas publicas e privatas ed ospitals publics e privats èn obligads Pazients en cas
 d'acceptar persunas malsaunas u blessadas er senza enviament tras il urgents
-medi. L'obligaziun dals ospitals publics d'acceptar persunas malsaunas u
-blessadas exista di e notg.
 
 1) integraziun tenor CCG dals 19 d'avrigl 2007, 1737; PCG 2006/2007, 1038; il
 
@@ -416,7 +417,8 @@ ils 25 da november 2007; mess en vigur cun CR dals 29 da schaner 2008 per il
 500.000
 
 Lescha da sanadad
-
+medi. L'obligaziun dals ospitals publics d'acceptar persunas malsaunas u
+blessadas exista di e notg.
 Art.
 
 Art. 20
@@ -940,12 +942,10 @@ Art. 35 3)
 1
 Las persunas ch'èn admessas per pratitgar lur professiun e lur persunas
 auxiliaras èn suttamessas al secret professiunal. Ellas na dastgan revelar
-nagin secret che è vegnì confidà ad ellas en consequenza da lur professiun
+nagin secret ch'è vegnì confidà ad ellas en consequenza da lur professiun
 u ch'ellas han observà cun pratitgar tala.
-2
-Ellas èn liberadas tras lescha dal secret professiunal, uschenavant ch'i sa
-tracta da far valair pretensiuns da la relaziun da tractament u sch'ellas
-communitgeschan a las autoritads cumpetentas observaziuns che permettan da concluder ch'i sa tractia d'in crim u d'in delict cunter il corp e cunter
+2 4)
+Ellas èn liberadas tras lescha dal secret professiunal:
 
 1) integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28
 
@@ -957,9 +957,11 @@ M dals 28 da zercladur 2005, 789; il termin da referendum è scadì ils 25 da
 schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da
 mars 2006 per il 1. d'avrigl 2006
 3) versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
-zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006
-senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il
-1. d'avrigl 2006
+zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006,
+entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en vigur
+cun CR dals 14 da mars 2006 per il 1. d'avrigl 2006
+4) versiun tenor la cifra 8 da l'agiunta tar la LItCPP, FUC 2010 2434; entrà en
+vigur il 1. da schaner 2011
 
 16
 
@@ -969,14 +971,28 @@ Lescha da sanadad
 
 500.000
 
-la vita, cunter la sanadad publica u cunter l'integritad sexuala u d'ina
-mesira d'avugadia en il senn da l'artitgel 369 u 370 CCS.
-3
-L'uffizi è cumpetent per la liberaziun dal secret professiunal, uschenavant ch'il pazient n'ha betg dà sez la liberaziun dal secret professiunal.
-Art. 36 1)
-1
-Cun la permissiun da l'uffizi pon medis, ospitals, clinicas, bogns da cura Apotecas privatas
-e chasas da tgira manar in'apoteca privata.
+a)
+
+uschenavant ch'i sa tracta da far valair pretensiuns da la relaziun da
+tractament; u
+b) sch'ellas communitgeschan a las autoritads cumpetentas observaziuns
+che permettan da concluder ch'i sa tractia d'in crim u d'in delict
+cunter il corp e la vita, cunter la sanadad publica u cunter l'integritad
+sexuala u che laschan parair ch'ina mesira per la protecziun da l'uffant
+u ina mesira d'avugadia en il senn da l'art. 369 u 370 CCS saja
+inditgada.
+3 1)
+Medias e medis èn ultra da quai liberads tras lescha dal secret
+professiunal, sch'ellas e sch'els surdattan a las autoritads penalas in attestat
+u in rapport per sclerir la dumonda, sch'in causal penal è avant maun.
+4
+L'uffizi è cumpetent per la liberaziun dal secret professiunal,
+uschenavant ch'il pazient n'ha betg dà sez la liberaziun dal secret
+professiunal.
+Art. 36 2)
+1 3)
+Apotecas privatas
+Cun la permissiun da l'uffizi pon medis manar in'apoteca privata.
 2
 La permissiun vegn concedida a medis, sche la pratica vegn exequida en
 ina vischnanca senza apoteca publica che garantescha in provediment
@@ -989,24 +1005,21 @@ autorisads:
 a) d'applitgar medicaments durant la consultaziun;
 b) da consegnar per mintga diagnosa suenter la consultaziun l'unitad
 originala la pli pitschna d'in medicament.
-Art. 37 2)
+Art. 37 4)
 1
 Persunas che pratitgeschan ina professiun che basegna ina permissiun Reclama
 dastgan far reclama, uschenavant ch'ellas possedan las permissiuns ch'èn
-necessarias per pratitgar la professiun. La reclama sto sa clamar sin il num
-dal titular da la permissiun.
-2
-La reclama sto sa restrenscher al champ d'activitad specific da la
-professiun, sto esser objectiva e na dastga betg esser importuna. Latiers
-dastgan vegnir duvrads mo las designaziuns da las professiuns ed ils titels
-ch'èn cuntegnids en las leschas respectivas.
+1) integraziun tenor la cifra 8 da l'agiunta tar la LItCPP, FUC 2010 2434; entrà en
 
-1) versiun tenor CCG dals 19 d'avrigl 2007, 1737; PCG 2006/2007, 1038; il
+vigur il 1. da schaner 2011
+2) versiun tenor CCG dals 19 d'avrigl 2007, 1737; PCG 2006/2007, 1038; il
 
 referendum dal pievel è reussì; ils votants grischuns han acceptà questa lescha
 ils 25 da november 2007; mess en vigur cun CR dals 29 da schaner 2008 per il
 1. da mars 2008
-2) versiun sco er integraziun da l'alinea 2 tenor CCG dals 19 d'october 2005; PCG
+3) versiun tenor l'art. 35 da la LI tar la lescha davart ils products terapeutics, DG
+500.500; entrà en vigur il 1. da schaner 2011
+4) versiun sco er integraziun da l'alinea 2 tenor CCG dals 19 d'october 2005; PCG
 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum è
 scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR
 dals 14 da mars 2006 per il 1. d'avrigl 2006
@@ -1016,15 +1029,21 @@ dals 14 da mars 2006 per il 1. d'avrigl 2006
 
 500.000
 
+Lescha da sanadad
+necessarias per pratitgar la professiun. La reclama sto sa clamar sin il num
+dal titular da la permissiun.
+2
+La reclama sto sa restrenscher al champ d'activitad specific da la
+professiun, sto esser objectiva e na dastga betg esser importuna. Latiers
+dastgan vegnir duvrads mo las designaziuns da las professiuns ed ils titels
+ch'èn cuntegnids en las leschas respectivas.
+
 Registraziuns
 
 Tractament da
 pazients che
 basegnan sustegn
 
-Apotecas
-
-Lescha da sanadad
 Art. 38 1)
 1
 Il titular da la permissiun sco er las persunas ch'èn suttamessas ad el en
@@ -1041,25 +1060,6 @@ cumpetenta per il sustegn. Senza ina garanzia per ils custs n'è la
 vischnanca ch'è cumpetenta per il sustegn betg obligada da surpigliar ils
 custs.
 
-4.
-
-DENTISTS
-
-Art.
-
-40 3)
-
-5.
-
-APOTECHERS
-
-Art. 41 4)
-1
-La gestiun d'ina apoteca publica basegna ina permissiun.
-2
-A las apotecas betg publicas èsi scumandà d'exequir recepts da medis u
-da dentists.
-
 1) versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
 
 zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006
@@ -1069,14 +1069,6 @@ senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il
 zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006
 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il
 1. d'avrigl 2006
-3) abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
-zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006
-senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il
-1. d'avrigl 2006
-4) versiun sco er integraziun da l'alinea 2 tenor CCG dals 19 d'october 2005; PCG
-2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum è
-scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR
-dals 14 da mars 2006 per il 1. d'avrigl 2006
 
 18
 
@@ -1084,13 +1076,29 @@ dals 14 da mars 2006 per il 1. d'avrigl 2006
 
 Lescha da sanadad
 
+4.
+
+DENTISTS
+
 Art.
 
-42 1)
+40 1)
+
+5.
+
+APOTECHERS
 
 Art.
 
-43 2)
+41 2)
+
+Art.
+
+42 3)
+
+Art.
+
+43 4)
 
 500.000
 
@@ -1099,7 +1107,7 @@ Art. 44
 En vischnancas senza medis che dispenseschan sezs èn las apotecas Servetsch
 publicas obligadas da mantegnair di e notg in servetsch permanent d'urgenza
 d'urgenza per garantir in provediment farmaceutic da la populaziun.
-2 3)
+2 5)
 Apotecas che sa chattan en stretga vischinanza pon – cun
 l'approvaziun da l'uffizi – far ensemen il servetsch d'urgenza.
 
@@ -1108,11 +1116,17 @@ l'approvaziun da l'uffizi – far ensemen il servetsch d'urgenza.
 zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006
 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il
 1. d'avrigl 2006
-2) abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
+2) abolì tenor l'art. 35 da la LI tar la lescha davart ils products terapeutics, DG
+500.500; entrà en vigur il 1. da schaner 2011
+3) abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
 zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006
 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il
 1. d'avrigl 2006
-3) integraziun tenor CCG dals 19 d'avrigl 2007, 1737; PCG 2006/2007, 1038; il
+4) abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
+zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006
+senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il
+1. d'avrigl 2006
+5) integraziun tenor CCG dals 19 d'avrigl 2007, 1737; PCG 2006/2007, 1038; il
 referendum dal pievel è reussì; ils votants grischuns han acceptà questa lescha
 ils 25 da november 2007; mess en vigur cun CR dals 29 da schaner 2008 per il
 1. da mars 2008
@@ -1149,6 +1163,9 @@ Art. 49 8)
 1
 Cuntravenziuns fatgas intenziunadamain u per negligientscha cunter
 questa lescha u cunter ils relaschs e cunter las disposiziuns che sa basan
+sin ella vegnan chastiadas – uschenavant che disposiziuns penalas
+spezialas n'èn betg applitgablas – cun ina multa da fin 20 000 francs.
+
 1) abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
 
 zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006
@@ -1176,10 +1193,7 @@ schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da
 mars 2006 per il 1. d'avrigl 2006
 7) versiun tenor l'art. 47 da la lescha per promover la tgira da persunas malsaunas;
 DG 506.000
-8) versiun sco er integraziun da l'alinea 3 tenor CCG dals 19 d'october 2005; PCG
-2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum è
-scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR
-dals 14 da mars 2006 per il 1. d'avrigl 2006
+8) nova numeraziun da l'alinea en consequenza da l'integraziun da l'alinea 3
 
 20
 
@@ -1189,16 +1203,19 @@ Lescha da sanadad
 
 500.000
 
-sin ella vegnan chastiadas – uschenavant che disposiziuns penalas
-spezialas n'èn betg applitgablas – cun ina multa da fin 20 000 francs.
-2
 Persunas che ageschan da professiun u repetidamain vegnan chastiadas
 cun ina multa da fin 100 000 francs.
-3 1)
-Cuntravenziuns cunter l'artitgel 15a vegnan chastiadas da la vischnanca cun ina multa fin 100 francs, en cas da repetiziun fin 500 francs.
-4 2)
+3
+Cuntravenziuns cunter l'artitgel 15a vegnan chastiadas da la vischnanca
+cun ina multa fin 1 000 francs, en cas da repetiziun fin 5 000 francs. Ellas
+pon vegnir chastiads en la procedura da multas disciplinaras tenor il dretg
+chantunal.
+4 1)
 En cas levs po vegnir pronunzià in avertiment.
-Art. 50 3)
+2
+
+Art. 50 2)
+1
 Sche la sanadad publica è periclitada, pon vegnir confiscads products, Confiscaziun,
 d'in
 objects, elements, plantas, apparats u substanzas che donnegeschan la sa- serrada
@@ -1207,39 +1224,35 @@ nadad. La restituziun vegn disponida, uschespert ch'i n'exista nagin privel
 pli. Sch'i sto vegnir fatg quint cun in privel permanent, vegn disponida
 l'utilisaziun u la destrucziun dals products, dals objects, dals elements, da
 las plantas, dals apparats u da las substanzas ch'èn vegnids confiscads.
-2 4)
+2 3)
 Tar cuntravenziuns cunter l'artitgel 15b alinea 1 vegni decretà che las
 plantas cultivadas vegnian destruidas.
-3 5)
+3 4)
 Sche la sanadad publica vegn periclitada tras la gestiun da praticas e da
 da manaschis, po vegnir disponida lur serrada. La reavertura da praticas
 respectivamain da manaschis vegn disponida, cur ch'il privel è eliminà.
 Sch'i sto vegnir fatg quint cun in privel permanent, vegn disponida la
 liquidaziun da la pratica respectivamain dal manaschi.
-4 6)
+4 5)
 Ils custs da l'utilisaziun, da la destrucziun u da la liquidaziun porta il
 possessur. Il custs pon vegnir deducids dal retgav da l'utilisaziun u da la
 liquidaziun.
-1
 
-1) integraziun tenor CCG dals 19 d'avrigl 2007, 1737; PCG 2006/2007, 1038; il
+1) nova numeraziun da l'alinea en consequenza da l'integraziun da l'al. 3 tenor
 
-referendum dal pievel è reussì; ils votants grischuns han acceptà questa lescha
-ils 25 da november 2007; mess en vigur cun CR dals 29 da schaner 2008 per il
-1. da mars 2008
-2) nova numeraziun da l'alinea en consequenza da l'integraziun da l'al. 3 tenor
 CCG dals 19 d'avrigl 2007, 1737
-3) versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
+2) versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
+
 zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006
 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il
 1. d'avrigl 2006
-4) integraziun tenor CCG dals 19 d'avrigl 2007, 1737; PCG 2006/2007, 1038; il
+3) integraziun tenor CCG dals 19 d'avrigl 2007, 1737; PCG 2006/2007, 1038; il
 referendum dal pievel è reussì; ils votants grischuns han acceptà questa lescha
 ils 25 da november 2007; mess en vigur cun CR dals 29 da schaner 2008 per il
 1. da mars 2008
-5) nova numeraziun da l'alinea en consequenza da l'integraziun da l'al. 2 tenor
+4) nova numeraziun da l'alinea en consequenza da l'integraziun da l'al. 2 tenor
 CCG dals 19 d'avrigl 2007, 1737
-6) nova numeraziun da l'alinea en consequenza da l'integraziun da l'al. 2 tenor
+5) nova numeraziun da l'alinea en consequenza da l'integraziun da l'al. 2 tenor
 CCG dals 19 d'avrigl 2007, 1737
 1-1-2011
 
@@ -1278,14 +1291,14 @@ Meds legals
 
 Art. 51 3)
 1
-Cunter disposiziuns da l'uffizi po la persuna pertutgada far recurs tar il
-departament superiur.
+En fatgs administrativs sa drizza il recurs tenor las disposiziuns da la
+lescha davart la giurisdicziun administrativa.
 2 4)
-Cunter decisiuns dal departament po la persuna pertutgada far recurs
-tar la dretgira administrativa, sch'i sa tracta da fatgs administrativs, ed
-appellar a la dretgira chantunala, sch'i sa tracta da fatgs penals.
-3 5)
-Tar confiscaziuns ed en cas che manaschis vegnan serrads tenor l'artitgel 50 importa il termin per meds legals 10 dis.
+Tar confiscaziuns ed en cas che manaschis vegnan serrads tenor
+l'artitgel 50 importa il termin per meds legals 10 dis.
+3
+En chaussas penalas sa drizza la procedura tenor las disposiziuns davart
+la procedura penala davant autoritads administrativas.
 
 1) integraziun tenor CCG dals 19 d'avrigl 2007, 1737; PCG 2006/2007, 1038; il
 
@@ -1296,14 +1309,12 @@ ils 25 da november 2007; mess en vigur cun CR dals 29 da schaner 2008 per il
 referendum dal pievel è reussì; ils votants grischuns han acceptà questa lescha
 ils 25 da november 2007; mess en vigur cun CR dals 29 da schaner 2008 per il
 1. da mars 2008
-3) versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
-zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006
-senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il
-1. d'avrigl 2006
-4) versiun tenor la cifra 9 da l'agiunta tar la lescha davart l'organisaziun giudiziala,
-CUL 2006, FUC 4615; entrà en vigur il 1. da schaner 2008
-5) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3317; entrà en vigur il 1. da schaner 2007
+3) versiun sco er integraziun da l'alinea 3 tenor CCG dals 19 d'october 2005; PCG
+2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum è
+scadì ils 25 da schaner 2006, entaifer quest termin n'èn vegnids inoltrads nagins
+referendums; mess en vigur cun CR dals 14 da mars 2006 per il 1. d'avrigl 2006
+4) versiun tenor la cifra 8 da l'agiunta tar la LItCPP, FUC 2010 2435; entrà en
+vigur il 1. da schaner 2011
 
 22
 
