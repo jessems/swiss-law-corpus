@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/169693/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/169694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
@@ -391,7 +391,7 @@ au maintien et au rétablissement de relations de travail ou d’études accepta
 Art. 43 Voies de droit
 1 La loi sur la procédure administrative, du 12 septembre 1985, s’applique à l’université.
 2 L’université met en place une procédure d’opposition interne à l’égard de toute décision au sens de l’article 4 de la loi sur la procédure administrative, du 12 septembre 1985, avant le
-recours au Tribunal administratif.
+recours à la chambre administrative de la Cour de justice(2).
 Art. 44 Conseil de discipline
 1 L’étudiante ou l’étudiant, l’auditrice ou l’auditeur qui enfreint les règles et usages de l’université est passible des sanctions suivantes prononcées par un conseil de discipline, compte
 tenu notamment de la gravité de l’infraction :
@@ -436,9 +436,12 @@ Date d'adoption
 Entrée en vigueur
 
 1. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 13/2, 38/2, 38/3)
+2. n.t. : rectification selon 7C/1, B 2 05 (43/2)
 
 31.08.2010
+01.01.2011
 
 31.08.2010
+01.01.2011
 
 Modifications :
