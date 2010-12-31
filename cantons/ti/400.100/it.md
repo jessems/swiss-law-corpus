@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.100"
 title: "Legge della scuola"
 lang: "it"
-version: "2010-04-20"
-source: "https://www.lexfind.ch/tolv/118847/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/118856/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21547"
 format: "pdf"
 ---
@@ -842,14 +842,16 @@ b) autorizzazione
 del Consiglio di Stato, previo accertamento dei requisiti.
 3L’autorizzazione dev’essere limitata o revocata quando i requisiti non sono più adempiuti.
 c) requisiti
-4Chi intende aprire una scuola elementare o una scuola media privata deve presentare al Consiglio di Stato
-un’istanza accompagnata dai seguenti documenti: atto d’origine, atto di nascita, certiﬁcato di buona
-condotta, certificato di sanità ed estratto del casellario giudiziale.
+4
+Chi intende aprire una scuola elementare o una scuola media privata deve presentare al Consiglio di Stato
+un’istanza accompagnata dai seguenti documenti: atto d’origine, atto di nascita, certiﬁcato di sanità e
+[52]
+estratto del casellario giudiziale.
 5L’obbligo di presentare i documenti suddetti si estende a tutti i docenti e al direttore della scuola i quali
 devono inoltre presentare i titoli di idoneità alla professione.
 6
 L’ediﬁcio e i locali in cui l’insegnamento è impartito devono soddisfare alle norme della Legge sulla
-[52]
+[53]
 promozione della salute e il coordinamento sanitario.
 Disposizioni speciali per le scuole parificate:
 a) requisiti
@@ -865,7 +867,7 @@ didattica dello Stato.
 c) certificato cantonale
 4I certificati delle scuole private parificate sono rilasciati dalle competenti autorità cantonali.
 Aiuto sociale
-[53] 1
+[54] 1
 Art. 84
 Il Cantone conferisce un aiuto allo studio quando un allievo, per motivi sociali comprovati, non
 è in grado di frequentare la scuola pubblica.
@@ -881,7 +883,7 @@ private parificate è subordinato ad una prova di accertamento.
 c) passaggio alle scuole medie superiori
 3
 Il passaggio di allievi dalle scuole medie non pariﬁcate alle scuole medie superiori pubbliche è subordinato
-[54]
+[55]
 al superamento di esami d’ammissione.
 Scuole medie superiori private:
 a) autorizzazione
@@ -889,14 +891,16 @@ a) autorizzazione
 Art. 86
 Consiglio di Stato.
 b) requisiti
-2Chi intende aprire una scuola media superiore privata deve presentare al Consiglio di Stato un’istanza
-accompagnata dai seguenti documenti: atto d’origine, atto di nascita, certiﬁcato di buona condotta,
+2
+Chi intende aprire una scuola media superiore privata deve presentare al Consiglio di Stato un’istanza
 
-certiﬁcato di sanità ed estratto del casellario giudiziale. Tale obbligo si estende a tutti i docenti e al direttore
-della scuola i quali devono inoltre presentare i titoli di idoneità alla professione.
+accompagnata dai seguenti documenti: atto d’origine, atto di nascita, certiﬁcato di sanità e estratto del
+casellario giudiziale. Tale obbligo si estende a tutti i docenti e al direttore della scuola i quali devono inoltre
+[56]
+presentare i titoli di idoneità alla professione.
 3
 L’ediﬁcio e i locali in cui l’insegnamento è impartito devono soddisfare alle norme della Legge sulla
-[55]
+[57]
 promozione della salute e il coordinamento sanitario e dei relativi regolamenti.
 c) passaggio alle scuole pubbliche
 4Il passaggio di allievi dalle scuole medie superiori private alle scuole medie superiori pubbliche è
@@ -916,11 +920,11 @@ Art. 89
 Gli allievi delle scuole private beneﬁciano gratuitamente dei servizi scolastici previsti per le
 scuole pubbliche:
 a) orientamento scolastico e professionale;
-[56]
+[58]
 b) …
 c) servizio medico scolastico;
 d) servizio dentistico scolastico.
-[57] 1
+[59] 1
 Art. 89a
 Agli allievi domiciliati nel Cantone in età d’obbligo scolastico, che frequentano le scuole
 elementari e le scuole medie private in Ticino, il Cantone versa un contributo annuale per il materiale
@@ -936,35 +940,37 @@ che l’insegnamento obbligatorio sia impartito presso le famiglie, accertando e
 corrisponda alle esigenze della Costituzione federale, della presente Legge, delle disposizioni esecutive e
 dei programmi.
 Penalità
+[60]
 Art. 91
 Chi contravviene alle disposizioni del presente titolo, in particolare senza autorizzazione fa
-impartire od impartisce l’insegnamento privato, è punito dal Consiglio di Stato con una multa da fr. 1’000.-- a
-fr. 10’000.--, secondo la Legge di procedura per le contravvenzioni. Resta riservata l’azione penale.
+impartire od impartisce l’insegnamento privato, è punito dal Consiglio di Stato con una multa da fr. 1000.-- a
+fr. 10'000.--, secondo la legge del 20 aprile 2010 di procedura per le contravvenzioni. Resta riservata
+l’azione penale.
 TITOLO IX
 Contenzioso
 Ricorso contro le decisioni degli
 organi scolastici cantonali e degli
 organi preposti alla conduzione degli istituti
-[58]
+[61]
 Art. 92
 Contro le decisioni degli organi scolastici cantonali e degli organi preposti alla conduzione
 degli istituti è dato ricorso al Consiglio di Stato.
 Ricorso contro le decisioni del Dipartimento
-[59] 1
+[62] 1
 Art. 93
 Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
 2
 Il ricorso non ha effetto sospensivo.
+
 Ricorso contro le decisioni
 dei municipi e delle delegazioni
 scolastiche consortili
-
 Art. 94
 Contro le decisioni dei municipi e delle delegazioni scolastiche consortili è dato ricorso al
 Consiglio di Stato.
 Ricorso contro le decisioni
 del Consiglio di Stato
-[60] 1
+[63] 1
 Art. 95
 Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 2
@@ -977,19 +983,19 @@ In materia di valutazioni il ricorso è proponibile soltanto contro quelle final
 Nelle scuole elementari è dato ricorso all’ispettore scolastico; in tutte le altre scuole è dato ricorso alla
 direzione dell’istituto scolastico.
 3Contro le decisioni dell’ispettore scolastico e della direzione dell’istituto scolastico è dato ricorso al
-[61]
+[64]
 Consiglio di Stato, la cui decisione è impugnabile davanti al Tribunale cantonale amministrativo.
 4
 Il ricorso contro le valutazioni degli esami ﬁnali di tirocinio è disciplinato dalla Legge cantonale sulla
 formazione professionale.
-[62]
+[65]
 Norme applicabili e riserva
 1
 Art. 97
 Ai ricorsi è applicabile la Legge di procedura per le cause amministrative.
 2
 Il ricorso in materia di assegni e prestiti di studio è disciplinato dalla legge del 5 giugno 2000
-[63]
+[66]
 sull’armonizzazione e il coordinamento delle prestazioni sociali (LAPS).
 TITOLO X
 Disposizioni transitorie
@@ -1018,42 +1024,41 @@ commercio di Bellinzona, del 23 giugno 1986, sono modificati come segue:
 A. Legge della scuola, del 29 maggio 1958
 B. Legge sulla scuola media
 
-[64]
-
-[65]
-
-C. Legge sulle scuole medie superiori e sulla scuola tecnica superiore
-
-[66]
-
-D. Decreto legislativo concernente l’istituzione, con sede a Bellinzona, di una scuola tecnica media
 [67]
-per la formazione dei tecnici elettromeccanici
-
-E. Decreto legislativo concernente l’istituzione di scuole commerciali d’attesa
 
 [68]
 
-F. Decreto legislativo concernente l’istituzione di una scuola cantonale preparatoria alle carriere
+C. Legge sulle scuole medie superiori e sulla scuola tecnica superiore
+
 [69]
-dell’aviazione civile
-G. Decreto legislativo concernente l’istituzione della scuola cantonale propedeutica per le
+
+D. Decreto legislativo concernente l’istituzione, con sede a Bellinzona, di una scuola tecnica media
 [70]
-professioni sanitarie e sociali di Lugano
-H. Decreto legislativo sulla scuola cantonale dei tecnici dell’abbigliamento di Lugano
+per la formazione dei tecnici elettromeccanici
+E. Decreto legislativo concernente l’istituzione di scuole commerciali d’attesa
 
 [71]
 
-I. Decreto legislativo concernente l’istituzione della scuola cantonale di segretariato d’albergo di
+F. Decreto legislativo concernente l’istituzione di una scuola cantonale preparatoria alle carriere
 [72]
+dell’aviazione civile
+G. Decreto legislativo concernente l’istituzione della scuola cantonale propedeutica per le
+[73]
+professioni sanitarie e sociali di Lugano
+H. Decreto legislativo sulla scuola cantonale dei tecnici dell’abbigliamento di Lugano
+
+[74]
+
+I. Decreto legislativo concernente l’istituzione della scuola cantonale di segretariato d’albergo di
+[75]
 Bellinzona
 L. Decreto legislativo concernente l’istituzione del Corso di formazione per programmatore-analista
-[73]
+[76]
 in informatica di gestione presso la Scuola cantonale di commercio di Bellinzona
 Entrata in vigore
 Art. 100 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-[74]
+[77]
 Il Consiglio di Stato fissa la data dell’entrata in vigore.
 
 Pubblicata nel BU 1991, 287.
@@ -1094,15 +1099,15 @@ Art. introdotto dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
 Cpv. modificato dalla L 24.6.1997; in vigore dal 1.7.1997 - BU 1997, 404.
 [16]
 Cpv. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
-[17]
-Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
-[18]
-Articolo; entrata in vigore: 2.9.1993 - BU 1993, 105.
 
+[17]
+[18]
 [19]
 [20]
 [21]
 
+Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
+Articolo; entrata in vigore: 2.9.1993 - BU 1993, 105.
 Capitolo introdotto dalla L 5.11.2001; in vigore dall’11.1.2002 - BU 2002, 10.
 Art. introdotto dalla L 5.11.2001; in vigore dall’11.1.2002 - BU 2002, 10.
 
@@ -1174,12 +1179,10 @@ Cpv. introdotto dalla L 5.10.1993; in vigore dal 2.9.1993 - BU 1993, 399.
 [51]
 Art. abrogati dalla L 4.2.1998; in vigore dal 1.9.1998 - BU 1998, 332.
 [52]
-Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[53]
-Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
-[54]
-Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+Cpv. modificato dalla L 18.10.2010; in vigore dal 14.12.2010 - BU 2010, 513.
 
+[53]
+[54]
 [55]
 [56]
 [57]
@@ -1200,10 +1203,18 @@ Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
 [72]
 [73]
 [74]
+[75]
+[76]
+[77]
 
+Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
+Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+Cpv. modificato dalla L 18.10.2010; in vigore dal 14.12.2010 - BU 2010, 513.
 Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
 Lett. abrogata dalla L 18.12.2003; in vigore dal 1.9.2004 - BU 2004, 246.
 Art. introdotto dalla L 3.6.2002; in vigore dall’anno scolastico 2002/03 - BU 2002, 222.
+Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
