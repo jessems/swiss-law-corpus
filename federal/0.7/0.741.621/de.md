@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20090101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ In Kraft getreten für die Schweiz am 20. Juli 1972
 Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970
 und 30. Dezember 1971
 
-(Stand am 1. Januar 2009)
+(Stand am 1. Januar 2011)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr
 zu erhöhen,
@@ -105,7 +105,8 @@ Beförderungen, für die dieses Übereinkommen gilt, bleiben den allgemeinen nat
 
 2
 
-Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
+Internationale Beförderung gefährlicher Güter auf der Strasse.
+Europäisches Übereink.
 
 0.741.621
 
@@ -118,8 +119,7 @@ durch Unterzeichnung;
 
 b)
 
-durch Ratifikation, nachdem sie es unter dem Vorbehalt der Ratifikation
-unterzeichnet haben;
+durch Ratifikation, nachdem sie es unter dem Vorbehalt der Ratifikation unterzeichnet haben;
 
 c)
 
@@ -172,23 +172,22 @@ durch Verhandlungen zwischen den streitenden Parteien geregelt.
 2. Jede Meinungsverschiedenheit, die nicht durch Verhandlungen geregelt werden
 kann, wird auf Antrag einer der streitenden Vertragsparteien einem Schiedsverfahren
 unterworfen und demgemäss einem Schiedsrichter oder mehreren Schiedsrichtern
-unterbreitet, die von den streitenden Parteien in gegenseitigem Einvernehmen ausgewählt werden. Einigen sich innerhalb von drei Monaten seit dem Tage des
-Antrags auf Schiedsverfahren die streitenden Parteien nicht über die Wahl eines
+unterbreitet, die von den streitenden Parteien in gegenseitigem Einvernehmen ausgewählt werden. Einigen sich innerhalb von drei Monaten seit dem Tage des Antrags auf Schiedsverfahren die streitenden Parteien nicht über die Wahl eines
 Schiedsrichters oder der Schiedsrichter, so kann jede dieser Parteien den Generalsekretär der Vereinten Nationen ersuchen, einen einzigen Schiedsrichter zu ernennen, dem der Streitfall zur Entscheidung überwiesen wird.
 3. Die Entscheidung des nach Absatz 2 bestellten Schiedsrichters oder der nach
 Absatz 2 bestellten Schiedsrichter ist für die streitenden Vertragsparteien bindend.
 
 4
 
-Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
+Internationale Beförderung gefährlicher Güter auf der Strasse.
+Europäisches Übereink.
 
 0.741.621
 
 Art. 12
 1. Jede Vertragspartei kann bei Unterzeichnung, Ratifikation oder Beitritt zu diesem
-Übereinkommen erklären, dass sie sich durch Artikel 11 nicht als gebunden
-betrachtet. Die anderen Vertragsparteien sind gegenüber keiner Vertragspartei, die
-einen solchen Vorbehalt gemacht hat, durch Artikel 11 gebunden.
+Übereinkommen erklären, dass sie sich durch Artikel 11 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegenüber keiner Vertragspartei, die einen
+solchen Vorbehalt gemacht hat, durch Artikel 11 gebunden.
 2. Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 gemacht hat, kann diesen
 Vorbehalt jederzeit durch Mitteilung an den Generalsekretär der Vereinten Nationen
 zurückziehen.
@@ -255,8 +254,7 @@ Monaten nach Ablauf der dreimonatigen Frist, während der nach Absatz 3 Einwendu
 Tagung auch Vertreter
 a)
 
-staatlicher internationaler Organisationen, die für Beförderungsfragen
-zuständig sind;
+staatlicher internationaler Organisationen, die für Beförderungsfragen zuständig sind;
 
 b)
 
@@ -283,7 +281,8 @@ b)
 die Zeitpunkte, zu denen dieses Übereinkommen und seine Anlagen nach
 Artikel 7 in Kraft treten;
 
-Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
+Internationale Beförderung gefährlicher Güter auf der Strasse.
+Europäisches Übereink.
 
 c)
 
@@ -305,8 +304,7 @@ die Erklärungen und Mitteilungen nach Artikel 12 Absätze 1 und 2;
 
 g)
 
-die Annahme und den Zeitpunkt des Inkrafttretens von Änderungen nach
-Artikel 14 Absätze 3 und 6.
+die Annahme und den Zeitpunkt des Inkrafttretens von Änderungen nach Artikel 14 Absätze 3 und 6.
 
 Art. 16
 1. Das Unterzeichnungsprotokoll dieses Übereinkommens hat dieselbe Wirksamkeit
@@ -336,12 +334,12 @@ Beförderung gefährlicher Güter auf der Strasse (ADR) haben die gehörig Bevol
 1.
 
 In der Erwägung, dass die Bedingungen für die Beförderung gefährlicher
-Güter zur See nach und von dem Vereinigten Königreich wesentlich von
-denen der Anlage A des ADR abweichen und dass es nicht möglich ist, sie
-in absehbarer Zeit dem ADR anzupassen,
+Güter zur See nach und von dem Vereinigten Königreich wesentlich von denen der Anlage A des ADR abweichen und dass es nicht möglich ist, sie in
+absehbarer Zeit dem ADR anzupassen,
 In Anbetracht dessen, dass das Vereinigte Königreich sich verpflichtet hat,
-zur Ergänzung der Anlage A einen besonderen Anhang vorzulegen, der Sondervorschriften für die Beförderung gefährlicher Güter auf der Strasse und
-zur See zwischen dem Festland und dem Vereinigten Königreich enthält,
+zur Ergänzung der Anlage A einen besonderen Anhang vorzulegen, der
+Sondervorschriften für die Beförderung gefährlicher Güter auf der Strasse
+und zur See zwischen dem Festland und dem Vereinigten Königreich enthält,
 vereinbart, dass bis zum Inkrafttreten dieses besonderen Anhangs gefährliche Güter, die nach den Bestimmungen des ADR nach und von dem Vereinigten Königreich befördert werden, ausser den Bestimmungen der Anlage
 A des ADR auch denen des Vereinigten Königreichs über die Beförderung
 gefährlicher Güter zur See entsprechen müssen;
@@ -352,11 +350,9 @@ Kenntnis genommen von einer Erklärung des Vertreters Frankreichs, nach
 der die Regierung der Französischen Republik sich abweichend von Artikel
 4 Absatz 2 das Recht vorbehält, die im Gebiet einer anderen Vertragspartei
 im Verkehr befindlichen Fahrzeuge, und zwar ohne Rücksicht auf den Zeitpunkt ihrer Inbetriebnahme, zur Beförderung gefährlicher Güter auf französischem Gebiet nur zuzulassen, wenn sie den Bedingungen der Anlage B
-oder den französischen Vorschriften über die Beförderung gefährlicher
-Güter auf der Strasse entsprechen;
+oder den französischen Vorschriften über die Beförderung gefährlicher Güter auf der Strasse entsprechen;
 Empfohlen, dass die Änderungsvorschläge zu diesem Übereinkommen oder
-seinen Anlagen möglichst vor der Vorlage nach Artikel 14 Absatz 1 oder
-Artikel 13 Absatz 2 in Tagungen von Sachverständigen der Vertragsparteien
+seinen Anlagen möglichst vor der Vorlage nach Artikel 14 Absatz 1 oder Artikel 13 Absatz 2 in Tagungen von Sachverständigen der Vertragsparteien
 und nötigenfalls der anderen nach Artikel 6 Absatz 1 des Übereinkommens
 in Betracht kommenden Staaten sowie der nach Artikel 14 Absatz 5 des
 Übereinkommens in Betracht kommenden internationalen Organisationen
@@ -366,7 +362,8 @@ besprochen werden.
 
 8
 
-Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
+Internationale Beförderung gefährlicher Güter auf der Strasse.
+Europäisches Übereink.
 
 0.741.621
 
@@ -378,7 +375,8 @@ Die Anlagen und ihre Änderungen werden in der AS nicht mehr veröffentlicht und
 sich daher nicht in der SR. Separatdrucke sind beim BBL, Verkauf Bundespublikationen,
 3003 Bern, erhältlich (siehe AS 1972 1081 1361, 1973 1339, 1974 843 1395, 1975 1609,
 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191,
-1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201, 2007 69, 2008 5123).
+1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201, 2007 69, 2008 5123 und
+2011 3553).
 
 9
 
@@ -386,13 +384,12 @@ sich daher nicht in der SR. Separatdrucke sind beim BBL, Verkauf Bundespublikati
 
 Strassenverkehr
 
-Geltungsbereich des Übereinkommens am 15. Oktober 20086
+Geltungsbereich am 15. Oktober 20086
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -434,7 +431,6 @@ Serbien
 Slowakei*
 Slowenien
 Spanien
-Tschechische Republik*
 
 26. Januar
 2005 B
@@ -502,8 +498,6 @@ Tschechische Republik*
 6. Juli
 1992 N
 22. November 1972 B
-2. Juni
-1993 N
 
 26. Februar
 2005
@@ -578,8 +572,6 @@ Tschechische Republik*
 25. Juni
 1991
 22. Dezember 1972
-1. Januar
-1993
 
 6
 
@@ -590,23 +582,26 @@ Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseit
 
 0.741.621
 
-Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
+Internationale Beförderung gefährlicher Güter auf der Strasse.
+Europäisches Übereink.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Tschechische Republik*
 Tunesien
 Ukraine
 Ungarn*
 Vereinigtes Königreich
 Zypern
 
+2. Juni
+1993 N
 3. September 2008 B
 1. Mai
 2000 B
@@ -617,6 +612,7 @@ Zypern
 19. April
 2004 B
 
+1. Januar
 3. Oktober
 1. Juni
 19. August
@@ -627,6 +623,7 @@ Zypern
 
 a
 
+1993
 2008
 2000
 1979
@@ -636,7 +633,7 @@ a
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich Europa.
 
 11

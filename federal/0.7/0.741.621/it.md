@@ -5,14 +5,13 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR)"
 short: "ADR"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.741.621
+Traduzione1
 
 Accordo europeo
 relativo al trasporto internazionale su strada
@@ -23,7 +22,7 @@ Istrumento di ratificazione depositato il 20 giugno 1972
 Entrata in vigore per la Svizzera il 20 luglio 1972
 Allegati A e B emendati il 29 gennaio 1968, 26 ottobre 1970 e 30 dicembre 1971
 
-(Stato 1° gennaio 2009)
+(Stato 1° gennaio 2011)
 
 Le parti contraenti,
 nell’intento di accrescere la sicurezza dei trasporti internazionali su strada,
@@ -103,7 +102,8 @@ internazionali o gli scambi internazionali di merci.
 
 2
 
-Trasporto internazionale delle merci pericolose Acc. europeo
+Trasporto internazionale delle merci pericolose.
+Acc. europeo
 
 0.741.621
 
@@ -196,7 +196,8 @@ indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite.
 
 4
 
-Trasporto internazionale delle merci pericolose Acc. europeo
+Trasporto internazionale delle merci pericolose.
+Acc. europeo
 
 0.741.621
 
@@ -317,7 +318,8 @@ g.
 
 l’accettazione e la data di entrata in vigore degli emendamenti, di cui ai paragrafi 3 e 6 dell’articolo 14.
 
-Trasporto internazionale delle merci pericolose Acc. europeo
+Trasporto internazionale delle merci pericolose.
+Acc. europeo
 
 0.741.621
 
@@ -384,7 +386,8 @@ dell’articolo 15 dell’Accordo.
 
 0.741.621
 
-Trasporto internazionale delle merci pericolose Acc. europeo
+Trasporto internazionale delle merci pericolose.
+Acc. europeo
 
 Allegati A e B4
 
@@ -392,12 +395,12 @@ Prescrizioni relative alle materie e agli oggetti pericolosi
 
 4
 
-Gli allegati A e B, e le loro rispettive modificazioni, non son pubblicati né nella RU,
-né nella RS. Estratti si possono ottenere presso l’UFCL, Vendita di pubblicazioni
-federali, 3003 Berna. (vedi RU 1972 1258 1556, 1973 1339, 1974 843 1395,
-1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625,
-1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201,
-2007 69, 2008 5123).
+Gli all. A e B, e le loro rispettive mod., non son pubblicati né nella RU,
+né nella RS. Estratti si possono ottenere presso l’Ufficio federale delle costruzioni e della
+logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (vedi RU 1972 1258 1556,
+1973 1339, 1974 843 1395, 1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441, 1985
+494, 1987 1625, 1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363,
+2004 5201, 2007 69, 2008 5123 e 2011 3553).
 
 9
 
@@ -613,7 +616,8 @@ Una versione aggiornata del campo d’applicazione è pubblicata sul sito Intern
 
 0.741.621
 
-Trasporto internazionale delle merci pericolose Acc. europeo
+Trasporto internazionale delle merci pericolose.
+Acc. europeo
 
 Stati partecipanti
 

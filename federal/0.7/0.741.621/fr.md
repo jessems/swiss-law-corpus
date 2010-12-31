@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)"
 short: "ADR"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20090101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Entré en vigueur pour la Suisse le 20 juillet 1972
 Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le
 30 décembre 1971
 
-(Etat le 1er janvier 2009)
+(Etat le 1er janvier 2011)
 
 Les Parties contractantes,
 désireuses d’accroître la sécurité des transports internationaux par route,
@@ -54,7 +54,7 @@ Art. 2
 1. Sous réserve des dispositions du par. 3 de l’art. 4, les marchandises dangereuses
 dont l’annexe A exclut le transport ne doivent pas faire l’objet d’un transport international.
 
-RO 1972 1085
+RO 1972 1085; FF 1969 II 1
 1
 RO 1972 1081
 2
@@ -378,7 +378,7 @@ recueil. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des
 fédérales, 3003 Berne (voir RO 1972 1093 1382, 1973 1339, 1974 843 1395,
 1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625,
 1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201,
-2007 69, 2008 5123).
+2007 69, 2008 5123 et 2011 3553).
 
 9
 
