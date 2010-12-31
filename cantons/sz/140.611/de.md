@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.611"
 title: "Verordnung über das Archivwesen des Kantons Schwyz"
 lang: "de"
-version: "1994-07-01"
-source: "https://www.lexfind.ch/tolv/84057/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/84059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17021"
 format: "pdf"
 ---
@@ -17,16 +17,11 @@ Verordnung über das Archivwesen des Kantons Schwyz
 (Vom 10. Mai 1994)
 
 Der Regierungsrat des Kantons Schwyz,
-2
-
-gestützt auf §§ 46, 48 und 53 der Kantonsverfassung, § 41 des Gesetzes über
-3
-die Organisation der Gemeinden und Bezirke sowie § 10 Abs. 2 der Verordnung
-4
-über den Datenschutz,
+gestützt auf §§ 46, 48 und 53 der Kantonsverfassung, 2 § 41 des Gesetzes über
+die Organisation der Gemeinden und Bezirke 3 sowie § 10 Abs. 2 der Verordnung
+über den Datenschutz, 4
 
 beschliesst:
-
 I. Allgemeines
 §1
 
@@ -49,19 +44,18 @@ Vorbehalten bleiben die entsprechenden bundesrechtlichen Regelungen.
 Zweck der Archive
 
 1
-
 Die Archive stellen die dokumentarische Überlieferung im Kanton Schwyz auf
 allen Stufen sicher und tragen zur Wahrung der Rechtssicherheit bei.
 2
 Sie stehen unter Vorbehalt der §§ 6-8 für Auskünfte zu amtlichen Zwecken und
 der interessierten Öffentlichkeit, namentlich der Geschichtsforschung, zur
 Verfügung.
+
 §4
 
 Begriffe
 
 1
-
 Archivgut sind Urkunden, Protokolle, Amtsbücher, Akten, Register, Karteien,
 Bildmaterial (Karten, Pläne, Graphiken, Fotos, Filme, Plakate und ähnliches),
 Tondokumente, Druckschriften, Zeitungen und andere Datenträger aller Art.
@@ -73,13 +67,12 @@ Die Archive können archivwürdige Unterlagen anderer Herkunft
 entgegennehmen. Diese unterliegen den Bestimmungen über das staatliche
 Archivgut, sofern mit den Deponenten, Donatoren oder Verkäufern nichts
 anderes vereinbart wird.
-SRSZ 31.1.2000
+
+SRSZ 1.2.2011
 
 1
 
 140.611
-4
-
 Archivwürdig sind Unterlagen, welche für die Behörden und Verwaltungen aller
 Stufen sowie für die Öffentlichkeit und namentlich die Geschichtsforschung von
 dauerndem Wert sind.
@@ -93,12 +86,13 @@ Zweckverbände
 (Endarchive).
 Die
 Verwaltungsabteilungen aller Stufen führen Registraturen und Ablagen.
+4
+
 §5
 
 Generelle Ablieferungspflicht
 
 1
-
 Die Behörden und Verwaltungen aller Stufen sind zur regelmässigen bzw.
 periodischen Ablieferung der archivwürdigen Unterlagen an ihre Archive
 verpflichtet.
@@ -111,11 +105,10 @@ Archivwürdigkeit dürfen keine Unterlagen vernichtet werden.
 4
 Die Entscheidung über die Archivwürdigkeit liegt in Absprache mit den
 abliefernden Stellen bei den zuständigen Archivverantwortlichen.
+
 §6
 
 Benützung des Archivgutes
-
-1
 
 Das Archivgut kann unter Vorbehalt von §§ 7 und 8 von jedermann und in der
 Regel unentgeltlich benützt werden.
@@ -129,11 +122,13 @@ dieser Verordnung benützen.
 4
 Andere öffentliche Organe dürfen das Archivgut während der Sperrfrist mit
 Zustimmung der abliefernden oder der ihr vorgesetzten Stelle benutzen.
-§7
 1
+
+§7
 
 Sperrfristen
 
+1
 Das staatliche Archivgut unterliegt unbesehen seines Standortes einer
 Sperrfrist von 35 Jahren. Massgebend ist das Jahr des Abschlusses eines
 Dossiers.
@@ -153,6 +148,7 @@ Personen dies erfordern.
 Die Sperrfrist kann durch die für das jeweilige Archiv zuständige Behörde für
 ganze Bestände oder einzelne Aktenstücke verkürzt werden, wenn das Archivgut
 zu wissenschaftlichen oder schützenswerten persönlichen Zwecken benötigt wird
+
 2
 
 140.611
@@ -165,8 +161,6 @@ verkürzt werden.
 §8
 
 Personendaten
-
-1
 
 Vor Ablauf der Sperrfrist dürfen Personendaten für wissenschaftliche, nicht
 personenbezogene Zwecke bearbeitet werden, wenn die Daten anonymisiert
@@ -182,12 +176,12 @@ Auskunft nach der Verordnung über den Datenschutz geltend machen.
 4
 Personendaten, die nicht archivwürdig sind, müssen vernichtet werden, sobald
 sie nicht mehr benötigt werden.
+1
+
 II. Das Staatsarchiv
 §9
 
 Organisation
-
-1
 
 Das Staatsarchiv umfasst:
 das kantonale Archiv
@@ -198,6 +192,8 @@ Zweckverbände
 Belange der Archäologie.
 2
 Es wird vom Staatsarchivar oder der Staatsarchivarin geleitet.
+1
+
 -
 
 § 10
@@ -217,15 +213,11 @@ zu treffen.
 - an der Erforschung des Archivgutes und entsprechenden Veröffentlichungen
 mitzuwirken und insbesondere die Kantons- und Ortsgeschichte zu pflegen,
 soweit personelle und sachliche Mittel dafür bereitgestellt werden.
-SRSZ 31.1.2000
+SRSZ 1.2.2011
 
 3
 
 140.611
--
-
--
-
 -
 
 die Organe des Kantons bei der Führung ihrer Ablagen und Registraturen zu
@@ -248,8 +240,6 @@ sicherzustellen.
 
 Aufbewahrungsdauer des Archivgutes
 
-1
-
 Das Staatsarchiv ist das Endarchiv der Behörden, Departemente, Staatskanzlei,
 Ämter, selbständigen Dienststellen und Anstalten des Kantons.
 2
@@ -261,23 +251,22 @@ Aufbewahrungsfristen für deren Schriftgut fest und erstellt Kassationslisten.
 4
 Die Kassationslisten bezeichnen das Schriftgut, das nach Ablauf der
 Aufbewahrungsfrist, ohne Rückfrage beim Staatsarchiv, vernichtet werden kann.
+1
+
 § 12
 
 Gebührenpflicht
-
-1
 
 Die Benützung des Staatsarchivs und seiner Bestände erfolgt grundsätzlich
 unentgeltlich.
 2
 Die Ausnahmen ergeben sich aus der Gebührenordnung für die Verwaltung und
-5
-Rechtspflege im Kanton Schwyz vom 20. Januar 1975.
+Rechtspflege im Kanton Schwyz vom 20. Januar 1975. 5
+1
+
 § 13
 
 Ausleihe des Archivgutes
-
-1
 
 Grundsätzlich erfolgt keine Ausleihe von Archivgut.
 Befristete Ausnahmen können durch das Staatsarchiv bewilligt werden für
@@ -287,11 +276,11 @@ handelt.
 3
 Die Ausleihe besonders wertvoller Archivalien und Sammlungsobjekte muss
 durch den Regierungsrat bewilligt werden.
+1
 2
 
 III. Das Bundesbriefmuseum
 § 14
-1
 
 Definition und Aufgabe
 
@@ -299,11 +288,12 @@ Das Bundesbriefmuseum enthält die Bundesbriefe von 1291 bis 1513, die
 Freiheitsbriefe der Schwyzer ab 1240 sowie einige bedeutende
 gemeineidgenössische Dokumente und die Sammlung der Landes- und
 Kriegsfahnen des Standes Schwyz.
+
+1
+
 4
 
 140.611
-2
-
 Das Bundesbriefmuseum hat seinen Charakter als Dokumentationsstätte der
 Entstehung der Eidgenossenschaft und als Zeugnis des historischen
 Verständnisses seiner Gründungszeit 1936 zu bewahren. Es ist von nationaler
@@ -313,11 +303,11 @@ Mit der permanenten Ausstellung und mit Wechselausstellungen sowie
 geeigneten lnformationsmitteln ist bei den Besuchern, vorab bei der
 Schuljugend, das Verständnis für die Frühzeit der Eidgenossenschaft und die
 ältere schweizerische Verfassungsgeschichte zu fördern.
+2
+
 § 15
 
 Organisation
-
-1
 
 Das Bundesbriefmuseum untersteht der gleichen Leitung wie das Staatsarchiv.
 Die Öffnungszeiten müssen den Usanzen nationaler Museen entsprechen. An
@@ -326,6 +316,7 @@ den Samstagen und Sonntagen ist das Museum in der Regel offen zu halten.
 Die Museumsleitung ist für die fachgerechte Ausstellung sowie die
 Sicherstellung der Besucherbetreuung und der Führungen im Museum
 verantwortlich.
+1
 2
 
 § 16
@@ -333,13 +324,13 @@ verantwortlich.
 Behandlung des Ausstellungsgutes
 
 1
-
 Der fachgerechten Aufbewahrung und Darstellung des national bedeutenden
 Ausstellungsgutes ist, wenn nötig unter Beizug externer Fachleute, höchste
 Aufmerksamkeit zu schenken.
 2
 Eine Ausleihe einzelner Exponate kann nur ausnahmsweise und mit
 Bewilligung des Regierungsrates vorgenommen werden.
+
 IV. Ablagen und Registraturen der Verwaltungsabteilungen und Gerichte des
 Kantons
 § 17
@@ -347,7 +338,6 @@ Kantons
 Ablageordnungen und Registraturpläne
 
 1
-
 Die Verwaltungsabteilungen und Gerichte erstellen Ablageordnungen und/oder
 Registraturpläne für ihre Ablagen und Registraturen.
 2
@@ -355,6 +345,7 @@ Das Staatsarchiv kann zur Beratung und Mithilfe beigezogen werden.
 3
 Seinen Beauftragten ist zu den Ablagen und Registraturen im Rahmen dieser
 Verordnung jederzeit Zutritt zu gewähren.
+
 § 18
 
 Verantwortlichkeit
@@ -365,18 +356,17 @@ Person für ihre Ablagen und Registraturen.
 
 Ablieferung an das Staatsarchiv
 
-1
-
 Archivwürdige Unterlagen, die von den Verwaltungsabteilungen und Gerichten
 für ihre Tätigkeit im Normalfall nicht mehr benötigt werden, sind dem
 Staatsarchiv periodisch abzuliefern.
-SRSZ 31.1.2000
+
+1
+
+SRSZ 1.2.2011
 
 5
 
 140.611
-2
-
 Archivwürdige Unterlagen sollen nicht länger als 15 Jahre in den Ablagen und
 Registraturen der Gerichte und Verwaltungsabteilungen abgelegt bleiben.
 3
@@ -384,80 +374,83 @@ Die Ablieferung erfolgt nach vorgängiger Absprache mit dem Staatsarchiv.
 4
 Das abzuliefernde Archivgut ist mit den Signaturen der bisherigen Ablage oder
 Registrierung in ein Inventar zuhanden des Staatsarchivs aufzunehmen.
+2
+
 § 20
 
 Befristete Aufbewahrung
 
 1
-
 Ausnahmsweise kann Archivgut, das zur befristeten Aufbewahrung vorgesehen
 ist, dem Staatsarchiv zur Verwahrung übergeben werden, sofern dieses über die
 entsprechenden Raumkapazitäten verfügt.
 2
 In diesen Fällen ist die Aufbewahrungsdauer durch die abliefernde Stelle
 anzugeben.
+
 V. Archive der Bezirke, Gemeinden und Zweckverbände
 § 21
 
 Pflicht zur Archivführung
 
 1
-
 Die Bezirke, Gemeinden und überkommunalen Zweckverbände sind zur
 Führung eines Archivs verpflichtet.
 2
 Die Archive müssen als Endarchive für alle Verwaltungsabteilungen geführt
 werden.
+
 § 22
 
 Archivordnung
 
 1
-
 Die allgemeinen Bestimmungen dieser Verordnung gelten sinngemäss auch für
 die Archive der Bezirke, Gemeinden und überkommunalen Zweckverbände.
 2
 Die Bezirks- und Gemeinderäte sowie die zuständigen Organe der
 Zweckverbände ordnen die Führung ihrer Archive näher.
+
 § 23
 
 Verantwortlichkeit
-
-1
 
 Die zuständigen Behörden bestimmen eine verantwortliche Person für die
 Führung ihres Archivs.
 2
 Der verantwortlichen Person müssen insbesondere Weisungsbefugnisse in
 Archivfragen gegenüber allen Verwaltungsabteilungen erteilt werden.
+1
+
 § 24
 
 Archivräumlichkeiten
 
 1
-
 Die Endarchive sind sofern möglich in Kulturgüterschutzräumen
 unterzubringen.
 2
 Wo dies nicht möglich ist, sind die Archive in trockenen, gut belüftbaren,
 möglichst vor Feuer und Wassereinbrüchen gesicherten Räumen unterzubringen.
+
 § 25
-1
 
 Mitwirkung des Staatsarchivs
 
+1
 Das Staatsarchiv berät die Bezirke, Gemeinden und Zweckverbände in allen
 Archivfragen und stellt die notwendigen Unterlagen zur Verfügung.
+
 6
 
 140.611
-2
-
 Dem Staatsarchiv sind Archivreglemente, Archivpläne und Inventare
 zuzustellen.
 3
 Das Staatsarchiv besucht die Archive regelmässig und berichtet darüber dem
 zuständigen Departement im Rahmen der Gemeindeaufsicht.
+2
+
 § 26
 
 Ersatzvornahme
@@ -467,35 +460,25 @@ Lage, sein Endarchiv sachgerecht unterzubringen oder zu betreuen, wird durch
 das zuständige Departement eine Überführung unter Kostenfolge in das
 Staatsarchiv angeordnet.
 VI. Rechtsschutz
-§ 27
+§ 27 6
 Gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, sind
-die Rechtsmittel nach den Bestimmungen über die Verwaltungsrechtspflege
-bzw. der Gerichtsordnung zulässig.
+die Rechtsmittel nach der Verordnung über die Verwaltungsrechtspflege7 bzw.
+der Justizverordnung8 zulässig.
 VII. Schlussbestimmungen
 § 28
 Die Verordnung über das Staatsarchiv und die Archive der Bezirke und
-6
-Gemeinden vom 27. November 1967
-und die Weisungen des
+Gemeinden vom 27. November 1967 9 und die Weisungen des
 Justizdepartementes für die Führung der Bezirks- und Gemeindearchive vom 12.
 Dezember 1978 werden aufgehoben.
 § 29
+Diese Verordnung tritt am 1. Juli 1994 in Kraft.10
+Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
-
-Diese Verordnung tritt am 1. Juli 1994 in Kraft.
-Sie wird im Amtsblatt veröffentlicht und
-aufgenommen.
 2
 
-in
-
-die
-
-Gesetzsammlung
-
 1
 
-GS 18-435.
+GS 18-435 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131g).
 SRSZ 100.000.
 3
 SRSZ 152.100.
@@ -504,9 +487,17 @@ SRSZ 140.410.
 5
 SRSZ 173.111.
 6
+Fassung vom 7. Dezember 2010.
+7
+SRSZ 234.110.
+8
+SRSZ 231.110.
+9
 GS 15-458.
+10
+Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
 2
 
-SRSZ 31.1.2000
+SRSZ 1.2.2011
 
 7
