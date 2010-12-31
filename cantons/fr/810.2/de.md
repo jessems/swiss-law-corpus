@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.2"
 title: "Gesetz über die Abfallbewirtschaftung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23762/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5375"
 format: "pdf"
 ---
@@ -88,7 +88,6 @@ Kantonale Abfallplanung
 
 Ausführungsreglement legt das Verfahren zur Genehmigung und
 Änderung des Plans fest.
-
 Art. 6
 Berufliche Normen
 Das Ausführungsreglement kann die Anwendung beruflicher Normen zur
@@ -133,8 +132,11 @@ Bewirtschaftung der Abfälle eingesetzt.
 Abfallentsorgung und die an der Abfallbewirtschaftung interessierten
 Kreise müssen darin vertreten sein.
 Art. 10
+
 Gemeinden
+
 1 Damit die Gemeinden die Aufgaben, die ihnen aufgrund dieses Gesetzes
+
 zukommen, erfüllen können, arbeiten sie ein Reglement über die
 Abfallbewirtschaftung aus. Darin wird mindestens vorgesehen:
 
@@ -163,12 +165,9 @@ ihnen dieses Gesetz auferlegt, an Dritte übertragen.
 Abfallentsorgung
 1. Allgemeine Bestimmungen
 Art. 12
-
 Grundsätze
-
 1 Die Abfallentsorgung muss umweltverträglich erfolgen.
 2 Die Abfälle müssen in den dafür vorgesehenen Anlagen entsorgt werden.
-
 Art. 13
 
 Entsorgungspflicht
@@ -182,6 +181,7 @@ Sie entsorgen ferner die Abfälle von unbekannten oder
 zahlungsunfähigen Inhabern.
 3 Der Staat entsorgt die Abfälle aus dem kantonalen Strassenunterhalt.
 4 Die Entsorgung der übrigen Abfälle obliegt den Inhabern.
+
 4
 
 Abfallbewirtschaftung – G
@@ -294,11 +294,8 @@ kann der Staat eine vorgezogene Gebühr erheben.
 2 Der Betrag dieser Gebühr dient einzig dazu, die tatsächlichen
 Entsorgungskosten zu decken.
 Art. 26
-
 Verwaltungsgebühren
-
 1 Die Kantons- und Gemeindebehörden erheben Verwaltungsgebühren für
-
 die Bewilligungen, die Kontrollmassnahmen und die übrigen Leistungen
 nach diesem Gesetz und dessen Ausführungsbestimmungen.
 2 Der Tarif der kantonalen Verwaltungsgebühren wird vom Staatsrat
@@ -312,20 +309,16 @@ zahlungsunfähig, so werden die Kosten, gegebenenfalls nach Abzug der
 Bundesbeiträge, vom Staat übernommen.
 Art. 28
 Abfallbewirtschaftungsfonds
+1
 Der Staat kann zu gegebener Zeit einen kantonalen
 Abfallbewirtschaftungsfonds errichten; dieser soll dazu dienen, die
 Sanierung von durch Abfälle belasteten Standorten zu finanzieren, sobald
 der entsprechende Kataster erstellt ist.
 2 Die Finanzierung und die Verwaltung des Fonds wird in der
 Spezialgesetzgebung geregelt.
-1
-
 Art. 29
-
 Rückerstattung der Beiträge
-
 1 Wird die Anlage, für die der Beitrag gewährt wurde, zu einem anderen
-
 Zweck genutzt, so wird der Beitrag ganz oder teilweise zurückgefordert.
 2 Das gleiche gilt, wenn die Auflagen oder Bedingungen, zu denen der
 Beitrag gewährt wurde, nicht eingehalten werden oder wenn der
@@ -395,8 +388,11 @@ Transportbewilligung.
 2 Die Direktion ist die zuständige Behörde für die Verhängung von
 Ordnungsstrafen.
 Art. 36
+
 Strafbestimmungen
+
 1 Mit Busse wird bestraft, wer absichtlich oder fahrlässig:
+
 a) Abfälle ausserhalb der dafür vorgesehenen Anlagen entsorgt (Art. 12
 Abs. 2 und 20 Abs. 2);
 b) die aus einem Einzugsgebiet stammenden Abfälle nicht zur
@@ -404,8 +400,7 @@ entsprechenden Anlage oder zu den entsprechenden Anlagen führt.
 2 Der Betreiber einer Anlage, der in Anwendung von Artikel 34 mit einer
 Ordnungsstrafe bestraft wurde, wird ebenfalls mit Busse bestraft.
 3…
-4 Die Verfolgung und Beurteilung strafbarer Handlungen erfolgen nach
-dem Gesetz über die Gerichtsorganisation und der Strafprozessordnung.
+4 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
 5 Die Strafbestimmungen des Bundes bleiben vorbehalten.
 6. KAPITEL
 Übergangs- und Schlussbestimmungen
@@ -421,6 +416,7 @@ a) Gewässerschutz
 Das Ausführungsgesetz vom 22. Mai 1974 zum Bundesgesetz vom
 8. Oktober 1971 über den Schutz der Gewässer gegen Verunreinigung
 (SGF 812.1) wird wie folgt geändert:
+...
 
 9
 
@@ -428,7 +424,6 @@ Abfallbewirtschaftung – G
 
 810.2
 
-...
 Art. 39
 b) Raumplanung
 Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird
