@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/327/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/1016/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Raumentwicklung und Bauwesen[^1] \*
 
 (Baugesetz, BauG)
 
-Vom 19.01.1993 (Stand 01.01.2010)
+Vom 19.01.1993 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -1461,7 +1461,7 @@ beschliesst:
 
 <sup>1</sup> Für Untersuchung und Beurteilung der Übertretungen dieses Gesetzes sind die strafrichterlichen Behörden zuständig.
 
-<sup>2</sup> Der Gemeinderat kann Bussen bis Fr. 2'000.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung[^16]. Kommt eine Busse von über Fr. 2'000.– in Frage, so erstattet der Gemeinderat beim Bezirksamt Strafanzeige. \*
+<sup>2</sup> Der Gemeinderat kann Bussen bis Fr. 2'000.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung. Kommt eine Busse von über Fr. 2'000.– in Frage, erstattet der Gemeinderat bei der Staatsanwaltschaft für die Bezirke Strafanzeige. \*
 
 <sup>3</sup> Kanton und Gemeinden haben in den Strafverfahren die Rechte einer Partei und können sich durch ihre Organe vertreten lassen.
 
@@ -1479,11 +1479,11 @@ beschliesst:
 - c) auf Begehren des Enteigners: der Enteignungsbann.
 - d) \* …
 
-<sup>2</sup> Der Regierungsrat kann auf dem Verordnungsweg unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 962 ZGB[^17] weitere Anmerkungen im Grundbuch vorsehen.
+<sup>2</sup> Der Regierungsrat kann auf dem Verordnungsweg unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 962 ZGB[^16] weitere Anmerkungen im Grundbuch vorsehen.
 
 ###### § 164 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt[^18].
+<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt[^17].
 
 ###### § 164a \* Ausführungsbestimmungen
 
@@ -1491,34 +1491,34 @@ beschliesst:
 
 ###### § 165 Ausführung von Bundesrecht
 
-<sup>1</sup> Der Grosse Rat ist ermächtigt, dieses Gesetz ändernde oder ergänzende Bestimmungen über die Organisation und das Verfahren zu erlassen, soweit dies zur Ausführung von Vorschriften des Bundes auf dem Gebiet der Raumentwicklung, des Umwelt- oder des Natur- und Heimatschutzes erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.[^19]
+<sup>1</sup> Der Grosse Rat ist ermächtigt, dieses Gesetz ändernde oder ergänzende Bestimmungen über die Organisation und das Verfahren zu erlassen, soweit dies zur Ausführung von Vorschriften des Bundes auf dem Gebiet der Raumentwicklung, des Umwelt- oder des Natur- und Heimatschutzes erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.[^18]
 
 ###### § 166 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-- a) das Baugesetz des Kantons Aargau vom 2. Februar 1971[^20];
-- b) § 4 des Gesetzes über den Bau, den Unterhalt und die Finanzierung der National- und Kantonsstrassen sowie über den Vollzug des Strassenverkehrsrechts (Strassenbaugesetz) vom 17. März 1969[^21];
-- c) das Gesetz über die Lagerung und Beseitigung von ausgedienten Fahrzeugen vom 17. August 1976[^22];
-- d) §§ 8 und 9 des Gesetzes über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^23];
-- e) die Normalbauordnung vom 21. März 1972[^24];
-- f) das Dekret über das Verfahren bei Landumlegungen und Grenzbereinigungen in Baugebieten vom 9. Oktober 1974[^25];
-- g) das Dekret über das Verfahren vor der Schätzungskommission nach Baugesetz und nach Gewässerschutzgesetz vom 22. Februar 1972[^26];
-- h) \* §§ 15 und 47 des Einführungsgesetzes zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^27].
+- a) das Baugesetz des Kantons Aargau vom 2. Februar 1971[^19];
+- b) § 4 des Gesetzes über den Bau, den Unterhalt und die Finanzierung der National- und Kantonsstrassen sowie über den Vollzug des Strassenverkehrsrechts (Strassenbaugesetz) vom 17. März 1969[^20];
+- c) das Gesetz über die Lagerung und Beseitigung von ausgedienten Fahrzeugen vom 17. August 1976[^21];
+- d) §§ 8 und 9 des Gesetzes über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^22];
+- e) die Normalbauordnung vom 21. März 1972[^23];
+- f) das Dekret über das Verfahren bei Landumlegungen und Grenzbereinigungen in Baugebieten vom 9. Oktober 1974[^24];
+- g) das Dekret über das Verfahren vor der Schätzungskommission nach Baugesetz und nach Gewässerschutzgesetz vom 22. Februar 1972[^25];
+- h) \* §§ 15 und 47 des Einführungsgesetzes zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^26].
 
 ###### § 167 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^28] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^27] wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^29]
+*Text im betreffenden Erlass eingefügt.*[^28]
 
-<sup>2</sup> Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^30], mit Abänderung vom 22. August 1972, wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^29], mit Abänderung vom 22. August 1972, wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^31]
+*Text im betreffenden Erlass eingefügt.*[^30]
 
-<sup>3</sup> Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^32] wird wie folgt geändert:
+<sup>3</sup> Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^31] wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^33] \*
+*Text im betreffenden Erlass eingefügt.*[^32] \*
 
 ###### § 168 Wirkung auf bestehende Pläne
 
@@ -1548,7 +1548,7 @@ beschliesst:
 
 <sup>1</sup> Auf laufende kantonale Nutzungsplanungen ist das neue Recht anzuwenden.
 
-<sup>2</sup> Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über die Raumplanung[^34] von der Bauzone ausgeschlossen werden müssen, in eine Übergangszone einweisen, wenn sie nicht aus überwiegenden Interessen einer andern Zone zuzuordnen sind. Bauten und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung[^35] zulässig. Die Eigentümer können frühestens 10 Jahre nach der Genehmigung des allgemeinen Nutzungsplans (Zonenplans) eine Überprüfung der Zoneneinteilung verlangen.
+<sup>2</sup> Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über die Raumplanung[^33] von der Bauzone ausgeschlossen werden müssen, in eine Übergangszone einweisen, wenn sie nicht aus überwiegenden Interessen einer andern Zone zuzuordnen sind. Bauten und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung[^34] zulässig. Die Eigentümer können frühestens 10 Jahre nach der Genehmigung des allgemeinen Nutzungsplans (Zonenplans) eine Überprüfung der Zoneneinteilung verlangen.
 
 <sup>3</sup> Die bei Inkrafttreten dieses Gesetzes beim Grossen Rat hängigen Verfahren betreffend Genehmigung kommunaler Sondernutzungspläne werden nach bisherigem Recht zu Ende geführt.
 
@@ -1572,9 +1572,9 @@ i.V. Meier
 
 *Angenommen in der Volksabstimmung vom 6. Juni 1993, 23. November 1997, 28. November 1999.*
 
-*Inkrafttreten: 1. April 1994*[^36] *(mit Ausnahme der §§ 34 und 35)*[^37]
+*Inkrafttreten: 1. April 1994*[^35] *(mit Ausnahme der §§ 34 und 35)*[^36]
 
-*§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993*[^38]
+*§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993*[^37]
 
 *§ 34 Abs. 5 vom Bund genehmigt am 13. Dezember 1999.*
 
@@ -1735,6 +1735,7 @@ Bd. 14 S. 309
 | 31.03.2009 | 01.01.2010 | § 40b | eingefügt | 2009 S. 304 |
 | 31.03.2009 | 01.01.2010 | § 63 Abs. 1, lit. f) | geändert | 2009 S. 304 |
 | 31.03.2009 | 01.01.2010 | § 163 Abs. 1, lit. d) | aufgehoben | 2009 S. 304 |
+| 16.03.2010 | 01.01.2011 | § 162 Abs. 2 | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1878,6 +1879,7 @@ Bd. 14 S. 309
 | § 158 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 160 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 418 |
 | § 162 Abs. 2 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 418 |
+| § 162 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 163 Abs. 1, lit. a) | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 163 Abs. 1, lit. d) | 31.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 304 |
 | § 164a | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
@@ -1907,26 +1909,25 @@ Bd. 14 S. 309
 [^13]: SAR 495.200
 [^14]: SAR 271.200
 [^15]: SR 311.0
-[^16]: SAR 171.100
-[^17]: SR 210
-[^18]: In Kraft seit 1. April 1994 (AGS Bd. 14 S. 454).
-[^19]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^20]: AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
-[^21]: SAR 751.100
-[^22]: AGS Bd. 9 S. 402
-[^23]: SAR 873.700
-[^24]: AGS Bd. 8 S. 227
-[^25]: AGS Bd. 8 S. 743
-[^26]: AGS Bd. 8 S. 250
-[^27]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
-[^28]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^29]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^30]: SAR 873.700
-[^31]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^32]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
-[^33]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^16]: SR 210
+[^17]: In Kraft seit 1. April 1994 (AGS Bd. 14 S. 454).
+[^18]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^19]: AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
+[^20]: SAR 751.100
+[^21]: AGS Bd. 9 S. 402
+[^22]: SAR 873.700
+[^23]: AGS Bd. 8 S. 227
+[^24]: AGS Bd. 8 S. 743
+[^25]: AGS Bd. 8 S. 250
+[^26]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
+[^27]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+[^28]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^29]: SAR 873.700
+[^30]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^31]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
+[^32]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^33]: SR 700
 [^34]: SR 700
-[^35]: SR 700
-[^36]: RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
-[^37]: RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
-[^38]: RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
+[^35]: RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
+[^36]: RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
+[^37]: RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
