@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/174496/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174497/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -83,8 +83,6 @@ prévues par l'article 5 de cette même loi.
 4 L'office peut exiger la réalisation d'une expertise technique aux frais du requérant lorsqu'il existe de sérieux motifs de douter que l'installation projetée résiste aux charges et aux
 contraintes auxquelles elle sera soumise lors d'une utilisation conforme aux prescriptions, conformément à l'article 3 de l'ordonnance 4 relative à la loi sur le travail (OLT4), du 18 août
 1993.
-5 L'article 33 du présent règlement est au surplus applicable aux entreprises soumises à la loi sur la protection de l'environnement, du 7 octobre 1983, ainsi qu'à ses ordonnances
-d'application. L'office examine ces aspects d'office.
 Art. 11 Mandataires et sous-traitants
 L'employeur doit informer spontanément tout tiers appelé à concevoir, construire, modifier ou remettre en état des installations de son entreprise, sur les exigences de l'approbation des
 plans et sur toutes les particularités, les besoins ou les risques inhérents à ses activités.
@@ -94,9 +92,9 @@ présentés au département des constructions et des technologies de l'informati
 pour les entreprises non industrielles ainsi que pour les entreprises soumises uniquement à la loi fédérale sur l'assurance-accidents, du 20 mars 1981 (ci‑après : la loi sur l'assuranceaccidents).
 2 Conformément à l'article 9, alinéa 4, du règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978, le département des constructions et des
 technologies de l'information(2) ne prend en considération une requête en autorisation de construire que lorsque les plans portent le visa d'approbation de l'office.
-
 3 L'office examine les plans et, s'il s'agit d'entreprises industrielles ou assimilées, au sens de l'article 1, alinéa 2, OLT4, requiert les préavis nécessaires, conformément à l'article 7,
 alinéa 1, de la loi fédérale dans l’industrie, l’artisanat et le commerce (LTr), du 13 mars 1964 (ci-après : la loi sur le travail).
+
 4 S'il accepte les plans, l'office y appose son visa d'approbation et communique sa décision au requérant.
 5 Lorsqu'une entreprise n'est pas soumise à la loi sur le travail, mais uniquement à la loi sur l'assurance-accidents, ou lorsque la demande porte sur des locaux non attribués, l'office
 peut assortir son visa d'approbation de réserves ou de recommandations.
@@ -166,9 +164,12 @@ Art. 21 Travail à domicile
 20 décembre 1982. Il prépare le rapport prévu par les articles 15, alinéa 4, LTrD et 11, alinéa 3, de son ordonnance.
 2 Il rend les décisions prévues par l'article 2 LTrD.
 3 Il procède aux contrôles prévus par l'article 11 LTrD.
-4 Les décisions prises par l'office en application de la loi fédérale sur le travail à domicile peuvent faire l'objet d'un recours au Tribunal administratif, dans les 30 jours à partir de leur
-notification.
-5 Les décisions prises par le Tribunal administratif en dernière instance cantonale peuvent être déférées à la Commission de recours DFE, conformément à l'article 16 LTrD.
+4 Les décisions prises par l'office en application de la loi fédérale sur le travail à domicile peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice
+
+(14), dans
+les 30 jours à partir de leur notification.
+5 Les décisions prises par la chambre administrative de la Cour de justice (14) en dernière instance cantonale peuvent être déférées à la Commission de recours DFE, conformément à
+l'article 16 LTrD.
 6 Les litiges relevant du contrat de travail, au sens de l'article 343 CO, sont soumis à la juridiction compétente.
 Art. 22 Sécurité d'installations et d'appareils techniques
 1 Dans le cadre de ses observations, l'office notifie au secrétariat d'Etat à l'économie (ci-après : seco) et aux organes de contrôle compétents, au sens de l'article 12, alinéas 1 et 2, de
@@ -181,8 +182,8 @@ b) le Bureau suisse de prévention des accidents (bpa);
 c) la fondation Agri-Sécurité Suisse (agriss);
 d) la Société Suisse de l'Industrie du Gaz et des Eaux (SSIGE);
 e) l'Association suisse pour la technique du soudage (ASS);
-
 f) l'Association suisse d'inspection technique (ASIT);
+
 g) l'Organe de contrôle du Concordat intercantonal pour téléphériques et skilifts (IKSS).
 [Art. 23, 24, 25] (8)
 Art. 26 Règlements d'entreprise
@@ -207,67 +208,9 @@ c) l'ordre dans l'entreprise, en tant que cela est nécessaire.
 Art. 28 Logement des travailleurs
 Par logement convenable et salubre, au sens de l'article 16 de la loi, il faut entendre un logement répondant notamment aux normes d'hygiène et de sécurité en vigueur. Le nombre de
 personnes qui l'occupent ne doit pas être supérieur à sa capacité, au regard de sa surface et de ses installations sanitaires.
+[Art. 29, 30, 31, 32, 33, 34, 35] (13)
 
-Chapitre III Protection de l'environnement des entreprises
-Art. 29 Définition
-Une entreprise comprend les installations fixes, telles que les constructions et les autres équipements fixes, ainsi que les installations mobiles qui en font partie, comme les véhicules et
-les appareils, formant un ensemble spatial et fonctionnel (aire de l'entreprise).
-Art. 30 Décisions rendues par l'office
-L'office rend les décisions qui relèvent de sa compétence en application :
-a) du règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement, du 11 avril 2001 (annexe n o 80.8);
-b) du règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l'environnement, du 21 août
-2001;
-c) du règlement sur la protection de l'air, du 19 juin 2002;
-d) du règlement sur la protection contre le bruit et les vibrations, du 12 février 2003;
-e) de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983, pour les situations non soumises à la demande d'autorisation de construire, telles que le changement
-d'installations à l'intérieur d'une entreprise;
-f) de l'ordonnance fédérale sur le registre des rejets de polluants et des transferts de déchets et de polluants dans les eaux usées, du 15 décembre 2006. (8)
-Art. 31 Préavis rendus par l'office
-L’office émet les préavis qui relèvent de sa compétence dans les procédures relatives :
-a) aux autorisations concernant les laboratoires d’analyses médicales ou de fabrication de produits destinés à la recherche ou à l’analyse médicale, au sens de l’article 101 de la
-loi sur la santé, du 7 avril 2006;(3)
-b) aux études d'impact sur l'environnement, au sens du règlement d'application de l'ordonnance fédérale relative à l'étude d'impact sur l'environnement, du 11 avril 2001;
-c) aux législations mentionnées dans le règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour
-l'environnement, du 21 août 2001;
-d) au règlement sur la protection de l'air, du 19 juin 2002, concernant notamment la taxe d'incitation sur les composés organiques volatils;
-e) à la gestion des sites contaminés, conformément à l'article 8, alinéa 2, de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003;
-f) à la délivrance d'une autorisation d'exploiter un établissement régi par la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987;
-g) aux autorisations d'exploiter délivrées conformément à la loi sur la gestion des déchets, du 20 mai 1999;
-h) à l'ordonnance fédérale sur le registre des rejets de polluants et des transferts de déchets et de polluants dans les eaux usées, du 15 décembre 2006. (8)
-Art. 32 Procédure en matière de préavis
-1 Il incombe à l'autorité compétente pour la procédure directrice de requérir de l'office son préavis dans tous les cas où cela est nécessaire.
-2 L'office peut faire valoir ses observations auprès de l'autorité compétente pour la procédure directrice, notamment par la voie de demandes de compléments ou de modifications à
-transmettre au requérant.
-3 Les alinéas 1 et 2 sont applicables par analogie à l'office lorsqu'il doit requérir des préavis du département chargé de l’environnement (11) ou de tout autre département concerné.
-Art. 33 Approbation des plans
-1 Quiconque détient ou exploite une entreprise est tenu de requérir l'approbation de l'office pour toute construction, transformation, reprise ou aménagement d'installations, au sens de
-l'article 10 du présent règlement.
-2 Les plans présentés font l'objet d'un examen au regard des dispositions de protection de l'environnement relevant de la compétence de l'office, notamment en matière de protection
-de l'air, de protection contre le bruit, de protection contre les accidents majeurs et de sécurité biologique.
-3 La procédure décrite aux articles 9 et 10 est applicable.
-4 L'office sollicite tout document complémentaire nécessaire et requiert les préavis utiles avant de rendre une décision.
-5 L'office communique au département des constructions et des technologies de l'information (2) sa décision concernant :
-a) tout projet d'aménagement nécessitant une coordination particulière avec ledit département;
-b) les projets ayant fait l'objet d'une étude d'impact sur l'environnement;
-c) les établissements publics régis par la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.
-Art. 34 Risques industriels chimiques et biologiques (8)
-1 L'office établit et tient à jour le cadastre cantonal des risques, conformément à l'article 9 lettre c du règlement d'application des dispositions fédérales relatives à la protection contre
-les accidents majeurs et les organismes dangereux pour l'environnement, du 21 août 2001.
-2 Le cadastre des risques prend la forme de cartes électroniques géoréférencées. Il est constitué notamment par l'ensemble des données récoltées dans le cadre des missions décrites
-dans le règlement précité.(8)
-3 Sur demande, l'office fournit des renseignements aux services concernés et à la population, dans les limites prescrites par ledit règlement. (8)
-Art. 35 Moyens
-1 Dans le cadre de ses compétences précitées, l'office peut notamment :
-a) procéder à l'examen des rapports succincts, à l'évaluation des estimations de danger ou à l'évaluation d'analyses de risques;
-b) effectuer des contrôles des mesures de sécurité générales et particulières;
-c) requérir les plans d'intervention des entreprises et contrôler leur recevabilité;
-d) effectuer les mesures et analyses nécessaires;
-e) faire procéder, par sondage, aux prises d'échantillons afin de tester les mesures de confinement, au sens de l'ordonnance sur l'utilisation des organismes en milieu confiné, du
-25 août 1999.
-2 L'office peut déléguer ces tâches à des tiers, conformément à l'article 43 de la loi sur la protection de l'environnement, du 7 octobre 1983.
-
-Chapitre IIIA(8) Main-d'œuvre étrangère
-
+Chapitre III(13) Main-d'œuvre étrangère
 Art. 35A(8) Décisions rendues par l'office
 L'office rend les décisions qui relèvent de sa compétence en application :
 a) de la loi fédérale sur les étrangers, du 16 décembre 2005, de l'ordonnance relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre 2007, et de
@@ -323,6 +266,7 @@ c) les contrats de travail;
 d) les horaires effectifs détaillés (durée du travail, début et fin du travail, pauses, jours de congé, vacances);
 e) les attestations de salaire détaillées;
 f) les décomptes de cotisations sociales.
+
 4 L'office refuse de délivrer l'attestation à l'employeur qui ne fournit pas les pièces dans le délai imparti. (8)
 5 L'office, agissant dans le cadre des contrôles qui relèvent de sa compétence, ou sur requête motivée de la commission paritaire compétente, peut au surplus consulter ou se faire
 remettre toute autre pièce utile, notamment :
@@ -352,7 +296,6 @@ Art. 46 Requête d'extension ordinaire
 Art. 47 Requête d'extension facilitée
 L'extension prévue par l'article 29 de la loi doit être demandée par le conseil de surveillance, agissant avec l'accord des parties signataires. Elle est adressée au Conseil d'Etat, avec
 copie à l'office.
-
 Art. 48 Organe de contrôle spécial
 1 Les employeurs et les travailleurs auxquels la convention est étendue peuvent demander en tout temps à la chambre des relations collectives de travail de désigner, en lieu et place
 de l'organe de contrôle institué par la convention, un organe de contrôle indépendant des parties. Cet organe peut également être désigné à la demande des parties à la convention,
@@ -438,7 +381,6 @@ b) fournir des informations aux particuliers et à l'administration, dans les li
 c) mettre à jour le registre fédéral des entreprises et établissements;
 d) servir de base à des travaux statistiques.
 Art. 59 Contenu
-
 Chaque entreprise ou entité fait l'objet d'un enregistrement contenant les données suivantes :
 a) numéro d'identification;
 b) nom, raison sociale ou enseigne;
@@ -493,6 +435,7 @@ Art. 66(8) Dispositions générales
 comptant est toutefois réservée.
 5 L'office peut refuser d'entrer en matière sur une requête lorsque le requérant est débiteur de l'office pour des émoluments impayés.
 6 Aucun émolument n'est perçu pour les requêtes émanant de l'administration cantonale.
+
 Art. 66A(8) Sanctions
 Les émoluments relatifs aux sanctions administratives ou pénales sont, selon le stade de la procédure, les suivants :
 a) sanction
@@ -676,6 +619,7 @@ dès 32 001
 5 Dans les autres cas, il est perçu un émolument de 60 F/heure, mais au minimum une heure, en particulier pour toute transformation, notamment technique, d'installations à l'intérieur
 du périmètre de l'entreprise, la réaffectation de locaux ou le réaménagement de postes de travail.
 Art. 68 Modifications et prolongations de la durée du travail
+
 1 L'office perçoit, pour tout permis délivré à une entreprise industrielle ou non industrielle concernant le travail temporaire de nuit, le travail temporaire du dimanche, le travail continu
 temporaire, un émolument calculé en fonction du nombre d'heures à effectuer. Ce nombre s'obtient en multipliant le nombre de travailleurs par le nombre d'heures quotidiennes et par
 le nombre de jours. Le calcul effectué est joint à la requête.
@@ -723,15 +667,10 @@ Art. 69A(8) Main-d'œuvre étrangère
 En matière de main-d'œuvre étrangère, l'office perçoit les émoluments prévus par les dispositions cantonales d'exécution de la loi fédérale sur les étrangers, du 16 décembre 2005, et
 de ses ordonnances.
 Art. 69B(8) Lutte contre le travail au noir
-
 1 Des frais de contrôle sont mis à la charge des personnes contrôlées dans la mesure où celles-ci n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
 l'article 6 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005.
 2 Un tarif horaire de 150 F est appliqué.
-Art. 70(8) Protection de l'environnement des entreprises
-1 Pour les prestations qu'il effectue en application des articles 30 et suivants, l'office applique les tarifs prévus à l'article 67.
-2 Il applique également, par analogie, le règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour
-l'environnement, du 21 août 2001, le règlement sur les émoluments du service de protection de l'air(9), du 23 mai 2007, et le règlement sur les émoluments du service de toxicologie de
-l’environnement bâti(9), du 23 mai 2007.
+Art. 70(13)
 Art. 71 Répertoire des entreprises du canton de Genève
 1 La fourniture de listes d'adresses ou d'étiquettes par l'office est soumise à des émoluments.
 2 Les tarifs sont les suivants :
@@ -783,6 +722,7 @@ b) le règlement d'application de la loi instituant un service des relations du 
 c) le règlement d'application de la loi fédérale sur le travail à domicile, du 5 mai 1970;
 d) le règlement d'exécution de la loi d'application de la loi fédérale sur le travail, du 20 décembre 1972;
 e) le règlement d'exécution de la loi fédérale sur la sécurité d'installations et d'appareils techniques, du 10 mars 1980;
+
 f) le règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-accidents, du 23 novembre 1988;
 g) le règlement concernant l'installation et l'exploitation des générateurs de vapeur et des récipients de vapeur et autres récipients sous pression, du 24 juillet 1925. (8)
 Art. 79 Entrée en vigueur
@@ -826,11 +766,15 @@ Entrée en vigueur
 22.07.2009
 18.05.2010
 28.07.2010
+07.12.2010
+01.01.2011
 
 11.11.2008
 30.07.2009
 18.05.2010
 01.09.2010
+16.12.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 38/1a, 39
@@ -847,3 +791,5 @@ a. : 23, 24, 25, 67/4
 10. n.t. : 14/1a phr. 2
 11. n.t. : rectification selon 7C/1, B 2 05 (6/c, 14/2, 32/3, 52/b)
 12. n.t. : 15/3 phr. 2
+13. a. : 10/5, chap. III (d. : chap. IIIA >> chap. III), 29, 30, 31, 32, 33, 34, 35, 70
+14. n.t. : rectification selon 7C/1, B 2 05 (21/4, 21/5)
