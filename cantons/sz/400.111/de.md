@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.111"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/85681/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17415"
 format: "pdf-layout"
 ---
@@ -425,24 +425,35 @@ Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckunge
 
 <sup>3</sup> Im Übrigen beurteilt das Amt für Natur, Jagd und Fischerei Gesuche nach Art. 22 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.[^41]
 
+## D. Bauabnahme[^42]
+
+###### § 48a[^43]
+
+<sup>1</sup> Die Bauabnahme (§ 88 Abs. 1 PBG) hat innert sechs Monaten nach Bauvollendung stattzufinden.
+
+<sup>2</sup> Die Frist wird mit dem Bezug der Baute ausgelöst.
+
+<sup>3</sup> Die Gemeinden sind für eine koordinierte Bauabnahme besorgt.
+
 # VII. Schlussbestimmungen
 
-###### § 49[^42] Übergangsbestimmungen
+###### § 49[^44] Übergangsbestimmungen
 
 <sup>1</sup> Bestehende Reglemente zur Erteilung von Konzessionsverträgen und Konzessionsverträge, die vor dem 26. April 1994 erlassen und vom Regierungsrat noch nicht genehmigt wurden, bleiben bis zu ihrer nachträglichen Genehmigung in Rechtskraft.
 
 <sup>2</sup> Sie sind spätestens innert zwei Jahren nach Inkrafttreten dieser Verordnung dem Regierungsrat zur Genehmigung einzureichen.
 
-###### § 50[^43] Aufhebung von Erlassen
+###### § 50[^45] Aufhebung von Erlassen
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) Regierungsratsbeschluss über die Errichtung einer kantonalen Baukontrolle vom 18. September 1972;[^44]
-- b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August 1978.[^45]
+- a) Regierungsratsbeschluss über die Errichtung einer kantonalen Baukontrolle vom 18. September 1972;[^46]
 
-###### § 51[^46] Inkrafttreten
+### b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August 1978.[^47]
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 1998 in Kraft.[^47]
+###### § 51[^48] Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1998 in Kraft.[^49]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
@@ -450,9 +461,9 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 Die beim Inkrafttreten dieser Änderung hängigen kantonalen Nutzungsplanverfahren werden von den neu zuständigen Departementen gemäss § 6 fortgeführt.
 
-# Anhang[^48]
+# Anhang[^50]
 
-# Aufteilung der Zuständigkeiten für die Stellungnahme zu Baugesuchen ausserhalb der Bauzonen gemäss § 46, insbesondere zwischen Amt für Landwirtschaft (AFL), Amt für Raumentwicklung (ARE) und Amt für Wasserbau
+Aufteilung der Zuständigkeiten für die Stellungnahme zu Baugesuchen ausserhalb der Bauzonen gemäss § 46, insbesondere zwischen Amt für Landwirtschaft (AFL), Amt für Raumentwicklung (ARE) und Amt für Wasserbau
 
 AFL ARE
 
@@ -460,7 +471,7 @@ AFL ARE
 |---|---|
 | - Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- | x |
 
-| oder Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB[^49] |  |
+| oder Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB[^51] |  |
 |---|---|
 | - Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder Rebbau) mit tieferem Arbeitsaufkommen | x |
 | - Land verpachtet | x |
@@ -476,12 +487,9 @@ AFL ARE
 | - Nichtlandwirtschaftliche Gebäude zu landwirtschaftlicher | x |  |
 | Nutzung (Wohnraum, Tierhaltung usw.) |  |  |
 | - Landwirtschaftliche Gebäude zu teilweise nichtlandwirtschaftlicher Nutzung (innere Aufstockung) | x |  |
-| - Landwirtschaftliche Gebäude zu vollständig |  | x |
-
-nichtlandwirtschaftlicher Nutzung
-
+| - Landwirtschaftliche Gebäude zu vollständig nichtlandwirtschaftlicher Nutzung |  | x |
+|  | AFL ARE |  |
 | Weitere Bauten |  |  |
-|---|---|---|
 | - Alpgebäude (landwirtschaftliche Nutzung/innere Aufstockung) | x |  |
 | - Alpgebäude (nichtlandwirtschaftliche Nutzung) |  | x |
 | - Remise/Garage (zu Landwirtschaftsbetrieb) | x |  |
@@ -491,10 +499,11 @@ nichtlandwirtschaftlicher Nutzung
 | - Nichtlandwirtschaftliche Bauten (Wohn- und Ferienhäuser, |  | x |
 | Gewerbebauten usw.) |  |  |
 | - Bauten und Anlagen im Waldareal |  | x |
-|  | AFL ARE |  |
-| Anlagen |  |  |
-| - Güterwege, Alpwege, Bewirtschaftungswege (landwirtschaftlich bedingt) | x |  |
-| - Erschliessungsstrassen für Bauzonen, Militär, |  | x |
+
+| Anlagen |  |
+|---|---|
+| - Güterwege, Alpwege, Bewirtschaftungswege (landwirtschaftlich bedingt) | x |
+| - Erschliessungsstrassen für Bauzonen, Militär, | x |
 
 | Gewerbebetriebe und nichtlandwirtschaftliche Wohnbauten |  |  |
 |---|---|---|
@@ -517,7 +526,7 @@ Eingriffe in Gewässer Amt für Wasserbau
 
 (Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/Flüssen; Unterirdische Anlagen in Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
 
-[^1]: GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS 20-424, vom 21. Dezember 2004 (GS 20-625) und vom 18. Juni 2008 (GS 22-19).
+[^1]: GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS 20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19) und vom 31. August 2010 (GS 22-113).
 [^2]: Ingress in der Fassung vom 18. Juni 2008.
 [^3]: SRSZ 400.100.
 [^4]: SR 700.
@@ -558,11 +567,13 @@ Eingriffe in Gewässer Amt für Wasserbau
 [^39]: Fassung vom 18. Juni 2008.
 [^40]: Fassung vom 18. Juni 2008.
 [^41]: Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
-[^42]: Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
-[^43]: Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
-[^44]: GS 16-161.
-[^45]: GS 17-72, 788, 18-124, 256.
-[^46]: Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
-[^47]: Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194) und vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323) in Kraft getreten.
-[^48]: Fassung vom 18. Juni 2008.
-[^49]: Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+[^42]: Neu eingefügt am 31. August 2010.
+[^43]: Neu eingefügt am 31. August 2010.
+[^44]: Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
+[^45]: Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
+[^46]: GS 16-161.
+[^47]: GS 17-72, 788, 18-124, 256.
+[^48]: Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
+[^49]: Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323) und vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034) in Kraft getreten.
+[^50]: Fassung vom 18. Juni 2008.
+[^51]: Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
