@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100"
 title: "Règlement provisoire d'exécution de la loi de santé"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60482/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11445"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 provisoire d'exécution de la loi de santé
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -34,8 +35,14 @@ a) de la santé et
 des affaires
 sociales
 
-Article premier2) 1Le Département de la santé et des affaires sociales (ciaprès: le département) est chargé de l'application de la loi de santé, du 6
-février 19953), et de ses dispositions d'exécution.
+2)
+
+1
+
+Article premier
+Le Département de la santé et des affaires sociales (ciaprès: le département) est chargé de l'application de la loi de santé, du 6
+3)
+février 1995 , et de ses dispositions d'exécution.
 2
 
 Il planifie, coordonne et met en oeuvre la politique sanitaire du canton.
@@ -64,10 +71,14 @@ b) de l'éducation,
 de la culture et
 des sports
 
-Article 1a4) Le Département de l'éducation, de la culture et des sports est
+4)
+
+Article 1a Le Département de l'éducation, de la culture et des sports est
 l'autorité compétente pour délivrer l'autorisation requise pour tout
 établissement préparant à une profession du domaine de la santé (art. 76).
-FO 1996 No 10
+o
+
+FO 1996 N 10
 1)
 RSN 800.1
 2)
@@ -151,6 +162,9 @@ nécessaires et procède à toutes investigations utiles.
 
 Si la conciliation n'aboutit pas, l'autorité transmet le dossier au département
 avec son préavis.
+CHAPITRE 2
+
+Obligation de se soumettre à un traitement
 
 5)
 6)
@@ -162,13 +176,15 @@ Introduit par A du 28 août 2002 (FO 2002 N° 65) et modifié par A du 24 mai 20
 N° 39)
 
 800.100
-CHAPITRE 2
-
-Obligation de se soumettre à un traitement
 Affections
 mentales
 
-Art. 57) 1Le traitement et la surveillance des personnes atteintes d'affections
+7)
+
+1
+
+Art. 5
+Le traitement et la surveillance des personnes atteintes d'affections
 mentales sont régis par le règlement concernant la protection des patients
 hospitalisés en milieu psychiatrique (RPP), du 19 mai 20048).
 2
@@ -178,7 +194,7 @@ ambulatoire.
 3
 
 Ses décisions sont susceptibles d'un recours au département, puis au
-Tribunal administratif.
+Tribunal cantonal.
 Art. 69)
 CHAPITRE 3
 
@@ -194,17 +210,17 @@ Art. 1011)
 CHAPITRE 5
 
 Dispositions finales
-Abrogation du droit Art. 11
-antérieur
+Abrogation du
+droit antérieur
 
-Sont abrogés:
-
+Art. 11 Sont abrogés:
 a) l'arrêté désignant le département de l'Intérieur comme autorité chargée de
 se prononcer sur la levée du secret professionnel dans les professions
 médicales, du 22 juin 196212);
 b) les articles 25 à 31 et 44 à 47 du règlement sur l'exercice de la
 chiropratique et des professions médicales auxiliaires, du 3 septembre
-195213).
+13)
+1952 .
 
 Autres dispositions Art. 12
 
@@ -225,9 +241,13 @@ Le présent règlement entre en vigueur avec effet au 1er janvier 1996.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
 7)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
+8)
 RSN 807.301
 9)
 Abrogé par R du 26 novembre 1997 (RSN 807.401)
@@ -239,6 +259,5 @@ Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
 RLN III 144
 13)
 RSN 801.20
-8)
 
 3
