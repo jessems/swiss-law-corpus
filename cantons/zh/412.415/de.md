@@ -3,13 +3,15 @@ jurisdiction: "ZH"
 number: "412.415"
 title: "Übergangsordnung zum Gesetz über das Zentrum für Gehör und Sprache"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/132574/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/132576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23616"
 format: "pdf"
 ---
 
-Übergangsordnung – G über das Zentrum für Gehör und Sprache 412.415
+Übergangsordnung – G über das Zentrum für Gehör und Sprache
+
+412.415
 
 Übergangsordnung
 zum Gesetz über das Zentrum für Gehör und Sprache
@@ -41,11 +43,14 @@ unterrichtsfreien Zeit erlassen.
 2 Die persönlichen Verhältnisse der oder des Angestellten sind
 angemessen zu berücksichtigen.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
-412.415 Übergangsordnung – G über das Zentrum für Gehör und Sprache
+412.415
+
+Übergangsordnung – G über das Zentrum für Gehör und Sprache
+
 Ferien
 
 § 4. Die Ferien sind während der unterrichtsfreien Zeit zu beziehen. Die Geschäftsleitung kann Ausnahmen bewilligen.
@@ -98,7 +103,9 @@ Zürich.
 
 2
 
-Übergangsordnung – G über das Zentrum für Gehör und Sprache 412.415
+Übergangsordnung – G über das Zentrum für Gehör und Sprache
+
+412.415
 
 § 12. 1 Der Zentrumsrat entscheidet über die Annahme von Zuwendungen
 Schenkungen, Erbschaften und Vermächtnissen, die mit wesentlichen
@@ -111,7 +118,7 @@ C. Schlussbestimmungen
 konto gemäss § 9 übertragen.
 § 14.4 Diese Übergangsordnung tritt am 1. Januar 2009 in Kraft. Inkrafttreten
 und
-Sie gilt bis 31. Dezember 2010.
+Sie gilt bis 31. Dezember 2011.
 
 Geltungsdauer
 
@@ -120,10 +127,10 @@ Geltungsdauer
 OS 64, 11; Begründung siehe ABl 2009, 43.
 LS 177.111.
 3 LS 412.41.
-4 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 365; ABl 2010, 1241). In Kraft
-seit 1. Juli 2010.
+4 Fassung gemäss RRB vom 6. Oktober 2010 (OS 65, 741; ABl 2010, 2157). In
+Kraft seit 1. Januar 2011.
 2
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
