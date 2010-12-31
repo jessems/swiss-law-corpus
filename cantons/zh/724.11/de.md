@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.11"
 title: "Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/128446/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22896"
 format: "pdf"
 ---
@@ -40,11 +40,11 @@ abzuwägen.
 schliesslich des darin stehenden oder fliessenden Wassers, das darunter
 liegende Erdreich und die Luftsäule. Das Gewässerbett besteht aus der
 dauernd oder regelmässig von Wasser überdeckten Landoberfläche.
-§ 4. Grundwasser ist das im Erdinnern befindliche Wasser. Es Grundwasser
-wird zur Quelle im Sinne von Art. 704 ZGB5, sobald es auf natürliche
-Weise an die Oberfläche tritt.
+§ 4. Grundwasser ist das im Erdinnern befindliche Wasser. Es wird Grundwasser
+zur Quelle im Sinne von Art. 704 ZGB5, sobald es auf natürliche Weise
+an die Oberfläche tritt.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
@@ -131,7 +131,7 @@ Ersatzvornahme auf Kosten der Pflichtigen an.
 4 Die Direktion koordiniert die Hochwasserschutz- und Sanierungsmassnahmen aufgrund eines Gesamtkonzeptes, das auf die Gegebenheiten der einzelnen Gewässer, ihrer Zuflüsse und Vorfluter Rücksicht
 nimmt.13
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
 
@@ -145,8 +145,8 @@ Kostentragung
 2 Das kostenpflichtige Gemeinwesen kann von einem anderen
 Gemeinwesen, das aus einer Hochwasserschutzmassnahme einen besonderen Nutzen zieht, angemessene Beiträge an seine Kosten verlangen.
 Der Beitrag bemisst sich vor allem nach den eingesparten Kosten eigener Schutzmassnahmen.
-3 Die Gemeinden sind berechtigt, höchstens drei Fünftel ihres
-Kostenanteils auf die an der Hochwasserschutzmassnahme interessierten Grundeigentümer und Wasserwerkbesitzer sowie auf andere Beteiligte zu verlegen.
+3 Die Gemeinden sind berechtigt, höchstens drei Fünftel ihres Kostenanteils auf die an der Hochwasserschutzmassnahme interessierten
+Grundeigentümer und Wasserwerkbesitzer sowie auf andere Beteiligte zu verlegen.
 4 Werden Massnahmen des öffentlichen Hochwasserschutzes ganz
 oder zu einem erheblichen Teil durch Anlagen, Einrichtungen, Vorkehren oder Planungsmassnahmen Dritter ausgelöst, können von den
 Verursachern anteilmässige Beiträge an die Kosten verlangt werden.
@@ -159,9 +159,7 @@ Staatsbeiträge
 an Gemeinden
 a. Grundsatz
 
-§ 15. 1 Der Staat leistet den Gemeinden Kostenanteile an die
-verbleibenden Kosten von Hochwasserschutzmassnahmen sowie an
-Ausdolungen.
+§ 15. 1 Der Staat leistet den Gemeinden Kostenanteile an die verbleibenden Kosten von Hochwasserschutzmassnahmen sowie an Ausdolungen.
 2 Unterhaltsarbeiten, wie Mähen der Böschungen, Durchforsten
 von Ufergehölzen und Reinigen der Gewässerbette, sowie das Erstellen von Eindolungen sind nicht beitragsberechtigt.
 
@@ -212,7 +210,7 @@ erhoben werden. Die Legitimation bestimmt sich nach der Rekursund Beschwerdelegi
 In ihren schutzwürdigen Interessen berührte Gemeinden haben ein
 selbstständiges Einspracherecht.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 5
 
@@ -286,11 +284,11 @@ berücksichtigt.
 4 Die örtlichen Baubehörden ordnen die im Einzelfall notwendigen
 Massnahmen im baurechtlichen Verfahren an, welche der Genehmigung durch die Direktion13 bedürfen.
 § 23. Streitigkeiten über die Anwendung von §§ 21 Abs. 1 und 22 Rechtsschutz
-Abs. 4 werden in erster Instanz durch die Baurekurskommission entschieden.
+Abs. 4 werden in erster Instanz durch das Baurekursgericht15 entschieden.
 § 24.10 1 Die Berechtigung zum Rekurs und zur Beschwerde Rechtsmittellegitimation
 bestimmt sich nach dem Verwaltungsrechtspflegegesetz2.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 7
 
@@ -333,8 +331,8 @@ Private Wasserversorgungsunternehmen
 § 28. 1 Die Aufgaben der Gemeinden gemäss § 27 Abs. 1 und 2
 können von privaten Wasserversorgungsunternehmen wahrgenommen
 werden.
-2 Die privaten Wasserversorgungsunternehmen können vom Regierungsrat öffentlich erklärt werden. Öffentlich erklärte Wasserversorgungsunternehmen handeln hoheitlich. Die Gemeinden werden vor
-der Öffentlicherklärung angehört.
+2 Die privaten Wasserversorgungsunternehmen können vom Regierungsrat öffentlich erklärt werden. Öffentlich erklärte Wasserversorgungsunternehmen handeln hoheitlich. Die Gemeinden werden vor der
+Öffentlicherklärung angehört.
 
 Beiträge und
 Gebühren
@@ -361,8 +359,7 @@ a. Oberaufsicht über die Wasserversorgung und Koordination dersel- des Staates
 ben,
 b. Grundlagenbeschaffung, Planung und Durchführung von Untersuchungen über die Wasserbeschaffung,
 c. Beratung der Gemeinden und der Wasserversorgungsunternehmen,
-d. Förderung von Wasserversorgungsanlagen von regionaler und
-überregionaler Bedeutung,
+d. Förderung von Wasserversorgungsanlagen von regionaler und überregionaler Bedeutung,
 e. Erlass von Richtlinien über den Bau und Betrieb von Wasserversorgungsanlagen sowie über die Trinkwasserversorgung in Notlagen.
 § 31. Bei drohendem Wassermangel kann die Direktion13 über Wassermangel
 die Verteilung des Wassers aus den Wasserversorgungsanlagen einschliesslich der Kostenregelung die notwendigen Massnahmen anordnen.
@@ -376,7 +373,7 @@ Wasser aus diesen Anlagen zu beziehen, sofern sie nicht über eine anderweitige 
 von regionaler und überregionaler Bedeutung, insbesondere die a. Grundsatz
 Erstellung von Wasserverbundnetzen, sowie die Trinkwasserversorgung in Notlagen der Gemeinden durch Kostenanteile.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 9
 
@@ -399,8 +396,7 @@ Konzessionsund Bewilligungspflicht
 
 § 36. 1 Den Gemeingebrauch beschränkende oder übersteigende
 Nutzungen der öffentlichen Gewässer, die dazu erforderlichen Bauten
-und Anlagen sowie deren Änderungen bedürfen je nach Art der
-Nutzung einer Konzession oder einer Bewilligung.
+und Anlagen sowie deren Änderungen bedürfen je nach Art der Nutzung einer Konzession oder einer Bewilligung.
 2 Über den Gemeingebrauch hinausreichende Nutzungen privater
 Gewässer bedürfen einer Bewilligung. Diese ist zu erteilen, sofern
 keine öffentlichen, insbesondere polizeilichen Interessen entgegenstehen.
@@ -412,9 +408,8 @@ für die spätere Bewilligungsfähigkeit eines Vorhabens grundlegend
 sind, können Vorentscheide eingeholt werden. Mit dem Gesuch sind
 die Unterlagen einzureichen, die zur Beurteilung der gestellten Fragen
 nötig sind.
-2 Der Vorentscheid ist hinsichtlich der behandelten Fragen in
-gleicher Weise verbindlich, gültig oder öffentlich-rechtlich anfechtbar
-wie wasserrechtliche Konzessionen und Bewilligungen. Die Gültigkeitsdauer eines Vorentscheids beträgt zwei Jahre.
+2 Der Vorentscheid ist hinsichtlich der behandelten Fragen in gleicher Weise verbindlich, gültig oder öffentlich-rechtlich anfechtbar wie
+wasserrechtliche Konzessionen und Bewilligungen. Die Gültigkeitsdauer eines Vorentscheids beträgt zwei Jahre.
 
 Verfahren
 a. Vorprüfung
@@ -472,7 +467,7 @@ werden. Die Sicherheit dient insbesondere zur Deckung von Begutachtungskosten, v
 Anlage verursachen könnte, sowie für die Kosten von Massnahmen,
 die bei Stilllegung des Werkes erforderlich sind.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 11
 
@@ -565,7 +560,7 @@ nötig werden.
 2 Die Dauer der Sicherungs- und Unterhaltsverpflichtung richtet
 sich nach der Art des eingeräumten Rechtes.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 13
 
@@ -607,7 +602,8 @@ b. Im Interesse
 anderer
 Berechtigter
 
-§ 60. 1 Ein Konzessionär kann bei Vorliegen wichtiger Bedürfnisse eines anderen Berechtigten in der Ausübung seines Rechts eingeschränkt werden, wenn dies gesamthaft im öffentlichen Interesse liegt.
+§ 60. 1 Ein Konzessionär kann bei Vorliegen wichtiger Bedürfnisse eines anderen Berechtigten in der Ausübung seines Rechts eingeschränkt werden, wenn dies gesamthaft im öffentlichen Interesse
+liegt.
 2 . . .14
 
 c. Arbeiten im
@@ -661,7 +657,7 @@ der Zins seither losgekauft worden ist, bleiben zinsfrei.
 Kosten einer Aufbereitungs- oder Verbrennungsanlage oder einem
 geeigneten Ablagerungsplatz zuzuführen.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 15
 
@@ -695,8 +691,9 @@ Grundwasseranreicherung
 Grundwassers erstellen, wenn dieses nach Menge oder Güte nicht
 genügt. Die Errichtung solcher Anlagen durch Dritte bedarf einer
 staatlichen Bewilligung.
-2 Für die Nutzung angereicherter Grundwasservorkommen können die Gebühren nach § 47 bis auf das Doppelte erhöht werden.
-Davon ausgenommen sind Nutzungen für die Wasserversorgung.
+2 Für die Nutzung angereicherter Grundwasservorkommen können
+die Gebühren nach § 47 bis auf das Doppelte erhöht werden. Davon
+ausgenommen sind Nutzungen für die Wasserversorgung.
 
 3. Übrige Nutzungen
 Konzessionsund Bewilligungspflicht
@@ -750,7 +747,7 @@ bisherigen
 zember 1901 wird aufgehoben.
 Rechts
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 17
 
@@ -828,6 +825,8 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 2010.
 14 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-1. 7. 10 - 69
+15 Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und
+der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+1. 1. 11 - 71
 
 19
