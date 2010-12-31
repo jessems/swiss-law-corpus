@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/111071/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/111078/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur le pilotage des finances et des prestations (OFP)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 77 de la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP) [RSB 620.0] et l’article 50 de la loi
+vu l'article 77 de la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP) [RSB 620.0] et l'article 50 de la loi
 du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) [RSB 152.01],
 sur proposition de la Direction des finances,
 arrête:
@@ -404,7 +404,7 @@ financement spécial au sens de l’article 14, alinéa 5 LFP [RSB 620.0].
 Art. 45
 Compétence
 Les unités comptables sont responsables de la gestion des financements spéciaux qui leur sont attribués.
-2.6 Principes d’évaluation dans la comptabilité financière
+2.6 Principes d'évaluation dans la comptabilité financière
 Art. 46
 Débiteurs
 Les pertes probables sur débiteurs ne donnent pas lieu à une réévaluation forfaitaire (ducroire).
@@ -491,7 +491,7 @@ La Direction des finances peut édicter des instructions complémentaires sur l�
 2.8 Protection du patrimoine
 Art. 64
 Les Directions et la Chancellerie d’Etat sont responsables de la protection du patrimoine.
-3. Comptabilité analytique d’exploitation
+3. Comptabilité analytique d'exploitation
 3.1 Généralités
 Art. 65
 Définition
@@ -566,7 +566,7 @@ Le solde du compte de résultats modifie la fortune nette ou le découvert du bi
 3.3 Bilan d'exploitation
 Art. 72
 Le bilan d’exploitation comprend l’actif et le passif d’exploitation.
-3.4 Principes d’évaluation dans la comptabilité analytique d’exploitation
+3.4 Principes d'évaluation dans la comptabilité analytique d'exploitation
 Art. 73
 Evaluation
 1 L’actif et le passif sont évalués dans le bilan d’exploitation selon des critères de gestion, en tenant compte des normes
@@ -850,7 +850,7 @@ Art. 99
 Financements spéciaux
 Les financements spéciaux sont tenus en règle générale comme des unités d’imputation. Les unités comptables peuvent, avec
 l’autorisation de l’Administration des finances, les gérer comme des centres principaux dans des cas motivés.
-3.6.3 Calcul des coûts par unité d’imputation
+3.6.3 Calcul des coûts par unité d'imputation
 Art. 100
 Définition
 Le calcul des coûts par unité d’imputation affecte aux unités d’imputation les coûts directs et indirects ainsi que les rentrées
@@ -1548,7 +1548,7 @@ rénovation ou de l'agrandissement.
 3 Les coûts induits font l’objet d’une autorisation distincte. Ils ne sont pas pris en compte pour déterminer la compétence en
 
 matière d’autorisation de dépenses, mais doivent figurer dans l’autorisation de dépenses.
-2. Types de dépenses et d’autorisations de dépenses
+2. Types de dépenses et d'autorisations de dépenses
 Art. 146
 Dépenses périodiques
 1 Les dépenses servant à l’exécution d’une tâche permanente au sens de l’article 47 LFP [RSB 620.0] ne sont pas clairement
@@ -1592,10 +1592,10 @@ dépenses additionnelles liées au renchérissement que le canton s’est engag�
 3 Si l'autorisation de dépenses contient une clause d'indexation des prix ou des taux de change, il n'est pas nécessaire d'obtenir
 
 un crédit complémentaire pour les dépenses additionnelles liées au renchérissement ou aux fluctuations des taux de change.
-3. Compétences en matière d’autorisation de dépenses
+3. Compétences en matière d'autorisation de dépenses
 Art. 152
-Compétences en matière d’autorisation de dépenses
-1 Les Directions et la Chancellerie d’Etat autorisent les dépenses suivantes:
+Compétences en matière d'autorisation de dépenses
+1 Les Directions et la Chancellerie d'Etat autorisent les dépenses suivantes:
 
 a
 
@@ -1613,9 +1613,8 @@ d
 
 dépense liée périodique inférieure ou égale à 200 000 francs.
 
-2 La Cour suprême, le Tribunal administratif, la Commission des recours en matière fiscale et le Contrôle des finances
+2 Le Contrôle des finances autorise les dépenses suivantes: [Teneur du 27. 10. 2010]
 
-autorisent les dépenses suivantes:
 a
 
 dépense nouvelle unique inférieure ou égale à 250 000 francs,
@@ -1632,7 +1631,7 @@ d
 
 dépense liée périodique inférieure ou égale à 100 000 francs.
 
-3 Le Conseil-exécutif autorise les crédits d’engagement portant sur plusieurs années, pour autant que la dépense excède 100
+3 Le Conseil-exécutif autorise les crédits d'engagement portant sur plusieurs années, pour autant que la dépense excède 100
 
 000 francs au total et que la compétence ne relève pas du Grand Conseil ou du peuple.
 4 L'annexe 3 fournit une vue d'ensemble des compétences en matière d'autorisation de dépenses de tous les organes.
@@ -1656,7 +1655,7 @@ Autorisations de dépenses au sens de l’article 48, alinéa 3 LFP
 La Chancellerie d’Etat transmet pour information à la Commission des finances du Grand Conseil, au Contrôle des finances et à
 la Direction des finances les autorisations de dépenses du Conseil-exécutif concernant des dépenses liées au sens de l’article
 48, alinéa 3 LFP [RSB 620.0].
-4. Contrôle des crédits d’engagement
+4. Contrôle des crédits d'engagement
 Art. 155
 Définition
 Le contrôle des crédits d'engagement fournit des éclaircissements sur l'état des crédits autorisés, leur répartition prévue par
@@ -2012,11 +2011,11 @@ IV. Dispositions transitoires
 1. Suivi des bonus et malus accumulés
 Art. 192
 Utilisation d'un bonus
-1 Tout bonus inscrit au bilan au sens de l’article 87, alinéa 1 LFP [RSB 620.0] peut être utilisé uniquement dans le domaine de
+1 Tout bonus inscrit au bilan au sens de l'article 87, alinéa 1 LFP [RSB 620.0] peut être utilisé uniquement dans le domaine de
 
-l’organisation ou des prestations de l’ancienne exploitation-pilote NOG concernée.
-2 Le bonus est utilisé en fonction des besoins d’exploitation.
-3 Sous réserve des utilisations expressément interdites à l’alinéa 4, un bonus peut être utilisé aux fins suivantes:
+l'organisation ou des prestations de l'ancienne exploitation-pilote NOG concernée.
+2 Le bonus est utilisé en fonction des besoins d'exploitation.
+3 Sous réserve des utilisations expressément interdites à l'alinéa 4, un bonus peut être utilisé aux fins suivantes:
 
 a
 
@@ -2024,17 +2023,17 @@ pour compléter le budget de produit,
 
 b
 
-pour des mesures visant à renforcer l’efficience et l’efficacité de la fourniture des prestations,
+pour des mesures visant à renforcer l'efficience et l'efficacité de la fourniture des prestations,
 
 c
 
 pour le développement du personnel, notamment pour la formation et le perfectionnement au sens de l'article 170 de
-l’ordonnance du 18 mai 2005 sur le personnel [Teneur du 15. 10. 2008] ,
+l'ordonnance du 18 mai 2005 sur le personnel [Teneur du 15. 10. 2008] ,
 
 d
 
-pour des mesures de formation ou de perfectionnement externe d’agents ou d’agentes publics (art. 172 OPers)
-[Teneur du 15. 10. 2008] , dans la mesure où elles servent essentiellement les intérêts de l’exploitation,
+pour des mesures de formation ou de perfectionnement externe d'agents ou d'agentes publics (art. 172 OPers)
+[Teneur du 15. 10. 2008] , dans la mesure où elles servent essentiellement les intérêts de l'exploitation,
 
 e
 
@@ -2046,13 +2045,13 @@ pour des mesures visant à accroître la satisfaction de la clientèle,
 
 g
 
-pour l’amélioration collective de la motivation au travail et de la productivité du personnel.
+pour l'amélioration collective de la motivation au travail et de la productivité du personnel.
 
-4 L’utilisation d’un bonus aux fins suivantes est interdite:
+4 L'utilisation d'un bonus aux fins suivantes est interdite:
 
 a
 
-pour distribuer de l’argent ou des prestations pécuniaires aux agents et agentes cantonaux,
+pour distribuer de l'argent ou des prestations pécuniaires aux agents et agentes cantonaux,
 
 b
 
@@ -2123,9 +2122,171 @@ Annexe Plan comptable général
 1
 Annexe Structure du calcul des marges contributives
 2
-Annexe Compétences en matière d’autorisation de dépenses
+Annexe Compétences en matière d'autorisation de dépenses
 3
 
+Annexe 2
+à l'article 104
+Structure du calcul des marges contributives
+Rentrées financières
+Frais de personnel directs
+Autres coûts directs
+Marge contributive I
+Frais de personnel indirects
+Autres coûts indirects
+Marge contributive II
+Coûts liés à la consommation obligatoire (interne au canton)
+Marge contributive III
+Rentrées financières des subventions cantonales
+Coûts des subventions cantonales
+Rentrées fiscales et amendes
+Marge contributive IV
+JUSTIFICATION STATISTIQUE
+Subventions redistribuées et à redistribuer
+Coûts
+
+Rentrées financières
+Investissements directement affectables
+Dépenses
+Recettes
+Solde
+Fonds de tiers
+Coûts
+Rentrées financières
+Annexe 3
+à l'article 152
+Compétences en matière d'autorisation de dépenses
+Montant en francs
+
+Organe compétent
+
+Observations
+
+Nouvelle dépense unique
+inférieure ou égale à 250 000
+
+Contrôle des finances [Teneur du 27. 10. Excepté les crédits d'engagement
+2010]
+portant sur plusieurs années et
+supérieurs à 100 000
+
+inférieure ou égale à 500 000
+
+Directions, Chancellerie d'Etat
+
+Excepté les crédits d'engagement
+portant sur plusieurs années et
+supérieurs à 100 00
+
+supérieure à 500 000 et inférieure ou
+égale à 1 million
+
+Conseil-exécutif
+
+-
+
+supérieure à 1 million et inférieure ou
+égale à 2 millions
+
+Grand Conseil
+
+Sous réserve de la votation facultative
+extraordinaire
+
+supérieure à 2 millions
+
+Grand Conseil
+
+Sous réserve de la votation facultative
+
+Dépense nouvelle périodique
+inférieure ou égale à 50 000
+
+Contrôle des finances [Teneur du 27. 10. 2010]
+
+inférieure ou égale à 100 000
+
+Directions, Chancellerie d'Etat
+
+-
+
+supérieure à 100 000 et inférieure ou
+égale à 200 000
+
+Conseil-exécutif
+
+-
+
+supérieure à 200 000 et inférieure ou
+égale à 400 000
+
+Grand Conseil
+
+Sous réserve de la votation facultative
+extraordinaire
+
+supérieure à 400 000
+
+Grand Conseil
+
+Sous réserve de la votation facultative
+
+Dépense liée unique
+inférieure ou égale à 500 000
+
+Contrôle des finances [Teneur du 27. 10. Excepté les crédits d'engagement
+2010]
+portant sur plusieurs années et
+supérieurs à 100 000
+
+inférieure ou égale à 1 million
+
+Directions, Chancellerie d'Etat
+
+Excepté les crédits d'engagement
+portant sur plusieurs années et
+supérieurs à 100 000
+
+supérieure à 1 million
+
+Conseil-exécutif
+
+L'arrêté est porté à la connaissance de
+la Commission des finances, du
+contrôle des finances et de la Direction
+des finances
+
+Dépense liée périodique
+
+inférieure ou égale à 100 000
+
+Contrôle des finances [Teneur du 27. 10. 2010]
+
+inférieure ou égale à 200 000
+
+Directions, Chancellerie d'Etat
+
+Excepté les crédits d'engagement
+portant sur plusieurs années et
+supérieurs à 100 000
+
+supérieure à 200 000
+
+Conseil-exécutif
+
+L'arrêté est porté à la connaissance de
+la Commission des finances, du
+contrôle des finances et de la Direction
+des finances
+
+Sous-délégation de compétences en
+matière d'autorisation de dépenses
+Les directions et la Chancellerie d'Etat peuvent déléguer aux offices, établissements, divisions et autres unités administratives
+prévues dans les ordonnances d'organisation qui leur sont subordonnés une partie ou l'ensemble des compétences en matière
+d'autorisation de dépenses qui leur sont déléguées conformément à l'article 152, alinéa 1 ou aux dispositions de la législation
+spéciale (art. 153).
+Le Contrôle des finances doit immédiatement être informé de toute délégation de compétences en matière d'autorisation de
+dépenses.
 Appendice
 3.12.2003 O
 ROB 04–33; en vigueur dès le 1. 1. 2005
@@ -2134,10 +2295,9 @@ Modifications
 ROB 04–86; O sur la mise en œuvre des mesures ESPP dans le domaine de compétence de la Direction des travaux publics,
 des transports et de l'énergie; en vigueur dès le 1. 1. 2005
 26.10.2005 O
-ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et de l’énergie (O
-d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+ROB 05–129 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (O
+d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 21.12.2005 O
-
 ROB 06–15; en vigueur dès le 1. 1. 2006
 15.10.2008 O
 ROB 08-114 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2009
@@ -2146,3 +2306,6 @@ ROB 08-125 (II.); O sur l'organisation et les tâches de la Direction des travau
 d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
 20.5.2009 O
 ROB 09–53, en vigueur dès le 1. 8. 2009
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des tribunaux; en vigueur
+dès le 1. 1. 2011
