@@ -3,28 +3,28 @@ jurisdiction: "AI"
 number: "910.000"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2008-04-27"
-source: "https://www.lexfind.ch/tolv/4381/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/4382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1244"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 910.000
 
 Landwirtschaftsgesetz (LaG)
-vom 30. April 2000 1
+vom 30. April 20001
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 in Ausführung der Bundesgesetzgebung über die Landwirtschaft, Art. 36 des Tierschutzgesetzes vom 9. März 1978 (TSchG) sowie gestützt auf Art. 20 Abs. 1 der
-Kantonsverfassung vom 24. Wintermonat 1872, 2
+Kantonsverfassung vom 24. Wintermonat 1872,2
 beschliesst:
 
 I. Allgemeine Bestimmungen
 
-Art. 1 3
+Art. 13
 Dieses Gesetz bezweckt:
 a) die Förderung und Stärkung überlebensfähiger Haupt- und Nebenerwerbsbetriebe im Rahmen der kantonalen Volkswirtschaft;
 b) die Förderung einer marktorientierten, tiergerechten und umweltschonenden
@@ -36,7 +36,7 @@ Bewirtschaftung.
 
 Zweck
 
-Art. 2 4
+Art. 24
 1
 
 Dieses Gesetz gilt für alle landwirtschaftlichen Gewerbe und Grundstücke - einschliesslich Alpen und Weiden - sowie für Betriebe mit Nutztierhaltung und des produzierenden Gartenbaus.
@@ -44,7 +44,7 @@ Dieses Gesetz gilt für alle landwirtschaftlichen Gewerbe und Grundstücke - ein
 
 Das Gesetz gilt ferner für weitere einzelbetriebliche oder gemeinschaftliche Projekte, die gemäss Bundesrecht im Geltungsbereich der landwirtschaftlichen Strukturverbesserungsmassnahmen liegen.
 
-1 Mit Revisionen vom 30. April 2000, 24. April 2005 und 27. April 2008.
+1 Mit Revisionen vom 30. April 2000, 24. April 2005, 27. April 2008 und 25. April 2010.
 2 Ingress abgeändert durch LdsgB vom 24. April 2005.
 3 Abgeändert durch LdsgB vom 24. April 2005.
 4 Bisheriger Abs. 1 abgeändert, Absatzzahl 1 gestrichen und der bisherige Abs. 2 aufgehoben durch
@@ -52,7 +52,7 @@ LdsgB vom 24. April 2005. Eingefügt (Abs. 2) durch LdsgB vom 27. April 2008.
 
 Geltungsbereich
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 910.000
 
@@ -68,7 +68,7 @@ a) der Erlass der notwendigen Ausführungsbestimmungen;
 b) die Bewilligung der notwendigen Kredite im Rahmen des Budgets;
 c) die Wahl einer kantonalen Bodenrechtskommission und einer kantonalen Landwirtschaftskommission mit je fünf Mitgliedern. Der Landeshauptmann führt in
 beiden Kommissionen von Amtes wegen den Vorsitz.
-Art. 4 1
+Art. 41
 
 Standeskommission
 
@@ -90,7 +90,7 @@ genannt) ermächtigen, Aufgaben an öffentliche oder private Leistungserbringer 
 4
 
 Sie wählt eine Kommission für Beiträge und Betriebshilfe.
-Art. 5 2
+Art. 52
 
 Land- und
 Forstwirtschaftsdepartement
@@ -101,20 +101,21 @@ b) organisiert einen landwirtschaftlichen Beratungsdienst;
 c) regelt die Zusicherung von Hilfen und Krediten;
 d) organisiert Viehschauen und Viehabsatzveranstaltungen, sofern ein Bedürfnis
 besteht.
-Art. 6
+Art. 63
 
 Bezirke
 
 Die Bezirke
-a) stellen Notschlachtanlagen und Sammelstellen für tierische Abfälle zur Verfügung;
+a) stellen Notschlachtanlagen zur Verfügung;
 b) erheben und kontrollieren die landwirtschaftlichen Betriebsdaten;
 c) wirken bei Massnahmen für die Tiergesundheit und den Tierschutz mit;
 
 1 Abgeändert durch LdsgB vom 24. April 2005. Abgeändert (Abs. 3) und eingefügt (Abs. 4) durch
 LdsgB vom 27. April 2008.
 2 Abgeändert (Marginalie und Einleitungssatz) durch LdsgB vom 24. April 2005 und 27. April 2008.
+3 Abgeändert (lit. a) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 d)
@@ -122,7 +123,7 @@ d)
 910.000
 
 beteiligen sich an Aufwendungen im Rahmen dieses Gesetzes und der entsprechenden Verordnungen.
-III. Produktion und Absatz 1
+III. Produktion und Absatz1
 
 Art. 7
 1
@@ -136,8 +137,8 @@ Bodennutzung
 Die Bodenfruchtbarkeit und die natürlichen Eigenschaften sind zu erhalten. Als Beurteilungskriterium gilt unter anderem eine ausgeglichene Nährstoffbilanz nach den
 Vorgaben des Bundes. Düngerverträge und andere, vom Amt für Umweltschutz
 anerkannte Massnahmen zur Anpassung des Nährstoffaustrages, sind anrechenbar.
-Art. 8 2
-Art. 9 3
+Art. 82
+Art. 93
 1
 
 Der Kanton fördert die Selbsthilfe und kann Institutionen unterstützen, welche die
@@ -149,18 +150,18 @@ Absatzförderung
 2
 
 Er kann Anbau, Herstellung, Kennzeichnung und Vermarktung regionaler Spezialitäten und innovativer Produkte nach den Kriterien der Gesetzgebung über die Wirtschaftsförderung unterstützen.
-Art. 10 4
+Art. 104
 Der Kanton fördert die Viehzucht und -haltung. Er kann Förderungsmassnahmen
 organisieren, unterstützen oder daran Beiträge ausrichten.
 
 Förderung Viehzucht
 
-Art. 11 5
+Art. 115
 1
 
 Der Kanton kann für Massnahmen und Projekte im Bereich Viehabsatz Leistungen
 erbringen.
-Er kann die Unterstützung von der Beteiligung der Tierhalter * abhängig machen.
+Er kann die Unterstützung von der Beteiligung der Tierhalter* abhängig machen.
 
 2
 
@@ -173,7 +174,7 @@ Er kann die Unterstützung von der Beteiligung der Tierhalter * abhängig machen
 
 Viehabsatz
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 910.000
 
@@ -184,7 +185,7 @@ Viehzuchtgenossenschaften
 
 Rindvieh-, Kleinvieh- und Pferdezuchtgenossenschaften können von der Standeskommission als juristische Personen des öffentlichen Rechts erklärt werden. Sie
 unterstehen der Aufsicht durch die Standeskommission.
-Art. 13 1
+Art. 131
 
 Viehversicherungen
 
@@ -198,7 +199,7 @@ Er leistet jährlich einen auf Grund der Versicherungssumme errechneten Kantonsb
 3
 
 Die Höhe des Beitrages wird durch Verordnung festgesetzt.
-Art. 14 2
+Art. 142
 
 Milchwirtschaft
 
@@ -209,8 +210,8 @@ Der Kanton fördert und sichert die Qualität der Milch und der Milchprodukte.
 2
 
 Er legt die Grundsätze fest, welche bei der Vermarktung milchwirtschaftlicher Produkte im Alpgebiet einzuhalten sind.
-Art. 15 3
-Art. 16 4
+Art. 153
+Art. 164
 Obstbau /
 Pflanzenschutz
 
@@ -221,9 +222,9 @@ Der Kanton unterhält eine Fachstelle für Obstbau und Pflanzenschutz.
 2
 
 Er kann Vorschriften und Massnahmen zur Bekämpfung und Überwachung bedrohlicher Krankheiten und Schädlingen erlassen.
-IV. Tierhaltung 5
+IV. Tierhaltung5
 
-Art. 17 6
+Art. 176
 Tierschutz
 
 1
@@ -243,7 +244,7 @@ neuer Abs. 2 durch LdsgB vom 24. April 2005.
 5 Neue Abschnittsnummerierung durch LdsgB vom 24. April 2005.
 6 Neue Fassung durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
 910.000
@@ -287,7 +288,7 @@ Viehhandelsbetriebe beträgt höchstens Fr. 10.— je Grossvieheinheit.
 4
 
 Der Kantonstierarzt vollzieht das Viehhandelskonkordat.
-V. Beiträge und Hilfen 1
+V. Beiträge und Hilfen1
 
 Art. 20
 1
@@ -313,7 +314,7 @@ Die Unterstützung setzt eine anteilsmässige Beteiligung des Bezirks voraus.
 Kantonale
 Leistungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 910.000
 
@@ -336,7 +337,7 @@ Art. 24
 Publikation
 
 Projekte, die mit Beiträgen von Bund und Kanton unterstützt werden, sind im amtlichen Publikationsorgan zusammen mit dem baurechtlichen Verfahren gemäss kantonalem Baugesetz zu publizieren.
-Art. 25 1
+Art. 251
 
 Investitionsdarlehen
 
@@ -351,7 +352,7 @@ Die Gesuchseingabe hat beim Departement zu erfolgen.
 
 Dieses behandelt die Gesuche, regelt den Zahlungsverkehr und die Erstellung des
 Jahresabschlusses zu Handen des Bundes.
-Art. 26 2
+Art. 262
 Betriebshilfedarlehen
 
 Der Kanton unterstützt betriebliche Sanierungen mit zinslosen Betriebshilfedarlehen
@@ -368,7 +369,7 @@ Die Bewilligungsinstanz hat bei den gewährten Investitions- oder Betriebshilfed
 
 Der Kanton hat die Kosten der Verwaltung zu tragen und haftet nach Massgabe
 des Bundesrechts für allenfalls zu deckende Verluste.
-Art. 28 3
+Art. 283
 Rückerstattungen
 
 1
@@ -382,7 +383,7 @@ erfüllt sind oder mit dem Entscheid verfügte Auflagen nicht erfüllt wurden.
 LdsgB vom 24. April 2005.
 3 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 7
 
 910.000
@@ -394,9 +395,9 @@ die Leistung zugesprochen hat.
 3
 
 Der Rückerstattungsanspruch verjährt nach den Vorschriften des Bundesrechts.
-VI. Berufsbildung - Betriebsberatung 1
+VI. Berufsbildung - Betriebsberatung1
 
-Art. 29 2
+Art. 292
 1
 
 Der Kanton fördert die landwirtschaftliche und die hauswirtschaftliche Berufs- und
@@ -413,7 +414,7 @@ geführt werden kann.
 
 Er kann für die hauswirtschaftliche Ausbildung zusammen mit anderen Kantonen
 Sonderkurse organisieren.
-Art. 30 3
+Art. 303
 1
 
 Für die berufliche Weiterbildung schliesst der Kanton mit der Trägerschaft von
@@ -445,13 +446,13 @@ durch LdsgB vom 24. April 2005.
 
 Beratungsdienst
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 910.000
 
 8
 
-VII. Kosten und Gebühren 1
+VII. Kosten und Gebühren1
 
 Art. 32
 Höhe und Verrechnung
@@ -466,7 +467,7 @@ Sonderleistungen von beauftragten Fachstellen werden separat verrechnet.
 3
 
 Die Verrechnung der Gebühren und Kosten mit Direktzahlungen ist zulässig.
-VIII. Arbeitsvertragsrecht 2
+VIII. Arbeitsvertragsrecht2
 
 Art. 33
 Normalarbeitsvertrag
@@ -475,17 +476,17 @@ Die Standeskommission erlässt im Sinne des Bundesrechts Normalarbeitsverträge
 über die Arbeitsverhältnisse in der Landwirtschaft.
 IX. Schlussbestimmungen
 
-Art. 34 3
-Art. 35 4
+Art. 343
+Art. 354
 Ausführungsbestimmungen
 
 Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
-Art. 36 5
+Art. 365
 
 Inkrafttreten
 
 Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
-Art. 37 6
+Art. 376
 
 1 Neue Abschnittsnummerierung durch LdsgB vom 24. April 2005.
 2 Neue Abschnittsnummerierung durch LdsgB vom 24. April 2005.
