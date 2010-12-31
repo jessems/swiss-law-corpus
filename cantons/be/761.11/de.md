@@ -3,257 +3,196 @@ jurisdiction: "BE"
 number: "761.11"
 title: "Kantonales Strassenverkehrsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/106557/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/253809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20256"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-761.11
-27. März 2006
-
 Kantonales Strassenverkehrsgesetz (KSVG)
+
+vom 27.03.2006 (Stand 01.01.2011)
+
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 34 der Kantonsverfassung [BSG 101.1] und gestützt auf Artikel 24 und 106 des
-eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember 1958 (SVG [SR 741.01]),
+
+in Ausführung von Artikel 34 der Kantonsverfassung[^1] und gestützt auf Artikel 24 und 106 des eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember 1958 (SVG[^2]),
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
-Zweck, Wirkungsziele
-1 Dieses Gesetz regelt den Vollzug des eidgenössischen Strassenverkehrsrechts sowie die Grundzüge
 
-der kantonalen Ergänzungsvorschriften und der kantonalen Zuständigkeiten. Vorbehalten bleiben die
-Vorschriften der Polizei- und Strassenbaugesetzgebung.
-2 Der Vollzug richtet sich an folgenden Wirkungszielen aus:
+# 1 Allgemeine Bestimmungen
 
-a
+###### Art. 1 Zweck, Wirkungsziele
 
-effektive und effiziente Umsetzung der eidgenössischen Vorgaben im Strassenverkehr,
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des eidgenössischen Strassenverkehrsrechts sowie die Grundzüge der kantonalen Ergänzungsvorschriften und der kantonalen Zuständigkeiten. Vorbehalten bleiben die Vorschriften der Polizei- und Strassenbaugesetzgebung.
 
-b
+<sup>2</sup> Der Vollzug richtet sich an folgenden Wirkungszielen aus:
 
-wirtschaftliche Ausrichtung der Prozesse und Abläufe an den Bedürfnissen der Bevölkerung
-sowie der Leistungsempfängerinnen und Leistungsempfänger.
+- a effektive und effiziente Umsetzung der eidgenössischen Vorgaben im Strassenverkehr,
+- b wirtschaftliche Ausrichtung der Prozesse und Abläufe an den Bedürfnissen der Bevölkerung sowie der Leistungsempfängerinnen und Leistungsempfänger.
 
-Art. 2
-Sponsoring- und Werbeverträge
-1 Die zuständigen Behörden können zur Durchführung oder Mitfinanzierung ihrer Tätigkeiten,
+###### Art. 2 Sponsoring- und Werbeverträge
 
-insbesondere zur Realisierung besonderer produktneutraler Projekte, Sponsoring- oder Werbeverträge zur
-Förderung der Verkehrssicherheit mit Dritten abschliessen.
-2 Der Regierungsrat regelt durch Verordnung die Voraussetzungen.
+<sup>1</sup> Die zuständigen Behörden können zur Durchführung oder Mitfinanzierung ihrer Tätigkeiten, insbesondere zur Realisierung besonderer produktneutraler Projekte, Sponsoring- oder Werbeverträge zur Förderung der Verkehrssicherheit mit Dritten abschliessen.
 
-2. Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern
-Art. 3
-Zuständigkeit und Wahlvoraussetzungen
-1 Eine verwaltungsunabhängige Rekurskommission entscheidet über Beschwerden betreffend
+<sup>2</sup> Der Regierungsrat regelt durch Verordnung die Voraussetzungen.
 
-Administrativmassnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern sowie betreffend das
-Ergebnis von Führerprüfungen und Kontrollfahrten. [Fassung vom 10. 4. 2008]
-2 Die Rekurskommission setzt sich aus fünf Mitgliedern und fünf bis sieben Ersatzmitgliedern zusammen.
+# 2 Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern \*
 
-Sie müssen in kantonalen Angelegenheiten stimmberechtigt sein.
-3 Die Präsidentin oder der Präsident sowie die Vizepräsidentin oder der Vizepräsident verfügen über eine
+###### Art. 3 \* Zuständigkeit
 
-juristische Ausbildung, die zur Eintragung in ein kantonales Anwaltsregister oder in das Notariatsregister
-des Kantons Bern berechtigt. Die Mehrzahl der Mitglieder, Präsidentin oder Präsident sowie
-Vizepräsidentin oder Vizepräsident inbegriffen, und die Mehrzahl der Ersatzmitglieder müssen über eine
-abgeschlossene juristische Ausbildung verfügen.
-Art. 4
-Amtsdauer und Wahlbehörde
-Der Grosse Rat wählt auf Antrag des Regierungsrates die Präsidentin oder den Präsidenten, die
-Vizepräsidentin oder den Vizepräsidenten sowie die Mitglieder und Ersatzmitglieder der Kommission für
-eine Amtsdauer von vier Jahren. Alle sind wieder wählbar.
-Art. 5
-Sekretariat
+<sup>1</sup> Eine verwaltungsunabhängige Rekurskommission entscheidet über Beschwerden betreffend Administrativmassnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern sowie betreffend das Ergebnis von Führerprüfungen und Kontrollfahrten. \*
 
-1 Die Sekretärin oder der Sekretär verfügt über eine abgeschlossene juristische Ausbildung und nimmt an
+###### Art. 4 \* Wahl und Organisation
 
-den Sitzungen mit beratender Stimme teil.
-2 Sie oder er wird durch die Kommission gewählt.
+<sup>1</sup> Die Wahl der Mitglieder der Rekurskommission sowie deren Organisation richten sich nach den Vorschriften des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG[^3]).
 
-Art. 6
-Geschäftsreglement
-Die Rekurskommission erlässt zur Ordnung des internen Verfahrens und zur Umschreibung der Aufgaben
-ihrer Organe ein Geschäftsreglement.
-3. Ergänzende Vorschriften über den Strassenverkehr
-Art. 7
-Verkehrspolizei
-1 Die Ausübung der Verkehrspolizei richtet sich nach dem Polizeigesetz vom 8. Juni 1997 (PolG [BSG
+###### Art. 5–6 \*…
 
-551.1]).
-2 Bei Strassenbau- und Strassenunterhaltsarbeiten obliegt die Ausübung der verkehrspolizeilichen
+# 3 Ergänzende Vorschriften über den Strassenverkehr
 
-Aufgaben auch dem mit der Beaufsichtigung und dem Unterhalt der Strassen betrauten Personal des
-Kantons und der Gemeinden. Kanton und Gemeinden können diese Befugnis unter ihrer Aufsicht der
-Bauunternehmung oder einer anderen Organisation übertragen.
-Art. 8
-Auskunftserteilung bei Widerhandlungen
-1 Bei Widerhandlungen gegen die Strassenverkehrsvorschriften ist die Fahrzeughalterin oder der
+###### Art. 7 Verkehrspolizei
 
-Fahrzeughalter verpflichtet, den Polizeiorganen des Kantons und der Gemeinden Name und Adresse der
-Fahrzeugführerin oder des Fahrzeugführers bekannt zu geben. Sind mehrere Personen als
-Fahrzeughalterinnen oder Fahrzeughalter eingetragen, trifft die Auskunftspflicht jede dieser Personen.
-2 Ist das Fahrzeug auf eine juristische Person, eine Personengesellschaft oder eine Einzelfirma
+<sup>1</sup> Die Ausübung der Verkehrspolizei richtet sich nach dem Polizeigesetz vom 8. Juni 1997 (PolG[^4]).
 
-immatrikuliert, ist die mit der Führung der Geschäfte betraute Person zur Bekanntgabe von Name und
-Adresse der Fahrzeugführerin oder des Fahrzeugführers gegenüber den Polizeiorganen des Kantons und
-der Gemeinden verpflichtet. Sind mehrere Personen mit der Führung der Geschäfte betraut, trifft die
-Auskunftspflicht jede dieser Personen.
-3 Vorbehalten bleibt das Zeugnis- und Auskunftsverweigerungsrecht in sinngemässer Anwendung der
+<sup>2</sup> Bei Strassenbau- und Strassenunterhaltsarbeiten obliegt die Ausübung der verkehrspolizeilichen Aufgaben auch dem mit der Beaufsichtigung und dem Unterhalt der Strassen betrauten Personal des Kantons und der Gemeinden. Kanton und Gemeinden können diese Befugnis unter ihrer Aufsicht der Bauunternehmung oder einer anderen Organisation übertragen.
 
-Bestimmungen des Gesetzes vom 15. März 1995 über das Strafverfahren (StrV [BSG 321.1]).
-Art. 9
-Gebührennachbezug
-Wird mit einer Widerhandlung gegen die Vorschriften über den Strassenverkehr die Gebührenpflicht
-umgangen, so kann die zuständige Behörde die Gebühr nachträglich veranlagen.
-Art. 10
-Untersuchungen von Fahrzeugführerinnen und Fahrzeugführern
-1 Für die Durchführung der im Strassenverkehrsrecht des Bundes vorgesehenen Untersuchungen der
+###### Art. 8 Auskunftserteilung bei Widerhandlungen
 
-Fahrzeugführerinnen und Fahrzeugführer können Vertrauensärztinnen und Vertrauensärzte oder
-Spezialuntersuchungsstellen bezeichnet werden.
-2 Es besteht kein Anspruch auf Ernennung zur Vertrauensärztin, zum Vertrauensarzt oder als
+<sup>1</sup> Bei Widerhandlungen gegen die Strassenverkehrsvorschriften ist die Fahrzeughalterin oder der Fahrzeughalter verpflichtet, den Polizeiorganen des Kantons und der Gemeinden Name und Adresse der Fahrzeugführerin oder des Fahrzeugführers bekannt zu geben. Sind mehrere Personen als Fahrzeughalterinnen oder Fahrzeughalter eingetragen, trifft die Auskunftspflicht jede dieser Personen.
 
-Spezialuntersuchungsstelle.
-3 Der Regierungsrat regelt durch Verordnung die Ernennungsvoraussetzungen.
+<sup>2</sup> Ist das Fahrzeug auf eine juristische Person, eine Personengesellschaft oder eine Einzelfirma immatrikuliert, ist die mit der Führung der Geschäfte betraute Person zur Bekanntgabe von Name und Adresse der Fahrzeugführerin oder des Fahrzeugführers gegenüber den Polizeiorganen des Kantons und der Gemeinden verpflichtet. Sind mehrere Personen mit der Führung der Geschäfte betraut, trifft die Auskunftspflicht jede dieser Personen.
 
-Art. 11
-Spezielle Kontrollschildnummern
-1 Es besteht kein Anspruch auf Zuteilung einer bestimmten Kontrollschildnummer. Die Kontrollschilder
+<sup>3</sup> Vorbehalten bleibt das Zeugnis- und Auskunftsverweigerungsrecht in sinngemässer Anwendung der Bestimmungen des Gesetzes vom 15. März 1995 über das Strafverfahren (StrV )[^5].
 
-werden leihweise abgegeben.
-2 Erfolgt die Zuteilung von Kontrollschildnummern auf besonderen Wunsch der Fahrzeughalterin oder des
+###### Art. 9 Gebührennachbezug
 
-Fahrzeughalters ausserhalb der ordentlichen Zuteilungskriterien, so wird für die Benützung der speziellen
-Kontrollschildnummer und deren Zuteilung neben den ordentlichen Gebühren eine besondere Abgabe
+<sup>1</sup> Wird mit einer Widerhandlung gegen die Vorschriften über den Strassenverkehr die Gebührenpflicht umgangen, so kann die zuständige Behörde die Gebühr nachträglich veranlagen.
 
-erhoben. Abgabepflichtig ist die Fahrzeughalterin oder der Fahrzeughalter.
-3 Die Zuteilung erfolgt durch die zuständige Behörde unter Erhebung pauschaler Gebühren und Abgaben.
+###### Art. 10 Untersuchungen von Fahrzeugführerinnen und Fahrzeugführern
 
-Die Sonderabgabe für die Zuteilung einer Kontrollschildnummer auf besonderen Wunsch beträgt in diesem
-Fall höchstens 100 000 Franken je Nummer. Der Regierungsrat legt die Gebühren und Abgaben durch
-Verordnung fest.
-4 Die Zuteilung kann durch die zuständige Behörde auch an meistbietende Personen mittels
+<sup>1</sup> Für die Durchführung der im Strassenverkehrsrecht des Bundes vorgesehenen Untersuchungen der Fahrzeugführerinnen und Fahrzeugführer können Vertrauensärztinnen und Vertrauensärzte oder Spezialuntersuchungsstellen bezeichnet werden.
 
-Versteigerung oder versteigerungsähnlichen Verfahren ohne Begrenzung der Abgabehöhe erfolgen.
-5 Die Übertragbarkeit von Kontrollschildnummern zwischen Fahrzeughalterinnen und Fahrzeughaltern
+<sup>2</sup> Es besteht kein Anspruch auf Ernennung zur Vertrauensärztin, zum Vertrauensarzt oder als Spezialuntersuchungsstelle.
 
-wird eingeschränkt und an eine Abgabe bis höchstens 100 000 Franken gebunden. Der Regierungsrat
-regelt durch Verordnung die Voraussetzungen.
-Art. 12
-Auskunft über Fahrzeughalterinnen und Fahrzeughalter
-Namen und Adressen von Fahrzeughalterinnen und Fahrzeughaltern können der Öffentlichkeit für
-Abfragen im Einzelfall über eine kostenpflichtige Telefonauskunft rund um die Uhr zugänglich gemacht
-werden.
-Art. 13
-Weitergabe von Daten des Strassenverkehrs im Abrufverfahren an Dritte
-1 Der Kanton Bern kann Organisationen des öffentlichen oder privaten Rechts, welche Plattformen für
+<sup>3</sup> Der Regierungsrat regelt durch Verordnung die Ernennungsvoraussetzungen.
 
-Abrufverfahren von fahrzeugbezogenen Daten des Strassenverkehrs selber oder in Zusammenarbeit mit
-Dritten betreiben, beitreten oder sich an solchen beteiligen.
-2 Wird der Datenzugriff gegen eine Abgabe gewährt, so ist der Kanton Bern an einem allfälligen
+###### Art. 11 Spezielle Kontrollschildnummern
 
-Ertragsüberschuss des Datenverkaufs angemessen zu beteiligen.
-Art. 14
-Verkauf von Daten des Strassenverkehrs an Dritte
-Liegt bei der Weitergabe von fahrzeugbezogenen Daten des Strassenverkehrs an Dritte der Nutzen
-überwiegend bei den Datenempfängerinnen und Datenempfängern, so kann für die Datenlieferung neben
-den ordentlichen Kosten und Gebühren eine zusätzliche, vertraglich vereinbarte Abgabe erhoben werden.
-Art. 15
-Besondere sportliche Veranstaltungen auf öffentlichen Strassen
-Lauf- und marschsportliche Veranstaltungen, sportliche Veranstaltungen mit fahrzeugähnlichen Geräten,
-Wettkämpfe und dergleichen auf öffentlichen Strassen sind nur mit Bewilligung der zuständigen Behörden
-gestattet.
-4. Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen
-Art. 16
-Grundsatz
-Die Verwendung von Motorfahrzeugen im Sinne der eidgenössischen Gesetzgebung über den
-Strassenverkehr ist ausserhalb der öffentlichen Verkehrsflächen grundsätzlich verboten.
-Art. 17
-Ausnahmen
-1 Ausgenommen sind Motorfahrzeuge, die verwendet werden für
+<sup>1</sup> Es besteht kein Anspruch auf Zuteilung einer bestimmten Kontrollschildnummer. Die Kontrollschilder werden leihweise abgegeben.
 
-a
+<sup>2</sup> Erfolgt die Zuteilung von Kontrollschildnummern auf besonderen Wunsch der Fahrzeughalterin oder des Fahrzeughalters ausserhalb der ordentlichen Zuteilungskriterien, so wird für die Benützung der speziellen Kontrollschildnummer und deren Zuteilung neben den ordentlichen Gebühren eine besondere Abgabe erhoben. Abgabepflichtig ist die Fahrzeughalterin oder der Fahrzeughalter.
 
-Armee, Zivilschutz, Organe der Gesamtverteidigung und Katastrophenhilfe,
+<sup>3</sup> Die Zuteilung erfolgt durch die zuständige Behörde unter Erhebung pauschaler Gebühren und Abgaben. Die Sonderabgabe für die Zuteilung einer Kontrollschildnummer auf besonderen Wunsch beträgt in diesem Fall höchstens 100 000 Franken je Nummer. Der Regierungsrat legt die Gebühren und Abgaben durch Verordnung fest.
 
-b
+<sup>4</sup> Die Zuteilung kann durch die zuständige Behörde auch an meistbietende Personen mittels Versteigerung oder versteigerungsähnlichen Verfahren ohne Begrenzung der Abgabehöhe erfolgen.
 
-Polizei,
+<sup>5</sup> Die Übertragbarkeit von Kontrollschildnummern zwischen Fahrzeughalterinnen und Fahrzeughaltern wird eingeschränkt und an eine Abgabe bis höchstens 100 000 Franken gebunden. Der Regierungsrat regelt durch Verordnung die Voraussetzungen.
 
-c
+###### Art. 12 Auskunft über Fahrzeughalterinnen und Fahrzeughalter
 
-Feuerwehr, Ölwehr,
+<sup>1</sup> Namen und Adressen von Fahrzeughalterinnen und Fahrzeughaltern können der Öffentlichkeit für Abfragen im Einzelfall über eine kostenpflichtige Telefonauskunft rund um die Uhr zugänglich gemacht werden.
 
-d
+###### Art. 13 Weitergabe von Daten des Strassenverkehrs im Abrufverfahren an Dritte
 
-Sanität, Rettungswesen, medizinischen Betreuungsdienst,
+<sup>1</sup> Der Kanton Bern kann Organisationen des öffentlichen oder privaten Rechts, welche Plattformen für Abrufverfahren von fahrzeugbezogenen Daten des Strassenverkehrs selber oder in Zusammenarbeit mit Dritten betreiben, beitreten oder sich an solchen beteiligen.
 
-e
+<sup>2</sup> Wird der Datenzugriff gegen eine Abgabe gewährt, so ist der Kanton Bern an einem allfälligen Ertragsüberschuss des Datenverkaufs angemessen zu beteiligen.
 
-Land- und Forstwirtschaft einschliesslich Gartenbau,
+###### Art. 14 Verkauf von Daten des Strassenverkehrs an Dritte
 
-f
+<sup>1</sup> Liegt bei der Weitergabe von fahrzeugbezogenen Daten des Strassenverkehrs an Dritte der Nutzen überwiegend bei den Datenempfängerinnen und Datenempfängern, so kann für die Datenlieferung neben den ordentlichen Kosten und Gebühren eine zusätzliche, vertraglich vereinbarte Abgabe erhoben werden.
 
-Hoch- und Tiefbau einschliesslich Strassenunterhalt,
+###### Art. 15 Besondere sportliche Veranstaltungen auf öffentlichen Strassen
 
-g
+<sup>1</sup> Lauf- und marschsportliche Veranstaltungen, sportliche Veranstaltungen mit fahrzeugähnlichen Geräten, Wettkämpfe und dergleichen auf öffentlichen Strassen sind nur mit Bewilligung der zuständigen Behörden gestattet.
 
-Bau- und Unterhalt von Anlagen,
+# 4 Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen
 
-h
+###### Art. 16 Grundsatz
 
-werkinternen Verkehr in Betrieben,
+<sup>1</sup> Die Verwendung von Motorfahrzeugen im Sinne der eidgenössischen Gesetzgebung über den Strassenverkehr ist ausserhalb der öffentlichen Verkehrsflächen grundsätzlich verboten.
 
-i
+###### Art. 17 Ausnahmen
 
-Zufahrten innerhalb privater Grundstücke,
+<sup>1</sup> Ausgenommen sind Motorfahrzeuge, die verwendet werden für
 
-k
+- a Armee, Zivilschutz, Organe der Gesamtverteidigung und Katastrophenhilfe,
+- b Polizei,
+- c Feuerwehr, Ölwehr,
+- d Sanität, Rettungswesen, medizinischen Betreuungsdienst,
+- e Land- und Forstwirtschaft einschliesslich Gartenbau,
+- f Hoch- und Tiefbau einschliesslich Strassenunterhalt,
+- g Bau- und Unterhalt von Anlagen,
+- h werkinternen Verkehr in Betrieben,
+- i Zufahrten innerhalb privater Grundstücke,
+- k Ausbildung von Fahrzeugführerinnen und Fahrzeugführern.
 
-Ausbildung von Fahrzeugführerinnen und Fahrzeugführern.
+<sup>2</sup> Der Regierungsrat regelt durch Verordnung die weiteren Ausnahmen. Er legt Art, Umfang und Voraussetzungen für Ausnahmebewilligungen fest.
 
-2 Der Regierungsrat regelt durch Verordnung die weiteren Ausnahmen. Er legt Art, Umfang und
+# 5 Strafen
 
-Voraussetzungen für Ausnahmebewilligungen fest.
-5. Strafen
-Art. 18
-Verstösse gegen die Artikel 8 und 16 werden mit Busse bestraft.
-6. Vollzug
-Art. 19
-1 Der Regierungsrat bezeichnet die für den Vollzug oder den Abschluss von Verträgen zuständigen
+###### Art. 18
 
-Behörden und erlässt die weiteren Ausführungsbestimmungen zum Vollzug des eidgenössischen
-Strassenverkehrsrechts oder dieses Gesetzes.
-2 Er kann Regelungsbefugnisse, die ihm durch dieses Gesetz übertragen sind, ganz oder teilweise an die
+<sup>1</sup> Verstösse gegen die Artikel 8 und 16 werden mit Busse bestraft.
 
-zuständige Direktion übertragen, soweit die Kantonsverfassung und dieses Gesetz die Übertragung nicht
-ausschliessen.
-7. Schlussbestimmungen
-Art. 20
-Änderung eines Erlasses
-Das Gesetz vom 12. März 1998 über die Besteuerung der Strassenfahrzeuge (BSFG [BSG 761.611]) wird
-wie folgt geändert:
-Art. 21
-Aufhebung von Erlassen
-Folgende Erlasse werden aufgehoben:
-1. Kantonales Strassenverkehrsgesetz (BSG 761.11),
-2. Dekret vom 10. Mai 1972 über die Rekurskommission für Massnahmen gegenüber
-Fahrzeugführern (BSG 761.121).
-Art. 22
-Inkrafttreten
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-Bern, 27. März 2006
-Im Namen des Grossen Rates
-Der Präsident: Koch
-Der Vizestaatsschreiber: Krähenbühl
-RRB Nr. 1698 vom 13. September 2006:
-Inkraftsetzung auf den 1. Januar 2007
-Anhang
-27.3.2006 G
-BAG 06–96, in Kraft am 1. 1. 2007
-Änderungen
-10.4.2008 G
-über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+# 6 Vollzug
+
+###### Art. 19
+
+<sup>1</sup> Der Regierungsrat bezeichnet die für den Vollzug oder den Abschluss von Verträgen zuständigen Behörden und erlässt die weiteren Ausführungsbestimmungen zum Vollzug des eidgenössischen Strassenverkehrsrechts oder dieses Gesetzes.
+
+<sup>2</sup> Er kann Regelungsbefugnisse, die ihm durch dieses Gesetz übertragen sind, ganz oder teilweise an die zuständige Direktion übertragen, soweit die Kantonsverfassung und dieses Gesetz die Übertragung nicht ausschliessen.
+
+# 7 Schlussbestimmungen
+
+###### Art. 20 Änderung eines Erlasses
+
+<sup>1</sup> Das Gesetz vom 12. März 1998 über die Besteuerung der Strassenfahrzeuge (BSFG[^6]) wird wie folgt geändert:
+
+###### Art. 21 Aufhebung von Erlassen
+
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
+
+- 1. Kantonales Strassenverkehrsgesetz (BSG 761.11),
+- 2. Dekret vom 10. Mai 1972 über die Rekurskommission für Massnahmen gegenüber Fahrzeugführern (BSG 761.121).
+
+###### Art. 22 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+Bern, 27. März 2006 Im Namen des Grossen Rates Der Präsident: Koch Der Vizestaatsschreiber: Krähenbühl
+
+RRB Nr. 1698 vom 13. September 2006: Inkraftsetzung auf den 1. Januar 2007
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 27.03.2006 | 01.01.2007 | Erlass | Erstfassung | 06-96 |
+| 10.04.2008 | 01.01.2009 | Art. 3 Abs. 1 | geändert | 08-109 |
+| 11.06.2009 | 01.01.2011 | Titel 2 | geändert | 09-147 |
+| 11.06.2009 | 01.01.2011 | Art. 3 | geändert | 09-147 |
+| 11.06.2009 | 01.01.2011 | Art. 4 | geändert | 09-147 |
+| 11.06.2009 | 01.01.2011 | Art. 5 | aufgehoben | 09-147 |
+| 11.06.2009 | 01.01.2011 | Art. 6 | aufgehoben | 09-147 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.03.2006 | 01.01.2007 | Erstfassung | 06-96 |
+| Titel 2 | 11.06.2009 | 01.01.2011 | geändert | 09-147 |
+| Art. 3 | 11.06.2009 | 01.01.2011 | geändert | 09-147 |
+| Art. 3 Abs. 1 | 10.04.2008 | 01.01.2009 | geändert | 08-109 |
+| Art. 4 | 11.06.2009 | 01.01.2011 | geändert | 09-147 |
+| Art. 5 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-147 |
+| Art. 6 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-147 |
+
+[^1]: BSG 101.1
+[^2]: SR 741.01
+[^3]: BSG 161.1
+[^4]: BSG 551.1
+[^5]: Aufgehoben durch EG vom 11.6.2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung; BSG 271.1
+[^6]: BSG 761.611
