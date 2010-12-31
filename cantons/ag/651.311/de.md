@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.311"
 title: "Verordnung über Skonto, Vergütungs- und Verzugszinsen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/2958/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/2959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/937"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 651.311
 
 Verordnung
-über Skonto, Vergütungs- und Verzugszinsen
-(Zinsverordnung)
-Vom 22. November 2000 (Stand 1. Januar 2010)
+über Skonto, Vergütungs- und
+Verzugszinsen(Zinsverordnung)
+Vom 22. November 2000 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 224 Abs. 4 des Steuergesetzes (StG) vom 15. Dezember 1998 1),
@@ -59,7 +59,7 @@ AGS 2000 S. 328
 § 5
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1.Januar 2001 in Kraft und gilt für die Steuern ab Steuerjahr 2001.
+1. Januar 2001 in Kraft und gilt für die Steuern ab Steuerjahr 2001.
 2
 Für die periodisch geschuldeten Steuern der früheren Steuerjahre gilt das bisherige
 Recht.
@@ -84,7 +84,8 @@ PFIRTER
 Anhang
 
 Anhang
-zur Verordnung über Skonto, Vergütungs- und Verzugszinsen 1)
+zur Verordnung über Skonto, Vergütungs- und Verzugszinsen
+(Stand 1. Januar 2011)
 Kalenderjahr
 
 Skonto
@@ -97,12 +98,9 @@ pro Jahr
 
 pro Jahr
 
-EinkommensGewinn- und
-und Vermögens- Kapitalsteuern
+Gewinn- und
+Einkommensund Vermögens- Kapitalsteuern
 steuern
-
-1)
-
 bei einer
 Vorauszahlung
 bis zum
@@ -212,13 +210,14 @@ von 360 Tagen
 
 1,5 %
 
-Fassung gemäss Verordnung vom 11. November 2009, in Kraft seit 1. Januar 2010 (AGS
-2009 S. 472).
+2011
+
+0,5 %
+
+1%
+
+5%
+
+1%
 
 1
-
-651.311
-
-2
-
-Anhang
