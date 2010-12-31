@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 20"
 title: "Loi réglementant la profession d’agent d’affaires"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/172954/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172955/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31193"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Pour obtenir du département l’autorisation d’exercer la profession d’agen
 a) être majeur;(4)
 b) justifier de connaissances juridiques et pratiques suffisantes;
 c) fournir une caution que fixe le règlement du Conseil d’Etat;
-d) présenter un certificat de bonne vie et moeurs;
+d) présenter un certificat de bonne vie et mœurs;
 e) jouir de ses droits civils et politiques;
 f) avoir des antécédents et une moralité offrant des garanties suffisantes;
 g) n’être sous le coup d’aucun acte de défaut de biens délivré ensuite de faillite ou de poursuites demeurées infructueuses.
@@ -56,8 +56,8 @@ par la présente loi ou les règlements d'application.
 Art. 8 (8)
 1 Une commission d'examens est nommée par le Conseil d'Etat. Elle se compose de 7 à 9 membres dont au moins 1 magistrat du pouvoir judiciaire.
 2 Une commission de surveillance est nommée par le Conseil d'Etat. Elle se compose de 7 membres, dont notamment le procureur général, le président de la Cour de justice et le
-président du Tribunal de première instance.
-3 Une commission de taxation des agents d'affaires est nommée par le Conseil d'Etat et comporte notamment le président du Tribunal de première instance, qui la préside.
+président du Tribunal civil(9).
+3 Une commission de taxation des agents d'affaires est nommée par le Conseil d'Etat et comporte notamment le président du Tribunal civil (9), qui la préside.
 Art. 9 (8)
 Le Conseil d'Etat est chargé d'élaborer les règlements nécessaires à l'application de la présente loi.
 
@@ -85,6 +85,7 @@ Entrée en vigueur
 17.11.2006
 02.07.2010
 02.07.2010
+01.01.2011
 
 10.04.1929
 21.06.1971
@@ -94,6 +95,7 @@ Entrée en vigueur
 27.01.2007
 31.08.2010
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n. : 3bis
@@ -104,3 +106,4 @@ Modifications :
 6. n.t. : 6
 7. n.t. : 1, 4 phr. 1, 5, 7
 8. n. : 9; n.t. : 8
+9. n.t. : rectification selon 7C/1, B 2 05 (8/2, 8/3)
