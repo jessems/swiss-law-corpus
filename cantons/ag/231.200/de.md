@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "231.200"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2010-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.200/versions/562/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.200/versions/954/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/95"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EG SchKG)
 
-Vom 22.02.2005 (Stand 01.03.2010)
+Vom 22.02.2005 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -156,31 +156,11 @@ beschliesst:
 
 ###### § 20 1. Gerichtspräsidentin oder Gerichtspräsident
 
-<sup>1</sup> Die Präsidentin oder der Präsident des Bezirksgerichts entscheidet über:
-
-- a) Zulassung des nachträglichen Rechtsvorschlags (Art. 77 SchKG),
-- b) Erteilung der Rechtsöffnung (Art. 80–84 und 279 Abs. 2 SchKG),
-- c) Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG),
-- d) Aufnahme des Güterverzeichnisses und Anordnung vorsorglicher Massnahmen (Art. 162 und 170 SchKG),
-- e) Konkursbegehren nach durchgeführter ordentlicher Betreibung (Art. 166 SchKG),
-- f) Zulassung des Rechtsvorschlags bei der Wechselbetreibung (Art. 181–184 SchKG),
-- g) Konkursbegehren nach durchgeführter Wechselbetreibung (Art. 188 und 189 SchKG),
-- h) Konkursbegehren ohne vorgängige Betreibung (Art. 190–192 und 309 SchKG),
-- i) Anordnung der konkursamtlichen Liquidation einer ausgeschlagenen oder überschuldeten Erbschaft (Art. 193 SchKG),
-- k) Widerruf des Konkurses (Art. 195 und 332 Abs. 3 SchKG),
-- l) Einstellung der konkursamtlichen Liquidation einer ausgeschlagenen Erbschaft (Art. 196 SchKG),
-- m) Einstellung des Konkursverfahrens (Art. 230 SchKG),
-- n) Anordnung des summarischen Konkursverfahrens (Art. 231 SchKG),
-- o) die Frage, ob eine Schuldnerin oder ein Schuldner wieder zu Vermögen gekommen sei (Art. 265a Abs. 1–3 SchKG),
-- p) Schluss des Konkursverfahrens (Art. 268 SchKG),
-- q) Bewilligung von Arresten (Art. 271–277 SchKG),
-- r) Arresteinsprache (Art. 278 SchKG).
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Gerichtspräsidentin oder der Gerichtspräsident ist Nachlassrichterin beziehungsweise Nachlassrichter (Art. 293–350 SchKG) erster Instanz.
 
-###### § 21 2. Obergericht
-
-<sup>1</sup> Die Entscheide der Gerichtspräsidentin oder des Gerichtspräsidenten und des Bezirksgerichts sind an das Obergericht weiterziehbar, mit Ausnahme der Fälle gemäss § 20 Abs. 1 lit. d, g, l, m, n und p.
+###### § 21 \* …
 
 ## 2.5. Verfahren
 
@@ -192,9 +172,9 @@ beschliesst:
 
 ###### § 23 2. Gerichtsverfahren
 
-<sup>1</sup> Die in § 20 Abs. 1 und 2 genannten betreibungsrechtlichen Streitigkeiten werden im summarischen Verfahren erledigt.
+<sup>1</sup> Das Verfahren richtet sich bei zivilrechtlichen Streitigkeiten aus dem Betreibungs- und Konkursrecht nach den Vorschriften des Zivilprozessrechts. \*
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren bei zivilrechtlichen Streitigkeiten aus dem Betreibungs- und Konkursrecht nach den Vorschriften der Zivilprozessordnung.
+<sup>2</sup> … \*
 
 ## 2.6. Haftung und Rückgriff
 
@@ -254,7 +234,7 @@ beschliesst:
 
 <sup>3</sup> Das Einführungsgesetz zum Schweizerischen Obligationenrecht (EG OR) vom 27. Dezember 1911[^6] wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*
+*Text im betreffenden Erlass eingefügt.* \*
 
 ###### § 31 3. Inkrafttreten
 
@@ -287,6 +267,11 @@ Dr. Grünenfelder
 | 22.02.2005 | 01.01.2006 | Erlass | Erstfassung | 2005 S. 554 |
 | 04.12.2007 | 01.01.2009 | § 8 Abs. 3 | aufgehoben | 2008 S. 361 |
 | 24.03.2009 | 01.03.2010 | § 24 | aufgehoben | 2010 S. 17 |
+| 23.03.2010 | 01.01.2011 | § 20 Abs. 1 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 21 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 23 Abs. 1 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 23 Abs. 2 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 30 Abs. 3 | geändert | 2010/5-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -294,7 +279,12 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 22.02.2005 | 01.01.2006 | Erstfassung | 2005 S. 554 |
 | § 8 Abs. 3 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 361 |
+| § 20 Abs. 1 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 21 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 23 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 23 Abs. 2 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 24 | 24.03.2009 | 01.03.2010 | aufgehoben | 2010 S. 17 |
+| § 30 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 
 [^1]: SR 281.1
 [^2]: SR 952.0
