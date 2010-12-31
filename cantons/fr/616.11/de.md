@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23003/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -110,7 +110,7 @@ für den Familienunterhalt beurteilt. Rechnung getragen wird auch dem
 nutzbaren Ressourcen- und Sparpotenzial.
 3 Die
 Finanzkraft der Gemeinden bestimmt sich nach ihrem
-Finanzkraftindex oder ihrer Klassifizierung.
+Steuerpotenzialindex.
 4 Die Finanzkraft der übrigen juristischen Personen wird vor allem anhand
 der Betriebs- und der Bestandesrechnung beurteilt. Rechnung getragen
 wird auch dem nutzbaren Ressourcen- und Sparpotenzial.
@@ -134,9 +134,9 @@ ausgerichteter
 Subventionen;
 d) der Entnahmen aus von Dritten finanzierten Fonds, sofern mit diesen
 Entnahmen Subventionen für Funktionsaufgaben finanziert werden.
-2 Sie ergeben sich aus der Summe der Beträge in den Positionen 362, 364,
-365 und 366 des Kontenplans des Staates, abzüglich der Budgetpositionen
-entsprechend Absatz 1 Bst. a–d.
+2 Sie ergeben sich aus der Summe der Beträge in den Positionen 3632,
+3634, 3635, 3636 und 3637 des Kontenplans des Staates, abzüglich der
+Budgetpositionen entsprechend Absatz 1 Bst. a–d.
 3…
 4 Das kantonale Steueraufkommen entspricht dem Betrag in der
 Kontenklasse 40 des Kontenplans des Staates.
@@ -278,7 +278,6 @@ Art. 22
 1 Die Finanzdirektion erstellt die vollständige und detaillierte Liste aller im
 
 Rechnungsjahr 1999 ausgezahlten Subventionen.
-
 2 Der Staatsrat bestimmt nach Stellungnahme der Finanzdirektion und der
 
 betroffenen Direktionen, welche Subventionen nicht auf einer genügenden
@@ -323,8 +322,9 @@ Individualbeitrag
 121.1
 
 132.6
-
 141.1.1
+
+210.1
 
 …
 Gesetz vom 22. Juni 2001 über die finanzielle
@@ -334,9 +334,7 @@ Art. 2: Beitrag an die Wahlkampfkosten
 Grossratsgesetz vom 6. September 2006
 Art. 26 Abs. 4 und 169 sowie Buchstabe C des
 Anhangs: Beitrag an die Deckung der Sekretariatsund Betriebskosten der Fraktionen
-Gesetz vom 27. November 1973 über die
-Jugendstrafrechtspflege
-Art. 80 Abs. 2: Kostgelder jugendlicher Straftäter
+…
 Dekret vom 11. November 1999 über die Förderung
 der Gemeindezusammenschlüsse
 Art.
@@ -346,20 +344,19 @@ zur
 Förderung
 der
 Gemeindezusammenschlüsse
+Einführungsgesetz vom 22. November 1911 zum
+Schweizerischen Zivilgesetzbuch für den Kanton
+Freiburg
 
 FH
 
 A
-
-IB
 
 FH
 
 7
 
 Subventionsreglement
-
-210.1
 
 32.4
 
@@ -372,9 +369,6 @@ Subventionsreglement
 414.5
 420.1
 
-Einführungsgesetz vom 22. November 1911 zum
-Schweizerischen Zivilgesetzbuch für den Kanton
-Freiburg
 Art. 55: Subventionen an die Ehe- und
 Familienberatungsstellen
 Art. 86 Abs. 3: Subventionen für die Aufsicht über die
@@ -422,6 +416,8 @@ Art. 66 Abs. 1: Beiträge des Staates für die
 Verwaltung, den Unterhalt und den Betrieb der
 Infrastrukturen für die betrieblich organisierte
 Weiterbildung
+Art. 67 Abs. 1: Beitrag des Staates für den Erwerb und
+den Bau neuer Infrastrukturen
 
 616.11
 
@@ -438,6 +434,7 @@ A
 
 FH
 
+A
 A
 
 8
@@ -456,8 +453,6 @@ Subventionsreglement
 
 482.1
 
-Art. 67 Abs. 1: Beitrag des Staates für den Erwerb und
-den Bau neuer Infrastrukturen
 Art. 71 Abs. 1: Beiträge für die überbetrieblichen
 Kurse, die berufliche Weiter- und Fortbildung
 Gesetz vom 28. November 1990 über die Stipendien
@@ -491,9 +486,13 @@ Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Erhaltung geschützter Kulturgüter
 Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Restauration geschützter Kulturgüter
+Art. 33 Bst. d: Beteiligung des Staates an der
+Finanzierung der Einrichtung und des Baus von
+Schutzräumen, die für geschützte Kulturgüter
+bestimmt sind
 
 616.11
-A
+
 FH
 
 IB
@@ -511,6 +510,7 @@ FH
 A
 FH
 
+A
 9
 
 Subventionsreglement
@@ -530,10 +530,6 @@ Subventionsreglement
 
 780.1
 
-Art. 33 Bst. d: Beteiligung des Staates an der
-Finanzierung der Einrichtung und des Baus von
-Schutzräumen, die für geschützte Kulturgüter
-bestimmt sind
 Art.
 42:
 Subventionen
@@ -570,10 +566,18 @@ Art. 35 Bst. a: Beiträge für die Untersuchungen, die
 für die Erstellung der Rahmenentwürfe und die
 Verwirklichung der Investitionen im Verkehrsbereich
 notwendig sind
+Art.
+36:
+Beiträge
+für
+Investitionen
+der
+Transportunternehmen des Regionalverkehrs
+Art. 37: Beiträge für die von regionalen
+Verkehrsverbunden vorgesehenen Investitionen
 
 616.11
 
-A
 FH
 
 FH
@@ -590,6 +594,8 @@ A
 FH
 FH
 
+FH
+FH
 FH
 10
 
@@ -604,15 +610,6 @@ Subventionsreglement
 822.0.1
 823.1
 
-Art.
-36:
-Beiträge
-für
-Investitionen
-der
-Transportunternehmen des Regionalverkehrs
-Art. 37: Beiträge für die von regionalen
-Verkehrsverbunden vorgesehenen Investitionen
 Art. 39 und 40 Abs. 1: Betriebsbeiträge an
 Transportunternehmen des Regionalverkehrs
 Art.
@@ -657,23 +654,29 @@ Gesundheitssektor
 …
 Gesetz vom 8. September 2005 über die Hilfe und
 Pflege zu Hause (HPflG)
+Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
+Hause
+Art. 17: Subventionen für weitere Massnahmen für
+den Verbleib zu Hause
 
 616.11
-FH
-FH
-A
-
-FH
-FH
-FH
-
-A
-A
 
 A
 
 FH
+FH
+FH
 
+A
+A
+
+A
+
+FH
+
+FH
+
+A
 FH
 
 11
@@ -691,10 +694,8 @@ Subventionsreglement
 
 835.5
 
-Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
-Hause
-Art. 17: Subventionen für weitere Massnahmen für
-den Verbleib zu Hause
+836.1
+
 Sozialhilfegesetz vom 14. November 1991
 Art. 32: Sozialhilfebeiträge an die Gemeinden für
 Personen mit Wohnsitz im Kanton
@@ -732,10 +733,13 @@ Subventionen
 an
 die
 Jugendorganisationen
+Art. 27 Abs. 1: Finanzielle Unterstützung von
+Massnahmen der sozialpädagogischen Betreuung im
+Familienumfeld
+Gesetz vom 26. September 1990 über die
+Familienzulagen
 
 616.11
-A
-FH
 
 A
 A
@@ -749,14 +753,14 @@ IB
 FH
 
 A
+
+FH
 
 FH
 
 12
 
 Subventionsreglement
-
-836.1
 
 836.3
 
@@ -772,11 +776,6 @@ Subventionsreglement
 
 900.1
 
-Art. 27 Abs. 1: Finanzielle Unterstützung von
-Massnahmen der sozialpädagogischen Betreuung im
-Familienumfeld
-Gesetz vom 26. September 1990 über die
-Familienzulagen
 Art. 24 Abs. 1: Familienzulagen zugunsten der
 nichterwerbstätigen Personen in bescheidenen
 Verhältnissen
@@ -822,33 +821,35 @@ zur
 Sozialwohnbauförderung
 Gesetz vom 3. Oktober 1996 über die
 Wirtschaftsförderung (WFG)
-
-616.11
-
-FH
-
-IB
-
-IB
-
-IB
-
-IB
-
-FH
-
-FH
-
-13
-
-Subventionsreglement
-
 Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
 Gründung, die Ansiedlung und die Erweiterung von
 Unternehmen und für die Innovationsförderung
 Art. 9 Abs. 1: Verbürgung von Investitionskrediten
 Art. 14 Abs. 1: Investitionshilfe zur Verbesserung der
 regionalen Attraktivität
+
+616.11
+
+IB
+
+IB
+
+IB
+
+IB
+
+FH
+
+FH
+
+FH
+FH
+FH
+
+13
+
+Subventionsreglement
+
 Art. 15 Abs. 2: Beiträge für den Erwerb und die
 Erschliessung von Grundstücken, für den Erwerb, den
 Bau und die Bereitstellung von Gebäuden
@@ -888,12 +889,21 @@ Art. 14 Abs. 1: Beiträge an die Infrastruktur-,
 Betriebs- und Entsorgungskosten tierischer Abfälle
 914.20.1 Gesetz vom 13. Februar 2003 über die
 Nutztierversicherung (NTVG)
+Art. 21 Abs. 2: Beteiligung des Staats an den Kosten
+der Tierseuchenbekämpfung und der ausgerichteten
+Entschädigungen sowie an den Verwaltungskosten der
+Sanima
+917.1
+Gesetz
+vom
+30.
+Mai
+1990
+über
+die
+Bodenverbesserungen
 
 616.11
-
-FH
-FH
-FH
 
 FH
 FH
@@ -911,30 +921,20 @@ FH
 
 A
 
+A
+
 14
 
 Subventionsreglement
-
-917.1
 
 921.1
 
 923.1
 
+940.2
+
 951.1
 
-Art. 21 Abs. 2: Beteiligung des Staats an den Kosten
-der Tierseuchenbekämpfung und der ausgerichteten
-Entschädigungen sowie an den Verwaltungskosten der
-Sanima
-Gesetz
-vom
-30.
-Mai
-1990
-über
-die
-Bodenverbesserungen
 Art. 179 Abs. 1: Ordentliche Subventionen für
 freiwillige Bodenverbesserungen
 Art. 179 Abs. 1: Ordentliche Subventionen für
@@ -957,6 +957,11 @@ und die Waldverbesserungen
 Gesetz vom 15. Mai 1979 über die Fischerei
 Art. 41 Bst. d: Finanzielle Massnahmen zur Förderung
 des Absatzes inländischer Fische
+Gesetz vom 17. März 2010 über die Ausübung der
+Prostitution
+Art. 15 und Art. 16: Subventionen für Institutionen,
+die Prostituierten Hilfe leisten, und Projekte mit
+diesem Zweck
 Gesetz vom 13. Oktober 2005 über den Tourismus
 (TG)
 Art. 9 Bst. a: Jährlicher Beitrag des Kantons an den
@@ -968,14 +973,14 @@ Tourismusförderungsfonds
 
 616.11
 
-A
-
 FH
 A
 A
 FH
 
 A
+FH
+
 FH
 
 FH

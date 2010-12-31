@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23003/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23004/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -102,7 +102,7 @@ principalement sur la base de leur revenu, de leur fortune et de leurs
 charges, notamment familiales. Il est tenu compte également du potentiel
 de ressources et d’économies exploitables.
 3 S’agissant des communes, la capacité financière se détermine par leur
-indice de capacité financière ou par leur classification.
+indice du potentiel fiscal.
 4 La capacité financière des autres personnes morales est appréciée
 principalement sur la base du compte d’exploitation et du bilan. Il est tenu
 compte également du potentiel de ressources et d’économies exploitables.
@@ -123,9 +123,9 @@ subventions ;
 c) des restitutions et récupérations de subventions versées ;
 d) des prélèvements sur des fonds financés par des tiers, dans la mesure
 où ces prélèvements financent des subventions de fonctionnement.
-2 Elles s’obtiennent par l’addition des montants figurant aux positions 362,
-364, 365 et 366 du plan comptable de l’Etat, déduction faite des positions
-budgétaires correspondant à l’alinéa 1 let. a à d.
+2 Elles s’obtiennent par l’addition des montants figurant aux positions
+3632, 3634, 3635, 3636 et 3637 du plan comptable de l’Etat, déduction
+faite des positions budgétaires correspondant à l’alinéa 1 let. a à d.
 3…
 4 Le produit de la fiscalité cantonale correspond au montant figurant sous
 
@@ -290,10 +290,11 @@ contribution individuelle
 121.1
 
 132.6
-
 141.1.1
 
 210.1
+
+32.4
 
 …
 Loi du 22 juin 2001 sur la participation de l’Etat aux
@@ -304,9 +305,7 @@ Art. 26 al. 4 et 169 ainsi que la lettre C de son
 annexe : contribution à la couverture des frais de
 secrétariat et de fonctionnement des groupes
 parlementaires
-Loi du 27 novembre 1973 sur la juridiction pénale des
-mineurs
-Art. 80 al. 2 : pensions de jeunes délinquants
+…
 Décret du 11 novembre 1999 relatif à
 l’encouragement aux fusions de communes
 Art. 3 : aides financières d’encouragement aux fusions
@@ -317,12 +316,12 @@ Art. 55 : subventions aux offices de consultation
 conjugale ou familiale
 Art. 86 al. 3 : subventions pour la surveillance des
 placements d’enfants
+Loi du 8 octobre 1992 d’application de la législation
+fédérale sur l’aide aux victimes d’infractions
 
 AF
 
 I
-
-CI
 
 AF
 
@@ -332,8 +331,6 @@ I
 7
 
 Subventions – R
-
-32.4
 
 411.0.1
 
@@ -346,8 +343,6 @@ Subventions – R
 
 44.1
 
-Loi du 8 octobre 1992 d’application de la législation
-fédérale sur l’aide aux victimes d’infractions
 Art. 6 al. 1 et 2 : prise en charge des frais des
 institutions d’aide aux victimes d’infractions
 Loi du 23 mai 1985 sur l’école enfantine, l’école
@@ -382,6 +377,8 @@ interentreprises, la formation continue et le
 perfectionnement professionnel
 Loi du 28 novembre 1990 sur les bourses et prêts de
 formation
+Art. 1 : bourses et prêts personnels pour les frais de
+formation
 
 616.11
 
@@ -400,6 +397,8 @@ I
 
 AF
 
+CI
+
 8
 
 Subventions – R
@@ -416,8 +415,6 @@ Subventions – R
 
 482.43
 
-Art. 1 : bourses et prêts personnels pour les frais de
-formation
 Loi du 21 novembre 1997 sur la formation des adultes
 (LFAd)
 Art. 6 al. 1 et art. 7 al. 1 : subventions pour la
@@ -454,9 +451,10 @@ Art. 42 : subventions pour les fouilles archéologiques
 effectuées par des tiers
 Arrêté du 10 avril 1990 relatif à la conservation du
 patrimoine architectural alpestre
+Art. 8 : subventions de l’Etat pour les frais de
+conservation des chalets d’alpage protégés
 
 616.11
-CI
 
 AF
 
@@ -472,6 +470,8 @@ I
 AF
 
 I
+AF
+
 AF
 
 9
@@ -491,8 +491,6 @@ Subventions – R
 
 780.1
 
-Art. 8 : subventions de l’Etat pour les frais de
-conservation des chalets d’alpage protégés
 Loi du 31 décembre 1913 sur la subvention des
 exercices de tir
 Art. 1 : subventions pour les exercices de tir
@@ -525,9 +523,11 @@ trafic régional
 Art. 37 : contributions financières pour les
 investissements prévus par les communautés
 régionales de transports
+Art. 39 et art. 40 al. 1 : contributions financières pour
+les frais d’exploitation des entreprises de transport
+assurant le trafic régional
 
 616.11
-AF
 
 AF
 
@@ -546,6 +546,8 @@ AF
 AF
 
 AF
+
+I
 
 10
 
@@ -560,9 +562,8 @@ Subventions – R
 822.0.1
 823.1
 
-Art. 39 et art. 40 al. 1 : contributions financières pour
-les frais d’exploitation des entreprises de transport
-assurant le trafic régional
+831.0.1
+
 Art. 41 al. 1 : contributions financières pour les frais
 d’exploitation des entreprises de transport mandatées
 par une communauté régionale
@@ -597,11 +598,12 @@ Loi du 8 septembre 2005 sur l’aide et les soins à
 domicile (LASD)
 Art. 16 al. 2 : subventions pour l’aide et les soins à
 domicile
+Art. 17 : subventions pour d’autres mesures de
+maintien à domicile
+Loi du 14 novembre 1991 sur l’aide sociale
 
 616.11
 
-I
-
 AF
 AF
 
@@ -618,12 +620,11 @@ AF
 AF
 
 I
+AF
 
 11
 
 Subventions – R
-
-831.0.1
 
 834.1.2
 
@@ -634,9 +635,8 @@ Subventions – R
 
 835.5
 
-Art. 17 : subventions pour d’autres mesures de
-maintien à domicile
-Loi du 14 novembre 1991 sur l’aide sociale
+836.1
+
 Art. 32 : subventions aux communes pour l’aide
 sociale des personnes domiciliées dans le canton
 Art. 32a let. a et b : subventions aux communes pour
@@ -667,9 +667,12 @@ Art. 11 let. e : subventions aux organisations de
 jeunesse
 Art. 27 al. 1 : soutien financier pour des mesures
 d’action socio-éducative dans le milieu familial
+Loi du 26 septembre 1990 sur les allocations
+familiales
+Art. 24 al. 1 : allocations familiales en faveur des
+personnes sans activité lucrative de condition modeste
 
 616.11
-AF
 
 I
 I
@@ -686,12 +689,12 @@ I
 
 AF
 AF
+
+CI
 
 12
 
 Subventions – R
-
-836.1
 
 836.3
 
@@ -707,10 +710,6 @@ Subventions – R
 
 900.1
 
-Loi du 26 septembre 1990 sur les allocations
-familiales
-Art. 24 al. 1 : allocations familiales en faveur des
-personnes sans activité lucrative de condition modeste
 Loi du 6 juin 1991 sur les allocations de maternité
 Art. 16 : allocations de maternité en faveur des
 femmes dans une situation économique modeste
@@ -743,6 +742,11 @@ création, l’implantation et l’extension d’entreprises et
 pour l’innovation
 Art. 9 al. 1 : cautionnements pour des crédits
 d’investissement
+Art. 14 al. 1 : aide aux investissements propres à
+renforcer l’attractivité régionale
+Art. 15 al. 2 : contributions pour l’acquisition et
+l’équipement de terrains, pour l’acquisition, la
+construction et la mise à disposition de bâtiments
 
 616.11
 
@@ -752,24 +756,19 @@ CI
 
 CI
 
-CI
-
 AF
 
 AF
 
 AF
 AF
+AF
 
+AF
 13
 
 Subventions – R
 
-Art. 14 al. 1 : aide aux investissements propres à
-renforcer l’attractivité régionale
-Art. 15 al. 2 : contributions pour l’acquisition et
-l’équipement de terrains, pour l’acquisition, la
-construction et la mise à disposition de bâtiments
 Art. 16 : subventions aux associations de
 développement régional dans les régions de plaine
 Art. 19b al. 2 : contributions financières en faveur
@@ -805,11 +804,13 @@ contre les épizooties et aux indemnités versées ainsi
 qu’aux frais administratifs de Sanima
 917.1
 Loi du 30 mai 1990 sur les améliorations foncières
+Art. 179 al. 1 : subventions ordinaires pour les
+améliorations foncières librement décidées
+Art. 179 al. 1 : subventions ordinaires pour les
+améliorations foncières imposées
 
 616.11
-AF
 
-AF
 AF
 
 AF
@@ -825,6 +826,9 @@ AF
 
 I
 
+I
+
+AF
 I
 
 14
@@ -835,12 +839,10 @@ Subventions – R
 
 923.1
 
+940.2
+
 951.1
 
-Art. 179 al. 1 : subventions ordinaires pour les
-améliorations foncières librement décidées
-Art. 179 al. 1 : subventions ordinaires pour les
-améliorations foncières imposées
 Art. 179 al. 1 : subventions pour les ouvrages servant
 au stockage des engrais de ferme
 Art. 188 : subventions par le Fonds des améliorations
@@ -859,6 +861,10 @@ améliorations forestières
 Loi du 15 mai 1979 sur la pêche
 Art. 41 let. d : mesures financières en vue
 d’encourager l’écoulement du poisson indigène
+Loi du 17 mars 2010 sur l’exercice de la prostitution
+Art. 15 et art. 16 : subventions pour les institutions et
+projets de soutien des personnes exerçant la
+prostitution
 Loi du 13 octobre 2005 sur le tourisme (LT)
 Art. 9 let. a : contribution annuelle de l’Etat à l’Union
 fribourgeoise du tourisme (UFT)
@@ -868,12 +874,13 @@ Art. 48 al. 1 : contribution annuelle de l’Etat au Fonds
 d’équipement touristique
 
 616.11
-AF
-I
+
 I
 AF
 
 I
+AF
+
 AF
 
 AF
