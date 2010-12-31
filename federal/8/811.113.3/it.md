@@ -4,8 +4,8 @@ sr: "811.113.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/832"
 title: "Ordinanza del 26 novembre 2008 concernente gli esami federali per le professioni mediche (Ordinanza sugli esami LPMed)"
 lang: "it"
-version: "2010-12-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20101231/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-832-20101231-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-832-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
