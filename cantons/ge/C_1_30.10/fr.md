@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30.10"
 title: "Règlement sur le rectorat de l'Université de Genève"
 lang: "fr"
-version: "2009-07-30"
-source: "https://www.lexfind.ch/tolv/179440/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31815"
 format: "pdf"
 ---
@@ -84,7 +84,7 @@ d) la disparition durable d’un motif de nomination.
 5 Le délai de révocation est de 3 mois pour la fin d’un mois. Toutefois, lorsque l’intérêt public au bon fonctionnement de l’université l’exige, l’autorité compétente peut prendre des
 mesures provisoires et suspendre le membre du rectorat de l’exercice de ses fonctions avec effet immédiat.
 Art. 14 Procédure
-1 Les décisions prises en application du présent règlement peuvent faire l’objet d’un recours au Tribunal administratif.
+1 Les décisions prises en application du présent règlement peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (2).
 2 La loi sur la procédure administrative, du 12 septembre 1985, est applicable pour le surplus.
 Art. 15 Clause abrogatoire
 Sont abrogés :
@@ -115,8 +115,11 @@ Entrée en vigueur
 17.03.2009
 
 22.07.2009
+01.01.2011
 
 30.07.2009
+01.01.2011
 
-Modification :
+Modifications :
 1. n.t. : 17
+2. n.t. : rectification selon 7C/1, B 2 05 (14/1)
