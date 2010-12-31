@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/36121/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/36122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Geltungsbereich
 der Kantonspolizei.
 2
 Die polizeiliche Tätigkeit im Rahmen der Strafverfolgung richtet sich nach
-den Vorschriften der Strafprozessordnung1).
+den Vorschriften der Strafprozessordnung.
 
 Art. 2
 Aufgaben
@@ -47,9 +47,8 @@ deren Bestand glaubhaft gemacht wird, wenn gerichtlicher Schutz nicht
 rechtzeitig zu erlangen ist und wenn ohne polizeiliche Hilfe die Ausübung
 des Rechts vereitelt oder wesentlich erschwert werden könnte.
 3 Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes richtet sich nach Bundesrecht. Der Regierungsrat regelt die organisatorischen Einzelheiten in der Verordnung.
-1) GS III F/1
 
-1. 7. 2007– 32
+1. 7. 2010 – 35
 
 1
 
@@ -60,11 +59,11 @@ Polizeigesetz
 Art. 3
 Vollzugshilfe
 1 Die Kantonspolizei leistet anderen Behörden und Verwaltungsstellen auf
+
 Ersuchen hin Vollzugshilfe, soweit die polizeiliche Mithilfe gesetzlich vorgesehen oder zur Durchsetzung der Rechtsordnung erforderlich ist.
 2 Gesuche sind schriftlich zu stellen. In dringenden Fällen kann das Gesuch
 mündlich gestellt werden. Es ist jedoch unverzüglich schriftlich zu bestätigen.
 3 Die Rechtmässigkeit der Massnahmen, für die Vollzugshilfe geleistet werden soll, richtet sich nach dem Recht der ersuchenden Behörde, die Durchführung der Massnahme nach dem für die Kantonspolizei geltenden Recht.
-
 Art. 4
 Information der Öffentlichkeit
 Die Kantonspolizei informiert die Öffentlichkeit über Ereignisse, die von
@@ -73,7 +72,6 @@ besonderen Bestimmungen entgegenstehen.
 Art. 5
 Zusammenarbeit
 1
-
 Die Kantonspolizei arbeitet mit den Polizei- und Sicherheitsbehörden der
 Kantone, des Bundes und des Auslands unmittelbar zusammen.
 2 Die Genehmigung von mit dem Bund, den Kantonen oder dem Ausland
@@ -187,16 +185,19 @@ Polizeigesetz
 V A/11/1
 
 2 Erkennungsdienstliche Massnahmen umfassen insbesondere die Abnahme
+
 von Finger- und Handflächenabdrücken, die Feststellung äusserer körperlicher Merkmale, Messungen, fotografische Aufnahmen, Handschriften- und
 Stimmproben sowie DNA-Proben nach den Vorschriften des Bundes.
-
 Art. 14
 Befragung, Vorladung, Vorführung
-1 Die Kantonspolizei darf Personen im Rahmen der polizeilichen Aufgabenerfüllung befragen. Sie hat die Personen über den Grund dieser Massnahme
+1
+Die Kantonspolizei darf Personen im Rahmen der polizeilichen Aufgabenerfüllung befragen. Sie hat die Personen über den Grund dieser Massnahme
 in Kenntnis zu setzen und sie über ihre Rechte zu belehren.
-2 Sie darf eine Person unter Hinweis auf den Gegenstand für Identitätsfeststellungen, erkennungsdienstliche Massnahmen und Befragungen
+2
+Sie darf eine Person unter Hinweis auf den Gegenstand für Identitätsfeststellungen, erkennungsdienstliche Massnahmen und Befragungen
 schriftlich oder mündlich vorladen.
-3 Leistet eine Person einer polizeilichen Vorladung ohne hinreichenden
+3
+Leistet eine Person einer polizeilichen Vorladung ohne hinreichenden
 Grund nicht Folge oder ist ernsthaft zu befürchten, sie werde nicht
 erscheinen, darf die Kantonspolizei sie vorführen. Auf die Möglichkeit der
 Vorführung ist, sofern keine besonderen Umstände vorliegen, vorgängig
@@ -212,7 +213,7 @@ c. sie oder eine Ansammlung von Personen, der sie angehört, Einsatzkräfte
 wie Polizei, Feuerwehr oder Rettungsdienste bei der Aufgabenerfüllung
 behindert oder gefährdet;
 d. sie selber ernsthaft und unmittelbar gefährdet ist.
-Art. 16
+Art. 16*
 Wegweisung und Zutrittsverbot bei häuslicher Gewalt
 1
 Die Kantonspolizei darf eine Person, zum Schutz von anderen Personen
@@ -223,7 +224,7 @@ Zutritt verbieten.
 notwendigen Gegenstände des persönlichen Bedarfs mitzunehmen, nimmt
 die Polizei ihr nötigenfalls die Haus- bzw. Wohnungsschlüssel oder dergleichen ab. Die weggewiesene Person hat der Polizei eine Zustelladresse
 anzugeben.
-1. 7. 2007– 32
+1. 7. 2010 – 35
 
 5
 
@@ -231,19 +232,61 @@ V A/11/1
 
 Polizeigesetz
 
-3 Die Polizei informiert die weggewiesene Person über den räumlichen
+3 Die
+
+Polizei informiert die weggewiesene Person über den räumlichen
 Bereich, auf welchen sich Wegweisung und Zutrittsverbot beziehen und
 über die Folgen der Missachtung der Wegweisung und des Zutrittsverbotes
 gemäss Artikel 292 Strafgesetzbuch. Des Weiteren hat die Polizei die
 gefährdete Person über den unmittelbaren Fortgang des Verfahrens und
 über geeignete Beratungsstellen aufzuklären.
 4
-Die Regelung des übrigen Verfahrens in Fällen häuslicher Gewalt richtet
-sich nach den Artikeln 57b und 57 c Strafprozessordnung.
+. . . . . .**
+Art. 16 a
+Verfahren in Fällen häuslicher Gewalt
+1
+Jede weggewiesene Person ist innert fünf Tagen nach der polizeilichen
+Wegweisung vom Zwangsmassnahmengericht einzuvernehmen, welches
+bis zum Ablauf dieser Frist über Aufhebung, Abänderung oder Verlängerung
+der Wegweisungsmassnahmen zu entscheiden hat. Die Wegweisung kann
+höchstens um zehn Tage verlängert werden.
+2
+Das Zwangsmassnahmengericht erlässt unter Hinweis auf die Straffolgen
+nach Artikel 292 StGB einen schriftlich begründeten Entscheid und informiert die weggewiesene Person über geeignete Beratungs- und Therapieangebote. Erscheint diese nicht zur Einvernahme, ist aufgrund der Aktenlage zu entscheiden. Fallen Vormundschaftsmassnahmen in Betracht, bringt
+das Zwangsmassnahmengericht die Wegweisung der zuständigen Vormundschaftsbehörde unverzüglich zur Kenntnis.
+3
+Das Zwangsmassnahmengericht informiert die gefährdete Person und die
+Kantonspolizei umgehend über den Inhalt und die Dauer der Wegweisungsverfügung, über die Folgen von deren Missachtung durch die weggewiesene Person, über geeignete Beratungsstellen und über die rechtlichen
+Möglichkeiten, insbesondere über die Möglichkeit der Anrufung des Zivilrichters.
+4
+Einer allfälligen Beschwerde gegen die Entscheidung des Zwangsmassnahmengerichts betreffend die Wegweisungsmassnahmen kommt keine
+aufschiebende Wirkung zu.
 
+Art. 16 b
+Verlängerung der Wegweisung und des Zutrittsverbotes bei häuslicher
+Gewalt
+1
+
+Ersucht die gefährdete Person vor Ablauf der vom Zwangsmassnahmengericht angesetzten Wegweisungsdauer, längstens jedoch innert fünf Tagen
+nach Zustellung der Wegweisungsverfügung des Zwangsmassnahmengerichts, auf dem zivilrechtlichen Weg um Anordnung von Schutzmassnahmen nach den Artikeln 28 ff., 137 oder 175 ff. ZGB, verlängern sich die Wegweisung und das Zutrittsverbot bis zum zivilrichterlichen Entscheid, längstens jedoch um zehn Tage.
+** Aufgehoben LG 2. Mai 2010 per 1. Januar 2011
+
+6
+
+Polizeigesetz
+
+V A/11/1
+
+2 Der Zivilrichter teilt den Betroffenen, dem Zwangsmassnahmengericht und
+
+der Kantonspolizei unverzüglich den Eingang des Gesuches und die Verlängerung der Wegweisung mit.
+Art. 16 c
+Anwendbares Verfahrensrecht
+Für das Verfahren bei der Wegweisung kommen im Übrigen die Bestimmungen der StPO sinngemäss zur Anwendung.
 Art. 17
 Polizeigewahrsam
-1 Die Kantonspolizei darf eine Person vorübergehend in polizeilichen
+1
+Die Kantonspolizei darf eine Person vorübergehend in polizeilichen
 Gewahrsam nehmen, wenn
 a. dies zum Schutz dieser oder einer anderen Person gegen eine Gefahr für
 die physische, psychische oder sexuelle Unversehrtheit sowie für die
@@ -264,7 +307,9 @@ Gewahrsam gehalten werden, höchstens jedoch 24 Stunden.
 
 Art. 18
 Ausschreibung
-1 Die Kantonspolizei darf eine Person, deren Aufenthaltsort unbekannt ist,
+1
+
+Die Kantonspolizei darf eine Person, deren Aufenthaltsort unbekannt ist,
 ausschreiben, wenn
 a. die Voraussetzungen für eine Vor- oder Zuführung oder den polizeilichen
 Gewahrsam gegeben sind;
@@ -274,13 +319,15 @@ c. sie vermisst wird;
 d. begründeter Verdacht besteht, sie werde ein schweres Verbrechen
 begehen oder bereite ein solches vor;
 e. ihr amtliche Dokumente polizeilich zugestellt werden müssen.
-2 Die Art der Ausschreibung richtet sich nach den konkreten Bedürfnissen.
+2
+Die Art der Ausschreibung richtet sich nach den konkreten Bedürfnissen.
+1. 7. 2010 – 35
 
-6
-
-Polizeigesetz
+7
 
 V A/11/1
+
+Polizeigesetz
 
 Art. 19
 Zuführung unmündiger, entmündigter, eingewiesener Personen
@@ -319,17 +366,16 @@ d. der Verdacht besteht, dass sich in ihnen Tiere oder Gegenstände befinden, di
 e. dies zur Ermittlung der Berechtigung an Tieren, Fahrzeugen oder anderen
 Gegenständen erforderlich ist.
 2 Die Massnahme wird wenn möglich in Gegenwart einer Person durchgeführt, die die Sachherrschaft ausübt.
-1. 7. 2007– 32
-
-7
-
-V A/11/1
+8
 
 Polizeigesetz
 
-3 Erfolgt die Massnahme in Abwesenheit einer solchen Person, wird ein
-Protokoll erstellt.
+V A/11/1
 
+3 Erfolgt
+
+die Massnahme in Abwesenheit einer solchen Person, wird ein
+Protokoll erstellt.
 Art. 22
 Betreten von nicht öffentlichen Grundstücken
 Wenn es zur Erfüllung der polizeilichen Aufgaben notwendig ist, darf die
@@ -351,7 +397,6 @@ Die Massnahme wird wenn möglich in Gegenwart der Person durchgeführt, die die 
 Art. 24
 Sicherstellen von Tieren, Gegenständen
 1 Die Kantonspolizei darf Tiere und Gegenstände sicherstellen,
-
 a. um eine Gefahr für die öffentliche Sicherheit und Ordnung abzuwehren;
 b. um die Person, die das Eigentum oder den rechtmässigen Besitz daran
 hat, vor Verlust oder Beschädigung zu schützen.
@@ -359,21 +404,24 @@ hat, vor Verlust oder Beschädigung zu schützen.
 Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, hat
 die Kantonspolizei das Tier oder den Gegenstand zurückzugeben. Die
 Rückgabe darf von der Zahlung der Kosten abhängig gemacht werden.
-3
-Erheben mehrere Personen Anspruch darauf oder ist die Berechtigung
+3 Erheben mehrere Personen Anspruch darauf oder ist die Berechtigung
 einer Person aus anderen Gründen zweifelhaft, so setzt ihnen die Kantonspolizei Frist zur gerichtlichen Klage an. Nach unbenutztem Ablauf dieser
 Frist gibt sie das Tier oder den Gegenstand der Person zurück, bei welcher
 die Sicherstellung erfolgte.
-4 Kann ein Tier weder zurückgegeben noch anderweitig platziert werden,
+4
+Kann ein Tier weder zurückgegeben noch anderweitig platziert werden,
 entscheidet die Kantonspolizei über das weitere Vorgehen unter Beizug des
 Kantonstierarztes.
 5
 Werden die sichergestellten Gegenstände trotz Aufforderung mit Fristansetzung nicht abgeholt, erhebt darauf niemand Anspruch, sind die Gegenstände schneller Wertverminderung ausgesetzt oder ist ihre Aufbewahrung
-8
 
-Polizeigesetz
+1. 7. 2010 – 35
+
+9
 
 V A/11/1
+
+Polizeigesetz
 
 mit erheblichen Kosten oder Schwierigkeiten verbunden, dürfen sie verwertet oder, wenn eine Verwertung nicht möglich ist, vernichtet werden.
 Art. 25
@@ -414,13 +462,11 @@ Fesselung
 polizeiliche Anordnungen leistet oder die Gefahr droht, dass sie
 a. andere Personen angreift, Tiere verletzt, Gegenstände beschädigt oder
 solche einer Sicherstellung entzieht;
-1. 7. 2007– 32
-
-9
-
-V A/11/1
+10
 
 Polizeigesetz
+
+V A/11/1
 
 b. flieht, andere Personen befreit oder selbst befreit wird;
 c. sich tötet oder verletzt.
@@ -459,16 +505,19 @@ leisten.
 4 Über den Gebrauch der Waffe ist dem Polizeikommando unverzüglich
 Meldung zu erstatten.
 
-10
+1. 7. 2010 – 35
 
-Polizeigesetz
+11
 
 V A/11/1
+
+Polizeigesetz
 
 V. Polizeiliche Daten
 Art. 30
 Grundsatz
 1
+
 Soweit dieses Gesetz und seine Ausführungsbestimmungen nichts
 anderes regeln, gelten die Bestimmungen des Datenschutzgesetzes1).
 2
@@ -477,7 +526,6 @@ Geschäftskontrolle Daten bearbeiten und dazu geeignete Datenbearbeitungssysteme
 3
 Vorbehältlich besonderer Bestimmungen dürfen Personendaten nur solange
 aufbewahrt werden, als dies erforderlich ist.
-
 Art. 31
 Datenweitergabe
 1
@@ -495,7 +543,6 @@ Erfüllung ihrer Aufgaben erforderlichen Personendaten bekannt.
 Art. 32
 Auskunft, Berichtigung
 1
-
 Die betroffene Person hat das Recht auf Auskunft über die Bearbeitung
 ihrer persönlichen Daten.
 2 Die Auskunft darf nur verweigert werden, wenn dies aufgrund eines überwiegenden öffentlichen oder privaten Interesses erforderlich ist und eine
@@ -503,22 +550,22 @@ eingeschränkte Bekanntgabe nicht möglich oder nicht zumutbar ist.
 3
 Die betroffene Person hat das Recht zu verlangen, dass unrichtige Daten
 über die eigene Person berichtigt oder ergänzt werden.
+
 Art. 33
 Einzelheiten
 Der Regierungsrat regelt in der Verordnung2) die Einzelheiten der polizeilichen Datenbearbeitung, insbesondere bezüglich Art, Umfang, Zugriffsberechtigung, Aufbewahrungsdauer und Weitergabe der registrierten Daten
 sowie deren Löschung.
-1) GS I F/1
+1)
 2)
 
+GS I F/1
 GS V A/11/2
 
-1. 7. 2007– 32
-
-11
-
-V A/11/1
+12
 
 Polizeigesetz
+
+V A/11/1
 
 VI. Organisation
 Art. 34
@@ -549,16 +596,19 @@ Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz üb
 Bewilligung zur Kontrolle und Überwachung des ruhenden Verkehrs auf
 ihrem Gemeindegebiet erteilt werden.
 
-1) GS II A/6/1
+1)
 2)
 
+GS II A/6/1
 GS VII D/11/1
 
-12
+1. 7. 2010 – 35
 
-Polizeigesetz
+13
 
 V A/11/1
+
+Polizeigesetz
 
 VIII. Kosten-, Schadenersatz
 Art. 38
@@ -603,18 +653,17 @@ oder die Erfüllung der Aufgabe der Kantonspolizei beeinträchtigen
 könnte.
 2 Wer die Verhaltenspflichten gemäss Absatz 1 verletzt, wird mit Busse
 bestraft.
-1) GS V A/11/3
-2)
+1)
 
-GS II F/2
+GS V A /11/3
 
-3. 5. 2009 – 33
+2) GS II F/2
 
-13
-
-V A/11/1
+14
 
 Polizeigesetz
+
+V A/11/1
 
 Art. 41
 Bewilligung
@@ -646,9 +695,7 @@ Kantonspolizei verpflichtet.
 
 X. Rechtsschutz
 Art. 44 *
-1 Wer
-
-ein schutzwürdiges Interesse hat, kann gegen die Anordnung und
+1 Wer ein schutzwürdiges Interesse hat, kann gegen die Anordnung und
 Durchführung polizeilicher Massnahmen und von polizeilichem Zwang,
 welche Rechte und Pflichten begründen oder aufheben, eine Verfügung
 verlangen, wonach
@@ -658,11 +705,14 @@ c. die Folgen widerrechtlicher Handlungen zu beseitigen seien.
 2
 Gegen Verfügungen der Polizei über Rayonverbote, Meldeauflagen und den
 Polizeigewahrsam gemäss Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen kann binnen zehn Tagen seit deren Mitteilung schriftlich beim Verwaltungsgericht Beschwerde erhoben werden.
-14
 
-Polizeigesetz
+1. 7. 2010 – 35
+
+15
 
 V A/11/1
+
+Polizeigesetz
 
 3 Beschwerden gegen Verfügungen gemäss Absatz 2 kommt aufschiebende
 
@@ -700,10 +750,14 @@ S. 521 Ziff. III
 LG 3. Mai 2009
 (SBE 11. Bd. Heft 2 S. 143)
 Art. 44 Abs. 2 und 3 (n) in Kraft ab 1. Januar 2010
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 6 S. 404)
+Art. 16 Abs. 4 (+), 16 a (n), 16 b (n), 16 c (n) in Kraft ab 1. Januar 2011
+(EG StPO)
+1)
+2)
 
-1) GS III G/1
-2) B des RR vom 29. April 2008
+GS III G/1
+B des RR vom 29. April 2008
 
-1. 7. 2009 – 34
-
-15
+16
