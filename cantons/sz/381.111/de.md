@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "381.111"
 title: "Vollzugsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/82533/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16737"
 format: "pdf-layout"
 ---
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>2</sup> Diese Verordnung regelt die Hilfe in den Bereichen Beratung, Soforthilfe und längerfristige Hilfe sowie Entschädigung und Genugtuung. Die Empfehlungen der schweizerischen Verbindungsstellen-Konferenz OHG (SVK-OHG) sowie der Leitfaden Opferhilfe Kanton Schwyz haben wegleitenden Charakter.
 
-<sup>3</sup> Für den Schutz und die Rechte des Opfers im Strafverfahren gelten die Bestimmungen der Strafprozessordnung.[^8]
+<sup>3</sup> Für den Schutz und die Rechte des Opfers im Strafverfahren gelten die Bestimmungen der Schweizerischen Strafprozessordnung.[^8]
 
 ###### § 2[^9] Zuständigkeit; Regierungsrat
 
@@ -105,7 +105,7 @@ Den Beratungsstellen steht für Soforthilfe Dritter ein Betrag bis zu Fr. 5 000.
 
 <sup>2</sup> Das Opfer ist verpflichtet, alle zur Beurteilung seines Gesuches erforderlichen Informationen bekanntzugeben und sämtliche Unterlagen, soweit verfügbar, seinem Gesuch beizulegen.
 
-<sup>3</sup> Das Amt für Gesundheit und Soziales ist befugt, polizeiliche, untersuchungsrichterliche und gerichtliche Akten einzusehen. Ebenso steht ihm das Recht auf Einsicht in die Steuerakten zu.
+<sup>3</sup> Das Amt für Gesundheit und Soziales ist befugt, polizeiliche, staatsanwaltliche und gerichtliche Akten einzusehen. Ebenso steht ihm das Recht auf Einsicht in die Steuerakten zu.
 
 ###### § 11[^20] Fristen
 
@@ -143,14 +143,14 @@ Im Zeitpunkt des Inkrafttretens hängige Gesuche werden nach der neuen Zuständi
 
 <sup>2</sup> Sie tritt am 1. Januar 1999 in Kraft.[^22]
 
-[^1]: GS 19-312 mit Änderung vom 10. Dezember 2008 (GS 22-51).
+[^1]: GS 19-312 mit Änderungen vom 10. Dezember 2008 (GS 22-51) und vom 7. Dezember 2010 (Anpassung StPO und JV).
 [^2]: Ingress in der Fassung vom 10. Dezember 2008.
 [^3]: SRSZ 100.000.
 [^4]: SRSZ 380.100.
 [^5]: SR 312.5.
 [^6]: SR 312.51.
-[^7]: Abs. 2 in der Fassung vom 10. Dezember 2008.
-[^8]: SRSZ 233.110.
+[^7]: Abs. 2 in der Fassung vom 10. Dezember 2008 und Abs. 3 in der Fassung vom 7. Dezember 2010.
+[^8]: SR 312.
 [^9]: Abs. 2 Bst. a und c in der Fassung vom 10. Dezember 2008.
 [^10]: Bst. a, b und c in der Fassung vom 10. Dezember 2008.
 [^11]: Abs. 2 Bst. c und d in der Fassung vom und Bst. e und f neu eingefügt am 10. Dezember 2008.
@@ -161,7 +161,7 @@ Im Zeitpunkt des Inkrafttretens hängige Gesuche werden nach der neuen Zuständi
 [^16]: Überschrift sowie Abs. 1 und 2 in der Fassung vom 10. Dezember 2008.
 [^17]: Fassung vom 10. Dezember 2008.
 [^18]: Überschrift sowie Abs. 1 und 2 in der Fassung vom 10. Dezember 2008.
-[^19]: Abs. 1 in der Fassung vom 10. Dezember 2008.
+[^19]: Abs. 1 in der Fassung vom 10. Dezember 2008 und Abs. 3 in der Fassung vom 7. Dezember 2010.
 [^20]: Abs. 1 in der Fassung vom 10. Dezember 2008.
 [^21]: Neu eingefügt am 10. Dezember 2008.
-[^22]: Änderung vom 10. Dezember 2008 ist am 1. Januar 2009 (Abl 2008 2631) in Kraft getreten.
+[^22]: Änderungen vom 10. Dezember 2008 sind am 1. Januar 2009 (Abl 2008 2631) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
