@@ -5,16 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Verordnung vom 7. Dezember 1998 über Flächen- und Verarbeitungsbeiträge im Ackerbau (Ackerbaubeitragsverordnung, ABBV)"
 short: "ABBV"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20090701-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-910.17
 Verordnung
-über Flächen- und Verarbeitungsbeiträge im Ackerbau
+über Flächen- und Verarbeitungsbeiträge
+im Ackerbau
+
+910.17
+
 (Ackerbaubeitragsverordnung, ABBV)
-vom 7. Dezember 1998 (Stand am 1. Juli 2009)
+vom 7. Dezember 1998 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 170 Absatz 3 und 177 Absatz 1 des Landwirtschaftsgesetzes
@@ -199,11 +202,20 @@ Gesuche
 1 Anbaubeiträge werden nur auf schriftliches Gesuch hin ausgerichtet. Das Gesuch
 
 ist an die vom Wohnsitzkanton bezeichnete Behörde zu richten.
+1bis Der Kanton bestimmt:
 
 15
 16
 17
 18
+
+a.
+
+ob das Gesuch in Papierform oder über Internet einzureichen ist;
+
+b.
+
+welche Formulare zu unterzeichnen sind;
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5345). Aufgehoben durch
 Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6175).
@@ -216,12 +228,17 @@ Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
 3
 
 910.17
+c.
 
 Landwirtschaft
 
+ob Gesuche, die über Internet eingereicht werden, mit einer qualifizierten
+elektronischen Signatur nach Artikel 2 Buchstabe c des Bundesgesetzes vom
+19. Dezember 200319 über die elektronische Signatur versehen werden können.20
+
 2 Ergänzend zu den Betriebsstrukturdaten nach der Landwirtschaftlichen Datenver-
 
-ordnung vom 7. Dezember 199819 meldet der Bewirtschafter oder die Bewirtschafterin der vom Wohnsitzkanton bezeichneten Behörde zwischen dem 15. April und
+ordnung vom 7. Dezember 199821 meldet der Bewirtschafter oder die Bewirtschafterin der vom Wohnsitzkanton bezeichneten Behörde zwischen dem 15. April und
 dem 15. Mai:
 a.
 
@@ -230,7 +247,7 @@ die Parzellen der Kulturen, für die Anbaubeiträge ausgerichtet werden; und
 b.
 
 die für angestammte Flächen in der ausländischen Wirtschaftszone für das
-Vorjahr bezogenen EU-Direktzahlungen.20
+Vorjahr bezogenen EU-Direktzahlungen.22
 
 3 Der Kanton kann:
 
@@ -252,7 +269,7 @@ für die Ausrichtung der Anbaubeiträge nicht mehr erfüllen, müssen das Beitra
 2 Sie müssen Massnahmen, die zur Nichteinhaltung von Bedingungen oder Auflagen
 
 führen, der zuständigen Behörde schriftlich melden, bevor sie diese ergreifen.
-Art. 721
+Art. 723
 
 Kontrollen
 
@@ -260,22 +277,24 @@ Kontrollen
 
 gemässe und unabhängige Kontrolle Gewähr bieten. Die Kontrolltätigkeit der beigezogenen Organisationen wird vom Kanton stichprobenweise überprüft. Die Kontrollen werden teilweise ohne Voranmeldung durchgeführt.
 2 Die Kontrolle richtet sich nach der Inspektionskoordinationsverordnung vom
-14. November 200722.
+14. November 200724.
 3 Die Kontrollstelle überprüft die Angaben der Bewirtschafter und Bewirtschafterin-
 
 nen, kontrolliert die Bewirtschaftungsart und beurteilt vor der Ernte den Stand der
 Kulturen.
-4 Stellt die Kontrollstelle bei der Kontrolle unrichtige Flächengaben, einen unbefriedigenden Stand der Kulturen oder das Nichteinhalten der gemeldeten Bewirtschaftungs- oder Verwendungsart fest oder werden ihr entsprechende Tatbestände von
-den Abnehmern gemeldet, so gibt sie dem Bewirtschafter oder der Bewirtschafterin
-unverzüglich davon Kenntnis.
 
 19
 20
 21
 22
+23
+24
 
 4
 
+SR 943.03
+Eingefügt durch Ziff. II 2 der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5855).
 SR 919.117.71
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 885).
@@ -287,6 +306,9 @@ Ackerbaubeitragsverordnung
 
 910.17
 
+4 Stellt die Kontrollstelle bei der Kontrolle unrichtige Flächengaben, einen unbefriedigenden Stand der Kulturen oder das Nichteinhalten der gemeldeten Bewirtschaftungs- oder Verwendungsart fest oder werden ihr entsprechende Tatbestände von
+den Abnehmern gemeldet, so gibt sie dem Bewirtschafter oder der Bewirtschafterin
+unverzüglich davon Kenntnis.
 5 Bestreitet der Bewirtschafter oder die Bewirtschafterin die Ergebnisse der Kon-
 
 trolle, so kann er oder sie innerhalb der drei folgenden Werktage verlangen, dass der
@@ -337,9 +359,9 @@ Ausgestaltung der Datenübernahme fest.
 bewilligten Gesamtbetrag.
 
 2. Kapitel: Verarbeitungsbeiträge
-Art. 923
+Art. 925
 
-23
+25
 
 Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Juli 2009
 (AS 2008 3809).
@@ -350,7 +372,7 @@ Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Juli 2009
 
 Landwirtschaft
 
-Art. 1024
+Art. 1026
 
 Verarbeitung durch Pilot- und Demonstrationsanlagen
 
@@ -373,16 +395,16 @@ einer allfälligen Markteinführung ermöglichen.
 2bis Die Anerkennung für Pilot- und Demonstrationsanlagen wird für eine Dauer von
 höchstens drei Jahren erteilt. In begründeten Fällen kann, bei gleichzeitiger Kürzung
 des vorherigen Beitragssatzes um mindestens einen Drittel, die Anerkennung um
-höchstens zwei Jahre verlängert werden.25
+höchstens zwei Jahre verlängert werden.27
 2ter Je anerkannte Pilot- und Demonstrationsanlage wird jährlich ein Verarbeitungs-
 
-beitrag von maximal 400 000 Franken ausgerichtet.26
+beitrag von maximal 400 000 Franken ausgerichtet.28
 3 Keine Beiträge werden ausgerichtet für nachwachsende Rohstoffe, die zur Ernäh-
 
 rung von Menschen oder Tieren dienen. Die Beiträge werden nicht beschränkt, wenn
 Nebenprodukte, die bei der Verarbeitung entstehen, als Futtermittel verwendet
 werden.
-4 …27
+4 …29
 5 Das Bundesamt teilt die Beiträge für die auf landwirtschaftlicher Nutzfläche pro-
 
 duzierte Biomasse zu. Der Beitrag beträgt:
@@ -394,7 +416,7 @@ Ethanol, Rohöl und Biodiesel;
 b.
 
 maximal 17 Rappen pro Kilowattstunde aus Biomasse produzierter Energie,
-falls es sich um einen anderen Energieträger als Ethanol, Rohöl oder Biodiesel handelt.28
+falls es sich um einen anderen Energieträger als Ethanol, Rohöl oder Biodiesel handelt.30
 
 Art. 11
 
@@ -403,11 +425,11 @@ Flächen im Ausland
 Verarbeitungsbeiträge werden auch ausgerichtet für das Erntegut von Kulturen, die
 auf angestammten Flächen in der ausländischen Wirtschaftszone, in der Enklave
 Büsingen und im Fürstentum Liechtenstein angebaut worden sind.
-24
-25
 26
 27
 28
+29
+30
 
 6
 
@@ -426,7 +448,7 @@ Ackerbaubeitragsverordnung
 
 910.17
 
-Art. 11a29
+Art. 11a31
 Art. 12
 
 Aufzeichnungen
@@ -440,16 +462,16 @@ b.
 
 Mengen und Abnehmer der Verarbeitungsprodukte.
 
-Art. 12a30
-Art. 1331
+Art. 12a32
+Art. 1333
 
 Gesuche
 
 1 Gesuche um Anerkennung als Pilot- oder Demonstrationsanlage müssen spätestens
 
 bis zum 1. Februar des Jahres, in dem die Beiträge geltend gemacht werden, beim
-Bundesamt eingereicht werden.32
-2 …33
+Bundesamt eingereicht werden.34
+2 …35
 3 Gesuche um Beiträge nach Artikel 10 Absatz 5 müssen bis spätestens vier Monate
 
 nach der Verarbeitung des nachwachsenden Rohstoffes beim Bundesamt eingereicht
@@ -462,14 +484,14 @@ Behörde eine Nachfrist von drei Arbeitstagen zur Verbesserung ein.
 am der Einreichungsfrist folgenden Werktag nachgereicht wird. Als Zeitpunkt des
 Eingangs der Telefax- oder der Internet-Eingabe gilt der Aufdruck der Übermittlungszeit auf dem Fax bzw. die Eingangszeit der Interneteingabe. Massgebend für
 die Nachreichung ist der Poststempel oder der Eingangsvermerk bei persönlicher
-Übergabe.34
+Übergabe.36
 
-29
-30
 31
 32
 33
 34
+35
+36
 
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 250). Aufgehoben durch
 Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Juli 2009 (AS 2008 3809).
@@ -523,9 +545,9 @@ festgestellt werden.
 2 Bei vorsätzlicher oder wiederholter Verletzung von Vorschriften können die Kan-
 
 tone die Gewährung von Beiträgen für zwei bis höchstens fünf Jahre verweigern.
-3 Die Kürzung der Beiträge ist im Anhang festgelegt.35
+3 Die Kürzung der Beiträge ist im Anhang festgelegt.37
 
-Art. 1536
+Art. 1538
 
 Eröffnung von Verfügungen
 
@@ -533,21 +555,21 @@ Eröffnung von Verfügungen
 2 Die Kantone eröffnen dem Bundesamt die Beschwerdeentscheide.
 
 4. Kapitel: Schlussbestimmungen
-Art. 1637
+Art. 1639
 
 Vollzug
 
 1 Das Bundesamt vollzieht diese Verordnung, soweit nicht die Kantone zuständig
 
-sind.38
+sind.40
 2 Das Bundesamt beaufsichtigt den Vollzug durch die Kantone und die beauftragte
 
 Organisation.
 
-35
-36
 37
 38
+39
+40
 
 8
 
@@ -564,14 +586,14 @@ Ackerbaubeitragsverordnung
 
 910.17
 
-Art. 1739
+Art. 1741
 Art. 18
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-39
+41
 
 Aufgehoben durch Ziff. II 2 der V vom 6. Mai 2009, in Kraft seit 1. Jan. 2009
 (AS 2009 2575).
@@ -582,7 +604,7 @@ Aufgehoben durch Ziff. II 2 der V vom 6. Mai 2009, in Kraft seit 1. Jan. 2009
 
 Landwirtschaft
 
-Anhang40
+Anhang42
 (Art. 14)
 
 Kürzung der Beiträge
@@ -634,7 +656,7 @@ Wer vorsätzlich oder fahrlässig falsche Angaben macht (z.B. falsche Kultur- od
 Sortendeklaration), wird für das laufende und das darauffolgende Beitragsjahr von
 den Beiträgen für die entsprechende Massnahme ausgeschlossen.
 
-40
+42
 
 10
 

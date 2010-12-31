@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Ordonnance du 7 décembre 1998 sur les contributions à la surface et à la transformation dans la culture des champs (Ordonnance sur les contributions à la culture des champs, OCCCh)"
 short: "OCCC"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20090701-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et à la transformation dans la culture des champs
 910.17
 
 (Ordonnance sur les contributions à la culture des champs, OCCCh1)
-du 7 décembre 1998 (Etat le 1er juillet 2009)
+du 7 décembre 1998 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 170, al. 3, et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture2,3
@@ -230,9 +230,25 @@ Demandes
 1 Les contributions à la culture ne sont octroyées que sur demande écrite. La deman-
 
 de doit être adressée à l’autorité désignée par le canton de domicile.
+1bis Le canton décide:
+
+a.
+
+si la requête doit être déposée sur support papier ou via Internet;
+
+b.
+
+quels documents doivent être signés;
+
+c.
+
+si les requêtes qui sont déposées via Internet peuvent être munies d’une
+signature électronique qualifiée au sens de l’art. 2, let. c, de la loi du
+19 décembre 2003 sur la signature électronique20.21
+
 2 En complément aux données portant sur les structures des exploitations, prévues
 
-dans l’ordonnance du 7 décembre 1998 sur les données agricoles20, l’exploitant
+dans l’ordonnance du 7 décembre 1998 sur les données agricoles22, l’exploitant
 indique, entre le 15 avril et le 15 mai, à l’autorité désignée par son canton de domicile:
 a.
 
@@ -240,7 +256,7 @@ les parcelles affectées aux cultures donnant droit aux contributions à la cult
 
 b.
 
-les paiements directs de l’UE perçus au titre des surfaces exploitées par tradition dans la zone limitrophe étrangère, pour l’année précédente.21
+les paiements directs de l’UE perçus au titre des surfaces exploitées par tradition dans la zone limitrophe étrangère, pour l’année précédente.23
 
 3 Le canton peut:
 
@@ -262,7 +278,26 @@ contributions à la culture est tenu de retirer sans délai sa demande de contri
 2 Avant de prendre des mesures entraînant le non-respect des conditions et des char-
 
 ges précitées, il est tenu d’en informer par écrit l’autorité compétente.
-Art. 722
+
+20
+21
+22
+23
+
+4
+
+RS 943.03
+Introduit par le ch. II 2 de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5855).
+RS 919.117.71
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 885).
+
+Contributions à la culture des champs
+
+Art. 724
+
+910.17
 
 Contrôles
 
@@ -273,29 +308,10 @@ l’activité de contrôle des organismes associés. Les contrôles sont en part
 sans préavis.
 2 Le contrôle est régi par l’ordonnance du 14 novembre 2007 sur la coordination des
 
-inspections dans les exploitations agricoles (OCI)23.
+inspections dans les exploitations agricoles (OCI)25.
 3 Le service de contrôle vérifie les données fournies par l’exploitant, contrôle le
 
 mode d’exploitation et apprécie l’état des cultures avant la récolte.
-
-20
-21
-22
-23
-
-4
-
-RS 919.117.71
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 885).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6175).
-RS 910.15
-
-Contributions à la culture des champs
-
-910.17
-
 4 Si le service de contrôle constate que les indications concernant la surface sont
 
 inexactes, que l’état des cultures n’est pas satisfaisant ou que le mode d’exploitation
@@ -341,6 +357,20 @@ adresse à l’office les décomptes définitifs de toutes les contributions jus
 2 Les contributions qui n’ont pu être versées sont prescrites après cinq ans. Le canton
 
 les rembourse à l’office.
+
+24
+25
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6175).
+RS 910.15
+
+5
+
+910.17
+
+Agriculture
+
 3 L’office édicte des directives pour l’établissement des listes de paiements et fixe,
 
 en collaboration avec les cantons, les modalités techniques et organisationnelles de
@@ -349,18 +379,12 @@ la remise des données.
 
 sée.
 
-5
-
-910.17
-
-Agriculture
-
 Chapitre 2
 
 Contributions à la transformation
 
-Art. 924
-Art. 1025
+Art. 926
+Art. 1027
 
 Transformation par les installations pilotes et les installations
 de démonstration
@@ -385,22 +409,22 @@ lancement de ces systèmes sur le marché se justifie du point de vue économiqu
 2bis La reconnaissance comme installations pilotes et installations de démonstration
 est prononcée pour une durée de trois ans. Dans des cas justifiés, elle pourra être
 prolongée de deux ans au plus, le taux des contributions appliqué antérieurement
-étant alors réduit d’un tiers au moins.26
+étant alors réduit d’un tiers au moins.28
 2ter Il est alloué, par installation pilote et par installation de démonstration, une
 
-contribution à la transformation maximale de 400 000 francs par an.27
+contribution à la transformation maximale de 400 000 francs par an.29
 3 Les matières premières renouvelables servant à l’alimentation des hommes ou des
 
 animaux ne donnent pas droit aux contributions. Celles-ci ne sont toutefois pas
 limitées si les sous-produits issus de la transformation sont utilisés comme aliments
 pour animaux.
-4 …28
+4 …30
 
-24
-25
 26
 27
 28
+29
+30
 
 6
 
@@ -429,7 +453,7 @@ b.
 
 17 centimes par kWh d’énergie produite à partir de la biomasse, dans la
 mesure où il s’agit d’un autre agent énergétique que l’éthanol pur, l’huile
-brute ou le biodiesel.29
+brute ou le biodiesel.31
 
 Art. 11
 
@@ -438,7 +462,7 @@ Surfaces à l’étranger
 Des contributions à la transformation sont également allouées pour les récoltes des
 surfaces exploitées par tradition dans la zone limitrophe étrangère, pour celles des
 surfaces cultivées dans l’enclave de Büsingen et dans la principauté du Liechtenstein.
-Art. 11a30
+Art. 11a32
 Art. 12
 
 Enregistrements
@@ -452,27 +476,27 @@ b.
 
 des quantités et des acquéreurs des produits transformés.
 
-Art. 12a31
-Art. 1332
+Art. 12a33
+Art. 1334
 
 Demandes
 
 1 Les installations pilotes ou installations de démonstration doivent déposer leur
 
 demande de reconnaissance à l’office au plus tard le 1er février de l’année où elles
-font valoir des contributions.33
-2 …34
+font valoir des contributions.35
+2 …36
 3 Les demandes de contributions visées à l’art. 10, al. 5, doivent être présentées à
 
 l’office au plus tard quatre mois après la transformation des matières premières
 renouvelables.
 
-29
-30
 31
 32
 33
 34
+35
+36
 
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er juillet 2009
 (RO 2008 3809).
@@ -501,7 +525,7 @@ que l’original parvienne à l’office le jour ouvrable suivant l’échéance
 foi, en la matière, la date et l’heure de transmission imprimées sur la télécopie ou la
 date et l’heure de réception apparaissant sur le formulaire de saisie Internet. Le
 timbre postal fait foi ou, en cas de remise en mains propres, l’indication de la date de
-réception.35
+réception.37
 
 Chapitre 3
 
@@ -540,9 +564,9 @@ exécutoire.
 2 En cas de violation intentionnelle ou répétée des prescriptions, les cantons peuvent
 
 refuser l’octroi de contributions pendant deux à cinq ans au maximum.
-3 La réduction des contributions est fixée à l’annexe.36
+3 La réduction des contributions est fixée à l’annexe.38
 
-Art. 1537
+Art. 1539
 
 Notification des décisions
 
@@ -551,9 +575,9 @@ Notification des décisions
 mande uniquement.
 2 Les cantons notifient à l’office leurs décisions sur recours.
 
-35
-36
 37
+38
+39
 
 8
 
@@ -570,7 +594,7 @@ Chapitre 4
 
 Dispositions finales
 
-Art. 1638
+Art. 1640
 
 Exécution
 
@@ -578,20 +602,20 @@ Exécution
 
 1 L’office est chargé d’exécuter la présente ordonnance dans la mesure où cette tâche
 
-n’incombe pas aux cantons.39
+n’incombe pas aux cantons.41
 2 Il surveille l’exécution de la présente ordonnance par les cantons et par l’organisa-
 
 tion mandatée.
-Art. 1740
+Art. 1742
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-38
-39
 40
+41
+42
 
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2507).
@@ -605,7 +629,7 @@ Abrogé par le ch. II 2 de l'O du 6 mai 2009, avec effet au 1er janv. 2009 (RO 2
 
 Agriculture
 
-Annexe41
+Annexe43
 (art. 14)
 
 Réduction des contributions
@@ -665,7 +689,7 @@ Celui qui donne, intentionnellement ou par négligence, des indications fausses
 (p. ex. fausse déclaration concernant les cultures ou les variétés) est exclu des
 contributions liées à la mesure pendant l’année en cours et l’année suivante.
 
-41
+43
 
 10
 
