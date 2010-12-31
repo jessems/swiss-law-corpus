@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/76503/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/76505/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.3
 Verzeichnis der solothurnischen
 Gemeinden
-KRB vom 28. Oktober 1997 (Stand 1. Januar 2010)
+Vom 28. Oktober 1997 (Stand 1. Januar 2011)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47, 49, 51, 54 und 55 der Kantonsverfassung vom
@@ -22,1340 +22,2487 @@ nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 beschliesst:
 
 1. Einheitsgemeinden
-§ 1.
-Im Kanton Solothurn bestehen folgende Einheitsgemeinden (vereinigte Einwohner- und Bürgergemeinden):
-a) Bezirk Lebern
+§ 1
+1
+Im Kanton Solothurn bestehen folgende Einheitsgemeinden (vereinigte
+Einwohner- und Bürgergemeinden):
+a)
+Bezirk Lebern
 1.
-2.
-3.
-4.
-
 Balm bei Günsberg
+2.
 Kammersrohr
-1
-Feldbrunnen-St. Niklaus )
-2
-Hubersdorf )
-
-b) Bezirk Bucheggberg
-1. Mühledorf
-3
-2. Kyburg-Buchegg )
-4
-3. Messen (ohne Bürgergemeinde Alt Messen, Brunnenthal, Balm) )
-
-________________
-1
-
-)
-)
-)
-4
-)
-2
-3
-
-§ 1 Buchstabe a Ziffer 3 eingefügt am 8. Mai 2001.
-§ 1 Buchstabe a Ziffer 4 eingefügt am 29. Januar 2003.
-§ 1 Buchstabe b Ziffer 2 eingefügt am 24. Januar 2006.
-§ 1 Buchstabe b Ziffer 3 Fassung vom 24. Juni 2009.
-
-1
-
-131.3
-c) Bezirk Thal
+3.*
+Feldbrunnen-St. Niklaus
+4.*
+Hubersdorf
+b)
+Bezirk Bucheggberg
 1.
-2.
-3.
-4.
-5.
-
+Mühledorf
+2.*
+Kyburg-Buchegg
+3.*
+Messen (ohne Bürgergemeinde Alt Messen, Brunnenthal,
+Balm)
+c)
+Bezirk Thal
+1.
 Gänsbrunnen
-1
-Matzendorf )
-2
-Holderbank )
-3
-Herbetswil )
-4
-Aedermannsdorf )
-
-d) Bezirk Thierstein
-1. Meltingen
-5
-2. Beinwil )
-e) Bezirk Gösgen
+2.*
+Matzendorf
+3.*
+Holderbank
+4.*
+Herbetswil
+5.*
+Aedermannsdorf
+d)
+Bezirk Thierstein
 1.
-2.
-3.
-4.
+Meltingen
+2.*
+Beinwil
+e)
+Bezirk Gösgen
+1.*
+Stüsslingen
+2.*
+Rohr
+3.*
+Erlinsbach SO (ohne Bürgergemeinde Obererlinsbach)
+4.*
+Kienberg
+GS 94, 269
 
-6
-
-Stüsslingen )
-7
-Rohr )
-8
-Erlinsbach SO (ohne Bürgergemeinde Obererlinsbach) )
-9
-Kienberg )
-
-f) Bezirk Dorneck
-1.
-2.
-3.
-4.
-5.
-6.
-
-10
-
-Büren )
-11
-Seewen )
-12
-Metzerlen-Mariastein )
-13
-Bättwil )
-14
-Nuglar-St.Pantaleon )
-15
-Hofstetten-Flüh )
-
-________________
 1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-9
-)
-10
-)
-11
-)
-12
-)
-13
-)
-14
-)
-15
-)
-2
-3
-
-2
-
-§ 1 Buchstabe c Ziffer 2 eingefügt am 11. November 1998.
-§ 1 Buchstabe c Ziffer 3 eingefügt am 24. September 2002.
-§ 1 Buchstabe c Ziffer 4 eingefügt am 6. Mai 2003.
-§ 1 Buchstabe c Ziffer 5 eingefügt am 17. März 2004.
-§ 1 Buchstabe d Ziffer 2 eingefügt am 29. Januar 2003.
-§ 1 Buchstabe e Ziffer 1 eingefügt am 11. November 1998.
-§ 1 Buchstabe e Ziffer 2 eingefügt am 24. September 2002.
-§ 1 Buchstabe e Ziffer 3 eingefügt am 24. Januar 2006.
-§ 1 Buchstabe e Ziffer 4 angefügt am 4. November 2009.
-§ 1 Buchstabe f Ziffer 1 eingefügt am 8. Mai 2001.
-§ 1 Buchstabe f Ziffer 2 eingefügt am 26. März 2002.
-§ 1 Buchstabe f Ziffer 3 eingefügt am 6. Mai 2003.
-§ 1 Buchstabe f Ziffer 4 eingefügt am 11. Mai 2005.
-§ 1 Buchstabe f Ziffer 5 eingefügt am 11. Mai 2005.
-§ 1 Buchstabe f Ziffer 6 angefügt am 26. Januar 2010.
 
 131.3
-g) Bezirk Wasseramt
-1
+f)
 
-1. Heinrichswil-Winistorf (ohne Bürgergemeinde Winistorf) )
-2
-2. Steinhof )
-3
-3. Hersiwil )
-4
+g)*
 
-h) Bezirk Gäu )
-5
+h)*
+i)*
 
-1. Oberbuchsiten )
-6
-
-i) Bezirk Olten )
-1.
-
-7
-
-Rickenbach )
+Bezirk Dorneck
+1.*
+Büren
+2.*
+Seewen
+3.*
+Metzerlen-Mariastein
+4.*
+Bättwil
+5.*
+Nuglar-St.Pantaleon
+6.*
+Hofstetten-Flüh
+Bezirk Wasseramt
+1.*
+Heinrichswil-Winistorf (ohne Bürgergemeinde Winistorf)
+2.*
+Steinhof
+3.*
+Hersiwil
+Bezirk Gäu
+1.*
+Oberbuchsiten
+Bezirk Olten
+1.*
+Rickenbach
 
 2. Einwohnergemeinden
-§ 2.
-
+§ 2
+1
 Im Kanton Solothurn bestehen folgende Einwohnergemeinden:
-
-a) Bezirk Solothurn
-1. Solothurn
-b) Bezirk Lebern
+a)
+Bezirk Solothurn
 1.
-2.
-3.
-4.
-5.
-6.
-7.
-
+Solothurn
+b)
+Bezirk Lebern
+1.
 Bellach
+2.
 Bettlach
-8
-... )
+3.*
+…
+4.
 Flumenthal
+5.
 Grenchen
+6.
 Günsberg
-9
-... )
-
-8. Langendorf
-9. Lommiswil
-10. Niederwil
-11. Oberdorf
-12. Riedholz
-13. Rüttenen
-14. Selzach
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-9
-)
+7.*
+…
+8.
+Langendorf
+9.
+Lommiswil
+10.* …
+11.
+Oberdorf
+12.
+Riedholz
+13.
+Rüttenen
+14.
+Selzach
+c)
+Bezirk Bucheggberg
+1.
+Aetigkofen
+2.
+Aetingen
+3.*
+…
+4.
+Bibern
+5.
+Biezwil
+6.
+Brügglen
 2
-3
-
-§ 1 Buchstabe g und Ziffer 1 eingefügt am 5. November 2003.
-§ 1 Buchstabe g Ziffer 2 eingefügt am 15. Mai 2007.
-§ 1 Buchstabe g Ziffer 3 eingefügt am 11. März 2008.
-§ 1 Buchstabe h eingefügt am 11. März 2008.
-§ 1 Buchstabe h Ziffer 1 eingefügt am 11. März 2008.
-§ 1 Buchstabe i angefügt am 24. Juni 2009.
-§ 1 Buchstabe i Ziffer 1 angefügt am 24. Juni 2009.
-§ 2 Buchstabe b Ziffer 3 aufgehoben am 8. Mai 2001.
-§ 2 Buchstabe b Ziffer 7 aufgehoben am 29. Januar 2003.
-
-3
 
 131.3
-c) Bezirk Bucheggberg
-1. Aetigkofen
-2. Aetingen
-2
-3. ... )
-4. Bibern
-5. Biezwil
-6. Brügglen
-4
-7. ... )
-8. Gossliwil
-9. Hessigkofen
-10. Küttigkofen
 
-1
+d)
 
-11. ... )
-12. Lüsslingen
-13. Lüterkofen-Ichertswil
-14. Lüterswil-Gächliwil
-3
-15. ... )
-16. Nennigkofen
-5
-17. ... )
-18. Schnottwil
-19. Tscheppach
-20. Unterramsern
+e)
 
-d) Bezirk Wasseramt
-1. Aeschi
-2. Biberist
-3. Bolken
-4. Deitingen
-5. Derendingen
-6. Etziken
-7. Gerlafingen
-8. Halten
-7
-9. ... )
-8
-10. ... )
-11. Horriwil
-
-12. Hüniken
-13. Kriegstetten
-14. Lohn-Ammannsegg
-15. Luterbach
-16. Obergerlafingen
-17. Oekingen
-18. Recherswil
-6
-19. ... )
-20. Subingen
-21. Zuchwil
-
-e) Bezirk Thal
+7.*
+…
+8.
+Gossliwil
+9.
+Hessigkofen
+10.
+Küttigkofen
+11.* …
+12.
+Lüsslingen
+13
+Lüterkofen-Ichertswil
+14.
+Lüterswil-Gächliwil
+15.* …
+16.
+Nennigkofen
+17.* …
+18.
+Schnottwil
+19.
+Tscheppach
+20.
+Unterramsern
+Bezirk Wasseramt
 1.
+Aeschi
 2.
+Biberist
 3.
+Bolken
 4.
-
-9
-
-... )
+Deitingen
+5.
+Derendingen
+6.
+Etziken
+7.
+Gerlafingen
+8.
+Halten
+9.*
+…
+10.* …
+11.
+Horriwil
+12.
+Hüniken
+13.
+Kriegstetten
+14.
+Lohn-Ammannsegg
+15.
+Luterbach
+16.
+Obergerlafingen
+17.
+Oekingen
+18.
+Recherswil
+19.* …
+20.
+Subingen
+21.
+Zuchwil
+Bezirk Thal
+1.*
+…
+2.
 Balsthal
-11
-... )
-12
-... )
-
+3.*
+…
+4.*
+…
 5.
-6.
-7.
-8.
-
 Laupersdorf
-10
-... )
+6.*
+…
+7.
 Mümliswil-Ramiswil
+8.
 Welschenrohr
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-9
-)
-10
-)
-11
-)
-12
-)
-2
 3
 
+131.3
+f)
+
+g)
+
+h)
+
+i)
+
 4
 
-§ 2 Buchstabe c Ziffer 11 aufgehoben am 24. Januar 2006.
-§ 2 Buchstabe c Ziffer 3 aufgehoben am 24. Juni 2009.
-§ 2 Buchstabe c Ziffer 15 aufgehoben am 24. Juni 2009.
-§ 2 Buchstabe c Ziffer 7 aufgehoben am 24. Juni 2009.
-§ 2 Buchstabe c Ziffer 17 aufgehoben am 15. Mai 2007.
-§ 2 Buchstabe d Ziffer 19 aufgehoben am 15. Mai 2007.
-§ 2 Buchstabe d Ziffer 9 aufgehoben am 5. November 2003.
-§ 2 Buchstabe d Ziffer 10 aufgehoben am 11. März 2008.
-§ 2 Buchstabe e Ziffer 1 aufgehoben am 17. März 2004.
-§ 2 Buchstabe e Ziffer 6 aufgehoben am 11. November 1998.
-§ 2 Buchstabe e Ziffer 3 aufgehoben am 6. Mai 2003.
-§ 2 Buchstabe e Ziffer 4 aufgehoben am 24. September 2002.
-
-131.3
-f) Bezirk Gäu
+Bezirk Gäu
 1.
-2.
-3.
-4.
-
 Egerkingen
+2.
 Härkingen
+3.
 Kestenholz
+4.
 Neuendorf
-
 5.
-6.
-7.
-8.
-
 Niederbuchsiten
-1
-... )
-Oensingen
-Wolfwil
-
-g) Bezirk Olten
-1.
-2.
-3.
-4.
-5.
-6.
+6.*
+…
 7.
+Oensingen
 8.
-
+Wolfwil
+Bezirk Olten
+1.
 Boningen
+2.
 Däniken
+3.
 Dulliken
+4.
 Eppenberg-Wöschnau
+5.
 Fulenbach
+6.
 Gretzenbach
+7.
 Gunzgen
+8.
 Hägendorf
-
-9. Kappel
-10. Olten
-2
-11. ... )
-12. Schönenwerd
-13. Starrkirch-Wil
-14. Walterswil
-15. Wangen
-
-h) Bezirk Gösgen
+9.
+Kappel
+10.
+Olten
+11.* …
+12.
+Schönenwerd
+13.
+Starrkirch-Wil
+14.
+Walterswil
+15.
+Wangen
+Bezirk Gösgen
 1.
-2.
-3.
-4.
-5.
-6.
-
 Hauenstein-Ifenthal
-3
-... )
-Lostorf
-6
-... )
-Niedergösgen
-7
-... )
-
-7. Obergösgen
-4
-8. ... )
-5
-9. ... )
-10. Trimbach
-11. Winznau
-12. Wisen
-
-i) Bezirk Dorneck
-1.
-2.
+2.*
+…
 3.
-4.
+Lostorf
+4.*
+…
 5.
-6.
-
-8
-
-... )
-10
-... )
+Niedergösgen
+6.*
+…
+7.
+Obergösgen
+8.*
+…
+9.*
+…
+10.
+Trimbach
+11.
+Winznau
+12.
+Wisen
+Bezirk Dorneck
+1.*
+…
+2.*
+…
+3.
 Dornach
+4.
 Gempen
+5.
 Hochwald
-13
-... )
-
-9
-
-7. ... )
-11
-8. ... )
-9. Rodersdorf
-12
-10. ... )
-11. Witterswil
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-9
-)
-10
-)
-11
-)
-12
-)
-13
-)
-2
-3
-
-§ 2 Buchstabe f Ziffer 6 aufgehoben am 11. März 2008.
-§ 2 Buchstabe g Ziffer 11 aufgehoben am 24. Juni 2009.
-§ 2 Buchstabe h Ziffer 2 aufgehoben am 4. November 2009.
-§ 2 Buchstabe h Ziffer 8 aufgehoben am 24. September 2002.
-§ 2 Buchstabe h Ziffer 9 aufgehoben am 11. November 1998.
-§ 2 Buchstabe h Ziffer 4 aufgehoben am 24. Januar 2006.
-§ 2 Buchstabe h Ziffer 6 aufgehoben am 24. Januar 2006.
-§ 2 Buchstabe i Ziffer 1 aufgehoben am 11. Mai 2005.
-§ 2 Buchstabe i Ziffer 7 aufgehoben am 6. Mai 2003.
-§ 2 Buchstabe i Ziffer 2 aufgehoben am 8. Mai 2001.
-§ 2 Buchstabe i Ziffer 8 aufgehoben am 11. Mai 2005.
-§ 2 Buchstabe i Ziffer 10 aufgehoben am 26. März 2002.
-§ 2 Buchstabe i Ziffer 6 aufgehoben am 26. Januar 2010.
-
-5
+6.*
+…
 
 131.3
-k) Bezirk Thierstein
+
+k)
+
+7.*
+…
+8.*
+…
+9.
+Rodersdorf
+10.* …
+11.
+Witterswil
+Bezirk Thierstein
 1.
-2.
-3.
-4.
-5.
-6.
-
 Bärschwil
-1
-... )
+2.*
+…
+3.
 Breitenbach
+4.
 Büsserach
+5.
 Erschwil
+6.
 Fehren
-
-7. Grindel
-8. Himmelried
-9. Kleinlützel Kleinlützel, Huggerwald
-10. Nunningen
-11. Zullwil
+7.
+Grindel
+8.
+Himmelried
+9.
+Kleinlützel (Kleinlützel, Huggerwald)
+10.
+Nunningen
+11.
+Zullwil
 
 3. Bürgergemeinden
-§ 3.
-
+§ 3
+1
 Im Kanton Solothurn bestehen folgende Bürgergemeinden:
-
-a) Bezirk Solothurn
-1. Solothurn
-b) Bezirk Lebern
+a)
+Bezirk Solothurn
 1.
-2.
-3.
-4.
-5.
-6.
-7.
-
+Solothurn
+b)
+Bezirk Lebern
+1.
 Bellach
+2.
 Bettlach
-2
-... )
+3.*
+…
+4.
 Flumenthal
+5.
 Grenchen
+6.
 Günsberg
-3
-... )
-
-8. Langendorf
-9. Lommiswil
-10. Niederwil
-11. Oberdorf
-12. Riedholz
-13. Rüttenen
-14. Selzach
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-6
-
-§ 2 Buchstabe k Ziffer 2 aufgehoben am 29. Januar 2003.
-§ 3 Buchstabe b Ziffer 3 aufgehoben am 8. Mai 2001.
-§ 3 Buchstabe b Ziffer 7 aufgehoben am 29. Januar 2003.
+7.*
+…
+8.
+Langendorf
+9.
+Lommiswil
+10.
+Niederwil
+11.
+Oberdorf
+12.
+Riedholz
+13.
+Rüttenen
+14.
+Selzach
+c)
+Bezirk Bucheggberg
+1.
+Aetigkofen
+2.
+Aetingen
+3.
+Balm bei Messen
+4.
+Bibern
+5
 
 131.3
-c) Bezirk Bucheggberg
-1. Aetigkofen
-2. Aetingen
-3. Balm bei Messen
-4. Bibern
-5. Biezwil
-6. Brügglen
-7. Brunnenthal
-8. Gossliwil
-9. Hessigkofen
-10. Küttigkofen
 
-1
+d)
 
-11. ... )
-12. Lüsslingen
-13. Lüterkofen-Ichertswil
-14. Lüterswil-Gächliwil
-2
-15. Alt Messen )
-16. Nennigkofen
-3
-17. ... )
-18. Schnottwil
-19. Tscheppach
-20. Unterramsern
+e)
 
-d) Bezirk Wasseramt
-1. Aeschi
-2. Ammannsegg
-3. Biberist
-4. Bolken
-5. Deitingen
-6. Derendingen
-7. Etziken
-8. Gerlafingen
-9. Halten
-5
-10. ... )
 6
-11. ... )
-12. Horriwil
 
-13. Hüniken
-14. Kriegstetten
-15. Lohn
-16. Luterbach
-17. Obergerlafingen
-18. Oekingen
-19. Recherswil
-4
-20. ... )
-21. Subingen
-22. Winistorf
-23. Zuchwil
-
-e) Bezirk Thal
+5.
+Biezwil
+6.
+Brügglen
+7.
+Brunnenthal
+8.
+Gossliwil
+9.
+Hessigkofen
+10.
+Küttigkofen
+11.* …
+12.
+Lüsslingen
+13.
+Lüterkofen-Ichertswil
+14.
+Lüterswil-Gächliwil
+15.* Alt Messen
+16.
+Nennigkofen
+17.* …
+18.
+Schnottwil
+19.
+Tscheppach
+20.
+Unterramsern
+Bezirk Wasseramt
 1.
+Aeschi
 2.
+Ammannsegg
 3.
+Biberist
 4.
-
-7
-
-... )
+Bolken
+5.
+Deitingen
+6.
+Derendingen
+7.
+Etziken
+8.
+Gerlafingen
+9.
+Halten
+10.* …
+11.* …
+12.
+Horriwil
+13.
+Hüniken
+14.
+Kriegstetten
+15.
+Lohn
+16.
+Luterbach
+17.
+Obergerlafingen
+18.
+Oekingen
+19.
+Recherswil
+20.* …
+21.
+Subingen
+22.
+Winistorf
+23.
+Zuchwil
+Bezirk Thal
+1.*
+…
+2.
 Balsthal
-9
-... )
-10
-... )
+3.*
+…
+4.*
+…
+
+131.3
+
+f)
+
+g)
+
+h)
+
+i)
 
 5.
-6.
-7.
-8.
-
 Laupersdorf
-8
-... )
+6.*
+…
+7.
 Mümliswil-Ramiswil
+8.
 Welschenrohr
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-9
-)
-10
-)
-2
-3
-
-§ 3 Buchstabe c Ziffer 11 aufgehoben am 24. Januar 2006.
-§ 3 Buchstabe c Ziffer 15 Fassung vom 24. Juni 2009.
-§ 3 Buchstabe c Ziffer 17 aufgehoben am 15. Mai 2007.
-§ 3 Buchstabe d Ziffer 20 aufgehoben am 15. Mai 2007.
-§ 3 Buchstabe d Ziffer 10 aufgehoben am 5. November 2003.
-§ 3 Buchstabe d Ziffer 1 aufgehoben am 11. März 2008.
-§ 3 Buchstabe e Ziffer 1 aufgehoben am 17. März 2004.
-§ 3 Buchstabe e Ziffer 6 aufgehoben am 11. November 1998.
-§ 3 Buchstabe e Ziffer aufgehoben am 6. Mai 2003.
-§ 3 Buchstabe e Ziffer 4 aufgehoben am 24. September 2002.
-
-7
-
-131.3
-f) Bezirk Gäu
+Bezirk Gäu
 1.
-2.
-3.
-4.
-
 Egerkingen
+2.
 Härkingen
+3.
 Kestenholz
+4.
 Neuendorf
-
 5.
-6.
-7.
-8.
-
 Niederbuchsiten
-1
-... )
-Oensingen
-Wolfwil
-
-g) Bezirk Olten
-1.
-2.
-3.
-4.
-5.
-6.
+6.*
+…
 7.
+Oensingen
 8.
-
+Wolfwil
+Bezirk Olten
+1.
 Boningen
+2.
 Däniken
+3.
 Dulliken
+4.
 Eppenberg-Wöschnau
+5.
 Fulenbach
+6.
 Gretzenbach
+7.
 Gunzgen
+8.
 Hägendorf
-
-9. Kappel
-10. Olten
-2
-11. ... )
-12. Schönenwerd
-13. Starrkirch-Wil
-14. Walterswil
-15. Wangen
-
-h) Bezirk Gösgen
+9.
+Kappel
+10.
+Olten
+11.* …
+12.
+Schönenwerd
+13.
+Starrkirch-Wil
+14.
+Walterswil
+15.
+Wangen
+Bezirk Gösgen
 1.
-2.
-3.
-4.
-5.
-6.
-
 Hauenstein-Ifenthal
-3
-... )
-Lostorf
-6
-... )
-Niedergösgen
-Obererlinsbach
-
-7. Obergösgen
-4
-8. ... )
-5
-9. ... )
-10. Trimbach
-11. Winznau
-12. Wisen
-
-i) Bezirk Dorneck
-1.
-2.
+2.*
+…
 3.
-4.
+Lostorf
+4.*
+…
 5.
+Niedergösgen
 6.
-
+Obererlinsbach
+7.
+Obergösgen
+8.*
+…
+9.*
+…
+10.
+Trimbach
+11.
+Winznau
+12.
+Wisen
+Bezirk Dorneck
+1.*
+…
+2.*
+…
 7
-
-... )
-9
-... )
-Dornach
-Gempen
-Hochwald
-12
-... )
-
-8
-
-7. ... )
-10
-8. ... )
-9. Rodersdorf
-11
-10. ... )
-11. Witterswil
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-9
-)
-10
-)
-11
-)
-12
-)
-2
-3
-
-8
-
-§ 3 Buchstabe f Ziffer 6 aufgehoben am 11. März 2008.
-§ 3 Buchstabe g Ziffer 11 aufgehoben am 24. Juni 2009.
-§ 3 Buchstabe h Ziffer 2 aufgehoben am 4. November 2009.
-§ 3 Buchstabe h Ziffer 8 aufgehoben am 24. September 2002.
-§ 3 Buchstabe h Ziffer 9 aufgehoben am 11. November 1998.
-§ 3 Buchstabe h Ziffer 4 aufgehoben am 24. Januar 2006.
-§ 3 Buchstabe i Ziffer 1 aufgehoben am 11. Mai 2005.
-§ 3 Buchstabe i Ziffer 7 aufgehoben am 6. Mai 2003.
-§ 3 Buchstabe i Ziffer 2 aufgehoben am 8. Mai 2001.
-§ 3 Buchstabe i Ziffer 8 aufgehoben am 11. Mai 2005.
-§ 3 Buchstabe i Ziffer 10 aufgehoben am 26. März 2002.
-§ 3 Buchstabe i Ziffer 6 aufgehoben am 26. Januar 2010.
 
 131.3
-k) Bezirk Thierstein
-1.
-2.
+
+k)
+
 3.
+Dornach
 4.
+Gempen
 5.
-6.
-
+Hochwald
+6.*
+…
+7.*
+…
+8.*
+…
+9.
+Rodersdorf
+10.* …
+11.
+Witterswil
+Bezirk Thierstein
+1.
 Bärschwil
-1
-... )
+2.*
+…
+3.
 Breitenbach
+4.
 Büsserach
+5.
 Erschwil
+6.
 Fehren
-
-7. Grindel
-8. Himmelried
-9. Kleinlützel Kleinlützel, Huggerwald
-10. Nunningen
-11. Zullwil
+7.
+Grindel
+8.
+Himmelried
+9.
+Kleinlützel (Kleinlützel, Huggerwald)
+10.
+Nunningen
+11.
+Zullwil
 
 4. Kirchgemeinden
-4.1 Römisch-katholische Kirchgemeinden
-§ 4.
-Im Kanton Solothurn bestehen folgende römisch-katholischen
-Kirchgemeinden:
-a) Bezirke Solothurn und Lebern
-1. Solothurn
-Solothurn exkl. Steingrubenquartier
-
-2. Bellach
-Bellach
-
-3. Bettlach
-Bettlach
-
-4. Flumenthal
-Flumenthal, Hubersdorf, Kammersrohr
-
-5. Grenchen
-Grenchen
-
-6. Günsberg
-Balm, Günsberg, Niederwil, vorderer und hinterer Mattenhof
-
-7. Oberdorf
-Langendorf, Lommiswil, Oberdorf
-
-8. Selzach
-Selzach
-
-9. St. Niklaus
-Feldbrunnen, St. Niklaus, Steingrubenquartier der Stadt Solothurn, Riedholz, Rüttenen
-
-________________
+4.1. Römisch-katholische Kirchgemeinden
+§ 4
 1
+Im Kanton Solothurn bestehen folgende römisch-katholischen Kirchgemeinden:
+a)
+Bezirke Solothurn und Lebern
+1.
+Solothurn (Solothurn exkl. Steingrubenquartier)
+2.
+Bellach (Bellach)
+3.
+Bettlach (Bettlach)
+4.
+Flumenthal (Flumenthal, Hubersdorf, Kammersrohr)
+5.
+Grenchen (Grenchen)
+6.
+Günsberg (Balm, Günsberg, Niederwil, vorderer und hinterer
+Mattenhof)
+7.
+Oberdorf (Langendorf, Lommiswil, Oberdorf)
+8.
+Selzach (Selzach)
+9.
+St. Niklaus (Feldbrunnen, St. Niklaus, Steingrubenquartier der
+Stadt Solothurn, Riedholz, Rüttenen)
 
-)
+8
 
-§ 3 Buchstabe k Ziffer 2 aufgehoben am 29. Januar 2003.
+131.3
+b)
 
+c)
+
+d)
+
+e)
+
+Bezirke Wasseramt und Bucheggberg
+1.
+Aeschi (Aeschi, Bolken, Etziken, Hüniken, Steinhof, Ortsteil
+Winistorf)
+2.
+Biberist (Ammannsegg, Biberist, Lohn, Aetigkofen, Aetingen,
+Balm b. Messen, Bibern, Biezwil, Brügglen, Brunnenthal, Gossliwil, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüsslingen,
+Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Messen, Mühledorf, Nennigkofen, Oberramsern, Schnottwil, Tscheppach, Unterramsern)
+3.
+Deitingen (Deitingen)
+4.
+Derendingen (Derendingen)
+5.
+Kriegstetten-Gerlafingen (Halten, Ortsteil Heinrichswil, Hersiwil, Horriwil, Kriegstetten, Gerlafingen, Obergerlafingen, Oekingen, Recherswil)
+6.
+Luterbach (Luterbach)
+7.
+Subingen (Subingen)
+8.
+Zuchwil (Zuchwil)
+Bezirk Thal
+1.
+Aedermannsdorf (Aedermannsdorf)
+2.
+Balsthal (Balsthal)
+3.
+Gänsbrunnen (Gänsbrunnen)
+4.
+Herbetswil (Herbetswil)
+5.
+Holderbank (Holderbank)
+6.
+Laupersdorf (Laupersdorf)
+7.
+Matzendorf (Matzendorf)
+8.
+Mümliswil (Ortsteil Mümliswil)
+9.
+Ramiswil (Ortsteil Ramiswil)
+10.
+Welschenrohr (Welschenrohr)
+Bezirk Gäu
+1.
+Egerkingen (Egerkingen)
+2.
+Härkingen (Härkingen)
+3.
+Kestenholz (Kestenholz)
+4.
+Neuendorf (Neuendorf)
+5.
+Niederbuchsiten (Niederbuchsiten)
+6.
+Oberbuchsiten (Oberbuchsiten)
+7.
+Oensingen (Oensingen)
+8.
+Wolfwil (Wolfwil)
+Bezirk Olten
+1.
+Dulliken (Dulliken)
+2.
+Fulenbach (Fulenbach)
+3.
+Gretzenbach (Gretzenbach)
+4.
+Gunzgen (Gunzgen)
+5.
+Hägendorf-Rickenbach (Hägendorf-Rickenbach)
+6.
+Kappel (Boningen, Kappel)
+7.
+Olten(Olten, Starrkirch-Wil)
+8.
+Schönenwerd (Eppenberg-Wöschnau, Schönenwerd)
+9.
+Walterswil-Rothacker (Walterswil-Rothacker)
 9
 
 131.3
-b) Bezirke Wasseramt und Bucheggberg
-1. Aeschi
-Aeschi, Bolken, Etziken, Hüniken, Steinhof, Ortsteil Winistorf
+f)
 
-2. Biberist
-Ammannsegg, Biberist, Lohn, Aetigkofen, Aetingen, Balm b. Messen, Bibern, Biezwil, Brügglen,
-Brunnenthal, Gossliwil, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüsslingen, LüterkofenIchertswil, Lüterswil-Gächliwil, Messen, Mühledorf, Nennigkofen, Oberramsern, Schnottwil,
-Tscheppach, Unterramsern
+g)
 
-3. Deitingen
-Deitingen
-
-4. Derendingen
-Derendingen
-
-5. Kriegstetten-Gerlafingen
-Halten, Ortsteil Heinrichswil, Hersiwil, Horriwil, Kriegstetten, Gerlafingen, Obergerlafingen,
-Oekingen, Recherswil
-
-6. Luterbach
-Luterbach
-
-7. Subingen
-Subingen
-
-8. Zuchwil
-Zuchwil
-
-c) Bezirk Thal
-1. Aedermannsdorf
-Aedermannsdorf
-
-2. Balsthal
-Balsthal
-
-3. Gänsbrunnen
-Gänsbrunnen
-
-4. Herbetswil
-Herbetswil
-
-5. Holderbank
-Holderbank
-
-6. Laupersdorf
-Laupersdorf
-
-7. Matzendorf
-Matzendorf
-
-8. Mümliswil
-Ortsteil Mümliswil
-
-9. Ramiswil
-Ortsteil Ramiswil
-
-10. Welschenrohr
-Welschenrohr
+h)
 
 10
 
+10.
+Wangen (Wangen)
+Bezirk Gösgen
+1.
+Erlinsbach (Niedererlinsbach, Obererlinsbach)
+2.
+Ifenthal (Hauenstein-Ifenthal)
+3.
+Kienberg (Kienberg)
+4.
+Lostorf (Lostorf)
+5.
+Niedergösgen (Niedergösgen)
+6.
+Obergösgen (Obergösgen)
+7.
+Stüsslingen (Rohr, Stüsslingen)
+8.
+Trimbach (Trimbach)
+9.
+Winznau (Winznau)
+10.
+Wisen (Wisen)
+Bezirk Dorneck
+1.
+Büren (Büren)
+2.
+Dornach (Dornach)
+3.
+Gempen (Gempen)
+4.
+Hochwald (Hochwald)
+5.
+Hofstetten-Flüh (Hofstetten-Flüh)
+6.
+Metzerlen (Metzerlen)
+7.
+Rodersdorf (Rodersdorf)
+8.
+Seewen (Seewen)
+9.
+St. Pantaleon (Nuglar-St. Pantaleon)
+10.
+Witterswil (Bättwil, Witterswil)
+Bezirk Thierstein
+1.
+Bärschwil (Bärschwil)
+2.
+Beinwil (Beinwil)
+3.
+Breitenbach (Breitenbach, Fehren, von Himmelried: Schindelboden)
+4.
+Büsserach (Büsserach)
+5.
+Erschwil (Erschwil)
+6.
+Grindel (Grindel)
+7.
+Himmelried (Himmelried ohne Schindelboden)
+8.
+Kleinlützel (Kleinlützel)
+9.
+Meltingen (Meltingen)
+10.
+Oberkirch (Nunningen, Zullwil)
+
+4.2. Christkatholische Kirchgemeinden
+
 131.3
-d) Bezirk Gäu
-1. Egerkingen
-Egerkingen
 
-2. Härkingen
-Härkingen
+§ 5
+1
+Im Kanton Solothurn bestehen folgende christkatholischen Kirchgemeinden:
+a)
+Bezirke Solothurn, Lebern, Bucheggberg und Kriegstetten
+1.
+Solothurn (Solothurn, Balm b. Günsberg, Bellach, Feldbrunnen-St. Niklaus, Flumenthal, Günsberg, Hubersdorf, Kammersrohr, Langendorf, Lommiswil, Niederwil, Oberdorf, Riedholz,
+Rüttenen, Aetigkofen, Aetingen, Balm b. Messen, Bibern, Biezwil, Brügglen, Brunnenthal, Gossliwil, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüsslingen, Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Messen, Mühledorf, Nennigkofen, Oberramsern, Schnottwil, Tscheppach, Unterramsern, Aeschi, Biberist,
+Bolken, Deitingen, Derendingen, Etziken, Gerlafingen, Halten,
+Heinrichswil-Winstorf, Hersiwil, Horriwil, Hüniken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Obergerlafingen, Oekingen, Recherswil, Steinhof, Subingen, Zuchwil)
+2.
+Grenchen (Grenchen, Bettlach, Selzach)
+b)
+Bezirke Thal, Gäu, Olten und Gösgen
+1.*
+Region Olten (Olten, Wangen b. Olten, Starrkirch-Wil, Dulliken, Trimbach, Hauenstein-Ifenthal, Winznau, Wiesen, Hägendorf, Rickenbach, Kappel, Boningen, Gunzgen, Fulenbach,
+Egerkingen, Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen, Wolfwil, Aedermannsdorf,
+Balsthal, Gänsbrunnen, Herbetswil, Holderbank, Laupersdorf,
+Matzendorf, Mümliswil-Ramiswil, Welschenrohr)
+2.*
+…
+3.
+Schönenwerd-Niedergösgen
+(Schönenwerd,
+EppenbergWöschnau, Gretzenbach, Däniken, Walterswil-Rothacker, Niedergösgen, Obergösgen, Lostorf, Stüsslingen, Rohr, Obererlinsbach, Niedererlinsbach)
+4.*
+…
+5.*
+…
 
-3. Kestenholz
-Kestenholz
-
-4. Neuendorf
-Neuendorf
-
-5. Niederbuchsiten
-Niederbuchsiten
-
-6. Oberbuchsiten
-Oberbuchsiten
-
-7. Oensingen
-Oensingen
-
-8. Wolfwil
-Wolfwil
-
-e) Bezirk Olten
-1. Dulliken
-Dulliken
-
-2. Fulenbach
-Fulenbach
-
-3. Gretzenbach
-Däniken, Gretzenbach
-
-4. Gunzgen
-Gunzgen
-
-5. Hägendorf-Rickenbach
-Hägendorf, Rickenbach
-
-6. Kappel
-Boningen, Kappel
-
-7. Olten
-Olten, Starrkirch-Wil
-
-8. Schönenwerd
-Eppenberg-Wöschnau, Schönenwerd
-
-9. Walterswil-Rothacker
-Walterswil-Rothacker
-
-10. Wangen
-Wangen
+4.3. Evangelisch-reformierte Kirchgemeinden
+§ 6
+1
+Im Kanton Solothurn bestehen folgende evangelisch-reformierten Kirchgemeinden:
+a)
+Bezirke Solothurn und Lebern
+1.
+Grenchen-Bettlach (Grenchen, Bettlach)
+2.
+Solothurn (Solothurn, Balm b. Günsberg, Bellach, Feldbrunnen-St. Niklaus, Flumenthal, Günsberg, Hubersdorf, Kammersrohr, Langendorf, Lommiswil, Niederwil, Oberdorf, Riedholz,
+Rüttenen, Selzach)
 
 11
 
 131.3
-f) Bezirk Gösgen
-1. Erlinsbach
-Niedererlinsbach, Obererlinsbach
+b)
 
-2. Ifenthal
-Hauenstein-Ifenthal
+c)
 
-3. Kienberg
-Kienberg
+d)
 
-4. Lostorf
-Lostorf
+e)
 
-5. Niedergösgen
-Niedergösgen
+f)
 
-6. Obergösgen
-Obergösgen
-
-7. Stüsslingen
-Rohr, Stüsslingen
-
-8. Trimbach
-Trimbach
-
-9. Winznau
-Winznau
-
-10. Wisen
-Wisen
-
-g) Bezirk Dorneck
-1. Büren
-Büren
-
-2. Dornach
-Dornach
-
-3. Gempen
-Gempen
-
-4. Hochwald
-Hochwald
-
-5. Hofstetten-Flüh
-Hofstetten-Flüh
-
-6. Metzerlen
-Metzerlen
-
-7. Rodersdorf
-Rodersdorf
-
-8. Seewen
-Seewen
-
-9. St. Pantaleon
-Nuglar-St. Pantaleon
-
-10. Witterswil
-Bättwil, Witterswil
+g)
 
 12
 
+Bezirk Bucheggberg
+1.
+Aetingen-Mühledorf (Aetigkofen, Aetingen, Brügglen, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Mühledorf, Tscheppach,
+Unterramsern)
+2.
+Lüsslingen (Lüsslingen, Nennigkofen, Lüterkofen-Ichertswil)
+3.
+Messen (Bernische Gemeinden Etzelkofen, Mülchi, Ruppoldsried, Messen-Scheunen; solothurnische Gemeinden Balm,
+Brunnenthal, Ortsteil Gächliwil, Messen, Oberramsern)
+4.
+Oberwil (Bernische Gemeinde Oberwil; solothurnische Gemeinden Bibern, Biezwil, Gossliwil, Ortsteil Lüterswil, Schnottwil)
+Bezirk Wasseramt
+1.
+Biberist-Gerlafingen (Biberist, Ammannsegg, Lohn, Gerlafingen, Obergerlafingen)
+2.*
+Wasseramt (Derendingen, Aeschi, Bolken, Deitingen, Etziken,
+Halten, Heinrichswil-Winistorf, Hersiwil, Horriwil, Hüniken,
+Kriegstetten, Luterbach, Oekingen, Recherswil, Steinhof, Subingen, Zuchwil)
+Bezirk Thal
+1.*
+Thal (Aedermannsdorf, Balsthal, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr,
+Gänsbrunnen)
+2.*
+…
+Bezirk Gäu, Olten und Gösgen
+1.
+Erlinsbach (Obererlinsbach, Niedererlinsbach)
+2.
+Fulenbach (Fulenbach)
+3.
+Gäu (Egerkingen, Härkingen, Neuendorf, Niederbuchsiten,
+Oberbuchsiten, Gunzgen, Wolfwil)
+4.
+Oensingen (Oensingen, Kestenholz)
+5.
+Olten (Olten, Boningen, Dulliken, Hägendorf, Kappel, Rickenbach, Starrkirch-Wil, Walterswil, Wangen, Hauenstein-Ifenthal, Trimbach, Winznau, Wisen)
+6.*
+Niederamt (Schönenwerd, Däniken, Eppenberg-Wöschnau,
+Gretzenbach, Niedergösgen, Lostorf-Mahren, Obergösgen,
+Rohr, Stüsslingen)
+7.*
+Kienberg (Kienberg)
+Bezirk Dorneck
+1.
+Dornach-Gempen-Hochwald (Dornach, Gempen, Hochwald)
+2.
+Leimental (Bättwil, Hofstetten-Flüh, Metzerlen, Rodersdorf,
+Witterswil)
+3.
+Oristal (Büren, Nuglar-St. Pantaleon)
+4.
+Seewen (Seewen)
+Bezirk Thierstein
+1.
+Thierstein (Bärschwil, Beinwil, Breitenbach, Büsserach, Erschwil, Fehren, Grindel, Himmelried, Meltingen, Nunningen,
+Zullwil)
+2.
+Kleinlützel (Kleinlützel)
+
+5. Inkrafttreten und Referendum
+
 131.3
-h) Bezirk Thierstein
-1. Bärschwil
-Bärschwil
 
-2. Beinwil
-Beinwil
-
-3. Breitenbach
-Breitenbach, Fehren, von Himmelried: Schindelboden
-
-4. Büsserach
-Büsserach
-
-5. Erschwil
-Erschwil
-
-6. Grindel
-Grindel
-
-7. Himmelried
-Himmelried (ohne Schindelboden)
-
-8. Kleinlützel
-Kleinlützel
-
-9. Meltingen
-Meltingen
-
-10. Oberkirch
-Nunningen, Zullwil
-
-4.2. Christkatholische Kirchgemeinden
-§ 5.
-Im Kanton Solothurn bestehen folgende christkatholischen Kirchgemeinden:
-a) Bezirke Solothurn, Lebern, Bucheggberg und Kriegstetten
-1. Solothurn
-Solothurn, Balm b. Günsberg, Bellach, Feldbrunnen-St. Niklaus, Flumenthal, Günsberg, Hubersdorf, Kammersrohr, Langendorf, Lommiswil, Niederwil, Oberdorf, Riedholz, Rüttenen, Aetigkofen, Aetingen, Balm b. Messen, Bibern, Biezwil, Brügglen, Brunnenthal, Gossliwil, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüsslingen, Lüterkofen-Ichertswil, Lüterswil-Gächliwil,
-Messen, Mühledorf, Nennigkofen, Oberramsern, Schnottwil, Tscheppach, Unterramsern, Aeschi,
-Biberist, Bolken, Deitingen, Derendingen, Etziken, Gerlafingen, Halten, Heinrichswil-Winstorf,
-Hersiwil, Horriwil, Hüniken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Obergerlafingen, Oekingen, Recherswil, Steinhof, Subingen, Zuchwil
-
-2. Grenchen
-Grenchen, Bettlach, Selzach
+§ 7
+1
+Dieser Beschluss tritt rückwirkend auf den 1. Januar 1997 in Kraft und unterliegt dem fakultativen Referendum.
+Die Referendumsfrist ist am 19. Februar 1998 unbenutzt abgelaufen.
 
 13
 
 131.3
-b) Bezirke Thal, Gäu, Olten und Gösgen
-1
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.11.1998
+11.11.1998
 
-1. Region Olten )
-Olten, Wangen b. Olten, Starrkirch-Wil, Dulliken, Trimbach, Hauenstein-Ifenthal, Winznau,
-Wiesen, Hägendorf, Rickenbach, Kappel, Boningen, Gunzgen, Fulenbach, Egerkingen, Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen, Wolfwil, Aedermannsdorf, Balsthal, Gänsbrunnen, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr
-2
+Inkrafttreten
+01.01.1998
+01.01.1998
 
-2. ... )
-3. Schönenwerd-Niedergösgen
-Schönenwerd, Eppenberg-Wöschnau, Gretzenbach, Däniken, Walterswil-Rothacker, Niedergösgen, Obergösgen, Lostorf, Stüsslingen, Rohr, Obererlinsbach, Niedererlinsbach
-3
+11.11.1998
 
-4. ... )
-4
-5. ... )
+01.01.1998
 
-4.3 Evangelisch-reformierte Kirchgemeinden
-§ 6.
-Im Kanton Solothurn bestehen folgende evangelisch-reformierten
-Kirchgemeinden:
-a) Bezirke Solothurn und Lebern
-1. Grenchen-Bettlach
-Grenchen, Bettlach
+11.11.1998
 
-2. Solothurn
-Solothurn, Balm b. Günsberg, Bellach, Feldbrunnen-St. Niklaus, Flumenthal, Günsberg, Hubersdorf, Kammersrohr, Langendorf, Lommiswil, Niederwil, Oberdorf, Riedholz, Rüttenen, Selzach
+01.01.1998
 
-b) Bezirk Bucheggberg
-1. Aetingen-Mühledorf
-Aetigkofen, Aetingen, Brügglen, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Mühledorf,
-Tscheppach, Unterramsern
+11.11.1998
 
-2. Lüsslingen
-Lüsslingen, Nennigkofen, Lüterkofen-Ichertswil
+01.01.1998
 
-3. Messen
-Bernische Gemeinden Etzelkofen, Mülchi, Ruppoldsried, Messen-Scheunen; solothurnische Gemeinden Balm, Brunnenthal, Ortsteil Gächliwil, Messen, Oberramsern
+11.11.1998
 
-4. Oberwil
-Bernische Gemeinde Oberwil; solothurnische Gemeinden Bibern, Biezwil, Gossliwil, Ortsteil Lüterswil, Schnottwil
+01.01.1998
 
-________________
-1
+08.09.1999
 
-)
-)
-)
-4
-)
-2
-3
+01.01.1999
+
+08.05.2001
+
+01.01.2001
+
+08.05.2001
+08.05.2001
+
+01.01.2001
+01.01.2001
+
+08.05.2001
+08.05.2001
+08.05.2001
+
+01.01.2001
+01.01.2001
+01.01.2001
+
+24.02.2002
+
+01.01.2002
+
+26.03.2002
+26.03.2002
+
+01.01.2001
+01.01.2001
+
+26.03.2002
+
+01.01.2001
+
+24.09.2002
+24.09.2002
+
+01.01.2002
+01.01.2002
+
+24.09.2002
+
+01.01.2002
+
+24.09.2002
+
+01.01.2002
+
+24.09.2002
+
+01.01.2002
+
+05.01.2003
+29.01.2003
+
+01.07.2003
+01.01.2003
+
+29.01.2003
+
+01.01.2003
+
+29.01.2003
+
+01.01.2003
+
+29.01.2003
+
+01.01.2003
+
+29.01.2003
+
+01.01.2003
 
 14
 
-§ 5 Buchstabe b Ziffer 1 Fassung vom 24. Juni 2009.
-§ 5 Buchstabe b Ziffer 2 aufgehoben am 24. Juni 2009.
-§ 5 Buchstabe b Ziffer 4 aufgehoben am 8. September 1999.
-§ 5 Buchstabe b Ziffer 5 aufgehoben am 24. Juni 2009.
+Element
+§ 1 Abs. 1, c), 2.
+§ 1 Abs. 1, e),
+1.
+§ 2 Abs. 1, e),
+6.
+§ 2 Abs. 1, h),
+9.
+§ 3 Abs. 1, e),
+6.
+§ 3 Abs. 1, h),
+9.
+§ 5 Abs. 1, b),
+4.
+§ 1 Abs. 1, a),
+3.
+§ 1 Abs. 1, f), 1.
+§ 2 Abs. 1, b),
+3.
+§ 2 Abs. 1, i), 2.
+§ 3 Abs. 1, i), 2.
+§ 6 Abs. 1, e),
+6.
+§ 2 Abs. 1, h),
+8.
+§ 1 Abs. 1, f), 2.
+§ 2 Abs. 1, i),
+10.
+§ 3 Abs. 1, i),
+10.
+§ 1 Abs. 1, c), 3.
+§ 1 Abs. 1, e),
+2.
+§ 2 Abs. 1, e),
+4.
+§ 3 Abs. 1, e),
+4.
+§ 3 Abs. 1, h),
+8.
+§ 1 Abs. 1, g)
+§ 1 Abs. 1, a),
+4.
+§ 1 Abs. 1, d),
+2.
+§ 2 Abs. 1, b),
+7.
+§ 2 Abs. 1, k),
+2.
+§ 3 Abs. 1, b),
+3.
+
+Änderung
+eingefügt
+eingefügt
+
+GS Fundstelle
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+eingefügt
+
+-
+
+eingefügt
+aufgehoben
+
+-
+
+aufgehoben
+aufgehoben
+geändert
+
+-
+
+aufgehoben
+
+-
+
+eingefügt
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+eingefügt
+eingefügt
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+eingefügt
+eingefügt
+
+-
+
+eingefügt
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
 
 131.3
-c) Bezirk Wasseramt
-1. Biberist-Gerlafingen
-Biberist, Ammannsegg, Lohn, Gerlafingen, Obergerlafingen
-1
+Beschluss
+29.01.2003
 
-2. Wasseramt )
-Derendingen, Aeschi, Bolken, Deitingen, Etziken, Halten, Heinrichswil-Winistorf, Hersiwil, Horriwil, Hüniken, Kriegstetten, Luterbach, Oekingen, Recherswil, Steinhof, Subingen, Zuchwil
+Inkrafttreten
+01.01.2003
 
-d) Bezirk Thal
-1. Thal
-Aedermannsdorf, Balsthal, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil2
-Ramiswil, Welschenrohr, Gänsbrunnen )
-3
+29.01.2003
 
-2. ... )
-e) Bezirk Gäu, Olten und Gösgen
-1. Erlinsbach
-Obererlinsbach, Niedererlinsbach
+01.01.2003
 
-2. Fulenbach
-Fulenbach
+06.05.2003
+06.05.2003
+06.05.2003
 
-3. Gäu
-Egerkingen, Härkingen, Neuendorf, Niederbuchsiten, Oberbuchsiten, Gunzgen, Wolfwil
+01.01.2003
+01.01.2003
+01.01.2003
 
-4. Oensingen
-Oensingen, Kestenholz
+06.05.2003
+06.05.2003
 
-5. Olten
-Olten, Boningen, Dulliken, Hägendorf, Kappel, Rickenbach, Starrkirch-Wil, Walterswil, Wangen,
-Hauenstein-Ifenthal, Trimbach, Winznau, Wisen
-4
+01.01.2003
+01.01.2003
 
-6. Niederamt )
-Schönenwerd, Däniken, Eppenberg-Wöschnau, Gretzenbach, Niedergösgen, Lostorf-Mahren,
-Obergösgen, Rohr, Stüsslingen
-5
+06.05.2003
+05.11.2003
 
-7. Kienberg )
-Kienberg
+01.01.2003
+01.07.2003
 
-f) Bezirk Dorneck
-1. Dornach-Gempen-Hochwald
-Dornach, Gempen, Hochwald
+05.11.2003
 
-2. Leimental
-Bättwil, Hofstetten-Flüh, Metzerlen, Rodersdorf, Witterswil
+01.07.2003
 
-3. Oristal
-Büren, Nuglar-St. Pantaleon
+05.11.2003
 
-4. Seewen
-Seewen
+01.07.2003
 
-________________
-1
+17.03.2004
+17.03.2004
 
-)
-)
-)
-4
-)
-5
-)
-2
-3
+01.01.2004
+01.01.2004
 
-§ 6 Buchstabe c Ziffer 2 Fassung vom 11. März 2008.
-§ 6 Buchstabe d Ziffer 1 Fassung vom 24. Januar 2006.
-§ 6 Buchstabe d Ziffer 2 aufgehoben am 24. Januar 2006.
-§ 6 Buchstabe e Ziffer 6 Fassung vom 8. Mai 2001.
-§ 6 Buchstabe e Ziffer 7 angefügt am 25. Januar 2005.
+17.03.2004
+
+01.01.2004
+
+25.01.2005
+
+01.01.2005
+
+11.05.2005
+11.05.2005
+11.05.2005
+11.05.2005
+11.05.2005
+11.05.2005
+24.01.2006
+
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2006
+
+24.01.2006
+
+01.01.2006
+
+24.01.2006
+
+01.01.2006
+
+24.01.2006
+
+01.01.2006
+
+24.01.2006
+
+01.01.2006
+
+24.01.2006
+
+01.01.2006
+
+24.01.2006
+
+01.01.2006
+
+24.01.2006
+
+01.01.2006
+
+24.01.2006
+
+01.01.2006
+
+24.01.2006
+
+01.01.2006
+
+15.05.2007
+
+01.01.2007
+
+Element
+§ 3 Abs. 1, b),
+7.
+§ 3 Abs. 1, k),
+2.
+§ 1 Abs. 1, c), 4.
+§ 1 Abs. 1, f), 3.
+§ 2 Abs. 1, e),
+3.
+§ 2 Abs. 1, i), 7.
+§ 3 Abs. 1, e),
+3.
+§ 3 Abs. 1, i), 7.
+§ 1 Abs. 1, g),
+1.
+§ 2 Abs. 1, d),
+9.
+§ 3 Abs. 1, d),
+10.
+§ 1 Abs. 1, c), 5.
+§ 2 Abs. 1, e),
+1.
+§ 3 Abs. 1, e),
+1.
+§ 6 Abs. 1, e),
+7.
+§ 1 Abs. 1, f), 4.
+§ 1 Abs. 1, f), 5.
+§ 2 Abs. 1, i), 1.
+§ 2 Abs. 1, i), 8.
+§ 3 Abs. 1, i), 1.
+§ 3 Abs. 1, i), 8.
+§ 1 Abs. 1, b),
+2.
+§ 1 Abs. 1, e),
+3.
+§ 2 Abs. 1, c),
+11.
+§ 2 Abs. 1, g),
+11.
+§ 2 Abs. 1, h),
+4.
+§ 2 Abs. 1, h),
+6.
+§ 3 Abs. 1, c),
+11.
+§ 3 Abs. 1, h),
+4.
+§ 6 Abs. 1, d),
+1.
+§ 6 Abs. 1, d),
+2.
+§ 1 Abs. 1, g),
+2.
+
+Änderung
+aufgehoben
+
+GS Fundstelle
+-
+
+aufgehoben
+
+-
+
+eingefügt
+eingefügt
+aufgehoben
+
+-
+
+aufgehoben
+aufgehoben
+
+-
+
+aufgehoben
+eingefügt
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+eingefügt
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+eingefügt
+
+-
+
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+
+-
+
+eingefügt
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+geändert
+
+-
+
+aufgehoben
+
+-
+
+eingefügt
+
+-
 
 15
 
 131.3
-g) Bezirk Thierstein
-1. Thierstein
-Bärschwil, Beinwil, Breitenbach, Büsserach, Erschwil, Fehren, Grindel, Himmelried, Meltingen,
-Nunningen, Zullwil
+Beschluss
+15.05.2007
 
-2. Kleinlützel
-Kleinlützel
+Inkrafttreten
+01.01.2007
 
-5. Inkrafttreten und Referendum
-1
+15.05.2007
 
-§ 7.
-Dieser Beschluss tritt rückwirkend auf den 1. Januar 1997 in Kraft )
-und unterliegt dem fakultativen Referendum.
-Die Referendumsfrist ist am 19. Februar 1998 unbenutzt abgelaufen.
+01.01.2007
 
-________________
-1
+15.05.2007
 
-)
+01.01.2007
+
+15.05.2007
+
+01.01.2007
+
+11.03.2008
+
+01.01.2008
+
+11.03.2008
+11.03.2008
+
+01.01.2008
+01.01.2008
+
+11.03.2008
+
+01.01.2008
+
+11.03.2008
+11.03.2008
+
+01.01.2008
+01.01.2008
+
+11.03.2008
+11.03.2008
+24.06.2009
+
+01.01.2008
+01.01.2008
+01.01.2010
+
+24.06.2009
+24.06.2009
+24.06.2009
+24.06.2009
+24.06.2009
+
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+
+24.06.2009
+
+01.01.2010
+
+24.06.2009
+
+01.01.2010
+
+24.06.2009
+
+01.01.2009
+
+24.06.2009
+
+01.01.2009
+
+24.06.2009
+
+01.01.2009
+
+04.11.2009
+
+01.08.2009
+
+04.11.2009
+
+01.08.2009
+
+04.11.2009
+
+01.08.2009
+
+26.01.2010
+26.01.2010
+26.01.2010
+08.12.2010
+
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
 
 16
 
-Inkrafttreten der Änderungen vom:
-- 11. November 1998 am 1. Januar 1998;
-- 8. September 1999 am 1. Januar 1999;
-- 8. Mai 2001 am 1. Januar 2001;
-- 26. März 2002 am 1. Januar 2001;
-- 24. September 2002 am 1. Januar 2002;
-- 29. Januar 2003 am 1. Januar 2003;
-- 6. Mai 2003 am 1. Januar 2003;
-- 5. November 2003 am 1. Juli 2003;
-- 17. März 2004 am 1. Januar 2004;
-- 25. Januar 2005 am 1. Januar 2005;
-- 11. Mai 2005 am 1. Januar 2005;
-- 24. Januar 2006 am 1. Januar 2006;
-- 15. Mai 2007 am 1. Januar 2007;
-- 11. März 2008 am 1. Januar 2008;
-- 24. Juni 2009 am 1. Januar 2009;
-- 24. Juni 2009 am 1. Januar 2010;
-- 4. November 2009 am 1. August 2009;
-- 26. Januar 2010 am 1. Januar 2010.
+Element
+§ 2 Abs. 1, c),
+17.
+§ 2 Abs. 1, d),
+19.
+§ 3 Abs. 1, c),
+17.
+§ 3 Abs. 1, d),
+20.
+§ 1 Abs. 1, g),
+3.
+§ 1 Abs. 1, h)
+§ 1 Abs. 1, h),
+1.
+§ 2 Abs. 1, d),
+10.
+§ 2 Abs. 1, f), 6.
+§ 3 Abs. 1, d),
+11.
+§ 3 Abs. 1, f), 6.
+§ 6 Abs. 1, c), 2.
+§ 1 Abs. 1, b),
+3.
+§ 1 Abs. 1, i)
+§ 1 Abs. 1, i), 1.
+§ 2 Abs. 1, c), 3.
+§ 2 Abs. 1, c), 7.
+§ 2 Abs. 1, c),
+15.
+§ 3 Abs. 1, c),
+15.
+§ 3 Abs. 1, g),
+11.
+§ 5 Abs. 1, b),
+1.
+§ 5 Abs. 1, b),
+2.
+§ 5 Abs. 1, b),
+5.
+§ 1 Abs. 1, e),
+4.
+§ 2 Abs. 1, h),
+2.
+§ 3 Abs. 1, h),
+2.
+§ 1 Abs. 1, f), 6.
+§ 2 Abs. 1, i), 6.
+§ 3 Abs. 1, i), 6.
+§ 2 Abs. 1, b),
+10.
+
+Änderung
+aufgehoben
+
+GS Fundstelle
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+eingefügt
+
+-
+
+eingefügt
+eingefügt
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+aufgehoben
+
+-
+
+aufgehoben
+geändert
+eingefügt
+
+-
+
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+
+-
+
+geändert
+
+-
+
+aufgehoben
+
+-
+
+geändert
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+eingefügt
+
+-
+
+aufgehoben
+
+-
+
+aufgehoben
+
+-
+
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+
+-
+
+131.3
+Änderungstabelle - Nach Artikel
+Element
+§ 1 Abs. 1, a),
+3.
+§ 1 Abs. 1, a),
+4.
+§ 1 Abs. 1, b),
+2.
+§ 1 Abs. 1, b),
+3.
+§ 1 Abs. 1, c), 2.
+§ 1 Abs. 1, c), 3.
+§ 1 Abs. 1, c), 4.
+§ 1 Abs. 1, c), 5.
+§ 1 Abs. 1, d),
+2.
+§ 1 Abs. 1, e),
+1.
+§ 1 Abs. 1, e),
+2.
+§ 1 Abs. 1, e),
+3.
+§ 1 Abs. 1, e),
+4.
+§ 1 Abs. 1, f), 1.
+§ 1 Abs. 1, f), 2.
+§ 1 Abs. 1, f), 3.
+§ 1 Abs. 1, f), 4.
+§ 1 Abs. 1, f), 5.
+§ 1 Abs. 1, f), 6.
+§ 1 Abs. 1, g)
+§ 1 Abs. 1, g),
+1.
+§ 1 Abs. 1, g),
+2.
+§ 1 Abs. 1, g),
+3.
+§ 1 Abs. 1, h)
+§ 1 Abs. 1, h),
+1.
+§ 1 Abs. 1, i)
+§ 1 Abs. 1, i), 1.
+§ 2 Abs. 1, b),
+3.
+§ 2 Abs. 1, b),
+7.
+§ 2 Abs. 1, b),
+10.
+§ 2 Abs. 1, c), 3.
+§ 2 Abs. 1, c), 7.
+§ 2 Abs. 1, c),
+11.
+
+Beschluss
+08.05.2001
+
+Inkrafttreten
+01.01.2001
+
+Änderung
+eingefügt
+
+GS Fundstelle
+-
+
+29.01.2003
+
+01.01.2003
+
+eingefügt
+
+-
+
+24.01.2006
+
+01.01.2006
+
+eingefügt
+
+-
+
+24.06.2009
+
+01.01.2010
+
+eingefügt
+
+-
+
+11.11.1998
+24.09.2002
+06.05.2003
+17.03.2004
+29.01.2003
+
+01.01.1998
+01.01.2002
+01.01.2003
+01.01.2004
+01.01.2003
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+-
+
+11.11.1998
+
+01.01.1998
+
+eingefügt
+
+-
+
+24.09.2002
+
+01.01.2002
+
+eingefügt
+
+-
+
+24.01.2006
+
+01.01.2006
+
+eingefügt
+
+-
+
+04.11.2009
+
+01.08.2009
+
+eingefügt
+
+-
+
+08.05.2001
+26.03.2002
+06.05.2003
+11.05.2005
+11.05.2005
+26.01.2010
+05.01.2003
+05.11.2003
+
+01.01.2001
+01.01.2001
+01.01.2003
+01.01.2005
+01.01.2005
+01.01.2010
+01.07.2003
+01.07.2003
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+-
+
+15.05.2007
+
+01.01.2007
+
+eingefügt
+
+-
+
+11.03.2008
+
+01.01.2008
+
+eingefügt
+
+-
+
+11.03.2008
+11.03.2008
+
+01.01.2008
+01.01.2008
+
+eingefügt
+eingefügt
+
+-
+
+24.06.2009
+24.06.2009
+08.05.2001
+
+01.01.2010
+01.01.2010
+01.01.2001
+
+eingefügt
+eingefügt
+aufgehoben
+
+-
+
+29.01.2003
+
+01.01.2003
+
+aufgehoben
+
+-
+
+08.12.2010
+
+01.01.2011
+
+aufgehoben
+
+-
+
+24.06.2009
+24.06.2009
+24.01.2006
+
+01.01.2010
+01.01.2010
+01.01.2006
+
+aufgehoben
+aufgehoben
+aufgehoben
+
+-
+
+17
+
+131.3
+Element
+§ 2 Abs. 1, c),
+15.
+§ 2 Abs. 1, c),
+17.
+§ 2 Abs. 1, d),
+9.
+§ 2 Abs. 1, d),
+10.
+§ 2 Abs. 1, d),
+19.
+§ 2 Abs. 1, e),
+1.
+§ 2 Abs. 1, e),
+3.
+§ 2 Abs. 1, e),
+4.
+§ 2 Abs. 1, e),
+6.
+§ 2 Abs. 1, f), 6.
+§ 2 Abs. 1, g),
+11.
+§ 2 Abs. 1, h),
+2.
+§ 2 Abs. 1, h),
+4.
+§ 2 Abs. 1, h),
+6.
+§ 2 Abs. 1, h),
+8.
+§ 2 Abs. 1, h),
+9.
+§ 2 Abs. 1, i), 1.
+§ 2 Abs. 1, i), 2.
+§ 2 Abs. 1, i), 6.
+§ 2 Abs. 1, i), 7.
+§ 2 Abs. 1, i), 8.
+§ 2 Abs. 1, i),
+10.
+§ 2 Abs. 1, k),
+2.
+§ 3 Abs. 1, b),
+3.
+§ 3 Abs. 1, b),
+7.
+§ 3 Abs. 1, c),
+11.
+§ 3 Abs. 1, c),
+15.
+§ 3 Abs. 1, c),
+17.
+§ 3 Abs. 1, d),
+10.
+
+18
+
+Beschluss
+24.06.2009
+
+Inkrafttreten
+01.01.2010
+
+Änderung
+aufgehoben
+
+GS Fundstelle
+-
+
+15.05.2007
+
+01.01.2007
+
+aufgehoben
+
+-
+
+05.11.2003
+
+01.07.2003
+
+aufgehoben
+
+-
+
+11.03.2008
+
+01.01.2008
+
+aufgehoben
+
+-
+
+15.05.2007
+
+01.01.2007
+
+aufgehoben
+
+-
+
+17.03.2004
+
+01.01.2004
+
+aufgehoben
+
+-
+
+06.05.2003
+
+01.01.2003
+
+aufgehoben
+
+-
+
+24.09.2002
+
+01.01.2002
+
+aufgehoben
+
+-
+
+11.11.1998
+
+01.01.1998
+
+aufgehoben
+
+-
+
+11.03.2008
+24.01.2006
+
+01.01.2008
+01.01.2006
+
+aufgehoben
+aufgehoben
+
+-
+
+04.11.2009
+
+01.08.2009
+
+aufgehoben
+
+-
+
+24.01.2006
+
+01.01.2006
+
+aufgehoben
+
+-
+
+24.01.2006
+
+01.01.2006
+
+aufgehoben
+
+-
+
+24.02.2002
+
+01.01.2002
+
+aufgehoben
+
+-
+
+11.11.1998
+
+01.01.1998
+
+aufgehoben
+
+-
+
+11.05.2005
+08.05.2001
+26.01.2010
+06.05.2003
+11.05.2005
+26.03.2002
+
+01.01.2005
+01.01.2001
+01.01.2010
+01.01.2003
+01.01.2005
+01.01.2001
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+-
+
+29.01.2003
+
+01.01.2003
+
+aufgehoben
+
+-
+
+29.01.2003
+
+01.01.2003
+
+aufgehoben
+
+-
+
+29.01.2003
+
+01.01.2003
+
+aufgehoben
+
+-
+
+24.01.2006
+
+01.01.2006
+
+aufgehoben
+
+-
+
+24.06.2009
+
+01.01.2010
+
+geändert
+
+-
+
+15.05.2007
+
+01.01.2007
+
+aufgehoben
+
+-
+
+05.11.2003
+
+01.07.2003
+
+aufgehoben
+
+-
+
+131.3
+Element
+§ 3 Abs. 1, d),
+11.
+§ 3 Abs. 1, d),
+20.
+§ 3 Abs. 1, e),
+1.
+§ 3 Abs. 1, e),
+3.
+§ 3 Abs. 1, e),
+4.
+§ 3 Abs. 1, e),
+6.
+§ 3 Abs. 1, f), 6.
+§ 3 Abs. 1, g),
+11.
+§ 3 Abs. 1, h),
+2.
+§ 3 Abs. 1, h),
+4.
+§ 3 Abs. 1, h),
+8.
+§ 3 Abs. 1, h),
+9.
+§ 3 Abs. 1, i), 1.
+§ 3 Abs. 1, i), 2.
+§ 3 Abs. 1, i), 6.
+§ 3 Abs. 1, i), 7.
+§ 3 Abs. 1, i), 8.
+§ 3 Abs. 1, i),
+10.
+§ 3 Abs. 1, k),
+2.
+§ 5 Abs. 1, b),
+1.
+§ 5 Abs. 1, b),
+2.
+§ 5 Abs. 1, b),
+4.
+§ 5 Abs. 1, b),
+5.
+§ 6 Abs. 1, c), 2.
+§ 6 Abs. 1, d),
+1.
+§ 6 Abs. 1, d),
+2.
+§ 6 Abs. 1, e),
+6.
+§ 6 Abs. 1, e),
+7.
+
+Beschluss
+11.03.2008
+
+Inkrafttreten
+01.01.2008
+
+Änderung
+aufgehoben
+
+GS Fundstelle
+-
+
+15.05.2007
+
+01.01.2007
+
+aufgehoben
+
+-
+
+17.03.2004
+
+01.01.2004
+
+aufgehoben
+
+-
+
+06.05.2003
+
+01.01.2003
+
+aufgehoben
+
+-
+
+24.09.2002
+
+01.01.2002
+
+aufgehoben
+
+-
+
+11.11.1998
+
+01.01.1998
+
+aufgehoben
+
+-
+
+11.03.2008
+24.06.2009
+
+01.01.2008
+01.01.2010
+
+aufgehoben
+aufgehoben
+
+-
+
+04.11.2009
+
+01.08.2009
+
+aufgehoben
+
+-
+
+24.01.2006
+
+01.01.2006
+
+aufgehoben
+
+-
+
+24.09.2002
+
+01.01.2002
+
+aufgehoben
+
+-
+
+11.11.1998
+
+01.01.1998
+
+aufgehoben
+
+-
+
+11.05.2005
+08.05.2001
+26.01.2010
+06.05.2003
+11.05.2005
+26.03.2002
+
+01.01.2005
+01.01.2001
+01.01.2010
+01.01.2003
+01.01.2005
+01.01.2001
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+-
+
+29.01.2003
+
+01.01.2003
+
+aufgehoben
+
+-
+
+24.06.2009
+
+01.01.2009
+
+geändert
+
+-
+
+24.06.2009
+
+01.01.2009
+
+aufgehoben
+
+-
+
+08.09.1999
+
+01.01.1999
+
+aufgehoben
+
+-
+
+24.06.2009
+
+01.01.2009
+
+aufgehoben
+
+-
+
+11.03.2008
+24.01.2006
+
+01.01.2008
+01.01.2006
+
+geändert
+geändert
+
+-
+
+24.01.2006
+
+01.01.2006
+
+aufgehoben
+
+-
+
+08.05.2001
+
+01.01.2001
+
+geändert
+
+-
+
+25.01.2005
+
+01.01.2005
+
+eingefügt
+
+-
+
+19
