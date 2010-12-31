@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.04"
 title: "Règlement sur le registre foncier"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/176498/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31519"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Tableau historique
 du 7 septembre 1988
 (Entrée en vigueur : 1 er octobre 1988)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les articles 86 à 93 de la loi d’application du code civil et du code des obligations, du 7 mai 1981,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les articles 166 à 187 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (7),
 arrête :
 
 Chapitre I Organisation
@@ -164,10 +164,12 @@ Entrée en vigueur
 16.06.1999
 15.12.1999
 28.02.2006
+01.01.2011
 
 24.06.1999
 01.01.2000
 28.02.2006
+01.01.2011
 
 Modifications :
 1. n.t. : dénomination du département (1)
@@ -178,3 +180,4 @@ a. : 17, chap. III (19-22)
 4. n.t. : 13/1; a. : 11/5
 5. a. : 23-25
 6. n.t. : rectification selon 7C/1, B 2 05 (1)
+7. n.t. : rectification selon 7C/1, B 2 05 (cons.)
