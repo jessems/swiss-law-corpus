@@ -3,11 +3,611 @@ jurisdiction: "BL"
 number: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/14642/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/14652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3496"
 format: "pdf"
 ---
+
+1
+
+833
+
+Ergänzungsleistungsgesetz zur AHV und IV
+Vom 15. Februar 1973 (Stand 1. Januar 2011)
+
+Der Landrat des Kantons Basel-Landschaft,
+gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841), *
+beschliesst:2)
+
+1 Allgemeine Bestimmungen
+§ 1*
+Zweck
+1
+Dieses Gesetz regelt die Ausrichtung von Leistungen nach der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
+§ 1a *
+Heime
+1
+Als im bundesrechtlichen Sinne kantonal anerkannte Heime gelten:
+a.
+die gemäss der kantonalen Sozialhilfegesetzgebung generell anerkannten sowie für die Aufenthaltsdauer einer bestimmten Person anerkannten
+Heime;
+b.
+die übrigen Heime gemäss der kantonalen Sozialhilfegesetzgebung bis
+zum 31. Dezember 2010, sofern eine Tarifvereinbarung mit dem Kanton
+besteht;
+c.
+die auf den kantonalen Pflegeheimlisten aufgeführten Heime;
+d.
+die aufgrund interkantonaler Vereinbarungen anerkannten Heime.
+§ 2*
+Persönliche Auslagen
+1
+Der Regierungsrat legt für Personen, die in Heimen oder Spitälern leben, die
+Höhe der Beiträge für persönliche Auslagen fest.
+
+1) SGS 100, GS 29.276
+2) In der Volksabstimmung vom 20. Mai 1973 angenommen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.130
+
+833
+
+2
+§ 2a *
+
+Anrechenbare Kosten in Alters- und Pflegeheimen und in
+Spitälern
+1
+Der Regierungsrat kann für Personen, die in Alters- und Pflegeheimen oder in
+Spitälern leben, die anrechenbaren Heim- und Spitalkosten begrenzen.
+2
+Er orientiert sich dabei an den Taxen der gemeinnützigen Alters- und Pflegeheime sowie der kantonalen Krankenhäuser für Unterbringung und Betreuung
+sowie am Kostenanteil der versicherten Person für Pflegeleistungen. *
+§ 2b *
+
+Anrechenbare Kosten in Heimen für Kinder, Jugendliche und
+Erwachsene
+1
+Bei Personen, die in einem Heim leben, gelten die Taxen als anrechenbare
+Heimkosten.
+§ 2c *
+Krankheits- und Behinderungskosten
+1
+Der Regierungsrat legt fest:
+a.
+die Vergütungen für die einzelnen Krankheits- und Behinderungskosten,
+b.
+die Höchstbeträge für die zusätzlich zur jährlichen Ergänzungsleistung
+vergüteten Krankheits- und Behinderungskosten.
+2
+Er orientiert sich bei der Festlegung der Vergütungen gemäss Absatz 1 Buchstabe a an einer wirtschaftlichen und zweckmässigen Leistungserbringung.
+§ 3*
+
+…
+
+§ 4*
+
+…
+
+§ 5*
+
+…
+
+2 Organisation und Verfahren
+§ 6
+Durchführungsorgane und Verwaltungskosten
+1
+Die Durchführung dieses Gesetzes wird der Ausgleichskasse des Kantons
+Basel-Landschaft übertragen. Die sich daraus ergebenden Verwaltungskosten
+werden ihr aus der Staatskasse vergütet. Die Ausgleichskasse informiert die
+möglichen Anspruchsberechtigten durch regelmässige und gezielte Massnahmen. *
+2
+Die Mitwirkung der Gemeindezweigstellen richtet sich sinngemäss nach der
+Gesetzgebung über die Alters- und Hinterlassenenversicherung. Die Kosten,
+die den Gemeindezweigstellen aufgrund dieses Gesetzes erwachsen, gehen
+zulasten der Einwohnergemeinden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.130
+
+3
+
+833
+
+§ 7
+Auskunfts- und Schweigepflicht
+1
+Die Verwaltungs- und Rechtspflegebehörden des Kantons und der Gemeinden, die Arbeitgeber und alle Stellen, die den Anspruchsberechtigten betreuen,
+sind verpflichtet, der kantonalen Ausgleichskasse und den Gemeindezweigstellen unentgeltlich die zur Durchführung dieses Gesetzes erforderlichen Auskünfte zu erteilen und die nötigen Unterlagen einzureichen.
+2
+Wer für sich oder einen andern eine Ergänzungsleistung beansprucht, eine
+solche bezieht oder zur Gesuchseinreichung befugt ist, hat der kantonalen
+Ausgleichskasse alle Auskünfte zu erteilen und die Unterlagen einzureichen,
+die zur Prüfung der persönlichen und wirtschaftlichen Verhältnisse erforderlich
+sind.
+3
+Die mit der Durchführung dieses Gesetzes betrauten Organe haben über ihre
+Wahrnehmungen Dritten gegenüber Verschwiegenheit zu bewahren.
+§ 8
+Pflicht zur Meldung von Änderungen
+1
+Der Anspruchsberechtigte, sein gesetzlicher Vertreter oder die Person bzw.
+Behörde, welcher die Ergänzungsleistung ausbezahlt wird, hat der Gemeindezweigstelle zuhanden der kantonalen Ausgleichskasse oder dieser direkt von
+jeder Änderung der persönlichen und von jeder wesentlichen Änderung der
+wirtschaftlichen Verhältnisse des Anspruchsberechtigten unverzüglich Mitteilung zu machen.
+§ 9
+Buchführung
+1
+Die kantonale Ausgleichskasse hat über die Ergänzungsleistungen gesondert
+Buch zu führen. Die Buchführung ist jährlich durch die externe Revisionsstelle
+der kantonalen Ausgleichskasse zu prüfen.
+§ 10
+Berichterstattung
+1
+Die kantonale Ausgleichskasse erstattet über die Ergänzungsleistungen jährlich Bericht und legt die Jahresrechnung vor.
+
+3 Rechtspflege
+§ 11 *
+Einsprache
+1
+Gegen Verfügungen der Ausgleichskasse Basel-Landschaft kann innerhalb
+von 30 Tagen bei dieser schriftlich oder bei persönlicher Vorsprache mündlich
+und begründet Einsprache erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.130
+
+833
+
+4
+
+§ 12 *
+Beschwerde
+1
+Gegen Einspracheentscheide der Ausgleichskasse Basel-Landschaft und
+Verfügungen der Ausgleichskasse Basel-Landschaft, gegen welche eine Einsprache ausgeschlossen ist, kann innert 30 Tagen beim Kantonsgericht, Abteilung Sozialversicherungsrecht, schriftlich und begründet Beschwerde erhoben
+werden.
+
+4 Finanzierung
+§ 13 *
+Finanzierung
+1
+Der jährlich auf den Kanton entfallende Anteil an die Aufwendungen für die
+Ergänzungsleistungen wird wie folgt getragen:
+a.
+68% vom Kanton,
+b.
+32% von den Einwohnergemeinden anteilsmässig nach Massgabe ihrer
+Einwohnerzahl.
+
+5 Schlussbestimmungen
+§ 14 *
+
+…
+
+§ 15
+Aufhebung bisherigen Rechts
+1
+Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden das Gesetz
+vom 7. März 19661) über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung und der Landratsbeschluss vom 2. November
+19722) betreffend die Erhöhung der Einkommensgrenzen und der Einkommensabzüge für die Ausrichtung von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung aufgehoben.
+§ 16
+Inkrafttreten, Verordnung
+1
+Der Landrat bestimmt das Inkrafttreten dieses Gesetzes. 3)
+2
+Der Regierungsrat erlässt die Verordnung zu diesem Gesetz. *
+
+1) GS 23.286
+2) GS 24.835
+3) Durch LRB vom 4. Januar 1973 rückwirkend auf den 1. Januar 1973 in Kraft gesetzt; vom Bund am 30. Juli 1973 genehmigt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.130
+
+833
+
+5
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+15.02.1973
+
+01.01.1973
+
+Erlass
+
+Erstfassung
+
+GS 25.130
+
+11.02.1999
+
+01.01.1999
+
+§4
+
+aufgehoben
+
+GS 34.305
+
+11.02.1999
+
+01.01.1999
+
+§ 6 Abs. 1
+
+geändert
+
+GS 34.305
+
+11.02.1999
+
+01.01.1999
+
+§ 16 Abs. 2
+
+geändert
+
+GS 34.305
+
+21.06.2007
+
+01.01.2008
+
+Ingress
+
+geändert
+
+GS 36.268
+
+21.06.2007
+
+01.01.2008
+
+§1
+
+totalrevidiert
+
+GS 36.268
+
+21.06.2007
+
+01.01.2008
+
+§ 1a
+
+eingefügt
+
+GS 36.268
+
+21.06.2007
+
+01.01.2008
+
+§2
+
+totalrevidiert
+
+GS 36.268
+
+21.06.2007
+
+01.01.2008
+
+§ 2a
+
+eingefügt
+
+GS 36.268
+
+21.06.2007
+
+01.01.2008
+
+§ 2b
+
+eingefügt
+
+GS 36.268
+
+21.06.2007
+
+01.01.2008
+
+§ 2c
+
+eingefügt
+
+GS 36.268
+
+21.06.2007
+
+01.01.2008
+
+§3
+
+aufgehoben
+
+GS 36.268
+
+21.06.2007
+
+01.01.2008
+
+§5
+
+aufgehoben
+
+GS 36.268
+
+21.06.2007
+
+01.01.2008
+
+§ 11
+
+totalrevidiert
+
+GS 36.268
+
+21.06.2007
+
+01.01.2008
+
+§ 12
+
+totalrevidiert
+
+GS 36.268
+
+25.06.2009
+
+01.01.2010
+
+§ 13
+
+totalrevidiert
+
+GS 36.1180
+
+25.06.2009
+
+01.01.2010
+
+§ 14
+
+aufgehoben
+
+GS 36.1180
+
+09.12.2010
+
+01.01.2011
+
+§ 2a Abs. 2
+
+geändert
+
+GS 37.483
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.130
+
+833
+
+6
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+15.02.1973
+
+01.01.1973
+
+Erstfassung
+
+GS 25.130
+
+Ingress
+
+21.06.2007
+
+01.01.2008
+
+geändert
+
+GS 36.268
+
+§1
+
+21.06.2007
+
+01.01.2008
+
+totalrevidiert
+
+GS 36.268
+
+§ 1a
+
+21.06.2007
+
+01.01.2008
+
+eingefügt
+
+GS 36.268
+
+§2
+
+21.06.2007
+
+01.01.2008
+
+totalrevidiert
+
+GS 36.268
+
+§ 2a
+
+21.06.2007
+
+01.01.2008
+
+eingefügt
+
+GS 36.268
+
+§ 2a Abs. 2
+
+09.12.2010
+
+01.01.2011
+
+geändert
+
+GS 37.483
+
+§ 2b
+
+21.06.2007
+
+01.01.2008
+
+eingefügt
+
+GS 36.268
+
+§ 2c
+
+21.06.2007
+
+01.01.2008
+
+eingefügt
+
+GS 36.268
+
+§3
+
+21.06.2007
+
+01.01.2008
+
+aufgehoben
+
+GS 36.268
+
+§4
+
+11.02.1999
+
+01.01.1999
+
+aufgehoben
+
+GS 34.305
+
+§5
+
+21.06.2007
+
+01.01.2008
+
+aufgehoben
+
+GS 36.268
+
+§ 6 Abs. 1
+
+11.02.1999
+
+01.01.1999
+
+geändert
+
+GS 34.305
+
+§ 11
+
+21.06.2007
+
+01.01.2008
+
+totalrevidiert
+
+GS 36.268
+
+§ 12
+
+21.06.2007
+
+01.01.2008
+
+totalrevidiert
+
+GS 36.268
+
+§ 13
+
+25.06.2009
+
+01.01.2010
+
+totalrevidiert
+
+GS 36.1180
+
+§ 14
+
+25.06.2009
+
+01.01.2010
+
+aufgehoben
+
+GS 36.1180
+
+§ 16 Abs. 2
+
+11.02.1999
+
+01.01.1999
+
+geändert
+
+GS 34.305
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.130
 
 Erlasstitel
 
@@ -21,15 +621,8 @@ GS-Nr.
 
 25.130
 
-833
-
-Ergänzungsleistungsgesetz
-zur AHV und IV
-
 Erlassdatum 15. Februar 1973
 In Kraft seit
-
-1
 
 1. Januar 1973
 
@@ -45,6 +638,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+09.12.2010
+
+37.481
+
+01.01.2011
+
+Mit EG KVG
 
 25.06.2009
 
@@ -83,236 +684,3 @@ Traktandum 4; LRV 1998-229
 28.161
 
 01.01.1983
-
-Vom 15. Februar 1973 1
-
-GS 25.130
-
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 2 , beschliesst:3
-
-1.
-
-Allgem eine Bestimmungen
-
-§ 14
-Zweck
-Dieses Gesetz regelt die Ausrichtung von Leistungen nach der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
-
-§ 1a 5
-Heime
-Als im bundesrechtlichen Sinne kantonal anerkannte Heime gelten:
-a. die gemäss der kantonalen Sozialhilfegesetzgebung generell anerkannten
-sowie für die Aufenthaltsdauer einer bestimmten Person anerkannten Heime;
-b. die übrigen Heime gemäss der kantonalen Sozialhilfegesetzgebung bis zum
-31. Dezember 2010, sofern eine Tarifvereinbarung mit dem Kanton besteht;
-c. die auf den kantonalen Pflegeheimlisten aufgeführten Heime;
-d. die aufgrund interkantonaler Vereinbarungen anerkannten Heime.
-
-§ 26
-Persönliche Auslagen
-Der Regierungsrat legt für Personen, die in Heimen oder Spitälern leben, die
-Höhe der Beiträge für persönliche Auslagen fest.
-1
-2
-3
-4
-5
-6
-
-In der Volksabstimmung vom 20. Mai 1973 angenommen.
-GS 29.276, SGS 100
-Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
-Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
-Ergänzung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
-Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
-
-84 - 1.1.2010
-
-2
-
-833
-
-3
-
-Anrechenbare Kosten in Alters- und Pflegeheimen und in
-Spitälern
-1
-Der Regierungsrat kann für Personen, die in Alters- und Pflegeheimen oder in
-Spitälern leben, die anrechenbaren Heim- und Spitalkosten begrenzen.
-2
-Er orientiert sich dabei an den Taxen der gemeinnützigen Alters- und Pflegeheime sowie der kantonalen Krankenhäuser und kann die Obergrenzen nach
-dem Grad der Pflegebedürftigkeit abstufen.
-
-2
-
-§ 2a1
-
-§ 2b2
-
-Anrechenbare Kosten in Heimen für Kinder, Jugendliche und
-Erwachsene
-Bei Personen, die in einem Heim leben, gelten die Taxen als anrechenbare
-Heimkosten.
-§ 2c3
-Krankheits- und Behinderungskosten
-1
-Der Regierungsrat legt fest:
-a. die Vergütungen für die einzelnen Krankheits- und Behinderungskosten,
-b. die Höchstbeträge für die zusätzlich zur jährlichen Ergänzungsleistung vergüteten Krankheits- und Behinderungskosten.
-2
-
-Er orientiert sich bei der Festlegung der Vergütungen gemäss Absatz 1 Buchstabe a an einer wirtschaftlichen und zweckmässigen Leistungserbringung.
-§ 34
-§ 45
-
-§7
-Auskunfts- und Schweigepflicht
-Die Verwaltungs- und Rechtspflegebehörden des Kantons und der Gemeinden,
-die Arbeitgeber und alle Stellen, die den Anspruchsberechtigten betreuen, sind
-verpflichtet, der kantonalen Ausgleichskasse und den Gemeindezweigstellen
-unentgeltlich die zur Durchführung dieses Gesetzes erforderlichen Auskünfte zu
-erteilen und die nötigen Unterlagen einzureichen.
-2
-W er für sich oder einen andern eine Ergänzungsleistung beansprucht, eine
-solche bezieht oder zur Gesuchseinreichung befugt ist, hat der kantonalen
-Ausgleichskasse alle Auskünfte zu erteilen und die Unterlagen einzureichen, die
-zur Prüfung der persönlichen und wirtschaftlichen Verhältnisse erforderlich sind.
-3
-Die mit der Durchführung dieses Gesetzes betrauten Organe haben über ihre
-W ahrnehmungen Dritten gegenüber Verschwiegenheit zu bewahren.
-1
-
-§8
-Pflicht zur Meldung von Änderungen
-Der Anspruchsberechtigte, sein gesetzlicher Vertreter oder die Person bzw.
-Behörde, welcher die Ergänzungsleistung ausbezahlt wird, hat der Gemeindezweigstelle zuhanden der kantonalen Ausgleichskasse oder dieser direkt von
-jeder Änderung der persönlichen und von jeder wesentlichen Änderung der
-wirtschaftlichen Verhältnisse des Anspruchsberechtigten unverzüglich Mitteilung
-zu machen.
-
-Organisation und Verfahren
-
-§6
-Durchführungsorgane und Verwaltungskosten
-1
-Die Durchführung dieses Gesetzes wird der Ausgleichskasse des Kantons
-Basel-Landschaft übertragen. Die sich daraus ergebenden Verwaltungskosten
-werden ihr aus der Staatskasse vergütet. Die Ausgleichskasse informiert die
-möglichen Anspruchsberechtigten durch regelmässige und gezielte Massnahmen.7
-1
-2
-3
-4
-5
-6
-7
-
-Die Mitwirkung der Gemeindezweigstellen richtet sich sinngemäss nach der
-Gesetzgebung über die Alters- und Hinterlassenenversicherung. Die Kosten, die
-den Gemeindezweigstellen aufgrund dieses Gesetzes erwachsen, gehen zulasten der Einwohnergemeinden.
-
-§9
-Buchführung
-Die kantonale Ausgleichskasse hat über die Ergänzungsleistungen gesondert
-Buch zu führen. Die Buchführung ist jährlich durch die externe Revisionsstelle der
-kantonalen Ausgleichskasse zu prüfen.
-
-§ 56
-
-2.
-
-833
-
-Ergänzung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
-Ergänzung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
-Ergänzung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
-Aufgehoben am 21. Juni 2007 (GS 36.268), mit Wirkung ab 1. Januar 2008.
-Aufgehoben am 11. Februar 1999 (GS 34.305), mit Wirkung ab 1. Januar 1999.
-Aufgehoben am 21. Juni 2007 (GS 36.268), mit Wirkung ab 1. Januar 2008.
-Fassung vom 11. Februar 1999 (GS 34.305), in Kraft seit 1. Januar 1999.
-
-§ 10
-Berichterstattung
-Die kantonale Ausgleichskasse erstattet über die Ergänzungsleistungen jährlich
-Bericht und legt die Jahresrechnung vor.
-
-3.
-
-Rechtspflege
-
-§ 111
-Einsprache
-Gegen Verfügungen der Ausgleichskasse Basel-Landschaft kann innerhalb von
-1
-
-Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
-
-84 - 1.1.2010
-
-4
-
-833
-
-30 Tagen bei dieser schriftlich oder bei persönlicher Vorsprache mündlich und
-begründet Einsprache erhoben werden; davon ausgenommen sind prozess- und
-verfahrensleitende Verfügungen.
-
-5
-
-www.bl.ch/lex
-
-§ 121
-Beschwerde
-Gegen Einspracheentscheide der Ausgleichskasse Basel-Landschaft und Verfügungen der Ausgleichskasse Basel-Landschaft, gegen welche eine Einsprache
-ausgeschlossen ist, kann innert 30 Tagen beim Kantonsgericht, Abteilung Sozialversicherungsrecht, schriftlich und begründet Beschwerde erhoben werden.
-
-4.
-
-Finanzierung
-
-§ 132
-Finanzierung
-Der jährlich auf den Kanton entfallende Anteil an die Aufwendungen für die
-Ergänzungsleistungen wird wie folgt getragen:
-a. 68% vom Kanton,
-b. 32% von den Einwohnergemeinden anteilsmässig nach Massgabe ihrer
-Einwohnerzahl.
-
-5.
-
-Schlussbestimmungen
-
-§ 143
-§ 15
-Aufhebung bisherigen Rechts
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden das Gesetz vom 7.
-März 1966 4 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und der Landratsbeschluss vom 2. November 1972 5 betreffend
-die Erhöhung der Einkommensgrenzen und der Einkommensabzüge für die
-Ausrichtung von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung aufgehoben.
-§ 16
-Inkrafttreten, Verordnung
-Der Landrat bestimmt das Inkrafttreten dieses Gesetzes.6
-2
-Der Regierungsrat erlässt die Verordnung zu diesem Gesetz.7
-1
-
-1
-2
-3
-4
-5
-6
-7
-
-Fassung vom 21. Juni 2007 (GS 36.268), in Kraft seit 1. Januar 2008.
-Fassung vom 25. Juni 2009 (GS 36.1180), in Kraft seit 1. Januar 2010.
-Aufgehoben am 25. Juni 2009 (GS 36.1180), mit Wirkung ab 1. Januar 2010.
-GS 23.286
-GS 24.835
-Durch LRB vom 4. Januar 1973 rückwirkend auf den 1. Januar 1973 in Kraft gesetzt; vom Bund am 30. Juli 1973 genehmigt.
-Fassung vom 11. Februar 1999 (GS 34.305), in Kraft seit 1. Januar 1999.
-
-84 - 1.1.2010
-
-833
