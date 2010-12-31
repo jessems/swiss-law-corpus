@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Legge federale del 21 giugno 1991 sulla sistemazione dei corsi d'acqua (LSCA)"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20080801-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla sistemazione dei corsi d’acqua
 
 721.100
 
-del 21 giugno 1991 (Stato 1° agosto 2008)
+del 21 giugno 1991 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24 e 24bis della Costituzione federale1;
@@ -57,8 +57,8 @@ Esigenze
 protezione ad un livello costante, in particolare riguardo alla capacità di deflusso.
 RU 1993 234
 1
-[CS 1 3; RU 1976 715]. A queste disposizione corrisponde ora l’art. 76 della Cost. del 18
-apr. 1999 (RS 101).
+[CS 1 3; RU 1976 715]. A queste disposizione corrisponde ora l’art. 76 della Cost. del
+18 apr. 1999 (RS 101).
 2
 FF 1988 1149
 
@@ -68,9 +68,10 @@ FF 1988 1149
 
 Polizia delle acque ed economia idrica
 
-2 Gli interventi sui corsi d’acqua devono quanto possibile rispettare o eventualmente
+2 Gli interventi sui corsi d’acqua devono per quanto possibile rispettare o eventual-
 
-ricostituire il tracciato naturale. Le acque e le rive vanno sistemate in modo da:
+mente ricostituire il tracciato naturale. Le acque e lo spazio riservato alle acque
+vanno sistemati in modo da:3
 a.
 
 offrire un biotopo adeguato a una fauna e una flora variate;
@@ -98,13 +99,18 @@ spese.
 2 Se un’intesa in merito non fosse possibile, la decisione spetta al Consiglio federale.
 
 Sezione 3: Prestazioni finanziarie della Confederazione
-Art. 63
+Art. 64
 
 Indennità per misure di protezione contro le piene
 
 1 Nei limiti dei crediti stanziati, la Confederazione promuove le misure atte a proteg-
 
 gere la vita umana e i beni materiali considerevoli dai pericoli delle acque.
+2
+
+3
+4
+
 2
 
 Essa accorda indennità segnatamente per:
@@ -118,39 +124,27 @@ l’allestimento di catasti e di carte dei pericoli, l’approntamento e l’ese
 di stazioni di misurazione, nonché la creazione di sistemi d’allarme per la
 sicurezza di centri abitati e vie di comunicazione.
 
-Art. 74
-
-Aiuti finanziari per le rinaturazioni
-
-Nei limiti dei crediti stanziati, la Confederazione può accordare aiuti finanziari per le
-rinaturazioni delle acque pregiudicate da opere idrauliche.
-
-3
-
-4
-
-2
-
+Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal
+1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
 Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
-Sistemazione dei corsi d’acqua
-
-Art. 85
+Sistemazione dei corsi d’acqua. LF
 
 721.100
 
+Art. 75
+Art. 86
+
 Forma dei contributi
 
-1 La Confederazione accorda ai Cantoni gli aiuti finanziari e le indennità sotto forma
+1 La Confederazione accorda le indennità ai Cantoni sotto forma di contributi globali
 
-di contributi globali sulla base di accordi di programma.
-2 Per progetti particolarmente onerosi, le indennità e gli aiuti finanziari possono
+sulla base di accordi di programma.
+2 Per progetti particolarmente onerosi, le indennità possono essere accordate singo-
 
-essere accordati singolarmente.
-Art. 96
+larmente.
+Art. 97
 
 Condizioni per la concessione dei contributi
 
@@ -159,7 +153,7 @@ Condizioni per la concessione dei contributi
 pianificazione, adempiono le condizioni legali e presentano un buon rapporto costiutilità.
 2 Il Consiglio federale disciplina dettagliatamente le condizioni ed emana prescrizioni, segnatamente sull’ammontare dei contributi e sulle spese computabili.
 
-Art. 107
+Art. 108
 
 Stanziamento dei mezzi
 
@@ -185,17 +179,19 @@ Confederazione
 esigerne lo smantellamento.
 
 5
-
 6
-
 7
 
+8
+
+Abrogato dal n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), con effetto dal
+1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069
+Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal
+1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069
 Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
 3
 
@@ -251,21 +247,21 @@ Ripartizione delle spese
 
 I costi derivanti dai rilevamenti e dalle ricerche effettuate sia nell’interesse nazionale
 che cantonale o di terzi sono ripartiti in funzione dell’interesse diretto per i singoli
-enti. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni8 (Dipartimento) decide in caso di disaccordo tra gli interessati.
+enti. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni9 (Dipartimento) decide in caso di disaccordo tra gli interessati.
 
-8
+9
 
 4
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
-Sistemazione dei corsi d’acqua
+Sistemazione dei corsi d’acqua. LF
 
 721.100
 
 Sezione 6: Procedura
-Art. 169
+Art. 1610
 
 Protezione giuridica
 
@@ -280,7 +276,7 @@ Espropriazione
 diritto d’espropriazione o conferirlo a terzi.
 2 Nelle loro prescrizioni esecutive, i Cantoni possono dichiarare applicabile la legge
 
-federale del 20 giugno 193010 sull’espropriazione e prevedono che:
+federale del 20 giugno 193011 sull’espropriazione e prevedono che:
 a.
 
 il Governo cantonale decide sulle opposizioni irrisolte;
@@ -297,30 +293,7 @@ Art. 18
 
 Abrogazione e modificazione del diritto vigente
 
-1. Gli articoli 1–3, 4–12 e 13 della legge federale del 22 giugno 187711
-sulla polizia delle acque sono abrogati.
-2. La legge federale del 22 giugno 187712 sulla polizia delle acque è modificata
-come segue:
-Art. 12bis
-...
-
-9
-10
-11
-12
-
-Nuovo testo giusta il n. 66 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-RS 711
-RS 721.10
-RS 721.10. La modifica qui appresso é inserita nella L menzionata.
-
-5
-
-721.100
-
-Polizia delle acque ed economia idrica
-
+...12
 Art. 1913
 Art. 20
 
@@ -331,11 +304,24 @@ Referendum ed entrata in vigore
 
 Data dell’entrata in vigore: 1° gennaio 199314
 
+10
+11
+12
 13
 14
 
+Nuovo testo giusta il n. 66 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+RS 711
+Le modifiche possono essere consultate alla RU 1993 234.
+Abgrogato dal n. II 29 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+DCF del 13 gen. 1993.
+
+5
+
+721.100
+
 6
 
-Abgrogato dal n. II 29 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-DCF del 13 gen. 1993 (RU 1993 239).
+Polizia delle acque ed economia idrica
