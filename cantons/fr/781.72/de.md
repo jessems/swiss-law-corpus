@@ -1,70 +1,64 @@
 ---
 jurisdiction: "FR"
 number: "781.72"
-title: "Beschluss über die Ausübung des Fahrlehrerberufs und den Betrieb von Fahrschulen"
+title: "Verordnung über die Fahrlehrerinnen und Fahrlehrer und die Fahrschulen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26036/de"
+version: "2011-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.72/versions/5414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5714"
-format: "pdf"
+format: "lexwork"
 ---
 
 781.72
-Beschluss
-vom 6. Juli 1999
 
-über die Ausübung des Fahrlehrerberufs und den Betrieb
-von Fahrschulen
+Verordnung über die Fahrlehrerinnen und Fahrlehrer und die Fahrschulen
+
+vom 18.01.2011 (Fassung in Kraft getreten am 01.01.2011)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 19. Dezember 1958 über den
-Strassenverkehr (SVG);
-gestützt auf die Verordnung vom 27. Oktober 1976 über die Zulassung von
-Personen und Fahrzeugen zum Strassenverkehr (VZV);
-gestützt auf das Gesetz vom 12. November 1981 zur Ausführung der
-Bundesgesetzgebung über den Strassenverkehr (AGSVG);
-auf Antrag der Justiz-, Polizei- und Militärdirektion,
+
+gestützt auf die Verordnung des Bundesrates vom 28. September 2007 über die Zulassung von Fahrlehrern und Fahrlehrerinnen und ihre Berufsausübung (FV);
+
+gestützt auf Artikel 4 Abs. 2 des Gesetzes vom 12. November 1981 zur Ausführung der Bundesgesetzgebung über den Strassenverkehr (AGSVG);
+
+auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
-Art. 1
-Die Tätigkeit der Fahrlehrer und der Betrieb der Fahrschulen unterstehen
-der Aufsicht des Amtes für Strassenverkehr und Schifffahrt (ASS).
-Art. 2
-Das ASS übt diesbezüglich insbesondere folgende Aufgaben und
-Befugnisse aus:
-a) Es regelt die Fragen in Zusammenhang mit der Zulassung zum
-Fahrlehrerberuf.
-b) Es erteilt und entzieht die Fahrlehrerausweise (siehe Art. 4 Abs. 2 Bst.
-c AGSVG).
-c) Es erteilt und entzieht die Bewilligungen für den Betrieb von
-Fahrschulen.
-d) Es überprüft, insbesondere durch Inspektionen, die Qualität des
-Fahrunterrichts, die Tätigkeit der Fahrschulen sowie deren Einrichtung
-und Ausrüstung.
-1
 
-781.72
-e) Es überwacht den Besuch
-Weiterbildungskurse.
-f) Es organisiert Informationstage.
+###### Art. 1
 
-und
+<sup>1</sup> Das Amt für Strassenverkehr und Schifffahrt ist die zuständige Behörde für die Fahrlehrerinnen und Fahrlehrer und die Fahrschulen.
 
-die
+<sup>2</sup> Es übt gemäss den Bestimmungen des Bundesrechts in diesem Bereich namentlich folgende Befugnisse aus:
 
-Organisation
+- a) Es erteilt und entzieht die Fahrlehrerbewilligungen und die Bewilligungen für die Durchführung von Weiterbildungskursen.
+- b) Es organisiert Informationstage.
+- c) Es übt die Aufsicht über die Fahrlehrerinnen und Fahrlehrer, die Inhaberinnen und Inhaber von Fahrschulen, die Organisatorinnen und Organisatoren der Kurse und deren Ablauf aus und trifft diesen Personen gegenüber die notwendigen administrativen Massnahmen.
 
-der
+###### Art. 2
 
-Art. 3
-Die Anforderungen an die Weiterbildungskurse werden durch die
-Richtlinien der Vereinigung der Strassenverkehrsämter festgelegt.
-Art. 4
-Der Beschluss vom 22. November 1969 über Fahrlehrer und Fahrschulen
-(SGF 781.72) wird aufgehoben.
-Art. 5
-1 Dieser Beschluss tritt am 1. September 1999 in Kraft.
-2 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
+<sup>1</sup> Der Beschluss vom 6. Juli 1999 über die Ausübung des Fahrlehrerberufs und den Betrieb von Fahrschulen (SGF 781.72) wird aufgehoben.
 
-2
+###### Art. 3
+
+<sup>1</sup> Der Beschluss vom 12. Juli 1991 über die Strassenverkehrsgebühren (SGF 781.16) wird wie folgt geändert:
+
+...
+
+###### Art. 4
+
+<sup>1</sup> Diese Verordnung wird rückwirkend auf den 1. Januar 2011 in Kraft gesetzt.
+
+2011_002
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 18.01.2011 | Erlass | Grunderlass | 01.01.2011 | 2011_002 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 18.01.2011 | 01.01.2011 | 2011_002 |
