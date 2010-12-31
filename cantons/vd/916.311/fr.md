@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "916.311"
 title: "LOI sur la procédure à suivre en matière de garantie dans le commerce du bétail"
 lang: "fr"
-version: "1912-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/766b0b06-6658-4507-b8b7-3f89a533152a/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/916.311?id=6a7b7e8d-3f47-4f60-a411-1fd7e313ce81"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21216"
 format: "portal-html"
 ---
@@ -40,35 +40,27 @@ décrète
 
 ###### Art. 2[^4]
 
-<sup>1</sup> La partie instante aux opérations de la procédure préliminaire en avance les frais, qui sont réglés d'office par le juge à la fin des opérations, conformément aux dispositions du Code de procédure civile.
+<sup>1</sup> La partie instante aux opérations de la procédure préliminaire en avance les frais, qui sont réglés d'office par le juge à la fin des opérations, conformément aux dispositions du Code de procédure civile suisse[^5] .
 
-# Chapitre II Procédure au fond[^5]
+# Chapitre II ...[^6]
 
-###### Art. 3[^6]
+###### Art. 3 …[^7]
 
-<sup>1</sup> L'action en garantie suit les règles ordinaires sur le for et la compétence.
+###### Art. 4 …[^8]
 
-<sup>2</sup> Elle s'intente et s'instruit dans les formes de la procédure accélérée prévue par les articles 390 et suivants du Code de procédure du 20 novembre 1911.
-
-###### Art. 4[^7]
-
-<sup>1</sup> Les dispositions ci-dessus sur la procédure préliminaire sont sans préjudice des mesures provisionnelles qui peuvent être ordonnées, après l'ouverture de l'action en garantie, par le magistrat chargé de l'instruction du procès.
-
-###### Art. 5[^8]
-
-<sup>1</sup> S'il y a lieu d'après les conclusions des parties, le jugement prononce sur le sort des frais occasionnés par les opérations de la procédure préliminaire.
+###### Art. 5 …[^9]
 
 ###### Art. 6
 
 <sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi, qui entrera en vigueur dès et y compris le 1er janvier 1912.
 
-[^1]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^1]: Code des obligations du 30 mars 1911, RS 220
 [^2]: Ordonnance du 14.11.1911 sur la procédure en matière de garantie dans le commerce du bétail (RS 221.211.22)
 [^3]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
 [^4]: Historique: Modif. 1 du 16.12.2009 (Modification Art. 2; entrée en vigueur au 01.01.2011)
-[^5]: Historique: Modif. 1 du 16.12.2009 (Abrogation ; entrée en vigueur au 01.01.2011)
-[^6]: Historique: Modif. 1 du 16.12.2009 (Abrogation Art. 3; entrée en vigueur au 01.01.2011)
-[^7]: Historique: Modif. 1 du 16.12.2009 (Abrogation Art. 4; entrée en vigueur au 01.01.2011)
-[^8]: Historique: Modif. 1 du 16.12.2009 (Abrogation Art. 5; entrée en vigueur au 01.01.2011)
-[^9]: Code des obligations du 30 mars 1911, RS 220
-[^10]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^5]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^6]: Historique: Modif. 1 du 16.12.2009 (Abrogation ; entrée en vigueur au 01.01.2011)
+[^7]: Historique: Modif. 1 du 16.12.2009 (Abrogation Art. 3; entrée en vigueur au 01.01.2011)
+[^8]: Historique: Modif. 1 du 16.12.2009 (Abrogation Art. 4; entrée en vigueur au 01.01.2011)
+[^9]: Historique: Modif. 1 du 16.12.2009 (Abrogation Art. 5; entrée en vigueur au 01.01.2011)
+[^10]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
