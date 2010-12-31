@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.21"
 title: "Arrêté d'exécution concernant les ordonnances fédérales sur les chauffeurs OTR 1 et OTR 2"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54251/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10198"
 format: "pdf"
 ---
@@ -19,11 +19,13 @@ d'exécution concernant les ordonnances fédérales
 sur les chauffeurs OTR 1 et OTR 2
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’ordonnance fédérale sur la durée du travail et du repos des conducteurs
-professionnels de véhicules automobiles (OTR 1), du 19 juin 19951);
+1)
+professionnels de véhicules automobiles (OTR 1), du 19 juin 1995 ;
 vu l’ordonnance fédérale sur la durée du travail et du repos des conducteurs
 de voitures automobiles légères affectées au transport professionnel de
 personnes (OTR 2), du 6 mai 19812);
@@ -34,24 +36,35 @@ l’économie publique et de la justice, de la santé et de la sécurité,
 arrête:
 
 Article premier4) Les autorités cantonales d’exécution des ordonnances
-fédérales sur les chauffeurs OTR 1 et OTR 2 sont le Département de la justice,
-de la sécurité et des finances et le Département de l’économie.
-Art. 25) 1La police cantonale et les corps de police locale des villes de La
+fédérales sur les chauffeurs OTR 1 et OTR 2 sont le Département de la
+justice, de la sécurité et des finances et le Département de l’économie.
+5)
+
+1
+
+Art. 2
+La police cantonale et les corps de police locale des villes de La
 Chaux-de-Fonds, du Locle et de Neuchâtel sont compétents pour procéder
 aux contrôles sur route (art. 23, al. 2, OTR 1 et art. 31, al. 2, OTR 2) en
 collaboration avec le service de l’inspection et de la santé au travail.
 2
 
 Ces contrôles sont exécutés périodiquement et de façon systématique.
+6)
 
-Art. 36) Le service des automobiles et de la navigation est chargé de:
+Art. 3
+
+Le service des automobiles et de la navigation est chargé de:
+
 a) contrôler l’installation des tachygraphes sur les véhicules décrits à l’article
-100 de l’ordonnance fédérale concernant les exigences techniques requises
-pour les véhicules routiers (OETV), du 19 juin 19957);
+100 de l’ordonnance fédérale concernant les exigences techniques
+requises pour les véhicules routiers (OETV), du 19 juin 19957);
 b) prendre les mesures administratives nécessaires (art. 23/5 OTR 1 et 30
 OTR 2).
 
-FO 1995 No 98
+o
+
+FO 1995 N 98
 1)
 RS 822.221
 2)
@@ -61,7 +74,8 @@ RSN 152.100
 4)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 5)
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1er janvier 2006
+er
+Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1 janvier 2006
 6)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 7)
@@ -70,7 +84,12 @@ RS 741.41
 1
 
 811.21
-Art. 48) 1L’exécution des autres dispositions des ordonnances fédérales sur
+8)
+
+1
+
+Art. 4
+L’exécution des autres dispositions des ordonnances fédérales sur
 les chauffeurs OTR 1 et OTR 2 incombe au Département de l’économie par le
 service de l’inspection et de la santé au travail.
 2
@@ -107,37 +126,31 @@ l’approbation du Département de l’économie et de l’Office fédéral des 
 Art. 711) Les émoluments suivants sont perçus:
 Fr.
 
-a) vente d’un livret de travail ...............................................................
-
-10.–
-
+a) vente d’un livret de travail ................................................................... 10.–
 b) attestation de dispense de remplir le registre de la durée du
-travail ..............................................................................................
-
-30.–
-
+travail ................................................................................................. 30.–
 c) expertises, enquêtes et analyses au moyen d’instruments
 spéciaux à l’encontre de contrevenants ou lorsque des
 démarches rendues nécessaires par l’attitude du chauffeur ou
 de l’entreprise entraînent des travaux supplémentaires, par
 8)
 
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1er janvier 2006 et
-A du 24 mai 2006 (FO 2006 N° 39)
+er
+
+Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1 janvier 2006
+et A du 24 mai 2006 (FO 2006 N° 39)
 9)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 10)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 11)
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1er janvier 2006
+er
+Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1 janvier 2006
 
 2
 
 811.21
-heure de travail ...............................................................................
-
-50.–
-
+heure de travail .................................................................................. 50.–
 Art. 812) 1Le chef du service de l’inspection et de la santé au travail et
 l’inspecteur responsable des contrôles OTR sont assermentés par le chef du
 Département de l’économie lors de leur entrée en fonction.
@@ -145,12 +158,13 @@ Département de l’économie lors de leur entrée en fonction.
 
 Ils prêtent le serment suivant: « Je jure (ou je promets) de remplir fidèlement
 et consciencieusement les devoirs de ma fonction ».
-Art. 9 Les décisions des services chargés de l’application du présent arrêté
+Art. 913) Les décisions des services chargés de l’application du présent arrêté
 peuvent faire l’objet d’un recours auprès du département dont ils dépendent,
-puis auprès du Tribunal administratif, conformément à la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197913).
+puis auprès du Tribunal cantonal, conformément à la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 197914).
 Art. 10 L’arrêté d’exécution de l’ordonnance sur les chauffeurs, du 19 février
-198614), est abrogé.
+15)
+1986 , est abrogé.
 Art. 11
 
 1
@@ -165,8 +179,11 @@ neuchâteloise.
 12)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RSN 152.130
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 14)
+RSN 152.130
+15)
 RLN XI 341
 13)
 
