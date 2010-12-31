@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.26"
 title: "Règlement concernant la formation commerciale pour porteurs de maturité menant au diplôme cantonal d’assistant en gestion et en administration"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174069/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31298"
 format: "pdf"
 ---
@@ -134,7 +134,7 @@ Chapitre VI Voies de recours
 Art. 22 Réclamations et recours
 1 Les décisions prises en application du présent règlement peuvent faire l’objet d’une réclamation écrite au chef du département intéressé dans un délai de 30 jours à compter de leur
 communication.
-2 Il peut être recouru dans un délai de 30 jours auprès du Tribunal administratif contre la décision du conseiller d’Etat chargé du département.
+2 Il peut être recouru dans un délai de 30 jours auprès de la chambre administrative de la Cour de justice (6) contre la décision du conseiller d’Etat chargé du département.
 3 En matière d’évaluation des connaissances, la réclamation et le recours ne sont recevables que s’il y a eu une violation d’une prescription formelle de la loi ou du présent règlement;
 en outre, le recours n’est recevable qu’en cas d’échec à l’examen.
 
@@ -168,10 +168,12 @@ d’assistant en gestion et en administration
 23.03.2005
 28.02.2006
 18.05.2010
+01.01.2011
 
 02.04.2005
 28.02.2006
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 10/a phr. 2
@@ -180,3 +182,4 @@ Modifications :
 3. n.t. : 17, 20
 4. n.t. : rectification selon 7C/1, B 2 05 (16, 19)
 5. n.t. : rectification selon 7C/1, B 2 05 (16/2, 19/a)
+6. n.t. : rectification selon 7C/1, B 2 05 (22/2)
