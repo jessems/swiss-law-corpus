@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.413.202"
 title: "Arrêté concernant l’adaptation des traitements au coût de la vie"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/46094/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46095/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8621"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ format: "pdf"
 
 Arrêté
 concernant l’adaptation des traitements au coût de la vie
+(abrogé le 2 décembre 2014)
 du 16 janvier 2001
 
 Le Gouvernement de la République et Canton du Jura,
