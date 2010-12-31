@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.10"
 title: "Arrêté relatif à la tenue du registre des vignes pour la gestion des droits de production"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/57933/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57935/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10963"
 format: "pdf"
 ---
@@ -20,12 +20,10 @@ pour la gestion des droits de production
 
 Etat au
 er
-1 juillet 2009
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-1)
-
-vu la loi sur la viticulture, du 30 juin 1976 ;
+vu la loi sur la viticulture, du 30 juin 19761);
 2)
 vu le règlement d'exécution de la loi sur la viticulture, du 6 janvier 1984 ;
 vu l'arrêté concernant les appellations des vins de Neuchâtel, du 31 mars
@@ -89,9 +87,10 @@ registre des vignes.
 2
 
 Après deux ans de jachère, une vigne perd son droit de production.
+8)
 
-Art. 58) Les décisions du service de l'agriculture peuvent faire l'objet d'un
-recours auprès du Département de l'économie, puis au Tribunal administratif,
+Art. 5 Les décisions du service de l'agriculture peuvent faire l'objet d'un
+recours auprès du Département de l'économie, puis au Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
 9)
 du 27 juin 1979 .
@@ -105,7 +104,9 @@ officielle et inséré au Recueil de la législation neuchâteloise.
 7)
 
 Teneur selon A du 27 septembre 2004 (FO 2004 N° 76)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et R du 22 juin 2009 (FO 2009 N° 25)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), R du 22 juin 2009 (FO 2009 N° 25) et A du
+er
+22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 9)
 RSN 152.130
 10)
