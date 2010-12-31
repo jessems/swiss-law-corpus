@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2010-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/321/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/997/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Delegation von Kompetenzen des Regierungsrates
 
-Vom 08.11.1982 (Stand 01.07.2010)
+Vom 08.11.1982 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau
 
@@ -31,17 +31,20 @@ beschliesst:
   -  Genehmigung und Inkraftsetzung der Grundbücher,
   -  Herabsetzung und Erlass von Grundbuchabgaben,
   -  Namensänderung,
-  -  Festlegung des Wahltages für Ersatzwahlen für Behörden und Beamte der Bezirke,
+  -  Festlegung des Wahltages für Ersatzwahlen für Behörden und Beamtinnen beziehungsweise Beamte der Bezirke,
   -  Genehmigung von Reglementen und Vorschriften der Gemeinden betreffend Energieversorgung,
   -  Aufsicht über die Grundbuchämter,
   -  Inpflichtnahme und Entlassung von Bezirksamtmännern und deren Stellvertreterinnen oder Stellvertretern,
-  -  Entlassung von Staatsanwältinnen und Staatsanwälten, von Jugendanwältinnen und Jugendanwälten sowie von Untersuchungsrichterinnen und Untersuchungsrichtern,
-  -  Bezeichnung von Untersuchungsbeamtinnen und Untersuchungsbeamten mit selbstständigen Stellvertretungsfunktionen im Strafuntersuchungswesen,
+  -  Anstellung und Entlassung von Staatsanwältinnen und Staatsanwälten sowie von Jugendanwältinnen und Jugendanwälten,
+  -  Erlass administrativer Weisungen betreffend die Amtsführung der Staatsanwaltschaften und der Jugendanwaltschaft,
+  -  Kontrolle des Geschäftsgangs der Staatsanwaltschaften und der Jugendanwaltschaft,
+  -  Behandeln von Aufsichtsbeschwerden betreffend die Amtsführung der Staatsanwaltschaften und der Jugendanwaltschaft,
+  -  Disziplinierung der vom Regierungsrat angestellten Staatsanwältinnen und Staatsanwälte beziehungsweise der Jugendanwältinnen und Jugendanwälte,
   -  Wahl von Vertreterinnen und Vertretern der Arbeitgeber- und Arbeitnehmerverbände in den Arbeitsgerichten,
-  -  Wahl von Kreisgeometern,
+  -  Wahl von Kreisgeometerinnen und Kreisgeometern,
   -  Patentierung und Inpflichtnahme von Notarinnen und Notaren,
   -  Regulierung von Gemeindegrenzen,
-  -  Vertretung des Kantons in der Konkordatsbehörde der Interkantonalen Polizeischule Hitzkirch (IPH), bezüglich der Abnahme der Jahresrechnung der IPH im Einvernehmen mit dem Departement Finanzen und Ressourcen;
+  -  Vertretung des Kantons in der Konkordatsbehörde der interkantonalen Polizeischule Hitzkirch (IPH), bezüglich der Abnahme der Jahresrechnung der IPH im Einvernehmen mit dem Departement Finanzen und Ressourcen;
 - b) \* an das Amt für Wirtschaft und Arbeit (AWA):
   -  …
   -  Bewilligungen nach Ladenschlussgesetz;
@@ -177,6 +180,17 @@ Bd. 10 S. 734
 | 11.11.2009 | 01.01.2010 | § 2 Abs. 1, lit. c) | geändert | 2009 S. 412 |
 | 03.03.2010 | 01.07.2010 | § 1 Abs. 1, lit. f), 16. | geändert | 2010 S. 75 |
 | 03.03.2010 | 01.07.2010 | § 1 Abs. 1, lit. f), 17. | geändert | 2010 S. 75 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 8. | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 12. | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 13. | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 14. | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 15. | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 16. | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 17. | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 18. | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 19. | eingefügt | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 20. | eingefügt | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 21. | eingefügt | 2010/5-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -185,6 +199,17 @@ Bd. 10 S. 734
 | Erlass | 08.11.1982 | 01.01.1983 | Erstfassung | Bd. 10 S. 734 |
 | § 1 Abs. 1 | 27.09.2000 | 01.11.2000 | geändert | 2000 S. 273 |
 | § 1 Abs. 1, lit. a) | 04.03.2009 | 01.05.2009 | geändert | 2009 S. 75 |
+| § 1 Abs. 1, lit. a), 8. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 12. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 13. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 14. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 15. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 16. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 17. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 18. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 19. | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 20. | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 21. | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 1 Abs. 1, lit. b) | 26.02.2003 | 01.04.2003 | geändert | 2003 S. 69 |
 | § 1 Abs. 1, lit. b), 1. | 26.09.2007 | 01.01.2008 | aufgehoben | 2007 S. 381 |
 | § 1 Abs. 1, lit. c) | 04.11.2009 | 01.01.2010 | geändert | 2009 S. 378 |
