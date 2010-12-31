@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/39/353_361_363"
 title: "Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten"
 short: "LG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20080801-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-935.51
 Bundesgesetz
 betreffend die Lotterien
 und die gewerbsmässigen Wetten
-vom 8. Juni 1923 (Stand am 1. August 2008)
+
+935.51
+
+vom 8. Juni 1923 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 35 Absatz 3, 34ter, 36 und 64bis der Bundesverfassung1,
@@ -32,14 +34,21 @@ Erwerbung, Grösse oder Beschaffenheit planmässig durch Ziehung
 von Losen oder Nummern oder durch ein ähnliches auf Zufall gestelltes Mittel entschieden wird.
 Art. 2
 B. Beschränkung 1 Das Lotterieverbot erstreckt sich nicht auf Lotterien, die bei einem
-des LotterieverUnterhaltungsanlass veranstaltet werden, deren Gewinne nicht in
-bots
+des LotterieUnterhaltungsanlass veranstaltet werden, deren Gewinne nicht in
+verbots
 
 Geldbeträgen bestehen und bei denen die Ausgabe der Lose, die Losziehung und die Ausrichtung der Gewinne im unmittelbaren Zusammenhang mit dem Unterhaltungsanlass erfolgen (Tombola).
 
 2 Diese Lotterien unterstehen ausschliesslich dem kantonalen Recht
 
 und können von ihm zugelassen, beschränkt oder untersagt werden.
+Art. 3
+C. Ausnahmen
+vom Lotterieverbot
+
+Vom Verbot ausgenommen sind die gemeinnützigen oder wohltätigen
+Zwecken dienenden Lotterien (Art. 5 ff.) und die Prämienanleihen
+(Art. 17 ff.), soweit deren Ausgabe und Durchführung erlaubt sind.
 
 AS 39 353 und BS 10 255
 1
@@ -53,15 +62,7 @@ BBl 1918 IV 333
 
 Dienstleistungsgewerbe
 
-Art. 3
-C. Ausnahmen
-vom Lotterieverbot
-
-Vom Verbot ausgenommen sind die gemeinnützigen oder wohltätigen
-Zwecken dienenden Lotterien (Art. 5 ff.) und die Prämienanleihen
-(Art. 17 ff.), soweit deren Ausgabe und Durchführung erlaubt sind.
 Art. 4
-
 D. Verbotene
 Handlungen
 
@@ -90,45 +91,47 @@ Bewilligung
 
 1 Die Bewilligung darf nur Korporationen und Anstalten des öffent-
 
-lichen Rechtes sowie solchen privatrechtlichen Personenvereinigungen
-und Stiftungen erteilt werden, welche ihren Sitz in der Schweiz haben
-und Gewähr für die richtige Durchführung der Lotterie bieten.
+lichen Rechtes sowie solchen privatrechtlichen Personenvereinigungen und Stiftungen erteilt werden, welche ihren Sitz in der Schweiz
+haben und Gewähr für die richtige Durchführung der Lotterie bieten.
 2 Die Bewilligung darf vom Inhaber nicht auf Dritte übertragen wer-
 
 den.
 Art. 7
 1 Die Bewilligung ist nur zu erteilen, wenn das Unternehmen hin3. Voraussetzungen.
-Bedingungen der reichende Gewähr für Zuverlässigkeit und Wahrung der Ansprüche der
+Bedingungen der reichende Gewähr für Zuverlässigkeit und Wahrung der Ansprüche
 Bewilligung
-Loserwerber bietet und der Gesamtwert der Gewinne in einem ange-
+der Loserwerber bietet und der Gesamtwert der Gewinne in einem
 
-messenen Verhältnis zur Verlosungssumme steht.
+angemessenen Verhältnis zur Verlosungssumme steht.
 2 Die Bewilligung kann an sichernde Bedingungen geknüpft werden.
 
 Namentlich kann verlangt werden, dass bestimmte in der Schweiz
+wohnende Personen die Verantwortlichkeit für die richtige Durchführung der Lotterie übernehmen und dass die Gewinne bei einer Amtsstelle hinterlegt werden.
+
 3
 
 2
 
 Im französischen Text besteht dieser Art. aus einem einzigen Abs.
 
-Lotterien und gewerbsmässige Wetten – BG
+Lotterien und gewerbsmässige Wetten. BG
 
 935.51
 
-wohnende Personen die Verantwortlichkeit für die richtige Durchführung der Lotterie übernehmen und dass die Gewinne bei einer Amtsstelle hinterlegt werden.
 Art. 8
 4. Frist für die
 Durchführung
 
 1 Die Lotterie muss spätestens in zwei und, wenn sie in mehreren
 
-Serien gezogen wird, spätestens in drei Jahren vollständig durchgeführt sein. Innerhalb dieser Grenzen wird die Frist zur Durchführung
-in jedem Falle von der Bewilligungsbehörde festgesetzt.
-2 Die Bewilligungsbehörde kann auf Ansuchen des Inhabers der Be-
+Serien gezogen wird, spätestens in drei Jahren vollständig durchgeführt sein. Innerhalb dieser Grenzen wird die Frist zur Durchführung in jedem Falle von der Bewilligungsbehörde festgesetzt.
+2 Die
 
-willigung aus wichtigen Gründen die Frist um höchstens ein Jahr verlängern.
+Bewilligungsbehörde kann auf Ansuchen des Inhabers der
+Bewilligung aus wichtigen Gründen die Frist um höchstens ein Jahr
+verlängern.
 Art. 9
+
 5. Hausierverkehr mit Losen
 
 Der gewerbsmässige Hausierverkehr mit Losen ist verboten.
@@ -170,15 +173,15 @@ erlegten Bedingungen nicht erfüllt oder den durch Gesetz oder Verordnungen aufg
 
 die Bewilligung widerrufen, oder erweist sich aus andern
 Gründen die planmässige Durchführung der Lotterie als unmöglich,
+oder wird die Lotterie sonst nicht durchgeführt, so trifft die Bewilligungsbehörde die erforderlichen Massnahmen. Der Inhaber hat es
+rechtzeitig anzuzeigen, wenn er von der planmässigen Durchführung
+der Lotterie absehen will.
 3
 
 935.51
 
 Dienstleistungsgewerbe
 
-oder wird die Lotterie sonst nicht durchgeführt, so trifft die Bewilligungsbehörde die erforderlichen Massnahmen. Der Inhaber hat es
-rechtzeitig anzuzeigen, wenn er von der planmässigen Durchführung
-der Lotterie absehen will.
 Art. 14
 II. In den
 Kantonen, in
@@ -220,25 +223,27 @@ kantonales Recht
 Die Kantone sind berechtigt, die gemeinnützigen oder wohltätigen
 Zwecken dienenden Lotterien in weitergehendem Masse einzuschränken oder ganz auszuschliessen.
 
-2. ...
+2. …
 Art. 17–264
 Art. 275
+Art. 28–326
 
 4
 5
+6
 
 4
 
 Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Aufgehoben durch Anhang Ziff. 132 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 
-Lotterien und gewerbsmässige Wetten – BG
+Lotterien und gewerbsmässige Wetten. BG
 
 935.51
-
-Art. 28–326
 
 B. Gewerbsmässige Wetten
 Art. 33
@@ -279,13 +284,11 @@ bewilligt worden ist.
 2 Bewilligung und deren Entzug sind von der Bewilligungsbehörde
 
 unverzüglich und von Amtes wegen der Generaldirektion der PTTBetriebe7 mitzuteilen.
-6
+
 7
 
-Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 Bezeichnung gemäss Anhang Ziff. 1 des Fernmeldegesetzes vom 21. Juni 1991, in Kraft
-seit 1. Mai 1992 [AS 1992 581]. Heute: «Die Post».
+seit 1. Mai 1992 (AS 1992 581; BBl 1988 I 1311). Heute: «Die Post».
 
 5
 
@@ -306,8 +309,8 @@ Art. 37
 
 B. Gewerbsmässige Wetten
 
-Offene Sendungen von Mitteilungen, die von einem verbotenen Wettunternehmen ausgehen und sich auf den Abschluss von Wetten beziehen, sowie geschlossene Sendungen, bei denen aus äusserlichen Anzeichen hervorgeht, dass sie derartige Mitteilungen enthalten, werden
-durch die Post nicht befördert.
+Offene Sendungen von Mitteilungen, die von einem verbotenen Wettunternehmen ausgehen und sich auf den Abschluss von Wetten beziehen, sowie geschlossene Sendungen, bei denen aus äusserlichen
+Anzeichen hervorgeht, dass sie derartige Mitteilungen enthalten, werden durch die Post nicht befördert.
 
 D. Straf- und Verfahrensbestimmungen
 Art. 38
@@ -323,7 +326,7 @@ Busse bis zu 10 000 Franken bestraft. Die beiden Strafen können verbunden werde
 2 Straffrei ist das Einlegen in eine Lotterie.
 
 Art. 399
-2. ...
+2. …
 
 Art. 4010
 3. Hausierhandel
@@ -332,12 +335,9 @@ Wer Lose bewilligter Lotterien gewerbsmässig im Hausierverkehr
 verkauft, wird mit Busse bis zu 1000 Franken bestraft.
 Art. 41
 
-1 ...11
+1 …11
 4. Ungehorsam
-gegen Ordnungswer
-den
-vorschriften
-
+gegen Ordnungsvorschriften
 8
 
 9
@@ -346,28 +346,28 @@ vorschriften
 
 6
 
-durch Gesetze, Verordnungen oder durch Verfügung der
-
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise
+umzurechnen.
 Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Fassung gemäss Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Erstes Lemma aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen
-Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452;
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437;
 BBl 2007 6121).
 
-Lotterien und gewerbsmässige Wetten – BG
+Lotterien und gewerbsmässige Wetten. BG
 
 935.51
 
+wer den durch Gesetze, Verordnungen oder durch Verfügung der
 zuständigen Behörden für Ausgabe und Durchführung von Lotterien
 aufgestellten Vorschriften zuwiderhandelt,
-...12
+…12
 wird mit Busse bis zu 1000 Franken bestraft.
-2 ...13
+2 …13
 
 Art. 42
 II. Gewerbsmässige Wetten
@@ -410,10 +410,10 @@ Werden Widerhandlungen gegen die Artikel 38–42 im Geschäftsbetriebe einer jur
 die handelnden Organe oder Gesellschafter strafbar.
 
 Drittes Lemma aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen
-Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452;
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437;
 BBl 2007 6121).
 Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 
 7
 
@@ -430,64 +430,56 @@ Die Verfolgung und Beurteilung der Widerhandlungen gegen dieses
 Gesetz liegt den Kantonen ob.
 Art. 4815
 
-II. ...
+II. …
 
 Art. 49
 III. Gerichtsstand bei
 mehreren
 Teilnehmern
 
-IV. und V. ...
-
-Wird eine Widerhandlung gegen dieses Gesetz von mehreren Personen
-an verschiedenen Orten begangen, so sind die Behörden des Ortes,
-denen die Verfolgung und Beurteilung des Täters obliegt, auch für die
-Verfolgung der Anstifter, Gehilfen und Begünstiger zuständig. Sind an
-der Tat mehrere als Mittäter beteiligt, so sind die Behörden des Ortes
-zuständig, wo die Untersuchung zuerst angehoben wurde.
+Wird eine Widerhandlung gegen dieses Gesetz von mehreren Personen an verschiedenen Orten begangen, so sind die Behörden des
+Ortes, denen die Verfolgung und Beurteilung des Täters obliegt, auch
+für die Verfolgung der Anstifter, Gehilfen und Begünstiger zuständig.
+Sind an der Tat mehrere als Mittäter beteiligt, so sind die Behörden
+des Ortes zuständig, wo die Untersuchung zuerst angehoben wurde.
 Art. 50 und 5116
 
-Art. 52
-VI. Kassationsbeschwerde
+IV. und V. …
 
-1 Die Kantonsregierungen haben in diesen Strafsachen sämtliche in
-
-ihrem Gebiete ergehenden Gerichtsurteile und Entscheide von Überweisungsbehörden sofort nach dem Erlass in vollständiger Ausfertigung dem Eidgenössischen Justiz- und Polizeidepartement mitzuteilen.
-2 Gegen
-
-Endurteile der kantonalen Gerichte sowie gegen die Entscheide der kantonalen Überweisungsbehörden kann das Eidgenössische Justiz- und Polizeidepartement17 nach Massgabe der Bestimmungen der Artikel 160 ff des Bundesgesetzes vom 22. März 189318
-betreffend die Organisation der Bundesrechtspflege beim Bundesgericht Kassationsbeschwerde erheben.
+Art. 5217
+VI. Mitteilung
+an die Staatsanwaltschaft
+des Bundes
 
 14
 15
 16
 17
-18
 
 8
 
-Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-Heute kann der Bundesanwalt die Nichtigkeitsbeschwerde erheben (Art. 268 ff. BStP –
-SR 312.0).
-[AS 28 129 408, 37 716, 43 439 Art. 80 Abs. 2, 44 711; BS 1 152 Art. 16 Bst. c und am
-Schluss, SchlB. Änd. vom 20. Juni 1947, 3 303 Art. 342 Abs. 2 Ziff. 4. BS 3 531 Art.
-169]. Den genannten Bestimmungen entsprechen heute die Art. 268 ff. BStP (SR 312.0).
+Die Strafbehörden der Kantone teilen der Staatsanwaltschaft des
+Bundes Urteile und Entscheide in Strafsachen nach diesem Gesetz
+unverzüglich und unentgeltlich mit.
 
-Lotterien und gewerbsmässige Wetten – BG
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Fassung gemäss Anhang 1 Ziff. II 31 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+
+Lotterien und gewerbsmässige Wetten. BG
 
 935.51
 
 E. Übergangs- und Schlussbestimmungen
+Art. 5318
 A. Übergangsbestimmungen
 
-Art. 5319
-
-Art. 5420
+Art. 5419
 Art. 55
 B. Schlussbestimmungen
 I. Inkrafttreten
@@ -509,16 +501,16 @@ lichen Vorschriften und trifft die nötigen Massnahmen.
 2 Er ist befugt, auf dem Verordnungswege lotterieähnliche Unterneh-
 
 mungen den in diesem Gesetz über die Lotterien enthaltenen Bestimmungen zu unterwerfen.
-Datum des Inkrafttretens: 1. Juli 192421
+Datum des Inkrafttretens: 1. Juli 192420
 
+18
 19
 20
-21
 
 Gegenstandslose UeB.
 Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-BRB vom 30. Okt. 1923 (AS 39 366).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+BRB vom 30. Okt. 1923.
 
 9
 
