@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'aide sociale individuelle"
 lang: "fr"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/178962/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178963/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -19,8 +19,9 @@ Tableau historique
 du 25 juillet 2007
 (Entrée en vigueur : 1 er août 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi sur l'aide sociale individuelle, du 22 mars 2007 (ci-après : la loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur l'aide sociale individuelle, du 22 mars 2007 (ci-après : la loi);
+vu l'ordonnance 11 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI, du 24 septembre 2010, (6)
 arrête :
 
 Chapitre I Conditions et mode de calcul des prestations financières
@@ -36,12 +37,12 @@ dépassant les limites de la fortune déductible en matière de prestations comp
 
 Section 2 Montants destinés à la couverture des besoins de base
 Art. 2 Forfait mensuel pour l’entretien
-1 La prestation mensuelle de base s'élève, pour une personne, à 960 F. Ce montant est multiplié par :
+1 La prestation mensuelle de base s'élève, pour une personne, à 977 F. Ce montant est multiplié par :
 a) 1,53 s’il s’agit de 2 personnes;
 b) 1,86 s’il s’agit de 3 personnes;
 c) 2,14 s’il s’agit de 4 personnes;
 d) 2,42 s’il s’agit de 5 personnes;
-e) 0,28 par personne supplémentaire au-delà de 5 personnes.
+e) 0,28 par personne supplémentaire au-delà de 5 personnes. (6)
 2 La prestation de base couvre les besoins suivants :
 a) alimentation;
 b) habillement;
@@ -104,8 +105,8 @@ Frais liés à une activité non rémunérée
 
 5 Le bénéficiaire qui fournit une activité non rémunérée, telle que travail bénévole ou participation à des programmes d'intégration ou de qualification, est mis au bénéfice d'une
 indemnité forfaitaire mensuelle, destinée à couvrir les frais supplémentaires liés à l'exercice d'une telle activité. Cette indemnité est fixée selon l'échelle suivante :
-a) 50 F par mois pour une activité égale ou supérieure à 30% (de 52 heures à 103 heures d'activité mensuelles);
 
+a) 50 F par mois pour une activité égale ou supérieure à 30% (de 52 heures à 103 heures d'activité mensuelles);
 b) 100 F par mois pour une activité égale ou supérieure à 60% (de 104 heures à 138 heures d'activité mensuelles);
 c) 150 F par mois pour une activité égale ou supérieure à 80% (139 heures d'activité et plus par mois).
 Frais de garde
@@ -210,8 +211,8 @@ charge.
 Frais de déménagement
 
 15 Une participation aux frais de déménagement est accordée tous les cinq ans, à concurrence de 500 F pour une personne et de 250 F par personne supplémentaire du groupe
-familial, sur présentation de l'éventuel devis et des factures originales.
 
+familial, sur présentation de l'éventuel devis et des factures originales.
 Frais d'installation
 
 16 Une participation aux frais d'installation, en cas de besoin justifié, peut être accordée une seule et unique fois, à concurrence de 1 000 F pour une personne et de 500 F par personne
@@ -305,16 +306,15 @@ Les prestations d’aide financière exceptionnelle octroyées aux personnes de 
 groupe familial.
 
 Section 2 Prestations
-
 Art. 19 Prestations
 1 L’aide financière exceptionnelle est accordée au demandeur et au groupe familial, défini par l'article 13 de la loi, dont il fait partie.
 2 Elle comprend les prestations mensuelles suivantes : (3)
-a) le forfait d’entretien, soit :
-– 325 F s'il s'agit de 1 personne,
-– 565 F s'il s'agit de 2 personnes,
-– 755 F s'il s'agit de 3 personnes,
-– 875 F s'il s'agit de 4 personnes,
-– 100 F supplémentaires par enfant dès 5 personnes;
+a) le forfait d'entretien, soit :
+– 331 F s'il s'agit de 1 personne,
+– 575 F s'il s'agit de 2 personnes,
+– 769 F s'il s'agit de 3 personnes,
+– 891 F s'il s'agit de 4 personnes,
+– 102 F supplémentaires par enfant dès 5 personnes; (6)
 b) l'argent de poche, soit :
 – 90 F par personne âgée de 17 ans et plus,
 – 36 F par enfant âgé de 11 à 16 ans;
@@ -398,7 +398,6 @@ d) ne pas faire l’objet d’une mesure tutélaire.
 4 En cas de non-collaboration avec l’Hospice général, le mandat peut être résilié avec effet immédiat.
 
 Chapitre V Prestations d’aide d’urgence(1)
-
 Section 1 Prestations d'aide d'urgence accordées aux personnes dont la demande d'asile a fait l'objet d'une décision de non-entrée
 en matière passée en force(1)
 Art. 24 Principe
@@ -480,9 +479,9 @@ Art. 31 Procédure à l'Hospice général
 Art. 32 Information
 Les organes d'application du présent règlement veillent à ce que les personnes concernées disposent de toutes les informations et adresses nécessaires à l'obtention des prestations
 d'aide d'urgence et sur la manière dont cette aide est fournie.
+
 Art. 33(1) Aide au départ cantonale
 1 L'office, en collaboration avec le bureau d'aide au départ de la Croix-Rouge, apporte aide et conseils au départ aux personnes visées par le présent chapitre.
-
 2 Il est accordé, à titre exceptionnel, une aide financière aux personnes précitées pour lesquelles le canton de Genève est responsable de l'exécution du renvoi lorsqu'elles collaborent
 activement à leur départ. Cette aide est versée au moment du départ effectif.
 Art. 34 Evaluation
@@ -565,6 +564,7 @@ n.t. : 4/1, 4/2, 19/2f, chap. V, section I du chap. V, 25/2, 26, 30/2, 30/3, 33
 n.t. : 5/4, 6, 7A, 8, 13/1, 19/2 phr. 1, 19/2f, 20
 4. n. : 4/4; n.t. : 4/3
 5. n. : (d. : chap. VIII >> chap. IX) chap. VIII, ( d. : 40-41 >> 41-42) 40
+6. n. : 2°cons.; n.t. : 2/1, 19/2a
 
 10.12.2007
 
@@ -580,8 +580,10 @@ n.t. : 5/4, 6, 7A, 8, 13/1, 19/2 phr. 1, 19/2f, 20
 
 28.10.2009
 16.12.2009
+07.12.2010
 
 01.01.2010
 01.02.2010
+01.01.2011
 
 Modifications :
