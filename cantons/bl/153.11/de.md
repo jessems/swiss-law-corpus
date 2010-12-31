@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/11933/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/11934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2009
+1. Januar 2011 (rückwirkend)
 
 153.11
 
@@ -92,7 +92,7 @@ GS 32.1008, SGS 150
 GS 33.0017, SGS 150.1
 Fassung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
 
-82 - 1.1.2009
+87 - 1.9.2011
 
 2
 
@@ -105,47 +105,6 @@ Der Regierungsrat bestimmt jährlich die pro Monat zu erbringende Sollarbeitszei
 
 6
 
-§ 2a 1
-
-Sollarbeitszeit der Ärztinnen und Ärzte in den Kantonsspitälern
-und den Kantonalen Psychiatrischen Diensten
-In Abweichung zu § 2 Absatz 1 beträgt die jährliche Brutto-Sollarbeitszeit:
-a. für Assistenzärztinnen und Assistenzärzte ohne FMH-Titel 2'610 Stunden
-(261 Arbeitstage zu je in der Regel 10 Stunden). Inbegriffen sind darin 4
-Stunden pro W oche oder maximal 180 Stunden pro Jahr für die strukturierte
-W eiterbildung zur Erreichung des ersten Facharzttitels;
-b. für Assistenzärztinnen und Assistenzärzte mit FMH-Titel 2'610 Stunden (261
-Arbeitstage zu je in der Regel 10 Stunden). Inbegriffen sind darin 2 Stunden
-pro W oche oder maximal 90 Stunden pro Jahr für die strukturierte Fortbildung
-für die Erhaltung des Facharzttitels.
-c. für Oberärztinnen und Oberärzte 2'610 Stunden (261 Arbeitstage zu je in der
-Regel 10 Stunden). Inbegriffen ist darin 1 Stunde pro W oche oder maximal 45
-Stunden pro Jahr für die strukturierte Fortbildung für die Erhaltung des Facharzttitels.
-d. für Chefärztinnen und Chefärzte sowie Leitende Ärztinnen und Leitende Ärzte
-mindestens 2'610 Stunden (261 Arbeitstage zu durchschnittlich 10 Stunden).
-§3
-Arbeitszeitmodelle
-Die Sollarbeitszeit wird je nach den betrieblichen Erfordernissen erbracht
-a. nach dem Fixzeitenmodell;
-b. nach dem Blockzeitenmodell;
-c. nach dem Gruppenarbeitszeitmodell.
-
-1
-
-2
-Die Anstellungsbehörde entscheidet nach Anhörung der Mitarbeiterinnen und
-Mitarbeiter, welches Modell für die einzelnen Organisationseinheiten Geltung hat.
-3
-Das Personalamt ist zu informieren, für welches Modell sich die Anstellungsbehörde entschieden hat.
-
-§4
-Fixzeitenmodell
-1
-Die Sollarbeitszeit wird auf Grund von Einsatzplänen oder regelmässig zu fixen
-Zeiten erbracht.
-2
-Sie beträgt in der Regel 8,4 Stunden pro Arbeitstag.
-
 3
 
 153.11
@@ -154,21 +113,18 @@ rinnen und Mitarbeitern innerhalb folgender Gleitzeiten gewählt werden:
 a. Arbeitsbeginn: zwischen 06.00 Uhr und 09.00 Uhr;
 b. Mittagspause: zwischen 11.30 Uhr und 14.00 Uhr;
 c. Arbeitsende: zwischen 16.00 Uhr und 20.00 Uhr.
+
+§ 2a 1
+
 2
 
-Aus betrieblich zwingenden Gründen kann die Anstellungsbehörde die Blockzeiten für einzelne Mitarbeiterinnen und Mitarbeiter um täglich maximal zwei
-Stunden ausdehnen.
-3
-Mit dem Blockzeitenmodell arbeitende Organisationseinheiten sind in der Regel
-von 08.00 Uhr bis 12.00 Uhr und von 13.30 Uhr bis 17.00 Uhr betriebsbereit zu
-halten.
-4
-Nach vorheriger Absprache haben sich die Mitarbeiterinnen und Mitarbeiter
-auch während der Gleitzeit für Sitzungen, Besprechungen und Ähnliches zur
-Verfügung zu halten.
-5
-Für die Ausübung bestimmter Funktionen kann die Anstellungsbehörde das
-Arbeitsende gemäss Absatz 1 Buchstabe c auf 22 Uhr verschieben.1
+§3
+Arbeitszeitmodelle
+Die Sollarbeitszeit wird je nach den betrieblichen Erfordernissen erbracht
+a. nach dem Fixzeitenmodell;
+b. nach dem Blockzeitenmodell;
+c. nach dem Gruppenarbeitszeitmodell.
+
 §6
 Gruppenarbeitszeitmodell
 1
@@ -189,6 +145,53 @@ Sitzungen, Besprechungen und Ähnliches zur Verfügung zu halten.
 6
 Für die Ausübung bestimmter Funktionen kann die Anstellungsbehörde das
 Arbeitsende gemäss Absatz 1 auf 22 Uhr verschieben.2
+
+Sollarbeitszeit der Ärztinnen und Ärzte in den Kantonsspitälern
+und den Kantonalen Psychiatrischen Diensten
+In Abweichung zu § 2 Absatz 1 beträgt die jährliche Brutto-Sollarbeitszeit:
+a. für Assistenzärztinnen und Assistenzärzte ohne FMH-Titel 2'610 Stunden
+(261 Arbeitstage zu je in der Regel 10 Stunden). Inbegriffen sind darin 4
+Stunden pro W oche oder maximal 180 Stunden pro Jahr für die strukturierte
+W eiterbildung zur Erreichung des ersten Facharzttitels;
+b. für Assistenzärztinnen und Assistenzärzte mit FMH-Titel 2'610 Stunden (261
+Arbeitstage zu je in der Regel 10 Stunden). Inbegriffen sind darin 2 Stunden
+pro W oche oder maximal 90 Stunden pro Jahr für die strukturierte Fortbildung
+für die Erhaltung des Facharzttitels.
+c. für Oberärztinnen und Oberärzte 2'610 Stunden (261 Arbeitstage zu je in der
+Regel 10 Stunden). Inbegriffen ist darin 1 Stunde pro W oche oder maximal 45
+Stunden pro Jahr für die strukturierte Fortbildung für die Erhaltung des Facharzttitels.
+d. für Chefärztinnen und Chefärzte sowie Leitende Ärztinnen und Leitende Ärzte
+mindestens 2'610 Stunden (261 Arbeitstage zu durchschnittlich 10 Stunden).
+
+1
+
+2
+Die Anstellungsbehörde entscheidet nach Anhörung der Mitarbeiterinnen und
+Mitarbeiter, welches Modell für die einzelnen Organisationseinheiten Geltung hat.
+3
+Das Personalamt ist zu informieren, für welches Modell sich die Anstellungsbehörde entschieden hat.
+
+§4
+Fixzeitenmodell
+1
+Die Sollarbeitszeit wird auf Grund von Einsatzplänen oder regelmässig zu fixen
+Zeiten erbracht.
+2
+Sie beträgt in der Regel 8,4 Stunden pro Arbeitstag.
+
+Aus betrieblich zwingenden Gründen kann die Anstellungsbehörde die Blockzeiten für einzelne Mitarbeiterinnen und Mitarbeiter um täglich maximal zwei
+Stunden ausdehnen.
+3
+Mit dem Blockzeitenmodell arbeitende Organisationseinheiten sind in der Regel
+von 08.00 Uhr bis 12.00 Uhr und von 13.30 Uhr bis 17.00 Uhr betriebsbereit zu
+halten.
+4
+Nach vorheriger Absprache haben sich die Mitarbeiterinnen und Mitarbeiter
+auch während der Gleitzeit für Sitzungen, Besprechungen und Ähnliches zur
+Verfügung zu halten.
+5
+Für die Ausübung bestimmter Funktionen kann die Anstellungsbehörde das
+Arbeitsende gemäss Absatz 1 Buchstabe c auf 22 Uhr verschieben.1
 
 §5
 Blockzeitenmodell
@@ -216,7 +219,7 @@ Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 20
 Ergänzung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
 Ergänzung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
 
-82 - 1.1.2009
+87 - 1.9.2011
 
 4
 
@@ -343,21 +346,17 @@ besteht keine wöchentliche Höchstarbeitszeit.2
 Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 2007.
 Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 2007.
 
-82 - 1.1.2009
+87 - 1.9.2011
 
 6
 
 153.11
-
-7
 
 § 15
 Urlaub, Unfall, Krankheit, Öffentliche Dienstleistung
 Die in die Zeit von bezahltem oder unbezahltem Urlaub, von öffentlicher Dienstleistung (wie Militär-, Zivil-, Zivilschutz- oder Feuerwehrdienst), von Unfall oder
 Krankheit fallenden Feiertage gemäss § 2 Absatz 3 können nicht nachbezogen
 werden.
-
-3
 
 C.
 
@@ -373,19 +372,45 @@ bezahlten Urlaubs werden für die Zeiterfassung wie Arbeitszeit behandelt.
 2
 Für Vollzeitarbeitende gilt in jedem Fall die Sollarbeitszeit des jeweiligen Tages.
 3
-Teilzeitarbeitenden im Blockzeiten- und Gruppenarbeitszeitmodell wird die
-ihrem vertraglichen Beschäftigungsgrad entsprechende Sollarbeitszeit des
-ausgefallenen Arbeitstages prozentual angerechnet. Für in der Regel arbeitsfreie
-Tage erfolgt keine Anrechnung.
+Bei Absenzen aufgrund Krankheit, Unfall, öffentlicher Dienstleistungen oder
+nicht planbarer bezahlter Kurzurlaube wird Teilzeitarbeitenden – unabhängig vom
+Arbeitszeitmodell – die individuell bestimmte feste Arbeitszeit oder sofern nicht
+vorhanden, die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche
+Sollarbeitszeit der Arbeitszeit angerechnet.1
 4
-Teilzeitarbeitenden im Fixzeitenmodell wird im Falle von Krankheit und Unfall
-die gemäss geltendem Einsatzplan vorgesehene Arbeitszeit angerechnet. Für
-Ferien, bezahlten Urlaub, öffentliche Dienstleistung sowie für die Geltungsdauer
-des Einsatzplanes übersteigende Krankheits- und Unfallabsenzen wird die ihrem
-Beschäftigungsgrad prozentual entsprechende Sollarbeitszeit angerechnet.
+Bei Teilzeitarbeitenden im Fixzeitenmodell wird bei einer längeren Abwesenheit
+aufgrund Krankheit oder Unfall ab dem 15. Tag der Arbeitsunfähigkeit die Absenzen entsprechend dem vertraglich vereinbarten Pensum angerechnet.2
+5
+Bei Absenzen aufgrund Ferien oder planbarer bezahlter Kurzurlaube wird
+Teilzeitarbeitenden die ihrem vertraglichen Beschäftigungsgrad entsprechende
+tägliche Sollarbeitszeit der Arbeitszeit angerechnet.3
+§ 17
+Arztbesuche, Therapien
+1
+Arzt- und Zahnarztkonsultationen sowie ärztlich angeordnete Therapiesitzungen
+sind so zu planen, dass – wenn immer möglich – keine Arbeitszeit beansprucht
+wird.
+2
+Im Fixzeitenmodell Beschäftigte können für die in Absatz 1 genannten Zwecke
+soweit notwendig Sollarbeitszeit gemäss Einsatzplan beanspruchen.
+3
+Im Blockzeiten- oder Gruppenarbeitszeitmodell Beschäftigten wird die effektiv
+aufgewendete Zeit, maximal jedoch eine Stunde pro Arzt- oder Zahnarztkonsultation oder pro ärztlich angeordnete Therapiesitzung, an die Sollarbeitszeit angerechnet.
+4
+Die Vorgesetzten sind ausser in Notfällen vorgängig zu informieren.
+
+7
 
 153.11
 
+§ 18
+Absenzen infolge von Fort- und Weiterbildung
+1
+Angeordnete Fortbildung gilt als Arbeitszeit. Sowohl Voll- als auch Teilzeitarbeitenden wird der effektive Zeitaufwand bis maximal zur Höhe der Sollarbeitszeit von 8, 4 Stunden pro Tag angerechnet. Die Anrechnung erfolgt unabhängig
+vom Zeitmodell und somit ohne Zeitzuschläge.
+2
+Bei nicht angeordneter, aber bewilligter Fort- oder Weiterbildung gilt für Vollzeitbeschäftigte Absatz 1 sinngemäss.
+3
 Teilzeitarbeitenden wird bei nicht angeordneter, aber bewilligter Fort- oder
 W eiterbildung die ihrem vertraglichen Beschäftigungsgrad entsprechende Arbeitszeit an die Sollarbeitszeit angerechnet.
 4
@@ -418,21 +443,6 @@ Die benötigte Arbeitszeit ist zu kompensieren.
 
 1
 
-§ 17
-Arztbesuche, Therapien
-1
-Arzt- und Zahnarztkonsultationen sowie ärztlich angeordnete Therapiesitzungen
-sind so zu planen, dass – wenn immer möglich – keine Arbeitszeit beansprucht
-wird.
-2
-Im Fixzeitenmodell Beschäftigte können für die in Absatz 1 genannten Zwecke
-soweit notwendig Sollarbeitszeit gemäss Einsatzplan beanspruchen.
-3
-Im Blockzeiten- oder Gruppenarbeitszeitmodell Beschäftigten wird die effektiv
-aufgewendete Zeit, maximal jedoch eine Stunde pro Arzt- oder Zahnarztkonsultation oder pro ärztlich angeordnete Therapiesitzung, an die Sollarbeitszeit angerechnet.
-4
-Die Vorgesetzten sind ausser in Notfällen vorgängig zu informieren.
-
 D.
 
 Zeiterfassung
@@ -440,34 +450,41 @@ Zeiterfassung
 § 22
 Erfassen der Arbeitszeit
 Die Arbeitszeiterfassung erfolgt mittels Zeiterfassungsbogen oder Zeiterfassungsgerät (z.B. Badge- oder PC-System).
+
+1
+
+1
 2
+3
+
+Fassung vom 11. Januar 2011 (GS 37.369), rückwirkend in Kraft seit 1. Januar 2011.
+Fassung vom 11. Januar 2011 (GS 37.369), rückwirkend in Kraft seit 1. Januar 2011.
+Ergänzung vom 11. Januar 2011 (GS 37.369), rückwirkend in Kraft seit 1. Januar 2011.
+
+87 - 1.9.2011
+
+8
+
+153.11
+
+9
+
 Liegen Einsatzpläne vor, kann bei mit dem Fixzeitenmodell Beschäftigten auf
 eine zusätzliche Zeiterfassung verzichtet werden.
 3
 Die Mitarbeiterinnen und Mitarbeiter haben den Arbeitsbeginn und das Arbeitsende unmittelbar vor Arbeitsbeginn bzw. Arbeitsende am Arbeitsplatz oder am
 Einsatzort persönlich zu erfassen.
 4
-Besteht zwischen dem Erfassen der Arbeitszeit und der tatsächlichen Arbeit1
-
-§ 18
-Absenzen infolge von Fort- und Weiterbildung
-1
-Angeordnete Fortbildung gilt als Arbeitszeit. Sowohl Voll- als auch Teilzeitarbeitenden wird der effektive Zeitaufwand bis maximal zur Höhe der Sollarbeitszeit von 8, 4 Stunden pro Tag angerechnet. Die Anrechnung erfolgt unabhängig
-vom Zeitmodell und somit ohne Zeitzuschläge.
-2
-Bei nicht angeordneter, aber bewilligter Fort- oder W eiterbildung gilt für Vollzeitbeschäftigte Absatz 1 sinngemäss.
-
-82 - 1.1.2009
-
-8
-
-153.11
-
-saufnahme eine Zeitdifferenz infolge Umkleidens, werden jeweils zehn Minuten
+Besteht zwischen dem Erfassen der Arbeitszeit und der tatsächlichen Arbeitsaufnahme eine Zeitdifferenz infolge Umkleidens, werden jeweils zehn Minuten
 in Abzug gebracht. Dasselbe gilt sinngemäss bei Arbeitsende.
 5
 Die Anstellungsbehörde bestimmt, wer für die Kontrolle der Arbeitszeiterfassung
 zuständig ist.
+
+2
+
+2
+
 § 23
 Eintragungen
 1
@@ -505,16 +522,12 @@ Absatz 5 und § 6 Absatz 6.
 
 1
 
-2
-In Ausnahmefällen und für eine befristete Dauer kann die Anstellungsbehörde
-bei Beschäftigten im Blockzeiten- und Gruppenarbeitszeitmodell den übertragbaren Zeitsaldo als Überzeit bezeichnen.
-
 1
-
-9
 
 153.11
 
+In Ausnahmefällen und für eine befristete Dauer kann die Anstellungsbehörde
+bei Beschäftigten im Blockzeiten- und Gruppenarbeitszeitmodell den übertragbaren Zeitsaldo als Überzeit bezeichnen.
 § 26
 Höchstdauer
 Die jährliche, angeordnete Überzeit darf 170 Stunden nur in Ausnahmefällen
@@ -539,7 +552,6 @@ In den Lohnklassen 10 – 1 eingereihte Beschäftigte haben keinen Anspruch auf
 Barvergütung.
 § 30
 Überzeitzuschläge
-1
 Die Barvergütung und die Kompensation durch Freizeit erfolgt für Beschäftigte,
 die in den Lohnklassen 28 bis und mit 11 eingereiht sind und in Organisationseinheiten, in denen in der Regel an W erktagen (Montag bis Freitag) gearbeitet wird,
 mit nachstehenden Zuschlägen:
@@ -548,6 +560,9 @@ a. für an Samstagen zwischen 07.00 Uhr und 20.00 Uhr geleistete Überzeit:
 b. für an W erktagen zwischen 20.00 Uhr und 07.00 Uhr sowie an Sonntagen
 und gesetzlichen Feiertagen von 20.00 Uhr des Vortages bis 07.00 Uhr des
 folgenden W erktages geleistete Überzeit: 50% Zuschlag.
+
+1
+
 2
 
 Berechnungsgrundlage für die Barvergütung bildet der aus dem Jahreslohn
@@ -557,14 +572,10 @@ Mit Fixzeitenmodell Beschäftigte in Organisationseinheiten mit 24 - Stunden Bet
 gemäss Absatz 1 oder die Zulage gemäss § 33.
 4
 Für die Ausübung bestimmter Funktionen kann von der Ausrichtung der Überzeitzuschläge abgesehen, oder sie können durch eine pauschale Abgeltung pro
-Zeiteinheit ersetzt werden. Letztere darf die Höhe der in Absatz 1 erwähnten
-Ansätze pro Einsatz nicht übertreffen.
-5
-Die Anstellungsbehörde kann für besondere Arbeitseinsätze, wo eine verschobene Arbeitszeit von in Gruppen- oder Blockzeitenmodell Beschäftigten
 
 Fassung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
 
-82 - 1.1.2009
+87 - 1.9.2011
 
 10
 
@@ -572,6 +583,10 @@ Fassung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
 
 11
 
+Zeiteinheit ersetzt werden. Letztere darf die Höhe der in Absatz 1 erwähnten
+Ansätze pro Einsatz nicht übertreffen.
+5
+Die Anstellungsbehörde kann für besondere Arbeitseinsätze, wo eine verschobene Arbeitszeit von in Gruppen- oder Blockzeitenmodell Beschäftigten
 betriebsbedingt zur Anwendung kommt, eine Zulage gemäss § 33 zusprechen.
 6
 Eine Kumulation der Ansprüche gemäss § 30 und § 33 ist nicht zulässig.
@@ -595,11 +610,9 @@ Arbeit.
 Als Sonntagsarbeit gilt die gemäss Einsatzplan usw. an Sonn- und gesetzlichen
 Feiertagen von 20.00 Uhr des Vortages bis 07.00 Uhr des folgenden W erktages
 geleistete Arbeit.
-
 § 32
 Zuständigkeit
 Die von der Anstellungsbehörde bezeichnete Stelle ordnet die Nacht-, Samstags, Sonntags- sowie Feiertagsarbeit schriftlich an.
-
 § 33
 Zulage
 Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Beschäftigten für Nacht- Samstags- und Sonntagsarbeit beträgt je Stunde 3.50 Fr. Zusätzlich wird eine Schichtbonus-Zulage von 5 Fr. je Stunde ausgerichtet.
@@ -618,7 +631,6 @@ werden. Letztere darf die Höhe des in Absatz 1 erwähnten Ansatzes pro Einsatz
 nicht übertreffen.
 6
 Für dauerhaft und regelmässig bezogene Inkonvenienzzulagen besteht während der Ferien ein Anspruch ab dem ersten Tag.1
-
 1
 
 1
@@ -675,7 +687,7 @@ Die Abrechnung hat mindestens einmal jährlich zu erfolgen. Die Anstellungsbehö
 
 Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 2007.
 
-82 - 1.1.2009
+87 - 1.9.2011
 
 12
 
@@ -702,7 +714,13 @@ Zeitaufwand für den Arbeitsweg als Arbeitszeit angerechnet.
 Ist der Arbeitseinsatz am üblichen Arbeitsort zu leisten, wird der effektive
 Zeitaufwand für den Arbeitsweg, im Maximum jedoch insgesamt 30 Minuten, als
 Arbeitszeit angerechnet.
+
 H.
+
+13
+§ 41
+Inkrafttreten
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
 
 Übergangs- und Schlussbestimmungen
 
@@ -723,9 +741,7 @@ a. Verordnung vom 22. Januar 1980 1 über die Einteilung der Arbeitszeit;
 b. Verordnung vom 21. Dezember 1973 2 über die Zulagen für unregelmässige
 Arbeitszeit;
 c. Verordnung vom 27. Januar 1970 3 über die arbeitsfreien Tage des Staatspersonals.
-§ 41
-Inkrafttreten
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
+
 1
 2
 3
@@ -733,3 +749,7 @@ Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
 GS 27.360, SGS 153.11
 GS 25.348, SGS 157.91
 GS 24.223, SGS 153.12
+
+87 - 1.9.2011
+
+153.11
