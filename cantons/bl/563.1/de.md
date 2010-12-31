@@ -1,149 +1,104 @@
 ---
 jurisdiction: "BL"
 number: "563.1"
-title: "Verordnung zum Bundesgesetz über das Messwesen"
+title: "Dekret zum Bundesgesetz über das Messwesen"
 lang: "de"
-version: "1985-07-01"
-source: "https://www.lexfind.ch/tolv/7853/de"
+version: "2011-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/563.1/versions/1962/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2152"
-format: "pdf"
+format: "lexwork"
 ---
 
-Erlasstitel
-
-Verordnung zum Bundesgesetz über das Messwesen
-
-SGS-Nr.
-
 563.1
 
-GS-Nr.
+Dekret<br>zum Bundesgesetz über das Messwesen \*
 
-29.44
+Vom 21.03.1985 (Stand 01.01.2011)
 
-1. Juli 1985
+Der Landrat des Kantons Basel-Landschaft,
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
+gestützt auf § 18 Ziffer 4 der Staatsverfassung,
 
-563.1
+beschliesst:
 
-Verordnung
-zum Bundesgesetz über das Messwesen
+###### § 1 Aufsicht
 
-Erlassdatum 21. März 1985
-In Kraft seit
+<sup>1</sup> Die Aufsicht über den Vollzug des Bundesgesetzes vom 9. Juni 1977[^1] über das Messwesen und der Ausführungserlasse obliegt der Volkswirtschafts- und Sanitätsdirektion.
 
-1
+###### § 2 Zuständigkeit
 
-GS-Nr.
+<sup>1</sup> Das Amt für Gewerbe, Handel und Industrie[^2] ist für Organisation und Administration des Messwesens im Kanton zuständig.
 
-In Kraft seit
+<sup>2</sup> Ihm untersteht die Fachstelle für das Messwesen (kantonale Eichstätte) mit ihren Eichmeistern und Eichbeamten. Deren spezifische Aufgaben, Befugnisse und Verantwortlichkeiten werden in besonderen Funktions- und Stellenbeschrieben und durch Dienstanweisungen geregelt.
 
-Bemerkungen
+###### § 3 Eichkreise
 
-Vom 21. März 1985
+<sup>1</sup> Der Kanton bildet einen einzigen Eichkreis.
+
+###### § 4 Nachschau
+
+<sup>1</sup> Die Nachschau gemäss Artikel 13 Absatz 2 des Bundesgesetzes vom 9. Juni 1977[^3] über das Messwesen hat mindestens alle 4 Jahre zu erfolgen.
+
+###### § 5 Märkte, öffentliche Anlässe
+
+<sup>1</sup> Bei Märkten und öffentlichen Anlässen können besondere Nachschauen durchgeführt und Stichproben genommen werden.
+
+###### § 6 Öffentliche Waagen
+
+<sup>1</sup> Die kantonale Eichstätte führt ein Verzeichnis über die öffentlichen Waagen und Waagmeister.
+
+<sup>2</sup> Die Besitzer der Öffentlichen Waagen können je nach Masse der zu wägenden Güter Benützungsgebühren von bis zu CHF 50 erheben.
+
+<sup>3</sup> Die Volkswirtschafts- und Sanitätsdirektion erlässt eine Empfehlung zu einem Gebührentarif.
+
+###### § 7 Spesen
+
+<sup>1</sup> Die anrechenbaren Spesen gemäss Art. 6 der eidgenössischen Verordnung vom 25. Juni 1980[^4] über Eichgebühren werden von der Volkswirtschafts- und Sanitätsdirektion festgelegt.
+
+###### § 8 Verfügungen und Beschwerden
+
+<sup>1</sup> Für erstinstanzliche Verfügungen ist das Amt für Gewerbe, Handel und Industrie [^5] zuständig.
+
+<sup>2</sup> Das Beschwerdewesen richtet sich nach den Vorschriften des Gesetzes vom 28. April 1958[^6] über das Verwaltungsverfahren.
+
+###### § 9 Strafverfolgung
+
+<sup>1</sup> Widerhandlungen gegen die Bestimmungen der eidgenössischen Gesetzgebung über das Messwesen werden nach den Vorschriften der Schweizerischen Strafprozessordnung[^7] verfolgt. \*
+
+<sup>2</sup> Die Eichmeister und Eichbeamten melden Widerhandlungen dem Amt für Gewerbe, Handel und Industrie[^8]. Dieses erstattet Strafanzeige beim zuständigen Statthalteramt.
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 1985 in Kraft. Paragraph 3 bedarf der Genehmigung des Eidgenössischen Justiz- und Polizeidepartementes[^9].
 
 GS 29.44
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 18 Ziffer 4 der Staatsverfassung, beschliesst:
-§1
-Aufsicht
-Die Aufsicht über den Vollzug des Bundesgesetzes vom 9. Juni 1977 1 über das
-Messwesen und der Ausführungserlasse obliegt der Volkswirtschafts- und Sanitätsdirektion.
-§2
-Zuständigkeit
-Das Amt für Gewerbe, Handel und Industrie 2 ist für Organisation und Administration des Messwesens im Kanton zuständig.
-2
-Ihm untersteht die Fachstelle für das Messwesen (kantonale Eichstätte) mit
-ihren Eichmeistern und Eichbeamten. Deren spezifische Aufgaben, Befugnisse
-und Verantwortlichkeiten werden in besonderen Funktions- und Stellenbeschrieben und durch Dienstanweisungen geregelt.
+# Anhänge
 
-1
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/3670)
 
-§3
-Eichkreise
-Der Kanton bildet einen einzigen Eichkreis.
-§4
-Nachschau
-Die Nachschau gemäss Artikel 13 Absatz 2 des Bundesgesetzes vom 9. Juni
-19773 über das Messwesen hat mindestens alle 4 Jahre zu erfolgen.
-§5
-Märkte, öffentliche Anlässe
-Bei Märkten und öffentlichen Anlässen können besondere Nachschauen durchgeführt und Stichproben genommen werden.
+# Änderungstabelle - Nach Beschlussdatum
 
-1
-2
-3
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 21.03.1985 | 01.07.1985 | Erlass | Erstfassung | GS 29.44 |
+| 12.03.2009 | 01.01.2011 | Erlasstitel | geändert | GS 37.108 |
+| 12.03.2009 | 01.01.2011 | § 9 Abs. 1 | geändert | GS 37.108 |
 
-SR 941.20
-Heute: Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA).
-SR 941.20
+# Änderungstabelle - Nach Paragraf
 
-43 - 1.1.1990
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 21.03.1985 | 01.07.1985 | Erstfassung | GS 29.44 |
+| Erlasstitel | 12.03.2009 | 01.01.2011 | geändert | GS 37.108 |
+| § 9 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.108 |
 
-2
-
-563.1
-
-§6
-Öffentliche Waagen
-1
-Die kantonale Eichstätte führt ein Verzeichnis über die öffentlichen W aagen und
-W aagmeister.
-2
-Die Besitzer der Öffentlichen W aagen können je nach Masse der zu wägenden
-Güter Benützungsgebühren von bis zu 50 Fr. erheben.
-3
-Die Volkswirtschafts- und Sanitätsdirektion erlässt eine Empfehlung zu einem
-Gebührentarif.
-
-3
-www.bl.ch/lex
-
-§7
-Spesen
-Die anrechenbaren Spesen gemäss Artikel 6 der eidgenössischen Verordnung
-vom 25. Juni 1980 1 über Eichgebühren werden von der Volkswirtschafts- und
-Sanitätsdirektion festgelegt.
-§8
-Verfügungen und Beschwerden
-Für erstinstanzliche Verfügungen ist das Amt für Gewerbe, Handel und Industrie 2 zuständig.
-2
-Das Beschwerdewesen richtet sich nach den Vorschriften des Gesetzes vom
-28. April 1958 3 über das Verwaltungsverfahren.
-1
-
-§9
-Strafverfolgung
-1
-W iderhandlungen gegen die Bestimmungen der eidgenössischen Gesetzgebung über das Messwesen werden nach den Vorschriften des Gesetzes vom 30.
-Oktober 1941 4 betreffend die Strafprozessordnung (StPO) verfolgt.
-2
-Die Eichmeister und Eichbeamten melden W iderhandlungen dem Amt für Gewerbe, Handel und Industrie 5 . Dieses erstattet Strafanzeige beim zuständigen
-Statthalteramt.
-§ 10
-Inkrafttreten
-Diese Verordnung tritt am 1. Juli 1985 in Kraft. Paragraph 3 bedarf der Genehmigung des Eidgenössischen Justiz- und Polizeidepartementes 6 .
-
-1
-2
-3
-4
-5
-6
-
-SR 941.298.1
-Heute: Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA).
-GS 21.303, SGS 175
-GS 18.609, SGS 251
-Heute: Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA).
-Da die Zahl der Eichkreise nicht verändert worden ist, genügt die Genehmigung des Bundesrates vom 15. März 1968.
-
-43 - 1.1.1990
-
-563.1
+[^1]: SR 941.20
+[^2]: Heute: Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA).
+[^3]: SR 941.20
+[^4]: SR 941.298.1
+[^5]: Heute: Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA).
+[^6]: GS 21.303, SGS 175
+[^7]: SR 312.0
+[^8]: Heute: Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA).
+[^9]: Da die Zahl der Eichkreise nicht verändert worden ist, genügt die Genehmigung des Bundesrates vom 15. März 1968.
