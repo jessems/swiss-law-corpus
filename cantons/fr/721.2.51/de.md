@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.51"
 title: "Reglement betreffend das Naturschutzgebiet des Vanil-Noir"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/28554/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6062"
 format: "pdf"
 ---
@@ -39,27 +39,31 @@ Naturschutzgebietes und das entsprechende Reglement.
 
 Reglement
 Art. 1
-1 Das «Naturschutzgebiet Vanil-Noir» umfasst die Gebiete, die sich
+1
+
+Das «Naturschutzgebiet Vanil-Noir» umfasst die Gebiete, die sich
 innerhalb der zwei auf dem beiliegenden Plan eingezeichneten Perimeter
 befinden. 1)
-
+2 Es umfasst die Besitzungen von Pro Natura und jene Gebiete, auf denen
+Pro Natura Grunddienstbarkeiten besitzt, d. h. insgesamt folgende Artikel
+des Grundbuchs:
 1
 
 Naturschutzgebiet des Vanil-Noir – R
 
+–
+
+–
+
 721.2.51
 
-2 Es umfasst die Besitzungen von Pro Natura und jene Gebiete, auf denen
-
-Pro Natura Grunddienstbarkeiten besitzt, d. h. insgesamt folgende Artikel
-des Grundbuchs:
-– Gemeinde Charmey:
+Gemeinde Charmey:
 Eigentum: 32b, 33, 51, 52, 676, 677, 683, 764, 765, 766, 767, 1488,
 1489, 1490, 1491.
 Dienstbarkeiten: 29, 30, 31, 32a, 34, 505, 506, 507a, 507b, 559, 560,
 674, 675, 678, 679, 680, 681, 682, 684, 685, 768, 769, 770, 771aa,
 771ab.
-– Gemeinde Grandvillard:
+Gemeinde Grandvillard:
 Eigentum: 529, 618, 653, 697, 698, 699a, 699b, 700, 709, 710a, 710b.
 1) Weder in der BDLF noch in der SGF veröffentlicht.
 
@@ -84,6 +88,12 @@ Besuchern nicht verlassen werden, damit die Ruhe und Integrität des
 Gebietes und besonders der Bestand der Flora und Fauna gesichert bleiben.
 Ausnahmen sind nur möglich in Fällen höherer Gewalt und wo die
 alpwirtschaftliche Nutzung dies unumgänglich macht.
+Art. 5
+Jedes Eindringen in das Schutzgebiet mit Motor- oder Luftfahrzeugen ist
+verboten. Ebenso ist das tiefe Überfliegen untersagt. Zugelassen jedoch
+werden Transporte, die der Rettung, der alp- und forstwirtschaftlichen
+Nutzung, dem Betrieb der Berghütten und den bewilligten
+wissenschaftlichen Untersuchungen dienen. Gemäss dem 1965 erlassenen
 
 2
 
@@ -91,12 +101,6 @@ Naturschutzgebiet des Vanil-Noir – R
 
 721.2.51
 
-Art. 5
-Jedes Eindringen in das Schutzgebiet mit Motor- oder Luftfahrzeugen ist
-verboten. Ebenso ist das tiefe Überfliegen untersagt. Zugelassen jedoch
-werden Transporte, die der Rettung, der alp- und forstwirtschaftlichen
-Nutzung, dem Betrieb der Berghütten und den bewilligten
-wissenschaftlichen Untersuchungen dienen. Gemäss dem 1965 erlassenen
 Verbot sind einzig die Eigentümer und Anwohner berechtigt, mit
 Fahrzeugen auf den Gros-Mont zu fahren.
 Art. 6
@@ -123,24 +127,25 @@ Die Aufsicht über das Schutzgebiet ist in Artikel 9 des Beschlusses vom
 geregelt.
 Art. 9
 1 Wer gegen ein Verbot nach den Artikeln 2, 4, 5 und 6 verstösst, wird mit
-Busse bestraft. Die Strafe wird vom Oberamtmann nach der
-Strafprozessordnung ausgesprochen.
+
+Busse bestraft. Die Strafe wird vom Oberamtmann nach dem Justizgesetz
+ausgesprochen.
+2 Die Strafbestimmungen des Bundesgesetzes über den Natur- und
+Heimatschutz bleiben vorbehalten.
+Art. 10
+Der Beschluss vom 22. April 1966 betreffend den Schutz der Flora in der
+Gegend des Vanil-Noir ist aufgehoben.
+
 3
 
 Naturschutzgebiet des Vanil-Noir – R
 
 721.2.51
 
-2
-
-Die Strafbestimmungen des Bundesgesetzes über den Natur- und
-Heimatschutz bleiben vorbehalten.
-Art. 10
-Der Beschluss vom 22. April 1966 betreffend den Schutz der Flora in der
-Gegend des Vanil-Noir ist aufgehoben.
 Art. 11
 1 Dieses Reglement tritt mit seiner Genehmigung in Kraft.
 2
+
 Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 ———————
