@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "fr"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/96481/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/96482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "pdf"
 ---
@@ -72,7 +72,8 @@ Les communes sont responsables de l'organisation et de l'application de
 l'aide. Elles peuvent déléguer leurs tâches aux centres médico-sociaux.
 3
 Elles transmettent au département chargé des affaires sociales les informations nécessaires à la conduite de la politique sociale cantonale.
-Art. 5 1
+Art. 5
+…1
 Art. 6
 Le Conseil d'Etat
 Le Conseil d'Etat:
@@ -88,7 +89,7 @@ Le Département chargé des affaires sociales
 1
 Le Département chargé des affaires sociales:
 a) contrôle l'application de l'aide sociale par les communes;
-b) traite avec les cantons, le cas échéant avec le Département fédéral de justice et police et les représentations diplomatiques concernées;
+b) traite avec les cantons, le cas échéant avec le Département fédéral de justice et police et les représentations dip lomatiques concernées;
 c) coordonne son action avec celle des organes chargés de l'aide aux chômeurs et demandeurs d'emploi, ainsi qu'avec toute autre institution publique ou privée ayant un mandat d'aide sociale.
 d) règle l'établissement, l'analyse et la publication des statistiques que requiert
 l'application de la présente loi, tout en veillant au respect de la protection
@@ -104,13 +105,13 @@ Le Conseil de l'action sociale, composé de sept à neuf membres, a les tâches
 suivantes:
 a) rechercher les causes des difficultés sociales et proposer les mesures préventives appropriées;
 b) évaluer les effets de la politique sociale mise en oeuvre par le canton et les
-communes, en signaler les insuffisances et proposer les moyens d'y remé1
+1
 
 Abrogé par la L sur le contrôle d’habitat du 14 nov. 2008, en vigueur depuis le 1 er
 mars 2009 (BO No 49/2009)
 
 850.1
--3dier;
+-3communes, en signaler les insuffisances et proposer les moyens d'y remédier;
 c) donner son préavis sur des projets de lois, de décrets et d'ordonnances,
 ainsi que sur d'autres questions se rapportant à l'action sociale.
 
@@ -212,11 +213,10 @@ Art. 16
 Charges soumises à la répartition
 Font l'objet d'une répartition entre l'Etat et les communes:
 a) les aides matérielles et les avances;
-b) les dépenses engagées par l'autorité pour faire valoir les droits à des contri-
+b) les dépenses engagées par l'autorité pour faire valoir les droits à des contributions alimentaires ou au remboursement de l'aide.
 
 850.1
--5butions alimentaires ou au remboursement de l'aide.
-Art. 17 2 Répartition financière
+-5Art. 17 2 Répartition financière
 1
 Les communes établissent chaque semestre le montant net de leurs charges et
 le communiquent au département.
@@ -230,7 +230,8 @@ du financement des régimes sociaux et d'insertion socio-professionnelle.
 …
 5
 …
-Art. 18 3
+Art. 18
+…3
 Art. 19 4 Obligations des communes
 1
 Durant les deux premières années de domicile ou de séjour dans une commune, les frais d'aide sociale sont remboursés par la commune de domicile
@@ -259,7 +260,9 @@ est tenue de la rembourser, si elle est revenue à meilleure fortune au sens de 
 loi sur la poursuite pour dettes et la faillite.
 2
 Les montants à rembourser sont non productifs d'intérêts, sauf s'ils ont été
-2
+obtenus frauduleusement.
+3
+L'action en remboursement se prescrit par dix ans à partir du jour où la der2
 
 Teneur selon L sur l’harmonisation du financement des régimes sociaux et d’insertion
 socio-professionnelle du 8 avr. 2004. En vigueur depuis le 1 er janv. 2005 (RO/VS 2004,
@@ -270,9 +273,7 @@ Abrogé par L du 8 avr. 2004
 Teneur selon L du 8 avr. 2004
 
 850.1
--6obtenus frauduleusement.
-3
-L'action en remboursement se prescrit par dix ans à partir du jour où la dernière prestation a été versée.
+-6nière prestation a été versée.
 4
 Il n'existe pas d'obligation de rembourser l'aide sociale versée à une personne
 mineure ou à un jeune jusqu'à la fin de sa formation professionnelle de base.
@@ -319,8 +320,16 @@ par le canton, jusqu'à concurrence du montant de l'aide avancée.
 2
 Les tribunaux civils sont compétents pour connaître de l'action en remboursement.
 3
-La procédure accélérée est applicable, conformément au code de procédure
-civile de la République et du canton du Valais.
+Le code de procédure civil suisse est applicable. 5
+
+5
+
+Nouvelle teneur selon l’art. 10 ch. 15 de la loi d’application du code de procédure
+civile suisse (LACPC) du 11 févr. 2009. En vigueur depuis le 1er janv. 2011 (BO No
+26/2010)
+
+850.1
+-7-
 
 Chapitre 7: Autres mesures de prévoyance
 A. Subventions aux institutions spécialisées
@@ -328,9 +337,7 @@ Art. 25
 Conditions d'octroi
 Pour obtenir, en vertu de la présente loi, une subvention d'investissement ou
 d'exploitation, une institution spécialisée publique ou privée doit remplir les
-
-850.1
--7conditions suivantes:
+conditions suivantes:
 a) être reconnue d'utilité publique par le Conseil d'Etat;
 b) être liée à l'Etat par une convention en force;
 c) ne pas disposer de ressources suffisantes;
@@ -373,7 +380,9 @@ l'objet d'une décision du Conseil d'Etat.
 Art. 30
 Etablissements hors canton
 Une subvention ne peut être versée hors canton qu'en échange de droits de
-placement correspondant à des besoins cantonaux permanents.
+
+850.1
+-8placement correspondant à des besoins cantonaux permanents.
 Art. 31
 Subventions à l'exploitation
 1
@@ -382,9 +391,7 @@ bénéfice d'une convention en force.
 2
 Ces subventions ne peuvent être attribuées à des établissements qui relèvent
 de l'application de:
-
-850.1
--8– la loi sur la santé publique;
+– la loi sur la santé publique;
 – la loi sur l'intégration des personnes handicapées;
 – la loi sur la protection des mineurs;
 – le décret sur l'enseignement spécialisé.
@@ -418,23 +425,27 @@ Les conditions et modalités d'octroi de ces subventions sont arrêtées par le
 Conseil d'Etat.
 
 C. Répartition des frais
-Art. 35 5 Répartition des frais
+Art. 35
+Répartition des frais
 1
-La dépense globale des frais d’exploitation reconnus et des aides octroyées
-aux institutions et associations est répartie entre l’Etat et les communes à raison de 37 pour cent pour les communes et 63 pour cent pour l’Etat.
-2
-La contribution des communes est fixée conformément aux dispositions de la
-loi sur l’harmonisation du financement des régimes sociaux et d’insertion
-socio-professionnelle.
+La dépense globale des subventions à l’exploitation des institutions spécialisées, et des aides octroyées aux institutions et associations est répartie entre
+l’Etat et les communes conformément aux dispositions de la loi sur
+l’harmonisation du financement des régimes sociaux et d’insertion socioprofessionnelle.6
+6
 
-5
-
-Teneur selon D concernant la modification d’actes dans le cadre de la mise en œuvre
-de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons du 13 sept. 2007. En vigueur depuis le 1er janv. 2008. Valable
-jusqu’au 31 déc. 2010 (RO/VS 2007, 168)
+Nouvelle teneur selon le ch. II/13 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le can-
 
 850.1
--9-
+-92
+
+…7
+
+D. Subvention aux centres médicosociaux
+Art. 35bis8 Répartition des frais
+La participation du canton aux dépenses d’exploitation du secteur social des
+centres médico-sociaux s’élève à 62,5 pour cent de l’excédent de dépenses
+retenues, le solde étant pris en charge par les communes desservies par le centre concerné.
 
 Chapitre 8: Dispositions finales
 Art. 36
@@ -443,7 +454,7 @@ La présente loi abroge la loi du 2 juin 1955 sur l'assistance publique et toute
 les dispositions légales qui lui sont contraires.
 2
 Le Conseil d'Etat est chargé de l'exécution de la loi et édictera à cet effet les
-dispositions nécessaires; il fixe la date d'entrée en vigueur. 6
+dispositions nécessaires; il fixe la date d'entrée en vigueur. 9
 3
 La présente loi est soumise au référendum facultatif.
 Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le
@@ -451,6 +462,14 @@ Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le
 Le président du Grand Conseil: Jean-René Fournier
 Les secrétaires: Florian Boisset, Herbert Marty
 
-6
-
+ton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+7
+Abrogé par le ch. II/13 de la loi concernant la mise en œuvre de la réforme de la péréquation financière et de la répartition de tâches entre la Confédération, le canton et les
+communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No 28/2010)
+8
+Introduit par le ch. II/13 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le canton et
+les communes du 16 juin 2010. En vigueur depuis le 1 er janv. 2011 (BO No 28/2010)
+9
 Entrée en vigueur le 1 er janv. 1997 (RO/VS 1996, 164)
