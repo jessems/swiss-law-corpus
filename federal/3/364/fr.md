@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
 title: "Loi du 20 mars 2008 sur l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Loi sur l'usage de la contrainte, LUsC)"
 short: "LUsC"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20090101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la Confédération
 364
 
 (Loi sur l’usage de la contrainte, LUsC)
-du 20 mars 2008 (Etat le 1er janvier 2009)
+du 20 mars 2008 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 57, al. 2, 121 et 123, al. 1, de la Constitution1,
@@ -49,12 +49,9 @@ b.
 
 à toute autorité cantonale amenée à faire usage de la contrainte ou de mesures policières dans le domaine du droit d’asile et du droit des étrangers;
 
-c.
-
-à toute autorité cantonale assumant, en collaboration avec des organes de
-police de la Confédération, des tâches relevant de la police judiciaire de la
-Confédération;
-
+c.3 à toute autorité cantonale accomplissant, en collaboration avec les autorités
+pénales de la Confédération, des tâches de police relevant de la juridiction
+fédérale;
 d.
 
 à toute autorité cantonale effectuant, sur mandat d’une autorité fédérale, le
@@ -73,6 +70,9 @@ RO 2008 5463
 RS 101
 2
 FF 2006 2429
+3
+Nouvelle teneur selon le ch. II 11 de l'annexe à la loi du 19 mars 2010 sur l’organisation
+des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
 
 1
 
@@ -366,7 +366,7 @@ Art. 21
 Séquestre d’objets
 
 Lorsque le séquestre d’objets n’est pas régi par des dispositions spéciales, l’art. 47
-de la loi fédérale du 22 mars 1974 sur le droit pénal administratif3 est applicable.
+de la loi fédérale du 22 mars 1974 sur le droit pénal administratif4 est applicable.
 
 Section 5
 
@@ -387,7 +387,7 @@ Toute personne à l’encontre de laquelle il a été fait usage de la contraint
 ou qui est retenue doit être soumise à un examen médical, à moins que toute atteinte
 importante à sa santé puisse être exclue.
 
-3
+4
 
 RS 313.0
 
@@ -528,8 +528,7 @@ usage de moyens auxiliaires et d’armes;
 
 d.
 
-évaluation des risques d’atteinte à la santé résultant de l’utilisation de la
-force;
+évaluation des risques d’atteinte à la santé résultant de l’utilisation de la force;
 
 e.
 
@@ -554,7 +553,7 @@ Section 8
 Responsabilité pour les dommages
 
 Art. 31
-1 La Confédération répond selon la loi du 14 mars 1958 sur la responsabilité4 des
+1 La Confédération répond selon la loi du 14 mars 1958 sur la responsabilité5 des
 
 dommages:
 a.
@@ -587,71 +586,34 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 20095
+Date de l’entrée en vigueur: 1er janvier 20096
 
-4
 5
+6
 
 8
 
 RS 170.32
-ACF du 12 nov. 2008 (RO 2008 5471).
+ACF du 12 nov. 2008
 
 Loi sur l'usage de la contrainte
 
 364
 Annexe
-(Art. 32)
+(art. 32)
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
+…7
 
-1. Loi fédérale du 21 mars 1997 instituant des mesures visant
-au maintien de la sûreté intérieure6
-Art. 22, al. 4
-…
-
-2. Loi fédérale du 16 décembre 2005 sur les étrangers7
-Art. 98a
-…
-
-3. Loi fédérale du 15 juin 1934 sur la procédure pénale8
-Art. 103, al. 3
-…
-
-4. Loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire9
-Art. 92, al. 3bis
-…
-
-6
 7
-8
-9
 
-RS 120. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 142.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 312.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 510.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
+Les modifications peuvent être consultées au RO 2008 5463.
 
 9
 
 364
 
+10
+
 Coordination et prestation de service de la police
-
-5. Loi fédérale du 18 mars 2005 sur les douanes10
-Art. 100, al. 1bis et 2
-…
-
-6. Loi fédérale du 21 décembre 1948 sur l’aviation11
-Art. 21, al. 1bis
-…
-
-10
-11
-
-10
-
-RS 631.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 748.0. La modification mentionnée ci-dessous est insérée dans ladite loi.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
 title: "Bundesgesetz vom 20. März 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsgesetz, ZAG)"
 short: "ZAG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20090101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 und polizeilicher Massnahmen im Zuständigkeitsbereich
 des Bundes
 (Zwangsanwendungsgesetz, ZAG)
-vom 20. März 2008 (Stand am 1. Januar 2009)
+vom 20. März 2008 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 57 Absatz 2, 121 und 123 Absatz 1 der Bundesverfassung1,
@@ -46,11 +46,8 @@ b.
 für alle kantonalen Behörden, die im Bereich der Ausländer- und der Asylgesetzgebung polizeilichen Zwang oder polizeiliche Massnahmen anwenden
 müssen;
 
-c.
-
-für alle kantonalen Behörden, die im Zusammenwirken mit Polizeiorganen
-des Bundes Aufgaben der gerichtlichen Polizei des Bundes wahrnehmen;
-
+c.3 für alle kantonalen Behörden, die im Zusammenwirken mit den Strafbehörden des Bundes polizeiliche Aufgaben im Bereich der Bundesgerichtsbarkeit
+wahrnehmen;
 d.
 
 für alle kantonalen Behörden, die im Auftrag einer Bundesbehörde Personen
@@ -60,22 +57,25 @@ e.
 
 für Private, die von diesen Behörden für die Erfüllung ihrer Aufgaben beigezogen werden.
 
-2 Für die Armee gilt das Gesetz nur, soweit sie im Inland Assistenzdienst für zivile
-
-Behörden des Bundes leistet.
-
 AS 2008 5463
 1
 SR 101
 2
 BBl 2006 2489
+3
+Fassung gemäss Anhang Ziff. II 11 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 
 1
 
 364
-Art. 3
 
 Polizeikoordination und Dienstleistungen
+
+2 Für die Armee gilt das Gesetz nur, soweit sie im Inland Assistenzdienst für zivile
+
+Behörden des Bundes leistet.
+Art. 3
 
 Verhältnis zum Verfahrensrecht des Bundes
 
@@ -139,20 +139,20 @@ Besondere Ausbildung
 
 Personen, die zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen
 eingesetzt werden, müssen dazu ausgebildet sein.
+
+2
+
+Zwangsanwendungsgesetz
+
 Art. 9
+
+364
 
 Grundsätze
 
 1 Polizeilicher Zwang und polizeiliche Massnahmen dürfen nur zur Aufrechterhal-
 
 tung oder Herstellung eines rechtmässigen Zustandes angewendet werden, insbesondere:
-
-2
-
-Zwangsanwendungsgesetz
-
-364
-
 a.
 
 zur Abwehr einer Gefahr;
@@ -167,7 +167,8 @@ zur Durchführung des Transportes von Personen, die Freiheitsbeschränkungen unt
 
 d.
 
-zur Verhinderung der Flucht von Personen, die Freiheitsbeschränkungen unterstehen;
+zur Verhinderung der Flucht von Personen, die Freiheitsbeschränkungen
+unterstehen;
 
 e.
 
@@ -223,7 +224,6 @@ Identifizierbarkeit
 
 Personen, die zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen
 eingesetzt werden, müssen identifizierbar sein.
-
 3
 
 364
@@ -351,7 +351,7 @@ Art. 21
 Beschlagnahme von Gegenständen
 
 Soweit für die Beschlagnahme von Gegenständen keine spezialgesetzliche Regelung
-gilt, ist Artikel 47 des Bundesgesetzes vom 22. März 19743 über das Verwaltungsstrafrecht anwendbar.
+gilt, ist Artikel 47 des Bundesgesetzes vom 22. März 19744 über das Verwaltungsstrafrecht anwendbar.
 
 5. Abschnitt: Medizinische Versorgung und Einsatz von Arzneimitteln
 Art. 22
@@ -366,7 +366,7 @@ Medizinische Untersuchung
 
 Eine Person, gegen die polizeilicher Zwang angewendet worden ist oder die festgehalten wird, ist medizinisch zu untersuchen, wenn eine erhebliche gesundheitliche
 Beeinträchtigung nicht ausgeschlossen werden kann.
-3
+4
 
 SR 313.0
 
@@ -518,16 +518,20 @@ g.
 
 Umgang mit Personen aus anderen Kulturkreisen.
 
+8. Abschnitt: Haftung für Schäden
+Art. 31
+1 Der Bund haftet nach dem Verantwortlichkeitsgesetz vom 14. März 19585 für
+
+Schäden, die:
+5
+
+SR 170.32
+
 7
 
 364
 
 Polizeikoordination und Dienstleistungen
-
-8. Abschnitt: Haftung für Schäden
-Art. 31
-1 Der Bund haftet nach dem Verantwortlichkeitsgesetz vom 14. März 19584 für
-Schäden, die:
 
 a.
 
@@ -558,15 +562,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 20095
+Datum des Inkrafttretens: 1. Januar 20096
 
-4
-5
+6
 
 8
 
-SR 170.32
-BRB vom 12. Nov. 2008 (AS 2008 5471)
+BRB vom 12. Nov. 2008
 
 Zwangsanwendungsgesetz
 
@@ -576,53 +578,16 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wir folgt geändert:
+…7
 
-1. Bundesgesetz vom 21. März 19976 über Massnahmen zur Wahrung
-der inneren Sicherheit
-Art. 22 Abs. 4
-…
-
-2. Bundesgesetz vom 16. Dezember 20057 über die Ausländerinnen und
-Ausländer
-Art. 98a
-…
-
-3. Bundesgesetz vom 15. Juni 19348 über die Bundesstrafrechtspflege
-Art. 103 Abs. 3
-…
-
-4. Militärgesetz vom 3. Februar 19959
-Art. 92 Abs. 3bis
-…
-
-6
 7
-8
-9
 
-SR 120. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 142.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 312.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 510.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+Die Änderungen können unter AS 2008 5463 konsultiert werden.
 
 9
 
 364
 
+10
+
 Polizeikoordination und Dienstleistungen
-
-5. Zollgesetz vom 18. März 200510
-Art. 100 Abs. 1bis und 2
-…
-
-6. Luftfahrtgesetz vom 21. Dezember 194811
-Art. 21 Abs. 1bis
-…
-
-10
-11
-
-10
-
-SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 748.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
