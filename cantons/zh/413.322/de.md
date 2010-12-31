@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.322"
 title: "Reglement über das Absenzenwesen und die Disziplinarordnung an den Berufsfach- und Berufsmaturitätsschulen sowie an Schulen, die Berufsvorbereitungsjahre anbieten"
 lang: "de"
-version: "2009-08-17"
-source: "https://zh.odat.ch/cc/413.322-066.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/413.322-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22381"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -132,18 +132,13 @@ Erfolgt trotz mehrfachen schriftlichen Verweisen keine Besserung, führt das Mit
 
 <sup>2</sup> Bei besonderen Veranstaltungen kann die zuständige Lehrperson den Konsum von Alkohol gestatten.
 
-###### § 16 Ergreifung von Personen
+###### § 16[^8] Vorläufige Festnahme
 
-<sup>1</sup> Schulleitungsmitglieder, Lehrpersonen und Hausdienstangestellte können gemäss §§ 55 und 56 der Strafprozessordnung vom 4. Mai 1919[^8] eine Person im Schulhaus oder auf dem Schulareal ergreifen, die
+Schulleitungsmitglieder, Lehrpersonen und Hausdienstangestellte sind zur vorläufigen Festnahme gemäss Art. 218 StPO[^9] befugt.
 
-- 1. in ihrer Gegenwart ein Verbrechen oder ein Vergehen verübt hat oder
-- 2. nach ihrer eigenen unmittelbaren Wahrnehmung eines Verbrechens oder Vergehens dringend verdächtigt werden muss.
+###### § 17[^8] Vorläufige Sicherstellung
 
-<sup>2</sup> Die ergriffene Person ist so bald als möglich der Polizei zur Festnahme zu übergeben.
-
-###### § 17 Sicherstellung von Gegenständen
-
-Schulleitungsmitglieder, Lehrpersonen und Hausdienstangestellte können gemäss § 96 der Strafprozessordnung[^8] im Schulhaus oder auf dem Schulareal voraussichtlich der Beschlagnahmung unterliegende Gegenstände, insbesondere Waffen und Drogen, zuhanden der Untersuchungsbehörde einstweilen sicherstellen.
+Schulleitungsmitglieder, Lehrpersonen und Hausdienstangestellte sind im Schulhaus oder auf dem Schulareal zur vorläufigen Sicherstellung, insbesondere von Waffen und Drogen, gemäss Art. 263 Abs. 3 StPO[^9] berechtigt.
 
 ###### § 18 Disziplinarmassnahmen im Pflicht- oder Berufsmittelschulunterricht
 
@@ -206,7 +201,7 @@ Ist eine ordnungsgemässe Durchführung des Unterrichts nicht mehr gewährleiste
 
 ###### § 22 Gebühren
 
-<sup>1</sup> Beim erstmaligen schriftlichen Verweis wird eine Staatsgebühr von maximal Fr. 200 erhoben. Die Staatsgebühr für weitere Verweise sowie die Schreibgebühren werden nach Massgabe der Gebührenordnung für die Verwaltungsbehörden[^9] festgesetzt.
+<sup>1</sup> Beim erstmaligen schriftlichen Verweis wird eine Staatsgebühr von maximal Fr. 200 erhoben. Die Staatsgebühr für weitere Verweise sowie die Schreibgebühren werden nach Massgabe der Gebührenordnung für die Verwaltungsbehörden[^10] festgesetzt.
 
 <sup>2</sup> Die nichtstaatlichen Berufsfachschulen und die Anbietenden der Berufsvorbereitungsjahre erheben eine analoge Gebühr für die entstandenen Umtriebe.[^1]
 
@@ -216,13 +211,13 @@ Ist eine ordnungsgemässe Durchführung des Unterrichts nicht mehr gewährleiste
 
 <sup>2</sup> Anordnungen gemäss § 18 Abs. 1 lit. b werden, sofern sie von der Abteilungsleiterin oder vom Abteilungsleiter getroffen werden, der Schulleitung, solche gemäss § 18 Abs. 1 lit. c unverzüglich dem Mittelschul- und Berufsbildungsamt gemeldet.
 
-<sup>3</sup> Der Ausschluss einer Person vom Berufsvorbereitungsjahr gemäss § 19 a lit. b wird der Gemeinde gemäss § 2 der Verordnung über die Berufsvorbereitungsjahre 2009/2010 und 2010/2011 vom 22. April 2009[^10] mitgeteilt.
+<sup>3</sup> Der Ausschluss einer Person vom Berufsvorbereitungsjahr gemäss § 19 a lit. b wird der Gemeinde gemäss § 2 der Verordnung über die Berufsvorbereitungsjahre 2009/2010 und 2010/2011 vom 22. April 2009[^11] mitgeteilt.
 
 # IV. Verwaltungsrechtspflege
 
 ###### § 24 Entzug der aufschiebenden Wirkung
 
-Mit der Verfügung betreffend Wegweisung vom Unterricht kann dem Lauf der Rekursfrist und der Einreichung des Rekurses die aufschiebende Wirkung entzogen werden (§ 25 des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^11]).
+Mit der Verfügung betreffend Wegweisung vom Unterricht kann dem Lauf der Rekursfrist und der Einreichung des Rekurses die aufschiebende Wirkung entzogen werden (§ 25 des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^12]).
 
 ###### § 25[^1] Verfahren gegen Entscheide der Schulen und des Mittelschul- und Berufsbildungsamtes
 
@@ -247,7 +242,8 @@ Dieses Reglement tritt am 4. Oktober 2004 in Kraft. Auf den gleichen Zeitpunkt w
 [^5]: Eingefügt durch Vfg. vom 14. August 2009 (OS 64, 541). In Kraft seit 17. August 2009.
 [^6]: SR 220.
 [^7]: SR 412.101.
-[^8]: LS 321.
-[^9]: LS 682.
-[^10]: LS 413.311.9.
-[^11]: LS 175.2.
+[^8]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 798; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^9]: SR 312.0.
+[^10]: LS 682.
+[^11]: LS 413.311.9.
+[^12]: LS 175.2.
