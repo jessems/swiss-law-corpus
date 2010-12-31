@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.22"
 title: "Beschluss betreffend Beitragsleistungen der Kantonalen Gebäudeversicherung an die Kosten für die Feuerschutz- und Feuerbekämpfungsmassnahmen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/22110/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5046"
 format: "pdf"
 ---
@@ -41,40 +41,39 @@ die
 Brandverhütungsund
 Brandbekämpfungsmassnahmen
 auszurichtenden Beiträge werden wie folgt festgesetzt:
-1. Hydrantenanlagen, Netzerweiterungen mit einem minimalen Druck von
-3 Atmosphären
-a) 30 – 40 % für die Gemeinden, gemäss ihrer Klassierung;
+1. Hydrantenanlagen, Netzerweiterungen mit einem minimalen
+dynamischen Druck von 3 Bar
+a) 35 % für die Gemeinden;
 b) 30 % für die Eidgenossenschaft und Private;
 c) 40 % für den Staat Freiburg und seine Institutionen.
-2. Hydrantenanlagen, Netzerweiterungen mit einem Druck unter 3
-Atmosphären
-a) 16 – 28 % für die Gemeinden, gemäss ihrer Klassierung;
-
+2. Hydrantenanlagen, Netzerweiterungen mit einem dynamischen Druck
+unter 3 Bar
+a) 22 % für die Gemeinden;
+b) 15 % für die Eidgenossenschaft und Private;
+c) 28 % für den Staat Freiburg und seine Institutionen.
 1
 
 Feuerschutz- und Feuerbekämpfung, Beitragsleistungen der KGV – B
 
 731.0.22
 
-b) 15 % für die Eidgenossenschaft und Private;
-c) 28 % für den Staat Freiburg und seine Institutionen.
 3. Installation eines ferngesteuerten Schiebers für die Brandschutzreserve
 50 % einheitlicher Ansatz.
 4. Automatisierung der Wasserversorgungs-Installationen, im Verhältnis
 zum Inhalt der Behälter
 50 % einheitlicher Ansatz.
 5. Gedeckte Behälter für den direkten Bezug durch Motorspritzen
-a) 26 – 38 % für die Gemeinden, gemäss ihrer Klassierung;
+a) 32 % für die Gemeinden;
 b) 25 % für die Eidgenossenschaft und Private;
 c) 38 % für den Staat Freiburg und seine Institutionen.
 6. Bachstauungen
 20 % einheitlicher Ansatz.
 7. Motorspritzen mit Zubehör, Schweizerfabrikat oder gemischt
-a) 36 – 48 % für die Gemeinden, gemäss ihrer Klassierung;
+a) 42 % für die Gemeinden;
 b) 30 % für die Eidgenossenschaft und Private;
 c) 48 % für den Staat Freiburg und seine Institutionen.
 8. Motorspritzen mit Zubehör, ausländischer Fabrikate
-a) 17 – 24 % für die Gemeinden, gemäss ihrer Klassierung;
+a) 20 % für die Gemeinden;
 b) 15 % für die Eidgenossenschaft und Private;
 c) 24 % für den Staat Freiburg und seine Institutionen.
 9. Periodische Revision der Motorspritzen, gemäss Vertrag
@@ -88,21 +87,21 @@ a) 40 % für die Gemeinden, für den Staat Freiburg und seine
 Institutionen;
 b) 20 % für die Eidgenossenschaft und Private.
 12. Feuerwehr-Material und persönliche Ausrüstungen
-a) 22 – 29 % für die Gemeinden, gemäss ihrer Klassierung;
+a) 25 % für die Gemeinden;
+b) 20 % für die Eidgenossenschaft und Private;
+c) 29 % für den Staat Freiburg und seine Institutionen.
 2
 
 Feuerschutz- und Feuerbekämpfung, Beitragsleistungen der KGV – B
 
 731.0.22
 
-b) 20 % für die Eidgenossenschaft und Private;
-c) 29 % für den Staat Freiburg und seine Institutionen.
 12bis. Lokale für Geräte und Material
-a) 22 – 29 % für die Gemeinden, gemäss ihrer Klassierung;
+a) 25 % für die Gemeinden;
 b) 20 % für die Eidgenossenschaft und Private;
 c) 29 % für den Staat Freiburg und seine Institutionen.
 13. Feuerlöscher
-a) 22 – 29 % für die Gemeinden, gemäss ihrer Klassierung;
+a) 25 % für die Gemeinden;
 b) 20 % für die Eidgenossenschaft und Private;
 c) 29 % für den Staat Freiburg und seine Institutionen;
 d) 50 % für das Wiederauffüllen der Feuerlöscher, welche für eine
@@ -123,13 +122,15 @@ Abonnementskosten der Zentrale.
 19. Installation von Blitzableitern
 25 % einheitlicher Ansatz. Für Arbeiten, die zwischen dem 1. Juli
 2009 und 31. Dezember 2010 für freiwillig errichtete Installationen
-ausgeführt werden, beträgt er jedoch 40 %, während der Ansatz
-von 25 % für obligatorische Installationen anwendbar bleibt.
+ausgeführt werden, beträgt er jedoch 40 %, während der Ansatz von
+25 % für obligatorische Installationen anwendbar bleibt.
 20. Bau von Brandmauern
 30 % einheitlicher Ansatz. Für Arbeiten, die zwischen dem 1. Juli
 2009 und 31. Dezember 2010 für freiwillig errichtete Installationen
-ausgeführt werden, beträgt er jedoch 50 %, während der Ansatz
-von 30 % für obligatorische Installationen anwendbar bleibt.
+ausgeführt werden, beträgt er jedoch 50 %, während der Ansatz von
+30 % für obligatorische Installationen anwendbar bleibt.
+21. Elektronische Futtersonden
+50 % einheitlicher Ansatz.
 
 3
 
@@ -137,8 +138,6 @@ Feuerschutz- und Feuerbekämpfung, Beitragsleistungen der KGV – B
 
 731.0.22
 
-21. Elektronische Futtersonden
-50 % einheitlicher Ansatz.
 22. Versicherung der Feuerwehrmänner
 30 % auf den Prämien, welche der Hilfskasse des Schweizerischen
 Feuerwehrverbandes bezahlt werden.
@@ -154,9 +153,9 @@ d) 100 % für den Ersatz der Löschmittel (Staub und Schaum usw.),
 welche anlässlich von Übungen verwendet wurden, die unter
 Artikel 8, Abs. 3 der Verordnung vom 29. Dezember 1967 über die
 Feuerwehrstützpunkte fallen;
-e) 22 – 29 % gemäss Klassierung der Gemeinden (Ansatz für
-Material, gemäss Ziffer 12) für den Ersatz der Löschmittel, welche
-für andere Übungen verwendet wurden;
+e) 25 % für die Gemeinden (Ansatz für Material, gemäss Ziff. 12) für
+den Ersatz der Löschmittel, die für andere Übungen verwendet
+wurden;
 f) 50 % des Soldes der Pikett-Mannschaft an Samstagen, Sonntagen
 und allgemeinen Feiertagen. Dieser Beitrag wird auf einer
 Tagesentschädigung von höchstens 10 Franken pro Mann
@@ -164,13 +163,16 @@ berechnet;
 g) 50 % für die periodische Kontrolle der Geräte, gemäss Vertrag,
 unter Ausschluss der Reparatur- und Ersatzteilkosten;
 h) 100 % für die Einsatzkosten ausserhalb der Gemeinde des
-Stützpunktes, für das Löschen von Gebäuden sowie von
-Fahrzeugen auf den Kantons- und Gemeindestrassen. Nur der im
+Stützpunktes, für das Löschen von Gebäuden sowie von Fahrzeugen
+auf den Kantons- und Gemeindestrassen. Nur der im
 Feuerwehrreglement der Stützpunktgemeinde vorgesehene Sold
 darf verrechnet werden;
 i) 30 % für den Bau oder Umbau von Räumlichkeiten für die
 Aufnahme von Geräten und Material der Stützpunkte.
 24-27. ...
+Art. 2
+Die Beiträge werden nur auf die durch den Feuerschutz verursachten
+Mehrkosten berechnet.
 
 4
 
@@ -178,9 +180,6 @@ Feuerschutz- und Feuerbekämpfung, Beitragsleistungen der KGV – B
 
 731.0.22
 
-Art. 2
-Die Beiträge werden nur auf die durch den Feuerschutz verursachten
-Mehrkosten berechnet.
 Art. 3
 Der vorliegende Beschluss tritt rückwirkend auf den 1. Januar 1967 in
 Kraft. Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
