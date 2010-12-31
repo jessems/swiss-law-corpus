@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/76340/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/76344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,16 +13,15 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-RRB vom 11. April 2000 (Stand 1. Januar 2008)
+Vom 11. April 2000 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
-1
-Verwaltung vom 7. Februar 1999 (RVOG) )
+Verwaltung vom 7. Februar 1999 (RVOG)1)
 beschliesst:
 
 1. Regierungsrat
-§ 1.
+§ 1
 Sitzungen
 1
 Die Sitzungen des Regierungsrates finden in der Regel wöchentlich statt.
@@ -32,7 +31,7 @@ Die Geschäfte werden einzeln beraten und beschlossen.
 Geschäfte von untergeordneter Bedeutung können, wenn sie unbestritten sind, ohne Einzelberatung gesamthaft verabschiedet werden.
 4
 Beschlüsse werden schriftlich festgehalten.
-§ 2.
+§ 2
 Sitzungsplanung
 1
 Die Staatskanzlei terminiert die Geschäfte auf Antrag der Departemente
@@ -40,11 +39,10 @@ und erstellt die Traktandenliste.
 2
 Die Departemente stellen die Beschlussesentwürfe in der Regel bis spätestens 4 Tage vor der Sitzung der Staatskanzlei mit Kopie an die Mitglieder
 des Regierungsrates zu.
-§ 3.
+§ 3
 Entscheide des Kollegiums
 1
-Zu den grundlegenden und wichtigen Entscheiden, die im Kollegium
-getroffen werden (§ 1 Abs. 3 RVOG), gehören insbesondere die Festlegung
+Zu den grundlegenden und wichtigen Entscheiden, die im Kollegium getroffen werden (§ 1 Abs. 3 RVOG), gehören insbesondere die Festlegung
 der Regierungspolitik, wegleitende Beschlüsse in Rechtsetzungsverfahren
 sowie in Planungs-, Finanz-, Personal- und Aufsichtsangelegenheiten.
 2
@@ -52,50 +50,43 @@ Die Mitglieder des Regierungsrates informieren das Kollegium frühzeitig
 über Vorkommnisse von wesentlicher Bedeutung.
 3
 Sie vertreten die Entscheide des Kollegiums.
-§ 4.
+§ 4
 Beratung der Geschäfte
 1
-Der Regierungsrat fasst seine Beschlüsse in der Regel gestützt auf schriftliche Erwägungen und Anträge der Departemente sowie nach abgeschlos-
-
-________________
-1
-
-)
+Der Regierungsrat fasst seine Beschlüsse in der Regel gestützt auf schriftliche Erwägungen und Anträge der Departemente sowie nach abgeschlossenem Mitberichtsverfahren nach § 26 Verordnung zum Gesetz über die
+wirkungsorientierte Verwaltungsführung.*
+1)
 
 BGS 122.111.
+
+GS 95, 112
 
 1
 
 122.112
-senem Mitberichtsverfahren nach § 26 Verordnung zum Gesetz über die
-1
-wirkungsorientierte Verwaltungsführung. )
-2
-Das Antragsrecht steht den Mitgliedern des Regierungsrates, für die
-Geschäfte der Staatskanzlei dem Staatsschreiber oder der Staatsschreiberin
+Das Antragsrecht steht den Mitgliedern des Regierungsrates, für die Geschäfte der Staatskanzlei dem Staatsschreiber oder der Staatsschreiberin
 zu.
 2
 
-§ 5.
+§ 5*
 
-... )
+…
 
-§ 6.
+§ 6
 Beschlussfassung
 1
 Unbestrittenen Anträge gelten mit dem Ende der Sitzung als beschlossen.
 2
 Bestrittene Anträge werden zur Abstimmung gebracht.
-§ 7.
+§ 7
 Protokollierung
 1
-Die Sammlung der verabschiedeten Regierungsratsbeschlüsse gilt als
-Beschlussprotokoll.
+Die Sammlung der verabschiedeten Regierungsratsbeschlüsse gilt als Beschlussprotokoll.
 2
 Der Staatsschreiber oder die Staatsschreiberin protokolliert Beschlüsse,
 Aufträge und wichtige Meinungsäusserungen, soweit keine schriftlichen
 Unterlagen vorliegen.
-§ 8.
+§ 8
 Unterzeichnung der Beschlüsse
 1
 Schreiben des Regierungsrates werden vom Landammann oder von der
@@ -109,264 +100,150 @@ des Staatsschreibers oder der Staatsschreiberin.
 Alle anderen Beschlüsse werden mit der Faksimileunterschrift des Staatsschreibers oder der Staatsschreiberin versehen.
 
 2. Zentralverwaltung
-§ 9.
+§ 9
 Departemente und ihre Aufgaben; Gliederung
 1
 Die Departemente und ihre Aufgaben sind im Anhang aufgeführt.
 2
 Die Departemente bestehen aus folgenden Organisationseinheiten:
-a) den Ämtern;
-b) den Abteilungen.
-3
-
-§ 10. ) Organisation des Departementes
+a)
+den Ämtern;
+b)
+den Abteilungen.
+§ 10* Organisation des Departementes
+1
 Der Departementsvorsteher oder die Departementsvorsteherin bestimmt
 die Grundzüge der Organisation des Departementes und der Ämter.
-4
+§ 11*
 
-§§ 11.-12. ... )
-________________
+…
+
+§ 12*
+
+…
+
+§ 13* Organisation des Amtes
 1
-
-)
-)
-)
-4
-)
-2
-3
-
-2
-
-§ 4 Absatz 1 Fassung vom 6. Juli 2004 (WoV-VO).
-§ 5 aufgehoben am 6. Juli 2004 (WoV-VO).
-§ 10 Fassung vom 6. Juli 2004 (WoV-VO).
-§§ 11-12 aufgehoben am 6. Juli 2004 (WoV-VO).
-
-122.112
-1
-
-§ 13. ) Organisation des Amtes
 Der Chef oder die Chefin des Amtes bestimmt die Detailorganisation des
 Amtes.
 
-3. Amteiverwaltung
 2
 
-§ 14. ) Amtschreibereien und Amtschreiberei-Filialen
+3. Amteiverwaltung
+
+122.112
+
+§ 14* Amtschreibereien und Amtschreiberei-Filialen
 1
-Der Kanton führt die Amtschreibereien Region Solothurn, Thal-Gäu,
-Olten-Gösgen und Dorneck-Thierstein.
+Der Kanton führt die Amtschreibereien Region Solothurn, Thal-Gäu, Olten-Gösgen und Dorneck-Thierstein.
 2
 Die Amtschreiberei Region Solothurn, Filiale Grenchen-Bettlach, und die
-Amtschreiberei Dorneck-Thierstein, Filiale Breitenbach, werden als selb3
-ständige Amtschreibereien geführt. )
+Amtschreiberei Dorneck-Thierstein, Filiale Breitenbach, werden als selbständige Amtschreibereien geführt.*
 3
-4
-... )
-5
-
-§ 15. ) Oberämter
-Der Kanton führt die Oberämter Region Solothurn, Thal-Gäu, OltenGösgen und Dorneck-Thierstein.
-§ 16. Kantonales Handelsregisteramt
+…*
+§ 15* Oberämter
+1
+Der Kanton führt die Oberämter Region Solothurn, Thal-Gäu, Olten-Gösgen und Dorneck-Thierstein.
+§ 16
+Kantonales Handelsregisteramt
+1
 Das kantonale Handelsregisteramt wird vom Amtschreiber oder der Amtschreiberin der Amtei Thal-Gäu geführt.
-6
-
-§ 17. ) Konkursämter
+§ 17* Konkursämter
+1
 Der Kanton führt in Oensingen das kantonale Konkursamt.
-7
-
-§ 18. ) Betreibungsämter
+§ 18* Betreibungsämter
+1
 Die Amtschreibereien sind auch Betreibungsämter.
-bis 8
-
-§18 . )Führung der Amtschreibereien und des kantonalen Konkursamtes
-Die Fachaufsicht über die Amtschreibereien (einschliesslich die Betreibungsämter und das kantonale Handelsregisteramt) sowie über das kantonale Konkursamt richtet sich nach § 22 des Gesetzes über die Organisa9
-tion des Regierungsrates und der Verwaltung ).
-2
-Das Finanzdepartement führt die Amtschreibereien (einschliesslich die
-Betreibungsämter und das kantonale Handelsregisteramt) sowie das kantonale Konkursamt in finanzieller, personeller und organisatorischer Hinsicht.
+§ 18bis* Führung der Amtschreibereien und des kantonalen Konkursamtes
 1
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-9
-)
+Die Fachaufsicht über die Amtschreibereien (einschliesslich die Betreibungsämter und das kantonale Handelsregisteramt) sowie über das kantonale Konkursamt richtet sich nach § 22 des Gesetzes über die Organisation
+des Regierungsrates und der Verwaltung1).
 2
-3
+Das Finanzdepartement führt die Amtschreibereien (einschliesslich die Betreibungsämter und das kantonale Handelsregisteramt) sowie das kantonale Konkursamt in finanzieller, personeller und organisatorischer Hinsicht.
+§ 18ter* Amtschreiberkonferenzen
+1
+Das Finanzdepartement lädt die Amtschreiber und die Amtschreiberinnen
+zur Sicherstellung der Führung der Amtschreibereien und des kantonalen
+Konkursamtes nach § 18bis Absatz 2 bei Bedarf zu einer Konferenz ein. Die
+Einladung ist dem Obergericht und dem Amtschreiberei-Inspektorat zur
+Kenntnis zu bringen.
 
-§ 13 Fassung vom 6. Juli 2004 (WoV-VO).
-§ 14 eingefügt am 14. November 2006.
-§ 14 Absatz 2 Fassung vom 22. Oktober 2007.
-§ 14 Absatz 3 aufgehoben am 22. Oktober 2007.
-§ 15 eingefügt am 14. November 2006.
-§ 17 Fassung vom 20. März 2006.
-§ 18 Fassung vom 20. März 2006.
-bis
-§ 18 eingefügt am 14. November 2006.
+1)
+
 BGS 122.111.
 
 3
 
 122.112
-ter 1
-
-§ 18 . ) Amtschreiberkonferenzen
-1
-Das Finanzdepartement lädt die Amtschreiber und die Amtschreiberinnen zur Sicherstellung der Führung der Amtschreibereien und des kantobis
-nalen Konkursamtes nach § 18 Absatz 2 bei Bedarf zu einer Konferenz
-ein. Die Einladung ist dem Obergericht und dem AmtschreibereiInspektorat zur Kenntnis zu bringen.
-2
 Das Amtschreiberei-Inspektorat führt zur Sicherstellung der Fachaufsicht
 nach § 22 Absatz 2 des Gesetzes über die Organisation des Regierungsrates
-2
-und der Verwaltung ) sowie zur Sicherstellung der Fachausbildung nach
-Bedarf Fach-Amtschreiberkonferenzen durch. Grundlage bildet das Pflichtenheft des Obergerichtes für den Amtschreiberei-Inspektor oder die Amtschreiberei-Inspektorin. In der Regel nehmen auch die übrigen Notare und
+und der Verwaltung1) sowie zur Sicherstellung der Fachausbildung nach Bedarf Fach-Amtschreiberkonferenzen durch. Grundlage bildet das Pflichtenheft des Obergerichtes für den Amtschreiberei-Inspektor oder die Amtschreiberei-Inspektorin. In der Regel nehmen auch die übrigen Notare und
 Notarinnen der Amtschreibereien und des kantonalen Konkursamtes an
 diesen Konferenzen teil. Die Einladung ist dem Obergericht und dem Finanzdepartement zur Kenntnis zu bringen.
 3
 Zur Erledigung von Aufträgen aus den Amtschreiberkonferenzen nach
 den Absätzen 1 und 2 sowie zur Besprechung von fachlichen und betrieblichen Problemen aus der Praxis der Amtschreibereien und des kantonalen
-Konkursamtes versammeln sich die Amtschreiber und die Amtschreiberinnen nach Bedarf zu einer internen Amtschreiberkonferenz. Diese konstituiert sich selbst. Nach Bedarf sind auch die übrigen Notare und Notarinnen der Amtschreibereien und des kantonalen Konkursamtes einzuladen.
-Die Einladung ist dem Obergericht, dem Finanzdepartement und dem
-Amtschreiberei-Inspektorat zur Kenntnis zu bringen.
+Konkursamtes versammeln sich die Amtschreiber und die Amtschreiberinnen nach Bedarf zu einer internen Amtschreiberkonferenz. Diese konstituiert sich selbst. Nach Bedarf sind auch die übrigen Notare und Notarinnen
+der Amtschreibereien und des kantonalen Konkursamtes einzuladen. Die
+Einladung ist dem Obergericht, dem Finanzdepartement und dem Amtschreiberei-Inspektorat zur Kenntnis zu bringen.
+2
 
 4. Schlussbestimmungen
-§ 19. Aufhebung von Erlassen
+§ 19
+Aufhebung von Erlassen
 1
 Mit dem Inkrafttreten dieser Verordnung treten alle damit in Widerspruch stehenden früheren Verordnungen und Beschlüsse ausser Kraft.
 2
 Insbesondere sind aufgehoben:
-a) Verzeichnis der Kern-Departemente und der Sachgebietszuteilung vom
-3
-11. Dezember 1990 );
-4
-b) Reglement für die Staatskanzlei vom 19. April 1968 );
-c) Verordnung über die Reorganisation des Volkswirtschaftsdepartemen5
-tes ).
-
-________________
+a)
+Verzeichnis der Kern-Departemente und der Sachgebietszuteilung
+vom 11. Dezember 19902);
+b)
+Reglement für die Staatskanzlei vom 19. April 19683);
+c)
+Verordnung über die Reorganisation des Volkswirtschaftsdepartementes4).
+§ 20
+Änderung von Erlassen
 1
+Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+§ 21
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. August 2000 in Kraft; ausgenommen sind
+die §§ 16-18 und § 20; diese treten am 1. August 2001 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
-)
-)
-3
-)
+1)
+2)
+3)
+4)
+
 4
-)
-5
-)
-2
 
-4
-
-ter
-
-§ 18 eingefügt am 14. November 2006.
 BGS 122.111.
 GS 91, 904 (BGS 122.221).
 BGS 122.51.
 BGS 122.222.71.
 
 122.112
-§ 20. Änderung von Erlassen
-a) Die Verordnung über die Geschäftsführung der Amtschreibereien
-1
-(Amtschreibereiverordnung) vom 17. Februar 1958 ) wird wie folgt geändert:
-§ 1 Absatz 1 Buchstaben a-c lauten neu:
-a) das Grundbuchamt;
-b) das Güterrechtsregisteramt;
-c) das Erbschaftsamt.
-bis
-
-Als § 1 Absatz 1 wird eingefügt:
-Der Amtschreiber der Amtei Thal-Gäu führt das kantonale Handelsregisteramt.
-
-1 bis
-
-b) Die Verordnung betreffend die Filiale Grenchen-Bettlach der Amtschreiberei und des Betreibungs- und Konkursamtes Lebern vom 30.
-2
-Januar 1912 ) wird wie folgt geändert:
-Der Titel lautet neu:
-Verordnung über die Filiale Grenchen-Bettlach der Amtschreiberei Lebern
-§ 1 lautet neu:
-Der Kanton führt in Grenchen für die Gemeinden Grenchen und
-Bettlach
-eine Filiale der Amtschreiberei Lebern. Der Geschäftskreis richtet sich
-nach § 1 Absatz 1 der Amtschreibereiverordnung vom 17. Februar
-3
-1958 ) und nach § 18 der Regierungs- und Verwaltungsverordnung
-4
-(RVOV) vom 11. April 2000 ).
-2
-Die Filiale führt den Namen „Amtschreiberei Lebern, Filiale GrenchenBettlach“ beziehungsweise „Betreibungsamt Lebern, Filiale GrenchenBettlach“.
-1
-
-§ 2 ist aufgehoben.
-In § 5 Absätze 1 und 3, in § 6 Absatz 3 und in § 7 Absatz 1 wird der
-Ausdruck „Amtschreiber und Betreibungs- und Konkursbeamter“ von
-Lebern ersetzt durch den Begriff „Amtschreiber des Bezirks Lebern“.
-In § 5 Absatz 2 wird der Ausdruck „Amtschreiberei und Betreibungsund Konkursamt Lebern“ ersetzt durch den Begriff „Amtschreiberei
-Lebern“.
-c) Die bisher in der Gesetzgebung verwendeten Departementsbezeichnungen werden durch die im Anhang enthaltenen neuen Departementsbezeichnungen ersetzt, wenn die Erlasse materiell eine Änderung erfahren.
-________________
-1
-
-)
-)
-)
-4
-)
-2
-3
-
-BGS 123.21.
-BGS 123.222.1.
-BGS 123.21.
-BGS 122.112.
-
-5
-
-122.112
-§ 21. Inkrafttreten
-1
-Diese Verordnung tritt am 1. August 2000 in Kraft ); ausgenommen sind
-die §§ 16 – 18 und § 20; diese treten am 1. August 2001 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 5. Schluss- und Übergangsbestimmungen der
-Teilrevision vom 20. März 20062)
-3
+Teilrevision vom 20. März 2006*
 
-§ 22. ) Schrittweiser Umzug der Konkursämter
+§ 22* Schrittweiser Umzug der Konkursämter
 1
 Der Sitz des Konkursamtes Olten für die Amteien Olten-Gösgen sowie
 Thal-Gäu und des Konkursamtes Dornach für die Amtei Dorneck-Thierstein
-befindet sich ab 1. Juli 2006 in Oensingen. Die beiden Konkursämter werden vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt und per 1. Januar 2007 in das kantonale Konkursamt
-integriert.
+befindet sich ab 1. Juli 2006 in Oensingen. Die beiden Konkursämter werden vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt und per 1. Januar 2007 in das kantonale Konkursamt integriert.
 2
 Das Konkursamt Solothurn wird per 1. Januar 2007 nach Oensingen verlegt und in das kantonale Konkursamt integriert.
-4
+§ 23*
 
-§ 23. ) Führung des Betreibungsamtes Olten-Gösgen vom 1. Juli 2006 bis
+Führung des Betreibungsamtes Olten-Gösgen vom 1. Juli 2006 bis
 am 31. Dezember 2006
+1
 Das Betreibungsamt Olten-Gösgen wird vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt.
-5
-
-§ 24. ) Inkrafttreten der Teilrevision vom 20. März 2006
+§ 24* Inkrafttreten der Teilrevision vom 20. März 2006
+1
 § 22 und § 23 treten am 1. Juli 2006 in Kraft. Die übrigen Änderungen
 treten am 1. Januar 2007 in Kraft. Vorbehalten bleibt das Einspruchsrecht
 des Kantonsrates.
@@ -374,37 +251,181 @@ Der gegen diese Verordnung erhobene Einspruch wurde vom Kantonsrat
 am 6. September 2000 abgelehnt.
 Publiziert im Amtsblatt vom 15. September 2000.
 
-________________
-1
-
-)
-
-2
-
-)
-)
-)
 5
-)
-3
-4
+
+122.112
+Änderungstabelle - Nach Beschluss
+Beschluss
+06.07.2004
+06.07.2004
+06.07.2004
+06.07.2004
+06.07.2004
+06.07.2004
+20.03.2006
+20.03.2006
+20.03.2006
+20.03.2006
+20.03.2006
+20.03.2006
+14.11.2006
+14.11.2006
+14.11.2006
+14.11.2006
+22.10.2007
+22.10.2007
 
 6
 
-Inkrafttreten der Änderungen vom:
-- 11. November 2002 am 1. Januar 2003;
-- 21. Oktober 2003 (Anhang) am 1. Januar 2004;
-- 6. Juli 2004 (WoV-VO) am 1. Januar 2005;
-- 12. Juli 2005 am 1. August 2005; die Änderungen betreffend 'Bildungswesen
-im Bereich der Gesundheitsberufe' sowie 'Schulkommission des Bildungszentrums für Gesundheitsberufe' am 1. Januar 2006, jene betreffend 'Finanzausgleich' am 1. August 2006;
-- 20. März 2006: § 22 und § 23 am 1. Juli 2006; die übrigen Änderungen am
-1. Januar 2007;
-- 14. November 2006 am 1. Januar 2007 (§ 14 Abs. 3 spätestens am 1. September 2008);
-- 22. Oktober 2007 am 1. Januar 2008.
-5. Titel eingefügt am 20. März 2006.
-§ 22 angefügt am 20. März 2006.
-§ 23 angefügt am 20. März 2006.
-§ 24 angefügt am 20. März 2006.
+Inkrafttreten
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2007
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2008
+
+Element
+§ 4 Abs. 1
+§5
+§ 10
+§ 11
+§ 12
+§ 13
+§ 17
+§ 18
+Titel 5.
+§ 22
+§ 23
+§ 24
+§ 14
+§ 15
+§ 18bis
+§ 18ter
+§ 14 Abs. 2
+§ 14 Abs. 3
+
+Änderung
+geändert
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+
+GS Fundstelle
+-
+
+122.112
+Änderungstabelle - Nach Artikel
+Element
+§ 4 Abs. 1
+§5
+§ 10
+§ 11
+§ 12
+§ 13
+§ 14
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 15
+§ 17
+§ 18
+§ 18bis
+§ 18ter
+Titel 5.
+§ 22
+§ 23
+§ 24
+
+Beschluss
+06.07.2004
+06.07.2004
+06.07.2004
+06.07.2004
+06.07.2004
+06.07.2004
+14.11.2006
+22.10.2007
+22.10.2007
+14.11.2006
+20.03.2006
+20.03.2006
+14.11.2006
+14.11.2006
+20.03.2006
+20.03.2006
+20.03.2006
+20.03.2006
+
+Inkrafttreten
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+
+Änderung
+geändert
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+totalrevidiert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+-
+
+7
 
 122.112
 Departemente und ihre Aufgaben
@@ -428,78 +449,82 @@ Geschäftskontrolle
 - Legalisationen
 - Politische Rechte, Wahlen und Abstimmungen
 - Gesetzessammlung und amtliche Publikationen
+- Vorprüfung und redaktionelle Bereinigung von Erlassen und
+Erlassänderungen2)
+- Koordination, Beratung und Schulung im Bereich der Recht­
+setzung3)
+- Rechtsanwälte und Notare (inkl. Ausbildung und Aufsicht), ju­
+ristische Grundausbildung4)
+- Gerichtsorganisation, Zivil-, Straf- und Verwaltungsverfah­
+rensrecht5)
+- Staatshaftung, Regress und Schadenersatzverfahren gegen
+Staatsbedienstete gemäss Verantwortlichkeitsgesetz6)
+- Öffentliches Beschaffungsrecht7)
+- Begnadigungen8)
 - Einkauf, Verkauf und Vertrieb von Druckerzeugnissen
 - Beschaffung von Lehrmitteln, Büchern und Büromaterial
 - Aufbewahrung und Pflege von Archivgut
+
+1
+2
+3
+4
+5
+6
+7
+8
+
+)
+)
+)
+)
+)
+)
+)
+)
+
+STK Lemma 4 Fassung vom 21. Oktober 2003.
+STK Lemma 8 eingefügt am 28. September 2010.
+STK Lemma 9 eingefügt am 28. September 2010.
+STK Lemma 10 eingefügt am 28. September 2010.
+STK Lemma 11 eingefügt am 28. September 2010.
+STK Lemma 12 eingefügt am 28. September 2010.
+STK Lemma 13 eingefügt am 28. September 2010.
+STK Lemma 14 eingefügt am 28. September 2010.
+
+1
+
+122.112
+Departemente und ihre Aufgaben
+(§ 16 Abs. 2 RVOG, § 9 Abs. 1 RVOV)
+
+Anhang zur RVOV
+
+DEPARTEMENT
+
+Aufgaben
 
 BAU- UND JUSTIZDEPARTEMENT (BJD)
 
 - Raumplanung
 - Natur-, Heimat- und Landschaftsschutz
-- Bau- und Verwaltung staatlicher Liegenschaften (inkl. Büromobiliar)
+- Bau- und Verwaltung staatlicher Liegenschaften (inkl. Büro­
+mobiliar)
 - Wohnbauförderung
 - Bau, Betrieb und Unterhalt der Kantons- und Nationalstrassen
-- Planung, Bestellung und Abgeltung der Leistungen des
-öffentlichen Verkehrs
+- Planung, Bestellung und Abgeltung der Leistungen des öf­
+fentlichen Verkehrs
 - Wasserbau und Wassernutzung
-- Umweltschutz2)
+- Umweltschutz1)
 - Geologie und Bergbauregal
-- Strafverfolgungsbehörden (finanziell, personell)3)
-- Rechtsanwälte und Notare (inkl. Ausbildung und Aufsicht),
-juristische Kurse4)
-- Gerichtsorganisation, Zivil-, Straf- und Verwaltungsverfahrensrecht5)
-- Staatshaftung und Regress
-- Öffentliches Beschaffungswesen
-- Begnadigungen6)
-- Amtliche Vermessung; SO!GIS-Koordination7)
-9
-- Denkmalpflege, Archäologie8). )
-
-________________
-1
-
-)
-)
-
-2
-
-3
-
-)
-
-4
-
-)
-)
-6
-)
-5
-
-7
-
-)
-)
-)
-
-8
-9
-
-STK Lemma 4 Fassung vom 21. Oktober 2003.
-BJD Inkrafttreten der Neuorg. ’Umweltschutz unter einem Dach’: 1. Januar 2001.
-BJD Lemma 10 Fassung vom 12. Juli 2005.
-BJD Lemma 11 Fassung vom 21. Oktober 2003.
-BJD Lemma 12 Fassung vom 21. Oktober 2003.
-BJD Lemma 15 Fassung vom 21. Oktober 2003.
-BJD Lemma 16 angefügt am 12. Juli 2005.
-RRB Nr. 2070 vom 22. Okt. 2001 (mit Wirkung per 1. Jan. 2002).
-BJD Lemma 17 angefügt am 12. Juli 2005.
-
-7
-
-122.112
-DEPARTEMENT
-
-Aufgaben
+- Strafverfolgungsbehörden (finanziell, personell)2)
+- ...3)
+- ...4)
+- ...5)
+- ...6)
+- ...7)
+- Amtliche Vermessung; SO!GIS-Koordination8)
+- Denkmalpflege, Archäologie, Kulturgüterschutz9)
 
 DEPARTEMENT FÜR
 BILDUNG UND KULTUR
@@ -507,12 +532,31 @@ BILDUNG UND KULTUR
 
 -
 
-FINANZDEPARTEMENT
-(FD)
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
 
--
+2
 
--
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
 
 Schulrecht und Schulkoordination
 Förderung der Chancengleichheit (Stipendien und Darlehen)
@@ -525,13 +569,54 @@ Mittelschulwesen
 Berufsbildung
 Fachschul-, Fachhochschul- und Hochschulwesen
 Kulturpflege
-...1)
+...10)
 Kirchenwesen
 Sport
-Bildungswesen im Bereich der Gesundheitsberufe2)
+Bildungswesen im Bereich der Gesundheitsberufe11)
+
+BJD Inkrafttreten der Neuorg. 'Umweltschutz unter einem Dach': 1. Januar 2001.
+BJD Lemma 10 Fassung vom 12. Juli 2005.
+BJD Lemma 11 aufgehoben am 28. September 2010.
+BJD Lemma 12 aufgehoben am 28. September 2010.
+BJD Lemma 13 aufgehoben am 28. September 2010.
+BJD Lemma 14 aufgehoben am 28. September 2010.
+BJD Lemma 15 aufgehoben am 28. September 2010.
+BJD Lemma 16 angefügt am 12. Juli 2005.
+BJD Lemma 17 Fassung vom 28. September 2010.
+DBK Lemma 11 aufgehoben am 12. Juli 2005.
+DBK Lemma 14 angefügt am 12. Juli 2005.
+
+122.112
+Departemente und ihre Aufgaben
+(§ 16 Abs. 2 RVOG, § 9 Abs. 1 RVOV)
+DEPARTEMENT
+
+Aufgaben
+
+FINANZDEPARTEMENT
+(FD)
+
+-
+
+-
+
+1
+2
+3
+4
+5
+
+)
+)
+)
+)
+)
+
+Anhang zur RVOV
+
 Finanzen und Controlling
 Rechnungswesen
-...3)
+...1)
 Statistik
 Personal (inkl. Personal- und Organisationsentwicklung)
 Steuern (ohne Motorfahrzeug- und Schiffsteuer)
@@ -541,61 +626,52 @@ Informatik/Telekommunikation
 Organisation und Arbeitsrationalisierung
 Büromaschinen
 Versicherungen
-Bewilligung von Grundstückerwerb durch Personen im Ausland
+Bewilligung von Grundstückerwerb durch Personen im Aus­
+land
 Aufsicht über den Erwerb von landwirtschaftlichen Gewerben
 und Grundstücken
-Finanzkontrolle (personell)4)
-Grundbuch, Erbschaften, Betreibungen, Konkurse, Handelsund Güterrechtsregister, Notariat (finanziell; personell; organisatorisch5)
-Amtschreiberei-Inspektorat (finanziell; personell; organisato6
-risch) )
-Kantonale Pensionskasse Solothurn (personell)7)
+Finanzkontrolle (personell)2)
+Grundbuch, Erbschaften, Betreibungen, Konkurse, Handelsund Güterrechtsregister, Notariat (finanziell; personell; orga­
+nisatorisch3)
+Amtschreiberei-Inspektorat (finanziell; personell; organisato­
+risch)4)
+Kantonale Pensionskasse Solothurn (personell)5)
 Salzregal
 
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-2
-3
-
-8
-
-DBK Lemma 11 aufgehoben am 12. Juli 2005.
-DBK Lemma 14 angefügt am 12. Juli 2005.
 FD Lemma 3 aufgehoben am 12. Juli 2005.
 FD Lemma 15 Fassung vom 12. Juli 2005.
 FD Lemma 16 Fassung vom 14. November 2006.
 FD Lemma 17 Fassung vom 14. November 2006.
 FD Lemma 18 Fassung vom 12. Juli 2005.
 
+3
+
 122.112
+Departemente und ihre Aufgaben
+(§ 16 Abs. 2 RVOG, § 9 Abs. 1 RVOV)
+
+Anhang zur RVOV
+
 DEPARTEMENT
 
 Aufgaben
 
 DEPARTEMENT DES
-INNERN (DdI)
+INNERN (DDI)
 
 - Gesundheitsvorsorge
-- Aufsicht über Medizinalpersonen und andere Berufe im
-Gesundheitswesen sowie über Privatspitäler und andere stationäre, teilstationäre und ambulante Einrichtungen des Gesundheitswesens
+- Aufsicht über Medizinalpersonen und andere Berufe im Ge­
+sundheitswesen sowie über Privatspitäler und andere statio­
+näre, teilstationäre und ambulante Einrichtungen des Ge­
+sundheitswesens
 - Ausserkantonale Spitalbehandlungen
 - ...1)
 - Spitalführung, Spitalplanung, Spitalfinanzierung, Spitaltaxen
 und -tarife
 - ...2)
 - Soziale Sicherheit (Sozial- und Krankenversicherung, soziale
-Dienste, Sozialhilfe, Sozialprojekte und soziale Dienstleistungen)
+Dienste, Sozialhilfe, Sozialprojekte und soziale Dienstleistun­
+gen)
 - Freiheitsentziehung und Betreuung
 - Administrative und technische Verkehrssicherheit
 - Ausländerwesen
@@ -606,7 +682,8 @@ Dienste, Sozialhilfe, Sozialprojekte und soziale Dienstleistungen)
 VOLKSWIRTSCHAFTSDEPARTEMENT
 (VWD)
 
-- Interkantonale und grenzüberschreitendende Zusammenarbeit - Europafachstelle
+- Interkantonale und grenzüberschreitendende Zusammenar­
+beit - Europafachstelle
 - Jagd und Fischerei
 - Arbeitslosenversicherung und Arbeitsvermittlung
 - Ausländische Arbeitnehmer
@@ -618,37 +695,29 @@ VOLKSWIRTSCHAFTSDEPARTEMENT
 - Bäuerliches Bildungszentrum Wallierhof
 - Schutz und Nutzung Wald und Staatsforstbetriebe
 - Verteidigung
-- Bevölkerungs- und Kulturgüterschutz
+- Bevölkerungsschutz4)
 - Sozialversicherungen (AHV/IV/EL/EO/FAK/IPV)
 - Gebäudeversicherung, Feuerwehr, Brandschutz
-- Aufsicht über berufliche Vorsorge und Stiftungen4)
-- Gemeinden (inkl. Zivilstand und Bürgerrecht, Finanzausgleich5)
+- Aufsicht über berufliche Vorsorge und Stiftungen5)
+- Gemeinden (inkl. Zivilstand und Bürgerrecht, Finanzausgleich
 
-________________
 1
-
-)
-
 2
-
-)
-
 3
-
-)
+4
+5
 
 4
 
 )
+)
 
-5
-
+)
+)
 )
 
 DDI Lemma 4 aufgehoben am 12. Juli 2005.
 DDI Lemma 6 aufgehoben am 12. Juli 2005.
 DDI Lemma 13 aufgehoben am 12. Juli 2005.
+VWD Lemma 13 Fassung vom 28. September 2010.
 VWD Lemma 16 angefügt am 21. Oktober 2003.
-VWD Lemma 17 angefügt am 12. Juli 2005.
-
-9
