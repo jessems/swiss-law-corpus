@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "520.11"
 title: "LOI d'exécution de la législation fédérale sur la protection civile"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/93975/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/93986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18666"
 format: "pdf"
 ---
 
-Adopté le 11.09.1995, entrée en vigueur le 01.12.1995 - Etat au 01.01.2009 (en vigueur)
+Adopté le 11.09.1995, entrée en vigueur le 01.12.1995 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 d'exécution de la législation fédérale sur la protection civile
@@ -357,11 +357,9 @@ Art. 28 2
 
 …
 
-Art. 29
-Poursuites pénales 2
-1
-En matière de protection civile, les infractions prévues par les législations fédérale et cantonale sont poursuivies
-conformément à la loi sur les contraventions Aet au code de procédure pénale B.
+Art. 29 2, 6
+
+…
 
 Chapitre VI
 Art. 30 2
@@ -372,24 +370,18 @@ Art. 31 2
 
 …
 
-Art. 32 2
-
-…
-
 ... 2
 
-Protection civile en général
-
+Art. 32 2
+…
 Entrée en vigueur : 01.12.1995.
-
-520.11
 
 Tableau des modifications ( LVLPCi )
 
 520.11
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2011
 
 Loi d'exécution de la législation fédérale sur la protection
 civile (LVLPCi)
@@ -752,44 +744,25 @@ Art. 2
 
 lien vers article
 
-Comm. A : Loi du 23.11.2004 sur la protection de la population ( RSV 510.11)
+Comm. A : Loi du 23.11.2004 sur la protection de la population (RSV 510.11)
 
 Art. 5
 
 lien vers article
 
-Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
+Comm. A : Loi du 28.02.1956 sur les communes (RSV 175.11)
 
 Art. 6
 
 lien vers article
 
-Comm. A : Loi du 23.11.2004 sur la protection de la population ( RSV 510.11)
+Comm. A : Loi du 23.11.2004 sur la protection de la population (RSV 510.11)
 
 Art. 7
 
 lien vers article
 
-Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
-
-Art. 7
-
-lien vers article
-
-Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
-
-Art. 16
-
-lien vers article
-
-Comm. A : Loi du 16.05.1961 sur la responsabilité de l'Etat, des communes et de leurs agents ( RSV
-170.11)
+Comm. A : Loi du 28.02.1956 sur les communes (RSV 175.11)
 
 Art. 16
 
@@ -802,11 +775,4 @@ Art. 27
 
 lien vers article
 
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
-
-Art. 29
-
-lien vers article
-
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
-Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
