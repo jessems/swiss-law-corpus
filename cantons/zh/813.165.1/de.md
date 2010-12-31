@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165.1"
 title: "Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur KSW"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/132352/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/132355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23578"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung zur Taxordnung KSW
 
 Vollzugsverordnung
 zur Taxordnung des Kantonsspitals Winterthur KSW
-(vom 29. Juli 2008)1
+(vom 30. Dezember 2010)1
 Die Spitaldirektion,
 gestützt auf § 29 der Taxordnung über Leistungen und Gebühren des
 Kantonsspitals Winterthur (Taxordnung KSW) vom 25. Juni 20082,
@@ -28,7 +28,7 @@ Aufenthalte im KSW von weniger als 24 Stunden, bei denen während
 einer Nacht ein Bett belegt wird, sowie Aufenthalte im KSW bei Überweisung in ein anderes Spital und bei Todesfällen gelten ebenfalls als
 stationäre Behandlung.
 2 Alle übrigen Behandlungen gelten als ambulante Behandlungen.
-§ 2. Weitere Leistungen gemäss § 17 der Taxordnung KSW2 wer- Sonderleistungen
+§ 2. Weitere Leistungen gemäss § 17 der Taxordnung KSW wer- Sonderleistungen
 den wie folgt verrechnet:
 1. Prothesen, soweit es sich nicht um Implantate Einstandspreis, zuzüglich
 handelt, Materialien und andere Instrumente
@@ -65,7 +65,7 @@ Fr. 60 bis Fr. 120
 pro Stunde, zuzüglich
 Sachkosten
 
-1. 10. 10 - 70
+1. 4. 11 - 72
 
 1
 
@@ -160,18 +160,19 @@ pro Stunde, zuzüglich
 Sachkosten
 m. Sonstige Leistungen
 nach Aufwand
-10.4 a. Geburtsvorbereitung Grundkurs
+10. a. Geburtsvorbereitung Grundkurs
 b. Geburtsvorbereitung Aufbaukurs
-c. Wochenendkurs für Paare
-d. Rückbildungsgymnastik
-e. Babymassage
+c. Geburtsvorbereitung im Wasser für Paare
+d. Wochenendkurs für Paare
+inklusive Mittagessen im Personalrestaurant
+e. Rückbildungsgymnastik
+f. Babymassage
 inkl. Massagebuch und Massageöl
 
-Fr. 320 pro Kurs
+Fr. 340 pro Kurs
 Fr. 250 pro Kurs
-Fr. 420 pro Paar
-Fr. 140 pro Kurs
-Fr. 180 pro Kurs
+Fr. 450 pro Paar
+Fr. 460 pro Paar
 
 11. Alle weiteren Leistungen, für die keine Tarifpositionen in einem Tarifregelwerk vorhanden
 sind
@@ -180,7 +181,7 @@ Fr. 60 bis Fr. 500
 pro Stunde, zuzüglich
 Sachkosten
 
-12.4 Übernachtungen/Verpflegung/Pflege
+12. Übernachtungen/Verpflegung/Pflege
 für Begleitpersonen:
 a. Übernachtung mit Bettenbenützung
 im Patientenzimmer
@@ -198,7 +199,10 @@ g. Frühstück für Begleitperson
 h. Mittagessen für Begleitperson
 i. Abendessen für Begleitperson
 
-1. 10. 10 - 70
+1. 4. 11 - 72
+
+Fr. 140 pro Kurs
+Fr. 180 pro Kurs
 
 Fr. 25 pro Nacht
 Fr. 20 pro Nacht
@@ -256,7 +260,7 @@ Privat
 
 § 8. 1 Für Leistungen der Kategorie ambulant Privat gemäss § 11
 der Taxordnung KSW erhebt das KSW folgende prozentuale Zuschläge
-zu den Taxen gemässe § 10 der Taxordnung KSW:
+zu den Taxen gemäss § 10 der Taxordnung KSW:
 a. für zürcherische Patientinnen und Patienten
 20%
 b. für schweizerische Patientinnen und Patienten
@@ -289,10 +293,8 @@ a. Teilpauschale mit Fallbezug nach § 11 dieser Verordnung,
 b. Teilpauschale mit Tagesbezug nach § 12 dieser Verordnung,
 c. Zuschlag für Intensivpflegestation nach § 13 dieser Verordnung,
 d. Implantatspauschale nach § 14 dieser Verordnung,
-e. Arzneimittel, Röntgenkontrastmittel und Radionuklide, sofern die
-Kosten über Fr. 1000 pro Abgabeeinheit liegen; massgebend ist der
-Publikumspreis.
-§ 11.4 Die Teilpauschale mit Fallbezug beträgt (in Fr. pro Fall):
+e. Arzneimittel, Röntgenkontrastmittel und Radionuklide, massgebend ist der Publikumspreis.
+§ 11. Die Teilpauschale mit Fallbezug beträgt (in Fr. pro Fall):
 
 Medizin
 Chirurgie
@@ -314,65 +316,66 @@ Patientinnen
 und
 Patienten
 
-3 468
-5 123
-4 009
-3 207
+3 480
+5 136
+4 019
+3 215
 
-3 747
-5 621
-4 381
-3 541
+3 759
+5 634
+4 391
+3 549
 
-3 951
-5 987
-4 654
-3 785
+3 963
+6 000
+4 664
+3 793
+
+§ 12. Die Teilpauschale mit Tagesbezug beträgt (in Fr. pro Tag):
+
+Medizin
+Chirurgie
+Frauenklinik
+Kinderklinik
+
+1. 4. 11 - 72
+
+Zürcherische
+Patientinnen
+und
+Patienten
+
+Schweizerische
+Patientinnen
+und
+Patienten
+
+Ausländische
+Patientinnen
+und
+Patienten
+
+478
+428
+472
+496
+
+528
+466
+515
+539
+
+565
+494
+546
+570
+
+5
 
 Teilpauschale
 mit Fallbezug
 
-§ 12.4 Die Teilpauschale mit Tagesbezug beträgt (in Fr. pro Tag): Teilpauschale
-
-Medizin
-Chirurgie
-Frauenklinik
-Kinderklinik
-
-1. 10. 10 - 70
-
-Zürcherische
-Patientinnen
-und
-Patienten
-
-Schweizerische
-Patientinnen
-und
-Patienten
-
-Ausländische
-Patientinnen
-und
-Patienten
-
-477
-427
-471
-495
-
-527
-465
-514
-538
-
-564
-493
-545
-569
-
-5
-
+Teilpauschale
 mit Tagesbezug
 
 813.165.1
@@ -383,14 +386,14 @@ Implantatspauschalen
 
 Vollzugsverordnung zur Taxordnung KSW
 
-§ 13.3 Für Aufenthalte auf der Intensivpflegestation wird folgender Zuschlag erhoben (in Fr. pro Tag):
+§ 13. Für Aufenthalte auf der Intensivpflegestation wird folgender Zuschlag erhoben (in Fr. pro Tag):
 a. Zürcherische Patientinnen und Patienten
-2 472
+2 570
 b. Schweizerische Patientinnen und Patienten
-2 697
+2 810
 c. Ausländische Patientinnen und Patienten
-2 862
-§ 14.3
+2 986
+§ 14.
 Nr.
 
 1
@@ -543,7 +546,7 @@ Privatabteilung
 Teilpauschale mit Tagesbezug:
 Halbprivatabteilung
 Privatabteilung
-1. 10. 10 - 70
+1. 4. 11 - 72
 
 Zusatztaxe
 
@@ -592,20 +595,18 @@ Grundleistungen
 
 § 17. Besondere diagnostische oder therapeutische Leistungen, die
 im Bereich der obligatorischen Krankenpflegeversicherung im Sinne
-von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung
-nicht in den allgemeinen Pauschalen enthalten sind (z. B. Transplantationen, Dialysen usw.), werden gesondert in Rechnung gestellt.
+von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung3
+nicht in den allgemeinen Pauschalen enthalten sind (z.B. Transplantationen, Dialysen usw.), werden gesondert in Rechnung gestellt.
 
 Interne
 Verlegung
 
-§ 18. 1 Pauschalen mit Fallbezug werden pro Spitalaufenthalt
-einer Patientin oder eines Patienten nur einmal erhoben. Bei internen
-Verlegungen von Patientinnen und Patienten ist die Pauschale mit
-Fallbezug von derjenigen Fachabteilung zu verrechnen, auf der die
-Patientin oder der Patient am längsten liegt. Bei gleicher Aufenthaltsdauer kommt die höhere fallbezogene Pauschale zur Anwendung.
+§ 18. 1 Pauschalen mit Fallbezug werden pro Spitalaufenthalt einer
+Patientin oder eines Patienten nur einmal erhoben. Bei internen Verlegungen von Patientinnen und Patienten ist die Pauschale mit Fallbezug von derjenigen Fachabteilung zu verrechnen, auf der die Patientin oder der Patient am längsten liegt. Bei gleicher Aufenthaltsdauer
+kommt die höhere fallbezogene Pauschale zur Anwendung.
 2 Die tagesbezogenen Pauschalen werden nach den Ansätzen der
-jeweiligen Fachabteilung verrechnet. Am Verlegungstag wird der
-Ansatz der Abteilung mit der höheren Pauschale angewendet.
+jeweiligen Fachabteilung verrechnet. Am Verlegungstag wird der Ansatz
+der Abteilung mit der höheren Pauschale angewendet.
 
 Externe
 Verlegung
@@ -622,17 +623,15 @@ Verlegung eine Rückverlegung ins KSW, gilt für Verlegung und Rückverlegung Ab
 Rückverlegung vom Drittspital.
 
 D. Schlussbestimmungen
-§ 20. Diese Verordnung tritt am 1. Juli 2008 in Kraft.
+§ 20. Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
 Inkrafttreten
 
 1
 
-OS 63, 465.
+OS 66, 255; Begründung siehe ABl 2011, 496.
 LS 813.165.
-3 Fassung gemäss B vom 12. Dezember 2009 (OS 65, 36). In Kraft seit 1. Januar
-2010.
-4 Fassung gemäss B vom 15. Juni 2010 (OS 65, 514). In Kraft seit 1. Juli 2010.
+3 SR 832.10.
 2
 
 8
