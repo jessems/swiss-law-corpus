@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.6"
 title: "Arrêté relatif à la surveillance des institutions prenant en charge des personnes sujettes à des conduites addictives et tributaires de soins"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62622/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11849"
 format: "pdf"
 ---
@@ -20,15 +20,16 @@ prenant en charge des personnes sujettes
 à des conduites addictives et tributaires de soins
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 79 de la loi de santé, du 6 février 19951);
 vu les conditions-cadres concernant les institutions de thérapie résidentielle
 des toxicomanes édictées par la Conférence des délégués cantonaux aux
 problèmes de toxicomanie (CDCT), du 30 octobre 1997;
-vu les travaux du bureau exécutif de la commission cantonale de lutte contre la
-drogue;
+vu les travaux du bureau exécutif de la commission cantonale de lutte contre
+la drogue;
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
 de la santé et de la sécurité, et du conseiller d'Etat, chef du Département des
 finances et des affaires sociales,
@@ -68,8 +69,9 @@ Art. 5 1Les demandes d'autorisation doivent être présentées au moyen des
 formules officielles délivrées par le service et être accompagnées des pièces
 justificatives suivantes:
 – plan des locaux;
-– liste nominative des personnes responsables;
-FO 1999 No 64
+o
+
+FO 1999 N 64
 1)
 RSN 800.1
 2)
@@ -78,6 +80,7 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 1
 
 802.6
+– liste nominative des personnes responsables;
 – liste du personnel et des intervenants externes avec indication de leurs
 formations et photocopie des diplômes et certificats;
 – le concept pédago-thérapeutique;
@@ -182,18 +185,23 @@ l'institution. Il veille alors au replacement des pensionnaires.
 Droit de plainte
 des pensionnaires
 
-Art. 15 1Tout pensionnaire a le droit de se plaindre de manière formelle ou
+Art. 15 Tout pensionnaire a le droit de se plaindre de manière formelle ou
 informelle auprès du service, s'il estime avoir subi un traitement inapproprié,
 non respectueux de sa personne.
+
+1
+
 2
 
 Le service entend le plaignant, établit les faits et rend sa décision qui est
 communiquée aux parties avec indication des voies de recours.
+3)
+
 Recours
 
-Art. 163) Les décisions du service peuvent faire l'objet d'un recours auprès du
+Art. 16 Les décisions du service peuvent faire l'objet d'un recours auprès du
 Département de la santé et des affaires sociales (ci-après: le département),
-puis du Tribunal administratif.
+puis du Tribunal cantonal.
 
 Exécution
 
@@ -204,7 +212,9 @@ au Recueil de la législation neuchâteloise.
 3)
 4)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
