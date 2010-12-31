@@ -3,83 +3,116 @@ jurisdiction: "AR"
 number: "213.121"
 title: "Gesetz über die Einführung des Bundesgesetzes vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/186934/de"
+version: "2011-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/213.121/versions/607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2264"
-format: "pdf"
+format: "lexwork"
 ---
 
-920
-
-Ausserrhodische Gesetzessammlung
-
 213.121
 
-Gesetz
-vom 26. April 1987 über die Einführung des
-Bundesgesetzes vom 16. Dezember 1983
-über den Erwerb von Grundstücken durch
-Personen im Ausland1) (EG zum BewG)
-Änderung vom 23. Mai 2005
-Der Kantonsrat von Appenzell Ausserrhoden
+Gesetz<br>über die Einführung des Bundesgesetzes vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland
+
+(EG zum BewG)
+
+vom 26.04.1987 (Stand 01.01.2011)
+
+Die Landsgemeinde des Kantons Appenzell A.Rh.,
+
+gestützt auf Art. 36 des Bundesgesetzes vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland[^1]
+
 beschliesst:
 
-I.
-Das Gesetz vom 26. April 1987 über die Einführung des Bundesgesetzes vom
-16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im
-Ausland1) (EG zum BewG) wird wie folgt geändert:
+# (1.) I. Bewilligungsgründe
 
-Art. 1
-1
+###### Art. 1 Zusätzliche kantonale Bewilligungsgründe (Art. 9 BewG)
 
-Der Erwerb wird bewilligt, wenn das Grundstück dient:
+<sup>1</sup> Der Erwerb wird bewilligt, wenn das Grundstück dient:
 
-Ziffer 1, aufgehoben.
-(Ziffer 2 unverändert)
-Einer natürlichen Person kann der Erwerb einer Ferienwohnung im Rahmen
-des kantonalen Kontingentes (Art. 11 BewG) bewilligt werden, wenn diese in
-einer Fremdenverkehrsgemeinde liegt. Der Regierungsrat legt nach Anhören
-der Gemeindebehörden jene Gemeinden fest, welche des Erwerbs von Feri-
+- 1. \* …
+- 2. einer natürlichen Person als Zweitwohnung an einem Ort, zu dem sie aussergewöhnlich enge, schutzwürdige Beziehungen unterhält, so lange diese andauern.
 
-2
+<sup>2</sup> Einer natürlichen Person kann der Erwerb einer Ferienwohnung im Rahmen des kantonalen Kontingentes (Art. 11 BewG) bewilligt werden, wenn diese in einer Fremdenverkehrsgemeinde liegt. Der Regierungsrat legt nach Anhören der Gemeindebehörden jene Gemeinden fest, welche des Erwerbs von Ferienwohnungen durch Personen im Ausland bedürfen, um den Fremdenverkehr zu fördern (Art. 9 Abs. 3 BewG). Die Bewilligungsbehörde entscheidet über die Zuteilung aus dem Kontingent. Sie kann unter Berücksichtigung volkswirtschaftlicher und politischer Gesichtspunkte Zuteilungskriterien festlegen. \*
 
-1)
+# (2.) II. Behörden
 
-SR 211.412.21
+###### Art. 2 Bewilligungsbehörde (Art. 15 Abs. 1 lit. a BewG)
 
-213.121
+<sup>1</sup> Das Departement Volks- und Landwirtschaft entscheidet über die Bewilligungspflicht, die Bewilligung und den Widerruf einer Bewilligung oder Auflage.
 
-Grundstückerwerb durch Personen im Ausland
+###### Art. 3 Beschwerdeberechtigte Behörde (Art. 15 Abs. 1 lit. b BewG)
 
-920
+<sup>1</sup> Als beschwerdeberechtigte Behörde, die auch den Widerruf einer Bewilligung verlangen kann, wird der Obergerichtspräsident bezeichnet.
 
-enwohnungen durch Personen im Ausland bedürfen, um den Fremdenverkehr
-zu fördern (Art. 9 Abs. 3 BewG). Die Bewilligungsbehörde entscheidet über
-die Zuteilung aus dem Kontingent. Sie kann unter Berücksichtigung volkswirtschaftlicher und politischer Gesichtspunkte Zuteilungskriterien festlegen.
+<sup>2</sup> Das Departement Sicherheit und Justiz kann die Einleitung eines Strafverfahrens verlangen und auf Beseitigung des rechtswidrigen Zustandes klagen.
 
-Art. 5
-1
-Gesuche um Bewilligung oder um Abklärung der Bewilligungspflicht sind
-schriftlich und begründet dem Departement Volks- und Landwirtschaft einzureichen. Dieses ist berechtigt, weitere Unterlagen zu verlangen und die erforderlichen Erhebungen durchzuführen.
+###### Art. 4 Beschwerdeinstanz (Art. 15 Abs. 1 lit. c BewG)
 
-Abs. 2, aufgehoben.
-Gesuche um Bewilligungen gemäss Art. 1 sind dem Gemeinderat der Standortgemeinde zur Stellungnahme zu unterbreiten.
+<sup>1</sup> Beschwerdeinstanz ist der Regierungsrat.
 
-3
+# (3.) III. Verfahren
 
-Die Bewilligungsbehörde kann für ihre Entscheide Staatsgebühren von Fr.
-20.– bis Fr. 5 000.– erheben. Sie kann vom Gesuchsteller einen angemessenen Kostenvorschuss verlangen.
+###### Art. 5 Gesuche (Art. 17 BewG)
 
-4
+<sup>1</sup> Gesuche um Bewilligung oder um Abklärung der Bewilligungspflicht sind schriftlich und begründet dem Departement Volks- und Landwirtschaft einzureichen. Dieses ist berechtigt, weitere Unterlagen zu verlangen und die erforderlichen Erhebungen durchzuführen. \*
 
-II.
-Diese Änderung untersteht dem fakultativen Referendum.1)
-Der Regierungsrat bestimmt das Inkrafttreten.2)
+<sup>2</sup> … \*
 
-1)
+<sup>3</sup> Gesuche um Bewilligungen gemäss Art. 1 sind dem Gemeinderat der Standortgemeinde zur Stellungnahme zu unterbreiten. \*
 
-2)
+<sup>4</sup> Die Bewilligungsbehörde kann für ihre Entscheide Staatsgebühren von Fr. 20.– bis Fr. 5 000.– erheben. Sie kann vom Gesuchsteller einen angemessenen Kostenvorschuss verlangen. \*
 
-Die Referendumsfrist ist am 26. Juli 2005 unbenutzt abgelaufen (RRB vom 9. August
-2005).
-1. Februar 2006 (RRB vom 14. Februar 2006)
+###### Art. 6 Beschwerden (Art. 20 BewG)
+
+<sup>1</sup> Beschwerden sind innert dreissig Tagen nach Zustellung des Entscheides schriftlich und begründet bei der Kantonskanzlei zuhanden des Regierungsrates einzureichen. Der angefochtene Entscheid ist beizulegen.
+
+###### Art. 7 Klagen ( Art. 27 BewG)
+
+<sup>1</sup> Bei Klagen auf Wiederherstellung des ursprünglichen Zustandes oder Auflösung der juristischen Person im Falle von Art. 57 Abs. 3 ZGB findet kein Schlichtungsverfahren statt. \*
+
+<sup>2</sup> Der Kanton hat im Prozessverfahren weder Einschreibgebühren noch Kostenvorschüsse zu leisten.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 8 Ergänzende Vorschriften
+
+<sup>1</sup> Der Regierungsrat erlässt bei Bedarf weitere Vorschriften über das Bewilligungs- und Beschwerdeverfahren.
+
+###### Art. 9 Inkrafttreten; Aufhebung bisherigen Rechts
+
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 1988 in Kraft. Es ersetzt die Einführungsverordnung vom 3. Dezember 1984[^2] zum BewG.
+
+<sup>2</sup> Es findet auch auf bereits hängige Verfahren Anwendung.
+
+Vom Bundesrat genehmigt am 24. September 1987
+
+Lf. Nr. / Abl. 251
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 26.04.1987 | 01.01.1988 | Erlass | Erstfassung | 251 |
+| 23.05.2005 | 01.02.2006 | Art. 1 Abs. 1, 1. | aufgehoben | 920 / 2005, S. 134 |
+| 23.05.2005 | 01.02.2006 | Art. 1 Abs. 2 | eingefügt | 920 / 2005, S. 134 |
+| 23.05.2005 | 01.02.2006 | Art. 5 Abs. 1 | geändert | 920 / 2005, S. 134 |
+| 23.05.2005 | 01.02.2006 | Art. 5 Abs. 2 | aufgehoben | 920 / 2005, S. 134 |
+| 23.05.2005 | 01.02.2006 | Art. 5 Abs. 3 | geändert | 920 / 2005, S. 134 |
+| 23.05.2005 | 01.02.2006 | Art. 5 Abs. 4 | geändert | 920 / 2005, S. 134 |
+| 13.09.2010 | 01.01.2011 | Art. 7 Abs. 1 | geändert | 1173 / 2010, S. 1124 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 26.04.1987 | 01.01.1988 | Erstfassung | 251 |
+| Art. 1 Abs. 1, 1. | 23.05.2005 | 01.02.2006 | aufgehoben | 920 / 2005, S. 134 |
+| Art. 1 Abs. 2 | 23.05.2005 | 01.02.2006 | eingefügt | 920 / 2005, S. 134 |
+| Art. 5 Abs. 1 | 23.05.2005 | 01.02.2006 | geändert | 920 / 2005, S. 134 |
+| Art. 5 Abs. 2 | 23.05.2005 | 01.02.2006 | aufgehoben | 920 / 2005, S. 134 |
+| Art. 5 Abs. 3 | 23.05.2005 | 01.02.2006 | geändert | 920 / 2005, S. 134 |
+| Art. 5 Abs. 4 | 23.05.2005 | 01.02.2006 | geändert | 920 / 2005, S. 134 |
+| Art. 7 Abs. 1 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+
+[^1]: BewG (SR 211.412.41)
+[^2]: bGS 213.121
