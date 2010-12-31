@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Legge federale dell'8 novembre 1934 sulle banche e le casse di risparmio (Legge sulle banche, LBCR)"
 short: "LBCR"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle banche e le casse di risparmio
 952.0
 
 (Legge sulle banche, LBCR)1
-dell’8 novembre 1934 (Stato 1° gennaio 2010)
+dell’8 novembre 1934 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 34ter, 64 e 64bis della Costituzione federale2;
@@ -44,7 +44,8 @@ operazioni direttamente connesse, ma non attività bancaria;
 
 b.
 
-gli amministratori di beni, i notai e gli agenti d’affari che si limitano ad amministrare i capitali dei loro clienti, senza esercitare un’attività bancaria.
+gli amministratori di beni, i notai e gli agenti d’affari che si limitano ad
+amministrare i capitali dei loro clienti, senza esercitare un’attività bancaria.
 
 4 Le espressioni «banca» o «banchiere», isolate o in una parola composta, possono
 
@@ -54,7 +55,7 @@ d’affari soltanto dagli istituti che hanno ricevuto un’autorizzazione come b
 RU 51 129 e CS 10 331
 1
 Nuovo testo giusta il n. I della LF del 22 apr. 1999, in vigore dal 1° ott. 1999
-(RU 1999 2405 2407; FF 1998 3007).
+(RU 1999 2405; FF 1998 3007).
 2
 [CS 1 3; RU 1976 2001]
 3
@@ -62,10 +63,10 @@ Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 4
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
+(RU 1995 246; FF 1993 I 609).
 5
-Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine
-del presente testo.
+Vedi anche le disp. fin. della mod. del 18 mar. 1994 (RU 1995 246) alla fine del
+presente testo.
 
 1
 
@@ -121,20 +122,20 @@ senza l’autorizzazione della FINMA.12
 2
 
 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
-in vigore dal 1° mag. 2004 (RS 951.11).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale, in vigore dal
+1° mag. 2004 (RU 2004 1985; FF 2002 5413).
 Nuova espressione giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
-mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1). Di detta modifica è tenuto conto
-in tutto il presente testo.
+mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Di detta mod. è tenuto conto in tutto il presente testo.
 RS 951.11
 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Introdotto dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609). Nuovo testo
-giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.1).
+giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in
+vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
 Legge sulle banche
 
@@ -152,8 +153,7 @@ a.
 la banca delimita esattamente, in statuti, contratti di società e regolamenti, la
 sfera degli affari e prevede una organizzazione proporzionata all’importanza
 degli affari; essa deve, quando lo scopo aziendale o l’importanza degli affari
-lo esiga, istituire organi per la direzione, da una parte, e organi per la direzione superiore, la vigilanza e il controllo, dall’altra, come anche determinare le singole attribuzioni in modo da garantire un’efficace vigilanza sulla
-gestione;
+lo esiga, istituire organi per la direzione, da una parte, e organi per la direzione superiore, la vigilanza e il controllo, dall’altra, come anche determinare le singole attribuzioni in modo da garantire un’efficace vigilanza sulla gestione;
 
 b.15 la banca fornisce la prova che il capitale minimo stabilito dal Consiglio federale è interamente liberato;
 c.
@@ -166,8 +166,7 @@ o possono influenzare notevolmente in altro modo la gestione della banca
 (partecipazione qualificata), devono fornire la garanzia che tale influsso non
 viene esercitato a danno di una gestione sana e prudente;
 d.18 19 le persone incaricate della direzione della banca sono domiciliate in un
-luogo che consenta di esercitare la gestione effettiva e di assumerne le
-responsabilità.
+luogo che consenta di esercitare la gestione effettiva e di assumerne le responsabilità.
 3 La banca sottopone alla FINMA lo statuto, i contratti di società e i regolamenti e
 
 l’informa di tutte le modificazioni ulteriori in quanto concernono lo scopo aziendale,
@@ -187,14 +186,14 @@ Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 
 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
+(RU 1995 246; FF 1993 I 609).
+Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995 (RU 1995 246;
+FF 1993 I 609).
+Vedi anche le disp. fin. della mod. del 18 mar. 1994 (RU 1995 246) alla fine del
 presente testo.
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
+(RU 1995 246; FF 1993 I 609).
+Vedi anche le disp. fin. della mod. del 18 mar. 1994 (RU 1995 246) alla fine del
 presente testo.
 
 3
@@ -225,6 +224,8 @@ Art. 3b26
 Se una banca fa parte di un gruppo finanziario o di un conglomerato finanziario, la
 FINMA può subordinare il rilascio dell’autorizzazione all’esistenza di una sorveglianza consolidata adeguata da parte di un’autorità di sorveglianza dei mercati
 finanziari.
+Art. 3c27
+1 Due o più imprese sono considerate gruppo finanziario se:
 
 20
 21
@@ -234,31 +235,9 @@ finanziari.
 25
 
 26
+27
 
 4
-
-Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
-presente testo.
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609). Nuovo testo giusta il n. I della LF del 22 apr. 1999,
-in vigore dal 1° ott. 1999 (RU 1999 2405 2407; FF 1998 3007 ). Vedi anche le disp. fin.
-di detta modifica alla fine del presente testo.
-Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
-in vigore dal 1° gen. 2006 (RS 961.01).
-
-Legge sulle banche
-
-952.0
-
-Art. 3c27
-1 Due o più imprese sono considerate gruppo finanziario se:
 
 a.
 
@@ -268,7 +247,28 @@ b.
 
 operano prevalentemente nel settore finanziario; e
 
+Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
+Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995 (RU 1995 246;
+FF 1993 I 609).
+Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995 (RU 1995 246;
+FF 1993 I 609).
+Vedi anche le disp. fin. della mod. del 18 mar. 1994 (RU 1995 246) alla fine del presente
+testo.
+Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995 (RU 1995 246;
+FF 1993 I 609).
+Introdotto dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609). Nuovo testo
+giusta il n. I della LF del 22 apr. 1999, in vigore dal 1° ott. 1999 (RU 1999 2405; FF 1998
+3007 ). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
+
+Legge sulle banche
+
 c.
+
+952.0
 
 formano un’unità economica o a causa di altre circostanze si può presumere
 che una o più imprese sottoposte alla sorveglianza individuale sono giuridicamente obbligate o di fatto costrette a sostenere altre società del gruppo.
@@ -306,19 +306,24 @@ re rispetto alla sorveglianza individuale di una banca.
 plementare rispetto alla sorveglianza individuale di una banca o di un’impresa di
 assicurazione e rispetto alla sorveglianza di gruppi finanziari o assicurativi da parte
 delle autorità di sorveglianza competenti nel caso specifico.
-27
+Art. 3f31
+1 Le persone incaricate della gestione, da un lato, e quelle responsabili della dire-
+
+zione generale, della sorveglianza e del controllo del gruppo finanziario o del con-
+
 28
 29
 30
+31
 
 Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
-in vigore dal 1° gen. 2006 (RS 961.01).
-Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
-in vigore dal 1° gen. 2006 (RS 961.01).
+in vigore dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
-in vigore dal 1° gen. 2006 (RS 961.01).
+in vigore dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
 
 5
 
@@ -326,10 +331,7 @@ in vigore dal 1° gen. 2006 (RS 961.01).
 
 Credito
 
-Art. 3f31
-1 Le persone incaricate della gestione, da un lato, e quelle responsabili della dire-
-
-zione generale, della sorveglianza e del controllo del gruppo finanziario o del conglomerato finanziario, dall’altra, devono godere di buona reputazione e offrire
+glomerato finanziario, dall’altra, devono godere di buona reputazione e offrire
 garanzia di un’attività irreprensibile.
 2 Il gruppo finanziario o il conglomerato finanziario dev’essere organizzato in modo
 
@@ -351,36 +353,18 @@ Art. 3bis 34
 1 La FINMA può inoltre fare dipendere dalle seguenti condizioni l’istituzione di una
 
 banca che, organizzata secondo il diritto svizzero, è nondimeno dominata da stranieri, come anche l’autorizzazione per l’istituzione di una succursale e per la designazione di un rappresentante permanente di una banca straniera:35
-a.36 garanzia della reciprocità da parte degli Stati nei quali hanno domicilio o
-sede gli stranieri che detengono partecipazioni qualificate, sempre che non vi
+a.36 garanzia della reciprocità da parte degli Stati nei quali hanno domicilio o sede gli stranieri che detengono partecipazioni qualificate, sempre che non vi
 si oppongano obblighi internazionali di diverso tenore;
 
-31
 32
 33
 
 34
 35
 36
+37
 
 6
-
-Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
-in vigore dal 1° gen. 2006 (RS 961.01).
-Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
-in vigore dal 1° gen. 2006 (RS 961.01).
-Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori
-(RS 961.01). Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
-mercati finanziari, con effetto dal 1° gen. 2009 (RS 956.1).
-Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885).
-Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 2109 2110; FF 1994 IV 923).
-
-Legge sulle banche
-
-952.0
 
 b.
 
@@ -390,6 +374,23 @@ banca né lo lasci presumere;
 c.
 
 …37
+
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
+Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori
+(RU 2005 5269; FF 2003 3233). Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla
+vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205;
+FF 2006 2625).
+Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
+(RU 1995 2109; FF 1994 IV 923).
+Abrogata dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
+
+Legge sulle banche
+
+952.0
 
 1bis Se una banca fa parte di un gruppo finanziario o di un conglomerato finanziario,
 la FINMA può subordinare il rilascio dell’autorizzazione al consenso delle competenti autorità di sorveglianza estere.38
@@ -422,36 +423,6 @@ partecipazioni qualificate.42
 
 FINMA di tutti i fatti che inducono a presumere un dominio straniero nella banca o
 una modificazione nella composizione degli stranieri con partecipazioni qualificate.43
-
-37
-38
-
-39
-40
-41
-42
-43
-
-Abrogata dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
-Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 2109 2110; FF 1994 IV 923). Nuovo testo giusta il n. II 6 dell’all. alla LF del
-17 dic. 2004 sulla sorveglianza degli assicuratori, in vigore dal 1° gen. 2006 (RS 961.01).
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 2109 2110; FF 1994 IV 923).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 2109 2110; FF 1994 IV 923).
-
-7
-
-952.0
-
-Credito
-
 Art. 3quater 44
 1 Il Consiglio federale può dichiarare nei trattati internazionali che le esigenze parti-
 
@@ -459,6 +430,36 @@ colari di autorizzazione conformemente agli articoli 3bis e 3ter non sono in par
 applicabili se cittadini di uno Stato contraente o persone giuridiche con sede in uno
 Stato contraente creano una banca organizzata secondo il diritto svizzero, la rilevano
 o vi acquistano una partecipazione qualificata. Fatte salve le norme internazionali
+38
+
+39
+40
+41
+42
+43
+44
+
+Introdotto dal n. I della LF del 16 dic. 1994 (RU 1995 2109; FF 1994 IV 923).
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza
+degli assicuratori, in vigore dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
+(RU 1995 246; FF 1993 I 609).
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 809
+825 art. 1; FF 1970 I 885).
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
+(RU 1995 2109; FF 1994 IV 923).
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
+(RU 1995 2109; FF 1994 IV 923).
+Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995 (RU 1995 246;
+FF 1993 I 609).
+
+7
+
+952.0
+
+Credito
+
 contrarie, esso può subordinare la sua decisione alla concessione della reciprocità da
 parte dell’altro Stato contraente.
 2 Le disposizioni menzionate sono applicabili se la persona giuridica è a sua volta
@@ -488,7 +489,7 @@ partecipazioni a singole imprese devono essere proporzionati ai fondi propri.
 
 delle anticipazioni a corporazioni di diritto pubblico e del tipo di copertura.
 3 …49
-44
+
 45
 46
 47
@@ -497,16 +498,14 @@ delle anticipazioni a corporazioni di diritto pubblico e del tipo di copertura.
 
 8
 
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
-Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
-in vigore dal 1° gen. 2005 (RS 951.11).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
-presente testo.
+Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale, in vigore
+dal 1° gen. 2005 (RU 2004 1985; FF 2002 5413).
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 809
+825 art. 1; FF 1970 I 885).
+Vedi anche le disp. fin. della mod. del 18 mar. 1994 (RU 1995 246) alla fine del presente
+testo.
 Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
 
 Legge sulle banche
@@ -531,8 +530,7 @@ alla vigilanza su base consolidata, alle seguenti condizioni:
 a.
 
 le informazioni sono utilizzate unicamente a scopi di controllo interno o di
-vigilanza diretta sulle banche o su altri mediatori finanziari sottoposti al
-regime d’autorizzazione55;
+vigilanza diretta sulle banche o su altri mediatori finanziari sottoposti al regime d’autorizzazione55;
 
 b.
 
@@ -556,18 +554,18 @@ Art. 556
 55
 56
 
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
-presente testo.
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 809
+825 art. 1; FF 1970 I 885).
+Vedi anche le disp. fin. della mod. del 18 mar. 1994 (RU 1995 246) alla fine del presente
+testo.
 Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 809
+825 art. 1; FF 1970 I 885).
+Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995 (RU 1995 246;
+FF 1993 I 609).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
 Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
 9
 
@@ -614,18 +612,18 @@ Art. 1064
 10
 
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
+(RU 1995 246; FF 1993 I 609).
 RS 220
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
+(RU 1995 246; FF 1993 I 609).
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
+(RU 1995 246; FF 1993 I 609).
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
+(RU 1995 246; FF 1993 I 609).
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
-Abrogato dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
-con effetto dal 1° mag. 2004 (RS 951.11).
+(RU 1995 246; FF 1993 I 609).
+Abrogato dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale, con effetto
+dal 1° mag. 2004 (RU 2004 1985; FF 2002 5413).
 Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
 
 Legge sulle banche
@@ -673,19 +671,19 @@ le pretese tendenti a forniture da parte di terzi, di cui la banca può disporre
 liberamente, derivanti da operazioni in contanti, da operazioni a termine scadute, da operazioni di copertura o da operazioni per conto dei clienti deponenti.
 
 Abrogati dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
-Abrogato dal n. 11 dell’all. alla L del 3 ott. 2003 sulla fusione, con effetto dal
-1° lug. 2004 (RS 221.301).
+con effetto dal 1° gen. 2009 ((RU 2008 5207 5205; FF 2006 2625).).
+Abrogato dal n. 11 dell’all. alla L del 3 ott. 2003 sulla fusione, con effetto dal 1° lug.
+2004 (RU 2004 2617; FF 2000 3765).
 Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227 1307; FF 1991 III 1).
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+(RU 1995 1227; FF 1991 III 1).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246 252; FF 1993 I 609).
+(RU 1995 246; FF 1993 I 609).
 Abrogati dal n. 17 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
 Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227 1307; FF 1991 III 1).
+(RU 1995 1227; FF 1991 III 1).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767 2776; FF 2002 7175).
+(RU 2004 2767; FF 2002 7175).
 
 11
 
@@ -720,32 +718,39 @@ della verifica, sulla forma del rendiconto e sulle esigenze poste alla società 
 Essa può autorizzare la FINMA a emanare prescrizioni negli ambiti tecnici.
 Art. 19 a 2276
 
+Capo decimo: Vigilanza77
+Art. 2378
+La FINMA può effettuare verifiche dirette presso banche, gruppi bancari e conglomerati finanziari se ciò è necessario in considerazione della loro importanza economica, della complessità della fattispecie da chiarire o per il collaudo di modelli
+interni.
+
 73
 74
 
 75
 76
+77
+78
 
 12
 
-Abrogato dal n. 5 dell’all. alla L del 3 ott. 2008 sui titoli contabili, con efffetto dal
-1° gen. 2010 (RS 957.1).
+Abrogato dal n. 5 dell’all. alla L del 3 ott. 2008 sui titoli contabili, con effetto dal
+1° gen. 2010 (RU 2009 3577; FF 2006 8533).
 Nuova espressione giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
-mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1). Di detta modifica è tenuto conto
-in tutto il presente testo.
+mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Abrogati dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
 Legge sulle banche
 
 952.0
 
-Capo decimo: Vigilanza77
-Art. 2378
-La FINMA può effettuare verifiche dirette presso banche, gruppi bancari e conglomerati finanziari se ciò è necessario in considerazione della loro importanza economica, della complessità della fattispecie da chiarire o per il collaudo di modelli
-interni.
 Art. 23bis 79
 1 e 2 … 80
 3 La FINMA è autorizzata a trasmettere alle altre autorità svizzere di vigilanza sui
@@ -760,9 +765,14 @@ Ai fini dell’esecuzione dell’articolo 3 capoversi 2 lettera cbis e 5 della p
 la FINMA può in particolare sospendere il diritto di voto vincolato alle azioni o alle
 quote di un azionista o di un socio avente una partecipazione qualificata.
 Art. 23quater 84
+Art. 23quinquies 85
+1 La revoca, da parte della FINMA, dell’autorizzazione d’esercizio a una banca
 
-77
-78
+determina lo scioglimento delle persone giuridiche e delle società in nome collettivo
+e in accomandita e la radiazione dal registro di commercio delle ditte individuali. La
+FINMA designa il liquidatore e ne sorveglia l’attività.
+2 Sono fatte salve le misure di cui al capo undicesimo.
+
 79
 80
 81
@@ -771,38 +781,31 @@ Art. 23quater 84
 
 84
 
-Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
+85
+
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 809
+825 art. 1; FF 1970 I 885).
 Abrogati dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
-Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
-in vigore dal 1° mag. 2004 (RS 951.11).
-Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
-in vigore dal 1° mag. 2004 (RS 951.11).
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale, in vigore dal 1°
+mag. 2004 (RU 2004 1985; FF 2002 5413).
+Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale, in vigore dal 1°
+mag. 2004 (RU 2004 1985; FF 2002 5413).
 Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885). Nuovo testo
 giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.1).
+in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885). Abrogato
 dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885). Nuovo testo
+giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
 13
 
 952.0
 
 Credito
-
-Art. 23quinquies 85
-1 La revoca, da parte della FINMA, dell’autorizzazione d’esercizio a una banca
-
-determina lo scioglimento delle persone giuridiche e delle società in nome collettivo
-e in accomandita e la radiazione dal registro di commercio delle ditte individuali. La
-FINMA designa il liquidatore e ne sorveglia l’attività.
-2 Sono fatte salve le misure di cui al capo undicesimo.
 
 Art. 23sexies 86
 Art. 23septies 87
@@ -817,43 +820,6 @@ cedura amministrativa.
 Art. 23octies 89
 Art. 2490
 1 …91
-
-85
-
-86
-
-87
-
-88
-89
-
-90
-91
-
-14
-
-Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885). Nuovo testo
-giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.1).
-Introdotto dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609). Abrogato dal
-n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto
-dal 1° gen. 2009 (RS 956.1).
-Introdotto dal n. I della LF del 22 apr. 1999 (RU 1999 2405; FF 1998 3007). Nuovo testo
-giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.1).
-RS 172.021
-Introdotto dal n. I della LF del 3 ott. 2003 (RU 2004 2767; FF 2002 7175). Abrogato dal
-n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto
-dal 1° gen. 2009 (RS 956.1).
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
-
-Legge sulle banche
-
-952.0
-
 2 Nelle procedure previste nei capi undicesimo e dodicesimo della presente legge
 
 i creditori e i proprietari di una banca possono interporre ricorso solo contro
@@ -864,6 +830,46 @@ dell’11 aprile 188992 sulla esecuzione e sul fallimento (LEF).93
 
 ricorsi ai sensi del capoverso 2 non hanno effetto sospensivo. Il giudice
 dell’istruzione può, su domanda, accordare l’effetto sospensivo.94
+
+86
+
+87
+
+88
+89
+
+90
+91
+92
+93
+94
+
+14
+
+Introdotto dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609). Abrogato dal
+n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto
+dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Introdotto dal n. I della LF del 22 apr. 1999 (RU 1999 2405; FF 1998 3007). Nuovo testo
+giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+RS 172.021
+Introdotto dal n. I della LF del 3 ott. 2003 (RU 2004 2767; FF 2002 7175). Abrogato dal
+n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto
+dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+RS 281.1
+Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004 (RU 2004 2767
+2776; FF 2002 7175).
+Introdotto dal n. I 16 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi
+alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109).
+
+Legge sulle banche
+
+952.0
 
 Capo undicesimo:95 Misure in caso di rischio d’insolvenza
 Art. 25
@@ -904,37 +910,6 @@ a.
 impartire istruzioni agli organi della banca;
 
 b.100 designare un incaricato dell’inchiesta;
-92
-93
-
-RS 281.1
-Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767 2776; FF 2002 7175).
-94
-Introdotto dal n. I 16 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
-disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
-federale (RU 2006 5599; FF 2006 7109).
-95
-Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767 2776; FF 2002 7175).
-96
-RS 281.1
-97
-RS 220
-98
-Ora: art. 728c cpv. 3.
-99
-Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-100 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-
-15
-
-952.0
-
-Credito
-
 c.
 
 privare gli organi della facoltà di rappresentanza o revocarli;
@@ -963,6 +938,29 @@ concedere una moratoria e una proroga delle scadenze, tranne che per i crediti c
 2 La FINMA provvede a una pubblicazione adeguata delle misure se è necessario per
 
 attuarle o per proteggere terzi.
+
+95
+
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767; FF 2002 7175).
+96
+RS 281.1
+97
+RS 220
+98
+Ora: art. 728c cpv. 3.
+99
+Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+100 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+
+15
+
+952.0
+
+Credito
+
 3 Se la FINMA non decide altrimenti circa il corso degli interessi, una moratoria ha
 
 gli effetti previsti nell’articolo 297 LEF101.
@@ -1000,17 +998,6 @@ Piano di risanamento
 1 L’incaricato del risanamento elabora un piano di risanamento che tuteli al meglio
 
 gli interessi dei creditori e dei proprietari.
-
-101
-
-16
-
-RS 281.1
-
-Legge sulle banche
-
-952.0
-
 2 Se prevede un’ingerenza nei diritti dei creditori o dei proprietari, il piano di risa-
 
 namento viene reso noto dall’incaricato del risanamento ai creditori e proprietari
@@ -1027,7 +1014,20 @@ Se creditori che rappresentano più della metà dell’ammontare complessivo dei
 crediti allibrati che rientrano nella terza classe secondo l’articolo 219 capoverso 4
 LEF102 rifiutano il piano di risanamento entro il termine di notifica delle obiezioni,
 la FINMA ordina la liquidazione conformemente agli articoli 33–37g.
+
+101
+102
+
+16
+
+RS 281.1
+RS 281.1
+
+Legge sulle banche
+
 Art. 31
+
+952.0
 
 Omologazione del piano di risanamento
 
@@ -1072,18 +1072,6 @@ il momento dell’omologazione del piano di risanamento. Se la FINMA ha preceden
 lettere e–h, fa stato il momento dell’emanazione di questa decisione.
 4 Per l’esercizio di pretese fondate sulla responsabilità conformemente all’articolo 39, i capoversi 1 e 2 si applicano per analogia.
 
-102
-103
-
-RS 281.1
-RS 281.1
-
-17
-
-952.0
-
-Credito
-
 Capo dodicesimo:104
 Liquidazione di banche insolventi (fallimento di banche)
 Art. 33
@@ -1100,7 +1088,19 @@ richiesta le fanno rapporto.
 3 I liquidatori informano i creditori almeno una volta l’anno sullo stato della proce-
 
 dura.
+103
+104
+
+RS 281.1
+Originario avanti art. 29. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal
+1° lug. 2004 (RU 2004 2767; FF 2002 7175).
+
+17
+
+952.0
 Art. 34
+
+Credito
 
 Effetti e svolgimento
 
@@ -1135,19 +1135,6 @@ Impegni assunti con le misure di protezione
 Gli impegni che la banca ha legittimamente assunto per la durata delle misure di cui
 all’articolo 26 capoverso 1 lettere e–h sono soddisfatti, in caso di liquidazione, prima
 di tutti gli altri.
-
-104
-
-Originario avanti art. 29. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal
-1° lug. 2004 (RU 2004 2767 2776; FF 2002 7175).
-105 RS 281.1
-
-18
-
-Legge sulle banche
-
-952.0
-
 Art. 37a106
 Art. 37abis 107 Pagamento immediato
 1 I depositi ai sensi dell’articolo 37b capoverso 1bis vengono pagati immediatamente,
@@ -1159,7 +1146,25 @@ di vigilanza sui mercati finanziari (FINMA) fissa nei singoli casi
 l’importo massimo dei depositi pagabili immediatamente. Essa tiene conto
 dell’ordine degli altri creditori secondo l’articolo 219 LEF108.
 
+105
+106
+
+RS 281.1
+Questa disp. è sospesa dal 20 dic. 2008 al 31 dic. 2010 (n. II della mod. del 19 dic. 2008 –
+RU 2009 55; FF 2008 7659). Sospensione prorogata fino al 31 dic. 2012 (RU 2010 6405;
+FF 2010 3513).
+107 Introdotto dal n. I della LF del 19 dic. 2008 (Rafforzamento della protezione dei
+depositanti), in vigore dal 20 dic. 2008 con effetto sino al 31 dic. 2010 (RU 2009 55;
+FF 2008 7659). Prorogata fino al 31 dic. 2012 (RU 2010 6405; FF 2010 3513).
+108 RS 281.1
+
+18
+
+Legge sulle banche
+
 Art. 37b
+
+952.0
 
 Depositi privilegiati
 
@@ -1180,43 +1185,6 @@ passaggio riconosciute come istituti di libero passaggio secondo la legge del
 17 dicembre 1993113 sul libero passaggio sono considerati depositi dei singoli intestatari della previdenza e dei singoli assicurati. Essi sono privilegiati sino all’importo
 massimo fissato nel capoverso 1bis, indipendentemente dagli altri depositi dei singoli
 intestatari della previdenza e dei singoli assicurati.114
-
-106
-107
-
-108
-109
-110
-111
-
-112
-113
-114
-
-Questa disposizione è sospesa dal 20 dic. 2008 al 31 dic. 2010 (n. II della mod.
-del 19 dic. 2008 – RU 2009 55; FF 2008 7659).
-Introdotto dal n. I della LF del 19 dic. 2008 (Rafforzamento della protezione dei
-depositanti), in vigore dal 20 dic. 2008 con effetto sino al 31 dic. 2010 (RU 2009 55;
-FF 2008 7659).
-RS 281.1
-Questa disposizione è sospesa dal 20 dic. 2008 al 31 dic. 2010 (n. II della mod. del
-19 dic. 2008 – RU 2009 55; FF 2008 7659).
-RS 281.1
-Introdotto dal n. I della LF del 19 dic. 2008 (Rafforzamento della protezione dei
-depositanti), in vigore dal 20 dic. 2008 con effetto sino al 31 dic. 2010 (RU 2009 55;
-FF 2008 7659).
-RS 831.40
-RS 831.42
-Introdotto dal n. I della LF del 19 dic. 2008 (Rafforzamento della protezione dei
-depositanti), in vigore dal 20 dic. 2008 con effetto sino al 31 dic. 2010 (RU 2009 55;
-FF 2008 7659).
-
-19
-
-952.0
-
-Credito
-
 5 Le banche devono detenere costantemente crediti coperti in Svizzera o altri attivi
 
 situati in Svizzera in ragione del 125 per cento dei loro depositi privilegiati. La
@@ -1229,7 +1197,40 @@ Adeguamento alla svalutazione monetaria
 
 Il Consiglio federale può adeguare gli importi di cui agli articoli 37a e 37b alla
 svalutazione monetaria.
+
+109
+
+110
+111
+
+112
+113
+114
+
+115
+
+Questa disp. è sospesa dal 20 dic. 2008 al 31 dic. 2010 (n. II della mod. del 19 dic. 2008 –
+RU 2009 55; FF 2008 7659). Sospensione prorogata fino al 31 dic. 2012 (RU 2010 6405;
+FF 2010 3513).
+RS 281.1
+Introdotto dal n. I della LF del 19 dic. 2008 (Rafforzamento della protezione dei
+depositanti), in vigore dal 20 dic. 2008 con effetto sino al 31 dic. 2010 (RU 2009 55;
+FF 2008 7659). Prorogata fino al 31 dic. 2012 (RU 2010 6405; FF 2010 3513).
+RS 831.40
+RS 831.42
+Introdotto dal n. I della LF del 19 dic. 2008 (Rafforzamento della protezione dei
+depositanti), in vigore dal 20 dic. 2008 con effetto sino al 31 dic. 2010 (RU 2009 55;
+FF 2008 7659). Prorogata fino al 31 dic. 2012 (RU 2010 6405; FF 2010 3513).
+Introdotto dal n. I della LF del 19 dic. 2008 (Rafforzamento della protezione dei
+depositanti), in vigore dal 20 dic. 2008 con effetto sino al 31 dic. 2010 (RU 2009 55;
+FF 2008 7659). Prorogata fino al 31 dic. 2012 (RU 2010 6405; FF 2010 3513).
+
+19
+
+952.0
 Art. 37d116
+
+Credito
 
 Separazione di valori depositati
 
@@ -1267,22 +1268,6 @@ di liquidazione e di risanamento pronunciati all’estero nei confronti di banch
 2 La FINMA può riconoscere anche decreti di fallimento e misure che sono stati
 
 pronunciati nello Stato in cui la banca ha la sua sede effettiva.
-
-115
-
-Introdotto dal n. I della LF del 19 dic. 2008 (Rafforzamento della protezione dei
-depositanti), in vigore dal 20 dic. 2008 con effetto sino al 31 dic. 2010 (RU 2009 55;
-FF 2008 7659).
-116 Nuovo testo giusta il n. 5 dell'all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal
-1° gen. 2010 (RS 957.1)
-117 RS 957.1
-
-20
-
-Legge sulle banche
-
-952.0
-
 3 Nella graduatoria possono essere menzionati anche creditori privilegiati con domi-
 
 cilio all’estero.
@@ -1290,6 +1275,19 @@ cilio all’estero.
 
 il rimanente si applicano gli articoli 166–175 della legge federale del
 18 dicembre 1987118 sul diritto internazionale privato.
+
+116
+
+Nuovo testo giusta il n. 5 dell'all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal
+1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+117 RS 957.1
+118 RS 291
+
+20
+
+Legge sulle banche
+
+952.0
 
 Capo tredicesimo:119 Garanzia dei depositi
 Art. 37h
@@ -1307,8 +1305,7 @@ depositi sono obbligate ad aderire a tal fine all’autodisciplina delle banche.
 a.
 
 assicura il pagamento dei depositi garantiti entro tre mesi dall’avvio delle
-misure di cui all’articolo 26 capoverso 1 lettere e–h o della procedura di
-liquidazione di cui agli articoli 33–37g.;
+misure di cui all’articolo 26 capoverso 1 lettere e–h o della procedura di liquidazione di cui agli articoli 33–37g.;
 
 b.
 
@@ -1328,40 +1325,41 @@ particolari circostanze lo esigono.
 
 federale disciplina la garanzia dei depositi in un’ordinanza. Stabilisce in particolare
 il responsabile della garanzia dei depositi e fissa i contributi delle banche.
+Art. 37i
 
-118
+Cessione legale
+
+I responsabili della garanzia di cui all’articolo 37h, stabiliti nell’ambito dell’autodisciplina, subentrano nei diritti dei depositanti per l’ammontare dei loro pagamenti.
+
 119
 120
+
 121
 
 122
+
 123
 
-RS 291
-Originario avanti art. 36. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal
-1° lug. 2004 (RU 2004 2767 2776; FF 2002 7175).
-Questa disposizione è sospesa dal 20 dic. 2008 al 31 dic. 2010 (n. II della mod. del
-19 dic. 2008 – RU 2009 55; FF 2008 7659).
+Originario avanti art. 36. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore
+dal 1° lug. 2004 (RU 2004 2767; FF 2002 7175).
+Questa disp. è sospesa dal 20 dic. 2008 al 31 dic. 2010 (n. II della mod. del 19 dic. 2008 –
+RU 2009 55; FF 2008 7659). Sospensione prorogata fino al 31 dic. 2012 (RU 2010 6405;
+FF 2010 3513).
 Introdotto dal n. I della LF del 19 dic. 2008 (Rafforzamento della protezione dei
 depositanti), in vigore dal 20 dic. 2008 con effetto sino al 31 dic. 2010 (RU 2009 55;
-FF 2008 7659).
-Questa disposizione è sospesa dal 20 dic. 2008 al 31 dic. 2010 (n. II della mod. del
-19 dic. 2008 – RU 2009 55; FF 2008 7659).
+FF 2008 7659). Prorogata fino al 31 dic. 2012 (RU 2010 6405; FF 2010 3513).
+Questa disp. è sospesa dal 20 dic. 2008 al 31 dic. 2010 (n. II della mod. del 19 dic. 2008 –
+RU 2009 55; FF 2008 7659). Sospensione prorogata fino al 31 dic. 2012 (RU 2010 6405;
+FF 2010 3513).
 Introdotta dal n. I della LF del 19 dic. 2008 (Rafforzamento della protezione dei
 depositanti), in vigore dal 20 dic. 2008 con effetto sino al 31 dic. 2010 (RU 2009 55;
-FF 2008 7659).
+FF 2008 7659). Prorogata fino al 31 dic. 2012 (RU 2010 6405; FF 2010 3513).
 
 21
 
 952.0
 
 Credito
-
-Art. 37i
-
-Cessione legale
-
-I responsabili della garanzia di cui all’articolo 37h, stabiliti nell’ambito dell’autodisciplina, subentrano nei diritti dei depositanti per l’ammontare dei loro pagamenti.
 
 Capo quattordicesimo: Responsabilità e disposizioni penali124
 Art. 38125
@@ -1380,6 +1378,22 @@ Art. 46132
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
 que, intenzionalmente:
+a.
+
+accetta indebitamente depositi del pubblico o depositi a risparmio;
+
+b.
+
+non tiene regolarmente i libri o non conserva conformemente alle prescrizioni i libri e i documenti giustificativi;
+
+c.
+
+non allestisce e non pubblica il conto annuale o il bilancio intermedio conformemente all’articolo 6.
+
+2 Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
+3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la pena
+
+pecuniaria è di almeno 45 aliquote giornaliere.
 
 124
 
@@ -1394,44 +1408,28 @@ que, intenzionalmente:
 
 22
 
-a.
-
-accetta indebitamente depositi del pubblico o depositi a risparmio;
-
-b.
-
-non tiene regolarmente i libri o non conserva conformemente alle prescrizioni i libri e i documenti giustificativi;
-
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
 la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
+della LF del 13. dic. 2002 (RU 2006 3459: FF 1999 1669).
 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 RS 220
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767 2776; FF 2002 7175).
+(RU 2004 2767; FF 2002 7175).
 Nuova espressione giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
-mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 RS 220
 Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
-Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2004
-(RU 2004 2767 2776; FF 2002 7175).
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2004 (RU 2004 2767;
+FF 2002 7175).
 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
 Legge sulle banche
 
-c.
-
 952.0
 
-non allestisce e non pubblica il conto annuale o il bilancio intermedio conformemente all’articolo 6.
-
-2 Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
-3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la pena
-
-pecuniaria è di almeno 45 aliquote giornaliere.
 Art. 47133
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
@@ -1478,15 +1476,20 @@ c.
 pubblicizza l’accettazione di depositi del pubblico e di depositi a risparmio
 senza disporre dell’autorizzazione legale necessaria.
 
+2 Chi ha agito per negligenza è punito con la multa sino a 150 000 franchi.
+3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la multa
+
+è di almeno 10 000 franchi.
+
 133
 
 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 134 RS 311.0
 135 Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 136 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
 23
 
@@ -1494,10 +1497,6 @@ finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 
 Credito
 
-2 Chi ha agito per negligenza è punito con la multa sino a 150 000 franchi.
-3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la multa
-
-è di almeno 10 000 franchi.
 Art. 50137
 Art. 50bis 138
 Art. 51139
@@ -1534,18 +1533,18 @@ articoli 15 e 16.
 24
 
 Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
-Introdotto dal n. 22 dell’all. al DPA (RS 313.0). Abrogato dal n. 15 dell’all. alla LF del
-22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009
-(RS 956.1).
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Introdotto dal n. 22 dell’all. al DPA (RU 1974 1857; FF 1971 I 727). Abrogato dal n. 15
+dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto dal 1°
+gen. 2009 ((RU 2008 5207 5205; FF 2006 2625).
 Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
+con effetto dal 1° gen. 2009 ((RU 2008 5207 5205; FF 2006 2625).
 Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885). Abrogato
-dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
+dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Disp. trans. priva d’oggetto.
 Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227 1307; FF 1991 III 1).
+(RU 1995 1227; FF 1991 III 1).
 RS 210
 
 Legge sulle banche
@@ -1595,7 +1594,7 @@ DCF del 26 feb. 1935 (RU 51 151).
 RU 1971 809; FF 1970 I 885
 Questa legge è entrata in vigore il 1° luglio 1971 (art. 1 del DCF del 24 giu. 1971 –
 RU 1971 825).
-149 Questa disposizione è abrogata.
+149 Questa disp. è abrogata.
 150 RU 1995 246; FF 1993 I 609
 
 25
@@ -1611,12 +1610,10 @@ sono rivolte al pubblico per raccogliere depositi di capitali, sono dispensate d
 richiedere una nuova autorizzazione per l’esercizio di un’attività bancaria. Esse
 devono soddisfare le disposizioni di cui agli articoli 4bis e 4ter entro un anno
 dall’entrata in vigore della legge.
-3 Entro
+3 Entro un anno dall’entrata in vigore della presente modificazione, le banche devo-
 
-un anno dall’entrata in vigore della presente modificazione, le banche
-devono soddisfare le disposizioni dell’articolo 3 capoverso 2 lettere cbis e d e
-dell’articolo 4 capoverso 2bis.
-
+no soddisfare le disposizioni dell’articolo 3 capoverso 2 lettere cbis e d e dell’articolo
+4 capoverso 2bis.
 4 Entro tre anni dall’entrata in vigore della presente modificazione, i Cantoni devono
 
 garantire l’osservanza delle disposizioni dell’articolo 3a151 capoverso 1 e
@@ -1657,7 +1654,7 @@ riduca la sua partecipazione.
 
 26
 
-Oggi, questo articolo ha un nuovo testo.
+Oggi, questo art. ha un nuovo testo.
 RU 1999 2405; FF 1998 3007
 
 Legge sulle banche
