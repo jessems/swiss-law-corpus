@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.122"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/105070/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/105073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20101"
 format: "pdf"
 ---
@@ -371,10 +371,7 @@ Droit applicable
 ainsi que le transport en Suisse ou par la Suisse de tous les cadavres en provenance de l'étranger ou à
 
 destination de l'étranger sont soumis aux dispositions de l'ordonnance fédérale y relative.
-2 Les textes législatifs bernois sur les inhumations, la crémation ainsi que sur les entreprises de pompes
-
-funèbres et les veilleuses de morts sont applicables en complément, pour autant qu'ils ne soient pas
-contraires à l'ordonnance fédérale.
+2 ... [Abrogé le 27. 10. 2010]
 3 L'Office du médecin cantonal [Teneur du 10. 3. 1993] peut déclarer applicables les dispositions de
 
 l'ordonnance fédérale pour des maladies autres que celles prévues par ladite ordonnance.
@@ -429,7 +426,6 @@ Art. 42
 Ecoles, foyers
 Les mesures prises dans les écoles et les foyers à l'égard d'enfants et d'adolescents sont exécutées
 conformément aux dispositions de l'ordonnance cantonale concernant le service médical scolaire [RSB
-
 430.4].
 
 Art. 43
@@ -487,8 +483,8 @@ Les décisions de l'Office du médecin cantonal [Teneur du 10. 3. 1993] concerna
 l'objet d'un recours devant le président de la Cour de droit administratif ou de la Cour des affaires de
 langue française du Tribunal administratif.
 Art. 50
-
 ... [Abrogé le 29. 10. 2008]
+
 VI. Dispositions finales
 Art. 51
 Modification de textes législatifs
@@ -528,8 +524,10 @@ ROB 97–95; en vigueur dès le 1. 1. 1998
 25.10.2006 O
 ROB 06–116; en vigueur dès le 1. 1. 2007
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
 14.10.2009 O
-ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
 en vigueur dès le 1. 1. 2010
+27.10.2010 O
+ROB 10–97 (art. 8); O sur les enterrements et les incinérations (OEIn); en vigueur dès le 1. 1. 2011
