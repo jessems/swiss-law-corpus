@@ -3,13 +3,14 @@ jurisdiction: "NW"
 number: "825.1"
 title: "Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/63843/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12197"
 format: "pdf"
 ---
 
-825.1 Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht
+825.1 Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht (EG
+BGBB) 9
 vom 23. Oktober 1994 1
 Die Landsgemeinde,
 gestützt auf Art. 31 und 52 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 4. Oktober 1991 über das
@@ -23,7 +24,7 @@ Der Kanton fördert die Bestrebungen des Bundes zur Erhaltung einer leistungsfä
 Bundesgesetzgebung über das bäuerliche Bodenrecht und trifft die zur Durchführung notwendigen Massnahmen.
 Art. 2
 
-... 7
+… 7
 
 Art. 3
 
@@ -49,11 +50,11 @@ Art. 3b
 
 2. Pflicht des Grundbuchamts 8
 
-Das Grundbuchamt darf bei Betriebsübergaben die Eintragung der Übertragung von Grundstücken, die ein
-landwirtschaftliches Gewerbe bilden, im Grundbuch erst vornehmen, wenn der Nachweis erbracht ist, dass die zum
-Gewerbe gehörenden Alptitel auf die Erwerberin beziehungsweise den Erwerber übertragen worden sind oder wenn in
-Bezug auf alle oder einzelne Alptitel eine Ausnahmebewilligung der zuständigen Direktion gemäss Art. 60 BGBB 2
-vorliegt.
+Das Grundbuchamt darf bei Betriebsübergaben die Eintragung der
+Übertragung von Grundstücken, die ein landwirtschaftliches Gewerbe bilden, im Grundbuch erst vornehmen, wenn der
+Nachweis erbracht ist, dass die zum Gewerbe gehörenden Alptitel auf die Erwerberin beziehungsweise den Erwerber
+übertragen worden sind oder wenn in Bezug auf alle oder einzelne Alptitel eine Ausnahmebewilligung der zuständigen
+Direktion gemäss Art. 60 BGBB 2 vorliegt.
 Art. 3c
 
 3. Kontrolle 8
@@ -83,7 +84,6 @@ Art. 5
 2. Hüttenrechte
 
 Alpgenossenschaften beziehungsweise Korporationen besitzen ein Vorkaufsrecht an Hüttenrechten, wenn sich das
-
 durch das Hüttenrecht belastete Grundstück in ihrem Eigentum befindet (Art. 56 Buchstabe c BGBB 2 ).
 Art. 6
 
@@ -93,9 +93,9 @@ Kantonsgericht 7
 
 Betriebsinventars und nichtlandwirtschaftlichen Nebengewerbes gemäss Art. 11 ff. BGBB 2 , wenn sich die Berechtigten
 nicht einigen können.
-2 Das Verfahren und die Rechtsmittel richten sich nach den Bestimmungen des Gerichtsgesetzes 3 und der
+2 Das Verfahren und die Rechtsmittel richten sich nach den Bestimmungen der Schweizerischen Zivilprozessordnung
 
-Zivilprozessordnung 4 .
+(ZPO 10 ). 9
 Beschwerde 7
 
 Art. 6a
@@ -116,7 +116,7 @@ Art. 7
 
 Änderung bisherigen Rechtes
 
-Das Einführungsgesetz zum Zivilgesetzbuch 5 vom 24. April 1988 lautet neu: ...
+Das Einführungsgesetz zum Zivilgesetzbuch 5 vom 24. April 1988 lautet neu: …
 Übergangsbestimmungen zur Änderung vom 24. Oktober 2001 7
 
 Art. 7a
@@ -140,8 +140,8 @@ Rechtskraft
 Landsgemeinde in Kraft.
 2 Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Einführungsgesetz vom
-
 27. April 1952 zum Bundesgesetz über die Erhaltung des bäuerlichen Grundbesitzes 6 .
+
 Endnoten
 1
 
@@ -169,9 +169,17 @@ A 1952, 345
 
 7
 
-Fassung gemäss Landratsbeschluss vom 24. Oktober 2001, A 2001, 1459, A 2002, 6; in Kraft seit 1. Januar 2002 ; vom
+Fassung gemäss Landratsbeschluss vom 24. Oktober 2001, A 2001, 1459, A 2002, 6; in Kraft seit 1. Januar 2002; vom
 Bund genehmigt am 28. Januar 2002
 
 8
 
 Fassung gemäss Landratsbeschluss vom 10. Mai 2006, A 2006, 781, 1217; in Kraft seit 1. August 2006
+
+9
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+10
+
+SR 272
