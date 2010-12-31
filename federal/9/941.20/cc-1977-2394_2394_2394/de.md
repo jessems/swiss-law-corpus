@@ -4,8 +4,8 @@ sr: "941.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2394_2394_2394"
 title: "Bundesgesetz vom 9. Juni 1977 über das Messwesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2394_2394_2394/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2394_2394_2394-20070101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2394_2394_2394/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2394_2394_2394-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz
 
 941.20
 
-vom 9. Juni 1977 (Stand am 1. Januar 2007)
+vom 9. Juni 1977 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2 und 40 der Bundesverfassung1,
@@ -64,26 +64,27 @@ c.
 
 die ausserhalb des SI stehenden Einheiten nach Artikel 5;
 
-RO 1977 2394
+d.
+
+die dezimalen Vielfachen und Teile der SI-Einheiten nach Artikel 6.
+
+AS 1977 2394
 1
 [BS 1 3]
 2
 BBl 1976 I 345
 3
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
+(AS 1993 3149; BBl 1993 I 805).
 4
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
+(AS 1993 3149; BBl 1993 I 805).
 
 1
 
 941.20
-d.
 
 Handel
-
-die dezimalen Vielfachen und Teile der SI-Einheiten nach Artikel 6.
 
 2 Der Bundesrat ordnet die Einzelheiten in der Einheiten-Verordnung vom 23. No-
 
@@ -156,6 +157,7 @@ Pflicht zur Verwendung der gesetzlichen Einheiten
 1 Für die Einteilung und für zusätzliche Angaben auf Messmitteln, die der Bundesrat
 
 nach Artikel 9 Absatz 1 bestimmt, sind die gesetzlichen Einheiten zu verwenden.
+2 Physikalische Grössen sind in gesetzlichen Einheiten anzugeben:
 
 5
 6
@@ -167,9 +169,7 @@ SR 0.941.291
 
 941.20
 
-Messwesen – BG
-
-2 Physikalische Grössen sind in gesetzlichen Einheiten anzugeben:
+Messwesen. BG
 
 a.
 
@@ -231,17 +231,21 @@ betreffen.
 2 Das vom Bundesrat bezeichnete Departement ordnet die Zulassungsbedingungen
 
 und, soweit erforderlich, die Bauart.
+3 Wer Messmittel verwendet, hat sich zu vergewissern, dass im Rahmen der Vor-
+
+schriften die Zulassung erteilt ist, die Konformitätsnachweise erbracht sind oder die
+Eichung fristgemäss erfolgt ist.
 
 7
 8
 9
 
 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
+(AS 1993 3149; BBl 1993 I 805).
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
+(AS 1993 3149; BBl 1993 I 805).
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
+(AS 1993 3149; BBl 1993 I 805).
 
 3
 
@@ -249,10 +253,6 @@ Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
 
 Handel
 
-3 Wer Messmittel verwendet, hat sich zu vergewissern, dass im Rahmen der Vor-
-
-schriften die Zulassung erteilt ist, die Konformitätsnachweise erbracht sind oder die
-Eichung fristgemäss erfolgt ist.
 4 Wer Mess- oder Prüfverfahren anwendet, hat sich zu vergewissern, dass im Rah-
 
 men der Vorschriften die Zulassung erteilt oder der Konformitätsnachweis erbracht
@@ -290,21 +290,6 @@ anbietet, ist verpflichtet Mengen und Preise zu nennen und deren Vergleichbarkei
 durch die Grundpreisangabe zu gewährleisten. Der Bundesrat kann Normen festsetzen, deren Einhaltung von der Pflicht zur Grundpreisangabe befreit. Letztverbraucher sind alle natürlichen oder juristischen Personen, die Güter zu ihrem persönlichen Gebrauch erwerben. Nicht als Letztverbraucher gelten Personen, die Waren
 gewerbsmässig erwerben, um sie zu bearbeiten, zu verarbeiten oder an Dritte weiterzuverkaufen.
 4 Verpackungen dürfen nicht über die Menge ihres Inhalts täuschen.11
-
-10
-11
-
-4
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
-
-941.20
-
-Messwesen – BG
-
 5 Der Bundesrat regelt die Einzelheiten. Er kann Füllmengenvorschriften und Ver-
 
 packungsnormen aufstellen, darf jedoch auf diesem Weg nicht in die Preisbildung
@@ -312,6 +297,20 @@ eingreifen.
 6 Der Bundesrat kann in besonderen Fällen Ausnahmen von der Angabepflicht ver-
 
 fügen.
+
+10
+11
+
+4
+
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3149; BBl 1993 I 805).
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3149; BBl 1993 I 805).
+
+941.20
+
+Messwesen. BG
 
 Fünftes Kapitel:
 Forschungs- und Entwicklungsarbeiten auf dem Gebiet des Messwesens
@@ -354,18 +353,25 @@ Vorschriften des Bundesrates
 Der Bundesrat regelt, nach Anhören der Kantone, deren wesentliche Aufgaben und
 Befugnisse.
 
-5
-
-941.20
-
-Handel
-
 2. Abschnitt: Bund
 Art. 16
 
 Vollzugsorgane
 
 1 Der Vollzug dieses Gesetzes obliegt dem Bundesamt für Metrologie (METAS)12.
+
+12
+
+Die Bezeichnung der Verwaltungseinheit und ihre Abkürzung wurden in Anwendung von
+Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+5
+
+941.20
+
+Handel
+
 2 Der Bundesrat kann für Aufgaben auf dem Gebiet des Messwesens, welche die
 
 Kantone nicht vollziehen, Stellen schaffen oder Institutionen beiziehen; er regelt
@@ -404,38 +410,61 @@ Es führt Beratungen und Expertisen durch;
 
 h.
 
-Es führt im Rahmen seiner Möglichkeiten gegen Entschädigung Arbeiten für
-Dritte durch. Für Arbeiten grösseren Umfangs ist die Zustimmung des
-zuständigen Departements notwendig.
+…16
+
+Art. 17a17
+
+Gewerbliche Leistungen
+
+1 Das METAS kann Dritten gewerbliche Leistungen erbringen, wenn diese Leistun-
+
+gen:
+a.
+
+mit den Hauptaufgaben in einem engen Zusammenhang stehen;
+
+b.
+
+die Erfüllung der Hauptaufgaben nicht beeinträchtigen; und
+
+c.
+
+keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
+
+2 Gewerbliche Leistungen sind auf der Grundlage einer Kosten- und Leistungsrech-
+
+nung zu mindestens kostendeckenden Preisen zu erbringen. Das Eidgenössische
+Justiz- und Polizeidepartement kann für bestimmte Leistungen Ausnahmen zulassen,
+wenn dadurch die Privatwirtschaft nicht konkurrenziert wird.
+
+13
+14
+15
+16
+17
+
+6
+
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3149; BBl 1993 I 805).
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3149; BBl 1993 I 805).
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3149; BBl 1993 I 805).
+Aufgehoben durch Anhang Ziff. 6 des BG vom 18. Juni 2010, mit Wirkung seit 1. Jan.
+2011 (AS 2010 5003; BBl 2009 7207).
+Eingefügt durch Anhang Ziff. 6 des BGvom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5003; BBl 2009 7207).
+
+941.20
+
+Messwesen. BG
 
 Art. 18
 
 Eidgenössische Kommission für das Messwesen
 
 1 Der Bundesrat bestellt eine Fachkommission von höchstens sieben Mitgliedern.
-
-12
-
-13
-14
-15
-
-6
-
-Die Bezeichnung der Verwaltungseinheit und ihre Abkürzung wurde in Anwendung von
-Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
-
-Messwesen – BG
-
-941.20
-
 2 Die Kommission hat im Besonderen folgende Aufgaben:
 
 a.
@@ -464,17 +493,17 @@ Zutritt zu den überwachten Objekten zu gewähren.
 2 Der Bundesrat kann Messmittel, die den gesetzlichen Anforderungen nicht entspre-
 
 chen, aus dem Verkehr ziehen lassen oder ihr Inverkehrbringen oder ihre Verwendung untersagen oder einschränken. Ebenso kann er die Anwendung von Mess- und
-Prüfverfahren untersagen, die den gesetzlichen Anforderungen nicht entsprechen.16
+Prüfverfahren untersagen, die den gesetzlichen Anforderungen nicht entsprechen.18
 
 4. Abschnitt: Gebühren
 Art. 20
 Der Bundesrat erlässt die Gebührentarife der Eichämter, Prüfstellen und beigezogenen Institutionen sowie die Vorschriften, nach denen das METAS seine Gebühren
 bestimmt oder das Entgelt für die im Auftrage Dritter verrichteten Arbeiten errechnet.
 
-16
+18
 
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
+(AS 1993 3149; BBl 1993 I 805).
 
 7
 
@@ -482,15 +511,15 @@ Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
 
 Handel
 
-Siebtes Kapitel: Strafbestimmungen17
-Art. 2118
+Siebtes Kapitel: Strafbestimmungen
+Art. 2119
 
 Unerlaubte Messmittel, Mess- und Prüfverfahren
 
 Wer geeichte Messmittel fälscht,
 wer vorsätzlich oder fahrlässig Messmittel benützt oder Mess- und Prüfverfahren
 anwendet, welche die vorgeschriebenen Anforderungen nicht erfüllen,
-wird, sofern kein schwererer Straftatbestand erfüllt ist, mit Busse bestraft.19
+wird, sofern kein schwererer Straftatbestand erfüllt ist, mit Busse bestraft.20
 Art. 22
 
 Missachtung der Vorschriften über Mengen- und Preisangaben
@@ -499,7 +528,7 @@ Wer vorsätzlich oder fahrlässig falsche Mengenangaben macht,
 wer die nach Artikel 11 vorgeschriebenen Angaben von Mengen und Preisen unterlässt oder
 wer vorverpackte Güter, die den Füllmengenvorschriften nicht entsprechen, in Verkehr bringt,
 wird, sofern kein schwererer Straftatbestand erfüllt ist, mit Busse bis zu 20 000
-Franken bestraft.20
+Franken bestraft.21
 Art. 23
 
 Widerhandlungen im Geschäftsbetrieb
@@ -517,34 +546,27 @@ des Untergebenen, Beauftragten oder Vertreters abzuwenden oder in ihren Wirkunge
 sche Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, so wird Absatz 2 auf die schuldigen Organe,
 Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich leitenden Personen
 oder Liquidatoren angewendet.
-
-17
-
-18
-19
-20
-
-8
-
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3149 3151; BBl 1993 I 805).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-
-941.20
-
-Messwesen – BG
-
 Art. 24
 
 Zuständigkeit
 
 Die Strafverfolgung ist Sache der Kantone.
+19
+20
+21
+
+8
+
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3149; BBl 1993 I 805).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+
+941.20
+
+Messwesen. BG
 
 Achtes Kapitel: Rechtsmittel
 Art. 25
@@ -561,7 +583,7 @@ Tatsachen und Beweismittel anzugeben.
 
 scheid legt es die Einsprache der Eidgenössischen Kommission für Messwesen zur
 technischen Begutachtung vor.
-Art. 2621
+Art. 2622
 
 Neuntes Kapitel: Schlussbestimmungen
 Art. 27
@@ -573,44 +595,42 @@ Art. 28
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 24. Juni 190922 über Mass und Gewicht wird aufgehoben.
+Das Bundesgesetz vom 24. Juni 190923 über Mass und Gewicht wird aufgehoben.
 Art. 29
 
 Übergangsbestimmungen
 
 1 Der Bundesrat setzt angemessene Fristen fest, während denen die Anwendung ein-
 
-zelner in den Artikeln 4–14 des Bundesgesetzes vom 24. Juni 190923 über Mass und
+zelner in den Artikeln 4–14 des Bundesgesetzes vom 24. Juni 190924 über Mass und
 Gewicht aufgeführter sowie weiterer gebräuchlicher Einheiten noch zulässig ist.
 2 Der Gebrauch geeichter Messmittel nach Artikel 25 desselben Gesetzes ist bis zum
 
 Ablauf der in den entsprechenden Verordnungen festgesetzten Fristen gestattet.
-
-21
-22
-23
-
-Aufgehoben durch Anhang Ziff. 134 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-[BS 10 3; AS 1949 II 1531, 1958 587]
-[BS 10 3; AS 1949 II 1531, 1958 587]
-
-9
-
-941.20
 Art. 30
-
-Handel
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 197824
+Datum des Inkrafttretens: 1. Januar 197825
 
+22
+23
 24
+25
+
+Aufgehoben durch Anhang Ziff. 134 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[BS 10 3; AS 1949 II 1531, 1958 587]
+[BS 10 3; AS 1949 II 1531, 1958 587]
+BRB vom 23. Nov. 1977
+
+9
+
+941.20
 
 10
 
-BRB vom 23. Nov. 1977 (AS 1977 2404).
+Handel
