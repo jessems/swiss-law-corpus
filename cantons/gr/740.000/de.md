@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.000"
 title: "Kantonales Jagdgesetz"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/42843/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ nicht etwas anderes ergibt.
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 3) Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-1.07.2010
+1.01.2011
 
 1
 
@@ -105,14 +105,13 @@ gesetzt.
 
 2
 
-1.07.2010
+1.01.2011
 
 Jagdgesetz
 
 740.000
 
 Art. 6
-1
 Das Jagdpatent ist persönlich und nicht übertragbar. Es gilt nur für die Geltungsbereich
 darin angegebene Jagd.
 2 1)
@@ -120,6 +119,8 @@ Ein Jagdberechtigter darf gleichzeitig nur eine Jagdart ausüben.
 3
 Das Jagdpatent berechtigt grundsätzlich zur Jagdausübung im ganzen
 Kanton.
+1
+
 Art. 7 2)
 1
 VerweigerungsDie Abgabe des Jagdpatentes wird Personen verweigert, welche:
@@ -155,7 +156,7 @@ Bezugsvoraussetzungen wahrheitsgemäss Auskunft zu erteilen.
 Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP
 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft
 gesetzt.
-1.07.2010
+1.01.2011
 
 3
 
@@ -217,7 +218,7 @@ für Birkhahn und Schneehuhn erst ab 16. Oktober;
 
 4
 
-1.07.2010
+1.01.2011
 
 Jagdgesetz
 
@@ -266,7 +267,7 @@ Die Verwendung von Zielfernrohren ist gestattet.
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 4) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-1.07.2010
+1.01.2011
 
 5
 
@@ -326,14 +327,13 @@ gust 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den
 
 6
 
-1.07.2010
+1.01.2011
 
 Jagdgesetz
 
 740.000
 
 Art. 15
-1
 Bei der Ausübung der Jagd hat sich der Jäger weidgerecht zu verhalten. Weidgerechte
 Jagdausübung
 2
@@ -357,6 +357,8 @@ Gefährdet ein Jäger bei der Jagdausübung die öffentliche Sicherheit,
 können ihm Kantonspolizei, Wildhüter und kantonale Jagdaufseher anlässlich der Feststellung des Sachverhalts das Jagdpatent entziehen. In
 diesem Falle ist innert 24 Stunden Rapport an das Departement zu erstatten, welches über den Fortbestand des vorläufigen Entzugs unverzüglich
 entscheidet.
+1
+
 Art. 16
 Personen ohne Jagdpatent dürfen sich nicht aktiv an der Jagd beteiligen. Begleitpersonen
 Im Widerhandlungsfall machen sich der Patentinhaber und die Begleitperson strafbar.
@@ -368,7 +370,7 @@ a) wo Mensch oder Dritteigentum gefährdet ist;
 b) auf Friedhöfen;
 c) in Gebieten, die aus überwiegend öffentlichem Interesse von der Regierung gesperrt worden sind.
 
-1.07.2010
+1.01.2011
 
 7
 
@@ -422,14 +424,13 @@ Einnahmen aus der Jagd hat mindestens die Aufwendungen des Jagdwesens zu decken.
 
 8
 
-1.07.2010
+1.01.2011
 
 Jagdgesetz
 
 740.000
 
 Art. 21a 1)
-1
 Patentgebühren
 Die Patentgebühr für die Hoch- und Niederjagd beträgt:
 1. Hoch-, Nieder1. 2)Für Schweizer Bürger und für niedergelassene Ausländer, welche und Sonderjagd,
@@ -471,13 +472,14 @@ zu stehen.
 3
 Für die Ausübung der Pass- und Fallenjagd hat der Jäger eine Patentgebühr von höchstens 50 Franken zu entrichten, sofern er im betreffenden
 Jahr kein Hoch-, Steinwild- oder Niederjagdpatent gelöst hat.
+1
 
 1) Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 2) Fassung gemäss RB vom 4. Mai 2010; am 1. Juni 2010 in Kraft getreten
 3) Fassung gemäss RB vom 4. Mai 2010; am 1. Juni 2010 in Kraft getreten
-1.07.2010
+1.01.2011
 
 9
 
@@ -540,7 +542,7 @@ Um den Ansprüchen des Wildes nach Nahrung, Deckung und Schutz zu
 
 10
 
-1.07.2010
+1.01.2011
 
 Jagdgesetz
 
@@ -559,11 +561,12 @@ Das Aussetzen von Wild bedarf einer Bewilligung des zuständigen Depar- Aussetze
 Wild
 tementes. Die Zuständigkeit des Bundes bleibt vorbehalten.
 Art. 26
-1
 Das Halten von Wild bedarf einer Bewilligung der Jagd- und der Tier- Halten von Wild
 schutzbehörden.
 2
 Die Regierung legt die Bedingungen für das Halten von Wild fest.
+1
+
 Art. 27
 1
 Das Wild ist vor Störung zu schützen. Die Regierung erlässt entspre- Schutz vor
@@ -583,7 +586,7 @@ Die kantonalen Wildschutzgebiete werden von der Regierung in der Regel für die 
 2) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-1.07.2010
+1.01.2011
 
 11
 
@@ -639,7 +642,7 @@ gesetzt.
 
 12
 
-1.07.2010
+1.01.2011
 
 Jagdgesetz
 
@@ -689,7 +692,7 @@ organe und fördert jene der Jäger.
 RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 2) SR 922
 3) BR 740.010
-1.07.2010
+1.01.2011
 
 13
 
@@ -751,7 +754,7 @@ gesetzt.
 
 14
 
-1.07.2010
+1.01.2011
 
 Jagdgesetz
 
@@ -761,7 +764,6 @@ Art. 39
 Das zuständige Departement ist ausführendes Organ der Regierung für Departement
 Verwaltung, Aufsicht und Pflege der Jagd.
 Art. 40
-1
 Die Regierung ernennt eine aus sieben bis neun Mitgliedern bestehende Jagdkommission
 Jagdkommission.
 2
@@ -772,6 +774,8 @@ Den interessierten Kreisen steht ein Vorschlagsrecht zu. Die Amtszeit der
 Mitglieder beträgt höchstens 12 Jahre.
 4
 Die Regierung regelt die Aufgaben der Kommission.
+1
+
 Art. 41 1)
 Das zuständige Amt ist die Fachstelle für das Jagdwesen.
 
@@ -803,7 +807,7 @@ Aufsichtsorgane
 3) Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP
 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft
 gesetzt.
-1.07.2010
+1.01.2011
 
 15
 
@@ -822,15 +826,17 @@ Auskunftspflicht
 
 Fallwild
 
-Art. 45
-Wer im Besitze von Wild, Wildtrophäen oder Wildbret ist, solches verkauft oder als Präparator entgegengenommen hat, ist verpflichtet, den zuständigen Behörden wahrheitsgetreu Aufschluss über die Herkunft zu erteilen. Vorbehalten bleibt das Zeugnisverweigerungsrecht gemäss Artikel
-90 StPO 1).
+Art. 45 1)
+Wer im Besitze von Wild, Wildtrophäen oder Wildbret ist, solches
+verkauft oder als Präparator entgegengenommen hat, ist verpflichtet, den
+zuständigen Behörden wahrheitsgetreu Aufschluss über die Herkunft zu
+erteilen. Vorbehalten bleibt das Zeugnisverweigerungsrecht gemäss Strafprozessordnung 2).
 Art. 46
 1
 Fallwild gehört dem Kanton.
 2
 Über die Trophäe kann der Finder verfügen, wenn er das Fallwild ordnungsgemäss einem Wildhüter oder Jagdaufseher gemeldet hat.
-3 2)
+3 3)
 Das zuständige Amt überlässt das Fallwild in begründeten Fällen dem
 Finder.
 
@@ -841,111 +847,54 @@ Rechts
 
 Strafbestimmungen
 
-Art. 47 3)
+Art. 47 4)
 1
 Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder darauf beruhende Erlasse und Verfügungen verstösst, wird mit Busse bis zu 20'000
 Franken bestraft, sofern die Übertretung nicht bereits nach Bundesrecht
 geahndet wird. Versuch und Gehilfenschaft sind strafbar.
-2
-Soweit das Bundesrecht oder dieses Gesetz nichts anderes bestimmt,
-richtet sich das Verfahren nach der kantonalen Strafprozessordnung 4).
-1) BR 350.000
-2) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
+
+1) Fassung gemäss Anhang Ziffer 16 EGzStPO, KA 2010, 2410; am 1. Januar
+
+2011 in Kraft getreten
+2) SR 312.0
+3) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-3) Fassung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004, 607;
+4) Fassung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004, 607;
 GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September 2004
 in Kraft gesetzt
-4) BR 350.00
 
 16
 
-1.07.2010
+1.01.2011
 
 Jagdgesetz
 
 740.000
 
-Art. 47a 1)
-1
-Übertretungen können in einem vereinfachten Verfahren mit Ord- Ordnungsbussennungsbussen geahndet werden, wenn es sich um einfache und klar erfass- verfahren
+2 1)
+Soweit das Bundesrecht oder dieses Gesetz nichts anderes bestimmt,
+richtet sich das Verfahren nach der Strafprozessordnung 2) und der
+kantonalen Einführungsgesetzgebung 3).
+
+Art. 47a 4)
+Übertretungen können im Ordnungsbussenverfahren nach kantonalem Ordnungsbussenverfahren
+Recht geahndet werden.
 1. Grundsatz
-bare Tatbestände handelt. Die Ordnungsbusse darf höchstens 500 Franken
-betragen. Dabei dürfen keine zusätzlichen Kosten erhoben werden.
-2
-Vorleben und persönliche Verhältnisse des Täters werden im Rahmen des
-Ordnungsbussenverfahrens nicht berücksichtigt.
-3
-Bezahlt ein Täter, der nicht in der Schweiz Wohnsitz hat, die Busse nicht
-sofort, so hat er den Betrag zu hinterlegen oder eine andere angemessene
-Sicherheit zu leisten.
-4
-Die Regierung regelt das Nähere in einer Verordnung. Sie erstellt insbesondere eine Liste der Übertretungen, welche durch Ordnungsbussen zu
-ahnden sind, bestimmt den Bussenbetrag, bezeichnet die zur Erhebung
-von Ordnungsbussen ermächtigten Jagdaufsichtsorgane und bestimmt deren Pflichten.
-Art. 47b 2)
+Art.
+
+47b – 47c 5)
+
+Art. 47d 6)
 1
-2. Ausnahmen
-Das Ordnungsbussenverfahren ist ausgeschlossen:
-a. bei Widerhandlungen, durch die der Täter Personen gefährdet, einen
-Jagdunfall oder einen Sachschaden verursacht hat;
-b. bei Widerhandlungen, die nicht von einem ermächtigten Jagdaufsichtsorgan selber beobachtet oder festgestellt wurden;
-c. bei Vergehen gemäss eidgenössischer Jagdgesetzgebung;
-d. wenn dem Täter zusätzlich eine Widerhandlung vorgeworfen wird,
-die nicht in der Bussenliste aufgeführt ist;
-e. wenn der Täter das Ordnungsbussenverfahren ablehnt.
-2
-Erfüllt der Täter durch eine oder mehrere Widerhandlungen mehrere
-Ordnungsbussentatbestände, so werden die Bussen zusammengezählt und
-es wird eine Gesamtbusse auferlegt. Übersteigt die so bemessene Gesamtbusse den Betrag von 500 Franken, wird für alle Übertretungen statt des
-Ordnungsbussenverfahrens das ordentliche Strafverfahren gemäss kantonaler Strafprozessordnung 3) eingeleitet.
-
-1) Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leis-
-
-tungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
-607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
-2004 in Kraft gesetzt
-2) Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
-607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
-2004 in Kraft gesetzt
-3) BR 350.000
-1.07.2010
-
-17
-
-740.000
-
-Jagdgesetz
-Wird das Ordnungsbussenverfahren für eine von mehreren dem Täter
-vorgeworfenen Übertretungen abgelehnt, werden alle Übertretungen im
-ordentlichen Strafverfahren beurteilt.
-3
-
-3. Rechtskraft
-
-4. Register
-
-Nebenstrafe
-
-Art. 47c 1)
-1
-Mit der Bezahlung wird die Busse unter Vorbehalt von Absatz 3 dieser
-Bestimmung rechtskräftig.
-2
-Eine Ordnungsbusse kann auch im ordentlichen Strafverfahren ausgesprochen werden.
-3
-Stellt eine richterliche Behörde auf Veranlassung einer von der Tat betroffenen Person oder des Täters fest, dass Artikel 47b dieses Gesetzes
-missachtet wurde, hebt sie die Ordnungsbusse auf und wendet das ordentliche Strafverfahren an.
-Art. 47d 2)
-1
-Rechtskräftig ausgesprochene Ordnungsbussen sowie die Personalien
+Rechtskräftig ausgesprochene Ordnungsbussen sowie die Personalien 2. Register 7)
 der Täterin oder des Täters können in einem kantonalen Register erfasst
 werden.
 2
 Die Daten sind spätestens fünf Jahre nach deren Eintrag zu löschen.
-Art. 48 3)
+Art. 48 8)
 1
-Die Jagdberechtigung wird vom Richter für mindestens ein Jahr und
+Die Jagdberechtigung wird vom Richter für mindestens ein Jahr und Nebenstrafe
 höchstens zehn Jahre gestützt auf kantonales Recht entzogen, wenn der
 Inhaber der Berechtigung:
 a) als Täter, Anstifter oder Gehilfe vorsätzlich Tiere gequält, Wild liegengelassen oder Wild zum Zwecke der Täuschung verändert hat;
@@ -954,49 +903,61 @@ c) eine schwere vorsätzliche Jagdrechtsübertretung begangen hat.
 2
 Der Entzug der Jagdberechtigung gemäss Absatz 1 dieser Bestimmung
 gilt nur für den Kanton.
+1) Fassung gemäss Anhang Ziffer 16 EGzStPO, KA 2010, 2410; am 1. Januar
 
-1) Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leis-
+2011 in Kraft getreten
+2) SR 312.0
+3) BR 350.100
+4) Fassung gemäss Anhang Ziffer 16 EGzStPO, KA 2010, 2410; am 1. Januar
+
+2011 in Kraft getreten
+5) Aufgehoben gemäss Anhang Ziffer 16 EGzStPO, KA 2010, 2410; am 1. Januar
+
+2011 in Kraft getreten
+6) Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leis-
 
 tungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
-2) Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
-607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
-2004 in Kraft gesetzt
-3) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
+7) Fassung gemäss Anhang Ziffer 16 EGzStPO, KA 2010, 2410; am 1. Januar
+2011 in Kraft getreten
+8) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+1.01.2011
 
-18
+17
 
-1.07.2010
+740.000
 
 Jagdgesetz
 
 Art.
 
-740.000
+Nichtabgabe der
+Abschussliste
+
+Widerrechtlich
+erlegtes Wild
+1. Grundsatz
+
+2. Wertersatz
 
 49 1)
 
 Art. 50 2)
-Die Nichtabgabe oder die verspätete Abgabe der Abschussliste werden Nichtabgabe der
-vom zuständigen Amt nach Massgabe der Bestimmungen über das Straf- Abschussliste
-verfahren vor Verwaltungsbehörden mit Busse bis zu 200 Franken
-geahndet.
+Die Nichtabgabe oder die verspätete Abgabe der Abschussliste werden
+vom zuständigen Amt im Ordnungsbussenverfahren nach kantonalem
+Recht mit Busse bis zu 200 Franken geahndet.
 Art. 51
 1
-Kann widerrechtlich erlegtes Wild nicht verwertet werden, hat der fehl- Widerrechtlich
-Wild
-bare Jäger dem Kanton Wertersatz zu leisten. Der Wertersatz für die erlegtes
-1. Grundsatz
+Kann widerrechtlich erlegtes Wild nicht verwertet werden, hat der fehlbare Jäger dem Kanton Wertersatz zu leisten. Der Wertersatz für die
 einzelnen Wildarten wird von der Regierung festgelegt.
 2 3)
 Der fehlbare Jäger kann verpflichtet werden, das Tier ohne Haupt zu
 dem von der Regierung festgelegten Wildbretpreis zu übernehmen.
 Art. 52 4)
 1
-Kann widerrechtlich erlegtes Wild nicht verwertet werden, hat der fehl- 2. Wertersatz
-bare Jäger dem Kanton Wertersatz zu leisten. Der Wertersatz für die
+Kann widerrechtlich erlegtes Wild nicht verwertet werden, hat der fehlbare Jäger dem Kanton Wertersatz zu leisten. Der Wertersatz für die
 einzelnen Wildarten wird von der Regierung festgelegt.
 2
 Die Strafbehörde, welche die widerrechtliche Erlegung beurteilt, hat
@@ -1009,8 +970,8 @@ gleichzeitig auch über den Wertersatz zu befinden.
 tungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
-2) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
-2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+2) Fassung gemäss Anhang Ziffer 16 EGzStPO, KA 2010, 2410; am 1. Januar
+2011 in Kraft getreten
 3) Einfügung gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
@@ -1020,33 +981,32 @@ in Kraft gesetzt
 5) Aufgehoben gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
-1.07.2010
 
-19
+18
 
-740.000
+1.01.2011
 
 Jagdgesetz
 
 XI.
-Inkraftsetzung,
-Aufhebung bisherigen Rechts
+
+740.000
+
+Schluss- und Übergangsbestimmungen
 
 Art. 53
 1
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. 1)
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Geset- Inkraftsetzung,
+Aufhebung biszes. 1)
+herigen Rechts
 2
 Auf diesen Zeitpunkt werden das Gesetz über die Jagd und den Wildund Vogelschutz im Kanton Graubünden vom 4. November 1962, teilrevidiert am 14. Oktober 1973 2), sowie die Bestimmungen aller anderen Erlasse, die mit dem vorliegenden Gesetz in Widerspruch stehen, aufgehoben.
 Art.
 
-Änderung bisherigen Rechts
-
-Schluss- und Übergangsbestimmungen
-
 54 3)
 
 Art. 55 4)
-Das kantonale Fischereigesetz vom 26. November 2000 5) wird wie folgt
+Das kantonale Fischereigesetz vom 26. November 2000 5) wird wie folgt Änderung bisherigen Rechts
 geändert:
 Ersatz eines Ausdrucks
 In den Artikeln 19 Absatz 1, 21, 28 Absatz 1 und 2, 32 Absatz 1 und 2
@@ -1068,7 +1028,6 @@ Auf diesen Zeitpunkt werden Art. 4, 17 lit. b), c), d), e) und 1) sowie Art. 40 
 4) Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 5) BR 760.100
+1.01.2011
 
-20
-
-1.07.2010
+19
