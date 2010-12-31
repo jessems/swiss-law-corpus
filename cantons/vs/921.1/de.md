@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Forstgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/97777/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/97778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ erfüllt:
 – 600 m2 Fläche inkl. 2 m Waldrand;
 – 12 m Breite inkl. 2 m Waldrand;
 – Alter von 25 Jahren für neue Bestockungen.
-Für Schutz- und Sicherheitsstreifen sowie Ufergehölze sind diese quantitativen Kriterien nicht massgebend*.
+Für Schutz- und Sicherheitsstreifen sowie Ufergehölze sind diese quantitativen Kriterien nicht massgebend. 1
 2
 Das Vollziehungsreglement regelt die Detailbestimmungen. Der Staatsrat
 kann, soweit es das Bundesrecht zulässt, die im Absatz 1 enthaltenen Minimalerfordernisse im Interesse der Eigentümer erhöhen.
@@ -53,6 +53,9 @@ Art. 3
 Waldkategorien
 1
 Als öffentliche Wälder gelten Wälder, welche im Eigentum oder in der Verwaltung öffentlich rechtlichen Körperschaften sind.
+1
+
+Art. 2 Abs. 1 ist nicht anwendbar, weil bundesgesetzwidrig gemäss Bundesratsent scheid vom 3. Feb. 1986 (s. Beschluss vom 30. April 1986, Abl Nr. 18/1986)
 
 921.1
 
@@ -150,13 +153,14 @@ Wiederbestockung
 Schlagflächen und durch Naturelemente entstandene Blössen sind innert
 vernünftiger Frist durch den Waldeigentümer im Rahmen des Möglichen in
 standortgerechter Weise wieder zu bestocken.
-2
-Für die Behebung von aussergewöhnlichen Waldschäden sind im Einvernehmen mit dem Forstdienst umgehend die nötigen Wiederherstellungsprojekte auszuarbeiten.
 
 921.1
 
 -4-
 
+2
+
+Für die Behebung von aussergewöhnlichen Waldschäden sind im Einvernehmen mit dem Forstdienst umgehend die nötigen Wiederherstellungsprojekte auszuarbeiten.
 Art. 12
 Aufforstungen und Waldeinwuchs
 1
@@ -206,14 +210,14 @@ Für die Bewilligung von Forsthütten im Privatwald ist eine Mindestfläche
 des Waldes von 1 Hektare erforderlich.
 3
 Bewilligungen, die durch andere Gesetze geregelt sind, bleiben vorbehalten.
-Art. 17
+
+921.1
+-5Art. 17
 Abstände
 1
 Bauten und Anlagen am Waldrand haben einen Mindestabstand von 5 m
 einzuhalten. Die Einwohnergemeinden können generell oder für bestimmte
-
-921.1
--5Gebiete grössere Abstände vorschreiben**.
+Gebiete grössere Abstände vorschreiben. 2
 2
 Bodenveränderungen (Terrassierungen, Nivellierungen usw.) für die Anlage
 von Kulturen sind bis zu 3 m an den Waldrand zulässig. Der Bodeneigentümer ist verpflichtet diesen Sicherheitsabstand zu unterhalten.
@@ -253,6 +257,15 @@ und vor dem Verlassen zu löschen.
 In Zeiten besonderer Brandgefahr kann der Forstdienst jegliches Feuer im
 Wald und in Waldesnähe verbieten. Das Vollziehungsreglement regelt die
 weiteren Vorschriften.
+
+2
+
+Art . 17 Abs. 1 ist nicht anwendbar, weil bundesgesetzwidrig gemäss Bundesratsent scheid vom 3. Feb. 1986 (s. Beschluss vom 30. April 1986, Abl. Nr. 18/1986)
+
+921.1
+
+-6-
+
 Art. 21
 Brandverhütung und Brandbekämpfung
 1
@@ -263,11 +276,6 @@ Die Gemeindebehörde trifft sofort die nötigen Massnahmen. Sie unterrichtet
 unverzüglich die zuständigen kantonalen Stellen.
 3
 Der Staatsrat kann auf Antrag des Kantonsforstamtes Verhütungsmassnahmen anordnen.
-
-921.1
-
--6-
-
 Art. 22
 Verkehrsbeschränkungen auf Waldstrassen
 1
@@ -309,9 +317,11 @@ Der Wirtschaftsplan basiert auf der Inventur und Analyse der Wälder. Er
 bestimmt die notwendigen Massnahmen zur Erhaltung der Schutz- und Wohlfahrtsfunktionen und zur Erreichung der Wirtschaftsziele. Er setzt den Hiebsatz fest und regelt die Pflege und Nutzung der Wälder nach dem Grundsatz
 der Nachhaltigkeit.
 3
-Mit Annahme durch den Eigentümer und der Genehmigung durch das
-Departement werden die Wirtschaftspläne verbindlich. Abweichungen sind
-soweit möglich in den folgenden Jahren auszugleichen. Bei grösseren Überund Unternutzungen ist die Planung zu überprüfen.
+Mit Annahme durch den Eigentümer und der Genehmigung durch das Departement werden die Wirtschaftspläne verbindlich. Abweichungen sind so-
+
+921.1
+-7weit möglich in den folgenden Jahren auszugleichen. Bei grösseren Über- und
+Unternutzungen ist die Planung zu überprüfen.
 Art. 26
 Sicherstellung der Waldpflege
 1
@@ -321,10 +331,7 @@ oder bei Unterlassung das Departement die nötigen Massnahmen an.
 2
 Unterlässt der Eigentümer oder Besitzer die angeordneten Pflegemassnahmen, kann sie die Einwohnergemeinde bzw. das Departement nach erfolgter
 Fristansetzung ausführen lassen.
-
-921.1
--73
-
+3
 Für die Finanzierung von Pflegemassnahmen und Sanierungsschlägen in
 gefährdeten Schutzwaldungen ist Artikel 33 anwendbar.
 Art. 27
@@ -360,6 +367,11 @@ Die Waldeigentümer haben dem Forstdienst die Angaben für die Forststatistik de
 Art. 29
 Niederwälder und Gebüschwälder
 Die Umwandlung und Überführung von Niederwälder und Gebüschwälder in
+
+921.1
+
+-8-
+
 Hochwald ist auf Verlangen des Eigentümers zu fördern, soweit es die natürlichen Gegebenheiten zulassen.
 Art. 30
 Walderschliessung
@@ -371,11 +383,6 @@ wiederherzustellen.
 3
 Jeder Waldeigentümer hat für die Bewirtschaftung seiner Wälder gegen einen angemessenen Beitrag an die Unterhaltskosten Anspruch auf Benutzung
 der vorhandenen Strassen und Wege. Soweit keine Zufahrt besteht, haben die
-
-921.1
-
--8-
-
 benachbarten Waldeigentümer den für die Bewirtschaftung nötigen Zugang
 über ihren Boden zu dulden. Allfällige Schäden sind zu entschädigen.
 4
@@ -385,25 +392,43 @@ einigen, so entscheidet das Departement.
 
 5. Kapitel: Förderung der Forstwirtschaft
 1. Abschnitt: Berufsbildung
-Art. 313
+Art. 31
 Berufsbildung und Forschung
 1
 Der Kanton beteiligt sich an den Kosten der Aus- und Weiterbildung des
-Forstpersonals sowie an der Errichtung und dem Betrieb interkantonaler Försterschulen.
+Forstpersonals sowie an der Errichtung und dem Betrieb interkantonaler Försterschulen.3
 2
-Er unterstützt die forstliche Forschung in den Bereichen Wald und Naturgefahren.
+Er unterstützt die forstliche Forschung in den Bereichen Wald und Naturgefahren. 4
 3
-Aufgehoben
+…5
 
 2. Abschnitt:
 
-Finanzierung der Schutz massnahmen gegen Naturgefahren, der Waldbewirtschaftung, der Biodiversität und der Waldwirtschaft
+Finanzierung der Schutzmassnahmen gegen Naturgefahren, der Waldbewirtschaftung, der Biodiversität und der Forstwirtschaft
 
-Art. 323
-Grundsätze
+Art. 32 6 Grundsätze
 1
 Die Förderungsbeiträge im Sinne des vorliegenden Gesetzes werden im
-Rahmen der verfügbaren Kredite zu folgenden Bedingungen gewährt:
+3
+
+Fassung gemäss Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+4
+Fassung gemäss Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+5
+Aufgehoben durch Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+6
+Fassung gemäss Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+
+921.1
+-9Rahmen der verfügbaren Kredite zu folgenden Bedingungen gewährt:
 a) die Massnahmen müssen wirtschaftlich und durch kompetente Personen
 umgesetzt werden;
 b) die Massnahmen müssen in einem Gesamtkontext beurteilt werden, insbesondere im Lichte anderer zweckdienlicher Bundesbestimmungen;
@@ -421,21 +446,18 @@ kann als Pauschalsubvention aus gesprochen werden.
 3
 Der Staatsrat kann vorsehen, dass Geldleistungen nur an Begünstigte ausgerichtet werden, die sich an Unterstützungsmassnahmen für die Waldwirtschaft
 und die Holzindustrie beteiligen.
-Art. 32bis3 Subventionierung der Schutzmassnahmen gegen Naturgefahren
+Art. 32bis7 Subventionierung der Schutzmassnahmen gegen Naturgefahren
 Der Kanton unterstützt die Ausführung von Massnahmen zum Schutz der
-Bevölkerung und erheblicher Sachwerte gegen Naturgefahren durch die Gewährung von Beiträgen bis zu 95 Prozent für:
+Bevölkerung und erheblicher Sachwerte vor Naturgefahren durch die Gewährung von Subventionen bis zu 95 Prozent für:
 a) den Bau, die Instandstellung und den Ersatz von Werken und Installationen
-
-921.1
--9gegen Lawinengefahren, Murgänge und Bodeninstabilitäten (Rutschungen,
+gegen Lawinengefahr, Murgänge und Bodeninstabilitäten (Rutschungen,
 Steinschlag, Felssturz);
 b) die Erarbeitung und Aktualisierung der Gefahrengrundlagen, insbesondere
-der Gefahrenkataster und –karten für das Risikomanagement;
+der Gefahrenkataster und –karten für die Risikobewirtschaftung;
 c) die Errichtung und den Betrieb von Frühwarndiensten und Messsystemen
 sowie für die Ausbildung der Sicherheitsbeauftragten;
 d) die Aufforstung und Pflege von Jungwald mit Schutzfunktion.
-Art. 333
-Beiträge für Schutzwälder
+Art. 33 8 Beiträge für Schutzwälder
 1
 Der Kanton unterstützt die Erhaltung der Schutzwaldungen durch Beiträge
 bis zu 90 Prozent an:
@@ -444,8 +466,23 @@ Schadensbehebung,
 b) die Schaffung und die Erhaltung von Infrastrukturen für den Unterhalt.
 2
 Die Einwohnergemeinden, auf deren Territorium der Wald liegt, können für
-einen Beitrag bis zu 10 Prozent herangezogen werden.
-Art. 33bis3 Beiträge an die Biodiversität des Waldes
+einen Beitrag bis zu zehn Prozent herangezogen werden.
+
+7
+
+Eingefügt durch Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton un d Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+8
+Fassung gemäss Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+
+921.1
+
+- 10 -
+
+Art. 33bis9 Beiträge an die Biodiversität des Waldes
 Der Kanton fördert Massnahmen zur Verbesserung oder Erhaltung der Biodiversität, indem er Beiträge bis zu 80 Prozent gewährt für:
 a) die Schaffung und Erhaltung von Waldreservaten und für die Erhaltung
 von Altholzbeständen;
@@ -453,7 +490,7 @@ b) die Schaffung, die Erhaltung und die Vernetzung von Waldbiotopen sowie
 für den Artenschutz;
 c) die Erhaltung der traditionellen Waldbewirtschaftung, einschliesslich der
 Waldränder.
-Art. 33ter3 Beiträge an die Waldwirtschaft
+Art. 33ter 10 Beiträge an die Waldwirtschaft
 1
 Der Kanton fördert Massnahmen zur Verbesserung der Waldbewirtschaftung
 durch die Gewährung von Beiträgen bis zu 80 Prozent für:
@@ -476,11 +513,6 @@ Zur Beitragsleistung an die Kosten von Arbeiten gemäss den Artikeln 32 und
 werden, die aus den entsprechenden Arbeiten Vorteile ziehen.
 2
 Es gelten sinngemäss die Vorschriften über die Erhebung von Mehrwertbeiträgen.
-
-921.1
-
-- 10 -
-
 Art. 35
 Unterhalt subventionierter Werke
 1
@@ -492,7 +524,18 @@ oder die Rückerstattung der ausgerichteten Beiträge verfügen.
 3
 Bei Zweckentfremdung sind die Beiträge vom Eigentümer ganz oder teilweise zurückzuerstatten. Diese Pflicht erlischt dreissig Jahre nach Abnahme der
 Schlussabrechnung. Unterhalts- und Rückerstattungspflicht können im Grundbuch angemerkt werden.
-Art. 36
+9
+
+Eingefügt durch Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+10
+Eingefügt durch Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+
+921.1
+- 11 Art. 36
 Bauten in gefährdeten Gebieten
 Der Kanton kann Beiträge für den Schutz von Bauten vor Elementarschäden
 verweigern, wenn bei der Bestimmung der Bodennutzung auf mögliche Gefahren zuwenig Rücksicht genommen wurde, wie Missachtung von Gefahrenkarten und amtliche Warnungen.
@@ -526,14 +569,18 @@ Art. 40
 Schützenswerte Lebensräume
 1
 Die für die Erhaltung und Förderung von schützenswerten Lebensräumen
-
-921.1
-- 11 (Biotope) im Waldgebiet nötigen Anordnungen sollen vom Waldeigentümer
+(Biotope) im Waldgebiet nötigen Anordnungen sollen vom Waldeigentümer
 in Zusammenarbeit mit dem Forst- und Jagddienst im Wirtschaftsplan getroffen werden.
 2
 Der Kanton kann die Schutzmassnahmen unterstützen und seine Unterstützung von einer angemessenen Beteiligung der Einwohnergemeinden abhängig
 machen.
-Art. 40bis1 Vorbehalt des Subventionsgesetzes
+
+921.1
+
+- 12 -
+
+Art. 40bis11
+Vorbehalt des Subventionsgesetzes
 Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind
 auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses bleiben
 nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes
@@ -562,24 +609,27 @@ Der Staatsrat sorgt dafür, dass im Zusammenhang mit öffentlichen Projekten
 und Meliorationen entsprechende Massnahmen getroffen werden für die Erhaltung und Schaffung der Ufergehölze und Windschutzstreifen.
 
 7. Kapitel: Verwaltungszwang und Rechtsschutz
-Art. 442
+Art. 44
 Forstpolizei
 1
 Die Forstpolizei wird vom zuständigen Forstdienst ausgeübt. Die Angehörigen des Forstdienstes, sowie die Wildhüter, Fischereiaufseher und die Organe
 der Gemeindepolizei sind zur Anzeige von Widerhandlungen gegen dieses
-Gesetz verpflichtet.
+Gesetz verpflichtet.12
 2
 Der Forstdienst kann widerrechtlich gefälltes Holz beschlagnahmen.
 3
-Der Forstdienst verfügt die Einstellung unbewilligter Holzschläge und ande-
+Der Forstdienst verfügt die Einstellung unbewilligter Holzschläge und anderer gegen dieses Gesetz verstossender Arbeiten. Das zuständige Amt kann die
+Unterlassung weiterer Eingriffe oder die Wiederherstellung des gesetzlichen
+Zustandes unter Androhung der in Artikel 292 des Schweizerischen Strafge11
+
+Eingefügt durch Anhang I des Subventionsgesetzes vom 13. Nov. 1995. In Kraft seit
+1. Mai 1996 (GS/VS 1996, 55)
+12
+Fassung gemäss Ziff. II/5 des Gesetzes zur Abänderung des Gesetzes über die Kantonspolizei vom 20. Jan. 1953 und anderer Gesetze zur Entlastung der Kantonspolizei
+von Verwaltungsaufgaben vom 23. Nov. 1995 (GS/VS 1996, 76 und 491)
 
 921.1
-
-- 12 -
-
-rer gegen dieses Gesetz verstossender Arbeiten. Das zuständige Amt kann die
-Unterlassung weiterer Eingriffe oder die Wiederherstellung des gesetzlichen
-Zustandes unter Androhung der in Artikel 292 des Schweizerischen Strafgesetzbuches vorgesehenen Strafen anordnen.
+- 13 setzbuches vorgesehenen Strafen anordnen.
 Art. 45
 Strafbestimmungen
 1
@@ -623,12 +673,14 @@ Art. 49
 1
 Die Bestimmungen dieses Gesetzes sind auf Verfahren, die bei dessen Inkrafttreten bereits hängig sind, anwendbar, soweit sie für den Betroffenen von
 Vorteil sind.
-
-921.1
-- 13 2
-
+2
 Die Forstreviere gemäss Artikel 6 sollen innert zehn Jahren nach Inkrafttreten des Gesetzes gebildet werden. Nach Ablauf dieser Frist kann der Staatsrat
 die Revierbildung verfügen.
+
+921.1
+
+- 14 -
+
 Art. 50
 Vollzugsvorschriften
 1
@@ -657,52 +709,13 @@ Volksabstimmung und Inkrafttreten
 Das vorliegende Gesetz wird der Volksabstimmung unterbreitet.
 2
 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes nach
-dessen Genehmigung durch den Bundesrat.
+dessen Genehmigung durch den Bundesrat.13
 So angenommen in zweiter Lesung, im Grossen Rat zu Sitten, den 1. Februar
 1985.
 Der Präsident des Grossen Rates: R. Gertschen
-Die Schriftführer: P. Amherd, A. Burrin
+Die Schriftführer: P. Amherd, A. Burri
 
-921.1
+13
 
-- 14 -
-
-Titel und Änderungen
-Forstgesetz vom 1. Februar 1985
-
-Publikation
-In Kraft
-GS/VS 1985, 33
-1.5.1986
-
-1
-
-Subventionsgesetz vom 13. November 1995: n.:
-Art. 40bis
-2
-G zur Änderung des G über die Kantonspolizei
-vom 23. November 1995: n.W.: Art. 44
-3
-Änderung vom 13. September 2007: n.: Art.
-32bis, 33bis, 33ter; n.W.: Art. 31 bis 33 (gültig
-bis 31.12.2010)
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
-
-GS/VS 1985, 55
-
-1.5.1996
-
-GS/VS 1985, 76
-
-1.5.1996
-
-Abl. Nr. 52/2007
-
-1.1.2008
-
-*Artikel 2, Absatz 1, ist nicht anwendbar, weil er gemäss Bundesratsentscheid vom
-3. Februar 1986 bundesgesetzwidrig ist (s. Staatsratsbeschluss vom 30. April 1986, Abl
-Nr. 18 vom 2. Mai 1986, S. 561).
-**Artikel 17, Absatz 1, ist nicht anwendbar, weil er gemäss Bundesratsentscheid vom
-3. Februar 1986 bundesgesetzwidrig ist (s. Staatsratsbeschluss vom 30. April 1986, Abl
-Nr. 18 vom 2. Mai 1986, S. 561).
+Am 3. Feb. 1986 vom Bundesrat mit Vorbehalten genehmigt. Inkrafttreten am 1. Mai
+1986 (GS/VS 1985, 33)
