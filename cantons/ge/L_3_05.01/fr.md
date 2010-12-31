@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 05.01"
 title: "Règlement d’application de la loi sur les mines"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171000/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/171002/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30999"
 format: "pdf"
 ---
@@ -297,7 +297,7 @@ des sondes atteint un certain tonnage déterminé dans la concession.
 
 Titre III Dispositions finales et transitoires
 Art. 64
-Toute décision prise en application du présent règlement par le département peut faire l’objet d’un recours au Tribunal administratif. (2)
+Toute décision prise en application du présent règlement par le département peut faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).(2)
 Art. 65
 1 Les notifications prévues par le présent règlement sont adressées au domicile civil ou commercial des intéressés ou à leurs mandataires.
 2 Au cas où les intéressés ou leurs mandataires ne peuvent être atteints en Suisse, les notifications sont valablement effectuées par la publication d’extraits dans la Feuille d’avis
@@ -331,6 +331,7 @@ Entrée en vigueur
 28.02.2006
 11.11.2008
 18.05.2010
+01.01.2011
 
 29.04.1969
 21.06.1971
@@ -342,6 +343,7 @@ Entrée en vigueur
 28.02.2006
 11.11.2008
 18.05.2010
+01.01.2011
 
 Modifications :
 1. a. : 64 in fine
@@ -354,3 +356,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (3)
 9. n.t. : rectification selon 7C/1, B 2 05 (18/1e)
 10. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+11. n.t. : rectification selon 7C/1, B 2 05 (64)
