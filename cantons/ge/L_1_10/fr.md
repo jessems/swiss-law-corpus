@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10"
 title: "Loi sur les routes"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172640/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31163"
 format: "pdf"
 ---
@@ -557,14 +557,12 @@ public, et prime tout autre gage immobilier.
 visé par le conseiller d’Etat chargé du département.
 
 Section 4 Voies de recours
-Art. 92(22) Principe
-Le recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22
-novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+Art. 92(33)
 Art. 93(22) Autorité de recours (31)
-1 La commission cantonale de recours en matière administrative connaît en première instance des recours contre les décisions prises en application de la présente loi ou de ses
-dispositions d’application, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.(31)
-2 Les communes et les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives
-à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.
+1 Le Tribunal administratif de première instance (34) connaît en première instance des recours contre les décisions prises en application de la présente loi ou de ses dispositions
+d’application, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.(31)
+2 Les communes et les associations d’importance cantonale ou actives depuis plus de 3 ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à
+l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.
 Art. 94(31)
 Art. 95(1)
 
@@ -585,7 +583,6 @@ Sont abrogés :
 a) la loi générale, du 15 juin 1895, sur les routes, la voirie et les cours d’eau (et son annexe);
 b) les articles 30 et 32 de la loi, du 9 mars 1929, sur l’extension des voies de communication et l’aménagement des quartiers ou localités;
 c) la loi du 26 octobre 1954 concernant la classification des routes communales principales;
-
 d) les annexes à la loi sur les routes. (7)
 
 RSG
@@ -676,9 +673,13 @@ Entrée en vigueur
 
 18.09.2008
 18.05.2010
+26.09.2010
+01.01.2011
 
 01.01.2009
 18.05.2010
+01.01.2011
+01.01.2011
 
 Modifications et commentaires :
 1. a. : 93-95
@@ -722,3 +723,5 @@ n.t. : section 2 du chapitre I, 2, 3, 15/2
 c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructions et des technologies de l’information
 31. n.t. : 93 (note), 93/1; a. : 94
 32. n.t. : rectification selon 7C/1, B 2 05 (28/2a, 75)
+33. a. : 92
+34. n.t. : rectification selon 7C/1, B 2 05 (93/1)
