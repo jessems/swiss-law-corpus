@@ -5,250 +5,146 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/702"
 title: "Ordinanza del 10 novembre 2004 sull'inchiesta mascherata (OFIM)"
 short: "OFIM"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/702/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-702-20050101-it-pdf-a.pdf"
-format: "pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/702/20110101/it/xml/fedlex-data-admin-ch-eli-cc-2004-702-20110101-it-xml-5.xml"
+format: "akn"
 ---
+
+312.81
 
 Ordinanza sull’inchiesta mascherata
 
-312.81
-
 (OFIM)
-del 10 novembre 2004 (Stato 23 novembre 2004)
+
+del 10 novembre 2004 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
-visto l’articolo 9 capoverso 3 della legge federale del 20 giugno 20031 sull’inchiesta
-mascherata (LFIM),
+
+visto l’articolo 445 del Codice di diritto processuale penale svizzero[^1] (CPP),[^2]
+
 ordina:
 
-Sezione 1: Campo d’applicazione
-Art. 1
-1 La presente ordinanza si applica ai procedimenti penali della Confederazione e dei
+# Sezione 1:[^3] Contenuto e campo d’applicazione
 
-Cantoni.
-2 Sono fatte salve le disposizioni delle sezioni 4 e 5 che si applicano unicamente ai
+###### Art. 1
 
-procedimenti penali della Confederazione.
+<sup>1</sup> La presente ordinanza definisce le disposizioni d’esecuzione sull’inchiesta mascherata di cui agli articoli 286–298 CPP.
 
-Sezione 2: Documenti relativi all’intervento
-Art. 2
-1 I documenti relativi all’intervento in virtù dell’articolo 9 capoverso 2 LFIM devono
+<sup>2</sup> Le disposizioni delle sezioni 4 e 5 si applicano unicamente ai procedimenti penali della Confederazione.
 
-essere tenuti in modo da consentire in ogni momento una visione d’insieme completa
-ed esatta dell’attività dell’agente infiltrato.
-2 I documenti contengono in particolare:
+# Sezione 2:[^4] Documenti
 
-a.
+###### Art. 2
 
-la designazione, l’identità fittizia e l’approvazione giudiziaria;
+<sup>1</sup> I documenti relativi all’intervento di cui all’articolo 291 capoverso 2 lettera c CPP devono essere tenuti separati dagli atti procedurali in modo da consentire in ogni momento una visione d’insieme completa ed esatta dell’attività dell’agente infiltrato. Essi sono conservati dalla polizia.
 
-b.
+<sup>2</sup> Se agli agenti infiltrati è stata assegnata un’identità fittizia o se è stato loro garantito l’anonimato, i documenti che potrebbero fornire informazioni sull’identità fittizia o sulla vera identità degli agenti vanno conservati separatamente dagli atti procedurali.
 
-le istruzioni della persona di contatto;
+<sup>3</sup> I rapporti di cui all’articolo 291 capoverso 2 lettera d CPP e il verbale relativo alle istruzioni prima dell’intervento di cui all’articolo 290 CPP fanno parte degli atti procedurali.
 
-c.
+# Sezione 3: Importi necessari alla conclusione di un affare fittizio
 
-i rapporti di intervento dell’agente infiltrato;
+###### Art. 3 Richiesta del pubblico ministero[^5]
 
-d.
+La richiesta del pubblico ministero all’Ufficio federale di polizia in virtù dell’articolo 295 capoversi 1 e 2 CPP comprende in particolare i punti seguenti:[^6]
 
-i verbali e le note delle riunioni relative all’intervento dell’agente infiltrato;
+- a. la descrizione dei fatti;
+- b. l’importo desiderato e il taglio;
+- c. il collaboratore responsabile;
+- d. la firma della persona autorizzata a firmare.
 
-e.
+###### Art. 4[^7] Diritto di firma
 
-il registro dell’intervento in corso (annotazioni sulle constatazioni, sugli
-accertamenti, sulle valutazioni personali e sui contatti).
+<sup>1</sup> Il pubblico ministero notifica all’Ufficio federale di polizia i nomi delle persone autorizzate a firmare.
 
-RU 2004 4589
-1
-RS 312.8
+<sup>2</sup> In mancanza di una comunicazione preventiva, la richiesta è firmata dal procuratore.
 
-1
+###### Art. 5 Valuta e importo
 
-312.81
+<sup>1</sup> La Banca nazionale mette a disposizione esclusivamente importi in franchi svizzeri. La restituzione avviene nella stessa valuta e nello stesso importo.
 
-Procedura penale federale
+<sup>2</sup> Se il pubblico ministero riceve il denaro tramite l’Ufficio federale di polizia, esso è restituito in franchi svizzeri e nello stesso importo all’Ufficio federale o alla Banca nazionale.[^8]
 
-Sezione 3: Importi necessari alla conclusione di un affare fittizio
-Art. 3
+<sup>3</sup> Il pubblico ministero provvede personalmente a cambiare il denaro nella valuta di cui necessita.[^9]
 
-Richiesta dei Cantoni
+###### Art. 6[^10] Spese
 
-La richiesta dei Cantoni all’Ufficio federale di polizia in virtù dell’articolo 20 capoverso 2 LFIM comprende in particolare i punti seguenti:
-a.
+Le spese per preparare il denaro e le ulteriori spese connesse al suo ritiro sono a carico del pubblico ministero richiedente.
 
-la descrizione dei fatti;
+# Sezione 4: Disposizioni in materia di diritto del lavoro
 
-b.
+###### Art. 7 Oggetto e campo d’applicazione
 
-l’importo desiderato e il taglio;
+Al rapporto di lavoro degli agenti infiltrati e delle persone di contatto impiegati presso la Confederazione si applicano le disposizioni sul personale federale. Sono fatte salve le disposizioni della presente sezione.
 
-c.
+###### Art. 8 Risarcimento delle spese supplementari
 
-il collaboratore responsabile;
+<sup>1</sup> Le spese supplementari degli agenti infiltrati e delle persone di contatto non coperte dalle indennità previste dalle disposizioni sul personale federale sono rimborsate, sempreché siano necessarie per la conduzione degli agenti infiltrati o per il comportamento adeguato al loro ruolo.
 
-d.
+<sup>2</sup> Le spese supplementari sono motivate e se possibile documentate.
 
-la firma della persona autorizzata a firmare.
+###### Art. 9 Prestazioni in caso di danno materiale
 
-Art. 4
+La Confederazione indennizza i danni materiali subiti senza propria colpa dagli agenti infiltrati e dalle persone di contatto nell’esercizio della loro attività professionale.
 
-Diritto di firma
+###### Art. 10 Infortuni professionali
 
-1 Il comando di polizia notifica all’Ufficio federale di polizia i nomi delle persone
+Sono considerati infortuni professionali degli agenti infiltrati e delle persone di contatto anche gli infortuni dovuti ad un’azione rivolta contro di essi a causa della loro funzione.
 
-autorizzate a firmare.
-2 In mancanza di una comunicazione precedente, la richiesta è firmata dal coman-
+###### Art. 11 Protezione della vera identità
 
-dante.
-Art. 5
+Il datore di lavoro che, in virtù di una prestazione fornita, subentra nei diritti dell’agente infiltrato o dei suoi superstiti nei riguardi di terzi responsabili, rinuncia a far valere il danno se:
 
-Valuta e importo
+- a. la riservatezza delle vera identità dell’agente infiltrato non può essere garantita; e
+- b. la vita e l’integrità personale dell’agente infiltrato o dei suoi familiari sono esposte a un serio pericolo.
 
-1 La Banca nazionale mette a disposizione esclusivamente importi in franchi svizzeri.
+###### Art. 12[^11] Ulteriori prestazioni
 
-La restituzione avviene nella stessa valuta e nello stesso importo.
-2 Se i Cantoni ricevono il denaro per il tramite dell’Ufficio federale di polizia, esso è
+<sup>1</sup> Se durante o dopo l’intervento sono indispensabili misure per proteggere la vita e l’integrità personale degli agenti infiltrati, delle persone di contatto o dei loro familiari, l’Ufficio federale di polizia fornisce prestazioni adeguate oppure assume integralmente o parzialmente le relative spese.
 
-restituito in franchi svizzeri e nello stesso importo all’Ufficio federale o alla Banca
-nazionale.
-3 I corpi di polizia provvedono personalmente a cambiare il denaro nella valuta di cui
+<sup>2</sup> Se la minaccia alla vita e all’integrità personale è stata provocata o incrementata intenzionalmente o per grave negligenza da un comportamento errato dell’avente diritto, l’Ufficio federale di polizia può ridurre adeguatamente le prestazioni o rifiutarle integralmente.
 
-necessitano.
-Art. 6
+<sup>3</sup> Di massima, l’assunzione delle spese è possibile unicamente per le misure precedentemente approvate dall’Ufficio federale di polizia. In caso di urgenza si può rinunciare all’approvazione preventiva.
 
-Spese
+# Sezione 5: Impiegati di un altro corpo di polizia svizzero o straniero
 
-Le spese per preparare il denaro e le ulteriori spese inerenti al suo ritiro sono a carico
-del corpo di polizia richiedente.
+###### Art. 13 Conclusione di un contratto
 
-Sezione 4: Disposizioni in materia di diritto del lavoro
-Art. 7
+<sup>1</sup> Per l’impiego di un agente infiltrato di un altro corpo di polizia svizzero o straniero in virtù dell’articolo 287 CPP, l’Ufficio federale di polizia stipula un contratto di diritto pubblico con il servizio svizzero o straniero competente.[^12]
 
-Oggetto e campo d’applicazione
+<sup>2</sup> Tale l contratto è disciplinato dal diritto svizzero. Sono fatte salve le convenzioni concluse con un servizio straniero in virtù di un trattato internazionale.
 
-Al rapporto di lavoro degli agenti infiltrati e delle persone di contatto impiegati presso
-la Confederazione si applicano le disposizioni sul personale federale. Sono fatte salve
-le disposizioni della presente sezione.
+<sup>3</sup> …[^13]
 
-2
+###### Art. 14 Impiegati di un corpo di polizia straniero
 
-Inchiesta mascherata - O
+<sup>1</sup>
 
-Art. 8
+Nel quadro della politica assicurativa della Confederazione, l’Ufficio federale di polizia può stipulare in singoli casi per gli agenti infiltrati di un corpo di polizia straniero in particolare le assicurazioni seguenti:[^14]
 
-312.81
+- a. contro il rischio di infortuni, se la persona impiegata non è assicurata o non lo è sufficientemente in virtù del diritto applicabile;
+- b. contro i danni causati dalla persona impiegata in relazione all’esecuzione dei suoi obblighi di servizio.
 
-Risarcimento delle spese supplementari
+<sup>2</sup> L’Ufficio federale di polizia può assumere le spese per la stipulazione di un’assicurazione malattie se, in virtù del diritto applicabile, la persona impiegata è soggetta all’obbligo d’assicurazione in Svizzera.[^15]
 
-1 Le spese supplementari degli agenti infiltrati e delle persone di contatto non coperte
+# Sezione 6: Entrata in vigore
 
-dalle indennità previste dalle disposizioni sul personale federale sono rimborsate,
-sempreché siano necessarie per la conduzione degli agenti infiltrati o per il comportamento adeguato al loro ruolo.
-2 Le spese supplementari sono motivate e se possibile documentate.
+###### Art. 15
 
-Art. 9
-
-Prestazioni in caso di danno materiale
-
-La Confederazione indennizza i danni materiali subiti senza propria colpa dagli agenti
-infiltrati e dalle persone di contatto nell’esercizio della loro attività professionale.
-Art. 10
-
-Infortuni professionali
-
-Sono considerati infortuni professionali degli agenti infiltrati e delle persone di
-contatto anche gli infortuni dovuti ad un’azione rivolta contro di essi a causa della loro
-funzione.
-Art. 11
-
-Protezione della vera identità
-
-Il datore di lavoro che, in virtù di una prestazione fornita, subentra nei diritti
-dell’agente infiltrato o dei suoi superstiti nei riguardi di terzi responsabili, rinuncia a
-far valere il danno se:
-a.
-
-la riservatezza delle vera identità dell’agente infiltrato non può essere garantita; e
-
-b.
-
-la vita e l’integrità personale dell’agente infiltrato o dei suoi familiari sono
-esposte a un serio pericolo.
-
-Art. 12
-
-Ulteriori prestazioni
-
-1 Se durante o dopo l’intervento sono indispensabili misure per proteggere la vita e
-
-l’integrità personale degli agenti infiltrati, delle persone di contatto o dei loro familiari, l’autorità di polizia competente fornisce prestazioni adeguate oppure ne assume
-integralmente o parzialmente le spese.
-2 Se la minaccia alla vita e all’integrità personale è stata provocata o incrementata,
-
-intenzionalmente o per grave negligenza, da un comportamento errato dell’avente
-diritto, l’autorità di polizia competente può ridurre adeguatamente le prestazioni o
-rifiutarle integralmente.
-3 Di massima, l’assunzione delle spese è possibile unicamente per le misure prece-
-
-dentemente approvate dall’autorità di polizia competente. In caso di urgenza si può
-rinunciare all’approvazione precedente.
-
-3
-
-312.81
-
-Procedura penale federale
-
-Sezione 5: Impiegati di un altro corpo di polizia svizzero o straniero
-Art. 13
-
-Conclusione di un contratto
-
-1 Per l’impiego di un agente infiltrato di un altro corpo di polizia svizzero o straniero
-
-in virtù dell’articolo 15 LFIM, si stipula un contratto di diritto pubblico con il servizio
-svizzero o straniero competente.
-2 Tale l contratto è disciplinato dal diritto svizzero. Sono fatte salve le convenzioni
-
-concluse con un servizio straniero in virtù di un trattato internazionale.
-3 Sono autorizzati a concludere il contratto:
-
-a.
-
-l’Ufficio federale di polizia;
-
-b.
-
-l’Ufficio dell’uditore in capo, nel caso di procedimenti penali militari.
-
-Art. 14
-
-Impiegati di un corpo di polizia straniero
-
-1 Nel quadro della politica assicurativa della Confederazione, l’autorità di polizia
-
-competente può stipulare, in singoli casi, per gli agenti infiltrati di un corpo di polizia
-straniero, in particolare le assicurazioni seguenti:
-a.
-
-contro il rischio di infortuni, se la persona impiegata non è assicurata o non lo
-è sufficientemente in virtù del diritto applicabile;
-
-b.
-
-contro i danni causati dalla persona impiegata in relazione all’esecuzione dei
-suoi obblighi di servizio.
-
-2 L’autorità
-
-di polizia competente può assumere le spese per la stipulazione di
-un’assicurazione malattie se, in virtù del diritto applicabile, la persona impiegata è
-soggetta all’obbligo d’assicurazione in Svizzera.
-
-Sezione 6: Entrata in vigore
-Art. 15
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
-4
+[^1]: RS 312.0
+[^2]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^3]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^4]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^5]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^6]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^7]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^8]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^9]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^10]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^11]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^12]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^13]: Abrogato dal n. II 2 dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5999).
+[^14]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
+[^15]: Nuovo testo giusta il n. II 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5999).
