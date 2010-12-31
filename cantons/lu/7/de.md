@@ -3,62 +3,30 @@ jurisdiction: "LU"
 number: "7"
 title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/61216/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11573"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-7
-
-Titel
-
-Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer
-
-Abkürzung
-Datum
-
-14. September 2009
-
-Inkrafttreten
-
-1. Januar 2010
-
-Fundstelle
-
-K 2009 2545 und G 2009 349
-
-Änderungen
-Rechtstext
-Hinweise
-
-HTML
-
-PDF (128KB)
-
-Erlass ändert per 1. Januar 2011
-
-SRL Nr. 7
+Nr. 7
 Einführungsgesetz
 zum Bundesgesetz über die Ausländerinnen und
 Ausländer
-vom 14. September 2009*
+vom 14. September 2009* (Stand 1. Januar 2011)
 
 Der Kantonsrat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 28. April 20091,
+nach Einsicht in die Botschaft des Regierungsrates vom 28. April 2009 1,
 beschliesst:
 
 I. Allgemeine Bestimmungen
 §1
 
 Zweck
-
+Das Gesetz vollzieht das Bundesgesetz über die Ausländerinnen und Ausländer (AuG)
+vom 16. Dezember 2005 2 und die dazugehörigen Ausführungserlasse des Bundes, soweit der Vollzug den Kantonen obliegt.
 1
 
-Das Gesetz vollzieht das Bundesgesetz über die Ausländerinnen und Ausländer (AuG)
-vom 16. Dezember 20052 und die dazugehörigen Ausführungserlasse des Bundes, soweit der Vollzug den Kantonen obliegt.
 2
 
 Es bezeichnet die zuständigen Behörden und regelt die Verfahren.
@@ -70,7 +38,7 @@ Amt für Migration
 
 Das Amt für Migration erfüllt als kantonale Ausländer- und Arbeitsmarktbehörde alle
 Aufgaben im Zusammenhang mit der Ein- und Ausreise, der Aufenthaltsregelung sowie
-
+der Erwerbstätigkeit von Ausländerinnen und Ausländern, soweit nicht ausdrücklich eine andere Behörde als zuständig bezeichnet ist.
 * K 2009 2545 und G 2009 349
 1
 KR 2009 1219
@@ -81,39 +49,43 @@ SR 142.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 7
 
-der Erwerbstätigkeit von Ausländerinnen und Ausländern, soweit nicht ausdrücklich eine andere Behörde als zuständig bezeichnet ist.
-
 §3
 
-Luzerner Polizei3
-Die Luzerner Polizei ist die zuständige kantonale Ausländerbehörde gemäss den Artikeln 16 und 111 Absatz 5c AuG.
+Luzerner Polizei 3
+
 1
 
+Die Luzerner Polizei ist die zuständige kantonale Ausländerbehörde gemäss den Artikeln 16 und 111 Absatz 5c AuG.
 2
 
 Sie führt im Auftrag des Amtes für Migration oder der richterlichen Behörde Abklärungen sowie die Durchsuchung von Wohnungen und anderen Räumen im Sinn des
 AuG durch und vollzieht die angeordneten Zwangsmassnahmen.
 
-§4
+§ 44
 
 Richterliche Behörde
-Kantonale richterliche Behörde bei Zwangsmassnahmen gemäss den Artikeln 73 ff.
-AuG ist ein Einzelrichter oder eine Einzelrichterin des Verwaltungsgerichtes.
+
 1
+
+Richterliche Behörden bei Zwangsmassnahmen nach den Artikeln 73 und 75–78 AuG
+sind der Einzelrichter oder die Einzelrichterin des Zwangsmassnahmengerichtes, bei
+Zwangsmassnahmen nach Artikel 74 AuG der Einzelrichter oder die Einzelrichterin des
+Verwaltungsgerichtes.
 
 2
 
-Diese ist auch für die Anordnung der Durchsuchung von Wohnungen und Räumen
-nach einem erstinstanzlichen Entscheid zuständig (Art. 70 Abs. 2 AuG).
+Der Einzelrichter oder die Einzelrichterin des Verwaltungsgerichtes ist für die Anordnung der Durchsuchung von Wohnungen und Räumen nach einem erstinstanzlichen
+Entscheid zuständig (Art. 70 Abs. 2 AuG).
 
 III. Integration
 §5
 
 Ansprechstelle für Integrationsfragen
-Kantonale Ansprechstelle für Integrationsfragen gemäss Artikel 57 Absatz 3 AuG ist
-die Stelle gemäss § 5 des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts vom 14. September 20094.
+
 1
 
+Kantonale Ansprechstelle für Integrationsfragen gemäss Artikel 57 Absatz 3 AuG ist
+die Stelle gemäss § 5 des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts vom 14. September 2009 5.
 2
 
 Die Gemeinden bezeichnen eine kommunale Ansprechstelle für Integrationsfragen.
@@ -121,20 +93,22 @@ Die Gemeinden bezeichnen eine kommunale Ansprechstelle für Integrationsfragen.
 §6
 
 Information
-
 Kanton und Gemeinden sorgen für eine angemessene Information der ausländischen und
 der inländischen Bevölkerung gemäss Artikel 56 AuG und im Rahmen des Gesetzes
-über die Förderung des gesellschaftlichen Zusammenhalts.5
+über die Förderung des gesellschaftlichen Zusammenhalts. 6
 
 3
 Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
 in den §§ 3, 9, 12 und 21 der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 4
+Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren
+vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129).
+5
 K 2009 2556. Gegen dieses Gesetz wurde das Referendum ergriffen. Es wurde in der Volksabstimmung vom 13. Juni 2010 abgelehnt und trat damit nicht in Kraft. Die kantonale Ansprechstelle wurde in
 der Folge in § 2a der Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen
 und Ausländer und zum Asylgesetz vom 27. November 2009 (SRL Nr. 8) bestimmt.
-5
-Dieses Gesetz trat nicht in Kraft; vgl. Fussnote 4.
+6
+Dieses Gesetz trat nicht in Kraft; vgl. Fussnote 5.
 
 Nr. 7
 
@@ -143,7 +117,7 @@ Nr. 7
 3
 Integrationsförderung
 
-Kanton und Gemeinden fördern die Integration der Ausländerinnen und Ausländer gemäss Artikel 53 AuG und im Rahmen des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts.6
+Kanton und Gemeinden fördern die Integration der Ausländerinnen und Ausländer gemäss Artikel 53 AuG und im Rahmen des Gesetzes über die Förderung des gesellschaftlichen Zusammenhalts. 7
 
 §8
 
@@ -180,9 +154,9 @@ g. über die Art, die Dauer und den Ort des Haftvollzugs zu orientieren.
 Das Amt für Migration führt über die Orientierung und Befragung ein Protokoll und erlässt die Haftverfügung. Das Protokoll wird der inhaftierten Person, sofern erforderlich,
 durch den Übersetzer oder die Übersetzerin übersetzt.
 
-6
+7
 
-Dieses Gesetz trat nicht in Kraft; vgl. Fussnote 4.
+Dieses Gesetz trat nicht in Kraft; vgl. Fussnote 5.
 
 4
 
@@ -211,8 +185,10 @@ eine Übersetzerin auf.
 1
 
 2
+
 Das Amt für Migration und die inhaftierte Person werden zur mündlichen Verhandlung
 vorgeladen.
+
 3
 
 In der Vorladung wird auf die mögliche Akteneinsicht hingewiesen.
@@ -272,6 +248,7 @@ Die §§ 11–14 sind sinngemäss anwendbar.
 Haftvollzug
 Der Vollzug der Vorbereitungs-, der Ausschaffungs- und der Durchsetzungshaft richtet
 sich nach Artikel 81 AuG.
+
 1
 
 2
@@ -287,7 +264,7 @@ Kindern ist besonders Rechnung zu tragen.
 Der Regierungsrat kann den Haftvollzug durch Verordnung näher regeln. Das Justizund Sicherheitsdepartement erlässt eine Hausordnung.
 5
 Anordnungen, Handlungen und Unterlassungen im Rahmen des Haftvollzugs können
-nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19727
+nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 8
 beim Justiz- und Sicherheitsdepartement angefochten werden.
 
 § 17
@@ -307,7 +284,7 @@ Im Übrigen finden die §§ 11–14 sinngemäss Anwendung.
 
 Wird das Haftentlassungsgesuch abgewiesen, ist die inhaftierte Person auf die Möglichkeit eines weiteren Haftentlassungsgesuches aufmerksam zu machen.
 
-7
+8
 
 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -334,6 +311,7 @@ Behörde weiter.
 
 Die richterliche Behörde entscheidet aufgrund der Akten. Eine mündliche Verhandlung
 kann angeordnet werden.
+
 5
 
 Der Entscheid wird schriftlich zugestellt.
@@ -365,11 +343,12 @@ Die Luzerner Polizei nimmt die Durchsuchung vor.
 
 3
 
-Die Vorschriften der §§ 120–122 des Gesetzes über die Strafprozessordnung vom
-3. Juni 19578 sind sinngemäss anwendbar.
-8
+Die Vorschriften der Artikel 241–245 der Schweizerischen Strafprozessordnung vom
+5. Oktober 2007 9 sind sinngemäss anwendbar. 10
 
-SRL Nr. 305
+9
+
+SR 312.0
 
 Nr. 7
 
@@ -391,31 +370,50 @@ V. Rechtspflege
 Verfahren
 Soweit das Bundesrecht und dieses Gesetz nichts Abweichendes regeln, richtet sich das
 Verfahren nach dem Gesetz über die Verwaltungsrechtspflege.
-§ 25
+§ 25 11
 
 Rechtsmittel
 
-Verfügungen des Amtes für Migration können, mit Ausnahme der Verfügungen betreffend Zwangsmassnahmen gemäss den Artikeln 73 ff. AuG, mit Verwaltungsbeschwerde
-beim Justiz- und Sicherheitsdepartement angefochten werden. Gegen den Beschwerdeentscheid ist die Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht zulässig.
+1
+
+Das Zwangsmassnahmengericht überprüft die Rechtmässigkeit und die Angemessenheit einer kurzfristigen Festhaltung nach Artikel 73 AuG, einer Vorbereitungshaft nach
+Artikel 75 AuG, einer Ausschaffungshaft nach den Artikeln 76 und 77 AuG und einer
+Durchsetzungshaft nach Artikel 78 AuG.
+2
+Gegen Verfügungen des Amtes für Migration zur Ein- oder Ausgrenzung nach Artikel
+74 AuG sowie gegen die Entscheide des Zwangsmassnahmengerichtes ist die Beschwerde an den Einzelrichter oder die Einzelrichterin des Verwaltungsgerichtes zulässig.
+3
+
+Die übrigen Verfügungen des Amtes für Migration können mit Verwaltungsbeschwerde beim Justiz- und Sicherheitsdepartement angefochten werden. Gegen den Beschwerdeentscheid ist die Verwaltungsgerichtsbeschwerde zulässig.
 
 § 26
 
 Aufsicht
+
 Die Aufsicht auf dem Gebiet des Ausländerrechts ist Sache des Justiz- und Sicherheitsdepartementes.
+10
 
-§ 27
+Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren
+vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129).
+Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren
+vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129).
 
-Vollzug
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
-1
-
-2
-
-Er setzt im Rahmen der bundesrechtlichen Vorschriften die Gebühren fest.
+11
 
 8
 
 Nr. 7
+
+§ 27
+
+Vollzug
+
+1
+
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
+2
+
+Er setzt im Rahmen der bundesrechtlichen Vorschriften die Gebühren fest.
 
 VI. Schlussbestimmungen
 § 28
@@ -423,33 +421,33 @@ VI. Schlussbestimmungen
 Änderung von Erlassen
 
 Die folgenden Erlasse werden gemäss Anhang geändert:
-a. Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 19489,
-b. Gesetz über die Kantonspolizei vom 27. Januar 199810,
-c. Steuergesetz vom 22. November 199911,
-d. Gastgewerbegesetz vom 15. September 199712,
-e. Registergesetz vom 25. Mai 200913.
+a. Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948 12,
+b. Gesetz über die Kantonspolizei vom 27. Januar 1998 13,
+c. Steuergesetz vom 22. November 1999 14,
+d. Gastgewerbegesetz vom 15. September 1997 15,
+e. Registergesetz vom 25. Mai 2009 16.
 
 § 29
 
 Inkrafttreten
 
-Das Gesetz tritt am 1. Januar 2010 in Kraft. Es unterliegt dem fakultativen Referendum.14
+Das Gesetz tritt am 1. Januar 2010 in Kraft. Es unterliegt dem fakultativen Referendum. 17
 
 Luzern, 14. September 2009
 Im Namen des Kantonsrates
 Der Präsident: Adrian Borgula
 Der Staatsschreiber: Markus Hodel
 
-9
+12
 
 SRL Nr. 5
 SRL Nr. 350
 SRL Nr. 620
-12
+15
 SRL Nr. 980
-13
+16
 SRL Nr. 25
-14
+17
 Die Referendumsfrist lief am 18. November 2009 unbenützt ab (K 2009 3217).
-10
-11
+13
+14
