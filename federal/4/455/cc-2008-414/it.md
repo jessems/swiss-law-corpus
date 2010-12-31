@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn)"
 short: "LPAn"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20080901-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455
 
 (LPAn)
-del 16 dicembre 2005 (Stato 1° settembre 2008)
+del 16 dicembre 2005 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 80 capoversi 1 e 2 nonché 120 capoverso 2 della Costituzione
@@ -477,7 +477,7 @@ un animale, o lo pone in stato d’ansietà, senza che ciò sia indispensabile p
 conseguire lo scopo previsto;
 
 Le pene devono essere interpretate in applicazione dell’art. 333 cpv. 2–5 del Codice
-penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
+penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
 
 Protezione degli animali. LF
 
@@ -578,10 +578,7 @@ Art. 31
 
 Azione penale
 
-1 L’azione penale e il giudizio dei reati incombono ai Cantoni. L’autorità federale
-
-competente può promuovere un’azione d’ufficio ai sensi dell’articolo 258 della
-legge federale del 15 giugno 193412 sulla procedura penale.
+1 L’azione penale e il giudizio dei reati incombono ai Cantoni. ...12
 2 L’autorità federale competente persegue e giudica le infrazioni di cui all’arti-
 
 colo 27. Se vi è simultaneamente un’infrazione alla legge federale del 18 marzo
@@ -611,6 +608,7 @@ Cantoni possono prevedere un’esecuzione a livello regionale.
 3 Il Consiglio federale determina in qual misura i centri di detenzione di animali
 
 devono essere controllati e secondo quali modalità dev’essere sorvegliato lo svolgimento degli esperimenti sugli animali. Il controllo delle aziende di detenzione degli
+
 11
 12
 13
@@ -622,7 +620,8 @@ devono essere controllati e secondo quali modalità dev’essere sorvegliato lo 
 10
 
 RS 313.0
-RS 312.0
+Per. abrogato dal n. II 12 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
+autorità penali, con effetto dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 RS 631.0
 RS 817.0
 RS 916.40
@@ -798,11 +797,11 @@ Data dell’entrata in vigore: 1° settembre 200821
 20
 21
 
-[RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 allegato n. 3,
-2006 2197 allegato n. 45]
+[RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006
+2197 all. n. 45]
 RS 173.32. La legge è entrata in vigore il 1° gen. 2007.
 L’iniziativa popolare è stata ritirata (vedi FF 2006 341).
-DCF del 23 apr. 2008 (RU 2008 2977)
+DCF del 23 apr. 2008.
 
 13
 

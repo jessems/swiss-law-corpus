@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Tierschutzgesetz vom 16. Dezember 2005 (TSchG)"
 short: "TSchG"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20080901-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Tierschutzgesetz
 455
 
 (TSchG)
-vom 16. Dezember 2005 (Stand am 1. September 2008)
+vom 16. Dezember 2005 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 80 Absätze 1 und 2 sowie 120 Absatz 2
@@ -147,12 +147,11 @@ Allgemeine Anforderungen
 
 Wohlergehen notwendige Beschäftigung und Bewegungsfreiheit sowie soweit nötig
 Unterkunft gewähren.
-2 Nach
+2 Nach Anhören der interessierten Kreise erlässt der Bundesrat unter Berücksichti-
 
-Anhören der interessierten Kreise erlässt der Bundesrat unter Berücksichtigung der wissenschaftlichen Erkenntnisse und nach dem Stand der Erfahrung
-und der technischen Entwicklung Vorschriften über das Halten von Tieren, namentlich Mindestanforderungen. Er verbietet Haltungsarten, die den Grundsätzen des
-Tierschutzes widersprechen.
-
+gung der wissenschaftlichen Erkenntnisse und nach dem Stand der Erfahrung und
+der technischen Entwicklung Vorschriften über das Halten von Tieren, namentlich
+Mindestanforderungen. Er verbietet Haltungsarten, die den Grundsätzen des Tierschutzes widersprechen.
 3 Er kann die Anforderungen festlegen an die Aus- und Weiterbildung der Tierhalte-
 
 rinnen und Tierhalter sowie der Personen, die Tiere ausbilden.
@@ -479,7 +478,8 @@ zu 20 000 Franken.
 8
 
 Die angedrohten Strafen sind in Anwendung von Art. 333 Abs. 2–5 des Strafgesetzbuches
-(SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren.
+(SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu
+interpretieren.
 
 455
 
@@ -570,10 +570,7 @@ Art. 31
 
 Strafverfolgung
 
-1 Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone. Die
-
-zuständige Bundesbehörde kann im Sinne von Artikel 258 des Bundesgesetzes vom
-15. Juni 193412 über die Bundesstrafrechtspflege Amtsklage erheben.
+1 Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone. …12
 2 Die zuständige Bundesbehörde untersucht und beurteilt Widerhandlungen nach
 
 Artikel 27. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom
@@ -611,7 +608,12 @@ Landwirtschaft, Tierseuchen und Lebensmittel verlangt werden.
 Vollzug an der Zollgrenze, die Durchführung des Bewilligungsverfahrens
 nach Artikel 7 Absatz 2 und die Überwachung des internationalen Handels mit
 Tieren und Tierprodukten sind Sache des Bundes.
+Art. 33
 
+Kantonale Fachstelle
+
+Die Kantone errichten je eine Fachstelle unter der Verantwortung der Kantonstierärztin oder des Kantonstierarztes, die geeignet ist, den Vollzug dieses Gesetzes und
+der gestützt darauf erlassenen Vorschriften sicherzustellen.
 12
 13
 14
@@ -621,7 +623,8 @@ Tieren und Tierprodukten sind Sache des Bundes.
 
 10
 
-SR 312.0
+Aufgehoben durch Anhang Ziff. II 12 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 SR 631.0
 SR 817.0
 SR 916.40
@@ -632,12 +635,6 @@ SR 923.0
 
 Tierschutzgesetz
 
-Art. 33
-
-Kantonale Fachstelle
-
-Die Kantone errichten je eine Fachstelle unter der Verantwortung der Kantonstierärztin oder des Kantonstierarztes, die geeignet ist, den Vollzug dieses Gesetzes und
-der gestützt darauf erlassenen Vorschriften sicherzustellen.
 Art. 34
 
 Kantonale Kommission für Tierversuche
@@ -690,13 +687,6 @@ in Bund und Kantonen bleibt vorbehalten.
 
 Bundesrat und die Kantone können die beauftragten Organisationen und
 Firmen ermächtigen, für ihre Tätigkeit Gebühren in Rechnung zu stellen.
-
-11
-
-455
-
-Natur- und Heimatschutz
-
 Art. 39
 
 Zutrittsrecht
@@ -704,6 +694,13 @@ Zutrittsrecht
 Die mit dem Vollzug dieses Gesetzes beauftragten Behörden haben Zutritt zu den
 Räumen, Einrichtungen, Fahrzeugen, Gegenständen und Tieren; dabei haben sie die
 Eigenschaft der Organe der gerichtlichen Polizei.
+
+11
+
+455
+
+Natur- und Heimatschutz
+
 Art. 40
 
 Oberaufsicht des Bundes
@@ -757,18 +754,6 @@ Art. 44
 Die chirurgische Kastration von Ferkeln ohne Schmerzausschaltung ist ab 1. Januar
 2009 verboten. Sollte bis zu diesem Zeitpunkt keine praxistaugliche Alternativmethode zur Verfügung stehen, so kann der Bundesrat das Inkrafttreten dieses Verbots
 um höchstens zwei Jahre hinausschieben.
-
-18
-
-12
-
-[AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
-2006 2197 Anhang Ziff. 45]
-
-455
-
-Tierschutzgesetz
-
 Art. 45
 
 Übergangsbestimmung zum Rechtsschutz
@@ -776,6 +761,18 @@ Art. 45
 Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 200519 wird der
 Rechtsschutz in Ergänzung zu den allgemeinen Bestimmungen über die Bundesrechtspflege wie folgt geregelt: Die Rekurskommission EVD beurteilt Beschwerden
 gegen Verfügungen des Bundesamtes für Veterinärwesen.
+18
+19
+
+12
+
+[AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
+2006 2197 Anhang Ziff. 45]
+SR 173.32. Dieses Gesetz ist am 1. Jan. 2007 in Kraft getreten.
+
+Tierschutzgesetz
+
+455
 
 3. Abschnitt: Referendum und Inkrafttreten
 Art. 46
@@ -786,13 +783,11 @@ zeitgemässen Tierschutz (Tierschutz-Ja!)» zurückgezogen oder abgelehnt wird20
 
 Datum des Inkrafttretens: 1. September 200821
 
-19
 20
 21
 
-SR 173.32. Dieses Gesetz ist am 1. Jan. 2007 in Kraft getreten.
 Die Volksinitiative wurde zurückgezogen (siehe BBl 2006 355).
-BRB vom 23. April 2008 (AS 2008 2977)
+BRB vom 23. April 2008
 
 13
 
