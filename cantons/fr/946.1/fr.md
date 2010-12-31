@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "946.1"
 title: "Gesetz über die Spielapparate und Spielsalons"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/25141/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/25144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5590"
 format: "pdf"
 ---
@@ -33,20 +33,25 @@ d’adresse et d’appareils de distraction accessibles au public ;
 b) l’exploitation et la fréquentation de salons de jeu ouverts au public.
 2…
 Art. 2
+
 But
+
 La présente loi vise à :
 a) assurer une exploitation des jeux sûre et transparente ;
 b) prévenir les effets sociaux néfastes liés à l’utilisation d’appareils à sous
 servant aux jeux d’adresse ;
 c) protéger la jeunesse.
+
 1
 
 Appareils et salons de jeu – L
 
+Art. 3
+
 946.1
 
-Art. 3
 Définitions
+
 Au sens de la présente loi, on entend par :
 a) appareils de jeu les appareils à sous servant aux jeux d’adresse et les
 appareils de distraction ;
@@ -57,19 +62,26 @@ prestation de jeu ne permettant pas la réalisation d’un gain ;
 d) exploitant d’appareils de jeu toute personne physique ou morale qui
 exploite à des fins commerciales un ou plusieurs appareils de jeu dont
 elle est propriétaire ou dont elle a la disposition exclusive ;
-e) salon de jeu tout local commercial dans lequel sont installés et
-exploités des appareils de jeu accessibles au public, à l’exclusion des
+e) salon de jeu tout local commercial dans lequel sont installés et exploités
+des appareils de jeu accessibles au public, à l’exclusion des
 établissements publics visés par la législation sur les établissements
 publics et la danse.
 CHAPITRE 2
 Organes d’application
 Art. 4
+
 Conseil d’Etat
+
 1 Le Conseil d’Etat exerce la haute surveillance en matière d’appareils de
+
 jeu et de salons de jeu.
 2 Il édicte les dispositions d’exécution de la présente loi.
 Art. 5
+
 Direction
+
+1
+
 La Direction en charge de la police du commerce 1) (ci-après : la
 Direction) veille à l’application de la présente loi et de ses dispositions
 d’exécution.
@@ -79,21 +91,23 @@ b) autoriser l’interruption de l’exploitation d’un salon de jeu ;
 c) ...
 d) …
 3…
-1
-
 1) Actuellement : Direction de la sécurité et de la justice.
 
 2
 
 Appareils et salons de jeu – L
 
+Art. 6
+
 946.1
 
-Art. 6
 Service
+
 1 Le Service de la police du commerce (ci-après : le Service) est l’organe
+
 d’exécution de la Direction.
 2 Il est en outre compétent pour :
+
 a) octroyer et retirer l’autorisation d’exploiter des appareils de jeu ;
 b) renouveler les patentes des salons de jeu ;
 c) facturer le montant de la taxe d’exploitation des appareils de jeu ;
@@ -113,19 +127,22 @@ c) l’observation des restrictions d’âge ;
 d) l’observation des heures d’ouverture et de fermeture des salons de jeu.
 2 Elle peut être chargée par le Service de procéder à d’autres contrôles.
 Art. 8
+
 Préfet
+
 Le préfet est compétent pour prononcer la fermeture provisoire d’un salon
 de jeu en cas de désordre.
 CHAPITRE 3
 Voies de droit
 Art. 9
-1 Les décisions prises en application de la présente loi sont sujettes à
+Les décisions prises en application de la présente loi sont sujettes à
 recours, conformément au code de procédure et de juridiction
 administrative.
 2 Toutefois, les décisions fixant la taxe d’exploitation d’un appareil de jeu
 peuvent, dans les trente jours, faire l’objet d’une réclamation auprès du
 Service. Les décisions sur réclamation sont sujettes à recours au Tribunal
 cantonal.
+1
 
 3
 
@@ -145,8 +162,8 @@ pour un lieu déterminé.
 2 L’autorisation est annuelle. Elle est délivrée pour une période s’étendant
 du 1er janvier au 31 décembre.
 3 L’autorité peut assortir l’autorisation de charges.
-4 Le règlement d’exécution détermine les genres d’autorisations en
-fonction de la nature et du genre de l’appareil.
+4 Le règlement d’exécution détermine les genres d’autorisations en fonction
+de la nature et du genre de l’appareil.
 Art. 11
 …
 Art. 12
@@ -171,37 +188,37 @@ Lieu d’exploitation
 
 publics visés par la loi sur les établissements publics et la danse ainsi que
 dans des salons de jeu.
+2 L’exploitation des appareils à sous servant aux jeux d’adresse est toutefois
+interdite dans les établissements publics pourvus d’une patente G ou K.
 4
 
 Appareils et salons de jeu – L
 
 946.1
 
-2
-
-L’exploitation des appareils à sous servant aux jeux d’adresse est
-toutefois interdite dans les établissements publics pourvus d’une patente G
-ou K. Dans les établissements pourvus d’une patente H ou I, elle est
-autorisée lorsque le titulaire de la patente doit être au bénéfice d’un
-certificat cantonal de capacité professionnelle pour exploitant
-d’établissement public.
+Dans les établissements pourvus d’une patente H ou I, elle est autorisée
+lorsque le titulaire de la patente doit être au bénéfice d’un certificat
+cantonal de capacité professionnelle pour exploitant d’établissement public.
 Art. 14
-…
 
 Emplacement des appareils dans les établissements publics
 
-Art. 15
 …
+Art. 15
 
 Nombre d’appareils dans les établissements publics
 
+…
 Art. 16
 Appareils interdits
 Les appareils de jeu contraires aux mœurs ou dangereux sont interdits.
 Art. 17
+
 Contrôle et séquestre
+
 1 L’autorité peut en tout temps contrôler et expertiser les appareils de jeu.
 2 Elle peut procéder au séquestre des appareils aux fins de contrôle ou
+
 d’expertise lorsque des indices permettent de soupçonner que l’appareil ne
 répond pas aux prescriptions légales.
 2. Appareils à sous servant aux jeux d’adresse
@@ -212,31 +229,36 @@ dans les établissements publics
 1 Les appareils à sous servant aux jeux d’adresse doivent être installés dans
 un endroit où l’exploitant de l’établissement public peut les avoir sous sa
 surveillance constante.
-2 Il est interdit d’installer un appareil à sous servant aux jeux d’adresse
-dans un couloir ou une cage d’escalier.
+2 Il est interdit d’installer un appareil à sous servant aux jeux d’adresse dans
+un couloir ou une cage d’escalier.
 3 L’exploitant de l’établissement public est responsable de l’observation de
 cette disposition.
-Art. 17b Nombre d’appareils dans les établissements publics
+Art. 17b
+
+Nombre d’appareils dans les établissements publics
+
 L’exploitant d’un établissement public ne peut mettre à la disposition de sa
 clientèle plus de deux appareils à sous servant aux jeux d’adresse.
+Art. 18
+
+Mise
+
+La mise ne doit pas être supérieure à 2 francs par partie et par appareil.
+Art. 19
+Gains
+La valeur des gains ne peut pas être supérieure à 50 francs.
 
 5
 
 Appareils et salons de jeu – L
 
-946.1
-
-Art. 18
-Mise
-La mise ne doit pas être supérieure à 2 francs par partie et par appareil.
-Art. 19
-Gains
-La valeur des gains ne peut pas être supérieure à 50 francs.
 Art. 20
-…
+
+946.1
 
 Réserve d’argent
 
+…
 Art. 21
 Compteur
 1 Tout appareil à sous servant aux jeux d’adresse doit être muni d’un
@@ -253,7 +275,6 @@ Protection des mineurs
 1 L’utilisation d’appareils à sous servant aux jeux d’adresse est interdite
 
 aux personnes âgées de moins de 18 ans révolus.
-
 2 L’interdiction doit être affichée sur l’appareil.
 3 L’exploitant de l’établissement public est responsable de l’observation de
 
@@ -269,29 +290,31 @@ Régime de patente
 a) En général
 1 Tout exploitant de salon de jeu doit être au bénéfice d’une patente. Cette
 patente est personnelle et intransmissible.
-6
-
-Appareils et salons de jeu – L
-
-946.1
-
 2 La patente est octroyée pour une période de cinq ans et pour des locaux
-
 déterminés.
-Si l’exploitant d’un salon de jeu n’est pas lui-même propriétaire de
+3 Si l’exploitant d’un salon de jeu n’est pas lui-même propriétaire de
 l’immeuble dans lequel il entend établir son commerce, il doit avoir le
 consentement du propriétaire.
 4 La délivrance d’une patente de salon de jeu ne dispense pas de
 l’obligation d’obtenir les autorisations nécessaires à l’exploitation des
 appareils installés dans le salon de jeu.
-3
+
+6
+
+Appareils et salons de jeu – L
 
 Art. 25
+
+946.1
+
 b) Personne morale
+
 Si une personne morale entend exploiter un salon de jeu, la patente est
 accordée à un gérant responsable.
 Art. 26
+
 c) Conditions personnelles
+
 La patente est accordée à la personne qui :
 a) est de nationalité suisse, ressortissante d’un Etat membre de l’Union
 européenne ou de l’Association européenne de libre-échange ou, pour
@@ -302,8 +325,8 @@ c) a l’exercice des droits civils ;
 d) ne fait pas l’objet d’un acte de défaut de biens ;
 e) offre, par ses antécédents et son comportement, toute garantie que le
 salon de jeu soit exploité conformément aux dispositions de la présente
-loi et aux prescriptions en matière de sécurité sociale, de droit du
-travail et de police des étrangers.
+loi et aux prescriptions en matière de sécurité sociale, de droit du travail
+et de police des étrangers.
 Art. 27
 d) Décès du titulaire de la patente
 En cas de décès du titulaire de la patente, le conjoint ou le partenaire
@@ -313,21 +336,11 @@ jusqu’à l’échéance de celle-ci, dans la mesure où ils remplissent les
 conditions de l’article 26.
 Art. 28
 e) Salon de jeu en construction ou en transformation
-Lorsqu’un bâtiment n’est pas encore construit ou se trouve en
+1 Lorsqu’un bâtiment n’est pas encore construit ou se trouve en
 transformation, une patente peut être octroyée à l’exploitant ou subsister à
 la condition que l’exploitation puisse débuter ou être reprise dans un délai
 n’excédant pas douze mois.
-
-1
-
-7
-
-Appareils et salons de jeu – L
-
-946.1
-
 2 Le propriétaire qui n’exploite pas le salon de jeu peut dans ces cas et à
-
 cette même condition recevoir l’assurance qu’une patente sera octroyée à
 l’exploitant remplissant les conditions légales.
 3 Ces délais peuvent être prolongés pour de justes motifs.
@@ -336,8 +349,14 @@ Art. 29
 Obligation d’exploiter
 
 1 Le titulaire de la patente doit exploiter le salon de jeu.
-2 L’exploitation ne peut, sans autorisation, être interrompue pendant plus
-de quatre mois consécutifs.
+2 L’exploitation ne peut, sans autorisation, être interrompue pendant plus de
+
+quatre mois consécutifs.
+7
+
+Appareils et salons de jeu – L
+
+946.1
 
 Art. 30
 
@@ -369,18 +388,14 @@ c) Nouvelle demande de patente
 lequel l’exploitant de salon de jeu ne peut présenter une nouvelle demande
 de patente.
 2 Ce délai court dès le jour où la décision de retrait est devenue exécutoire.
-
-8
-
-Appareils et salons de jeu – L
-
-946.1
-
 CHAPITRE 2
 Prescriptions particulières
 Art. 33
+
 Clause du besoin
+
 1 Une patente d’exploitant de salon de jeu ne peut être octroyée que pour
+
 une commune comptant au moins 3000 habitants ; une patente
 supplémentaire peut être octroyée par tranche de 5000 habitants en plus.
 2 Toutefois, pour les communes à vocation touristique, la première patente
@@ -390,6 +405,13 @@ Art. 34
 Implantation des salons de jeu
 
 1…
+
+8
+
+Appareils et salons de jeu – L
+
+946.1
+
 2
 
 L’exploitation d’un salon de jeu est exclue à proximité d’écoles, de
@@ -397,12 +419,17 @@ centres hospitaliers ou d’établissements analogues.
 3 Un salon de jeu ne peut être ouvert dans les locaux d’un établissement
 public ou d’un commerce ni être en communication directe avec ceux-ci.
 Art. 35
+
 Nombre d’appareils à sous servant aux jeux d’adresse
-L’exploitant d’un salon de jeu ne peut mettre à la disposition de sa
-clientèle plus de cinq appareils à sous servant aux jeux d’adresse.
+
+L’exploitant d’un salon de jeu ne peut mettre à la disposition de sa clientèle
+plus de cinq appareils à sous servant aux jeux d’adresse.
 Art. 36
+
 Sécurité et salubrité des locaux
+
 1 Tout salon de jeu doit répondre aux exigences de sécurité, de salubrité et
+
 d’hygiène prévues par la législation spéciale en matière de police des
 constructions, de police du feu et de police de santé. Les dispositions en
 matière de protection de l’environnement demeurent réservées.
@@ -411,64 +438,80 @@ concernant les locaux.
 CHAPITRE 3
 Exploitation du salon de jeu
 Art. 37
+
 Activités interdites
+
 1 Les salons de jeu ne peuvent être affectés qu’à l’exploitation d’appareils
+
 de jeu.
-2 Sont notamment interdites la vente et la location de tout genre, à
+Sont notamment interdites la vente et la location de tout genre, à
 l’exception des distributeurs de boissons sans alcool et d’aliments.
+
+2
+
+Art. 38
+
+Heures d’ouverture et de fermeture
+
+1 Du lundi au samedi, les salons de jeu peuvent être ouverts de 9 à 23
+
+heures.
+2 Le dimanche et les jours fériés, ils peuvent être ouverts de 14 à 23 heures.
+
+Art. 39
+
+Protection des mineurs
+
+1 Les personnes âgées de moins de 18 ans révolus n’ont pas accès aux
+
+salons de jeu.
+2 Cette interdiction doit être affichée à l’entrée du salon de jeu.
+3
+
+L’exploitant du salon de jeu est responsable de l’observation de ces
+prescriptions. Il doit signaler toute violation de la limitation d’âge à la
+police.
+
 9
 
 Appareils et salons de jeu – L
 
-946.1
-
-Art. 38
-Heures d’ouverture et de fermeture
-1 Du lundi au samedi, les salons de jeu peuvent être ouverts de 9 à 23
-heures.
-2 Le dimanche et les jours fériés, ils peuvent être ouverts de 14 à 23
-heures.
-Art. 39
-Protection des mineurs
-1 Les personnes âgées de moins de 18 ans révolus n’ont pas accès aux
-salons de jeu.
-2 Cette interdiction doit être affichée à l’entrée du salon de jeu.
-3 L’exploitant du salon de jeu est responsable de l’observation de ces
-prescriptions. Il doit signaler toute violation de la limitation d’âge à la
-police.
 Art. 40
+
+946.1
 
 Ordre et tranquillité publics
 
 1 L’exploitant du salon de jeu est responsable du maintien de l’ordre dans
 
 ses locaux ; en cas de nécessité, il fait appel à la police.
-2 Il prend toutes les mesures nécessaires pour que l’exploitation du salon
-de jeu n’incommode pas le voisinage.
-3 Si les circonstances l’exigent, des charges tendant à sauvegarder l’ordre
-et la tranquillité publics peuvent lui être imposées.
+2 Il prend toutes les mesures nécessaires pour que l’exploitation du salon de
+
+jeu n’incommode pas le voisinage.
+3 Si les circonstances l’exigent, des charges tendant à sauvegarder l’ordre et
+
+la tranquillité publics peuvent lui être imposées.
 4 En cas de désordre, la fermeture provisoire peut être ordonnée pour une
+
 durée ne dépassant pas trente jours.
 Art. 41
+
 Obligations du client
+
 Le client d’un salon de jeu ne doit pas troubler l’ordre dans l’établissement
 et doit se conformer aux injonctions de l’exploitant.
 TITRE IIIa
 Régime particulier aux maisons de jeu
 Art. 41a
 ...
-
-10
-
-Appareils et salons de jeu – L
-
-946.1
-
 TITRE IV
 Emoluments et taxes
 Art. 42
+
 Principes
+
 1 Le canton prélève les contributions suivantes en matière d’appareils de
+
 jeu et de salons de jeu :
 a) un émolument d’octroi et de renouvellement de la patente ;
 b) une taxe d’exploitation.
@@ -478,13 +521,22 @@ Emoluments
 Le Conseil d’Etat fixe le tarif des émoluments perçus pour les décisions
 prises en application de la présente loi.
 Art. 44
+
 Taxes d’exploitation
+
 1 La taxe d’exploitation d’un appareil de jeu est fixée :
+
 a) pour un appareil à sous servant aux jeux d’adresse, à 7 ‰ des mises
 enregistrées par le compteur ;
-b) pour un appareil de distraction, entre un montant minimal de 100
-francs et un montant maximal de 500 francs, selon le genre de
-l’appareil déterminé par le règlement d’exécution.
+10
+
+Appareils et salons de jeu – L
+
+946.1
+
+b) pour un appareil de distraction, entre un montant minimal de 100 francs
+et un montant maximal de 500 francs, selon le genre de l’appareil
+déterminé par le règlement d’exécution.
 2 Elle est prélevée annuellement.
 3 Le produit de la taxe prélevée sur l’exploitation des appareils à sous
 servant aux jeux d’adresse est affecté à raison de 2 ‰ à des projets sociaux
@@ -500,13 +552,6 @@ remettre au Service, dans un délai fixé par celui-ci, une déclaration
 indiquant, avec les justificatifs nécessaires, le montant des mises
 enregistrées au 31 décembre de chaque année.
 2 Il signe et date la déclaration.
-
-11
-
-Appareils et salons de jeu – L
-
-946.1
-
 Art. 47
 
 Taxation d’office des appareils à sous servant aux jeux
@@ -522,20 +567,31 @@ d’arbitraire.
 3 La taxation d’office se fait en tenant compte du type de l’appareil et de
 son lieu d’installation.
 Art. 48
+
 Réduction des taxes sur les appareils de distraction
+
 1 La taxe d’exploitation d’un appareil de distraction est diminuée de moitié
+
 si l’appareil cesse d’être exploité au cours du premier semestre ou s’il est
 installé au cours du second semestre de l’année.
 2…
+
+11
+
+Appareils et salons de jeu – L
+
 Art. 49
+
+946.1
 
 Débiteur
 
 1 La taxe d’exploitation et les émoluments concernant les appareils de jeu
 
 sont dus par l’exploitant de l’appareil.
-2 La taxe d’exploitation et les émoluments concernant les salons de jeu
-sont dus par le titulaire de la patente.
+2 La taxe d’exploitation et les émoluments concernant les salons de jeu sont
+
+dus par le titulaire de la patente.
 TITRE V
 Dispositions pénales, transitoires et finales
 CHAPITRE PREMIER
@@ -549,16 +605,10 @@ Sanctions
 cas de récidive dans les cinq ans à compter du moment de l’infraction :
 a) celui qui exploite un appareil de jeu sans être au bénéfice d’une
 autorisation d’exploiter ;
-12
-
-Appareils et salons de jeu – L
-
-946.1
-
 b) l’exploitant d’un établissement public qui tolère dans ses locaux des
 appareils de jeu non autorisés ;
-c) l’exploitant d’appareils de jeu qui contrevient aux obligations
-contenues aux articles 13 al. 1, 16, 18, 19, 21, 22 et 23 al. 2 ;
+c) l’exploitant d’appareils de jeu qui contrevient aux obligations contenues
+aux articles 13 al. 1, 16, 18, 19, 21, 22 et 23 al. 2 ;
 d) l’exploitant d’un établissement public qui contrevient aux obligations
 contenues dans les articles 13 al. 2, 17a, 17b et 23 al. 1 et 3 ;
 e) celui qui exploite un salon de jeu sans être au bénéfice d’une patente ;
@@ -573,31 +623,34 @@ a) le mineur qui, refusant de se conformer aux injonctions de l’exploitant,
 trouble l’ordre dans un salon de jeu ;
 b) le mineur qui contrevient aux dispositions des articles 23 al. 1 et 39 al.
 1.
+
+12
+
+Appareils et salons de jeu – L
+
 Art. 51
+
+946.1
+
 Procédure
-La peine est prononcée par le préfet conformément au code de procédure
-pénale.
+
+La peine est prononcée par le préfet conformément à la loi sur la justice.
 CHAPITRE 2
 Dispositions transitoires et finales
 Art. 52 à 54
 ...
+Art. 55
 
 Dispositions transitoires
 
-Art. 55
 Entrée en vigueur
+
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
 date d’entrée en vigueur. 1)
 1) Date d'entrée en vigueur : 1er
 
 janvier 1993, à l’exception des art. 18 et 22
-dont l’entrée en vigueur a été fixée au 1er juillet 1994 (ACE 30.6.1992,
-modifié par ACE 1.12.1992).
+dont l’entrée en vigueur a été fixée au 1er juillet 1994 (ACE 30.6.1992, modifié
+par ACE 1.12.1992).
 
 13
-
-Appareils et salons de jeu – L
-
-946.1
-
-14
