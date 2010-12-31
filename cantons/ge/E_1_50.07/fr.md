@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.07"
 title: "Règlement fixant le tarif des émoluments du registre foncier"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/174284/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31316"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ Tableau historique
 du 7 septembre 1988
 (Entrée en vigueur : 1 er octobre 1988)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 93 de la loi d’application du code civil et du code des obligations, du 7 mai 1981,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 235 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (7),
 arrête :
 
 Chapitre I Dispositions générales
@@ -235,6 +235,7 @@ Entrée en vigueur
 09.06.1997
 28.02.2006
 03.11.2010
+01.01.2011
 
 26.10.1989
 30.12.1989
@@ -242,6 +243,7 @@ Entrée en vigueur
 19.06.1997
 28.02.2006
 11.11.2010
+01.01.2011
 
 Modifications :
 1. n. : 8/e
@@ -250,3 +252,4 @@ Modifications :
 4. n. : 7/3; n.t. : 8/e
 5. n.t. : rectification selon 7C/1, B 2 05 (10)
 6. n.t. : 9/1b
+7. n.t. : rectification selon 7C/1, B 2 05 (cons.)
