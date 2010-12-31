@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.5"
 title: "Verordnung über die kantonalen Polizeigefängnisse"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/120119/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/120121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21749"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ der Direktion der Justiz und des Innern9 sowie der Sicherheitsdirektion11 zusamm
 § 3. 1 Der Gefängnisdienst hat die ihm von den zuständigen Stellen Verwahrung der
 zugewiesenen Personen aufzunehmen. Männer und Frauen, Jugend- Gefangenen
 liche und Erwachsene sind stets getrennt unterzubringen.
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
@@ -127,7 +127,7 @@ den Verhaftsgrund Auskunft gibt.
 5 Die Belegung der einzelnen Zellen ist laufend in einem Verzeichnis festzuhalten.
 6 Die Personalien sind auf ihre Richtigkeit zu überprüfen.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
 
@@ -219,7 +219,7 @@ Gefängnisdienst in besonderen Zellen untergebracht.
 Gründen einer besonderen Überwachung bedürfen, sind nach Möglichkeit in einer Zelle mit Fernsehüberwachung unterzubringen. Der
 Betroffene ist über diese Überwachung zu informieren.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 5
 
@@ -312,7 +312,7 @@ kantonale Polizeikommandant auf Verlangen des Gefangenen einen
 anderen Arzt. Der Gefangene hat sich den ärztlichen Anordnungen zu
 unterziehen.
 2 Zahnärztliche Behandlungen erfolgen nur, soweit sie unaufschiebbar sind.
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 7
 
@@ -381,14 +381,12 @@ sind nicht zugelassen.
 3 Aus betrieblichen Gründen können die Besuche eingeschränkt
 werden, soweit es sich nicht um Besprechungen mit dem Verteidiger,
 Seelsorger, Vormund oder Vertretern von Behörden und bei Ausländern dem konsularischen Vertreter seines Heimatstaates handelt.
-§ 39.8 1 Besuche sind in der Regel nur von Montag bis Samstag Abwicklung
-von 08.00–10.45 Uhr und 11.45–16.30 Uhr zulässig. Besucher dürfen des Besuchs
-dem Gefangenen nichts direkt übergeben oder von ihm direkt entgegennehmen. Vorbehältlich von Art. 46 Ziffer 3 StGB4 und § 18 StPO2
-werden die Besuche beaufsichtigt. Die Kleider der Besucher und die
-mitgebrachten Effekten können vorgängig kontrolliert und durchsucht werden. In begründeten Fällen kann der Gefängnisdienst Besuche ausserhalb der festgesetzten Besuchszeiten bewilligen.
-2 Besuche bei Personen in Vorbereitungs- und Ausschaffungshaft
-erfolgen unbeaufsichtigt, sofern nicht Sicherheitsgründe im Einzelfall
-eine Beaufsichtigung erfordern.
+§ 39.13 Besuche sind in der Regel nur von Montag bis Samstag von Abwicklung
+08.00–10.45 Uhr und 11.45–16.30 Uhr zulässig. Besucher dürfen dem des Besuchs
+Gefangenen nichts direkt übergeben oder von ihm direkt entgegennehmen. Die Besuche werden nach Massgabe von Art. 84 StGB3 und
+Art. 235 StPO4 beaufsichtigt. Die Kleider der Besucher und die mitgebrachten Effekten können vorgängig kontrolliert und durchsucht
+werden. In begründeten Fällen kann der Gefängnisdienst Besuche
+ausserhalb der festgesetzten Besuchszeiten bewilligen.
 § 40. 1 Der Briefverkehr der Gefangenen ist nicht beschränkt.
 Briefe
 2 Die zuständige Stelle kann den Briefverkehr beschränken, wenn
@@ -401,7 +399,7 @@ Sendung ein Sicherheitsrisiko darstellen.6
 Gefangenen zuständige Stelle werden unkontrolliert an die zuständige
 Aufsichtsinstanz weitergeleitet.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 9
 
@@ -461,18 +459,18 @@ Verordnung über die kantonalen Polizeigefängnisse
 6. unerlaubte Kontaktnahme mit Mitgefangenen oder Personen ausserhalb des Gefängnisses,
 7. Ausbruch, Entweichung oder Versuch dazu,
 8. Anstiftung oder Gehilfenschaft zu Disziplinarvergehen anderer
-Gefangener gemäss Ziffer 1–7.
+Gefangener gemäss Ziff. 1–7.
 § 45. Nach Abklärung des Sachverhaltes, bei welchem der Be- Disziplinarschwerte anzuhören ist, wird der Disziplinarentscheid von der zustän- verfahren
 digen Stelle mit kurzer Begründung zuhanden der Personalakten des
 Gefangenen schriftlich abgefasst. Der Disziplinarentscheid ist dem
 Gefangenen mit kurzer Begründung mündlich, in den Fällen von § 43
-Ziffer 3 und 4 schriftlich mitzuteilen. Der Gefangene ist auf das Rekursrecht aufmerksam zu machen.
-§ 46. Die Disziplinarmassnahmen gemäss § 43 Ziffer 1 und 2 wer- Zuständigkeit
+Ziff. 3 und 4 schriftlich mitzuteilen. Der Gefangene ist auf das Rekursrecht aufmerksam zu machen.
+§ 46. Die Disziplinarmassnahmen gemäss § 43 Ziff. 1 und 2 wer- Zuständigkeit
 den vom kantonalen Chef der Sicherheitspolizei verhängt. Die übrigen
 Disziplinarmassnahmen werden auf Antrag des Chefs der kantonalen
 Sicherheitspolizei durch den kantonalen Polizeikommandanten ausgefällt.
 § 47.10 Bei Untersuchungs-, Straf- und Sicherheitsgefangenen rich- Vorbehalte der
-ten sich die Disziplinarmassnahmen (§ 43), das Disziplinarverfahren Justizvollzugs(§ 45) und die Zuständigkeit (§ 46) nach der Justizvollzugsverordnung3. verordnung
+ten sich die Disziplinarmassnahmen (§ 43), das Disziplinarverfahren Justizvollzugs(§ 45) und die Zuständigkeit (§ 46) nach der Justizvollzugsverordnung2. verordnung
 Diese kann beim Gefängnisdienst zur Einsichtnahme bezogen werden.
 § 48. 1 Der Arrest wird in einer dafür besonders bestimmten Vollzug des
 Zelle vollzogen. Während des Arrestes darf der Gefangene nicht rau- Arrestes
@@ -486,7 +484,7 @@ Gefangene alle drei Tage, erstmals am fünften Tag, Gelegenheit zum
 Einzelspaziergang.
 3 Bei Arreststrafen von mehr als fünf Tagen Dauer wird der Gefangene spätestens am fünften Tag vom Arzt, wenn er vorher in psychiatrischer Behandlung stand, vom Psychiater besucht.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 11
 
@@ -509,7 +507,7 @@ Kanton Zürich
 § 50.10 1 Für Gefangene, welche von den Polizeiorganen in den
 von der Direktion der Justiz und des Innern für den Vollzug des Verhaftes bezeichneten Zellen ausserhalb des Gefängnistraktes eingeschlossen und entlassen werden, finden die vorstehenden Bestimmungen ebenfalls Anwendung. Die Gefängnisse besorgen lediglich die
 Reinigung der Zellen, die Gefängniswäsche und den Unterhalt der
-Gefangenen nach den Vorschriften der Justizvollzugsverordnung3.
+Gefangenen nach den Vorschriften der Justizvollzugsverordnung2.
 2 Die Polizeiorgane haben der Leitung des Gefängnisses von der
 Einweisung und Entlassung von Gefangenen unverzüglich Mitteilung
 zu machen.
@@ -523,9 +521,9 @@ Inkrafttreten
 1
 
 OS 45, 514 und GS IV, 142.
-LS 321.
-3 LS 331.1.
-4 SR 311.0.
+LS 331.1.
+3 SR 311.0.
+4 SR 312.0.
 5 Aufgehoben durch RRB vom 5. April 1995 (OS 53, 148). In Kraft seit 1. Mai
 1995.
 6 Fassung gemäss RRB vom 5. April 1995 (OS 53, 148). In Kraft seit 1. Mai 1995.
@@ -551,6 +549,8 @@ Eingefügt durch RRB vom 16. April 1997 (OS 54, 106). In Kraft seit 1. Juni
 seit 1. Mai 2006.
 12 Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 374; ABl 2010, 1242). In
 Kraft seit 1. Juli 2010.
-1. 7. 10 - 69
+13 Fassung gemäss RRB vom 3. November 2010 (OS 65, 801; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
+1. 1. 11 - 71
 
 13
