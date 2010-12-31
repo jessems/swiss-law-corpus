@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordinanza del 24 novembre 2004 concernente l'apprezzamento medico dell'idoneità al servizio militare e dell'idoneità a prestare servizio militare (OAMM)"
 short: "OAMM"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ al servizio e dell’idoneità a prestare servizio
 511.12
 
 (OAMIS)
-del 24 novembre 2004 (Stato 1° gennaio 2010)
+del 24 novembre 2004 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
-visti gli articoli 20 capoverso 3, 148h e 150 capoverso 1 della legge militare
-del 3 febbraio 19951 (LM);
-visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20022
+visti gli articoli 20 capoverso 3 e 150 capoverso 1 della legge militare del
+3 febbraio 19951 (LM);2
+visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20023
 sulla protezione della popolazione e sulla protezione civile,
 ordina:
 
@@ -39,8 +39,7 @@ Definizioni
 1 È idoneo al servizio dal punto di vista medico chiunque può soddisfare fisicamente,
 
 intellettualmente e psichicamente le esigenze del servizio militare o del servizio di
-protezione civile senza mettere in pericolo la propria salute o quella di terzi
-adempiendo tali esigenze.
+protezione civile senza mettere in pericolo la propria salute o quella di terzi adempiendo tali esigenze.
 2 È idoneo a prestare servizio dal punto di vista medico chiunque è in grado di
 prestare un servizio imminente.
 
@@ -53,13 +52,14 @@ Il medico in capo dell’esercito:
 a.
 
 vigila:
-1. sull’apprezzamento medico dell’idoneità al servizio e dell’idoneità a
-prestare servizio per quanto concerne il servizio militare,
 
 RU 2004 4955
 1
 RS 510.10
 2
+Nuovo testo giusta il n. I 7 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+3
 RS 520.1
 
 1
@@ -68,8 +68,11 @@ RS 520.1
 
 Obbligo militare
 
+1.
 2.
 
+sull’apprezzamento medico dell’idoneità al servizio e dell’idoneità a
+prestare servizio per quanto concerne il servizio militare,
 sull’apprezzamento medico dell’idoneità al servizio per quanto concerne
 il servizio di protezione civile;
 
@@ -124,46 +127,30 @@ per i militari delle Forze aeree che esercitano funzioni particolari: l’IMA.
 delle CVS.
 
 Sezione 3: Procedura della Commissione per la visita sanitaria
-Art. 6
+Art. 64
 
 Domanda di apprezzamento medico
 
-1 Possono presentare una domanda di apprezzamento medico da parte di una CVS:
+1 Le persone e gli uffici di cui all’articolo 20 capoverso 1 LM possono presentare per
+
+scritto alla Sanità militare della BLEs una domanda debitamente motivata di apprezzamento medico da parte di una CVS. La domanda deve essere corredata dei
+necessari mezzi di prova.
+2 I medici competenti della Sanità militare della BLEs designano la CVS competente
+
+per l’apprezzamento.
+
+4
 
 2
 
-a.
-
-per i militari che si trovano in servizio: i medici competenti per l’assistenza
-medica della truppa;
-
-b.
-
-per i militari e per i militi della protezione civile che non si trovano in servizio:
-1. la persona che deve essere esaminata;
-2. il medico civile curante;
-3. i medici della Sanità militare della BLEs e l’assicurazione militare;
-4. le autorità militari di perseguimento penale;
-5. le autorità competenti dell’amministrazione militare;
+Nuovo testo giusta il n. I 7 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 
 Apprezzamento medico dell’idoneità al servizio e dell’idoneità
 
-6.
-7.
-8.
+Art. 7
 
 511.12
-
-i comandanti della protezione civile e le autorità competenti della protezione civile;
-le direzioni mediche di cliniche e ospedali;
-l’organo di esecuzione del servizio civile.
-
-2 La domanda, debitamente motivata e corredata dei necessari mezzi di prova, è
-
-presentata per scritto alla Sanità militare della BLEs.
-3 I medici competenti della Sanità militare della BLEs designano la CVS competente.
-
-Art. 7
 
 Chiamata
 
@@ -209,13 +196,7 @@ delle sue obiezioni negli atti.
 
 comunicata al richiedente.
 
-3
-
-511.12
-
-Obbligo militare
-
-Sezione 4: Protezione della personalità3
+Sezione 4: Protezione della personalità5
 Art. 10
 
 Tutela della sfera privata
@@ -226,14 +207,31 @@ prestare servizio va tutelata la sfera privata delle persone che devono essere e
 2 La presenza di terzi è ammessa soltanto con il consenso della persona che deve
 
 essere esaminata.
+
+5
+
+Nuovo testo giusta il n. 4 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione
+militari, in vigore dal 1° gen. 2010 (RU 2009 6667).
+
+3
+
+511.12
 Art. 11
+
+Obbligo militare
 
 Segreto di servizio, segreto di funzione e segreto professionale
 
 Tutte le constatazioni fatte in occasione dell’apprezzamento medico dell’idoneità al
 servizio e dell’idoneità a prestare servizio sottostanno al segreto di servizio, al segreto
 di funzione e al segreto professionale.
-Art. 12 e 134
+Art. 126
+
+Elaborazione di dati
+
+La Sanità militare della BLEs elabora i dati personali secondo gli articoli 6 e 7
+dell’ordinanza del 16 dicembre 20097 sui sistemi d’informazione militari.
+Art. 138
 
 Sezione 5: Rimedi giuridici
 Art. 14
@@ -242,7 +240,7 @@ Principio, legittimazione al ricorso e legittimazione alla revisione
 
 1 Sempre che l’articolo 39 della legge militare e le disposizioni della presente ordi-
 
-nanza non dispongono altrimenti, alla procedura di ricorso sono applicabili le disposizioni della legge federale del 20 dicembre 19685 sulla procedura amministrativa.
+nanza non dispongono altrimenti, alla procedura di ricorso sono applicabili le disposizioni della legge federale del 20 dicembre 19689 sulla procedura amministrativa.
 2 Hanno di massima il diritto di interporre un rimedio giuridico tutte le persone e tutti
 
 gli organi interessati ai sensi dell’articolo 6.
@@ -260,44 +258,46 @@ Esecuzione
 1 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
 
 è incaricato dell’esecuzione delle presente ordinanza.
+2 Nel quadro delle sue competenze, il medico in capo dell’esercito è autorizzato a
 
-3
+emanare istruzioni.
+
+6
+7
+8
+9
+
 4
-5
 
-4
-
-Nuovo testo giusta il n. 4 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione
-militari, in vigore dal 1° gen. 2010 (RS 510.911).
-Abrogati dal n. 4 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione militari, con
-effetto dal 1° gen. 2010 (RS 510.911).
+Nuovo testo giusta il n. I 7 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+RS 510.911
+Abrogato dal n. 4 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari,
+con effetto dal 1° gen. 2010 (RU 2009 6667).
 RS 172.021
 
 Apprezzamento medico dell’idoneità al servizio e dell’idoneità
 
-511.12
-
-2 Nel quadro delle sue competenze, il medico in capo dell’esercito è autorizzato a
-
-emanare istruzioni.
 Art. 17
+
+511.12
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 9 settembre 19986 concernente l’apprezzamento medico dell’ido-
+1 L’ordinanza del 9 settembre 199810 concernente l’apprezzamento medico dell’ido-
 
 neità al servizio e dell’idoneità a prestare servizio è abrogata.
-2 L’ordinanza del 10 aprile 20027 sul reclutamento è modificata secondo la versione
-dell’allegato 3.
+2 L’ordinanza del 10 aprile 200211 sul reclutamento è modificata secondo la versione
 
+dell’allegato 3.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
-6
-7
+10
+11
 
 [RU 1998 2656, 2002 723 all. 2 n.3]
 RS 511.11
@@ -457,7 +457,7 @@ di nuovo chiamata davanti alla CVS.
 la persona esaminata non presta più servizio militare e lascia l’esercito.
 
 I numeri 2, 3 e 4 possono essere combinati tra di loro.
-D. Specialisti8
+D. Specialisti12
 Tutte le decisioni di cui alla lettera C. Decisione supplementare:
 8.
 
@@ -466,22 +466,22 @@ L’idoneità alla marcia, l’idoneità a portare pesi e/o l’idoneità a soll
 lievemente o notevolmente limitata. La persona esaminata può essere istruita
 e impiegata soltanto in funzioni differenziate.
 
-8
+12
 
 8
 
 Designazione conformemente all’art. 4 dell’O del 19 nov. 2003 concernente l’obbligo di
-prestare servizio militare (RS 512.21).
+prestare servizio militare (RU 2003 4609).
 
 Apprezzamento medico dell’idoneità al servizio e dell’idoneità
 
 511.12
-Allegato 29
+Allegato 213
 
-9
+13
 
-Abrogato dal n. 4 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione militari, con
-effetto dal 1° gen. 2010 (RS 510.911).
+Abrogato dal n. 4 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari,
+con effetto dal 1° gen. 2010 (RU 2009 6667).
 
 9
 
@@ -493,20 +493,10 @@ Allegato 3
 (art. 17 cpv. 2)
 
 Modifica del diritto vigente
-L’ordinanza del 10 aprile 200210 sul reclutamento è modificata come segue:
-Art. 12
-...
-Art. 12a
-...
-Art. 12b
-...
-Art. 27, rubrica
-...
-Art. 27a
-...
+…14
+
+14
 
 10
 
-10
-
-RS 511.11. Le modifiche qui appresso sono inserite nell’O menzionata.
+Le modifiche possono essere consultate alla RU 2004 4955.
