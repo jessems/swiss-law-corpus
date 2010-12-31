@@ -3,1161 +3,662 @@ jurisdiction: "VD"
 number: "810.03.1"
 title: "RÈGLEMENT sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/123150/fr"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cfc7ebf8-f059-49b5-8c6f-f10bbc6ae287/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22167"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 16.06.2004, entrée en vigueur le 01.07.2004 - Etat au 01.07.2004 (en vigueur)
-
 RÈGLEMENT
-810.03.1
-sur les établissements sanitaires et les établissements apparentés de droit privé dans le
-Canton de Vaud
+
+sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud
+
 (RES)
-du 16 juin 2004
+
+du 26 janvier 2011
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) A
-vu la loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (loi sur les produits thérapeutiques
-LPTh) B
-vu la loi du 29 mai 1985 sur la santé publique (LSP) C
-vu la loi du 11 décembre 1991 d'aide aux personnes recourant à l'hébergement médico-social (LAPRHEMS) D
+vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)[^1]
+
+vu la loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (loi sur les produits thérapeutiques LPTh)[^2]
+
+vu la loi du 29 mai 1985 sur la santé publique (LSP)[^3]
+
+vu la loi du 28 juin 2006 d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)[^4]
+
 vu le préavis du Département de la santé et de l'action sociale
+
 arrête
 
-TITRE I
-
-DISPOSITIONS GÉNÉRALES
-
-Art. 1
-But et objectif
-1
-Le présent règlement a pour but de fixer les conditions d'autorisation d'exploitation des établissements sanitaires et
-apparentés de droit privé (ci-après : établissements) au sens de la loi sur la santé publique (LSP) Aet de la loi d'aide aux
-personnes recourant à l'hébergement médico-social (LAPRHEMS) Bainsi que le cadre de leur surveillance par l'Etat.
-2
-
-Il vise à protéger la santé des patients et de la population ainsi qu'à garantir des soins appropriés de qualité.
-
-Art. 2
-Autorités compétentes
-1
-Le Département de la santé et de l'action sociale (ci-après: le département) est l'autorité compétente pour octroyer,
-renouveler, limiter ou retirer toute autorisation d'exploitation ainsi que pour exercer la surveillance des établissements.
-2
-
-Pour l'exécution de ses tâches, il dispose du Service de la santé publique (ci-après: le service) ainsi que du service des
-assurances sociales et de l'hébergement. Ces services peuvent faire appel à des experts.
-3
-
-Sur décision du Conseil d'Etat, cette compétence peut être déléguée à un autre département.
-
-4
-
-Les articles 15b à 15g LSP Asont réservés, notamment en ce qui concerne les compétences des commissions d'examen des
-plaintes.
-Art. 3
-Catégories d'établissement
-1
-Au sens du présent règlement, les établissements se répartissent dans les catégories suivantes :
-a. les hôpitaux et cliniques de soins aigus (somatiques et psychiatriques);
-b. les centres de traitement et de réadaptation;
-c. les établissements médicaux de soins ambulatoires;
-d. les maisons de naissance;
-e. les établissements médico-sociaux;
-f. les établissements apparentés (notamment les instituts de radiologie, les laboratoires d'analyses médicales et
-autres institutions où sont dispensées des prestations médicales sans effet thérapeutique direct).
-
-810.03.1
-
-R. établissements sanitaires
-
-TITRE II
-
-AUTORISATION ET SURVEILLANCE
-
-Chapitre I
-
-En général
-
-Art. 4
-Conditions de l'octroi
-1
-L'autorisation est délivrée à des personnes physiques ou morales qui, en fonction de sa mission et des prestations offertes,
-démontrent que :
-a. l'établissement est dirigé par une ou des personnes qui répondent aux exigences des articles 147 à 149 LSP Aet
-qui possèdent la formation nécessaire. Les articles 25 à 28 ci-après précisent les exigences;
-b. son organisation est adéquate et respecte les droits des patients au sens de la LSP;
-c. il dispose du personnel qualifié en nombre suffisant;
-d. sa localisation, ses accès sont adéquats et son environnement ne présente pas d'inconvénients au sens de la LSP;
-e. il dispose des locaux et de l'équipement nécessaire répondant aux exigences d'hygiène et de sécurité des
-patients;
-f. il répond aux exigences de prévention et de lutte contre l'incendie et les éléments naturels.
-2
-
-Dans le cas où un établissement est exploité en raison individuelle, l'autorisation est attribuée nommément à son directeur
-ou à sa directrice.
-3
-
-Si le titulaire de l'autorisation d'exploiter est une personne morale, son conseil de fondation ou son conseil
-d'administration assument les responsabilités fixées par le droit fédéral.
-4
-
-Les éventuelles délégations de compétence, notamment aux responsables de site, doivent être protocolées dans un
-document accessible à l'autorité sanitaire et approuvé par elle.
-Art. 5
-Transmissions de données
-1
-L'établissement fournit les données requises à l'élaboration des statistiques fédérales et cantonales ainsi que les données
-nécessaires aux activités et aux études relatives à la politique de santé publique lorsqu'elles ne sont pas disponibles par
-ailleurs. Les dispositions de la loi fédérale sur la protection des données Ademeurent réservées.
-Art. 6
-Directives, normes de qualité existantes et gestion des plaintes
-1
-Les directives et les normes de qualité recommandées par les associations professionnelles selon les catégories
-d'établissements sont applicables.
-2
-
-En l'absence d'une procédure de garantie de qualité, les procédures internes de gestion des plaintes sont tenues à
-disposition du département.
-Art. 7
-Direction générale
-1
-La personne responsable doit justifier d'une activité de 80% au moins en rapport avec la mission de l'établissement et sa
-gestion, sous réserve d'une autre organisation agréée par le département dans le cadre des délégations de compétence
-prévues à l'article 4 du présent règlement.
-Art. 8
-Responsabilité médicale
-1
-La personne responsable au sens de l'article 149a LSP Adoit être au bénéfice d'une formation postuniversitaire en rapport
-avec l'activité de l'établissement.
-Art. 9
-Responsabilité infirmière
-1
-La personne responsable des soins infirmiers doit justifier d'une activité de 80 % au moins sous réserve d'une autre
-organisation agréée par le département.
-2
-
-Elle doit être titulaire d'un diplôme reconnu par la Croix-Rouge suisse, avoir une expérience professionnelle de cinq ans
-au moins (dont deux ans dans le domaine de la gériatrie pour les responsables en EMS) ainsi que les formations suivantes :
-– formation en gestion (niveau infirmière-chef d'unité de soins);
-– pour les EMS, formation post-diplôme reconnue en gérontologie/gériatrie ou en psychiatrie (selon l'activité de
-l'établissement);
-– pour les autres établissements, une formation complémentaire reconnue correspondant aux activités de
-l'établissement.
-3
-
-Les deux types de formations complémentaires peuvent être acquises par deux personnes différentes selon une
-organisation agréée par le département.
-Art. 10
-1
-
-Les directions médicales et des soins infirmiers sont subordonnées à la direction générale de l'établissement.
-
-Établissements sanitaires en général
-
-810.03.1
-
-Art. 11
-Autres personnes responsables
-1
-L'établissement désigne les personnes qualifiées pour la responsabilité de la pharmacie ou du stockage des médicaments,
-du laboratoire, de l'hygiène préventive et contrôle de l'infection, de la stérilisation, des toxiques, du stockage du sang et des
-produits sanguins.
-
-Chapitre II
-
-Procédure
-
-Art. 12
-Demande d'autorisation
-1
-Toute personne physique ou morale qui souhaite exploiter un établissement doit adresser sa demande par écrit au
-département, accompagnée des documents suivants :
-a. dénomination de l'établissement;
-b. acte constitutif et statuts de l'établissement;
-c. description de l'activité et du concept de l'établissement ainsi que des données précises sur sa capacité de prise
-en charge;
-d. liste, fonctions et documents requis par la LSP Apour les personnes responsables de l'exploitation, des soins
-médicaux, des médicaments et des soins infirmiers;
-e. effectif des postes du personnel prévus pour donner les soins accompagné d'un organigramme;
-f. règlement interne sur les conditions de séjour;
-g. plans de l'immeuble, accompagnés d'un descriptif des locaux;
-h. descriptif des installations et des équipements.
-Art. 13
-Obligation de renseigner
-1
-Toute personne physique ou morale qui souhaite exploiter un établissement, est tenue de fournir à l'autorité tous les
-renseignements nécessaires à l'examen de sa demande.
-Art. 14
-Instruction de la demande
-1
-La demande est transmise au service qui procède à une inspection de l'établissement.
-2
-
-Dans l'exercice du contrôle de la sécurité, le service peut requérir d'autres documents ou renseignements nécessaires à
-l'instruction du dossier en fonction des caractéristiques de chaque établissement.
-Art. 15
-Décision
-1
-L'autorisation d'exploitation est délivrée par le département sur préavis du service.
-Art. 16
-Changement de responsable
-1
-Tout changement de personne responsable doit faire l'objet d'une demande préalable auprès du département, de manière à
-s'assurer que les conditions de délivrance de l'autorisation figurant à l'article 4, lettre a soient remplies.
-
-Chapitre III
-
-Modalités de l'autorisation
-
-Art. 17
-Étendue
-1
-Lorsque toutes les conditions ne sont pas remplies, le département peut limiter l'autorisation à certaines catégories de
-prestations ou de bénéficiaires ou l'assortir d'autres conditions. L'autorisation peut être délivrée à titre provisoire.
-2
-
-Les dispositions spécifiques par catégorie d'établissements sont réservées.
-
-Art. 18
-Durée et renouvellement
-1
-L'autorisation est délivrée pour cinq ans.
-2
-
-Elle est renouvelée pour autant que les exigences de la LSP Aet du présent règlement soient respectées.
-
-Chapitre IV
-
-Surveillance et sanctions
-
-SECTION I
-
-SURVEILLANCE
-
-Art. 19
-Surveillance, inspection
-1
-Le service est habilité à procéder sans préavis à l'inspection des établissements, notamment lorsque l'efficacité du contrôle
-en dépend.
-2
-
-Il dispose d'un libre accès aux locaux, aux documents liés à l'organisation de l'établissement, aux renseignements sur les
-qualifications du personnel et aux dossiers des patients ou résidents, sous réserve des dispositions fédérales et cantonales
-sur la protection des données. Il peut entendre le personnel ainsi que les patients ou résidents.
-3
-
-Si la présence de la direction est requise lors de l'inspection, le service l'en informe au préalable.
-
-810.03.1
-
-R. établissements sanitaires
-
-SECTION II
-
-SANCTIONS
-
-Art. 20
-Sanctions
-1
-Les sanctions prévues à l'article 151a LSP Apeuvent être prononcées par le département :
-a.
-b.
-c.
-d.
-e.
-f.
-
-si l'une des conditions de délivrance de l'autorisation d'exploiter n'est plus remplie ;
-si la ou les personnes responsables ne s'acquittent pas de leurs devoirs ;
-si les soins nécessaires ne sont plus assurés ;
-si la sécurité des patients, résidents ou bénéficiaires n'est plus garantie ;
-si les droits du patient, résident ou bénéficiaire ne sont pas respectés ;
-en cas de manquements graves ou répétés dans l'organisation ou la gestion de l'institution, qui compromettent la
-sécurité.
-
-Art. 21
-Enquête
-1
-Lorsqu'il apprend des faits de nature à justifier une sanction administrative, le chef de département ouvre une enquête qu'il
-confie aux services mentionnés à l'article 2, alinéa 2 du présent règlement ou à une des commissions d'examen des plaintes
-de patients instituées par les articles 15d à 15h LSP A.
-2
-
-Il en avise l'établissement concerné.
-
-Art. 22
-Délai pour remédier aux carences
-1
-Le Chef du département peut fixer un délai à l'établissement ou au responsable pour remédier aux carences constatées.
-Art. 23
-Procédure
-1
-Pour le reste, la procédure est fixée par le règlement du 17 mars 2004 sur le médiateur, sur l'organisation des commissions
-d'examen des plaintes de patients, sur le fonctionnement du Conseil de santé et sur la procédure en matière de sanctions et
-de retrait d'autorisation A.
-Art. 24
-Décision
-1
-Les sanctions font l'objet d'une décision du département. Elles sont rendues publiques.
-2
-
-Lorsque le retrait de l'autorisation entraîne le transfert de patients ou de résidents dans d'autres institutions, le département
-peut en assurer l'organisation, les frais pouvant être mis à la charge de la ou des personnes responsables des faits à l'origine
-de la décision.
-
-Chapitre V
-
-Connaissances professionnelles des responsables de l'exploitation
-
-Art. 25
-Hôpitaux, cliniques, CTR
-1
-Pour diriger un hôpital, une clinique ou un centre de traitement et de réadaptation, le titulaire de l'autorisation d'exploiter
-ou le responsable de l'exploitation doit satisfaire aux conditions suivantes :
-a. Connaissances de base
-1. être porteur d'un diplôme de niveau secondaire supérieur ou universitaire, ou avoir acquis une formation
-jugée équivalente par le département;
-2. justifier d'une expérience pratique de direction et de conduite du personnel de deux ans au minimum;
-b. Connaissances spécifique
-1. justifier d'une formation spécifique au domaine hospitalier reconnue par le département et comprenant au
-moins les branches suivantes :
-– comptabilité, gestion et économie sanitaires
-– conduite du personnel
-– relations humaines, notions d'épidémiologie, prise en charge et accueil des patients
-– législation et organisation sanitaires et sociales sur les plans suisse et vaudois.
-
-Établissements sanitaires en général
-
-810.03.1
-
-Art. 26
-Etablissements médico-sociaux
-1
-Pour diriger un établissement médico-social, le titulaire de l'autorisation d'exploiter ou le responsable de l'exploitation doit
-satisfaire aux conditions suivantes :
-a. Connaissances de base
-1. être porteur d'un diplôme niveau HES ou avoir acquis une formation jugée équivalente par le département;
-2. justifier d'une expérience pratique de direction et de conduite du personnel de deux ans au minimum;
-b. Connaissances spécifiques
-1. justifier d'une formation spécifique au domaine médico-social reconnue par le département et comprenant
-au moins les branches suivantes :
-– comptabilité, gestion et économie sanitaires
-– conduite du personnel
-– relations humaines, notions d'épidémiologie, prise en charge et accueil des patients
-– législation et organisation sanitaires et sociales sur les plans suisse et vaudois.
-Art. 27
-
-Etablissements apparentés (art. 152 LSP), établissements de soins ambulatoires - Maisons de
-naissance
-1
-Pour exploiter un laboratoire d'analyses médicales, il faut satisfaire aux conditions définies à l'article 153a LSP Aet dans le
-règlement particulier à cette catégorie d'établissements apparentés.
-2
-
-Pour les autres établissements apparentés (instituts de radiologie et autres institutions où sont dispensées des prestations
-médicales sans effet thérapeutique direct), pour les établissements de soins ambulatoires ainsi que pour les maisons de
-naissance, il faut satisfaire aux conditions définies dans chaque cas particulier par le département ou par le règlement sur la
-recherche biomédicale.
-Art. 28
-Evaluation des connaissances professionnelles
-1
-D'entente avec les associations professionnelles d'établissements, le département détermine quelles sont les formations qui
-répondent aux exigences du présent règlement. Il renseigne les candidats sur les formations admises.
-2
-
-L'appréciation des équivalences se fait de la même manière, qu'il s'agisse des connaissances de base, de l'expérience
-pratique ou des connaissances spécifiques.
-3
-
-Seules les formations sanctionnées par des épreuves réussies sont prises en considération. Le candidat produit les
-attestations, diplômes et certificats obtenus, de même que les pièces établissant son expérience professionnelle. Sur requête,
-il fournit également toutes indications sur le contenu de sa formation professionnelle.
-Art. 29
-Autorisation de diriger
-1
-Le candidat qui répond aux exigences de la LSP Aet du présent règlement reçoit une autorisation de diriger un
-établissement sanitaire ou apparenté, dans la catégorie correspondant à ses connaissances.
-2
-
-Si le candidat n'a pas acquis la totalité des connaissances spécifiques requises, le département peut lui délivrer une
-autorisation provisoire et limitée dans le temps pour lui permettre de compléter sa formation.
-Art. 30
-Financement de la formation
-1
-L'Etat ne participe pas au financement de la formation des candidats.
-2
-
-En revanche, il encourage l'organisation de cours destinés à mettre à jour les connaissances des responsables qui
-remplissent les exigences du présent règlement.
-Art. 31
-Formation continue
-1
-Le titulaire de l'autorisation ou le responsable de l'exploitation doit suivre, au moins tous les trois ans, un cours de
-formation continue organisé par une association professionnelle correspondant au type d'établissement qu'il dirige.
-
-Chapitre VI
-
-Publicité
-
-Art. 32
-1
-
-Il est interdit aux personnes qui assument la responsabilité de l'établissement de faire de la publicité en faveur d'un
-médecin sous quelque forme que ce soit.
-2
-
-Sont réservées les annonces usuelles de l'établissement mentionnant le nom du médecin responsable.
-
-3
-
-A l'exception des avis d'ouverture et des panneaux d'information apposés à l'entrée, il est interdit aux établissements
-sanitaires et apparentés de faire de la publicité pour des traitements ambulatoires. Le cas particulier des unités d'accueil
-temporaire dans les EMS est réservé.
-4
-
-Le département fixe l'usage s'il y a lieu.
-
-810.03.1
-Chapitre VII
-
-R. établissements sanitaires
-
-Devoir d'information de l'établissement à l'égard des patients
-
-Art. 33
-Information
-1
-Les établissements sont tenus de fournir au patient un exemplaire du contrat le concernant ou, à défaut, un document écrit,
-aisément compréhensible, l'informant des conditions générales d'admission et de séjour ainsi que du traitement des plaintes.
-2
-
-Ils ont également l'obligation de préciser les limitations de l'hébergement et les conditions financières, ainsi que les
-éventuelles particularités de la prise en charge s'agissant des soins et des traitements médicaux prodigués.
-3
-
-L'information en cas d'admission en urgence peut être différée.
-
-Art. 34
-Plainte
-1
-En cas de violation des droits que la LSP Areconnaît au patient, celui-ci peut adresser une plainte aux autorités désignées
-par ladite loi.
-
-TITRE III
-
-MÉDICAMENTS, STOCKAGE DE SANG ET DE PRODUITS SANGUINS
-
-Chapitre I
-
-Médicaments
-
-Art. 35
-Autorisation
-1
-L'établissement qui acquiert des médicaments et tient une pharmacie non accessible au public pour les traitements
-effectués dans l'établissement doit demander une autorisation au département.
-2
-
-L'autorisation est accordée si les conditions énoncées aux articles 36 à 40 sont remplies.
-
-3
-
-L'autorisation peut être retirée si les conditions d'octroi ne sont plus remplies.
-
-4
-
-Toute modification ayant une incidence sur l'autorisation, notamment un changement d'activité, de pharmacien ou de
-locaux doit être annoncée au service.
-5
-
-L'établissement qui détient des médicaments acquis directement au nom des patients n'est pas soumis à l'obligation
-d'autorisation pour la détention des médicaments. Les médicaments soumis à la prescription médicale doivent être acquis
-au moyen d'ordonnances médicales nominatives.
-6
-
-Les exigences énoncées aux articles 36, alinéas 3 et 4, 37, 38 et 40 doivent être remplies.
-
-7
-
-Les dispositions des articles 35 à 41, alinéa 1 sont applicables par analogie aux autres établissements mentionnés à l'article
-117 LSP A.
-Art. 36
-Responsable
-1
-La pharmacie d'établissement est placée sous la surveillance d'un pharmacien autorisé à pratiquer à titre indépendant. Son
-taux d'activité et son cahier des charges sont fixés par écrit.
-2
-
-L'établissement annonce au service le nom du pharmacien responsable de la surveillance.
-
-3
-
-Les établissements qui détiennent des médicaments pour les patients au sens de l'article 34, alinéa 5 désignent un
-professionnel de la santé ayant les connaissances requises comme responsable du stockage des médicaments et l'annoncent
-au service. Son taux d'activité et son cahier des charges doivent être fixés par écrit.
-4
-
-Ce responsable réfère au médecin pour les questions relatives à la prescription médicamenteuse et au pharmacien
-fournisseur des médicaments pour les questions relatives à leur remise et à leur administration.
-Art. 37
-Locaux et équipements
-1
-Les locaux doivent être adaptés aux activités effectuées et inaccessibles aux personnes non autorisées.
-2
-
-Les endroits de fabrication et les locaux ou les meubles de stockage doivent être réservés aux seuls produits
-thérapeutiques.
-3
-
-La pharmacie est pourvue des équipements adéquats afin de garantir le respect des règles de qualité du médicament,
-d'hygiène et de sécurité.
-4
-
-L'étiquetage, le conditionnement et les conditions de conservation des médicaments doivent être conformes aux exigences
-de la Pharmacopée Helvétique.
-5
-
-Les locaux et réfrigérateurs doivent faire l'objet d'un contrôle de la température.
-
-6
-
-Le stockage de produits inflammables doit répondre aux directives de l'Etablissement cantonal d'assurance. Si nécessaire
-la pharmacie est pourvue d'une armoire ou d'un local à produits inflammables.
-Art. 38
-Organisation et surveillance
-1
-Le pharmacien responsable ou le professionnel de santé désigné comme responsable du stockage des médicaments
-organise et surveille, en collaboration avec la direction médicale et la direction infirmière la distribution des médicaments
-dans l'établissement.
-
-Établissements sanitaires en général
-
-810.03.1
-
-2
-
-Il surveille la pharmacie ou le stock de médicaments ainsi que les dépôts de médicaments décentralisés dans
-l'établissement.
-3
-
-Il établit un rapport sur les contrôles effectués.
-
-4
-
-Le pharmacien est le conseiller de l'établissement pour les médicaments.
-
-5
-
-L'établissement définit avec le pharmacien responsable ou le pharmacien fournisseur, les modalités relatives à
-l'acquisition, au stockage, à la distribution, à la remise et à l'élimination des médicaments.
-6
-
-Les médicaments prescrits nominativement pour des patients et non utilisés en raison d'un changement de traitement, de
-décès ou de péremption sont restitués au pharmacien fournisseur.
-Art. 39
-Fabrication
-1
-La législation fédérale et les dispositions cantonales d'exécution sont applicables.
-Art. 40
-Stupéfiants
-1
-La législation fédérale sur les stupéfiants Aet les dispositions cantonales d'exécution Bsont applicables. En particulier :
-– les stupéfiants doivent être détenus sous clé séparément des autres médicaments;
-– une comptabilité des stupéfiants doit être tenue;
-– les pièces justificatives des acquisitions et des remises de stupéfiants sont à conserver pendant dix ans dans la
-pharmacie de l'établissement ou par le pharmacien fournisseur dans le cas des ordonnances nominatives;
-– les autres documents et données, notamment les relevés des prescriptions et des remises sont à conserver
-pendant dix ans.
-Art. 41
-Inspections
-1
-Le service peut inspecter en tout temps les pharmacies d'établissements ou les lieux de détention de médicaments dans les
-établissements.
-2
-
-Les articles 19 à 23 sont réservés.
-
-Chapitre II
-
-Stockage de sang et de produits sanguins
-
-Art. 42
-Définitions
-1
-On entend par :
-– produit sanguin labile (ci-après : produit sanguin) : tout produit obtenu soit directement à partir du sang, soit
-après une étape de fabrication ou un petit nombre d'étapes de fabrication, dont l'état se modifie rapidement en
-dehors de toute action extérieure (par exemple les préparations cellulaires, le plasma);
-– stockage de sang et de produits sanguins : le stockage dans un établissement de sang et de produits sanguins
-uniquement en vue de les administrer à des patients donnés. Le stockage comprend toutes les étapes de la
-réception du produit à son administration, son retrait ou sa destruction ainsi que leur documentation, la
-conservation des documents et l'obligation de collecter et annoncer les effets indésirables dans le cadre de
-l'hémovigilance.
-Art. 43
-Autorisation
-1
-L'établissements sanitaire ou apparenté (ci-après : l'établissement) qui stocke du sang ou des produits sanguins doit
-demander une autorisation au département.
-2
-
-L'autorisation est accordée pour 5 ans si les conditions énoncées aux articles 44 à 48 sont remplies.
-
-3
-
-L'autorisation peut être renouvelée. La demande doit être présentée six mois avant l'échéance.
-
-4
-
-L'autorisation peut être retirée si les conditions d'octroi ne sont plus remplies.
-
-5
-
-Toute modification ayant une incidence sur l'autorisation, notamment un changement d'activité, de responsable ou de
-locaux, doit être annoncée au service.
-Art. 44
-Assurance qualité
-1
-L'établissement prend les mesures appropriées d'assurance qualité pour garantir une manipulation conforme du sang et des
-produits sanguins au sens des articles 37 à 40 LPTh A.
-Art. 45
-Responsable
-1
-L'établissement désigne un responsable qui exerce la surveillance technique directe et dispose des connaissances et de
-l'expérience nécessaire. Ce responsable a un cahier des charges.
-Art. 46
-Locaux et équipements
-1
-Les locaux et équipements sont appropriés. Les réfrigérateurs et congélateurs font l'objet d'un contrôle de la température.
-
-810.03.1
-
-R. établissements sanitaires
-
-Art. 47
-Sécurité et devoir de diligence
-1
-L'établissement peut démontrer que la sécurité des produits est garantie et que les dispositions particulières et les devoirs
-de diligence au sens de la législation fédérale sur les produits thérapeutiques sont respectés.
-Art. 48
-Obligation d'archiver
-1
-Les enregistrements des opérations en rapport avec le sang et les produits sanguins et tous les documents importants
-doivent être archivés pendant vingt ans.
-Art. 49
-Inspection
-1
-Le service peut procéder en tout temps à des inspections pour vérifier si les conditions de délivrance de l'autorisation sont
-remplies.
-2
-
-L'article 19 du règlement et les dispositions pénales de la LPTh Asont réservées.
-
-TITRE IV
-
-DISPOSITIONS PARTICULIÈRES AUX DIFFÉRENTS TYPES D'ÉTABLISSEMENTS
-SANITAIRES OU APPARENTÉS
-
-Chapitre I
-
-Hôpitaux et cliniques
-
-Art. 50
-Hôpitaux et cliniques
-1
-Les hôpitaux et cliniques sont des établissements qui accueillent et traitent des personnes dont l'état de santé physique ou
-mentale nécessite des soins aigus de nature médicale.
-Art. 51
-Service de garde ou de piquet
-1
-Dans le cadre de leurs activités telles que fixées dans l'autorisation d'exploitation, les hôpitaux et cliniques disposent, les
-jours d'ouverture, d'un service médical de garde ou de piquet 24 h sur 24. Le médecin de piquet doit être atteignable en tout
-temps et en mesure d'intervenir dans les 15 minutes.
-Art. 52
-Personnel
-1
-La dotation minimale de l'établissement en professionnels de la santé doit permettre d'assurer 24 h sur 24 une présence
-suffisante de personnel diplômé. Le département peut prévoir des normes fixant l'effectif minimum.
-Art. 53
-Exigences architecturales et d'équipement
-1
-Le département fixe les exigences architecturales et d'équipement.
-2
-
-Chaque chambre doit disposer d'un lavabo et, par lit, d'une table de nuit et d'une armoire. Son agencement doit respecter
-l'intimité des personnes hospitalisées.
-3
-
-Dans les hôpitaux et les cliniques pour soins aigus, chaque chambre doit être équipée, par lit, d'un dispositif pour
-dispenser les gaz médicaux.
-4
-
-L'organisation des locaux et des circulations doit respecter les règles généralement admises d'hygiène préventive et
-contrôle de l'infection. Les circulations pour le matériel propre et sale doivent en particulier être séparées.
-5
-
-Les hôpitaux et les cliniques pour soins physiques doivent prévoir un dispositif adéquat pour l'isolement des personnes
-hospitalisées contagieuses ou immunodéprimées.
-Art. 54
-Système d'appel du personnel
-1
-Chaque lit et chaque local sanitaire (WC, salles d'eau) de l'établissement est pourvu d'un système d'appel du personnel.
-Art. 55
-Salles d'opération
-1
-Les salles d'opération doivent répondre aux exigences professionnelles et aux normes de qualité reconnues en matière :
-a. d'architecture, notamment en termes de dimension, de choix des matériaux, d'aération, d'hygiène et de contrôle
-de l'asepsie;
-b. d'équipements et de matériels;
-c. d'instruments;
-d. de modalités d'utilisation.
-2
-
-Le département peut fixer des normes minimales.
-
-Art. 56
-Divisions pour malades chroniques
-1
-Les divisions accueillant des malades chroniques sont soumises aux dispositions du chapitre 5 (EMS).
-
-Établissements sanitaires en général
-
-Chapitre II
-
-810.03.1
-
-Centres de traitement et de réadaptation
-
-Art. 57
-Définition
-1
-Les centres de traitement et de réadaptation sont des établissements qui accueillent et traitent des personnes dont l'état de
-santé physique ou mentale nécessite des soins de réadaptation de nature médicale en vue d'un retour à domicile ou d'un
-placement en EMS ou des personnes recevant des soins palliatifs.
-Art. 58
-Exigences
-1
-Les exigences sont en principe les mêmes que celles concernant les établissements de soins aigus figurant aux articles 51
-à 56 et 79 du présent règlement.
-2
-
-Le département peut admettre des exceptions compte tenu de l'activité de l'établissement.
-
-Chapitre III
-
-Etablissements médicaux de soins ambulatoires
-
-Art. 59
-Définition
-1
-Les établissements médicaux de soins ambulatoires dispensent des traitements à des personnes non hospitalisées. Le
-séjour des patients dans l'établissement ne doit pas dépasser 24 heures.
-Art. 60
-Exigences
-1
-Les exigences sont en principe les mêmes que celles concernant les établissements de soins aigus figurant aux articles 51
-à 55 et 79 du présent règlement. Le département peut admettre des exceptions compte tenu de l'activité de l'établissement.
-2
-
-Le département fixe de cas en cas les conditions pour exploiter des lits d'hospitalisation de jour, notamment en ce qui
-concerne leur équipement et la dotation en personnel.
-
-Chapitre IV
-
-Maisons de naissance
-
-Art. 61
-Définition
-1
-Sont réputés maisons de naissance les établissements qui ont pour mission de permettre le déroulement d'accouchements
-présumés sans complications sur un mode ambulatoire ou en permettant en outre un hébergement post partum.
-Art. 62
-Accueil
-1
-La maison de naissance n'accueille que des femmes qui ont fait l'objet d'une surveillance adéquate durant leur grossesse.
-La sage-femme de la maison de naissance s'assure préalablement des conditions de ce suivi et vérifie que, selon toute
-vraisemblance, l'accouchement se déroulera sans complication.
-Art. 63
-Transport
-1
-La maison de naissance passe un accord réglant les transferts éventuels avec un hôpital proche, disposant d'un service
-d'obstétrique.
-2
-
-La maison de naissance s'assure que, à tout moment un transport adéquat puisse être effectué jusqu'à l'hôpital. La durée de
-transport en conditions normales ne doit pas excéder 20 minutes.
-3
-
-La maison de naissance doit disposer des moyens de communication adéquats.
-
-4
-
-En cas d'apparition de difficultés imprévisibles lors de l'accouchement, toutes les mesures appropriées doivent être prises
-pour effectuer un transfert rapide vers l'hôpital.
-Art. 64
-Informations
-1
-La maison de naissance remet à l'accueil de chaque personne un document écrit présentant les conditions de
-fonctionnement de l'institution, notamment les tarifs ainsi que les modalités de transport éventuel à l'hôpital.
-2
-
-La personne accueillie atteste par écrit qu'elle accepte ces conditions.
-
-3
-
-La maison de naissance ne peut accueillir pour accouchement des femmes en travail qui ne lui sont pas connues
-préalablement.
-Art. 65
-Direction professionnelle
-1
-La responsabilité professionnelle de l'exploitation est assumée par une sage-femme autorisée à pratiquer à titre
-indépendant dans le Canton de Vaud, avec une expérience professionnelle de deux ans au minimum. Elle veille au respect
-du présent règlement. Elle s'adjoint une sage-femme remplaçante qui répond aux mêmes conditions.
-2
-
-Les articles 9 à 11 du présent règlement ne s'appliquent pas aux maisons de naissance.
-
-810.03.1
-
-R. établissements sanitaires
-
-Art. 66
-Responsabilité technique
-1
-L'accouchement doit être conduit par une sage-femme au bénéfice d'une expérience professionnelle de deux ans au
-minimum.
-Art. 67
-Equipements et locaux
-1
-La maison de naissance doit disposer :
-– d'une garde téléphonique et être atteignable en tout temps;
-– d'un local de soins disposant de l'équipement nécessaire aux soins prévus explicitement dans la mission et du
-matériel, des pansements et des médicaments nécessaires à l'exercice de la profession;
-– d'un outil d'évaluation de la qualité conforme aux normes admises par la profession, comprenant aux moins un
-système de traitement des plaintes.
-
-Chapitre V
-
-Etablissements médico-sociaux
-
-SECTION I
-
-DÉFINITION
-
-Art. 68
-Définition
-1
-Les EMS sont des établissements destinés à héberger et à soigner, sous surveillance médicale et avec l'aide d'un personnel
-qualifié suffisant, des personnes dont la dépendance ou la perte d'autonomie nécessite de l'aide, une surveillance ou des
-soins mais non une hospitalisation.
-2
-
-Leur équipement se compose de mobilier et d'installations sanitaires et thérapeutiques adaptés à leur mission.
-
-Art. 69
-Conditions supplémentaires de l'octroi
-1
-Outre les conditions figurant aux titres II et III du présent règlement, l'autorisation d'exploiter est délivrée aux EMS pour
-autant qu'ils utilisent une méthode d'évaluation de la charge en soins approuvée par le département qui détermine les degrés
-de dépendance et permet de déterminer la dotation en personnel nécessaire à l'administration des soins.
-Art. 70
-Projet institutionnel
-1
-Pour répondre aux exigences de l'article 5 et lorsqu'il s'agit d'un nouvel établissement, l'EMS élabore un document appelé
-projet institutionnel dont le département précise le contenu.
-Art. 71
-Personnel
-1
-Le département fixe la dotation minimale en personnel soignant en tenant compte du financement des soins requis évalués
-selon la méthode reconnue et de la sécurité des résidents.
-2
-
-Dans l'attente de la mise au point de cette méthode de calcul de la dotation, l'ancienne dotation fondée sur la capacité
-d'accueil reste en vigueur. Elle continue aussi à être utilisée pour les EMS n'évaluant pas les soins requis.
-3
-
-Le département peut fixer des normes minimales de personnel d'animation.
-
-Art. 72
-Qualité des soins et de l'animation
-1
-Les normes et exigences de la Coordination interservices des visites en EMS (ci-après : CIVEMS) doivent être
-appliquées.
-2
-
-Ces exigences doivent assurer la sécurité des résidents, le respect de leurs droits, un confort suffisant et leur accès aux
-soins nécessaires.
-3
-
-A ce défaut les mesures administratives prévues aux articles 151, 151a et 151b LSP Apeuvent être mises en oeuvre.
-
-Art. 73
-Actes médicaux délégués
-1
-Le département précise les délégations possibles en matières d'actes médicaux après avoir consulté les associations
-professionnelles concernées.
-Art. 74
-Architecture et équipement
-1
-Le département fixe des exigences minimales en matière architecturale, d'équipement, d'organisation des locaux et des
-circulations.
-2
-
-Ces directives visent à assurer la sécurité, un confort suffisant, le respect de l'intimité des résidents et l'hygiène.
-
-3
-
-Des dérogations sont possibles pour tenir compte des situations existantes.
-
-Établissements sanitaires en général
-
-810.03.1
-
-Art. 75
-Surveillance
-1
-La surveillance des établissements porte notamment sur :
-a. la construction, la transformation ou la rénovation des structures d'hébergement et d'accueil nécessitant le dépôt
-de plans, lesquels doivent préalablement être soumis au service pour préavis. Les plans mis à jour lui sont
-également transmis après les travaux;
-b. le cadre de vie, les équipements et les installations assurant la sécurité et un confort suffisant des personnes
-hébergées et répondant aux besoins spécifiques qui résultent de leur âge ou de leur état de santé;
-c. les prestations de soins;
-d. l'alimentation;
-e. l'hygiène préventive et contrôle de l'infection;
-f. le concept et les programmes de l'animation;
-g. l'effectif, la qualification et les compétences du personnel;
-h. la qualification et les compétences de la direction.
-2
-
-La surveillance touchant les lettres b, c, d, f et g est confiée à la CIVEMS. Ses contrôles sont allégés pour les
-établissements qui ont mis en place une démarche qualité reconnue par le département.
-
-Chapitre VI
-
-Etablissements apparentés aux établissements sanitaires
-
-Art. 76
-Autres établissements apparentés
-1
-Les établissements apparentés sont en principe soumis aux exigences des articles 51 à 55 du présent règlement.
-2
-
-Le département peut, de cas en cas, assouplir ces exigences en tenant compte de la nature de l'activité et des risques
-potentiels encourus.
-Art. 77
-Laboratoires d'analyses médicales
-1
-Le Conseil d'Etat arrête des dispositions spécifiques s'agissant des laboratoires d'analyses pour la médecine humaine.
-
-TITRE V
-
-DISPOSITIONS D'EXÉCUTION, TRANSITOIRES ET FINALES
-
-Art. 78
-
-Dispositions transitoires
-a) connaissances professionnelles
-1
-Les responsables en place avant le 26 mars 1986 disposent d'un délai de 5 ans dès l'entrée en vigueur du présent règlement
-pour acquérir ou établir qu'ils ont acquis les connaissances spécifiques des articles 25 et 26 du présent règlement.
-2
-
-En cas de changement de responsable désigné par le titulaire d'une autorisation d'exploiter (art. 146, al. 3 LSP) A, le
-nouveau responsable a un délai de 2 ans dès son entrée en fonctions pour acquérir les connaissances spécifiques.
-b) autorisation d'exploiter
-Art. 79
-1
-Les autorisations délivrées avant l'entrée en vigueur du présent règlement restent valables pour autant que leurs titulaires
-satisfassent aux nouvelles exigences.
-2
-
-Sous réserve des dispositions particulières, les établissements sanitaires existants ont un délai de trois ans pour s'adapter
-aux exigences du présent règlement.
-3
-
-Pendant cette période transitoire, le département décide, au besoin, des modalités particulières d'autorisation
-d'exploitation.
-c) architecture et équipement des hôpitaux et cliniques
-Art. 80
-1
-Pour les structures existantes qui ne remplissent pas l'ensemble des conditions fixées aux articles 51 à 53 du présent
-règlement, la mise en conformité des dispositifs concernés sera exigée lors de travaux de transformation ou de rénovation
-touchant l'un des points fixés à ces articles, pour autant que ceux-ci n'induisent pas des frais disproportionnés par rapport
-aux améliorations attendues.
-Art. 81
-Abrogation
-1
-Sont abrogés dès l'entrée en vigueur du présent règlement :
-a. le règlement du 31 août 1954 sur les établissements sanitaires dans le Canton de Vaud;
-b. le règlement du 26 mars 1986 sur les connaissances professionnelles des responsables de l'exploitation des
-établissements sanitaires de droit privé.
-Art. 82
-Entrée en vigueur et publication
-1
-Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
-juillet 2004.
-
-Tableau des modifications ( RES )
-
-810.03.1
-
-en vigueur
-Etat au 01.07.2004
-
-Règlement sur les établissements sanitaires et les établissements
-apparentés de droit privé dans le Canton de Vaud (RES)
-du 16.06.2004
-
-(RA/FAO 2004 409)
-
-ev le 01.07.2004
-
-(RA/FAO 2004 409)
-
-810.03.1
-
-Tableau des commentaires (RES)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement sur les établissements sanitaires et les établissements apparentés
-de droit privé dans le Canton de Vaud (RES)
-du 16.06.2004
-Préambule
-Comm. A : Loi fédérale du 18.03.1994 sur l'assurance-maladie (RS 832.10)
-Comm. B : Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-Comm. C : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-Comm. D : Actuellement loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV
-850.11)
-
-Art. 1
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-Comm. B : Actuellement loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV
-850.11)
-
-Art. 2
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)
-
-Art. 8
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 12
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 18
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 20
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 21
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 23
-
-lien vers article
-
-Comm. A : Actuellement règlement du 17.03.2004 sur le médiateur, sur l’organisation des Commissions
-d’examen des plaintes de patients, sur le fonctionnement du Conseil de santé et sur la
-procédure en matière de sanctions et de retrait d’autorisation ( RSV 811.03.1)
-
-Art. 27
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 29
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 34
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 35
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 40
-
-lien vers article
-
-Comm. A : Voir loi fédérale du 03.10.1951 sur les stupéﬁants (RS 812.121), odonnance du 29.05.1996 sur
-les stupéﬁants et les substances psychotropes (RS 812.121.1), ordonnance de l’Institut suisse
-des produits thérapeutiques du 12.12.1996 sur les stupéﬁants et les substances psychotropes
-(RS 812.121.2), ordonnance du 29.05.1996 sur les précurseurs et autres produits chimiques
-utilisés pour la fabrication de stupéﬁants et substances psychotropes (RS 812.121.3) et
-ordonnance de l’Institut suisse des produits thérapeutiques du 08.11.1996 sur les précurseurs
-et autres produits chimiques (RS 812.121.31).
-Comm. B : Règlement du 25.03.1987 sur les stupéfiants ( RSV 812.11.1)
-
-Art. 44
-
-lien vers article
-
-Comm. A : Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-
-Art. 49
-
-lien vers article
-
-Comm. A : Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-
-Art. 72
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 78
-
-lien vers article
-
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+# Titre I Dispositions générales
+
+###### Art. 1 But et objectif
+
+<sup>1</sup> Le présent règlement a pour but de fixer les conditions d'exploitation des établissements sanitaires et apparentés de droit privé (ci-après : établissements) au sens de la loi sur la santé publique (LSP)[^3] et de la loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)[^5] ainsi que le cadre de leur surveillance par l'Etat.
+
+<sup>2</sup> Il vise à protéger la santé des patients et de la population ainsi qu'à garantir des soins appropriés de qualité.
+
+###### Art. 2 Autorités compétentes
+
+<sup>1</sup> Le Département de la santé et de l'action sociale (ci-après : le département) est l'autorité compétente pour octroyer, renouveler, limiter ou retirer toute autorisation d'exploiter et de diriger ainsi que pour exercer la surveillance des établissements.
+
+<sup>2</sup> Pour l'exécution de ses tâches, il dispose du service en charge de la santé publique (ci-après : le service) ainsi que du service en charge des assurances sociales et de l'hébergement. Ces services peuvent faire appel à des experts.
+
+<sup>3</sup> Les articles 15b à 15g LSP[^3] sont réservés, notamment en ce qui concerne les compétences des commissions d'examen des plaintes.
+
+###### Art. 3 Catégories d'établissement
+
+<sup>1</sup> Au sens du présent règlement, les établissements se répartissent dans les catégories suivantes :
+
+les hôpitaux et cliniques de soins aigus (somatiques et psychiatriques) ;
+
+les centres de traitement et de réadaptation ;
+
+les établissements médicaux de soins ambulatoires ;
+
+les maisons de naissance
+
+les établissements médico-sociaux ;
+
+les établissements apparentés (notamment les instituts de radiologie, les laboratoires d'analyses médicales et autres institutions où sont dispensées des prestations médicales sans effet thérapeutique direct).
+
+# Titre II Autorisations
+
+## Chapitre I En général
+
+###### Art. 4 Autorisation d'exploiter
+
+<sup>1</sup> L'autorisation d'exploiter est accordée à une personne physique ou morale qui remplit les conditions cumulatives de l'article 147, alinéa 1 LSP[^3] .
+
+<sup>2</sup> Dans le cas où un établissement est exploité en raison individuelle, l'autorisation est attribuée nommément à la personne exploitante.
+
+<sup>3</sup> Si le titulaire de l'autorisation d'exploiter est une personne morale, son conseil de fondation, son comité ou son conseil d'administration assument les responsabilités fixées par le droit fédéral.
+
+###### Art. 5 Demande d'autorisation d'exploiter
+
+<sup>1</sup> Toute personne physique ou morale qui souhaite exploiter un établissement doit préalablement adresser sa demande par écrit au service en fournissant les renseignements et documents suivants :
+
+- a. dénomination de l'établissement ;
+- b. acte constitutif et statuts de l'établissement ;
+- c. description de l'activité et du concept de l'établissement ainsi que des données précises sur sa capacité de prise en charge ;
+- d. liste, fonctions et documents requis par la LSP et ses dispositions d'application pour les personnes citées au chapitre III du présent titre, en particulier les responsables de l'exploitation, des soins médicaux, des soins infirmiers et de la pharmacie ;
+- e. effectif des postes du personnel prévus pour prodiguer les soins et organigramme ;
+- f. plans de l'immeuble et descriptif des locaux ;
+- g. extrait du registre foncier ou copie du contrat de bail ;
+- h. descriptif des installations et des équipements ;
+- i. le cas échéant, l'autorisation d'exploiter délivrée par un autre canton.
+
+###### Art. 6 Instruction de la demande
+
+<sup>1</sup> Le service procède à une inspection de l'établissement.
+
+<sup>2</sup> Le requérant est tenu de fournir à l'autorité tout renseignement nécessaire à l'examen de sa demande.
+
+###### Art. 7 Autorisation de diriger
+
+<sup>1</sup> L'autorisation de diriger est accordée à une personne physique qui remplit les conditions cumulatives de l'article 148 LSP[^3] et du présent règlement.
+
+<sup>2</sup> La demande est adressée préalablement et par écrit au service, compagnée des documents suivants :
+
+- a. curriculum vitae ;
+- b. copies des diplômes et certificats ;
+- c. attestation d'inexistence de tutelle délivrée par la Justice de Paix ou un document similaire ;
+- d. extrait du casier judiciaire central à Berne ;
+- e. certificat médical récent ;
+- f. attestation de l'Office des poursuites du lieu de domicile ;
+- g. cas échéant, autorisation de diriger délivrée par un autre canton.
+
+<sup>3</sup> Le requérant est tenu de fournir à l'autorité tout renseignement nécessaire à l'examen de sa demande.
+
+###### Art. 8 Décision d'octroi d'autorisation d'exploiter et de diriger
+
+<sup>1</sup> Le requérant qui répond aux exigences susmentionnées reçoit une autorisation d'exploiter ou de diriger un établissement sanitaire ou apparenté de la part du département, sur préavis du service.
+
+<sup>2</sup> Lorsque toutes les conditions pour la délivrance de l'autorisation d'exploiter ou de diriger ne sont pas remplies, le département peut limiter l'autorisation, l'assortir de conditions ou la délivrer à titre provisoire.
+
+<sup>3</sup> L'article 151a LSP[^3] est réservé.
+
+###### Art. 9 Durée et renouvellement
+
+<sup>1</sup> L'autorisation d'exploiter est délivrée pour cinq ans. Elle est renouvelée pour autant que les exigences de la LSP[^3] et du présent règlement soient respectées.
+
+<sup>2</sup> L'autorisation de diriger est en principe délivrée pour une durée illimitée.
+
+<sup>3</sup> Le département est habilité en tout temps à vérifier que les conditions d'octroi des autorisations sont remplies.
+
+###### Art. 10 Changement de responsable
+
+<sup>1</sup> Le responsable d'exploitation est tenu d'annoncer au département tout changement de personnes responsables désignées aux articles 17, 18 et 20 du présent règlement. Cette annonce doit être faite préalablement à tout changement afin de permettre au département de s'assurer que les conditions de délivrance de l'autorisation d'exploiter sont remplies.
+
+<sup>2</sup> Tout changement de responsable d'exploitation doit faire l'objet d'une nouvelle demande d'autorisation de la part du titulaire de l'autorisation d'exploiter. Le nouveau responsable ne peut être engagé qu'une fois la décision du département rendue.
+
+## Chapitre II Connaissances professionnelles du responsable d'exploitation
+
+###### Art. 11 Généralités
+
+<sup>1</sup> Les responsables d'exploitation doivent disposer de connaissances professionnelles spécifiques à l'établissement qu'ils dirigent, conformément aux articles 12 et ss du présent règlement.
+
+<sup>2</sup> En cas de changement de responsable désigné par le titulaire d'une autorisation d'exploiter (art. 146, al. 3 LSP[^3] ), le département peut accorder au nouveau responsable un délai allant jusqu'à 2 ans pour acquérir les connaissances spécifiques.
+
+###### Art. 12 Hôpitaux, cliniques, CTR et établissements médico-sociaux
+
+<sup>1</sup> Pour diriger un hôpital, une clinique, un centre de traitement et de réadaptation ou un établissement médico-social, le responsable de l'exploitation doit satisfaire aux conditions suivantes :
+
+- a. Connaissances de base :
+  - 1. être titulaire d'un diplôme de niveau universitaire ou HES, ou au bénéfice d'une formation jugée équivalente par le département ;
+  - 2. justifier d'une expérience pratique de direction et de conduite du personnel de deux ans au moins ;
+- b. Connaissances spécifiques :
+  - justifier d'une formation spécifique au domaine hospitalier, respectivement médico-social, reconnue par le département et comprenant au moins les branches suivantes :
+    - comptabilité, gestion et économie sanitaires ;
+    - conduite du personnel ;
+    - relations humaines, notions d'épidémiologie, prise en charge et accueil des patients ;
+    - législation et organisation sanitaires et sociales sur les plans suisse et vaudois.
+
+###### Art. 13 Etablissements apparentés (art. 152 LSP), établissements de soins ambulatoires - Maisons de naissance
+
+<sup>1</sup> Pour exploiter un laboratoire d'analyses médicales, il faut satisfaire aux conditions définies à l'article 153a LSP[^3] et le règlement y relatif.
+
+<sup>2</sup> Pour les autres établissements apparentés (instituts de radiologie et autres institutions où sont dispensées des prestations médicales sans effet thérapeutique direct), pour les établissements de soins ambulatoires ainsi que pour les maisons de naissance, il faut satisfaire aux conditions définies par le département ou par le règlement sur la recherche biomédicale.
+
+###### Art. 14 Evaluation des connaissances professionnelles
+
+<sup>1</sup> D'entente avec les associations professionnelles d'établissements, le département détermine les formations qui répondent aux exigences du présent règlement. Il renseigne les candidats sur les formations admises.
+
+<sup>2</sup> L'appréciation des équivalences se fait de la même manière, qu'il s'agisse des connaissances de base, de l'expérience pratique ou des connaissances spécifiques.
+
+<sup>3</sup> Seules les formations sanctionnées par des épreuves réussies sont prises en considération. Le candidat produit les attestations, diplômes et certificats obtenus, de même que les pièces établissant son expérience professionnelle. Sur requête, il fournit également toutes indications sur le contenu de sa formation professionnelle.
+
+###### Art. 15 Formation continue
+
+<sup>1</sup> Le responsable de l'exploitation doit suivre, au moins tous les trois ans, un cours de formation continue organisé par une association professionnelle correspondant au type d'établissement qu'il dirige.
+
+###### Art. 16 Financement de la formation
+
+<sup>1</sup> L'Etat n'est pas tenu de participer au financement de la formation des responsables d'exploitation.
+
+<sup>2</sup> En revanche, il encourage l'organisation de cours destinés à mettre à jour les connaissances des responsables qui remplissent les exigences du présent règlement.
+
+## Chapitre III Autres personnes responsables
+
+###### Art. 17 Responsabilité médicale
+
+<sup>1</sup> La personne assumant la responsabilité médicale au sens de l'article 149a LSP[^3] doit être au bénéfice d'une formation postgrade en rapport avec l'activité de l'établissement.
+
+<sup>2</sup> Elle veille notamment au respect des directives du département concernant la prévention, la surveillance et le contrôle des maladies transmissibles.
+
+###### Art. 18 Responsabilité infirmière[^6]
+
+<sup>1</sup> La personne assumant la responsabilité des soins infirmiers au sens de l'article 149b LSP[^3] doit justifier d'une activité de 80 % au moins sous réserve d'une autre organisation agréée par le département.
+
+<sup>2</sup> Elle doit être titulaire d'un titre d'infirmière admis selon le droit fédéral ou jugé équivalent et être au bénéfice des formations suivantes :
+
+formation en gestion (niveau infirmière-cheffe d'unité de soins) ;
+
+formation complémentaire reconnue correspondant aux activités et à la mission de l'établissement.
+
+<sup>3</sup> Les deux types de formations peuvent être acquises par deux personnes différentes selon une organisation agréée par le département.
+
+<sup>4</sup> La personne doit justifier d'une expérience professionnelle de cinq ans au moins.
+
+<sup>5</sup> Le département émet des directives d'application.
+
+###### Art. 19 Hiérarchie
+
+<sup>1</sup> Les personnes assumant les responsabilités médicales et infirmières sont subordonnées au responsable d'exploitation de l'établissement.
+
+###### Art. 20 Autres personnes responsables[^7]
+
+<sup>1</sup> L'établissement désigne les personnes qualifiées pour assumer la responsabilité :
+
+- de la pharmacie ou du stockage des médicaments ;
+- du laboratoire ;
+- de l'hygiène préventive et du contrôle des infections ;
+- de la stérilisation et des toxiques ;
+- du stockage du sang et des produits sanguins.
+
+# Titre III Devoirs des responsables de l'établissement
+
+###### Art. 21 Exploitation
+
+<sup>1</sup> Le responsable d'exploitation doit justifier d'une activité suffisante au sein de l'établissement lui permettant d'en assurer la gestion, en fonction de la taille et de la mission de l'établissement.
+
+<sup>2</sup> Lorsque cette activité fait l'objet d'un financement de l'Etat, celle-ci doit être au moins égale au volume financé. Pour un établissement médico-social, l'activité doit être au moins égale au volume déterminé par le standard socio-hôtelier fondé sur la loi d'aide aux personnes recourant à l'action médico-sociale[^5] .
+
+<sup>3</sup> Des délégations de compétence sont possibles, notamment dans les cas où le responsable d'exploitation gère plusieurs établissements ou sites ou consacre une partie de son temps à d'autres activités. Ces délégations doivent être protocolées et agréées au préalable par le département qui peut émettre des directives d'application.
+
+###### Art. 22 Normes de qualité et gestion des plaintes et des incidents
+
+<sup>1</sup> Le responsable d'exploitation veille à l'application des directives et des normes de qualité et de sécurité recommandées par les associations professionnelles selon les catégories d'établissement.
+
+<sup>2</sup> Il met en place une procédure de garantie de qualité qui comprend au minimum un système de traitement des plaintes et des incidents ainsi qu'un plan de formation du personnel. Ce système comprend la description des processus de gestion des plaintes et des incidents dont le résultat doit déboucher sur l'évaluation des éventuelles mesures à prendre.
+
+###### Art. 23 Incidents critiques
+
+<sup>1</sup> Le responsable d'exploitation annonce au médecin cantonal tout incident critique au sens de l'article 149, alinéa 2 LSP[^3] survenu dans son établissement, conformément aux directives du département. Ces dernières sont établies d'entente avec les associations professionnelles concernées et précisent notamment la définition des événements nécessitant une procédure d'annonce.
+
+###### Art. 24 Publicité
+
+<sup>1</sup> Les établissements sanitaires et apparentés, autorisés à exploiter, peuvent rendre publiques, par voie de presse, medias électroniques ou autres supports similaires, les informations objectives et véridiques se rapportant à leur activité, notamment :
+
+- les prestations délivrées, sous réserve de l'article 82, alinéa 4 LSP[^3] ;
+- les qualifications des professionnels autorisés à pratiquer et exerçant au sein de l'établissement ;
+- les labels de qualité obtenus ;
+- les horaires.
+
+<sup>2</sup> La diffusion à large échelle et de façon systématique ou l'envoi indistinct de feuillets publicitaires sur format papier ou électronique est interdite. Il en va de même des pseudo-reportages (publireportages).
+
+###### Art. 25 Devoir d'information de l'établissement à l'égard des patients et des résidents
+
+<sup>1</sup> Les établissements sont tenus de fournir une information écrite et aisément compréhensible aux patients et résidents sur leurs droits et leurs devoirs, sur les conditions de leur séjour, ainsi que sur le traitement des plaintes.
+
+<sup>2</sup> Ils ont également l'obligation de renseigner les patients ou les résidents sur les conditions financières, ainsi que sur les éventuelles particularités de la prise en charge s'agissant des soins et des traitements médicaux prodigués.
+
+<sup>3</sup> En cas d'admission en urgence, l'information peut être différée ; elle doit cependant être donnée au patient ou au résident aussitôt que l'état de santé de ce dernier le permet.
+
+###### Art. 26 Transmission des données personnelles
+
+<sup>1</sup> L'établissement est tenu de fournir les données requises à l'élaboration des statistiques fédérales et cantonales ainsi que les données nécessaires aux activités et aux études relatives à la politique sanitaire vaudoise, à moins qu'elles ne soient disponibles par ailleurs. Les dispositions des lois fédérales[^8] et cantonales[^9] sur la protection des données sont réservées.
+
+# Titre IV Médicaments, stockage de sang et de produits sanguins
+
+## Chapitre I Médicaments
+
+###### Art. 27 Autorisation cantonale
+
+<sup>1</sup> L'établissement qui acquiert des médicaments et tient une pharmacie non accessible au public pour les traitements effectués dans l'établissement doit demander une autorisation au département.
+
+<sup>2</sup> L'autorisation est accordée si les conditions énoncées aux articles 28 à 32 sont remplies.
+
+<sup>3</sup> Toute modification ayant une incidence sur l'autorisation, notamment un changement d'activité, de pharmacien ou de locaux doit être annoncée au service.
+
+<sup>4</sup> L'établissement qui détient des médicaments acquis directement au nom des patients n'est pas soumis à l'obligation d'autorisation pour la détention des médicaments. Les médicaments soumis à la prescription médicale doivent être acquis au moyen d'ordonnances médicales nominatives. Les exigences énoncées aux articles 28, alinéas 2 et 3, 29, 30 et 32 doivent être remplies.
+
+<sup>5</sup> Les dispositions des articles 27 à 33 sont applicables par analogie aux autres établissements mentionnés à l'article 117 LSP[^3] .
+
+###### Art. 28 Responsable[^10]
+
+<sup>1</sup> La pharmacie d'établissement est placée sous la surveillance d'un pharmacien autorisé à pratiquer dont le nom est transmis au service. Son taux d'activité et son cahier des charges sont fixés par écrit.
+
+<sup>2</sup> Les établissements qui détiennent des médicaments pour les patients ou résidents au sens de l'article 27, alinéa 4 désignent un professionnel de la santé ayant les connaissances requises comme responsable du stockage des médicaments et l'annoncent au service. Son taux d'activité et son cahier des charges doivent être fixés par écrit.
+
+<sup>3</sup> Le responsable du stockage des médicaments au sens de l'article 28, alinéa 2 réfère au médecin pour les questions relatives à la prescription médicamenteuse et au pharmacien fournisseur des médicaments pour les questions relatives à leur remise et à leur administration.
+
+###### Art. 29 Locaux et équipements[^11]
+
+<sup>1</sup> Les locaux où sont stockés des médicaments doivent être adaptés aux activités effectuées et inaccessibles aux personnes non autorisées.
+
+<sup>2</sup> Les endroits de fabrication et les locaux ou les meubles de stockage doivent être réservés aux seuls produits thérapeutiques.
+
+<sup>3</sup> La pharmacie est pourvue des équipements adéquats afin de garantir le respect des règles de qualité des médicaments, d'hygiène et de sécurité.
+
+<sup>4</sup> L'étiquetage, le conditionnement et les conditions de conservation des médicaments doivent être conformes aux exigences de la Pharmacopée Helvétique.
+
+<sup>5</sup> Les locaux et réfrigérateurs doivent faire l'objet d'un contrôle de la température.
+
+<sup>6</sup> Le stockage de produits inflammables doit répondre aux directives de l'Etablissement cantonal d'assurance. La pharmacie qui stocke ces produits est pourvue d'une armoire ou d'un local à produits inflammables.
+
+###### Art. 30 Organisation et surveillance
+
+<sup>1</sup> Le pharmacien responsable ou le professionnel de santé désigné comme responsable du stockage des médicaments organise et surveille, en collaboration avec la direction médicale et la direction infirmière, la distribution des médicaments dans l'établissement.
+
+<sup>2</sup> Il surveille la pharmacie ou le stock de médicaments ainsi que les dépôts de médicaments décentralisés dans l'établissement.
+
+<sup>3</sup> Il établit un rapport sur les contrôles effectués.
+
+<sup>4</sup> Le pharmacien est le conseiller de l'établissement pour les médicaments.
+
+<sup>5</sup> L'établissement définit avec le pharmacien responsable ou le pharmacien fournisseur, les modalités relatives à l'acquisition, au stockage, à la distribution, à la remise et à l'élimination des médicaments.
+
+<sup>6</sup> Les médicaments prescrits nominativement pour des patients et non utilisés en raison d'un changement de traitement, de décès ou de péremption sont restitués au pharmacien fournisseur.
+
+###### Art. 31 Fabrication
+
+<sup>1</sup> La législation fédérale et les dispositions cantonales d'exécution sont applicables.
+
+###### Art. 32 Stupéfiants[^12]
+
+<sup>1</sup> La législation fédérale sur les stupéfiants et les dispositions cantonales d'exécution sont applicables[^13] . En particulier :
+
+- les stupéfiants doivent être détenus sous clé séparément des autres médicaments ;
+- une comptabilité des stupéfiants doit être tenue ;
+- les pièces justificatives des acquisitions et des remises de stupéfiants sont à conserver pendant dix ans dans la pharmacie de l'établissement ou par le pharmacien fournisseur dans le cas des ordonnances nominatives ;
+- les autres documents et données, notamment les relevés des prescriptions et des remises, sont à conserver pendant dix ans par l'établissement.
+
+###### Art. 33 Inspections
+
+<sup>1</sup> Le service peut inspecter en tout temps les pharmacies d'établissements ou les lieux de détention de médicaments dans les établissements.
+
+## Chapitre II Stockage de sang et de produits sanguins
+
+###### Art. 34 Définitions
+
+<sup>1</sup> On entend par :
+
+- produit sanguin labile (ci-après : produit sanguin) : tout produit obtenu soit directement à partir du sang, soit après une étape de fabrication ou un petit nombre d'étapes de fabrication, dont l'état se modifie rapidement en dehors de toute action extérieure (par exemple les préparations cellulaires, le plasma) ;
+- stockage de sang et de produits sanguins : le stockage dans un établissement de sang et de produits sanguins uniquement en vue de les administrer à des patients donnés. Le stockage comprend toutes les étapes de la réception du produit à son administration, son retrait ou sa destruction ainsi que leur documentation, la conservation des documents et l'obligation de collecter et annoncer les effets indésirables dans le cadre de l'hémovigilance.
+
+###### Art. 35 Autorisation
+
+<sup>1</sup> L'établissement sanitaire ou apparenté (ci-après : l'établissement) qui stocke du sang ou des produits sanguins doit demander une autorisation au département.
+
+<sup>2</sup> L'autorisation est accordée si les conditions énoncées aux articles 36 à 40 du présent règlement sont remplies.
+
+<sup>3</sup> L'autorisation est accordée pour une durée de 5 ans, renouvelable. La demande de renouvellement doit être présentée six mois avant l'échéance.
+
+<sup>4</sup> Toute modification ayant une incidence sur l'autorisation, notamment un changement d'activité, de responsable ou de locaux, doit être annoncée au service.
+
+###### Art. 36 Assurance qualité
+
+<sup>1</sup> L'établissement prend les mesures appropriées d'assurance qualité pour garantir une manipulation conforme du sang et des produits sanguins au sens des articles 37 à 40 LPTh[^2] .
+
+###### Art. 37 Responsable
+
+<sup>1</sup> L'établissement désigne un responsable qui exerce la surveillance technique directe du stockage et dispose des connaissances et de l'expérience nécessaire. Ce responsable a un cahier des charges.
+
+###### Art. 38 Locaux et équipements
+
+<sup>1</sup> Les locaux et équipements nécessaires au stockage de sang et de produits sanguins sont appropriés. Les réfrigérateurs et congélateurs font l'objet d'un contrôle de la température.
+
+###### Art. 39 Sécurité et devoir de diligence
+
+<sup>1</sup> L'établissement doit pouvoir démontrer que la sécurité des produits est garantie et que les dispositions particulières et les devoirs de diligence au sens de la législation fédérale sur les produits thérapeutiques sont respectés.
+
+###### Art. 40 Obligation d'archiver
+
+<sup>1</sup> Les enregistrements des opérations en rapport avec le sang, les produits sanguins ainsi que tous les documents importants doivent être archivés pendant trente ans.
+
+###### Art. 41 Inspection
+
+<sup>1</sup> Le service peut procéder en tout temps à des inspections pour vérifier si les conditions de délivrance de l'autorisation sont remplies.
+
+<sup>2</sup> L'article 70 du règlement et les dispositions pénales de la LPTh[^2] sont réservées.
+
+# Titre V Dispositions particulières aux différents types d'établissements sanitaires ou apparentés
+
+## Chapitre I Hôpitaux et cliniques
+
+###### Art. 42 Définition
+
+<sup>1</sup> Les hôpitaux et cliniques sont des établissements au sein desquels sont soignées des personnes atteintes d'affections aiguës nécessitant la mise en œuvre de mesures médicales continues et intensives. Les séjours y sont généralement de courte durée.
+
+###### Art. 43 Service de garde ou de piquet
+
+<sup>1</sup> Les hôpitaux et cliniques organisent, en fonction de la nature de leurs activités, un service de garde et/ou de piquet qui garantisse la qualité et la sécurité des soins dispensés.
+
+<sup>2</sup> Les hôpitaux et les cliniques offrant des services d'urgence ou de soins intensifs doivent disposer d'une garde médicale sur site vingt-quatre heures sur vingt-quatre et sept jours sur sept ainsi que d'un service de piquet. Ils disposent en outre de personnel infirmier formé au tri et à la prise en charge des urgences adultes et pédiatriques.
+
+<sup>3</sup> Les services de garde ou de piquet sont assumés par des médecins cadres qui peuvent déléguer cette tâche à des médecins assistants oeuvrant sous leur responsabilité sous réserve des alinéas 4 et 5.
+
+<sup>4</sup> Lorsque l'hôpital ou la clinique ne dispose pas d'un service d'urgence ou de soins intensifs, seul un service de piquet assumé par un médecin cadre doit être mis en place. Le médecin cadre peut déléguer le service de piquet à un médecin assistant, au bénéfice d'au moins trois ans de pratique clinique et oeuvrant sous sa responsabilité. Le médecin doit être en mesure d'intervenir sur place dans les trente minutes.
+
+<sup>5</sup> Dans certaines spécialités, le département peut exiger que le service de piquet ne puisse être délégué qu'à un médecin titulaire d'un titre postgrade dans la spécialité concernée.
+
+<sup>6</sup> Le département, en concertation avec les partenaires concernés, peut émettre des directives d'application.
+
+###### Art. 44 Personnel
+
+<sup>1</sup> La dotation minimale de l'établissement en professionnels de la santé doit permettre d'assurer 24 heures sur 24 une présence suffisante de personnel diplômé. Le département peut prévoir des normes fixant l'effectif et les compétences minimums.
+
+###### Art. 45 Exigences architecturales et d'équipement
+
+<sup>1</sup> Le département fixe les exigences architecturales et d'équipement.
+
+<sup>2</sup> L'agencement des chambres doit respecter l'intimité des personnes hospitalisées et contenir :
+
+- a. une salle de bain avec WC ;
+- b. une table de nuit et une armoire par lit ;
+- c. maximum deux lits.
+
+<sup>3</sup> Dans les hôpitaux et les cliniques de soins aigus somatiques, chaque chambre doit être équipée, par lit, d'un dispositif pour dispenser les gaz médicaux.
+
+<sup>4</sup> L'organisation des locaux et des circulations doit respecter les règles généralement admises d'hygiène préventive et de contrôle de l'infection.
+
+<sup>5</sup> Les hôpitaux et les cliniques de soins somatiques doivent prévoir un dispositif adéquat pour l'isolement des personnes hospitalisées contagieuses ou immunodéprimées.
+
+<sup>6</sup> Des dérogations peuvent être admises par le département pour les bâtiments existants ou, dans des cas particuliers, notamment s'il s'agit de chambres destinées à l'hospitalisation ambulatoire ou de chambres d'observation.
+
+###### Art. 46 Système d'appel du personnel
+
+<sup>1</sup> Chaque lit et chaque local sanitaire (WC, salle d'eau) de l'établissement est pourvu d'un système "d'appel malade".
+
+###### Art. 47 Blocs opératoires
+
+<sup>1</sup> Les blocs opératoires doivent répondre aux exigences professionnelles et aux normes de qualité reconnues en matière :
+
+- a. d'architecture, notamment en termes de dimension, de choix des matériaux, de traitement de l'air, d'hygiène et de contrôle de l'asepsie ;
+- b. d'équipements et de matériels ;
+- c. d'instruments ;
+- d. de modalités d'utilisation, d'accès et de circulation.
+
+<sup>2</sup> Le département peut fixer des normes minimales.
+
+###### Art. 48 Divisions pour malades chroniques
+
+<sup>1</sup> Les divisions accueillant des malades chroniques sont soumises aux dispositions du chapitre V ci-après (EMS).
+
+## Chapitre II Centres de traitement et de réadaptation
+
+###### Art. 49 Définition
+
+<sup>1</sup> Les centres de traitement et de réadaptation sont des établissements au sein desquels sont soignées des personnes atteintes d'affections aiguës ou non stabilisées nécessitant la mise en œuvre de traitements médicaux, de mesures de réadaptation ou de soins palliatifs. Les séjours y sont généralement de durée moyenne.
+
+###### Art. 50 Exigences
+
+<sup>1</sup> Les exigences sont en principe les mêmes que celles posées par les articles 44 à 48 du présent règlement pour les établissements de soins aigus.
+
+<sup>2</sup> Un service de piquet doit être mis en place et assumé par un médecin cadre qui peut déléguer cette tâche à un médecin assistant oeuvrant sous sa responsabilité. Le médecin doit être en mesure d'intervenir dans les trente minutes.
+
+<sup>3</sup> Le département peut admettre des exceptions à l'alinéa 1, compte tenu de l'activité de l'établissement.
+
+## Chapitre III Etablissements médicaux de soins ambulatoires
+
+###### Art. 51 Définition
+
+<sup>1</sup> Les établissements de soins ambulatoires dispensent des traitements médicaux à des personnes non hospitalisées. Le séjour des patients dans l'établissement ne doit pas dépasser 24 heures.
+
+###### Art. 52 Exigences
+
+<sup>1</sup> Les exigences sont en principe les mêmes que celles posées par les articles 43 à 47 du présent règlement pour les établissements de soins aigus. Le département peut admettre des exceptions compte tenu de l'activité de l'établissement.
+
+<sup>2</sup> Le département fixe de cas en cas les conditions pour exploiter des lits d'hospitalisation de jour, notamment en ce qui concerne leur équipement et la dotation en personnel.
+
+## Chapitre IV Maisons de naissance
+
+###### Art. 53 Définition
+
+<sup>1</sup> Sont réputés maisons de naissance les établissements qui ont pour mission de permettre le déroulement d'accouchements présumés sans complications sur un mode ambulatoire ou en permettant en outre un hébergement post-partum.
+
+###### Art. 54 Accueil
+
+<sup>1</sup> La maison de naissance n'accueille que des femmes qui ont fait l'objet d'une surveillance adéquate durant leur grossesse. La sage-femme de la maison de naissance s'assure préalablement des conditions de ce suivi et vérifie que, selon toute vraisemblance, l'accouchement se déroulera sans complication.
+
+###### Art. 55 Transfert à l'hôpital
+
+<sup>1</sup> La maison de naissance passe un accord réglant les transferts éventuels avec un hôpital proche, disposant d'un service d'obstétrique et de pédiatrie.
+
+<sup>2</sup> La maison de naissance s'assure que, à tout moment, un transfert adéquat puisse être effectué jusqu'à cet hôpital. La durée de transport en conditions normales ne doit pas excéder 20 minutes.
+
+<sup>3</sup> En cas d'apparition de difficultés imprévisibles lors de l'accouchement, toutes les mesures appropriées doivent être prises pour effectuer un transfert rapide vers l'hôpital.
+
+###### Art. 56 Informations
+
+<sup>1</sup> La maison de naissance remet à l'accueil de chaque personne un document écrit présentant les conditions de fonctionnement de l'institution, notamment les tarifs ainsi que les modalités de transfert éventuel à l'hôpital.
+
+<sup>2</sup> La personne accueillie atteste par écrit qu'elle accepte ces conditions.
+
+<sup>3</sup> La maison de naissance ne peut accueillir pour accouchement des femmes en travail qui ne lui sont pas connues préalablement.
+
+###### Art. 57 Responsabilité professionnelle
+
+<sup>1</sup> La responsabilité professionnelle, au sens de l'article 149a, alinéa 6 LSP[^3] , est assumée par une sage-femme autorisée à pratiquer dans le Canton de Vaud, avec une expérience professionnelle de deux ans au minimum. La personne responsable veille au respect du présent règlement. Elle s'adjoint une sage-femme remplaçante qui répond aux mêmes conditions.
+
+<sup>2</sup> Les articles 18 à 20 du présent règlement ne s'appliquent pas aux maisons de naissance.
+
+###### Art. 58 Responsabilité technique
+
+<sup>1</sup> L'accouchement dans une maison de naissance doit être conduit par une sage-femme au bénéfice d'une expérience professionnelle de deux ans au minimum.
+
+###### Art. 59 Equipements et locaux
+
+<sup>1</sup> La maison de naissance doit disposer :
+
+- d'une garde téléphonique et être atteignable en tout temps ;
+- d'un local de soins disposant de l'équipement nécessaire aux soins prévus explicitement dans la mission et du matériel, des pansements et des médicaments nécessaires à l'exercice de la profession ;
+- d'un outil d'évaluation de la qualité conforme aux normes admises par la profession, comprenant au moins un système de traitement des plaintes.
+
+<sup>2</sup> Les règles généralement admises d'hygiène préventive et de contrôle de l'infection doivent être respectées.
+
+## Chapitre V Etablissements médico-sociaux
+
+###### Art. 60 Définition[^14]
+
+<sup>1</sup> Les EMS sont des établissements destinés à soigner, héberger et accompagner des personnes dont la dépendance ou la perte d'autonomie nécessite de l'aide, une surveillance ou des soins mais non une hospitalisation.
+
+<sup>2</sup> Leur équipement se compose de mobilier et d'installations sanitaires et thérapeutiques adaptés à leur mission.
+
+<sup>3</sup> Les séjours peuvent être de courte ou de longue durée.
+
+###### Art. 61 Conditions supplémentaires d'octroi de l'autorisation d'exploiter
+
+<sup>1</sup> Outre les conditions figurant au titre II du présent règlement, l'autorisation d'exploiter est délivrée aux EMS pour autant qu'ils utilisent une méthode d'évaluation de la charge en soins approuvée par le département, qui permet de déterminer les degrés de dépendance et la dotation en personnel nécessaire à l'administration des soins.
+
+###### Art. 62 Projet institutionnel
+
+<sup>1</sup> Pour répondre aux exigences de l'article 26 du présent règlement et lorsqu'il s'agit d'un nouvel établissement ou d'un projet de modernisation conséquent, l'exploitant élabore un document appelé projet institutionnel dont le département précise le contenu.
+
+<sup>2</sup> Ce projet doit être validé par le service.
+
+###### Art. 63 Personnel[^15]
+
+<sup>1</sup> Le département fixe la dotation minimale en personnel soignant dans l'EMS en tenant compte du financement des soins requis évalués au moyen de l'outil reconnu.
+
+<sup>2</sup> Le département peut fixer des normes minimales de personnel d'animation.
+
+###### Art. 64 Qualité des soins et de l'animation
+
+<sup>1</sup> Les normes et exigences de la Coordination interservices des visites en EMS (ci-après : CIVEMS) doivent être appliquées.
+
+<sup>2</sup> Ces exigences doivent assurer la sécurité et la dignité des résidents, le respect de leurs droits et leur accès aux soins nécessaires.
+
+###### Art. 65 Actes médicaux délégués
+
+<sup>1</sup> Le département édicte des recommandations relatives aux conditions de délégations d'actes médicaux après avoir consulté les associations professionnelles concernées.
+
+###### Art. 66 Architecture et équipement[^16]
+
+<sup>1</sup> Le département fixe des exigences minimales en matière architecturale, d'équipement, d'organisation des locaux et des circulations.
+
+<sup>2</sup> Ces directives visent à assurer la sécurité, un confort suffisant, le respect de l'intimité des résidents et l'hygiène.
+
+<sup>3</sup> Des dérogations sont possibles pour tenir compte des situations existantes.
+
+## Chapitre VI Etablissements apparentés aux établissements sanitaires
+
+###### Art. 67 Autres établissements apparentés
+
+<sup>1</sup> Les établissements apparentés au sens de l'article 152 LSP[^3] sont en principe soumis aux exigences des articles 43 à 47 du présent règlement.
+
+<sup>2</sup> Le département peut, de cas en cas, assouplir ces exigences en tenant compte de la nature de l'activité et des risques potentiels encourus.
+
+###### Art. 68 Laboratoires d'analyses médicales
+
+<sup>1</sup> Le Conseil d'Etat arrête des dispositions spécifiques s'agissant des laboratoires d'analyses pour la médecine humaine.
+
+## Chapitre VII Surveillance et sanctions
+
+###### Art. 69 Surveillance, inspection
+
+<sup>1</sup> La surveillance des établissements sanitaires est effectuée par le service. Ce dernier peut la déléguer à des organismes privés.
+
+<sup>2</sup> La surveillance des établissements porte notamment sur :
+
+- a. la construction, la transformation ou la rénovation nécessitant le dépôt de plans, lesquels doivent préalablement être soumis au service pour préavis. Les plans mis à jour lui sont également transmis après les travaux ;
+- b. les équipements et les installations ;
+- c. les prestations de soins ;
+- d. de l'hygiène, de la prévention et du contrôle des infections ;
+- e. l'effectif, la qualification et les compétences du personnel ;
+- f. la qualification et les compétences du responsable d'exploitation, du responsable médical et du responsable infirmier.
+
+<sup>3</sup> Pour les établissements médico-sociaux, la surveillance porte en outre sur :
+
+- a. le cadre de vie assurant la sécurité et la dignité des personnes hébergées et répondant aux besoins spécifiques qui résultent de leur âge ou de leur état de santé ;
+- b. le concept et les programmes de l'animation/vie sociale ;
+- c. l'alimentation ;
+- d. la tenue du dossier, en particulier en terme d'évaluation de l'accompagnement et de la traçabilité des mesures de contraintes.
+
+<sup>4</sup> En matière d'établissements médico-sociaux, la surveillance touchant les alinéas 2, lettres c, d, e et 3 est confiée à la CIVEMS.
+
+<sup>5</sup> Les conditions posées par l'ECA en matière de sécurité incendie sont réservées.
+
+<sup>6</sup> Les inspections font l'objet d'un rapport détaillé ; en particulier les déclarations de témoins sont retranscrites fidèlement et avec véracité. Elles peuvent être signées par l'auteur de la déclaration.
+
+###### Art. 70 Retrait d'une autorisation ou sanction administrative
+
+<sup>1</sup> Les dispositions du présent chapitre s'appliquent aux mesures prises en application des articles 151a, 191 ou 191a LSP[^3] .
+
+<sup>2</sup> Les articles 184 et ss LSP sont réservés.
+
+###### Art. 71 Mesures provisionnelles
+
+<sup>1</sup> En cas d'urgence, le chef du département peut, préalablement à toute mesure d'instruction, décider d'une mesure provisionnelle au sens de l'article 191 a LSP[^3] .
+
+<sup>2</sup> Sa décision doit être motivée et communiquée par écrit aux personnes concernées.
+
+<sup>3</sup> Une procédure ordinaire est introduite sans délai.
+
+<sup>4</sup> Au surplus, la loi sur la procédure administrative[^17] est applicable.
+
+###### Art. 72 Instruction
+
+<sup>1</sup> Lorsque le chef du département apprend, suite à une inspection ou de toute autre manière, des faits de nature à entraîner un retrait d'autorisation ou une sanction administrative, il saisit les services mentionnés à l'article 2, alinéa 2 du présent règlement.
+
+<sup>2</sup> Lorsque les faits incriminés ont trait aux droits des patients et sont susceptibles de conduire au prononcé d'une sanction administrative au sens de l'article 191 LSP[^3] , le dossier est transmis à la Commission d'examen des plaintes.
+
+<sup>3</sup> Les compétences du Conseil de santé, définies à l'article 13 LSP sont réservées.
+
+###### Art. 73 Information aux parties
+
+<sup>1</sup> La partie concernée est informée de l'ouverture de la procédure, sous réserve d'un intérêt privé ou public prépondérant.
+
+<sup>2</sup> Les services fixent à la partie un délai pour consulter le dossier et se déterminer avant de rendre un préavis au chef du département.
+
+###### Art. 74 Mise en oeuvre
+
+<sup>1</sup> Lorsque la décision entraîne le transfert de patients ou de résidents dans d'autres institutions, le département peut en assurer l'organisation, les frais pouvant être mis à la charge de la ou des personnes responsables des faits à l'origine de la décision.
+
+# Titre VI Dispositions transitoires et finales
+
+###### Art. 75 Dispositions transitoires
+
+<sup>1</sup> Les hôpitaux et les cliniques disposent d'un délai d'une année dès l'entrée en vigueur du présent règlement pour satisfaire aux conditions de l'article 43, alinéas 2 et 4. Le département peut prolonger ce délai de six mois au maximum.
+
+###### Art. 76 Abrogation
+
+<sup>1</sup> Le règlement du 16 juin 2004 sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud est abrogé.
+
+###### Art. 77 Exécution et entrée en vigueur
+
+<sup>1</sup> Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2011.
+
+[^1]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^2]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[^3]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^4]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[^5]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( BLV 850.11)
+[^6]: Historique: Modif. 1 du 27.06.2018 (Modification Al. 2,3,4; entrée en vigueur au 01.01.2018; Introduction Al. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 60, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 60a; entrée en vigueur au 01.01.2018; Introduction Art. 63, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 66, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 78; entrée en vigueur au 01.01.2018)
+[^7]: Historique: Modif. 1 du 27.06.2018 (Introduction Art. 18, Al. 4bis; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 60, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 60a; entrée en vigueur au 01.01.2018; Introduction Art. 63, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 66, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 78; entrée en vigueur au 01.01.2018)
+[^8]: Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)
+[^9]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^10]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1; entrée en vigueur au 16.12.2020; Introduction Art. 75b; entrée en vigueur au 16.12.2020)
+[^11]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 4; entrée en vigueur au 16.12.2020; Introduction Art. 75b; entrée en vigueur au 16.12.2020)
+[^12]: Historique: Modif. 3 du 13.08.2025 (Modification Al. 1, Tiret 1; entrée en vigueur au 01.10.2025)
+[^13]: Voir les sections RS et RSV 812.1
+[^14]: Historique: Modif. 1 du 27.06.2018 (Introduction Art. 18, Al. 4bis; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 60a; entrée en vigueur au 01.01.2018; Introduction Art. 63, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 66, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 78; entrée en vigueur au 01.01.2018)
+[^15]: Historique: Modif. 1 du 27.06.2018 (Introduction Art. 18, Al. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 60, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 60a; entrée en vigueur au 01.01.2018; Introduction Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 66, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 78; entrée en vigueur au 01.01.2018)
+[^16]: Historique: Modif. 1 du 27.06.2018 (Introduction Art. 18, Al. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 60, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 60a; entrée en vigueur au 01.01.2018; Introduction Art. 63, Al. 3; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 78; entrée en vigueur au 01.01.2018)
+[^17]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^18]: Règlement du 25.03.1987 sur les stupéfiants (BLV 812.11.1)
+[^19]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
+[^20]: Correspond à l'article 2 du réglement modifiant du 27.06.2018
+[^21]: Voir l'organigramme de l'Etat de Vaud
