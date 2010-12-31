@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "313.320"
 title: "Dekret über die Entschädigung von nebenamtlich tätigen Personen im Gesundheitswesen"
 lang: "de"
-version: "2007-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/675/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/1101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/369"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Entschädigung von nebenamtlich tätigen Personen im Gesundh
 
 (DEPG)
 
-Vom 15.03.2005 (Stand 01.09.2007)
+Vom 15.03.2005 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -33,9 +33,9 @@ beschliesst:
 
 # 2. Entschädigung nach Personenkategorien
 
-###### § 2 Bezirksärztinnen und -ärzte; a) Jahresentschädigung
+###### § 2 Amtsärztinnen und -ärzte; a) Jahresentschädigung \*
 
-<sup>1</sup> Die Bezirksärztinnen und -ärzte erhalten eine Jahresentschädigung von Fr. 4'500.–, die Stellvertreterinnen und Stellvertreter eine solche von Fr. 3'000.–.
+<sup>1</sup> Die Amtsärztinnen und -ärzte erhalten eine Jahresentschädigung von Fr. 20'000.–. \*
 
 <sup>2</sup> Die Jahresentschädigung ist das Entgelt für:
 
@@ -51,9 +51,9 @@ beschliesst:
 
 ###### § 4 c) Pikettentschädigung
 
-<sup>1</sup> Es wird eine Entschädigung im Umfang von 58 Punkten gemäss Tarmed zum UV/MV/IV-Taxpunktwert pro Pikettdienst-Tag ausgerichtet.
+<sup>1</sup> Pro geleisteten Pikettdienst-Tag wird für Werktage eine Entschädigung von Fr. 300.– und für Wochenend- und Feiertage eine Entschädigung von Fr. 800.– ausgerichtet. \*
 
-<sup>2</sup> Die Pikettentschädigung ist das Entgelt für die jederzeitige telefonische Bereithaltung, um kurzfristig im Rahmen des aargauischen sanitätsdienstlichen Katastrophendispositivs einen Einsatz leisten zu können.
+<sup>2</sup> Die Pikettentschädigung ist das Entgelt für die an den Pikettdienst-Tagen gewährleistete jederzeitige Erreichbarkeit für amtsärztliche Tätigkeiten sowie für die jederzeitige Bereitschaft zu einem Einsatz im Rahmen des aargauischen sanitätsdienstlichen Katastrophenbewältigungskonzepts. \*
 
 ###### § 5 Bezirkstierärztinnen und -tierärzte; a) Jahresentschädigung
 
@@ -95,10 +95,10 @@ beschliesst:
 
 - a) Grundtaxe pro Besuch des Schlachtbetriebs
 - b) \* …
-- c) \* Grossvieh (Rinder älter als 6 Monate, Pferde)
+- c) \* Grossvieh (Tiere der Rindergattung älter als 6 Wochen, Pferde)
   -  Schlachttieruntersuchung je Tier
   -  Fleischuntersuchung je Tier
-- d) \* Kleinvieh (Rinder bis 6 Monate, Schweine, Schafe, Ziegen)
+- d) \* Kleinvieh (Tiere der Rindergattung bis und mit 6 Wochen, Schafe, Ziegen)
   -  Schlachttieruntersuchung je Tier
   -  Fleischuntersuchung je Tier
   -  Schlachttieruntersuchung: Gruppentarif ab 5 Tiere je Tier
@@ -108,13 +108,15 @@ beschliesst:
 - f) \* Zuchtschalenwild
   -  Schlachttieruntersuchung je Tier
   -  Fleischuntersuchung je Tier
-- g) \* Trichinenuntersuchung bei Schlachttieren (inkl. Materialentnahme sowie Versand ohne Porto)
-- h) Wildschweine (inkl. Materialentnahme und Trichinenuntersuch)
+- g) \* Trichinenuntersuchung bei Schlachttieren und Wildschweinen (inkl. Materialentnahme sowie Versand ohne Porto)
+- h) \* …
 - i) \* Mikrobiologische Fleischuntersuchungen und Fremdstoffuntersuchungen (inkl. Materialentnahme, Versand ohne Porto, abschliessende Beurteilung inklusive Weg)
 - j) \* Fische, Federwild, Hasen, anderes Wild (Schlachttieruntersuchung und Fleischuntersuchung) pro Stunde
 - k) Spezialaufträge des Kantonalen Veterinäramtes[^2]
 - l) schriftliche Meldung bezüglich Tierschutz- und Tierseuchenüberwachung gemäss Art. 53 der Fleischhygieneverordnung (FHyV) vom 1. März 1995[^3]
 - m) \* Hausgeflügel, Hauskaninchen (Schlachttieruntersuchung und Fleischuntersuchung) je Tier
+- n) \* Entnahme von Gehirnmaterial für BSE-Beprobung
+- o) \* Entnahme von Lungenmaterial für die Beprobung auf EP/APP der Schweine
 
 <sup>2</sup> Die monatliche Berichterstattung (statistische Meldungen) ist durch die Grundtaxe abgegolten.
 
@@ -140,9 +142,7 @@ beschliesst:
 - d) Koordinationsfunktion im Seuchenfall;
 - e) nicht einzelfallbezogene administrative Tätigkeiten.
 
-<sup>3</sup>
-
-Die Jahresentschädigung der Kreisinspektorinnen und Kreisinspektoren ist das Entgelt für:
+<sup>3</sup> Die Jahresentschädigung der Kreisinspektorinnen und Kreisinspektoren ist das Entgelt für:
 
 - a) die generelle Bereitschaft zu amtlichen Verrichtungen;
 - b) Rekrutierung von Hilfskräften im Bedarfsfall;
@@ -227,21 +227,41 @@ i.V. Meier
 | 04.07.2007 | 01.09.2007 | § 8 Abs. 5 | eingefügt | 2007 S. 137 |
 | 04.07.2007 | 01.09.2007 | § 8 Abs. 6 | eingefügt | 2007 S. 137 |
 | 04.07.2007 | 01.09.2007 | § 9 | aufgehoben | 2007 S. 137 |
+| 17.11.2010 | 01.01.2011 | § 8 Abs. 1, lit. c) | geändert | 2010/5-31 |
+| 17.11.2010 | 01.01.2011 | § 8 Abs. 1, lit. d) | geändert | 2010/5-31 |
+| 17.11.2010 | 01.01.2011 | § 8 Abs. 1, lit. g) | geändert | 2010/5-31 |
+| 17.11.2010 | 01.01.2011 | § 8 Abs. 1, lit. h) | aufgehoben | 2010/5-31 |
+| 17.11.2010 | 01.01.2011 | § 8 Abs. 1, lit. n) | eingefügt | 2010/5-31 |
+| 17.11.2010 | 01.01.2011 | § 8 Abs. 1, lit. o) | eingefügt | 2010/5-31 |
+| 10.05.2011 | 01.01.2011 | § 2 | Titel geändert | 2011/3-27 |
+| 10.05.2011 | 01.01.2011 | § 2 Abs. 1 | geändert | 2011/3-27 |
+| 10.05.2011 | 01.01.2011 | § 4 Abs. 1 | geändert | 2011/3-27 |
+| 10.05.2011 | 01.01.2011 | § 4 Abs. 2 | geändert | 2011/3-27 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.03.2005 | 01.05.2005 | Erstfassung | 2005 S. 123 |
+| § 2 | 10.05.2011 | 01.01.2011 | Titel geändert | 2011/3-27 |
+| § 2 Abs. 1 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
+| § 4 Abs. 1 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
+| § 4 Abs. 2 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
 | § 8 Abs. 1, lit. b) | 04.07.2007 | 01.09.2007 | aufgehoben | 2007 S. 136 |
 | § 8 Abs. 1, lit. c) | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 136 |
+| § 8 Abs. 1, lit. c) | 17.11.2010 | 01.01.2011 | geändert | 2010/5-31 |
 | § 8 Abs. 1, lit. d) | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 136 |
+| § 8 Abs. 1, lit. d) | 17.11.2010 | 01.01.2011 | geändert | 2010/5-31 |
 | § 8 Abs. 1, lit. e) | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 136 |
 | § 8 Abs. 1, lit. f) | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 136 |
 | § 8 Abs. 1, lit. g) | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 136 |
+| § 8 Abs. 1, lit. g) | 17.11.2010 | 01.01.2011 | geändert | 2010/5-31 |
+| § 8 Abs. 1, lit. h) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-31 |
 | § 8 Abs. 1, lit. i) | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 136 |
 | § 8 Abs. 1, lit. j) | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 136 |
 | § 8 Abs. 1, lit. m) | 04.07.2007 | 01.09.2007 | eingefügt | 2007 S. 136 |
+| § 8 Abs. 1, lit. n) | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-31 |
+| § 8 Abs. 1, lit. o) | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-31 |
 | § 8 Abs. 4 | 04.07.2007 | 01.09.2007 | eingefügt | 2007 S. 137 |
 | § 8 Abs. 5 | 04.07.2007 | 01.09.2007 | eingefügt | 2007 S. 137 |
 | § 8 Abs. 6 | 04.07.2007 | 01.09.2007 | eingefügt | 2007 S. 137 |
