@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/122891/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122894/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -863,10 +863,11 @@ Art. 59
 1 Les amendes sont prononcées par les organes communaux que désignent les actes législatifs.
 2 Si la personne frappée de l'amende forme opposition dans les dix jours à compter de la notification de la
 
-décision, le service communal compétent transmet le dossier au ou à la juge d'instruction.
+décision, le service communal compétent transmet le dossier au ministère public compétent [Teneur du 11.
+6. 2009].
 Art. 60
-3. Procédure pénale
 
+3. Procédure pénale
 1 L'autorité de jugement informe la commune de l'issue de la procédure pénale.
 2 Le montant de l'amende est versé à la caisse communale.
 
@@ -937,8 +938,8 @@ les principes relatifs au financement.
 gestion financière des communes.
 Art. 67
 Participation à des institutions de droit privé
-Les communes peuvent faire partie d'institutions de droit privé.
 
+Les communes peuvent faire partie d'institutions de droit privé.
 Art. 68
 Mandats à des tiers
 1 Les communes fixent dans un règlement la compétence d'attribuer des tâches à des tiers.
@@ -1006,7 +1007,6 @@ résulte peut vraisemblablement être compensé conformément à l'article 74.
 3 Le Conseil-exécutif édicte des prescriptions minimales concernant les dépréciations.
 
 Art. 74
-
 Découvert du bilan
 1 Le découvert doit être amorti dans un délai de huit ans à compter de sa première inscription au bilan.
 2 Le découvert ne doit pas excéder un tiers du revenu annuel ordinaire des impôts.
@@ -1159,7 +1159,6 @@ b
 au préfet ou à la préfète dans le cas de personnes engagées pour une période de fonction.
 
 Art. 83 [Teneur du 24. 3. 2010]
-
 3. Procédure et voies de droit [Teneur du 24. 3. 2010]
 1 Avant le prononcé d'une mesure disciplinaire, la personne concernée doit avoir l'occasion de consulter
 
@@ -1225,7 +1224,6 @@ que la commune ne réagit pas conformément à l'article 86.
 
 Art. 89
 3. Mesures
-
 1 Le service cantonal compétent peut
 
 a
@@ -1292,10 +1290,10 @@ Nom et armoiries
 2 Les noms et armoiries peuvent être modifiés avec l'approbation du Conseil-exécutif.
 
 Art. 110
+
 Tâches
 La commune municipale remplit toutes les tâches communales qui ne sont pas accomplies par une autre
 collectivité de droit communal en vertu de dispositions particulières.
-
 Art. 111
 Droit de cité
 Le droit de cité communal est réglé par la législation sur le droit de cité cantonal.
@@ -1361,10 +1359,10 @@ bourgeoise.
 3 Les arrêtés du conseil communal au sujet de l’utilisation des biens de bourgeoisie requièrent
 
 l’approbation du service cantonal compétent. Les décisions de ce dernier sont susceptibles de recours à la
+
 Direction de la justice, des affaires communales et des affaires ecclésiastiques. [Teneur du 10. 4. 2008]
 Art. 117
 Corporations bourgeoises
-
 Les sociétés bourgeoises ou abbayes de la commune bourgeoise de Berne ainsi que les corporations de
 jouissances bourgeoises sont reconnues comme corporations bourgeoises.
 3. Communes mixtes
@@ -1426,11 +1424,11 @@ l'approbation d'arrêtés de l'assemblée communale ou du conseil communal au se
 communal assiste à l'assemblée bourgeoise avec voix consultative.
 4. Sections de commune
 Art. 123
+
 Notion
 1 La section de commune est une collectivité territoriale de droit public à l'intérieur d'une commune
 
 municipale ou d'une commune mixte.
-
 2 La section de commune est reconnue comme telle et délimitée dans le règlement d'organisation de la
 
 commune générale.
@@ -1497,11 +1495,11 @@ l'accomplissement des tâches par la paroisse générale.
 
 contraire du règlement d'organisation de cette dernière.
 Art. 129
+
 Ressources financières, responsabilité
 1 Les dispositions de la législation sur les Eglises sont applicables aux ressources financières des
 
 paroisses et des paroisses générales.
-
 2 La paroisse générale répond seule de ses dettes.
 3 En cas de dissolution d'une paroisse générale, les paroisses concernées répondent de l'excédent de
 
@@ -1573,10 +1571,10 @@ g
 l'information des communes affiliées.
 
 Art. 135
+
 Responsabilité en cas de liquidation
 En cas de liquidation d'un syndicat de communes, les communes affiliées répondent solidairement des
 dettes syndicales existant au moment de la dissolution.
-
 7. Corporations de digues
 Art. 136
 1 Les corporations de digues qui assument totalement ou en partie l'obligation d'aménager les eaux pour
@@ -1636,8 +1634,8 @@ organisations extracantonales.
 
 conférences régionales ou à des communes voisines ou les consulter. Elles ne leur accordent toutefois
 pas le droit de vote.
-Art. 141 [Teneur du 17. 6. 2007]
 
+Art. 141 [Teneur du 17. 6. 2007]
 Tâches
 1. Tâches obligatoires [Teneur du 17. 6. 2007]
 1 Les conférences régionales accomplissent en particulier les tâches obligatoires suivantes,
@@ -1727,10 +1725,10 @@ les commissions, dans la mesure où elles ont un pouvoir décisionnel.
 2 L'assemblée régionale désigne un président ou une présidente. Les autres membres du directoire sont
 
 des personnes siégeant à l'assemblée régionale.
+
 3 Au sein de la conférence régionale de Biel/Bienne-Seeland-Jura bernois, les débats ont lieu en
 
 allemand (ou en dialecte) et en français; ils sont traduits simultanément dans l'autre langue. Les
-
 documents faisant l'objet des délibérations doivent être disponibles dans les deux langues.
 4 Le Conseil-exécutif édicte un règlement d'organisation par voie d'ordonnance. Les conférences
 
@@ -1817,7 +1815,6 @@ d'organisation. [Anciens alinéas 3 et 4]
 
 des tiers (représentations du canton et des régions voisines, spécialistes, etc.). Les tiers ne disposent pas
 du droit de vote. [Anciens alinéas 3 et 4]
-
 Art. 148 [Introduit le 17. 6. 2007]
 Quorum et pondération des voix
 1 L'assemblée régionale décide valablement lorsque la majorité des voix est représentée.
@@ -1985,7 +1982,6 @@ membres en fonction de leur importance démographique.
 2 L'importance démographique est déterminée en application des articles 7 et 9 LPFC. [Teneur du 24. 3.
 
 2010]
-
 3 Le canton accorde des subventions appropriées sous forme de subventions de base complétées par
 
 des subventions par habitant aux conférences régionales pour leurs frais administratifs. Les frais de
@@ -2041,9 +2037,9 @@ Adaptation des prescriptions communales
 l'entrée en vigueur de la réglementation. S'agissant des mandats au sein du conseil communal exercés à
 titre principal ou, s'ils occasionnent une charge de travail comparable, à titre accessoire, les communes
 adaptent leurs prescriptions dans un délai de trois ans. [Introduit le 23. 6. 2004]
+
 Art. 161 [Anciens articles 137 à 142]
 Prescriptions du Conseil-exécutif
-
 1 Le Conseil-exécutif édicte les prescriptions nécessaires à l'exécution de la présente loi.
 2 Il édicte en particulier des prescriptions
 
@@ -2130,8 +2126,8 @@ décret du 9 janvier 1919 concernant le pouvoir répressif des communes.
 Art. 164 [Anciens articles 137 à 142]
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
-Berne, 16 mars 1998
 
+Berne, 16 mars 1998
 Au nom du Grand Conseil,
 le président: Seiler
 le chancelier: Nuspliger
@@ -2173,5 +2169,8 @@ ROB 09–64 (II.); L sur les constructions (LC); en vigueur dès le 1. 9. 2009
 ROB 09–111 (II.); L sur les droits politiques (LDP); en vigueur dès le 1. 1. 2010
 31.3.2009 L
 ROB 09–146 (art. 28); L sur l'archivage (LArch); en vigueur dès le 1. 1. 2010
+11.6.2009 L
+ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
+vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
 24.3.2010 L
 ROB 10–75; en vigueur dès le 1. 11. 2010
