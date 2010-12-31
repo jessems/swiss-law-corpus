@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.11"
 title: "Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/115213/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/115225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21124"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 14 juin 2005
 
 Loi
-sur la formation professionnelle, la formation continue et l’orientation
+sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (LFOP)
 Le Grand Conseil du canton de Berne,
-en application de l’article 45 de la Constitution cantonale [RSB 101.1] et vu l’article 66 de la loi fédérale du
+en application de l'article 45 de la Constitution cantonale [RSB 101.1] et vu l'article 66 de la loi fédérale du
 13 décembre 2002 sur la formation professionnelle (LFPr) [RS 412.10],
 sur proposition du Conseil-exécutif,
 arrête:
@@ -424,7 +424,7 @@ Art. 33
 2 Il veille à ce que l’offre régionale en matière de services d’orientation et d’information réponde aux
 
 besoins.
-3. Pilotage de l’offre de prestations
+3. Pilotage de l'offre de prestations
 3.1 Recensement des besoins et planification
 Art. 34
 1 La Direction de l’instruction publique recense et analyse régulièrement les besoins en prestations.
@@ -568,7 +568,7 @@ Art. 50
 Le Conseil-exécutif règle par voie d’ordonnance l’indemnité des membres du Conseil pour la formation
 professionnelle, des conseils d’école, de la Commission cantonale de maturité professionnelle et d’autres
 participants et participantes.
-4.5 Compétences en matière d’autorisation de dépenses
+4.5 Compétences en matière d'autorisation de dépenses
 Art. 51
 1 Le Conseil-exécutif autorise les dépenses nécessaires au financement des offres de prestations. Les
 
@@ -577,7 +577,7 @@ réservées. [Teneur du 27. 3. 2007]
 2 ... [Abrogé le 27. 3. 2007]
 3 Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent aux investissements.
 
-4.6 Systèmes d’incitation
+4.6 Systèmes d'incitation
 Art. 52
 Le Conseil-exécutif peut créer par voie d’ordonnance des systèmes collectifs d’incitation pour les
 prestataires cantonaux et privés conformément à la législation sur le pilotage des finances et des
@@ -630,12 +630,14 @@ Art. 56
 Jugements pénaux
 Les tribunaux communiquent à la Direction de l’instruction publique tous les jugements pénaux prononcés
 en vertu des articles 62 et 63 LFPr [RS 432.10].
-Art. 57
-Exemption de l’obligation d’informer
-Les services de conseil et les services médicaux ainsi que leurs autorités de surveillance et les membres
-du corps enseignant sont exemptés de l’obligation d’informer l’autorité d’instruction de crimes se
-poursuivant d’office conformément à l’article 201 du Code de procédure pénale du 15 mars 1995 (CPP)
-[RSB 321.1] , pour autant que le bien-être de la personne en formation le requière.
+Art. 57 [Teneur du 11. 6. 2009]
+Exemption de l'obligation de dénoncer [Teneur du 11. 6. 2009]
+Les services de conseil et les services de santé ainsi que leurs autorités de surveillance et les membres
+du corps enseignant sont exemptés de l'obligation de dénoncer à l'autorité de poursuite pénale
+compétente les crimes poursuivis d'office conformément à l'article 48 de la loi du 11 juin 2009 portant
+introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale
+applicable aux mineurs (LiCPM) [RSB 271.1] pour autant que le bien-être de la personne en formation le
+requière.
 7. Exécution
 Art. 58
 Direction de l’instruction publique
@@ -648,6 +650,7 @@ la compétence à d’autres unités administratives.
 Art. 59
 Conseil-exécutif
 1 Le Conseil-exécutif édicte les dispositions d’exécution nécessaires.
+
 2 Il règle par voie d’ordonnance notamment
 
 a
@@ -737,8 +740,8 @@ Art. 62
 Abrogation d’actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. loi du 10 juin 1990 sur l’aide à la formation des adultes (LFA), (RSB 434.1),
-2. décret du 27 juin 1991 sur l’aide à la formation des adultes (RSB 434.11),
 
+2. décret du 27 juin 1991 sur l’aide à la formation des adultes (RSB 434.11),
 3. loi du 21 janvier 1998 sur la formation et l’orientation professionnelles (LFOP) (RSB 435.11).
 Art. 63
 Entrée en vigueur
@@ -758,5 +761,9 @@ ROB 08-7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+11.6.2009 L
+ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
+de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2011 [ [ACE no
+591 du 21. 4. 2010; ROB 10–44]]

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.11"
 title: "Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/115213/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/115225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21124"
 format: "pdf"
 ---
@@ -609,12 +609,14 @@ Art. 56
 Strafurteile
 Die Gerichte setzen die Erziehungsdirektion über alle Strafurteile in Kenntnis, die gestützt auf die Artikel
 62 und 63 BBG [SR 412.10] gefällt werden.
-Art. 57
-Befreiung von der Mitteilungspflicht
+Art. 57 [Fassung vom 11. 6. 2009]
+Befreiung von der Anzeigepflicht
 Die Beratungs- und Gesundheitsdienste und ihre Aufsichtsbehörden und Lehrkräfte sind von der
-Mitteilungspflicht für von Amtes wegen zu verfolgende Verbrechen an die Untersuchungsbehörde gemäss
-Artikel 201 des Gesetzes vom 15. März 1995 über das Strafverfahren (StrV) [BSG 321.1] befreit, soweit
-das Wohl der Lernenden dies erfordert.
+Anzeigepflicht für von Amtes wegen zu verfolgende Verbrechen an die zuständige
+Strafverfolgungsbehörde gemäss Artikel 48 des Einführungsgesetzes vom 11. Juni 2009 zur
+Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) [BSG 271.1]
+befreit, soweit das Wohl der Lernenden dies erfordert.
+7. Vollzug
 Art. 58
 Erziehungsdirektion
 1 Die zuständige Stelle der Erziehungsdirektion übt die Aufsicht über die Tätigkeit der Leistungsanbieter
@@ -675,9 +677,9 @@ l
 die Anreizsysteme, die Qualitätssysteme und die Wirkungskontrolle,
 
 m die Finanzierung, die Beiträge und die Gebühren.
+
 3 Er kann seine Regelungsbefugnisse ganz oder teilweise der Erziehungsdirektion übertragen.
 
-7. Vollzug
 8. Übergangs- und Schlussbestimmungen
 Art. 60
 Übergangsbestimmungen
@@ -735,3 +737,6 @@ Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+11.6.2009 EG
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
+97),[BAG 10–5], in Kraft am 1. 1. 2011
