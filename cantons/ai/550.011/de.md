@@ -3,20 +3,20 @@ jurisdiction: "AI"
 number: "550.011"
 title: "Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei"
 lang: "de"
-version: "2006-08-14"
-source: "https://www.lexfind.ch/tolv/187644/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/5227/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1406"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
-502
+550.011
 
 Standeskommissionsbeschluss
 über das Dienstreglement der Kantonspolizei
-vom 14. August 2006
+vom 14. August 20061
 
 Die Standeskommission des Kantons Appenzell I. Rh.
 gestützt auf Art. 1 der Verordnung zum Polizeigesetz vom 1. Oktober 2001 (PolV),
@@ -64,13 +64,14 @@ werden.
 
 Für polizeiliche Einsätze im Konkordatsgebiet gelten die Bestimmungen der interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit.
 
+1 Mit Revision vom 25. Mai 2010.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter
 
 Zuständigkeit
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-502
+550.011
 
 2
 
@@ -94,8 +95,7 @@ Dienstweg
 
 1
 
-Der Dienstweg richtet sich nach den Führungsstufen. Er ist grundsätzlich ohne
-Überspringen einzelner Stellen einzuhalten. Wird eine Stelle übersprungen, so ist
+Der Dienstweg richtet sich nach den Führungsstufen. Er ist grundsätzlich ohne Überspringen einzelner Stellen einzuhalten. Wird eine Stelle übersprungen, so ist
 diese so rasch wie möglich zu informieren.
 2
 
@@ -131,10 +131,10 @@ Aktenherausgabe
 Für die Herausgabe von polizeilichen Akten ist in jedem Falle die Zustimmung des
 Polizeikommandos erforderlich.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
-502
+550.011
 
 IV. Dienstverhältnis
 
@@ -171,46 +171,56 @@ Die Überzeit-, Pikett-, Nachtdienst-, oder andere Entschädigungen und Kompensa
 
 Finanzielle Belange
 
-Art. 12
+Art. 121
 1
 
-Beförderungen werden normalerweise nach folgenden Dienstjahren vorgenommen:
-– Gefreiter
-6 Jahre nach Eintritt in den Polizeidienst (inkl. Polizeischule)
-– Korporal
-4 Jahre nach Beförderung zum Gefreiten
-– Wachtmeister 1 4 Jahre nach Beförderung zum Korporal
+Befördert wird, wer die fachlichen und persönlichen Voraussetzungen erfüllt. Für
+die Beförderung zum Feldweibel, höheren Unteroffizier oder Offizier ist zudem die
+Übernahme einer entsprechenden Funktion erforderlich.
 2
 
-Als Dienstjahr zählt eine Anstellung von acht oder mehr Monaten eines Kalenderjahres.
+Beförderungen erfolgen auf den Jahresanfang und in der Regel wie folgt:
+
+Aspirant
+Polizist
+Gefreiter
+Korporal
+Wachtmeister 1
+Wachtmeister 2
+
+Bei Anstellung zur Berufsausbildung Polizist
+Bei Aufnahme ins Polizeikorps nach bestandener Berufsprüfung
+nach 4 Dienstjahren als Polizist
+nach 4 Dienstjahren als Gefreiter
+nach 4 Dienstjahren als Korporal
+nach 4 Dienstjahren als Wachtmeister 1
+
 3
 
-Zu Wachtmeistern 1 können ernannt werden:
-– Abteilungsleiter und deren Stellvertreter, sofern diese einen höheren Dienstgrad
-bekleiden;
-– Qualifizierte Sachbearbeiter für Spezialgebiete mit besonderer Verantwortung
-und Funktion.
-4
+Die Beförderung zum Feldweibel oder höheren Unteroffizier ist frühestens nach
+zwölf Dienstjahren möglich und erfolgt durch das Departement.
 
-Zu Wachtmeistern 2 können Beamte nach dem vollendeten 20. Dienstjahr ernannt
-werden.
+1 Abgeändert durch StKB vom 25. Mai 2010 (Inkrafttreten: 1. Januar 2011).
 
 Beförderungen
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-502
+550.011
 
 4
 
+4
+
+Die Standeskommission wählt auf Antrag des Departements Offiziere und befördert
+zum und im Offiziersgrad.
 5
 
-Für die Beförderung zum Feldweibel und höheren Unteroffizier ist neben der fachlichen und persönlichen Qualifikation die Übernahme einer entsprechenden Funktion
-erforderlich, unter Vorbehalt von Abs. 4 dieses Artikels.
+Als Dienstjahr zählt eine Anstellung von acht und mehr Monaten eines Kalenderjahres. Die Zeit als Aspirant zählt nicht als Dienstjahr für eine Beförderung. Dienstjahre
+in einem anderen Korps werden berücksichtigt.
 6
 
-Über Ausnahmen entscheidet die Standeskommission auf Antrag des Departementes . Frühere Dienstjahre in einem anderen Polizeikorps können ganz oder teilweise
-berücksichtigt werden.
+Die Standeskommission entscheidet auf Antrag des Departements über Ausnahmen.
 Art. 13
 Befehlsgewalt
 
@@ -260,10 +270,10 @@ Verfügung. Sie sind von Polizeibeamten zu lenken.
 
 Korpseigene Fahrzeuge dürfen nicht für private Fahrten verwendet werden.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
-502
+550.011
 
 3
 
@@ -326,9 +336,9 @@ erforderlichen Leistungen nicht erbracht werden.
 
 Grundsatz
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-502
+550.011
 
 6
 
@@ -366,10 +376,10 @@ Inkrafttreten
 
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 7
 
-502
+550.011
 
 Anhang
 Führungsgrundsätze
@@ -402,8 +412,7 @@ Jedem Mitarbeiter ist, wo immer möglich, ein fest abgegrenzter Aufgabenbereich
 zugewiesen, innerhalb welchem er selbständig handeln und entscheiden muss. Im
 Delegationsbereich fällt der Vorgesetzte normalerweise keine Entscheide, sondern
 beschränkt sich auf die Überwachung. Es sind nicht nur Aufgaben zu delegieren,
-sondern auch die zur speditiven Erledigung erforderlichen Kompetenzen. Dementsprechend trägt der Mitarbeiter auch die Verantwortung für die pflichtbewusste
-Erledigung dieser Aufgaben.
+sondern auch die zur speditiven Erledigung erforderlichen Kompetenzen. Dementsprechend trägt der Mitarbeiter auch die Verantwortung für die pflichtbewusste Erledigung dieser Aufgaben.
 3
 
 Die so definierten Delegationsbereiche werden, soweit sinnvoll, in Pflichtenheften
@@ -428,9 +437,9 @@ Der Mitarbeiter
 
 Pflichten als Mitarbeiter
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-502
+550.011
 
 –
 –
