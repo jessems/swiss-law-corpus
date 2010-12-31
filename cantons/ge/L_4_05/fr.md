@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/170598/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170599/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -63,8 +63,8 @@ la nature et des sites et est prévue par :
 elle est sans délai déclarée irrecevable. (27)
 3 Lorsqu’une procédure de mise à l’inventaire est ouverte, le propriétaire en est informé personnellement. (23)
 4 Le département doit rendre sa décision 18 mois au plus tard après l’ouverture de la procédure d’inscription à l’inventaire, qui doit être menée avec diligence. En cas de dépassement
-de ce délai, un recours pour déni de justice peut être déposé auprès du Tribunal administratif par le propriétaire, la commune du lieu de situation du monument ou l’auteur de la
-demande de mise à l’inventaire.(27)
+de ce délai, un recours pour déni de justice peut être déposé auprès de la chambre administrative de la Cour de justice(35) par le propriétaire, la commune du lieu de situation du
+monument ou l’auteur de la demande de mise à l’inventaire. (27)
 5 Il est invité à formuler ses observations dans un délai de 30 jours à compter de la réception de l’avis. Dans le cadre d’une demande déposée par la commune ou par une association
 au sens de l’alinéa 1, celles-ci sont aussi parties à la procédure. Elles sont invitées à formuler des observations à l’intention de l’autorité compétente une fois les préavis connus.(27)
 6 Si l’autorité chargée d’instruire la demande de mise à l’inventaire conclut à son rejet, elle est tenue d’examiner l’opportunité d’une autre mesure de protection éventuelle, telle que le
@@ -113,8 +113,8 @@ Avis
 3 Dans le cadre d’une demande déposée en vertu de l’article 10, alinéa 2, la commune ou l’association requérante sont également parties à la procédure. Elles sont invitées à formuler
 leurs observations à l’intention du Conseil d’Etat une fois les divers préavis connus.
 4 Le Conseil d’Etat doit rendre sa décision 18 mois au plus tard après l’ouverture de la procédure de classement, qui doit être menée avec diligence. En cas de dépassement de ce
-délai, un recours pour déni de justice peut être déposé auprès du Tribunal administratif par le propriétaire, la commune du lieu de situation du monument ou l’auteur de la demande de
-classement.(21)
+délai, un recours pour déni de justice peut être déposé auprès de la chambre administrative de la Cour de justice(35) par le propriétaire, la commune du lieu de situation du monument
+ou l’auteur de la demande de classement.(21)
 5 Si l’autorité chargée d’instruire la demande de classement conclut à son rejet, elle est tenue d’examiner l’opportunité d’une autre mesure de protection, telle que le classement partiel,
 la mise à l’inventaire ou l’adoption d’un plan de site et de soumettre, le cas échéant, la proposition au Conseil d’Etat pour décision.(21)
 Art. 13 Effets
@@ -153,9 +153,9 @@ Art. 20 Rétablissement des lieux
 1 Lorsque le propriétaire d’un immeuble classé lui a porté atteinte sans autorisation, il est tenu de le rétablir dans son état antérieur. L’autorité compétente lui fixe un délai convenable à
 cet effet.
 2 S’il ne s’exécute pas, l’autorité compétente effectue les travaux aux frais du propriétaire.
-Art. 21(2) Garantie
-Les frais engagés par l’Etat, en application des articles 19, alinéa 3, et 20, alinéa 2, sont garantis par une hypothèque légale, conformément aux articles 836 du code civil et 80 de la loi
-d’application du code civil et du code des obligations, du 7 mai 1981.
+Art. 21(34) Garantie
+Les frais engagés par l’Etat, en application des articles 19, alinéa 3, et 20, alinéa 2, sont garantis par une hypothèque légale, conformément aux articles 836 du code civil et 160 de la loi
+d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
 Art. 22 Participation financière de l’Etat
 1 L'Etat peut participer financièrement aux frais de conservation, d'entretien et de restauration des immeubles classés, inscrits à l'inventaire ou dont le maintien est imposé par un plan
 de site au sens des articles 35 et suivants de la présente loi ou en vertu d'autres prescriptions légales. (30)
@@ -520,20 +520,19 @@ public, et prime tout autre gage immobilier.
 
 Chapitre IX Voies de recours
 Art. 62(16) Principe
-1 Le recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du
-22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+1 (33)
 Autorité de recours
 
-2 La commission cantonale de recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril
-1988, connaît en première instance des recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d'application, sous réserve de l'alinéa 3. (31)
+2 Le Tribunal administratif de première instance (35), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988, connaît en
+première instance des recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d'application, sous réserve de l'alinéa 3. (31)
 Décisions du Conseil d’Etat et décisions en matière de droit de préemption et de mise à l’inventaire
 
 3 Le recours contre les décisions du Conseil d’Etat, contre la décision de la commune ou de l’Etat d’exercer son droit de préemption au sens de l’article 24 et contre les décisions du
-département prises en application des articles 5 et 7 de la présente loi, doit être adressé directement au Tribunal administratif.(27)
+département prises en application des articles 5 et 7 de la présente loi, doit être adressé directement à la chambre administrative de la Cour de justice (35).(27)
 Plan du site
 
 4 Est réservé, conformément à l’article 40, alinéa 9, de la présente loi, le recours contre la décision par laquelle le Conseil d’Etat adopte un plan de site.
-5 Le Tribunal administratif peut entendre la commission des monuments, de la nature et des sites.
+5 La chambre administrative de la Cour de justice (35) peut entendre la commission des monuments, de la nature et des sites.
 Art. 63(27) Recours des communes et des associations
 Les communes et les associations d’importance cantonale et actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à
 l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.
@@ -547,8 +546,8 @@ réserve expresse, elles prévalent sur les autres dispositions de la législati
 Art. 66 Dispositions réservées
 Les dispositions des lois et règlements fédéraux et cantonaux, ainsi que les droits des tiers sont réservés; aucune autorisation délivrée en vertu de la présente loi ne leur est opposable.
 Art. 67 Clause abrogatoire
-
 La loi pour la conservation des monuments et la protection des sites, du 19 juin 1920, est abrogée.
+
 Art. 68(21)
 Art. 69 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
@@ -669,12 +668,18 @@ Entrée en vigueur
 13.12.2007
 18.09.2008
 02.07.2010
+26.09.2010
+28.11.2010
+01.01.2011
 
 27.01.2007
 01.01.2008
 12.02.2008
 01.01.2009
 31.08.2010
+01.01.2011
+01.01.2011
+01.01.2011
 
 Modifications et commentaires :
 a. ad 62/4b : FAO du 16.07.1976
@@ -722,3 +727,6 @@ a. : 39A
 30. n.t. : 22/1
 31. n.t. : 42H/2, 62/2
 32. n.t. : 46/2c, 49
+33. a. : 62/1
+34. n.t. : 21
+35. n.t. : rectification selon 7C/1, B 2 05 (7/4, 12/4, 62/2, 62/3, 62/5)
