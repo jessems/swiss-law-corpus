@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.11"
 title: "LOI sur l'organisation de la Caisse cantonale de compensation"
 lang: "fr"
-version: "2010-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e2e6c891-9c10-406b-a69e-8ba7b2544373/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/031d8ba9-3727-4a97-af9a-2819661dfa84/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23147"
 format: "portal-html"
 ---
@@ -105,11 +105,7 @@ décrète
 
 <sup>2</sup> L'article 70 LAVS[^1] est réservé.
 
-###### Art. 12 Dispositions pénales[^12]
-
-<sup>1</sup> Les infractions aux dispositions de droit fédéral ou cantonal en matière d'assurances et de prestations sociales sont réprimées, selon leur nature ou leur gravité, par l'autorité préfectorale ou judiciaire dans les limites de ses compétences.
-
-<sup>2</sup> La loi sur la répression des contraventions ou le Code de procédure pénale sont applicables.
+###### Art. 12 …[^12]
 
 ###### Art. 13 Amendes d'ordre[^13]
 
