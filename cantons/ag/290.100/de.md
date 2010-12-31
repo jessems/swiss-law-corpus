@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "290.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/1547/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/1548/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/593"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über die
 Freizügigkeit der Anwältinnen und Anwälte (EG BGFA)
-Vom 2. November 2004 (Stand 1. Januar 2009)
+Vom 2. November 2004 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 14 und 34 Abs. 1 des Bundesgesetzes über die Freizügigkeit der
@@ -88,6 +88,11 @@ des Staates an eine anwaltlich vertretene Person im Falle des Obsiegens oder
 der Rückweisung an die Vorinstanz;
 d)
 der Gegenpartei für deren Anwaltskosten.
+§ 5a 1) Abwesenheit der Anwältinnen und Anwälte
+Der Regierungsrat regelt durch Verordnung, wie bei Abwesenheit einer Anwältin
+oder eines Anwalts ausserhalb des Stillstands der Fristen zu verfahren ist.
+
+1
 
 2. Anwaltskommission
 § 6
@@ -97,18 +102,21 @@ Das Obergericht wählt als Aufsichtsbehörde über die Anwältinnen und Anwälte
 auf vier Jahre eine Anwaltskommission und bestimmt eine vorsitzende sowie eine
 sie stellvertretende Person. Die Amtsperiode beginnt am 1. Oktober desjenigen
 Jahrs, in dem die Amtsperiode des Grossen Rats und des Regierungsrats beginnt.
+1)
+
 2
+
+Eingefügt am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
+
+290.100
+2
+
 Die Anwaltskommission setzt sich zusammen aus zwei Oberrichterinnen oder
 Oberrichtern, zwei in einem kantonalen Anwaltsregister eingetragenen Anwältinnen
 oder Anwälten und einer weiteren Person mit Fähigkeitsausweis als Anwältin oder
 Anwalt sowie einer gleichen Zahl von Ersatzmitgliedern mit entsprechender
 beruflicher Tätigkeit beziehungsweise Fähigkeitsausweis.
-
-2
-
-290.100
 3
-
 Für die Wahl der Mitglieder und Ersatzmitglieder aus dem Anwaltsstand holt das
 Obergericht die Vorschläge des aargauischen Anwaltsverbands ein.
 4
@@ -143,22 +151,24 @@ Anwaltskommission den aargauischen Anwaltsverband anhören.
 1
 
 § 9 1) Rechtsmittel
-Gegen Entscheide der Anwaltskommission kann Beschwerde beim Verwaltungsgericht geführt werden.
-
 1
+Gegen Entscheide der Anwaltskommission kann Beschwerde beim Verwaltungsgericht geführt werden.
 
 3. Anwaltsregister
 § 10
 Publikation des Registereintrags
 1
-Die Anwaltskommission veröffentlicht im Amtsblatt Eintragungen und
+Die Anwaltskommission veröffentlicht
 Löschungen im kantonalen Anwaltsregister.
-2
-Sie führt eine öffentliche Liste mit Name, Vorname, Geburtsjahr, Datum des
-Registereintrags und Geschäftsadresse der im kantonalen Anwaltsregister
-eingetragenen Anwältinnen und Anwälte.
-
 1)
+
+im
+
+Amtsblatt
+
+Eintragungen
+
+und
 
 Fassung gemäss Ziff. II./12. des Gesetzes über die Verwaltungsrechtspflege
 (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
@@ -167,6 +177,12 @@ Fassung gemäss Ziff. II./12. des Gesetzes über die Verwaltungsrechtspflege
 3
 
 290.100
+2
+
+Sie führt eine öffentliche Liste mit Name, Vorname, Geburtsjahr, Datum des
+Registereintrags und Geschäftsadresse der im kantonalen Anwaltsregister
+eingetragenen Anwältinnen und Anwälte.
+
 4. Disziplinarverfahren
 § 11
 Grundsätze
@@ -214,15 +230,16 @@ das Studium der Rechtswissenschaft abgeschlossen hat (Lizentiat oder
 Masterabschluss);
 c)
 hinreichend praktisch tätig gewesen ist.
-2
-Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
 4
 
 290.100
+2
+
+Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
 § 16
 Prüfung
-1
 Die Prüfung erstreckt sich auf die Hauptgebiete des geltenden eidgenössischen und
 besonders des kantonalen Rechts. Sie ist praxisbezogen zu gestalten.
 2
@@ -234,6 +251,7 @@ mehr zugelassen.
 4
 Die Durchführung der Prüfung und der Prüfungsstoff werden durch den
 Regierungsrat näher geregelt.
+1
 
 6. Strafbestimmungen
 § 17
@@ -286,13 +304,13 @@ Text im betreffenden Erlass eingefügt.
 3
 Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom
 11. November 1958 3) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
+Text im betreffenden Erlass eingefügt. 4)
 4
 Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
-VRPG) vom 9. Juli 1968 4) wird wie folgt geändert:
+VRPG) vom 9. Juli 1968 5) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 5
-Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997 5) wird
+Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997 6) wird
 wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 21
@@ -315,8 +333,9 @@ ist.
 3)
 
 4)
-
 5)
+
+6)
 
 6
 
@@ -325,6 +344,7 @@ AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378
 S. 170 (SAR 221.100)
 AGS Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 1997
 S. 361; 2002 S. 355, 388 (SAR 251.100)
+Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12 S. 396; Bd.
 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120; 2000 S. 242; 2002 S. 274
 AGS 1997 S. 150
