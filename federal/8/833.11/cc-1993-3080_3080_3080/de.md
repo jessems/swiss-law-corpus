@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 833.11
 
 (MVV)
-vom 10. November 1993 (Stand am 1. Januar 2010)
+vom 10. November 1993 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -170,7 +170,7 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
 SR 510.10
 Fassung gemäss Art. 9 Ziff. 2 der V vom 26. Nov. 2003 über die vordienstliche
-Ausbildung, in Kraft seit 1. Jan. 2004 (SR 512.15).
+Ausbildung, in Kraft seit 1. Jan. 2004 (AS 2003 4599).
 
 833.11
 
@@ -263,7 +263,7 @@ d.
 
 Katastrophendienst-Einsätzen der militärischen Vereine.
 
-Fassung gemäss Art. 57 der Schiessverordnung vom 5. Dez. 2003 (SR 512.31).
+Fassung gemäss Art. 57 der Schiessverordnung vom 5. Dez. 2003 (AS 2003 5119).
 SR 512.31
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
@@ -341,8 +341,8 @@ Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2885).
 SR 193.9
 Eingefügt durch Anhang 3 Ziff. 8 der Zivildienstverordnung vom 11. Sept. 1996
-(SR 824.01). Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2751).
+(AS 1996 2685). Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit
+1. Jan. 1998 (AS 1997 2751).
 SR 824.0
 SR 824.01
 Eingefügt durch Ziff. I der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
@@ -483,10 +483,10 @@ SR 832.20
 Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2885).
 Fassung gemäss Anhang 3 Ziff. 8 der Zivildienstverordnung vom 11. Sept. 1996
-(SR 824.01).
+(AS 1996 2685).
 SR 834.1
 Fassung gemäss Anhang 3 Ziff. 8 der Zivildienstverordnung vom 11. Sept. 1996
-(SR 824.01).
+(AS 1996 2685).
 
 833.11
 
@@ -575,8 +575,7 @@ und bei der Invalidenrente
 
 1 Der Höchstbetrag des versicherten Jahresverdienstes nach Artikel 28 Absatz 4 des
 
-Gesetzes für die Ermittlung des Taggeldes und der Invalidenrente nach Artikel 40
-Absatz 3 des Gesetzes beträgt 141 672 Franken.45
+Gesetzes für die Ermittlung des Taggeldes und nach Artikel 40 Absatz 3 des Gesetzes für die Ermittlung der Invalidenrente beträgt 146 206 Franken.45
 2 Der Verdienst, der den Betrag des höchstversicherten Verdienstes übersteigt, wird
 
 nicht berücksichtigt. Vorbehalten bleibt die Ermittlung des Grades der Arbeitsunfähigkeit nach Artikel 28 Absatz 3 des Gesetzes oder des Grades der Invalidität
@@ -609,9 +608,9 @@ Nettoeinkommen, namentlich in der Aufbauphase eines Betriebs, unverhältnismäs-
 
 SR 832.10
 Fassung gemäss Anhang Ziff. 5 der V vom 27. Juni 1995 über die Krankenversicherung,
-in Kraft seit 1. Jan. 1996 (SR 832.102).
-Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 29. Okt. 2008, in Kraft seit
-1. Jan. 2009 (SR 833.12).
+in Kraft seit 1. Jan. 1996 (AS 1995 3867).
+Fassung gemäss Art. 5 der MV-Anpassungsverordnung vom 17. Nov. 2010, in Kraft seit
+1. Jan. 2011 (AS 2010 5527).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
 
@@ -863,10 +862,11 @@ Artikel 63 des Gesetzes vor den Rekrutierungstagen zu Lasten der Militärversich
 Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 3883).
 Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 29. Okt. 2008, in Kraft seit
-1. Jan. 2009 (SR 833.12).
+1. Jan. 2009 (AS 2008 5193).
 Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2885).
-Fassung gemäss Anhang 2 Ziff. 7 der V vom 10. April 2002 (AS 2002 723).
+Fassung gemäss Anhang 2 Ziff. 7 der V vom 10. April 2002 über die Rekrutierung
+(AS 2002 723).
 
 833.11
 
@@ -1045,7 +1045,9 @@ Beschwerde durch das BAG
 1 Die kantonalen Schiedsgerichte nach Artikel 27 des Gesetzes und die kantonalen
 
 Versicherungsgerichte nach Artikel 57 ATSG stellen ihre Entscheide dem Bundesamt für Gesundheit (BAG) zu.
+2 Das BAG ist berechtigt, gegen diese Entscheide Beschwerde beim Bundesgericht
 
+zu erheben.
 67
 68
 69
@@ -1060,20 +1062,14 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
 Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
-Ursprünglich Art. 35. Aufgehoben durch Ziff. I der V vom 11. Sept. 2002
-(AS 2002 3937). Fassung gemäss Ziff. II 99 der V vom 8. Nov. 2006 über die
-Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
-in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+Ursprünglich Art. 35. Fassung gemäss Ziff. II 99 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in
+Kraft seit 1. Jan. 2007 (AS 2006 4705).
 
 15
 
 833.11
 
 Militärversicherung
-
-2 Das BAG ist berechtigt, gegen diese Entscheide Beschwerde beim Bundesgericht
-
-zu erheben.
 
 4a. Abschnitt:72 Datenbekanntgabe
 Art. 34a
@@ -1086,10 +1082,7 @@ wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder
 besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
 Artikeln 14 und 16 der Verordnung vom 10. September 196973 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
-2 Für
-
-Publikationen nach Artikel 95a Absatz 4 des Gesetzes wird eine kostendeckende Gebühr erhoben.
-
+2 Für Publikationen nach Artikel 95a Absatz 4 des Gesetzes wird eine kostendeckende Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 wichtigen Gründen ermässigt oder erlassen werden.
@@ -1101,15 +1094,16 @@ Art. 35a78
 
 Aufgaben
 
-1 Die
+1 Die Schweizerische Unfallversicherungsanstalt (SUVA) führt die Militärversiche-
 
-Schweizerische Unfallversicherungsanstalt (SUVA) führt die Militärversicherung als eigene Sozialversicherung gemäss der zwischen ihr und dem Bund
-geschlossenen Vereinbarung.
-
+rung als eigene Sozialversicherung gemäss der zwischen ihr und dem Bund geschlossenen Vereinbarung.
 2 Im Rahmen der Vereinbarung bestimmt die SUVA die Organisation und die Stel-
 
 lung des Personals.
 
+3 Bei Schadenersatzforderungen wegen Gesundheitsschädigungen von Zivilperso-
+
+nen, für die der Bund nach dem MG79 haftet, klärt die Militärversicherung für das
 72
 73
 74
@@ -1117,6 +1111,7 @@ lung des Personals.
 76
 77
 78
+79
 
 16
 
@@ -1131,14 +1126,12 @@ Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2885).
 Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2885).
+SR 510.10
 
 833.11
 
 Verordnung
 
-3 Bei Schadenersatzforderungen wegen Gesundheitsschädigungen von Zivilperso-
-
-nen, für die der Bund nach dem MG79 haftet, klärt die Militärversicherung für das
 Schadenzentrum des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt ab und nimmt gegebenenfalls die medizinische Beurteilung vor.
 Art. 35b80
 
@@ -1157,7 +1150,6 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
-79
 80
 81
 82
@@ -1165,7 +1157,6 @@ Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 84
 85
 
-SR 510.10
 Aufgehoben durch Ziff. I der V vom 27. April 2005, mit Wirkung seit 1. Juli 2005
 (AS 2005 2885).
 Ursprünglich 5. Abschn.
