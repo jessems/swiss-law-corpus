@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.210"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82825/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16781"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ Die Schulpflicht beginnt mit dem einjährigen Kindergarten und dauert grundsätz
 Der Schulrat kann Kinder und Jugendliche aus wichtigen Gründen vollständig
 oder teilweise von der Schulpflicht befreien.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 1
 
@@ -200,7 +200,7 @@ vor.
 Die Primarschule umfasst sechs Jahre.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 3
 
@@ -328,7 +328,7 @@ die Schulorte fest.
 1
 2
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 5
 
@@ -452,7 +452,7 @@ begründeten Fällen in Übereinstimmung mit der Bundesgesetzgebung über die
 Invalidenversicherung bis zum 20. Altersjahr verlängert werden.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 7
 
@@ -578,7 +578,7 @@ a) Verwarnung;
 
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 9
 
@@ -625,7 +625,7 @@ verfügen.
 Der Schulrat kann die Disziplinarmassnahme gemäss § 39 Abs. 1 Bst. j verfügen.
 1
 
-§ 41
+§ 41 4
 
 c) Verfahren
 
@@ -641,8 +641,9 @@ Die Vormundschaftsbehörde ist über Disziplinarmassnahmen gemäss § 39
 Abs. 1 Bst. i und j zu benachrichtigen. Sie hat im Rahmen des Kindesschutzes
 entsprechende Abklärungen zu treffen und die nötigen Massnahmen einzuleiten.
 4
-Für Tatbestände, die dem schweizerischen oder kantonalen Strafgesetz unterliegen, gelten die Vorschriften der Strafprozessordnung. Solche Fälle hat die
-Lehrperson der Schulleitung zur Weiterleitung an die zuständige Untersuchungsbehörde zu melden.
+Für Tatbestände, die dem schweizerischen oder kantonalen Strafgesetz unterliegen, gelten die Vorschriften der Schweizerischen Strafprozessordnung. Solche
+Fälle hat die Lehrperson der Schulleitung zur Weiterleitung an die zuständige
+Untersuchungsbehörde zu melden.
 
 10
 
@@ -703,7 +704,7 @@ zur Verfügung zu stehen. Sie können Einsicht in die Schulakten ihres Kindes
 verlangen.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 11
 
@@ -729,7 +730,7 @@ VIII. Lehrpersonen
 Anstellung
 
 Das Anstellungsverhältnis der Lehrpersonen an der öffentlichen Volksschule wird
-in der Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule4 geregelt.
+in der Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule5 geregelt.
 § 49
 
 Ausbildungsabschluss
@@ -830,7 +831,7 @@ Das zuständige Departement besorgt das Sekretariat des Erziehungsrates.
 c) Kommissionen
 
 Der Erziehungsrat kann ständige oder nicht ständige Kommissionen für besondere Aufgaben bestellen.
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 13
 
@@ -957,7 +958,7 @@ e) Öffentlichkeitsarbeit;
 f) Mitwirkung bei den Personalgeschäften, insbesondere bei der Personalauswahl;
 g) Umsetzung des Qualitätskonzepts, insbesondere Beurteilung der Lehrpersonen sowie Förderung und Koordination der Weiterbildung der Lehrpersonen.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 15
 
@@ -1058,7 +1059,7 @@ XIII. Verfahrens-, Übergangs- und Schlussbestimmungen
 1
 Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide
 des Erziehungsrates, der in § 45 Abs. 1 Bst. b und c der Verordnung über die
-Verwaltungsrechtspflege5 bezeichneten Instanzen sowie der Schulräte.
+Verwaltungsrechtspflege6 bezeichneten Instanzen sowie der Schulräte.
 2
 Der Schulrat ist Beschwerdeinstanz gegen Entscheide der Schulleitung.
 3
@@ -1081,7 +1082,7 @@ Stichtage:
 b) Schulversuche (§ 9)
 
 Vor Inkrafttreten dieser Verordnung bewilligte Schulversuche werden nach bisherigem Recht weitergeführt.
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 17
 
@@ -1106,16 +1107,16 @@ Die Bezirke und Gemeinden haben ab dem Schuljahr 2010/2011 die Legasthenie- und 
 
 3. Aufhebung und Änderung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Volksschulen vom 25. Januar 19736 aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Volksschulen vom 25. Januar 19737 aufgehoben.
 2
 Die nachstehenden Erlasse werden wie folgt geändert:
 1
 
-a) Verordnung über die Bibliotheken vom 20. Oktober 19837
+a) Verordnung über die Bibliotheken vom 20. Oktober 19838
 
 §7
 wird aufgehoben.
-b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 20028
+b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 20029
 
 § 26
 
@@ -1174,30 +1175,33 @@ Kantonsverfassung unterstellt.
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.9
+des Inkrafttretens.10
 1
 
 1
-
-GS 21-38 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115g).
+GS 21-38 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115g) und vom 18.
+November 2009 (JV, GS 22-82ak).
+2
 SRSZ 100.000.
 3
 Abs. 2 in der Fassung vom 28. März 2007.
 4
-SRSZ 612.110.
+Abs. 4 in der Fassung vom 18. November 2009.
 5
-SRSZ 234.110.
+SRSZ 612.110.
 6
-GS 16-221.
+SRSZ 234.110.
 7
-SRSZ 672.110 (GS 17-743).
+GS 16-221.
 8
-SRSZ 612.110 (GS 20-306).
+SRSZ 672.110 (GS 17-743).
 9
-1. August 2006 (Abl 2006 1058). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl
-2007 2398) in Kraft getreten.
-2
+SRSZ 612.110 (GS 20-306).
+10
+1. August 2006 (Abl 2006 1058). Änderungen vom 28. März 2007 sind am 1. Januar 2008
+(Abl 2007 2398) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) in Kraft
+getreten.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 19
