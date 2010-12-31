@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.0"
 title: "Loi sur les constructions"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/53191/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10003"
 format: "pdf"
 ---
@@ -16,10 +16,6 @@ mars
 
 Loi
 sur les constructions (LConstr.)
-
-Etat au
-er
-1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 24 août 1994, et d'une commission
@@ -70,7 +66,9 @@ Art. 31)
 
 Ne sont pas assujetties à la présente loi:
 
-FO 1996 No 26
+o
+
+FO 1996 N 26
 1)
 Teneur selon L du 10 novembre 1999 (FO 1999 N° 89)
 
@@ -179,8 +177,8 @@ la largeur des escaliers, ainsi que la nature des matériaux.
 Plans d'ingénieurs
 
 Art. 11 Les constructions et installations présentant des dangers particuliers
-doivent faire l'objet de plans de génie civil établis par des ingénieurs civils
-et/ou de dossiers techniques constitués par des ingénieurs spécialisés.
+doivent faire l'objet de plans de génie civil établis par des ingénieurs civils et/ou
+de dossiers techniques constitués par des ingénieurs spécialisés.
 
 Section 3: Salubrité des constructions
 Principe
@@ -229,7 +227,6 @@ c) éclairage et vue Art. 16
 
 Les pièces habitables doivent être éclairées par une ou plusieurs
 ouvertures en façade ou en toiture.
-
 2
 
 La surface d'éclairage doit représenter au minimum le huitième de celle du
@@ -250,8 +247,8 @@ les autres nuisances et une aération suffisante seront assurées.
 Cuisines, salles de Art. 18
 bains et WC
 
-Les cuisines, salles de bains et WC qui n'ont pas de fenêtre en
-façade doivent être munis d'une ventilation suffisante.
+Les cuisines, salles de bains et WC qui n'ont pas de fenêtre en façade
+doivent être munis d'une ventilation suffisante.
 
 Contrôle sanitaire
 
@@ -294,9 +291,9 @@ b) l'aménagement d'entreprises de nature à gêner la circulation, en particuli
 les garages industriels;
 c) l'aspect extérieur des installations destinées à la production, au captage et
 au stockage d'énergie;
-d) les exigences urbanistiques et architecturales pour la construction de
-places de stationnement, ainsi que le nombre maximum et minimum de
-places exigibles;
+d) les exigences urbanistiques et architecturales pour la construction de places
+de stationnement, ainsi que le nombre maximum et minimum de places
+exigibles;
 e) le contrôle des constructions, notamment la procédure du permis de
 construire et les délais à observer;
 f) les taxes d'administration perçues par l'Etat.
@@ -529,9 +526,10 @@ voisins concernés.
 
 Les projets de construction ou d'installation hors de la zone d'urbanisation
 restent toutefois soumis à l'approbation du département (art. 62 LCAT).
-b) assujettissement
+b)assujettissement Art. 39
 
-Art. 39 Peuvent notamment être assujettis à la procédure simplifiée:
+Peuvent notamment être assujettis à la procédure simplifiée:
+
 a) les petites constructions et les agrandissements mineurs des bâtiments,
 ainsi que les ouvertures de fenêtres en façade ou en toiture;
 b) l'installation durable d'un mobilhome, d'une caravane ou d'un motorhome;
@@ -610,9 +608,13 @@ Art. 459)
 
 8
 
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
-Abrogé par L du 30 août 2005 avec effet au 1er janvier 2006
+er
+
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+er
+Abrogé par L du 30 août 2005 avec effet au 1 janvier 2006
 
 720.0
 Section 3: Mesures administratives
@@ -685,12 +687,17 @@ code civil suisse14) et 99 de la loi concernant l'introduction du code civil sui
 du 22 mars 191015).
 10)
 
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
-Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+er
+
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+er
+Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 12)
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 13)
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 14)
 RS 210
 15)
@@ -713,8 +720,7 @@ Principes
 Art. 5216) 1Les décisions des communes et des autorités compétentes
 chargées de rendre les décisions spéciales en application de la présente loi
 sont susceptibles d'un recours auprès du Conseil d'Etat, puis au Tribunal
-administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 1979.
+cantonal, conformément à la LPJA, du 27 juin 197917).
 2
 
 Lorsque la décision a été rendue après une mise à l'enquête publique, les
@@ -722,7 +728,7 @@ tiers ne sont admis à recourir que s'ils ont fait opposition pendant le délai
 d'enquête.
 Effet suspensif
 
-Art. 53
+Art. 5318)
 
 1
 
@@ -732,8 +738,8 @@ Le recours a un effet suspensif.
 
 Il en est toutefois dépourvu si la décision attaquée le prévoit ou si l'autorité de
 recours le décide, d'office ou sur requête, aux conditions prévues à l'article 40,
-alinéa 2, de la loi sur la procédure et la juridiction administratives, ou en raison
-d'un intérêt privé prépondérant.
+alinéa 2, de la LPJA, du 27 juin 1979, ou en raison d'un intérêt privé
+prépondérant.
 
 Section 5: Expropriation formelle
 Droit d'exproprier
@@ -744,12 +750,12 @@ des raisons d'urbanisme, de sécurité ou de salubrité.
 2
 
 La procédure prévue par la loi sur l'expropriation pour cause d'utilité publique
-(LEXUP), du 26 janvier 198717), est applicable.
+(LEXUP), du 26 janvier 198719), est applicable.
 
 Section 6: Dispositions pénales
 Contraventions
 
-Art. 5518) 1Les infractions à la présente loi et à ses dispositions d'exécution
+Art. 5520) 1Les infractions à la présente loi et à ses dispositions d'exécution
 sont punies de l'amende jusqu'à 40.000 francs.
 2
 
@@ -757,8 +763,8 @@ La tentative et la complicité sont punissables.
 
 3
 
-L'application des dispositions pénales particulières de la législation fédérale et
-cantonale demeure réservée.
+Abrogé
+
 Infraction commise Art. 56
 dans la gestion
 morale,
@@ -770,24 +776,35 @@ Lorsqu'une infraction est commise dans la gestion d'une personne
 d'une société commerciale ou d'une entreprise individuelle, les
 dispositions pénales s'appliquent à la personne physique qui a ou aurait dû
 agir pour elle.
-
 2
 
 La personne morale, la société ou le propriétaire de l'entreprise sont
 solidairement responsables de l'amende et des frais, à moins qu'ils ne
-prouvent avoir pris toute mesure utile pour assurer une gestion conforme aux
-prescriptions légales et réglementaires en vigueur.
+
 16)
 
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
-RSN 710
-18)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+er
+
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006 et L du 2
+er
+novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 17)
+RSN 152.130
+18)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+19)
+RSN 710
+20)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+er
+45) avec effet au 1 janvier 2011
 
 10
 
 720.0
+prouvent avoir pris toute mesure utile pour assurer une gestion conforme aux
+prescriptions légales et réglementaires en vigueur.
 3
 
 Le jugement pénal fixe l'étendue de cette responsabilité.
@@ -814,162 +831,22 @@ construire
 Art. 58 Les demandes de permis de construire pendantes au moment de
 l'entrée en vigueur de la présente loi seront traitées selon le nouveau droit, si
 elles n'ont pas encore été mises à l'enquête publique.
-
-b) dispositions
-d'application
-
-Art. 59 Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les
-arrêtés et règlements édictés par le Conseil d'Etat ainsi que les règlements
-communaux fondés sur la loi sur les constructions, du 12 février 195719),
-demeurent en vigueur jusqu'à leur remplacement par de nouvelles
-dispositions.
-
-c) loi cantonale
-sur
-l'aménagement
-du territoire
-
-Art. 60 Les articles 11, alinéas 2 et 3, 17, alinéa 3, 22, alinéas 1 et 3, 31, 51,
-alinéas 2 et 4, 59, alinéa 1, lettre c, et alinéa 3, 67, 85, alinéa 1, 89, 102, 103,
-104, 107, alinéa 2, 108 et 125 de la loi cantonale sur l'aménagement du
-territoire, du 2 octobre 199120), sont abrogés et remplacés par les dispositions
-suivantes21):
-
-d) loi sur les
-routes et voies
-publiques
-
-Art. 61 L'article 56a, alinéa 3, de la loi sur les routes et voies publiques, du 21
-août 184922), est abrogé et remplacé par la disposition suivante:
-Art. 56a 23)
-
-e) loi concernant Art. 62 L'article 31 du code rural, maintenu en vigueur par l'article 68 de la loi
-l'introduction du
-concernant l'introduction du code civil suisse, du 22 mars 191024), est abrogé
-code civil suisse
-
-et remplacé par la disposition suivante:
-Art. 3125)
-
-19)
-
-RLN II 638
-RSN 701.0
-21)
-Texte inséré dans ladite L
-22)
-RSN 735.10
-23)
-Texte inséré dans ladite L
-24)
-RSN 211.1
-25)
-Texte inséré dans ladite L
-20)
-
-11
-
-720.0
-f) loi sur la
-protection de la
-nature
-
-Art. 63 Les articles 36 et 61 de la loi sur la protection de la nature, du 22 juin
-199426), sont abrogés et remplacés par les dispositions suivantes:
-Art. 3627)
-Art. 6128)
-
-g) loi sur les eaux
-
-Art. 64 L'article 15 de la loi sur les eaux, du 24 mars 195329), est abrogé et
-remplacé par la disposition suivante:
-Art. 1530)
+Art. 59 à 6421)
 
 Abrogation du droit Art. 65
 antérieur
 
 Sont abrogés, dès l'entrée en vigueur de la présente loi:
 
-a) la loi sur les constructions, du 12 février 195731);
-
+a) la loi sur les constructions, du 12 février 195722);
 b) l'article 31, lettre a, de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197932);
+(LPJA), du 27 juin 197923);
 c) l'article 61 de la loi cantonale sur l'aménagement du territoire (LCAT), du 2
-octobre 199133).
-Dispositions
-nouvelles
-a) loi cantonale
-sur
-l'aménagement
-du territoire
+octobre 199124).
+Art. 6625)
+Art. 6726)
+TITRE V27)
 
-Art. 66 La loi cantonale sur l'aménagement du territoire, du 2 octobre 199134),
-est complétée par les dispositions suivantes:
-
-c) limite fictive de
-gabarits
-
-Art. 11a35)
-Art. 2236)
-
-Zone d'ancienne
-localité
-
-Art. 57a37)
-
-d) émoluments
-
-Art. 64a38)
-Art. 6539)
-Art. 7540)
-
-b) loi sur les
-routes et voies
-publiques
-
-Art. 67 La loi sur les routes et voies publiques, du 21 août 184941), est
-complétée par les dispositions suivantes:
-TITRE V42)
-
-26)
-
-RSN 461.10
-Texte inséré dans ladite L
-28)
-Texte inséré dans ladite L
-29)
-RSN 731.101
-30)
-Texte inséré dans ladite L
-31)
-RLN II 638
-32)
-RSN 152.130
-33)
-RSN 701.0
-34)
-RSN 701.0
-35)
-Texte inséré dans ladite L
-36)
-Texte inséré dans ladite L
-37)
-Texte inséré dans ladite L
-38)
-Texte inséré dans ladite L
-39)
-Texte inséré dans ladite L
-40)
-Texte inséré dans ladite L
-41)
-RSN 735.10
-42)
-Texte inséré dans ladite L
-27)
-
-12
-
-720.0
 Référendum
 
 Art. 68 La présente loi est soumise au référendum facultatif.
@@ -982,10 +859,33 @@ l'exécution de la présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
+21)
+
+er
+
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RLN II 638
+23)
+RSN 152.130
+24)
+RSN 701.0
+25)
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+26)
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+27)
+Texte inséré dans ladite L
+22)
+
+11
+
+720.0
 Loi promulguée par le Conseil d'Etat le 16 octobre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-13
+12
 
 720.0
 
@@ -995,248 +895,214 @@ Articles
 CHAPITRE 1
 Section 1
 
-Section 2
-
-CHAPITRE 2
-Section 1
-Section 2
-
-Section 3
-
-Section 4
-
-Section 5
-CHAPITRE 3
-Section 1
-
-Section 2
-CHAPITRE 4
-Section 1
-
-14
-
 Dispositions générales et organisation
 But et champ d'application
-But ..........................................................................
-Champ d'application ...............................................
-Exceptions ..............................................................
-
+But ..................................................................................................
 1
+Champ d'application .......................................................................
 2
+Exceptions ......................................................................................
 3
 
-Organisation
-Conseil d'Etat .........................................................
-Département ...........................................................
-Communes .............................................................
+Section 2
 
+Organisation
+Conseil d'Etat .................................................................................
 4
+Département ...................................................................................
 5
+Communes .....................................................................................
 6
+
+CHAPITRE 2
 
 Dispositions cantonales de police des
 constructions
 Qualités urbanistiques et architecturales
-Principe ..................................................................
-
+Principe ..........................................................................................
 7
 
-Sécurité des constructions
-Principe ..................................................................
-Accès à la voie publique .........................................
-Locaux ouverts au public ........................................
-Plans d'ingénieurs ..................................................
+Section 1
+Section 2
 
+Sécurité des constructions
+Principe ..........................................................................................
 8
+Accès à la voie publique .................................................................
 9
+Locaux ouverts au public ................................................................
 10
+Plans d'ingénieurs ..........................................................................
 11
 
-Salubrité des constructions
-Principe ..................................................................
-Sous-sol .................................................................
-Pièces habitables
-a) définition ............................................................
-b) dimensions .........................................................
-c) éclairage et vue .................................................
-d) isolation et aération ............................................
-Cuisines, salles de bains et WC .............................
-Contrôle sanitaire ...................................................
+Section 3
 
+Salubrité des constructions
+Principe ..........................................................................................
 12
+Sous-sol .........................................................................................
 13
+Pièces habitables
+a) définition ....................................................................................
 14
+b) dimensions .................................................................................
 15
+c) éclairage et vue ..........................................................................
 16
+d) isolation et aération ....................................................................
 17
+Cuisines, salles de bains et WC .....................................................
 18
+Contrôle sanitaire ...........................................................................
 19
 
-Accessibilité des constructions
-Principe ..................................................................
-Constructions nouvelles .........................................
-Constructions existantes ........................................
+Section 4
 
+Accessibilité des constructions
+Principe ..........................................................................................
 20
+Constructions nouvelles ..................................................................
 21
+Constructions existantes .................................................................
 22
 
-Délégation au Conseil d'Etat
-Principe ..................................................................
+Section 5
 
+Délégation au Conseil d'Etat
+Principe ..........................................................................................
 23
+
+CHAPITRE 3
 
 Dispositions communales de police des
 constructions
 Délégation aux communes
-Principe ..................................................................
-Objet .......................................................................
-
+Principe ..........................................................................................
 24
+Objet ...............................................................................................
 25
 
-Procédure d'adoption
-Principe ..................................................................
+Section 1
 
+Section 2
+
+Procédure d'adoption
+Principe ..........................................................................................
 26
+
+CHAPITRE 4
+Section 1
 
 Contrôle des constructions
 Permis de construire
 
+13
+
 720.0
-Caractère obligatoire du permis .............................
-Exceptions ..............................................................
-Compétences des communes ................................
-Coordination ...........................................................
-Préavis des services de l'Etat .................................
-Délais .....................................................................
+Caractère obligatoire du permis ......................................................
+27
+Exceptions ......................................................................................
+28
+Compétences des communes ........................................................
+29
+Coordination ...................................................................................
+30
+Préavis des services de l'Etat .........................................................
+31
+Délais .............................................................................................
+32
 Elaboration des projets de construction et
-direction des travaux ..............................................
-Enquête publique et opposition ..............................
-Perches-gabarits ....................................................
-Sanction à deux degrés ..........................................
-Durée de validité ....................................................
+direction des travaux .......................................................................
+33
+Enquête publique et opposition .......................................................
+34
+Perches-gabarits ............................................................................
+35
+Sanction à deux degrés ..................................................................
+36
+Durée de validité .............................................................................
+37
 Procédure simplifiée
-a) procédure ...........................................................
-b) assujettissement ................................................
-Dérogations ............................................................
+a) procédure ...................................................................................
+38
+b) assujettissement ........................................................................
+39
+Dérogations ....................................................................................
+40
 Section 2
 
 Section 3
 
 Section 4
 
-Section 5
-Section 6
-
-CHAPITRE 5
-
-Contrôle de conformité et autorisation d'exploiter
-Obligation d'informer ..............................................
-Contrôle de conformité
-a) compétence .......................................................
-b) conséquences ....................................................
-Autorisation d'exploiter ...........................................
-Abrogé ....................................................................
-
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-
-Mesures administrative
-Nature des mesures
-a) dans la zone d'urbanisation ...............................
-b) hors de la zone d'urbanisation ...........................
-Ruines ....................................................................
-Mesures provisionnelles .........................................
-Exécution par substitution ......................................
-Hypothèque légale .................................................
-Compétence du département .................................
-
-46
-46a
-47
-48
-49
-50
-51
-
 Voies de droit
-Principes .................................................................
-Effet suspensif ........................................................
-
+Principes .........................................................................................
 52
+Effet suspensif ................................................................................
 53
 
+Section 5
+
 Expropriation formelle
-Droit d'exproprier ...............................................
+Droit d'exproprier ..............................................
 
 54
 
-Dispositions pénales
-Contraventions .......................................................
-Infraction commise dans la gestion d'une
-entreprise ...............................................................
-Communication des décisions ................................
-Dispositions transitoires et finales
-Dispositions transitoires
-a) permis de construire ..........................................
-b) dispositions d'application ...................................
-c) loi cantonale sur l'aménagement du territoire
-d) loi sur les routes et voies publiques ...................
-e) loi concernant l'introduction du code civil
-suisse .................................................................
-f) loi sur la protection de la nature .........................
+Section 6
 
+Dispositions pénales
+Contraventions ...............................................................................
 55
+Infraction commise dans la gestion d'une
+entreprise .......................................................................................
 56
+Communication des décisions ........................................................
 57
 
-58
-59
-60
-61
-62
-63
-15
+CHAPITRE 5
 
-720.0
+Dispositions transitoires et finales
+Dispositions transitoires
+a) permis de construire ...................................................................
+58
+Abrogés ...........................................................................................
+59-64
+Abrogation du droit antérieur ..........................................................
+65
+Abrogés ...................................................................................................
+66-67
+Référendum ......................................................
+68
+Promulgation ....................................................
+69
 
 TITRE V
 
-16
+14
 
-64
-65
-
-g) loi sur les eaux ...................................................
-Abrogation du droit antérieur ..................................
-Dispositions nouvelles
-a) loi cantonale sur l'aménagement du territoire
-b) loi sur les routes et voies publiques ...................
-
-66
-67
-
-Abrogé
-Référendum .......................................................
-Promulgation .....................................................
-
-68
-69
+Contrôle de conformité et autorisation d'exploiter
+Obligation d'informer .......................................................................
+41
+Contrôle de conformité
+a) compétence ...............................................................................
+42
+b) conséquences ............................................................................
+43
+Autorisation d'exploiter ...................................................................
+44
+Mesures administrative
+Nature des mesures
+a) dans la zone d'urbanisation ........................................................
+46
+b) hors de la zone d'urbanisation ....................................................
+46a
+Ruines ............................................................................................
+47
+Mesures provisionnelles .................................................................
+48
+Exécution par substitution ...............................................................
+49
+Hypothèque légale ..........................................................................
+50
+Compétence du département .........................................................
+51
