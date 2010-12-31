@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.21"
 title: "Beschluss über den Schutz von Weinbergschnecken"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/23554/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23556/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5345"
 format: "pdf"
 ---
@@ -58,13 +58,15 @@ de dénoncer.
 a) d’examiner le contenu des sacs, paniers et autres récipients, de même
 que de vérifier celui des véhicules ;
 b) de confisquer les escargots ramassés illicitement.
+
 Art. 4
 La personne qui contrevient à l’interdiction énoncée dans l’article 1 est
-passible d’une amende. La peine est prononcée par le préfet,
-conformément au code de procédure pénale.
+passible d’une amende. La peine est prononcée par le préfet, conformément
+à la loi sur la justice.
 Art. 5
 1 Le présent arrêté entre en vigueur le 1er avril 1981.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 2
