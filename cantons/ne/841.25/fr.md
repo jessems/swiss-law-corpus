@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.25"
 title: "Décret concernant l'encouragement de la construction de logements"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/54988/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54990/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10344"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant l'encouragement
 de la construction de logements
 
 Etat au
-31 mai 2005
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -34,15 +35,19 @@ sentir.
 2
 
 La participation de l'Etat est couverte par la voie de crédits extraordinaires.
+1
 
-Art. 2 1Le Conseil d'Etat répartit les immeubles à construire selon les besoins
+Art. 2 Le Conseil d'Etat répartit les immeubles à construire selon les besoins
 des différentes communes qui souffrent d'une pénurie de logements.
 2
 
 Seules sont prises en considération les demandes des communes mettant à
 la disposition des constructeurs des terrains à un prix ne dépassant pas 4
-francs le m2.
-Art. 3 1Les travaux de construction sont confiés à forfait à la personne ou au
+2
+francs le m .
+1
+
+Art. 3 Les travaux de construction sont confiés à forfait à la personne ou au
 groupement qui fera les offres les plus avantageuses lors d'un concours
 organisé par le Conseil d'Etat et ouvert à tous, sans acception de domicile.
 2
@@ -74,7 +79,8 @@ Teneur selon D du 21 mars 1972
 841.25
 b) le rendement des futurs immeubles, lequel correspond en principe au total
 représenté par l'intérêt des fonds investis, les charges courantes et les frais
-d'entretien évalués forfaitairement et par un amortissement du prêt de l'Etat.
+d'entretien évalués forfaitairement et par un amortissement du prêt de
+l'Etat.
 2
 
 Si le montant total des loyers ne permet pas d'atteindre le rendement ainsi
@@ -125,11 +131,6 @@ Si le locataire ne dispose pas d'un revenu dépassant un second plafond fixé
 par le Conseil d'Etat, le bail peut être reconduit moyennant paiement d'un
 supplément de loyer permettant de couvrir le sacrifice financier fait par l'Etat et
 par la commune.
-3
-
-Si le revenu du locataire dépasse le second plafond fixé par le Conseil d'Etat,
-le bail est résilié dès qu'une personne remplissant les conditions d'admission
-désire occuper le logement.
 
 2)
 
@@ -139,6 +140,11 @@ Teneur selon D du 21 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec eff
 mai 2005
 
 841.25
+3
+
+Si le revenu du locataire dépasse le second plafond fixé par le Conseil d'Etat,
+le bail est résilié dès qu'une personne remplissant les conditions d'admission
+désire occuper le logement.
 4
 
 Le produit du supplément de loyer est partagé par moitié entre l'Etat et la
@@ -157,8 +163,13 @@ par la commune et son montant est restitué à l'Etat sans que, pour autant, le
 revenu des locataires et le loyer puissent dépasser les montants fixés par le
 Conseil d'Etat, cela pendant un délai de 25 ans à compter de la conclusion du
 contrat.
-Art. 83) 1Les travaux devront débuter dans le délai fixé par le département, qui
-pourra disposer des crédits au cas où ce délai ne serait pas respecté.
+3)
+
+1
+
+Art. 8
+Les travaux devront débuter dans le délai fixé par le département,
+qui pourra disposer des crédits au cas où ce délai ne serait pas respecté.
 2
 
 Le Conseil d'Etat règle au surplus:
@@ -170,7 +181,8 @@ l'octroi d'un prêt.
 B. Participation à l'action fédérale
 Art. 94) 1L'Etat de Neuchâtel prend part, dans les limites prévues par le
 présent décret, à l'action d'encouragement à la construction de logements
-instituée par la loi fédérale du 19 mars 19655) et par ses dispositions
+5)
+instituée par la loi fédérale du 19 mars 1965 et par ses dispositions
 d'exécution.
 2
 
@@ -180,7 +192,9 @@ courantes.
 
 Une rubrique nouvelle est ouverte à cet effet au budget de l'Etat, chapitre du
 département de la gestion du territoire.
-Art. 10 1L'aide cantonale consiste dans le versement d'apports annuels à
+1
+
+Art. 10 L'aide cantonale consiste dans le versement d'apports annuels à
 l'intérêt du capital engagé, jusqu'à concurrence du 1% des investissements
 nécessaires à la construction d'appartements d'une ou de deux pièces pour
 personnes âgées ou d'appartements pour invalides, coût du terrain compris.
@@ -188,17 +202,15 @@ personnes âgées ou d'appartements pour invalides, coût du terrain compris.
 
 L'aide cantonale ne peut être allouée que pour une durée maximum de vingt
 ans.
-Art. 11 1L'aide cantonale est subordonnée à la condition que la Confédération
-et la commune fournissent chacune une prestation égale.
-2
+1
 
-Les communes peuvent décider de fournir une aide complémentaire, dans le
-cadre de la loi fédérale du 19 mars 1965 et de ses dispositions d'exécution,
-sans que pour autant l'aide cantonale soit diminuée.
-
+Art. 11 L'aide cantonale est subordonnée à la condition que
+Confédération et la commune fournissent chacune une prestation égale.
 3)
 4)
 5)
+
+la
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
@@ -207,12 +219,19 @@ RS 842
 3
 
 841.25
+2
+
+Les communes peuvent décider de fournir une aide complémentaire, dans le
+cadre de la loi fédérale du 19 mars 1965 et de ses dispositions d'exécution,
+sans que pour autant l'aide cantonale soit diminuée.
 3
 
 L'aide cantonale est refusée lorsque le projet présenté est d'un coût supérieur
 au coût de la construction dans la région ou lorsque sa réalisation risquerait de
 porter préjudice à un aménagement rationnel du territoire.
-Art. 12 1Le Conseil d'Etat veille à ce que l'aide cantonale serve à satisfaire
+1
+
+Art. 12 Le Conseil d'Etat veille à ce que l'aide cantonale serve à satisfaire
 les besoins les plus urgents.
 2
 
@@ -244,17 +263,25 @@ fixer les conditions de l'octroi et du retrait de l'aide cantonale.
 Il vérifie notamment les décomptes de construction, approuve le montant des
 loyers et fixe les conditions personnelles et financières auxquelles doivent
 répondre les occupants.
-Art. 179) Toute décision prise par le département en vertu du présent décret
-peut faire l'objet d'un recours au Tribunal administratif, conformément à la loi
-sur la procédure et la juridiction administratives.
-Art. 1810) 1Les communes contrôlent les travaux de construction, sous la
-surveillance du département.
+9)
+
+1
+
+Art. 17
+La procédure est régie par la loi sur la procédure et la juridiction
+10)
+administratives (LPJA), du 27 juin 1979 .
 2
 
-Elles procèdent tous les deux ans à un contrôle de la situation personnelle, du
-revenu et de la fortune des occupants des immeubles mis au bénéfice de l'aide
-des pouvoirs publics et font rapport au département.
+Les décisions du département peuvent faire l'objet d'un recours au Tribunal
+cantonal, conformément à la LPJA.
+11)
 
+1
+
+Art. 18
+Les communes contrôlent les travaux de construction, sous la
+surveillance du département.
 6)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
@@ -262,31 +289,44 @@ Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 8)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 9)
-Teneur selon L du 27 juin 1979 avec effet a 1er juillet 1980 (RLN VII 356) et L du 25 janvier
-2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+er
+Teneur selon L du 27 juin 1979 avec effet a 1 juillet 1980 (RLN VII 356), L du 25 janvier
+2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 2 novembre 2010 (FO 2010 N° 45)
+er
+avec effet au 1 janvier 2011
 10)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+RSN 152.130
 7)
 
 4
 
 841.25
+2
+
+Elles procèdent tous les deux ans à un contrôle de la situation personnelle, du
+revenu et de la fortune des occupants des immeubles mis au bénéfice de
+l'aide des pouvoirs publics et font rapport au département.
+
 II. Fonds cantonal du logement
-Art. 19 à 2711)
+12)
+
+Art. 19 à 27
 
 III. Dispositions modifiées des cinq décrets concernant l'aide à la
 construction de logements à loyer modeste
 Art. 28 L'article 7 du décret concernant l'aide à la construction de logements
-à loyer modeste, du 24 mai 195412), est abrogé et remplacé par la disposition
+13)
+à loyer modeste, du 24 mai 1954 , est abrogé et remplacé par la disposition
 suivante:
-Art. 713)
+Art. 714)
 Art. 29 Le décret concernant une troisième action d'aide à la construction de
-logements à loyer modeste, du 21 mai 195914), le décret concernant une
+logements à loyer modeste, du 21 mai 195915), le décret concernant une
 quatrième action d'aide à la construction de logements à loyer modeste, du 23
-octobre 196115) et le décret concernant une cinquième action d'aide à la
-construction de logements à loyer modeste, du 13 avril 196516), sont tous trois
+octobre 196116) et le décret concernant une cinquième action d'aide à la
+17)
+construction de logements à loyer modeste, du 13 avril 1965 , sont tous trois
 complétés par un article 8a de la teneur suivante:
-Art. 8a17)
+Art. 8a18)
 
 IV. Dispositions finales
 Art. 30 Le présent décret sera soumis au vote du peuple.
@@ -297,17 +337,20 @@ Décret promulgué par le Conseil d'Etat le 8 mai 1968.
 
 11)
 
-Abrogés par L du 17 décembre 1985 (RLN XI 392), avec effet au 1er juillet 1986
-RSN 841.20
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+er
+Abrogés par L du 17 décembre 1985 (RLN XI 392), avec effet au 1 juillet 1986
 13)
-Texte inséré dans ledit décret
+RSN 841.20
 14)
-RSN 841.22
+Texte inséré dans ledit décret
 15)
-RSN 841.23
+RSN 841.22
 16)
-RSN 841.24
+RSN 841.23
 17)
+RSN 841.24
+18)
 Texte inséré dans lesdits décrets
 12)
 
