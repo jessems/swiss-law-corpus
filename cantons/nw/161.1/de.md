@@ -3,13 +3,15 @@ jurisdiction: "NW"
 number: "161.1"
 title: "Gesetz über die kantonalen und kommunalen Behörden"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/67971/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/67972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13249"
 format: "pdf"
 ---
 
-161.1 Gesetz über die kantonalen und kommunalen Behörden (Behördengesetz)
+161.1 Gesetz über die kantonalen und kommunalen Behörden (Behördengesetz, BehG)
+20
+
 vom 25. April 1971 1
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung,
@@ -54,38 +56,50 @@ nächsten Zusammentritt der Wahlbehörde vorzunehmen.
 selbstständigen Anstalt ist nicht vom Wohnsitzerfordernis abhängig. 14
 Art. 4
 
-3. Verwandtschaft
+Unvereinbarkeit 20
+1. in der Person
 
-1 Die Ausschliessungsgründe infolge Verwandtschaft richten sich nach Art. 48 der Kantonsverfassung; ferner können
-auch Ehegatten und Personen in eingetragener Partnerschaft nicht derselben Behörde angehören. 19
+1 Die Ausschliessungsgründe aufgrund der Unvereinbarkeit in der Person richten sich nach Art. 48 der
+Kantonsverfassung.
 2 Der auf einer Ehe oder einer eingetragenen Partnerschaft beruhende Ausschliessungsgrund bleibt auch nach deren
-Auflösung bestehen. 19
-3 Personen dürfen nicht zur Wahl vorgeschlagen werden, wenn gegen sie infolge Verwandtschaft mit einer bereits
-gewählten Person, deren Amtsdauer nicht abgelaufen ist, ein Ausschliessungsgrund vorliegt. 13
-4 Werden durch geheime Wahl in einem Wahlkreis oder durch die Wahl in verschiedenen Wahlkreisen für die gleiche
-Amtsdauer Personen gewählt, gegen die ein Ausschliessungsgrund in Folge Verwandtschaft besteht, entscheidet über
-den gebotenen Rücktritt das Los. 13
+Auflösung bestehen.
+3 Personen dürfen nicht zur Wahl vorgeschlagen werden, wenn gegen sie aufgrund der Unvereinbarkeit mit einer
+bereits gewählten Person, deren Amtsdauer nicht abgelaufen ist, ein Ausschliessungsgrund vorliegt.
+4 Werden durch geheime Wahl für die gleiche Amtsdauer Personen gewählt, gegen die ein Ausschliessungsgrund
+aufgrund der Unvereinbarkeit in der Person besteht, entscheidet über den gebotenen Rücktritt das Los.
 5 Die Losziehung und eine allfällige Ersatzwahl sind möglichst bald vorzunehmen. Das Los ist durch das Präsidium des
+kantonalen beziehungsweise kommunalen Abstimmungsbüros zu ziehen.
 
-kantonalen beziehungsweise kommunalen Abstimmungsbüros zu ziehen. 13
 Art. 5
 
-Unvereinbarkeit
-1. Grundsatz
+2. mit dem Amt 20
+a. Gründe
 
-1 Unvereinbarkeit der Amtspflichten besteht in den in Art. 41 der Kantonsverfassung sowie in Art. 36 des
-Gerichtsgesetzes 2 genannten Fällen.
-2 Vollamtliche kantonale Beamte gemäss Art. 1 und 2 des Beamtengesetzes 5 dürfen nicht dem Regierungsrat und
+1 Die Unvereinbarkeit mit dem Amt besteht gemäss Art. 41 der Kantonsverfassung und den folgenden Bestimmungen.
+2 Die Mitglieder der Schlichtungsbehörde und der Staatsanwaltschaft dürfen weder dem Kantonsgericht, dem
+Obergericht, dem Landrat noch dem Regierungsrat angehören.
 
-vollamtliche kommunale Beamte weder dem Regierungsrat noch dem administrativen Rat der betreffenden Gemeinde
+3 Vollamtliche kommunale Angestellte dürfen nicht dem administrativen Rat der betreffenden Gemeinde angehören;
+Art. 89 Abs. 2 der Kantonsverfassung bleibt vorbehalten.
+4 Die Richterinnen und Richter dürfen weder eine Tätigkeit ausüben, welche die Erfüllung der Amtspflichten, die
+Unabhängigkeit oder das Ansehen des Gerichts beeinträchtigt, noch berufsmässig Dritte vor dem Gericht vertreten, dem
+sie angehören.
+5 Die vollamtlichen Gerichtspräsidentinnen und Gerichtspräsidenten dürfen kein anderes Amt bekleiden und keine
+andere Erwerbstätigkeit ausüben. Sie dürfen auch nicht als Mitglied der Geschäftsleitung, der Verwaltung, der
+Aufsichtsstelle oder der Revisionsstelle eines wirtschaftlichen Unternehmens tätig sein. Die Justizkommission des
+Landrates kann ihnen gestatten, eine Nebenbeschäftigung ohne Erwerbszweck auszuüben, wenn die uneingeschränkte
+Erfüllung der Amtspflichten, die Unabhängigkeit und das Ansehen des Gerichts dadurch nicht beeinträchtigt werden.
+6 Die Unvereinbarkeit mit dem Amt des Regierungsrates richtet sich im Weiteren nach Art. 22 des
+Regierungsratsgesetzes.
 
-angehören; Art. 89 Abs. 2 der Kantonsverfassung bleibt vorbehalten.
 Art. 6
 
-2. Behebung
+b. Behebung 20
 
-1 Die Unvereinbarkeit der Amtspflichten kann durch Wahlablehnung oder durch Rücktritt behoben werden.
-2 Die Wahlablehnung ist durch den Vorgeschlagenen zu erklären, sobald er vom Wahlvorschlag Kenntnis erhält.
+1 Die Unvereinbarkeit mit dem Amt gemäss Art. 5 Abs. 1–3 kann durch Wahlablehnung oder durch Rücktritt behoben
+werden.
+2 Die Wahlablehnung ist durch die vorgeschlagene Person umgehend zu erklären, sobald sie vom Wahlvorschlag
+Kenntnis erhält.
 3 Der Rücktritt ist sofort zu vollziehen; die Ersatzwahl ist beim nächsten Zusammentreffen der Wahlbehörde
 vorzunehmen.
 
@@ -98,7 +112,7 @@ Amtszwang
 übernehmen, soweit es sich um ein Nebenamt handelt.
 2 Sofern ein Behördenmitglied die Wahl angenommen oder die neue Amtsdauer angetreten hat, ist es unter Vorbehalt
 von Art. 6 verpflichtet, das übertragene Amt während der ganzen Amtsdauer auszuüben. Für die Genehmigung des
-vorzeitigen Rücktritts ist die Wahlbehörde zuständig; für die Genehmigung des vorzeitigen Rücktritts von Mitgliedern des
+vorzeitigen Rücktritts ist die Wahlbehörde zu-ständig; für die Genehmigung des vorzeitigen Rücktritts von Mitgliedern des
 Landrates, des Regierungsrates, der Abordnung in den Ständerat, des Obergerichts, des Kantonsgerichts oder des
 Verwaltungsgerichts ist der Landrat zuständig. 9
 
@@ -213,15 +227,12 @@ administrativen Räte der Gemeinden gemäss den Bestimmungen des Gemeindegesetze
 
 in den Regierungsrat und in den Ständerat gemäss den Bestimmungen des Wahl- und Abstimmungsgesetzes 6 ;
 
-2a. 9
+2a. 20 in das Obergericht, das Kantonsgericht und das Verwaltungsgericht im zweiten Jahr nach der Neuwahl des
+Landrates; die Amtsperiode beginnt am 1. Juli nach der Wahl;
+3. 20
 
-in das Obergericht, das Kantonsgericht und das Verwaltungsgericht gemäss den Bestimmungen des
-Gerichtsgesetzes;
-
-3.
-
-in die vom Landrat zu wählenden Gerichte und in die Verwaltungsbehörden der selbständigen kantonalen Anstalten
-in der konstituierenden Sitzung des Landrates;
+in die vom Landrat zu wählenden Behörden und in die Verwaltungsbehörden der selbständigen kantonalen
+Anstalten an der konstituierenden Sitzung des Landrates;
 
 4.
 
@@ -247,6 +258,7 @@ Verfahren
 
 1 Bei Erneuerungswahlen von Behörden sind die verbleibenden Mitglieder in der Reihenfolge ihres Wahlalters zur
 Wahl zu bringen; die Ersatzwahl für zurücktretende Mitglieder wird anschliessend vorgenommen.
+
 2 Werden für eine Wahl drei oder mehr Vorschläge gemacht, fällt bei jedem Wahlgang jener Kandidat aus der Wahl,
 der am wenigsten Stimmen auf sich vereinigt; diese Regelung gilt nicht:
 
@@ -268,7 +280,6 @@ Art. 16
 Amtsdauer
 
 1 Die Amtsdauer der Behörden beträgt vier Jahre.
-
 2 Sie beginnt mit der Wahl, sofern durch die Gesetzgebung nicht etwas anderes bestimmt wird.
 3 Die Wahl der Behörden ist im Rahmen der Gesetzgebung so anzuordnen, dass die Amtsdauer mit jener des
 Landrates zusammenfällt.
@@ -302,7 +313,7 @@ bei dessen Vorhandensein nach Treu und Glauben die Zugehörigkeit zu einer Behö
 Art. 20
 IV.
 
-... 9
+… 9
 
 VERFAHREN DER BEHÖRDEN
 
@@ -336,21 +347,18 @@ Ausstand
 
 in eigener Sache, oder wenn es sonst ein unmittelbares persönliches Interesse am Ausgang des Geschäftes hat;
 
-2. 19
+2. 20
 
-in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt
-oder verschwägert ist;
+in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie verwandt oder
+verschwägert ist;
 
-2a. 19
-in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
+2a. 19 in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
 Partnerschaft;
-2b. 19
-in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
-Partnerschaft von Geschwistern;
-3.
+2b. 19 in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener Partnerschaft
+von Geschwistern;
+3. 20
 
-in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder Pflegekindes sowie einer Person, deren Vormund,
-Beirat oder Beistand es ist;
+in Sachen der Pflegeeltern, eines Pflegekindes sowie einer Person, deren Vormund, Beirat oder Beistand es ist;
 
 4.
 
@@ -444,29 +452,30 @@ stehen;
 
 das Landratsbüro für Mitglieder des Landrates und Mitglieder von Kommissionen, die vom Landrat gewählt werden;
 
-3.
+3. 20
 
-das Obergericht für Richterinnen und Richter sowie für Gerichts- und Justizbeamtinnen beziehungsweise für
-Gerichts- und Justizbeamte.
+das Obergericht für Richterinnen und Richter, für die Gerichtsschreiberinnen und Gerichtsschreiber sowie für die
+Mitglieder der Staatsanwaltschaft und der Schlichtungsbehörde.
 
 2 Die Behörde darf am Amtsgeheimnis nur festhalten, soweit die Geheimhaltung zur Wahrung überwiegender
 Interessen, zum Schutz der Persönlichkeit von Privaten oder aus Rücksicht auf ein hängiges Verfahren geboten ist.
 3 Wenn die Behörde am Amtsgeheimnis festhält, begründet sie ihren Entscheid. Sie kann anstelle der Erteilung von
 Auskünften oder der Herausgabe von Akten einen besonderen Bericht erstatten.
 4 Hält eine Aufsichtskommission nach dem Entscheid der Behörde an einem Akteneinsichtsbegehren fest, sind ihr die
-
 Akten zu überweisen.
+
 2.
 
 Rechte
 
 Art. 28
 
-Besoldungsregelung 16
+Entschädigung 20
 
-1 Die Besoldung der Mitglieder der kantonalen Behörden richtet sich nach dem Gesetz über die Entschädigung der
-Behördenmitglieder (Entschädigungsgesetz) 15 .
-2 Die Besoldung der Mitglieder der kommunalen Behörden wird durch die Gemeindeversammlung festgesetzt.
+1 Die Entschädigung der Mitglieder der kantonalen Behörden richtet sich nach dem Gesetz über die Entschädigung der
+Behörden (Entschädigungsgesetz).
+2 Die Entschädigung der Mitglieder der kommunalen Behörden wird in einem Reglement gemäss den Bestimmungen
+des Gemeindegesetzes geregelt.
 
 Art. 29
 
@@ -476,7 +485,7 @@ Die Mitglieder von Behörden sind durch den Kanton beziehungsweise durch die Gem
 Unfällen zu versichern, die sich bei Erfüllung der Amtspflicht ereignen.
 Art. 30
 
-... 16
+… 16
 
 Art. 31
 
@@ -524,6 +533,7 @@ Art. 35
 Disziplinarbehörden 10
 
 Zuständige Disziplinarbehörden sind:
+
 1.
 
 das Landratsbüro für Entscheide über Verweise oder Bussen gegen Mitglieder des Landrates;
@@ -548,9 +558,9 @@ eigene Mitglieder;
 das Obergericht als Gesamtgericht für Entscheide über Verweise oder Bussen gegen Mitglieder des Obergerichts
 und in allen Fällen für die Mitglieder richterlicher Behörden unter seiner Aufsicht;
 
-6.
+6. 20
 
-das Kantonsgerichtspräsidium für die Friedensrichter;
+das geschäftsleitende Kantonsgerichtspräsidium für die Mitglieder der Schlichtungsbehörde;
 
 7.
 
@@ -624,6 +634,7 @@ c) Akteneinsicht 12
 Akten einzuräumen.
 2 Die beschuldigte Person hat das Recht, eine Rechtsvertreterin oder einen Rechtsvertreter beizuziehen und sich
 binnen der angesetzten Frist zur Sache zu äussern sowie eine Ergänzung der Untersuchung zu beantragen.
+
 3 Vom Ergebnis einer allfälligen Untersuchungsergänzung ist der beschuldigten Person Kenntnis zu geben und für die
 Akteneinsicht Frist zu setzen; ihre allfällige weitere Eingabe darf sich nur mehr auf die neuen Akten beziehen.
 
@@ -642,7 +653,6 @@ Art. 38d
 e) Rechtsmittel 12
 
 Disziplinarentscheide können durch die betroffene Person binnen 20 Tagen nach erfolgter Zustellung beim
-
 Verwaltungsgericht angefochten werden.
 Art. 38e
 
@@ -666,8 +676,8 @@ g) Verfolgungsverjährung 17
 1 Disziplinartatbestände verjähren zwei Jahre nach ihrer Begehung; wo das Strafrecht für bestimmte Tatbestände eine
 längere Verjährungsfrist vorsieht, gilt diese auch für das Disziplinarrecht.
 2 Während der Dauer eines Disziplinarverfahrens sowie einer strafrechtlichen Untersuchung ruht die disziplinarische
-
 Verjährung; Art. 98 StGB 18 ist anwendbar.
+
 2.
 
 Strafrechtliche Verantwortlichkeit
@@ -681,7 +691,9 @@ kantonalen Straf- und Strafprozessrechtes massgebend.
 2 Die Strafanzeige ist durch die zuständige Disziplinarbehörde zu erstatten.
 3 Bei leichteren Straftatbeständen kann nach Einleitung eines Disziplinarverfahrens auf eine Strafanzeige verzichtet
 werden.
+4 Die Strafverfolgung für Äusserungen im Landrat oder in den Kommissionen richtet sich nach Art. 8 und 9 des
 
+Landratsgesetzes 21 . 20
 3.
 
 Vermögensrechtliche Verantwortlichkeit
@@ -700,9 +712,9 @@ Art. 41
 Amtsdauer
 
 1 Für die Mitglieder der Behörden beginnt im Jahre 1974 eine neue Amtsdauer.
-2 Die Bestimmungen der Gesetzgebung über die hälftige Wahl der Mitglieder von Gerichten und administrativen Räten
-der Gemeinden bleiben vorbehalten.
+2 Die Bestimmungen der Gesetzgebung über die hälftige Wahl der Mitglieder von administrativen Räten der
 
+Gemeinden bleiben vorbehalten. 20
 Art. 42
 
 Zugehörigkeit zu einer Behörde
@@ -810,3 +822,11 @@ SR 311.0
 19
 
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+20
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+21
+
+NG 151.1
