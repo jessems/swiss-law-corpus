@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordonnance du 23 novembre 2005 sur la production primaire (OPPr)"
 short: "OPPr"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20090101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la production primaire
 916.020
 
 (OPPr)
-du 23 novembre 2005 (Etat le 1er janvier 2009)
+du 23 novembre 2005 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -75,7 +75,7 @@ RS 817.0
 2
 RS 910.1
 3
-Abrogé par le ch. II de l'O du 29 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5169).
+Abrogé par le ch. II de l’O du 29 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5169).
 
 1
 
@@ -276,7 +276,7 @@ Compétence des offices fédéraux
 et l’Office fédéral de la santé publique, surveille l’exécution des prescriptions sur la
 production primaire dans les cantons. Il peut édicter des instructions sur les contrôles
 après avoir consulté les autorités cantonales compétentes. Les dispositions figurant à
-l’art. 16 de l’ordonnance du 23 novembre 2005 sur la qualité du lait9 sont réservées.
+l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait9 sont réservées.10
 2 Après
 
 avoir consulté les autorités cantonales compétentes, l’Office fédéral de
@@ -284,17 +284,18 @@ l’agriculture établit avec l’Office vétérinaire fédéral et l’Office f
 publique un programme de contrôle national pluriannuel.
 
 7
-
 8
 9
+10
 
 4
 
 Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour; (www.snv.ch); téléphone: 052 224 54 82,
-télécopie: 052 224 54 74, courriel: verkauf@snv.ch
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 RS 172.021
 RS 916.351.0
+Nouvelle teneur selon l’art. 18 ch. 1 de l’O du 20 oct. 2010 sur le contrôle du lait, en
+vigueur depuis le 1er janv. 2011 (RO 2010 5019).
 
 Production primaire
 
@@ -326,14 +327,14 @@ organisations intervenant dans la gestion des crises.
 
 des autorités compétentes ou sur la base des résultats d’exercices de préparation aux
 situations de crise.
-Art. 1110
+Art. 1111
 Art. 12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-10
+11
 
 Abrogé par le ch. IV 63 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
