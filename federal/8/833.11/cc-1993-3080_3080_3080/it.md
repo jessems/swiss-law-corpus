@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione militare
 833.11
 
 (OAM)
-del 10 novembre 1993 (Stato 1° gennaio 2010)
+del 10 novembre 1993 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -164,7 +164,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 (RU 2002 3937).
 RS 510.10
 Nuovo testo giusta l’art. 9 n. 2 dell’O del 26 nov. 2003 concernente l’istruzione
-premilitare, in vigore dal 1° gen. 2004 (RS 512.15).
+premilitare, in vigore dal 1° gen. 2004 (RU 2003 4599).
 
 833.11
 
@@ -264,7 +264,7 @@ d.
 
 interventi di società militari nel servizio in caso di catastrofi.
 
-Nuovo testo giusta l’art. 57 dell’O del 5 dic. 2003 sul tiro (RS 512.31).
+Nuovo testo giusta l’art. 57 dell’O del 5 dic. 2003 sul tiro (RU 2003 5119).
 RS 512.31
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
@@ -345,9 +345,8 @@ Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 200
 (RU 2005 2885).
 RS 193.9
 Introdotto dal n. 8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile
-(RS 824.01).
-Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2751).
+(RU 1996 2685). Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal
+1° gen. 1998 (RU 1997 2751).
 RS 824.0
 RS 824.01
 Introdotto dal n. I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3092).
@@ -489,10 +488,10 @@ RS 832.20
 Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2885).
 Nuovo testo giusta il n.8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile
-(RS 824.01).
+(RU 1996 2685).
 RS 834.1
 Nuovo testo giusta il n.8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile
-(RS 824.01).
+(RU 1996 2685).
 
 833.11
 
@@ -589,8 +588,9 @@ giornaliera e in caso di rendita di invalidità
 
 1 L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capo-
 
-verso 4 della legge necessario per determinare l’indennità giornaliera e la rendita
-d’invalidità secondo l’articolo 40 capoverso 3 della legge ammonta a 141 672 franchi.45
+verso 4 della legge necessario per determinare l’indennità giornaliera, e secondo
+l’articolo 40 capoverso 3 della legge, per determinare la rendita d’invalidità
+ammonta a 146 206 franchi.45
 2 Il guadagno il cui importo supera il guadagno massimo assicurato non è preso in
 
 considerazione. È fatta salva la determinazione del grado dell’incapacità al lavoro
@@ -621,9 +621,9 @@ perdite e le riserve. Se il reddito netto, segnatamente nella fase di costituzio
 
 RS 832.10
 Nuovo testo giusta il n. 5 dell’all. all’O del 27 giu. 1995 sull’assicurazione militare,
-in vigore dal 1° gen. 1996 (RS 832.102).
-Nuovo testo giusta l’art. 7 dell'O AM del 29 ott. 2008 concernente l’adeguamento,
-in vigore dal 1° gen. 2009 (RS 833.12).
+in vigore dal 1° gen. 1996 (RU 1995 3867).
+Nuovo testo giusta l’art. 5 dell'O AM del 17 nov. 2010 concernente l’adeguamento,
+in vigore dal 1° gen. 2011 (RU 2010 5527).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
 
@@ -881,7 +881,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3883).
 Nuovo testo giusta l’art. 7 dell'O AM del 29 ott. 2008 concernente l’adeguamento,
-in vigore dal 1° gen. 2009 (RS 833.12).
+in vigore dal 1° gen. 2009 (RU 2008 5193).
 
 833.11
 
@@ -932,14 +932,14 @@ Coordinamento con l’assicurazione contro gli infortuni
 1 È tenuto direttamente alle prestazioni, secondo l’articolo 76 capoverso 1 della
 
 legge, l’assicuratore che deve accordare prestazioni a causa dell’effettivo aggravamento dell’affezione.
-2 Finché è tenuto a versare prestazioni per l’effettivo aggravamento dell’affezione,
 
-l’assicuratore deve pure accordare prestazioni per le conseguenze tardive e le rica59
+59
 60
 61
 62
 
-Nuovo testo giusta il n. 7 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
+Nuovo testo giusta il n. 7 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento
+(RU 2002 723).
 Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2885).
 Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
@@ -953,7 +953,9 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 
 Assicurazione militare
 
-dute di un infortunio anteriore. Le prestazioni saranno in seguito accordate dall’assicuratore tenuto alle prestazioni per l’infortunio anteriore.
+2 Finché è tenuto a versare prestazioni per l’effettivo aggravamento dell’affezione,
+
+l’assicuratore deve pure accordare prestazioni per le conseguenze tardive e le ricadute di un infortunio anteriore. Le prestazioni saranno in seguito accordate dall’assicuratore tenuto alle prestazioni per l’infortunio anteriore.
 3 Se il beneficiario di una rendita accordata per un infortunio precedente è vittima di
 
 un nuovo infortunio che modifica il grado d’invalidità, l’assicuratore tenuto alle
@@ -1003,8 +1005,6 @@ le indennità di rincaro;
 c.
 
 i redditi di un’attività lucrativa che il beneficiario di una rendita dell’assicurazione militare e dell’assicurazione per l’invalidità o dell’assicurazione
-contro gli infortuni riscuote o potrebbe ancora riscuotere in virtù della sua
-capacità parziale di guadagno.
 Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3937).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
@@ -1017,6 +1017,8 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 200
 
 Ordinanza
 
+contro gli infortuni riscuote o potrebbe ancora riscuotere in virtù della sua
+capacità parziale di guadagno.
 2 È determinante, per il calcolo della riduzione della rendita, il guadagno annuo su
 
 cui si fonda la rendita dell’assicurazione militare o su cui si fonderebbe ove non
@@ -1123,6 +1125,7 @@ Art. 35a78
 
 l’assicurazione militare come assicurazione sociale specifica conformemente
 all’accordo concluso tra l’INSAI e la Confederazione.
+
 71
 
 72
@@ -1135,10 +1138,9 @@ all’accordo concluso tra l’INSAI e la Confederazione.
 
 16
 
-Originario art. 35. Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3937). Nuovo
-testo giusta il n. II 99 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore
-dal 1° gen. 2007 (RU 2006 4705).
+Originario art. 35. Nuovo testo giusta il n. II 99 dell’O dell’8 nov. 2006 concernente
+l’adeguamento di ordinanze del Consiglio federale alla revisione totale
+dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Introdotta dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2919).
 RS 172.041.0
 Abrogato dal n. I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).

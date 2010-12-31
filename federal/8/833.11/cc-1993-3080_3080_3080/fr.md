@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.11
 
 (OAM)
-du 10 novembre 1993 (Etat le 1er janvier 2010)
+du 10 novembre 1993 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -167,7 +167,7 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 (RO 2002 3937).
 RS 510.10
 Nouvelle teneur selon l’art. 9 ch. 2 de l’O du 26 nov. 2003 concernant l’instruction
-prémilitaire, en vigueur depuis le 1er janv. 2004 (RS 512.15).
+prémilitaire, en vigueur depuis le 1er janv. 2004 (RO 2003 4599).
 
 833.11
 
@@ -260,7 +260,7 @@ b.
 aux cours, exercices, examens et concours organisés à l’échelon national,
 régional, cantonal et local par les associations, sociétés et organisations militaires;
 
-Nouvelle teneur selon l’art. 57 de l’O du 5 déc. 2003 sur le tir (RS 512.31).
+Nouvelle teneur selon l’art. 57 de l’O du 5 déc. 2003 sur le tir (RO 2003 5119).
 RS 512.31
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
@@ -396,9 +396,9 @@ engagés à plein temps.31
 30
 31
 
-Introduit par l’appendice 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil (RS 824.01).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2751).
+Introduit par l’appendice 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil
+(RO 1996 2685). Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis
+le 1er janv. 1998 (RO 1997 2751).
 RS 824.0
 RS 824.01
 Introduit par le ch.I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
@@ -520,11 +520,11 @@ l’assurance-accidents obligatoire servant à l’examen des mesures médicales
 38
 
 Nouvelle teneur selon l’appendice 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil
-(RS 824.01).
+(RO 1996 2685).
 RS 834.1. Actuellement "loi fédérale sur les allocations pour perte de gain en cas de
 service et de maternité".
 Nouvelle teneur selon l’appendice 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil
-(RS 824.01).
+(RO 1996 2685).
 
 7
 
@@ -548,7 +548,7 @@ Conventions
 1 Les conventions réglant la collaboration et les tarifs conformément à l’art. 26 de la
 
 loi, qui ont été conclues entre l’assurance militaire et les médecins, dentistes, chiropraticiens et membres du personnel paramédical, doivent avoir une portée nationale.
-2 ...41
+2 …41
 3 Le délai de dénonciation des conventions sur la collaboration et les tarifs est d’au
 
 moins six mois.42
@@ -588,7 +588,7 @@ Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1
 (RO 2005 2885).
 RS 832.10
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
-en vigueur depuis le 1er janv. 1996 (RS 832.102).
+en vigueur depuis le 1er janv. 1996 (RO 1995 3867).
 
 833.11
 
@@ -601,8 +601,8 @@ de l’indemnité journalière ou de la rente d’invalidité
 
 1 Le montant du gain annuel maximum assuré selon l’art. 28, al. 4, de la loi, pris en
 
-compte pour le calcul de l’indemnité journalière et de la rente d’invalidité selon
-l’art. 40, al. 3, de la loi, s’élève à 141 672 francs .45
+compte pour le calcul de l’indemnité journalière et, selon l’art. 40, al. 3, de la loi,
+pour le calcul de la rente d’invalidité s’élève à 146 206 francs.45
 2 Le gain qui dépasse le montant maximum du gain assuré n’est pas pris en compte.
 
 Est réservée la détermination du taux d’incapacité de travail selon l’art. 28, al. 3, de
@@ -644,8 +644,8 @@ les valeurs établies, sur la base de la surface cultivable et de l’emplacemen
 45
 46
 
-Nouvelle teneur selon l’art. 7 de l’O AM du 29 oct. 2008 sur l’adaptation, en vigueur
-depuis le 1er janv. 2009 (RS 833.12).
+Nouvelle teneur selon l’art. 5 de l’O AM du 17 nov. 2010 sur l’adaptation, en vigueur
+depuis le 1er janv. 2011 (RO 2010 5527).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
@@ -905,9 +905,9 @@ l’étendue de l’examen médical.61
 61
 
 Nouvelle teneur selon l’art. 7 de l’O AM du 29 oct. 2008 sur l’adaptation, en vigueur
-depuis le 1er janv. 2009 (RS 833.12).
+depuis le 1er janv. 2009 (RO 2008 5193).
 Nouvelle teneur selon le ch. 7 de l’appendice 2 à l’O du 10 avril 2002 sur le recrutement
-(RS 511.11).
+(RO 2002 723).
 Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juillet 2005
 (RO 2005 2885).
 Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juillet 2005
@@ -1103,6 +1103,7 @@ communication de données nécessite de nombreuses copies ou autres reproduction
 ou des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
 procédure administrative73.
+
 69
 70
 71
@@ -1116,10 +1117,9 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 (RO 2002 3937).
 Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
-Anciennement art. 35. Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3937).
-Nouvelle teneur selon le ch. II 99 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
+Anciennement art. 35. Nouvelle teneur selon le ch. II 99 de l’O du 8 nov. 2006 portant
+adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale,
+en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
 Introduite par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2919).
 RS 172.041.0
