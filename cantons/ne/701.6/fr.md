@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.6"
 title: "Loi d'introduction de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/59510/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/188088/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11264"
 format: "pdf"
 ---
@@ -15,16 +15,15 @@ janvier
 1989
 
 Loi
-d'introduction de la loi fédérale
-sur les chemins pour piétons et
-les chemins de randonnée pédestre
+d'introduction de la loi fédérale sur les chemins pour
+piétons et les chemins de randonnée pédestre (LI-LCPR)1)
 
-Etat en
-janvier 1997
+Etat au
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les chemins pour piétons et les chemins de randonnée
-pédestre, du 4 octobre 19851);
+pédestre, du 4 octobre 19852);
 sur la proposition du Conseil d'Etat, du 5 décembre 1988,
 décrète:
 
@@ -32,7 +31,7 @@ CHAPITRE PREMIER
 Dispositions générales
 But
 
-Article premier2) 1La présente loi a pour but d'assurer la création, le maintien
+Article premier3) 1La présente loi a pour but d'assurer la création, le maintien
 et la protection des chemins pour piétons et des chemins de randonnée
 pédestre.
 2
@@ -47,7 +46,7 @@ a) Conseil d'Etat
 et organes
 cantonaux
 
-Art. 23) 1Le Conseil d'Etat exerce la haute surveillance en matière de chemins
+Art. 24) 1Le Conseil d'Etat exerce la haute surveillance en matière de chemins
 pour piétons et de chemins de randonnée pédestre.
 2
 
@@ -66,7 +65,7 @@ Il arrête les dispositions d'application.
 
 b) Communes
 
-Art. 34)
+Art. 35)
 
 1
 
@@ -76,15 +75,14 @@ Les communes participent à l'application de la présente loi.
 
 Elles adoptent les plans prévus par la présente loi.
 
-RLN XIV 177
 1)
-RS 704
-2)
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
-3)
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
-4)
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+RLN XIV 177
+2) RS 704
+3) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+4) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+5) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
 
 1
 
@@ -95,7 +93,7 @@ Les communes peuvent adopter les plans communaux des réseaux de
 chemins de randonnée pédestre complémentaire au plan cantonal.
 Consultation
 
-Art. 45) 1Les organisations désignées par le Conseil d'Etat selon l'article 2,
+Art. 46) 1Les organisations désignées par le Conseil d'Etat selon l'article 2,
 alinéa 2, lettre c, de la présente loi sont consultées lors de:
 a) la planification des chemins pour piétons et des chemins de randonnée
 pédestre;
@@ -114,14 +112,14 @@ activités qui ont des effets sur l'organisation du territoire.
 
 Il en est de même vis-à-vis de la Confédération et des cantons voisins.
 
-Art. 66)
+Art. 67)
 
 CHAPITRE 2
 Plans
 Section 1: Plans cantonaux
 Plans cantonaux
 
-Art. 77) Le canton établit:
+Art. 78) Le canton établit:
 a) le plan directeur cantonal des chemins pour piétons et des chemins de
 randonnée pédestre;
 b) les plans des chemins de randonnée pédestre.
@@ -129,7 +127,7 @@ b) les plans des chemins de randonnée pédestre.
 Plan directeur
 cantonal
 
-Art. 88) 1Le plan directeur cantonal fixe les principes de coordination et de
+Art. 89) 1Le plan directeur cantonal fixe les principes de coordination et de
 planification des chemins pour piétons et des chemins de randonnée pédestre.
 2
 
@@ -146,24 +144,21 @@ de randonnée
 pédestre
 a) Notion
 
-Art. 99) 1Les plans des chemins de randonnée pédestre comprennent
+Art. 910) 1Les plans des chemins de randonnée pédestre comprennent
 principalement les chemins d'importance cantonale, les liaisons avec les
 réseaux des cantons voisins et de l'étranger ainsi qu'avec les réseaux des
 chemins pour piétons.
 
-5)
 6)
-7)
-8)
-9)
-
-2
 
 Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
 Abrogé par L du 12 novembre 1996 (FO 1996 N° 87)
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+8) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+9) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+10) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+7)
+
+2
 
 701.6
 2
@@ -176,7 +171,7 @@ Ils ont qualité de plans d'affectation.
 
 b) Procédure
 
-Art. 1010) 1Les plans des chemins de randonnée pédestre sont établis par le
+Art. 1011) 1Les plans des chemins de randonnée pédestre sont établis par le
 service technique et signés par le département.
 2
 
@@ -186,7 +181,7 @@ l'aménagement du territoire est applicable.
 Section 2: Plans communaux
 Plans communaux
 
-Art. 1111)
+Art. 1112)
 
 1
 
@@ -202,7 +197,7 @@ dans ce cas, des plans communaux des chemins de randonnée pédestre.
 Plan directeur
 communal
 
-Art. 1212) 1Le plan directeur communal des chemins pour piétons adopté par
+Art. 1213) 1Le plan directeur communal des chemins pour piétons adopté par
 le Conseil communal fixe les principes et les intentions en matière de chemins
 pour piétons.
 2
@@ -216,7 +211,7 @@ Il est soumis à l'approbation du département.
 Plan des chemins
 pour piétons
 
-Art. 1313) 1Les plans des chemins pour piétons sont adoptés selon la
+Art. 1314) 1Les plans des chemins pour piétons sont adoptés selon la
 procédure prévue, pour les plans d'aménagement, aux articles 89 à 102 de la
 loi cantonale sur l'aménagement du territoire.
 2
@@ -236,7 +231,7 @@ des chemins de
 randonnée
 pédestre
 
-Art. 1414) 1Les plans communaux des chemins de randonnée pédestre que
+Art. 1415) 1Les plans communaux des chemins de randonnée pédestre que
 les communes ont la faculté d'établir sont adoptés selon la procédure prévue,
 pour les plans d'aménagement, aux articles 89 à 102 de la loi cantonale sur
 l'aménagement du territoire.
@@ -248,23 +243,20 @@ régionale et communale, leur emprise et les dispositions d'exécution du plan.
 
 Ils ont qualité de plans d'affectation.
 
-10)
+11)
 
 Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
 Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+13) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+14) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+15) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
 12)
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
-13)
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
-14)
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
-11)
 
 3
 
 701.6
 Section 3: Révision des plans
-Révision des plans Art. 14a15)
+Révision des plans Art. 14a16)
 
 Les plans directeurs cantonal et communal sont réexaminés et
 adaptés au besoin, en général tous les dix ans.
@@ -287,11 +279,11 @@ garanti par d'autres moyens ou encore consacré dans les faits.
 
 Les chemins figurant dans les plans sont reconnus d'utilité publique et leur
 établissement, maintien et remplacement peuvent être assurés par le moyen
-de l'expropriation selon la loi sur l'expropriation pour cause d'utilité publique,
-du 26 janvier 198716).
+de l'expropriation selon la loi sur l'expropriation pour cause d'utilité publique, du
+26 janvier 198717).
 3
 
-Les restrictions à la propriété foncière en faveur du public peurent faire l'objet
+Les restrictions à la propriété foncière en faveur du public peuvent faire l'objet
 de mentions au registre foncier à la demande du Conseil d'Etat ou du Conseil
 communal.
 
@@ -332,8 +324,8 @@ Art. 19 1Le Conseil d'Etat peut accorder, à charge du budget, les subventions
 suivantes aux communes:
 – jusqu'à 30% des frais d'entretien des chemins de randonnée pédestre;
 
-15)
 16)
+17)
 
 4
 
@@ -355,7 +347,7 @@ Seuls les chemins figurant sur les plans peuvent faire l'objet de subventions.
 
 Est réservée l'aide octroyée en application de la loi fédérale sur l'aide en
 matière d'investissements dans les régions de montagne (LIM), du 28 juin
-197417).
+197418).
 Signalisation
 
 Art. 20 1Les propriétaires fonciers ont l'obligation de tolérer sur leurs biensfonds les signaux indicateurs des chemins.
@@ -386,10 +378,10 @@ Il fait procéder à la modification des plans.
 
 Recours
 
-Art. 2318) 1Les décisions des communes peuvent faire l'objet d'un recours
-auprès du département, celles du département auprès du Tribunal
-administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197919).
+Art. 2319) 1Les décisions des communes peuvent faire l'objet d'un recours
+auprès du département, celles du département auprès du Tribunal cantonal,
+conformément à la loi sur la procédure et la juridiction administratives (LPJA),
+du 27 juin 197920).
 2
 
 Lorsque la décision a été rendue après une mise à l'enquête publique, les
@@ -402,11 +394,7 @@ Délai
 
 Art. 24 Le Conseil d'Etat fixe aux communes les délais d'établissement des
 plans.
-
-Abrogation
-
-Art. 25 L'article 18, alinéa 1, lettre c, de la loi sur les routes et voies
-publiques, du 21 août 184920), est abrogé.
+Art. 2521)
 
 Entrée en vigueur
 
@@ -416,15 +404,15 @@ Art. 26
 
 La présente loi est soumise au référendum facultatif.
 
-17)
+18)
 
 RS 901.1
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 2 novembre 2010 (FO 2010
+N° 45) avec effet au 1er janvier 2011
+20) RSN 152.130
+21) Abrogé par L du 21 janvier 2020 (RSN 735.10 ; FO 2020 N° 6 avec effet rétroactif au 1 er
+janvier 2020
 19)
-RSN 152.130
-20)
-RSN 735.10
-18)
 
 5
 
