@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.2"
 title: "Règlement des études et des examens du Conservatoire de musique neuchâtelois (classes non professionnelles)"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/63383/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12078"
 format: "pdf"
 ---
@@ -18,8 +18,9 @@ Règlement
 des études et des examens du Conservatoire de musique
 neuchâtelois (classes non professionnelles)
 
-Etat en
-août 2009
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20061);
@@ -49,7 +50,6 @@ vocal.
 Le directeur du Conservatoire détermine, notamment en fonction du nombre
 d'élèves inscrits et de la situation budgétaire, les branches qui font l'objet d'un
 enseignement.
-
 Année scolaire
 
 Art. 3 1L'année scolaire est divisée en deux semestres; le premier va du 15
@@ -70,7 +70,6 @@ L’immatriculation est unique et résulte de la première inscription.
 
 Elle doit être renouvelée après une interruption des études de plus de quatre
 semestres.
-
 Inscription
 a) généralités
 
@@ -96,13 +95,11 @@ en fonction des places disponibles et du budget de l'établissement.
 En déposant son inscription, l'élève peut émettre un vœu relatif au professeur
 dont il désire suivre les cours. La direction en tient compte dans la mesure du
 possible et communique sa décision à l'élève oralement ou par écrit.
-
 4
 
 Lorsqu'une disposition du présent règlement fixe un âge limite, la condition est
 considérée comme remplie si l'élève atteint cet âge durant l'année scolaire
 pendant laquelle l’inscription a lieu. Il en va de même pour l’obtention d'un titre.
-
 5
 
 Si la situation le permet, la direction peut accepter des inscriptions en cours
@@ -124,12 +121,10 @@ l'écolage pour toute l’année scolaire.
 S'il est empêché sans faute de sa part de suivre les cours pendant plus de
 trois semaines, la direction décide si et dans quelle mesure l'écolage peut être
 réduit.
-
 3
 
 Lorsque l'inscription est acceptée en cours d’année, la direction réduit
 équitablement le montant de l'écolage.
-
 4
 
 L'inscription se renouvelle automatiquement d’année en année jusqu'à la fin
@@ -137,7 +132,6 @@ des études de la section dans laquelle l'élève est inscrit. Si l'élève déc
 d'interrompre ses études avant l'obtention d'un titre final, il doit en aviser le
 secrétariat par écrit au plus tard le 15 juin. A défaut, il est tenu de payer
 l'écolage de l’année scolaire suivante.
-
 5
 
 Abrogé
@@ -154,13 +148,11 @@ ou de la part de l'établissement pendant plus de trois semaines, l’écolage e
 réduit équitablement. Lorsqu'il y a faute de la part du professeur ou de
 l'établissement, l'écolage est réduit dès la première leçon si celle-ci n'a pas pu
 être remplacée.
-
 3
 
 Dans la mesure du possible, le professeur empêché propose à l'élève de
 remplacer les leçons manquées. A défaut, la direction peut désigner un
 remplaçant que l'élève est tenu d'accepter.
-
 Assiduité
 
 Art. 9 1Les élèves sont tenus de suivre régulièrement les cours et les
@@ -170,7 +162,7 @@ inscrits ou que la direction rend obligatoires.
 
 Tout empêchement de l'élève ou du professeur doit être annoncé à l'autre
 partie ainsi qu'au secrétariat dans les meilleurs délais.
-
+Tarif
 2)
 
 2
@@ -178,20 +170,16 @@ partie ainsi qu'au secrétariat dans les meilleurs délais.
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
 
 451.200.2
-Tarif
-
 Art. 103) 1Les frais d'immatriculation, d'inscription, d'écolage des cours et
 d'examens font l'objet d'un règlement séparé.
 2
 
 L'écolage est annuel; il est exigible en deux fois, au début de chaque
 semestre.
-
 3
 
 Le tarif "étudiant", respectivement "chômeur", n’est applicable que sur remise
 d’une attestation authentifiée.
-
 Equivalences
 
 Art. 11 1Sous réserve d'accords intercantonaux ou internationaux, la direction
@@ -201,7 +189,6 @@ d'enseignement musical qu'elle juge équivalents.
 
 Elle peut subordonner la reconnaissance d'un titre à la réussite d'un examen
 dont elle détermine le contenu et les modalités.
-
 Examens
 
 Art. 12 1Les sessions d'examen ont lieu selon un calendrier établi par la
@@ -210,12 +197,10 @@ direction.
 
 L'élève est tenu de se présenter aux examens conformément aux dispositions
 du présent règlement. L'élève qui ne se présente pas est réputé avoir échoué.
-
 3
 
 L'élève qui a échoué à un examen doit, si l'échec n'est pas définitif, se
 représenter l'année suivante.
-
 4
 
 Un second échec est toujours définitif.
@@ -226,7 +211,6 @@ La direction peut refuser à l'élève de se présenter aux examens s'il a des
 dettes à l'égard de l'établissement (écolage, frais d'inscription aux examens,
 etc.) et s'il n'offre pas de garanties suffisantes à ce sujet. Dans ce cas, les
 alinéas précédents s'appliquent néanmoins.
-
 6
 
 La direction décide si et dans quel délai le programme des examens doit lui
@@ -238,7 +222,6 @@ département) peut déléguer un expert à n'importe quel examen, afin de
 s'assurer que celui-ci se déroule conformément au règlement. Cet expert a une
 voix consultative, à moins qu'il ne fasse partie du jury à un autre titre
 également.
-
 Présence de tiers
 aux leçons
 
@@ -274,27 +257,27 @@ Art. 154)
 L'enseignement comprend huit degrés échelonnés ainsi:
 Leçons hebdomadaires instrumentales ou vocales
 
-a) degré préparatoire................................................................
+a) degré préparatoire ..................................................................
 20 ou 30 minutes
-b) degré élémentaire ................................................................
+b) degré élémentaire ..................................................................
 30 ou 45 minutes
-c) degré moyen ................................................................
+c) degré moyen ..........................................................................
 30 ou 45 minutes
-d) degré secondaire I................................................................
+d) degré secondaire I..................................................................
 45 ou 60 minutes
-d’) double cursus classique et jazz ................................
+d’) double cursus classique et jazz ..............................................
 possibilité de 2 x 30 min.
-e) degré secondaire II................................................................
+e) degré secondaire II.................................................................
 45 ou 60 minutes
-e’) double cursus classique et jazz ................................
+e’) double cursus classique et jazz ..............................................
 possibilité de 2 x 30 min.
+f) degré terminal ........................................................................
 45 ou 60 minutes
-f) degré terminal ................................................................
-f’) double cursus classique et jazz ................................
+f’) double cursus classique et jazz ..............................................
 possibilité de 2 x 30 min.
-g) degré préprofessionnel...........................................................
+g) degré préprofessionnel ...........................................................
 60 minutes
-h) degré supérieur ................................................................
+h) degré supérieur ......................................................................
 60 minutes
 2
 
@@ -314,13 +297,11 @@ administrativement dans un premier temps en degré élémentaire, sans être
 soumis alors à la limite d’âge citée à l’article 17, alinéa 1, lettre a, avant d’être
 évalués à la fin de la première année scolaire et classés de manière adéquate
 selon entente entre le professeur et la direction.
-
 3
 
 Un élève ne peut être admis en degré supérieur que s'il est porteur d'un
 certificat de fin d'études non professionnelles ou s'il a réussi un examen
 d'entrée dans une haute école de musique.
-
 b) Limites d'âge
 
 Art. 176)
@@ -375,7 +356,6 @@ l'examen final.
 
 Les études ne peuvent durer plus de 15 ans. Les années passées en degrés
 préparatoire, supérieur et en classe libre ne sont pas comptées.
-
 Langage musical
 
 Art. 198) 1En principe, dès son entrée en degré élémentaire et, au plus tard
@@ -391,7 +371,6 @@ direction.
 La direction peut organiser à chaque changement de degré des contrôles de
 langage musical à l'intention des élèves qui ont été dispensés de suivre le
 cours.
-
 4
 
 En degré terminal, l’élève suit encore un cours de deux ans.
@@ -401,13 +380,11 @@ En degré terminal, l’élève suit encore un cours de deux ans.
 En degré préprofessionnel, le cursus complet de langage musical comprend 6
 semestres de solfège, 4 semestres d'harmonie ainsi qu’un cours de
 déchiffrage de 2 semestres.
-
 6
 
 Les élèves qui ont déjà suivi une formation en langage musical sont évalués
 en début d’année et classés de manière adéquate selon entente entre
 professeur et direction.
-
 7
 
 Il n’y a pas de langage musical imposé en degré supérieur.
@@ -424,7 +401,6 @@ Chaque année de langage musical fait également l'objet d'une évaluation ou
 d’un examen, devant un jury composé du professeur de la branche et/ou d'un
 autre professeur. Les contrôles organisés par la direction en application de
 l'article 19, alinéa 3, se déroulent devant un jury analogue.
-
 3
 
 A la fin du degré secondaire ll, l'élève décide, d'entente avec son professeur,
@@ -439,7 +415,6 @@ insuffisante, il peut être autorisé néanmoins à passer en degré terminal.
 Si l'élève poursuit ses études en classe libre après réussite de l'examen de
 degré secondaire II, il bénéficie pendant deux ans du tarif "classe libre
 étudiant".
-
 5
 
 Il n'y a pas d'examen en degré préparatoire ni en classe d'initiation musicale.
@@ -464,7 +439,6 @@ conformément à l'article 20, alinéa 3.
 
 Lorsque l'élève a réussi l'examen final de l'instrument et l'examen final de
 langage musical, il reçoit un certificat d'études non professionnelles.
-
 3
 
 Abrogé
@@ -475,12 +449,10 @@ deux ans après son entrée en degré supérieur. Celui-ci se déroule devant un
 professionnelles
 
 jury composé conformément à l'article 20, alinéa 3.
-
 2
 
 Si l'élève échoue à l'examen intermédiaire, il peut se représenter l'année
 suivante. Dans ce cas, il doit réussir l'examen final au premier essai.
-
 3
 
 Une année après la réussite de cet examen, l’élève se présente à un examen
@@ -491,7 +463,6 @@ avec voix consultative.
 
 Lorsque l'élève a réussi l'examen final, il reçoit un certificat supérieur d'études
 non professionnelles.
-
 5
 
 Il n'y a pas de limite d'âge pour l'obtention de ce titre.
@@ -519,7 +490,6 @@ professeur assiste avec voix consultative.
 
 Lorsque l'élève a réussi l'examen final, il reçoit un certificat d'études
 préprofessionnelles.
-
 5
 
 Il n'y a pas de limite d'âge pour l'obtention de ce titre.
@@ -539,7 +509,8 @@ moyenne étant 4.
 Le certificat d'études non professionnelles et le certificat supérieur d'études
 non professionnelles peuvent faire l'objet des mentions "bien", "très bien" ou
 "avec distinction".
-
+Déroulement des
+examens
 10)
 
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
@@ -553,9 +524,6 @@ Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
 6
 
 451.200.2
-Déroulement des
-examens
-
 Art. 2514) 1Le déroulement des examens de langage musical, intermédiaire et
 de passage est établi par voie de directive.
 2
@@ -564,7 +532,6 @@ La durée et le programme de l'examen d'instrument pour l'obtention du
 certificat d'études non professionnelles sont fixés d'entente avec la direction.
 En outre, le candidat est soumis à un examen de langage musical, composé
 d'une épreuve écrite de 45 minutes et d'une épreuve orale de 10 minutes.
-
 3
 
 L'examen pour l'obtention du certificat supérieur d'études non
@@ -581,7 +548,6 @@ d’harmonie préparatoire, chacun composé d'une épreuve écrite d’au moins 
 minutes et d'une épreuve orale d’environ 10 minutes. Enfin, le candidat est
 également soumis à des examens de 2ème instrument, de musique de
 chambre et de lecture à vue.
-
 Classe libre
 
 Art. 26 1L’enseignement de l’instrument fait l'objet d'une leçon hebdomadaire
@@ -595,7 +561,6 @@ participer aux activités de chœur et d'orchestre.
 
 En principe, la classe libre est réservée aux adultes; il n'y a pas de limite
 d'âge.
-
 4
 
 L'admission des enfants ou adolescents en classe libre est soumise à
@@ -619,8 +584,8 @@ de recours
 
 Les décisions prises par la direction ou par un jury d'examen en
 vertu du présent règlement peuvent faire l'objet d'un recours au département,
-puis auprès du Tribunal administratif, conformément à la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197916).
+puis auprès du Tribunal cantonal, conformément à la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 197916).
 
 Abrogation et
 entrée en vigueur
@@ -635,7 +600,9 @@ Le présent règlement entre en vigueur avec effet rétroactif au 27 août
 14)
 
 Teneur selon A du 16 avril 2008 (FO 2008 N° 22) et A du 13 mai 2009 (FO 2009 N° 19)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 16)
 RSN 152.130
 15)
@@ -647,7 +614,6 @@ RSN 152.130
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
-
 3
 
 Il abroge le règlement des études et des examens du Conservatoire
