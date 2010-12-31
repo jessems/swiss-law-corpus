@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Verordnung vom 14. November 2007 über die Tierzucht (Tierzuchtverordnung, TZV)"
 short: "TZV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.310
 
 (Tierzuchtverordnung, TZV)
-vom 14. November 2007 (Stand am 1. Januar 2010)
+vom 14. November 2007 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 144 Absatz 2, 146 und 177 des Landwirtschaftsgesetzes
@@ -51,9 +51,11 @@ e.
 
 Verbesserung der Qualität viehwirtschaftlicher Produkte.
 
-2 Im Rahmen der bewilligten Kredite können Projekte der Agrarforschung im Be-
+2 Im
 
-reich der tiergenetischen Ressourcen unterstützt werden.
+Rahmen der bewilligten Kredite können Projekte der Agrarforschung im
+Bereich der tiergenetischen Ressourcen unterstützt werden.
+
 3 Im Rahmen der bewilligten Kredite können die anerkannten Zuchtorganisationen
 
 für Massnahmen zur Gesunderhaltung von Tierbeständen mit Beiträgen unterstützt
@@ -98,8 +100,7 @@ eine eigene Rechtspersönlichkeit besitzt und Sitz in der Schweiz hat;
 
 c.
 
-über rechtsgültige Statuten verfügt, nach denen, sofern die statutarischen
-Bedingungen erfüllt sind, die Mitgliedschaft erlangen kann:
+über rechtsgültige Statuten verfügt, nach denen, sofern die statutarischen Bedingungen erfüllt sind, die Mitgliedschaft erlangen kann:
 1. wenn Einzelmitgliedschaften vorgesehen sind: jede Züchterin und jeder
 Züchter,
 2. wenn Kollektivmitgliedschaften vorgesehen sind: jeder Zuchtverein
@@ -131,7 +132,8 @@ um ein Programm zur Verbesserung der Rasse oder der Rassen durchzuführen oder u
 
 i.
 
-in personeller, technischer, organisatorischer und finanzieller Hinsicht Gewähr für eine rationelle Tätigkeit in den geförderten Bereichen bietet;
+in personeller, technischer, organisatorischer und finanzieller Hinsicht
+Gewähr für eine rationelle Tätigkeit in den geförderten Bereichen bietet;
 
 j.
 
@@ -168,9 +170,12 @@ führt, in den Grundsätzen des Zuchtprogrammes für diese Rasse weder Zuchtwert
 
 eine Rasse bereits eine oder mehrere Organisationen anerkannt sind und eine Anerkennung die Erhaltung der Rasse oder das Funktionieren des Zuchtprogramms einer
 bestehenden Organisation gefährden würde.
-5 Das BLW anerkennt eine Organisation zur Durchführung von Projekten zur Erhal-
+5 Das
 
-tung von Schweizer Rassen, wenn sie die Voraussetzungen nach Absatz 1 Buchstaben b, c und i erfüllt.
+BLW anerkennt eine Organisation zur Durchführung von Projekten zur
+Erhaltung von Schweizer Rassen, wenn sie die Voraussetzungen nach Absatz 1
+Buchstaben b, c und i erfüllt.
+
 6 Gesuche
 
 um Anerkennung sind mit allen notwendigen Unterlagen dem BLW
@@ -328,9 +333,10 @@ Leistungsprüfungen
 
 heit und Morphologie der Tiere zu erfassen und sichtbar zu machen, soweit sie
 züchterisch, betriebswirtschaftlich, haltungs- und fütterungstechnisch von Bedeutung sind.
-2 Die Leistungsprüfungen müssen nach wissenschaftlich und international anerkann-
+2 Die
 
-ten Methoden durchgeführt werden.
+Leistungsprüfungen müssen nach wissenschaftlich und international anerkannten Methoden durchgeführt werden.
+
 3 Die
 
 Zuchtorganisationen und die privaten Zuchtunternehmen, die Register für
@@ -1001,18 +1007,21 @@ Landwirtschaft.
 Inverkehrbringen von Zuchttieren sowie von deren Samen,
 unbefruchteten Eizellen und Embryonen
 1. Abschnitt: Tierzüchterische und genealogische Bedingungen
-Art. 19
+Art. 1935
 
 Erfordernis von Abstammungs- und Zuchtbescheinigungen
 
-Zuchttiere der Rindvieh-, Schweine-, Schaf- und Ziegengattung und von Equiden
-sowie deren Samen, unbefruchtete Eizellen und Embryonen müssen beim Inverkehrbringen von einer Abstammungs- und Zuchtbescheinigung begleitet sein.
-
+Zuchttiere der Rindvieh-, Schweine-, Schaf- und Ziegengattung sowie deren Samen,
+unbefruchtete Eizellen und Embryonen müssen beim Inverkehrbringen von einer
+begleitet sein.
 34
+35
 
 12
 
 SR 910.11
+Fassung gemäss Ziff. II der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 2525).
 
 Tierzuchtverordnung
 
@@ -1072,7 +1081,8 @@ l.
 
 Abstammung: Herdebuchnummern der Eltern und Grosseltern;
 
-m. Ergebnisse der Leistungsprüfungen mit Angabe der auswertenden Stelle sowie die Zuchtwerte des Tieres, seiner Eltern und Grosseltern;
+m. Ergebnisse der Leistungsprüfungen mit Angabe der auswertenden Stelle
+sowie die Zuchtwerte des Tieres, seiner Eltern und Grosseltern;
 n.
 
 bei trächtigen Tieren Zeitpunkt der Besamung oder des Belegens, zusätzlich
@@ -1087,15 +1097,75 @@ p.
 Name der ausstellenden Stelle in Druckbuchstaben sowie rechtsverbindliche
 Unterschrift.
 
+Art. 20a36
+
+Abstammungs- und Zuchtbescheinigung für Zuchttiere von Equiden
+
+Die Abstammungs- und Zuchtbescheinigung für Zuchttiere von Equiden ist Teil des
+Equidenpasses. Sie muss ergänzend zu den Angaben im Equidenpass nach Artikel 15d der Tierseuchenverordnung vom 27. Juni 199537 folgende Daten enthalten:
+
+36
+37
+
+a.
+
+Name und Adresse der für die Führung des Herdebuchs zum Zeitpunkt der
+Passausstellung zuständigen Stelle;
+
+b.
+
+Name und Adresse der Züchterin oder des Züchters;
+
+c.
+
+die Identifikationsnummer (UELN, Universal Equiden Life Number) des
+Vatertiers, falls vorhanden;
+
+d.
+
+die Rasse des Tiers;
+
+Eingefügt durch Ziff. II der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 2525).
+SR 916.401
+
+13
+
+916.310
+
+Landwirtschaft
+
+e.
+
+die Zuchtbuchkategorie, falls vorhanden;
+
+f.
+
+die Ahnentafel;
+
+g.
+
+die allfällige Prüfung des Ursprungsnachweises, falls vorhanden;
+
+h.
+
+die alternative Kennzeichnungsmethode;
+
+i.
+
+Ergebnisse der Leistungsprüfungen.
+
 Art. 21
 
 Abstammungs- und Zuchtbescheinigung für Samen bzw. Eizellen
 von Zuchttieren
 
-Eine Abstammungs- und Zuchtbescheinigung für Samen bzw. unbefruchtete Eizellen von Zuchttieren muss folgende Angaben enthalten:
+Eine Abstammungs- und Zuchtbescheinigung für Samen bzw. unbefruchtete
+Eizellen von Zuchttieren muss folgende Angaben enthalten:
 a.
 
-die auf den letzten Stand gebrachten Angaben nach Artikel 20 über die Samen- bzw. Eizellenspender;
+die auf den letzten Stand gebrachten Angaben nach Artikel 20 über die
+Samen- bzw. Eizellenspender;
 
 b.
 
@@ -1103,12 +1173,7 @@ Informationen zur Kennzeichnung des Samens bzw. der Eizellen, evtl. auch
 Bezeichnung des Behälters, Anzahl Dosen oder Pailletten, Zeitpunkt der
 Entnahme, Name und Adresse der Besamungsstation oder des EmbryoTransfer-Zentrums (ET-Zentrum) sowie der Abnehmerin und des Abnehmers.
 
-13
-
-916.310
 Art. 22
-
-Landwirtschaft
 
 Abstammungs- und Zuchtbescheinigung für Embryonen
 von Zuchttieren
@@ -1137,6 +1202,12 @@ Ausnahmen
 Weibliche Zuchttiere sowie Eizellen und Embryonen bedürfen beim Wechsel der
 Besitzerin oder des Besitzers im Inland keiner Abstammungs- oder Zuchtbescheinigung, sofern die Abnehmerin oder der Abnehmer auf sie verzichtet.
 
+14
+
+Tierzuchtverordnung
+
+916.310
+
 2. Abschnitt: Künstliche Besamung beim Rindvieh
 Art. 24
 Für die künstliche Besamung beim Rindvieh darf nur Samen von Stieren vertrieben
@@ -1160,16 +1231,9 @@ Zuteilung von Zollkontingentsanteilen
 Stieren werden in der Reihenfolge des Eingangs der Gesuche beim BLW zugeteilt
 (Windhundverfahren).
 2 Das Teilzollkontingent für Tiere der Rindviehgattung wird versteigert.
+3 Zollkontingentanteilsberechtigt für Samen von Stieren sind im Inland produzie-
 
-14
-
-Tierzuchtverordnung
-
-916.310
-
-3 Zollkontingentanteilsberechtigt für Samen von Stieren sind im Inland produzieren-
-
-de Besamungsstationen, wenn:
+rende Besamungsstationen, wenn:
 a.
 
 sie regelmässig im Inland geborene Stiere prüfen; und
@@ -1200,6 +1264,13 @@ Schafe und Ziegen zur Zucht
 
 Rahmen von Zollkontingentsanteilen dürfen Rinder, Schweine, Schafe und
 Ziegen zur Zucht nur eingeführt werden:
+
+15
+
+916.310
+
+Landwirtschaft
+
 a.
 
 zur Verbesserung der eigenen Zucht und nur Tiere, die im Herdebuch einer
@@ -1237,12 +1308,6 @@ und 30 Prozent im ersten Halbjahr der Kontingentsperiode versteigert.
 ohne Anrechnung an das Zollkontingent zum Kontingentszollansatz eingeführt
 werden, wenn sie nachweislich vom importierten Muttertier abstammen.
 
-15
-
-916.310
-
-Landwirtschaft
-
 4. Kapitel: Ausfuhr von Zuchttieren
 Art. 29
 
@@ -1251,7 +1316,7 @@ Ausfuhrbeiträge
 1 Im Rahmen der bewilligten Kredite können an die Ausfuhr von Zuchttieren aller
 
 Gattungen mit ausgewiesener Abstammung sowie von Nutztieren der Rindviehgattung bis zum 31. Dezember 2009 Beiträge geleistet werden. Die Beitragsgesuche
-können bis zum 10. Januar 2010 eingereicht werden.35
+können bis zum 10. Januar 2010 eingereicht werden.38
 2 Das Eidgenössische Volkswirtschaftsdepartement (Departement) legt die maxima-
 
 len Ausfuhrbeiträge nach der Marktlage im Inland und nach den im Ausland erzielbaren Preisen periodisch fest.
@@ -1263,6 +1328,18 @@ Art. 30
 Ausrichtung der Ausfuhrbeiträge und Kontrolle
 
 1 Die Ausrichtung der Ausfuhrbeiträge wird den Zuchtorganisationen übertragen.
+
+38
+
+16
+
+Zweiter Satz eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+
+Tierzuchtverordnung
+
+916.310
+
 2 Die Zuchtorganisationen überprüfen die Beitragsberechtigung und legen die Bei-
 
 träge gestützt auf die vom BLW erlassenen Kriterien in der Regel an öffentlichen
@@ -1279,28 +1356,13 @@ Tier Gebühren erheben; diese müssen durch das Departement genehmigt werden.
 weise Inspektionen an der Grenze durch.
 
 5. Kapitel: Schlussbestimmungen
-Art. 3136
+Art. 3139
 
 Vollzug
 
 Das BLW ist mit dem Vollzug beauftragt, soweit diese Verordnung nichts anderes
 vorsieht.
-
-35
-36
-
-16
-
-Zweiter Satz eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5871).
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5871).
-
-Tierzuchtverordnung
-
 Art. 32
-
-916.310
 
 Aufsicht über die Organisationen
 
@@ -1312,24 +1374,26 @@ Art. 33
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199837 über die Tierzucht wird aufgehoben.
+Die Verordnung vom 7. Dezember 199840 über die Tierzucht wird aufgehoben.
 Art. 34
 
 Übergangsbestimmung für anerkannte Zuchtorganisationen
 
 Die Anerkennung der nach bisherigem Recht anerkannten Zuchtorganisationen gilt
 bis zum 31. Dezember 2009.
-Art. 3538
+Art. 3541
 Art. 36
 
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2008 in Kraft.
 2 Artikel 13 Absatz 1 tritt am 1. Januar 2009 in Kraft.
+39
+40
+41
 
-37
-38
-
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
 [AS 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 Ziff. III 4861]
 Aufgehoben durch Ziff. I der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
 (AS 2009 6365).
