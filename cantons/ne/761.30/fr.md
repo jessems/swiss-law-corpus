@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.30"
 title: "Arrêté d'exécution de l'ordonnance fédérale relative au transport des marchandises dangereuses par route"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/57160/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57162/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10822"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des marchandises dangereuses par route
 
 Etat au
 er
-1 mars 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance du Conseil fédéral relative au transport des marchandises
@@ -77,7 +77,7 @@ police du feu, du 28 mai 1962 .
 
 Art. 5 Toute décision prise par le service des automobiles et de la
 navigation en vertu de l'ordonnance peut faire l'objet d'un recours au
-Département de la gestion du territoire, puis au Tribunal administratif
+Département de la gestion du territoire, puis au Tribunal cantonal
 conformément à la loi sur la procédure et la juridiction administratives.
 Art. 6 L'arrêté d'exécution de l'ordonnance fédérale relative au transport des
 marchandises dangereuses par route, du 13 février 19738) est abrogé.
@@ -86,10 +86,13 @@ dans la Feuille officielle et inséré au Recueil de la législation neuchâtelo
 
 6)
 7)
+
 8)
 
 2
 
 RSN 861.10
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 RLN V 260
