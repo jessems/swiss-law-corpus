@@ -1,28 +1,28 @@
 ---
 jurisdiction: "FR"
 number: "52.16"
-title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2010"
+title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2011"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/21468/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/21472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4900"
 format: "pdf"
 ---
 
 52.16
 Tarif
-vom 1. Dezember 2009
+vom 14. Dezember 2010
 
 der Beiträge für den Ersatz und den Einkauf von
-Schutzplätzen für 2010
+Schutzplätzen für 2011
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 4. Oktober 2002 über den
 Bevölkerungsschutz und den Zivilschutz (BZG);
 gestützt auf die Verordnung des Bundes vom 5. Dezember 2003 über den
 Zivilschutz (ZSV);
-gestützt auf die Artikel 16 Abs. 2 und 27 Abs. 3 des Gesetzes vom 23.
-März 2004 über den Zivilschutz (ZSG);
+gestützt auf die Artikel 16 Abs. 2 und 27 Abs. 3 des Gesetzes vom 23. März
+2004 über den Zivilschutz (ZSG);
 gestützt auf die Artikel 33 Abs. 1 und 48 Abs. 1 des Reglements vom 23.
 Juni 2004 über den Zivilschutz (ZSR);
 auf Antrag der Sicherheits- und Justizdirektion,
@@ -30,7 +30,7 @@ auf Antrag der Sicherheits- und Justizdirektion,
 beschliesst:
 Art. 1
 Die Ersatzbeiträge für Schutzplätze (Beiträge für die Erstellung von
-öffentlichen Schutzplätzen und deren Inneneinrichtungen) werden für 2010
+öffentlichen Schutzplätzen und deren Inneneinrichtungen) werden für 2011
 wie folgt festgelegt:
 Anzahl
 Plätze
@@ -148,32 +148,6 @@ Fr.
 
 42 400.–
 
-1
-
-52.16
-
-Zivilschutz, Beiträge für den Ersatz von Schutzplätzen – T
-
-Anzahl
-Plätze
-
-Fr.
-
-Anzahl
-Plätze
-
-Fr.
-
-Anzahl
-Plätze
-
-Fr.
-
-Anzahl
-Plätze
-
-Fr.
-
 7
 
 10 500.–
@@ -189,6 +163,32 @@ Fr.
 82
 
 42 650.–
+
+1
+
+52.16
+
+Schutzplätzen – T
+
+Anzahl
+Plätze
+
+Fr.
+
+Anzahl
+Plätze
+
+Fr.
+
+Anzahl
+Plätze
+
+Fr.
+
+Anzahl
+Plätze
+
+Fr.
 
 8
 
@@ -486,6 +486,7 @@ ZSG), die für die Erstellung von gemeinsamen privaten Schutzräumen und
 deren Inneneinrichtungen bestimmt sind.
 Art. 3
 1 Die Gemeinden, die Ersatzbeiträge für die Ausrüstung und den Unterhalt
+
 von öffentlichen Schutzräumen verwenden wollen (Art. 27 ZSG), legen
 ihrem Gesuch einen Plan mit Kostenvoranschlag in 2 Exemplaren bei.
 2 Sie können die Einkaufsbeiträge für die Ausrüstung von gemeinsamen
@@ -493,16 +494,16 @@ privaten Schutzräumen verwenden.
 
 2
 
-Zivilschutz, Beiträge für den Ersatz von Schutzplätzen – T
+Schutzplätzen – T
 
 52.16
 
 Art. 4
 Die Einkaufs- und Ersatzbeiträge können nur mit Zustimmung des Amtes
-für Bevölkerungsschutz und Militär (Zivilschutz) verwendet werden.
+für Bevölkerungsschutz und Militär verwendet werden.
 Art. 5
-Dieser Tarif tritt am 1. Januar 2010 in Kraft und gilt für alle Dossiers, die
-nach dem 31. Dezember 2009 bei der Gemeindeverwaltung eingereicht
+Dieser Tarif tritt am 1. Januar 2011 in Kraft und gilt für alle Dossiers, die
+nach dem 31. Dezember 2010 bei der Gemeindeverwaltung eingereicht
 werden.
 
 3
