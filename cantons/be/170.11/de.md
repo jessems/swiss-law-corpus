@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/122891/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -860,8 +860,8 @@ Art. 59
 1 Die Bussen werden von den in den Erlassen zu bezeichnenden Gemeindeorganen ausgesprochen.
 2 Erhebt die beschuldigte Person gegen die Bussenverfügung innert zehn Tagen seit der Zustellung
 
-Einspruch, so überweist die zuständige Stelle der Gemeinde die Akten der Untersuchungsrichterin oder
-dem Untersuchungsrichter.
+Einspruch, so überweist die zuständige Stelle der Gemeinde die Akten der zuständigen Staatsanwaltschaft
+[Fassung vom 11. 6. 2009] .
 Art. 60
 3. Strafverfahren
 
@@ -2155,5 +2155,8 @@ Baugesetz, BAG 09–64 (II.), in Kraft am 1. 9. 2009
 über die politischen Rechte, BAG 09–111 (II.), in Kraft am 1. 1. 2010
 31.3.2009 G
 über die Archivierung, BAG 09–146 (Art. 28), in Kraft am 1. 1. 2010
+11.6.2009 G
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
+am 1. 1. 2011
 24.3.2010 G
 BAG 10–75, in Kraft am 1. 11. 2010
