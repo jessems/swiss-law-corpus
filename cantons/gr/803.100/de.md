@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.100"
 title: "Enteignungsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/42080/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7970"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Dieses Gesetz gilt unter Vorbehalt des Bundesrechtes und des kantona- Geltungsbe
 len Raumplanungsrechtes für alle Enteignungen und die Feststellung und
 Folgen enteignungsähnlicher Eigentumsbeschränkungen.
 2 3)
-Ist eine Enteignung nach eidgenössischem und kantona-lem Recht
+Ist eine Enteignung nach eidgenössischem und kantonalem Recht
 möglich, so kann der Enteigner bestimmen, nach welchem Rechte sie
 durchzuführen ist Nach Erteilung des Enteignungsrechts besteht dieses
 Wahlrecht nicht mehr.
@@ -47,7 +47,7 @@ Kraft getreten
 4) Fassung gemäss Volksbeschluss vom 26. November 2000; B vom 14. Dezember
 1999, 413; GRP 1999/2000, 939
 
-1.01.2009
+1.01.2011
 
 1
 
@@ -105,7 +105,7 @@ gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 
 2
 
-1.01.2009
+1.01.2011
 
 Enteignungsgesetz des Kantons Graubünden
 d)
@@ -150,7 +150,7 @@ Eine im Grundbuch vorgemerkte Verfügungsbeschränkung kann der Enteignete gegen
 
 1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
-1.01.2009
+1.01.2011
 
 3
 
@@ -212,7 +212,7 @@ Art. 2a
 
 4
 
-1.01.2009
+1.01.2011
 
 Enteignungsgesetz des Kantons Graubünden
 
@@ -268,7 +268,7 @@ Schadenersatzklagen werden durch die ordentlichen Gerichte beurteilt.
 1) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
-1.01.2009
+1.01.2011
 
 5
 
@@ -294,8 +294,8 @@ ohne Zustimmung des Enteigners keine die Enteignung erschwerenden
 rechtlichen oder tatsächlichen Verfügungen mehr getroffen werden. Nötigenfalls kann bei den von der Enteignung betroffenen Grundstücken
 auch eine Verfügungsbeschränkung im Grundbuch vorgemerkt werden.
 2 4)
-Widerhandlungen werden vom Departement mit Busse bis zu 1000
-Franken geahndet.
+Widerhandlungen werden vom Departement mit Busse bis zu 1 000
+Franken geahndet. Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz 5).
 3
 Für den aus dem Enteignungsbann nachweisbar entstehenden Schaden
 hat der Enteigner vollen Ersatz zu leisten. Bestand und Höhe des Schadens werden gleichzeitig mit der Entschädigung für die Enteignung festgesetzt.
@@ -306,11 +306,14 @@ hat der Enteigner vollen Ersatz zu leisten. Bestand und Höhe des Schadens werde
 
 Kraft getreten.
 3) Vgl. dazu Art. 3 GVV zum Enteignungsgesetz, BR 803.110
-4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+4) Fassung gemäss Anhang Ziffer 19 EGzStPO, KA 2010, 2411; am 1. Januar
+
+2011 in Kraft getreten
+5) BR 370.100
 
 6
 
-1.01.2009
+1.01.2011
 
 Enteignungsgesetz des Kantons Graubünden
 
@@ -356,7 +359,7 @@ Grenze Versam/Valendas, die Safierstrasse von Versam bis Safien-Thalkirch und di
 Domleschgerstrasse von Rothenbrunnen bis Sils i.D. sowie die Verbindungsstrassen
 und die Zufahrtsstrassen zu den Stationen der RhB, die der kantonalen Strassenpolizeiordnung unterstellt sind.
 
-1.01.2009
+1.01.2011
 
 7
 
@@ -376,7 +379,7 @@ Für alle in einem Enteignungskreis vorkommenden Enteignungsfälle
 wählt die Regierung für eine Amtsdauer von 4 Jahren eine Enteignungskommission von drei Mitgliedern und zwei Stellvertretern. Der Präsident
 wird von der Regierung bezeichnet. Über die Protokollführung entscheidet die Kommission.
 2 2)
-Für den Ausstand sind die Bestimmungen des Gerichtsorganisationsgesetzes massgebend.
+Für den Ausstand sind die Bestimmungen des Verwaltungsrechtspflegegesetzes 3) massgebend.
 3
 Erstreckt sich das auszuführende Werk über mehrere Enteignungskreise,
 so bestimmt die Regierung eine einzige Enteignungskommission.
@@ -387,33 +390,33 @@ b) Ausdehnungsbegehren des Enteigneten und des Enteigners,
 c) bestrittene Rechte,
 d) Art und Höhe der Enteignungsentschädigung,
 e) vorzeitige Besitzeseinweisung und damit verbundene Massnahmen,
-f) ... 3)
+f) ... 4)
 g) nachträgliche Forderungen,
 h) Höhe der Entschädigung bei Verzicht auf die Enteignung,
 i) Möglichkeit des Rückforderungsrechtes und Höhe der allfälligen Gegenleistung,
-k) 4)Entschädigungsforderungen wegen enteignungsähnlicher Tatbestände (materielle Enteignung),
-5)nachträgliche Entschädigungsansprüche, sofern ein Enteignungsl)
+k) 5)Entschädigungsforderungen wegen enteignungsähnlicher Tatbestände (materielle Enteignung),
+6)nachträgliche Entschädigungsansprüche, sofern ein Enteignungsl)
 verfahren nicht oder nicht gegen den Geschädigten durchgeführt worden ist.
-m) 6)das Vorliegen einer materiellen Enteignung.
-Art. 21 7)
+m) 7)das Vorliegen einer materiellen Enteignung.
+Art. 21 8)
 1
 Das Verwaltungsgericht übt die Aufsicht über die Enteignungskommissionen aus.
-
 1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
-2) Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Ziffer 12, AGS 2006,
+2) Fassung gemäss Anhang Ziffer 8 GOG, KA 2010, 2554; am 1. Januar 2011 in
 
-KA_4584; am 1. Januar 2008 in Kraft getreten.
-3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
-4) Eingefügt durch Volksbeschluss vom 24. September 1978; siehe FN zu Art. 1
+Kraft getreten
+3) BR 370.100
+4) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 5) Eingefügt durch Volksbeschluss vom 24. September 1978; siehe FN zu Art. 1
-6) Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
-7) Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Ziffer 12, AGS 2006,
+6) Eingefügt durch Volksbeschluss vom 24. September 1978; siehe FN zu Art. 1
+7) Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+8) Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Ziffer 12, AGS 2006,
 
 KA_4584; am 1. Januar 2008 in Kraft getreten.
 
 8
 
-1.01.2009
+1.01.2011
 
 Enteignungsgesetz des Kantons Graubünden
 
@@ -466,7 +469,7 @@ AGS 2006, KA 3323, am 1. Januar 2007 in Kraft getreten.
 5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 7) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
-1.01.2009
+1.01.2011
 
 9
 
@@ -514,8 +517,6 @@ Handänderungssteuer
 
 Vorzeitige Besitzeseinweisung
 
-1
-
 Art. 27
 Der Enteigner kann sofort nach der gültigen Zahlung der Entschädigung
 und der allfälligen nötigen Vermarkung und Vermessung verlangen, dass
@@ -528,12 +529,14 @@ Handänderungssteuern auferlegt werden.
 Art. 28
 2)Der Enteigner kann nach Einleitung des Schätzungsverfahrens durch
 den Kommissionspräsidenten nach vorgenommenem Augenschein und
-nach Anhören der Abtretungspflichtigen ermächtigt werden, das Grund1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+nach Anhören der Abtretungspflichtigen ermächtigt werden, das Grund1
+
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 10
 
-1.01.2009
+1.01.2011
 
 Enteignungsgesetz des Kantons Graubünden
 
@@ -579,7 +582,7 @@ Wird das Rückforderungsrecht bestritten oder können sich die Parteien Entschei
 
 1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
-1.01.2009
+1.01.2011
 
 11
 
@@ -635,4 +638,4 @@ April 1964, AGS 1964, 430, dieses wiederum ersetzt durch Raumplanungsgesetz vom 
 
 12
 
-1.01.2009
+1.01.2011
