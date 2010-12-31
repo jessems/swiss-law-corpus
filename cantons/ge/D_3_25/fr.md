@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 25"
 title: "Loi sur les droits de succession"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/173767/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173768/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31275"
 format: "pdf"
 ---
@@ -279,9 +279,9 @@ c) les indemnités et rentes payées aux ayants droit du défunt par suite de l�
 survivants et l’assurance-invalidité;(4)
 d) une tranche du montant total des assurances-vie et accidents et de la valeur capitalisée des rentes, à l’exclusion de celles visées à la lettre a du présent alinéa, dues au
 conjoint survivant et s’ils sont héritiers légaux aux descendants mineurs; cette tranche est de 25 000 F pour le conjoint survivant et de 10 000 F par descendant mineur; cette
-déduction n’est applicable en totalité qu’au profit de l’ayant droit dont la part héréditaire nette, assurances et valeur capitalisée des rentes non comprises, ne dépasse pas 20 000
-F. Si la part héréditaire définie ci-dessus dépasse 20 000 F, l’exonération sur l’ensemble des assurances et rentes est diminuée d’une somme égale à la différence entre cette
-part héréditaire et 20 000 F. Si la part héréditaire du conjoint survivant dépasse 45 000 F, ce dernier ne bénéficie d’aucune exonération. Si la part héréditaire du descendant
+déduction n’est applicable en totalité qu’au profit de l’ayant droit dont la part héréditaire nette, assurances et valeur capitalisée des rentes non comprises, ne dépasse pas
+20 000 F. Si la part héréditaire définie ci-dessus dépasse 20 000 F, l’exonération sur l’ensemble des assurances et rentes est diminuée d’une somme égale à la différence entre
+cette part héréditaire et 20 000 F. Si la part héréditaire du conjoint survivant dépasse 45 000 F, ce dernier ne bénéficie d’aucune exonération. Si la part héréditaire du descendant
 mineur dépasse 30 000 F, ce dernier ne bénéficie d’aucune exonération;
 e) les sommes uniques découlant d'assurances et les prestations en capital provenant de la prévoyance dans la mesure où elles sont soumises à l'impôt sur le revenu. (27)
 Art. 13 Avances d’hoirie et donations
@@ -679,7 +679,8 @@ d) l’hypothèque légale.
 Art. 45 Mise sous scellés
 1 Le directeur de l’administration de l’enregistrement et du timbre peut, s’il y a lieu de craindre la disparition d’éléments de la succession, faire procéder à la mise sous scellés
 immédiate des biens à inventorier.
-2 Les scellés sont apposés conformément aux dispositions des articles 481 et suivants de la loi de procédure civile. (15)
+2 Les scellés sont apposés conformément aux dispositions des articles 58 à 68 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre
+2010.(35)
 Art. 46(26)
 Art. 47 Mainmise
 1 Indépendamment des mesures conservatoires prévues aux articles 45 et 46, le directeur de l’administration de l’enregistrement et du timbre peut, dans toute succession dont les
@@ -691,13 +692,13 @@ c) en cas de refus de l’ayant droit ou de son mandataire de fournir les justif
 2 Les dispositions du présent article sont également applicables aux assurances et rentes passibles de droits en vertu de la présente loi.
 3 Tout paiement fait au mépris de cette défense n’est pas opposable à l’administration de l’enregistrement et du timbre et rend ceux qui l’ont fait solidairement responsables des droits,
 intérêts, amendes, frais et émoluments dont le recouvrement s’opère comme à l’égard de tout débiteur de droits de succession.(4)
-Art. 48(12) Hypothèque légale
-Les droits de succession sont au bénéfice d’une hypothèque légale sans inscription (art. 836 du code civil) dans les termes prévus par l’article 80 de la loi d’application du code civil et
-du code des obligations.
+Art. 48(35) Hypothèque légale
+Les droits de succession sont au bénéfice d'une hypothèque légale sans inscription (art. 836 du code civil) dans les termes prévus par l'article 160 de la loi d'application du code civil
+suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
 
 Titre VIII Pénalités
-Art. 49(19) Inobservation des délais de déclaration
 
+Art. 49(19) Inobservation des délais de déclaration
 Celui qui, tenu par la présente loi de déposer une déclaration de succession, n’accomplit pas cette formalité dans les délais prescrits, alors même qu’il résulte de l’état de cette
 succession qu’elle n’est passible d’aucun droit, est passible d’une amende égale à un vingtième du montant total des droits, mais de 100 F au minimum.
 Art. 50 Fraude
@@ -728,7 +729,7 @@ Art. 52 Poursuite pénale
 5 La complicité est punissable.(28)
 6 Ces dispositions s’appliquent également aux représentants mentionnés à l’article 53, alinéa 2.
 7 (28)
-8 Le département des finances (21) adresse la plainte au procureur général qui décide de la poursuite pénale.
+8 Le département des finances dénonce les faits au Ministère public, qui décide de la poursuite pénale. (34)
 9 Lorsque la décision relative aux faits reprochés à l'ayant droit peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été
 épuisées ou lorsque les délais légaux de recours sont expirés.(32)
 10 La prescription de l’action pénale ne court pas pendant la procédure de recours.
@@ -783,8 +784,8 @@ Maintien du droit de recours de l’Etat
 
 3 Le fait, par l’administration de l’enregistrement et du timbre, de recevoir en paiement tout ou partie des droits contestés n’emporte pas renonciation par l’Etat au droit de recourir aux
 instances compétentes.
-Art. 61A(19) Intérêts
 
+Art. 61A(19) Intérêts
 1 Le montant des droits (y compris les centimes additionnels) porte intérêt au taux fixé selon les dispositions de l’article 28 de la loi relative à la perception et aux garanties des impôts
 des personnes physiques et des personnes morales, du 26 juin 2008, dès l’expiration des délais prescrits à l’article 60, alinéa 1. (31)
 2 L’intérêt se calcule sur tous les montants impayés à l’expiration de ces délais, pour quelque raison que ce soit, dans la mesure où ils sont finalement dus.
@@ -827,25 +828,23 @@ Art. 66 Contestation en matière d’assujettissement
 1 En cas de contestation en matière d’assujettissement, l’administration de l’enregistrement et du timbre peut, même avant l’expiration du délai prévu pour le dépôt de la déclaration de
 succession, notifier sa décision aux ayants droit; celle-ci a force exécutoire.
 2 Cette notification mentionne qu’elle peut être l’objet d’une réclamation ou d’un recours en application du droit cantonal, fédéral ou international.
-Art. 67(5) Recours ordinaire à la commission cantonale de recours en matière administrative (32)
-1 Le débiteur ou l'ayant droit, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des financesauprès de la commission cantonale de
-recours en matière administrative, dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001. (32)
+Art. 67(5) Recours ordinaire au Tribunal administratif de première instance (36)
+1 Le débiteur ou l'ayant droit, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des financesauprès du Tribunal administratif de
+première instance(36), dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001. (32)
 Paiement partiel
 
 2 Le montant non contesté des droits de succession doit être versé à la caisse de l’Etat, au plus tard dans le délai fixé par le bordereau.
-Art. 68 Recours au Tribunal administratif
-1 En cas de recours au Tribunal administratif contre la décision de la commission de recours en matière administrative, si le débiteur ou l'ayant droit n'a pas encore acquitté la somme
-qu'il reconnaît devoir, l'Etat peut, à la première audience, obtenir par provision jugement pour la somme reconnue.(32)
+Art. 68 Recours à la chambre administrative de la Cour de justice (36)
+1 En cas de recours à la chambre administrative de la Cour de justice (36) contre la décision du Tribunal administratif de première instance (36), si le débiteur ou l'ayant droit n'a pas
+encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première audience, obtenir par provision jugement pour la somme reconnue.(32)
 2 Ce jugement est immédiatement exécutoire. (24)
-3 Si, lors du jugement sur le recours, la somme qui n’a pas été contestée par le débiteur ou l’ayant droit est reconnue manifestement trop faible, celui-ci est passible de l’amende prévue
-par les articles 41 à 46 et 49 de la loi de procédure civile.(24)
 Art. 69 Remise exceptionnelle
 1 Dans des cas exceptionnels, une remise partielle des droits de succession peut être accordée par le département des finances au débiteur qui se trouve, par suite de circonstances
 indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.(31)
 Procédure
 
 2 La demande de remise partielle des droits de succession doit être présentée dans le délai de paiement fixé par le bordereau; toutefois, en cas de réclamation ou de recours, le
-débiteur peut encore formuler cette demande dans les trente jours de la date où le bordereau est devenu définitif.
+débiteur peut encore formuler cette demande dans les 30 jours de la date où le bordereau est devenu définitif.
 3 Elle est adressée au département des finances, par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives. (31)
 4 Les décisions du département des finances ouvrent les mêmes voies de droit que les décisions de taxation. (31)
 Art. 70 Restitution des droits
@@ -866,15 +865,15 @@ Art. 71 Computation des délais
 2 Le délai fixé par mois ou années expire à la fin du jour qui correspond par son quantième à celui à partir duquel il court.
 3 S’il n’y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois.
 4 Lorsque le dernier jour du délai tombe un samedi, un dimanche ou un jour légalement férié, le délai expire à la fin du premier jour ouvrable suivant. (4)
-5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 32, 60 et 72 de la présente loi et 33 de la loi de procédure civile, du 10 avril
-1987.(26)
+5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 32, 60 et 72 de la présente loi ou en cas de décès de la partie à laquelle ils
+s’appliquent.(35)
 Art. 72 Prolongation de délais
 1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur ou l’ayant droit établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été
 empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les dix jours après la disparition de l’empêchement.
 2 (32)
 3 Le conseiller d’Etat chargé du département des finances (21) statue sur la prolongation du délai en matière de réclamation tardive.
-
 4 La commission de recours en matière administrative statue sur la prolongation du délai en matière de recours tardif. (32)
+
 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 67 et 68.
 Art. 73 Prescription en matière fiscale
 1 Les droits de l’Etat résultant de l’assujettissement aux droits de succession se prescrivent par :
@@ -967,6 +966,9 @@ a. : 42/2, 72/2
 33. n. : (d. : 6/2 >> 6/3) 6/2;
 n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), du 22 septembre 2000 » par « loi sur l’imposition
 des personnes physiques, du 27 septembre 2009 » : 5/3, 6A/2
+34. n.t. : 52/8
+35. n.t. : 45/2, 48, 71/5; a. : 68/3
+36. n.t. : rectification selon 7C/1, B 2 05 (67 (note), 67/1, 68 (note), 68/1)
 
 24.09.1965
 16.03.1967
@@ -1039,3 +1041,7 @@ des personnes physiques, du 27 septembre 2009 » : 5/3, 6A/2
 01.01.2009
 
 27.09.2009 01.01.2010
+
+26.09.2010 01.01.2011
+28.11.2010 01.01.2011
+01.01.2011 01.01.2011
