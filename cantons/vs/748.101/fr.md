@@ -3,39 +3,56 @@ jurisdiction: "VS"
 number: "748.101"
 title: "Verordnung über die Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen"
 lang: "fr"
-version: "1951-05-07"
-source: "https://www.lexfind.ch/tolv/96878/fr"
+version: "2011-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/748.101/versions/2052/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19073"
-format: "pdf"
+format: "lexwork"
 ---
 
 748.101
--1-
 
-Ordonnance
-sur la demande en mainlevée de la saisie
-conservatoire
-du 13 février 1951
+Ordonnance<br>sur la demande en mainlevée de la saisie conservatoire d'un aéronef
+
+du 13.02.1951 (état 01.01.2011)
 
 Le Conseil d'Etat du canton du Valais
-vu l'article 83 de la loi fédérale du 21 décembre 1948 sur la navigation aérienne;
-voulant rendre uniforme la procédure applicable à toutes les contestations
-civiles;
-sur la proposition du Département de justice.
+
+vu l'article 83 de la loi fédérale sur la navigation aérienne du 21 décembre 1948;
+
+voulant rendre uniforme la procédure applicable à toutes les contestations civiles;
+
+sur la proposition du Département de justice,
+
 arrête:
 
-Article premier
-La mainlevée de la saisie conservatoire d'un aéronef est du ressort du juge
-instructeur du lieu de la saisie.
-Art. 2
-Sont applicables les dispositions concernant la procédure accélérée du Code
-de procédure civile (article 339) du 22 novembre 1919.
-Art. 3
-La décision du juge instructeur est susceptible de recours au Tribunal cantonal.
-Art. 4
-La présente ordonnance entre en vigueur immédiatement après son approbation par le Conseil fédéral.
-Ainsi arrêté en Conseil d'Etat à Sion, le 13 février 1951.
-Le président du Conseil d'Etat: Cyr. Pitteloud
-Le chancelier d'Etat: N. Roten
-L'ordonnance ci-dessus a été approuvée par le Conseil fédéral en séance du 7
-mai 1951.
+###### Art. 1
+
+<sup>1</sup> La mainlevée de la saisie conservatoire d'un aéronef est du ressort du juge instructeur du lieu de la saisie.
+
+###### Art. 2
+
+<sup>1</sup> Le code de procédure civile suisse est applicable. \*
+
+###### Art. 3
+
+<sup>1</sup> La décision du juge instructeur est susceptible de recours au Tribunal cantonal.
+
+###### Art. 4
+
+<sup>1</sup> La présente ordonnance entre en vigueur immédiatement après son approbation par le Conseil fédéral.
+
+RCV RO/AGS 1951 f 11 | d 12
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 13.02.1951 | 07.05.1951 | Acte législatif | première version | RO/AGS 1951 f 11 \| d 12 |
+| 11.02.2009 | 01.01.2011 | Art. 2 al. 1 | modifié | BO/Abl. 26/2010 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 13.02.1951 | 07.05.1951 | première version | RO/AGS 1951 f 11 \| d 12 |
+| Art. 2 al. 1 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 26/2010 |
