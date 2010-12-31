@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.0.31"
 title: "Verordnung über die flankierenden Massnahmen zum freien Personenverkehr"
 lang: "fr"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/19372/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/19375/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4493"
 format: "pdf"
 ---
@@ -41,24 +41,31 @@ La présente ordonnance :
 a) désigne les organes cantonaux chargés de l’application de la législation
 fédérale sur les travailleurs détachés ;
 b) règle le financement des mesures d’accompagnement ;
-c) précise les conditions d’observation et du contrôle du marché du
-travail.
+c) précise les conditions d’observation et du contrôle du marché du travail.
+
 1
 
 Libre circulation des personnes, mesures d'accompagnement – O
 
+Art. 3
+
 866.0.31
 
-Art. 3
 Conseil d’Etat
+
 1 Le Conseil d’Etat exerce, par l’entremise de la Direction de l’économie et
+
 de l’emploi (ci-après : la Direction), la haute surveillance sur l’application
 de la présente ordonnance.
 2 Il édicte, au besoin, les contrats types prévus par le droit fédéral.
 3 Il édicte, au besoin, les dispositions d’exécution complémentaires.
 Art. 4
+
 Service public de l’emploi
-1 Le Service public de l’emploi (ci-après : le Service) est l’autorité
+
+1
+
+Le Service public de l’emploi (ci-après : le Service) est l’autorité
 compétente pour l’application de la législation sur les travailleurs détachés
 et des autres mesures d’accompagnement.
 2 Il exerce notamment les attributions suivantes :
@@ -72,15 +79,20 @@ c) il tranche les litiges, en particulier ceux qui sont mentionnés à l’artic
 d) il remplit toutes les autres tâches qui ne sont pas expressément confiées
 à un autre organe par la présente ordonnance.
 Art. 5
+
 Service de la population et des migrants
+
 1 Le Service de la population et des migrants est l’autorité compétente en
+
 matière de procédure d’annonce au sens de la législation fédérale.
-2 Il reçoit en particulier l’annonce qui ne serait pas formulée en ligne
+Il reçoit en particulier l’annonce qui ne serait pas formulée en ligne
 directement auprès du Secrétariat d'Etat à l'économie (seco) ou de l’Office
 fédéral de l’immigration, de l’intégration et de l’émigration (imes).
 3 Il informe la Commission tripartite, dans un délai de deux jours, de
 chaque annonce qui lui est transmise et enregistre sans tarder l’annonce
 complète dans le Registre central des étrangers.
+2
+
 Art. 6
 
 Commission tripartite
@@ -89,6 +101,7 @@ a) Statut
 surveillance du marché du travail (ci-après : la Commission), au sens de
 l’article 360b CO.
 2 La Commission est rattachée administrativement à la Direction.
+
 2
 
 Libre circulation des personnes, mesures d'accompagnement – O
@@ -101,18 +114,24 @@ Elle dispose d’un bureau exécutif et d’un observatoire du marché du
 travail.
 4 Si nécessaire, la Commission peut confier certaines tâches à des tiers.
 Art. 7
+
 b) Composition
+
 1 La Commission est composée de quinze membres.
-2 Elle est présidée par un membre de la Direction et comprend en outre
-cinq personnes représentant les associations patronales, cinq personnes
-représentant les associations de travailleurs et quatre personnes
-représentant l’Etat.
+2 Elle est présidée par un membre de la Direction et comprend en outre cinq
+
+personnes représentant les associations patronales, cinq personnes
+représentant les associations de travailleurs et quatre personnes représentant
+l’Etat.
 3 Les membres de la Commission sont nommés par le Conseil d’Etat, sur la
 proposition des partenaires sociaux et de la Direction.
 4 Le secrétariat de la Commission est assuré par le Service.
 Art. 8
+
 c) Séances
+
 1 La Commission se réunit sur convocation du président ou de la présidente
+
 au moins une fois par semestre et aussi souvent que le président ou la
 présidente l’estime nécessaire.
 2 Le président ou la présidente peut aussi convoquer la Commission sur
@@ -128,15 +147,22 @@ d) Décisions
 3 La Commission ne peut délibérer valablement que si la moitié au moins
 
 des membres est présente.
-4 Les décisions se prennent à la majorité des membres présents. Le
+Les décisions se prennent à la majorité des membres présents. Le
 président ou la présidente tranche en cas d’égalité.
+
+4
+
 Art. 10
+
 e) Tâches
+
 1 La Commission remplit les tâches qui lui sont assignées par la législation
+
 fédérale.
 2 Elle doit en outre :
 a) désigner les membres du bureau exécutif et organiser et contrôler son
 fonctionnement ainsi que celui de l’observatoire du marché du travail ;
+
 3
 
 Libre circulation des personnes, mesures d'accompagnement – O
@@ -145,8 +171,8 @@ Libre circulation des personnes, mesures d'accompagnement – O
 
 b) coordonner les activités des organes appliquant la présente
 ordonnance ;
-c) fournir les moyens nécessaires à la réalisation des constats fondés sur
-la présente ordonnance ;
+c) fournir les moyens nécessaires à la réalisation des constats fondés sur la
+présente ordonnance ;
 d) établir les documents reflétant les usages, sur la base des directives du
 bureau exécutif et de l’observatoire du marché du travail ;
 e) contrôler, avec l’appui d’inspecteurs et d’inspectrices, le respect des
@@ -165,10 +191,12 @@ a) Composition
 la Commission, représentatifs des parties qui y siègent.
 2 Le président ou la présidente, qui doit être une personne représentant
 l’Etat, et les membres sont désignés par la Commission.
-
 Art. 12
+
 b) Séances
+
 1 Le bureau se réunit sur convocation du président ou de la présidente au
+
 moins une fois tous les deux mois et aussi souvent que le président ou la
 présidente l’estime nécessaire.
 2 Le président ou la présidente peut aussi convoquer le bureau sur demande
@@ -176,25 +204,33 @@ d’un des membres.
 3 Le bureau peut, occasionnellement, inviter d’autres personnes à participer
 aux séances en fonction de l’ordre du jour.
 Art. 13
+
 c) Décisions
+
 1 Les décisions font l’objet d’un procès-verbal.
 2 Chaque membre dispose d’une voix.
 3 Le bureau ne peut délibérer valablement que si la moitié au moins des
+
 membres est présente.
 4 Les décisions du bureau se prennent à la majorité des membres présents.
+
 Le président ou la présidente tranche en cas d’égalité.
+
 4
 
 Libre circulation des personnes, mesures d'accompagnement – O
 
+Art. 14
+
 866.0.31
 
-Art. 14
 d) Tâches
+
 1 Les tâches du bureau sont définies par la Commission.
 2 Il doit notamment :
-a) évaluer les données existantes, fournies par l’observatoire du marché
-du travail ;
+
+a) évaluer les données existantes, fournies par l’observatoire du marché du
+travail ;
 b) rassembler les informations nécessaires à la constatation des salaires
 usuels et, au besoin, formuler des propositions à la Commission ;
 c) constater les abus et les annoncer à la Commission ;
@@ -203,46 +239,62 @@ e) contrôler le respect des salaires minimaux définis ;
 f) examiner les risques d’abus ou d’infractions ;
 g) établir un rapport annuel à l’attention de la Commission.
 Art. 15
+
 Observatoire du marché du travail
-1 L’observatoire du marché du travail est à la disposition de la
-Commission, qui règle son fonctionnement et ses compétences.
+
+1 L’observatoire du marché du travail est à la disposition de la Commission,
+
+qui règle son fonctionnement et ses compétences.
 2 L’observatoire s’appuie notamment sur l’enquête suisse sur les salaires
-ainsi que son extension pour le canton de Fribourg et un système
-statistique d’évaluation des salaires usuels.
+
+ainsi que son extension pour le canton de Fribourg et un système statistique
+d’évaluation des salaires usuels.
 Art. 16
+
 Secret de fonction et protection des données
+
 Les personnes participant à l’exécution de la présente ordonnance sont
 tenues de garder le secret à l’égard de tiers sur les informations dont elles
 ont connaissance dans l’exercice de leur fonction. Elles sont également
 tenues de respecter la législation sur la protection des données.
 Art. 17
+
 Financement
+
 1 Le financement de la Commission et de son secrétariat est à la charge de
+
 l’Etat.
-2 Les partenaires sociaux parties à une convention collective de travail
+Les partenaires sociaux parties à une convention collective de travail
 (CCT) déclarée de force obligatoire par le Conseil d’Etat sont indemnisés
 par l’Etat pour les frais qu’engendre pour eux l’application de la législation
 en sus de l’exécution habituelle de la CCT.
 3 L’Etat assure les moyens financiers nécessaires à l’exécution de la
 présente ordonnance.
+2
 
 5
 
 Libre circulation des personnes, mesures d'accompagnement – O
 
+Art. 18
+
 866.0.31
 
-Art. 18
 Voies de droit
-Les décisions prises en application de la présente ordonnance sont sujettes
-à recours conformément au code de procédure et de juridiction
+
+Les décisions prises en application de la présente ordonnance sont sujettes à
+recours conformément au code de procédure et de juridiction
 administrative.
 Art. 19
+
 Infractions pénales
+
 La poursuite et le jugement des infractions prévues par le droit fédéral ont
-lieu conformément au code de procédure pénale.
+lieu conformément à la loi sur la justice.
 Art. 20
+
 Entrée en vigueur
+
 Cette ordonnance entre en vigueur avec effet rétroactif au 1er juin 2004.
 
 6
