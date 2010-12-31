@@ -3,148 +3,133 @@ jurisdiction: "AI"
 number: "822.200"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/3394/de"
+version: "2011-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/822.200/versions/1327/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1027"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-1
-
 822.200
 
-Gesetz
-über die öffentlichen Ruhetage
+Gesetz über die öffentlichen Ruhetage
+
 (Ruhetagsgesetz)
-vom 25. April 1982 1
+
+vom 25.04.1982 (Stand 01.01.2011)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
+
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
 
-I. Öffentliche Ruhetage
-Art. 1
-1
+# I. Öffentliche Ruhetage
 
-Dieses Gesetz bestimmt die öffentlichen Ruhetage und ordnet den Schutz der öffentlichen Ruhe an diesen Tagen.
+###### Art. 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz bestimmt die öffentlichen Ruhetage und ordnet den Schutz der öffentlichen Ruhe an diesen Tagen.
 
-2
+<sup>2</sup> Abweichende Bestimmungen in der eidgenössischen Gesetzgebung bleiben vorbehalten.
 
-Abweichende Bestimmungen in der eidgenössischen Gesetzgebung bleiben vorbehalten.
-Art. 2 3
-Öffentliche Ruhetage sind:
-a) die Sonntage;
-b) den Sonntagen gleichgestellte Feiertage (Neujahr, Karfreitag, Ostermontag,
-Auffahrt, Pfingstmontag, Fronleichnam, Weihnachts-Heiligtag, Stephanstag, sofern durch dessen Feier nicht drei Ruhetage aufeinander folgen);
-c) die übrigen lokalen Feiertage (Maria Himmelfahrt, Allerheiligen, Maria Empfängnis und im innern Landesteil zudem der St. Mauritiustag).
+###### Art. 2 Öffentliche Ruhetage und Feiertage
 
-Öffentliche Ruhetage und Feiertage
+<sup>1</sup> Öffentliche Ruhetage sind:
 
-Art. 3
-Hohe Feiertage sind der Karfreitag, der Oster- und der Pfingst-Heiligtag, der Eidgenössische Bettag und der Weihnachts-Heiligtag.
+- a) die Sonntage;
+- b) \* den Sonntagen gleichgestellte Feiertage (Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, Weihnachts-Heiligtag, Stephanstag, sofern durch dessen Feier nicht drei Ruhetage aufeinander folgen);
+- c) die übrigen lokalen Feiertage (Maria Himmelfahrt, Allerheiligen, Maria Empfängnis und im innern Landesteil zudem der St. Mauritiustag).
 
-Hohe Feiertage
+###### Art. 3 Hohe Feiertage
 
-Art. 4
-1
+<sup>1</sup> Hohe Feiertage sind der Karfreitag, der Oster- und der Pfingst-Heiligtag, der Eidgenössische Bettag und der Weihnachts-Heiligtag.
 
-An öffentlichen Ruhetagen sind Arbeiten, Betätigungen oder Veranstaltungen, welche durch Lärm oder auf andere Weise die dem Tag angemessene Ruhe und Würde ernstlich stören, untersagt. Zudem ist jede Störung des Gottesdienstes, namentlich durch geräuschvolle Veranstaltungen in der Nähe der Kirche verboten.
-1 Mit Revisionen vom 28. April 1996, 30. April 2000, 24 April 2005 und 30. April 2006.
-2 Ingress abgeändert durch LdsgB vom 30. April 2006.
-3 Abgeändert (lit. b) durch LdsgB vom 30. April 2006.
+###### Art. 4 Öffentliche Ruhe
 
-Öffentliche Ruhe
+<sup>1</sup> An öffentlichen Ruhetagen sind Arbeiten, Betätigungen oder Veranstaltungen, welche durch Lärm oder auf andere Weise die dem Tag angemessene Ruhe und Würde ernstlich stören, untersagt. Zudem ist jede Störung des Gottesdienstes, namentlich durch geräuschvolle Veranstaltungen in der Nähe der Kirche verboten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+<sup>2</sup> An Hohen Feiertagen sind ausserdem verboten:
 
-822.200
+- a) Schiessübungen sowie Sportveranstaltungen jeder Art;
+- b) öffentliche Veranstaltungen und Umzüge nicht religiöser Art;
+- c) Kino- und Varietevorstellungen;
+- d) öffentliche Theateraufführungen und Konzerte;
+- e) Heuen und Emden.
 
-2
+<sup>3</sup> Öffentliche Theater- und Filmvorführungen und Darbietungen von Musikvereinen, die dem Charakter des Hohen Feiertages Rechnung tragen, sowie Ausstellungen kultureller Art können vom zuständigen Bezirksrat bewilligt werden.
 
-2
+###### Art. 5 Ausnahmen
 
-An Hohen Feiertagen sind ausserdem verboten:
-a) Schiessübungen sowie Sportveranstaltungen jeder Art;
-b) öffentliche Veranstaltungen und Umzüge nicht religiöser Art;
-c) Kino- und Varietevorstellungen;
-d) öffentliche Theateraufführungen und Konzerte;
-e) Heuen und Emden.
-3
+<sup>1</sup> An öffentlichen Ruhetagen sind erlaubt:
 
-Öffentliche Theater- und Filmvorführungen und Darbietungen von Musikvereinen,
-die dem Charakter des Hohen Feiertages Rechnung tragen, sowie Ausstellungen
-kultureller Art können vom zuständigen Bezirksrat bewilligt werden.
-Art. 5 1
-Ausnahmen
+- a) die durch die täglichen Bedürfnisse bedingten Arbeiten und Verrichtungen, deren Unterlassung nicht möglich oder nicht zumutbar ist;
+- b) Hilfeleistungen und Arbeit bei Naturereignissen, Bränden, Unfällen und ähnlichen Vorkommnissen;
+- c) landwirtschaftliche Arbeiten, die für die Viehhaltung erforderlich oder von der Witterung abhängig sind;
+- d) unaufschiebbare Wartungs- und Reparaturarbeiten;
+- e) der Betrieb der öffentlichen Dienste;
+- f) der Betrieb von Gastgewerbebetrieben im Sinne des Gastgewerbegesetzes;
+- g) der Betrieb von Verkaufsgeschäften nach Massgabe der vom Grossen Rat zu diesem Gesetz zu erlassenden Ausführungsbestimmungen;
+- h) \* die Durchführung von Kilbenen.
 
-1
+<sup>2</sup> Das Justiz-, Polizei- und Militärdepartement (nachfolgend Departement genannt) kann im Einverständnis mit dem zuständigen Bezirksrat in besonderen Fällen weitergehende Ausnahmen gestatten. \*
 
-An öffentlichen Ruhetagen sind erlaubt:
-a) die durch die täglichen Bedürfnisse bedingten Arbeiten und Verrichtungen, deren Unterlassung nicht möglich oder nicht zumutbar ist;
-b) Hilfeleistungen und Arbeit bei Naturereignissen, Bränden, Unfällen und ähnlichen Vorkommnissen;
-c) landwirtschaftliche Arbeiten, die für die Viehhaltung erforderlich oder von der
-Witterung abhängig sind;
-d) unaufschiebbare Wartungs- und Reparaturarbeiten;
-e) der Betrieb der öffentlichen Dienste;
-f) der Betrieb von Gastgewerbebetrieben im Sinne des Gastgewerbegesetzes;
-g) der Betrieb von Verkaufsgeschäften nach Massgabe der vom Grossen Rat zu
-diesem Gesetz zu erlassenden Ausführungsbestimmungen;
-h) die Durchführung von Kilbenen.
-2
+<sup>3</sup> Bei der Ausführung erlaubter Arbeiten und bei Verrichtungen im Sinne von Abs. 1 und 2 dieses Artikels ist die Störung der öffentlichen Ruhe auf das unumgängliche Mindestmass zu beschränken.
 
-Das Justiz-, Polizei- und Militärdepartement (nachfolgend Departement genannt)
-kann im Einverständnis mit dem zuständigen Bezirksrat in besonderen Fällen weitergehende Ausnahmen gestatten.
-3
+# II. Vollzug, Strafbestimmungen und Gebühren
 
-Bei der Ausführung erlaubter Arbeiten und bei Verrichtungen im Sinne von Abs. 1
-und 2 dieses Artikels ist die Störung der öffentlichen Ruhe auf das unumgängliche
-Mindestmass zu beschränken.
-II. Vollzug, Strafbestimmungen und Gebühren
-Art. 6 2
-Zuständige Organe
+###### Art. 6 \* Zuständige Organe
 
-Die behördliche Kontrolle über die öffentlichen Ruhetage wird nach Massgabe dieses Gesetzes und der dazugehörenden Verordnung unter der Oberaufsicht der
-Standeskommission durch das Departement bzw. die Kantonspolizei sowie den
-zuständigen Bezirksrat ausgeübt.
+<sup>1</sup> Die behördliche Kontrolle über die öffentlichen Ruhetage wird nach Massgabe dieses Gesetzes und der dazugehörenden Verordnung unter der Oberaufsicht der Standeskommission durch das Departement bzw. die Kantonspolizei sowie den zuständigen Bezirksrat ausgeübt.
 
-1 Eingefügt (Abs. 1 lit. h) durch LdsgB vom 30. April 1989 (Inkrafttreten: 1. Januar 1990). Abgeändert
-(Abs. 2) durch LdsgB vom 30. April 2006.
-2 Abgeändert durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997) und LdsgB vom 30. April
-2006.
+###### Art. 7 \* Strafbestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-3
+<sup>1</sup> Widerhandlungen gegen die Bestimmungen dieses Gesetzes und der dazugehörenden Verordnung oder gestützt darauf erlassene Verfügungen werden mit Busse bestraft. Die Strafverfolgung erfolgt gemäss dem Einführungsgesetz zur Schweizerischen Strafprozessordnung.
 
-822.200
+###### Art. 8 \* …
 
-Art. 7 1
-Widerhandlungen gegen die Bestimmungen dieses Gesetzes und der dazugehörenden Verordnung oder gestützt darauf erlassene Verfügungen werden mit Busse
-bestraft. Die Strafverfolgung erfolgt gemäss den Bestimmungen der kantonalen
-Strafprozessordnung.
+###### Art. 9 Gebühren
 
-Strafbestimmungen
+<sup>1</sup> Für Bewilligungen können Gebühren bis Fr. 300.-- erhoben werden.
 
-Art. 8 2
-...
-Art. 9
-Für Bewilligungen können Gebühren bis Fr. 300.– erhoben werden.
+# III. Ausführungsbestimmungen und Inkrafttreten
 
-Gebühren
+###### Art. 10 Ausführungsbestimmungen
 
-III. Ausführungsbestimmungen und Inkrafttreten
-Art. 10
-Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen, insbesondere über die Öffnungszeiten der Verkaufsgeschäfte.
+<sup>1</sup> Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen, insbesondere über die Öffnungszeiten der Verkaufsgeschäfte.
 
-Ausführungsbestimmungen
+###### Art. 11 \* Inkrafttreten
 
-Art. 11 3
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
 
-1 Abgeändert durch LdsgB vom 24 April 2005 (Inkrafttreten: 1. Januar 2007).
-2 Aufgehoben durch VerwVG vom 30. April 2000.
-3 Abgeändert durch LdsgB vom 30. April 2006.
+cGS -
 
-Inkrafttreten
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.04.1982 | 25.04.1982 | Erlass | Erstfassung | - |
+| 30.04.1989 | 01.01.1990 | Art. 5 Abs. 1, h) | eingefügt | - |
+| 28.04.1996 | 01.01.1997 | Art. 6 | geändert | - |
+| 30.04.2000 | 30.04.2000 | Art. 8 | aufgehoben | - |
+| 24.04.2005 | 01.01.2007 | Art. 7 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Ingress | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 2 Abs. 1, b) | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 5 Abs. 2 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 6 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 11 | geändert | - |
+| 26.04.2009 | 01.01.2011 | Art. 7 | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.04.1982 | 25.04.1982 | Erstfassung | - |
+| Ingress | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 2 Abs. 1, b) | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 5 Abs. 1, h) | 30.04.1989 | 01.01.1990 | eingefügt | - |
+| Art. 5 Abs. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 6 | 28.04.1996 | 01.01.1997 | geändert | - |
+| Art. 6 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 7 | 24.04.2005 | 01.01.2007 | geändert | - |
+| Art. 7 | 26.04.2009 | 01.01.2011 | geändert | - |
+| Art. 8 | 30.04.2000 | 30.04.2000 | aufgehoben | - |
+| Art. 11 | 30.04.2006 | 30.04.2006 | geändert | - |
