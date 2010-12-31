@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.0"
 title: "Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/173477/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31241"
 format: "pdf"
 ---
@@ -38,15 +38,16 @@ cumulées.
 3 Les sanctions visées à l'alinéa 1, lettres a, b et d, peuvent également être infligées au prestataire qui aurait commis des infractions graves dans le cadre de son activité
 professionnelle. Dans ce cas, le prononcé de la sanction doit être préavisé favorablement par la commission consultative concernée instituée par l’article 5.
 Art. 3 Recours contre les décisions de l'adjudicateur (1)
-1 Le Tribunal administratif est l’autorité judiciaire compétente au sens de l’article 15 de l’accord intercantonal pour statuer sur recours contre les décisions de l’adjudicateur.
+1 La chambre administrative de la Cour de justice (3) est l’autorité judiciaire compétente au sens de l’article 15 de l’accord intercantonal pour statuer sur recours contre les décisions de
+l’adjudicateur.
 2 (1)
 3 Une fois le caractère illicite de la décision constaté, le recourant peut demander devant l'autorité compétente la réparation de son dommage, limité aux dépenses qu'il a subies en
-relation avec les procédures de soumission et de recours. Le cas échéant, le Tribunal administratif donne un délai au recourant permettant à celui-ci de quantifier et de motiver sa
-prétention.(2)
+relation avec les procédures de soumission et de recours. Le cas échéant, la chambre administrative de la Cour de justice (3) donne un délai au recourant permettant à celui-ci de
+quantifier et de motiver sa prétention. (2)
 4 Sauf disposition contraire contenue dans l’accord intercantonal, la procédure est réglée par la loi sur la procédure administrative.
 Art. 3A (1) Recours contre les sanctions
-Les recours au Tribunal administratif contre les sanctions prévues à l'article 2, alinéa 1, lettres c et d, sont régis par la loi sur la procédure administrative, du 12 septembre 1985,
-notamment en ce qui concerne l'effet suspensif et le délai de recours.
+Les recours à la chambre administrative de la Cour de justice (3) contre les sanctions prévues à l'article 2, alinéa 1, lettres c et d, sont régis par la loi sur la procédure administrative, du
+12 septembre 1985, notamment en ce qui concerne l'effet suspensif et le délai de recours.
 Art. 4 (1) Dispositions d’exécution
 Le Conseil d'Etat édicte les dispositions d'exécution de l'accord intercantonal.
 Art. 5 Commissions
@@ -80,10 +81,13 @@ Entrée en vigueur
 
 30.11.2006
 18.09.2008
+01.01.2011
 
 01.01.2008
 01.01.2009
+01.01.2011
 
 Modifications :
 1. n. : 1/2, 3A; n.t. : 2, 3 (note), 4, 7; a. : 3/2
 2. n.t. : 3/3
+3. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/3, 3A)
