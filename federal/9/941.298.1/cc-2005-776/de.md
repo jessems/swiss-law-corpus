@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/776"
 title: "Verordnung vom 23. November 2005 über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung, EichGebV)"
 short: "EichGebV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20060101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.298.1
 Verordnung
 über die Eich- und Kontrollgebühren im Messwesen
-(Eichgebührenverordnung)
-vom 23. November 2005 (Stand am 20. Dezember 2005)
+(Eichgebührenverordnung, EichGebV1)
+vom 23. November 2005 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 20 des Bundesgesetzes vom 9. Juni 19771 über das Messwesen,
+gestützt auf Artikel 20 des Bundesgesetzes vom 9. Juni 19772 über das Messwesen,
 verordnet:
 Art. 1
 
@@ -26,7 +26,7 @@ Gegenstand
 1 Diese
 
 Verordnung regelt die Gebühren, welche die kantonalen Fachstellen im
-Messwesen (Eichämter) und die nach der Eichstellenverordnung vom 25. Juni 19802
+Messwesen (Eichämter) und die nach der Eichstellenverordnung vom 25. Juni 19803
 ermächtigten Eichstellen erheben:
 a.
 
@@ -37,10 +37,11 @@ b.
 für Kontrollen, die ergeben, dass bei Fertigpackungen und im Offenverkauf
 gegen Vorschriften verstossen wird.
 
-2 Wird die Eichung vom Bundesamt für Metrologie und Akkreditierung (Bundesamt)
+2 Wird
 
-durchgeführt, so berechnen sich die Gebühren nach der Verordnung vom
-6. November 20023 über die Gebühren des Bundesamtes für Metrologie und Akkreditierung.
+die Eichung vom Bundesamt für Metrologie (METAS) durchgeführt, so
+berechnen sich die Gebühren nach der Verordnung vom 5. Juli 2006 4 über die
+Gebühren des Bundesamtes für Metrologie.5
 Art. 2
 
 Gebührenpflicht
@@ -63,16 +64,22 @@ Messmitteln bei Verstössen gegen die Vorschriften;
 d.
 
 bei Verstössen nach Artikel 30 der Deklarationsverordnung vom 8. Juni
-1998 4 für präventive Kontrollen oder die nachträgliche Kontrolle (Marktüberwachung) von Fertigpackungen sowie für die Überwachung des Offenverkaufs.
+1998 6 für präventive Kontrollen oder die nachträgliche Kontrolle (Marktüberwachung) von Fertigpackungen sowie für die Überwachung des Offenverkaufs.
 
 AS 2005 5655
 1
-SR 941.20
+Abkürzung eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011
+(AS 2009 4787).
 2
-SR 941.293
+SR 941.20
 3
-SR 941.298.2
+[AS 1980 932, 1983 1055 Art. 4 Bst. f, 1997 2761. AS 2006 1643 Art. 13]. Siehe heute: die
+V vom 15. Febr. 2006 (SR 941.293).
 4
+SR 941.298.2
+5
+Fassung gemäss Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4787).
+6
 SR 941.281
 
 1
@@ -101,6 +108,13 @@ Festlegung der Gebühren
 3 Ist das Messmittel nicht im Anhang aufgeführt, so wird eine Gebühr nach Zeitauf-
 
 wand erhoben.
+Art. 3a7
+
+Anpassung an die Teuerung
+
+Das Eidgenössische Justiz- und Polizeidepartement kann die Stunden- und die
+Gebührenansätze jeweils auf den nächstfolgenden Jahresanfang an die Erhöhung des
+Landesindexes der Konsumentenpreise anpassen, sofern die Erhöhung seit Inkrafttreten dieser Verordnung oder seit der letzten Anpassung 5 Prozent oder mehr beträgt.
 Art. 4
 
 Gebührenreduktion bei grösseren Stückzahlen
@@ -123,8 +137,7 @@ ausserhalb der ortsüblichen Arbeitszeit durchgeführt werden, kann ein Überzei
 
 a.
 
-25 Prozent der Gebühr für Arbeiten, die von 6 Uhr bis zum ortsüblichen
-Arbeitsbeginn und vom ortsüblichen Arbeitsschluss bis 20 Uhr ausgeführt
+25 Prozent der Gebühr für Arbeiten, die von 6 Uhr bis zum ortsüblichen Arbeitsbeginn und vom ortsüblichen Arbeitsschluss bis 20 Uhr ausgeführt
 werden;
 
 b.
@@ -134,7 +147,17 @@ b.
 
 3 Er wird gesondert ausgewiesen.
 
+7
+
+2
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4787).
+
+Eichgebührenverordnung
+
 Art. 6
+
+941.298.1
 
 Auslagen
 
@@ -144,8 +167,6 @@ sind ein zusätzlicher Bestandteil der Gebühr und werden gesondert
 ausgewiesen.
 
 2 Als Auslagen gelten die Kosten für:
-
-2
 
 a.
 
@@ -158,10 +179,6 @@ die Reise und die Reisezeit;
 c.
 
 die Wartezeit, soweit diese von der gebührenpflichtigen Person zu verantworten ist;
-
-Eichgebührenverordnung
-
-941.298.1
 
 d.
 
@@ -210,23 +227,33 @@ Gründe vorliegen, so können eine Gebühr nach Zeitaufwand, gegebenenfalls ein
 Überzeitzuschlag und Auslagen verrechnet werden.
 Art. 8
 
-Abgeltungen für Kantone und Bundesamt
+Abgeltungen für Kantone und METAS
 
 1 Die Eichämter liefern von den erhobenen Gebühren folgende Anteile ab:
 
 a.
 
-5 Prozent an den Kanton für die Amortisation der vom Bundesamt vorgeschriebenen Ausrüstung und weiterer für die Arbeit benötigter Mittel, insbesondere der EDV-Ausrüstung;
+5 Prozent an den Kanton für die Amortisation der vom METAS vorgeschriebenen Ausrüstung und weiterer für die Arbeit benötigter Mittel, insbesondere der EDV-Ausrüstung;
 
 b.
 
-5 Prozent an das Bundesamt als Abgeltung für die Leistungen, die dieses zu
-Gunsten der von den Eichämtern weiterverrechenbaren Tätigkeiten erbringt.
+5 Prozent an METAS als Abgeltung für die Leistungen, die dieses zu Gunsten
+der von den Eichämtern weiterverrechenbaren Tätigkeiten erbringt.
 
-2 Die Eichstellen liefern dem Bundesamt die im Anhang festgelegten Anteile der von
+3
 
-ihnen erhobenen Eichgebühren ab zur Abgeltung der Leistungen, die das Bundesamt
-für ihre ordentliche Betreuung erbringt.
+941.298.1
+
+Handel
+
+2 Die Eichstellen liefern METAS die im Anhang festgelegten Anteile der von ihnen
+
+erhobenen Eichgebühren ab zur Abgeltung der Leistungen, die METAS für ihre
+ordentliche Betreuung erbringt.
+3 Die Eichämter und Eichstellen legen METAS Rechenschaft ab über die nach dieser
+
+Verordnung erhobenen Gebühren. METAS kann die Recht- und Ordnungsmässigkeit
+der Gebührenerhebung überprüfen oder von Dritten überprüfen lassen sowie Weisungen über die Gebührenablieferung erlassen.8
 Art. 9
 
 Vorschuss
@@ -234,13 +261,7 @@ Vorschuss
 Die Vollzugsorgane können von der gebührenpflichtigen Person in begründeten
 Fällen, insbesondere bei Wohnsitz im Ausland oder bei Zahlungsrückständen, einen
 angemessenen Vorschuss verlangen.
-
-3
-
-941.298.1
 Art. 10
-
-Handel
 
 Rechnungsstellung und Gebührenverfügung
 
@@ -271,14 +292,27 @@ Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Eichgebühren-Verordnung vom 30. Oktober 19855 wird aufgehoben.
+Die Eichgebühren-Verordnung vom 30. Oktober 19859 wird aufgehoben.
 Art. 14
 
 Übergangsbestimmung
 
 Für Eichungen und Kontrollen, die beim Inkrafttreten dieser Verordnung noch nicht
 abgeschlossen sind, gelten die Gebühren nach bisherigem Recht.
+
+8
+9
+
+4
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4787).
+[AS 1985 1740, 1993 134, 1999 133, 2003 3531]
+
+Eichgebührenverordnung
+
 Art. 15
+
+941.298.1
 
 Inkrafttreten
 
@@ -286,15 +320,11 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 5
 
-4
-
-[AS 1985 1740, 1993 134, 1999 133, 2003 3531]
-
 941.298.1
 
-Eichgebührenverordnung
+Handel
 
-Anhang
+Anhang10
 (Art. 3, 4 und 8)
 
 Eich- und Kontrollgebühren
@@ -304,16 +334,18 @@ Stundenansatz
 
 1
 
-Der Stundenansatz für die Gebühren, die nach Zeitaufwand berechnet werden, beträgt 112 Franken.
+Der Stundenansatz für die Gebühren, die nach Zeitaufwand berechnet werden, beträgt 123 Franken.
 
 2
 
 Für die Berechnung des Zeitaufwandes wird die Arbeitszeit auf Viertelstunden aufgerundet.
 
 B
-1
 
 Gebühren für die einzelnen Messmittel
+
+1
+
 Längenmasse
 je Stück Fr.
 
@@ -324,20 +356,20 @@ Massstäbe
 bis 1 m
 über 1 m
 
-7.—
-10.50
+7.70
+11.60
 
 1.2
 
 Messkluppen
 
-25.50
+28.10
 
 1.3
 
 Elektronische Messkluppen mit Rechner
 
-32.50
+35.80
 
 1.4
 
@@ -349,9 +381,6 @@ ab 21 Stück
 
 2
 
-10 Prozent
-15 Prozent
-
 Fässer und Tanks
 
 2.1
@@ -362,15 +391,17 @@ Holzfässer
 
 Fässer aus anderen Materialien und Tanks
 
-nach Zeitaufwand
-
 2.2.1
 
 Grundgebühr
 
 2.2.2
 
-Zusätzliche Eichgebühr:
+Zusätzliche Eichgebühr
+
+10 Prozent
+15 Prozent
+nach Zeitaufwand
 
 je Auftrag
 
@@ -379,53 +410,60 @@ Inhaltskategorie in dm3
 über
 über
 über
-über
-über
-über
-über
 
-50
-100
-200
-300
-400
-500
-600
+10
+
+6
 
 bis
-bis
-bis
-bis
-bis
-bis
-bis
-bis
+50 bis
+100 bis
+200 bis
 
-Fr. 86.––
+Fr. 94.60
 je Stück Fr.
 
 50
 100
 200
 300
+
+Fassung gemäss Ziff. II der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011
+(AS 2009 4787).
+
+9.90
+13.––
+17.30
+21.60
+
+941.298.1
+
+Eichgebührenverordnung
+
+über
+über
+über
+über
+
+300
+400
+500
+600
+
+bis
+bis
+bis
+bis
+
 400
 500
 600
 700
 
-9.––
-11.80
-15.70
-19.60
-23.50
-27.40
-31.40
-35.30
-5
-
-941.298.1
-
-Handel
+25.90
+30.10
+34.50
+38.80
 
 Inhaltskategorie in dm3
 
@@ -436,46 +474,48 @@ je Stück Fr.
 über 900 bis 1000
 für jeden weiteren angefangenen oder ganzen Kubikmeter
 
-39.20
 43.10
-47.––
-36.80
+47.40
+51.70
+40.50
 
 2.2.3
 
 Eichungen in Betrieben
 Für Eichungen in Betrieben (Brauereien, Mostereien usw.) mit zweckdienlichen Einrichtungen und bei Beanspruchung von Hilfskräften aus dem
-Betrieb werden die Gebühren nach den Ziffern 2.2.1 und 2.2.2, dem geringeren Aufwand des Eichmeisters entsprechend, bis zu 50 Prozent reduziert.
+Betrieb werden die Gebühren nach den Ziffern 2.2.1 und 2.2.2, dem
+geringeren Aufwand des Eichmeisters oder der Eichmeisterin entsprechend,
+bis zu 50 Prozent reduziert.
 
 3
 
 Messanlagen für Flüssigkeiten
+Die Eichgebühren betragen für:
 
 3.1
 3.1.1
+
+3.1.2
+
+3.2
+3.2.1
 
 Kolbenmesspumpen
 Kolbenmesspumpen zur Abgabe von Mengen, die
 einem ganzen oder einem Teil des Kolbenhubes
 entsprechen
-je Pumpe Fr. 26.—
+je Pumpe Fr. 28.60
 Zuschlag
-je Unterteilung Fr. 3.—
+je Unterteilung Fr. 3.30
 Kolbenmesspumpen für Öl-Benzingemische, mit oder ohne Vorauszahlungseinrichtung:
 – Eichung ohne Prüfung des Mischverhältnisses
-je Kolben Fr. 30.––
+je Kolben Fr. 33.––
 – Eichung mit Prüfung des Mischverhältnisses
 nach Zeitaufwand
 Volumen- und Massezähler
 Messanlagen für die Befüllung von Tank- oder Kesselwagen, inklusive Zusatzeinrichtungen (ohne Milch)
 nach Zeitaufwand
 
-Die Eichgebühren betragen für:
-
-3.1.2
-
-3.2
-3.2.1
 3.2.2
 
 Zapfsäulen (ausser Flüssiggas und Erdgas)
@@ -486,41 +526,44 @@ Messanlagen auf Tankwagen (ohne Milch)
 
 je Zähler
 
-Fr. 62.—
+Fr. 68.20
 
-3.2.3.1 Messanlagen für Erdölprodukte, für jedes geprüfte Produkt:
-Förderung mit Pumpe oder durch Schwerkraft
+3.2.3.1 Messanlagen für Erdölprodukte, für jedes geprüfte Produkt
+Förderung mit Pumpe oder durch Schwerkraft:
 – bis 1000 L/min
-je Zähler Fr. 133.—
+je Zähler Fr. 146.30
 – über 1000 L/min
-je Zähler Fr. 175.—
+je Zähler Fr. 192.50
 Messanlagen für die Versorgung von Flugzeugen
 nach Zeitaufwand
 Zuschlag für Mengenumwerter
 mit Temperaturfühler
 je geprüftes Produkt
-Fr. 18.––
+Fr. 19.80
 3.2.3.2 Messanlagen für andere Flüssigkeiten (ohne Milch)
-3.2.4
-Milchmessanlagen
 
 nach Zeitaufwand
+
+7
+
+941.298.1
+
+3.2.4
+
+Handel
+
+Milchmessanlagen
 
 3.2.4.1 Messanlagen auf Tankwagen, auf Fahrgestellen oder in Käsereien
 (Kompaktanlagen):
 – nur für Abgabe oder Annahme
-je Zähler Fr. 168.—
+je Zähler Fr. 184.80
 – für Abgabe und Annahme
-je Zähler Fr. 224.—
+je Zähler Fr. 246.40
 3.2.4.2 Stationäre Messanlagen für die Befüllung oder
 Entleerung von Transportzisternen
-6
 
 nach Zeitaufwand
-
-941.298.1
-
-Eichgebührenverordnung
 
 3.2.4.3 Zuschlag für Abdruck- oder Speichereinrichtungen
 der Messergebnisse
@@ -553,28 +596,28 @@ Anlagen für Vorauszahlung
 Banknotenautomaten
 Zuschlag
 
+Fr. 30.80
+Fr. 4.10
+
 nach Zeitaufwand
 
 je Automat
 je angeschlossener Zähler
 
+Fr. 30.80
+Fr. 12.30
+
 Anlagen für zeitversetzte Zahlung (Kreditkarten)
 bei Ersteichung
+je Automat
 bei Nacheichung
-
-Fr. 28.—
-Fr. 3.70
-
 je Automat
-je Automat
+
+Fr. 77.—
+Fr. 38.50
 
 Mengenumwerter mit Temperaturfühler und eventuell
 Dichteaufnehmer; Prüfung unter Laborbedingungen
-
-Fr. 28.—
-Fr. 11.20
-Fr. 70.—
-Fr. 35.—
 
 nach Zeitaufwand
 
@@ -594,12 +637,12 @@ bis 500 g
 20 kg
 50 kg
 
-3.60
-4.20
-6.—
-9.—
-12.—
-18.—
+4.—
+4.60
+6.60
+9.90
+13.20
+19.80
 
 4.2
 
@@ -611,11 +654,11 @@ bis 500 g
 10 kg
 20 kg
 
-7.––
-8.—
-12.—
-18.—
-24.—
+7.70
+8.80
+13.20
+19.80
+26.40
 
 4.3
 
@@ -625,40 +668,43 @@ Gewichtstücke der Klasse F1
 2 kg bis 10 kg
 20 kg
 
-13.—
-24.—
-37.—
+14.30
+26.40
+40.70
 
 4.4
 
 Gewichtstücke der Klasse E2
 
+1 mg bis 1 kg
+2 kg bis 20 kg
+
+27.50
+79.20
+
+8
+
+941.298.1
+
+Eichgebührenverordnung
+
 4.5
+
+Für kleine Justierarbeiten an Gewichtstücken wie die Berichtigung durch die
+Entnahme oder das Hinzufügen von Justiermaterial darf auf den
+Gebühren nach den Ziffern 4.1–4.3 ein Zuschlag bis 80 Prozent erhoben
+werden.
 
 4.6
 
-1 mg bis 1 kg
-25.—
-2 kg bis 20 kg
-72.—
-Für kleine Justierarbeiten an Gewichtstücken wie die Berichtigung durch die
-Entnahme oder das Hinzufügen von Justiermaterial darf auf den Gebühren
-nach den Ziffern 4.1–4.3 ein Zuschlag bis 80 Prozent erhoben werden.
 Grössere Arbeiten wie Reinigen von Gewichtstücken oder Eingiessen von
 Blei sind in den Gebühren nach den Ziffern 4.1–4.4 nicht inbegriffen und
 werden nach Zeit- und Materialaufwand als Auslagen getrennt verrechnet.
 
-7
-
-941.298.1
-
-Handel
-
 4.7
 
 Bei der Eichung von Gewichtstücken Klasse F1 und E2 durch Eichstellen
-beträgt der Gebührenanteil für das Bundesamt 10 Prozent der verrechneten
-Eichgebühren, jedoch höchstens 2.50 Franken pro Gewichtstück.
+beträgt der Gebührenanteil für METAS 10 Prozent der verrechneten Eichgebühren, jedoch höchstens 2.80 Franken pro Gewichtstück.
 
 5
 
@@ -726,25 +772,25 @@ bis
 50 000 kg
 100 000 kg
 
-22.50
-28.50
-35.50
-43.—
-52.—
-66.50
-81.—
-99.—
-128.—
-140.—
-176.—
-209.—
-260.—
-440.—
+24.80
+31.40
+39.10
+47.30
+57.20
+73.20
+89.10
+108.90
+140.80
+154.—
+193.60
+229.90
+286.—
+484.—
 
 5.1.2
 
-Waagen mit besonderem Lastträger, der bei der Eichung mit einer speziellen
-Vorrichtung versehen werden muss
+Waagen mit besonderem Lastträger, der bei der Eichung mit einer
+speziellen Vorrichtung versehen werden muss
 (z.B. Hochbahn-, Behälterwaagen)
 Grundgebühr plus 50 %
 
@@ -775,7 +821,7 @@ Grundgebühr plus 20 %
 Zuschlag für Abdruck- oder Speichereinrichtungen der Messergebnisse
 
 10 % der Grundgebühr,
-jedoch höchstens 15.—
+jedoch höchstens Fr. 16.50
 
 5.1.8
 
@@ -783,35 +829,36 @@ Preisauszeichnungswaagen
 statisches Wägen
 dynamisches Wägen
 
-5.2
-
-8
-
-Selbsttätige Waagen
+Grundgebühr plus Fr. 66.—
+nach Zeitaufwand
 
 Grundgebühr plus 10 %
 
-Grundgebühr plus Fr. 60.—
-nach Zeitaufwand
-nach Zeitaufwand
+9
 
 941.298.1
 
-Eichgebührenverordnung
+Handel
+
+5.2
+
+Selbsttätige Waagen
 
 6
 
 Abgasmessgeräte für Verbrennungsmotoren
+
+nach Zeitaufwand
+
 Die Eichgebühren betragen ohne Kosten für Kalibrier- und Referenzgase
 und zugemietete Spezialmessgeräte für:
-
 6.1
 
 Messgeräte für Gasgemischanteile
 
 je Gerät
 
-Fr. 140.—
+Fr. 154.—
 
 6.2
 
@@ -819,7 +866,7 @@ Messgeräte für Dieselrauch
 
 je Gerät
 
-Fr. 150.—
+Fr. 165.—
 
 6.3
 
@@ -827,7 +874,7 @@ Kombinierte Geräte
 
 je Gerät
 
-Fr. 280.—
+Fr. 308.—
 
 7
 
@@ -835,12 +882,10 @@ Gasmengenmessgeräte
 Die Eichgebühren betragen für:
 
 7.1
-
-Zähler
-
 7.1.1
 
-Gaszähler mit verformbaren Trennwänden:
+Zähler
+Gaszähler mit verformbaren Trennwänden
 Nenndurchfluss in m3/h
 
 bis
@@ -868,79 +913,47 @@ bis
 
 je Stück Fr.
 
-Davon Anteil für
-das Bundesamt Fr.
+20.—
+25.30
+33.20
+37.30
+46.60
+93.20
+146.40
+226.30
+332.80
+425.70
 
-18.20
-23.—
-30.20
-33.90
-42.40
-84.70
-133.10
-205.70
-302.50
-387.––
-
-5.40
-6.90
-9.10
-10.20
-12.70
-25.40
-39.90
-61.70
-90.80
-116.10
+Übrige Gaszähler
+Nenndurchfluss in m3/h
 
 je Stück Fr.
 
-Davon Anteil für
-das Bundesamt Fr.
-
-424.—
-448.—
-508.—
-605.—
-1090.—
-1330.—
-1575.—
-
-127.—
-134.50
-152.50
-181.50
-327.—
-399.—
-472.50
-
-Übrige Gaszähler:
-Nenndurchfluss in m3/h
-
-über
-über
-über
-über
-über
-über
-
 bis
 100
+466.40
+über
 100 bis
 250
+492.80
+über
 250 bis
 400
+558.80
+über
 400 bis 1000
-1000 bis 2500
-2500 bis 4000
-4000 bis 10000
-
+665.50
+über 1000 bis 2500
+1199.—
+über 2500 bis 4000
+1463.—
+über 4000 bis 10000
+1732.50
 Die Gebühren für die Eichung unter Hochdruck werden nach Zeitaufwand
-erhoben. Die Gebührenanteile für das Bundesamt sind, in Abhängigkeit des
-Nenndurchflusses, dieselben wie in der oben stehenden Tabelle.
+erhoben.
 7.2
 
-7.3
+10
 
 Mengenumwerter, einschliesslich Messteil
 für den Zustand des Gases
@@ -948,36 +961,43 @@ Ersteichung mit vorangehender Messung
 Nacheichung am Einsatzort
 Nachprüfung von p-, t- und k-Faktor an
 elektronischen Mengenumwertern
-Hochdruck-Erdgaszapfsäulen
 
 je Stück Fr.
 
-Davon Anteil für
-das Bundesamt Fr.
-
-666.—
-266.—
-
-133.—
-53.—
-
-200.—
-
-40.—
-nach Zeitaufwand
-9
+732.60
+292.60
+220.—
 
 941.298.1
 
+Eichgebührenverordnung
+
+7.3
+
+Hochdruck-Erdgaszapfsäulen
+
+7.4
+
+Gebührenanteile für METAS
+
+nach Zeitaufwand
+
+7.4.1
+7.4.2
+
+Messgeräte nach Ziffer 7.1
+Messgeräte nach Ziffer 7.2
+
 8
 
-Handel
-
 Messgeräte für elektrische Energie und Leistung
-Die Höhe der durch die Eichstellen erhobenen Gebühr für die Erst- oder
-Nacheichung hängt von der Anzahl der zu prüfenden Funktionen ab und
-setzt sich aus Grundgebühr, Zuschlägen und Abzügen zusammen.
 
+30 % der Eichgebühr
+20 % der Eichgebühr
+
+Die Höhe der durch die Eichstellen erhobenen Gebühr für die Erst- oder
+Nacheichung hängt von der Anzahl der zu prüfenden Funktionen ab und setzt
+sich aus Grundgebühr, Zuschlägen und Abzügen zusammen.
 8.1
 
 Zähler
@@ -992,7 +1012,7 @@ Zuschläge für alle Zählerarten
 Folgende Zuschläge in Prozent der Grundgebühr nach Ziffer 8.1.1 sind zu
 kumulieren und gesamthaft der Grundgebühr zuzuschlagen:
 
-je Stück Fr. 41.—
+je Stück Fr. 45.10
 
 Zuschlag in % bei n Messsystemen
 n=1
@@ -1083,16 +1103,15 @@ Berechnung der totalen Gebühr für einen Auftrag
 Die totale Gebühr für alle Zähler gleicher Bauart und gleicher Nenndaten des
 gleichen Auftrags setzt sich zusammen aus der Sockelgebühr plus dem
 Produkt aus Stückzahl mal Stückgebühr.
+
+11
+
+941.298.1
+
+Handel
+
 Bei der Prüfung
 von total
-
-1 bis 2 Stück
-3 bis 10 Stück
-11 bis 20 Stück
-21 bis 40 Stück
-über 40 Stück
-
-10
 
 Sockelgebühr in % der kumulierten
 Gebühr nach den Ziffern 8.1.1–8.1.3
@@ -1112,10 +1131,11 @@ Gebühr nach den Ziffern 8.1.1–8.1.3
 60 %
 55 %
 
-941.298.1
-
-Eichgebührenverordnung
-
+1 bis 2 Stück
+3 bis 10 Stück
+11 bis 20 Stück
+21 bis 40 Stück
+über 40 Stück
 8.2
 
 Wandler
@@ -1149,15 +1169,14 @@ bis
 300 kV bis
 420 kV
 
-Maximale Betriebsspannung
-
-bis
-1,2 kV bis
-36 kV bis
-72,5 kV bis
-170 kV bis
-300 kV bis
+1,2 kV
+36 kV
+72,5 kV
+170 kV
+300 kV
 420 kV
+
+je Stück Fr. 89.10
 
 mit Prüfeinrichtungen
 der Eichstelle
@@ -1180,29 +1199,26 @@ des Kunden
 700 %
 nach Zeitaufwand
 
-1,2 kV
-36 kV
-72,5 kV
-170 kV
-300 kV
-420 kV
-
 8.2.2.2 Übersetzungsmessung
-
-über
-über
-über
-über
-über
-über
-
-je Stück Fr. 81.—
-
-Strom und Spannungswandler, nur Spannungswandler,
+Strom und Spannungswandler,
 für die erste Messwicklung
-für jede weitere
-Messwicklung
-zusätzlich
+
+Maximale Betriebsspannung
+
+über
+über
+über
+über
+über
+über
+
+bis
+1,2 kV bis
+36 kV bis
+72,5 kV bis
+170 kV bis
+300 kV bis
+420 kV
 
 1,2 kV
 36 kV
@@ -1210,9 +1226,6 @@ zusätzlich
 170 kV
 300 kV
 420 kV
-
-Zusätzlich für Stromwandler
-Nennstrom
 
 0%
 60 %
@@ -1221,6 +1234,25 @@ Nennstrom
 500 %
 670 %
 
+Zusätzlich für Stromwandler
+Nennstrom
+
+bis 800 A
+über 800 A bis 2000 A
+über 2000 A bis 5000 A
+über 5000 A
+
+12
+
+für den ersten Kern
+
+0%
+70 %
+250 %
+
+nur Spannungswandler,
+für jede weitere Messwicklung zusätzlich
+
 20 %
 30 %
 55 %
@@ -1228,25 +1260,18 @@ Nennstrom
 120 %
 155 %
 nach Zeitaufwand
-
-für den ersten Kern
-
 für jeden weiteren
 Kern zusätzlich
-
-0%
-70 %
-250 %
 
 20 %
 35 %
 70 %
 nach Zeitaufwand
 
-bis 800 A
-über 800 A bis 2000 A
-über 2000 A bis 5000 A
-über 5000 A
+941.298.1
+
+Eichgebührenverordnung
+
 8.2.3
 
 Berechnung der totalen Gebühr für einen Auftrag
@@ -1256,14 +1281,14 @@ Produkt aus Stückzahl mal Stückgebühr.
 Bei der Prüfung von
 total
 
+Sockelgebühr in % der kumulierten
+Stückgebühr in % der kumulierten
+Gebühr nach den Ziffern 8.2.1–8.2.2.2. Gebühr nach den Ziffern 8.2.1–8.2.2.2
+
 1 bis 3 Stück
 4 bis 9 Stück
 10 bis 18 Stück
 über 18 Stück
-
-Sockelgebühr in % der kumulierten
-Stückgebühr in % der kumulierten
-Gebühr nach den Ziffern 8.2.1–8.2.2.2. Gebühr nach den Ziffern 8.2.1–8.2.2.2
 
 0%
 50 %
@@ -1274,11 +1299,6 @@ Gebühr nach den Ziffern 8.2.1–8.2.2.2. Gebühr nach den Ziffern 8.2.1–8.2.2
 85 %
 70 %
 50 %
-11
-
-941.298.1
-
-Handel
 
 8.3
 
@@ -1324,7 +1344,7 @@ Grundgebühr nach Ziffer 8.1.1
 
 8.4
 
-Gebührenanteile für das Bundesamt
+Gebührenanteile für METAS
 
 8.4.1
 
@@ -1349,74 +1369,56 @@ Bei jeder Stichprobenprüfung eines Loses ist für jeden im Los enthaltenen
 Zähler, unabhängig vom Resultat der Prüfung, ein Anteil von 4 Prozent der
 Grundgebühr nach Ziffer 8.1.1 zu entrichten.
 Solange Zähler dem statistischen Prüfverfahren unterstellt bleiben, sind für
-die Nacheichung dieser Zähler keine weiteren Anteile an das Bundesamt
+die Nacheichung dieser Zähler keine weiteren Anteile an METAS
 abzuliefern.
 
+13
+
+941.298.1
+
 9
+
+Handel
 
 Messgeräte für thermische Energie
 Die Gebühren der Eichstellen betragen für:
 
 9.1
 
+je Stück Fr.
 Durchflusssensoren mit Nenndurchfluss
 bis
 6 m3/h
+93.50
 über 6 m3/h bis
 15 m3/h
+133.10
 über 15 m3/h bis 100 m3/h
+181.50
 über 100 m3/h
-
-je Stück Fr.
-
-Davon Anteil für
-das Bundesamt Fr.
-
-85.—
-121.—
-165.—
 nach Zeitaufwand
-
-12.70
-18.10
-24.70
-30.—
 
 Mengenrabatt für Messgeräte mit gleichem Nenndurchfluss bis 6 m3/h aus
 demselben Auftrag, gleichem Anschluss und gleicher Einbaulage
 6 bis 10 Stück
-11 bis 19 Stück
-ab 20 Stück
-12
-
 8%
+11 bis 19 Stück
 17 %
+ab 20 Stück
 26 %
-
-941.298.1
-
-Eichgebührenverordnung
+je Stück Fr.
 
 9.2
 
-je Stück Fr.
-
-Davon Anteil für
-das Bundesamt Fr.
-
 Wärme- und Kälterechner
 
-91.—
-
-13.60
-
-100.—
-
-15.—
+100.10
 
 9.3
 
 Temperaturfühler, je Paar
+
+110.—
 
 9.4
 
@@ -1424,51 +1426,43 @@ Die Gebühr für ein vollständiges Messgerät für thermische Energie entsprich
 
 9.5
 
-Warmwasserzähler mit Nenndurchfluss
-
 je Stück Fr.
-
+Warmwasserzähler mit Nenndurchfluss
 bis
 2 m3/h
-69.70
+76.70
 über 2 m3/h bis
 6 m3/h
-84.20
-15 m3/h
-113.30
+92.60
 über 6 m3/h bis
+15 m3/h
+124.60
 über 15 m3/h bis 100 m3/h
-142.30
+156.50
 über 100 m3/h
 nach Zeitaufwand
 Der Mengenrabatt richtet sich nach Ziffer 9.1.
+
 9.6
 
 Wärmezähler für überhitzten Dampf
-Davon Anteil an das Bundesamt
+
+9.7
+
+Gebührenanteile der Messgeräte nach Ziffer 9 für
+METAS
 
 10
 
 Strahlenschutzmessgeräte
 
-Davon Anteil für
-das Bundesamt Fr.
-
-10.50
-12.60
-17.—
-21.30
-24.—
-
 nach Zeitaufwand
-Fr. 60.—
+15 % der Eichgebühr
 
 Die Eichgebühren betragen für:
 10.1
 
-10.2
-
-10.3
+14
 
 Messgeräte zur Überprüfung
 röntgendiagnostischer Einrichtungen
@@ -1483,6 +1477,29 @@ Expositionszeitmesser
 Sensitometer
 Densitometer
 Photometer, Luxmeter
+
+je Stück Fr.
+
+616.—
+275.—
+242.—
+374.—
+242.—
+220.—
+154.—
+154.—
+231.—
+165.—
+93.50
+
+941.298.1
+
+Eichgebührenverordnung
+
+10.2
+
+10.3
+
 Strahlenschutzmessgeräte für externe Strahlung
 Geräte mit bis zu 10 Messpunkten
 Prüfungen komplexer Einrichtungen wie Geräten
@@ -1491,101 +1508,67 @@ oder für mehrere Strahlenqualitäten, mit elektronische Einrichtungen oder mit 
 Oberflächenkontaminationsmessgeräte
 Tragbare Geräte, Bodenmonitore, Hand- und
 Fussmonitore für bis zu 4 Nuklide
-
-Davon Anteil für
-je Stück Fr. das Bundesamt Fr.
-
-560.—
-250.—
-220.—
-340.—
-220.—
-200.—
-140.—
-140.—
-210.—
-150.—
-85.—
-
-55.—
-25.—
-20.—
-35.—
-20.—
-20.—
-14.—
-14.—
-20.—
-15.—
-9.—
-
-150.—
-
-15.—
-
-300.—
-
-30.—
-
-150.—
-
-15.—
-
-13
-
-941.298.1
-
-Handel
-
 Geräte mit höheren Anforderungen
 (Hand- und Fussmonitore für mehr als 4 Nuklide,
 Wäschemonitore, Ganzkörpermonitore)
+
+165.—
+
+330.—
+
+165.—
+330.—
+
 10.4
-
-10.5
-
-je Stück Fr
-
-Davon Anteil für
-das Bundesamt Fr
-
-300.—
-
-30.—
 
 Elektronische Radongasmessgeräte
 nur ein Messpunkt während der jährlichen
 Vergleichsmessung der Eichstelle
-300.—
+330.—
 Eichung in allen anderen Fällen
 nach Zeitaufwand
+
+10.5
+
 Aktivitätsmessgeräte
-.
 (Prinzip Schachtionisationskammer)
-Eichung für Gamma-Strahler, Kontrollmessungen
+
+10.5.1 Eichung für Gamma-Strahler, Kontrollmessungen
 in bis zu fünf Nuklideinstellungen
-1070.—
-Eichung für Gamma- und Beta-Strahler, Kontrollmessungen in bis zu fünf Nuklideinstellungen
-1220.—
-Kontrollmessung pro weitere Nuklideinstellung
-20.—
-Vergleichsmessung Typ A mit Tc-99m
-450.—
-Vergleichsmessung Typ A mit I-131
-600.—
-Vergleichsmessung Typ B
-300.—
 
-30.—
-40.—
-.
+1177.—
 
-90.—
-125.—
-—.—
-68.—
-90.—
-45.—
+10.5.2 Eichung für Gamma- und Beta-Strahler, Kontrollmessungen in bis zu fünf Nuklideinstellungen
+
+1342.—
+
+10.5.3 Kontrollmessung pro weitere Nuklideinstellung
+
+22.—
+
+10.5.4 Vergleichsmessung Typ A mit Tc-99m
+
+495.—
+
+10.5.5 Vergleichsmessung Typ A mit I-131
+
+660.—
+
+10.5.6 Vergleichsmessung Typ B
+
+330.—
+
+10.6
+
+Gebührenanteile für METAS
+
+10.6.1 Messgeräte nach den Ziffern 10.1 – 10.5.2
+
+10 % der Eichgebühr
+
+10.6.2 Messgeräte nach den Ziffern 10.5.4 – 10.5.6
+
+15 % der Eichgebühr
 
 11
 
@@ -1599,16 +1582,21 @@ zusätzlich verrechnet.
 
 11.2
 
-Gebührenanteil für das Bundesamt
-
-12
-
-Akustische Messgeräte
+Gebührenanteil für METAS
 
 je geeichtes Gerät
 
-Fr. 100.—
+Fr. 110.—
 
+15
+
+941.298.1
+
+12
+
+Handel
+
+Akustische Messgeräte
 Die Eichgebühren je Gerät betragen für:
 
 Ersteichung Fr.
@@ -1619,85 +1607,80 @@ Nacheichung Fr.
 
 Schallpegelmesser ohne Leq. Mittelung
 
-540.—
+594.—
 
-420.—
+462.—
 
 12.2
 
 Schallpegelmesser mit Leq. Mittelung
 
-590.—
+649.—
 
-470.—
+517.—
 
 12.3
 
 Schallmessgeräte mit erweitertem Funktionsbereich
 – einkanalig
-690.—
 – zweikanalig
-840.—
 
-560.—
-665.—
+759.—
+924.—
+
+616.—
+731.50
 
 12.4
 
 Kalibratoren
 
-220.—
+242.—
 
-220.—
+242.—
 
 12.5
 
 Multifunktionskalibratoren
 
-840.—
+924.—
 
-840.—
+924.—
 
 12.6
 
 Terz- oder Oktavfilter
 Terz- und Oktavfilter kombiniert
 
-180.—
-240.—
+198.—
+264.—
 
-180.—
-240.—
+198.—
+264.—
 
 12.7
 
 Pegelschreiber
 
-220.—
+242.—
 
-220.—
+242.—
 
 12.8
 
 Audiometrische Anlagen
 
-490.—
+539.—
 
-490.—
+539.—
 
 12.9
 
-Gebührenanteile für das Bundesamt
+Gebührenanteile für METAS
 Anteil für die jährliche Kontrolle pro Eichstelle und Jahr
 Fr. 1500.—
 Anteil für jedes geeichte Gerät
 7,5 % der Eichgebühr
-
-14
-
-941.298.1
-
-Eichgebührenverordnung
 
 13
 
@@ -1710,76 +1693,67 @@ je Gerät Fr.
 
 Radar-Geschwindigkeitsmessgeräte
 
-1290.—
+1419.—
 
 13.2
 
-Laser-Geschwindigkeitsmessgeräte
+Laserscanner
 
-1650.—
+2035.—
 
 13.3
 
-Laserscanner
+Nachfahr-Tachografen
 
-1850.—
+693.—
 
 13.4
 
-Nachfahr-Tachografen
-
-630.—
-
-13.5
-
 Messsysteme für induktive Schleifen oder Piezo-Sensoren
 
-825.—
+907.50
 
-13.6
-
-Detektoren für induktive Schleifen oder Piezodetektor-Verstärker,
-je Fahrstreifen
-
-880.—
-
-13.7
+13.5
 
 Induktive Schleifen oder Piezo-Sensoren, für ersten Fahrstreifen
 für jeden weiteren Fahrstreifen am gleichen Standort
 
-600.—
-350.—
+660.—
+385.—
 
-13.8
+13.6
 
 Prüfmittel für die Kalibrierung von Erfassungsgeräten für die
 Ermittlung der leistungsabhängigen Schwerverkehrsabgabe (LSVA)
 Standardprüfsysteme
-195.—
+214.50
 erweiterte Prüfsysteme
-275.—
+302.50
 
-13.9
+13.7
 
-Gebührenanteile für das Bundesamt
+Gebührenanteile für METAS
 
-13.9.1
-
-Messgeräte nach den Ziffern 13.1–13.7:
+13.7.1 Messgeräte nach den Ziffern 13.1 – 13.5
 Anteil für die jährliche Kontrolle pro Eichstelle und Jahr
 Fr. 1500.—
 Anteil für jedes geeichte Gerät
 7,5 % der Eichgebühr
-
-13.9.2
-
-Prüfmittel nach Ziffer 13.8:
+13.7.2 Prüfmittel nach Ziffer 13.6
 Anteil für jedes geeichte Gerät
+
+16
+
+10 % der Eichgebühr
+
+Eichgebührenverordnung
 
 14
 
+941.298.1
+
 Abgasmessgeräte für Feuerungsanlagen
+Die Eichgebühren betragen für:
 
 14.1
 
@@ -1796,30 +1770,26 @@ NO2
 
 14.2
 
-Gebührenanteile für das Bundesamt
-
-Die Eichgebühren betragen für:
-
-10 % der Eichgebühr
+Gebührenanteile für METAS
 
 je Prüfung Fr.
 
-45.—
-10.—
-30.—
-25.—
-25.—
-25.—
-25.—
-25.—
-20.—
-20.—
+49.50
+11.—
+33.—
+27.50
+27.50
+27.50
+27.50
+27.50
+22.—
+22.—
 10 % der Eichgebühr
 
-15
+17
 
 941.298.1
 
-16
+18
 
 Handel
