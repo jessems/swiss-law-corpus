@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "521.1"
 title: "Loi d'application de la législation fédérale sur la protection de la population et sur la protection civile"
 lang: "fr"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/56722/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10743"
 format: "pdf"
 ---
@@ -15,18 +15,17 @@ septembre
 2004
 
 Loi
-d'application de la législation fédérale
-sur la protection de la population et
-sur la protection civile
+d'application de la législation fédérale sur la protection de
+la population et sur la protection civile (LA-LPPCi)1)
 
 Etat au
 er
-1 décembre 2009
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de la population et sur la protection civile, du
-4 octobre 20021);
-vu l'ordonnance fédérale sur la protection civile, du 5 décembre 20032);
+4 octobre 20022);
+vu l'ordonnance fédérale sur la protection civile, du 5 décembre 20033);
 sur la proposition du Conseil d'Etat, du 11 août 2004,
 décrète:
 
@@ -66,12 +65,17 @@ de la population et de la protection civile.
 
 Il réalise le système coordonné de protection de la population et désigne à cet
 effet l'organe de conduite cantonal.
-o
 
-FO 2004 N 80
 1)
-RS 520.1
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+o
+FO 2004 N 80
 2)
+RS 520.1
+3)
 RS 520.11
 
 1
@@ -81,7 +85,6 @@ RS 520.11
 
 En collaboration avec les communes, il crée des organisations de protection
 civile (OPC) dont il arrête le nombre, la composition et les missions.
-
 4
 
 Il veille à ce que les communes soient équitablement représentées au sein
@@ -92,7 +95,6 @@ du centre de secours et de l'OPC.
 Il est autorisé à conclure des conventions avec d'autres cantons ou d'autres
 régions limitrophes, à participer ou à collaborer à des organisations
 particulières, publiques ou privées.
-
 Département
 
 Art. 3 1Le département désigné par le Conseil d'Etat (ci-après: le
@@ -102,18 +104,15 @@ protection de la population et de la protection civile.
 
 Il est chargé de l'exécution des lois, ordonnances, arrêtés et règlements
 fédéraux et cantonaux.
-
 3
 
 Pour l'exécution de ses tâches, le département dispose notamment d'un
 service spécialisé (ci-après: le service).
-
 4
 
 Le département collabore avec les autres départements et services concernés
 de l'administration fédérale et cantonale. Il consulte au besoin les autorités
 communales, ainsi que les personnes, institutions et organisations intéressées.
-
 Communes
 
 Art. 4 1Le Conseil communal exerce les attributions qui sont conférées aux
@@ -129,7 +128,6 @@ de santé publique, de services techniques et de protection civile.
 Les communes sont tenues de coopérer pour mettre en place une
 organisation collective d'intervention en désignant les membres ou les services
 auxquels elles délèguent une partie de leurs attributions.
-
 Service
 
 Art. 5 1Le service est l'organe d'exécution du département en matière de
@@ -183,30 +181,25 @@ intervention de façon différenciée selon l'importance ou la durée des
 
 Il veille à ce que chaque entité du système coordonné soit représentée au
 sein de l'organe de conduite cantonal.
-
 3
 
 Il fixe les compétences respectives de l'organe de conduite cantonal et de la
 direction générale des opérations sur place.
-
 4
 
 Au besoin, l'organe de conduite cantonal peut requérir l'aide de spécialistes
 issus du personnel des administrations cantonale et communale.
-
 Conduite régionale Art. 10
 
 1
 
 Le Conseil d'Etat veille à ce qu'en permanence une structure de
 conduite puisse être mobilisée en cas d'intervention régionale.
-
 2
 
 La composition de l'organe de conduite se détermine en fonction de
 l'événement intéressé et comprend les responsables des entités concernées
 par ce dernier.
-
 Collaboration
 intercantonale
 
@@ -225,7 +218,6 @@ destinés à l'instruction des membres des organes de conduite cantonaux.
 
 Il peut imposer à ces derniers la fréquentation des cours d'instruction
 proposés par la Confédération.
-
 b) des
 organisations
 partenaires
@@ -248,7 +240,6 @@ des mesures de protection existantes.
 
 Il institue les organes chargés de donner l'alerte, de transmettre l'alarme à la
 population et de diffuser les consignes sur le comportement à adopter.
-
 Etat de
 préparation
 
@@ -288,7 +279,6 @@ Toutefois, si des raisons d'effectif le commandent, une personne astreinte à
 servir dans la protection civile peut être attribuée à une autre organisation de
 protection civile du canton ou, en accord avec le canton concerné, à un autre
 canton que celui de son domicile.
-
 4
 
 De même, une personne astreinte à servir peut être incorporée dans le
@@ -297,7 +287,6 @@ personnel de réserve.
 
 En cas de désaccord, le service chargé de la protection civile dans le canton
 statue sur le cas.
-
 6
 
 Sont réservées les dispositions de la législation fédérale concernant
@@ -328,7 +317,6 @@ En cas d'urgence, et lorsque les autorités mentionnées à l'alinéa 1 ne peuve
 être atteintes, le service chargé de la protection civile dans le canton prend les
 mesures provisoires commandées par les circonstances. Il en informe sans
 délai l'autorité chargée de convoquer.
-
 3
 
 Le Conseil d'Etat arrête les règles applicables à la convocation.
@@ -359,7 +347,6 @@ perfectionnement.
 
 Les OPC sont chargées de convoquer les personnes astreintes à des cours
 de répétition.
-
 b) ajournement du
 service
 
@@ -369,7 +356,6 @@ report du service pour les cours mentionnés à l'article 22, alinéa 1.
 
 Les OPC sont compétentes pour se prononcer sur les demandes de report du
 service pour les cours mentionnés à l'article 22, alinéa 2.
-
 c) collaboration
 
 Art. 24 1En collaboration avec la Confédération, le département met en place
@@ -440,7 +426,6 @@ nécessaires à la protection de la population.
 Il veille également à faire équiper, entretenir et moderniser les constructions
 protégées de la protection de la population conformément aux prescriptions
 fédérales.
-
 b) des communes
 
 Art. 29 1A la demande du Conseil d'Etat, les communes sont tenues de
@@ -450,7 +435,6 @@ protégées de l'ensemble de leur population.
 
 Elles veillent à équiper, à entretenir et à moderniser les abris publics
 existants.
-
 c) des
 propriétaires
 
@@ -465,7 +449,6 @@ A défaut de réalisation, ils doivent verser la contribution de remplacement.
 
 Les dispositions fédérales
 d'accumulation sont réservées.
-
 Biens culturels
 
 6
@@ -506,17 +489,14 @@ Elles peuvent accessoirement servir à couvrir les frais d'entretien des abris
 publics et ceux des constructions protégées, les frais d'équipement des abris
 sis dans les bâtiments appartenant aux collectivités publiques et les frais de
 contrôle périodique des abris.
-
 3
 
 Lorsque les exigences mentionnées aux alinéas 1 et 2 sont satisfaites, les
 contributions peuvent être affectées à d'autres mesures de protection civile.
-
 4
 
 Le Conseil d'Etat arrête les dispositions concernant l'utilisation des
 contributions de remplacement.
-
 b) calcul
 
 Art. 34 1Les contributions de remplacement sont fixées conformément aux
@@ -551,17 +531,14 @@ de répartition.
 Pour garantir une répartition équitable des coûts pour chaque OPC, les
 comités directeurs sont tenus d'établir un budget, contrôlé et approuvé par le
 service.
-
 3
 
 Le service fixe un coût global par habitant en fonction des différentes
 dépenses des OPC et de la participation cantonale.
-
 4
 
 Un fonds cantonal est créé aux fins d'assurer les dépenses occasionnées par
 les OPC.
-
 5
 
 Ce fonds est alimenté par les contributions des communes fixées en fonction
@@ -596,7 +573,6 @@ d'exploitation sont à la charge des OPC.
 
 Les frais administratifs liés au fonctionnement et à l'équipement des OPC
 incombent à ces dernières.
-
 e) abris publics
 
 Art. 40 Les communes assument le financement de la construction et de
@@ -609,11 +585,11 @@ Art. 41 L'Etat peut prendre à sa charge, totalement ou partiellement, des
 actions spéciales menées ponctuellement en vue d'uniformiser l'acquisition de
 matériel, de véhicules, de systèmes d'alarme ou de transmission.
 
-CHAPITRE 4A3)
+CHAPITRE 4A4)
 Approvisionnement économique du pays
 Conseil d'Etat
 
-Art. 41a4) 1Le Conseil d'Etat est chargé d'édicter les dispositions relatives à
+Art. 41a5) 1Le Conseil d'Etat est chargé d'édicter les dispositions relatives à
 l'exécution des mesures fédérales pour assurer l'approvisionnement
 économique du canton en biens et en services d'importance vitale lors de
 graves pénuries auxquelles l'économie n'est pas en mesure de remédier par
@@ -624,54 +600,49 @@ Il désigne le département chargé de mettre en œuvre les mesures
 d'approvisionnement économique.
 
 Section 6: Procédure et voies de droit
-CHAPITRE 4B5)
+CHAPITRE 4B6)
 Procédure, voies de droit et dispositions pénales
 Procédure
 
-Art. 426) 1La procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19797).
+Art. 427) 1La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19798).
 2
 
 Abrogé
 
-3)
 4)
 5)
 6)
 7)
+8)
 
 8
 
-Introduit par L du 29 septembre 2009 (FO 2009 N° 4 1)
-Introduit par L du 29 septembre 2009 (FO 2009 N° 4 1)
-Introduit par L du 29 septembre 2009 (FO 2009 N° 4 1)
-Teneur selon L du 29 septembre 2009 (FO 2009 N° 41 )
+Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
+Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
+Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
+Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
 RSN 152.130
 
 521.1
 Voies de droit
 a) en général
 
-Art. 42a8) Les décisions prises en application de la présente loi et de ses
+Art. 42a9) Les décisions prises en application de la présente loi et de ses
 dispositions d'exécution peuvent faire l'objet d'un recours au département puis
-au Tribunal administratif, conformément à la LPJA.
+au Tribunal cantonal, conformément à la LPJA.
 
 b) en matière
-Art. 42b9) 1Les décisions
-d'approvisionne peuvent faire l'objet d'une
+Art. 42b10) 1Les décisions en matière d'approvisionnement économique
+d'approvisionne peuvent faire l'objet d'une opposition écrite dans les dix jours auprès de
 -ment
 l'autorité qui les a rendues.
 économique
-
-en matière d'approvisionnement économique
-opposition écrite dans les dix jours auprès de
-
 2
 
 La décision sur opposition est susceptible d'un recours au département
 compétent en matière d'approvisionnement économique, puis au Tribunal
-administratif.
-
+cantonal.
 3
 
 En dérogation à l'article 34 LPJA, le délai de recours est de dix jours.
@@ -683,27 +654,30 @@ L'opposition et le recours n'ont pas d'effet suspensif.
 Prétentions
 pécuniaires
 
-Art. 4310) 1Le Tribunal administratif est l'autorité compétente pour statuer en
+Art. 4311) 1Le Tribunal cantonal est l'autorité compétente pour statuer en
 première instance dans le cadre de la législation fédérale sur les dommagesintérêts et les actions récursoires liées à des prestations de service organisées
 par la commune ou l'Etat.
 2
 
 La LPJA est au surplus applicable.
 
-Section 711)
-Poursuite pénale
+Section 712)
+Avertissement
 
-Art. 44 1En cas d'infraction, le département procède à l'enquête, le cas
-échéant avec l'aide de la police, et rend ses conclusions.
+Art. 4413)
+dossier.
+
+1
+
+En cas d'infraction à la présente loi, le département instruit le
+
 2
 
 Dans les cas de peu de gravité, le département prononce un avertissement.
-Dans les autres cas, il dénonce le cas au Ministère public.
 
 3
 
-Lors de l'application du présent article, il n'est pas tenu compte des
-condamnations dont l'inscription a été radiée du casier judiciaire.
+Dans les autres cas, il dénonce l'infraction au ministère public.
 
 CHAPITRE 5
 Dispositions finales
@@ -711,7 +685,7 @@ Disposition
 abrogée
 
 Art. 45 La loi d'exécution de la législation fédérale sur la protection civile, du
-20 novembre 199612), est abrogée.
+20 novembre 199614), est abrogée.
 
 Référendum
 
@@ -726,18 +700,27 @@ l'exécution de la présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 1er décembre 2004.
-L'entrée en vigueur est fixée avec effet au 1er janvier 2005.
-8)
-
-Introduit par L du 29 septembre 2009 (FO 2009 N° 4 1)
-Introduit par L du 29 septembre 2009 (FO 2009 N° 4 1)
-10)
-Teneur selon L du 29 septembre 2009 (FO 2009 N° 41 )
-11)
-Abrogée par L du 29 septembre 2009 (FO 2009 N° 41)
-12)
-FO 1996 N° 90
+Loi promulguée par le Conseil d'Etat le 1er décembre 2004.L'entrée en vigueur
+est fixée avec effet au 1er janvier 2005.
 9)
+
+Introduit par L du 29 septembre 2009 (FO 2009 N° 41) et modifié par L du 2 novembre 2010
+er
+(FO 2010 N° 45) avec effet au 1 janvier 2011
+10)
+Introduit par L du 29 septembre 2009 (FO 2009 N° 41) et modifié par L du 2 novembre 2010
+er
+(FO 2010 N° 45) avec effet au 1 janvier 2011
+11)
+Teneur selon L du 29 septembre 2009 (FO 2009 N° 41) et L du 2 novembre 2010 (FO 2010
+er
+N° 45) avec effet au 1 janvier 2011
+12)
+Abrogée par L du 29 septembre 2009 (FO 2009 N° 41)
+13)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+14)
+FO 1996 N° 90
 
 9
