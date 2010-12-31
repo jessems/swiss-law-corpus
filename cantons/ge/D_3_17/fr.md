@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175740/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -44,9 +44,9 @@ Art. 5 Collaboration des administrations municipales
 Art. 6 Autorité de réclamation
 L’autorité compétente pour instruire une réclamation est l’autorité dont la décision est contestée.
 Art. 7 (12) Autorités cantonales de recours
-1 L'autorité de première instance compétente pour connaître d'un recours contre la décision sur réclamation est la commission cantonale de recours en matière administrative.
-2 Le Tribunal administratif est l'autorité de seconde instance compétente pour connaître des recours contre les décisions de la commission cantonale de recours en matière
-administrative.
+1 L'autorité de première instance compétente pour connaître d'un recours contre la décision sur réclamation est le Tribunal administratif de première instance (20).
+2 La chambre administrative de la Cour de justice (20) est l'autorité de seconde instance compétente pour connaître des recours contre les décisions du Tribunal administratif de
+première instance(20).
 Art. 8 Autorité en matière d’inventaire au décès
 L’inventaire est établi et les scellés apposés par l’autorité compétente mentionnée à l’article 8 du règlement d’application de diverses dispositions fiscales fédérales, du 30 décembre
 1958.
@@ -85,25 +85,27 @@ En faveur des autorités cantonales
 1 Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur l'encouragement aux études, du 4 octobre 1989; de la loi sur l'orientation, la
 formation professionnelle, et le travail des jeunes gens, du 21 juin 1985 (3e partie, titre I, chapitre II); de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi
 d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi
-générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil et du code des obligations, du 7 mai 1981; de la loi sur la statistique publique
-cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur les prestations cantonales
-accordées aux chômeurs en fin de droit, du 18 novembre 1994; de la loi sur l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1er mars 1996; de la
-loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à
-l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968;
+générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010(19); de la loi
+sur la statistique publique cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur les
+prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994; de la loi sur l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales,
+du 1er mars 1996; de la loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et
+survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25
 
-de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances
-d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique,
-du 18 mars 1996; de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008 (11); de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du
-19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi
-fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(14)
+octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses
+ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur
+l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale, du 28 juillet 2010 (20); de la loi sur le réseau de soins et
+le maintien à domicile, du 26 juin 2008 (11); de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005; de la loi fédérale concernant des mesures
+en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des registres des habitants et
+d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(14)
 a) au personnel du service des allocations d’études et d’apprentissage du département de l’instruction publique, de la culture et du sport (16);
 b) au personnel du service de l’assurance-maladie;
-c) à la commission des allocations spéciales, au Tribunal cantonal des assurances sociales et au Tribunal administratif pour l'instruction des cas dont ils sont saisis; (1)
+c) à la commission des allocations spéciales, à la chambre des assurances sociales et à la chambre administrative de la Cour de justice pour l'instruction des cas dont ils sont
+saisis;(19)
 d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
 e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
 f) au personnel du registre foncier et du service de la mensuration officielle (13);
 g) au personnel de l’office cantonal de la statistique chargé de l'élaboration des statistiques fiscales cantonales; (1)
-h) à la commission cantonale de recours en matière administrative pour l'instruction des cas en matière fiscale dont elle est saisie; (12)
+h) au Tribunal administratif de première instance (20) pour l'instruction des cas en matière fiscale dont elle est saisie; (12)
 i) au personnel de l’Hospice général chargé de l’application de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994, et de la loi sur
 l’aide sociale individuelle, du 22 mars 2007;(6)
 j) au personnel des caisses d’allocations familiales;
@@ -122,8 +124,7 @@ u) au personnel de l’office cantonal de la population. (14)
 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article.
 En cas de poursuite pénale
 
-3 Le département fournit au Ministère public et aux juges d’instruction tous les renseignements utiles à la constatation d’infractions et à la recherche de leurs auteurs dans le cadre
-d’une poursuite pénale.
+3 Le département fournit au Ministère public (20) tous les renseignements utiles à la constatation d’infractions et à la recherche de leurs auteurs dans le cadre d’une poursuite pénale.
 4 Les demandes de renseignements sont adressées par écrit au département. (14) Elles précisent la nature des renseignements demandés.
 5 Tout document qui s’avère inutile est restitué immédiatement au département.
 En faveur de tiers
@@ -178,8 +179,8 @@ donné connaissance, oralement ou par écrit, du contenu essentiel de la pièce 
 5 Le département, lorsqu’il refuse au contribuable le droit de consulter son dossier, confirme son refus, à la demande de celui-ci, par une décision susceptible de recours.
 Art. 18 Droit d’être entendu et offre de preuves
 1 Tout contribuable qui a fait une déclaration peut demander à être entendu par le département et à justifier du contenu de sa déclaration par la production de ses livres et de sa
-comptabilité ou par tous autres moyens. Il doit être fait droit à sa demande.
 
+comptabilité ou par tous autres moyens. Il doit être fait droit à sa demande.
 2 Les offres de preuve du contribuable doivent être acceptées, à condition qu’elles soient propres à établir des faits pertinents pour la taxation
 Art. 19 Notification
 1 Les décisions de taxation sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés.
@@ -259,8 +260,8 @@ c) l’état complet des titres et des créances ainsi que celui des dettes.
 2 Les personnes physiques dont le revenu provient d’une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale, les
 extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d’une comptabilité tenue conformément à l’usage commercial,
 un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
-Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques
 
+Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques
 1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
 2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
 Art. 30 Obligations propres aux propriétaires d’immeubles
@@ -334,8 +335,8 @@ Art. 39 Conditions
 1 Le contribuable peut adresser au département une réclamation écrite contre la décision d’assujettissement ou de taxation, dans les 30 jours qui suivent sa notification.
 2 Le contribuable qui a été taxé d’office peut déposer une réclamation contre cette taxation uniquement pour le motif qu’elle est manifestement inexacte. La réclamation doit être
 motivée et indiquer, le cas échéant, les moyens de preuve.
-3 La réclamation déposée contre une décision de taxation déjà motivée peut être considérée comme un recours et transmise à la commission cantonale de recours en matière
-administrative, si le contribuable y consent.(12)
+3 La réclamation déposée contre une décision de taxation déjà motivée peut être considérée comme un recours et transmise au Tribunal administratif de première instance (20), si le
+contribuable y consent. (12)
 Art. 40 Reconnaissance de la somme due
 1 La réclamation a un effet suspensif quant au montant contesté.
 2 La somme que le contribuable reconnaît devoir doit être versée aux échéances prévues par la loi, indépendamment de toutes réclamations ou de tous recours ultérieurs.
@@ -344,8 +345,8 @@ Art. 41 Délais
 représentation diplomatique ou consulaire suisse à l’étranger le dernier jour ouvrable du délai au plus tard. Lorsque le dernier jour du délai tombe un samedi, un dimanche ou un jour
 férié officiel, le délai expire le premier jour ouvrable qui suit.
 2 La réclamation adressée à une autorité incompétente doit être transmise sans retard au département. Le délai de réclamation est considéré comme respecté lorsque la réclamation a
-été remise à une autorité incompétente ou à un office de poste suisse le dernier jour ouvrable du délai au plus tard.
 
+été remise à une autorité incompétente ou à un office de poste suisse le dernier jour ouvrable du délai au plus tard.
 3 Passé le délai de trente jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays
 ou pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.
 Art. 42 Compétence du département
@@ -359,46 +360,45 @@ modifier la taxation au désavantage de celui-ci.
 personne astreinte à fournir des renseignements, lorsque ceux-ci ont rendu nécessaires ces mesures d’instruction par un manquement coupable aux obligations de procédure.
 
 Titre V Procédure de recours
-Chapitre I Commission cantonale de recours en matière administrative(12)
+Chapitre I Tribunal administratif de première instance(20)
 Section 1 Organisation et compétence
-Art. 44(12) Composition
-Lorsqu’elle est compétente pour statuer en matière fiscale, la commission cantonale de recours en matière administrative est composée d’un juge du Tribunal de première instance, qui
-la préside, et de deux juges assesseurs spécialisés dans les affaires fiscales.
+Art. 44(18) Composition
+Lorsqu’il est compétent pour statuer en matière fiscale, le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de deux juges assesseurs
+spécialisés dans les affaires fiscales.
 [Art. 45, 46, 47, 48] (12)
 
 Section 2 Procédure
 Art. 49 Conditions du recours
-1 Le contribuable peut s'opposer à la décision sur réclamation du département en s'adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission
-cantonale de recours en matière administrative.(12)
+1 Le contribuable peut s'opposer à la décision sur réclamation du département en s'adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal
+administratif de première instance(20).(12)
 2 Il doit indiquer dans l’acte de recours ses conclusions et les faits sur lesquels elles sont fondées, ainsi que les moyens de preuve dont il entend se prévaloir. Les documents servant
 de preuve doivent être joints à l’acte ou décrits avec précision. Lorsque le recours est incomplet, un délai équitable est imparti au contribuable pour y remédier, sous peine
 d’irrecevabilité.
 3 Toute erreur dans la décision attaquée et tout vice de procédure constituent des motifs de recours.
 4 L’article 41 s’applique par analogie.
 Art. 50 Procédure
-1 La commission cantonale de recours en matière administrative invite le département à se déterminer et à lui faire parvenir le dossier. Lorsque l'avis présenté par le département en
-réponse au recours du contribuable contient de nouveaux arguments de fait ou de droit, la commission cantonale de recours en matière administrative invite le contribuable à s'exprimer
-également sur ceux-ci.(12)
-2 Dans la procédure de recours, la commission cantonale de recours en matière administrative a les mêmes compétences que le département dans la procédure de taxation. (12)
+1 Le Tribunal administratif de première instance (20) invite le département à se déterminer et à lui faire parvenir le dossier. Lorsque l'avis présenté par le département en réponse au
+recours du contribuable contient de nouveaux arguments de fait ou de droit, le Tribunal administratif de première instance(20) invite le contribuable à s'exprimer également sur ceuxci.(12)
+2 Dans la procédure de recours, le Tribunal administratif de première instance (20) a les mêmes compétences que le département dans la procédure de taxation. (12)
 3 Le droit du contribuable de consulter le dossier est régi par l’article 17.
 Art. 51 Décision
-1 La commission cantonale de recours en matière administrative prend sa décision après instruction du recours. Elle peut à nouveau déterminer tous les éléments imposables et, après
-avoir entendu le contribuable, elle peut également modifier la taxation au désavantage de ce dernier.(12)
+1 Le Tribunal administratif de première instance (20) prend sa décision après instruction du recours. Il peut à nouveau déterminer tous les éléments imposables et, après avoir entendu
+le contribuable, il peut également modifier la taxation au désavantage de ce dernier.(12)
 2 La décision est motivée et notifiée par écrit au contribuable ainsi qu’au département, partie à la procédure.
 Art. 52 Frais
-1 Les frais de la procédure devant la commission cantonale de recours en matière administrative sont mis à la charge de la partie qui succombe; lorsque le recours est partiellement
-admis, ils sont répartis proportionnellement.(12)
+1 Les frais de la procédure devant le Tribunal administratif de première instance (20) sont mis à la charge de la partie qui succombe; lorsque le recours est partiellement admis, ils sont
+répartis proportionnellement.(12)
 2 Tout ou partie des frais sont mis à la charge du recourant qui obtient gain de cause, lorsqu'en se conformant aux obligations qui lui incombaient, il aurait pu obtenir satisfaction dans la
-procédure de taxation ou de réclamation déjà ou lorsqu'il a entravé l'instruction de la commission cantonale de recours en matière administrative par son attitude dilatoire.(12)
-3 La commission cantonale de recours en matière administrative peut renoncer à prononcer des frais lorsque des circonstances spéciales le justifient. (12)
+procédure de taxation ou de réclamation déjà ou lorsqu'il a entravé l'instruction du Tribunal administratif de première instance(20) par son attitude dilatoire. (12)
+3 Le Tribunal administratif de première instance (20) peut renoncer à prononcer des frais lorsque des circonstances spéciales le justifient. (12)
 
-Chapitre II Tribunal administratif
-Art. 53(12) Recours au Tribunal administratif
-En cas de recours du contribuable ou du département au Tribunal administratif, si le contribuable n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première
-audience, obtenir par provision jugement pour la somme reconnue. Ce jugement est immédiatement exécutoire.
-Art. 54(12) Pouvoir de décision du Tribunal administratif
-Le Tribunal administratif prend sa décision après instruction du recours. Il peut à nouveau déterminer tous les éléments imposables et, après avoir entendu le contribuable, il peut
-également modifier la taxation au désavantage de ce dernier.
+Chapitre II Chambre administrative de la Cour de justice(20)
+Art. 53(12) Recours à la chambre administrative de la Cour de justice (20)
+En cas de recours du contribuable ou du département à la chambre administrative de la Cour de justice (20), si le contribuable n'a pas encore acquitté la somme qu'il reconnaît devoir,
+l'Etat peut, à la première audience, obtenir par provision jugement pour la somme reconnue. Ce jugement est immédiatement exécutoire.
+Art. 54(12) Pouvoir de décision de la chambre administrative de la Cour de justice (20)
+La chambre administrative de la Cour de justice (20) prend sa décision après instruction du recours. Il peut à nouveau déterminer tous les éléments imposables et, après avoir entendu
+le contribuable, il peut également modifier la taxation au désavantage de ce dernier.
 
 Titre VI Modification des décisions et prononcés entrés en force
 Chapitre I Révision
@@ -420,14 +420,14 @@ Art. 57 Procédure et décision
 4 Au surplus, les dispositions relatives à la procédure suivie lors de la décision ou du prononcé antérieur sont applicables.
 
 Chapitre II Correction d’erreurs de calcul et de transcription
+
 Art. 58 Principe et délai
 1 Les erreurs de calcul et de transcription figurant dans une décision ou un prononcé entré en force peuvent, sur demande ou d’office, être corrigées dans les cinq ans qui suivent la
-
 notification par l’autorité qui les a commises.
 2 La correction de l’erreur ou le refus d’y procéder peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé.
 
 Chapitre III Rappel d’impôt
-Art. 59 Conditions
+Art. 59 Rappel d’impôt ordinaire (17)
 1 Lorsque des moyens de preuve ou des faits jusque-là inconnus du département lui permettent d’établir qu’une taxation n’a pas été effectuée, alors qu’elle aurait dû l’être, ou qu’une
 taxation entrée en force est incomplète, ou qu’une taxation non effectuée ou incomplète est due à un crime ou un délit commis contre le département, ce dernier procède au rappel de
 l’impôt qui n’a pas été perçu, y compris les intérêts.
@@ -435,13 +435,23 @@ l’impôt qui n’a pas été perçu, y compris les intérêts.
 même si cette évaluation était insuffisante.
 Art. 60 Procédure
 1 Le contribuable est avisé par écrit de l’ouverture d’une procédure en rappel d’impôt. Cet avis peut être remis en main propre au contribuable par le département.
-2 Lorsqu’au décès du contribuable, la procédure n’est pas encore introduite ou qu’elle n’est pas terminée, elle peut être ouverte ou continuée contre les héritiers.
-3 Au surplus, les dispositions concernant les principes généraux de procédure et les procédures de taxation et de recours s’appliquent par analogie.
+2 Si, au moment de l’ouverture de la procédure en rappel d’impôt, aucune procédure pénale pour soustraction d’impôt n’est ouverte ni pendante ni ne peut être exclue d’emblée, le
+contribuable est avisé qu’une procédure pénale pour soustraction d’impôt pourra ultérieurement être ouverte contre lui.(17)
+3 Lorsqu’au décès du contribuable, la procédure n’est pas encore introduite ou qu’elle n’est pas terminée, elle peut être ouverte ou continuée contre les héritiers. (17)
+4 Au surplus, les dispositions concernant les principes généraux de procédure et les procédures de taxation et de recours s’appliquent par analogie. (17)
 Art. 61 Péremption
 1 Le droit d’introduire une procédure de rappel d’impôt s’éteint dix ans après la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée, alors qu’elle aurait dû l’être, ou
 pour laquelle la taxation entrée en force était incomplète.
 2 L’introduction d’une procédure de poursuite pénale ensuite de soustraction d’impôt ou de délit fiscal entraîne également l’ouverture de la procédure de rappel d’impôt.
 3 Le droit de procéder au rappel de l’impôt s’éteint 15 ans après la fin de la période fiscale à laquelle il se rapporte.
+Art. 61A(17) Rappel d’impôt simplifié pour les héritiers
+1 Chacun des héritiers a droit, indépendamment des autres, au rappel d’impôt simplifié sur les éléments de la fortune et du revenu soustraits par le défunt, à condition :
+a) qu’aucune autorité fiscale n’ait connaissance de la soustraction d’impôt;
+b) qu’il collabore sans réserve avec l’administration pour déterminer les éléments de la fortune et du revenu soustraits;
+c) qu’il s’efforce d’acquitter le rappel d’impôt dû.
+2 Le rappel d’impôt est calculé sur les 3 périodes fiscales précédant l’année du décès conformément aux dispositions sur la taxation ordinaire et perçu avec les intérêts moratoires.
+3 Le rappel d’impôt simplifié est exclu en cas de liquidation officielle de la succession ou de liquidation de la succession selon les règles de la faillite.
+4 L’exécuteur testamentaire ou l’administrateur de la succession peuvent également demander le rappel d’impôt simplifié.
 
 Titre VII Inventaire
 Chapitre I Obligation de procéder à un inventaire
@@ -453,8 +463,8 @@ fortune.
 4 Le département procède à l’inventaire de la succession ou y fait procéder en demandant à la Justice de paix de commettre un notaire à cette fin. Les héritiers connus sont convoqués
 au moins 48 heures à l’avance. La convocation précise que les héritiers ont le droit de se faire assister par un mandataire professionnellement qualifié.
 5 Les héritiers peuvent proposer au juge de paix la désignation d’un notaire de leur choix.
-6 Le département ou le notaire procède conformément aux articles 494 à 497 de la loi de procédure civile, du 10 avril 1987, et consigne toutes observations faites par les héritiers ou
-l’Etat.
+6 Le département ou le notaire procède conformément aux articles 70 à 73 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, et
+consigne toutes observations faites par les héritiers ou l'Etat.(19)
 7 L’inventaire est dressé sous le contrôle du département.
 8 L’inventaire peut être complété et corrigé en tout temps.
 9 L’inventaire est signé par les personnes ayant assisté à l’opération, le notaire et le fonctionnaire membre du département. Les héritiers doivent déclarer, avant la signature, que
@@ -493,6 +503,7 @@ a) les obligations de collaboration qui leur sont imposées;
 b) les suites pénales qu’entraînent leur violation;
 c) l’obligation des tiers de leur fournir des renseignements.
 Art. 66 Obligation de renseigner et de délivrer des attestations
+
 1 Les tiers qui avaient la garde ou l’administration de biens du défunt ou contre lesquels le défunt avait des droits ou des prétentions appréciables en argent sont tenus de donner à
 l’héritier qui en fait la demande, à l’intention de l’autorité compétente, tous les renseignements écrits s’y rapportant.
 2 Si des motifs sérieux s’opposent à ce que le tiers remplisse l’obligation de renseigner celui-ci, le tiers peut fournir directement à l’autorité compétente les renseignements demandés.
@@ -525,7 +536,12 @@ celui qui, intentionnellement ou par négligence, obtient une restitution d’im
 est puni d’une amende.
 2 En règle générale, l’amende est fixée au montant de l’impôt soustrait. Si la faute est légère, l’amende peut être réduite jusqu’au tiers de ce montant; si la faute est grave, elle peut au
 plus être triplée.
-3 Lorsque le contribuable dénonce spontanément la soustraction, avant que le département en ait connaissance, l’amende est réduite au cinquième de l’impôt soustrait.
+3 Lorsque le contribuable dénonce spontanément et pour la première fois une soustraction d’impôt, il est renoncé à la poursuite pénale (dénonciation spontanée non punissable), à
+condition :
+a) qu’aucune autorité fiscale n’en ait connaissance;
+b) qu’il collabore sans réserve avec l’administration pour déterminer les éléments de la fortune et du revenu soustraits;
+c) qu’il s’efforce d’acquitter le rappel d’impôt dû. (17)
+4 Pour toute dénonciation spontanée ultérieure, l’amende est réduite au cinquième de l’impôt soustrait si les conditions prévues à l’alinéa 3 sont remplies. (17)
 Art. 70 Tentative de soustraction
 1 Celui qui tente de se soustraire à l’impôt sera puni d’une amende.
 2 L’amende est fixée aux deux tiers de la peine qui serait infligée si la soustraction avait été commise intentionnellement et consommée.
@@ -534,6 +550,8 @@ Art. 71 Instigation, complicité, participation
 fixée indépendamment de la peine encourue par le contribuable.
 2 L’amende se monte à 10 000 F au plus; dans les cas graves et en cas de récidive, elle est de 50 000 F au plus. En outre, le département peut exiger de lui le paiement solidaire de
 l’impôt soustrait.
+3 Lorsqu’une personne visée à l’alinéa 1 se dénonce spontanément et pour la première fois et que les conditions prévues à l’article 69, alinéa 3, lettres a et b, sont remplies, il est
+renoncé à la poursuite pénale et la responsabilité solidaire est supprimée. (17)
 Art. 72 Dissimulation ou distraction de biens successoraux dans la procédure d’inventaire
 1 Celui qui, en sa qualité d’héritier, de représentant des héritiers, d’exécuteur testamentaire ou de tiers dissimule ou distrait des biens successoraux dont il est tenu d’annoncer
 l’existence dans la procédure d’inventaire, dans le dessein de les soustraire à l’inventaire,
@@ -541,30 +559,57 @@ celui qui incite à un tel acte, y prête son assistance ou le favorise, sera pu
 2 L’amende est de 10 000 F au plus, fixée indépendamment de la peine encourue par le contribuable; dans les cas graves ou en cas de récidive, l’amende est de 50 000 F au plus.
 3 La tentative de dissimuler ou de distraire des biens successoraux est également punissable. Une peine plus légère que celle encourue en cas d’infraction consommée peut être
 prononcée.
-Art. 73 Responsabilité des époux en cas de soustraction
-1 Le contribuable marié qui vit en ménage commun avec son conjoint ne répond que de la soustraction de ses propres éléments imposables.
-2 Chacun des époux peut apporter la preuve que la soustraction de ses propres éléments imposables a été commise à son insu par son conjoint ou qu’il n’était pas en mesure
-d’empêcher la soustraction. S’il y parvient, l’autre époux sera puni comme s’il avait soustrait des éléments imposables lui appartenant.
+4 Lorsqu’une personne visée à l’alinéa 1 se dénonce spontanément et pour la première fois, il est renoncé à la poursuite pénale pour dissimulation ou distraction de biens successoraux
+dans la procédure d’inventaire et pour les autres infractions commises dans le cadre de cette procédure (dénonciation spontanée non punissable), à condition :
+a) qu’aucune autorité fiscale n’ait connaissance de l’infraction;
+b) que la personne concernée collabore sans réserve avec l’administration pour corriger l’inventaire. (17)
+Art. 73(17) Responsabilité des époux en cas de soustraction
+Le contribuable marié qui vit en ménage commun avec son conjoint ne répond que de la soustraction des éléments imposables qui lui sont propres. L’article 71 est réservé. Le seul fait
+de contresigner la déclaration d’impôts commune n’est pas constitutif d’une infraction au sens de l’article 71.
 
 Chapitre III Personnes morales
-Art. 74
+Art. 74 En général (17)
 1 La personne morale au profit de laquelle des obligations de procédure ont été violées ou au profit de laquelle une soustraction ou une tentative de soustraction a été commise, sera
 punie d’une amende.
 2 La poursuite pénale des organes ou des représentants de la personne morale en vertu de l’article 71 de la présente loi est réservée.
 3 Lorsqu’une personne morale a incité, prêté assistance ou participé, dans l’exercice de son activité, à la soustraction commise par un tiers, l’article 71 lui est applicable par analogie.
 4 Les alinéas 1 à 3 de la présente disposition s’appliquent par analogie aux corporations et établissements de droit étranger et aux communautés étrangères de personnes sans
 personnalité juridique.
+Art. 74A(17) Dénonciation spontanée
+1 Lorsqu’une personne morale assujettie à l’impôt dénonce spontanément et pour la première fois une soustraction d’impôt commise dans son exploitation commerciale, il est renoncé à
+la poursuite pénale (dénonciation spontanée non punissable), à condition :
+a) qu’aucune autorité fiscale n’en ait connaissance;
+b) que la personne concernée collabore sans réserve avec l’administration pour déterminer le montant du rappel d’impôt;
+c) qu’elle s’efforce d’acquitter le rappel d’impôt dû.
+2 La dénonciation spontanée non punissable peut également être déposée :
+a) après une modification de la raison sociale ou un déplacement du siège à l’intérieur du territoire suisse;
+b) après une transformation au sens des articles 53 à 68 de la loi fédérale sur la fusion, la scission, la transformation et le transfert de patrimoine, du 3 octobre 2003 (ci-après : loi
+sur la fusion), par la nouvelle personne morale, en ce qui concerne les soustractions d’impôt commises avant la transformation;
+c) après une absorption (art. 3, al. 1, lettre a, loi sur la fusion) ou une scission (art. 29, lettre b, loi sur la fusion), par la personne morale qui subsiste, en ce qui concerne les
+soustractions d’impôt commises avant l’absorption ou la scission.
+
+3 La dénonciation spontanée non punissable doit être déposée par les organes ou les représentants de la personne morale. La responsabilité solidaire de ces organes ou de ces
+représentants est supprimée et il est renoncé à la poursuite pénale.
+4 Lorsque d’anciens membres des organes ou d’anciens représentants de la personne morale dénoncent pour la première fois une soustraction d’impôt dont aucune autorité fiscale n’a
+connaissance, il est renoncé à la poursuite pénale de la personne morale, ainsi que de tous les membres et représentants anciens ou actuels. Leur responsabilité solidaire est
+supprimée.
+5 Pour toute dénonciation spontanée ultérieure, l’amende est réduite au cinquième de l’impôt soustrait lorsque les conditions prévues à l’alinéa 1 sont remplies.
+6 Lorsqu’une personne morale cesse d’être assujettie à l’impôt en Suisse, elle ne peut plus déposer de dénonciation spontanée.
 
 Chapitre IV Procédure
 Art. 75 En général
 1 Le département est l’autorité compétente en matière de poursuite en cas de soustraction d’impôt et de violation des règles de procédure.
-2 L’instruction terminée, l’autorité compétente rend une décision de condamnation ou de non-lieu, qui est notifiée par écrit à l’intéressé.
+2 L'instruction terminée, l'autorité compétente rend une décision, qui est notifiée par écrit à l'intéressé. (17)
 3 Les dispositions sur les principes généraux de procédure, les procédures de taxation et de recours s’appliquent par analogie.
 Art. 76 En cas de soustraction d’impôt
-1 L’ouverture d’une procédure pénale pour soustraction d’impôt doit être communiquée par écrit à l’intéressé. Celui-ci est invité à s’exprimer sur les griefs retenus à son encontre.
-2 Les frais occasionnés par des mesures spéciales d’instruction (expertise comptable, rapports d’experts, notamment) sont, en principe, à la charge de la personne reconnue coupable
+1 L'ouverture d'une procédure pénale pour soustraction d'impôt est communiquée par écrit à la personne concernée. Celle-ci est invitée à s’exprimer sur les griefs retenus à son
+encontre et informée de son droit de refuser de déposer et de collaborer.(17)
+2 Les moyens de preuve rassemblés dans le cadre de la procédure en rappel d’impôt ne peuvent être utilisés dans la procédure pénale pour soustraction d’impôt que s’ils n’ont été
+rassemblés ni sous la menace d’une taxation d’office (art. 37) avec inversion du fardeau de la preuve au sens de l’article 39, alinéa 2, ni sous la menace d’une amende en cas de
+violation d’une obligation de procédure. (17)
+3 Les frais occasionnés par des mesures spéciales d’instruction (expertise comptable, rapports d’experts, notamment) sont, en principe, à la charge de la personne reconnue coupable
 de soustraction d’impôt; ils peuvent également être mis à la charge de la personne qui a obtenu un non-lieu lorsqu’en raison de son comportement fautif, elle a amené le département à
-entreprendre la poursuite pénale ou qu’elle a considérablement compliqué ou ralenti l’instruction.
+entreprendre la poursuite pénale ou qu’elle a considérablement compliqué ou ralenti l’instruction.(17)
 
 Chapitre V Prescription de la poursuite pénale
 Art. 77
@@ -586,12 +631,13 @@ des personnes morales, du 26 juin 2008.
 Titre II Délits
 Art. 79 Usage de faux
 1 Celui qui, dans le but de commettre une soustraction d’impôt au sens des articles 69 à 71, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu, tels que des livres
-
 comptables, des bilans, des comptes de résultats, des annexes ou des certificats de salaire et autres attestations de tiers, dans le dessein de tromper le département, sera puni d'une
 peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.(4)
 2 La répression de la soustraction d’impôt demeure réservée.
+3 En cas de dénonciation spontanée d’une soustraction d’impôt au sens des articles 69, alinéa 3, ou 74A, alinéa 1, il est renoncé à la poursuite pénale pour toutes les autres infractions
+commises dans le but de soustraire des impôts. Cette disposition s’applique également aux cas visés aux articles 71, alinéa 3, et 74A, alinéas 3 et 4. (17)
 Art. 80(4) Procédure
-1 Le département dénonce le délit fiscal au procureur général.
+1 Le département dénonce le délit fiscal au Ministère public. (18)
 2 Les dispositions du code de procédure pénale s'appliquent.
 Art. 81(4) Prescription de la poursuite pénale
 La poursuite pénale des délits fiscaux se prescrit par 15 ans à compter du jour où le délinquant a exercé sa dernière activité coupable.
@@ -612,23 +658,28 @@ Art. 86 Procédure
 Les règles de procédure s’appliquent dès l’entrée en vigueur de la présente loi aux causes encore pendantes.
 Art. 87 Voies de droit
 Les possibilités de recours et leurs modalités se déterminent en fonction des règles applicables à l’échéance du délai de 30 jours à partir de la notification de la décision attaquable.
+Art. 88(17) Dispositions transitoires
+Modification du 23 septembre 2010
+
+Les dispositions de l’article 61A s’appliquent aux successions ouvertes après le 31 décembre 2009.
 
 RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 D 3 17
 
 L de procédure fiscale
 
-Date d'adoption
+04.10.2001 01.01.2002
 
-Entrée en vigueur
-
-04.10.2001
-
-01.01.2002
-
+Modifications :
 1. n. : 12/1r; n.t. : 12/1, 12/1c
 2. n.t. : rectification selon 7C/1, B 2 05 (12)
 3. n. : 29A
@@ -660,6 +711,24 @@ n.t. : 1/a, 10/1b, chap. IV du titre I de la 2 e partie
 26.06.2008
 18.09.2008
 
+11.11.2008 11.11.2008
+18.09.2009 24.11.2009
+27.09.2009 01.01.2010
+
+16. n.t. : rectification selon 7C/1, B 2 05 (12/1a)
+18.05.2010
+17. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 69/4, 71/3, 72/4, 74 (note), 74A, ( d. : 76/2 >> 76/3) 76/2, 79/3, 88;
+23.09.2010
+n.t. : 59 (note), 69/3, 73, 75/2, 76/1
+18. n.t. : 12/1c, 44, 80/1
+26.09.2010
+19. n.t. : 12/1c, 62/6;
+28.11.2010
+Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales
+en matière civile, du 28 novembre 2010 » : 12/1 phr. 1;
+20. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2 e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V01.01.2011
+de la 2e partie, 53 (note), 53, 54 (note), 54)
+
 01.01.2007
 30.05.2006
 29.08.2006
@@ -673,18 +742,9 @@ n.t. : 1/a, 10/1b, chap. IV du titre I de la 2 e partie
 01.02.2010
 01.01.2009
 
-11.11.2008
-18.09.2009
-27.09.2009
-
-11.11.2008
-24.11.2009
-01.01.2010
-
-16. n.t. : rectification selon 7C/1, B 2 05 (12/1a)
-
 18.05.2010
+07.12.2010
+01.01.2011
+01.01.2011
 
-18.05.2010
-
-Modifications :
+01.01.2011
