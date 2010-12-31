@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "773.100"
 title: "Energiegesetz des Kantons Aargau"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/1366/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/1369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/493"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 773.100
 
 Energiegesetz des Kantons Aargau (EnergieG)
-Vom 9. März 1993 (Stand 1. Januar 2009)
+Vom 9. März 1993 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 54 der Kantonsverfassung,
@@ -124,8 +124,8 @@ der Regierungsrat Anwendungs- und Übergangsbestimmungen.
 Soweit Einrichtungen gemäss Absatz 1 und 2 vorgeschrieben werden, sind die
 Heizenergie- und Warmwasserkosten unter Berücksichtigung des Verbrauchs und
 der baulichen Gegebenheiten auf die einzelnen Bezüger zu verteilen.
-§ 9
 Übernahme dezentral erzeugter Energie
+§ 9
 Die Unternehmungen der öffentlichen Energieversorgung sind verpflichtet, die von
 Selbstversorgern angebotene Energie, die regelmässig produziert wird, in einer für
 das Netz geeigneten Form abzunehmen. Die Vergütung richtet sich nach den
@@ -215,7 +215,8 @@ Massnahmen in anderen Bereichen
 1
 Bei allen staatlichen Massnahmen sind die umweltpolitischen und energiewirtschaftlichen Auswirkungen, Bedürfnisse und Interessen zu berücksichtigen,
 insbesondere bei Massnahmen des Steuerrechts, des Wasserrechts, der
-Raumplanung, der Verkehrspolitik sowie im Bereich der Gebührenfestsetzung und erhebung.
+Raumplanung, der Verkehrspolitik sowie im Bereich der Gebührenfestsetzung und
+-erhebung.
 4
 
 773.100
@@ -223,8 +224,8 @@ Raumplanung, der Verkehrspolitik sowie im Bereich der Gebührenfestsetzung und e
 
 In Botschaften zu entsprechenden Vorlagen ist festzuhalten, wie diese Grundsätze
 berücksichtigt werden.
-§ 14
 Nutzungspläne und Energiekonzepte
+§ 14
 1
 Die Gemeinden können im Verfahren der Nutzungsplanung Gebiete bezeichnen, in
 denen die Erschliessung durch einen bestimmten Energieträger vorgesehen ist.
@@ -294,28 +295,10 @@ Vorzugsrecht der NOK zum Erwerb von Konzessionen.
 3
 Die auf Grund dieses Gesetzes organisierten Unternehmen des Staates und der
 Gemeinden tragen mit ihrer Tätigkeit zur Erreichung der Ziele dieses Gesetzes bei.
-
-1)
-
-2)
-
-3)
-
-6
-
-Fassung gemäss § 76 Abs. 6 des Gesetzes über die politischen Rechte (GPR) vom
-18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002 S. 340).
-Vertrag vom 22. April 1914 zwischen den Kantonen Aargau, Glarus, Zürich, St. Gallen,
-Thurgau, Schaffhausen, Schwyz, Appenzell-Ausserrhoden und Zug betreffend Gründung
-der Gesellschaft der Nordostschweizerischen Kraftwerke AG
-Eingefügt durch Gesetz vom 23. Juni 1998, in Kraft seit 1. September 1999 (AGS 1999
-S. 167).
-
-773.100
-§ 18 1) ...
-§ 19 2) ...
-§ 20 3) ...
-§ 20a 4) Umwandlung des AEW in eine Aktiengesellschaft
+§ 18 4) …
+§ 19 4) …
+§ 20 4) …
+§ 20a 5) Umwandlung des AEW in eine Aktiengesellschaft
 1
 Der Grosse Rat beschliesst, ob das AEW von der Rechtsform der selbstständigen
 öffentlich-rechtlichen Anstalt in eine Aktiengesellschaft umgewandelt wird. Er legt
@@ -325,20 +308,6 @@ Die Durchführung der Umwandlung obliegt dem Regierungsrat.
 3
 Mit dem Inkrafttreten des Umwandlungsbeschlusses sind die §§ 18–20 dieses
 Gesetzes aufgehoben.
-§ 20b 5) Beteiligung des Kantons
-Der Regierungsrat kann unter Berücksichtigung der finanziellen und der
-energiepolitischen Interessen des Kantons sowie der Marktverhältnisse bis zu 49
-Prozent der gesamten Aktien an Gemeinden, andere öffentlich-rechtliche
-Trägerschaften und Private veräussern.
-2
-Der Grosse Rat kann beschliessen, dass mehr als 49 Prozent der gesamten Aktien
-veräussert werden. Ein solcher Beschluss sowie Beschlüsse des Grossen Rates über
-eine Fusion des AEW mit anderen Gesellschaften oder über die Einbringung des
-AEW in eine Holding-Gesellschaft, an welcher der Kanton mit weniger als
-50 Prozent beteiligt ist, unterliegen dem Referendum gemäss § 62 Abs. 1 lit. e oder
-§ 63 Abs. 1 lit. f der Kantonsverfassung. 6)
-1
-
 1)
 
 2)
@@ -349,27 +318,35 @@ AEW in eine Holding-Gesellschaft, an welcher der Kanton mit weniger als
 
 5)
 
-6)
+6
 
-Aufgehoben gemäss § 20a Abs. 3 dieses Gesetzes (Beschluss des Grossen Rates Nr. 1999 1385 über die Umwandlung des Aargauischen Elektrizitätswerkes (AEW) in eine
-privatrechtliche Aktiengesellschaft vom 7. September 1999, in Kraft seit 28. September
-1999).
-Aufgehoben gemäss § 20a Abs. 3 dieses Gesetzes (Beschluss des Grossen Rates Nr. 1999 1385 über die Umwandlung des Aargauischen Elektrizitätswerkes (AEW) in eine
-privatrechtliche Aktiengesellschaft vom 7. September 1999, in Kraft seit 28. September
-1999).
-Aufgehoben gemäss § 20a Abs. 3 dieses Gesetzes (Beschluss des Grossen Rates Nr. 1999 1385 über die Umwandlung des Aargauischen Elektrizitätswerkes (AEW) in eine
-privatrechtliche Aktiengesellschaft vom 7. September 1999, in Kraft seit 28. September
-1999).
-Eingefügt durch Gesetz vom 23. Juni 1998, in Kraft seit 1. September 1999 (AGS 1999
-S. 167).
-Eingefügt durch Gesetz vom 23. Juni 1998, in Kraft seit 1. September 1999 (AGS 1999
-S. 167).
-Fassung gemäss § 76 Abs. 6 des Gesetzes über die politischen Rechte (GPR) vom
+Fassung gemäss § 76 AbS. 6 des Gesetzes über die politischen Rechte (GPR) vom
 18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002 S. 340).
-
-7
+Vertrag vom 22. April 1914 zwischen den Kantonen Aargau, Glarus, Zürich, St. Gallen,
+Thurgau, Schaffhausen, Schwyz, Appenzell-Ausserrhoden und Zug betreffend Gründung
+der Gesellschaft der Nordostschweizerischen Kraftwerke AG
+Eingefügt durch Gesetz vom 23. Juni 1998, in Kraft seit 1. September 1999 (AGS 1999
+S. 167).
+Aufgehoben gemäss § 20a AbS. 3 dieses Gesetzes (Beschluss des Grossen Rates Nr. 1999 1385 über die Umwandlung des Aargauischen Elektrizitätswerkes (AEW) in eine
+privatrechtliche Aktiengesellschaft vom 7. September 1999, in Kraft seit 28. September
+1999).
+Eingefügt durch Gesetz vom 23. Juni 1998, in Kraft seit 1. September 1999 (AGS 1999
+S. 167).
 
 773.100
+§ 20b 1) Beteiligung des Kantons
+1
+Der Regierungsrat kann unter Berücksichtigung der finanziellen und der
+energiepolitischen Interessen des Kantons sowie der Marktverhältnisse bis zu 49
+Prozent der gesamten Aktien an Gemeinden, andere öffentlich-rechtliche
+Trägerschaften und Private veräussern.
+2
+Der Grosse Rat kann beschliessen, dass mehr als 49 Prozent der gesamten Aktien
+veräussert werden. Ein solcher Beschluss sowie Beschlüsse des Grossen Rates über
+eine Fusion des AEW mit anderen Gesellschaften oder über die Einbringung des
+AEW in eine Holding-Gesellschaft, an welcher der Kanton mit weniger als
+50 Prozent beteiligt ist, unterliegen dem Referendum gemäss § 62 Abs. 1 lit. e oder
+§ 63 Abs. 1 lit. f der Kantonsverfassung. 2)
 § 20c 1) Wahrnehmung der Aktionärsrechte, Leistungsauftrag
 1
 Der Regierungsrat übt alle dem Kanton zustehenden Aktionärsrechte aus.
@@ -381,7 +358,7 @@ durch den Grossen Rat;
 b)
 wird ein Leistungsauftrag für das AEW in den Statuten oder in einem Dekret
 festgelegt.
-§ 20d 2) Kostentragung
+§ 20d 1) Kostentragung
 Die im Zusammenhang mit der Umwandlung des AEW in eine Aktiengesellschaft
 und mit der nachfolgenden Veräusserung von Aktien entstehenden Kosten werden
 der Rechnung des AEW belastet.
@@ -402,9 +379,24 @@ Gemeinden sowie der aargauischen Konsumenten von Energie zu wahren.
 Allgemeines
 1
 Der Vollzug dieses Gesetzes ist grundsätzlich Aufgabe des Regierungsrates.
+
+1)
+
+2)
+
+Eingefügt durch Gesetz vom 23. Juni 1998, in Kraft seit 1. September 1999 (AGS 1999
+S. 167).
+Fassung gemäss § 76 AbS. 6 des Gesetzes über die politischen Rechte (GPR) vom
+18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002 S. 340).
+
+7
+
+773.100
 2
+
 Die Vollzugsbehörden können öffentlich-rechtliche Körperschaften oder Private
 mit Vollzugsaufgaben betrauen, insbesondere mit der Kontrolle und Überwachung.
+
 § 23
 Sparmassnahmen
 Der Gemeinderat vollzieht die Vorschriften über Energiesparmassnahmen an
@@ -415,21 +407,8 @@ Die Zuständigkeit und das Verfahren in den Gemeinden richten sich nach den
 Vorschriften der Gesetzgebung über Raumplanung, Umweltschutz und Bauwesen.
 1
 
-1)
-
-2)
-
-8
-
-Eingefügt durch Gesetz vom 23. Juni 1998, in Kraft seit 1. September 1999 (AGS 1999
-S. 167).
-Eingefügt durch Gesetz vom 23. Juni 1998, in Kraft seit 1. September 1999 (AGS 1999
-S. 167).
-
-773.100
 § 24
 Vollzug von Bundesrecht
-1
 Der Regierungsrat erlässt die nötigen Vorschriften zum Vollzug des
 Bundesbeschlusses für eine sparsame und rationelle Energienutzung (Energienutzungsbeschluss, ENB) 1) und der zugehörigen Verordnung über eine sparsame
 und rationelle Energienutzung (Energienutzungsverordnung, ENV) 2).
@@ -440,6 +419,8 @@ Vollzugsvorschriften.
 3
 Soweit das Bundesrecht für bestimmte Verfahren die Zuständigkeit einer
 kantonalen Stelle verlangt, wird diese vom Regierungsrat bezeichnet.
+1
+
 § 25
 Erfolgskontrolle
 Der Regierungsrat erstattet dem Grossen Rat alle 4 Jahre Bericht über den Stand
@@ -466,6 +447,15 @@ von den Vorschriften dieses Gesetzes oder seinen Ausführungsbestimmungen
 zulassen.
 1
 
+1)
+2)
+
+8
+
+Heute: Energiegesetz (EnG) vom 26. Juni 1998 (SR 730.0)
+Heute: Energieverordnung (EnV) vom 7. Dezember 1998 (SR 730.01)
+
+773.100
 § 27
 Auskunftspflicht
 1
@@ -476,15 +466,6 @@ unterstützen oder zu dulden.
 Das Fabrikations- und Geschäftsgeheimnis sowie der Schutz der persönlichen
 Verhältnisse werden durch das Amtsgeheimnis gewährleistet.
 
-1)
-2)
-
-Heute: Energiegesetz (EnG) vom 26. Juni 1998 (SR 730.0)
-Heute: Energieverordnung (EnV) vom 7. Dezember 1998 (SR 730.01)
-
-9
-
-773.100
 7. Schlussbestimmungen
 § 28
 Verwaltungsgebühren
@@ -521,46 +502,46 @@ Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen
 Strafgesetzbuches 2) Anwendung.
 1
 
-§ 31
-Strafverfahren
-Für Untersuchung und Beurteilung der Übertretung dieses Gesetzes sind die
-strafrichterlichen Behörden zuständig.
-
-1
-
 1)
 
 2)
-
-10
 
 Fassung gemäss Ziff. 12. des Gesetzes über die Umsetzung der neuen Bundesgesetzgebung
 im Strafrecht und Strafprozessrecht vom 18. März 2008, in Kraft seit 1. Januar 2009
 (AGS 2008 S. 418).
 SR 311.0
 
-773.100
-2
+9
 
+773.100
+§ 31
+Strafverfahren
+1
+Für Untersuchung und Beurteilung der Übertretung dieses Gesetzes sind die
+strafrichterlichen Behörden zuständig.
+2
 Der Gemeinderat kann Bussen bis Fr. 2'000.– durch Strafbefehl aussprechen. Für
-das Verfahren gelten die Vorschriften der Gemeindegesetzgebung 1). Kommt eine
-Busse von über Fr. 2'000.– in Frage, so erstattet der Gemeinderat beim Bezirksamt
-Strafanzeige. 2)
+das Verfahren gelten die Vorschriften der Gemeindegesetzgebung. Kommt eine
+Busse von über Fr. 2'000.– in Frage, erstattet der Gemeinderat bei der
+Staatsanwaltschaft für die Bezirke Strafanzeige. 1)
+3
+Kanton und Gemeinden haben im Strafverfahren die Rechte einer Partei und
+können sich durch ihre Organe vertreten lassen.
 § 32
 Inkraftsetzung
 1
 Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat
 bestimmt den Zeitpunkt des Inkrafttretens.
-§ 33
 Aufhebung bisherigen Rechts
+§ 33
 1
 Durch dieses Gesetz werden aufgehoben:
 a)
 das Gesetz über die kantonale Elektrizitätsversorgung vom 30. Oktober
-1913 3);
+1913 2);
 b)
 das Dekret über die Organisation und Verwaltung des Aargauischen
-Elektrizitätswerkes vom 25. Februar 1975 4).
+Elektrizitätswerkes vom 25. Februar 1975 3).
 
 Aarau, den 9. März 1993
 
@@ -569,21 +550,16 @@ DEISS
 Staatsschreiber
 i.V. MEIER
 
-Inkrafttreten: 1. September 1995 5)
+Inkrafttreten: 1. September 1995 4)
 
 1)
 2)
-
 3)
 4)
-5)
 
-SAR 171.100
-Fassung gemäss Ziff. 12. des Gesetzes über die Umsetzung der neuen Bundesgesetzgebung
-im Strafrecht und Strafprozessrecht vom 18. März 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 418).
+10
+
+Fassung vom 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-3)
 AGS Bd. 2 S. 59
 AGS Bd. 9 S. 41
 RRB vom 21. Juni 1995 (AGS 1995 S. 106).
-
-11
