@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.250"
 title: "Gesetz über die Unterstützung Bedürftiger"
 lang: "rm"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/44529/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44531/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8273"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ socialas sco er donaziuns da terzas persunas.
 2) CS 210; vesair latiers la OCG davart il pajament anticipà da contribuziuns al
 
 mantegniment per uffants minorens, DG 215.050
-1-1-2010
+1-1-2011
 
 1
 
@@ -115,7 +115,7 @@ davart las persunas estras e davart ils fatgs d'asil; DG 618.100; entrà en vigu
 
 2
 
-1-1-2010
+1-1-2011
 
 Lescha chantunala da sustegn
 
@@ -168,7 +168,7 @@ zercladur 1993, 198; PCG 1993/94, 325 ed 881
 4) versiun tenor il conclus dal pievel dals 12 da zercladur 1994; vesair A tar l'art. 5
 5) CS 851.1
 
-1-1-2010
+1-1-2011
 
 3
 
@@ -247,7 +247,7 @@ persunas parentas.
 
 4
 
-1-1-2010
+1-1-2011
 
 Lescha chantunala da sustegn
 
@@ -315,7 +315,7 @@ basegnusas, CS 851.1
 4) DG 546.300
 5) versiun tenor il conclus dal pievel dals 12 da zercladur 1994; vesair A tar l'art. 5
 
-1-1-2010
+1-1-2011
 
 5
 
@@ -340,6 +340,20 @@ la regenza
 
 Cussegliaziun
 
+Art. 18
+La regenza surveglia l'applicaziun da questa lescha.
+2
+Da vischnancas che n'observan betg las directivas relaschadas po ella –
+suenter ch'ella ha smanatschà quellas – retrair per in tschert temp dal
+tuttafatg u per part las contribuziuns chantunalas ch'èn previsas en questa
+lescha.
+Art. 19
+Il post chantunal cumpetent per il sustegn stat a disposiziun a las
+autoritads communalas cun vusch consultativa.
+
+V.
+Punibilitad
+
 17
 
 2)Il
@@ -356,66 +370,83 @@ chantunalas
 
 1
 
-Art. 18
-La regenza surveglia l'applicaziun da questa lescha.
-2
-Da vischnancas che n'observan betg las directivas relaschadas po ella –
-suenter ch'ella ha smanatschà quellas – retrair per in tschert temp dal
-tuttafatg u per part las contribuziuns chantunalas ch'èn previsas en questa
-lescha.
-Art. 19
-Il post chantunal cumpetent per il sustegn stat a disposiziun a las
-autoritads communalas cun vusch consultativa.
+Disposiziuns penalas 4)
 
-V.
-
-Disposiziuns finalas
-
-Art.
-
-20
-
-Execuziun
-
-Il cussegl grond relascha l'ordinaziun executiva necessaria 4).
-
-Entrada en vigur,
-aboliziun e
-midada dal dretg
-vertent
-
-Art. 21
+Art. 19a 5)
 1
-Questa lescha entra en vigur il 1. da schaner 1979.
-2
-Il fond poveril sto vegnir schlià sur il quint administrativ.
-3
-Il mument da l'entrada en vigur da questa lescha vegn abolida la lescha
-davart il provediment public dals povers dals 24 d'avrigl 1955 5).
+Premess che l'act na vegnia betg smanatschà cun in chasti pli grev tenor
+autras prescripziuns vegn chastià cun multa tgi che:
+a) surdovra l'agid da sustegn public u l'agid da sustegn d'utilitad
+publica;
+b) dovra sustegn e na suonda betg las directivas ch'el ha survegnì sin
+basa da questa lescha.
 1) DG 546.300
 2) versiun tenor il conclus dal pievel dals 12 da zercladur 1994; vesair A tar l'art. 5
 3) DES
-4) DG 546.260
-5) vDG 1431 e revisiun dal CUL 1967, 356
+4) versiun tenor la cifra 12 da l'agiunta tar la LItCPP, FUC 2010, 2435; entrà en
+
+vigur il 1. da schaner 2011
+5) integraziun tenor la cifra 12 da l'agiunta tar la LItCPP, FUC 2010, 2436; entrà
+
+en vigur il 1. da schaner 2011
 
 6
 
-1-1-2010
+1-1-2011
 
 Lescha chantunala da sustegn
 
 546.250
 
+Cuntravenziuns cunter questas disposiziuns vegnan giuditgadas da las
+autoritads penalas ordinarias.
+3
+Il dretg da far ina denunzia penala sa drizza tenor il cudesch da
+procedura penala 1) e tenor la lescha introductiva chantunala 2).
+2
+
+VI.
+
+Disposiziuns finalas 3)
+
+Art.
+
+20
+
+Il cussegl grond relascha l'ordinaziun executiva necessaria 4).
+
+Execuziun
+
+Art. 21
+1
+Entrada en vigur,
+Questa lescha entra en vigur il 1. da schaner 1979.
+aboliziun e
+2
+Il fond poveril sto vegnir schlià sur il quint administrativ.
+midada dal dretg
+vertent
+3
+Il mument da l'entrada en vigur da questa lescha vegn abolida la lescha
+5)
+davart il provediment public dals povers dals 24 d'avrigl 1955 .
+4
 Il medem mument vegn midà l'artitgel 31bis alinea 1 da la lescha davart
 il commerzi ambulant e la polizia da gieus e da films dals 16 d'october
-1966 1) sco suonda:
+1966 6) sco suonda:
 5
 «Il cussegl grond regla en ordinaziuns la polizia da lottarias, da gieus e
 da films sco er las collectas.»
-4
 
-1) DG 935.100
+1) CS 312.0
+2) DG 350.100
+3) versiun tenor la cifra 12 da l'agiunta tar la LItCPP, FUC 2010, 2436; entrà en
 
-1-1-2010
+vigur il 1. da schaner 2011
+4) DG 546.260
+5) vDG 1431 e revisiun dal CUL 1967, 356
+6) DG 935.100
+
+1-1-2011
 
 7

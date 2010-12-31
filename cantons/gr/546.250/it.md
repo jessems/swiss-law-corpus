@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.250"
 title: "Gesetz über die Unterstützung Bedürftiger"
 lang: "it"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/44529/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44531/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8273"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ negli ospedali, negli ospizi e istituti simili.
 2) RS 210; vedi l'ordinanza del Gran Consiglio sull'anticipazione di contributi per
 
 il mantenimento di figli minorenni, CSC 215.050
-1.1.2010
+1.1.2011
 
 1
 
@@ -124,7 +124,7 @@ sugli stranieri e sull'asilo; CSC 618.100; entrata in vigore il 1° agosto 2009
 
 2
 
-1.1.2010
+1.1.2011
 
 Legge sull'assistenza
 
@@ -181,7 +181,7 @@ d'assistenza da essi dovute.
 6) Testo giusta decreto popolare del 12 giu. 1994
 7) Testo giusta decreto popolare del 12 giu. 1994
 
-1.1.2010
+1.1.2011
 
 3
 
@@ -243,7 +243,7 @@ Il Gran Consiglio accorda un credito annuo per aiuti in casi speciali.
 
 4
 
-1.1.2010
+1.1.2011
 
 Legge sull'assistenza
 
@@ -289,34 +289,49 @@ Art. 19
 Il competente Organo cantonale di assistenza pubblica è a disposizione Consulenza
 delle autorità comunali per consigli.
 
-V.
-
-Disposizioni finali
-
-Art. 20
-Il Gran Consiglio emana un'ordinanza d'esecuzione. 5)
-
-Esecuzione
-
 1) Testo giusta decreto popolare del 12 giu. 1994
 2) CSC 546.300
 3) Testo giusta decreto popolare del 12 giu. 1994
 4) DEPS
-5) CSC 546.260
 
-1.1.2010
+1.1.2011
 
 5
 
 546.250
+
+Legge sull'assistenza
+
+V.
+Punibilità
+
+Disposizioni penali 1)
+
+Art. 19a 2)
+1
+Se per l'atto non è comminata una pena più grave secondo altre disposizioni, è punito con la multa chi:
+a) abusa delle prestazioni assistenziali di istituzioni pubbliche o di
+pubblica utilità;
+b) quale persona bisognosa di assistenza non rispetta le istruzioni che le
+vengono impartite in virtù della presente legge.
+2
+Infrazioni alla presente disposizione sono giudicate dalle autorità penali
+ordinarie.
+3
+Il diritto di presentare denuncia penale si conforma al Codice di procedura penale 3) e alla legislazione d'applicazione cantonale 4).
+
+VI.
+Esecuzione
 
 Entrata in vigore,
 abrogazioni e
 modifiche
 legislative
 
-Legge sull'assistenza
+Disposizioni finali 5)
 
+Art. 20
+Il Gran Consiglio emana un'ordinanza d'esecuzione. 6)
 Art. 21
 1
 La presente legge entra in vigore il 1o gennaio 1979.
@@ -324,18 +339,30 @@ La presente legge entra in vigore il 1o gennaio 1979.
 Il fondo pauperile è da sopprimere assegnando i mezzi al conto amministrativo.
 3
 Alla data dell'entrata in vigore della presente legge è abrogata la legge
-sulla pubblica assistenza nel Cantone dei Grigioni del 24 aprile 1955. 1)
+sulla pubblica assistenza nel Cantone dei Grigioni del 24 aprile 1955. 7)
 4
 Contemporaneamente l'articolo 31bis capoverso 1 della legge del 16
 ottobre 1966 sulle professioni ambulanti e la polizia dei giochi e dei
-film 2) viene così nuovamente formulato:
+film 8) viene così nuovamente formulato:
 5
 «Il Gran Consiglio regola mediante ordinanze la polizia delle lotterie, dei
 giochi e dei film e le collette.»
 
-1) PDG, 546, con revisione nella RC 1967, 356
-2) CSC 935.100
+1) Testo giusta numero 12 dell'appendice LACPP, FUC 2010, 2465; entrato in
+
+vigore il 1° gennaio 2011
+2) Introduzione giusta numero 12 dell'appendice LACPP, FUC 2010, 2465; entrata
+
+in vigore il 1° gennaio 2011
+3) RS 312.0
+4) CSC 350.100
+5) Testo giusta numero 12 dell'appendice LACPP, FUC 2010, 2466; entrato in
+
+vigore il 1° gennaio 2011
+6) CSC 546.260
+7) PDG, 546, con revisione nella RC 1967, 356
+8) CSC 935.100
 
 6
 
-1.1.2010
+1.1.2011
