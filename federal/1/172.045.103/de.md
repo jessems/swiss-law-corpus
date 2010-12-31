@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/704"
 title: "Verordnung vom 8. November 2006 über die Gebühren des VBS (Gebührenverordnung VBS, GebV-VBS)"
 short: "GebV-VBS"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-704-20070101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-704-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 172.045.103
 
 (Gebührenverordnung VBS, GebV-VBS)
-vom 8. November 2006 (Stand am 28. November 2006)
+vom 8. November 2006 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes vom
@@ -81,6 +81,12 @@ Gemäss Bundesgesetzgebung erhobene Gebühren und Kosten
 
 erheblicher Beanspruchung von Personal oder Material holt sie vor der Erteilung der
 Bewilligung die Zustimmung des Generalsekretariates des VBS ein.
+Art. 4a3
+
+Kosten für den Betrieb der Nationalen Alarmzentrale (NAZ)
+
+Die Betreiber von Kernanlagen haben sich an den Kosten für den Betrieb der NAZ
+im Bundesamt für Bevölkerungsschutz BABS zu beteiligen, soweit deren Aufwendungen die Kernanlagen betreffen.
 Art. 5
 
 Gebührenbemessung
@@ -91,17 +97,26 @@ sofern im Anhang keine Pauschale dafür festgelegt ist.
 2 Wird die Gebühr nach Aufwand berechnet, so gelten dafür die Stundenansätze
 
 gemäss Anhang. In den Stundenansätzen sind die Kosten des üblicherweise benötigten Materials enthalten.
-3 In den Flugstundenansätzen sind die Kosten für Flugbegleitung (Cabin Crew),
+3 Flugdienstleistungen
 
-Unterkunft der Crew, Catering, spezielle Versicherungen (z.B. für Einsätze in Krisengebieten) sowie für Vor- und Nachbearbeitung nicht enthalten. Sie werden als
-Auslagen gesondert in Rechnung gestellt.
-4 Stundenansätze
+werden zu den vollen Kosten in Rechnung gestellt. Die
+Kosten setzen sich zusammen aus den Stundenansätzen für Flugdienstleistungen der
+Luftwaffe gemäss Anhang Ziffer 2 und den Auslagen für:
+a.
 
-für Flugdienstleistungen der Luftwaffe, die im Anhang nicht
-enthalten sind, werden im Rahmen der bestehenden Ansätze nach Ziffer 2 des
-Anhangs festgesetzt.
+speziell abzuschliessende Versicherungen;
 
-5 Als Auslage gilt zusätzlich zu den Auslagen nach Artikel 6 Absatz 2 AllgGebV3
+b.
+
+nicht mit dem eigentlichen Flug zusammenhängende Leistungen, die durch
+die Luftwaffe auf Wunsch des Bestellers ausnahmsweise vermittelt werden;
+
+c.
+
+erhebliche treibstoffbedingte Mehr- oder Minderkosten.4
+
+4 …5
+5 Als Auslage gilt zusätzlich zu den Auslagen nach Artikel 6 Absatz 2 AllgGebV6
 
 die Mehrwertsteuer.
 Art. 6
@@ -109,6 +124,14 @@ Art. 6
 Zuschlag
 
 Ein Zuschlag von höchstens 50 Prozent wird erhoben:
+
+3
+4
+5
+6
+
+2
+
 a.
 
 für Arbeitsleistungen, die ausserhalb der normalen Arbeitszeit oder die auf
@@ -119,12 +142,24 @@ b.
 für Material, das für den gewünschten Arbeitseinsatz zusätzlich beschafft
 werden muss, oder für besonders hohen Materialaufwand.
 
+Eingefügt durch Art. 20 Ziff. 1 der Notfallschutzverordnung vom 20. Okt. 2010,
+in Kraft seit 1. Jan. 2011 (AS 2010 5191).
+Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5447).
+Aufgehoben durch Ziff. I der V vom 17. Nov. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5447).
+SR 172.041.1
+
+Gebührenverordnung VBS
+
 Art. 7
+
+172.045.103
 
 Verzicht auf Gebührenerhebung, Herabsetzung und Erlass
 von Gebühren
 
-1 Über den Verzicht auf Gebühren im Sinne von Artikel 3 Absatz 2 AllgGebV4
+1 Über den Verzicht auf Gebühren im Sinne von Artikel 3 Absatz 2 AllgGebV7
 
 sowie über die Stundung, die Herabsetzung und den Erlass der Gebühren im Sinne
 von Artikel 13 AllgGebV entscheidet das Generalsekretariat des VBS.
@@ -133,57 +168,29 @@ von Artikel 13 AllgGebV entscheidet das Generalsekretariat des VBS.
 Gemeinden und andere öffentlich-rechtliche Körperschaften bezahlen
 keine Gebühren, wenn sie gegenüber dem Bund für gleichzeitig erbrachte Leistungen ebenfalls keine Gebühren erheben oder wenn sie an Stelle der Gebühr eine
 entsprechende Gegenleistung erbringen.
-
-3
-4
-
-2
-
-SR 172.041.1
-SR 172.041.1
-
-Gebührenverordnung VBS
-
 Art. 8
-
-172.045.103
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 21. Dezember 19905 über Dienstleistungen und die Gebührenerhebung durch das VBS wird aufgehoben.
+Die Verordnung vom 21. Dezember 19908 über Dienstleistungen und die Gebührenerhebung durch das VBS wird aufgehoben.
 Art. 9
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 8. Dezember 19976 über den Einsatz militärischer Mittel für
-zivile und ausserdienstliche Tätigkeiten wird wie folgt geändert:
-Art. 1
-...
-Art. 6 Abs. 3
-...
-Art. 7 Abs. 4
-Aufgehoben
-Gliederungstitel vor Art. 10
-...
-Art. 10
-...
-Art. 11 und 12
-Aufgehoben
-Art. 13 Abs. 1
-...
-Art. 17 Abs. 3
-...
+…9
 Art. 10
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-5
-6
+7
+8
+9
 
+SR 172.041.1
 [AS 1991 91, 1997 2779 Ziff. II 27, 1998 2653, 2002 127]
-SR 510.212. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2006 4647 konsultiert werden.
 
 3
 
@@ -191,15 +198,13 @@ SR 510.212. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass
 
 Gemäss Bundesgesetzgebung erhobene Gebühren und Kosten
 
-Anhang
+Anhang10
 (Art. 5)
 
-Gebührenansätze
+Stundenansätze und Pauschalen
 1
 
-2
-
-Stundensätze für Bundespersonal
+Stundenansätze für Bundespersonal
 Stufe
 
 Franken pro Stunde
@@ -209,50 +214,70 @@ nach Funktionsstufe
 
 90.– bis 150.–
 
-Flugdienstleistungen der Luftwaffe
+2
+
+Stundenansätze für Flugdienstleistungen der Luftwaffe
 Flugzeugtyp
 
-Franken pro Stunde)
+Franken pro Stunde
 
 2.1
 
 Falcon 50
 
-8 000.–
+8 600.–
 
 2.2
 
 Excel Citation
 
-5 500.–
+6 200.–
 
 2.3
 
-Lear Jet
+Beech 1900D
 
-5 000.–
+4 650.–
 
 2.4
 
-Super Puma/Cougar
+Super King Air
 
-10 500.–
+4 500.–
 
 2.5
 
-Dauphin
+Porter PC-6
 
-6 200.–
+2 300.–
 
 2.6
 
-Alouette III
+PC-12
 
-2 600.–
+5 000.–
 
 2.7
 
-Drohne ADS-95 (ohne Begleitung durch Alouette III)
+Twin Otter
+
+3 200.–
+
+2.8
+
+Super Puma/Cougar
+
+10 900.–
+
+2.9
+
+EC 635
+
+5 300.–
+
+2.10
+
+Drohne ADS-95 (ohne Begleitflugzeug)
 
 7 300.–
 
@@ -260,6 +285,8 @@ Drohne ADS-95 (ohne Begleitung durch Alouette III)
 
 3.1
 3.2
+
+10
 
 4
 
@@ -277,3 +304,6 @@ Prüfungsgebühren für Studierende an der EHSM
 Studiengebühren pro Semester für Studierende in Diplomstudien (Bachelor- und Masterstudium)
 
 700.–
+
+Bereinigt gemäss Ziff. II der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5447).
