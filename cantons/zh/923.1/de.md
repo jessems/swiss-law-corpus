@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/923.1-055.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/923.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22097"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -44,9 +44,9 @@ Gesetz über die Fischerei
 
 <sup>1</sup> Die zuständige Direktion[^3] verleiht im Übrigen die Berechtigung zum Fischfang
 
-- a. durch Verpachtung von Kleinseen, Weihern, bestimmten Strecken von Flüssen und Bächen oder ganzen Bachläufen sowie Kanälen als für sich geschlossene Reviere;
-- b. durch Verpachtung der Garn-, Netz- und Reusenfischerei im Zürichsee, Greifensee und Pfäffikersee als für sich geschlossene Berufsfischerpachten;
-- c. durch Ausgabe von Patenten getrennt für den Zürichsee, Greifensee, Pfäffikersee und in den Fällen von § 20 jeweils für die von der zuständigen Direktion[^3] bestimmten und in den Patenten angeführten Arten der Fangausübung;
+- a. durch Verpachtung von Kleinseen, Weihern, bestimmten Strecken von Flüssen und Bächen oder ganzen Bachläufen sowie Kanälen als für sich geschlossene Reviere,
+- b. durch Verpachtung der Garn-, Netz- und Reusenfischerei im Zürichsee, Greifensee und Pfäffikersee als für sich geschlossene Berufsfischerpachten,
+- c. durch Ausgabe von Patenten getrennt für den Zürichsee, Greifensee, Pfäffikersee und in den Fällen von § 20 jeweils für die von der zuständigen Direktion[^3] bestimmten und in den Patenten angeführten Arten der Fangausübung,
 - d. durch Abgabe von Fischereikarten auf Antrag der Pächter zur Fangausübung in bestimmten Revieren.
 
 <sup>2</sup> Die Verpachtung erfolgt für eine Periode von höchstens acht Jahren.
@@ -57,7 +57,7 @@ Gesetz über die Fischerei
 
 <sup>1</sup> Der Inhaber einer Fischereiberechtigung ist verpflichtet, bei der Ausübung des Fanges den Ausweis auf sich zu tragen und ihn auf Verlangen der Fischereiaufseher, der Polizeiorgane, der Fischereipächter oder der Grundbesitzer vorzuweisen.
 
-<sup>2</sup> Die Ausweispflicht gilt auch für Personen, welche den Fang auf Grund eines Sonderrechts ausüben.
+<sup>2</sup> Die Ausweispflicht gilt auch für Personen, welche den Fang aufgrund eines Sonderrechts ausüben.
 
 ###### § 6 3. Mindestalter
 
@@ -69,11 +69,11 @@ Gesetz über die Fischerei
 
 <sup>1</sup> Von der Verleihung einer Fischereiberechtigung sind ausgeschlossen:
 
-- a. Personen, die durch rechtskräftiges Urteil von der Fischereiberechtigung ausgeschlossen sind;
+- a. Personen, die durch rechtskräftiges Urteil von der Fischereiberechtigung ausgeschlossen sind,
 - b. Personen, die einmal wegen schwerer oder mehrmals wegen leichter Verletzung der Fischerei- und Jagdvorschriften bestraft worden sind. Von der Pacht sind zudem ausgeschlossen:
-- c. Personen, die mit der Bezahlung von Steuern im Verzug sind;
-- d. Unmündige, Bevormundete und Verbeiständete;
-- e. Personen, die für sich oder ihre Angehörigen öffentliche Unterstützung beziehen oder eine solche nicht zurückerstattet haben;
+- c. Personen, die mit der Bezahlung von Steuern im Verzug sind,
+- d. Unmündige, Bevormundete und Verbeiständete,
+- e. Personen, die für sich oder ihre Angehörigen öffentliche Unterstützung beziehen oder eine solche nicht zurückerstattet haben,
 - f. Personen, auf welche infolge Konkurses oder fruchtloser Pfändung Verlustscheine bestehen, sofern sie nicht nachweisen, dass diese durch Zahlung, Nachlass oder Verzicht der Gläubiger hinfällig geworden sind, sowie Personen, gegen die der Konkurs mangels Aktiven eingestellt worden ist.
 
 <sup>2</sup> In den Fällen gemäss lit. b verfügt die zuständige Direktion[^3] im Einzelfall eine ein- bis zehnjährige administrative Sperrfrist, welche vom Datum des Strafurteils an läuft.
@@ -106,7 +106,7 @@ Gesetz über die Fischerei
 
 <sup>5</sup> Die Verpachtung ist öffentlich auszuschreiben. Die zuständige Direktion[^3] kann jedoch bestimmte Bachabschnitte, Kanäle, Weiher und andere geschlossene Gewässer unter anderem für Zwecke der ökologischen Forschung freihändig verpachten oder für die Aufzucht von Fischen selbst beanspruchen.
 
-<sup>6</sup> Die zuständige Direktion[^3] verpachtet die Fischgewässer auf Grund des Zustandes im Zeitpunkt der Verpachtung ohne Übernahme einer Garantie für den Fischbestand.
+<sup>6</sup> Die zuständige Direktion[^3] verpachtet die Fischgewässer aufgrund des Zustandes im Zeitpunkt der Verpachtung ohne Übernahme einer Garantie für den Fischbestand.
 
 ###### § 11 Unterpacht, Stellvertretung und Karten
 
@@ -168,7 +168,7 @@ Der Regierungsrat kann auf Beginn jeder Pachtperiode die Berechtigung zur Angelf
 
 ###### § 21[^5] Beschränkungen
 
-Die zuständige Direktion kann die Ausgabe von Patenten auf Grund fischereiwirtschaftlicher oder anderer öffentlicher Interessen beschränken
+Die zuständige Direktion kann die Ausgabe von Patenten aufgrund fischereiwirtschaftlicher oder anderer öffentlicher Interessen beschränken
 
 ###### § 22 Rückerstattung von Gebühren
 
@@ -248,7 +248,7 @@ Der zuständigen Direktion[^3] ist eine beratende Fischereikommission beigegeben
 
 <sup>2</sup> Die zuständige Direktion[^3] kann nebenamtliche Fischereiaufseher ernennen. Sie regelt deren Ausbildung.
 
-<sup>3</sup> Die Fischereiaufseher sind vom Statthalter ins Handgelübde zu nehmen. Ihren Meldungen kommt die nämliche Beweiskraft zu wie denjenigen der Polizeiangestellten gemäss der Strafprozessordnung[^7].
+<sup>3</sup> Die Fischereiaufseher sind vom Statthalter ins Handgelübde zu nehmen.[^7]
 
 <sup>4</sup> Die besondern Bestimmungen für die Grenzgewässer bleiben vorbehalten.
 
@@ -290,7 +290,7 @@ Der Regierungsrat erlässt eine Verordnung[^9] zu diesem Gesetz.
 [^4]: SR 220.
 [^5]: Fassung gemäss G vom 10. Mai 2004 (OS 59, 247). In Kraft seit 1. Januar 2005 (OS 59, 385).
 [^6]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^7]: LS 321.
+[^7]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 587; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^8]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 [^9]: LS 923.11.
 [^10]: Vom Eidgenössischen Departement des Innern genehmigt am 12. Juli 1977.
