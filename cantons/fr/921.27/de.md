@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/18269/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "pdf"
 ---
@@ -39,6 +39,14 @@ erschwerten Arbeitsbedingungen Rechnung trägt.
 gelegenen Staatswälder, die Anrecht auf eine Zulage geben.
 3 Die Forstkreisingenieurin oder der Forstkreisingenieur bestimmt, wer
 Anspruch auf eine Zulage hat.
+Art. 2
+
+Betrag
+
+1 Die
+
+Zulage beträgt 127 Franken monatlich und wird am Ende jedes
+Monats ausgerichtet.
 
 1
 
@@ -46,11 +54,8 @@ Forstpersonal, besondere Entschädigungen – R
 
 921.27
 
-Art. 2
-Betrag
-1 Die Zulage beträgt 127 Franken monatlich und wird am Ende jedes
-Monats ausgerichtet.
 2 Die Zulage der Forstwartlehrlinge beträgt 80.40 Franken monatlich und
+
 wird am Ende jedes Monats ausgerichtet.
 3 Die vorübergehend angestellten Arbeiterinnen und Arbeiter erhalten eine
 Zulage von 70 Rappen je Stunde.
@@ -70,20 +75,13 @@ d) die Gruppenleiterinnen und -leiter, die mit dem Personen- oder
 Gütertransport beauftragt sind.
 Art. 4
 Betrag und Ausrichtung
-1 Die Entschädigung beträgt 1465 Franken im Jahr für die Berechtigten
-nach Artikel 3 Bst. a, b und c und 85 Rappen pro Kilometer für die
+1 Die Entschädigung beträgt 1534 Franken im Jahr für die Berechtigten
+nach Artikel 3 Bst. a, b und c und 89 Rappen pro Kilometer für die
 Berechtigten nach Artikel 3 Bst. d.
 2 Die Entschädigung wird wie folgt ausgerichtet:
 a) den Berechtigten nach Artikel 3 Bst. a, b und c am Ende des Jahres,
 nach Beschäftigungsdauer;
 b) den Berechtigten nach Artikel 3 Bst. d am Ende jedes Monats.
-
-2
-
-Forstpersonal, besondere Entschädigungen – R
-
-921.27
-
 3. Entschädigung für die Verpflegung am Arbeitsort
 Art. 5
 Berechtigte
@@ -94,7 +92,15 @@ Mittagessen nicht zu Hause einnehmen können, weil sie an einem Ort
 arbeiten, der mehr als zwanzig Minuten von ihrem Wohnort entfernt ist (40
 Minuten Hin- und Rückweg), erhalten eine Entschädigung für eine
 Hauptmahlzeit.
+
+2
+
+Forstpersonal, besondere Entschädigungen – R
+
+921.27
+
 2 Die Pause, in der das Mittagessen eingenommen wird, zählt nicht als
+
 Arbeitszeit.
 Art. 6
 
@@ -124,8 +130,8 @@ Betrag
 
 1 Die Entschädigung beträgt 970 Franken im Jahr. Für die Arbeiterinnen
 
-und Arbeiter, die kaum oder nie eine Sicherheitsausrüstung benötigen,
-kann die Entschädigung gekürzt oder ganz gestrichen werden.
+und Arbeiter, die kaum oder nie eine Sicherheitsausrüstung benötigen, kann
+die Entschädigung gekürzt oder ganz gestrichen werden.
 2 Die Forstkreisingenieurin oder der Forstkreisingenieur bestimmt die
 Anspruchsberechtigten und setzt die ihnen zustehenden Beträge fest.
 3 Die Entschädigung der Forstwartlehrlinge im ersten Jahr wird bei Antritt
@@ -134,21 +140,25 @@ und dritten Lehrjahr erhalten am Ende jedes Monats eine Entschädigung
 von 80.85 Franken. Die Entschädigung der Forstwartinnen und Forstwarte
 und Waldarbeiterinnen und Waldarbeiter wird am Ende jedes Monats
 ausgerichtet. Försterinnen und Förster erhalten sie jeweils im Dezember.
+5. Entschädigung für die Miete eines Arbeitsraumes
+Art. 9
+
+Berechtigte
+
+1 Försterinnen oder Förster, die im Rahmen ihrer Tätigkeit einen Teil ihres
+
+Wohnraums für dienstliche Zwecke verwenden (Büroarbeit), erhalten eine
+Entschädigung.
+2 Die Forstkreisingenieurin oder der Forstkreisingenieur bestimmt die
+Anspruchsberechtigten gemäss den folgenden Kriterien: tatsächliche
+Nutzung eines Teils des Wohnraums, Vorhandensein angemessener
+
 3
 
 Forstpersonal, besondere Entschädigungen – R
 
 921.27
 
-5. Entschädigung für die Miete eines Arbeitsraumes
-Art. 9
-Berechtigte
-1 Försterinnen oder Förster, die im Rahmen ihrer Tätigkeit einen Teil ihres
-Wohnraums für dienstliche Zwecke verwenden (Büroarbeit), erhalten eine
-Entschädigung.
-2 Die Forstkreisingenieurin oder der Forstkreisingenieur bestimmt die
-Anspruchsberechtigten gemäss den folgenden Kriterien: tatsächliche
-Nutzung eines Teils des Wohnraums, Vorhandensein angemessener
 Ausrüstung, regelmässig zu leistende, beträchtliche administrative Arbeit,
 Unmöglichkeit, diese Arbeit im Kreisbüro zu erledigen.
 Art. 10
@@ -159,7 +169,6 @@ Betrag und Ausrichtung
 2 Die Entschädigung wird jedes Jahr im Dezember ausgerichtet, das erste
 
 Mal im Dezember 1991.
-
 5a. Entschädigung für die Benutzung der persönlichen
 Informatikausrüstung
 Art. 10a
@@ -175,46 +184,49 @@ Anspruchsberechtigten gemäss den folgenden Kriterien: Die vorhandene
 Ausrüstung ist zweckmässig, die regelmässig zu leistende administrative
 Arbeit ist beträchtlich und es ist nicht möglich, diese Arbeit im Kreisbüro
 zu erledigen.
-Art. 10b Betrag und Ausrichtung
-Die Höhe der Entschädigung wird vom Amt für Wald, Wild und
-Fischerei aufgrund einer vom Amt für Informatik und Telekommunikation
+Art. 10b
+
+Betrag und Ausrichtung
+
+1 Die Höhe der Entschädigung wird vom Amt für Wald, Wild und Fischerei
+
+aufgrund einer vom Amt für Informatik und Telekommunikation
 genehmigten Weisung festgelegt. Die Höhe der Entschädigung hängt vor
 allem von der Art sowie der Häufigkeit der Benutzung der
 Informatikausrüstung und davon ab, ob sie möglicherweise gleichzeitig zu
 anderen Zwecken genutzt werden kann.
 2 Die Entschädigung wird jedes Jahr im Dezember ausgerichtet.
-1
+6. Anpassung der Entschädigungen
+Art. 11
+1 Die Entschädigung für die persönliche Sicherheitsausrüstung entspricht
 
+den tatsächlichen Kosten gemäss SUVA. Sie wird jedes Jahr dem Betrag in
+der Broschüre «Persönliche Schutzausrüstung für das Forstpersonal», die
+jährlich von der SUVA herausgegeben wird, angepasst.
+2 Die Entschädigung nach Artikel 2 entspricht dem Landesindex der
+Konsumentenpreise, Stand November 2007, die Entschädigungen nach
+Artikel 4 Abs. 1 und 11a Abs. 5 entsprechen den per 1. Januar 2011
 4
 
 Forstpersonal, besondere Entschädigungen – R
 
 921.27
 
-6. Anpassung der Entschädigungen
-Art. 11
-1 Die Entschädigung für die persönliche Sicherheitsausrüstung entspricht
-den tatsächlichen Kosten gemäss SUVA. Sie wird jedes Jahr dem Betrag in
-der Broschüre «Persönliche Schutzausrüstung für das Forstpersonal», die
-jährlich von der SUVA herausgegeben wird, angepasst.
-2 Die Entschädigung nach Artikel 2 entspricht dem Landesindex der
-Konsumentenpreise, Stand November 2007, die Entschädigungen nach
-Artikel 4 Abs. 1 und 11a Abs. 5 entsprechen den per 1. Juli 2008
 berechneten Kosten, und die Entschädigung nach Artikel 6 entspricht dem
 Landesindex der Konsumentenpreise, Stand November 2006. Die übrigen
 Entschädigungen dieses Reglements entsprechen dem Landesindex der
-Konsumentenpreise, Stand November 1996. Sie werden gemäss Artikel
-132 StPR angepasst, der sinngemäss gilt.
-6a. Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und
-die Fischerei
+Konsumentenpreise, Stand November 1996. Sie werden gemäss Artikel 132
+StPR angepasst, der sinngemäss gilt.
+6a. Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die
+Fischerei
 Art. 11a
 
 Wildhüterin-Fischereiaufseherin, Wildhüter-Fischereiaufseher
 
 1 Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher,
 
-die wegen der Arbeit die Hauptmahlzeit nicht zu Hause einnehmen
-können, haben Anspruch auf:
+die wegen der Arbeit die Hauptmahlzeit nicht zu Hause einnehmen können,
+haben Anspruch auf:
 a) die Verpflegungsentschädigung nach Artikel 6 dieses Reglements für
 eine Hauptmahlzeit, die im Gelände eingenommen werden muss
 (Picknick);
@@ -229,15 +241,7 @@ b) von 18.30 Uhr bis 21 Uhr.
 die im Rahmen ihrer Tätigkeit einen Teil ihres Wohnraums für dienstliche
 Zwecke (Büroarbeit) oder die Aufbewahrung ihrer Ausrüstung verwenden,
 erhalten eine Entschädigung nach Artikel 10 dieses Reglements.
-
-5
-
-Forstpersonal, besondere Entschädigungen – R
-
-921.27
-
 4 Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher,
-
 die im Rahmen ihrer Tätigkeit ihre persönliche Informatikausrüstung für
 dienstliche Zwecke (Büroarbeit) benützen, erhalten eine Entschädigung
 nach Artikel 10b dieses Reglements.
@@ -246,18 +250,26 @@ die ihr Privatfahrzeug im Rahmen ihrer Tätigkeit für notwendige Fahrten
 verwenden, erhalten eine Kilometerentschädigung gemäss der Tabelle im
 Anhang II des StPR, zuzüglich 10 Rappen. Für Schwertransporte (zum
 Beispiel: Elektrofischfanggeräte, Fischbehälter) oder für Fahrten mit einem
-Anhänger beträgt die Kilometerentschädigung 85 Rappen.
-Art. 11b Hilfsaufseherinnen und Hilfsaufseher
+Anhänger beträgt die Kilometerentschädigung 89 Rappen.
+
+5
+
+Forstpersonal, besondere Entschädigungen – R
+
+Art. 11b
+
+921.27
+
+Hilfsaufseherinnen und Hilfsaufseher
+
 Nehmen Hilfsaufseherinnen und Hilfsaufseher besondere Aufgaben wahr,
-die ihnen von der Koordinatorin oder vom Koordinator der
-Aufsichtsregion oder von der Wildhüterin-Fischereiaufseherin oder vom
-Wildhüter-Fischereiaufseher, dem oder der sie unterstellt sind, übertragen
-werden, so erhalten sie eine Entschädigung nach Artikel 11a Abs. 1 und 4
-dieses Reglements.
+die ihnen von der Koordinatorin oder vom Koordinator der Aufsichtsregion
+oder von der Wildhüterin-Fischereiaufseherin oder vom WildhüterFischereiaufseher, dem oder der sie unterstellt sind, übertragen werden, so
+erhalten sie eine Entschädigung nach Artikel 11a Abs. 1 und 4 dieses
+Reglements.
 7. Inkrafttreten und Veröffentlichung
 Art. 12
 1 Dieses Reglement wird rückwirkend auf den 1. Januar 1991 in Kraft
-
 gesetzt. Die Artikel 1, 2, 5 und 6 hingegen treten erst am 1. Oktober 1991
 in Kraft.
 2
