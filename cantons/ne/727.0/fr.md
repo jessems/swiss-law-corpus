@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "727.0"
 title: "Loi sur l'utilisation du domaine public"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/56669/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56670/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10718"
 format: "pdf"
 ---
@@ -15,7 +15,11 @@ mars
 1996
 
 Loi
-sur l'utilisation du domaine public
+sur l'utilisation du domaine public (LUDP)1)
+
+Etat au
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 24 août 1994, et d'une commission
@@ -31,8 +35,8 @@ ouvrages ou des installations temporaires ou permanents.
 
 Est réservée la législation concernant les concessions hydrauliques, les
 concessions sur les grèves des lacs et cours d'eau faisant partie du domaine
-de l'Etat, ainsi que celle concernant le camping et le caravaning sur le domaine
-public de l'Etat.
+de l'Etat, ainsi que celle concernant le camping et le caravaning sur le
+domaine public de l'Etat.
 Principe
 
 Art. 2 1L'utilisation privative (usage particulier) du domaine public est soumise
@@ -76,33 +80,44 @@ c) convention
 Art. 6 La concession fait l'objet d'une convention qui en fixe le prix, la durée,
 ainsi que les droits et les obligations respectifs des parties.
 
-d) contentieux
+1)
 
-Art. 7 Les litiges entre concessionnaire et concédant relatifs aux droits et
-obligations découlant de la concession sont du ressort du Tribunal
-administratif.
-FO 1996 No 26
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+o
+FO 1996 N 26
 
 1
 
 727.0
+2)
+
+d) contentieux
+
+Art. 7 Les litiges entre concessionnaire et concédant relatifs aux droits et
+obligations découlant de la concession sont soumis, par voie d'action, au
+Tribunal cantonal, conformément à la loi sur la procédure et la juridiction
+3)
+administratives (LPJA), du 27 juin 1979 .
+
 Autorisation
 a) principe
 
 Art. 8 L'utilisation temporaire du domaine public, notamment par le dépôt de
-matériaux, la pose d'échafaudages, l'aménagement de bancs de marché ou de
-vitrines d'exposition, doit faire l'objet d'une autorisation.
+matériaux, la pose d'échafaudages, l'aménagement de bancs de marché ou
+de vitrines d'exposition, doit faire l'objet d'une autorisation.
 
 b) compétence
 
-Art. 9 1L'autorisation est délivrée par le département désigné par le Conseil
+Art. 94) 1L'autorisation est délivrée par le département désigné par le Conseil
 d'Etat, pour le domaine public cantonal, par le Conseil communal, pour le
 domaine public communal.
 2
 
 Les décisions du Conseil communal sont susceptibles d'un recours auprès du
-département, celles du département au Tribunal administratif, conformément à
-la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19791).
+département, celles du département au Tribunal cantonal, conformément à la
+LPJA.
 c) émoluments
 
 Art. 10 L'autorité peut percevoir un émolument d'utilisation du domaine
@@ -111,10 +126,16 @@ public.
 Exclusion de la
 prescription
 acquisitive
+
+Art. 11 Aucun droit ne peut être acquis par prescription sur le domaine
+public.
+
 Disposition
 transitoire
 
-Art. 11 Aucun droit ne peut être acquis par prescription sur le domaine public.
+Art. 12 Les demandes d'autorisation ou de concession d'utilisation du
+domaine public pendantes au moment de l'entrée en vigueur de la présente loi
+seront traitées selon le nouveau droit.
 
 Référendum
 
@@ -124,11 +145,6 @@ Promulgation
 
 Art. 14 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi.
-
-Art. 12 Les demandes d'autorisation ou de concession d'utilisation du
-domaine public pendantes au moment de l'entrée en vigueur de la présente loi
-seront traitées selon le nouveau droit.
-
 2
 
 Il fixe la date de son entrée en vigueur.
@@ -136,8 +152,15 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 16 octobre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-1)
+2)
+3)
+4)
 
 2
 
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 RSN 152.130
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
