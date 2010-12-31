@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/253"
 title: "Ordonnance de l’OFDF du 4 avril 2007 sur les douanes (OD-OFDF)"
 short: "OD-OFDF"
 lang: "fr"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-253-20090401-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-253-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.013
 
 (OD-AFD)
-du 4 avril 2007 (Etat le 1er avril 2009)
+du 4 avril 2007 (Etat le 1er janvier 2011)
 
 L’Administration fédérale des douanes (AFD),
 vu les art. 24, al. 4, 25, al. 3, 28, al. 2, 29, al. 1, 33, al. 2, 40, al. 1 et 3, 56, al. 1,
@@ -148,7 +148,42 @@ l’alcool4 qui sont acheminées dans un entrepôt fiscal;
 d.5 les carburants issus de matières premières renouvelables avec exonération
 fiscale selon l’art. 12b de la loi du 21 juin 1996 sur l’imposition des huiles
 minérales6.
+1bis La déclaration sommaire visée à l’art. 10 de l’accord du 25 juin 2009 entre la
+Confédération suisse et la Communauté européenne relatif à la facilitation des
+contrôles et des formalités lors du transport des marchandises ainsi qu’aux mesures
+douanières de sécurité7 est effectuée par voie électronique et est obligatoire pour les
+marchandises qui:
+
+a.
+
+sont acheminées dans le territoire douanier en provenance directe d’Etats
+avec lesquels la Suisse n’a pas conclu d’accord;
+
+b.
+
+sont acheminées hors du territoire douanier vers des Etats avec lesquels la
+Suisse n’a pas conclu d’accord.8
+
+1ter La personne assujettie à l’obligation de déclarer est:
+
+a.
+
+pour les marchandises visées à l’al. 1bis, let. a: la personne chargée de conduire la marchandise au bureau de douane conformément à l’art. 75, let. b,
+OD, à savoir l’agent de service d’escale;
+
+b.
+
+pour les marchandises visées à l’al. 1bis, let. b: la personne assujettie à
+l’obligation de déclarer visée à l’art. 26 LD.9
+
 2 La déclaration en douane électronique n’est pas obligatoire pour:
+
+4
+5
+6
+7
+8
+9
 
 a.
 
@@ -173,6 +208,21 @@ e.
 le vin naturel qui est déclaré au taux hors contingent tarifaire en dehors des
 heures d’ouverture applicables à la taxation des marchandises de commerce
 dans le bureau de douane;
+RS 680
+Introduite par le ch. I de l’O de l’AFD du 10 avril 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 2119).
+RS 641.61
+RS 0.631.242.05; FF 2009 8115
+Introduit par le ch. I de l’O de l’AFD du 16 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2011 5).
+Introduit par le ch. I de l’O de l’AFD du 16 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2011 5).
+
+3
+
+631.013
+
+Régime général
 
 f.
 
@@ -180,7 +230,7 @@ le vin naturel importé dans le cadre du contingent particulier;
 
 g.
 
-le vin naturel provenant de vignes en propre au sens de l’art. 22 de l’ordonnance du 7 décembre 1998 sur le vin7;
+le vin naturel provenant de vignes en propre au sens de l’art. 22 de l’ordonnance du 7 décembre 1998 sur le vin10;
 
 h.
 
@@ -201,12 +251,6 @@ Autorisation d’établir la déclaration en douane par voie électronique
 
 gation de déclarer qui le demande par écrit à établir la déclaration en douane par
 voie électronique si la personne:
-
-4
-5
-6
-7
-
 a.
 
 a son siège ou son domicile sur le territoire douanier;
@@ -218,19 +262,6 @@ dispose de l’équipement informatique nécessaire;
 c.
 
 fournit une sûreté pour les redevances présumées;
-
-RS 680
-Introduite par le ch. I de l’O de l’AFD du 10 avril 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 2119).
-RS 641.61
-[RO 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 annexe 4 ch. 53.
-RO 2007 6267 art. 49]. Voir actuellement l’O du 14 nov. 2007 (RS 916.140).
-
-3
-
-631.013
-
-Régime général
 
 d.
 
@@ -253,9 +284,9 @@ disposer d’un domicile de notification sur le territoire douanier;
 b.
 
 veiller à ce que l’AFD puisse accéder aux données et documents visés aux
-art. 94 à 98 OD à partir du territoire douanier.8
+art. 94 à 98 OD à partir du territoire douanier.11
 
-2 ...9
+2 ...12
 3 Si la DGD autorise la personne assujettie à l’obligation de déclarer à établir la
 
 déclaration en douane par voie électronique, celle-ci doit déclarer les marchandises
@@ -265,7 +296,25 @@ déclaration en douane électronique.
 4 La DGD attribue un numéro individuel d’entreprise à la personne assujettie à
 
 l’obligation de déclarer.
+
+10
+11
+12
+
+4
+
+[RO 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 annexe 4 ch. 53.
+RO 2007 6267 art. 49]. Voir actuellement l’O du 14 nov. 2007 (RS 916.140).
+Introduit par le ch. I de l'O de l'AFD du 27 fév. 2009, en vigueur depuis le 1er avril 2009
+(RO 2009 1147).
+Abrogé par le ch. I de l'O de l'AFD du 27 fév. 2009, avec effet au 1er avril 2009
+(RO 2009 1147).
+
+O de l’AFD sur les douanes
+
 Art. 9
+
+631.013
 
 Retrait de l’autorisation
 (art. 28, al. 2, LD)
@@ -296,21 +345,7 @@ voie électronique à titre professionnel et qui en ont la responsabilité (déc
 douane professionnels), ainsi que les numéros personnels attribués à ceux-ci.
 2 Elle annonce immédiatement toute modification à la DGD.
 
-8
-9
-
-4
-
-Introduit par le ch. I de l'O de l'AFD du 27 fév. 2009, en vigueur depuis le 1er avril 2009
-(RO 2009 1147).
-Abrogé par le ch. I de l'O de l'AFD du 27 fév. 2009, avec effet au 1er avril 2009
-(RO 2009 1147).
-
-O de l’AFD sur les douanes
-
 Art. 11
-
-631.013
 
 Identification des déclarants en douane professionnels
 (art. 28, al. 2, LD)
@@ -346,12 +381,16 @@ a.
 des conséquences des défaillances techniques, si la défaillance n’est pas due
 à une négligence grave de l’AFD;
 
-b.
+5
 
-des dommages indirects et consécutifs en relation avec la transmission électronique des données.
+631.013
+b.
 
 Art. 14
 
+Régime général
+
+des dommages indirects et consécutifs en relation avec la transmission électronique des données.
 Entretien et développement des systèmes informatiques
 (art. 28, al. 2, LD)
 
@@ -376,12 +415,8 @@ b.
 
 à la connexion, à l’exploitation et à la maintenance des lignes servant à la
 transmission des données au système informatique de l’AFD.
-5
 
-631.013
 Art. 16
-
-Régime général
 
 Acceptation de la déclaration en douane électronique
 (art. 33, al. 2, LD)
@@ -410,7 +445,14 @@ d’accompagnement nécessaires au bureau de douane. Les marchandises sont répu
 
 déclarer doit présenter au bureau de douane les éventuels documents de transit, les
 preuves d’origine au sens de l’ordonnance du 17 avril 1996 relative aux règles
-d’origine10 et les autorisations pour le trafic de perfectionnement actif ou passif. Les
+
+6
+
+O de l’AFD sur les douanes
+
+631.013
+
+d’origine13 et les autorisations pour le trafic de perfectionnement actif ou passif. Les
 marchandises sont réputées libérées.
 5 Si
 
@@ -428,18 +470,7 @@ Identification des documents d’accompagnement
 La personne assujettie à l’obligation de déclarer doit munir les documents
 d’accompagnement d’une marque d’identification permettant de les attribuer sans
 équivoque à la déclaration en douane à laquelle ils se rapportent.
-
-10
-
-6
-
-RS 946.39
-
-O de l’AFD sur les douanes
-
 Art. 19
-
-631.013
 
 Délai de présentation de la déclaration en douane et des documents
 d’accompagnement nécessaires
@@ -478,7 +509,16 @@ la déclaration en douane.
 3 Le bureau de douane peut adapter le délai à ses conditions d’exploitation.
 4 Les art. 38 à 41 sont réservés.
 
+13
+
+RS 946.39
+
+7
+
+631.013
 Art. 20
+
+Régime général
 
 Délai pour la nouvelle présentation d’une déclaration en douane
 refusée
@@ -491,23 +531,12 @@ la déclaration en douane soit rectifiée ou complétée.
 2 La personne assujettie à l’obligation de déclarer doit présenter à nouveau la décla-
 
 ration en douane rectifiée ou complétée au plus tard le dixième jour ouvrable suivant
-le refus. Pour de justes motifs, le bureau de douane peut prolonger ce délai.11
+le refus. Pour de justes motifs, le bureau de douane peut prolonger ce délai.14
 3 Si elle ne présente pas la déclaration en douane rectifiée ou complétée dans les
 
 délais, le bureau de douane peut taxer les marchandises au taux le plus élevé et
 d’après les bases de calcul les plus élevées applicables à leur genre.
-
-11
-
-Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 avril 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 2119).
-
-7
-
-631.013
-Art. 20a12
-
-Régime général
+Art. 20a15
 
 Décision de taxation
 (art. 38 LD; art. 92 OD)
@@ -515,7 +544,7 @@ Décision de taxation
 La décision de taxation électronique est mise en ligne dans le système informatique
 de l’AFD et est considérée comme notifiée à partir de ce moment-là. Le téléchargement de la décision de taxation par la personne assujettie à l’obligation de déclarer
 est immédiatement consigné dans le système informatique de l’AFD.
-Art. 20b13
+Art. 20b16
 
 Restitution de la décision de taxation
 (art. 174 OD)
@@ -536,12 +565,29 @@ Champ d’application
 La déclaration en douane doit être établie sur support papier:
 a.
 
+14
+15
+16
+
+8
+
 si la déclaration en douane électronique n’est pas prescrite, ou si
 l’autorisation d’établir la déclaration par voie électronique a été refusée à la
 personne assujettie à l’obligation de déclarer bien que celle-ci en ait fait la
 demande;
 
+Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 avril 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 2119).
+Introduit par le ch. I de l'O de l'AFD du 27 fév. 2009, en vigueur depuis le 1er avril 2009
+(RO 2009 1147).
+Introduit par le ch. I de l'O de l'AFD du 27 fév. 2009, en vigueur depuis le 1er avril 2009
+(RO 2009 1147).
+
+O de l’AFD sur les douanes
+
 b.
+
+631.013
 
 si la déclaration en douane verbale ou la déclaration en douane par une autre
 forme d’expression de la volonté n’est pas admise.
@@ -562,22 +608,7 @@ encre ou à bille et en caractères d’imprimerie.
 
 tion en douane, la personne assujettie à l’obligation de déclarer doit les attester par
 sa signature.
-
-12
-13
-
-8
-
-Introduit par le ch. I de l'O de l'AFD du 27 fév. 2009, en vigueur depuis le 1er avril 2009
-(RO 2009 1147).
-Introduit par le ch. I de l'O de l'AFD du 27 fév. 2009, en vigueur depuis le 1er avril 2009
-(RO 2009 1147).
-
-O de l’AFD sur les douanes
-
 Art. 23
-
-631.013
 
 Etablissement de la déclaration en douane par l’AFD
 (art. 28, al. 1, let. b, LD)
@@ -604,7 +635,7 @@ b.
 lorsque la personne assujettie à l’obligation de déclarer l’a déposée dans une
 boîte à déclarations autorisée par la direction d’arrondissement des douanes.
 
-Section 3a14 Déclaration dans le trafic de la zone frontière
+Section 3a17 Déclaration dans le trafic de la zone frontière
 Art. 24a
 
 Annonce préalable dans le trafic rural de frontière
@@ -615,6 +646,8 @@ l’importation pour des produits bruts du sol, des raisins ou du vin doit annon
 bureau de douane mentionné dans sa pièce justificative (art. 118, al. 1, let. b, OD),
 par écrit, au moyen de la formule prévue à cet effet:
 
+17
+
 a.
 
 le genre et la quantité de marchandises, et
@@ -622,6 +655,14 @@ le genre et la quantité de marchandises, et
 b.
 
 l’heure et le lieu du passage de la frontière.
+
+Introduite par le ch. I de l’O de l’AFD du 11 avril 2008 (RO 2008 1811).
+
+9
+
+631.013
+
+Régime général
 
 2 L’annonce peut être transmise par fax, par voie électronique ou être remise direc-
 
@@ -640,17 +681,6 @@ d’importation indiquée dans l’annonce.
 l’heure et au lieu de passage indiqués ainsi qu’à l’égard du genre et de la quantité de
 marchandises annoncés. Cette information peut avoir lieu par écrit ou par téléphone
 mais elle doit parvenir au bureau de douane avant l’importation des marchandises.
-
-14
-
-Introduite par le ch. I de l’O de l’AFD du 11 avril 2008 (RO 2008 1811).
-
-9
-
-631.013
-
-Régime général
-
 Pour les modifications annoncées par téléphone, le bureau de douane peut exiger une
 confirmation écrite ou la présentation ultérieure d’un justificatif.
 6 L’exploitant doit déclarer l’identité de ses employés et de ses collaborateurs au
@@ -675,11 +705,19 @@ les marchandises du trafic touristique;
 b.
 
 les moyens de transport immatriculés pour lesquels l’annexe C de la
-Convention du 26 juin 1990 relative à l’admission temporaire15 ne réclame
-ni déclaration en douane ni fourniture de sûreté.
+Convention du 26 juin 1990 relative à l’admission temporaire18 ne réclame
+ni déclaration en douane ni fourniture de sûreté;
 
+c.19 les remorques étrangères affectées au transport de choses qui peuvent être
+admises temporairement pour des transports transfrontaliers en application
+de l’art. 34, al. 2bis, OD.
 2 Le bureau de douane peut exclure la personne assujettie à l’obligation de déclarer
 de la déclaration en douane verbale:
+
+18
+19
+
+10
 
 a.
 
@@ -691,7 +729,15 @@ b.
 si les conditions d’exploitation du bureau de douane ou les actes législatifs
 de la Confédération autres que douaniers l’exigent.
 
+RS 0.631.24
+Introduite par le ch. I de l’O de l’AFD du 16 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2011 5).
+
+O de l’AFD sur les douanes
+
 Art. 26
+
+631.013
 
 Acceptation de la déclaration en douane verbale
 (art. 33, al. 2, LD)
@@ -700,29 +746,16 @@ La déclaration en douane verbale est réputée acceptée au moment où elle est
 bureau de douane.
 
 Section 5
-
-Déclaration en douane par utilisation de la voie verte
-
 Art. 27
 
+Déclaration en douane par utilisation de la voie verte
 Voie verte
 (art. 28, al. 1, let. d, LD)
 
 La direction d’arrondissement des douanes peut autoriser l’ouverture d’une voie
 verte pour la déclaration en douane dans les bureaux de douane si leurs conditions
 d’exploitation le permettent.
-
-15
-
-10
-
-RS 0.631.24
-
-O de l’AFD sur les douanes
-
 Art. 28
-
-631.013
 
 Utilisation de la voie verte
 (art. 28, al. 1, let. d, et 33, al. 2, LD)
@@ -768,7 +801,14 @@ Utilisation de la déclaration à vue verte
 1 Le conducteur ne peut utiliser la déclaration à vue verte que s’il conduit un moyen
 
 de transport privé immatriculé pour lequel l’annexe C de la Convention du 26 juin
-1990 relative à l’admission temporaire16 ne réclame ni déclaration en douane ni
+
+11
+
+631.013
+
+Régime général
+
+1990 relative à l’admission temporaire20 ne réclame ni déclaration en douane ni
 fourniture de sûreté et que si toutes les marchandises qu’il transporte:
 a.
 
@@ -793,16 +833,6 @@ bien visible pour le personnel de l’AFD.
 
 déclaration en douane est réputée acceptée du fait du franchissement de la frontière
 douanière.
-16
-
-RS 0.631.24
-
-11
-
-631.013
-
-Régime général
-
 4 Si le conducteur introduit dans le territoire douanier ou achemine hors du territoire
 
 douanier des marchandises autres que celles visées à l’al. 1, il doit les déclarer
@@ -838,7 +868,15 @@ de déclaration en douane
 transport public muni d’une plaque verte de déclaration en douane que si elle transporte des marchandises du trafic touristique qui:
 a.
 
+20
+
+12
+
 sont admises en franchise;
+
+RS 0.631.24
+
+O de l’AFD sur les douanes
 
 b.
 
@@ -847,6 +885,8 @@ ne sont soumises ni à des restrictions ni à des interdictions;
 c.
 
 ne sont assujetties ni à un certificat ni à un permis.
+
+631.013
 
 2 L’utilisation d’un moyen de transport public muni d’une plaque verte de déclara-
 
@@ -858,12 +898,6 @@ douanière.
 4 Les al. 1 à 3 s’appliquent par analogie aux moyens de transport publics dans les-
 
 quels la personne assujettie à l’obligation de déclarer est informée de la réglementation visée à l’al. 1 sous une autre forme.
-
-12
-
-O de l’AFD sur les douanes
-
-631.013
 
 Section 8
 Déclaration en douane sur les routes douanières munies d’un panneau
@@ -901,19 +935,27 @@ ne sont assujetties ni à un certificat ni à un permis.
 2 Le transport des marchandises visées à l’al. 1 avec un moyen de transport n’est
 
 autorisé que s’il s’agit d’un moyen de transport immatriculé pour lequel l’annexe C
-de la Convention du 26 juin 1990 relative à l’admission temporaire17 ne réclame ni
+de la Convention du 26 juin 1990 relative à l’admission temporaire21 ne réclame ni
 déclaration en douane ni fourniture de sûreté.
 3 Le franchissement de la frontière douanière est réputé déclaration en douane. La
 
 déclaration en douane est réputée acceptée du fait du franchissement de la frontière
 douanière.
+
+21
+
+RS 0.631.24
+
+13
+
+631.013
+
+Régime général
+
 4 Si la personne assujettie à l’obligation de déclarer introduit dans le territoire doua-
 
 nier ou achemine hors du territoire douanier des marchandises autres que celles
 visées à l’al. 1, elle doit:
-
-17
-
 a.
 
 passer par un bureau de douane ouvert au trafic des marchandises;
@@ -923,14 +965,7 @@ b.
 déclarer les marchandises conformément aux dispositions générales de la
 législation douanière.
 
-RS 0.631.24
-
-13
-
-631.013
 Art. 35
-
-Régime général
 
 Utilisation d’une route douanière munie du panneau de déclaration
 en douane «Rien à déclarer/Marchandises à déclarer»
@@ -957,7 +992,7 @@ ne sont assujetties ni à un certificat ni à un permis.
 3 Le transport des marchandises visées à l’al. 2 avec un moyen de transport n’est
 
 autorisé que s’il s’agit d’un véhicule privé pour lequel l’annexe C de la Convention
-du 26 juin 1990 relative à l’admission temporaire18 ne réclame ni déclaration en
+du 26 juin 1990 relative à l’admission temporaire22 ne réclame ni déclaration en
 douane ni fourniture de sûreté.
 4 La déclaration en douane est réputée acceptée du fait du franchissement de la
 frontière douanière.
@@ -977,6 +1012,11 @@ Document de délivrance
 (art. 40, al. 1, LD)
 
 L’enlèvement de la marchandise peut être autorisé sur le vu:
+
+22
+
+14
+
 a.
 
 du document de délivrance timbré par le bureau de douane;
@@ -989,8 +1029,13 @@ c.
 
 du document de délivrance non timbré pour les marchandises libérées par le
 système informatique de l’AFD.
+RS 0.631.24
+
+O de l’AFD sur les douanes
 
 Art. 37
+
+631.013
 
 Délai d’enlèvement des marchandises
 (art. 40, al. 3, LD)
@@ -1002,16 +1047,6 @@ marchandises au plus tard le jour ouvrable suivant leur libération.
 
 demande, le bureau de douane peut prolonger le délai si ses conditions
 d’exploitation le permettent.
-
-18
-
-14
-
-RS 0.631.24
-
-O de l’AFD sur les douanes
-
-631.013
 
 Chapitre 4
 Procédure simplifiée applicable aux expéditeurs et aux destinataires
@@ -1031,7 +1066,7 @@ Art. 39
 
 Mode de paiement
 (art. 42, al. 1, let. a et d, et 73, al. 3, LD; art. 15, al. 1, let. a, de l’O du DFF du 4 avril 2007
-sur les douanes19)
+sur les douanes23)
 
 L’expéditeur agréé ou le destinataire agréé doit acquitter la dette douanière sans
 numéraire, contre facture, dans le cadre de la procédure centralisée de décompte de
@@ -1058,15 +1093,22 @@ du résultat de la sélection.
 2 Dans les cas visés à l’al. 1, let. b, le bureau de contrôle peut prolonger le délai sur
 
 demande si ses conditions d’exploitation le permettent.
+
+23
+
+RS 631.011
+
+15
+
+631.013
 Art. 41
+
+Régime général
 
 Document de délivrance
 (art. 40, al. 1, et 42, al. 1, let. a et d, LD)
 
 L’enlèvement des marchandises est autorisé sur le vu:
-
-19
-
 a.
 
 de la libération électronique par le bureau de contrôle ou du document de
@@ -1076,14 +1118,6 @@ bureau de douane au sens de l’art. 108 ou 112 OD;
 b.
 
 d’une preuve de la taxation réglementaire dans les autres cas.
-
-RS 631.011
-
-15
-
-631.013
-
-Régime général
 
 Chapitre 5
 
@@ -1137,27 +1171,25 @@ réacheminées hors du territoire douanier, l’AFD peut exiger que leur identif
 soit prouvée par la présentation d’une attestation officielle, notamment la décision
 de taxation de l’autorité douanière étrangère.
 
+16
+
+O de l’AFD sur les douanes
+
 Chapitre 6
 Section 1
+Art. 47
+
+631.013
 
 Régime de l’entrepôt douanier
 Entrepôts douaniers ouverts
-
-Art. 47
-
 Délai d’enregistrement dans l’inventaire
 (art. 56, al. 1, LD)
 
 L’entreposeur doit enregistrer les marchandises conduites, présentées et déclarées
 sommairement en douane dans l’inventaire au plus tard le jour ouvrable suivant la
 présentation en douane.
-16
-
-O de l’AFD sur les douanes
-
 Art. 48
-
-631.013
 
 Contenu de l’inventaire
 (art. 56, al. 1, LD)
@@ -1193,10 +1225,18 @@ Contenu de l’inventaire
 L’inventaire doit contenir les indications mentionnées à l’art. 184, al. 1, let. a à f, h à
 k, m, n et p, OD. Il doit en outre indiquer la masse nette de la marchandise.
 
+17
+
+631.013
+
+Régime général
+
 Chapitre 7
-Art. 52
 
 Régime de l’admission temporaire
+
+Art. 52
+
 Preuve de l’identification
 (art. 58, al. 3, LD)
 
@@ -1210,13 +1250,7 @@ Prolongation du délai de validité
 (art. 30, al. 2, OD)
 
 La validité de la déclaration en douane peut être prolongée pour une durée renouvelable d’un an au plus à la fois.
-
-17
-
-631.013
 Art. 54
-
-Régime général
 
 Chevaux
 (art. 30, al. 3, OD)
@@ -1254,7 +1288,14 @@ l’al. 1 ne sont pas nécessaires.
 3 Les demandes doivent être valablement signées et être adressées à la DGD par
 
 courrier postal ou par télécopie.
+
+18
+
+O de l’AFD sur les douanes
+
 Art. 57
+
+631.013
 
 Délivrance d’autorisations par les bureaux de douane
 (art. 59 et 60 LD; art. 165 à 173 OD)
@@ -1264,24 +1305,15 @@ actif ou passif pour les marchandises et les genres de perfectionnement énumér
 dans l’annexe.
 
 Titre 3
-
-Perception des droits de douane
-
 Art. 58
 
+Perception des droits de douane
 Non-perception des droits de douane
 (art. 71 LD)
 
 1 Les droits de douane dont le montant ne dépasse pas 5 francs par décision de
 
 taxation ne sont pas perçus.
-
-18
-
-O de l’AFD sur les douanes
-
-631.013
-
 2 Font exception:
 
 a.
@@ -1317,15 +1349,22 @@ a.
 
 aux membres du Corps des gardes-frontière;
 
-b.
-
-aux collaborateurs des sections Enquêtes des directions d’arrondissement
-des douanes et de la division Affaires pénales de la DGD;
-
+b.24 aux collaborateurs de la section Antifraude douanière des directions d’arrondissement des douanes et de la division Affaires pénales de la DGD;
 c.
+
+24
 
 aux collaborateurs de l’AFD chargés des contrôles visés aux art. 30 et 31 LD
 et de la vérification au sens de l’art. 36 LD.
+
+Nouvelle teneur selon le ch. I de l’O de l’AFD du 16 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2011 5).
+
+19
+
+631.013
+
+Régime général
 
 Titre 5
 
@@ -1339,12 +1378,12 @@ Les actes mentionnés ci-après sont abrogés:
 1.
 
 ordonnance de la Direction générale des douanes du 19 novembre 1987
-concernant les marchandises entreposées dans des locaux privés20;
+concernant les marchandises entreposées dans des locaux privés25;
 
 2.
 
 règlement de la Direction générale des douanes du 25 octobre 1967 concernant le traitement en douane du matériel de protection civile importé par la
-Confédération21.
+Confédération26.
 
 Art. 63
 
@@ -1352,17 +1391,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2007.
 
+25
+26
+
 20
-21
 
 [RO 1987 2668]
 Non publié au RO.
 
-19
-
 631.013
 
-Régime général
+O de l’AFD sur les douanes
 
 Annexe
 (art. 57)
@@ -1371,11 +1410,9 @@ Délivrance d’autorisations par les bureaux de douane
 Le perfectionnement des marchandises énumérées ci-après est autorisé par les
 bureaux de douane pour autant que la taxation soit effectuée conformément à la
 procédure visée aux art. 1 et 2 de l’ordonnance du DFF du 4 avril 2007 sur le trafic
-de perfectionnement22:
+de perfectionnement27:
 
-22
-
-20
+27
 
 Marchandise
 
@@ -1411,3 +1448,11 @@ carrossage, transformation, montage
 d’accessoires et fins similaires
 
 RS 631.016
+
+21
+
+631.013
+
+22
+
+Régime général
