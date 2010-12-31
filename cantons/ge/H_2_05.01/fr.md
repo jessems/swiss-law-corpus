@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05.01"
 title: "Règlement d’application de la loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/170404/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30939"
 format: "pdf"
 ---
@@ -114,7 +114,8 @@ d'amarrage et ne pas créer de gêne à la navigation.
 2 Les utilisateurs veillent au bon état de leur matériel et signalent au service (1) les défectuosités qu'ils pourraient constater sur le matériel d'amarrage fourni par l'Etat.
 Art. 15 Pare-battages
 1 Les bateaux amarrés doivent être équipés de pare-battages en nombre suffisant et de dimensions en rapport avec celles des embarcations. L'usage de pneus comme pare-battages
-est interdit.2 Les pare-battages doivent assurer une réelle protection avec les embarcations voisines.
+est interdit.
+2 Les pare-battages doivent assurer une réelle protection avec les embarcations voisines.
 Art. 16 Usage et entretien des places d’amarrage et des places à terre (2)
 1 Les détenteurs de bateaux doivent maintenir en parfait état de propreté les emplacements qu'ils sont autorisés à occuper à terre. Ils veillent à ne pas polluer les eaux.
 2 Les bateaux au bénéfice d'une place à terre doivent être entreposés sur un ber ou une remorque prévue à cet effet. Les bers et remorques doivent être maintenus en parfait état
@@ -143,44 +144,45 @@ Art. 18(2) Hivernage
 2 Le service n'est pas tenu de mettre une place d'hivernage à disposition.
 3 Les places d'hivernage sont soumises à la redevance prévue à l'article 19, lettre e.
 4 Le service a le droit de déplacer les bateaux pendant la période d'hivernage, pour des motifs d'organisation des quais ou de sécurité notamment.
-Art. 19 Redevances
-Les redevances pour l'amarrage et le dépôt de bateaux dans les eaux publiques et sur le domaine public sont fixées comme suit :
+Art. 19(6) Redevances
+1 Pour l'adaptation en 2011, le niveau de l'indice s'élève à 104,1 points.
+2 Les montants indexés (TVA comprise) s'élèvent à :
 a) place d'amarrage sur le lac, par m 2 (longueur x largeur du bateau) et par an
 
-37 F(2)
+39 F
 
 b) place d'amarrage sur les cours d'eau, par an
 
-126 F
+137 F
 
 c) chaînes et corps-morts fournis et placés par l'Etat, par an
 
-377 F
+409 F
 
 d) chaînes et corps-morts, ainsi que tout autre point d'amarrage, fournis et placés par un particulier, par an
 
-190 F
+206 F
 
 e) place à terre
 
-252 F
+275 F
 
 f) râtelier planche à voile, par an
 
-63 F
+75 F
 
 g) râtelier planche à voile avec casier, par an
 
-102 F
+137 F
 
 h) râtelier youyou, par an
 
-126 F
+111 F
 
 i) place de travail (dépôt provisoire), durée limitée à 3 semaines,
 par semaine (du lundi au dimanche)
 
-70 F
+76 F
 
 Chapitre V Conducteurs et bateaux
 Art. 20 Navigateurs de passage
@@ -189,10 +191,10 @@ Art. 20 Navigateurs de passage
 3 Un navigateur de passage ne peut séjourner plus de trois nuitées par mois dans les ports disposant de places pour les visiteurs.
 Art. 21 Interdiction de monter sur les bateaux
 1 Il est interdit à toute personne non autorisée par le propriétaire ou le détenteur de monter à bord du bateau d’autrui, de le déplacer ou de le détacher, si ce n’est pour porter secours.
+
 2 Les services officiels peuvent cependant monter à bord ou déplacer une embarcation dans le cadre de leurs fonctions.
 Art. 22 Entretien des bateaux
 1 Les bateaux dont le détenteur est au bénéfice d'une autorisation d'amarrage ou de dépôt sur le domaine public doivent être maintenus en permanence en parfait état d’entretien et de
-
 propreté.
 2 En cas de défaut d'entretien ou de propreté, le service met le détenteur en demeure d'y remédier et lui impartit un délai à cet effet. Si une nouvelle mise en demeure doit être adressée
 au même détenteur dans un délai de 2 ans après la première, le service peut retirer l'autorisation d'amarrage ou de dépôt.(2)
@@ -266,6 +268,7 @@ Chapitre IX Dispositions finales et transitoires
 Art. 39 Clause abrogatoire
 Sont abrogés :
 a) le règlement d’application de la loi sur la navigation dans les eaux genevoises, du 14 juin 1993;
+
 b) le règlement instituant une commission des ports, du 3 mars 1964.
 Art. 40 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
@@ -295,10 +298,12 @@ Entrée en vigueur
 21.01.2009
 10.03.2010
 18.05.2010
+19.10.2011
 
 29.01.2009
 01.06.2010
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2, 11/2, 12/1b, 12/1e, 12/1f, 12/2, 13/2, 13/4, 14/2, 17/1, 20/2, 25/2, 29)
@@ -309,3 +314,4 @@ n.t. : 11/4, 12/1a, 12/1b, 12/1g, 12/1h, 16 (note), 16/2, 18, 19/a
 3. n.t. : 11/4
 4. n.t. : 6/1
 5. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2, 3 (note), 3/1, 31, 32/1, 34/1)
+6. n.t. : 19
