@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "554.1"
 title: "Kantonales Tierschutzgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/127440/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/127443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22765"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ gebung, soweit durch Gesetz oder Verordnung nichts anderes bestimmt Direktion6
 ist. Sie ist berechtigt, ihre Befugnisse ihren Amtsstellen zu übertragen.
 2 Die Bezirkstierärzte und deren Adjunkte, die Polizeiorgane, die
 örtlichen Gesundheitsbehörden und die Fleischschauer sind zur Mitwirkung beim Vollzug verpflichtet.
-3 Die zuständige Direktion 6 kann Fachleute sowie Tierschutzvereine und andere Organisationen zur Mitwirkung beim Vollzug der
+3 Die zuständige Direktion6 kann Fachleute sowie Tierschutzvereine und andere Organisationen zur Mitwirkung beim Vollzug der
 Tierschutzgesetzgebung beiziehen.
 § 3. 1 Der Regierungsrat wählt auf seine Amtsdauer eine Tier- Tierschutzschutzkommission, bestehend aus Fachleuten für Wildtier-, Nutztier- kommission
 und Heimtierhaltung sowie für Fragen des Tierschutzes.
@@ -42,7 +42,7 @@ werden auf Vorschlag der Tierschutzorganisationen gewählt. Universität und ETH
 3 Die Tierversuchskommission konstituiert sich selbst. Sie wirkt mit
 beim Vollzug der Bestimmungen über Tierversuche.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
@@ -133,7 +133,7 @@ Gesetzes sinngemäss.
 jährlichen Bericht, der im Geschäftsbericht des Regierungsrates in
 geeigneter Form veröffentlicht wird.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
 
@@ -170,9 +170,8 @@ Statthalterämtern zu.
 
 Strafprozess
 
-§ 17. In Strafverfahren wegen Verletzung von Bestimmungen der
-Tierschutzgesetzgebung nehmen die zuständige Direktion6 sowie ein
-vom Regierungsrat auf Vorschlag der Tierschutzorganisationen ernannter Rechtsanwalt die Rechte eines Geschädigten wahr.
+§ 17.8 In Strafverfahren wegen Verletzung von Bestimmungen
+der Tierschutzgesetzgebung hat die zuständige Direktion volle Parteirechte im Sinne von Art. 104 Abs. 2 StPO4.
 
 Änderung bisherigen Rechts
 
@@ -198,14 +197,17 @@ rungsrat bestimmt den Zeitpunkt des Inkrafttretens2.
 OS 51, 728.
 In Kraft gesetzt auf 1. April 1992 (OS 52, 79).
 3 Text siehe OS 51, 731.
-4 SR 312.
+4 SR 312.0.
 5 SR 455.
 6 Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August
 1998 (OS 54, 624).
 7 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
+8 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
 2
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 5
