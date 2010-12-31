@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.122"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/105070/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/105073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20101"
 format: "pdf"
 ---
@@ -365,15 +365,11 @@ Anwendbares Recht
 
 der Schweiz sowie für den Transport aller Leichen vom Ausland in oder durch die Schweiz oder ins
 Ausland gelten die Bestimmungen der einschlägigen eidgenössischen Verordnung.
-2 Die bernischen Erlasse über das Begräbniswesen, die Feuerbestattung sowie die Bestattungs- und
-
-Leichenbitterunternehmen finden ergänzend Anwendung, soweit sie der eidgenössischen Verordnung
-nicht widersprechen.
+2 ... [Aufgehoben am 27. 10. 2010]
 3 Das Kantonsarztamt [Fassung vom 10. 3. 1993] kann Bestimmungen der eidgenössischen Verordnung
 
 auch bei anderen als den in jener Verordnung bezeichneten übertragbaren Krankheiten als anwendbar
 erklären.
-
 4 Besondere Bestimmungen von internationalen oder interkantonalen Übereinkünften bleiben vorbehalten.
 
 Art. 37
@@ -431,8 +427,8 @@ Art. 43
 Unterbringung von Kindern
 Die Bestimmungen über die Unterbringung von Kindern werden gemäss den eidgenössischen und
 kantonalen Verordnungen über die Pflegekinder sowie den dort vorbehaltenen Erlassen vollzogen.
-
 Art. 44
+
 Gefährdete Kinder
 1 Die Entfernung gefährdeter Kinder im Sinn der eidgenössischen Tuberkulosegesetzgebung obliegt,
 
@@ -487,9 +483,9 @@ Art. 50
 ... [Aufgehoben am 29. 10. 2008]
 VI. Schlussbestimmungen
 Art. 51
-
 Änderung von Erlassen
 Es werden folgende Erlasse geändert:
+
 1. Verordnung vom 6. September 1972 über den schulärztlichen Dienst [Aufgehoben durch V vom 3.
 7. 1985 über den schulärztlichen Dienst; BSG 430.41];
 2. Verordnung vom 5. Januar 1972 über die Bestattungs- und Leichenbitterunternehmen
@@ -530,3 +526,5 @@ aufgehoben.
 BAG 08–122, in Kraft am 1. 1. 2009
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
+27.10.2010 V
+über das Bestattungswesen, BAG 10–97 (Art. 8), in Kraft am 1. 1. 2011
