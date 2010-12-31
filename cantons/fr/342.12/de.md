@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "342.12"
 title: "Beschluss über Arbeitsentgelt und Vergütungen für die in den Konkordatsanstalten eingewiesenen Gefangenen"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/29894/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6246"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 25. September 2008
 
 über Arbeitsentgelt und Vergütungen für die in den
 Konkordatsanstalten eingewiesenen Gefangenen
-
 Die
 lateinische
 Konferenz
@@ -71,8 +70,11 @@ regelmässiges Entgelt beziehen, eine Beteiligung in angemessenem
 Umfang zu verlangen (Art. 380 StGB).
 Deshalb hat das Bundesrecht für die verurteilte Person die Verpflichtung
 vorgesehen, sich wie folgt zu beteiligen:
-– durch Verrechnung mit ihrer Arbeitsleistung;
-– nach Massgabe ihres Einkommens und Vermögens, wenn sie eine ihr
+–
+–
+
+durch Verrechnung mit ihrer Arbeitsleistung;
+nach Massgabe ihres Einkommens und Vermögens, wenn sie eine ihr
 zugewiesene Arbeit verweigert;
 – durch Abzug eines Teils des Einkommens, das sie auf Grund einer
 Tätigkeit im Rahmen der Halbgefangenschaft, des Arbeitsexternats oder
@@ -143,11 +145,8 @@ Lebens in der Gesellschaft gewöhnt werden.
 – Der gefangenen Person soll ermöglicht werden, sich an den Kosten des
 Straf- und Massnahmenvollzugs angemessen zu beteiligen.
 Art. 3
-
 Festsetzung des Arbeitsentgelts und der Vergütung
-
 1 Das Arbeitsentgelt und die Vergütung werden von der Anstaltsdirektion
-
 nach der Arbeitsdauer und den effektiven Leistungen im Verhältnis zur
 Arbeitsfähigkeit (Produktivität, Haltung am Arbeitsplatz, Zuverlässigkeit,
 Arbeitsmotivation, Schwierigkeitsgrad und Mühsamkeit der zu erfüllenden
@@ -238,21 +237,42 @@ Zuschläge
 1 Das Nettoentgelt, die Vergütung und die Zuschläge werden jeden Tag von
 der Anstaltsdirektion festgesetzt.
 2 Arbeitsentgelt, Vergütung und Zuschläge werden in drei Teile aufgeteilt:
-– verfügbar (65 %);
-– gebunden (20 %);
-– gesperrt (15 %).
+
+–
+
+verfügbar (65 %);
+
+–
+
+gebunden (20 %);
+
+–
+
+gesperrt (15 %).
+
 Art. 7
 
 Verwendung des Arbeitsentgelts, der Vergütung und der
 Zuschläge durch die gefangene Person
+
 1 Der verfügbare Teil (65 %) kann frei verwendet werden, namentlich für:
-– persönliche Bedarfsartikel (gängige Gebrauchsartikel, Lebensmittel,
+
+–
+
+persönliche Bedarfsartikel (gängige Gebrauchsartikel, Lebensmittel,
 Getränke, Tabakwaren usw.), Zeitungsabonnemente, Freizeitartikel
 usw.; dasselbe gilt für die Unterstützung der Familie, der Angehörigen
 oder für Rückzahlungen;
-– die Kosten und Ausgaben für Ausgangsbewilligungen;
-– die Radio- und Fernsehgebühren sowie die verschiedenen
+
+–
+–
+
+die Kosten und Ausgaben für Ausgangsbewilligungen;
+die Radio- und Fernsehgebühren sowie die
 Kommunikationsmittel;
+
+verschiedenen
+
 5
 
 Konkordatsanstalten, Arbeitsentgelt für die Gefangenen – B
@@ -311,10 +331,11 @@ Konkordatsanstalten, Arbeitsentgelt für die Gefangenen – B
 
 342.12
 
-3
-
 Die gefangene Person kann im ersten Monat einen Vorschuss von
 höchstens 100 Franken verlangen.
+
+3
+
 Art. 9
 
 Geld oder Wertsachen im Besitz der gefangenen Person bei
