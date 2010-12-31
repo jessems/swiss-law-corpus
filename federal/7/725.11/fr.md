@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/525_569_555"
 title: "Loi fédérale du 8 mars 1960 sur les routes nationales (LRN)"
 short: "LRN"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20080101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les routes nationales
 725.11
 
 (LRN1)
-du 8 mars 1960 (Etat le 1er janvier 2008)
+du 8 mars 1960 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 812, 823, 834, 865 et 197, ch. 3, de la Constitution6,7
@@ -54,7 +54,7 @@ RO 1960 569
 1
 Abréviation introduite par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 2
 Cette disposition correspond à l’art. 23 de la Constitution du 29 mai 1874 (RS 1 3)
 3
@@ -66,11 +66,11 @@ Cette disposition correspond à l’art. 36bis de la Constitution du 29 mai 1874
 Cette disposition correspond à l’art. 36ter de la Constitution du 29 mai 1874
 (RO 1983 444, 1996 1491)
 6
-RS 101; RO 2007 5765
+RS 101
 7
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 8
 FF 1959 II 97
 
@@ -144,7 +144,7 @@ de construire, d’agrandir et d’exploiter des installations annexes.
 2
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 15 nov. 1972
-(RO 1972 2661 2662; FF 1971 I 1126).
+(RO 1972 2661; FF 1971 I 1126).
 
 725.11
 
@@ -206,14 +206,14 @@ les aménagements pour les croisements.
 
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle dénomination selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221). Il a été tenu compte de cette modification dans tout
-le présent texte.
+(RO 1999 3071; FF 1998 2221). Il a été tenu compte de cette modification dans tout le
+présent texte.
 
 3
 
@@ -275,16 +275,17 @@ contre lui.
 
 Nouvelle dénomination selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221). Il a été tenu compte de cette modification dans tout
-le présent texte.
+(RO 1999 3071; FF 1998 2221). Il a été tenu compte de cette modification dans tout le
+présent texte.
 Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
 dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101; RO 2007 5770).
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur de la phrase selon le ch. 68 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
+FF 2001 4000).
 
 Routes nationales – LF
 
@@ -333,14 +334,6 @@ e. Indemnité.
 Procédure de
 fixation
 
-1 Les restrictions à la propriété foncière par la création de zones réser-
-
-vées ne donnent droit à une indemnité que si elles ont les mêmes effets
-qu’une expropriation.
-2 L’intéressé doit annoncer ses prétentions par écrit à l’autorité compé-
-
-tente au sens de l’art. 21.21 Si les prétentions sont entièrement ou
-
 17
 
 18
@@ -348,22 +341,22 @@ tente au sens de l’art. 21.21 Si les prétentions sont entièrement ou
 19
 20
 
-21
+1 Les restrictions à la propriété foncière par la création de zones réser-
+
+vées ne donnent droit à une indemnité que si elles ont les mêmes effets
+qu’une expropriation.
 
 Nouvelle teneur de la phrase selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la
 péréquation financière et de la répartition des tâches entre la Confédération et les cantons
-(RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+(RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 Abrogé par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision (RO 1999 3071; FF 1998 2221).
 Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+(RO 1999 3071; FF 1998 2221).
 
 5
 
@@ -371,6 +364,9 @@ vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 Travaux publics
 
+2 L’intéressé doit annoncer ses prétentions par écrit à l’autorité compé-
+
+tente au sens de l’art. 21.21 Si les prétentions sont entièrement ou
 partiellement contestées, la procédure prévue aux art. 57 ss. de la loi
 fédérale du 20 juin 1930 sur l’expropriation (LEx)22 sera ouverte.
 Art. 19
@@ -420,10 +416,8 @@ en ce qui concerne la construction de nouvelles routes nationales ou l’aménag
 3 Le Conseil fédéral fixe les exigences relatives aux projets définitifs et
 
 aux plans.
-Art. 22
-2. Emprises
-a. Fixation des
-alignements
+21
+
 22
 23
 
@@ -431,28 +425,36 @@ alignements
 
 6
 
-Les projets définitifs doivent fixer les alignements des deux côtés de la
-route projetée. Lors de cette fixation, il sera notamment tenu compte
-
+Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 711
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
 dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101; RO 2007 5770).
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
 
 Routes nationales – LF
 
 725.11
 
+Art. 22
+2. Emprises
+a. Fixation des
+alignements
+
+Les projets définitifs doivent fixer les alignements des deux côtés de la
+route projetée. Lors de cette fixation, il sera notamment tenu compte
 des exigences de la sécurité du trafic et de celles de l’hygiène des habitations, ainsi que de la nécessité d’un élargissement éventuel de la
 route dans l’avenir.
-Art. 23
+
 b. Effets
 
 1 Il est interdit d’élever, sans autorisation, de nouvelles constructions
 
+Art. 23
 entre les alignements et d’y transformer des immeubles existants,
 même s’ils ne débordent que partiellement sur les alignements. Les
 travaux nécessités par l’entretien d’un immeuble ne sont pas considérés comme des transformations au sens de la présente disposition.
@@ -489,25 +491,22 @@ d. Indemnité.
 Procédure de
 fixation
 
-1 La restriction de la propriété foncière par des alignements ne donne
-
-droit à une indemnité que si elle a les mêmes effets qu’une expropriation.
-2 Le droit à l’indemnité et le montant de cette dernière sont déterminés
-
-d’après les conditions existant au moment où la restriction de la propriété prend effet (art. 29).
-
 25
 
 26
 
 27
 
+1 La restriction de la propriété foncière par des alignements ne donne
+
+droit à une indemnité que si elle a les mêmes effets qu’une expropriation.
+
 Nouvelle teneur de la phrase selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la
 péréquation financière et de la répartition des tâches entre la Confédération et les cantons
-(RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+(RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 Abrogé par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision (RO 1999 3071; FF 1998 2221).
 
@@ -517,6 +516,9 @@ procédures de décision (RO 1999 3071; FF 1998 2221).
 
 Travaux publics
 
+2 Le droit à l’indemnité et le montant de cette dernière sont déterminés
+
+d’après les conditions existant au moment où la restriction de la propriété prend effet (art. 29).
 3 L’intéressé doit annoncer ses prétentions par écrit à l’autorité compé-
 
 tente dans les cinq ans qui suivent le jour où la restriction de la propriété a pris effet.28 Si les prétentions sont entièrement ou partiellement contestées, la procédure prévue aux art. 57 ss. de la LEx29 30 sera
@@ -569,22 +571,22 @@ et, au besoin, le fait compléter.
 
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 711
 Nouvelle dénomination selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221). Il a été tenu compte de cette modification dans tout
-le présent texte.
+(RO 1999 3071; FF 1998 2221). Il a été tenu compte de cette modification dans tout le
+présent texte.
 Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 RS 711
 Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 
 Routes nationales – LF
 
@@ -618,16 +620,6 @@ Art. 27c38
 d. Avis
 personnel
 
-Le requérant adresse aux intéressés, au plus tard lors de la mise à
-l’enquête de la demande, un avis personnel les informant des droits à
-exproprier, conformément à l’art. 31 LEx39.40
-Art. 27d41
-
-e. Opposition
-
-1 Quiconque a qualité de partie en vertu de la loi fédérale du 20 dé-
-
-cembre 1968 sur la procédure administrative42 ou de la LEx43 peut
 35
 
 36
@@ -638,32 +630,26 @@ cembre 1968 sur la procédure administrative42 ou de la LEx43 peut
 39
 40
 
-41
-
-42
-43
+Le requérant adresse aux intéressés, au plus tard lors de la mise à
+l’enquête de la demande, un avis personnel les informant des droits à
+exproprier, conformément à l’art. 31 LEx39.40
 
 Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 RS 711
 Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221). Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de
 la péréquation financière et de la répartition des tâches entre la Confédération et les
-cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 711
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
-FF 1998 2221).
-RS 172.021
-RS 711
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 9
 
@@ -671,6 +657,12 @@ RS 711
 
 Travaux publics
 
+Art. 27d41
+e. Opposition
+
+1 Quiconque a qualité de partie en vertu de la loi fédérale du 20 dé-
+
+cembre 1968 sur la procédure administrative42 ou de la LEx43 peut
 faire opposition auprès du département pendant le délai de mise à
 l’enquête contre le projet définitif ou les tracés qui y sont fixés. Toute
 personne qui n’a pas fait opposition est exclue de la suite de la procédure.
@@ -714,39 +706,43 @@ trois ans au plus la durée de validité de sa décision. Toute prolongation
 est exclue si les conditions déterminantes de fait ou de droit ont changé
 sensiblement depuis l’entrée en force de la décision.
 5 ...47
+41
 
-Art. 28a48
-6. Procédure
-simplifiée
-
+42
+43
 44
 
 45
 46
 
 47
-48
 
 10
 
-1 La procédure simplifiée d’approbation des plans s’applique:
-
 Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
+FF 1998 2221).
+RS 172.021
+RS 711
+Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 RS 172.010
 Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 Abrogé par le ch. 68 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
-FF 1998 2221).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 725.11
 
 Routes nationales – LF
+
+Art. 28a48
+6. Procédure
+simplifiée
+
+1 La procédure simplifiée d’approbation des plans s’applique:
 
 a.
 
@@ -800,22 +796,29 @@ pas être acquis de gré à gré, il le sera par une procédure de remembrement 
 
 faits en vue d’acquérir le terrain de gré à gré ou par un remembrement
 ont échoué.
-Art. 31
-2. Acquisition de 1 La procédure de remembrement sous forme de remaniement parcelterrain par la
-laire de terrains agricoles, de forêts ou de terrains à bâtir est applicable
-procédure de
-remembrement
-si elle est dans l’intérêt de la construction de la route ou si elle est né49
+48
 
+49
+
+Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
+FF 1998 2221).
 Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 
 11
 
 725.11
 
 Travaux publics
+
+Art. 31
+2. Acquisition de 1 La procédure de remembrement sous forme de remaniement parcelterrain par la
+laire de terrains agricoles, de forêts ou de terrains à bâtir est applicable
+procédure de
+remembrement
+si elle est dans l’intérêt de la construction de la route ou si elle est né-
 
 cessaire pour que le sol auquel la construction de la route porte atteinte
 puisse être utilisé et exploité conformément à sa destination.
@@ -883,8 +886,8 @@ foncières51 et les autres services fédéraux intéressés.
 
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Actuellement «Office fédéral du développement territorial».
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Actuellement «Office fédéral de l’agriculture».
 
 Routes nationales – LF
 
@@ -957,7 +960,7 @@ ments fédéraux intéressés, sur la mise en compte des frais.
 
 RS 210
 Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 
 13
@@ -1010,14 +1013,14 @@ aussi remédier, par des mesures appropriées, aux inconvénients résultant du 
 
 Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 711
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 725.11
 
@@ -1086,23 +1089,23 @@ pendant la construction de la route.
 
 Anciennement avant l'art. 41. Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur
 la réforme de la péréquation financière et de la répartition des tâches entre la
-Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779
-5818; FF 2005 5641).
+Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779;
+FF 2005 5641).
 Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
 dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101; RO 2007 5770).
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 15
 
@@ -1171,17 +1174,17 @@ tante, les intéressés doivent convenir de la répartition des frais.
 
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 734.0
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 Routes nationales – LF
 
@@ -1232,14 +1235,14 @@ let. a ou b, de la loi fédérale d’organisation judiciaire du 16 décembre
 
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 742.101
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
@@ -1256,7 +1259,7 @@ ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 
 Tribunal fédéral (RS 173.110).
 Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
+en vigueur depuis le 1er janv. 1994 (RO 1993 901).
 
 17
 
@@ -1318,16 +1321,16 @@ indemnisation. Il détermine l’attribution des unités territoriales.
 
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 Routes nationales – LF
 
@@ -1388,7 +1391,7 @@ ce qui concerne les routes nationales.
 82
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 15 nov. 1972
-(RO 1972 2661 2662; FF 1971 I 1126).
+(RO 1972 2661; FF 1971 I 1126).
 RS 711. A la disposition mentionnée correspond actuellement l’art. 60 al. 4, dans la teneur
 du 18 mars 1971, selon lequel le président de la commission d’estimation ou le suppléant
 qu’il a désigné statue sur l’indemnité.
@@ -1463,25 +1466,25 @@ II. ...
 
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
 dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101; RO 2007 5770).
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 725.116.2
 Abrogés par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er
-janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+janv. 2008 (RO 2007 5779; FF 2005 5641).
 Abrogé par l’art. 40 de la LF du 22 mars 1985 concernant l’utilisation du produit des
-droits d’entrée sur les carburants (RS 725.116.2).
+droits d’entrée sur les carburants (RO 1985 834; FF 1984 I 993).
+
+725.11
 
 Routes nationales – LF
 
 Chapitre 6
-
-725.11
 
 Dispositions d’exécution, transitoires et finales
 
@@ -1520,13 +1523,10 @@ Le Conseil fédéral peut de sa propre compétence conclure des traités
 internationaux lorsque des ouvrages transfrontaliers sont réalisés dans
 le cadre d’un raccordement de routes nationales et de routes étrangères
 à grand débit.
-Art. 6292
+Art. 61b92
 
-II. Dispositions
-transitoires
-relatives à la
-modification du
-18 juin 1999
+Ib. Prestations
+commerciales
 
 89
 
@@ -1535,21 +1535,27 @@ modification du
 
 92
 
-1 Les demandes qui ont été mises à l’enquête avant l’entrée en vigueur
+1 L’office peut fournir des prestations commerciales à des tiers pour
 
-de la présente modification sont régies par les anciennes règles de procédure.
+autant que ces prestations remplissent les conditions suivantes:
+a.
+
+elles sont liées étroitement à ses tâches principales;
+
+b.
+
+elles n’entravent pas l’exécution de ses tâches principales;
 
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 2e phrase abrogée par le ch. II 32 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
 Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Introduit par le ch. 3 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5003 5011; FF 2009 6525).
 
 21
 
@@ -1557,10 +1563,30 @@ simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 
 Travaux publics
 
+c.
+
+elles n’exigent pas d’importantes ressources matérielles et humaines supplémentaires.
+
+2 Les prestations commerciales sont fournies à des prix permettant au moins de couvrir les coûts calculés sur la base d’une compta-
+
+bilité analytique. Le département peut autoriser des dérogations pour
+certaines prestations à condition qu’elles n’entrent pas en concurrence
+avec le secteur privé.
+Art. 6293
+
+II. Dispositions
+transitoires
+relatives à la
+modification du
+18 juin 1999
+
+1 Les demandes qui ont été mises à l’enquête avant l’entrée en vigueur
+
+de la présente modification sont régies par les anciennes règles de procédure.
 2 Les recours pendants sont également régis par les anciennes règles de
 
 procédure.
-Art. 62a93
+Art. 62a94
 IIa. Dispositions
 transitoires
 relatives à la
@@ -1571,7 +1597,7 @@ du 6 octobre
 1 La propriété des routes nationales est transférée sans indemnisation à
 
 la Confédération à l’entrée en vigueur de la modification du 6 octobre
-200694.
+200695.
 2 Le Conseil fédéral détermine les biens-fonds et désigne les droits
 
 réels limités, les conventions de droit public, les obligations contractuelles et les décisions qui sont transférés à la Confédération à l’entrée
@@ -1584,9 +1610,30 @@ quences en matière d’indemnités pour les surfaces, les centres d’entretien
 indemnités est limitée à 15 ans.
 4 Les droits de propriété immobilière et les droits réels limités transférés à la Confédération sont immatriculés au registre foncier ou passent
 à la Confédération sans qu’aucun émolument ne soit perçu.
+
+93
+
+94
+
+95
+
+22
+
+Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071; FF 1998 2221).
+Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+RO 2007 5788
+
+Routes nationales – LF
+
+725.11
+
 5 Le Conseil fédéral désigne les tronçons à construire dans le cadre de
 
-l’achèvement du réseau des routes nationales tel qu’il a été décidé95.
+l’achèvement du réseau des routes nationales tel qu’il a été décidé96.
 Les cantons restent propriétaires de ces tronçons jusqu’à ce qu’ils
 soient ouverts à la circulation.
 6 Lors du transfert de propriété, les cantons remettent à la Confédérati-
@@ -1599,75 +1646,38 @@ aux dispositions légales.
 
 projets d’aménagement et d’entretien qui sont en cours au moment de
 l’entrée en vigueur de la modification du 6 octobre 2006.
-
-93
-
-94
-95
-
-22
-
-Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la
-péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008
-(RO 2007 5779 5818; FF 2005 5641).
-RO 2007 5788
-Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales,
-dans ses
-dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515,
-1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101; RO 2007 5770).
-
-Routes nationales – LF
-
-725.11
-
 Art. 63
 III. Modification
 de lois.
-1. Loi fédérale
-sur la circulation
-routière
+1. ...
 
-L’art. 2, al. 3, de la loi fédérale du 19 décembre 195896 sur la circulation routière est remplacé par la disposition suivante:
+... 97
 ...
 Art. 64
-
-2. Loi sur
-l’organisation de
-l’administration
-fédérale
-
-L’art. 30, ch. II, de la loi fédérale du 26 mars 191497 sur l’organisation
-de l’administration fédérale est remplacé par la disposition suivante:
 ...
-Art. 65
 
+2. ...
+
+Art. 65
 IV. Récusation
 des membres et
 suppléants des
 commissions
 d’estimation
 
-L’art. 22, al. 1, let. c, de la loi fédérale d’organisation judiciaire du
-16 décembre 1943 98 n’est pas applicable à la récusation des membres
-et des suppléants des commissions d’estimation.
-Art. 66
-
-V. Entrée
-en vigueur
-
-Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
-
-Date de l’entrée en vigueur: 21 juin 196099
-
 96
+
 97
 98
 
-99
+L’art. 22, al. 1, let. c, de la loi fédérale d’organisation judiciaire du
+16 décembre 194398 n’est pas applicable à la récusation des membres
+et des suppléants des commissions d’estimation.
 
-RS 741.01. La modification mentionnée est insérée dans ladite loi.
-[RS 1 243. RS 1997 2022 art. 72 let. a].
+Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
+dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
+Les modifications peuvent être consultées au RO 1960 569.
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
@@ -1681,12 +1691,23 @@ ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch.
 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
 ch. III. RO 2006 1205 art. 131 al. 1].
-ACF du 13 juin 1960 (RO 1960 584 632).
 
 23
 
 725.11
 
+Travaux publics
+
+Art. 66
+V. Entrée
+en vigueur
+
+Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
+
+Date de l’entrée en vigueur: 21 juin 196099
+
+99
+
 24
 
-Travaux publics
+ACF du 13 juin 1960
