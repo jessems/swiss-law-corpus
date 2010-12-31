@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 55.04"
 title: "Règlement de l’Institut universitaire de médecine légale"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172208/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31121"
 format: "pdf"
 ---
@@ -265,11 +265,11 @@ supplément par 15 minutes
 
 45.55 pts
 
-38° Certificat constat de décès, cas compliqué avec appel à un juge d'instruction
-(TARMED 00.1400 (3x); 00.0060; 00.0080)
+38° Certificat constat de décès, cas compliqué avec appel au Ministère public (10)
 
 83.37 pts
 
+(TARMED 00.1400 (3x); 00.0060; 00.0080)
 39° Exhumation, tarif horaire
 
 213.12 pts
@@ -303,7 +303,7 @@ par jour
 
 340 F
 
-47° Transport spécial des HUG
+47° Transport spécial des Hôpitaux universitaires de Genève
 
 30 F
 
@@ -679,6 +679,7 @@ Entrée en vigueur
 26.07.2006
 05.11.2008
 18.05.2010
+01.01.2011
 
 01.01.1994
 01.01.1999
@@ -686,6 +687,7 @@ Entrée en vigueur
 03.08.2006
 13.11.2008
 18.05.2010
+01.01.2011
 
 Modifications et commentaire :
 a. ad 5/1 : (entrée en vigueur différée)
@@ -701,3 +703,4 @@ a. : 11A
 7. n.t. : 13
 8. n.t. : 13; a. : 14
 9. n.t. : rectification selon 7C/1, B 2 05 (4/1, 8/3, 9/2, 10, 12)
+10. n.t. : rectification selon 7C/1, B 2 05 (13/1a 38°)
