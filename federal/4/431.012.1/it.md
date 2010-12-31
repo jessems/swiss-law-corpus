@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20101001-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sull’esecuzione di rilevazioni statistiche federali
 431.012.1
 
 (Ordinanza sulle rilevazioni statistiche)1
-del 30 giugno 1993 (Stato 1° ottobre 2010)
+del 30 giugno 1993 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1, 6 capoverso 1 e 10 capoverso 3quinquies della legge
@@ -33,7 +33,6 @@ Scopo e campo d’applicazione
 
 zione di rilevazioni statistiche e fissa in allegato l’elenco degli organi responsabili di
 tali rilevazioni, precisandone le condizioni di realizzazione.
-
 2 Essa si applica alle rilevazioni totali, parziali e campionarie della Confederazione
 
 con o senza questionari nonché all’utilizzazione di dati amministrativi.
@@ -52,7 +51,6 @@ rilevazioni; essi elaborano, previa consultazione degli ambienti interessati, i 
 2 Il Dipartimento competente disciplina, se necessario, la rilevazione e la fornitura
 
 dei dati in direttive tecniche.
-
 RU 1993 2100
 1
 Introdotto dal n. I dell’O del 16 gen. 2008 (RU 2008 315).
@@ -64,12 +62,12 @@ Nuovo testo giusta il n. I dell’O del 16 gen. 2008 (RU 2008 315).
 RS 431.02
 5
 Comma introdotto dal n. 5 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei
-registri (RU 2007 6719). Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore
+registri (RU 2007 6719). Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore
 dal 1° ott. 2010 (RU 2010 3875).
 6
 Introdotto dal n. I dell’O del 16 gen. 2008 (RU 2008 315).
 7
-Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3875).
 
 1
@@ -92,7 +90,6 @@ Ricorso a organizzazioni e istituti di sondaggio privati
 1 Gli organi di rilevazione possono ricorrere per l’esecuzione delle rilevazioni a
 
 organizzazioni e istituti di sondaggio privati.
-
 2 Diritti e doveri di questi istituti e organizzazioni sono disciplinati in contratti
 
 speciali. Riguardo all’utilizzazione di dati con riferimento alle persone, gli organi di
@@ -122,20 +119,17 @@ Partecipazione delle persone interrogate
 1 Le persone fisiche e giuridiche di diritto privato o pubblico prescelte sono invitate
 
 a partecipare alla rilevazione. L’obbligo d’informare è disciplinato nell’allegato.
-
 2 Le persone fisiche e giuridiche prescelte vengono orientate sulla natura, gli scopi e
 
 lo svolgimento della rilevazione, sulla base giuridica, sull’utilizzazione dei dati ed
 eventualmente sul committente della rilevazione nonché sulle misure di protezione
 dei dati previste.
-
 3 Se una persona prescelta non è in grado di rispondere essa stessa alle domande per
 
 motivi di salute, si può ricorrere a rappresentanti idonei. Essi devono salvaguardare
 gli interessi della persona rappresentata. Per coloro che si trovano in istituti, ospizi e
 simili economie domestiche collettive e non sono in grado di rispondere essi stessi,
 l’intervista con i loro rappresentanti avviene d’intesa con la direzione.
-
 4 I cognomi e i nomi delle persone interrogate secondo il capoverso 3 non vengono
 
 rilevati.
@@ -157,7 +151,6 @@ Obbligo del segreto e dovere di diligenza
 1 Tutte le persone e i servizi a cui è affidata l’esecuzione delle rilevazioni sono tenuti
 
 a trattare in maniera confidenziale i dati rilevati.
-
 2 Essi provvedono affinché i dati rilevati vengano conservati in un luogo sicuro.
 3 L’obbligo del segreto e il dovere di diligenza delle organizzazioni e degli istituti di
 
@@ -246,7 +239,6 @@ Pubblicazione dei risultati
 1 I risultati delle rilevazioni sono pubblicati o resi accessibili in modo da escludere
 
 l’identificazione delle persone, delle economie domestiche, delle imprese e degli stabilimenti interrogati.
-
 2 Le eccezioni sono indicate nell’allegato.
 
 Art. 11
@@ -257,7 +249,6 @@ Distruzione dei dati
 
 vazione quando non sono più necessari per la registrazione, il completamento e il
 controllo dei dati nonché per l’elaborazione di lunghe serie temporali.
-
 2 Le eccezioni sono indicate nell’allegato.
 
 Art. 12
@@ -268,7 +259,6 @@ Ripartizione dei costi
 
 preparazione e l’esecuzione delle rilevazioni, l’elaborazione e la pubblicazione dei
 risultati. I Cantoni e i Comuni assumono i costi derivanti dalla loro partecipazione.
-
 2 I Cantoni e i Comuni assumono i maggiori costi derivanti dalle rilevazioni supple-
 
 mentari secondo l’articolo 4. Le deroghe a tale disposizione sono indicate nell’allegato.
@@ -313,7 +303,6 @@ Registro di campionamento
 1 Per l’esecuzione di rilevazioni campionarie, l’UST tiene un registro di campiona-
 
 mento.
-
 2 Il registro di campionamento contiene:
 
 a.
@@ -341,7 +330,6 @@ Trasmissione di campioni a terzi
 1 Il contenuto del registro di campionamento non può essere trasmesso integralmente
 
 a terzi.
-
 2 I dati su persone o su economie domestiche estratti dal registro di campionamento
 
 necessari all’indagine possono essere trasmessi solo per:
@@ -378,11 +366,11 @@ e.
 i progetti di ricerca internazionali cofinanziati dal Fondo nazionale svizzero.
 
 Introdotta dal n. I dell’O del 16 gen. 2008 (RU 2008 315).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3875).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3875).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3875).
 RS 172.010.1
 
@@ -432,13 +420,13 @@ Invio dei dati sui clienti
 1 Il concessionario del servizio universale invia all’UST i dati sui clienti del servizio
 
 di localizzazione delle chiamate d’emergenza in forma invariata.
-
 2 L’UST può convenire con i fornitori di servizi telefonici pubblici (fornitori) di farsi
 
 inviare direttamente la lingua per la corrispondenza.
-
 3 L’UST verifica se i dati inviati sono completi e attuali.
-4 L’UST notifica le lacune rilevate al fornitore corrispondente. Questi gli invia
+4 L’UST
+
+notifica le lacune rilevate al fornitore corrispondente. Questi gli invia
 direttamente i dati corretti entro cinque giorni lavorativi.
 
 Art. 13f22
@@ -448,7 +436,6 @@ Scadenze e forma degli invii
 1 I dati sui clienti sono inviati all’UST quattro volte all’anno, entro cinque giorni
 
 lavorativi dopo l’ultimo sabato dei mesi di marzo, giugno, settembre e dicembre.
-
 2 I dati sono trasmessi attraverso una rete elettronica in forma codificata e protetta.
 3 In caso di modifica del formato dei dati inviati al concessionario del servizio
 
@@ -468,20 +455,19 @@ degli invii di dati, tuttavia con un importo non superiore a 8000 franchi all’
 
 6
 
-Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3875).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3875).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
+Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010
 (RU 2010 3875).
-Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
+Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
 
 Esecuzione di rilevazioni statistiche federali
 
 431.012.1
 
 2 L’UST indennizza i fornitori per le spese effettive degli invii della lingua per la
-
 corrispondenza, tuttavia con un importo non superiore a 2000 franchi all’anno.
 
 Sezione 3: Disposizioni finali24
@@ -678,9 +664,9 @@ Disposizioni speciali:
 
 48
 
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009
-(RU 2009 3967). Aggiornato dal n. II dell’O del 18 ago. 2010, in vigore dal
-1° ott. 2010 (RU 2010 3875).
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° set. 2009
+(RU 2009 3967). Aggiornato dal n. I dell'O del 14 apr. 2010 (RU 2010 1647)
+e dal n. II dell'O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
 
 9
 
@@ -2572,6 +2558,7 @@ Data della rilevazione:
 Periodicità:
 
 Mensile (statistica delle macellazioni)
+Annuale (bilancia del mercato della carne)
 
 Partecipanti all’esecuzione:
 
@@ -2582,8 +2569,6 @@ cantonali
 Disposizioni speciali:
 
 –
-
-Annuale (bilancia del mercato della carne)
 
 48
 
@@ -3139,10 +3124,10 @@ Disposizioni speciali:
 
 Statistica
 
-50. Incidenti della circolazione stradale
+50. Statistica degli incidenti della circolazione stradale
 Organo di rilevazione:
 
-Ufficio federale di statistica
+Ufficio federale delle strade
 
 Oggetto della rilevazione:
 
@@ -3171,12 +3156,13 @@ Permanente
 
 Partecipanti all’esecuzione:
 
-Ufficio federale delle strade, Cantoni,
-Comuni
+Cantoni, Comuni
 
 Disposizioni speciali:
 
-–
+Conformemente all’ordinanza
+del 14 aprile 2010 sul registro degli
+incidenti stradali (ORIS; RS 741.57)
 
 60
 
@@ -3304,9 +3290,9 @@ autorizzazioni federali (concessione per il
 trasporto di viaggiatori, concessione per
 l’infrastruttura, autorizzazione all’accesso
 alla rete) per:
-− il trasporto di viaggiatori,
-− il trasporto di merci,
-− l’esercizio dell’infrastruttura ferroviaria.
+ il trasporto di viaggiatori,
+ il trasporto di merci,
+ l’esercizio dell’infrastruttura ferroviaria.
 2. Imprese ferroviarie, di trasporto stradale e
 di navigazione che operano in Svizzera in
 virtù di un accordo internazionale o attive nel
@@ -3569,7 +3555,7 @@ Informazione obbligatoria
 
 Data della rilevazione:
 
-−
+
 
 Periodicità:
 
@@ -3692,7 +3678,7 @@ Informazione obbligatoria
 
 Data della rilevazione:
 
-−
+
 
 Periodicità:
 
@@ -4038,7 +4024,7 @@ Informazione obbligatoria
 
 Data della rilevazione:
 
-−
+
 
 Periodicità:
 
@@ -8994,10 +8980,9 @@ Statistica
 
 167. Statistica globale dell’energia
 Organo di rilevazione:
+Oggetto della rilevazione:
 
 Ufficio federale dell’energia
-
-Oggetto della rilevazione:
 
 Produzione, consumo, importazione ed
 esportazione di petrolio, elettricità, gas

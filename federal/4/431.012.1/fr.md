@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20101001-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des relevés statistiques fédéraux
 431.012.1
 
 (Ordonnance sur les relevés statistiques)1
-du 30 juin 1993 (Etat le 1er octobre 2010)
+du 30 juin 1993 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, 6, al. 1, et 10, al. 3quinquies, de la loi du 9 octobre 1992
@@ -37,7 +37,6 @@ But et champ d’application
 
 tion de relevés statistiques et arrête en annexe la liste des organes responsables de
 ces relevés en précisant les conditions de réalisation de ces derniers.
-
 2 Elle s’applique aux relevés exhaustifs, partiels ou par sondage de la Confédération,
 
 qu’ils soient réalisés ou non à l’aide de questionnaires, ainsi qu’à l’exploitation de
@@ -60,12 +59,12 @@ Nouvelle teneur selon le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
 RS 431.02
 5
 Paragraphe introduit par le ch. 5 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de
-registres (RO 2007 6719). Nouvelle teneur selon le ch. I de l’O du 18 août 2010,
+registres (RO 2007 6719). Nouvelle teneur selon le ch. I de l'O du 18 août 2010,
 en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
 6
 Introduit par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
 7
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3875).
 
 1
@@ -80,11 +79,8 @@ Exécution
 1 Les organes responsables sont chargés de préparer et d’exécuter les relevés; ils éla-
 
 borent les documents d’enquête après avoir consulté les milieux concernés, exploitent les résultats et les publient.
-
 2 Le département compétent règle si nécessaire, par voie d’instructions techniques, le
-
 relevé des données et leur livraison.
-
 3 Les dérogations à l’al. 1 sont mentionnées en annexe.
 
 Art. 4
@@ -99,7 +95,6 @@ Recours à des organismes et à des instituts de sondage privés
 1 Les organes responsables peuvent faire appel à des organismes et à des instituts de
 
 sondage privés pour exécuter des relevés.
-
 2 Les organes responsables règlent les droits et les obligations de ces organismes et
 
 de ces instituts dans des contrats particuliers. Pour ce qui est des données se référant
@@ -130,7 +125,6 @@ Participation des personnes interrogées
 
 qui ont été sélectionnées (personnes sélectionnées) sont invitées à participer au
 relevé. L’obligation de renseigner est réglée dans l’annexe.
-
 2 Les personnes sélectionnées sont informées du type et de l’objet du relevé, de son
 
 déroulement, de sa base légale, de l’utilisation qui sera faite des données et des
@@ -147,12 +141,10 @@ Exécution des relevés statistiques fédéraux
 431.012.1
 
 3 Si une personne sélectionnée ne peut participer au relevé pour des raisons de santé,
-
 il est possible de demander à des personnes appropriées, qui sont tenues de sauvegarder ses intérêts, de répondre à sa place. Si une personne vit dans un établissement
 d’exécution des peines, dans un home ou dans tout autre ménage collectif et qu’elle
 ne puisse pas répondre elle-même aux questions, un tel représentant est interrogé en
 accord avec la direction.
-
 4 Le nom et le prénom des personnes interrogées dans les conditions précisées à
 
 l’al. 3 ne sont pas relevés.
@@ -174,7 +166,6 @@ Utilisation des données
 1 L’utilisation des données provenant de relevés n’est autorisée qu’à des fins statisti-
 
 ques. Les exceptions sont mentionnées en annexe.
-
 2 Les données nécessaires à la mise à jour du Registre des entreprises et des établis-
 
 sements de l’OFS selon l’ordonnance du 30 juin 1993 sur le Registre des entreprises
@@ -229,11 +220,11 @@ les dispositions du Règlement (CE) no 831/2002 de la Commission du
 confidentielles à des fins scientifiques12, dans sa version du 19 juillet 2006.13
 
 2 Les organes responsables sont autorisés à communiquer des caractères du relevé
+
 sous forme de données individuelles aux services statistiques fédéraux, cantonaux ou
 communaux qui en ont besoin pour effectuer des travaux statistiques, à condition
 que la protection des données soit garantie et que les conditions en aient été fixées
 par contrat.
-
 Art. 10
 
 Publication des résultats
@@ -241,7 +232,6 @@ Publication des résultats
 1 Les résultats des relevés seront rendus accessibles au public sous une forme qui
 
 exclut toute identification des personnes, des ménages, des entreprises ou des établissements interrogés.
-
 2 Les exceptions sont mentionnées en annexe.
 
 Art. 11
@@ -252,7 +242,6 @@ Destruction des données
 
 les documents d’enquête dès qu’ils n’en ont plus besoin pour saisir, compléter et
 contrôler les données et établir de longues séries chronologiques.
-
 2 Les exceptions sont mentionnées en annexe.
 
 Art. 12
@@ -263,7 +252,6 @@ Répartition des frais
 
 les frais résultant de la préparation et de l’exécution des relevés, ainsi que de
 l’exploitation et de la publication des résultats. Les cantons et les communes prennent à leur charge les frais occasionnés par leur participation.
-
 2 Les cantons et les communes prennent à leur charge le surplus de frais occasionné
 
 par les relevés supplémentaires prévus à l’art. 4. Les dérogations à cette disposition
@@ -347,8 +335,8 @@ Transmission d’échantillons
 1 La transmission du contenu intégral du registre d’échantillonnage à des tiers n’est
 
 pas autorisée.
-
 2 Les données relatives aux personnes et aux ménages contenues dans le registre
+
 d’échantillonnage ne peuvent être transmises que si elles sont nécessaires pour
 réaliser:
 14
@@ -360,19 +348,20 @@ réaliser:
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002
 (RO 2002 2067).
 Introduite par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3875).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3875).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3875).
 
 5
 
 431.012.1
-a.
 
 Statistique
+
+a.
 
 des relevés faisant partie du programme pluriannuel de la statistique fédérale;
 
@@ -400,10 +389,10 @@ des projets de recherche internationaux, cofinancés par le Fonds national
 suisse de la recherche scientifique.
 
 3 Les numéros de téléphone des personnes qui ne sont pas inscrites dans un annuaire
+
 téléphonique public ne peuvent être transmis aux unités de l’administration fédérale
 centrale que pour les besoins de relevés réalisés en étroite collaboration avec l’OFS
 et:
-
 a.
 
 faisant partie du programme pluriannuel de la statistique fédérale; ou
@@ -441,7 +430,6 @@ Livraison des données relatives aux clients
 1 Le concessionnaire du service universel livre en l’état à l’OFS les données relatives
 
 aux clients détenues par le service de localisation pour les appels d’urgence.
-
 2 L’OFS
 
 peut convenir avec les fournisseurs de services téléphoniques publics
@@ -456,9 +444,9 @@ peut convenir avec les fournisseurs de services téléphoniques publics
 6
 
 RS 172.010.1
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3875).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3875).
 
 Exécution des relevés statistiques fédéraux
@@ -530,9 +518,9 @@ de la population;
 
 l’ordonnance du 12 mars 199028 concernant l’enquête suisse sur la population active;
 
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3875).
-Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+Introduit par le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3875).
 Introduit par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
 [RO 1986 1362]
@@ -703,8 +691,9 @@ Dispositions particulières:
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009 (RO 2009 3967). Mise à jour selon
-le ch. II de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
+Nouvelle teneur selon le ch. I de l'O du 19 août 2009 (RO 2009 3967). Mise à jour selon
+le ch. II de l'O du 18 août 2010 (RO 2010 3875) et le ch. I de l'O du 14 avril 2010,
+en vigueur depuis le 1er janv. 2011 (RO 2010 1647).
 
 431.012.1
 
@@ -3163,7 +3152,7 @@ Statistique
 50. Statistique des accidents de la circulation routière
 Organe responsable de l’enquête:
 
-Office fédéral de la statistique
+Office fédéral des routes
 
 Objet de l’enquête:
 
@@ -3194,12 +3183,14 @@ permanente
 
 Milieux participant à l’enquête:
 
-Office fédéral des routes, cantons,
-communes
+cantons, communes
 
 Dispositions particulières:
 
-–
+en vertu de l’ordonnance
+du 14 avril 2010 sur le registre
+des accidents de la route (ORAR;
+RS 741.57)
 
 60
 
@@ -3577,7 +3568,7 @@ données sur le personnel et sur les
 clients.
 pour les établissements facturant des
 prestations relevant de la loi fédérale
-du 18 mars 1994 sur l’assurancemaladie (LAMal)49: comptabilité
+du 18 mars 1994 sur l'assurancemaladie (LAMal)49: comptabilité
 analytique par unité finale
 d’imputation, produits (LAMal et
 non LAMal), résultat d’exploitation,
@@ -4130,7 +4121,7 @@ obligatoire
 
 Date de l’enquête:
 
-−
+
 
 Périodicité:
 
@@ -9718,7 +9709,7 @@ Taxes postales pour les recensements fédéraux
 Art. 13
 
 Section 2 Registre d’échantillonnage
-Registre d’échantillonnage
+Registre d'échantillonnage
 
 Art. 13a
 
@@ -9726,7 +9717,7 @@ Règlement de traitement
 
 Art. 13b
 
-Transmission d’échantillons
+Transmission d'échantillons
 
 Art. 13c
 
