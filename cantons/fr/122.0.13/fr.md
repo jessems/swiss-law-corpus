@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/29471/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -35,27 +35,26 @@ d) le Service de l’enseignement spécialisé et des mesures d’aide
 (SESAM) ;
 e) le Service de l’enseignement secondaire du deuxième degré (S2) ;
 f) le Service des affaires universitaires (SAfU) ;
-g) le Service de l’orientation professionnelle et de la formation des
-adultes (SOPFA) ;
+g) le Service de l’orientation professionnelle et de la formation des adultes
+(SOPFA) ;
 h) le Service des subsides de formation (SSF) ;
 i) le Service du sport (SSpo) ;
 j) le Service de la culture (SeCu) ;
 k) le Service archéologique (SAEF) ;
 l) le Service des biens culturels (SBC) ;
 m) le Service des ressources (SRess).
+2 Lui sont rattachées administrativement les unités suivantes :
 1
 
 Unités administratives des Directions et de la Chancellerie – O
-
-122.0.13
-
-2 Lui sont rattachées administrativement les unités suivantes :
 
 a)
 b)
 c)
 d)
 e)
+
+122.0.13
 
 l’Université (Uni) ;
 la Haute Ecole pédagogique (HEP) ;
@@ -65,7 +64,7 @@ l’Office cantonal du matériel scolaire (OCMS).
 
 Art. 2
 Direction de la sécurité et de la justice (DSJ)
-La Direction de la sécurité et de la justice comprend les unités
+1 La Direction de la sécurité et de la justice comprend les unités
 administratives subordonnées suivantes :
 a) le Secrétariat général (SG-DSJ) ;
 b) la Police cantonale (Pol) ;
@@ -76,19 +75,26 @@ e) le Service de la police du commerce (SPoCo) ;
 f) le Service de la justice (SJ) ;
 g) le Service de l’application des sanctions pénales et des prisons
 (SASPP) ;
-gbis) le Service de probation (SProb) ;
+bis
+g ) le Service de probation (SProb) ;
 h) …
 i) le Service de la surveillance des fondations et de la prévoyance
 professionnelle (SSFP) ;
-j) le Service de législation (SLeg).
+j) …
 2 Lui sont rattachées administrativement les unités suivantes :
 a) l’Office de la circulation et de la navigation (OCN) ;
 b) l’Etablissement cantonal d’assurance des bâtiments (ECAB) ;
-c) le Ministère public (MP) ;
+c) …
 d) les Etablissements de Bellechasse (EB) ;
-e) l’Autorité cantonale de surveillance en matière de protection des
-données (APrD).
-1
+e) …
+Art. 3
+
+Direction des institutions, de l’agriculture et des forêts (DIAF)
+
+1 La Direction des institutions, de l’agriculture et des forêts comprend les
+
+unités administratives subordonnées suivantes :
+a) le Secrétariat général (SG-DIAF) ;
 
 2
 
@@ -96,11 +102,6 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-Art. 3
-Direction des institutions, de l’agriculture et des forêts (DIAF)
-1 La Direction des institutions, de l’agriculture et des forêts comprend les
-unités administratives subordonnées suivantes :
-a) le Secrétariat général (SG-DIAF) ;
 b) le Service de l’état civil et des naturalisations (SECiN) ;
 c) le Service des communes (SCom) ;
 d) le Service de l’agriculture (SAgri) ;
@@ -130,19 +131,22 @@ a) la Caisse publique de chômage (CPCh) ;
 b) la Haute Ecole fribourgeoise de technique et de gestion (HEF-TG).
 1
 
+Art. 5
+Direction de la santé et des affaires sociales (DSAS)
+La Direction de la santé et des affaires sociales comprend les unités
+administratives subordonnées suivantes :
+a) le Secrétariat général (SG-DSAS) ;
+b) le Service de la santé publique (SSP) ;
+c) le Service du médecin cantonal (SMC) ;
+
+1
+
 3
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-Art. 5
-Direction de la santé et des affaires sociales (DSAS)
-1 La Direction de la santé et des affaires sociales comprend les unités
-administratives subordonnées suivantes :
-a) le Secrétariat général (SG-DSAS) ;
-b) le Service de la santé publique (SSP) ;
-c) le Service du médecin cantonal (SMC) ;
 d) le Service dentaire scolaire (SDS) ;
 e) …
 f) …
@@ -170,7 +174,9 @@ f) le Service de l’informatique et des télécommunications (SITel) ;
 g) le Service du cadastre et de la géomatique (SCG) ;
 h) les Registres fonciers (par district : RFSa, RFSi, RFGr, RFLac, RFGl,
 RFBr, RFVe).
-
+2 Lui sont rattachées administrativement les unités suivantes :
+a) l’Inspection des finances (IF) ;
+b) la Caisse de prévoyance du personnel de l’Etat (CPPEF).
 1
 
 4
@@ -179,10 +185,6 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-2 Lui sont rattachées administrativement les unités suivantes :
-
-a) l’Inspection des finances (IF) ;
-b) la Caisse de prévoyance du personnel de l’Etat (CPPEF).
 Art. 7
 
 Direction de l’aménagement, de l’environnement
@@ -196,11 +198,16 @@ d) le Service des ponts et chaussées (SPC) ;
 e) le Service des autoroutes (SAR) ;
 f) le Service des bâtiments (SBat).
 Art. 8
+
 Chancellerie d’Etat (CHA)
-La Chancellerie d’Etat comprend les unités administratives subordonnées
+
+1 La Chancellerie d’Etat comprend les unités administratives subordonnées
+
 suivantes :
-a) …
+a) le Service de législation ;
 b) le Service d’achat du matériel et des imprimés (SAMI).
+2 Lui est en outre rattachée administrativement l’Autorité cantonale de la
+transparence et de la protection des données (ATPrD).
 Art. 9
 Services centraux
 Sont des services centraux au sens de l’article 51 LOCEA les unités
@@ -215,17 +222,16 @@ Art. 10
 Organigrammes
 La présente ordonnance est complétée par les organigrammes des
 Directions et de la Chancellerie d’Etat figurant en annexe.
+Art. 11
+Exécution et entrée en vigueur
+La Direction des finances est chargée de l’exécution de la présente
+ordonnance, qui entre en vigueur le 1er janvier 2003.
 
 5
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
-
-Art. 11
-Exécution et entrée en vigueur
-La Direction des finances est chargée de l’exécution de la présente
-ordonnance, qui entre en vigueur le 1er janvier 2003.
 
 Annexe
 [Les organigrammes des Directions et de la Chancellerie d’Etat ne sont
