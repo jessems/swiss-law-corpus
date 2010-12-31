@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/128820/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -274,9 +274,10 @@ die Vorschriften dieser Verordnung sinngemäss.
 Art. 24
 Kirchgemeinden
 Auf die Stimmregister der Kirchgemeinden ist diese Verordnung sinngemäss anwendbar, soweit die
-Verordnung vom 8. Mai 1996 über die Pfarrwahlen [Aufgehoben durch V vom 31. 5. 2006 über die
+Verordnung vom 8. Mai 1996 über die Pfarrwahlen [Aufgehoben, jetzt V vom 19. 10. 2011 über das
 
-Pfarrwahlen, BSG 410.131] nicht etwas anderes bestimmt. [Fassung vom 23. 10. 2002]
+Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarrer- und Hilfspfarrstellen, BSG 414.311] nicht etwas
+anderes bestimmt. [Fassung vom 23. 10. 2002]
 
 Art. 25
 Inkrafttreten
