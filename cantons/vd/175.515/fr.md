@@ -1,203 +1,191 @@
 ---
 jurisdiction: "VD"
 number: "175.515"
-title: "DÉCRET fixant pour les années 2006, 2007, 2008 et 2009 les modalités d'application de la loi sur les péréquations intercommunales"
+title: "DÉCRET fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les péréquations intercommunales"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/97346/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/97351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19133"
 format: "pdf"
 ---
 
-Adopté le 28.06.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2006 (en vigueur)
+Adopté le 15.06.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2011 (en vigueur)
 
 DÉCRET
-175.515
-fixant pour les années 2006, 2007, 2008 et 2009 les modalités d'application de la loi sur les
+fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les
 péréquations intercommunales
 (DLPIC)
-du 28 juin 2005
+
+175.515
+
+du 15 juin 2010
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
 vu l'article 168 de la Constitution du Canton de Vaud du 14 avril 2003 A
-vu l'article 8 de la loi sur les péréquations intercommunales B
+vu l'article 14 de la loi du 15 juin 2010 sur les péréquations intercommunales B
 vu le projet de décret présenté par le Conseil d'Etat
-Note : Durant les années 2008, 2009 et 2010. les modalités de financement de la facture sociale sont également fixées par le
-décret du 2 octobre 2007 réglant les modalités d'application de l'impact financier de la RPT sur les communes vaudoises
-pour la facture sociale (RSV 175.516), qui comprend des dérogations à la loi du 24 novembre 2003 sur l'organisation et le
-financement de la politique sociale (RSV 850.01), à la loi du 28 juin 2005 sur les péréquations intercommunales
-(RSV 175.51) et au décret du 28 juin 2005 fixant pour les années 2006, 2007, 2008 et 2009 les modalités d'application de la
-loi sur les péréquations intercommunales (RSV 175.515).
-décrète.
+décrète
 
 Art. 1
 1
 
-Le présent décret a pour but de fixer pour les années 2006 à 2009 les modalités d'application des mécanismes péréquatifs
-prévus par la loi sur les péréquations intercommunales, conformément à l'article 12 de cette loi A.
+Le présent décret a pour but de fixer pour les années 2011 à 2018 les modalités d'application des mécanismes péréquatifs
+prévus dans la loi sur les péréquations intercommunales (ci-après : la loi) A, conformément à l'article 13 de ladite loi.
 Art. 2
 1
 
-Les critères de classification des communes sont pris en considération dans la proportion respective de 30% pour l'effort
-fiscal, 50% pour la capacité financière et 20% pour la population. Ils sont précisés par voie d'arrêté A.
+Chaque commune reçoit un montant variable par habitant, déterminé selon les seuils de population suivants :
+
+a. entre 1 et 1'000 habitants : 100 francs
+b. entre 1'001 et 3'000 habitants : 350 francs
+c. entre 3'001 et 5'000 habitants : 500 francs
+d. entre 5'001 et 9'000 habitants : 600 francs
+e. entre 9'001 et 12'000 habitants : 850 francs
+f. entre 12'001 et 15'000 habitants : 1'000 francs
+g. au-delà de 15'001 habitants : 1'050 francs.
+2
+Ces montants sont indexés automatiquement lors du bouclement de chaque exercice de péréquation sur la base de l'indice
+des prix à la consommation du mois de juin de l'année concernée. L'indice des prix de référence est celui du 1er
+janvier 2010.
 Art. 3
 1
 
-Chaque commune verse annuellement un montant équivalent à 13 points d'impôt communaux.
-
+Le taux de compensation est fixé pour les communes à faible capacité financière à 27% de la différence entre la valeur du
+point d'impôt écrêté par habitant et la moyenne cantonale.
 Art. 4
 1
 
-Les charges communales suivantes font l'objet d'un plafonnement :
-1. Les charges liées aux transports publics, aux transports routiers et aux transports scolaires, regroupées dans un
-compte unique, pour autant qu'elles dépassent l'équivalent de 8 points d'impôt communaux.
-2. Les charges liées à l'entretien des forêts pour autant qu'elles dépassent l'équivalent d'un point d'impôt.
+Les charges communales suivantes font l'objet d'un plafonnement déterminé comme suit :
+a.
 
+les charges liées aux transports publics, aux transports routiers et aux transports scolaires, regroupées dans un
+compte unique, pour autant qu'elles dépassent l'équivalent de 8 points d'impôt communaux écrêtés ;
+b. les charges liées à l'entretien des forêts, pour autant qu'elles dépassent l'équivalent d'un point d'impôt écrêté.
 2
-
-Les dépenses communales nettes dépassant le plafond sont prises en charge dans la mesure des moyens disponibles, par
-l'affectation de 4 points d'impôt au plus prélevés sur le fonds de péréquation horizontale directe. Cette prise en charge ne
-peut dépasser le 75% desdites dépenses.
-3
-
-Une éventuelle insuffisance de financement sera compensée par une diminution de la proportion du dépassement pris en
-charge.
+Les dépenses communales nettes dépassant le plafond sont prises en charge à raison de 75% desdites dépenses, mais au
+maximum de 4 points d'impôts écrêtés.
 Art. 5
 1
 
-Aucune commune ne pourra voir son effort péréquatif net total dépasser l'équivalent de 70% du taux d'imposition
-communal moyen augmenté du rendement moyen, exprimé en points d'impôt, des recettes conjoncturelles, constituées par
-l'impôt sur les successions et donations, l'impôt sur les droits de mutation et l'impôt sur les gains immobiliers.
+Aucune commune ne pourra voir son effort péréquatif net total dépasser l'équivalent de 50 points d'impôt communaux.
+
 2
 
 Un dépassement de ce plafond sera intégralement compensé par le fonds de péréquation horizontale directe.
 
+3
+
+Ce plafond est indexé lorsque la facture sociale varie plus rapidement que la valeur du point d'impôt communal moyen.
+Dans ce cas, l'indexation est équivalente à la variation de la facture sociale exprimée en points d'impôts communaux.
 Art. 6
 1
 
-Les communes qui verraient, en fonction de l'application de leur classification, leur taux dépasser 85 points peuvent
-bénéficier d'une aide correspondant au montant du dépassement, pour autant qu'elles l'affectent à la diminution de leur taux
-d'imposition.
+Les communes qui verraient leur taux dépasser 85 points peuvent bénéficier d'une aide correspondant au montant du
+dépassement, pour autant qu'elles l'affectent à la diminution de leur taux d'imposition.
 2
 
 L'aide accordée est diminuée en proportion si la commune diminue son taux au dessous du plafond de 85 points.
 
+3
+
+Ce plafond est indexé selon les mêmes modalités que celles définies à l'article 5, alinéa 3.
+
 175.515
 
-D.applic.LPIC
+D. applic. LPIC
 
 Art. 7
 1
 
-Le Conseil d'Etat détermine par voie d'arrêté les modalités de calcul de la classification des communes et par voie de
-règlement les dispositions d'application des mécanismes péréquatifs.
+Aucune commune ne pourra recevoir une aide péréquative excédant quatre points d'impôt.
+
 2
 
-Il fixe le nombre des membres de la commission prévue à l'article 10 de la loi sur les péréquations intercommunales A.
+Le dépassement de ce plafond sera intégralement reversé au fonds de péréquation directe horizontale.
 
 Art. 8
 1
 
-La moyenne des rendements des impôts des années 2003 et 2004 servira de base au calcul de la classification provisoire
-des communes pour l'exercice 2006, en tenant compte des taux d'imposition 2004.
-2
-
-Le rendement des impôts de l'année 2005 servira de base au calcul de la classification provisoire des communes pour
-l'exercice 2007, le rendement 2006 à la classification provisoire 2008 et le rendement 2007 à la classification provisoire
-2009.
-3
-
-La classification définitive sera calculée sur la base des résultats et des taux effectifs des exercices concernés,
-conformément à l'article 11 de la loi sur les péréquations intercommunales A.
+Un montant de CHF 450'000.- est prélevé par l'Etat sur le fonds de péréquation au titre de frais de gestion, conformément
+à l'article 10 de la loi.
 Art. 9
 1
 
-Le présent décret est en vigueur du 1er janvier 2006 au 31 décembre 2009.
-
+Le nombre de points d'impôts à basculer des communes à l'Etat, ensuite de la modification, simultanément à l'entrée en
+vigueur du présent décret, de la répartition des frais entre l'Etat et les communes fixée dans la loi du 24 novembre 2003 sur
+l'organisation et le financement de la politique sociale (LOF) A, est de 6 points d'impôts cantonaux.
 2
 
-La validité du présent décret est prolongée d'une année si un décret fixant pour 2010 les modalités d'application des
-mécanismes péréquatifs ne peut être adopté.
+De ce fait, à compter du 1er janvier 2011, les taux d'imposition communaux sont réduits de 6 points et le taux cantonal est
+porté à 157,5% du taux de base.
+3
+
+La bascule assure la neutralité financière entre l'Etat et les communes. A cette fin, il est prévu un mécanisme de correction
+qui permettra d'assurer a posteriori que l'importance du coefficient d'impôt basculé sera bien conforme aux éléments
+concrets de 2011 et de garantir la neutralité des coûts de chaque partenaire.
+4
+
+La bascule sera corrigée par décret avec effet au 1er janvier 2013. La différence donnera lieu, en outre, au versement de
+l'excédent perçu en 2011 et 2012 et au paiement d'un intérêt rémunératoire de 3% l'an par qui (canton ou communes) aura
+bénéficié de l'opération avant correction.
 Art. 10
 1
 
+Le présent décret est en vigueur du 1er janvier 2011 au 31 décembre 2018.
+
+2
+
+La validité du présent décret est prolongée d'une année si un décret fixant pour 2019 les modalités d'application des
+mécanismes péréquatifs ne peut être adopté.
+Art. 11
+1
+
 Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 84, alinéa 1,
-lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 01.01.2006
+lettre a) de la Constitution cantonale et le mettra en vigueur, par voie d'arrêté, conformément à l'article 10 ci-dessus.
+Entrée en vigueur : 01.01.2011
 
 Tableau des modifications ( DLPIC )
 
 175.515
 
 en vigueur
-Etat au 01.01.2006
+Etat au 01.01.2011
 
-Décret fixant pour les années 2006, 2007, 2008 et 2009 les modalités Actes liés
+Décret fixant pour les années 2011 à 2018 les modalités
 d'application de la loi sur les péréquations
 intercommunales (DLPIC)
-du 28.06.2005
-EMPL :
-07.06.2005 pm 1217
+du 15.06.2010
 
-(RA/FAO 12.07.2005)
+(RA/FAO 22.06.2010)
 
-ev le 01.01.2006
+ev le 01.01.2011
 
-1er débat :
-2ème débat :
-07.06.2005 pm 1270 21.06.2005 am 1542 28.06.2005 pm 1974
-
-Selon l'art. 9, ce décret est en vigueur du 1er janvier 2006 au 31 décembre 2009.
-
-(RA/FAO 07.10.2005)
+(RA/FAO 17.08.2010)
 
 Tableau des commentaires (DLPIC)
 
 175.515
+
+en vigueur
+
 lien vers acte en vigueur
 
-Décret fixant pour les années 2006, 2007, 2008 et 2009 les modalités
-d'application de la loi sur les péréquations intercommunales (DLPIC)
-du 28.06.2005
+Décret fixant pour les années 2011 à 2018 les modalités d'application de la loi
+sur les péréquations intercommunales (DLPIC)
+du 15.06.2010
 Préambule
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
+Comm. B : Loi du 15.06.2010 sur les péréquations intercommunales (RSV 175.51)
 
 Art. 1
 
-Comm. A :
+lien vers article
 
-Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. A : Loi du 15.06.2010 sur les péréquations intercommunales (RSV 175.51)
 
-Comm. B :
-
-Loi du 28.06.2005 sur les péréquations intercommunales ( RSV 175.51)
+Art. 9
 
 lien vers article
 
-Comm. A :
-
-Art. 2
-
-Loi du 28.06.2005 sur les péréquations intercommunales ( RSV 175.51)
-
-lien vers article
-
-Comm. A :
-
-Art. 7
-
-lien vers article
-
-Comm. A :
-
-Art. 8
-
-Loi du 28.06.2005 sur les péréquations intercommunales ( RSV 175.51)
-
-lien vers article
-
-Comm. A :
-
-Loi du 28.06.2005 sur les péréquations intercommunales ( RSV 175.51)
-
-en vigueur
+Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
