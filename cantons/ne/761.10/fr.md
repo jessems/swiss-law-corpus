@@ -3,24 +3,26 @@ jurisdiction: "NE"
 number: "761.10"
 title: "Loi d'introduction des prescriptions fédérales sur la circulation routière"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/59860/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59861/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11329"
 format: "pdf"
 ---
 
 761.10
-1er
+er
+
+1
 octobre
 1968
 
 Loi
-d'introduction des prescriptions fédérales
-sur la circulation routière
+d'introduction des prescriptions fédérales sur la
+circulation routière (LI-LCR)1)
 
 Etat au
 er
-1 septembre 2007
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -52,7 +54,7 @@ Il peut déléguer une partie de ses compétences aux communes.
 Signaux et
 marques
 
-Art. 21) 1Les autorités compétentes pour ordonner le placement des signaux
+Art. 22) 1Les autorités compétentes pour ordonner le placement des signaux
 et l'apposition des marques aux abords ou sur les routes ouvertes à la
 circulation publique sont:
 
@@ -68,23 +70,27 @@ département prend à sa place les dispositions commandées par les
 circonstances.
 3
 
-L'article 34 de la loi sur l'organisation du Conseil d'Etat, du 23 juin 19242), est
+L'article 34 de la loi sur l'organisation du Conseil d'Etat, du 23 juin 19243), est
 réservé.
-
 b) Frais
 
 Art. 3 1Les frais de pose et d'entretien des signaux et des marques
 incombent:
-a) en général: au propriétaire de la route;
-RLN IV 92
 1)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RLN IV 92
 2)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+3)
 RSN 152.100; actuellement L du 22 mars 1983
 
 1
 
 761.10
+a) en général: au propriétaire de la route;
 b) pour les sections de routes cantonales sises à l'intérieur d'une
 agglomération, y compris les signaux d'entrée et de sortie de la localité: à la
 commune.
@@ -92,7 +98,7 @@ commune.
 
 Les frais de pose et d'entretien des signaux et des marques temporaires de
 danger, de prescription ou d'indication sont à la charge du maître de l'ouvrage.
-Art. 43) Le ministère public, les juges d'instruction, les présidents de tribunaux
+Art. 44) Le ministère public, les juges d'instruction, les présidents de tribunaux
 de district, le commandant et les officiers de la police neuchâteloise sont
 compétents pour ordonner qu'un conducteur de véhicules ou une autre
 personne impliquée dans un accident fasse l'objet d'un examen médical
@@ -100,22 +106,7 @@ approprié, d'une prise de sang lorsque les indices permettent de présumer que
 l'intéressé est pris de boisson ou d'une analyse d'urine lorsque les indices
 permettent de présumer que l'intéressé est sous l'effet de stupéfiants ou de
 médicaments.
-Sûretés
-
-Art. 5 1Toute personne domiciliée à l'étranger ou n'ayant pas de domicile
-connu peut être tenue, si elle est impliquée dans un accident, de fournir des
-sûretés suffisantes pour couvrir l'amende et les frais susceptibles d'être mis à
-sa charge par l'autorité judiciaire compétente.
-2
-
-Le montant et la nature des sûretés sont fixés par un officier de la police
-judiciaire.
-3
-
-La décision prise peut faire l'objet d'un recours à la Chambre d'accusation
-dans les trois jours à compter de celui où le recourant en a eu connaissance,
-cela conformément aux articles 233 et suivants du code de procédure pénale
-neuchâtelois4).
+Art. 55)
 Autres autorités
 compétentes
 
@@ -134,7 +125,8 @@ personnellement sur ce plan dans la mesure prévue par le droit fédéral.
 
 Le montant de la prime d'assurance est à la charge du cycliste; il est encaissé
 en même temps que l'impôt perçu en vertu de la loi sur la taxe des véhicules
-automobiles et des cycles, du 3 décembre 19205).
+6)
+automobiles et des cycles, du 3 décembre 1920 .
 Entreprises de
 taxis
 
@@ -146,12 +138,22 @@ abrogées
 
 Art. 9 Sont abrogés:
 a) les articles 7, 72 à 81, 83, 86, 87 et 96 à 98 de la loi sur les routes et voies
-publiques, du 21 août 18496);
+publiques, du 21 août 18497);
+b) la loi concernant l'assurance obligatoire des propriétaires de cycles contre
+les effets de la responsabilité civile, du 19 novembre 1934;
+c) la loi désignant les autorités compétentes pour ordonner les prises de sang
+à des conducteurs pris de boisson, du 24 février 1964;
+d) toutes autres dispositions contraires.
 
-3)
+Exécution
+
+Art. 10 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
+formalités du référendum, à la promulgation et à l'exécution de la présente loi.
 4)
+
 5)
 6)
+7)
 
 2
 
@@ -159,20 +161,12 @@ Teneur selon L du 23 mars 1988 (RSN 561.1), L du 25 juin 1990 (RLN XV 145) avec 
 er
 er
 1 janvier 1991 et L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
-RSN 322.0
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 RLN IX 30; actuellement L du 6 octobre 1992 (RSN 761.20)
 RSN 735.10
 
 761.10
-b) la loi concernant l'assurance obligatoire des propriétaires de cycles contre
-les effets de la responsabilité civile, du 19 novembre 1934;
-c) la loi désignant les autorités compétentes pour ordonner les prises de sang
-à des conducteurs pris de boisson, du 24 février 1964;
-d) toutes autres dispositions contraires.
-Exécution
-
-Art. 10 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
-formalités du référendum, à la promulgation et à l'exécution de la présente loi.
 
 Loi promulguée par le Conseil d'Etat le 22 novembre 1968, avec effet
 immédiat.
