@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "161.3"
 title: "Gesetz über die Entschädigung der Behörden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/67917/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/67918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13238"
 format: "pdf"
 ---
@@ -60,7 +60,8 @@ das Landratsvizepräsidium Fr. 2’000.–, wovon Fr. 500.– als Spesenpauschal
 
 Art. 5
 
-Sitzungsgeld für Kommissionssitzungen, Stundenvergütung
+Sitzungsgeld für Kommissionssitzungen,
+Stundenvergütung
 
 1 Das Sitzungsgeld für Kommissionssitzungen beträgt für Mitglieder des Landrates Fr. 160.– je Halbtagessitzung;
 dauert die Sitzung weniger als zwei Stunden, beträgt das Sitzungsgeld Fr. 80.–.
@@ -94,6 +95,7 @@ Auszahlung
 
 Die Entschädigungen gemäss Art. 3, 4 und 8 werden halbjährlich und die übrigen Entschädigungen im Monat Dezember
 ausbezahlt.
+
 B.
 
 Regierungsrat
@@ -174,7 +176,6 @@ Art. 16
 2. bei Unfall
 
 1 Bei Berufsunfällen haben die Mitglieder des Regierungsrates Anspruch auf das volle Gehalt bis zur Wiedererlangung
-
 der Arbeitsfähigkeit oder bis zum Bezug von Altersleistungen gemäss dem Pensionskassengesetz 3 sowie auf die
 Bezahlung der Heilungskosten im Rahmen der Versicherungsbedingungen.
 2 Bei Nichtberufsunfällen haben die Mitglieder des Regierungsrates Anspruch auf die Bezahlung der Heilungskosten
@@ -188,6 +189,7 @@ Art. 17
 
 1 Ein Mitglied des Regierungsrates, das nicht mehr wiedergewählt wird, erhält nach Ablauf der Amtsdauer für sechs
 Monate das volle Gehalt.
+
 2 Diese Regelung gilt auch bei Rückzug der Kandidatur nach dem ersten Wahlgang.
 
 Art. 18
@@ -301,23 +303,23 @@ Gerichtspräsidien
 1. Gehalt
 
 1 Die Gerichtspräsidien erhalten, bezogen auf das Maximum des Jahresgehalts des höchsten Lohnbandes gemäss der
-Entlöhnungsverordnung 2 , für ein Vollamt folgendes Gehalt:
 
+Entlöhnungsverordnung 2 , für ein Vollamt folgendes Gehalt:
 1.
 
-Ober- und Verwaltungsgerichtspräsidium: 98–105 %;
+Ober- und Verwaltungsgerichtspräsidium: 98 – 105 %;
 
-2.
+2. 11
 
-Kantonsgerichtspräsidium I: 91–98 %;
+geschäftsleitendes Kantonsgerichtspräsidium: 91 – 98 %;
 
-3.
+3. 11
 
-Kantonsgerichtspräsidium II: 88–95 %;
+Kantonsgerichtspräsidium: 88 – 95 %.
 
-4.
+4. 11
 
-Einzelrichterin beziehungsweise Einzelrichter Schuldbetreibung und Konkurs: 81–88 %.
+…
 
 2 Das Anfangsgehalt wird durch das Landratsbüro festgelegt; hierauf wird das Gehalt bis zur Erreichung des
 Maximums jeweils auf Beginn des Kalenderjahres um ein Prozent erhöht, bis das Maximalgehalt erreicht wird. Beim
@@ -335,6 +337,7 @@ Art. 25
 3. Berufliche Vorsorge, Sozialversicherungen
 
 1 Die Gerichtspräsidien werden gemäss den Bestimmungen der Pensionskassengesetzgebung 7 gegen die
+
 wirtschaftlichen Folgen von Invalidität, Alter und Tod versichert.
 2 Die Leistung von Sozialversicherungsbeiträgen und von Beiträgen an die Prämien der Krankentaggeld- und
 Unfallversicherung richtet sich sinngemäss nach Art. 12.
@@ -370,6 +373,7 @@ Art. 28
 
 Die Mitglieder der Gerichte erhalten jährlich eine pauschale Spesenvergütung im Betrag von Fr. 330.–, insbesondere für
 die Reise zu Gerichtssitzungen sowie für das Parkieren.
+
 Art. 29
 
 4. Vorsitzende der Gerichtsabteilungen
@@ -378,20 +382,64 @@ Art. 29
 höchstens Fr. 2’500.– ausrichten.
 2 Die Gerichtspräsidien haben keinen Anspruch auf eine zusätzliche Entschädigung.
 
+Art. 29a
+
+Bereitschaftsdient beim Zwangsmassnahmenrecht 11
+
+1 Die Mitglieder des Zwangsmassnahmengerichts erhalten für den Bereitschaftsdienst an Ruhetagen eine
+Entschädigung von Fr. 6.60 je Stunde.
+2 Die Entschädigung wird auch während eines Arbeitseinsatzes aus dem Bereitschaftsdienst ausgerichtet.
+
 Art. 30
 
-Friedensrichter
+Präsidium derSchlichtungsbehörde 11
+1. Gehalt
 
-1 Die Friedensrichter beziehen als Entschädigung Fr. 160.– je Halbtagessitzung; dauert die Sitzung weniger als zwei
-Stunden, beträgt das Sitzungsgeld Fr. 80.–.
-2 Im Weiteren beziehen die Friedensrichter als Entschädigung die in der Gesetzgebung 10 festgesetzten Gebühren.
+1 Die Präsidien der Schlichtungsbehörde erhalten, bezogen auf das Maximum des Jahresgehalts des höchsten
+Lohnbandes gemäss der Entlöhnungsverordnung, für ein Vollamt folgendes Gehalt:
 
+1.
+
+Präsidentin oder Präsident: 75 – 82 %;
+
+2.
+
+Vizepräsidentinnen und Vizepräsidenten: 68 – 79 %.
+
+2 Das Anfangsgehalt wird durch den Regierungsrat festgelegt; hierauf wird das Gehalt bis zur Erreichung des
+Maximums jeweils auf Beginn des Kalenderjahres um ein Prozent erhöht, bis das Maximalgehalt erreicht wird. Beim
+Amtsantritt nach dem 1. Juli erfolgt die erste Erhöhung auf den Beginn des übernächsten Kalenderjahres.
+
+Art. 30a
+
+2. Spesenpauschale 11
+
+Die Mitglieder des Präsidiums der Schlichtungsbehörde erhalten jährlich eine pauschale Spesenvergütung im Betrag von
+Fr. 330.–, insbesondere für die Reise zu den Sitzungen sowie für das Parkieren.
+Art. 30b
+
+3. Berufliche Vorsorge, Sozialversicherungen 11
+
+1 Die Mitglieder des Präsidiums der Schlichtungsbehörde werden gemäss den Bestimmungen der
+Pensionskassengesetzgebung 3 die wirtschaftlichen Folgen von Invalidität, Alter und Tod versichert.
+2 Die Leistung von Sozialversicherungsbeiträgen und von Beiträgen an die Prämien der Krankentaggeld- und
+Unfallversicherung richtet sich sinngemäss nach Art. 12.
+3 Im Weitern sind Art. 15–18 sinngemäss anwendbar.
+
+Art. 30c
+
+Vertreterinnen und Vertreter in der
+Schlichtungsbehörde 11
+
+Die Vertreterinnen und Vertreter der Vermieter- und Mieterseite sowie der Arbeitgeber- und Arbeitnehmerseite des
+öffentlichen und privaten Bereichs werden gemäss den Bestimmungen für die Kommissionen entschädigt.
 Art. 31
 
-Auszahlung
+Auszahlung 11
 
-Die Auszahlung der Gehälter und der Spesenpauschale an die Gerichtspräsidien erfolgt monatlich in zwölf gleichen
-Raten, während die übrigen Entschädigungen in halbjährlichen Raten zur Auszahlung gelangen.
+Die Auszahlung der Gehälter und der Spesenpauschale an die Gerichtspräsidien und die Mitglieder des Präsidiums der
+Schlichtungsbehörde erfolgt monatlich in zwölf gleichen Raten, während die übrigen Entschädigungen in halbjährlichen
+Raten zur Auszahlung gelangen.
 D.
 
 Kommissionen
@@ -410,6 +458,7 @@ Schriftliche Berichterstattung, Aktenstudium
 Kommission eine angemessene Vergütung festsetzen.
 2 Muss vor einer Sitzung ein umfangreiches Dossier studiert werden, kann die Kommission eine angemessene
 Vergütung festsetzen; die Vergütung beträgt in der Regel Fr. 40.– je Stunde.
+
 3 Die Entschädigung für besondere Facharbeiten setzt der Regierungsrat fest.
 
 Art. 34
@@ -426,7 +475,9 @@ Art. 35
 
 Taggelder für amtliche Sendungen
 
-Die Mitglieder von Behörden und Kommissionen beziehen unter Vorbehalt von Art. 4, 11 und 23 für amtliche Sendungen:
+Die Mitglieder von Behörden und Kommissionen beziehen unter Vorbehalt von Art. 4, 11 und 24 für amtliche Sendungen:
+11
+
 1.
 
 eine Arbeitsentschädigung von Fr. 160.– je Halbtag; bei einem zeitlichen Aufwand von weniger als zwei Stunden
@@ -450,7 +501,7 @@ Reiseentschädigungen
 
 1 Die Mitglieder von Behörden und Kommissionen beziehen je Kilometer der Hin- und Rückreise zu Sitzungen oder
 amtlichen Sendungen im Kanton eine Entschädigung von Fr. –.70; die Reiseentschädigung wird nach der Distanztabelle
-berechnet, die vom Regierungsrat festgesetzt wird; vorbehalten bleiben Art. 4, 6, 11, 24 und 28.
+berechnet, die vom Regierungsrat festgesetzt wird; vorbehalten bleiben Art. 4, 6, 11, 24, 28 und 30a. 11
 2 Sofern eine Behörde oder eine Kommission ein Fahrzeug gemeinsam benützt, hat die Fahrzeughalterin oder der
 Fahrzeughalter Anspruch auf die Reiseentschädigung für die ausgewiesenen Fahrkilometer.
 3 Mit dieser Entschädigung sind auch allfällige Parkplatzgebühren abgegolten.
@@ -461,7 +512,6 @@ Art. 37
 
 1 Als Reiseentschädigung für kantonsexterne Sendungen wird die Fahrkarte erster Klasse öffentlicher Verkehrsmittel
 vergütet. Benützen mehrere Personen das gleiche Fahrzeug, wird eine Entschädigung von Fr. –.70 je Fahrkilometer
-
 entrichtet; vorbehalten bleiben Art. 4, 11 und 24.
 2 Mit dieser Entschädigung sind auch allfällige Parkplatzgebühren abgegolten.
 
@@ -502,11 +552,11 @@ Art. 42
 Gehalt und Rentenordnung für Mitglieder des Regierungsrates
 
 1 Bis zum 30. Juni 2010 erhalten die aktiven Mitglieder des Regierungsrates die Leistungen gemäss Art. 11–40 des
-
 Gesetzes vom 23. Juni 1999 über die Entschädigung der Behördenmitglieder (Entschädigungsgesetz) 8 .
+
 2 Für Mitglieder des Regierungsrates, die vor dem 1. Juli 2010 dem Regierungsrat angehört und nach der bisherigen
 Gesetzgebung Anwartschaften besitzen oder bereits Renten beziehen, gelten weiterhin das Gesetz vom 23. Juni 1999
-über die Entschädigung der Behördenmitglieder (Entschädigungsgesetz) 8 beziehungsweise die Behördenverordnung
+über die Entschädigung der Behördenmitglieder (Entschädigungsgesetz) beziehungsweise die Behördenverordnung
 vom 19. Juni 1971 9 sowie der Landratsbeschluss vom 4. Juli 1990 über das Ruhegehalt von ehemaligen Mitgliedern
 des Regierungsrates 10 .
 3 Für jenes Mitglied des Regierungsrates, das neu seit dem 1. Juli 2008 im Amt ist, werden nach erfolgter Wiederwahl
@@ -571,3 +621,7 @@ A 1971, 948; 1978, 926; 1983, 1189; 1990, 404; 1992, 1693; 1994, 262
 10
 
 NG 161.13
+
+11
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
