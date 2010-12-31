@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Bundesgesetz vom 20. Juni 1933 über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren (Edelmetallkontrollgesetz, EMKG)"
 short: "EMKG"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20100701-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+941.31
 Bundesgesetz
 über die Kontrolle des Verkehrs mit Edelmetallen
 und Edelmetallwaren
-
-941.31
-
 (Edelmetallkontrollgesetz, EMKG)1
-vom 20. Juni 1933 (Stand am 1. Juli 2010)
+vom 20. Juni 1933 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2, 31sexies und 34ter Buchstabe g
@@ -75,10 +73,12 @@ Handel
 gesetzlichen Feingehalt bestehen, sowie Waren aus Edelmetallen mit
 einem gesetzlichen Feingehalt in Verbindung mit nichtmetallischem
 Material. Ausgenommen sind Münzen aus Edelmetallen.
-5 Mehrmetallwaren sind Waren, die aus Edelmetallen mit einem ge-
+5 Mehrmetallwaren
 
-setzlichen Feingehalt und unedlen Metallen zusammengesetzt sind.
+sind Waren, die aus Edelmetallen mit einem
+gesetzlichen Feingehalt und unedlen Metallen zusammengesetzt sind.
 Art. 26
+
 Plaquéwaren.
 Ersatzwaren
 
@@ -93,12 +93,14 @@ die Bestimmungen des Anhangs der internationalen Entwicklung anpassen.
 
 a.
 
-Waren aus Edelmetallen, welche die gesetzlichen Mindestfeingehalte nicht erreichen oder den übrigen materiellen Anforderungen an Edelmetallwaren nicht genügen;
+Waren aus Edelmetallen, welche die gesetzlichen Mindestfeingehalte nicht erreichen oder den übrigen materiellen
+Anforderungen an Edelmetallwaren nicht genügen;
 
 b.
 
 Waren, die den Mehrmetall- oder Plaquéwaren entsprechen,
-aber nicht als solche bezeichnet sind oder den materiellen Anforderungen an diese Warenkategorien nicht genügen.
+aber nicht als solche bezeichnet sind oder den materiellen
+Anforderungen an diese Warenkategorien nicht genügen.
 
 Zweiter Abschnitt: Feingehalt
 Art. 3
@@ -602,7 +604,8 @@ schaften und Genossenschaften des Obligationenrechts40 sowie vergleichbaren ausl
 2 Einzelpersonen müssen im schweizerischen Handelsregister einge-
 
 tragen sein und ihren Wohnsitz in der Schweiz haben. Sie müssen
-einen guten Ruf geniessen und Gewähr für eine einwandfreie Geschäftstätigkeit bieten.
+einen guten Ruf geniessen und Gewähr für eine einwandfreie
+Geschäftstätigkeit bieten.
 3 Die Handelsgesellschaften und Genossenschaften sowie die schwei-
 
 zerischen Zweigniederlassungen ausländischer Gesellschaften müssen
@@ -786,11 +789,13 @@ Art. 35
 Zentralamt
 a. Zuteilung
 
-1 Zur Durchführung dieses Gesetzes wird dem Eidgenössischen Fi-
+1 Zur
 
-nanzdepartement50 das Zentralamt beigegeben. Es kann einer bereits
+Durchführung dieses Gesetzes wird dem Eidgenössischen
+Finanzdepartement50 das Zentralamt beigegeben. Es kann einer bereits
 bestehenden Verwaltungsabteilung des Departements angegliedert
 werden.
+
 2 Der Bundesrat regelt die Organisation des Zentralamtes.
 
 Art. 36
@@ -905,14 +910,16 @@ werden durch den Bundesrat bestimmt.
 Art. 40
 b. Verpflichtungen. Verantwortlichkeit
 
-1 Die beeidigten Edelmetallprüfer haben die Vorschriften dieses Ge-
+1 Die
 
-setzes, die Ausführungsbestimmungen sowie die Weisungen des
+beeidigten Edelmetallprüfer haben die Vorschriften dieses
+Gesetzes, die Ausführungsbestimmungen sowie die Weisungen des
 Zentralamtes zu befolgen und alles zu vermeiden, was einer Widerhandlung durch dritte Personen Vorschub leisten könnte. Sie dürfen
 namentlich Feingehaltsbestimmungen von Schmelzprodukten nur
 vornehmen, wenn im Einzelfalle die gesetzlichen Voraussetzungen
 hierfür erfüllt sind, und haben alle von ihnen wahrgenommenen Vergehen und Ordnungsverletzungen gegen dieses Gesetz unverzüglich
 anzuzeigen. Der Artikel 38 Absatz 3 findet sinngemäss Anwendung.
+
 2 Das
 
 Zentralamt beaufsichtigt die Tätigkeit der beeidigten Edelmetallprüfer. Bei schweren Verstössen gegen die dem Inhaber eines
@@ -1186,9 +1193,7 @@ Art. 54
 1 und 2 …74
 3 Das Zentralamt und die Kontrollämter haben die von ihnen wahr-
 
-genommenen Widerhandlungen der zuständigen Strafverfolgungsbehörde anzuzeigen. Im Übrigen finden die Artikel 247–267 des
-Bundesgesetzes vom 15. Juni 193475 über die Bundesstrafrechtspflege
-Anwendung.76
+genommenen Widerhandlungen der zuständigen Strafverfolgungsbehörde anzuzeigen. …75
 
 71
 72
@@ -1196,7 +1201,6 @@ Anwendung.76
 
 74
 75
-76
 
 SR 312.4
 Fassung gemäss Anhang Ziff. 5 des BG vom 19. März 2004 über die Teilung
@@ -1204,11 +1208,10 @@ eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002
 [AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6; BS 3 303 Art. 342
 Abs. 2 Ziff. 3, 4 766 Art. 61, 7 754 Art. 69 Ziff. 4 867 Art. 48. SR 3 203 Art. 398 Abs. 2
 Bst. a]. Heute: die allgemeinen Bestimmungen des StGB (Art. 334 StGB – SR 311.0).
-Aufgehoben (Art. 260 ff. und 342 Abs. 1 BStP – SR 312.0). Siehe heute die Art. 340, 342
-und 345 StGB (SR 311.0) und 264 BStP (SR 312.0).
-SR 312.0
-Fassung des Satzes gemäss Anhang Ziff. 14 des Bundesgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
+Aufgehoben (Art. 342 Abs. 1 BStP – BS 3 303; BBl 1929 II 575). Siehe heute : die
+Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
+Zweiter Satz aufgehoben durch Anhang 1 Ziff. II 32 der Strafprozessordnung vom
+5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 
 19
 
@@ -1216,7 +1219,7 @@ Fassung des Satzes gemäss Anhang Ziff. 14 des Bundesgerichtsgesetzes vom
 
 Handel
 
-Art. 5577
+Art. 5576
 6. Ordnungswidrigkeiten
 a. Strafbarkeit
 
@@ -1224,14 +1227,14 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder
 einer Ausführungsverordnung oder einer auf Grund solcher Vorschriften erlassenen allgemeinen Weisung oder unter Hinweis auf die
 Strafdrohung dieses Artikels an ihn gerichteten Einzelverfügung
 zuwiderhandelt, wird mit Ordnungsbusse bis zu 2000 Franken bestraft.
-Art. 5678
+Art. 5677
 
 b. Anwendbares
 Recht und Strafverfolgungsbehörde
 
 1 Die allgemeinen Bestimmungen des Verwaltungsstrafrechtsgesetzes
 
-vom 22. März 197479 (Art. 2–13) sind anwendbar.
+vom 22. März 197478 (Art. 2–13) sind anwendbar.
 2 Die Widerhandlungen im Sinne von Artikel 55 werden nach den
 
 Verfahrensvorschriften des Verwaltungsstrafrechtsgesetzes vom
@@ -1247,17 +1250,17 @@ jedoch nicht den Vorschriften dieses Gesetzes genügen, können binnen
 einem Jahr einem Kontrollamte zur Anbringung eines Übergangsstempels vorgewiesen werden. Dieser ermächtigt den Inhaber der
 Ware, diese noch während drei Jahren in Verkehr zu bringen. Die
 nähern Bestimmungen hierüber werden durch den Bundesrat aufgestellt.
-2 … 80
+2 … 79
 
 Art. 58
 Aufhebung
 bestehender
 Erlasse
 
+76
 77
 78
 79
-80
 
 20
 
@@ -1280,9 +1283,9 @@ Verkehr mit Edelmetallen und Edelmetallwaren. BG
 
 2 Aufgehoben sind insbesondere das Bundesgesetz vom 23. Dezember
 
-188081 betreffend Kontrollierung und Garantie des Feingehaltes der
-Gold- und Silberwaren mit Zusatzgesetz vom 21. Dezember 188682
-sowie das Bundesgesetz vom 17. Juni 188683 betreffend den Handel
+188080 betreffend Kontrollierung und Garantie des Feingehaltes der
+Gold- und Silberwaren mit Zusatzgesetz vom 21. Dezember 188681
+sowie das Bundesgesetz vom 17. Juni 188682 betreffend den Handel
 mit Gold- und Silberabfällen.
 Art. 59
 Inkrafttreten und
@@ -1295,18 +1298,18 @@ Gesetzes.
 
 2 Er erlässt die zum Vollzug nötigen Vorschriften.
 
-Datum des Inkrafttretens: 1. Juli 193484
+Datum des Inkrafttretens: 1. Juli 193483
 
-Schlussbestimmung der Änderung vom 17. Juni 199485
+Schlussbestimmung der Änderung vom 17. Juni 199484
 Waren, die vor Inkrafttreten der Änderung vom 17. Juni 1994 hergestellt wurden und den bisherigen, nicht aber den neuen Vorschriften
 entsprechen, dürfen gewerbsmässig längstens bis zu einem Jahr nach
 Inkrafttreten dieser Änderung in Verkehr gebracht werden.
 
+80
 81
 82
 83
 84
-85
 
 [AS 5 363, 10 45]
 [AS 10 45]
@@ -1320,7 +1323,7 @@ AS 1995 3102
 
 Handel
 
-Anhang 186
+Anhang 185
 (Art. 2 Abs. 2
 
 Mindestanforderungen an die Edelmetallschichten
@@ -1347,7 +1350,7 @@ für Plaquéwaren
 
 800 Tausendstel
 
-86
+85
 
 22
 
@@ -1357,7 +1360,7 @@ gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2217
 Verkehr mit Edelmetallen und Edelmetallwaren – BG
 
 941.31
-Anhang 287
+Anhang 286
 (Art. 3 Abs. 2
 
 Gesetzliche Feingehalte für Edelmetallwaren
@@ -1420,7 +1423,7 @@ Minimum
 
 999 Tausendstel
 
-87
+86
 
 Eingefügt durch das BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102;
 BBl 1993 II 1033).
