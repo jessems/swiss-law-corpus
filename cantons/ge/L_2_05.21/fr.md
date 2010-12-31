@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.21"
 title: "Règlement relatif aux taxes d’épuration et d’écoulement des eaux"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174758/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174759/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31356"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Art. 1 Autorité compétente
 Chapitre II Taxe annuelle d’épuration
 Art. 2 Mode de calcul de la taxe annuelle d’épuration
 1 La taxe annuelle d'épuration, proportionnelle à la consommation d'eau fournie par les Services industriels de Genève, les autres sociétés ou services de distribution d'eau et les
-installations privées de pompage permanentes ou temporaires, est fixée à 1,50 F par m3 dès le 1 er janvier 2007, TVA incluse. (14)
+installations privées de pompage permanentes ou temporaires, est fixée à 1,70 F par m3 dès le 1 er janvier 2011, TVA incluse. (17)
 2 Toutefois, pour les entreprises artisanales et industrielles, la taxe peut être majorée par le département jusqu’à concurrence de 10 fois le montant de base, dans les cas où les eaux
 usées de l’entreprise ne répondent pas aux exigences de l’ordonnance fédérale sur le déversement des eaux usées ou contiennent une charge polluante particulièrement élevée.
 Art. 3 Exonération
@@ -142,6 +142,7 @@ Entrée en vigueur
 08.11.2006
 08.04.2009
 18.05.2010
+01.09.2010
 
 01.01.1994
 21.04.1994
@@ -159,6 +160,7 @@ Entrée en vigueur
 01.01.2007
 16.04.2009
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : dénomination du département (1/1, 10/b)
@@ -177,3 +179,4 @@ Modifications :
 14. n.t. : 2/1
 15. n.t. : 3/1d
 16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+17. n.t. : 2/1
