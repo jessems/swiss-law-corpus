@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.11"
 title: "Décret concernant les institutions sociales"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49872/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9423"
 format: "pdf"
 ---
@@ -80,6 +80,7 @@ base d’un contrat de prestations ou d’octroi d’une enveloppe budgétaire.
 
 Le Gouvernement règle, par voie d’ordonnance, les conditions et les
 modalités pour l’octroi de subventions.
+
 Approbation des
 tarifs
 
@@ -238,7 +239,6 @@ demandée auparavant.
 Le Département constate par une décision que l’autorisation s’est éteinte de
 plein droit. Il accorde les prolongations de délai prévues à l’alinéa 1, lettres b
 et c, s’il existe des motifs justifiés pour cela.
-
 Reconnaissance
 d’utilité publique
 1. Conditions
@@ -324,19 +324,19 @@ crèches à domicile;
 les structures de garde pour enfants malades ou handicapés;
 les espaces socioculturels destinés aux enfants et aux jeunes;
 les colonies de vacances pour mineurs.
-5. Les institutions d’aide aux personnes âgées ou handicapées qui ont pour
-but :
+5. Les institutions d’aide aux personnes âgées ou handicapées qui ne sont
+pas soumises à la surveillance du Service de la santé et qui ont pour but :
 de leur fournir des conseils et un soutien qualifié;
 d’organiser des cours et des mesures préventives;
 de fournir des prestations favorisant le maintien à domicile;
 de gérer des ateliers protégés, des ateliers d’occupation ou de
 réadaptation;
-de les héberger; demeurent cependant réservés les établissements
-relevant du Service de la santé.
+de les héberger.3)
 6. Les institutions d’aide aux personnes dépendantes qui ont pour but :
 de leur fournir, ainsi qu’à leur entourage, des conseils et un soutien
 qualifié;
 d’organiser des cours et des mesures préventives;
+
 6
 
 850.11
@@ -379,6 +379,7 @@ et d'un collège de direction.
 
 Ils sont placés sous la surveillance directe de la commission de l’action
 sociale.
+
 3
 
 Chaque antenne est dirigée par un responsable d'antenne. Ensemble, ils
@@ -547,7 +548,6 @@ son intention les questions et les demandes de subvention en la matière.
 Elle est également au service des autorités et des institutions actives dans
 son domaine d’activité.
 SECTION 6 : Dispositions transitoires et finales
-
 Disposition
 transitoire
 
@@ -581,8 +581,16 @@ Le vice-chancelier : Jean-Claude Montavon
 1)
 2)
 
+3)
+
 RSJU 850.1
 Nouvelle teneur selon le ch. XXlV de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+Nouvelle teneur selon l'article 46 de la loi du 16 juin 2010 sur l'organisation gérontologique
+(RSJU 810.41), en vigueur depuis le 1er janvier 2011
 
 11
+
+850.11
+
+12
