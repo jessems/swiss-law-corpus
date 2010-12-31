@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/131510/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/131512/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur les écoles moyennes (LEM)
 Le Grand Conseil du canton de Berne,
-en application de l’article 43 de la Constitution cantonale [RSB 101.1],
+en application de l'article 43 de la Constitution cantonale [RSB 101.1],
 sur proposition du Conseil-exécutif,
 arrête:
 1. Dispositions générales
@@ -405,8 +405,8 @@ spécialisée et en assure la qualité.
 d’ordonnance.
 5 La Direction de l’instruction publique nomme les membres.
 
-2.4 Autres formations générales débouchant sur des diplômes d’enseignement général du cycle
-secondaire II reconnus et formations spéciales préparant à l’entrée dans des filières de hautes
+2.4 Autres formations générales débouchant sur des diplômes d'enseignement général du cycle
+secondaire II reconnus et formations spéciales préparant à l'entrée dans des filières de hautes
 écoles déterminées
 Art. 32
 1 Les autres formations générales débouchant sur des diplômes d’enseignement général du cycle
@@ -553,12 +553,13 @@ peut ordonner son renvoi.
 5 Les parties doivent être entendues au préalable. Les éventuels recours n’ont pas d’effet suspensif, à
 
 moins que l’autorité d’instruction ne l’ordonne.
-Art. 45
-Exemption de l’obligation d’informer
-Pour autant que le bien des élèves l’exige, les services de conseil, les services de santé, le corps
-enseignant et leurs autorités de surveillance sont exemptés de l’obligation d’informer l’autorité d’instruction
-de crimes se poursuivant d’office conformément à l’article 201 du Code de procédure pénale du 15 mars
-1995 (CPP) [RSB 321.1].
+Art. 45 [Teneur du 11. 6. 2009]
+Exemption de l'obligation de dénoncer [Teneur du 11. 6. 2009]
+Pour autant que le bien des élèves l'exige, les services de conseil, les services de santé, le corps
+enseignant et leurs autorités de surveillance sont exemptés de l'obligation de dénoncer à l'autorité de
+poursuite pénale compétente les crimes poursuivis d'office conformément à l'article 48 de la loi du 11 juin
+2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la
+procédure pénale applicable aux mineurs (LiCPM) [RSB 271.1].
 
 Art. 46
 Parents
@@ -965,3 +966,9 @@ entrée en vigueur le 1er août 2008
 Appendice
 27.3.2007 L
 ROB 08–7; en vigueur dès le 1. 8. 2007
+Modification
+11.6.2009 L
+
+ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
+de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2011 [ [ACE no
+591 du 21. 4. 2010; ROB 10–44]]

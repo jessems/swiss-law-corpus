@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/131510/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/131512/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -549,12 +549,13 @@ kann sie die Wegweisung von der Schule verfügen.
 5 Die Parteien sind vorgängig anzuhören. Allfällige Beschwerden haben keine aufschiebende Wirkung,
 
 ausser die instruierende Behörde ordnet sie an.
-Art. 45
-Befreiung von der Mitteilungspflicht
+Art. 45 [Fassung vom 11. 6. 2009]
+Befreiung von der Anzeigepflicht
 Die Beratungs- und Gesundheitsdienste, die Lehrkräfte und die Aufsichtsbehörden sind von der
-Mitteilungspflicht für von Amtes wegen zu verfolgende Verbrechen an die Untersuchungsbehörde gemäss
-Artikel 201 des Gesetzes vom 15. März 1995 über das Strafverfahren (StrV [BSG 321.1]) befreit, soweit
-das Wohl der Schülerinnen und Schüler dies erfordert.
+Anzeigepflicht für von Amtes wegen zu verfolgende Verbrechen an die zuständige
+Strafverfolgungsbehörde gemäss Artikel 48 des Einführungsgesetzes vom 11. Juni 2009 zur
+Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) [BSG 271.1]
+befreit, soweit das Wohl der Schülerinnen und Schüler dies erfordert.
 Art. 46
 Eltern 1. Gymnasialer Unterricht im 9. Schuljahr
 Die Rechte und Pflichten der Eltern von Schülerinnen und Schülern im gymnasialen Unterricht im 9.
@@ -950,3 +951,6 @@ BAG 08–7, in Kraft am 1. 8. 2008
 Änderungen
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+11.6.2009 EG
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
+97),[BAG 10–5], in Kraft am 1. 1. 2011
