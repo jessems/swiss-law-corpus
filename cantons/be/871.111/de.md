@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.111"
 title: "Feuerschutz- und Feuerwehrverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/101655/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101660/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19786"
 format: "pdf"
 ---
@@ -455,15 +455,15 @@ Art. 36
 Bericht
 Nach jedem Ernstfalleinsatz hat die Kommandantin bzw. der Kommandant den zuständigen Behörden
 Bericht zu erstatten.
-Art. 37 [Fassung vom 18. 9. 2002]
-Stützpunktfeuerwehren
-Nachbarfeuerwehren oder Stützpunktfeuerwehren sind aufzubieten, wenn eine erfolgreiche
-Schadenbekämpfung durch die zuständige Feuerwehrorganisation nicht mehr gewährleistet ist.
+Art. 37 [Fassung vom 20. 10. 2010]
+Nachbarschaftshilfe
+Nachbarfeuerwehren sind aufzubieten, wenn eine erfolgreiche Schadenbekämpfung durch die zuständige
+Feuerwehrorganisation nicht mehr gewährleistet ist.
 Art. 38
 Entschädigung
-1 Bei nachbarlicher Hilfeleistung und Stützpunkteinsätzen können die Kosten zurückgefordert werden für
+1 Bei nachbarlicher Hilfeleistung können die Kosten zurückgefordert werden für [Einleitungssatz Fassung
 
-[Einleitungssatz Fassung vom 18. 9. 2002]
+vom 20. 10. 2010]
 
 a
 
@@ -540,19 +540,22 @@ Mehrkosten (Bst. a) oder die Erstellungskosten (Bst. b).
 
 Grundeigentümer.
 VI. Aufsicht und Schlussbestimmungen
-Art. 42
+Art. 42 [Fassung vom 20. 10. 2010]
 Aufsicht
-1 Für die Aufsicht über die Feuerwehren [Fassung vom 18. 9. 2002] und die Löschwasserversorgung sind
+1 Für die Aufsicht über die Feuerwehren und die Löschwasserversorgung sind den
 
-den Regierungsstatthalterinnen bzw. den Regierungsstatthaltern Feuerwehrinspektorinnen bzw.
-Feuerwehrinspektoren und Fachexpertinnen bzw. Fachexperten beigeordnet.
-2 Die Feuerwehrinspektorinnen oder Feuerwehrinspektoren werden von der Volkswirtschaftsdirektion, die
+Regierungsstatthalterinnen und den Regierungsstatthaltern Kreisfeuerwehrinspektorinnen und
+Kreisfeuerwehrinspektoren sowie Fachexpertinnen und Fachexperten beigeordnet.
+2 Die Kreisfeuerwehrinspektorinnen und Kreisfeuerwehrinspektoren, die Fachexpertinnen und
 
-Fachexpertinnen oder Fachexperten und die Feuerwehrinstruktorinnen oder Feuerwehrinstruktoren von
-der GVB gewählt. [Fassung vom 18. 9. 2002]
-3 Die mittelbare Aufsicht der GVB über die Feuerwehren [Fassung vom 18. 9. 2002] wird durch die
+Fachexperten sowie die Feuerwehrinstruktorinnen und Feuerwehrinstruktoren werden von der GVB
+ernannt.
+3 Die kantonale Feuerwehrinspektorin oder der kantonale Feuerwehrinspektor wird auf Vorschlag der
 
-kantonale Feuerwehrinspektorin bzw. den kantonalen Feuerwehrinspektor ausgeübt.
+GVB von der Volkswirtschaftsdirektion ernannt.
+4 Die mittelbare Aufsicht der GVB über die Feuerwehren wird durch die kantonale Feuerwehrinspektorin
+
+oder den kantonalen Feuerwehrinspektor ausgeübt.
 Art. 43
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -561,9 +564,9 @@ Folgende Erlasse werden aufgehoben:
 3. Stützpunktverordnung vom 2. März 1977.
 Art. 44
 Inkrafttreten
+
 Diese Verordnung tritt zusammen mit dem FWG in Kraft.
 Bern, 11. Mai 1994
-
 Im Namen des Regierungsrates
 Der Präsident: Fehr
 Der Staatsschreiber: Nuspliger
@@ -571,8 +574,8 @@ Anhang 1 [Fassung vom 20. 10. 2004]
 Brandschutzvorschriften des Kantons Bern
 1.
 
-Brandschutznormen und -richtlinien des Interkantonalen Organs Technische
-Handelshemmnisse
+Brandschutznorm und Richtlinien des Interkantonalen Organs Technische Handelshemmnisse
+(IOTH) [Fassung vom 20. 10. 2010]
 
 1.1 Brandschutznorm (Fassung 26. März/8. April 2003)
 1.2 Brandschutzrichtlinie „Brandverhütung, Sicherheit in Betrieben und auf Baustellen“ (Fassung 26.
@@ -633,8 +636,8 @@ Feuerwehraufzüge – Ausgabe 2003
 
 109-03
 
-Abgelegene Beherbergungsbetriebe – Ausgabe
-1993
+Abgelegene Beherbergungsbetriebe –
+Ausgabe 1993
 
 110-03
 
@@ -653,17 +656,29 @@ Gebäuden – Ausgabe 2002
 
 113-03
 
-Dämmschichtbildende Brandschutzanstriche –
-Ausgabe 2002
+Dämmschichtbildende Brandschutzanstriche
+– Ausgabe 2002
 
 114-03
 
-Dreh- und Schiebetüren in Fluchtwegen –
-Ausgabe 1994
+Munitionslager – Ausgabe 1995 [Fassung
+vom 20. 10. 2010]
 
 115-03
 
-Munitionslager – Ausgabe 1995
+Bewertung Brandabschnitte – Ausgabe 2007
+[Fassung vom 20. 10. 2010]
+
+116-03
+
+Temporäre Aufstellung von
+Flüssiggasanlagen – Ausgabe 2008
+
+117-03
+
+Gewährleistung der Betriebsbereitschaft von
+Brandfallsteuerungen (BFS) – Ausgabe 2008
+[Eingefügt am 20. 10. 2010]
 
 Sämtliche im Anhang 1 erwähnten Normen, Richtlinien und Erläuterungen können bei der Vereinigung
 Kantonaler Feuerversicherungen (VKF), Bundesgasse 20, Postfach, 3001 Bern, bezogen werden (Tel. 031
@@ -682,8 +697,9 @@ BSE Löscheinrichtungen, Stand 01/2007
 2
 BSE Treppenlifte, Stand 01/2007
 3
-BSE Schlafen im Stroh, Stand 01/2007
+BSE Tourismus in der Landwirtschaft, Ausgabe 2010 [Fassung vom 20. 10. 2010]
 4
+
 BSE Brandschutz in Baudenkmälern, Stand 01/2007
 5
 BSE Einstellräume und Unterstände mit einer Grundrissfläche bis 150 m2 für Motorfahrzeuge, Stand
@@ -691,66 +707,26 @@ BSE Einstellräume und Unterstände mit einer Grundrissfläche bis 150 m2 für M
 05/2007
 Sämtliche im Anhang 2 erwähnten Erläuterungen können bei der GVB, Papiermühlestrasse 130, 3063
 Ittigen, bezogen werden (Tel. 031 925 11 11; Homepage http://www.gvb.ch; Mail info@gvb.ch).
-Anhang 3 [Fassung vom 8. 8. 2007]
+Anhang 3 [Fassung vom 20. 10. 2010]
 Feuerschutztechnische Empfehlungen anerkannter Organisationen
-–
-
-Schweizerisches Brandschutzregister (VKF), Ausgabe des jeweiligen Kalenderjahres
-
-–
-
-Brandschutz bei Schweissen, Schneiden und verwandten Verfahren (SI/SVS/VKF), Ausgabe
+1. Schweizerisches Brandschutzregister (VKF), Ausgabe des jeweiligen Kalenderjahres
+2. Brandschutz bei Schweissen, Schneiden und verwandten Verfahren (SI/SVS/VKF), Ausgabe
 2001
-
-–
-
-Niederspannungs-Installations-Norm NIN (SN SEV 1000), Ausgabe 2005
-
-–
-
-Blitzschutznorm (SN SEV 4022), Ausgabe 2004
-
-–
-
-Gasleitsätze «G1» für Gasinstallationen und Aufstellung von Gasapparaten mit einem
-Betriebsdruck bis 5 bar für Erdgas H und Flüssiggas-Luft-Gemische (SVGW), Ausgabe 2005
-
-–
-
-Richtlinien «G3» für Gasheizungen mit Nennwärmeleistungen grösser als 70 kW und einem
+3. Niederspannungs-Installations-Norm NIN (SN SEV 1000), Ausgabe 2010
+4. Gasleitsätze «G1» für Gasinstallationen und Aufstellung von Gasapparaten mit einem
+Betriebsdruck bis 5 bar für Erdgas H und Flüssiggas-Luft-Gemische (SVGW), Ausgabe 2009
+5. Richtlinien «G3» für Gasheizungen mit Nennwärmeleistungen grösser als 70 kW und einem
 Betriebsdruck bis 5 bar (SVGW), Ausgabe 2002
-
-–
-
-Richtlinien «G5» für Gasstrahler- und Gaslufterhitzeranlagen (SVGW), Ausgabe 1997
-
-–
-
-Zertifizierungsverzeichnis Gas (SVGW), Ausgabe des jeweiligen Kalenderjahres
-
-–
-
-Richtlinien für Tankanlagen (Carbura), Ausgabe 1974, Änderungen 1992
-
-–
-
-Flüssiggas Teil 1 – Behälter, Lagern, Umschlagen und Abfüllen, Richtlinie Nr. 1941 (EKAS),
+6. Richtlinien «G5» für Gasstrahler- und Gaslufterhitzeranlagen (SVGW), Ausgabe 1997
+7. Zertifizierungsverzeichnis Gas (SVGW), Ausgabe des jeweiligen Kalenderjahres
+8. Richtlinien für Tankanlagen (Carbura), Ausgabe 1974, Änderungen 1992
+9. Flüssiggas Teil 1 – Behälter, Lagern, Umschlagen und Abfüllen, Richtlinie Nr. 1941 (EKAS),
 Ausgabe 2005
-
-–
-
-Flüssiggas Teil 2 – Verwendung von Flüssiggas in Haushalt, Gewerbe und Industrie, Richtlinie
+10. Flüssiggas Teil 2 – Verwendung von Flüssiggas in Haushalt, Gewerbe und Industrie, Richtlinie
 Nr. 1942 (EKAS), Ausgabe 2003
-
-–
-
-Brennbare Flüssigkeiten – Lagern und Umgang, Richtlinie Nr. 1825 (EKAS), Ausgabe 2005
-
-–
-
-Explosionsschutz – Grundsätze, Mindestvorschriften, Zonen; Merkblatt 2153 (Suva), Ausgabe
+11. Brennbare Flüssigkeiten – Lagern und Umgang, Richtlinie Nr. 1825 (EKAS), Ausgabe 2005
+12 Explosionsschutz – Grundsätze, Mindestvorschriften, Zonen; Merkblatt 2153 (SUVA), Ausgabe
 2005
-
 Verwendete Abkürzungen
 Carbura Schweiz. Zentralstelle für die Einfuhr flüssiger Treib- und Brennstoffe, Zürich
 EKAS
@@ -785,6 +761,7 @@ BAG 94–49, in Kraft am 1. 1. 1995
 18.10.1995 V
 über die Organisation und Aufgaben der Polizei- und Militärdirektion, BAG 95–88 (Art. 15), in Kraft am 1.
 1. 1996
+
 20.12.2000 V
 BAG 01–9, in Kraft am 1. 1. 2001
 18.9.2002 V
@@ -795,8 +772,9 @@ BAG 03–88, in Kraft am 1. 1. 2004
 Gebührenverordnung, BAG 03–96 (II.), in Kraft am 1. 1. 2004
 20.10.2004 V
 BAG 04–78, in Kraft am 1. 1. 2005
-
 8.8.2007 V
 BAG 07–81, in Kraft am 1. 11. 2007
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
+20.10.2010 V
+BAG 10–83, in Kraft am 1. 1. 2011
