@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.100"
 title: "Einführungsgesetz zum schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/84109/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/84110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17030"
 format: "pdf-layout"
 ---
@@ -25,86 +25,43 @@ beschliesst:
 
 # 1. Abschnitt: Gerichtsbehörden
 
-###### § 1[^3] I. Einzelrichter
+###### § 1[^3] I. Richterliche Behörden
 
-<sup>1</sup> Der Einzelrichter entscheidet im summarischen Verfahren auf Grund des Zivilgesetzbuches und des Partnerschaftsgesetzes[^4] folgende Fälle:
+Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich nach der Justizverordnung und der Schweizerischen Zivilprozessordnung, soweit nichts anderes bestimmt ist.
 
-- 1. Aus dem Personenrecht
-- a) Klagen zum Schutz gegen Gewalt, Drohungen oder Nachstellungen (Art. 28b ZGB);
-- b) Begehren zur Aufhebung, Abänderung oder Verlängerung von Massnahmen gegen häusliche Gewalt (Art. 28b Abs. 4 ZGB und § 19b Polizeiverordnung);
-- c) vorsorgliche Massnahmen zum Schutz der Persönlichkeit (Art. 28c-e ZGB)
-- d) Klagen auf Gegendarstellung ohne Überweisungsmöglichkeit ins ordentliche Verfahren und ohne Beschränkung der Beweismittel. Rechtsmittel haben keine aufschiebende Wirkung (Art. 28 I ZGB)
-- e) Verschollenerklärung einer Person (Art. 35 ZGB)
-- f) Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB)
+###### § 2[^4] Summarisches Verfahren
 
-2. Aus dem Familienrecht
+<sup>1</sup> Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren nebst den in Art. 249, 271, 302 und 305 der Schweizerischen Zivilprozessordnung erwähnten Angelegenheiten:
 
-- a) Zustimmung zur Eheschliessung einer entmündigten Person (Art. 94 Abs. 2 ZGB)
-- b) Anweisung an die Schuldner zur Zahlung an die berechtigte Person (Art. 132 ZGB)
-- c) Erweiterung der Vertretungsbefugnis eines Ehegatten, Ermächtigung eines Ehegatten zum Verkauf oder zur Kündigung der Familienwohnung oder zur anderweitigen Beschränkung der Rechte an den Wohnräumen der Familie sowie Verpflichtungen eines Ehegatten zur Auskunft (Art. 166, 169 und 170 ZGB)
-- d) Massnahmen zum Schutze der ehelichen Gemeinschaft (Art. 172-180 ZGB)
-- e) Anordnung der Gütertrennung und Wiederherstellung des früheren Güterstandes (Art. 185-187, 189-191 ZGB)
-- f) Anordnung des Inventars (Art. 195a ZGB)
-- g) Einräumung von Zahlungsfristen (Art. 203, 218, 235 und 250 ZGB, Art. 11 SchlTZGB)
-- h) Ermächtigung eines Ehegatten zur Ausschlagung oder Annahme einer Erbschaft (Art. 230 ZGB)
-- i) Anweisung an die Schuldner zur Zahlung an den gesetzlichen Vertreter des Kindes (Art. 291 ZGB)
-- k) Sicherstellung der Unterhaltsbeiträge an die Kinder (Art. 292 ZGB)
-- l) Fristansetzung zur Genehmigung von Rechtsgeschäften eines Unmündigen oder Entmündigten (Art. 410 ZGB).
-- 3. Aus dem Erbrecht
-- a) (aufgehoben)
-- b) Entgegennahme der von Zeugen übermittelten mündlichen letztwilligen Verfügung sowie deren Protokollierung (Art. 507 ZGB)
-- c) Aufsicht über den Willensvollstrecker (Art. 517 und 518 ZGB)
-- d) Entgegennahme von Ausschlagungserklärungen und erforderliche Anordnungen (Art. 570 und 574-576 ZGB)
-- e) Anordnung des öffentlichen Inventars (Art. 580 ZGB)
-- f) Sicherstellung der Ansprüche von Miterben bei Fortsetzung des Geschäftes des Erblassers (Art. 585 Abs. 2 ZGB)
-- g) Aufforderung zur Erklärung über den Erwerb der Erbschaft und Einräumung einer weiteren Frist (Art. 587 ZGB)
-- h) Anordnung der amtlichen Liquidation (Art. 593 und 594 ZGB) und Feststellung der Überschuldung (Art. 597 ZGB)
-- i) Bestellung eines Vertreters für die Erbengemeinschaft (Art. 602 Abs. 3 ZGB)
-- k) Verschiebung der Erbteilung und Sicherung der Ansprüche der Miterben gegenüber zahlungsunfähigen Erben (Art. 604 ZGB)
+- a) Personenrecht:
+- 1. Begehren zur Aufhebung, Abänderung oder Verlängerung von Massnahmen gegen häusliche Gewalt (Art. 28b Abs. 4 ZGB und § 19b Polizeiverordnung)
+- b) Familienrecht:
+- 1. Zustimmung zur Eheschliessung einer entmündigten Person (Art. 94 Abs. 2 ZGB)
+- 2. Einräumung von Zahlungsfristen (Art. 11 SchlTZGB)
+- c) Erbrecht:
+- 1. Aufsicht über den Willensvollstrecker (Art. 517 und 518 ZGB)
+- 2. Entgegennahme von Ausschlagungserklärungen und erforderliche Anordnungen (Art. 570 und 574-576 ZGB)
+- 3. Anordnung des öffentlichen Inventars (Art. 580 ZGB)
+- 4. Sicherstellung der Ansprüche von Miterben bei Fortsetzung des Geschäftes des Erblassers (Art. 585 Abs. 2 ZGB)
+- 5. Aufforderung zur Erklärung über den Erwerb der Erbschaft und Einräumung einer weiteren Frist (Art. 587 ZGB)
+- 6. Anordnung der amtlichen Liquidation (Art. 593 und 594 ZGB) und Feststellung der Überschuldung (Art. 597 ZGB)
+- 7. Bestellung eines Vertreters für die Erbengemeinschaft (Art. 602 Abs. 3 ZGB)
+- 8. Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Grundstücken vor Anhebung des Erbteilungsprozesses (Art. 618 ZGB)
+- d) Sachenrecht:
+- 1. Festlegung einer ungewissen Grenze (Art. 669 ZGB)
+- 2. Bewilligung der Durchleitung und Verlegung von Brunnen, Röhren, Leitungen und dgl. durch ein fremdes Grundstück (Art. 691-693 ZGB)
+- 3. Verbot des Betretens von Wald und Weide (Art. 699 ZGB)
+- 4. Fristansetzung zur Sicherstellung bei Nutzniessung, Entzug des Besitzes und Anordnung des Inventars (Art. 760, 762 und 763 ZGB)
+- 5. Anordnung der Abtretung von Nutzniessungsforderungen (Art. 775 ZGB)
+- 6. Ordnung der Pfandrechte (Art. 833 und 852 ZGB)
+- 7. Anordnungen über die Hinterlegung von Zahlungen bei Schuldbrief und Gült (Art. 861 ZGB)
+- 8. Ansprüche aus Besitzesentziehung und Besitzesstörung (Art. 927 und 928 ZGB)
 
-I) Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Liegenschaften oder von landwirtschaftlichen Gewerben vor Anhebung des Erbteilungsprozesses (Art. 618 und 620 ZGB) 4. Aus dem Sachenrecht
-
-- a) Massnahmen zur Erhaltung der Sache bei Miteigentum (Art. 647 ZGB)
-- b) Eintragung von Grundeigentum bei ausserordentlicher Ersitzung (Art. 662 ZGB)
-- c) Festlegung einer ungewissen Grenze (Art. 669 ZGB)
-- d) Bewilligung der Durchleitung und Verlegung von Brunnen, Röhren, Leitungen und dgl. durch ein fremdes Grundstück (Art. 691-693 ZGB)
-- e) Verbot des Betretens von Wald und Weide (Art. 699 ZGB)
-- f) Einsprachen gegen die Verfügung über ein Stockwerk (Art. 712c ZGB) sowie die Ernennung der Abberufung des Verwalters bei Stockwerkeigentum (Art. 712q und 712r ZGB)
-- g) Vorläufige Eintragung eines Bauhandwerkerpfandrechtes, Beurteilung hinreichender Sicherheit und Hinterlegung der Forderungssumme (Art. 839 ZGB) sowie entsprechende Anordnungen beim Stockwerkeigentum und Baurecht (Art. 712i und 779k ZGB)
-- h) Fristansetzung zur Sicherstellung bei Nutzniessung, Entzug des Besitzes und Anordnung des Inventars (Art. 760, 762 und 763 ZGB)
-- i) Anordnung der Liquidation des Nutzniessungsvermögens und der Abtretung von Nutzniessungsforderungen (Art. 766 und 775 ZGB)
-- k) Massnahmen zur Sicherung des Grundpfandgläubigers (Art. 808 Abs. 1 und 2, Art. 809-811 ZGB)
-
-I) Ordnung der Pfandrechte (Art. 833 und 852 ZGB)
-
-- m) Anordnungen über die Stellvertretung und die Hinterlegung von Zahlungen bei Schuldbrief und Gült (Art. 860 und 861 ZGB)
-- n) Kraftloserklärung von Grundpfandtiteln (Art. 870 und 871 ZGB)
-- o) Ansprüche aus Besitzesentziehung und Besitzesstörung (Art. 927 und 928 ZGB)
-- p) Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Grundbuch (Art. 960, 961, 966 ZGB)
-- q) Anfechtung der Löschung und Verfügungen auf Berichtigung (Art. 976 und 977 ZGB)
-
-5. Aus dem Partnerschaftsgesetz
+<sup>2</sup> Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren aufgrund des Partnerschaftsgesetzes die folgenden Angelegenheiten:
 
 - a) Zustimmung zur Eintragung der Partnerschaft einer entmündigten Person (Art. 3 Abs. 2 PartG)
-- b) Festsetzung der Geldbeiträge an den Unterhalt sowie Anweisung an die Schuldner zur Zahlung an die berechtigte Person (Art. 13 PartG)
-- c) Erweiterung oder Entzug der Vertretungsbefugnis eines Partners, Ermächtigung eines Partners zum Verkauf oder zur Kündigung der gemeinsamen Wohnung oder zur anderweitigen Beschränkung der Rechte an den gemeinsamen Wohnräumen sowie Verpflichtungen eines Partners zur Auskunft (Art. 14-16 PartG)
-- d) Massnahmen bei der Aufhebung des Zusammenlebens (Art. 17 PartG)
-- e) Anordnung des Inventars (Art. 20 PartG)
-- f) Beschränkung der Verfügungsbefugnis eines Partners (Art. 22 PartG)
-- g) Einräumung von Zahlungsfristen (Art. 23 PartG)
-- h) Zuweisung von Miteigentum (Art. 24 PartG)
-- i) Aufhebung des Vermögensvertrages (Art. 25 Abs. 4 PartG)
-
-<sup>2</sup> Der Einzelrichter entscheidet im beschleunigten Verfahren über:
-
-- a) Ungültigkeits-, Scheidungs-, Trennungs- und Abänderungsklagen sowie gemeinsame Trennungs- und Scheidungsbegehren (Art. 106, 111 bis 117 und 129 ZGB), ferner verfahrensleitend über vorsorgliche Massnahmen (Art. 137 Abs. 2 ZGB);
-- b) Unterhalts- und Unterstützungsklagen sowie verfahrensleitend über vorsorgliche Massnahmen (Art. 279, 281 und 329 ZGB);
-- c) Abänderungen des Unterhaltsbeitrages bzw. der Unterhaltspflicht (Art. 286 und 329 ZGB);
-- d) Ungültigkeits- und Auflösungsklagen sowie gemeinsame Auflösungsbegehren (Art. 9, 10, 29-35 PartG), ferner verfahrensleitend über vorsorgliche Massnahmen.
-
-###### § 2 II. Übrige richterliche Instanzen
-
-Wo das Zivilgesetzbuch dem Richter eine Entscheidung zuweist oder wo eine solche notwendig wird, beurteilen sich Zuständigkeit und Verfahren nach den Vorschriften der Gerichtsordnung und der Zivilprozessordnung, soweit durch dieses Gesetz oder andere Erlasse keine andere Regelung getroffen wird.
+- b) Zuweisung von Miteigentum (Art. 24 PartG)
+- c) Aufhebung des Vermögensvertrages (Art. 25 Abs. 4 PartG).
 
 # 2. Abschnitt: Verwaltungs- und Verwaltungsgerichtsbehörden
 
@@ -161,15 +118,17 @@ Der Gemeinderat ist aufgrund des Zivilgesetzbuches zuständig in folgenden Fäll
 
 <sup>3</sup> Er ist überdies in folgenden Fällen zuständig:
 
-- a) Anhebung der Klage auf Auflösung eines Vereins wegen widerrechtlichen oder unsittlichen Zwecken (Art. 78 ZGB)
-- d) Ermächtigung von Geldinstituten und Genossenschaften zur Annahme von Viehverpfändung (Art. 885 ZGB)
+- a) Anhebung der Klage auf Auflösung eines Vereins wegen widerrechtlichen oder unsittlichen Zwecken (Art. 78 ZGB);
+- b) …
+- c) …
+- d) Ermächtigung von Geldinstituten und Genossenschaften zur Annahme von Viehverpfändung (Art. 885 ZGB).
 
 ###### § 8[^11] VI. Verwaltungsgericht
 
 Das Verwaltungsgericht beurteilt:
 
 - a) Beschwerden gegen die Anordnung der fürsorgerischen Freiheitsentziehung, gegen die Zurückbehaltung in einer Anstalt und die Abweisung von Entlassungsgesuchen (Art. 397d ZGB)
-- b) Haftungsklagen gegen den Kanton im Sinne von Art. 46 ZGB, 429a ZGB und 955 ZGB.
+- b) …..
 
 ###### § 8a[^12] VII. Zentralschweizer BVG- und Stiftungsaufsicht
 
@@ -206,7 +165,7 @@ Die amtliche Beglaubigung besteht in der Bescheinigung der Beglaubigungsperson �
 
 ###### § 12[^16] II. Zuständigkeit
 
-Für die Vornahme von Beglaubigungen sind die Urkundspersonen gemäss § 10, der Staatsschreiber und die vom Regierungsrat bezeichneten Mitarbeiter der Staatskanzlei, der Staatsarchivar, die Gerichtsschreiber der schwyzerischen Gerichte sowie die Untersuchungsrichter zuständig.
+Für die Vornahme von Beglaubigungen sind die Urkundspersonen gemäss § 10, der Staatsschreiber und die vom Regierungsrat bezeichneten Mitarbeiter der Staatskanzlei, der Staatsarchivar, die Gerichtsschreiber der schwyzerischen Gerichte sowie die Staatsanwälte zuständig.
 
 ### c) Gemeinsame Vorschriften für Beurkundung und Beglaubigung
 
@@ -218,7 +177,7 @@ Für die Vornahme von Beglaubigungen sind die Urkundspersonen gemäss § 10, der
 
 ###### § 14[^17] II. Ausstand
 
-Urkunds- und Beglaubigungspersonen treten in den Ausstand, wenn ein Ausschlussgrund gemäss den Bestimmungen der Gerichtsordnung, ausgenommen § 52 Abs. 1 Bst. a für Verwandte 4. Grades, Bst. d und Abs. 2, vorliegt. Für die Beurkundung von Grundstückgeschäften gelten auch die Ablehnungsgründe gemäss § 53 der Gerichtsordnung.
+Urkunds- und Beglaubigungspersonen treten in den Ausstand, wenn ein Ausschlussgrund gemäss den Bestimmungen der Schweizerischen Zivilprozessordnung vorliegt.
 
 ###### § 15[^18]
 
@@ -898,23 +857,23 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 
 <sup>2</sup> Der Regierungsrat erlässt weitere Regelungen.
 
-[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) und vom 28. Juni 2007 (GS 21-154).
+[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154) und vom 18. November 2009 (Justizverordnung, GS 22-82q).
 [^2]: Angenommen in der Volksabstimmung vom 3. Dezember 1978 mit 13 245 Ja gegen 8482 Nein (Abl 1978 1075); Änderungen vom 4. Februar 1998 in der Volksabstimmung vom 7. Juni 1998 mit 18 117 Ja gegen 7100 Nein (Abl 1998 784), vom 28. Juni 2007 in der Volksabstimmung vom 24. Februar 2008 mit 25 360 Ja gegen 7965 Nein (Abl 2008 485).
-[^3]: Abs. 1 Einleitung in der Fassung vom 22. November 2006; Ziffer 1 Bst. a-b neu eingefügt am 28. Juni 2007, bisherige Bst. a-d werden zu Bst. c-f; Ziffer 2 Bst. a-l in der Fassung vom und Bst. m und n aufgehoben am 27. Oktober 1999; Ziffer 3 Bst. a aufgehoben; Ziffer 4 Bst. g in der Fassung vom 14. Mai 1987 und Ziffer 5 Bst. a–i neu eingefügt am 22. November 2006. Abs. 2 Bst. a, b und c (neu) in der Fassung vom 27. Oktober 1999 sowie Bst. d neu eingefügt am 22. November 2006.
-[^4]: SR 211.231.
+[^3]: Fassung vom 18. November 2009.
+[^4]: Fassung vom 18. November 2009.
 [^5]: Bst. a aufgehoben am 27. Oktober 1999.
 [^6]: Abs. 2 in der Fassung vom 30. November 1983.
 [^7]: Bst. b und c aufgehoben am 27. Oktober 1999.
 [^8]: Fassung vom 17. Dezember 2003; Abs. 1 Bst. c neu eingefügt am 22. November 2006.
 [^9]: SR 211.221.31.
 [^10]: Abs. 2 in der Fassung vom 17. Dezember 2003; Abs. 3 Bst. b und c aufgehoben am 16. Februar 2005.
-[^11]: Fassung vom 27. Oktober 1999.
+[^11]: Bst. b aufgehoben am 18. November 2009.
 [^12]: Neu eingefügt am 16. Februar 2005.
 [^13]: Fassung vom 24. Mai 2000.
 [^14]: Bst. b in der Fassung vom 26. Oktober 1994; Bst. a und c in der Fassung vom 24. Mai 2000.
 [^15]: Fassung vom 24. Mai 2000.
-[^16]: Fassung vom 24. Mai 2000.
-[^17]: Fassung vom 24. Mai 2000.
+[^16]: Fassung vom 18. November 2009.
+[^17]: Fassung vom 18. November 2009.
 [^18]: Aufgehoben am 26. Oktober 1994.
 [^19]: Abs. 2 aufgehoben am 27. Oktober 1999.
 [^20]: Fassung vom 14. Mai 1987.
@@ -959,5 +918,5 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 [^59]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
 [^60]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
 [^61]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
-[^62]: Vom Bundesrat am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
-[^63]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51) und vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746).
+[^62]: Vom Bundesrat genehmigt am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
+[^63]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
