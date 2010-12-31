@@ -3,30 +3,29 @@ jurisdiction: "ZH"
 number: "818.11"
 title: "Vollzugsverordnung zur eidgenössischen Epidemiengesetzgebung"
 lang: "de"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/129443/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/129453/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23040"
 format: "pdf"
 ---
 
-Vollzugsverordnung zur Epidemiengesetzgebung
+Vollzugsverordnung zur eidg. Epidemiengesetzgebung (VV EpiG)
 
 818.11
 
 Vollzugsverordnung
-zur eidgenössischen Epidemiengesetzgebung2
+zur eidgenössischen Epidemiengesetzgebung
+(VV EpiG)12
 (vom 19. März 1975)1
 Der Regierungsrat beschliesst:
 
 I. Vollzugsauftrag
-§ 1. 1 Die Direktion des Gesundheitswesens, der Kantonsarzt und Zuständige
-die Bezirksärzte vollziehen die eidgenössische Epidemiengesetzgebung2, Stellen
-soweit diese nicht andere Vollzugsorgane bezeichnet.
-2 Dem Kantonsarzt und den Bezirksärzten obliegen die Vollzugsmassnahmen, mit denen sie in der eidgenössischen Gesetzgebung und
-in dieser Verordnung ausdrücklich beauftragt werden. Alle andern
-Vollzugsmassnahmen obliegen der Direktion des Gesundheitswesens.
-3 Vorbehalten bleiben die Aufgaben der Gemeinden nach den
-§§ 16, 17, 22, 27, 28, 30 und 35 dieser Verordnung.6
+§ 1.12 1 Der Kantonsärztliche Dienst vollzieht die eidgenössische Zuständigkeit
+Epidemiengesetzgebung2, soweit diese oder die vorliegende Verordnung
+keine anderen Vollzugsorgane bezeichnet. Die Heilmittelversorgung
+obliegt der Kantonsapotheke.
+2 Der Kantonsärztliche Dienst kann die Befugnisse der Bezirksärzte
+unmittelbar ausüben.
 § 2. 1 Unter der eidgenössischen Epidemiengesetzgebung2 sind Begriff der
 die Bundesgesetze über die Bekämpfung übertragbarer Krankheiten eidgenössischen
 des Menschen3 und über Massnahmen gegen die Tuberkulose4 sowie Epidemiengesetzgebung
@@ -36,43 +35,39 @@ dieser Verordnung zählen die eidgenössischen Vorschriften über den
 Leichentransport, über immunbiologische Erzeugnisse und über biologische Erzeugnisse zur Verwendung am Menschen.
 
 II. Meldewesen
-§ 3. 1 Der Kantonsarzt nimmt die Meldungen der Ärzte und Meldestelle
-Laboratorien entgegen und leitet sie an das Bundesamt für Gesundheitswesen6 und die übrigen Stellen weiter, die von der Bundesgesetzgebung genannt sind oder deren Benachrichtigung aus andern Gründen
-angezeigt ist.
+§ 3. 1 Der Kantonsärztliche Dienst12 nimmt die Meldungen der Meldestelle
+Ärzte und Laboratorien entgegen und leitet sie an das Bundesamt für
+Gesundheit12 und die übrigen Stellen weiter, die von der Bundesgesetzgebung genannt sind oder deren Benachrichtigung aus andern Gründen angezeigt ist.
 2 Er kann anordnen, dass auch übertragbare Krankheiten gemeldet
 werden müssen, die normalerweise nicht zu melden sind.
 
-1. 1. 08 - 59
+1. 1. 11 - 71
 
 1
 
 818.11
 
-Vollzugsverordnung zur Epidemiengesetzgebung
+Vollzugsverordnung zur eidg. Epidemiengesetzgebung (VV EpiG)
 
 III. Mikrobiologische und serologische Untersuchungen
 Anerkennungsgesuche
 
-§ 4.6 Der Kantonsarzt nimmt die Gesuche der Laboratorien für
-mikrobiologische und serologische Untersuchungen um Anerkennung
-entgegen und leitet sie mit seinem Antrag an das Bundesamt für
-Gesundheitswesen weiter.
+§ 4.6 Der Kantonsärztliche Dienst12 nimmt die Gesuche der Laboratorien für mikrobiologische und serologische Untersuchungen um
+Anerkennung entgegen und leitet sie mit seinem Antrag an das Bundesamt für Gesundheit12 weiter.
 
-Institute für
-Medizinische
-Mikrobiologie,
-Medizinische
-Virologie der
-Universität
-Zürich
+Zuständige
+Institute und
+Kostenfolge
 
-§ 5.9 1 Zuhanden der Ärzte und Krankenhäuser führt das Institut
-für Medizinische Mikrobiologie der Universität Zürich bakteriologische, mykologische und serologische, das Institut für Medizinische
-Virologie der Universität Zürich virologische und serologische Untersuchungen durch.
+§ 5. 1 Zuhanden der Ärzte und Spitäler führt das Institut für
+Medizinische Mikrobiologie der Universität Zürich bakteriologische,
+mykologische und serologische, das Institut für Medizinische Virologie
+der Universität Zürich virologische und serologische Untersuchungen
+durch.12
 2 Amtlich angeordnete Untersuchungen von epidemiologischer
 Bedeutung sind für Kantonseinwohner unentgeltlich.11
-3 Die Direktion des Gesundheitswesens kann auch andere Institute
-als Untersuchungsstelle bezeichnen.
+3 Der Kantonsärztliche Dienst kann auch andere Institutionen als
+Untersuchungsstelle bezeichnen.12
 
 IV. Schutzimpfungen
 Impfungen
@@ -81,16 +76,16 @@ des Kantons
 
 § 6.10 1 Der Kanton ermöglicht im Rahmen der Massnahmen zur
 Verhütung der Weiterverbreitung der Tuberkulose den Kantonseinwohnern die unentgeltliche Tuberkulinprobe und BCG-Impfung.
-2 Sind im Rahmen einer vom Kantonsarzt angeordneten Impfkampagne zum Schutze der Gesamtbevölkerung oder von Teilen der
-Bevölkerung andere Reihenimpfungen durchzuführen, übernimmt
-der Kanton die Kosten.
-3 Jeder praxisberechtigte Arzt kann auf Kosten des Kantons impfen. Die Direktion des Gesundheitswesens kann auch andere geeignete Stellen dazu ermächtigen.
+2 Sind im Rahmen einer vom Kantonsärztlichen Dienst12 angeordneten Impfkampagne zum Schutze der Gesamtbevölkerung oder von
+Teilen der Bevölkerung andere Reihenimpfungen durchzuführen, übernimmt der Kanton die Kosten.
+3 Jeder praxisberechtigte Arzt kann auf Kosten des Kantons impfen. Der Kantonsärztliche Dienst12 kann auch andere geeignete Stellen
+dazu ermächtigen.
 
 Impfstofflieferung
 
 § 7.10 1 Die Kantonsapotheke liefert den im Kanton praxisberechtigten Ärzten und den anderen ermächtigten Impfstellen unentgeltlich
 Impfstoffe, welche gemäss § 6 benötigt werden.
-2 Sie trifft die Auswahl unter den im Handel erhältlichen Impfstoffen in Verbindung mit dem Kantonsarzt.
+2 Sie trifft die Auswahl unter den im Handel erhältlichen Impfstoffen in Verbindung mit dem Kantonsärztlichen Dienst12.
 
 Entschädigung
 der impfenden
@@ -106,7 +101,7 @@ für jede Tuberkulinprobe (Mantoux)
 Fr. 5.50
 2
 
-Vollzugsverordnung zur Epidemiengesetzgebung
+Vollzugsverordnung zur eidg. Epidemiengesetzgebung (VV EpiG)
 
 818.11
 
@@ -115,19 +110,19 @@ für jede Impfung
 Fr. 7.50
 für jede Tuberkulinprobe (Mantoux)
 Fr. 3.50
-§ 9.10 Ärzte, die zu besonderen vom Kantonsarzt angeordneten Entschädigung
-Impfkampagnen zugezogen werden, erhalten vom Staat eine pau- bei Kollektivimpfungen
-schale Entschädigung von Fr. 120 je Stunde.
+§ 9.10 Ärzte, die zu besonderen vom Kantonsärztlichen Dienst12 Entschädigung
+angeordneten Impfkampagnen zugezogen werden, erhalten vom Staat bei Kollektivimpfungen
+eine pauschale Entschädigung von Fr. 120 je Stunde.
 § 10. Dem Geimpften darf keine Rechnung gestellt werden:
 Ausschluss
 Sonder1. für Impfstoff, den die Kantonsapotheke unentgeltlich geliefert hat, von
 rechnungen an
 2.10 für Impfungen, die dem Kanton verrechnet werden oder mit Impf- den Geimpften
 stoff erfolgen, den die Kantonsapotheke unentgeltlich geliefert hat.
-§ 11. 1 Die Direktion des Gesundheitswesens liefert den Ärzten Formulare für
-und den anderen Impfstellen Formulare für die Rechnungstellung an die Rechnungden Kanton. Sie sind ihr innert eines Jahres seit der frühesten darauf stellung
+§ 11. 1 Der Kantonsärztliche Dienst12 liefert den Ärzten und den Formulare für
+anderen Impfstellen Formulare für die Rechnungstellung an den Kan- die Rechnungton. Sie sind ihm innert eines Jahres seit der frühesten darauf verzeich- stellung
 der impfenden
-verzeichneten Impfung einzureichen.
+neten Impfung einzureichen.
 Ärzte
 2 Für verspätet gemeldete Impfungen kann die Entschädigung verweigert werden.
 § 12.5
@@ -137,29 +132,29 @@ V. Anordnungen zur Epidemienbekämpfung
 Absonderung
 terverbreiten können.
 2 Er ordnet die Absonderung an, wenn die ärztliche Überwachung
-nicht genügt und der behandelnde Arzt die erforderliche Absonderung nicht durchsetzt oder nicht durchzusetzen vermag.
+nicht genügt und der behandelnde Arzt die erforderliche Absonderung
+nicht durchsetzt oder nicht durchzusetzen vermag.
 3 . . .7
 § 14. 1 Der Bezirksarzt ist befugt, Personen, die eine übertragbare ZwangsKrankheit weiterverbreiten können, zu verpflichten, Untersuchungen untersuchungen
 und Entnahme von Untersuchungsmaterial an sich vornehmen zu
 lassen.
 2 Er kann, wenn eine Epidemie droht oder ausgebrochen ist, die
 ärztliche Untersuchung von Personen anordnen, die bestimmte Tätigkeiten oder Berufe ausüben.
-§ 15. 1 Der Kantonsarzt ist befugt, Personen, die eine übertrag- Verbotsbare Krankheit weiterverbreiten können, die Ausübung bestimmter anordnungen
-Tätigkeiten oder Berufe zu verbieten.
-1. 1. 08 - 59
+§ 15. 1 Der Kantonsärztliche Dienst12 ist befugt, Personen, die Verbotseine übertragbare Krankheit weiterverbreiten können, die Ausübung anordnungen
+bestimmter Tätigkeiten oder Berufe zu verbieten.
+1. 1. 11 - 71
 
 3
 
 818.11
 
-Vollzugsverordnung zur Epidemiengesetzgebung
+Vollzugsverordnung zur eidg. Epidemiengesetzgebung (VV EpiG)
 
 2 Er kann zur Verhütung der Weiterverbreitung übertragbarer
 Krankheiten Massnahmen gegenüber der Allgemeinheit anordnen
 (z. B. Verbot oder Einschränkung von Veranstaltungen, Schliessung
-von Schulen, öffentlichen Anstalten und privaten Unternehmen,
-Verbot des Betretens oder Verlassens bestimmter Gebäude, Verbot
-des Badens an bestimmten Orten).
+von Schulen, öffentlichen Anstalten und privaten Unternehmen, Verbot des Betretens oder Verlassens bestimmter Gebäude, Verbot des
+Badens an bestimmten Orten).
 
 Epidemiologische
 Abklärungen
@@ -172,15 +167,14 @@ gesunder
 Personen für
 Erwerbsausfall
 
-§ 17. Gesunden Personen, die infolge von Anordnungen des
-Bezirks- oder Kantonsarztes einen Erwerbsausfall erleiden, kann die
-Gemeinde eine Entschädigung ausrichten.
+§ 17.12 Gesunden Personen, die infolge von Anordnungen des
+Bezirksarztes oder des Kantonsärztlichen Dienstes einen Erwerbsausfall erleiden, kann die Gemeinde eine Entschädigung ausrichten.
 
 Berichterstattung an
 den Bundesrat
 
-§ 18. Die Direktion des Gesundheitswesens erstattet alljährlich
-zuhanden des Bundesrates Bericht über den Vollzug des eidgenössischen Epidemiengesetzes3.
+§ 18. Die Gesundheitsdirektion12 erstattet alljährlich zuhanden
+des Bundesrates Bericht über den Vollzug des eidgenössischen Epidemiengesetzes3.
 
 Ausschluss
 von Schulen
@@ -210,50 +204,48 @@ sich dabei vom Schularzt beraten.
 
 4
 
-Vollzugsverordnung zur Epidemiengesetzgebung
+Vollzugsverordnung zur eidg. Epidemiengesetzgebung (VV EpiG)
 
 818.11
 
 VI. Sondermassnahmen9
 1. Allgemeine Massnahmen
-§ 23.9 Die Direktion des Gesundheitswesens kann Gemeinden Massnahmen
-oder gemeinnützige Organisationen in den ohne Zwang durchführ- ohne Zwang
-baren Massnahmen zur Verhütung der Weiterverbreitung übertragbarer Krankheiten unterstützen oder sie mit der Durchführung solcher
-Massnahmen beauftragen. Sie kann eigene Massnahmen treffen.
+§ 23.9 Der Kantonsärztliche Dienst12 kann Gemeinden oder Massnahmen
+gemeinnützige Organisationen in den ohne Zwang durchführbaren ohne Zwang
+Massnahmen zur Verhütung der Weiterverbreitung übertragbarer
+Krankheiten unterstützen oder sie mit der Durchführung solcher
+Massnahmen beauftragen. Er12 kann eigene Massnahmen treffen.
 
 2. Massnahmen gegen Tuberkulose8
-§ 24. 1 Die Fürsorge für Tuberkulöse wird der kantonalen Liga Fürsorge für
-gegen die Tuberkulose und Lungenkrankheiten und ihren Sektionen Tuberkulöse
-übertragen.
-2 Die Fürsorgestellen der kantonalen Liga und ihrer Sektionen
-treffen alle ohne Zwang durchführbaren Massnahmen zur Verhütung
-der Weiterverbreitung der Tuberkulose.
+§ 24.12 1 Die Fürsorge für Tuberkulosekranke wird der kantona- Fürsorge und
+Prävention
+len Lungenliga übertragen.
+der Weiter2 Die kantonale Lungenliga trifft alle ohne Zwang durchführbaren
+verbreitung
+Massnahmen zur Verhütung der Weiterverbreitung der Tuberkulose.
 § 25.5
 § 26. Die Massnahmen in öffentlichen und privaten Schulen und Verweisung auf
 Anstalten richten sich nach der eidgenössischen Tuberkulosegesetz- Bundesrecht
 gebung.
-§ 27. 1 Die Schulen und Anstalten bestimmen die Ärzte und Schul- und
+§ 27.12 Die Schulen und Anstalten bestimmen die Ärzte und tra- Schul- und
 Anstaltsärzte
-tragen die Untersuchungskosten.
-2 Die Direktion des Erziehungswesens6 stellt für das Dienstverhältnis zwischen Schulgemeinden und Schulärzten einen Mustervertrag
-auf.
-§ 28. 1 Die Schul- und Anstaltsbehörden sorgen für den Vollzug Vollzugsorgane
-der vorgeschriebenen Massnahmen und ordnen nötigenfalls die erforderlichen Kontroll- und Zwangsmassnahmen an.
+gen die Untersuchungskosten.
+§ 28.12 1 Die leitenden Organe von Schulen und Anstalten sorgen Vollzugsorgane
+für den Vollzug der vorgeschriebenen Massnahmen und ordnen nötigenfalls die erforderlichen Kontroll- und Zwangsmassnahmen an.
 2 Bei privaten Schulen und Anstalten stehen diese Aufgaben und
 Befugnisse der örtlichen Gesundheitsbehörde zu. Sie können mit
-Genehmigung der Direktion des Erziehungswesens6 einer anderen
-Amtsstelle übertragen werden.
+Genehmigung des Volksschulamtes bzw. des Mittelschul- und Berufsbildungsamtes einer anderen Amtsstelle übertragen werden.
 3 In privaten Schulen und Anstalten, welche die vorgeschriebenen
 Massnahmen unterlassen, können diese auf Kosten der Schul- oder
 Anstaltsinhaber von Amtes wegen angeordnet werden.
 
-1. 1. 08 - 59
+1. 1. 11 - 71
 
 5
 
 818.11
 
-Vollzugsverordnung zur Epidemiengesetzgebung
+Vollzugsverordnung zur eidg. Epidemiengesetzgebung (VV EpiG)
 
 3. Massnahmen gegen Geschlechtskrankheiten9
 Zuführung zur
@@ -281,39 +273,22 @@ VIII. Bundesbeiträge9
 § 32.5
 
 IX. Schlussbestimmungen9
-Ergänzende Zuständigkeit des
-Kantonsarztes
+§§ 33 und 34.13
+Mithilfe
+der Gemeinde
 
-§ 33. Der Kantonsarzt kann die Befugnisse der Bezirksärzte unmittelbar ausüben.
+§ 35. Die Gesundheitsbehörden der Gemeinden helfen beim Vollzug der Massnahmen, die die Bezirksärzte oder der Kantonsärztliche
+Dienst12 anordnen.
 
-Befugnisse der
-Stellvertreter6
-von Kantonsarzt
-und Bezirksärzten
+Rekurs
 
-§ 34. 1 Die Befugnisse, die die Bundesgesetzgebung und diese
-Verordnung dem Kantonsarzt erteilen, stehen auch dessen Stellvertreter6 zu.
-2 Die Befugnisse der Bezirksärzte stehen auch deren Stellvertretern6 zu.
+§ 36.12 Gegen Anordnungen der Bezirksärzte und ihrer Stellvertreter kann bei der Gesundheitsdirektion Rekurs erhoben werden.
+
 6
 
-Vollzugsverordnung zur Epidemiengesetzgebung
+Vollzugsverordnung zur eidg. Epidemiengesetzgebung (VV EpiG)
 
 818.11
-
-§ 35. Die Gesundheitsbehörden der Gemeinden helfen beim Mithilfe
-Vollzug der Massnahmen, die die Bezirksärzte oder der Kantonsarzt der Gemeinde
-anordnen.
-§ 36. Rekursinstanzen sind:
-Rechtsmittel
-gegen Anordnungen der örtlichen Gesundheitsbehörden die Statthalterämter,
-gegen Anordnungen der Bezirksärzte und des Kantonsarztes die
-Direktion des Gesundheitswesens,
-gegen Anordnungen und Rekursentscheide der Statthalterämter
-und der Direktion des Gesundheitswesens der Regierungsrat.
-
-–
-–
-–
 
 § 37. Übertretungen dieser Verordnung und der gestützt darauf Straferlassenen Anordnungen können mit Busse bestraft werden. Die eid- bestimmung
 genössischen Strafbestimmungen bleiben vorbehalten.
@@ -321,13 +296,13 @@ genössischen Strafbestimmungen bleiben vorbehalten.
 Bundesrat am Tag nach der Veröffentlichung im Amtsblatt in Kraft.
 2 Auf den gleichen Zeitpunkt werden aufgehoben:
 – die Verordnung über die übertragbaren Krankheiten vom 4. August
-1960 mit Ausnahme des Abschnitts über die Staatsbeiträge
-– der Normalarbeitsvertrag für Schulärzte vom 23. Dezember 1954
+1960 mit Ausnahme des Abschnitts über die Staatsbeiträge,
+– der Normalarbeitsvertrag für Schulärzte vom 23. Dezember 1954,
 – die Verfügung der Direktion des Gesundheitswesens über Schutzimpfungen vom 20. Dezember 1973.
 
 1
 
-OS 45, 502 und GS VI, 231.
+OS 45, 502 und GS VI, 231. Vom Bundesrat genehmigt am 13. Juni 1975.
 SR 818.101 ff.
 3 SR 818.101.
 4 SR 818.102.
@@ -345,8 +320,12 @@ SR 818.101 ff.
 1996.
 11 Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 449; ABl 2007, 2002). In
 Kraft seit 1. Dezember 2007.
+12 Fassung gemäss RRB vom 6. Oktober 2010 (OS 65, 746; ABl 2010, 2181). In
+Kraft seit 1. Januar 2011.
+13 Aufgehoben durch RRB vom 6. Oktober 2010 (OS 65, 746; ABl 2010, 2181).
+In Kraft seit 1. Januar 2011.
 2
 
-1. 1. 08 - 59
+1. 1. 11 - 71
 
 7
