@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83024/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16814"
 format: "pdf-layout"
 ---
@@ -703,7 +703,7 @@ kontrolle vom 16. Dezember 1997:[^10]
 
 # Anhang: Einreihung der Funktionen zu den Lohnklassen und Funktionskategorien
 
-Kaderlohnsystem
+Kaderlohnsystem[^12]
 
 | Kader- Allgemeine Verwaltung | Technik und Handwerk | Erziehung und Soziales Gerichte, Justiz und |  |
 |---|---|---|---|
@@ -723,24 +723,24 @@ Kaderlohnsystem
 | K02 Führungskraft III | Führungskraft III | Führungskraft III |  |
 | K01 Führungskraft III | Führungskraft III | Führungskraft III |  |
 
-Allgemeines Lohnsystem[^12]
+Allgemeines Lohnsystem[^13]
 
 | Lohn- Allgemeine Verwaltung | Technik und Handwerk | Erziehung und Soziales Gerichte, Justiz und |
 |---|---|---|
 | klasse |  | Polizei |
 | 29 Wiss. Fachspezialist | Techn. Fachspezialist |  |
 | 28 Wiss. Fachspezialist | Techn. Fachspezialist |  |
-| 27 Wiss. Fachspezialist Techn. Fachspezialist |  | Richter |
-| 26 Wiss. Fachspezialist Techn. Fachspezialist |  | Richter Staatsanwalt |
-| 25 Wissenschaftlicher | Techn. Fachspezialist |  |
+| 27 Wiss. Fachspezialist Techn. Fachspezialist |  | Richter Leitender Staatsanwalt |
+| 26 Wiss. Fachspezialist Techn. Fachspezialist |  | Richter Leitender Staatsanwalt |
+| 25 Wissenschaftlicher | Techn. Fachspezialist | Staatsanwalt |
 | Sachbearbeiter Chefrevisor |  |  |
-| 24 Chefrevisor | Techn. Spezialist | Untersuchungsrichter |
+| 24 Chefrevisor | Techn. Spezialist | Staatsanwalt |
 | Wissenschaftlicher | Wissenschaftlicher | Gerichtsschreiber |
 | Sachbearbeiter | Sachbearbeiter |  |
-| 23 Chefrevisor | Techn. Spezialist | Untersuchungsrichter |
+| 23 Chefrevisor | Techn. Spezialist | Staatsanwalt |
 | Wissenschaftlicher | Wissenschaftlicher | Gerichtsschreiber |
 | Sachbearbeiter | Sachbearbeiter |  |
-| 22 Wissenschaftlicher | Wissenschaftlicher | Mittelschullehrer Untersuchungsrichter |
+| 22 Wissenschaftlicher | Wissenschaftlicher | Mittelschullehrer Staatsanwalt |
 | Sachbearbeiter | Sachbearbeiter | Psychologe Gerichtsschreiber |
 | Revisor | Techn. Spezialist | Schulinspektor |
 | Verwalter |  |  |
@@ -754,7 +754,7 @@ Allgemeines Lohnsystem[^12]
 | Revisor |  | Schulinspektor |
 | Verwalter |  | Internatserzieher |
 | Rechnungsführer I |  |  |
-| 19 Sachbearbeiter I | Techn. Sachbearbeiter I Mittelschullehrer |  |
+| 19 Sachbearbeiter I | Techn. Sachbearbeiter I Mittelschullehrer | Sachbearbeiter I |
 | Einschätzer I |  | Berufsschullehrer/Berater |
 | Verwalter |  | Schulinspektor |
 | Rechnungsführer I |  | Berufsberater |
@@ -814,7 +814,7 @@ Allgemeines Lohnsystem[^12]
 
 Angestellter Equipenchef Hauswirtschaftl. Angestellter
 
-| 7 Büro-Angestellter | Techn. Angestellter Betriebsangestellter Strassenunterhalts-Angestellter Forst-/Landwirtschaftl. Angestellter Hausw |
+| 7 Büro-Angestellter | Techn. Angestellter Betriebsangestellter Strassenunterhalts-Angestellter Forst-/Landwirtschaftl. Angestellter Hauswirtschaftl. Angestellter |
 |---|---|
 
 | 6 Büro-Angestellter | Techn. Gehilfe Betriebsangestellter Baugehilfe Forst-/Landwirtschaftl. Angestellter Hauswirtschaftl. Angestellter |
@@ -835,7 +835,7 @@ Angestellter Equipenchef Hauswirtschaftl. Angestellter
 | 1 Bürohilfe | Techn. Gehilfe Betriebsgehilfe Baugehilfe Forst-/Landwirtschaftl. Gehilfe Hauswirtschaftl. Gehilfe |
 |---|---|
 
-[^1]: GS 21-155 mit Änderung vom 19. Februar 2008 (GS 22-1).
+[^1]: GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1) und 26. Mai 2010 (GS 22-104).
 [^2]: SRSZ 145.110.
 [^3]: SR 832.20.
 [^4]: SRSZ 370.100.
@@ -845,5 +845,6 @@ Angestellter Equipenchef Hauswirtschaftl. Angestellter
 [^8]: SRSZ 622.110.
 [^9]: SRSZ 614.211; GS 21-76.
 [^10]: SRSZ 582.312; GS 19-270.
-[^11]: Abl 2007 2387. Änderung vom 19. Februar 2008 ist am 1. Januar 2008 in Kraft getreten.
-[^12]: Lohnstufe 20 in der Fassung vom 19. Februar 2008
+[^11]: Abl 2007 2387. Änderungen vom 19. Februar 2008 sind am 1. Januar 2008 und vom 26. Mai 2010 am 1. Januar 2011 (Abl 2010 1222) in Kraft getreten.
+[^12]: Fassung vom 26. Mai 2010.
+[^13]: Fassung vom 26. Mai 2010.
