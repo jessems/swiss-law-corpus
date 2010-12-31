@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.128"
 title: "Arrêté fixant la procédure d'autorisation des hospitalisations hors canton (art. 41, al. 3, LAMal)"
 lang: "fr"
-version: "2008-06-15"
-source: "https://www.lexfind.ch/tolv/59799/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11320"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ fixant la procédure d'autorisation des hospitalisations
 hors canton (art. 41, al. 3, LAMal)
 
 Etat au
-15 juin 2008
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
@@ -78,7 +79,9 @@ Il est notamment tenu d'autoriser, au moyen du formulaire édité par le service
 cantonal de la santé publique, les personnes soumises au secret médical et/ou
 au secret de fonction à renseigner, dans le cadre de la demande de garantie,
 le médecin cantonal et les personnes collaborant à l'établissement des faits.
-FO 2007 No 69
+o
+
+FO 2007 N 69
 1)
 RS 832.10
 2)
@@ -114,8 +117,8 @@ opposition auprès de celui-ci dans les 30 jours à compter de sa notification.
 Recours
 
 Art. 75) La décision sur opposition rendue par le médecin cantonal peut faire
-l’objet d’un recours auprès du Tribunal administratif, dans les 30 jours à
-compter de sa notification.
+l’objet d’un recours auprès du Tribunal cantonal, dans les 30 jours à compter
+de sa notification.
 
 Procédure
 
@@ -145,13 +148,16 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 5)
+
 6)
 7)
 8)
 
 2
 
-Teneur selon A du 2 juin 2008 (FO 2008 N° 29)
+Teneur selon A du 2 juin 2008 (FO 2008 N° 29) et A du 22 décembre 2010 (FO 2010 N° 51)
+er
+avec effet au 1 janvier 2011
 RS 830.11
 RSN 152.130
 FO 2007 N° 24
