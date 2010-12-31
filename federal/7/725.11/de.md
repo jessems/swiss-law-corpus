@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/525_569_555"
 title: "Bundesgesetz vom 8. März 1960 über die Nationalstrassen (NSG)"
 short: "NSG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20080101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 725.11
 
 (NSG)1
-vom 8. März 1960 (Stand am 1. Januar 2008)
+vom 8. März 1960 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 812, 823, 834, 865 und 197 Ziffer 3 der
@@ -48,23 +48,23 @@ auf und werden nicht höhengleich gekreuzt.
 AS 1960 525
 1
 Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 2
 Diese Bestimmung entspricht Art. 23 der BV vom 29. Mai 1874 (BS 1 3)
 3
 Diese Bestimmung entspricht Art. 37 der BV vom 29. Mai 1874(AS 1958 770)
 4
-Diese Bestimmung entspricht Art. 36bis der BV vom 29. Mai 1874
-(AS 1958 770, 1983 444)
+Diese Bestimmung entspricht Art. 36bis der BV vom 29. Mai 1874 (AS 1958 770,
+1983 444)
 5
-Diese Bestimmung entspricht Art. 36ter der BV vom 29. Mai 1874
-(AS 1983 444, 1996 1491)
+Diese Bestimmung entspricht Art. 36ter der BV vom 29. Mai 1874 (AS 1983 444,
+1996 1491)
 6
 SR 101
 7
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 8
 BBl 1959 II 105
 
@@ -134,9 +134,9 @@ auf.
 2
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 15. Nov. 1972
-(AS 1972 2607 2608; BBl 1971 I 1104).
+(AS 1972 2607; BBl 1971 I 1104).
 
-Nationalstrassen – BG
+Nationalstrassen. BG
 
 725.11
 
@@ -196,13 +196,13 @@ fest.
 13
 
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Ausdruck gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 3
@@ -268,17 +268,16 @@ treffen.
 4
 
 Ausdruck gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
-massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090)
+und Art. 197 Ziff. 3 der BV (SR 101)
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung des Satzes gemäss Anhang Ziff. 68 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
-Nationalstrassen – BG
+Nationalstrassen. BG
 
 725.11
 
@@ -337,16 +336,15 @@ e. Entschädigung. Festsetzungsverfahren
 begründet nur dann einen Anspruch auf Entschädigung, wenn sie in
 ihrer Wirkung einer Enteignung gleichkommt.
 
-Fassung des zweiten Satzes gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur
-Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
-Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung des zweiten Satzes gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA),
+in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Aufgehoben durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
 Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 
 5
@@ -418,15 +416,14 @@ und Pläne fest.
 6
 
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 SR 711
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
-massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090)
+und Art. 197 Ziff. 3 der BV (SR 101)
 
-Nationalstrassen – BG
+Nationalstrassen. BG
 
 725.11
 
@@ -487,11 +484,10 @@ d. Entschädigung, Festsetzungsverfahren
 
 nur dann einen Anspruch auf Entschädigung, wenn sie in ihrer Wirkung einer Enteignung gleichkommt.
 
-Fassung des zweiten Satzes gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur
-Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
-Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung des zweiten Satzes gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA),
+in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Aufgehoben durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
@@ -560,23 +556,23 @@ beim Departement einzureichen. Dieses prüft die Unterlagen auf ihre
 Vollständigkeit und verlangt allenfalls Ergänzungen.
 
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 SR 711
 Ausdruck gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 SR 711
 Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 
-Nationalstrassen – BG
+Nationalstrassen. BG
 
 725.11
 
@@ -632,20 +628,20 @@ während der Auflagefrist gegen das Ausführungsprojekt oder die darin
 43
 
 Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 SR 711
 Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Fassung gemäss
 Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der
 Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008
-(AS 2007 5779 5817; BBl 2005 6029).
+(AS 2007 5779; BBl 2005 6029).
 SR 711
 Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 SR 172.021
 SR 711
@@ -708,18 +704,18 @@ Plangenehmigung wesentlich verändert haben.
 10
 
 Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 SR 172.010
 Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Aufgehoben durch Anhang Ziff. 68 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 725.11
 
-Nationalstrassen – BG
+Nationalstrassen. BG
 
 Art. 28a48
 6. Vereinfachtes
@@ -777,10 +773,10 @@ Bemühungen für einen freihändigen Erwerb oder für eine Landumlegung nicht zu
 49
 
 Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 
 11
@@ -849,11 +845,11 @@ werden, sind wenn möglich gleichzeitig mit den generellen Strassenprojekten Vor
 enthalten insbesondere die voraussichtlichen Grenzen der einzubeziehenden Gebiete, das anzulegende Wegnetz und die wichtigsten wasserbaulichen Anlagen.
 
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
-Nationalstrassen – BG
+Nationalstrassen. BG
 
 725.11
 
@@ -904,10 +900,10 @@ vor Abschluss des Landumlegungsverfahrens begonnen werden muss.
 Vorher sind die Betroffenen anzuhören und alle für die Bewertung des
 Landes nötigen Vorkehren zu treffen.
 
-Heute: Bundesamt für Raumentwicklung.
+Heute: Bundesamt für Landwirtschaft.
 SR 210
 Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 
 13
@@ -965,17 +961,17 @@ geeignete Massnahmen entgegenzuwirken, wo das für die Strasse
 erforderliche Land freihändig erworben oder enteignet wird.
 
 Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 SR 711
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 725.11
 
-Nationalstrassen – BG
+Nationalstrassen. BG
 
 D. Bau und Ausbau der Nationalstrassen59
 Art. 40a60
@@ -1003,18 +999,19 @@ Nationalstrassen sind nach den neuesten Erkenntnissen der
 Strassenbautechnik und nach wirtschaftlichen Gesichtspunkten zu
 erstellen.
 
-2 Die
-
-zuständigen Behörden vergeben und überwachen die Bauarbeiten. Der Bundesrat legt die für die Kantone massgebenden Grundsätze fest.63
-
-Art. 42
 2. Schutzvorkehren während des
 Baues
 
 1 Die zuständigen Behörden treffen die notwendigen Vorkehren, um
 
+2 Die
+
+zuständigen Behörden vergeben und überwachen die Bauarbeiten. Der Bundesrat legt die für die Kantone massgebenden
+Grundsätze fest.63
+Art. 42
 die Sicherheit des Baues zu gewährleisten, Gefahren für Personen und
 Sachen zu vermeiden und die Anwohner vor unzumutbaren Belästigungen zu schützen.64
+
 2 Werden durch die Bauarbeiten öffentliche Einrichtungen, wie Ver-
 
 kehrswege, Leitungen und ähnliche Anlagen betroffen, so ist nach
@@ -1032,20 +1029,18 @@ Massgabe des öffentlichen Interesses für deren Fortbenützung zu sorgen.
 
 64
 
-Ursprünglich vor Art. 41. Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur
-Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
-Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Ursprünglich vor Art. 41. Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
+(NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
-massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) und Art. 197 Ziff. 3 der BV (SR 101; AS 2007 5770)
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090)
+und Art. 197 Ziff. 3 der BV (SR 101; AS 2007 5770)
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 15
 
@@ -1114,16 +1109,16 @@ sind, auf die neue Anlage. Vorbehalten bleiben die Bestimmungen der
 Fernmeldegesetzgebung.69
 
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 SR 734.0
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
-Nationalstrassen – BG
+Nationalstrassen. BG
 
 725.11
 
@@ -1169,12 +1164,12 @@ Art. 116 Buchstabe a oder b des Bundesrechtspflegegesetzes vom 16.
 73
 
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 SR 742.101
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 17
 
@@ -1220,29 +1215,26 @@ dass ein sicherer und flüssiger Verkehr gewährleistet ist und die Verfügbarke
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
-Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
-1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
-Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
-1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
-Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
-505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
-Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
-2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
-2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
-AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005
-(SR 173.110).
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff.
+II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992
+288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997
+1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2,
+1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I
+1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2,
+2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff.
+II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1].
+Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
 Fassung gemäss Anhang Ziff. 8 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan 1994
-(SR 173.51).
+(AS 1993 901).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
-Nationalstrassen – BG
+Nationalstrassen. BG
 
 725.11
 
@@ -1302,9 +1294,9 @@ teiligen Einwirkungen der Natur, die ausserhalb des Strassengebietes
 angelegt werden müssen, sind von den Grundeigentümern zu dulden.
 
 Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 SR 711. Dem Abs. 2 von Art. 60 entspricht heute Abs. 4 in der Fassung vom
 18. März 1971, wonach der Präsident oder der von ihm bezeichnete Stellvertreter im
 Anschluss an das Einigungsverfahren entscheidet.
@@ -1377,14 +1369,13 @@ SR 711. Dem Abs. 2 von Art. 60 entspricht heute Abs. 4 in der Fassung vom
 Anschluss an das Einigungsverfahren entscheidet.
 SR 741.01
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
-massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) und Art. 197 Ziff. 3 der BV (SR 101; AS 2007 5770)
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090)
+und Art. 197 Ziff. 3 der BV (SR 101; AS 2007 5770)
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
-Nationalstrassen – BG
+Nationalstrassen. BG
 
 725.11
 
@@ -1427,8 +1418,8 @@ zur Erfüllung der ihnen zugewiesenen Aufgaben und das dabei anwendbare Verfahre
 nale Bestimmungen bedarf, sind die Kantone zu ihrem Erlass verpflichtet. ...91 Sie können auf dem Verordnungswege erlassen werden.
 3 Hat ein Kanton die zur Anwendung dieses Gesetzes notwendigen
 
-Anordnungen nicht rechtzeitig getroffen, so erlässt der Bundesrat vorläufig die erforderlichen Verordnungen an Stelle des Kantons unter
-Anzeige an die Bundesversammlung.
+Anordnungen nicht rechtzeitig getroffen, so erlässt der Bundesrat vor-
+
 87
 88
 
@@ -1439,12 +1430,12 @@ Anzeige an die Bundesversammlung.
 
 SR 725.116.2
 Aufgehoben durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
-seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Aufgehoben durch Art. 40 des Treibstoffzollgesetzes vom 22. März 1985 (SR 725.116.2).
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Aufgehoben durch Art. 40 des Treibstoffzollgesetzes vom 22. März 1985 (AS 1985 834;
+BBl 1984 I 986).
 Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Zweiter Satz aufgehoben durch Ziff. II 32 des BG vom 15. Dez. 1989 über die
-Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Zweiter Satz aufgehoben durch Ziff. II 32 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
 
 21
 
@@ -1452,14 +1443,41 @@ Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
 
 Öffentliche Werke
 
+läufig die erforderlichen Verordnungen an Stelle des Kantons unter
+Anzeige an die Bundesversammlung.
 Art. 61a92
 Ia. Staatsverträge
 
 Der Bundesrat kann in eigener Zuständigkeit Staatsverträge über
 grenzüberschreitende Bauwerke im Rahmen eines Zusammenschlusses
 von Nationalstrassen mit ausländischen Hochleistungsstrassen abschliessen.
-Art. 6293
+Art. 61b93
 
+Ib. Gewerbliche
+Leistungen
+
+1 Das
+
+Bundesamt kann Dritten gewerbliche Leistungen erbringen,
+wenn diese Leistungen:
+a.
+
+mit den Hauptaufgaben in einem engen Zusammenhang stehen;
+
+b.
+
+die Erfüllung der Hauptaufgaben nicht beeinträchtigen; und
+
+c.
+
+keine bedeutenden zusätzlichen sachlichen und personellen
+Mittel erfordern.
+
+2 Gewerbliche Leistungen sind auf der Grundlage einer Kosten- und
+
+Leistungsrechnung zu mindestens kostendeckenden Preisen zu erbringen. Das Departement kann für bestimmte Leistungen Ausnahmen
+zulassen, wenn dadurch die Privatwirtschaft nicht konkurrenziert wird.
+Art. 6294
 II. Übergangsbestimmungen
 zur Änderung
 vom 18. Juni
@@ -1477,10 +1495,36 @@ vom
 aufgelegt worden sind, werden nach altem Verfahrensrecht beurteilt.
 2 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
 
-Art. 62a94
+Art. 62a95
+
+92
+
+93
+94
+
+95
+
+96
+
+22
+
 Eigentum an den Nationalstrassen geht bei Inkrafttreten der
-Änderung vom 6. Oktober 200695 entschädigungslos auf den Bund
+Änderung vom 6. Oktober 200696 entschädigungslos auf den Bund
 über.
+
+Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Eingefügt durch Anhang Ziff. 3 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5003; BBl 2009 7207).
+Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+AS 2007 5788
+
+Nationalstrassen. BG
+
+725.11
 
 2 Der
 
@@ -1499,34 +1543,7 @@ beschränkt.
 den Bund übertragen werden, sind gebührenfrei ins Grundbuch aufzunehmen oder auf den Bund umzuschreiben.
 5 Der Bundesrat bezeichnet die Strecken, die im Rahmen der Fertig-
 
-stellung des beschlossenen Nationalstrassennetzes96 zu bauen sind. Die
-92
-
-93
-
-94
-
-95
-96
-
-22
-
-Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-AS 2007 5788
-Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
-massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
-
-Nationalstrassen – BG
-
-725.11
-
+stellung des beschlossenen Nationalstrassennetzes97 zu bauen sind. Die
 Kantone bleiben Eigentümer dieser Strecken, bis diese dem Verkehr
 übergeben werden.
 6 Auf den Zeitpunkt der Eigentumsübertragung übergeben die Kantone
@@ -1545,40 +1562,52 @@ von Gesetzen
 über den
 Strassenverkehr
 
-Artikel 2 Absatz 3 des Strassenverkehrsgesetzes vom 19. Dezember
-195897 wird durch folgende Fassung ersetzt:
 ...98
-Art. 64
 
+Art. 64
 2. Bundesgesetz
 über die
 Organisation der
 Bundesverwaltung
 
-Artikel 30 Ziffer II des Bundesgesetzes vom 26. März 191499 über die
-Organisation der Bundesverwaltung wird durch folgende Fassung
-ersetzt:
-...
-Art. 65
+97
 
+98
+99
+
+...99
+
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090)
+und Art. 197 Ziff. 3 der BV (SR 101)
+Die Änderung kann unter AS 1960 525 konsultiert werden.
+Die Änderung kann unter AS 1960 525 konsultiert werden.
+
+23
+
+725.11
+
+Öffentliche Werke
+
+Art. 65
 IV. Ausstand
 von Mitgliedern
 oder Ersatzmännern der
 enteignungsrechtlichen
 Schätzungskommissionen
-97
-98
-99
-100
 
 Für den Ausstand und die Ablehnung der Mitglieder und Ersatzmänner
 der Schätzungskommissionen findet Artikel 22 Absatz 1 Buchstabe c
 des Bundesrechtspflegegesetzes vom 16. Dezember 1943100 keine
 Anwendung.
+Art. 66
 
-SR 741.01
-Text siehe im genannten BG.
-[BS 1 261. SR 172.010 Art. 72 Bst. a]
+V. Inkrafttreten
+
+Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
+Datum des Inkrafttretens: 21. Juni 1960101
+
+100
+
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
@@ -1594,21 +1623,6 @@ Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang 
 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
 AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005
 (SR 173.110).
-
-23
-
-725.11
-
-Öffentliche Werke
-
-Art. 66
-V. Inkrafttreten
-
-Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 21. Juni 1960101
-
-101
+101 BRB vom 13. Juni 1960
 
 24
-
-BRB vom 13. Juni 1960 (AS 1960 540)
