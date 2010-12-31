@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.16"
 title: "Verordnung über die Kantonsbeiträge für den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/28902/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28905/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6110"
 format: "pdf"
 ---
@@ -29,8 +29,11 @@ forêts,
 
 Arrête :
 Art. 1
+
 Objet (art. 64 LFCN)
+
 1 La présente ordonnance fixe les modes, le calcul et les critères destinés à
+
 arrêter le montant des subventions cantonales aux forêts et à la protection
 contre les catastrophes naturelles.
 2 La législation sur les subventions est applicable, au surplus, pour les
@@ -45,37 +48,44 @@ soit en pourcentage du montant des dépenses subventionnables.
 
 2 Les dépenses subventionnables sont en principe définies par des montants
 
-forfaitaires. En l’absence de montants forfaitaires, elles sont définies par
-les dépenses effectives.
+forfaitaires. En l’absence de montants forfaitaires, elles sont définies par les
+dépenses effectives.
 
 1
 
 Forêts et protection contre les catastrophes naturelles, subventions – O
 
+Art. 3
+
 921.16
 
-Art. 3
 Montant maximal des dépenses subventionnables
+
 1 Le montant maximal des dépenses subventionnables est fixé à l’avance
+
 pour chaque engagement par l’autorité compétente pour accorder les
 subventions.
 2 Il est déterminé compte tenu des méthodes de travail les plus rationnelles.
 Art. 4
+
 Montant minimal des dépenses subventionnables
+
+1
+
 Pour les engagements individuels, le montant minimal des dépenses
 subventionnables est de 10 000 francs.
 2 Pour les engagements globaux, le montant minimal des dépenses
 subventionnables est de 500 francs pour chaque décompte individuel.
-1
-
 Art. 5
 Restitution en cas de changement d’affectation
-En cas de changement d’affectation du bien subventionné dans les vingt
-ans à compter du versement du solde de la subvention, l’autorité
-compétente pour accorder les subventions peut exiger la restitution totale
-ou partielle de la subvention.
+En cas de changement d’affectation du bien subventionné dans les vingt ans
+à compter du versement du solde de la subvention, l’autorité compétente
+pour accorder les subventions peut exiger la restitution totale ou partielle de
+la subvention.
 Art. 6
+
 Promotion des unités de gestion (art. 10 et 11 LFCN)
+
 Les subventions pour les bâtiments d’exploitation (annexe, ch. 2.4) sont
 réservées aux unités de gestion rationnelles.
 Mesures subventionnées, taux cantonaux maximaux
@@ -83,19 +93,20 @@ et critères de calcul des subventions
 1 Les mesures qui peuvent être subventionnées, les taux cantonaux
 maximaux des subventions ainsi que les critères permettant d’arrêter le
 montant de la subvention sont fixés en annexe à la présente ordonnance.
-2 Lorsque, parmi d’autres critères, le montant de la subvention dépend
-aussi de la capacité financière des bénéficiaires de la subvention, l’autorité
+2 Lorsque, parmi d’autres critères, le montant de la subvention dépend aussi
+de la capacité financière des bénéficiaires de la subvention, l’autorité
 compétente pour accorder les subventions s’inspire aussi des critères de
 calcul fixés aux articles 8 et 9 de la présente ordonnance.
-
 Art. 7
 
 Critères de calcul de la capacité financière des communes
 et des autres personnes morales (art. 66 al. 2 let. c LFCN)
 1 L’échelonnement du taux de la subvention (ci-dessous : le taux) est
 déterminé sur la base du taux cantonal maximal prévu en annexe (cidessous : le taux maximal).
-2 La capacité financière des communes est donnée par leur indice de
-capacité financière. Lorsque la capacité financière des communes est le
+2 La capacité financière des communes est donnée par leur indice du
+potentiel fiscal. Lorsque la capacité financière des communes est le seul
+critère permettant d’arrêter le montant de la subvention, le taux doit être
+échelonné comme il suit :
 Art. 8
 
 2
@@ -104,30 +115,28 @@ Forêts et protection contre les catastrophes naturelles, subventions – O
 
 921.16
 
-seul critère permettant d’arrêter le montant de la subvention, le taux doit
-être échelonné comme il suit :
-a) indice de capacité financière ≤ 70 :
+a) indice du potentiel fiscal ≤ 60 :
 100 % du taux maximal
-b) 70 < indice de capacité financière ≤ 85 :
+b) 60 < indice du potentiel fiscal ≤ 75 :
 80 % du taux maximal
-c) 85 < indice de capacité financière ≤ 100 :
+c) 75 < indice du potentiel fiscal ≤ 90 :
 60 % du taux maximal
-d) 100 < indice de capacité financière ≤ 115 :
+d) 90 < indice du potentiel fiscal ≤ 105 :
 40 % du taux maximal
-e) 115 < indice de capacité financière ≤ 130 :
+e) 105 < indice du potentiel fiscal ≤ 120 :
 20 % du taux maximal
-f) 130 < indice de capacité financière :
+f) 120 < indice du potentiel fiscal :
 pas de subvention
 3 Lorsque la subvention est destinée à une association de communes et que
-la capacité financière est le seul critère permettant d’arrêter le montant de
-la subvention, le taux doit être échelonné au prorata de la capacité
-financière de chacune des communes.
+la capacité financière est le seul critère permettant d’arrêter le montant de la
+subvention, le taux doit être échelonné au prorata de l’indice du potentiel
+fiscal de chacune des communes.
 4 Pour les corporations de triage (art. 10 et 11 LFCN) et les syndicats
 d’améliorations forestières (art. 13 LFCN ; art. 8 let. a et 21 ss de la loi du
 30 mai 1990 sur les améliorations foncières), lorsque la capacité financière
 est le seul critère permettant d’arrêter le montant de la subvention, le taux
-doit en tout cas correspondre à la moitié du taux cantonal maximal prévu
-en annexe.
+doit en tout cas correspondre à la moitié du taux cantonal maximal prévu en
+annexe.
 5 Pour les autres personnes morales, lorsque la capacité financière est le
 seul critère permettant d’arrêter le montant de la subvention, le taux doit
 correspondre à la moitié du taux cantonal maximal prévu en annexe.
@@ -135,39 +144,36 @@ Critères de calcul de la capacité financière des personnes
 physiques (art. 66 al. 2 let. c LFCN)
 1 L’échelonnement du taux de la subvention (ci-dessous : le taux) est
 déterminé sur la base du taux cantonal maximal prévu en annexe (cidessous : le taux maximal).
-2 La capacité financière des personnes physiques est donnée, d’une part,
-par le revenu annuel net ressortant du dernier avis de taxation entré en
-force (code 4.91) les concernant et, d’autre part, par les actifs mentionnés
-dans leur dernière déclaration d’impôt (art. 53 à 59 de la loi du 6 juin 2000
-sur les impôts cantonaux directs).
-3 Les personnes physiques dont le revenu net ou les actifs excèdent
-130 000 francs de revenu ou 1 million de francs de fortune n’ont pas droit
-à une subvention si la capacité financière est le seul critère permettant
-d’arrêter le montant de la subvention.
+2 La capacité financière des personnes physiques est donnée, d’une part, par
+le revenu annuel net ressortant du dernier avis de taxation entré en force
+(code 4.91) les concernant et, d’autre part, par les actifs mentionnés dans
+leur dernière déclaration d’impôt (art. 53 à 59 de la loi du 6 juin 2000 sur
+les impôts cantonaux directs).
+3 Les personnes physiques dont le revenu net ou les actifs excèdent 130 000
+francs de revenu ou 1 million de francs de fortune n’ont pas droit à une
+subvention si la capacité financière est le seul critère permettant d’arrêter le
+montant de la subvention.
 4 Lorsque la capacité financière est le seul critère permettant d’arrêter le
 montant de la subvention, le taux doit être échelonné comme il suit :
+a) revenu net ≤ 50 000 francs :
+100 % du taux maximal
+b) 50 000 francs < revenu net ≤ 70 000 francs :
+80 % du taux maximal
 Art. 9
 
 3
 
 Forêts et protection contre les catastrophes naturelles, subventions – O
 
-a)
-b)
-c)
-d)
-e)
+c) 70 000 francs < revenu net ≤ 90 000 francs :
+d) 90 000 francs < revenu net ≤ 110 000 francs :
+e) 110 000 francs < revenu net ≤ 130 000 francs :
 
 921.16
 
-revenu net ≤ 50 000 francs :
-100 % du taux maximal
-50 000 francs < revenu net ≤ 70 000 francs :
-80 % du taux maximal
-70 000 francs < revenu net ≤ 90 000 francs :
 60 % du taux maximal
-90 000 francs < revenu net ≤ 110 000 francs : 40 % du taux maximal
-110 000 francs < revenu net ≤ 130 000 francs : 20 % du taux maximal
+40 % du taux maximal
+20 % du taux maximal
 
 Art. 10
 Directives techniques d’application
@@ -176,16 +182,22 @@ nécessaires à l’application des mesures d’encouragement. Ces directives
 sont approuvées par la Direction des institutions, de l’agriculture et des
 forêts.
 Art. 11
+
 Modifications
+
 L’ordonnance du 3 décembre 2002 concernant la lutte contre le bostryche
 (RSF 921.12) est modifiée comme il suit :
 …
 Art. 12
+
 Disposition transitoire
+
 La présente ordonnance est applicable aux demandes de subventions
 pendantes lors de son entrée en vigueur.
 Art. 13
+
 Entrée en vigueur
+
 Cette ordonnance entre en vigueur le 1er avril 2004.
 
 4
@@ -196,7 +208,6 @@ Forêts et protection contre les catastrophes naturelles, subventions – O
 
 Annexe
 Mesures subventionnées, formes et critères des subventions
-
 1
 
 Mesures soutenues par la Confédération et le canton
@@ -263,10 +274,11 @@ mètre cube de bois
 Autres frais (mesures Montant forfaitaire
 d’accompagnement)
 
-350 francs par
-hectare de forêt
-influencée par
-période de quatre ans
+350 francs par hectare
+de forêt influencée
+par période de quatre
+ans
+
 5
 
 Forêts et protection contre les catastrophes naturelles, subventions – O
@@ -278,10 +290,10 @@ Montant forfaitaire
 
 921.16
 
-700 francs par
-hectare de forêt
-influencée par
-période de quatre ans
+700 francs par hectare
+de forêt influencée
+par période de quatre
+ans
 
 Dans des situations exceptionnelles (intervention ponctuelle), des
 décomptes selon les charges réelles sont possibles avec une indemnité
@@ -577,10 +589,10 @@ de création, d’entretien l’importance de la fonction hectare par an
 ou de régénération de
 d’accueil
 peuplements, de coupes
-de bois déficitaires
-pour des raisons de
-sécurité, d’entretien des
-chemins forestiers
+de bois déficitaires pour
+des raisons de sécurité,
+d’entretien des chemins
+forestiers
 Mise en place et
 entretien de sentiers
 didactiques forestiers
@@ -750,8 +762,8 @@ détruite par l’ouragan
 Montant forfaitaire selon 2500 à 5600 francs
 le volume de bois par
 par hectare traité
-hectare, la pente du
-terrain et les difficultés de
+hectare, la pente du terrain
+et les difficultés de
 débardage
 
 Planification et
@@ -808,11 +820,13 @@ Mesures
 
 Formes/critères
 
-Elaboration d’un projet Montant forfaitaire
-pour un périmètre
-
 Taux ou montant
 forfaitaire cantonal
+
+Elaboration d’un projet
+pour un périmètre
+
+Montant forfaitaire
 
 500 francs par projet
 
