@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/131112/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/131122/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ format: "pdf"
 Ordonnance
 sur les conférences régionales des transports (OCRT)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 139, alinéas 1 et 3 de la loi du 16 mars 1998 sur les communes (LCo) [RSB 170.11]) et l’article
+vu l'article 139, alinéas 1 et 3 de la loi du 16 mars 1998 sur les communes (LCo) [RSB 170.11]) et l'article
 15, lettre g de la loi du 16 septembre 1993 sur les transports publics [RSB 762.4],
-sur proposition de la Direction des travaux publics, des transports et de l’énergie,
+sur proposition de la Direction des travaux publics, des transports et de l'énergie,
 arrête:
 1. Dispositions générales
 Art. 1
@@ -68,7 +68,7 @@ une conférence régionale est créée d’après les dispositions de la LCo.
 
 2 La dissolution d’une CRT selon l’alinéa 1, lettre a ou b nécessite l’approbation du Conseil-exécutif.
 
-2. Procédure à suivre en cas de création d’une conférence régionale
+2. Procédure à suivre en cas de création d'une conférence régionale
 Art. 5
 1 Lorsqu’une conférence régionale est créée, elle remplace la CRT existante dans le périmètre concerné
 
@@ -175,7 +175,7 @@ Communes de la CRT 1/ Conférence régionale de Biel/Bienne- Seeland-Jura bernoi
 
 72. Plagne
 
-15. Busswil bei Büren
+15. ... [Abrogé le 22. 12. 2010]
 
 73. Pontenet
 
@@ -381,7 +381,7 @@ Communes de la CRT 2/ Conférence régionale de la Haute-Argovie
 
 34. Rohrbach
 
-8. Bollodingen
+8. ... [Abrogé le 1. 12. 2010]
 
 35. Rohrbachgraben
 
@@ -389,7 +389,7 @@ Communes de la CRT 2/ Conférence régionale de la Haute-Argovie
 
 36. ... [Abrogé le 15. 10. 2008]
 
-10. Dürrenroth (au plus tard jusqu’au 31.12.2009) 37. Rumisberg
+10. Dürrenroth (au plus tard jusqu'au 31.12.2009) 37. Rumisberg
 11. Eriswil
 
 38. Rütschelen
@@ -426,7 +426,7 @@ Communes de la CRT 2/ Conférence régionale de la Haute-Argovie
 
 46. Walliswil bei Wangen
 
-20. Kleindietwil
+20. ... [Abrogé le 1. 12. 2010]
 
 47. Walterswil (BE)
 
@@ -434,7 +434,7 @@ Communes de la CRT 2/ Conférence régionale de la Haute-Argovie
 
 48. Wangen an der Aare
 
-22. Leimiswil
+22. ... [Abrogé le 1. 12. 2010]
 
 49. Wangenried
 
@@ -458,8 +458,8 @@ Communes de la CRT 2/ Conférence régionale de la Haute-Argovie
 
 54. Wyssachen
 
-3. Conférence régionale des transports de l’Emmental (CRT 3)/Conférence régionale de l’Emmental
-Communes de la CRT 3/ Conférence régionale de l’Emmental
+3. Conférence régionale des transports de l'Emmental (CRT 3)/Conférence régionale de l'Emmental
+Communes de la CRT 3/ Conférence régionale de l'Emmental
 1. ... [Abrogé le 15. 10. 2008]
 
 33. Lützelflüh
@@ -470,15 +470,15 @@ Communes de la CRT 3/ Conférence régionale de l’Emmental
 
 3. Affoltern im Emmental
 
-35. Mirchel (au plus tard jusqu’au 31.12.2009)
+35. Mirchel (au plus tard jusqu'au 31.12.2009)
 
 4. Alchenstorf
 
 36. Mötschwil
 
-5. Arni (BE) (au plus tard jusqu’au 31.12.2009)
+5. Arni (BE) (au plus tard jusqu'au 31.12.2009)
 
-37. Niederhünigen (au plus tard jusqu’au
+37. Niederhünigen (au plus tard jusqu'au
 31.12.2009)
 
 6. Bätterkinden (au plus tard dès le 1.1.2010)
@@ -486,29 +486,29 @@ Communes de la CRT 3/ Conférence régionale de l’Emmental
 
 38. Niederösch
 
-7. Biglen (au plus tard jusqu’au 31.12.2009)
+7. Biglen (au plus tard jusqu'au 31.12.2009)
 
 39. Oberburg
 
 8. Bleiken bei Oberdiessbach (au plus tard
-jusqu’au 31.12.2009)
+jusqu'au 31.12.2009)
 
-40. Oberdiessbach (au plus tard jusqu’au
+40. Oberdiessbach (au plus tard jusqu'au
 31.12.2009)
 
-9. Bowil (au plus tard jusqu’au 31.12.2009)
+9. Bowil (au plus tard jusqu'au 31.12.2009)
 
-41. Oberhünigen (au plus tard jusqu’au
+41. Oberhünigen (au plus tard jusqu'au
 31.12.2009)
 
-10. Brenzikofen (au plus tard jusqu’au
+10. Brenzikofen (au plus tard jusqu'au
 31.12.2009)
 
 42. Oberösch
 
 11. Burgdorf
 
-43. Oberthal (au plus tard jusqu’au 31.12.2009)
+43. Oberthal (au plus tard jusqu'au 31.12.2009)
 
 12. Dürrenroth (au plus tard dès le 1.1.2010)
 [auparavant: CRT Haute-Argovie]
@@ -523,12 +523,12 @@ jusqu’au 31.12.2009)
 
 46. Rüdtligen-Alchenflüh
 
-15. Freimettigen (au plus tard jusqu’au
+15. Freimettigen (au plus tard jusqu'au
 31.12.2009)
 
 47. Rüegsau
 
-16. Grosshöchstetten (au plus tard jusqu’au
+16. Grosshöchstetten (au plus tard jusqu'au
 31.12.2009)
 
 48. Rumendingen
@@ -537,19 +537,19 @@ jusqu’au 31.12.2009)
 
 49. Rüti bei Lyssach
 
-18. Häutligen (au plus tard jusqu’au 31.12.2009)
+18. Häutligen (au plus tard jusqu'au 31.12.2009)
 
 50. Schangnau
 
 19. Heimiswil
 
-51. Schlosswil (au plus tard jusqu’au 31.12.2009)
+51. Schlosswil (au plus tard jusqu'au 31.12.2009)
 
 20. Hellsau
 
 52. Signau
 
-21. Herbligen (au plus tard jusqu’au 31.12.2009)
+21. Herbligen (au plus tard jusqu'au 31.12.2009)
 
 53. Sumiswald
 
@@ -571,10 +571,10 @@ jusqu’au 31.12.2009)
 
 57. Utzenstorf
 
-26. Konolfingen (au plus tard jusqu’au
+26. Konolfingen (au plus tard jusqu'au
 31.12.2009)
 
-58. Walkringen (au plus tard jusqu’au 31.12.2009)
+58. Walkringen (au plus tard jusqu'au 31.12.2009)
 
 27. Koppigen
 
@@ -585,19 +585,19 @@ jusqu’au 31.12.2009)
 
 60. Willadingen
 
-29. Landiswil (au plus tard jusqu’au 31.12.2009)
+29. Landiswil (au plus tard jusqu'au 31.12.2009)
 
 61. Wynigen
 
 30. Langnau im Emmental
 
-62. Zäziwil (au plus tard jusqu’au 31.12.2009)
+62. Zäziwil (au plus tard jusqu'au 31.12.2009)
 
 31. Lauperswil
 
 63. Zielebach
 
-32. Linden (au plus tard jusqu’au 31.12.2009)
+32. Linden (au plus tard jusqu'au 31.12.2009)
 4. Conférence régionale des transports de Berne-Mittelland (CRT 4)/Conférence régionale de
 Berne-Mittelland
 Communes de la CRT 4/ Conférence régionale de Berne-Mittelland
@@ -606,7 +606,7 @@ Communes de la CRT 4/ Conférence régionale de Berne-Mittelland
 55. Linden (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
 
-2. Albligen
+2. ... [Abrogé le 1. 12. 2010]
 
 56. Lohnstorf (au plus tard dès le 1.1.2010)
 [auparavant: CRT Oberland Ouest]
@@ -625,7 +625,7 @@ Communes de la CRT 4/ Conférence régionale de Berne-Mittelland
 59. Mirchel (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
 
-6. Bangerten (au plus tard jusqu’au 31.12.2009)
+6. Bangerten (au plus tard jusqu'au 31.12.2009)
 
 60. Moosseedorf
 
@@ -633,7 +633,7 @@ Communes de la CRT 4/ Conférence régionale de Berne-Mittelland
 
 61. Mühleberg
 
-8. Bätterkinden (au plus tard jusqu’au 31.12.2009) 62. Mühledorf (BE)
+8. Bätterkinden (au plus tard jusqu'au 31.12.2009) 62. Mühledorf (BE)
 9. Belp
 
 63. Mühlethurnen
@@ -714,7 +714,7 @@ le 1.1.2010) [auparavant: CRT Emmental]
 26. Freimettigen (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
 
-80. Rapperswil (BE) (au plus tard jusqu’au
+80. Rapperswil (BE) (au plus tard jusqu'au
 31.12.2009)
 
 27. Gelterfingen
@@ -757,7 +757,8 @@ le 1.1.2010) [auparavant: CRT Emmental]
 89. Schlosswil (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
 
-36. Hindelbank (au plus tard jusqu’au 31.12.2009) 90. Schüpfen (au plus tard jusqu’au 31.12.2009)
+36. Hindelbank (au plus tard jusqu'au 31.12.2009) 90. Schüpfen (au plus tard jusqu'au 31.12.2009)
+90a. Schwarzenburg [Introduit le 1. 12. 2010]
 37. Iffwil
 
 91. Stettlen
@@ -782,7 +783,7 @@ le 1.1.2010) [auparavant: CRT Emmental]
 
 96. Vechigen
 
-43. Kernenried (au plus tard jusqu’au 31.12.2009) 97. Wahlern
+43. Kernenried (au plus tard jusqu'au 31.12.2009) 97. ... [Abrogé le 1. 12. 2010]
 44. Kiesen
 
 98. Wald (BE)
@@ -804,8 +805,8 @@ le 1.1.2010) [auparavant: CRT Emmental]
 
 102. Wileroltigen
 
-49. Kernenried (au plus tard jusqu’au 31.12.2009) 103. Wohlen bei Bern
-50. Krauchthal (au plus tard jusqu’au 31.12.2009) 104. Worb
+49. Kernenried (au plus tard jusqu'au 31.12.2009) 103. Wohlen bei Bern
+50. Krauchthal (au plus tard jusqu'au 31.12.2009) 104. Worb
 51. Kriechenwil
 
 105. Zauggenried
@@ -824,7 +825,7 @@ le 1.1.2010) [auparavant: CRT Emmental]
 
 108. Zuzwil (BE)
 
-5. Conférence régionale des transports de l’Oberland occidental (CRT 5)/Conférence régionale de
+5. Conférence régionale des transports de l'Oberland occidental (CRT 5)/Conférence régionale de
 Thoune- Oberland occidental
 Communes de la CRT 5/ Conférence régionale de Thoune-Oberland occidental
 1. Adelboden
@@ -833,7 +834,7 @@ Communes de la CRT 5/ Conférence régionale de Thoune-Oberland occidental
 
 2. Aeschi bei Spiez
 
-31. Noflen (au plus tard jusqu’au 31.12.2009)
+31. Noflen (au plus tard jusqu'au 31.12.2009)
 
 3. Amsoldingen
 
@@ -939,10 +940,10 @@ Communes de la CRT 5/ Conférence régionale de Thoune-Oberland occidental
 
 57. Zwieselberg
 
-29. Lohnstorf (au plus tard jusqu’au 31.12.2009)
-6. Conférence régionale des transports de l’Oberland oriental (CRT 6)/Conférence régionale de
-l’Oberland oriental
-Communes de la CRT 6/ Conférence régionale de l’Oberland oriental
+29. Lohnstorf (au plus tard jusqu'au 31.12.2009)
+6. Conférence régionale des transports de l'Oberland oriental (CRT 6)/Conférence régionale de
+l'Oberland oriental
+Communes de la CRT 6/ Conférence régionale de l'Oberland oriental
 1. Beatenberg
 
 16. Iseltwald
@@ -1005,8 +1006,12 @@ Appendice
 ROB 07–118; en vigueur dès le 1. 1. 2008
 Modification
 15.10.2008 O
-ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009 et le 1. 1.
 2010
 11.11.2009 O
 ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2010
+1.12.2010 O
+ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
+22.12.2010 O
+ROB 11–6 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
