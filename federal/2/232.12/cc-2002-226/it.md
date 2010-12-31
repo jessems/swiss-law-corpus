@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Legge federale del 5 ottobre 2001 sulla protezione del design (Legge sul design, LDes)"
 short: "LDes"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20080701-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione del design
 232.12
 
 (Legge sul design, LDes)
-del 5 ottobre 2001 (Stato 1° luglio 2008)
+del 5 ottobre 2001 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 122 e 123 della Costituzione federale1;
@@ -200,14 +200,15 @@ indennizzo a partire dal risorgere del diritto di design.
 4
 
 Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 
 3
 
 232.12
-Art. 14
 
 Proprietà industriale
+
+Art. 14
 
 Trasferimento
 
@@ -257,16 +258,16 @@ Esecuzione
 Il diritto di design può essere oggetto di procedure esecutive.
 
 Sezione 4: Rappresentanza
-Art. 18
-1 Chi è parte in una procedura amministrativa o giudiziaria secondo la presente legge
+Art. 185
+Chi è parte in una procedura amministrativa secondo la presente legge e non ha né
+domicilio né sede in Svizzera deve designare un rappresentante residente in Svizzera.
 
-e non ha né sede né domicilio in Svizzera deve designare come rappresentante una
-persona residente in Svizzera.
-2 Sono fatte salve le disposizioni che disciplinano l’esercizio della rappresentanza
-
-processuale a titolo professionale.
+5
 
 4
+
+Nuovo testo giusta il n. II 11 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 232.12
 
@@ -289,7 +290,7 @@ la richiesta di registrazione;
 b.
 
 una raffigurazione del design idonea per la riproduzione; se la raffigurazione
-non soddisfa questa condizione, l’Istituto concede al depositante5 un termine
+non soddisfa questa condizione, l’Istituto concede al depositante6 un termine
 per ovviare a tale mancanza.
 
 2 Entro il termine fissato dall’Istituto, va inoltre pagato l’emolumento previsto per il
@@ -298,7 +299,7 @@ primo periodo di protezione.
 3 Nel caso in cui il design depositato sia bidimensionale (disegno) e sia stato chiesto
 
 il differimento della pubblicazione ai sensi dell’articolo 26, si può inviare un esemplare del design in luogo e vece della raffigurazione. Se è tuttavia previsto che la
-protezione del design debba essere mantenuta dopo la scadenza del differimento6, va
+protezione del design debba essere mantenuta dopo la scadenza del differimento7, va
 preventivamente fatta pervenire all’Istituto una raffigurazione del design idonea per
 la riproduzione.
 4 Contro versamento di un emolumento, il design può essere corredato di una descri-
@@ -308,7 +309,7 @@ Art. 20
 
 Deposito cumulativo
 
-1 I design che, secondo l’Accordo di Locarno dell’8 ottobre 19687 istitutivo di una
+1 I design che, secondo l’Accordo di Locarno dell’8 ottobre 19688 istitutivo di una
 
 classificazione internazionale per i disegni o modelli industriali, appartengono alla
 stessa classe possono essere depositati mediante deposito cumulativo.
@@ -329,9 +330,9 @@ Condizioni ed effetti della priorità
 1 Se un design è stato oggetto di un primo deposito regolare, effettuato o esplicante i
 
 suoi effetti in un altro Stato firmatario della Convenzione d’Unione di Parigi del
-5
 6
 7
+8
 
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
@@ -343,7 +344,7 @@ RS 0.232.121.3
 
 Proprietà industriale
 
-20 marzo 18838 per la protezione della proprietà industriale, il depositante9 o il suo
+20 marzo 18839 per la protezione della proprietà industriale, il depositante10 o il suo
 successore in diritto possono rivendicare la data del primo deposito per depositare lo
 stesso design in Svizzera, a condizione che il deposito in Svizzera avvenga entro sei
 mesi dal primo deposito.
@@ -367,7 +368,7 @@ titolare del diritto.
 
 Sezione 3:
 Registrazione e rinnovo della protezione; comunicazione elettronica
-con le autorità10
+con le autorità11
 Art. 24
 
 Registrazione
@@ -393,16 +394,16 @@ Pubblicazione
 l’ordinanza e una riproduzione del design depositato.
 2 L’Istituto designa l’organo di pubblicazione.
 
-8
 9
 10
+11
 
 6
 
 RS 0.232.01/.04
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 Nuovo testo giusta il n. 5 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore
-dal 1° gen. 2005 (RS 943.03).
+dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
 
 232.12
 
@@ -414,7 +415,7 @@ Differimento della pubblicazione
 
 1 Il
 
-depositante11 può chiedere per scritto che la pubblicazione sia differita di
+depositante12 può chiedere per scritto che la pubblicazione sia differita di
 30 mesi al massimo a contare dalla data di deposito o di priorità.
 
 2 Durante il periodo di differimento, il titolare del diritto può chiedere in ogni
@@ -424,7 +425,7 @@ momento la pubblicazione immediata.
 
 differimento. Il segreto è mantenuto illimitatamente, se il deposito viene ritirato
 prima della scadenza del periodo di differimento.
-Art. 26a12
+Art. 26a13
 
 Comunicazione elettronica con le autorità
 
@@ -464,8 +465,8 @@ Cancellazione della registrazione
 
 L’Istituto cancella del tutto o in parte la registrazione se:
 
-11
 12
+13
 
 a.
 
@@ -480,7 +481,7 @@ c.
 gli emolumenti previsti non vengono pagati;
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 Introdotto dal n. 5 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
-1° gen. 2005 (RS 943.03).
+1° gen. 2005 (RU 2004 5085; FF 2001 5109).
 
 7
 
@@ -503,7 +504,7 @@ Deposito internazionale
 Chi effettua il deposito internazionale di un disegno o modello industriale (design)
 con denominazione Svizzera consegue la protezione garantita dalla presente legge
 come nel caso di deposito in Svizzera. Qualora le disposizioni dell’Accordo dell’Aja
-del 6 novembre 192513 concernente il deposito internazionale dei disegni o modelli
+del 6 novembre 192514 concernente il deposito internazionale dei disegni o modelli
 industriali siano più favorevoli al depositario internazionale di quelle della presente
 legge, esse prevalgono su queste ultime.
 
@@ -511,7 +512,7 @@ Sezione 4: Emolumenti
 Art. 30
 L’ammontare degli emolumenti da pagare secondo la presente legge e la relativa
 ordinanza nonché le modalità di pagamento sono retti dal Regolamento del 28 aprile
-199714 sulle tasse dell’Istituto della proprietà intellettuale (OT-IPI).
+199715 sulle tasse dell’Istituto della proprietà intellettuale (OT-IPI).
 
 Capitolo 3: Protezione giuridica
 Sezione 1:
@@ -519,19 +520,19 @@ Proseguimento della procedura in caso di inosservanza dei termini
 Art. 31
 1 Se non osserva un termine che va rispettato nei confronti dell’Istituto, il depositan-
 
-te o titolare del diritto può chiedere all’Istituto il proseguimento della procedura.15
+te o titolare del diritto può chiedere all’Istituto il proseguimento della procedura.16
 2 La domanda deve essere presentata entro due mesi dal momento in cui si è avuto
-conoscenza dell’inosservanza del termine, ma al massimo entro sei mesi dalla scadenza del termine non osservato. Entro detti termini, il depositante16 o il titolare del
+conoscenza dell’inosservanza del termine, ma al massimo entro sei mesi dalla scadenza del termine non osservato. Entro detti termini, il depositante17 o il titolare del
 diritto deve inoltre aver compiuto integralmente l’atto omesso e pagato l’emolumento per il proseguimento della procedura.
 3 L’accettazione della domanda di proseguimento della procedura da parte dell’Isti-
 
 tuto ripristina la situazione che si sarebbe avuta compiendo l’atto per tempo.
 4 Il proseguimento della procedura è escluso in caso di inosservanza dei termini:
 
-13
 14
 15
 16
+17
 
 8
 
@@ -543,17 +544,17 @@ b.
 
 per rivendicare una priorità.
 
-RS 0.232.121.1/.2
+[CS 11 1000]. Vedi ora l'Acc. del 29 nov. 1960 (RS 0.232.121.2).
 RS 232.148
 Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
 232.12
 
 Legge sul design
 
-Sezione 2:17 …
+Sezione 2:18 …
 Art. 32
 
 Sezione 3: Diritto civile
@@ -601,7 +602,7 @@ obbligare la parte convenuta a indicare la provenienza e l’entità degli ogget
 in suo possesso prodotti illecitamente nonché i destinatari e l’entità delle
 loro ulteriori forniture ad acquirenti commerciali.
 
-2 Sono fatte salve le azioni secondo il Codice delle obbligazioni18 volte al risarcimento del danno, alla riparazione del torto morale, nonché alla consegna dell’utile
+2 Sono fatte salve le azioni secondo il Codice delle obbligazioni19 volte al risarcimento del danno, alla riparazione del torto morale, nonché alla consegna dell’utile
 secondo le disposizioni della gestione d’affari senza mandato.
 3 L’azione
 
@@ -610,11 +611,11 @@ l’iscrizione del design nel registro. Un danno può essere fatto valere con ef
 retroattivo al momento in cui la parte convenuta ha avuto conoscenza del contenuto
 della domanda di registrazione.
 
-17
 18
+19
 
 Abrogata dal n. 22 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 RS 220
 
 9
@@ -623,7 +624,7 @@ RS 220
 
 Proprietà industriale
 
-4 Chi dispone di una licenza esclusiva19 è legittimato in proprio all’azione indipendentemente dal fatto che la licenza sia iscritta nel registro, sempre che il contratto di
+4 Chi dispone di una licenza esclusiva20 è legittimato in proprio all’azione indipendentemente dal fatto che la licenza sia iscritta nel registro, sempre che il contratto di
 licenza non lo escluda espressamente. Tutti i titolari di una licenza possono intervenire in un’azione per contraffazione per far valere il danno da essi subìto.
 
 Art. 36
@@ -633,26 +634,28 @@ Confisca nella procedura civile
 Il giudice può ordinare la confisca e la realizzazione o la distruzione degli oggetti
 prodotti illecitamente o delle installazioni, apparecchi e altri mezzi che servono
 prevalentemente alla loro produzione.
-Art. 37
-
-Giurisdizione cantonale unica
-
-Ciascun Cantone designa per l’intero territorio cantonale un tribunale unico competente per le cause civili.
-Art. 38
+Art. 3721
+Art. 3822
 
 Provvedimenti cautelari
 
-1 Chi rende verosimile l’esistenza o il rischio imminente di una lesione illecita al suo
+Chi chiede al giudice di ordinare provvedimenti cautelari può in particolare esigere
+che il giudice prenda provvedimenti per:
+a.
 
-diritto di design, tale da potergli causare un pregiudizio difficilmente riparabile, può
-chiedere al giudice di ordinare provvedimenti cautelari.
-2 Può in particolare chiedere al giudice di ordinare provvedimenti per assicurare le
+assicurare le prove;
 
-prove, per indagare sull’origine degli oggetti prodotti illecitamente, per il mantenimento dello stato di fatto o per l’esecuzione a titolo cautelativo di pretese di cessazione o di divieto della turbativa.
-3 Sono inoltre applicabili per analogia gli articoli 28c-28f del Codice civile sviz-
+b.
 
-zero20.
-4 L’articolo 35 capoverso 4 è applicabile per analogia.
+accertare la provenienza degli oggetti prodotti illecitamente;
+
+c.
+
+salvaguardare lo stato di fatto; o
+
+d.
+
+attuare a titolo provvisorio le pretese di omissione o di cessazione della turbativa.
 
 Art. 39
 
@@ -660,23 +663,27 @@ Pubblicazione della sentenza
 
 Su domanda della parte vincente, il giudice può ordinare che la sentenza sia pubblicata a spese della parte soccombente. Il giudice fissa le modalità e l’estensione della
 pubblicazione.
-Art. 4021
+Art. 4023
 
 Trasmissione delle sentenze
 
 Le autorità giudiziarie trasmettono all’Istituto, gratuitamente e in copia integrale, le
 sentenze passate in giudicato.
 
-19
 20
 21
+22
+23
 
 10
 
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-RS 210
+Abrogato dal n. II 11 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Nuovo testo giusta il n. II 11 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 
 232.12
 
@@ -704,12 +711,12 @@ oggetti in suo possesso prodotti illecitamente nonché i destinatari e l’entit
 delle loro ulteriori forniture ad acquirenti commerciali,
 
 su querela del titolare del diritto è punito con una pena detentiva sino a un anno o
-con una pena pecuniaria.22
+con una pena pecuniaria.24
 2 Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una
 
 pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è
-cumulata una pena pecuniaria.23
-Art. 41a24
+cumulata una pena pecuniaria.25
+Art. 41a26
 
 Atti esenti da pena
 
@@ -719,7 +726,7 @@ Art. 42
 Infrazioni commesse nell’azienda
 
 Ai dipendenti, mandatari o rappresentanti che commettono infrazioni nell’azienda
-sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 197425 sul diritto
+sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 197427 sul diritto
 penale amministrativo.
 Art. 43
 
@@ -734,17 +741,17 @@ diritto di design, il giudice può fissare un termine adeguato per farle valere 
 procedimento civile.
 3 Durante la sospensione del procedimento è sospesa anche la prescrizione.
 
-22
-23
 24
 25
+26
+27
 
 Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 RS 313.0
 
 11
@@ -768,12 +775,12 @@ Il perseguimento penale compete ai Cantoni.
 Sezione 5: Intervento dell’Amministrazione delle dogane
 Art. 46
 
-Denuncia di merci sospette26
+Denuncia di merci sospette28
 
 1 L’Amministrazione delle dogane è autorizzata ad avvisare il titolare del diritto di
 
 un design depositato, qualora sospetti l’imminente importazione, esportazione o
-transito di oggetti fabbricati illecitamente.27
+transito di oggetti fabbricati illecitamente.29
 2 In tali casi l’Amministrazione delle dogane è autorizzata a trattenere gli oggetti
 
 durante tre giorni feriali affinché il titolare del diritto possa presentare una domanda
@@ -785,28 +792,28 @@ Domanda d’intervento
 1 Il titolare del diritto di un design depositato o il titolare di una licenza legittimato
 
 all’azione che abbia indizi concreti per ritenere imminente l’importazione, l’esportazione o il transito di oggetti fabbricati illecitamente, può chiedere per scritto
-all’Amministrazione delle dogane di negare lo svincolo di tali oggetti.28
+all’Amministrazione delle dogane di negare lo svincolo di tali oggetti.30
 2 La persona che presenta la domanda (richiedente) deve fornire tutte le indicazioni
 
 di cui dispone e che sono necessarie per la decisione dell’Amministrazione delle
 dogane; fornisce tra l’altro una descrizione esatta degli oggetti.
 3 L’Amministrazione delle dogane decide definitivamente in merito alla domanda.
 
-Può riscuotere una tassa29 a copertura delle spese amministrative.
+Può riscuotere una tassa31 a copertura delle spese amministrative.
 
-26
-27
 28
 29
+30
+31
 
 12
 
 Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
 232.12
@@ -821,7 +828,7 @@ Trattenuta degli oggetti
 
 di sospettare che determinati oggetti destinati all’importazione, all’esportazione o al
 transito siano stati fabbricati illecitamente, l’Amministrazione delle dogane lo
-comunica al richiedente, nonché al dichiarante, detentore o proprietario degli oggetti.30
+comunica al richiedente, nonché al dichiarante, detentore o proprietario degli oggetti.32
 2 L’Amministrazione delle dogane trattiene gli oggetti in questione fino dieci giorni
 
 feriali a contare dal momento della comunicazione secondo il capoverso 1, affinché
@@ -830,7 +837,7 @@ il richiedente possa ottenere provvedimenti cautelari.
 
 casi motivati, l’Amministrazione delle dogane può trattenere gli oggetti in
 questione per altri dieci giorni feriali al massimo.
-Art. 48a31
+Art. 48a33
 
 Campioni
 
@@ -843,7 +850,7 @@ a consentirgli di ispezionare gli oggetti ritenuti.
 
 Se rimangono presso il richiedente, i campioni sottostanno alle disposizioni della
 legislazione doganale.
-Art. 48b32
+Art. 48b34
 
 Tutela dei segreti di fabbricazione e d’affari
 
@@ -859,26 +866,26 @@ l’ispezione al fine di tutelare i propri segreti di fabbricazione o d’affari
 3 L’Amministrazione delle dogane può, su richiesta motivata del dichiarante, deten-
 
 tore o proprietario, rifiutare la consegna di campioni.
-Art. 48c33
+Art. 48c35
 
 Domanda di distruzione degli oggetti
 
 1 Insieme con la domanda secondo l’articolo 47 capoverso 1, il richiedente può
 
 chiedere per scritto all’Amministrazione delle dogane di distruggere gli oggetti.
-30
-31
 32
 33
+34
+35
 
 Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 
 13
 
@@ -893,7 +900,7 @@ all’articolo 48 capoverso 1.
 3 La domanda di distruzione degli oggetti non implica un prolungamento dei termini
 
 per chiedere provvedimenti cautelari secondo l’articolo 48 capoversi 2 e 3.
-Art. 48d34
+Art. 48d36
 
 Consenso
 
@@ -903,12 +910,12 @@ proprietario.
 2 Il consenso è considerato dato se il dichiarante, detentore o proprietario non si
 
 oppone espressamente alla distruzione degli oggetti entro i termini di cui all’articolo 48 capoversi 2 e 3.
-Art. 48e35
+Art. 48e37
 
 Mezzi probatori
 
 Prima della distruzione degli oggetti, l’Amministrazione delle dogane preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
-Art. 48f36
+Art. 48f38
 
 Risarcimento
 
@@ -919,7 +926,7 @@ de del danno.
 
 zione della merce, il richiedente non può essere chiamato a rispondere del danno
 nemmeno se successivamente la distruzione si rivela ingiustificata.
-Art. 48g37
+Art. 48g39
 
 Spese
 
@@ -929,27 +936,27 @@ Spese
 decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei
 danni secondo l’articolo 48f capoverso 1.
 
-34
-35
 36
 37
+38
+39
 
 14
 
 Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 Introdotto dal n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
+(RU 2008 2551; FF 2006 1).
 
 232.12
 
 Legge sul design
 
-Art. 4938
+Art. 4940
 
 Dichiarazione di responsabilità e risarcimento
 
@@ -999,13 +1006,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 200239
-38
-39
+Data dell’entrata in vigore: 1° luglio 200241
+40
+41
 
 Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551 2567; FF 2006 1).
-DCF dell’ 8 mar. 2002 (RU 2002 1468)
+(RU 2008 2551; FF 2006 1).
+DCF dell’ 8 mar. 2002.
 
 15
 
@@ -1018,63 +1025,16 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-La legge federale del 30 marzo 190040 sui disegni e modelli industriali è abrogata.
+La legge federale del 30 marzo 190042 sui disegni e modelli industriali è abrogata.
 II
 Le leggi federali qui appresso sono modificate come segue:
+... 43
 
-1. Codice delle obbligazioni 41
-Art. 332
-…
-Art. 332a
-Abrogato
-
-2. Legge federale del 24 marzo 199542 sullo statuto e sui compiti
-dell’Istituto federale della proprietà intellettuale
-Ingresso
-…
-Art. 2 cpv. 1 lett. a
-…
-
-40
-41
 42
+43
 
 16
 
 [CS 2 857; RU 1956 872, 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9,
 1995 1784 5050 all. n. 3]
-RS 220. Le modifiche qui appresso sono inserite nella LF menzionata.
-RS 172.010.31. Le modifiche qui appresso sono inserite nella LF menzionata.
-
-Legge sul design
-
-232.12
-
-3. Legge federale del 28 agosto 199243 sulla protezione dei marchi e
-delle indicazioni di provenienza
-Ingresso
-…
-Art. 38 Abs. 3
-…
-
-4. Legge federale del 25 giugno 195444 sui brevetti d’invenzione
-Ingresso
-…
-Art. 29 cpv. 3
-…
-Art. 61 cpv. 3
-…
-
-43
-44
-
-RS 232.11. Le modifiche qui appresso sono inserite nella LF menzionata.
-RS 232.14. Le modifiche qui appresso sono inserite nella LF menzionata.
-
-17
-
-232.12
-
-18
-
-Proprietà industriale
+Le modifiche possono essere consultate alla RU 2002 1456.
