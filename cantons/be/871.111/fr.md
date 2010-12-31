@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.111"
 title: "Feuerschutz- und Feuerwehrverordnung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/101655/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19786"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ et sur les sapeurs-pompiers (LPFSP) [RSB 871.11], [Teneur du 18. 9. 2002]
 sur proposition de la Direction de l'économie publique,
 arrête:
 I. Champ d'application
-Article premier
+Art. 1
 La présente ordonnance régit les domaines de la protection-incendie, du service de ramonage, des corps
 de sapeurs-pompiers [Teneur du 18. 9. 2002] et de l'adduction d'eau d'extinction.
 II. Protection contre le feu
@@ -276,20 +276,20 @@ Procédure en cas de contestation
 
 d'entente avec le maître ramoneur ou la maître ramoneuse titulaire de l'arrondissement, confier les travaux
 au ou à la titulaire d'un autre arrondissement.
-2 En cas de litige, il appartient au préfet ou à la préfète, après consultation de l’AIB, d’autoriser le
+2 En cas de litige, il appartient au préfet ou à la préfète, après consultation de l'AIB, d'autoriser le
 
 changement. [Teneur du 14. 10. 2009]
 3 Le nouveau maître ramoneur ou la nouvelle maître ramoneuse est tenue
 
 a
 
-de remplir le mandat en en informant simultanément la préfecture compétente et l’AIB, [Teneur
+de remplir le mandat en en informant simultanément la préfecture compétente et l'AIB, [Teneur
 du 14. 10. 2009]
 
 b
 
-de nettoyer les installations de chauffage conformément aux délais de net-toyage prescrits
-jusqu'à révocation du mandat,
+de nettoyer les installations de chauffage conformément aux délais de nettoyage prescrits jusqu'à
+révocation du mandat,
 
 c
 
@@ -465,14 +465,14 @@ Rapport
 Après chaque intervention en cas de sinistre, le commandant ou la commandante établit un rapport à
 l'intention des autorités compétentes.
 Art. 37 [Teneur du 18. 9. 2002]
-Centres de renfort
-Les corps de sapeurs-pompiers voisins et les centres de renfort seront mis sur pied lorsque la lutte contre
+Aide entre voisins [Teneur du 20. 10. 2010]
+Les corps de sapeurs-pompiers voisins [Teneur du 20. 10. 2010] seront mis sur pied lorsque la lutte contre
 les dommages ne peut plus être assurée efficacement par l'organisme de sapeurs-pompiers compétent.
 Art. 38
 Indemnisation
-1 Lorsque des centres de renfort interviennent et que des secours sont portés par des corps de sapeurs-
+1 Lorsque des secours sont portés par des corps de sapeurs-pompiers voisins, le remboursement des
 
-pompiers voisins, le remboursement des frais pourra être exigé pour [Teneur du 18. 9. 2002]
+frais pourra être exigé pour [Teneur du 20. 10. 2010]
 a
 
 l'indemnisation et le ravitaillement des personnes engagées par le corps de sapeurs-pompiers
@@ -550,17 +550,21 @@ l'intérieur des bâtiments. [Introduit le 18. 9. 2002]
 VI. Surveillance et dispositions finales
 Art. 42
 Surveillance
-1 Pour exercer la surveillance des corps de sapeurs-pompiers [Teneur du 18. 9. 2002] et de l'adduction
+1 Pour exercer la surveillance des corps de sapeurs-pompiers et de l'adduction d'eau d'extinction, le préfet
 
-d'eau d'extinction, le préfet ou la préfète s'adjoint des inspecteurs et inspectrices des corps de sapeurspompiers ainsi que des spécialistes en la matière.
-2 Les inspecteurs et inspectrices des corps de sapeurs-pompiers sont nommés par la Direction de
+ou la préfète s'adjoint des inspecteurs et inspectrices d'arrondissements des corps de sapeurs-pompiers
+ainsi que des spécialistes en la matière. [Teneur du 20. 10. 2010]
+2 Les inspecteurs et inspectrices d'arrondissements des corps de sapeurs-pompiers, les spécialistes et
 
-l'économie publique, les spécialistes et les instructeurs et instructrices des corps de sapeurs-pompiers par
-l'AIB. [Teneur du 18. 9. 2002]
-3 L'inspecteur cantonal ou l'inspectrice cantonale des corps de sapeurs-pompiers s'occupe de la
+les instructeurs et instructrices des corps de sapeurs-pompiers sont nommés par l'AIB. [Teneur du 20. 10.
+2010]
+3 La Direction de l'économie publique nomme l'inspecteur cantonal ou l'inspectrice cantonale des corps de
 
-surveillance indirecte exercée par l'AIB sur les corps de sapeurs-pompiers [Teneur du 18. 9. 2002] .
+sapeurs-pompiers sur proposition de l'AIB. [Teneur du 20. 10. 2010]
 
+4 L'inspecteur cantonal ou l'inspectrice cantonale des corps de sapeurs-pompiers s'occupe de la
+
+surveillance indirecte exercée par l'AIB sur les corps de sapeurs-pompiers. [Ancien alinéa 3]
 Art. 43
 Abrogation de textes législatifs
 Les textes législatifs suivants sont abrogés:
@@ -588,7 +592,7 @@ chantiers» (version 26 mars/8 avril 2003)
 1.5 Directive de protection incendie «Systèmes porteurs» (version 26 mars/8 avril 2003)
 1.6 Directive de protection incendie «Distances de sécurité – Compartiments coupe feu» (version 26
 mars/8 avril 2003)
-1.7 Directive de protection incendie «Voies d'évacuation et d’intervention» (version 26 mars/8 avril
+1.7 Directive de protection incendie «Voies d'évacuation et d'intervention» (version 26 mars/8 avril
 2003)
 1.8 Directive de protection incendie «Signalisation des voies d'évacuation – Eclairage de sécurité –
 Alimentation de sécurité» (version 26 mars/8 avril 2003)
@@ -605,10 +609,10 @@ avril 2003)
 1.15 Directive de protection incendie «Installations d'ascenseurs» (version 26 mars/8 avril 2003)
 1.16 Directive de protection incendie «Installations thermiques» (version 26 mars/8 avril 2003)
 1.17 Directive de protection incendie «Installations aérauliques» (version 26 mars/8 avril 2003)
+
 1.18 Directive de protection incendie «Matières dangereuses» (version 26 mars/8 avril 2003)
 1.19 Directive de protection incendie «Liquides inflammables» (version 26 mars/8 avril 2003)
-
-2. Notes explicatives de protection incendie de l’Association des établissements cantonaux d’assurance
+2. Notes explicatives de protection incendie de l'Association des établissements cantonaux d'assurance
 incendie (AEAI)
 101– Cours intérieures couvertes – Edition 2002
 03
@@ -636,13 +640,17 @@ incendie (AEAI)
 03
 113– Peintures intumescentes – Edition 2002
 03
-114– Portes tournantes et coulissantes situées sur les voies de fuite - Edition 1994
+114– Entrepôts des munitions – Edition 1995 [Teneur du 20. 10. 2010]
 03
-115– Entrepôt de munitions – Edition 1995
+115– Evaluation en vue de la détermination de la grandeur des compartiments coupe-feu – Edition
+03 2007 [Teneur du 20. 10. 2010]
+116– Implantation temporaire d'installations de gaz liquéfié – Edition 2008 [Introduit le 20. 10. 2010]
 03
-Toutes les normes, directives et notes explicatives mentionnées dans l’annexe 1 peuvent être obtenues
-auprès de l’Association des établissements cantonaux d’assurance incendie (AEAI), Bundesgasse 20,
-case postale, 3001 Berne (tél. 031 320 22 22; page d’accueil http://www.vkf.ch; courriel info@vkf.ch).
+117– Garantie de l'état de fonctionnement des asservissements incendie (AI) – Edition 2008 [Introduit
+03 le 20. 10. 2010]
+Toutes les normes, directives et notes explicatives mentionnées dans l'annexe 1 peuvent être obtenues
+auprès de l'Association des établissements cantonaux d'assurance incendie (AEAI), Bundesgasse 20,
+case postale, 3001 Berne (tél. 031 320 22 22; page d'accueil http://www.vkf.ch; courriel info@vkf.ch).
 Annexe 2 [Teneur du 8. 8. 2007]
 Notices explicatives de l'Assurance immobilière du canton de Berne (AIB)
 RAM 1
@@ -657,8 +665,8 @@ installations de chauffage, état 01/2007
 RAM 3
 
 Nettoyage des installations de chauffage dans les
-chalets d’alpage et les cabanes de montagne,
-état 01/2007
+chalets d'alpage et les cabanes de montagne, état
+01/2007
 
 NPI 1
 
@@ -666,15 +674,16 @@ Installations de chauffage à gaz, état 01/2007
 
 NPI 2
 
-Equipement d’extinction, état 01/2007
+Equipement d'extinction, état 01/2007
 
 NPI 3
 
-Montage de monte-rampe d’escalier, état 01/2007
+Montage de monte-rampe d'escalier, état 01/2007
 
 NPI 4
 
-Dormir dans la paille, état 01/2007
+Tourisme en milieu rural, édition 2010 [Teneur du
+20. 10. 2010]
 
 NPI 5
 
@@ -683,80 +692,39 @@ Protection de monuments contre les incendies,
 
 NPI 6
 
-Garages et abris d’une surface horizontale
-jusqu’à 150 m2 pour véhicules à moteur, état
-05/2007
+Garages et abris d'une surface horizontale jusqu'à
+150 m2 pour véhicules à moteur, état 05/2007
 
-Toutes les notices explicatives mentionnées dans l’annexe 2 peuvent être obtenues auprès de l’AIB,
-Papiermühlestrasse 130, 3063 Ittigen (tél. 031 925 11 11; page d’accueil http://www.aib.ch; courriel
+Toutes les notices explicatives mentionnées dans l'annexe 2 peuvent être obtenues auprès de l'AIB,
+Papiermühlestrasse 130, 3063 Ittigen (tél. 031 925 11 11; page d'accueil http://www.aib.ch; courriel
 info@gvb.ch).
-Annexe 3 [Teneur du 8. 8. 2007]
+Annexe 3 [Teneur du 20. 10. 2010]
 Recommandations techniques pour la protection incendie d'organisations reconnues
-–
-
-Répertoire de la protection incendie de l’AEAI, édition de l’année civile en cours
-
-–
-
-La protection incendie lors des travaux de soudage, coupage et techniques connexes
+1. Répertoire de la protection incendie de l'AEAI, édition de l'année civile en cours
+2. La protection incendie lors des travaux de soudage, coupage et techniques connexes
 (ISPS/ASS/AEAI), édition 2001
-
-–
-
-Normes pour les installations électriques à basse tension «NIBT» (ASE 1000), édition 2005
-
-–
-
-Norme de protection contre la foudre (SN SEV 4022), édition 2004
-
-–
-
-Directives gaz «G1» pour installations de gaz et montage d’appareils à gaz soumis à une
-pression de service jusqu’à 5 bar pour gaz naturel et mélange air-gaz liquéfié (SSIGE), édition
-2005
-
-–
-
-Directives «G3» pour chaufferies au gaz d’une puissance nominale supérieure à 70 kW et
-pression de service jusqu’à 5 bar (SSIGE), édition 2002
-
-–
-
-Directives «G5» pour les installations de panneaux radiants et d’aérothermes à gaz (SSIGE),
+3. Normes pour les installations électriques à basse tension «NIBT» (SN SEV 1000), édition 2010
+4. Directives gaz «G1» pour installations de gaz et montage d'appareils à gaz soumis à une
+pression de service jusqu'à 5 bar pour gaz naturel et mélange air-gaz liquéfié (SSIGE), édition
+2009
+5. Directives «G3» pour chaufferies au gaz d'une puissance nominale supérieure à 70 kW et
+pression de service jusqu'à 5 bar (SSIGE), édition 2002
+6. Directives «G5» pour les installations de panneaux radiants et d'aérothermes à gaz (SSIGE),
 édition 1997
-
-–
-
-Liste des certifications Gaz (SSIGE), édition de l’année civile en cours
-
-–
-
-Directives pour les installations de citerne (CARBURA), édition 1974, modifications 1992
-
-–
-
-Gaz liquéfiés, 1ère partie – Récipients, stockage, transvasement et remplissage, directive No
-1941 (CFST), édition 2005
-
-–
-
-Gaz liquéfiés, 2ème partie – Utilisation domestique, artisanale et industrielle des gaz liquéfiés,
+7. Liste des certifications Gaz (SSIGE), édition de l'année civile en cours
+8. Directives pour les installations de citerne (CARBURA), édition 1974, modifications 1992
+9. Gaz liquéfiés, 1re partie – Récipients, stockage, transvasement et remplissage, directive No 1941
+(CFST), édition 2005
+10. Gaz liquéfiés, 2e partie – Utilisation domestique, artisanale et industrielle des gaz liquéfiés,
 directive No 1942 (CFST), édition 2003
-
-–
-
-Liquides inflammables – Entreposage et manipulation, directive No 1825 (CFST), édition 2005
-
-–
-
-Prévention des explosions – principes, prescriptions minimales, zones; notice No 2153 (SUVA),
+11. Liquides inflammables – Entreposage et manipulation, directive No 1825 (CFST), édition 2005
+12. Prévention des explosions – principes, prescriptions minimales, zones; notice No 2153 (SUVA),
 édition 2005
-
 Liste des abréviations utilisées
 AEAI
 
 Association des établissements cantonaux
-d’assurance incendie, Berne
+d'assurance incendie, Berne
 
 ASS
 
@@ -765,7 +733,7 @@ Bâle
 
 CARBURA
 
-Office central suisse pour l’importation des
+Office central suisse pour l'importation des
 carburants et combustibles liquides, Zurich
 
 CFST
@@ -779,24 +747,23 @@ Institut suisse de promotion de la sécurité, Zurich
 
 SEV
 
-Association pour l’électrotechnique, les
-technologies de l’énergie et de l’information,
+Association pour l'électrotechnique, les
+technologies de l'énergie et de l'information,
 Fehraltorf
 
 SSIGE
 
-Société suisse de l’industrie du gaz et des eaux,
+Société suisse de l'industrie du gaz et des eaux,
 Zurich
 
 SUVA
 
-Caisse nationale suisse d’assurance en cas
-d’accidents, Lucerne
+Caisse nationale suisse d'assurance en cas
+d'accidents, Lucerne
 
 Appendice
 11.5.1994 O
 ROB 94–49; en vigueur dès le 1. 1. 1995
-
 Modifications
 18.10.1995 O
 ROB 95–88 (art. 15); O sur l'organisation et les tâches de la Direction de la police et des affaires militaires;
@@ -818,5 +785,7 @@ ROB 04–78; en vigueur dès le 1. 1. 2005
 8.8.2007 O
 ROB 07–81; en vigueur dès le 1. 11. 2007
 14.10.2009 O
-ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
 en vigueur dès le 1. 1. 2010
+20.10.2010 O
+ROB 10–83; en vigueur dès le 1. 1. 2011
