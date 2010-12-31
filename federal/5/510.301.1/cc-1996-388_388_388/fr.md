@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordonnance du DDPS du 12 décembre 1995 sur l'administration de l'armée (OAA-DDPS)"
 short: "OAA-DDPS"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’administration de l’armée
 510.301.1
 
 (OAA–DDPS)
-du 12 décembre 1995 (Etat le 1er janvier 2010)
+du 12 décembre 1995 (Etat le 1er janvier 2011)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -324,7 +324,7 @@ pour la surveillance, pendant le tir, d’installations électriques de
 cibles-navette ou de cibles-duel ou encore de cibles à
 marquage électronique, par heure:
 
-c.
+c.20
 
 50.—
 
@@ -340,32 +340,33 @@ par coup:
 par coup:
 – installations à marquage électronique, par coup:
 
-–.12
-–.20
+–.17
 –.25
+–.30
 
 2 Le marquage et la sécurité sont du ressort de la troupe.
-
-Section 420
-
-…
-
-Art. 13
 
 19
 20
 
 Nouvelle teneur selon le ch. I de l’O du DDPS du 21 oct. 1997, en vigueur depuis le
 1er janv. 1998 (RO 1997 2623).
-Abrogée par le ch. I de l’O du DDPS du 8 déc. 1998 (RO 1999 882).
+Nouvelle teneur selon le ch. I de l'O du DDPS du 14 oct. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 4923).
 
 5
 
 510.301.1
 
+Section 421
+
 Organisation et administration
 
-Chapitre 521 …
+…
+
+Art. 13
+
+Chapitre 522 …
 Art. 14
 
 Chapitre 6
@@ -380,7 +381,7 @@ Indemnité pour inconvénients
 1 Lorsque du personnel des troupes sanitaires est en service dans des hôpitaux civils,
 
 l’indemnité pour inconvénients, par homme et par jour, est de:
-a.22 2 francs s’il s’agit d’un engagement technique, à l’occasion d’un service
+a.23 2 francs s’il s’agit d’un engagement technique, à l’occasion d’un service
 dans un corps de troupe, ordonné ou autorisé par l’Etat-major de conduite de
 l’armée;
 b.
@@ -392,7 +393,7 @@ b.
 
 le nettoyage des locaux de travail, le prêt, le blanchissage et la remise en état du
 linge d’hôpital, les autres frais accessoires, ainsi que, en général, l’assurance-responsabilité civile.
-Art. 1623
+Art. 1624
 
 Contribution des hôtes
 (art. 128 OAA)
@@ -400,28 +401,14 @@ Contribution des hôtes
 La Confédération demande une contribution de 18 francs par personne et par jour
 pour la subsistance et le logement dans les camps de l’armée pour handicapés.
 
-Chapitre 7
-Section 1
-
-Animaux de l’armée
-Chevaux et mulets
-
-Art. 17
-
-Litière
-(art. 42, al. 2, AFAA)
-
-1 La litière est de 4 kg par jour et par cheval ou mulet et de 1 kg par tête de bétail de
-
-boucherie.
-2 Le jour du licenciement ou de l’abattage ne donne pas droit à la litière.
-
 21
 22
 23
+24
 
 6
 
+Abrogée par le ch. I de l’O du DDPS du 8 déc. 1998 (RO 1999 882).
 Abrogé par le ch. I de l’O du DDPS du 21 nov. 2002 (RO 2002 4203).
 Nouvelle teneur selon le ch. I de l’O du DDPS du 28 oct. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4059).
@@ -430,9 +417,23 @@ le 1er janv. 2002 (RO 2001 2708).
 
 Administration de l’armée – O du DDPS
 
-Art. 18
+Chapitre 7
+Section 1
+Art. 17
 
 510.301.1
+
+Animaux de l’armée
+Chevaux et mulets
+Litière
+(art. 42, al. 2, AFAA)
+
+1 La litière est de 4 kg par jour et par cheval ou mulet et de 1 kg par tête de bétail de
+
+boucherie.
+2 Le jour du licenciement ou de l’abattage ne donne pas droit à la litière.
+
+Art. 18
 
 Mise en compte
 (42, al. 2, AFAA)
@@ -471,29 +472,23 @@ L’indemnité annuelle allouée au conducteur de chien par le Groupe de la logi
 de l’Etat-major général, pour les activités hors du service avec un chien militaire, est
 de 200 francs.
 
-Chapitre 8
-
-Véhicules
-
-Art. 2324
-
-Indemnité kilométrique
-(art. 146 OAA)
-
-L’indemnité kilométrique pour l’usage de véhicules privés pour les besoins du
-service est de:
-
-24
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 30 oct. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5557).
-
 7
 
 510.301.1
 
 Organisation et administration
 
+Chapitre 8
+
+Véhicules
+
+Art. 2325
+
+Indemnité kilométrique
+(art. 146 OAA)
+
+L’indemnité kilométrique pour l’usage de véhicules privés pour les besoins du
+service est de:
 a.
 
 70 centimes pour les voitures;
@@ -564,7 +559,7 @@ Fr.
 2 La troupe n’indemnise pas l’utilisation des installations de graissage à haute pres-
 
 sion ni des installations de jets de vapeur.
-Art. 2525
+Art. 2526
 
 Chapitre 9
 
@@ -574,15 +569,8 @@ Art. 26
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS26 du 15 août 198627 sur l’administration de l’armée est
+L’ordonnance du DDPS27 du 15 août 198628 sur l’administration de l’armée est
 abrogée.
-Art. 26a28
-
-Disposition transitoire de la modification du 4 juin 2007
-
-Les militaires qui accomplissent les services d’instruction de base pour cadres
-conformément à l’ancien modèle d’instruction, reçoivent les suppléments de solde
-selon l’ancien droit.
 
 25
 26
@@ -591,20 +579,32 @@ selon l’ancien droit.
 
 8
 
+Nouvelle teneur selon le ch. I de l’O du DDPS du 30 oct. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5557).
 Abrogé par le ch. I de l’O du DDPS du 22 nov. 2000 (RO 2000 2798).
 Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié).
 [RO 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
-Introduit par le ch. I de l’O du DDPS du 4 juin 2007 (RO 2007 2825).
 
 Administration de l’armée – O du DDPS
 
-Art. 27
+Art. 26a29
 
 510.301.1
+
+Disposition transitoire de la modification du 4 juin 2007
+
+Les militaires qui accomplissent les services d’instruction de base pour cadres
+conformément à l’ancien modèle d’instruction, reçoivent les suppléments de solde
+selon l’ancien droit.
+Art. 27
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
+
+29
+
+Introduit par le ch. I de l’O du DDPS du 4 juin 2007 (RO 2007 2825).
 
 9
 
