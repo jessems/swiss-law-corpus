@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "170.31"
 title: "Loi d’incompatibilité"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/47906/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/47907/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9025"
 format: "pdf"
 ---
@@ -72,32 +72,18 @@ Députés et
 suppléants
 
 Art. 6 Ne peuvent être ni député, ni suppléant au Parlement :
-1.
-a)
-b)
-
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-
-les magistrats et les juges désignés ci-après :
-les ministres;
-les magistrats de l’ordre judiciaire et les autres juges au sens de l’article
-6 de la loi d’organisation judiciaire (LOJ)4), lorsqu’ils sont élus par le
-Parlement;3)
-…5) ;
-…5) ;
-…5) ;
-…5) ;
-…5) ;
-le président de la Commission cantonale des recours en matière
+1. les magistrats et les juges désignés ci-après :
+a) les ministres;
+b)15) les procureurs et les juges, lorsqu’ils sont élus par le Parlement;
+c) …5);
+d) …5);
+e) …5);
+f) …5);
+g) …5);
+h) le président de la Commission cantonale des recours en matière
 d’impôts;
+i)
 les préposés aux Offices des poursuites et faillites;
-
 2.
 
 les fonctionnaires de l’administration cantonale à l’exception des
@@ -110,20 +96,15 @@ SECTION 2 : Tribunaux
 Tribunaux et
 ministère public
 
-Art. 73) 1 Les ministres et fonctionnaires ne peuvent exercer aucune des
-fonctions définies à l’article 6 de la loi d’organisation judiciaire, ni celle de juge
-extraordinaire. Demeure réservé l’engagement d’un greffier en qualité de juge
-extraordinaire ou de juge suppléant.
+Art. 73)15) 1 Les ministres et les fonctionnaires ne peuvent exercer aucune
+fonction judiciaire. Demeure réservé l’engagement d’un greffier en qualité de
+juge.
 2
 
-Les magistrats du Ministère public ne peuvent exercer les fonctions de juge
-au Tribunal cantonal, au Tribunal de première instance, au Tribunal des
-mineurs, ni celle de juge d’instruction.
-
-2
-
-170.31
-
+Les procureurs et les juges du Tribunal de première instance ne peuvent
+exercer une autre fonction judiciaire au service de l'Etat qu'en qualité de juge
+suppléant à la Cour administrative et à la Cour des assurances du Tribunal
+cantonal.
 SECTION 3 : Parlement fédéral
 Parlementaires
 fédéraux
@@ -132,9 +113,12 @@ Art. 86) Le mandat de parlementaire fédéral est incompatible avec les
 fonctions suivantes :
 député et suppléant au Parlement cantonal;
 magistrats de l’ordre judiciaire (art. 6, al. 1, LOJ)3);
+
+2
+
+170.31
 membre du Gouvernement.
 SECTION 4 : Communes3)
-
 Autorité
 communale
 a) Ministres
@@ -173,12 +157,8 @@ Nouvelle fonction
 
 Art. 12 Si un problème d’incompatibilité surgit lors de la création d’une
 fonction, le Parlement tranche.
-
-3
-
-170.31
-
 CHAPITRE V : Dispositions finales
+
 Modification du
 droit en vigueur
 
@@ -186,6 +166,11 @@ Art. 13 1 La loi du 26 octobre 1978 sur le statut des magistrats et
 fonctionnaires de la République et Canton du Jura7) est modifiée comme suit :
 Article 16, alinéa 2
 …8)
+
+3
+
+170.31
+
 2
 
 La loi du 9 novembre 1978 sur les communes2) est modifiée comme suit :
@@ -200,7 +185,6 @@ La loi du 26 octobre 1978 sur la Banque cantonale du Jura9) est modifiée
 comme suit :
 Article 11, alinéa 2
 …8)
-
 4
 
 Le règlement du Parlement du 26 avril 197910) est modifié comme suit :
@@ -261,6 +245,9 @@ RSJU 161.1
 14)
 Nouvelle teneur selon l'art. 20b, al. 1, de la loi sur la Banque cantonale du Jura, en vigueur
 depuis le 1er septembre 2009
+15)
+Nouvelle teneur selon l'art. 74a, chiffre 1, de la loi d'organisation judiciaire (RSJU 181.1),
+en vigueur depuis le 1er janvier 2011
 2)
 
 5
