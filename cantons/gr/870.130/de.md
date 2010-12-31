@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.130"
 title: "Verordnung über die Erhebung von Gebühren und Kosten von den Motorfahrzeug- und Fahrradhaltern im Kanton Graubünden"
 lang: "de"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/40857/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7853"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ und Fahrzeug
 7) Fassung gemäss RB vom 27. Oktober 1998
 8) Aufgehoben gemäss RB vom 25. Februar 2003
 
-1.01.2008
+1.01.2011
 
 1
 
@@ -122,7 +122,7 @@ s) 7)Berufsmässige Personentransporte
 
 2
 
-1.01.2008
+1.01.2011
 
 Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
 
@@ -212,7 +212,7 @@ f) 7)Verarbeitung der Reparaturbestätigungen
 6) Fassung gemäss RB vom 25. Februar 2003
 7) Fassung gemäss RB vom 25. Februar 2003
 
-1.01.2008
+1.01.2011
 
 3
 
@@ -247,45 +247,46 @@ d) 5)Wiederinverkehrssetzungs- inkl. Lagergebühr
 sowie Wiederaushändigungsgebühr bei hinterlegten
 Sonderbewilligungen
 40.–
-gemäss Verwale) 6)Verfügungen im Administrativmassnahme- und
-tungsrechtspflegeBussenverfahren
-gesetz 7) beziehungsweise Strafprozessordnung 8)
-9)Verlängerung der Hinterlegungsdauer von Kontrollf)
-schildern jeweils
+gemäss Verwale) 6)Verfügungen im Administrativmassnahmevertungsrechtspflefahren
+gegesetz 7)
+8)
+f)
+Verlängerung der Hinterlegungsdauer von Kontrollschildern jeweils
 50.–
-g) 10)Bearbeitung des Prüfungsberichtes 13.20 A aus
+g) 9)Bearbeitung des Prüfungsberichtes 13.20 A aus
 Selbstabnahmen
 20.–
-h) 11)Prüfung des Gesuchs bei erstmaliger Erteilung eines Kollektiv-Fahrzeugausweises (Händlerschild)
+h) 10)Prüfung des Gesuchs bei erstmaliger Erteilung eines Kollektiv-Fahrzeugausweises (Händlerschild)
 und Augenschein
 – für Motorwagen
 320.–
+– übrige
+320.–
+– periodische Kontrollprüfung
+200.–
+
 1) Einfügung gemäss RB vom 26. Juni 2007; tritt am 1. Oktober 2007 in Kraft
 2) Fassung gemäss RB vom 7. Mai 1991
 3) Fassung gemäss RB vom 16. November 2004; tritt am 1. Januar 2005 in Kraft
 4) Fassung gemäss RB vom 23. November 1993
 5) Fassung gemäss RB vom 25. Februar 2003
-6) Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen
+6) Fassung
 
-an das Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar
-2007 in Kraft getreten.
+gemäss Anhang Ziffer 12 RVzEGzStPO, KA 2010, S. 4818; am 1.
+Januar 2011 in Kraft getreten
 7) BR 370.100
-8) BR 350.000
+8) Fassung gemäss RB vom 25. Februar 2003
 9) Fassung gemäss RB vom 25. Februar 2003
 10) Fassung gemäss RB vom 25. Februar 2003
-11) Fassung gemäss RB vom 25. Februar 2003
 
 4
 
-1.01.2008
+1.01.2011
 
 870.130
 
 Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
-– übrige
-– periodische Kontrollprüfung
 1)Bearbeitungsgebühr bei Erteilung eines weiteren
-i)
 Kollektiv-Fahrzeugausweises
 2)Bearbeitung Code 178
 j)
@@ -309,8 +310,8 @@ v) 11)Für besondere Amtshandlungen, die noch nicht beschrieben wurden, z. B. Au
 w) 12)Dringlichkeitszuschlag für Amtshandlungen
 ausserhalb der üblichen Bearbeitungsfristen
 
-320.–
-200.–
+i)
+
 100.–
 50.–
 240.–
@@ -338,7 +339,7 @@ Kraft
 11) Fassung gemäss RB vom 25. Februar 2003
 12) Einfügung gemäss RB vom 25. Februar 2003
 
-1.01.2008
+1.01.2011
 
 5
 
@@ -399,7 +400,7 @@ b) Bei Überschreitung der zugelassenen Achslasten erhöht sich die Zuschlagsgeb
 
 6
 
-1.01.2008
+1.01.2011
 
 870.130
 
@@ -459,7 +460,7 @@ Kosten durch das kant. Tiefbauamt verrechnet.
 5) Fassung gemäss RB vom 28. Juni 2005; tritt am 1. Januar 2006 in Kraft
 6) Aufgehoben gemäss RB vom 25. Februar 2003
 
-1.01.2008
+1.01.2011
 
 7
 
@@ -526,7 +527,7 @@ für 48 Stunden
 
 8
 
-1.01.2008
+1.01.2011
 
 Gebühren und Kosten von Motorfahrzeug- und Fahrradhaltern
 
@@ -559,6 +560,6 @@ Diese Verordnung tritt am 1. Januar 1978 in Kraft. Die Teilrevision vom
 
 1. Januar 1994, ausgenommen Art. 5 Ziffer 2 und jene vom 25. Februar 2003
 am 1. April 2003.
-1.01.2008
+1.01.2011
 
 9
