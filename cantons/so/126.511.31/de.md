@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/79610/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/79611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-RRB vom 23. September 2002 (Stand 1. September 2010)
+RRB vom 23. September 2002 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt § 451 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 1992 )
@@ -324,9 +324,9 @@ Ziffer 4 lautet neu:
 Die Entschädigung der Mitglieder der Prüfungskommission richtet sich
 nach der Verordnung über die Sitzungsgelder und die Sitzungspau7
 schalen vom 23. September 2002 ).
-e) Verordnung über die Koordinationskommission Bildung vom 4.
+e) Verordnung über die Koordinationskommission Bildung vom
 8
-Juli 2000 )
+4. Juli 2000 )
 § 8 lautet neu:
 § 8. Entschädigung
 Die Entschädigung der Mitglieder richtet sich nach der Verordnung
@@ -385,7 +385,7 @@ Brandverhütung, Feuerwehr und Elementarschadenhilfe vom
 Die Entschädigung der Mitglieder der Verwaltungskommission richtet
 sich nach der Verordnung über die Sitzungsgelder und die Sitzungs4
 pauschalen vom 23. September 2002 ).
-§ 2 Buchstabe g) lautet neu:
+§ 2 Buchstabe g lautet neu:
 Aufstellung aller für die Geschäftsführung notwendigen Reglemente,
 wie Prämientarif, Kaminfegertarif, Reglement über die Entschädigung
 der Feuerschauer;
@@ -443,7 +443,7 @@ Die Entschädigung der Expertinnen und Experten für die Teilnahme an
 Sitzungen der Prüfungskommission nach § 3 richtet sich nach der Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom
 2
 23. September 2002 ).
-§ 5 Absatz 1 Buchstabe b) ist aufgehoben.
+§ 5 Absatz 1 Buchstabe b wird aufgehoben.
 3
 
 j) Verordnung über die Jägerprüfung vom 24. April 1989 )
@@ -546,7 +546,6 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft. ) Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 5. Dezember 2002 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 13. Dezember 2002.
-
 ________________
 1
 
@@ -581,7 +580,8 @@ am 1. Januar 2006, jene betreffend 'Finanzausgleich' und 'Finanzausgleichskommis
 - 22. April 2008 am 1. Juli 2008;
 - 27. Januar 2009 am 1. April 2009;
 - 8. März 2010 am 1. Juli 2010;
-- 20. April 2010 am 1. September 2010.
+- 20. April 2010 am 1. September 2010;
+- 28. September 2010 am 1. Januar 2011.
 
 126.511.31
 Anhang 1
@@ -614,82 +614,67 @@ Kategorie 4: 140 Franken pro Sitzung:
 ... )
 9
 ... )
-Anwaltskammer
-Juristische Prüfungskommission
-Kategorie 5: 160 Franken pro Sitzung:
 10
 ... )
 11
 ... )
-12
-... )
-13
-... )
+
 ________________
 1
 
 )
 
-2
-
-)
-)
-)
-5
-)
-6
-)
-7
-)
-8
-)
-9
-)
-10
-)
-11
-)
-12
-)
-13
-)
-3
-4
-
 'Prüfungskommission für Verwaltungsbeamte der Amtsgerichte' aufgehoben
 am 22. April 2008 JPV.
-'Kantonale Einbürgerungskommission' aufgehoben am 21. Oktober 2003.
-Arbeitsgerichte aufgehoben am 27. Januar 2009.
-Jugendgericht aufgehoben am 27. Januar 2009.
-Amtsgerichte aufgehoben am 27. Januar 2009.
-'Finanzausgleichsrekurskommission' aufgehoben am 12. Juli 2005.
-Schätzungskommission des Kantons Solothurn aufgehoben am 27. Januar 2009.
-'Rekursschätzungskommission SGV' aufgehoben am 12. Juli 2005.
-'Landwirtschaftliche Rekurskommission' aufgehoben am 12. Juli 2005.
-Kantonales Steuergericht aufgehoben am 27. Januar 2009.
-'Kantonales Kassationsgericht' aufgehoben am 12. Juli 2005.
-Kantonales Versicherungsgericht; Suppleanten aufgehoben am 27. Januar 2009.
-'Kriminalgericht; Laienrichter und Suppleanten' aufgehoben am 12. Juli 2005.
+) 'Kantonale Einbürgerungskommission' aufgehoben am 21. Oktober 2003.
+3
+) 'Arbeitsgerichte' aufgehoben am 27. Januar 2009.
+4
+) 'Jugendgericht' aufgehoben am 27. Januar 2009.
+5
+) 'Amtsgerichte' aufgehoben am 27. Januar 2009.
+6
+) 'Finanzausgleichsrekurskommission' aufgehoben am 12. Juli 2005.
+7
+) 'Schätzungskommission des Kantons Solothurn' aufgehoben am 27. Januar
+2009.
+8
+) 'Rekursschätzungskommission SGV' aufgehoben am 12. Juli 2005.
+9
+) 'Landwirtschaftliche Rekurskommission' aufgehoben am 12. Juli 2005.
+10
+) 'Anwaltskammer' aufgehoben am 28. September 2010.
+11
+) 'Juristische Prüfungskommission' aufgehoben am 28. September 2010.
+2
 
 9
 
 126.511.31
+Kategorie 5: 160 Franken pro Sitzung:
 1
-
 ... )
 2
 ... )
 3
 ... )
+4
+... )
+5
+... )
+6
+... )
+7
+... )
 
 Departement für Bildung und Kultur
 Kategorie 2: 100 Franken pro Sitzung:
-4
+8
 ... )
 Maturitätskommissionen (inkl. Maturitätsprüfungsexperten oder –experteninnen,
 wenn sie an einer Sitzung der Maturitätsprüfungskommission teilnehmen müssen)
 Prüfungskommissionen
-5
+9
 Schulkommission des Bildungszentrums für Gesundheitsberufe )
 Kategorie 4: 140 Franken pro Sitzung:
 Beschwerdekommission in Sachen der Berufsbildung
@@ -699,13 +684,9 @@ Schulrat der Pädagogischen Fachhochschule
 Finanzdepartement
 Kategorie 2: 100 Franken pro Sitzung:
 Prüfungskommission für Verwaltungsbeamte der Amtschreibereien
-6
+10
 
 ... )
-Kategorie 5: 160 Franken pro Sitzung:
-Verwaltungskommission der PKS
-Anlageausschuss PKS
-Liegenschaftenausschuss PKS
 
 ________________
 1
@@ -713,33 +694,41 @@ ________________
 )
 )
 )
+4
+)
+5
+)
+6
+)
+7
+)
 
+'Kantonales Steuergericht' aufgehoben am 27. Januar 2009.
+'Kantonales Kassationsgericht' aufgehoben am 12. Juli 2005.
+Kantonales Versicherungsgericht; Suppleanten aufgehoben am 27. Januar 2009.
+Kriminalgericht; Laienrichter und Suppleanten' aufgehoben am 12. Juli 2005.
+Obergericht, Suppleanten aufgehoben am 27. Januar 2009.
+Kantonales Verwaltungsgericht; Suppleanten aufgehoben am 27. Januar 2009.
+'Schiedsgericht in der Kranken und Unfallversicherung' aufgehoben am
+27. Januar 2009.
+8
+) 'Koordinationskommission Bildung (inkl. deren Ausschüsse)' aufgehoben am
+12. Juli 2005.
+9
+) Eingefügt am 12. Juli 2005.
+10
+) Kategorie 3 aufgehoben am 12. Juli 2005.
 2
 3
 
-4
-
-)
-
-5
-
-)
-)
-
-6
-
 10
 
-Obergericht, Suppleanten aufgehoben am 27. Januar 2009.
-Kantonales Verwaltungsgericht; Suppleanten aufgehoben am 27. Januar 2009.
-Schiedsgericht in der Kranken und Unfallversicherung aufgehoben am
-27. Januar 2009.
-'Koordinationskommission Bildung (inkl. deren Ausschüsse)' aufgehoben am
-12. Juli 2005.
-Eingefügt am 12. Juli 2005.
-Kategorie 3 aufgehoben am 12. Juli 2005.
-
 126.511.31
+Kategorie 5: 160 Franken pro Sitzung:
+Verwaltungskommission der PKS
+Anlageausschuss PKS
+Liegenschaftenausschuss PKS
+
 Departement des Innern
 Kategorie 2: 100 Franken pro Sitzung:
 Aufsichtskommission für den Straf- und Massnahmenvollzug des Kantons
@@ -776,10 +765,6 @@ Kategorie 3: 120 Franken pro Sitzung:
 Begleitkommission Mehrjahresprogramm Landwirtschaft
 6
 Finanzausgleichskommission )
-Kategorie 4: 140 Franken pro Sitzung:
-Kommission für Investitionshilfen in der Landwirtschaft
-Kommission der Kantonalen Arbeitsmarktpolitik
-Kantonales Einigungsamt
 ________________
 1
 
@@ -796,7 +781,7 @@ ________________
 3
 
 Stiftungsräte der 4 Spitäler aufgehoben am 12. Juli 2005.
-Ethikkommission aufgehoben am 12. Juli 2005.
+'Ethikkommission' aufgehoben am 12. Juli 2005.
 'Kantonale Einbürgergungskommission' aufgehoben am 12. Juli 2005.
 Zeile 5 angefügt am 12. Juli 2005.
 Zeile 1 aufgehoben am 20. April 2010.
@@ -805,14 +790,25 @@ Zeile 3 angefügt am 12. Juli 2005.
 11
 
 126.511.31
+Kategorie 4: 140 Franken pro Sitzung:
+Kommission für Investitionshilfen in der Landwirtschaft
+Kommission der Kantonalen Arbeitsmarktpolitik
+Kantonales Einigungsamt
 Wirtschaftsrat
 Kategorie 5: 160 Franken pro Sitzung:
 Verwaltungskommission SGV
 Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der Invalidenversi1
 cherungs-Stelle des Kantons Solothurn )
 
-Gerichte )
+Staatskanzlei )
 2
+
+Kategorie 4: 140 Franken
+Anwaltskammer
+Juristische Prüfungskommission
+
+Gerichte )
+3
 
 Kategorie 3: 120 Franken pro Sitzung
 Arbeitsgerichte
@@ -832,13 +828,16 @@ ________________
 
 )
 )
+)
 
 2
+3
 
 12
 
 Zeile 2 angefügt am 20. April 2010.
-Abschnitt Gerichte angefügt am 27. Januar 2009.
+Abschnitt 'Staatskanzlei' angefügt am 28. September 2010.
+Abschnitt 'Gerichte' angefügt am 27. Januar 2009.
 
 126.511.31
 Anhang 2
@@ -863,38 +862,30 @@ Bau- und Justizdepartement
 ... )
 8
 ... )
-Anwaltskammer
-Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen,
-jährlich
-Mitglieder und Ersatzmitglieder: für das Aktenstudium, pro Sitzung,
-unabhängig von der Dauer und der Anzahl Fälle sowie für Zirkulationsbeschlüsse
-Mitglieder und Ersatzmitglieder: für die Übernahme eines Normalreferates, vom Präsident oder von der Präsidentin zugesprochen; pro
-Referat
-Mitglieder und Ersatzmitglieder: für die Übernahme eines besonders
-aufwändigen Referates; vom Präsident oder von der Präsidentin
-zugesprochen; pro Referat
-Juristische Prüfungskommission
-Mitglieder oder Ersatzmitglieder: für das Stellen einer schriftlichen
-Aufgabe; pro Aufgabe
-Referent oder Referentin: für die Korrektur der Lösung einer schriftlichen Aufgabe, pro Aufgabenlösung
-Andere Mitglieder: für die Korrektur der Lösung einer schriftlichen
-Aufgabe, pro Aufgabenlösung
-Mitglieder oder Ersatzmitglieder: für die Vorbereitung der mündlichen Prüfung, pro Prüfungstag
-
+9
+... )
+10
+... )
+11
+... )
 Franken
-1'500
+Flurnamenkommission
+Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Pauschale pro Halbtag
 
-130
+100
 
-350
+12
 
-bis 700
+... )
 
+Departement für Bildung und Kultur
+Kaufmännische und gewerblich-industrielle Lehrabschlussprü13
+fungen )
+Experten oder Expertinnen: pro Stunde,
+im Maximum pro Tag
+
+30
 250
-70
-40
-Franken
-105
 
 ________________
 1
@@ -915,45 +906,45 @@ ________________
 2
 3
 
-Abschnitt Obergericht aufgehoben am 27. Januar 2009.
-Abschnitt Versicherungsgericht aufgehoben am 27. Januar 2009.
-Abschnitt Amtsgericht aufgehoben am 27. Januar 2009.
-Abschnitt Arbeitsgericht aufgehoben am 27. Januar 2009.
-Abschnitt Jugendgericht aufgehoben am 27. Januar 2009.
-Abschnitt Steuergericht aufgehoben am 27. Januar 2009.
-Abschnitt Kantonale Schätzungskommission aufgehoben am 27. Januar 2009.
-Abschnitt Schiedsgericht in der Kranken- und Unfallversicherung aufgehoben
+9
+
+)
+)
+
+10
+
+11
+
+)
+
+12
+
+)
+)
+
+13
+
+Abschnitt ’Obergericht’ aufgehoben am 27. Januar 2009.
+Abschnitt ’Versicherungsgericht’ aufgehoben am 27. Januar 2009.
+Abschnitt ’Amtsgericht’ aufgehoben am 27. Januar 2009.
+Abschnitt ’Arbeitsgericht’ aufgehoben am 27. Januar 2009.
+Abschnitt ’Jugendgericht’ aufgehoben am 27. Januar 2009.
+Abschnitt ’Steuergericht’ aufgehoben am 27. Januar 2009.
+Abschnitt ’Kantonale Schätzungskommission' aufgehoben am 27. Januar 2009.
+Abschnitt 'Schiedsgericht in der Kranken- und Unfallversicherung' aufgehoben
 am 27. Januar 2009.
+Abschnitt 'Anwaltskammer' aufgehoben am 28. September 2010.
+Abschnitt 'Juristische Prüfungskommission' aufgehoben am 28. September
+2010.
+Abschnitt 'Prüfungskommission für Verwaltungsbeamte der Amtsgerichte'
+aufgehoben am 22. April 2008 JPV.
+Abschnitt 'Einbürgerungskommission' aufgehoben am 21. Oktober 2003.
+Fassung vom 30. August 2005.
 
 13
 
 126.511.31
-Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerden gegen Entscheide der Kommission; pro Stun1
-de )
-
-180
-
-2
-
-... )
-Flurnamenkommission
-Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Pauschale pro Halbtag
-
-100
-
-3
-
-... )
-
-Departement für Bildung und Kultur
-Kaufmännische und gewerblich-industrielle Lehrabschlussprü4
-fungen )
-Experten oder Expertinnen: pro Stunde,
-im Maximum pro Tag
-
-30
-250
-
+Franken
 Beschwerdekommission in Sachen der Berufsbildung
 Präsident oder Präsidentin: pro Beschwerdefall
 
@@ -975,32 +966,8 @@ Schulrat der Pädagogischen Fachhochschule
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 pauschal jährlich
 
-________________
-1
-
-)
-)
-
-2
-
-3
-
-)
-)
-
-4
-
-14
-
-Angefügt am 27. Januar 2009.
-Abschnitt 'Prüfungskommission für Verwaltungsbeamte der Amtsgerichte'
-aufgehoben am 22. April 2008 JPV.
-Abschnitt 'Einbürgerungskommission' aufgehoben am 21. Oktober 2003.
-Fassung vom 30. August 2005.
-
 10‘000
 
-126.511.31
 Finanzdepartement
 Pensionskasse
 Präsident oder Präsidentin der Verwaltungskommission: jährlich
@@ -1016,7 +983,6 @@ Prüfungskommission für Verwaltungsbeamte der Amtschreibereien:
 Mitglieder: für das Stellen und die Korrektur einer schriftlichen Arbeit
 Mitglieder: für die Vorbereitung der mündlichen Prüfung
 
-Franken
 1‘500
 11'500
 6'500
@@ -1040,6 +1006,10 @@ Mitglieder: für das Aktenstudium, pro Sitzung
 
 200
 
+14
+
+126.511.31
+Franken
 Schlichtungsstelle nach dem Gleichstellungsgesetz für Arbeitsverhältnisse nach dem Obligationenrecht
 Mitglieder: für das Aktenstudium, pro Sitzung
 
@@ -1062,29 +1032,18 @@ Mitglieder: für das Aktenstudium, pro Jahr
 5'000
 3'000
 
-________________
-1
-
-)
-
-Abschnitt Einbürgerungskommission aufgehoben am 12. Juli 2005.
-
-15
-
-126.511.31
 Nebenamtliche Schätzer oder Schätzerinnen der Schätzungskommission der Solothurnischen Gebäudeversicherung
 pro Halbtag
 
-Franken
 155
 
-1
+2
 
 Fachkommission Bürgerrecht )
 Mitglieder: für Zirkularbeschlüsse pro Sendung
 Verwaltungsrat der Ausgleichskasse des Kantons
 Solothurn und der Invalidenversicherungs-Stelle
-2
+3
 des Kantons Solothurn )
 Präsident oder Präsidentin: für das Aktenstudium,
 pro Jahr (zahlbar an die Staatskasse)
@@ -1094,6 +1053,63 @@ Mitglieder: für das Aktenstudium, pro Jahr
 
 5'000
 3‘000
+
+4
+
+Staatskanzlei )
+Anwaltskammer
+Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen,
+jährlich
+Mitglieder und Ersatzmitglieder: für das Aktenstudium, pro Sitzung,
+unabhängig von der Dauer und der Anzahl Fälle sowie für Zirkulationsbeschlüsse
+
+1'500
+
+130
+
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+Abschnitt 'Einbürgerungskommission' aufgehoben am 12. Juli 2005.
+Abschnitt angefügt am 12. Juli 2005.
+Abschnitt angefügt am 20. April 2010.
+Abschnitt 'Staatskanzlei' eingefügt am 28. September 2010.
+
+15
+
+126.511.31
+Franken
+Mitglieder und Ersatzmitglieder: für die Übernahme eines Normalreferates, vom Präsident oder von der Präsidentin zugesprochen; pro
+Referat
+Mitglieder und Ersatzmitglieder: für die Übernahme eines besonders
+aufwändigen Referates; vom Präsident oder von der Präsidentin
+zugesprochen; pro Referat
+Juristische Prüfungskommission
+Mitglieder oder Ersatzmitglieder: für das Stellen einer schriftlichen
+Aufgabe; pro Aufgabe
+Referent oder Referentin: für die Korrektur der Lösung einer schriftlichen Aufgabe, pro Aufgabenlösung
+Andere Mitglieder: für die Korrektur der Lösung einer schriftlichen
+Aufgabe, pro Aufgabenlösung
+Mitglieder oder Ersatzmitglieder: für die Vorbereitung der mündlichen Prüfung, pro Prüfungstag
+Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerden gegen Entscheide der Kommission; pro Stunde
+
+350
+
+bis 700
+
+250
+70
+40
+105
+180
 
 Gerichte
 Obergericht / Verwaltungsgericht / Versicherungsgericht
@@ -1110,22 +1126,8 @@ Amtsrichter oder Amtsrichterin und Ersatzrichter oder Ersatzrichterin:
 für das Aktenstudium; pro Sitzung, unabhängig von der Anzahl Fälle
 Sofern das Aktenstudium besonders zeitraubend ist, kann der Amtsgerichtspräsident oder die Amtsgerichtspräsidentin diese Entschädigung angemessen erhöhen
 Für Sitzungen sowie deren Vor- und Nachbereitung, pro Stunde
-Arbeitsgericht
-Arbeitsrichter und Ersatzrichter: für das Aktenstudium; pro Sitzung,
-unabhängig von deren Dauer und der Anzahl Fälle
-
-________________
-1
-
-)
-)
-
-2
 
 16
-
-Abschnitt angefügt am 12. Juli 2005.
-Abschnitt angefügt am 20. April 2010.
 
 130
 
@@ -1136,12 +1138,20 @@ bis 700
 bis 700
 70
 
+126.511.31
+Franken
+Arbeitsgericht
+Arbeitsrichter und Ersatzrichter: für das Aktenstudium; pro Sitzung,
+unabhängig von deren Dauer und der Anzahl Fälle
+
 150
 
-126.511.31
 Jugendgericht
 Jugendrichter und Ersatzrichter: für das Aktenstudium; pro Sitzung,
 unabhängig von deren Dauer und der Anzahl Fälle
+
+200
+
 Steuergericht
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 jährlich
@@ -1175,23 +1185,17 @@ der an den Sitzungen gefällten Urteile; pro Sitzung
 Selbständigerwerbende als Stellvertretung des Aktuars oder der
 Aktuarin: für die Formulierung der an der Sitzung gefällten Urteile;
 pro Sitzung
-Schiedsgericht in der Kranken- und Unfallversicherung
-Mitglieder: für das Aktenstudium; pro Sitzung, unabhängig
-von deren Dauer und der Anzahl Fälle
-Selbständigerwerbende: pro Sitzung zusätzlich
-
-200
 
 25‘000
 
 1‘000
-Franken
 
 130
 
 450
 
 10‘000
+
 4‘000
 2'000
 300
@@ -1202,7 +1206,16 @@ Franken
 
 345
 
+17
+
+126.511.31
+Franken
+Schiedsgericht in der Kranken- und Unfallversicherung
+Mitglieder: für das Aktenstudium; pro Sitzung, unabhängig
+von deren Dauer und der Anzahl Fälle
+Selbständigerwerbende: pro Sitzung zusätzlich
+
+18
+
 130
 35
-
-17
