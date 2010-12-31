@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/776"
 title: "Ordonnance du 23 novembre 2005 sur les émoluments de vérification et de contrôle en métrologie (Ordonnance sur les émoluments de vérification, OEmV)"
 short: "OEmV"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20060101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ de contrôle en métrologie
 
 941.298.1
 
-(Ordonnance sur les émoluments de vérification)
-du 23 novembre 2005 (Etat le 20 décembre 2005)
+(Ordonnance sur les émoluments de vérification, OEmV1)
+du 23 novembre 2005 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
-vu l’art. 20 de la loi fédérale du 9 juin 1977 sur la métrologie1,
+vu l’art. 20 de la loi fédérale du 9 juin 1977 sur la métrologie2,
 arrête:
 Art. 1
 
@@ -30,7 +30,7 @@ Objet
 
 présente ordonnance règle les émoluments que les services cantonaux de
 métrologie (offices de vérification) et que les laboratoires de vérification habilités en
-vertu de l’ordonnance du 25 juin 1980 sur les laboratoires de vérification2 prélèvent:
+vertu de l’ordonnance du 25 juin 1980 sur les laboratoires de vérification3 prélèvent:
 a.
 
 pour vérifier et pour contrôler les instruments de mesure;
@@ -40,10 +40,9 @@ b.
 lorsque les contrôles révèlent que les dispositions sur les préemballages et
 sur la vente en vrac sont enfreintes.
 
-2 Lorsqu’une vérification est effectuée par l’Office fédéral de métrologie et d’accré-
+2 Lorsqu’une vérification est effectuée par l’Office fédéral de métrologie (METAS),
 
-ditation (office fédéral), les émoluments sont calculés selon l’ordonnance du
-6 novembre 2002 sur les émoluments de l’Office fédéral de métrologie et d’accréditation3.
+les émoluments sont calculés selon l’ordonnance du 5 juillet 2006 sur les émoluments de l’Office fédéral de métrologie4.5
 Art. 2
 
 Régime des émoluments
@@ -64,27 +63,29 @@ c.
 pour l’inspection générale ou le contrôle ultérieur (surveillance du marché)
 des instruments de mesure en cas d’infraction;
 
-d.
-
-en cas d’infraction visée à l’art. 30 de l’ordonnance du 8 juin 1998 sur les
-déclarations4, pour les contrôles préventifs ou le contrôle ultérieur (surveillance du marché) des préemballages ainsi que pour la surveillance de la
-vente en vrac.
-
 RO 2005 5655
 1
-RS 941.20
+Abréviation introduite par le ch. I de l’O du 11 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2009 4787).
 2
-RS 941.293
+RS 941.20
 3
-RS 941.298.2
+[RO 1980 932, 1983 1055 art. 4 let. f, 1997 2761. RO 2006 1643 art. 13]. Voir actuellement l’O du 15 fév. 2006 (RS 941.293).
 4
-RS 941.281
+RS 941.298.2
+5
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2009 4787).
 
 1
 
 941.298.1
+d.
 
 Commerce
+
+en cas d’infraction visée à l’art. 30 de l’ordonnance du 8 juin 1998 sur les
+déclarations6, pour les contrôles préventifs ou le contrôle ultérieur (surveillance du marché) des préemballages ainsi que pour la surveillance de la vente en vrac.
 
 2 Est tenu d’acquitter des émoluments:
 
@@ -109,6 +110,14 @@ travail.
 3 Si l’instrument de mesure n’est pas mentionné dans l’annexe, l’émolument perçu
 
 est fonction de la durée du travail.
+Art. 3a7
+
+Adaptation au renchérissement
+
+Le Département fédéral de justice et police adapte, pour le début de l’année suivante, les taux des émoluments et le tarif horaire à l’augmentation de l’indice suisse des
+prix à la consommation lorsque cette augmentation s’élève au moins 5 % depuis
+l’entrée en vigueur de la présente ordonnance ou depuis la dernière adaptation au
+renchérissement.
 Art. 4
 
 Rabais de quantité
@@ -130,6 +139,19 @@ l’assujetti en dehors de l’horaire de travail habituellement suivi sur place
 être frappés d’une majoration.
 2 Cette majoration s’élève à:
 
+6
+7
+
+2
+
+RS 941.281
+Introduit par le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2009 4787).
+
+Ordonnance sur les émoluments de vérification
+
+941.298.1
+
 a.
 
 25 % du montant des émoluments pour les prestations fournies entre 6 heures et l’heure normale du début du travail ou entre l’heure normale de la fin
@@ -148,8 +170,6 @@ Débours
 1 Les débours s’ajoutent aux émoluments et sont calculés séparément.
 2 Sont des débours le coût:
 
-2
-
 a.
 
 des études préliminaires nécessaires, des conseils et des instructions;
@@ -162,11 +182,7 @@ c.
 
 des temps d’attente pour autant qu’ils soient imputables à l’assujetti;
 
-Ordonnance sur les émoluments de vérification
-
 d.
-
-941.298.1
 
 du transport des instruments de mesure et des moyens auxiliaires nécessaires;
 
@@ -210,39 +226,44 @@ Si une vérification, un contrôle ou l’inspection générale ne peuvent être
 selon les normes parce que l’instrument de mesure ou les préemballages ne satisfont
 pas aux prescriptions ou pour toute autre raison imputable à l’assujetti, un émolument correspondant à la durée du travail fourni et, le cas échéant, une majoration
 pour les heures supplémentaires et les débours peuvent être facturés.
+
+3
+
+941.298.1
 Art. 8
 
-Rétrocessions aux cantons et à l’office fédéral
+Commerce
+
+Rétrocessions aux cantons et à METAS8
 
 1 Du montant des émoluments qu’ils ont perçus, les offices de vérification rétrocè-
 
 dent:
 a.
 
-5 % au canton pour couvrir l’amortissement du matériel de vérification prescrit par l’office fédéral et celui des autres moyens auxiliaires nécessaires,
+5 % au canton pour couvrir l’amortissement du matériel de vérification prescrit par METAS et celui des autres moyens auxiliaires nécessaires,
 notamment du matériel informatique;
 
 b.
 
-5 % à l’office fédéral pour le dédommager des prestations qu’il fournit pour
-permettre les activités des offices de vérification qui sont facturées aux
-clients.
+5 % à METAS pour le dédommager des prestations qu’il fournit pour permettre les activités des offices de vérification qui sont facturées aux clients.
 
-2 Les laboratoires de vérification rétrocèdent à l’office fédéral une partie des émo-
+2 Les laboratoires de vérification rétrocèdent à METAS une partie des émoluments
 
-luments qu’ils perçoivent, à raison des montants fixés dans l’annexe, pour l’indemniser des prestations qu’il leur accorde en leur assurant l’encadrement ordinaire.
+qu’ils perçoivent, à raison des montants fixés dans l’annexe, pour l’indemniser des
+prestations qu’il leur accorde en leur assurant l’encadrement ordinaire.
+3 Les offices de vérification et les laboratoires de vérification rendent compte à
+
+METAS des émoluments perçus au titre de la présente ordonnance. METAS peut
+vérifier la légalité et la régularité de la perception des émoluments ou en charger un
+tiers; il peut également édicter des directives concernant leur rétrocession. 9
 Art. 9
 
 Avance
 
-Les organes d’exécution peuvent, pour de justes motifs tels que le domicile à l’étranger ou l’existence d’arriérés, exiger de l’assujetti une avance appropriée.
-
-3
-
-941.298.1
+Les organes d’exécution peuvent, pour de justes motifs tels que le domicile à
+l’étranger ou l’existence d’arriérés, exiger de l’assujetti une avance appropriée.
 Art. 10
-
-Commerce
 
 Facturation et décision fixant le montant des émoluments
 
@@ -268,13 +289,29 @@ Prescription
 2 La prescription est interrompue par tout acte administratif réclament la créance de
 
 l’assujetti.
+8
+
+9
+
+4
+
+Nouvelle expression selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2009 4787). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Introduit par le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2009 4787).
+
+Ordonnance sur les émoluments de vérification
+
+941.298.1
+
 3 Un nouveau délai commence à courir dès l’interruption.
 
 Art. 13
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 30 octobre 1985 sur les émoluments de vérification5 est abrogée.
+L’ordonnance du 30 octobre 1985 sur les émoluments de vérification10 est abrogée.
 Art. 14
 
 Disposition transitoire
@@ -287,17 +324,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-5
-
-4
+10
 
 [RO 1985 1740, 1993 134, 1999 133, 2003 3531]
 
+5
+
 941.298.1
 
-Ordonnance sur les émoluments de vérification
+Commerce
 
-Annexe
+Annexe11
 (art. 3, 4 et 8)
 
 Emoluments de vérification et de contrôle
@@ -308,23 +345,24 @@ Taux horaire
 1
 
 Le taux horaire des émoluments calculés selon la durée du travail est de
-112 francs.
+123 francs.
 
 2
 
 Pour le calcul de la durée du travail, les quarts d’heure entamés sont facturés dans leur totalité.
 
 B
-1
 
 Emoluments pour les instruments de mesure
+
+1
+
 Mesures de longueur
 Les émoluments de vérification sont les suivants:
 
 1.1
 
-par pièce,
-en francs
+par pièce, en francs
 
 Mesures rigides
 jusqu’à
@@ -332,20 +370,20 @@ jusqu’à
 plus de
 1m
 
-7.—
-10.50
+7,70
+11,60
 
 1.2
 
 Pinces-calibres (compas forestiers)
 
-25.50
+28,10
 
 1.3
 
 Compas forestiers électroniques avec calculateur
 
-32.50
+35,80
 
 1.4
 
@@ -354,7 +392,7 @@ Réduction du montant des émoluments pour plus de dix mesures identiques
 visées aux ch. 1.1 à 1.3 vérifiées dans le cadre du même mandat:
 pour 11 à 20 pièces
 10 %
-plus de 21 pièces
+à partir de 21 pièces
 15 %
 
 2
@@ -369,36 +407,33 @@ Fûts en bois
 
 Fûts en d’autres matériaux et citernes
 
-selon la durée du travail
-
 2.2.1
 
 Emolument de base
 
 2.2.2
 
+selon la durée du travail
+par commande
+
 Emolument supplémentaire:
-
-par commande 86 francs
-
 catégorie en dm3
 
 plus de
 plus de
 plus de
 plus de
-plus de
-plus de
-plus de
+11
+
+6
+
+94 fr. 60
 
 jusqu’à
 50 jusqu’à
 100 jusqu’à
 200 jusqu’à
 300 jusqu’à
-400 jusqu’à
-500 jusqu’à
-600 jusqu’à
 
 par pièce, en francs
 
@@ -407,50 +442,52 @@ par pièce, en francs
 200
 300
 400
-500
-600
-700
 
-9.––
-11.80
-15.70
-19.60
-23.50
-27.40
-31.40
-35.30
-5
+9,90
+13.––
+17,30
+21,60
+25,90
+
+Nouvelle teneur selon le ch. II de l’O du 11 sept. 2009, en vigueur depuis le 1er janv.
+2011
+(RO 2009 4787).
 
 941.298.1
 
-Commerce
+Ordonnance sur les émoluments de vérification
 
 catégorie en dm3
 
 par pièce, en francs
 
+plus de 400 jusqu’à 500
+plus de 500 jusqu’à 600
+plus de 600 jusqu’à 700
 plus de 700 jusqu’à 800
 plus de 800 jusqu’à 900
 plus de 900 jusqu’à 1000
 par mètre cube supplémentaire complet ou entamé
-
-39.20
-43.10
-47.––
-36.80
-
 2.2.3
+
+3
+
+30,10
+34,50
+38,80
+43,10
+47,40
+51,70
+40,50
 
 Vérification faites dans des entreprises
 Les émoluments afférents aux vérifications visées aux ch. 2.2.1 et 2.2.2 et
 faites dans des entreprises (brasseries, pressoirs, etc.) équipées
-d’installations rationnelles et mettant un aide à disposition, seront réduits
-de 50 % au plus, en fonction de l’économie de temps réalisée par le
+d’installations rationnelles et mettant un aide à disposition, sont réduits
+de 50 % au plus, en fonction du temps gagné par le
 vérificateur.
-
-3
-
 Ensembles de mesurage de liquides
+Les émoluments de vérification sont les suivants:
 
 3.1
 
@@ -458,17 +495,21 @@ Pompes mesureuses à piston
 
 3.1.1
 
-Pompes mesureuses débitant des quantités correspondant à une course entière ou partielle du piston par pompe 26 francs
+Pompes mesureuses débitant des quantités correspondant à une course entière ou partielle du piston
+par pompe
 Majorations pour les divisions
-par division 3 francs
+par division
+
+28 fr. 60
+3 fr. 30
 
 3.1.2
 
 Pompes mesureuses à piston avec dispositif essence-huile,
 avec ou sans automate à prépaiement:
-– vérification sans contrôle du rapport du mélange par piston 30 francs
-– vérification avec contrôle du rapport du mélange
-selon la durée du travail
+– vérification sans contrôle du rapport du mélange
+par piston 33 francs
+– vérification avec contrôle du rapport du mélange selon la durée du travail
 
 3.2
 
@@ -479,8 +520,6 @@ Compteurs de volume et compteurs massiques
 Ensembles de mesurage pour le chargement de
 camions-citernes ou de wagons-citernes, dispositifs complémentaires inclus (sauf pour le lait)
 
-Les émoluments de vérification sont les suivants:
-
 3.2.2
 3.2.3
 
@@ -490,7 +529,7 @@ liquéfié et du gaz naturel)
 selon la durée du travail
 par compteur
 
-62 francs
+68 fr. 20
 
 Ensembles de mesurage sur camions-citernes (sauf pour le lait)
 
@@ -498,35 +537,40 @@ Ensembles de mesurage sur camions-citernes (sauf pour le lait)
 pour chaque produit examiné:
 Alimentation par pompe ou par gravité
 – jusqu’à 1000 l/min
-par compteur 133 francs
+par compteur 146 fr. 30
 – plus de 1000 l/min
-par compteur 175 francs
+par compteur 192 fr. 50
 Ensembles de mesurage pour le ravitaillement
 des avions
 selon la durée du travail
 Majoration pour dispositifs de conversion
 avec sonde de température,
-pour chaque produit examiné 18 francs
+pour chaque produit examiné
+19 fr. 80
 3.2.3.2 Ensembles de mesurage pour les autres liquides
 (sauf pour le lait)
 
-6
-
 selon la durée du travail
+7
 
 941.298.1
 
-Ordonnance sur les émoluments de vérification
-
 3.2.4
+
+Commerce
 
 Ensembles de mesurage pour le lait
 
 3.2.4.1 Ensembles de mesurage sur camions-citernes, sur chariots
 ou dans les fromageries (installations compactes):
-– uniquement pour la livraison ou la réception par compteur 168 francs
+– livraison ou réception uniquement
+par compteur
 – livraison et réception
-par compteur 224 francs
+par compteur
+
+184 fr. 80
+246 fr. 40
+
 3.2.4.2 Ensembles de mesurage stationnaires pour le
 chargement ou le déchargement de citernes
 
@@ -546,9 +590,8 @@ Majorations pour les installations libre-service pour distributeurs routiers
 Automates pour la totalisation
 des volumes par client
 
-par automate 28 francs
-en plus par totalisateur
-3 fr. 70
+par automate
+par totalisateur majoration
 
 3.3.2
 
@@ -558,30 +601,35 @@ paiement immédiat à la caisse
 3.3.3
 
 Installations à prépaiement
+par automate
 automate avec lecteur de billets de banque
-par automate 28 francs
 majoration
-par compteur connecté 11 fr. 20
+par compteur connecté
 
 3.3.4
 
-Installations à post-paiement (cartes de crédit)
-lors de la vérification initiale
-lors de la vérification ultérieure
+3.4
 
-par automate 70 francs
-par automate 35 francs
+4
+
+30 fr. 80
+4 fr. 10
+
+selon la durée du travail
+30 fr. 80
+12 fr. 30
+
+Installations à post-paiement (cartes de crédit)
+vérification initiale
+vérification ultérieure
+
+par automate 77 francs
+par automate 38 fr. 50
 
 Dispositifs de conversion avec sonde de
 température et éventuellement capteur de masse
 volumique; examen dans des conditions de
 laboratoire
-
-selon la durée du travail
-
-3.4
-
-4
 
 selon la durée du travail
 
@@ -602,12 +650,12 @@ jusqu’à 500 g
 20 kg
 50 kg
 
-3.60
-4.20
-6.—
-9.—
-12.—
-18.—
+4.—
+4,60
+6,60
+9,90
+13,20
+19,80
 
 4.2
 
@@ -619,11 +667,11 @@ jusqu’à 500 g
 10 kg
 20 kg
 
-7.—
-8.—
-12.—
-18.—
-24.—
+7,70
+8,80
+13,20
+19,80
+26,40
 
 4.3
 
@@ -633,14 +681,15 @@ Poids de la classe F1
 2 kg jusqu’à 10 kg
 20 kg
 
-13.—
-24.—
-37.—
-7
+14,30
+26,40
+40,70
+
+8
 
 941.298.1
 
-Commerce
+Ordonnance sur les émoluments de vérification
 
 par pièce,
 en francs
@@ -649,26 +698,24 @@ en francs
 
 Poids de la classe E2
 
-1 mg jusqu’à 1 kg
-2 kg jusqu’à 20 kg
-
 4.5
 
-Les émoluments visés aux ch. 4.1 à 4.3 peuvent être majorés de 80 % pour
-de petits ajustages de poids évidés (enlever ou ajouter de la matière).
+Les émoluments visés aux ch. 4.1 à 4.3 peuvent être majorés de 80 % au
+plus pour de petits ajustages de poids évidés (enlever ou ajouter de la
+matière).
 
 4.6
 
 Les travaux plus importants, tels que le nettoyage de poids ou la coulée
-de plomb etc., ne sont pas inclus dans le tarif visé aux ch. 4.1 à 4.4 et sont
+de plomb, ne sont pas inclus dans le tarif visé aux ch. 4.1 à 4.4 et sont
 comptés séparément comme débours d’après le temps consacré et le coût
 des matériaux fournis.
 
 4.7
 
 Lors de la vérification des poids des classes F1 et E2 par les laboratoires
-de vérification, la rétrocession due à l’office fédéral s’élève à 10 %
-de l’émolument de vérification, mais au maximum à 2 fr. 50 par poids.
+de vérification, la rétrocession à METAS s’élève à 10 %
+de l’émolument de vérification, mais au maximum à 2 fr. 80 par poids.
 
 5
 
@@ -696,19 +743,19 @@ plus de
 200 kg
 plus de
 500 kg
-plus de 1 000 kg
-plus de 2 000 kg
-plus de 5 000 kg
+plus de
+1 000 kg
+plus de
+2 000 kg
+plus de
+5 000 kg
 plus de 10 000 kg
 plus de 20 000 kg
 plus de 50 000 kg
 plus de 100 000 kg
 
-25.—
-72.—
-
-par récepteur de
-charge, en francs
+1 mg jusqu’à 1 kg
+2 kg jusqu’à 20 kg
 
 jusqu’à
 5 kg
@@ -733,55 +780,66 @@ et jusqu’à 20 000 kg
 et jusqu’à 50 000 kg
 et jusqu’à 100 000 kg
 
-22.50
-28.50
-35.50
-43.—
-52.—
-66.50
-81.—
-99.—
-128.—
-140.—
-176.—
-209.—
-260.—
-440.—
+27,50
+79,20
+
+par récepteur de
+charge, en francs
+
+24,80
+31,40
+39,10
+47,30
+57,20
+73,20
+89,10
+108,90
+140,80
+154.—
+193,60
+229,90
+286.—
+484.—
 
 5.1.2
 
-Instruments dont le récepteur de charge exige un dispositif spécial pour la
-vérification (par ex. les balances aériennes
-ou à conteneur):
+Instruments dont la vérification du récepteur de charge nécessite un dispositif spécial
+(par ex. les balances aériennes
+ou à conteneur)
 émolument de base plus 50 %
 
 5.1.3
 
 Instruments de pesage munis de deux
-dispositifs indicateurs:
+dispositifs indicateurs
 
 5.1.4
 
 Instruments de pesage à plusieurs récepteurs
-de charge et jumelés; pour chaque récepteur:
+de charge et jumelés; pour chaque récepteur
 
-5.1.5
-
-Instruments de pesage à étendues multiples: émolument de base plus 20 %
-
-5.1.6
-
-Instruments de pesage à échelons multiples: émolument de base plus 20 %
-
-8
-
-émolument de base plus 10 %
 l’émolument visé aux
 ch. 5.1.1 à 5.1.3 plus 20 %
 
+5.1.5
+
+Instruments de pesage à étendues multiples
+
+émolument de base plus 20 %
+
+5.1.6
+
+Instruments de pesage à échelons multiples
+
+émolument de base plus 20 %
+
+émolument de base plus 10 %
+
+9
+
 941.298.1
 
-Ordonnance sur les émoluments de vérification
+Commerce
 
 5.1.7
 
@@ -795,14 +853,14 @@ pesage statique
 pesage dynamique
 
 10 % de l’émolument de
-base, au maximum 15 francs
+base, au maximum 16 fr. 50
 
-émolument de base plus 60 francs
+émolument de base plus 66 francs
 selon la durée du travail
 
 5.2
 
-Instruments de pesage à fonctionnement automatique:
+Instruments de pesage à fonctionnement automatique
 selon la durée du travail
 
 6
@@ -810,7 +868,7 @@ selon la durée du travail
 Appareils mesureurs des gaz d’échappement des moteurs
 à combustion
 Les émoluments de vérification, sans les coûts des gaz de référence et
-d’étalonnage ni des appareils de mesure spéciaux éventuellement loués,
+d’étalonnage ni des appareils de mesure spéciaux loués,
 sont les suivants:
 
 6.1
@@ -819,7 +877,7 @@ Appareils mesureurs des composants gazeux
 
 par instrument
 
-140 francs
+154 francs
 
 6.2
 
@@ -827,7 +885,7 @@ Appareils mesureurs de la fumée diesel
 
 par instrument
 
-150 francs
+165 francs
 
 6.3
 
@@ -835,7 +893,7 @@ Appareils mesureurs combinés
 
 par instrument
 
-280 francs
+308 francs
 
 7
 
@@ -843,16 +901,15 @@ Instruments de mesure de quantités de gaz
 Les émoluments de vérification sont les suivants:
 
 7.1
-
-Compteurs
-
 7.1.1
 
-Compteurs de gaz à parois déformables
+Compteurs
+Compteurs de gaz à parois déformables:
 débit volumique en m3/h
 
 jusqu’à
-plus de 6 jusqu’à
+plus de
+6 jusqu’à
 plus de 10 jusqu’à
 plus de 16 jusqu’à
 plus de 25 jusqu’à
@@ -862,6 +919,8 @@ plus de 100 jusqu’à
 plus de 160 jusqu’à
 plus de 250 jusqu’à
 7.1.2
+
+10
 
 6
 10
@@ -875,6 +934,26 @@ plus de 250 jusqu’à
 400
 
 Autres compteurs de gaz:
+
+par pièce,
+en francs
+
+20.—
+25,30
+33,20
+37,30
+46,60
+93,20
+146,40
+226,30
+332,80
+425,70
+
+débit volumique en m3/h
+
+par pièce,
+en francs
+
 jusqu’à
 100
 plus de 100 jusqu’à
@@ -886,64 +965,21 @@ plus de 1000 jusqu’à 2500
 plus de 2500 jusqu’à 4000
 plus de 4000 jusqu’à 10000
 
-par pièce,
-en francs
-
-dont rétrocession
-à l’office fédéral,
-en francs
-
-18.20
-23.—
-30.20
-33.90
-42.40
-84.70
-133.10
-205.70
-302.50
-387.––
-
-5.40
-6.90
-9.10
-10.20
-12.70
-25.40
-39.90
-61.70
-90.80
-116.10
-
-424.—
-448.—
-508.—
-605.—
-1090.—
-1330.—
-1575.—
-
-127.—
-134.50
-152.50
-181.50
-327.—
-399.—
-472.50
-
-9
+466,40
+492,80
+558,80
+665,50
+1199.—
+1463.—
+1732,50
 
 941.298.1
 
-Commerce
+Ordonnance sur les émoluments de vérification
 
 Les émoluments pour la vérification à haute pression sont calculés selon la
-durée du travail. La rétrocession due à l’office fédéral en fonction du débit
-volumique est la même que dans le tableau ci-dessus.
+durée du travail.
 7.2
-
-7.3
-8
 
 Dispositifs de conversion, y compris
 le dispositif mesureur de l’état du gaz:
@@ -951,32 +987,43 @@ Vérification initiale avec mesurage préalable
 Vérification ultérieure sur le lieu d’utilisation
 Examen ultérieur des facteurs p, t et k
 des dispositifs de conversion électroniques
-Distributeurs routiers de gaz naturel à haute
-pression
 
 par pièce,
 en francs
 
-dont rétrocession
-à l’office fédéral,
-en francs
+732,60
+292,60
+220.—
 
-666.—
-266.—
+7.3
 
-133.—
-53.—
+Distributeurs routiers de gaz naturel à haute
+pression
 
-200.—
+7.4
 
-40.—
+Rétrocession à METAS
+
+7.4.1
+
+Appareils de mesure visés au ch. 7.1
+
+30 % de l’émolument facturé
+
+7.4.2
+
+Appareils de mesure visés au ch. 7.2
+
+20 % de l’émolument facturé
+
+8
+
+Instruments de mesure de l’énergie et de la puissance électriques
 
 selon la durée du travail
 
-Instruments de mesure de l’énergie et de la puissance électriques
 Le montant de l’émolument pour la vérification initiale ou ultérieure perçu
 par les laboratoires de vérification dépend du nombre de fonctions à examiner et se fonde sur l’émolument de base, les suppléments et les rabais.
-
 8.1
 
 Compteurs
@@ -988,10 +1035,10 @@ Emolument de base pour tous les types de compteurs
 8.1.2
 
 Suppléments pour tous les types de compteurs
-Les suppléments suivants, en % de l’émolument de base visée au ch. 8.1.1
-sont cumulés et leur total est ajouté à l’émolument de base:
+Les suppléments suivants, en pour-cent de l’émolument de base visé au ch.
+8.1.1 sont cumulés et leur total est ajouté à l’émolument de base:
 
-par pièce 41 francs
+par pièce 45 fr. 10
 
 supplément en %
 pour n systèmes de mesure
@@ -1011,15 +1058,10 @@ d’énergie supplémentaire
 Minuterie double ou multiple (sans valeurs
 antécédentes), par minuterie supplémentaire
 8.1.2.4 Pour tous les types de compteurs:
-Indication du maximum, période
+indication du maximum, période
 d’enregistrement jusqu’à 15 minutes
-Chaque intervalle supplémentaire de
-15 minutes
+Chaque intervalle supplémentaire de 15 minutes
 Compteurs sur transformateur de mesure
-Compteurs de précision (1 % ou mieux)
-Courant maximum dépassant 80 A
-
-10
 
 0
 
@@ -1058,30 +1100,25 @@ Courant maximum dépassant 80 A
 20
 
 100
-
-100
-
-100
-
 20
 30
-50
-20
 
+100
 20
 40
-60
-20
 
+100
 20
 50
-70
-20
+
+11
 
 941.298.1
 
-Ordonnance sur les émoluments de vérification
+Commerce
 
+Compteurs de précision (1 % ou mieux)
+Courant maximum dépassant 80 A
 8.1.3
 
 8.1.4
@@ -1090,20 +1127,36 @@ Réduction pour les compteurs électroniques et
 les compteurs pour lesquels l’ajustage tombe
 pour des raisons de construction
 
+supplément en %
+pour n systèmes de mesure
+n=1
+n=2
+n=3
+
+50
+20
+
+60
+20
+
+70
+20
+
 30 % de l’émolument de
 base visé au ch. 8.1.1
 
 Emolument total de la commande
 Pour les compteurs identiques appartenant à la même commande,
 l’émolument total se compose de l’émolument de fond plus le nombre
-de pièces fois l’émolument par pièce.
+de pièces fois l’émolument par pièce:
 lors de l’examen de
 
-émolument de fond en %
+émolument de fond en pour-cent
 de l’émolument cumulé
 visé aux ch. 8.1.1 à 8.1.3.
 
-émolument par pièce en %
+émolument par pièce
+en pour-cent
 de l’émolument cumulé
 visé aux ch. 8.1.1 à 8.1.3
 
@@ -1136,14 +1189,13 @@ les types de transformateurs
 8.2.2
 
 Suppléments pour transformateurs
-Les suppléments suivants, en % de l’émolument de base, sont appliqués
-aux transformateurs à fréquence nominale de 50 Hz et de tensions et
+Les suppléments suivants, en pour-cent de l’émolument de base, sont appliqués aux transformateurs à fréquence nominale de 50 Hz et de tensions et
 courants secondaires normalisés. Les suppléments sont cumulés et
 leur total est ajouté à l’émolument de base.
 
-par pièce 81 francs
+par pièce 89 fr. 10
 
-8.2.2.1 Test d’isolation (tous les transformateurs)
+8.2.2.1 Test d’isolation (tous les transformateurs):
 en utilisant l’installation
 d’essai du laboratoire
 de vérification
@@ -1177,17 +1229,17 @@ d’essai du client
 700 %
 selon la durée du travail
 
-8.2.2.2 Mesure du rapport de transformation
+8.2.2.2 Mesure du rapport de transformation:
 tension de service maximale
 
-jusqu’à 1,2 kV
-plus de 1,2 kV jusqu’à
+plus de
+12
+
+jusqu’à
+1,2 kV jusqu’à
+
+1,2 kV
 36 kV
-plus de 36 kV jusqu’à 72,5 kV
-plus de 72,5 kV jusqu’à 170 kV
-plus de 170 kV jusqu’à 300 kV
-plus de 300 kV jusqu’à 420 kV
-plus de 420 kV
 
 tous les transformateurs,
 pour le premier
@@ -1198,9 +1250,31 @@ pour chaque enroulement
 de mesure supplémentaire
 
 0%
-20 %
 60 %
+
+20 %
 30 %
+
+941.298.1
+
+Ordonnance sur les émoluments de vérification
+
+tous les transformateurs,
+pour le premier
+enroulement de mesure
+
+tension de service maximale
+
+plus de 36 kV jusqu’à 72,5 kV
+plus de 72,5 kV jusqu’à 170 kV
+plus de 170 kV jusqu’à 300 kV
+plus de 300 kV jusqu’à 420 kV
+plus de 420 kV
+
+transformateurs de tension,
+pour chaque enroulement
+de mesure supplémentaire
+
 180 %
 55 %
 320 %
@@ -1210,12 +1284,6 @@ de mesure supplémentaire
 670 %
 155 %
 selon la durée du travail
-
-11
-
-941.298.1
-
-Commerce
 
 Supplément pour les transformateurs de courant:
 pour le
@@ -1242,22 +1310,18 @@ selon la durée du travail
 
 Emolument total de la commande
 Pour les transformateurs identiques appartenant à la même commande,
-l’émolument total se compose de l’émolument de fond plus le nombre de
-pièces fois l’émolument par pièce.
+l’émolument total se compose de l’émolument de fond plus le nombre
+de pièces fois l’émolument par pièce:
 lors de l’examen de
 
-émolument de fond en %
+émolument de fond en pour-cent
 de l’émolument cumulé
 visé aux ch. 8.2.1 à 8.2.2.2
 
-émolument par pièce en %
+émolument par pièce
+en pour-cent
 de l’émolument cumulé
 visé aux ch. 8.2.1 à 8.2.2.2
-
-1 à 3 pièces
-4 à 9 pièces
-10 à 18 pièces
-dès 18 pièces
 
 0%
 50 %
@@ -1269,6 +1333,11 @@ dès 18 pièces
 70 %
 50 %
 
+1 à 3 pièces
+4 à 9 pièces
+10 à 18 pièces
+plus de 18
+pièces
 8.3
 
 Méthode de contrôle statistique des compteurs
@@ -1277,25 +1346,25 @@ Méthode de contrôle statistique des compteurs
 
 Principe
 Pour les formalités administratives et pour la mesure des échantillons,
-le mandant doit verser un émolument au laboratoire. L’émolument est dû
-chaque fois que le lot en question est soumis au contrôle par échantillonnage, quel que soit le résultat de la mesure. Le montant dépend du nombre
-de compteurs d’un mandant dans un lot et se compose de l’émolument
-de fond plus le nombre de pièces fois l’émolument par pièce d’après les
-indications du tableau ci-dessous.
+le mandant doit verser un émolument au laboratoire. L’émolument est dû à
+chaque contrôle par échantillonnage du lot, quel que soit le résultat de la
+mesure. Le montant dépend du nombre de compteurs d’un mandant dans un
+lot et se compose de l’émolument de fond plus le nombre de pièces fois
+l’émolument par pièce d’après les indications du tableau ci-dessous.
 
 8.3.2
 
-Emolument par mandant et lot
+Emolument par mandant et lot:
 nombre de compteurs par mandant
 dans le lot
 
 émolument de fond en
-% de l’émolument de
+pour-cent de l’émolument de
 base visé au ch. 8.1.1
 
 émolument par pièce en
-% de l’émolument de
-base visé au ch. 8.1.1
+pour-cent de l’émolument
+de base visé au ch. 8.1.1
 
 1 à 20
 21 à 100
@@ -1312,9 +1381,15 @@ plus de 1000
 14 %
 8%
 
+13
+
+941.298.1
+
+Commerce
+
 8.4
 
-Rétrocession à l’office fédéral
+Rétrocession à METAS
 
 8.4.1
 
@@ -1332,12 +1407,6 @@ par pièce, pour chaque vérification
 17 % de l’émolument de
 base visé au ch. 8.2.1
 
-12
-
-941.298.1
-
-Ordonnance sur les émoluments de vérification
-
 8.4.3
 
 Rétrocession pour les compteurs vérifiés par contrôle statistique
@@ -1346,64 +1415,48 @@ par compteur s’élève à 4 % de l’émolument de base visé au ch. 8.1.1; il
 porté en compte pour chaque compteur faisant partie du lot, quel que soit le
 résultat de l’examen.
 Tant que les compteurs restent soumis au contrôle statistique, aucun
-montant additionnel lors d’une vérification ultérieure n’est rétrocédé à
-l’office fédéral.
+montant additionnel n’est rétrocédé à METAS lors des vérifications ultérieures.
 
 9
 
 Instruments de mesure de l’énergie thermique
-Les émoluments de vérification sont les suivants:
 
 9.1
 
-par pièce,
-en francs
-
-dont rétrocession
-à l’office fédéral,
-en francs
-
+par pièce, en francs
+Capteurs hydrauliques à débit nominal
 jusqu’à 6 m3/h
-85.—
-121.—
+93,50
 plus de 6 m3/h jusqu’à 15 m3/h
+133,10
 plus de 15 m3/h jusqu’à 100 m3/h
-165.—
+181,50
 plus de 100 m3/h selon la durée du travail
 
-12.70
-18.10
-24.70
-30.—
-
-Capteurs hydrauliques à débit nominal
+Les émoluments de vérification sont les suivants:
 
 Rabais de quantité de l’émolument par pièce des instruments à même débit
 nominal égal ou inférieur à 6 m3/h, appartenant à la même commande et
 ayant le même raccord et la même position de montage, pour:
 6 à 10 pièces
-11 à 19 pièces
-à partir de 20 pièces
-
 8%
+11 à 19 pièces
 17 %
+à partir de 20 pièces
 26 %
+par pièce, en francs
 
 9.2
 
 Calculateur de chaleur et de froid
 
-91.—
-
-13.60
+100,10
 
 9.3
 
 Paire de sondes de température
 
-100.—
-
-15.—
+110.—
 
 9.4
 
@@ -1412,38 +1465,39 @@ des émoluments visés aux ch. 9.1 à 9.3.
 
 9.5
 
+par pièce, en francs
 Compteurs d’eau chaude à débit nominal
 jusqu’à 2 m3/h
-69.70
-10.50
+76,70
 plus de 2 m3/h jusqu’à 6 m3/h
-84.20
-12.60
+92,60
 plus de 6 m3/h jusqu’à 15 m3/h
-113.30
-17.—
+124,60
 plus de 15 m3/h jusqu’à 100 m3/h
-142.30
-21.30
+156,50
 plus de 100 m3/h selon la durée du travail
-24.—
 Le rabais de quantité de l’émolument par pièce se calcule d’après le ch. 9.1.
 
 9.6
 
 Compteur de chaleur pour vapeur surchauffée
-Dont rétrocession à l’office fédéral
 
 selon la durée du travail
-60 francs
 
-13
+9.7
+
+Rétrocession à METAS pour les instruments
+de mesure visés au ch. 9
+
+15 % de l’émolument facturé
+
+14
 
 941.298.1
 
-10
+Ordonnance sur les émoluments de vérification
 
-Commerce
+10
 
 Instruments de mesure pour la radioprotection
 Les émoluments de vérification sont les suivants:
@@ -1452,10 +1506,8 @@ Les émoluments de vérification sont les suivants:
 
 10.2
 
-10.3
-
 Instruments de contrôle d’installations de
-radiodiagnostic:
+radiodiagnostic
 Dosimètres pour la radiologie conventionnelle
 avec 1 détecteur
 par détecteur supplémentaire
@@ -1470,8 +1522,8 @@ Densitomètres optiques
 Photomètres, luxmètres
 Instruments de mesure des radiations externes
 Instruments avec au max. 10 points de mesure
-Instruments avec des exigences plus importantes
-(contrôle de l’environnement, chambre de
+Instruments plus complexes (contrôle de
+l’environnement, chambre de
 ionisation de référence, dispositifs électroniques,
 contrôle des fonctions d’alarme, plusieurs
 détecteurs ou plusieurs qualités de rayonnement)
@@ -1479,95 +1531,93 @@ détecteurs ou plusieurs qualités de rayonnement)
 par pièce,
 en francs
 
-dont rétrocession
-à l’office fédéral,
-en francs
-
-560.—
-250.—
+616.—
+275.—
+242.—
+374.—
+242.—
 220.—
-340.—
-220.—
-200.—
-140.—
-140.—
-210.—
-150.—
-85.—
+154.—
+154.—
+231.—
+165.—
+93,50
+165.—
 
-55.—
-25.—
-20.—
-35.—
-20.—
-20.—
-14.—
-14.—
-20.—
-15.—
-9.—
+330.—
 
-150.—
-
-15.—
-
-300.—
-
-30.—
+10.3
 
 Instruments de mesure de la contamination de surfaces
 Instruments portables, moniteurs de sol, pour les
 mains et pour les pieds pour jusqu’à 4 nucléides
-150.—
-Instruments avec des exigences plus importantes
+165.—
+Instruments aux exigences plus importantes
 (moniteurs pour les mains et pour les pieds pour
 plus de 4 nucléides, moniteurs de linge ou pour
 toute la surface du corps)
-300.—
-
-15.—
-
-30.—
+330.—
 
 10.4
 
 Instruments de mesure électroniques des concentrations de gaz radon
 Un seul point de mesure pendant l’intercomparaison annuelle du laboratoire de vérification
-300.—
-30.—
+330.—
 dans tous les autres cas
 selon la durée du travail
-40.—
 
 10.5
 
 Activimètres (selon le principe de la chambre de ionisation à puits)
-Vérification pour des émetteurs gamma,
-mesures de contrôle pour jusqu’à 5 nucléides
-1070.—
-90.—
-Vérification pour des émetteurs gamma et beta,
-mesures de contrôle pour jusqu’à 5 nucléides
-1220.—
-125.—
-Mesurage de contrôle par nucléide additionnel
-20.—
-––.—
-Intercomparaison de type A avec Tc-99m
-450.—
-68.—
-Intercomparaison de type A avec I-131
-600.—
-90.—
-Intercomparaison de type B
-300.—
-45.—
 
-14
+10.5.1 Vérification pour des émetteurs gamma,
+mesures de contrôle pour jusqu’à 5 nucléides
+
+1177.—
+
+10.5.2 Vérification pour des émetteurs gamma et beta,
+mesures de contrôle pour jusqu’à 5 nucléides
+
+1342.—
+
+10.5.3 Mesurage de contrôle par nucléide additionnel
+
+22.—
+
+15
 
 941.298.1
 
-Ordonnance sur les émoluments de vérification
+Commerce
+
+par pièce,
+en francs
+
+10.5.4 Intercomparaison de type A avec Tc-99m
+
+495.—
+
+10.5.5 Intercomparaison de type A avec I-131
+
+660.—
+
+10.5.6 Intercomparaison de type B
+
+330.—
+
+10.6
+
+Rétrocession à METAS
+
+10.6.1 Appareils de mesure visés aux ch. 10.1 à 10.5.2
+
+10 % de l’émolument
+facturé
+
+10.6.2 Appareils de mesure visés aux ch. 10.5.4 à 10.5.6
+
+15 % de l’émolument
+facturé
 
 11
 
@@ -1581,7 +1631,7 @@ séparément.
 
 11.2
 
-Rétrocession à l’office fédéral
+Rétrocession à METAS
 
 12
 
@@ -1592,7 +1642,7 @@ par appareil vérifié
 Les émoluments de vérification par appareil
 sont les suivants:
 
-100 francs
+110 francs
 
 vérification
 initiale,
@@ -1606,78 +1656,86 @@ en francs
 
 Sonomètres simples
 
-540.—
+594.—
 
-420.—
+462.—
 
 12.2
-12.3
 
 Sonomètres intégrateurs-moyenneurs
+
+649.—
+
+517.—
+
+12.3
+
 Sonomètres ayant des fonctions étendues
 – à un canal
 – à deux canaux
 
-590.—
+759.—
+924.—
 
-470.—
-
-690.—
-840.—
-
-560.—
-665.—
+616.—
+731,50
 
 12.4
 
 Calibrateurs
 
-220.—
+242.—
 
-220.—
+242.—
 
 12.5
 
 Calibrateurs multifonctions
 
-840.—
+924.—
 
-840.—
+924.—
 
 12.6
 
 Filtre de bande octave ou de tiers d’octave
 Filtre de bande et de tiers d’octave combinés
 
-180.—
-240.—
+198.—
+264.—
 
-180.—
-240.—
+198.—
+264.—
 
 12.7
 
 Enregistreur de niveau
 
-220.—
+242.—
 
-220.—
+242.—
 
 12.8
 
 Installations audiométriques
 
-490.—
+539.—
 
-490.—
+539.—
 
 12.9
 
-Rétrocession à l’office fédéral
+Rétrocession à METAS
 Frais pour le contrôle annuel, par laboratoire et an
 1500 francs
 Rétrocession par appareil vérifié
 7,5 % de l’émolument facturé
+
+16
+
+941.298.1
+
+Ordonnance sur les émoluments de vérification
 
 13
 
@@ -1691,83 +1749,56 @@ en francs
 
 Instruments de mesure de la vitesse par radar
 
-1290.—
+1419.—
 
 13.2
 
-Instruments de mesure de la vitesse au laser
+Laserscanners
 
-1650.—
+2035.—
 
 13.3
 
-Laserscanners
+Tachygraphes montés sur véhicules suiveurs
 
-1850.—
+693.—
 
 13.4
 
-Tachygraphes montés sur véhicules suiveurs
+Systèmes de mesure pour boucles à induction ou capteurs
+piézo
 
-630.—
+907,50
 
 13.5
 
-Systèmes de mesure pour boucles à induction ou capteurs piézo
-
-825.—
-
-13.6
-
-Détecteurs pour boucles à induction ou amplificateurs
-pour capteurs piézo
-par voie de circulation
-
-880.—
-
-13.7
-
-Boucles à induction ou capteurs piézo,
+Boucles à induction ou capteurs piézo
 pour la première voie de circulation
 pour chaque voie additionnelle au même endroit
 
-600.—
-350.—
+660.—
+385.—
 
-15
+13.6
 
-941.298.1
-
-13.8
-
-Commerce
-
-Instruments d’examen pour l’étalonnage des instruments de saisie
-pour la détermination de la redevance sur le trafic des poids lourds
-liée aux prestations (RPLP)
+Instruments d’examen pour l’étalonnage des instruments de saisie pour la
+détermination de la redevance sur le trafic des poids lourds liée aux prestations (RPLP)
 Systèmes d’examen standard
+214,50
 Systèmes d’examen spéciaux
+302,50
 
-195.—
-275.—
+13.7
 
-13.9
+Rétrocession à METAS
 
-Rétrocession à l’office fédéral
-
-13.9.1
-
-Instruments visés aux ch. 13.1 à 13.7:
+13.7.1 Instruments visés aux ch. 13.1 à 13.5
 Frais pour le contrôle annuel, par laboratoire et an
 1500 francs
 Rétrocession par instrument vérifié
 7,5 % de l’émolument facturé
-
-13.9.2
-
-Instruments visés à la ch. 13.8:
+13.7.2 Instruments visés au ch. 13.6
 Rétrocession par instrument vérifié
-
 14
 
 10 % de l’émolument facturé
@@ -1791,21 +1822,27 @@ NO
 CO/H2O
 NO2
 
-45.—
-10.—
-30.—
-25.—
-25.—
-25.—
-25.—
-25.—
-20.—
-20.—
+49,50
+11.—
+33.—
+27,50
+27,50
+27,50
+27,50
+27,50
+22.—
+22.—
 
 14.2
 
-Rétrocession à l’office fédéral
-
-16
+Rétrocession à METAS
 
 10 % de l’émolument facturé
+
+17
+
+941.298.1
+
+18
+
+Commerce
