@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.9223"
 title: "REGLEMENT über die Erhebung von Ordnungsbussen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/90585/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/90586/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18238"
 format: "pdf"
 ---
@@ -13,10 +13,11 @@ format: "pdf"
 REGLEMENT
 über die Erhebung von Ordnungsbussen
 (Ordnungsbussenreglement, OBR)
-(vom 9. Juni 2009 1 ; Stand am 1. Januar 2010)
+(vom 9. Juni 2009 1 ; Stand am 1. Januar 2011)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 204b der Strafprozessordnung 2 vom 29. April 1980,
+gestützt auf Artikel 58b des Gesetzes über die Organisation der richterlichen
+Behörden 2 , 3
 beschliesst:
 Artikel 1
 
@@ -24,10 +25,10 @@ Grundsatz
 
 1 Die Angehörigen der Kantonspolizei und weitere kantonale Kontrollorgane
 
-können Ordnungsbussen auf der Stelle erheben, sofern die Voraussetzungen der Artikel 204a, 204b und 204c der Strafprozessordnung erfüllt sind.
+können Ordnungsbussen auf der Stelle erheben, sofern die Voraussetzungen der Artikel 58a und 58b des Gesetzes über die Organisation der richterlichen Behörden erfüllt sind. 4
 2 Ordnungsbussen gegen Übertretungen der Strassenverkehrsvorschriften
-des Bundes richten sich nach dem Ordnungsbussengesetz 3 und nach der
-Ordnungsbussenverordnung 4 .
+des Bundes richten sich nach dem Ordnungsbussengesetz 5 und nach der
+Ordnungsbussenverordnung 6 .
 Artikel 2
 
 Weitere berechtigte Kontrollorgane
@@ -38,6 +39,27 @@ a) die Wildhutorgane im Bereich der Jagd und der Fischerei;
 b) die Fischereiaufsichtsorgane im Bereich der Fischerei;
 c) die vom Regierungsrat besonders ermächtigten Personen im Rahmen
 ihrer Ermächtigung.
+
+___________
+1
+
+AB vom 26. Juni 2009
+RB 2.3221
+Fassung gemäss RRB vom 10. Mai 2011, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 20. Mai 2011).
+4
+Fassung gemäss RRB vom 10. Mai 2011, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 20. Mai 2011).
+5
+SR 741.03
+6
+SR 741.031
+2
+3
+
+1
+
+3.9223
 Artikel 3
 
 Bussenkatalog
@@ -49,20 +71,6 @@ Artikel 4
 Bussenformulare
 
 Die Bussenformulare müssen mindestens folgende Angaben enthalten:
-___________
-1
-
-AB vom 26. Juni 2009
-RB 3.9222
-3
-SR 741.03
-4
-SR 741.031
-2
-
-1
-
-3.9223
 a) Name, Vorname, Geburtsdatum und Wohnort des Täters oder der Täterin;
 b) Art, Zeit und Ort der Widerhandlung sowie die einschlägige(n) Ziffer(n)
 der Bussenliste;
@@ -103,21 +111,17 @@ Ordnungsbusse auf und wendet das ordentliche Verfahren an.
 3 Bei einer nachträglichen Einleitung des ordentlichen Verfahrens wird der
 bezahlte Bussenbetrag auf die ausgefällte Strafe angerechnet oder im Falle
 der Straflosigkeit zurückerstattet.
+
+2
+
+3.9223
 Artikel 8
 …
 
 Änderung bisherigen Rechts
 
-5
+7
 
-___________
-5
-
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-
-2
-
-3.9223
 Artikel 9
 
 Inkrafttreten
@@ -130,6 +134,11 @@ Der Kanzleidirektor: Dr. Peter Huber
 Anhang
 Ordnungsbussenliste
 
+___________
+7
+
+Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+
 3
 
 3.9223
@@ -140,7 +149,7 @@ Ordnungsbussenliste
 1.2
 
 Ruhe, Ordnung, Sicherheit, Rechtspflege
-Nachtruhestörung (Art. 5 des Gesetzes über die Einführung des Schweizer Strafgesetzbuches [EG StGB] 6 )
+Nachtruhestörung (Art. 5 des Gesetzes über die Einführung des Schweizer Strafgesetzbuches [EG StGB] 8 )
 Verunreinigung oder Verunstalten von öffentlichem oder
 privatem Eigentum durch Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen
 oder Sammelstellen (Art. 5a Abs. 1 Bst. b EG StGB)
@@ -162,7 +171,7 @@ Verrichten der Notdurft im Siedlungsraum
 
 Störung der Polizei bei der Dienstausübung, bei Nichtnachkommen von polizeilichen Anordnungen oder bei
 Vereitelung des Zwecks von polizeilichen Anordnungen
-(Art. 66 Abs. 1 Bst. a des Polizeigesetzes, PolG 7 )
+(Art. 66 Abs. 1 Bst. a des Polizeigesetzes, PolG 9 )
 Nichtbefolgen einer polizeilichen Vorladung ohne Grund
 (Art. 66 Abs. 1 Bst. d PolG)
 Unrichtige Angaben bei einer Personenkontrolle oder
@@ -184,8 +193,8 @@ Behandlungen, Befragungen oder Durchsuchungen (Art.
 66 Abs. 1 Bst. b PolG)
 
 ___________
-6
-7
+8
+9
 
 4
 
@@ -208,7 +217,7 @@ Busse in Fr.
 3.9223
 1.10
 
-Widerhandlungen gegen das Bundesgesetz über Auslän8
+Widerhandlungen gegen das Bundesgesetz über Auslän10
 der (AuG)
 a) Verletzung der An- und Abmeldepflichten
 (Art. 120 Abs. 1 Bst. a AuG)
@@ -238,21 +247,21 @@ Bedingungen (Art. 120 Abs. 1 Bst. d AuG)
 
 e) Nichtnachkommen der Mitwirkungspflicht bei der Beschaffung der Ausweispapiere (Art. 120 Abs. 1 Bst. e
 AuG)
-Verstoss gegen die Meldepflicht des Kantonalen Registerharmonisierungsgesetzes (KRG 9 ; Art. 24 Abs. 1 KRG)
+Verstoss gegen die Meldepflicht des Kantonalen Registerharmonisierungsgesetzes (KRG 11 ; Art. 24 Abs. 1 KRG)
 Umwelt- und Naturschutz
 Widerrechtliches Verbrennen von Abfällen ausserhalb von
 Anlagen (Art. 61 Abs. 1 Bst. f des Umweltschutzgesetzes
-[USG] 10 )
-Widerrechtliches Verbrennen von Wald-, Feld- und Gartenabfällen im Freien (Verbot der Gesundheits-, Sozialund Umweltdirektion vom 1. Dezember 2008 11 in Verbindung mit Art. 86 Abs. 1 Bst. b des kantonalen Umweltgesetzes [KUG] 12 )
+[USG] 12 )
+Widerrechtliches Verbrennen von Wald-, Feld- und Gartenabfällen im Freien (Verbot der Gesundheits-, Sozialund Umweltdirektion vom 1. Dezember 2008 13 in Verbindung mit Art. 86 Abs. 1 Bst. b des kantonalen Umweltgesetzes [KUG] 14 )
 Verletzung der Emissionsbegrenzungsvorschriften für
 Schalleinwirkungen an Veranstaltungen
-(Art. 5 – 7 der Schall- und Laserverordnung, SLV 13 )
+(Art. 5 – 7 der Schall- und Laserverordnung, SLV 15 )
 Verbotenes Verwenden von Pflanzenschutzmitteln oder
 Dünger in einem Streifen von drei Metern Breite entlang
 von oberirdischen Gewässern (Art. 71 Abs. 1 Bst. a des
-Gewässerschutzgesetzes [GSchG] 14 in Verbindung mit
+Gewässerschutzgesetzes [GSchG] 16 in Verbindung mit
 Ziff. 1.1 Abs. 1 Bst. e des Anhangs 2.5 und Ziff. 3.3.1 Abs.
-1 Bst. d des Anhangs 2.6 der ChemikalienRisikoreduktions-Verordnung, ChemRRV 15 )
+1 Bst. d des Anhangs 2.6 der ChemikalienRisikoreduktions-Verordnung, ChemRRV 17 )
 
 80.-80.--
 
@@ -267,23 +276,23 @@ Ziff. 1.1 Abs. 1 Bst. e des Anhangs 2.5 und Ziff. 3.3.1 Abs.
 200.--
 
 ___________
-8
+10
 
 SR 142.20
 RB 1.4201
-10
-SR 814.01
-11
-AB vom 5. Dezember 2008
 12
-RB 40.7011
+SR 814.01
 13
-SR 814.49
+AB vom 5. Dezember 2008
 14
-SR 814.20
+RB 40.7011
 15
+SR 814.49
+16
+SR 814.20
+17
 SR 814.81
-9
+11
 
 5
 
@@ -309,45 +318,45 @@ SR 814.81
 Lagern, Zelten oder Campieren in den Schutzzonen am
 Südufer des Urnersees (Art. 6 Abs. 2 Bst. i in Verbindung
 mit Art. 12 Abs. 1 des Reglements über den Schutz des
-Südufers des Urnersees 16 )
+Südufers des Urnersees 18 )
 Hunde nicht an der Leine Führen in den Schutzzonen am
 Südufer des Urnersees (Art. 6 Abs. 2 Bst. k in Verbindung
 mit Art. 12 Abs. 1 des Reglements über den Schutz des
 Südufers des Urnersees)
 Verstoss gegen die Schutzbestimmungen für Pflanzen
-a) mit totalem Pflückverbot (Art. 34 Abs. 1 Bst. b des Gesetzes über den Natur und Heimatschutz 17 in Verbindung mit Art. 1 und 2 der Vollzugsbestimmungen
-betreffend Pflanzenschutz und Alpenblumenverkauf 18 )
+a) mit totalem Pflückverbot (Art. 34 Abs. 1 Bst. b des Gesetzes über den Natur und Heimatschutz 19 in Verbindung mit Art. 1 und 2 der Vollzugsbestimmungen
+betreffend Pflanzenschutz und Alpenblumenverkauf 20 )
 b) mit eingeschränktem Pflückverbot (Art. 34 Abs. 1 Bst b
 des Gesetzes über den Natur und Heimatschutz in
 Verbindung mit Art. 1 und 3 der Vollzugsbestimmungen betreffend Pflanzenschutz und Alpenblumenverkauf)
 Verletzung der Schonzeiten beim Pilzesammeln
 (Art. 6 in Verbindung mit Art. 2 des Reglements über den
-Schutz wildwachsender Pilze 19 )
+Schutz wildwachsender Pilze 21 )
 Überschreiten der Höchstmengen beim Pilzesammeln
 (Art. 6 in Verbindung mit Art. 3 des Reglements über den
 Schutz wildwachsender Pilze). Ab doppelter Menge Verzeigung
 Verwendung unerlaubter Hilfsmittel beim Pilzesammeln
 (Art. 6 in Verbindung mit Art. 4 Abs. 1 Bst. b des Reglements über den Schutz wildwachsender Pilze)
 Jagd
-Nichtaufsichtragen des Jagdpatents (Art. 15 der Jagdverordnung, KJSV 20 )
+Nichtaufsichtragen des Jagdpatents (Art. 15 der Jagdverordnung, KJSV 22 )
 Nichtaufsichtragen der Abschusskarte (Art. 15 KJSV)
 Nichteinhalten der erlaubten Abschusszeiten/Tageszeit
-(Art. 14 KJSV und Art. 12 der Jagdbetriebsvorschriften 21 )
+(Art. 14 KJSV und Art. 12 der Jagdbetriebsvorschriften 23 )
 
 ___________
-16
+18
 
 RB 10.5110
 RB 10.5101
-18
-RB 10.5121
-19
-RB 10.5131
 20
-RB 40.3111
+RB 10.5121
 21
+RB 10.5131
+22
+RB 40.3111
+23
 RB 40.3121
-17
+19
 
 6
 
@@ -539,10 +548,10 @@ Schiessplatz, der vom Amt für Forst und Jagd nicht bewilligt worden ist.
 
 Fischerei
 Einmaliges Ausüben der Patentfischerei ohne gültiges
-Patent durch Erwachsene (Art. 43 Bst. a und b der Verordnung über die Fischerei 22 )
+Patent durch Erwachsene (Art. 43 Bst. a und b der Verordnung über die Fischerei 24 )
 Einmaliges Ausüben der Patentfischerei ohne gültiges
 Patent durch Jugendliche (Art. 43 Bst. a und b der Verordnung über die Fischerei)
-Nichtführen der Fischfangstatistik (Art. 43 Bst. c der Verordnung über die Fischerei) 23
+Nichtführen der Fischfangstatistik (Art. 43 Bst. c der Verordnung über die Fischerei) 25
 
 200.--
 
@@ -551,20 +560,20 @@ Nichtführen der Fischfangstatistik (Art. 43 Bst. c der Verordnung über die Fis
 4.4
 
 Fischen mit unerlaubten Fangmethoden oder Fanggeräten (Art. 43 Bst. i der Verordnung über die Fischerei in
-Verbindung mit Art. 6 Abs. 1 und 2 des Fischereireglements sowie Art. 7 Abs. 1 und 7 - 9 des Fischereireglements) 24
+Verbindung mit Art. 6 Abs. 1 und 2 des Fischereireglements sowie Art. 7 Abs. 1 und 7 - 9 des Fischereireglements) 26
 
 50.--
 
 4.5
 
 Fischen mit unerlaubten Fangmethoden oder Fanggeräten (Art. 43 Bst. i der Verordnung über die Fischerei in
-Verbindung mit Art. 6 Abs. 6 Bst. f, h, i und j des Fischereireglements sowie Art. 7 Abs. 2 - 6 des Fischereireglements) 25
+Verbindung mit Art. 6 Abs. 6 Bst. f, h, i und j des Fischereireglements sowie Art. 7 Abs. 2 - 6 des Fischereireglements) 27
 
 100.--
 
 Fischen unter Missachtung der Fangzeiten, Schonzeiten,
 Schongebiete oder Tagesfangbeschränkung (Art. 43 Bst.
-d, f, und l der Verordnung über die Fischerei) 26
+d, f, und l der Verordnung über die Fischerei) 28
 
 150.--
 
@@ -579,13 +588,13 @@ d, f, und l der Verordnung über die Fischerei) 26
 
 Gesundheitswesen
 Verstoss gegen das Rauchverbot in allgemein zugänglichen Räumen (Art. 18 Abs. 1 in Verbindung mit Art. 53
-Abs. 1 Bst. e des Gesundheitsgesetzes, GG 27 )
+Abs. 1 Bst. e des Gesundheitsgesetzes, GG 29 )
 Verkauf von Tabakwaren an Personen unter 16 Jahren
 (Art. 17 Abs. 2 Bst. b in Verbindung mit Art. 53 Abs. 1 Bst.
 e GG)
 Gastgewerbe
 Verstoss gegen die Sorge für Ruhe und Ordnung (Art. 9
-Abs. 1 in Verbindung mit Art. 22 Bst. b des Gastwirtschaftsgesetzes, GWG 28 )
+Abs. 1 in Verbindung mit Art. 22 Bst. b des Gastwirtschaftsgesetzes, GWG 30 )
 
 50.--
 
@@ -594,23 +603,23 @@ Abs. 1 in Verbindung mit Art. 22 Bst. b des Gastwirtschaftsgesetzes, GWG 28 )
 250.--
 
 ___________
-22
+24
 
 RB 40.3211
 Fassung gemäss RRB vom 20. Oktober 2009, in Kraft gesetzt auf den 1. Januar 2010
 (AB vom 6. November 2009).
-24
-Redaktionelle Änderung (AB vom 27. November 2009)
-25
-Redaktionelle Änderung (AB vom 27. November 2009)
 26
+Redaktionelle Änderung (AB vom 27. November 2009)
+27
+Redaktionelle Änderung (AB vom 27. November 2009)
+28
 Eingefügt durch RRB vom 20. Oktober 2009, in Kraft gesetzt auf den 1. Januar 2010
 (AB vom 6. November 2009).
-27
+29
 RB 30.2111
-28
+30
 RB 70.2111
-23
+25
 
 9
 
@@ -638,7 +647,7 @@ Verstoss gegen die Pflicht, eine Auswahl an alkoholfreien
 Getränken preisgünstiger anzubieten als das billigste alkoholhaltige Getränk in der gleichen Menge (Art. 11 Abs.
 2 in Verbindung mit Art. 22 Bst. b GWG)
 
-30
+32
 
 100.--
 
@@ -677,8 +686,8 @@ Gastwirtschaften oder an gastgewerblichen Veranstaltungen (Art. 14 Abs. 3 in Ver
 Binnenschifffahrt
 Überschreiten der erlaubten Geschwindigkeit innerhalb
 der inneren Uferzone (Art. 40 Abs. 1 des Bundesgesetzes
-über die Binnenschifffahrt [BSG] 29 in Verbindung mit Art.
-53 Abs. 1 Bst. b der Binnenschifffahrtsverordnung,BSV 30 )
+über die Binnenschifffahrt [BSG] 31 in Verbindung mit Art.
+53 Abs. 1 Bst. b der Binnenschifffahrtsverordnung,BSV 32 )
 Überschreiten der erlaubten Geschwindigkeit innerhalb
 der äusseren Uferzone (Art. 40 Abs. 1 BSG in Verbindung
 mit Art. 53 Abs. 1 Bst. b BSV)
@@ -694,7 +703,7 @@ Alkoholabgabe an
 a) offensichtlich Betrunkene (Art. 12 Abs. 1 Bst. a in Verbindung mit Art. 22 Bst. c GWG)
 
 ___________
-29
+31
 
 150.--
 
@@ -708,7 +717,7 @@ ___________
 7.4
 
 Verbotene Längsfahrt mit Motorschiff innerhalb der inneren Uferzone (Art. 40 Abs. 1 BSG in Verbindung mit Art.
-53 Abs. 1 Bst. a BSV und Art. 10 der interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstätter31
+53 Abs. 1 Bst. a BSV und Art. 10 der interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstätter33
 see )
 Wasserskifahren und Schleppen
 a) ohne die erforderliche geeignete Begleitperson (Art. 40
@@ -771,7 +780,7 @@ Segelfläche über 15 m
 200.--
 
 ___________
-31
+33
 
 RB 50.2211
 
@@ -804,7 +813,7 @@ Nichtmitführen der vorgeschriebenen Mindestausrüstung
 Missachten der Verbotszonen Isleten und Strandbad
 Flüelen in der Zeit vom 1. Juni bis zum 30. September
 (Art. 48 BSG in Verbindung mit Art. 4 und 5 des Reglements über die Beschränkung der Schifffahrt und des
-Surfersports 32 )
+Surfersports 34 )
 a) Befahren einer Verbotszone mit Ruderboot, Surfbrett
 oder Schiff, für das keine Schiffsführerprüfung notwendig ist
 b) Befahren einer Verbotszone mit Schiff, für das eine
@@ -829,7 +838,7 @@ ohne Bewilligung (Art. 46 BSG in Verbindung mit Art. 105
 Abs. 2 BSV)
 
 ___________
-32
+34
 
 RB 50.2115
 
