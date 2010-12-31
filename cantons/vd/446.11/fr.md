@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "446.11"
 title: "LOI sur les activités culturelles"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/91609/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/91610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18390"
 format: "pdf"
 ---
@@ -154,38 +154,18 @@ SECTION II
 ARCHIVES CANTONALES
 
 Art. 12
-Mission
-1
-Les Archives cantonales Aont notamment pour mission:
-1. de conserver les documents d'archives appartenant ou confiés à l'Etat;
-2. de veiller, autant que possible, à ce qu'aucun document historique de valeur se trouvant en possession des
-communes, d'institutions privées ou de particuliers ne coure le risque d'être perdu;
-3. de rechercher, de dresser l'inventaire des documents cités sous chiffre 2 ci-dessus, inventaire dont elles assurent
-la publication, et de proposer aux institutions privées ou aux particuliers toutes mesures utiles à leur
-conservation et, s'il y a lieu, leur dépôt ou leur don aux Archives cantonales;
-4. de recevoir, en don ou en dépôt, et de conserver les documents présentant un intérêt historique évident que des
-communes, des institutions privées, des familles ou des particuliers désirent leur remettre;
-5. de permettre, tant pour les besoins administratifs que pour la recherche historique, la consultation des
-documents qu'elles détiennent.
-Art. 13
-Inspection des archives
-1
-Le directeur des Archives cantonales est chargé d'inspecter périodiquement les archives particulières des diverses autorités
-cantonales et communales.
-2
 
-Sur sa proposition, le Conseil d'Etat peut ordonner toutes mesures utiles à la conservation des documents de ces archives.
+…
+
+Art. 13
+
+…
 
 Art. 14
-Consultation des documents
-1
-Le Conseil d'Etat règle la consultation des documents des Archives cantonales A.
 
-Culture, encouragement à la culture
+…
 
 SECTION III
-
-446.11
 
 BIBLIOTHÈQUE CANTONALE ET UNIVERSITAIRE
 
@@ -207,6 +187,11 @@ l'Etat.
 La Bibliothèque cantonale et universitaire peut aussi recevoir en dépôt des manuscrits précieux que leurs propriétaires
 désirent mettre en sécurité. Elle recueille et assure la conservation des documents (imprimés, éditions rares, manuscrits,
 etc.) qui lui sont confiés en vertu de la loi sur la dation en paiement d'impôts sur les successions et les donations C.
+
+Culture, encouragement à la culture
+
+446.11
+
 Art. 16
 Relations avec les universités
 1
@@ -269,10 +254,7 @@ Il est alimenté:
 
 Il est géré par le Département des finances.
 
-446.11
 SECTION V
-
-L. activités culturelles
 
 AUTRES MUSÉES CANTONAUX
 
@@ -294,6 +276,10 @@ Les autres musées cantonaux sont:
 2
 
 Le Conseil d'Etat peut créer d'autres musées.
+
+446.11
+
+L. activités culturelles
 
 Art. 22
 Mission
@@ -359,10 +345,6 @@ Il est appelé à donner son préavis sur:
 2. les questions touchant les buts, la structure, l'organisation et le plan d'études de l'Ecole;
 3. le choix du corps enseignant.
 
-Culture, encouragement à la culture
-
-446.11
-
 Art. 27
 Fonds de l'Ecole cantonale d'art de Lausanne 1
 1
@@ -379,7 +361,11 @@ Il est alimenté:
 
 Il est géré par le Département des finances.
 
+Culture, encouragement à la culture
+
 Chapitre III
+
+446.11
 
 Activités culturelles des communes et des personnes et institutions privées
 
@@ -453,11 +439,6 @@ Coordination et collaboration
 1
 L'Etat veille à une coordination judicieuse des efforts culturels et des moyens mis en oeuvre, en tenant compte de la
 variété des formes de l'expression artistique.
-
-446.11
-
-L. activités culturelles
-
 2
 
 Il stimule la collaboration entre les communes dans le domaine culturel. A cet effet, il les encourage à se grouper afin de
@@ -475,6 +456,10 @@ expressément prévues au budget annuel.
 2
 
 L'utilisation de ce fonds est réglée par le Conseil d'Etat.
+
+446.11
+
+L. activités culturelles
 
 Art. 34
 Ressources
@@ -548,11 +533,6 @@ pouvant être utilisés pour la formation culturelle;
 communes ou des institutions privées;
 7. l'utilisation, d'entente avec les autorités compétentes, de la radio, de la télévision ainsi que d'autres moyens
 audio-visuels pour la formation culturelle.
-
-Culture, encouragement à la culture
-
-446.11
-
 Art. 39
 Financement
 1
@@ -571,6 +551,11 @@ Art. 41
 Participation des communes
 1
 L'Etat peut subordonner l'octroi de son aide à une participation financière appropriée de la ou des communes intéressées.
+
+Culture, encouragement à la culture
+
+446.11
+
 Art. 42
 Coordination
 1
