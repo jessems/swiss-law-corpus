@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118563/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/118575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -56,9 +56,9 @@ Kappelen
 
 Kappelen
 
-Lyss
+Lyss [Fassung vom 25. 11. 2010]
 
-Lyss
+Lyss (ohne Ortschaft Busswil)
 
 Meikirch
 
@@ -102,9 +102,10 @@ Lotzwil
 Obersteckholz
 Rütschelen
 
-Madiswil
+Madiswil [Fassung vom 27. 4. 2010]
 
 Madiswil
+(ohne die Ortsteile Leimiswil und Kleindietwil)
 
 Melchnau
 
@@ -117,11 +118,11 @@ Roggwil
 
 Roggwil BE
 
-Rohrbach
+Rohrbach [Fassung vom 27. 4. 2010]
 
 Auswil
-Kleindietwil
-Leimiswil
+Ortsteile Kleindietwil und
+Leimiswil der Einwohnergemeinde Madiswil
 Rohrbach
 Rohrbachgraben
 
@@ -181,8 +182,8 @@ durch den Könizbergwald der Grenze der mit der Einwohnergemeinde Bern vereinigt
 Einwohnergemeinde Bümpliz folgend bis zur Weissensteinstrasse. Anschliessend am Südrand der
 Weissensteinstrasse, zwischen den Liegenschaften Freiburgstrasse Nrn. 176 und 180 hindurch, südlich
 der Bahnlinie Bern–Freiburg und der westlichen Marche der Liegenschaft BN-Depot entlang, östlich der
-Badeanstalt Weyermannshaus vorbei und an den Bremgartenwald östlich der Einmündung der
 
+Badeanstalt Weyermannshaus vorbei und an den Bremgartenwald östlich der Einmündung der
 Stöckackerstrasse in die Murtenstrasse. Schliesslich folgt sie dem westlichen Rand des Bremgartenwaldes
 bis in die Wohlenstrasse.
 e Kirchgemeinde Heiliggeist
@@ -243,8 +244,8 @@ dieser entlang zum Haus Englische Anlagen Nr. 5 (westliche Marche), von hier in 
 von da dem Aareufer entlang nach Schwellenmätteli, Kirchenfeldbrücke, Fricktreppe, Badgasse,
 Bubenbergrain, Junkerngasshalde, Nydeggtreppe, Nydegggasse, Schutzmühle (einschliessend Haus
 Postgasse Nr. 10), von hier in gerader Richtung über die Aare, durch die Altenbergstrasse (Gebäude Nr. 3
-bis und mit Nr. 120) nach Altenbergsteg, über die Mitte der Rabbentaltreppe, zwischen den
 
+bis und mit Nr. 120) nach Altenbergsteg, über die Mitte der Rabbentaltreppe, zwischen den
 Liegenschaften Nrn. 69 und 71 bis zur Mitte der Rabbentalstrasse, dieser Strasse in östlicher Richtung
 entlang bis vor Haus Nr. 54, an dessen westlicher March hoch (unter Ausschluss von Oberweg und
 Sonnenbergstrasse Nrn. 17–21 ) bis zur Sonnenbergstrassenmitte und durch diese, die Schänzli- und
@@ -349,10 +350,11 @@ Büren a.d.A. und Meienried
 Büren an der Aare
 Meienried
 
-Diessbach
+Diessbach [Fassung vom 25. 11. 2010]
 
 Büetigen
-Busswil bei Büren
+Ortschaft Busswil bei Büren der
+Einwohnergemeinde Lyss
 Diessbach bei Büren
 Dotzigen
 
@@ -459,7 +461,7 @@ La Ferrière
 
 Renan
 
-Renan (BE)
+Renan BE
 
 Rondchâtel
 
@@ -943,9 +945,10 @@ Saanen
 Saanen
 
 21. Amtsbezirk Schwarzenburg
-Albligen
+Albligen [Fassung vom 19. 10. 2010]
 
-Albligen
+Ortsteil Albligen der Einwohnergemeinde
+Schwarzenburg
 
 Guggisberg
 
@@ -955,9 +958,9 @@ Rüschegg [Fassung vom 16. 4. 2003]
 
 Rüschegg
 
-Wahlern
+Wahlern [Fassung vom 19. 10. 2010]
 
-Wahlern
+Schwarzenburg (ohne den Ortsteil Albligen)
 
 22. Amtsbezirk Seftigen
 Belp, Belpberg und Toffen
@@ -1156,10 +1159,10 @@ e Paroisse française de Thoune [Fassung vom 16. 4. 2003]
 Diese umfasst alle Konfessionsangehörigen französischer Sprache der Amtsbezirke Thun, Burgdorf,
 Frutigen, Interlaken, Oberhasli, Nieder- und Obersimmental, Saanen, Signau und Trachselwald.
 Kirchgemeinde
+25. Amtsbezirk Trachselwald
 
 Einwohnergemeinde
 
-25. Amtsbezirk Trachselwald
 Affoltern i. E.
 
 Affoltern im Emmental
@@ -1214,11 +1217,10 @@ Wyssachen
 Wyssachen
 
 26. Amtsbezirk Wangen
-Herzogenbuchsee [Fassung vom 29. 4. 2008]
+Herzogenbuchsee [Fassung vom 10. 8. 2010]
 
 Berken
 Bettenhausen
-Bollodingen
 Graben
 Heimenhausen
 Hermiswil
@@ -1258,8 +1260,8 @@ Im Sinne von Artikel 12 des Gesetzes vom 6. Mai 1945 über die bernischen Landes
 bestehen in Bern, Biel und Thun evangelisch-reformierte Gesamtkirchgemeinden, die in Artikel 1 näher
 umschrieben werden.
 Art. 3
-Namen der Kirchgemeinden
 
+Namen der Kirchgemeinden
 1 Jede Kirchgemeinde hat den Namen zu führen, mit dem sie im vorliegenden Erlass bezeichnet ist.
 2 Amtliche Drucksachen mit nicht übereinstimmenden Kirchgemeindenamen sind entsprechend
 
@@ -1316,9 +1318,9 @@ BAG 03–116, in Kraft am 1. 1. 2004
 BAG 06–98, in Kraft am 1. 1. 2007
 16.10.2007 GRB
 BAG 07–138, in Kraft am 1. 1. 2008
+
 16.10.2007 GRB
 BAG 07–139, in Kraft am 1. 1. 2008
-
 29.4.2008 GRB
 BAG 08–59, in Kraft am 1. 1. 2009
 5.8.2008 GRB
@@ -1337,3 +1339,11 @@ BAG 09–80, in Kraft am 1. 1. 2010
 BAG 09–82, in Kraft am 1. 1. 2010
 13.10.2009 GRB
 BAG 09–107, in Kraft am 1. 1. 2010
+27.4.2010 GRB
+BAG 10–42, in Kraft am 1. 1. 2011
+10.8.2010 GRB
+BAG 10–110, in Kraft am 1. 1. 2011
+25.11.2010 GRB
+BAG 10–112, in Kraft am 1. 1. 2011
+19.10.2010 GRB
+BAG 10–111, in Kraft am 1. 1. 2011

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118563/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/118575/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -55,9 +55,9 @@ Kappelen
 
 Kappelen
 
-Lyss
+Lyss [Teneur du 25. 11. 2010]
 
-Lyss
+Lyss (sans la localité de Busswil)
 
 Meikirch
 
@@ -101,9 +101,10 @@ Lotzwil
 Obersteckholz
 Rütschelen
 
-Madiswil
+Madiswil [Teneur du 27. 4. 2010]
 
-Madiswil
+Madiswil (sans les secteurs de Leimiswil et de
+Kleindietwil)
 
 Melchnau
 
@@ -116,11 +117,11 @@ Roggwil
 
 Roggwil (BE)
 
-Rohrbach
+Rohrbach [Teneur du 27. 4. 2010]
 
 Auswil
-Kleindietwil
-Leimiswil
+Les secteurs de Kleindietwil et de Leimiswil de la
+commune municipale de Madiswil
 Rohrbach
 Rohrbachgraben
 
@@ -409,7 +410,8 @@ Meienried
 Diessbach
 
 Büetigen
-Busswil bei Büren
+Localité de Busswil bei Büren de la commune de
+Lyss [Teneur du 25. 11. 2010]
 Diessbach bei Büren
 Dotzigen
 
@@ -998,7 +1000,8 @@ Saanen
 21. District de Schwarzenbourg
 Albligen
 
-Albligen
+Localité d'Albligen de la commune municipale de
+Schwarzenburg [Teneur du 19. 10. 2010]
 
 Guggisberg
 
@@ -1010,7 +1013,8 @@ Rüschegg
 
 Wahlern
 
-Wahlern
+Schwarzenburg (sans la localité d'Albligen)
+[Teneur du 19. 10. 2010]
 
 22. District de Seftigen [Teneur du 5. 8. 2008]
 Belp, Belpberg und Toffen
@@ -1255,10 +1259,10 @@ Lützelflüh, sans le territoire de Lauterbach
 [Teneur du 16. 4. 2003]
 
 Rüegsau
-Sumiswald
 
 Rüegsau
 
+Sumiswald
 Cette paroisse comprend la commune municipale de Sumiswald, à l'exception des territoires rattachés à la
 paroisse de Wasen. La limite par rapport à la paroisse de Wasen part de la limite communale SumiswaldDürrenroth, à l'angle nord de l'immeuble feuillet Sumiswald 766; elle suit exclusivement les limites des
 immeubles jusqu'à la limite communale Sumiswald-Trachselwald. Les immeubles feuillets Sumiswald 766,
@@ -1286,11 +1290,10 @@ Wyssachen
 Wyssachen
 
 26. District de Wangen [Teneur du 29. 4. 2008]
-Herzogenbuchsee
+Herzogenbuchsee [Teneur du 10. 8. 2010]
 
 Berken
 Bettenhausen
-Bollodingen
 Graben
 Heimenhausen
 Hermiswil
@@ -1430,3 +1433,15 @@ paroisse du nom de Deutschsprachige evangelisch-reformierte Kirchgemeinde Biel; 
 13.10.2009 AGC
 ROB 09–107 (ch. 3); AGC concernant la fusion des communes municipales d'Untersteckholz et de
 Langenthal en une commune municipale du nom de Langenthal; en vigueur dès le 1. 1. 2010
+27.4.2010 AGC
+ROB 10–42 (ch. 3); AGC concernant la fusion des communes municipales de Kleindietwil, de Leimiswil et
+de Madiswil en une commune municipale du nom de Madiswil; en vigueur dès le 1. 1. 2011
+10.8.2010 AGC
+ROB 10–110 (ch. 3); AGC concernant la fusion des communes municipales de Bettenhausen et de
+Bollodingen en une commune municipale du nom de Bettenhausen; en vigueur dès le 1. 1. 2011
+19.10.2010 AGC
+ROB 10–111 (ch. 4); AGC concernant la fusion des communes municipales de Wahlern et d'Albligen en
+une commune municipale du nom de Schwarzenburg; en vigueur dès le 1. 1. 2011
+25.11.2010 AGC
+ROB 10–112 (ch. 3); AGC concernant la fusion des communes municipales de Busswil et de Lyss en une
+commune municipale du nom de Lyss; en vigueur dès le 1. 1. 2011
