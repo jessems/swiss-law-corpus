@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.315.3"
 title: "RÈGLEMENT relatif à la rémunération de certains collaborateurs et magistrats de l’Etat de Vaud"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/135346/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/135351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24201"
 format: "pdf"
 ---
 
-Adopté le 28.11.2008, entrée en vigueur le 01.12.2008 - Etat au 01.01.2010 (en vigueur)
+Adopté le 28.11.2008, entrée en vigueur le 01.12.2008 - Etat au 01.01.2011 (en vigueur)
 
 RÈGLEMENT
 172.315.3
@@ -27,20 +27,18 @@ vu le préavis du Département des finances et des relations extérieures
 arrête
 
 Art. 1
-Champ d’application
+Champ d’application 2
 1
-Le présent règlement s’applique aux fonctions de l’enseignement dans les hautes écoles et à la Haute école pédagogique,
-aux substituts du ministère public, aux substituts du juge d’instruction cantonal, aux juges d’instruction, aux juges
-d’application des peines et aux préfets.
+Le présent règlement s'applique aux fonctions de l'enseignement dans les hautes écoles et à la Haute école pédagogique,
+aux juges d'application des peines et aux préfets.
 Art. 2
 1
 
 Le Conseil d’Etat définit le niveau des fonctions pour les catégories mentionnées à l’article 1.
-
-2
-
 L’examen du niveau des fonctions de l’enseignement de la HEP relèvera de la compétence de la Commission d’évaluation
 des fonctions dès qu’elle sera constituée.
+2
+
 Art. 3
 Echelle des salaires
 1
@@ -49,35 +47,31 @@ Art. 4
 
 Salaire
 a) modalités
+
 1
+
 Le droit au salaire prend naissance le jour où le contrat prend effet. Il s’éteint le jour où le contrat prend fin.
+Le salaire annuel est payé en treize fois.
+3
+Un décompte est établi lorsque le montant du salaire est modifié.
+4
+En cas d’activité à temps partiel, le salaire est calculé au prorata.
 2
 
-Le salaire annuel est payé en treize fois.
-
-3
-
-Un décompte est établi lorsque le montant du salaire est modifié.
-
-4
-
-En cas d’activité à temps partiel, le salaire est calculé au prorata.
+Art. 5
 
 b) 13ème salaire
-Art. 5
+
 1
+
 Le 13ème salaire est égal au douzième du salaire annuel.
-2
-
-Il est versé au mois de décembre, sous réserve d’une cessation d’activité en cours d’année, auquel cas il est versé au
-moment du départ, prorata temporis.
+…
 3
-
 Pour le personnel auxiliaire rémunéré à l’heure, le supplément prévu à l’alinéa premier est versé en même temps que le
 salaire.
 4
-
 Le 13ème salaire est pris en compte pour la détermination du salaire cotisant au sens de la loi sur la Caisse de pensions A.
+2
 
 Art. 6
 Salaire initial
@@ -85,28 +79,24 @@ Salaire initial
 Le salaire initial correspond au minimum prévu pour la fonction. Toutefois, le Conseil d’Etat peut le fixer à un niveau
 plus élevé, en raison notamment des connaissances spéciales ou de l’activité antérieure du collaborateur.
 2
-
 Le Service du personnel fixe le salaire initial.
-
 Art. 7
 Augmentation annuelle 1
 1
 Au début de chaque année civile, et après au moins six mois d’activité, le collaborateur obtient une augmentation
 ordinaire de salaire. L’augmentation est accordée au collaborateur qui, au 1er janvier, a au moins six mois d’activité.
 2
-
 L'augmentation ordinaire de salaire est indiquée dans l'annexe.
+3
+En cas de promotion en cours d’année, l’augmentation annuelle est calculée sur la nouvelle classe de traitement. Pour le
+collaborateur dont la fonction, sans être divisée en catégories, est colloquée sur plusieurs classes de traitement,
+l’augmentation annuelle se calcule par rapport à l’amplitude de la classe inférieure jusqu’au moment où le collaborateur
+atteint le minimum de la classe supérieure.
 
 172.315.3
 
 R. rémunération collaborateurs et magistrats
 
-3
-
-En cas de promotion en cours d’année, l’augmentation annuelle est calculée sur la nouvelle classe de traitement. Pour le
-collaborateur dont la fonction, sans être divisée en catégories, est colloquée sur plusieurs classes de traitement,
-l’augmentation annuelle se calcule par rapport à l’amplitude de la classe inférieure jusqu’au moment où le collaborateur
-atteint le minimum de la classe supérieure.
 4
 
 En cas de congé non payé de plus de 3 mois, l’augmentation annuelle ordinaire de salaire est réduite proportionnellement
@@ -115,12 +105,9 @@ Art. 8
 Modification du cahier des charges et promotion
 1
 Lorsque le cahier des charges du collaborateur est modifié au point qu’il implique un changement de fonction :
-a.
-
-le salaire nominal du collaborateur est maintenu si la nouvelle fonction est inférieure à la précédente et que le
+a. le salaire nominal du collaborateur est maintenu si la nouvelle fonction est inférieure à la précédente et que le
 changement n’est pas imputable au collaborateur ;
-b. en cas de promotion, le nouveau salaire est au moins égal à l’ancien, majoré d’une augmentation annuelle
-ordinaire.
+b. en cas de promotion, le nouveau salaire est au moins égal à l’ancien, majoré d’une augmentation annuelle ordinaire.
 2
 La promotion est soumise au préavis du Service du personnel.
 Art. 9
@@ -129,33 +116,22 @@ Augmentation et blocage du salaire (LPers art. 26, al. 3 et 4)
 L’autorité d’engagement peut octroyer au collaborateur dont les prestations sont particulièrement élevées une ou deux
 augmentations annuelles supplémentaires, sans dépasser le salaire maximum de la classe finale prévue pour la fonction.
 2
-
 La justification des prestations particulièrement élevées est consignée dans un document ad hoc.
-
 3
-
 Les augmentations prennent effet au début de l’année civile.
-
 4
-
 Pour décider du blocage du salaire en cas de prestations insuffisantes, l’autorité d’engagement procède conformément à
 l’alinéa 2.
 5
-
 L’augmentation supplémentaire et le blocage du salaire sont soumis préavis du Service du personnel.
-
 Art. 10
 Indemnité pour dépenses de service
 1
 Le collaborateur a droit au remboursement des dépenses et débours que son activité rend nécessaires.
 2
-
 Le Conseil d’Etat décide des cas dans lesquels le remboursement est dû et sur quelle base le montant en est fixé.
-
 3
-
 Une indemnité de déménagement peut être accordée au collaborateur transféré.
-
 Art. 11
 Indemnité pour travaux spéciaux (LPers art. 28)
 1
@@ -163,32 +139,24 @@ Lorsque le collaborateur est appelé à effectuer des travaux spéciaux imposés
 travail, qui implique notamment un effort particulier ou un désagrément, il perçoit une indemnité dont le montant est fixé
 par l’autorité d’engagement sur préavis du Service du personnel.
 2
-
 Une indemnité pour service de piquet est versée selon des modalités fixées par le Conseil d’Etat.
-
 Art. 12
 Indemnité pour remplacement dans une fonction supérieure
 1
 Lorsque le collaborateur est appelé à remplacer le titulaire d’une fonction supérieure pour un délai équivalent ou supérieur
 à trois mois, il perçoit une indemnité dès le premier jour du remplacement.
 2
-
 En règle générale, le montant de l’indemnité est égal à la moitié de la différence entre le minimum du salaire prévu pour
 sa fonction habituelle et le minimum du salaire de la fonction dans laquelle se fait le remplacement.
 3
-
 Lorsque le remplacement est inférieur à trois mois, l’article 11, alinéa 1 s’applique.
-
 Art. 13
 Prestations en nature
 1
 La rémunération comprend les prestations en nature (logement, entretien, etc.) que fournit éventuellement l’Etat.
 2
-
 Lorsqu’un collaborateur bénéficie de telles prestations, son salaire peut être réduit pour en tenir compte en tout ou partie.
-
 3
-
 Le Conseil d’Etat fixe le montant ou les bases de la déduction, par dispositions générales ou décision d’espèce. Il tient
 équitablement compte de toutes les circonstances, notamment de l’importance et de la valeur des prestations, du coût de la
 vie, de la composition de la famille bénéficiaire et des avantages et inconvénients résultant du fait que le collaborateur doit
@@ -367,18 +335,15 @@ Augmentation
 annuelle
 s/13 mois
 
+en vigueur
+Etat au 01.01.2011
+
 Tableau des modifications ( RRCM )
 
 172.315.3
 
-en vigueur
-Etat au 01.01.2010
-
 Règlement relatif à la rémunération de certains collaborateurs et
 magistrats de l’Etat de Vaud (RRCM)
-
-172.315.3-01
-
 du 28.11.2008
 
 (RA/FAO 02.12.2008)
@@ -387,7 +352,10 @@ ev le 01.12.2008
 
 (RA/FAO 02.12.2008)
 
+172.315.3-01
+
 modif. en
+bloc le 16.12.2009
 
 (RA/FAO 25/29.12.2009)
 
@@ -395,46 +363,87 @@ ev le 01.01.2010
 
 (RA/FAO 25/29.12.2009)
 
-bloc le 16.12.2009
 Art.
 Annexe
-7
 
 Alinéa(s)
 
 En vigueur le
 
+Etat
+Modification
+
+historique
+
+7
+
 2
+
+Modification
+
+historique
 
 172.315.3-02
 
 modif. en
-
-Etat
-Modification
-Modification
+bloc le 19.05.2010
 
 (RA/FAO 15.06.2010)
-
-historique
-historique
 
 ev le 01.01.2011
 
 (RA/FAO 15.06.2010)
-
-bloc le 19.05.2010
 Actes liés
+
 Art.
 1
 
 Alinéa(s)
 1
 
+172.315.3-03
+
+En vigueur le
+
+modif. en
+bloc le 26.04.2017
+
+Etat
+Modification
+
+(RA/FAO 05.05.2017)
+
+historique
+
+ev le 01.06.2017
+
+(RA/FAO 05.05.2017)
+Actes liés
+
+Art.
+Annexe
+
+Alinéa(s)
+
+5
+5
+
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+1
+
+Modification
+
+historique
+
+2
+
+Abrogation
 
 historique
 
@@ -449,17 +458,32 @@ lien vers acte en vigueur
 Règlement relatif à la rémunération de certains collaborateurs et magistrats de
 l’Etat de Vaud (RRCM)
 du 28.11.2008
+
 Préambule
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
-Comm. B : Loi du 30.11.1954 sur l'organisation du ministère public ( RSV 173.21)
-Comm. C : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
-Comm. D : Loi du 27.03.2007 sur les préfets et les préfectures ( RSV 172.165)
 
 Art. 5
 
+Comm. A :
+
+Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
+
+Comm. B :
+
+Actuellement Loi du 19.05.2009 sur le Ministère public ( RSV 173.21)
+
+Comm. C :
+
+Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
+
+Comm. D :
+
+Loi du 27.03.2007 sur les préfets et les préfectures ( RSV 172.165)
+
 lien vers article
 
-Comm. A : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
+Comm. A :
+
+Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (RSV 172.43)
 
 Echelle des salaires 2009
 Echelle officielle 13ème non compris
@@ -628,3 +652,113 @@ Maximum
 Augmentation
 annuelle
 s/13 mois
+
+Echelle des salaires avril 2017
+Echelle salaires annuels 13e compris
+Salaire
+Classe
+
+Minimum
+
+Maximum
+
+Augmentation
+annuelle
+s/13 mois
+
+1
+2
+3
+4
+5
+
+42 271.43 332.44 392.45 452.46 509.-
+
+51 592.53 294.55 059.56 869.58 747.-
+
+967.967.967.967.967.-
+
+6
+7
+8
+9
+10
+
+47 569.48 528.49 584.50 644.52 155.-
+
+60 689.62 684.64 760.66 895.69 102.-
+
+967.967.967.1 016.1 059.-
+
+11
+12
+13
+14
+15
+
+53 812.55 605.57 399.59 421.61 458.-
+
+71 385.74 184.77 097.80 124.83 264.-
+
+1 098.1 163.1 233.1 294.1 364.-
+
+16
+17
+18
+19
+20
+
+63 497.65 679.67 717.69 753.71 934.-
+
+86 106.89 483.92 995.96 645.100 442.-
+
+1 414.1 488.1 579.1 682.1 783.-
+
+21
+22
+23
+24
+25
+
+74 015.76 112.78 356.80 452.82 558.-
+
+104 381.108 480.112 705.117 065.121 606.-
+
+1 896.2 022.2 148.2 288.2 439.-
+
+26
+27
+28
+29
+30
+
+84 381.86 621.88 849.91 237.93 469.-
+
+126 321.131 225.136 321.141 617.147 117.-
+
+2 622.2 788.2 968.3 150.3 351.-
+
+31
+32
+
+95 709.98 095.-
+
+152 837.158 784.-
+
+3 571.3 792.-
+
+HC 1
+HC 2
+HC 3
+HC 4
+HC 5
+
+133 473.139 895.146 560.153 497.160 702.-
+
+164 961.171 381.178 050.184 980.192 189.-
+
+1 968.1 968.1 968.1 968.1 968.-
+
+Indice de l’échelle * : 110.18 (base mai 2000)
+Indice réel octobre 2016 : 106.98 (base mai 2000)
+* Décret relatif à la recapitalisation de la CPEV
