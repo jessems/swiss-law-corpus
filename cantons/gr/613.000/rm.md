@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "rm"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/43986/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/43990/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -31,9 +31,9 @@ ziuns da la polizia chantunala.
 2
 Las incumbensas da polizia da las vischnancas na vegnan betg tangadas
 da questa lescha, uschenavant ch'ella na cuntegna naginas disposiziuns divergentas.
-3
-Per las activitads da la polizia giudiziala en la procedura penala valan las
-prescripziuns da la lescha davart la procedura penala 3).
+3 3)
+Per las activitads da la polizia giudiziala en la procedura penala valan
+las prescripziuns dal cudesch da procedura penala e da la lescha introductiva chantunala.
 Art. 2
 Incumbensas
 La polizia chantunala ademplescha las suandantas incumbensas:
@@ -45,18 +45,19 @@ c) Ella fa ils scleriments necessaris gia avant che cumenzar cun las retschertga
 d) Ella procura per ina surveglianza e direcziun adequata dal traffic sin
 via e prenda mesiras per la prevenziun d'accidents e per quietar il
 traffic.
-e) Ella gida umans ch'èn directamain periclitads areguard il corp e la vita u ch'èn autramain en privel.
 1) DG 110.100
 2) pagina 859
-3) DG 350.000
+3) versiun tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2436; entrà en
 
-1-1-2010
+vigur il 1. da schaner 2011
+1-1-2011
 
 1
 
 613.000
 
 Lescha da polizia dal chantun Grischun
+e)
 f)
 g)
 h)
@@ -74,6 +75,7 @@ cun las vischnancas
 
 2
 
+Ella gida umans ch'èn directamain periclitads areguard il corp e la vita u ch'èn autramain en privel.
 Ella garantescha la direcziun da l'acziun, sch'in accident u in cas d'urgenza pretenda l'acziun da polizia, da pumpiers e d'ulteriuras organisaziuns.
 Ella porscha sustegn da polizia a chaschun da grondas occurrenzas.
 Ella ademplescha autras incumbensas ch'èn surdadas ad ella tras la
@@ -88,6 +90,7 @@ communala.
 Sche la polizia communala ademplescha sias incumbensas en unifurma u
 armada, è necessaria ina furmaziun da polizia adequata.
 Art. 4
+1
 La regenza è autorisada da far cunvegnas administrativas cun la confederaziun e cun ils chantuns sco er cun l'exteriur vischin davart la collavuraziun da la polizia.
 2
 Ella po dumandar auters chantuns, la confederaziun e l'exteriur vischin
@@ -103,8 +106,6 @@ cumandant da polizia.
 La polizia chantunala collavura directamain cun ils organs da polizia e
 cun las autoritads da segirezza dals chantuns, da la confederaziun e da
 l'exteriur.
-1
-
 Art. 5
 La polizia chantunala po pretender la cooperaziun dals organs da la
 polizia communala tar incumbensas da la polizia concernent l'urden e la
@@ -117,18 +118,18 @@ senn.
 Sin dumonda d'ina vischnanca po la regenza reglar contractualmain che
 la polizia chantunala surpiglia cunter indemnisaziun permanentamain las
 incumbensas da la polizia communala.
-4
-Ella po reglar contractualmain cun ina vischnanca che las incumbensas
-da la polizia chantunala vegnian surdadas cunter indemnisaziun a la poli1
+1
 
-1-1-2010
+1-1-2011
 
 Lescha da polizia dal chantun Grischun
 
 613.000
 
-zia communala, uschenavant che quai para dad esser raschunaivel per la
+Ella po reglar contractualmain cun ina vischnanca che las incumbensas
+da la polizia chantunala vegnian surdadas cunter indemnisaziun a la polizia communala, uschenavant che quai para dad esser raschunaivel per la
 chaussa e che las premissas organisatoricas e persunalas èn ademplidas.
+4
 
 II.
 
@@ -177,16 +178,15 @@ Per ademplir ina incumbensa da polizia po la polizia chantunala fermar Fermar, c
 ina persuna, constatar sia identitad e sclerir, sch'ella vegn tschertgada u l'identitad
 sch'i vegnan tschertgads ses vehichel u animals ed auters objects ch'ella
 porta cun sai.
-2
-Sin dumonda è la persuna fermada obligada da far indicaziuns davart sia
-persuna, da mussar attests d'identitad ch'ella porta cun sai, da mussar
-1-1-2010
+1-1-2011
 
 3
 
 613.000
 
 Lescha da polizia dal chantun Grischun
+Sin dumonda è la persuna fermada obligada da far indicaziuns davart sia
+persuna, da mussar attests d'identitad ch'ella porta cun sai, da mussar
 objects ch'ella tegna en salv e d'avrir recipients e vehichels per quest intent.
 3
 La polizia chantunala po manar la persuna fermada al post da servetsch,
@@ -196,6 +196,7 @@ fetschia indicaziuns faussas sco er portia illegalmain cun sai objects u vehiche
 4
 La polizia chantunala po arrestar temporarmain la persuna pertutgada en
 ils cas numnads en l'alinea 3, per maximalmain 12 uras.
+2
 
 Interrogaziun,
 citaziun e preschentaziun
@@ -232,7 +233,7 @@ corporals caracteristics, mesiraziuns, registraziuns fotograficas, emprovas
 da la scrittira e da la vusch sco er emprovas dal DNA tenor las prescripziuns da la confederaziun.
 1
 
-1-1-2010
+1-1-2011
 
 Lescha da polizia dal chantun Grischun
 
@@ -281,7 +282,7 @@ impedir u eliminar ina periclitaziun considerabla da la segirezza publica e da l
 b) quai è necessari per impedir ch'in fatg penal grev imminent e smanatschant vegnia commess u cuntinuà;
 c) ella è sa retirada u vul sa retrair tras fugia da l'execuziun d'in chasti
 che privescha da la libertad u d'ina mesira che privescha da la libertad;
-1-1-2010
+1-1-2011
 
 5
 
@@ -315,9 +316,11 @@ b) sto vegnir communitgada al presidi da la dretgira districtuala e, premess che
 entaifer 24 uras;
 c) sto vegnir communitgada al post da cussegliaziun per persunas
 violentas, eventualmain cun ulteriurs documents necessaris.
-2
-Il recurs cunter la disposiziun da la polizia chantunala durant l'expulsiun
-sa drizza tenor la lescha introductiva tar il cudesch civil svizzer.
+2 2)
+Cunter la disposiziun da la polizia chantunala poi vegnir recurrì en
+scrit durant l'expulsiun tar il presidi da la dretgira districtuala. En il recurs
+sto vegnir inditgà cun ina curta motivaziun, tge puncts che vegnan
+contestads e tge midadas che vegnan pretendidas.
 3
 La polizia chantunala infurmescha:
 a) la victima davart eventuals ulteriurs pass da la procedura;
@@ -331,26 +334,29 @@ las persunas violentas. Sch'ina persuna na giavischa betg ina cussegliaziun, veg
 Art. 17
 La polizia chantunala po perquirir ina persuna, sche:
 a) quai para – tenor las circumstanzas – dad esser necessari per la protecziun da la polizia chantunala u da terzas persunas;
-b) i dat motivs per la tegnair en fermanza da polizia tenor questa u tenor
-in'autra lescha;
-c) igl exista in suspect motivà ch'ella tegnia en salv objects che ston vegnir sequestrads;
 1
 
 1) versiun tenor l'art. 49 cifra 3 da la lescha da polizia, DG 613.000; entrà en vigur
 
 il 1. da schaner 2010
+2) versiun tenor la cifra 6 da l'agiunta tar la LItCPC, FUC 2010, 2508; entrà en
+
+vigur il 1. da schaner 2011
 
 6
 
-1-1-2010
+1-1-2011
 
 Lescha da polizia dal chantun Grischun
 
 613.000
 
-d)
+b)
 
-ella sa chatta visiblamain en in stadi che excluda l'affirmaziun libra
+i dat motivs per la tegnair en fermanza da polizia tenor questa u tenor
+in'autra lescha;
+c) igl exista in suspect motivà ch'ella tegnia en salv objects che ston vegnir sequestrads;
+d) ella sa chatta visiblamain en in stadi che excluda l'affirmaziun libra
 da la voluntad e la perquisiziun è necessaria per sia protecziun u per
 la constataziun da sia identitad.
 2
@@ -391,39 +397,40 @@ protecziun dal corp e da la vita.
 2
 Sche pussaivel vegn la mesira exequida en preschientscha da la persuna
 che ha il domini da l'object. I vegn fatg in protocol.
-Art. 21
-Sequestraziun
-La polizia chantunala po sequestrar ina chaussa per:
-da chaussas
-a) la defensiun cunter in privel per la segirezza publica e per l'urden public;
-b) proteger la persuna ch'ha la proprietad u il possess legitim da quella
-chaussa cunter perdita u cunter donn da la chaussa.
-1
 
-1-1-2010
+1-1-2011
 
 7
 
 613.000
 
+Sequestraziun
+da chaussas
+
+Diever da meds
+tecnics
+
 Lescha da polizia dal chantun Grischun
+
+Art. 21
+1
+La polizia chantunala po sequestrar ina chaussa per:
+a) la defensiun cunter in privel per la segirezza publica e per l'urden public;
+b) proteger la persuna ch'ha la proprietad u il possess legitim da quella
+chaussa cunter perdita u cunter donn da la chaussa.
+2
 Uschespert che las premissas per la sequestraziun n'èn betg pli avant
 maun, sto la polizia chantunala dar enavos las chaussas a la persuna autorisada.
 3
 Sche questas chaussas na vegnan betg retratgas malgrà in invit cun fixaziun da termin, sche nagin na pretenda enavos las chaussas u sch'ellas èn
 suttamessas ad ina sminuziun svelta da la valur, dastgan ellas vegnir utilisadas u, sch'ina utilisaziun n'è betg pussaivla, vegnir destruidas.
-2
-
-Diever da meds
-tecnics
-
 Art. 22
 Per la defensiun cunter gronds privels po la polizia chantunala – tenor il
 princip da proporziunalitad – far diever da meds tecnics e tangar il sectur
 secret per ademplir sias incumbensas.
-2
-Premess ch'i n'existan naginas prescripziuns sin basa da leschas spezialas, propona la polizia chantunala per mauns dal presidi da la dretgira
-chantunala da permetter ina intervenziun en il sectur secret.
+2 1)
+Premess ch'i n'existan naginas prescripziuns sin basa da leschas spezialas, propona la polizia chantunala per mauns da la dretgira chantunala da
+mesiras repressivas da permetter ina intervenziun en il sectur secret.
 3
 La polizia chantunala po far registraziuns tras maletgs per identifitgar
 participantas e participants d'occurrenzas publicas ed en il traffic sin via,
@@ -434,10 +441,6 @@ penals.
 IV.
 Sforzs directs
 
-Liar
-
-8
-
 Sforzs da la polizia
 
 Art. 23
@@ -446,21 +449,26 @@ Per ademplir sias incumbensas po la polizia utilisar – en il rom da la proporz
 diever da meds d'agid adattads.
 2
 L'utilisaziun dal sforz direct sto vegnir smanatschada ordavant, uschenavant che las circumstanzas permettan quai.
-Art. 24
-Persunas che la polizia chantunala tegna en fermanza sin basa da questa
-lescha, po ella segirar cun lioms, sch'igl exista in suspect ch'ellas:
-a) attatgian umans, fetschian resistenza u donnegian chaussas;
-b) fugian u duain vegnir liberadas;
-c) sa mazzian u sa blessian.
 
-1-1-2010
+1) versiun tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2436; entrà en
+
+vigur il 1. da schaner 2011
+
+8
+
+1-1-2011
 
 Lescha da polizia dal chantun Grischun
 
 613.000
 
+Art. 24
+Persunas che la polizia chantunala tegna en fermanza sin basa da questa Liar
+lescha, po ella segirar cun lioms, sch'igl exista in suspect ch'ellas:
+a) attatgian umans, fetschian resistenza u donnegian chaussas;
+b) fugian u duain vegnir liberadas;
+c) sa mazzian u sa blessian.
 Art. 25
-1
 Diever da l'arma
 Il diever d'armas da fieu è admissibel:
 da fieu
@@ -477,6 +485,7 @@ pervia da ses potenzial da donn.
 2
 Sche las circumstanzas permettan quai, sto in cler avertiment preceder il
 diever da l'arma da fieu.
+1
 
 V.
 
@@ -487,32 +496,24 @@ Art. 26
 La polizia chantunala infurmescha la publicitad davart eveniments ch'èn Infurmaziun
 d'interess public, uschenavant che interess surordinads n'impedeschan
 betg quai.
-2
-L'infurmaziun davart proceduras penalas sa drizza tenor la lescha davart
-la procedura penala 1) e tenor la legislaziun da la confederaziun.
+2 1)
+L'infurmaziun davart proceduras penalas sa drizza tenor il cudesch da
+procedura penala.
 
-VI.
+1) versiun tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2436; entrà en
 
-Elavuraziun da datas da persunas
-
-Art. 27
-1
-Per ademplir sias incumbensas tenor la lescha dastga la polizia chantuna- Elavuraziun da
-datas
-la elavurar datas e manar sistems adattads per l'elavuraziun da datas.
-2
-Cun resalva da normas spezialas dastgan datas da persunas vegnir conservadas mo uschè ditg che quai è necessari.
-3
-Datas che stattan en connex cun incumbensas da la polizia giudiziala
-ston vegnir elavuradas separadamain da las autras datas.
-
-1) DG 350.000
-
-1-1-2010
+vigur il 1. da schaner 2011
+1-1-2011
 
 9
 
 613.000
+
+Lescha da polizia dal chantun Grischun
+
+VI.
+Elavuraziun da
+datas
 
 Datas davart
 persunas ch'èn
@@ -524,8 +525,14 @@ datas
 
 Detagls
 
-Lescha da polizia dal chantun Grischun
-
+Art. 27
+1
+Per ademplir sias incumbensas tenor la lescha dastga la polizia chantunala elavurar datas e manar sistems adattads per l'elavuraziun da datas.
+2
+Cun resalva da normas spezialas dastgan datas da persunas vegnir conservadas mo uschè ditg che quai è necessari.
+3
+Datas che stattan en connex cun incumbensas da la polizia giudiziala
+ston vegnir elavuradas separadamain da las autras datas.
 Art. 28
 1
 La polizia chantunala è autorisada d'elavurar datas davart persunas ch'èn
@@ -547,7 +554,9 @@ La regenza regla ils detagls da la transmissiun da datas, en spezial areguard la
 VII.
 Organisaziun
 
-Dretg da persunal
+10
+
+Elavuraziun da datas da persunas
 
 Organisaziun da la polizia chantunala
 
@@ -560,26 +569,23 @@ regiunalas.
 3
 En chaussas da la polizia giudiziala è la polizia chantunala suttamessa
 als organs da la procedura penala.
+
+1-1-2011
+
+Lescha da polizia dal chantun Grischun
+
+613.000
+
 Art. 32
-Uschenavant che questa lescha e las disposiziuns executivas respectivas 1) na cuntegnan naginas disposiziuns spezialas, vala per las polizistas e
+1
+Uschenavant che questa lescha e las disposiziuns executivas respecti- Dretg da persunal
+vas 1) na cuntegnan naginas disposiziuns spezialas, vala per las polizistas e
 per ils polizists il dretg chantunal da persunal.
 2
 Per polizistas e per polizists exista in'obligaziun da domicil e da translocaziun. La regenza regla ils detagls e las excepziuns.
 3
 Polizistas e polizists ston per regla reussir ina scola da polizia. Els fan
 ina empermischun.
-1
-
-1) DG 613.100
-
-10
-
-1-1-2010
-
-Lescha da polizia dal chantun Grischun
-
-613.000
-
 Art. 33
 Polizistas e polizists ston sa legitimar tar mintga act uffizial, polizistas e Obligaziun da sa
 legitimar
@@ -618,10 +624,24 @@ ideals, culturals, turistics u da sport.
 3
 L'organisatura u l'organisatur è obligà da stabilir in servetsch adequat da
 segirezza e d'urden.
+
+1) DG 613.100
+
+1-1-2011
+
+11
+
+613.000
+
+Indemnisaziun
+da donns
+
+Lescha da polizia dal chantun Grischun
+
 Art. 36
 1
-Il chantun e las vischnancas stattan buns tenor ils princips da la lescha da Indemnisaziun
-responsabladad per donns ch'ils organs da polizia chaschunan exercitond da donns
+Il chantun e las vischnancas stattan buns tenor ils princips da la lescha da
+responsabladad per donns ch'ils organs da polizia chaschunan exercitond
 lur activitad uffiziala.
 2
 Il chantun u las vischnancas remplazzan a las persunas, las qualas han
@@ -630,35 +650,183 @@ subì cun prestar agid.
 3
 Il chantun e las vischnancas prendan regress sin terzas persunas, las qualas èn responsablas per il donn.
 
-1-1-2010
+X.
+Diever malprecaut d'armas, da
+materia explosiva
+u da muniziun
 
-11
+Possess chastiabel d'utensils da
+laders
 
-613.000
+Dretg penal da surpassament 1)
+
+Art. 36a 2)
+Cun ina multa vegn chastià tgi che:
+a) dovra armas, materia explosiva u muniziun en moda malprecauta u
+da levsenn;
+b) surlascha tals objects a persunas betg cumplainamain responsablas
+penalmain u a giuvenils sut 18 onns senza als survegliar confurm a
+l'obligaziun;
+c) dat armas, materia explosiva u muniziun a persunas sturnas.
+Art. 36b 3)
+1
+Premess che l'act na vegnia betg smanatschà cun in chasti pli grev tenor
+autras prescripziuns vegn chastià cun multa tgi che:
+a) tegna en salv utensils da laders u lascha tegnair en salv tals d'ina
+autra persuna;
+b) surlascha utensils da laders ad in'autra persuna, schebain ch'ella u
+ch'el sa u sto quintar che quels èn destinads per il diever tar in
+ladernitsch, tar ina rapina u tar in mazzament.
+2
+Ils utensils vegnan confiscads.
+
+1) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2437; entrà en
+
+vigur il 1. da schaner 2011
+2) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2437; entrà en
+
+vigur il 1. da schaner 2011
+3) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2437; entrà en
+
+vigur il 1. da schaner 2011
+
+12
+
+1-1-2011
 
 Lescha da polizia dal chantun Grischun
 
-X.
+613.000
+
+Art. 36c 1)
+Periclitaziun tras
+Cun ina multa vegn chastià tgi che:
+fieus artifizials
+a) producescha, offrescha u venda senza ina permissiun da la polizia da
+fieu fieus artifizials explosivs u giugarets cun in effect explosiv ch'èn
+adattads da chaschunar blessuras corporalas;
+b) arda fieus artifizials u lascha arder tals da persunas che stattan sut sia
+surveglianza, en la vischinanza da persunas u d'objects levamain
+inflammabels, e quai en tala moda che quels èn periclitads.
+Art. 36d 2)
+Tgi che na suonda intenziunadamain betg l'ordinaziun u il cumond ch'ina Malobedientscha
+polizista u ch'in polizist relascha entaifer sias cumpetenzas, vegn chastià cunter la polizia
+cun multa.
+Art. 36e 3)
+Refusa da dar
+Cun ina multa vegn chastià tgi che:
+infurmaziuns
+a) refusa – sin in cumond giustifitgà d'ina autoritad u d'ina persuna
+d'uffizi che cumprova correctamain sia identitad – d'inditgar il num u
+l'abitaziun ubain da dar autras infurmaziuns davart sia persuna u fa
+intenziunadamain faussas indicaziuns en quest connex;
+b) fa faussas indicaziuns davart sia persuna u davart l'accumpagnament
+u refusa questas indicaziuns en il formular d'annunzia uffizial per la
+controlla poliziala da persunas alloschadas.
+Art. 36f 4)
+Tgi che disturba u mulesta per nauschezza u da levsenn in'autra persuna Disturbis e
+en moda massiva, senza ch'in causal, ch'è suttamess ad in chasti pli grev, mulestas
+massivas
+saja ademplì tras quai, vegn chastià cun multa.
+Art. 36g 5)
+Tgi che violescha publicamain ed en moda massiva la morala e la creanza Cumportament
+malonest, disturbi
+u tgi che chaschuna canera nunnecessaria, vegn chastià cun multa.
+da la quietezza
+1) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2437; entrà en
+
+vigur il 1. da schaner 2011
+2) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2437; entrà en
+
+vigur il 1. da schaner 2011
+3) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2437; entrà en
+
+vigur il 1. da schaner 2011
+4) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2438; entrà en
+
+vigur il 1. da schaner 2011
+5) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2438; entrà en
+
+vigur il 1. da schaner 2011
+1-1-2011
+
+13
+
+613.000
+
+Tartagnar
+proprietad estra
+
+Agid illegal
+a sasez
+
+Batlegiar
+
+Lescha da polizia dal chantun Grischun
+
+Art. 36h 1)
+1
+Tgi che tartogna intenziunadamain chaussas publicas u proprietad
+privata estra, vegn chastià cun multa, premess ch'i na sa tractia betg da
+donn material tenor l'art. 144 CP 2).
+2
+Sch'i vegn tartagnà proprietad privata, vegn quai persequità mo sin
+proposta.
+Art. 36i 3)
+Tgi che agescha illegalmain sur sasez, evitond l'agid uffizial, per far valair
+in dretg real u presumtiv, vegn – sin proposta – chastià cun multa.
+Art. 36j 4)
+Tgi che va a batlegiar sco mitschafadias u per negligientscha ubain
+intimescha uffants u persunas en sia dependenza dad ir a batlegiar, vegn
+chastià cun multa.
+
+Art. 36k 5)
+Procedura da mul- Cuntravenziuns cunter ils artitgels 36c, 36g, 36h e 36j pon vegnir
+tas disciplinaras
+chastiads da las vischnancas en la procedura da multas disciplinaras.
+
+XI.
+
 Midada dal dretg
 vertent
 
-1.
-
-Disposiziuns finalas
+Disposiziuns finalas 6)
 
 Art. 37
 Las leschas qua sutvart vegnan midadas sco suonda:
+
+1) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2438; entrà en
+
+vigur il 1. da schaner 2011
+2) CS 311
+3) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2438; entrà en
+
+vigur il 1. da schaner 2011
+4) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2438; entrà en
+
+vigur il 1. da schaner 2011
+5) integrà tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2438; entrà en
+
+vigur il 1. da schaner 2011
+6) versiun tenor la cifra 13 da l'agiunta tar la LItCPP, FUC 2010, 2438; entrà en
+
+vigur il 1. da schaner 2011
+
+14
+
+1-1-2011
+
+Lescha da polizia dal chantun Grischun
+
+1.
+
+613.000
 
 Lescha da vischnancas dal chantun Grischun dals
 28 d'avrigl 1974 1)
 Art. 4 lit. f
 la polizia communala, sco il quità per la quietezza, la segirezza e l'urden; la polizia sanitara; la polizia stradala, da construcziun e da fieu;
 la polizia da mastergn e d'economia;
-
-Utilisaziun
-da terren
-public
-
 Art. 4a
 1
 Manifestaziuns sin terren public basegnan ina permissiun da la
@@ -669,6 +837,11 @@ avant che dar ina permissiun, sch'i sto vegnir fatg quint cun in'acziun
 da la polizia.
 3
 La permissiun po vegnir colliada cun cundiziuns e pretensiuns.
+
+Utilisaziun
+da terren
+public
+
 Art. 101 al. 2
 2
 En spezial pon ils organs da la polizia chantunala vegnir mess a disposiziun a las vischnancas.
@@ -676,7 +849,7 @@ En spezial pon ils organs da la polizia chantunala vegnir mess a disposiziun a l
 2.
 
 Lescha davart la procedura penala (PP) dals 8 da zercladur
-1958 2)
+1958
 Art. 69 al. 1
 1
 Per las persunas che lavuran en la procedura penala exista in'obligaziun da denunzia per tut ils acts chastiabels, dals quals ellas survegnan
@@ -684,28 +857,35 @@ enconuschientscha en lur posiziun uffiziala, per ulteriuras autoritads e
 per ulteriurs collavuraturs dal chantun, uschenavant che quella è prescritta en auters relaschs. L'obligaziun da denunzia croda dentant per
 persunas che pon sa referir tenor l'artitgel 90 al dretg da refusar da dar
 perditga.
-
-1) DG 175.050
-2) DG 350.000
-
-12
-
-1-1-2010
-
-Lescha da polizia dal chantun Grischun
-
-613.000
-
 Art. 71 al. 2 e 3
-2
 Uschenavant che questa lescha na cuntegna naginas atgnas prescripziuns, vegnan applitgadas confurm al senn las disposiziuns davart las
 mesiras da polizia tenor l'artitgel 9 ss. da la lescha da polizia per l'activitad da la polizia chantunala en la procedura penala.
 3
 alinea 2 da fin ussa
+2
+
+1) DG 175.050
+
+1-1-2011
+
+15
+
+613.000
+
+Lescha da polizia dal chantun Grischun
+
+Disposiziun
+transitorica
+
 Art. 38
-Entaifer 2 onns dapi l'entrada en vigur da questa lescha ston las visch- Disposiziun
-nancas adattar lur disposiziuns existentas davart las incumbensas, la scola- transitorica
-ziun e l'equipament da la polizia communala.
+Entaifer 2 onns dapi l'entrada en vigur da questa lescha ston las vischnancas adattar lur disposiziuns existentas davart las incumbensas, la scolaziun e l'equipament da la polizia communala.
+
+Disposiziuns
+executivas
+
+Referendum ed
+entrada en vigur
+
 Art. 39
 La regenza relascha las disposiziuns executivas 1) necessarias.
 Art. 40
@@ -714,16 +894,11 @@ Questa lescha è suttamessa al referendum facultativ.
 2
 La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
 
-Disposiziuns
-executivas
-
-Referendum ed
-entrada en vigur
-
 1) DG 613.100
 2) il termin da referendum è scadì ils 26 da schaner 2005 senza ch'el saja vegnì du-
 
 vrà; messa en vigur cun CR dals 21 da zercladur 2005 per il 1. da fanadur 2005
-1-1-2010
 
-13
+16
+
+1-1-2011

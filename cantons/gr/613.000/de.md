@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/43986/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/43990/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -28,8 +28,9 @@ Das Gesetz bestimmt die Aufgaben und regelt Rechte und Pflichten der Geltungsber
 Kantonspolizei.
 2
 Die polizeilichen Aufgaben der Gemeinden bleiben davon unberührt, soweit das Gesetz keine abweichenden Bestimmungen enthält.
-3
-Für die Tätigkeiten der gerichtlichen Polizei in der Strafrechtspflege gelten die Vorschriften der Strafprozessordnung 3).
+3 3)
+Für die Tätigkeiten der gerichtlichen Polizei in der Strafrechtspflege
+gelten die Vorschriften der Strafprozessordnung und der kantonalen Einführungsgesetzgebung.
 Art. 2
 Aufgaben der
 Die Kantonspolizei erfüllt folgende Aufgaben:
@@ -45,12 +46,12 @@ Strassenverkehrs und trifft Massnahmen zur Unfallverhütung sowie
 Verkehrsberuhigung.
 e) Sie hilft Menschen, die unmittelbar an Leib und Leben bedroht oder
 anderweitig in Not sind.
-
 1) BR 110.100
 2) Seite 859
-3) BR 350.000
+3) Fassung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
 
-1.01.2010
+2011 in Kraft getreten
+1.01.2011
 
 1
 
@@ -116,7 +117,7 @@ Die Regierung kann auf Ersuchen einer Gemeinde die dauernde Übernahme von gemei
 4
 Sie kann mit einer Gemeinde die Übertragung von Aufgaben der Kantonspolizei an die Gemeindepolizei gegen Entschädigung vertraglich vereinbaren, soweit dies sachlich sinnvoll erscheint und die organisatorischen
 und personellen Voraussetzungen erfüllt sind.
-1.01.2010
+1.01.2011
 
 Polizeigesetz des Kantons Graubünden
 
@@ -168,7 +169,7 @@ wird.
 2
 Die angehaltene Person ist verpflichtet, auf Verlangen Angaben zur Person zu machen, mitgeführte Ausweise vorzulegen, Sachen in ihrem Gewahrsam vorzuzeigen und zu diesem Zweck Behältnisse und Fahrzeuge
 zu öffnen.
-1.01.2010
+1.01.2011
 
 3
 
@@ -199,8 +200,7 @@ Art. 10
 Die Kantonspolizei kann Personen im Rahmen ihrer polizeilichen Aufgaben befragen. Sie hat die Personen dabei auf ihre Rechte hinzuweisen.
 2
 Sie kann Personen unter Hinweis auf den Gegenstand für Befragungen
-vorladen. Der Gegenstand der Befragung ist auf der Vorladung
-anzugeben.
+vorladen. Der Gegenstand der Befragung ist auf der Vorladung anzugeben.
 3
 Leistet eine Person einer Vorladung ohne hinreichenden Grund nicht
 Folge, kann die Kantonspolizei sie nach vorgängigem schriftlichen Hinweis vorführen.
@@ -231,7 +231,7 @@ zur Gefahrenabwehr ereignisbezogen die notwendigen Massnahmen anordnen.
 2
 Insbesondere kann sie
 
-1.01.2010
+1.01.2011
 
 Polizeigesetz des Kantons Graubünden
 
@@ -239,8 +239,7 @@ Polizeigesetz des Kantons Graubünden
 
 a)
 
-Personen anweisen, einen bestimmten Ort oder ein bestimmtes
-Gebiet zu verlassen;
+Personen anweisen, einen bestimmten Ort oder ein bestimmtes Gebiet zu verlassen;
 b) das Betreten von Objekten, Grundstücken oder Gebieten untersagen;
 c) den Aufenthalt in Objekten, Grundstücken oder Gebieten untersagen.
 3
@@ -277,7 +276,7 @@ d) dies zur Sicherstellung des Vollzugs einer durch die zuständige Behörde ang
 2
 Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in Kenntnis zu setzen, und es ist ihr, sofern die Umstände es erlauben, die Gelegenheit zu geben, eine Person ihres Vertrauens zu benachrichtigen.
 
-1.01.2010
+1.01.2011
 
 5
 
@@ -295,15 +294,15 @@ Eingreifen bei
 Die Kantonspolizei kann die sofortige Ausweisung gemäss Artikel 28b
 häuslicher Gewalt Absatz 4 ZGB für längstens zehn Tage verfügen. Die Verfügung ist mit
 einer Rechtsmittelbelehrung zu versehen und:
-a) der ausgewiesenen Person und dem Opfer spätestens nach dem
-Einschreiten schriftlich abzugeben;
-b) dem Bezirksgerichtspräsidium und, sofern vormundschaftliche
-Massnahmen in Betracht kommen, der Vormundschaftsbehörde
-innert 24 Stunden zu übermitteln;
+a) der ausgewiesenen Person und dem Opfer spätestens nach dem Einschreiten schriftlich abzugeben;
+b) dem Bezirksgerichtspräsidium und, sofern vormundschaftliche Massnahmen in Betracht kommen, der Vormundschaftsbehörde innert 24
+Stunden zu übermitteln;
 c) der Beratungsstelle für Gewalt ausübende Personen mit allenfalls
 weiteren notwendigen Unterlagen zu übermitteln.
-2
-Der Weiterzug der Verfügung der Kantonspolizei während der Ausweisung richtet sich nach dem Einführungsgesetz zum Zivilgesetzbuch.
+2 2)
+Die Verfügung der Kantonspolizei kann während der Ausweisung mit
+Beschwerde beim Bezirksgerichtspräsidium schriftlich angefochten werden. In der Beschwerde ist mit kurzer Begründung anzugeben, welche
+Punkte angefochten und welche Abänderungen beantragt werden.
 3
 Die Kantonspolizei informiert:
 a) das Opfer über die möglichen weiteren Verfahrensschritte;
@@ -328,22 +327,27 @@ c) der begründete Verdacht besteht, dass sie Sachen in Gewahrsam hat,
 die sicherzustellen sind;
 d) sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden Zustand befindet und die Durchsuchung zu ihrem Schutz oder
 zur Feststellung der Identität erforderlich ist.
-2
-Die Durchsuchung ist von einer Person gleichen Geschlechts vorzunehmen, es sei denn, die Massnahme ertrage keinen Aufschub.
 
 1) Fassung gemäss Artikel 49 Ziffer 3 Justizvollzugsgesetz;; BR 350.500; am 1.
 
 Januar 2010 in Kraft getreten.
+2) Fassung gemäss Anhang Ziffer 6 EGzZPO, KA 2010, 2491; am 1. Januar 2011
+
+in Kraft getreten
 
 6
 
-1.01.2010
+1.01.2011
 
 Polizeigesetz des Kantons Graubünden
 
 613.000
 
+Die Durchsuchung ist von einer Person gleichen Geschlechts vorzunehmen, es sei denn, die Massnahme ertrage keinen Aufschub.
+2
+
 Art. 18
+1
 Die Kantonspolizei kann Fahrzeuge und andere Sachen durchsuchen, Durchsuchen von
 Sachen
 wenn
@@ -353,8 +357,6 @@ b) Verdacht besteht, dass sich in ihnen eine Person befindet, die widerrechtlich
 c) Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sicherzustellen ist.
 2
 Die Massnahme wird wenn möglich in Gegenwart der Person durchgeführt, welche die Sachherrschaft ausübt. Erfolgt die Massnahme in Abwesenheit dieser Person, wird ein Protokoll erstellt.
-1
-
 Art. 19
 Wenn es zur Erfüllung der polizeilichen Aufgaben notwendig ist, darf die Betreten von
 Grundstücken
@@ -387,23 +389,24 @@ Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, hat
 die Kantonspolizei die Sachen an die berechtigte Person herauszugeben.
 3
 Werden diese Sachen trotz Aufforderung mit Fristansetzung nicht abgeholt, erhebt niemand Anspruch auf die Sachen oder sind sie schneller
-Wertverminderung ausgesetzt, dürfen sie verwertet oder, wenn eine Verwertung nicht möglich ist, vernichtet werden.
-
-1.01.2010
+1.01.2011
 
 7
 
 613.000
 
 Polizeigesetz des Kantons Graubünden
+Wertverminderung ausgesetzt, dürfen sie verwertet oder, wenn eine Verwertung nicht möglich ist, vernichtet werden.
+
+Einsatz
+technischer Mittel
 
 Art. 22
 1
-Einsatz
 Zur Abwehr erheblicher Gefahren kann die Kantonspolizei nach dem
-technischer Mittel Grundsatz der Verhältnismässigkeit zur Erfüllung ihrer Aufgaben technische Mittel einsetzen und den Geheimbereich tangieren.
-2
-Sofern keine spezialgesetzlichen Vorschriften bestehen, stellt die Kantonspolizei beim Kantonsgerichtspräsidium Antrag auf Genehmigung eines Eingriffs in den Geheimbereich.
+Grundsatz der Verhältnismässigkeit zur Erfüllung ihrer Aufgaben technische Mittel einsetzen und den Geheimbereich tangieren.
+2 1)
+Sofern keine spezialgesetzlichen Vorschriften bestehen, stellt die Kantonspolizei beim kantonalen Zwangsmassnahmengericht Antrag auf Genehmigung eines Eingriffs in den Geheimbereich.
 3
 Die Kantonspolizei kann Teilnehmerinnen und Teilnehmer öffentlicher
 Veranstaltungen und im Strassenverkehr zur Identifikation bildmässig aufnehmen, sofern die konkrete Gefahr besteht, dass Straftaten begangen
@@ -416,8 +419,6 @@ Zwang
 Fesselung
 
 Schusswaffengebrauch
-
-8
 
 Polizeilicher Zwang
 
@@ -442,21 +443,25 @@ a) bei einem unmittelbaren gefährlichen Angriff oder einer entsprechenden Drohu
 Dritte;
 b) zur Anhaltung von Personen, die ein schweres Verbrechen oder ein
 schweres Vergehen begangen haben oder dessen dringend verdächtigt
-werden und die der Festnahme oder dem Freiheitsentzug zu entfliehen versuchen;
-c) wenn Informationen oder Feststellungen zur Gewissheit oder zum
-dringenden Verdacht Anlass geben, dass Personen für andere eine Gefahr für Leib und Leben darstellen und der Festnahme oder dem Freiheitsentzug zu entfliehen versuchen;
-d) zur Befreiung von Geiseln;
 1
 
-1.01.2010
+1) Fassung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+
+8
+
+1.01.2011
 
 Polizeigesetz des Kantons Graubünden
 
 613.000
 
-e)
-
-zur Verhinderung eines unmittelbar drohenden schweren Verbrechens
+werden und die der Festnahme oder dem Freiheitsentzug zu entfliehen versuchen;
+c) wenn Informationen oder Feststellungen zur Gewissheit oder zum
+dringenden Verdacht Anlass geben, dass Personen für andere eine Gefahr für Leib und Leben darstellen und der Festnahme oder dem Freiheitsentzug zu entfliehen versuchen;
+d) zur Befreiung von Geiseln;
+e) zur Verhinderung eines unmittelbar drohenden schweren Verbrechens
 oder schweren Vergehens an Einrichtungen, die für die Allgemeinheit
 wegen ihres Schadenpotentials eine besondere Gefahr darstellen.
 2
@@ -470,8 +475,8 @@ Art. 26
 1
 Die Kantonspolizei informiert die Öffentlichkeit über Ereignisse, die von Information
 öffentlichem Interesse sind, soweit keine übergeordneten Interessen entgegenstehen.
-2
-Die Information über Strafverfahren richtet sich nach der Strafprozessordnung 1) und der Bundesgesetzgebung.
+2 1)
+Die Information über Strafverfahren richtet sich nach der Strafprozessordnung.
 
 VI.
 
@@ -495,24 +500,26 @@ Behörden, Ämter und Einzelpersonen sind berechtigt, der Kantonspolizei über g
 zu erteilen.
 1
 
-Art. 29
-Die Kantonspolizei kann Personendaten an Dritte weiterleiten, soweit dies Datenübermittlung
-gesetzlich vorgesehen oder unerlässlich ist für
-a) die Erfüllung polizeilicher Aufgaben oder
-b) die Abwehr einer Gefahr für die öffentliche Sicherheit und Ordnung.
+1) Fassung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
 
-1) BR 350.000
-
-1.01.2010
+2011 in Kraft getreten
+1.01.2011
 
 9
 
 613.000
 
+Datenübermittlung
+
 Einzelheiten
 
 Polizeigesetz des Kantons Graubünden
 
+Art. 29
+Die Kantonspolizei kann Personendaten an Dritte weiterleiten, soweit dies
+gesetzlich vorgesehen oder unerlässlich ist für
+a) die Erfüllung polizeilicher Aufgaben oder
+b) die Abwehr einer Gefahr für die öffentliche Sicherheit und Ordnung.
 Art. 30
 Die Regierung regelt die Einzelheiten der Datenbearbeitung, insbesondere
 bezüglich Art, Umfang, Zugriffsberechtigung, Aufbewahrungsdauer und
@@ -553,24 +560,23 @@ Aufgabenübertragung an Dritte
 Art. 34
 1
 Der Kanton und die Gemeinden können Dritte mit der Erfüllung polizeilicher Aufgaben beauftragen, sofern diese die dafür notwendigen Voraussetzungen erfüllen. Deren Auftreten, namentlich bezüglich Kennzeichen,
-Fahrzeuge und Ausweise, muss sich von demjenigen der Kantons- und
-Gemeindepolizei deutlich unterscheiden.
-2
-Die Aufgabenübertragung ist mit den damit verbundenen Rechten und
-Pflichten in einem öffentlich-rechtlichen Vertrag zu regeln.
-
 1) BR 613.100
 
 10
 
-1.01.2010
+1.01.2011
 
 Polizeigesetz des Kantons Graubünden
 
 613.000
 
-Die Gemeinden melden der Kantonspolizei die Übertragung polizeilicher Aufgaben an Dritte.
+Fahrzeuge und Ausweise, muss sich von demjenigen der Kantons- und
+Gemeindepolizei deutlich unterscheiden.
+2
+Die Aufgabenübertragung ist mit den damit verbundenen Rechten und
+Pflichten in einem öffentlich-rechtlichen Vertrag zu regeln.
 3
+Die Gemeinden melden der Kantonspolizei die Übertragung polizeilicher Aufgaben an Dritte.
 
 IX.
 
@@ -600,31 +606,171 @@ Schaden haften.
 
 X.
 
-Schlussbestimmungen
+Übertretungsstrafrecht 1)
 
-Art. 37
-Die nachfolgenden Gesetze werden wie folgt geändert:
+Art. 36a 2)
+Unvorsichtiger
+Mit Busse wird bestraft, wer:
+Umgang mit
+a) Waffen, Sprengmittel oder Munition unvorsichtig oder mutwillig ge- Waffen, Sprengmitteln oder
+braucht;
+Munition
 
-1.
+1) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
 
-Änderung
-bisherigen Rechts
+2011 in Kraft getreten
+2) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
 
-Gemeindegesetz des Kantons Graubünden vom 28. April
-1974 1)
-Art. 4 lit. f
-die Gemeindepolizei, wie die Sorge für Ruhe, Ordnung und Sicherheit; die Gesundheitspolizei; die Strassen-, Bau- und Feuerpolizei; die
-Gewerbe- und Wirtschaftspolizei;
-
-1) BR 175.050
-
-1.01.2010
+2011 in Kraft getreten
+1.01.2011
 
 11
 
 613.000
 
 Polizeigesetz des Kantons Graubünden
+b)
+c)
+
+Strafbarer Besitz
+von Diebeswerkzeugen
+
+Gefährdung
+durch Feuerwerk
+
+Ungehorsam
+gegen die Polizei
+
+Auskunftsverweigerung
+
+solche Gegenstände nicht voll schuldfähigen Personen oder Jugendlichen unter achtzehn Jahren ohne pflichtgemässe Beaufsichtigung
+überlässt;
+Waffen, Sprengmittel oder Munition Betrunkenen aushändigt.
+
+Art. 36b 1)
+1
+Sofern die Tat nicht nach anderen Vorschriften mit schwererer Strafe
+bedroht ist, wird mit Busse bestraft, wer:
+a) Diebeswerkzeug in Gewahrsam hat oder von einer anderen Person
+verwahren lässt;
+b) Diebeswerkzeug einer anderen Person überlässt, obwohl sie oder er
+weiss oder damit rechnen muss, dass das Werkzeug zur Verwendung
+bei Diebstahl, Raub oder Tötung bestimmt ist.
+2
+Die Gegenstände werden eingezogen.
+Art. 36c 2)
+Mit Busse wird bestraft, wer:
+a) ohne feuerpolizeiliche Bewilligung Knallfeuerwerk oder explosiv
+wirkende Spielzeuge, die geeignet sind, Körperverletzungen zu verursachen, herstellt, anbietet oder abgibt;
+b) Feuerwerk in der Nähe von Personen oder leicht entzündbaren
+Gegenständen derart abbrennt oder durch Personen, deren Beaufsichtigung ihm obliegt, abbrennen lässt, dass jene gefährdet sind.
+Art. 36d 3)
+Wer vorsätzlich der Anordnung oder Aufforderung nicht nachkommt, die
+eine Polizistin oder ein Polizist innerhalb ihrer oder seiner Befugnisse
+erlässt, wird mit Busse bestraft.
+Art. 36e 4)
+Mit Busse wird bestraft, wer:
+a) einer Behörde oder einer Amtsperson, die sich gehörig ausweisen, auf
+berechtigte Aufforderung hin die Angabe des Namens oder der
+Wohnung oder andere Auskünfte zur Person verweigert oder darüber
+vorsätzlich unrichtige Angaben macht;
+1) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+2) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+3) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+4) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+
+12
+
+1.01.2011
+
+Polizeigesetz des Kantons Graubünden
+b)
+
+613.000
+
+im amtlichen Meldeschein für die polizeiliche Kontrolle der Beherbergten unrichtige Angaben zur Person oder Begleitung macht oder
+diese Angaben verweigert.
+
+Art. 36f 1)
+Wer eine andere Person aus Bosheit oder Mutwillen in grober Weise stört Grober Unfug
+oder belästigt, ohne dass damit ein unter schwerere Strafe gestellter
+Tatbestand erfüllt ist, wird mit Busse bestraft.
+Art. 36g 2)
+Wer öffentlich Sitte und Anstand in grober Weise verletzt oder unnötigen Unanständiges
+Benehmen,
+Lärm verursacht, wird mit Busse bestraft.
+Ruhestörung
+Art. 36h 3)
+1
+Wer vorsätzlich öffentliche Sachen oder fremdes Privateigentum verun- Verunreinigung
+reinigt, wird, sofern nicht Sachbeschädigung gemäss Art. 144 StGB 4) vor- fremden
+Eigentums
+liegt, mit Busse bestraft.
+2
+Die Verunreinigung von Privateigentum wird nur auf Antrag verfolgt.
+Art. 36i 5)
+Wer unter Umgehung amtlicher Hilfe widerrechtlich eigenmächtige Hand- Rechtswidrige
+lungen vornimmt, um ein wirkliches oder vermeintliches Recht durchzu- Selbsthilfe
+setzen, wird auf Antrag mit Busse bestraft.
+Art. 36j 6)
+Wer aus Arbeitsscheu oder Liederlichkeit bettelt oder Kinder oder Perso- Betteln
+nen, die von ihr oder ihm abhängig sind, zum Betteln anhält, wird mit
+Busse bestraft.
+
+1) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+2) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+3) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+4) SR 311
+5) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+6) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+
+1.01.2011
+
+13
+
+613.000
+
+Polizeigesetz des Kantons Graubünden
+
+Ordnungsbussenverfahren
+
+Art. 36k 1)
+Verstösse gegen Artikel 36c, 36g, 36h und 36j können von den Gemeinden im Ordnungsbussenverfahren geahndet werden.
+XI.
+
+Änderung
+bisherigen Rechts
+
+1.
+
+Schlussbestimmungen 2)
+
+Art. 37
+Die nachfolgenden Gesetze werden wie folgt geändert:
+
+Gemeindegesetz des Kantons Graubünden vom 28. April
+1974 3)
+Art. 4 lit. f
+die Gemeindepolizei, wie die Sorge für Ruhe, Ordnung und Sicherheit; die Gesundheitspolizei; die Strassen-, Bau- und Feuerpolizei; die
+Gewerbe- und Wirtschaftspolizei;
 
 Benützung
 des
@@ -645,10 +791,25 @@ Art. 101 Abs. 2
 Insbesondere können den Gemeinden die kantonalen Polizeiorgane
 zur Verfügung gestellt werden.
 
+1) Einfügung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+2) Fassung gemäss Anhang Ziffer 13 EGzStPO, KA 2010, 2407; am 1. Januar
+
+2011 in Kraft getreten
+3) BR 175.050
+
+14
+
+1.01.2011
+
+Polizeigesetz des Kantons Graubünden
+
 2.
 
-Gesetz über die Strafrechtspflege (StPO) vom 8. Juni
-1958 1)
+613.000
+
+Gesetz über die Strafrechtspflege (StPO) vom 8. Juni 1958
 Art. 69 Abs. 1
 1
 Für die in der Strafrechtspflege tätigen Personen besteht eine Anzeigepflicht für alle strafbaren Handlungen, von denen sie in ihrer amtlichen Stellung Kenntnis erhalten, für sonstige Behörden und kantonale
@@ -661,39 +822,27 @@ Soweit dieses Gesetz keine eigenen Vorschriften enthält, finden die
 Bestimmungen über die polizeilichen Massnahmen gemäss Artikel 9ff. des Polizeigesetzes sinngemäss auf die Tätigkeit der Kantonspolizei in der Strafrechtspflege Anwendung.
 3
 Bisheriger Absatz 2
-
-Übergangsbestimmung
-
-Ausführungsbestimmungen
-
 Art. 38
-Die Gemeinden haben innert zwei Jahren seit In-Kraft-Treten des vorliegenden Gesetzes ihre bestehenden Bestimmungen über die Aufgaben der
+Die Gemeinden haben innert zwei Jahren seit In-Kraft-Treten des vorlie- Übergangsgenden Gesetzes ihre bestehenden Bestimmungen über die Aufgaben der bestimmung
 kommunalen Polizei, ihre Ausbildung und Ausrüstung anzupassen.
 Art. 39
-Die Regierung erlässt die notwendigen Ausführungsbestimmungen 2).
-1) BR 350.000
-2) BR 613.100
+Die Regierung erlässt die notwendigen Ausführungsbestimmungen 1).
 
-12
-
-1.01.2010
-
-Polizeigesetz des Kantons Graubünden
-
-613.000
+Ausführungsbestimmungen
 
 Art. 40
 Referendum und
 Dieses Gesetz untersteht dem fakultativen Referendum.
 In-Kraft-Treten
 2
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 1) dieses
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 2) dieses
 Gesetzes.
 1
 
-1) Die Referendumsfrist ist am 26. Januar 2005 unbenutzt abgelaufen; Mit RB
+1) BR 613.100
+2) Die Referendumsfrist ist am 26. Januar 2005 unbenutzt abgelaufen; Mit RB
 
 vom 21. Juni 2005 auf den 1. Juli 2005 in Kraft gesetzt.
-1.01.2010
+1.01.2011
 
-13
+15
