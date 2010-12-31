@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/28768/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "pdf"
 ---
@@ -76,8 +76,8 @@ oder die Unterkategorien C1E, D1E
 180.–
 e) für die Spezialkategorien G und M
 60.–
-2 Die Pauschalgebühr umfasst das Ausstellen des Lernfahrausweises,
-sofern ein solcher erforderlich ist, die erste Theorie- und Führerprüfung,
+2 Die Pauschalgebühr umfasst das Ausstellen des Lernfahrausweises, sofern
+ein solcher erforderlich ist, die erste Theorie- und Führerprüfung,
 Verlängerungen des Lernfahrausweises, Adressänderungen
 und das
 Ausstellen eines befristeten oder unbefristeten Führerausweises. Sie deckt
@@ -116,9 +116,12 @@ Strassenverkehrsgebühren – B
 festgelegten Pauschalgebühren sowie einen Bearbeitungszuschlag von
 20 Franken entrichten.
 Art. 3
+
 c) Besondere Prüfungen
-1 Für die folgenden besonderen Examen wird, je nach Arbeitsaufwand,
-eine Gebühr zwischen 50 und 400 Franken erhoben:
+
+1 Für die folgenden besonderen Examen wird, je nach Arbeitsaufwand, eine
+
+Gebühr zwischen 50 und 400 Franken erhoben:
 a) theoretische und/oder praktische Führerprüfung nach einem Entscheid
 der Kommission für Administrativmassnahmen im Strassenverkehr
 oder nach der Aufhebung oder Beifügung von Beschränkungen oder
@@ -130,11 +133,13 @@ d) Kontrollfahrten;
 e) Eignungstest;
 f) weitere besondere Prüfungen.
 2 ...
-3 Diese Gebühren werden auch bei Nichterscheinen zur Prüfung
-geschuldet, sofern dem Amt nicht mindestens 48 Stunden im Voraus
-entsprechend Meldung erstattet wurde.
+3 Diese Gebühren werden auch bei Nichterscheinen zur Prüfung geschuldet,
+sofern dem Amt nicht mindestens 48 Stunden im Voraus entsprechend
+Meldung erstattet wurde.
 Art. 4
+
 d) Verschiedene Gebühren
+
 Für die übrigen Leistungen im Zusammenhang mit dem Führerausweis
 werden folgende Gebühren erhoben:
 Fr.
@@ -187,65 +192,69 @@ anderen Kanton zu erlangen
 
 Art. 5
 
-Fahrlehrer und Fahrschulen, Kursmoderatoren
-und Ausbildner Lastwagenführer-Lehrlinge
-Für
-Fahrlehrer
+Fahrlehrer und Fahrschulen, Organisatoren von
+Weiterbildungskursen, Kursmoderatoren und LastwagenführerLehrlinge
+Von
+Fahrlehrern
 und
 Fahrschulen,
-Moderatoren
+Organisatoren
 von
-Weiterausbildungskursen und Ausbildner von Lastwagenführer-Lehrlingen
-werden folgende Gebühren erhoben:
+Weiterbildungskursen und Kursmoderatoren sowie für die Ausbildung von
+Lastwagenführer-Lehrlingen werden folgende Gebühren erhoben:
 Fr.
 
-a) – für die theoretische Vorprüfung
-für Fahrlehrer
-– für die praktische Vorprüfung
-für Fahrlehrer
-b) für die zusätzliche praktische Prüfung
-für Fahrlehrer
-c) für die Schlussprüfung für Fahrlehrer,
-je nach Arbeitsaufwand
-d) für das Ausstellen eines Fahrlehrerausweises
+a) für
+die
+Erteilung
+und
+den
+Entzug
+einer
+Fahrlehrerbewilligung und einer Bewilligung für die
+Durchführung von Weiterbildungskursen, je nach
+Arbeitsaufwand
+b) für die Aufsicht über die Fahrlehrer, die Inhaber von
+Fahrschulen, die Organisatoren von Kursen und deren
+Ablauf, je nach Arbeitsaufwand
+c) für Verwarnungen
+d) für die Erteilung und den Entzug der Bewilligung für
+die Moderatoren von Weiterbildungskursen sowie für
+die Aufsicht über die Kursmoderatoren
 e) für
 die
-Beurteilung
-einer
-Bewerbung
-als
-Kursmoderator, die Kontrolle eines Kursmoderators,
-Fahrlehrers oder die Inspektion einer Fahrschule, das
-Ausstellen
-oder
-die
-Erneuerung
-der
-Fahrschulbewilligung, je nach Arbeitsaufwand
-f) für das Ausstellen und die Erneuerung der Bewilligung
-zur Ausbildung von Lastwagenführer-Lehrlingen
+Bewilligung
+zur
+Ausbildung
+von
+Lastwagenführer-Lehrlingen und die Erneuerung dieser
+Bewilligung
+Art. 6
 
-300–600.–
-200–300.–
-100–150.–
-400–1000.–
-50.–
+50 – 500.–
 
-25–300.–
+50 – 500.–
+50 – 500.–
+
+50 – 500.–
+
 20.–
 
-Art. 6
 Fahrzeugausweis
+
 Für die Fahrzeugausweise werden folgende Gebühren erhoben:
 Fr.
 
-4
+a) für das Ausstellen eines Fahrzeugausweises:
+– für Motorfahrräder
 
-781.16
+20.–
+4
 
 Strassenverkehrsgebühren – B
 
-a)
+–
+–
 
 b)
 c)
@@ -256,10 +265,8 @@ g)
 h)
 i)
 
-für das Ausstellen eines Fahrzeugausweises:
-– für Motorfahrräder
-– für die übrigen Fahrzeuge
-– nach einem Wechsel des Zivilstands, des Namens
+für die übrigen Fahrzeuge
+nach einem Wechsel des Zivilstands, des Namens
 oder des Versicherers
 für das Ausstellen eines Duplikats
 für die Wiedereinlösung eines vorübergehend
@@ -278,7 +285,7 @@ für die Immatrikulation auf dem Korrespondenzweg
 
 Art. 7
 
-20.–
+781.16
 40.–
 25.–
 20.–
@@ -303,9 +310,11 @@ c)
 
 d)
 e)
+f)
+g)
 
-für leichte Motorwagen, Arbeitsmaschinen
--karren mit einem Gesamtgewicht bis 3500 kg
+für leichte Motorwagen, Arbeitsmaschinen und -karren
+mit einem Gesamtgewicht bis 3500 kg
 für schwere Motorwagen, Traktoren
 sowie Arbeitsmaschinen und -karren
 mit einem Gesamtgewicht über 3500 kg
@@ -316,8 +325,9 @@ für Motorräder, Dreiradfahrzeuge, Einachser,
 Motorfahrräder und deren Anhänger
 für Traktoren und landwirtschaftliche
 Motorkarren
-
-und
+...
+für die zusätzliche technische Prüfung, je nach
+Arbeitsaufwand
 
 50.–
 
@@ -326,24 +336,22 @@ und
 60–100.–
 40.–
 50–60.–
+
+20–100.–
 5
 
 781.16
 
 Strassenverkehrsgebühren – B
 
-f)
-g)
+h)
 
-...
-für die zusätzliche technische Prüfung, je nach
-Arbeitsaufwand
-20–100.–
-h) für die Prüfung nach einem Unfall, je nach
+für die Prüfung nach einem Unfall, je nach
 Arbeitsaufwand
 30–200.–
 i) …
-j) für die Messung von Emissionen (Lärm- und
+j)
+für die Messung von Emissionen (Lärm- und
 Rauchmessungen sowie Abgastest), pro Kontrolle und
 je nach Arbeitsaufwand
 50–500.–
@@ -368,7 +376,9 @@ durchgeführten Prüfung
 sofern dem Amt nicht mindestens 48 Stunden im Voraus entsprechend
 Meldung erstattet wurde.
 Art. 8
+
 Kontrollschilder
+
 Für die Kontrollschilder werden folgende Gebühren erhoben:
 
 a)
@@ -376,12 +386,15 @@ b)
 c)
 d)
 e)
+f)
 
 für die Erstabgabe oder den Umtausch
 für befristete Schilder
 für die Wiedereinlösung nach Hinterlegung
 ...
 für die Abtretung unter Haltern
+für die Reservation während mehr als einem
+Jahr
 
 Vollständiger Satz
 Fr.
@@ -399,22 +412,22 @@ Fr.
 20
 50–300
 
+25
+
+25
+
 6
 
 781.16
 
 Strassenverkehrsgebühren – B
 
-f) für die Reservation während mehr als einem
-Jahr
-
-25
-
-25
-
 Art. 9
+
 Tagesausweise für Fahrzeuge
+
 1 Für Tagesausweise wird je nach Art des Fahrzeuges und der Dauer des
+
 Ausweises eine Gebühr von 15 bis 50 Franken erhoben.
 2 Die Versicherungsprämie wird zusätzlich in Rechnung gestellt.
 3 Bei der Aushändigung eines Tagesausweises ist eine Garantie von
@@ -504,28 +517,29 @@ Gewichte die gesetzlichen
 Grenzen unter Einhaltung der
 Vorschriften der
 Verkehrsregelnverordnung
+vom 13. November 1962
+(VRV) übersteigen, je nach
+Arbeitsaufwand, aber
+
 7
 
 781.16
 
 Strassenverkehrsgebühren – B
 
-vom 13. November 1962
-(VRV) übersteigen, je nach
-Arbeitsaufwand, aber
 höchstens
 bei einem Gesamtgewicht
 – bis 34 Tonnen
 – von 34 bis 40 Tonnen
 f) für Ausnahmetransporte,
 deren Masse und/oder
-Gewichte die Vorschriften
-der VRV übersteigen, pro
+Gewichte die Vorschriften der
+VRV übersteigen, pro
 Fahrzeug oder Lastenzug, für
-jede Fahrt, die auf dem
-Gebiet des Kantons beginnt,
-dieses durchquert oder auf
-diesem endet, je nach
+jede Fahrt, die auf dem Gebiet
+des Kantons beginnt, dieses
+durchquert oder auf diesem
+endet, je nach
 Arbeitsaufwand, aber
 höchstens
 bei einem Gesamtgewicht
@@ -535,16 +549,14 @@ g) für das Schleppen von
 fahrbaren Transportbehältern
 durch ein Zugfahrzeug auf
 einer bestimmten Strecke
-h) für die Verschiebung oder
-den Gebrauch von:
+h) für die Verschiebung oder den
+Gebrauch von:
 – landwirtschaftlichen
 Spezialmaschinen oder
 Spezialanhängern,
 immatrikuliert oder nicht,
 pro Fahrzeug
-–
-
-Industriearbeitsmaschinen
+– Industriearbeitsmaschinen
 oder Industriekarren,
 immatrikuliert oder nicht,
 pro Fahrzeug
@@ -624,25 +636,34 @@ Fr.
 
 200
 
+2 Die Kosten für Polizeihilfe werden zusätzlich in Rechnung gestellt.
+3 Für
+
+Sonderbewilligungen, die für internationale Transporte ausgestellt
+werden, gelten die Gebühren gemäss Absatz 1.
 8
+
+Strassenverkehrsgebühren – B
+4
 
 781.16
 
-Strassenverkehrsgebühren – B
-
-2 Die Kosten für Polizeihilfe werden zusätzlich in Rechnung gestellt.
-3 Für Sonderbewilligungen, die für internationale Transporte ausgestellt
-werden, gelten die Gebühren gemäss Absatz 1.
-4 Bei Hinterlegung der Kontrollschilder oder Annullierung des
+Bei Hinterlegung der Kontrollschilder oder Annullierung
 Fahrzeugausweises werden die Gebühren nicht zurückerstattet.
 
 Art. 11
+
+des
+
 Bewilligungen für sportliche Wettkämpfe
+
 Für die Bewilligung eines Wettkampfes oder einer sportlichen
 Veranstaltung wird je nach Arbeitsaufwand eine Gebühr von 30 bis
 1000 Franken erhoben.
 Art. 12
+
 Andere Dienstleistungen
+
 Für andere Dienstleistungen werden folgende Gebühren erhoben:
 Fr.
 
@@ -659,6 +680,9 @@ g)
 h)
 i)
 j)
+
+k)
+l)
 
 für Auskünfte über einen Fahrzeughalter
 für Fotokopien, je Seite
@@ -681,6 +705,10 @@ Checks
 für Arbeiten, die durch einen Informatik-Spezialisten
 durchgeführt wurden, inklusive Benutzungsgebühren
 für die Informatik-Geräte, pro Stunde und Person
+für polizeiliche Recherchen mittels elektronischer
+Datenverarbeitung, pro Fall
+für die vom Personal des Amtes ausgeführten
+Aufgaben und Arbeiten, deren Gebühr durch keine
 
 5–20.–
 1.–
@@ -696,21 +724,17 @@ für die Informatik-Geräte, pro Stunde und Person
 5–20.–
 
 100–250.–
+200–800.–
 
 9
 
 Strassenverkehrsgebühren – B
 
-k)
+m)
 
-für polizeiliche Recherchen mittels elektronischer
-Datenverarbeitung, pro Fall
-l)
-für die vom Personal des Amtes ausgeführten
-Aufgaben und Arbeiten, deren Gebühr durch keine
 Bestimmung des vorliegenden Beschlusses geregelt
 wird
-m) für alle vom Amt gefällten Entscheide, deren Gebühr
+für alle vom Amt gefällten Entscheide, deren Gebühr
 durch
 keine
 Bestimmung
@@ -719,7 +743,6 @@ vorliegenden
 Beschlusses geregelt wird
 
 781.16
-200–800.–
 
 40–100.–
 
@@ -730,12 +753,9 @@ Aufhebung
 Der Beschluss vom 17. Dezember 1974 betreffend die Gebühren in Sachen
 Strassenverkehr und Schifffahrt wird aufgehoben.
 Art. 14
-
 Inkrafttreten
-
 1 Dieser Beschluss tritt am 1. Oktober 1991 in Kraft.
 2
-
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
