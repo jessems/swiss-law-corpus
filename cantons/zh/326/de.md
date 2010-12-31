@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "326"
 title: "Reglement für das Kriminalistische Institut des Kantons Zürich"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/326-062.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/326-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22142"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -53,10 +53,10 @@ Reglement für das Kriminalistische Institut des Kantons Zürich
 # C. Teilnahme an den Kursen
 
 - 9. Zur Teilnahme an den Kursen des Institutes sind berechtigt:
-  - a. [^3] die zürcherischen Staats-, Jugend-, Oberstaats- und Jugendstaatsanwälte sowie die von der Direktion der Justiz und des Innern bezeichneten Funktionäre des Strafvollzuges,
-  - b. [^4] die von der Sicherheitsdirektion und den Polizeidepartementen der Städte Zürich und Winterthur bezeichneten Funktionäre ihrer Polizeikorps,
-  - c. die zürcherischen Bezirks- und Oberrichter.
-- 10. <sup>1</sup> Überdies kann der Institutsleiter als Teilnehmer zulassen:
+  - a. [^3] die zürcherischen Staats-, Jugend-, Oberstaats- und Oberjugendanwälte[^7] sowie die von der Direktion der Justiz und des Innern bezeichneten Funktionäre des Strafvollzuges,
+- b. [^4] die von der Sicherheitsdirektion und den Polizeidepartementen der Städte Zürich und Winterthur bezeichneten Funktionäre ihrer Polizeikorps,
+- c. die zürcherischen Bezirks- und Oberrichter.
+  - 10. <sup>1</sup> Überdies kann der Institutsleiter als Teilnehmer zulassen:
 - a. Funktionäre der übrigen Gemeinden und anderer Kantone, welche im Sinne von Ziffer 9 lit. a–c tätig sind,
 - b. Rechtsanwälte, Personen mit einem abgeschlossenen juristischen Studium und Studenten der Rechtswissenschaft, die sich über ein fachliches Interesse am Besuche der Kurse ausweisen.
 
@@ -71,3 +71,4 @@ Reglement für das Kriminalistische Institut des Kantons Zürich
 [^4]: Fassung gemäss RRB vom 13. August 2008 (OS 63, 476; ABl 2008, 1419). In Kraft seit 1. Oktober 2008.
 [^5]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
 [^6]: Eingefügt durch RRB vom 13. August 2008 (OS 63, 476; ABl 2008, 1419). In Kraft seit 1. Oktober 2008.
+[^7]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 788; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
