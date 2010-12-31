@@ -3,576 +3,350 @@ jurisdiction: "NE"
 number: "841.0"
 title: "Loi sur l'aide au logement"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/53367/fr"
+version: "2011-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/841.0.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10041"
-format: "pdf"
+format: "portal-html"
 ---
 
-841.0
-17
-décembre
+17 décembre
+
 1985
 
-Loi
-sur l'aide au logement (LAL)
+Loi<br>sur l'aide au logement (LAL)
 
-Etat au
-er
-1 janvier 2007
+[^1]
+
+Etat au<br>1<sup>er</sup> janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
+
 sur la proposition du Conseil d'Etat, du 13 novembre 1985,
+
 décrète:
 
-CHAPITRE PREMIER
-Généralités
-But
+# CHAPITRE PREMIER Généralités
 
-Article premier La présente loi a pour but:
-a) d'encourager la réalisation de logements à loyer modéré;
-b) de faciliter l'acquisition de la propriété du logement.
+###### Article premier But
 
-Champ
-d'application
+La présente loi a pour but:
 
-Art. 2 La loi ne prend en considération que les locaux destinés à l'habitat
-principal.
+- a) d'encourager la réalisation de logements à loyer modéré;
+- b) de faciliter l'acquisition de la propriété du logement.
 
-Relation avec
-l'aménagement du
-territoire
+###### Art. 2 Champ d'application
 
-Art. 3 1Dans son application, la loi respecte les plans et dispositions en
-matière d'aménagement du territoire.
-2
+La loi ne prend en considération que les locaux destinés à l'habitat principal.
 
-Elle favorise le maintien de logements convenables en milieu urbain ou
-villageois.
-3
+###### Art. 3 Relation avec l'aménagement du territoire
 
-Elle veille à respecter les particularités locales et régionales et à préserver un
-juste équilibre entre les différentes régions du canton.
-Relation avec le
-droit existant
+<sup>1</sup> Dans son application, la loi respecte les plans et dispositions en matière d'aménagement du territoire.
 
-Art. 4 Les logements pris en considération doivent répondre aux dispositions
-fédérales, cantonales et communales, spécialement en matière de police des
-constructions, de protection de l'environnement et d'économies d'énergie.
+<sup>2</sup> Elle favorise le maintien de logements convenables en milieu urbain ou villageois.
 
-Aide fédérale
+<sup>3</sup> Elle veille à respecter les particularités locales et régionales et à préserver un juste équilibre entre les différentes régions du canton.
 
-Art. 5 Les mesures prises en application de la loi peuvent l'être en
-complément des dispositions fédérales en matière d'aide à la construction et à
-l'accession à la propriété du logement.
+###### Art. 4 Relation avec le droit existant
 
-Aide communale
+Les logements pris en considération doivent répondre aux dispositions fédérales, cantonales et communales, spécialement en matière de police des constructions, de protection de l'environnement et d'économies d'énergie.
 
-Art. 6 Les communes, agissant seules ou en collaboration avec l'Etat,
-peuvent prendre toutes mesures conformes aux buts de la loi.
+###### Art. 5 Aide fédérale
 
-Statistique des
-Art. 6a1) 1L'Etat établit, en collaboration avec les communes, une statistique
-constructions et du
-des constructions et du logement.
-logement
-2
+Les mesures prises en application de la loi peuvent l'être en complément des dispositions fédérales en matière d'aide à la construction et à l'accession à la propriété du logement.
 
-Le Conseil d'Etat arrête les dispositions d'exécution nécessaires. Il peut
-notamment obliger les propriétaires et les gérants d'immeubles, ainsi que
-RLN XI 392
-1)
-Introduit par L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1er janvier 1994
+###### Art. 6 Aide communale
 
-1
+Les communes, agissant seules ou en collaboration avec l'Etat, peuvent prendre toutes mesures conformes aux buts de la loi.
 
-841.0
-toutes autres personnes susceptibles de fournir des informations utiles, à
-renseigner l'autorité sur le nombre d'appartements vacants, l'état locatif des
-immeubles ou tous autres éléments intéressant la statistique.
-3
+###### Art. 6a[^2] Statistique des constructions et du logement
 
-Les données collectées à des fins statistiques ne peuvent être utilisées à
-d'autres fins. Les données destinées à la publication ou à l'archivage doivent
-être rendues anonymes de manière à ne pas permettre l'identification d'une
-personne physique particulière.
+<sup>1</sup> L'Etat établit, en collaboration avec les communes, une statistique des constructions et du logement.
 
-CHAPITRE 2
-Encouragement à la réalisation de logements à loyer modéré
-Objet
+<sup>2</sup> Le Conseil d'Etat arrête les dispositions d'exécution nécessaires. Il peut notamment obliger les propriétaires et les gérants d'immeubles, ainsi que toutes autres personnes susceptibles de fournir des informations utiles, à renseigner l'autorité sur le nombre d'appartements vacants, l'état locatif des immeubles ou tous autres éléments intéressant la statistique.
 
-Art. 72) 1L'Etat et les communes encouragent la réalisation de logements à
-loyer modéré.
-2
+<sup>3</sup> Les données collectées à des fins statistiques ne peuvent être utilisées à d'autres fins. Les données destinées à la publication ou à l'archivage doivent être rendues anonymes de manière à ne pas permettre l'identification d'une personne physique particulière.
 
-Les mesures d'encouragement peuvent porter sur:
+# CHAPITRE 2 Encouragement à la réalisation de logements à loyer modéré
 
-a) la construction d'immeubles neufs;
-b) la rénovation d'immeubles existants.
-3
+###### Art. 7[^3] Objet
 
-La construction de logements à loyer modéré est déclarée d'utilité publique.
+<sup>1</sup> L'Etat et les communes encouragent la réalisation de logements à loyer modéré.
 
-Loyer modéré
+<sup>2</sup> Les mesures d'encouragement peuvent porter sur:
 
-Art. 8 1Le loyer modéré se définit en proportion d'un loyer calculé sur des
-bases économiques et non spéculatives.
-2
+- a) la construction d'immeubles neufs;
+- b) la rénovation d'immeubles existants.
 
-Le Conseil d'Etat fixe cette proportion.
+<sup>3</sup> La construction de logements à loyer modéré est déclarée d'utilité publique.
 
-Condition de prise
-en considération
+###### Art. 8 Loyer modéré
 
-Art. 9 Pour être mis au bénéfice d'une mesure d'encouragement, un projet
-doit répondre aux critères de prix et qualité fixés par le Conseil d'Etat.
+<sup>1</sup> Le loyer modéré se définit en proportion d'un loyer calculé sur des bases économiques et non spéculatives.
 
-Fonds propres
+<sup>2</sup> Le Conseil d'Etat fixe cette proportion.
 
-Art. 10 Le Conseil d'Etat détermine la part des fonds propres exigés.
+###### Art. 9 Condition de prise en considération
 
-Mesures
-d'encouragement
+Pour être mis au bénéfice d'une mesure d'encouragement, un projet doit répondre aux critères de prix et qualité fixés par le Conseil d'Etat.
 
-Art. 11
+###### Art. 10 Fonds propres
 
-1
+Le Conseil d'Etat détermine la part des fonds propres exigés.
 
-Les mesures d'encouragement sont principalement:
+###### Art. 11 Mesures d'encouragement
 
-a) la prise en charge d'intérêts;
-b) la garantie d'un plan d'échelonnement du loyer;
-c) le cautionnement d'emprunts.
+<sup>1</sup> Les mesures d'encouragement sont principalement:
+
+- a) la prise en charge d'intérêts;
+- b) la garantie d'un plan d'échelonnement du loyer;
+- c) le cautionnement d'emprunts.
+
 Elles peuvent aussi être:
-d) la mise à disposition de terrains;
-e) l'octroi de prêts.
-2
 
-Les mesures d'encouragement peuvent être cumulées.
+- d) la mise à disposition de terrains;
+- e) l'octroi de prêts.
 
-Prise en charge
-d'intérêts
+<sup>2</sup> Les mesures d'encouragement peuvent être cumulées.
 
-Art. 123) 1L'Etat et les communes peuvent prendre en charge une partie des
-intérêts des fonds empruntés ou de leur équivalent en fonds propres.
-2
+###### Art. 12[^4] Prise en charge d'intérêts
 
-La prise en charge d'intérêts n'est toutefois possible que si la commune y
-participe à raison d'un quart au moins. Dans le cas de communes confrontées
-à une situation financière particulièrement difficile, le Conseil d'Etat peut
-exceptionnellement alléger la participation communale et laisser à la charge de
-l'Etat une part augmentée d'autant.
+<sup>1</sup> L'Etat et les communes peuvent prendre en charge une partie des intérêts des fonds empruntés ou de leur équivalent en fonds propres.
 
-2)
-3)
+<sup>2</sup> La prise en charge d'intérêts n'est toutefois possible que si la commune y participe à raison d'un quart au moins. Dans le cas de communes confrontées à une situation financière particulièrement difficile, le Conseil d'Etat peut exceptionnellement alléger la participation communale et laisser à la charge de l'Etat une part augmentée d'autant.
 
-2
+<sup>3</sup> Le règlement d'exécution détermine le taux de prise en charge par les collectivités publiques en fonction des revenus des locataires.
 
-Teneur selon L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1er janvier 1994
-Teneur selon L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1er janvier 1994
+###### Art. 13 Garantie d'un plan d'échelonnement des loyers
 
-841.0
-3
+<sup>1</sup> L'Etat peut garantir des avances consenties afin d'abaisser les loyers dans le cadre d'un plan prévoyant leur adaptation périodique jusqu'au remboursement intégral des avances et des intérêts composés sur celle-ci.
 
-Le règlement d'exécution détermine le taux de prise en charge par les
-collectivités publiques en fonction des revenus des locataires.
-Garantie d'un plan
-d'échelonnement
-des loyers
+<sup>2</sup> Le plan d'échelonnement des loyers doit être approuvé par le département compétent et ne peut être modifié sans son assentiment.
 
-Art. 13 1L'Etat peut garantir des avances consenties afin d'abaisser les loyers
-dans le cadre d'un plan prévoyant leur adaptation périodique jusqu'au
-remboursement intégral des avances et des intérêts composés sur celle-ci.
-2
+###### Art. 14 Cautionnement d'emprunts
 
-Le plan d'échelonnement des loyers doit être approuvé par le département
-compétent et ne peut être modifié sans son assentiment.
-Cautionnement
-d'emprunts
+L'Etat peut accorder son cautionnement pour les emprunts hypothécaires de rang postérieur afin d'en faciliter l'octroi et d'en maintenir l'intérêt à un taux aussi bas que possible.
 
-Art. 14 L'Etat peut accorder son cautionnement pour les emprunts
-hypothécaires de rang postérieur afin d'en faciliter l'octroi et d'en maintenir
-l'intérêt à un taux aussi bas que possible.
+###### Art. 15[^5] Acquisition de terrain
 
-Acquisition de
-terrain
+<sup>1</sup> L'Etat peut acquérir et mettre du terrain à disposition à des conditions adaptées au but poursuivi par la présente loi.
 
-Art. 154) 1L'Etat peut acquérir et mettre du terrain à disposition à des
-conditions adaptées au but poursuivi par la présente loi.
-2
+<sup>2</sup> Les acquisitions de terrain se font en principe de gré à gré.
 
-Les acquisitions de terrain se font en principe de gré à gré.
-
-3
+<sup>3</sup> A défaut d'entente, pour remédier à la pénurie de logements à loyer modéré et permettre la réalisation de ces derniers, l'Etat peut recourir à l'expropriation. La loi sur l'expropriation pour cause d'utilité publique, du 26 janvier 1987[^6], est alors applicable.
 
-A défaut d'entente, pour remédier à la pénurie de logements à loyer modéré
-et permettre la réalisation de ces derniers, l'Etat peut recourir à l'expropriation.
-La loi sur l'expropriation pour cause d'utilité publique, du 26 janvier 19875), est
-alors applicable.
-Utilisation des
-terrains
+###### Art. 15a[^7] Utilisation des terrains
 
-Art. 15a6) 1Les biens-fonds acquis en vertu de l'article 15, alinéa 3, sont
-voués sans retard à la construction. L'obligation de construire est mentionnée
-au registre foncier.
-2
+<sup>1</sup> Les biens-fonds acquis en vertu de l'article 15, alinéa 3, sont voués sans retard à la construction. L'obligation de construire est mentionnée au registre foncier.
 
-En règle générale, ils sont transférés, en propriété ou en superficie, à la
-commune du lieu de situation si celle-ci envisage d'y réaliser des logements à
-loyer modéré ou, à défaut, à des institutions de prévoyance ou à des maîtres
-d'ouvrage s'occupant de la construction de logements d'utilité publique.
-3
+<sup>2</sup> En règle générale, ils sont transférés, en propriété ou en superficie, à la commune du lieu de situation si celle-ci envisage d'y réaliser des logements à loyer modéré ou, à défaut, à des institutions de prévoyance ou à des maîtres d'ouvrage s'occupant de la construction de logements d'utilité publique.
 
-Le transfert est réalisé à la valeur d'acquisition des terrains par l'Etat, majorée
-des impenses encourues.
-Prêts
+<sup>3</sup> Le transfert est réalisé à la valeur d'acquisition des terrains par l'Etat, majorée des impenses encourues.
 
-Art. 16 Lorsque le marché des capitaux ne permet pas d'assurer le
-financement d'un projet, l'Etat peut octroyer des prêts garantis par gage
-immobilier.
+###### Art. 16 Prêts
 
-Durée des
-mesures
-d'encouragement
+Lorsque le marché des capitaux ne permet pas d'assurer le financement d'un projet, l'Etat peut octroyer des prêts garantis par gage immobilier.
 
-Art. 17 Sous réserve de celles prévues à l'article 15, les mesures
-d'encouragement ont en principe une durée de 25 ans.
+###### Art. 17 Durée des mesures d'encouragement
 
-Surveillance des
-loyers par l'Etat
+Sous réserve de celles prévues à l'article 15, les mesures d'encouragement ont en principe une durée de 25 ans.
 
-Art. 18 1S'ils ne font pas l'objet d'un plan d'échelonnement selon l'article 13,
-les loyers d'un immeuble ayant bénéficié d'une mesure d'encouragement de
-l'Etat sont soumis à la surveillance du département compétent.
-2
+###### Art. 18 Surveillance des loyers par l'Etat
 
-Ils ne peuvent être modifiés sans son assentiment.
+<sup>1</sup> S'ils ne font pas l'objet d'un plan d'échelonnement selon l'article 13, les loyers d'un immeuble ayant bénéficié d'une mesure d'encouragement de l'Etat sont soumis à la surveillance du département compétent.
 
-3
+<sup>2</sup> Ils ne peuvent être modifiés sans son assentiment.
 
-Le Conseil d'Etat édicte périodiquement les normes applicables; ces normes
-doivent permettre le maintien d'un plan d'exploitation économique de
-l'immeuble tout en sauvegardant le but poursuivi par la loi.
-4)
-5)
-6)
+<sup>3</sup> Le Conseil d'Etat édicte périodiquement les normes applicables; ces normes doivent permettre le maintien d'un plan d'exploitation économique de l'immeuble tout en sauvegardant le but poursuivi par la loi.
 
-Teneur selon L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1er janvier 1994
-RSN 710
-Introduit par L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1er janvier 1994
+###### Art. 19 Durée de la surveillance
 
-3
+<sup>1</sup> Dans le cas de l'article 15, la durée de la surveillance des loyers est d'au moins 25 ans.
 
-841.0
-Durée de la
-surveillance
+<sup>2</sup> Dans le cas des articles 12, 14 et 16, la surveillance a la même durée que la mesure d'encouragement.
 
-Art. 19 1Dans le cas de l'article 15, la durée de la surveillance des loyers est
-d'au moins 25 ans.
-2
+###### Art. 20 Locataires
 
-Dans le cas des articles 12, 14 et 16, la surveillance a la même durée que la
-mesure d'encouragement.
-Locataires
+<sup>1</sup> Dans le cas où la mesure d'encouragement consiste dans la prise en charge d'intérêts, les logements ne peuvent être loués qu'à des personnes de condition modeste, selon les normes édictées par le Conseil d'Etat. Une occupation raisonnable de ces logements doit être assurée.
 
-Art. 20 1Dans le cas où la mesure d'encouragement consiste dans la prise en
-charge d'intérêts, les logements ne peuvent être loués qu'à des personnes de
-condition modeste, selon les normes édictées par le Conseil d'Etat. Une
-occupation raisonnable de ces logements doit être assurée.
-2
+<sup>2</sup> Lorsque les revenus d'un locataire dépassent les normes applicables, l'aide des pouvoirs publics est réduite en proportion.
 
-Lorsque les revenus d'un locataire dépassent les normes applicables, l'aide
-des pouvoirs publics est réduite en proportion.
+# CHAPITRE 3 Encouragement à l'accession à la propriété du logement
 
-CHAPITRE 3
-Encouragement à l'accession à la propriété du logement
-Objet
+###### Art. 21 Objet
 
-Art. 21 Le logement peut être un appartement en propriété par étages ou une
-maison familiale.
+Le logement peut être un appartement en propriété par étages ou une maison familiale.
 
-Conditions
-personnelles au
-requérant
+###### Art. 22 Conditions personnelles au requérant
 
-Art. 22 1Pour pouvoir être mis au bénéfice d'une mesure d'encouragement, le
-requérant doit établir:
-a) qu'il dispose des fonds propres nécessaires;
-b) qu'il ne pourrait réaliser son projet sans la mesure sollicitée;
-c) que la réalisation de son projet n'entraînera pas pour lui des charges
-disproportionnées à sa situation;
-d) que le projet répond à ses besoins et à ceux de sa famille.
-2
+<sup>1</sup> Pour pouvoir être mis au bénéfice d'une mesure d'encouragement, le requérant doit établir:
 
-Le Conseil d'Etat édicte les normes applicables.
+- a) qu'il dispose des fonds propres nécessaires;
+- b) qu'il ne pourrait réaliser son projet sans la mesure sollicitée;
+- c) que la réalisation de son projet n'entraînera pas pour lui des charges disproportionnées à sa situation;
+- d) que le projet répond à ses besoins et à ceux de sa famille.
 
-Conditions propres Art. 23
-à l'objet
+<sup>2</sup> Le Conseil d'Etat édicte les normes applicables.
 
-Le projet n'est pris en considération que s'il répond à des normes de
-construction et de coût édictées par le Conseil d'Etat.
+###### Art. 23 Conditions propres à l'objet
 
-Mesures
-d'encouragement
+Le projet n'est pris en considération que s'il répond à des normes de construction et de coût édictées par le Conseil d'Etat.
 
-Art. 24 Les mesures d'encouragement sont les suivantes:
+###### Art. 24 Mesures d'encouragement
 
-Cautionnement
-d'emprunts
+Les mesures d'encouragement sont les suivantes:
 
-Art. 25 L'Etat peut accorder son cautionnement pour les emprunts
-hypothécaires de rang postérieur afin d'en faciliter l'octroi et d'en maintenir
-l'intérêt à un taux aussi bas que possible.
+- a) cautionnement d'emprunts;
+- b) garantie d'un plan d'échelonnement des charges.
 
-Garantie d'un plan
-d'échelonnement
-des charges
+###### Art. 25 Cautionnement d'emprunts
 
-Art. 26 1L'Etat peut garantir des avances consenties afin de réduire les
-charges du logement dans le cadre d'un plan prévoyant leur adaptation
-périodique jusqu'au remboursement intégral des avances et des intérêts
-composés calculés sur celle-ci.
+L'Etat peut accorder son cautionnement pour les emprunts hypothécaires de rang postérieur afin d'en faciliter l'octroi et d'en maintenir l'intérêt à un taux aussi bas que possible.
 
-a) cautionnement d'emprunts;
-b) garantie d'un plan d'échelonnement des charges.
+###### Art. 26 Garantie d'un plan d'échelonnement des charges
 
-2
+<sup>1</sup> L'Etat peut garantir des avances consenties afin de réduire les charges du logement dans le cadre d'un plan prévoyant leur adaptation périodique jusqu'au remboursement intégral des avances et des intérêts composés calculés sur celle-ci.
 
-Le plan d'échelonnement des charges doit être approuvé par l'autorité qui
-accorde sa garantie et ne peut être modifié sans son assentiment.
+<sup>2</sup> Le plan d'échelonnement des charges doit être approuvé par l'autorité qui accorde sa garantie et ne peut être modifié sans son assentiment.
 
-4
+# CHAPITRE 4 Dispositions financières
 
-841.0
-CHAPITRE 4
-Dispositions financières
-Art. 277)
-Prise en charge
-d'intérêts
+###### Art. 27[^8]
 
-Art. 288) La part incombant à l'Etat aux intérêts pris en charge selon l'article
-12 est couverte par un crédit porté au budget de l'Etat.
+###### Art. 28[^9] Prise en charge d'intérêts
 
-Garanties et
-cautionnements
+La part incombant à l'Etat aux intérêts pris en charge selon l'article 12 est couverte par un crédit porté au budget de l'Etat.
 
-Art. 29 1Les engagements pris par l'Etat au sens des articles 13, 14, 25 et 26
-doivent être eux-mêmes garantis par gages immobiliers. Le cas des
-immeubles appartenant à une commune est réservé.
-2
+###### Art. 29 Garanties et cautionnements
 
-Ceux pour lesquels il aura dû s'exécuter seront amortis selon la loi sur les
-finances.
+<sup>1</sup> Les engagements pris par l'Etat au sens des articles 13, 14, 25 et 26 doivent être eux-mêmes garantis par gages immobiliers. Le cas des immeubles appartenant à une commune est réservé.
 
-CHAPITRE 5
-Organes
-Conseil d'Etat
+<sup>2</sup> Ceux pour lesquels il aura dû s'exécuter seront amortis selon la loi sur les finances.
 
-Art. 30
+# CHAPITRE 5 Organes
 
-1
+###### Art. 30 Conseil d'Etat
 
-Le Conseil d'Etat est l'autorité de surveillance de la loi.
+<sup>1</sup> Le Conseil d'Etat est l'autorité de surveillance de la loi.
 
-2
+<sup>2</sup> Il en édicte les dispositions d'exécution.
 
-Il en édicte les dispositions d'exécution.
+<sup>3</sup> Il peut établir dans le canton des zones dans lesquelles certaines des mesures d'encouragement prévues par la loi s'appliquent de préférence.
 
-3
+###### Art. 31[^10] Département compétent
 
-Il peut établir dans le canton des zones dans lesquelles certaines des
-mesures d'encouragement prévues par la loi s'appliquent de préférence.
-Département
-compétent
+<sup>1</sup> Le département désigné par le Conseil d'Etat assure l'exécution de la loi.
 
-Art. 31
-loi.
+<sup>2</sup> Il le fait par l'intendance des bâtiments de l'Etat.
 
-1
+<sup>3</sup> L'intendance des bâtiments de l'Etat est compétente pour toutes décisions relatives à la gestion d'un dossier pris en considération; le recours au département, puis le recours au Tribunal cantonal sont réservés.
 
-Le département désigné par le Conseil d'Etat assure l'exécution de la
+###### Art. 32[^11] Commission cantonale du logement
 
-2
+<sup>1</sup> Le Conseil d'Etat nomme au début de chaque période administrative une commission cantonale du logement de onze membres choisis dans les différentes régions du canton comprenant, notamment, des représentants des milieux immobiliers et des associations de défense des locataires.
 
-Il le fait par l'intendance des bâtiments de l'Etat.
+<sup>2</sup> La commission est présidée par le conseiller d'Etat, chef du département. Son secrétariat est assumé par le bureau cantonal du logement. Les chefs des services concernés de l'administration cantonale participent à ses travaux en fonction des besoins.
 
-3
+<sup>3</sup> La commission est un organe consultatif. Elle est consultée sur les objets relevant de la politique cantonale du logement et sur les mesures destinées à la mettre en oeuvre.
 
-L'intendance des bâtiments de l'Etat est compétente pour toutes décisions
-relatives à la gestion d'un dossier pris en considération; le recours en
-département, puis le recours au Tribunal administratif sont réservés.
-Commission
-cantonale du
-logement
+# CHAPITRE 6 Procédure
 
-Art. 329) 1Le Conseil d'Etat nomme au début de chaque période
-administrative une commission cantonale du logement de onze membres
-choisis dans les différentes régions du canton comprenant, notamment, des
-représentants des milieux immobiliers et des associations de défense des
-locataires.
-2
+###### Art. 33 Présentation des projets
 
-La commission est présidée par le conseiller d'Etat, chef du département. Son
-secrétariat est assumé par le bureau cantonal du logement. Les chefs des
-services concernés de l'administration cantonale participent à ses travaux en
-fonction des besoins.
-3
+<sup>1</sup> Pour pouvoir être pris en considération par l'Etat durant un exercice annuel, les projets pour lesquels une prise en charge d'intérêts est sollicitée doivent être présentés à l'intendance des bâtiments de l'Etat au plus tard le 31 janvier.
 
-La commission est un organe consultatif. Elle est consultée sur les objets
-relevant de la politique cantonale du logement et sur les mesures destinées à
-la mettre en oeuvre.
+<sup>2</sup> Le département peut exceptionnellement accepter l'examen d'un dossier présenté après ce délai.
 
-7)
-8)
-9)
+<sup>3</sup> Les projets pour lesquels une autre mesure d'encouragement est sollicitée peuvent être présentés en tout temps.
 
-Abrogé par L du 22 mai 1996 (FO 1996 N° 39) avec effet au 1er janvier 1996
-Teneur selon L du 22 mai 1996 (FO 1996 N° 39) avec effet au 1er janvier 1996
-Teneur selon L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1er janvier 1994
+###### Art. 34 Dossiers
 
-5
+Les projets présentés doivent faire l'objet d'un dossier complet comportant en particulier:
 
-841.0
-CHAPITRE 6
-Procédure
-Présentation des
-projets
+- a) les plans du bâtiment à construire ou à rénover ou de l'appartement ou de la maison familiale à acquérir;
+- b) un plan financier détaillé;
+- c) les mesures d'encouragement sollicitées et leur justification;
+- d) la justification du projet quant aux normes édictées en la matière;
+- e) si possible, la sanction des plans de construction ou de rénovation.
 
-Art. 33 1Pour pouvoir être pris en considération par l'Etat durant un exercice
-annuel, les projets pour lesquels une prise en charge d'intérêts est sollicitée
-doivent être présentés à l'intendance des bâtiments de l'Etat au plus tard le 31
-janvier.
-2
+###### Art. 35 Prise en considération
 
-Le département peut exceptionnellement accepter l'examen d'un dossier
-présenté après ce délai.
-3
+<sup>1</sup> Aucun projet ne peut être pris en considération après le début de sa réalisation.
 
-Les projets pour lesquels une autre mesure d'encouragement est sollicitée
-peuvent être présentés en tout temps.
-Dossiers
+<sup>2</sup> Les projets sont pris en considération selon leurs qualités particulières et selon l'intérêt qu'ils présentent pour la zone concernée.
 
-Art. 34 Les projets présentés doivent faire l'objet d'un dossier complet
-comportant en particulier:
-a) les plans du bâtiment à construire ou à rénover ou de l'appartement ou de
-la maison familiale à acquérir;
-b) un plan financier détaillé;
-c) les mesures d'encouragement sollicitées et leur justification;
-d) la justification du projet quant aux normes édictées en la matière;
-e) si possible, la sanction des plans de construction ou de rénovation.
+###### Art. 36[^12] Compétence
 
-Prise en
-considération
+<sup>1</sup> Après avoir obtenu le préavis de la commune concernée, le département adresse au Conseil d'Etat ses propositions sur la prise en considération du projet.
 
-Art. 35 1Aucun projet ne peut être pris en considération après le début de sa
-réalisation.
-2
+<sup>2</sup> Le Conseil d'Etat statue souverainement.
 
-Les projets sont pris en considération selon leurs qualités particulières et
-selon l'intérêt qu'ils présentent pour la zone concernée.
-Compétence
+###### Art. 37 Convention de droit administratif
 
-Art. 3610) 1Après avoir obtenu le préavis de la commune concernée, le
-département adresse au Conseil d'Etat ses propositions sur la prise en
-considération du projet.
-2
+Tout projet pris en considération fait l'objet d'une convention de droit administratif qui règle les droits et les obligations des parties.
 
-Le Conseil d'Etat statue souverainement.
+###### Art. 38 Obligation de renseigner
 
-Convention de
-droit administratif
+Celui qui requiert l'octroi d'une mesure d'encouragement ou qui en bénéficie directement ou indirectement est tenu de fournir des renseignements complets et précis sur toutes questions en rapport avec cette mesure.
 
-Art. 37 Tout projet pris en considération fait l'objet d'une convention de droit
-administratif qui règle les droits et les obligations des parties.
+###### Art. 39 Changement d'affectation ou aliénation
 
-Obligation de
-renseigner
+<sup>1</sup> Un immeuble ayant bénéficié d'une mesure d'encouragement ne peut, sans le consentement du département, être soustrait à son affectation ou aliéné avant que cette mesure ait pris fin.
 
-Art. 38 Celui qui requiert l'octroi d'une mesure d'encouragement ou qui en
-bénéficie directement ou indirectement est tenu de fournir des renseignements
-complets et précis sur toutes questions en rapport avec cette mesure.
+<sup>2</sup> Il ne peut être aliéné que si l'acquéreur reprend, avec l'accord du département, la convention de droit administratif relative aux mesures d'encouragement.
 
-Changement
-d'affectation ou
-aliénation
+###### Art. 40 Mention au registre foncier
 
-Art. 39 1Un immeuble ayant bénéficié d'une mesure d'encouragement ne
-peut, sans le consentement du département, être soustrait à son affectation ou
-aliéné avant que cette mesure ait pris fin.
-2
+<sup>1</sup> Toute mesure d'encouragement prise en vertu de la loi fait l'objet d'une mention au registre foncier.
 
-Il ne peut être aliéné que si l'acquéreur reprend, avec l'accord du
-département, la convention de droit administratif relative aux mesures
-d'encouragement.
+<sup>2</sup> La mention spécifie la restriction du droit d'aliéner.
 
-10)
+<sup>3</sup> Elle est radiée lorsque la mesure d'encouragement a pris fin.
 
-6
+<sup>4</sup> Le département est compétent pour requérir l'inscription et consentir à la radiation.
 
-Teneur selon L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1er janvier 1994
+###### Art. 41[^13] Dispositions pénales
 
-841.0
-Mention au
-registre foncier
+<sup>1</sup> Celui qui, intentionnellement ou par négligence, aura contrevenu à la présente loi ou à ses dispositions d'exécution sera passible de l'amende jusqu'à 40.000 francs.
 
-Art. 40 1Toute mesure d'encouragement prise en vertu de la loi fait l'objet
-d'une mention au registre foncier.
-2
+<sup>2</sup> La tentative et la complicité sont punissables.
 
-La mention spécifie la restriction du droit d'aliéner.
+# CHAPITRE 7 Dispositions transitoires et finales
 
-3
+###### Art. 42 Abrogation
 
-Elle est radiée lorsque la mesure d'encouragement a pris fin.
+La présente loi abroge toutes dispositions contraires, notamment:
 
-4
+- a) les articles 19 à 27 du décret concernant l'encouragement à la construction de logements, du 25 mars 1968[^14];
+- b) les articles premier à 9 du décret concernant l'encouragement à la construction de logements, du 21 mars 1972[^15].
 
-Le département est compétent pour requérir l'inscription et consentir à la
-radiation.
-Dispositions
-pénales
+###### Art. 43
 
-Art. 4111) Celui qui contrevient à la loi ou à ses dispositions d'application sera
-puni de l'amende.
+Le Conseil d'Etat prend toutes mesures utiles pour la dissolution de la fondation de droit privé créée et régie par les articles 19 à 27 du décret concernant l'encouragement de la construction de logements, du 25 mars 1968.
 
-CHAPITRE 7
-Dispositions transitoires et finales
-Abrogation
+###### Art. 44 Entrée en vigueur
 
-Art. 42 La présente loi abroge toutes dispositions contraires, notamment:
-a) les articles 19 à 27 du décret concernant l'encouragement à la construction
-de logements, du 25 mars 196812);
-b) les articles premier à 9 du décret concernant l'encouragement à la
-construction de logements, du 21 mars 197213).
-Art. 43 Le Conseil d'Etat prend toutes mesures utiles pour la dissolution de la
-fondation de droit privé créée et régie par les articles 19 à 27 du décret
-concernant l'encouragement de la construction de logements, du 25 mars
-1968.
+<sup>1</sup> La présente loi est soumise au vote du peuple.
 
-Entrée en vigueur
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.
 
-Art. 44
+Loi acceptée en votation populaire les 15 et 16 mars 1986 par 29.641 oui contre 10.934 non.
 
-1
-
-La présente loi est soumise au vote du peuple.
-
-2
-
-Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
-présente loi dont il fixe la date d'entrée en vigueur.
-
-Loi acceptée en votation populaire les 15 et 16 mars 1986 par 29.641 oui
-contre 10.934 non.
 Loi promulguée par arrêté du 2 avril 1986.
-L'entrée en vigueur est fixée avec effet au 1er juillet 1986.
 
-11)
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> juillet 1986.
 
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-RSN 841.25
-13)
-RSN 841.26
-12)
-
-7
+[^1]: RLN XI 392
+[^2]: Introduit par L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1<sup>er</sup> janvier 1994
+[^3]: Teneur selon L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1<sup>er</sup> janvier 1994
+[^4]: Teneur selon L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1<sup>er</sup> janvier 1994
+[^5]: Teneur selon L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1<sup>er</sup> janvier 1994
+[^6]: RSN 710
+[^7]: Introduit par L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1<sup>er</sup> janvier 1994
+[^8]: Abrogé par L du 22 mai 1996 (FO 1996 N° 39) avec effet au 1<sup>er</sup> janvier 1996
+[^9]: Teneur selon L du 22 mai 1996 (FO 1996 N° 39) avec effet au 1<sup>er</sup> janvier 1996
+[^10]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
+[^11]: Teneur selon L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1<sup>er</sup> janvier 1994
+[^12]: Teneur selon L du 28 juin 1993 (FO 1993 N° 51) avec effet au 1<sup>er</sup> janvier 1994
+[^13]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
+[^14]: RSN 841.25
+[^15]: RSN 841.26
