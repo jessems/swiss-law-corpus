@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/56073/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -15,12 +15,8 @@ octobre
 1992
 
 Loi
-sur la taxe des véhicules automobiles,
-des remorques et des bateaux
-
-Etat au
-er
-1 janvier 2009
+sur la taxe des véhicules automobiles, des remorques et
+des bateaux (LTVRB)1)
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -40,7 +36,7 @@ La taxe est due par le détenteur du véhicule.
 
 b) Exceptions
 
-Art. 21)
+Art. 22)
 
 1
 
@@ -65,9 +61,16 @@ L'exonération est subordonnée aux conditions suivantes:
 a) le bénéficiaire doit produire une attestation de la Caisse cantonale
 neuchâteloise de compensation (secrétariat AI);
 b) le véhicule est immatriculé au nom de l'invalide ou du handicapé luimême.
-RLN XVI 588
 1)
-Teneur selon L du 26 juin 1995 (FO 1995 N° 51) avec effet au 1er janvier 1996, L du 4
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+o
+FO 2010 N
+2)
+er
+Teneur selon L du 26 juin 1995 (FO 1995 N° 51) avec effet au 1 janvier 1996, L du 4
 novembre 2003 (FO 2003 N° 87) et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
 mai 2005
 
@@ -104,11 +107,11 @@ Les dispositions du droit international concernant les privilèges et immunités
 diplomatiques et consulaires sont réservées.
 c) Période
 
-Art. 32) 1La taxe est perçue pour l’année civile entière. La taxe est toutefois
-réduite de 1/360e par jour pendant lequel les plaques de contrôle d’un
-véhicule, autre qu’un cyclomoteur, sont restituées ou retirées. La taxe à
-restituer dont le montant est égal ou inférieur à 10 francs sera remboursée sur
-requête du détenteur ou, à défaut, portée à son crédit.
+Art. 33) 1La taxe est perçue pour l’année civile entière. La taxe est toutefois
+réduite de 1/360e par jour pendant lequel les plaques de contrôle d’un véhicule,
+autre qu’un cyclomoteur, sont restituées ou retirées. La taxe à restituer dont le
+montant est égal ou inférieur à 10 francs sera remboursée sur requête du
+détenteur ou, à défaut, portée à son crédit.
 2
 
 La règle prévue à l'alinéa précédent est applicable par analogie lorsqu'un
@@ -122,14 +125,14 @@ Les dispositions du droit fédéral et international sont réservées.
 taxe
 a) Critère
 
-Art. 43) Le montant de la taxe est fixé pour chaque genre de véhicule par le
+Art. 44) Le montant de la taxe est fixé pour chaque genre de véhicule par le
 barème ci-après. La classification des genres de véhicules se fait selon ceux
 admis par l'ordonnance concernant les exigences techniques requises pour les
 véhicules routiers.
 
 b) En général
 
-Art. 54)
+Art. 55)
 
 1
 
@@ -144,22 +147,20 @@ Voitures automobiles de transport ou de travail
 
 Voitures de tourisme:
 Selon le barème suivant:
-Fr. 158. − +
-
-1.2.
-
-Poids × Cylindrée
-13450
-
+Fr. 158.- + (Poids x Cylindrée) divisé par 13.450
 Minibus, voitures de livraison, voitures automobiles
 légères servant d'habitation ou dont la carrosserie sert de
 local:
-– jusqu'à 500 kg de poids total ...........................................
-– supplément pour chaque tranche entière ou entamée
 
-2)
+1.2.
+
+– jusqu'à 500 kg de poids total ...................................................... 84.—
+– supplément pour chaque tranche entière ou entamée
+de 10 kg de poids total, jusqu'à 4000 kg de poids total,
+en plus ....................................................................................... 1.68
 3)
 4)
+5)
 
 2
 
@@ -167,52 +168,52 @@ Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
 
-84.—
-
 761.20
-de 10 kg de poids total, jusqu'à 4000 kg de poids total,
-en plus ............................................................................
 – supplément pour chaque tranche entière ou entamée
 de 10 kg de poids total, à partir de 4001 kg de poids
-total, en plus ....................................................................
+total, en plus .............................................................................. 0.74
 1.3.
 
-1.68
-
-0.74
-
 Camions, véhicules articulés lourds, véhicules à plateforme pivotante, autocars:
-– de 3501 kg à 4000 kg de poids total ...............................
+– de 3501 kg à 4000 kg de poids total ..........................................807.—
 – supplément pour chaque tranche entière ou entamée
 de 1000 kg de poids total, jusqu'à 18.000 kg de poids
-total, en plus ....................................................................
+total, en plus ..............................................................................88,20
 – supplément pour chaque tranche entière ou entamée
 de 1000 kg de poids total, à partir de 18.001 kg de
-poids total, en plus ..........................................................
-
+poids total, en plus .....................................................................
 151,80
 
 1.4.
 
 Tracteurs, tracteur à sellette et véhicules articulés ........
 
-588.—
-
 1.5.
 
 Tracteurs dont la vitesse n'excède pas 30 km/h, chariots à
 moteur:
-– jusqu'à 3500 kg de poids total .........................................
-– plus de 3500 kg de poids total ........................................
 
+588.—
+
+– jusqu'à 3500 kg de poids total ....................................................
+168.50
+– plus de 3500 kg de poids total ....................................................337.—
 1.6.
 
+Machines de travail:
+– jusqu'à 3500 kg de poids total ....................................................
 168.50
-337.—
-540.—
-109.—
-218.—
-270.—
+– de 3501 kg à 12.000 kg de poids total ........................................337.—
+– plus de 12.000 kg de poids total .................................................540.—
+
+1.7.
+
+Chariots de travail:
+– jusqu'à 3500 kg de poids total ....................................................109.—
+– de 3501 kg à 12.000 kg de poids total ........................................218.—
+– plus de 12.000 kg de poids total .................................................270.—
+
+1.8.
 
 Voitures automobiles lourdes servant d'habitation ou dont
 la carrosserie sert de local:
@@ -221,43 +222,18 @@ la carrosserie sert de local:
 –
 –
 
-1.9.
-
-168.50
-337.—
-
-Chariots de travail:
-– jusqu'à 3500 kg de poids total .........................................
-– de 3501 kg à 12.000 kg de poids total ............................
-– plus de 12.000 kg de poids total .....................................
-
-1.8.
-
-88,20
-
-Machines de travail:
-– jusqu'à 3500 kg de poids total .........................................
-– de 3501 kg à 12.000 kg de poids total ............................
-– plus de 12.000 kg de poids total .....................................
-
-1.7.
-
-807.—
-
-jusqu'à 12.000 kg de poids total ......................................
-de 11.001 à 16.000 kg de poids total ..............................
-de 16.001 à 19.000 kg de poids total ..............................
-plus de 19.000 kg de poids total ................................
-
-810.—
+jusqu'à 12.000 kg de poids total .................................................810.—
+de 12.001 à 16.000 kg de poids total .........................................
 1.080.—
+de 16.001 à 19.000 kg de poids total .........................................
 1.350.—
+plus de 19.000 kg de poids total ................................
 1.620.—
 
-Voitures de collection (de 3 à 8 véhicules sous un jeu de
-plaques spéciales) ...............................................................
+1.9.
 
-674.—
+Voitures de collection (de 3 à 8 véhicules sous un jeu de
+plaques spéciales) ..........................................................................674.—
 
 2.
 
@@ -273,25 +249,16 @@ Motocycles et véhicules assimilés:
 
 68.—
 
-– jusqu'à 125 cm3 .............................................................
-– jusqu'à 500 cm3 .............................................................
-– plus de 500 cm3 .............................................................
-
-135.—
-149.—
-163.—
-
+– jusqu'à 125 cm3 ..........................................................................135.—
+– jusqu'à 500 cm3 ..........................................................................149.—
+– plus de 500 cm3 ..........................................................................163.—
 2.3.
 
-Monoaxes industriels ...........................................................
-
-68.—
+Monoaxes industriels ...................................................................... 68.—
 
 3.
 
-Cyclomoteurs et véhicules assimilés ....................................
-
-16.—
+Cyclomoteurs et véhicules assimilés .............................................. 16.—
 
 4.
 
@@ -299,20 +266,22 @@ Véhicules agricoles
 
 4.1.
 4.2.
+4.3.
 
-Tracteurs ........................................................................
-Chariots à moteur ...........................................................
+Tracteurs .......................................................................
+Chariots à moteur ..........................................................
+Chariots de travail .........................................................
 
 109.—
 109.—
+109.—
+
 3
 
 761.20
-4.3.
 4.4.
 
-Chariots de travail ...........................................................
-Monoaxes .......................................................................
+Monoaxes ......................................................................
 
 5.
 
@@ -329,75 +298,57 @@ choses ou de personnes:
 –
 –
 
-5.2.
-5.3.
+37.—
 
-jusqu'à 2000 kg de poids total .........................................
-de 2001 à 3500 kg de poids total ....................................
-de 3501 à 8000 kg de poids total ....................................
-de 8001 à 10.000 kg de poids total .................................
-de 10.001 à 15.000 kg de poids total ..............................
-plus de 15.000 kg de poids total .....................................
-
-123.—
-380.—
-760.—
+jusqu'à 2000 kg de poids total ....................................................123.—
+de 2001 à 3500 kg de poids total ...............................................380.—
+de 3501 à 8000 kg de poids total ...............................................760.—
+de 8001 à 10.000 kg de poids total ............................................
 1.040.—
+de 10.001 à 15.000 kg de poids total .........................................
 1.280.—
+plus de 15.000 kg de poids total .................................................
 1.900.—
 
-Remorques servant au transport de choses et attelées à
-un motocycle .......................................................................
+5.2.
 
-20.—
+Remorques servant au transport de choses et attelées à
+un motocycle .................................................................................. 20.—
+
+5.3.
 
 Remorques dont la carrosserie sert de local (atelier):
-– jusqu'à 2500 kg de poids total .........................................
-– de 2501 à 5000 kg de poids total ....................................
-– plus de 5000 kg de poids total ........................................
+– jusqu'à 2500 kg de poids total ....................................................152.—
+– de 2501 à 5000 kg de poids total ...............................................304.—
+– plus de 5000 kg de poids total ....................................................608.—
 
 5.4.
 
-152.—
-304.—
-608.—
-
 Caravanes et semi-caravanes:
-– jusqu'à 2000 kg de poids total .........................................
-– de 2001 à 3500 kg de poids total ....................................
-– plus de 3500 kg de poids total ........................................
+– jusqu'à 2000 kg de poids total ....................................................123.—
+– de 2001 à 3500 kg de poids total ...............................................246.—
+– plus de 3500 kg de poids total ....................................................369.—
 
 5.5.
 
-109.—
-37.—
-
-123.—
-246.—
-369.—
-
 Remorques pour engins de sport:
-– jusqu'à 2000 kg de poids total .........................................
-– de 2001 à 3500 kg de poids total ....................................
-– plus de 3500 kg de poids total ........................................
-
-123.—
-246.—
-369.—
+– jusqu'à 2000 kg de poids total ....................................................123.—
+– de 2001 à 3500 kg de poids total ...............................................246.—
+– plus de 3500 kg de poids total ....................................................369.—
 
 5.6.
 
-Remorques et semi-remorques de travail .......................
-
-55.—
+Remorques et semi-remorques de travail ......................
 
 5.7.
 
 Remorques ne pouvant transporter qu'un engin de travail
 déterminé sans offrir une autre possibilité de chargement:
-– jusqu'à 24.000 kg de poids total ......................................
-– plus de 24.000 kg de poids total .....................................
 
+55.—
+
+– jusqu'à 24.000 kg de poids total .................................................203.—
+– plus de 24.000 kg de poids total .................................................540.—
 6.
 
 Plaques professionnelles ou d'essai
@@ -407,23 +358,14 @@ Plaques professionnelles ou d'essai
 6.3.
 6.4.
 
-Pour cyclomoteurs ...............................................................
-Pour motocycles de tous genres .........................................
-Pour voitures automobiles agricoles de tous genres ...........
+Pour cyclomoteurs .......................................................................... 20.—
+Pour motocycles de tous genres .....................................................270.—
+Pour voitures automobiles agricoles de tous genres .......................200.—
 Pour voitures automobiles légères ou lourdes de tous
-genres ..................................................................................
-Pour remorques de tous genre ............................................
+genres ............................................................................................674.—
+Pour remorques de tous genre .......................................................270.—
 
 6.5.
-
-203.—
-540.—
-20.—
-270.—
-200.—
-674.—
-270.—
-
 2
 
 Le Conseil d'Etat fixe, en s'inspirant des dispositions du présent article, la taxe
@@ -431,8 +373,7 @@ due pour les nouvelles catégories de véhicules automobiles qui viendraient à
 être mis en circulation sur la voie publique.
 c) Plaques de
 Art. 6 Lorsque des plaques de location et un permis à court terme sont
-location, permis
-délivrés, conformément aux prescriptions fédérales sur la responsabilité civile
+location, permis délivrés, conformément aux prescriptions fédérales sur la responsabilité civile
 à court terme
 
 et l'assurance en matière de circulation routière, la taxe minimale correspond à
@@ -462,14 +403,13 @@ de la taxe frappant le véhicule le plus fortement imposé pour la période de
 automobile
 
 taxation entière.
-
 2
 
 En cas de remplacement d'un véhicule automobile au sens des prescriptions
 fédérales, la taxe du véhicule remplacé continue à être perçue; le véhicule de
 remplacement n'est assujetti à la taxe, par mois civil entier ou entamé,
 qu'après l'écoulement d'un laps de temps de 30 jours.
-Art. 10 5)
+Art. 10 6)
 3. Echéance de la
 taxe
 
@@ -490,7 +430,7 @@ fin de l'année au cours de laquelle ils sont nés.
 5. Autorité
 compétente
 
-Art. 136) 1La taxe est perçue et les plaques de contrôle ou les vignettes sont
+Art. 137) 1La taxe est perçue et les plaques de contrôle ou les vignettes sont
 délivrées par le service cantonal des automobiles et de la navigation.
 2
 
@@ -509,27 +449,24 @@ d'entraîner l'assujettissement à la taxe ou à la perception d'une taxe plus
 élevée.
 
 7. Sanctions
+pénales et
 administratives
-et pénales
 
-Art. 157)
+Art. 158) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+l'article 14 est passible de l'amende jusqu'à 5.000 francs.
+2Le
 
-1
-
-En cas d'infraction à l'article 14, le fautif est passible de l'amende.
-
-2
-
-Il est redevable en outre de la taxe non acquittée et d'un droit supplémentaire
-égal au montant de cette taxe.
-
-5)
+détenteur est en outre redevable de la taxe non acquittée et d'un droit
+supplémentaire égal au montant de cette taxe.
 6)
 7)
+8)
 
 Abrogé par L du 26 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+er
+45) avec effet au 1 janvier 2011
 
 5
 
@@ -538,7 +475,7 @@ Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 produit de la
 taxe
 
-Art. 168) 1Les 2% du produit des taxes, y compris les droits supplémentaires
+Art. 169) 1Les 2% du produit des taxes, y compris les droits supplémentaires
 perçus en vertu de l'article précédent, sont versés dans un fonds spécial
 dénommé "fonds des routes communales", géré par l'Etat.
 2
@@ -556,12 +493,12 @@ d) des frais nets de fonctionnement des services des automobiles, des ponts
 et chaussées et de la police neuchâteloise liés au trafic routier.
 
 Ia. Mises aux enchères ou ventes à prix différenciés des plaques de
-contrôle des véhicules automobiles9)
+contrôle des véhicules automobiles10)
 Attribution des
 plaques de
 contrôle
 
-Art. 16a10) 1Chaque véhicule automobile est muni de plaques de contrôle
+Art. 16a11) 1Chaque véhicule automobile est muni de plaques de contrôle
 dont le numéro est attribué par l'autorité désignée par le Conseil d'Etat (ciaprès: l’autorité).
 2
 
@@ -571,7 +508,7 @@ Interdiction de
 cession: principe
 et exceptions
 
-Art. 16b11) 1Les détenteurs de plaques de contrôle ne peuvent les céder, ni à
+Art. 16b12) 1Les détenteurs de plaques de contrôle ne peuvent les céder, ni à
 titre gratuit, ni à titre onéreux.
 2
 
@@ -582,7 +519,7 @@ Enchères ou
 ventes de plaques
 de contrôle
 
-Art. 16c12) 1Les numéros des plaques de contrôle des véhicules automobiles
+Art. 16c13) 1Les numéros des plaques de contrôle des véhicules automobiles
 peuvent tous être mis aux enchères ou vendus à un tarif défini par l’autorité.
 2
 
@@ -596,37 +533,43 @@ Les enchères se font par le biais d'Internet.
 
 L'autorité tient la liste des numéros disponibles et des numéros mis aux
 enchères.
-Usage exclusif des Art. 16d13)
+Usage exclusif des Art. 16d14)
 plaques de
 contrôle.
 contrôle
+
+9)
 
 1
 
 L'autorité peut limiter le droit à l'usage exclusif des plaques de
 
-2
-
-A l'échéance de ce droit, les plaques de contrôle doivent être mises aux
-enchères ou vendues à un tarif défini par l’autorité.
-8)
-
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49), L du 20 février 2007 (RSN 561.1) avec
-effet au 1er septembre 2007 et L du 2 décembre 2008 (FO 2008 N° 56)
-9)
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+er
+effet au 1 septembre 2007 et L du 2 décembre 2008 (FO 2008 N° 56)
 10)
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+er
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
 11)
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+er
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
 12)
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+er
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
 13)
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+er
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
+14)
+er
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
 
 6
 
 761.20
+2
+
+A l'échéance de ce droit, les plaques de contrôle doivent être mises aux
+enchères ou vendues à un tarif défini par l’autorité.
 3
 
 En cas de perte ou de vol des plaques de contrôle, le détenteur ne peut se
@@ -639,7 +582,7 @@ Il n'a pas droit à un remplacement par équivalent.
 II Taxe sur les bateaux
 1. Assujettissement
 
-Art. 1714) 1Les bateaux qui sont soumis à la surveillance du canton et qui ont
+Art. 1715) 1Les bateaux qui sont soumis à la surveillance du canton et qui ont
 leur port d'attache dans le canton sont assujettis à une taxe prélevée
 conformément à la présente loi.
 2
@@ -660,53 +603,59 @@ l’année en cours et suivre nécessairement le bateau pour lequel elle a été
 payée.
 2. Montant
 
-Art. 1815) Le montant annuel de la taxe est le suivant:
+Art. 1816) Le montant annuel de la taxe est le suivant:
 Fr.
 
-1. Bateaux à rames .........................................................................
+1. Bateaux à rames .......................................................................
 2
 
 2. Bateaux à voiles d'une surface vélique de 15 m au maximum
 – supplément pour chaque m2 de surface vélique entier ou
-entamé, en plus ......................................................................
-
-3. Perception
+entamé, en plus ....................................................................
+3. Bateaux à moteur
+– jusqu'à 6 kW .........................................................................
+– supplément par kW entier ou entamé, jusqu'à 100 kW,
+en plus ..................................................................................
+– supplément par kW entier ou entamé, dès 101 kW, en plus ..
+4. Chalands, avec ou sans moteur
+– jusqu'à 10 tonnes de charge utile ..........................................
+– supplément par tonne entière ou entamée, en plus ...............
 
 10.—
 33.—
 8.—
-
-3. Bateaux à moteur
-– jusqu'à 6 kW ...........................................................................
-– supplément par kW entier ou entamé, jusqu'à 100 kW,
-en plus ....................................................................................
-– supplément par kW entier ou entamé, dès 101 kW, en plus ..
-
+39.—
 9.—
 11.—
-
-4. Chalands, avec ou sans moteur
-– jusqu'à 10 tonnes de charge utile ...........................................
-– supplément par tonne entière ou entamée, en plus ...............
-
 165.—
 2.—
-
-39.—
 
 5. Remorqueurs, pousseurs, dragues, machines de travail ...........
 6. Bateaux dont le détenteur est un pêcheur professionnel titulaire
 du permis de 1re classe qui sont destinés à l'exercice de la
-profession ...................................................................................
+profession ..................................................................................
 
 165.—
 
-7. Plaques professionnelles ............................................................
+7. Plaques professionnelles ...........................................................
 
 330.—
 
 100.—
 
+3. Perception
+
+15)
+16)
+
+o
+
+Teneur selon L du 26 mars 1996 (FO 1996 N 26)
+Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
+
+7
+
+761.20
 Art. 19 1La taxe est payable le 1er mars ou, en cas d'assujettissement à partir
 d'une date ultérieure, le jour de la délivrance du permis de navigation ou de
 l'autorisation provisoire de naviguer.
@@ -714,15 +663,6 @@ l'autorisation provisoire de naviguer.
 
 Elle est perçue par le service cantonal des automobiles et de la navigation.
 
-14)
-15)
-
-Teneur selon L du 26 mars 1996 (FO 1996 No 26)
-Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
-
-7
-
-761.20
 3
 
 Son produit revient intégralement à l'Etat.
@@ -730,7 +670,7 @@ Son produit revient intégralement à l'Etat.
 4. Dispositions
 diverses
 
-Art. 2016) Les articles premier, 2, alinéa 1, 5, alinéa 2, 9, alinéa 1, 12, 14 et 15
+Art. 2017) Les articles premier, 2, alinéa 1, 5, alinéa 2, 9, alinéa 1, 12, 14 et 15
 de la présente loi sont applicables au surplus par analogie.
 
 5. Opérations de
@@ -742,17 +682,27 @@ recherche de personnes disparues ou présumées disparues dans les eaux,
 l'Etat peut recouvrer auprès de la personne secourue ou de ses ayants droit
 les frais qui ont été ainsi occasionnés.
 
+IIa. Procédure – voies de droit18)
+Procédure et
+recours
+
+Art. 21a19) 1La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197920).
+2
+
+Les décisions du service cantonal des automobiles et de la navigation ainsi
+que celles du département peuvent faire l'objet d'un recours auprès du
+Tribunal cantonal.
+
 III. Dispositions transitoires et finales
 1. Dispositions
 abrogées
 
-Art. 22 Sont abrogées:
+Art. 2221) Sont abrogées:
 1. la loi sur la taxe des véhicules automobiles, des remorques, des cycles et
-des bateaux, du 28 juin 198217);
-2. toutes autres dispositions contraires.
-Art. 22a18) L'attribution de 3% du produit de la taxe au "fonds des routes
-communales", prévue à l'article 16, alinéa 1, est réduite à 1,5% durant l'année
-2007.
+des bateaux, du 28 juin 198222);
+2. Abrogé
+Art. 22a23)
 
 2. Entrée en
 vigueur
@@ -774,21 +724,35 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 Promulguée par le Conseil d'Etat le 25 novembre 1992, avec effet au 1er
 janvier 1993.
 
-Disposition finale à la modification du 28 mars 199519)
-La date d'entrée en vigueur est fixée avec effet au 1er janvier 1996 à condition
-que le décret portant octroi d'un crédit de 47,8 millions de francs pour la
-dixième étape de restauration et d'aménagement des routes cantonales et
-ouvrages pour piétons et cyclistes soit accepté par le Grand Conseil puis le
-peuple neuchâtelois.
-
-16)
-
-Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
-RLN IX 30
-18)
-Introduit par L du 6 décembre 2006 (FO 2006 N° 95)
-19)
-FO 1995 No 27
 17)
 
+Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+19)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+20)
+RSN 152.130
+21)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+22)
+RLN IX 30
+23)
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+18)
+
 8
+
+761.20
+Disposition finale à la modification du 28 mars 199524)
+
+24)
+
+er
+
+Abrogée par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+9
