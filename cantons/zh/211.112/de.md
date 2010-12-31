@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.112"
 title: "Verordnung über das Inkasso von Gebühren und Kosten"
 lang: "de"
-version: "2007-07-01"
-source: "https://zh.odat.ch/cc/211.112-057.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/211.112-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22529"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Verordnung über das Inkasso von Gebühren und Kosten
 
 Der Plenarausschuss der obersten kantonalen Gerichte und der Regierungsrat,
 
-gestützt auf § 204 Abs. 4 und 5 GVG[^2],
+gestützt auf § 201 Abs. 5 und 6 GOG[^2][^3]
 
 beschliessen:
 
@@ -36,3 +36,4 @@ Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
 [^1]: OS 62, 94; Begründung siehe ABl 2007, 487.
 [^2]: LS 211.1.
+[^3]: Fassung gemäss Änderung vom 3./11. November 2010 (OS 65, 873; ABl 2010, 2512). In Kraft seit 1. Januar 2011.
