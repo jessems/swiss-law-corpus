@@ -3,536 +3,274 @@ jurisdiction: "SH"
 number: "211.433"
 title: "Grundbuchgebührenverordnung"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/72853/de"
+version: "2011-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.433/versions/1813/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14417"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.433
 
 Grundbuchgebührenverordnung
-vom 13. Juni 2000
+
+Vom 13.06.2000 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 136 des Gesetzes über die Einführung des
-Schweizerischen Zivilgesetzbuches sowie die entsprechenden
-bundesrechtlichen Bestimmungen,
-verordnet:
 
-I.
+gestützt auf Art. 136 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches sowie die entsprechenden bundesrechtlichen Bestimmungen,
 
-Grundsätzliche Bestimmungen
+beschliesst:
 
-§1
-1 Das Grundbuchamt erhebt für seine Amtshandlungen Gebühren. Gebührenpflicht
-Ausgenommen davon sind Änderungen von geringfügiger Bedeutung, wie zum Beispiel Gebäudemutationen, Flächenkorrekturen,
-Gläubigervormerk-Löschungen, Löschungen von Amtes wegen
-usw. sowie EDV-bedingte Eintragungen.
-2 Wo diese Verordnung keine bestimmte Gebühr vorsieht, ist eine
-solche dem Arbeitsaufwand entsprechend festzusetzen.
+# 1 Grundsätzliche Bestimmungen
 
-§2
-Die Auslagen sind zu ersetzen. Davon ausgenommen sind Porto- Auslagen
-und Telefonauslagen im üblichen Rahmen sowie Auslagen im Sinne des Bundesgesetzes über die Beseitigung von Benachteiligun2)
-gen von Menschen mit Behinderungen.
-2 Bei auswärtigen Amtshandlungen ist die Wegentschädigung als
-3)
-Auslage zu ersetzen.
-1
+###### § 1 Gebührenpflicht
 
-§3
-Unterliegen gebührenpflichtige Amtshandlungen der Mehrwert- Mehrwertsteuer
-steuer, wird diese zusätzlich in Rechnung gestellt.
+<sup>1</sup> Das Grundbuchamt erhebt für seine Amtshandlungen Gebühren. Ausgenommen davon sind Änderungen von geringfügiger Bedeutung, wie zum Beispiel Gebäudemutationen, Flächenkorrekturen, Gläubigervormerk-Löschungen, Löschungen von Amtes wegen usw. sowie EDV-bedingte Eintragungen.
 
-Amtsblatt 2000, S. 853.
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Wo diese Verordnung keine bestimmte Gebühr vorsieht, ist eine solche dem Arbeitsaufwand entsprechend festzusetzen.
 
-1/2007
+###### § 2 Auslagen
 
-1
+<sup>1</sup> Die Auslagen sind zu ersetzen. Davon ausgenommen sind Porto- und Telefonauslagen im üblichen Rahmen sowie Auslagen im Sinne des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen. \*
 
-211.433
+<sup>2</sup> Bei auswärtigen Amtshandlungen ist die Wegentschädigung als Auslage zu ersetzen. \*
 
-Grundbuchgebührenverordnung
+###### § 3 Mehrwertsteuer
 
-§4
-Haftung für die
-Gebühren
+<sup>1</sup> Unterliegen gebührenpflichtige Amtshandlungen der Mehrwertsteuer, wird diese zusätzlich in Rechnung gestellt.
 
-Die Beteiligten haften für Gebühren und Auslagenersatz solidarisch. Wer eine Anmeldung kraft öffentlich-rechtlicher Befugnis vornimmt, gilt ebenfalls als Beteiligter oder Beteiligte.
-§5
-
-Kostenvorschuss
-
-Die Amtshandlung kann von der Leistung eines Kostenvorschusses
-abhängig gemacht werden.
-§6
-
-Rekurs
-
-Gegen die Berechnung der Gebühren und Auslagen kann innert 20
-Tagen nach erfolgter Rechnungstellung beim Regierungsrat Rekurs erhoben werden.
-§7
+###### § 4 Haftung für die Gebühren
 
-Gebührenermässigung und
--erlass
-1. Gemeinnützigkeit
+<sup>1</sup> Die Beteiligten haften für Gebühren und Auslagenersatz solidarisch. Wer eine Anmeldung kraft öffentlich-rechtlicher Befugnis vornimmt, gilt ebenfalls als Beteiligter oder Beteiligte.
 
-Juristische Personen, die gemeinnützige Zwecke verfolgen und deren Gewinn und Kapital gemäss Gesetz über die direkten Steuern
-von der Steuerpflicht im Kanton Schaffhausen befreit sind, bezahlen die Hälfte der Gebühren.
-§8
+###### § 5 Kostenvorschuss
 
-2. Vereinfachte
-Geschäftsabwicklung
+<sup>1</sup> Die Amtshandlung kann von der Leistung eines Kostenvorschusses abhängig gemacht werden.
 
-Das Grundbuchamt ist berechtigt, die Gebühren zu ermässigen,
-sofern auf seine Empfehlung die Geschäftsabwicklung oder die
-Grundbuchführung vereinfacht werden können.
-§9
+###### § 6 Rekurs
 
-3. Gesuch an
-den
-Regierungsrat
-
-Der Regierungsrat kann auf Gesuch des oder der Gebührenpflichtigen in besonderen Fällen die Gebühren ermässigen oder ganz erlassen.
-
-Vertragssumme
-1. Handänderung
-
-Als Vertragssumme im Sinne dieser Verordnung gilt für die Beurkundungsgebühren die im Vertrag aufgenommene Gesamtentschädigung. Für die Berechnung der Eintragungsgebühren ist die
-aus der Übertragung von Grundeigentum resultierende Entschädigung massgebend.
-2
-Bei Tauschverträgen gilt der Gesamtwert sämtlicher vom Vertrag
-erfassten Grundstücke.
-3
-Hinzuzurechnen sind allfällige durch die Erwerbspartei über die
-Vertragssumme hinaus zur Bezahlung übernommenen Steuern
-und weitere Gegenleistungen.
-
-§ 10
-
-2
-
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Grundbuchgebührenverordnung
-
-211.433
-
-4 Wird das Handänderungsobjekt unter dem Steuer- oder Ertragswert veräussert, so gilt dieser als Berechnungsgrundlage.
-5 Bei Zwangsversteigerung ist der Zuschlagspreis die Berechnungsgrundlage.
-
-§ 11
-Wird mit dem Kaufvertrag über das Grundstück ein Werkvertrag 2. Handmit
-über ein darauf zu erstellendes Gebäude abgeschlossen und ist als änderung
-GebäudeVertragssumme nicht die Gesamtentschädigung enthalten, so ist erstellung
-für die Berechnung der Beurkundungsgebühren der Preis für das
-schlüsselfertige Gebäude zum Grundstückpreis hinzuzurechnen,
-sofern Grundstückveräusserer und Werkersteller tatsächlich oder
-wirtschaftlich identisch sind oder der Grundstückpreis infolge
-Mischrechnung für Grundstück und projektierte Baute offensichtlich
-zu niedrig ist. Beim Kaufvertrag über das Grundstück mit angefangener Baute ist der Preis für das schlüsselfertige Gebäude immer
-hinzuzurechnen.
-2 Für die Berechnung der Eintragungsgebühren gilt die Entschädigung für den tatsächlich übertragenen Grundstückwert.
-3
-Bei Übertragung von Stockwerkeigentum vor Erstellung des Gebäudes gilt für die Berechnung der Beurkundungs- und Eintragungsgebühren immer der Gesamtpreis als Grundlage.
-1
-
-§ 12
-Rechtsgeschäfte, durch welche Baurechte für bereits bestehende Gleichstellung
-Baurechten
-Gebäude begründet oder gelöscht werden, sind für die Gebühren- von
-mit Handberechnung den Handänderungen gleichgestellt.
-änderungen
-
-II.
-
-Beurkundungsgebühren
-
-§ 13
-Sämtliche
-Die Gebühr für die öffentliche Beurkundung beträgt für:
-Rechts1. Vorvertrag, Handänderungsvergeschäfte
-trag, Vertrag über Kaufs- und
-0
-Rückkaufsrecht
-1 /00
-der Vertragssumme, mindestens Fr. 50.-2)
-2 Limitiertes Vorkaufsrecht (inkl. Änderung):
-Fr. 50.-- bis 200.-3. Pfandvertrag
-0
-3.1 Errichtung, Erhöhung
-1 /00
-des Errichtungs- bzw. Erhöhungsbetrages, mindestens Fr. 50.--
-
-Schaffhauser Rechtsbuch 1997
-
-1/2007
-
-3
-
-211.433
-
-Grundbuchgebührenverordnung
-
-3.2
-
-Pfandvermehrung, Maximalzinsfuss,
-Nachrückungsrecht usw.
-
-Fr. 10.-- bis 50.-3.3 Umwandlung Pfandrechtsart, Pfandrechtszerlegung, Pfandrechtserneuerung bei Grundpfandverschreibung:
-0
-½ /00 der Pfandsumme, mindestens
-2)
-Fr. 50.-2)
-4. Dienstbarkeit, Grundlast (inkl. Änderung):
-Fr. 50.-- bis 500.-5. Begründung Stockwerkeigentum
-5.1 Grundgebühr
-Fr. 500.-5.2 Pro Einheit
-Fr. 30.-6. Aufhebung oder Änderung gesetzliches
-2)
-Vorkaufsrecht:
-Fr. 50.-- bis 100.-7. Vereinbarung und Erklärung im Sinne des
-2)
-BGBB:
-Fr. 50.-- bis 100.-3)
-8. Vertragsänderung oder –ergänzung:
-Fr. 50.-- bis 200.-3)
-9. Ausserordentlicher Arbeitsaufwand:
-Fr. 50.-- bis 500.--
-
-III. Eintragungs-, Vormerkungs- und
-Anmerkungsgebühren
-§ 14
-1. Handänderungen
-
-4
-
-Die Eintragungsgebühr beträgt für:
-1. Allgemeine Handänderung sowie Handänderung infolge Zwangsversteigerung oder freiwilliger Versteigerung 6 0/00
-der Vertragssumme bzw. des Zuschlagspreises, mindestens Fr. 50.-0
-2. Spezielle Handänderung
-3 /00
-der Vertragssumme, mindestens Fr. 50.--, bei folgenden Fällen:
-2.1 An Verwandte in auf- und absteigender Linie sowie an Stiefkinder der Veräusserer;
-2.2 Sacheinlage an Gesellschaft in Gründung, wobei
-als Gründer ausschliesslich Personen im Sinne
-von Ziff. 2.1, die Veräusserer und die Ehegatten
-und eingetragenen Partner sowie Dritte, deren
-Mitwirkung sich auf die Gründung beschränkt,
-2)
-auftreten dürfen;
-2.3 Sachübernahme durch Gesellschaft, mit Gesellschafterbeteiligung im Sinne von Ziff. 2.2.;
-Schaffhauser Rechtsbuch 1997
-
-211.433
-
-Grundbuchgebührenverordnung
-
-2.4
-
-3.
-
-4.
-
-5.
-
-6.
-
-7.
-
-Durch Kollektivgesellschaft an einen oder mehrere Gesellschafter sowie durch Kommanditgesellschaft an den oder die unbeschränkt haftenden
-Gesellschafter;
-2.5 Bestandesübertragung gemäss Bundesgesetz
-betreffend die Aufsicht über Versicherungsunter2)
-nehmen;
-Handänderung infolge Ehe- oder Vermögensvertrag,
-Rechtsgeschäft unter Ehegatten oder eingetragenen
-Partnern, güterrechtliche Auseinandersetzung, Erbgang, Erbteilung, Vermächtnis:
-0
-1 /00 des Übernahmepreises bzw. des Steuer- oder
-2)
-Ertragswertes, mindestens Fr. 50.-Änderung von Allein- bzw. Miteigentum in Gesamteigentum oder umgekehrt sowie innerhalb eines Gesamthandverhältnisses (ausgenommen Ziff. 3 hievor):
-4.1 Unveränderter Personenbestand
-der Vertragssumme, mindestens Fr. 50.-4.2 Veränderter Personenbestand
-der Vertragssumme, mindestens Fr. 50.--
-
-0
-
-1 /00
-
-0
-
-6 /00
-0
-
-2 /00
-0
-
-6 /00
-
-Änderung innerhalb eines erbrechtlichen Gesamthand0
-verhältnisses, mit verändertem Personenbestand
-1 /00
-des Kopfteilbetrages der aus- oder eintretenden Person
-Umwandlung der Art eines Gesamthandverhältnisses
-0
-bei unverändertem Personenbestand
-1 /00
-der Vertragssumme, mindestens Fr. 50.-Eigentumsänderung durch Fusion, Spaltung und Vermögensübertragung nach Fusionsgesetz, pro Grund4)
-stück
-- bis fünf Grundstücke
-Fr. 250.-- jedes weitere Grundstück
-Fr. 100.-mindestens
-Fr. 800.--
-
-§ 15
-Die Eintragungsgebühr beträgt für:
-1.
-
-2.
-
-Errichtung und Erhöhung
-des Errichtungs- bzw. Erhöhungsbetrages,
-mindestens Fr. 50.-Pfandvermehrung, Pfandentlassung, Tenoränderung, Vorgangs- und Rangänderung, Nachrückungsrecht, Löschung, Teillöschung, Gläubigervormerk usw.
-
-Schaffhauser Rechtsbuch 1997
-
-0
-
-2 /00
-
-2. Grundpfandrechte
-
-Fr. 20.-- bis 50.-1/2011
-
-5
-
-211.433
-
-Grundbuchgebührenverordnung
-
-3.
-
-4.
-5.
-
-6.
-
-Umwandlung Pfandrechtsart, Pfandrechtszerlegung
-der Pfandsumme, mindestens Fr. 50.-Leere Pfandstelle, vorbehaltener Vorgang
-Pfandrechtserneuerung bei Grundpfand0
-verschreibung: 1 /00 der Pfandsumme,
-2)
-mindestens Fr. 50.-Verlegung vom Stammgrundstück auf
-Stockwerk- oder Miteigentumsanteile, pro
-Anteil
-pro Fall mindestens Fr. 100.--
-
-0
-
-1 /00
-
-Fr. 50.--
-
-Fr. 20.--
-
-§ 16
-Die Eintragungsgebühr beträgt für:
-3. Verschiedene 1.
-Grenzänderung:
-Fr.
-Eintragungen
-1.1 Flächenänderung pro Grundstück
-10.-- bis 100.-1.2 Bereinigung der beschränkten dinglichen Rechte, Vormerkungen, Anmerkungen, pro Eintrag
-20.-- bis 100.-2. Begründung von gewöhnlichem Miteigen100.-- bis 500.-tum durch den Eigentümer, je Stammgrundstück
-3. Begründung von Stockwerkeigentum, je
-Stammgrundstück
-200.-- bis 1'000.-50.-- bis 100.-4. Grundstückaufnahme, je Grundbuchnummer
-20.-- bis 50.-5. Grundstückschliessung, je Grundbuchnummer
-6. Änderung von Wertquote oder Sonder50.-- bis 200.-recht bei Stockwerkeigentum, je Grundbuchnummer
-7. Aufhebung von Stockwerkeigentum
-200.-- bis 1'000.-8. Begründung, Änderung oder Aufhebung
-von subjektiv-dinglichem Eigentum oder
-Miteigentum
-20.-- bis 200.-9. Änderung der Gesellschaftsform, der Fir50.-- bis 100.-ma oder des Sitzes sowie Namensänderung
-10. Begründung einer Dienstbarkeit oder
-Grundlast
-100.-- bis 1'000.--
-
-6
-
-Schaffhauser Rechtsbuch 1997
-
-211.433
-
-Grundbuchgebührenverordnung
-
-11. Änderung einer Dienstbarkeit oder
-Grundlast
-
-50.-- bis 500.--
-
-12. Rangänderung oder Löschung einer
-Dienstbarkeit oder Grundlast
-
-20.-- bis 50.--
-
-§ 17
-Die Vormerkungsgebühr beträgt für:
-1 0
-1. Kaufs- und Rückkaufsrecht
-/2 /00
-der Vertragssumme, mindestens Fr. 50.--,
-höchstens Fr. 500.-1 0
-2. Vorkaufsrecht
-/4 /00
-des Steuer- oder Ertragswertes, mindestens Fr. 50.--, höchstens Fr. 200.-3. Übertragung eines Kaufs- oder Vorkaufsrechts
-Fr. 50.-- bis 500.-4. Rückfallsrecht bei Schenkung
-Fr. 100.-- bis 200.-5. Aufhebung eines gesetzlichen Vorkaufsrechts
-Fr. 50.-Fr. 50.-- bis 500.-6. Änderung eines gesetzlichen Vorkaufsrechts
-1
-7. Miete und Pacht
-/4 %
-des jährlichen Miet- oder Pachtzinses,
-mindestens Fr. 50.--, höchstens Fr.
-200.-8. Änderung oder Verlängerung eines persönlichen Rechts
-Fr. 50.-- bis 500.-Fr. 50.-- bis 500.-9. Vereinbarung über Heimfallentschädigung
-10. Vereinbarung über Anrechnungswert
-und Aufhebung oder Abänderung des
-Zuweisungsanspruchs (Art. 39 BGBB)
-Fr. 50.-- bis 200.-11. Ausschluss des Aufhebungsanspruchs
-der Miteigentümer
-Fr. 50.-12. Vorkaufsrecht oder Einspracherecht der
-Stockwerkeigentümer, pro Fall
-Fr. 100.-13. Mitglied bei einer Genossenschaft
-Fr. 20.-14. Auslieferungspflicht bei Nacherbeneinsetzung oder Nachvermächtnis
-Fr. 50.-- bis 200.-15. Verfügungsbeschränkung
-Fr. 20.-- bis 100.-Fr. 20.-- bis 100.-16. Vorläufige Eintragung oder deren Änderung
-Schaffhauser Rechtsbuch 1997
-
-4. Vormerkungen
-
-1/2007
-
-7
-
-211.433
-
-Grundbuchgebührenverordnung
-
-17. Rangänderung oder Löschung einer
-Vormerkung
-
-5. Anmerkungen
-
-§ 18
-Die Anmerkungsgebühr beträgt für:
-1. Zugehör
-des Zugehör-Wertes, mindestens Fr.
-50.--, höchstens Fr. 500.-2. Öffentlich-rechtliche Eigentumsbeschränkung
-3. Stockwerkeigentum:
-3.1 Begründung vor Erstellung des Gebäudes, Reglement, pro Fall
-3.2 Stockwerkanteile verpfändet
-4. Tatsachen gemäss Bundesgesetz über
-das bäuerliche Bodenrecht
-5. Weitere Tatsachen oder deren Änderung
-6. Streichung einer Anmerkung
-
-Fr. 20.-- bis 50.--
-
-1
-
-0
-
-/2 /00
-
-Fr. 20.-- bis 100.--
-
-Fr. 100.-Fr. 20.-Fr. 20.-- bis 100.-Fr. 20.-- bis 100.-Fr. 20.-- bis 50.--
-
-IV. Weitere Gebühren
-§ 19
-Verschiedenes
-
-Die Gebühr beträgt für:
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-
-9.
-
-8
-
-Grundbuchauszug, pro Seite
-mindestens Fr. 20.-Eigentümerliste, pro Grundstück
-pro Fall mindestens Fr. 10.-Ausfertigung Schriftstück, pro Seite
-Schuldübernahme- bzw. Schuldübergangs-Anzeige
-Änderungs-Nachtrag im Pfandtitel usw.
-Kopie, pro Seite
-Amtliche Beglaubigung
-Veröffentlichung des Eigentumserwerbs
-am Grundstück (inkl. Publikationsauslagen)
-Vorbereitung eines Rechtsgeschäftes,
-das nicht zustande kommt
-
-Fr.
-10.-2.-10.-- bis 20.-20.-10.-- bis 50.-1.-15.-- bis 30.-30.-- bis 100.--
-
-50.-- bis 500.--
-
-Schaffhauser Rechtsbuch 1997
-
-211.433
-
-Grundbuchgebührenverordnung
-
-(zusätzlich Gebühr nach Ziff. 3 und allfällige Auslagen)
-10. Abweisung einer Anmeldung oder andere Verfügung
-11. Auskünfte, Beratungen oder andere Verrichtungen, die nicht zu einem gebührenpflichtigen Geschäft führen
-
-50.-- bis 500.--
-
-10.-- bis 500.--
-
-V. Schluss- und Übergangsbestimmungen
-§ 20
-Gelangt ein Rechtsgeschäft, das vor dem Inkrafttreten dieser Verordnung öffentlich beurkundet worden ist, zur Grundbuchanmeldung, so sind die Beurkundungsgebühren nach der bisherigen
-Verordnung zu berechnen.
-§ 21
-1 Diese Verordnung tritt am 1. Juli 2000 in Kraft.
-1)
-2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
-3 Sie ersetzt die Verordnung über die Grundbuchgebühren vom 27.
-Mai 1969.
-
-Fussnoten:
-1) Amtsblatt 2000, S. 853.
-2) Fassung gemäss V vom 23. Januar 2007, in Kraft getreten
-am 1. Januar 2007 (Amtsblatt 2007, S. 155).
-3) Eingefügt durch V vom 23. Januar 2007, in Kraft getreten am
-1. Januar 2007 (Amtsblatt 2007, S. 155).
-4) Fassung gemäss RRB vom 31. August 2010, in Kraft getreten am 1. Juni 2010 (Amtsblatt 2010, S. 1272).
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-9
-
-211.433
-
-10
-
-Grundbuchgebührenverordnung
-
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Gegen die Berechnung der Gebühren und Auslagen kann innert 20 Tagen nach erfolgter Rechnungstellung beim Regierungsrat Rekurs erhoben werden.
+
+###### § 7 Gebührenermässigung und ‑erlass: Gemeinnützigkeit
+
+<sup>1</sup> Juristische Personen, die gemeinnützige Zwecke verfolgen und deren Gewinn und Kapital gemäss Gesetz über die direkten Steuern von der Steuerpflicht im Kanton Schaffhausen befreit sind, bezahlen die Hälfte der Gebühren.
+
+###### § 8 Gebührenermässigung und ‑erlass: Vereinfachte Geschäftsabwicklung
+
+<sup>1</sup> Das Grundbuchamt ist berechtigt, die Gebühren zu ermässigen, sofern auf seine Empfehlung die Geschäftsabwicklung oder die Grundbuchführung vereinfacht werden können.
+
+###### § 9 Gebührenermässigung und ‑erlass: Gesuch an den Regierungsrat
+
+<sup>1</sup> Der Regierungsrat kann auf Gesuch des oder der Gebührenpflichtigen in besonderen Fällen die Gebühren ermässigen oder ganz erlassen.
+
+###### § 10 Vertragssumme: Handänderung
+
+<sup>1</sup> Als Vertragssumme im Sinne dieser Verordnung gilt für die Beurkundungsgebühren die im Vertrag aufgenommene Gesamtentschädigung. Für die Berechnung der Eintragungsgebühren ist die aus der Übertragung von Grundeigentum resultierende Entschädigung massgebend.
+
+<sup>2</sup> Bei Tauschverträgen gilt der Gesamtwert sämtlicher vom Vertrag erfassten Grundstücke.
+
+<sup>3</sup> Hinzuzurechnen sind allfällige durch die Erwerbspartei über die Vertragssumme hinaus zur Bezahlung übernommenen Steuern und weitere Gegenleistungen.
+
+<sup>4</sup> Wird das Handänderungsobjekt unter dem Steuer- oder Ertragswert veräussert, so gilt dieser als Berechnungsgrundlage.
+
+<sup>5</sup> Bei Zwangsversteigerung ist der Zuschlagspreis die Berechnungsgrundlage.
+
+###### § 11 Vertragssumme: Handänderung mit Gebäudeerstellung
+
+<sup>1</sup> Wird mit dem Kaufvertrag über das Grundstück ein Werkvertrag über ein darauf zu erstellendes Gebäude abgeschlossen und ist als Vertragssumme nicht die Gesamtentschädigung enthalten, so ist für die Berechnung der Beurkundungsgebühren der Preis für das schlüsselfertige Gebäude zum Grundstückpreis hinzuzurechnen, sofern Grundstückveräusserer und Werkersteller tatsächlich oder wirtschaftlich identisch sind oder der Grundstückpreis infolge Mischrechnung für Grundstück und projektierte Baute offensichtlich zu niedrig ist. Beim Kaufvertrag über das Grundstück mit angefangener Baute ist der Preis für das schlüsselfertige Gebäude immer hinzuzurechnen.
+
+<sup>2</sup> Für die Berechnung der Eintragungsgebühren gilt die Entschädigung für den tatsächlich übertragenen Grundstückwert.
+
+<sup>3</sup> Bei Übertragung von Stockwerkeigentum vor Erstellung des Gebäudes gilt für die Berechnung der Beurkundungs- und Eintragungsgebühren immer der Gesamtpreis als Grundlage.
+
+###### § 12 Gleichstellung von Baurechten mit Handänderungen
+
+<sup>1</sup> Rechtsgeschäfte, durch welche Baurechte für bereits bestehende Gebäude begründet oder gelöscht werden, sind für die Gebührenberechnung den Handänderungen gleichgestellt.
+
+# 2 Beurkundungsgebühren
+
+###### § 13 Sämtliche Rechtsgeschäfte
+
+<sup>1</sup> Die Gebühr für die öffentliche Beurkundung beträgt für:
+
+- 1. Vorvertrag, Handänderungsvertrag, Vertrag über Kaufs- und Rückkaufsrecht: 1‰ der Vertragssumme, mindestens Fr. 50.00
+- 2. \* Limitiertes Vorkaufsrecht (inkl. Änderung): Fr. 50.00 bis Fr. 200.00
+- 3. Pfandvertrag:
+  -  Errichtung, Erhöhung: 1‰ des Errichtungs- bzw. Erhöhungsbetrages, mindestens Fr. 50.00
+  -  Pfandvermehrung, Maximalzinsfuss, Nachrückungsrecht usw.: Fr. 10.00 bis Fr. 50.00
+  -  Umwandlung Pfandrechtsart, Pfandrechtszerlegung, Pfandrechtserneuerung bei Grundpfandverschreibung: ½‰ der Pfandsumme, mindestens Fr. 50.00
+- 4. \* Dienstbarkeit, Grundlast (inkl. Änderung): Fr. 50.00 bis Fr. 500.00
+- 5. Begründung Stockwerkeigentum:
+  -  Grundgebühr: Fr. 500.00
+  -  Pro Einheit: Fr. 30.00
+- 6. \* Aufhebung oder Änderung gesetzliches Vorkaufsrecht: Fr. 50.00 bis Fr. 100.00
+- 7. \* Vereinbarung und Erklärung im Sinne des BGBB: Fr. 50.00 bis Fr. 100.00
+- 8. \* Vertragsänderung oder ‑ergänzung: Fr. 50.00 bis Fr. 200.00
+- 9. \* Ausserordentlicher Arbeitsaufwand: Fr. 50.00 bis Fr. 500.00
+
+# 3 Eintragungs-, Vormerkungs- und Anmerkungsgebühren
+
+###### § 14 Handänderungen
+
+<sup>1</sup> Die Eintragungsgebühr beträgt für:
+
+- 1. Allgemeine Handänderung sowie Handänderung infolge Zwangsversteigerung oder freiwilliger Versteigerung: 6‰ der Vertragssumme bzw. des Zuschlagspreises, mindestens Fr. 50.00
+- 2. Spezielle Handänderung: 3‰ der Vertragssumme, mindestens Fr. 50.00, bei folgenden Fällen:
+  -  An Verwandte in auf- und absteigender Linie sowie an Stiefkinder der Veräusserer
+  -  Sacheinlage an Gesellschaft in Gründung, wobei als Gründer ausschliesslich Personen im Sinne von Ziff. 2.1, die Veräusserer und die Ehegatten und eingetragenen Partner sowie Dritte, deren Mitwirkung sich auf die Gründung beschränkt, auftreten dürfen
+  -  Sachübernahme durch Gesellschaft, mit Gesellschafterbeteiligung im Sinne von Ziff. 2.2.
+  -  Durch Kollektivgesellschaft an einen oder mehrere Gesellschafter sowie durch Kommanditgesellschaft an den oder die unbeschränkt haftenden Gesellschafter
+  -  Bestandesübertragung gemäss Bundesgesetz betreffend die Aufsicht über Versicherungsunternehmen
+- 3. \* Handänderung infolge Ehe- oder Vermögensvertrag, Rechtsgeschäft unter Ehegatten oder eingetragenen Partnern, güterrechtliche Auseinandersetzung, Erbgang, Erbteilung, Vermächtnis: 1‰ des Übernahmepreises bzw. des Steuer- oder Ertragswertes, mindestens Fr. 50.00
+- 4. Änderung von Allein- bzw. Miteigentum in Gesamteigentum oder umgekehrt sowie innerhalb eines Gesamthandverhältnisses (ausgenommen Ziff. 3 hievor): 6‰:
+  -  Unveränderter Personenbestand: 2‰ der Vertragssumme, mindestens Fr. 50.00
+  -  Veränderter Personenbestand: 6‰ der Vertragssumme, mindestens Fr. 50.00
+- 5. Änderung innerhalb eines erbrechtlichen Gesamthandverhältnisses, mit verändertem Personenbestand: 1‰ des Kopfteilbetrages der aus- oder eintretenden Person
+- 6. Umwandlung der Art eines Gesamthandverhältnisses bei unverändertem Personenbestand: 1‰ der Vertragssumme, mindestens Fr. 50.00
+- 7. \* Eigentumsänderung durch Fusion, Spaltung und Vermögensübertragung nach Fusionsgesetz, pro Grundstück:
+  -  bis fünf Grundstücke: Fr. 250.00
+  -  jedes weitere Grundstück: Fr. 100.00
+  -  mindestens: Fr. 800.00
+
+###### § 15 Grundpfandrechte
+
+<sup>1</sup> Die Eintragungsgebühr beträgt für:
+
+- 1. Errichtung und Erhöhung des Errichtungs- bzw. Erhöhungsbetrages: 2‰, mindestens Fr. 50.00
+- 2. Pfandvermehrung, Pfandentlassung, Tenoränderung, Vorgangs- und Rangänderung, Nachrückungsrecht, Löschung, Teillöschung, Gläubigervormerk usw.: Fr. 20.00 bis Fr. 50.00
+- 3. Umwandlung Pfandrechtsart, Pfandrechtszerlegung: 1‰ der Pfandsumme, mindestens Fr. 50.00
+- 4. Leere Pfandstelle, vorbehaltener Vorgang: Fr. 50.00
+- 5. \* Pfandrechtserneuerung bei Grundpfandverschreibung: 1‰ der Pfandsumme, mindestens Fr. 50.00
+- 6. Verlegung vom Stammgrundstück auf Stockwerk- oder Miteigentumsanteile, pro Anteil Fr. 20.00, pro Fall mindestens Fr. 100.00
+
+###### § 16 Verschiedene Eintragungen
+
+<sup>1</sup> Die Eintragungsgebühr beträgt für:
+
+- 1. Grenzänderung:
+  -  Flächenänderung pro Grundstück: Fr. 10.00 bis Fr. 100.00
+  -  Bereinigung der beschränkten dinglichen Rechte, Vormerkungen, Anmerkungen, pro Eintrag: Fr. 20.00 bis Fr. 100.00
+- 2. Begründung von gewöhnlichem Miteigentum durch den Eigentümer, je Stammgrundstück: Fr. 100.00 bis Fr. 500.00
+- 3. Begründung von Stockwerkeigentum, je Stammgrundstück: Fr. 200.00 bis Fr. 1'000.00
+- 4. Grundstückaufnahme, je Grundbuchnummer: Fr. 50.00 bis Fr. 100.00
+- 5. Grundstückschliessung, je Grundbuchnummer: Fr. 20.00 bis Fr. 50.00
+- 6. Änderung von Wertquote oder Sonderrecht bei Stockwerkeigentum, je Grundbuchnummer: Fr. 50.00 bis Fr. 200.00
+- 7. Aufhebung von Stockwerkeigentum: Fr. 200.00 bis Fr. 1'000.00
+- 8. Begründung, Änderung oder Aufhebung von subjektiv-dinglichem Eigentum oder Miteigentum: Fr. 20.00 bis Fr. 200.00
+- 9. Änderung der Gesellschaftsform, der Firma oder des Sitzes sowie Namensänderung: Fr. 50.00 bis Fr. 100.00
+- 10. Begründung einer Dienstbarkeit oder Grundlast: Fr. 100.00 bis Fr. 1'000.00
+- 11. Änderung einer Dienstbarkeit oder Grundlast: Fr. 50.00 bis Fr. 500.00
+- 12. Rangänderung oder Löschung einer Dienstbarkeit oder Grundlast: Fr. 20.00 bis Fr. 50.00
+
+###### § 17 Vormerkungen
+
+<sup>1</sup> Die Vormerkungsgebühr beträgt für:
+
+- 1. Kaufs- und Rückkaufsrecht: ½‰ der Vertragssumme, mindestens Fr. 50.00, höchstens Fr. 500.00
+- 2. Vorkaufsrecht: ¼‰ des Steuer- oder Ertragswertes, mindestens Fr. 50.00, höchstens Fr. 200.00
+- 3. Übertragung eines Kaufs- oder Vorkaufsrechts: Fr. 50.00 bis Fr. 500.00
+- 4. Rückfallsrecht bei Schenkung: Fr. 100.00 bis Fr. 200.00
+- 5. Aufhebung eines gesetzlichen Vorkaufsrechts: Fr. 50.00
+- 6. Änderung eines gesetzlichen Vorkaufsrechts: Fr. 50.00 bis Fr. 500.00
+- 7. Miete und Pacht: ¼% des jährlichen Miet- oder Pachtzinses, mindestens Fr. 50.00, höchstens Fr. 200.00
+- 8. Änderung oder Verlängerung eines persönlichen Rechts: Fr. 50.00 bis Fr. 500.00
+- 9. Vereinbarung über Heimfallentschädigung: Fr. 50.00 bis Fr. 500.00
+- 10. Vereinbarung über Anrechnungswert und Aufhebung oder Abänderung des Zuweisungsanspruchs (Art. 39 BGBB): Fr. 50.00 bis Fr. 200.00
+- 11. Ausschluss des Aufhebungsanspruchs der Miteigentümer: Fr. 50.00
+- 12. Vorkaufsrecht oder Einspracherecht der Stockwerkeigentümer, pro Fall: Fr. 100.00
+- 13. Mitglied bei einer Genossenschaft: Fr. 20.00
+- 14. Auslieferungspflicht bei Nacherbeneinsetzung oder Nachvermächtnis: Fr. 50.00 bis Fr. 200.00
+- 15. Verfügungsbeschränkung: Fr. 20.00 bis Fr. 100.00
+- 16. Vorläufige Eintragung oder deren Änderung: Fr. 20.00 bis Fr. 100.00
+- 17. Rangänderung oder Löschung einer Vormerkung: Fr. 20.00 bis Fr. 50.00
+
+###### § 18 Anmerkungen
+
+<sup>1</sup> Die Anmerkungsgebühr beträgt für:
+
+- 1. Zugehör: ½‰ des Zugehör-Wertes, mindestens Fr. 50.00, höchstens Fr. 500.00
+- 2. Öffentlich-rechtliche Eigentumsbeschränkung: Fr. 20.00 bis Fr. 100.00
+- 3. Stockwerkeigentum:
+  -  Begründung vor Erstellung des Gebäudes, Reglement, pro Fall: Fr. 100.00
+  -  Stockwerkanteile verpfändet: Fr. 20.00
+- 4. Tatsachen gemäss Bundesgesetz über das bäuerliche Bodenrecht: Fr. 20.00 bis Fr. 100.00
+- 5. Weitere Tatsachen oder deren Änderung: Fr. 20.00 bis Fr. 100.00
+- 6. Streichung einer Anmerkung: Fr. 20.00 bis Fr. 50.00
+
+# 4 Weitere Gebühren
+
+###### § 19 Verschiedenes
+
+<sup>1</sup> Die Gebühr beträgt für:
+
+- 1. Grundbuchauszug, pro Seite: Fr. 10.00, mindestens Fr. 20.00
+- 2. Eigentümerliste, pro Grundstück: Fr. 2.00, pro Fall mindestens Fr. 10.00
+- 3. Ausfertigung Schriftstück, pro Seite: Fr. 10.00 bis Fr. 20.00
+- 4. Schuldübernahme- bzw. Schuldübergangs-Anzeige: Fr. 20.00
+- 5. Änderungs-Nachtrag im Pfandtitel usw.: Fr. 10.00 bis Fr. 50.00
+- 6. Kopie, pro Seite: Fr. 1.00
+- 7. \* Amtliche Beglaubigung: Fr. 15.00 bis Fr. 500.00
+- 8. Veröffentlichung des Eigentumserwerbs am Grundstück (inkl. Publikationsauslagen): Fr. 30.00 bis Fr. 100.00
+- 9. Vorbereitung eines Rechtsgeschäftes, das nicht zustande kommt (zusätzlich Gebühr nach Ziff. 3 und allfällige Auslagen): Fr. 50.00 bis Fr. 500.00
+- 10. Abweisung einer Anmeldung oder andere Verfügung: Fr. 50.00 bis Fr. 500.00
+- 11. Auskünfte, Beratungen oder andere Verrichtungen, die nicht zu einem gebührenpflichtigen Geschäft führen: Fr. 10.00 bis Fr. 500.00
+
+# 5 Schluss- und Übergangsbestimmungen
+
+###### § 20
+
+<sup>1</sup> Gelangt ein Rechtsgeschäft, das vor dem Inkrafttreten dieser Verordnung öffentlich beurkundet worden ist, zur Grundbuchanmeldung, so sind die Beurkundungsgebühren nach der bisherigen Verordnung zu berechnen.
+
+###### § 21
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2000 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+<sup>3</sup> Sie ersetzt die Verordnung über die Grundbuchgebühren vom 27. Mai 1969.
+
+Abl. 2000, S. 853
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.06.2000 | 01.07.2000 | Erlass | Erstfassung | Abl. 2000, S. 853 |
+| 23.01.2007 | 01.01.2007 | § 2 Abs. 1 | geändert | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 2 Abs. 2 | eingefügt | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 13 Abs. 1, 2. | geändert | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 13 Abs. 1, 3., 3.3. | geändert | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 13 Abs. 1, 4. | geändert | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 13 Abs. 1, 6. | geändert | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 13 Abs. 1, 7. | geändert | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 13 Abs. 1, 8. | eingefügt | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 13 Abs. 1, 9. | eingefügt | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 14 Abs. 1, 2., 2.2. | geändert | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 14 Abs. 1, 2., 2.5. | geändert | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 14 Abs. 1, 3. | geändert | Abl. 2007, S. 155 |
+| 23.01.2007 | 01.01.2007 | § 15 Abs. 1, 5. | geändert | Abl. 2007, S. 155 |
+| 31.08.2010 | 01.06.2010 | § 14 Abs. 1, 7. | geändert | Abl. 2010, S. 1272 |
+| 21.12.2010 | 01.01.2011 | § 19 Abs. 1, 7. | geändert | Abl. 2010, S. 1881 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.06.2000 | 01.07.2000 | Erstfassung | Abl. 2000, S. 853 |
+| § 2 Abs. 1 | 23.01.2007 | 01.01.2007 | geändert | Abl. 2007, S. 155 |
+| § 2 Abs. 2 | 23.01.2007 | 01.01.2007 | eingefügt | Abl. 2007, S. 155 |
+| § 13 Abs. 1, 2. | 23.01.2007 | 01.01.2007 | geändert | Abl. 2007, S. 155 |
+| § 13 Abs. 1, 3., 3.3. | 23.01.2007 | 01.01.2007 | geändert | Abl. 2007, S. 155 |
+| § 13 Abs. 1, 4. | 23.01.2007 | 01.01.2007 | geändert | Abl. 2007, S. 155 |
+| § 13 Abs. 1, 6. | 23.01.2007 | 01.01.2007 | geändert | Abl. 2007, S. 155 |
+| § 13 Abs. 1, 7. | 23.01.2007 | 01.01.2007 | geändert | Abl. 2007, S. 155 |
+| § 13 Abs. 1, 8. | 23.01.2007 | 01.01.2007 | eingefügt | Abl. 2007, S. 155 |
+| § 13 Abs. 1, 9. | 23.01.2007 | 01.01.2007 | eingefügt | Abl. 2007, S. 155 |
+| § 14 Abs. 1, 2., 2.2. | 23.01.2007 | 01.01.2007 | geändert | Abl. 2007, S. 155 |
+| § 14 Abs. 1, 2., 2.5. | 23.01.2007 | 01.01.2007 | geändert | Abl. 2007, S. 155 |
+| § 14 Abs. 1, 3. | 23.01.2007 | 01.01.2007 | geändert | Abl. 2007, S. 155 |
+| § 14 Abs. 1, 7. | 31.08.2010 | 01.06.2010 | geändert | Abl. 2010, S. 1272 |
+| § 15 Abs. 1, 5. | 23.01.2007 | 01.01.2007 | geändert | Abl. 2007, S. 155 |
+| § 19 Abs. 1, 7. | 21.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1881 |
+
+[^1]: Amtsblatt 2000, S. 853.
