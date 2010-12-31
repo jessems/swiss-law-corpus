@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "668.61"
 title: "Verordnung betreffend den Vollzug des Bundesgesetzes über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/109046/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/109049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20515"
 format: "pdf"
 ---
@@ -96,7 +96,10 @@ Art. 10
 Strafverfolgung
 1 Die ordentliche Strafverfolgungsbehörde im Sinne von Artikel 44 Absatz 2 WPEG [SR 661] bestimmt
 
-sich nach der Gesetzgebung über die Gerichtsorganisation und nach dem Gesetz über das Strafverfahren.
+sich nach der Gesetzgebung über die Gerichtsorganisation und nach der Schweizerischen
+Strafprozessordnung vom 5. Oktober 2007 (StPO [SR 312.0; BBl 2007 6977] ) sowie dem
+Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
+Jugendstrafprozessordnung (EG ZSJ [BSG 271.1]). [Fassung vom 27. 10. 2010]
 2 Für die gerichtliche Beurteilung einer Strafverfügung von der kantonalen Behörde für die
 
 Wehrpflichtersatzabgabe gemäss Artikel 44 Absatz 4 WPEG ist das ordentliche Strafgericht am Wohnsitz
@@ -118,3 +121,5 @@ BAG 04–13, in Kraft am 1. 4. 2003
 Änderungen
 4.6.2008 V
 BAG 08–76, in Kraft am 1. 1. 2009
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011
