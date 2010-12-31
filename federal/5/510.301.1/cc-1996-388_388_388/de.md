@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Verordnung des VBS vom 12. Dezember 1995 über die Verwaltung der Armee (VVA-VBS)"
 short: "VVA-VBS"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS1
 510.301.1
 
 (VVA-VBS)
-vom 12. Dezember 1995 (Stand am 1. Januar 2010)
+vom 12. Dezember 1995 (Stand am 1. Januar 2011)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 171 der Verordnung vom 29. November 19952
@@ -43,8 +43,7 @@ Kranz- oder Blumenspende;
 b.
 
 die ortsüblichen Todesanzeigen der Truppe in Tageszeitungen, in der Regel
-nicht mehr als drei, in begründeten Ausnahmefällen bis höchstens sechs
-Todesanzeigen;
+nicht mehr als drei, in begründeten Ausnahmefällen bis höchstens sechs Todesanzeigen;
 
 c.
 
@@ -75,8 +74,7 @@ Kirchliche Mitarbeiter
 (Art. 59 und 103 VVA)
 
 Kirchliche Mitarbeiter, die nicht Feldprediger sind, sowie Organisten und Sigristen
-(Mesmer, Sakristane, Kirchendiener, Küster) werden bei besonderen Militärgottesdiensten zu den ortsüblichen Ansätzen zu Lasten der Dienstkasse entschädigt.
-Zusätzlich erhalten sie die Transportauslagen (Billett 1. Klasse) zurückerstattet.
+(Mesmer, Sakristane, Kirchendiener, Küster) werden bei besonderen Militärgottesdiensten zu den ortsüblichen Ansätzen zu Lasten der Dienstkasse entschädigt. Zusätzlich erhalten sie die Transportauslagen (Billett 1. Klasse) zurückerstattet.
 
 2a. Kapitel:5 Soldzulage
 (Art. 40 VVA)
@@ -101,6 +99,9 @@ f.11 den Kadervorkursen zu Praktischen Diensten und den Praktischen Diensten
 als Adjutantunteroffizier und Leutnant 50 Franken;
 g.
 
+den Grundausbildungsdiensten als höherer Unteroffizier oder als Subalternoffizier im Hinblick auf die Funktion eines Einheitskommandanten oder eines Führungsgehilfen Stufe Truppenkörper 80 Franken;
+
+h.12 den Kadervorkursen zu Praktischen Diensten sowie den Praktischen Diensten als Feldweibel, Fourier und Hauptfeldweibel 45 Franken.
 5
 6
 7
@@ -108,11 +109,9 @@ g.
 9
 10
 11
+12
 
 2
-
-den Grundausbildungsdiensten als höherer Unteroffizier oder als Subalternoffizier im Hinblick auf die Funktion eines Einheitskommandanten oder
-eines Führungsgehilfen Stufe Truppenkörper 80 Franken;
 
 Eingefügt durch Ziff. I der V des VBS vom 25. Juni 2004, in Kraft seit 1. Jan. 2004
 (AS 2004 3515).
@@ -124,12 +123,12 @@ Fassung gemäss Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825).
 Fassung gemäss Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825).
 Fassung gemäss Ziff. I der V des VBS vom 17. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4273).
+Eingefügt durch Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825).
 
 Verwaltung der Armee - V des VBS
 
 510.301.1
 
-h.12 den Kadervorkursen zu Praktischen Diensten sowie den Praktischen Diensten als Feldweibel, Fourier und Hauptfeldweibel 45 Franken.
 2 Für die Wochenenden zwischen zwei Grundausbildungsdiensten gemäss Artikel 13
 
 Absatz 1 der Verordnung vom 19. November 200313 über die Militärdienstpflicht
@@ -183,14 +182,12 @@ Ab 21 Personen jedoch höchstens pro Tag:
 
 angemessen erhöhen.
 
-12
 13
 14
 15
 16
 17
 
-Eingefügt durch Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825).
 SR 512.21
 Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 1999 (AS 2000 67).
 Fassung gemäss Ziff. I der V des VBS vom 20. Dez. 2004 (AS 2004 5295).
@@ -302,7 +299,7 @@ für die Aufsicht während des Schiessens auf elektrischen
 Transportscheiben- und Duellanlagen sowie elektronischen
 Trefferanzeigeanlagen pro Stunde
 
-c.
+c.20
 
 50.—
 
@@ -313,26 +310,26 @@ für die Benützung der Schiessanlage, des Scheiben- und
 Zeigermaterials inkl. Aufziehen von neuen Scheibenbildern,
 Verbrauch an Kleister, Schusslochkleber, Strom usw.
 – bei einfachen Schiessanlagen (Zugscheiben), pro Schuss
-
-–.12
-
 – bei elektrischen Transportscheiben- und Duellanlagen,
 pro Schuss
 – bei elektronischen Trefferanzeigeanlagen, pro Schuss
 
-–.20
+–.17
 –.25
+–.30
 
 2 Der Zeiger- und Sicherungsdienst hat durch die Truppe selbst zu erfolgen.
 
-4. Abschnitt:20 …
+4. Abschnitt:21 …
 Art. 13
-
 19
 20
+21
 
 Fassung gemäss Ziff. I der V des VBS vom 21. Okt. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2623).
+Fassung gemäss Ziff. I der V des VBS vom 14. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 4923).
 Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
 
 5
@@ -341,7 +338,7 @@ Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
 
 Organisation und Verwaltung
 
-5. Kapitel:21 …
+5. Kapitel:22 …
 Art. 14
 
 6. Kapitel: Sanitätsdienst
@@ -353,7 +350,7 @@ Inkonvenienzentschädigung
 1 Für die Inkonvenienzen beim Einsatz von Angehörigen der Sanitätstruppen in
 
 Zivilspitälern wird folgende Pauschalentschädigung pro Person und Tag bezahlt:
-a.22 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch den Führungsstab der Armee angeordnet bzw. bewilligt
+a.23 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch den Führungsstab der Armee angeordnet bzw. bewilligt
 wird;
 b.
 
@@ -364,7 +361,7 @@ Spitalpraktika während den Sanitätsrekrutenschulen (Einzeldienstleistungen).
 
 gung der verschiedenen Arbeitsräume, Abgabe, Reinigung und Instandstellung der
 Spitalwäsche und sonstige Nebenauslagen sowie in der Regel die Haftpflichtversicherung inbegriffen.
-Art. 1623
+Art. 1624
 
 Gästebeitrag
 (Art. 128 VVA)
@@ -384,9 +381,9 @@ Stallstroh
 Schlachtvieh.
 2 Für den Entlassungs- bzw. Schlachttag besteht kein Anspruch auf eine Strohration.
 
-21
 22
 23
+24
 
 6
 
@@ -438,7 +435,7 @@ Für die ausserdienstliche Tätigkeit mit den Militärhunden wird den Militärhu
 von 200 Franken ausgerichtet.
 
 8. Kapitel: Fahrzeuge
-Art. 2324
+Art. 2325
 
 Kilometerentschädigung
 (Art. 146 VVA)
@@ -446,7 +443,7 @@ Kilometerentschädigung
 Die Kilometerentschädigung für die dienstliche Verwendung privater Fahrzeuge
 beträgt:
 
-24
+25
 
 a.
 
@@ -515,16 +512,16 @@ Fr.
 2 Die Benützung von Hochdruckschmieranlagen sowie von Abdampfgeräten darf
 
 von der Truppe nicht entschädigt werden.
-Art. 2525
+Art. 2526
 
 9. Kapitel: Schlussbestimmungen
 Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 15. August 198626 über die Verwaltung der Armee
+Die Verordnung des EMD vom 15. August 198627 über die Verwaltung der Armee
 wird aufgehoben.
-Art. 26a27
+Art. 26a28
 
 Übergangsbestimmung zur Änderung vom 4. Juni 2007
 
@@ -535,9 +532,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-25
 26
 27
+28
 
 8
 

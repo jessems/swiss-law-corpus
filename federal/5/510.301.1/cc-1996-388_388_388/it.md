@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordinanza del DDPS del 12 dicembre 1995 concernente l'amministrazione dell'esercito (OAE-DDPS)"
 short: "OAE-DDPS"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’amministrazione dell’esercito
 510.301.1
 
 (OAE-DDPS)
-del 12 dicembre 1995 (Stato 1° gennaio 2010)
+del 12 dicembre 1995 (Stato 1° gennaio 2011)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -53,16 +53,16 @@ la truppa comandata ai funerali.4
 
 2 Il comandante certifica l’esattezza dei giustificativi.
 
+RU 1996 388
 1
-2
-3
-4
-
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Di detta modifica è stato tenuto conto in tutto il presente testo.
+Di detta mod. è stato tenuto conto in tutto il presente testo.
+2
 RS 510.301
+3
 Abrogati dal n. I dell’O del DDPS del 28 ott. 2003, con effetto dal 1° gen. 2004
 (RU 2003 4059).
+4
 Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
 
 1
@@ -308,33 +308,36 @@ Fr.
 b.19 Indennità oraria
 Per la sorveglianza durante il tiro in impianti elettrici con bersagli
 scorrevoli o di duello come pure in impianti elettrici, per ora
-c.
+c.20
 
 25. –
 
 Indennità per colpo
-Per l’uso degli impianti di tiro, dei bersagli e del materiale per il
-marcatore, compresi l’incollatura di nuovi fogli di bersaglio,
-la colla, i bollini autocollanti, l’elettricità, ecc.:
+Per l’uso degli impianti di tiro, dei bersagli e del materiale
+per il marcatore, compresi l’incollatura di nuovi fogli di bersaglio,
+la colla, i bollini autoadesivi, l’elettricità ecc.:
 – per impianti semplici, per colpo
 – per impianti elettrici con bersagli scorrevoli o di duello,
 per colpo
 – per impianti elettronici, per colpo
 
-–.12
-–.20
+–.17
 –.25
+–.30
 
 2 La marcatura e il servizio di sicurezza sono assicurati dalla truppa stessa.
 
-Sezione 4:20…
+Sezione 4:21…
 Art. 13
 
 19
 20
+21
 
 Nuovo testo giusta il n. I dell’O del DDPS del 21 ott. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2623).
+Nuovo testo giusta il n. I dell’O del DDPS del 14 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4923).
 Abrogata dal n. I dell’O del DDPS dell’8 dic. 1998 (RU 1999 882).
 
 5
@@ -343,7 +346,7 @@ Abrogata dal n. I dell’O del DDPS dell’8 dic. 1998 (RU 1999 882).
 
 Organizzazione e amministrazione
 
-Capitolo 5:21…
+Capitolo 5:22…
 Art. 14
 
 Capitolo 6: Servizio sanitario
@@ -355,7 +358,7 @@ Indennità per le inconvenienze
 1 Per le inconvenienze arrecate dai militari delle truppe sanitarie che prestano servi-
 
 zio negli ospedali civili è pagata, per persona e giorno, un’indennità globale di:
-a.22 franchi 2 se l’impiego tecnico in occasione di un servizio nell’ambito di un
+a.23 franchi 2 se l’impiego tecnico in occasione di un servizio nell’ambito di un
 corpo di truppa è ordinato o autorizzato dallo stato maggiore di condotta
 dell’esercito;
 b.
@@ -368,7 +371,7 @@ di pratica ospedaliera compiuta durante la scuola reclute sanitaria (prestazioni
 uffici, la pulizia dei locali di lavoro, la fornitura, la pulizia e la riparazione della
 biancheria d’ospedale e le altre spese accessorie, come pure, di regola, le spese per
 l’assicurazione di responsabilità civile.
-Art. 1623
+Art. 1624
 
 Contributo degli ospiti
 (art. 128 OAE)
@@ -389,9 +392,9 @@ per ogni animale da macello.
 2 Per il giorno del licenziamento o della macellazione il diritto alla razione di paglia
 
 da lettiera cade.
-21
 22
 23
+24
 
 6
 
@@ -444,14 +447,14 @@ Per l’attività fuori del servizio con i cani militari, il Gruppo della logist
 maggiore generale paga al conducente del cane un’indennità annua di 200 franchi.
 
 Capitolo 8: Veicoli
-Art. 2324
+Art. 2325
 
 Indennità chilometrica
 (art. 146 OAE)
 
 Per l’uso di veicoli privati in servizio, l’indennità chilometrica è di:
 
-24
+25
 
 a.
 
@@ -522,16 +525,16 @@ Fr.
 2 La truppa non indennizza l’uso di installazioni per lubrificare ad alta pressione e di
 
 apparecchi d’evaporizzazione.
-Art. 2525
+Art. 2526
 
 Capitolo 9: Disposizioni finali
 Art. 26
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 15 agosto 198626 concernente l’amministrazione
+L’ordinanza del DDPS del 15 agosto 198627 concernente l’amministrazione
 dell’esercito è abrogata.
-Art. 26a27
+Art. 26a28
 
 Disposizione transitoria relativa alla modifica del 4 giugno 2007
 
@@ -544,9 +547,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-25
 26
 27
+28
 
 8
 
