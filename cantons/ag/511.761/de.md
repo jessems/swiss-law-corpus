@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "511.761"
 title: "Kantonale Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/3492/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/3494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1047"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Kantonale Verordnung über die Wehrpflichtersatzabgabe
 (WPEV-AG)
-Vom 5. Mai 2004 (Stand 1. Januar 2010)
+Vom 5. Mai 2004 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die Art. 22 Abs. 4 und 33 Abs. 2 des Bundesgesetzes über die
@@ -27,7 +27,7 @@ Zuständig für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe ist di
 Wehrpflichtersatzverwaltung.
 § 2 4)
 
-...
+…
 
 § 3
 Kantonales Steueramt
@@ -91,16 +91,16 @@ Steuerrekursgericht.
 
 § 6 2)
 
-...
+…
 
-§ 7 3) Erlass
+§ 7 1) Erlass
 1
 Zuständig für den Erlass von Ersatzabgaben und Kosten ist die Wehrpflichtersatzverwaltung. Deren Entscheid kann mit Beschwerde an das
 Steuerrekursgericht weitergezogen werden.
 § 8
 Strafverfolgung
-Ordentliche Strafverfolgungsbehörde im Sinne von Art. 44 Abs. 2 WPEG ist das
-Bezirksamt.
+Ordentliche Strafverfolgungsbehörde im Sinne von Art. 44 Abs. 2 WPEG ist die
+Staatsanwaltschaft. 3)
 2
 Die gerichtliche Beurteilung einer Strafverfügung im Sinne von Art. 44 Abs. 4
 WPEG erfolgt erstinstanzlich durch das Bezirksgericht.
@@ -118,8 +118,7 @@ Fassung gemäss Verordnung vom 21. Oktober 2009, in Kraft seit 1. Januar 2010
 (AGS 2009 S. 347).
 Aufgehoben durch Verordnung vom 21. Oktober 2009, in Kraft seit 1. Januar 2010
 (AGS 2009 S. 347).
-Fassung gemäss Verordnung vom 21. Oktober 2009, in Kraft seit 1. Januar 2010
-(AGS 2009 S. 347).
+Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
 
 511.761
 
