@@ -1,39 +1,37 @@
 ---
 jurisdiction: "SZ"
 number: "312.320"
-title: "Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St.Gallen"
+title: "Kantonsratsbeschluss über den Beitritt zur geänderten Interkantonalen Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St. Gallen"
 lang: "de"
-version: "1995-10-25"
-source: "https://www.lexfind.ch/tolv/82044/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16647"
 format: "pdf"
 ---
 
 312.320
-Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung
-betreffend die Melioration der Linthebene in den Kantonen Schwyz und St.
-1
-Gallen
-(Vom 25. Oktober 1995)
+Kantonsratsbeschluss über den Beitritt zur geänderten Interkantonalen Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und
+St. Gallen 1
+(Vom 15. September 2010)
 
 Der Kantonsrat des Kantons Schwyz,
-nach Einsicht in Bericht und Vorlage des Regierungsrates,
+gestützt auf § 42 der Kantonsverfassung,2 auf Antrag des Regierungsrates,
 
 beschliesst:
-1. Der Kanton Schwyz tritt der Interkantonalen Vereinbarung betreffend die
-Melioration der Linthebene in den Kantonen Schwyz und St. Gallen vom 29.
-2
-Juni 1995 bei.
-2. Dieser Beschluss wird gemäss § 31 Abs. 1 der Kantonsverfassung dem
-fakultativen Referendum unterstellt.
-3. Der Regierungsrat wird mit dem Vollzug beauftragt.
-
+1. Der Kanton Schwyz tritt der geänderten Interkantonalen Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St. Gallen
+bei.
+2. Der Regierungsrat wird mit dem Vollzug beauftragt.
+3. Dieser Beschluss wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
+Kantonsverfassung unterstellt. Er wird mit dem Konkordatstext im Amtsblatt
+veröffentlicht und nach Inkrafttreten3 in die Gesetzsammlung aufgenommen.
 1
+
+GS 22-117.
+SRSZ 100.000.
+3
+Am 1. Januar 2011 (Abl 2010 2779) in Kraft getreten.
 2
 
-Abl 1996 332.
-SRSZ 312.320.
-
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 1
