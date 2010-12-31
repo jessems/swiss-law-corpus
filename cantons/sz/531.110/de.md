@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "531.110"
 title: "Verordnung über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden"
 lang: "de"
-version: "1995-11-01"
-source: "https://www.lexfind.ch/tolv/82852/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16786"
 format: "pdf-layout"
 ---
@@ -33,7 +33,7 @@ beschliesst:
 
 Neubauten und Änderungen an bestehenden Bauten sind mit dem Beginn der Bauarbeiten zu versichern.
 
-###### § 3 Versicherungswert
+###### § 3[^3] Versicherungswert
 
 <sup>1</sup> Der Versicherungswert bestimmt sich nach Art. 49 des Bundesgesetzes über den Versicherungsvertrag.
 
@@ -55,7 +55,7 @@ Anwendung finden die vom Bundesrat für Privatversicherungswesen genehmigten Feu
 
 <sup>2</sup> Die Pfandgläubiger sind im weitern gehalten, ihre Pfandrechte im Sinne von Art. 57 des Bundesgesetzes über den Versicherungsvertrag beim Versicherer anzumelden. Eine amtliche Versicherungskontrolle wird nicht geführt.
 
-###### § 7[^3] Folgen bei Prämienausstand
+###### § 7[^4] Folgen bei Prämienausstand
 
 Wird die Prämie nicht oder nicht rechtzeitig entrichtet, so besteht die Leistungspflicht des Versicherers weiter. Dieser hat das Betreibungsverfahren auf Pfändung oder Konkurs durchzuführen. Gegen Vorweisung des Verlustscheines hat die Gemeinde, in welcher sich das versicherte Objekt befindet, die Prämie samt Zinsen und Betreibungskosten zu bezahlen. Der Versicherer tritt das Forderungsrecht an die Gemeinde ab.
 
@@ -89,8 +89,8 @@ Die Versicherungsgesellschaften entrichten dem Kanton jährlich einen Feuerlösc
 
 Mit Inkrafttreten dieser Verordnung wird aufgehoben:
 
-- a) das Gesetz betreffend die obligatorische Versicherung der Gebäude gegen Feuerschaden vom 1. Februar 1917;[^4]
-- b) die Einführungsverordnung zu diesem Gesetz vom 11. September 1917.[^5]
+- a) das Gesetz betreffend die obligatorische Versicherung der Gebäude gegen Feuerschaden vom 1. Februar 1917;[^5]
+- b) die Einführungsverordnung zu diesem Gesetz vom 11. September 1917.[^6]
 
 ###### § 14 Inkrafttreten
 
@@ -98,11 +98,12 @@ Mit Inkrafttreten dieser Verordnung wird aufgehoben:
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^6]
+<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^7]
 
-[^1]: GS 17-304 mit Änderung vom 26. Oktober 1994 (Abl 1995 590).
+[^1]: GS 17-304 mit Änderungen vom 26. Oktober 1994 (GS 19-11) und vom 18. November 2009 (JV, GS 22-82ah).
 [^2]: SRSZ 210.100.
-[^3]: Abs. 2 am 26. Oktober 1994 aufgehoben; in Kraft getreten am 1. November 1995 (Abl 1995 1525).
-[^4]: GS 9-139.
-[^5]: GS 9-145, GS 14-425.
-[^6]: Am 1. Januar 1982 in Kraft getreten (GS 17-306).
+[^3]: Abs. 3 in der Fassung vom 18. November 2009.
+[^4]: Abs. 2 am 26. Oktober 1994 aufgehoben.
+[^5]: GS 9-139.
+[^6]: GS 9-145, GS 14-425.
+[^7]: Am 1. Januar 1982 in Kraft getreten (GS 17-306). Änderungen vom 26. Oktober 1994 sind am 1. November 1995 (Abl 1995 1525) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
