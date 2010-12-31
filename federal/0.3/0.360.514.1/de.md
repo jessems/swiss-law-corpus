@@ -4,12 +4,12 @@ sr: "0.360.514.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/322"
 title: "Vertrag vom 15. Dezember 2004 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit im Rahmen der schweizerischen Informationssysteme für Fingerabdrücke und DNA-Profile (mit Anlage)"
 lang: "de"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20060501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-322-20060501-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-322-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.363.514.1
+0.360.514.1
 
 Originaltext
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 20051
 Ratifikationsurkunden ausgetauscht am 30. April 2006
 In Kraft getreten am 1. Mai 2006
 
-(Stand am 30. Mai 2006)
+(Stand am 1. Januar 2011)
 
 Die Schweizerische Eidgenossenschaft
 und
@@ -55,7 +55,7 @@ SR 0.360.163.1
 
 1
 
-0.363.514.1
+0.360.514.1
 
 Zusammenarbeit der Polizeibehörden
 
@@ -110,11 +110,11 @@ im Rahmen dieses Vertrages die jeweiligen nationalen Datenschutzbestimmungen.
 2
 
 Zusammenarbeit im Rahmen der schweizerischen Informationssysteme
-für Fingerabdrücke und DNA-Profile - Vertrag mit Liechtenstein
+für Fingerabdrücke und DNA-Profile. Vertrag mit Liechtenstein
 
 Art. 7
 
-0.363.514.1
+0.360.514.1
 
 Weitergabe an Drittstaaten
 
@@ -150,13 +150,13 @@ d)
 
 die Auskunft den Zweck einer Strafuntersuchung oder eines anderen Untersuchungsverfahrens in Frage stellt.
 
-Art. 9
+Art. 93
 
 Datenbearbeitung in anderen Systemen
 
 Die von den liechtensteinischen Behörden im Rahmen dieses Vertrages übermittelten
 Daten können hinsichtlich der Prozesskontrollnummer und der entsprechenden
-Personendaten oder Tatortangaben im informatisierten Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS), im automatisierten Personenregistratursystem (AUPER) oder im Zentralen Ausländerregister (ZAR) bearbeitet werden.
+Personendaten oder Tatortangaben im informatisierten Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) oder im Zentralen Migrationsinformationssystem (ZEMIS) bearbeitet werden.
 Art. 10
 
 Archivierung von Daten
@@ -164,17 +164,22 @@ Archivierung von Daten
 Sofern die zuständigen schweizerischen Behörden dem schweizerischen Bundesarchiv Daten anbieten und auch abliefern, ist in Bezug auf Daten, die von den liechtensteinischen Behörden abgenommen und im Rahmen dieses Vertrages übermittelt
 wurden, vorgängig die Bewilligung der Regierung des Fürstentums Liechtenstein
 einzuholen.
+
+3
+
+Fassung gemäss Notenaustauch vom 10. März 2011, in Kraft seit 1. Jan. 2011
+(AS 2011 2293).
+
+3
+
+0.360.514.1
 Art. 11
+
+Zusammenarbeit der Polizeibehörden
 
 Haftung
 
 (1) Wird einer Person durch den Vollzug dieses Vertrages widerrechtlich ein Schaden zugefügt, so haften die Vertragsstaaten nach Massgabe ihres nationalen Rechts.
-3
-
-0.363.514.1
-
-Zusammenarbeit der Polizeibehörden
-
 (2) Für den an die Geschädigten oder ihre Rechtsnachfolger geleisteten Schadenersatz kann der ersuchte Vertragsstaat nach Massgabe des Verschuldens des anderen
 Vertragsstaates auf diesen teilweise oder gänzlich Regress nehmen.
 Art. 12
@@ -213,9 +218,9 @@ in den schweizerischen Informationssystemen übermittelt werden, gelten die dies
 4
 
 Zusammenarbeit im Rahmen der schweizerischen Informationssysteme
-für Fingerabdrücke und DNA-Profile - Vertrag mit Liechtenstein
+für Fingerabdrücke und DNA-Profile. Vertrag mit Liechtenstein
 
-0.363.514.1
+0.360.514.1
 
 Kapitel III: Schlussbestimmungen
 Art. 15
@@ -228,7 +233,7 @@ Ratifikationsurkunden in Kraft.
 Vertragsstaat auf diplomatischem Weg schriftlich gekündigt werden. Er tritt sechs
 Monate nach Erhalt der Kündigung ausser Kraft.
 (3) Die Registrierung des Vertrags beim Generalsekretariat der Vereinten Nationen
-nach Artikel 102 der Charta der Vereinten Nationen3 wird von schweizerischer Seite
+nach Artikel 102 der Charta der Vereinten Nationen4 wird von schweizerischer Seite
 wahrgenommen.
 Zu Urkund dessen haben die Bevollmächtigten diesen Vertrag mit ihren Unterschriften versehen.
 Geschehen in Vaduz, in doppelter Ausführung in deutscher Sprache, am 15. Dezember 2004.
@@ -243,17 +248,17 @@ Jean-Luc Vez
 
 Adrian Hasler
 
-3
+4
 
 SR 0.120
 
 5
 
-0.363.514.1
+0.360.514.1
 
 Zusammenarbeit der Polizeibehörden
 
-Anlage
+Anlage5
 
 Liste der schweizerischen Rechtsvorschriften,
 die nach Artikel 2 dieses Vertrages im Fürstentum Liechtenstein
@@ -264,6 +269,17 @@ Erlass
 
 AS
 
+312.0
+
+Schweizerische Strafprozessordnung vom 5. Oktober 2007
+(Strafprozessordnung, StPO)
+
+2010 1881
+
+anwendbar sind Art. 255–259 zur DNA-Analyse betr. die
+Probenahme und die Profilerstellung im Rahmen eines
+Strafverfahrens im Hinblick auf eine Übermittlung an die
+schweizerischen Behörden zur weiteren Bearbeitung
 363
 
 Bundesgesetz vom 20. Juni 2003 über die Verwendung von
@@ -271,12 +287,12 @@ DNA-Profilen im Strafverfahren und zur Identifizierung von
 unbekannten oder vermissten Personen (DNA-Profil-Gesetz)
 
 2004 5269
+2010 1573
 
-anwendbar sind Art. 2, 8, 9, 11 Abs. 1, 2 und 4, Art. 13 Abs. 2,
-Art. 14, 15 Abs. 1, Art. 16, 17 Abs. 1, Art. 18, 19, 20 Abs. 2, Art.
-23 Abs. 1; Art. 3–7 sowie Art. 23 Abs. 3 sind hinsichtlich der den
-schweizerischen Behörden zur Bearbeitung übermittelten
-DNA-Proben anwendbar
+anwendbar sind Art. 1a, 2, 6, 8, 9, 11 Abs. 1, 2 und 4,
+Art. 13 Abs. 2, Art. 14, 15 Abs. 1, Art. 16 Abs. 1 Bst. a–f
+und Abs. 2–4, Art. 17 Abs. 1, Art. 18, 19, 20 Abs. 2 und
+Art. 23 Abs. 1
 363.1
 
 Verordnung vom 3. Dezember 2004 über die Verwendung
@@ -285,17 +301,27 @@ von unbekannten oder vermissten Personen
 (DNA-Profil-Verordnung)
 
 2004 5279
+2005 3337
+2008 4943
 
-anwendbar sind Art. 1, 2 Abs. 1, Art. 6, 8–11, 12 Abs. 1 und 2,
-Art. 14, 15, 19 und 22
+anwendbar sind Art. 1, 2 Abs. 1, Art. 6, 8–11, 12 Abs. 1
+und 2, Art. 14, 15 und 19
 361.3
 
 Verordnung vom 21. November 2001 über die Bearbeitung
-erkennungsdienstlicher Daten
-anwendbar sind Art. 2, 8 Bst. a–c und e, Art. 13 Abs. 1,
-Art. 14–16 und 17 Abs. 2
+biometrischer erkennungsdienstlicher Daten
+anwendbar sind Art. 2, 8 Bst. a–c und e, Art. 8a, Art. 13
+Abs. 1, Art. 14–16 und 17 Abs. 2
+
+5
 
 6
 
+Fassung gemäss Notenaustauch vom 10. März 2011, in Kraft seit 1. Jan. 2011
+(AS 2011 2293).
+
 2002 171
 2004 2577
+2006 957
+2006 1945
+2008 4943
