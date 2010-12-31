@@ -1,57 +1,53 @@
 ---
 jurisdiction: "ZH"
 number: "832.21"
-title: "Verordnung über den Vollzug der Bundesgesetzgebung über die Unfallversicherung"
+title: "Vollzugsverordnung zur Bundesgesetzgebung über die Unfallversicherung"
 lang: "de"
-version: "1997-10-01"
-source: "https://www.lexfind.ch/tolv/130770/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23241"
 format: "pdf"
 ---
 
-Verordnung über den Vollzug der Unfallversicherung
+Bundesgesetzgebung über die Unfallversicherung (VV UVG)
 
 832.21
 
-Verordnung
-über den Vollzug der Bundesgesetzgebung
-über die Unfallversicherung
-(vom 7. Dezember 1983)1
+Vollzugsverordnung
+zur Bundesgesetzgebung über die Unfallversicherung
+(VV UVG)
+(vom 6. Oktober 2010)1, 2
 Der Regierungsrat,
-gestützt auf die Art. 47 Abs. 2, 80 und 86 Abs. 2 des Bundesgesetzes
-über die Unfallversicherung vom 20. März 1981 (UVG)2 sowie die
-Art. 54, 106 und 107 der Verordnung über die Unfallversicherung vom
-20. Dezember 1982 (UVV)3,
+gestützt auf Art. 80 und 86 Abs. 2 des Bundesgesetzes vom 20. März
+1981 über die Unfallversicherung (UVG)3 sowie Art. 54, 106 und 107
+der Verordnung vom 20. Dezember 1982 über die Unfallversicherung
+(UVV)4,
 beschliesst:
-§ 1. Die Gesundheitsdirektion sorgt für den Vollzug der Bundesgesetzgebung über die Unfallversicherung, soweit er dem Kanton obliegt und nicht eine andere Stelle zuständig ist.
-§ 2. Die Ausgleichskasse des Kantons Zürich klärt die Arbeitgeber periodisch über die Versicherungspflicht auf.
-Sie überwacht die Einhaltung der Versicherungspflicht und meldet
-der Ersatzkasse und der Schweizerischen Unfallversicherungsanstalt
-die Arbeitgeber, deren Arbeitnehmer noch von keinem Versicherer
-erfasst sind.
-Der Staat ersetzt der Ausgleichskasse die Aufwendungen.
-§ 3. Werden durch die Missachtung von Sicherheitsvorschriften
-das Leben oder die Gesundheit von Arbeitnehmern schwer gefährdet,
-trifft die Volkswirtschaftsdirektion die notwendigen Zwangsmassnahmen.
-. . .4
-§ 4. Die Finanzdirektion sorgt für die Versicherung des kantonalen Personals.
-
-1.10.97 - 19
-
+§ 1. Die Gesundheitsdirektion sorgt für den Vollzug der Bun- Zuständigkeiten
+desgesetzgebung über die Unfallversicherung, soweit er dem Kanton a. Gesundheitsdirektion
+obliegt und nicht eine andere Stelle zuständig ist.
+§ 2. 1 Die Sozialversicherungsanstalt klärt die Arbeitgeberinnen b. Sozialversicherungsund Arbeitgeber periodisch über die Versicherungspflicht auf.
+anstalt
+2 Sie überwacht die Einhaltung der Versicherungspflicht und meldet der Ersatzkasse und der SUVA die Arbeitgeberinnen und Arbeitgeber, deren Arbeitnehmerinnen und Arbeitnehmer noch von keinem
+Versicherer erfasst sind.
+3 Der Kanton ersetzt der Sozialversicherungsanstalt die Aufwendungen.
+§ 3. Werden durch die Missachtung von Sicherheitsvorschriften c. Amt für
+das Leben oder die Gesundheit von Arbeitnehmerinnen und Arbeit- Wirtschaft
+nehmern schwer gefährdet, trifft das Amt für Wirtschaft und Arbeit und Arbeit
+die notwendigen Zwangsmassnahmen.
+§ 4. Die Finanzdirektion sorgt für die Versicherung des kantona- d. Finanzdirektion
+len Personals.
+§ 5. Die Behörden von Kanton und Gemeinden helfen im Rah- Ermittlung des
+men ihrer Zuständigkeit dem Versicherer bei der Ermittlung des Un- Unfallhergangs
+fallherganges und erteilen die erforderlichen Auskünfte.
 1
 
-832.21
+OS 65, 751; Begründung siehe ABl 2010, 2181.
+Inkrafttreten: 1. Januar 2011.
+3 SR 832.20.
+4 SR 832.202.
+2
 
-Verordnung über den Vollzug der Unfallversicherung
+1. 1. 11 - 71
 
-§ 5. Die Behörden von Kanton und Gemeinden helfen im Rahmen ihrer Zuständigkeit dem Versicherer bei der Ermittlung des Unfallherganges und erteilen die erforderlichen Auskünfte.
-§ 6. Diese Verordnung tritt am 1. Januar 1984 in Kraft.
-
-OS 48, 839.
-SR 832.20.
-3 SR 832.202.
-4 Aufgehoben durch RRB vom 16. Juli 1997 (OS 54, 148). In Kraft seit 1. Oktober 1997.
 1
-2
-
-2
