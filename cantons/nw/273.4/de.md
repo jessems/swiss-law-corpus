@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "273.4"
 title: "Gesetz über das kantonale Gefängnis"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/68559/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/68561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13375"
 format: "pdf"
 ---
 
-273.4 Gesetz über das kantonale Gefängnis (Gefängnisgesetz)
+273.4 Gesetz über das kantonale Gefängnis (Gefängnisgesetz, GefG) 10
 vom 25. Oktober 2006 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung,
@@ -61,7 +61,7 @@ Hausordnung und der Weisungen.
 
 1.
 
-die Art. 74-92 des Schweizerischen Strafgesetzbuches (StGB) 4 ;
+die Art. 74–92 des Schweizerischen Strafgesetzbuches (StGB) 4 ;
 
 2.
 
@@ -173,7 +173,7 @@ Strafgefangene
 
 1 Zur Aufnahme von Strafgefangenen bedarf es eines rechtskräftigen Urteils oder der Anordnung des vorzeitigen
 
-Strafantrittes nach § 63 der kantonalen Verordnung über den Strafprozess (Strafprozessordnung) 7 .
+Strafantrittes nach Art. 236 der Schweizerischen Strafprozessordnung (StPO 11 ). 10
 2 Die Gefängnisverwaltung erstattet der Strafvollzugsbehörde auf Verlangen Bericht über das Verhalten von
 Strafgefangenen und bescheinigt ihr die von den Strafgefangenen verbüsste Zeit.
 3 Die Strafgefangenen werden unter Vorbehalt von Art. 78 StGB 4 in Gruppenhaft untergebracht.
@@ -208,9 +208,7 @@ zufliesst, wird ihnen abgenommen und ihrem Konto gutgeschrieben.
 
 Art. 13
 
-2.
-
-Untersuchungen
+2. Untersuchungen
 
 1 Die Durchführung von Leibesvisitationen bei Eingewiesenen, die im Verdacht stehen, auf sich oder in ihrem Körper
 unerlaubte Gegenstände zu verbergen, richtet sich nach Art. 85 StGB 4 .
@@ -398,8 +396,9 @@ Art. 29
 
 1 Die Gefängnisverwaltung kann den freien Briefverkehr mit Geistlichen, Ärztinnen oder Ärzten, Rechtsanwältinnen
 oder Rechtsanwälten, Urkundspersonen, Vormündern sowie Personen mit vergleichbaren Aufgaben gestatten.
-2 Der Briefverkehr mit der Strafverteidigung und den Aufsichtsbehörden darf nicht kontrolliert werden. § 61 Abs. 3 und
-4 der Strafprozessordnung 7 bleiben vorbehalten.
+2 Der Briefverkehr mit der Strafverteidigung und den Aufsichtsbehörden darf nicht kontrolliert werden. Art. 235 StPO
+
+11 bleibt vorbehalten. 10
 
 Art. 30
 
@@ -715,7 +714,7 @@ Art. 54
 
 Die Einführungsverordnung vom 25. September 1996 zum Bundesgesetz über Aufenthalt und Niederlassung der
 Ausländer (Ausländerkontrollverordnung) 8 wird wie folgt geändert:
-§ 20 Abs. 3 ...
+§ 20 Abs. 3 …
 Art. 55
 
 Aufhebung bisherigen Rechts
@@ -765,3 +764,11 @@ NG 122.2
 9
 
 A 1989, 1171, 1498
+
+10
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+11
+
+SR 312.0
