@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "870.100"
 title: "Legge sull’armonizzazione e il coordinamento delle prestazioni sociali"
 lang: "it"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/119397/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/119401/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21634"
 format: "pdf"
 ---
@@ -612,23 +612,23 @@ B. Multe d’ordine
 Art. 35
 Chi persevera nella violazione delle prescrizioni d’ordine o di controllo, può essere punito
 dall’organo amministrativo competente con una multa fino a cinquecento franchi.
+[46]
 2
-La procedura è regolata dalle norme della Legge di procedura per le contravvenzioni del 19 dicembre
-1994.
+La procedura è regolata dalle norme della legge del 20 aprile 2010 di procedura per le contravvenzioni.
 C. Contravvenzioni
 1
 Art. 36
 Chi con indicazioni incomplete od inveritiere od in qualsiasi altro modo ottiene o tenta di
 ottenere, per sé o per altri, una prestazione che non gli spetta;
 chi contravviene all’obbligo di serbare il segreto;
-[46]
+[47]
 è punito con la multa fino a centomila franchi; è riservata l’azione penale.
 2
 Le contravvenzioni sono perseguite dal Dipartimento competente; i casi di particolare gravità sono deferiti
 al Ministero pubblico.
+[48]
 3
-La procedura è regolata dalle norme della Legge di procedura per le contravvenzioni del 19 dicembre
-1994.
+La procedura è regolata dalle norme della legge del 20 aprile 2010 di procedura per le contravvenzioni.
 TITOLO IV
 Disposizioni transitorie e finali
 A. Disposizione transitoria
@@ -638,18 +638,18 @@ La legge si applica alle richieste inoltrate dopo la sua entrata in vigore.
 2
 Le prestazioni sociali erogate in virtù del previgente diritto vengono adeguate al nuovo diritto entro il
 termine stabilito dal Consiglio di Stato. L’adeguamento può avvenire anche durante il periodo di decorrenza
-
 delle decisioni emanate in virtù del previgente diritto; in nessun caso queste decisioni conferiscono diritti
+
 acquisiti.
 3
 In deroga all’art. 10, per l’anno 2005 fanno stato i limiti previsti dalla legislazione sulle prestazioni
-[47]
+[49]
 complementari all’AVS/AI per gli anni 2003 e 2004.
 4
 In deroga all’art. 10, per l’anno 2007 fanno stato i limiti previsti dalla legislazione sulle prestazioni
-[48]
+[50]
 complementari all’AVS/AI per gli anni 2003 e 2004.
-[49]
+[51]
 Art. 37a
 Le prestazioni erogate secondo i limiti applicati nell’anno 2007 o calcolate computando
 l’importo degli assegni familiari di base e per giovani in formazione o invalidi in vigore ﬁno al 31 dicembre
@@ -659,7 +659,7 @@ B. Entrata in vigore
 Art. 38
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata sul
 Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne stabilisce la data di entrata in vigore. [50]
+2Il Consiglio di Stato ne stabilisce la data di entrata in vigore. [52]
 
 Pubblicata nel BU 2003, 13 e BU 2003, 28.
 
@@ -687,6 +687,7 @@ Pubblicata nel BU 2003, 13 e BU 2003, 28.
 [22]
 [23]
 [24]
+[25]
 
 Entrata in vigore, unitamente alla modifica del 26.6.2002: 1° febbraio 2003 - BU 2003, 13 e BU 2003, 28.
 Art. 2 cpv. 1 lett. b) e c), entrata in vigore sospesa - BU 2003, 28.
@@ -712,8 +713,8 @@ Cpv. introdotto dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 110.
 Capitolo 2, entrata in vigore sospesa - BU 2003, 28.
 Cpv. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
 Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
+Cpv. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
 
-[25]
 [26]
 [27]
 [28]
@@ -740,8 +741,9 @@ Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 
 [48]
 [49]
 [50]
+[51]
+[52]
 
-Cpv. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
 Cpv. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
 Art. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
 Art. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
@@ -762,7 +764,9 @@ Art. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
 Art. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
 Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
 Cpv. modiﬁcato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 517; precedente modiﬁca: BU 2006,
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19.
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
 Cpv. introdotto dal DL 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 56.
 Cpv. modificato dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 49; precedente modifica: BU 2006, 41.
 Art. introdotto dal DL 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 113.
