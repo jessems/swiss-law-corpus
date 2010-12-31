@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50"
 title: "Loi sur la viticulture"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/178321/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178322/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31692"
 format: "pdf"
 ---
@@ -177,7 +177,7 @@ responsables.
 3 L'action pénale se prescrit par 7 ans. (2)
 
 Art. 33 Dispositions pénales
-1 Les autorités compétentes, au sens des articles 3 à 5 de la présente loi, peuvent dénoncer au procureur général les infractions aux dispositions pénales fédérales.
+1 Les autorités compétentes, au sens des articles 3 à 5 de la présente loi, peuvent dénoncer au Ministère public les infractions aux dispositions pénales fédérales. (5)
 2 (2)
 3 La confiscation des gains et avantages procurés par l’infraction est réservée.
 
@@ -213,10 +213,12 @@ Entrée en vigueur
 17.11.2006
 11.11.2008
 02.07.2010
+26.09.2010
 
 27.01.2007
 11.11.2008
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n. : 3/e;
@@ -225,3 +227,4 @@ a. : 5
 2. n.t. : 32/3; a. : 33/2
 3. n.t. : rectification selon 7C/1, B 2 05 (3/d)
 4. n.t. : 6/2
+5. n.t. : 33/1
