@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.51"
 title: "Verordnung über die Bereinigung der dinglichen Rechte und die Einführung des eidgenössischen Grundbuches"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66683/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/66685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12968"
 format: "pdf"
 ---
@@ -43,10 +43,11 @@ der
 Rechtsverhältnisse an den einzelnen Grundstücken und die Anlage eines,
 den Vorschriften des 25. Titels des Zivilgesetzbuches entsprechenden
 Grundbuches.
+
 2
+
 Das kantonale Grundbuch ist zu bereinigen und es sind die erforderlichen
 Register als eidgenössisches Grundbuch neu anzulegen.
-
 Art. 2
 
 Organe
@@ -66,7 +67,35 @@ c. die Grundbuchverwalter.
 
 Das Sekretariat der Bereinigungskommission wird vom zuständigen
 Grundbuchamt geführt.
+
+1
+
+2
+3
+4
+5
+6
+
+LB XIX, 237; geändert durch Nachtrag vom 25. März 1993, in Kraft seit 1. Juli 1993
+(LB XXII, 220), Nachtrag vom 11. September 1997, vom Eidgenössischen Justiz- und
+Polizeidepartement genehmigt am 3. November 1997, in Kraft seit 1. Januar 1998
+(LB XXIV, 387); das Einführungsgesetz zur Änderung des Strafgesetzbuches und des
+Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft
+seit 1. Januar 2007 (ABl 2005, 1249), das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420), und das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft
+seit 1. Januar 2011 (ABl 2010, 1030/1061 Ziff. III. 9. und 1327)
+SR 210
+SR 210 und AS 1964, 993
+GDB 210.1
+GDB 101
+Aufgehoben durch Nachtrag vom 11. September 1997
+
+Bereinigungsverordnung
+
 Art. 3
+
+213.51
 
 Regierungsrat
 
@@ -87,13 +116,11 @@ Zeitliche Zielsetzung
 Der Regierungsrat sorgt dafür, dass spätestens 20 Jahre nach Inkrafttreten
 dieser Verordnung das eidgenössische Grundbuch im ganzen Kanton
 eingeführt ist.
+
 2
+
 Die Bereinigungsämter planen entsprechend und stellen dem
 Regierungsrat die erforderlichen Anträge zur Erreichung des zeitlichen Ziels.
-
-Bereinigungsverordnung
-
-213.51
 
 3
 
@@ -133,17 +160,34 @@ bereinigende Grundstück ein Bereinigungsdossier anzulegen, in das ausser
 dem Eigentümer und der Grundstückbeschreibung auch sämtliche gültige
 Buchungen des kantonalen Grundbuches von Amtes wegen aufzunehmen
 sind.
+
 2
 
 Die Erklärungen und Löschungsbewilligungen der Parteien sind zu
 protokollieren, die Verfügungen und Eröffnungen des Bereinigungsamtes zu
 den Akten zu nehmen und das Bereinigungsergebnis abschliessend
 festzustellen.
+
 3
 
 Das Bereinigungsdossier trägt die Nummer der Parzelle oder des
 Grundbuchblattes.
+
+7
+8
+9
+10
+
+Eingefügt durch Nachtrag vom 11. September 1997
+Eingefügt durch Nachtrag vom 11. September 1997
+SR 210
+Fassung gemäss Nachtrag vom 11. September 1997
+
+Bereinigungsverordnung
+
 Art. 6
+
+213.51
 
 Öffentlicher Aufruf
 
@@ -155,6 +199,7 @@ Auskündung, in der die Ansprecher von dinglichen Rechten an
 Grundstücken aufgefordert werden, diese Rechte beim Bereinigungsamt
 anzumelden, soweit sie nicht schon im kantonalen Grundbuch eingetragen
 sind.
+
 2
 
 ...11
@@ -168,18 +213,14 @@ sind.
 ...13
 
 Art. 7
-1
 
 Anmeldung
+
+1
 
 Die Anmeldung soll auf amtlichem Formular erfolgen und enthalten:
 a. eine genaue Bezeichnung und Umschreibung des geltend gemachten
 Rechtes;
-
-Bereinigungsverordnung
-
-213.51
-
 b. die Bezeichnung des Rechtstitels, auf den sich der einzelne Anspruch
 stützt, oder die Angabe, seit wann die Ausübung des Rechts
 nachweisbar erfolgt;
@@ -221,6 +262,22 @@ Dienstbarkeiten oder Anmerkungen eingetragen werden können, ist auf
 die Ermittlung des Gesamtwertes zu verzichten. Hagpflichten ohne
 vereinbarten Gesamtwert oder entsprechende Ablösungsbestimmungen
 sind als Einfriedigungsvorschriften einzutragen; 15
+11
+12
+13
+14
+15
+
+Aufgehoben durch Nachtrag vom 11. September 1997
+Aufgehoben durch Nachtrag vom 11. September 1997
+Aufgehoben durch Nachtrag vom 11. September 1997
+Geändert durch Nachtrag vom 11. September 1997
+Geändert durch Nachtrag vom 11. September 1997
+
+Bereinigungsverordnung
+
+213.51
+
 b. die Art des gemeinschaftlichen Eigentums und der Quotenverteilung bei
 Miteigentum sowie das Grundverhältnis bei Gesamteigentum.
 Art. 11
@@ -228,9 +285,12 @@ Art. 11
 d. Weitere Bestimmungen
 
 1
+
 Bestehende Rechte, die nicht eintragungsfähig jedoch anmerkungsfähig
 sind, sind in der Kolonne «Anmerkungen» zu verweisen.
+
 2
+
 Bisher nur einseitig als Recht eingetragene Dienstbarkeiten und
 Grundlasten sind auf dem berechtigten wie auch auf dem angeblich
 belasteten Grundbuchblatt unter der Abteilung «Vormerkungen» vorläufig
@@ -239,23 +299,21 @@ der Abteilung «Dienstbarkeiten und Grundlasten» vorgenommen werden,
 wenn der Eigentümer des belasteten Grundstückes zugestimmt hat oder ein
 rechtskräftiger Entscheid des Gerichts vorliegt. Wird dies nicht innert
 angemessener Frist beigebracht, so ist die Vormerkung zu löschen. 16
+
 3
 
 Für unklar lautende Einträge ist eine unmissverständliche Fassung
 einzutragen, unvollständige Eintragungen sind zu vervollständigen.
+
 4
 
 Vor der Bereinigung begründete Rechtsverhältnisse dinglicher Natur, wie
 Abänderungen gesetzlicher Eigentumsbeschränkungen (Art. 680 Abs. 2
 ZGB), Verpfründungen, Grundlasten usw., sind vom Bereinigungsamt auf
 die Einhaltung der gesetzlichen Formen hin zu kontrollieren. Fehlende
-
-Bereinigungsverordnung
-
-213.51
-
 Rechtsformen sind nachzuholen. Eine Nachverkündung erübrigt sich, wenn
 die Voraussetzungen der Ersitzung (Art. 661 ZGB) erfüllt sind.
+
 5
 
 Wird die fehlende Rechtsform nicht nachgeholt und sind auch die
@@ -280,6 +338,7 @@ und soweit der Bereinigungsbeamte es als notwendig erachtet, durch die
 Verfügungsberechtigten oder ihre Vertreter zu unterzeichnen. Für die
 Löschung bisheriger Rechte und die Eintragung neuer Lasten ist die
 Unterzeichnung unabdingbar.
+
 2
 
 Den von den Beteiligten und dem Bereinigungsbeamten unterschriebenen
@@ -293,7 +352,9 @@ Mitwirkungspflicht
 
 Die Beteiligten sind verpflichtet, auf Einladung hin persönlich oder durch
 einen Vertreter bei der Durchführung dieser Bereinigungen mitzuwirken.
+
 2
+
 Im Weigerungsfalle ist eine dahingehende Verfügung zu erlassen. Sie kann
 mit der Androhung der in Art. 292 Strafgesetzbuch18 vorgesehenen Strafen
 verbunden werden.19
@@ -302,7 +363,22 @@ verbunden werden.19
 Die Bereinigungsämter und die Bereinigungskommissionen können die
 Hilfe der Grundbuchämter und der Grundbuchgeometer in Anspruch
 nehmen.
+
+16
+17
+18
+19
+
+Geändert durch Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+SR 311.0
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 3.)
+
+Bereinigungsverordnung
+
 Art. 1420
+
+213.51
 
 Eröffnung
 
@@ -319,14 +395,18 @@ Einspracheverfahren
 Gegen das Bereinigungsergebnis und die getroffenen Verfügungen kann
 innert 20 Tagen seit der Zustellung beim Bereinigungsamt schriftlich und
 begründet Einsprache erhoben werden.
+
 2
+
 Das Bereinigungsamt behandelt die Einsprache. Kommt eine Einigung
 zustande, ist das Ergebnis im Protokoll festzuhalten und von den Beteiligten
 zu unterschreiben.
+
 3
 
 Kommt keine Einigung zustande, ist die Einsprache der Bereinigungskommission zur Behandlung zu überweisen.
 Art. 16
+
 1
 
 Verfahren vor der Bereinigungskommission22
@@ -339,15 +419,12 @@ Die Bereinigungskommission versucht, eine Verständigung herbeizuführen.
 Den vor der Bereinigungskommission abgeschlossenen und von den
 Beteiligten unterzeichneten Vereinbarungen kommt die Wirkung öffentlicher
 Urkunden zu.24
+
 3
 
 Das Verfahren vor der Bereinigungskommission ist kostenlos.
 
-Bereinigungsverordnung
-
 Art. 17
-
-213.51
 
 Vorläufige Eintragung
 
@@ -364,13 +441,13 @@ Kann vor der Bereinigungskommission zwischen den Beteiligten über
 Bestand, Inhalt, Umfang oder Rang eines Rechtes oder über den
 Gesamtwert einer Grundlast keine gütliche Einigung erzielt werden, so hat
 sie die rechtliche Erledigung herbeizuführen.
+
 2
 
 Hiefür setzt der Präsident der Bereinigungskommission durch
 eingeschriebenen Brief der klägerischen Partei eine Frist von 20 Tagen zur
-Geltendmachung des Anspruchs vor Kantonsgericht unter Androhung der
-Annahme des Rechtsverzichtes für den Fall der Nichtbeachtung. Der
-friedensrichterliche Sühneversuch unterbleibt.
+Geltendmachung des Anspruchs auf dem Zivilprozessweg unter Androhung
+der Annahme des Rechtsverzichtes für den Fall der Nichtbeachtung.25
 Art. 19
 
 b. Parteirollen
@@ -380,7 +457,26 @@ a. dem Grundeigentümer, der den Bestand, Inhalt, Umfang oder Rang
 eines im kantonalen Grundbuch eingetragenen Rechtes bestreitet;
 b. dem Ansprecher, der den Bestand eines bisherigen nicht eingetragenen
 oder von der bisherigen Eintragung abweichenden Rechtes behauptet.
+
+20
+21
+22
+23
+24
+25
+
+Fassung gemäss Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+Geändert durch Nachtrag vom 11. September 1997
+Aufgehoben durch Nachtrag vom 11. September 1997
+Geändert durch Nachtrag vom 11. September 1997
+Geändert durch das Gesetz über die Justizreform (Ziff. III. 9.)
+
+Bereinigungsverordnung
+
 Art. 20
+
+213.51
 
 Mitteilung durch das Gericht
 
@@ -397,7 +493,8 @@ Gegen Verfügungen und andere Amtshandlungen der Bereinigungsämter
 sowie der Grundbuchverwalter im Bereinigungsverfahren kann, sofern nicht
 die Einsprache gemäss Art. 15 dieser Verordnung gegeben ist, innert
 20 Tagen seit Zustellung bzw. Kenntnis schriftlich und begründet
-Beschwerde beim Regierungsrat erhoben werden. 25
+Beschwerde beim Regierungsrat erhoben werden. 26
+
 2
 
 Über die Beschwerdefälle ist durch das Bereinigungsamt ein besonderes
@@ -412,21 +509,18 @@ Bereinigung der Eigentumsverhältnisse
 Wenn die im Grundbuch eingetragenen Eigentumsrechte mit den
 wirklichen Eigentumsverhältnissen nicht übereinstimmen, sind sie
 richtigzustellen.
+
 2
 
 Dazu sind die Beteiligten unter Fristansetzung zu den erforderlichen
 Vorkehren zu verhalten.
+
 3
 
 Nach unbenütztem Fristablauf erfolgt die Anmeldung durch das
 Bereinigungsamt, das sich bei Erbgang zuvor vergewissert, dass keine
 Ausschlagung vorliegt und kein öffentliches Inventar angeordnet wurde.
-
-Bereinigungsverordnung
-
 Art. 23
-
-213.51
 
 Nicht eingetragene Grundstücke
 
@@ -457,6 +551,15 @@ Behandlung aufgehobener Rechte
 Unter der Herrschaft des kantonalen Rechts entstandene dingliche Rechte,
 die gemäss Zivilgesetzbuch nicht mehr begründet werden können, sind im
 Grundbuch anzumerken.
+
+26
+
+Geändert durch Nachtrag vom 11. September 1997
+
+Bereinigungsverordnung
+
+213.51
+
 C. Dienstbarkeiten und Grundlasten
 Art. 27
 
@@ -467,12 +570,13 @@ Wegrechte
 Die Einwohnergemeinden haben dem zuständigen Bereinigungsamt ein
 Verzeichnis der öffentlichen Strassen und Wege (Kantonsstrassen,
 Gemeindestrassen, öffentliche Güterstrassen) sowie jener privaten Strassen
-und Wege, die öffentlich begangen werden, einzureichen.26
+und Wege, die öffentlich begangen werden, einzureichen.27
+
 2
+
 Wege über Privatgrundstücke, die von jedermann benutzt werden dürfen,
 sind als Popularservitut (Gemeindedienstbarkeiten) im Sinne von Art. 781
 des Zivilgesetzbuches einzutragen.
-
 Art. 28
 
 Altrechtliche Servituten
@@ -489,12 +593,7 @@ Pflicht des Grundeigentümers
 Die Grundeigentümer haben auf Aufforderung hin für die Durchführung der
 Pfandbereinigung ein Verzeichnis der Pfandgläubiger zur Verfügung zu
 stellen.
-
-Bereinigungsverordnung
-
 Art. 30
-
-213.51
 
 Herausgabepflicht
 
@@ -508,14 +607,15 @@ Pfandrechte alten Rechts
 
 Die altrechtlichen Grundpfandrechte (Altgülten) sind in solche des neuen
 Rechtes umzuwandeln.
+
 2
 
 Für die Ausstellung der neuen Titel ist kein Pfandvertrag notwendig.
 
 3
-
 Der Nennwert der neuen Titel soll in der Regel mindestens Fr. 1 000.–
 betragen und durch 500 teilbar sein.
+
 Art. 32
 
 Zusammenlegung von Pfandforderungen
@@ -531,11 +631,21 @@ des Zivilgesetzbuches zu verfügen, wenn die Titel mit den bereinigten
 grundbuchlichen Eintragungen nicht mehr übereinstimmen oder wenn dies
 aus Gründen der Klarheit wünschbar ist, insbesondere wenn die
 Zirkulationsfähigkeit eines Titels beeinträchtigt sein könnte.
-Art. 3427
+Art. 3428
+
+27
+28
+
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 7.)
+Aufgehoben durch Nachtrag vom 11. September 1997
+
+Bereinigungsverordnung
 
 Art. 35
 
-Kraftloserklärung durch den Richter 28
+213.51
+
+Kraftloserklärung durch den Richter 29
 
 1
 
@@ -543,17 +653,18 @@ Wird ein eingeforderter Titel nicht eingesandt und kann er sonst nicht
 erhältlich gemacht werden, so wird er auf Veranlassung des
 Bereinigungsamtes auf Kosten des Gläubigers in entsprechender
 Anwendung von Art. 870 des Zivilgesetzbuches kraftlos erklärt.
+
 2
 
 Für nach 1912 errichtete Pfandtitel, deren Gläubiger seit zehn Jahren
 unbekannt ist, veranlasst das Bereinigungsamt die Durchführung des
 Kraftloserklärungsverfahrens nach Art. 871 des Zivilgesetzbuches auf
-Kosten des Schuldners. 29
+Kosten des Schuldners. 30
 3
 
 Zur Kostenersparnis soll das Kraftloserklärungsverfahren für mehrere Titel
 gemeinsam durchgeführt werden.
-Art. 35a30
+Art. 35a31
 
 Kraftloserklärung durch das Bereinigungsamt
 
@@ -564,23 +675,21 @@ während dieser Zeit keine Zinsen gefordert wurden, erlässt das
 Bereinigungsamt einen Aufruf im Amtsblatt an allfällige Gläubiger, sich innert
 einer Frist von drei Monaten zu melden und die Forderung unter Vorweisung
 des Pfandtitels geltend zu machen.
+
 2
 
 Der Aufruf enthält die alte und, sofern abweichend, die neue Bezeichnung
 des Unterpfandes, den letzten registrierten Gläubiger, das Datum der
 Errichtung und der Protokollierung im Gültenprotokoll sowie den
 gegenwärtigen Grundeigentümer.
+
 3
+
 Erfolgt innert der festgesetzten Frist keine Vorweisung der Pfandtitel,
 verfügt das Bereinigungsamt deren Kraftloserklärung. Bei den Einträgen im
 Grundbuch und alten Gültenprotokoll wird auf die Kraftloserklärung
 hingewiesen. Pfandrechte, deren Titel kraftlos erklärt wurden, werden nicht
 ins eidgenössische Grundbuch übertragen.
-
-Bereinigungsverordnung
-
-213.51
-
 E. Abschluss des Bereinigungsverfahrens
 Art. 36
 
@@ -588,7 +697,7 @@ Art. 36
 
 Der Regierungsrat lässt die neu angelegten Hauptbücher und Hilfsregister
 durch einen ausgewiesenen Fachmann überprüfen.
-Art. 3731
+Art. 3732
 
 Öffentliche Auflage
 
@@ -597,13 +706,14 @@ Art. 3731
 Die neu angelegten Grundbücher sind während zwei Monaten auf dem
 Bereinigungsamt öffentlich aufzulegen und die Auflage ist im Amtsblatt
 bekanntzumachen.
+
 2
+
 In der Bekanntmachung ist darauf hinzuweisen, dass noch nicht
 eingetragene dingliche Rechte während der Auflagefrist beim
 Bereinigungsamt noch angemeldet werden können, und dass solche Rechte
 einem Dritten gegenüber in Bestand, Inhalt, Umfang und Rang nur gemäss
 Eintrag im Grundbuch Geltung haben werden.
-
 Art. 38
 
 Einspracheverfahren
@@ -614,10 +724,26 @@ Während der öffentlichen Auflage kann jedermann, der ein Interesse
 glaubhaft macht, Einsprache beim Bereinigungsamt erheben mit der
 Begründung, dass Übertragungen aus dem kantonalen Grundbuch oder
 dem Bereinigungsheft unrichtig oder lückenhaft vorgenommen wurden.
+
+29
+30
+31
+32
+
+Geändert durch Nachtrag vom 11. September 1997
+Geändert durch Nachtrag vom 11. September 1997
+Eingefügt durch Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+
+Bereinigungsverordnung
+
+213.51
+
 2
 
 Für das Einspracheverfahren ist Art. 16 ff. dieser Verordnung sinngemäss
 anwendbar.
+
 3
 
 Eine allfällige richterliche Erledigung von Einsprachen soll
@@ -639,12 +765,13 @@ Abschluss
 des
 Bereinigungsverfahrens sowie der öffentlichen Auflage den Zeitpunkt der
 Inkraftsetzung des eidgenössischen Grundbuches für die betroffenen
-Grundstücke fest.32
+Grundstücke fest.33
+
 2
 
 Es veröffentlicht seinen Beschluss im Amtsblatt und gibt
 Eidgenössischen Justiz- und Polizeidepartement hievon Kenntnis.
-Art. 4033
+Art. 4034
 
 dem
 
@@ -653,24 +780,22 @@ Bereinigungsdossiers
 
 Auf den Tag der Inkraftsetzung des eidgenössischen Grundbuches sind das
 kantonale Grundbuch, das alte Gültenprotokoll und die Bereinigungsdossiers zu schliessen und zu archivieren.
-Art. 4134
+Art. 4135
 
 Folgen der Nichteintragung
 
 1
+
 Nach Ablauf von zwei Jahren seit der Inkraftsetzung des Grundbuches für
 die betroffenen Grundstücke erlöschen alle dinglichen Rechte, die noch
 nicht eingetragen, aber eintragungspflichtig sind, sofern sie nicht während
 dieser Zeit zur Eintragung beim Grundbuch angemeldet werden.
+
 2
 
 Das zuständige Departement hat in seiner Bekanntmachung den Zeitpunkt,
 von dem an diese Verwirkungsfrist zu laufen beginnt, anzugeben und die
 Folgen ihrer Nichtbeachtung anzudrohen.
-
-Bereinigungsverordnung
-
-213.51
 
 III. Anlage des eidgenössischen Grundbuches
 Art. 42
@@ -679,24 +804,50 @@ Grundlagen
 
 Die Anlage des Grundbuches erfolgt nach Massgabe von Art. 942 ff. des
 Zivilgesetzbuches und Art. 38 ff. des Schlusstitels des Zivilgesetzbuches,
-unter Einhaltung der Vorschriften der eidgenössischen Grundbuchverordnung35 sowie der nachfolgenden Vorschriften.
-Art. 4336
+unter Einhaltung der Vorschriften der eidgenössischen Grundbuchverordnung36 sowie der nachfolgenden Vorschriften.
+Art. 4337
 
 Verweisung
 
-Im Grundbuchblatt ist auf die bisherige Nummer des kantonalen
+Im Grundbuchblatt ist auf
 Grundbuches zu verweisen.
 Art. 44
+
+die
+
+bisherige
+
+Nummer des
+
+kantonalen
 
 Eisenbahngrundstücke
 
 1
+
 Die für die Eisenbahngrundstücke, welche unmittelbar dem Bahnbetrieb
 dienen (Betriebsgrundstücke), anzulegenden Hauptbuchblätter sind mit der
 Bezeichnung «Eisenbahngrundstück» zu versehen.
+
 2
 
 Die Kolonne der Grundpfandrechte ist zu sperren.
+
+33
+34
+35
+36
+37
+
+Geändert durch Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+SR 211.432.1
+Fassung gemäss Nachtrag vom 11. September 1997
+
+Bereinigungsverordnung
+
+213.51
 
 IV. Ausführungsbestimmungen über das Miteigentum und
 Stockwerkeigentum
@@ -734,23 +885,21 @@ Das Bereinigungsamt fordert von Amtes wegen oder auf Begehren eines
 Beteiligten die Berechtigten auf, ihre Rechte an Grundstücken gemäss
 Art. 45 Bst. a bis c dieser Verordnung festzulegen und räumt ihnen hiefür
 eine angemessene Frist ein.
+
 2
-3
 
 Das Gesuch um Eintragung ist für alle Anteile gemeinsam zu stellen.
+
+3
 
 Die Berechtigten haben ihren Anteil in Hundertsteln oder Tausendsteln
 entsprechend dem Wert der ihnen gehörenden Räume zu bestimmen. Dem
 Bereinigungsamt ist zudem eine Beschreibung der Räume und ein
 Aufteilungsplan, aus dem die Abgrenzung der einzelnen Stockwerkeinheiten
-
-Bereinigungsverordnung
-
-213.51
-
 und allfälliger Nebenräume ersichtlich ist, einzureichen. Beschreibung und
 Aufteilungsplan sind von den Berechtigten oder ihren Vertretern zu
 unterzeichnen.
+
 4
 
 Das Bereinigungsamt ist berechtigt, falls ihm der eingereichte Plan als
@@ -765,14 +914,19 @@ Zivilgesetzbuches erfüllt sind, insbesondere, ob Wohnungen oder Einheiten
 zu geschäftlichen oder anderen Zwecken in sich abgeschlossen sind und
 einen eigenen Zugang haben (Art. 712 Abs. 1 ZGB).
 Art. 49
+1
 
 Miteigentum
 
-1
 Sind in den Fällen gemäss Art. 45 Bst. b und c dieser Verordnung die
 Voraussetzungen für Stockwerkeigentum (insbesondere die räumliche
 Abgeschlossenheit und der eigene Zugang) nicht erfüllt, so ist das
 Grundstück in gewöhnlichem Miteigentum zu belassen.
+
+Bereinigungsverordnung
+
+213.51
+
 2
 
 Das Bereinigungsamt fordert die Berechtigten auf, eine Nutzungs- und
@@ -784,11 +938,12 @@ Art. 50
 Richterlicher Entscheid
 
 1
+
 Wird die Verpflichtung zur Unterstellung unter das Miteigentum oder unter
 das Stockwerkeigentum bestritten, so setzt das Bereinigungsamt dem
-Einsprecher eine Frist von 20 Tagen, um Klage auf Feststellung seines
-Rechts beim Kantonsgericht einzureichen. Der friedensrichterliche
-Vermittlungsversuch unterbleibt.
+Einsprecher eine Frist von 20 Tagen, um auf dem Zivilprozessweg Klage auf
+Feststellung seines Rechts einzureichen.38
+
 2
 
 Wird keine Klage eingereicht oder die Klage abgewiesen, so besteht unter
@@ -808,27 +963,24 @@ einen Augenschein durch und hört die Parteien an. Es stellt hierauf einen
 Verteilungsplan auf. Die Beschreibung der Räume, eine Planskizze und die
 Angabe der Wertquoten sind Bestandteile des Verteilungsplans. Es kann
 Sachverständige beiziehen.
+
 2
 
 Das Bereinigungsamt stellt jedem Berechtigten mit eingeschriebenem Brief
 den Verteilungsplan zu, mit dem Hinweis, dass innert einer gesetzlichen
-Frist von 20 Tagen Klage beim Kantonsgericht auf Festlegung der
+Frist von 20 Tagen auf dem Zivilprozessweg Klage auf Festlegung der
 Wertquoten erhoben werden kann und dass, falls die Frist unbenützt abläuft,
-der Verteilungsplan rechtskräftig wird. Der friedensrichterliche Vermittlungsversuch unterbleibt.
+der Verteilungsplan rechtskräftig wird.39
+
 3
 
 Der vom Bereinigungsamt erstellte und
 Verteilungsplan gilt als öffentliche Urkunde.
+Art. 52
 
 rechtskräftig
 
 gewordene
-
-Bereinigungsverordnung
-
-Art. 52
-
-213.51
 
 Bereinigung der Grundstückgrenzen
 
@@ -838,10 +990,12 @@ Mit der Eintragung des Stockwerkeigentums ist, soweit notwendig, die
 Bereinigung der Grundstückgrenzen durchzuführen. Die Grundstücke, auf
 denen das jeweilige Gebäude steht, sind zusammenzulegen und bilden
 künftig das Grundstück im Sinne des Art. 712a des Zivilgesetzbuches.
+
 2
 
 Das Bereinigungsamt unterbreitet den Berechtigten eine entsprechende
 Mutation des Grundbuchgeometers.
+
 3
 
 Die Änderung der Grundstückgrenzen bedarf der Zustimmung aller
@@ -851,16 +1005,27 @@ Art. 53
 Richterlicher Entscheid
 
 1
-
 Wird die Notwendigkeit einer Änderung der Grenzen bestritten, so setzt
-das Bereinigungsamt dem Einsprecher eine Frist von 20 Tagen an, um
-Klage auf Festlegung der Grenzen einzureichen. Der friedensrichterliche
-Vermittlungsversuch unterbleibt.
+das Bereinigungsamt dem Einsprecher eine Frist von 20 Tagen an, um auf
+dem Zivilprozessweg Klage auf Festlegung der Grenzen einzureichen.40
 2
 
 Wird keine Klage eingereicht oder wird die Klage abgewiesen, so werden
 die vom Geometer ausgefertigten Mutationsakten rechtskräftig.
+
+38
+39
+40
+
+Geändert durch das Gesetz über die Justizreform (Zill. III. 9.)
+Geändert durch das Gesetz über die Justizreform (Zill. III. 9.)
+Geändert durch das Gesetz über die Justizreform (Zill. III. 9.)
+
+Bereinigungsverordnung
+
 Art. 54
+
+213.51
 
 Grundbuchakten, Vermessung
 
@@ -869,23 +1034,27 @@ Grundbuchakten, Vermessung
 Das Stockwerkeigentum und die Mutationsakten für die Grenzbereinigung
 bilden eine Einheit; sie dürfen nur zusammen im Grundbuch eingetragen
 werden.
+
 2
-Für das weitere gilt die Instruktion für die Vermarkung und Parzellenvermessung37.
+Für das weitere gilt die Instruktion für die Vermarkung und Parzellenvermessung41.
 
 Art. 55
 
 Begründung des Stockwerkeigentums im Grundbuch
 
 1
+
 Jedes Sonderrecht am Stockwerkeigentum ist auf einem Stockwerkplan
 abzugrenzen. Dieser mit einer Beschreibung versehene Plan ist von allen
 Miteigentümern zu unterzeichnen. Er ist gleichzeitig mit dem Begehren um
 Eintragung dem Grundbuchamt vorzulegen.
+
 2
 
 Die in den Art. 33b und Art. 33c der Verordnung betreffend das
-Grundbuch38 vorgesehene Bestätigung wird von dem für Baubewilligungen
+Grundbuch42 vorgesehene Bestätigung wird von dem für Baubewilligungen
 zuständigen Gemeinderat ausgestellt.
+
 3
 
 Für jedes einzelne Stockwerk ist ein Einzelblatt anzulegen.
@@ -902,28 +1071,24 @@ Art. 57
 Gebühr
 
 1
+
 Nach Abschluss des Bereinigungsverfahrens einzelner Grundstücke
 werden beim Grundeigentümer vom zuständigen Bereinigungsamt folgende
-Gebühren zuhanden der Staatskasse erhoben: 39
+Gebühren zuhanden der Staatskasse erhoben: 43
 a. 1 ‰ der Pfandsumme der vor dem 1. Januar 1912 errichteten und im
 Bereinigungsverfahren gelöschten Pfandtitel, mindestens aber Fr. 40.– je
-Grundstück; 40
-
-Bereinigungsverordnung
-
-213.51
-
+Grundstück; 44
 b. ½ ‰ der Grundstückschätzung (Steuerwert), mindestens aber Fr. 40.–
 und höchstens Fr. 1 000.– je Grundstück, das im Sinne dieser
-Verordnung neu bereinigt wurde; 41
+Verordnung neu bereinigt wurde; 45
 c. eine Pauschalgebühr von Fr. 40.– je Grundstück, welches ohne neue
 Bereinigung vom bisherigen kantonalen ins eidgenössische Grundbuch
-übertragen wurde. 42
+übertragen wurde. 46
 2
 
 Für Grundbuchgeschäfte, die sich im Rahmen der Bereinigung ergeben,
 aber nicht unmittelbar mit dieser zusammenhängen, sind die ordentlichen
-Grundbuchgebühren zu entrichten. 43
+Grundbuchgebühren zu entrichten. 47
 
 VI. Schlussbestimmungen
 Art. 58
@@ -934,10 +1099,32 @@ Laufende Geschäfte
 
 Bis zum Inkrafttreten des eidgenössischen Grundbuches wird das bisherige
 kantonale Grundbuch weitergeführt.
+
+41
+42
+43
+44
+45
+46
+47
+
+SR 211.432.23
+SR 211.432.1
+Geändert durch Nachtrag vom 11. September 1997
+Geändert durch Nachtrag vom 25. März 1993
+Geändert durch Nachtrag vom 11. September 1997
+Eingefügt durch Nachtrag vom 11. September 1997
+Eingefügt durch Nachtrag vom 25. März 1993
+
+Bereinigungsverordnung
+
+213.51
+
 2
 
 Daneben sind alle eintretenden Rechtsänderungen, soweit erforderlich, in
 den Bereinigungsheften nachzutragen.
+
 3
 
 Ist eine Liegenschaft bereinigt, ist jeder künftigen Handänderung oder
@@ -957,8 +1144,8 @@ Aufhebung bisherigen Rechts
 Die dieser Verordnung widersprechenden Bestimmungen werden
 aufgehoben, insbesondere:
 a. Art. 20 bis 42 der Verordnung zum kantonalen Einführungsgesetz des
-Schweizerischen Zivilgesetzbuches vom 16. Dezember 191144;
-b. der Regierungsratsbeschluss über den Abschluss des Grundbuchbereinigungsverfahrens vom 13. Oktober 197545.
+Schweizerischen Zivilgesetzbuches vom 16. Dezember 191148;
+b. der Regierungsratsbeschluss über den Abschluss des Grundbuchbereinigungsverfahrens vom 13. Oktober 197549.
 Art. 61
 
 Ausführungsbestimmungen
@@ -969,115 +1156,15 @@ Art. 62
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat46,
-wann diese Verordnung in Kraft tritt.47
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat50,
+wann diese Verordnung in Kraft tritt.51
 
-1
+48
+49
+50
+51
 
-2
-3
-
-LB XIX, 237; geändert durch Nachtrag vom 25. März 1993, in Kraft seit 1. Juli 1993
-(LB XXII, 220), Nachtrag vom 11. September 1997, vom Eidgenössischen Justiz- und
-Polizeidepartement genehmigt am 3. November 1997, in Kraft seit 1. Januar 1998
-(LB XXIV, 387); das Einführungsgesetz zur Änderung des Strafgesetzbuches und des
-Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft
-seit 1. Januar 2007 (ABl 2005, 1249), und das Gesetz über die Bereinigung der
-amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit
-1. August 2007 (ABl 2007, 420)
-SR 210
-SR 210 und AS 1964, 993
-
-Bereinigungsverordnung
-
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-
-GDB 210.1
-GDB 101
-Aufgehoben durch Nachtrag vom 11. September 1997
-Eingefügt durch Nachtrag vom 11. September 1997
-Eingefügt durch Nachtrag vom 11. September 1997
-SR 210
-Fassung gemäss Nachtrag vom 11. September 1997
-Aufgehoben durch Nachtrag vom 11. September 1997
-Aufgehoben durch Nachtrag vom 11. September 1997
-Aufgehoben durch Nachtrag vom 11. September 1997
-Geändert durch Nachtrag vom 11. September 1997
-Geändert durch Nachtrag vom 11. September 1997
-Geändert durch Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-SR 311.0
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 3.)
-Fassung gemäss Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Geändert durch Nachtrag vom 11. September 1997
-Aufgehoben durch Nachtrag vom 11. September 1997
-Geändert durch Nachtrag vom 11. September 1997
-Geändert durch Nachtrag vom 11. September 1997
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 7.)
-Aufgehoben durch Nachtrag vom 11. September 1997
-Geändert durch Nachtrag vom 11. September 1997
-Geändert durch Nachtrag vom 11. September 1997
-Eingefügt durch Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Geändert durch Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-SR 211.432.1
-Fassung gemäss Nachtrag vom 11. September 1997
-SR 211.432.23
-SR 211.432.1
-Geändert durch Nachtrag vom 11. September 1997
-Geändert durch Nachtrag vom 25. März 1993
-Geändert durch Nachtrag vom 11. September 1997
-Eingefügt durch Nachtrag vom 11. September 1997
-Eingefügt durch Nachtrag vom 25. März 1993
 LB V, 85
 LB XV, 218
 Vom Bundesrat genehmigt am 8. November 1985
 Vom Regierungsrat auf 1. Juli 1986 in Kraft gesetzt
-
-213.51
