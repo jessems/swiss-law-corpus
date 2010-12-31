@@ -1,256 +1,355 @@
 ---
 jurisdiction: "JU"
 number: "742.21"
-title: "Loi sur les entreprises de transport concessionnaires"
+title: "Loi sur les transports publics"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/46990/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46993/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8832"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-742.21
+Loi sur les transports publics
 
-Loi
-sur les entreprises de transport concessionnaires1)
-du 26 octobre 1978
+du 20 octobre 2010
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu la législation
-concessionnaires,
+Le Parlement de la République et Canton du Jura,
 
-fédérale
+vu l'article 49 de la Constitution cantonale[^1],
 
-sur
+vu articles 49 à 54 de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)[^2],
 
-les
-
-entreprises
-
-de
-
-transport
-
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale,
 arrête :
 
-CHAPITRE PREMIER : Dispositions générales
-Principe et
-champ
-d'application
+# CHAPITRE PREMIER : Généralités
 
-Article premier 1 Le canton encourage les entreprises de transport
-bénéficiant d'une autorisation cantonale ou d'une concession fédérale et
-leur fournit une aide dans les limites de son plan d'ensemble et selon la
-présente loi.
-2
+###### Article premier Buts
 
-L'aide est déterminée d'après des considérations d'économie publique
-et de gestion des entreprises, ainsi que d'après les exigences de la
-planification des transports et du plan d'aménagement régional.
-3
+<sup>1</sup> La présente loi a pour but de garantir des prestations de transports publics suffisantes compte tenu du développement souhaité du canton et des ressources des collectivités publiques.
 
-L'entreprise prendra toutes les mesures utiles en vue de sa gestion
-rationnelle et économique et de l'augmentation des produits. Elle peut
-être astreinte à participer à des communautés d'exploitation, d'ateliers ou
-à des communautés analogues, à fusionner avec d'autres entreprises ou
-à préparer un changement de son mode de transport.
-Prestations du
-canton
+<sup>2</sup> Elle vise principalement à :
 
-Art. 2 1 L'encouragement et l'aide du canton se font en collaboration
-avec la Confédération lorsque la législation fédérale prévoit cette
-possibilité.
-2
+- a) favoriser le transfert progressif des transports individuels motorisés vers les transports publics;
+- b) améliorer l'accessibilité interne et externe du canton;
+- c) harmoniser la politique suivie dans le domaine des transports publics avec les principes directeurs et les objectifs d’aménagement du territoire du plan directeur cantonal;
+- d) stimuler l’utilisation des transports publics par une offre de prestations optimale et par des infrastructures adaptées;
+- e) valoriser l'attractivité économique et touristique du canton.
 
-Lorsqu'une entreprise ne dessert pas seulement le territoire du canton,
-ce dernier fournit une aide à condition que les autres cantons desservis
-par l'entreprise y participent proportionnellement.
+<sup>3</sup> Elle fixe les conditions et les modalités de la participation financière du canton et des communes en faveur des transports publics.
 
-1
+<sup>4</sup> Elle sert à l'application de la législation fédérale sur les chemins de fer et les transports publics.
 
-742.21
+###### Art. 2 Champ d'application
 
-Prestations des
-communes
+La présente loi s'applique aux transports publics d'importance cantonale et locale exploités par des entreprises ou organismes concessionnés.
 
-Art. 3 1 Lorsqu'en application du chapitre II de la présente loi, les
-installations servant au trafic doivent, pour des raisons locales, être
-spécialement construites ou améliorées dans une commune, cette
-dernière doit fournir une contribution appropriée, en particulier aux frais
-de construction de bâtiments ou de travaux destinés à accroître la
-sécurité aux passages à niveau.
-2
+###### Art. 3 Définitions
 
-Les prestations spéciales du canton au titre du chapitre III de la
-présente loi peuvent être allouées si les communes de la région
-desservie par l'entreprise de transport ont versé ou se sont engagées à
-verser des contributions appropriées.
-3
+<sup>1</sup> Sont d’importance cantonale les transports publics :
 
-Les éléments ci-après sont notamment pris en considération pour
-déterminer les prestations des communes :
-a) l'intérêt du trafic en fonction du nombre d'habitants,
-b) la capacité contributive et la charge fiscale de la commune.
-4
+- a) du trafic régional voyageurs au sens de la législation fédérale;
+- b) à caractère transfrontalier;
+- c) reliant différentes localités;
+- d) desservant les établissements de soins et de formation d’importance cantonale;
+- e) desservant les zones d'activités d'intérêt cantonal au sens du plan directeur cantonal, intercommunales ainsi que communales comptant au moins 2 000 emplois.
 
-Lorsque plusieurs communes sont intéressées, le Département de
-l'Economie publique établit, sur la base de pourparlers menés avec ces
-dernières, une clé de répartition des prestations incombant à chaque
-commune. Cette clé de répartition est soumise à l'approbation du
-Gouvernement.
-Forme de l'aide
+<sup>2</sup> Toutes les autres lignes sont d’importance locale, à l’exclusion de celles relevant du trafic national et du trafic d’excursion.
 
-Art. 4 L'aide est accordée sous forme de prêts avec ou sans garantie
-hypothécaire, de subventions conditionnellement remboursables,
-d'apports à fonds perdu, ainsi que de participation au capital contre
-remise d'actions ou de parts sociales. Des avances peuvent être faites
-sur ces prestations.
+<sup>3</sup> Le trafic d'excursion comprend les offres qui n’ont pas une fonction de desserte pour les localités (art. 4, al. 3, de l'ordonnance fédérale sur les indemnités, OIPAF[^3]).
 
-Convention
+###### Art. 4 Transport régulier de voyageurs
 
-Art. 5 En vertu de la législation fédérale et de la présente loi, les
-prestations prévues dans cette dernière sont fixées dans des
-conventions passées entre les parties intéressées. Le Gouvernement
-conclut ces conventions au nom du canton.
+<sup>1</sup> La présente loi ne s’applique pas au transport régulier de voyageurs effectué à titre professionnel selon l’article 6, alinéa 2, de l’ordonnance fédérale sur les concessions pour le transport des voyageurs (OCTV)[^4].
 
-Subventions de
-l’Etat
+<sup>2</sup> Le Gouvernement établit les prescriptions complémentaires relatives à la procédure d’autorisation (art. 36 OCTV).
 
-Art. 6
-Sous réserve des droits constitutionnels du peuple, les
-subventions de l'Etat sont allouées par le Gouvernement et le Parlement
-aux entreprises qui demandent une aide.
+# CHAPITRE II : Planification des transports publics
 
-Fusion et rachat
+###### Art. 5 Conception directrice
 
-Art. 7 Les conventions concernant la fusion ou le rachat d'entreprises de
-transport concessionnaires auxquelles le canton est intéressé seront
-soumises au Parlement pour ratification.
+<sup>1</sup> La conception directrice des transports publics établit, conformément au plan directeur cantonal de l'aménagement du territoire, les principes fondamentaux de la politique cantonale en matière de transports publics en vue d'atteindre les buts poursuivis par la présente loi.
 
-Représentants
-de l’Etat
+<sup>2</sup> Les mesures proposées tiennent notamment compte :
 
-Art. 8 1 Le Gouvernement peut déléguer un à cinq représentants de
-l'Etat dans les organes administratifs des entreprises organisées selon le
-droit privé et auxquelles le canton accorde une aide.
+- a) des conceptions et plans sectoriels de la Confédération;
+- b) du plan directeur cantonal et des projets d'agglomération;
+- c) des plans d'aménagement local;
+- d) des objectifs et programme de développement économique cantonaux et fédéraux;
+- e) des objectifs généraux du développement durable.
 
-2
+<sup>3</sup> La conception directrice est intégrée au plan directeur cantonal.
 
-742.21
+###### Art. 6 Coordination
 
-2
+Les autorités cantonales coordonnent leurs mesures en matière de transports publics avec celles de la Confédération, des cantons voisins, des communes ou groupements de communes et des régions frontalières.
 
-La participation du canton dans l'administration d'entreprises
-communales sera réglée dans la convention prévue à l'article 5 cidessus.
-CHAPITRE II : Encouragement et aide
-SECTION 1 : En vertu de la législation fédérale sur les chemins de
-fer
-Art. 9 Le canton alloue des subventions :
-a) en faveur d'améliorations techniques;
-b) en faveur de l'adaptation ou de la suppression de passages à niveau
-sur les routes publiques, ainsi que d'autres mesures propres à
-accroître la sécurité du trafic sur la voie ferrée et sur la route;
-c) en faveur de l'adoption d'un autre mode de transport;
-d) en faveur de la couverture de déficits d'exploitation.
-SECTION 2 : En vertu de la législation fédérale sur le trafic postal
-Art. 10 Le canton alloue des subventions pour la couverture des déficits
-d'exploitation d'entreprises publiques de transport automobile qui sont
-concessionnaires et exploitées selon un horaire.
-SECTION 3 : En vertu de la législation fédérale sur la navigation
-aérienne
-Art. 11 Le canton peut allouer des subventions à des entreprises
-exploitant des aéroports ou des aérodromes en vue de la construction et
-de l'aménagement de telles installations.
-CHAPITRE III : Prestations spéciales du canton
-Principe
+# CHAPITRE III : Autorités compétentes
 
-Art. 12 Le canton peut allouer des subventions à teneur des dispositions
-du présent chapitre aux entreprises de transport qui ne bénéficient pas
-de l'aide fédérale, lorsqu'elles sont indispensables à une région ou d'une
-importance manifeste pour elle.
+###### Art. 7 Parlement
 
-Entreprises de
-transport dans
-des régions
-urbaines
+Le Parlement approuve la conception directrice des transports publics.
 
-Art. 13 Des subventions peuvent être allouées à des entreprises de
-transport dans des régions urbaines :
-a) lorsque celles-ci sont indispensables à la ville et à la région qu'elles
-desservent;
+###### Art. 8 Gouvernement
 
-3
+<sup>1</sup> Le Gouvernement exerce la haute surveillance en matière de transports publics pour les tâches que le droit fédéral attribue aux cantons.
 
-742.21
-b) lorsqu'elles sont tenues, en vertu de leur concession ou des
-règlements en vigueur sur les transports, de
-transporter
-durant
-toute l'année des personnes et les objets facilement portables dont
-celles-ci sont accompagnées.
-Navigation
-aérienne
+<sup>2</sup> Il dispose notamment des attributions suivantes :
 
-Art. 14 1 Le canton peut accorder des subventions pour la construction
-et l'exploitation d'aéroports ou d'aérodromes servant au trafic régulier,
-ainsi que pour l'exploitation de lignes aériennes desservies
-régulièrement.
-2
+- a) il élabore à l'intention du Parlement la conception directrice des transports publics et la met à jour régulièrement;
+- b) il désigne les lignes de transports publics d'importance cantonale et locale;
+- c) il conclut les conventions de prestations avec la Confédération et les entreprises de transport pour les lignes d'importance cantonale;
+- d) il conclut, sous réserve des compétences du Parlement, les autres conventions en matière de transports publics et de communautés tarifaires avec les autorités étrangères, les autres cantons, les communes, les entreprises de transports, les gestionnaires d'infrastructures de transports et les organismes privés;
+- e) il nomme les membres de la commission technique des transports, de la conférence des transports ainsi que les représentants du Canton dans les organes des entreprises de transports.
 
-Des subventions peuvent être accordées à la condition que le trafic ait
-une importance manifeste pour une région économique du canton d'une
-certaine étendue.
-Art. 15 Des subventions au sens des articles 11 à 13 peuvent être
-allouées :
-a) pour la constitution ou le développement de nouvelles entreprises de
-transport, ainsi que de leurs installations et de leur parc de véhicules;
-b) pour l'adoption d'un autre mode de transport;
-c) pour la couverture de déficits d'exploitation.
-CHAPITRE IV : Dispositions finales
-Litiges
+###### Art. 9 Département de l'Environnement et de l'Equipement
 
-Art. 16 1 Lorsque des autorités ou une instance judiciaire de la
-Confédération ne sont pas compétentes en vertu de la législation
-fédérale, le Gouvernement statue sur les litiges entre les parties
-découlant de l'application de la présente loi qui sont jugés conformément
-aux dispositions du Code de procédure administrative2).
-2
+Le Département de l’Environnement et de l’Equipement (dénommé ci-après : "Le Département") :
 
-Demeure réservée la compétence des autorités et des tribunaux en
-vertu de la législation cantonale sur la procédure et la juridiction
-administrative, sur la construction et l'entretien des routes, sur la
-réglementation des constructions, ainsi que sur l'expropriation.
-Exécution
+- a) donne le préavis du canton, après avoir requis l’avis des organes cantonaux intéressés, concernant :
+-  les demandes de concessions relevant de l’autorité fédérale;
+-  les projets de construction des entreprises de transports, dont l’approbation est de la compétence fédérale;
+-  l’établissement des horaires;
+- b) autorise, sous l’angle de la technique, la construction et l’exploitation des installations de remontées mécaniques soumises à la compétence du Canton;
+- c) préavise, dans le cadre des procédures prévues par la législation sur l’aménagement du territoire et après avoir consulté, le cas échéant, la conférence des transports, la planification ou la réalisation d’installations générant un trafic important;
+- d) exerce toutes les attributions en matière de transports qui ne sont pas conférées à une autre autorité.
 
-Art. 17
-Le Gouvernement édicte les dispositions d'exécution
-nécessaires.
+###### Art. 10 Communes
 
-4
+Les communes :
 
-742.21
+- a) sont compétentes pour la commande des lignes d'importance locale (art. 15, al. 3);
+- b) participent à la planification des transports publics sur le territoire cantonal au travers de la conférence des transports (art. 12).
 
-Entrée en
-vigueur
+###### Art. 11 Commission technique des transports
 
-Art. 18 Le Gouvernement fixe la date de l'entrée en vigueur3) de la
-présente loi.
-Delémont, le 26 octobre 1978
+<sup>1</sup> Il est institué une commission technique des transports. Cette commission est un organe consultatif et elle est constituée par le Gouvernement.
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+<sup>2</sup> La commission technique est composée de membres représentant, entre autres, les milieux des transports publics, les usagers ainsi que les autorités organisatrices de transports publics urbains.
 
-1)
-2)
-3)
+<sup>3</sup> Elle donne son avis sur :
 
-Loi du 4 mai 1969 sur les entreprises de transport concessionnaires (RSB 762.4)
-RSJU 175.1
-er
-1 janvier 1979
+- a) la conception directrice des transports publics;
+- b) la création, la modification ou la suppression de lignes de transports publics;
+- c) les propositions d’horaires.
 
-5
+<sup>4</sup> Le Gouvernement en règle l'organisation par voie d'ordonnance.
+
+###### Art. 12 Conférence des transports
+
+<sup>1</sup> Il est institué une conférence des transports. Les communes y sont représentées majoritairement. Le président de la commission technique des transports en fait partie d'office.
+
+<sup>2</sup> Le Gouvernement en règle l'organisation par voie d'ordonnance.
+
+<sup>3</sup> La conférence des transports participe activement à la planification des prestations des transports publics sur la base de sa connaissance des besoins des différents types d'usagers et de leurs motifs de déplacement.
+
+<sup>4</sup> Elle est consultée sur les questions liées à l'offre de transports publics.
+
+# CHAPITRE IV : Procédure de commande de l'offre de transports publics
+
+###### Art. 13 Offre de transports publics
+
+<sup>1</sup> Le Gouvernement définit l’offre de transports publics pour les lignes d’importance cantonale.
+
+<sup>2</sup> L’offre de transports publics pour les lignes d’importance locale est définie par les communes concernées en accord avec le Département.
+
+<sup>3</sup> Des communes, des particuliers ou d’autres organisations peuvent convenir de prestations supplémentaires avec les entreprises de transport à condition que les dépenses supplémentaires non couvertes soient prises en charge par les requérants. Les conventions conclues à cet effet sont transmises pour information au Département.
+
+###### Art. 14 Conventions de prestations a) Notion
+
+<sup>1</sup> Les commanditaires concluent avec les entreprises des conventions de prestations.
+
+<sup>2</sup> Les conventions de prestations déterminent le contenu de l’offre au sens de la législation fédérale et fixent l’indemnité à payer.
+
+###### Art. 15 b) Procédure de commande
+
+<sup>1</sup> L'offre des prestations du trafic régional, la procédure de commande, ainsi que la procédure d'établissement de l'horaire, sont régies par la législation fédérale. Celle-ci s'applique par analogie aux lignes d'importance locale.
+
+<sup>2</sup> Les prestations sur les lignes d'importance cantonale sont commandées par le Gouvernement.
+
+<sup>3</sup> Les prestations sur les lignes d’importance locale sont commandées par les communes concernées.
+
+# CHAPITRE V : Mesures d'encouragement
+
+###### Art. 16 Liaisons internationales
+
+L’Etat veille au maintien et au développement des liaisons internationales.
+
+###### Art. 17 Autres transports
+
+Le canton peut allouer des aides financières pour d'autres transports, par exemple pour le trafic nocturne ou d'excursion, pour autant qu'ils revêtent une certaine importance pour le Canton ou l'un de ses districts.
+
+###### Art. 18 Infrastructures et investissements
+
+<sup>1</sup> Les pouvoirs publics favorisent la création et l'amélioration des infrastructures destinées aux transports publics.
+
+<sup>2</sup> Sur les lignes du trafic régional, l'Etat peut contribuer aux investissements en faveur des infrastructures de transport publics.
+
+<sup>3</sup> Les pouvoirs publics peuvent notamment favoriser :
+
+- a) la création et l'aménagement d'interfaces d'échange tant pour les voyageurs que pour les marchandises;
+- b) l’aménagement de voies réservées aux transports publics;
+- c) la création de places de stationnement pour les usagers des transports publics;
+- d) les investissements au titre de l'amélioration technique ou d'adoption d'un autre mode de transport.
+
+###### Art. 19 Communauté tarifaire
+
+<sup>1</sup> La communauté tarifaire a pour but de favoriser l’usage des transports publics et de simplifier leur utilisation en offrant un titre de transport unique pour un déplacement empruntant plusieurs lignes ou de permettre d’utiliser les différentes lignes concernées, lorsqu'il existe plusieurs parcours possibles pour un même déplacement.
+
+<sup>2</sup> Le Parlement arrête les dispositions instituant la communauté tarifaire.
+
+###### Art. 20 Etudes, campagnes d'information
+
+<sup>1</sup> L’Etat peut apporter son soutien à des études de tiers en matière de transports publics.
+
+<sup>2</sup> Il peut mener, soutenir ou coordonner des campagnes d’information publique visant à promouvoir les transports publics dans la mesure où elles dépassent le cadre des attributions des entreprises.
+
+# CHAPITRE VI : Financement
+
+## SECTION 1 : Financement de l'exploitation et des investissements
+
+###### Art. 21 Exploitation a) Notion
+
+Sont considérées comme dépenses d’exploitation :
+
+- a) les coûts non couverts planifiés;
+- b) les prestations commandées.
+
+###### Art. 22 b) Indemnités financières
+
+Les commanditaires versent aux entreprises prestataires les indemnités convenues dans les conventions de prestations.
+
+###### Art. 23 c) Conditions d'octroi
+
+<sup>1</sup> Les indemnités ne sont octroyées aux entreprises que si celles-ci fournissent des prestations conformément à l’offre conventionnée.
+
+<sup>2</sup> Les entreprises bénéficiaires d'indemnités financières doivent adopter toutes les mesures nécessaires afin d’assurer un service de transports attractif pour les usagers, géré de manière efficace et respectueux de l’environnement. Elles sont en outre tenues de fournir en tout temps les renseignements requis par l’autorité compétente.
+
+<sup>3</sup> Elles établissent une comptabilité séparée, conformément à la législation fédérale.
+
+<sup>4</sup> Elles s'engagent à respecter la convention collective de la branche, à défaut les conditions de travail en usage dans la région, ainsi que la législation sur l'égalité entre femmes et hommes.
+
+###### Art. 24 d) Collaboration
+
+Dans le respect de l’offre convenue, les entreprises bénéficiaires d'indemnités peuvent être tenues de collaborer entre elles ou de s’associer afin de permettre la réalisation des objectifs fixés dans la présente loi, en particulier en ce qui concerne la participation à une communauté tarifaire ainsi qu'à des actions de promotion des transports publics.
+
+###### Art. 25 Investissement a) Notion
+
+Sont notamment considérées comme dépenses d'investissement celles relatives :
+
+- a) à la réalisation d’infrastructures et d’équipement destinés à augmenter la rentabilité, la sécurité ainsi que les performances du réseau de chemin de fer régional et transfrontalier;
+- b) aux mesures destinées à améliorer la sécurité des usagers et l’accès aux transports publics, en particulier pour les personnes à mobilité réduite;
+- c) à l’acquisition de matériel roulant.
+
+###### Art. 26 b) Subventions
+
+<sup>1</sup> Les subventions d’investissement consistent pour l’essentiel à :
+
+- a) accorder des prestations pécuniaires avec ou sans la participation de la Confédération;
+- b) accorder ou cautionner des prêts avec ou sans intérêt.
+
+<sup>2</sup> Lorsque le Canton contribue seul aux investissements, les dispositions de la législation fédérale en matière de subventions d'investissement sont applicables par analogie, à défaut d'autres dispositions de droit cantonal applicables subsidiairement.
+
+###### Art. 27 c) Remboursement
+
+Le Canton et les communes peuvent exiger le remboursement total ou partiel de leurs subventions d’investissement, notamment :
+
+- a) si les conditions auxquelles l'octroi de la contribution était subordonné n’ont pas été remplies ou l’ont été insuffisamment, notamment si le montant n’a pas été utilisé conformément à la destination prévue;
+- b) si les installations ou les véhicules, dont l’acquisition a été financée au moyen de la contribution, ont été aliénés ou si, d’une autre façon, le droit d’en disposer librement a été cédé à des tiers;
+- c) si le bénéficiaire de la contribution entre en liquidation, s’il est mis en liquidation forcée ou si sa concession est annulée;
+- d) si le bénéficiaire de la contribution a induit en erreur les autorités, par des informations inexactes ou par la dissimulation de faits.
+
+###### Art. 28 Redevance poids lourds
+
+La part cantonale aux recettes provenant de la redevance poids lourds liée aux prestations (RPLP) est utilisée en priorité en faveur des transports publics.
+
+## SECTION 2 : Répartition des coûts
+
+###### Art. 29 Lignes d'importance cantonale a) Principe
+
+<sup>1</sup> Le Canton et les communes contribuent au financement de l’offre de transports publics pour ce qui concerne les lignes d’importance cantonale et selon l'offre définie à l'article 13, alinéa 1.
+
+<sup>2</sup> Les prestations définies à l'article 13, alinéa 3, n'entrent pas dans la répartition. Le Canton peut toutefois y contribuer au titre de l'article 17.
+
+###### Art. 30 b) Participation des communes
+
+<sup>1</sup> Après déduction des contributions fédérales, cantonales, hormis celles découlant de l'application de la présente loi, et de tiers, la participation des communes est fixée à 30 % pour les coûts non couverts planifiés. Le solde est supporté par le Canton.
+
+<sup>2</sup> Sous réserve de la situation décrite à l'alinéa 3, si la participation totale du Canton aux coûts non couverts planifiés est inférieure à celle de l'année qui a précédé l'entrée en vigueur de la présente loi, la différence est déduite du montant mis à répartition entre les communes.
+
+<sup>3</sup> Si la participation globale du Canton et des communes aux coûts non couverts planifiés est inférieure à celle de l'année qui précède l'entrée en vigueur de la loi, les participations cantonales et communales sont réduites proportionnellement.
+
+<sup>4</sup> Pour le trafic régional, la participation des communes tient compte de l'évolution des taux de participation cantonale définis par la Confédération.
+
+<sup>5</sup> La participation des communes pour les subventions d'investissement (art. 25) et le financement des infrastructures routières en faveur de lignes d'importance cantonale sur les routes communales (art. 18) est établie en fonction des avantages qui en résultent pour elles, notamment l’amélioration de l’accès et de la sécurité ou la réduction des nuisances.
+
+###### Art. 31 c) Répartition entre les communes
+
+<sup>1</sup> La répartition entre les communes de leur participation selon l’article 30, alinéas 1 et 2, est fixée à raison de :
+
+- a) 20 % en proportion du nombre d'habitants;
+- b) 80 % en fonction du nombre d’habitants et de la qualité de la desserte.
+
+<sup>2</sup> Les communes non desservies par les transports publics ne participent pas à la répartition selon la lettre b.
+
+<sup>3</sup> Le Gouvernement règle les modalités de détail.
+
+###### Art. 32 Lignes d'importance locale
+
+<sup>1</sup> Les dépenses relatives aux lignes d’importance locale sont à la charge des communes concernées.
+
+<sup>2</sup> Le canton octroie aux communes une subvention sur la base des comptes prévisionnels correspondant à l'offre définie selon l'article 13, alinéa 2.
+
+<sup>3</sup> Cette subvention se monte à 30 % des dépenses d'exploitation (art. 21).
+
+###### Art. 33 Nouvelles lignes et nouvelles prestations
+
+<sup>1</sup> Les nouvelles lignes de transport public d’importance cantonale ou locale et les prestations supplémentaires sur des lignes existantes font l'objet d'une évaluation après 3 ans.
+
+<sup>2</sup> Si elles correspondent aux besoins, l'allocation des indemnités se poursuit conformément aux dispositions de la présente loi, sous réserve des dispositions applicables en cas de participation de la Confédération.
+
+# CHAPITRE VII : Dispositions finales
+
+###### Art. 34 Expropriation
+
+<sup>1</sup> Sont reconnus d’utilité publique les constructions, ouvrages ou installations nécessaires à la réalisation et à l’exploitation des entreprises, ainsi qu’à l’accès des usagers aux infrastructures servant aux transports publics.
+
+<sup>2</sup> Les terrains ou droits qui doivent être acquis à cette fin peuvent l’être par voie d’expropriation.
+
+<sup>3</sup> Sous réserve des cas régis par la législation fédérale, la loi sur l’expropriation[^5] est applicable.
+
+###### Art. 35 Voies de droit
+
+Toutes les décisions prises en vertu de la présente loi sont susceptibles d'opposition et de recours conformément au Code de procédure administrative[^6].
+
+###### Art. 36 Dispositions d'exécution
+
+Le Gouvernement édicte les dispositions nécessaires à l’application de la présente loi.
+
+###### Art. 37 Bilan d'évaluation
+
+<sup>1</sup> Cinq ans après l'entrée en vigueur de la présente loi, le Gouvernement procède à une évaluation de ses effets.
+
+<sup>2</sup> Dans l’année qui suit, il fait part de ses conclusions au Parlement et propose, le cas échéant, les adaptations nécessaires.
+
+###### Art. 38 Abrogation
+
+La loi du 26 octobre 1978 sur les entreprises de transport concessionnaires est abrogée.
+
+###### Art. 39 Clause référendaire
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 40 Entrée en vigueur
+
+La présente loi entre en vigueur le 1er janvier 2011.
+
+Delémont, le 20 octobre 2010
+
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Michel Juillard Le secrétaire : Jean-Baptiste Maître
+
+[^1]: RSJU 101
+[^2]: RS 742.101
+[^3]: Cette ordonnance a été remplacée par l'ordonnance du 11 novembre 2009 sur l'indemnisation du trafic régional de voyageurs (OITRV) (RS 745.16)
+[^4]: Cette ordonnance a été remplacée par l'ordonnance du 4 novembre 2009 sur le transport des voyageurs (OTV) (RS 745.11)
+[^5]: RSJU 711
+[^6]: RSJU 175.1
