@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordonnance du 13 novembre 1962 sur les règles de la circulation routière (OCR)"
 short: "OCR"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20100401-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les règles de la circulation routière
 741.11
 
 (OCR)1
-du 13 novembre 1962 (Etat le 1er avril 2010)
+du 13 novembre 1962 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 55, al. 6bis et 7, let. a, 57 et 106, al. 1, de la loi fédérale
@@ -4256,17 +4256,19 @@ Chapitre 1 Interdiction de circuler le dimanche et de nuit*
 
 …309
 
-Art. 91
+Art. 91310
 
 Principe
 
 1 L’interdiction de circuler le dimanche s’applique à tous les dimanches et aux jours
 
-fériés suivants: Nouvel An, Vendredi saint, lundi de Pâques, Ascension, lundi de
+fériés suivants: Nouvel An, Vendredi Saint, lundi de Pâques, Ascension, lundi de
 Pentecôte, 1er août, Noël et le 26 décembre lorsque Noël ne tombe pas un lundi ou un
-vendredi. Si dans un canton ou dans une partie du canton un de ces jours n’est pas
-férié, l’interdiction de circuler le dimanche ne s’y applique pas.310
-2 Il est interdit de circuler de nuit entre 22 heures et 5 heures.311
+vendredi. Si, dans un canton ou dans une partie d’un canton, un de ces jours n’est pas
+férié, l’interdiction de circuler le dimanche ne s’y applique pas.
+2 Il est interdit de circuler de nuit entre 22 heures et 5 heures.
+3 Sont soumis à l’interdiction de circuler le dimanche et de nuit:
+
 306
 307
 308
@@ -4276,10 +4278,8 @@ RS 741.31
 Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006
 (RO 2005 4487).
 309 Note abrogée par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-310 Nouvelle teneur selon l’art. 4 de l’O du 30 mai 1994 sur la fête nationale, en vigueur
-depuis le 1er juillet 1994 (RO 1994 1340).
-311 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
+310 Nouvelle teneur selon le ch. I de l'O du 1er oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4569).
 
 60
 
@@ -4287,18 +4287,29 @@ Règles de circulation – O
 
 741.11
 
-3 Sont soumis à l’interdiction de circuler le dimanche et de nuit:
+a.
 
-a.312 les voitures automobiles lourdes (art. 10, al. 2, OETV313);
+les voitures automobiles lourdes (art. 10, al. 2, OETV311);
+
 b.
 
 les tracteurs industriels et les voitures automobiles de travail;
 
-c.314 les véhicules articulés lorsque le poids autorisé de l’ensemble (art. 7, al. 6,
+c.
+
+les véhicules articulés lorsque le poids autorisé de l’ensemble (art. 7, al. 6,
 OETV) est supérieur à 5 t;
-d.315 les véhicules qui tirent une remorque dont le poids total autorisé (art. 7, al. 4,
-OETV) est supérieur à 3,5 t.316
-4 Ne tombent pas sous l’interdiction de circuler le dimanche et de nuit:
+
+d.
+
+les véhicules qui tirent une remorque dont le poids total autorisé (art. 7, al. 4,
+OETV) est supérieur à 3,5 t.
+
+Art. 91a312
+
+Exceptions
+
+1 Ne tombent pas sous l’interdiction de circuler le dimanche et de nuit:
 
 a.
 
@@ -4310,53 +4321,59 @@ les véhicules agricoles;
 
 c.
 
-les véhicules qui tirent une remorque articulée dont la carrosserie sert
-d’habitation;
+les véhicules qui tirent une semi-remorque dont la carrosserie sert d’habitation;
 
-d.317 les courses effectuées par les véhicules du service du feu, de la protection
+d.
+
+les courses effectuées par les véhicules du service du feu, de la protection
 civile, du service de santé, de la police et de l’armée, et celles visant à porter
 secours en cas de catastrophe;
-e.318 les tracteurs industriels, les chariots à moteur et les chariots de travail, ainsi
+
+e.
+
+les tracteurs industriels, les chariots à moteur et les chariots de travail, ainsi
 que leurs remorques, lorsque ces véhicules sont utilisés exclusivement pour
-des courses agricoles durant les heures d’interdiction de circuler (art. 86 ss);
-f.319 les courses que La Poste Suisse effectue en vue d’assurer un service universel, conformément à son mandat (art. 2 de la loi du 30 avril 1997 sur la poste,
-LPO320); lors des courses de ce genre, il est possible de remplir un quart du
-volume de chargement par des marchandises à transporter relevant des services libres (art. 9 LPO). 321
-5 De
+des courses agricoles durant les heures d’interdiction de circuler (art. 86 à
+90);
 
-plus, sont admises les courses effectuées pour porter assistance en cas
-d’accident, de panne de véhicule ou d’incident d’exploitation, notamment dans les
-entreprises de transports publics et dans le trafic aérien, et les courses d’intervention
-du service hivernal.322
+f.
 
+les courses que La Poste Suisse effectue en vue d’assurer un service universel, conformément à son mandat (art. 2 de la loi du 30 avril 1997 sur la poste,
+LPO313);
+
+g.
+
+le transport des denrées alimentaires (art. 3 de la loi du 9 oct. 1992 sur les
+denrées alimentaires, LDAl314) non surgelées, ni chauffées à ultra-haute
+température, ni stérilisées, et dont la période de consommation est limitée à
+30 jours au maximum;
+
+h.
+
+le transport des animaux d’abattage et des chevaux de sport;
+
+i.
+
+le transport des fleurs coupées;
+
+j.
+
+le transport des quotidiens comprenant une partie rédactionnelle et les courses occasionnées par des reportages télévisés d’actualité.
+
+2 Ne tombent pas non plus sous l’interdiction de circuler le dimanche et de nuit les
+
+courses effectuées pour porter assistance en cas d’accident, de panne de véhicule ou
+d’incident d’exploitation, notamment dans les entreprises de transports publics et
+dans le trafic aérien, et les courses d’intervention du service hivernal.
+
+311
 312
-313
-314
-315
-316
-317
-318
-319
-320
-321
-322
 
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
 RS 741.41
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Introduite par le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
-(RO 2004 5055).
-Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-Introduite par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
-(RO 2004 5055).
-RS 783.0
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet 2007
-(RO 2007 2101).
+Introduit par le ch. I de l'O du 1er oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4569).
+313 RS 783.0
+314 RS 817.0
 
 61
 
@@ -4364,110 +4381,83 @@ Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1e
 
 Circulation routière
 
-6 …323
-7 Celui qui est autorisé à circuler durant les heures interdites doit éviter tout ce qui
+3 Pour les courses visées à l’al. 1, let. f à j, le quart du volume de chargement du
 
-pourrait troubler la tranquillité, par exemple les manœuvres inutiles.
-Art. 92
+véhicule peut être occupé par d’autres marchandises. Une course à vide de 30 minutes au maximum peut précéder ou suivre le transport. Pour les courses à vide plus
+longues, une autorisation conforme à l’art. 92, al. 1, est requise.
+4 Lors des courses effectuées pendant l’interdiction de circuler le dimanche et de
 
-Exceptions
+nuit, tout ce qui pourrait troubler la tranquillité doit être évité.
+Art. 92315
 
-1 Des dérogations à l’interdiction de circuler le dimanche et de nuit seront accordées
+Transports soumis à autorisation
 
-seulement pour des courses urgentes et qu’on ne peut éviter en recourant à d’autres
-mesures d’organisation ou moyens de transport.
-2 Le
+1 Des autorisations de circuler le dimanche et de nuit seront accordées pour les
 
-canton de stationnement ou le canton où commence la course délivre
-l’autorisation exceptionnelle qui est valable pour toute la Suisse. Le canton de stationnement n’est toutefois pas compétent lorsque son territoire ne sera pas emprunté.
-S’il s’agit d’un véhicule de la Confédération, l’autorisation est délivrée par
-l’OFROU, qui peut aussi se prononcer sur des demandes émanant de l’étranger.
+courses urgentes et qui ne peuvent être évitées par des mesures d’organisation ou par
+le recours à un autre moyen de transport. Elles seront établies pour le transport sur le
+parcours le plus direct et pour une course à vide si celle-ci est nécessaire et inévitable.
+2 Des autorisations sont octroyées pour les courses suivantes:
 
-3 Des autorisations de circuler la nuit seront accordées aux conditions énoncées à
-l’al. 1:
+a.
 
-a.324 pour le transport des denrées alimentaires (art. 3 de la loi du 9 oct. 1992 sur
-les denrées alimentaires, LDAl325) non surgelées, ni chauffées à ultra-haute
-température, ni stérilisées (art. 26 et 27 de l’O du DFI du 23 nov. 2005 sur
-l’hygiène, OHyg326), et dont la période de consommation est limitée (art. 11
-à 14 de l’O du DFI du 23 nov. 2005 sur l’étiquetage et la publicité des denrées alimentaires, OEDAl327) à 30 jours au maximum;
+transport des envois postaux par délégation et dans le cadre du mandat légal
+de La Poste Suisse d’assurer un service universel (art. 2 LPO316);
+
 b.
 
-pour le transport des animaux d’abattage et des chevaux de sport;
+transport du matériel de cirque, de forains, de marchands ambulants,
+d’orchestre, de théâtre et similaire;
 
 c.
 
-pour le transport des fleurs coupées;
+courses occasionnées par la construction et l’entretien des routes et des voies
+ferrées ainsi que des conduites industrielles telles que canalisations d’eau,
+lignes électriques ou lignes de télécommunication;
 
 d.
 
-pour le transport du matériel de cirque, de forains, de marchands ambulants,
-d’orchestre, de théâtre, etc.;
+déplacements de véhicules spéciaux et de transports spéciaux qui entravent la
+circulation;
 
-e.328 pour le transport des quotidiens comprenant une partie rédactionnelle et des
-envois postaux par délégation et dans le cadre du mandat légal de La Poste
-Suisse d’assurer un service universel (art. 2 LPO329), et pour les courses
-occasionnées par des reportages télévisés d’actualité;
-f.
+e.
 
-323
-324
-325
-326
-327
-328
-329
+courses en rapport avec des manifestations, notamment pour le transport de
+produits alimentaires et de boissons.
+
+3 Pour les autres courses que celles visées à l’al. 2, le canton ne peut octroyer des
+
+autorisations qu’avec l’assentiment de l’OFROU. En cas d’urgence, il peut autoriser
+de son propre chef une course indispensable; il en informera l’OFROU.
+4 Le canton de stationnement ou le canton où commence la course soumise à auto-
+
+risation délivre l’autorisation, qui est valable pour toute la Suisse. Le canton de
+stationnement n’est toutefois pas compétent lorsque son territoire ne sera pas emprunté. Pour les véhicules de la Confédération, c’est l’OFROU qui octroie
+l’autorisation.
+5 Pour chaque transport, le quart du volume de chargement du véhicule peut être
+
+occupé par d’autres marchandises.
+
+315
+
+Nouvelle teneur selon le ch. I de l'O du 1er oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4569).
+316 RS 783.0
 
 62
 
-pour les courses occasionnées par la construction et l’entretien des routes et
-des voies ferrées, ainsi que des conduites industrielles (p. ex. des conduites
-d’eau, des lignes électriques ou de télécommunication);
-
-Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 2883).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet 2007
-(RO 2007 2101).
-RS 817.0
-RS 817.024.1
-RS 817.022.21
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
-(RO 2004 5055).
-RS 783.0
-
 Règles de circulation – O
 
-g.
+Art. 93
 
 741.11
-
-pour des déplacements de véhicules ou de transports spéciaux qui entravent
-la circulation.330
-
-4 Des autorisations de circuler le dimanche peuvent être délivrées pour des motifs
-
-impérieux s’il s’agit de courses mentionnées au al. 3, ainsi que pour des courses
-urgentes en rapport avec des manifestations comme le transport de produits alimentaires et de boissons. Lorsque deux jours consécutifs tombent sous le coup de
-l’interdiction de circuler le dimanche (art. 91, al. 1), une autorisation peut être accordée pour le transport de denrées alimentaires (al. 3, let. a) durant le second jour.331
-5 Pour d’autres courses, des autorisations exceptionnelles ne peuvent être délivrées
-
-sans l’assentiment de l’OFROU. En cas d’urgence, le canton peut, de son propre
-chef, autoriser une course indispensable; il en informera l’OFROU.
-6 L’autorisation est établie pour
-
-le transport sur le parcours le plus direct et pour une
-course à vide si celle-ci est nécessaire et inévitable.332
-
-7 Pour chaque transport autorisé, le quart du volume de chargement peut être occupé
-
-par d’autres marchandises.333
-Art. 93
 
 Délivrance d’autorisations
 
 1 Des autorisations uniques peuvent être délivrées pour une ou plusieurs courses
 
 déterminées et des autorisations durables pour n’importe quel nombre de courses.
-Les autorisations durables sont limitées à douze mois au plus.334
+Les autorisations durables sont limitées à douze mois au plus.317
 2 L’autorisation indique:
 
 a.
@@ -4476,44 +4466,14 @@ si elle est unique, la nature de la marchandise transportée, l’heure du trans
 
 b.
 
-si elle est durable, la nature de la marchandise transportée, la région concernée et l’heure des transports.335
+si elle est durable, la nature de la marchandise transportée, la région concernée et l’heure des transports.318
 
-3 …336
+3 …319
 4 L’autorisation peut être retirée en tout temps, notamment si des abus ont été com-
 
 mis ou si les courses autorisées ne sont plus nécessaires.
 
-330
-331
-332
-333
-334
-335
-336
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-Phrase introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet 2007
-(RO 2007 2101).
-Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet 2007
-(RO 2007 2101).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet 2007
-(RO 2007 2101).
-Abrogé par le ch. II 62 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil
-fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-
-63
-
-741.11
-
 Chapitre 2
-
-Circulation routière
 
 Manifestations sportives
 (art. 52 LCR)
@@ -4535,8 +4495,26 @@ fait sur la base du temps le plus court.
 
 sur gazon, les courses mettant en jeu l’habileté des concurrents à circuler sur un
 terrain difficile, les courses de véhicules spéciaux dont la cylindrée n’excède pas
-250 cm3, telles que les courses dites de karts, et les slaloms pour automobiles.337
+250 cm3, telles que les courses dites de karts, et les slaloms pour automobiles.320
+
+317
+
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet 2007
+(RO 2007 2101).
+318 Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet 2007
+(RO 2007 2101).
+319 Abrogé par le ch. II 62 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil
+fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+320 Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006
+(RO 2005 4487).
+
+63
+
+741.11
 Art. 95
+
+Circulation routière
 
 Autorisation
 
@@ -4561,22 +4539,10 @@ festation effectuera des contrôles secrets et les dépassements de la vitesse s
 en considération lors du classement.
 *
 
-337
-
 En ce qui concerne l’attestation d’assurance, voir les art. 30 et 31 de l’O du
-20 nov. 1959 sur l’assurance des véhicules338.
-
-Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006
-(RO 2005 4487).
-338 RS 741.31
-
-64
-
-Règles de circulation – O
+20 nov. 1959 sur l’assurance des véhicules321.
 
 Chapitre 3
-
-741.11
 
 Disposition pénale
 
@@ -4584,10 +4550,23 @@ Art. 96
 (art. 103, al. 1, LCR)
 
 Celui qui aura violé une prescription de la présente ordonnance sera puni de
-l’amende339 si aucune autre disposition pénale n’est applicable.
+l’amende322 si aucune autre disposition pénale n’est applicable.
+
+321
+322
+
+64
+
+RS 741.31
+Nouvelle expression selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2101).
+
+Règles de circulation – O
 
 Chapitre 4
 Art. 97
+
+741.11
 
 Dispositions transitoires et finales
 Instructions; exceptions
@@ -4596,15 +4575,15 @@ Instructions; exceptions
 1 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication peut régler des détails techniques et édicter des instructions concernant l’application de la présente ordonnance. Dans des cas particuliers, l’OFROU
-peut autoriser des dérogations à certaines dispositions, notamment en ce qui concerne l’usage des véhicules.340 341
+peut autoriser des dérogations à certaines dispositions, notamment en ce qui concerne l’usage des véhicules.323 324
 2 Sont réservées les prescriptions spéciales concernant la circulation routière militaire.
 
-Art. 98342
+Art. 98325
 
 Disposition transitoire de la modification du 15 mai 2002
 
 Les véhicules déjà en circulation, qui répondent à la définition du cycle valable avant
-le 1er août 2002 conformément à l’art. 24, al. 1, OETV343 et satisfont à toutes les exigences techniques requises pour les cycles, peuvent être utilisés comme des cycles
+le 1er août 2002 conformément à l’art. 24, al. 1, OETV326 et satisfont à toutes les exigences techniques requises pour les cycles, peuvent être utilisés comme des cycles
 jusqu’au 31 décembre 2003, à condition d’être munis d’une vignette pour cycle.
 Art. 99
 
@@ -4614,19 +4593,26 @@ Entrée en vigueur, abrogation de dispositions antérieures
 1 La présente ordonnance entre en vigueur le 1er janvier 1963.
 2 Le même jour entrent en vigueur les dispositions de la LCR qui n’étaient pas
 
-encore applicables ainsi que la loi fédérale du 23 juin 1961 modifiant la LCR344.
+encore applicables ainsi que la loi fédérale du 23 juin 1961 modifiant la LCR327.
 L’art. 12 LCR ne sera toutefois pas applicable aux véhicules automobiles et aux
 remorques avant que le Conseil fédéral ait édicté les dispositions d’exécution nécessaires.
-339
-340
+3 Cessent d’être applicables la loi fédérale du 15 mars 1932 sur la circulation des
 
-341
-342
-343
-344
+véhicules automobiles et des cycles328, toutes les dispositions antérieures relatives
+aux règles de circulation, et l’arrêté du Conseil fédéral du 14 février 1939 concernant
+les véhicules automobiles employés au transport des animaux vivants329.
+4 A l’exception des règles de circulation, les ordonnances et arrêtés du Conseil fédéral édictés en application de la loi fédérale du 15 mars 1932 sur la circulation des
+véhicules automobiles et des cycles restent en vigueur jusqu’à nouvel ordre, dans la
 
-Nouvelle expression selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2101).
+323
+
+324
+325
+326
+327
+328
+329
+
 Nouvelle teneur de la phrase selon le ch. 6 de l’annexe à l’O du 6 déc. 1999 sur
 l’organisation du Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (RO 2000 243).
@@ -4635,6 +4621,9 @@ Abrogé par le ch. I de l’O du 10 juillet 1972 (RO 1972 1605). Nouvelle teneur
 ch. I de l’O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1931).
 RS 741.41
 RS 741.01 art. 33 al. 1 et 2, 49 al. 2.
+[RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1959 705 art. 107 al. 3,
+1960 1209 art. 28 al. 1 ch. 1 1365 art. 4 al. 6]
+[RS 9 354]
 
 65
 
@@ -4642,25 +4631,18 @@ RS 741.01 art. 33 al. 1 et 2, 49 al. 2.
 
 Circulation routière
 
-3 Cessent d’être applicables la loi fédérale du 15 mars 1932 sur la circulation des
-
-véhicules automobiles et des cycles345, toutes les dispositions antérieures relatives
-aux règles de circulation, et l’arrêté du Conseil fédéral du 14 février 1939 concernant
-les véhicules automobiles employés au transport des animaux vivants346.
-4 A l’exception des règles de circulation, les ordonnances et arrêtés du Conseil fédéral édictés en application de la loi fédérale du 15 mars 1932 sur la circulation des
-véhicules automobiles et des cycles restent en vigueur jusqu’à nouvel ordre, dans la
 mesure où ils ne sont pas contraires à la LCR ainsi qu’aux prescriptions d’exécution
 de celle-ci. Le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication établit une liste des dispositions restant en vigueur.
 
-Dispositions finales de la modification du 25 janvier 1989347
+Dispositions finales de la modification du 25 janvier 1989330
 Ad art. 3b, al. 3
 L’obligation pour les cyclomotoristes de porter le casque est valable à partir du
 1er janvier 1990.
 Ad art. 41 al. 1 et 1bis
 L’art. 41, al. 1 et 1bis, est applicable dès le 1er juillet 1989.
 
-Dispositions finales de la modification du 22 décembre 1993348
+Dispositions finales de la modification du 22 décembre 1993331
 Ad art. 59a
 1 Le détenteur de toute voiture automobile immatriculée avant le 1er juillet 1994 qui
 est équipée d’un moteur à allumage par compression (à l’exception des voitures
@@ -4674,42 +4656,40 @@ effectuer le premier service antipollution d’ici au 1er juillet 1995.
 3 Pour les véhicules dispensés de l’homologation et immatriculés avant le 1er mars
 
 1995 à la suite d’un contrôle individuel, la mesure de la fumée peut être effectuée
-
-345
-
-[RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1959 705 art. 107 al. 3,
-1960 1209 art. 28 al. 1 ch. 1 1365 art. 4 al. 6]
-346 [RS 9 354]
-347 RO 1989 410
-348 RO 1994 167
-
-66
-
-Règles de circulation – O
-
-741.11
-
 conformément à la version antérieure de l’annexe 3 de l’ordonnance du 27 août 1969
-sur la construction et l’équipement des véhicules routiers349.
+sur la construction et l’équipement des véhicules routiers332.
 4 Lorsqu’il s’agit de véhicules mis pour la première fois en circulation entre le
 
 1er juillet 1994 et le 28 février 1995, on peut renoncer à une mesure de la fumée lors
 du contrôle subséquent des gaz d’échappement précédant la première immatriculation.
 
-Disposition finale de la modification du 22 octobre 1997350
-Les vêtements conformes à l’art. 48, al. 3, OCR, qui ne répondent toutefois pas aux
-exigences de la norme suisse SN 640 710, peuvent encore être utilisés jusqu’au
-31 décembre 2000.
+330
+331
+332
 
-349
+66
 
+RO 1989 410
+RO 1994 167
 [RO 1969 841, 1972 1609, 1975 541 ch. II 2, 1976 2611 2867, 1979 1922,
 1981 572 art. 72 ch. 3, 1982 495 531 ch. II 1107, 1983 627 art. 88 ch. 1, 1984 1338,
 1985 608 620 art. 36 al. 1, 1986 1833, 1989 410 ch. II 2 1195, 1991 78 ch. III, 1992 536,
 1994 167ch. II 214 ch. I, II 816 ch. II 3 1326. RO 1995 4425 annexe 1 ch. I let. a].
 Voir actuellement l’O du 19 juin 1995 concernant les exigences techniques requises pour
 les véhicules routiers (RO 1995 4425).
-350 RO 1997 2404
+
+Règles de circulation – O
+
+741.11
+
+Disposition finale de la modification du 22 octobre 1997333
+Les vêtements conformes à l’art. 48, al. 3, OCR, qui ne répondent toutefois pas aux
+exigences de la norme suisse SN 640 710, peuvent encore être utilisés jusqu’au
+31 décembre 2000.
+
+333
+
+RO 1997 2404
 
 67
 
@@ -4717,9 +4697,9 @@ les véhicules routiers (RO 1995 4425).
 
 Circulation routière
 
-Annexe I351
+Annexe I334
 
-351
+334
 
 68
 
@@ -4729,9 +4709,9 @@ Abrogée par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 
 Règles de circulation – O
 
-Annexe II352
+Annexe II335
 
-352
+335
 
 Abrogée par l’art. 72 ch. 2 de l’O du 27 mai 1981 sur la protection des animaux
 [RO 1981 572].
