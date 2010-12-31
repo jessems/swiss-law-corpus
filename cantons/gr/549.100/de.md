@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "549.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/44114/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8197"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gestützt auf Art. 15 Abs. 3 der Kantonsverfassung 1)
 vom Grossen Rat erlassen am 1. Oktober 1993 2)
 Art. 1
 1
-Beratungsstellen im sinne der Bundesgesetzgebung über die Hilfe an Beratungsstelle
+Beratungsstellen im Sinne der Bundesgesetzgebung über die Hilfe an Beratungsstelle
 Opfer von Straftaten sind die regionalen Sozialdienste. Die Regierung
 kann bei Bedarf weitere Institutionen als Beratungsstellen anerkennen.
 2
@@ -48,6 +48,8 @@ Der Sachverhalt, auf den sich das Gesuch stützt, ist kurz darzulegen. Beweismit
 
 1) BR 110.100
 2) B vom 11. Mai 1993, 145; GRP 1993/94, 388
+
+1.01.2011
 
 1
 
@@ -113,27 +115,43 @@ Verordnungen im Zusammenhang mit dem Erlass des Verwaltungsrechtspflegegesetzes;
 
 2
 
+1.01.2011
+
 VV zum BG über die Hilfe an Opfer von Straftaten
+
+Art.
+1
 
 549.100
 
-Art. 8
-1
-Für den Entscheid gemäss Artikel 60 Absatz 3 StGB ist der Richter zu- Verwendung
+8
+
+1)Für den Entscheid gemäss Artikel 73 Absatz 3 StGB 2) ist der Richter Verwendung
+
 zugunsten des
-ständig, der die Strafsache zuletzt beurteilt hat.
+zuständig, der die Strafsache zuletzt beurteilt hat.
 Geschädigten
 2
-Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Zivilprozessordnung 1) über das summarische Verfahren.
-3
+Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Zivilprozessordnung 3) über das summarische Verfahren.
+3 4)
 Gegen diesen Entscheid steht dem Geschädigten die Berufung gemäss
-den Bestimmungen des Gesetzes über die Strafrechtspflege 2) offen.
+den Bestimmungen der Strafprozessordnung 5) offen.
+
 Art. 9
 Diese Verordnung tritt rückwirkend auf den 1. Januar 1993 in Kraft.
 
 Inkrafttreten
 
-1) BR 320.000
-2) BR 350.000
+1) Fassung gemäss VO über die Aufhebung und Anpassung von grossrätlichen
+
+Verordnungen im Zusammenhang mit dem Inkrafttreten der Strafprozessordnung und des kantonalen Einführungsgesetzes Artikel 2 Ziffer 8, AGS 2010,
+KA 4806; am 1. Januar 2011 in Kraft getreten
+2) SR 311
+3) BR 320.000
+4) Fassung gemäss VO über die Aufhebung und Anpassung von grossrätlichen
+Verordnungen im Zusammenhang mit dem Inkrafttreten der Strafprozessordnung und des kantonalen Einführungsgesetzes Artikel 2 Ziffer 8, AGS 2010,
+KA 4806; am 1. Januar 2011 in Kraft getreten
+5) SR 312.0
+1.01.2011
 
 3
