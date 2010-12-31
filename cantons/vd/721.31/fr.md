@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "721.31"
 title: "LOI sur la distribution de l'eau"
 lang: "fr"
-version: "2005-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2d2118a3-8590-4fe9-8b00-160489f0bfef/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/69b28c97-dfda-4bde-a883-2a10529e4569/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21914"
 format: "portal-html"
 ---
@@ -164,25 +164,25 @@ décrète
 
 ###### Art. 19a c) Hypothèque légale[^20]
 
-<sup>1</sup> Les taxes d'utilisation du domaine public et de raccordement respectivement prévues aux articles 7 et 14 sont garanties par une hypothèque légale privilégiée, conformément aux articles 188 et 190 de la loi d'introduction dans le Canton de Vaud du Code civil suisse.
+<sup>1</sup> Les taxes d'utilisation du domaine public et de raccordement respectivement prévues aux articles 7 et 14 sont garanties par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois[^21] .
 
-###### Art. 20 Droit d'expropriation[^21]
+###### Art. 20 Droit d'expropriation[^22]
 
-<sup>1</sup> Les communes, ainsi que les entreprises intercommunales ou privées chargées de la distribution de l'eau, peuvent demander à être mises au bénéfice des dispositions de la loi cantonale sur l'expropriation[^22] pour cause d'intérêt public en vue de l'établissement du réseau d'eau et de ses installations accessoires.
+<sup>1</sup> Les communes, ainsi que les entreprises intercommunales ou privées chargées de la distribution de l'eau, peuvent demander à être mises au bénéfice des dispositions de la loi cantonale sur l'expropriation[^23] pour cause d'intérêt public en vue de l'établissement du réseau d'eau et de ses installations accessoires.
 
 <sup>2</sup> …
 
-###### Art. 20a Dispositions d'application[^23]
+###### Art. 20a Dispositions d'application[^24]
 
-<sup>1</sup> Le Conseil d'Etat arrête les dispositions d'application[^24] de la présente loi.
+<sup>1</sup> Le Conseil d'Etat arrête les dispositions d'application[^25] de la présente loi.
 
-###### Art. 21 Dispositions finales et transitoires[^25]
+###### Art. 21 Dispositions finales et transitoires[^26]
 
 <sup>1</sup> Les communes ont un délai de deux ans dès l'entrée en vigueur de la présente loi pour se conformer aux dispositions de celle-ci, notamment pour élaborer leurs règlements.
 
-<sup>2</sup> L'article premier, lettre a, de la présente loi ne sera applicable aux communes invitées à revoir leur plan d'extension conformément à l'article 2, alinéa premier, de la loi du 26 février 1964 modifiant celle du 5 février 1941 sur les constructions et l'aménagement du territoire[^26] qu'après révision de leur plan, mais au plus tard à l'expiration du délai de trois ans mentionné par cette dernière disposition.
+<sup>2</sup> L'article premier, lettre a, de la présente loi ne sera applicable aux communes invitées à revoir leur plan d'extension conformément à l'article 2, alinéa premier, de la loi du 26 février 1964 modifiant celle du 5 février 1941 sur les constructions et l'aménagement du territoire[^27] qu'après révision de leur plan, mais au plus tard à l'expiration du délai de trois ans mentionné par cette dernière disposition.
 
-<sup>3</sup> Dans les communes dépourvues de plan d'affectation, l'article premier, alinéa 1, lettre a, s'applique au «périmètre de localité» tel que défini par la législation sur l'aménagement du territoire et les constructions[^27] .
+<sup>3</sup> Dans les communes dépourvues de plan d'affectation, l'article premier, alinéa 1, lettre a, s'applique au «périmètre de localité» tel que défini par la législation sur l'aménagement du territoire et les constructions[^28] .
 
 <sup>4</sup> Les communes ont un délai de cinq ans dès l'entrée en vigueur de la présente loi pour intégrer dans leur plan directeur de la distribution de l'eau les mesures préventives prescrites par l'article 17a.
 
@@ -221,14 +221,14 @@ décrète
 [^18]: Historique: Modif. 1 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.07.1991) / Modif. 6 du 05.03.2013 (Introduction Art. 14, Al. 2bis,4,5; entrée en vigueur au 01.08.2013; Modification Al. t,1; entrée en vigueur au 01.08.2013; Abrogation Al. 2,3; entrée en vigueur au 01.08.2013; Introduction Art. 19, Al. 2; entrée en vigueur au 01.08.2013)
 [^19]: Historique: Modif. 1 du 18.12.1989 (Modification Art. 19; entrée en vigueur au 01.07.1991) / Modif. 6 du 05.03.2013 (Introduction Art. 14, Al. 2bis,4,5; entrée en vigueur au 01.08.2013; Modification Al. 1; entrée en vigueur au 01.08.2013; Introduction Al. 2; entrée en vigueur au 01.08.2013)
 [^20]: Historique: Modif. 3 du 20.05.1996 (Introduction Art. 19a; entrée en vigueur au 01.08.1996) / Modif. 5 du 16.12.2009 (Modification Art. 19a; entrée en vigueur au 01.01.2011)
-[^21]: Historique: Modif. 2 du 20.02.1996 (Abrogation Al. 2; entrée en vigueur au 30.04.1996)
-[^22]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-[^23]: Historique: Modif. 3 du 20.05.1996 (Introduction Art. 20a; entrée en vigueur au 01.08.1996)
-[^24]: Voir le règlement du 25.02.1998 sur l'approbation des plans directeurs et des installations de distribution d'eau et sur l'approvisionnement en eau potable en temps de crise (BLV 721.31.1)
-[^25]: Historique: Modif. 3 du 20.05.1996 (Introduction Al. 3,4; entrée en vigueur au 01.08.1996)
-[^26]: Voir art. 133 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[^27]: Voir art. 135 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[^28]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^21]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^22]: Historique: Modif. 2 du 20.02.1996 (Abrogation Al. 2; entrée en vigueur au 30.04.1996)
+[^23]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[^24]: Historique: Modif. 3 du 20.05.1996 (Introduction Art. 20a; entrée en vigueur au 01.08.1996)
+[^25]: Voir le règlement du 25.02.1998 sur l'approbation des plans directeurs et des installations de distribution d'eau et sur l'approvisionnement en eau potable en temps de crise (BLV 721.31.1)
+[^26]: Historique: Modif. 3 du 20.05.1996 (Introduction Al. 3,4; entrée en vigueur au 01.08.1996)
+[^27]: Voir art. 133 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^28]: Voir art. 135 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 [^29]: Correspond à l'article 2 de la loi modifiante du 05.03.20103
 [^30]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 [^31]: Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
