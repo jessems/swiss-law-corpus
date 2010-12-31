@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.10"
 title: "Règlement d'application de la loi sur les structures d'accueil de la petite enfance"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/53677/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10098"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi sur les structures d'accueil de la petite enfance
 (RALSAPE)
 
 Etat au
-1er janvier 2008
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les structures d’accueil de la petite enfance (LSAPE), du 6 février
@@ -72,8 +73,9 @@ collaboration avec l’autorité de surveillance.
 3
 
 L'office tient à jour les statistiques cantonales en matière de places d’accueil.
+o
 
-FO 2002 No 42
+FO 2002 N 42
 1)
 RSN 400.1
 2)
@@ -161,9 +163,13 @@ forfaitaires déjà versées.
 
 2
 
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006 et
+er
+
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
 A du 28 novembre 2007 (FO 2007 N° 91)
 
 400.10
@@ -245,8 +251,11 @@ l'office.
 
 8)
 
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
+er
+
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+er
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 10)
 Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
 9)
@@ -261,21 +270,25 @@ communal,
 intercommunal et
 partenariat
 
+Art. 14 1Les communes veillent à satisfaire aux exigences du plan
+d'équipement.
+
 Barème de
 participation des
 représentants
 légaux
 
-Art. 14 1Les communes veillent à satisfaire aux exigences du plan
-d'équipement.
+Art. 1511) 1Dans la limite du barème ci-après, les communes décident du taux
+de participation des responsables légaux au coût de l'accueil et des repas pris
+en institution.
+
 2
 
 Dans ce but, elles peuvent se regrouper ou s'associer avec d'autres
 partenaires.
-Art. 1511) 1Dans la limite du barème ci-après, les communes décident du taux
-de participation des responsables légaux au coût de l'accueil et des repas pris
-en institution.
+
 Participation des parents au coût de l'accueil et des repas pris en institution
+
 Revenu net
 selon le chiffre
 6.16 de la
@@ -861,34 +874,41 @@ CHAPITRE 5
 Dispositions finales
 Voies de droit
 
-Art. 18 1Les décisions de l'office peuvent faire l'objet d'un recours auprès du
-département.
+Art. 1813) 1Les décisions de l'office peuvent faire l'objet d'un recours auprès
+du département.
 2
 
 Les décisions du département peuvent faire l'objet d'un recours auprès du
-Tribunal administratif.
+Tribunal cantonal.
 3
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives, du 27 juin 197913).
+administratives, du 27 juin 197914).
+
+12)
+
+Introduit par A du 28 novembre 2005 (FO 2005 N° 93)
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+14)
+RSN 152.130
+13)
+
+5
+
+400.10
 Entrée en vigueur
 et publication
 
 Art. 19
 2002.
+2
 
 1
 
 Le présent règlement entre en vigueur rétroactivement au 1er janvier
 
-2
-
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-12)
-13)
 
-Introduit par A du 28 novembre 2005 (FO 2005 N° 93)
-RSN 152.130
-
-5
+6
