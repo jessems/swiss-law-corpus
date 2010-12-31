@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/123467/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ b. wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der
 Gemeinde oder einem Gemeindeorgan zukommen.
 2 Zuständig für den Vertragsabschluss sind die Gemeinderäte. Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 1
 
@@ -137,7 +137,7 @@ beamten angemessen vertreten sind.
 2 Die Prüfungskommission entscheidet über die Zulassung zur
 Fähigkeitsprüfung und nimmt die Prüfung ab.
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 3
 
@@ -173,15 +173,14 @@ Zuständigkeit
 die Betreibungs- und Konkursämter. Obere Aufsichtsbehörde ist das
 Obergericht.
 2 Die Bezirksgerichte und das Obergericht üben die Aufsicht nach
-Massgabe des SchKG9 und des GVG6 aus.
+Massgabe des SchKG9 und §§ 80 f. GOG6 aus.15
 
 Beschwerdeverfahren nach
 Art. 17 und 18
 SchKG
 
-§ 18.14 Soweit das Bundesrecht keine Regelung enthält, richten
-sich das Beschwerdeverfahren und der Weiterzug nach §§ 109 und 110
-GVG6.
+§ 18.15 Soweit das Bundesrecht keine Regelung enthält, richten
+sich das Beschwerdeverfahren und der Weiterzug nach §§ 83 f. GOG6.
 
 Disziplinarverfahren
 
@@ -191,7 +190,7 @@ für eine Dienstpflichtverletzung vorliegen. Es kann eine vorsorgliche
 Einstellung im Amt angeordnet werden. Anzeigeerstattenden kommen
 keine Verfahrensrechte zu.
 2 Im Übrigen richten sich das Verfahren und der Weiterzug nach
-§§ 109 und 110 GVG6.
+§§ 83 f. GOG6.15
 
 4
 
@@ -200,12 +199,10 @@ EG SchKG
 281
 
 4. Abschnitt: Richterliche Behörden
-§ 20.14 1 Nachlassrichter ist die Einzelrichterin oder der Einzel- Zuständigkeit
-richter am Bezirksgericht. Oberes Nachlassgericht ist das Obergericht.
-2 Die Zuständigkeit für weitere Entscheide, die das SchKG9 richterlichen Behörden zuweist, richtet sich nach dem GVG6.
-§ 21.14 Das ordentliche, das beschleunigte und das summarische Verfahren
-Verfahren sowie der Weiterzug richten sich nach den Bestimmungen
-der ZPO8, soweit das SchKG9 keine abweichenden Vorschriften enthält.
+§ 20.15 Die Zuständigkeit für Entscheide, die das SchKG9 richter- Zuständigkeit
+lichen Behörden zuweist, richtet sich nach dem GOG6.
+§ 21.15 Verfahren und Weiterzug richten sich nach den Bestim- Verfahren
+mungen der ZPO8, soweit das SchKG9 keine abweichenden Vorschriften enthält.
 
 5. Abschnitt: Weitere Zuständigkeiten
 § 22.14 1 Depositenanstalt im Sinne von Art. 24 SchKG9 ist die Depositenanstalten
@@ -234,7 +231,7 @@ c.14 die Organisation und Geschäftsführung der Betreibungsämter.
 § 25.14 Das Einführungsgesetz zum Bundesgesetz über Schuld- Aufhebung bisherigen Rechts
 betreibung und Konkurs vom 27. Mai 1913 wird aufgehoben.
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 5
 
@@ -277,13 +274,16 @@ ABl 2006, 1201.
 5 LS 175.2.
 6 LS 211.1.
 7 LS 242.
-8 LS 271.
+8 SR 272.
 9 SR 281.1.
 10 Vom Bund genehmigt am 18. Januar 2008.
 11 Text siehe OS 63, 553.
 12 Inkrafttreten: 1. Januar 2009.
 13 Inkrafttreten: 1. Januar 2010.
 14 Inkrafttreten: 1. Juli 2010.
+15 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
 2
 
 6
@@ -323,7 +323,7 @@ Bezirk Hinwil
 – Fischenthal, Wald
 – Gossau, Grüningen, Hinwil
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 7
 
@@ -390,6 +390,6 @@ Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008
 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507) und 27. Mai 2009 (ABl 2009,
 789).
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 9
