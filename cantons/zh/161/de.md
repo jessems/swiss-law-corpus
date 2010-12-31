@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/126667/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/126674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22647"
 format: "pdf"
 ---
@@ -33,9 +33,9 @@ das Bundesrecht keine Bestimmungen enthält.
 § 2. Die politischen Rechte und Pflichten sind:
 Politische
 und
-a. das Recht, an Wahlen und Abstimmungen des Kantons, des Be- Rechte
+a. das Recht, an Wahlen und Abstimmungen des Kantons, des Bezirks Rechte
 Pflichten
-zirks und der Gemeinde teilzunehmen,
+und der Gemeinde teilzunehmen,
 a. Inhalt
 b. das Recht und die Pflicht, sich in Organe des Kantons, des Bezirks
 und der Gemeinde sowie in den Ständerat wählen zu lassen,
@@ -54,7 +54,7 @@ im betreffenden Gemeinwesen politischen Wohnsitz hat,
 von der Ausübung der politischen Rechte auf Bundesebene nicht
 ausgeschlossen ist.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
@@ -79,22 +79,20 @@ und das Stimmgeheimnis gewahrt bleiben.
 d. Stellvertretende
 Ausübung
 
-§ 5. Die Verordnung regelt, wie nicht schreibkundige oder
-schreibfähige Personen die politischen Rechte ausüben können.
+§ 5. Die Verordnung regelt, wie nicht schreibkundige oder schreibfähige Personen die politischen Rechte ausüben können.
 
 Wahl- und
 Abstimmungsfreiheit
 
 § 6. 1 Die staatlichen Organe gewährleisten, dass die Meinung der
-Stimmberechtigten zuverlässig und unverfälscht zum Ausdruck gebracht werden kann, indem sie insbesondere
+Stimmberechtigten zuverlässig und unverfälscht zum Ausdruck gebracht
+werden kann, indem sie insbesondere
 a. einen freien und offenen Prozess der Meinungsbildung fördern,
 b. eine von Zwang und unzulässigem Druck freie Stimmabgabe ermöglichen.
 2 Sie stellen sicher, dass das Wahl- oder Abstimmungsergebnis
 beachtet wird.
-3 Staatliche Organe, staatlich beherrschte Unternehmen und
-Private, die öffentliche Aufgaben erfüllen, können sich sachlich und
-mit verhältnismässigem Einsatz von Mitteln an der Meinungsbildung
-beteiligen, soweit sie vom Thema direkt betroffen sind.
+3 Staatliche Organe, staatlich beherrschte Unternehmen und Private, die öffentliche Aufgaben erfüllen, können sich sachlich und mit
+verhältnismässigem Einsatz von Mitteln an der Meinungsbildung beteiligen, soweit sie vom Thema direkt betroffen sind.
 
 Stimmgeheimnis
 
@@ -147,12 +145,12 @@ d. die Gemeindevorsteherschaft für Wahlen und Abstimmungen in
 der Gemeinde.
 2 Die wahlleitende Behörde ist für die korrekte Durchführung der
 Wahl oder Abstimmung verantwortlich. Bei Unregelmässigkeiten ordnet sie das Nötige an.
-3 Für kantonale Wahlen und Abstimmungen regelt die Verordnung, welche Aufgaben des Regierungsrates durch die Direktion
-wahrgenommen werden.
-§ 13.18 Bei der Wahl des Kantonsrates unterstützen die Kreis- Kreiswahlvorsteherschaft
-wahlvorsteherschaften die wahlleitende Behörde.
+3 Für kantonale Wahlen und Abstimmungen regelt die Verordnung,
+welche Aufgaben des Regierungsrates durch die Direktion wahrgenommen werden.
+§ 13.18 Bei der Wahl des Kantonsrates unterstützen die Kreiswahl- Kreiswahlvorsteherschaft
+vorsteherschaften die wahlleitende Behörde.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
 
@@ -188,8 +186,7 @@ d. Ruhe und Ordnung im und um das Stimmlokal sicherstellen.
 3 Bei der vorzeitigen Stimmabgabe an der Urne versehen die von
 der Präsidentin oder dem Präsidenten des Wahlbüros bezeichneten
 Gemeindeangestellten den Urnendienst.
-4 Für den Einsatz von Wanderurnen gelten die Bestimmungen
-sinngemäss.
+4 Für den Einsatz von Wanderurnen gelten die Bestimmungen sinngemäss.
 
 c. Auszähldienst
 
@@ -210,6 +207,7 @@ von Aufgaben
 
 § 18.18 1 Die Schul- und Kirchgemeinden können die Aufgaben
 der Wahlleitung ganz oder teilweise einer politischen Gemeinde übertragen, die in ihrem Gebiet liegt oder in deren Gebiet sie liegen.21
+
 4
 
 Gesetz über die politischen Rechte (GPR)
@@ -217,9 +215,11 @@ Gesetz über die politischen Rechte (GPR)
 161
 
 2 Bei kantonalen kirchlichen Wahlen und Abstimmungen sowie bei
-Wahlen in die Behörden der kirchlichen Bezirke oder Regionen können die Aufgaben der wahlleitenden Behörde dem Kanton beziehungsweise dem entsprechenden Bezirk übertragen werden.
+Wahlen in die Behörden der kirchlichen Bezirke oder Regionen können
+die Aufgaben der wahlleitenden Behörde dem Kanton beziehungsweise dem entsprechenden Bezirk übertragen werden.
 3 Die politischen Gemeinden, die Bezirke oder der Kanton sind
-verpflichtet, die Aufgaben gegen Ersatz der Auslagen und angemessene Entschädigung zu übernehmen.
+verpflichtet, die Aufgaben gegen Ersatz der Auslagen und angemessene
+Entschädigung zu übernehmen.
 4 Die Aufgaben des Wahlbüros werden in jedem Fall durch die
 Wahlbüros der politischen Gemeinden erledigt.
 
@@ -243,10 +243,9 @@ d. die Daten zwischen Wahlbüro und wahlleitender Behörde übermittelt,
 e. die erforderlichen statistischen Auswertungen vornimmt.
 2 Das Programm wird den zuständigen Behörden kostenlos zur
 Verfügung gestellt. Sie sind verpflichtet, es bei allen Urnenwahlen und
--abstimmungen auf der Ebene des Kantons und der Bezirke zu
-verwenden.
+-abstimmungen auf der Ebene des Kantons und der Bezirke zu verwenden.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 5
 
@@ -298,25 +297,24 @@ B. Unvereinbarkeit
 Kanton, in einem Bezirk oder in einer Gemeinde besetzen. Die Unver- a. Organeinbarkeit mit Ämtern des Bundes richtet sich nach der Kantons- funktionen
 verfassung.
 2 Innerhalb der folgenden Gruppen sind unvereinbar:
-16
+25
 a. Mitglied des Kantonsrates, der Oberstaatsanwaltschaft oder der
-Jugendstaatsanwaltschaft, voll- oder teilamtliches Mitglied eines
+Oberjugendanwaltschaft, voll- oder teilamtliches Mitglied eines
 obersten Gerichts,
 b.16 Mitglied des Bezirksgerichts, der Staatsanwaltschaft, der Jugendanwaltschaft, des Bezirksrates beziehungsweise Statthalterin oder
 Statthalter innerhalb des gleichen Bezirks, ausgenommen Mitglied der Staatsanwaltschaft und Statthalterin oder Statthalter,
 c. Mitglied des Grossen Gemeinderates und des Gemeinderates,
 d. Mitglied des Gemeinderates, Friedensrichterin oder Friedensrichter, Gemeindeammann und Betreibungsbeamter innerhalb
-derselben Gemeinde,
-e. Geschworene oder Geschworener einerseits und Mitglied eines
-Gerichts, einer Untersuchungs- und Anklagebehörde oder eines
-Polizeikorps anderseits.
+derselben Gemeinde.
+e. . . .26
 § 26.21 1 Ämter und Anstellungen, die in einem unmittelbaren b. AufsichtsAnstellungs- oder Aufsichtsverhältnis zueinander stehen, sind unver- verhältnis
 einbar.
 2 Dies gilt auch für
 a. die Mitglieder eines Parlamentes gegenüber den Exekutivorganen
 des betreffenden Gemeinwesens sowie den Angestellten, die der
 unmittelbaren Aufsicht eines Direktions- oder Departementsvorstandes dieses Gemeinwesens unterstehen, wie Generalsekretärinnen und -sekretäre, Amtsleiterinnen und -leiter,
-b. die Mitglieder der Rechnungsprüfungskommission gegenüber jedem andern Amt oder jeder andern Anstellung in der Gemeinde,
+b. die Mitglieder der Rechnungsprüfungskommission gegenüber
+jedem andern Amt oder jeder andern Anstellung in der Gemeinde,
 mit Ausnahme der Mitgliedschaft im Wahlbüro,
 c. die kantonale Ombudsperson und die Datenschutzbeauftragte
 oder den Datenschutzbeauftragten gegenüber jedem anderen Amt
@@ -326,7 +324,7 @@ d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem
 Amt und jeder andern Anstellung auf der Ebene des Kantons oder
 eines Bezirks.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 7
 
@@ -339,11 +337,12 @@ Gesetz über die politischen Rechte (GPR)
 c. Rechtsmittelverhältnis
 
 § 27. 1 Innerhalb der folgenden Gruppen sind unvereinbar:
-a. Friedensrichterin oder Friedensrichter, vollamtliches oder teilamtliches Mitglied des Bezirksgerichts, des Obergerichts oder des Kassationsgerichts,
+a. Friedensrichterin oder Friedensrichter, vollamtliches oder teilamtliches Mitglied des Bezirksgerichts oder des Obergerichts,
 b. Mitglied eines Gemeindeorgans, Statthalter beziehungsweise Mitglied des Bezirksrates, vollamtliches oder teilamtliches Mitglied
 des Verwaltungsgerichts,
-c. Mitglied des für Bausachen zuständigen Gemeindeorgans, Mitglied
-der Baurekurskommissionen, vollamtliches oder teilamtliches Mitglied des Verwaltungsgerichts.
+c.28 für Bausachen zuständiges Mitglied eines Gemeindeorgans, Mitglied des Baurekursgerichts, vollamtliches oder teilamtliches Mitglied des Verwaltungsgerichts,
+d.27 Finanzvorstand einer Gemeinde oder Mitglied der Grundsteuerkommission, Mitglied des Steuerrekursgerichts, vollamtliches oder
+teilamtliches Mitglied des Verwaltungsgerichts.
 2 Für nebenamtliche Ersatzleute und Stellvertretungen gilt dieser
 Unvereinbarkeitsgrund nicht.
 
@@ -374,15 +373,16 @@ der wahlleitenden Behörde innert fünf Tagen nach Mitteilung der
 Wahl oder nach Eintritt des Unvereinbarkeitsgrundes mit, für welches
 Amt sie sich entschieden hat.
 
+25
+
 8
 
 Gesetz über die politischen Rechte (GPR)
 
 161
 
-2 Ohne solche Erklärung weist die wahlleitende Behörde der
-betroffenen Person ein Amt in der Reihenfolge der nachfolgenden
-Kriterien zu:
+2 Ohne solche Erklärung weist die wahlleitende Behörde der betroffenen Person ein Amt in der Reihenfolge der nachfolgenden Kriterien
+zu:
 a. das Amt mit Amtszwang vor jenem ohne Amtszwang,
 b. das bisherige Amt vor dem neuen Amt,
 c. Entscheid durch das Los.
@@ -390,11 +390,11 @@ c. Entscheid durch das Los.
 C. Amtszwang
 § 31. 1 Für folgende Organe besteht Amtszwang:
 a. Gemeindevorsteherschaft, Rechnungsprüfungskommission, Kommissionen mit selbstständigen Verwaltungsbefugnissen und Wahlbüro,
-b. Geschworene, Arbeitsrichterinnen und Arbeitsrichter, Beisitzerinnen und Beisitzer des Mietgerichts sowie Handelsrichterinnen und
-Handelsrichter,
+b.25 Beisitzende des Arbeitsgerichts und des Mietgerichts sowie Handelsrichterinnen und Handelsrichter,
 c. Organe von Zweckverbänden.
 2 Kein Amtszwang besteht bei Vollämtern und bei kommunalen
-Ämtern, wenn die Amtsträgerin oder der Amtsträger nicht in der Gemeinde wohnt.18
+Ämtern, wenn die Amtsträgerin oder der Amtsträger nicht in der
+Gemeinde wohnt.18
 3 Vom Amtszwang ist ferner befreit,
 a. wer mehr als 60 Jahre alt ist,
 b. wer bereits ein Gemeindeamt oder ein anderes von den Stimmberechtigten zu wählendes Amt ausübt,
@@ -404,14 +404,15 @@ d. wem die Ausübung des Amtes aus andern wichtigen Gründen nicht
 zumutbar ist.
 
 D. Amtsdauer
-§ 32. 1 Für die Richterinnen und Richter, die Friedensrichterin- Ordentliche
-nen und Friedensrichter und die Geschworenen beträgt die Amts- Amtsdauer
-dauer sechs Jahre, für die Mitglieder der übrigen Organe vier Jahre.18
+§ 32. 1 Für die Richterinnen und Richter sowie die Friedensrich- Ordentliche
+terinnen und Friedensrichter beträgt die Amtsdauer sechs Jahre, für Amtsdauer
+die Mitglieder der übrigen Organe vier Jahre.25
 2 Die Amtsdauer beginnt bei Organen mit mehreren Mitgliedern
 mit der Konstituierung des neu gewählten Organs, bei Organen mit
 einem Mitglied mit dem Amtsantritt.
 3 Die Amtsdauer endet mit dem Beginn der Amtsdauer des erneuerten Organs.
-1. 7. 10 - 69
+
+1. 1. 11 - 71
 
 9
 
@@ -457,7 +458,7 @@ b. Entscheid
 § 36.18 1 Über die vorzeitige Entlassung entscheidet:
 a. der Kantonsrat bei Mitgliedern des Ständerates, des Kantonsrates
 und des Regierungsrates sowie bei den durch ihn gewählten Organen,
-b. der Gemeinderat bei Mitgliedern des Wahlbüros und bei Geschworenen,
+b.25 der Gemeinderat bei Mitgliedern des Wahlbüros,
 c. die zuständige Aufsichtsbehörde bei den Mitgliedern der übrigen
 Organe.
 2 Die entlassene Person bleibt bis zum Amtsantritt der Nachfolgerin oder des Nachfolgers im Amt. Die Entlassungsbehörde kann das
@@ -485,14 +486,19 @@ Auslagen und auf eine angemessene Entschädigung.
 3. Abschnitt: Allgemeine Verfahrensbestimmungen für Wahlen
 § 39.21 Die Stimmberechtigten wählen an der Urne:
 Wahlorgan,
-a. die beiden Mitglieder des Ständerates, die Mitglieder des Kantons- Wahlform
+die beiden Mitglieder des Ständerates, die Mitglieder des Kan- Wahlform
 a. Organe des
-rates und des Regierungsrates,
+tonsrates und des Regierungsrates,
 Kantons und
-b. den Statthalter oder die Statthalterin, die Mitglieder und Ersatz- des Bezirks
+25
+b. die Statthalterin oder den Statthalter, die Mitglieder und Ersatz- des Bezirks
 mitglieder des Bezirksrates, die Mitglieder und die Präsidentin
-oder den Präsidenten des Bezirksgerichts sowie die Staatsanwältinnen und Staatsanwälte,
+oder den Präsidenten des Bezirksgerichts, die Beisitzenden des
+Arbeitsgerichts und des Mietgerichts sowie die Staatsanwältinnen
+und Staatsanwälte,
 c. die Notarinnen und Notare.
+a.
+
 § 40.21 1 In Gemeinden ohne Grossen Gemeinderat werden fol- b. Kommunale
 gende Organe, soweit vorhanden und nicht aus Mitgliedern des Ge- Organe in
 Versammlungsmeinderates bestehend, wie folgt gewählt:
@@ -510,7 +516,7 @@ Gemeindeversammlung vorsieht:
 2. Gesundheitsbehörde (Mitglieder),
 3. Gemeindeammänner und Betreibungsbeamte,
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 11
 
@@ -523,8 +529,7 @@ keine Urnenwahl vorsieht:
 1. Vormundschaftsbehörde (Mitglieder),
 2. übrige Kommissionen mit selbstständigen Verwaltungsbefugnissen (Mitglieder),
 3. Wahlbüro (Mitglieder),
-4. Geschworene,
-5. die von den Stimmberechtigten zu wählenden Mitglieder der
+4.25 die von den Stimmberechtigten zu wählenden Mitglieder der
 Organe eines Zweckverbandes, vorbehältlich abweichender
 Bestimmungen des Zweckverbandes.
 2 Für folgende Organe kann die Gemeindeordnung die Wahl oder
@@ -578,11 +583,10 @@ statt, wenn die Erneuerungswahl innert sechs Monaten erfolgt und die
 Funktionsfähigkeit des Organs gewahrt bleibt.
 3 Bei Organen mit einem Mitglied gilt die Ersatzwahl als Erneuerungswahl, wenn sie weniger als sechs Monate vor Beginn des Wahljahres stattfindet.
 § 46. 1 Eine Wahl gilt als angenommen, wenn die gewählte Person Wahlannahme
-gegenüber der wahlleitenden Behörde die Wahl nicht innert fünf und -ablehnung
-Tagen nach der Mitteilung schriftlich ablehnt.
+gegenüber der wahlleitenden Behörde die Wahl nicht innert fünf Tagen und -ablehnung
+nach der Mitteilung schriftlich ablehnt.
 2 Bei Ämtern mit Amtszwang kann die Wahl nur in den gesetzlich
-vorgesehenen Fällen abgelehnt werden. Die Wahlablehnung ist
-schriftlich zu begründen.
+vorgesehenen Fällen abgelehnt werden. Die Wahlablehnung ist schriftlich zu begründen.
 3 Bei Ämtern ohne Amtszwang kann die Wahl ohne Angabe von
 Gründen abgelehnt werden.
 § 47. Die Verordnung regelt das Wahlverfahren für Teilämter.
@@ -603,7 +607,7 @@ ihr eingereicht werden können.
 2 Die Gemeindeordnung kann für kommunale Wahlen eine kürzere Frist vorsehen.
 3 Die Wahlvorschläge können eingesehen werden.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 13
 
@@ -657,6 +661,7 @@ Stellen zu besetzen sind, und
 b. die zunächst Vorgeschlagenen mit den definitiv Vorgeschlagenen
 übereinstimmen.
 2 Für die nicht besetzten Stellen wird ein Wahlgang mit einem leeren Wahlzettel durchgeführt.
+
 14
 
 Gesetz über die politischen Rechte (GPR)
@@ -681,8 +686,8 @@ kurzen Bezeichnung versehen.
 4 Die Stimmberechtigten erhalten eine Wahlanleitung und, sofern
 mehrere gedruckte Wahlvorschläge vorliegen, einen leeren Wahlzettel.
 § 56. Die Verordnung regelt, durch welche Angaben die Namen Ergänzende
-auf den Wahlvorschlägen und den gedruckten Wahlvorschlägen er- Angaben
-gänzt werden.
+auf den Wahlvorschlägen und den gedruckten Wahlvorschlägen ergänzt Angaben
+werden.
 
 B. Anordnung, Wahl- und Abstimmungsunterlagen
 § 57. 1 Wahlen und Abstimmungen an der Urne werden von der Anordnung
@@ -695,7 +700,7 @@ einen Sonntag zwischen dem Weihnachts- und dem Berchtoldstag.
 2 Die Wahl- und Abstimmungstage werden, soweit möglich, mit
 jenen des Bundes zusammengelegt.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 15
 
@@ -781,7 +786,7 @@ Abstimmungsempfehlung des Parlaments und die Abstimmungsempfehlung des Exekutivo
 2 In Gemeinden ohne Grossen Gemeinderat werden neben den
 Angaben gemäss Abs. 1 lit. a und c die wesentlichen Vor- und Nachteile der Vorlage sowie die Anträge des Gemeinderates und der Rechnungsprüfungskommission in den Beleuchtenden Bericht aufgenommen.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 17
 
@@ -848,8 +853,7 @@ dem Stimmrechtsausweis schriftlich einverstanden zu erklären.
 § 69. 1 Bei der brieflichen Stimmabgabe legt die stimmberech- Briefliche
 Stimmabgabe
 tigte Person folgende Unterlagen in das Antwortkuvert:
-a. den Stimmrechtsausweis mit der unterschriebenen Erklärung,
-brieflich zu stimmen,
+a. den Stimmrechtsausweis mit der unterschriebenen Erklärung, brieflich zu stimmen,
 b. das verschlossene Stimmzettelkuvert mit den Wahl- und Stimmzetteln.
 2 Die von der Präsidentin oder dem Präsidenten des Wahlbüros
 bezeichneten Gemeindeangestellten prüfen die Stimmrechtsausweise
@@ -877,7 +881,7 @@ d.21 unter den massgebenden Stimmen bei Abstimmungen:
 e. unter den massgebenden Stimmen bei Wahlen: die Zahl der Stimmen, die jede kandidierende Person erhalten hat.
 21
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 19
 
@@ -968,7 +972,7 @@ Protokoll festgehalten, das von der Präsidentin oder dem Präsidenten
 und von der Sekretärin oder dem Sekretär der wahlleitenden Behörde
 unterzeichnet wird.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 21
 
@@ -1079,7 +1083,7 @@ kreise und dort höchstens zweimal genannt sein.
 a. Inhalt
 2 Die vorgeschlagene Person muss schriftlich bestätigen, die Kandidatur anzunehmen.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 23
 
@@ -1160,7 +1164,8 @@ Stimmen ungültig, wenn
 a. der Kandidatenname auf keiner der amtlichen Listen des Wahlkreises steht,
 b. derselbe Kandidatenname bereits zweimal aufgeführt ist.
 § 99. Enthält ein Wahlzettel weniger gültige Kandidatennamen, b. Zusatzals im Wahlkreis Sitze zu vergeben sind, werden die übrigen Stimmen stimmen
-als Zusatzstimmen jener Liste zugezählt, die auf dem Wahlzettel bezeichnet ist.
+als Zusatzstimmen jener Liste zugezählt, die auf dem Wahlzettel
+bezeichnet ist.
 § 100. Neben den in § 71 lit. a und b genannten Werten ermittelt c. Zu ermittelnde Werte
 das Wahlbüro zusätzlich
 a. unter den massgebenden Wahlzetteln: die Zahl der ungültigen und,
@@ -1168,10 +1173,9 @@ als Rest, der massgebenden Stimmen,
 b. unter den massgebenden Stimmen: die Zahl der Stimmen, die jede
 kandidierende Person erhalten hat (Kandidatenstimmen), und die
 Zahl der Zusatzstimmen jeder Liste,
-c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste
-(Parteistimmen).
+c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 25
 
@@ -1213,21 +1217,22 @@ Sitze vergeben werden, wenn gemäss Abs. 2 vorgegangen wird.
 d. Unterzuteilung
 auf die Listen
 
-§ 104.15 1 Die Parteistimmenzahl einer Liste wird durch den
-Wahlkreis-Divisor und den Listengruppen-Divisor geteilt und zur
-nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die
-Zahl der Sitze dieser Liste.
+§ 104.15 1 Die Parteistimmenzahl einer Liste wird durch den Wahlkreis-Divisor und den Listengruppen-Divisor geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl
+der Sitze dieser Liste.
 2 Die Direktion legt für jeden Wahlkreis einen Wahlkreis-Divisor
 und für jede Listengruppe einen Listengruppen-Divisor so fest, dass
 bei einem Vorgehen nach Abs. 1
-a. jeder Wahlkreis die ihm vom Kantonsrat* zugewiesene Zahl von
+a.28 jeder Wahlkreis die ihm von der Direktion zugewiesene Zahl von
 Sitzen erhält,
 b. jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl
 von Sitzen erhält.
 
-*
+e. Sitzverteilung
+innerhalb
+der Listen15
 
-Heute: Direktion der Justiz und des Innern, § 88 Abs. 3.
+§ 105. 1 Die einer Liste zugewiesenen Sitze werden nach Massgabe der Kandidatenstimmen auf die kandidierenden Personen verteilt. Bei gleicher Stimmenzahl erhält die auf der Liste zuerst genannte
+Person den Sitz.
 
 26
 
@@ -1235,14 +1240,11 @@ Gesetz über die politischen Rechte (GPR)
 
 161
 
-§ 105. 1 Die einer Liste zugewiesenen Sitze werden nach Mass- e. Sitzverteilung
-gabe der Kandidatenstimmen auf die kandidierenden Personen ver- innerhalb 15
-teilt. Bei gleicher Stimmenzahl erhält die auf der Liste zuerst genannte der Listen
-Person den Sitz.
 2 Die nicht gewählten Personen sind Ersatzleute in der Reihenfolge
 der erzielten Kandidatenstimmen.
 3 Werden einer Liste mehr Sitze zugeteilt, als sie kandidierende
 Personen enthält, gelten die Regeln über die Bezeichnung einer Ersatzperson und über die Nachwahl.
+
 § 106.21 Die Direktion teilt den Gewählten die Wahl mit und ver- Abschluss
 öffentlicht die Wahlergebnisse (§ 81).
 a. Mitteilung
@@ -1272,7 +1274,8 @@ ihrer Vereidigung.
 § 110. 1 Für die Wahl der Zürcher Mitglieder des Nationalrates Nationalrat
 sind die Wahlvorschläge bis spätestens am elften Donnerstag vor dem
 Wahltag (73. Tag) der Direktion einzureichen.
-1. 7. 10 - 69
+
+1. 1. 11 - 71
 
 27
 
@@ -1292,20 +1295,15 @@ Gemeinderat
 § 111. 1 Die Wahl des Grossen Gemeinderates erfolgt im Verhältniswahlverfahren.
 2 Die Bestimmungen über die Wahl des Kantonsrates kommen
 sinngemäss zur Anwendung.
-
-Geschworene
-
-§ 112. 1 Auf je 1000 und einen allfälligen Rest von mehr als 500
-Einwohnerinnen und Einwohnern steht der Gemeinde eine Geschworene oder ein Geschworener zu. Jede Gemeinde stellt mindestens eine
-Geschworene oder einen Geschworenen.
-2 Die Amtsdauer der Geschworenen beginnt am 1. Januar nach
-dem Wahljahr.
+§ 112.26
 
 Pfarrwahlen
 a. Wahlleitende
 Behörde
 
-§ 113.18 Bei Neuwahlen und Bestätigungswahlen der Pfarrer beziehungsweise Pfarrerinnen ist die Kirchenpflege die wahlleitende Behörde.
+§ 113.18 Bei Neuwahlen und Bestätigungswahlen der Pfarrer
+beziehungsweise Pfarrerinnen ist die Kirchenpflege die wahlleitende
+Behörde.
 § 114.19
 
 b. Unvereinbarkeit und
@@ -1323,8 +1321,7 @@ Gemeindepfarrerinnen beziehungsweise Gemeindepfarrern
 beziehungsweise Pfarrer durch die Kirchgemeindeversammlung oder
 durch die Urne erfolgen soll. Sie kann diesen Entscheid auch den
 Kirchgemeinden zur Regelung in der Kirchgemeindeordnung übertragen.
-3 Die während einer Amtsperiode gewählten Pfarrerinnen beziehungsweise Pfarrer sind für den Rest der laufenden Amtsdauer
-gewählt.
+3 Die während einer Amtsperiode gewählten Pfarrerinnen beziehungsweise Pfarrer sind für den Rest der laufenden Amtsdauer gewählt.
 4 Das weitere Verfahren bei Neuwahlen von Pfarrerinnen beziehungsweise Pfarrern wird durch die Kirchenordnung geregelt.
 
 d. Stille
@@ -1332,19 +1329,17 @@ Bestätigungswahl
 
 § 117. 1 Schreibt die Kirchenordnung nicht zwingend die Bestätigungswahl an der Urne vor, beschliesst die Kirchenpflege vor Ablauf
 der Amtsdauer, welche Pfarrerinnen und Pfarrer sie den Stimmberechtigten zur Bestätigung vorschlagen will.21
+2 Die Vorschläge der Kirchenpflege werden veröffentlicht.
+
 28
 
 Gesetz über die politischen Rechte (GPR)
 
 161
 
-2
-
-Die Vorschläge der Kirchenpflege werden veröffentlicht.
-Die Vorgeschlagenen gelten als bestätigt, sofern nicht innert 20 Tagen, von der Veröffentlichung an gerechnet, ein Zehntel der Stimmberechtigten bei der Präsidentin oder dem Präsidenten der Kirchenpflege schriftlich das Begehren um Vornahme der Bestätigungswahl an
+3 Die Vorgeschlagenen gelten als bestätigt, sofern nicht innert 20 Tagen, von der Veröffentlichung an gerechnet, ein Zehntel der Stimmberechtigten bei der Präsidentin oder dem Präsidenten der Kirchenpflege schriftlich das Begehren um Vornahme der Bestätigungswahl an
 der Urne stellt. In den Gemeinden mit mehr als 2000 Stimmberechtigten genügen 200 Unterschriften. In der Veröffentlichung wird darauf
 hingewiesen.
-3
 
 § 118.21 1 Die Kirchenpflege ordnet die Bestätigungswahl an der e. Bestätigungswahl an der
 Urne an, wenn
@@ -1375,7 +1370,8 @@ und Form
 allen Teilen konkret formulierter Beschlussentwurf in seiner endgültigen, vollziehbaren Form.
 3 Eine Initiative in der Form der allgemeinen Anregung umschreibt
 das Begehren, ohne den Konkretisierungsgrad gemäss Abs. 2 zu erreichen.
-1. 7. 10 - 69
+
+1. 1. 11 - 71
 
 29
 
@@ -1424,20 +1420,16 @@ der Unterschriftenliste den gesetzlichen Vorschriften nicht entspricht.
 gesetzlichen Vorschriften, erhält das Initiativkomitee Gelegenheit zur
 Verbesserung. Werden die Mängel nicht behoben, verfügt die Direktion die nötigen Änderungen.
 
-c. Veröffentlichung
-
-§ 125.21 1 Die Direktion veröffentlicht den Titel und den Text der
-Initiative sowie die Namen der Mitglieder des Initiativkomitees im
-Amtsblatt.
 30
 
 Gesetz über die politischen Rechte (GPR)
 
 161
 
+§ 125.21 1 Die Direktion veröffentlicht den Titel und den Text der c. VeröffentInitiative sowie die Namen der Mitglieder des Initiativkomitees im lichung
+Amtsblatt.
 2 Mit der Veröffentlichung beginnt die Frist zur Einreichung der
 Unterschriften gemäss Art. 27 KV5.
-
 § 126. 1 Zur Unterzeichnung der Unterschriftenliste gibt die stimm- Unterschriftenberechtigte Person handschriftlich ihren Namen, Vornamen, ihr Ge- sammlung,
 Einreichung
 burtsjahr und ihre Adresse an und fügt ihre Unterschrift bei.
@@ -1467,8 +1459,7 @@ Anliegen der Initiative enthält und noch ein sinnvolles Ganzes ergibt.
 Bereinigung des Initiativtextes beschliessen, sofern die Mehrheit der
 Mitglieder des Initiativkomitees den Änderungen zustimmt.
 2 Der bereinigte Text wird dem Initiativkomitee zugestellt und veröffentlicht.
-
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 31
 
@@ -1539,9 +1530,9 @@ Volksabstimmung über die Initiative statt.
 3 Beschliesst er einen Gegenvorschlag zur Initiative, findet eine
 Volksabstimmung über die beiden Vorlagen statt.
 § 135.21 Hat der Kantonsrat die Ausarbeitung einer Umsetzungs- Umsetzungsvorlage mit oder ohne Gegenvorschlag beschlossen, unterbreitet ihm vorlage
-der Regierungsrat die entsprechende Vorlage innert der in der Ver- a. Antrag des
+der Regierungsrat die entsprechende Vorlage innert der in der Verord- a. Antrag des
 Regierungsrates
-ordnung bezeichneten Frist.
+nung bezeichneten Frist.
 § 136.21 1 Beschliesst der Kantonsrat keine Umsetzungsvorlage, b. Entscheid des
 findet eine Volksabstimmung über die Initiative statt. Der Kantonsrat Kantonsrates
 beschliesst eine Abstimmungsempfehlung.
@@ -1552,7 +1543,8 @@ dem Referendum.
 und einen Gegenvorschlag, findet eine Volksabstimmung über die beiden Vorlagen statt. Im Beleuchtenden Bericht wird ausgeführt, dass
 der Kantonsrat den Gegenvorschlag vorziehe.
 4 Der Kantonsrat beschliesst innert der in der Verordnung bezeichneten Frist.
-1. 7. 10 - 69
+
+1. 1. 11 - 71
 
 33
 
@@ -1645,7 +1637,7 @@ Entscheid des
 a. bei Initiativen in der Form des ausgearbeiteten Entwurfs: Zustim- Kantonsrates
 mung oder Ablehnung der Initiative,
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 35
 
@@ -1736,7 +1728,7 @@ zusammengezählt.
 3 Für die Gültigkeit eines Referendums mit Gegenvorschlag gelten
 im Übrigen die Bestimmungen über Volksinitiativen sinngemäss.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 37
 
@@ -1826,7 +1818,7 @@ h. Gesetz über die Zürcher Kantonalbank: § 14 Abs. 3.
 § 156. Mit Inkrafttreten dieses Gesetzes werden das Wahlgesetz Aufhebung bisvom 4. September 1983 und das Initiativgesetz vom 1. Juni 1969 auf- herigen Rechts
 gehoben.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 39
 
@@ -1897,6 +1889,16 @@ In Kraft seit 1. Januar 2010.
 2010.
 24 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-1. 7. 10 - 69
+25 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 568; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
+26 Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen
+Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 568; ABl 2009,
+1489). In Kraft seit 1. Januar 2011.
+27 Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und
+der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+28 Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und
+der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+1. 1. 11 - 71
 
 41
