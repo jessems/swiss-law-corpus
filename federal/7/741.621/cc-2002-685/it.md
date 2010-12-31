@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su strada (SDR)"
 short: "SDR"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ su strada (SDR)
 
 741.621
 
-del 29 novembre 2002 (Stato 1° gennaio 2010)
+del 29 novembre 2002 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 4, 103 e 106 della legge federale del 19 dicembre 19581
@@ -523,76 +523,32 @@ Abrogazione e modifica del diritto previgente
 strada è abrogata.
 2 Le ordinanze qui appresso sono modificate come segue:
 
+...29
 25
 26
 27
 28
+29
 
 Nuovo testo giusta il n. 18 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 RS 741.41
 Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2189).
 [RU 1985 620, 1989 2482, 1994 3006 art. 36 n. 3, 1995 4425 all. 1 n. II 11 4866,
 1997 422 n. II, 1998 1796 art. 1 n. 18 e art. 6 , 1999 751 n. II, 2002 1183 419].
+Le modifiche possono essere consultate alla RU 2002 4212.
 
 7
 
 741.621
+Art. 30
 
 Circolazione stradale
 
-1. Ordinanza del 4 marzo 199629 concernente le multe disciplinari
-Allegato 1 n. 104 e 105
-…
-2. Ordinanza del 19 giugno 199530 concernente le esigenze tecniche
-per i veicoli stradali
-Art. 1 cpv. 4
-…
-Art. 3 cpv. 3 lett. r
-…
-3. Ordinanza del 19 giugno 199531 concernente gli emolumenti dell’Ufficio
-federale delle strade in materia di legislazione sulla circolazione stradale
-Allegato 1 n. 3
-…
-4. Ordinanza del 20 novembre 195932 sull’assicurazione dei veicoli
-Art. 12 cpv. 1
-…
-5. Ordinanza del 19 giugno 199533 concernente l’approvazione del tipo
-di veicolo stradale
-Appendice 1 n. 2.3 lemma 7
-Abrogato
-6. Ordinanza del 15 giugno 200134 sugli addetti alla sicurezza per il trasporto di
-merci pericolose su strada, per ferrovia e per via navigabile
-Art. 3 lett. b
-…
-
-29
-30
-31
-32
-33
-34
-
-8
-
-RS 741.031. La modifica qui appresso é inserita nell’O menzionata.
-RS 741.41. Le modifiche qui appresso sono inserite nell’O menzionata.
-[RU 1995 3991, 1998 1796 art. 1 n. 3, 2003 3369, 2006 1673 4705 n. II 61.
-RU 2007 5773 art. 9]
-RS 741.31. La modifica qui appresso è inserita nell’O menzionata.
-RS 741.511
-RS 741.622. La modifica qui appresso è inserita nell’O menzionata.
-
-Trasporto di merci pericolose su strada
-
-Art. 30
-
-741.621
-
 Disposizione transitoria
 
-Iscrizioni nelle licenze di circolazione di veicoli cisterna secondo l’articolo 15 35
-dell’ordinanza del 17 aprile 198536 concernente il trasporto di merci pericolose su
+Iscrizioni nelle licenze di circolazione di veicoli cisterna secondo l’articolo 15 30
+dell’ordinanza del 17 aprile 198531 concernente il trasporto di merci pericolose su
 strada sostituiscono il certificato d’ammissione richiesto in virtù dell’ADR fino al
 successivo cambio di detentore o al successivo esame del veicolo.
 Art. 31
@@ -601,34 +557,31 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-35
-36
+30
+31
+
+8
 
 RU 1994 3006
 [RU 1985 620]
 
-9
+Trasporto di merci pericolose su strada
 
 741.621
+Appendice 132
+Appendice 233
+Appendice 334
 
-Circolazione stradale
+32
 
-Appendice 137
-Appendice 238
-Appendice 339
+33
 
-37
+34
 
-38
-
-39
-
-10
-
-Il testo dell’appendice, e le relative modifiche, non é pubblicato né nella RU né nella RS.
+Il testo dell’appendice e le relative modifiche non sono pubblicati né nella RU né nella RS.
 Gli estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica
-(UFCL), Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
-(RU 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735).
+(UFCL), Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
+(RU 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735, 2010 4283).
 Il testo dell’appendice, e le relative modifiche, non é pubblicato né nella RU né nella RS.
 Gli estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica
 (UFCL), Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
@@ -637,3 +590,11 @@ Il testo dell’appendice, e le relative modifiche, non é pubblicato né nella 
 Gli estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica
 (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
 (RU 2002 4224, 2008 5087).
+
+9
+
+741.621
+
+10
+
+Circolazione stradale
