@@ -1,29 +1,29 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2010 par les communes du canton de Genève à l'exception de la commune de Carouge"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2011 par les communes du canton de Genève à l'exception de la commune de Carouge"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/171296/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/171300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
 format: "pdf"
 ---
 
 Arrêté approuvant le nombre de centimes
-additionnels à percevoir pour l’année 2010 par les
+additionnels à percevoir pour l’année 2011 par les
 communes du canton de Genève
-(ArCA-2010)
+(ArCA-2011)
 
 D 3 05.30
 
 Tableau historique
-du 27 janvier 2010
-(Entrée en vigueur : 1 er janvier 2010)
+du 26 janvier 2011
+(Entrée en vigueur : 1 er janvier 2011)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT,
 vu l’article 74 de la loi sur l’administration des communes, du 13 avril 1984,
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2010, sont
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2011, sont
 approuvées :
 Communes
 
@@ -51,11 +51,11 @@ Avusy
 
 Bardonnex
 
-40
+41
 
 Bellevue
 
-43
+42
 
 Bernex
 
@@ -77,10 +77,7 @@ Chancy
 
 51
 
-Chêne-Bougeries
-
-34
-
+Chêne-Bougeries 34
 Chêne-Bourg
 
 46
@@ -112,7 +109,7 @@ Dardagny
 
 Genthod
 
-25
+25(1)
 
 Grand-Saconnex
 
@@ -144,7 +141,7 @@ Meinier
 
 Meyrin
 
-45
+43(2)
 
 Onex
 
@@ -156,7 +153,7 @@ Perly-Certoux
 
 Plan-les-Ouates
 
-40
+37
 
 Pregny-Chambésy 32
 Presinge
@@ -197,11 +194,11 @@ Vernier
 
 Versoix
 
-49
+48
 
 Veyrier
 
-39
+38
 
 RSG
 
@@ -211,38 +208,19 @@ Date d'adoption Entrée en vigueur
 
 D 3 05.30
 
-ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2010 par les communes
+ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2011 par les communes
 du canton de Genève
 
-27.01.2010
+26.01.2011
 
-01.01.2010
+01.01.2011
 
-17.02.2010
+02.03.2011
+27.07.2011
 
-01.01.2010
+01.01.2011
+01.01.2011
 
-Modification et arrêté ultérieur :
-1. Ville de Genève
-
-RSG
-
-Intitulé
-
-Date d'adoption Entrée en vigueur
-
-D 3 05.30
-
-ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2010 par les communes
-du canton de Genève
-
-27.01.2010
-
-01.01.2010
-
-17.02.2010
-
-01.01.2010
-
-Modification et arrêté ultérieur :
-1. Ville de Genève
+Modifications et arrêtés ultérieurs :
+1. Ville de Genève, Genthod
+2. Meyrin
