@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/44436/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44438/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -38,47 +38,46 @@ continue e perfezionamenti professionali riconosciuti dal comune
 competente, più le spese di vitto e alloggio nel caso in cui non sia
 possibile far rientro a casa;
 h) le spese per la partecipazione a misure di integrazione.
-Art. 3
+Art. 3 3)
 Il forfait per il mantenimento ammonta a
 Grandezza del nucleo familiare
 1 persona
 2 persone
 3 persone
-per ogni persona supplementare
+4 persone
 
 Forfait
 
 Forfait per mese
 fr.
-960.–
+977.–
 fr.
-1 469.–
+1 495.–
 fr.
-1 786.–
+1 818.–
 fr.
-269.–
+2 092.–
 
 1) CSC 110.100
 2) CSC 546.250
+3) Testo giusta DG del 14 dicembre 2010; entrato in vigore il 1° gennaio 2011
 
-1.1.2008
+1.1.2011
 
 1
 
 546.270
 
+Disposizioni esecutive della legge cantonale sull'assistenza
+per ogni persona supplementare
+
 Parte non
 computabile del
 reddito
 
-Quota di sostanza
-lasciata a libera
-disposizione
+fr.
 
-Assegno
-integrativo
-
-Disposizioni esecutive della legge cantonale sull'assistenza
+274.–
 
 Art. 4
 1 1)
@@ -100,10 +99,15 @@ fr.
 prestazione lavorativa dell'80% e più
 fr.
 500.–
-2
 Nel calcolo del bisogno di assistenza la parte non computabile del reddito deve essere dedotta dal reddito lavorativo per altri sei mesi dopo che
 la persona assistita è in grado di provvedere con i propri mezzi al proprio
 mantenimento e a quello dei propri familiari.
+2
+
+Quota di sostanza
+lasciata a libera
+disposizione
+
 Art. 5
 1
 Le seguenti quote di sostanza non devono essere computate nel calcolo
@@ -118,10 +122,15 @@ minori
 fr.
 2 000.–
 massimo per famiglia
-fr. 10 000.–
-2
+fr.
+10 000.–
 Il mobilio e gli effetti personali non devono essere considerati nel
 calcolo della sostanza.
+2
+
+Assegno
+integrativo
+
 Art. 6
 1
 Alle persone non esercitanti un'attività lavorativa deve essere versato un
@@ -133,35 +142,34 @@ settimana;
 – 300 franchi mensili con un volume di cinque giornate alla settimana.
 b) 2)se comprovano di svolgere un lavoro di pubblica utilità assegnato o
 riconosciuto dal comune competente
-– 100 franchi con un'attività di 20 fino a 40 ore al mese;
-– 200 franchi con un'attività di 41 fino a 70 ore al mese;
 1) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 2) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
 2
 
-1.1.2008
+1.1.2011
 
 Disposizioni esecutive della legge cantonale sull'assistenza
 
 546.270
 
+– 100 franchi con un'attività di 20 fino a 40 ore al mese;
+– 200 franchi con un'attività di 41 fino a 70 ore al mese;
 – 300 franchi con un'attività di più di 70 ore al mese.
+2
 Alle persone alle quali, malgrado la comprovata disponibilità, il comune
 competente non può presentare un'offerta integrativa corrispondente alle
 loro capacità fisiche o psichiche, deve essere versato un assegno integrativo di 100 franchi al mese.
 3 1)
 Alle famiglie monoparentali deve essere versato un assegno integrativo di 200 franchi al mese fino al compimento del terzo anno d'età del
 bambino più piccolo.
-2
-
 Art. 7
 Il limite massimo per parti non computabili del reddito e assegni integra- Limite massimo
 parti non
 tivi ammonta complessivamente a 650 franchi per nucleo familiare e per
 computabili del
-mese.
 reddito e assegni
+mese.
 integrativi
 
 Art. 8
@@ -172,8 +180,8 @@ alloggio giudicate eccessivamente elevate devono essere finanziate soltanto fino
 mesi.
 Art. 9
 I premi di assicurazioni complementari devono di regola essere conside- Assicurazioni
-rati soltanto fino al prossimo termine di disdetta possibile. Deve essere complementari
-dedotta una franchigia fino a 30 franchi al mese.
+rati soltanto fino al prossimo termine di disdetta possibile. Deve essere de- complementari
+dotta una franchigia fino a 30 franchi al mese.
 Art. 10
 1
 Per il calcolo del diritto all'assistenza di adolescenti e giovani adulti fino Adolescenti e
@@ -186,22 +194,22 @@ giovani adulti.
 Gli adolescenti e i giovani adulti hanno un proprio diritto all'assistenza
 se sono sposati o se non si può pretendere che vivano con i genitori. Per il
 calcolo del diritto all'assistenza di adolescenti e giovani adulti con un proprio diritto all'assistenza devono essere considerate le spese effettive, al
-massimo però le quote per un nucleo familiare composto di due persone
-calcolate per una persona.
 
 1) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
-1.1.2008
+1.1.2011
 
 3
 
 546.270
 
 Disposizioni esecutive della legge cantonale sull'assistenza
+massimo però le quote per un nucleo familiare composto di due persone
+calcolate per una persona.
+3
 Il comune competente può anticipare le prestazioni dei genitori e dei
 parenti tenuti al mantenimento che si rifiutano di ottemperare ai propri
 obblighi.
-3
 
 Persone con
 procedura d'asilo
@@ -247,8 +255,6 @@ una persona non è disposta a svolgere un lavoro assegnato dal
 comune, corrispondente alle sue capacità fisiche e psichiche, o a
 partecipare a un programma occupazionale, di inserimento o di
 formazione, di formazione continua e di perfezionamento professionale ordinato dal comune;
-b) in caso di inadempienza grave ai doveri personali;
-c) in caso di violazione della legge.
 1) Testo giusta DG dell'11 dic. 2007; entrato in vigore il 1° gen. 2008
 2) Introduzione giusta DG dell'11 dic. 2007; entrata in vigore il 1° gen. 2008
 3) Introduzione giusta DG del 12 dic. 2006; entrata in vigore il 1° gen. 2007
@@ -258,11 +264,16 @@ c) in caso di violazione della legge.
 
 4
 
-1.1.2008
+1.1.2011
 
 Disposizioni esecutive della legge cantonale sull'assistenza
+b)
+c)
 
 546.270
+
+in caso di inadempienza grave ai doveri personali;
+in caso di violazione della legge.
 
 Art. 12
 I servizi sociali sono tenuti a notificare immediatamente al comune Obbligo di
@@ -277,6 +288,6 @@ Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2006. Entrat
 I casi di assistenza in corso devono essere gestiti dal 1° marzo 2006 in
 base alle presenti disposizioni esecutive.
 
-1.1.2008
+1.1.2011
 
 5

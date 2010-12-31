@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/44436/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44438/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ furmaziuns supplementaras renconuschids da la vischnanca
 cumpetenta plus ils custs per l'alloschi e per la dunsena en cas ch'ina
 dimora ordaifer è necessaria;
 h) custs per participar a mesiras d'integraziun.
-Art. 3
+Art. 3 3)
 Basegn
 Il basegn fundamental per l'existenza importa en cas da:
 fundamental
@@ -47,24 +47,27 @@ grondezza da la chasada
 pauschala per mais
 1 persuna
 fr.
-960.–
+977.–
 2 persunas
 fr.
-1 469.–
+1 495.–
 3 persunas
 fr.
-1 786.–
-per mintga ulteriura persuna
-fr.
-269.–
+1 818.–
 1) DG 110.100
 2) DG 546.250
+3) versiun tenor CR dals 14 da december 2010; entrà en vigur il 1. da schaner 2011
 
-1-1-2008
+1-1-2011
 
 1
 
 546.270
+
+Disposiziuns executivas tar la lescha chantunala da sustegn
+grondezza da la chasada
+4 persunas
+per mintga ulteriura persuna
 
 Import d'entrada
 liber da taglia
@@ -76,7 +79,11 @@ taglia
 Supplement
 d'integraziun
 
-Disposiziuns executivas tar la lescha chantunala da sustegn
+pauschala per mais
+fr.
+2 092.–
+fr.
+274.–
 
 Art. 4
 1 1)
@@ -139,9 +146,6 @@ emna;
 – 300 francs per mais tar ina dimensiun da tschintg dis per emna;
 b) 2)sch'ellas exequeschan cumprovadamain ina lavur d'utilitad publica
 attribuida u renconuschida da la vischnanca cumpetenta:
-– 100 francs en cas d'ina activitad da 20 fin 40 uras per mais;
-– 200 francs en cas d'ina activitad da 41 fin 70 uras per mais;
-– 300 francs en cas d'ina activitad da passa 70 uras per mais.
 1
 
 1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
@@ -149,12 +153,19 @@ attribuida u renconuschida da la vischnanca cumpetenta:
 
 2
 
-1-1-2008
+1-1-2011
 
 Disposiziuns executivas tar la lescha chantunala da sustegn
 
 546.270
 
+–
+–
+–
+
+100 francs en cas d'ina activitad da 20 fin 40 uras per mais;
+200 francs en cas d'ina activitad da 41 fin 70 uras per mais;
+300 francs en cas d'ina activitad da passa 70 uras per mais.
 2
 A persunas, a las qualas la vischnanca cumpetenta na po betg offrir ina
 purschida d'integraziun che correspunda a lur capacitads fisicas e
@@ -165,7 +176,6 @@ mais.
 A persunas ch'educheschan sulettas sto vegnir pajada ina contribuziun
 d'integraziun da 200 francs per mais, e quai fin che l'uffant il pli giuven ha
 accumplì ses terz onn da vegliadetgna.
-
 Art. 7
 La limita superiura per ils imports d'entrada libers da taglia e per ils Limita superiura
 ils imports
@@ -202,24 +212,22 @@ per persunas giuvnas creschidas.
 Giuvenils e persunas giuvnas creschidas han in dretg da sustegn
 independent, sch'els èn maridads u sch'igl è per els insupportabel d'abitar
 en la chasada dals geniturs. Per calcular il dretg da sustegn da giuvenils e
-da persunas giuvnas creschidas cun in dretg da sustegn independent, ston
-vegnir applitgads ils custs effectivs, maximalmain dentant las tariffas per
-ina chasada da duas persunas convertidas sin ina persuna singula.
-
 1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
-1-1-2008
+1-1-2011
 
 3
 
 546.270
 
 Disposiziuns executivas tar la lescha chantunala da sustegn
+da persunas giuvnas creschidas cun in dretg da sustegn independent, ston
+vegnir applitgads ils custs effectivs, maximalmain dentant las tariffas per
+ina chasada da duas persunas convertidas sin ina persuna singula.
+3
 La vischnanca cumpetenta po anticipar las prestaziuns dals geniturs e da
 parents cun obligaziun da mantegniment che refuseschan d'ademplir lur
 obligaziuns.
-
-3
 
 Persunas che sa
 chattan en ina
@@ -235,6 +243,7 @@ prestaziuns da
 sustegn
 
 Art. 10a 1)
+1
 A persunas che sa chattan en ina procedura d'asil sco er a persunas
 admessas provisoricamain paja l'uffizi da fatgs da polizia e da dretg civil
 las prestaziuns da sustegn ch'èn necessarias. I vegn concedida maximalmain la pauschala d'agid social che la confederaziun paja als chantuns.
@@ -243,8 +252,6 @@ Persunas ch'èn admessas provisoricamain e che sa trategnan dapi passa
 7 onns en Svizra dapi lur entrada en Svizra, ston vegnir sustegnidas da la
 vischnanca cumpetenta tenor ils medems princips sco quels che la
 confederaziun applitgescha per requirentas e per requirents d'asil.
-1
-
 Art. 10b 3)
 1 5)
 A persunas, da las qualas la dumonda d'asil è vegnida refusada cun
@@ -263,9 +270,6 @@ cumpetenta durant maximalmain dudesch mais, e quai per tschintg fin 15
 pertschient:
 a) 6)en cas da stentas d'integraziun insuffizientas, en spezial, sch'ina
 persuna n'è betg pronta da prestar ina lavur ch'è vegnida attribuida ad
-ella da la vischnanca e che correspunda a sias capacitads fisicas e
-psichicas u sch'ella n'è betg pronta da sa participar ad in program
-d'occupaziun, d'engaschament u ad in program da scolaziun, da
 
 1) versiun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner 2008
 2) integraziun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner
@@ -280,7 +284,7 @@ d'occupaziun, d'engaschament u ad in program da scolaziun, da
 
 4
 
-1-1-2008
+1-1-2011
 
 Disposiziuns executivas tar la lescha chantunala da sustegn
 
@@ -289,6 +293,9 @@ c)
 
 546.270
 
+ella da la vischnanca e che correspunda a sias capacitads fisicas e
+psichicas u sch'ella n'è betg pronta da sa participar ad in program
+d'occupaziun, d'engaschament u ad in program da scolaziun, da
 perfecziunament e da furmaziun supplementara ch'è vegnì ordinà da
 la vischnanca;
 en cas da greva violaziun da las obligaziuns;
@@ -307,6 +314,6 @@ Questas disposiziuns executivas entran en vigur il 1. da schaner 2006.
 2
 Ils cas da sustegn pendents ston vegnir liquidads tenor questas disposiziuns executivas a partir dal 1. da mars 2006.
 
-1-1-2008
+1-1-2011
 
 5
