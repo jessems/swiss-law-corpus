@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "637.301"
 title: "Arrêté d'exécution des prescriptions fédérales sur l'impôt anticipé"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57866/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10952"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'exécution des prescriptions fédérales sur l'impôt
 anticipé
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'impôt anticipé, du 13 octobre 19651);
@@ -33,7 +34,9 @@ arrête:
 Article premier4) Toutes les opérations relatives à l'impôt anticipé sont
 effectuées sous la direction et la surveillance du chef du Département de la
 justice, de la sécurité et des finances.
-Art. 2 1Le service chargé de recevoir les demandes en remboursement de
+1
+
+Art. 2 Le service chargé de recevoir les demandes en remboursement de
 l'impôt anticipé et de statuer sur ces demandes est l'office cantonal de l'impôt
 anticipé, qui est rattaché à l'administration cantonale des contributions.
 2
@@ -42,7 +45,7 @@ Ledit office est chargé en outre d'adresser à la Confédération le relevé de
 montants d'impôt anticipé qu'il a remboursés.
 Art. 35) 1Toute décision rendue sur réclamation par l'office cantonal de l'impôt
 anticipé peut, dans le délai et dans les formes prévus par les prescriptions
-fédérales, faire l'objet d'un recours au Tribunal administratif.
+fédérales, faire l'objet d'un recours au Tribunal cantonal.
 2
 
 Lorsque la décision de remboursement est liée à une décision de taxation, la
@@ -54,7 +57,6 @@ Art. 46) Le Département de la justice, de la sécurité et des finances est
 compétent pour attaquer devant le Tribunal fédéral, par la voie de la demande
 de droit administratif, les réductions provisoires, ordonnées par l'Administration
 fédérale des contributions, des montants réclamés à la Confédération par
-
 RLN III 808
 1)
 RS 642.21
@@ -65,7 +67,9 @@ RSN 637.30
 4)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 5)
-Teneur selon A du 27 juin 1980 (RLN VII 699)
+Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 22 décembre 2010 (FO 2010 N° 51)
+er
+avec effet au 1 janvier 2011
 6)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
@@ -102,7 +106,9 @@ Art. 9
 
 1
 
-Le présent arrêté entre en vigueur avec effet au 1er janvier 1967.
+er
+
+Le présent arrêté entre en vigueur avec effet au 1 janvier 1967.
 
 2
 
@@ -125,5 +131,6 @@ Arrêté approuvé par le Conseil fédéral le 13 mai 1967.
 2
 
 RLN III 407; actuellement L du 21 mars 2000 (RSN 631.0)
-Teneur selon A du 8 mai 1985 avec effet au 1er janvier 1985 (RLN XI 55)
+er
+Teneur selon A du 8 mai 1985 avec effet au 1 janvier 1985 (RLN XI 55)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
