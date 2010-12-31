@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.6"
 title: "Gesetz über die amtliche Vermessung und Geoinformation"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/98016/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/98018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19223"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ format: "pdf"
 -1-
 
 Gesetz
-über die amtliche Vermessung
-und Geoinformation
+über die amtliche Vermessung und Geoinformation
 vom 16. März 2006
 ______________________________________________________________
 Der Grosse Rat des Kantons Wallis
@@ -60,7 +59,7 @@ j) den Honorartarif für den Unterhalt und die Nachführung der amtlichen
 Vermessung.
 
 2. Abschnitt: Organisation
-Art. 31
+Art. 3
 Staatsrat
 1
 Der Staatsrat ist verantwortlich für die amtliche Vermessung.
@@ -73,27 +72,37 @@ c) er ernennt die Mitglieder der Nomenklaturkommission;
 d) er bestimmt die Gebiete mit dauernden Bodenverschiebungen;
 e) er vergibt die Vermessungs- und Nachführungsarbeiten der amtlichen
 Vermessung;
-f) er schliesst im Rahmen seiner Finanzkompetenzen die zwischen dem Departement und dem Bund ausgehandelten Programmvereinbarungen (Leistungsaufträge) ab.
-Art. 41
+f) er schliesst im Rahmen seiner Finanzkompetenzen die zwischen dem Departement und dem Bund ausgehandelten Programmvereinbarungen (Leistungsaufträge) ab. 1
+Art. 4
 Departement
 Das für die amtliche Vermessung zuständige Departement hat folgende Aufgaben:
-a) es handelt mit dem Bund die Programmvereinbarungen (Leistungsaufträge) aus und legt die Realisierungspläne fest;
+a) es handelt mit dem Bund die Programmvereinbarungen (Leistungsaufträge) aus und legt die Realisierungspläne fest;2
 b) nach Anhören der Gemeinde ordnet es die Durchführung der Vermarkung,
 der Ersterhebung der Daten, der Erneuerung der Vermessung und die periodische Nachführung an;
 c) es verordnet die öffentliche Auflage der Skizzen der Grenzfeststellung;
 d) es verordnet die öffentliche Auflage der Vermessungsdokumente;
 e) es stellt die Koordination zwischen Grundbuch, Vermessung und Steuerbehörden sicher.
-Art. 51
+
+1
+
+Fassung gemäss Ziff II/2 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+2
+Fassung gemäss Ziff II/2 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+
+211.6
+-3Art. 5
 Dienststelle
 1
 Die für die Geomatik zuständige Dienststelle (nachfolgend Dienststelle genannt) hat namentlich folgende Aufgaben:
 a) sie beteiligt sich gemäss den Weisungen des Departements und den Richtlinien des Staatsrates an der Vorbereitung der Programmvereinbarungen
-(Leistungsaufträge) und der Realisierungspläne;
+(Leistungsaufträge) und der Realisierungspläne; 3
 b) sie ist verantwortlich für die Lagefixpunkte 2 und die Höhenfixpunkte 2
 sowie für den Übersichtsplan;
-
-211.6
--3c) sie beaufsichtigt die Geometer sowie ihre Büros;
+c) sie beaufsichtigt die Geometer sowie ihre Büros;
 d) sie erstellt und unterzeichnet die Vermessungs- und Nachführungsverträge;
 e) sie bewilligt die kommerzielle Nutzung von Daten der amtlichen Vermessung;
 f) sie ist mit der Aufsicht von Vermessungsarbeiten beauftragt, die auf Grund
@@ -127,7 +136,14 @@ Er nimmt bei der Festsetzung des Vermessungsprogramms teil.
 Er genehmigt die durch die Nomenklaturkommission festgesetzten Flurnamen.
 4
 Er bestimmt die Gemeindegrenzen im Einverständnis mit den Nachbargemeinden.
-Art. 8
+3
+
+Fassung gemäss Ziff II/2 des Gesetzes über die Umsetzung der Neugest altung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+
+211.6
+-4Art. 8
 Vermessungskommission
 1
 Bei der Grenzfestlegung, der Ersterhebung der Daten oder der Erneuerung
@@ -139,9 +155,7 @@ Sekretariat wird durch die Gemeinde sichergestellt.
 3
 Die Kommission hat die Aufgabe, bei der Grenzfeststellung mitzuhelfen, die
 Einsprachen zu behandeln und die notwendigen Bekanntmachungen zu erlassen.
-
-211.6
--4Art. 9
+Art. 9
 Geoinformationssystem
 1
 Das kantonale Geoinformationssystem soll die rationelle Verwaltung und die
@@ -185,7 +199,10 @@ Kantonale Fixpunkte müssen ins Grundbuch eingetragen werden.
 4
 Die Beschränkung des Eigentums ist auf Gesuch der Dienststelle kostenlos
 im Grundbuch anzumerken.
-5
+
+211.6
+-55
+
 Eine Entschädigung wird nur geschuldet, wenn die Nutzung des Grundstücks
 erheblich eingeschränkt wird. Im Streitfall wird die Entschädigung im Enteignungsverfahren festgesetzt.
 Art. 12
@@ -196,10 +213,7 @@ Die Arbeitsvergabe erfolgt gemäss den kantonalen Bestimmungen über das
 2
 Unter Vorbehalt der Ausnahmen gemäss Absatz 3 muss die Ausführung der
 amtlichen Vermessungsarbeiten eidgenössisch patentierten IngenieurGeometern anvertraut werden.
-
-211.6
--53
-
+3
 Im Bereich der Informationsebenen „Bodenbedeckung“, „Einzelobjekte“ und
 „Höhen“ können die Arbeiten durch andere Vermessungsfachleute ausgeführt
 werden, soweit es sich nicht um den Unterhalt und die Nachführung der amtlichen Vermessung handelt.
@@ -237,8 +251,10 @@ ordnungsgemässen Vorladung nicht, so wird die Grenzfeststellung von der
 Vermessungskommission in Zusammenarbeit mit dem beauftragten eidgenössisch patentierten Ingenieur-Geometer kostenpflichtig zu Lasten der Eigentümer vorgenommen, welche durch einen Entscheid betroffen sind.
 4
 Ausserhalb von Bauzonen kann die Dienststelle bestimmen, dass die Grenzen gestützt auf Pläne, Luftbilder oder andere geeignete Grundlagen festgestellt werden.
-Art. 16
-Öffentliche Auflage
+
+211.6
+-6Art. 16
+Öffentliche Auflage (Vermarkung)
 1
 Das Departement ordnet eine öffentliche Auflage der Skizzen der Grenzfeststellung während einer Dauer von 30 Tagen an.
 2
@@ -247,12 +263,10 @@ gesetzt.
 3
 Sie können innerhalb der Auflagefrist gegen die Grenzfeststellung bei der
 Vermessungskommission begründete Einsprache erheben.
-
-211.6
--64
-
+4
 Gegen den Einspracheentscheid können die Eigentümer innert 30 Tagen
-beim zuständigen Zivilrichter Klage erheben.
+beim Zivilrichter Klage erheben. Die Schweizerische Zivilprozessordnung ist
+anwendbar. 4
 Art. 17
 Grenzzeichen
 1
@@ -268,7 +282,7 @@ Art. 18
 Ersterhebung
 Als Ersterhebung gilt die Erstellung der Bestandteile der amtlichen Vermessung in Gebieten ohne definitiv anerkannte amtliche Vermessung und in Gebieten im Sinne von Artikel 51 Absätze 3 und 4 der eidgenössischen Verordnung über die amtliche Vermessung. Die Ersterhebung wird durch das Departement, nach Anhören der Gemeinde, angeordnet.
 Art. 19
-Öffentliche Auflage
+Öffentliche Auflage (Ersterhebung und Erneuerung)
 1
 Nach der Verifikation durch die Dienststelle und der Vorprüfung durch die
 Eidgenössische Vermessungsdirektion ordnet das Departement eine öffentliche Auflage der amtlichen Vermessungsdokumente während einer Dauer von
@@ -281,7 +295,14 @@ Sie können innerhalb der Auflagefrist gegen die Dokumente der amtlichen
 Vermessung bei der Vermessungskommission begründete Einsprache erheben.
 4
 Gegen den Einspracheentscheid können die Eigentümer innert 30 Tagen
-beim zuständigen Zivilrichter Klage erheben.
+beim Zivilrichter Klage erheben. Die Schweizerische Zivilprozessordnung ist
+4
+
+Fassung gemäss Art. 10 Ziff. 7 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO) vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr.
+26/2010)
+
+211.6
+-7anwendbar. 5
 Art. 20
 Erneuerung
 1
@@ -292,9 +313,6 @@ b) die technische Erneuerung für die Anpassung an ein neues Datenmodell
 einer amtlichen Vermessung, welche nach den Bestimmungen der Verordnung über die amtliche Vermessung erstellt wurde.
 2
 Sofern die Eigentümer in ihren Rechten nicht betroffen sind, wird keine öffentliche Auflage mit Einspracheverfahren durchgeführt.
-
-211.6
--7-
 
 3. Kapitel: Unterhalt, Nachführung
 1. Abschnitt: Allgemeine Bestimmungen
@@ -322,7 +340,13 @@ Art. 23
 Fixpunkte
 1
 Die Eigentümer achten auf den Zustand der auf ihren Grundstücken angebrachten Fixpunkte. Dasselbe gilt für den Kanton, die Gemeinden, die öffentlich-rechtlichen Anstalten und Körperschaften und die konzessionierten Unternehmungen, wenn sie auf fremdem Grundstück Arbeiten ausführen oder
-ausführen lassen.
+5
+
+Fassung gemäss Art. 10 Ziff. 7 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO) vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr.
+26/2010)
+
+211.6
+-8ausführen lassen.
 2
 Die Eigentümer informieren unverzüglich den amtlichen Geometer oder die
 Dienststelle, wenn:
@@ -340,10 +364,7 @@ Grenzzeichen
 1
 Die Eigentümer müssen die Grenzzeichen ihrer Grundstücke in gutem Zustand erhalten. Dasselbe gilt für den Kanton, die Gemeinden, die öffentlichrechtlichen Anstalten und Körperschaften und die konzessionierten Unternehmungen, wenn sie auf fremdem Grundstück Arbeiten durchführen oder
 ausführen lassen.
-
-211.6
--82
-
+2
 Einzig der amtliche Geometer ist berechtigt, Grenzzeichen wiederherzustellen.
 Art. 25
 Dokumente und andere Datenträger
@@ -370,7 +391,10 @@ Die Kosten der Aufhebung der Mutation und der allfälligen Rückvermarkung träg
 Art. 27
 Laufende Nachführung
 1
-Die Gemeinden oder der Kanton informieren jährlich den amtlichen Geometer über ausgeführte Bauten und andere Elemente, die der Nachführungspflicht unterliegen.
+Die Gemeinden oder der Kanton informieren jährlich den amtlichen Geometer über ausgeführte Bauten und andere Elemente, die der Nachführungs-
+
+211.6
+-9pflicht unterliegen.
 2
 Nicht als laufende Nachführungen gelten:
 a) Landumlegungen und Grenzregulierungen;
@@ -387,9 +411,6 @@ Dienststelle und dem amtlichen Geometer zuzustellen.
 2
 Der amtliche Geometer ist nach der Meldung verpflichtet, diese Mutation
 innerhalb eines Monats nachzuführen.
-
-211.6
--9-
 
 4. Abschnitt: Berichtigung
 Art. 30
@@ -413,6 +434,9 @@ Die Daten der amtlichen Vermessung sind öffentlich.
 Der amtliche Geometer und die Dienststelle sind zuständig für die Datenabgabe.
 3
 Die offiziellen Situationspläne sind durch den amtlichen Geometer zu datieren und zu unterzeichnen.
+
+211.6
+- 10 -
 
 4. Kapitel: Kostenverteilung
 Art. 33
@@ -438,10 +462,7 @@ b) ein Sechstel der Kosten nach Massgabe der Anzahl der Eigentümer;
 c) ein Sechstel der Kosten nach Massgabe der Parzellenfläche;
 d) die Hälfte der Kosten nach Massgabe der Anzahl neuen Grenzzeichen.
 6
-Kostenpflichtig sind die jeweiligen Eigentümer zum Zeitpunkt der Rech-
-
-211.6
-- 10 nungsstellung. Die Kostenfestlegung erfolgt durch Verfügung der Gemeinde,
+Kostenpflichtig sind die jeweiligen Eigentümer zum Zeitpunkt der Rechnungsstellung. Die Kostenfestlegung erfolgt durch Verfügung der Gemeinde,
 gegen welche Einsprache bei der Gemeinde erhoben werden kann.
 7
 Verlangt der Eigentümer das Anbringen von Grenzzeichen, obwohl grundsätzlich auf das Anbringen solcher Grenzzeichen verzichtet wird, trägt er die
@@ -469,7 +490,10 @@ aufgeteilt:
 a) ein Drittel der Kosten nach Massgabe der Anzahl der Parzellen;
 b) ein Drittel der Kosten nach Massgabe der Anzahl der Eigentümer;
 c) ein Drittel der Kosten nach Massgabe der Parzellenfläche.
-5
+
+211.6
+- 11 5
+
 Kostenpflichtig sind die jeweiligen Eigentümer zum Zeitpunkt der Rechnungsstellung. Die Kostenfestlegung erfolgt durch Verfügung der Gemeinde,
 gegen welche Einsprache bei der Gemeinde erhoben werden kann.
 6
@@ -491,9 +515,7 @@ die anrechenbaren Kosten und verlangt von der Gemeinde nach Massgabe des
 Arbeitsfortschritts Akontozahlungen.
 4
 Die Kosten der technischen Erneuerung gehen zu Lasten des Kantons.
-
-211.6
-- 11 Art. 36
+Art. 36
 Unterhalt
 1
 Die Kosten der Wiederherstellung der Fixpunkte und Grenzzeichen trägt
@@ -523,7 +545,10 @@ Die Kosten der periodischen Nachführung tragen der Bund und der Kanton.
 Art. 39
 Berichtigung
 1
-Die Eigentümer tragen die Kosten der Berichtigungen in den Vermessungsdokumenten, die sie durch Nachlässigkeit, falsche Angaben oder Unterlassen
+Die Eigentümer tragen die Kosten der Berichtigungen in den Vermessungs-
+
+211.6
+- 12 dokumenten, die sie durch Nachlässigkeit, falsche Angaben oder Unterlassen
 von Informationsmitteilungen verursacht haben.
 2
 Die Berichtigungskosten gehen zu Lasten der Geometer oder anderer Vermessungsfachleute, sofern sie diese verursacht haben.
@@ -531,7 +556,9 @@ Die Berichtigungskosten gehen zu Lasten der Geometer oder anderer Vermessungsfac
 Der Kanton trägt die übrigen Berichtigungskosten, welche durch die Absätze
 1 und 2 nicht erfasst sind.
 4
-Die Dienststelle stellt durch Verfügung die Verursacher und die zu übernehmenden Kosten fest.
+Bei fehlender schriftlicher Zustimmung entscheidet die Dienststelle. Die
+Eigentümer können innert einer Frist von 30 Tagen beim Zivilrichter Klage
+erheben. Die Schweizerische Zivilprozessordnung ist anwendbar.6
 Art. 40
 Pauschale Abgeltungen
 Anstelle der Kantonsbeiträge für die Vermarkung, für die Ersterhebung und
@@ -542,9 +569,7 @@ Art. 41
 Verwaltungsrechtliche Klage
 Betroffene Gemeinden, die den Entscheid betreffend der Feststellung von
 Gemeindegrenzen nicht anerkennen, können innert 30 Tagen beim Kantonsgericht eine verwaltungsrechtliche Klage einreichen.
-
-211.6
-- 12 Art. 42
+Art. 42
 Verwaltungsbeschwerde
 Gegen Verfügungen und Einspracheentscheide in Anwendung dieses Gesetzes
 kann innert 30 Tagen Beschwerde beim Staatsrat eingereicht werden. Vorbehalten bleiben die Fälle, für welche ausdrücklich der zivilrechtliche Rechtsweg vorgeschrieben ist.
@@ -564,7 +589,13 @@ der amtlichen Vermessung vom 11. Oktober 1995 werden aufgehoben.
 2
 Aufgehoben werden ebenfalls:
 - das Reglement betreffend die Organisation des kantonalen technischen
-Vermessungsamtes des Grundbuches vom 17. September 1912;
+6
+
+Fassung gemäss Art. 10 Ziff. 7 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO) vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr.
+26/2010)
+
+211.6
+- 13 Vermessungsamtes des Grundbuches vom 17. September 1912;
 - der Beschluss betreffend die Erhebung von Gebühren bei der Abgabe von
 Protokollauszügen der trigonometrischen Punkte mit Koordinaten sowie der
 Nivellementspunkte vom 31. Mai 1989;
@@ -587,35 +618,23 @@ Das Gesetz findet ebenfalls Anwendung auf alle laufenden Arbeiten, mit
 Ausnahme der Bevorschussung der Vermarkung. Diese wird durch die Gemeinden sichergestellt.
 2
 Der Kanton übernimmt für die Jahre 2007 und folgende den zuvor gekürzten
-Bundesanteil der Subventionen für die Ersterhebung in der Bauzone der Gemeinden Ausserberg, Nendaz und Unterbäch.
-
-211.6
-- 13 Art. 47
-Referendum und Inkrafttreten
+Bundesanteil der Subventionen für die Ersterhebung in der Bauzone der Gemeinden Ausserberg, Nendaz und Unterbäch. 7
+Art. 47 Referendum und Inkrafttreten
 1
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
 Der Staatsrat setzt das Inkrafttreten des vorliegenden Gesetzes nach dessen
-Genehmigung durch den Bundesrat fest.
+Genehmigung durch den Bundesrat fest.8
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 16. März
 2006.
 Der Präsident des Grossen Rates: Marcel Mangisch
 Der Chef des Parlamentsdienstes: Claude Bumann
-Titel und Änderungen
-G über die amtliche Vermessung und Geoin formation vom 16. März 2006
-1
-Änderung vom 13. September 2007: n.W.: Art. 3
-bis 5, 46 (gültig bis 31.12.2010)
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Publikation
+7
 
-In Kraft
-
-GS/VS 2006, 10
-
-15.7.2006
-
-Abl. Nr. 52/2007
-
-1.1.2008
+Fassung gemäss Ziff II/2 des Gesetzes über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
+vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+8
+Inkrafttreten am 1. Juli 2006 gemäss Beschluss vom 29. Juni 2006 (GS/VS 2006, 10
+und 307)
