@@ -3,342 +3,102 @@ jurisdiction: "UR"
 number: "30.2311"
 title: "Kantonale Lebensmittelverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/88629/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/256760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17934"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-30.2311
-KANTONALE LEBENSMITTELVERORDNUNG (KLMV)
-(vom 11. Februar 1998 1 ; Stand am 1. Januar 2007)
+Kantonale Lebensmittelverordnung (KLMV)
+
+Vom 17. November 2010 (Stand 1. Januar 2011)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 39 des Bundesgesetzes über Lebensmittel und
-Gebrauchsgegenstände (LMG) 2 und auf Artikel 90 Absatz 2 der Kantonsverfassung 3 ,
-beschliesst:
-1. Abschnitt:
 
-Gegenstand, Geltungsbereich und Begriffe
+gestützt auf Artikel 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG, SR 817.0) und auf Artikel 90 Absatz 2 der Verfassung des Kantons Uri (RB 1.1101),
 
-Artikel 1
-1 Diese
-
-Verordnung vollzieht das Bundesgesetz über Lebensmittel und
-Gebrauchsgegenstände 4 und dessen Ausführungserlasse.
-2 Besondere Vorschriften des kantonalen Rechts bleiben vorbehalten.
-2. Abschnitt:
+beschliesst
 
-Organisation und Aufgaben
+###### Artikel 1 Gegenstand
 
-Artikel 2
-
-Regierungsrat
+<sup>1</sup> Diese Verordnung vollzieht das Bundesrecht über Lebensmittel und Gebrauchsgegenstände.
 
-1 Der
+<sup>2</sup> Besondere Vorschriften des Konkordats betreffend das Laboratorium der Urkantone (Konkordat, RB 30.2315) und des kantonalen Rechts bleiben vorbehalten.
 
-Regierungsrat übt die Oberaufsicht aus über den Vollzug der Lebensmittelgesetzgebung.
-2 ... 5
-Artikel 3
+###### Artikel 2 Aufsicht
 
-Zuständige Direktion
+<sup>1</sup> Der Regierungsrat beaufsichtigt den Vollzug der Lebensmittelgesetzgebung, soweit nicht die Aufsichtskommission nach dem Konkordat (RB 30.2315) zuständig ist.
 
-1 Die zuständige Direktion 6 überwacht und koordiniert den Vollzug der Le-
+<sup>2</sup> Die zuständige Direktion[^1] nimmt diese Aufsicht für den Regierungsrat wahr.
 
-bensmittelgesetzgebung. Sie vollzieht diese, soweit die Kantone hiefür zuständig sind und soweit diese Verordnung oder besondere Vorschriften die
-Aufgabe nicht einer anderen Stelle übertragen.
-___________
-1
+###### Artikel 3 Laboratorium der Urkantone
 
-AB vom 20. Februar 1998.
-SR 817.0
-RB 1.1101
-4
-SR 817.0
-5
-Aufgehoben durch LRB vom 24. September 2003, in Kraft gesetzt auf den 1. Januar
-2004 (AB vom 10. Oktober 2003).
-6
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-2
-3
-
-1
-
-30.2311
-2 Die zuständige Direktion 7 hat namentlich: 8
-
-a) die Lebensmittelinspektoren und Lebensmittelinspektorinnen zu wählen,
-soweit diese Aufgabe nicht der Aufsichtskommission des Konkordats
-betreffend das Laboratorium der Urkantone zusteht;
-b) Betriebsschliessungen zu verfügen, wenn die Voraussetzungen nach
-dem Bundesgesetz über Lebensmittel und Gebrauchsgegenstände 9 erfüllt sind.
-Artikel 4 10
-
-Einwohnergemeinde
-
-1 Die Einwohnergemeinden wählen und entschädigen die Lebensmittelkon-
-
-trolleure und Lebensmittelkontrolleurinnen. Sie können sich dabei vom Kantonschemiker oder von der Kantonschemikerin beraten lassen.
-2 Die Gemeinden können sich zusammenschliessen, um die Aufgaben der
-Lebensmittelkontrolle zu erfüllen.
-Artikel 5
-
-Laboratorium
-
-1 Zur Untersuchung der Proben betreibt der Kanton ein hiefür spezialisiertes
-
-Laboratorium.
-2 Zu diesem Zweck kann der Landrat mit anderen Kantonen ein Konkordat
-
-abschliessen 11 . Er kann den Organen des Konkordats Rechtsetzungs- und
-Vollzugsaufgaben übertragen.
-3 Soweit das Konkordat nicht ausdrücklich etwas anderes bestimmt, erfüllt
-der Regierungsrat die Aufgaben, die das Konkordat den Mitgliederkantonen
-zuweist.
-3. Abschnitt:
-
-Durchführung der Kontrolle
-
-Artikel 6
+<sup>1</sup> Das Laboratorium der Urkantone (Laboratorium) vollzieht die eidgenössische und kantonale Lebensmittelgesetzgebung, soweit das Konkordat (RB 30.2315) und diese Verordnung nichts anderes bestimmen.
 
-Kontrollorgane
-
-Kontrollorgane sind:
-a) der Kantonschemiker oder die Kantonschemikerin;
-b) der Kantonstierarzt oder die Kantonstierärztin;
-c) die Lebensmittelinspektoren oder Lebensmittelinspektorinnen;
-d) die Fleischinspektoren oder Fleischinspektorinnen;
-e) die Lebensmittelkontrolleure oder Lebensmittelkontrolleurinnen;
-___________
-7
+###### Artikel 4 Kantonschemikerin oder Kantonschemiker, Personal
 
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-Fassung gemäss LRB vom 24. September 2003, in Kraft gesetzt auf den 1. Januar 2004
-(AB vom 10. Oktober 2003).
-9
-SR 817.0
-10
-Fassung gemäss LRB vom 24. September 2003, in Kraft gesetzt auf den 1. Januar 2004
-(AB vom 10. Oktober 2003).
-11
-RB 30.2315
-8
+<sup>1</sup> Die Kantonschemikerin oder der Kantonschemiker leitet den Vollzug der Lebensmittelgesetzgebung, soweit nicht die Kantonstierärztin oder der Kantonstierarzt zuständig ist.
 
-2
+<sup>2</sup> Die Kantonschemikerin oder der Kantonschemiker und die Kantonstierärztin oder der Kantonstierarzt koordinieren den Vollzug. Bei Kompetenzstreitigkeiten entscheidet die Aufsichtskommission des Laboratoriums der Urkantone.
 
-30.2311
-f) die Fleischkontrolleure oder Fleischkontrolleurinnen;
-g) vom Kantonschemiker oder von der Kantonschemikerin und vom Kantonstierarzt oder von der Kantonstierärztin mit Spezialaufgaben betraute
-Personen.
-Artikel 7
+<sup>3</sup> Im Rahmen und nach den Vorschriften des Konkordats (RB 30.2315) stellt die Betriebsleitung des Laboratoriums das Personal an, das erforderlich ist, um ihre Aufgaben zu erfüllen. Dazu gehören insbesondere die Lebensmittelinspektorinnen und Lebensmittelinspektoren sowie die Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure.
 
-Kantonschemiker oder Kantonschemikerin
+###### Artikel 5 Lebensmittelkontrollen
 
-1 Die Wahl des Kantonschemikers oder der Kantonschemikerin richtet sich
+<sup>1</sup> Die Kontrollorgane führen in ihrem Zuständigkeitsbereich Lebensmittelkontrollen durch. Dabei haben sie namentlich die damit verbundenen Massnahmen und Verfügungen zu treffen, Bescheinigungen und Zertifikate auszustellen für Produkte, die der Lebensmittelkontrolle unterstehen, und die Öffentlichkeit über allfällige Gesundheitsgefährdungen zu informieren.
 
-nach den Bestimmungen des Konkordats betreffend das Laboratorium der
-Urkantone. 12
-2 Der Kantonschemiker oder die Kantonschemikerin leitet die Lebensmittelkontrolle im Bereich der Lebensmittelgesetzgebung des Bundes, soweit
-nicht der Kantonstierarzt oder die Kantonstierärztin zuständig ist.
-Artikel 8 13
+<sup>2</sup> Zu diesem Zweck können sie Personalien feststellen, Behältnisse, Räume, Fahrzeuge und dergleichen kontrollieren sowie Lebensmittel und Gegenstände sicherstellen und beschlagnahmen. Sie können polizeiliche Hilfe beanspruchen, wenn ihnen bei einer Amtshandlung Widerstand geleistet wird.
 
-Kantonstierarzt oder Kantonstierärztin
+###### Artikel 6 Vergütungen
 
-1 Die
+<sup>1</sup> Wird bei Lebensmittelkontrollen eine Probe nicht beanstandet, kann der Eigentümer oder die Eigentümerin die Vergütung ihres Wertes verlangen, sofern die Probe wenigstens einen vom Bundesrat festgelegten Mindestwert erreicht.
 
-Wahl des Kantonstierarztes oder der Kantonstierärztin richtet sich
-nach den Bestimmungen des Konkordats betreffend das Laboratorium der
-Urkantone 14 .
-2 Der Kantonstierarzt oder die Kantonstierärztin:
-a) leitet die Kontrolle der Tierhaltung, der Schlachtungen und der Fleischhygiene im Bereich der Lebensmittelgesetzgebung des Bundes;
-b) nimmt die Aufgaben eines Fleischinspektors oder einer Fleischinspektorin wahr;
-c) leitet die Lebensmittelkontrolle bei der Lagerung und Verarbeitung von
-Fleisch innerhalb bewilligter Schlachtanlagen;
-d) genehmigt Pläne für Schlachtanlagen, soweit der Kanton hiefür zuständig ist;
-e) erteilt die Betriebsbewilligung für Schlachtanlagen;
-f) besorgt alle weiteren Aufgaben, die die Bundesgesetzgebung oder diese
-Verordnung dem Kantonstierarzt oder der Kantonstierärztin übertragen.
-Artikel 9
+<sup>2</sup> Vergütungsansprüche sind innert zwanzig Tagen seit der Zustellung des Untersuchungsberichts beim Laboratorium der Urkantone zu erheben.
 
-Lebensmittelinspektoren oder Lebensmittelinspektorinnen
+###### Artikel 7 Meldepflicht der Patent- und Bewilligungsbehörden
 
-1 Die
+<sup>1</sup> Die zuständigen Behörden melden dem Laboratorium der Urkantone:
 
-Lebensmittelinspektoren oder Lebensmittelinspektorinnen sind dem
-Kantonschemiker oder der Kantonschemikerin unterstellt.
-2 Sie erfüllen dessen oder deren Aufträge und überwachen unmittelbar den
-Vollzug der Lebensmittelkontrolle in ihrem Bereich.
-___________
-12
+- a) Patente und Bewilligungen nach dem Gastwirtschaftsgesetz (RB 70.2111)
+- b) Bewilligungen für Neu- und Umbauten von Betrieben, deren Tätigkeiten dem Lebensmittelrecht unterstehen
 
-Fassung gemäss LRB vom 24. September 2003, in Kraft gesetzt auf den 1. Januar 2004
-(AB vom 10. Oktober 2003).
-13
-Fassung gemäss LRB vom 24. September 2003, in Kraft gesetzt auf den 1. Januar 2004
-(AB vom 10. Oktober 2003).
-14
-RB 30.2315
+###### Artikel 8 Verwaltungsrechtspflege
 
-3
+<sup>1</sup> Gegen Verfügungen der Kontrollorgane kann innert fünf Tagen seit der Zustellung der Verfügung bei der Kantonschemikerin oder dem Kantonschemiker Einsprache erhoben werden.
 
-30.2311
-Artikel 10
+<sup>2</sup> Einspracheentscheide können mit Verwaltungsbeschwerde bei der zuständigen Direktion[^2] angefochten werden. Deren Entscheid unterliegt der Verwaltungsgerichtsbeschwerde an das Obergericht.
 
-Fleischinspektoren oder Fleischinspektorinnen
+<sup>3</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345), soweit das Bundesrecht nichts anderes bestimmt.
 
-Die Fleischinspektoren oder Fleischinspektorinnen erfüllen die Aufgaben,
-die ihnen die Bundesgesetzgebung 15 , namentlich die Fleischhygieneverordnung 16 , überträgt.
-Artikel 11
+###### Artikel 9 Strafrechtspflege
 
-Lebensmittelkontrolleure oder Lebensmittelkontrolleurinnen
+<sup>1</sup> Die Strafrechtspflege richtet sich nach den Bestimmungen der Schweizerischen Strafprozessordnung (SR 312.0).
 
-Die Lebensmittelkontrolleure oder Lebensmittelkontrolleurinnen besorgen
-nach Anweisung des Kantonschemikers oder der Kantonschemikerin die
-laufende und die direkte Kontrolle der Lebensmittel und Gebrauchsgegenstände in den Gemeinden.
-Artikel 12
+###### Artikel 10 Gebühren
 
-Fleischkontrolleure oder Fleischkontrolleurinnen
-
-Die Fleischkontrolleure oder Fleischkontrolleurinnen erfüllen die Aufgaben,
-die ihnen die Bundesgesetzgebung, namentlich die Fleischhygieneverordnung 17 , überträgt.
-4. Abschnitt:
+<sup>1</sup> Die Gebühren für die Lebensmittelkontrollen richten sich nach den Bestimmungen, die die Aufsichtskommission im Rahmen des Konkordats (RB 30.2315) erlässt.
 
-Verfahren
+<sup>2</sup> Im Übrigen richten sich die Gebühren nach der Gebührenverordnung (RB 3.2512) und dem Gebührenreglement (RB 3.2521).
 
-Artikel 13
+###### Artikel 11 Aufhebung bisherigen Rechts
 
-Verfügung und Anzeige
+<sup>1</sup> Die kantonale Lebensmittelverordnung vom 11. Februar 1998 wird aufgehoben.
 
-1 Mussten Waren beanstandet werden, treffen die Kontrollorgane entspre-
+###### Artikel 12 Inkrafttreten
 
-chende Massnahmen nach Artikel 28 bis 30 des Lebensmittelgesetzes 18 .
-2 Drängt sich eine Betriebsschliessung auf, hat das Kontrollorgan die entsprechende Beanstandung der zuständigen Direktion 19 anzuzeigen.
-Artikel 14
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum. Sie tritt am 1. Januar 2011 in Kraft.
 
-Einsprache
+Änderungstabelle - Nach Beschluss
 
-Gegen Verfügungen der Kontrollorgane kann innert fünf Tagen beim Kantonschemiker oder bei der Kantonschemikerin oder, im entsprechenden Bereich, beim Kantonstierarzt oder bei der Kantonstierärztin Einsprache erhoben werden.
-Artikel 15
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 17.11.2010 | 01.01.2011 | Erlass | Erstfassung | AB 26.11.2010 |
 
-Beschwerde
+Änderungstabelle - Nach Artikel
 
-1 Einspracheentscheide des Kantonschemikers oder der Kantonschemikerin
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.11.2010 | 01.01.2011 | Erstfassung | AB 26.11.2010 |
 
-können innert zehn Tagen, solche des Kantonstierarztes oder der Kantonstierärztin innert fünf Tagen mit Verwaltungsbeschwerde bei der zuständigen Direktion 20 angefochten werden. Deren Entscheid unterliegt der Ver___________
-15
-
-SR 817.0, Art. 26
-SR 817.190, Art. 48
-SR 817.190, Art. 49 ff.
-18
-SR 817.0
-19
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-20
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-16
-17
-
-4
-
-30.2311
-waltungsgerichtsbeschwerde an das Obergericht, wenn kein Unzulässigkeitsgrund vorliegt.
-2 Erstinstanzliche Verfügungen der zuständigen Direktion 21 unterliegen der
-Verwaltungsbeschwerde an den Regierungsrat.
-Artikel 16
-
-Ergänzendes Recht
-
-Soweit das Bundesrecht oder diese Verordnung nichts anderes bestimmt,
-richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege 22 .
-Artikel 17
-
-Strafrechtspflege
-
-1 Die Strafrechtspflege richtet sich nach den Bestimmungen der Strafpro-
-
-zessordnung 23 .
-2 Die Kontrollorgane haben im Rahmen ihrer Tätigkeit die Befugnis der gerichtlichen Polizei. Zudem können sie polizeiliche Hilfe beanspruchen, falls
-ihnen bei einer Amtshandlung Widerstand geleistet wird.
-5. Abschnitt:
-
-Gebühren und Vergütungen
-
-Artikel 18 24
-
-Gebühren
-
-1 Die
-
-Gebühren für die Lebensmittelkontrolle und für die Fleischuntersuchung richten sich nach den Bestimmungen, die die Aufsichtskommission
-im Rahmen des Konkordats betreffend das Laboratorium der Urkantone 25
-erlässt.
-2 Im Übrigen richten sich die Gebühren nach der Gebührenverordnung 26
-und dem Gebührenreglement 27 .
-Artikel 19
-
-Vergütungen
-
-Wird eine Probe nicht beanstandet, kann der Eigentümer oder die Eigentümerin vom Kanton die Vergütung ihres Wertes verlangen, sofern die Probe
-wenigstens einen vom Bundesrat festgelegten Mindestwert erreicht. Derartige Vergütungsansprüche sind innert zwanzig Tagen seit Kenntnis des
-Probenergebnisses beim Laboratorium der Urkantone zu erheben.
-___________
-21
-
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-RB 2.2345
-23
-RB 3.9222
-24
-Fassung gemäss LRB vom 24. September 2003, in Kraft gesetzt auf den 1. Januar 2004
-(AB vom 10. Oktober 2003).
-25
-RB 30.2315
-26
-RB 3.2512
-27
-RB 3.2521
-22
-
-5
-
-30.2311
-6. Abschnitt:
-
-Pilzkontrolle
-
-Artikel 20
-1 Die Einwohnergemeinden wählen und entschädigen eine genügende An-
-
-zahl Personen für die Pilzkontrolle. Sie können die Pilzkontrolle den Lebensmittelkontrolleuren oder Lebensmittelkontrolleurinnen übertragen, sofern diese fachlich in der Lage sind, diese Zusatzaufgaben zu erfüllen.
-2 Die Personen der Pilzkontrolle kontrollieren Pilze, die nicht gewerbsmässig gesammelt und verwendet werden.
-3 Der Regierungsrat ordnet das Nähere in einem Reglement.
-7. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 21
-
-Aufhebung bisherigen Rechts
-
-Es werden aufgehoben:
-1. die kantonale Vollziehungsverordnung zur eidgenössischen Lebensmittelgesetzgebung vom 23. April 1975 28 ;
-2. die Fleischschauverordnung des Kantons Uri vom 27. Oktober 1965.
-Artikel 22
-
-Inkrafttreten
-
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Sie tritt rückwirkend auf den 1. Januar 1998 in Kraft.
-
-Im Namen des Landrates
-Die Präsidentin: Maria Baumann
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-28
-
-6
-
-RB 30.2311
+[^1]: Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
