@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2009-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/596/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/990/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die öffentliche Sozialhilfe und die soziale Prävention
 
 (Sozialhilfe- und Präventionsgesetz, SPG)
 
-Vom 06.03.2001 (Stand 01.07.2009)
+Vom 06.03.2001 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -427,6 +427,12 @@ beschliesst:
 
 <sup>5</sup> Die Weitergabe personenbezogener Daten durch die Gemeinde an den Kanton zu Statistikzwecken erfolgt in anonymisierter Form.
 
+###### § 46a \* Datenbank im Bereich häuslicher Gewalt
+
+<sup>1</sup> Die im Bereich häuslicher Gewalt tätigen Fachstellen gemäss § 41a betreiben gemeinsam eine Datenbank und können untereinander die für die Aufgabenerfüllung notwendigen Daten austauschen.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten zum Betrieb der Datenbank durch Verordnung.
+
 # 5. Kostentragung und Kostenteilung
 
 ###### § 47 Kanton und Gemeinde; Grundsätze
@@ -446,7 +452,7 @@ beschliesst:
 - a) der Anzahl der Fälle, bezogen auf die Bevölkerung der Gemeinde, sowie
 - b) den pro Einwohnerin und Einwohner der Gemeinde entstandenen Nettoaufwändungen im Vergleich zum Kantonsmittel.
 
-<sup>4</sup> Massgebend ist die Bevölkerungszahl am 31. Dezember des Beitragsjahres gemäss den Erhebungen des Statistischen Amtes.
+<sup>4</sup> Massgebend ist die Bevölkerungszahl am 31. Dezember des Beitragsjahres gemäss den Erhebungen des Statistischen Amtes.[^6] \*
 
 ###### § 47a \* Massnahmen gegen häusliche Gewalt
 
@@ -536,7 +542,7 @@ beschliesst:
 
 <sup>3</sup> Die Beschwerdefrist beträgt 30 Tage. \*
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^6]. \*
+<sup>4</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^7]. \*
 
 # 8. Strafbestimmungen
 
@@ -552,7 +558,7 @@ beschliesst:
 
 ###### § 60 Übergangsrecht
 
-<sup>1</sup> Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die Armenfürsorge vom 12. März 1936[^7] dauernd durch ihn unterstützten Personen mit Aargauer Bürgerrecht.
+<sup>1</sup> Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die Armenfürsorge vom 12. März 1936[^8] dauernd durch ihn unterstützten Personen mit Aargauer Bürgerrecht.
 
 <sup>2</sup> Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Gesuche und Verfahren und deren Kostenverteilung ist das bisherige Recht anwendbar, soweit es um Ansprüche oder Leistungen für die Zeit vor dem Inkrafttreten geht.
 
@@ -563,7 +569,7 @@ beschliesst:
 - a) die rückerstattungspflichtige Person nicht mehr im Kanton Aargau Wohnsitz hat oder
 - b) der Kanton eine schriftliche Rückerstattungsverpflichtung, eine pfandrechtliche Sicherstellung oder eine Forderungsabtretung besitzt.
 
-<sup>5</sup> Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes[^8] als anerkannt.
+<sup>5</sup> Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes[^9] als anerkannt.
 
 <sup>6</sup> Bewilligungspflichtige stationäre Einrichtungen mit sozialer Zweckbestimmung im Sinne von § 57 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen.
 
@@ -573,19 +579,19 @@ beschliesst:
 
 <sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) das Sozialhilfegesetz vom 2. März 1982[^9] mit Ausnahme der §§ 42 und 44;
-- b) das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 12. November 1946[^10];
-- c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915[^11].
+- a) das Sozialhilfegesetz vom 2. März 1982[^10] mit Ausnahme der §§ 42 und 44;
+- b) das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 12. November 1946[^11];
+- c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915[^12].
 
-<sup>2</sup> Das Gesundheitsgesetz (GesG) vom 10. November 1987[^12] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
-
-<sup>3</sup> Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^13] wird wie folgt geändert:
+<sup>2</sup> Das Gesundheitsgesetz (GesG) vom 10. November 1987[^13] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>4</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^14] wird wie folgt geändert:
+<sup>3</sup> Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^14] wird wie folgt geändert:
+
+*Text im betreffenden Erlass eingefügt.*
+
+<sup>4</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^15] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -613,7 +619,7 @@ i.V. Meier
 
 *Angenommen in der Volksabstimmung vom 10. Juni 2001.*
 
-*Inkrafttreten: 1. Januar 2003*[^15]
+*Inkrafttreten: 1. Januar 2003*[^16]
 
 2002 S. 254
 
@@ -644,6 +650,8 @@ i.V. Meier
 | 08.01.2008 | 01.07.2009 | § 46 Abs. 2 | geändert | 2009 S. 99 |
 | 08.01.2008 | 01.07.2009 | § 47a | eingefügt | 2009 S. 99 |
 | 18.03.2008 | 01.01.2009 | § 59 Abs. 1 | geändert | 2008 S. 419 |
+| 16.03.2010 | 01.01.2011 | § 46a | eingefügt | 2010/5-03 |
+| 16.03.2010 | 01.01.2011 | § 47 Abs. 4 | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -662,6 +670,8 @@ i.V. Meier
 | § 41a | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 99 |
 | § 46 Abs. 1 | 08.01.2008 | 01.07.2009 | geändert | 2009 S. 99 |
 | § 46 Abs. 2 | 08.01.2008 | 01.07.2009 | geändert | 2009 S. 99 |
+| § 46a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-03 |
+| § 47 Abs. 4 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 47a | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 99 |
 | § 49 Abs. 1 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 290 |
 | § 49 Abs. 2 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 290 |
@@ -678,13 +688,14 @@ i.V. Meier
 [^3]: SR 210
 [^4]: Heute: Departement Gesundheit und Soziales
 [^5]: SR 311.0
-[^6]: SAR 271.200
-[^7]: AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
-[^8]: Heute: Departement Gesundheit und Soziales
-[^9]: AGS Bd. 11 S. 13; 1995 S. 146
-[^10]: AGS Bd. 3 S. 479; Bd. 5 S. 303
-[^11]: AGS Bd. 2 S. 128; Bd. 10 S. 310
-[^12]: AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
-[^13]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^14]: AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367 (SAR 210.100)
-[^15]: RRB vom 6. März 2002 (AGS 2002 S. 275)
+[^6]: Heute: Statistik Aargau
+[^7]: SAR 271.200
+[^8]: AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
+[^9]: Heute: Departement Gesundheit und Soziales
+[^10]: AGS Bd. 11 S. 13; 1995 S. 146
+[^11]: AGS Bd. 3 S. 479; Bd. 5 S. 303
+[^12]: AGS Bd. 2 S. 128; Bd. 10 S. 310
+[^13]: AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
+[^14]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+[^15]: AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367 (SAR 210.100)
+[^16]: RRB vom 6. März 2002 (AGS 2002 S. 275)
