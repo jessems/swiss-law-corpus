@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.3"
 title: "Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/125796/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/125799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22527"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ b. Beihilfen,
 c. Zuschüssen.
 2 Die Ergänzungsleistungen gehen den Beihilfen und Zuschüssen
 vor.
-§ 1 a.13 Für die in Art. 2 der Verordnung (EWG) Nr. 1408/71 be- Verhältnis zum
+§ 1 a.14 Für die in Art. 2 der Verordnung (EWG) Nr. 1408/71 be- Verhältnis zum
 zeichneten Personen und in Bezug auf die in Art. 4 dieser Verordnung europäischen
 vorgesehenen Leistungen, soweit sie im Anwendungsbereich dieses Recht
 Gesetzes liegen, gelten auch
@@ -44,7 +44,7 @@ sowie ihren Mitgliedstaaten anderseits über die Freizügigkeit9, sein
 Anhang II und die Verordnung (EWG) Nr. 1408/71 und Nr. 574/72
 in ihrer angepassten Fassung;
 
-1. 4. 08 - 60
+1. 1. 11 - 71
 
 1
 
@@ -129,7 +129,7 @@ Gemeinde zurück.17
 auch die Erfüllung jener Aufgaben, welche die Anstalt auf Grund von
 Anschlussvereinbarungen übernommen hat.
 
-1. 4. 08 - 60
+1. 1. 11 - 71
 
 3
 
@@ -203,8 +203,7 @@ getragener Partnerschaft 3630 Franken. Er beträgt für unmündige
 Waisen und unmündige Kinder 1210 Franken. Für mündige Waisen
 und mündige Kinder beträgt er 2420 Franken.23
 2 Der Regierungsrat kann jeweils auf den Zeitpunkt einer Anpassung der Ergänzungsleistungen durch den Bund den Höchstbetrag
-der Beihilfen der Preisentwicklung anpassen. Massgebend ist der
-Landesindex der Konsumentenpreise.
+der Beihilfen der Preisentwicklung anpassen. Massgebend ist der Landesindex der Konsumentenpreise.
 § 17.15 1 Für die Berechnung der Beihilfe wird auf die Bedarfs- Berechnung
 der Beihilfe
 rechnung für die jährliche Ergänzungsleistung abgestellt, wobei
@@ -221,9 +220,8 @@ obligatorische Krankenpflegeversicherung ausgerichtet, wobei der
 Höchstbetrag gemäss § 16 nicht überschritten werden darf.
 2 Bei Ehepaaren sowie bei Paaren in eingetragener Partnerschaft,
 die im Sinn des Ergänzungsleistungsrechts des Bundes nicht getrennt
-leben, gilt als Höchstbetrag das Doppelte des Höchstbetrags für
-Alleinstehende.23
-1. 4. 08 - 60
+leben, gilt als Höchstbetrag das Doppelte des Höchstbetrags für Alleinstehende.23
+1. 1. 11 - 71
 
 5
 
@@ -258,14 +256,12 @@ Jahren seit der letzten Beihilfezahlung.
 C. Zuschüsse24
 Zuschüsse
 
-§ 19 a.24 1 Für Personen, die dauernd oder längere Zeit in einem
+§ 19 a. 1 Für Personen, die dauernd oder längere Zeit in einem
 Heim oder Spital gemäss ELG8 leben und deren Ergänzungsleistungen
-und Beihilfen nicht ausreichen, wird der fehlende Bedarf durch
-Zuschüsse gedeckt, sofern die Vermögensfreibeträge nach Art. 11
-Abs. 1 lit. c ELG8 nicht überschritten werden.
-2 Die Verordnung des Regierungsrates regelt das Nähere, insbesondere die Karenzfrist und die Anrechnung von Vermögen und
-Vermögens- und Einkommensentäusserungen. Die Gemeinden und
-der Fachverband für Zusatzleistungen werden vorgängig angehört.
+und Beihilfen nicht ausreichen, wird der fehlende Bedarf durch Zuschüsse gedeckt, sofern die Vermögensfreibeträge nach Art. 11 Abs. 1
+lit. c und Art. 11 Abs. 1bis ELG8 nicht überschritten werden.29
+2 Die Verordnung des Regierungsrates regelt das Nähere, insbesondere die Karenzfrist und die Anrechnung von Vermögen und Vermögens- und Einkommensentäusserungen. Die Gemeinden und der
+Fachverband für Zusatzleistungen werden vorgängig angehört.
 3 §§ 15, 19, 22, 33 Abs. 2 und 38 dieses Gesetzes betreffend die
 Beihilfen sind auch für Zuschüsse anwendbar.
 6
@@ -309,7 +305,7 @@ Verwendung
 3 Die Durchführungsorgane der Gemeinden können die Zusatzleistungen in besonderen Fällen selber für die Befriedigung dringender
 Lebensbedürfnisse des Berechtigten verwenden.
 
-1. 4. 08 - 60
+1. 1. 11 - 71
 
 7
 
@@ -342,7 +338,7 @@ Zusatzleistungen an.
 
 Sechster Abschnitt: Rechtsmittel
 § 30.22
-§ 31.14
+§ 31.13
 § 32.22
 
 Siebenter Abschnitt: Finanzierung
@@ -388,13 +384,13 @@ vorliegt, mit Busse bis zu 500 Franken bestraft.
 § 39. 1 Die Gemeindeorgane melden Fehlbare der zuständigen Strafanzeige
 Direktion des Regierungsrates.
 2 Diese entscheidet über die Erstattung einer Strafanzeige, nötigenfalls nach Durchführung einer Untersuchung.
-§ 40. 1 Zur Untersuchung und Beurteilung der Übertretungen nach Zuständigkeit
-den Vorschriften des Bundes und dieses Gesetzes sind unter Vorbehalt und Verfolgungsvon § 335 der Strafprozessordnung2 die Statthalterämter zuständig.
+§ 40. 1 Zur Verfolgung und Beurteilung der Übertretungen nach Zuständigkeit
+den Vorschriften des Bundes und dieses Gesetzes sind die Statthalter- und Verfolgungsämter zuständig.28
 verjährung bei
 2 Die Verfolgung von Übertretungen im Sinne von § 38 Absätze 1 Übertretungen
 und 2 verjährt in einem Jahr.
 
-1. 4. 08 - 60
+1. 1. 11 - 71
 
 9
 
@@ -412,9 +408,8 @@ erforderlichen Weisungen.
 Anpassung
 an die Bundesvorschriften
 
-§ 42. 1 Sofern die Vorschriften des Bundes über die Ergänzungsleistungen geändert oder ergänzt werden, ist der Regierungsrat
-ermächtigt, auf den vom Bund festgesetzten Zeitpunkt und in Anpassung an das geänderte Bundesrecht von diesem Gesetz abweichende
-Regelungen für die Ergänzungsleistungen zu treffen.
+§ 42. 1 Sofern die Vorschriften des Bundes über die Ergänzungsleistungen geändert oder ergänzt werden, ist der Regierungsrat ermächtigt, auf den vom Bund festgesetzten Zeitpunkt und in Anpassung an
+das geänderte Bundesrecht von diesem Gesetz abweichende Regelungen für die Ergänzungsleistungen zu treffen.
 2 Erlässt der Bund besondere Vorschriften über die Gewährung
 von zusätzlichen Ergänzungsleistungen, deren Ausrichtung den Kantonen anheimgestellt ist, kann der Regierungsrat gemäss den Bestimmungen des Bundes eine solche zusätzliche Leistung beschliessen
 sowie eine entsprechende Regelung für die Beihilfen treffen.
@@ -460,7 +455,7 @@ Anwendung.
 1
 
 OS 44, 5 und GS VI, 330.
-LS 321.
+Obsolet.
 3 LS 832.01.
 4 SR 281.1.
 5 SR 311.0.
@@ -488,11 +483,12 @@ Kraft seit 1. Januar 1991 (OS 51, 350).
 2005.
 2
 
-1. 4. 08 - 60
+1. 1. 11 - 71
 
 11
 
 831.3
+
 20
 
 Zusatzleistungsgesetz (ZLG)
@@ -516,5 +512,10 @@ seit 1. Januar 2008.
 Kraft seit 1. Januar 2008.
 27 Aufgehoben durch G vom 1. Oktober 2007; Berichtigung (OS 63, 62; ABl
 2007, 898). In Kraft seit 1. Januar 2008.
+28 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520; ABl 2009, 1489). In
+Kraft seit 1. Januar 2011.
+29 Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010,
+918). In Kraft seit 1. Januar 2011.
 
 12
