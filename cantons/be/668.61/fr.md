@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "668.61"
 title: "Verordnung betreffend den Vollzug des Bundesgesetzes über die Wehrpflichtersatzabgabe"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/109046/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/109049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20515"
 format: "pdf"
 ---
@@ -95,11 +95,13 @@ Art. 10
 Poursuite pénale
 1 L'autorité ordinaire de poursuite pénale au sens de l'article 44, alinéa 2 LTEO [RS 661] est déterminée
 
-en vertu de la législation sur l'organisation judiciaire et du code de procédure pénale du 15 mars 1995
-(CPP) [RSB 321.1].
+en vertu de la législation sur l'organisation judiciaire et du code de procédure pénale suisse du 5 octobre
+2007 (CPP) [RS 312.0; FF 2007 6583] et de la loi du 11 juin 2009 portant introduction du code de procédure
+civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM)
+[RSB 271.1] . [Teneur du 27. 10. 2010]
 2 Lorsque le jugement d'un tribunal est demandé, conformément à l'article 44, alinéa 4 LTEO, suite à un
 
-prononcé administratif de l’autorité de la taxe d’exemption, l'autorité judiciaire compétente est le tribunal
+prononcé administratif de l'autorité de la taxe d'exemption, l'autorité judiciaire compétente est le tribunal
 pénal ordinaire au lieu de domicile de la personne assujettie à la taxe.
 Art. 11
 Abrogation d'un acte législatif
@@ -115,6 +117,9 @@ le chancelier: Nuspliger
 Appendice
 28. 1. 2004 O
 ROB 04–13; en vigueur dès le 1. 4. 2004
-Modification
+Modifications
 4.6.2008 O
 ROB 08–76; en vigueur dès le 1. 1. 2009
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
