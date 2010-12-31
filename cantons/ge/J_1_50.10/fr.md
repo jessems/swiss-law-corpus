@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.10"
 title: "Contrat-type de travail réglant les conditions de travail des travailleurs de la floriculture du canton de Genève"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/173694/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31266"
 format: "pdf"
 ---
@@ -649,11 +649,13 @@ CT de travail réglant les conditions de travail des travailleurs de la floricul
 31.01.2006
 16.10.2007
 08.12.2009
+01.01.2011
 
 01.07.2004
 01.01.2006
 01.01.2008
 01.01.2010
+01.01.2011
 
 a. acte normatif de la Chambre des relations collectives de travail
 b. ad 15/1g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
@@ -665,3 +667,4 @@ a. : 12/2
 3. n. : 15/5; n.t. : 12/1, 17/2, 17/6, 24/1
 4. n.t. : 17/2, note
 5. n.t. : 17/2, 17/4, 19/1, 19/2, 19/3; a. : 28
+6. n.t. : rectification selon 7C/1, B 2 05 (36)
