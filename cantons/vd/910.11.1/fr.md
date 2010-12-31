@@ -1,295 +1,1032 @@
 ---
 jurisdiction: "VD"
 number: "910.11.1"
-title: "RÈGLEMENT pour la promotion des produits agricoles vaudois"
+title: "RÈGLEMENT sur la promotion de l'économie agricole"
 lang: "fr"
-version: "1997-01-22"
-source: "https://www.lexfind.ch/tolv/94402/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/94415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18729"
 format: "pdf"
 ---
 
-Adopté le 22.01.1997, entrée en vigueur le 22.01.1997 - Etat au 01.04.2004 (en vigueur)
+Adopté le 15.12.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2011 (en vigueur)
 
 RÈGLEMENT
-pour la promotion des produits agricoles vaudois
-(RPPAV)
+sur la promotion de l'économie agricole
+(RPEAgr)
 
 910.11.1
 
-du 22 janvier 1997
+du 15 décembre 2010
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 13 novembre 1995 relative à la promotion de l'économie agricole vaudoise A
-vu le projet d'ordonnance fédérale concernant la protection des appellations d'origine et des indications géographiques des
-produits agricoles et de leurs dérivés B
-vu le préavis du Département de l'agriculture, de l'industrie et du commerce C
+vu la loi du 7 septembre 2010 sur l'agriculture vaudoise (LVLAgr) A
+vu la loi du 29 novembre 1961 sur les améliorations foncières (LAF) B
+vu la loi du 12 juin 2007 sur l'appui au développement économique (LADE) C
+vu l’ordonnance fédérale du 9 juin 2006 sur la promotion des ventes de produits agricoles (OPVA) D
+vu l’ordonnance fédérale du 26 novembre 2003 sur le bétail de boucherie (OBB) E
+vu le préavis du Département de l'économie
 arrête
 
-Art. 1
-Champ d'application
-1
-L'Etat peut allouer des aides dans le but d'encourager les démarches et initiatives visant à promouvoir la vente des
-produits agricoles typiques, de qualité, et originaires du canton, au sens du chapitre II section 2 de la loi du 13 novembre
-1995 relative à la promotion de l'économie agricole vaudoise A.
+Chapitre I
+
+Dispositions générales
 
 SECTION I
 
-CONDITIONS GÉNÉRALES
+GÉNÉRALITÉS
 
+Art. 1
+But
+1
+Le présent règlement régit les modalités d’exécution des dispositions relatives à la promotion de l'économie agricole de la
+loi sur l’agriculture vaudoise A.
 Art. 2
-Exigences de qualité
+Compétences du chef de département
 1
-Pour les produits agricoles alimentaires, le soutien de l'Etat est accordé uniquement à ceux qui respectent les dispositions
-légales du droit alimentaire A, notamment l'article 23 de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et ses
-ordonnances d'application introduisant les principes du contrôle de qualité et du contrôle personnel.
+Le chef du département en charge de l'agriculture A est compétent pour les décisions de subventionnement supérieures ou
+égales à 50'000 francs.
 Art. 3
-Bénéficiaires
+Compétences du service
 1
-Seules les associations ou groupements où les intérêts des producteurs agricoles sont représentés de manière équilibrée
-peuvent bénéficier d'une contribution de l'Etat.
+Le service en charge de l'agriculture (ci-après : le service) est compétent pour statuer sur toutes les demandes d'aides
+financières, sous réserve des compétences du chef de département, notamment pour :
+a.
+
+établir la liste des frais reconnus, soit le tarif forfaitaire ou la partie du coût des actions soutenues auxquels le
+taux de subvention s'applique ;
+b. recevoir, examiner et instruire les demandes d'aides financières ;
+c. coordonner les demandes d'aides financières avec les autres autorités concernées ;
+d. octroyer les aides financières et en fixer les conditions et les charges ;
+e. assurer au besoin le suivi, technique et financier, des projets subventionnés ;
+f. verser les aides financières aux bénéficiaires ;
+g. contrôler que les objectifs des projets sont atteints.
 2
+Le service est également compétent pour octroyer et verser les aides individuelles prévues par le présent règlement.
 
-Le Département de l'agriculture, de l'industrie et du commerce A, service de l'agriculture (ci-après: le service) peut prendre
-l'avis des associations professionnelles concernées.
-Art. 4
-Appellation d'origine
-1
-On entend par appellation d'origine le nom d'une région ou d'un lieu déterminé servant à désigner un produit agricole ou
-un produit de transformation, qui doit sa qualité ou ses caractères essentiellement aux conditions naturelles et aux
-influences humaines propres à la région ou au lieu.
-2
-
-Toutes les étapes de la production et de la fabrication doivent se dérouler dans la région ou le lieu.
-
-3
-
-Les produits de transformation doivent être élaborés selon des méthodes traditionnelles à partir des matières premières
-provenant de la région ou du lieu.
-4
-
-Les dénominations traditionnelles des produits agricoles originaires d'une région ou d'un lieu déterminé, qui remplissent
-les conditions fixées dans les trois alinéas ci-dessus, sont considérées comme appellations d'origine.
-Art. 5
-Indication géographique
-1
-On entend par indication géographique le nom d'une région ou d'un lieu déterminé servant à désigner un produit agricole
-ou un produit de transformation qui doit sa réputation et sa qualité spécifique ou d'autres propriétés à sa provenance de la
-région ou du lieu.
-2
-
-Pour les produits de transformation, les matières premières à partir desquelles ils sont fabriqués doivent provenir de la
-région ou du lieu, ou le processus de fabrication principal doit se dérouler dans cette région ou ce lieu.
-Art. 6
-Marque
-1
-Les labels et les marques sont définis par la loi fédérale du 28 août 1992 sur la protection des marques et des indications
-de provenance (LPM) A.
-
-910.11.1
 SECTION II
 
-R. promotion des produits agricoles
+AIDES FINANCIÈRES
 
-PRODUITS AGRICOLES DONT L'AIRE DE PRODUCTION OU DE TRANSFORMATION SE TROUVE
-EXCLUSIVEMENT SUR LE TERRITOIRE DU CANTON DE VAUD
+Art. 4
+Demande d'octroi
+1
+La demande d'octroi d'aide financière est adressée par écrit au service avant le début des démarches ou des actions
+envisagées.
+2
+
+Le requérant adresse au service une demande motivée, comprenant une description des actions visées et un dossier
+explicatif contenant tous les documents techniques et financiers demandés par le service ou nécessaires à son évaluation.
+3
+
+Le requérant a l'obligation de renseigner et de collaborer avec l'autorité compétente pendant toute la procédure.
+
+Art. 5
+Dossier explicatif
+1
+Le dossier explicatif est constitué des pièces suivantes :
+a.
+b.
+c.
+d.
+
+l'identité du requérant, accompagnée le cas échéant des statuts, de l’inscription au registre du commerce et du
+dernier rapport de révision des comptes ;
+les objectifs qualitatifs ou quantitatifs visés par le projet ;
+le montant de l'aide demandée avec la liste des subventions sollicitées ou obtenues d'autres organismes pour le
+même projet ;
+le coût total estimatif et le financement des actions prévues ;
+
+910.11.1
+e.
+f.
+g.
+h.
+i.
+
+R. promotion agricole
+
+la démonstration par un rapport succinct que le requérant répond aux conditions légales et règlementaires
+d'octroi de l'aide financière, notamment selon les principes d'opportunité, de subsidiarité et de développement
+durable ;
+la désignation du bénéficiaire direct de l'aide, le cas échéant des bénéficiaires indirects ;
+le descriptif des prestations propres non facturées dont le présent règlement prévoit la prise en compte dans les
+frais reconnus ;
+les documents attestant des spécificités et de la qualité des produits ou des prestations proposées ;
+les éléments démontrant qu'une part significative des produits ou des prestations provient du canton ou que le
+soutien favorise les intérêts de l'économie agricole vaudoise.
+
+Art. 6
+Analyse des demandes
+1
+Le service procède à l'analyse des demandes d'aide financière sur la base des éléments suivants :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+la concordance du projet avec les objectifs et les priorités de politique agricole ;
+le respect des principes du développement durable ;
+la garantie de la participation effective du requérant au projet ;
+la conformité légale et règlementaire du projet et des aides financières requises ;
+la viabilité économique et la pérennité du projet ;
+les résultats et les effets attendus des actions prévues ;
+la priorité relative du projet en regard des disponibilités budgétaires.
 
 Art. 7
-Démarches de reconnaissance
+Décision d'octroi
 1
-Les frais d'études et de démarches pour la reconnaissance de produits agricoles par une appellation d'origine contrôlée
-(AOC), une indication géographique protégée (IGP), un label ou une marque définis aux articles 4 à 6 peuvent être pris en
-charge par l'Etat jusqu'à 50 % du coût total, pour autant qu'une part significative des denrées soit produite ou provienne du
-Canton de Vaud.
+Le service rend une décision motivée qu'il communique par écrit au requérant.
 2
 
-A ce titre, et pour une prise en charge des coûts équivalente, l'Etat encourage les démarches de reconnaissance favorisant
-la promotion générique de produits agricoles issus de la région de production ou de transformation considérée.
-Art. 8
-Etudes de marché et promotion
-1
-Les frais de campagnes publicitaires ou d'études de marché pour les produits agricoles bénéficiant d'une démarche de
-reconnaissance telle que décrite aux articles 4 à 6 peuvent être pris en charge par l'Etat jusqu'à 35 % du coût total.
-Art. 9
-Démarches collectives de certification
-1
-Les démarches collectives de certification aux normes internationales de qualité (démarche ISO par exemple) peuvent être
-encouragées par l'octroi d'une contribution jusqu'à 25 % du coût total.
-Art. 10
-Etudes pour la diversification des activités agricoles
-1
-Les études économiques visant à la diversification des activités agricoles peuvent être soutenues par une contribution
-pouvant aller jusqu'à 50 % du coût total, en faveur d'instituts, fondations ou associations, dont le but est la promotion de
-l'économie agricole, cantonale ou régionale.
-Art. 11
-Actions de promotion coordonnées en faveur de produits agricoles
-1
-L'Etat peut participer financièrement à des actions de promotion coordonnées en faveur de produits agricoles pour autant
-que les organisations agricoles s'organisent dans ce sens et y participent financièrement. Dans la mesure du possible, une
-collaboration étroite devra s'instaurer avec les autres offices de promotion du canton, notamment avec ceux en charge du
-tourisme et des vins.
-Art. 12
-Procédure
-1
-Le service est compétent pour statuer sur toute demande de soutien financier prévu par le présent règlement.
-2
-
-Il est l'autorité cantonale compétente pour se prononcer sur toute question relative aux demandes d'enregistrement d'un
-signe de reconnaissance par une association ou une interprofession auprès de l'Office fédéral de l'agriculture.
-Art. 13
-Documents à présenter
-1
-Les requérants adressent au service une demande motivée comprenant une description des actions et un budget pour les
-articles 7 à 11.
-2
-
-Les dossiers de demandes de reconnaissance de produits agricoles, en vertu de l'article 7, doivent comporter:
-a. le descriptif de l'association ou du groupement,
-b. le descriptif de la méthode d'obtention des produits (cahier des charges),
-c. les éléments attestant des spécificités et de la qualité des produits,
-d. les éléments prouvant que les produits sont originaires du canton,
-e. le descriptif du système de contrôle qui garantit la qualité du produit dans le respect des principes de contrôle
-personnel et de l'assurance de qualité,
-f. une attestation du Laboratoire cantonal relatif à la conformité des produits au droit alimentaire.
+La décision fixe les modalités d'octroi, d'usage et de suivi de l'aide financière, ainsi que ses conditions et charges.
 
 3
 
-Les contrôleurs ou les organismes de contrôle doivent être indépendants des instances en charge de l'élaboration et de la
-commercialisation des produits.
-Art. 14
-Financement, versement
+Le bénéficiaire doit faire mention du soutien de l’Etat sous une forme tangible, déterminée en accord avec le service.
+
+4
+
+La présentation d'un compte rendu, d'un rapport final ou des comptes relatifs à l'aide financière octroyée peut être exigée
+préalablement au décompte ou au versement final de celle-ci.
+Art. 8
+Contrôle, versement et suivi
 1
-Pour être prises en considération, les demandes de financement doivent être présentées avant le début des démarches ou
-actions envisagées.
+Les aides financières sont versées après la présentation et le contrôle des pièces justificatives requises par la décision
+d'octroi.
 2
 
-Les contributions sont versées sur présentation des factures correspondantes. Des acomptes pourront être consentis pour
-des études s'échelonnant sur plusieurs années.
-Art. 15
-Financement concerté
-1
-Lorsque des actions ou démarches bénéficient de plusieurs sources de financement émanant de bases législatives
-différentes dont l'exécution est à la charge du Département de l'agriculture, de l'industrie et du commerce A, les
-contributions sont fixées en concertation avec les services concernés, compte tenu de la nature des produits.
+Des acomptes peuvent être consentis sur demande, au plus tôt dans les 3 mois qui précèdent la réalisation des actions
+soutenues.
+3
 
-Mesures d'encouragement de l'agriculture
+Le service s'assure que l'aide financière est utilisée conformément à la décision d'octroi.
+
+4
+
+L'obligation de renseigner du requérant subsiste pour le bénéficiaire de l'aide financière jusqu'à la fin du délai de
+prescription prévu par la loi sur les subventions A.
+Art. 9
+Projets sur plusieurs années
+1
+Les demandes d'aides financières basées sur une convention de subventionnement pluriannuelle sont déposées auprès du
+service jusqu'au 31 mars de l'exercice concerné sous la forme d'un programme annuel.
+2
+
+Le service verse les aides financières annuellement, pour les éléments retenus du programme annuel. Il peut verser des
+acomptes.
+3
+
+Le bénéficiaire présente un rapport d'activité et de gestion à la fin de chaque exercice annuel.
+
+Art. 10
+Aides financières multiples
+1
+Lorsqu'une même action ou démarche peut faire l'objet de plusieurs aides financières émanant de bases légales différentes,
+le montant des aides financières ainsi que les procédures de suivi et de contrôle sont fixés en concertation entre les services
+concernés, compte tenu de la nature prépondérante du projet en cause.
+2
+
+Un service pilote est désigné afin de communiquer au bénéficiaire toutes les informations administratives nécessaires.
+
+Art. 11
+Restitution des aides financières
+1
+Le service est compétent pour décider de la restitution totale ou partielle des aides financières perçues indûment.
 
 SECTION III
 
+AIDES INDIVIDUELLES
+
+Art. 12
+Bénéficiaires
+1
+Les bénéficiaires des aides individuelles sont les exploitants des diverses formes d'exploitation, au sens de l'ordonnance
+fédérale sur la terminologie agricole A, dont le domicile et le centre d’exploitation sont situés dans le Canton de Vaud.
+Art. 13
+Demande d'octroi
+1
+Les demandes d'octroi d'aide individuelle sont adressées par écrit au service.
+
+Mesure d'encouragement
+
 910.11.1
 
-PRODUITS AGRICOLES DONT L'AIRE DE PRODUCTION OU DE TRANSFORMATION RECOUVRE VAUD
-ET DES CANTONS VOISINS
+2
+
+Les demandes d'aides individuelles octroyées dans le cadre des marchés publics surveillés de bétail sont effectuées lors de
+la présentation et de la commercialisation de l'animal sur le marché.
+Art. 14
+Octroi
+1
+Dans la mesure du possible et sous réserve de dispositions particulières du présent règlement, les modalités d’inscription
+et de versement sont celles prévues par le règlement d’application de la loi sur l’agriculture vaudoise Aen matière de
+contributions fédérales dans l’agriculture.
+Art. 15
+Sanctions et restitution
+1
+Le service établit une directive sur la réduction et la restitution des aides individuelles cantonales.
+
+Chapitre II
+
+Promotion de l'image
+
+SECTION I
+
+INFORMATION AUX CONSOMMATEURS (ART. 20 LVLAGR)
 
 Art. 16
-Accords avec les cantons concernés
+Objet
 1
-Des accords seront établis avec les cantons en fonction des produits agricoles concernés, dans le but de définir la
-participation des différents acteurs et une procédure commune.
+Le service informe les consommateurs sur les produits agricoles vaudois typiques, de qualité, provenant des différents
+terroirs du canton, identifiés par un signe de qualité public ou issus de méthodes de production respectueuses de
+l'environnement et des animaux au sens des législations en vigueur.
+2
+
+Par signe de qualité public, on entend les désignations instaurées par la législation fédérale ou cantonale.
+
+Art. 17
+Moyens d'informations
+1
+L’information est réalisée par :
+a.
+b.
+
+des campagnes d'information établies en collaboration avec les associations de consommateurs ou de
+producteurs, ou avec les milieux de la santé et de l’instruction publiques ;
+une communication ciblée sur les politiques publiques en matière de produits agricoles.
+
+SECTION II
+
+ATTRACTIVITÉ DU MONDE RURAL
+
+Art. 18
+Agritourisme (art. 21 al. 2 LVLAgr)
+1
+Par agritourisme, on entend des prestations à caractère touristique dans l’espace rural qui sont fournies au sein des
+exploitations agricoles.
+2
+
+Les organisations actives dans la promotion et l'organisation de prestations d'agritourisme peuvent bénéficier d'une aide
+financière, proportionnelle à la part de prestataires vaudois concernés, à hauteur de :
+a. 20% des frais reconnus, lorsque d’autres soutiens financiers sont déjà accordés ;
+b. 35% des frais reconnus, dans les autres cas.
+3
+L’aide financière n’excède pas le montant de 35'000 francs par bénéficiaire.
+Art. 19
+Vente directe et circuits courts (art. 21 al. 2 LVLAgr)
+1
+Les projets collectifs de vente directe ou en circuits courts visés consistent à mettre en place des modes de
+commercialisation des produits agricoles sous forme de :
+a. vente directe du producteur au consommateur ;
+b. vente indirecte, à condition qu'il n'y ait qu'un seul intermédiaire.
+2
+Les organisations majoritairement en main de producteurs peuvent bénéficier d'une aide financière de 20 à 35% des frais
+reconnus pour la réalisation d'études de marché ou de campagnes de promotion durant la phase de démarrage de projets
+collectifs de vente directe ou en circuits courts, en fonction des disponibilités budgétaires.
+3
+
+La durée maximale de soutien est de 3 ans et l’aide maximale par projet est de 25'000 francs par année.
+
+Art. 20
+Prestations pédagogiques et sociothérapeutiques (art. 21 al. 3 LVLAgr)
+1
+Les prestations pédagogiques ou sociothérapeutiques visées sont des activités pour lesquelles la vie ou le travail sur
+l'exploitation constituent une composante essentielle.
+2
+
+Les porteurs de projets pédagogiques ou sociothérapeutiques peuvent obtenir une aide financière à hauteur de 50% des
+frais reconnus, à l’exception des frais pris en charge par d'autres partenaires financiers.
+3
+
+Les exploitants agricoles peuvent obtenir une aide financière pour l'ensemble des frais reconnus pour leurs prestations
+directes réalisées dans le cadre de projets pédagogiques.
+
+SECTION III
+
+IMAGE DE L'AGRICULTURE VAUDOISE (ART. 22 LVLAGR)
+
+Art. 21
+Conditions d'octroi
+1
+Les organisations agricoles qui mettent en place des actions collectives de promotion peuvent obtenir une aide financière,
+pour autant qu'elles y participent financièrement.
+
+910.11.1
+
+R. promotion agricole
+
+2
+
+Seules les actions qui s'inscrivent dans l’intérêt économique général et qui sont coordonnées avec les autres partenaires de
+la promotion de l'image de l'agriculture vaudoise peuvent faire l'objet d'une telle aide financière.
+3
+
+Une collaboration étroite est instaurée durablement avec les offices de promotion en charge du tourisme ou des vins
+vaudois. Elle peut être élargie ponctuellement aux associations régionales ou à d’autres organismes de promotion
+économique ou culturels du canton.
+Art. 22
+Manifestations de promotion
+1
+Les organisateurs de manifestations de promotion coordonnée de l’agriculture vaudoise, ayant lieu dans le canton ou en
+Suisse, peuvent obtenir une aide financière à hauteur de 30% des frais reconnus jusqu’à concurrence de 35'000 francs par
+manifestation.
+2
+
+Les organisations agricoles vaudoises peuvent bénéficier d’une aide financière pour leur participation à des manifestations
+de promotion à hauteur de :
+a.
+
+30% des frais reconnus, jusqu’à concurrence de 35'000 francs par manifestation, lorsque la manifestation est
+organisée dans le canton ou en Suisse ;
+b. 50% des frais reconnus, jusqu’à concurrence de 50'000 francs par manifestation, lorsque la manifestation est
+organisée à l’étranger ;
+c. 50 à 100% des frais reconnus, lorsque la manifestation est d'envergure exceptionnelle, soit plus
+de 100'000 visiteurs, ou lorsque l’Etat a ordonné la participation d’une délégation vaudoise.
+3
+Ces aides peuvent être cumulées à celles versées au titre de l’appui au développement économique.
+4
+
+Les recettes spécifiques effectivement encaissées sont déduites.
+
+Art. 23
+Actions de promotion ciblées
+1
+Les organisateurs d'actions collectives de promotion, ciblées sur des produits, régions ou dénominations valorisant la
+production vaudoise, peuvent obtenir une aide financière de :
+a.
+b.
+
+30% des frais reconnus, lorsqu’au moins trois branches de production agricole, respectivement au moins deux
+branches de production agricole avec au moins un autre secteur économique, participent conjointement à
+l'action de promotion ;
+50% des frais reconnus, lorsqu’au moins trois branches de production agricole et au moins trois autres
+partenaires, secteurs économiques ou régions de production, participent conjointement à l'action de promotion.
 
 SECTION IV
 
-INFRACTIONS, RECOURS
+EXEMPLARITÉ DE L'ETAT (ART. 23 LVLAGR)
 
-Art. 17
+Art. 24
+Offre de restauration
 1
-
-En cas de déclarations fausses ou volontairement incomplètes, le service refusera d'octroyer tout ou partie des
-contributions demandées.
-Art. 18
+Les services de l'administration et les établissements qui en dépendent privilégient la consommation de produits agricoles
+locaux et régionaux par le biais d'une offre de restauration orientée sur les produits provenant de l'agriculture de proximité.
+Art. 25
+Manifestations officielles ou subventionnées
 1
+Les services de l'administration et les établissements qui en dépendent utilisent de préférence des produits agricoles de
+provenance locale ou régionale lors des manifestations officielles ou des apéritifs qu'ils ont la responsabilité d'organiser. Au
+moins la moitié, exprimée en francs, des produits agro-alimentaires et horticoles utilisés doivent être de provenance
+vaudoise.
+2
 
-Les contributions obtenues indûment ou non utilisées conformément au but fixé dans un délai de 12 mois à compter de la
-date de la décision d'octroi doivent être immédiatement remboursées au service.
-Art. 19
+Lorsqu'une aide financière est accordée pour l'organisation d'une manifestation, le bénéficiaire est requis de proposer un
+assortiment composé de produits agro-alimentaires et horticoles de provenance vaudoise aux mêmes conditions que pour
+les manifestations officielles.
+
+Chapitre III
+
+Promotion des produits agricoles vaudois
+
+Art. 26
+Bénéficiaires
 1
+Peuvent bénéficier d'une aide financière en vertu du présent chapitre :
+a.
+b.
 
-Les décisions prises par le service en vertu de la loi du 13 novembre 1995 relative à la promotion de l'économie agricole
-vaudoise Aet du présent règlement peuvent faire l'objet d'un recours, dans les dix jours, auprès du chef du Département de
-l'agriculture, de l'industrie et du commerce B. Il statue conformément à la loi sur la juridiction et la procédure
-administratives C, applicable par analogie.
-Art. 20
+SECTION I
+
+les groupements de producteurs constitués d'exploitants agricoles ;
+les interprofessions, soit les organisations fondées par des producteurs d'un produit ou groupe de produits et par
+des transformateurs, pouvant comprendre également des commerçants.
+
+CAMPAGNES DE PROMOTION DES VENTES (ART. 24 AL. 1 LET. A LVLAGR)
+
+Art. 27
+Promotion des ventes
 1
+Les frais d'études de marché peuvent faire l'objet d'une aide financière à hauteur de 50% des frais reconnus, jusqu’à
+concurrence de 10'000 francs par étude. En cas d’octroi d’autres soutiens financiers, ce taux est réduit à 30%.
+2
 
-Le Département de l'agriculture, de l'industrie et du commerce Aest chargé de l'exécution du présent règlement qui entre
-immédiatement en vigueur.
+Les campagnes de promotion spécifiques pour les produits agricoles peuvent faire l'objet d'une aide financière, déterminée
+en fonction du nombre de catégories de produits, définies par l’ordonnance fédérale sur la promotion des ventes de produits
+agricoles, et de l'aire géographique visée, comme suit :
+a.
+
+30% des frais reconnus pour les campagnes de promotion dans le canton ou concernant jusqu'à trois catégories
+
+Mesure d'encouragement
 
 910.11.1
 
-Tableau des modifications ( RPPAV )
+de produits ;
+40% des frais reconnus pour les campagnes de promotion en Suisse ou concernant au moins quatre catégories
+de produits ;
+c. 50% des frais reconnus pour les campagnes de promotion à l'étranger ou concernant plus de cinq catégories de
+produits.
+3
+La participation active sur des points de vente peut faire l'objet d'une aide financière à hauteur de 25% des frais reconnus,
+y compris les prestations propres non facturées des producteurs.
+b.
+
+Art. 28
+Conditions d'octroi
+1
+Les campagnes de promotion visées doivent être structurées et viser des objectifs en matière de vente de produits, à
+échéance de 3 à 5 ans. Elles sont obligatoirement précédées d'une étude de marché.
+2
+
+Le requérant doit démontrer la provenance vaudoise des produits agricoles concernés. Il apporte la preuve qu'il bénéficie
+d'un signe de qualité public, le cas échéant.
+3
+
+Lorsque la marque n’est pas détenue par l'Etat ou des organismes régionaux, le requérant doit démontrer que les
+producteurs membres du groupement ou de l’organisation agricole titulaire en détiennent la majorité des parts sociales,
+respectivement des voix.
+4
+
+Exceptionnellement, la détention à titre individuel d'une marque par un partenaire économique contractuel des
+producteurs agricoles peut permettre l’octroi d’une aide financière à la condition d'apporter la preuve matérielle d'un
+partage durable de la plus-value obtenue entre transformateurs et producteurs.
+
+SECTION II
+
+RECONNAISSANCE PAR UN SIGNE DISTINCTIF DE QUALITÉ OU DE PROVENANCE (ART. 24 AL. 1 LET.
+B LVLAGR)
+
+Art. 29
+Définition
+1
+Les signes distinctifs de qualité ou de provenance sont :
+a.
+b.
+
+les signes de qualité publics instaurés pour les produits agricoles et agroalimentaires par la législation agricole ;
+les marques collectives, au sens de la loi fédérale sur la protection des marques Aet des indications de
+provenance, détenues par des organisations de producteurs et qui désignent des produits agricoles vaudois.
+
+Art. 30
+Frais d'études
+1
+Les frais d'études pour la reconnaissance de produits agricoles par un signe distinctif ou de provenance peuvent faire
+l'objet d'une aide financière à hauteur de 30% des frais reconnus.
+Art. 31
+Démarches de reconnaissance AOC et IGP
+1
+Les démarches pour obtenir la reconnaissance de produits agricoles par une Appellation d'Origine Contrôlée (AOC) ou
+par une Indication Géographique Protégée (IGP) peuvent faire l'objet d'une aide financière à hauteur de 50% des frais
+reconnus.
+2
+
+L’aide financière est octroyée uniquement aux démarches IGP dont le cahier des charges garantit que tout ou majeure
+partie de la matière première provient du canton.
+3
+
+Les prestations propres non facturées peuvent être prises en compte dans le calcul des frais reconnus.
+
+SECTION III
+
+PROMOTION DE L'ÉLEVAGE (ART. 24 AL. 1 LET. C LVLAGR)
+
+Art. 32
+Structures régionales de l'élevage
+1
+Les structures régionales de l'élevage sont des organisations cantonales ou supra-cantonales à but non lucratif, qui
+fédèrent régionalement les éleveurs affiliés à des organisations reconnues au plan national au sens de l'article 2, alinéa 1, de
+l'ordonnance fédérale sur l’élevage A.
+Art. 33
+Promotion de l'élevage
+1
+Les structures régionales de l'élevage du bétail des espèces bovine, chevaline, caprine et ovine peuvent obtenir, sur la base
+d'une convention faîtière, une aide financière à hauteur de 30% des frais reconnus pour :
+a.
+
+l'organisation de concours et de marchés-concours dans le canton, par elles-mêmes ou leurs syndicats
+membres ;
+b. l'allocation de primes aux éleveurs vaudois participant sur le territoire vaudois aux épreuves de performance
+officielles organisées dans le cadre de syndicats membres ;
+c. la participation de sujets d'élevage vaudois à des manifestations d'importance nationale ou internationale ;
+d. la mise sur pied ou le soutien d'autres activités promotionnelles ou d'initiatives, menées par les syndicats
+membres ou des groupements d'éleveurs dans le but de favoriser la sélection et la qualité du cheptel vaudois.
+2
+L'organisation de manifestations d'importance nationale et internationale dans le canton peut faire l'objet d'une aide
+financière à hauteur de 50% des frais reconnus.
+3
+
+Les prestations propres non facturées peuvent être prises en compte dans le calcul des frais reconnus.
+
+910.11.1
+
+R. promotion agricole
+
+SECTION IV
+
+AGRICULTURE DE PROXIMITÉ
+
+Art. 34
+Nouvelles formes de commercialisation (art. 24 al. 1 let. d LVLAgr)
+1
+Les projets collectifs mettant en place de nouvelles formes de commercialisation en lien immédiat avec les
+consommateurs peuvent faire l'objet d'une aide financière pour leurs frais de planification et d'exploitation jusqu'à la fin de
+la première année de fonctionnement comme suit :
+a.
+b.
+
+30% des frais reconnus pour les points de vente collectifs détenus par des producteurs ;
+40% des frais reconnus pour l'agriculture contractuelle de proximité et l'organisation collective de vente directe
+et en circuits courts ;
+c. 50% des frais reconnus pour les réseaux de distribution sans intermédiaire.
+2
+L'application des lettres b) et c) est conditionnée à une commercialisation portant sur au moins trois catégories de produits
+et en l’absence d’autres soutiens financiers.
+3
+
+Les groupements formés de producteurs et de consommateurs peuvent également bénéficier de ces aides financières.
+
+4
+
+Les investissements immobiliers sont exclus des frais reconnus.
+
+Art. 35
+Label du Pays de Vaud (art. 26 LVLAgr)
+1
+Le service est compétent pour déterminer les critères garantissant la provenance vaudoise et la qualité des produits, ainsi
+que les conditions d'utilisation et de certification de toute marque dont l'Etat est titulaire.
+
+Chapitre IV
+
+Projets de développement
+
+SECTION I
+
+ETUDES ÉCONOMIQUES ET PROJETS DE PRODUITS INNOVANTS (ART. 27 ET 28 LVLAGR)
+
+Art. 36
+Bénéficiaires
+1
+Les organisations professionnelles agricoles, les organismes régionaux, les groupements de producteurs et les
+interprofessions peuvent bénéficier d'une aide financière pour les études économiques et les projets innovants.
+2
+
+Les exploitants d'entreprises de production agricole ou de transformation artisanale des produits agricoles peuvent
+bénéficier d'une aide financière pour les projets innovants.
+3
+
+Une entreprise de transformation est dite artisanale lorsqu'elle exerce une activité manuelle et économiquement
+indépendante et n’emploie pas plus de 10 employés équivalents temps plein.
+Art. 37
+Etudes économiques
+1
+Par étude économique, on entend l'analyse macro-économique de l'environnement et du potentiel de l'économie agricole,
+la prospection de nouveaux marchés, la recherche de l'efficacité des systèmes de commercialisation, l'élaboration de plans
+stratégiques régionaux ou la planification de projets au niveau interprofessionnel.
+2
+
+Sous déduction des aides octroyées en vertu de la loi sur l’appui au développement économique A, les études économiques
+peuvent faire l'objet d'une aide financière comme suit :
+a.
+b.
+c.
+d.
+
+50% des frais reconnus pour la diversification des activités et des revenus agricoles à l'échelon local ;
+70% des frais reconnus pour la recherche de nouveaux débouchés pour les produits et services de l'agriculture
+vaudoise ;
+85% des frais reconnus pour l'amélioration de la valeur ajoutée au profit de l'économie agricole à un échelon
+régional ou cantonal ;
+100% des frais reconnus pour l'analyse prospective des filières agroalimentaires à l'échelon cantonal.
+
+Art. 38
+Projets de produits innovants
+1
+Par produits agricoles et agroalimentaires innovants, on entend tout produit nouveau, notamment de par sa forme, ses
+caractéristiques organoleptiques, son mode de production ou de fabrication, son usage final ou son mode de consommation.
+2
+
+Les projets développant des produits agricoles et agroalimentaires innovants peuvent faire l'objet d'une aide financière
+jusqu'à 30% des frais reconnus.
+3
+
+L'aide financière peut atteindre 40% des frais reconnus lorsque le produit, le procédé ou la technologie permet :
+a.
+b.
+c.
+d.
+e.
+
+l'augmentation de la valeur ajoutée au produit de base de plus de 30%,
+la réduction des coûts de production de plus de 20%,
+l'amélioration des conditions de travail ou une réduction notable de la pénibilité,
+l'amélioration de la qualité intrinsèque des produits, ou
+l'amélioration de l'environnement naturel ou de la sécurité alimentaire.
+
+Mesure d'encouragement
+
+SECTION II
+
+910.11.1
+
+PROJETS DE DÉVELOPPEMENT RÉGIONAL AGRICOLE (ART. 29 LVLAGR)
+
+Art. 39
+Projets de développement régional agricole
+1
+Les projets de développement régional agricole, dont le soutien est prévu par la législation fédérale, peuvent bénéficier de
+toutes les mesures prévues par le présent règlement en complément des dispositions prévues par la loi sur les améliorations
+foncières Aou par celles de la loi sur l’appui au développement économique B.
+
+Chapitre V
+
+Marchés agricoles
+
+SECTION I
+
+MARCHÉS SURVEILLÉS DE BÉTAIL
+
+Art. 40
+Organisation des marchés publics surveillés (art. 30 al. 1 et 2 LVLAgr)
+1
+Le chef du département en charge de l'agriculture, en accord avec l'organisation mandatée en vertu de l'ordonnance
+fédérale sur le bétail de boucherie A, désigne l'organisation de producteurs chargée de mettre sur pied des marchés publics
+surveillés.
+2
+
+Les modalités de soutien et de collaboration à l'organisation des marchés publics surveillés font l'objet d'une convention
+entre le service et l'organisation désignée.
+3
+
+Les marchés publics surveillés sont ouverts à tous les détenteurs de bétail des régions de montagne et de plaine du canton
+et des cantons limitrophes.
+4
+
+L'organisation désignée bénéficie d’une aide financière destinée à couvrir une part des frais d'organisation des marchés
+publics surveillés, y compris les frais d'assurance, de transport et ceux relatifs à l'attribution des aides individuelles
+octroyées en vertu de la présente section. Elle est tenue de remettre au service ses comptes, un programme d'actions et son
+budget dans le courant du premier trimestre de l'année.
+5
+
+L'aide financière est fixée à 45 francs par tête de bétail détenue dans une exploitation vaudoise et amenée sur le marché
+public surveillé. Elle est plafonnée à un nombre maximum de 7'000 têtes de bétail par année.
+Art. 41
+Aides individuelles aux détenteurs de bétail (art. 30 al. 3 LVLAgr)
+1
+Les détenteurs de bétail dont l'exploitation est située dans la région de montagne du territoire cantonal reçoivent une aide
+individuelle maximale de 300 francs par bête conduite et commercialisée sur un marché public surveillé.
+2
+
+Dans cette limite et sur proposition de l'organisation désignée, le service peut adapter le montant de l'aide en fonction de
+la situation du marché, du type d'animal et des disponibilités budgétaires. Il publie le tarif en vigueur.
+3
+
+Le service peut décider, selon l'état du marché et sur proposition de l'organisation désignée, d'allouer durant une période
+limitée des aides individuelles d’au maximum 200 francs aux détenteurs de bétail des autres zones de production à
+l'occasion de campagnes spéciales destinées à dégager le marché public surveillé ou à prévenir son engorgement en
+fonction des variations saisonnières.
+4
+
+Le détenteur de bétail qui reprend une bête n'ayant pas trouvé preneur ne touche aucune aide individuelle.
+
+SECTION II
+
+TRANSPARENCE DES MARCHÉS
+
+Art. 42
+Autres formes de commercialisation (art. 31 LVLAgr)
+1
+Les groupements de producteurs agricoles, les organisations professionnelles agricoles ou les interprofessions peuvent
+bénéficier d'une aide financière jusqu'à 50% des frais reconnus pour la mise en place d'autres formes de commercialisation
+garantissant la transparence des marchés.
+2
+
+Cette aide est modulée en fonction des possibilités financières des acteurs du marché concerné, de l'intérêt des
+producteurs à une meilleure information et du contexte de concurrence de l'écoulement de la production primaire.
+3
+
+Ces organisations peuvent bénéficier d'une aide financière à hauteur de 30% des frais reconnus pour les frais
+d'exploitation de la mise en marché pendant une durée maximale de 3 ans.
+Art. 43
+Observation des marchés (art. 32 al. 2 LVLAgr)
+1
+Les institutions ou organisations privées d'intérêt public, qui ont pour but l'observation des marchés agricoles au niveau
+cantonal ou national, peuvent bénéficier d'une aide financière jusqu’à 50% des frais reconnus pour leurs prestations ou
+études relatives à une ou plusieurs catégories de produits agricoles ou viticoles vaudois.
+2
+
+Le montant de l'aide financière tient compte des possibilités financières des institutions requérantes, de l'intérêt des
+observations menées pour l'agriculture vaudoise, du contexte de concurrence dans le marché concerné et de l'importance
+relative de la branche de production observée par rapport à la valeur ajoutée globale de l'agriculture vaudoise.
+
+910.11.1
+
+R. promotion agricole
+
+Chapitre VI
+
+Promotion de l'agriculture de montagne
+
+SECTION I
+
+AGRICULTURE DE MONTAGNE (ART. 33 LVLAGR)
+
+Art. 44
+Zones concernées
+1
+Les zones concernées sont les zones de montagne I à IV et la région d’estivage au sens de l'ordonnance fédérale sur le
+cadastre de la production agricole et la délimitation de zones A.
+Art. 45
+Production agricole de diversification
+1
+Des aides individuelles sont octroyées pour la diversification des productions agricoles lorsqu'elles assurent une
+amélioration des revenus des exploitations sises en zones de montagne I à IV.
+2
+
+Elles sont destinées à la plantation de nouvelles cultures pérennes et à l'introduction de nouvelles espèces d'animaux
+comme suit :
+a. 200 francs par are pour les plantations ;
+b. 1'000 francs par unité de gros bétail (ci-après : UGB) pour le cheptel vif.
+3
+Le montant cumulé de ces aides individuelles est limité à 10'000 francs par exploitation.
+Art. 46
+Engraissement des veaux
+1
+Une aide individuelle de 200 francs est octroyée par veau engraissé aux exploitants dont les exploitations sont situées en
+zones de montagne I à IV ou en région d’estivage.
+2
+
+Afin de garantir une production conforme au marché, le poids des veaux à l'abattage doit correspondre aux minima et
+maxima du tableau d'estimation de l'interprofession suisse de la filière viande.
+3
+
+L'octroi de cette aide individuelle est limité à huit veaux par exploitation et par année.
+
+Art. 47
+Ecoulement du bétail de rente
+1
+Les exploitants dont l’exploitation est située dans les zones de montagne I à IV reçoivent une aide individuelle
+de 100 francs par tête de bétail de rente conduite et commercialisée à l'occasion d'un marché-concours organisé par les
+structures régionales de l’élevage vaudois ou par un groupe d’éleveurs.
+2
+
+L’exploitant qui reprend une bête n'ayant pas été effectivement vendue ne touche aucune aide individuelle.
+
+Art. 48
+Aides individuelles aux exploitants d'alpages
+1
+Une aide individuelle forfaitaire par pâquier normal (ci-après : PN), d'un montant maximum de 1'000 francs par année et
+par alpage, peut être octroyée aux exploitants d'alpages pour :
+a.
+
+l'élaboration d'un plan d’exploitation au sens de l’ordonnance fédérale sur les contributions d’estivage,
+20 francs par PN ;
+b. les frais de contrôle et d'entretien des installations spécifiques aux alpages, destinées à la protection ou à
+l'amélioration de la qualité des eaux, 20 francs par PN.
+2
+Un PN correspond à l’estivage pendant 100 jours d’une UGB consommant des fourrages grossiers.
+
+SECTION II
+
+GESTION DES ESTIVAGES (GEST'ALPE) (ART. 34 LVLAGR)
+
+Art. 49
+Promotion, recherche et vulgarisation
+1
+Les organisations professionnelles agricoles peuvent bénéficier de subventions visant la gestion durable des estivages,
+pour :
+a.
+b.
+
+la promotion de l'économie alpestre, soit l’activité socio-économique qui consiste en l’exploitation agricole et
+forestière des alpages ;
+la délégation de tâches de recherche et de vulgarisation agricole, spécifiques et adaptées à la région d'estivage.
+
+Art. 50
+Convention
+1
+Une convention avec les organisations concernées règle l'accomplissement conjoint de la promotion, de la recherche et de
+la vulgarisation alpestres dans le canton.
+2
+
+Les dispositions du règlement d’application de la loi sur l’agriculture vaudoise Aen matière de vulgarisation sont
+réservées.
+
+Chapitre VII
+
+Contributions professionnelles à caractère obligatoire (art. 38 et 39 LVLAgr)
+
+Art. 51
+Requête d'extension
+1
+Les requêtes d'extension pour des contributions professionnelles perçues par les organisations comprennent :
+a.
+
+les statuts de l'organisation requérante et les données statistiques relatives à son activité, ainsi que la
+désignation nominative de ses organes ;
+
+Mesure d'encouragement
+
+b.
+c.
+d.
+e.
+f.
+
+910.11.1
+
+les preuves que les critères relatifs à la représentativité de l'organisation sont remplis ;
+une description de l'utilisation de la contribution pour laquelle l’extension est demandée et de ses objectifs ;
+un argumentaire détaillé concernant la nécessité de l’extension et l’intérêt public de la mesure ;
+le procès-verbal de l’assemblée générale démontrant que la contribution a été acceptée à la majorité des deux
+tiers des membres présents et qui indique le résultat du vote concernant la demande d’extension ;
+la description détaillée de la mise en œuvre, du financement et du contrôle des actions financées en tout ou
+partie par la contribution décidée.
+
+Art. 52
+Déclaration de force obligatoire
+1
+A l'échéance de la procédure d'opposition, le Conseil d’Etat statue sur la requête.
+2
+
+En cas d’acceptation, la contribution est déclarée obligatoire par la voie d’un arrêté qui fixe les conditions et les charges
+qui y sont liées.
+Art. 53
+Notification des bordereaux
+1
+L’organisation notifie par écrit le bordereau de paiement de la contribution à tous les assujettis.
+Art. 54
+Contrôle
+1
+Le service est compétent pour procéder aux opérations de contrôle liées à la perception, à l'utilisation et à la gestion des
+contributions déclarées obligatoires.
+2
+
+L'organisation qui perçoit des contributions déclarées obligatoires est tenue de renseigner en tout temps le service quant à
+l'usage qui est fait de la contribution. Cette obligation s'étend à l'ensemble de la gestion de l'organisation jusqu'à 5 ans après
+la fin de l'obligation de contribuer.
+Art. 55
+Modalités de restitution
+1
+Le chef du département en charge de l'agriculture A est compétent pour ordonner à l’organisation bénéficiaire la restitution
+de tout ou partie des contributions perçues indûment, soit en cas :
+a. d’obtention frauduleuse de la force obligatoire,
+b. d’utilisation des contributions non conforme aux conditions légales, ou
+c. d’impossibilité non fautive d’utilisation des contributions.
+2
+Cette décision est publiée dans la Feuille des avis officiels du Canton de Vaud.
+3
+
+Il appartient à l’organisation bénéficiaire de rembourser les assujettis à la contribution, sous réserve de leurs obligatoires
+sociétaires.
+
+Chapitre VIII
+
+Dispositions finales
+
+Art. 56
+Abrogations
+1
+Le présent règlement abroge les actes législatifs suivants :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+le règlement du 22 janvier 1997 pour la promotion des produits agricoles vaudois (RPPAV) ;
+l'arrêté du 17 octobre 1990 relatif à l'encouragement de la production animale en montagne (APAM) ;
+le règlement du 13 janvier 1988 pour l'encouragement aux cultures accessoires, à la promotion des produits de
+la montagne et aux métiers domestiques (REPROM) ;
+le règlement du 20 mai 1977 d'exécution de la loi du 18 novembre 1957 instituant un office central de la culture
+maraîchère (RLOCCM) ;
+le règlement du 6 octobre 1978 de la Commission consultative arboricole (RCCA) ;
+le règlement du 25 mars 1966 sur l’Office arboricole professionnel (ROAP) ;
+l'arrêté du 14 septembre 1994 relatif au placement du bétail (APB).
+
+Art. 57
+Exécution et entrée en vigueur
+1
+Le Département de l'économie est chargé de l’exécution du présent règlement qui entre en vigueur le 1er janvier 2011.
+
+910.11.1
+
+Tableau des modifications ( RPEAgr )
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2011
 
-Règlement pour la promotion des produits agricoles
-vaudois (RPPAV)
-du 22.01.1997
+Règlement sur la promotion de l'économie agricole (RPEAgr)
+du 15.12.2010
 
-(RA/FAO 1997 10)
+(RA/FAO 24/28/31.12.2010) ev le 01.01.2011
 
-ev le 22.01.1997
-
-(RA/FAO 1997 10)
+(RA/FAO 24/28/31.12.2010)
 
 910.11.1
 
-Tableau des commentaires (RPPAV)
+Tableau des commentaires (RPEAgr)
 
 en vigueur
 
 lien vers acte en vigueur
 
-Règlement pour la promotion des produits agricoles vaudois (RPPAV)
-du 22.01.1997
+Règlement sur la promotion de l'économie agricole (RPEAgr)
+du 15.12.2010
 Préambule
-Comm. A : Loi du 13.11.1995 relative à la promotion de l'économie agricole vaudoise ( RSV 910.11)
-Comm. B : Ordonnance du 28.05.1997 concernant la protection des appellations d’origine et des
-indications géographiques des produits agricoles et des produits agricoles transformés (RS
-910.12)
-Comm. C : Actuellement Département de l'économie
+Comm. A : Loi du 07.09.2010 sur l'agriculture vaudoise (RSV 910.03)
+Comm. B : Loi du 29.11.1961 sur les améliorations foncières (RSV 813.11)
+Comm. C : Loi du 12.06.2007 sur l'appui au développement économique ( RSV 900.05)
+Comm. D : Ordonnance du 09.06.2006 sur l’aide à la promotion des ventes de produits agricoles
+(RS 916.010)
+Comm. E : Ordonnance du 26.11.2003 sur les marchés du bétail de boucherie et de la viande
+(RS 916.341)
 
 Art. 1
 
 lien vers article
 
-Comm. A : Loi du 13.11.1995 relative à la promotion de l'économie agricole vaudoise ( RSV 910.11)
+Comm. A : Loi du 07.09.2010 sur l'agriculture vaudoise (RSV 910.03)
 
 Art. 2
 
 lien vers article
 
-Comm. A : Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
+Comm. A : Actuellement Département de l'économie et du sport
 
-Art. 3
+Art. 8
 
 lien vers article
 
-Comm. A : Actuellement Département de l'économie
+Comm. A : Loi du 22.02.2005 sur les subventions (RSV 610.15)
 
-Art. 6
+Art. 12
+
+lien vers article
+
+Comm. A : Ordonnance du 07.12.1998 sur la terminologie agricole et la reconnaissance des formes
+d’exploitation (RS 910.91)
+
+Art. 14
+
+lien vers article
+
+Comm. A : Loi du 07.09.2010 sur l'agriculture vaudoise (RSV 910.03)
+
+Art. 29
 
 lien vers article
 
 Comm. A : Loi fédérale du 28.08.1992 sur la protection des marques et des indications de provenance (RS
 232.11)
 
-Art. 15
+Art. 32
 
 lien vers article
 
-Comm. A : Actuellement Département de l'économie
+Comm. A : Ordonnance du 07.12.1998 sur l’élevage (RS 916.310)
 
-Art. 19
-
-lien vers article
-
-Comm. A : Loi du 13.11.1995 relative à la promotion de l'économie agricole vaudoise ( RSV 910.11)
-Comm. B : Actuellement Département de l'économie
-Comm. C : Actuellement loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-Art. 20
+Art. 37
 
 lien vers article
 
-Comm. A : Actuellement Département de l'économie
+Comm. A : Loi du 12.06.2007 sur l'appui au développement économique ( RSV 900.05)
+
+Art. 39
+
+lien vers article
+
+Comm. A : Loi du 29.11.1961 sur les améliorations foncières (RSV 913.11)
+Comm. B : Loi du 12.06.2007 sur l'appui au développement économique ( RSV 900.05)
+
+Art. 40
+
+lien vers article
+
+Comm. A : Ordonnance du 26.11.2003 sur les marchés du bétail de boucherie et de la viande
+(RS 916.341)
+
+Art. 44
+
+lien vers article
+
+Comm. A : Ordonnance du 07.12.1998 sur le cadastre de la production agricole et la délimitation de zones
+(RS 912.1)
+
+Art. 50
+
+lien vers article
+
+Comm. A : Règlement du 15.12.2010 d'application de la loi sur l'agriculture vaudoise (RSV 910.03.1)
+
+Art. 55
+
+lien vers article
+
+Comm. A : Actuellement Département de l'économie et du sport
