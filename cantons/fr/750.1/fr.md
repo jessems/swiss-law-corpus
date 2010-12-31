@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "750.1"
 title: "Gesetz über die öffentlichen Sachen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23439/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5327"
 format: "pdf"
 ---
@@ -30,10 +30,10 @@ loi
 et des droits tels que les régales et les monopoles.
 2 La présente loi ne s’applique, sauf disposition contraire, qu’aux biens
 immobiliers.
-3 Est réservée la législation spéciale, en particulier la loi sur les routes et
-les lois relatives à la régale de la chasse, de la pêche et des mines (loi sur
-l’exploitation des mines, loi sur la recherche et l’exploitation des
-hydrocarbures) et aux forêts.
+3. Est réservée la législation spéciale, en particulier la loi sur les routes, la
+loi sur les eaux et les lois relatives à la régale de la chasse, de la pêche et
+des mines (loi sur l’exploitation des mines, loi sur la recherche et
+l’exploitation des hydrocarbures) et aux forêts.
 Art. 2
 
 II. Titulaire du domaine public
@@ -45,13 +45,14 @@ Art. 3
 2. Propriété
 Etat – Commune
 1 L’Etat est propriétaire au titre du domaine public cantonal :
+1. des immeubles affectés à l’administration publique ;
+
 1
 
 Domaine public – L
 
 750.1
 
-1. des immeubles affectés à l’administration publique ;
 2. des choses destinées par nature à l’usage commun, en particulier des
 eaux publiques ;
 3. des choses affectées, par le fait ou par décision, à l’usage commun et
@@ -75,8 +76,8 @@ Sont eaux publiques :
 a) les lacs naturels, les bassins d’accumulation et les retenues d’eau ;
 b) les eaux courantes, dès la limite du fonds où elles ont pris leur source,
 ou bien dès qu’elles ont rejoint une eau publique traversant ce fonds ;
-c) les sources, horizons sourciers et résurgences d’un débit d’étiage
-moyen de plus de 200 litres/minute ;
+c) les sources, horizons sourciers et résurgences d’un débit d’étiage moyen
+de plus de 200 litres/minute ;
 d) les nappes et cours d’eau souterrains permettant un ou plusieurs
 captages d’ensemble de plus de 200 litres/minute.
 Art. 5
@@ -84,57 +85,66 @@ Art. 5
 2. Bassins d’accumulation et retenues d’eau
 Transfert des fonds au domaine public – Entretien
 1 Lorsque le fonds d’un bassin d’accumulation, ou d’une retenue d’eau ne
-fait pas partie du domaine public, le concessionnaire de forces
-hydrauliques a l’obligation d’acquérir les terrains submergés jusqu’à la
-cote fixée par la concession et de les céder gratuitement et sans charge à
-l’Etat pour être incorporés à son domaine public.
+fait pas partie du domaine public, le concessionnaire de forces hydrauliques
+a l’obligation d’acquérir les terrains submergés jusqu’à la cote fixée par la
+concession et de les céder gratuitement et sans charge à l’Etat pour être
+incorporés à son domaine public.
 2 L’obligation d’entretien des rives et des grèves jusqu’à une cote
 déterminée est réglée par convention entre l’Etat et le concessionnaire,
 quelque soit le titre (légal ou conventionnel) de la concession.
+
 2
 
 Domaine public – L
 
+Art. 6
+
 750.1
 
-Art. 6
 IV. Hautes surveillances
+
 Les dispositions de la Constitution fédérale et des lois fédérales sur les
 hautes surveillances de la Confédération sont réservées.
 Art. 7
+
 V. Inaliénabilité du domaine public
+
 1 Le domaine public est inaliénable. Aucune chose du domaine public ne
+
 peut être acquise par prescription.
 2 Le titulaire du domaine public peut, dans la mesure compatible avec sa
 destination et son usage commun, le grever de droits réels limités, tels que
 droits de superficie et servitudes.
 Art. 8
-
 VI. Réserve des droits acquis (« droits anciens »)
-
 1 Les droits acquis sur les choses du domaine public, notamment les droits
-
 d’eau généralement appelés « droits anciens » (Ehehafte Rechte), existant à
 l’entrée en vigueur de la présente loi, sont maintenus.
 2 La preuve de leur existence incombe à celui qui y prétend.
 Art. 9
+
 VII. Responsabilité
+
 La responsabilité du titulaire du domaine public est réglée par le droit
 fédéral.
 CHAPITRE II
 Délimitation du domaine public
 Art. 10
+
 I. Immatriculation
+
 Les immeubles du domaine public sont immatriculés au registre foncier
 conformément à la législation sur le registre foncier.
 Art. 11
+
 II. Cadastre routier
+
+1
+
 Les routes cantonales et communales sont portées dans un cadastre
 routier.
 2 Le Conseil d’Etat édicte les prescriptions relatives à la tenue de ce
 cadastre.
-1
-
 Art. 12
 
 III. Rives des lacs et des rivières
@@ -142,6 +152,8 @@ III. Rives des lacs et des rivières
 1 Les rives ou grèves des lacs et des rivières font partie du domaine public
 
 cantonal.
+2 La limite du domaine public correspond à la ligne moyenne des hautes
+eaux.
 
 3
 
@@ -149,10 +161,11 @@ Domaine public – L
 
 750.1
 
-2 La limite du domaine public correspond à la ligne moyenne des hautes
+3
 
-eaux.
-
+Les zones alluviales d’importance nationale font également partie du
+domaine public cantonal, même si elles s’étendent au-delà de la ligne
+définie à l’alinéa 2.
 Art. 13
 
 IV. Inventaire et carte des eaux souterraines
@@ -160,9 +173,7 @@ IV. Inventaire et carte des eaux souterraines
 1 Le Conseil d’Etat établit un inventaire et une carte des eaux souterraines
 
 du domaine public.
-
 2 Il édicte les dispositions d’exécution.
-
 CHAPITRE III
 Affectation et désaffectation
 Art. 14
@@ -184,7 +195,9 @@ commun.
 l’affectation des routes privées à l’usage commun (art. 17ss de la loi sur les
 routes).
 Art. 16
+
 II. Désaffectation
+
 La désaffectation ne peut résulter que d’une décision administrative.
 Art. 17
 III. Compétence
@@ -207,27 +220,31 @@ Chacun peut, dans les limites des dispositions légales et réglementaires,
 utiliser conformément à leur destination ou affectation, les choses du
 domaine public soumises à l’usage commun.
 Art. 19
+
 2. Usage accru
+
 1 L’usage accru d’une chose du domaine public consiste en son utilisation
+
 plus intense conforme ou non à sa destination ; il doit être compatible avec
 un minimum d’usage commun.
 2 En règle générale, il est l’objet d’une autorisation.
 Art. 20
-3. Usage privatif
-L’usage privatif d’une chose du domaine public consiste en son
-utilisation exclusive et durable.
-2 Il est soumis à concession.
-1
 
+3. Usage privatif
+
+1 L’usage privatif d’une chose du domaine public consiste en son utilisation
+
+exclusive et durable.
+2 Il est soumis à concession.
 Art. 21
 
 II. Compétence et procédure
 1. Autorités compétentes
-Domaine cantonal public – Domaine public communal
-1 Le Conseil d’Etat octroie les concessions.
-2 La Direction en charge du domaine public cantonal 1) (ci-après : la
-Direction) délivre les autorisations.
-3 Le conseil communal accorde les concessions et les autorisations.
+1 Les concessions et les autorisations relatives au domaine public cantonal
+sont accordées par la Direction responsable de celui-ci 1) (ci-après : la
+Direction).
+2 Les concessions et les autorisations relatives au domaine public
+communal sont accordées par le conseil communal.
 1) Actuellement :
 
 constructions.
@@ -245,23 +262,28 @@ prescrits par le règlement d’exécution y sont joints.
 
 Domaine public – L
 
+Art. 23
+
 750.1
 
-Art. 23
 b) Enquête – c) Opposition
-1 La demande de concession est mise à l’enquête publique dans la Feuille
-officielle.
-2 La demande d’autorisation fait l’objet d’une enquête restreinte ; les
-intéressés en sont avisés par lettre recommandée.
+
+1 La demande de concession est mise à l’enquête publique durant trente
+
+jours par publication dans la Feuille officielle et par dépôt au secrétariat
+communal.
+2 La demande d’autorisation fait l’objet d’une enquête restreinte durant
+quatorze jours ; les intéressés en sont avisés par lettre recommandée. La
+demande d’autorisation pour l’arrosage ou pour le passage de conduites, de
+canalisations ou de lignes de réseau est toutefois dispensée d’enquête.
 2bis La demande d’autorisation d’usage accru du domaine public consistant
 en l’aménagement et l’exploitation durables d’une terrasse d’établissement
 public fait l’objet d’une enquête publique. Sous réserve de modifications
 ultérieures des conditions d’exploitation, l’autorisation est renouvelée
 annuellement, sans nouvelle procédure de mise à l’enquête.
-3 La demande, mise à l’enquête, reste déposée au secrétariat communal
-pendant dix jours.
-4 Durant ce délai, tout intéressé peut faire opposition par écrit audit
-secrétariat en indiquant ses motifs.
+3…
+4 Pendant le délai d’enquête, tout intéressé peut faire opposition par dépôt
+d’un mémoire motivé au secrétariat communal.
 Art. 24
 
 d) Décision
@@ -276,26 +298,30 @@ d’intérêt public ;
 b) à la salubrité publique ;
 c) à la nature et aux sites ;
 d) à la stabilité des terrains, à la fertilité du sol, à la sylviculture et à la
-pêche.
+pêche ;
+e) aux eaux superficielles ou souterraines, notamment aux principes de
+protection des ressources en eau et de prélèvements d’eaux publiques
+définis à l’article 10 de la loi sur les eaux.
 3 Les droits des tiers sont réservés.
 Art. 25
+
 bb) Utilisation en commun
+
 L’autorité peut prescrire l’utilisation en commun du domaine public.
-Art. 26
-
-cc) En cas d’opposition
-
-1 L’autorité statue, en même temps, sur les oppositions et sur la demande.
-2 Elle peut suspendre la procédure jusqu’à droit connu sur les contestations
-
-de droit privé.
 
 6
 
 Domaine public – L
 
+Art. 26
+
 750.1
 
+cc) En cas d’opposition
+
+1 L’autorité statue, en même temps, sur les oppositions et sur la demande.
+2 Elle peut suspendre la procédure jusqu’à droit connu sur les contestations
+de droit privé.
 3 ...
 
 B. Droits et obligations du bénéficiaire
@@ -303,9 +329,9 @@ Art. 27
 
 I. Contenu de la décision
 1. En général
-L’autorité compétente détermine les droits et les obligations du
-bénéficiaire dans l’acte d’octroi de la concession ou lors de la délivrance
-de l’autorisation.
+L’autorité compétente détermine les droits et les obligations du bénéficiaire
+dans l’acte d’octroi de la concession ou lors de la délivrance de
+l’autorisation.
 Art. 28
 
 2. En particulier
@@ -314,47 +340,49 @@ a) Ouvrages et installations
 fixées par la décision.
 2 Le bénéficiaire est tenu de les maintenir en bon état.
 Art. 29
+
 b) Mesures de protection d’intérêt général
+
+1
+
 Le bénéficiaire doit exercer son droit en tenant compte de l’intérêt
 général.
 2 Il peut être notamment astreint à établir et à entretenir les ouvrages et
-installations nécessaires à la protection de l’hygiène publique, de la faune
-et de la flore.
-1
-
+installations nécessaires à la protection de l’hygiène publique, de la faune et
+de la flore.
 Art. 30
-
 c) A l’extinction du droit
-
-1 L’acte d’octroi fixe le sort, à l’expiration de la concession, des biens-
-
-fonds, ouvrages et installations appartenant au concessionnaire et ayant
+1 L’acte d’octroi fixe le sort, à l’expiration de la concession, des biensfonds, ouvrages et installations appartenant au concessionnaire et ayant
 servi à l’exploitation.
-2 A ce défaut, ils sont acquis par la communauté publique moyennant
-pleine indemnité.
+2 A ce défaut, ils sont acquis par la communauté publique moyennant pleine
+indemnité.
 Art. 31
 
 d) Redevances et taxes
 
 1 L’acte de concession arrête la redevance due par le concessionnaire.
 2 Le bénéficiaire d’une autorisation paie une taxe d’utilisation fixée par le
-
 tarif. Cette taxe peut être périodique.
 
 7
 
 Domaine public – L
 
+Art. 32
+
 750.1
 
-Art. 32
 II. Contribution aux travaux de la corporation publique
+
 La corporation publique peut astreindre le bénéficiaire à participer, dans la
 mesure des avantages qu’il en retire, aux travaux de protection, de
 correction et d’entretien qu’elle exécute.
 Art. 33
+
 III. Responsabilité
+
 1 La responsabilité du bénéficiaire et de l’autorité compétente l’un envers
+
 l’autre et à l’égard de tiers est réglée par le droit fédéral.
 2 Le bénéficiaire peut être astreint, en tout temps, à fournir des garanties.
 Art. 34
@@ -376,12 +404,13 @@ V. Durée et renouvellement
 2 La durée de l’autorisation est indéterminée ; elle peut être fixée au
 moment de sa délivrance.
 Art. 36
-2. Renouvellement
-Le renouvellement d’une concession est assimilé à l’octroi d’une
-nouvelle concession.
-2 L’autorisation peut être renouvelée à son expiration.
-1
 
+2. Renouvellement
+
+1 Le renouvellement d’une concession est assimilé à l’octroi d’une nouvelle
+
+concession.
+2 L’autorisation peut être renouvelée à son expiration.
 Art. 37
 
 VI. Retrait et expropriation
@@ -389,19 +418,21 @@ VI. Retrait et expropriation
 a) de la concession
 La concession peut être retirée sans indemnité si le concessionnaire ne se
 conforme pas à la loi ou aux conditions d’octroi.
+Art. 38
+b) de l’autorisation
+L’autorisation peut être retirée en tout temps, sans indemnité, pour de justes
+motifs.
 
 8
 
 Domaine public – L
 
+Art. 39
+
 750.1
 
-Art. 38
-b) de l’autorisation
-L’autorisation peut être retirée en tout temps, sans indemnité, pour de
-justes motifs.
-Art. 39
 2. Expropriation
+
 L’expropriation de la concession est régie par la législation spéciale.
 C. Dispositions relatives aux eaux publiques
 Art. 40
@@ -411,81 +442,38 @@ l’eau.
 Art. 41
 
 II. Lacs, eaux courantes et sources
-1. Prise d’eau
-1 La prise d’eau est soumise à concession.
-2 La prise d’eau temporaire excédant 25 litres/minute est soumise à
-autorisation.
-Art. 42
-
-2. Irrigation
-a) Principe
-1 Le propriétaire du fonds traversé ou bordé par une eau publique
-inutilisable comme force hydraulique peut, sous réserve des droits acquis,
-s’en servir au passage pour l’irrigation mais à charge d’en restituer la part
-non utilisée à son cours naturel, à la sortie du fonds.
-2 Il ne le peut, si elle est utilisable comme force hydraulique, que
-moyennant concession.
-Art. 43
-
-b) Etendue du droit
-aa) En général
-1 Le droit d’irrigation n’existe qu’en faveur du fonds traversé ou bordé par
-le cours d’eau et ne s’étend pas aux fonds voisins.
-2 Les fonds voisins ne sont pas assujettis à recevoir les eaux que le
-propriétaire supérieur prend dans le cours d’eau.
-3 Le propriétaire du fonds ne peut faire aucun ouvrage qui change la
-direction du cours d’eau, pour étendre son irrigation au préjudice des fonds
-opposés ou inférieurs.
-
-9
-
-Domaine public – L
-
-750.1
-
-Art. 44
-bb) En cas de partage du fonds
-Lorsque le fonds irrigué est partagé, la parcelle qui cesse d’être riveraine
-conserve son droit d’irrigation.
-Art. 45
-cc) En cas d’acquisition de nouveaux fonds
-Le propriétaire d’un fonds riverain ne peut étendre son droit d’irrigation au
-fonds contigu qu’il acquiert, à moins que le débit du cours d’eau ne
-permette de couvrir les besoins de tous les fonds riverains.
+1. Prélèvement
+1 Le prélèvement d’eau est soumis à autorisation.
+2 Le prélèvement durable au moyen d’installations fixes pour l’alimentation
+en eau potable est soumis à concession.
+Art. 42 à 45
+...
 Art. 46
 
-3. Canal
+2. Canal
 a) Présomption de propriété
 Le canal pratiqué pour la conduite des eaux est présumé appartenir à celui
 qui les utilise.
 Art. 47
-b) Obligations de l’ayant droit
-1 L’ayant droit au canal doit le curer et le maintenir en bon état ; s’il y a
-plusieurs ayants droit, cette obligation leur incombe solidairement.
-2 L’ayant droit a, sur les fonds des deux rives, le droit de passage
-nécessaire pour l’entretien et le curage du canal ainsi que pour le dépôt
-provisoire et l’enlèvement de la vase et des déblais.
-Art. 48
 
-4. Rapports entre intéressés
-a) Reflux des eaux
+b) Obligations de l’ayant droit
+
+1 L’ayant droit au canal doit le curer et le maintenir en bon état ; s’il y a
+
+plusieurs ayants droit, cette obligation leur incombe solidairement.
+2 L’ayant droit a, sur les fonds des deux rives, le droit de passage nécessaire
+pour l’entretien et le curage du canal ainsi que pour le dépôt provisoire et
+l’enlèvement de la vase et des déblais.
+Art. 48
+3. Rapports entre intéressés
 Lorsque, par le reflux des eaux, ensuite de changements apportés à leur
 cours ou de tout autre manière, une installation hydraulique cause des
 dommages soit à des fonds, soit à d’autres installations précédemment
 établies, les lésés peuvent demander une juste indemnité.
-Art. 49
-b) Installations hydrauliques et irrigation
-Celui qu’une installation hydraulique empêche d’irriguer son fonds
-riverain ne peut adresser de réclamation que si le propriétaire de
-l’installation excède le droit qui lui a été concédé.
-Art. 50
-c) Installations supérieures et inférieures
-Le propriétaire de l’installation inférieure n’est pas admis à réclamer si,
-pour obtenir la force nécessaire, le propriétaire de l’installation supérieure
-suspend momentanément le cours de l’eau, en le retenant au moyen
-d’écluses, à moins qu’il n’excède le droit qui lui a été concédé.
+Art. 49 et 50
+...
 
-10
+9
 
 Domaine public – L
 
@@ -505,10 +493,9 @@ Art. 52
 
 2. Travaux de recherches
 a) En général
-1 Les travaux de recherche d’eaux souterraines, sur fonds d’autrui, ne
-peuvent être entrepris sans l’autorisation préalable de la Direction.
-2 Tous les résultats de ces travaux doivent être communiqués à la
-Direction.
+1 Les travaux de recherche d’eaux souterraines ne peuvent être entrepris
+sans l’autorisation préalable de la Direction.
+2 Tous les résultats de ces travaux doivent être communiqués à la Direction.
 Art. 53
 
 b) Accès sur fonds d’autrui
@@ -516,40 +503,42 @@ b) Accès sur fonds d’autrui
 1 L’accord des intéressés (propriétaire, usufruitier, fermier, locataire) doit
 
 être obtenu avant le début des travaux.
-
 2 A ce défaut, la Direction statue après avoir entendu les parties ; elle peut
-
 astreindre le requérant à fournir des sûretés.
-Les travaux terminés, les lieux doivent être rétablis dans leur état
-premier. Le requérant est tenu de réparer le dommage ; à défaut d’entente,
+3 Les travaux terminés, les lieux doivent être rétablis dans leur état premier.
+Le requérant est tenu de réparer le dommage ; à défaut d’entente,
 l’indemnité est fixée par le juge de l’expropriation.
-
-3
-
 Art. 54
+
 3. Contrôle
+
 La Direction peut procéder en tout temps à des inspections et à des
 contrôles.
 Art. 55
+
 IV. Utilisation de la force hydraulique
+
+1
+
 Le droit d’utiliser l’eau pour la production d’énergie est soumis à
 concession.
 2 Les Entreprises électriques fribourgeoises disposent, contre paiement
 d’une redevance, d’une concession réglée par convention pour l’utilisation
 des forces hydrauliques du canton pour la production d’énergie.
-1
-
 Art. 56
 ...
-11
+
+10
 
 Domaine public – L
 
+Art. 57
+
 750.1
 
-Art. 57
 V. Prélèvement sans droit
-Le Conseil d’Etat interdit tout prélèvement effectué sans droit et prend les
+
+La Direction interdit tout prélèvement effectué sans droit et prend les
 mesures appropriées.
 CHAPITRE V
 Voies de droit et dispositions pénales
@@ -562,11 +551,8 @@ recours conformément au code de procédure et de juridiction
 administrative.
 2…
 Art. 59
-
 2. Contestations
-
 1 Les contestations portant sur l’appartenance d’un bien au domaine public
-
 ou sur l’existence de droits privés sur le domaine public sont de la
 compétence des tribunaux civils ordinaires.
 2 Les contestations entre autorité concédante et concessionnaire sont
@@ -585,13 +571,13 @@ Art. 61
 
 2. Procédure
 
-1 La poursuite et le jugement des infractions ont lieu conformément au
+1 La poursuite et le jugement des infractions ont lieu conformément à la loi
 
-code de procédure pénale.
+sur la justice.
 2 L’obligation de réparer le dommage causé par l’infraction subsiste,
 nonobstant la condamnation.
 
-12
+11
 
 Domaine public – L
 
@@ -605,7 +591,9 @@ I. Concessions existantes
 1. Droits acquis
 Les droits découlant d’une concession existante sont réservés.
 Art. 63
+
 2. Extinction
+
 Les concessions existantes, dont la durée n’a pas été déterminée par l’acte
 de concession, s’éteindront 80 ans après leur octroi, mais au plus tôt le 31
 décembre 1986.
@@ -620,9 +608,11 @@ contraires sont abrogées, en particulier les articles 294 à 311 de la loi
 d’application du code civil et l’article 734 de l’ancien code de procédure
 civile de 1849.
 Art. 66
+
 Entrée en vigueur
+
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
 date d’entrée en vigueur. 1)
 1) Date d'entrée en vigueur : 21.3.1972 (ACE 21.3.1972).
 
-13
+12
