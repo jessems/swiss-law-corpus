@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordonnance du DFI du 13 janvier 1999 sur les déclarations de médecin et de laboratoire"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20090701-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ sur les déclarations de médecin et de laboratoire1
 
 818.141.11
 
-du 13 janvier 1999 (Etat le 1er juillet 2009)
+du 13 janvier 1999 (Etat le 1er janvier 2011)
 
-Le Département fédéral de l’intérieur,
+Le Département fédéral de l’intérieur (DFI),
 vu l’art. 3, al. 3, de l’ordonnance du 13 janvier 1999 sur la déclaration2,
 arrête:
 Art. 1
@@ -78,7 +78,7 @@ Annexe 14
 (art. 1)
 
 Déclarations permettant d’identifier les personnes
-(état juin 2009)
+(état janvier 2011)
 Liste des déclarations pour lesquelles les médecins et les laboratoires sont tenus de
 toujours fournir des données permettant d’identifier la personne en cause (nom et
 prénom de la personne).
@@ -99,25 +99,17 @@ botulinum-Toxin
 
 – Corynebacterium diphtheriae
 
-– Epiglottite
-
-– Haemophilus influenzae
-
 – Fièvres hémorragiques virales/fièvre
 jaune
 
 – Virus des fièvres hémorragiques/
 virus de la fièvre jaune
 
-– Influenza A(H1N1) 2009a
-
-– Virus Influenza A(H1N1) 2009a
-
 – Influenza A HxNy
-(nouveau sous- type)
+(nouveau sous-type)a
 
 – Virus Influenza A HxNy
-(nouveau sous-type)
+(nouveau sous-type)a
 
 – Maladie à méningocoques invasive
 
@@ -165,8 +157,8 @@ tuberculosis
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 18 juin 2009, en vigueur depuis le
-1er juillet 2009 (RO 2009 2809).
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5515).
 
 818.141.11
 
@@ -186,7 +178,7 @@ Déclaration de laboratoire
 – Virus de la rubéole
 a
 
-Influenza A(H1N1), apparu pour la première fois en avril 2009
+sans Influenza A(H1N1), apparu pour la première fois en avril 2009
 
 3
 
@@ -198,7 +190,7 @@ Annexe 25
 (art. 2)
 
 Déclaration initiale du médecin
-(état juin 2009)
+(état janvier 2011)
 Liste des observations que les médecins travaillant dans les hôpitaux doivent déclarer spontanément aux médecins cantonaux.
 Observation
 
@@ -260,8 +252,8 @@ d’un collègue avec titre FMH de spécialiste en infectiologie (ou en médecin
 médecine de voyages)
 sans Influenza A(H1N1), apparu pour la première fois en avril 2009
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 18 juin 2009, en vigueur depuis le
-1er juillet 2009 (RO 2009 2809).
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5515).
 
 Déclarations de médecin et de laboratoire
 
@@ -278,11 +270,6 @@ Diphtérie
 
 administration d’antitoxine
 
-Epiglottite
-
-triade: 1. fièvre, 2. maux de gorge, 3. stridor inspiratoire
-(ne pas déclarer les cas de pseudo-croup)
-
 Fièvre jaune ou autres
 virus des fièvres
 hémorragiques non
@@ -298,10 +285,6 @@ cas de maladie ou de décès au-dessus du niveau attendu
 pour le moment et le lieu concerné et qui ne doivent pas
 être déclarées dans un délai de 24 heures ou qui ne sont
 pas soumises à la déclaration obligatoire
-
-Influenza A(H1N1)
-
-Nouvelle variante, apparue en avril 2009
 
 Poliomyélite
 
@@ -334,7 +317,7 @@ Creutzfeldt-Jakob
 
 après examen neurologique à l’hôpital selon critères
 européens de MCJ sporadique: 1. démence progressive,
-2. résultat EEG, 3. ≥ 2 signes cliniques sur 4
+2. résultat EEG, 3.  2 signes cliniques sur 4
 
 Paludisme
 
@@ -346,7 +329,7 @@ diagnostic clinique
 
 Tuberculose
 
-début du traitement avec ≥ 3 antituberculeux différents
+début du traitement avec  3 antituberculeux différents
 ou mise en évidence par culture des mycobactéries
 du complexe M. tuberculosis (ne pas déclarer chimiothérapie préventive ou test de Mantoux positif)
 
@@ -360,13 +343,13 @@ Annexe 36
 (art. 3)
 
 Déclaration de laboratoire
-(état juin 2009)
+(état janvier 2011)
 Liste des observations que les laboratoires doivent déclarer spontanément aux médecins cantonaux et à l’OFSP.
 Méthodea
 
 Commentaire et compléments nécessaires
 
-A déclarer dans les 2 heures; par téléphone
+A déclarer dans les deux heures; par téléphone
 B. anthracis
 
 C G A
@@ -379,8 +362,6 @@ C. botulinum
 
 C
 
-A
-
 S
 
 date du prélèvement, matériel, méthode
@@ -388,36 +369,24 @@ sérologique, mise en évidence de la toxine
 (ne pas déclarer le botulisme par blessure
 ou le botulisme infantile)
 
-Virus Influenza
-A(H1N1) 2009
+A
 
 C G A
-
-S
-
-mise en évidence selon le concept de laboratoire de l'OFSP de la nouvelle variante
-apparue en avril 2009; date du prélèvement,
-méthode (préciser si mise en évidence de H,
-N ou M), envoyer les échantillons à un des
-centres de référence indiqués par l’OFSP
-
 Virus Influenza
-C G A
 A HxNy (nouveau
-sous-type avec potentiel pandémique)
+sous-type avec potentiel pandémique)b
+SRAS-Corona-virus C G
 
 date du prélèvement, matériel, type;
 envoyer les échantillons à un des centres
 de référence indiqués par l’OFSP
-
-SRAS-Corona-virus C G
-
 S
 
-date du prélèvement, matériel; aussi bien
-les résultats positifs que négatifs doivent
-être déclarés; envoyer les échantillons à un
-des centres de référence indiqués par
+date du prélèvement, matériel; déclarer
+aussi bien les résultats positifs (dans les
+deux heures) que les résultats négatifs (dans
+un délai d’un jour); envoyer les échantillons
+à un des centres de référence indiqués par
 l’OFSP
 
 Virus des fièvres
@@ -427,27 +396,12 @@ Crimée-Congo,
 Lassa et autres
 virus d’Arena
 
+C G A
+
 S
 
 IgM ou séroconversion, mise en évidence
 du virus, date du prélèvement
-
-6
-
-6
-
-C G A
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 18 juin 2009, en vigueur depuis le
-1er juillet 2009 (RO 2009 2809).
-
-818.141.11
-
-Déclarations de médecin et de laboratoire
-
-Méthodea
-
-Commentaire et compléments nécessaires
 
 Virus de la variole
 (Variola/Vaccinia)
@@ -468,8 +422,23 @@ C G A
 S
 
 méthode sérologique, IgM, augmentation
-du titre IgG > 4× ou séroconversion,
+du titre IgG  4 ou séroconversion,
 date du prélèvement, matériel
+
+6
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5515).
+
+818.141.11
+
+Déclarations de médecin et de laboratoire
+
+Méthodea
+
+Commentaire et compléments nécessaires
 
 A déclarer dans le délai d’un jour
 C. diphtheriae
@@ -486,14 +455,15 @@ C G
 
 date du prélèvement, méthode, sérotype,
 type de toxine
+
+Flambées de cas ou
+événement inhabituel
+
 observations au-dessus du niveau attendu
 pour le moment et le lieu concerné et qui ne
 doivent pas être déclarées dans un délai de
 24 heures ou qui ne sont pas soumises à la
 déclaration obligatoire
-
-Flambées de cas ou
-événement inhabituel
 
 F. tularensis
 
@@ -504,23 +474,6 @@ S
 date du prélèvement, matériel, méthode
 sérologique, résultat
 
-H. influenzae
-
-C
-
-seulement d’un site stérile; date
-du prélèvement, matériel, type
-
-Influenza A(H1N1)
-
-C G A
-
-résultats négatifs de tests spécifiques selon
-le concept de laboratoire de l'OFSP pour la
-nouvelle variante apparue en avril 2009;
-date du prélèvement, méthode (préciser si
-mise en évidence de H, N ou M)
-
 L. monocytogenes
 
 C
@@ -529,17 +482,16 @@ N. meningitidis
 
 C G
 
-V. cholerae
-
-C
-
-date du prélèvement, matériel
 M
 
 seulement du matériel normalement stérile,
 diplocoques à Gram négatif dans le liquor;
 date du prélèvement, matériel, groupe
 sérologique
+
+V. cholerae
+
+C
 
 Virus de la fièvre
 C G
@@ -551,15 +503,39 @@ S
 IgM ou séroconversion, mise en évidence
 du germe, date du prélèvement
 
+Virus de la
+poliomyélite
+
 C G
 
 S
 
-augmentation du titre > 4×, séroconversion,
+augmentation du titre  4, séroconversion,
 date du prélèvement
 
-Virus de la
-poliomyélite
+Virus de la rage
+
+C
+
+Virus de la rougeole C G A S
+
+date du prélèvement, matériel, méthode
+sérologique (IgM, augmentation du titre 
+4, séroconversion)
+
+Virus de la rubéole
+
+date du prélèvement, matériel, méthode
+sérologique (IgM, augmentation
+significative du titre, séroconversion,
+avidité des IgG, persistance des IgG chez
+le nouveau-né)
+
+C G
+
+date du prélèvement, matériel
+
+S
 
 7
 
@@ -569,29 +545,7 @@ Lutte contre les maladies
 
 Méthodea
 
-Virus de la rage
-
 Commentaire et compléments nécessaires
-
-C
-
-Virus de la rougeole C G A S
-
-date du prélèvement, matériel, méthode
-sérologique (IgM, augmentation du titre >
-4×, séroconversion)
-
-Virus de la rubéole
-
-date du prélèvement, matériel, méthode
-sérologique (IgM, augmentation
-significative du titre, séroconversion,
-avidité des IgG, persistance des IgG chez le
-nouveau-né)
-
-C G
-
-S
 
 A déclarer dans le délai d’une semaine
 Brucella
@@ -612,25 +566,26 @@ Campylobacter
 
 C
 
+date du prélèvement, espèce
+
+H. influenzae
+
+C
+
+seulement d’un site stérile; date
+du prélèvement, matériel, type
+
 Legionella
 
 C G A
-
-date du prélèvement, espèce
 
 M. tuberculosiscomplexe
 
 C
 
-date du prélèvement, matériel, espèce, mise
-en évidence de bacilles résistant aux acides
-dans les expectorations, test de résistance
-
 N. gonorrhoeae
 
 C G
-
-date du prélèvement
 
 S
 
@@ -641,6 +596,10 @@ l’année suivante: nombre total de tests de
 dépistage de l’année en cours (séparé en
 fonction de la méthode diagnostique et du
 matériel), dont le nombre de tests positifs
+date du prélèvement, matériel, espèce, mise
+en évidence de bacilles résistant aux acides
+dans les expectorations, test de résistance
+date du prélèvement
 
 Plasmodium
 
@@ -672,27 +631,15 @@ C
 
 date du prélèvement, espèce
 
-8
-
-818.141.11
-
-Déclarations de médecin et de laboratoire
-
-Méthodea
-
 T. pallidum
+
+Trichinella spiralis
+
+8
 
 G
 
-Trichinella spiralis
-VIH
-
-Commentaire et compléments nécessaires
-
 MS
-
-MS
-C G A S
 
 date du prélèvement, matériel, titre
 d’anticorps, méthode sérologique
@@ -701,7 +648,23 @@ test VDRL/RPR non spécifique positif seul
 ou accompagné d’un test spécifique négatif
 [TPHA/TPPA, FTA-Abs] ne doit pas être
 déclaré
+
+MS
+
 date du prélèvement, matériel
+
+818.141.11
+
+Déclarations de médecin et de laboratoire
+
+VIH
+
+Méthodea
+
+Commentaire et compléments nécessaires
+
+C G A S
+
 Laboratoires de confirmation: selon le
 concept de test VIH (Bull. OFSP 2006;
 n° 51: 1022–1035), groupe, type. Envoi des
@@ -737,7 +700,7 @@ l’encéphalite
 S
 
 date du prélèvement, méthode, résultat,
-IgM, augmentation du titre > 4×, séroconversion
+IgM, augmentation du titre  4, séroconversion
 
 Virus de l’hépatite A
 
@@ -747,10 +710,10 @@ IgM anti-HA; date du prélèvement
 
 Virus de l’hépatite B
 
-A S
+G A S
 
-antigène HBs et/ou IgM anti-HBc;
-date du prélèvement
+antigène HBs et/ou IgM anti-HBc et/ou
+PCR; date du prélèvement
 
 Virus de l’hépatite C
 
@@ -760,6 +723,21 @@ anti-VHC avec test de confirmation positif
 et/ou PCR et/ou antigène core; date du
 prélèvement, méthode
 
+Virus Influenza
+(types et sous-type
+saisonniers, non
+pandémiques)
+
+C G A S
+
+résultats positifs (à l’exclusion d’un test
+rapide antigène): date du prélèvement,
+matériel, type/sous-type;
+résultats négatifs des tests d’influenza non
+spécifiques aux sous-types: nombre total
+des tests par semaine (à l’exclusion d’un
+test rapide antigène)
+
 9
 
 818.141.11
@@ -768,25 +746,16 @@ Lutte contre les maladies
 
 Méthodea
 
-Commentaire et compléments nécessaires
-
-Virus Influenza
-(types et sous-type
-saisonniers, non
-pandémiques)
-
-C G A S
-
-date du prélèvement, matériel, type
-
 Virus du Nil
 occidental (VNO)
+a
+b
+
+10
 
 G
 
-a
-
-10
+Commentaire et compléments nécessaires
 
 S
 
@@ -796,6 +765,7 @@ VNO/Kunjin, informations sur le lineage
 
 C=culture/isolat, G=génome (ADN/ARN), A=antigène, E=microscopie électronique,
 M=microscopie, S=méthodes sérologiques pour anticorps;.
+sans Influenza A(H1N1), apparu pour la première fois en avril 2009
 
 818.141.11
 
@@ -805,7 +775,7 @@ Annexe 47
 (art. 4)
 
 Déclarations complémentaires des médecins
-(état juin 2009)
+(état janvier 2011)
 Liste des déclarations complémentaires que les médecins cantonaux demandenta.
 Après déclaration initiale
 
@@ -825,10 +795,6 @@ botulinum-Toxin
 
 – Corynebacterium diphtheriae
 
-– Epiglottite
-
-– Haemophilus influenzae
-
 – Fièvres hémorragiques virales/fièvre
 jaune
 
@@ -837,15 +803,11 @@ de la fièvre jaune
 
 – Flambées de cas ou événement
 – Flambées de cas ou événement inhabiinhabituel (si besoin d’éclaircissement) tuel (si besoin d’éclaircissement)
-– Influenza A(H1N1) 2009b
-
-– Virus Influenza A(H1N1) 2009b
-
 – Influenza A HxNy
-(nouveau sous- type)
+(nouveau sous-type)b
 
 – Virus Influenza A HxNy (nouveau
-sous-type)
+sous-type)b
 
 – Maladie à méningocoques invasive
 
@@ -880,11 +842,13 @@ Aigu Sévère)
 
 – Virus de la variole (Variola/Vaccinia)
 – EHEC, vérotoxine pos.
+– Vibrio cholerae
+– Virus de la rubéole
 
 7
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 18 juin 2009, en vigueur depuis le
-1er juillet 2009 (RO 2009 2809).
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5515).
 
 11
 
@@ -896,9 +860,11 @@ Lutte contre les maladies
 
 Après déclaration du laboratoire
 
-– Vibrio cholerae
-– Virus de la rubéole
 Dans le délai d’une semaine
+– Epiglottite
+
+– Haemophilus influenzae
+
 – Maladie de Creutzfeldt-Jakob
 
 – Prions
@@ -937,4 +903,4 @@ b
 
 Pour les cas de VIH, les laboratoires de confirmation envoient eux-mêmes le formulaire
 de déclaration complémentaire au médecin qui a demandé la sérologie.
-Influenza A(H1N1), apparu pour la première fois en avril 2009
+sans Influenza A(H1N1), apparu pour la première fois en avril 2009

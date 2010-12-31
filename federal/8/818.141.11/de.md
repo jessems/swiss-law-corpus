@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Verordnung des EDI vom 13. Januar 1999 über Arzt- und Labormeldungen"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20090701-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ Verordnung des EDI
 
 818.141.11
 
-vom 13. Januar 1999 (Stand am 1. Juli 2009)
+vom 13. Januar 1999 (Stand am 1. Januar 2011)
 
-Das Eidgenössische Departement des Innern,
+Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 3 Absatz 3 der Melde-Verordnung vom 13. Januar 19992,
 verordnet:
 Art. 1
@@ -77,7 +77,7 @@ Anhang 14
 (Art. 1)
 
 Personenidentifizierende Meldungen
-(Stand Juni 2009)
+(Stand Januar 2011)
 Liste der Meldungen, bei denen Ärztinnen oder Ärzte und Laboratorien immer personenidentifizierende Angaben (mit Name und Vorname der betroffenen Person)
 machen müssen.
 Arzt-Erstmeldung
@@ -101,18 +101,10 @@ botulinum-Toxin
 
 – Corynebacterium diphtheriae
 
-– Epiglottitis
-
-– Haemophilus influenzae
-
 – Invasive Meningokokken-Erkrankung – Neisseria meningitidis
-– Influenza A(H1N1) 2009a
+– Influenza A HxNy (neuer Subtyp)a
 
-– Influenza A(H1N1) 2009-Virusa
-
-– Influenza A HxNy (neuer Subtyp)
-
-– Influenza A-Virus HxNy (neuer Subtyp)
+– Influenza-A-Virus HxNy (neuer Subtyp)a
 
 – Masern
 
@@ -156,8 +148,8 @@ Fieber/Gelbfieber
 
 2
 
-Fassung gemäss Ziff. I der V des EDI vom 18. Juni 2009, in Kraft seit 1. Juli 2009
-(AS 2009 2809).
+Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5515).
 
 818.141.11
 
@@ -177,7 +169,7 @@ Labormeldung
 – West-Nile-Virus
 a
 
-erstmals im April 2009 aufgetretene Influenza A(H1N1)
+ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
 
 3
 
@@ -189,7 +181,7 @@ Anhang 25
 (Art. 2)
 
 Erstmeldungen durch Ärztinnen und Ärzte
-(Stand Juni 2009)
+(Stand Januar 2011)
 Liste der Beobachtungen, welche die in Spitälern tätigen Ärztinnen oder Ärzte von
 sich aus den zuständigen Kantonsärztinnen oder Kantonsärzten melden müssen.
 Was
@@ -247,12 +239,12 @@ b
 
 4
 
-mit einer Kollegin/einem Kollegen mit einem FMH Facharzt-Titel in Infektiologie
+mit einer Kollegin / einem Kollegen mit einem FMH-Facharzttitel in Infektiologie
 (oder Tropen- und Reisemedizin)
-ohne die erstmals im April 2009 aufgetretene Influenza A(H1N1)
+ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
 
-Fassung gemäss Ziff. I der V des EDI vom 18. Juni 2009, in Kraft seit 1. Juli 2009
-(AS 2009 2809).
+Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5515).
 
 818.141.11
 
@@ -269,11 +261,6 @@ Diphtherie
 
 Antitoxingabe.
 
-Epiglottitis
-
-Trias: 1. Fieber, 2. Halsweh, 3. inspiratorischer Stridor
-(Pseudokrupp nicht melden).
-
 Häufung von
 Beobachtungen oder
 besonderes Ereignis
@@ -282,7 +269,6 @@ Krankheits- und Todesfälle über dem für den betreffenden Zeitpunkt und Ort zu
 nicht innerhalb von 24 Stunden oder gar nicht gemeldet
 werden müssen.
 
-Influenza A(H1N1) 2009 Erstmals im April 2009 aufgetretene Variante
 Masern
 
 Trias: 1. Fieber, 2. makulopapulöses Exanthem,
@@ -307,7 +293,7 @@ Meningismus oder Störung der Gerinnung
 (insbesondere Hautblutungen) oder anderer Organsysteme (z.B. Bewusstseinstrübung, Blutdruckabfall).
 
 Gelbfieber- und andere
-(als oben erwähnte)
+als oben erwähnte
 virale hämorrhagische
 Fieber
 
@@ -319,11 +305,11 @@ Creutzfeldt-JakobKrankheit
 
 Stationär-neurologisch abgeklärt und nach Eurokriterien
 für sporadische CJD: 1. progressive Demenz,
-2. EEG-Befund, 3. ≥ 2 von 4 klinischen Zeichen.
+2. EEG-Befund, 3.  2 von 4 klinischen Zeichen.
 
 Malaria
 
-Fieber und pos. Malariatest (mikroskopisch oder
+Fieber und positiver Malariatest (mikroskopisch oder
 Schnelltest).
 
 Tetanus
@@ -332,11 +318,10 @@ Klinische Diagnose.
 
 Tuberkulose
 
-Beginn einer Behandlung mit ≥ 3 verschiedenen
+Beginn einer Behandlung mit  3 verschiedenen
 Antituberkulotika oder kultureller Nachweis
 von Mykobakterien des M. tuberculosis-Komplexes
-(präventive Chemotherapie oder pos. Tuberkulinreaktion
-nicht melden).
+(präventive Chemotherapie oder positive Tuberkulinreaktion nicht melden).
 
 5
 
@@ -348,7 +333,7 @@ Anhang 36
 (Art. 3)
 
 Labormeldungen
-(Stand Juni 2009)
+(Stand Januar 2011)
 Liste der Beobachtungen, die Laboratorien von sich aus den zuständigen Kantonsärztinnen oder Kantonsärzten und dem BAG melden müssen.
 Methodea
 
@@ -386,22 +371,10 @@ S
 IgM oder Serokonversion; Erreger,
 Entnahmedatum.
 
-Influenza A(H1N1)
-2009-Virus
-
-C GA
-
-S
-
-Nachweise der erstmals im April 2009
-aufgetretenen Variante, gemäss Laborkonzept BAG; Entnahmedatum, Methode
-(angeben, ob H-, N- oder M-Nachweis),
-Proben sind an das vom BAG bezeichnete Referenzzentrum zu senden.
-
 Influenza-A-Virus
 (neuer Subtyp mit
 pandemischem
-Potenzial, HxNy)
+Potenzial, HxNy)b
 
 C GA
 
@@ -427,6 +400,15 @@ negative Laborresultate (innerhalb eines
 Tages) sind zu melden; Proben sind an
 das vom BAG bezeichnete Referenzzentrum zu senden.
 
+Y. pestis
+
+C GA
+
+S
+
+Serologische Methode, IgM, Titeranstieg IgG  4 oder Serokonversion,
+Entnahmedatum, Material.
+
 6
 
 6
@@ -435,8 +417,8 @@ Entnahmedatum, Material, Typ; Proben
 sind an das vom BAG bezeichnete
 Referenzzentrum zu senden.
 
-Fassung gemäss Ziff. I der V des EDI vom 18. Juni 2009, in Kraft seit 1. Juli 2009
-(AS 2009 2809).
+Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5515).
 
 818.141.11
 
@@ -444,16 +426,7 @@ Arzt- und Labormeldungen
 
 Methodea
 
-Y. pestis
-
 Kommentar und benötigte Zusatzangaben
-
-C GA
-
-S
-
-Serologische Methode, IgM, Titeranstieg IgG > 4× oder Serokonversion,
-Entnahmedatum, Material.
 
 Innerhalb eines Tages melden
 C. diphtheriae
@@ -473,7 +446,7 @@ Entnahmedatum, Material, serologische
 Methode, Resultat.
 
 Gelbfieber- und andere
-(als oben erwähnte)
+als oben erwähnte
 hämorrhagische
 Fieber-Viren
 
@@ -491,15 +464,6 @@ besonderes Ereignis
 Beobachtungen über dem für den betreffenden Zeitpunkt und Ort zu erwartenden Niveau, die sonst nicht innerhalb
 von 24 Stunden oder gar nicht gemeldet
 werden müssen.
-
-H. influenzae
-
-C
-
-Influenza A(H1N1)
-2009-Virus
-
-C GA
 
 L. monocytogenes
 
@@ -521,40 +485,6 @@ Rabiesvirus
 
 C
 
-Nur von normalerweise sterilem Ort;
-Entnahmedatum, Material, Typ.
-S
-
-Negative spezifische Tests beim Nachweis der erstmals im April 2009 aufgetretenen Variante, gemäss Laborkonzept
-BAG; Entnahmedatum, Methode
-(angeben, ob auf H, N oder M getestet
-wurde).
-Entnahmedatum, Material.
-
-S
-
-M
-
-Serologische Methode (IgM,
-Titeranstieg > 4×, Serokonversion);
-Entnahmedatum, Material.
-Nur von normalerweise sterilem Ort,
-gramnegative Diplokokken im Liquor;
-Entnahmedatum, Material, Serogruppe.
-
-S
-
-Titeranstieg > 4×, Serokonversion;
-Entnahmedatum.
-
-7
-
-818.141.11
-
-Krankheitsbekämpfung
-
-Methodea
-
 Rötelnvirus
 
 C G
@@ -567,7 +497,22 @@ Verotoxin-pos. EHEC
 
 C G
 
-Kommentar und benötigte Zusatzangaben
+Entnahmedatum, Material.
+S
+
+M
+
+Serologische Methode (IgM,
+Titeranstieg  4, Serokonversion);
+Entnahmedatum, Material.
+Nur von normalerweise sterilem Ort,
+gramnegative Diplokokken im Liquor;
+Entnahmedatum, Material, Serogruppe.
+
+S
+
+Titeranstieg  4, Serokonversion;
+Entnahmedatum.
 
 S
 
@@ -577,6 +522,16 @@ bei Neugeborenen), Entnahmedatum,
 Material.
 Entnahmedatum, Methode, Serotyp,
 Toxintyp.
+
+7
+
+818.141.11
+
+Krankheitsbekämpfung
+
+Methodea
+
+Kommentar und benötigte Zusatzangaben
 
 Innerhalb einer Woche melden
 Brucella
@@ -603,11 +558,17 @@ Chikungunya-Virus
 
 C G
 
-Hepatitis-A-Virus
+H. influenzae
+
+C
 
 S
 
 IgM; Entnahmedatum.
+Nur von normalerweise sterilem Ort;
+Entnahmedatum, Material, Typ.
+
+Hepatitis-A-Virus
 
 S
 
@@ -615,12 +576,12 @@ Anti-HAV-IgM; Entnahmedatum.
 
 Hepatitis-B-Virus
 
-A
+GA
 
 S
 
-HBsAg und/oder anti-HBc-IgM;
-Entnahmedatum.
+HBsAg und/oder anti-HBc-IgM
+und/oder PCR; Entnahmedatum.
 
 Hepatitis-C-Virus
 
@@ -653,6 +614,16 @@ bestätigt positiver Tests. Statistik über
 diagnostische Tests (ohne Blutspende)
 und Tests im Rahmen der Blutspende
 getrennt aufführen.
+Influenzaviren (saisonale, C G A
+nicht-pandemische Typen
+und Subtypen)
+
+S
+
+Positive Nachweise (exklusive AntigenSchnelltest): Entnahmedatum, Material,
+Typ/Subtyp;
+Negative Testresultate Subtypenunspezifischer Influenza-Nachweise
+(exklusive Antigen-Schnelltest): wöchentliches Total melden.
 
 8
 
@@ -662,17 +633,11 @@ Arzt- und Labormeldungen
 
 Methodea
 
-Kommentar und benötigte Zusatzangaben
-
-Influenzaviren (saisonale, C G A
-nicht-pandemische Typen
-und Subtypen)
-
-S
-
-Entnahmedatum, Material, Typ.
-
 Legionella
+
+C GA
+
+Kommentar und benötigte Zusatzangaben
 
 S
 
@@ -684,8 +649,6 @@ BAG melden: Anzahl aller während des
 Jahres durchgeführten Tests (nach
 Methode und Entnahmematerial), davon
 Anzahl positiver Tests.
-
-C GA
 
 M. tuberculosis-Komplex C
 
@@ -727,14 +690,17 @@ Shigella
 
 C
 
-Entnahmedatum, Species.
-
 T. pallidum
 
+Entnahmedatum, Species.
 G
 
 Trichinella spiralis
 West-Nile-Virus (WNV)
+
+Zeckenenzephalitisvirus
+a
+b
 
 G
 
@@ -754,10 +720,19 @@ Entnahmedatum, Material.
 
 S
 
-PCR; Gegebenenfalls: Unterscheidung
+PCR; gegebenenfalls: Unterscheidung
 WNV/Kunjiin, Angabe zur
 Abstammungslinie (I oder II) falls
 WNV.
+
+S
+
+IgM, Titeranstieg  4, Serokonversion;
+Entnahmedatum, Methode, Resultat.
+
+C=Kultur/Isolat; G=Genom (DNA/RNA); A=Antigen; E=Elektronenmikroskopie;
+M=Mikroskopie, S=serologische Antikörpernachweise.
+ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
 
 9
 
@@ -765,32 +740,11 @@ WNV.
 
 Krankheitsbekämpfung
 
-Methodea
-
-Zeckenenzephalitisvirus
-a
-
-10
-
-Kommentar und benötigte Zusatzangaben
-
-S
-
-IgM, Titeranstieg > 4×, Serokonversion;
-Entnahmedatum, Methode, Resultat.
-
-C=Kultur/Isolat; G=Genom (DNA/RNA); A=Antigen; E=Elektronenmikroskopie;
-M=Mikroskopie, S=serologische Antikörpernachweise.
-
-818.141.11
-
-Arzt- und Labormeldungen
-
 Anhang 47
 (Art. 4)
 
 Ergänzungsmeldungen durch Ärztinnen und Ärzte
-(Stand Juni 2009)
+(Stand Januar 2011)
 Liste der Ergänzungsmeldungen, die Kantonsärztinnen oder Kantonsärzte bei Ärztinnen oder Ärzten einholen.a
 Nach Arzt-Erstmeldung
 
@@ -810,24 +764,16 @@ botulinum-Toxin
 
 – Corynebacterium diphtheriae
 
-– Epiglottitis
-
-– Haemophilus influenzae
-
 – Häufung von Beobachtungen oder
 besonderes Ereignis (wenn Abklärungsbedarf)
 
 – Häufung von Beobachtungen oder
 besonderes Ereignis (wenn Abklärungsbedarf)
 
-– Influenza A(H1N1) 2009b
+– Influenza A HxNy (neuer Subtyp)b
 
-– Influenza A(H1N1) 2009-Virusb
-
-– Influenza A HxNy (neuer Subtyp)
-
-– Influenza A-Virus HxNy
-(neuer Subtyp)
+– Influenza-A-Virus HxNy
+(neuer Subtyp)b
 
 – Invasive Meningokokken-Erkrankung – Neisseria meningitidis
 – Masern
@@ -845,10 +791,6 @@ besonderes Ereignis (wenn Abklärungsbedarf)
 – Poliomyelitis
 
 – Poliovirus
-
-– Rabies
-
-– Rabiesvirus
 – Rötelnvirus
 
 – SARS (Schweres Akutes
@@ -856,24 +798,13 @@ Respiratorisches Syndrom)
 
 – SARS-Coronavirus
 
+– Tollwut
+
+– Rabiesvirus
+
 – Tularämie
 
 – Francisella tularensis
-
-7
-
-Fassung gemäss Ziff. I der V des EDI vom 18. Juni 2009, in Kraft seit 1. Juli 2009
-(AS 2009 2809).
-
-11
-
-818.141.11
-
-Krankheitsbekämpfung
-
-Nach Arzt-Erstmeldung
-
-Nach Labormeldung
 
 – Virale hämorrhagische
 Fieber/Gelbfieber
@@ -881,6 +812,21 @@ Fieber/Gelbfieber
 – Hämorrhagische Fieberviren/Gelbfiebervirus
 – Verotoxin-pos. EHEC
 – Vibrio cholerae
+
+7
+
+10
+
+Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5515).
+
+818.141.11
+
+Arzt- und Labormeldungen
+
+Nach Arzt-Erstmeldung
+
+Nach Labormeldung
 
 Innerhalb einer Woche melden
 – HI-Virus/Aids (nach positivem HIVTest und/oder erster Aids-definierender
@@ -890,6 +836,10 @@ Krankheit nach Eurokriterien)
 
 – Prionen
 
+– Epiglottitis
+
+– Haemophilus influenzae
+
 – Malaria
 
 – Plasmodium
@@ -898,7 +848,7 @@ Krankheit nach Eurokriterien)
 auf Tetanus
 – Tuberkulose
 
-– Mycobacterium tuberculosis-Komplex
+– Mycobacterium-tuberculosis-Komplex
 – Chikungunya-Virus
 – enterohämorrhagische Escherichia coli
 – Hepatitis-A-Virus
@@ -915,8 +865,14 @@ auf Tetanus
 a
 b
 
-12
-
 Im Fall von HIV schicken die Bestätigungslaboratorien das Ergänzungsformular
 an die auftraggebende Ärztin oder den auftraggebenden Arzt.
-erstmals im April 2009 aufgetretene Influenza A(H1N1)
+ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
+
+11
+
+818.141.11
+
+12
+
+Krankheitsbekämpfung
