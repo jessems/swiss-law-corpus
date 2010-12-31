@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.101"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/73876/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/73877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14622"
 format: "pdf"
 ---
@@ -23,16 +23,13 @@ verordnet:
 
 A. Richtplanung
 § 1
-1
-Der Richtplanentwurf ist in allen Gemeinden während 60 Tagen I. Mitwirkung
+1 Der Richtplanentwurf ist in allen Gemeinden während 60 Tagen I. Mitwirkung
 Bevölöffentlich aufzulegen. Das Baudepartement macht die Planauflage der
 kerung
 sowie die inhaltlichen Schwerpunkte des Entwurfs öffentlich bekannt.
-2
-Während der Auflagefrist kann sich jedermann beim Baudepartement zum Richtplanentwurf äussern.
+2 Während der Auflagefrist kann sich jedermann beim Baudepartement zum Richtplanentwurf äussern.
 § 2
-1
-Das Baudepartement fasst die Ergebnisse der Anhörung gemäss II. Bereinigung
+1 Das Baudepartement fasst die Ergebnisse der Anhörung gemäss II. Bereinigung
 Art. 4 Abs. 2 BauG sowie die Einwendungen und Stellungnahmen
 der Bevölkerung in einem öffentlich zugänglichen Bericht zusammen.
 2
@@ -41,18 +38,19 @@ Der Regierungsrat entscheidet über die eingegangenen Einwendungen und erlässt 
 Amtsblatt 1998, S. 1811.
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 1
 
 700.101
 
+Verordnung zum Baugesetz (BauV)
+
 III. Fachstelle
 
-Verordnung zum Baugesetz (BauV)
 § 3
-Kantonale Fachstelle gemäss Art. 31 des Bundesgesetzes über die
-Raumplanung ist das Planungs- und Naturschutzamt des Baudepartementes.
+Kantonale Fachstelle gemäss Art. 31 des Bundesgesetzes über
+die Raumplanung ist das Planungs- und Naturschutzamt des Baudepartementes.
 
 B. Erschliessung
 1.
@@ -62,40 +60,36 @@ I. Grundsatz
 II. Zeitliche
 Verzögerungen
 
+Nachweis der Erschliessung
+
+§ 4
+1 Ein Grundstück kann nach den Vorschriften des Bundes, des
+Kantons und der Gemeinde überbaut werden, wenn im Sinne der
+nachfolgenden Bestimmungen auf den Zeitpunkt der Bauvollendung oder, soweit erforderlich, bereits für den Baubeginn
+a) eine hinreichende, rechtlich gesicherte Zufahrt besteht;
+b) die Versorgung mit Energie sowie mit hygienisch einwandfreiem Trinkwasser und mit genügend Löschwasser gesichert ist;
+c) die einwandfreie Abwasser- und Abfallbeseitigung gewährleistet ist.
+2 Die Bauherrschaft hat sich darüber bei der Einreichung des Baugesuchs auszuweisen.
+§ 5
+1 Die Bewilligungsbehörde kann eine Baubewilligung auch dann erteilen, wenn die Voraussetzungen gemäss § 4 wegen Verzögerungen, die nicht die Bauherrschaft zu vertreten hat, nicht zeitgerecht
+erfüllt werden können. Die zeitliche Verzögerung darf sich jedoch
+nicht über mehr als zwei Jahre erstrecken.
+2 Die Baubewilligung ist mit entsprechenden Auflagen zu verknüpfen, die vor Baubeginn im Grundbuch anzumerken sind (Art. 71
+BauG).
+3 Der Bauherrschaft kann die finanzielle Sicherstellung der noch zu
+erfüllenden Erschliessungsaufgaben auferlegt werden.
+3)
+
 Grundsätze
 
 2
 
 3)
 
-Nachweis der Erschliessung
-
-§ 4
-1
-Ein Grundstück kann nach den Vorschriften des Bundes, des
-Kantons und der Gemeinde überbaut werden, wenn im Sinne der
-nachfolgenden Bestimmungen auf den Zeitpunkt der Bauvollendung oder, soweit erforderlich, bereits für den Baubeginn
-a) eine hinreichende, rechtlich gesicherte Zufahrt besteht;
-b) die Versorgung mit Energie sowie mit hygienisch einwandfreiem Trinkwasser und mit genügend Löschwasser gesichert ist;
-c) die einwandfreie Abwasser- und Abfallbeseitigung gewährleistet ist.
-2
-Die Bauherrschaft hat sich darüber bei der Einreichung des Baugesuchs auszuweisen.
-§ 5
-1
-Die Bewilligungsbehörde kann eine Baubewilligung auch dann erteilen, wenn die Voraussetzungen gemäss § 4 wegen Verzögerungen, die nicht die Bauherrschaft zu vertreten hat, nicht zeitgerecht
-erfüllt werden können. Die zeitliche Verzögerung darf sich jedoch
-nicht über mehr als zwei Jahre erstrecken.
-2
-Die Baubewilligung ist mit entsprechenden Auflagen zu verknüpfen, die vor Baubeginn im Grundbuch anzumerken sind (Art. 71
-BauG).
-3
-Der Bauherrschaft kann die finanzielle Sicherstellung der noch zu
-erfüllenden Erschliessungsaufgaben auferlegt werden.
-§ 6 3)
+§ 6
 1
 Zufahrten sind Verbindungen von Grundstücken und darauf bestehenden oder vorgesehenen Bauten und Anlagen mit dem
 Strassennetz der Groberschliessung; nicht unter diesen Begriff fallen die von der Zufahrt zur Haustüre führenden Eingänge.
-
 Schaffhauser Rechtsbuch 1997
 
 Verordnung zum Baugesetz (BauV)
@@ -107,36 +101,33 @@ Jede Zufahrt ist mindestens als Notzufahrt auszugestalten, die
 den Notfalleinsatz öffentlicher Dienste jederzeit gewährleistet. Die
 Notzufahrt besteht in einem Zufahrtsweg oder einer entsprechend
 ausgestalteten tragfähigen Fahrspur. Auf eine Notzufahrt kann
-verzichtet werden, soweit der Notfalleinsatz der öffentlichen Dienste
-anderweitig gewährleistet ist.
+verzichtet werden, soweit der Notfalleinsatz der öffentlichen Dienste anderweitig gewährleistet ist.
 
-§ 7 3)
-1
+3)
+
+§ 7
+1 Zufahrten sind hinreichend, wenn sie
 Besondere
-Zufahrten sind hinreichend, wenn sie
-Anforderungen 3)
+3)
+Anforderungen
 a) baulich und verkehrstechnisch der zu erwartenden Beanspruchung genügen oder ein mit zunehmender Beanspruchung erforderlicher Ausbau möglich ist,
 b) ihre Benützung auch durch Motorfahrzeuge rechtlich gesichert
-ist und die Mittel der öffentlichen Dienste fachgerecht eingesetzt
-werden können,
-c) in reinen Wohnzonen bis zu 10 Wohneinheiten eine Fahrbahnbreite von mindestens 3,0 m aufweisen, über 10 Wohneinheiten
-bis zu 30 Wohneinheiten eine Fahrbahnbreite von mindestens
-4,0 m und über 30 Wohneinheiten eine Fahrbahnbreite von
-mindestens 4,5 m aufweisen,
+ist und die Mittel der öffentlichen Dienste fachgerecht eingesetzt werden können,
+c) in reinen Wohnzonen bis zu 10 Wohneinheiten eine Fahrbahnbreite von mindestens 3,0 m aufweisen, über 10 Wohneinheiten bis zu 30 Wohneinheiten eine Fahrbahnbreite von mindestens 4,0 m und über 30 Wohneinheiten eine Fahrbahnbreite
+von mindestens 4,5 m aufweisen,
 d) in den übrigen Zonen eine Fahrbahnbreite von mindestens 4,5
 m aufweisen.
-2
-Erfordert die geordnete Verkehrsabwicklung, in Ergänzung zu den
-vorstehenden Anforderungen, die Anordnung von Ausweichstellen
-oder breitere Kurven, werden deren Lage und Gestaltung je nach
-der Länge der Zufahrt, dem zu erwartenden Verkehr und den örtlichen Verhältnissen festgelegt.
-3
-Für Bauten und Anlagen mit grossem Verkehrsaufkommen, wie
+2 Erfordert die geordnete Verkehrsabwicklung, in Ergänzung zu
+den vorstehenden Anforderungen, die Anordnung von Ausweichstellen oder breitere Kurven, werden deren Lage und Gestaltung je
+nach der Länge der Zufahrt, dem zu erwartenden Verkehr und den
+örtlichen Verhältnissen festgelegt.
+3 Für Bauten und Anlagen mit grossem Verkehrsaufkommen, wie
 bei Dienstleistungs- und Gewerbebetrieben, Industrieanlagen und
 Grossparkanlagen, werden die Anforderungen an die Zugänglichkeit im Einzelfall festgelegt.
-§ 7bis 4)
-1
-Wenn es aufgrund der tatsächlichen Verhältnisse unerlässlich ist, Erleichterungen
+bis 4)
+
+§7
+1 Wenn es aufgrund der tatsächlichen Verhältnisse unerlässlich ist, Erleichterungen
 kann die Bewilligungsbehörde im Einzelfall unter Vorbehalt der
 Notzufahrt oder einer anderweitigen Gewährleistung der Notfalleinsätze geringere Anforderungen stellen, insbesondere:
 a) bei Hanglagen,
@@ -156,14 +147,14 @@ Verordnung zum Baugesetz (BauV)
 
 e) bei separat geführter Rad- oder Fusswegerschliessung,
 f) in Fussgängerzonen.
+ter 4)
 
 Verkehrsberuhigung
 
-§ 7ter 4)
-1
+§7
 Zufahrten können in der Weise erstellt werden, dass Verkehrsführung und bauliche Gestaltung die Fahrzeuglenker zu zurückhaltender Fahrweise zwingen.
-2
-Das Strassenverkehrsrecht und die Anforderungen an die Notzufahrt bleiben vorbehalten.
+2 Das Strassenverkehrsrecht und die Anforderungen an die Notzufahrt bleiben vorbehalten.
+1
 
 IV. Wasserversorgung
 1. Grundsatz
@@ -177,7 +168,8 @@ Trinkwasserversorgung
 
 § 9
 Die Baubewilligungsbehörde kann eine von § 8 abweichende
-Trinkwasserversorgung gestatten, wenn die Bauherrschaft mit einem auf ihre Kosten erstellten Gutachten des Interkantonalen Labors 6) nachweist, dass das in Aussicht genommene ausreichend
+Trinkwasserversorgung gestatten, wenn die Bauherrschaft mit einem auf ihre Kosten erstellten Gutachten des Interkantonalen La6)
+bors nachweist, dass das in Aussicht genommene ausreichend
 vorhandene Trinkwasser hygienisch einwandfrei ist.
 
 3. Anderer
@@ -189,15 +181,13 @@ V. Energieversorgung
 
 § 10
 Die Baubewilligungsbehörde kann einen von § 8 abweichenden
-Brandschutz gestatten, wenn die Bauherrschaft nachweist, dass die
-vorgesehenen Löschvorrichtungen den Anforderungen der Verordnung über den Brandschutz (Brandschutzverordnung) entsprechen.
+Brandschutz gestatten, wenn die Bauherrschaft nachweist, dass
+die vorgesehenen Löschvorrichtungen den Anforderungen der
+Verordnung über den Brandschutz (Brandschutzverordnung) entsprechen.
 § 11
-1
-Die Voraussetzung der Versorgung mit Energie ist erfüllt, wenn
+1 Die Voraussetzung der Versorgung mit Energie ist erfüllt, wenn
 die auf dem Grundstück vorgesehenen Bauten und Anlagen ausreichend mit Energie versorgt werden können.
-2
-Bei der Verwendung von leitungsgebundener Energie für zonenkonforme oder standortgebundene Bauten und Anlagen ausserhalb
-des Baugebiets hat die Bauherrschaft bei der Einreichung des
+2 Bei der Verwendung von leitungsgebundener Energie für zonenkonforme oder standortgebundene Bauten und Anlagen ausserhalb des Baugebiets hat die Bauherrschaft bei der Einreichung des
 Baugesuchs mit einer Bestätigung des Energieversorgungsunternehmens nachzuweisen, dass das Leitungsnetz dem zusätzlichen
 Energieverbrauch genügt.
 
@@ -214,33 +204,29 @@ füllt, wenn das Grundstück über eine bestehende Kanalisation der
 Gemeinde an die Abwasserreinigungsanlage angeschlossen werden kann.
 § 13
 Bei Bauten und Anlagen ausserhalb des Bereichs öffentlicher Ka- 2. Sonderfälle
-nalisation ordnet das Baudepartement nach Anhörung des Interkantonalen Labors 6) in der Baubewilligung die dem Stand der
+nalisation ordnet das Baudepartement nach Anhörung des Inter6)
+kantonalen Labors in der Baubewilligung die dem Stand der
 Technik entsprechenden Massnahmen zur Beseitigung des Abwassers an.
 § 14
-Die Voraussetzung der einwandfreien Abfallbeseitigung ist erfüllt, VII. Abfallbeseitigung
+1 Die Voraussetzung der einwandfreien Abfallbeseitigung ist erfüllt, VII. Abfallbeseitigung
 wenn das Grundstück an den Abfallsammeldienst der Gemeinde
 angeschlossen ist.
-2
-Ist das Grundstück nicht an den Abfallsammeldienst angeschlossen, so hat sich die Bauherrschaft über eine andere einwandfreie
+2 Ist das Grundstück nicht an den Abfallsammeldienst angeschlossen, so hat sich die Bauherrschaft über eine andere einwandfreie
 Abfallbeseitigung auszuweisen.
-1
 
 2.
 
 Aufgaben der Gemeinden
 
 § 15
-1
-Die Richtpläne der Gemeinden (Art. 28 BauG) legen die Er- I. Erschliesschliessung der Baugebiete gemäss Zonenplan durch Strassen sungsplanung
+1 Die Richtpläne der Gemeinden (Art. 28 BauG) legen die Er- I. Erschliesschliessung der Baugebiete gemäss Zonenplan durch Strassen sungsplanung
 sowie Wasser-, Abwasser- und Energieleitungen fest.
 1. Richtpläne
-2
-Im Richtplan ist aufzuzeigen, welche Gebiete in welchem Zeitpunkt erschlossen werden sollen. Dabei sind namentlich die bauliche Entwicklung und ihre Auswirkungen auf die Gemeinde, die
+2 Im Richtplan ist aufzuzeigen, welche Gebiete in welchem Zeitpunkt erschlossen werden sollen. Dabei sind namentlich die bauliche Entwicklung und ihre Auswirkungen auf die Gemeinde, die
 Möglichkeit der Erschliessung durch öffentliche Verkehrsmittel, die
 Nachfrage nach Bauland sowie die finanziellen Möglichkeiten der
 Gemeinde zu berücksichtigen.
-3
-Bei einer erheblichen Änderung des Zonenplans hat der Gemeinderat den Erschliessungsrichtplan den neuen Verhältnissen anzupassen. Fehlt ein solcher Plan, ist er bei der nächsten Änderung
+3 Bei einer erheblichen Änderung des Zonenplans hat der Gemeinderat den Erschliessungsrichtplan den neuen Verhältnissen anzupassen. Fehlt ein solcher Plan, ist er bei der nächsten Änderung
 des Zonenplans, spätestens aber bis Ende 2003 zu erlassen. Erschliessungsrichtpläne sind dem Baudepartement zur Kenntnis zu
 bringen.
 
@@ -262,25 +248,22 @@ Bauzonen
 
 Verordnung zum Baugesetz (BauV)
 § 16
-1
-Für die zeitgerechte Erfüllung der Erschliessungsaufgaben erstellt
-der Gemeinderat eine Übersicht über den Stand der Erschliessung,
-welche von jedermann eingesehen werden kann.
+Für die zeitgerechte Erfüllung der Erschliessungsaufgaben erstellt der Gemeinderat eine Übersicht über den Stand der Erschliessung, welche von jedermann eingesehen werden kann.
 2
 Die Übersicht zeigt die Teile der Bauzone, die aufgrund von
 rechtskräftigen Baulinien-, Quartier- oder Landumlegungsplänen
 und vorhandener Erschliessung baureif sind oder bei zielstrebiger
-Umsetzung des Erschliessungsrichtplans voraussichtlich innert fünf
-Jahren baureif gemacht werden können.
-3
-Bei einer Änderung des Zonenplans ist dem Baudepartement im
+Umsetzung des Erschliessungsrichtplans voraussichtlich innert
+fünf Jahren baureif gemacht werden können.
+3 Bei einer Änderung des Zonenplans ist dem Baudepartement im
 Rahmen der Vorprüfung (Art. 6 Abs. 2 BauG) eine nachgeführte
 Übersicht über den Stand der Erschliessung einzureichen.
+1
+
 § 17
 Die Gemeinden und andere öffentlichrechtliche Körperschaften
 haben den Anschluss von Grundstücken, die ausserhalb der Bauzonen liegen, an ihre Erschliessungsanlagen zu verweigern.
-2
-Vorbehalten bleiben Sonderregelungen für zonenkonforme oder
+2 Vorbehalten bleiben Sonderregelungen für zonenkonforme oder
 standortgebundene Bauten und Anlagen.
 1
 
@@ -294,9 +277,9 @@ Kostenanteile
 Private Erschliessung
 
 § 18
-1
-Die Kostenanteile gemäss Art. 29 Abs. 2 BauG der Gemeinde und
-der Grundeigentümerinnen und Grundeigentümer, deren Grundstücke im Perimeter der vorzeitig erstellten Erschliessungsanlagen liegen, werden ohne Zins zur Zahlung fällig:
+1 Die Kostenanteile gemäss Art. 29 Abs. 2 BauG der Gemeinde
+und der Grundeigentümerinnen und Grundeigentümer, deren
+Grundstücke im Perimeter der vorzeitig erstellten Erschliessungsanlagen liegen, werden ohne Zins zur Zahlung fällig:
 a) für einzelne Grundeigentümerinnen und Grundeigentümer: mit
 dem Beginn der baulichen Nutzung der Grundstücke;
 b) für die Gemeinde und die übrigen Grundeigentümerinnen und
@@ -316,123 +299,181 @@ Verordnung zum Baugesetz (BauV)
 C. Schutz der Gesundheit
 § 19
 Räume, die in den Erdboden hinabreichen, dürfen nicht als Wohn- I. Räume im
-und Schlafräume genutzt werden, wenn nicht wenigstens eine Seite Erdboden
-vollständig frei liegt.
+und Schlafräume genutzt werden, wenn nicht wenigstens eine Sei- Erdboden
+te vollständig frei liegt.
 § 20
 Zum Aufenthalt von Menschen bestimmte Räume müssen den An- II. Wohn- und
 forderungen des Gesundheitsschutzes entsprechen, namentlich in Arbeitsräume
 Bezug auf Raum-, Wohnungs- und Fenstergrössen, Besonnung,
 Belichtung, Belüftung, Trockenheit, Wärmedämmung und Schallschutz.
 
-D. Übertragung von Bewilligungskompetenzen
-§ 21
-1
-Der Gemeinderat ist zuständig für die Bewilligung von Rebhütten I. Rebhütten
-andere
-und anderen Kleinbauten ausserhalb der Bauzonen und ausserhalb und
-Kleinbauten
-des Waldes wie erdverlegte Leitungen, Kleinantennenanlagen und
-dergleichen.
-2
-Als Rebhütten gelten eingeschossige Bauten ohne festes Mauerfundament mit einer Grundfläche von höchstens 12 m2 und einem
-gedeckten Vorplatz von höchstens 1 m Tiefe, welche ausschliesslich als Abstellraum für Material und Geräte zur Bewirtschaftung eines Rebgrundstückes sowie als Unterstand für Personen zum vorübergehenden Schutz gegen Witterungseinflüsse dienen. Einrichtungen für Wohnzwecke sowie die dauernde Einlagerung von
-Spritz- und Imprägnierungsmitteln, anderer chemischer Stoffe oder
-Heizöl und dergleichen sind nicht erlaubt.
+D. Diverse Bestimmungen 7)
+bis 8)
+
+§ 20
+1 Der gesuchstellende Mobilfunkbetreiber hat in einem Abde- Standortnachckungsplan den Suchkreis für einen neuen Standort auszuweisen. weis Mobilfunk
+2 Liegt der Suchkreis sowohl in einer reinen Wohnzone, Dorf-,
+Kern- oder Altstadtzone als auch in einer weiteren Bauzone, ist für
+jede Parzelle der weiteren Bauzone der Nachweis zu erbringen,
+dass der Standort nicht erhältlich ist.
 3
-Der Gemeinderat hat die Baubewilligung mit entsprechenden Bedingungen und Auflagen zu verknüpfen, insbesondere mit der Auflage, dass Rebhütten, welche nicht mehr dem ursprünglichen
-Zweck dienen, ohne Entschädigungsanspruch zu entfernen sind.
-§ 22 5)
+Liegt der Suchkreis sowohl in einer reinen Wohnzone, Dorf-,
+Kern- oder Altstadtzone als auch in einer Nichtbauzone, ist kein
+Nachweis zu erbringen.
+4
+Liegt der Suchkreis vollständig in einer reinen Wohnzone, Dorf-,
+Kern- oder Altstadtzone, ist kein Nachweis zu erbringen.
+ter 8)
+
+§ 20
+1 Verlangt die zuständige Baubewilligungsbehörde eine Standort- Standortevaluaevaluation, hat der gesuchstellende Mobilfunkbetreiber drei Stand- tion Mobilfunk
+orte abzuklären.
+2 Eine Standortevaluation entfällt, wenn ein bestehender Standort
+genutzt werden kann.
+quater 8)
+
+§ 20
 1
-Das Planungs- und Naturschutzamt ist zuständig für die Erteilung II. Bauvorhaben
-Art.
-von Ausnahmebewilligungen sowie von Bewilligungen gemäss Art. gemäss
-57 BauG
-57 Abs. 1 BauG.
-1. Umfang der
-Übertragung
+Thermische Solaranlagen sind gemäss Baugesetz bewilligungs- Technische
+Normen
+frei, wenn sie nach der Norm EN 12975 geprüft sind.
+Solaranlagen
+2
+Photovoltaikanlagen sind gemäss Baugesetz bewilligungsfrei,
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 7
 
 700.101
 
 Verordnung zum Baugesetz (BauV)
+wenn sie nach den Normen IEC 61215, IEC 61646 oder IEC 61730
+geprüft sind.
+7)
+
+Rebhütten und
+andere
+7)
+Kleinbauten
+
+§ 21
+1
+Das Planungs- und Naturschutzamt ist zuständig für die Bewilligung von Rebhütten und anderen Kleinbauten ausserhalb der
+Bauzonen und ausserhalb des Waldes wie erdverlegte Leitungen,
+Kleinantennenanlagen und dergleichen.
+2 Als Rebhütten gelten eingeschossige Bauten mit einer Grundflä2
+che von höchstens 12 m und einem gedeckten Vorplatz von
+höchstens 1 m Tiefe, welche ausschliesslich als Abstellraum für
+Material und Geräte zur Bewirtschaftung eines Rebgrundstückes
+sowie als Unterstand für Personen zum vorübergehenden Schutz
+gegen Witterungseinflüsse dienen. Einrichtungen für Wohnzwecke
+sowie die dauernde Einlagerung von Spritz- und Imprägnierungsmitteln, anderer chemischer Stoffe oder Heizöl und dergleichen
+sind nicht erlaubt.
+3 Das Planungs- und Naturschutzamt hat die Baubewilligung mit
+entsprechenden Bedingungen und Auflagen zu verknüpfen, insbesondere mit der Auflage, dass Rebhütten, welche nicht mehr dem
+ursprünglichen Zweck dienen, ohne Entschädigungsanspruch zu
+entfernen sind.
+
+E. Übertragung von Bewilligungskompetenzen 7)
+5)
+
+Bauvorhaben
+gemäss Art. 57
+7)
+BauG
+1. Umfang der
+Übertragung
+
+2. Gesuch
+
+8
+
+§ 22
+1 Das Planungs- und Naturschutzamt ist zuständig für die Erteilung
+von Ausnahmebewilligungen sowie von Bewilligungen gemäss Art.
+57 Abs. 1 BauG.
 3
 Das Planungs- und Naturschutzamt bzw. die nach Art. 66 Abs. 1
 BauG zuständige Behörde entscheidet, ob ein Bauvorhaben der
 Umweltverträglichkeitsprüfung unterliegt.
-
-2. Gesuch
-
-3. Antrag
-
-4. Veröffentlichung des
-Beschlusses
-
-8
-
 § 23
 1
-Der Gemeinderat hat das Gesuch um Übertragung der Zuständigkeit für die Bewilligung von industriellen, gewerblichen und landwirtschaftlichen Bauvorhaben, Bauten und Anlagen mit grosser Personenbelegung sowie Einstellhallen für Motorfahrzeuge, Tiefgaragen
-und Garagen für gewerbliche Zwecke beim Baudepartement einzureichen. Ein auf konkrete Bauvorhaben oder einzelne Kategorien
-der übertragbaren Bauvorhaben beschränktes Gesuch ist nicht zulässig.
-2
-Das Gesuch hat insbesondere folgende Unterlagen zu enthalten:
-a) ein Organigramm, aus dem die Abläufe bei der Bearbeitung der
-Baugesuche ersichtlich sind, namentlich die anstelle des Baudepartementes auszuübenden Koordinationsaufgaben gemäss
-Art. 66 BauG;
-b) eine Liste des mit der Bearbeitung von Baugesuchen beauftragten Fachpersonals, unter Beilage der Pflichtenhefte und allfälliger Leistungsaufträge;
-c) bei der Übertragung von Vollzugsaufgaben im Sinne von Art. 82
-BauG die Leistungsvereinbarung mit einer für mehrere Gemeinden tätigen Bauverwaltung oder den Vertrag mit der privatrechtlich organisierten Fachstelle.
-3
-Das Baudepartement prüft das Gesuch, holt allenfalls nötige Zusatzinformationen ein und stellt dem Regierungsrat innert längstens
-zwei Monaten seit der Einreichung der erforderlichen Unterlagen
-Antrag.
-§ 24
-Der Antrag des Baudepartementes an den Regierungsrat enthält
-eine Stellungnahme zum Gesuch, die für eine ordnungsgemässe
-Durchführung der Bewilligungsverfahren nötigen Bedingungen und
-Auflagen sowie eine mit der gesuchstellenden Gemeinde getroffene
-Regelung über die Entschädigung der im Baubewilligungsverfahren
-mitwirkenden kantonalen Fachstellen.
-§ 25
-Beschlüsse des Regierungsrates über die Erweiterung der Baubewilligungskompetenz von Gemeinden werden im Amtsblatt veröffentlicht und in die kantonale Gesetzessammlung aufgenommen.
-
+Der Gemeinderat hat das Gesuch um Übertragung der Zuständigkeit für die Bewilligung von industriellen, gewerblichen und
+landwirtschaftlichen Bauvorhaben, Bauten und Anlagen mit grosser Personenbelegung sowie Einstellhallen für Motorfahrzeuge,
+Tiefgaragen und Garagen für gewerbliche Zwecke beim Baudepartement einzureichen. Ein auf konkrete Bauvorhaben oder einzelne
+Kategorien der übertragbaren Bauvorhaben beschränktes Gesuch
+ist nicht zulässig.
 Schaffhauser Rechtsbuch 1997
 
 Verordnung zum Baugesetz (BauV)
 
 700.101
 
+2
+Das Gesuch hat insbesondere folgende Unterlagen zu enthalten:
+a) ein Organigramm, aus dem die Abläufe bei der Bearbeitung der
+Baugesuche ersichtlich sind, namentlich die anstelle des Baudepartementes auszuübenden Koordinationsaufgaben gemäss
+Art. 66 BauG;
+b) eine Liste des mit der Bearbeitung von Baugesuchen beauftragten Fachpersonals, unter Beilage der Pflichtenhefte und allfälliger Leistungsaufträge;
+c) bei der Übertragung von Vollzugsaufgaben im Sinne von Art.
+82 BauG die Leistungsvereinbarung mit einer für mehrere Gemeinden tätigen Bauverwaltung oder den Vertrag mit der privatrechtlich organisierten Fachstelle.
+3 Das Baudepartement prüft das Gesuch, holt allenfalls nötige Zusatzinformationen ein und stellt dem Regierungsrat innert längstens zwei Monaten seit der Einreichung der erforderlichen Unterlagen Antrag.
+
+§ 24
+Der Antrag des Baudepartementes an den Regierungsrat enthält 3. Antrag
+eine Stellungnahme zum Gesuch, die für eine ordnungsgemässe
+Durchführung der Bewilligungsverfahren nötigen Bedingungen und
+Auflagen sowie eine mit der gesuchstellenden Gemeinde getroffene Regelung über die Entschädigung der im Baubewilligungsverfahren mitwirkenden kantonalen Fachstellen.
+§ 25
+Beschlüsse des Regierungsrates über die Erweiterung der Baube- 4. Veröffentdes
+willigungskompetenz von Gemeinden werden im Amtsblatt veröf- lichung
+Beschlusses
+fentlicht und in die kantonale Gesetzessammlung aufgenommen.
 § 26
+1
 Der Gemeinderat erstattet dem Baudepartement jährlich Bericht 5. Aufsicht
 über die von ihm erteilten Bewilligungen für Bauvorhaben gemäss
 Art. 57 Abs. 1 lit. c - f BauG.
 2
 Das Baudepartement ordnet die zur Beseitigung von allfälligen
 Mängeln nötigen Massnahmen an.
-3
-Zeigt sich der Gemeinderat nicht in der Lage, schwerwiegende
+3 Zeigt sich der Gemeinderat nicht in der Lage, schwerwiegende
 Mängel innert der angesetzten Frist zu beheben, beantragt das
 Baudepartement dem Regierungsrat den Entzug der übertragenen
 Bewilligungskompetenz.
-1
+
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+9
+
+700.101
+
+Verordnung zum Baugesetz (BauV)
+
+6. Rückgabe der
+Bewilligungskompetenz
 
 § 27
-Die übertragene Bewilligungskompetenz kann unter Einhaltung ei- 6. Rückgabe der
-ner einjährigen Anzeigefrist frühestens nach Ablauf von fünf Jahren Bewilligungskoman das Baudepartement zurückgegeben werden.
-petenz
+Die übertragene Bewilligungskompetenz kann unter Einhaltung einer einjährigen Anzeigefrist frühestens nach Ablauf von fünf Jahren an das Baudepartement zurückgegeben werden.
 
-E. Schlussbestimmungen
-§ 28
-1
+F.
+
 I. Aufhebung
-Die folgenden Erlasse werden aufgehoben:
 bisherigen
-a) die Verordnung betreffend die Erschliessung von Grundstücken Rechts
+Rechts
+
+II. Inkrafttreten
+
+Schlussbestimmungen 8)
+
+§ 28
+1 Die folgenden Erlasse werden aufgehoben:
+a) die Verordnung betreffend die Erschliessung von Grundstücken
 für die Überbauung (Erschliessungsverordnung) vom 6. April
 1971;
 b) die Verordnung zum Bundesgesetz über die Raumplanung vom
@@ -446,33 +487,184 @@ e) der Beschluss des Regierungsrates über die Zuständigkeit für
 die Bewilligung von Bauvorhaben gemäss Art. 61 Abs. 1 des
 Baugesetzes vom 15. November 1983.
 § 29
-II. Inkrafttreten
-Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-9
-
-700.101
-
-Verordnung zum Baugesetz (BauV)
-
+1 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 Fussnoten:
 1) Amtsblatt 1998, S. 1811.
-3) Fassung gemäss RRB vom 19. Februar 2008, in Kraft getreten am 1.
-März 2008 (Amtsblatt 2008, S. 245).
+3) Fassung gemäss RRB vom 19. Februar 2008, in Kraft getreten am
+1. März 2008 (Amtsblatt 2008, S. 245).
 4) Eingefügt durch RRB vom 19. Februar 2008, in Kraft getreten am 1.
 März 2008 (Amtsblatt 2008, S. 245).
 5) Fassung gemäss RRB vom 2. September 2008, in Kraft getreten am
 1. Oktober 2008 (Amtsblatt 2008, S. 1249).
-6) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
-2010 (Amtsblatt 2010, S. 726).
+6) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli 2010 (Amtsblatt 2010, S. 726).
+7) Fassung gemäss RRB vom 14. Dezember 2010, in Kraft getreten
+am 1. Januar 2011 (Amtsblatt 2010, S. 1817).
+8) Eingefügt durch RRB vom 14. Dezember 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1817).
 
 10
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+700.101
+
+1/2011
+
+11
+
+700.101
+
+12
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+700.101
+
+1/2011
+
+13
+
+700.101
+
+14
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+700.101
+
+1/2011
+
+15
+
+700.101
+
+16
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+700.101
+
+1/2011
+
+17
+
+700.101
+
+18
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+700.101
+
+1/2011
+
+19
+
+700.101
+
+20
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+700.101
+
+1/2011
+
+21
+
+700.101
+
+22
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+700.101
+
+1/2011
+
+23
+
+700.101
+
+24
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+700.101
+
+1/2011
+
+25
+
+700.101
+
+26
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Baugesetz (BauV)
+
+Schaffhauser Rechtsbuch 1997
+
+700.101
+
+1/2011
+
+27
+
+700.101
+
+28
+
+Verordnung zum Baugesetz (BauV)
 
 Schaffhauser Rechtsbuch 1997
