@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.401"
 title: "Règlement d'exécution de la loi sur le guichet sécurisé unique"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61149/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61150/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11562"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur le guichet sécurisé unique (RELGSU)
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 20041);
@@ -75,7 +75,9 @@ préalablement un contrat de collaboration avec le Conseil d’Etat.
 Le contrat de collaboration précise les clauses organisationnelles, financières
 et techniques de collaboration entre l’autorité cantonale ou communale et
 l'Etat.
-FO 2004 No 101
+o
+
+FO 2004 N 101
 1)
 RSN 150.40
 2)
@@ -123,7 +125,7 @@ La légalisation est faite à la suite de la signature.
 Ont seuls qualité pour légaliser:
 
 a) les notaires;
-b) les présidentes ou présidents des tribunaux de district;
+b) les juges du Tribunal d'instance;
 c) la représentation suisse compétente pour les Suissesses et les Suisses de
 l’étranger.
 Apostille
@@ -132,16 +134,14 @@ Art. 6a5) L’apposition de l’apostille sur les contrats signés conformément
 règles de la Convention de La Haye, du 5 octobre 19616) est autorisée pour les
 Suissesses et les Suisses de l’étranger habitant trop loin d’une représentation
 suisse.
-
-Conclusion du
-Art. 7
-contrat d’utilisation
-
 1
 
 Le contrat d’utilisation, dont la signature a été valablement légalisée
 ou apposée, est adressé à la chancellerie d'Etat en double exemplaire.
 
+Conclusion du
+Art. 7
+contrat d’utilisation
 2
 
 Après examen des conditions requises, la chancellerie d’Etat signe le contrat
@@ -418,25 +418,19 @@ d) l'accès aux locaux est contrôlé de manière électronique.
 CHAPITRE 6
 Émoluments
 Signature du
-Art. 21
-contrat d’utilisation
-
-1
-
-L’apposition de la signature sur le contrat d’utilisation devant la
-chancellerie d’Etat ou l'administration communale est gratuite.
-
+Art. 218) 1L’apposition de la signature sur le contrat d’utilisation devant la
+contrat d’utilisation chancellerie d’Etat ou l'administration communale est gratuite.
 2
 
 L'émolument perçu pour la légalisation de la signature par les notaires est
 déterminé par l'article 13 de l'arrêté fixant le tarif des émoluments des notaires,
-du 20 janvier 19828).
+du 20 janvier 19829).
 3
 
-L'émolument perçu pour la légalisation de la signature par les présidentes ou
-présidents des tribunaux de district est déterminé par l'article 23, lettre b, de
-l'arrêté concernant le tarif des frais de procédure, du 10 août 19839).
-
+L'émolument perçu pour la légalisation de la signature par les juges du
+Tribunal d'instance est déterminé par l'article 23, lettre b, de l'arrêté temporaire
+fixant les tarifs des frais, des émoluments de chancellerie et des dépens en
+matière civile, pénale et administrative du 22 décembre 201010).
 Gestion
 administrative
 
@@ -458,19 +452,23 @@ prestations
 
 Art. 23 1Les coûts des prestations sont fixés et facturés par les partenaires
 aux utilisateurs, sur la base d'émoluments déterminés.
-2
-
-Ces coûts font l'objet d'une réglementation spéciale.
-
 8)
+
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+RSN 166.31
+10)
+RSN 164.11
 9)
 
 6
 
-RSN 166.31
-RSN 164.11
-
 150.401
+2
+
+Ces coûts font l'objet d'une réglementation spéciale.
+
 Emoluments dus Art. 24 Le contrat de collaboration fixe les émoluments dus par le partenaire
 par les partenaires à l’exploitant.
 
