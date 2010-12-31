@@ -3,109 +3,88 @@ jurisdiction: "OW"
 number: "240.511"
 title: "Ausführungsbestimmungen zum Lugano-Übereinkommen und zum Bundesgesetz über das Internationale Privatrecht"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/67508/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/240.511/versions/757/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13160"
-format: "pdf"
+format: "lexwork"
 ---
 
 240.511
-Ausführungsbestimmungen
-zum Lugano-Übereinkommen und zum
-Bundesgesetz über das Internationale Privatrecht
-vom 15. Oktober 19911
 
-Der Regierungsrat des Kantons Obwalden
-erlässt,
-in Ausführung von Artikel 36, 37, 39 und 40 des Übereinkommens über die
-gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen, abgeschlossen in Lugano am
-16. September 19882, und Artikel 167, 173 sowie 176 bis 194 des
-Bundesgesetzes über das Internationale Privatrecht (IPRG) vom
-18. Dezember 19873,
-gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 19684,
+Ausführungsbestimmungen<br>zum Lugano-Übereinkommen und zum Bundesgesetz über das Internationale Privatrecht
+
+vom 15.10.1991 (Stand 01.01.2011)
+
+Der Regierungsrat des Kantons Obwalden erlässt,
+
+in Ausführung von Artikel 36, 37, 39 und 40 des Übereinkommens über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen, abgeschlossen in Lugano am 16. September 1988[^1], und Artikel 167, 173 sowie 176 bis 194 des Bundesgesetzes über das Internationale Privatrecht (IPRG) vom 18. Dezember 1987[^2],
+
+gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 1968[^3],
+
 folgende Ausführungsbestimmungen:
-I. Lugano-Übereinkommen5
-Art. 1
 
-Rechtsbehelf des Schuldners
+# 1. Lugano-Übereinkommen
 
-1
+###### Art. 1–3 \* …
 
-Der Rechtsbehelf gemäss Art. 36 und 37 Abs. 1 des LuganoÜbereinkommens ist beim Kantonsgerichtspräsidenten I einzulegen, sofern
-es um die Vollstreckung einer nicht geldwerten Leistung geht.
+###### Art. 3a \* Gebühren
 
-2
+<sup>1</sup> Die Gebühren im Vollstreckbarerklärungsverfahren bemessen sich nach Art. 25c der Gebührenordnung für die Rechtspflege[^4].
 
-Der Rechtsbehelf gegen die Zulassung der Zwangsvollstreckung bei
-Geldleistungen ist nach Massgabe der im Rechtsöffnungsverfahren
-gegebenen Rechtsmittel einzulegen.
-Art. 2
+# 2. Bundesgesetz über das Internationale Privatrecht[^5]
 
-Sicherungsantrag des Antragstellers
+###### Art. 4 \* Konkurs und Nachlassvertrag
 
-Für den Erlass von Sicherungsmassnahmen nach Art. 39 des LuganoÜbereinkommens ist der Richter zuständig, bei dem das Verfahren hängig
-ist.
-Art. 3
+<sup>1</sup> Für die Anerkennung des ausländischen Konkursdekrets gemäss Art. 167 IPRG sowie für die Anerkennung des ausländischen Kollokationsplanes gemäss Art. 173 IPRG ist das Kantonsgerichtspräsidium zuständig.
 
-Rechtsbehelf des Antragstellers
+###### Art. 5 \* Staatliche Gerichte der Internationalen Schiedsgerichtsbarkeit
 
-Der Rechtsbehelf des Antragstellers gemäss Art. 40 des Lugano-Übereinkommens ist als Rekurs im Sinne von Art. 271 ff. der Zivilprozessordnung6
-bei der Obergerichtskommission einzulegen.
-II. Bundesgesetz über das Internationale Privatrecht7
-Art. 4
+<sup>1</sup> Als staatlicher Richter gemäss Art. 183 Abs. 2, Art. 184 Abs. 2 und Art. 185 IPRG gilt das Kantonsgerichtspräsidium.
 
-Konkurs und Nachlassvertrag
+<sup>2</sup> Im Übrigen gilt für die Bestimmung des staatlichen Richters nach Art. 176 bis 194 IPRG die Zuständigkeitsregelung der nationalen Schiedsgerichtsbarkeit im Gerichtsorganisationsgesetz.
 
-Für die Anerkennung des ausländischen Konkursdekrets gemäss Art. 167
-IPRG sowie für die Anerkennung des ausländischen Kollokationsplanes
-gemäss Art. 173 IPRG ist der Kantonsgerichtspräsident II zuständig.
-Art. 5
-1
+# 3. Schlussbestimmungen
 
-Internationale Schiedsgerichtsbarkeit
+###### Art. 6 Inkrafttreten
 
-Für die Bestimmung des staatlichen Richters gemäss Art. 176 bis 194
-IPRG gilt Art. 3 des Konkordates über die Schiedsgerichtsbarkeit8 in
-Verbindung mit Art. 260 der Verordnung über den Zivilprozess9.
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 1992 in Kraft.
 
-AB zum Lugano-Übereinkommen und zum Bundesgesetz
-über das Internationale Privatrecht
+**Informationen zum Erlass**
 
-240.511
+Ursprüngliche Fundstelle: OGS 1991, 76
 
-2
+geändert durch
 
-Als staatlicher Richter gemäss Art. 183 Abs. 2 und 3 und Art. 185 IPRG gilt
-der Kantonsgerichtspräsident I.
+- die Ausführungsbestimmungen über die Anpassung des Verordnungsrechts des Regierungsrats an die Justizreform im Bereich der Zivil- und Strafrechtspflege (Ausführungsbestimmungen zur Justizreform) vom 6. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 86)
 
-3
+OGS 1991, 76
 
-Das Obergericht ist kantonale Beschwerdeinstanz gemäss Art. 191 Abs. 2
-IPRG.
+# Änderungstabelle - Nach Beschluss
 
-III. Schlussbestimmungen
-Art. 6
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 15.10.1991 | 01.01.1992 | Erlass | Erstfassung | OGS 1991, 76 |
+| 06.12.2010 | 01.01.2011 | Art. 1 | aufgehoben | OGS 2010, 86 |
+| 06.12.2010 | 01.01.2011 | Art. 2 | aufgehoben | OGS 2010, 86 |
+| 06.12.2010 | 01.01.2011 | Art. 3 | aufgehoben | OGS 2010, 86 |
+| 06.12.2010 | 01.01.2011 | Art. 3a | eingefügt | OGS 2010, 86 |
+| 06.12.2010 | 01.01.2011 | Art. 4 | totalrevidiert | OGS 2010, 86 |
+| 06.12.2010 | 01.01.2011 | Art. 5 | totalrevidiert | OGS 2010, 86 |
 
-Inkrafttreten
+# Änderungstabelle - Nach Artikel
 
-Diese Ausführungsbestimmungen treten am 1. Januar 1992 in Kraft.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.10.1991 | 01.01.1992 | Erstfassung | OGS 1991, 76 |
+| Art. 1 | 06.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 86 |
+| Art. 2 | 06.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 86 |
+| Art. 3 | 06.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 86 |
+| Art. 3a | 06.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 86 |
+| Art. 4 | 06.12.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 86 |
+| Art. 5 | 06.12.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 86 |
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-
-LB XXI, 246
-AS 1991, 2436
-SR 291
-LB XIII, 1
-AS 1991, 2436
-LB XIII, 88, XVIII, 302, XXIV, 150, XXV, 339
-SR 291
-SR 279
-LB XIII, 88, XVIII, 302, XXIV, 150, XXV, 339
+[^1]: AS 1991, 2436
+[^2]: SR 291
+[^3]: GDB 101.0
+[^4]: GDB 134.15
+[^5]: SR 291
