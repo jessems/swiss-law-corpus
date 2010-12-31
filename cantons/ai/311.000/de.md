@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "311.000"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2009-04-26"
-source: "https://www.lexfind.ch/tolv/3417/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/3418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1035"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 311.000
@@ -44,34 +44,36 @@ oder andere kantonale Gesetze nichts anderes bestimmen.
 Anwendbarkeit
 des StGB
 
-Art. 3
-Auf das Verfahren finden die Bestimmungen des Gesetzes über die Strafprozessordnung vom 27. April 1986 (StPO) bzw. des Gesetzes über die Jugendstrafprozessordnung vom 24. April 2005 (JStPO) Anwendung, soweit dieses Gesetz oder
-andere kantonale Gesetze nichts anderes bestimmen.
+Art. 32
+Auf das Verfahren finden die Bestimmungen des Einführungsgesetzes zur Schweizerischen Strafprozessordnung bzw. des Einführungsgesetzes zur Schweizerischen
+Jugendstrafprozessordnung Anwendung, soweit dieses Gesetz oder andere kantonale Gesetze nichts anderes bestimmen.
 
 Anwendbarkeit
-von StPO und
-JStPO
+von EG StPO
+und EG JStPO
 
-Art. 42
+Art. 43
 1
 
 Grosser Rat und Standeskommission sind befugt, in Verordnungen bzw. allgemeinverbindlichen Standeskommissionsbeschlüssen Bussen anzudrohen.
-2
 
-Der Grosse Rat kann für geringfügige Übertretungen eine Liste mit festen Bussen
-erlassen und regeln, dass die Polizei solche Bussen auf der Stelle erheben kann,
-wenn der Fehlbare damit einverstanden ist; der Grosse Rat regelt das Nähere.
 1 Mit Revision vom 26. April 2009.
-2 Abgeändert durch LdsgB vom 26. April 2009.
+2 Abgeändert durch EG StPO vom 26. April 2009 (Inkrafttreten: 1. Januar 2011).
+3 Abgeändert durch LdsgB vom 26. April 2009.
 
 Delegation Bussenkompetenz
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 311.000
 
 2
 
+2
+
+Der Grosse Rat kann für geringfügige Übertretungen eine Liste mit festen Bussen
+erlassen und regeln, dass die Polizei solche Bussen auf der Stelle erheben kann,
+wenn der Fehlbare damit einverstanden ist; der Grosse Rat regelt das Nähere.
 1. Leib und Leben
 Art. 5
 Gefährliche Einrichtungen
@@ -117,21 +119,21 @@ Weidegang
 
 Wer Nutz- oder Haustiere widerrechtlich auf fremdem Eigentum weiden lässt, wird
 auf Antrag mit Busse bestraft.
-3. Sicherheit
-Art. 10
-
-Unbefugtes
-Schiessen
-
-Wer unbefugt in Ortschaften oder in der Nähe von Gebäuden mit Waffen im Sinne
-der eidgenössischen Waffengesetzgebung schiesst, wird mit Busse bestraft.
 
 1 Abgeändert durch LdsgB vom 26. April 2009.
 
-Gesetzessammlung Appenzell I. Rh. – April 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 311.000
+
+3. Sicherheit
+Art. 10
+Wer unbefugt in Ortschaften oder in der Nähe von Gebäuden mit Waffen im Sinne
+der eidgenössischen Waffengesetzgebung schiesst, wird mit Busse bestraft.
+
+Unbefugtes
+Schiessen
 
 Art. 11
 Wer ein Tier, welches die öffentliche Sicherheit gefährdet, nicht gehörig verwahrt,
@@ -178,9 +180,20 @@ Art. 16
 Wer behördliche Bekanntmachungen unbefugt wegnimmt oder entstellt, wird auf
 Antrag mit Busse bestraft.
 
+1 Abgeändert durch LdsgB vom 26. April 2009.
+
 Behördliche Bekanntmachungen
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
+
+311.000
+
+4
+
 Art. 17
+Unerlaubtes
+Plakatieren
+
 1
 
 Wer an Gebäuden oder Anlagen sowie Bäumen ohne Einwilligung des Berechtigten Werbe- oder Informationsmaterial anbringt, wird auf Antrag mit Busse bestraft.
@@ -189,18 +202,6 @@ Strafbar ist auch der verantwortliche Veranstalter oder Auftraggeber.
 
 Widerrechtlich angebrachtes Werbe- oder Informationsmaterial kann auf Kosten
 des Verursachers entfernt werden.
-
-1 Abgeändert durch LdsgB vom 26. April 2009.
-
-Unerlaubtes
-Plakatieren
-
-Gesetzessammlung Appenzell I. Rh. – April 2009
-
-311.000
-
-4
-
 Art. 18
 Salzregal
 
@@ -214,12 +215,12 @@ und Gemeindeversammlungen
 
 Zur Sicherung eines geordneten Ablaufs der Landsgemeinde erlässt die Standeskommission die notwendigen Bestimmungen. Diese finden sinngemäss auch für
 Gemeindeversammlungen Anwendung.
+Art. 20
 
 Öffentliche Versammlungen
 
 1
 
-Art. 20
 Öffentliche Veranstaltungen und Zusammenrottungen können bei Verletzung von
 gesetzlichen Vorschriften oder Gefährdung der öffentlichen Ruhe und Ordnung auf
 Anordnung des Justiz-, Polizei- und Militärdepartementes (nachfolgend Departement genannt) aufgelöst werden.
