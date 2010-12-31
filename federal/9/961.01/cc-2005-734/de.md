@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Bundesgesetz vom 17. Dezember 2004 betreffend die Aufsicht über Versicherungsunternehmen (Versicherungsaufsichtsgesetz, VAG)"
 short: "VAG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20090101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Bundesgesetz
 betreffend die Aufsicht über Versicherungsunternehmen
 (Versicherungsaufsichtsgesetz, VAG)
-vom 17. Dezember 2004 (Stand am 1. Januar 2009)
+vom 17. Dezember 2004 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 82 Absatz 1, 98 Absatz 3, 117 Absatz 1 und 122 Absatz 1
@@ -46,7 +46,8 @@ oder die Rückversicherung betreiben;
 
 b.
 
-Versicherungsunternehmen mit Sitz im Ausland für ihre Versicherungstätigkeit in der Schweiz oder von der Schweiz aus, unter Vorbehalt abweichender staatsvertraglicher Bestimmungen;
+Versicherungsunternehmen mit Sitz im Ausland für ihre Versicherungstätigkeit in der Schweiz oder von der Schweiz aus, unter Vorbehalt abweichender
+staatsvertraglicher Bestimmungen;
 
 c.
 
@@ -65,7 +66,8 @@ Rückversicherung betreiben;
 
 b.
 
-Versicherungsunternehmen, soweit sie von Bundesrechts wegen einer besonderen Aufsicht unterstellt sind, im Ausmass dieser Aufsicht; als solche
+Versicherungsunternehmen, soweit sie von Bundesrechts wegen einer
+besonderen Aufsicht unterstellt sind, im Ausmass dieser Aufsicht; als solche
 gelten insbesondere die in das Register für die berufliche Vorsorge eingetragenen Vorsorgeeinrichtungen;
 
 AS 2005 5269
@@ -77,14 +79,16 @@ BBl 2003 3789
 1
 
 961.01
+c.
 
 Privatversicherung
 
-c.
-
 Versicherungsvermittler, die in einem Abhängigkeitsverhältnis zu einem
 Versicherungsnehmer stehen, soweit sie nur die Interessen dieses Versicherungsnehmers und der von diesem beherrschten Gesellschaften verfolgen.
-3 Versicherungsunternehmen, deren Versicherungstätigkeit von geringer wirtschaftlicher Bedeutung ist oder nur einen kleinen Kreis von Versicherten betrifft, können
+
+3 Versicherungsunternehmen, deren Versicherungstätigkeit von geringer wirtschaft-
+
+licher Bedeutung ist oder nur einen kleinen Kreis von Versicherten betrifft, können
 von der Eidgenössischen Finanzmarktaufsicht (FINMA) von der Aufsicht befreit
 werden, wenn besondere Umstände es rechtfertigen.3
 4 Der Bundesrat bestimmt, was unter Ausübung einer Versicherungstätigkeit in der
@@ -140,21 +144,23 @@ e.
 die Jahresrechnung der letzten drei Geschäftsjahre oder die Eröffnungsbilanz
 eines neuen Versicherungsunternehmens;
 
-f.
-
-Angaben über die Personen, welche direkt oder indirekt mit mindestens
-10 Prozent des Kapitals oder der Stimmen am Versicherungsunternehmen
 Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 Ausdruck gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829). Diese Änderung wurde im ganzen
+Erlass berücksichtigt.
 
 Versicherungsaufsichtsgesetz
 
 961.01
 
+f.
+
+Angaben über die Personen, welche direkt oder indirekt mit mindestens
+10 Prozent des Kapitals oder der Stimmen am Versicherungsunternehmen
 beteiligt sind oder dessen Geschäftstätigkeit auf andere Weise massgebend
 beeinflussen können;
+
 g.
 
 die namentliche Bezeichnung der mit der Oberleitung, Aufsicht, Kontrolle
@@ -217,11 +223,11 @@ nur einreichen, wenn sie gegenüber den bereits genehmigten geändert werden sol
 4 Die FINMA kann weitere Angaben und Unterlagen verlangen, sofern diese für die
 
 Beurteilung des Gesuchs erforderlich sind.
-
 5
 
-Ausdruck gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1). Die Anpassung wurde im ganzen Text vorgenommen.
+Ausdruck gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829). Die Anpassung wurde im
+ganzen Text vorgenommen.
 
 3
 
@@ -284,7 +290,7 @@ Versicherungszweige.
 4
 
 Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 
 Versicherungsaufsichtsgesetz
 
@@ -326,9 +332,11 @@ Art. 11
 
 Unternehmenszweck
 
-1 Ein Versicherungsunternehmen darf neben dem Versicherungsgeschäft nur Ge-
+1 Ein
 
-schäfte betreiben, die damit in unmittelbarem Zusammenhang stehen.
+Versicherungsunternehmen darf neben dem Versicherungsgeschäft nur
+Geschäfte betreiben, die damit in unmittelbarem Zusammenhang stehen.
+
 2 Die FINMA kann den Betrieb anderer Geschäfte bewilligen, wenn diese die Inte-
 
 ressen der Versicherten nicht gefährden.
@@ -367,7 +375,8 @@ Gewähr für eine einwandfreie Geschäftstätigkeit
 wandfreie Geschäftstätigkeit bieten:
 a.
 
-die für die Oberleitung, die Aufsicht und die Kontrolle sowie die für die Geschäftsführung verantwortlichen Personen;
+die für die Oberleitung, die Aufsicht und die Kontrolle sowie die für die
+Geschäftsführung verantwortlichen Personen;
 
 b.
 
@@ -410,7 +419,7 @@ e.
 in der Schweiz eine Kaution hinterlegen, welche einem bestimmten Bruchteil
 der auf das inländische Geschäft entfallenden Solvabilitätsspanne entspricht.
 Die FINMA legt diesen Bruchteil fest und bestimmt die Berechnung, den
-Verwahrungsort und die anrechenbaren Vermögenswerte.
+Ver- wahrungsort und die anrechenbaren Vermögenswerte.
 
 2 Vorbehalten bleiben abweichende staatsvertragliche Bestimmungen.
 
@@ -455,9 +464,9 @@ Art. 19
 
 Haftung des gebundenen Vermögens
 
-1 Die Werte des gebundenen Vermögens werden für die durch das gebundene Ver-
+1 Die Werte des gebundenen Vermögens werden für die durch das gebundene Vermö-
 
-mögen sicherzustellenden Ansprüche verwendet.
+gen sicherzustellenden Ansprüche verwendet.
 2 Bei
 
 Übertragung eines Versicherungsbestandes auf ein anderes Versicherungsunternehmen gehen die Werte des gebundenen Vermögens oder entsprechende Werte
@@ -534,9 +543,9 @@ anzuzeigen.
 8
 
 Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 Eingefügt durch Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 
 Versicherungsaufsichtsgesetz
 
@@ -546,9 +555,9 @@ Art. 24
 
 Aufgaben
 
-1 Der verantwortliche Aktuar oder die verantwortliche Aktuarin trägt die Verant-
+1 Der verantwortliche Aktuar oder die verantwortliche Aktuarin trägt die Verantwor-
 
-wortung dafür, dass:
+tung dafür, dass:
 a.
 
 die Solvabilitätsspanne richtig berechnet wird und das gebundene Vermögen
@@ -619,9 +628,9 @@ Reserven gelten nicht für die versicherungstechnischen Rückstellungen. Die Tra
 2 Die Gründungs-, Kapitalerhöhungs- und Organisationskosten sind im Geschäfts-
 
 jahr, in dem sie anfallen, dem Organisationsfonds zu belasten.
-3 Der Bundesrat kann, unter Vorbehalt der Transparenz, für Versicherungsunter-
+3 Der Bundesrat kann, unter Vorbehalt der Transparenz, für Versicherungsunterneh-
 
-nehmen vom OR abweichende Vorschriften über die Bewertung der Aktiven und der
+men vom OR abweichende Vorschriften über die Bewertung der Aktiven und der
 Passiven sowie die Gliederung der Jahresrechnung aufstellen.
 
 5. Abschnitt: Prüfung11
@@ -669,11 +678,11 @@ gesetzlichen Vorschriften, den Statuten und den Reglementen entspricht. Ausserde
 
 SR 220
 Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 Fassung zweiter Satz gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom
-22. Juni 2007, in Kraft seit 1. Jan. 2009 (SR 956.1).
+22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 
 Versicherungsaufsichtsgesetz
 
@@ -722,10 +731,6 @@ Rechtsschutzversicherung
 1 Ein Versicherungsunternehmen, welches die Rechtsschutzversicherung gleichzeitig
 
 mit anderen Versicherungszweigen betreiben will, muss:
-
-14
-15
-
 a.
 
 die Erledigung von Schadenfällen des Zweiges Rechtsschutz einem rechtlich
@@ -737,13 +742,23 @@ b.
 den Versicherten das Recht zugestehen, die Verteidigung ihrer Interessen,
 sobald sie das Tätigwerden des Versicherungsunternehmens auf Grund des
 Versicherungsvertrags verlangen können, einem unabhängigen Rechtsanwalt
-oder einer unabhängigen Rechtsanwältin ihrer Wahl oder, soweit der anwendbare Verfahrenserlass es gestattet, einer anderen Person zu übertragen,
-welche die vom erwähnten Erlass geforderte Qualifikation erfüllt.
+oder einer unabhängigen Rechtsanwältin ihrer Wahl oder, soweit der anwendbare Verfahrenserlass es gestattet, einer anderen Person zu übertragen, welche
+die vom erwähnten Erlass geforderte Qualifikation erfüllt.
+
+2 Der
+
+Bundesrat regelt das Verhältnis zwischen Versicherungsunternehmen und
+Schadenregelungsunternehmen. Er erlässt ferner Vorschriften über Form und Inhalt
+des Rechtsschutz-Versicherungsvertrags, namentlich über das Verfahren, das zu
+befolgen ist, wenn sich das Versicherungsunternehmen oder das Schadenregelungs-
+
+14
+15
 
 Aufgehoben durch Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (SR 956.1).
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 Aufgehoben durch Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (SR 956.1).
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 
 11
 
@@ -751,12 +766,7 @@ mit Wirkung seit 1. Jan. 2009 (SR 956.1).
 
 Privatversicherung
 
-2 Der
-
-Bundesrat regelt das Verhältnis zwischen Versicherungsunternehmen und
-Schadenregelungsunternehmen. Er erlässt ferner Vorschriften über Form und Inhalt
-des Rechtsschutz-Versicherungsvertrags, namentlich über das Verfahren, das zu
-befolgen ist, wenn sich das Versicherungsunternehmen oder das Schadenregelungsunternehmen mit der versicherten Person nicht einigen kann über die Massnahmen,
+unternehmen mit der versicherten Person nicht einigen kann über die Massnahmen,
 die zur Regelung des Schadenfalles getroffen werden sollen.
 Art. 33
 
@@ -816,6 +826,13 @@ Rückversicherung
 ben, sind die Artikel 15, 17–20, 32–34, 36, 37, 55–59 und 62 nicht anwendbar.
 2 Die übrigen Bestimmungen finden sinngemäss Anwendung.
 
+Art. 36
+
+Lebensversicherung
+
+1 Für Versicherungsunternehmen, welche die direkte Einzel- oder Kollektivlebens-
+
+versicherung betreiben und Lebensversicherungsverträge mit Zinsgarantie erfüllen
 16
 
 12
@@ -824,15 +841,8 @@ SR 741.01
 
 Versicherungsaufsichtsgesetz
 
-Art. 36
-
 961.01
 
-Lebensversicherung
-
-1 Für Versicherungsunternehmen, welche die direkte Einzel- oder Kollektivlebens-
-
-versicherung betreiben und Lebensversicherungsverträge mit Zinsgarantie erfüllen
 müssen, erlässt der Bundesrat Vorschriften zur Bestimmung des maximalen technischen Zinssatzes.
 2 Versicherungsunternehmen, welche die direkte Einzel- oder Kollektivlebensversi-
 
@@ -909,13 +919,14 @@ j.
 
 die Bildung und Auflösung nachgewiesener technischer Rückstellungen und
 nachgewiesener zweckgebundener Schwankungsreserven.
+
+3 Der Bundesrat erlässt Vorschriften über:
+
 13
 
 961.01
 
 Privatversicherung
-
-3 Der Bundesrat erlässt Vorschriften über:
 
 a.
 
@@ -932,11 +943,10 @@ die Grundsätze der Verteilung der ermittelten Überschussbeteiligung.
 4 Die ausgewiesene Überschussbeteiligung beträgt mindestens 90 Prozent der nach
 
 Absatz 3 Buchstabe b ermittelten Überschussbeteiligung.
-5 Weist die Betriebsrechnung einen Verlust aus, so darf für das betreffende Ge-
+5 Weist die Betriebsrechnung einen Verlust aus, so darf für das betreffende Geschäfts-
 
-schäftsjahr keine Überschussbeteiligung ausgerichtet werden. Der ausgewiesene
-Verlust ist auf das Folgejahr zu übertragen und dannzumal für die Ermittlung der
-Überschussbeteiligung zu berücksichtigen.
+jahr keine Überschussbeteiligung ausgerichtet werden. Der ausgewiesene Verlust ist
+auf das Folgejahr zu übertragen und dannzumal für die Ermittlung der Überschussbeteiligung zu berücksichtigen.
 Art. 38
 
 Prüfung der genehmigungspflichtigen Tarife
@@ -965,20 +975,20 @@ Unzulässige Vermittlungstätigkeit
 Es ist Versicherungsvermittlern und -vermittlerinnen untersagt, eine Tätigkeit zu
 Gunsten von Versicherungsunternehmen auszuüben, die dem vorliegenden Gesetz
 unterstehen, aber nicht zur Ausübung von Versicherungstätigkeiten ermächtigt sind.
-
-14
-
-Versicherungsaufsichtsgesetz
-
 Art. 42
-
-961.01
 
 Register
 
 1 Die FINMA führt ein Register der Versicherungsvermittler und -vermittlerinnen
 
 (Register).
+
+14
+
+Versicherungsaufsichtsgesetz
+
+961.01
+
 2 Das Register ist öffentlich.
 3 Der Bundesrat regelt die Einzelheiten.
 
@@ -1043,16 +1053,16 @@ e.
 
 die Bearbeitung der Personendaten, insbesondere Ziel, Umfang und Empfänger der Daten sowie deren Aufbewahrung.
 
+2 Die Informationen nach Absatz 1 sind auf einem dauerhaften und für die Ver-
+
+sicherten zugänglichen Träger abzugeben.
+3 Der Bundesrat regelt die Einzelheiten.
+
 15
 
 961.01
 
 Privatversicherung
-
-2 Die Informationen nach Absatz 1 sind auf einem dauerhaften und für die Ver-
-
-sicherten zugänglichen Träger abzugeben.
-3 Der Bundesrat regelt die Einzelheiten.
 
 5. Kapitel: Aufsicht
 1. Abschnitt: Allgemeines
@@ -1108,9 +1118,10 @@ Prüfungsbefugnisse und Auskunftspflicht bei Ausgliederung
 von Funktionen
 
 1 Die FINMA kann jederzeit Prüfungen vornehmen.
-2 Gliedert ein Versicherungsunternehmen wesentliche Funktionen auf andere natür-
+2 Gliedert ein Versicherungsunternehmen wesentliche Funktionen auf andere natürli-
 
-liche oder juristische Personen aus, so unterstehen diese der Auskunfts- und Meldepflicht nach Artikel 29 des Finanzmarktaufsichtsgesetzes vom 22. Juni 200719.
+che oder juristische Personen aus, so unterstehen diese der Auskunfts- und Meldepflicht nach Artikel 29 des Finanzmarktaufsichtsgesetzes vom 22. Juni 200719.
+
 17
 18
 19
@@ -1119,7 +1130,7 @@ liche oder juristische Personen aus, so unterstehen diese der Auskunfts- und Mel
 
 SR 741.01
 Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 SR 956.1
 
 Versicherungsaufsichtsgesetz
@@ -1190,9 +1201,9 @@ einen Vermittler oder eine Vermittlerin aus dem Register nach Artikel 42
 streichen.
 
 Aufgehoben durch Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (SR 956.1).
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 Aufgehoben durch Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (SR 956.1).
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 
 17
 
@@ -1370,9 +1381,9 @@ Art. 6127
 
 Entzug der Bewilligung
 
-1 Die FINMA kann einem Versicherungsunternehmen die Bewilligung zur Versi-
+1 Die FINMA kann einem Versicherungsunternehmen die Bewilligung zur Versiche-
 
-cherungstätigkeit für einzelne oder alle Versicherungszweige entziehen, wenn es seit
+rungstätigkeit für einzelne oder alle Versicherungszweige entziehen, wenn es seit
 mehr als sechs Monaten seine Geschäftstätigkeit eingestellt hat.
 2 Sie trifft beim Entzug der Bewilligung nach diesem Gesetz oder nach Artikel 37 des
 
@@ -1389,7 +1400,7 @@ verlängert noch in Bezug auf den Deckungsumfang erweitert werden.
 20
 
 Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 SR 956.1
 
 Versicherungsaufsichtsgesetz
@@ -1476,8 +1487,9 @@ Gruppenaufsicht unterstellt ist.
 
 2 Beanspruchen gleichzeitig ausländische Behörden die vollständige oder teilweise
 
-Aufsicht über die Versicherungsgruppe, so verständigt sich die FINMA, unter Wahrung ihrer Kompetenzen und in Berücksichtigung einer allfälligen Konglomeratsaufsicht, mit diesen über Zuständigkeiten, Modalitäten und Gegenstand der
-Aufsicht. Sie konsultiert vor ihrem Entscheid diejenigen Unternehmen der Versicherungsgruppe, die ihren Sitz in der Schweiz haben.
+Aufsicht über die Versicherungsgruppe, so verständigt sich die FINMA, unter Wahrung ihrer Kompetenzen und in Berücksichtigung einer allfälligen Konglomeratsaufsicht, mit diesen über Zuständigkeiten, Modalitäten und Gegenstand der Aufsicht. Sie
+konsultiert vor ihrem Entscheid diejenigen Unternehmen der Versicherungsgruppe,
+die ihren Sitz in der Schweiz haben.
 Art. 66
 
 Verhältnis zur Einzelaufsicht
@@ -1501,7 +1513,8 @@ Eigenmittel
 1 Der Bundesrat bestimmt die gruppenweit anrechenbaren Eigenmittel.
 2 Die FINMA legt die erforderlichen Eigenmittel fest. Sie stützt sich dabei auf die im
 
-Versicherungsbereich bestehenden international anerkannten Grundsätze und berücksichtigt die Bedeutung der übrigen Geschäftsbereiche sowie die damit verbundenen Risiken.
+Versicherungsbereich bestehenden international anerkannten Grundsätze und
+berücksichtigt die Bedeutung der übrigen Geschäftsbereiche sowie die damit verbundenen Risiken.
 Art. 70
 
 Externe Revision
@@ -1575,7 +1588,8 @@ Art. 75
 
 Gewähr für eine einwandfreie Geschäftstätigkeit
 
-Für Personen, die für die Oberleitung, die Aufsicht, die Kontrolle und die Geschäftsführung des Versicherungskonglomerats verantwortlich sind, sowie für das
+Für Personen, die für die Oberleitung, die Aufsicht, die Kontrolle und die
+Geschäftsführung des Versicherungskonglomerats verantwortlich sind, sowie für das
 Risikomanagement des Versicherungskonglomerats gelten die Artikel 14 und 22
 sinngemäss.
 Art. 76
@@ -1587,7 +1601,7 @@ und konglomeratsweiter Risikokonzentration erlassen.
 29
 
 Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 
 23
 
@@ -1644,9 +1658,9 @@ Eröffnung der Verfügung nach Artikel 36 des Bundesgesetzes vom 20. Dezember
 24
 
 Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 Aufgehoben durch Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (SR 956.1).
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 SR 172.021
 
 Versicherungsaufsichtsgesetz
@@ -1660,15 +1674,7 @@ Gerichte
 1 Privatrechtliche Streitigkeiten zwischen Versicherungsunternehmen oder zwischen
 
 Versicherungsunternehmen und Versicherten entscheidet das Gericht.
-2 Für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach
-
-dem Bundesgesetz vom 18. März 199433 über die Krankenversicherung sehen die
-Kantone ein einfaches und rasches Verfahren vor, in dem das Gericht den Sachverhalt
-von Amtes wegen feststellt und die Beweise nach freiem Ermessen würdigt.
-3 Bei Streitigkeiten im Sinne von Absatz 2 dürfen den Parteien keine Verfahrens-
-
-kosten auferlegt werden; bei mutwilliger Prozessführung kann jedoch das Gericht der
-fehlbaren Partei die Kosten ganz oder teilweise auferlegen.
+2 und 3 …33
 
 8. Kapitel: Strafbestimmungen
 Art. 8634
@@ -1700,7 +1706,8 @@ eine der Informationspflichten nach Artikel 45 verletzt;
 
 f.
 
-gegen den ordnungsgemässen Vollzug der Schadenregulierung in der Motorfahrzeughaftpflichtversicherung nach Artikel 79c Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 195835 verstösst.
+gegen den ordnungsgemässen Vollzug der Schadenregulierung in der
+Motorfahrzeughaftpflichtversicherung nach Artikel 79c Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 195835 verstösst.
 
 2 Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurteilung
@@ -1712,38 +1719,39 @@ Vergehen
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-a.
-
 33
 34
 35
 36
 
+a.
+
 für ein in der Schweiz zur Versicherungstätigkeit nicht zugelassenes Versicherungsunternehmen Versicherungsverträge abschliesst oder vermittelt;
-
-SR 832.10
-Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
-SR 741.01
-Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
-
-25
-
-961.01
-
-Privatversicherung
 
 b.
 
-Änderungen des Geschäftsplans nach Artikel 5 Absatz 1 nicht zur Genehmigung vorlegt beziehungsweise Änderungen des Geschäftsplans nach Artikel 5 Absatz 2 der FINMA nicht mitteilt;
+Änderungen des Geschäftsplans nach Artikel 5 Absatz 1 nicht zur Genehmigung vorlegt beziehungsweise Änderungen des Geschäftsplans nach Artikel 5
+Absatz 2 der FINMA nicht mitteilt;
 
 c.
 
 aus dem gebundenen Vermögen Werte ausscheidet oder belastet, so dass der
 Sollbetrag nicht mehr gedeckt ist;
 
+Aufgehoben gemäss Anhang 1 Ziff. II 31 der Zivilprozessordnung vom 19. Dez. 2008, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+SR 741.01
+Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+
+25
+
+961.01
 d.
+
+Privatversicherung
 
 andere Handlungen vornimmt, welche die Sicherheit der Werte des gebundenen Vermögens vermindern.
 
@@ -1758,9 +1766,9 @@ Art. 88
 Vollzug
 
 1 Der Bundesrat wird mit dem Vollzug des vorliegenden Gesetzes beauftragt.37
-2 Vor dem Erlass von Vorschriften hört der Bundesrat die interessierten Organisati-
+2 Vor dem Erlass von Vorschriften hört der Bundesrat die interessierten Organisatio-
 
-onen an.
+nen an.
 3 Den Kantonen bleibt vorbehalten, über die Feuerversicherung polizeiliche Vor-
 
 schriften zu erlassen. Sie können den Feuerversicherungsunternehmen für den
@@ -1789,17 +1797,6 @@ Gesetzes folgt.
 
 sich innert sechs Monaten nach Inkrafttreten dieses Gesetzes bei der FINMA für den
 Eintrag ins Register anzumelden.
-37
-
-26
-
-Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
-
-Versicherungsaufsichtsgesetz
-
-961.01
-
 4 Der Bundesrat kann zum Erwerb der beruflichen Qualifikationen für die Personen
 
 nach den Artikeln 23, 28 und 44 eine Übergangsfrist vorsehen.
@@ -1807,10 +1804,21 @@ nach den Artikeln 23, 28 und 44 eine Übergangsfrist vorsehen.
 
 vorgeschrieben, müssen es innerhalb von zwei Jahren ab Inkrafttreten dieses Gesetzes
 erhöhen.
+37
+
+26
+
+Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
+Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+
+Versicherungsaufsichtsgesetz
+
+961.01
+
 6 Wer von der Schweiz aus tatsächlich eine Versicherungsgruppe oder ein Ver-
 
-sicherungskonglomerat leitet, ohne in der Schweiz die Versicherungstätigkeit auszuüben, hat sich innert drei Monaten nach Inkrafttreten dieses Gesetzes bei der
-FINMA zu melden.
+sicherungskonglomerat leitet, ohne in der Schweiz die Versicherungstätigkeit auszuüben, hat sich innert drei Monaten nach Inkrafttreten dieses Gesetzes bei der FINMA
+zu melden.
 7 Bestehende
 
 Versicherungsgruppen oder Versicherungskonglomerate haben sich
@@ -1826,14 +1834,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:38
-Artikel 2 Absatz 2 Buchstabe c der Änderung des Geldwäschereigesetzes (Anhang Ziff. II 8)
-wird auf einen späteren Zeitpunkt in Kraft gesetzt
-Alle übrigen Bestimmungen: 1. Januar 2006
+Datum des Inkrafttretens:38 1. Januar 2006
 
 38
 
-BRB vom 9. Nov. 2005 (AS 2005 5298)
+BRB vom 9. Nov. 2005
 
 27
 
@@ -1870,14 +1875,7 @@ Lebensversicherungsgesetz vom 18. Juni 199343
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-
-1. Obligationenrecht44
-Art. 671 Abs. 6 und 860 Abs. 4
-Aufgehoben
-
-2. Unfallverhütungsbeitragsgesetz vom 25. Juni 197645
-Art. 10
-…
+…44
 
 39
 40
@@ -1886,7 +1884,6 @@ Art. 10
 42
 43
 44
-45
 
 28
 
@@ -1899,83 +1896,4 @@ Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355 Anh
 Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12]
 [AS 1992 2363, 1993 3247]
 [AS 1993 3221, 2004 1677 Anhang Ziff. 6]
-SR 220
-SR 741.81. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-Versicherungsaufsichtsgesetz
-
-961.01
-
-3. Bundesgesetz vom 25. Juni 198246 über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge
-Art. 68 Abs. 2
-Aufgehoben
-
-4. Bundesgesetz vom 18. März 199447 über die Krankenversicherung
-Art. 11 Bst. b
-…
-
-5. Bundesgesetz vom 20. März 198148 über die Unfallversicherung
-Art. 68 Abs. 1 Bst. a
-…
-
-6. Bankengesetz vom 8. November 193449
-Art. 3b–3h
-…
-Art. 3bis Abs. 1bis
-…
-Übergangsbestimmungen der Änderung vom 17. Dezember 2004
-…
-
-46
-47
-48
-49
-
-SR 831.40
-SR 832.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 832.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-29
-
-961.01
-
-Privatversicherung
-
-7. Börsengesetz vom 24. März 199550
-Art. 10 Abs. 5
-…
-Art. 14
-…
-
-8. Geldwäschereigesetz vom 10. Oktober 199751
-Art. 2 Abs. 2 Bst. c und 3 Bst. d
-2 Finanzintermediäre sind:
-
-c.
-
-die Versicherungseinrichtungen nach dem Versicherungsaufsichtsgesetz vom
-17. Dezember 200452 (VAG), welche die direkte Lebensversicherung betreiben oder Anteile eines Anlagefonds anbieten oder vertreiben, sowie die Versicherungsvermittlerinnen und -vermittler nach Artikel 43 Absatz 1 VAG;
-
-3…
-
-d.
-
-Aufgehoben
-
-Art. 13 Abs. 2
-…
-Art. 14 Abs. 1
-…
-
-50
-51
-52
-
-30
-
-SR 954.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 955.0. Die hiernach aufgeführten Änd. ohne Art. 2 Abs. 2 Bst. c sind eingefügt im
-genannten Erlass.
-SR 961.01
+Die Änderungen können unter AS 2005 5269 konsultiert werden.
