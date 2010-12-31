@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.01"
 title: "Loi sanitaire"
 lang: "fr"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/48331/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48332/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9106"
 format: "pdf"
 ---
@@ -32,15 +32,14 @@ Définition
 
 2
 
+La santé consiste en un état de bien-être physique, mental et social;
+elle relève des droits de la personne.
+
 Moyens
 
 Art. 2 1 Aux fins définies à l’article premier, la présente loi régit la
 promotion et la protection de la santé, l’exercice de la police sanitaire et
 les soins.
-
-La santé consiste en un état de bien-être physique, mental et social;
-elle relève des droits de la personne.
-
 2
 
 La législation fédérale ainsi que les conventions intercantonales et
@@ -146,6 +145,7 @@ k)28) la recherche épidémiologique.
 L’Etat collabore avec tous les milieux intéressés. II veille à la
 coordination et à l’utilisation judicieuse des ressources humaines et
 matérielles existantes.
+
 Registres et
 statistiques
 
@@ -158,7 +158,6 @@ Les dispensateurs de soins sont tenus de participer à l'établissement
 des registres, des statistiques et des autres moyens de mesure en
 fournissant les données nécessaires, conformément à l'alinéa 3 et aux
 instructions de l'autorité compétente.
-
 3
 
 Excepté les cas dans lesquels a été délivrée une autorisation habilitant
@@ -247,6 +246,7 @@ Le Service de la santé instruit le dossier et statue sur la demande.
 
 Sa décision est sujette à opposition et à recours, conformément aux
 dispositions du Code de procédure administrative4).
+
 Art. 1523)
 SECTION 5 : Autres mesures de protection
 Catastrophes
@@ -463,7 +463,6 @@ trouve dans une situation qu’elles prévoient.
 Si le patient a désigné un représentant thérapeutique, le dispensateur
 de soins doit lui fournir les informations nécessaires conformément à
 l’article 26 et obtenir son accord.
-
 3
 
 Lorsque le dispensateur de soins est fondé à penser que les directives
@@ -521,12 +520,12 @@ protection des données à caractère personnel6).
 
 Sont exclues du dossier les pièces qui appartiennent à la sphère privée
 protégée des dispensateurs de soins.
-
 3
 
 La personne soignée peut exiger que soient transmises les données
-objectives de son dossier lorsqu’elle se confie à un autre dispensateur de
-soins, ou peut en interdire la transmission.
+objectives de son dossier lorsqu’elle se confie à un autre dispensateur
+de soins, ou peut en interdire la transmission.
+
 4
 
 Le cas échéant, le nouvel intervenant veille, dans la mesure du
@@ -585,15 +584,14 @@ représentant légal, ses proches ou un conseiller accompagnant peuvent
 s’adresser au médecin cantonal pour demander l’interdiction ou la levée
 des mesures de contrainte. Le médecin cantonal décide si la plainte a
 effet suspensif dès réception de celle-ci.
-
 3
 
 Le médecin cantonal rend sa décision dans les cinq jours ouvrables
 suivant le dépôt de la plainte; il en remet une copie à la commission de
 surveillance des droits des patients. La procédure d’opposition au sens
-des articles 94 et suivants du Code de procédure administrative n’est pas
-ouverte. La décision du médecin cantonal peut être portée par voie de
-recours, dans les dix jours auprès du président de la Chambre
+des articles 94 et suivants du Code de procédure administrative n’est
+pas ouverte. La décision du médecin cantonal peut être portée par voie
+de recours, dans les dix jours auprès du président de la Chambre
 administrative du Tribunal cantonal.
 Commission de
 surveillance des
@@ -712,7 +710,6 @@ La législation pénale demeure réservée.
 Les proches parents peuvent obtenir le résultat de l’autopsie, sauf si le
 défunt s’y est opposé.
 SECTION 2 : Soins du secteur public
-
 1. Principes
 a) Autorisation
 
@@ -746,6 +743,10 @@ personnes soignées.
 
 810.01
 
+4
+
+L'organisation gérontologique fait l'objet d'une planification particulière
+arrêtée par le Gouvernement.32)
 2. Soins à
 domicile
 Mission
@@ -806,12 +807,11 @@ b) de l’application et du respect de la planification cantonale;
 c) de l’approbation des comptes et budgets des services;
 d) de la fixation du statut et des conditions de travail du personnel;
 e) de l’approbation des effectifs des services;
-f) de la détermination des principes et des tarifs de facturation aux
-patients;
-
 14
 
 810.01
+f) de la détermination des principes et des tarifs de facturation aux
+patients;
 g) de la conclusion d’une convention-cadre avec les caisses-maladie
 sous réserve de l’approbation du Gouvernement;
 h) de la détermination des directives et/ou de la ratification des
@@ -871,7 +871,6 @@ autorisation en vertu de la loi sur les hôpitaux.
 
 L’activité des hôpitaux privés est prise en compte dans la planification
 des services de soins publics (art. 34).
-
 3. Professions
 sanitaires
 a) Définition
@@ -967,7 +966,6 @@ par le Département.
 Le Service de la santé délivre l’autorisation d’exercer une profession de
 la santé ainsi que l’autorisation d’activité temporaire aux assistants et
 aux remplaçants des professions médicales.
-
 Formation
 requise
 a) Professions
@@ -1104,7 +1102,6 @@ En tant que titulaire d’une autorisation, les personnes exerçant une
 profession de la santé répondent, à l’égard de l’autorité qui a octroyé
 cette autorisation, de l’activité déployée par leur remplaçant et leur
 assistant.
-
 d) Libération du
 secret
 professionnel
@@ -1183,18 +1180,22 @@ L’Etat arrête l’organisation de la médecine du travail.
 
 L’Etat fixe, par voie d’ordonnance, les tâches des autorités
 communales en matière de santé et de salubrité publiques.
+
 5
 
 L’Etat, en collaboration avec les communes, organise et surveille la
 médecine et la médecine dentaire scolaires.
+
 6
 
 L’Etat veille à ce que la population du Canton dispose d’établissements
 de soins en nombre suffisant et dotés d’un personnel qualifié.
+
 7
 
 L’Etat définit, par voie d’ordonnance, l’organisation des soins à
 domicile, de la puériculture et d’autres prestations semblables.
+
 8
 
 Les structures psychiatriques et la clinique dentaire scolaire sont des
@@ -1202,7 +1203,6 @@ institutions cantonales. Les frais d'équipement et d'exploitation de la
 clinique dentaire scolaire sont portés à la répartition des charges de
 l'action sociale, conformément à la loi concernant la péréquation
 financière12).19)
-
 9
 
 L’Etat peut créer, par voie de décret, d’autres institutions sanitaires
@@ -1216,7 +1216,6 @@ L’Etat autorise et surveille l’exercice des professions sanitaires.
 L’Etat encourage la formation et le perfectionnement professionnels et
 peut faire de la recherche ou la subventionner, seul ou en collaboration
 avec des organismes et institutions de droit public ou privé.
-
 12
 
 Le Gouvernement nomme un médiateur chargé de traiter les plaintes
@@ -1231,10 +1230,10 @@ communal; à défaut d’un règlement communal, l’ordonnance prévue à
 l’article 67 s’applique.
 2
 
-Les communes prennent les mesures de lutte contre la propagation des
-maladies transmissibles; en cas d’épidémie grave, l’autorité communale
-prend les mesures d’urgence, en collaboration avec les organes de I’Etat
-et le corps médical.
+Les communes prennent les mesures de lutte contre la propagation
+des maladies transmissibles; en cas d’épidémie grave, l’autorité
+communale prend les mesures d’urgence, en collaboration avec les
+organes de I’Etat et le corps médical.
 
 21
 
@@ -1245,6 +1244,7 @@ et le corps médical.
 Dans le cadre de la législation cantonale, les communes collaborent à
 l’organisation du service médical et dentaire scolaires ainsi qu’aux
 mesures de prévention.
+
 4
 
 Dans le cadre de l’ordonnance prévue à l’article 40, les communes
@@ -1272,14 +1272,12 @@ domaine de la santé publique.
 
 Le Département assure l’exécution de la législation fédérale et
 cantonale et des conventions intercantonales.
-
 3
 
 Le Service de la santé, le médecin cantonal, le pharmacien cantonal, le
 vétérinaire cantonal, le chimiste cantonal, le médecin du travail, ainsi que
 d’autres unités administratives créées par le Parlement, assument les
 tâches qui leur sont attribuées par la législation fédérale et cantonale.
-
 Organes de la
 commune
 
@@ -1333,7 +1331,6 @@ fait contraire au droit.
 II peut ordonner notamment la fermeture des locaux, le séquestre, la
 confiscation ou même la destruction des choses qui font l’objet de la
 contravention ou qui ont servi à la commettre.
-
 CHAPITRE VII : Dispositions transitoires et finales
 Exécution
 
@@ -1531,6 +1528,9 @@ RS 235.154
 31)
 Abrogée par le ch. l de la loi du 5 septembre 2007, en vigueur depuis le 1er
 décembre 2007
+32)
+Introduit par l'article 43 de la loi du 16 juin 2010 sur l'organisation gérontologique
+(RSJU 810.41), en vigueur depuis le 1er janvier 2011
 6)
 
 26
