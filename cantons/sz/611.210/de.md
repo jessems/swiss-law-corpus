@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.210"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82825/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16781"
 format: "pdf-layout"
 ---
@@ -361,7 +361,7 @@ Abklärungen durch Spezialdienste bedürfen der Zustimmung der Erziehungsberecht
 
 <sup>3</sup> Der Schulrat kann die Disziplinarmassnahme gemäss § 39 Abs. 1 Bst. j verfügen.
 
-###### § 41 c) Verfahren
+###### § 41[^4] c) Verfahren
 
 <sup>1</sup> Die Lehrperson kann Disziplinarmassnahmen auch mündlich anordnen, soweit die Schriftform nicht vorgegeben ist. Die Schülerin oder der Schüler ist vorher anzuhören. Die Erziehungsberechtigten sind über angeordnete Disziplinarmassnahmen zu benachrichtigen.
 
@@ -369,7 +369,7 @@ Abklärungen durch Spezialdienste bedürfen der Zustimmung der Erziehungsberecht
 
 <sup>3</sup> Die Vormundschaftsbehörde ist über Disziplinarmassnahmen gemäss § 39 Abs. 1 Bst. i und j zu benachrichtigen. Sie hat im Rahmen des Kindesschutzes entsprechende Abklärungen zu treffen und die nötigen Massnahmen einzuleiten.
 
-<sup>4</sup> Für Tatbestände, die dem schweizerischen oder kantonalen Strafgesetz unterliegen, gelten die Vorschriften der Strafprozessordnung. Solche Fälle hat die Lehrperson der Schulleitung zur Weiterleitung an die zuständige Untersuchungsbehörde zu melden.
+<sup>4</sup> Für Tatbestände, die dem schweizerischen oder kantonalen Strafgesetz unterliegen, gelten die Vorschriften der Schweizerischen Strafprozessordnung. Solche Fälle hat die Lehrperson der Schulleitung zur Weiterleitung an die zuständige Untersuchungsbehörde zu melden.
 
 ###### § 42 d) Einzug von Gegenständen
 
@@ -418,7 +418,7 @@ Vom Schulrat verwarnt oder mit Ordnungsbusse von Fr. 200.-- bis Fr. 5 000.-- bes
 
 ###### § 48 Anstellung
 
-Das Anstellungsverhältnis der Lehrpersonen an der öffentlichen Volksschule wird in der Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule[^4] geregelt.
+Das Anstellungsverhältnis der Lehrpersonen an der öffentlichen Volksschule wird in der Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule[^5] geregelt.
 
 ###### § 49 Ausbildungsabschluss
 
@@ -613,7 +613,7 @@ Schülerinnen und Schüler, die eine private Volksschule besuchen oder privat un
 
 ###### § 73 1. Verfahren und Rechtsschutz
 
-<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates, der in § 45 Abs. 1 Bst. b und c der Verordnung über die Verwaltungsrechtspflege[^5] bezeichneten Instanzen sowie der Schulräte.
+<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates, der in § 45 Abs. 1 Bst. b und c der Verordnung über die Verwaltungsrechtspflege[^6] bezeichneten Instanzen sowie der Schulräte.
 
 <sup>2</sup> Der Schulrat ist Beschwerdeinstanz gegen Entscheide der Schulleitung.
 
@@ -643,15 +643,15 @@ Die Bezirke führen die Berufsvorbereitungsschule, die als Schulart der Volkssch
 
 ###### § 78 3. Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Volksschulen vom 25. Januar 1973[^6] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Volksschulen vom 25. Januar 1973[^7] aufgehoben.
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Bibliotheken vom 20. Oktober 1983[^7]
+- a) Verordnung über die Bibliotheken vom 20. Oktober 1983[^8]
 
 § 7 wird aufgehoben.
 
-- b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002[^8]
+- b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002[^9]
 
 | § 26 | Weiterbildung a) Grundsatz |
 |---|---|
@@ -694,14 +694,15 @@ Abs. 2 wird aufgehoben.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^9]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^10]
 
-[^1]: GS 21-38 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115g).
+[^1]: GS 21-38 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115g) und vom 18. November 2009 (JV, GS 22-82ak).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 2 in der Fassung vom 28. März 2007.
-[^4]: SRSZ 612.110.
-[^5]: SRSZ 234.110.
-[^6]: GS 16-221.
-[^7]: SRSZ 672.110 (GS 17-743).
-[^8]: SRSZ 612.110 (GS 20-306).
-[^9]: 1. August 2006 (Abl 2006 1058). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl 2007 2398) in Kraft getreten.
+[^4]: Abs. 4 in der Fassung vom 18. November 2009.
+[^5]: SRSZ 612.110.
+[^6]: SRSZ 234.110.
+[^7]: GS 16-221.
+[^8]: SRSZ 672.110 (GS 17-743).
+[^9]: SRSZ 612.110 (GS 20-306).
+[^10]: 1. August 2006 (Abl 2006 1058). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl 2007 2398) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
