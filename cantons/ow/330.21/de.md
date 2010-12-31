@@ -3,525 +3,405 @@ jurisdiction: "OW"
 number: "330.21"
 title: "Gefängnisordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66535/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/330.21/versions/1613/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12928"
-format: "pdf"
+format: "lexwork"
 ---
 
 330.21
-Gefängnisordnung
-vom 24. Januar 19851
-
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 75a des Gesetzes über die Gerichtsorganisation,
-Fassung vom 28. November 19822,
-als Verordnung:
-
-I. Allgemeine Bestimmungen
-Art. 1
-
-Geltungsbereich
-
-Diese Verordnung gilt für das kantonale Gefängnis in Sarnen und
-sinngemäss für die Zellen in Engelberg.
-Art. 2
-
-Zellen in Engelberg
-
-In den Zellen in Engelberg dürfen Insassen höchstens 24 Stunden
-festgehalten werden.
-Art. 33
-
-Zweck
-
-Das Gefängnis dient dem Vollzug der Untersuchungs- und Sicherheitshaft,
-von kurzen Freiheitsstrafen, dem Freiheitsentzug von Jugendlichen sowie
-zur vorübergehenden Aufnahme von polizeilich festgenommenen Personen.
-Art. 44
-
-Aufsichtsbehörde
-
-Das Gefängnis untersteht dem Sicherheits- und Justizdepartement5.
-Art. 5
-
-Einweisende Behörde
-
-1
-
-Die Einweisung erfolgt aufgrund der massgebenden gesetzlichen
-Bestimmungen durch:
-a. den Jugendanwalt, die Strafkommission oder den Verhörrichter,
-b. die Gerichte oder deren Präsidenten,
-c. das Sicherheits- und Justizdepartement6,
-d. die Polizeiorgane,
-e. die eidgenössischen zivilen und militärischen Untersuchungsbehörden.
-2
-
-Die einweisende Behörde kann für Halbgefangenschaft, Spitalaufenthalt
-usw. abweichende Vollzugsformen festlegen.
-3
-
-Die Insassen unterstehen der Aufsicht der einweisenden Behörde.
-
-Art. 6
-
-Betreuungs- und Aufsichtspersonal
-
-1
-
-Der Regierungsrat sorgt für das erforderliche Betreuungs- und
-Aufsichtspersonal. Weibliche Insassen sollen, wenn möglich, durch eine
-Frau betreut werden.
-2
-
-Der Einsatz wird durch das Polizeikommando geregelt. Dieses bestimmt
-die Tageseinteilung der Insassen.
 
 Gefängnisordnung
 
-330.21
+vom 24.01.1985 (Stand 01.01.2011)
 
-3
+Der Kantonsrat des Kantons Obwalden,
 
-Das Aufsichtspersonal führt für jeden Insassen eine Kontroll- und
-Rechnungskarte.
-Art. 7
+gestützt auf Artikel 83 des Gesetzes über die Gerichtsorganisation vom 22. September 1996[^1], \*
 
-Einweisung und Entlassung
+beschliesst:
 
-1
+# 1. Allgemeine Bestimmungen
 
-Die Einweisung und Entlassung erfolgt aufgrund einer schriftlichen
-Verfügung der zuständigen Behörde, die dem Betroffenen und dem
-Aufsichtspersonal auszuhändigen ist.
-2
-Mündlich verfügte Entlassungen sind dem Aufsichtspersonal und dem
-Betroffenen schriftlich zu bestätigen.
+###### Art. 1 Geltungsbereich
 
-Art. 8
+<sup>1</sup> Diese Verordnung gilt für das kantonale Gefängnis in Sarnen und sinngemäss für die Zellen in Engelberg.
 
-Gestaltung des Vollzugs
+###### Art. 2 Zellen in Engelberg
 
-1
+<sup>1</sup> In den Zellen in Engelberg dürfen Insassen höchstens 24 Stunden festgehalten werden.
 
-Die Insassen dürfen nur solchen Beschränkungen unterworfen werden, die
-für den Zweck ihres Aufenthalts, den Betrieb und das Zusammenleben im
-Gefängnis erforderlich sind.
-2
+###### Art. 3 \* Zweck
 
-Berauschte Personen sind in die Ausnüchterungszelle einzuweisen. Die
-Höchstdauer des Gewahrsams beträgt 18 Stunden.
-3
+<sup>1</sup> Das Gefängnis dient dem Vollzug der Untersuchungs- und Sicherheitshaft, von kurzen Freiheitsstrafen sowie zur vorübergehenden Aufnahme von ausländerrechtlich Inhaftierten wie auch von polizeilich festgenommenen Personen; Jugendliche dürfen nur kurzfristig untergebracht werden.
 
-Insassen, welche die Zelle oder deren Einrichtungen zerstören, sind
-ebenfalls solange als notwendig, höchstens aber 12 Stunden, in die
-Ausnüchterungszelle einzuweisen.
-4
+<sup>2</sup> Ausserkantonale Inhaftierte können im Gefängnis aufgenommen werden. Die Gefängnisverwaltung entscheidet über die Aufnahme.
 
-Auf Alter, Krankheit und andere besondere Gegebenheiten ist gebührend
-Rücksicht zu nehmen.
-Art. 9
+###### Art. 4 \* Aufsichtsbehörde und Gefängnisverwaltung
 
-Kosten, Versicherung
+<sup>1</sup> Das Gefängnis untersteht dem Sicherheits- und Sozialdepartement[^2].
 
-1
+<sup>2</sup> Die Gefängnisverwaltung leitet und betreibt das Gefängnis in Sarnen, die Kantonspolizei die Zellen in Engelberg.
 
-Die Aufenthalts- und Verpflegungskosten, die den Insassen oder der
-einweisenden Stelle zu überbinden sind, werden vom Regierungsrat
-festgelegt.
-2
+<sup>3</sup> Ausserhalb der ordentlichen Arbeitszeiten oder bei Gefahr im Verzug ist für das Gefängnis Sarnen stellvertretend die Kantonspolizei zuständig.
 
-Nach der Entlassung hat das Aufsichtspersonal unverzüglich der
-einweisenden Behörde Rechnung zu stellen.
-3
+<sup>4</sup> Die Gefängnisverwaltung kann für den Gefängnisbetrieb die Hilfe der Kantonspolizei in Anspruch nehmen.
 
-Jeder Insasse wird gegen Unfall versichert.
+<sup>5</sup> Der Regierungsrat erlässt Ausführungsbestimmungen über die Gefängnisorganisation, die Einweisungs- und Entlassungsmodalitäten, die Betreuungsmodalitäten, die Informationsrechte und -pflichten und die Hausordnung im Gefängnis.
 
-Art. 10
+###### Art. 5 Einweisende Behörde
 
-Rechte der Insassen
+<sup>1</sup> Die Einweisung erfolgt aufgrund der massgebenden gesetzlichen Bestimmungen durch:
 
-1
+- a. \* den Jugendanwalt oder die Staatsanwälte;
+- b. die Gerichte oder deren Präsidenten;
+- c. \* das Sicherheits- und Sozialdepartement;
+- d. die Polizeiorgane;
+- e. \* die eidgenössischen zivilen und militärischen Untersuchungsbehörden;
+- f. \* die Migrationsbehörden.
 
-Die Insassen können bei der zuständigen Einweisungsbehörde jederzeit
-eine Aussprache verlangen.
-2
+<sup>2</sup> Die einweisende Behörde legt das Haftregime fest. In diesem Rahmen unterstehen die Insassen der Aufsicht der einweisenden Behörde. \*
 
-Gegen das Verhalten und die Anordnungen des Betreuungs- und
-Aufsichtspersonals können die Insassen bei der zuständigen Einweisungsbehörde Beschwerde führen.
-3
-Verfügungen der Einweisungsbehörde sind den Insassen und deren
-Vertreter schriftlich mit einer Rechtsmittelbelehrung mitzuteilen.
+<sup>3</sup> … \*
 
-Art. 11
+###### Art. 6 Betreuungs- und Leitungspersonal \*
 
-Pflicht zur Unterordnung
+<sup>1</sup> Der Regierungsrat sorgt für das erforderliche Betreuungs- und Leitungspersonal der Gefängnisverwaltung. Weibliche Insassen sollen, wenn möglich, durch eine Frau betreut werden. \*
 
-Die Insassen haben die
-Aufsichtspersonals zu befolgen.
-Art. 127
+<sup>2</sup> … \*
 
-Anordnungen
+<sup>3</sup> Die Gefängnisverwaltung führt ein Insassenregister. \*
 
-des
+###### Art. 6a \* Videoüberwachung
 
-Betreuungs-
+<sup>1</sup> Die Videoüberwachung dient der Aufrechterhaltung von Sicherheit und Ordnung im Gefängnis.
 
-und
+<sup>2</sup> Die Gefängnisverwaltung entscheidet über das Anbringen von Videoanlagen.
 
-Disziplinarsanktionen
+<sup>3</sup> Die Verletzung der Persönlichkeitsrechte der Betroffenen muss so gering wie möglich ausfallen.
 
-Der Regierungsrat erlässt Ausführungsbestimmungen über das Disziplinarrecht für den Straf- und Massnahmenvollzug gemäss Art. 91 des
-Schweizerischen Strafgesetzbuchs8 sowie für die übrigen Haftarten.9
+<sup>4</sup> Die Überwachung der Gefängniszellen richtet sich nach den Ausführungsbestimmungen des Regierungsrats.
 
-Gefängnisordnung
+###### Art. 7 \* Einweisung und Entlassung
 
-330.21
+<sup>1</sup> Die Gefängnisverwaltung entscheidet insbesondere bei psychisch oder physisch kranken Personen sowie bei Personen, die sonstwie durch ihr Verhalten den geordneten Gefängnisbetrieb gefährden, über die Aufnahme.
 
-II. Besondere Bestimmungen
-Art. 13
-1
+<sup>2</sup> Die Einweisung und Entlassung erfolgt aufgrund einer schriftlichen Verfügung der zuständigen Behörde, die dem Betroffenen und der Gefängnisverwaltung auszuhändigen ist.
 
-Kleider
+<sup>3</sup> Mündlich verfügte Entlassungen sind der Gefängnisverwaltung und dem Betroffenen schriftlich zu bestätigen.
 
-Die Insassen tragen ihre eigenen Kleider.
+###### Art. 8 Gestaltung des Vollzugs
 
-2
+<sup>1</sup> Die Insassen dürfen nur solchen Beschränkungen unterworfen werden, die für den Zweck ihres Aufenthalts, den Betrieb und das Zusammenleben im Gefängnis erforderlich sind.
 
-Sie können ihre Kleider unentgeltlich im Gefängnis waschen lassen, falls
-diese sonst nicht gereinigt werden.
-3
+<sup>2</sup> Berauschte Personen sind in die Ausnüchterungszelle einzuweisen. Die Höchstdauer des Gewahrsams beträgt 24 Stunden. \*
 
-Nötigenfalls sind den Insassen Kleider abzugeben.
+<sup>3</sup> … \*
 
-Art. 14
+<sup>4</sup> Auf Alter, Krankheit und andere besondere Gegebenheiten ist gebührend Rücksicht zu nehmen.
 
-Verpflegung
+###### Art. 9 Kosten, Versicherung
 
-1
+<sup>1</sup> Die Aufenthalts- und Verpflegungskosten, die den Insassen oder der einweisenden Stelle zu überbinden sind, werden vom Regierungsrat festgelegt.
 
-Die Insassen werden dreimal täglich verpflegt. Für Insassen im
-Sondervollzug wird die Verpflegung individuell geregelt.
-2
+<sup>2</sup> Nach der Entlassung hat die Gefängnisverwaltung der einweisenden Behörde Rechnung zu stellen. \*
 
-Diät- oder Sonderkost werden auf Verschreibung des Arztes oder
-Anordnung der Einweisungsbehörde abgegeben.
-3
+<sup>3</sup> Jeder Insasse wird gegen Unfall versichert.
 
-Besitz und Konsum von alkoholischen Getränken und von Drogen sind
-untersagt.
-4
+###### Art. 10 \* Rechte der Insassen
 
-Untersuchungsgefangene sind berechtigt, sich auf eigene Kosten zu
-verpflegen.
-Art. 15
+<sup>1</sup> Die Insassen können bei der zuständigen Behörde jederzeit eine Aussprache verlangen.
 
-Zellenordnung
+<sup>2</sup> Die Insassen können Beschwerde führen:
 
-1
+- a. gegen das verfügte Haftregime bei der Einweisungsbehörde;
+- b. gegen das Verhalten des Betreuungspersonals bei der Gefängnisverwaltung.
 
-Für Ordnung und Reinlichkeit der Zellen sind die Insassen selbst
-verantwortlich.
-2
+<sup>3</sup> Verfügungen sind den Insassen und deren Vertreter schriftlich mit einer Rechtsmittelbelehrung mitzuteilen.
 
-Die Insassen sind verpflichtet, die Zellen und das Mobiliar sorgfältig zu
-behandeln. Das Beschreiben, Bemalen oder Beschmutzen von Wänden und
-Mobiliar ist untersagt.
-3
-Für vorsätzliche oder fahrlässige Beschädigung des staatlichen Eigentums
-haften die Insassen. Disziplinar- und strafrechtliche Sanktionen bleiben
-vorbehalten.
+###### Art. 11 \* Pflicht zur Unterordnung
 
-Art. 16
-1
+<sup>1</sup> Die Insassen haben die Anordnungen des Betreuungs- und Leitungspersonals zu befolgen.
 
-Rauchen
+###### Art. 12 \* Disziplinarrecht
 
-In den Zellen und im Hof ist das Rauchen gestattet.
+<sup>1</sup> Diszipliniert wird, wer die Sicherheit, Ordnung oder Ruhe im Gefängnis gefährdet. Die strafrechtliche und zivilrechtliche Verfolgung bleibt vorbehalten.
 
-2
+<sup>2</sup> Disziplinartatbestände sind:
 
-Vorbehalten bleiben besondere Anordnungen des Betreuungs- und
-Aufsichtspersonals, der einweisenden Behörde oder der Aufsichtsbehörde.
-Art. 17
-1
+- a. Nichtbeachten von Anordnungen und allgemeinen Regelungen der zuständigen Behörden oder des Betreuungs- und Leitungspersonals;
+- b. Beschädigen von Zelle oder anderen Räumen oder deren Einrichtungen;
+- c. Ein- und Ausführen (unter Umgehung der Kontrolle), Herstellen, Besitzen, Missbrauchen, Konsumieren sowie Vermitteln verbotener Sachen wie Waffen, waffenähnliche Gegenstände, Alkohol, Drogen, Medikamente, Schriftstücke und Bargeld;
+- d. Beschimpfen, Bedrohen, Belästigen oder Angreifen von Mitinhaftierten, Personal oder Drittpersonen;
+- e. unerlaubte Kontaktaufnahme zu Personen inner- und ausserhalb des Gefängnisses;
+- f. Nichtrückkehr von einer externen Beschäftigung oder Angelegenheit sowie Missbrauchen des Urlaubs-, Ausgangs- oder Besuchsrechts;
+- g. Missbrauchen von technischen Unterhaltungsgeräten oder andern Hafterleichterungen;
+- h. Stören des Arbeitsbetriebs;
+- i. Vorbereitung zur Flucht, Fluchtversuch, Flucht.
 
-Technische Unterhaltungsgeräte
+<sup>3</sup> Anstiftung und Beihilfe gilt als Disziplinartatbestand.
 
-Jedem Insassen wird auf Wunsch ein Radio zur Verfügung gestellt.
+<sup>4</sup> Disziplinarsanktionen sind der Verweis, die Busse, die Einschränkung im Haftregime und der Arrest.
 
-2
+<sup>5</sup> Der Regierungsrat erlässt Ausführungsbestimmungen über das Disziplinarrecht für den Straf- und Massnahmenvollzug gemäss Art. 91 des Schweizerischen Strafgesetzbuchs sowie für die übrigen Haftarten.
 
-Private Radios, Kassettengeräte, Plattenspieler, Fernsehapparate und
-dergleichen dürfen nur mit Bewilligung der Einweisungsbehörde in die Zelle
-genommen werden.
-3
-Bei der Benützung der Apparate ist auf die andern Insassen Rücksicht zu
-nehmen, insbesondere zur Nachtzeit ab 21.00 Uhr bis 07.00 Uhr.
-4
-Bei Missbrauch kann das Betreuungs- und Aufsichtspersonal oder die
-Einweisungsbehörde die Benützung der Apparate untersagen.
+# 2. Besondere Bestimmungen
 
-Art. 18
+###### Art. 13 Kleider
 
-Persönlicher Besitz
+<sup>1</sup> Die Insassen tragen ihre eigenen Kleider.
 
-1
-Der persönliche Besitz ist gewährleistet, soweit dies mit der Ordnung im
-Gefängnis vereinbar ist und nicht dem Zweck des Aufenthaltes widerspricht.
-2
-Wertsachen, Geld und andere Kostbarkeiten, ausgenommen Gegenstände
-von hohem Affektionswert, sind der Kantonspolizei in Verwahrung zu geben.
+<sup>2</sup> Sie können ihre Kleider unentgeltlich im Gefängnis waschen lassen, falls diese sonst nicht gereinigt werden.
 
-Gefängnisordnung
+<sup>3</sup> Nötigenfalls sind den Insassen Kleider abzugeben.
 
-330.21
+###### Art. 14 Verpflegung
 
-3
+<sup>1</sup> Die Insassen werden dreimal täglich verpflegt. Für Insassen im Sondervollzug wird die Verpflegung individuell geregelt.
 
-Über die abgenommenen Gegenstände wird ein Verzeichnis
-aufgenommen, dessen Richtigkeit vom Insassen unterschriftlich zu
-bestätigen ist.
-4
+<sup>2</sup> Diät- oder Sonderkost werden auf Verschreibung des Arztes oder Anordnung der Einweisungsbehörde abgegeben.
 
-Bei der Entlassung ist die Rückgabe der abgenommenen Gegenstände
-durch den Insassen oder dessen Vertreter schriftlich zu bestätigen.
-Art. 19
+<sup>3</sup> … \*
 
-Körperpflege
+<sup>4</sup> Untersuchungsgefangene sind berechtigt, sich auf eigene Kosten zu verpflegen.
 
-Den Insassen ist mindestens dreimal wöchentlich und vor der Entlassung
-Gelegenheit zum Duschen zu geben.
-Art. 20
+###### Art. 15 Zellenordnung
 
-Ärztliche Betreuung
+<sup>1</sup> Für Ordnung und Reinlichkeit der Zellen sind die Insassen selbst verantwortlich.
 
-1
+<sup>2</sup> Die Insassen sind verpflichtet, die Zellen und das Mobiliar sorgfältig zu behandeln. Das Beschreiben, Bemalen oder Beschmutzen von Wänden und Mobiliar ist untersagt.
 
-Bedarf ein Insasse der medizinischen Behandlung, werden der Kantonsarzt
-oder ein Arzt nach freier Wahl des Insassen oder der Einweisungsbehörde
-beigezogen.
-2
+<sup>3</sup> … \*
 
-Rezeptpflichtige Medikamente werden nur auf ärztliche Verordnung hin
-abgegeben.
-3
+###### Art. 16 Rauchen
 
-Die Einweisungsbehörde kann nach Anhören des beigezogenen Arztes
-verfügen, dass kranke Insassen in einer geeigneten Anstalt untergebracht
-werden.
-4
-Die Behandlungskosten werden dem Insassen
-zahlungspflichtigen Stelle belastet.
+<sup>1</sup> In den Zellen und im Hof ist das Rauchen gestattet.
 
-Art. 21
+<sup>2</sup> Vorbehalten bleiben die besonderen Anordnungen des Betreuungs- und Leitungspersonals, der einweisenden Behörden oder der Aufsichtsbehörde. \*
 
-oder der
+###### Art. 17 Technische Unterhaltungsgeräte
 
-für ihn
+<sup>1</sup> Jedem Insassen wird auf Wunsch ein Fernsehgerät zur Verfügung gestellt. \*
 
-Seelsorge
+<sup>2</sup> Weitere Unterhaltungsgeräte dürfen nur mit Bewilligung der Gefängnisverwaltung in die Zelle genommen werden. Für die Insassen in Untersuchungshaft bleiben die Weisungen der Strafverfolgungsbehörden vorbehalten. \*
 
-Ersucht ein Insasse um religiöse Betreuung, so ist ein Seelsorger des
-gewünschten Glaubensbekenntnisses beizuziehen.
-Art. 22
+<sup>3</sup> Bei der Benützung der Apparate ist auf die andern Insassen Rücksicht zu nehmen, insbesondere zur Nachtzeit ab 21.00 Uhr bis 07.00 Uhr.
 
-Aufenthalt ausserhalb der Zelle
+<sup>4</sup> … \*
 
-1
+###### Art. 18 Persönlicher Besitz
 
-Die Insassen haben Anspruch darauf, sich täglich mindestens eine Stunde
-im Hof aufzuhalten.
-2
+<sup>1</sup> Der persönliche Besitz ist gewährleistet, soweit dies mit der Ordnung im Gefängnis vereinbar ist und nicht dem Zweck des Aufenthaltes widerspricht.
 
-Die Einweisungsbehörde kann weitere Aufenthalte ausserhalb der Zelle
-bewilligen.
-Art. 23
+<sup>2</sup> Wertsachen, Geld und andere Kostbarkeiten sind der Gefängnisverwaltung in Verwahrung zu geben. \*
 
-Schriftlicher Verkehr
+<sup>3</sup> Über die abgenommenen Gegenstände wird ein Verzeichnis aufgenommen, dessen Richtigkeit vom Insassen unterschriftlich zu bestätigen ist.
 
-1
+<sup>4</sup> Bei der Entlassung ist die Rückgabe der abgenommenen Gegenstände durch den Insassen oder dessen Vertreter schriftlich zu bestätigen.
 
-Der schriftliche Verkehr der Untersuchungsgefangenen wird durch den
-Verhörrichter beziehungsweise Jugendanwalt überwacht.
-2
+###### Art. 19 Körperpflege
 
-Der schriftliche Verkehr der anderen Insassen ist nicht beschränkt. Er kann
-jedoch durch die einweisende Behörde kontrolliert und zum Schutz der
-Ordnung und Sicherheit des Gefängnisses beschränkt oder untersagt
-werden.10
-3
+<sup>1</sup> Den Insassen ist mindestens dreimal wöchentlich und vor der Entlassung Gelegenheit zum Duschen zu geben.
 
-Die Korrespondenz mit der Aufsichtsbehörde und dem Verteidiger
-unterliegt keiner Beschränkung. Bei Missbrauch kann der Kontakt mit dem
-Verteidiger beschränkt oder untersagt werden.11
-4
+###### Art. 20 Ärztliche Betreuung
 
-Die Post ist nach der Kontrolle wieder zu verschliessen.
+<sup>1</sup> Bedarf ein Insasse der medizinischen Behandlung, wird der Kantonsarzt oder ein anderer Arzt beigezogen. \*
 
-Art. 24
-1
-2
+<sup>2</sup> Rezeptpflichtige Medikamente werden nur auf ärztliche Verordnung hin abgegeben.
 
-Literatur
+<sup>3</sup> Die Einweisungsbehörde oder die Gefängnisverwaltung kann nach Anhören des beigezogenen Arztes verfügen, dass kranke Insassen in einer geeigneten Anstalt untergebracht werden. \*
 
-Den Insassen steht die Gefängnisbibliothek zur Verfügung.
+<sup>4</sup> Die Behandlungskosten werden dem Insassen oder der für ihn zahlungspflichtigen Stelle belastet.
 
-Die Insassen können sich auf eigene Kosten Bücher, Zeitungen oder
-Zeitschriften beschaffen lassen, soweit dadurch der Aufenthaltszweck nicht
-gefährdet ist.
+###### Art. 21 Seelsorge
 
-Gefängnisordnung
+<sup>1</sup> Ersucht ein Insasse um religiöse Betreuung, so ist ein Seelsorger des gewünschten Glaubensbekenntnisses beizuziehen.
 
-Art. 25
+###### Art. 22 Aufenthalt ausserhalb der Zelle
 
-330.21
+<sup>1</sup> Die Insassen haben Anspruch darauf, sich täglich mindestens eine Stunde im Hof aufzuhalten.
 
-Besuche allgemein
+<sup>2</sup> Die Einweisungsbehörde kann weitere Aufenthalte ausserhalb der Zelle bewilligen.
 
-1
+###### Art. 23 Schriftlicher Verkehr
 
-Die Insassen haben, soweit sie sich nicht im Sondervollzug befinden,
-Anspruch auf einen wöchentlichen Besuch.
-2
+<sup>1</sup> Der schriftliche Verkehr der Untersuchungsgefangenen wird durch die Strafverfolgungsbehörden überwacht. \*
 
-Die Einweisungsbehörde regelt den Besuch (Dauer, Zeitpunkt). Sie kann
-zusätzliche Besuche bewilligen, wenn diese den Aufenthaltszweck nicht
-gefährden.
-3
+<sup>2</sup> Der schriftliche Verkehr der anderen Insassen ist nicht beschränkt. Er kann jedoch durch die Gefängnisverwaltung kontrolliert und zum Schutz der Ordnung und Sicherheit des Gefängnisses beschränkt oder untersagt werden. \*
 
-Die Besuche finden in Gegenwart einer Amtsperson statt, wenn die
-Einweisungsbehörde nicht freien Verkehr gestattet.
-4
+<sup>3</sup> Die Korrespondenz mit der Aufsichtsbehörde und dem Verteidiger unterliegt keiner Beschränkung. Bei Missbrauch kann der Kontakt mit dem Verteidiger beschränkt oder untersagt werden. \*
 
-Die Besucher haben sich über die Identität auszuweisen. Aus
-Sicherheitsgründen kann der Besuch davon abhängig gemacht werden,
-dass sich der Besucher einer Untersuchung der Kleider und Effekten
-unterzieht.
-Art. 26
+<sup>4</sup> Die Post ist nach der Kontrolle wieder zu verschliessen.
 
-Besuche besonderer Art
+###### Art. 24 Literatur
 
-1
+<sup>1</sup> Den Insassen steht die Gefängnisbibliothek zur Verfügung.
 
-Die Insassen können sich mit Geistlichen, Ärzten, Rechtsanwälten,
-Notaren und Vormündern sowie Personen mit vergleichbaren Aufgaben
-unbeschränkt besprechen.12
-2
-Bei dringendem Verdacht auf Missbrauch dieses Rechts kann die
-einweisende Behörde die Besprechungen durch Kontrollmassnahmen
-beschränken.
-3
+<sup>2</sup> Die Insassen können sich auf eigene Kosten Bücher, Zeitungen oder Zeitschriften beschaffen lassen, soweit dadurch der Aufenthaltszweck nicht gefährdet ist.
 
-Der Besuch von Verteidigern ist gestattet und darf beaufsichtigt werden.
-Die Gespräche dürfen jedoch nicht mit angehört werden. Bei Missbrauch
-kann der Kontrakt mit dem Verteidiger beschränkt oder untersagt werden.13
-4
+###### Art. 25 Besuche allgemein
 
-Der Verkehr mit den Aufsichtsbehörden darf nicht kontrolliert werden.14
+<sup>1</sup> Die Insassen haben, soweit sie sich nicht im Sondervollzug befinden, Anspruch auf einen wöchentlichen Besuch. Die einweisende Behörde kann nach Absprache mit der Gefängnisverwaltung zusätzliche Besuche bewilligen, wenn diese den Aufenthaltszweck nicht gefährden. \*
 
-Art. 27
+<sup>2</sup> Die Einweisungsbehörde erteilt die Besuchsbewilligung. Die Gefängnisverwaltung bestimmt die Modalitäten des Besuchs (Dauer, Zeitpunkt). \*
 
-Geschenke
+<sup>3</sup> Die Besuche finden in Gegenwart einer Amtsperson statt, wenn die Einweisungsbehörde nicht freien Verkehr gestattet.
 
-1
+<sup>4</sup> Die Besucher haben sich über die Identität auszuweisen. Aus Sicherheitsgründen kann der Besuch davon abhängig gemacht werden, dass sich der Besucher einer Untersuchung der Kleider und Effekten unterzieht.
 
-Die Insassen dürfen Geschenke empfangen, soweit dies mit der
-Gefängnisordnung vereinbar ist und nicht dem Zweck des Aufenthaltes
-widerspricht.
-2
+###### Art. 26 Besuche besonderer Art
 
-Die Geschenke werden vor der Aushändigung kontrolliert.
+<sup>1</sup> Die Insassen können sich mit Geistlichen, Ärzten, Rechtsanwälten, Notaren und Vormündern sowie Personen mit vergleichbaren Aufgaben unbeschränkt besprechen. \*
 
-Art. 28
-1
+<sup>2</sup> Bei dringendem Verdacht auf Missbrauch dieses Rechts kann die einweisende Behörde oder die Gefängnisverwaltung die Besprechungen durch Kontrollmassnahmen beschränken. \*
 
-Arbeit
+<sup>3</sup> Der Besuch von Verteidigern ist gestattet und darf beaufsichtigt werden. Die Gespräche dürfen jedoch nicht mit angehört werden. Bei Missbrauch kann der Kontakt mit dem Verteidiger beschränkt oder untersagt werden. Vorbehalten bleiben die spezialgesetzlichen Bestimmungen sowie die Anordnungen der einweisenden Behörden. \*
 
-Es besteht kein Zwang zur Arbeit.
+<sup>4</sup> Der Verkehr mit den Aufsichtsbehörden darf nicht kontrolliert werden. \*
 
-2
-Auf Verlangen der Insassen soll diesen nach Möglichkeit eine geeignete
-Arbeit zugewiesen werden.
-3
+###### Art. 27 Geschenke
 
-Wenn es die Umstände rechtfertigen, können sie mit Zustimmung der
-Einweisungsbehörde ausserhalb des Gefängnisses beschäftigt werden.
-4
+<sup>1</sup> Die Insassen dürfen Geschenke empfangen, soweit dies mit der Gefängnisordnung vereinbar ist und nicht dem Zweck des Aufenthaltes widerspricht.
 
-Sie sind für die geleistete
-Verdienstanteil zu entschädigen.
+<sup>2</sup> Die Geschenke werden vor der Aushändigung kontrolliert.
 
-Arbeit
+###### Art. 28 Arbeit
 
-mit
+<sup>1</sup> Es besteht kein Zwang zur Arbeit.
 
-dem
+<sup>2</sup> Auf Verlangen der Insassen soll diesen nach Möglichkeit eine geeignete Arbeit zugewiesen werden.
 
-konkordatsüblichen
+<sup>3</sup> Wenn es die Umstände rechtfertigen, können sie mit Zustimmung der Einweisungsbehörde ausserhalb des Gefängnisses beschäftigt werden.
 
-III. Schlussbestimmungen
-Art. 29
+<sup>4</sup> Sie sind für die geleistete Arbeit mit dem konkordatsüblichen Verdienstanteil zu entschädigen.
 
-Bekanntgabe
+# 3. Schlussbestimmungen
 
-Diese Verordnung ist jedem Insassen zur Kenntnis zu bringen.
-Art. 30
+###### Art. 29 Bekanntgabe
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Diese Verordnung ist jedem Insassen zur Kenntnis zu bringen.
 
-Die Weisungen der Justizdirektion für das Gefängnis Sarnen vom 3. Januar
-197115 werden aufgehoben.
+###### Art. 30 Aufhebung bisherigen Rechts
 
-Gefängnisordnung
+<sup>1</sup> Die Weisungen der Justizdirektion für das Gefängnis Sarnen vom 3. Januar 1971[^3] werden aufgehoben.
 
-Art. 31
+###### Art. 31 Inkrafttreten
 
-330.21
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^4]
 
-Inkrafttreten
+**Informationen zum Erlass**
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.16
+Ursprüngliche Fundstelle: OGS 1986, 41
 
-1
+geändert durch
 
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
+- das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61),
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 14., OGS 2010, 41)
 
-LB XIX, 133; geändert durch das Einführungsgesetz zur Änderung des
-Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
-14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249), und das Gesetz über
-die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
-15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
-LB XVIII, 164 (heute GOG vom 22. September 1996, GDB 134.1)
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. a.)
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. b.)
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. d.)
-SR 311.0
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 16.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. e.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. e.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. f.)
-Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. f.)
-Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. f.)
-Nicht veröffentlicht
-Vom Regierungsrat auf 1. April 1985 in Kraft gesetzt
+OGS 1986, 41
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.01.1985 | 01.04.1985 | Erlass | Erstfassung | OGS 1986, 41 |
+| 14.10.2005 | 01.01.2007 | Art. 3 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 4 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 5 Abs. 1, c. | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 23 Abs. 2 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 23 Abs. 3 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 26 Abs. 1 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 26 Abs. 3 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 26 Abs. 4 | geändert | OGS 2005, 61 |
+| 15.03.2007 | 01.08.2007 | Art. 12 | totalrevidiert | OGS 2007, 13 |
+| 21.05.2010 | 01.01.2011 | Ingress | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 3 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 4 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 5 Abs. 1, a. | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 5 Abs. 1, e. | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 5 Abs. 1, f. | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 5 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 5 Abs. 3 | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 6 | Titel geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 6 Abs. 1 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 6 Abs. 2 | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 6 Abs. 3 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 6a | eingefügt | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 7 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 8 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 8 Abs. 3 | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 9 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 10 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 11 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 12 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 14 Abs. 3 | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 15 Abs. 3 | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 16 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 17 Abs. 1 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 17 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 17 Abs. 4 | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 18 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 20 Abs. 1 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 20 Abs. 3 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 23 Abs. 1 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 23 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 25 Abs. 1 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 25 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 26 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 26 Abs. 3 | geändert | OGS 2010, 33 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.01.1985 | 01.04.1985 | Erstfassung | OGS 1986, 41 |
+| Ingress | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 3 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 3 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 4 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 4 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 5 Abs. 1, a. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 5 Abs. 1, c. | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 5 Abs. 1, e. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 5 Abs. 1, f. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 5 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 5 Abs. 3 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 6 | 21.05.2010 | 01.01.2011 | Titel geändert | OGS 2010, 33 |
+| Art. 6 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 6 Abs. 2 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 6 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 6a | 21.05.2010 | 01.01.2011 | eingefügt | OGS 2010, 33 |
+| Art. 7 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 8 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 8 Abs. 3 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 9 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 10 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 11 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 12 | 15.03.2007 | 01.08.2007 | totalrevidiert | OGS 2007, 13 |
+| Art. 12 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 14 Abs. 3 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 15 Abs. 3 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 16 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 17 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 17 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 17 Abs. 4 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 18 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 20 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 20 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 23 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 23 Abs. 2 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 23 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 23 Abs. 3 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 25 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 25 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 26 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 26 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 26 Abs. 3 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 26 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 26 Abs. 4 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+
+[^1]: GDB 134.1
+[^2]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^3]: Nicht veröffentlicht
+[^4]: Vom Regierungsrat auf 1. April 1985 in Kraft gesetzt
